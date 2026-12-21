@@ -1,0 +1,445 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1KI",
+  "slug": "1-krolewska",
+  "bookName": "Pierwsza Księga Królewska",
+  "shortRef": "1 Krl 21",
+  "chapter": 21,
+  "chapterTitle": "Pierwsza Księga Królewska — Rozdział 21",
+  "expectedVerseCount": 29,
+  "edition": "bcc-pl",
+  "revision": "0.30.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1KI20-2KI7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-krolewska/21/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Winnica Nabota i odmowa ze względu na dziedzictwo ojców",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Listy Izebel, post i fałszywe świadectwo",
+      "startVerse": 8,
+      "endVerse": 16
+    },
+    {
+      "title": "Eliasz w winnicy: „Czy zamordowałeś i jeszcze wziąłeś w posiadanie?”",
+      "startVerse": 17,
+      "endVerse": 26
+    },
+    {
+      "title": "Wór, post i odłożone nieszczęście",
+      "startVerse": 27,
+      "endVerse": 29
+    }
+  ],
+  "verses": [
+    {
+      "id": "1KI.21.1",
+      "number": 1,
+      "text": "Po tych wydarzeniach Nabot Jezreelita miał winnicę w Jezreelu, obok pałacu Achaba, króla Samarii.",
+      "sourceRefs": [
+        "orig.1KI.21.1"
+      ]
+    },
+    {
+      "id": "1KI.21.2",
+      "number": 2,
+      "text": "Achab rzekł do Nabota: Daj mi swoją winnicę, aby była dla mnie ogrodem warzywnym, bo jest blisko mojego domu; dam ci za nią lepszą winnicę, a jeśli wydaje ci się to dobre, dam ci srebro jako jej cenę.",
+      "sourceRefs": [
+        "orig.1KI.21.2"
+      ]
+    },
+    {
+      "id": "1KI.21.3",
+      "number": 3,
+      "text": "Nabot rzekł do Achaba: Dalekie niech mi będzie od PANA, abym oddał ci dziedzictwo moich ojców.",
+      "sourceRefs": [
+        "orig.1KI.21.3"
+      ]
+    },
+    {
+      "id": "1KI.21.4",
+      "number": 4,
+      "text": "Achab przyszedł do swojego domu ponury i rozgniewany z powodu słowa, które rzekł do niego Nabot Jezreelita, mówiąc: Nie oddam ci dziedzictwa moich ojców. Położył się na łóżku, odwrócił twarz i nie jadł chleba.",
+      "sourceRefs": [
+        "orig.1KI.21.4"
+      ]
+    },
+    {
+      "id": "1KI.21.5",
+      "number": 5,
+      "text": "Izebel, jego żona, przyszła do niego i rzekła do niego: Dlaczego twój duch jest ponury i nie jesz chleba?",
+      "sourceRefs": [
+        "orig.1KI.21.5"
+      ]
+    },
+    {
+      "id": "1KI.21.6",
+      "number": 6,
+      "text": "Rzekł do niej: Bo rozmawiałem z Nabotem Jezreelitą i rzekłem do niego: Daj mi swoją winnicę za srebro, albo jeśli chcesz, dam ci winnicę za nią. A on rzekł: Nie oddam ci mojej winnicy.",
+      "sourceRefs": [
+        "orig.1KI.21.6"
+      ]
+    },
+    {
+      "id": "1KI.21.7",
+      "number": 7,
+      "text": "Izebel, jego żona, rzekła do niego: Czy ty teraz sprawujesz władzę królewską nad Izraelem? Wstań, jedz chleb i niech twoje serce będzie wesołe; ja dam ci winnicę Nabota Jezreelity.",
+      "sourceRefs": [
+        "orig.1KI.21.7"
+      ]
+    },
+    {
+      "id": "1KI.21.8",
+      "number": 8,
+      "text": "Napisała listy w imieniu Achaba, zapieczętowała je jego pieczęcią i posłała listy do starszych i dostojników, którzy byli w jego mieście i mieszkali z Nabotem.",
+      "sourceRefs": [
+        "orig.1KI.21.8"
+      ]
+    },
+    {
+      "id": "1KI.21.9",
+      "number": 9,
+      "text": "W listach napisała: Ogłoście post i posadźcie Nabota na czele ludu.",
+      "sourceRefs": [
+        "orig.1KI.21.9"
+      ]
+    },
+    {
+      "id": "1KI.21.10",
+      "number": 10,
+      "text": "Posadźcie naprzeciw niego dwóch mężów, synów niegodziwości, aby świadczyli przeciw niemu, mówiąc: Złorzeczyłeś Bogu i królowi. Potem wyprowadźcie go i ukamienujcie, aby umarł.",
+      "sourceRefs": [
+        "orig.1KI.21.10"
+      ]
+    },
+    {
+      "id": "1KI.21.11",
+      "number": 11,
+      "text": "Mężowie jego miasta, starsi i dostojnicy mieszkający w jego mieście, uczynili tak, jak posłała do nich Izebel, jak było napisane w listach, które do nich posłała.",
+      "sourceRefs": [
+        "orig.1KI.21.11"
+      ]
+    },
+    {
+      "id": "1KI.21.12",
+      "number": 12,
+      "text": "Ogłosili post i posadzili Nabota na czele ludu.",
+      "sourceRefs": [
+        "orig.1KI.21.12"
+      ]
+    },
+    {
+      "id": "1KI.21.13",
+      "number": 13,
+      "text": "Przyszli dwaj mężowie, synowie niegodziwości, usiedli naprzeciw niego i świadczyli przeciw Nabotowi przed ludem, mówiąc: Nabot złorzeczył Bogu i królowi. Wyprowadzili go poza miasto, ukamienowali kamieniami i umarł.",
+      "sourceRefs": [
+        "orig.1KI.21.13"
+      ]
+    },
+    {
+      "id": "1KI.21.14",
+      "number": 14,
+      "text": "Posłali do Izebel, mówiąc: Nabot został ukamienowany i umarł.",
+      "sourceRefs": [
+        "orig.1KI.21.14"
+      ]
+    },
+    {
+      "id": "1KI.21.15",
+      "number": 15,
+      "text": "Gdy Izebel usłyszała, że Nabot został ukamienowany i umarł, rzekła do Achaba: Wstań, weź w posiadanie winnicę Nabota Jezreelity, który odmówił oddania ci jej za srebro, bo Nabot nie żyje, lecz umarł.",
+      "sourceRefs": [
+        "orig.1KI.21.15"
+      ]
+    },
+    {
+      "id": "1KI.21.16",
+      "number": 16,
+      "text": "Gdy Achab usłyszał, że Nabot umarł, wstał, aby zejść do winnicy Nabota Jezreelity i wziąć ją w posiadanie.",
+      "sourceRefs": [
+        "orig.1KI.21.16"
+      ]
+    },
+    {
+      "id": "1KI.21.17",
+      "number": 17,
+      "text": "Słowo PANA doszło do Eliasza Tiszbity, mówiąc:",
+      "sourceRefs": [
+        "orig.1KI.21.17"
+      ]
+    },
+    {
+      "id": "1KI.21.18",
+      "number": 18,
+      "text": "Wstań, zejdź naprzeciw Achaba, króla Izraela, który jest w Samarii; oto jest w winnicy Nabota, dokąd zszedł, aby wziąć ją w posiadanie.",
+      "sourceRefs": [
+        "orig.1KI.21.18"
+      ]
+    },
+    {
+      "id": "1KI.21.19",
+      "number": 19,
+      "text": "Przemówisz do niego, mówiąc: Tak powiedział PAN: Czy zamordowałeś i jeszcze wziąłeś w posiadanie? Przemówisz do niego, mówiąc: Tak powiedział PAN: W miejscu, gdzie psy lizały krew Nabota, psy będą lizać twoją krew, także twoją.",
+      "sourceRefs": [
+        "orig.1KI.21.19"
+      ]
+    },
+    {
+      "id": "1KI.21.20",
+      "number": 20,
+      "text": "Achab rzekł do Eliasza: Czy mnie znalazłeś, mój wrogu? Rzekł: Znalazłem, bo zaprzedałeś się czynieniu tego, co złe w oczach PANA.",
+      "sourceRefs": [
+        "orig.1KI.21.20"
+      ]
+    },
+    {
+      "id": "1KI.21.21",
+      "number": 21,
+      "text": "Oto sprowadzę na ciebie nieszczęście, wymiotę po tobie i wytępię z Achaba każdego mężczyznę, związanego i wolnego w Izraelu.",
+      "sourceRefs": [
+        "orig.1KI.21.21"
+      ]
+    },
+    {
+      "id": "1KI.21.22",
+      "number": 22,
+      "text": "Uczynię twój dom jak dom Jeroboama, syna Nebata, i jak dom Baszy, syna Achiasza, z powodu gniewu, którym Mnie rozgniewałeś i przywiodłeś Izraela do grzechu.",
+      "sourceRefs": [
+        "orig.1KI.21.22"
+      ]
+    },
+    {
+      "id": "1KI.21.23",
+      "number": 23,
+      "text": "Także o Izebel przemówił PAN, mówiąc: Psy będą jeść Izebel przy murze Jezreelu.",
+      "sourceRefs": [
+        "orig.1KI.21.23"
+      ]
+    },
+    {
+      "id": "1KI.21.24",
+      "number": 24,
+      "text": "Kto z Achaba umrze w mieście, tego będą jeść psy, a kto umrze na polu, tego będzie jeść ptactwo niebios.",
+      "sourceRefs": [
+        "orig.1KI.21.24"
+      ]
+    },
+    {
+      "id": "1KI.21.25",
+      "number": 25,
+      "text": "Tylko nie było nikogo jak Achab, który zaprzedał się czynieniu tego, co złe w oczach PANA, a którego podżegała Izebel, jego żona.",
+      "sourceRefs": [
+        "orig.1KI.21.25"
+      ]
+    },
+    {
+      "id": "1KI.21.26",
+      "number": 26,
+      "text": "Postępował bardzo obrzydliwie, chodząc za bożkami, tak jak wszystko, co czynili Amoryci, których PAN wypędził przed synami Izraela.",
+      "sourceRefs": [
+        "orig.1KI.21.26"
+      ]
+    },
+    {
+      "id": "1KI.21.27",
+      "number": 27,
+      "text": "Gdy Achab usłyszał te słowa, rozdarł swoje szaty, włożył wór na swoje ciało, pościł, leżał w worze i chodził cicho.",
+      "sourceRefs": [
+        "orig.1KI.21.27"
+      ]
+    },
+    {
+      "id": "1KI.21.28",
+      "number": 28,
+      "text": "Słowo PANA doszło do Eliasza Tiszbity, mówiąc:",
+      "sourceRefs": [
+        "orig.1KI.21.28"
+      ]
+    },
+    {
+      "id": "1KI.21.29",
+      "number": 29,
+      "text": "Czy widziałeś, że Achab ukorzył się przede Mną? Ponieważ ukorzył się przede Mną, nie sprowadzę nieszczęścia za jego dni; za dni jego syna sprowadzę nieszczęście na jego dom.",
+      "sourceRefs": [
+        "orig.1KI.21.29"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1KI.21.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֗י אַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה כֶּ֧רֶם הָיָ֛ה לְנָב֥וֹת הַיִּזְרְעֵאלִ֖י אֲשֶׁ֣ר בְּיִזְרְעֶ֑אל אֵ֚צֶל הֵיכַ֣ל אַחְאָ֔ב מֶ֖לֶךְ שֹׁמְרֽוֹן ׃ Lematy: וַיְהִ֗י (1961); אַחַר֙ (310); הַדְּבָרִ֣ים (1697); הָאֵ֔לֶּה (428); כֶּ֧רֶם (3754); הָיָ֛ה (1961); לְנָב֥וֹת (5022); הַיִּזְרְעֵאלִ֖י (3158); אֲשֶׁ֣ר (834); בְּיִזְרְעֶ֑אל (3157); אֵ֚צֶל (681); הֵיכַ֣ל (1964); אַחְאָ֔ב (256); מֶ֖לֶךְ (4428); שֹׁמְרֽוֹן (8111)."
+    },
+    {
+      "id": "orig.1KI.21.2",
+      "verseNumber": 2,
+      "text": "וַיְדַבֵּ֣ר אַחְאָ֣ב אֶל־נָב֣וֹת ׀ לֵאמֹר֩ ׀ תְּנָה־לִּ֨י אֶֽת־כַּרְמְךָ֜ וִֽיהִי־לִ֣י לְגַן־יָרָ֗ק כִּ֣י ה֤וּא קָרוֹב֙ אֵ֣צֶל בֵּיתִ֔י וְאֶתְּנָ֤ה לְךָ֙ תַּחְתָּ֔יו כֶּ֖רֶם ט֣וֹב מִמֶּ֑נּוּ אִ֚ם ט֣וֹב בְּעֵינֶ֔יךָ אֶתְּנָה־לְךָ֥ כֶ֖סֶף מְחִ֥יר זֶֽה ׃ Lematy: וַיְדַבֵּ֣ר (1696); אַחְאָ֣ב (256); אֶל (413); נָב֣וֹת (5022); לֵאמֹר֩ (559); תְּנָה (5414); לִּ֨י (—); אֶֽת (853); כַּרְמְךָ֜ (3754); וִֽיהִי (1961); לִ֣י (—); לְגַן (1588); יָרָ֗ק (3419); כִּ֣י (3588); ה֤וּא (1931); קָרוֹב֙ (7138); אֵ֣צֶל (681); בֵּיתִ֔י (1004); וְאֶתְּנָ֤ה (5414); לְךָ֙ (—); תַּחְתָּ֔יו (8478); כֶּ֖רֶם (3754); ט֣וֹב (2896); מִמֶּ֑נּוּ (4480); אִ֚ם (518); ט֣וֹב (2896); בְּעֵינֶ֔יךָ (5869); אֶתְּנָה (5414); לְךָ֥ (—); כֶ֖סֶף (3701); מְחִ֥יר (4242); זֶֽה (2088)."
+    },
+    {
+      "id": "orig.1KI.21.3",
+      "verseNumber": 3,
+      "text": "וַיֹּ֥אמֶר נָב֖וֹת אֶל־אַחְאָ֑ב חָלִ֤ילָה לִּי֙ מֵֽיהוָ֔ה מִתִּתִּ֛י אֶת־נַחֲלַ֥ת אֲבֹתַ֖י לָֽךְ ׃ Lematy: וַיֹּ֥אמֶר (559); נָב֖וֹת (5022); אֶל (413); אַחְאָ֑ב (256); חָלִ֤ילָה (2486); לִּי֙ (—); מֵֽיהוָ֔ה (3068); מִתִּתִּ֛י (5414); אֶת (853); נַחֲלַ֥ת (5159); אֲבֹתַ֖י (1); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.1KI.21.4",
+      "verseNumber": 4,
+      "text": "וַיָּבֹא֩ אַחְאָ֨ב אֶל־בֵּית֜וֹ סַ֣ר וְזָעֵ֗ף עַל־הַדָּבָר֙ אֲשֶׁר־דִּבֶּ֣ר אֵלָ֗יו נָבוֹת֙ הַיִּזְרְעֵאלִ֔י וַיֹּ֕אמֶר לֹֽא־אֶתֵּ֥ן לְךָ֖ אֶת־נַחֲלַ֣ת אֲבוֹתָ֑י וַיִּשְׁכַּב֙ עַל־מִטָּת֔וֹ וַיַּסֵּ֥ב אֶת־פָּנָ֖יו וְלֹֽא־אָ֥כַל לָֽחֶם ׃ Lematy: וַיָּבֹא֩ (935); אַחְאָ֨ב (256); אֶל (413); בֵּית֜וֹ (1004); סַ֣ר (5620); וְזָעֵ֗ף (2198); עַל (5921); הַדָּבָר֙ (1697); אֲשֶׁר (834); דִּבֶּ֣ר (1696); אֵלָ֗יו (413); נָבוֹת֙ (5022); הַיִּזְרְעֵאלִ֔י (3158); וַיֹּ֕אמֶר (559); לֹֽא (3808); אֶתֵּ֥ן (5414); לְךָ֖ (—); אֶת (853); נַחֲלַ֣ת (5159); אֲבוֹתָ֑י (1); וַיִּשְׁכַּב֙ (7901); עַל (5921); מִטָּת֔וֹ (4296); וַיַּסֵּ֥ב (5437); אֶת (853); פָּנָ֖יו (6440); וְלֹֽא (3808); אָ֥כַל (398); לָֽחֶם (3899)."
+    },
+    {
+      "id": "orig.1KI.21.5",
+      "verseNumber": 5,
+      "text": "וַתָּבֹ֥א אֵלָ֖יו אִיזֶ֣בֶל אִשְׁתּ֑וֹ וַתְּדַבֵּ֣ר אֵלָ֗יו מַה־זֶּה֙ רוּחֲךָ֣ סָרָ֔ה וְאֵינְךָ֖ אֹכֵ֥ל לָֽחֶם ׃ Lematy: וַתָּבֹ֥א (935); אֵלָ֖יו (413); אִיזֶ֣בֶל (348); אִשְׁתּ֑וֹ (802); וַתְּדַבֵּ֣ר (1696); אֵלָ֗יו (413); מַה (4100); זֶּה֙ (2088); רוּחֲךָ֣ (7307); סָרָ֔ה (5620); וְאֵינְךָ֖ (369); אֹכֵ֥ל (398); לָֽחֶם (3899)."
+    },
+    {
+      "id": "orig.1KI.21.6",
+      "verseNumber": 6,
+      "text": "וַיְדַבֵּ֣ר אֵלֶ֗יהָ כִּֽי־אֲ֠דַבֵּר אֶל־נָב֨וֹת הַיִּזְרְעֵאלִ֜י וָאֹ֣מַר ל֗וֹ תְּנָה־לִּ֤י אֶֽת־כַּרְמְךָ֙ בְּכֶ֔סֶף א֚וֹ אִם־חָפֵ֣ץ אַתָּ֔ה אֶתְּנָה־לְךָ֥ כֶ֖רֶם תַּחְתָּ֑יו וַיֹּ֕אמֶר לֹֽא־אֶתֵּ֥ן לְךָ֖ אֶת־כַּרְמִֽי ׃ Lematy: וַיְדַבֵּ֣ר (1696); אֵלֶ֗יהָ (413); כִּֽי (3588); אֲ֠דַבֵּר (1696); אֶל (413); נָב֨וֹת (5022); הַיִּזְרְעֵאלִ֜י (3158); וָאֹ֣מַר (559); ל֗וֹ (—); תְּנָה (5414); לִּ֤י (—); אֶֽת (853); כַּרְמְךָ֙ (3754); בְּכֶ֔סֶף (3701); א֚וֹ (176); אִם (518); חָפֵ֣ץ (2655); אַתָּ֔ה (859); אֶתְּנָה (5414); לְךָ֥ (—); כֶ֖רֶם (3754); תַּחְתָּ֑יו (8478); וַיֹּ֕אמֶר (559); לֹֽא (3808); אֶתֵּ֥ן (5414); לְךָ֖ (—); אֶת (853); כַּרְמִֽי (3754)."
+    },
+    {
+      "id": "orig.1KI.21.7",
+      "verseNumber": 7,
+      "text": "וַתֹּ֤אמֶר אֵלָיו֙ אִיזֶ֣בֶל אִשְׁתּ֔וֹ אַתָּ֕ה עַתָּ֛ה תַּעֲשֶׂ֥ה מְלוּכָ֖ה עַל־יִשְׂרָאֵ֑ל ק֤וּם אֱכָל־לֶ֨חֶם֙ וְיִטַ֣ב לִבֶּ֔ךָ אֲנִי֙ אֶתֵּ֣ן לְךָ֔ אֶת־כֶּ֖רֶם נָב֥וֹת הַיִּזְרְעֵאלִֽי ׃ Lematy: וַתֹּ֤אמֶר (559); אֵלָיו֙ (413); אִיזֶ֣בֶל (348); אִשְׁתּ֔וֹ (802); אַתָּ֕ה (859); עַתָּ֛ה (6258); תַּעֲשֶׂ֥ה (6213); מְלוּכָ֖ה (4410); עַל (5921); יִשְׂרָאֵ֑ל (3478); ק֤וּם (6965); אֱכָל (398); לֶ֨חֶם֙ (3899); וְיִטַ֣ב (3190); לִבֶּ֔ךָ (3820); אֲנִי֙ (589); אֶתֵּ֣ן (5414); לְךָ֔ (—); אֶת (853); כֶּ֖רֶם (3754); נָב֥וֹת (5022); הַיִּזְרְעֵאלִֽי (3158)."
+    },
+    {
+      "id": "orig.1KI.21.8",
+      "verseNumber": 8,
+      "text": "וַתִּכְתֹּ֤ב סְפָרִים֙ בְּשֵׁ֣ם אַחְאָ֔ב וַתַּחְתֹּ֖ם בְּחֹתָמ֑וֹ וַתִּשְׁלַ֣ח הספרים אֶל־הַזְקֵנִ֤ים וְאֶל־הַֽחֹרִים֙ אֲשֶׁ֣ר בְּעִיר֔וֹ הַיֹּשְׁבִ֖ים אֶת־נָבֽוֹת ׃ Lematy: וַתִּכְתֹּ֤ב (3789); סְפָרִים֙ (5612); בְּשֵׁ֣ם (8034); אַחְאָ֔ב (256); וַתַּחְתֹּ֖ם (2856); בְּחֹתָמ֑וֹ (2368); וַתִּשְׁלַ֣ח (7971); הספרים (5612); אֶל (413); הַזְקֵנִ֤ים (2205); וְאֶל (413); הַֽחֹרִים֙ (2715); אֲשֶׁ֣ר (834); בְּעִיר֔וֹ (5892); הַיֹּשְׁבִ֖ים (3427); אֶת (854); נָבֽוֹת (5022)."
+    },
+    {
+      "id": "orig.1KI.21.9",
+      "verseNumber": 9,
+      "text": "וַתִּכְתֹּ֥ב בַּסְּפָרִ֖ים לֵאמֹ֑ר קִֽרְאוּ־צ֔וֹם וְהוֹשִׁ֥יבוּ אֶת־נָב֖וֹת בְּרֹ֥אשׁ הָעָֽם ׃ Lematy: וַתִּכְתֹּ֥ב (3789); בַּסְּפָרִ֖ים (5612); לֵאמֹ֑ר (559); קִֽרְאוּ (7121); צ֔וֹם (6685); וְהוֹשִׁ֥יבוּ (3427); אֶת (853); נָב֖וֹת (5022); בְּרֹ֥אשׁ (7218); הָעָֽם (5971)."
+    },
+    {
+      "id": "orig.1KI.21.10",
+      "verseNumber": 10,
+      "text": "וְ֠הוֹשִׁיבוּ שְׁנַ֨יִם אֲנָשִׁ֥ים בְּנֵֽי־בְלִיַּעַל֮ נֶגְדּוֹ֒ וִיעִדֻ֣הוּ לֵאמֹ֔ר בֵּרַ֥כְתָּ אֱלֹהִ֖ים וָמֶ֑לֶךְ וְהוֹצִיאֻ֥הוּ וְסִקְלֻ֖הוּ וְיָמֹֽת ׃ Lematy: וְ֠הוֹשִׁיבוּ (3427); שְׁנַ֨יִם (8147); אֲנָשִׁ֥ים (376); בְּנֵֽי (1121); בְלִיַּעַל֮ (1100); נֶגְדּוֹ֒ (5048); וִיעִדֻ֣הוּ (5749); לֵאמֹ֔ר (559); בֵּרַ֥כְתָּ (1288); אֱלֹהִ֖ים (430); וָמֶ֑לֶךְ (4428); וְהוֹצִיאֻ֥הוּ (3318); וְסִקְלֻ֖הוּ (5619); וְיָמֹֽת (4191)."
+    },
+    {
+      "id": "orig.1KI.21.11",
+      "verseNumber": 11,
+      "text": "וַיַּעֲשׂוּ֩ אַנְשֵׁ֨י עִיר֜וֹ הַזְּקֵנִ֣ים וְהַחֹרִ֗ים אֲשֶׁ֤ר הַיֹּֽשְׁבִים֙ בְּעִיר֔וֹ כַּאֲשֶׁ֛ר שָׁלְחָ֥ה אֲלֵיהֶ֖ם אִיזָ֑בֶל כַּאֲשֶׁ֤ר כָּתוּב֙ בַּסְּפָרִ֔ים אֲשֶׁ֥ר שָׁלְחָ֖ה אֲלֵיהֶֽם ׃ Lematy: וַיַּעֲשׂוּ֩ (6213); אַנְשֵׁ֨י (376); עִיר֜וֹ (5892); הַזְּקֵנִ֣ים (2205); וְהַחֹרִ֗ים (2715); אֲשֶׁ֤ר (834); הַיֹּֽשְׁבִים֙ (3427); בְּעִיר֔וֹ (5892); כַּאֲשֶׁ֛ר (834); שָׁלְחָ֥ה (7971); אֲלֵיהֶ֖ם (413); אִיזָ֑בֶל (348); כַּאֲשֶׁ֤ר (834); כָּתוּב֙ (3789); בַּסְּפָרִ֔ים (5612); אֲשֶׁ֥ר (834); שָׁלְחָ֖ה (7971); אֲלֵיהֶֽם (413)."
+    },
+    {
+      "id": "orig.1KI.21.12",
+      "verseNumber": 12,
+      "text": "קָרְא֖וּ צ֑וֹם וְהֹשִׁ֥יבוּ אֶת־נָב֖וֹת בְּרֹ֥אשׁ הָעָֽם ׃ Lematy: קָרְא֖וּ (7121); צ֑וֹם (6685); וְהֹשִׁ֥יבוּ (3427); אֶת (853); נָב֖וֹת (5022); בְּרֹ֥אשׁ (7218); הָעָֽם (5971)."
+    },
+    {
+      "id": "orig.1KI.21.13",
+      "verseNumber": 13,
+      "text": "וַ֠יָּבֹאוּ שְׁנֵ֨י הָאֲנָשִׁ֥ים בְּנֵֽי־בְלִיַּעַל֮ וַיֵּשְׁב֣וּ נֶגְדּוֹ֒ וַיְעִדֻהוּ֩ אַנְשֵׁ֨י הַבְּלִיַּ֜עַל אֶת־נָב֗וֹת נֶ֤גֶד הָעָם֙ לֵאמֹ֔ר בֵּרַ֥ךְ נָב֛וֹת אֱלֹהִ֖ים וָמֶ֑לֶךְ וַיֹּצִאֻ֨הוּ֙ מִח֣וּץ לָעִ֔יר וַיִּסְקְלֻ֥הוּ בָאֲבָנִ֖ים וַיָּמֹֽת ׃ Lematy: וַ֠יָּבֹאוּ (935); שְׁנֵ֨י (8147); הָאֲנָשִׁ֥ים (376); בְּנֵֽי (1121); בְלִיַּעַל֮ (1100); וַיֵּשְׁב֣וּ (3427); נֶגְדּוֹ֒ (5048); וַיְעִדֻהוּ֩ (5749); אַנְשֵׁ֨י (376); הַבְּלִיַּ֜עַל (1100); אֶת (853); נָב֗וֹת (5022); נֶ֤גֶד (5048); הָעָם֙ (5971); לֵאמֹ֔ר (559); בֵּרַ֥ךְ (1288); נָב֛וֹת (5022); אֱלֹהִ֖ים (430); וָמֶ֑לֶךְ (4428); וַיֹּצִאֻ֨הוּ֙ (3318); מִח֣וּץ (2351); לָעִ֔יר (5892); וַיִּסְקְלֻ֥הוּ (5619); בָאֲבָנִ֖ים (68); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.1KI.21.14",
+      "verseNumber": 14,
+      "text": "וַֽיִּשְׁלְח֖וּ אֶל־אִיזֶ֣בֶל לֵאמֹ֑ר סֻקַּ֥ל נָב֖וֹת וַיָּמֹֽת ׃ Lematy: וַֽיִּשְׁלְח֖וּ (7971); אֶל (413); אִיזֶ֣בֶל (348); לֵאמֹ֑ר (559); סֻקַּ֥ל (5619); נָב֖וֹת (5022); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.1KI.21.15",
+      "verseNumber": 15,
+      "text": "וַֽיְהִי֙ כִּשְׁמֹ֣עַ אִיזֶ֔בֶל כִּֽי־סֻקַּ֥ל נָב֖וֹת וַיָּמֹ֑ת וַתֹּ֨אמֶר אִיזֶ֜בֶל אֶל־אַחְאָ֗ב ק֣וּם רֵ֞שׁ אֶת־כֶּ֣רֶם ׀ נָב֣וֹת הַיִּזְרְעֵאלִ֗י אֲשֶׁ֤ר מֵאֵן֙ לָתֶת־לְךָ֣ בְכֶ֔סֶף כִּ֣י אֵ֥ין נָב֛וֹת חַ֖י כִּי־מֵֽת ׃ Lematy: וַֽיְהִי֙ (1961); כִּשְׁמֹ֣עַ (8085); אִיזֶ֔בֶל (348); כִּֽי (3588); סֻקַּ֥ל (5619); נָב֖וֹת (5022); וַיָּמֹ֑ת (4191); וַתֹּ֨אמֶר (559); אִיזֶ֜בֶל (348); אֶל (413); אַחְאָ֗ב (256); ק֣וּם (6965); רֵ֞שׁ (3423); אֶת (853); כֶּ֣רֶם (3754); נָב֣וֹת (5022); הַיִּזְרְעֵאלִ֗י (3158); אֲשֶׁ֤ר (834); מֵאֵן֙ (3985); לָתֶת (5414); לְךָ֣ (—); בְכֶ֔סֶף (3701); כִּ֣י (3588); אֵ֥ין (369); נָב֛וֹת (5022); חַ֖י (2416); כִּי (3588); מֵֽת (4191)."
+    },
+    {
+      "id": "orig.1KI.21.16",
+      "verseNumber": 16,
+      "text": "וַיְהִ֛י כִּשְׁמֹ֥עַ אַחְאָ֖ב כִּ֣י מֵ֣ת נָב֑וֹת וַיָּ֣קָם אַחְאָ֗ב לָרֶ֛דֶת אֶל־כֶּ֛רֶם נָב֥וֹת הַיִּזְרְעֵאלִ֖י לְרִשְׁתּֽוֹ ׃ ס Lematy: וַיְהִ֛י (1961); כִּשְׁמֹ֥עַ (8085); אַחְאָ֖ב (256); כִּ֣י (3588); מֵ֣ת (4191); נָב֑וֹת (5022); וַיָּ֣קָם (6965); אַחְאָ֗ב (256); לָרֶ֛דֶת (3381); אֶל (413); כֶּ֛רֶם (3754); נָב֥וֹת (5022); הַיִּזְרְעֵאלִ֖י (3158); לְרִשְׁתּֽוֹ (3423)."
+    },
+    {
+      "id": "orig.1KI.21.17",
+      "verseNumber": 17,
+      "text": "וַיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־אֵלִיָּ֥הוּ הַתִּשְׁבִּ֖י לֵאמֹֽר ׃ Lematy: וַיְהִי֙ (1961); דְּבַר (1697); יְהוָ֔ה (3068); אֶל (413); אֵלִיָּ֥הוּ (452); הַתִּשְׁבִּ֖י (8664); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.1KI.21.18",
+      "verseNumber": 18,
+      "text": "ק֣וּם רֵ֗ד לִקְרַ֛את אַחְאָ֥ב מֶֽלֶךְ־יִשְׂרָאֵ֖ל אֲשֶׁ֣ר בְּשֹׁמְר֑וֹן הִנֵּה֙ בְּכֶ֣רֶם נָב֔וֹת אֲשֶׁר־יָ֥רַד שָׁ֖ם לְרִשְׁתּֽוֹ ׃ Lematy: ק֣וּם (6965); רֵ֗ד (3381); לִקְרַ֛את (7125); אַחְאָ֥ב (256); מֶֽלֶךְ (4428); יִשְׂרָאֵ֖ל (3478); אֲשֶׁ֣ר (834); בְּשֹׁמְר֑וֹן (8111); הִנֵּה֙ (2009); בְּכֶ֣רֶם (3754); נָב֔וֹת (5022); אֲשֶׁר (834); יָ֥רַד (3381); שָׁ֖ם (8033); לְרִשְׁתּֽוֹ (3423)."
+    },
+    {
+      "id": "orig.1KI.21.19",
+      "verseNumber": 19,
+      "text": "וְדִבַּרְתָּ֨ אֵלָ֜יו לֵאמֹ֗ר כֹּ֚ה אָמַ֣ר יְהוָ֔ה הֲרָצַ֖חְתָּ וְגַם־יָרָ֑שְׁתָּ וְדִבַּרְתָּ֨ אֵלָ֜יו לֵאמֹ֗ר כֹּ֚ה אָמַ֣ר יְהוָ֔ה בִּמְק֗וֹם אֲשֶׁ֨ר לָקְק֤וּ הַכְּלָבִים֙ אֶת־דַּ֣ם נָב֔וֹת יָלֹ֧קּוּ הַכְּלָבִ֛ים אֶת־דָּמְךָ֖ גַּם־אָֽתָּה ׃ Lematy: וְדִבַּרְתָּ֨ (1696); אֵלָ֜יו (413); לֵאמֹ֗ר (559); כֹּ֚ה (3541); אָמַ֣ר (559); יְהוָ֔ה (3068); הֲרָצַ֖חְתָּ (7523); וְגַם (1571); יָרָ֑שְׁתָּ (3423); וְדִבַּרְתָּ֨ (1696); אֵלָ֜יו (413); לֵאמֹ֗ר (559); כֹּ֚ה (3541); אָמַ֣ר (559); יְהוָ֔ה (3068); בִּמְק֗וֹם (4725); אֲשֶׁ֨ר (834); לָקְק֤וּ (3952); הַכְּלָבִים֙ (3611); אֶת (853); דַּ֣ם (1818); נָב֔וֹת (5022); יָלֹ֧קּוּ (3952); הַכְּלָבִ֛ים (3611); אֶת (853); דָּמְךָ֖ (1818); גַּם (1571); אָֽתָּה (859)."
+    },
+    {
+      "id": "orig.1KI.21.20",
+      "verseNumber": 20,
+      "text": "וַיֹּ֤אמֶר אַחְאָב֙ אֶל־אֵ֣לִיָּ֔הוּ הַֽמְצָאתַ֖נִי אֹיְבִ֑י וַיֹּ֣אמֶר מָצָ֔אתִי יַ֚עַן הִתְמַכֶּרְךָ֔ לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֥י יְהוָֽה ׃ Lematy: וַיֹּ֤אמֶר (559); אַחְאָב֙ (256); אֶל (413); אֵ֣לִיָּ֔הוּ (452); הַֽמְצָאתַ֖נִי (4672); אֹיְבִ֑י (341); וַיֹּ֣אמֶר (559); מָצָ֔אתִי (4672); יַ֚עַן (3282); הִתְמַכֶּרְךָ֔ (4376); לַעֲשׂ֥וֹת (6213); הָרַ֖ע (7451); בְּעֵינֵ֥י (5869); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1KI.21.21",
+      "verseNumber": 21,
+      "text": "הִנְנִ֨י מבי אֵלֶ֨יךָ֙ רָעָ֔ה וּבִעַרְתִּ֖י אַחֲרֶ֑יךָ וְהִכְרַתִּ֤י לְאַחְאָב֙ מַשְׁתִּ֣ין בְּקִ֔יר וְעָצ֥וּר וְעָז֖וּב בְּיִשְׂרָאֵֽל ׃ Lematy: הִנְנִ֨י (2005); מבי (935); אֵלֶ֨יךָ֙ (413); רָעָ֔ה (7451); וּבִעַרְתִּ֖י (1197); אַחֲרֶ֑יךָ (310); וְהִכְרַתִּ֤י (3772); לְאַחְאָב֙ (256); מַשְׁתִּ֣ין (8366); בְּקִ֔יר (7023); וְעָצ֥וּר (6113); וְעָז֖וּב (5800); בְּיִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1KI.21.22",
+      "verseNumber": 22,
+      "text": "וְנָתַתִּ֣י אֶת־בֵּיתְךָ֗ כְּבֵית֙ יָרָבְעָ֣ם בֶּן־נְבָ֔ט וּכְבֵ֖ית בַּעְשָׁ֣א בֶן־אֲחִיָּ֑ה אֶל־הַכַּ֨עַס֙ אֲשֶׁ֣ר הִכְעַ֔סְתָּ וַֽתַּחֲטִ֖א אֶת־יִשְׂרָאֵֽל ׃ Lematy: וְנָתַתִּ֣י (5414); אֶת (853); בֵּיתְךָ֗ (1004); כְּבֵית֙ (1004); יָרָבְעָ֣ם (3379); בֶּן (1121); נְבָ֔ט (5028); וּכְבֵ֖ית (1004); בַּעְשָׁ֣א (1201); בֶן (1121); אֲחִיָּ֑ה (281); אֶל (413); הַכַּ֨עַס֙ (3708); אֲשֶׁ֣ר (834); הִכְעַ֔סְתָּ (3707); וַֽתַּחֲטִ֖א (2398); אֶת (853); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1KI.21.23",
+      "verseNumber": 23,
+      "text": "וְגַ֨ם־לְאִיזֶ֔בֶל דִּבֶּ֥ר יְהוָ֖ה לֵאמֹ֑ר הַכְּלָבִ֛ים יֹאכְל֥וּ אֶת־אִיזֶ֖בֶל בְּחֵ֥ל יִזְרְעֶֽאל ׃ Lematy: וְגַ֨ם (1571); לְאִיזֶ֔בֶל (348); דִּבֶּ֥ר (1696); יְהוָ֖ה (3068); לֵאמֹ֑ר (559); הַכְּלָבִ֛ים (3611); יֹאכְל֥וּ (398); אֶת (853); אִיזֶ֖בֶל (348); בְּחֵ֥ל (2426); יִזְרְעֶֽאל (3157)."
+    },
+    {
+      "id": "orig.1KI.21.24",
+      "verseNumber": 24,
+      "text": "הַמֵּ֤ת לְאַחְאָב֙ בָּעִ֔יר יֹאכְל֖וּ הַכְּלָבִ֑ים וְהַמֵּת֙ בַּשָּׂדֶ֔ה יֹאכְל֖וּ ע֥וֹף הַשָּׁמָֽיִם ׃ Lematy: הַמֵּ֤ת (4191); לְאַחְאָב֙ (256); בָּעִ֔יר (5892); יֹאכְל֖וּ (398); הַכְּלָבִ֑ים (3611); וְהַמֵּת֙ (4191); בַּשָּׂדֶ֔ה (7704); יֹאכְל֖וּ (398); ע֥וֹף (5775); הַשָּׁמָֽיִם (8064)."
+    },
+    {
+      "id": "orig.1KI.21.25",
+      "verseNumber": 25,
+      "text": "רַ֚ק לֹֽא־הָיָ֣ה כְאַחְאָ֔ב אֲשֶׁ֣ר הִתְמַכֵּ֔ר לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה אֲשֶׁר־הֵסַ֥תָּה אֹת֖וֹ אִיזֶ֥בֶל אִשְׁתּֽוֹ ׃ Lematy: רַ֚ק (7535); לֹֽא (3808); הָיָ֣ה (1961); כְאַחְאָ֔ב (256); אֲשֶׁ֣ר (834); הִתְמַכֵּ֔ר (4376); לַעֲשׂ֥וֹת (6213); הָרַ֖ע (7451); בְּעֵינֵ֣י (5869); יְהוָ֑ה (3068); אֲשֶׁר (834); הֵסַ֥תָּה (5496); אֹת֖וֹ (853); אִיזֶ֥בֶל (348); אִשְׁתּֽוֹ (802)."
+    },
+    {
+      "id": "orig.1KI.21.26",
+      "verseNumber": 26,
+      "text": "וַיַּתְעֵ֣ב מְאֹ֔ד לָלֶ֖כֶת אַחֲרֵ֣י הַגִּלֻּלִ֑ים כְּכֹל֙ אֲשֶׁ֣ר עָשׂ֣וּ הָאֱמֹרִ֔י אֲשֶׁר֙ הוֹרִ֣ישׁ יְהוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל ׃ ס Lematy: וַיַּתְעֵ֣ב (8581); מְאֹ֔ד (3966); לָלֶ֖כֶת (3212); אַחֲרֵ֣י (310); הַגִּלֻּלִ֑ים (1544); כְּכֹל֙ (3605); אֲשֶׁ֣ר (834); עָשׂ֣וּ (6213); הָאֱמֹרִ֔י (567); אֲשֶׁר֙ (834); הוֹרִ֣ישׁ (3423); יְהוָ֔ה (3068); מִפְּנֵ֖י (6440); בְּנֵ֥י (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1KI.21.27",
+      "verseNumber": 27,
+      "text": "וַיְהִי֩ כִשְׁמֹ֨עַ אַחְאָ֜ב אֶת־הַדְּבָרִ֤ים הָאֵ֨לֶּה֙ וַיִּקְרַ֣ע בְּגָדָ֔יו וַיָּֽשֶׂם־שַׂ֥ק עַל־בְּשָׂר֖וֹ וַיָּצ֑וֹם וַיִּשְׁכַּ֣ב בַּשָּׂ֔ק וַיְהַלֵּ֖ךְ אַֽט ׃ ס Lematy: וַיְהִי֩ (1961); כִשְׁמֹ֨עַ (8085); אַחְאָ֜ב (256); אֶת (853); הַדְּבָרִ֤ים (1697); הָאֵ֨לֶּה֙ (428); וַיִּקְרַ֣ע (7167); בְּגָדָ֔יו (899); וַיָּֽשֶׂם (7760); שַׂ֥ק (8242); עַל (5921); בְּשָׂר֖וֹ (1320); וַיָּצ֑וֹם (6684); וַיִּשְׁכַּ֣ב (7901); בַּשָּׂ֔ק (8242); וַיְהַלֵּ֖ךְ (1980); אַֽט (328)."
+    },
+    {
+      "id": "orig.1KI.21.28",
+      "verseNumber": 28,
+      "text": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־אֵלִיָּ֥הוּ הַתִּשְׁבִּ֖י לֵאמֹֽר ׃ Lematy: וַֽיְהִי֙ (1961); דְּבַר (1697); יְהוָ֔ה (3068); אֶל (413); אֵלִיָּ֥הוּ (452); הַתִּשְׁבִּ֖י (8664); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.1KI.21.29",
+      "verseNumber": 29,
+      "text": "הֲֽרָאִ֔יתָ כִּֽי־נִכְנַ֥ע אַחְאָ֖ב מִלְּפָנָ֑י יַ֜עַן כִּֽי־נִכְנַ֣ע מִפָּנַ֗י לֹֽא־אבי הָֽרָעָה֙ בְּיָמָ֔יו בִּימֵ֣י בְנ֔וֹ אָבִ֥יא הָרָעָ֖ה עַל־בֵּיתֽוֹ ׃ Lematy: הֲֽרָאִ֔יתָ (7200); כִּֽי (3588); נִכְנַ֥ע (3665); אַחְאָ֖ב (256); מִלְּפָנָ֑י (6440); יַ֜עַן (3282); כִּֽי (3588); נִכְנַ֣ע (3665); מִפָּנַ֗י (6440); לֹֽא (3808); אבי (935); הָֽרָעָה֙ (7451); בְּיָמָ֔יו (3117); בִּימֵ֣י (3117); בְנ֔וֹ (1121); אָבִ֥יא (935); הָרָעָ֖ה (7451); עַל (5921); בֵּיתֽוֹ (1004)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1KI.21",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: winnica Nabota obok pałacu Achaba → prośba o ogród warzywny, lepsza winnica albo srebro → odmowa ze względu na dziedzictwo ojców → Achab ponury i rozgniewany, łóżko i odwrócona twarz → Izebel pyta o ponurego ducha → powtórzona rozmowa → „Czy ty teraz sprawujesz władzę królewską?” → listy w imieniu Achaba i pieczęć → post i Nabot na czele ludu → dwóch synów niegodziwości i świadectwo o złorzeczeniu Bogu i królowi → wykonanie listów, ukamienowanie poza miastem → wiadomość do Izebel i wzięcie winnicy w posiadanie → słowo PANA do Eliasza Tiszbity → „Czy zamordowałeś i jeszcze wziąłeś w posiadanie?” → psy liżące krew Nabota i Achaba → „Czy mnie znalazłeś, mój wrogu?” → zaprzedanie się złu, wymiotenie i wytępienie mężczyzn domu Achaba → dom Jeroboama i Baszy, gniew i grzech Izraela → psy jedzące Izebel przy murze Jezreelu → psy i ptactwo niebios → nikt jak Achab, podżegany przez Izebel → bożki jak Amoryci → rozdarte szaty, wór, post i ciche chodzenie → ukorzenie Achaba i nieszczęście odłożone na dni syna.\n- כֶּרֶם הָיָה לְנָבוֹת הַיִּזְרְעֵאלִי i אֵצֶל הֵיכַל אַחְאָב (werset pierwszy) oddano „Nabot Jezreelita miał winnicę” i „obok pałacu Achaba” — karta decyzji.\n- תְּנָה־לִּי אֶת־כַּרְמְךָ וִיהִי־לִי לְגַן־יָרָק i כֶּסֶף מְחִיר זֶה (werset drugi) oddano „Daj mi swoją winnicę, aby była dla mnie ogrodem warzywnym” i „srebro jako jej cenę” — karty decyzji.\n- חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ (werset trzeci) oddano „Dalekie niech mi będzie od PANA, abym oddał ci dziedzictwo moich ojców” — karta decyzji.\n- סַר וְזָעֵף i וַיִּשְׁכַּב עַל־מִטָּתוֹ וַיַּסֵּב אֶת־פָּנָיו (werset czwarty) oddano „ponury i rozgniewany” oraz „Położył się na łóżku, odwrócił twarz” — karty decyzji.\n- מַה־זֶּה רוּחֲךָ סָרָה (werset piąty) oddano „Dlaczego twój duch jest ponury” — karta decyzji.\n- Werset szósty powtarza rozmowę z Nabotem w skrócie Achaba, z אִם־חָפֵץ אַתָּה, „jeśli chcesz” — karta decyzji.\n- אַתָּה עַתָּה תַּעֲשֶׂה מְלוּכָה עַל־יִשְׂרָאֵל i וְיִטַב לִבֶּךָ (werset siódmy) oddano „Czy ty teraz sprawujesz władzę królewską nad Izraelem?” i „niech twoje serce będzie wesołe” — karty decyzji.\n- Ketiw/qere w wersecie ósmym: ketiw הספרים, qere סְפָרִים („listy”); Przekład za qere — karta decyzji. וַתִּכְתֹּב סְפָרִים בְּשֵׁם אַחְאָב וַתַּחְתֹּם בְּחֹתָמוֹ oddano listy w imieniu Achaba zapieczętowane jego pieczęcią — karta decyzji.\n- קִרְאוּ־צוֹם וְהוֹשִׁיבוּ אֶת־נָבוֹת בְּרֹאשׁ הָעָם (werset dziewiąty) oddano „Ogłoście post i posadźcie Nabota na czele ludu” — karta decyzji.\n- שְׁנַיִם אֲנָשִׁים בְּנֵי־בְלִיַּעַל i בֵּרַכְתָּ אֱלֹהִים וָמֶלֶךְ (werset dziesiąty) oddano „dwóch mężów, synów niegodziwości” i „Złorzeczyłeś Bogu i królowi” — karty decyzji.\n- Wersety jedenasty i dwunasty powtarzają wykonanie listów: starsi i dostojnicy czynią według pisma, post i Nabot na czele ludu — karta decyzji.\n- וַיְעִדֻהוּ אַנְשֵׁי הַבְּלִיַּעַל אֶת־נָבוֹת נֶגֶד הָעָם i וַיֹּצִאֻהוּ מִחוּץ לָעִיר וַיִּסְקְלֻהוּ בָאֲבָנִים (werset trzynasty) oddano świadectwo przed ludem i ukamienowanie poza miastem — karty decyzji.\n- סֻקַּל נָבוֹת וַיָּמֹת (werset czternasty) oddano „Nabot został ukamienowany i umarł” — karta decyzji.\n- קוּם רֵשׁ אֶת־כֶּרֶם נָבוֹת i אֵין נָבוֹת חַי כִּי־מֵת (werset piętnasty) oddano „Wstań, weź w posiadanie winnicę Nabota” i „Nabot nie żyje, lecz umarł” — karty decyzji.\n- וַיָּקָם אַחְאָב לָרֶדֶת אֶל־כֶּרֶם נָבוֹת לְרִשְׁתּוֹ (werset szesnasty) oddano „wstał, aby zejść do winnicy Nabota i wziąć ją w posiadanie” — karta decyzji.\n- וַיְהִי דְבַר־יְהוָה אֶל־אֵלִיָּהוּ הַתִּשְׁבִּי (werset siedemnasty) oddano „Słowo PANA doszło do Eliasza Tiszbity” — karta decyzji.\n- קוּם רֵד לִקְרַאת אַחְאָב i הִנֵּה בְכֶרֶם נָבוֹת אֲשֶׁר־יָרַד שָׁם לְרִשְׁתּוֹ (werset osiemnasty) oddano „Wstań, zejdź naprzeciw Achaba” i „oto jest w winnicy Nabota” — karta decyzji.\n- הֲרָצַחְתָּ וְגַם־יָרַשְׁתָּ i בִּמְקוֹם אֲשֶׁר לָקְקוּ הַכְּלָבִים אֶת־דַּם נָבוֹת יָלֹקּוּ הַכְּלָבִים אֶת־דָּמְךָ גַּם־אָתָּה (werset dziewiętnasty) oddano „Czy zamordowałeś i jeszcze wziąłeś w posiadanie?” i psy liżące krew — karty decyzji.\n- הַמְצָאתַנִי אֹיְבִי i יַעַן הִתְמַכֶּרְךָ לַעֲשׂוֹת הָרַע בְּעֵינֵי יְהוָה (werset dwudziesty) oddano „Czy mnie znalazłeś, mój wrogu?” i „zaprzedałeś się czynieniu tego, co złe w oczach PANA” — karty decyzji.\n- Ketiw/qere w wersecie dwudziestym pierwszym: ketiw מבי, qere מֵבִיא („sprowadzę”); Przekład za qere — karta decyzji. וּבִעַרְתִּי אַחֲרֶיךָ i מַשְׁתִּין בְּקִיר וְעָצוּר וְעָזוּב oddano „wymiotę po tobie” i „każdego mężczyznę, związanego i wolnego” — karty decyzji.\n- אֶל־הַכַּעַס אֲשֶׁר הִכְעַסְתָּ וַתַּחֲטִא אֶת־יִשְׂרָאֵל (werset dwudziesty drugi) oddano „z powodu gniewu, którym Mnie rozgniewałeś i przywiodłeś Izraela do grzechu” — karta decyzji.\n- הַכְּלָבִים יֹאכְלוּ אֶת־אִיזֶבֶל בְּחֵל יִזְרְעֶאל (werset dwudziesty trzeci) oddano „Psy będą jeść Izebel przy murze Jezreelu” — karta decyzji.\n- הַמֵּת לְאַחְאָב בָּעִיר יֹאכְלוּ הַכְּלָבִים i עוֹף הַשָּׁמָיִם (werset dwudziesty czwarty) oddano psy w mieście i ptactwo niebios na polu — karta decyzji.\n- רַק לֹא־הָיָה כְאַחְאָב i אֲשֶׁר־הֵסַתָּה אֹתוֹ אִיזֶבֶל אִשְׁתּוֹ (werset dwudziesty piąty) oddano „Tylko nie było nikogo jak Achab” i „którego podżegała Izebel, jego żona” — karty decyzji.\n- וַיַּתְעֵב מְאֹד לָלֶכֶת אַחֲרֵי הַגִּלֻּלִים i הָאֱמֹרִי אֲשֶׁר הוֹרִישׁ יְהוָה (werset dwudziesty szósty) oddano „Postępował bardzo obrzydliwie, chodząc za bożkami” i Amorytów wypędzonych przez PANA — karty decyzji.\n- וַיִּקְרַע בְּגָדָיו וַיָּשֶׂם־שַׂק עַל־בְּשָׂרוֹ וַיָּצוֹם i וַיְהַלֵּךְ אַט (werset dwudziesty siódmy) oddano rozdarte szaty, wór, post i ciche chodzenie — karty decyzji.\n- Werset dwudziesty ósmy powtarza formułę słowa PANA do Eliasza Tiszbity — karta decyzji.\n- Ketiw/qere w wersecie dwudziestym dziewiątym: ketiw אבי, qere אָבִיא („sprowadzę”); Przekład za qere — karta decyzji. הֲרָאִיתָ כִּי־נִכְנַע אַחְאָב מִלְּפָנָי oddano „Czy widziałeś, że Achab ukorzył się przede Mną?” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n\n### YELLOW 1 — Winnica obok pałacu (werset pierwszy)\nPropozycja: „Po tych wydarzeniach Nabot Jezreelita miał winnicę w Jezreelu, obok pałacu Achaba, króla Samarii” (rekomenduję). Alternatywa: „obok świątyni Achaba”. Uzasadnienie: כֶּרֶם הָיָה לְנָבוֹת הַיִּזְרְעֵאלִי אֲשֶׁר בְּיִזְרְעֶאל אֵצֶל הֵיכַל אַחְאָב מֶלֶךְ שֹׁמְרוֹן; הֵיכַל tu pałac królewski. Status: YELLOW.\n\n### YELLOW 2 — Ogród warzywny (werset drugi)\nPropozycja: „Daj mi swoją winnicę, aby była dla mnie ogrodem warzywnym, bo jest blisko mojego domu” (rekomenduję). Alternatywa: „Oddaj mi winnicę na ogród jarzyn”. Uzasadnienie: תְּנָה־לִּי אֶת־כַּרְמְךָ וִיהִי־לִי לְגַן־יָרָק כִּי הוּא קָרוֹב אֵצֶל בֵּיתִי. Status: YELLOW.\n\n### YELLOW 3 — Lepsza winnica albo srebro (werset drugi)\nPropozycja: „dam ci za nią lepszą winnicę, a jeśli wydaje ci się to dobre, dam ci srebro jako jej cenę” (rekomenduję). Alternatywa: „dam ci lepszą winnicę albo zapłacę srebrem”. Uzasadnienie: וְאֶתְּנָה לְךָ תַּחְתָּיו כֶּרֶם טוֹב מִמֶּנּוּ אִם טוֹב בְּעֵינֶיךָ אֶתְּנָה־לְךָ כֶסֶף מְחִיר זֶה. Status: YELLOW.\n\n### YELLOW 4 — Dalekie niech mi będzie od PANA (werset trzeci)\nPropozycja: „Dalekie niech mi będzie od PANA, abym oddał ci dziedzictwo moich ojców” (rekomenduję). Alternatywa: „Niech PAN mnie strzeże, bym nie oddał dziedzictwa ojców”. Uzasadnienie: חָלִילָה לִּי מֵיהוָה מִתִּתִּי אֶת־נַחֲלַת אֲבֹתַי לָךְ. Status: YELLOW.\n\n### YELLOW 5 — Ponury i rozgniewany w domu (werset czwarty)\nPropozycja: „Achab przyszedł do swojego domu ponury i rozgniewany z powodu słowa, które rzekł do niego Nabot” (rekomenduję). Alternatywa: „Achab wrócił do domu przygnębiony i zły”. Uzasadnienie: וַיָּבֹא אַחְאָב אֶל־בֵּיתוֹ סַר וְזָעֵף עַל־הַדָּבָר אֲשֶׁר־דִּבֶּר אֵלָיו נָבוֹת. Status: YELLOW.\n\n### YELLOW 6 — Łóżko, twarz i chleb (werset czwarty)\nPropozycja: „Położył się na łóżku, odwrócił twarz i nie jadł chleba” (rekomenduję). Alternatywa: „Położył się, odwrócił się twarzą i nie jadł”. Uzasadnienie: וַיִּשְׁכַּב עַל־מִטָּתוֹ וַיַּסֵּב אֶת־פָּנָיו וְלֹא־אָכַל לָחֶם. Status: YELLOW.\n\n### YELLOW 7 — Ponury duch (werset piąty)\nPropozycja: „Dlaczego twój duch jest ponury i nie jesz chleba?” (rekomenduję). Alternatywa: „Czemu jesteś przygnębiony i nie jesz?”. Uzasadnienie: מַה־זֶּה רוּחֲךָ סָרָה וְאֵינְךָ אֹכֵל לָחֶם. Status: YELLOW.\n\n### YELLOW 8 — Rozmowa powtórzona Izebel (werset szósty)\nPropozycja: „Daj mi swoją winnicę za srebro, albo jeśli chcesz, dam ci winnicę za nią. A on rzekł: Nie oddam ci mojej winnicy” (rekomenduję). Alternatywa: „Sprzedaj mi winnicę albo przyjmij inną; odmówił”. Uzasadnienie: תְּנָה־לִּי אֶת־כַּרְמְךָ בְּכֶסֶף אוֹ אִם־חָפֵץ אַתָּה אֶתְּנָה־לְךָ כֶּרֶם תַּחְתָּיו וַיֹּאמֶר לֹא־אֶתֵּן לְךָ אֶת־כַּרְמִי. Status: YELLOW.\n\n### YELLOW 9 — Czy ty sprawujesz władzę królewską (werset siódmy)\nPropozycja: „Czy ty teraz sprawujesz władzę królewską nad Izraelem?” (rekomenduję). Alternatywa: „To ty teraz jesteś królem nad Izraelem?”. Uzasadnienie: אַתָּה עַתָּה תַּעֲשֶׂה מְלוּכָה עַל־יִשְׂרָאֵל. Status: YELLOW.\n\n### YELLOW 10 — Wesołe serce (werset siódmy)\nPropozycja: „Wstań, jedz chleb i niech twoje serce będzie wesołe; ja dam ci winnicę Nabota Jezreelity” (rekomenduję). Alternatywa: „Wstań, jedz i bądź dobrej myśli; ja dam ci winnicę”. Uzasadnienie: קוּם אֱכָל־לֶחֶם וְיִטַב לִבֶּךָ אֲנִי אֶתֵּן לְךָ אֶת־כֶּרֶם נָבוֹת הַיִּזְרְעֵאלִי. Status: YELLOW.\n\n### YELLOW 11 — Ketiw/qere הספרים / סְפָרִים (werset ósmy)\nPropozycja: „za qere „posłała listy do starszych i dostojników”” (rekomenduję). Alternatywa: „za ketiw „posłała te listy” z rodzajnikiem”. Uzasadnienie: ketiw הספרים, qere סְפָרִים; וַתִּשְׁלַח סְפָרִים אֶל־הַזְקֵנִים וְאֶל־הַחֹרִים; Przekład za qere. Status: YELLOW.\n\n### YELLOW 12 — Listy i pieczęć Achaba (werset ósmy)\nPropozycja: „Napisała listy w imieniu Achaba, zapieczętowała je jego pieczęcią” (rekomenduję). Alternatywa: „Napisała listy w imieniu Achaba i opieczętowała jego pieczęcią”. Uzasadnienie: וַתִּכְתֹּב סְפָרִים בְּשֵׁם אַחְאָב וַתַּחְתֹּם בְּחֹתָמוֹ. Status: YELLOW.\n\n### YELLOW 13 — Post i czele ludu (werset dziewiąty)\nPropozycja: „Ogłoście post i posadźcie Nabota na czele ludu” (rekomenduję). Alternatywa: „Ogłoście post i postawcie Nabota na przedzie ludu”. Uzasadnienie: קִרְאוּ־צוֹם וְהוֹשִׁיבוּ אֶת־נָבוֹת בְּרֹאשׁ הָעָם. Status: YELLOW.\n\n### YELLOW 14 — Synowie niegodziwości (werset dziesiąty)\nPropozycja: „Posadźcie naprzeciw niego dwóch mężów, synów niegodziwości” (rekomenduję). Alternatywa: „Postawcie przeciw niemu dwóch nikczemników”. Uzasadnienie: וְהוֹשִׁיבוּ שְׁנַיִם אֲנָשִׁים בְּנֵי־בְלִיַּעַל נֶגְדּוֹ. Status: YELLOW.\n\n### YELLOW 15 — Złorzeczyłeś Bogu i królowi (werset dziesiąty)\nPropozycja: „Złorzeczyłeś Bogu i królowi. Potem wyprowadźcie go i ukamienujcie, aby umarł” (rekomenduję). Alternatywa: „Przekląłeś Boga i króla”. Uzasadnienie: בֵּרַכְתָּ אֱלֹהִים וָמֶלֶךְ וְהוֹצִיאֻהוּ וְסִקְלֻהוּ וְיָמֹת; בֵּרַךְ dosłownie „błogosławił” jako eufemizm złorzeczenia. Status: YELLOW.\n\n### YELLOW 16 — Wykonanie listów (werset jedenasty)\nPropozycja: „uczynili tak, jak posłała do nich Izebel, jak było napisane w listach” (rekomenduję). Alternatywa: „postąpili według listów Izebel”. Uzasadnienie: וַיַּעֲשׂוּ אַנְשֵׁי עִירוֹ הַזְּקֵנִים וְהַחֹרִים כַּאֲשֶׁר שָׁלְחָה אֲלֵיהֶם אִיזָבֶל כַּאֲשֶׁר כָּתוּב בַּסְּפָרִים. Status: YELLOW.\n\n### YELLOW 17 — Post wykonany (werset dwunasty)\nPropozycja: „Ogłosili post i posadzili Nabota na czele ludu” (rekomenduję). Alternatywa: „Ogłosili post i postawili Nabota na przedzie”. Uzasadnienie: קָרְאוּ צוֹם וְהֹשִׁיבוּ אֶת־נָבוֹת בְּרֹאשׁ הָעָם. Status: YELLOW.\n\n### YELLOW 18 — Świadectwo przed ludem (werset trzynasty)\nPropozycja: „świadczyli przeciw Nabotowi przed ludem, mówiąc: Nabot złorzeczył Bogu i królowi” (rekomenduję). Alternatywa: „zeznawali przeciw Nabotowi wobec ludu”. Uzasadnienie: וַיְעִדֻהוּ אַנְשֵׁי הַבְּלִיַּעַל אֶת־נָבוֹת נֶגֶד הָעָם לֵאמֹר בֵּרַךְ נָבוֹת אֱלֹהִים וָמֶלֶךְ. Status: YELLOW.\n\n### YELLOW 19 — Ukamienowanie poza miastem (werset trzynasty)\nPropozycja: „Wyprowadzili go poza miasto, ukamienowali kamieniami i umarł” (rekomenduję). Alternatywa: „Wyprowadzili go za miasto i ukamienowali”. Uzasadnienie: וַיֹּצִאֻהוּ מִחוּץ לָעִיר וַיִּסְקְלֻהוּ בָאֲבָנִים וַיָּמֹת. Status: YELLOW.\n\n### YELLOW 20 — Wiadomość do Izebel (werset czternasty)\nPropozycja: „Posłali do Izebel, mówiąc: Nabot został ukamienowany i umarł” (rekomenduję). Alternatywa: „Dali znać Izebel: Nabot ukamienowany, nie żyje”. Uzasadnienie: וַיִּשְׁלְחוּ אֶל־אִיזֶבֶל לֵאמֹר סֻקַּל נָבוֹת וַיָּמֹת. Status: YELLOW.\n\n### YELLOW 21 — Weź w posiadanie winnicę (werset piętnasty)\nPropozycja: „Wstań, weź w posiadanie winnicę Nabota Jezreelity, który odmówił oddania ci jej za srebro” (rekomenduję). Alternatywa: „Wstań i obejmij winnicę Nabota”. Uzasadnienie: קוּם רֵשׁ אֶת־כֶּרֶם נָבוֹת הַיִּזְרְעֵאלִי אֲשֶׁר מֵאֵן לָתֶת־לְךָ בְּכֶסֶף. Status: YELLOW.\n\n### YELLOW 22 — Nabot nie żyje, lecz umarł (werset piętnasty)\nPropozycja: „bo Nabot nie żyje, lecz umarł” (rekomenduję). Alternatywa: „bo Nabot już nie żyje”. Uzasadnienie: כִּי אֵין נָבוֹת חַי כִּי־מֵת. Status: YELLOW.\n\n### YELLOW 23 — Achab schodzi do winnicy (werset szesnasty)\nPropozycja: „wstał, aby zejść do winnicy Nabota Jezreelity i wziąć ją w posiadanie” (rekomenduję). Alternatywa: „poszedł objąć winnicę Nabota”. Uzasadnienie: וַיָּקָם אַחְאָב לָרֶדֶת אֶל־כֶּרֶם נָבוֹת הַיִּזְרְעֵאלִי לְרִשְׁתּוֹ. Status: YELLOW.\n\n### YELLOW 24 — Słowo PANA do Eliasza Tiszbity (werset siedemnasty)\nPropozycja: „Słowo PANA doszło do Eliasza Tiszbity, mówiąc” (rekomenduję). Alternatywa: „PAN przemówił do Eliasza Tiszbity”. Uzasadnienie: וַיְהִי דְבַר־יְהוָה אֶל־אֵלִיָּהוּ הַתִּשְׁבִּי לֵאמֹר. Status: YELLOW.\n\n### YELLOW 25 — Zejdź naprzeciw Achaba (werset osiemnasty)\nPropozycja: „Wstań, zejdź naprzeciw Achaba, króla Izraela, który jest w Samarii; oto jest w winnicy Nabota” (rekomenduję). Alternatywa: „Idź na spotkanie Achaba; jest w winnicy Nabota”. Uzasadnienie: קוּם רֵד לִקְרַאת אַחְאָב מֶלֶךְ־יִשְׂרָאֵל אֲשֶׁר בְּשֹׁמְרוֹן הִנֵּה בְכֶרֶם נָבוֹת. Status: YELLOW.\n\n### YELLOW 26 — Zamordowałeś i wziąłeś w posiadanie (werset dziewiętnasty)\nPropozycja: „Czy zamordowałeś i jeszcze wziąłeś w posiadanie?” (rekomenduję). Alternatywa: „Zabiłeś i jeszcze zagrabiłeś?”. Uzasadnienie: הֲרָצַחְתָּ וְגַם־יָרַשְׁתָּ. Status: YELLOW.\n\n### YELLOW 27 — Psy liżące krew (werset dziewiętnasty)\nPropozycja: „W miejscu, gdzie psy lizały krew Nabota, psy będą lizać twoją krew, także twoją” (rekomenduję). Alternatywa: „Gdzie psy lizały krew Nabota, tam będą lizać twoją”. Uzasadnienie: בִּמְקוֹם אֲשֶׁר לָקְקוּ הַכְּלָבִים אֶת־דַּם נָבוֹת יָלֹקּוּ הַכְּלָבִים אֶת־דָּמְךָ גַּם־אָתָּה. Status: YELLOW.\n\n### YELLOW 28 — Czy mnie znalazłeś, mój wrogu (werset dwudziesty)\nPropozycja: „Czy mnie znalazłeś, mój wrogu? Rzekł: Znalazłem” (rekomenduję). Alternatywa: „Znalazłeś mnie, mój wrogu? Znalazłem cię”. Uzasadnienie: הַמְצָאתַנִי אֹיְבִי וַיֹּאמֶר מָצָאתִי. Status: YELLOW.\n\n### YELLOW 29 — Zaprzedałeś się złu (werset dwudziesty)\nPropozycja: „bo zaprzedałeś się czynieniu tego, co złe w oczach PANA” (rekomenduję). Alternatywa: „bo sprzedałeś się, by czynić zło przed PANEM”. Uzasadnienie: יַעַן הִתְמַכֶּרְךָ לַעֲשׂוֹת הָרַע בְּעֵינֵי יְהוָה. Status: YELLOW.\n\n### YELLOW 30 — Ketiw/qere מבי / מֵבִיא (werset dwudziesty pierwszy)\nPropozycja: „za qere „Oto sprowadzę na ciebie nieszczęście”” (rekomenduję). Alternatywa: „za ketiw forma skrócona bez końcówki”. Uzasadnienie: ketiw מבי, qere מֵבִיא; הִנְנִי מֵבִיא אֵלֶיךָ רָעָה; Przekład za qere. Status: YELLOW.\n\n### YELLOW 31 — Wymiotę po tobie (werset dwudziesty pierwszy)\nPropozycja: „wymiotę po tobie i wytępię z Achaba każdego mężczyznę” (rekomenduję). Alternatywa: „wymiotę twoje potomstwo i wytnę każdego mężczyznę z domu Achaba”. Uzasadnienie: וּבִעַרְתִּי אַחֲרֶיךָ וְהִכְרַתִּי לְאַחְאָב מַשְׁתִּין בְּקִיר. Status: YELLOW.\n\n### YELLOW 32 — Związany i wolny (werset dwudziesty pierwszy)\nPropozycja: „związanego i wolnego w Izraelu” (rekomenduję). Alternatywa: „niewolnika i wolnego w Izraelu”. Uzasadnienie: מַשְׁתִּין בְּקִיר וְעָצוּר וְעָזוּב בְּיִשְׂרָאֵל; idiom każdego mężczyzny oraz związanego i wolnego. Status: YELLOW.\n\n### YELLOW 33 — Dom Jeroboama i Baszy (werset dwudziesty drugi)\nPropozycja: „Uczynię twój dom jak dom Jeroboama, syna Nebata, i jak dom Baszy, syna Achiasza” (rekomenduję). Alternatywa: „Twój dom stanie się jak dom Jeroboama i Baszy”. Uzasadnienie: וְנָתַתִּי אֶת־בֵּיתְךָ כְּבֵית יָרָבְעָם בֶּן־נְבָט וּכְבֵית בַּעְשָׁא בֶן־אֲחִיָּה. Status: YELLOW.\n\n### YELLOW 34 — Gniew i grzech Izraela (werset dwudziesty drugi)\nPropozycja: „z powodu gniewu, którym Mnie rozgniewałeś i przywiodłeś Izraela do grzechu” (rekomenduję). Alternatywa: „za gniew, którym Mnie pobudziłeś, i za grzech Izraela”. Uzasadnienie: אֶל־הַכַּעַס אֲשֶׁר הִכְעַסְתָּ וַתַּחֲטִא אֶת־יִשְׂרָאֵל. Status: YELLOW.\n\n### YELLOW 35 — Psy jedzące Izebel przy murze (werset dwudziesty trzeci)\nPropozycja: „Psy będą jeść Izebel przy murze Jezreelu” (rekomenduję). Alternatywa: „Psy pożrą Izebel na przedmurzu Jezreelu”. Uzasadnienie: הַכְּלָבִים יֹאכְלוּ אֶת־אִיזֶבֶל בְּחֵל יִזְרְעֶאל; חֵל jako mur/przedmurze. Status: YELLOW.\n\n### YELLOW 36 — Psy i ptactwo niebios (werset dwudziesty czwarty)\nPropozycja: „Kto z Achaba umrze w mieście, tego będą jeść psy, a kto umrze na polu, tego będzie jeść ptactwo niebios” (rekomenduję). Alternatywa: „Umarłych z domu Achaba zjedzą psy albo ptaki”. Uzasadnienie: הַמֵּת לְאַחְאָב בָּעִיר יֹאכְלוּ הַכְּלָבִים וְהַמֵּת בַּשָּׂדֶה יֹאכְלוּ עוֹף הַשָּׁמָיִם. Status: YELLOW.\n\n### YELLOW 37 — Nikt jak Achab (werset dwudziesty piąty)\nPropozycja: „Tylko nie było nikogo jak Achab, który zaprzedał się czynieniu tego, co złe w oczach PANA” (rekomenduję). Alternatywa: „Nie było nikogo takiego jak Achab zaprzedany złu”. Uzasadnienie: רַק לֹא־הָיָה כְאַחְאָב אֲשֶׁר הִתְמַכֵּר לַעֲשׂוֹת הָרַע בְּעֵינֵי יְהוָה. Status: YELLOW.\n\n### YELLOW 38 — Podżegany przez Izebel (werset dwudziesty piąty)\nPropozycja: „a którego podżegała Izebel, jego żona” (rekomenduję). Alternatywa: „którego zwodziła Izebel, jego żona”. Uzasadnienie: אֲשֶׁר־הֵסַתָּה אֹתוֹ אִיזֶבֶל אִשְׁתּוֹ. Status: YELLOW.\n\n### YELLOW 39 — Obrzydliwie za bożkami (werset dwudziesty szósty)\nPropozycja: „Postępował bardzo obrzydliwie, chodząc za bożkami” (rekomenduję). Alternatywa: „Czynił wielkie obrzydliwości, idąc za idolami”. Uzasadnienie: וַיַּתְעֵב מְאֹד לָלֶכֶת אַחֲרֵי הַגִּלֻּלִים. Status: YELLOW.\n\n### YELLOW 40 — Amoryci wypędzeni przez PANA (werset dwudziesty szósty)\nPropozycja: „tak jak wszystko, co czynili Amoryci, których PAN wypędził przed synami Izraela” (rekomenduję). Alternatywa: „jak Amoryci, których PAN wydziedziczył przed Izraelem”. Uzasadnienie: כְּכֹל אֲשֶׁר עָשׂוּ הָאֱמֹרִי אֲשֶׁר הוֹרִישׁ יְהוָה מִפְּנֵי בְּנֵי יִשְׂרָאֵל. Status: YELLOW.\n\n### YELLOW 41 — Rozdarte szaty, wór i post (werset dwudziesty siódmy)\nPropozycja: „rozdarł swoje szaty, włożył wór na swoje ciało, pościł, leżał w worze” (rekomenduję). Alternatywa: „rozdzierał szaty, okrył się worem i pościł”. Uzasadnienie: וַיִּקְרַע בְּגָדָיו וַיָּשֶׂם־שַׂק עַל־בְּשָׂרוֹ וַיָּצוֹם וַיִּשְׁכַּב בַּשָּׂק. Status: YELLOW.\n\n### YELLOW 42 — Chodził cicho (werset dwudziesty siódmy)\nPropozycja: „i chodził cicho” (rekomenduję). Alternatywa: „i chodził przygnębiony”. Uzasadnienie: וַיְהַלֵּךְ אַט; אַט jako cicho/powoli. Status: YELLOW.\n\n### YELLOW 43 — Słowo PANA ponownie (werset dwudziesty ósmy)\nPropozycja: „Słowo PANA doszło do Eliasza Tiszbity, mówiąc” (rekomenduję). Alternatywa: „PAN znów przemówił do Eliasza Tiszbity”. Uzasadnienie: וַיְהִי דְבַר־יְהוָה אֶל־אֵלִיָּהוּ הַתִּשְׁבִּי לֵאמֹר. Status: YELLOW.\n\n### YELLOW 44 — Achab ukorzył się przede Mną (werset dwudziesty dziewiąty)\nPropozycja: „Czy widziałeś, że Achab ukorzył się przede Mną?” (rekomenduję). Alternatywa: „Widzisz, jak Achab się uniżył przede Mną?”. Uzasadnienie: הֲרָאִיתָ כִּי־נִכְנַע אַחְאָב מִלְּפָנָי. Status: YELLOW.\n\n### YELLOW 45 — Ketiw/qere אבי / אָבִיא i odłożone nieszczęście (werset dwudziesty dziewiąty)\nPropozycja: „za qere „nie sprowadzę nieszczęścia za jego dni; za dni jego syna sprowadzę nieszczęście na jego dom”” (rekomenduję). Alternatywa: „za ketiw forma skrócona bez końcówki”. Uzasadnienie: ketiw אבי, qere אָבִיא; לֹא־אָבִיא הָרָעָה בְּיָמָיו בִּימֵי בְנוֹ אָבִיא הָרָעָה עַל־בֵּיתוֹ; Przekład za qere. Status: YELLOW.\n\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1KI.21",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nWinnica Nabota pokazuje, jak pożądanie władzy zamienia post, listy i świadectwo w narzędzie zbrodni, a dziedzictwo ojców staje się ostatnią obroną słabego. Eliasz nazywa rzecz po imieniu: mord i zawłaszczenie. Nawet Achab w worze nie jest dla PANA obojętny; ukorzenie odsuwa nieszczęście, choć nie cofa śmierci Nabota.\n\nPytania: Czy nie używam dobrych form — postu, procedur, słów — do złego celu? Czy umiem ukorzyć się, gdy słowo PANA nazywa moją winę?\n\nGest na dziś: oddaj komuś to, co mu się należy, zanim poprosi drugi raz.\n\nModlitwa: PANIE, chroń mnie przed pożądaniem cudzego dziedzictwa i ucz prawdy bez przemocy. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
