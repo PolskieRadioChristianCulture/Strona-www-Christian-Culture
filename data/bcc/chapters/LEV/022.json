@@ -1,0 +1,497 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 22",
+  "chapter": 22,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 22",
+  "expectedVerseCount": 33,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/22/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Święte dary i czystość",
+      "startVerse": 1,
+      "endVerse": 9
+    },
+    {
+      "title": "Kto może jeść święte dary",
+      "startVerse": 10,
+      "endVerse": 16
+    },
+    {
+      "title": "Ofiary bez skazy",
+      "startVerse": 17,
+      "endVerse": 25
+    },
+    {
+      "title": "Młode zwierzę i ofiara dziękczynna",
+      "startVerse": 26,
+      "endVerse": 33
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.22.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.22.1"
+      ]
+    },
+    {
+      "id": "LEV.22.2",
+      "number": 2,
+      "text": "„Powiedz Aaronowi i jego synom, aby trzymali się z dala od świętych darów synów Izraela i nie bezcześcili Mojego świętego imienia, które oni uświęcają dla Mnie. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.22.2"
+      ]
+    },
+    {
+      "id": "LEV.22.3",
+      "number": 3,
+      "text": "Powiedz im: Przez wasze pokolenia każdy mężczyzna z waszego potomstwa, który zbliży się do świętych darów, które synowie Izraela uświęcają PANU, a jego nieczystość jest na nim, ta osoba zostanie odcięta sprzed Mojego oblicza. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.22.3"
+      ]
+    },
+    {
+      "id": "LEV.22.4",
+      "number": 4,
+      "text": "Każdy mężczyzna z potomstwa Aarona, trędowaty albo z wyciekiem, nie będzie jadł świętych darów, aż stanie się czysty. Kto dotknie kogokolwiek nieczystego przez zmarłego, albo mężczyzna, z którego wyszło nasienie,",
+      "sourceRefs": [
+        "orig.LEV.22.4"
+      ]
+    },
+    {
+      "id": "LEV.22.5",
+      "number": 5,
+      "text": "albo mężczyzna, który dotknie jakiegokolwiek pełzającego zwierzęcia, przez które staje się nieczysty, albo człowieka, przez którego staje się nieczysty, w jakiejkolwiek jego nieczystości —",
+      "sourceRefs": [
+        "orig.LEV.22.5"
+      ]
+    },
+    {
+      "id": "LEV.22.6",
+      "number": 6,
+      "text": "osoba, która tego dotknie, będzie nieczysta do wieczora i nie będzie jadła świętych darów, chyba że obmyje swoje ciało wodą.",
+      "sourceRefs": [
+        "orig.LEV.22.6"
+      ]
+    },
+    {
+      "id": "LEV.22.7",
+      "number": 7,
+      "text": "Gdy zajdzie słońce, będzie czysty, a potem może jeść święte dary, gdyż to jest jego chleb.",
+      "sourceRefs": [
+        "orig.LEV.22.7"
+      ]
+    },
+    {
+      "id": "LEV.22.8",
+      "number": 8,
+      "text": "Padliny ani rozszarpanego zwierzęcia nie będzie jadł, aby się przez nie nie uczynić nieczystym. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.22.8"
+      ]
+    },
+    {
+      "id": "LEV.22.9",
+      "number": 9,
+      "text": "Będą strzec Mojego nakazu i nie poniosą za to grzechu, i nie umrą przez to, jeśli to zbezczeszczą. Ja jestem PAN, który ich uświęcam.",
+      "sourceRefs": [
+        "orig.LEV.22.9"
+      ]
+    },
+    {
+      "id": "LEV.22.10",
+      "number": 10,
+      "text": "Żaden obcy nie będzie jadł świętego daru; przybysz u kapłana i najemnik nie będą jedli świętego daru.",
+      "sourceRefs": [
+        "orig.LEV.22.10"
+      ]
+    },
+    {
+      "id": "LEV.22.11",
+      "number": 11,
+      "text": "Jeśli kapłan nabędzie osobę za pieniądze, ona może jeść z niego; urodzeni w jego domu mogą jeść z jego chleba.",
+      "sourceRefs": [
+        "orig.LEV.22.11"
+      ]
+    },
+    {
+      "id": "LEV.22.12",
+      "number": 12,
+      "text": "Córka kapłana, jeśli wyjdzie za obcego mężczyznę, nie będzie jadła z daru ofiarnego świętych darów.",
+      "sourceRefs": [
+        "orig.LEV.22.12"
+      ]
+    },
+    {
+      "id": "LEV.22.13",
+      "number": 13,
+      "text": "Jeśli córka kapłana będzie wdową albo odprawioną, bez potomstwa, i wróci do domu swojego ojca jak w swojej młodości, może jeść z chleba swojego ojca; żaden obcy nie będzie z niego jadł.",
+      "sourceRefs": [
+        "orig.LEV.22.13"
+      ]
+    },
+    {
+      "id": "LEV.22.14",
+      "number": 14,
+      "text": "Jeśli ktoś nieświadomie zje święty dar, doda do niego piątą część i odda kapłanowi święty dar.",
+      "sourceRefs": [
+        "orig.LEV.22.14"
+      ]
+    },
+    {
+      "id": "LEV.22.15",
+      "number": 15,
+      "text": "Nie zbezczeszczą świętych darów synów Izraela, które składają jako dar ofiarny PANU,",
+      "sourceRefs": [
+        "orig.LEV.22.15"
+      ]
+    },
+    {
+      "id": "LEV.22.16",
+      "number": 16,
+      "text": "i nie obciążą ich winą wymagającą ofiary za przewinienie, jedząc ich święte dary, gdyż Ja jestem PAN, który je uświęcam”.",
+      "sourceRefs": [
+        "orig.LEV.22.16"
+      ]
+    },
+    {
+      "id": "LEV.22.17",
+      "number": 17,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.22.17"
+      ]
+    },
+    {
+      "id": "LEV.22.18",
+      "number": 18,
+      "text": "„Powiedz Aaronowi, jego synom i wszystkim synom Izraela: Każdy mężczyzna z domu Izraela i spośród przybyszów w Izraelu, który składa swoją ofiarę za wszystkie ich śluby i za wszystkie ich dobrowolne dary, które składają PANU jako całopalenie,",
+      "sourceRefs": [
+        "orig.LEV.22.18"
+      ]
+    },
+    {
+      "id": "LEV.22.19",
+      "number": 19,
+      "text": "aby została przyjęta za was: bez skazy, samiec z bydła, z owiec albo z kóz.",
+      "sourceRefs": [
+        "orig.LEV.22.19"
+      ]
+    },
+    {
+      "id": "LEV.22.20",
+      "number": 20,
+      "text": "Nie składajcie niczego, co ma skazę, gdyż nie zostanie przyjęte za was.",
+      "sourceRefs": [
+        "orig.LEV.22.20"
+      ]
+    },
+    {
+      "id": "LEV.22.21",
+      "number": 21,
+      "text": "Jeśli ktoś składa PANU ofiarę pokoju, wypełniając ślub albo jako dobrowolny dar, z bydła albo z trzody, będzie bez skazy, aby została przyjęta; żadnej skazy w niej nie będzie.",
+      "sourceRefs": [
+        "orig.LEV.22.21"
+      ]
+    },
+    {
+      "id": "LEV.22.22",
+      "number": 22,
+      "text": "Ślepego, złamanego, okaleczonego, z wrzodem, ze świerzbem albo z liszajem — nie składajcie tych PANU i nie dawajcie z nich ofiary ogniowej na ołtarzu PANA.",
+      "sourceRefs": [
+        "orig.LEV.22.22"
+      ]
+    },
+    {
+      "id": "LEV.22.23",
+      "number": 23,
+      "text": "Byka albo owcę z nadmiernie długą albo zbyt krótką kończyną możesz złożyć jako dobrowolny dar, ale jako ślub nie zostanie przyjęte.",
+      "sourceRefs": [
+        "orig.LEV.22.23"
+      ]
+    },
+    {
+      "id": "LEV.22.24",
+      "number": 24,
+      "text": "Zwierzęcia ze zmiażdżonymi, zgniecionymi, oderwanymi albo wyciętymi jądrami nie składajcie PANU; w waszej ziemi tego nie czyńcie.",
+      "sourceRefs": [
+        "orig.LEV.22.24"
+      ]
+    },
+    {
+      "id": "LEV.22.25",
+      "number": 25,
+      "text": "Z ręki cudzoziemca nie składajcie chleba waszego Boga z żadnej z tych rzeczy, gdyż ich zepsucie jest w nich, skaza jest w nich; nie zostaną przyjęte za was”.",
+      "sourceRefs": [
+        "orig.LEV.22.25"
+      ]
+    },
+    {
+      "id": "LEV.22.26",
+      "number": 26,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.22.26"
+      ]
+    },
+    {
+      "id": "LEV.22.27",
+      "number": 27,
+      "text": "„Gdy urodzi się cielec, jagnię albo koźlę, będzie siedem dni przy swojej matce, a od ósmego dnia i dalej zostanie przyjęte jako ofiara, ofiara ogniowa dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.22.27"
+      ]
+    },
+    {
+      "id": "LEV.22.28",
+      "number": 28,
+      "text": "Krowy ani owcy nie zabijajcie jej i jej młodego tego samego dnia.",
+      "sourceRefs": [
+        "orig.LEV.22.28"
+      ]
+    },
+    {
+      "id": "LEV.22.29",
+      "number": 29,
+      "text": "Gdy składacie PANU ofiarę dziękczynną, składajcie ją tak, aby została przyjęta za was.",
+      "sourceRefs": [
+        "orig.LEV.22.29"
+      ]
+    },
+    {
+      "id": "LEV.22.30",
+      "number": 30,
+      "text": "Zjedzona zostanie tego samego dnia; nic z niej nie zostawiajcie do rana. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.22.30"
+      ]
+    },
+    {
+      "id": "LEV.22.31",
+      "number": 31,
+      "text": "Strzeżcie Moich przykazań i wypełniajcie je. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.22.31"
+      ]
+    },
+    {
+      "id": "LEV.22.32",
+      "number": 32,
+      "text": "Nie bezcześćcie Mojego świętego imienia; będę uświęcony pośród synów Izraela. Ja jestem PAN, który was uświęcam,",
+      "sourceRefs": [
+        "orig.LEV.22.32"
+      ]
+    },
+    {
+      "id": "LEV.22.33",
+      "number": 33,
+      "text": "który wyprowadziłem was z ziemi Egiptu, aby być waszym Bogiem. Ja jestem PAN”.",
+      "sourceRefs": [
+        "orig.LEV.22.33"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.22.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.22.2",
+      "verseNumber": 2,
+      "text": "דַּבֵּר אֶֽל־אַהֲרֹן וְאֶל־בָּנָיו וְיִנָּֽזְרוּ מִקָּדְשֵׁי בְנֵֽי־יִשְׂרָאֵל וְלֹא יְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי אֲשֶׁר הֵם מַקְדִּשִׁים לִי אֲנִי יְהוָֽה ׃ Lematy: דַּבֵּר (1696); אֶֽל (413); אַהֲרֹן (175); וְאֶל (413); בָּנָיו (1121); וְיִנָּֽזְרוּ (5144); מִקָּדְשֵׁי (6944); בְנֵֽי (1121); יִשְׂרָאֵל (3478); וְלֹא (3808); יְחַלְּלוּ (2490); אֶת (853); שֵׁם (8034); קָדְשִׁי (6944); אֲשֶׁר (834); הֵם (1992); מַקְדִּשִׁים (6942); לִי (—); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.3",
+      "verseNumber": 3,
+      "text": "אֱמֹר אֲלֵהֶם לְדֹרֹתֵיכֶם כָּל־אִישׁ אֲשֶׁר־יִקְרַב מִכָּל־זַרְעֲכֶם אֶל־הַקֳּדָשִׁים אֲשֶׁר יַקְדִּישׁוּ בְנֵֽי־יִשְׂרָאֵל לַֽיהוָה וְטֻמְאָתוֹ עָלָיו וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מִלְּפָנַי אֲנִי יְהוָֽה ׃ Lematy: אֱמֹר (559); אֲלֵהֶם (413); לְדֹרֹתֵיכֶם (1755); כָּל (3605); אִישׁ (376); אֲשֶׁר (834); יִקְרַב (7126); מִכָּל (3605); זַרְעֲכֶם (2233); אֶל (413); הַקֳּדָשִׁים (6944); אֲשֶׁר (834); יַקְדִּישׁוּ (6942); בְנֵֽי (1121); יִשְׂרָאֵל (3478); לַֽיהוָה (3068); וְטֻמְאָתוֹ (2932); עָלָיו (5921); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הַהִוא (1931); מִלְּפָנַי (6440); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.4",
+      "verseNumber": 4,
+      "text": "אִישׁ אִישׁ מִזֶּרַע אַהֲרֹן וְהוּא צָרוּעַ אוֹ זָב בַּקֳּדָשִׁים לֹא יֹאכַל עַד אֲשֶׁר יִטְהָר וְהַנֹּגֵעַ בְּכָל־טְמֵא־נֶפֶשׁ אוֹ אִישׁ אֲשֶׁר־תֵּצֵא מִמֶּנּוּ שִׁכְבַת־זָֽרַע ׃ Lematy: אִישׁ (376); אִישׁ (376); מִזֶּרַע (2233); אַהֲרֹן (175); וְהוּא (1931); צָרוּעַ (6879); אוֹ (176); זָב (2100); בַּקֳּדָשִׁים (6944); לֹא (3808); יֹאכַל (398); עַד (5704); אֲשֶׁר (834); יִטְהָר (2891); וְהַנֹּגֵעַ (5060); בְּכָל (3605); טְמֵא (2931); נֶפֶשׁ (5315); אוֹ (176); אִישׁ (376); אֲשֶׁר (834); תֵּצֵא (3318); מִמֶּנּוּ (4480); שִׁכְבַת (7902); זָֽרַע (2233)."
+    },
+    {
+      "id": "orig.LEV.22.5",
+      "verseNumber": 5,
+      "text": "אוֹ־אִישׁ אֲשֶׁר יִגַּע בְּכָל־שֶׁרֶץ אֲשֶׁר יִטְמָא־לוֹ אוֹ בְאָדָם אֲשֶׁר יִטְמָא־לוֹ לְכֹל טֻמְאָתֽוֹ ׃ Lematy: אוֹ (176); אִישׁ (376); אֲשֶׁר (834); יִגַּע (5060); בְּכָל (3605); שֶׁרֶץ (8318); אֲשֶׁר (834); יִטְמָא (2930); לוֹ (—); אוֹ (176); בְאָדָם (120); אֲשֶׁר (834); יִטְמָא (2930); לוֹ (—); לְכֹל (3605); טֻמְאָתֽוֹ (2932)."
+    },
+    {
+      "id": "orig.LEV.22.6",
+      "verseNumber": 6,
+      "text": "נֶפֶשׁ אֲשֶׁר תִּגַּע־בּוֹ וְטָמְאָה עַד־הָעָרֶב וְלֹא יֹאכַל מִן־הַקֳּדָשִׁים כִּי אִם־רָחַץ בְּשָׂרוֹ בַּמָּֽיִם ׃ Lematy: נֶפֶשׁ (5315); אֲשֶׁר (834); תִּגַּע (5060); בּוֹ (—); וְטָמְאָה (2930); עַד (5704); הָעָרֶב (6153); וְלֹא (3808); יֹאכַל (398); מִן (4480); הַקֳּדָשִׁים (6944); כִּי (3588); אִם (518); רָחַץ (7364); בְּשָׂרוֹ (1320); בַּמָּֽיִם (4325)."
+    },
+    {
+      "id": "orig.LEV.22.7",
+      "verseNumber": 7,
+      "text": "וּבָא הַשֶּׁמֶשׁ וְטָהֵר וְאַחַר יֹאכַל מִן־הַקֳּדָשִׁים כִּי לַחְמוֹ הֽוּא ׃ Lematy: וּבָא (935); הַשֶּׁמֶשׁ (8121); וְטָהֵר (2891); וְאַחַר (310); יֹאכַל (398); מִן (4480); הַקֳּדָשִׁים (6944); כִּי (3588); לַחְמוֹ (3899); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.22.8",
+      "verseNumber": 8,
+      "text": "נְבֵלָה וּטְרֵפָה לֹא יֹאכַל לְטָמְאָה־בָהּ אֲנִי יְהוָֽה ׃ Lematy: נְבֵלָה (5038); וּטְרֵפָה (2966); לֹא (3808); יֹאכַל (398); לְטָמְאָה (2930); בָהּ (—); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.9",
+      "verseNumber": 9,
+      "text": "וְשָׁמְרוּ אֶת־מִשְׁמַרְתִּי וְלֹֽא־יִשְׂאוּ עָלָיו חֵטְא וּמֵתוּ בוֹ כִּי יְחַלְּלֻהוּ אֲנִי יְהוָה מְקַדְּשָֽׁם ׃ Lematy: וְשָׁמְרוּ (8104); אֶת (853); מִשְׁמַרְתִּי (4931); וְלֹֽא (3808); יִשְׂאוּ (5375); עָלָיו (5921); חֵטְא (2399); וּמֵתוּ (4191); בוֹ (—); כִּי (3588); יְחַלְּלֻהוּ (2490); אֲנִי (589); יְהוָה (3068); מְקַדְּשָֽׁם (6942)."
+    },
+    {
+      "id": "orig.LEV.22.10",
+      "verseNumber": 10,
+      "text": "וְכָל־זָר לֹא־יֹאכַל קֹדֶשׁ תּוֹשַׁב כֹּהֵן וְשָׂכִיר לֹא־יֹאכַל קֹֽדֶשׁ ׃ Lematy: וְכָל (3605); זָר (2114); לֹא (3808); יֹאכַל (398); קֹדֶשׁ (6944); תּוֹשַׁב (8453); כֹּהֵן (3548); וְשָׂכִיר (7916); לֹא (3808); יֹאכַל (398); קֹֽדֶשׁ (6944)."
+    },
+    {
+      "id": "orig.LEV.22.11",
+      "verseNumber": 11,
+      "text": "וְכֹהֵן כִּֽי־יִקְנֶה נֶפֶשׁ קִנְיַן כַּסְפּוֹ הוּא יֹאכַל בּוֹ וִילִיד בֵּיתוֹ הֵם יֹאכְלוּ בְלַחְמֽוֹ ׃ Lematy: וְכֹהֵן (3548); כִּֽי (3588); יִקְנֶה (7069); נֶפֶשׁ (5315); קִנְיַן (7075); כַּסְפּוֹ (3701); הוּא (1931); יֹאכַל (398); בּוֹ (—); וִילִיד (3211); בֵּיתוֹ (1004); הֵם (1992); יֹאכְלוּ (398); בְלַחְמֽוֹ (3899)."
+    },
+    {
+      "id": "orig.LEV.22.12",
+      "verseNumber": 12,
+      "text": "וּבַת־כֹּהֵן כִּי תִהְיֶה לְאִישׁ זָר הִוא בִּתְרוּמַת הַקֳּדָשִׁים לֹא תֹאכֵֽל ׃ Lematy: וּבַת (1323); כֹּהֵן (3548); כִּי (3588); תִהְיֶה (1961); לְאִישׁ (376); זָר (2114); הִוא (1931); בִּתְרוּמַת (8641); הַקֳּדָשִׁים (6944); לֹא (3808); תֹאכֵֽל (398)."
+    },
+    {
+      "id": "orig.LEV.22.13",
+      "verseNumber": 13,
+      "text": "וּבַת־כֹּהֵן כִּי תִהְיֶה אַלְמָנָה וּגְרוּשָׁה וְזֶרַע אֵין לָהּ וְשָׁבָה אֶל־בֵּית אָבִיהָ כִּנְעוּרֶיהָ מִלֶּחֶם אָבִיהָ תֹּאכֵל וְכָל־זָר לֹא־יֹאכַל בּֽוֹ ׃ Lematy: וּבַת (1323); כֹּהֵן (3548); כִּי (3588); תִהְיֶה (1961); אַלְמָנָה (490); וּגְרוּשָׁה (1644); וְזֶרַע (2233); אֵין (369); לָהּ (—); וְשָׁבָה (7725); אֶל (413); בֵּית (1004); אָבִיהָ (1); כִּנְעוּרֶיהָ (5271); מִלֶּחֶם (3899); אָבִיהָ (1); תֹּאכֵל (398); וְכָל (3605); זָר (2114); לֹא (3808); יֹאכַל (398); בּֽוֹ (—)."
+    },
+    {
+      "id": "orig.LEV.22.14",
+      "verseNumber": 14,
+      "text": "וְאִישׁ כִּֽי־יֹאכַל קֹדֶשׁ בִּשְׁגָגָה וְיָסַף חֲמִֽשִׁיתוֹ עָלָיו וְנָתַן לַכֹּהֵן אֶת־הַקֹּֽדֶשׁ ׃ Lematy: וְאִישׁ (376); כִּֽי (3588); יֹאכַל (398); קֹדֶשׁ (6944); בִּשְׁגָגָה (7684); וְיָסַף (3254); חֲמִֽשִׁיתוֹ (2549); עָלָיו (5921); וְנָתַן (5414); לַכֹּהֵן (3548); אֶת (853); הַקֹּֽדֶשׁ (6944)."
+    },
+    {
+      "id": "orig.LEV.22.15",
+      "verseNumber": 15,
+      "text": "וְלֹא יְחַלְּלוּ אֶת־קָדְשֵׁי בְּנֵי יִשְׂרָאֵל אֵת אֲשֶׁר־יָרִימוּ לַיהוָֽה ׃ Lematy: וְלֹא (3808); יְחַלְּלוּ (2490); אֶת (853); קָדְשֵׁי (6944); בְּנֵי (1121); יִשְׂרָאֵל (3478); אֵת (853); אֲשֶׁר (834); יָרִימוּ (7311); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.16",
+      "verseNumber": 16,
+      "text": "וְהִשִּׂיאוּ אוֹתָם עֲוֺן אַשְׁמָה בְּאָכְלָם אֶת־קָדְשֵׁיהֶם כִּי אֲנִי יְהוָה מְקַדְּשָֽׁם ׃ פ Lematy: וְהִשִּׂיאוּ (5375); אוֹתָם (853); עֲוֺן (5771); אַשְׁמָה (819); בְּאָכְלָם (398); אֶת (853); קָדְשֵׁיהֶם (6944); כִּי (3588); אֲנִי (589); יְהוָה (3068); מְקַדְּשָֽׁם (6942)."
+    },
+    {
+      "id": "orig.LEV.22.17",
+      "verseNumber": 17,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.22.18",
+      "verseNumber": 18,
+      "text": "דַּבֵּר אֶֽל־אַהֲרֹן וְאֶל־בָּנָיו וְאֶל כָּל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם אִישׁ אִישׁ מִבֵּית יִשְׂרָאֵל וּמִן־הַגֵּר בְּיִשְׂרָאֵל אֲשֶׁר יַקְרִיב קָרְבָּנוֹ לְכָל־נִדְרֵיהֶם וּלְכָל־נִדְבוֹתָם אֲשֶׁר־יַקְרִיבוּ לַיהוָה לְעֹלָֽה ׃ Lematy: דַּבֵּר (1696); אֶֽל (413); אַהֲרֹן (175); וְאֶל (413); בָּנָיו (1121); וְאֶל (413); כָּל (3605); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְאָמַרְתָּ (559); אֲלֵהֶם (413); אִישׁ (376); אִישׁ (376); מִבֵּית (1004); יִשְׂרָאֵל (3478); וּמִן (4480); הַגֵּר (1616); בְּיִשְׂרָאֵל (3478); אֲשֶׁר (834); יַקְרִיב (7126); קָרְבָּנוֹ (7133); לְכָל (3605); נִדְרֵיהֶם (5088); וּלְכָל (3605); נִדְבוֹתָם (5071); אֲשֶׁר (834); יַקְרִיבוּ (7126); לַיהוָה (3068); לְעֹלָֽה (5930)."
+    },
+    {
+      "id": "orig.LEV.22.19",
+      "verseNumber": 19,
+      "text": "לִֽרְצֹנְכֶם תָּמִים זָכָר בַּבָּקָר בַּכְּשָׂבִים וּבָֽעִזִּֽים ׃ Lematy: לִֽרְצֹנְכֶם (7522); תָּמִים (8549); זָכָר (2145); בַּבָּקָר (1241); בַּכְּשָׂבִים (3775); וּבָֽעִזִּֽים (5795)."
+    },
+    {
+      "id": "orig.LEV.22.20",
+      "verseNumber": 20,
+      "text": "כֹּל אֲשֶׁר־בּוֹ מוּם לֹא תַקְרִיבוּ כִּי־לֹא לְרָצוֹן יִהְיֶה לָכֶֽם ׃ Lematy: כֹּל (3605); אֲשֶׁר (834); בּוֹ (—); מוּם (3971); לֹא (3808); תַקְרִיבוּ (7126); כִּי (3588); לֹא (3808); לְרָצוֹן (7522); יִהְיֶה (1961); לָכֶֽם (—)."
+    },
+    {
+      "id": "orig.LEV.22.21",
+      "verseNumber": 21,
+      "text": "וְאִישׁ כִּֽי־יַקְרִיב זֶֽבַח־שְׁלָמִים לַיהוָה לְפַלֵּא־נֶדֶר אוֹ לִנְדָבָה בַּבָּקָר אוֹ בַצֹּאן תָּמִים יִֽהְיֶה לְרָצוֹן כָּל־מוּם לֹא יִהְיֶה־בּֽוֹ ׃ Lematy: וְאִישׁ (376); כִּֽי (3588); יַקְרִיב (7126); זֶֽבַח (2077); שְׁלָמִים (8002); לַיהוָה (3068); לְפַלֵּא (6381); נֶדֶר (5088); אוֹ (176); לִנְדָבָה (5071); בַּבָּקָר (1241); אוֹ (176); בַצֹּאן (6629); תָּמִים (8549); יִֽהְיֶה (1961); לְרָצוֹן (7522); כָּל (3605); מוּם (3971); לֹא (3808); יִהְיֶה (1961); בּֽוֹ (—)."
+    },
+    {
+      "id": "orig.LEV.22.22",
+      "verseNumber": 22,
+      "text": "עַוֶּרֶת אוֹ שָׁבוּר אוֹ־חָרוּץ אֽוֹ־יַבֶּלֶת אוֹ גָרָב אוֹ יַלֶּפֶת לֹא־תַקְרִיבוּ אֵלֶּה לַיהוָה וְאִשֶּׁה לֹא־תִתְּנוּ מֵהֶם עַל־הַמִּזְבֵּחַ לַיהוָֽה ׃ Lematy: עַוֶּרֶת (5788); אוֹ (176); שָׁבוּר (7665); אוֹ (176); חָרוּץ (2782); אֽוֹ (176); יַבֶּלֶת (2990); אוֹ (176); גָרָב (1618); אוֹ (176); יַלֶּפֶת (3217); לֹא (3808); תַקְרִיבוּ (7126); אֵלֶּה (428); לַיהוָה (3068); וְאִשֶּׁה (801); לֹא (3808); תִתְּנוּ (5414); מֵהֶם (—); עַל (5921); הַמִּזְבֵּחַ (4196); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.23",
+      "verseNumber": 23,
+      "text": "וְשׁוֹר וָשֶׂה שָׂרוּעַ וְקָלוּט נְדָבָה תַּעֲשֶׂה אֹתוֹ וּלְנֵדֶר לֹא יֵרָצֶֽה ׃ Lematy: וְשׁוֹר (7794); וָשֶׂה (7716); שָׂרוּעַ (8311); וְקָלוּט (7038); נְדָבָה (5071); תַּעֲשֶׂה (6213); אֹתוֹ (853); וּלְנֵדֶר (5088); לֹא (3808); יֵרָצֶֽה (7521)."
+    },
+    {
+      "id": "orig.LEV.22.24",
+      "verseNumber": 24,
+      "text": "וּמָעוּךְ וְכָתוּת וְנָתוּק וְכָרוּת לֹא תַקְרִיבוּ לַֽיהוָה וּֽבְאַרְצְכֶם לֹא תַעֲשֽׂוּ ׃ Lematy: וּמָעוּךְ (4600); וְכָתוּת (3807); וְנָתוּק (5423); וְכָרוּת (3772); לֹא (3808); תַקְרִיבוּ (7126); לַֽיהוָה (3068); וּֽבְאַרְצְכֶם (776); לֹא (3808); תַעֲשֽׂוּ (6213)."
+    },
+    {
+      "id": "orig.LEV.22.25",
+      "verseNumber": 25,
+      "text": "וּמִיַּד בֶּן־נֵכָר לֹא תַקְרִיבוּ אֶת־לֶחֶם אֱלֹהֵיכֶם מִכָּל־אֵלֶּה כִּי מָשְׁחָתָם בָּהֶם מוּם בָּם לֹא יֵרָצוּ לָכֶֽם ׃ פ Lematy: וּמִיַּד (3027); בֶּן (1121); נֵכָר (5236); לֹא (3808); תַקְרִיבוּ (7126); אֶת (853); לֶחֶם (3899); אֱלֹהֵיכֶם (430); מִכָּל (3605); אֵלֶּה (428); כִּי (3588); מָשְׁחָתָם (4893); בָּהֶם (—); מוּם (3971); בָּם (—); לֹא (3808); יֵרָצוּ (7521); לָכֶֽם (—)."
+    },
+    {
+      "id": "orig.LEV.22.26",
+      "verseNumber": 26,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.22.27",
+      "verseNumber": 27,
+      "text": "שׁוֹר אוֹ־כֶשֶׂב אוֹ־עֵז כִּי יִוָּלֵד וְהָיָה שִׁבְעַת יָמִים תַּחַת אִמּוֹ וּמִיּוֹם הַשְּׁמִינִי וָהָלְאָה יֵרָצֶה לְקָרְבַּן אִשֶּׁה לַיהוָֽה ׃ Lematy: שׁוֹר (7794); אוֹ (176); כֶשֶׂב (3775); אוֹ (176); עֵז (5795); כִּי (3588); יִוָּלֵד (3205); וְהָיָה (1961); שִׁבְעַת (7651); יָמִים (3117); תַּחַת (8478); אִמּוֹ (517); וּמִיּוֹם (3117); הַשְּׁמִינִי (8066); וָהָלְאָה (1973); יֵרָצֶה (7521); לְקָרְבַּן (7133); אִשֶּׁה (801); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.28",
+      "verseNumber": 28,
+      "text": "וְשׁוֹר אוֹ־שֶׂה אֹתוֹ וְאֶת־בְּנוֹ לֹא תִשְׁחֲטוּ בְּיוֹם אֶחָֽד ׃ Lematy: וְשׁוֹר (7794); אוֹ (176); שֶׂה (7716); אֹתוֹ (853); וְאֶת (853); בְּנוֹ (1121); לֹא (3808); תִשְׁחֲטוּ (7819); בְּיוֹם (3117); אֶחָֽד (259)."
+    },
+    {
+      "id": "orig.LEV.22.29",
+      "verseNumber": 29,
+      "text": "וְכִֽי־תִזְבְּחוּ זֶֽבַח־תּוֹדָה לַיהוָה לִֽרְצֹנְכֶם תִּזְבָּֽחוּ ׃ Lematy: וְכִֽי (3588); תִזְבְּחוּ (2076); זֶֽבַח (2077); תּוֹדָה (8426); לַיהוָה (3068); לִֽרְצֹנְכֶם (7522); תִּזְבָּֽחוּ (2076)."
+    },
+    {
+      "id": "orig.LEV.22.30",
+      "verseNumber": 30,
+      "text": "בַּיּוֹם הַהוּא יֵאָכֵל לֹֽא־תוֹתִירוּ מִמֶּנּוּ עַד־בֹּקֶר אֲנִי יְהוָֽה ׃ Lematy: בַּיּוֹם (3117); הַהוּא (1931); יֵאָכֵל (398); לֹֽא (3808); תוֹתִירוּ (3498); מִמֶּנּוּ (4480); עַד (5704); בֹּקֶר (1242); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.31",
+      "verseNumber": 31,
+      "text": "וּשְׁמַרְתֶּם מִצְוֺתַי וַעֲשִׂיתֶם אֹתָם אֲנִי יְהוָֽה ׃ Lematy: וּשְׁמַרְתֶּם (8104); מִצְוֺתַי (4687); וַעֲשִׂיתֶם (6213); אֹתָם (853); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.22.32",
+      "verseNumber": 32,
+      "text": "וְלֹא תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי וְנִקְדַּשְׁתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל אֲנִי יְהוָה מְקַדִּשְׁכֶֽם ׃ Lematy: וְלֹא (3808); תְחַלְּלוּ (2490); אֶת (853); שֵׁם (8034); קָדְשִׁי (6944); וְנִקְדַּשְׁתִּי (6942); בְּתוֹךְ (8432); בְּנֵי (1121); יִשְׂרָאֵל (3478); אֲנִי (589); יְהוָה (3068); מְקַדִּשְׁכֶֽם (6942)."
+    },
+    {
+      "id": "orig.LEV.22.33",
+      "verseNumber": 33,
+      "text": "הַמּוֹצִיא אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיוֹת לָכֶם לֵאלֹהִים אֲנִי יְהוָֽה ׃ פ Lematy: הַמּוֹצִיא (3318); אֶתְכֶם (853); מֵאֶרֶץ (776); מִצְרַיִם (4714); לִהְיוֹת (1961); לָכֶם (—); לֵאלֹהִים (430); אֲנִי (589); יְהוָֽה (3068)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.22",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: święte dary i oddzielenie → odcięcie w nieczystości → trędowaty, wyciek i dotknięcie nieczystego → obmycie i zachód słońca → padlina → nakaz i uświęcenie → obcy, przybysz i najemnik → córka kapłana → nieświadome zjedzenie i piąta część → ofiary bez skazy → zwierzęta ze skazą → młode przy matce → ofiara dziękczynna → uświęcenie imienia i wyjście z Egiptu.\n- קָדָשִׁים / קֹדֶשׁ oddano „święte dary / święty dar” — karta decyzji; נָזַר (werset drugi) — „trzymać się z dala”.\n- כָּרַת w formie biernej (werset trzeci) oddano „zostanie odcięta”, spójnie z rozdziałem dwudziestym — karta decyzji tamtego rozdziału obejmuje formułę.\n- צָרוּעַ (werset czwarty) oddano „trędowaty”, זָב — „z wyciekiem”, שִׁכְבַת־זֶרַע — „nasienie”; שֶׁרֶץ (werset piąty) — „pełzające zwierzę”.\n- נְבֵלָה וּטְרֵפָה (werset ósmy) oddano „padlina i rozszarpane zwierzę”; מִשְׁמֶרֶת (werset dziewiąty) — „nakaz” w znaczeniu powierzonej straży.\n- זָר oddano „obcy” (wersety dziesiąty, dwunasty i trzynasty) — karta decyzji; תּוֹשָׁב — „przybysz u kapłana”, שָׂכִיר — „najemnik”.\n- תְּרוּמָה (wersety dwunasty i piętnasty) oddano „dar ofiarny” — karta decyzji; חֲמִשִׁית (werset czternasty) — „piąta część”, liczba zapisana słownie.\n- עֲוֹן אַשְׁמָה (werset szesnasty) oddano „wina wymagająca ofiary za przewinienie” — karta decyzji.\n- תָּמִים oddano „bez skazy”, מוּם — „skaza”, spójnie z rozdziałem dwudziestym pierwszym; לְרָצוֹן / יֵרָצֶה — „aby została przyjęta / zostanie przyjęte” — karta decyzji.\n- זֶבַח שְׁלָמִים (werset dwudziesty pierwszy) oddano „ofiara pokoju”; נֶדֶר — „ślub”, נְדָבָה — „dobrowolny dar”; lista wad zwierząt w wersetach dwudziestym drugim, dwudziestym trzecim i dwudziestym czwartym oddana opisowo — karta decyzji.\n- זֶבַח תּוֹדָה (werset dwudziesty dziewiąty) oddano „ofiara dziękczynna” — karta decyzji; וְנִקְדַּשְׁתִּי (werset trzydziesty drugi) — „będę uświęcony”.\n- אַשְׁרֵי nie występuje w tym rozdziale; מַלְאָךְ nie występuje; חֶסֶד nie występuje.\n\n---\n\nKarty decyzji\n\n1. קָדָשִׁים / קֹדֶשׁ (wersety drugi, trzeci, czwarty, szósty, siódmy, dziesiąty, dwunasty, czternasty, piętnasty i szesnasty). A) „święte dary / święty dar” (rekomenduję) czy B) „świętości” czy C) „rzeczy święte”? Status: YELLOW.\n2. זָר (wersety dziesiąty, dwunasty i trzynasty). A) „obcy” (rekomenduję) czy B) „nie-kapłan” czy C) „postronny”? Status: YELLOW.\n3. תְּרוּמָה (wersety dwunasty i piętnasty). A) „dar ofiarny” (rekomenduję) czy B) „danina” czy C) „ofiarowanie”? Status: YELLOW.\n4. עֲוֹן אַשְׁמָה (werset szesnasty). A) „wina wymagająca ofiary za przewinienie” (rekomenduję) czy B) „wina przewinienia” czy C) „kara za przewinienie”? Status: YELLOW.\n5. לְרָצוֹן / יֵרָצֶה (wersety dziewiętnasty, dwudziesty, dwudziesty pierwszy, dwudziesty trzeci, dwudziesty piąty, dwudziesty siódmy i dwudziesty dziewiąty). A) „aby została przyjęta / zostanie przyjęte” (rekomenduję) czy B) „na upodobanie” czy C) „dla życzliwości”? Status: YELLOW.\n6. Lista wad zwierząt (wersety dwudziesty drugi, dwudziesty trzeci i dwudziesty czwarty). A) opisowo, jak w przekładzie (rekomenduję) czy B) terminami hodowlanymi czy C) dosłownie z objaśnieniami w warstwie Głębi? Status: YELLOW.\n7. זֶבַח תּוֹדָה (werset dwudziesty dziewiąty). A) „ofiara dziękczynna” (rekomenduję) czy B) „ofiara chwały” czy C) „ofiara wyznania”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 33; wersety Przekładu: 33; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.22",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty drugi uczy szacunku dla tego, co święte, i dla daru składanego Bogu: nie to, co zbywa i jest zepsute, ale to, co bez skazy. W środku stoi czułość: młode zwierzę siedem dni przy matce, matki i młodego nie zabija się tego samego dnia. Bóg, który wyprowadził z Egiptu, uświęca swój lud.\n\nPytania: Czy daję Bogu i ludziom to, co najlepsze, czy resztki? Czy szanuję to, co święte, w codziennych sprawach? Czy moja wdzięczność ma kształt konkretnego daru?\n\nGest na dziś: złóż dziękczynienie konkretnym czynem — oddaj komuś czas, uwagę albo pomoc z tego, co masz najlepszego, nie z resztek.\n\nModlitwa: PANIE, który mnie uświęcasz i wyprowadziłeś mnie z niewoli, przyjmij moje dziękczynienie i uczyń mnie świętym pośród ludzi. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

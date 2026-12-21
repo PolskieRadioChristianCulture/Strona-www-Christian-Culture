@@ -1,0 +1,803 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 25",
+  "chapter": 25,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 25",
+  "expectedVerseCount": 55,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/25/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Szabat ziemi",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Rok jubileuszowy",
+      "startVerse": 8,
+      "endVerse": 13
+    },
+    {
+      "title": "Uczciwy handel i błogosławieństwo ziemi",
+      "startVerse": 14,
+      "endVerse": 22
+    },
+    {
+      "title": "Ziemia należy do PANA — wykup posiadłości",
+      "startVerse": 23,
+      "endVerse": 28
+    },
+    {
+      "title": "Domy w miastach i posiadłość Lewitów",
+      "startVerse": 29,
+      "endVerse": 34
+    },
+    {
+      "title": "Pomoc zubożałemu bratu bez odsetek",
+      "startVerse": 35,
+      "endVerse": 38
+    },
+    {
+      "title": "Brat, który się sprzedał — nie jak niewolnik",
+      "startVerse": 39,
+      "endVerse": 46
+    },
+    {
+      "title": "Brat sprzedany przybyszowi — wykup",
+      "startVerse": 47,
+      "endVerse": 55
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.25.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza na górze Synaj, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.25.1"
+      ]
+    },
+    {
+      "id": "LEV.25.2",
+      "number": 2,
+      "text": "„Przemów do synów Izraela i powiedz im: Gdy wejdziecie do ziemi, którą Ja wam daję, ziemia będzie obchodzić szabat dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.25.2"
+      ]
+    },
+    {
+      "id": "LEV.25.3",
+      "number": 3,
+      "text": "Przez sześć lat będziesz obsiewał swoje pole i przez sześć lat będziesz przycinał swoją winnicę i zbierał jej plon.",
+      "sourceRefs": [
+        "orig.LEV.25.3"
+      ]
+    },
+    {
+      "id": "LEV.25.4",
+      "number": 4,
+      "text": "Lecz w siódmym roku ziemia będzie miała szabat całkowitego odpoczynku, szabat dla PANA; swojego pola nie obsiejesz i swojej winnicy nie przytniesz.",
+      "sourceRefs": [
+        "orig.LEV.25.4"
+      ]
+    },
+    {
+      "id": "LEV.25.5",
+      "number": 5,
+      "text": "Samorodnego plonu po twoich żniwach nie będziesz zbierał i winogron twojej nieprzycinanej winnicy nie będziesz obrywał; będzie to rok całkowitego odpoczynku dla ziemi.",
+      "sourceRefs": [
+        "orig.LEV.25.5"
+      ]
+    },
+    {
+      "id": "LEV.25.6",
+      "number": 6,
+      "text": "Szabat ziemi będzie wam na pokarm: tobie, twojemu słudze i twojej służebnicy, twojemu najemnikowi i osiadłemu przy tobie, którzy mieszkają u ciebie,",
+      "sourceRefs": [
+        "orig.LEV.25.6"
+      ]
+    },
+    {
+      "id": "LEV.25.7",
+      "number": 7,
+      "text": "oraz twojemu bydłu i dzikim zwierzętom w twojej ziemi; cały jej plon będzie na pokarm.",
+      "sourceRefs": [
+        "orig.LEV.25.7"
+      ]
+    },
+    {
+      "id": "LEV.25.8",
+      "number": 8,
+      "text": "Odliczysz sobie siedem szabatów lat, siedem lat siedem razy, a dni siedmiu szabatów lat będą dla ciebie czterdzieści dziewięć lat.",
+      "sourceRefs": [
+        "orig.LEV.25.8"
+      ]
+    },
+    {
+      "id": "LEV.25.9",
+      "number": 9,
+      "text": "Wtedy każesz zadąć w róg donośnego głosu w siódmym miesiącu, dziesiątego dnia miesiąca; w Dzień Przebłagania każecie zadąć w róg w całej waszej ziemi.",
+      "sourceRefs": [
+        "orig.LEV.25.9"
+      ]
+    },
+    {
+      "id": "LEV.25.10",
+      "number": 10,
+      "text": "Uświęcicie pięćdziesiąty rok i ogłosicie w ziemi wolność wszystkim jej mieszkańcom. Będzie to dla was jubileusz; każdy wróci do swojej posiadłości i każdy wróci do swojej rodziny.",
+      "sourceRefs": [
+        "orig.LEV.25.10"
+      ]
+    },
+    {
+      "id": "LEV.25.11",
+      "number": 11,
+      "text": "Jubileuszem będzie dla was ten pięćdziesiąty rok: nie będziecie siać, nie będziecie zbierać jej samorodnego plonu i nie będziecie obrywać jej nieprzycinanych winogron.",
+      "sourceRefs": [
+        "orig.LEV.25.11"
+      ]
+    },
+    {
+      "id": "LEV.25.12",
+      "number": 12,
+      "text": "Gdyż jest to jubileusz, będzie dla was święty; z pola będziecie jeść jej plon.",
+      "sourceRefs": [
+        "orig.LEV.25.12"
+      ]
+    },
+    {
+      "id": "LEV.25.13",
+      "number": 13,
+      "text": "W tym roku jubileuszowym każdy wróci do swojej posiadłości.",
+      "sourceRefs": [
+        "orig.LEV.25.13"
+      ]
+    },
+    {
+      "id": "LEV.25.14",
+      "number": 14,
+      "text": "Jeśli sprzedacie coś swojemu bliźniemu albo kupicie z ręki swojego bliźniego, niech nikt nie krzywdzi swojego brata.",
+      "sourceRefs": [
+        "orig.LEV.25.14"
+      ]
+    },
+    {
+      "id": "LEV.25.15",
+      "number": 15,
+      "text": "Według liczby lat po jubileuszu kupisz od swojego bliźniego; według liczby lat plonów on ci sprzeda.",
+      "sourceRefs": [
+        "orig.LEV.25.15"
+      ]
+    },
+    {
+      "id": "LEV.25.16",
+      "number": 16,
+      "text": "Według wielu lat zwiększysz cenę jego kupna, a według niewielu lat zmniejszysz cenę jego kupna, gdyż liczbę plonów on ci sprzedaje.",
+      "sourceRefs": [
+        "orig.LEV.25.16"
+      ]
+    },
+    {
+      "id": "LEV.25.17",
+      "number": 17,
+      "text": "Nikt nie będzie krzywdził swojego bliźniego, lecz będziesz bał się swojego Boga, gdyż Ja jestem PAN, wasz Bóg.",
+      "sourceRefs": [
+        "orig.LEV.25.17"
+      ]
+    },
+    {
+      "id": "LEV.25.18",
+      "number": 18,
+      "text": "Wypełniajcie Moje ustawy i strzeżcie Moich praw i wypełniajcie je, a będziecie mieszkać bezpiecznie w ziemi.",
+      "sourceRefs": [
+        "orig.LEV.25.18"
+      ]
+    },
+    {
+      "id": "LEV.25.19",
+      "number": 19,
+      "text": "Ziemia wyda swój owoc, będziecie jeść do sytości i mieszkać bezpiecznie na niej.",
+      "sourceRefs": [
+        "orig.LEV.25.19"
+      ]
+    },
+    {
+      "id": "LEV.25.20",
+      "number": 20,
+      "text": "Jeśli powiecie: Co będziemy jeść w siódmym roku? Oto nie będziemy siać ani zbierać naszego plonu —",
+      "sourceRefs": [
+        "orig.LEV.25.20"
+      ]
+    },
+    {
+      "id": "LEV.25.21",
+      "number": 21,
+      "text": "to Ja poślę wam Moje błogosławieństwo w szóstym roku i wyda plon na trzy lata.",
+      "sourceRefs": [
+        "orig.LEV.25.21"
+      ]
+    },
+    {
+      "id": "LEV.25.22",
+      "number": 22,
+      "text": "W ósmym roku będziecie siać i jeść ze starego plonu aż do dziewiątego roku; aż nadejdzie jej plon, będziecie jeść stare.",
+      "sourceRefs": [
+        "orig.LEV.25.22"
+      ]
+    },
+    {
+      "id": "LEV.25.23",
+      "number": 23,
+      "text": "Ziemia nie będzie sprzedawana na stałe, gdyż ziemia jest Moja, a wy jesteście u Mnie przybyszami i osiadłymi.",
+      "sourceRefs": [
+        "orig.LEV.25.23"
+      ]
+    },
+    {
+      "id": "LEV.25.24",
+      "number": 24,
+      "text": "W całej ziemi waszej posiadłości dacie ziemi prawo wykupu.",
+      "sourceRefs": [
+        "orig.LEV.25.24"
+      ]
+    },
+    {
+      "id": "LEV.25.25",
+      "number": 25,
+      "text": "Jeśli twój brat zubożeje i sprzeda coś ze swojej posiadłości, przyjdzie jego najbliższy wykupiciel i wykupi to, co sprzedał jego brat.",
+      "sourceRefs": [
+        "orig.LEV.25.25"
+      ]
+    },
+    {
+      "id": "LEV.25.26",
+      "number": 26,
+      "text": "Jeśli mężczyzna nie będzie miał wykupiciela, lecz sam się dorobi i zdobędzie dość na swój wykup,",
+      "sourceRefs": [
+        "orig.LEV.25.26"
+      ]
+    },
+    {
+      "id": "LEV.25.27",
+      "number": 27,
+      "text": "obliczy lata swojej sprzedaży i zwróci nadwyżkę mężczyźnie, któremu sprzedał, i wróci do swojej posiadłości.",
+      "sourceRefs": [
+        "orig.LEV.25.27"
+      ]
+    },
+    {
+      "id": "LEV.25.28",
+      "number": 28,
+      "text": "Jeśli nie zdobędzie dość, aby mu zwrócić, to, co sprzedał, pozostanie w ręku kupującego aż do roku jubileuszowego; w jubileuszu wyjdzie z jego ręki, a on wróci do swojej posiadłości.",
+      "sourceRefs": [
+        "orig.LEV.25.28"
+      ]
+    },
+    {
+      "id": "LEV.25.29",
+      "number": 29,
+      "text": "Jeśli mężczyzna sprzeda dom mieszkalny w mieście otoczonym murem, jego wykup będzie możliwy aż do upływu roku jego sprzedaży; przez pełny rok będzie trwał jego wykup.",
+      "sourceRefs": [
+        "orig.LEV.25.29"
+      ]
+    },
+    {
+      "id": "LEV.25.30",
+      "number": 30,
+      "text": "Jeśli nie zostanie wykupiony, aż upłynie mu cały rok, dom, który jest w mieście mającym mur, przejdzie na stałe na własność kupującego go dla jego pokoleń; nie wyjdzie w jubileuszu.",
+      "sourceRefs": [
+        "orig.LEV.25.30"
+      ]
+    },
+    {
+      "id": "LEV.25.31",
+      "number": 31,
+      "text": "Domy we wsiach, które nie mają muru wokół, będą liczone jak pole ziemi; będzie dla niego wykup i wyjdzie w jubileuszu.",
+      "sourceRefs": [
+        "orig.LEV.25.31"
+      ]
+    },
+    {
+      "id": "LEV.25.32",
+      "number": 32,
+      "text": "Co do miast Lewitów, domów w miastach ich posiadłości: Lewici będą mieli wieczysty wykup.",
+      "sourceRefs": [
+        "orig.LEV.25.32"
+      ]
+    },
+    {
+      "id": "LEV.25.33",
+      "number": 33,
+      "text": "Jeśli ktoś wykupi od Lewitów, sprzedany dom i miasto jego posiadłości wyjdzie w jubileuszu, gdyż domy miast Lewitów są ich posiadłością pośród synów Izraela.",
+      "sourceRefs": [
+        "orig.LEV.25.33"
+      ]
+    },
+    {
+      "id": "LEV.25.34",
+      "number": 34,
+      "text": "Pola pastwisk ich miast nie będą sprzedawane, gdyż jest to ich wieczysta posiadłość.",
+      "sourceRefs": [
+        "orig.LEV.25.34"
+      ]
+    },
+    {
+      "id": "LEV.25.35",
+      "number": 35,
+      "text": "Jeśli twój brat zubożeje i jego ręka osłabnie przy tobie, wesprzyj go; jako przybysz i osiadły będzie żył przy tobie.",
+      "sourceRefs": [
+        "orig.LEV.25.35"
+      ]
+    },
+    {
+      "id": "LEV.25.36",
+      "number": 36,
+      "text": "Nie bierz od niego odsetek ani dopłaty, lecz bój się swojego Boga, aby twój brat żył przy tobie.",
+      "sourceRefs": [
+        "orig.LEV.25.36"
+      ]
+    },
+    {
+      "id": "LEV.25.37",
+      "number": 37,
+      "text": "Swoich pieniędzy nie dasz mu na odsetki i swojej żywności nie dasz na dopłatę.",
+      "sourceRefs": [
+        "orig.LEV.25.37"
+      ]
+    },
+    {
+      "id": "LEV.25.38",
+      "number": 38,
+      "text": "Ja jestem PAN, wasz Bóg, który wyprowadziłem was z ziemi Egiptu, aby dać wam ziemię Kanaan i być waszym Bogiem.",
+      "sourceRefs": [
+        "orig.LEV.25.38"
+      ]
+    },
+    {
+      "id": "LEV.25.39",
+      "number": 39,
+      "text": "Jeśli twój brat przy tobie zubożeje i sprzeda się tobie, nie będziesz go obarczał pracą niewolnika.",
+      "sourceRefs": [
+        "orig.LEV.25.39"
+      ]
+    },
+    {
+      "id": "LEV.25.40",
+      "number": 40,
+      "text": "Jak najemnik, jak osiadły będzie przy tobie; aż do roku jubileuszowego będzie przy tobie pracował.",
+      "sourceRefs": [
+        "orig.LEV.25.40"
+      ]
+    },
+    {
+      "id": "LEV.25.41",
+      "number": 41,
+      "text": "Wtedy wyjdzie od ciebie, on i jego synowie z nim, i wróci do swojej rodziny i do posiadłości swoich ojców wróci.",
+      "sourceRefs": [
+        "orig.LEV.25.41"
+      ]
+    },
+    {
+      "id": "LEV.25.42",
+      "number": 42,
+      "text": "Gdyż oni są Moimi sługami, których wyprowadziłem z ziemi Egiptu; nie będą sprzedawani jak sprzedaje się niewolnika.",
+      "sourceRefs": [
+        "orig.LEV.25.42"
+      ]
+    },
+    {
+      "id": "LEV.25.43",
+      "number": 43,
+      "text": "Nie będziesz nad nim panował surowo, lecz będziesz bał się swojego Boga.",
+      "sourceRefs": [
+        "orig.LEV.25.43"
+      ]
+    },
+    {
+      "id": "LEV.25.44",
+      "number": 44,
+      "text": "Twój sługa i twoja służebnica, których będziesz miał: z narodów, które są wokół was, od nich kupicie sługę i służebnicę.",
+      "sourceRefs": [
+        "orig.LEV.25.44"
+      ]
+    },
+    {
+      "id": "LEV.25.45",
+      "number": 45,
+      "text": "Także spośród synów osiadłych mieszkających przy was, od nich kupicie i z ich rodzin, które są przy was, które urodziły się w waszej ziemi; będą waszą posiadłością.",
+      "sourceRefs": [
+        "orig.LEV.25.45"
+      ]
+    },
+    {
+      "id": "LEV.25.46",
+      "number": 46,
+      "text": "Przekażecie ich w dziedzictwo swoim synom po was, aby odziedziczyli ich jako posiadłość na zawsze; ich pracą będziecie się posługiwać, lecz nad swoimi braćmi, synami Izraela, nikt nie będzie panował surowo nad swoim bratem.",
+      "sourceRefs": [
+        "orig.LEV.25.46"
+      ]
+    },
+    {
+      "id": "LEV.25.47",
+      "number": 47,
+      "text": "Jeśli ręka przybysza i osiadłego przy tobie się dorobi, a twój brat przy nim zubożeje i sprzeda się przybyszowi osiadłemu przy tobie albo potomkowi rodziny przybysza,",
+      "sourceRefs": [
+        "orig.LEV.25.47"
+      ]
+    },
+    {
+      "id": "LEV.25.48",
+      "number": 48,
+      "text": "po sprzedaniu się będzie miał wykup; jeden z jego braci go wykupi,",
+      "sourceRefs": [
+        "orig.LEV.25.48"
+      ]
+    },
+    {
+      "id": "LEV.25.49",
+      "number": 49,
+      "text": "albo jego wuj, albo syn jego wuja go wykupi, albo ktoś z bliskich krewnych jego ciała, z jego rodziny, go wykupi, albo jeśli sam się dorobi, wykupi się sam.",
+      "sourceRefs": [
+        "orig.LEV.25.49"
+      ]
+    },
+    {
+      "id": "LEV.25.50",
+      "number": 50,
+      "text": "Obliczy z kupującym go od roku, w którym się jemu sprzedał, aż do roku jubileuszowego, a pieniądze jego sprzedaży będą według liczby lat; jak dni najemnika będzie przy nim.",
+      "sourceRefs": [
+        "orig.LEV.25.50"
+      ]
+    },
+    {
+      "id": "LEV.25.51",
+      "number": 51,
+      "text": "Jeśli jeszcze wiele lat pozostało, według nich zwróci swój wykup z pieniędzy swojego kupna.",
+      "sourceRefs": [
+        "orig.LEV.25.51"
+      ]
+    },
+    {
+      "id": "LEV.25.52",
+      "number": 52,
+      "text": "Jeśli niewiele lat pozostało do roku jubileuszowego, obliczy mu; według swoich lat zwróci swój wykup.",
+      "sourceRefs": [
+        "orig.LEV.25.52"
+      ]
+    },
+    {
+      "id": "LEV.25.53",
+      "number": 53,
+      "text": "Jak najemnik rok po roku będzie przy nim; nie będzie nad nim panował surowo na twoich oczach.",
+      "sourceRefs": [
+        "orig.LEV.25.53"
+      ]
+    },
+    {
+      "id": "LEV.25.54",
+      "number": 54,
+      "text": "Jeśli w ten sposób nie zostanie wykupiony, wyjdzie w roku jubileuszowym, on i jego synowie z nim.",
+      "sourceRefs": [
+        "orig.LEV.25.54"
+      ]
+    },
+    {
+      "id": "LEV.25.55",
+      "number": 55,
+      "text": "Gdyż synowie Izraela są Moimi sługami; oni są Moimi sługami, których wyprowadziłem z ziemi Egiptu. Ja jestem PAN, wasz Bóg”.",
+      "sourceRefs": [
+        "orig.LEV.25.55"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.25.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה בְּהַר סִינַי לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); בְּהַר (2022); סִינַי (5514); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.25.2",
+      "verseNumber": 2,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם כִּי תָבֹאוּ אֶל־הָאָרֶץ אֲשֶׁר אֲנִי נֹתֵן לָכֶם וְשָׁבְתָה הָאָרֶץ שַׁבָּת לַיהוָֽה ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְאָמַרְתָּ (559); אֲלֵהֶם (413); כִּי (3588); תָבֹאוּ (935); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); אֲנִי (589); נֹתֵן (5414); לָכֶם (—); וְשָׁבְתָה (7673); הָאָרֶץ (776); שַׁבָּת (7676); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.25.3",
+      "verseNumber": 3,
+      "text": "שֵׁשׁ שָׁנִים תִּזְרַע שָׂדֶךָ וְשֵׁשׁ שָׁנִים תִּזְמֹר כַּרְמֶךָ וְאָסַפְתָּ אֶת־תְּבוּאָתָֽהּ ׃ Lematy: שֵׁשׁ (8337); שָׁנִים (8141); תִּזְרַע (2232); שָׂדֶךָ (7704); וְשֵׁשׁ (8337); שָׁנִים (8141); תִּזְמֹר (2168); כַּרְמֶךָ (3754); וְאָסַפְתָּ (622); אֶת (853); תְּבוּאָתָֽהּ (8393)."
+    },
+    {
+      "id": "orig.LEV.25.4",
+      "verseNumber": 4,
+      "text": "וּבַשָּׁנָה הַשְּׁבִיעִת שַׁבַּת שַׁבָּתוֹן יִהְיֶה לָאָרֶץ שַׁבָּת לַיהוָה שָֽׂדְךָ לֹא תִזְרָע וְכַרְמְךָ לֹא תִזְמֹֽר ׃ Lematy: וּבַשָּׁנָה (8141); הַשְּׁבִיעִת (7637); שַׁבַּת (7676); שַׁבָּתוֹן (7677); יִהְיֶה (1961); לָאָרֶץ (776); שַׁבָּת (7676); לַיהוָה (3068); שָֽׂדְךָ (7704); לֹא (3808); תִזְרָע (2232); וְכַרְמְךָ (3754); לֹא (3808); תִזְמֹֽר (2168)."
+    },
+    {
+      "id": "orig.LEV.25.5",
+      "verseNumber": 5,
+      "text": "אֵת סְפִיחַ קְצִֽירְךָ לֹא תִקְצוֹר וְאֶת־עִנְּבֵי נְזִירֶךָ לֹא תִבְצֹר שְׁנַת שַׁבָּתוֹן יִהְיֶה לָאָֽרֶץ ׃ Lematy: אֵת (853); סְפִיחַ (5599); קְצִֽירְךָ (7105); לֹא (3808); תִקְצוֹר (7114); וְאֶת (853); עִנְּבֵי (6025); נְזִירֶךָ (5139); לֹא (3808); תִבְצֹר (1219); שְׁנַת (8141); שַׁבָּתוֹן (7677); יִהְיֶה (1961); לָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.25.6",
+      "verseNumber": 6,
+      "text": "וְהָיְתָה שַׁבַּת הָאָרֶץ לָכֶם לְאָכְלָה לְךָ וּלְעַבְדְּךָ וְלַאֲמָתֶךָ וְלִשְׂכִֽירְךָ וּלְתוֹשָׁבְךָ הַגָּרִים עִמָּֽךְ ׃ Lematy: וְהָיְתָה (1961); שַׁבַּת (7676); הָאָרֶץ (776); לָכֶם (—); לְאָכְלָה (402); לְךָ (—); וּלְעַבְדְּךָ (5650); וְלַאֲמָתֶךָ (519); וְלִשְׂכִֽירְךָ (7916); וּלְתוֹשָׁבְךָ (8453); הַגָּרִים (1481); עִמָּֽךְ (5973)."
+    },
+    {
+      "id": "orig.LEV.25.7",
+      "verseNumber": 7,
+      "text": "וְלִבְהֶמְתְּךָ וְלַֽחַיָּה אֲשֶׁר בְּאַרְצֶךָ תִּהְיֶה כָל־תְּבוּאָתָהּ לֶאֱכֹֽל ׃ ס Lematy: וְלִבְהֶמְתְּךָ (929); וְלַֽחַיָּה (2416); אֲשֶׁר (834); בְּאַרְצֶךָ (776); תִּהְיֶה (1961); כָל (3605); תְּבוּאָתָהּ (8393); לֶאֱכֹֽל (398)."
+    },
+    {
+      "id": "orig.LEV.25.8",
+      "verseNumber": 8,
+      "text": "וְסָפַרְתָּ לְךָ שֶׁבַע שַׁבְּתֹת שָׁנִים שֶׁבַע שָׁנִים שֶׁבַע פְּעָמִים וְהָיוּ לְךָ יְמֵי שֶׁבַע שַׁבְּתֹת הַשָּׁנִים תֵּשַׁע וְאַרְבָּעִים שָׁנָֽה ׃ Lematy: וְסָפַרְתָּ (5608); לְךָ (—); שֶׁבַע (7651); שַׁבְּתֹת (7676); שָׁנִים (8141); שֶׁבַע (7651); שָׁנִים (8141); שֶׁבַע (7651); פְּעָמִים (6471); וְהָיוּ (1961); לְךָ (—); יְמֵי (3117); שֶׁבַע (7651); שַׁבְּתֹת (7676); הַשָּׁנִים (8141); תֵּשַׁע (8672); וְאַרְבָּעִים (705); שָׁנָֽה (8141)."
+    },
+    {
+      "id": "orig.LEV.25.9",
+      "verseNumber": 9,
+      "text": "וְהַֽעֲבַרְתָּ שׁוֹפַר תְּרוּעָה בַּחֹדֶשׁ הַשְּׁבִעִי בֶּעָשׂוֹר לַחֹדֶשׁ בְּיוֹם הַכִּפֻּרִים תַּעֲבִירוּ שׁוֹפָר בְּכָל־אַרְצְכֶֽם ׃ Lematy: וְהַֽעֲבַרְתָּ (5674); שׁוֹפַר (7782); תְּרוּעָה (8643); בַּחֹדֶשׁ (2320); הַשְּׁבִעִי (7637); בֶּעָשׂוֹר (6218); לַחֹדֶשׁ (2320); בְּיוֹם (3117); הַכִּפֻּרִים (3725); תַּעֲבִירוּ (5674); שׁוֹפָר (7782); בְּכָל (3605); אַרְצְכֶֽם (776)."
+    },
+    {
+      "id": "orig.LEV.25.10",
+      "verseNumber": 10,
+      "text": "וְקִדַּשְׁתֶּם אֵת שְׁנַת הַחֲמִשִּׁים שָׁנָה וּקְרָאתֶם דְּרוֹר בָּאָרֶץ לְכָל־יֹשְׁבֶיהָ יוֹבֵל הִוא תִּהְיֶה לָכֶם וְשַׁבְתֶּם אִישׁ אֶל־אֲחֻזָּתוֹ וְאִישׁ אֶל־מִשְׁפַּחְתּוֹ תָּשֻֽׁבוּ ׃ Lematy: וְקִדַּשְׁתֶּם (6942); אֵת (853); שְׁנַת (8141); הַחֲמִשִּׁים (2572); שָׁנָה (8141); וּקְרָאתֶם (7121); דְּרוֹר (1865); בָּאָרֶץ (776); לְכָל (3605); יֹשְׁבֶיהָ (3427); יוֹבֵל (3104); הִוא (1931); תִּהְיֶה (1961); לָכֶם (—); וְשַׁבְתֶּם (7725); אִישׁ (376); אֶל (413); אֲחֻזָּתוֹ (272); וְאִישׁ (376); אֶל (413); מִשְׁפַּחְתּוֹ (4940); תָּשֻֽׁבוּ (7725)."
+    },
+    {
+      "id": "orig.LEV.25.11",
+      "verseNumber": 11,
+      "text": "יוֹבֵל הִוא שְׁנַת הַחֲמִשִּׁים שָׁנָה תִּהְיֶה לָכֶם לֹא תִזְרָעוּ וְלֹא תִקְצְרוּ אֶת־סְפִיחֶיהָ וְלֹא תִבְצְרוּ אֶת־נְזִרֶֽיהָ ׃ Lematy: יוֹבֵל (3104); הִוא (1931); שְׁנַת (8141); הַחֲמִשִּׁים (2572); שָׁנָה (8141); תִּהְיֶה (1961); לָכֶם (—); לֹא (3808); תִזְרָעוּ (2232); וְלֹא (3808); תִקְצְרוּ (7114); אֶת (853); סְפִיחֶיהָ (5599); וְלֹא (3808); תִבְצְרוּ (1219); אֶת (853); נְזִרֶֽיהָ (5139)."
+    },
+    {
+      "id": "orig.LEV.25.12",
+      "verseNumber": 12,
+      "text": "כִּי יוֹבֵל הִוא קֹדֶשׁ תִּהְיֶה לָכֶם מִן־הַשָּׂדֶה תֹּאכְלוּ אֶת־תְּבוּאָתָֽהּ ׃ Lematy: כִּי (3588); יוֹבֵל (3104); הִוא (1931); קֹדֶשׁ (6944); תִּהְיֶה (1961); לָכֶם (—); מִן (4480); הַשָּׂדֶה (7704); תֹּאכְלוּ (398); אֶת (853); תְּבוּאָתָֽהּ (8393)."
+    },
+    {
+      "id": "orig.LEV.25.13",
+      "verseNumber": 13,
+      "text": "בִּשְׁנַת הַיּוֹבֵל הַזֹּאת תָּשֻׁבוּ אִישׁ אֶל־אֲחֻזָּתֽוֹ ׃ Lematy: בִּשְׁנַת (8141); הַיּוֹבֵל (3104); הַזֹּאת (2063); תָּשֻׁבוּ (7725); אִישׁ (376); אֶל (413); אֲחֻזָּתֽוֹ (272)."
+    },
+    {
+      "id": "orig.LEV.25.14",
+      "verseNumber": 14,
+      "text": "וְכִֽי־תִמְכְּרוּ מִמְכָּר לַעֲמִיתֶךָ אוֹ קָנֹה מִיַּד עֲמִיתֶךָ אַל־תּוֹנוּ אִישׁ אֶת־אָחִֽיו ׃ Lematy: וְכִֽי (3588); תִמְכְּרוּ (4376); מִמְכָּר (4465); לַעֲמִיתֶךָ (5997); אוֹ (176); קָנֹה (7069); מִיַּד (3027); עֲמִיתֶךָ (5997); אַל (408); תּוֹנוּ (3238); אִישׁ (376); אֶת (853); אָחִֽיו (251)."
+    },
+    {
+      "id": "orig.LEV.25.15",
+      "verseNumber": 15,
+      "text": "בְּמִסְפַּר שָׁנִים אַחַר הַיּוֹבֵל תִּקְנֶה מֵאֵת עֲמִיתֶךָ בְּמִסְפַּר שְׁנֵֽי־תְבוּאֹת יִמְכָּר־לָֽךְ ׃ Lematy: בְּמִסְפַּר (4557); שָׁנִים (8141); אַחַר (310); הַיּוֹבֵל (3104); תִּקְנֶה (7069); מֵאֵת (854); עֲמִיתֶךָ (5997); בְּמִסְפַּר (4557); שְׁנֵֽי (8141); תְבוּאֹת (8393); יִמְכָּר (4376); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.LEV.25.16",
+      "verseNumber": 16,
+      "text": "לְפִי רֹב הַשָּׁנִים תַּרְבֶּה מִקְנָתוֹ וּלְפִי מְעֹט הַשָּׁנִים תַּמְעִיט מִקְנָתוֹ כִּי מִסְפַּר תְּבוּאֹת הוּא מֹכֵר לָֽךְ ׃ Lematy: לְפִי (6310); רֹב (7230); הַשָּׁנִים (8141); תַּרְבֶּה (7235); מִקְנָתוֹ (4736); וּלְפִי (6310); מְעֹט (4591); הַשָּׁנִים (8141); תַּמְעִיט (4591); מִקְנָתוֹ (4736); כִּי (3588); מִסְפַּר (4557); תְּבוּאֹת (8393); הוּא (1931); מֹכֵר (4376); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.LEV.25.17",
+      "verseNumber": 17,
+      "text": "וְלֹא תוֹנוּ אִישׁ אֶת־עֲמִיתוֹ וְיָרֵאתָ מֵֽאֱלֹהֶיךָ כִּי אֲנִי יְהֹוָה אֱלֹהֵיכֶֽם ׃ Lematy: וְלֹא (3808); תוֹנוּ (3238); אִישׁ (376); אֶת (853); עֲמִיתוֹ (5997); וְיָרֵאתָ (3372); מֵֽאֱלֹהֶיךָ (430); כִּי (3588); אֲנִי (589); יְהֹוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    },
+    {
+      "id": "orig.LEV.25.18",
+      "verseNumber": 18,
+      "text": "וַעֲשִׂיתֶם אֶת־חֻקֹּתַי וְאֶת־מִשְׁפָּטַי תִּשְׁמְרוּ וַעֲשִׂיתֶם אֹתָם וִֽישַׁבְתֶּם עַל־הָאָרֶץ לָבֶֽטַח ׃ Lematy: וַעֲשִׂיתֶם (6213); אֶת (853); חֻקֹּתַי (2708); וְאֶת (853); מִשְׁפָּטַי (4941); תִּשְׁמְרוּ (8104); וַעֲשִׂיתֶם (6213); אֹתָם (853); וִֽישַׁבְתֶּם (3427); עַל (5921); הָאָרֶץ (776); לָבֶֽטַח (983)."
+    },
+    {
+      "id": "orig.LEV.25.19",
+      "verseNumber": 19,
+      "text": "וְנָתְנָה הָאָרֶץ פִּרְיָהּ וַאֲכַלְתֶּם לָשֹׂבַע וִֽישַׁבְתֶּם לָבֶטַח עָלֶֽיהָ ׃ Lematy: וְנָתְנָה (5414); הָאָרֶץ (776); פִּרְיָהּ (6529); וַאֲכַלְתֶּם (398); לָשֹׂבַע (7648); וִֽישַׁבְתֶּם (3427); לָבֶטַח (983); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.LEV.25.20",
+      "verseNumber": 20,
+      "text": "וְכִי תֹאמְרוּ מַה־נֹּאכַל בַּשָּׁנָה הַשְּׁבִיעִת הֵן לֹא נִזְרָע וְלֹא נֶאֱסֹף אֶת־תְּבוּאָתֵֽנוּ ׃ Lematy: וְכִי (3588); תֹאמְרוּ (559); מַה (4100); נֹּאכַל (398); בַּשָּׁנָה (8141); הַשְּׁבִיעִת (7637); הֵן (2005); לֹא (3808); נִזְרָע (2232); וְלֹא (3808); נֶאֱסֹף (622); אֶת (853); תְּבוּאָתֵֽנוּ (8393)."
+    },
+    {
+      "id": "orig.LEV.25.21",
+      "verseNumber": 21,
+      "text": "וְצִוִּיתִי אֶת־בִּרְכָתִי לָכֶם בַּשָּׁנָה הַשִּׁשִּׁית וְעָשָׂת אֶת־הַתְּבוּאָה לִשְׁלֹשׁ הַשָּׁנִֽים ׃ Lematy: וְצִוִּיתִי (6680); אֶת (853); בִּרְכָתִי (1293); לָכֶם (—); בַּשָּׁנָה (8141); הַשִּׁשִּׁית (8345); וְעָשָׂת (6213); אֶת (853); הַתְּבוּאָה (8393); לִשְׁלֹשׁ (7969); הַשָּׁנִֽים (8141)."
+    },
+    {
+      "id": "orig.LEV.25.22",
+      "verseNumber": 22,
+      "text": "וּזְרַעְתֶּם אֵת הַשָּׁנָה הַשְּׁמִינִת וַאֲכַלְתֶּם מִן־הַתְּבוּאָה יָשָׁן עַד הַשָּׁנָה הַתְּשִׁיעִת עַד־בּוֹא תְּבוּאָתָהּ תֹּאכְלוּ יָשָֽׁן ׃ Lematy: וּזְרַעְתֶּם (2232); אֵת (853); הַשָּׁנָה (8141); הַשְּׁמִינִת (8066); וַאֲכַלְתֶּם (398); מִן (4480); הַתְּבוּאָה (8393); יָשָׁן (3465); עַד (5704); הַשָּׁנָה (8141); הַתְּשִׁיעִת (8671); עַד (5704); בּוֹא (935); תְּבוּאָתָהּ (8393); תֹּאכְלוּ (398); יָשָֽׁן (3465)."
+    },
+    {
+      "id": "orig.LEV.25.23",
+      "verseNumber": 23,
+      "text": "וְהָאָרֶץ לֹא תִמָּכֵר לִצְמִתֻת כִּי־לִי הָאָרֶץ כִּֽי־גֵרִים וְתוֹשָׁבִים אַתֶּם עִמָּדִֽי ׃ Lematy: וְהָאָרֶץ (776); לֹא (3808); תִמָּכֵר (4376); לִצְמִתֻת (6783); כִּי (3588); לִי (—); הָאָרֶץ (776); כִּֽי (3588); גֵרִים (1616); וְתוֹשָׁבִים (8453); אַתֶּם (859); עִמָּדִֽי (5978)."
+    },
+    {
+      "id": "orig.LEV.25.24",
+      "verseNumber": 24,
+      "text": "וּבְכֹל אֶרֶץ אֲחֻזַּתְכֶם גְּאֻלָּה תִּתְּנוּ לָאָֽרֶץ ׃ ס Lematy: וּבְכֹל (3605); אֶרֶץ (776); אֲחֻזַּתְכֶם (272); גְּאֻלָּה (1353); תִּתְּנוּ (5414); לָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.25.25",
+      "verseNumber": 25,
+      "text": "כִּֽי־יָמוּךְ אָחִיךָ וּמָכַר מֵאֲחֻזָּתוֹ וּבָא גֹֽאֲלוֹ הַקָּרֹב אֵלָיו וְגָאַל אֵת מִמְכַּר אָחִֽיו ׃ Lematy: כִּֽי (3588); יָמוּךְ (4134); אָחִיךָ (251); וּמָכַר (4376); מֵאֲחֻזָּתוֹ (272); וּבָא (935); גֹֽאֲלוֹ (1350); הַקָּרֹב (7138); אֵלָיו (413); וְגָאַל (1350); אֵת (853); מִמְכַּר (4465); אָחִֽיו (251)."
+    },
+    {
+      "id": "orig.LEV.25.26",
+      "verseNumber": 26,
+      "text": "וְאִישׁ כִּי לֹא יִֽהְיֶה־לּוֹ גֹּאֵל וְהִשִּׂיגָה יָדוֹ וּמָצָא כְּדֵי גְאֻלָּתֽוֹ ׃ Lematy: וְאִישׁ (376); כִּי (3588); לֹא (3808); יִֽהְיֶה (1961); לּוֹ (—); גֹּאֵל (1350); וְהִשִּׂיגָה (5381); יָדוֹ (3027); וּמָצָא (4672); כְּדֵי (1767); גְאֻלָּתֽוֹ (1353)."
+    },
+    {
+      "id": "orig.LEV.25.27",
+      "verseNumber": 27,
+      "text": "וְחִשַּׁב אֶת־שְׁנֵי מִמְכָּרוֹ וְהֵשִׁיב אֶת־הָעֹדֵף לָאִישׁ אֲשֶׁר מָֽכַר־לוֹ וְשָׁב לַאֲחֻזָּתֽוֹ ׃ Lematy: וְחִשַּׁב (2803); אֶת (853); שְׁנֵי (8141); מִמְכָּרוֹ (4465); וְהֵשִׁיב (7725); אֶת (853); הָעֹדֵף (5736); לָאִישׁ (376); אֲשֶׁר (834); מָֽכַר (4376); לוֹ (—); וְשָׁב (7725); לַאֲחֻזָּתֽוֹ (272)."
+    },
+    {
+      "id": "orig.LEV.25.28",
+      "verseNumber": 28,
+      "text": "וְאִם לֹֽא־מָֽצְאָה יָדוֹ דֵּי הָשִׁיב לוֹ וְהָיָה מִמְכָּרוֹ בְּיַד הַקֹּנֶה אֹתוֹ עַד שְׁנַת הַיּוֹבֵל וְיָצָא בַּיֹּבֵל וְשָׁב לַאֲחֻזָּתֽוֹ ׃ Lematy: וְאִם (518); לֹֽא (3808); מָֽצְאָה (4672); יָדוֹ (3027); דֵּי (1767); הָשִׁיב (7725); לוֹ (—); וְהָיָה (1961); מִמְכָּרוֹ (4465); בְּיַד (3027); הַקֹּנֶה (7069); אֹתוֹ (853); עַד (5704); שְׁנַת (8141); הַיּוֹבֵל (3104); וְיָצָא (3318); בַּיֹּבֵל (3104); וְשָׁב (7725); לַאֲחֻזָּתֽוֹ (272)."
+    },
+    {
+      "id": "orig.LEV.25.29",
+      "verseNumber": 29,
+      "text": "וְאִישׁ כִּֽי־יִמְכֹּר בֵּית־מוֹשַׁב עִיר חוֹמָה וְהָיְתָה גְּאֻלָּתוֹ עַד־תֹּם שְׁנַת מִמְכָּרוֹ יָמִים תִּהְיֶה גְאֻלָּתֽוֹ ׃ Lematy: וְאִישׁ (376); כִּֽי (3588); יִמְכֹּר (4376); בֵּית (1004); מוֹשַׁב (4186); עִיר (5892); חוֹמָה (2346); וְהָיְתָה (1961); גְּאֻלָּתוֹ (1353); עַד (5704); תֹּם (8537); שְׁנַת (8141); מִמְכָּרוֹ (4465); יָמִים (3117); תִּהְיֶה (1961); גְאֻלָּתֽוֹ (1353)."
+    },
+    {
+      "id": "orig.LEV.25.30",
+      "verseNumber": 30,
+      "text": "וְאִם לֹֽא־יִגָּאֵל עַד־מְלֹאת לוֹ שָׁנָה תְמִימָה וְקָם הַבַּיִת אֲשֶׁר־בָּעִיר אֲשֶׁר־לא חֹמָה לַצְּמִיתֻת לַקֹּנֶה אֹתוֹ לְדֹרֹתָיו לֹא יֵצֵא בַּיֹּבֵֽל ׃ Lematy: וְאִם (518); לֹֽא (3808); יִגָּאֵל (1350); עַד (5704); מְלֹאת (4390); לוֹ (—); שָׁנָה (8141); תְמִימָה (8549); וְקָם (6965); הַבַּיִת (1004); אֲשֶׁר (834); בָּעִיר (5892); אֲשֶׁר (834); לא (3808); חֹמָה (2346); לַצְּמִיתֻת (6783); לַקֹּנֶה (7069); אֹתוֹ (853); לְדֹרֹתָיו (1755); לֹא (3808); יֵצֵא (3318); בַּיֹּבֵֽל (3104)."
+    },
+    {
+      "id": "orig.LEV.25.31",
+      "verseNumber": 31,
+      "text": "וּבָתֵּי הַחֲצֵרִים אֲשֶׁר אֵין־לָהֶם חֹמָה סָבִיב עַל־שְׂדֵה הָאָרֶץ יֵחָשֵׁב גְּאֻלָּה תִּהְיֶה־לּוֹ וּבַיֹּבֵל יֵצֵֽא ׃ Lematy: וּבָתֵּי (1004); הַחֲצֵרִים (2691); אֲשֶׁר (834); אֵין (369); לָהֶם (—); חֹמָה (2346); סָבִיב (5439); עַל (5921); שְׂדֵה (7704); הָאָרֶץ (776); יֵחָשֵׁב (2803); גְּאֻלָּה (1353); תִּהְיֶה (1961); לּוֹ (—); וּבַיֹּבֵל (3104); יֵצֵֽא (3318)."
+    },
+    {
+      "id": "orig.LEV.25.32",
+      "verseNumber": 32,
+      "text": "וְעָרֵי הַלְוִיִּם בָּתֵּי עָרֵי אֲחֻזָּתָם גְּאֻלַּת עוֹלָם תִּהְיֶה לַלְוִיִּֽם ׃ Lematy: וְעָרֵי (5892); הַלְוִיִּם (3881); בָּתֵּי (1004); עָרֵי (5892); אֲחֻזָּתָם (272); גְּאֻלַּת (1353); עוֹלָם (5769); תִּהְיֶה (1961); לַלְוִיִּֽם (3881)."
+    },
+    {
+      "id": "orig.LEV.25.33",
+      "verseNumber": 33,
+      "text": "וַאֲשֶׁר יִגְאַל מִן־הַלְוִיִּם וְיָצָא מִמְכַּר־בַּיִת וְעִיר אֲחֻזָּתוֹ בַּיֹּבֵל כִּי בָתֵּי עָרֵי הַלְוִיִּם הִוא אֲחֻזָּתָם בְּתוֹךְ בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: וַאֲשֶׁר (834); יִגְאַל (1350); מִן (4480); הַלְוִיִּם (3881); וְיָצָא (3318); מִמְכַּר (4465); בַּיִת (1004); וְעִיר (5892); אֲחֻזָּתוֹ (272); בַּיֹּבֵל (3104); כִּי (3588); בָתֵּי (1004); עָרֵי (5892); הַלְוִיִּם (3881); הִוא (1931); אֲחֻזָּתָם (272); בְּתוֹךְ (8432); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.LEV.25.34",
+      "verseNumber": 34,
+      "text": "וּֽשְׂדֵה מִגְרַשׁ עָרֵיהֶם לֹא יִמָּכֵר כִּֽי־אֲחֻזַּת עוֹלָם הוּא לָהֶֽם ׃ ס Lematy: וּֽשְׂדֵה (7704); מִגְרַשׁ (4054); עָרֵיהֶם (5892); לֹא (3808); יִמָּכֵר (4376); כִּֽי (3588); אֲחֻזַּת (272); עוֹלָם (5769); הוּא (1931); לָהֶֽם (—)."
+    },
+    {
+      "id": "orig.LEV.25.35",
+      "verseNumber": 35,
+      "text": "וְכִֽי־יָמוּךְ אָחִיךָ וּמָטָה יָדוֹ עִמָּךְ וְהֶֽחֱזַקְתָּ בּוֹ גֵּר וְתוֹשָׁב וָחַי עִמָּֽךְ ׃ Lematy: וְכִֽי (3588); יָמוּךְ (4134); אָחִיךָ (251); וּמָטָה (4131); יָדוֹ (3027); עִמָּךְ (5973); וְהֶֽחֱזַקְתָּ (2388); בּוֹ (—); גֵּר (1616); וְתוֹשָׁב (8453); וָחַי (2421); עִמָּֽךְ (5973)."
+    },
+    {
+      "id": "orig.LEV.25.36",
+      "verseNumber": 36,
+      "text": "אַל־תִּקַּח מֵֽאִתּוֹ נֶשֶׁךְ וְתַרְבִּית וְיָרֵאתָ מֵֽאֱלֹהֶיךָ וְחֵי אָחִיךָ עִמָּֽךְ ׃ Lematy: אַל (408); תִּקַּח (3947); מֵֽאִתּוֹ (854); נֶשֶׁךְ (5392); וְתַרְבִּית (8636); וְיָרֵאתָ (3372); מֵֽאֱלֹהֶיךָ (430); וְחֵי (2421); אָחִיךָ (251); עִמָּֽךְ (5973)."
+    },
+    {
+      "id": "orig.LEV.25.37",
+      "verseNumber": 37,
+      "text": "אֶת־כַּסְפְּךָ לֹֽא־תִתֵּן לוֹ בְּנֶשֶׁךְ וּבְמַרְבִּית לֹא־תִתֵּן אָכְלֶֽךָ ׃ Lematy: אֶת (853); כַּסְפְּךָ (3701); לֹֽא (3808); תִתֵּן (5414); לוֹ (—); בְּנֶשֶׁךְ (5392); וּבְמַרְבִּית (4768); לֹא (3808); תִתֵּן (5414); אָכְלֶֽךָ (400)."
+    },
+    {
+      "id": "orig.LEV.25.38",
+      "verseNumber": 38,
+      "text": "אֲנִי יְהוָה אֱלֹהֵיכֶם אֲשֶׁר־הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרָיִם לָתֵת לָכֶם אֶת־אֶרֶץ כְּנַעַן לִהְיוֹת לָכֶם לֵאלֹהִֽים ׃ ס Lematy: אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶם (430); אֲשֶׁר (834); הוֹצֵאתִי (3318); אֶתְכֶם (853); מֵאֶרֶץ (776); מִצְרָיִם (4714); לָתֵת (5414); לָכֶם (—); אֶת (853); אֶרֶץ (776); כְּנַעַן (3667); לִהְיוֹת (1961); לָכֶם (—); לֵאלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.LEV.25.39",
+      "verseNumber": 39,
+      "text": "וְכִֽי־יָמוּךְ אָחִיךָ עִמָּךְ וְנִמְכַּר־לָךְ לֹא־תַעֲבֹד בּוֹ עֲבֹדַת עָֽבֶד ׃ Lematy: וְכִֽי (3588); יָמוּךְ (4134); אָחִיךָ (251); עִמָּךְ (5973); וְנִמְכַּר (4376); לָךְ (—); לֹא (3808); תַעֲבֹד (5647); בּוֹ (—); עֲבֹדַת (5656); עָֽבֶד (5650)."
+    },
+    {
+      "id": "orig.LEV.25.40",
+      "verseNumber": 40,
+      "text": "כְּשָׂכִיר כְּתוֹשָׁב יִהְיֶה עִמָּךְ עַד־שְׁנַת הַיֹּבֵל יַעֲבֹד עִמָּֽךְ ׃ Lematy: כְּשָׂכִיר (7916); כְּתוֹשָׁב (8453); יִהְיֶה (1961); עִמָּךְ (5973); עַד (5704); שְׁנַת (8141); הַיֹּבֵל (3104); יַעֲבֹד (5647); עִמָּֽךְ (5973)."
+    },
+    {
+      "id": "orig.LEV.25.41",
+      "verseNumber": 41,
+      "text": "וְיָצָא מֵֽעִמָּךְ הוּא וּבָנָיו עִמּוֹ וְשָׁב אֶל־מִשְׁפַּחְתּוֹ וְאֶל־אֲחֻזַּת אֲבֹתָיו יָשֽׁוּב ׃ Lematy: וְיָצָא (3318); מֵֽעִמָּךְ (5973); הוּא (1931); וּבָנָיו (1121); עִמּוֹ (5973); וְשָׁב (7725); אֶל (413); מִשְׁפַּחְתּוֹ (4940); וְאֶל (413); אֲחֻזַּת (272); אֲבֹתָיו (1); יָשֽׁוּב (7725)."
+    },
+    {
+      "id": "orig.LEV.25.42",
+      "verseNumber": 42,
+      "text": "כִּֽי־עֲבָדַי הֵם אֲשֶׁר־הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרָיִם לֹא יִמָּכְרוּ מִמְכֶּרֶת עָֽבֶד ׃ Lematy: כִּֽי (3588); עֲבָדַי (5650); הֵם (1992); אֲשֶׁר (834); הוֹצֵאתִי (3318); אֹתָם (853); מֵאֶרֶץ (776); מִצְרָיִם (4714); לֹא (3808); יִמָּכְרוּ (4376); מִמְכֶּרֶת (4466); עָֽבֶד (5650)."
+    },
+    {
+      "id": "orig.LEV.25.43",
+      "verseNumber": 43,
+      "text": "לֹא־תִרְדֶּה בוֹ בְּפָרֶךְ וְיָרֵאתָ מֵאֱלֹהֶֽיךָ ׃ Lematy: לֹא (3808); תִרְדֶּה (7287); בוֹ (—); בְּפָרֶךְ (6531); וְיָרֵאתָ (3372); מֵאֱלֹהֶֽיךָ (430)."
+    },
+    {
+      "id": "orig.LEV.25.44",
+      "verseNumber": 44,
+      "text": "וְעַבְדְּךָ וַאֲמָתְךָ אֲשֶׁר יִהְיוּ־לָךְ מֵאֵת הַגּוֹיִם אֲשֶׁר סְבִיבֹתֵיכֶם מֵהֶם תִּקְנוּ עֶבֶד וְאָמָֽה ׃ Lematy: וְעַבְדְּךָ (5650); וַאֲמָתְךָ (519); אֲשֶׁר (834); יִהְיוּ (1961); לָךְ (—); מֵאֵת (854); הַגּוֹיִם (1471); אֲשֶׁר (834); סְבִיבֹתֵיכֶם (5439); מֵהֶם (—); תִּקְנוּ (7069); עֶבֶד (5650); וְאָמָֽה (519)."
+    },
+    {
+      "id": "orig.LEV.25.45",
+      "verseNumber": 45,
+      "text": "וְגַם מִבְּנֵי הַתּוֹשָׁבִים הַגָּרִים עִמָּכֶם מֵהֶם תִּקְנוּ וּמִמִּשְׁפַּחְתָּם אֲשֶׁר עִמָּכֶם אֲשֶׁר הוֹלִידוּ בְּאַרְצְכֶם וְהָיוּ לָכֶם לַֽאֲחֻזָּֽה ׃ Lematy: וְגַם (1571); מִבְּנֵי (1121); הַתּוֹשָׁבִים (8453); הַגָּרִים (1481); עִמָּכֶם (5973); מֵהֶם (—); תִּקְנוּ (7069); וּמִמִּשְׁפַּחְתָּם (4940); אֲשֶׁר (834); עִמָּכֶם (5973); אֲשֶׁר (834); הוֹלִידוּ (3205); בְּאַרְצְכֶם (776); וְהָיוּ (1961); לָכֶם (—); לַֽאֲחֻזָּֽה (272)."
+    },
+    {
+      "id": "orig.LEV.25.46",
+      "verseNumber": 46,
+      "text": "וְהִתְנַחֲלְתֶּם אֹתָם לִבְנֵיכֶם אַחֲרֵיכֶם לָרֶשֶׁת אֲחֻזָּה לְעֹלָם בָּהֶם תַּעֲבֹדוּ וּבְאַחֵיכֶם בְּנֵֽי־יִשְׂרָאֵל אִישׁ בְּאָחִיו לֹא־תִרְדֶּה בוֹ בְּפָֽרֶךְ ׃ ס Lematy: וְהִתְנַחֲלְתֶּם (5157); אֹתָם (853); לִבְנֵיכֶם (1121); אַחֲרֵיכֶם (310); לָרֶשֶׁת (3423); אֲחֻזָּה (272); לְעֹלָם (5769); בָּהֶם (—); תַּעֲבֹדוּ (5647); וּבְאַחֵיכֶם (251); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); אִישׁ (376); בְּאָחִיו (251); לֹא (3808); תִרְדֶּה (7287); בוֹ (—); בְּפָֽרֶךְ (6531)."
+    },
+    {
+      "id": "orig.LEV.25.47",
+      "verseNumber": 47,
+      "text": "וְכִי תַשִּׂיג יַד גֵּר וְתוֹשָׁב עִמָּךְ וּמָךְ אָחִיךָ עִמּוֹ וְנִמְכַּר לְגֵר תּוֹשָׁב עִמָּךְ אוֹ לְעֵקֶר מִשְׁפַּחַת גֵּֽר ׃ Lematy: וְכִי (3588); תַשִּׂיג (5381); יַד (3027); גֵּר (1616); וְתוֹשָׁב (8453); עִמָּךְ (5973); וּמָךְ (4134); אָחִיךָ (251); עִמּוֹ (5973); וְנִמְכַּר (4376); לְגֵר (1616); תּוֹשָׁב (8453); עִמָּךְ (5973); אוֹ (176); לְעֵקֶר (6133); מִשְׁפַּחַת (4940); גֵּֽר (1616)."
+    },
+    {
+      "id": "orig.LEV.25.48",
+      "verseNumber": 48,
+      "text": "אַחֲרֵי נִמְכַּר גְּאֻלָּה תִּהְיֶה־לּוֹ אֶחָד מֵאֶחָיו יִגְאָלֶֽנּוּ ׃ Lematy: אַחֲרֵי (310); נִמְכַּר (4376); גְּאֻלָּה (1353); תִּהְיֶה (1961); לּוֹ (—); אֶחָד (259); מֵאֶחָיו (251); יִגְאָלֶֽנּוּ (1350)."
+    },
+    {
+      "id": "orig.LEV.25.49",
+      "verseNumber": 49,
+      "text": "אוֹ־דֹדוֹ אוֹ בֶן־דֹּדוֹ יִגְאָלֶנּוּ אֽוֹ־מִשְּׁאֵר בְּשָׂרוֹ מִמִּשְׁפַּחְתּוֹ יִגְאָלֶנּוּ אֽוֹ־הִשִּׂיגָה יָדוֹ וְנִגְאָֽל ׃ Lematy: אוֹ (176); דֹדוֹ (1730); אוֹ (176); בֶן (1121); דֹּדוֹ (1730); יִגְאָלֶנּוּ (1350); אֽוֹ (176); מִשְּׁאֵר (7607); בְּשָׂרוֹ (1320); מִמִּשְׁפַּחְתּוֹ (4940); יִגְאָלֶנּוּ (1350); אֽוֹ (176); הִשִּׂיגָה (5381); יָדוֹ (3027); וְנִגְאָֽל (1350)."
+    },
+    {
+      "id": "orig.LEV.25.50",
+      "verseNumber": 50,
+      "text": "וְחִשַּׁב עִם־קֹנֵהוּ מִשְּׁנַת הִמָּכְרוֹ לוֹ עַד שְׁנַת הַיֹּבֵל וְהָיָה כֶּסֶף מִמְכָּרוֹ בְּמִסְפַּר שָׁנִים כִּימֵי שָׂכִיר יִהְיֶה עִמּֽוֹ ׃ Lematy: וְחִשַּׁב (2803); עִם (5973); קֹנֵהוּ (7069); מִשְּׁנַת (8141); הִמָּכְרוֹ (4376); לוֹ (—); עַד (5704); שְׁנַת (8141); הַיֹּבֵל (3104); וְהָיָה (1961); כֶּסֶף (3701); מִמְכָּרוֹ (4465); בְּמִסְפַּר (4557); שָׁנִים (8141); כִּימֵי (3117); שָׂכִיר (7916); יִהְיֶה (1961); עִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.LEV.25.51",
+      "verseNumber": 51,
+      "text": "אִם־עוֹד רַבּוֹת בַּשָּׁנִים לְפִיהֶן יָשִׁיב גְּאֻלָּתוֹ מִכֶּסֶף מִקְנָתֽוֹ ׃ Lematy: אִם (518); עוֹד (5750); רַבּוֹת (7227); בַּשָּׁנִים (8141); לְפִיהֶן (6310); יָשִׁיב (7725); גְּאֻלָּתוֹ (1353); מִכֶּסֶף (3701); מִקְנָתֽוֹ (4736)."
+    },
+    {
+      "id": "orig.LEV.25.52",
+      "verseNumber": 52,
+      "text": "וְאִם־מְעַט נִשְׁאַר בַּשָּׁנִים עַד־שְׁנַת הַיֹּבֵל וְחִשַּׁב־לוֹ כְּפִי שָׁנָיו יָשִׁיב אֶת־גְּאֻלָּתֽוֹ ׃ Lematy: וְאִם (518); מְעַט (4592); נִשְׁאַר (7604); בַּשָּׁנִים (8141); עַד (5704); שְׁנַת (8141); הַיֹּבֵל (3104); וְחִשַּׁב (2803); לוֹ (—); כְּפִי (6310); שָׁנָיו (8141); יָשִׁיב (7725); אֶת (853); גְּאֻלָּתֽוֹ (1353)."
+    },
+    {
+      "id": "orig.LEV.25.53",
+      "verseNumber": 53,
+      "text": "כִּשְׂכִיר שָׁנָה בְּשָׁנָה יִהְיֶה עִמּוֹ לֹֽא־יִרְדֶּנּֽוּ בְּפֶרֶךְ לְעֵינֶֽיךָ ׃ Lematy: כִּשְׂכִיר (7916); שָׁנָה (8141); בְּשָׁנָה (8141); יִהְיֶה (1961); עִמּוֹ (5973); לֹֽא (3808); יִרְדֶּנּֽוּ (7287); בְּפֶרֶךְ (6531); לְעֵינֶֽיךָ (5869)."
+    },
+    {
+      "id": "orig.LEV.25.54",
+      "verseNumber": 54,
+      "text": "וְאִם־לֹא יִגָּאֵל בְּאֵלֶּה וְיָצָא בִּשְׁנַת הַיֹּבֵל הוּא וּבָנָיו עִמּֽוֹ ׃ Lematy: וְאִם (518); לֹא (3808); יִגָּאֵל (1350); בְּאֵלֶּה (428); וְיָצָא (3318); בִּשְׁנַת (8141); הַיֹּבֵל (3104); הוּא (1931); וּבָנָיו (1121); עִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.LEV.25.55",
+      "verseNumber": 55,
+      "text": "כִּֽי־לִי בְנֵֽי־יִשְׂרָאֵל עֲבָדִים עֲבָדַי הֵם אֲשֶׁר־הוֹצֵאתִי אוֹתָם מֵאֶרֶץ מִצְרָיִם אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ Lematy: כִּֽי (3588); לִי (—); בְנֵֽי (1121); יִשְׂרָאֵל (3478); עֲבָדִים (5650); עֲבָדַי (5650); הֵם (1992); אֲשֶׁר (834); הוֹצֵאתִי (3318); אוֹתָם (853); מֵאֶרֶץ (776); מִצְרָיִם (4714); אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.25",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: szabat ziemi → rok jubileuszowy → uczciwy handel i błogosławieństwo plonu → ziemia należy do PANA i wykup posiadłości → domy w miastach i Lewici → pomoc zubożałemu bratu bez odsetek → brat, który się sprzedał → wykup od przybysza → synowie Izraela sługami PANA.\n- שַׁבַּת שַׁבָּתוֹן (werset czwarty) i שְׁנַת שַׁבָּתוֹן (werset piąty) oddano „szabat całkowitego odpoczynku” i „rok całkowitego odpoczynku” — karta decyzji.\n- סָפִיחַ oddano „samorodny plon”, a נְזִירִים w tym kontekście — „nieprzycinane winogrona / nieprzycinana winnica” (wersety piąty i jedenasty).\n- יוֹבֵל oddano „jubileusz” (rok jubileuszowy), a דְּרוֹר (werset dziesiąty) — „wolność” — karty decyzji.\n- אֲחֻזָּה oddano „posiadłość” (posiadłość dziedziczna) — karta decyzji; עָמִית — „bliźni” — karta decyzji.\n- הוֹנָה (wersety czternasty i siedemnasty) oddano „krzywdzić” — karta decyzji; obraz kupna według liczby lat plonów zachowano dosłownie (wersety piętnasty i szesnasty).\n- גֵּר i תּוֹשָׁב oddano „przybysz” i „osiadły” — karta decyzji, spójnie z wcześniejszymi rozdziałami.\n- גָּאַל / גְּאֻלָּה / גֹּאֵל oddano „wykupić / wykup / wykupiciel” — karta decyzji; לִצְמִתֻת (wersety dwudziesty trzeci i trzydziesty) — „na stałe” — karta decyzji.\n- Werset trzydziesty: w pliku źródłowym zapis ketiw to לא (Strong 3808), a odczyt qere to לוֹ — przekład idzie za qere („miasto mające mur”), zgodnie z kontekstem wersetów dwudziestego dziewiątego i trzydziestego pierwszego; warstwa Oryginału pokazuje zapis ketiw ze źródła — karta decyzji.\n- נֶשֶׁךְ i תַּרְבִּית / מַרְבִּית (wersety trzydziesty szósty i trzydziesty siódmy) oddano „odsetki” i „dopłata” — karta decyzji.\n- עֶבֶד oddano zależnie od kontekstu „sługa” (o synach Izraela wobec PANA i o służbie w domu) oraz „niewolnik” w formule „praca niewolnika” i „jak sprzedaje się niewolnika” (wersety trzydziesty dziewiąty i czterdziesty drugi) — karta decyzji, bez ujednolicania do decyzji Prezesa.\n- רָדָה בְּפָרֶךְ oddano „panować surowo” (wersety czterdziesty trzeci, czterdziesty szósty i pięćdziesiąty trzeci) — karta decyzji.\n- עֵקֶר (werset czterdziesty siódmy) oddano „potomek” (rodziny przybysza) — karta decyzji; שְׁאֵר בָּשָׂר (werset czterdziesty dziewiąty) — „bliscy krewni jego ciała”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. שַׁבַּת שַׁבָּתוֹן / שְׁנַת שַׁבָּתוֹן (wersety czwarty i piąty). A) „szabat całkowitego odpoczynku / rok całkowitego odpoczynku” (rekomenduję) czy B) „szabat szabatowy / rok szabatowy” czy C) „uroczysty szabat / rok uroczysty”? Status: YELLOW.\n2. יוֹבֵל (wersety dziesiąty–trzynasty i dalej). A) „jubileusz / rok jubileuszowy” (rekomenduję) czy B) zostawić „jobel” z objaśnieniem w warstwie Głębi? Status: YELLOW.\n3. דְּרוֹר (werset dziesiąty). A) „wolność” (rekomenduję) czy B) „wyzwolenie” czy C) „uwolnienie”? Status: YELLOW.\n4. אֲחֻזָּה (w całym rozdziale). A) „posiadłość” (rekomenduję) czy B) „posiadłość dziedziczna” czy C) „własność”? Status: YELLOW.\n5. עָמִית (wersety czternasty–siedemnasty). A) „bliźni” (rekomenduję) czy B) „rodak” czy C) „współbrat”? Status: YELLOW.\n6. הוֹנָה (wersety czternasty i siedemnasty). A) „krzywdzić” (rekomenduję) czy B) „oszukiwać” czy C) „wykorzystywać”? Status: YELLOW.\n7. גֵּר i תּוֹשָׁב (wersety szósty, dwudziesty trzeci, trzydziesty piąty, czterdziesty i czterdziesty siódmy). A) „przybysz” i „osiadły” (rekomenduję, spójnie z wcześniejszymi rozdziałami) czy B) „cudzoziemiec” i „mieszkaniec”? Status: YELLOW.\n8. גָּאַל / גְּאֻלָּה / גֹּאֵל (wersety dwudziesty czwarty–trzydziesty trzeci i czterdziesty ósmy–pięćdziesiąty czwarty). A) „wykupić / wykup / wykupiciel” (rekomenduję) czy B) „odkupić / odkupienie / odkupiciel”? Status: YELLOW.\n9. לִצְמִתֻת (wersety dwudziesty trzeci i trzydziesty). A) „na stałe” (rekomenduję) czy B) „na zawsze” czy C) „bezpowrotnie”? Status: YELLOW.\n10. Werset trzydziesty, ketiw לא / qere לוֹ. A) iść za qere: „miasto mające mur” (rekomenduję, zgodnie z kontekstem) czy B) iść za ketiw dosłownie, mimo sprzeczności z kontekstem? Status: YELLOW.\n11. נֶשֶׁךְ i תַּרְבִּית / מַרְבִּית (wersety trzydziesty szósty i trzydziesty siódmy). A) „odsetki” i „dopłata” (rekomenduję) czy B) „lichwa” i „zysk” czy C) „procent” i „nadwyżka”? Status: YELLOW.\n12. עֶבֶד (wersety trzydziesty dziewiąty–pięćdziesiąty piąty). A) zależnie od kontekstu „sługa”, a w formułach wersetów trzydziestego dziewiątego i czterdziestego drugiego „niewolnik” (rekomenduję) czy B) wszędzie „sługa” czy C) wszędzie „niewolnik”? Status: YELLOW.\n13. רָדָה בְּפָרֶךְ (wersety czterdziesty trzeci, czterdziesty szósty i pięćdziesiąty trzeci). A) „panować surowo” (rekomenduję) czy B) „rządzić bezlitośnie” czy C) „uciskać”? Status: YELLOW.\n14. עֵקֶר (werset czterdziesty siódmy). A) „potomek” (rekomenduję) czy B) „odrośl” czy C) „krewny”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 55; wersety Przekładu: 55; wersety Oryginału: 55; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.25",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty piąty uczy odpoczynku i wolności: ziemia odpoczywa, sprzedaż nie jest wieczna, a człowiek nie jest własnością drugiego człowieka, bo należy do PANA. W środku stoi zdanie: „ziemia jest Moja, a wy jesteście u Mnie przybyszami i osiadłymi” — wszystko, co mamy, jest powierzone, nie posiadane na zawsze.\n\nPytania: Czy umiem odpocząć i pozwolić odpocząć innym? Czy nie krzywdzę bliźniego w handlu i w pożyczce? Komu mogę dziś przywrócić wolność, choćby przez przebaczenie długu albo rezygnację z przewagi?\n\nGest na dziś: zrób jeden konkretny krok wolności dla kogoś — odpuść, zwróć, wesprzyj bez odsetek i bez warunków.\n\nModlitwa: PANIE, do Ciebie należy ziemia i moje życie. Naucz mnie odpoczynku, uczciwości i ogłaszania wolności. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
