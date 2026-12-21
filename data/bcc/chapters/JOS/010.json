@@ -1,0 +1,632 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOS",
+  "slug": "jozuego",
+  "bookName": "Księga Jozuego",
+  "shortRef": "Joz 10",
+  "chapter": 10,
+  "chapterTitle": "Księga Jozuego — Rozdział 10",
+  "expectedVerseCount": 43,
+  "edition": "bcc-pl",
+  "revision": "0.18.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-JOS4-13"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jozuego/10/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Pięciu królów przeciw Gibeonowi",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Nie opuszczaj rąk od swoich sług",
+      "startVerse": 6,
+      "endVerse": 11
+    },
+    {
+      "title": "Słońce nad Gibeonem, księżyc nad Ajalonem",
+      "startVerse": 12,
+      "endVerse": 15
+    },
+    {
+      "title": "Królowie w jaskini w Makkedzie",
+      "startVerse": 16,
+      "endVerse": 27
+    },
+    {
+      "title": "Miasta południa",
+      "startVerse": 28,
+      "endVerse": 43
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOS.10.1",
+      "number": 1,
+      "text": "I stało się, gdy Adoni-Sedek, król Jerozolimy, usłyszał, że Jozue zdobył Aj i obłożył je klątwą zagłady — jak uczynił Jerychu i jego królowi, tak uczynił Aj i jego królowi — oraz że mieszkańcy Gibeonu zawarli pokój z Izraelem i są pośród nich,",
+      "sourceRefs": [
+        "orig.JOS.10.1"
+      ]
+    },
+    {
+      "id": "JOS.10.2",
+      "number": 2,
+      "text": "zlękli się bardzo, gdyż Gibeon było wielkim miastem, jak jedno z miast królewskich, i było większe niż Aj, a wszyscy jego mężczyźni byli dzielni.",
+      "sourceRefs": [
+        "orig.JOS.10.2"
+      ]
+    },
+    {
+      "id": "JOS.10.3",
+      "number": 3,
+      "text": "Adoni-Sedek, król Jerozolimy, posłał do Hohama, króla Hebronu, do Pirama, króla Jarmutu, do Jafii, króla Lakiszu, i do Debira, króla Eglonu, mówiąc:",
+      "sourceRefs": [
+        "orig.JOS.10.3"
+      ]
+    },
+    {
+      "id": "JOS.10.4",
+      "number": 4,
+      "text": "Przyjdźcie do mnie i pomóżcie mi, a pobijemy Gibeon, gdyż zawarło pokój z Jozuem i synami Izraela.",
+      "sourceRefs": [
+        "orig.JOS.10.4"
+      ]
+    },
+    {
+      "id": "JOS.10.5",
+      "number": 5,
+      "text": "I zebrali się, i wyruszyli pięciu królów amoryckich: król Jerozolimy, król Hebronu, król Jarmutu, król Lakiszu i król Eglonu, oni i wszystkie ich obozy, i rozbili obóz przy Gibeonie, i walczyli przeciw niemu.",
+      "sourceRefs": [
+        "orig.JOS.10.5"
+      ]
+    },
+    {
+      "id": "JOS.10.6",
+      "number": 6,
+      "text": "Mężczyźni Gibeonu posłali do Jozuego, do obozu w Gilgalu, mówiąc: Nie opuszczaj rąk od swoich sług; przyjdź szybko do nas, wybaw nas i pomóż nam, gdyż zebrali się przeciw nam wszyscy królowie amoryccy, mieszkańcy gór.",
+      "sourceRefs": [
+        "orig.JOS.10.6"
+      ]
+    },
+    {
+      "id": "JOS.10.7",
+      "number": 7,
+      "text": "Jozue wyruszył z Gilgalu, on i cały lud wojenny z nim, i wszyscy dzielni wojownicy.",
+      "sourceRefs": [
+        "orig.JOS.10.7"
+      ]
+    },
+    {
+      "id": "JOS.10.8",
+      "number": 8,
+      "text": "PAN rzekł do Jozuego: Nie bój się ich, gdyż wydałem ich w twoją rękę; żaden z nich nie ostoi się przed tobą.",
+      "sourceRefs": [
+        "orig.JOS.10.8"
+      ]
+    },
+    {
+      "id": "JOS.10.9",
+      "number": 9,
+      "text": "Jozue przyszedł do nich niespodziewanie; całą noc szedł z Gilgalu.",
+      "sourceRefs": [
+        "orig.JOS.10.9"
+      ]
+    },
+    {
+      "id": "JOS.10.10",
+      "number": 10,
+      "text": "PAN wprawił ich w zamieszanie przed Izraelem, a Jozue zadał im wielką klęskę w Gibeonie, i ścigał ich drogą wzniesienia Bet-Choron, i bił ich aż do Azeki i aż do Makkedy.",
+      "sourceRefs": [
+        "orig.JOS.10.10"
+      ]
+    },
+    {
+      "id": "JOS.10.11",
+      "number": 11,
+      "text": "Gdy uciekali przed Izraelem, schodząc z Bet-Choron, PAN rzucał na nich z nieba wielkie kamienie aż do Azeki i umierali; więcej było tych, którzy zginęli od kamieni gradu, niż tych, których synowie Izraela zabili mieczem.",
+      "sourceRefs": [
+        "orig.JOS.10.11"
+      ]
+    },
+    {
+      "id": "JOS.10.12",
+      "number": 12,
+      "text": "Wtedy Jozue przemówił do PANA w dniu, gdy PAN wydał Amorytów przed synami Izraela, i powiedział na oczach Izraela: Słońce, zatrzymaj się nad Gibeonem, a księżycu — nad doliną Ajalonu!",
+      "sourceRefs": [
+        "orig.JOS.10.12"
+      ]
+    },
+    {
+      "id": "JOS.10.13",
+      "number": 13,
+      "text": "I zatrzymało się słońce, i stanął księżyc, aż naród pomścił się na swoich wrogach. Czy nie jest to zapisane w Księdze Sprawiedliwego? Słońce stanęło pośrodku nieba i nie spieszyło się do zachodu przez około cały dzień.",
+      "sourceRefs": [
+        "orig.JOS.10.13"
+      ]
+    },
+    {
+      "id": "JOS.10.14",
+      "number": 14,
+      "text": "Nie było takiego dnia ani przed nim, ani po nim, aby PAN słuchał głosu człowieka, gdyż PAN walczył za Izraela.",
+      "sourceRefs": [
+        "orig.JOS.10.14"
+      ]
+    },
+    {
+      "id": "JOS.10.15",
+      "number": 15,
+      "text": "Jozue i cały Izrael z nim wrócili do obozu w Gilgalu.",
+      "sourceRefs": [
+        "orig.JOS.10.15"
+      ]
+    },
+    {
+      "id": "JOS.10.16",
+      "number": 16,
+      "text": "Ci pięciu królów uciekło i ukryło się w jaskini w Makkedzie.",
+      "sourceRefs": [
+        "orig.JOS.10.16"
+      ]
+    },
+    {
+      "id": "JOS.10.17",
+      "number": 17,
+      "text": "Doniesiono Jozuemu: Znaleziono tych pięciu królów ukrytych w jaskini w Makkedzie.",
+      "sourceRefs": [
+        "orig.JOS.10.17"
+      ]
+    },
+    {
+      "id": "JOS.10.18",
+      "number": 18,
+      "text": "Jozue powiedział: Zatoczcie wielkie kamienie na wejście do jaskini i postawcie przy niej mężczyzn, aby ich pilnowali.",
+      "sourceRefs": [
+        "orig.JOS.10.18"
+      ]
+    },
+    {
+      "id": "JOS.10.19",
+      "number": 19,
+      "text": "Wy zaś nie zatrzymujcie się; ścigajcie waszych wrogów i uderzajcie na ich tyły; nie pozwólcie im wejść do ich miast, gdyż PAN, wasz Bóg, wydał ich w waszą rękę.",
+      "sourceRefs": [
+        "orig.JOS.10.19"
+      ]
+    },
+    {
+      "id": "JOS.10.20",
+      "number": 20,
+      "text": "Gdy Jozue i synowie Izraela skończyli zadawać im bardzo wielką klęskę, aż zostali wytraceni, ocaleli spośród nich weszli do miast warownych.",
+      "sourceRefs": [
+        "orig.JOS.10.20"
+      ]
+    },
+    {
+      "id": "JOS.10.21",
+      "number": 21,
+      "text": "Cały lud wrócił w pokoju do Jozuego, do obozu w Makkedzie; nikt nie poruszył języka przeciw synom Izraela.",
+      "sourceRefs": [
+        "orig.JOS.10.21"
+      ]
+    },
+    {
+      "id": "JOS.10.22",
+      "number": 22,
+      "text": "Jozue powiedział: Otwórzcie wejście do jaskini i wyprowadźcie do mnie tych pięciu królów z jaskini.",
+      "sourceRefs": [
+        "orig.JOS.10.22"
+      ]
+    },
+    {
+      "id": "JOS.10.23",
+      "number": 23,
+      "text": "Uczynili tak i wyprowadzili do niego tych pięciu królów z jaskini: króla Jerozolimy, króla Hebronu, króla Jarmutu, króla Lakiszu i króla Eglonu.",
+      "sourceRefs": [
+        "orig.JOS.10.23"
+      ]
+    },
+    {
+      "id": "JOS.10.24",
+      "number": 24,
+      "text": "Gdy wyprowadzono tych królów do Jozuego, Jozue zwołał wszystkich mężczyzn Izraela i powiedział dowódcom wojowników, którzy szli z nim: Zbliżcie się, połóżcie stopy na karkach tych królów. I zbliżyli się, i położyli stopy na ich karkach.",
+      "sourceRefs": [
+        "orig.JOS.10.24"
+      ]
+    },
+    {
+      "id": "JOS.10.25",
+      "number": 25,
+      "text": "Jozue powiedział do nich: Nie bójcie się i nie trwóżcie się; bądźcie silni i mężni, gdyż tak PAN uczyni wszystkim waszym wrogom, z którymi walczycie.",
+      "sourceRefs": [
+        "orig.JOS.10.25"
+      ]
+    },
+    {
+      "id": "JOS.10.26",
+      "number": 26,
+      "text": "Potem Jozue ich pobił i uśmiercił, i powiesił na pięciu drzewach; wisieli na drzewach aż do wieczora.",
+      "sourceRefs": [
+        "orig.JOS.10.26"
+      ]
+    },
+    {
+      "id": "JOS.10.27",
+      "number": 27,
+      "text": "O zachodzie słońca Jozue nakazał, i zdjęto ich z drzew, i wrzucono do jaskini, w której się ukryli, a na wejście do jaskini położono wielkie kamienie; są tam aż do tego dnia.",
+      "sourceRefs": [
+        "orig.JOS.10.27"
+      ]
+    },
+    {
+      "id": "JOS.10.28",
+      "number": 28,
+      "text": "Tego dnia Jozue zdobył Makkedę i pobił ją ostrzem miecza, a jej króla obłożył klątwą zagłady wraz z każdą duszą, która w niej była; nie pozostawił ocalałego. Uczynił królowi Makkedy tak, jak uczynił królowi Jerycha.",
+      "sourceRefs": [
+        "orig.JOS.10.28"
+      ]
+    },
+    {
+      "id": "JOS.10.29",
+      "number": 29,
+      "text": "Jozue i cały Izrael z nim przeszli z Makkedy do Libny i walczyli przeciw Libnie.",
+      "sourceRefs": [
+        "orig.JOS.10.29"
+      ]
+    },
+    {
+      "id": "JOS.10.30",
+      "number": 30,
+      "text": "PAN wydał także ją i jej króla w rękę Izraela; pobił ją ostrzem miecza wraz z każdą duszą, która w niej była; nie pozostawił w niej ocalałego; uczynił jej królowi tak, jak uczynił królowi Jerycha.",
+      "sourceRefs": [
+        "orig.JOS.10.30"
+      ]
+    },
+    {
+      "id": "JOS.10.31",
+      "number": 31,
+      "text": "Jozue i cały Izrael z nim przeszli z Libny do Lakiszu, rozbił obóz przy nim i walczył przeciw niemu.",
+      "sourceRefs": [
+        "orig.JOS.10.31"
+      ]
+    },
+    {
+      "id": "JOS.10.32",
+      "number": 32,
+      "text": "PAN wydał Lakisz w rękę Izraela i zdobył je drugiego dnia, i pobił je ostrzem miecza wraz z każdą duszą, która w nim była, tak jak wszystko, co uczynił Libnie.",
+      "sourceRefs": [
+        "orig.JOS.10.32"
+      ]
+    },
+    {
+      "id": "JOS.10.33",
+      "number": 33,
+      "text": "Wtedy Horam, król Gezeru, wyruszył, aby pomóc Lakiszowi; Jozue pobił go i jego lud, aż nie pozostawił mu ocalałego.",
+      "sourceRefs": [
+        "orig.JOS.10.33"
+      ]
+    },
+    {
+      "id": "JOS.10.34",
+      "number": 34,
+      "text": "Jozue i cały Izrael z nim przeszli z Lakiszu do Eglonu, rozbili obóz przy nim i walczyli przeciw niemu.",
+      "sourceRefs": [
+        "orig.JOS.10.34"
+      ]
+    },
+    {
+      "id": "JOS.10.35",
+      "number": 35,
+      "text": "Zdobyli je tego dnia i pobili ostrzem miecza; każdą duszę, która w nim była, tego dnia obłożył klątwą zagłady, tak jak wszystko, co uczynił Lakiszowi.",
+      "sourceRefs": [
+        "orig.JOS.10.35"
+      ]
+    },
+    {
+      "id": "JOS.10.36",
+      "number": 36,
+      "text": "Jozue i cały Izrael z nim wyruszyli z Eglonu do Hebronu i walczyli przeciw niemu.",
+      "sourceRefs": [
+        "orig.JOS.10.36"
+      ]
+    },
+    {
+      "id": "JOS.10.37",
+      "number": 37,
+      "text": "Zdobyli go i pobili ostrzem miecza wraz z jego królem, wszystkimi jego miastami i każdą duszą, która w nim była; nie pozostawił ocalałego, tak jak wszystko, co uczynił Eglonowi; obłożył go klątwą zagłady wraz z każdą duszą, która w nim była.",
+      "sourceRefs": [
+        "orig.JOS.10.37"
+      ]
+    },
+    {
+      "id": "JOS.10.38",
+      "number": 38,
+      "text": "Jozue i cały Izrael z nim wrócili do Debiru i walczyli przeciw niemu.",
+      "sourceRefs": [
+        "orig.JOS.10.38"
+      ]
+    },
+    {
+      "id": "JOS.10.39",
+      "number": 39,
+      "text": "Zdobył go wraz z jego królem i wszystkimi jego miastami; pobili ich ostrzem miecza i obłożyli klątwą zagłady każdą duszę, która w nim była; nie pozostawił ocalałego. Jak uczynił Hebronowi, tak uczynił Debirowi i jego królowi, i jak uczynił Libnie i jej królowi.",
+      "sourceRefs": [
+        "orig.JOS.10.39"
+      ]
+    },
+    {
+      "id": "JOS.10.40",
+      "number": 40,
+      "text": "Jozue pobił całą ziemię: góry, Negeb, Szefelę i zbocza, wraz ze wszystkimi ich królami; nie pozostawił ocalałego, a każde tchnienie obłożył klątwą zagłady, tak jak nakazał PAN, Bóg Izraela.",
+      "sourceRefs": [
+        "orig.JOS.10.40"
+      ]
+    },
+    {
+      "id": "JOS.10.41",
+      "number": 41,
+      "text": "Jozue pobił ich od Kadesz-Barnea aż do Gazy oraz całą ziemię Goszen aż do Gibeonu.",
+      "sourceRefs": [
+        "orig.JOS.10.41"
+      ]
+    },
+    {
+      "id": "JOS.10.42",
+      "number": 42,
+      "text": "Wszystkich tych królów i ich ziemię Jozue zdobył za jednym razem, gdyż PAN, Bóg Izraela, walczył za Izraela.",
+      "sourceRefs": [
+        "orig.JOS.10.42"
+      ]
+    },
+    {
+      "id": "JOS.10.43",
+      "number": 43,
+      "text": "Jozue i cały Izrael z nim wrócili do obozu w Gilgalu.",
+      "sourceRefs": [
+        "orig.JOS.10.43"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOS.10.1",
+      "verseNumber": 1,
+      "text": "וַיְהִי כִשְׁמֹעַ אֲדֹֽנִי ־ צֶדֶק מֶלֶךְ יְרוּשָׁלִַם כִּֽי ־ לָכַד יְהוֹשֻׁעַ אֶת ־ הָעַי וַיַּחֲרִימָהּ כַּאֲשֶׁר עָשָׂה לִֽירִיחוֹ וּלְמַלְכָּהּ כֵּן ־ עָשָׂה לָעַי וּלְמַלְכָּהּ וְכִי הִשְׁלִימוּ יֹשְׁבֵי גִבְעוֹן אֶת ־ יִשְׂרָאֵל וַיִּֽהְיוּ בְּקִרְבָּֽם ׃ Lematy: וַיְהִי (1961); כִשְׁמֹעַ (8085); אֲדֹֽנִי (139); צֶדֶק (139); מֶלֶךְ (4428); יְרוּשָׁלִַם (3389); כִּֽי (3588); לָכַד (3920); יְהוֹשֻׁעַ (3091); אֶת (853); הָעַי (5857); וַיַּחֲרִימָהּ (2763); כַּאֲשֶׁר (834); עָשָׂה (6213); לִֽירִיחוֹ (3405); וּלְמַלְכָּהּ (4428); כֵּן (3651); עָשָׂה (6213); לָעַי (5857); וּלְמַלְכָּהּ (4428); וְכִי (3588); הִשְׁלִימוּ (7999); יֹשְׁבֵי (3427); גִבְעוֹן (1391); אֶת (854); יִשְׂרָאֵל (3478); וַיִּֽהְיוּ (1961); בְּקִרְבָּֽם (7130)."
+    },
+    {
+      "id": "orig.JOS.10.2",
+      "verseNumber": 2,
+      "text": "וַיִּֽירְאוּ מְאֹד כִּי עִיר גְּדוֹלָה גִּבְעוֹן כְּאַחַת עָרֵי הַמַּמְלָכָה וְכִי הִיא גְדוֹלָה מִן ־ הָעַי וְכָל ־ אֲנָשֶׁיהָ גִּבֹּרִֽים ׃ Lematy: וַיִּֽירְאוּ (3372); מְאֹד (3966); כִּי (3588); עִיר (5892); גְּדוֹלָה (1419); גִּבְעוֹן (1391); כְּאַחַת (259); עָרֵי (5892); הַמַּמְלָכָה (4467); וְכִי (3588); הִיא (1931); גְדוֹלָה (1419); מִן (4480); הָעַי (5857); וְכָל (3605); אֲנָשֶׁיהָ (376); גִּבֹּרִֽים (1368)."
+    },
+    {
+      "id": "orig.JOS.10.3",
+      "verseNumber": 3,
+      "text": "וַיִּשְׁלַח אֲדֹנִי ־ צֶדֶק מֶלֶךְ יְרוּשָׁלִַם אֶל ־ הוֹהָם מֶֽלֶךְ ־ חֶבְרוֹן וְאֶל ־ פִּרְאָם מֶֽלֶךְ ־ יַרְמוּת וְאֶל ־ יָפִיעַ מֶֽלֶךְ ־ לָכִישׁ וְאֶל ־ דְּבִיר מֶֽלֶךְ ־ עֶגְלוֹן לֵאמֹֽר ׃ Lematy: וַיִּשְׁלַח (7971); אֲדֹנִי (139); צֶדֶק (139); מֶלֶךְ (4428); יְרוּשָׁלִַם (3389); אֶל (413); הוֹהָם (1944); מֶֽלֶךְ (4428); חֶבְרוֹן (2275); וְאֶל (413); פִּרְאָם (6502); מֶֽלֶךְ (4428); יַרְמוּת (3412); וְאֶל (413); יָפִיעַ (3309); מֶֽלֶךְ (4428); לָכִישׁ (3923); וְאֶל (413); דְּבִיר (1688); מֶֽלֶךְ (4428); עֶגְלוֹן (5700); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.JOS.10.4",
+      "verseNumber": 4,
+      "text": "עֲלֽוּ ־ אֵלַי וְעִזְרֻנִי וְנַכֶּה אֶת ־ גִּבְעוֹן כִּֽי ־ הִשְׁלִימָה אֶת ־ יְהוֹשֻׁעַ וְאֶת ־ בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: עֲלֽוּ (5927); אֵלַי (413); וְעִזְרֻנִי (5826); וְנַכֶּה (5221); אֶת (853); גִּבְעוֹן (1391); כִּֽי (3588); הִשְׁלִימָה (7999); אֶת (854); יְהוֹשֻׁעַ (3091); וְאֶת (854); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.JOS.10.5",
+      "verseNumber": 5,
+      "text": "וַיֵּאָסְפוּ וַֽיַּעֲלוּ חֲמֵשֶׁת ׀ מַלְכֵי הָאֱמֹרִי מֶלֶךְ יְרוּשָׁלִַם מֶֽלֶךְ ־ חֶבְרוֹן מֶֽלֶךְ ־ יַרְמוּת מֶֽלֶךְ ־ לָכִישׁ מֶֽלֶךְ ־ עֶגְלוֹן הֵם וְכָל ־ מַֽחֲנֵיהֶם וַֽיַּחֲנוּ עַל ־ גִּבְעוֹן וַיִּֽלָּחֲמוּ עָלֶֽיהָ ׃ Lematy: וַיֵּאָסְפוּ (622); וַֽיַּעֲלוּ (5927); חֲמֵשֶׁת (2568); מַלְכֵי (4428); הָאֱמֹרִי (567); מֶלֶךְ (4428); יְרוּשָׁלִַם (3389); מֶֽלֶךְ (4428); חֶבְרוֹן (2275); מֶֽלֶךְ (4428); יַרְמוּת (3412); מֶֽלֶךְ (4428); לָכִישׁ (3923); מֶֽלֶךְ (4428); עֶגְלוֹן (5700); הֵם (1992); וְכָל (3605); מַֽחֲנֵיהֶם (4264); וַֽיַּחֲנוּ (2583); עַל (5921); גִּבְעוֹן (1391); וַיִּֽלָּחֲמוּ (3898); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.JOS.10.6",
+      "verseNumber": 6,
+      "text": "וַיִּשְׁלְחוּ אַנְשֵׁי גִבְעוֹן אֶל ־ יְהוֹשֻׁעַ אֶל ־ הַֽמַּחֲנֶה הַגִּלְגָּלָה לֵאמֹר אַל ־ תֶּרֶף יָדֶיךָ מֵֽעֲבָדֶיךָ עֲלֵה אֵלֵינוּ מְהֵרָה וְהוֹשִׁיעָה לָּנוּ וְעָזְרֵנוּ כִּי נִקְבְּצוּ אֵלֵינוּ כָּל ־ מַלְכֵי הָאֱמֹרִי יֹשְׁבֵי הָהָֽר ׃ Lematy: וַיִּשְׁלְחוּ (7971); אַנְשֵׁי (376); גִבְעוֹן (1391); אֶל (413); יְהוֹשֻׁעַ (3091); אֶל (413); הַֽמַּחֲנֶה (4264); הַגִּלְגָּלָה (1537); לֵאמֹר (559); אַל (408); תֶּרֶף (7503); יָדֶיךָ (3027); מֵֽעֲבָדֶיךָ (5650); עֲלֵה (5927); אֵלֵינוּ (413); מְהֵרָה (4120); וְהוֹשִׁיעָה (3467); לָּנוּ (—); וְעָזְרֵנוּ (5826); כִּי (3588); נִקְבְּצוּ (6908); אֵלֵינוּ (413); כָּל (3605); מַלְכֵי (4428); הָאֱמֹרִי (567); יֹשְׁבֵי (3427); הָהָֽר (2022)."
+    },
+    {
+      "id": "orig.JOS.10.7",
+      "verseNumber": 7,
+      "text": "וַיַּעַל יְהוֹשֻׁעַ מִן ־ הַגִּלְגָּל הוּא וְכָל ־ עַם הַמִּלְחָמָה עִמּוֹ וְכֹל גִּבּוֹרֵי הֶחָֽיִל ׃ פ Lematy: וַיַּעַל (5927); יְהוֹשֻׁעַ (3091); מִן (4480); הַגִּלְגָּל (1537); הוּא (1931); וְכָל (3605); עַם (5971); הַמִּלְחָמָה (4421); עִמּוֹ (5973); וְכֹל (3605); גִּבּוֹרֵי (1368); הֶחָֽיִל (2428)."
+    },
+    {
+      "id": "orig.JOS.10.8",
+      "verseNumber": 8,
+      "text": "וַיֹּאמֶר יְהוָה אֶל ־ יְהוֹשֻׁעַ אַל ־ תִּירָא מֵהֶם כִּי בְיָדְךָ נְתַתִּים לֹֽא ־ יַעֲמֹד אִישׁ מֵהֶם בְּפָנֶֽיךָ ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); יְהוֹשֻׁעַ (3091); אַל (408); תִּירָא (3372); מֵהֶם (—); כִּי (3588); בְיָדְךָ (3027); נְתַתִּים (5414); לֹֽא (3808); יַעֲמֹד (5975); אִישׁ (376); מֵהֶם (—); בְּפָנֶֽיךָ (6440)."
+    },
+    {
+      "id": "orig.JOS.10.9",
+      "verseNumber": 9,
+      "text": "וַיָּבֹא אֲלֵיהֶם יְהוֹשֻׁעַ פִּתְאֹם כָּל ־ הַלַּיְלָה עָלָה מִן ־ הַגִּלְגָּֽל ׃ Lematy: וַיָּבֹא (935); אֲלֵיהֶם (413); יְהוֹשֻׁעַ (3091); פִּתְאֹם (6597); כָּל (3605); הַלַּיְלָה (3915); עָלָה (5927); מִן (4480); הַגִּלְגָּֽל (1537)."
+    },
+    {
+      "id": "orig.JOS.10.10",
+      "verseNumber": 10,
+      "text": "וַיְהֻמֵּם יְהוָה לִפְנֵי יִשְׂרָאֵל וַיַּכֵּם מַכָּֽה ־ גְדוֹלָה בְּגִבְעוֹן וַֽיִּרְדְּפֵם דֶּרֶךְ מַעֲלֵה בֵית ־ חוֹרֹן וַיַּכֵּם עַד ־ עֲזֵקָה וְעַד ־ מַקֵּדָֽה ׃ Lematy: וַיְהֻמֵּם (2000); יְהוָה (3068); לִפְנֵי (6440); יִשְׂרָאֵל (3478); וַיַּכֵּם (5221); מַכָּֽה (4347); גְדוֹלָה (1419); בְּגִבְעוֹן (1391); וַֽיִּרְדְּפֵם (7291); דֶּרֶךְ (1870); מַעֲלֵה (4609); בֵית (1032); חוֹרֹן (1032); וַיַּכֵּם (5221); עַד (5704); עֲזֵקָה (5825); וְעַד (5704); מַקֵּדָֽה (4719)."
+    },
+    {
+      "id": "orig.JOS.10.11",
+      "verseNumber": 11,
+      "text": "וַיְהִי בְּנֻסָם ׀ מִפְּנֵי יִשְׂרָאֵל הֵם בְּמוֹרַד בֵּית ־ חוֹרֹן וַֽיהוָה הִשְׁלִיךְ עֲלֵיהֶם אֲבָנִים גְּדֹלוֹת מִן ־ הַשָּׁמַיִם עַד ־ עֲזֵקָה וַיָּמֻתוּ רַבִּים אֲשֶׁר ־ מֵתוּ בְּאַבְנֵי הַבָּרָד מֵאֲשֶׁר הָרְגוּ בְּנֵי יִשְׂרָאֵל בֶּחָֽרֶב ׃ ס Lematy: וַיְהִי (1961); בְּנֻסָם (5127); מִפְּנֵי (6440); יִשְׂרָאֵל (3478); הֵם (1992); בְּמוֹרַד (4174); בֵּית (1032); חוֹרֹן (1032); וַֽיהוָה (3068); הִשְׁלִיךְ (7993); עֲלֵיהֶם (5921); אֲבָנִים (68); גְּדֹלוֹת (1419); מִן (4480); הַשָּׁמַיִם (8064); עַד (5704); עֲזֵקָה (5825); וַיָּמֻתוּ (4191); רַבִּים (7227); אֲשֶׁר (834); מֵתוּ (4191); בְּאַבְנֵי (68); הַבָּרָד (1259); מֵאֲשֶׁר (834); הָרְגוּ (2026); בְּנֵי (1121); יִשְׂרָאֵל (3478); בֶּחָֽרֶב (2719)."
+    },
+    {
+      "id": "orig.JOS.10.12",
+      "verseNumber": 12,
+      "text": "אָז יְדַבֵּר יְהוֹשֻׁעַ לַֽיהוָה בְּיוֹם תֵּת יְהוָה אֶת ־ הָאֱמֹרִי לִפְנֵי בְּנֵי יִשְׂרָאֵל וַיֹּאמֶר ׀ לְעֵינֵי יִשְׂרָאֵל שֶׁמֶשׁ בְּגִבְעוֹן דּוֹם וְיָרֵחַ בְּעֵמֶק אַיָּלֽוֹן ׃ Lematy: אָז (227); יְדַבֵּר (1696); יְהוֹשֻׁעַ (3091); לַֽיהוָה (3068); בְּיוֹם (3117); תֵּת (5414); יְהוָה (3068); אֶת (853); הָאֱמֹרִי (567); לִפְנֵי (6440); בְּנֵי (1121); יִשְׂרָאֵל (3478); וַיֹּאמֶר (559); לְעֵינֵי (5869); יִשְׂרָאֵל (3478); שֶׁמֶשׁ (8121); בְּגִבְעוֹן (1391); דּוֹם (1826); וְיָרֵחַ (3394); בְּעֵמֶק (6010); אַיָּלֽוֹן (357)."
+    },
+    {
+      "id": "orig.JOS.10.13",
+      "verseNumber": 13,
+      "text": "וַיִּדֹּם הַשֶּׁמֶשׁ וְיָרֵחַ עָמָד עַד ־ יִקֹּם גּוֹי אֹֽיְבָיו הֲלֹא ־ הִיא כְתוּבָה עַל ־ סֵפֶר הַיָּשָׁר וַיַּעֲמֹד הַשֶּׁמֶשׁ בַּחֲצִי הַשָּׁמַיִם וְלֹא ־ אָץ לָבוֹא כְּיוֹם תָּמִֽים ׃ Lematy: וַיִּדֹּם (1826); הַשֶּׁמֶשׁ (8121); וְיָרֵחַ (3394); עָמָד (5975); עַד (5704); יִקֹּם (5358); גּוֹי (1471); אֹֽיְבָיו (341); הֲלֹא (3808); הִיא (1931); כְתוּבָה (3789); עַל (5921); סֵפֶר (5612); הַיָּשָׁר (3477); וַיַּעֲמֹד (5975); הַשֶּׁמֶשׁ (8121); בַּחֲצִי (2677); הַשָּׁמַיִם (8064); וְלֹא (3808); אָץ (213); לָבוֹא (935); כְּיוֹם (3117); תָּמִֽים (8549)."
+    },
+    {
+      "id": "orig.JOS.10.14",
+      "verseNumber": 14,
+      "text": "וְלֹא הָיָה כַּיּוֹם הַהוּא לְפָנָיו וְאַחֲרָיו לִשְׁמֹעַ יְהוָה בְּקוֹל אִישׁ כִּי יְהוָה נִלְחָם לְיִשְׂרָאֵֽל ׃ פ Lematy: וְלֹא (3808); הָיָה (1961); כַּיּוֹם (3117); הַהוּא (1931); לְפָנָיו (6440); וְאַחֲרָיו (310); לִשְׁמֹעַ (8085); יְהוָה (3068); בְּקוֹל (6963); אִישׁ (376); כִּי (3588); יְהוָה (3068); נִלְחָם (3898); לְיִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.JOS.10.15",
+      "verseNumber": 15,
+      "text": "וַיָּשָׁב יְהוֹשֻׁעַ וְכָל ־ יִשְׂרָאֵל עִמּוֹ אֶל ־ הַֽמַּחֲנֶה הַגִּלְגָּֽלָה ׃ Lematy: וַיָּשָׁב (7725); יְהוֹשֻׁעַ (3091); וְכָל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); אֶל (413); הַֽמַּחֲנֶה (4264); הַגִּלְגָּֽלָה (1537)."
+    },
+    {
+      "id": "orig.JOS.10.16",
+      "verseNumber": 16,
+      "text": "וַיָּנֻסוּ חֲמֵשֶׁת הַמְּלָכִים הָאֵלֶּה וַיֵּחָבְאוּ בַמְּעָרָה בְּמַקֵּדָֽה ׃ Lematy: וַיָּנֻסוּ (5127); חֲמֵשֶׁת (2568); הַמְּלָכִים (4428); הָאֵלֶּה (428); וַיֵּחָבְאוּ (2244); בַמְּעָרָה (4631); בְּמַקֵּדָֽה (4719)."
+    },
+    {
+      "id": "orig.JOS.10.17",
+      "verseNumber": 17,
+      "text": "וַיֻּגַּד לִיהוֹשֻׁעַ לֵאמֹר נִמְצְאוּ חֲמֵשֶׁת הַמְּלָכִים נֶחְבְּאִים בַּמְּעָרָה בְּמַקֵּדָֽה ׃ Lematy: וַיֻּגַּד (5046); לִיהוֹשֻׁעַ (3091); לֵאמֹר (559); נִמְצְאוּ (4672); חֲמֵשֶׁת (2568); הַמְּלָכִים (4428); נֶחְבְּאִים (2244); בַּמְּעָרָה (4631); בְּמַקֵּדָֽה (4719)."
+    },
+    {
+      "id": "orig.JOS.10.18",
+      "verseNumber": 18,
+      "text": "וַיֹּאמֶר יְהוֹשֻׁעַ גֹּלּוּ אֲבָנִים גְּדֹלוֹת אֶל ־ פִּי הַמְּעָרָה וְהַפְקִידוּ עָלֶיהָ אֲנָשִׁים לְשָׁמְרָֽם ׃ Lematy: וַיֹּאמֶר (559); יְהוֹשֻׁעַ (3091); גֹּלּוּ (1556); אֲבָנִים (68); גְּדֹלוֹת (1419); אֶל (413); פִּי (6310); הַמְּעָרָה (4631); וְהַפְקִידוּ (6485); עָלֶיהָ (5921); אֲנָשִׁים (376); לְשָׁמְרָֽם (8104)."
+    },
+    {
+      "id": "orig.JOS.10.19",
+      "verseNumber": 19,
+      "text": "וְאַתֶּם אַֽל ־ תַּעֲמֹדוּ רִדְפוּ אַחֲרֵי אֹֽיְבֵיכֶם וְזִנַּבְתֶּם אוֹתָם אַֽל ־ תִּתְּנוּם לָבוֹא אֶל ־ עָרֵיהֶם כִּי נְתָנָם יְהוָה אֱלֹהֵיכֶם בְּיֶדְכֶֽם ׃ Lematy: וְאַתֶּם (859); אַֽל (408); תַּעֲמֹדוּ (5975); רִדְפוּ (7291); אַחֲרֵי (310); אֹֽיְבֵיכֶם (341); וְזִנַּבְתֶּם (2179); אוֹתָם (853); אַֽל (408); תִּתְּנוּם (5414); לָבוֹא (935); אֶל (413); עָרֵיהֶם (5892); כִּי (3588); נְתָנָם (5414); יְהוָה (3068); אֱלֹהֵיכֶם (430); בְּיֶדְכֶֽם (3027)."
+    },
+    {
+      "id": "orig.JOS.10.20",
+      "verseNumber": 20,
+      "text": "וַיְהִי כְּכַלּוֹת יְהוֹשֻׁעַ וּבְנֵי יִשְׂרָאֵל לְהַכּוֹתָם מַכָּה גְדוֹלָֽה ־ מְאֹד עַד ־ תֻּמָּם וְהַשְּׂרִידִים שָׂרְדוּ מֵהֶם וַיָּבֹאוּ אֶל ־ עָרֵי הַמִּבְצָֽר ׃ Lematy: וַיְהִי (1961); כְּכַלּוֹת (3615); יְהוֹשֻׁעַ (3091); וּבְנֵי (1121); יִשְׂרָאֵל (3478); לְהַכּוֹתָם (5221); מַכָּה (4347); גְדוֹלָֽה (1419); מְאֹד (3966); עַד (5704); תֻּמָּם (8552); וְהַשְּׂרִידִים (8300); שָׂרְדוּ (8277); מֵהֶם (—); וַיָּבֹאוּ (935); אֶל (413); עָרֵי (5892); הַמִּבְצָֽר (4013)."
+    },
+    {
+      "id": "orig.JOS.10.21",
+      "verseNumber": 21,
+      "text": "וַיָּשֻׁבוּ כָל ־ הָעָם אֶל ־ הַמַּחֲנֶה אֶל ־ יְהוֹשֻׁעַ מַקֵּדָה בְּשָׁלוֹם לֹֽא ־ חָרַץ לִבְנֵי יִשְׂרָאֵל לְאִישׁ אֶת ־ לְשֹׁנֽוֹ ׃ Lematy: וַיָּשֻׁבוּ (7725); כָל (3605); הָעָם (5971); אֶל (413); הַמַּחֲנֶה (4264); אֶל (413); יְהוֹשֻׁעַ (3091); מַקֵּדָה (4719); בְּשָׁלוֹם (7965); לֹֽא (3808); חָרַץ (2782); לִבְנֵי (1121); יִשְׂרָאֵל (3478); לְאִישׁ (376); אֶת (853); לְשֹׁנֽוֹ (3956)."
+    },
+    {
+      "id": "orig.JOS.10.22",
+      "verseNumber": 22,
+      "text": "וַיֹּאמֶר יְהוֹשֻׁעַ פִּתְחוּ אֶת ־ פִּי הַמְּעָרָה וְהוֹצִיאוּ אֵלַי אֶת ־ חֲמֵשֶׁת הַמְּלָכִים הָאֵלֶּה מִן ־ הַמְּעָרָֽה ׃ Lematy: וַיֹּאמֶר (559); יְהוֹשֻׁעַ (3091); פִּתְחוּ (6605); אֶת (853); פִּי (6310); הַמְּעָרָה (4631); וְהוֹצִיאוּ (3318); אֵלַי (413); אֶת (853); חֲמֵשֶׁת (2568); הַמְּלָכִים (4428); הָאֵלֶּה (428); מִן (4480); הַמְּעָרָֽה (4631)."
+    },
+    {
+      "id": "orig.JOS.10.23",
+      "verseNumber": 23,
+      "text": "וַיַּעֲשׂוּ כֵן וַיֹּצִיאוּ אֵלָיו אֶת ־ חֲמֵשֶׁת הַמְּלָכִים הָאֵלֶּה מִן ־ הַמְּעָרָה אֵת ׀ מֶלֶךְ יְרוּשָׁלִַם אֶת ־ מֶלֶךְ חֶבְרוֹן אֶת ־ מֶלֶךְ יַרְמוּת אֶת ־ מֶלֶךְ לָכִישׁ אֶת ־ מֶלֶךְ עֶגְלֽוֹן ׃ Lematy: וַיַּעֲשׂוּ (6213); כֵן (3651); וַיֹּצִיאוּ (3318); אֵלָיו (413); אֶת (853); חֲמֵשֶׁת (2568); הַמְּלָכִים (4428); הָאֵלֶּה (428); מִן (4480); הַמְּעָרָה (4631); אֵת (853); מֶלֶךְ (4428); יְרוּשָׁלִַם (3389); אֶת (853); מֶלֶךְ (4428); חֶבְרוֹן (2275); אֶת (853); מֶלֶךְ (4428); יַרְמוּת (3412); אֶת (853); מֶלֶךְ (4428); לָכִישׁ (3923); אֶת (853); מֶלֶךְ (4428); עֶגְלֽוֹן (5700)."
+    },
+    {
+      "id": "orig.JOS.10.24",
+      "verseNumber": 24,
+      "text": "וַיְהִי כְּֽהוֹצִיאָם אֶת ־ הַמְּלָכִים הָאֵלֶּה אֶל ־ יְהוֹשֻׁעַ וַיִּקְרָא יְהוֹשֻׁעַ אֶל ־ כָּל ־ אִישׁ יִשְׂרָאֵל וַיֹּאמֶר אֶל ־ קְצִינֵי אַנְשֵׁי הַמִּלְחָמָה הֶהָלְכוּא אִתּוֹ קִרְבוּ שִׂימוּ אֶת ־ רַגְלֵיכֶם עַֽל ־ צַוְּארֵי הַמְּלָכִים הָאֵלֶּה וַֽיִּקְרְבוּ וַיָּשִׂימוּ אֶת ־ רַגְלֵיהֶם עַל ־ צַוְּארֵיהֶֽם ׃ Lematy: וַיְהִי (1961); כְּֽהוֹצִיאָם (3318); אֶת (853); הַמְּלָכִים (4428); הָאֵלֶּה (428); אֶל (413); יְהוֹשֻׁעַ (3091); וַיִּקְרָא (7121); יְהוֹשֻׁעַ (3091); אֶל (413); כָּל (3605); אִישׁ (376); יִשְׂרָאֵל (3478); וַיֹּאמֶר (559); אֶל (413); קְצִינֵי (7101); אַנְשֵׁי (376); הַמִּלְחָמָה (4421); הֶהָלְכוּא (1980); אִתּוֹ (854); קִרְבוּ (7126); שִׂימוּ (7760); אֶת (853); רַגְלֵיכֶם (7272); עַֽל (5921); צַוְּארֵי (6677); הַמְּלָכִים (4428); הָאֵלֶּה (428); וַֽיִּקְרְבוּ (7126); וַיָּשִׂימוּ (7760); אֶת (853); רַגְלֵיהֶם (7272); עַל (5921); צַוְּארֵיהֶֽם (6677)."
+    },
+    {
+      "id": "orig.JOS.10.25",
+      "verseNumber": 25,
+      "text": "וַיֹּאמֶר אֲלֵיהֶם יְהוֹשֻׁעַ אַל ־ תִּֽירְאוּ וְאַל ־ תֵּחָתּוּ חִזְקוּ וְאִמְצוּ כִּי כָכָה יַעֲשֶׂה יְהוָה לְכָל ־ אֹיְבֵיכֶם אֲשֶׁר אַתֶּם נִלְחָמִים אוֹתָֽם ׃ Lematy: וַיֹּאמֶר (559); אֲלֵיהֶם (413); יְהוֹשֻׁעַ (3091); אַל (408); תִּֽירְאוּ (3372); וְאַל (408); תֵּחָתּוּ (2865); חִזְקוּ (2388); וְאִמְצוּ (553); כִּי (3588); כָכָה (3602); יַעֲשֶׂה (6213); יְהוָה (3068); לְכָל (3605); אֹיְבֵיכֶם (341); אֲשֶׁר (834); אַתֶּם (859); נִלְחָמִים (3898); אוֹתָֽם (853)."
+    },
+    {
+      "id": "orig.JOS.10.26",
+      "verseNumber": 26,
+      "text": "וַיַּכֵּם יְהוֹשֻׁעַ אַֽחֲרֵי ־ כֵן וַיְמִיתֵם וַיִּתְלֵם עַל חֲמִשָּׁה עֵצִים וַיִּֽהְיוּ תְּלוּיִם עַל ־ הָעֵצִים עַד ־ הָעָֽרֶב ׃ Lematy: וַיַּכֵּם (5221); יְהוֹשֻׁעַ (3091); אַֽחֲרֵי (310); כֵן (3651); וַיְמִיתֵם (4191); וַיִּתְלֵם (8518); עַל (5921); חֲמִשָּׁה (2568); עֵצִים (6086); וַיִּֽהְיוּ (1961); תְּלוּיִם (8518); עַל (5921); הָעֵצִים (6086); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.JOS.10.27",
+      "verseNumber": 27,
+      "text": "וַיְהִי לְעֵת ׀ בּוֹא הַשֶּׁמֶשׁ צִוָּה יְהוֹשֻׁעַ וַיֹּֽרִידוּם מֵעַל הָעֵצִים וַיַּשְׁלִכֻם אֶל ־ הַמְּעָרָה אֲשֶׁר נֶחְבְּאוּ ־ שָׁם וַיָּשִׂמוּ אֲבָנִים גְּדֹלוֹת עַל ־ פִּי הַמְּעָרָה עַד ־ עֶצֶם הַיּוֹם הַזֶּֽה ׃ פ Lematy: וַיְהִי (1961); לְעֵת (6256); בּוֹא (935); הַשֶּׁמֶשׁ (8121); צִוָּה (6680); יְהוֹשֻׁעַ (3091); וַיֹּֽרִידוּם (3381); מֵעַל (5921); הָעֵצִים (6086); וַיַּשְׁלִכֻם (7993); אֶל (413); הַמְּעָרָה (4631); אֲשֶׁר (834); נֶחְבְּאוּ (2244); שָׁם (8033); וַיָּשִׂמוּ (7760); אֲבָנִים (68); גְּדֹלוֹת (1419); עַל (5921); פִּי (6310); הַמְּעָרָה (4631); עַד (5704); עֶצֶם (6106); הַיּוֹם (3117); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.JOS.10.28",
+      "verseNumber": 28,
+      "text": "וְאֶת ־ מַקֵּדָה לָכַד יְהוֹשֻׁעַ בַּיּוֹם הַהוּא וַיַּכֶּהָ לְפִי ־ חֶרֶב וְאֶת ־ מַלְכָּהּ הֶחֱרִם אוֹתָם וְאֶת ־ כָּל ־ הַנֶּפֶשׁ אֲשֶׁר ־ בָּהּ לֹא הִשְׁאִיר שָׂרִיד וַיַּעַשׂ לְמֶלֶךְ מַקֵּדָה כַּאֲשֶׁר עָשָׂה לְמֶלֶךְ יְרִיחֽוֹ ׃ Lematy: וְאֶת (853); מַקֵּדָה (4719); לָכַד (3920); יְהוֹשֻׁעַ (3091); בַּיּוֹם (3117); הַהוּא (1931); וַיַּכֶּהָ (5221); לְפִי (6310); חֶרֶב (2719); וְאֶת (853); מַלְכָּהּ (4428); הֶחֱרִם (2763); אוֹתָם (853); וְאֶת (853); כָּל (3605); הַנֶּפֶשׁ (5315); אֲשֶׁר (834); בָּהּ (—); לֹא (3808); הִשְׁאִיר (7604); שָׂרִיד (8300); וַיַּעַשׂ (6213); לְמֶלֶךְ (4428); מַקֵּדָה (4719); כַּאֲשֶׁר (834); עָשָׂה (6213); לְמֶלֶךְ (4428); יְרִיחֽוֹ (3405)."
+    },
+    {
+      "id": "orig.JOS.10.29",
+      "verseNumber": 29,
+      "text": "וַיַּעֲבֹר יְהוֹשֻׁעַ וְכָֽל ־ יִשְׂרָאֵל עִמּוֹ מִמַּקֵּדָה לִבְנָה וַיִּלָּחֶם עִם ־ לִבְנָֽה ׃ Lematy: וַיַּעֲבֹר (5674); יְהוֹשֻׁעַ (3091); וְכָֽל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); מִמַּקֵּדָה (4719); לִבְנָה (3841); וַיִּלָּחֶם (3898); עִם (5973); לִבְנָֽה (3841)."
+    },
+    {
+      "id": "orig.JOS.10.30",
+      "verseNumber": 30,
+      "text": "וַיִּתֵּן יְהוָה גַּם ־ אוֹתָהּ בְּיַד יִשְׂרָאֵל וְאֶת ־ מַלְכָּהּ וַיַּכֶּהָ לְפִי ־ חֶרֶב וְאֶת ־ כָּל ־ הַנֶּפֶשׁ אֲשֶׁר ־ בָּהּ לֹֽא ־ הִשְׁאִיר בָּהּ שָׂרִיד וַיַּעַשׂ לְמַלְכָּהּ כַּאֲשֶׁר עָשָׂה לְמֶלֶךְ יְרִיחֽוֹ ׃ ס Lematy: וַיִּתֵּן (5414); יְהוָה (3068); גַּם (1571); אוֹתָהּ (853); בְּיַד (3027); יִשְׂרָאֵל (3478); וְאֶת (853); מַלְכָּהּ (4428); וַיַּכֶּהָ (5221); לְפִי (6310); חֶרֶב (2719); וְאֶת (853); כָּל (3605); הַנֶּפֶשׁ (5315); אֲשֶׁר (834); בָּהּ (—); לֹֽא (3808); הִשְׁאִיר (7604); בָּהּ (—); שָׂרִיד (8300); וַיַּעַשׂ (6213); לְמַלְכָּהּ (4428); כַּאֲשֶׁר (834); עָשָׂה (6213); לְמֶלֶךְ (4428); יְרִיחֽוֹ (3405)."
+    },
+    {
+      "id": "orig.JOS.10.31",
+      "verseNumber": 31,
+      "text": "וַיַּעֲבֹר יְהוֹשֻׁעַ וְכָל ־ יִשְׂרָאֵל עִמּוֹ מִלִּבְנָה לָכִישָׁה וַיִּחַן עָלֶיהָ וַיִּלָּחֶם בָּֽהּ ׃ Lematy: וַיַּעֲבֹר (5674); יְהוֹשֻׁעַ (3091); וְכָל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); מִלִּבְנָה (3841); לָכִישָׁה (3923); וַיִּחַן (2583); עָלֶיהָ (5921); וַיִּלָּחֶם (3898); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.JOS.10.32",
+      "verseNumber": 32,
+      "text": "וַיִּתֵּן יְהוָה אֶת ־ לָכִישׁ בְּיַד יִשְׂרָאֵל וַֽיִּלְכְּדָהּ בַּיּוֹם הַשֵּׁנִי וַיַּכֶּהָ לְפִי ־ חֶרֶב וְאֶת ־ כָּל ־ הַנֶּפֶשׁ אֲשֶׁר ־ בָּהּ כְּכֹל אֲשֶׁר ־ עָשָׂה לְלִבְנָֽה ׃ פ Lematy: וַיִּתֵּן (5414); יְהוָה (3068); אֶת (853); לָכִישׁ (3923); בְּיַד (3027); יִשְׂרָאֵל (3478); וַֽיִּלְכְּדָהּ (3920); בַּיּוֹם (3117); הַשֵּׁנִי (8145); וַיַּכֶּהָ (5221); לְפִי (6310); חֶרֶב (2719); וְאֶת (853); כָּל (3605); הַנֶּפֶשׁ (5315); אֲשֶׁר (834); בָּהּ (—); כְּכֹל (3605); אֲשֶׁר (834); עָשָׂה (6213); לְלִבְנָֽה (3841)."
+    },
+    {
+      "id": "orig.JOS.10.33",
+      "verseNumber": 33,
+      "text": "אָז עָלָה הֹרָם מֶלֶךְ גֶּזֶר לַעְזֹר אֶת ־ לָכִישׁ וַיַּכֵּהוּ יְהוֹשֻׁעַ וְאֶת ־ עַמּוֹ עַד ־ בִּלְתִּי הִשְׁאִֽיר ־ לוֹ שָׂרִֽיד ׃ Lematy: אָז (227); עָלָה (5927); הֹרָם (2036); מֶלֶךְ (4428); גֶּזֶר (1507); לַעְזֹר (5826); אֶת (853); לָכִישׁ (3923); וַיַּכֵּהוּ (5221); יְהוֹשֻׁעַ (3091); וְאֶת (853); עַמּוֹ (5971); עַד (5704); בִּלְתִּי (1115); הִשְׁאִֽיר (7604); לוֹ (—); שָׂרִֽיד (8300)."
+    },
+    {
+      "id": "orig.JOS.10.34",
+      "verseNumber": 34,
+      "text": "וַיַּעֲבֹר יְהוֹשֻׁעַ וְכָל ־ יִשְׂרָאֵל עִמּוֹ מִלָּכִישׁ עֶגְלֹנָה וַיַּחֲנוּ עָלֶיהָ וַיִּֽלָּחֲמוּ עָלֶֽיהָ ׃ Lematy: וַיַּעֲבֹר (5674); יְהוֹשֻׁעַ (3091); וְכָל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); מִלָּכִישׁ (3923); עֶגְלֹנָה (5700); וַיַּחֲנוּ (2583); עָלֶיהָ (5921); וַיִּֽלָּחֲמוּ (3898); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.JOS.10.35",
+      "verseNumber": 35,
+      "text": "וַֽיִּלְכְּדוּהָ בַּיּוֹם הַהוּא וַיַּכּוּהָ לְפִי ־ חֶרֶב וְאֵת כָּל ־ הַנֶּפֶשׁ אֲשֶׁר ־ בָּהּ בַּיּוֹם הַהוּא הֶחֱרִים כְּכֹל אֲשֶׁר ־ עָשָׂה לְלָכִֽישׁ ׃ פ Lematy: וַֽיִּלְכְּדוּהָ (3920); בַּיּוֹם (3117); הַהוּא (1931); וַיַּכּוּהָ (5221); לְפִי (6310); חֶרֶב (2719); וְאֵת (853); כָּל (3605); הַנֶּפֶשׁ (5315); אֲשֶׁר (834); בָּהּ (—); בַּיּוֹם (3117); הַהוּא (1931); הֶחֱרִים (2763); כְּכֹל (3605); אֲשֶׁר (834); עָשָׂה (6213); לְלָכִֽישׁ (3923)."
+    },
+    {
+      "id": "orig.JOS.10.36",
+      "verseNumber": 36,
+      "text": "וַיַּעַל יְהוֹשֻׁעַ וְכָֽל ־ יִשְׂרָאֵל עִמּוֹ מֵעֶגְלוֹנָה חֶבְרוֹנָה וַיִּֽלָּחֲמוּ עָלֶֽיהָ ׃ Lematy: וַיַּעַל (5927); יְהוֹשֻׁעַ (3091); וְכָֽל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); מֵעֶגְלוֹנָה (5700); חֶבְרוֹנָה (2275); וַיִּֽלָּחֲמוּ (3898); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.JOS.10.37",
+      "verseNumber": 37,
+      "text": "וַיִּלְכְּדוּהָ וַיַּכּֽוּהָ ־ לְפִי ־ חֶרֶב וְאֶת ־ מַלְכָּהּ וְאֶת ־ כָּל ־ עָרֶיהָ וְאֶת ־ כָּל ־ הַנֶּפֶשׁ אֲשֶׁר ־ בָּהּ לֹֽא ־ הִשְׁאִיר שָׂרִיד כְּכֹל אֲשֶׁר ־ עָשָׂה לְעֶגְלוֹן וַיַּחֲרֵם אוֹתָהּ וְאֶת ־ כָּל ־ הַנֶּפֶשׁ אֲשֶׁר ־ בָּֽהּ ׃ ס Lematy: וַיִּלְכְּדוּהָ (3920); וַיַּכּֽוּהָ (5221); לְפִי (6310); חֶרֶב (2719); וְאֶת (853); מַלְכָּהּ (4428); וְאֶת (853); כָּל (3605); עָרֶיהָ (5892); וְאֶת (853); כָּל (3605); הַנֶּפֶשׁ (5315); אֲשֶׁר (834); בָּהּ (—); לֹֽא (3808); הִשְׁאִיר (7604); שָׂרִיד (8300); כְּכֹל (3605); אֲשֶׁר (834); עָשָׂה (6213); לְעֶגְלוֹן (5700); וַיַּחֲרֵם (2763); אוֹתָהּ (853); וְאֶת (853); כָּל (3605); הַנֶּפֶשׁ (5315); אֲשֶׁר (834); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.JOS.10.38",
+      "verseNumber": 38,
+      "text": "וַיָּשָׁב יְהוֹשֻׁעַ וְכָל ־ יִשְׂרָאֵל עִמּוֹ דְּבִרָה וַיִּלָּחֶם עָלֶֽיהָ ׃ Lematy: וַיָּשָׁב (7725); יְהוֹשֻׁעַ (3091); וְכָל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); דְּבִרָה (1688); וַיִּלָּחֶם (3898); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.JOS.10.39",
+      "verseNumber": 39,
+      "text": "וַֽיִּלְכְּדָהּ וְאֶת ־ מַלְכָּהּ וְאֶת ־ כָּל ־ עָרֶיהָ וַיַּכּוּם לְפִי ־ חֶרֶב וַֽיַּחֲרִימוּ אֶת ־ כָּל ־ נֶפֶשׁ אֲשֶׁר ־ בָּהּ לֹא הִשְׁאִיר שָׂרִיד כַּאֲשֶׁר עָשָׂה לְחֶבְרוֹן כֵּן ־ עָשָׂה לִדְבִרָה וּלְמַלְכָּהּ וְכַאֲשֶׁר עָשָׂה לְלִבְנָה וּלְמַלְכָּֽהּ ׃ Lematy: וַֽיִּלְכְּדָהּ (3920); וְאֶת (853); מַלְכָּהּ (4428); וְאֶת (853); כָּל (3605); עָרֶיהָ (5892); וַיַּכּוּם (5221); לְפִי (6310); חֶרֶב (2719); וַֽיַּחֲרִימוּ (2763); אֶת (853); כָּל (3605); נֶפֶשׁ (5315); אֲשֶׁר (834); בָּהּ (—); לֹא (3808); הִשְׁאִיר (7604); שָׂרִיד (8300); כַּאֲשֶׁר (834); עָשָׂה (6213); לְחֶבְרוֹן (2275); כֵּן (3651); עָשָׂה (6213); לִדְבִרָה (1688); וּלְמַלְכָּהּ (4428); וְכַאֲשֶׁר (834); עָשָׂה (6213); לְלִבְנָה (3841); וּלְמַלְכָּֽהּ (4428)."
+    },
+    {
+      "id": "orig.JOS.10.40",
+      "verseNumber": 40,
+      "text": "וַיַּכֶּה יְהוֹשֻׁעַ אֶת ־ כָּל ־ הָאָרֶץ הָהָר וְהַנֶּגֶב וְהַשְּׁפֵלָה וְהָאֲשֵׁדוֹת וְאֵת כָּל ־ מַלְכֵיהֶם לֹא הִשְׁאִיר שָׂרִיד וְאֵת כָּל ־ הַנְּשָׁמָה הֶחֱרִים כַּאֲשֶׁר צִוָּה יְהוָה אֱלֹהֵי יִשְׂרָאֵֽל ׃ Lematy: וַיַּכֶּה (5221); יְהוֹשֻׁעַ (3091); אֶת (853); כָּל (3605); הָאָרֶץ (776); הָהָר (2022); וְהַנֶּגֶב (5045); וְהַשְּׁפֵלָה (8219); וְהָאֲשֵׁדוֹת (794); וְאֵת (853); כָּל (3605); מַלְכֵיהֶם (4428); לֹא (3808); הִשְׁאִיר (7604); שָׂרִיד (8300); וְאֵת (853); כָּל (3605); הַנְּשָׁמָה (5397); הֶחֱרִים (2763); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֱלֹהֵי (430); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.JOS.10.41",
+      "verseNumber": 41,
+      "text": "וַיַּכֵּם יְהוֹשֻׁעַ מִקָּדֵשׁ בַּרְנֵעַ וְעַד ־ עַזָּה וְאֵת כָּל ־ אֶרֶץ גֹּשֶׁן וְעַד ־ גִּבְעֽוֹן ׃ Lematy: וַיַּכֵּם (5221); יְהוֹשֻׁעַ (3091); מִקָּדֵשׁ (6947); בַּרְנֵעַ (6947); וְעַד (5704); עַזָּה (5804); וְאֵת (853); כָּל (3605); אֶרֶץ (776); גֹּשֶׁן (1657); וְעַד (5704); גִּבְעֽוֹן (1391)."
+    },
+    {
+      "id": "orig.JOS.10.42",
+      "verseNumber": 42,
+      "text": "וְאֵת כָּל ־ הַמְּלָכִים הָאֵלֶּה וְאֶת ־ אַרְצָם לָכַד יְהוֹשֻׁעַ פַּעַם אֶחָת כִּי יְהוָה אֱלֹהֵי יִשְׂרָאֵל נִלְחָם לְיִשְׂרָאֵֽל ׃ Lematy: וְאֵת (853); כָּל (3605); הַמְּלָכִים (4428); הָאֵלֶּה (428); וְאֶת (853); אַרְצָם (776); לָכַד (3920); יְהוֹשֻׁעַ (3091); פַּעַם (6471); אֶחָת (259); כִּי (3588); יְהוָה (3068); אֱלֹהֵי (430); יִשְׂרָאֵל (3478); נִלְחָם (3898); לְיִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.JOS.10.43",
+      "verseNumber": 43,
+      "text": "וַיָּשָׁב יְהוֹשֻׁעַ וְכָל ־ יִשְׂרָאֵל עִמּוֹ אֶל ־ הַֽמַּחֲנֶה הַגִּלְגָּֽלָה ׃ פ Lematy: וַיָּשָׁב (7725); יְהוֹשֻׁעַ (3091); וְכָל (3605); יִשְׂרָאֵל (3478); עִמּוֹ (5973); אֶל (413); הַֽמַּחֲנֶה (4264); הַגִּלְגָּֽלָה (1537)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOS.10",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Adoni-Sedek słyszy o zdobyciu Aj i pokoju Gibeonu z Izraelem → lęk przed wielkim Gibeonem → wezwanie czterech królów → pięciu królów amoryckich oblega Gibeon → prośba Gibeonitów do obozu w Gilgalu → nocny marsz Jozuego i obietnica PANA → zamieszanie, wielka klęska, pościg drogą Bet-Choron, grad kamieni z nieba → słońce nad Gibeonem i księżyc nad doliną Ajalonu, Księga Sprawiedliwego, dzień bez równego, PAN walczy za Izraela → powrót do Gilgalu → pięciu królów ukrytych w jaskini w Makkedzie, kamienie na wejściu, pościg bez zatrzymywania się → lud wraca w pokoju, nikt nie porusza języka → stopy dowódców na karkach królów, „nie bójcie się… bądźcie silni i mężni” → królowie uśmierceni, powieszeni na pięciu drzewach do wieczora, wrzuceni do jaskini pod wielkie kamienie aż do tego dnia → Makkeda, Libna, Lakisz i Horam z Gezeru, Eglon, Hebron, Debir, każde miasto ostrzem miecza, bez ocalałego → cała ziemia: góry, Negeb, Szefela i zbocza, od Kadesz-Barnea do Gazy i ziemi Goszen aż do Gibeonu, za jednym razem → powrót do obozu w Gilgalu.\n- וַיַּחֲרִימָהּ (werset pierwszy) oddano „i obłożył je klątwą zagłady” — karta decyzji o חֵרֶם; הִשְׁלִימוּ יֹשְׁבֵי גִבְעוֹן אֶת־יִשְׂרָאֵל „mieszkańcy Gibeonu zawarli pokój z Izraelem”.\n- וַיִּירְאוּ מְאֹד (werset drugi) oddano „zlękli się bardzo” — podmiot liczby mnogiej bez nazwanego podmiotu w wersecie, karta decyzji; כְּאַחַת עָרֵי הַמַּמְלָכָה „jak jedno z miast królewskich”; כָּל־אֲנָשֶׁיהָ גִּבֹּרִים „wszyscy jego mężczyźni byli dzielni”.\n- עֲלוּ־אֵלַי וְעִזְרֻנִי וְנַכֶּה אֶת־גִּבְעוֹן (werset czwarty) oddano „Przyjdźcie do mnie i pomóżcie mi, a pobijemy Gibeon”.\n- חֲמֵשֶׁת מַלְכֵי הָאֱמֹרִי (werset piąty) oddano „pięciu królów amoryckich” — liczba słownie.\n- אַל־תֶּרֶף יָדֶיךָ מֵעֲבָדֶיךָ (werset szósty) oddano „Nie opuszczaj rąk od swoich sług” — karta decyzji o idiomie; הוֹשִׁיעָה לָּנוּ „wybaw nas”.\n- כָּל־עַם הַמִּלְחָמָה… כֹּל גִּבּוֹרֵי הֶחָיִל (werset siódmy) oddano „cały lud wojenny… wszyscy dzielni wojownicy”.\n- בְּיָדְךָ נְתַתִּים (werset ósmy) oddano „wydałem ich w twoją rękę”; לֹא־יַעֲמֹד אִישׁ מֵהֶם בְּפָנֶיךָ „żaden z nich nie ostoi się przed tobą”.\n- פִּתְאֹם כָּל־הַלַּיְלָה עָלָה מִן־הַגִּלְגָּל (werset dziewiąty) oddano „niespodziewanie; całą noc szedł z Gilgalu”.\n- וַיְהֻמֵּם יְהוָה לִפְנֵי יִשְׂרָאֵל וַיַּכֵּם מַכָּה־גְדוֹלָה (werset dziesiąty) oddano „PAN wprawił ich w zamieszanie przed Izraelem, a Jozue zadał im wielką klęskę” — karta decyzji o podmiocie drugiego czasownika; דֶּרֶךְ מַעֲלֵה בֵית־חוֹרֹן „drogą wzniesienia Bet-Choron”.\n- וַיהוָה הִשְׁלִיךְ עֲלֵיהֶם אֲבָנִים גְּדֹלוֹת מִן־הַשָּׁמַיִם (werset jedenasty) oddano „PAN rzucał na nich z nieba wielkie kamienie”; רַבִּים אֲשֶׁר־מֵתוּ בְּאַבְנֵי הַבָּרָד מֵאֲשֶׁר הָרְגוּ בְנֵי יִשְׂרָאֵל בֶּחָרֶב „więcej było tych, którzy zginęli od kamieni gradu, niż tych, których synowie Izraela zabili mieczem”.\n- שֶׁמֶשׁ בְּגִבְעוֹן דּוֹם וְיָרֵחַ בְּעֵמֶק אַיָּלוֹן (werset dwunasty) oddano „Słońce, zatrzymaj się nad Gibeonem, a księżycu — nad doliną Ajalonu!” — karta decyzji o דּוֹם; לְעֵינֵי יִשְׂרָאֵל „na oczach Izraela”.\n- עַד־יִקֹּם גּוֹי אֹיְבָיו (werset trzynasty) oddano „aż naród pomścił się na swoich wrogach”; סֵפֶר הַיָּשָׁר „Księga Sprawiedliwego” — karta decyzji; וְלֹא־אָץ לָבוֹא כְּיוֹם תָּמִים „i nie spieszyło się do zachodu przez około cały dzień” — karta decyzji.\n- לִשְׁמֹעַ יְהוָה בְּקוֹל אִישׁ (werset czternasty) oddano „aby PAN słuchał głosu człowieka”; כִּי יְהוָה נִלְחָם לְיִשְׂרָאֵל „gdyż PAN walczył za Izraela”.\n- Werset piętnasty i werset czterdziesty trzeci brzmią tak samo o powrocie do obozu w Gilgalu; Przekład zachowuje oba bez harmonizowania narracji.\n- גֹּלּוּ אֲבָנִים גְּדֹלוֹת אֶל־פִּי הַמְּעָרָה (werset osiemnasty) oddano „Zatoczcie wielkie kamienie na wejście do jaskini” — dosłownie „usta jaskini”, karta decyzji.\n- וְזִנַּבְתֶּם אוֹתָם (werset dziewiętnasty) oddano „i uderzajcie na ich tyły” — karta decyzji.\n- מַכָּה גְדוֹלָה־מְאֹד עַד־תֻּמָּם (werset dwudziesty) oddano „bardzo wielką klęskę, aż zostali wytraceni”; עָרֵי הַמִּבְצָר „miast warownych”.\n- לֹא־חָרַץ לִבְנֵי יִשְׂרָאֵל לְאִישׁ אֶת־לְשֹׁנוֹ (werset dwudziesty pierwszy) oddano „nikt nie poruszył języka przeciw synom Izraela” — karta decyzji o idiomie.\n- קְצִינֵי אַנְשֵׁי הַמִּלְחָמָה (werset dwudziesty czwarty) oddano „dowódcom wojowników” — karta decyzji; שִׂימוּ אֶת־רַגְלֵיכֶם עַל־צַוְּארֵי הַמְּלָכִים הָאֵלֶּה „połóżcie stopy na karkach tych królów”.\n- אַל־תִּירְאוּ וְאַל־תֵּחָתּוּ חִזְקוּ וְאִמְצוּ (werset dwudziesty piąty) oddano „Nie bójcie się i nie trwóżcie się; bądźcie silni i mężni”.\n- עַד־עֶצֶם הַיּוֹם הַזֶּה (werset dwudziesty siódmy) oddano „aż do tego dnia” — karta decyzji o עֶצֶם.\n- לְפִי־חֶרֶב (werset dwudziesty ósmy i następne) oddano „ostrzem miecza” — dosłownie „ustami miecza”, karta decyzji; כָּל־הַנֶּפֶשׁ „każdą duszą” — karta decyzji o נֶפֶשׁ; לֹא הִשְׁאִיר שָׂרִיד „nie pozostawił ocalałego”.\n- בַּיּוֹם הַשֵּׁנִי (werset trzydziesty drugi) oddano „drugiego dnia” — liczba słownie.\n- הָהָר וְהַנֶּגֶב וְהַשְּׁפֵלָה וְהָאֲשֵׁדוֹת (werset czterdziesty) oddano „góry, Negeb, Szefelę i zbocza” — karta decyzji o אֲשֵׁדוֹת; כָּל־הַנְּשָׁמָה „każde tchnienie” — karta decyzji o נְשָׁמָה.\n- פַּעַם אֶחָת (werset czterdziesty drugi) oddano „za jednym razem”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. חֵרֶם, czasownik (werset pierwszy i następne). A) „obłożyć klątwą zagłady” (rekomenduję) czy B) „całkowicie zniszczyć” czy C) transliteracja „cherem”? Status: YELLOW.\n2. וַיִּירְאוּ (werset drugi, podmiot). A) „zlękli się bardzo” bez nazywania podmiotu (rekomenduję) czy B) „zlęknął się bardzo” o samym Adoni-Sedeku? Status: YELLOW.\n3. אַל־תֶּרֶף יָדֶיךָ (werset szósty). A) „Nie opuszczaj rąk od swoich sług” (rekomenduję) czy B) „Nie rozluźniaj rąk” dosłownie czy C) „Nie zostawiaj swoich sług bez pomocy”? Status: YELLOW.\n4. וַיַּכֵּם (werset dziesiąty, podmiot). A) „a Jozue zadał im wielką klęskę” (rekomenduję) czy B) podmiotem pozostaje PAN: „i zadał im wielką klęskę”? Status: YELLOW.\n5. דּוֹם (werset dwunasty). A) „zatrzymaj się” (rekomenduję) czy B) „stój” czy C) „zamilknij”? Status: YELLOW.\n6. סֵפֶר הַיָּשָׁר (werset trzynasty). A) „Księga Sprawiedliwego” (rekomenduję) czy B) transliteracja „Księga Jaszera”? Status: YELLOW.\n7. וְלֹא־אָץ לָבוֹא כְּיוֹם תָּמִים (werset trzynasty). A) „nie spieszyło się do zachodu przez około cały dzień” (rekomenduję) czy B) „nie spieszyło się, by zajść, jak cały dzień” dosłowniej? Status: YELLOW.\n8. פִּי הַמְּעָרָה (werset osiemnasty). A) „wejście do jaskini” (rekomenduję) czy B) „usta jaskini” dosłownie? Status: YELLOW.\n9. וְזִנַּבְתֶּם (werset dziewiętnasty). A) „uderzajcie na ich tyły” (rekomenduję) czy B) „odcinajcie ich tyły” czy C) „ścigajcie ich do końca”? Status: YELLOW.\n10. לֹא־חָרַץ אֶת־לְשֹׁנוֹ (werset dwudziesty pierwszy). A) „nikt nie poruszył języka przeciw synom Izraela” (rekomenduję) czy B) „nikt nie ostrzył języka” dosłownie czy C) „nikt nie ważył się odezwać”? Status: YELLOW.\n11. קְצִינֵי אַנְשֵׁי הַמִּלְחָמָה (werset dwudziesty czwarty). A) „dowódcom wojowników” (rekomenduję) czy B) „wodzom wojowników” czy C) „starszym wojowników”? Status: YELLOW.\n12. עַד־עֶצֶם הַיּוֹם הַזֶּה (werset dwudziesty siódmy). A) „aż do tego dnia” (rekomenduję) czy B) „aż do samego tego dnia”? Status: YELLOW.\n13. לְפִי־חֶרֶב (werset dwudziesty ósmy i następne). A) „ostrzem miecza” (rekomenduję) czy B) „ustami miecza” dosłownie? Status: YELLOW.\n14. נֶפֶשׁ (werset dwudziesty ósmy i następne). A) „dusza” (rekomenduję) czy B) „istota żywa” czy C) „osoba”? Status: YELLOW.\n15. אֲשֵׁדוֹת (werset czterdziesty). A) „zbocza” (rekomenduję) czy B) „stoki” czy C) „podnóża gór”? Status: YELLOW.\n16. נְשָׁמָה (werset czterdziesty). A) „tchnienie” (rekomenduję) czy B) „istota oddychająca” czy C) „dusza”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Josh.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 43; wersety Przekładu: 43; wersety Oryginału: 43; wystąpienia חֶסֶד: 0; wystąpienia אַשְׁרֵי: 0; ketiw/qere: brak.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOS.10",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dziesiąty jest rozdziałem wojny i nie zachęca, by przenosić jej przemoc na dziś; pokazuje natomiast Jozuego, który idzie całą noc, by dotrzymać słowa danego Gibeonitom, oraz PANA, który walczy za Izraela i słucha głosu człowieka. Słońce nad Gibeonem przypomina, że czas jest w ręku PANA.\n\nPytania: Czy dotrzymuję słowa także wtedy, gdy kosztuje mnie to noc marszu? Czy wierzę, że PAN słyszy mój głos?\n\nGest na dziś: dotrzymaj jednej obietnicy danej człowiekowi, choćby wymagała wysiłku, i podziękuj PANU za Jego wierność.\n\nModlitwa: PANIE, który walczysz za swój lud, ucz mnie dotrzymywać słowa i nie bać się; słuchaj mojego głosu, gdy wołam do Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
