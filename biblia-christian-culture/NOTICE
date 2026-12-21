@@ -1,33 +1,118 @@
-BIBLIA CHRISTIAN CULTURE (BCC) — NOTICE & LICENCES
-====================================================
+BIBLIA CHRISTIAN CULTURE (BCC) — NOTA PRAWNA, LICENCJA I ŹRÓDŁA
+BIBLIA CHRISTIAN CULTURE (BCC) — LEGAL NOTICE, LICENSE & SOURCES
+================================================================
 
-Canonical URL: https://polskieradio.cc/biblia-christian-culture/
-Project: Christian Culture / CC-ONE
-Editorial status: Preview / Draft (awaiting L0 approval)
+Adres kanoniczny / Canonical URL: https://polskieradio.cc/biblia-christian-culture/
+Wydawca / Publisher: Christian Culture (https://polskieradio.cc/)
+Decyzje wydawnicze i licencyjne / Editorial & Licensing Authority:
+  Prezes Christian Culture — Cezary Rogowski
+Data aktualizacji / Updated: 2026-12-21
+Status publiczny / Public Status:
+  Otwarty przekład w trakcie prac — 38 z 66 ksiąg kanonicznych (716 z 1 189 rozdziałów,
+  19 002 wersety; bieżący licznik: https://polskieradio.cc/biblia-christian-culture/postepy/).
+  Status recenzji rozdziałów: pending (autokontrola redakcyjna, przed niezależną recenzją).
 
-1. TRANSLATION & EDITORIAL TEXT LICENSE
----------------------------------------
-The final public license of the "Biblia Christian Culture" translation,
-study notes, and reflections is PENDING explicit decision by the Lead Editor (L0).
-Until L0 sets the final license, draft files are provided solely for authorised
-editorial preview, verification, and personal non-commercial testing.
+----------------------------------------------------------------
+WERSJA POLSKA (DOKUMENT KANONICZNY)
+----------------------------------------------------------------
 
-2. FONTS BUNDLED LOCALLY (OPEN FONT LICENSE 1.1)
+1. PRAWA AUTORSKIE I WARUNKI KORZYSTANIA Z PRZEKŁADU (BCC-DEC-007)
+------------------------------------------------------------------
+Właścicielem praw do polskiego przekładu „Biblia Christian Culture (BCC)”,
+warstwy komentarzy studyjnych („Głębia”) oraz materiałów refleksyjnych
+(„Osobiście”) jest Christian Culture.
+
+Dozwolone bezpłatnie już na obecnym etapie:
+- bezpłatne czytanie, słuchanie i studiowanie indywidualne, rodzinne,
+  duszpasterskie, kościelne oraz edukacyjne;
+- cytowanie wersetów i niekomercyjne udostępnianie dosłownego tekstu
+  z wyraźnym podaniem źródła:
+  „Biblia Christian Culture (BCC), polskieradio.cc/biblia-christian-culture/”
+  oraz bez zmian zniekształcających brzmienie tekstu Pisma Świętego.
+
+Wymaga pisemnej zgody Prezesa Christian Culture — Cezarego Rogowskiego
+(do czasu ogłoszenia docelowej formalnej licencji po ukończeniu 66/66 ksiąg):
+- wszelkie wydania komercyjne (druk, e-book, audiobook, płatne aplikacje,
+  agregatory i dystrybucja odpłatna);
+- publikowanie zmodyfikowanych lub przeredagowanych wersji tekstu pod nazwą
+  „Biblia Christian Culture” lub skrótem „BCC”.
+
+Docelowa formalna licencja otwarta (decyzja BCC-DEC-007) zostanie podjęta
+i ogłoszona przez Prezesa Christian Culture — Cezarego Rogowskiego po
+zakończeniu tłumaczenia wszystkich 66 ksiąg Biblii.
+
+2. ZATWIERDZONE BAZY TEKSTU ORYGINALNEGO (ŹRÓDŁA)
+-------------------------------------------------
+Przekład powstaje bezpośrednio z języków oryginalnych (hebrajskiego,
+aramejskiego i greckiego). Żaden współczesny polski przekład chroniony prawem
+autorskim ani żaden chroniony słownik nie jest kopiowany ani dołączany.
+
+Zatwierdzone bazy źródłowe (rejestr: data/bcc/sources.json):
+- Stary Testament (hebrajski i aramejski):
+  Westminster Leningrad Codex (WLC, domena publiczna) /
+  Open Scriptures Hebrew Bible (OSHB — morfologia i lematy),
+  licencja CC BY 4.0 — https://hb.openscriptures.org/ (wymagana atrybucja).
+- Nowy Testament (grecki):
+  The Greek New Testament: SBL Edition (SBLGNT), red. Michael W. Holmes,
+  © 2010 Society of Biblical Literature i Logos Bible Software —
+  SBLGNT End User License Agreement (https://sblgnt.com/).
+  Bezpłatne użycie i dystrybucja z zachowaniem noty prawnej i integralności
+  edycji; przed przyszłymi wydaniami komercyjnymi obejmującymi warstwę
+  grecką wymagana jest weryfikacja warunków SBLGNT EULA (wydania z samą
+  polską warstwą przekładu nie redystrybuują tekstu greckiego SBLGNT).
+- Aparat morfologiczny i leksykalny:
+  STEPBible Data (Tyndale House, Cambridge) — licencja CC BY 4.0
+  (https://github.com/STEPBible/STEPBible-Data, wymagana atrybucja).
+- Świadkowie porównawczy (wyłącznie do analizy wariantów tekstowych):
+  Textus Receptus (1550 Stephanus / 1894 Scrivener, tekst historyczny
+  w domenie publicznej) oraz Septuaginta (LXX) i rękopisy z Qumran
+  (cytowane wyłącznie opisowo, bez redystrybucji chronionego aparatu).
+
+3. CZCIONKI OSADZONE LOKALNIE (SIL OPEN FONT LICENSE 1.1)
+---------------------------------------------------------
+Wszystkie kroje pisma w czytniku BCC są hostowane lokalnie na zasadach
+SIL Open Font License, Version 1.1 (https://scripts.sil.org/OFL):
+- Cormorant Garamond (Christian Thalmann / Catharsis Fonts) — SIL OFL 1.1
+- Literata (Google Fonts / TypeTogether) — SIL OFL 1.1
+- Inter (Rasmus Andersson) — SIL OFL 1.1
+- Noto Serif oraz Noto Serif Hebrew (Google) — SIL OFL 1.1
+
+----------------------------------------------------------------
+ENGLISH SUMMARY (INTERNATIONAL ATTRIBUTION & COMPLIANCE)
+----------------------------------------------------------------
+
+1. TRANSLATION & EDITORIAL CONTENT (BCC-DEC-007)
 ------------------------------------------------
-- Cormorant Garamond (Christian Thalmann / Catharsis Fonts) — SIL Open Font License, Version 1.1
-- Literata (Google Fonts / TypeTogether) — SIL Open Font License, Version 1.1
-- Inter (Rasmus Andersson) — SIL Open Font License, Version 1.1
-- Noto Serif / Noto Serif Hebrew (Google) — SIL Open Font License, Version 1.1
+The Polish translation "Biblia Christian Culture (BCC)", together with its
+study notes ("Głębia") and devotional reflections ("Osobiście"), is published
+by Christian Culture under the authority of the President of Christian Culture
+— Cezary Rogowski.
 
-Full OFL 1.1 text: https://scripts.sil.org/OFL
+- Free personal, pastoral, church, and educational reading, listening, study,
+  quotation, and non-commercial verbatim sharing are permitted with source
+  attribution ("Biblia Christian Culture (BCC), polskieradio.cc/biblia-christian-culture/").
+- Commercial publication (print, e-book, audiobook, paid apps) and altered
+  editions under the BCC name require prior written permission from the
+  President of Christian Culture — Cezary Rogowski.
+- The final permanent open license (BCC-DEC-007) will be formally ratified
+  upon completion of all 66 biblical books.
 
-3. CANDIDATE BIBLICAL SOURCE EDITIONS (SELECTION PENDING L0)
-------------------------------------------------------------
-No external copyrighted dictionary or modern Polish translation text is bundled.
-Original-language candidate bases tracked in data/bcc/sources.json (all subject
-to final L0 selection and license verification before public release):
-- Westminster Leningrad Codex (WLC) / Open Scriptures Hebrew Bible (OSHB) — CC BY 4.0 (attribution required)
-- SBL Greek New Testament (SBLGNT) — SBLGNT EULA (non-commercial free use / attribution required; verify commercial/merch edge cases before final release)
-- Septuaginta (LXX — Alfred Rahlfs / open scholarly base) — verify specific edition rights before redistribution
-- Textus Receptus (1550 / Scrivener) — Public Domain (verify exact transcription edition)
-- STEPBible Data (Tyndale House) — CC BY 4.0 (verify lexical module attribution requirements)
+2. APPROVED ORIGINAL-LANGUAGE BASES & ATTRIBUTIONS
+--------------------------------------------------
+No copyrighted modern Polish Bible translation or dictionary is bundled.
+- Old Testament: Westminster Leningrad Codex (WLC, Public Domain) /
+  Open Scriptures Hebrew Bible (OSHB), licensed under CC BY 4.0
+  (https://hb.openscriptures.org/).
+- New Testament: The Greek New Testament: SBL Edition (SBLGNT), ed. Michael W.
+  Holmes, © 2010 Society of Biblical Literature and Logos Bible Software, used
+  under the SBLGNT End User License Agreement (https://sblgnt.com/).
+- Morphology & Lexical Data: STEPBible Data (Tyndale House, Cambridge),
+  licensed under CC BY 4.0 (https://github.com/STEPBible/STEPBible-Data).
+- Textual comparison only (no copyrighted critical apparatus redistributed):
+  Textus Receptus (1550/1894, Public Domain), Septuagint (LXX), Qumran witnesses.
+
+3. LOCALLY BUNDLED FONTS (SIL OFL 1.1)
+--------------------------------------
+Cormorant Garamond, Literata, Inter, Noto Serif, and Noto Serif Hebrew —
+all redistributed locally under SIL Open Font License, Version 1.1
+(https://scripts.sil.org/OFL).

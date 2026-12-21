@@ -21,12 +21,22 @@
     "decisionId": "BCC-BACKFILL-2026-12-20"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/25/). Status recenzji: pending.",
   "pericopes": [
     {
       "title": "Dziesięć panien",
       "startVerse": 1,
+      "endVerse": 13
+    },
+    {
+      "title": "Talenty",
+      "startVerse": 14,
+      "endVerse": 30
+    },
+    {
+      "title": "Owce i koźlęta",
+      "startVerse": 31,
       "endVerse": 46
     }
   ],

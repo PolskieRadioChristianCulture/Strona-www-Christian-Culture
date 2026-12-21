@@ -21,12 +21,37 @@
     "decisionId": "BCC-BACKFILL-2026-12-20"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/26/). Status recenzji: pending.",
   "pericopes": [
     {
       "title": "Za dwa dni Pascha",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Namaszczenie w Betanii",
+      "startVerse": 6,
+      "endVerse": 16
+    },
+    {
+      "title": "Ostatnia wieczerza",
+      "startVerse": 17,
+      "endVerse": 35
+    },
+    {
+      "title": "Getsemani",
+      "startVerse": 36,
+      "endVerse": 46
+    },
+    {
+      "title": "Pojmanie",
+      "startVerse": 47,
+      "endVerse": 56
+    },
+    {
+      "title": "Przed Kajfaszem i zaparcie się Piotra",
+      "startVerse": 57,
       "endVerse": 75
     }
   ],

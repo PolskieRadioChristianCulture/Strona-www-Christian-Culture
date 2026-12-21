@@ -21,12 +21,27 @@
     "decisionId": "BCC-BACKFILL-2026-12-20"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/14/). Status recenzji: pending.",
   "pericopes": [
     {
       "title": "Śmierć Jana Chrzciciela",
       "startVerse": 1,
+      "endVerse": 12
+    },
+    {
+      "title": "Nakarmienie pięciu tysięcy",
+      "startVerse": 13,
+      "endVerse": 21
+    },
+    {
+      "title": "Jezus chodzi po morzu",
+      "startVerse": 22,
+      "endVerse": 33
+    },
+    {
+      "title": "Uzdrowienia w Genezaret",
+      "startVerse": 34,
       "endVerse": 36
     }
   ],

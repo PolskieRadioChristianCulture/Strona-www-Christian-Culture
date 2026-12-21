@@ -21,12 +21,32 @@
     "decisionId": "BCC-BACKFILL-2026-12-20"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/marka/1/). Status recenzji: pending.",
   "pericopes": [
     {
       "title": "Początek Ewangelii",
       "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Chrzest i kuszenie",
+      "startVerse": 9,
+      "endVerse": 13
+    },
+    {
+      "title": "Królestwo się zbliżyło",
+      "startVerse": 14,
+      "endVerse": 20
+    },
+    {
+      "title": "Władza w Kafarnaum",
+      "startVerse": 21,
+      "endVerse": 34
+    },
+    {
+      "title": "Modlitwa o świcie i trędowaty",
+      "startVerse": 35,
       "endVerse": 45
     }
   ],

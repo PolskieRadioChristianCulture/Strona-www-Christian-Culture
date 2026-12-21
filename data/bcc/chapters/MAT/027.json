@@ -21,12 +21,32 @@
     "decisionId": "BCC-BACKFILL-2026-12-20"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/27/). Status recenzji: pending.",
   "pericopes": [
     {
       "title": "Judasz i pole krwi",
       "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Przed Piłatem",
+      "startVerse": 11,
+      "endVerse": 26
+    },
+    {
+      "title": "Wyszydzenie i ukrzyżowanie",
+      "startVerse": 27,
+      "endVerse": 44
+    },
+    {
+      "title": "Ciemność i śmierć",
+      "startVerse": 45,
+      "endVerse": 56
+    },
+    {
+      "title": "Pogrzeb i straż",
+      "startVerse": 57,
       "endVerse": 66
     }
   ],
