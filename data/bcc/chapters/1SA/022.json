@@ -1,0 +1,377 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1SA",
+  "slug": "1-samuela",
+  "bookName": "Pierwsza Księga Samuela",
+  "shortRef": "1 Sm 22",
+  "chapter": 22,
+  "chapterTitle": "Pierwsza Księga Samuela — Rozdział 22",
+  "expectedVerseCount": 23,
+  "edition": "bcc-pl",
+  "revision": "0.24.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1SA15-24"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-samuela/22/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Jaskinia Adullam i ludzie Dawida",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Rodzice Dawida w Moabie i słowo Gada",
+      "startVerse": 3,
+      "endVerse": 5
+    },
+    {
+      "title": "Saul oskarża swoje sługi, Doeg donosi",
+      "startVerse": 6,
+      "endVerse": 10
+    },
+    {
+      "title": "Przesłuchanie Achimeleka",
+      "startVerse": 11,
+      "endVerse": 16
+    },
+    {
+      "title": "Rzeź kapłanów i miasta Nob",
+      "startVerse": 17,
+      "endVerse": 19
+    },
+    {
+      "title": "Abiatar u Dawida",
+      "startVerse": 20,
+      "endVerse": 23
+    }
+  ],
+  "verses": [
+    {
+      "id": "1SA.22.1",
+      "number": 1,
+      "text": "I Dawid odszedł stamtąd i uszedł do jaskini Adullam. I usłyszeli jego bracia i cały dom jego ojca, i zeszli tam do niego.",
+      "sourceRefs": [
+        "orig.1SA.22.1"
+      ]
+    },
+    {
+      "id": "1SA.22.2",
+      "number": 2,
+      "text": "I zgromadzili się przy nim każdy człowiek uciskany, każdy człowiek, który miał wierzyciela, i każdy człowiek gorzkiej duszy; i stał się nad nimi wodzem. I było z nim około czterystu ludzi.",
+      "sourceRefs": [
+        "orig.1SA.22.2"
+      ]
+    },
+    {
+      "id": "1SA.22.3",
+      "number": 3,
+      "text": "I Dawid odszedł stamtąd do Mispe Moabu i powiedział do króla Moabu: Niech mój ojciec i moja matka wyjdą, proszę, z wami, aż poznam, co Bóg uczyni dla mnie.",
+      "sourceRefs": [
+        "orig.1SA.22.3"
+      ]
+    },
+    {
+      "id": "1SA.22.4",
+      "number": 4,
+      "text": "I zaprowadził ich przed króla Moabu, i mieszkali u niego przez wszystkie dni, gdy Dawid był w twierdzy.",
+      "sourceRefs": [
+        "orig.1SA.22.4"
+      ]
+    },
+    {
+      "id": "1SA.22.5",
+      "number": 5,
+      "text": "I prorok Gad powiedział do Dawida: Nie mieszkaj w twierdzy; idź i wejdź do ziemi Judy. I Dawid odszedł i przybył do lasu Charet.",
+      "sourceRefs": [
+        "orig.1SA.22.5"
+      ]
+    },
+    {
+      "id": "1SA.22.6",
+      "number": 6,
+      "text": "I Saul usłyszał, że Dawid i ludzie, którzy byli z nim, zostali wykryci. A Saul siedział w Gibea pod tamaryszkiem na wzgórzu, a jego włócznia była w jego ręku, i wszyscy jego słudzy stali wokół niego.",
+      "sourceRefs": [
+        "orig.1SA.22.6"
+      ]
+    },
+    {
+      "id": "1SA.22.7",
+      "number": 7,
+      "text": "I Saul powiedział do swoich sług, którzy stali wokół niego: Słuchajcie, proszę, synowie Beniamina: czy syn Jessego da wam wszystkim pola i winnice? Czy ustanowi was wszystkich dowódcami tysięcy i dowódcami setek?",
+      "sourceRefs": [
+        "orig.1SA.22.7"
+      ]
+    },
+    {
+      "id": "1SA.22.8",
+      "number": 8,
+      "text": "Że wszyscy spiskujecie przeciw mnie i nikt nie odsłania mojego ucha, gdy mój syn zawarł przymierze z synem Jessego, i nikt z was nie boleje nade mną ani nie odsłania mojego ucha, że mój syn podniósł mojego sługę przeciw mnie na zasadzkę, jak dziś?",
+      "sourceRefs": [
+        "orig.1SA.22.8"
+      ]
+    },
+    {
+      "id": "1SA.22.9",
+      "number": 9,
+      "text": "I Doeg Edomita, który stał nad sługami Saula, odpowiedział i powiedział: Widziałem syna Jessego przychodzącego do Nob, do Achimeleka, syna Achituba.",
+      "sourceRefs": [
+        "orig.1SA.22.9"
+      ]
+    },
+    {
+      "id": "1SA.22.10",
+      "number": 10,
+      "text": "I on pytał dla niego PANA i dał mu żywność, i dał mu miecz Goliata, Filistyna.",
+      "sourceRefs": [
+        "orig.1SA.22.10"
+      ]
+    },
+    {
+      "id": "1SA.22.11",
+      "number": 11,
+      "text": "I król posłał, aby wezwać Achimeleka, syna Achituba, kapłana, i cały dom jego ojca, kapłanów, którzy byli w Nob; i wszyscy przyszli do króla.",
+      "sourceRefs": [
+        "orig.1SA.22.11"
+      ]
+    },
+    {
+      "id": "1SA.22.12",
+      "number": 12,
+      "text": "I Saul powiedział: Słuchaj, proszę, synu Achituba. I powiedział: Oto jestem, mój panie.",
+      "sourceRefs": [
+        "orig.1SA.22.12"
+      ]
+    },
+    {
+      "id": "1SA.22.13",
+      "number": 13,
+      "text": "I powiedział do niego Saul: Dlaczego spiskujecie przeciw mnie, ty i syn Jessego, dając mu chleb i miecz i pytając dla niego Boga, aby powstał przeciw mnie na zasadzkę, jak dziś?",
+      "sourceRefs": [
+        "orig.1SA.22.13"
+      ]
+    },
+    {
+      "id": "1SA.22.14",
+      "number": 14,
+      "text": "I Achimelek odpowiedział królowi i powiedział: Kto spośród wszystkich twoich sług jest jak Dawid, wierny, zięć króla, posłuszny twojemu rozkazowi i czczony w twoim domu?",
+      "sourceRefs": [
+        "orig.1SA.22.14"
+      ]
+    },
+    {
+      "id": "1SA.22.15",
+      "number": 15,
+      "text": "Czy dziś zacząłem pytać dla niego Boga? Dalekie to ode mnie! Niech król nie wkłada na swojego sługę ani na cały dom mojego ojca żadnej sprawy, gdyż twój sługa nie wiedział o tym wszystkim nic, ani małego, ani wielkiego.",
+      "sourceRefs": [
+        "orig.1SA.22.15"
+      ]
+    },
+    {
+      "id": "1SA.22.16",
+      "number": 16,
+      "text": "I król powiedział: Na pewno umrzesz, Achimeleku, ty i cały dom twojego ojca.",
+      "sourceRefs": [
+        "orig.1SA.22.16"
+      ]
+    },
+    {
+      "id": "1SA.22.17",
+      "number": 17,
+      "text": "I król powiedział do gońców, którzy stali wokół niego: Obróćcie się i zabijcie kapłanów PANA, gdyż ich ręka także jest z Dawidem i wiedzieli, że on ucieka, a nie odsłonili mojego ucha. Lecz słudzy króla nie chcieli wyciągnąć swojej ręki, aby uderzyć kapłanów PANA.",
+      "sourceRefs": [
+        "orig.1SA.22.17"
+      ]
+    },
+    {
+      "id": "1SA.22.18",
+      "number": 18,
+      "text": "I król powiedział do Doega: Obróć się ty i uderz kapłanów. I Doeg Edomita obrócił się i uderzył kapłanów, i zabił tego dnia osiemdziesięciu pięciu ludzi noszących lniany efod.",
+      "sourceRefs": [
+        "orig.1SA.22.18"
+      ]
+    },
+    {
+      "id": "1SA.22.19",
+      "number": 19,
+      "text": "I Nob, miasto kapłanów, pobił ostrzem miecza, od mężczyzny do kobiety, od dziecka do niemowlęcia, i wołu, osła i owcę — ostrzem miecza.",
+      "sourceRefs": [
+        "orig.1SA.22.19"
+      ]
+    },
+    {
+      "id": "1SA.22.20",
+      "number": 20,
+      "text": "I uszedł jeden syn Achimeleka, syna Achituba, a jego imię: Abiatar; i uciekł za Dawidem.",
+      "sourceRefs": [
+        "orig.1SA.22.20"
+      ]
+    },
+    {
+      "id": "1SA.22.21",
+      "number": 21,
+      "text": "I Abiatar oznajmił Dawidowi, że Saul zabił kapłanów PANA.",
+      "sourceRefs": [
+        "orig.1SA.22.21"
+      ]
+    },
+    {
+      "id": "1SA.22.22",
+      "number": 22,
+      "text": "I Dawid powiedział do Abiatara: Wiedziałem tego dnia, gdy tam był Doeg Edomita, że na pewno doniesie Saulowi. Ja jestem winien każdej duszy domu twojego ojca.",
+      "sourceRefs": [
+        "orig.1SA.22.22"
+      ]
+    },
+    {
+      "id": "1SA.22.23",
+      "number": 23,
+      "text": "Zostań ze mną, nie bój się, gdyż kto szuka mojej duszy, szuka twojej duszy, gdyż jesteś przy mnie pod strażą.",
+      "sourceRefs": [
+        "orig.1SA.22.23"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1SA.22.1",
+      "verseNumber": 1,
+      "text": "וַיֵּלֶךְ דָּוִד מִשָּׁם וַיִּמָּלֵט אֶל־מְעָרַת עֲדֻלָּם וַיִּשְׁמְעוּ אֶחָיו וְכָל־בֵּית אָבִיו וַיֵּרְדוּ אֵלָיו שָֽׁמָּה ׃ Lematy: וַיֵּלֶךְ (3212); דָּוִד (1732); מִשָּׁם (8033); וַיִּמָּלֵט (4422); אֶל (413); מְעָרַת (4631); עֲדֻלָּם (5725); וַיִּשְׁמְעוּ (8085); אֶחָיו (251); וְכָל (3605); בֵּית (1004); אָבִיו (1); וַיֵּרְדוּ (3381); אֵלָיו (413); שָֽׁמָּה (8033)."
+    },
+    {
+      "id": "orig.1SA.22.2",
+      "verseNumber": 2,
+      "text": "וַיִּֽתְקַבְּצוּ אֵלָיו כָּל־אִישׁ מָצוֹק וְכָל־אִישׁ אֲשֶׁר־לוֹ נֹשֶׁא וְכָל־אִישׁ מַר־נֶפֶשׁ וַיְהִי עֲלֵיהֶם לְשָׂר וַיִּהְיוּ עִמּוֹ כְּאַרְבַּע מֵאוֹת אִֽישׁ ׃ Lematy: וַיִּֽתְקַבְּצוּ (6908); אֵלָיו (413); כָּל (3605); אִישׁ (376); מָצוֹק (4689); וְכָל (3605); אִישׁ (376); אֲשֶׁר (834); לוֹ (—); נֹשֶׁא (5378); וְכָל (3605); אִישׁ (376); מַר (4751); נֶפֶשׁ (5315); וַיְהִי (1961); עֲלֵיהֶם (5921); לְשָׂר (8269); וַיִּהְיוּ (1961); עִמּוֹ (5973); כְּאַרְבַּע (702); מֵאוֹת (3967); אִֽישׁ (376)."
+    },
+    {
+      "id": "orig.1SA.22.3",
+      "verseNumber": 3,
+      "text": "וַיֵּלֶךְ דָּוִד מִשָּׁם מִצְפֵּה מוֹאָב וַיֹּאמֶר ׀ אֶל־מֶלֶךְ מוֹאָב יֵֽצֵא־נָא אָבִי וְאִמִּי אִתְּכֶם עַד אֲשֶׁר אֵדַע מַה־יַּֽעֲשֶׂה־לִּי אֱלֹהִֽים ׃ Lematy: וַיֵּלֶךְ (3212); דָּוִד (1732); מִשָּׁם (8033); מִצְפֵּה (4708); מוֹאָב (4124); וַיֹּאמֶר (559); אֶל (413); מֶלֶךְ (4428); מוֹאָב (4124); יֵֽצֵא (3318); נָא (4994); אָבִי (1); וְאִמִּי (517); אִתְּכֶם (854); עַד (5704); אֲשֶׁר (834); אֵדַע (3045); מַה (4100); יַּֽעֲשֶׂה (6213); לִּי (—); אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1SA.22.4",
+      "verseNumber": 4,
+      "text": "וַיַּנְחֵם אֶת־פְּנֵי מֶלֶךְ מוֹאָב וַיֵּשְׁבוּ עִמּוֹ כָּל־יְמֵי הֱיוֹת־דָּוִד בַּמְּצוּדָֽה ׃ ס Lematy: וַיַּנְחֵם (5148); אֶת (854); פְּנֵי (6440); מֶלֶךְ (4428); מוֹאָב (4124); וַיֵּשְׁבוּ (3427); עִמּוֹ (5973); כָּל (3605); יְמֵי (3117); הֱיוֹת (1961); דָּוִד (1732); בַּמְּצוּדָֽה (4686)."
+    },
+    {
+      "id": "orig.1SA.22.5",
+      "verseNumber": 5,
+      "text": "וַיֹּאמֶר גָּד הַנָּבִיא אֶל־דָּוִד לֹא תֵשֵׁב בַּמְּצוּדָה לֵךְ וּבָֽאתָ־לְּךָ אֶרֶץ יְהוּדָה וַיֵּלֶךְ דָּוִד וַיָּבֹא יַעַר חָֽרֶת ׃ ס Lematy: וַיֹּאמֶר (559); גָּד (1410); הַנָּבִיא (5030); אֶל (413); דָּוִד (1732); לֹא (3808); תֵשֵׁב (3427); בַּמְּצוּדָה (4686); לֵךְ (3212); וּבָֽאתָ (935); לְּךָ (—); אֶרֶץ (776); יְהוּדָה (3063); וַיֵּלֶךְ (3212); דָּוִד (1732); וַיָּבֹא (935); יַעַר (3293); חָֽרֶת (2802)."
+    },
+    {
+      "id": "orig.1SA.22.6",
+      "verseNumber": 6,
+      "text": "וַיִּשְׁמַע שָׁאוּל כִּי נוֹדַע דָּוִד וַאֲנָשִׁים אֲשֶׁר אִתּוֹ וְשָׁאוּל יוֹשֵׁב בַּגִּבְעָה תַּֽחַת־הָאֶשֶׁל בָּֽרָמָה וַחֲנִיתוֹ בְיָדוֹ וְכָל־עֲבָדָיו נִצָּבִים עָלָֽיו ׃ Lematy: וַיִּשְׁמַע (8085); שָׁאוּל (7586); כִּי (3588); נוֹדַע (3045); דָּוִד (1732); וַאֲנָשִׁים (376); אֲשֶׁר (834); אִתּוֹ (854); וְשָׁאוּל (7586); יוֹשֵׁב (3427); בַּגִּבְעָה (1390); תַּֽחַת (8478); הָאֶשֶׁל (815); בָּֽרָמָה (7413); וַחֲנִיתוֹ (2595); בְיָדוֹ (3027); וְכָל (3605); עֲבָדָיו (5650); נִצָּבִים (5324); עָלָֽיו (5921)."
+    },
+    {
+      "id": "orig.1SA.22.7",
+      "verseNumber": 7,
+      "text": "וַיֹּאמֶר שָׁאוּל לַֽעֲבָדָיו הַנִּצָּבִים עָלָיו שִׁמְעוּ־נָא בְּנֵי יְמִינִי גַּם־לְכֻלְּכֶם יִתֵּן בֶּן־יִשַׁי שָׂדוֹת וּכְרָמִים לְכֻלְּכֶם יָשִׂים שָׂרֵי אֲלָפִים וְשָׂרֵי מֵאֽוֹת ׃ Lematy: וַיֹּאמֶר (559); שָׁאוּל (7586); לַֽעֲבָדָיו (5650); הַנִּצָּבִים (5324); עָלָיו (5921); שִׁמְעוּ (8085); נָא (4994); בְּנֵי (1121); יְמִינִי (3227); גַּם (1571); לְכֻלְּכֶם (3605); יִתֵּן (5414); בֶּן (1121); יִשַׁי (3448); שָׂדוֹת (7704); וּכְרָמִים (3754); לְכֻלְּכֶם (3605); יָשִׂים (7760); שָׂרֵי (8269); אֲלָפִים (505); וְשָׂרֵי (8269); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.1SA.22.8",
+      "verseNumber": 8,
+      "text": "כִּי קְשַׁרְתֶּם כֻּלְּכֶם עָלַי וְאֵין־גֹּלֶה אֶת־אָזְנִי בִּכְרָת־בְּנִי עִם־בֶּן־יִשַׁי וְאֵין־חֹלֶה מִכֶּם עָלַי וְגֹלֶה אֶת־אָזְנִי כִּי הֵקִים בְּנִי אֶת־עַבְדִּי עָלַי לְאֹרֵב כַּיּוֹם הַזֶּֽה ׃ ס Lematy: כִּי (3588); קְשַׁרְתֶּם (7194); כֻּלְּכֶם (3605); עָלַי (5921); וְאֵין (369); גֹּלֶה (1540); אֶת (853); אָזְנִי (241); בִּכְרָת (3772); בְּנִי (1121); עִם (5973); בֶּן (1121); יִשַׁי (3448); וְאֵין (369); חֹלֶה (2470); מִכֶּם (4480); עָלַי (5921); וְגֹלֶה (1540); אֶת (853); אָזְנִי (241); כִּי (3588); הֵקִים (6965); בְּנִי (1121); אֶת (853); עַבְדִּי (5650); עָלַי (5921); לְאֹרֵב (693); כַּיּוֹם (3117); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.1SA.22.9",
+      "verseNumber": 9,
+      "text": "וַיַּעַן דֹּאֵג הָאֲדֹמִי וְהוּא נִצָּב עַל־עַבְדֵֽי־שָׁאוּל וַיֹּאמַר רָאִיתִי אֶת־בֶּן־יִשַׁי בָּא נֹבֶה אֶל־אֲחִימֶלֶךְ בֶּן־אֲחִטֽוּב ׃ Lematy: וַיַּעַן (6030); דֹּאֵג (1673); הָאֲדֹמִי (130); וְהוּא (1931); נִצָּב (5324); עַל (5921); עַבְדֵֽי (5650); שָׁאוּל (7586); וַיֹּאמַר (559); רָאִיתִי (7200); אֶת (853); בֶּן (1121); יִשַׁי (3448); בָּא (935); נֹבֶה (5011); אֶל (413); אֲחִימֶלֶךְ (288); בֶּן (1121); אֲחִטֽוּב (285)."
+    },
+    {
+      "id": "orig.1SA.22.10",
+      "verseNumber": 10,
+      "text": "וַיִּשְׁאַל־לוֹ בַּֽיהוָה וְצֵידָה נָתַן לוֹ וְאֵת חֶרֶב גָּלְיָת הַפְּלִשְׁתִּי נָתַן לֽוֹ ׃ Lematy: וַיִּשְׁאַל (7592); לוֹ (—); בַּֽיהוָה (3068); וְצֵידָה (6720); נָתַן (5414); לוֹ (—); וְאֵת (853); חֶרֶב (2719); גָּלְיָת (1555); הַפְּלִשְׁתִּי (6430); נָתַן (5414); לֽוֹ (—)."
+    },
+    {
+      "id": "orig.1SA.22.11",
+      "verseNumber": 11,
+      "text": "וַיִּשְׁלַח הַמֶּלֶךְ לִקְרֹא אֶת־אֲחִימֶלֶךְ בֶּן־אֲחִיטוּב הַכֹּהֵן וְאֵת כָּל־בֵּית אָבִיו הַכֹּהֲנִים אֲשֶׁר בְּנֹב וַיָּבֹאוּ כֻלָּם אֶל־הַמֶּֽלֶךְ ׃ ס Lematy: וַיִּשְׁלַח (7971); הַמֶּלֶךְ (4428); לִקְרֹא (7121); אֶת (853); אֲחִימֶלֶךְ (288); בֶּן (1121); אֲחִיטוּב (285); הַכֹּהֵן (3548); וְאֵת (853); כָּל (3605); בֵּית (1004); אָבִיו (1); הַכֹּהֲנִים (3548); אֲשֶׁר (834); בְּנֹב (5011); וַיָּבֹאוּ (935); כֻלָּם (3605); אֶל (413); הַמֶּֽלֶךְ (4428)."
+    },
+    {
+      "id": "orig.1SA.22.12",
+      "verseNumber": 12,
+      "text": "וַיֹּאמֶר שָׁאוּל שְֽׁמַֽע־נָא בֶּן־אֲחִיטוּב וַיֹּאמֶר הִנְנִי אֲדֹנִֽי ׃ Lematy: וַיֹּאמֶר (559); שָׁאוּל (7586); שְֽׁמַֽע (8085); נָא (4994); בֶּן (1121); אֲחִיטוּב (285); וַיֹּאמֶר (559); הִנְנִי (2005); אֲדֹנִֽי (113)."
+    },
+    {
+      "id": "orig.1SA.22.13",
+      "verseNumber": 13,
+      "text": "וַיֹּאמֶר אלו שָׁאוּל לָמָּה קְשַׁרְתֶּם עָלַי אַתָּה וּבֶן־יִשָׁי בְּתִתְּךָ לוֹ לֶחֶם וְחֶרֶב וְשָׁאוֹל לוֹ בֵּֽאלֹהִים לָקוּם אֵלַי לְאֹרֵב כַּיּוֹם הַזֶּֽה ׃ ס Lematy: וַיֹּאמֶר (559); אלו (413); שָׁאוּל (7586); לָמָּה (4100); קְשַׁרְתֶּם (7194); עָלַי (5921); אַתָּה (859); וּבֶן (1121); יִשָׁי (3448); בְּתִתְּךָ (5414); לוֹ (—); לֶחֶם (3899); וְחֶרֶב (2719); וְשָׁאוֹל (7592); לוֹ (—); בֵּֽאלֹהִים (430); לָקוּם (6965); אֵלַי (413); לְאֹרֵב (693); כַּיּוֹם (3117); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.1SA.22.14",
+      "verseNumber": 14,
+      "text": "וַיַּעַן אֲחִימֶלֶךְ אֶת־הַמֶּלֶךְ וַיֹּאמַר וּמִי בְכָל־עֲבָדֶיךָ כְּדָוִד נֶאֱמָן וַחֲתַן הַמֶּלֶךְ וְסָר אֶל־מִשְׁמַעְתֶּךָ וְנִכְבָּד בְּבֵיתֶֽךָ ׃ Lematy: וַיַּעַן (6030); אֲחִימֶלֶךְ (288); אֶת (853); הַמֶּלֶךְ (4428); וַיֹּאמַר (559); וּמִי (4310); בְכָל (3605); עֲבָדֶיךָ (5650); כְּדָוִד (1732); נֶאֱמָן (539); וַחֲתַן (2860); הַמֶּלֶךְ (4428); וְסָר (5493); אֶל (413); מִשְׁמַעְתֶּךָ (4928); וְנִכְבָּד (3513); בְּבֵיתֶֽךָ (1004)."
+    },
+    {
+      "id": "orig.1SA.22.15",
+      "verseNumber": 15,
+      "text": "הַיּוֹם הַחִלֹּתִי לשאול־לוֹ בֵאלֹהִים חָלִילָה לִּי אַל־יָשֵׂם הַמֶּלֶךְ בְּעַבְדּוֹ דָבָר בְּכָל־בֵּית אָבִי כִּי לֹֽא־יָדַע עַבְדְּךָ בְּכָל־זֹאת דָּבָר קָטֹן אוֹ גָדֽוֹל ׃ Lematy: הַיּוֹם (3117); הַחִלֹּתִי (2490); לשאול (7592); לוֹ (—); בֵאלֹהִים (430); חָלִילָה (2486); לִּי (—); אַל (408); יָשֵׂם (7760); הַמֶּלֶךְ (4428); בְּעַבְדּוֹ (5650); דָבָר (1697); בְּכָל (3605); בֵּית (1004); אָבִי (1); כִּי (3588); לֹֽא (3808); יָדַע (3045); עַבְדְּךָ (5650); בְּכָל (3605); זֹאת (2063); דָּבָר (1697); קָטֹן (6996); אוֹ (176); גָדֽוֹל (1419)."
+    },
+    {
+      "id": "orig.1SA.22.16",
+      "verseNumber": 16,
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ מוֹת תָּמוּת אֲחִימֶלֶךְ אַתָּה וְכָל־בֵּית אָבִֽיךָ ׃ Lematy: וַיֹּאמֶר (559); הַמֶּלֶךְ (4428); מוֹת (4191); תָּמוּת (4191); אֲחִימֶלֶךְ (288); אַתָּה (859); וְכָל (3605); בֵּית (1004); אָבִֽיךָ (1)."
+    },
+    {
+      "id": "orig.1SA.22.17",
+      "verseNumber": 17,
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לָרָצִים הַנִּצָּבִים עָלָיו סֹבּוּ וְהָמִיתוּ ׀ כֹּהֲנֵי יְהוָה כִּי גַם־יָדָם עִם־דָּוִד וְכִי יָֽדְעוּ כִּֽי־בֹרֵחַ הוּא וְלֹא גָלוּ אֶת־אזנו וְלֹֽא־אָבוּ עַבְדֵי הַמֶּלֶךְ לִשְׁלֹחַ אֶת־יָדָם לִפְגֹעַ בְּכֹהֲנֵי יְהוָֽה ׃ ס Lematy: וַיֹּאמֶר (559); הַמֶּלֶךְ (4428); לָרָצִים (7323); הַנִּצָּבִים (5324); עָלָיו (5921); סֹבּוּ (5437); וְהָמִיתוּ (4191); כֹּהֲנֵי (3548); יְהוָה (3068); כִּי (3588); גַם (1571); יָדָם (3027); עִם (5973); דָּוִד (1732); וְכִי (3588); יָֽדְעוּ (3045); כִּֽי (3588); בֹרֵחַ (1272); הוּא (1931); וְלֹא (3808); גָלוּ (1540); אֶת (853); אזנו (241); וְלֹֽא (3808); אָבוּ (14); עַבְדֵי (5650); הַמֶּלֶךְ (4428); לִשְׁלֹחַ (7971); אֶת (853); יָדָם (3027); לִפְגֹעַ (6293); בְּכֹהֲנֵי (3548); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.22.18",
+      "verseNumber": 18,
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לדויג סֹב אַתָּה וּפְגַע בַּכֹּהֲנִים וַיִּסֹּב דויג הָאֲדֹמִי וַיִּפְגַּע־הוּא בַּכֹּהֲנִים וַיָּמֶת ׀ בַּיּוֹם הַהוּא שְׁמֹנִים וַחֲמִשָּׁה אִישׁ נֹשֵׂא אֵפוֹד בָּֽד ׃ Lematy: וַיֹּאמֶר (559); הַמֶּלֶךְ (4428); לדויג (1673); סֹב (5437); אַתָּה (859); וּפְגַע (6293); בַּכֹּהֲנִים (3548); וַיִּסֹּב (5437); דויג (1673); הָאֲדֹמִי (130); וַיִּפְגַּע (6293); הוּא (1931); בַּכֹּהֲנִים (3548); וַיָּמֶת (4191); בַּיּוֹם (3117); הַהוּא (1931); שְׁמֹנִים (8084); וַחֲמִשָּׁה (2568); אִישׁ (376); נֹשֵׂא (5375); אֵפוֹד (646); בָּֽד (906)."
+    },
+    {
+      "id": "orig.1SA.22.19",
+      "verseNumber": 19,
+      "text": "וְאֵת נֹב עִיר־הַכֹּֽהֲנִים הִכָּה לְפִי־חֶרֶב מֵאִישׁ וְעַד־אִשָּׁה מֵעוֹלֵל וְעַד־יוֹנֵק וְשׁוֹר וַחֲמוֹר וָשֶׂה לְפִי־חָֽרֶב ׃ Lematy: וְאֵת (853); נֹב (5011); עִיר (5892); הַכֹּֽהֲנִים (3548); הִכָּה (5221); לְפִי (6310); חֶרֶב (2719); מֵאִישׁ (376); וְעַד (5704); אִשָּׁה (802); מֵעוֹלֵל (5768); וְעַד (5704); יוֹנֵק (3243); וְשׁוֹר (7794); וַחֲמוֹר (2543); וָשֶׂה (7716); לְפִי (6310); חָֽרֶב (2719)."
+    },
+    {
+      "id": "orig.1SA.22.20",
+      "verseNumber": 20,
+      "text": "וַיִּמָּלֵט בֵּן־אֶחָד לַאֲחִימֶלֶךְ בֶּן־אֲחִטוּב וּשְׁמוֹ אֶבְיָתָר וַיִּבְרַח אַחֲרֵי דָוִֽד ׃ Lematy: וַיִּמָּלֵט (4422); בֵּן (1121); אֶחָד (259); לַאֲחִימֶלֶךְ (288); בֶּן (1121); אֲחִטוּב (285); וּשְׁמוֹ (8034); אֶבְיָתָר (54); וַיִּבְרַח (1272); אַחֲרֵי (310); דָוִֽד (1732)."
+    },
+    {
+      "id": "orig.1SA.22.21",
+      "verseNumber": 21,
+      "text": "וַיַּגֵּד אֶבְיָתָר לְדָוִד כִּי הָרַג שָׁאוּל אֵת כֹּהֲנֵי יְהוָֽה ׃ Lematy: וַיַּגֵּד (5046); אֶבְיָתָר (54); לְדָוִד (1732); כִּי (3588); הָרַג (2026); שָׁאוּל (7586); אֵת (853); כֹּהֲנֵי (3548); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.22.22",
+      "verseNumber": 22,
+      "text": "וַיֹּאמֶר דָּוִד לְאֶבְיָתָר יָדַעְתִּי בַּיּוֹם הַהוּא כִּֽי־שָׁם דויג הָאֲדֹמִי כִּֽי־הַגֵּד יַגִּיד לְשָׁאוּל אָנֹכִי סַבֹּתִי בְּכָל־נֶפֶשׁ בֵּית אָבִֽיךָ ׃ Lematy: וַיֹּאמֶר (559); דָּוִד (1732); לְאֶבְיָתָר (54); יָדַעְתִּי (3045); בַּיּוֹם (3117); הַהוּא (1931); כִּֽי (3588); שָׁם (8033); דויג (1673); הָאֲדֹמִי (130); כִּֽי (3588); הַגֵּד (5046); יַגִּיד (5046); לְשָׁאוּל (7586); אָנֹכִי (595); סַבֹּתִי (5437); בְּכָל (3605); נֶפֶשׁ (5315); בֵּית (1004); אָבִֽיךָ (1)."
+    },
+    {
+      "id": "orig.1SA.22.23",
+      "verseNumber": 23,
+      "text": "שְׁבָה אִתִּי אַל־תִּירָא כִּי אֲשֶׁר־יְבַקֵּשׁ אֶת־נַפְשִׁי יְבַקֵּשׁ אֶת־נַפְשֶׁךָ כִּֽי־מִשְׁמֶרֶת אַתָּה עִמָּדִֽי ׃ Lematy: שְׁבָה (3427); אִתִּי (854); אַל (408); תִּירָא (3372); כִּי (3588); אֲשֶׁר (834); יְבַקֵּשׁ (1245); אֶת (853); נַפְשִׁי (5315); יְבַקֵּשׁ (1245); אֶת (853); נַפְשֶׁךָ (5315); כִּֽי (3588); מִשְׁמֶרֶת (4931); אַתָּה (859); עִמָּדִֽי (5978)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1SA.22",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Adullam: bracia i dom ojca, uciskani, zadłużeni i gorzkiej duszy, około czterystu ludzi → rodzice u króla Moabu → Gad: wyjść z twierdzy do ziemi Judy, las Charet → Saul pod tamaryszkiem w Gibea oskarża synów Beniamina → donos Doega → wezwanie kapłanów z Nob → przesłuchanie i obrona Achimeleka → wyrok śmierci → odmowa gońców → Doeg zabija osiemdziesięciu pięciu noszących lniany efod → rzeź Nob → Abiatar uchodzi do Dawida → Dawid bierze winę i obiecuje straż.\n- וַיִּמָּלֵט אֶל־מְעָרַת עֲדֻלָּם (werset pierwszy) oddano „i uszedł do jaskini Adullam”.\n- כָּל־אִישׁ מָצוֹק… אֲשֶׁר־לוֹ נֹשֶׁא… מַר־נֶפֶשׁ (werset drugi) oddano „każdy człowiek uciskany… który miał wierzyciela… gorzkiej duszy” — karty decyzji; כְּאַרְבַּע מֵאוֹת אִישׁ „około czterystu ludzi” — liczba słownie.\n- עַד אֲשֶׁר אֵדַע מַה־יַּעֲשֶׂה־לִּי אֱלֹהִים (werset trzeci) oddano „aż poznam, co Bóg uczyni dla mnie”.\n- וַיַּנְחֵם אֶת־פְּנֵי מֶלֶךְ מוֹאָב (werset czwarty) oddano „I zaprowadził ich przed króla Moabu”; בַּמְּצוּדָה „w twierdzy” — karta decyzji.\n- לֹא תֵשֵׁב בַּמְּצוּדָה לֵךְ וּבָאתָ־לְּךָ אֶרֶץ יְהוּדָה (werset piąty) oddano „Nie mieszkaj w twierdzy; idź i wejdź do ziemi Judy”.\n- כִּי נוֹדַע דָּוִד (werset szósty) oddano „że Dawid… został wykryty” — karta decyzji; תַּחַת־הָאֶשֶׁל בָּרָמָה „pod tamaryszkiem na wzgórzu” — karta decyzji o הָאֶשֶׁל i בָּרָמָה.\n- שִׁמְעוּ־נָא בְּנֵי יְמִינִי (werset siódmy) oddano „Słuchajcie, proszę, synowie Beniamina”; שָׂרֵי אֲלָפִים וְשָׂרֵי מֵאוֹת „dowódcami tysięcy i dowódcami setek”.\n- קְשַׁרְתֶּם כֻּלְּכֶם עָלַי (werset ósmy) oddano „wszyscy spiskujecie przeciw mnie”; וְאֵין־גֹּלֶה אֶת־אָזְנִי „i nikt nie odsłania mojego ucha” — karta decyzji; בִּכְרָת־בְּנִי עִם־בֶּן־יִשַׁי „gdy mój syn zawarł przymierze z synem Jessego”; וְאֵין־חֹלֶה מִכֶּם עָלַי „i nikt z was nie boleje nade mną” — karta decyzji; לְאֹרֵב כַּיּוֹם הַזֶּה „na zasadzkę, jak dziś”.\n- וְהוּא נִצָּב עַל־עַבְדֵי־שָׁאוּל (werset dziewiąty) oddano „który stał nad sługami Saula”.\n- וַיִּשְׁאַל־לוֹ בַיהוָה (werset dziesiąty) oddano „on pytał dla niego PANA” — karta decyzji; וְצֵידָה נָתַן לוֹ „i dał mu żywność”.\n- לִקְרֹא אֶת־אֲחִימֶלֶךְ (werset jedenasty) oddano „aby wezwać Achimeleka”.\n- הִנְנִי אֲדֹנִי (werset dwunasty) oddano „Oto jestem, mój panie”.\n- Ketiw אלו / qere אֵלָיו (werset trzynasty): Przekład „powiedział do niego Saul” za qere — karta decyzji; בְּתִתְּךָ לוֹ לֶחֶם וְחֶרֶב וְשָׁאוֹל לוֹ בֵּאלֹהִים „dając mu chleb i miecz i pytając dla niego Boga”.\n- כְּדָוִד נֶאֱמָן (werset czternasty) oddano „jak Dawid, wierny”; וְסָר אֶל־מִשְׁמַעְתֶּךָ „posłuszny twojemu rozkazowi” — karta decyzji; וְנִכְבָּד בְּבֵיתֶךָ „i czczony w twoim domu”.\n- הַיּוֹם הַחִלֹּתִי (werset piętnasty) oddano „Czy dziś zacząłem” — karta decyzji o pytaniu; ketiw לשאול / qere לִשְׁאָל־לוֹ בֵּאלֹהִים: Przekład „pytać dla niego Boga” za qere — karta decyzji; חָלִילָה לִּי „Dalekie to ode mnie!”; אַל־יָשֵׂם הַמֶּלֶךְ בְּעַבְדּוֹ דָבָר „Niech król nie wkłada na swojego sługę… żadnej sprawy”; דָּבָר קָטֹן אוֹ גָדוֹל „nic, ani małego, ani wielkiego”.\n- מוֹת תָּמוּת (werset szesnasty) oddano „Na pewno umrzesz” (konstrukcja bezokolicznika absolutnego).\n- לָרָצִים הַנִּצָּבִים עָלָיו (werset siedemnasty) oddano „do gońców, którzy stali wokół niego” — karta decyzji o הָרָצִים; סֹבּוּ וְהָמִיתוּ כֹּהֲנֵי יְהוָה „Obróćcie się i zabijcie kapłanów PANA”; ketiw אזנו / qere אָזְנִי: Przekład „nie odsłonili mojego ucha” za qere — karta decyzji; וְלֹא־אָבוּ עַבְדֵי הַמֶּלֶךְ „Lecz słudzy króla nie chcieli”.\n- Ketiw לדויג / qere לְדוֹאֵג oraz ketiw דויג / qere דּוֹאֵג (werset osiemnasty): Przekład „do Doega… Doeg Edomita” za qere — osobne karty decyzji; שְׁמֹנִים וַחֲמִשָּׁה אִישׁ נֹשֵׂא אֵפוֹד בָּד „osiemdziesięciu pięciu ludzi noszących lniany efod” — liczba słownie.\n- הִכָּה לְפִי־חֶרֶב (werset dziewiętnasty) oddano „pobił ostrzem miecza”; מֵעוֹלֵל וְעַד־יוֹנֵק „od dziecka do niemowlęcia”.\n- וַיִּמָּלֵט בֵּן־אֶחָד לַאֲחִימֶלֶךְ (werset dwudziesty) oddano „I uszedł jeden syn Achimeleka” — liczba słownie.\n- כִּי הָרַג שָׁאוּל אֵת כֹּהֲנֵי יְהוָה (werset dwudziesty pierwszy) oddano „że Saul zabił kapłanów PANA”.\n- Ketiw דויג / qere דּוֹאֵג (werset dwudziesty drugi): Przekład „Doeg Edomita” za qere — karta decyzji; הַגֵּד יַגִּיד לְשָׁאוּל „na pewno doniesie Saulowi”; אָנֹכִי סַבֹּתִי בְּכָל־נֶפֶשׁ בֵּית אָבִיךָ „Ja jestem winien każdej duszy domu twojego ojca” — karta decyzji.\n- שְׁבָה אִתִּי אַל־תִּירָא (werset dwudziesty trzeci) oddano „Zostań ze mną, nie bój się”; אֲשֶׁר־יְבַקֵּשׁ אֶת־נַפְשִׁי יְבַקֵּשׁ אֶת־נַפְשֶׁךָ „kto szuka mojej duszy, szuka twojej duszy” — karta decyzji o נֶפֶשׁ; כִּי־מִשְׁמֶרֶת אַתָּה עִמָּדִי „gdyż jesteś przy mnie pod strażą” — karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. אִישׁ מָצוֹק (werset drugi). A) „człowiek uciskany” (rekomenduję) czy B) „człowiek w ucisku” czy C) „człowiek uciśniony”? Status: YELLOW.\n2. אֲשֶׁר־לוֹ נֹשֶׁא (werset drugi). A) „który miał wierzyciela” (rekomenduję) czy B) „który był zadłużony” czy C) „któremu pożyczano”? Status: YELLOW.\n3. מַר־נֶפֶשׁ (werset drugi). A) „gorzkiej duszy” (rekomenduję) czy B) „zgorzkniały” czy C) „rozgoryczony w duszy”? Status: YELLOW.\n4. הַמְּצוּדָה (wersety czwarty i piąty). A) „twierdza” (rekomenduję) czy B) „warownia” czy C) „kryjówka”? Status: YELLOW.\n5. נוֹדַע דָּוִד (werset szósty). A) „Dawid… został wykryty” (rekomenduję) czy B) „dowiedziano się o Dawidzie” czy C) „Dawid stał się znany”? Status: YELLOW.\n6. הָאֶשֶׁל בָּרָמָה (werset szósty). A) „tamaryszkiem na wzgórzu” (rekomenduję) czy B) „tamaryszkiem w Ramie” czy C) „drzewem na wzgórzu”? Status: YELLOW.\n7. גֹּלֶה אֶת־אָזְנִי (wersety ósmy i siedemnasty). A) „odsłania mojego ucha” (rekomenduję) czy B) „donosi mi” czy C) „otwiera moje ucho”? Status: YELLOW.\n8. אֵין־חֹלֶה מִכֶּם עָלַי (werset ósmy). A) „nikt z was nie boleje nade mną” (rekomenduję) czy B) „nikt z was nie współczuje mi” czy C) „nikt z was nie martwi się o mnie”? Status: YELLOW.\n9. וַיִּשְׁאַל־לוֹ בַיהוָה (werset dziesiąty; por. wersety trzynasty i piętnasty). A) „pytał dla niego PANA / Boga” (rekomenduję) czy B) „radził się dla niego PANA / Boga” czy C) „pytał PANA o niego”? Status: YELLOW.\n10. Ketiw/qere אלו / אֵלָיו (werset trzynasty). A) za qere: „powiedział do niego Saul” (rekomenduję) czy B) za ketiw, bez pewnego odpowiednika: zostawić notę o zapisie? Status: YELLOW.\n11. וְסָר אֶל־מִשְׁמַעְתֶּךָ (werset czternasty). A) „posłuszny twojemu rozkazowi” (rekomenduję) czy B) „stojący na twoje rozkazy” czy C) „chodzący według twojej woli”? Status: YELLOW.\n12. הַיּוֹם הַחִלֹּתִי (werset piętnasty). A) pytanie „Czy dziś zacząłem” (rekomenduję) czy B) stwierdzenie „Dziś zacząłem”? Status: YELLOW.\n13. Ketiw/qere לשאול / לִשְׁאָל (werset piętnasty). A) za qere: „pytać dla niego Boga” (rekomenduję) czy B) za ketiw: „pytać Saula”? Status: YELLOW.\n14. הָרָצִים (werset siedemnasty). A) „gońcy” (rekomenduję) czy B) „straż przyboczna” czy C) „biegacze”? Status: YELLOW.\n15. Ketiw/qere אזנו / אָזְנִי (werset siedemnasty). A) za qere: „nie odsłonili mojego ucha” (rekomenduję) czy B) za ketiw: „nie odsłonili jego ucha”? Status: YELLOW.\n16. Ketiw/qere לדויג / לְדוֹאֵג (werset osiemnasty). A) za qere: „do Doega” (rekomenduję) czy B) za ketiw: zapis imienia bez samogłoski, transliteracja „do Doiga”? Status: YELLOW.\n17. Ketiw/qere דויג / דּוֹאֵג (werset osiemnasty). A) za qere: „Doeg Edomita” (rekomenduję) czy B) za ketiw: „Doig Edomita”? Status: YELLOW.\n18. Ketiw/qere דויג / דּוֹאֵג (werset dwudziesty drugi). A) za qere: „Doeg Edomita” (rekomenduję) czy B) za ketiw: „Doig Edomita”? Status: YELLOW.\n19. אָנֹכִי סַבֹּתִי בְּכָל־נֶפֶשׁ בֵּית אָבִיךָ (werset dwudziesty drugi). A) „Ja jestem winien każdej duszy domu twojego ojca” (rekomenduję) czy B) „Ja sprowadziłem śmierć na każdą duszę domu twojego ojca” czy C) „Ja spowodowałem zgubę każdej duszy domu twojego ojca”? Status: YELLOW.\n20. נֶפֶשׁ (werset dwudziesty trzeci). A) „dusza” (rekomenduję) czy B) „życie” czy C) „osoba”? Status: YELLOW.\n21. מִשְׁמֶרֶת אַתָּה עִמָּדִי (werset dwudziesty trzeci). A) „jesteś przy mnie pod strażą” (rekomenduję) czy B) „jesteś przy mnie bezpieczny” czy C) „będziesz przy mnie strzeżony”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 1Sam.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 23; wersety Przekładu: 23; wersety Oryginału: 23; wystąpienia חֶסֶד: 0; wystąpienia אַשְׁרֵי: 0; karty YELLOW: 21; zapisy ketiw/qere sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1SA.22",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty drugi stawia obok siebie dwie władze: Dawida, przy którym gromadzą się uciskani, zadłużeni i gorzkiej duszy, oraz Saula, który pod tamaryszkiem widzi spisek i każe zabić kapłanów PANA. Słudzy króla odmawiają podniesienia ręki, Doeg nie odmawia. Dawid nie ucieka od własnej części winy wobec domu Achimeleka i bierze Abiatara pod swoją straż.\n\nPytania: Czy potrafię nazwać własną część winy, gdy inni ponieśli koszt moich decyzji? Komu mogę dziś dać bezpieczne miejsce przy sobie?\n\nGest na dziś: Przyjmij dziś konkretnie jedną osobę, która jest w ucisku: wysłuchaj jej i pomóż jej w jednej sprawie.\n\nModlitwa: PANIE, chroń tych, którzy cierpią za dobroć okazaną innym, i ucz mnie brać odpowiedzialność bez ukrywania się. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
