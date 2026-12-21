@@ -1,0 +1,601 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 12",
+  "chapter": 12,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 12",
+  "expectedVerseCount": 41,
+  "edition": "bcc-pl",
+  "revision": "0.33.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1CH3-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/12/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Przybywający do Dawida w Siklag",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Gadytci",
+      "startVerse": 9,
+      "endVerse": 16
+    },
+    {
+      "title": "Beniamin, Juda i Manasses; słowo Amasaja",
+      "startVerse": 17,
+      "endVerse": 23
+    },
+    {
+      "title": "Zastępy w Hebronie i radość Izraela",
+      "startVerse": 24,
+      "endVerse": 41
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.12.1",
+      "number": 1,
+      "text": "Oto ci, którzy przyszli do Dawida do Siklag, gdy jeszcze musiał się ukrywać przed Saulem, synem Kisza; oni byli wśród bohaterów pomagających w bitwie.",
+      "sourceRefs": [
+        "orig.1CH.12.1"
+      ]
+    },
+    {
+      "id": "1CH.12.2",
+      "number": 2,
+      "text": "Wyposażeni w łuk, używający prawej i lewej ręki do kamieni i strzał z łuku; z braci Saula, z Beniamina.",
+      "sourceRefs": [
+        "orig.1CH.12.2"
+      ]
+    },
+    {
+      "id": "1CH.12.3",
+      "number": 3,
+      "text": "Głowa Achiezer i Joasz, synowie Szemaa Gibeaityty; Jezijel i Pelet, synowie Azmaweta; Beraka i Jehu Anatotita;",
+      "sourceRefs": [
+        "orig.1CH.12.3"
+      ]
+    },
+    {
+      "id": "1CH.12.4",
+      "number": 4,
+      "text": "Jiszmajah Gibeonita, bohater wśród trzydziestu i nad trzydziestoma;",
+      "sourceRefs": [
+        "orig.1CH.12.4"
+      ]
+    },
+    {
+      "id": "1CH.12.5",
+      "number": 5,
+      "text": "Jeremiasz, Jachazijel, Jochanan i Jozabad Gederatyta;",
+      "sourceRefs": [
+        "orig.1CH.12.5"
+      ]
+    },
+    {
+      "id": "1CH.12.6",
+      "number": 6,
+      "text": "Eluzaj, Jerimot, Bealjah, Szemariahu i Szefatjahu Charufita;",
+      "sourceRefs": [
+        "orig.1CH.12.6"
+      ]
+    },
+    {
+      "id": "1CH.12.7",
+      "number": 7,
+      "text": "Elkana, Jiszijahu, Azarel, Joezer i Jaszobam Korachyci;",
+      "sourceRefs": [
+        "orig.1CH.12.7"
+      ]
+    },
+    {
+      "id": "1CH.12.8",
+      "number": 8,
+      "text": "Joela i Zebadjah, synowie Jerochama z Gedor.",
+      "sourceRefs": [
+        "orig.1CH.12.8"
+      ]
+    },
+    {
+      "id": "1CH.12.9",
+      "number": 9,
+      "text": "Z Gadytów odłączyli się do Dawida, do twierdzy na pustyni, bohaterowie dzielni, mężowie wojska do bitwy, wyposażeni w wielką tarczę i włócznię; ich twarze były jak twarze lwa, a byli szybcy jak gazele na górach.",
+      "sourceRefs": [
+        "orig.1CH.12.9"
+      ]
+    },
+    {
+      "id": "1CH.12.10",
+      "number": 10,
+      "text": "Ezer, głowa; Obadjah, drugi; Eliab, trzeci;",
+      "sourceRefs": [
+        "orig.1CH.12.10"
+      ]
+    },
+    {
+      "id": "1CH.12.11",
+      "number": 11,
+      "text": "Miszmanna, czwarty; Jeremiasz, piąty;",
+      "sourceRefs": [
+        "orig.1CH.12.11"
+      ]
+    },
+    {
+      "id": "1CH.12.12",
+      "number": 12,
+      "text": "Attaj, szósty; Eliel, siódmy;",
+      "sourceRefs": [
+        "orig.1CH.12.12"
+      ]
+    },
+    {
+      "id": "1CH.12.13",
+      "number": 13,
+      "text": "Jochanan, ósmy; Elzabad, dziewiąty;",
+      "sourceRefs": [
+        "orig.1CH.12.13"
+      ]
+    },
+    {
+      "id": "1CH.12.14",
+      "number": 14,
+      "text": "Jeremiasz, dziesiąty; Makbannaj, jedenasty.",
+      "sourceRefs": [
+        "orig.1CH.12.14"
+      ]
+    },
+    {
+      "id": "1CH.12.15",
+      "number": 15,
+      "text": "Ci byli z synów Gada, głowy wojska; najmniejszy — przeciw stu, a największy — przeciw tysiącowi.",
+      "sourceRefs": [
+        "orig.1CH.12.15"
+      ]
+    },
+    {
+      "id": "1CH.12.16",
+      "number": 16,
+      "text": "Ci są ci, którzy przeszli Jordan w pierwszym miesiącu, gdy on wypełniał wszystkie swoje brzegi, i zmusili do ucieczki wszystkich z dolin, na wschód i na zachód.",
+      "sourceRefs": [
+        "orig.1CH.12.16"
+      ]
+    },
+    {
+      "id": "1CH.12.17",
+      "number": 17,
+      "text": "Przyszli niektórzy z synów Beniamina i Judy aż do twierdzy, do Dawida.",
+      "sourceRefs": [
+        "orig.1CH.12.17"
+      ]
+    },
+    {
+      "id": "1CH.12.18",
+      "number": 18,
+      "text": "Dawid wyszedł im naprzeciw, odpowiedział i rzekł do nich: Jeśli w pokoju przyszliście do mnie, aby mi pomóc, moje serce będzie z wami jedno; a jeśli aby mnie zdradzić moim przeciwnikom, choć nie ma przemocy w moich dłoniach, niech Bóg naszych ojców zobaczy i rozstrzygnie.",
+      "sourceRefs": [
+        "orig.1CH.12.18"
+      ]
+    },
+    {
+      "id": "1CH.12.19",
+      "number": 19,
+      "text": "Duch przyoblekł Amasaja, głowę dowódców: Dla ciebie, Dawidzie, i z tobą, synu Jessego! Pokój, pokój tobie i pokój twoim pomocnikom, bo pomaga ci twój Bóg. Dawid ich przyjął i postawił ich na czele zastępu.",
+      "sourceRefs": [
+        "orig.1CH.12.19"
+      ]
+    },
+    {
+      "id": "1CH.12.20",
+      "number": 20,
+      "text": "Z Manassesa przeszli do Dawida, gdy szedł z Filistynami przeciw Saulowi do bitwy; lecz nie pomogli im, bo władcy Filistynów po naradzie odesłali go, mówiąc: Za cenę naszych głów przejdzie do swojego pana, Saula.",
+      "sourceRefs": [
+        "orig.1CH.12.20"
+      ]
+    },
+    {
+      "id": "1CH.12.21",
+      "number": 21,
+      "text": "Gdy szedł do Siklag, przeszli do niego z Manassesa: Adnach, Jozabad, Jedijael, Mikael, Jozabad, Elihu i Cilletaj, głowy tysięcy Manassesa.",
+      "sourceRefs": [
+        "orig.1CH.12.21"
+      ]
+    },
+    {
+      "id": "1CH.12.22",
+      "number": 22,
+      "text": "Oni pomagali Dawidowi przeciw zastępowi, bo wszyscy byli bohaterami dzielnymi i stali się dowódcami w wojsku.",
+      "sourceRefs": [
+        "orig.1CH.12.22"
+      ]
+    },
+    {
+      "id": "1CH.12.23",
+      "number": 23,
+      "text": "Dzień w dzień bowiem przychodzili do Dawida, aby mu pomóc, aż obóz stał się wielki jak obóz Boży.",
+      "sourceRefs": [
+        "orig.1CH.12.23"
+      ]
+    },
+    {
+      "id": "1CH.12.24",
+      "number": 24,
+      "text": "Oto liczby głów uzbrojonych do wojska, którzy przyszli do Dawida do Hebronu, aby przenieść królestwo Saula do niego według ust PANA:",
+      "sourceRefs": [
+        "orig.1CH.12.24"
+      ]
+    },
+    {
+      "id": "1CH.12.25",
+      "number": 25,
+      "text": "Synowie Judy noszący wielką tarczę i włócznię: sześć tysięcy osiemset uzbrojonych do wojska.",
+      "sourceRefs": [
+        "orig.1CH.12.25"
+      ]
+    },
+    {
+      "id": "1CH.12.26",
+      "number": 26,
+      "text": "Z synów Symeona, bohaterów dzielnych do wojska: siedem tysięcy stu.",
+      "sourceRefs": [
+        "orig.1CH.12.26"
+      ]
+    },
+    {
+      "id": "1CH.12.27",
+      "number": 27,
+      "text": "Z synów Lewiego: cztery tysiące sześciuset.",
+      "sourceRefs": [
+        "orig.1CH.12.27"
+      ]
+    },
+    {
+      "id": "1CH.12.28",
+      "number": 28,
+      "text": "Jehojada, wódz dla Aarona, a z nim trzy tysiące siedmiuset;",
+      "sourceRefs": [
+        "orig.1CH.12.28"
+      ]
+    },
+    {
+      "id": "1CH.12.29",
+      "number": 29,
+      "text": "Cadok, młodzieniec, bohater dzielny, a dom jego ojca: dwudziestu dwóch dowódców.",
+      "sourceRefs": [
+        "orig.1CH.12.29"
+      ]
+    },
+    {
+      "id": "1CH.12.30",
+      "number": 30,
+      "text": "Z synów Beniamina, braci Saula: trzy tysiące; do tego czasu bowiem większość z nich strzegła służby domu Saula.",
+      "sourceRefs": [
+        "orig.1CH.12.30"
+      ]
+    },
+    {
+      "id": "1CH.12.31",
+      "number": 31,
+      "text": "Z synów Efraima: dwadzieścia tysięcy osiemset bohaterów dzielnych, mężów imiennych dla domu ich ojców.",
+      "sourceRefs": [
+        "orig.1CH.12.31"
+      ]
+    },
+    {
+      "id": "1CH.12.32",
+      "number": 32,
+      "text": "Z połowy plemienia Manassesa: osiemnaście tysięcy, którzy byli wyznaczeni imiennie, aby przyjść i uczynić Dawida królem.",
+      "sourceRefs": [
+        "orig.1CH.12.32"
+      ]
+    },
+    {
+      "id": "1CH.12.33",
+      "number": 33,
+      "text": "Z synów Issachara, znających rozeznanie czasów, aby wiedzieć, co ma czynić Izrael: ich głów dwustu, a wszyscy ich bracia byli na ich rozkaz.",
+      "sourceRefs": [
+        "orig.1CH.12.33"
+      ]
+    },
+    {
+      "id": "1CH.12.34",
+      "number": 34,
+      "text": "Z Zebulona, wychodzących do wojska, ustawionych do bitwy ze wszelką bronią wojenną: pięćdziesiąt tysięcy, i aby wspierać bez rozdwojonego serca.",
+      "sourceRefs": [
+        "orig.1CH.12.34"
+      ]
+    },
+    {
+      "id": "1CH.12.35",
+      "number": 35,
+      "text": "Z Naftalego: tysiąc dowódców, a z nimi z wielką tarczą i włócznią trzydzieści siedem tysięcy.",
+      "sourceRefs": [
+        "orig.1CH.12.35"
+      ]
+    },
+    {
+      "id": "1CH.12.36",
+      "number": 36,
+      "text": "Z Danitów, ustawionych do bitwy: dwadzieścia osiem tysięcy sześciuset.",
+      "sourceRefs": [
+        "orig.1CH.12.36"
+      ]
+    },
+    {
+      "id": "1CH.12.37",
+      "number": 37,
+      "text": "Z Aszera, wychodzących do wojska, ustawionych do bitwy: czterdzieści tysięcy.",
+      "sourceRefs": [
+        "orig.1CH.12.37"
+      ]
+    },
+    {
+      "id": "1CH.12.38",
+      "number": 38,
+      "text": "Z drugiej strony Jordanu, z Rubenitów, Gadytów i połowy plemienia Manassesa, ze wszelką bronią wojska wojennego: sto dwadzieścia tysięcy.",
+      "sourceRefs": [
+        "orig.1CH.12.38"
+      ]
+    },
+    {
+      "id": "1CH.12.39",
+      "number": 39,
+      "text": "Ci wszyscy, mężowie wojenni, ustawiający szyk bojowy, przyszli w pełni serca do Hebronu, aby uczynić Dawida królem nad całym Izraelem; także cała reszta Izraela była jednego serca, aby uczynić Dawida królem.",
+      "sourceRefs": [
+        "orig.1CH.12.39"
+      ]
+    },
+    {
+      "id": "1CH.12.40",
+      "number": 40,
+      "text": "Byli tam z Dawidem trzy dni, jedząc i pijąc, bo ich bracia przygotowali dla nich.",
+      "sourceRefs": [
+        "orig.1CH.12.40"
+      ]
+    },
+    {
+      "id": "1CH.12.41",
+      "number": 41,
+      "text": "Także bliscy im, aż do Issachara, Zebulona i Naftalego, przynosili chleb na osłach, wielbłądach, mułach i bydle, żywność: mąkę, placki figowe, rodzynki, wino i oliwę, bydło i owce w obfitości, bo radość była w Izraelu.",
+      "sourceRefs": [
+        "orig.1CH.12.41"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.12.1",
+      "verseNumber": 1,
+      "text": "וְאֵ֗לֶּה הַבָּאִ֤ים אֶל־ דָּוִיד֙ לְצִ֣יקְלַ֔ג ע֣וֹד עָצ֔וּר מִפְּנֵ֖י שָׁא֣וּל בֶּן־ קִ֑ישׁ וְהֵ֨מָּה֙ בַּגִּבּוֹרִ֔ים עֹזְרֵ֖י הַמִּלְחָמָֽה ׃ Lematy: וְאֵ֗לֶּה (428); הַבָּאִ֤ים (935); אֶל (413); דָּוִיד֙ (1732); לְצִ֣יקְלַ֔ג (6860); ע֣וֹד (5750); עָצ֔וּר (6113); מִפְּנֵ֖י (6440); שָׁא֣וּל (7586); בֶּן (1121); קִ֑ישׁ (7027); וְהֵ֨מָּה֙ (1992); בַּגִּבּוֹרִ֔ים (1368); עֹזְרֵ֖י (5826); הַמִּלְחָמָֽה (4421)."
+    },
+    {
+      "id": "orig.1CH.12.2",
+      "verseNumber": 2,
+      "text": "נֹ֣שְׁקֵי קֶ֗שֶׁת מַיְמִינִ֤ים וּמַשְׂמִאלִים֙ בָּֽאֲבָנִ֔ים וּבַחִצִּ֖ים בַּקָּ֑שֶׁת מֵאֲחֵ֥י שָׁא֖וּל מִבִּנְיָמִֽן ׃ Lematy: נֹ֣שְׁקֵי (5401); קֶ֗שֶׁת (7198); מַיְמִינִ֤ים (3231); וּמַשְׂמִאלִים֙ (8041); בָּֽאֲבָנִ֔ים (68); וּבַחִצִּ֖ים (2671); בַּקָּ֑שֶׁת (7198); מֵאֲחֵ֥י (251); שָׁא֖וּל (7586); מִבִּנְיָמִֽן (1144)."
+    },
+    {
+      "id": "orig.1CH.12.3",
+      "verseNumber": 3,
+      "text": "הָרֹ֨אשׁ אֲחִיעֶ֜זֶר וְיוֹאָ֗שׁ בְּנֵי֙ הַשְּׁמָעָ֣ה הַגִּבְעָתִ֔י ויזואל וָפֶ֖לֶט בְּנֵ֣י עַזְמָ֑וֶת וּבְרָכָ֕ה וְיֵה֖וּא הָעֲנְּתֹתִֽי ׃ Lematy: הָרֹ֨אשׁ (7218); אֲחִיעֶ֜זֶר (295); וְיוֹאָ֗שׁ (3101); בְּנֵי֙ (1121); הַשְּׁמָעָ֣ה (8094); הַגִּבְעָתִ֔י (1395); ויזואל (3149); וָפֶ֖לֶט (6404); בְּנֵ֣י (1121); עַזְמָ֑וֶת (5820); וּבְרָכָ֕ה (1294); וְיֵה֖וּא (3058); הָעֲנְּתֹתִֽי (6069)."
+    },
+    {
+      "id": "orig.1CH.12.4",
+      "verseNumber": 4,
+      "text": "וְיִֽשְׁמַֽעְיָ֧ה הַגִּבְעוֹנִ֛י גִּבּ֥וֹר בַּשְּׁלֹשִׁ֖ים וְעַל־ הַשְּׁלֹשִֽׁים ׃ Lematy: וְיִֽשְׁמַֽעְיָ֧ה (3460); הַגִּבְעוֹנִ֛י (1393); גִּבּ֥וֹר (1368); בַּשְּׁלֹשִׁ֖ים (7970); וְעַל (5921); הַשְּׁלֹשִֽׁים (7970)."
+    },
+    {
+      "id": "orig.1CH.12.5",
+      "verseNumber": 5,
+      "text": "וְיִרְמְיָ֤ה וְיַחֲזִיאֵל֙ וְי֣וֹחָנָ֔ן וְיוֹזָבָ֖ד הַגְּדֵרָתִֽי ׃ Lematy: וְיִרְמְיָ֤ה (3414); וְיַחֲזִיאֵל֙ (3166); וְי֣וֹחָנָ֔ן (3076); וְיוֹזָבָ֖ד (3107); הַגְּדֵרָתִֽי (1452)."
+    },
+    {
+      "id": "orig.1CH.12.6",
+      "verseNumber": 6,
+      "text": "אֶלְעוּזַ֤י וִירִימוֹת֙ וּבְעַלְיָ֣ה וּשְׁמַרְיָ֔הוּ וּשְׁפַטְיָ֖הוּ החריפי ׃ Lematy: אֶלְעוּזַ֤י (498); וִירִימוֹת֙ (3406); וּבְעַלְיָ֣ה (1183); וּשְׁמַרְיָ֔הוּ (8114); וּשְׁפַטְיָ֖הוּ (8203); החריפי (2741)."
+    },
+    {
+      "id": "orig.1CH.12.7",
+      "verseNumber": 7,
+      "text": "אֶלְקָנָ֡ה וְ֠יִשִּׁיָּהוּ וַעֲזַרְאֵ֧ל וְיוֹעֶ֛זֶר וְיָשָׁבְעָ֖ם הַקָּרְחִֽים ׃ Lematy: אֶלְקָנָ֡ה (511); וְ֠יִשִּׁיָּהוּ (3449); וַעֲזַרְאֵ֧ל (5832); וְיוֹעֶ֛זֶר (3134); וְיָשָׁבְעָ֖ם (3434); הַקָּרְחִֽים (7145)."
+    },
+    {
+      "id": "orig.1CH.12.8",
+      "verseNumber": 8,
+      "text": "וְיוֹעֵאלָ֧ה וּזְבַדְיָ֛ה בְּנֵ֥י יְרֹחָ֖ם מִן־ הַגְּדֽוֹר ׃ Lematy: וְיוֹעֵאלָ֧ה (3132); וּזְבַדְיָ֛ה (2069); בְּנֵ֥י (1121); יְרֹחָ֖ם (3395); מִן (4480); הַגְּדֽוֹר (1446)."
+    },
+    {
+      "id": "orig.1CH.12.9",
+      "verseNumber": 9,
+      "text": "וּמִן־ הַגָּדִ֡י נִבְדְּל֣וּ אֶל־ דָּוִיד֩ לַמְצַ֨ד מִדְבָּ֜רָה גִּבֹּרֵ֣י הַחַ֗יִל אַנְשֵׁ֤י צָבָא֙ לַמִּלְחָמָ֔ה עֹרְכֵ֥י צִנָּ֖ה וָרֹ֑מַח וּפְנֵ֤י אַרְיֵה֙ פְּנֵיהֶ֔ם וְכִצְבָאיִ֥ם עַל־ הֶהָרִ֖ים לְמַהֵֽר ׃ Lematy: וּמִן (4480); הַגָּדִ֡י (1425); נִבְדְּל֣וּ (914); אֶל (413); דָּוִיד֩ (1732); לַמְצַ֨ד (4679); מִדְבָּ֜רָה (4057); גִּבֹּרֵ֣י (1368); הַחַ֗יִל (2428); אַנְשֵׁ֤י (376); צָבָא֙ (6635); לַמִּלְחָמָ֔ה (4421); עֹרְכֵ֥י (6186); צִנָּ֖ה (6793); וָרֹ֑מַח (7420); וּפְנֵ֤י (6440); אַרְיֵה֙ (738); פְּנֵיהֶ֔ם (6440); וְכִצְבָאיִ֥ם (6643); עַל (5921); הֶהָרִ֖ים (2022); לְמַהֵֽר (4116)."
+    },
+    {
+      "id": "orig.1CH.12.10",
+      "verseNumber": 10,
+      "text": "עֵ֖זֶר הָרֹ֑אשׁ עֹבַדְיָה֙ הַשֵּׁנִ֔י אֱלִיאָ֖ב הַשְּׁלִשִֽׁי ׃ Lematy: עֵ֖זֶר (5829); הָרֹ֑אשׁ (7218); עֹבַדְיָה֙ (5662); הַשֵּׁנִ֔י (8145); אֱלִיאָ֖ב (446); הַשְּׁלִשִֽׁי (7992)."
+    },
+    {
+      "id": "orig.1CH.12.11",
+      "verseNumber": 11,
+      "text": "מִשְׁמַנָּה֙ הָרְבִיעִ֔י יִרְמְיָ֖ה הַחֲמִשִֽׁי ׃ Lematy: מִשְׁמַנָּה֙ (4925); הָרְבִיעִ֔י (7243); יִרְמְיָ֖ה (3414); הַחֲמִשִֽׁי (2549)."
+    },
+    {
+      "id": "orig.1CH.12.12",
+      "verseNumber": 12,
+      "text": "עַתַּי֙ הַשִּׁשִּׁ֔י אֱלִיאֵ֖ל הַשְּׁבִעִֽי ׃ Lematy: עַתַּי֙ (6262); הַשִּׁשִּׁ֔י (8345); אֱלִיאֵ֖ל (447); הַשְּׁבִעִֽי (7637)."
+    },
+    {
+      "id": "orig.1CH.12.13",
+      "verseNumber": 13,
+      "text": "יֽוֹחָנָן֙ הַשְּׁמִינִ֔י אֶלְזָבָ֖ד הַתְּשִׁיעִֽי ׃ Lematy: יֽוֹחָנָן֙ (3076); הַשְּׁמִינִ֔י (8066); אֶלְזָבָ֖ד (443); הַתְּשִׁיעִֽי (8671)."
+    },
+    {
+      "id": "orig.1CH.12.14",
+      "verseNumber": 14,
+      "text": "יִרְמְיָ֨הוּ֙ הָעֲשִׂירִ֔י מַכְבַּנַּ֖י עַשְׁתֵּ֥י עָשָֽׂר ׃ Lematy: יִרְמְיָ֨הוּ֙ (3414); הָעֲשִׂירִ֔י (6224); מַכְבַּנַּ֖י (4344); עַשְׁתֵּ֥י (6249); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.1CH.12.15",
+      "verseNumber": 15,
+      "text": "אֵ֥לֶּה מִבְּנֵי־ גָ֖ד רָאשֵׁ֣י הַצָּבָ֑א אֶחָ֤ד לְמֵאָה֙ הַקָּטָ֔ן וְהַגָּד֖וֹל לְאָֽלֶף ׃ Lematy: אֵ֥לֶּה (428); מִבְּנֵי (1121); גָ֖ד (1410); רָאשֵׁ֣י (7218); הַצָּבָ֑א (6635); אֶחָ֤ד (259); לְמֵאָה֙ (3967); הַקָּטָ֔ן (6996); וְהַגָּד֖וֹל (1419); לְאָֽלֶף (505)."
+    },
+    {
+      "id": "orig.1CH.12.16",
+      "verseNumber": 16,
+      "text": "אֵ֣לֶּה הֵ֗ם אֲשֶׁ֨ר עָבְר֤וּ אֶת־ הַיַּרְדֵּן֙ בַּחֹ֣דֶשׁ הָרִאשׁ֔וֹן וְה֥וּא מְמַלֵּ֖א עַל־ כָּל־ גדיתיו וַיַּבְרִ֨יחוּ֙ אֶת־ כָּל־ הָ֣עֲמָקִ֔ים לַמִּזְרָ֖ח וְלַֽמַּעֲרָֽב ׃ Lematy: אֵ֣לֶּה (428); הֵ֗ם (1992); אֲשֶׁ֨ר (834); עָבְר֤וּ (5674); אֶת (853); הַיַּרְדֵּן֙ (3383); בַּחֹ֣דֶשׁ (2320); הָרִאשׁ֔וֹן (7223); וְה֥וּא (1931); מְמַלֵּ֖א (4390); עַל (5921); כָּל (3605); גדיתיו (1428); וַיַּבְרִ֨יחוּ֙ (1272); אֶת (853); כָּל (3605); הָ֣עֲמָקִ֔ים (6010); לַמִּזְרָ֖ח (4217); וְלַֽמַּעֲרָֽב (4628)."
+    },
+    {
+      "id": "orig.1CH.12.17",
+      "verseNumber": 17,
+      "text": "וַיָּבֹ֗אוּ מִן־ בְּנֵ֤י בִנְיָמִן֙ וִֽיהוּדָ֔ה עַד־ לַמְצָ֖ד לְדָוִֽיד ׃ Lematy: וַיָּבֹ֗אוּ (935); מִן (4480); בְּנֵ֤י (1121); בִנְיָמִן֙ (1144); וִֽיהוּדָ֔ה (3063); עַד (5704); לַמְצָ֖ד (4679); לְדָוִֽיד (1732)."
+    },
+    {
+      "id": "orig.1CH.12.18",
+      "verseNumber": 18,
+      "text": "וַיֵּצֵ֣א דָוִיד֮ לִפְנֵיהֶם֒ וַיַּ֨עַן֙ וַיֹּ֣אמֶר לָהֶ֔ם אִם־ לְשָׁל֞וֹם בָּאתֶ֤ם אֵלַי֙ לְעָזְרֵ֔נִי יִֽהְיֶה־ לִּ֧י עֲלֵיכֶ֛ם לֵבָ֖ב לְיָ֑חַד וְאִֽם־ לְרַמּוֹתַ֣נִי לְצָרַ֗י בְּלֹ֤א חָמָס֙ בְּכַפַּ֔י יֵ֛רֶא אֱלֹהֵ֥י אֲבוֹתֵ֖ינוּ וְיוֹכַֽח ׃ Lematy: וַיֵּצֵ֣א (3318); דָוִיד֮ (1732); לִפְנֵיהֶם֒ (6440); וַיַּ֨עַן֙ (6030); וַיֹּ֣אמֶר (559); לָהֶ֔ם (l); אִם (518); לְשָׁל֞וֹם (7965); בָּאתֶ֤ם (935); אֵלַי֙ (413); לְעָזְרֵ֔נִי (5826); יִֽהְיֶה (1961); לִּ֧י (l); עֲלֵיכֶ֛ם (5921); לֵבָ֖ב (3824); לְיָ֑חַד (3162); וְאִֽם (518); לְרַמּוֹתַ֣נִי (7411); לְצָרַ֗י (6862); בְּלֹ֤א (3808); חָמָס֙ (2555); בְּכַפַּ֔י (3709); יֵ֛רֶא (7200); אֱלֹהֵ֥י (430); אֲבוֹתֵ֖ינוּ (1); וְיוֹכַֽח (3198)."
+    },
+    {
+      "id": "orig.1CH.12.19",
+      "verseNumber": 19,
+      "text": "וְר֣וּחַ לָבְשָׁ֗ה אֶת־ עֲמָשַׂי֮ רֹ֣אשׁ השלושים לְךָ֤ דָוִיד֙ וְעִמְּךָ֣ בֶן־ יִשַׁ֔י שָׁל֨וֹם שָׁל֜וֹם לְךָ֗ וְשָׁלוֹם֙ לְעֹ֣זְרֶ֔ךָ כִּ֥י עֲזָרְךָ֖ אֱלֹהֶ֑יךָ וַיְקַבְּלֵ֣ם דָּוִ֔יד וַֽיִּתְּנֵ֖ם בְּרָאשֵׁ֥י הַגְּדֽוּד ׃ Lematy: וְר֣וּחַ (7307); לָבְשָׁ֗ה (3847); אֶת (853); עֲמָשַׂי֮ (6022); רֹ֣אשׁ (7218); השלושים (7970); לְךָ֤ (l); דָוִיד֙ (1732); וְעִמְּךָ֣ (5973); בֶן (1121); יִשַׁ֔י (3448); שָׁל֨וֹם (7965); שָׁל֜וֹם (7965); לְךָ֗ (l); וְשָׁלוֹם֙ (7965); לְעֹ֣זְרֶ֔ךָ (5826); כִּ֥י (3588); עֲזָרְךָ֖ (5826); אֱלֹהֶ֑יךָ (430); וַיְקַבְּלֵ֣ם (6901); דָּוִ֔יד (1732); וַֽיִּתְּנֵ֖ם (5414); בְּרָאשֵׁ֥י (7218); הַגְּדֽוּד (1416)."
+    },
+    {
+      "id": "orig.1CH.12.20",
+      "verseNumber": 20,
+      "text": "וּמִֽמְּנַשֶּׁ֞ה נָפְל֣וּ עַל־ דָּוִ֗יד בְּבֹא֨וֹ עִם־ פְּלִשְׁתִּ֧ים עַל־ שָׁא֛וּל לַמִּלְחָמָ֖ה וְלֹ֣א עֲזָרֻ֑ם כִּ֣י בְעֵצָ֗ה שִׁלְּחֻ֜הוּ סַרְנֵ֤י פְלִשְׁתִּים֙ לֵאמֹ֔ר בְּרָאשֵׁ֕ינוּ יִפּ֖וֹל אֶל־ אֲדֹנָ֥יו שָׁאֽוּל ׃ Lematy: וּמִֽמְּנַשֶּׁ֞ה (4519); נָפְל֣וּ (5307); עַל (5921); דָּוִ֗יד (1732); בְּבֹא֨וֹ (935); עִם (5973); פְּלִשְׁתִּ֧ים (6430); עַל (5921); שָׁא֛וּל (7586); לַמִּלְחָמָ֖ה (4421); וְלֹ֣א (3808); עֲזָרֻ֑ם (5826); כִּ֣י (3588); בְעֵצָ֗ה (6098); שִׁלְּחֻ֜הוּ (7971); סַרְנֵ֤י (5633); פְלִשְׁתִּים֙ (6430); לֵאמֹ֔ר (559); בְּרָאשֵׁ֕ינוּ (7218); יִפּ֖וֹל (5307); אֶל (413); אֲדֹנָ֥יו (113); שָׁאֽוּל (7586)."
+    },
+    {
+      "id": "orig.1CH.12.21",
+      "verseNumber": 21,
+      "text": "בְּלֶכְתּ֣וֹ אֶל־ צִֽיקְלַ֗ג נָפְל֣וּ עָלָ֣יו מִֽמְּנַשֶּׁ֡ה עַ֠דְנַח וְיוֹזָבָ֤ד וִידִֽיעֲאֵל֙ וּמִיכָאֵ֣ל וְיוֹזָבָ֔ד וֶאֱלִיה֖וּא וְצִלְּתָ֑י רָאשֵׁ֥י הָאֲלָפִ֖ים אֲשֶׁ֥ר לִמְנַשֶּֽׁה ׃ Lematy: בְּלֶכְתּ֣וֹ (3212); אֶל (413); צִֽיקְלַ֗ג (6860); נָפְל֣וּ (5307); עָלָ֣יו (5921); מִֽמְּנַשֶּׁ֡ה (4519); עַ֠דְנַח (5734); וְיוֹזָבָ֤ד (3107); וִידִֽיעֲאֵל֙ (3043); וּמִיכָאֵ֣ל (4317); וְיוֹזָבָ֔ד (3107); וֶאֱלִיה֖וּא (453); וְצִלְּתָ֑י (6769); רָאשֵׁ֥י (7218); הָאֲלָפִ֖ים (505); אֲשֶׁ֥ר (834); לִמְנַשֶּֽׁה (4519)."
+    },
+    {
+      "id": "orig.1CH.12.22",
+      "verseNumber": 22,
+      "text": "וְהֵ֗מָּה עָזְר֤וּ עִם־ דָּוִיד֙ עַֽל־ הַגְּד֔וּד כִּֽי־ גִבּ֥וֹרֵי חַ֖יִל כֻּלָּ֑ם וַיִּהְי֥וּ שָׂרִ֖ים בַּצָּבָֽא ׃ Lematy: וְהֵ֗מָּה (1992); עָזְר֤וּ (5826); עִם (5973); דָּוִיד֙ (1732); עַֽל (5921); הַגְּד֔וּד (1416); כִּֽי (3588); גִבּ֥וֹרֵי (1368); חַ֖יִל (2428); כֻּלָּ֑ם (3605); וַיִּהְי֥וּ (1961); שָׂרִ֖ים (8269); בַּצָּבָֽא (6635)."
+    },
+    {
+      "id": "orig.1CH.12.23",
+      "verseNumber": 23,
+      "text": "כִּ֚י לְעֶת־ י֣וֹם בְּי֔וֹם יָבֹ֥אוּ עַל־ דָּוִ֖יד לְעָזְר֑וֹ עַד־ לְמַחֲנֶ֥ה גָד֖וֹל כְּמַחֲנֵ֥ה אֱלֹהִֽים ׃ Lematy: כִּ֚י (3588); לְעֶת (6256); י֣וֹם (3117); בְּי֔וֹם (3117); יָבֹ֥אוּ (935); עַל (5921); דָּוִ֖יד (1732); לְעָזְר֑וֹ (5826); עַד (5704); לְמַחֲנֶ֥ה (4264); גָד֖וֹל (1419); כְּמַחֲנֵ֥ה (4264); אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1CH.12.24",
+      "verseNumber": 24,
+      "text": "וְ֠אֵלֶּה מִסְפְּרֵ֞י רָאשֵׁ֤י הֶֽחָלוּץ֙ לַצָּבָ֔א בָּ֥אוּ עַל־ דָּוִ֖יד חֶבְר֑וֹנָה לְהָסֵ֞ב מַלְכ֥וּת שָׁא֛וּל אֵלָ֖יו כְּפִ֥י יְהוָֽה ׃ Lematy: וְ֠אֵלֶּה (428); מִסְפְּרֵ֞י (4557); רָאשֵׁ֤י (7218); הֶֽחָלוּץ֙ (2502); לַצָּבָ֔א (6635); בָּ֥אוּ (935); עַל (5921); דָּוִ֖יד (1732); חֶבְר֑וֹנָה (2275); לְהָסֵ֞ב (5437); מַלְכ֥וּת (4438); שָׁא֛וּל (7586); אֵלָ֖יו (413); כְּפִ֥י (6310); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1CH.12.25",
+      "verseNumber": 25,
+      "text": "בְּנֵ֣י יְהוּדָ֔ה נֹשְׂאֵ֥י צִנָּ֖ה וָרֹ֑מַח שֵׁ֧שֶׁת אֲלָפִ֛ים וּשְׁמוֹנֶ֥ה מֵא֖וֹת חֲלוּצֵ֥י צָבָֽא ׃ Lematy: בְּנֵ֣י (1121); יְהוּדָ֔ה (3063); נֹשְׂאֵ֥י (5375); צִנָּ֖ה (6793); וָרֹ֑מַח (7420); שֵׁ֧שֶׁת (8337); אֲלָפִ֛ים (505); וּשְׁמוֹנֶ֥ה (8083); מֵא֖וֹת (3967); חֲלוּצֵ֥י (2502); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.1CH.12.26",
+      "verseNumber": 26,
+      "text": "מִן־ בְּנֵ֣י שִׁמְע֗וֹן גִּבּ֤וֹרֵי חַ֨יִל֙ לַצָּבָ֔א שִׁבְעַ֥ת אֲלָפִ֖ים וּמֵאָֽה ׃ Lematy: מִן (4480); בְּנֵ֣י (1121); שִׁמְע֗וֹן (8095); גִּבּ֤וֹרֵי (1368); חַ֨יִל֙ (2428); לַצָּבָ֔א (6635); שִׁבְעַ֥ת (7651); אֲלָפִ֖ים (505); וּמֵאָֽה (3967)."
+    },
+    {
+      "id": "orig.1CH.12.27",
+      "verseNumber": 27,
+      "text": "מִן־ בְּנֵי֙ הַלֵּוִ֔י אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת ׃ Lematy: מִן (4480); בְּנֵי֙ (1121); הַלֵּוִ֔י (3878); אַרְבַּ֥עַת (702); אֲלָפִ֖ים (505); וְשֵׁ֥שׁ (8337); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.1CH.12.28",
+      "verseNumber": 28,
+      "text": "וִיהוֹיָדָ֖ע הַנָּגִ֣יד לְאַהֲרֹ֑ן וְעִמּ֕וֹ שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁבַ֥ע מֵאֽוֹת ׃ Lematy: וִיהוֹיָדָ֖ע (3077); הַנָּגִ֣יד (5057); לְאַהֲרֹ֑ן (175); וְעִמּ֕וֹ (5973); שְׁלֹ֥שֶׁת (7969); אֲלָפִ֖ים (505); וּשְׁבַ֥ע (7651); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.1CH.12.29",
+      "verseNumber": 29,
+      "text": "וְצָד֥וֹק נַ֖עַר גִּבּ֣וֹר חָ֑יִל וּבֵית־ אָבִ֥יו שָׂרִ֖ים עֶשְׂרִ֥ים וּשְׁנָֽיִם ׃ Lematy: וְצָד֥וֹק (6659); נַ֖עַר (5288); גִּבּ֣וֹר (1368); חָ֑יִל (2428); וּבֵית (1004); אָבִ֥יו (1); שָׂרִ֖ים (8269); עֶשְׂרִ֥ים (6242); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.1CH.12.30",
+      "verseNumber": 30,
+      "text": "וּמִן־ בְּנֵ֧י בִנְיָמִ֛ן אֲחֵ֥י שָׁא֖וּל שְׁלֹ֣שֶׁת אֲלָפִ֑ים וְעַד־ הֵ֨נָּה֙ מַרְבִּיתָ֔ם שֹׁמְרִ֕ים מִשְׁמֶ֖רֶת בֵּ֥ית שָׁאֽוּל ׃ Lematy: וּמִן (4480); בְּנֵ֧י (1121); בִנְיָמִ֛ן (1144); אֲחֵ֥י (251); שָׁא֖וּל (7586); שְׁלֹ֣שֶׁת (7969); אֲלָפִ֑ים (505); וְעַד (5704); הֵ֨נָּה֙ (2008); מַרְבִּיתָ֔ם (4768); שֹׁמְרִ֕ים (8104); מִשְׁמֶ֖רֶת (4931); בֵּ֥ית (1004); שָׁאֽוּל (7586)."
+    },
+    {
+      "id": "orig.1CH.12.31",
+      "verseNumber": 31,
+      "text": "וּמִן־ בְּנֵ֣י אֶפְרַ֔יִם עֶשְׂרִ֥ים אֶ֖לֶף וּשְׁמוֹנֶ֣ה מֵא֑וֹת גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֥י שֵׁמ֖וֹת לְבֵ֥ית אֲבוֹתָֽם ׃ Lematy: וּמִן (4480); בְּנֵ֣י (1121); אֶפְרַ֔יִם (669); עֶשְׂרִ֥ים (6242); אֶ֖לֶף (505); וּשְׁמוֹנֶ֣ה (8083); מֵא֑וֹת (3967); גִּבּ֣וֹרֵי (1368); חַ֔יִל (2428); אַנְשֵׁ֥י (376); שֵׁמ֖וֹת (8034); לְבֵ֥ית (1004); אֲבוֹתָֽם (1)."
+    },
+    {
+      "id": "orig.1CH.12.32",
+      "verseNumber": 32,
+      "text": "וּמֵחֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה שְׁמוֹנָ֥ה עָשָׂ֖ר אָ֑לֶף אֲשֶׁ֤ר נִקְּבוּ֙ בְּשֵׁמ֔וֹת לָב֖וֹא לְהַמְלִ֥יךְ אֶת־ דָּוִֽיד ׃ Lematy: וּמֵחֲצִי֙ (2677); מַטֵּ֣ה (4294); מְנַשֶּׁ֔ה (4519); שְׁמוֹנָ֥ה (8083); עָשָׂ֖ר (6240); אָ֑לֶף (505); אֲשֶׁ֤ר (834); נִקְּבוּ֙ (5344); בְּשֵׁמ֔וֹת (8034); לָב֖וֹא (935); לְהַמְלִ֥יךְ (4427); אֶת (853); דָּוִֽיד (1732)."
+    },
+    {
+      "id": "orig.1CH.12.33",
+      "verseNumber": 33,
+      "text": "וּמִבְּנֵ֣י יִשָּׂשכָ֗ר יוֹדְעֵ֤י בִינָה֙ לַֽעִתִּ֔ים לָדַ֖עַת מַה־ יַּעֲשֶׂ֣ה יִשְׂרָאֵ֑ל רָאשֵׁיהֶ֣ם מָאתַ֔יִם וְכָל־ אֲחֵיהֶ֖ם עַל־ פִּיהֶֽם ׃ Lematy: וּמִבְּנֵ֣י (1121); יִשָּׂשכָ֗ר (3485); יוֹדְעֵ֤י (3045); בִינָה֙ (998); לַֽעִתִּ֔ים (6256); לָדַ֖עַת (3045); מַה (4100); יַּעֲשֶׂ֣ה (6213); יִשְׂרָאֵ֑ל (3478); רָאשֵׁיהֶ֣ם (7218); מָאתַ֔יִם (3967); וְכָל (3605); אֲחֵיהֶ֖ם (251); עַל (5921); פִּיהֶֽם (6310)."
+    },
+    {
+      "id": "orig.1CH.12.34",
+      "verseNumber": 34,
+      "text": "מִזְּבֻל֞וּן יוֹצְאֵ֣י צָבָ֗א עֹרְכֵ֧י מִלְחָמָ֛ה בְּכָל־ כְּלֵ֥י מִלְחָמָ֖ה חֲמִשִּׁ֣ים אָ֑לֶף וְלַעֲדֹ֖ר בְּלֹא־ לֵ֥ב וָלֵֽב ׃ Lematy: מִזְּבֻל֞וּן (2074); יוֹצְאֵ֣י (3318); צָבָ֗א (6635); עֹרְכֵ֧י (6186); מִלְחָמָ֛ה (4421); בְּכָל (3605); כְּלֵ֥י (3627); מִלְחָמָ֖ה (4421); חֲמִשִּׁ֣ים (2572); אָ֑לֶף (505); וְלַעֲדֹ֖ר (5737); בְּלֹא (3808); לֵ֥ב (3820); וָלֵֽב (3820)."
+    },
+    {
+      "id": "orig.1CH.12.35",
+      "verseNumber": 35,
+      "text": "וּמִנַּפְתָּלִ֖י שָׂרִ֣ים אָ֑לֶף וְעִמָּהֶם֙ בְּצִנָּ֣ה וַחֲנִ֔ית שְׁלֹשִׁ֥ים וְשִׁבְעָ֖ה אָֽלֶף ׃ Lematy: וּמִנַּפְתָּלִ֖י (5321); שָׂרִ֣ים (8269); אָ֑לֶף (505); וְעִמָּהֶם֙ (5973); בְּצִנָּ֣ה (6793); וַחֲנִ֔ית (2595); שְׁלֹשִׁ֥ים (7970); וְשִׁבְעָ֖ה (7651); אָֽלֶף (505)."
+    },
+    {
+      "id": "orig.1CH.12.36",
+      "verseNumber": 36,
+      "text": "וּמִן־ הַדָּנִי֙ עֹרְכֵ֣י מִלְחָמָ֔ה עֶשְׂרִֽים־ וּשְׁמוֹנָ֥ה אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת ׃ Lematy: וּמִן (4480); הַדָּנִי֙ (1839); עֹרְכֵ֣י (6186); מִלְחָמָ֔ה (4421); עֶשְׂרִֽים (6242); וּשְׁמוֹנָ֥ה (8083); אֶ֖לֶף (505); וְשֵׁ֥שׁ (8337); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.1CH.12.37",
+      "verseNumber": 37,
+      "text": "וּמֵאָשֵׁ֗ר יוֹצְאֵ֥י צָבָ֛א לַעֲרֹ֥ךְ מִלְחָמָ֖ה אַרְבָּעִ֥ים אָֽלֶף ׃ Lematy: וּמֵאָשֵׁ֗ר (836); יוֹצְאֵ֥י (3318); צָבָ֛א (6635); לַעֲרֹ֥ךְ (6186); מִלְחָמָ֖ה (4421); אַרְבָּעִ֥ים (705); אָֽלֶף (505)."
+    },
+    {
+      "id": "orig.1CH.12.38",
+      "verseNumber": 38,
+      "text": "וּמֵעֵ֣בֶר לַ֠יַּרְדֵּן מִן־ הָראוּבֵנִ֨י וְהַגָּדִ֜י וַחֲצִ֣י שֵׁ֣בֶט מְנַשֶּׁ֗ה בְּכֹל֙ כְּלֵי֙ צְבָ֣א מִלְחָמָ֔ה מֵאָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף ׃ Lematy: וּמֵעֵ֣בֶר (5676); לַ֠יַּרְדֵּן (3383); מִן (4480); הָראוּבֵנִ֨י (7206); וְהַגָּדִ֜י (1425); וַחֲצִ֣י (2677); שֵׁ֣בֶט (7626); מְנַשֶּׁ֗ה (4519); בְּכֹל֙ (3605); כְּלֵי֙ (3627); צְבָ֣א (6635); מִלְחָמָ֔ה (4421); מֵאָ֥ה (3967); וְעֶשְׂרִ֖ים (6242); אָֽלֶף (505)."
+    },
+    {
+      "id": "orig.1CH.12.39",
+      "verseNumber": 39,
+      "text": "כָּל־ אֵ֜לֶּה אַנְשֵׁ֣י מִלְחָמָה֮ עֹדְרֵ֣י מַעֲרָכָה֒ בְּלֵבָ֤ב שָׁלֵם֙ בָּ֣אוּ חֶבְר֔וֹנָה לְהַמְלִ֥יךְ אֶת־ דָּוִ֖יד עַל־ כָּל־ יִשְׂרָאֵ֑ל וְ֠גַם כָּל־ שֵׁרִ֧ית יִשְׂרָאֵ֛ל לֵ֥ב אֶחָ֖ד לְהַמְלִ֥יךְ אֶת־ דָּוִֽיד ׃ Lematy: כָּל (3605); אֵ֜לֶּה (428); אַנְשֵׁ֣י (376); מִלְחָמָה֮ (4421); עֹדְרֵ֣י (6186); מַעֲרָכָה֒ (4634); בְּלֵבָ֤ב (8003); שָׁלֵם֙ (3824); בָּ֣אוּ (935); חֶבְר֔וֹנָה (2275); לְהַמְלִ֥יךְ (4427); אֶת (853); דָּוִ֖יד (1732); עַל (5921); כָּל (3605); יִשְׂרָאֵ֑ל (3478); וְ֠גַם (1571); כָּל (3605); שֵׁרִ֧ית (7611); יִשְׂרָאֵ֛ל (3478); לֵ֥ב (3820); אֶחָ֖ד (259); לְהַמְלִ֥יךְ (4427); אֶת (853); דָּוִֽיד (1732)."
+    },
+    {
+      "id": "orig.1CH.12.40",
+      "verseNumber": 40,
+      "text": "וַיִּהְיוּ־ שָׁ֤ם עִם־ דָּוִיד֙ יָמִ֣ים שְׁלוֹשָׁ֔ה אֹכְלִ֖ים וְשׁוֹתִ֑ים כִּֽי־ הֵכִ֥ינוּ לָהֶ֖ם אֲחֵיהֶֽם ׃ Lematy: וַיִּהְיוּ (1961); שָׁ֤ם (8033); עִם (5973); דָּוִיד֙ (1732); יָמִ֣ים (3117); שְׁלוֹשָׁ֔ה (7969); אֹכְלִ֖ים (398); וְשׁוֹתִ֑ים (8354); כִּֽי (3588); הֵכִ֥ינוּ (3559); לָהֶ֖ם (l); אֲחֵיהֶֽם (251)."
+    },
+    {
+      "id": "orig.1CH.12.41",
+      "verseNumber": 41,
+      "text": "וְגַ֣ם הַקְּרֽוֹבִים־ אֲ֠לֵיהֶם עַד־ יִשָׂשכָ֨ר וּזְבֻל֜וּן וְנַפְתָּלִ֗י מְבִיאִ֣ים לֶ֡חֶם בַּחֲמוֹרִ֣ים וּבַגְּמַלִּ֣ים וּבַפְּרָדִ֣ים וּֽבַבָּקָ֡ר מַאֲכָ֡ל קֶ֠מַח דְּבֵלִ֨ים וְצִמּוּקִ֧ים וְיַֽיִן־ וְשֶׁ֛מֶן וּבָקָ֥ר וְצֹ֖אן לָרֹ֑ב כִּ֥י שִׂמְחָ֖ה בְּיִשְׂרָאֵֽל ׃ Lematy: וְגַ֣ם (1571); הַקְּרֽוֹבִים (7138); אֲ֠לֵיהֶם (413); עַד (5704); יִשָׂשכָ֨ר (3485); וּזְבֻל֜וּן (2074); וְנַפְתָּלִ֗י (5321); מְבִיאִ֣ים (935); לֶ֡חֶם (3899); בַּחֲמוֹרִ֣ים (2543); וּבַגְּמַלִּ֣ים (1581); וּבַפְּרָדִ֣ים (6505); וּֽבַבָּקָ֡ר (1241); מַאֲכָ֡ל (3978); קֶ֠מַח (7058); דְּבֵלִ֨ים (1690); וְצִמּוּקִ֧ים (6778); וְיַֽיִן (3196); וְשֶׁ֛מֶן (8081); וּבָקָ֥ר (1241); וְצֹ֖אן (6629); לָרֹ֑ב (7230); כִּ֥י (3588); שִׂמְחָ֖ה (8057); בְּיִשְׂרָאֵֽל (3478)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.12",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: przybywający do Siklag i bracia Saula z Beniamina → łuk, prawa i lewa ręka → Achiezer, Joasz i kolejni bohaterowie → Gadytci w twierdzy na pustyni, twarze lwa i gazele na górach → Ezer aż do Makbannaja, jedenastego → najmniejszy przeciw stu, największy przeciw tysiącowi → przejście Jordanu w pierwszym miesiącu → Beniamin i Juda przy twierdzy → słowo Dawida o pokoju i zdradzie → Duch przyoblekający Amasaja i pokój → Manasses i władcy Filistynów → dzień w dzień do Dawida, obóz jak obóz Boży → liczby zastępów w Hebronie według ust PANA → Juda, Symeon, Lewi, Jehojada i Cadok → Beniamin, Efraim i połowa Manassesa → Issachar znający czasy → Zebulon bez rozdwojonego serca, Naftali, Dan i Aszer → zza Jordanu sto dwadzieścia tysięcy → w pełni serca i jedno serce Izraela → trzy dni jedzenia i picia → dary na osłach, wielbłądach, mułach i bydle → radość w Izraelu.\n- ואלה הבאים אל־ דויד לציקלג עוד עצור מפני שׁאול בן־ קישׁ והמה בגבורים עזרי המלחמה ׃ (werset pierwszy) oddano „Oto ci, którzy przyszli do Dawida do Siklag, gdy jeszcze musiał się ukrywać przed Saulem, synem Kisza; oni byli wśród bohaterów pomagających w bitwie.” — karta decyzji. עָצוּר מִפְּנֵי שָׁאוּל oddano „musiał się ukrywać przed Saulem” — karta decyzji.\n- נשׁקי קשׁת מימינים ומשׂמאלים באבנים ובחצים בקשׁת מאחי שׁאול מבנימן ׃ (werset drugi) oddano „Wyposażeni w łuk, używający prawej i lewej ręki do kamieni i strzał z łuku; z braci Saula, z Beniamina.” — karta decyzji.\n- Ketiw/qere w wersecie trzeci: ketiw ויזואל, qere וִיזִיאֵ֥ל („i Jezijel”); Przekład za qere — karta decyzji. הראשׁ אחיעזר ויואשׁ בני השׁמעה הגבעתי ויזואל ופלט בני עזמות וברכה ויהוא הענתתי ׃ (werset trzeci) oddano „Głowa Achiezer i Joasz, synowie Szemaa Gibeaityty; Jezijel i Pelet, synowie Azmaweta; Beraka i Jehu Anatotita;” — karta decyzji.\n- וישׁמעיה הגבעוני גבור בשׁלשׁים ועל־ השׁלשׁים ׃ (werset czwarty) oddano „Jiszmajah Gibeonita, bohater wśród trzydziestu i nad trzydziestoma;” — karta decyzji.\n- וירמיה ויחזיאל ויוחנן ויוזבד הגדרתי ׃ (werset piąty) oddano „Jeremiasz, Jachazijel, Jochanan i Jozabad Gederatyta;” — karta decyzji.\n- Ketiw/qere w wersecie szósty: ketiw החריפי, qere הַחֲרוּפִֽי („Charufita”); Przekład za qere — karta decyzji. אלעוזי וירימות ובעליה ושׁמריהו ושׁפטיהו החריפי ׃ (werset szósty) oddano „Eluzaj, Jerimot, Bealjah, Szemariahu i Szefatjahu Charufita;” — karta decyzji.\n- אלקנה וישׁיהו ועזראל ויועזר וישׁבעם הקרחים ׃ (werset siódmy) oddano „Elkana, Jiszijahu, Azarel, Joezer i Jaszobam Korachyci;” — karta decyzji.\n- ויועאלה וזבדיה בני ירחם מן־ הגדור ׃ (werset ósmy) oddano „Joela i Zebadjah, synowie Jerochama z Gedor.” — karta decyzji.\n- ומן־ הגדי נבדלו אל־ דויד למצד מדברה גברי החיל אנשׁי צבא למלחמה ערכי צנה ורמח ופני אריה פניהם וכצבאים על־ ההרים למהר ׃ (werset dziewiąty) oddano „Z Gadytów odłączyli się do Dawida, do twierdzy na pustyni, bohaterowie dzielni, mężowie wojska do bitwy, wyposażeni w wielką tarczę i włócznię; ich twarze były jak twarze lwa, a byli szybcy jak gazele na górach.” — karta decyzji.\n- עזר הראשׁ עבדיה השׁני אליאב השׁלשׁי ׃ (werset dziesiąty) oddano „Ezer, głowa; Obadjah, drugi; Eliab, trzeci;” — karta decyzji.\n- משׁמנה הרביעי ירמיה החמשׁי ׃ (werset jedenasty) oddano „Miszmanna, czwarty; Jeremiasz, piąty;” — karta decyzji.\n- עתי השׁשׁי אליאל השׁבעי ׃ (werset dwunasty) oddano „Attaj, szósty; Eliel, siódmy;” — karta decyzji.\n- יוחנן השׁמיני אלזבד התשׁיעי ׃ (werset trzynasty) oddano „Jochanan, ósmy; Elzabad, dziewiąty;” — karta decyzji.\n- ירמיהו העשׂירי מכבני עשׁתי עשׂר ׃ (werset czternasty) oddano „Jeremiasz, dziesiąty; Makbannaj, jedenasty.” — karta decyzji.\n- אלה מבני־ גד ראשׁי הצבא אחד למאה הקטן והגדול לאלף ׃ (werset piętnasty) oddano „Ci byli z synów Gada, głowy wojska; najmniejszy — przeciw stu, a największy — przeciw tysiącowi.” — karta decyzji.\n- Ketiw/qere w wersecie szesnasty: ketiw גדיתיו, qere גְּדוֹתָ֑יו („swoje brzegi”); Przekład za qere — karta decyzji. אלה הם אשׁר עברו את־ הירדן בחדשׁ הראשׁון והוא ממלא על־ כל־ גדיתיו ויבריחו את־ כל־ העמקים למזרח ולמערב ׃ (werset szesnasty) oddano „Ci są ci, którzy przeszli Jordan w pierwszym miesiącu, gdy on wypełniał wszystkie swoje brzegi, i zmusili do ucieczki wszystkich z dolin, na wschód i na zachód.” — karta decyzji.\n- ויבאו מן־ בני בנימן ויהודה עד־ למצד לדויד ׃ (werset siedemnasty) oddano „Przyszli niektórzy z synów Beniamina i Judy aż do twierdzy, do Dawida.” — karta decyzji.\n- ויצא דויד לפניהם ויען ויאמר להם אם־ לשׁלום באתם אלי לעזרני יהיה־ לי עליכם לבב ליחד ואם־ לרמותני לצרי בלא חמס בכפי ירא אלהי אבותינו ויוכח ׃ (werset osiemnasty) oddano „Dawid wyszedł im naprzeciw, odpowiedział i rzekł do nich: Jeśli w pokoju przyszliście do mnie, aby mi pomóc, moje serce będzie z wami jedno; a jeśli aby mnie zdradzić moim przeciwnikom, choć nie ma przemocy w moich dłoniach, niech Bóg naszych ojców zobaczy i rozstrzygnie.” — karta decyzji.\n- Ketiw/qere w wersecie dziewiętnasty: ketiw השלושים, qere הַשָּׁלִישִׁים֒ („dowódców”); Przekład za qere — karta decyzji. ורוח לבשׁה את־ עמשׂי ראשׁ השלושים לך דויד ועמך בן־ ישׁי שׁלום שׁלום לך ושׁלום לעזרך כי עזרך אלהיך ויקבלם דויד ויתנם בראשׁי הגדוד ׃ (werset dziewiętnasty) oddano „Duch przyoblekł Amasaja, głowę dowódców: Dla ciebie, Dawidzie, i z tobą, synu Jessego! Pokój, pokój tobie i pokój twoim pomocnikom, bo pomaga ci twój Bóg. Dawid ich przyjął i postawił ich na czele zastępu.” — karta decyzji. לְךָ דָוִיד oddano dosłownie „Dla ciebie, Dawidzie”, bez dopisywania „jesteśmy twoi” — karta decyzji.\n- וממנשׁה נפלו על־ דויד בבאו עם־ פלשׁתים על־ שׁאול למלחמה ולא עזרם כי בעצה שׁלחהו סרני פלשׁתים לאמר בראשׁינו יפול אל־ אדניו שׁאול ׃ (werset dwudziesty) oddano „Z Manassesa przeszli do Dawida, gdy szedł z Filistynami przeciw Saulowi do bitwy; lecz nie pomogli im, bo władcy Filistynów po naradzie odesłali go, mówiąc: Za cenę naszych głów przejdzie do swojego pana, Saula.” — karta decyzji.\n- בלכתו אל־ ציקלג נפלו עליו ממנשׁה עדנח ויוזבד וידיעאל ומיכאל ויוזבד ואליהוא וצלתי ראשׁי האלפים אשׁר למנשׁה ׃ (werset dwudziesty pierwszy) oddano „Gdy szedł do Siklag, przeszli do niego z Manassesa: Adnach, Jozabad, Jedijael, Mikael, Jozabad, Elihu i Cilletaj, głowy tysięcy Manassesa.” — karta decyzji.\n- והמה עזרו עם־ דויד על־ הגדוד כי־ גבורי חיל כלם ויהיו שׂרים בצבא ׃ (werset dwudziesty drugi) oddano „Oni pomagali Dawidowi przeciw zastępowi, bo wszyscy byli bohaterami dzielnymi i stali się dowódcami w wojsku.” — karta decyzji.\n- כי לעת־ יום ביום יבאו על־ דויד לעזרו עד־ למחנה גדול כמחנה אלהים ׃ (werset dwudziesty trzeci) oddano „Dzień w dzień bowiem przychodzili do Dawida, aby mu pomóc, aż obóz stał się wielki jak obóz Boży.” — karta decyzji.\n- ואלה מספרי ראשׁי החלוץ לצבא באו על־ דויד חברונה להסב מלכות שׁאול אליו כפי יהוה ׃ (werset dwudziesty czwarty) oddano „Oto liczby głów uzbrojonych do wojska, którzy przyszli do Dawida do Hebronu, aby przenieść królestwo Saula do niego według ust PANA:” — karta decyzji.\n- בני יהודה נשׂאי צנה ורמח שׁשׁת אלפים ושׁמונה מאות חלוצי צבא ׃ (werset dwudziesty piąty) oddano „Synowie Judy noszący wielką tarczę i włócznię: sześć tysięcy osiemset uzbrojonych do wojska.” — karta decyzji.\n- מן־ בני שׁמעון גבורי חיל לצבא שׁבעת אלפים ומאה ׃ (werset dwudziesty szósty) oddano „Z synów Symeona, bohaterów dzielnych do wojska: siedem tysięcy stu.” — karta decyzji.\n- מן־ בני הלוי ארבעת אלפים ושׁשׁ מאות ׃ (werset dwudziesty siódmy) oddano „Z synów Lewiego: cztery tysiące sześciuset.” — karta decyzji.\n- ויהוידע הנגיד לאהרן ועמו שׁלשׁת אלפים ושׁבע מאות ׃ (werset dwudziesty ósmy) oddano „Jehojada, wódz dla Aarona, a z nim trzy tysiące siedmiuset;” — karta decyzji. הַנָּגִיד לְאַהֲרֹן oddano dosłownie „wódz dla Aarona”, bez dopisywania „domu” — karta decyzji.\n- וצדוק נער גבור חיל ובית־ אביו שׂרים עשׂרים ושׁנים ׃ (werset dwudziesty dziewiąty) oddano „Cadok, młodzieniec, bohater dzielny, a dom jego ojca: dwudziestu dwóch dowódców.” — karta decyzji.\n- ומן־ בני בנימן אחי שׁאול שׁלשׁת אלפים ועד־ הנה מרביתם שׁמרים משׁמרת בית שׁאול ׃ (werset trzydziesty) oddano „Z synów Beniamina, braci Saula: trzy tysiące; do tego czasu bowiem większość z nich strzegła służby domu Saula.” — karta decyzji.\n- ומן־ בני אפרים עשׂרים אלף ושׁמונה מאות גבורי חיל אנשׁי שׁמות לבית אבותם ׃ (werset trzydziesty pierwszy) oddano „Z synów Efraima: dwadzieścia tysięcy osiemset bohaterów dzielnych, mężów imiennych dla domu ich ojców.” — karta decyzji.\n- ומחצי מטה מנשׁה שׁמונה עשׂר אלף אשׁר נקבו בשׁמות לבוא להמליך את־ דויד ׃ (werset trzydziesty drugi) oddano „Z połowy plemienia Manassesa: osiemnaście tysięcy, którzy byli wyznaczeni imiennie, aby przyjść i uczynić Dawida królem.” — karta decyzji.\n- ומבני ישׂשכר יודעי בינה לעתים לדעת מה־ יעשׂה ישׂראל ראשׁיהם מאתים וכל־ אחיהם על־ פיהם ׃ (werset trzydziesty trzeci) oddano „Z synów Issachara, znających rozeznanie czasów, aby wiedzieć, co ma czynić Izrael: ich głów dwustu, a wszyscy ich bracia byli na ich rozkaz.” — karta decyzji.\n- מזבלון יוצאי צבא ערכי מלחמה בכל־ כלי מלחמה חמשׁים אלף ולעדר בלא־ לב ולב ׃ (werset trzydziesty czwarty) oddano „Z Zebulona, wychodzących do wojska, ustawionych do bitwy ze wszelką bronią wojenną: pięćdziesiąt tysięcy, i aby wspierać bez rozdwojonego serca.” — karta decyzji.\n- ומנפתלי שׂרים אלף ועמהם בצנה וחנית שׁלשׁים ושׁבעה אלף ׃ (werset trzydziesty piąty) oddano „Z Naftalego: tysiąc dowódców, a z nimi z wielką tarczą i włócznią trzydzieści siedem tysięcy.” — karta decyzji.\n- ומן־ הדני ערכי מלחמה עשׂרים־ ושׁמונה אלף ושׁשׁ מאות ׃ (werset trzydziesty szósty) oddano „Z Danitów, ustawionych do bitwy: dwadzieścia osiem tysięcy sześciuset.” — karta decyzji.\n- ומאשׁר יוצאי צבא לערך מלחמה ארבעים אלף ׃ (werset trzydziesty siódmy) oddano „Z Aszera, wychodzących do wojska, ustawionych do bitwy: czterdzieści tysięcy.” — karta decyzji.\n- ומעבר לירדן מן־ הראובני והגדי וחצי שׁבט מנשׁה בכל כלי צבא מלחמה מאה ועשׂרים אלף ׃ (werset trzydziesty ósmy) oddano „Z drugiej strony Jordanu, z Rubenitów, Gadytów i połowy plemienia Manassesa, ze wszelką bronią wojska wojennego: sto dwadzieścia tysięcy.” — karta decyzji.\n- כל־ אלה אנשׁי מלחמה עדרי מערכה בלבב שׁלם באו חברונה להמליך את־ דויד על־ כל־ ישׂראל וגם כל־ שׁרית ישׂראל לב אחד להמליך את־ דויד ׃ (werset trzydziesty dziewiąty) oddano „Ci wszyscy, mężowie wojenni, ustawiający szyk bojowy, przyszli w pełni serca do Hebronu, aby uczynić Dawida królem nad całym Izraelem; także cała reszta Izraela była jednego serca, aby uczynić Dawida królem.” — karta decyzji. W pliku źródłowym atrybuty lematów przy בְּלֵבָב שָׁלֵם występują w kolejności odwrotnej względem zwykłych numerów Stronga tych wyrazów; w warstwie Oryginał zachowano zapis źródła, a Przekład „w pełni serca” idzie za znaczeniem wyrazów — karta decyzji.\n- ויהיו־ שׁם עם־ דויד ימים שׁלושׁה אכלים ושׁותים כי־ הכינו להם אחיהם ׃ (werset czterdziesty) oddano „Byli tam z Dawidem trzy dni, jedząc i pijąc, bo ich bracia przygotowali dla nich.” — karta decyzji.\n- וגם הקרובים־ אליהם עד־ ישׂשכר וזבלון ונפתלי מביאים לחם בחמורים ובגמלים ובפרדים ובבקר מאכל קמח דבלים וצמוקים ויין־ ושׁמן ובקר וצאן לרב כי שׂמחה בישׂראל ׃ (werset czterdziesty pierwszy) oddano „Także bliscy im, aż do Issachara, Zebulona i Naftalego, przynosili chleb na osłach, wielbłądach, mułach i bydle, żywność: mąkę, placki figowe, rodzynki, wino i oliwę, bydło i owce w obfitości, bo radość była w Izraelu.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Oto ci, którzy przyszli do Dawida do Siklag, gdy jeszcze… (werset pierwszy)\nPropozycja: „Oto ci, którzy przyszli do Dawida do Siklag, gdy jeszcze musiał się ukrywać przed Saulem, synem Kisza; oni byli wśród bohaterów pomagających w bitwie.” (rekomenduję). Alternatywa: „Oto ci, którzy przyszli do Dawida do Siklag, gdy jeszcze musiał się ukrywać przed Saulem, synem Kisza; oni byli wśród mocarzy pomagających w bitwie.”. Uzasadnienie: ואלה הבאים אל־ דויד לציקלג עוד עצור מפני שׁאול בן־ קישׁ והמה בגבורים עזרי המלחמה ׃. Status: YELLOW.\n\n### YELLOW 2 — Wyposażeni w łuk, używający prawej i lewej ręki do… (werset drugi)\nPropozycja: „Wyposażeni w łuk, używający prawej i lewej ręki do kamieni i strzał z łuku; z braci Saula, z Beniamina.” (rekomenduję). Alternatywa: „Wyposażeni w łuk, używający prawej i lewej ręki do kamieni i strzał z łuku; z braci Saula, z Beniamina (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: נשׁקי קשׁת מימינים ומשׂמאלים באבנים ובחצים בקשׁת מאחי שׁאול מבנימן ׃. Status: YELLOW.\n\n### YELLOW 3 — Ketiw/qere ויזואל / וִיזִיאֵ֥ל (werset trzeci)\nPropozycja: za qere „i Jezijel” (rekomenduję). Alternatywa: za ketiw ויזואל w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw ויזואל, qere וִיזִיאֵ֥ל; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 4 — Głowa Achiezer i Joasz, synowie Szemaa Gibeaityty;… (werset trzeci)\nPropozycja: „Głowa Achiezer i Joasz, synowie Szemaa Gibeaityty; Jezijel i Pelet, synowie Azmaweta; Beraka i Jehu Anatotita;” (rekomenduję). Alternatywa: „Naczelnik Achiezer i Joasz, synowie Szemaa Gibeaityty; Jezijel i Pelet, synowie Azmaweta; Beraka i Jehu Anatotita;”. Uzasadnienie: הראשׁ אחיעזר ויואשׁ בני השׁמעה הגבעתי ויזואל ופלט בני עזמות וברכה ויהוא הענתתי ׃. Status: YELLOW.\n\n### YELLOW 5 — Jiszmajah Gibeonita, bohater wśród trzydziestu i nad… (werset czwarty)\nPropozycja: „Jiszmajah Gibeonita, bohater wśród trzydziestu i nad trzydziestoma;” (rekomenduję). Alternatywa: „Jiszmajah Gibeonita, mocarz wśród trzydziestu i nad trzydziestoma;”. Uzasadnienie: וישׁמעיה הגבעוני גבור בשׁלשׁים ועל־ השׁלשׁים ׃. Status: YELLOW.\n\n### YELLOW 6 — Jeremiasz, Jachazijel, Jochanan i Jozabad Gederatyta (werset piąty)\nPropozycja: „Jeremiasz, Jachazijel, Jochanan i Jozabad Gederatyta;” (rekomenduję). Alternatywa: „Jeremiasz, Jachazijel, Jochanan i Jozabad Gederatyta (zapis imion w transliteracji bliższej hebrajskiej);”. Uzasadnienie: וירמיה ויחזיאל ויוחנן ויוזבד הגדרתי ׃. Status: YELLOW.\n\n### YELLOW 7 — Ketiw/qere החריפי / הַחֲרוּפִֽי (werset szósty)\nPropozycja: za qere „Charufita” (rekomenduję). Alternatywa: za ketiw החריפי w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw החריפי, qere הַחֲרוּפִֽי; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 8 — Eluzaj, Jerimot, Bealjah, Szemariahu i Szefatjahu… (werset szósty)\nPropozycja: „Eluzaj, Jerimot, Bealjah, Szemariahu i Szefatjahu Charufita;” (rekomenduję). Alternatywa: „Eluzaj, Jerimot, Bealjah, Szemariahu i Szefatjahu Charufita (zapis imion w transliteracji bliższej hebrajskiej);”. Uzasadnienie: אלעוזי וירימות ובעליה ושׁמריהו ושׁפטיהו החריפי ׃. Status: YELLOW.\n\n### YELLOW 9 — Elkana, Jiszijahu, Azarel, Joezer i Jaszobam Korachyci (werset siódmy)\nPropozycja: „Elkana, Jiszijahu, Azarel, Joezer i Jaszobam Korachyci;” (rekomenduję). Alternatywa: „Elkana, Jiszijahu, Azarel, Joezer i Jaszobam Korachyci (zapis imion w transliteracji bliższej hebrajskiej);”. Uzasadnienie: אלקנה וישׁיהו ועזראל ויועזר וישׁבעם הקרחים ׃. Status: YELLOW.\n\n### YELLOW 10 — Joela i Zebadjah, synowie Jerochama z Gedor (werset ósmy)\nPropozycja: „Joela i Zebadjah, synowie Jerochama z Gedor.” (rekomenduję). Alternatywa: „Joela i Zebadjah, synowie Jerochama z Gedor (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: ויועאלה וזבדיה בני ירחם מן־ הגדור ׃. Status: YELLOW.\n\n### YELLOW 11 — Z Gadytów odłączyli się do Dawida, do twierdzy na… (werset dziewiąty)\nPropozycja: „Z Gadytów odłączyli się do Dawida, do twierdzy na pustyni, bohaterowie dzielni, mężowie wojska do bitwy, wyposażeni w wielką tarczę i włócznię; ich twarze były jak twarze lwa, a byli szybcy jak gazele na górach.” (rekomenduję). Alternatywa: „Z Gadytów odłączyli się do Dawida, do twierdzy na pustyni, mocarze dzielni, mężowie wojska do bitwy, wyposażeni w wielką tarczę i włócznię; ich twarze były jak twarze lwa, a byli szybcy jak gazele na górach.”. Uzasadnienie: ומן־ הגדי נבדלו אל־ דויד למצד מדברה גברי החיל אנשׁי צבא למלחמה ערכי צנה ורמח ופני אריה פניהם וכצבאים על־ ההרים למהר ׃. Status: YELLOW.\n\n### YELLOW 12 — Ezer, głowa; Obadjah, drugi; Eliab, trzeci (werset dziesiąty)\nPropozycja: „Ezer, głowa; Obadjah, drugi; Eliab, trzeci;” (rekomenduję). Alternatywa: „Ezer, naczelnik; Obadjah, drugi; Eliab, trzeci;”. Uzasadnienie: עזר הראשׁ עבדיה השׁני אליאב השׁלשׁי ׃. Status: YELLOW.\n\n### YELLOW 13 — Miszmanna, czwarty; Jeremiasz, piąty (werset jedenasty)\nPropozycja: „Miszmanna, czwarty; Jeremiasz, piąty;” (rekomenduję). Alternatywa: „Miszmanna, czwarty; Jeremiasz, piąty (zapis imion w transliteracji bliższej hebrajskiej);”. Uzasadnienie: משׁמנה הרביעי ירמיה החמשׁי ׃. Status: YELLOW.\n\n### YELLOW 14 — Attaj, szósty; Eliel, siódmy (werset dwunasty)\nPropozycja: „Attaj, szósty; Eliel, siódmy;” (rekomenduję). Alternatywa: „Attaj, szósty; Eliel, siódmy (zapis imion w transliteracji bliższej hebrajskiej);”. Uzasadnienie: עתי השׁשׁי אליאל השׁבעי ׃. Status: YELLOW.\n\n### YELLOW 15 — Jochanan, ósmy; Elzabad, dziewiąty (werset trzynasty)\nPropozycja: „Jochanan, ósmy; Elzabad, dziewiąty;” (rekomenduję). Alternatywa: „Jochanan, ósmy; Elzabad, dziewiąty (zapis imion w transliteracji bliższej hebrajskiej);”. Uzasadnienie: יוחנן השׁמיני אלזבד התשׁיעי ׃. Status: YELLOW.\n\n### YELLOW 16 — Jeremiasz, dziesiąty; Makbannaj, jedenasty (werset czternasty)\nPropozycja: „Jeremiasz, dziesiąty; Makbannaj, jedenasty.” (rekomenduję). Alternatywa: „Jeremiasz, dziesiąty; Makbannaj, jedenasty (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: ירמיהו העשׂירי מכבני עשׁתי עשׂר ׃. Status: YELLOW.\n\n### YELLOW 17 — Ci byli z synów Gada, głowy wojska; najmniejszy — przeciw… (werset piętnasty)\nPropozycja: „Ci byli z synów Gada, głowy wojska; najmniejszy — przeciw stu, a największy — przeciw tysiącowi.” (rekomenduję). Alternatywa: „Ci byli z synów Gada, naczelnicy wojska; najmniejszy — przeciw stu, a największy — przeciw tysiącowi.”. Uzasadnienie: אלה מבני־ גד ראשׁי הצבא אחד למאה הקטן והגדול לאלף ׃. Status: YELLOW.\n\n### YELLOW 18 — Ketiw/qere גדיתיו / גְּדוֹתָ֑יו (werset szesnasty)\nPropozycja: za qere „swoje brzegi” (rekomenduję). Alternatywa: za ketiw גדיתיו w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw גדיתיו, qere גְּדוֹתָ֑יו; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 19 — Ci są ci, którzy przeszli Jordan w pierwszym miesiącu,… (werset szesnasty)\nPropozycja: „Ci są ci, którzy przeszli Jordan w pierwszym miesiącu, gdy on wypełniał wszystkie swoje brzegi, i zmusili do ucieczki wszystkich z dolin, na wschód i na zachód.” (rekomenduję). Alternatywa: „Ci są ci, którzy przeprawili się przez Jordan w pierwszym miesiącu, gdy on wypełniał wszystkie swoje brzegi, i zmusili do ucieczki wszystkich z dolin, na wschód i na zachód.”. Uzasadnienie: אלה הם אשׁר עברו את־ הירדן בחדשׁ הראשׁון והוא ממלא על־ כל־ גדיתיו ויבריחו את־ כל־ העמקים למזרח ולמערב ׃. Status: YELLOW.\n\n### YELLOW 20 — Przyszli niektórzy z synów Beniamina i Judy aż do… (werset siedemnasty)\nPropozycja: „Przyszli niektórzy z synów Beniamina i Judy aż do twierdzy, do Dawida.” (rekomenduję). Alternatywa: „Przyszli niektórzy z synów Beniamina i Judy aż do warowni, do Dawida.”. Uzasadnienie: ויבאו מן־ בני בנימן ויהודה עד־ למצד לדויד ׃. Status: YELLOW.\n\n### YELLOW 21 — Dawid wyszedł im naprzeciw, odpowiedział i rzekł do nich:… (werset osiemnasty)\nPropozycja: „Dawid wyszedł im naprzeciw, odpowiedział i rzekł do nich: Jeśli w pokoju przyszliście do mnie, aby mi pomóc, moje serce będzie z wami jedno; a jeśli aby mnie zdradzić moim przeciwnikom, choć nie ma przemocy w moich dłoniach, niech Bóg naszych ojców zobaczy i rozstrzygnie.” (rekomenduję). Alternatywa: „Dawid wyszedł im naprzeciw, odpowiedział i powiedział do nich: Jeśli w pokoju przyszliście do mnie, aby mi pomóc, moje serce będzie z wami jedno; a jeśli aby mnie zdradzić moim przeciwnikom, choć nie ma przemocy w moich dłoniach, niech Bóg naszych ojców zobaczy i rozstrzygnie.”. Uzasadnienie: ויצא דויד לפניהם ויען ויאמר להם אם־ לשׁלום באתם אלי לעזרני יהיה־ לי עליכם לבב ליחד ואם־ לרמותני לצרי בלא חמס בכפי ירא אלהי אבותינו ויוכח ׃. Status: YELLOW.\n\n### YELLOW 22 — Ketiw/qere השלושים / הַשָּׁלִישִׁים֒ (werset dziewiętnasty)\nPropozycja: za qere „dowódców” (rekomenduję). Alternatywa: za ketiw השלושים w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw השלושים, qere הַשָּׁלִישִׁים֒; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 23 — Duch przyoblekł Amasaja, głowę dowódców: Dla ciebie,… (werset dziewiętnasty)\nPropozycja: „Duch przyoblekł Amasaja, głowę dowódców: Dla ciebie, Dawidzie, i z tobą, synu Jessego! Pokój, pokój tobie i pokój twoim pomocnikom, bo pomaga ci twój Bóg. Dawid ich przyjął i postawił ich na czele zastępu.” (rekomenduję). Alternatywa: „Duch przyoblekł Amasaja, głowę oficerów: Dla ciebie, Dawidzie, i z tobą, synu Jessego! Pokój, pokój tobie i pokój twoim pomocnikom, bo pomaga ci twój Bóg. Dawid ich przyjął i postawił ich na czele zastępu.”. Uzasadnienie: ורוח לבשׁה את־ עמשׂי ראשׁ השלושים לך דויד ועמך בן־ ישׁי שׁלום שׁלום לך ושׁלום לעזרך כי עזרך אלהיך ויקבלם דויד ויתנם בראשׁי הגדוד ׃. Status: YELLOW.\n\n### YELLOW 24 — Z Manassesa przeszli do Dawida, gdy szedł z Filistynami… (werset dwudziesty)\nPropozycja: „Z Manassesa przeszli do Dawida, gdy szedł z Filistynami przeciw Saulowi do bitwy; lecz nie pomogli im, bo władcy Filistynów po naradzie odesłali go, mówiąc: Za cenę naszych głów przejdzie do swojego pana, Saula.” (rekomenduję). Alternatywa: „Z Manassesa przeszli do Dawida, gdy szedł z Filistynami przeciw Saulowi do bitwy; lecz nie pomogli im, bo książęta Filistynów po naradzie odesłali go, mówiąc: Za cenę naszych głów przejdzie do swojego pana, Saula.”. Uzasadnienie: וממנשׁה נפלו על־ דויד בבאו עם־ פלשׁתים על־ שׁאול למלחמה ולא עזרם כי בעצה שׁלחהו סרני פלשׁתים לאמר בראשׁינו יפול אל־ אדניו שׁאול ׃. Status: YELLOW.\n\n### YELLOW 25 — Gdy szedł do Siklag, przeszli do niego z Manassesa:… (werset dwudziesty pierwszy)\nPropozycja: „Gdy szedł do Siklag, przeszli do niego z Manassesa: Adnach, Jozabad, Jedijael, Mikael, Jozabad, Elihu i Cilletaj, głowy tysięcy Manassesa.” (rekomenduję). Alternatywa: „Gdy szedł do Siklag, przeszli do niego z Manassesa: Adnach, Jozabad, Jedijael, Mikael, Jozabad, Elihu i Cilletaj, naczelnicy tysięcy Manassesa.”. Uzasadnienie: בלכתו אל־ ציקלג נפלו עליו ממנשׁה עדנח ויוזבד וידיעאל ומיכאל ויוזבד ואליהוא וצלתי ראשׁי האלפים אשׁר למנשׁה ׃. Status: YELLOW.\n\n### YELLOW 26 — Oni pomagali Dawidowi przeciw zastępowi, bo wszyscy byli… (werset dwudziesty drugi)\nPropozycja: „Oni pomagali Dawidowi przeciw zastępowi, bo wszyscy byli bohaterami dzielnymi i stali się dowódcami w wojsku.” (rekomenduję). Alternatywa: „Oni pomagali Dawidowi przeciw zastępowi, bo wszyscy byli mocarzami dzielnymi i stali się dowódcami w wojsku.”. Uzasadnienie: והמה עזרו עם־ דויד על־ הגדוד כי־ גבורי חיל כלם ויהיו שׂרים בצבא ׃. Status: YELLOW.\n\n### YELLOW 27 — Dzień w dzień bowiem przychodzili do Dawida, aby mu… (werset dwudziesty trzeci)\nPropozycja: „Dzień w dzień bowiem przychodzili do Dawida, aby mu pomóc, aż obóz stał się wielki jak obóz Boży.” (rekomenduję). Alternatywa: „Dzień w dzień bowiem przybywali do Dawida, aby mu pomóc, aż obóz stał się wielki jak obóz Boży.”. Uzasadnienie: כי לעת־ יום ביום יבאו על־ דויד לעזרו עד־ למחנה גדול כמחנה אלהים ׃. Status: YELLOW.\n\n### YELLOW 28 — Oto liczby głów uzbrojonych do wojska, którzy przyszli do… (werset dwudziesty czwarty)\nPropozycja: „Oto liczby głów uzbrojonych do wojska, którzy przyszli do Dawida do Hebronu, aby przenieść królestwo Saula do niego według ust PANA:” (rekomenduję). Alternatywa: „Oto liczby naczelników uzbrojonych do wojska, którzy przyszli do Dawida do Hebronu, aby przenieść królestwo Saula do niego według ust PANA:”. Uzasadnienie: ואלה מספרי ראשׁי החלוץ לצבא באו על־ דויד חברונה להסב מלכות שׁאול אליו כפי יהוה ׃. Status: YELLOW.\n\n### YELLOW 29 — Synowie Judy noszący wielką tarczę i włócznię: sześć… (werset dwudziesty piąty)\nPropozycja: „Synowie Judy noszący wielką tarczę i włócznię: sześć tysięcy osiemset uzbrojonych do wojska.” (rekomenduję). Alternatywa: „Synowie Judy dzierżący wielką tarczę i włócznię: sześć tysięcy osiemset uzbrojonych do wojska.”. Uzasadnienie: בני יהודה נשׂאי צנה ורמח שׁשׁת אלפים ושׁמונה מאות חלוצי צבא ׃. Status: YELLOW.\n\n### YELLOW 30 — Z synów Symeona, bohaterów dzielnych do wojska: siedem… (werset dwudziesty szósty)\nPropozycja: „Z synów Symeona, bohaterów dzielnych do wojska: siedem tysięcy stu.” (rekomenduję). Alternatywa: „Z synów Symeona, mocarzy dzielnych do wojska: siedem tysięcy stu.”. Uzasadnienie: מן־ בני שׁמעון גבורי חיל לצבא שׁבעת אלפים ומאה ׃. Status: YELLOW.\n\n### YELLOW 31 — Z synów Lewiego: cztery tysiące sześciuset (werset dwudziesty siódmy)\nPropozycja: „Z synów Lewiego: cztery tysiące sześciuset.” (rekomenduję). Alternatywa: „Spośród synów Lewiego: cztery tysiące sześciuset.”. Uzasadnienie: מן־ בני הלוי ארבעת אלפים ושׁשׁ מאות ׃. Status: YELLOW.\n\n### YELLOW 32 — Jehojada, wódz dla Aarona, a z nim trzy tysiące siedmiuset (werset dwudziesty ósmy)\nPropozycja: „Jehojada, wódz dla Aarona, a z nim trzy tysiące siedmiuset;” (rekomenduję). Alternatywa: „Jehojada, wódz dla Aarona, a przy nim trzy tysiące siedmiuset;”. Uzasadnienie: ויהוידע הנגיד לאהרן ועמו שׁלשׁת אלפים ושׁבע מאות ׃. Status: YELLOW.\n\n### YELLOW 33 — Cadok, młodzieniec, bohater dzielny, a dom jego ojca:… (werset dwudziesty dziewiąty)\nPropozycja: „Cadok, młodzieniec, bohater dzielny, a dom jego ojca: dwudziestu dwóch dowódców.” (rekomenduję). Alternatywa: „Cadok, młodzieniec, mocarz dzielny, a dom jego ojca: dwudziestu dwóch dowódców.”. Uzasadnienie: וצדוק נער גבור חיל ובית־ אביו שׂרים עשׂרים ושׁנים ׃. Status: YELLOW.\n\n### YELLOW 34 — Z synów Beniamina, braci Saula: trzy tysiące; do tego… (werset trzydziesty)\nPropozycja: „Z synów Beniamina, braci Saula: trzy tysiące; do tego czasu bowiem większość z nich strzegła służby domu Saula.” (rekomenduję). Alternatywa: „Z synów Beniamina, braci Saula: trzy tysiące; do tego czasu bowiem większość z nich pilnowała służby domu Saula.”. Uzasadnienie: ומן־ בני בנימן אחי שׁאול שׁלשׁת אלפים ועד־ הנה מרביתם שׁמרים משׁמרת בית שׁאול ׃. Status: YELLOW.\n\n### YELLOW 35 — Z synów Efraima: dwadzieścia tysięcy osiemset bohaterów… (werset trzydziesty pierwszy)\nPropozycja: „Z synów Efraima: dwadzieścia tysięcy osiemset bohaterów dzielnych, mężów imiennych dla domu ich ojców.” (rekomenduję). Alternatywa: „Z synów Efraima: dwadzieścia tysięcy osiemset mocarzy dzielnych, mężów imiennych dla domu ich ojców.”. Uzasadnienie: ומן־ בני אפרים עשׂרים אלף ושׁמונה מאות גבורי חיל אנשׁי שׁמות לבית אבותם ׃. Status: YELLOW.\n\n### YELLOW 36 — Z połowy plemienia Manassesa: osiemnaście tysięcy, którzy… (werset trzydziesty drugi)\nPropozycja: „Z połowy plemienia Manassesa: osiemnaście tysięcy, którzy byli wyznaczeni imiennie, aby przyjść i uczynić Dawida królem.” (rekomenduję). Alternatywa: „Z połowy plemienia Manassesa: osiemnaście tysięcy, którzy byli naznaczeni imiennie, aby przyjść i uczynić Dawida królem.”. Uzasadnienie: ומחצי מטה מנשׁה שׁמונה עשׂר אלף אשׁר נקבו בשׁמות לבוא להמליך את־ דויד ׃. Status: YELLOW.\n\n### YELLOW 37 — Z synów Issachara, znających rozeznanie czasów, aby… (werset trzydziesty trzeci)\nPropozycja: „Z synów Issachara, znających rozeznanie czasów, aby wiedzieć, co ma czynić Izrael: ich głów dwustu, a wszyscy ich bracia byli na ich rozkaz.” (rekomenduję). Alternatywa: „Z synów Issachara, znających rozeznanie czasów, aby wiedzieć, co ma czynić Izrael: ich naczelników dwustu, a wszyscy ich bracia byli na ich rozkaz.”. Uzasadnienie: ומבני ישׂשכר יודעי בינה לעתים לדעת מה־ יעשׂה ישׂראל ראשׁיהם מאתים וכל־ אחיהם על־ פיהם ׃. Status: YELLOW.\n\n### YELLOW 38 — Z Zebulona, wychodzących do wojska, ustawionych do bitwy… (werset trzydziesty czwarty)\nPropozycja: „Z Zebulona, wychodzących do wojska, ustawionych do bitwy ze wszelką bronią wojenną: pięćdziesiąt tysięcy, i aby wspierać bez rozdwojonego serca.” (rekomenduję). Alternatywa: „Z Zebulona, wychodzących do wojska, ustawionych do bitwy ze wszelką bronią wojenną: pięćdziesiąt tysięcy, i aby pomagać bez rozdwojonego serca.”. Uzasadnienie: מזבלון יוצאי צבא ערכי מלחמה בכל־ כלי מלחמה חמשׁים אלף ולעדר בלא־ לב ולב ׃. Status: YELLOW.\n\n### YELLOW 39 — Z Naftalego: tysiąc dowódców, a z nimi z wielką tarczą i… (werset trzydziesty piąty)\nPropozycja: „Z Naftalego: tysiąc dowódców, a z nimi z wielką tarczą i włócznią trzydzieści siedem tysięcy.” (rekomenduję). Alternatywa: „Z Naftalego: tysiąc oficerów, a z nimi z wielką tarczą i włócznią trzydzieści siedem tysięcy.”. Uzasadnienie: ומנפתלי שׂרים אלף ועמהם בצנה וחנית שׁלשׁים ושׁבעה אלף ׃. Status: YELLOW.\n\n### YELLOW 40 — Z Danitów, ustawionych do bitwy: dwadzieścia osiem… (werset trzydziesty szósty)\nPropozycja: „Z Danitów, ustawionych do bitwy: dwadzieścia osiem tysięcy sześciuset.” (rekomenduję). Alternatywa: „Z Danitów, uszykowanych do bitwy: dwadzieścia osiem tysięcy sześciuset.”. Uzasadnienie: ומן־ הדני ערכי מלחמה עשׂרים־ ושׁמונה אלף ושׁשׁ מאות ׃. Status: YELLOW.\n\n### YELLOW 41 — Z Aszera, wychodzących do wojska, ustawionych do bitwy:… (werset trzydziesty siódmy)\nPropozycja: „Z Aszera, wychodzących do wojska, ustawionych do bitwy: czterdzieści tysięcy.” (rekomenduję). Alternatywa: „Z Aszera, wychodzących do wojska, uszykowanych do bitwy: czterdzieści tysięcy.”. Uzasadnienie: ומאשׁר יוצאי צבא לערך מלחמה ארבעים אלף ׃. Status: YELLOW.\n\n### YELLOW 42 — Z drugiej strony Jordanu, z Rubenitów, Gadytów i połowy… (werset trzydziesty ósmy)\nPropozycja: „Z drugiej strony Jordanu, z Rubenitów, Gadytów i połowy plemienia Manassesa, ze wszelką bronią wojska wojennego: sto dwadzieścia tysięcy.” (rekomenduję). Alternatywa: „Zza Jordanu, z Rubenitów, Gadytów i połowy plemienia Manassesa, ze wszelką bronią wojska wojennego: sto dwadzieścia tysięcy.”. Uzasadnienie: ומעבר לירדן מן־ הראובני והגדי וחצי שׁבט מנשׁה בכל כלי צבא מלחמה מאה ועשׂרים אלף ׃. Status: YELLOW.\n\n### YELLOW 43 — Ci wszyscy, mężowie wojenni, ustawiający szyk bojowy,… (werset trzydziesty dziewiąty)\nPropozycja: „Ci wszyscy, mężowie wojenni, ustawiający szyk bojowy, przyszli w pełni serca do Hebronu, aby uczynić Dawida królem nad całym Izraelem; także cała reszta Izraela była jednego serca, aby uczynić Dawida królem.” (rekomenduję). Alternatywa: „Ci wszyscy, mężowie wojenni, ustawiający szyk bojowy, przybyli w pełni serca do Hebronu, aby uczynić Dawida królem nad całym Izraelem; także cała reszta Izraela była jednego serca, aby uczynić Dawida królem.”. Uzasadnienie: כל־ אלה אנשׁי מלחמה עדרי מערכה בלבב שׁלם באו חברונה להמליך את־ דויד על־ כל־ ישׂראל וגם כל־ שׁרית ישׂראל לב אחד להמליך את־ דויד ׃. Status: YELLOW.\n\n### YELLOW 44 — Byli tam z Dawidem trzy dni, jedząc i pijąc, bo ich… (werset czterdziesty)\nPropozycja: „Byli tam z Dawidem trzy dni, jedząc i pijąc, bo ich bracia przygotowali dla nich.” (rekomenduję). Alternatywa: „Byli tam z Dawidem trzy dni, jedząc i pijąc, bo ich bracia przyszykowali dla nich.”. Uzasadnienie: ויהיו־ שׁם עם־ דויד ימים שׁלושׁה אכלים ושׁותים כי־ הכינו להם אחיהם ׃. Status: YELLOW.\n\n### YELLOW 45 — Także bliscy im, aż do Issachara, Zebulona i Naftalego,… (werset czterdziesty pierwszy)\nPropozycja: „Także bliscy im, aż do Issachara, Zebulona i Naftalego, przynosili chleb na osłach, wielbłądach, mułach i bydle, żywność: mąkę, placki figowe, rodzynki, wino i oliwę, bydło i owce w obfitości, bo radość była w Izraelu.” (rekomenduję). Alternatywa: „Także bliscy im, aż do Issachara, Zebulona i Naftalego, dostarczali chleb na osłach, wielbłądach, mułach i bydle, żywność: mąkę, placki figowe, rodzynki, wino i oliwę, bydło i owce w obfitości, bo radość była w Izraelu.”. Uzasadnienie: וגם הקרובים־ אליהם עד־ ישׂשכר וזבלון ונפתלי מביאים לחם בחמורים ובגמלים ובפרדים ובבקר מאכל קמח דבלים וצמוקים ויין־ ושׁמן ובקר וצאן לרב כי שׂמחה בישׂראל ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.12",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nZastępy przychodzą do Hebronu „w pełni serca”, a reszta Izraela jest „jednego serca”; na końcu nie ma tylko liczby wojska, lecz chleb, wino, oliwa i radość. Jedność, która karmi ludzi, jest darem Boga.\n\nPytania: Czy moje serce jest rozdwojone tam, gdzie Bóg wzywa do wierności? Kogo dziś mogę nakarmić zamiast tylko policzyć?\n\nGest na dziś: przynieś komuś konkretny dar — posiłek, czas albo pomoc — bez oczekiwania zapłaty.\n\nModlitwa: PANIE, daj mi serce pełne i jedno; niech radość Twojego ludu będzie także moim udziałem. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

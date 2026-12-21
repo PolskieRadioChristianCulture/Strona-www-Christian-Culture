@@ -1,0 +1,931 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 6",
+  "chapter": 6,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 6",
+  "expectedVerseCount": 66,
+  "edition": "bcc-pl",
+  "revision": "0.33.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1CH3-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/6/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Rodziny Lewiego",
+      "startVerse": 1,
+      "endVerse": 15
+    },
+    {
+      "title": "Śpiewacy ustanowieni przez Dawida",
+      "startVerse": 16,
+      "endVerse": 32
+    },
+    {
+      "title": "Służba Lewitów i Aarona",
+      "startVerse": 33,
+      "endVerse": 38
+    },
+    {
+      "title": "Miasta synów Aarona i Lewitów",
+      "startVerse": 39,
+      "endVerse": 50
+    },
+    {
+      "title": "Miasta pozostałych rodzin Lewiego",
+      "startVerse": 51,
+      "endVerse": 66
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.6.1",
+      "number": 1,
+      "text": "Synowie Lewiego: Gerszom, Kehat i Merari.",
+      "sourceRefs": [
+        "orig.1CH.6.1"
+      ]
+    },
+    {
+      "id": "1CH.6.2",
+      "number": 2,
+      "text": "A oto imiona synów Gerszoma: Libni i Szimei.",
+      "sourceRefs": [
+        "orig.1CH.6.2"
+      ]
+    },
+    {
+      "id": "1CH.6.3",
+      "number": 3,
+      "text": "Synowie Kehata: Amram, Jishar, Hebron i Uzziel.",
+      "sourceRefs": [
+        "orig.1CH.6.3"
+      ]
+    },
+    {
+      "id": "1CH.6.4",
+      "number": 4,
+      "text": "Synowie Merariego: Machli i Muszi. A oto rodziny Lewiego według swoich ojców:",
+      "sourceRefs": [
+        "orig.1CH.6.4"
+      ]
+    },
+    {
+      "id": "1CH.6.5",
+      "number": 5,
+      "text": "Gerszom: Libni, jego syn; Jachat, jego syn; Zimma, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.5"
+      ]
+    },
+    {
+      "id": "1CH.6.6",
+      "number": 6,
+      "text": "Joach, jego syn; Iddo, jego syn; Zerach, jego syn; Jeatraj, jego syn.",
+      "sourceRefs": [
+        "orig.1CH.6.6"
+      ]
+    },
+    {
+      "id": "1CH.6.7",
+      "number": 7,
+      "text": "Synowie Kehata: Amminadab, jego syn; Korach, jego syn; Assir, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.7"
+      ]
+    },
+    {
+      "id": "1CH.6.8",
+      "number": 8,
+      "text": "Elkana, jego syn; Ebjasaf, jego syn; Assir, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.8"
+      ]
+    },
+    {
+      "id": "1CH.6.9",
+      "number": 9,
+      "text": "Tachat, jego syn; Uriel, jego syn; Uzzijjasz, jego syn; Saul, jego syn.",
+      "sourceRefs": [
+        "orig.1CH.6.9"
+      ]
+    },
+    {
+      "id": "1CH.6.10",
+      "number": 10,
+      "text": "Synowie Elkany: Amasaj i Achimot.",
+      "sourceRefs": [
+        "orig.1CH.6.10"
+      ]
+    },
+    {
+      "id": "1CH.6.11",
+      "number": 11,
+      "text": "Elkana; synowie Elkany: Sofaj, jego syn, i Nachat, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.11"
+      ]
+    },
+    {
+      "id": "1CH.6.12",
+      "number": 12,
+      "text": "Eliab, jego syn; Jerocham, jego syn; Elkana, jego syn.",
+      "sourceRefs": [
+        "orig.1CH.6.12"
+      ]
+    },
+    {
+      "id": "1CH.6.13",
+      "number": 13,
+      "text": "Synowie Samuela: pierworodny Waszni i Abijja.",
+      "sourceRefs": [
+        "orig.1CH.6.13"
+      ]
+    },
+    {
+      "id": "1CH.6.14",
+      "number": 14,
+      "text": "Synowie Merariego: Machli; Libni, jego syn; Szimei, jego syn; Uzza, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.14"
+      ]
+    },
+    {
+      "id": "1CH.6.15",
+      "number": 15,
+      "text": "Szimea, jego syn; Chaggijjasz, jego syn; Asajjasz, jego syn.",
+      "sourceRefs": [
+        "orig.1CH.6.15"
+      ]
+    },
+    {
+      "id": "1CH.6.16",
+      "number": 16,
+      "text": "A oto ci, których Dawid ustanowił nad śpiewem w domu PANA, odkąd Arka znalazła spoczynek.",
+      "sourceRefs": [
+        "orig.1CH.6.16"
+      ]
+    },
+    {
+      "id": "1CH.6.17",
+      "number": 17,
+      "text": "Służyli śpiewem przed przybytkiem namiotu spotkania, aż Salomon zbudował dom PANA w Jerozolimie; i stawali według swojego porządku przy swojej służbie.",
+      "sourceRefs": [
+        "orig.1CH.6.17"
+      ]
+    },
+    {
+      "id": "1CH.6.18",
+      "number": 18,
+      "text": "A oto ci, którzy stawali, i ich synowie: z synów Kehatytów Heman, śpiewak, syn Joela, syna Samuela,",
+      "sourceRefs": [
+        "orig.1CH.6.18"
+      ]
+    },
+    {
+      "id": "1CH.6.19",
+      "number": 19,
+      "text": "syna Elkany, syna Jerochama, syna Eliela, syna Toacha,",
+      "sourceRefs": [
+        "orig.1CH.6.19"
+      ]
+    },
+    {
+      "id": "1CH.6.20",
+      "number": 20,
+      "text": "syna Cufa, syna Elkany, syna Machata, syna Amasaja,",
+      "sourceRefs": [
+        "orig.1CH.6.20"
+      ]
+    },
+    {
+      "id": "1CH.6.21",
+      "number": 21,
+      "text": "syna Elkany, syna Joela, syna Azariasza, syna Cefaniasza,",
+      "sourceRefs": [
+        "orig.1CH.6.21"
+      ]
+    },
+    {
+      "id": "1CH.6.22",
+      "number": 22,
+      "text": "syna Tachata, syna Assira, syna Ebjasafa, syna Koracha,",
+      "sourceRefs": [
+        "orig.1CH.6.22"
+      ]
+    },
+    {
+      "id": "1CH.6.23",
+      "number": 23,
+      "text": "syna Jishara, syna Kehata, syna Lewiego, syna Izraela.",
+      "sourceRefs": [
+        "orig.1CH.6.23"
+      ]
+    },
+    {
+      "id": "1CH.6.24",
+      "number": 24,
+      "text": "A jego brat Asaf, który stawał po jego prawej stronie: Asaf, syn Berekiasza, syna Szimei,",
+      "sourceRefs": [
+        "orig.1CH.6.24"
+      ]
+    },
+    {
+      "id": "1CH.6.25",
+      "number": 25,
+      "text": "syna Michaela, syna Baasejasza, syna Malkijjasza,",
+      "sourceRefs": [
+        "orig.1CH.6.25"
+      ]
+    },
+    {
+      "id": "1CH.6.26",
+      "number": 26,
+      "text": "syna Etniego, syna Zeracha, syna Adajjasza,",
+      "sourceRefs": [
+        "orig.1CH.6.26"
+      ]
+    },
+    {
+      "id": "1CH.6.27",
+      "number": 27,
+      "text": "syna Etana, syna Zimmy, syna Szimeiego,",
+      "sourceRefs": [
+        "orig.1CH.6.27"
+      ]
+    },
+    {
+      "id": "1CH.6.28",
+      "number": 28,
+      "text": "syna Jachata, syna Gerszoma, syna Lewiego.",
+      "sourceRefs": [
+        "orig.1CH.6.28"
+      ]
+    },
+    {
+      "id": "1CH.6.29",
+      "number": 29,
+      "text": "Synowie Merariego, ich bracia, po lewej stronie: Etan, syn Kisziego, syna Abdiego, syna Mallucha,",
+      "sourceRefs": [
+        "orig.1CH.6.29"
+      ]
+    },
+    {
+      "id": "1CH.6.30",
+      "number": 30,
+      "text": "syna Chaszabiasza, syna Amacjasza, syna Chilkijjasza,",
+      "sourceRefs": [
+        "orig.1CH.6.30"
+      ]
+    },
+    {
+      "id": "1CH.6.31",
+      "number": 31,
+      "text": "syna Amciego, syna Baniego, syna Szamera,",
+      "sourceRefs": [
+        "orig.1CH.6.31"
+      ]
+    },
+    {
+      "id": "1CH.6.32",
+      "number": 32,
+      "text": "syna Machliego, syna Musziego, syna Merariego, syna Lewiego.",
+      "sourceRefs": [
+        "orig.1CH.6.32"
+      ]
+    },
+    {
+      "id": "1CH.6.33",
+      "number": 33,
+      "text": "A ich bracia, Lewici, byli przeznaczeni do całej służby przybytku domu Bożego.",
+      "sourceRefs": [
+        "orig.1CH.6.33"
+      ]
+    },
+    {
+      "id": "1CH.6.34",
+      "number": 34,
+      "text": "Aaron zaś i jego synowie palili ofiary na ołtarzu całopalenia i na ołtarzu kadzidła, do całej pracy Miejsca Najświętszego i do dokonywania przebłagania za Izraela, według wszystkiego, co nakazał Mojżesz, sługa Boży.",
+      "sourceRefs": [
+        "orig.1CH.6.34"
+      ]
+    },
+    {
+      "id": "1CH.6.35",
+      "number": 35,
+      "text": "A oto synowie Aarona: Eleazar, jego syn; Pinechas, jego syn; Abiszua, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.35"
+      ]
+    },
+    {
+      "id": "1CH.6.36",
+      "number": 36,
+      "text": "Bukki, jego syn; Uzzi, jego syn; Zerachiasz, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.36"
+      ]
+    },
+    {
+      "id": "1CH.6.37",
+      "number": 37,
+      "text": "Merajot, jego syn; Amariasz, jego syn; Achitub, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.6.37"
+      ]
+    },
+    {
+      "id": "1CH.6.38",
+      "number": 38,
+      "text": "Sadok, jego syn; Achimaac, jego syn.",
+      "sourceRefs": [
+        "orig.1CH.6.38"
+      ]
+    },
+    {
+      "id": "1CH.6.39",
+      "number": 39,
+      "text": "A oto ich siedziby według ich obozów w ich obszarze: synom Aarona z rodziny Kehatytów — bo im przypadł los —",
+      "sourceRefs": [
+        "orig.1CH.6.39"
+      ]
+    },
+    {
+      "id": "1CH.6.40",
+      "number": 40,
+      "text": "dali Hebron w ziemi Judy i jego pastwiska dokoła niego.",
+      "sourceRefs": [
+        "orig.1CH.6.40"
+      ]
+    },
+    {
+      "id": "1CH.6.41",
+      "number": 41,
+      "text": "Pole miasta zaś i jego wioski dali Kalebowi, synowi Jefunnego.",
+      "sourceRefs": [
+        "orig.1CH.6.41"
+      ]
+    },
+    {
+      "id": "1CH.6.42",
+      "number": 42,
+      "text": "Synom Aarona dali miasta ucieczki: Hebron i jego pastwiska, Libnę i jej pastwiska, Jattir i Esztemoe i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.42"
+      ]
+    },
+    {
+      "id": "1CH.6.43",
+      "number": 43,
+      "text": "Chilez i jego pastwiska, Debir i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.43"
+      ]
+    },
+    {
+      "id": "1CH.6.44",
+      "number": 44,
+      "text": "Aszan i jego pastwiska, Bet-Szemesz i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.44"
+      ]
+    },
+    {
+      "id": "1CH.6.45",
+      "number": 45,
+      "text": "Z pokolenia Beniamina: Gebę i jej pastwiska, Alemet i jego pastwiska oraz Anatot i jego pastwiska. Wszystkich ich miast było trzynaście według ich rodzin.",
+      "sourceRefs": [
+        "orig.1CH.6.45"
+      ]
+    },
+    {
+      "id": "1CH.6.46",
+      "number": 46,
+      "text": "A pozostałym synom Kehata, z rodziny pokolenia, z połowy pokolenia połowy Manassesa, losem dziesięć miast.",
+      "sourceRefs": [
+        "orig.1CH.6.46"
+      ]
+    },
+    {
+      "id": "1CH.6.47",
+      "number": 47,
+      "text": "Synom Gerszoma według ich rodzin z pokolenia Issachara, z pokolenia Aszera, z pokolenia Naftalego i z pokolenia Manassesa w Baszanie: trzynaście miast.",
+      "sourceRefs": [
+        "orig.1CH.6.47"
+      ]
+    },
+    {
+      "id": "1CH.6.48",
+      "number": 48,
+      "text": "Synom Merariego według ich rodzin z pokolenia Rubena, z pokolenia Gada i z pokolenia Zebulona losem dwanaście miast.",
+      "sourceRefs": [
+        "orig.1CH.6.48"
+      ]
+    },
+    {
+      "id": "1CH.6.49",
+      "number": 49,
+      "text": "Synowie Izraela dali Lewitom te miasta i ich pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.49"
+      ]
+    },
+    {
+      "id": "1CH.6.50",
+      "number": 50,
+      "text": "Dali losem z pokolenia synów Judy, z pokolenia synów Symeona i z pokolenia synów Beniamina te miasta, które nazwali imionami.",
+      "sourceRefs": [
+        "orig.1CH.6.50"
+      ]
+    },
+    {
+      "id": "1CH.6.51",
+      "number": 51,
+      "text": "Z rodzin synów Kehata miasta ich obszaru były z pokolenia Efraima.",
+      "sourceRefs": [
+        "orig.1CH.6.51"
+      ]
+    },
+    {
+      "id": "1CH.6.52",
+      "number": 52,
+      "text": "Dali im miasta ucieczki: Sychem i jego pastwiska w górach Efraima, Gezer i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.52"
+      ]
+    },
+    {
+      "id": "1CH.6.53",
+      "number": 53,
+      "text": "Jokmeam i jego pastwiska, Bet-Choron i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.53"
+      ]
+    },
+    {
+      "id": "1CH.6.54",
+      "number": 54,
+      "text": "Ajjalon i jego pastwiska oraz Gat-Rimmon i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.54"
+      ]
+    },
+    {
+      "id": "1CH.6.55",
+      "number": 55,
+      "text": "Z połowy pokolenia Manassesa: Aner i jego pastwiska oraz Bileam i jego pastwiska, dla rodziny pozostałych synów Kehata.",
+      "sourceRefs": [
+        "orig.1CH.6.55"
+      ]
+    },
+    {
+      "id": "1CH.6.56",
+      "number": 56,
+      "text": "Synom Gerszoma z rodziny połowy pokolenia Manassesa: Golan w Baszanie i jego pastwiska oraz Asztarot i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.56"
+      ]
+    },
+    {
+      "id": "1CH.6.57",
+      "number": 57,
+      "text": "Z pokolenia Issachara: Kedesz i jego pastwiska, Dabrat i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.57"
+      ]
+    },
+    {
+      "id": "1CH.6.58",
+      "number": 58,
+      "text": "Ramot i jego pastwiska oraz Anem i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.58"
+      ]
+    },
+    {
+      "id": "1CH.6.59",
+      "number": 59,
+      "text": "Z pokolenia Aszera: Maszal i jego pastwiska, Abdon i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.59"
+      ]
+    },
+    {
+      "id": "1CH.6.60",
+      "number": 60,
+      "text": "Chukok i jego pastwiska oraz Rechob i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.60"
+      ]
+    },
+    {
+      "id": "1CH.6.61",
+      "number": 61,
+      "text": "Z pokolenia Naftalego: Kedesz w Galilei i jego pastwiska, Chammon i jego pastwiska oraz Kirjataim i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.61"
+      ]
+    },
+    {
+      "id": "1CH.6.62",
+      "number": 62,
+      "text": "Pozostałym synom Merariego z pokolenia Zebulona: Rimmono i jego pastwiska oraz Tabor i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.62"
+      ]
+    },
+    {
+      "id": "1CH.6.63",
+      "number": 63,
+      "text": "Po drugiej stronie Jordanu koło Jerycha, na wschód od Jordanu, z pokolenia Rubena: Becer na pustyni i jego pastwiska, Jahcę i jej pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.63"
+      ]
+    },
+    {
+      "id": "1CH.6.64",
+      "number": 64,
+      "text": "Kedemot i jego pastwiska oraz Mefaat i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.64"
+      ]
+    },
+    {
+      "id": "1CH.6.65",
+      "number": 65,
+      "text": "Z pokolenia Gada: Ramot w Gileadzie i jego pastwiska, Machanaim i jego pastwiska,",
+      "sourceRefs": [
+        "orig.1CH.6.65"
+      ]
+    },
+    {
+      "id": "1CH.6.66",
+      "number": 66,
+      "text": "Cheszbon i jego pastwiska oraz Jazer i jego pastwiska.",
+      "sourceRefs": [
+        "orig.1CH.6.66"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.6.1",
+      "verseNumber": 1,
+      "text": "בְּנֵ֖י לֵוִ֑י גֵּרְשֹׁ֕ם קְהָ֖ת וּמְרָרִֽי ׃ Lematy: בְּנֵ֖י (1121); לֵוִ֑י (3878); גֵּרְשֹׁ֕ם (1647); קְהָ֖ת (6955); וּמְרָרִֽי (4847)."
+    },
+    {
+      "id": "orig.1CH.6.2",
+      "verseNumber": 2,
+      "text": "וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־ גֵרְשׁ֖וֹם לִבְנִ֥י וְשִׁמְעִֽי ׃ Lematy: וְאֵ֛לֶּה (428); שְׁמ֥וֹת (8034); בְּֽנֵי (1121); גֵרְשׁ֖וֹם (1647); לִבְנִ֥י (3845); וְשִׁמְעִֽי (8096)."
+    },
+    {
+      "id": "orig.1CH.6.3",
+      "verseNumber": 3,
+      "text": "וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל ׃ Lematy: וּבְנֵ֖י (1121); קְהָ֑ת (6955); עַמְרָ֣ם (6019); וְיִצְהָ֔ר (3324); וְחֶבְר֖וֹן (2275); וְעֻזִּיאֵֽל (5816)."
+    },
+    {
+      "id": "orig.1CH.6.4",
+      "verseNumber": 4,
+      "text": "בְּנֵ֥י מְרָרִ֖י מַחְלִ֣י וּמֻשִׁ֑י וְאֵ֛לֶּה מִשְׁפְּח֥וֹת הַלֵּוִ֖י לַאֲבוֹתֵיהֶֽם ׃ Lematy: בְּנֵ֥י (1121); מְרָרִ֖י (4847); מַחְלִ֣י (4249); וּמֻשִׁ֑י (4187); וְאֵ֛לֶּה (428); מִשְׁפְּח֥וֹת (4940); הַלֵּוִ֖י (3881); לַאֲבוֹתֵיהֶֽם (1)."
+    },
+    {
+      "id": "orig.1CH.6.5",
+      "verseNumber": 5,
+      "text": "לְֽגֵרְשׁ֑וֹם לִבְנִ֥י בְנ֛וֹ יַ֥חַת בְּנ֖וֹ זִמָּ֥ה בְנֽוֹ ׃ Lematy: לְֽגֵרְשׁ֑וֹם (1647); לִבְנִ֥י (3845); בְנ֛וֹ (1121); יַ֥חַת (3189); בְּנ֖וֹ (1121); זִמָּ֥ה (2155); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.6",
+      "verseNumber": 6,
+      "text": "יוֹאָ֤ח בְּנוֹ֙ עִדּ֣וֹ בְנ֔וֹ זֶ֥רַח בְּנ֖וֹ יְאָתְרַ֥י בְּנֽוֹ ׃ Lematy: יוֹאָ֤ח (3098); בְּנוֹ֙ (1121); עִדּ֣וֹ (5714); בְנ֔וֹ (1121); זֶ֥רַח (2226); בְּנ֖וֹ (1121); יְאָתְרַ֥י (2979); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.7",
+      "verseNumber": 7,
+      "text": "בְּנֵ֖י קְהָ֑ת עַמִּינָדָ֣ב בְּנ֔וֹ קֹ֥רַח בְּנ֖וֹ אַסִּ֥יר בְּנֽוֹ ׃ Lematy: בְּנֵ֖י (1121); קְהָ֑ת (6955); עַמִּינָדָ֣ב (5992); בְּנ֔וֹ (1121); קֹ֥רַח (7141); בְּנ֖וֹ (1121); אַסִּ֥יר (617); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.8",
+      "verseNumber": 8,
+      "text": "אֶלְקָנָ֥ה בְנ֛וֹ וְאֶבְיָסָ֥ף בְּנ֖וֹ וְאַסִּ֥יר בְּנֽוֹ ׃ Lematy: אֶלְקָנָ֥ה (511); בְנ֛וֹ (1121); וְאֶבְיָסָ֥ף (43); בְּנ֖וֹ (1121); וְאַסִּ֥יר (617); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.9",
+      "verseNumber": 9,
+      "text": "תַּ֤חַת בְּנוֹ֙ אוּרִיאֵ֣ל בְּנ֔וֹ עֻזִּיָּ֥ה בְנ֖וֹ וְשָׁא֥וּל בְּנֽוֹ ׃ Lematy: תַּ֤חַת (8480); בְּנוֹ֙ (1121); אוּרִיאֵ֣ל (222); בְּנ֔וֹ (1121); עֻזִּיָּ֥ה (5818); בְנ֖וֹ (1121); וְשָׁא֥וּל (7586); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.10",
+      "verseNumber": 10,
+      "text": "וּבְנֵי֙ אֶלְקָנָ֔ה עֲמָשַׂ֖י וַאֲחִימֽוֹת ׃ Lematy: וּבְנֵי֙ (1121); אֶלְקָנָ֔ה (511); עֲמָשַׂ֖י (6022); וַאֲחִימֽוֹת (287)."
+    },
+    {
+      "id": "orig.1CH.6.11",
+      "verseNumber": 11,
+      "text": "אֶלְקָנָ֑ה בנו אֶלְקָנָ֔ה צוֹפַ֥י בְּנ֖וֹ וְנַ֥חַת בְּנֽוֹ ׃ Lematy: אֶלְקָנָ֑ה (511); בנו (1121); אֶלְקָנָ֔ה (511); צוֹפַ֥י (6689); בְּנ֖וֹ (1121); וְנַ֥חַת (5184); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.12",
+      "verseNumber": 12,
+      "text": "אֱלִיאָ֥ב בְּנ֛וֹ יְרֹחָ֥ם בְּנ֖וֹ אֶלְקָנָ֥ה בְנֽוֹ ׃ Lematy: אֱלִיאָ֥ב (446); בְּנ֛וֹ (1121); יְרֹחָ֥ם (3395); בְּנ֖וֹ (1121); אֶלְקָנָ֥ה (511); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.13",
+      "verseNumber": 13,
+      "text": "וּבְנֵ֧י שְׁמוּאֵ֛ל הַבְּכֹ֥ר וַשְׁנִ֖י וַאֲבִיָּֽה ׃ Lematy: וּבְנֵ֧י (1121); שְׁמוּאֵ֛ל (8050); הַבְּכֹ֥ר (1060); וַשְׁנִ֖י (2059); וַאֲבִיָּֽה (29)."
+    },
+    {
+      "id": "orig.1CH.6.14",
+      "verseNumber": 14,
+      "text": "בְּנֵ֥י מְרָרִ֖י מַחְלִ֑י לִבְנִ֥י בְנ֛וֹ שִׁמְעִ֥י בְנ֖וֹ עֻזָּ֥ה בְנֽוֹ ׃ Lematy: בְּנֵ֥י (1121); מְרָרִ֖י (4847); מַחְלִ֑י (4249); לִבְנִ֥י (3845); בְנ֛וֹ (1121); שִׁמְעִ֥י (8096); בְנ֖וֹ (1121); עֻזָּ֥ה (5798); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.15",
+      "verseNumber": 15,
+      "text": "שִׁמְעָ֥א בְנ֛וֹ חַגִּיָּ֥ה בְנ֖וֹ עֲשָׂיָ֥ה בְנֽוֹ ׃ Lematy: שִׁמְעָ֥א (8092); בְנ֛וֹ (1121); חַגִּיָּ֥ה (2293); בְנ֖וֹ (1121); עֲשָׂיָ֥ה (6222); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.16",
+      "verseNumber": 16,
+      "text": "וְאֵ֗לֶּה אֲשֶׁ֨ר הֶעֱמִ֥יד דָּוִ֛יד עַל־ יְדֵי־ שִׁ֖יר בֵּ֣ית יְהוָ֑ה מִמְּנ֖וֹחַ הָאָרֽוֹן ׃ Lematy: וְאֵ֗לֶּה (428); אֲשֶׁ֨ר (834); הֶעֱמִ֥יד (5975); דָּוִ֛יד (1732); עַל (5921); יְדֵי (3027); שִׁ֖יר (7892); בֵּ֣ית (1004); יְהוָ֑ה (3068); מִמְּנ֖וֹחַ (4494); הָאָרֽוֹן (727)."
+    },
+    {
+      "id": "orig.1CH.6.17",
+      "verseNumber": 17,
+      "text": "וַיִּהְי֨וּ מְשָׁרְתִ֜ים לִפְנֵ֨י מִשְׁכַּ֤ן אֹֽהֶל־ מוֹעֵד֙ בַּשִּׁ֔יר עַד־ בְּנ֧וֹת שְׁלֹמֹ֛ה אֶת־ בֵּ֥ית יְהוָ֖ה בִּירוּשָׁלִָ֑ם וַיַּעַמְד֥וּ כְמִשְׁפָּטָ֖ם עַל־ עֲבוֹדָתָֽם ׃ Lematy: וַיִּהְי֨וּ (1961); מְשָׁרְתִ֜ים (8334); לִפְנֵ֨י (6440); מִשְׁכַּ֤ן (4908); אֹֽהֶל (168); מוֹעֵד֙ (4150); בַּשִּׁ֔יר (7892); עַד (5704); בְּנ֧וֹת (1129); שְׁלֹמֹ֛ה (8010); אֶת (853); בֵּ֥ית (1004); יְהוָ֖ה (3068); בִּירוּשָׁלִָ֑ם (3389); וַיַּעַמְד֥וּ (5975); כְמִשְׁפָּטָ֖ם (4941); עַל (5921); עֲבוֹדָתָֽם (5656)."
+    },
+    {
+      "id": "orig.1CH.6.18",
+      "verseNumber": 18,
+      "text": "וְאֵ֥לֶּה הָעֹמְדִ֖ים וּבְנֵיהֶ֑ם מִבְּנֵי֙ הַקְּהָתִ֔י הֵימָן֙ הַמְשׁוֹרֵ֔ר בֶּן־ יוֹאֵ֖ל בֶּן־ שְׁמוּאֵֽל ׃ Lematy: וְאֵ֥לֶּה (428); הָעֹמְדִ֖ים (5975); וּבְנֵיהֶ֑ם (1121); מִבְּנֵי֙ (1121); הַקְּהָתִ֔י (6956); הֵימָן֙ (1968); הַמְשׁוֹרֵ֔ר (7891); בֶּן (1121); יוֹאֵ֖ל (3100); בֶּן (1121); שְׁמוּאֵֽל (8050)."
+    },
+    {
+      "id": "orig.1CH.6.19",
+      "verseNumber": 19,
+      "text": "בֶּן־ אֶלְקָנָה֙ בֶּן־ יְרֹחָ֔ם בֶּן־ אֱלִיאֵ֖ל בֶּן־ תּֽוֹחַ ׃ Lematy: בֶּן (1121); אֶלְקָנָה֙ (511); בֶּן (1121); יְרֹחָ֔ם (3395); בֶּן (1121); אֱלִיאֵ֖ל (447); בֶּן (1121); תּֽוֹחַ (8430)."
+    },
+    {
+      "id": "orig.1CH.6.20",
+      "verseNumber": 20,
+      "text": "בֶּן־ ציף בֶּן־ אֶלְקָנָ֔ה בֶּן־ מַ֖חַת בֶּן־ עֲמָשָֽׂי ׃ Lematy: בֶּן (1121); ציף (6689); בֶּן (1121); אֶלְקָנָ֔ה (511); בֶּן (1121); מַ֖חַת (4287); בֶּן (1121); עֲמָשָֽׂי (6022)."
+    },
+    {
+      "id": "orig.1CH.6.21",
+      "verseNumber": 21,
+      "text": "בֶּן־ אֶלְקָנָה֙ בֶּן־ יוֹאֵ֔ל בֶּן־ עֲזַרְיָ֖ה בֶּן־ צְפַנְיָֽה ׃ Lematy: בֶּן (1121); אֶלְקָנָה֙ (511); בֶּן (1121); יוֹאֵ֔ל (3100); בֶּן (1121); עֲזַרְיָ֖ה (5838); בֶּן (1121); צְפַנְיָֽה (6846)."
+    },
+    {
+      "id": "orig.1CH.6.22",
+      "verseNumber": 22,
+      "text": "בֶּן־ תַּ֨חַת֙ בֶּן־ אַסִּ֔יר בֶּן־ אֶבְיָסָ֖ף בֶּן־ קֹֽרַח ׃ Lematy: בֶּן (1121); תַּ֨חַת֙ (8480); בֶּן (1121); אַסִּ֔יר (617); בֶּן (1121); אֶבְיָסָ֖ף (43); בֶּן (1121); קֹֽרַח (7141)."
+    },
+    {
+      "id": "orig.1CH.6.23",
+      "verseNumber": 23,
+      "text": "בֶּן־ יִצְהָ֣ר בֶּן־ קְהָ֔ת בֶּן־ לֵוִ֖י בֶּן־ יִשְׂרָאֵֽל ׃ Lematy: בֶּן (1121); יִצְהָ֣ר (3324); בֶּן (1121); קְהָ֔ת (6955); בֶּן (1121); לֵוִ֖י (3878); בֶּן (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1CH.6.24",
+      "verseNumber": 24,
+      "text": "וְאָחִ֣יו אָסָ֔ף הָעֹמֵ֖ד עַל־ יְמִינ֑וֹ אָסָ֥ף בֶּן־ בֶּרֶכְיָ֖הוּ בֶּן־ שִׁמְעָֽא ׃ Lematy: וְאָחִ֣יו (251); אָסָ֔ף (623); הָעֹמֵ֖ד (5975); עַל (5921); יְמִינ֑וֹ (3225); אָסָ֥ף (623); בֶּן (1121); בֶּרֶכְיָ֖הוּ (1296); בֶּן (1121); שִׁמְעָֽא (8092)."
+    },
+    {
+      "id": "orig.1CH.6.25",
+      "verseNumber": 25,
+      "text": "בֶּן־ מִיכָאֵ֥ל בֶּן־ בַּעֲשֵׂיָ֖ה בֶּן־ מַלְכִּיָּֽה ׃ Lematy: בֶּן (1121); מִיכָאֵ֥ל (4317); בֶּן (1121); בַּעֲשֵׂיָ֖ה (1202); בֶּן (1121); מַלְכִּיָּֽה (4441)."
+    },
+    {
+      "id": "orig.1CH.6.26",
+      "verseNumber": 26,
+      "text": "בֶּן־ אֶתְנִ֥י בֶן־ זֶ֖רַח בֶּן־ עֲדָיָֽה ׃ Lematy: בֶּן (1121); אֶתְנִ֥י (867); בֶן (1121); זֶ֖רַח (2226); בֶּן (1121); עֲדָיָֽה (5718)."
+    },
+    {
+      "id": "orig.1CH.6.27",
+      "verseNumber": 27,
+      "text": "בֶּן־ אֵיתָ֥ן בֶּן־ זִמָּ֖ה בֶּן־ שִׁמְעִֽי ׃ Lematy: בֶּן (1121); אֵיתָ֥ן (387); בֶּן (1121); זִמָּ֖ה (2155); בֶּן (1121); שִׁמְעִֽי (8096)."
+    },
+    {
+      "id": "orig.1CH.6.28",
+      "verseNumber": 28,
+      "text": "בֶּן־ יַ֥חַת בֶּן־ גֵּרְשֹׁ֖ם בֶּן־ לֵוִֽי ׃ Lematy: בֶּן (1121); יַ֥חַת (3189); בֶּן (1121); גֵּרְשֹׁ֖ם (1647); בֶּן (1121); לֵוִֽי (3878)."
+    },
+    {
+      "id": "orig.1CH.6.29",
+      "verseNumber": 29,
+      "text": "וּבְנֵ֧י מְרָרִ֛י אֲחֵיהֶ֖ם עַֽל־ הַשְּׂמֹ֑אול אֵיתָן֙ בֶּן־ קִישִׁ֔י בֶּן־ עַבְדִּ֖י בֶּן־ מַלּֽוּךְ ׃ Lematy: וּבְנֵ֧י (1121); מְרָרִ֛י (4847); אֲחֵיהֶ֖ם (251); עַֽל (5921); הַשְּׂמֹ֑אול (8040); אֵיתָן֙ (387); בֶּן (1121); קִישִׁ֔י (7029); בֶּן (1121); עַבְדִּ֖י (5660); בֶּן (1121); מַלּֽוּךְ (4409)."
+    },
+    {
+      "id": "orig.1CH.6.30",
+      "verseNumber": 30,
+      "text": "בֶּן־ חֲשַׁבְיָ֥ה בֶן־ אֲמַצְיָ֖ה בֶּן־ חִלְקִיָּֽה ׃ Lematy: בֶּן (1121); חֲשַׁבְיָ֥ה (2811); בֶן (1121); אֲמַצְיָ֖ה (558); בֶּן (1121); חִלְקִיָּֽה (2518)."
+    },
+    {
+      "id": "orig.1CH.6.31",
+      "verseNumber": 31,
+      "text": "בֶּן־ אַמְצִ֥י בֶן־ בָּנִ֖י בֶּן־ שָֽׁמֶר ׃ Lematy: בֶּן (1121); אַמְצִ֥י (557); בֶן (1121); בָּנִ֖י (1137); בֶּן (1121); שָֽׁמֶר (8106)."
+    },
+    {
+      "id": "orig.1CH.6.32",
+      "verseNumber": 32,
+      "text": "בֶּן־ מַחְלִי֙ בֶּן־ מוּשִׁ֔י בֶּן־ מְרָרִ֖י בֶּן־ לֵוִֽי ׃ Lematy: בֶּן (1121); מַחְלִי֙ (4249); בֶּן (1121); מוּשִׁ֔י (4187); בֶּן (1121); מְרָרִ֖י (4847); בֶּן (1121); לֵוִֽי (3878)."
+    },
+    {
+      "id": "orig.1CH.6.33",
+      "verseNumber": 33,
+      "text": "וַאֲחֵיהֶ֖ם הַלְוִיִּ֑ם נְתוּנִ֕ים לְכָ֨ל־ עֲבוֹדַ֔ת מִשְׁכַּ֖ן בֵּ֥ית הָאֱלֹהִֽים ׃ Lematy: וַאֲחֵיהֶ֖ם (251); הַלְוִיִּ֑ם (3881); נְתוּנִ֕ים (5414); לְכָ֨ל (3605); עֲבוֹדַ֔ת (5656); מִשְׁכַּ֖ן (4908); בֵּ֥ית (1004); הָאֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1CH.6.34",
+      "verseNumber": 34,
+      "text": "וְֽאַהֲרֹ֨ן וּבָנָ֜יו מַקְטִירִ֨ים עַל־ מִזְבַּ֤ח הָֽעוֹלָה֙ וְעַל־ מִזְבַּ֣ח הַקְּטֹ֔רֶת לְכֹ֕ל מְלֶ֖אכֶת קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים וּלְכַפֵּר֙ עַל־ יִשְׂרָאֵ֔ל כְּכֹל֙ אֲשֶׁ֣ר צִוָּ֔ה מֹשֶׁ֖ה עֶ֥בֶד הָאֱלֹהִֽים ׃ Lematy: וְֽאַהֲרֹ֨ן (175); וּבָנָ֜יו (1121); מַקְטִירִ֨ים (6999); עַל (5921); מִזְבַּ֤ח (4196); הָֽעוֹלָה֙ (5930); וְעַל (5921); מִזְבַּ֣ח (4196); הַקְּטֹ֔רֶת (7004); לְכֹ֕ל (3605); מְלֶ֖אכֶת (4399); קֹ֣דֶשׁ (6944); הַקֳּדָשִׁ֑ים (6944); וּלְכַפֵּר֙ (3722); עַל (5921); יִשְׂרָאֵ֔ל (3478); כְּכֹל֙ (3605); אֲשֶׁ֣ר (834); צִוָּ֔ה (6680); מֹשֶׁ֖ה (4872); עֶ֥בֶד (5650); הָאֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1CH.6.35",
+      "verseNumber": 35,
+      "text": "וְאֵ֖לֶּה בְּנֵ֣י אַהֲרֹ֑ן אֶלְעָזָ֥ר בְּנ֛וֹ פִּֽינְחָ֥ס בְּנ֖וֹ אֲבִישׁ֥וּעַ בְּנֽוֹ ׃ Lematy: וְאֵ֖לֶּה (428); בְּנֵ֣י (1121); אַהֲרֹ֑ן (175); אֶלְעָזָ֥ר (499); בְּנ֛וֹ (1121); פִּֽינְחָ֥ס (6372); בְּנ֖וֹ (1121); אֲבִישׁ֥וּעַ (50); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.36",
+      "verseNumber": 36,
+      "text": "בֻּקִּ֥י בְנ֛וֹ עֻזִּ֥י בְנ֖וֹ זְרַֽחְיָ֥ה בְנֽוֹ ׃ Lematy: בֻּקִּ֥י (1231); בְנ֛וֹ (1121); עֻזִּ֥י (5813); בְנ֖וֹ (1121); זְרַֽחְיָ֥ה (2228); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.37",
+      "verseNumber": 37,
+      "text": "מְרָי֥וֹת בְּנ֛וֹ אֲמַרְיָ֥ה בְנ֖וֹ אֲחִיט֥וּב בְּנֽוֹ ׃ Lematy: מְרָי֥וֹת (4812); בְּנ֛וֹ (1121); אֲמַרְיָ֥ה (568); בְנ֖וֹ (1121); אֲחִיט֥וּב (285); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.38",
+      "verseNumber": 38,
+      "text": "צָד֥וֹק בְּנ֖וֹ אֲחִימַ֥עַץ בְּנֽוֹ ׃ Lematy: צָד֥וֹק (6659); בְּנ֖וֹ (1121); אֲחִימַ֥עַץ (290); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.6.39",
+      "verseNumber": 39,
+      "text": "וְאֵ֨לֶּה֙ מוֹשְׁבוֹתָ֔ם לְטִירוֹתָ֖ם בִּגְבוּלָ֑ם לִבְנֵ֤י אַהֲרֹן֙ לְמִשְׁפַּחַ֣ת הַקְּהָתִ֔י כִּ֥י לָהֶ֖ם הָיָ֥ה הַגּוֹרָֽל ׃ Lematy: וְאֵ֨לֶּה֙ (428); מוֹשְׁבוֹתָ֔ם (4186); לְטִירוֹתָ֖ם (2918); בִּגְבוּלָ֑ם (1366); לִבְנֵ֤י (1121); אַהֲרֹן֙ (175); לְמִשְׁפַּחַ֣ת (4940); הַקְּהָתִ֔י (6956); כִּ֥י (3588); לָהֶ֖ם (l); הָיָ֥ה (1961); הַגּוֹרָֽל (1486)."
+    },
+    {
+      "id": "orig.1CH.6.40",
+      "verseNumber": 40,
+      "text": "וַֽיִּתְּנ֥וּ לָהֶ֛ם אֶת־ חֶבְר֖וֹן בְּאֶ֣רֶץ יְהוּדָ֑ה וְאֶת־ מִגְרָשֶׁ֖יהָ סְבִיבֹתֶֽיהָ ׃ Lematy: וַֽיִּתְּנ֥וּ (5414); לָהֶ֛ם (l); אֶת (853); חֶבְר֖וֹן (2275); בְּאֶ֣רֶץ (776); יְהוּדָ֑ה (3063); וְאֶת (853); מִגְרָשֶׁ֖יהָ (4054); סְבִיבֹתֶֽיהָ (5439)."
+    },
+    {
+      "id": "orig.1CH.6.41",
+      "verseNumber": 41,
+      "text": "וְאֶת־ שְׂדֵ֥ה הָעִ֖יר וְאֶת־ חֲצֵרֶ֑יהָ נָתְנ֖וּ לְכָלֵ֥ב בֶּן־ יְפֻנֶּֽה ׃ Lematy: וְאֶת (853); שְׂדֵ֥ה (7704); הָעִ֖יר (5892); וְאֶת (853); חֲצֵרֶ֑יהָ (2691); נָתְנ֖וּ (5414); לְכָלֵ֥ב (3612); בֶּן (1121); יְפֻנֶּֽה (3312)."
+    },
+    {
+      "id": "orig.1CH.6.42",
+      "verseNumber": 42,
+      "text": "וְלִבְנֵ֣י אַהֲרֹ֗ן נָתְנוּ֙ אֶת־ עָרֵ֣י הַמִּקְלָ֔ט אֶת־ חֶבְר֥וֹן וְאֶת־ לִבְנָ֖ה וְאֶת־ מִגְרָשֶׁ֑יהָ וְאֶת־ יַתִּ֥ר וְאֶֽת־ אֶשְׁתְּמֹ֖עַ וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְלִבְנֵ֣י (1121); אַהֲרֹ֗ן (175); נָתְנוּ֙ (5414); אֶת (853); עָרֵ֣י (5892); הַמִּקְלָ֔ט (4733); אֶת (853); חֶבְר֥וֹן (2275); וְאֶת (853); לִבְנָ֖ה (3841); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); וְאֶת (853); יַתִּ֥ר (3492); וְאֶֽת (853); אֶשְׁתְּמֹ֖עַ (851); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.43",
+      "verseNumber": 43,
+      "text": "וְאֶת־ חִילֵז֙ וְאֶת־ מִגְרָשֶׁ֔יהָ אֶת־ דְּבִ֖יר וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); חִילֵז֙ (2432); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); אֶת (853); דְּבִ֖יר (1688); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.44",
+      "verseNumber": 44,
+      "text": "וְאֶת־ עָשָׁן֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); עָשָׁן֙ (6228); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); בֵּ֥ית (1053); שֶׁ֖מֶשׁ (1053); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.45",
+      "verseNumber": 45,
+      "text": "וּמִמַּטֵּ֣ה בִנְיָמִ֗ן אֶת־ גֶּ֤בַע וְאֶת־ מִגְרָשֶׁ֨יהָ֙ וְאֶת־ עָלֶ֣מֶת וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ עֲנָת֖וֹת וְאֶת־ מִגְרָשֶׁ֑יהָ כָּל־ עָרֵיהֶ֛ם שְׁלֹשׁ־ עֶשְׂרֵ֥ה עִ֖יר בְּמִשְׁפְּחוֹתֵיהֶֽם ׃ Lematy: וּמִמַּטֵּ֣ה (4294); בִנְיָמִ֗ן (1144); אֶת (853); גֶּ֤בַע (1387); וְאֶת (853); מִגְרָשֶׁ֨יהָ֙ (4054); וְאֶת (853); עָלֶ֣מֶת (5964); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); עֲנָת֖וֹת (6068); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); כָּל (3605); עָרֵיהֶ֛ם (5892); שְׁלֹשׁ (7969); עֶשְׂרֵ֥ה (6240); עִ֖יר (5892); בְּמִשְׁפְּחוֹתֵיהֶֽם (4940)."
+    },
+    {
+      "id": "orig.1CH.6.46",
+      "verseNumber": 46,
+      "text": "וְלִבְנֵ֨י קְהָ֜ת הַנּוֹתָרִ֗ים מִמִּשְׁפַּ֣חַת הַמַּטֶּ֡ה מִֽ֠מַּחֲצִית מַטֵּ֨ה חֲצִ֧י מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר ׃ Lematy: וְלִבְנֵ֨י (1121); קְהָ֜ת (6955); הַנּוֹתָרִ֗ים (3498); מִמִּשְׁפַּ֣חַת (4940); הַמַּטֶּ֡ה (4294); מִֽ֠מַּחֲצִית (4276); מַטֵּ֨ה (4294); חֲצִ֧י (2677); מְנַשֶּׁ֛ה (4519); בַּגּוֹרָ֖ל (1486); עָרִ֥ים (5892); עָֽשֶׂר (6235)."
+    },
+    {
+      "id": "orig.1CH.6.47",
+      "verseNumber": 47,
+      "text": "וְלִבְנֵ֨י גֵרְשׁ֜וֹם לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה יִ֠שָׂשכָר וּמִמַּטֵּ֨ה אָשֵׁ֜ר וּמִמַּטֵּ֣ה נַפְתָּלִ֗י וּמִמַּטֵּ֤ה מְנַשֶּׁה֙ בַּבָּשָׁ֔ן עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה ׃ Lematy: וְלִבְנֵ֨י (1121); גֵרְשׁ֜וֹם (1647); לְמִשְׁפְּחוֹתָ֗ם (4940); מִמַּטֵּ֣ה (4294); יִ֠שָׂשכָר (3485); וּמִמַּטֵּ֨ה (4294); אָשֵׁ֜ר (836); וּמִמַּטֵּ֣ה (4294); נַפְתָּלִ֗י (5321); וּמִמַּטֵּ֤ה (4294); מְנַשֶּׁה֙ (4519); בַּבָּשָׁ֔ן (1316); עָרִ֖ים (5892); שְׁלֹ֥שׁ (7969); עֶשְׂרֵֽה (6240)."
+    },
+    {
+      "id": "orig.1CH.6.48",
+      "verseNumber": 48,
+      "text": "לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה רְ֠אוּבֵן וּֽמִמַּטֵּה־ גָ֞ד וּמִמַּטֵּ֤ה זְבוּלֻן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה ׃ Lematy: לִבְנֵ֨י (1121); מְרָרִ֜י (4847); לְמִשְׁפְּחוֹתָ֗ם (4940); מִמַּטֵּ֣ה (4294); רְ֠אוּבֵן (7205); וּֽמִמַּטֵּה (4294); גָ֞ד (1410); וּמִמַּטֵּ֤ה (4294); זְבוּלֻן֙ (2074); בַּגּוֹרָ֔ל (1486); עָרִ֖ים (5892); שְׁתֵּ֥ים (8147); עֶשְׂרֵֽה (6240)."
+    },
+    {
+      "id": "orig.1CH.6.49",
+      "verseNumber": 49,
+      "text": "וַיִּתְּנ֥וּ בְנֵי־ יִשְׂרָאֵ֖ל לַלְוִיִּ֑ם אֶת־ הֶעָרִ֖ים וְאֶת־ מִגְרְשֵׁיהֶֽם ׃ Lematy: וַיִּתְּנ֥וּ (5414); בְנֵי (1121); יִשְׂרָאֵ֖ל (3478); לַלְוִיִּ֑ם (3881); אֶת (853); הֶעָרִ֖ים (5892); וְאֶת (853); מִגְרְשֵׁיהֶֽם (4054)."
+    },
+    {
+      "id": "orig.1CH.6.50",
+      "verseNumber": 50,
+      "text": "וַיִּתְּנ֣וּ בַגּוֹרָ֗ל מִמַּטֵּ֤ה בְנֵי־ יְהוּדָה֙ וּמִמַּטֵּ֣ה בְנֵי־ שִׁמְע֔וֹן וּמִמַּטֵּ֖ה בְּנֵ֣י בִנְיָמִ֑ן אֵ֚ת הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־ יִקְרְא֥וּ אֶתְהֶ֖ם בְּשֵׁמֽוֹת ׃ Lematy: וַיִּתְּנ֣וּ (5414); בַגּוֹרָ֗ל (1486); מִמַּטֵּ֤ה (4294); בְנֵי (1121); יְהוּדָה֙ (3063); וּמִמַּטֵּ֣ה (4294); בְנֵי (1121); שִׁמְע֔וֹן (8095); וּמִמַּטֵּ֖ה (4294); בְּנֵ֣י (1121); בִנְיָמִ֑ן (1144); אֵ֚ת (853); הֶעָרִ֣ים (5892); הָאֵ֔לֶּה (428); אֲשֶׁר (834); יִקְרְא֥וּ (7121); אֶתְהֶ֖ם (853); בְּשֵׁמֽוֹת (8034)."
+    },
+    {
+      "id": "orig.1CH.6.51",
+      "verseNumber": 51,
+      "text": "וּמִֽמִּשְׁפְּח֖וֹת בְּנֵ֣י קְהָ֑ת וַיְהִי֙ עָרֵ֣י גְבוּלָ֔ם מִמַּטֵּ֖ה אֶפְרָֽיִם ׃ Lematy: וּמִֽמִּשְׁפְּח֖וֹת (4940); בְּנֵ֣י (1121); קְהָ֑ת (6955); וַיְהִי֙ (1961); עָרֵ֣י (5892); גְבוּלָ֔ם (1366); מִמַּטֵּ֖ה (4294); אֶפְרָֽיִם (669)."
+    },
+    {
+      "id": "orig.1CH.6.52",
+      "verseNumber": 52,
+      "text": "וַיִּתְּנ֨וּ לָהֶ֜ם אֶת־ עָרֵ֧י הַמִּקְלָ֛ט אֶת־ שְׁכֶ֥ם וְאֶת־ מִגְרָשֶׁ֖יהָ בְּהַ֣ר אֶפְרָ֑יִם וְאֶת־ גֶּ֖זֶר וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וַיִּתְּנ֨וּ (5414); לָהֶ֜ם (l); אֶת (853); עָרֵ֧י (5892); הַמִּקְלָ֛ט (4733); אֶת (853); שְׁכֶ֥ם (7927); וְאֶת (853); מִגְרָשֶׁ֖יהָ (4054); בְּהַ֣ר (2022); אֶפְרָ֑יִם (669); וְאֶת (853); גֶּ֖זֶר (1507); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.53",
+      "verseNumber": 53,
+      "text": "וְאֶֽת־ יָקְמְעָם֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ בֵּ֥ית חוֹר֖וֹן וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶֽת (853); יָקְמְעָם֙ (3361); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); בֵּ֥ית (1032); חוֹר֖וֹן (1032); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.54",
+      "verseNumber": 54,
+      "text": "וְאֶת־ אַיָּלוֹן֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ גַּת־ רִמּ֖וֹן וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); אַיָּלוֹן֙ (357); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); גַּת (1667); רִמּ֖וֹן (1667); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.55",
+      "verseNumber": 55,
+      "text": "וּמִֽמַּחֲצִית֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־ עָנֵר֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ בִּלְעָ֖ם וְאֶת־ מִגְרָשֶׁ֑יהָ לְמִשְׁפַּ֥חַת לִבְנֵי־ קְהָ֖ת הַנּוֹתָרִֽים ׃ Lematy: וּמִֽמַּחֲצִית֙ (4276); מַטֵּ֣ה (4294); מְנַשֶּׁ֔ה (4519); אֶת (853); עָנֵר֙ (6063); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); בִּלְעָ֖ם (1109); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); לְמִשְׁפַּ֥חַת (4940); לִבְנֵי (1121); קְהָ֖ת (6955); הַנּוֹתָרִֽים (3498)."
+    },
+    {
+      "id": "orig.1CH.6.56",
+      "verseNumber": 56,
+      "text": "לִבְנֵי֮ גֵּרְשׁוֹם֒ מִמִּשְׁפַּ֗חַת חֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־ גּוֹלָ֥ן בַּבָּשָׁ֖ן וְאֶת־ מִגְרָשֶׁ֑יהָ וְאֶת־ עַשְׁתָּר֖וֹת וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: לִבְנֵי֮ (1121); גֵּרְשׁוֹם֒ (1647); מִמִּשְׁפַּ֗חַת (4940); חֲצִי֙ (2677); מַטֵּ֣ה (4294); מְנַשֶּׁ֔ה (4519); אֶת (853); גּוֹלָ֥ן (1474); בַּבָּשָׁ֖ן (1316); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); וְאֶת (853); עַשְׁתָּר֖וֹת (6252); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.57",
+      "verseNumber": 57,
+      "text": "וּמִמַּטֵּ֣ה יִשָׂשכָ֔ר אֶת־ קֶ֖דֶשׁ וְאֶת־ מִגְרָשֶׁ֑יהָ אֶת־ דָּבְרַ֖ת וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וּמִמַּטֵּ֣ה (4294); יִשָׂשכָ֔ר (3485); אֶת (853); קֶ֖דֶשׁ (6943); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); אֶת (853); דָּבְרַ֖ת (1705); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.58",
+      "verseNumber": 58,
+      "text": "וְאֶת־ רָאמוֹת֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ עָנֵ֖ם וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); רָאמוֹת֙ (7216); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); עָנֵ֖ם (6046); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.59",
+      "verseNumber": 59,
+      "text": "וּמִמַּטֵּ֣ה אָשֵׁ֔ר אֶת־ מָשָׁ֖ל וְאֶת־ מִגְרָשֶׁ֑יהָ וְאֶת־ עַבְדּ֖וֹן וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וּמִמַּטֵּ֣ה (4294); אָשֵׁ֔ר (836); אֶת (853); מָשָׁ֖ל (4913); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); וְאֶת (853); עַבְדּ֖וֹן (5658); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.60",
+      "verseNumber": 60,
+      "text": "וְאֶת־ חוּקֹק֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ רְחֹ֖ב וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); חוּקֹק֙ (2712); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); רְחֹ֖ב (7340); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.61",
+      "verseNumber": 61,
+      "text": "וּמִמַּטֵּ֣ה נַפְתָּלִ֗י אֶת־ קֶ֤דֶשׁ בַּגָּלִיל֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ חַמּ֖וֹן וְאֶת־ מִגְרָשֶׁ֑יהָ וְאֶת־ קִרְיָתַ֖יִם וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וּמִמַּטֵּ֣ה (4294); נַפְתָּלִ֗י (5321); אֶת (853); קֶ֤דֶשׁ (6943); בַּגָּלִיל֙ (1551); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); חַמּ֖וֹן (2540); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); וְאֶת (853); קִרְיָתַ֖יִם (7156); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.62",
+      "verseNumber": 62,
+      "text": "לִבְנֵ֣י מְרָרִי֮ הַנּוֹתָרִים֒ מִמַּטֵּ֣ה זְבוּלֻ֔ן אֶת־ רִמּוֹנ֖וֹ וְאֶת־ מִגְרָשֶׁ֑יהָ אֶת־ תָּב֖וֹר וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: לִבְנֵ֣י (1121); מְרָרִי֮ (4847); הַנּוֹתָרִים֒ (3498); מִמַּטֵּ֣ה (4294); זְבוּלֻ֔ן (2074); אֶת (853); רִמּוֹנ֖וֹ (7417); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); אֶת (853); תָּב֖וֹר (8396); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.63",
+      "verseNumber": 63,
+      "text": "וּמֵעֵ֜בֶר לְיַרְדֵּ֣ן יְרֵחוֹ֮ לְמִזְרַ֣ח הַיַּרְדֵּן֒ מִמַּטֵּ֣ה רְאוּבֵ֔ן אֶת־ בֶּ֥צֶר בַּמִּדְבָּ֖ר וְאֶת־ מִגְרָשֶׁ֑יהָ וְאֶת־ יַ֖הְצָה וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וּמֵעֵ֜בֶר (5676); לְיַרְדֵּ֣ן (3383); יְרֵחוֹ֮ (3405); לְמִזְרַ֣ח (4217); הַיַּרְדֵּן֒ (3383); מִמַּטֵּ֣ה (4294); רְאוּבֵ֔ן (7205); אֶת (853); בֶּ֥צֶר (1221); בַּמִּדְבָּ֖ר (4057); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); וְאֶת (853); יַ֖הְצָה (3096); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.64",
+      "verseNumber": 64,
+      "text": "וְאֶת־ קְדֵמוֹת֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ מֵיפַ֖עַת וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); קְדֵמוֹת֙ (6932); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); מֵיפַ֖עַת (4158); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.65",
+      "verseNumber": 65,
+      "text": "וּמִ֨מַּטֵּה־ גָ֔ד אֶת־ רָאמ֥וֹת בַּגִּלְעָ֖ד וְאֶת־ מִגְרָשֶׁ֑יהָ וְאֶֽת־ מַחֲנַ֖יִם וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וּמִ֨מַּטֵּה (4294); גָ֔ד (1410); אֶת (853); רָאמ֥וֹת (7216); בַּגִּלְעָ֖ד (1568); וְאֶת (853); מִגְרָשֶׁ֑יהָ (4054); וְאֶֽת (853); מַחֲנַ֖יִם (4266); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    },
+    {
+      "id": "orig.1CH.6.66",
+      "verseNumber": 66,
+      "text": "וְאֶת־ חֶשְׁבּוֹן֙ וְאֶת־ מִגְרָשֶׁ֔יהָ וְאֶת־ יַעְזֵ֖יר וְאֶת־ מִגְרָשֶֽׁיהָ ׃ Lematy: וְאֶת (853); חֶשְׁבּוֹן֙ (2809); וְאֶת (853); מִגְרָשֶׁ֔יהָ (4054); וְאֶת (853); יַעְזֵ֖יר (3270); וְאֶת (853); מִגְרָשֶֽׁיהָ (4054)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.6",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Lewi: Gerszom, Kehat i Merari → synowie Gerszoma, Kehata i Merariego → rodziny Lewiego według ojców → linia Gerszoma → linia Kehata aż do synów Samuela → linia Merariego → śpiewacy ustanowieni przez Dawida od spoczynku Arki → służba przed przybytkiem namiotu spotkania → Heman i jego rodowód → Asaf po prawej stronie i jego rodowód → Etan z Merariego po lewej stronie i jego rodowód → Lewici przeznaczeni do służby przybytku → Aaron i synowie przy ołtarzach, Miejscu Najświętszym i przebłaganiu → synowie Aarona → siedziby, los i Hebron → pole miasta dla Kaleba → miasta ucieczki synów Aarona aż do trzynastu miast → dziesięć miast Kehata, trzynaście Gerszoma, dwanaście Merariego → miasta dane Lewitom losem → miasta Kehata z Efraima i połowy Manassesa → miasta Gerszoma z Manassesa, Issachara, Aszera i Naftalego → miasta Merariego z Zebulona, Rubena i Gada aż do Jazera.\n- בְּנֵי לֵוִי גֵּרְשֹׁם קְהָת וּמְרָרִי ׃ (werset pierwszy) oddano „Synowie Lewiego: Gerszom, Kehat i Merari.” — karta decyzji.\n- וְאֵלֶּה שְׁמוֹת בְּנֵי־ גֵרְשׁוֹם לִבְנִי וְשִׁמְעִי ׃ (werset drugi) oddano „A oto imiona synów Gerszoma: Libni i Szimei.” — karta decyzji.\n- וּבְנֵי קְהָת עַמְרָם וְיִצְהָר וְחֶבְרוֹן וְעֻזִּיאֵל ׃ (werset trzeci) oddano „Synowie Kehata: Amram, Jishar, Hebron i Uzziel.” — karta decyzji.\n- בְּנֵי מְרָרִי מַחְלִי וּמֻשִׁי וְאֵלֶּה מִשְׁפְּחוֹת הַלֵּוִי לַאֲבוֹתֵיהֶם ׃ (werset czwarty) oddano „Synowie Merariego: Machli i Muszi. A oto rodziny Lewiego według swoich ojców:” — karta decyzji.\n- לְגֵרְשׁוֹם לִבְנִי בְנוֹ יַחַת בְּנוֹ זִמָּה בְנוֹ ׃ (werset piąty) oddano „Gerszom: Libni, jego syn; Jachat, jego syn; Zimma, jego syn;” — karta decyzji.\n- יוֹאָח בְּנוֹ עִדּוֹ בְנוֹ זֶרַח בְּנוֹ יְאָתְרַי בְּנוֹ ׃ (werset szósty) oddano „Joach, jego syn; Iddo, jego syn; Zerach, jego syn; Jeatraj, jego syn.” — karta decyzji.\n- בְּנֵי קְהָת עַמִּינָדָב בְּנוֹ קֹרַח בְּנוֹ אַסִּיר בְּנוֹ ׃ (werset siódmy) oddano „Synowie Kehata: Amminadab, jego syn; Korach, jego syn; Assir, jego syn;” — karta decyzji.\n- אֶלְקָנָה בְנוֹ וְאֶבְיָסָף בְּנוֹ וְאַסִּיר בְּנוֹ ׃ (werset ósmy) oddano „Elkana, jego syn; Ebjasaf, jego syn; Assir, jego syn;” — karta decyzji.\n- תַּחַת בְּנוֹ אוּרִיאֵל בְּנוֹ עֻזִּיָּה בְנוֹ וְשָׁאוּל בְּנוֹ ׃ (werset dziewiąty) oddano „Tachat, jego syn; Uriel, jego syn; Uzzijjasz, jego syn; Saul, jego syn.” — karta decyzji.\n- וּבְנֵי אֶלְקָנָה עֲמָשַׂי וַאֲחִימוֹת ׃ (werset dziesiąty) oddano „Synowie Elkany: Amasaj i Achimot.” — karta decyzji.\n- Ketiw/qere w wersecie jedenasty: ketiw בנו, qere בְּנֵי֙ („synowie”); Przekład za qere — karta decyzji.\n- אֶלְקָנָה בנו אֶלְקָנָה צוֹפַי בְּנוֹ וְנַחַת בְּנוֹ ׃ (werset jedenasty) oddano „Elkana; synowie Elkany: Sofaj, jego syn, i Nachat, jego syn;” — karta decyzji. Składnia אֶלְקָנָה בְּנֵי אֶלְקָנָה za qere jest eliptyczna; Przekład niczego nie dopisuje — karta decyzji.\n- אֱלִיאָב בְּנוֹ יְרֹחָם בְּנוֹ אֶלְקָנָה בְנוֹ ׃ (werset dwunasty) oddano „Eliab, jego syn; Jerocham, jego syn; Elkana, jego syn.” — karta decyzji.\n- וּבְנֵי שְׁמוּאֵל הַבְּכֹר וַשְׁנִי וַאֲבִיָּה ׃ (werset trzynasty) oddano „Synowie Samuela: pierworodny Waszni i Abijja.” — karta decyzji. וַשְׁנִי może być imieniem Waszni albo wyrazem „i drugi”; Przekład za zapisem imienia — karta decyzji.\n- בְּנֵי מְרָרִי מַחְלִי לִבְנִי בְנוֹ שִׁמְעִי בְנוֹ עֻזָּה בְנוֹ ׃ (werset czternasty) oddano „Synowie Merariego: Machli; Libni, jego syn; Szimei, jego syn; Uzza, jego syn;” — karta decyzji.\n- שִׁמְעָא בְנוֹ חַגִּיָּה בְנוֹ עֲשָׂיָה בְנוֹ ׃ (werset piętnasty) oddano „Szimea, jego syn; Chaggijjasz, jego syn; Asajjasz, jego syn.” — karta decyzji.\n- וְאֵלֶּה אֲשֶׁר הֶעֱמִיד דָּוִיד עַל־ יְדֵי־ שִׁיר בֵּית יְהוָה מִמְּנוֹחַ הָאָרוֹן ׃ (werset szesnasty) oddano „A oto ci, których Dawid ustanowił nad śpiewem w domu PANA, odkąd Arka znalazła spoczynek.” — karta decyzji.\n- וַיִּהְיוּ מְשָׁרְתִים לִפְנֵי מִשְׁכַּן אֹהֶל־ מוֹעֵד בַּשִּׁיר עַד־ בְּנוֹת שְׁלֹמֹה אֶת־ בֵּית יְהוָה בִּירוּשָׁלִָם וַיַּעַמְדוּ כְמִשְׁפָּטָם עַל־ עֲבוֹדָתָם ׃ (werset siedemnasty) oddano „Służyli śpiewem przed przybytkiem namiotu spotkania, aż Salomon zbudował dom PANA w Jerozolimie; i stawali według swojego porządku przy swojej służbie.” — karta decyzji.\n- וְאֵלֶּה הָעֹמְדִים וּבְנֵיהֶם מִבְּנֵי הַקְּהָתִי הֵימָן הַמְשׁוֹרֵר בֶּן־ יוֹאֵל בֶּן־ שְׁמוּאֵל ׃ (werset osiemnasty) oddano „A oto ci, którzy stawali, i ich synowie: z synów Kehatytów Heman, śpiewak, syn Joela, syna Samuela,” — karta decyzji.\n- בֶּן־ אֶלְקָנָה בֶּן־ יְרֹחָם בֶּן־ אֱלִיאֵל בֶּן־ תּוֹחַ ׃ (werset dziewiętnasty) oddano „syna Elkany, syna Jerochama, syna Eliela, syna Toacha,” — karta decyzji.\n- Ketiw/qere w wersecie dwudziesty: ketiw ציף, qere צוּף֙ („Cufa”); Przekład za qere — karta decyzji.\n- בֶּן־ ציף בֶּן־ אֶלְקָנָה בֶּן־ מַחַת בֶּן־ עֲמָשָׂי ׃ (werset dwudziesty) oddano „syna Cufa, syna Elkany, syna Machata, syna Amasaja,” — karta decyzji.\n- בֶּן־ אֶלְקָנָה בֶּן־ יוֹאֵל בֶּן־ עֲזַרְיָה בֶּן־ צְפַנְיָה ׃ (werset dwudziesty pierwszy) oddano „syna Elkany, syna Joela, syna Azariasza, syna Cefaniasza,” — karta decyzji.\n- בֶּן־ תַּחַת בֶּן־ אַסִּיר בֶּן־ אֶבְיָסָף בֶּן־ קֹרַח ׃ (werset dwudziesty drugi) oddano „syna Tachata, syna Assira, syna Ebjasafa, syna Koracha,” — karta decyzji.\n- בֶּן־ יִצְהָר בֶּן־ קְהָת בֶּן־ לֵוִי בֶּן־ יִשְׂרָאֵל ׃ (werset dwudziesty trzeci) oddano „syna Jishara, syna Kehata, syna Lewiego, syna Izraela.” — karta decyzji.\n- וְאָחִיו אָסָף הָעֹמֵד עַל־ יְמִינוֹ אָסָף בֶּן־ בֶּרֶכְיָהוּ בֶּן־ שִׁמְעָא ׃ (werset dwudziesty czwarty) oddano „A jego brat Asaf, który stawał po jego prawej stronie: Asaf, syn Berekiasza, syna Szimei,” — karta decyzji.\n- בֶּן־ מִיכָאֵל בֶּן־ בַּעֲשֵׂיָה בֶּן־ מַלְכִּיָּה ׃ (werset dwudziesty piąty) oddano „syna Michaela, syna Baasejasza, syna Malkijjasza,” — karta decyzji.\n- בֶּן־ אֶתְנִי בֶן־ זֶרַח בֶּן־ עֲדָיָה ׃ (werset dwudziesty szósty) oddano „syna Etniego, syna Zeracha, syna Adajjasza,” — karta decyzji.\n- בֶּן־ אֵיתָן בֶּן־ זִמָּה בֶּן־ שִׁמְעִי ׃ (werset dwudziesty siódmy) oddano „syna Etana, syna Zimmy, syna Szimeiego,” — karta decyzji.\n- בֶּן־ יַחַת בֶּן־ גֵּרְשֹׁם בֶּן־ לֵוִי ׃ (werset dwudziesty ósmy) oddano „syna Jachata, syna Gerszoma, syna Lewiego.” — karta decyzji.\n- וּבְנֵי מְרָרִי אֲחֵיהֶם עַל־ הַשְּׂמֹאול אֵיתָן בֶּן־ קִישִׁי בֶּן־ עַבְדִּי בֶּן־ מַלּוּךְ ׃ (werset dwudziesty dziewiąty) oddano „Synowie Merariego, ich bracia, po lewej stronie: Etan, syn Kisziego, syna Abdiego, syna Mallucha,” — karta decyzji.\n- בֶּן־ חֲשַׁבְיָה בֶן־ אֲמַצְיָה בֶּן־ חִלְקִיָּה ׃ (werset trzydziesty) oddano „syna Chaszabiasza, syna Amacjasza, syna Chilkijjasza,” — karta decyzji.\n- בֶּן־ אַמְצִי בֶן־ בָּנִי בֶּן־ שָׁמֶר ׃ (werset trzydziesty pierwszy) oddano „syna Amciego, syna Baniego, syna Szamera,” — karta decyzji.\n- בֶּן־ מַחְלִי בֶּן־ מוּשִׁי בֶּן־ מְרָרִי בֶּן־ לֵוִי ׃ (werset trzydziesty drugi) oddano „syna Machliego, syna Musziego, syna Merariego, syna Lewiego.” — karta decyzji.\n- וַאֲחֵיהֶם הַלְוִיִּם נְתוּנִים לְכָל־ עֲבוֹדַת מִשְׁכַּן בֵּית הָאֱלֹהִים ׃ (werset trzydziesty trzeci) oddano „A ich bracia, Lewici, byli przeznaczeni do całej służby przybytku domu Bożego.” — karta decyzji.\n- וְאַהֲרֹן וּבָנָיו מַקְטִירִים עַל־ מִזְבַּח הָעוֹלָה וְעַל־ מִזְבַּח הַקְּטֹרֶת לְכֹל מְלֶאכֶת קֹדֶשׁ הַקֳּדָשִׁים וּלְכַפֵּר עַל־ יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה מֹשֶׁה עֶבֶד הָאֱלֹהִים ׃ (werset trzydziesty czwarty) oddano „Aaron zaś i jego synowie palili ofiary na ołtarzu całopalenia i na ołtarzu kadzidła, do całej pracy Miejsca Najświętszego i do dokonywania przebłagania za Izraela, według wszystkiego, co nakazał Mojżesz, sługa Boży.” — karta decyzji.\n- וְאֵלֶּה בְּנֵי אַהֲרֹן אֶלְעָזָר בְּנוֹ פִּינְחָס בְּנוֹ אֲבִישׁוּעַ בְּנוֹ ׃ (werset trzydziesty piąty) oddano „A oto synowie Aarona: Eleazar, jego syn; Pinechas, jego syn; Abiszua, jego syn;” — karta decyzji.\n- בֻּקִּי בְנוֹ עֻזִּי בְנוֹ זְרַחְיָה בְנוֹ ׃ (werset trzydziesty szósty) oddano „Bukki, jego syn; Uzzi, jego syn; Zerachiasz, jego syn;” — karta decyzji.\n- מְרָיוֹת בְּנוֹ אֲמַרְיָה בְנוֹ אֲחִיטוּב בְּנוֹ ׃ (werset trzydziesty siódmy) oddano „Merajot, jego syn; Amariasz, jego syn; Achitub, jego syn;” — karta decyzji.\n- צָדוֹק בְּנוֹ אֲחִימַעַץ בְּנוֹ ׃ (werset trzydziesty ósmy) oddano „Sadok, jego syn; Achimaac, jego syn.” — karta decyzji.\n- וְאֵלֶּה מוֹשְׁבוֹתָם לְטִירוֹתָם בִּגְבוּלָם לִבְנֵי אַהֲרֹן לְמִשְׁפַּחַת הַקְּהָתִי כִּי לָהֶם הָיָה הַגּוֹרָל ׃ (werset trzydziesty dziewiąty) oddano „A oto ich siedziby według ich obozów w ich obszarze: synom Aarona z rodziny Kehatytów — bo im przypadł los —” — karta decyzji.\n- וַיִּתְּנוּ לָהֶם אֶת־ חֶבְרוֹן בְּאֶרֶץ יְהוּדָה וְאֶת־ מִגְרָשֶׁיהָ סְבִיבֹתֶיהָ ׃ (werset czterdziesty) oddano „dali Hebron w ziemi Judy i jego pastwiska dokoła niego.” — karta decyzji.\n- וְאֶת־ שְׂדֵה הָעִיר וְאֶת־ חֲצֵרֶיהָ נָתְנוּ לְכָלֵב בֶּן־ יְפֻנֶּה ׃ (werset czterdziesty pierwszy) oddano „Pole miasta zaś i jego wioski dali Kalebowi, synowi Jefunnego.” — karta decyzji.\n- וְלִבְנֵי אַהֲרֹן נָתְנוּ אֶת־ עָרֵי הַמִּקְלָט אֶת־ חֶבְרוֹן וְאֶת־ לִבְנָה וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ יַתִּר וְאֶת־ אֶשְׁתְּמֹעַ וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset czterdziesty drugi) oddano „Synom Aarona dali miasta ucieczki: Hebron i jego pastwiska, Libnę i jej pastwiska, Jattir i Esztemoe i jego pastwiska,” — karta decyzji.\n- וְאֶת־ חִילֵז וְאֶת־ מִגְרָשֶׁיהָ אֶת־ דְּבִיר וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset czterdziesty trzeci) oddano „Chilez i jego pastwiska, Debir i jego pastwiska,” — karta decyzji.\n- וְאֶת־ עָשָׁן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ בֵּית שֶׁמֶשׁ וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset czterdziesty czwarty) oddano „Aszan i jego pastwiska, Bet-Szemesz i jego pastwiska.” — karta decyzji.\n- וּמִמַּטֵּה בִנְיָמִן אֶת־ גֶּבַע וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עָלֶמֶת וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עֲנָתוֹת וְאֶת־ מִגְרָשֶׁיהָ כָּל־ עָרֵיהֶם שְׁלֹשׁ־ עֶשְׂרֵה עִיר בְּמִשְׁפְּחוֹתֵיהֶם ׃ (werset czterdziesty piąty) oddano „Z pokolenia Beniamina: Gebę i jej pastwiska, Alemet i jego pastwiska oraz Anatot i jego pastwiska. Wszystkich ich miast było trzynaście według ich rodzin.” — karta decyzji.\n- וְלִבְנֵי קְהָת הַנּוֹתָרִים מִמִּשְׁפַּחַת הַמַּטֶּה מִמַּחֲצִית מַטֵּה חֲצִי מְנַשֶּׁה בַּגּוֹרָל עָרִים עָשֶׂר ׃ (werset czterdziesty szósty) oddano „A pozostałym synom Kehata, z rodziny pokolenia, z połowy pokolenia połowy Manassesa, losem dziesięć miast.” — karta decyzji. Składnia מִמַּחֲצִית מַטֵּה חֲצִי מְנַשֶּׁה jest eliptyczna; Przekład trzyma się zapisu dosłownego — karta decyzji.\n- וְלִבְנֵי גֵרְשׁוֹם לְמִשְׁפְּחוֹתָם מִמַּטֵּה יִשָׂשכָר וּמִמַּטֵּה אָשֵׁר וּמִמַּטֵּה נַפְתָּלִי וּמִמַּטֵּה מְנַשֶּׁה בַּבָּשָׁן עָרִים שְׁלֹשׁ עֶשְׂרֵה ׃ (werset czterdziesty siódmy) oddano „Synom Gerszoma według ich rodzin z pokolenia Issachara, z pokolenia Aszera, z pokolenia Naftalego i z pokolenia Manassesa w Baszanie: trzynaście miast.” — karta decyzji.\n- לִבְנֵי מְרָרִי לְמִשְׁפְּחוֹתָם מִמַּטֵּה רְאוּבֵן וּמִמַּטֵּה־ גָד וּמִמַּטֵּה זְבוּלֻן בַּגּוֹרָל עָרִים שְׁתֵּים עֶשְׂרֵה ׃ (werset czterdziesty ósmy) oddano „Synom Merariego według ich rodzin z pokolenia Rubena, z pokolenia Gada i z pokolenia Zebulona losem dwanaście miast.” — karta decyzji.\n- וַיִּתְּנוּ בְנֵי־ יִשְׂרָאֵל לַלְוִיִּם אֶת־ הֶעָרִים וְאֶת־ מִגְרְשֵׁיהֶם ׃ (werset czterdziesty dziewiąty) oddano „Synowie Izraela dali Lewitom te miasta i ich pastwiska.” — karta decyzji.\n- וַיִּתְּנוּ בַגּוֹרָל מִמַּטֵּה בְנֵי־ יְהוּדָה וּמִמַּטֵּה בְנֵי־ שִׁמְעוֹן וּמִמַּטֵּה בְּנֵי בִנְיָמִן אֵת הֶעָרִים הָאֵלֶּה אֲשֶׁר־ יִקְרְאוּ אֶתְהֶם בְּשֵׁמוֹת ׃ (werset pięćdziesiąty) oddano „Dali losem z pokolenia synów Judy, z pokolenia synów Symeona i z pokolenia synów Beniamina te miasta, które nazwali imionami.” — karta decyzji.\n- וּמִמִּשְׁפְּחוֹת בְּנֵי קְהָת וַיְהִי עָרֵי גְבוּלָם מִמַּטֵּה אֶפְרָיִם ׃ (werset pięćdziesiąty pierwszy) oddano „Z rodzin synów Kehata miasta ich obszaru były z pokolenia Efraima.” — karta decyzji.\n- וַיִּתְּנוּ לָהֶם אֶת־ עָרֵי הַמִּקְלָט אֶת־ שְׁכֶם וְאֶת־ מִגְרָשֶׁיהָ בְּהַר אֶפְרָיִם וְאֶת־ גֶּזֶר וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty drugi) oddano „Dali im miasta ucieczki: Sychem i jego pastwiska w górach Efraima, Gezer i jego pastwiska,” — karta decyzji.\n- וְאֶת־ יָקְמְעָם וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ בֵּית חוֹרוֹן וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty trzeci) oddano „Jokmeam i jego pastwiska, Bet-Choron i jego pastwiska,” — karta decyzji.\n- וְאֶת־ אַיָּלוֹן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ גַּת־ רִמּוֹן וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty czwarty) oddano „Ajjalon i jego pastwiska oraz Gat-Rimmon i jego pastwiska.” — karta decyzji.\n- וּמִמַּחֲצִית מַטֵּה מְנַשֶּׁה אֶת־ עָנֵר וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ בִּלְעָם וְאֶת־ מִגְרָשֶׁיהָ לְמִשְׁפַּחַת לִבְנֵי־ קְהָת הַנּוֹתָרִים ׃ (werset pięćdziesiąty piąty) oddano „Z połowy pokolenia Manassesa: Aner i jego pastwiska oraz Bileam i jego pastwiska, dla rodziny pozostałych synów Kehata.” — karta decyzji.\n- לִבְנֵי גֵּרְשׁוֹם מִמִּשְׁפַּחַת חֲצִי מַטֵּה מְנַשֶּׁה אֶת־ גּוֹלָן בַּבָּשָׁן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עַשְׁתָּרוֹת וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty szósty) oddano „Synom Gerszoma z rodziny połowy pokolenia Manassesa: Golan w Baszanie i jego pastwiska oraz Asztarot i jego pastwiska.” — karta decyzji.\n- וּמִמַּטֵּה יִשָׂשכָר אֶת־ קֶדֶשׁ וְאֶת־ מִגְרָשֶׁיהָ אֶת־ דָּבְרַת וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty siódmy) oddano „Z pokolenia Issachara: Kedesz i jego pastwiska, Dabrat i jego pastwiska,” — karta decyzji.\n- וְאֶת־ רָאמוֹת וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עָנֵם וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty ósmy) oddano „Ramot i jego pastwiska oraz Anem i jego pastwiska.” — karta decyzji.\n- וּמִמַּטֵּה אָשֵׁר אֶת־ מָשָׁל וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עַבְדּוֹן וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset pięćdziesiąty dziewiąty) oddano „Z pokolenia Aszera: Maszal i jego pastwiska, Abdon i jego pastwiska,” — karta decyzji.\n- וְאֶת־ חוּקֹק וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ רְחֹב וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty) oddano „Chukok i jego pastwiska oraz Rechob i jego pastwiska.” — karta decyzji.\n- וּמִמַּטֵּה נַפְתָּלִי אֶת־ קֶדֶשׁ בַּגָּלִיל וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ חַמּוֹן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ קִרְיָתַיִם וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty pierwszy) oddano „Z pokolenia Naftalego: Kedesz w Galilei i jego pastwiska, Chammon i jego pastwiska oraz Kirjataim i jego pastwiska.” — karta decyzji.\n- לִבְנֵי מְרָרִי הַנּוֹתָרִים מִמַּטֵּה זְבוּלֻן אֶת־ רִמּוֹנוֹ וְאֶת־ מִגְרָשֶׁיהָ אֶת־ תָּבוֹר וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty drugi) oddano „Pozostałym synom Merariego z pokolenia Zebulona: Rimmono i jego pastwiska oraz Tabor i jego pastwiska.” — karta decyzji.\n- וּמֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ לְמִזְרַח הַיַּרְדֵּן מִמַּטֵּה רְאוּבֵן אֶת־ בֶּצֶר בַּמִּדְבָּר וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ יַהְצָה וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty trzeci) oddano „Po drugiej stronie Jordanu koło Jerycha, na wschód od Jordanu, z pokolenia Rubena: Becer na pustyni i jego pastwiska, Jahcę i jej pastwiska,” — karta decyzji.\n- וְאֶת־ קְדֵמוֹת וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ מֵיפַעַת וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty czwarty) oddano „Kedemot i jego pastwiska oraz Mefaat i jego pastwiska.” — karta decyzji.\n- וּמִמַּטֵּה־ גָד אֶת־ רָאמוֹת בַּגִּלְעָד וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ מַחֲנַיִם וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty piąty) oddano „Z pokolenia Gada: Ramot w Gileadzie i jego pastwiska, Machanaim i jego pastwiska,” — karta decyzji.\n- וְאֶת־ חֶשְׁבּוֹן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ יַעְזֵיר וְאֶת־ מִגְרָשֶׁיהָ ׃ (werset sześćdziesiąty szósty) oddano „Cheszbon i jego pastwiska oraz Jazer i jego pastwiska.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Synowie Lewiego: Gerszom, Kehat i Merari. (werset pierwszy)\nPropozycja: „Synowie Lewiego: Gerszom, Kehat i Merari.” (rekomenduję). Alternatywa: „A synowie Lewiego: Gerszom, Kehat i Merari.”. Uzasadnienie: בְּנֵי לֵוִי גֵּרְשֹׁם קְהָת וּמְרָרִי ׃. Status: YELLOW.\n\n### YELLOW 2 — A oto imiona synów Gerszoma: Libni i… (werset drugi)\nPropozycja: „A oto imiona synów Gerszoma: Libni i Szimei.” (rekomenduję). Alternatywa: „Oto imiona synów Gerszoma: Libni i Szimei.”. Uzasadnienie: וְאֵלֶּה שְׁמוֹת בְּנֵי־ גֵרְשׁוֹם לִבְנִי וְשִׁמְעִי ׃. Status: YELLOW.\n\n### YELLOW 3 — Synowie Kehata: Amram, Jishar, Hebron i Uzziel. (werset trzeci)\nPropozycja: „Synowie Kehata: Amram, Jishar, Hebron i Uzziel.” (rekomenduję). Alternatywa: „A synowie Kehata: Amram, Jishar, Hebron i Uzziel.”. Uzasadnienie: וּבְנֵי קְהָת עַמְרָם וְיִצְהָר וְחֶבְרוֹן וְעֻזִּיאֵל ׃. Status: YELLOW.\n\n### YELLOW 4 — Synowie Merariego: Machli i Muszi. A oto… (werset czwarty)\nPropozycja: „Synowie Merariego: Machli i Muszi. A oto rodziny Lewiego według swoich ojców:” (rekomenduję). Alternatywa: „A synowie Merariego: Machli i Muszi. A oto rodziny Lewiego według swoich ojców:”. Uzasadnienie: בְּנֵי מְרָרִי מַחְלִי וּמֻשִׁי וְאֵלֶּה מִשְׁפְּחוֹת הַלֵּוִי לַאֲבוֹתֵיהֶם ׃. Status: YELLOW.\n\n### YELLOW 5 — Gerszom: Libni, jego syn; Jachat, jego syn… (werset piąty)\nPropozycja: „Gerszom: Libni, jego syn; Jachat, jego syn; Zimma, jego syn;” (rekomenduję). Alternatywa: „Gerszom: Libni, syn jego; Jachat, jego syn; Zimma, jego syn;”. Uzasadnienie: לְגֵרְשׁוֹם לִבְנִי בְנוֹ יַחַת בְּנוֹ זִמָּה בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 6 — Joach, jego syn; Iddo, jego syn; Zerach… (werset szósty)\nPropozycja: „Joach, jego syn; Iddo, jego syn; Zerach, jego syn; Jeatraj, jego syn.” (rekomenduję). Alternatywa: „Joach, syn jego; Iddo, jego syn; Zerach, jego syn; Jeatraj, jego syn.”. Uzasadnienie: יוֹאָח בְּנוֹ עִדּוֹ בְנוֹ זֶרַח בְּנוֹ יְאָתְרַי בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 7 — Synowie Kehata: Amminadab, jego syn; Korach, jego… (werset siódmy)\nPropozycja: „Synowie Kehata: Amminadab, jego syn; Korach, jego syn; Assir, jego syn;” (rekomenduję). Alternatywa: „A synowie Kehata: Amminadab, jego syn; Korach, jego syn; Assir, jego syn;”. Uzasadnienie: בְּנֵי קְהָת עַמִּינָדָב בְּנוֹ קֹרַח בְּנוֹ אַסִּיר בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 8 — Elkana, jego syn; Ebjasaf, jego syn; Assir… (werset ósmy)\nPropozycja: „Elkana, jego syn; Ebjasaf, jego syn; Assir, jego syn;” (rekomenduję). Alternatywa: „Elkana, syn jego; Ebjasaf, jego syn; Assir, jego syn;”. Uzasadnienie: אֶלְקָנָה בְנוֹ וְאֶבְיָסָף בְּנוֹ וְאַסִּיר בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 9 — Tachat, jego syn; Uriel, jego syn; Uzzijjasz… (werset dziewiąty)\nPropozycja: „Tachat, jego syn; Uriel, jego syn; Uzzijjasz, jego syn; Saul, jego syn.” (rekomenduję). Alternatywa: „Tachat, syn jego; Uriel, jego syn; Uzzijjasz, jego syn; Saul, jego syn.”. Uzasadnienie: תַּחַת בְּנוֹ אוּרִיאֵל בְּנוֹ עֻזִּיָּה בְנוֹ וְשָׁאוּל בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 10 — Synowie Elkany: Amasaj i Achimot. (werset dziesiąty)\nPropozycja: „Synowie Elkany: Amasaj i Achimot.” (rekomenduję). Alternatywa: „A synowie Elkany: Amasaj i Achimot.”. Uzasadnienie: וּבְנֵי אֶלְקָנָה עֲמָשַׂי וַאֲחִימוֹת ׃. Status: YELLOW.\n\n### YELLOW 11 — Ketiw/qere בנו / בְּנֵי֙ (werset jedenasty)\nPropozycja: za qere „synowie” (rekomenduję). Alternatywa: za ketiw בנו w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw בנו, qere בְּנֵי֙; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 12 — Elkana; synowie Elkany: Sofaj, jego syn, i… (werset jedenasty)\nPropozycja: „Elkana; synowie Elkany: Sofaj, jego syn, i Nachat, jego syn;” (rekomenduję). Alternatywa: „Elkana, jego syn; synowie Elkany: Sofaj, jego syn, i Nachat, jego syn;”. Uzasadnienie: אֶלְקָנָה בנו אֶלְקָנָה צוֹפַי בְּנוֹ וְנַחַת בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 13 — Eliab, jego syn; Jerocham, jego syn; Elkana… (werset dwunasty)\nPropozycja: „Eliab, jego syn; Jerocham, jego syn; Elkana, jego syn.” (rekomenduję). Alternatywa: „Eliab, syn jego; Jerocham, jego syn; Elkana, jego syn.”. Uzasadnienie: אֱלִיאָב בְּנוֹ יְרֹחָם בְּנוֹ אֶלְקָנָה בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 14 — Synowie Samuela: pierworodny Waszni i Abijja. (werset trzynasty)\nPropozycja: „Synowie Samuela: pierworodny Waszni i Abijja.” (rekomenduję). Alternatywa: „Synowie Samuela: pierworodny i drugi, Abijja.”. Uzasadnienie: וּבְנֵי שְׁמוּאֵל הַבְּכֹר וַשְׁנִי וַאֲבִיָּה ׃. Status: YELLOW.\n\n### YELLOW 15 — Synowie Merariego: Machli; Libni, jego syn; Szimei… (werset czternasty)\nPropozycja: „Synowie Merariego: Machli; Libni, jego syn; Szimei, jego syn; Uzza, jego syn;” (rekomenduję). Alternatywa: „A synowie Merariego: Machli; Libni, jego syn; Szimei, jego syn; Uzza, jego syn;”. Uzasadnienie: בְּנֵי מְרָרִי מַחְלִי לִבְנִי בְנוֹ שִׁמְעִי בְנוֹ עֻזָּה בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 16 — Szimea, jego syn; Chaggijjasz, jego syn; Asajjasz… (werset piętnasty)\nPropozycja: „Szimea, jego syn; Chaggijjasz, jego syn; Asajjasz, jego syn.” (rekomenduję). Alternatywa: „Szimea, syn jego; Chaggijjasz, jego syn; Asajjasz, jego syn.”. Uzasadnienie: שִׁמְעָא בְנוֹ חַגִּיָּה בְנוֹ עֲשָׂיָה בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 17 — A oto ci, których Dawid ustanowił nad… (werset szesnasty)\nPropozycja: „A oto ci, których Dawid ustanowił nad śpiewem w domu PANA, odkąd Arka znalazła spoczynek.” (rekomenduję). Alternatywa: „A oto ci, których Dawid ustanowił nad służbą śpiewu w domu PANA, od spoczynku Arki.”. Uzasadnienie: וְאֵלֶּה אֲשֶׁר הֶעֱמִיד דָּוִיד עַל־ יְדֵי־ שִׁיר בֵּית יְהוָה מִמְּנוֹחַ הָאָרוֹן ׃. Status: YELLOW.\n\n### YELLOW 18 — Służyli śpiewem przed przybytkiem namiotu spotkania, aż… (werset siedemnasty)\nPropozycja: „Służyli śpiewem przed przybytkiem namiotu spotkania, aż Salomon zbudował dom PANA w Jerozolimie; i stawali według swojego porządku przy swojej służbie.” (rekomenduję). Alternatywa: „Służyli śpiewem przed przybytkiem namiotu spotkania, aż Salomon zbudował dom PANA w Jerozolimie; i stawali według swojego porządku przy swojej służbie (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַיִּהְיוּ מְשָׁרְתִים לִפְנֵי מִשְׁכַּן אֹהֶל־ מוֹעֵד בַּשִּׁיר עַד־ בְּנוֹת שְׁלֹמֹה אֶת־ בֵּית יְהוָה בִּירוּשָׁלִָם וַיַּעַמְדוּ כְמִשְׁפָּטָם עַל־ עֲבוֹדָתָם ׃. Status: YELLOW.\n\n### YELLOW 19 — A oto ci, którzy stawali, i ich… (werset osiemnasty)\nPropozycja: „A oto ci, którzy stawali, i ich synowie: z synów Kehatytów Heman, śpiewak, syn Joela, syna Samuela,” (rekomenduję). Alternatywa: „Oto ci, którzy stawali, i ich synowie: z synów Kehatytów Heman, śpiewak, syn Joela, syna Samuela,”. Uzasadnienie: וְאֵלֶּה הָעֹמְדִים וּבְנֵיהֶם מִבְּנֵי הַקְּהָתִי הֵימָן הַמְשׁוֹרֵר בֶּן־ יוֹאֵל בֶּן־ שְׁמוּאֵל ׃. Status: YELLOW.\n\n### YELLOW 20 — syna Elkany, syna Jerochama, syna Eliela, syna… (werset dziewiętnasty)\nPropozycja: „syna Elkany, syna Jerochama, syna Eliela, syna Toacha,” (rekomenduję). Alternatywa: „syna Elkany, syna Jerochama, syna Eliela, syna Toacha (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ אֶלְקָנָה בֶּן־ יְרֹחָם בֶּן־ אֱלִיאֵל בֶּן־ תּוֹחַ ׃. Status: YELLOW.\n\n### YELLOW 21 — Ketiw/qere ציף / צוּף֙ (werset dwudziesty)\nPropozycja: za qere „Cufa” (rekomenduję). Alternatywa: za ketiw ציף w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw ציף, qere צוּף֙; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 22 — syna Cufa, syna Elkany, syna Machata, syna… (werset dwudziesty)\nPropozycja: „syna Cufa, syna Elkany, syna Machata, syna Amasaja,” (rekomenduję). Alternatywa: „syna Cufa, syna Elkany, syna Machata, syna Amasaja (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ ציף בֶּן־ אֶלְקָנָה בֶּן־ מַחַת בֶּן־ עֲמָשָׂי ׃. Status: YELLOW.\n\n### YELLOW 23 — syna Elkany, syna Joela, syna Azariasza, syna… (werset dwudziesty pierwszy)\nPropozycja: „syna Elkany, syna Joela, syna Azariasza, syna Cefaniasza,” (rekomenduję). Alternatywa: „syna Elkany, syna Joela, syna Azariasza, syna Cefaniasza (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ אֶלְקָנָה בֶּן־ יוֹאֵל בֶּן־ עֲזַרְיָה בֶּן־ צְפַנְיָה ׃. Status: YELLOW.\n\n### YELLOW 24 — syna Tachata, syna Assira, syna Ebjasafa, syna… (werset dwudziesty drugi)\nPropozycja: „syna Tachata, syna Assira, syna Ebjasafa, syna Koracha,” (rekomenduję). Alternatywa: „syna Tachata, syna Assira, syna Ebjasafa, syna Koracha (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ תַּחַת בֶּן־ אַסִּיר בֶּן־ אֶבְיָסָף בֶּן־ קֹרַח ׃. Status: YELLOW.\n\n### YELLOW 25 — syna Jishara, syna Kehata, syna Lewiego, syna… (werset dwudziesty trzeci)\nPropozycja: „syna Jishara, syna Kehata, syna Lewiego, syna Izraela.” (rekomenduję). Alternatywa: „syna Jishara, syna Kehata, syna Lewiego, syna Izraela (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: בֶּן־ יִצְהָר בֶּן־ קְהָת בֶּן־ לֵוִי בֶּן־ יִשְׂרָאֵל ׃. Status: YELLOW.\n\n### YELLOW 26 — A jego brat Asaf, który stawał po… (werset dwudziesty czwarty)\nPropozycja: „A jego brat Asaf, który stawał po jego prawej stronie: Asaf, syn Berekiasza, syna Szimei,” (rekomenduję). Alternatywa: „A jego brat Asaf, który stawał po jego prawej stronie: Asaf, syn Berekiasza, syna Szimei (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: וְאָחִיו אָסָף הָעֹמֵד עַל־ יְמִינוֹ אָסָף בֶּן־ בֶּרֶכְיָהוּ בֶּן־ שִׁמְעָא ׃. Status: YELLOW.\n\n### YELLOW 27 — syna Michaela, syna Baasejasza, syna Malkijjasza, (werset dwudziesty piąty)\nPropozycja: „syna Michaela, syna Baasejasza, syna Malkijjasza,” (rekomenduję). Alternatywa: „syna Michaela, syna Baasejasza, syna Malkijjasza (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ מִיכָאֵל בֶּן־ בַּעֲשֵׂיָה בֶּן־ מַלְכִּיָּה ׃. Status: YELLOW.\n\n### YELLOW 28 — syna Etniego, syna Zeracha, syna Adajjasza, (werset dwudziesty szósty)\nPropozycja: „syna Etniego, syna Zeracha, syna Adajjasza,” (rekomenduję). Alternatywa: „syna Etniego, syna Zeracha, syna Adajjasza (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ אֶתְנִי בֶן־ זֶרַח בֶּן־ עֲדָיָה ׃. Status: YELLOW.\n\n### YELLOW 29 — syna Etana, syna Zimmy, syna Szimeiego, (werset dwudziesty siódmy)\nPropozycja: „syna Etana, syna Zimmy, syna Szimeiego,” (rekomenduję). Alternatywa: „syna Etana, syna Zimmy, syna Szimeiego (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ אֵיתָן בֶּן־ זִמָּה בֶּן־ שִׁמְעִי ׃. Status: YELLOW.\n\n### YELLOW 30 — syna Jachata, syna Gerszoma, syna Lewiego. (werset dwudziesty ósmy)\nPropozycja: „syna Jachata, syna Gerszoma, syna Lewiego.” (rekomenduję). Alternatywa: „syna Jachata, syna Gerszoma, syna Lewiego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: בֶּן־ יַחַת בֶּן־ גֵּרְשֹׁם בֶּן־ לֵוִי ׃. Status: YELLOW.\n\n### YELLOW 31 — Synowie Merariego, ich bracia, po lewej stronie… (werset dwudziesty dziewiąty)\nPropozycja: „Synowie Merariego, ich bracia, po lewej stronie: Etan, syn Kisziego, syna Abdiego, syna Mallucha,” (rekomenduję). Alternatywa: „A synowie Merariego, ich bracia, po lewej stronie: Etan, syn Kisziego, syna Abdiego, syna Mallucha,”. Uzasadnienie: וּבְנֵי מְרָרִי אֲחֵיהֶם עַל־ הַשְּׂמֹאול אֵיתָן בֶּן־ קִישִׁי בֶּן־ עַבְדִּי בֶּן־ מַלּוּךְ ׃. Status: YELLOW.\n\n### YELLOW 32 — syna Chaszabiasza, syna Amacjasza, syna Chilkijjasza, (werset trzydziesty)\nPropozycja: „syna Chaszabiasza, syna Amacjasza, syna Chilkijjasza,” (rekomenduję). Alternatywa: „syna Chaszabiasza, syna Amacjasza, syna Chilkijjasza (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ חֲשַׁבְיָה בֶן־ אֲמַצְיָה בֶּן־ חִלְקִיָּה ׃. Status: YELLOW.\n\n### YELLOW 33 — syna Amciego, syna Baniego, syna Szamera, (werset trzydziesty pierwszy)\nPropozycja: „syna Amciego, syna Baniego, syna Szamera,” (rekomenduję). Alternatywa: „syna Amciego, syna Baniego, syna Szamera (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: בֶּן־ אַמְצִי בֶן־ בָּנִי בֶּן־ שָׁמֶר ׃. Status: YELLOW.\n\n### YELLOW 34 — syna Machliego, syna Musziego, syna Merariego, syna… (werset trzydziesty drugi)\nPropozycja: „syna Machliego, syna Musziego, syna Merariego, syna Lewiego.” (rekomenduję). Alternatywa: „syna Machliego, syna Musziego, syna Merariego, syna Lewiego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: בֶּן־ מַחְלִי בֶּן־ מוּשִׁי בֶּן־ מְרָרִי בֶּן־ לֵוִי ׃. Status: YELLOW.\n\n### YELLOW 35 — A ich bracia, Lewici, byli przeznaczeni do… (werset trzydziesty trzeci)\nPropozycja: „A ich bracia, Lewici, byli przeznaczeni do całej służby przybytku domu Bożego.” (rekomenduję). Alternatywa: „A ich bracia, Lewici, byli przeznaczeni do całej służby przybytku domu Bożego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַאֲחֵיהֶם הַלְוִיִּם נְתוּנִים לְכָל־ עֲבוֹדַת מִשְׁכַּן בֵּית הָאֱלֹהִים ׃. Status: YELLOW.\n\n### YELLOW 36 — Aaron zaś i jego synowie palili ofiary… (werset trzydziesty czwarty)\nPropozycja: „Aaron zaś i jego synowie palili ofiary na ołtarzu całopalenia i na ołtarzu kadzidła, do całej pracy Miejsca Najświętszego i do dokonywania przebłagania za Izraela, według wszystkiego, co nakazał Mojżesz, sługa Boży.” (rekomenduję). Alternatywa: „Aaron zaś i jego synowie składali ofiary w dymie na ołtarzu całopalenia i na ołtarzu kadzidła, do całej pracy Miejsca Najświętszego i do dokonywania przebłagania za Izraela, według wszystkiego, co nakazał Mojżesz, sługa Boży.”. Uzasadnienie: וְאַהֲרֹן וּבָנָיו מַקְטִירִים עַל־ מִזְבַּח הָעוֹלָה וְעַל־ מִזְבַּח הַקְּטֹרֶת לְכֹל מְלֶאכֶת קֹדֶשׁ הַקֳּדָשִׁים וּלְכַפֵּר עַל־ יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה מֹשֶׁה עֶבֶד הָאֱלֹהִים ׃. Status: YELLOW.\n\n### YELLOW 37 — A oto synowie Aarona: Eleazar, jego syn… (werset trzydziesty piąty)\nPropozycja: „A oto synowie Aarona: Eleazar, jego syn; Pinechas, jego syn; Abiszua, jego syn;” (rekomenduję). Alternatywa: „Oto synowie Aarona: Eleazar, jego syn; Pinechas, jego syn; Abiszua, jego syn;”. Uzasadnienie: וְאֵלֶּה בְּנֵי אַהֲרֹן אֶלְעָזָר בְּנוֹ פִּינְחָס בְּנוֹ אֲבִישׁוּעַ בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 38 — Bukki, jego syn; Uzzi, jego syn; Zerachiasz… (werset trzydziesty szósty)\nPropozycja: „Bukki, jego syn; Uzzi, jego syn; Zerachiasz, jego syn;” (rekomenduję). Alternatywa: „Bukki, syn jego; Uzzi, jego syn; Zerachiasz, jego syn;”. Uzasadnienie: בֻּקִּי בְנוֹ עֻזִּי בְנוֹ זְרַחְיָה בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 39 — Merajot, jego syn; Amariasz, jego syn; Achitub… (werset trzydziesty siódmy)\nPropozycja: „Merajot, jego syn; Amariasz, jego syn; Achitub, jego syn;” (rekomenduję). Alternatywa: „Merajot, syn jego; Amariasz, jego syn; Achitub, jego syn;”. Uzasadnienie: מְרָיוֹת בְּנוֹ אֲמַרְיָה בְנוֹ אֲחִיטוּב בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 40 — Sadok, jego syn; Achimaac, jego syn. (werset trzydziesty ósmy)\nPropozycja: „Sadok, jego syn; Achimaac, jego syn.” (rekomenduję). Alternatywa: „Sadok, syn jego; Achimaac, jego syn.”. Uzasadnienie: צָדוֹק בְּנוֹ אֲחִימַעַץ בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 41 — A oto ich siedziby według ich obozów… (werset trzydziesty dziewiąty)\nPropozycja: „A oto ich siedziby według ich obozów w ich obszarze: synom Aarona z rodziny Kehatytów — bo im przypadł los —” (rekomenduję). Alternatywa: „Oto ich siedziby według ich obozów w ich obszarze: synom Aarona z rodziny Kehatytów — bo im przypadł los —”. Uzasadnienie: וְאֵלֶּה מוֹשְׁבוֹתָם לְטִירוֹתָם בִּגְבוּלָם לִבְנֵי אַהֲרֹן לְמִשְׁפַּחַת הַקְּהָתִי כִּי לָהֶם הָיָה הַגּוֹרָל ׃. Status: YELLOW.\n\n### YELLOW 42 — dali Hebron w ziemi Judy i jego… (werset czterdziesty)\nPropozycja: „dali Hebron w ziemi Judy i jego pastwiska dokoła niego.” (rekomenduję). Alternatywa: „dali Hebron w ziemi Judy i jego łąki dokoła niego.”. Uzasadnienie: וַיִּתְּנוּ לָהֶם אֶת־ חֶבְרוֹן בְּאֶרֶץ יְהוּדָה וְאֶת־ מִגְרָשֶׁיהָ סְבִיבֹתֶיהָ ׃. Status: YELLOW.\n\n### YELLOW 43 — Pole miasta zaś i jego wioski dali… (werset czterdziesty pierwszy)\nPropozycja: „Pole miasta zaś i jego wioski dali Kalebowi, synowi Jefunnego.” (rekomenduję). Alternatywa: „Pole miasta zaś i jego wioski dali Kalebowi, synowi Jefunnego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ שְׂדֵה הָעִיר וְאֶת־ חֲצֵרֶיהָ נָתְנוּ לְכָלֵב בֶּן־ יְפֻנֶּה ׃. Status: YELLOW.\n\n### YELLOW 44 — Synom Aarona dali miasta ucieczki: Hebron i… (werset czterdziesty drugi)\nPropozycja: „Synom Aarona dali miasta ucieczki: Hebron i jego pastwiska, Libnę i jej pastwiska, Jattir i Esztemoe i jego pastwiska,” (rekomenduję). Alternatywa: „Synom Aarona dali miasta ucieczki: Hebron i jego łąki, Libnę i jej pastwiska, Jattir i Esztemoe i jego pastwiska,”. Uzasadnienie: וְלִבְנֵי אַהֲרֹן נָתְנוּ אֶת־ עָרֵי הַמִּקְלָט אֶת־ חֶבְרוֹן וְאֶת־ לִבְנָה וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ יַתִּר וְאֶת־ אֶשְׁתְּמֹעַ וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 45 — Chilez i jego pastwiska, Debir i jego… (werset czterdziesty trzeci)\nPropozycja: „Chilez i jego pastwiska, Debir i jego pastwiska,” (rekomenduję). Alternatywa: „Chilez i jego łąki, Debir i jego pastwiska,”. Uzasadnienie: וְאֶת־ חִילֵז וְאֶת־ מִגְרָשֶׁיהָ אֶת־ דְּבִיר וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 46 — Aszan i jego pastwiska, Bet-Szemesz i jego… (werset czterdziesty czwarty)\nPropozycja: „Aszan i jego pastwiska, Bet-Szemesz i jego pastwiska.” (rekomenduję). Alternatywa: „Aszan i jego łąki, Bet-Szemesz i jego pastwiska.”. Uzasadnienie: וְאֶת־ עָשָׁן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ בֵּית שֶׁמֶשׁ וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 47 — Z pokolenia Beniamina: Gebę i jej pastwiska… (werset czterdziesty piąty)\nPropozycja: „Z pokolenia Beniamina: Gebę i jej pastwiska, Alemet i jego pastwiska oraz Anatot i jego pastwiska. Wszystkich ich miast było trzynaście według ich rodzin.” (rekomenduję). Alternatywa: „Z pokolenia Beniamina: Gebę i jej łąki, Alemet i jego pastwiska oraz Anatot i jego pastwiska. Wszystkich ich miast było trzynaście według ich rodzin.”. Uzasadnienie: וּמִמַּטֵּה בִנְיָמִן אֶת־ גֶּבַע וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עָלֶמֶת וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עֲנָתוֹת וְאֶת־ מִגְרָשֶׁיהָ כָּל־ עָרֵיהֶם שְׁלֹשׁ־ עֶשְׂרֵה עִיר בְּמִשְׁפְּחוֹתֵיהֶם ׃. Status: YELLOW.\n\n### YELLOW 48 — A pozostałym synom Kehata, z rodziny pokolenia… (werset czterdziesty szósty)\nPropozycja: „A pozostałym synom Kehata, z rodziny pokolenia, z połowy pokolenia połowy Manassesa, losem dziesięć miast.” (rekomenduję). Alternatywa: „A pozostałym synom Kehata z rodziny pokolenia, z połowy pokolenia Manassesa, losem dziesięć miast.”. Uzasadnienie: וְלִבְנֵי קְהָת הַנּוֹתָרִים מִמִּשְׁפַּחַת הַמַּטֶּה מִמַּחֲצִית מַטֵּה חֲצִי מְנַשֶּׁה בַּגּוֹרָל עָרִים עָשֶׂר ׃. Status: YELLOW.\n\n### YELLOW 49 — Synom Gerszoma według ich rodzin z pokolenia… (werset czterdziesty siódmy)\nPropozycja: „Synom Gerszoma według ich rodzin z pokolenia Issachara, z pokolenia Aszera, z pokolenia Naftalego i z pokolenia Manassesa w Baszanie: trzynaście miast.” (rekomenduję). Alternatywa: „Synom Gerszoma według ich rodzin z pokolenia Issachara, z pokolenia Aszera, z pokolenia Naftalego i z pokolenia Manassesa w Baszanie: trzynaście miast (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְלִבְנֵי גֵרְשׁוֹם לְמִשְׁפְּחוֹתָם מִמַּטֵּה יִשָׂשכָר וּמִמַּטֵּה אָשֵׁר וּמִמַּטֵּה נַפְתָּלִי וּמִמַּטֵּה מְנַשֶּׁה בַּבָּשָׁן עָרִים שְׁלֹשׁ עֶשְׂרֵה ׃. Status: YELLOW.\n\n### YELLOW 50 — Synom Merariego według ich rodzin z pokolenia… (werset czterdziesty ósmy)\nPropozycja: „Synom Merariego według ich rodzin z pokolenia Rubena, z pokolenia Gada i z pokolenia Zebulona losem dwanaście miast.” (rekomenduję). Alternatywa: „Synom Merariego według ich rodzin z pokolenia Rubena, z pokolenia Gada i z pokolenia Zebulona losem dwanaście miast (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: לִבְנֵי מְרָרִי לְמִשְׁפְּחוֹתָם מִמַּטֵּה רְאוּבֵן וּמִמַּטֵּה־ גָד וּמִמַּטֵּה זְבוּלֻן בַּגּוֹרָל עָרִים שְׁתֵּים עֶשְׂרֵה ׃. Status: YELLOW.\n\n### YELLOW 51 — Synowie Izraela dali Lewitom te miasta i… (werset czterdziesty dziewiąty)\nPropozycja: „Synowie Izraela dali Lewitom te miasta i ich pastwiska.” (rekomenduję). Alternatywa: „A synowie Izraela dali Lewitom te miasta i ich pastwiska.”. Uzasadnienie: וַיִּתְּנוּ בְנֵי־ יִשְׂרָאֵל לַלְוִיִּם אֶת־ הֶעָרִים וְאֶת־ מִגְרְשֵׁיהֶם ׃. Status: YELLOW.\n\n### YELLOW 52 — Dali losem z pokolenia synów Judy, z… (werset pięćdziesiąty)\nPropozycja: „Dali losem z pokolenia synów Judy, z pokolenia synów Symeona i z pokolenia synów Beniamina te miasta, które nazwali imionami.” (rekomenduję). Alternatywa: „Dali losem z pokolenia synów Judy, z pokolenia synów Symeona i z pokolenia synów Beniamina te miasta, które wymieniają po imieniu.”. Uzasadnienie: וַיִּתְּנוּ בַגּוֹרָל מִמַּטֵּה בְנֵי־ יְהוּדָה וּמִמַּטֵּה בְנֵי־ שִׁמְעוֹן וּמִמַּטֵּה בְּנֵי בִנְיָמִן אֵת הֶעָרִים הָאֵלֶּה אֲשֶׁר־ יִקְרְאוּ אֶתְהֶם בְּשֵׁמוֹת ׃. Status: YELLOW.\n\n### YELLOW 53 — Z rodzin synów Kehata miasta ich obszaru… (werset pięćdziesiąty pierwszy)\nPropozycja: „Z rodzin synów Kehata miasta ich obszaru były z pokolenia Efraima.” (rekomenduję). Alternatywa: „Z rodzin synów Kehata miasta ich obszaru były z pokolenia Efraima (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּמִמִּשְׁפְּחוֹת בְּנֵי קְהָת וַיְהִי עָרֵי גְבוּלָם מִמַּטֵּה אֶפְרָיִם ׃. Status: YELLOW.\n\n### YELLOW 54 — Dali im miasta ucieczki: Sychem i jego… (werset pięćdziesiąty drugi)\nPropozycja: „Dali im miasta ucieczki: Sychem i jego pastwiska w górach Efraima, Gezer i jego pastwiska,” (rekomenduję). Alternatywa: „Dali im miasta ucieczki: Sychem i jego łąki w górach Efraima, Gezer i jego pastwiska,”. Uzasadnienie: וַיִּתְּנוּ לָהֶם אֶת־ עָרֵי הַמִּקְלָט אֶת־ שְׁכֶם וְאֶת־ מִגְרָשֶׁיהָ בְּהַר אֶפְרָיִם וְאֶת־ גֶּזֶר וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 55 — Jokmeam i jego pastwiska, Bet-Choron i jego… (werset pięćdziesiąty trzeci)\nPropozycja: „Jokmeam i jego pastwiska, Bet-Choron i jego pastwiska,” (rekomenduję). Alternatywa: „Jokmeam i jego łąki, Bet-Choron i jego pastwiska,”. Uzasadnienie: וְאֶת־ יָקְמְעָם וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ בֵּית חוֹרוֹן וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 56 — Ajjalon i jego pastwiska oraz Gat-Rimmon i… (werset pięćdziesiąty czwarty)\nPropozycja: „Ajjalon i jego pastwiska oraz Gat-Rimmon i jego pastwiska.” (rekomenduję). Alternatywa: „Ajjalon i jego łąki oraz Gat-Rimmon i jego pastwiska.”. Uzasadnienie: וְאֶת־ אַיָּלוֹן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ גַּת־ רִמּוֹן וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 57 — Z połowy pokolenia Manassesa: Aner i jego… (werset pięćdziesiąty piąty)\nPropozycja: „Z połowy pokolenia Manassesa: Aner i jego pastwiska oraz Bileam i jego pastwiska, dla rodziny pozostałych synów Kehata.” (rekomenduję). Alternatywa: „Z połowy pokolenia Manassesa: Aner i jego łąki oraz Bileam i jego pastwiska, dla rodziny pozostałych synów Kehata.”. Uzasadnienie: וּמִמַּחֲצִית מַטֵּה מְנַשֶּׁה אֶת־ עָנֵר וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ בִּלְעָם וְאֶת־ מִגְרָשֶׁיהָ לְמִשְׁפַּחַת לִבְנֵי־ קְהָת הַנּוֹתָרִים ׃. Status: YELLOW.\n\n### YELLOW 58 — Synom Gerszoma z rodziny połowy pokolenia Manassesa… (werset pięćdziesiąty szósty)\nPropozycja: „Synom Gerszoma z rodziny połowy pokolenia Manassesa: Golan w Baszanie i jego pastwiska oraz Asztarot i jego pastwiska.” (rekomenduję). Alternatywa: „Synom Gerszoma z rodziny połowy pokolenia Manassesa: Golan w Baszanie i jego łąki oraz Asztarot i jego pastwiska.”. Uzasadnienie: לִבְנֵי גֵּרְשׁוֹם מִמִּשְׁפַּחַת חֲצִי מַטֵּה מְנַשֶּׁה אֶת־ גּוֹלָן בַּבָּשָׁן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עַשְׁתָּרוֹת וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 59 — Z pokolenia Issachara: Kedesz i jego pastwiska… (werset pięćdziesiąty siódmy)\nPropozycja: „Z pokolenia Issachara: Kedesz i jego pastwiska, Dabrat i jego pastwiska,” (rekomenduję). Alternatywa: „Z pokolenia Issachara: Kedesz i jego łąki, Dabrat i jego pastwiska,”. Uzasadnienie: וּמִמַּטֵּה יִשָׂשכָר אֶת־ קֶדֶשׁ וְאֶת־ מִגְרָשֶׁיהָ אֶת־ דָּבְרַת וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 60 — Ramot i jego pastwiska oraz Anem i… (werset pięćdziesiąty ósmy)\nPropozycja: „Ramot i jego pastwiska oraz Anem i jego pastwiska.” (rekomenduję). Alternatywa: „Ramot i jego łąki oraz Anem i jego pastwiska.”. Uzasadnienie: וְאֶת־ רָאמוֹת וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עָנֵם וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 61 — Z pokolenia Aszera: Maszal i jego pastwiska… (werset pięćdziesiąty dziewiąty)\nPropozycja: „Z pokolenia Aszera: Maszal i jego pastwiska, Abdon i jego pastwiska,” (rekomenduję). Alternatywa: „Z pokolenia Aszera: Maszal i jego łąki, Abdon i jego pastwiska,”. Uzasadnienie: וּמִמַּטֵּה אָשֵׁר אֶת־ מָשָׁל וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ עַבְדּוֹן וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 62 — Chukok i jego pastwiska oraz Rechob i… (werset sześćdziesiąty)\nPropozycja: „Chukok i jego pastwiska oraz Rechob i jego pastwiska.” (rekomenduję). Alternatywa: „Chukok i jego łąki oraz Rechob i jego pastwiska.”. Uzasadnienie: וְאֶת־ חוּקֹק וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ רְחֹב וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 63 — Z pokolenia Naftalego: Kedesz w Galilei i… (werset sześćdziesiąty pierwszy)\nPropozycja: „Z pokolenia Naftalego: Kedesz w Galilei i jego pastwiska, Chammon i jego pastwiska oraz Kirjataim i jego pastwiska.” (rekomenduję). Alternatywa: „Z pokolenia Naftalego: Kedesz w Galilei i jego łąki, Chammon i jego pastwiska oraz Kirjataim i jego pastwiska.”. Uzasadnienie: וּמִמַּטֵּה נַפְתָּלִי אֶת־ קֶדֶשׁ בַּגָּלִיל וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ חַמּוֹן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ קִרְיָתַיִם וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 64 — Pozostałym synom Merariego z pokolenia Zebulona: Rimmono… (werset sześćdziesiąty drugi)\nPropozycja: „Pozostałym synom Merariego z pokolenia Zebulona: Rimmono i jego pastwiska oraz Tabor i jego pastwiska.” (rekomenduję). Alternatywa: „Pozostałym synom Merariego z pokolenia Zebulona: Rimmono i jego łąki oraz Tabor i jego pastwiska.”. Uzasadnienie: לִבְנֵי מְרָרִי הַנּוֹתָרִים מִמַּטֵּה זְבוּלֻן אֶת־ רִמּוֹנוֹ וְאֶת־ מִגְרָשֶׁיהָ אֶת־ תָּבוֹר וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 65 — Po drugiej stronie Jordanu koło Jerycha, na… (werset sześćdziesiąty trzeci)\nPropozycja: „Po drugiej stronie Jordanu koło Jerycha, na wschód od Jordanu, z pokolenia Rubena: Becer na pustyni i jego pastwiska, Jahcę i jej pastwiska,” (rekomenduję). Alternatywa: „Po drugiej stronie Jordanu koło Jerycha, na wschód od Jordanu, z pokolenia Rubena: Becer na pustyni i jego łąki, Jahcę i jej pastwiska,”. Uzasadnienie: וּמֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ לְמִזְרַח הַיַּרְדֵּן מִמַּטֵּה רְאוּבֵן אֶת־ בֶּצֶר בַּמִּדְבָּר וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ יַהְצָה וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 66 — Kedemot i jego pastwiska oraz Mefaat i… (werset sześćdziesiąty czwarty)\nPropozycja: „Kedemot i jego pastwiska oraz Mefaat i jego pastwiska.” (rekomenduję). Alternatywa: „Kedemot i jego łąki oraz Mefaat i jego pastwiska.”. Uzasadnienie: וְאֶת־ קְדֵמוֹת וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ מֵיפַעַת וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 67 — Z pokolenia Gada: Ramot w Gileadzie i… (werset sześćdziesiąty piąty)\nPropozycja: „Z pokolenia Gada: Ramot w Gileadzie i jego pastwiska, Machanaim i jego pastwiska,” (rekomenduję). Alternatywa: „Z pokolenia Gada: Ramot w Gileadzie i jego łąki, Machanaim i jego pastwiska,”. Uzasadnienie: וּמִמַּטֵּה־ גָד אֶת־ רָאמוֹת בַּגִּלְעָד וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ מַחֲנַיִם וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\n### YELLOW 68 — Cheszbon i jego pastwiska oraz Jazer i… (werset sześćdziesiąty szósty)\nPropozycja: „Cheszbon i jego pastwiska oraz Jazer i jego pastwiska.” (rekomenduję). Alternatywa: „Cheszbon i jego łąki oraz Jazer i jego pastwiska.”. Uzasadnienie: וְאֶת־ חֶשְׁבּוֹן וְאֶת־ מִגְרָשֶׁיהָ וְאֶת־ יַעְזֵיר וְאֶת־ מִגְרָשֶׁיהָ ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.6",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nDawid ustanowił śpiewaków, odkąd Arka znalazła spoczynek, a Heman, Asaf i Etan stawali każdy na swoim miejscu — w środku, po prawej i po lewej stronie. Służba w domu PANA ma porządek, a miasta Lewitów były rozrzucone po całym Izraelu, żeby słudzy Boży mieszkali pośród ludu.\n\nPytania: Czy znam swoje miejsce w służbie i staję na nim wiernie, także gdy jest po lewej stronie? Czy mój dom jest miejscem, w którym inni znajdują spoczynek i śpiew?\n\nGest na dziś: zaśpiewaj dziś jeden psalm lub pieśń uwielbienia i podziękuj Bogu za ludzi, którzy służą obok ciebie.\n\nModlitwa: PANIE, Ty ustanawiasz śpiew w swoim domu; postaw mnie na moim miejscu i naucz mnie służyć z radością. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
