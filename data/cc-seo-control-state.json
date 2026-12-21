@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-20T05:09:13.994Z",
+  "generatedAt": "2026-12-21T04:15:27.676Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 133,
-    "validUrls": 133,
+    "totalValidatedUrls": 134,
+    "validUrls": 134,
     "invalidUrls": 0,
-    "newsArticlesCount": 127,
-    "googleNews48hCount": 81,
-    "akademiaUrlsCount": 112,
+    "newsArticlesCount": 128,
+    "googleNews48hCount": 82,
+    "akademiaUrlsCount": 113,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -31,31 +31,31 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 30618,
+      "sizeBytes": 30857,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 37997,
+      "sizeBytes": 38738,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 60176,
+      "sizeBytes": 60712,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 63723,
+      "sizeBytes": 64538,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 21184,
+      "sizeBytes": 21373,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 88,
+    "totalQueued": 89,
     "pendingCount": 0,
-    "submittedCount": 88,
+    "submittedCount": 89,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-20T05:09:13.985Z",
+        "queuedAt": "2026-12-21T04:15:26.755Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-20T05:09:13.985Z",
+        "queuedAt": "2026-12-21T04:15:26.755Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-20T05:09:13.985Z",
+        "queuedAt": "2026-12-21T04:15:26.755Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-20T05:09:13.985Z",
+        "queuedAt": "2026-12-21T04:15:26.755Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-20T05:09:13.985Z",
+        "queuedAt": "2026-12-21T04:15:26.755Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -384,9 +384,9 @@
       }
     ],
     "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 782,
-    "lastSubmittedCount": 782,
-    "lastSubmittedAt": "2026-12-20T05:09:16.188Z"
+    "totalIndexedUrls": 1647,
+    "lastSubmittedCount": 1647,
+    "lastSubmittedAt": "2026-12-21T04:15:29.490Z"
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +402,14 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia.html",
+      "canonicalUrl": "https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca.html",
       "canonicalUrl": "https://polskieradio.cc/news/nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca",
@@ -593,15 +601,7 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/milosc-do-blizniego-w-praktyce-jeden-telefon-ktory-moze-zmienic-dzien.html",
-      "canonicalUrl": "https://polskieradio.cc/news/milosc-do-blizniego-w-praktyce-jeden-telefon-ktory-moze-zmienic-dzien",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
   ],
-  "lastInstantIndexingAt": "2026-12-20T05:09:16.188Z"
+  "lastInstantIndexingAt": "2026-12-21T04:15:29.490Z"
 }
