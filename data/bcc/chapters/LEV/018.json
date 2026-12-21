@@ -1,0 +1,458 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 18",
+  "chapter": 18,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 18",
+  "expectedVerseCount": 30,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/18/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Nie według czynów Egiptu i Kanaanu",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Zakazane związki z krewnymi",
+      "startVerse": 6,
+      "endVerse": 18
+    },
+    {
+      "title": "Dalsze zakazy",
+      "startVerse": 19,
+      "endVerse": 23
+    },
+    {
+      "title": "Ziemia wyrzuca mieszkańców",
+      "startVerse": 24,
+      "endVerse": 30
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.18.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.18.1"
+      ]
+    },
+    {
+      "id": "LEV.18.2",
+      "number": 2,
+      "text": "„Przemów do synów Izraela i powiedz im: Ja jestem PAN, wasz Bóg.",
+      "sourceRefs": [
+        "orig.LEV.18.2"
+      ]
+    },
+    {
+      "id": "LEV.18.3",
+      "number": 3,
+      "text": "Nie postępujcie według czynów ziemi egipskiej, w której mieszkaliście, i nie postępujcie według czynów ziemi kananejskiej, do której was wprowadzam; nie chodźcie według ich ustaw.",
+      "sourceRefs": [
+        "orig.LEV.18.3"
+      ]
+    },
+    {
+      "id": "LEV.18.4",
+      "number": 4,
+      "text": "Moje sądy wykonujcie i Moich ustaw strzeżcie, aby według nich chodzić. Ja jestem PAN, wasz Bóg.",
+      "sourceRefs": [
+        "orig.LEV.18.4"
+      ]
+    },
+    {
+      "id": "LEV.18.5",
+      "number": 5,
+      "text": "Strzeżcie Moich ustaw i Moich sądów, które człowiek czyni i żyje przez nie. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.18.5"
+      ]
+    },
+    {
+      "id": "LEV.18.6",
+      "number": 6,
+      "text": "Nikt nie zbliży się do żadnej krewnej swojego ciała, aby odsłonić nagość. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.18.6"
+      ]
+    },
+    {
+      "id": "LEV.18.7",
+      "number": 7,
+      "text": "Nagości swojego ojca i nagości swojej matki nie odsłaniaj; jest twoją matką, nie odsłaniaj jej nagości.",
+      "sourceRefs": [
+        "orig.LEV.18.7"
+      ]
+    },
+    {
+      "id": "LEV.18.8",
+      "number": 8,
+      "text": "Nagości żony swojego ojca nie odsłaniaj; jest nagością twojego ojca.",
+      "sourceRefs": [
+        "orig.LEV.18.8"
+      ]
+    },
+    {
+      "id": "LEV.18.9",
+      "number": 9,
+      "text": "Nagości swojej siostry, córki swojego ojca albo córki swojej matki, urodzonej w domu albo urodzonej poza domem, nie odsłaniaj ich nagości.",
+      "sourceRefs": [
+        "orig.LEV.18.9"
+      ]
+    },
+    {
+      "id": "LEV.18.10",
+      "number": 10,
+      "text": "Nagości córki swojego syna albo córki swojej córki nie odsłaniaj ich nagości, bo są twoją nagością.",
+      "sourceRefs": [
+        "orig.LEV.18.10"
+      ]
+    },
+    {
+      "id": "LEV.18.11",
+      "number": 11,
+      "text": "Nagości córki żony swojego ojca, urodzonej z twojego ojca — jest twoją siostrą — nie odsłaniaj jej nagości.",
+      "sourceRefs": [
+        "orig.LEV.18.11"
+      ]
+    },
+    {
+      "id": "LEV.18.12",
+      "number": 12,
+      "text": "Nagości siostry swojego ojca nie odsłaniaj; jest krewną twojego ojca.",
+      "sourceRefs": [
+        "orig.LEV.18.12"
+      ]
+    },
+    {
+      "id": "LEV.18.13",
+      "number": 13,
+      "text": "Nagości siostry swojej matki nie odsłaniaj, bo jest krewną twojej matki.",
+      "sourceRefs": [
+        "orig.LEV.18.13"
+      ]
+    },
+    {
+      "id": "LEV.18.14",
+      "number": 14,
+      "text": "Nagości brata swojego ojca nie odsłaniaj; nie zbliżaj się do jego żony, jest twoją ciotką.",
+      "sourceRefs": [
+        "orig.LEV.18.14"
+      ]
+    },
+    {
+      "id": "LEV.18.15",
+      "number": 15,
+      "text": "Nagości swojej synowej nie odsłaniaj; jest żoną twojego syna, nie odsłaniaj jej nagości.",
+      "sourceRefs": [
+        "orig.LEV.18.15"
+      ]
+    },
+    {
+      "id": "LEV.18.16",
+      "number": 16,
+      "text": "Nagości żony swojego brata nie odsłaniaj; jest nagością twojego brata.",
+      "sourceRefs": [
+        "orig.LEV.18.16"
+      ]
+    },
+    {
+      "id": "LEV.18.17",
+      "number": 17,
+      "text": "Nagości kobiety i jej córki nie odsłaniaj; córki jej syna ani córki jej córki nie bierz, aby odsłonić jej nagość; są krewnymi, jest to niegodziwość.",
+      "sourceRefs": [
+        "orig.LEV.18.17"
+      ]
+    },
+    {
+      "id": "LEV.18.18",
+      "number": 18,
+      "text": "Kobiety nie bierz jako drugiej żony obok jej siostry, aby odsłonić jej nagość przy niej, za jej życia.",
+      "sourceRefs": [
+        "orig.LEV.18.18"
+      ]
+    },
+    {
+      "id": "LEV.18.19",
+      "number": 19,
+      "text": "Do kobiety w nieczystości jej miesięcznego krwawienia nie zbliżaj się, aby odsłonić jej nagość.",
+      "sourceRefs": [
+        "orig.LEV.18.19"
+      ]
+    },
+    {
+      "id": "LEV.18.20",
+      "number": 20,
+      "text": "Z żoną swojego bliźniego nie kładź się, aby wylać nasienie i stać się przez nią nieczystym.",
+      "sourceRefs": [
+        "orig.LEV.18.20"
+      ]
+    },
+    {
+      "id": "LEV.18.21",
+      "number": 21,
+      "text": "Ze swojego potomstwa nie dawaj, aby przeprowadzić je dla Molocha, i nie bezcześć imienia swojego Boga. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.18.21"
+      ]
+    },
+    {
+      "id": "LEV.18.22",
+      "number": 22,
+      "text": "Z mężczyzną nie kładź się jak z kobietą; jest to obrzydliwość.",
+      "sourceRefs": [
+        "orig.LEV.18.22"
+      ]
+    },
+    {
+      "id": "LEV.18.23",
+      "number": 23,
+      "text": "Z żadnym zwierzęciem nie kładź się, aby stać się przez nie nieczystym; kobieta nie stanie przed zwierzęciem, aby się z nim połączyć; jest to przewrotność.",
+      "sourceRefs": [
+        "orig.LEV.18.23"
+      ]
+    },
+    {
+      "id": "LEV.18.24",
+      "number": 24,
+      "text": "Nie kalajcie się tym wszystkim, bo tym wszystkim skalały się narody, które wypędzam przed wami.",
+      "sourceRefs": [
+        "orig.LEV.18.24"
+      ]
+    },
+    {
+      "id": "LEV.18.25",
+      "number": 25,
+      "text": "Ziemia została skalana; nawiedzę jej winę na niej i ziemia wyrzuci swoich mieszkańców.",
+      "sourceRefs": [
+        "orig.LEV.18.25"
+      ]
+    },
+    {
+      "id": "LEV.18.26",
+      "number": 26,
+      "text": "Wy zaś strzeżcie Moich ustaw i Moich sądów i nie czyńcie żadnej z tych obrzydliwości, ani tubylec, ani przybysz mieszkający pośród was,",
+      "sourceRefs": [
+        "orig.LEV.18.26"
+      ]
+    },
+    {
+      "id": "LEV.18.27",
+      "number": 27,
+      "text": "bo wszystkie te obrzydliwości czynili ludzie ziemi, którzy byli przed wami, i ziemia została skalana.",
+      "sourceRefs": [
+        "orig.LEV.18.27"
+      ]
+    },
+    {
+      "id": "LEV.18.28",
+      "number": 28,
+      "text": "Aby ziemia was nie wyrzuciła, gdy ją skalacie, jak wyrzuciła naród, który był przed wami.",
+      "sourceRefs": [
+        "orig.LEV.18.28"
+      ]
+    },
+    {
+      "id": "LEV.18.29",
+      "number": 29,
+      "text": "Bo każdy, kto uczyni którąkolwiek z tych obrzydliwości, dusze czyniące zostaną odcięte spośród swojego ludu.",
+      "sourceRefs": [
+        "orig.LEV.18.29"
+      ]
+    },
+    {
+      "id": "LEV.18.30",
+      "number": 30,
+      "text": "Strzeżcie Mojego nakazu, aby nie czynić ustaw obrzydliwości, które czyniono przed wami, i nie kalajcie się nimi. Ja jestem PAN, wasz Bóg”.",
+      "sourceRefs": [
+        "orig.LEV.18.30"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.18.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.18.2",
+      "verseNumber": 2,
+      "text": "דַּבֵּר אֶל בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְאָמַרְתָּ (559); אֲלֵהֶם (413); אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    },
+    {
+      "id": "orig.LEV.18.3",
+      "verseNumber": 3,
+      "text": "כְּמַעֲשֵׂה אֶֽרֶץ מִצְרַיִם אֲשֶׁר יְשַׁבְתֶּם בָּהּ לֹא תַעֲשׂוּ וּכְמַעֲשֵׂה אֶֽרֶץ כְּנַעַן אֲשֶׁר אֲנִי מֵבִיא אֶתְכֶם שָׁמָּה לֹא תַעֲשׂוּ וּבְחֻקֹּתֵיהֶם לֹא תֵלֵֽכוּ ׃ Lematy: כְּמַעֲשֵׂה (4639); אֶֽרֶץ (776); מִצְרַיִם (4714); אֲשֶׁר (834); יְשַׁבְתֶּם (3427); בָּהּ; לֹא (3808); תַעֲשׂוּ (6213); וּכְמַעֲשֵׂה (4639); אֶֽרֶץ (776); כְּנַעַן (3667); אֲשֶׁר (834); אֲנִי (589); מֵבִיא (935); אֶתְכֶם (853); שָׁמָּה (8033); לֹא (3808); תַעֲשׂוּ (6213); וּבְחֻקֹּתֵיהֶם (2708); לֹא (3808); תֵלֵֽכוּ (3212)."
+    },
+    {
+      "id": "orig.LEV.18.4",
+      "verseNumber": 4,
+      "text": "אֶת מִשְׁפָּטַי תַּעֲשׂוּ וְאֶת חֻקֹּתַי תִּשְׁמְרוּ לָלֶכֶת בָּהֶם אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ Lematy: אֶת (853); מִשְׁפָּטַי (4941); תַּעֲשׂוּ (6213); וְאֶת (853); חֻקֹּתַי (2708); תִּשְׁמְרוּ (8104); לָלֶכֶת (3212); בָּהֶם; אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    },
+    {
+      "id": "orig.LEV.18.5",
+      "verseNumber": 5,
+      "text": "וּשְׁמַרְתֶּם אֶת חֻקֹּתַי וְאֶת מִשְׁפָּטַי אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם אֲנִי יְהוָֽה ׃ Lematy: וּשְׁמַרְתֶּם (8104); אֶת (853); חֻקֹּתַי (2708); וְאֶת (853); מִשְׁפָּטַי (4941); אֲשֶׁר (834); יַעֲשֶׂה (6213); אֹתָם (853); הָאָדָם (120); וָחַי (2425); בָּהֶם; אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.18.6",
+      "verseNumber": 6,
+      "text": "אִישׁ אִישׁ אֶל כָּל שְׁאֵר בְּשָׂרוֹ לֹא תִקְרְבוּ לְגַלּוֹת עֶרְוָה אֲנִי יְהוָֽה ׃ Lematy: אִישׁ (376); אִישׁ (376); אֶל (413); כָּל (3605); שְׁאֵר (7607); בְּשָׂרוֹ (1320); לֹא (3808); תִקְרְבוּ (7126); לְגַלּוֹת (1540); עֶרְוָה (6172); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.18.7",
+      "verseNumber": 7,
+      "text": "עֶרְוַת אָבִיךָ וְעֶרְוַת אִמְּךָ לֹא תְגַלֵּה אִמְּךָ הִוא לֹא תְגַלֶּה עֶרְוָתָֽהּ ׃ Lematy: עֶרְוַת (6172); אָבִיךָ (1); וְעֶרְוַת (6172); אִמְּךָ (517); לֹא (3808); תְגַלֵּה (1540); אִמְּךָ (517); הִוא (1931); לֹא (3808); תְגַלֶּה (1540); עֶרְוָתָֽהּ (6172)."
+    },
+    {
+      "id": "orig.LEV.18.8",
+      "verseNumber": 8,
+      "text": "עֶרְוַת אֵֽשֶׁת אָבִיךָ לֹא תְגַלֵּה עֶרְוַת אָבִיךָ הִֽוא ׃ Lematy: עֶרְוַת (6172); אֵֽשֶׁת (802); אָבִיךָ (1); לֹא (3808); תְגַלֵּה (1540); עֶרְוַת (6172); אָבִיךָ (1); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.9",
+      "verseNumber": 9,
+      "text": "עֶרְוַת אֲחֽוֹתְךָ בַת אָבִיךָ אוֹ בַת אִמֶּךָ מוֹלֶדֶת בַּיִת אוֹ מוֹלֶדֶת חוּץ לֹא תְגַלֶּה עֶרְוָתָֽן ׃ Lematy: עֶרְוַת (6172); אֲחֽוֹתְךָ (269); בַת (1323); אָבִיךָ (1); אוֹ (176); בַת (1323); אִמֶּךָ (517); מוֹלֶדֶת (4138); בַּיִת (1004); אוֹ (176); מוֹלֶדֶת (4138); חוּץ (2351); לֹא (3808); תְגַלֶּה (1540); עֶרְוָתָֽן (6172)."
+    },
+    {
+      "id": "orig.LEV.18.10",
+      "verseNumber": 10,
+      "text": "עֶרְוַת בַּת בִּנְךָ אוֹ בַֽת בִּתְּךָ לֹא תְגַלֶּה עֶרְוָתָן כִּי עֶרְוָתְךָ הֵֽנָּה ׃ Lematy: עֶרְוַת (6172); בַּת (1323); בִּנְךָ (1121); אוֹ (176); בַֽת (1323); בִּתְּךָ (1323); לֹא (3808); תְגַלֶּה (1540); עֶרְוָתָן (6172); כִּי (3588); עֶרְוָתְךָ (6172); הֵֽנָּה (2007)."
+    },
+    {
+      "id": "orig.LEV.18.11",
+      "verseNumber": 11,
+      "text": "עֶרְוַת בַּת אֵשֶׁת אָבִיךָ מוֹלֶדֶת אָבִיךָ אֲחוֹתְךָ הִוא לֹא תְגַלֶּה עֶרְוָתָֽהּ ׃ Lematy: עֶרְוַת (6172); בַּת (1323); אֵשֶׁת (802); אָבִיךָ (1); מוֹלֶדֶת (4138); אָבִיךָ (1); אֲחוֹתְךָ (269); הִוא (1931); לֹא (3808); תְגַלֶּה (1540); עֶרְוָתָֽהּ (6172)."
+    },
+    {
+      "id": "orig.LEV.18.12",
+      "verseNumber": 12,
+      "text": "עֶרְוַת אֲחוֹת אָבִיךָ לֹא תְגַלֵּה שְׁאֵר אָבִיךָ הִֽוא ׃ Lematy: עֶרְוַת (6172); אֲחוֹת (269); אָבִיךָ (1); לֹא (3808); תְגַלֵּה (1540); שְׁאֵר (7607); אָבִיךָ (1); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.13",
+      "verseNumber": 13,
+      "text": "עֶרְוַת אֲחֽוֹת אִמְּךָ לֹא תְגַלֵּה כִּֽי שְׁאֵר אִמְּךָ הִֽוא ׃ Lematy: עֶרְוַת (6172); אֲחֽוֹת (269); אִמְּךָ (517); לֹא (3808); תְגַלֵּה (1540); כִּֽי (3588); שְׁאֵר (7607); אִמְּךָ (517); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.14",
+      "verseNumber": 14,
+      "text": "עֶרְוַת אֲחִֽי אָבִיךָ לֹא תְגַלֵּה אֶל אִשְׁתּוֹ לֹא תִקְרָב דֹּדָֽתְךָ הִֽוא ׃ Lematy: עֶרְוַת (6172); אֲחִֽי (251); אָבִיךָ (1); לֹא (3808); תְגַלֵּה (1540); אֶל (413); אִשְׁתּוֹ (802); לֹא (3808); תִקְרָב (7126); דֹּדָֽתְךָ (1733); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.15",
+      "verseNumber": 15,
+      "text": "עֶרְוַת כַּלָּֽתְךָ לֹא תְגַלֵּה אֵשֶׁת בִּנְךָ הִוא לֹא תְגַלֶּה עֶרְוָתָֽהּ ׃ Lematy: עֶרְוַת (6172); כַּלָּֽתְךָ (3618); לֹא (3808); תְגַלֵּה (1540); אֵשֶׁת (802); בִּנְךָ (1121); הִוא (1931); לֹא (3808); תְגַלֶּה (1540); עֶרְוָתָֽהּ (6172)."
+    },
+    {
+      "id": "orig.LEV.18.16",
+      "verseNumber": 16,
+      "text": "עֶרְוַת אֵֽשֶׁת אָחִיךָ לֹא תְגַלֵּה עֶרְוַת אָחִיךָ הִֽוא ׃ Lematy: עֶרְוַת (6172); אֵֽשֶׁת (802); אָחִיךָ (251); לֹא (3808); תְגַלֵּה (1540); עֶרְוַת (6172); אָחִיךָ (251); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.17",
+      "verseNumber": 17,
+      "text": "עֶרְוַת אִשָּׁה וּבִתָּהּ לֹא תְגַלֵּה אֶֽת בַּת בְּנָהּ וְאֶת בַּת בִּתָּהּ לֹא תִקַּח לְגַלּוֹת עֶרְוָתָהּ שַׁאֲרָה הֵנָּה זִמָּה הִֽוא Lematy: עֶרְוַת (6172); אִשָּׁה (802); וּבִתָּהּ (1323); לֹא (3808); תְגַלֵּה (1540); אֶֽת (853); בַּת (1323); בְּנָהּ (1121); וְאֶת (853); בַּת (1323); בִּתָּהּ (1323); לֹא (3808); תִקַּח (3947); לְגַלּוֹת (1540); עֶרְוָתָהּ (6172); שַׁאֲרָה (7608); הֵנָּה (2007); זִמָּה (2154); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.18",
+      "verseNumber": 18,
+      "text": "וְאִשָּׁה אֶל אֲחֹתָהּ לֹא תִקָּח לִצְרֹר לְגַלּוֹת עֶרְוָתָהּ עָלֶיהָ בְּחַיֶּֽיהָ ׃ Lematy: וְאִשָּׁה (802); אֶל (413); אֲחֹתָהּ (269); לֹא (3808); תִקָּח (3947); לִצְרֹר (6887); לְגַלּוֹת (1540); עֶרְוָתָהּ (6172); עָלֶיהָ (5921); בְּחַיֶּֽיהָ (2416)."
+    },
+    {
+      "id": "orig.LEV.18.19",
+      "verseNumber": 19,
+      "text": "וְאֶל אִשָּׁה בְּנִדַּת טֻמְאָתָהּ לֹא תִקְרַב לְגַלּוֹת עֶרְוָתָֽהּ ׃ Lematy: וְאֶל (413); אִשָּׁה (802); בְּנִדַּת (5079); טֻמְאָתָהּ (2932); לֹא (3808); תִקְרַב (7126); לְגַלּוֹת (1540); עֶרְוָתָֽהּ (6172)."
+    },
+    {
+      "id": "orig.LEV.18.20",
+      "verseNumber": 20,
+      "text": "וְאֶל אֵשֶׁת עֲמִֽיתְךָ לֹא תִתֵּן שְׁכָבְתְּךָ לְזָרַע לְטָמְאָה בָֽהּ ׃ Lematy: וְאֶל (413); אֵשֶׁת (802); עֲמִֽיתְךָ (5997); לֹא (3808); תִתֵּן (5414); שְׁכָבְתְּךָ (7903); לְזָרַע (2233); לְטָמְאָה (2930); בָֽהּ."
+    },
+    {
+      "id": "orig.LEV.18.21",
+      "verseNumber": 21,
+      "text": "וּמִֽזַּרְעֲךָ לֹא תִתֵּן לְהַעֲבִיר לַמֹּלֶךְ וְלֹא תְחַלֵּל אֶת שֵׁם אֱלֹהֶיךָ אֲנִי יְהוָֽה ׃ Lematy: וּמִֽזַּרְעֲךָ (2233); לֹא (3808); תִתֵּן (5414); לְהַעֲבִיר (5674); לַמֹּלֶךְ (4432); וְלֹא (3808); תְחַלֵּל (2490); אֶת (853); שֵׁם (8034); אֱלֹהֶיךָ (430); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.18.22",
+      "verseNumber": 22,
+      "text": "וְאֶת זָכָר לֹא תִשְׁכַּב מִשְׁכְּבֵי אִשָּׁה תּוֹעֵבָה הִֽוא ׃ Lematy: וְאֶת (854); זָכָר (2145); לֹא (3808); תִשְׁכַּב (7901); מִשְׁכְּבֵי (4904); אִשָּׁה (802); תּוֹעֵבָה (8441); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.23",
+      "verseNumber": 23,
+      "text": "וּבְכָל בְּהֵמָה לֹא תִתֵּן שְׁכָבְתְּךָ לְטָמְאָה בָהּ וְאִשָּׁה לֹֽא תַעֲמֹד לִפְנֵי בְהֵמָה לְרִבְעָהּ תֶּבֶל הֽוּא ׃ Lematy: וּבְכָל (3605); בְּהֵמָה (929); לֹא (3808); תִתֵּן (5414); שְׁכָבְתְּךָ (7903); לְטָמְאָה (2930); בָהּ; וְאִשָּׁה (802); לֹֽא (3808); תַעֲמֹד (5975); לִפְנֵי (6440); בְהֵמָה (929); לְרִבְעָהּ (7250); תֶּבֶל (8397); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.18.24",
+      "verseNumber": 24,
+      "text": "אַל תִּֽטַּמְּאוּ בְּכָל אֵלֶּה כִּי בְכָל אֵלֶּה נִטְמְאוּ הַגּוֹיִם אֲשֶׁר אֲנִי מְשַׁלֵּחַ מִפְּנֵיכֶֽם ׃ Lematy: אַל (408); תִּֽטַּמְּאוּ (2930); בְּכָל (3605); אֵלֶּה (428); כִּי (3588); בְכָל (3605); אֵלֶּה (428); נִטְמְאוּ (2930); הַגּוֹיִם (1471); אֲשֶׁר (834); אֲנִי (589); מְשַׁלֵּחַ (7971); מִפְּנֵיכֶֽם (6440)."
+    },
+    {
+      "id": "orig.LEV.18.25",
+      "verseNumber": 25,
+      "text": "וַתִּטְמָא הָאָרֶץ וָאֶפְקֹד עֲוֺנָהּ עָלֶיהָ וַתָּקִא הָאָרֶץ אֶת יֹשְׁבֶֽיהָ ׃ Lematy: וַתִּטְמָא (2930); הָאָרֶץ (776); וָאֶפְקֹד (6485); עֲוֺנָהּ (5771); עָלֶיהָ (5921); וַתָּקִא (6958); הָאָרֶץ (776); אֶת (853); יֹשְׁבֶֽיהָ (3427)."
+    },
+    {
+      "id": "orig.LEV.18.26",
+      "verseNumber": 26,
+      "text": "וּשְׁמַרְתֶּם אַתֶּם אֶת חֻקֹּתַי וְאֶת מִשְׁפָּטַי וְלֹא תַעֲשׂוּ מִכֹּל הַתּוֹעֵבֹת הָאֵלֶּה הָֽאֶזְרָח וְהַגֵּר הַגָּר בְּתוֹכְכֶֽם ׃ Lematy: וּשְׁמַרְתֶּם (8104); אַתֶּם (859); אֶת (853); חֻקֹּתַי (2708); וְאֶת (853); מִשְׁפָּטַי (4941); וְלֹא (3808); תַעֲשׂוּ (6213); מִכֹּל (3605); הַתּוֹעֵבֹת (8441); הָאֵלֶּה (428); הָֽאֶזְרָח (249); וְהַגֵּר (1616); הַגָּר (1481); בְּתוֹכְכֶֽם (8432)."
+    },
+    {
+      "id": "orig.LEV.18.27",
+      "verseNumber": 27,
+      "text": "כִּי אֶת כָּל הַתּוֹעֵבֹת הָאֵל עָשׂוּ אַנְשֵֽׁי הָאָרֶץ אֲשֶׁר לִפְנֵיכֶם וַתִּטְמָא הָאָֽרֶץ ׃ Lematy: כִּי (3588); אֶת (853); כָּל (3605); הַתּוֹעֵבֹת (8441); הָאֵל (411); עָשׂוּ (6213); אַנְשֵֽׁי (376); הָאָרֶץ (776); אֲשֶׁר (834); לִפְנֵיכֶם (6440); וַתִּטְמָא (2930); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.18.28",
+      "verseNumber": 28,
+      "text": "וְלֹֽא תָקִיא הָאָרֶץ אֶתְכֶם בְּטַֽמַּאֲכֶם אֹתָהּ כַּאֲשֶׁר קָאָה אֶת הַגּוֹי אֲשֶׁר לִפְנֵיכֶֽם ׃ Lematy: וְלֹֽא (3808); תָקִיא (6958); הָאָרֶץ (776); אֶתְכֶם (853); בְּטַֽמַּאֲכֶם (2930); אֹתָהּ (853); כַּאֲשֶׁר (834); קָאָה (6958); אֶת (853); הַגּוֹי (1471); אֲשֶׁר (834); לִפְנֵיכֶֽם (6440)."
+    },
+    {
+      "id": "orig.LEV.18.29",
+      "verseNumber": 29,
+      "text": "כִּי כָּל אֲשֶׁר יַעֲשֶׂה מִכֹּל הַתּוֹעֵבוֹת הָאֵלֶּה וְנִכְרְתוּ הַנְּפָשׁוֹת הָעֹשֹׂת מִקֶּרֶב עַמָּֽם ׃ Lematy: כִּי (3588); כָּל (3605); אֲשֶׁר (834); יַעֲשֶׂה (6213); מִכֹּל (3605); הַתּוֹעֵבוֹת (8441); הָאֵלֶּה (428); וְנִכְרְתוּ (3772); הַנְּפָשׁוֹת (5315); הָעֹשֹׂת (6213); מִקֶּרֶב (7130); עַמָּֽם (5971)."
+    },
+    {
+      "id": "orig.LEV.18.30",
+      "verseNumber": 30,
+      "text": "וּשְׁמַרְתֶּם אֶת מִשְׁמַרְתִּי לְבִלְתִּי עֲשׂוֹת מֵחֻקּוֹת הַתּֽוֹעֵבֹת אֲשֶׁר נַעֲשׂוּ לִפְנֵיכֶם וְלֹא תִֽטַּמְּאוּ בָּהֶם אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ Lematy: וּשְׁמַרְתֶּם (8104); אֶת (853); מִשְׁמַרְתִּי (4931); לְבִלְתִּי (1115); עֲשׂוֹת (6213); מֵחֻקּוֹת (2708); הַתּֽוֹעֵבֹת (8441); אֲשֶׁר (834); נַעֲשׂוּ (6213); לִפְנֵיכֶם (6440); וְלֹא (3808); תִֽטַּמְּאוּ (2930); בָּהֶם; אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.18",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: nie według Egiptu i Kanaanu → ustawy i sądy, przez które człowiek żyje → zakazane związki z krewnymi → dalsze zakazy → skalana ziemia wyrzuca mieszkańców → nakaz strzeżenia.\n- אֲנִי יְהוָה oddano jako „Ja jestem PAN”, a אֱלֹהֵיכֶם jako „wasz Bóg”; formuła powraca jako pieczęć rozdziału.\n- עֶרְוָה oddano konsekwentnie jako „nagość”, a גָּלָה jako „odsłaniać” — karta decyzji; przekład zachowuje hebrajski idiom zamiast go zastępować opisem.\n- שְׁאֵר oddano jako „krewna/krewni” (wersety szósty, dwunasty i trzynasty) — karta decyzji.\n- זִמָּה (werset siedemnasty) oddano jako „niegodziwość”, תּוֹעֵבָה jako „obrzydliwość”, a תֶּבֶל (werset dwudziesty trzeci) jako „przewrotność” — karta decyzji.\n- לִצְרֹר (werset osiemnasty) oddano opisowo „jako drugiej żony obok jej siostry” — karta decyzji.\n- נִדָּה (werset dziewiętnasty) oddano jako „miesięczne krwawienie” — karta decyzji.\n- לְהַעֲבִיר לַמֹּלֶךְ (werset dwudziesty pierwszy) oddano dosłownie „przeprowadzić dla Molocha”, bez dopisywania opisu obrzędu — karta decyzji.\n- מִשְׁכְּבֵי אִשָּׁה (werset dwudziesty drugi) oddano jako „jak z kobietą” — karta decyzji; neutralność doktrynalna, bez dopisywania komentarza do przekładu.\n- פָּקַד (werset dwudziesty piąty) oddano jako „nawiedzę”, a קִיא jako „wyrzucić” o ziemi — karta decyzji.\n- חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. עֶרְוָה / גָּלָה (wersety szósty–dziewiętnasty). A) „odsłaniać nagość” (rekomenduję, zachowuje idiom) czy B) „współżyć” czy C) „zbliżać się cieleśnie”? Status: YELLOW.\n2. שְׁאֵר (wersety szósty, dwunasty i trzynasty). A) „krewna/krewni” (rekomenduję) czy B) „ciało” czy C) „bliska rodzina”? Status: YELLOW.\n3. זִמָּה / תּוֹעֵבָה / תֶּבֶל (wersety siedemnasty, dwudziesty drugi, dwudziesty trzeci i dalsze). A) „niegodziwość / obrzydliwość / przewrotność” (rekomenduję) czy B) jedno słowo „obrzydliwość” dla wszystkich? Status: YELLOW.\n4. לִצְרֹר (werset osiemnasty). A) „jako drugiej żony obok jej siostry” (rekomenduję) czy B) „jako rywalki” czy C) „aby dręczyć”? Status: YELLOW.\n5. נִדָּה (werset dziewiętnasty). A) „miesięczne krwawienie” (rekomenduję) czy B) „nieczystość miesięczna” czy C) „oddzielenie”? Status: YELLOW.\n6. לְהַעֲבִיר לַמֹּלֶךְ (werset dwudziesty pierwszy). A) „przeprowadzić dla Molocha” (rekomenduję, dosłownie) czy B) „ofiarować Molochowi” czy C) „przeprowadzić przez ogień dla Molocha”? Status: YELLOW.\n7. מִשְׁכְּבֵי אִשָּׁה (werset dwudziesty drugi). A) „jak z kobietą” (rekomenduję) czy B) „na sposób kobiety” czy C) „łożem kobiety”? Status: YELLOW.\n8. פָּקַד / קִיא (wersety dwudziesty piąty i dwudziesty ósmy). A) „nawiedzę / wyrzuci” (rekomenduję) czy B) „ukarzę / zwymiotuje” czy C) „rozliczę / wypluje”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 30; wersety Przekładu: 30; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.18",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział osiemnasty stawia granice chroniące rodzinę i godność człowieka oraz przypomina, że ziemia sama „wyrzuca” to, co ją kala. Ustawy PANA są drogą życia: „człowiek czyni je i żyje przez nie”.\n\nPytania: Czy moje granice chronią bliskich, czy tylko mnie? Czy naśladuję wzorce otoczenia, czy ustawy PANA? Czy widzę w Jego nakazach drogę życia, a nie tylko zakazy?\n\nGest na dziś: nazwij jedną granicę, która chroni Twoją rodzinę, i podziękuj za nią Bogu.\n\nModlitwa: PANIE, mój Boże, naucz mnie chodzić według Twoich ustaw i żyć przez nie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
