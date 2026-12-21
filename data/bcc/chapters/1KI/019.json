@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1KI",
+  "slug": "1-krolewska",
+  "bookName": "Pierwsza Księga Królewska",
+  "shortRef": "1 Krl 19",
+  "chapter": 19,
+  "chapterTitle": "Pierwsza Księga Królewska — Rozdział 19",
+  "expectedVerseCount": 21,
+  "edition": "bcc-pl",
+  "revision": "0.29.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1KI10-19"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-krolewska/19/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Groźba Izebel i ucieczka do Beer-Szeby",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Posłaniec, placek i dzban wody, czterdzieści dni do Horebu",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Jaskinia, pytanie PANA i głos cichej ciszy",
+      "startVerse": 9,
+      "endVerse": 14
+    },
+    {
+      "title": "Powrót drogą pustyni do Damaszku i siedem tysięcy",
+      "startVerse": 15,
+      "endVerse": 18
+    },
+    {
+      "title": "Płaszcz Eliasza na Elizeuszu",
+      "startVerse": 19,
+      "endVerse": 21
+    }
+  ],
+  "verses": [
+    {
+      "id": "1KI.19.1",
+      "number": 1,
+      "text": "Achab opowiedział Izebel wszystko, co uczynił Eliasz, i jak zabił mieczem wszystkich proroków.",
+      "sourceRefs": [
+        "orig.1KI.19.1"
+      ]
+    },
+    {
+      "id": "1KI.19.2",
+      "number": 2,
+      "text": "Izebel posłała posłańca do Eliasza, mówiąc: Niech bogowie tak uczynią i jeszcze dodadzą, jeśli jutro o tej porze nie uczynię twojego życia jak życie jednego z nich.",
+      "sourceRefs": [
+        "orig.1KI.19.2"
+      ]
+    },
+    {
+      "id": "1KI.19.3",
+      "number": 3,
+      "text": "Zobaczył to, wstał i poszedł ratować swoje życie; przybył do Beer-Szeby, która należy do Judy, i zostawił tam swojego sługę.",
+      "sourceRefs": [
+        "orig.1KI.19.3"
+      ]
+    },
+    {
+      "id": "1KI.19.4",
+      "number": 4,
+      "text": "Sam zaś poszedł na pustynię drogę jednego dnia, przybył, usiadł pod jednym janowcem i prosił o śmierć dla siebie, mówiąc: Dość już, PANIE, weź moje życie, gdyż nie jestem lepszy od moich ojców.",
+      "sourceRefs": [
+        "orig.1KI.19.4"
+      ]
+    },
+    {
+      "id": "1KI.19.5",
+      "number": 5,
+      "text": "Położył się i zasnął pod jednym janowcem, a oto posłaniec dotknął go i rzekł do niego: Wstań, jedz.",
+      "sourceRefs": [
+        "orig.1KI.19.5"
+      ]
+    },
+    {
+      "id": "1KI.19.6",
+      "number": 6,
+      "text": "Spojrzał, a oto przy jego głowie był placek pieczony na rozżarzonych kamieniach i dzban wody; jadł, pił i znów się położył.",
+      "sourceRefs": [
+        "orig.1KI.19.6"
+      ]
+    },
+    {
+      "id": "1KI.19.7",
+      "number": 7,
+      "text": "Posłaniec PANA wrócił drugi raz, dotknął go i rzekł: Wstań, jedz, gdyż droga jest dla ciebie zbyt daleka.",
+      "sourceRefs": [
+        "orig.1KI.19.7"
+      ]
+    },
+    {
+      "id": "1KI.19.8",
+      "number": 8,
+      "text": "Wstał, jadł i pił, i w mocy tego posiłku szedł czterdzieści dni i czterdzieści nocy aż do Horebu, góry Boga.",
+      "sourceRefs": [
+        "orig.1KI.19.8"
+      ]
+    },
+    {
+      "id": "1KI.19.9",
+      "number": 9,
+      "text": "Wszedł tam do jaskini i przenocował tam, a oto słowo PANA doszło do niego i rzekło do niego: Co tu robisz, Eliaszu?",
+      "sourceRefs": [
+        "orig.1KI.19.9"
+      ]
+    },
+    {
+      "id": "1KI.19.10",
+      "number": 10,
+      "text": "Odpowiedział: Gorzałem wielką gorliwością dla PANA, Boga Zastępów, gdyż synowie Izraela porzucili Twoje przymierze, zburzyli Twoje ołtarze i zabili mieczem Twoich proroków; ja sam pozostałem i szukają mojego życia, aby je odebrać.",
+      "sourceRefs": [
+        "orig.1KI.19.10"
+      ]
+    },
+    {
+      "id": "1KI.19.11",
+      "number": 11,
+      "text": "Rzekł: Wyjdź i stań na górze przed PANEM. Oto PAN przechodził, a wielki i silny wiatr rozrywał góry i kruszył skały przed PANEM; PAN nie był w wietrze. Po wietrze było trzęsienie ziemi; PAN nie był w trzęsieniu ziemi.",
+      "sourceRefs": [
+        "orig.1KI.19.11"
+      ]
+    },
+    {
+      "id": "1KI.19.12",
+      "number": 12,
+      "text": "Po trzęsieniu ziemi był ogień; PAN nie był w ogniu. Po ogniu był głos cichej ciszy.",
+      "sourceRefs": [
+        "orig.1KI.19.12"
+      ]
+    },
+    {
+      "id": "1KI.19.13",
+      "number": 13,
+      "text": "Gdy Eliasz to usłyszał, zakrył twarz swoim płaszczem, wyszedł i stanął u wejścia do jaskini, a oto głos doszedł do niego i rzekł: Co tu robisz, Eliaszu?",
+      "sourceRefs": [
+        "orig.1KI.19.13"
+      ]
+    },
+    {
+      "id": "1KI.19.14",
+      "number": 14,
+      "text": "Odpowiedział: Gorzałem wielką gorliwością dla PANA, Boga Zastępów, gdyż synowie Izraela porzucili Twoje przymierze, zburzyli Twoje ołtarze i zabili mieczem Twoich proroków; ja sam pozostałem i szukają mojego życia, aby je odebrać.",
+      "sourceRefs": [
+        "orig.1KI.19.14"
+      ]
+    },
+    {
+      "id": "1KI.19.15",
+      "number": 15,
+      "text": "PAN rzekł do niego: Idź, wracaj swoją drogą na pustynię do Damaszku; gdy przybędziesz, namaścisz Chazaela na króla nad Aramem.",
+      "sourceRefs": [
+        "orig.1KI.19.15"
+      ]
+    },
+    {
+      "id": "1KI.19.16",
+      "number": 16,
+      "text": "Jehu, syna Nimszego, namaścisz na króla nad Izraelem, a Elizeusza, syna Szafata z Abel-Mechola, namaścisz na proroka w twoje miejsce.",
+      "sourceRefs": [
+        "orig.1KI.19.16"
+      ]
+    },
+    {
+      "id": "1KI.19.17",
+      "number": 17,
+      "text": "Kto ujdzie przed mieczem Chazaela, tego zabije Jehu, a kto ujdzie przed mieczem Jehu, tego zabije Elizeusz.",
+      "sourceRefs": [
+        "orig.1KI.19.17"
+      ]
+    },
+    {
+      "id": "1KI.19.18",
+      "number": 18,
+      "text": "Zachowam w Izraelu siedem tysięcy: wszystkie kolana, które nie zginały się przed Baalem, i wszystkie usta, które go nie całowały.",
+      "sourceRefs": [
+        "orig.1KI.19.18"
+      ]
+    },
+    {
+      "id": "1KI.19.19",
+      "number": 19,
+      "text": "Poszedł stamtąd i znalazł Elizeusza, syna Szafata, gdy orał dwunastoma parami wołów przed sobą, a sam był przy dwunastej. Eliasz przeszedł obok niego i rzucił na niego swój płaszcz.",
+      "sourceRefs": [
+        "orig.1KI.19.19"
+      ]
+    },
+    {
+      "id": "1KI.19.20",
+      "number": 20,
+      "text": "Zostawił woły, pobiegł za Eliaszem i rzekł: Pozwól mi pocałować mojego ojca i moją matkę, a pójdę za tobą. Rzekł do niego: Idź, wracaj, cóż ci uczyniłem?",
+      "sourceRefs": [
+        "orig.1KI.19.20"
+      ]
+    },
+    {
+      "id": "1KI.19.21",
+      "number": 21,
+      "text": "Wrócił od niego, wziął parę wołów i złożył ją w ofierze, a na jarzmie wołów ugotował mięso i dał ludowi, i jedli. Potem wstał, poszedł za Eliaszem i służył mu.",
+      "sourceRefs": [
+        "orig.1KI.19.21"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1KI.19.1",
+      "verseNumber": 1,
+      "text": "וַיַּגֵּ֤ד אַחְאָב֙ לְאִיזֶ֔בֶל אֵ֛ת כָּל־אֲשֶׁ֥ר עָשָׂ֖ה אֵלִיָּ֑הוּ וְאֵ֨ת כָּל־אֲשֶׁ֥ר הָרַ֛ג אֶת־כָּל־הַנְּבִיאִ֖ים בֶּחָֽרֶב ׃ Lematy: וַיַּגֵּ֤ד (5046); אַחְאָב֙ (256); לְאִיזֶ֔בֶל (348); אֵ֛ת (853); כָּל (3605); אֲשֶׁ֥ר (834); עָשָׂ֖ה (6213); אֵלִיָּ֑הוּ (452); וְאֵ֨ת (853); כָּל (3605); אֲשֶׁ֥ר (834); הָרַ֛ג (2026); אֶת (853); כָּל (3605); הַנְּבִיאִ֖ים (5030); בֶּחָֽרֶב (2719)."
+    },
+    {
+      "id": "orig.1KI.19.2",
+      "verseNumber": 2,
+      "text": "וַתִּשְׁלַ֤ח אִיזֶ֨בֶל֙ מַלְאָ֔ךְ אֶל־אֵלִיָּ֖הוּ לֵאמֹ֑ר כֹּֽה־יַעֲשׂ֤וּן אֱלֹהִים֙ וְכֹ֣ה יוֹסִפ֔וּן כִּֽי־כָעֵ֤ת מָחָר֙ אָשִׂ֣ים אֶֽת־נַפְשְׁךָ֔ כְּנֶ֖פֶשׁ אַחַ֥ד מֵהֶֽם ׃ Lematy: וַתִּשְׁלַ֤ח (7971); אִיזֶ֨בֶל֙ (348); מַלְאָ֔ךְ (4397); אֶל (413); אֵלִיָּ֖הוּ (452); לֵאמֹ֑ר (559); כֹּֽה (3541); יַעֲשׂ֤וּן (6213); אֱלֹהִים֙ (430); וְכֹ֣ה (3541); יוֹסִפ֔וּן (3254); כִּֽי (3588); כָעֵ֤ת (6256); מָחָר֙ (4279); אָשִׂ֣ים (7760); אֶֽת (853); נַפְשְׁךָ֔ (5315); כְּנֶ֖פֶשׁ (5315); אַחַ֥ד (259); מֵהֶֽם (—)."
+    },
+    {
+      "id": "orig.1KI.19.3",
+      "verseNumber": 3,
+      "text": "וַיַּ֗רְא וַיָּ֨קָם֙ וַיֵּ֣לֶךְ אֶל־נַפְשׁ֔וֹ וַיָּבֹ֕א בְּאֵ֥ר שֶׁ֖בַע אֲשֶׁ֣ר לִֽיהוּדָ֑ה וַיַּנַּ֥ח אֶֽת־נַעֲר֖וֹ שָֽׁם ׃ Lematy: וַיַּ֗רְא (7200); וַיָּ֨קָם֙ (6965); וַיֵּ֣לֶךְ (3212); אֶל (413); נַפְשׁ֔וֹ (5315); וַיָּבֹ֕א (935); בְּאֵ֥ר (884); שֶׁ֖בַע (884); אֲשֶׁ֣ר (834); לִֽיהוּדָ֑ה (3063); וַיַּנַּ֥ח (3240); אֶֽת (853); נַעֲר֖וֹ (5288); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.1KI.19.4",
+      "verseNumber": 4,
+      "text": "וְהֽוּא־הָלַ֤ךְ בַּמִּדְבָּר֙ דֶּ֣רֶךְ י֔וֹם וַיָּבֹ֕א וַיֵּ֕שֶׁב תַּ֖חַת רֹ֣תֶם אחת וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֣אמֶר ׀ רַ֗ב עַתָּ֤ה יְהוָה֙ קַ֣ח נַפְשִׁ֔י כִּֽי־לֹא־ט֥וֹב אָנֹכִ֖י מֵאֲבֹתָֽי ׃ Lematy: וְהֽוּא (1931); הָלַ֤ךְ (1980); בַּמִּדְבָּר֙ (4057); דֶּ֣רֶךְ (1870); י֔וֹם (3117); וַיָּבֹ֕א (935); וַיֵּ֕שֶׁב (3427); תַּ֖חַת (8478); רֹ֣תֶם (7574); אחת (259); וַיִּשְׁאַ֤ל (7592); אֶת (853); נַפְשׁוֹ֙ (5315); לָמ֔וּת (4191); וַיֹּ֣אמֶר (559); רַ֗ב (7227); עַתָּ֤ה (6258); יְהוָה֙ (3068); קַ֣ח (3947); נַפְשִׁ֔י (5315); כִּֽי (3588); לֹא (3808); ט֥וֹב (2896); אָנֹכִ֖י (595); מֵאֲבֹתָֽי (1)."
+    },
+    {
+      "id": "orig.1KI.19.5",
+      "verseNumber": 5,
+      "text": "וַיִּשְׁכַּב֙ וַיִּישַׁ֔ן תַּ֖חַת רֹ֣תֶם אֶחָ֑ד וְהִנֵּֽה־זֶ֤ה מַלְאָךְ֙ נֹגֵ֣עַ בּ֔וֹ וַיֹּ֥אמֶר ל֖וֹ ק֥וּם אֱכֽוֹל ׃ Lematy: וַיִּשְׁכַּב֙ (7901); וַיִּישַׁ֔ן (3462); תַּ֖חַת (8478); רֹ֣תֶם (7574); אֶחָ֑ד (259); וְהִנֵּֽה (2009); זֶ֤ה (2088); מַלְאָךְ֙ (4397); נֹגֵ֣עַ (5060); בּ֔וֹ (—); וַיֹּ֥אמֶר (559); ל֖וֹ (—); ק֥וּם (6965); אֱכֽוֹל (398)."
+    },
+    {
+      "id": "orig.1KI.19.6",
+      "verseNumber": 6,
+      "text": "וַיַּבֵּ֕ט וְהִנֵּ֧ה מְרַאֲשֹׁתָ֛יו עֻגַ֥ת רְצָפִ֖ים וְצַפַּ֣חַת מָ֑יִם וַיֹּ֣אכַל וַיֵּ֔שְׁתְּ וַיָּ֖שָׁב וַיִּשְׁכָּֽב ׃ Lematy: וַיַּבֵּ֕ט (5027); וְהִנֵּ֧ה (2009); מְרַאֲשֹׁתָ֛יו (4763); עֻגַ֥ת (5692); רְצָפִ֖ים (7529); וְצַפַּ֣חַת (6835); מָ֑יִם (4325); וַיֹּ֣אכַל (398); וַיֵּ֔שְׁתְּ (8354); וַיָּ֖שָׁב (7725); וַיִּשְׁכָּֽב (7901)."
+    },
+    {
+      "id": "orig.1KI.19.7",
+      "verseNumber": 7,
+      "text": "וַיָּשָׁב֩ מַלְאַ֨ךְ יְהוָ֤ה ׀ שֵׁנִית֙ וַיִּגַּע־בּ֔וֹ וַיֹּ֖אמֶר ק֣וּם אֱכֹ֑ל כִּ֛י רַ֥ב מִמְּךָ֖ הַדָּֽרֶךְ ׃ Lematy: וַיָּשָׁב֩ (7725); מַלְאַ֨ךְ (4397); יְהוָ֤ה (3068); שֵׁנִית֙ (8145); וַיִּגַּע (5060); בּ֔וֹ (—); וַיֹּ֖אמֶר (559); ק֣וּם (6965); אֱכֹ֑ל (398); כִּ֛י (3588); רַ֥ב (7227); מִמְּךָ֖ (4480); הַדָּֽרֶךְ (1870)."
+    },
+    {
+      "id": "orig.1KI.19.8",
+      "verseNumber": 8,
+      "text": "וַיָּ֖קָם וַיֹּ֣אכַל וַיִּשְׁתֶּ֑ה וַיֵּ֜לֶךְ בְּכֹ֣חַ ׀ הָאֲכִילָ֣ה הַהִ֗יא אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה עַ֛ד הַ֥ר הָאֱלֹהִ֖ים חֹרֵֽב ׃ Lematy: וַיָּ֖קָם (6965); וַיֹּ֣אכַל (398); וַיִּשְׁתֶּ֑ה (8354); וַיֵּ֜לֶךְ (3212); בְּכֹ֣חַ (3581); הָאֲכִילָ֣ה (396); הַהִ֗יא (1931); אַרְבָּעִ֥ים (705); יוֹם֙ (3117); וְאַרְבָּעִ֣ים (705); לַ֔יְלָה (3915); עַ֛ד (5704); הַ֥ר (2022); הָאֱלֹהִ֖ים (430); חֹרֵֽב (2722)."
+    },
+    {
+      "id": "orig.1KI.19.9",
+      "verseNumber": 9,
+      "text": "וַיָּבֹא־שָׁ֥ם אֶל־הַמְּעָרָ֖ה וַיָּ֣לֶן שָׁ֑ם וְהִנֵּ֤ה דְבַר־יְהוָה֙ אֵלָ֔יו וַיֹּ֣אמֶר ל֔וֹ מַה־לְּךָ֥ פֹ֖ה אֵלִיָּֽהוּ ׃ Lematy: וַיָּבֹא (935); שָׁ֥ם (8033); אֶל (413); הַמְּעָרָ֖ה (4631); וַיָּ֣לֶן (3885); שָׁ֑ם (8033); וְהִנֵּ֤ה (2009); דְבַר (1697); יְהוָה֙ (3068); אֵלָ֔יו (413); וַיֹּ֣אמֶר (559); ל֔וֹ (—); מַה (4100); לְּךָ֥ (—); פֹ֖ה (6311); אֵלִיָּֽהוּ (452)."
+    },
+    {
+      "id": "orig.1KI.19.10",
+      "verseNumber": 10,
+      "text": "וַיֹּאמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהוָ֣ה ׀ אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָֽאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ ׃ Lematy: וַיֹּאמֶר֩ (559); קַנֹּ֨א (7065); קִנֵּ֜אתִי (7065); לַיהוָ֣ה (3068); אֱלֹהֵ֣י (430); צְבָא֗וֹת (6635); כִּֽי (3588); עָזְב֤וּ (5800); בְרִֽיתְךָ֙ (1285); בְּנֵ֣י (1121); יִשְׂרָאֵ֔ל (3478); אֶת (853); מִזְבְּחֹתֶ֣יךָ (4196); הָרָ֔סוּ (2040); וְאֶת (853); נְבִיאֶ֖יךָ (5030); הָרְג֣וּ (2026); בֶחָ֑רֶב (2719); וָֽאִוָּתֵ֤ר (3498); אֲנִי֙ (589); לְבַדִּ֔י (905); וַיְבַקְשׁ֥וּ (1245); אֶת (853); נַפְשִׁ֖י (5315); לְקַחְתָּֽהּ (3947)."
+    },
+    {
+      "id": "orig.1KI.19.11",
+      "verseNumber": 11,
+      "text": "וַיֹּ֗אמֶר צֵ֣א וְעָמַדְתָּ֣ בָהָר֮ לִפְנֵ֣י יְהוָה֒ וְהִנֵּ֧ה יְהוָ֣ה עֹבֵ֗ר וְר֣וּחַ גְּדוֹלָ֡ה וְחָזָ֞ק מְפָרֵק֩ הָרִ֨ים וּמְשַׁבֵּ֤ר סְלָעִים֙ לִפְנֵ֣י יְהוָ֔ה לֹ֥א בָר֖וּחַ יְהוָ֑ה וְאַחַ֤ר הָר֨וּחַ רַ֔עַשׁ לֹ֥א בָרַ֖עַשׁ יְהוָֽה ׃ Lematy: וַיֹּ֗אמֶר (559); צֵ֣א (3318); וְעָמַדְתָּ֣ (5975); בָהָר֮ (2022); לִפְנֵ֣י (6440); יְהוָה֒ (3068); וְהִנֵּ֧ה (2009); יְהוָ֣ה (3068); עֹבֵ֗ר (5674); וְר֣וּחַ (7307); גְּדוֹלָ֡ה (1419); וְחָזָ֞ק (2389); מְפָרֵק֩ (6561); הָרִ֨ים (2022); וּמְשַׁבֵּ֤ר (7665); סְלָעִים֙ (5553); לִפְנֵ֣י (6440); יְהוָ֔ה (3068); לֹ֥א (3808); בָר֖וּחַ (7307); יְהוָ֑ה (3068); וְאַחַ֤ר (310); הָר֨וּחַ (7307); רַ֔עַשׁ (7494); לֹ֥א (3808); בָרַ֖עַשׁ (7494); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1KI.19.12",
+      "verseNumber": 12,
+      "text": "וְאַחַ֤ר הָרַ֨עַשׁ֙ אֵ֔שׁ לֹ֥א בָאֵ֖שׁ יְהוָ֑ה וְאַחַ֣ר הָאֵ֔שׁ ק֖וֹל דְּמָמָ֥ה דַקָּֽה ׃ Lematy: וְאַחַ֤ר (310); הָרַ֨עַשׁ֙ (7494); אֵ֔שׁ (784); לֹ֥א (3808); בָאֵ֖שׁ (784); יְהוָ֑ה (3068); וְאַחַ֣ר (310); הָאֵ֔שׁ (784); ק֖וֹל (6963); דְּמָמָ֥ה (1827); דַקָּֽה (1851)."
+    },
+    {
+      "id": "orig.1KI.19.13",
+      "verseNumber": 13,
+      "text": "וַיְהִ֣י ׀ כִּשְׁמֹ֣עַ אֵלִיָּ֗הוּ וַיָּ֤לֶט פָּנָיו֙ בְּאַדַּרְתּ֔וֹ וַיֵּצֵ֕א וַֽיַּעֲמֹ֖ד פֶּ֣תַח הַמְּעָרָ֑ה וְהִנֵּ֤ה אֵלָיו֙ ק֔וֹל וַיֹּ֕אמֶר מַה־לְּךָ֥ פֹ֖ה אֵלִיָּֽהוּ ׃ Lematy: וַיְהִ֣י (1961); כִּשְׁמֹ֣עַ (8085); אֵלִיָּ֗הוּ (452); וַיָּ֤לֶט (3874); פָּנָיו֙ (6440); בְּאַדַּרְתּ֔וֹ (155); וַיֵּצֵ֕א (3318); וַֽיַּעֲמֹ֖ד (5975); פֶּ֣תַח (6607); הַמְּעָרָ֑ה (4631); וְהִנֵּ֤ה (2009); אֵלָיו֙ (413); ק֔וֹל (6963); וַיֹּ֕אמֶר (559); מַה (4100); לְּךָ֥ (—); פֹ֖ה (6311); אֵלִיָּֽהוּ (452)."
+    },
+    {
+      "id": "orig.1KI.19.14",
+      "verseNumber": 14,
+      "text": "וַיֹּאמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהוָ֣ה ׀ אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ ׃ ס Lematy: וַיֹּאמֶר֩ (559); קַנֹּ֨א (7065); קִנֵּ֜אתִי (7065); לַיהוָ֣ה (3068); אֱלֹהֵ֣י (430); צְבָא֗וֹת (6635); כִּֽי (3588); עָזְב֤וּ (5800); בְרִֽיתְךָ֙ (1285); בְּנֵ֣י (1121); יִשְׂרָאֵ֔ל (3478); אֶת (853); מִזְבְּחֹתֶ֣יךָ (4196); הָרָ֔סוּ (2040); וְאֶת (853); נְבִיאֶ֖יךָ (5030); הָרְג֣וּ (2026); בֶחָ֑רֶב (2719); וָאִוָּתֵ֤ר (3498); אֲנִי֙ (589); לְבַדִּ֔י (905); וַיְבַקְשׁ֥וּ (1245); אֶת (853); נַפְשִׁ֖י (5315); לְקַחְתָּֽהּ (3947)."
+    },
+    {
+      "id": "orig.1KI.19.15",
+      "verseNumber": 15,
+      "text": "וַיֹּ֤אמֶר יְהוָה֙ אֵלָ֔יו לֵ֛ךְ שׁ֥וּב לְדַרְכְּךָ֖ מִדְבַּ֣רָה דַמָּ֑שֶׂק וּבָ֗אתָ וּמָשַׁחְתָּ֧ אֶת־חֲזָאֵ֛ל לְמֶ֖לֶךְ עַל־אֲרָֽם ׃ Lematy: וַיֹּ֤אמֶר (559); יְהוָה֙ (3068); אֵלָ֔יו (413); לֵ֛ךְ (3212); שׁ֥וּב (7725); לְדַרְכְּךָ֖ (1870); מִדְבַּ֣רָה (4057); דַמָּ֑שֶׂק (1834); וּבָ֗אתָ (935); וּמָשַׁחְתָּ֧ (4886); אֶת (853); חֲזָאֵ֛ל (2371); לְמֶ֖לֶךְ (4428); עַל (5921); אֲרָֽם (758)."
+    },
+    {
+      "id": "orig.1KI.19.16",
+      "verseNumber": 16,
+      "text": "וְאֵת֙ יֵה֣וּא בֶן־נִמְשִׁ֔י תִּמְשַׁ֥ח לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל וְאֶת־אֱלִישָׁ֤ע בֶּן־שָׁפָט֙ מֵאָבֵ֣ל מְחוֹלָ֔ה תִּמְשַׁ֥ח לְנָבִ֖יא תַּחְתֶּֽיךָ ׃ Lematy: וְאֵת֙ (853); יֵה֣וּא (3058); בֶן (1121); נִמְשִׁ֔י (5250); תִּמְשַׁ֥ח (4886); לְמֶ֖לֶךְ (4428); עַל (5921); יִשְׂרָאֵ֑ל (3478); וְאֶת (853); אֱלִישָׁ֤ע (477); בֶּן (1121); שָׁפָט֙ (8202); מֵאָבֵ֣ל (65); מְחוֹלָ֔ה (65); תִּמְשַׁ֥ח (4886); לְנָבִ֖יא (5030); תַּחְתֶּֽיךָ (8478)."
+    },
+    {
+      "id": "orig.1KI.19.17",
+      "verseNumber": 17,
+      "text": "וְהָיָ֗ה הַנִּמְלָ֛ט מֵחֶ֥רֶב חֲזָאֵ֖ל יָמִ֣ית יֵה֑וּא וְהַנִּמְלָ֛ט מֵחֶ֥רֶב יֵה֖וּא יָמִ֥ית אֱלִישָֽׁע ׃ Lematy: וְהָיָ֗ה (1961); הַנִּמְלָ֛ט (4422); מֵחֶ֥רֶב (2719); חֲזָאֵ֖ל (2371); יָמִ֣ית (4191); יֵה֑וּא (3058); וְהַנִּמְלָ֛ט (4422); מֵחֶ֥רֶב (2719); יֵה֖וּא (3058); יָמִ֥ית (4191); אֱלִישָֽׁע (477)."
+    },
+    {
+      "id": "orig.1KI.19.18",
+      "verseNumber": 18,
+      "text": "וְהִשְׁאַרְתִּ֥י בְיִשְׂרָאֵ֖ל שִׁבְעַ֣ת אֲלָפִ֑ים כָּל־הַבִּרְכַּ֗יִם אֲשֶׁ֤ר לֹֽא־כָֽרְעוּ֙ לַבַּ֔עַל וְכָ֨ל־הַפֶּ֔ה אֲשֶׁ֥ר לֹֽא־נָשַׁ֖ק לֽוֹ ׃ Lematy: וְהִשְׁאַרְתִּ֥י (7604); בְיִשְׂרָאֵ֖ל (3478); שִׁבְעַ֣ת (7651); אֲלָפִ֑ים (505); כָּל (3605); הַבִּרְכַּ֗יִם (1290); אֲשֶׁ֤ר (834); לֹֽא (3808); כָֽרְעוּ֙ (3766); לַבַּ֔עַל (1168); וְכָ֨ל (3605); הַפֶּ֔ה (6310); אֲשֶׁ֥ר (834); לֹֽא (3808); נָשַׁ֖ק (5401); לֽוֹ (—)."
+    },
+    {
+      "id": "orig.1KI.19.19",
+      "verseNumber": 19,
+      "text": "וַיֵּ֣לֶךְ מִ֠שָּׁם וַיִּמְצָ֞א אֶת־אֱלִישָׁ֤ע בֶּן־שָׁפָט֙ וְה֣וּא חֹרֵ֔שׁ שְׁנֵים־עָשָׂ֤ר צְמָדִים֙ לְפָנָ֔יו וְה֖וּא בִּשְׁנֵ֣ים הֶעָשָׂ֑ר וַיַּעֲבֹ֤ר אֵלִיָּ֨הוּ֙ אֵלָ֔יו וַיַּשְׁלֵ֥ךְ אַדַּרְתּ֖וֹ אֵלָֽיו ׃ Lematy: וַיֵּ֣לֶךְ (3212); מִ֠שָּׁם (8033); וַיִּמְצָ֞א (4672); אֶת (853); אֱלִישָׁ֤ע (477); בֶּן (1121); שָׁפָט֙ (8202); וְה֣וּא (1931); חֹרֵ֔שׁ (2790); שְׁנֵים (8147); עָשָׂ֤ר (6240); צְמָדִים֙ (6776); לְפָנָ֔יו (6440); וְה֖וּא (1931); בִּשְׁנֵ֣ים (8147); הֶעָשָׂ֑ר (6240); וַיַּעֲבֹ֤ר (5674); אֵלִיָּ֨הוּ֙ (452); אֵלָ֔יו (413); וַיַּשְׁלֵ֥ךְ (7993); אַדַּרְתּ֖וֹ (155); אֵלָֽיו (413)."
+    },
+    {
+      "id": "orig.1KI.19.20",
+      "verseNumber": 20,
+      "text": "וַיַּעֲזֹ֣ב אֶת־הַבָּקָ֗ר וַיָּ֨רָץ֙ אַחֲרֵ֣י אֵֽלִיָּ֔הוּ וַיֹּ֗אמֶר אֶשְּׁקָה־נָּא֙ לְאָבִ֣י וּלְאִמִּ֔י וְאֵלְכָ֖ה אַחֲרֶ֑יךָ וַיֹּ֤אמֶר לוֹ֙ לֵ֣ךְ שׁ֔וּב כִּ֥י מֶה־עָשִׂ֖יתִי לָֽךְ ׃ Lematy: וַיַּעֲזֹ֣ב (5800); אֶת (853); הַבָּקָ֗ר (1241); וַיָּ֨רָץ֙ (7323); אַחֲרֵ֣י (310); אֵֽלִיָּ֔הוּ (452); וַיֹּ֗אמֶר (559); אֶשְּׁקָה (5401); נָּא֙ (4994); לְאָבִ֣י (1); וּלְאִמִּ֔י (517); וְאֵלְכָ֖ה (3212); אַחֲרֶ֑יךָ (310); וַיֹּ֤אמֶר (559); לוֹ֙ (—); לֵ֣ךְ (3212); שׁ֔וּב (7725); כִּ֥י (3588); מֶה (4100); עָשִׂ֖יתִי (6213); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.1KI.19.21",
+      "verseNumber": 21,
+      "text": "וַיָּ֨שָׁב מֵאַחֲרָ֜יו וַיִּקַּ֣ח אֶת־צֶ֧מֶד הַבָּקָ֣ר וַיִּזְבָּחֵ֗הוּ וּבִכְלִ֤י הַבָּקָר֙ בִּשְּׁלָ֣ם הַבָּשָׂ֔ר וַיִּתֵּ֥ן לָעָ֖ם וַיֹּאכֵ֑לוּ וַיָּ֗קָם וַיֵּ֛לֶךְ אַחֲרֵ֥י אֵלִיָּ֖הוּ וַיְשָׁרְתֵֽהוּ ׃ פ Lematy: וַיָּ֨שָׁב (7725); מֵאַחֲרָ֜יו (310); וַיִּקַּ֣ח (3947); אֶת (853); צֶ֧מֶד (6776); הַבָּקָ֣ר (1241); וַיִּזְבָּחֵ֗הוּ (2076); וּבִכְלִ֤י (3627); הַבָּקָר֙ (1241); בִּשְּׁלָ֣ם (1310); הַבָּשָׂ֔ר (1320); וַיִּתֵּ֥ן (5414); לָעָ֖ם (5971); וַיֹּאכֵ֑לוּ (398); וַיָּ֗קָם (6965); וַיֵּ֛לֶךְ (3212); אַחֲרֵ֥י (310); אֵלִיָּ֖הוּ (452); וַיְשָׁרְתֵֽהוּ (8334)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1KI.19",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Achab opowiada Izebel o czynach Eliasza i prorokach zabitych mieczem → posłaniec Izebel i przysięga na bogów, jutro o tej porze życie Eliasza jak życie jednego z nich → Eliasz widzi, wstaje i idzie ratować życie, Beer-Szeba w Judzie, sługa zostawiony → droga jednego dnia na pustynię, janowiec i prośba o śmierć → „Dość już, PANIE, weź moje życie” → sen pod janowcem i dotknięcie posłańca → placek na rozżarzonych kamieniach i dzban wody przy głowie → posłaniec PANA drugi raz, droga zbyt daleka → czterdzieści dni i czterdzieści nocy w mocy posiłku aż do Horebu, góry Boga → jaskinia, nocleg i słowo PANA: „Co tu robisz, Eliaszu?” → wielka gorliwość dla PANA, Boga Zastępów, porzucone przymierze, zburzone ołtarze, prorocy zabici mieczem, Eliasz sam pozostały → wyjście na górę przed PANEM, PAN przechodzący → wielki i silny wiatr rozrywający góry i kruszący skały, PAN nie w wietrze → trzęsienie ziemi, PAN nie w trzęsieniu → ogień, PAN nie w ogniu → głos cichej ciszy → twarz zakryta płaszczem, wejście do jaskini i powtórzone pytanie → powtórzona odpowiedź o gorliwości → powrót drogą pustyni do Damaszku i namaszczenie Chazaela → Jehu syn Nimszego królem nad Izraelem, Elizeusz syn Szafata z Abel-Mechola prorokiem w miejsce Eliasza → miecze Chazaela, Jehu i Elizeusza → siedem tysięcy zachowanych, kolana niezginające się przed Baalem i usta, które go nie całowały → Elizeusz orzący dwunastoma parami wołów, sam przy dwunastej → płaszcz Eliasza rzucony na Elizeusza → pocałunek ojca i matki, „Idź, wracaj, cóż ci uczyniłem?” → para wołów w ofierze, mięso ugotowane na jarzmie i dane ludowi → Elizeusz idzie za Eliaszem i służy mu.\n- וַיַּגֵּד אַחְאָב לְאִיזֶבֶל i אֵת כָּל־אֲשֶׁר הָרַג אֶת־כָּל־הַנְּבִיאִים בֶּחָרֶב (werset pierwszy) oddano „Achab opowiedział Izebel” i „jak zabił mieczem wszystkich proroków” — karta decyzji.\n- וַתִּשְׁלַח אִיזֶבֶל מַלְאָךְ i כֹּה־יַעֲשׂוּן אֱלֹהִים וְכֹה יוֹסִפוּן oraz כָּעֵת מָחָר אָשִׂים אֶת־נַפְשְׁךָ כְּנֶפֶשׁ אַחַד מֵהֶם (werset drugi) oddano „Izebel posłała posłańca”, „Niech bogowie tak uczynią i jeszcze dodadzą” i „jutro o tej porze nie uczynię twojego życia jak życie jednego z nich” — karty decyzji.\n- וַיַּרְא וַיָּקָם וַיֵּלֶךְ אֶל־נַפְשׁוֹ i בְּאֵר שֶׁבַע אֲשֶׁר לִיהוּדָה (werset trzeci) oddano „Zobaczył to, wstał i poszedł ratować swoje życie” i „Beer-Szeby, która należy do Judy” — karty decyzji.\n- Ketiw/qere w wersecie czwartym: ketiw אחת, qere אֶחָד („jednym”); Przekład za qere — karta decyzji. דֶּרֶךְ יוֹם i וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת oraz רַב עַתָּה יְהוָה קַח נַפְשִׁי oddano „drogę jednego dnia”, „prosił o śmierć dla siebie” i „Dość już, PANIE, weź moje życie” — karty decyzji.\n- וְהִנֵּה־זֶה מַלְאָךְ נֹגֵעַ בּוֹ i קוּם אֱכוֹל (werset piąty) oddano „a oto posłaniec dotknął go” i „Wstań, jedz” — karty decyzji.\n- מְרַאֲשֹׁתָיו עֻגַת רְצָפִים i וְצַפַּחַת מָיִם (werset szósty) oddano „przy jego głowie był placek pieczony na rozżarzonych kamieniach” i „dzban wody” — karty decyzji.\n- וַיָּשָׁב מַלְאַךְ יְהוָה שֵׁנִית i כִּי רַב מִמְּךָ הַדָּרֶךְ (werset siódmy) oddano „Posłaniec PANA wrócił drugi raz” i „droga jest dla ciebie zbyt daleka” — karty decyzji.\n- וַיֵּלֶךְ בְּכֹחַ הָאֲכִילָה הַהִיא i עַד הַר הָאֱלֹהִים חֹרֵב (werset ósmy) oddano „w mocy tego posiłku szedł czterdzieści dni i czterdzieści nocy” i „aż do Horebu, góry Boga” — karty decyzji.\n- וַיָּבֹא־שָׁם אֶל־הַמְּעָרָה וַיָּלֶן שָׁם i מַה־לְּךָ פֹה אֵלִיָּהוּ (werset dziewiąty) oddano „Wszedł tam do jaskini i przenocował tam” i „Co tu robisz, Eliaszu?” — karty decyzji.\n- קַנֹּא קִנֵּאתִי לַיהוָה אֱלֹהֵי צְבָאוֹת i כִּי־עָזְבוּ בְרִיתְךָ בְּנֵי יִשְׂרָאֵל oraz וָאִוָּתֵר אֲנִי לְבַדִּי i וַיְבַקְשׁוּ אֶת־נַפְשִׁי לְקַחְתָּהּ (werset dziesiąty) oddano „Gorzałem wielką gorliwością dla PANA, Boga Zastępów”, „synowie Izraela porzucili Twoje przymierze”, „ja sam pozostałem” i „szukają mojego życia, aby je odebrać” — karty decyzji.\n- צֵא וְעָמַדְתָּ בָהָר לִפְנֵי יְהוָה i וְהִנֵּה יְהוָה עֹבֵר oraz רוּחַ גְּדוֹלָה וְחָזָק מְפָרֵק הָרִים וּמְשַׁבֵּר סְלָעִים i לֹא בָרוּחַ יְהוָה (werset jedenasty) oddano „Wyjdź i stań na górze przed PANEM”, „Oto PAN przechodził”, „wielki i silny wiatr rozrywał góry i kruszył skały” i „PAN nie był w wietrze” — karty decyzji.\n- וְאַחַר הָאֵשׁ קוֹל דְּמָמָה דַקָּה (werset dwunasty) oddano „Po ogniu był głos cichej ciszy” — karta decyzji.\n- וַיָּלֶט פָּנָיו בְּאַדַּרְתּוֹ i וַיַּעֲמֹד פֶּתַח הַמְּעָרָה (werset trzynasty) oddano „zakrył twarz swoim płaszczem” i „stanął u wejścia do jaskini” — karta decyzji.\n- Werset czternasty powtarza odpowiedź wersetu dziesiątego słowo w słowo; w Przekładzie zachowano pełne powtórzenie — karta decyzji.\n- לֵךְ שׁוּב לְדַרְכְּךָ מִדְבַּרָה דַמָּשֶׂק i וּמָשַׁחְתָּ אֶת־חֲזָאֵל לְמֶלֶךְ עַל־אֲרָם (werset piętnasty) oddano „Idź, wracaj swoją drogą na pustynię do Damaszku” i „namaścisz Chazaela na króla nad Aramem” — karty decyzji.\n- תִּמְשַׁח לְנָבִיא תַּחְתֶּיךָ (werset szesnasty) oddano „namaścisz na proroka w twoje miejsce”, z imionami Jehu, Nimszego, Elizeusza, Szafata i Abel-Mechola w transkrypcji polskiej — karty decyzji.\n- וְהָיָה הַנִּמְלָט מֵחֶרֶב חֲזָאֵל יָמִית יֵהוּא (werset siedemnasty) oddano „Kto ujdzie przed mieczem Chazaela, tego zabije Jehu” — karta decyzji.\n- וְהִשְׁאַרְתִּי בְיִשְׂרָאֵל שִׁבְעַת אֲלָפִים i כָּל־הַבִּרְכַּיִם אֲשֶׁר לֹא־כָרְעוּ לַבַּעַל oraz וְכָל־הַפֶּה אֲשֶׁר לֹא־נָשַׁק לוֹ (werset osiemnasty) oddano „Zachowam w Izraelu siedem tysięcy”, „wszystkie kolana, które nie zginały się przed Baalem” i „wszystkie usta, które go nie całowały” — karty decyzji.\n- וְהוּא חֹרֵשׁ שְׁנֵים־עָשָׂר צְמָדִים לְפָנָיו i וְהוּא בִּשְׁנֵים הֶעָשָׂר oraz וַיַּשְׁלֵךְ אַדַּרְתּוֹ אֵלָיו (werset dziewiętnasty) oddano „gdy orał dwunastoma parami wołów przed sobą”, „a sam był przy dwunastej” i „rzucił na niego swój płaszcz” — karty decyzji.\n- אֶשְּׁקָה־נָּא לְאָבִי וּלְאִמִּי i לֵךְ שׁוּב כִּי מֶה־עָשִׂיתִי לָךְ (werset dwudziesty) oddano „Pozwól mi pocałować mojego ojca i moją matkę” i „Idź, wracaj, cóż ci uczyniłem?” — karty decyzji.\n- וַיִּקַּח אֶת־צֶמֶד הַבָּקָר וַיִּזְבָּחֵהוּ i וּבִכְלִי הַבָּקָר בִּשְּׁלָם הַבָּשָׂר oraz וַיְשָׁרְתֵהוּ (werset dwudziesty pierwszy) oddano „wziął parę wołów i złożył ją w ofierze”, „na jarzmie wołów ugotował mięso” i „służył mu” — karty decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Achab opowiada Izebel (werset pierwszy)\nPropozycja: „Achab opowiedział Izebel wszystko, co uczynił Eliasz, i jak zabił mieczem wszystkich proroków” (rekomenduję). Alternatywa: „oznajmił Izebel… jak wymordował mieczem wszystkich proroków”. Uzasadnienie: וַיַּגֵּד אַחְאָב לְאִיזֶבֶל אֵת כָּל־אֲשֶׁר עָשָׂה אֵלִיָּהוּ וְאֵת כָּל־אֲשֶׁר הָרַג אֶת־כָּל־הַנְּבִיאִים בֶּחָרֶב. Status: YELLOW.\n\n### YELLOW 2 — Przysięga Izebel na bogów (werset drugi)\nPropozycja: „Niech bogowie tak uczynią i jeszcze dodadzą, jeśli jutro o tej porze nie uczynię twojego życia jak życie jednego z nich” (rekomenduję). Alternatywa: „Niech bogowie mnie ukarzą i jeszcze dołożą, jeśli jutro o tej porze…”. Uzasadnienie: כֹּה־יַעֲשׂוּן אֱלֹהִים וְכֹה יוֹסִפוּן כִּי־כָעֵת מָחָר אָשִׂים אֶת־נַפְשְׁךָ כְּנֶפֶשׁ אַחַד מֵהֶם. Status: YELLOW.\n\n### YELLOW 3 — Zobaczył i poszedł ratować życie (werset trzeci)\nPropozycja: „Zobaczył to, wstał i poszedł ratować swoje życie” (rekomenduję). Alternatywa: „Przestraszył się, wstał i uciekł, aby ocalić życie”. Uzasadnienie: וַיַּרְא וַיָּקָם וַיֵּלֶךְ אֶל־נַפְשׁוֹ; WLC czyta וַיַּרְא „zobaczył”, choć część świadków i przekładów rozumie „przestraszył się”. Status: YELLOW.\n\n### YELLOW 4 — Beer-Szeba, która należy do Judy (werset trzeci)\nPropozycja: „przybył do Beer-Szeby, która należy do Judy, i zostawił tam swojego sługę” (rekomenduję). Alternatywa: „do Beer-Szeby w Judzie”. Uzasadnienie: וַיָּבֹא בְּאֵר שֶׁבַע אֲשֶׁר לִיהוּדָה וַיַּנַּח אֶת־נַעֲרוֹ שָׁם. Status: YELLOW.\n\n### YELLOW 5 — Ketiw/qere אחת / אֶחָד (werset czwarty)\nPropozycja: za qere „usiadł pod jednym janowcem” (rekomenduję). Alternatywa: za ketiw forma żeńska „pod jedną janowcową rośliną”. Uzasadnienie: ketiw אחת, qere אֶחָד; וַיֵּשֶׁב תַּחַת רֹתֶם אֶחָד; Przekład za qere. Status: YELLOW.\n\n### YELLOW 6 — Droga jednego dnia i janowiec (werset czwarty)\nPropozycja: „Sam zaś poszedł na pustynię drogę jednego dnia, przybył, usiadł pod jednym janowcem” (rekomenduję). Alternatywa: „szedł pustynią jeden dzień… pod krzewem janowca”. Uzasadnienie: וְהוּא־הָלַךְ בַּמִּדְבָּר דֶּרֶךְ יוֹם וַיָּבֹא וַיֵּשֶׁב תַּחַת רֹתֶם אֶחָד. Status: YELLOW.\n\n### YELLOW 7 — Dość już, PANIE, weź moje życie (werset czwarty)\nPropozycja: „prosił o śmierć dla siebie, mówiąc: Dość już, PANIE, weź moje życie, gdyż nie jestem lepszy od moich ojców” (rekomenduję). Alternatywa: „weź moją duszę”. Uzasadnienie: וַיִּשְׁאַל אֶת־נַפְשׁוֹ לָמוּת וַיֹּאמֶר רַב עַתָּה יְהוָה קַח נַפְשִׁי כִּי־לֹא־טוֹב אָנֹכִי מֵאֲבֹתָי. Status: YELLOW.\n\n### YELLOW 8 — Posłaniec dotyka Eliasza (werset piąty)\nPropozycja: „Położył się i zasnął pod jednym janowcem, a oto posłaniec dotknął go i rzekł do niego: Wstań, jedz” (rekomenduję). Alternatywa: „anioł dotknął go”. Uzasadnienie: וַיִּשְׁכַּב וַיִּישַׁן תַּחַת רֹתֶם אֶחָד וְהִנֵּה־זֶה מַלְאָךְ נֹגֵעַ בּוֹ וַיֹּאמֶר לוֹ קוּם אֱכוֹל. Status: YELLOW.\n\n### YELLOW 9 — Placek na rozżarzonych kamieniach (werset szósty)\nPropozycja: „przy jego głowie był placek pieczony na rozżarzonych kamieniach i dzban wody; jadł, pił i znów się położył” (rekomenduję). Alternatywa: „placek na węglach i dzban wody”. Uzasadnienie: וְהִנֵּה מְרַאֲשֹׁתָיו עֻגַת רְצָפִים וְצַפַּחַת מָיִם. Status: YELLOW.\n\n### YELLOW 10 — Droga zbyt daleka (werset siódmy)\nPropozycja: „Posłaniec PANA wrócił drugi raz, dotknął go i rzekł: Wstań, jedz, gdyż droga jest dla ciebie zbyt daleka” (rekomenduję). Alternatywa: „droga przed tobą jest zbyt długa”. Uzasadnienie: וַיָּשָׁב מַלְאַךְ יְהוָה שֵׁנִית וַיִּגַּע־בּוֹ וַיֹּאמֶר קוּם אֱכֹל כִּי רַב מִמְּךָ הַדָּרֶךְ. Status: YELLOW.\n\n### YELLOW 11 — Czterdzieści dni w mocy posiłku (werset ósmy)\nPropozycja: „w mocy tego posiłku szedł czterdzieści dni i czterdzieści nocy aż do Horebu, góry Boga” (rekomenduję). Alternatywa: „posilony tym pokarmem szedł…”. Uzasadnienie: וַיֵּלֶךְ בְּכֹחַ הָאֲכִילָה הַהִיא אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה עַד הַר הָאֱלֹהִים חֹרֵב. Status: YELLOW.\n\n### YELLOW 12 — Jaskinia i pytanie PANA (werset dziewiąty)\nPropozycja: „Wszedł tam do jaskini i przenocował tam, a oto słowo PANA doszło do niego i rzekło do niego: Co tu robisz, Eliaszu?” (rekomenduję). Alternatywa: „Co masz tu do czynienia, Eliaszu?”. Uzasadnienie: וַיָּבֹא־שָׁם אֶל־הַמְּעָרָה וַיָּלֶן שָׁם וְהִנֵּה דְבַר־יְהוָה אֵלָיו וַיֹּאמֶר לוֹ מַה־לְּךָ פֹה אֵלִיָּהוּ. Status: YELLOW.\n\n### YELLOW 13 — Wielka gorliwość dla PANA (werset dziesiąty)\nPropozycja: „Gorzałem wielką gorliwością dla PANA, Boga Zastępów” (rekomenduję). Alternatywa: „Byłem bardzo gorliwy dla PANA, Boga Zastępów” albo „Zazdrosna gorliwość o PANA mnie pochłaniała”. Uzasadnienie: קַנֹּא קִנֵּאתִי לַיהוָה אֱלֹהֵי צְבָאוֹת z podwojonym rdzeniem קנא. Status: YELLOW.\n\n### YELLOW 14 — Porzucone przymierze i sam pozostałem (werset dziesiąty)\nPropozycja: „gdyż synowie Izraela porzucili Twoje przymierze, zburzyli Twoje ołtarze i zabili mieczem Twoich proroków; ja sam pozostałem i szukają mojego życia, aby je odebrać” (rekomenduję). Alternatywa: „opuścili Twoje przymierze… nastają na moje życie”. Uzasadnienie: כִּי־עָזְבוּ בְרִיתְךָ בְּנֵי יִשְׂרָאֵל אֶת־מִזְבְּחֹתֶיךָ הָרָסוּ וְאֶת־נְבִיאֶיךָ הָרְגוּ בֶחָרֶב וָאִוָּתֵר אֲנִי לְבַדִּי וַיְבַקְשׁוּ אֶת־נַפְשִׁי לְקַחְתָּהּ. Status: YELLOW.\n\n### YELLOW 15 — Stań na górze, PAN przechodzi (werset jedenasty)\nPropozycja: „Wyjdź i stań na górze przed PANEM. Oto PAN przechodził” (rekomenduję). Alternatywa: „Oto PAN będzie przechodził”. Uzasadnienie: צֵא וְעָמַדְתָּ בָהָר לִפְנֵי יְהוָה וְהִנֵּה יְהוָה עֹבֵר. Status: YELLOW.\n\n### YELLOW 16 — Wiatr, trzęsienie i nieobecność PANA (werset jedenasty)\nPropozycja: „wielki i silny wiatr rozrywał góry i kruszył skały przed PANEM; PAN nie był w wietrze. Po wietrze było trzęsienie ziemi; PAN nie był w trzęsieniu ziemi” (rekomenduję). Alternatywa: „potężny wicher rozłupywał góry”. Uzasadnienie: רוּחַ גְּדוֹלָה וְחָזָק מְפָרֵק הָרִים וּמְשַׁבֵּר סְלָעִים לִפְנֵי יְהוָה לֹא בָרוּחַ יְהוָה וְאַחַר הָרוּחַ רַעַשׁ לֹא בָרַעַשׁ יְהוָה. Status: YELLOW.\n\n### YELLOW 17 — Głos cichej ciszy (werset dwunasty)\nPropozycja: „Po trzęsieniu ziemi był ogień; PAN nie był w ogniu. Po ogniu był głos cichej ciszy” (rekomenduję). Alternatywa: „delikatny szept” albo „głos łagodnej ciszy”. Uzasadnienie: וְאַחַר הָרַעַשׁ אֵשׁ לֹא בָאֵשׁ יְהוָה וְאַחַר הָאֵשׁ קוֹל דְּמָמָה דַקָּה. Status: YELLOW.\n\n### YELLOW 18 — Twarz zakryta płaszczem (werset trzynasty)\nPropozycja: „Gdy Eliasz to usłyszał, zakrył twarz swoim płaszczem, wyszedł i stanął u wejścia do jaskini” (rekomenduję). Alternatywa: „osłonił twarz płaszczem… stanął przy wejściu”. Uzasadnienie: וַיְהִי כִּשְׁמֹעַ אֵלִיָּהוּ וַיָּלֶט פָּנָיו בְּאַדַּרְתּוֹ וַיֵּצֵא וַיַּעֲמֹד פֶּתַח הַמְּעָרָה. Status: YELLOW.\n\n### YELLOW 19 — Powtórzona odpowiedź Eliasza (werset czternasty)\nPropozycja: zachować pełne powtórzenie odpowiedzi z wersetu dziesiątego (rekomenduję). Alternatywa: skrócić powtórzenie odnośnikiem. Uzasadnienie: werset czternasty powtarza werset dziesiąty słowo w słowo; wierność oryginałowi wymaga pełnego tekstu. Status: YELLOW.\n\n### YELLOW 20 — Powrót drogą pustyni do Damaszku (werset piętnasty)\nPropozycja: „Idź, wracaj swoją drogą na pustynię do Damaszku; gdy przybędziesz, namaścisz Chazaela na króla nad Aramem” (rekomenduję). Alternatywa: „wracaj drogą, którą przyszedłeś, ku pustyni damasceńskiej”. Uzasadnienie: לֵךְ שׁוּב לְדַרְכְּךָ מִדְבַּרָה דַמָּשֶׂק וּבָאתָ וּמָשַׁחְתָּ אֶת־חֲזָאֵל לְמֶלֶךְ עַל־אֲרָם. Status: YELLOW.\n\n### YELLOW 21 — Jehu i Elizeusz w miejsce Eliasza (werset szesnasty)\nPropozycja: „Jehu, syna Nimszego, namaścisz na króla nad Izraelem, a Elizeusza, syna Szafata z Abel-Mechola, namaścisz na proroka w twoje miejsce” (rekomenduję). Alternatywa: „na proroka zamiast ciebie”. Uzasadnienie: וְאֵת יֵהוּא בֶן־נִמְשִׁי תִּמְשַׁח לְמֶלֶךְ עַל־יִשְׂרָאֵל וְאֵת אֱלִישָׁע בֶּן־שָׁפָט מֵאָבֵל מְחוֹלָה תִּמְשַׁח לְנָבִיא תַּחְתֶּיךָ. Status: YELLOW.\n\n### YELLOW 22 — Miecze Chazaela, Jehu i Elizeusza (werset siedemnasty)\nPropozycja: „Kto ujdzie przed mieczem Chazaela, tego zabije Jehu, a kto ujdzie przed mieczem Jehu, tego zabije Elizeusz” (rekomenduję). Alternatywa: „Kto ocaleje od miecza Chazaela”. Uzasadnienie: וְהָיָה הַנִּמְלָט מֵחֶרֶב חֲזָאֵל יָמִית יֵהוּא וְהַנִּמְלָט מֵחֶרֶב יֵהוּא יָמִית אֱלִישָׁע. Status: YELLOW.\n\n### YELLOW 23 — Siedem tysięcy i kolana przed Baalem (werset osiemnasty)\nPropozycja: „Zachowam w Izraelu siedem tysięcy: wszystkie kolana, które nie zginały się przed Baalem, i wszystkie usta, które go nie całowały” (rekomenduję). Alternatywa: „Pozostawię w Izraelu siedem tysięcy… usta, które nie całowały go”. Uzasadnienie: וְהִשְׁאַרְתִּי בְיִשְׂרָאֵל שִׁבְעַת אֲלָפִים כָּל־הַבִּרְכַּיִם אֲשֶׁר לֹא־כָרְעוּ לַבַּעַל וְכָל־הַפֶּה אֲשֶׁר לֹא־נָשַׁק לוֹ. Status: YELLOW.\n\n### YELLOW 24 — Dwanaście par wołów (werset dziewiętnasty)\nPropozycja: „znalazł Elizeusza, syna Szafata, gdy orał dwunastoma parami wołów przed sobą, a sam był przy dwunastej” (rekomenduję). Alternatywa: „orał dwunastoma zaprzęgami… przy dwunastym”. Uzasadnienie: וַיִּמְצָא אֶת־אֱלִישָׁע בֶּן־שָׁפָט וְהוּא חֹרֵשׁ שְׁנֵים־עָשָׂר צְמָדִים לְפָנָיו וְהוּא בִּשְׁנֵים הֶעָשָׂר. Status: YELLOW.\n\n### YELLOW 25 — Płaszcz rzucony na Elizeusza (werset dziewiętnasty)\nPropozycja: „Eliasz przeszedł obok niego i rzucił na niego swój płaszcz” (rekomenduję). Alternatywa: „narzucił na niego swój płaszcz”. Uzasadnienie: וַיַּעֲבֹר אֵלִיָּהוּ אֵלָיו וַיַּשְׁלֵךְ אַדַּרְתּוֹ אֵלָיו. Status: YELLOW.\n\n### YELLOW 26 — Pocałunek ojca i matki (werset dwudziesty)\nPropozycja: „Pozwól mi pocałować mojego ojca i moją matkę, a pójdę za tobą. Rzekł do niego: Idź, wracaj, cóż ci uczyniłem?” (rekomenduję). Alternatywa: „Daj mi ucałować ojca i matkę na pożegnanie”. Uzasadnienie: אֶשְּׁקָה־נָּא לְאָבִי וּלְאִמִּי וְאֵלְכָה אַחֲרֶיךָ וַיֹּאמֶר לוֹ לֵךְ שׁוּב כִּי מֶה־עָשִׂיתִי לָךְ. Status: YELLOW.\n\n### YELLOW 27 — Para wołów, jarzmo i służba (werset dwudziesty pierwszy)\nPropozycja: „wziął parę wołów i złożył ją w ofierze, a na jarzmie wołów ugotował mięso i dał ludowi, i jedli. Potem wstał, poszedł za Eliaszem i służył mu” (rekomenduję). Alternatywa: „na sprzęcie wołów ugotował mięso… i posługiwał mu”. Uzasadnienie: וַיִּקַּח אֶת־צֶמֶד הַבָּקָר וַיִּזְבָּחֵהוּ וּבִכְלִי הַבָּקָר בִּשְּׁלָם הַבָּשָׂר וַיִּתֵּן לָעָם וַיֹּאכֵלוּ וַיָּקָם וַיֵּלֶךְ אַחֲרֵי אֵלִיָּהוּ וַיְשָׁרְתֵהוּ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere odnotowany w warstwach Oryginału i Głębi oraz na karcie decyzji.\n\n## Źródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy `1Kgs.xml` — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 21; wersety Przekładu: 21; wersety Oryginału: 21; wystąpienia חֶסֶד (lemat Strong 2617): 0; wystąpienia אַשְׁרֵי (lemat Strong 835): 0; zapisy ketiw/qere: 1; karty YELLOW: 27.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Decyzja Prezesa Christian Culture — Cezarego Rogowskiego w sprawie kart YELLOW: oczekuje. Draft nieopublikowany, bez wpisu do rejestru."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1KI.19",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPo ogniu na Karmelu przychodzi janowiec na pustyni i prośba: „Dość już, PANIE”. Odpowiedź nie zaczyna się od wyrzutu, lecz od snu, placka i dzbana wody, a potem od pytania i głosu cichej ciszy. Rozdział kończy się nie samotnością, lecz płaszczem na ramionach Elizeusza i wspólnym posiłkiem ludu.\n\nPytania: Czy umiem przyjąć sen i posiłek jako pierwszą pomoc, zanim usłyszę dalszą drogę? Czy słyszę głos cichej ciszy, czy czekam tylko na wiatr, trzęsienie i ogień?\n\nGest na dziś: daj komuś zmęczonemu jeść i odpocząć, bez wykładu.\n\nModlitwa: PANIE, gdy mówię „dość już”, obudź mnie łagodnie, nakarm i pokaż drogę powrotu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
