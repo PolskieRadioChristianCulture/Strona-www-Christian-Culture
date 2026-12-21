@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "RUT",
+  "slug": "rut",
+  "bookName": "Księga Rut",
+  "shortRef": "Rt 4",
+  "chapter": 4,
+  "chapterTitle": "Księga Rut — Rozdział 4",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.22.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-JDG20-21-RUT1-4-1SA1-4"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/rut/4/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Boaz przy bramie",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Sandał i świadectwo",
+      "startVerse": 7,
+      "endVerse": 10
+    },
+    {
+      "title": "Błogosławieństwo bramy",
+      "startVerse": 11,
+      "endVerse": 12
+    },
+    {
+      "title": "Obed, syn Noemi",
+      "startVerse": 13,
+      "endVerse": 17
+    },
+    {
+      "title": "Rodowód Peresa",
+      "startVerse": 18,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "RUT.4.1",
+      "number": 1,
+      "text": "A Boaz poszedł do bramy i usiadł tam; a oto przechodził wykupiciel, o którym mówił Boaz. I powiedział: Chodź tu, usiądź, taki a taki. I podszedł, i usiadł.",
+      "sourceRefs": [
+        "orig.RUT.4.1"
+      ]
+    },
+    {
+      "id": "RUT.4.2",
+      "number": 2,
+      "text": "I wziął dziesięciu mężczyzn spośród starszych miasta, i powiedział: Usiądźcie tu. I usiedli.",
+      "sourceRefs": [
+        "orig.RUT.4.2"
+      ]
+    },
+    {
+      "id": "RUT.4.3",
+      "number": 3,
+      "text": "I powiedział do wykupiciela: Działkę pola, która należała do naszego brata Elimeleka, sprzedała Noemi, która wróciła z pól Moabu.",
+      "sourceRefs": [
+        "orig.RUT.4.3"
+      ]
+    },
+    {
+      "id": "RUT.4.4",
+      "number": 4,
+      "text": "A ja powiedziałem sobie: Odsłonię twoje ucho, mówiąc: Nabądź ją wobec siedzących tu i wobec starszych mojego ludu. Jeśli chcesz wykupić, wykup; a jeśli nie wykupi, powiedz mi, abym wiedział, gdyż nie ma nikogo oprócz ciebie, aby wykupić, a ja jestem po tobie. I powiedział: Ja wykupię.",
+      "sourceRefs": [
+        "orig.RUT.4.4"
+      ]
+    },
+    {
+      "id": "RUT.4.5",
+      "number": 5,
+      "text": "I powiedział Boaz: W dniu, w którym nabędziesz pole z ręki Noemi, nabędziesz je także od Rut Moabitki, żony zmarłego, aby wzbudzić imię zmarłego na jego dziedzictwie.",
+      "sourceRefs": [
+        "orig.RUT.4.5"
+      ]
+    },
+    {
+      "id": "RUT.4.6",
+      "number": 6,
+      "text": "I powiedział wykupiciel: Nie mogę wykupić dla siebie, abym nie zniszczył mojego dziedzictwa; wykup ty dla siebie moje prawo wykupu, gdyż ja nie mogę wykupić.",
+      "sourceRefs": [
+        "orig.RUT.4.6"
+      ]
+    },
+    {
+      "id": "RUT.4.7",
+      "number": 7,
+      "text": "A taki był dawniej zwyczaj w Izraelu co do wykupu i wymiany, aby potwierdzić każdą sprawę: człowiek zdejmował swój sandał i dawał swojemu bliźniemu; i takie było świadectwo w Izraelu.",
+      "sourceRefs": [
+        "orig.RUT.4.7"
+      ]
+    },
+    {
+      "id": "RUT.4.8",
+      "number": 8,
+      "text": "I powiedział wykupiciel do Boaza: Nabądź dla siebie; i zdjął swój sandał.",
+      "sourceRefs": [
+        "orig.RUT.4.8"
+      ]
+    },
+    {
+      "id": "RUT.4.9",
+      "number": 9,
+      "text": "I powiedział Boaz do starszych i do całego ludu: Jesteście dziś świadkami, że nabyłem z ręki Noemi wszystko, co należało do Elimeleka, i wszystko, co należało do Kiliona i Machlona.",
+      "sourceRefs": [
+        "orig.RUT.4.9"
+      ]
+    },
+    {
+      "id": "RUT.4.10",
+      "number": 10,
+      "text": "Także Rut Moabitkę, żonę Machlona, nabyłem sobie za żonę, aby wzbudzić imię zmarłego na jego dziedzictwie, aby imię zmarłego nie zostało odcięte spośród jego braci i z bramy jego miejsca; jesteście dziś świadkami.",
+      "sourceRefs": [
+        "orig.RUT.4.10"
+      ]
+    },
+    {
+      "id": "RUT.4.11",
+      "number": 11,
+      "text": "I powiedział cały lud, który był przy bramie, i starsi: Jesteśmy świadkami. Niech PAN uczyni kobietę, która wchodzi do twojego domu, jak Rachelę i jak Leę, które obie zbudowały dom Izraela; i działaj dzielnie w Efrata, i zdobądź imię w Betlejem.",
+      "sourceRefs": [
+        "orig.RUT.4.11"
+      ]
+    },
+    {
+      "id": "RUT.4.12",
+      "number": 12,
+      "text": "I niech twój dom będzie jak dom Peresa, którego Tamar urodziła Judzie, z potomstwa, które PAN da ci z tej młodej kobiety.",
+      "sourceRefs": [
+        "orig.RUT.4.12"
+      ]
+    },
+    {
+      "id": "RUT.4.13",
+      "number": 13,
+      "text": "I Boaz wziął Rut, i stała się jego żoną, i wszedł do niej, i PAN dał jej poczęcie, i urodziła syna.",
+      "sourceRefs": [
+        "orig.RUT.4.13"
+      ]
+    },
+    {
+      "id": "RUT.4.14",
+      "number": 14,
+      "text": "I kobiety powiedziały do Noemi: Błogosławiony niech będzie PAN, który dziś nie zostawił cię bez wykupiciela; i niech jego imię będzie sławne w Izraelu.",
+      "sourceRefs": [
+        "orig.RUT.4.14"
+      ]
+    },
+    {
+      "id": "RUT.4.15",
+      "number": 15,
+      "text": "I będzie dla ciebie odnowicielem życia i podporą twojej starości, gdyż twoja synowa, która cię miłuje, urodziła go, ona, która jest dla ciebie lepsza niż siedmiu synów.",
+      "sourceRefs": [
+        "orig.RUT.4.15"
+      ]
+    },
+    {
+      "id": "RUT.4.16",
+      "number": 16,
+      "text": "I Noemi wzięła dziecko, położyła je na swoim łonie i stała się jego piastunką.",
+      "sourceRefs": [
+        "orig.RUT.4.16"
+      ]
+    },
+    {
+      "id": "RUT.4.17",
+      "number": 17,
+      "text": "I sąsiadki nadały mu imię, mówiąc: Syn urodził się Noemi; i nazwały jego imię Obed. On jest ojcem Isaja, ojca Dawida.",
+      "sourceRefs": [
+        "orig.RUT.4.17"
+      ]
+    },
+    {
+      "id": "RUT.4.18",
+      "number": 18,
+      "text": "A oto rodowód Peresa: Peres spłodził Chesrona,",
+      "sourceRefs": [
+        "orig.RUT.4.18"
+      ]
+    },
+    {
+      "id": "RUT.4.19",
+      "number": 19,
+      "text": "a Chesron spłodził Rama, a Ram spłodził Amminadaba,",
+      "sourceRefs": [
+        "orig.RUT.4.19"
+      ]
+    },
+    {
+      "id": "RUT.4.20",
+      "number": 20,
+      "text": "a Amminadab spłodził Nachszona, a Nachszon spłodził Salmę,",
+      "sourceRefs": [
+        "orig.RUT.4.20"
+      ]
+    },
+    {
+      "id": "RUT.4.21",
+      "number": 21,
+      "text": "a Salmon spłodził Boaza, a Boaz spłodził Obeda,",
+      "sourceRefs": [
+        "orig.RUT.4.21"
+      ]
+    },
+    {
+      "id": "RUT.4.22",
+      "number": 22,
+      "text": "a Obed spłodził Isaja, a Isaj spłodził Dawida.",
+      "sourceRefs": [
+        "orig.RUT.4.22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.RUT.4.1",
+      "verseNumber": 1,
+      "text": "וּבֹעַז עָלָה הַשַּׁעַר וַיֵּשֶׁב שָׁם וְהִנֵּה הַגֹּאֵל עֹבֵר אֲשֶׁר דִּבֶּר־בֹּעַז וַיֹּאמֶר סוּרָה שְׁבָה־פֹּה פְּלֹנִי אַלְמֹנִי וַיָּסַר וַיֵּשֵׁב ׃ Lematy: וּבֹעַז (1162); עָלָה (5927); הַשַּׁעַר (8179); וַיֵּשֶׁב (3427); שָׁם (8033); וְהִנֵּה (2009); הַגֹּאֵל (1350); עֹבֵר (5674); אֲשֶׁר (834); דִּבֶּר (1696); בֹּעַז (1162); וַיֹּאמֶר (559); סוּרָה (5493); שְׁבָה (3427); פֹּה (6311); פְּלֹנִי (6423); אַלְמֹנִי (492); וַיָּסַר (5493); וַיֵּשֵׁב (3427)."
+    },
+    {
+      "id": "orig.RUT.4.2",
+      "verseNumber": 2,
+      "text": "וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ־פֹה וַיֵּשֵׁבוּ ׃ Lematy: וַיִּקַּח (3947); עֲשָׂרָה (6235); אֲנָשִׁים (376); מִזִּקְנֵי (2205); הָעִיר (5892); וַיֹּאמֶר (559); שְׁבוּ (3427); פֹה (6311); וַיֵּשֵׁבוּ (3427)."
+    },
+    {
+      "id": "orig.RUT.4.3",
+      "verseNumber": 3,
+      "text": "וַיֹּאמֶר לַגֹּאֵל חֶלְקַת הַשָּׂדֶה אֲשֶׁר לְאָחִינוּ לֶאֱלִימֶלֶךְ מָכְרָה נָעֳמִי הַשָּׁבָה מִשְּׂדֵה מוֹאָב ׃ Lematy: וַיֹּאמֶר (559); לַגֹּאֵל (1350); חֶלְקַת (2513); הַשָּׂדֶה (7704); אֲשֶׁר (834); לְאָחִינוּ (251); לֶאֱלִימֶלֶךְ (458); מָכְרָה (4376); נָעֳמִי (5281); הַשָּׁבָה (7725); מִשְּׂדֵה (7704); מוֹאָב (4124)."
+    },
+    {
+      "id": "orig.RUT.4.4",
+      "verseNumber": 4,
+      "text": "וַאֲנִי אָמַרְתִּי אֶגְלֶה אָזְנְךָ לֵאמֹר קְנֵה נֶגֶד הַיֹּשְׁבִים וְנֶגֶד זִקְנֵי עַמִּי אִם־תִּגְאַל גְּאָל וְאִם־לֹא יִגְאַל הַגִּידָה לִּי ואדע כִּי אֵין זוּלָתְךָ לִגְאוֹל וְאָנֹכִי אַחֲרֶיךָ וַיֹּאמֶר אָנֹכִי אֶגְאָל ׃ Lematy: וַאֲנִי (589); אָמַרְתִּי (559); אֶגְלֶה (1540); אָזְנְךָ (241); לֵאמֹר (559); קְנֵה (7069); נֶגֶד (5048); הַיֹּשְׁבִים (3427); וְנֶגֶד (5048); זִקְנֵי (2205); עַמִּי (5971); אִם (518); תִּגְאַל (1350); גְּאָל (1350); וְאִם (518); לֹא (3808); יִגְאַל (1350); הַגִּידָה (5046); לִּי (—); ואדע (3045); כִּי (3588); אֵין (369); זוּלָתְךָ (2108); לִגְאוֹל (1350); וְאָנֹכִי (595); אַחֲרֶיךָ (310); וַיֹּאמֶר (559); אָנֹכִי (595); אֶגְאָל (1350)."
+    },
+    {
+      "id": "orig.RUT.4.5",
+      "verseNumber": 5,
+      "text": "וַיֹּאמֶר בֹּעַז בְּיוֹם־קְנוֹתְךָ הַשָּׂדֶה מִיַּד נָעֳמִי וּמֵאֵת רוּת הַמּוֹאֲבִיָּה אֵשֶׁת־הַמֵּת קניתי לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ ׃ Lematy: וַיֹּאמֶר (559); בֹּעַז (1162); בְּיוֹם (3117); קְנוֹתְךָ (7069); הַשָּׂדֶה (7704); מִיַּד (3027); נָעֳמִי (5281); וּמֵאֵת (853); רוּת (7327); הַמּוֹאֲבִיָּה (4125); אֵשֶׁת (802); הַמֵּת (4191); קניתי (7069); לְהָקִים (6965); שֵׁם (8034); הַמֵּת (4191); עַל (5921); נַחֲלָתוֹ (5159)."
+    },
+    {
+      "id": "orig.RUT.4.6",
+      "verseNumber": 6,
+      "text": "וַיֹּאמֶר הַגֹּאֵל לֹא אוּכַל לגאול־לִי פֶּן־אַשְׁחִית אֶת־נַחֲלָתִי גְּאַל־לְךָ אַתָּה אֶת־גְּאֻלָּתִי כִּי לֹא־אוּכַל לִגְאֹל ׃ Lematy: וַיֹּאמֶר (559); הַגֹּאֵל (1350); לֹא (3808); אוּכַל (3201); לגאול (1350); לִי (—); פֶּן (6435); אַשְׁחִית (7843); אֶת (853); נַחֲלָתִי (5159); גְּאַל (1350); לְךָ (—); אַתָּה (859); אֶת (853); גְּאֻלָּתִי (1353); כִּי (3588); לֹא (3808); אוּכַל (3201); לִגְאֹל (1350)."
+    },
+    {
+      "id": "orig.RUT.4.7",
+      "verseNumber": 7,
+      "text": "וְזֹאת לְפָנִים בְּיִשְׂרָאֵל עַל־הַגְּאוּלָּה וְעַל־הַתְּמוּרָה לְקַיֵּם כָּל־דָּבָר שָׁלַף אִישׁ נַעֲלוֹ וְנָתַן לְרֵעֵהוּ וְזֹאת הַתְּעוּדָה בְּיִשְׂרָאֵל ׃ Lematy: וְזֹאת (2063); לְפָנִים (6440); בְּיִשְׂרָאֵל (3478); עַל (5921); הַגְּאוּלָּה (1353); וְעַל (5921); הַתְּמוּרָה (8545); לְקַיֵּם (6965); כָּל (3605); דָּבָר (1697); שָׁלַף (8025); אִישׁ (376); נַעֲלוֹ (5275); וְנָתַן (5414); לְרֵעֵהוּ (7453); וְזֹאת (2063); הַתְּעוּדָה (8584); בְּיִשְׂרָאֵל (3478)."
+    },
+    {
+      "id": "orig.RUT.4.8",
+      "verseNumber": 8,
+      "text": "וַיֹּאמֶר הַגֹּאֵל לְבֹעַז קְנֵה־לָךְ וַיִּשְׁלֹף נַעֲלוֹ ׃ Lematy: וַיֹּאמֶר (559); הַגֹּאֵל (1350); לְבֹעַז (1162); קְנֵה (7069); לָךְ (—); וַיִּשְׁלֹף (8025); נַעֲלוֹ (5275)."
+    },
+    {
+      "id": "orig.RUT.4.9",
+      "verseNumber": 9,
+      "text": "וַיֹּאמֶר בֹּעַז לַזְּקֵנִים וְכָל־הָעָם עֵדִים אַתֶּם הַיּוֹם כִּי קָנִיתִי אֶת־כָּל־אֲשֶׁר לֶאֱלִימֶלֶךְ וְאֵת כָּל־אֲשֶׁר לְכִלְיוֹן וּמַחְלוֹן מִיַּד נָעֳמִי ׃ Lematy: וַיֹּאמֶר (559); בֹּעַז (1162); לַזְּקֵנִים (2205); וְכָל (3605); הָעָם (5971); עֵדִים (5707); אַתֶּם (859); הַיּוֹם (3117); כִּי (3588); קָנִיתִי (7069); אֶת (853); כָּל (3605); אֲשֶׁר (834); לֶאֱלִימֶלֶךְ (458); וְאֵת (853); כָּל (3605); אֲשֶׁר (834); לְכִלְיוֹן (3630); וּמַחְלוֹן (4248); מִיַּד (3027); נָעֳמִי (5281)."
+    },
+    {
+      "id": "orig.RUT.4.10",
+      "verseNumber": 10,
+      "text": "וְגַם אֶת־רוּת הַמֹּאֲבִיָּה אֵשֶׁת מַחְלוֹן קָנִיתִי לִי לְאִשָּׁה לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת מֵעִם אֶחָיו וּמִשַּׁעַר מְקוֹמוֹ עֵדִים אַתֶּם הַיּוֹם ׃ Lematy: וְגַם (1571); אֶת (853); רוּת (7327); הַמֹּאֲבִיָּה (4125); אֵשֶׁת (802); מַחְלוֹן (4248); קָנִיתִי (7069); לִי (—); לְאִשָּׁה (802); לְהָקִים (6965); שֵׁם (8034); הַמֵּת (4191); עַל (5921); נַחֲלָתוֹ (5159); וְלֹא (3808); יִכָּרֵת (3772); שֵׁם (8034); הַמֵּת (4191); מֵעִם (5973); אֶחָיו (251); וּמִשַּׁעַר (8179); מְקוֹמוֹ (4725); עֵדִים (5707); אַתֶּם (859); הַיּוֹם (3117)."
+    },
+    {
+      "id": "orig.RUT.4.11",
+      "verseNumber": 11,
+      "text": "וַיֹּאמְרוּ כָּל־הָעָם אֲשֶׁר־בַּשַּׁעַר וְהַזְּקֵנִים עֵדִים יִתֵּן יְהוָה אֶת־הָאִשָּׁה הַבָּאָה אֶל־בֵּיתֶךָ כְּרָחֵל ׀ וּכְלֵאָה אֲשֶׁר בָּנוּ שְׁתֵּיהֶם אֶת־בֵּית יִשְׂרָאֵל וַעֲשֵׂה־חַיִל בְּאֶפְרָתָה וּקְרָא־שֵׁם בְּבֵית לָחֶם ׃ Lematy: וַיֹּאמְרוּ (559); כָּל (3605); הָעָם (5971); אֲשֶׁר (834); בַּשַּׁעַר (8179); וְהַזְּקֵנִים (2205); עֵדִים (5707); יִתֵּן (5414); יְהוָה (3068); אֶת (853); הָאִשָּׁה (802); הַבָּאָה (935); אֶל (413); בֵּיתֶךָ (1004); כְּרָחֵל (7354); וּכְלֵאָה (3812); אֲשֶׁר (834); בָּנוּ (1129); שְׁתֵּיהֶם (8147); אֶת (853); בֵּית (1004); יִשְׂרָאֵל (3478); וַעֲשֵׂה (6213); חַיִל (2428); בְּאֶפְרָתָה (672); וּקְרָא (7121); שֵׁם (8034); בְּבֵית (1035); לָחֶם (1035)."
+    },
+    {
+      "id": "orig.RUT.4.12",
+      "verseNumber": 12,
+      "text": "וִיהִי בֵיתְךָ כְּבֵית פֶּרֶץ אֲשֶׁר־יָלְדָה תָמָר לִיהוּדָה מִן־הַזֶּרַע אֲשֶׁר יִתֵּן יְהוָה לְךָ מִן־הַנַּעֲרָה הַזֹּאת ׃ Lematy: וִיהִי (1961); בֵיתְךָ (1004); כְּבֵית (1004); פֶּרֶץ (6557); אֲשֶׁר (834); יָלְדָה (3205); תָמָר (8559); לִיהוּדָה (3063); מִן (4480); הַזֶּרַע (2233); אֲשֶׁר (834); יִתֵּן (5414); יְהוָה (3068); לְךָ (—); מִן (4480); הַנַּעֲרָה (5291); הַזֹּאת (2063)."
+    },
+    {
+      "id": "orig.RUT.4.13",
+      "verseNumber": 13,
+      "text": "וַיִּקַּח בֹּעַז אֶת־רוּת וַתְּהִי־לוֹ לְאִשָּׁה וַיָּבֹא אֵלֶיהָ וַיִּתֵּן יְהוָה לָהּ הֵרָיוֹן וַתֵּלֶד בֵּן ׃ Lematy: וַיִּקַּח (3947); בֹּעַז (1162); אֶת (853); רוּת (7327); וַתְּהִי (1961); לוֹ (—); לְאִשָּׁה (802); וַיָּבֹא (935); אֵלֶיהָ (413); וַיִּתֵּן (5414); יְהוָה (3068); לָהּ (—); הֵרָיוֹן (2032); וַתֵּלֶד (3205); בֵּן (1121)."
+    },
+    {
+      "id": "orig.RUT.4.14",
+      "verseNumber": 14,
+      "text": "וַתֹּאמַרְנָה הַנָּשִׁים אֶל־נָעֳמִי בָּרוּךְ יְהוָה אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל הַיּוֹם וְיִקָּרֵא שְׁמוֹ בְּיִשְׂרָאֵל ׃ Lematy: וַתֹּאמַרְנָה (559); הַנָּשִׁים (802); אֶל (413); נָעֳמִי (5281); בָּרוּךְ (1288); יְהוָה (3068); אֲשֶׁר (834); לֹא (3808); הִשְׁבִּית (7673); לָךְ (—); גֹּאֵל (1350); הַיּוֹם (3117); וְיִקָּרֵא (7121); שְׁמוֹ (8034); בְּיִשְׂרָאֵל (3478)."
+    },
+    {
+      "id": "orig.RUT.4.15",
+      "verseNumber": 15,
+      "text": "וְהָיָה לָךְ לְמֵשִׁיב נֶפֶשׁ וּלְכַלְכֵּל אֶת־שֵׂיבָתֵךְ כִּי כַלָּתֵךְ אֲשֶׁר־אֲהֵבַתֶךְ יְלָדַתּוּ אֲשֶׁר־הִיא טוֹבָה לָךְ מִשִּׁבְעָה בָּנִים ׃ Lematy: וְהָיָה (1961); לָךְ (—); לְמֵשִׁיב (7725); נֶפֶשׁ (5315); וּלְכַלְכֵּל (3557); אֶת (853); שֵׂיבָתֵךְ (7872); כִּי (3588); כַלָּתֵךְ (3618); אֲשֶׁר (834); אֲהֵבַתֶךְ (157); יְלָדַתּוּ (3205); אֲשֶׁר (834); הִיא (1931); טוֹבָה (2896); לָךְ (—); מִשִּׁבְעָה (7651); בָּנִים (1121)."
+    },
+    {
+      "id": "orig.RUT.4.16",
+      "verseNumber": 16,
+      "text": "וַתִּקַּח נָעֳמִי אֶת־הַיֶּלֶד וַתְּשִׁתֵהוּ בְחֵיקָהּ וַתְּהִי־לוֹ לְאֹמֶנֶת ׃ Lematy: וַתִּקַּח (3947); נָעֳמִי (5281); אֶת (853); הַיֶּלֶד (3206); וַתְּשִׁתֵהוּ (7896); בְחֵיקָהּ (2436); וַתְּהִי (1961); לוֹ (—); לְאֹמֶנֶת (539)."
+    },
+    {
+      "id": "orig.RUT.4.17",
+      "verseNumber": 17,
+      "text": "וַתִּקְרֶאנָה לוֹ הַשְּׁכֵנוֹת שֵׁם לֵאמֹר יֻלַּד־בֵּן לְנָעֳמִי וַתִּקְרֶאנָה שְׁמוֹ עוֹבֵד הוּא אֲבִי־יִשַׁי אֲבִי דָוִד ׃ פ Lematy: וַתִּקְרֶאנָה (7121); לוֹ (—); הַשְּׁכֵנוֹת (7934); שֵׁם (8034); לֵאמֹר (559); יֻלַּד (3205); בֵּן (1121); לְנָעֳמִי (5281); וַתִּקְרֶאנָה (7121); שְׁמוֹ (8034); עוֹבֵד (5744); הוּא (1931); אֲבִי (1); יִשַׁי (3448); אֲבִי (1); דָוִד (1732)."
+    },
+    {
+      "id": "orig.RUT.4.18",
+      "verseNumber": 18,
+      "text": "וְאֵלֶּה תּוֹלְדוֹת פָּרֶץ פֶּרֶץ הוֹלִיד אֶת־חֶצְרוֹן ׃ Lematy: וְאֵלֶּה (428); תּוֹלְדוֹת (8435); פָּרֶץ (6557); פֶּרֶץ (6557); הוֹלִיד (3205); אֶת (853); חֶצְרוֹן (2696)."
+    },
+    {
+      "id": "orig.RUT.4.19",
+      "verseNumber": 19,
+      "text": "וְחֶצְרוֹן הוֹלִיד אֶת־רָם וְרָם הוֹלִיד אֶת־עַמִּינָדָב ׃ Lematy: וְחֶצְרוֹן (2696); הוֹלִיד (3205); אֶת (853); רָם (7410); וְרָם (7410); הוֹלִיד (3205); אֶת (853); עַמִּינָדָב (5992)."
+    },
+    {
+      "id": "orig.RUT.4.20",
+      "verseNumber": 20,
+      "text": "וְעַמִּינָדָב הוֹלִיד אֶת־נַחְשׁוֹן וְנַחְשׁוֹן הוֹלִיד אֶת־שַׂלְמָה ׃ Lematy: וְעַמִּינָדָב (5992); הוֹלִיד (3205); אֶת (853); נַחְשׁוֹן (5177); וְנַחְשׁוֹן (5177); הוֹלִיד (3205); אֶת (853); שַׂלְמָה (8009)."
+    },
+    {
+      "id": "orig.RUT.4.21",
+      "verseNumber": 21,
+      "text": "וְשַׂלְמוֹן הוֹלִיד אֶת־בֹּעַז וּבֹעַז הוֹלִיד אֶת־עוֹבֵד ׃ Lematy: וְשַׂלְמוֹן (8012); הוֹלִיד (3205); אֶת (853); בֹּעַז (1162); וּבֹעַז (1162); הוֹלִיד (3205); אֶת (853); עוֹבֵד (5744)."
+    },
+    {
+      "id": "orig.RUT.4.22",
+      "verseNumber": 22,
+      "text": "וְעֹבֵד הוֹלִיד אֶת־יִשָׁי וְיִשַׁי הוֹלִיד אֶת־דָּוִד ׃ Lematy: וְעֹבֵד (5744); הוֹלִיד (3205); אֶת (853); יִשָׁי (3448); וְיִשַׁי (3448); הוֹלִיד (3205); אֶת (853); דָּוִד (1732)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.RUT.4",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Boaz przy bramie i wykupiciel „taki a taki” → dziesięciu starszych → działka Elimeleka sprzedana przez Noemi → odsłonięcie ucha: wykup albo powiedz → warunek: Rut Moabitka i wzbudzenie imienia zmarłego → odmowa z obawy o własne dziedzictwo → zwyczaj sandała jako świadectwa → zdjęcie sandała → Boaz ogłasza nabycie wobec świadków → błogosławieństwo: Rachela i Lea, dzielność w Efrata, imię w Betlejem, dom Peresa → małżeństwo i poczęcie dane przez PANA → kobiety błogosławią PANA za wykupiciela → odnowiciel życia, synowa lepsza niż siedmiu synów → Noemi piastunką → Obed, ojciec Isaja, ojca Dawida → rodowód Peresa do Dawida.\n- פְּלֹנִי אַלְמֹנִי (werset pierwszy) oddano „taki a taki” — karta decyzji; imię celowo nienazwane w tekście.\n- עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר (werset drugi) oddano „dziesięciu mężczyzn spośród starszych miasta” — liczba słownie.\n- אֶגְלֶה אָזְנְךָ (werset czwarty) oddano „Odsłonię twoje ucho” — karta decyzji; אֵין זוּלָתְךָ לִגְאוֹל וְאָנֹכִי אַחֲרֶיךָ „nie ma nikogo oprócz ciebie, aby wykupić, a ja jestem po tobie”. Ketiw/qere ואדע / וְאֵדְעָה — karta decyzji.\n- לְהָקִים שֵׁם־הַמֵּת עַל־נַחֲלָתוֹ (wersety piąty i dziesiąty) oddano „aby wzbudzić imię zmarłego na jego dziedzictwie” — karta decyzji; ketiw/qere קניתי / קָנִיתָה w wersecie piątym zmienia osobę: za qere „nabędziesz” — karta decyzji.\n- פֶּן־אַשְׁחִית אֶת־נַחֲלָתִי (werset szósty) oddano „abym nie zniszczył mojego dziedzictwa”; גְּאֻלָּתִי „moje prawo wykupu” — karta decyzji; ketiw/qere לגאול / לִגְאָל.\n- עַל־הַגְּאוּלָּה וְעַל־הַתְּמוּרָה (werset siódmy) oddano „co do wykupu i wymiany”; שָׁלַף אִישׁ נַעֲלוֹ „człowiek zdejmował swój sandał”; וְזֹאת הַתְּעוּדָה „i takie było świadectwo” — karta decyzji.\n- קָנִיתִי לִי לְאִשָּׁה (werset dziesiąty) oddano „nabyłem sobie za żonę” — karta decyzji o קָנָה wobec osoby; וְלֹא־יִכָּרֵת שֵׁם־הַמֵּת „aby imię zmarłego nie zostało odcięte”.\n- וַעֲשֵׂה־חַיִל בְּאֶפְרָתָה וּקְרָא־שֵׁם בְּבֵית לָחֶם (werset jedenasty) oddano „działaj dzielnie w Efrata, i zdobądź imię w Betlejem” — karta decyzji; שְׁתֵּיהֶם „obie” — liczba słownie.\n- מִן־הַזֶּרַע (werset dwunasty) oddano „z potomstwa” — karta decyzji o זֶרַע.\n- וַיִּתֵּן יְהוָה לָהּ הֵרָיוֹן (werset trzynasty) oddano „i PAN dał jej poczęcie”.\n- אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל הַיּוֹם (werset czternasty) oddano „który dziś nie zostawił cię bez wykupiciela” — karta decyzji.\n- לְמֵשִׁיב נֶפֶשׁ וּלְכַלְכֵּל אֶת־שֵׂיבָתֵךְ (werset piętnasty) oddano „odnowicielem życia i podporą twojej starości” — karta decyzji; טוֹבָה לָךְ מִשִּׁבְעָה בָּנִים „lepsza dla ciebie niż siedmiu synów” — liczba słownie.\n- וַתְּהִי־לוֹ לְאֹמֶנֶת (werset szesnasty) oddano „stała się jego piastunką” — karta decyzji.\n- יֻלַּד־בֵּן לְנָעֳמִי (werset siedemnasty) oddano „Syn urodził się Noemi”.\n- תּוֹלְדוֹת פָּרֶץ (werset osiemnasty) oddano „rodowód Peresa”; w wersecie dwudziestym שַׂלְמָה „Salma”, w dwudziestym pierwszym שַׂלְמוֹן „Salmon” — obie formy zachowane jak w oryginale — karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. גֹאֵל / גָּאַל (rozdziały trzeci i czwarty). A) „wykupiciel / wykupić” (rekomenduję) czy B) „odkupiciel / odkupić” czy C) „krewny-opiekun / dopełnić obowiązku krewnego”? Status: YELLOW.\n2. פְּלֹנִי אַלְמֹנִי (werset pierwszy). A) „taki a taki” (rekomenduję) czy B) „przyjacielu” czy C) transliteracja „peloni almoni”? Status: YELLOW.\n3. אֶגְלֶה אָזְנְךָ (werset czwarty). A) „Odsłonię twoje ucho” (rekomenduję) czy B) „Powiem ci na ucho” czy C) „Przedstawię ci sprawę”? Status: YELLOW.\n4. לְהָקִים שֵׁם־הַמֵּת (wersety piąty i dziesiąty). A) „wzbudzić imię zmarłego” (rekomenduję) czy B) „zachować imię zmarłego” czy C) „utrzymać ród zmarłego”? Status: YELLOW.\n5. גְּאֻלָּה (wersety szósty i siódmy). A) „prawo wykupu / wykup” (rekomenduję) czy B) „odkupienie” czy C) „obowiązek wykupu”? Status: YELLOW.\n6. הַתְּעוּדָה (werset siódmy). A) „świadectwo” (rekomenduję) czy B) „poświadczenie” czy C) „zwyczaj potwierdzający”? Status: YELLOW.\n7. קָנִיתִי לִי לְאִשָּׁה (werset dziesiąty). A) „nabyłem sobie za żonę” (rekomenduję) czy B) „wziąłem sobie za żonę” czy C) „poślubiłem”? Status: YELLOW.\n8. וַעֲשֵׂה־חַיִל (werset jedenasty). A) „działaj dzielnie” (rekomenduję) czy B) „okazuj męstwo” czy C) „zdobywaj powodzenie”? Status: YELLOW.\n9. זֶרַע (werset dwunasty). A) „potomstwo” (rekomenduję) czy B) „nasienie” dosłownie czy C) „dzieci”? Status: YELLOW.\n10. לֹא הִשְׁבִּית לָךְ גֹּאֵל (werset czternasty). A) „nie zostawił cię bez wykupiciela” (rekomenduję) czy B) „nie pozbawił cię wykupiciela” czy C) „nie odmówił ci wykupiciela”? Status: YELLOW.\n11. לְמֵשִׁיב נֶפֶשׁ (werset piętnasty). A) „odnowiciel życia” (rekomenduję) czy B) „ten, który przywraca duszę” czy C) „pocieszyciel”? Status: YELLOW.\n12. אֹמֶנֶת (werset szesnasty). A) „piastunka” (rekomenduję) czy B) „opiekunka” czy C) „mamka”? Status: YELLOW.\n13. שַׂלְמָה / שַׂלְמוֹן (wersety dwudziesty i dwudziesty pierwszy). A) zachować obie formy: „Salma / Salmon” (rekomenduję) czy B) ujednolicić do „Salmon”? Status: YELLOW.\n14. Ketiw/qere (wersety czwarty, piąty, szósty). A) za qere we wszystkich (rekomenduję) czy B) za ketiw w wersecie piątym: „nabyłem”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na karcie decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Ruth.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wersety Oryginału: 22; wystąpienia חֶסֶד: 0; zapisy ketiw/qere sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.RUT.4",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPrzy bramie, wobec dziesięciu starszych, sprawa ukrytej nocy staje się jawnym świadectwem. Sandał zdjęty, imię zmarłego zachowane, a Noemi, która wróciła z pustymi rękami, trzyma na łonie Obeda.\n\nPytania: Czy moje sprawy wytrzymują światło bramy i świadków? Komu dziś mogę być odnowicielem życia?\n\nGest na dziś: załatw jedną odkładaną sprawę jawnie i uczciwie, do końca.\n\nModlitwa: PANIE, błogosławiony jesteś, że nie zostawiasz nas bez wykupiciela; odnów moje życie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
