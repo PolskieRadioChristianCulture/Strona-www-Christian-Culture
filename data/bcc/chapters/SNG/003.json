@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "SNG",
+  "slug": "piesn-nad-piesniami",
+  "bookName": "Pieśń nad Pieśniami",
+  "shortRef": "Pnp 3",
+  "chapter": 3,
+  "chapterTitle": "Pieśń nad Pieśniami — Rozdział 3",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.51.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ECC10-ECC12-SNG1-SNG7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/piesn-nad-piesniami/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Szukanie nocami i znalezienie ukochanego",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Nadchodząca z pustyni i łoże Salomona",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Lektyka króla i korona zaślubin",
+      "startVerse": 9,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "SNG.3.1",
+      "number": 1,
+      "text": "Na moim łożu nocami szukałam tego, którego kocha moja dusza; szukałam go, lecz nie znalazłam.",
+      "sourceRefs": [
+        "orig.SNG.3.1"
+      ]
+    },
+    {
+      "id": "SNG.3.2",
+      "number": 2,
+      "text": "Wstanę więc i obejdę miasto, ulice i place; będę szukać tego, którego kocha moja dusza. Szukałam go, lecz nie znalazłam.",
+      "sourceRefs": [
+        "orig.SNG.3.2"
+      ]
+    },
+    {
+      "id": "SNG.3.3",
+      "number": 3,
+      "text": "Spotkali mnie strażnicy obchodzący miasto. Czy widzieliście tego, którego kocha moja dusza?",
+      "sourceRefs": [
+        "orig.SNG.3.3"
+      ]
+    },
+    {
+      "id": "SNG.3.4",
+      "number": 4,
+      "text": "Ledwie ich minęłam, a już znalazłam tego, którego kocha moja dusza; pochwyciłam go i nie puszczę, aż wprowadzę go do domu mojej matki i do komnaty tej, która mnie poczęła.",
+      "sourceRefs": [
+        "orig.SNG.3.4"
+      ]
+    },
+    {
+      "id": "SNG.3.5",
+      "number": 5,
+      "text": "Zaklinam was, córki Jerozolimy, na gazele albo na łanie polne: nie budźcie i nie rozbudzajcie miłości, aż sama zechce.",
+      "sourceRefs": [
+        "orig.SNG.3.5"
+      ]
+    },
+    {
+      "id": "SNG.3.6",
+      "number": 6,
+      "text": "Kim jest ta, która nadchodzi z pustyni jak słupy dymu, wonna mirrą i kadzidłem, wszelkim proszkiem kupieckim?",
+      "sourceRefs": [
+        "orig.SNG.3.6"
+      ]
+    },
+    {
+      "id": "SNG.3.7",
+      "number": 7,
+      "text": "Oto łoże Salomona: sześćdziesięciu mocarzy jest wokół niego, spośród mocarzy Izraela.",
+      "sourceRefs": [
+        "orig.SNG.3.7"
+      ]
+    },
+    {
+      "id": "SNG.3.8",
+      "number": 8,
+      "text": "Wszyscy trzymają miecz, są wyćwiczeni w wojnie; każdy ma miecz przy swoim biodrze z powodu nocnych strachów.",
+      "sourceRefs": [
+        "orig.SNG.3.8"
+      ]
+    },
+    {
+      "id": "SNG.3.9",
+      "number": 9,
+      "text": "Król Salomon sprawił sobie lektykę z drzew Libanu.",
+      "sourceRefs": [
+        "orig.SNG.3.9"
+      ]
+    },
+    {
+      "id": "SNG.3.10",
+      "number": 10,
+      "text": "Jej słupy uczynił ze srebra, jej oparcie ze złota, jej siedzenie z purpury, a jej wnętrze wyłożył miłością córek Jerozolimy.",
+      "sourceRefs": [
+        "orig.SNG.3.10"
+      ]
+    },
+    {
+      "id": "SNG.3.11",
+      "number": 11,
+      "text": "Wyjdźcie i patrzcie, córki Syjonu, na króla Salomona, na koronę, którą ukoronowała go jego matka w dniu jego zaślubin i w dniu radości jego serca.",
+      "sourceRefs": [
+        "orig.SNG.3.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.SNG.3.1",
+      "verseNumber": 1,
+      "text": "עַל־מִשְׁכָּבִי֙ בַּלֵּיל֔וֹת בִּקַּ֕שְׁתִּי אֵ֥ת שֶׁאָהֲבָ֖ה נַפְשִׁ֑י בִּקַּשְׁתִּ֖יו וְלֹ֥א מְצָאתִֽיו ׃ Lematy: עַל (5921 a); מִשְׁכָּבִי֙ (4904); בַּלֵּיל֔וֹת (b/3915); בִּקַּ֕שְׁתִּי (1245); אֵ֥ת (853); שֶׁאָהֲבָ֖ה (s/157); נַפְשִׁ֑י (5315); בִּקַּשְׁתִּ֖יו (1245); וְלֹ֥א (c/3808); מְצָאתִֽיו (4672)."
+    },
+    {
+      "id": "orig.SNG.3.2",
+      "verseNumber": 2,
+      "text": "אָק֨וּמָה נָּ֜א וַאֲסוֹבְבָ֣ה בָעִ֗יר בַּשְּׁוָקִים֙ וּבָ֣רְחֹב֔וֹת אֲבַקְשָׁ֕ה אֵ֥ת שֶׁאָהֲבָ֖ה נַפְשִׁ֑י בִּקַּשְׁתִּ֖יו וְלֹ֥א מְצָאתִֽיו ׃ Lematy: אָק֨וּמָה (6965 b); נָּ֜א (4994); וַאֲסוֹבְבָ֣ה (c/5437); בָעִ֗יר (b/5892 b); בַּשְּׁוָקִים֙ (b/7784); וּבָ֣רְחֹב֔וֹת (c/b/7339); אֲבַקְשָׁ֕ה (1245); אֵ֥ת (853); שֶׁאָהֲבָ֖ה (s/157); נַפְשִׁ֑י (5315); בִּקַּשְׁתִּ֖יו (1245); וְלֹ֥א (c/3808); מְצָאתִֽיו (4672)."
+    },
+    {
+      "id": "orig.SNG.3.3",
+      "verseNumber": 3,
+      "text": "מְצָא֨וּנִי֙ הַשֹּׁ֣מְרִ֔ים הַסֹּבְבִ֖ים בָּעִ֑יר אֵ֛ת שֶׁאָהֲבָ֥ה נַפְשִׁ֖י רְאִיתֶֽם ׃ Lematy: מְצָא֨וּנִי֙ (4672); הַשֹּׁ֣מְרִ֔ים (d/8104); הַסֹּבְבִ֖ים (d/5437); בָּעִ֑יר (b/5892 b); אֵ֛ת (853); שֶׁאָהֲבָ֥ה (s/157); נַפְשִׁ֖י (5315); רְאִיתֶֽם (7200)."
+    },
+    {
+      "id": "orig.SNG.3.4",
+      "verseNumber": 4,
+      "text": "כִּמְעַט֙ שֶׁעָבַ֣רְתִּי מֵהֶ֔ם עַ֣ד שֶֽׁמָּצָ֔אתִי אֵ֥ת שֶׁאָהֲבָ֖ה נַפְשִׁ֑י אֲחַזְתִּיו֙ וְלֹ֣א אַרְפֶּ֔נּוּ עַד־שֶׁ֤הֲבֵיאתִיו֙ אֶל־בֵּ֣ית אִמִּ֔י וְאֶל־חֶ֖דֶר הוֹרָתִֽי ׃ Lematy: כִּמְעַט֙ (k/4592); שֶׁעָבַ֣רְתִּי (s/5674 a); מֵהֶ֔ם (m); עַ֣ד (5704); שֶֽׁמָּצָ֔אתִי (s/4672); אֵ֥ת (853); שֶׁאָהֲבָ֖ה (s/157); נַפְשִׁ֑י (5315); אֲחַזְתִּיו֙ (270); וְלֹ֣א (c/3808); אַרְפֶּ֔נּוּ (7503); עַד (5704); שֶׁ֤הֲבֵיאתִיו֙ (s/935); אֶל (413); בֵּ֣ית (1004 b); אִמִּ֔י (517); וְאֶל (c/413); חֶ֖דֶר (2315); הוֹרָתִֽי (2029)."
+    },
+    {
+      "id": "orig.SNG.3.5",
+      "verseNumber": 5,
+      "text": "הִשְׁבַּ֨עְתִּי אֶתְכֶ֜ם בְּנ֤וֹת יְרוּשָׁלִַ֨ם֙ בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה אִם־תָּעִ֧ירוּ ׀ וְֽאִם־תְּעֽוֹרְר֛וּ אֶת־הָאַהֲבָ֖ה עַ֥ד שֶׁתֶּחְפָּֽץ ׃ ס Lematy: הִשְׁבַּ֨עְתִּי (7650); אֶתְכֶ֜ם (853); בְּנ֤וֹת (1323); יְרוּשָׁלִַ֨ם֙ (3389); בִּצְבָא֔וֹת (b/6643 b); א֖וֹ (176 a); בְּאַיְל֣וֹת (b/355); הַשָּׂדֶ֑ה (d/7704 b); אִם (518 a); תָּעִ֧ירוּ (5782); וְֽאִם (c/518 a); תְּעֽוֹרְר֛וּ (5782); אֶת (853); הָאַהֲבָ֖ה (d/160); עַ֥ד (5704); שֶׁתֶּחְפָּֽץ (s/2654 a)."
+    },
+    {
+      "id": "orig.SNG.3.6",
+      "verseNumber": 6,
+      "text": "מִ֣י זֹ֗את עֹלָה֙ מִן־הַמִּדְבָּ֔ר כְּתִֽימֲר֖וֹת עָשָׁ֑ן מְקֻטֶּ֤רֶת מוֹר֙ וּלְבוֹנָ֔ה מִכֹּ֖ל אַבְקַ֥ת רוֹכֵֽל ׃ Lematy: מִ֣י (4310); זֹ֗את (2063); עֹלָה֙ (5927); מִן (4480 a); הַמִּדְבָּ֔ר (d/4057 b); כְּתִֽימֲר֖וֹת (k/8490); עָשָׁ֑ן (6227); מְקֻטֶּ֤רֶת (6999 a); מוֹר֙ (4753); וּלְבוֹנָ֔ה (c/3828); מִכֹּ֖ל (m/3605); אַבְקַ֥ת (81); רוֹכֵֽל (7402)."
+    },
+    {
+      "id": "orig.SNG.3.7",
+      "verseNumber": 7,
+      "text": "הִנֵּ֗ה מִטָּתוֹ֙ שֶׁלִּשְׁלֹמֹ֔ה שִׁשִּׁ֥ים גִּבֹּרִ֖ים סָבִ֣יב לָ֑הּ מִגִּבֹּרֵ֖י יִשְׂרָאֵֽל ׃ Lematy: הִנֵּ֗ה (2009); מִטָּתוֹ֙ (4296); שֶׁלִּשְׁלֹמֹ֔ה (s/l/8010); שִׁשִּׁ֥ים (8346); גִּבֹּרִ֖ים (1368); סָבִ֣יב (5439); לָ֑הּ (l); מִגִּבֹּרֵ֖י (m/1368); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.SNG.3.8",
+      "verseNumber": 8,
+      "text": "כֻּלָּם֙ אֲחֻ֣זֵי חֶ֔רֶב מְלֻמְּדֵ֖י מִלְחָמָ֑ה אִ֤ישׁ חַרְבּוֹ֙ עַל־יְרֵכ֔וֹ מִפַּ֖חַד בַּלֵּילּֽוֹת ׃ ס Lematy: כֻּלָּם֙ (3605); אֲחֻ֣זֵי (270); חֶ֔רֶב (2719); מְלֻמְּדֵ֖י (3925); מִלְחָמָ֑ה (4421); אִ֤ישׁ (376); חַרְבּוֹ֙ (2719); עַל (5921 a); יְרֵכ֔וֹ (3409); מִפַּ֖חַד (m/6343); בַּלֵּילּֽוֹת (b/3915)."
+    },
+    {
+      "id": "orig.SNG.3.9",
+      "verseNumber": 9,
+      "text": "אַפִּרְי֗וֹן עָ֤שָׂה לוֹ֙ הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה מֵעֲצֵ֖י הַלְּבָנֽוֹן ׃ Lematy: אַפִּרְי֗וֹן (668); עָ֤שָׂה (6213 a); לוֹ֙ (l); הַמֶּ֣לֶךְ (d/4428); שְׁלֹמֹ֔ה (8010); מֵעֲצֵ֖י (m/6086); הַלְּבָנֽוֹן (d/3844)."
+    },
+    {
+      "id": "orig.SNG.3.10",
+      "verseNumber": 10,
+      "text": "עַמּוּדָיו֙ עָ֣שָׂה כֶ֔סֶף רְפִידָת֣וֹ זָהָ֔ב מֶרְכָּב֖וֹ אַרְגָּמָ֑ן תּוֹכוֹ֙ רָצ֣וּף אַהֲבָ֔ה מִבְּנ֖וֹת יְרוּשָׁלִָֽם ׃ Lematy: עַמּוּדָיו֙ (5982); עָ֣שָׂה (6213 a); כֶ֔סֶף (3701); רְפִידָת֣וֹ (7507); זָהָ֔ב (2091); מֶרְכָּב֖וֹ (4817); אַרְגָּמָ֑ן (713); תּוֹכוֹ֙ (8432); רָצ֣וּף (7528); אַהֲבָ֔ה (160); מִבְּנ֖וֹת (m/1323); יְרוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.SNG.3.11",
+      "verseNumber": 11,
+      "text": "צְאֶ֧ינָה ׀ וּֽרְאֶ֛ינָה בְּנ֥וֹת צִיּ֖וֹן בַּמֶּ֣לֶךְ שְׁלֹמֹ֑ה בָּעֲטָרָ֗ה שֶׁעִטְּרָה־לּ֤וֹ אִמּוֹ֙ בְּי֣וֹם חֲתֻנָּת֔וֹ וּבְי֖וֹם שִׂמְחַ֥ת לִבּֽוֹ ׃ ס Lematy: צְאֶ֧ינָה (3318); וּֽרְאֶ֛ינָה (c/7200); בְּנ֥וֹת (1323); צִיּ֖וֹן (6726); בַּמֶּ֣לֶךְ (b/4428); שְׁלֹמֹ֑ה (8010); בָּעֲטָרָ֗ה (b/5850); שֶׁעִטְּרָה (s/5849 b); לּ֤וֹ (l); אִמּוֹ֙ (517); בְּי֣וֹם (b/3117); חֲתֻנָּת֔וֹ (2861); וּבְי֖וֹם (c/b/3117); שִׂמְחַ֥ת (8057); לִבּֽוֹ (3820 a)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.SNG.3",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: szukanie na łożu nocami tego, którego kocha dusza, bez znalezienia, wstanie i obejście miasta, ulic i placów w poszukiwaniu ukochanego, spotkanie strażników obchodzących miasto i pytanie o ukochanego, znalezienie go zaraz po minięciu strażników, pochwycenie i niepuszczenie aż do domu matki i komnaty rodzicielki, zaklęcie córek Jerozolimy na gazele i łanie polne, nadchodząca z pustyni jak słupy dymu wonna mirrą, kadzidłem i proszkiem kupieckim, łoże Salomona otoczone sześćdziesięciu mocarzami Izraela, wszyscy trzymający miecz i wyćwiczeni w wojnie z mieczem przy biodrze z powodu nocnych strachów, lektyka króla Salomona z drzew Libanu, słupy ze srebra, oparcie ze złota, siedzenie z purpury i wnętrze wyłożone miłością córek Jerozolimy, wezwanie córek Syjonu do wyjścia i patrzenia na króla Salomona w koronie od matki w dniu zaślubin i radości serca.\n- Mówcy według gramatyki: Mówcy wyłącznie według gramatyki hebrajskiej, bez alegorii doktrynalnej: wersety pierwszy–piąty — kobieta szukająca mężczyzny (sufiksy trzeciej osoby liczby pojedynczej rodzaju męskiego o szukanym: בִּקַּשְׁתִּיו, מְצָאתִיו, אֲחַזְתִּיו; dom matki i komnata rodzicielki mówiącej); w wersecie piątym do córek Jerozolimy zwracają się formy drugiej osoby liczby mnogiej rodzaju męskiego (אֶתְכֶם, תָּעִירוּ, תְּעוֹרְרוּ) — zapis zachowany i odnotowany, bez wyrównywania; werset szósty — pytanie o kobietę (מִי זֹאת עֹלָה, formy żeńskie o nadchodzącej), mówca nieoznaczony gramatyką; wersety siódmy–dziesiąty — opis łoża, mocarzy i lektyki Salomona bez oznaczonego mówcy; werset jedenasty — wezwanie do córek Syjonu (rozkazniki drugiej osoby liczby mnogiej rodzaju żeńskiego צְאֶינָה, רְאֶינָה), mówca nieoznaczony gramatyką.\n- על־משכבי בלילות בקשתי את שאהבה נפשי בקשתיו ולא מצאתיו ׃ (werset pierwszy) oddano „Na moim łożu nocami szukałam tego, którego kocha moja dusza; szukałam go, lecz nie znalazłam.” — karta decyzji.\n- אקומה נא ואסובבה בעיר בשוקים וברחבות אבקשה את שאהבה נפשי בקשתיו ולא מצאתיו ׃ (werset drugi) oddano „Wstanę więc i obejdę miasto, ulice i place; będę szukać tego, którego kocha moja dusza. Szukałam go, lecz nie znalazłam.” — karta decyzji.\n- מצאוני השמרים הסבבים בעיר את שאהבה נפשי ראיתם ׃ (werset trzeci) oddano „Spotkali mnie strażnicy obchodzący miasto. Czy widzieliście tego, którego kocha moja dusza?” — karta decyzji.\n- כמעט שעברתי מהם עד שמצאתי את שאהבה נפשי אחזתיו ולא ארפנו עד־שהביאתיו אל־בית אמי ואל־חדר הורתי ׃ (werset czwarty) oddano „Ledwie ich minęłam, a już znalazłam tego, którego kocha moja dusza; pochwyciłam go i nie puszczę, aż wprowadzę go do domu mojej matki i do komnaty tej, która mnie poczęła.” — karta decyzji.\n- השבעתי אתכם בנות ירושלם בצבאות או באילות השדה אם־תעירו ׀ ואם־תעוררו את־האהבה עד שתחפץ ׃ ס (werset piąty) oddano „Zaklinam was, córki Jerozolimy, na gazele albo na łanie polne: nie budźcie i nie rozbudzajcie miłości, aż sama zechce.” — karta decyzji.\n- מי זאת עלה מן־המדבר כתימרות עשן מקטרת מור ולבונה מכל אבקת רוכל ׃ (werset szósty) oddano „Kim jest ta, która nadchodzi z pustyni jak słupy dymu, wonna mirrą i kadzidłem, wszelkim proszkiem kupieckim?” — karta decyzji.\n- הנה מטתו שלשלמה ששים גברים סביב לה מגברי ישראל ׃ (werset siódmy) oddano „Oto łoże Salomona: sześćdziesięciu mocarzy jest wokół niego, spośród mocarzy Izraela.” — karta decyzji.\n- כלם אחזי חרב מלמדי מלחמה איש חרבו על־ירכו מפחד בלילות ׃ ס (werset ósmy) oddano „Wszyscy trzymają miecz, są wyćwiczeni w wojnie; każdy ma miecz przy swoim biodrze z powodu nocnych strachów.” — karta decyzji.\n- אפריון עשה לו המלך שלמה מעצי הלבנון ׃ (werset dziewiąty) oddano „Król Salomon sprawił sobie lektykę z drzew Libanu.” — karta decyzji.\n- עמודיו עשה כסף רפידתו זהב מרכבו ארגמן תוכו רצוף אהבה מבנות ירושלם ׃ (werset dziesiąty) oddano „Jej słupy uczynił ze srebra, jej oparcie ze złota, jej siedzenie z purpury, a jej wnętrze wyłożył miłością córek Jerozolimy.” — karta decyzji.\n- צאינה ׀ וראינה בנות ציון במלך שלמה בעטרה שעטרה־לו אמו ביום חתנתו וביום שמחת לבו ׃ ס (werset jedenasty) oddano „Wyjdźcie i patrzcie, córki Syjonu, na króla Salomona, na koronę, którą ukoronowała go jego matka w dniu jego zaślubin i w dniu radości jego serca.” — karta decyzji.\n- Rozdział prowadzi od nocnego szukania i znalezienia ukochanego przez powtórzone zaklęcie córek Jerozolimy do uroczystego obrazu nadchodzącej z pustyni, łoża i lektyki Salomona oraz korony zaślubin. חֶסֶד i אַשְׁרֵי nie występują; imię JHWH nie występuje. Odcień מְקֻטֶּרֶת, אַפִּרְיוֹן, רְפִידָה, מֶרְכָּב i zwrotu רָצוּף אַהֲבָה מִבְּנוֹת יְרוּשָׁלִַם pozostaje przy kartach YELLOW poszczególnych wersetów.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Na moim łożu nocami szukałam tego, któ… (werset pierwszy)\nPropozycja: „Na moim łożu nocami szukałam tego, którego kocha moja dusza; szukałam go, lecz nie znalazłam.” (rekomenduję). Alternatywa: „Na łożu moim przez noce szukałam tego, którego dusza moja kocha; szukałam go, a nie znalazłam.”. Uzasadnienie: על־משכבי בלילות בקשתי את שאהבה נפשי בקשתיו ולא מצאתיו ׃. Status: YELLOW.\n\n### YELLOW 2 — Wstanę więc i obejdę miasto, ulice i p… (werset drugi)\nPropozycja: „Wstanę więc i obejdę miasto, ulice i place; będę szukać tego, którego kocha moja dusza. Szukałam go, lecz nie znalazłam.” (rekomenduję). Alternatywa: „Powstanę więc i miasto obejdę, ulice i place, szukać będę tego, którego dusza moja kocha. Szukałam go, a nie znalazłam.”. Uzasadnienie: אקומה נא ואסובבה בעיר בשוקים וברחבות אבקשה את שאהבה נפשי בקשתיו ולא מצאתיו ׃. Status: YELLOW.\n\n### YELLOW 3 — Spotkali mnie strażnicy obchodzący mia… (werset trzeci)\nPropozycja: „Spotkali mnie strażnicy obchodzący miasto. Czy widzieliście tego, którego kocha moja dusza?” (rekomenduję). Alternatywa: „Znaleźli mnie strażnicy, którzy miasto obchodzą. Widzieliście tego, którego dusza moja kocha?”. Uzasadnienie: מצאוני השמרים הסבבים בעיר את שאהבה נפשי ראיתם ׃. Status: YELLOW.\n\n### YELLOW 4 — Ledwie ich minęłam, a już znalazłam te… (werset czwarty)\nPropozycja: „Ledwie ich minęłam, a już znalazłam tego, którego kocha moja dusza; pochwyciłam go i nie puszczę, aż wprowadzę go do domu mojej matki i do komnaty tej, która mnie poczęła.” (rekomenduję). Alternatywa: „Zaledwie ich minęłam, znalazłam tego, którego dusza moja kocha; ujęłam go i nie puszczę, aż go do domu matki mojej wprowadzę, do komnaty rodzicielki mojej.”. Uzasadnienie: כמעט שעברתי מהם עד שמצאתי את שאהבה נפשי אחזתיו ולא ארפנו עד־שהביאתיו אל־בית אמי ואל־חדר הורתי ׃. Status: YELLOW.\n\n### YELLOW 5 — Zaklinam was, córki Jerozolimy, na gaz… (werset piąty)\nPropozycja: „Zaklinam was, córki Jerozolimy, na gazele albo na łanie polne: nie budźcie i nie rozbudzajcie miłości, aż sama zechce.” (rekomenduję). Alternatywa: „Przysięgą was zobowiązuję, córki jerozolimskie, na gazele i łanie polne, abyście nie budziły miłości, póki sama nie zechce.”. Uzasadnienie: השבעתי אתכם בנות ירושלם בצבאות או באילות השדה אם־תעירו ׀ ואם־תעוררו את־האהבה עד שתחפץ ׃ ס. Status: YELLOW.\n\n### YELLOW 6 — Kim jest ta, która nadchodzi z pustyni… (werset szósty)\nPropozycja: „Kim jest ta, która nadchodzi z pustyni jak słupy dymu, wonna mirrą i kadzidłem, wszelkim proszkiem kupieckim?” (rekomenduję). Alternatywa: „Któraż to nadchodzi z pustyni jako słupy dymu, mirrą i kadzidłem woniejąca, wszelkim proszkiem kupca?”. Uzasadnienie: מי זאת עלה מן־המדבר כתימרות עשן מקטרת מור ולבונה מכל אבקת רוכל ׃. Status: YELLOW.\n\n### YELLOW 7 — Oto łoże Salomona: sześćdziesięciu moc… (werset siódmy)\nPropozycja: „Oto łoże Salomona: sześćdziesięciu mocarzy jest wokół niego, spośród mocarzy Izraela.” (rekomenduję). Alternatywa: „Oto łoże Salomonowe, sześćdziesięciu mocarzy wokół niego z mocarzy Izraela.”. Uzasadnienie: הנה מטתו שלשלמה ששים גברים סביב לה מגברי ישראל ׃. Status: YELLOW.\n\n### YELLOW 8 — Wszyscy trzymają miecz, są wyćwiczeni… (werset ósmy)\nPropozycja: „Wszyscy trzymają miecz, są wyćwiczeni w wojnie; każdy ma miecz przy swoim biodrze z powodu nocnych strachów.” (rekomenduję). Alternatywa: „Wszyscy miecz dzierżą, w wojnie wyćwiczeni, każdy miecz przy biodrze swoim z powodu strachu nocnego.”. Uzasadnienie: כלם אחזי חרב מלמדי מלחמה איש חרבו על־ירכו מפחד בלילות ׃ ס. Status: YELLOW.\n\n### YELLOW 9 — Król Salomon sprawił sobie lektykę z d… (werset dziewiąty)\nPropozycja: „Król Salomon sprawił sobie lektykę z drzew Libanu.” (rekomenduję). Alternatywa: „Lektykę uczynił sobie król Salomon z drzew Libanu.”. Uzasadnienie: אפריון עשה לו המלך שלמה מעצי הלבנון ׃. Status: YELLOW.\n\n### YELLOW 10 — Jej słupy uczynił ze srebra, jej oparc… (werset dziesiąty)\nPropozycja: „Jej słupy uczynił ze srebra, jej oparcie ze złota, jej siedzenie z purpury, a jej wnętrze wyłożył miłością córek Jerozolimy.” (rekomenduję). Alternatywa: „Słupy jej ze srebra uczynił, oparcie ze złota, siedzenie z purpury, wnętrze zaś miłością córek jerozolimskich wyściełał.”. Uzasadnienie: עמודיו עשה כסף רפידתו זהב מרכבו ארגמן תוכו רצוף אהבה מבנות ירושלם ׃. Status: YELLOW.\n\n### YELLOW 11 — Wyjdźcie i patrzcie, córki Syjonu, na… (werset jedenasty)\nPropozycja: „Wyjdźcie i patrzcie, córki Syjonu, na króla Salomona, na koronę, którą ukoronowała go jego matka w dniu jego zaślubin i w dniu radości jego serca.” (rekomenduję). Alternatywa: „Wyjdźcie i oglądajcie, córki syjońskie, króla Salomona w koronie, którą matka jego go ukoronowała w dzień zaślubin jego i w dzień radości serca jego.”. Uzasadnienie: צאינה ׀ וראינה בנות ציון במלך שלמה בעטרה שעטרה־לו אמו ביום חתנתו וביום שמחת לבו ׃ ס. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapis ketiw/qere: brak."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.SNG.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nSzukanie nocami kończy się znalezieniem, a pochwycony ukochany nie zostaje puszczony. Potem pustynia pachnie mirrą i kadzidłem, a dzień zaślubin jest dniem radości serca.\n\nPytania: Czy szukam wytrwale tego, co naprawdę kocham? Czy umiem przyjąć znaleziony dar i strzec go czule? Czy cieszę się radością serca bliskich osób?\n\nGest na dziś: Dokończ jedno dawno odkładane szukanie — rozmowę, przeprosiny albo dobre słowo — i podziękuj osobie, która jest darem w twoim życiu.\n\nModlitwa: Boże, prowadź moje szukanie ku temu, co dobre i prawdziwe, i ucz mnie radości serca, która dzieli się z innymi. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
