@@ -909,7 +909,8 @@ export async function generateVerseGraphic(input = {}, options = {}) {
  * NOWY STANDARD WERSETU DNIA (Dyrektywa L0 z 22.12.2026):
  * 1:1 (1080×1080), głęboka czerń (#000000), pomarańcz Christian Culture (#FF7A00),
  * duża biała typografia szeryfowa (wyrównana do lewej), pomarańczowa pigułka referencji
- * oraz oficjalny kod QR Biblia Christian Culture (images/werset-dnia/biblia-cc-qr.png).
+ * oraz oficjalny kod QR Biblia Christian Culture (images/werset-dnia/biblia-cc-qr.png)
+ * i logo Biblia Christian Culture (images/werset-dnia/biblia-cc-logo-orange.png).
  */
 async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) {
   const ORANGE = '#FF7A00';
@@ -965,6 +966,18 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
     })
     .join('\n      ');
 
+  const logoPath = path.join(rootDir, 'images', 'werset-dnia', 'biblia-cc-logo-orange.png');
+  const logoIncluded = fs.existsSync(logoPath);
+  const orangeLineX2 = logoIncluded ? 824 : 862;
+  const fallbackBookSvg = logoIncluded
+    ? ''
+    : `
+    <!-- Ikona otwartej Biblii (fallback, gdy brak logo PNG) -->
+    <g transform="translate(894, 86)" fill="none" stroke="${ORANGE}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M6 16 C20 9 36 11 45 20 C54 11 70 9 84 16 V68 C70 61 54 63 45 72 C36 63 20 61 6 68 Z"/>
+      <line x1="45" y1="20" x2="45" y2="72"/>
+    </g>`;
+
   const svgOverlay = `<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
     <rect x="0" y="0" width="1080" height="1080" fill="#000000"/>
 
@@ -976,13 +989,8 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
     </text>
 
     <!-- Cienka pozioma linia pomarańczowa -->
-    <line x1="90" y1="138" x2="862" y2="138" stroke="${ORANGE}" stroke-width="3.5"/>
-
-    <!-- Ikona otwartej Biblii (pomarańczowy obrys, prawy górny róg) -->
-    <g transform="translate(894, 86)" fill="none" stroke="${ORANGE}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M6 16 C20 9 36 11 45 20 C54 11 70 9 84 16 V68 C70 61 54 63 45 72 C36 63 20 61 6 68 Z"/>
-      <line x1="45" y1="20" x2="45" y2="72"/>
-    </g>
+    <line x1="90" y1="138" x2="${orangeLineX2}" y2="138" stroke="${ORANGE}" stroke-width="3.5"/>
+    ${fallbackBookSvg}
 
     <!-- Podtytuł tematyczny -->
     <text x="90" y="180" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#E5E5E5" letter-spacing="1.3">${subtitleText}</text>
@@ -1001,6 +1009,15 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
   </svg>`;
 
   const composites = [{ input: Buffer.from(svgOverlay), top: 0, left: 0 }];
+  if (logoIncluded) {
+    const logoBuf = await sharp(logoPath)
+      .trim()
+      .resize({ width: 142, height: 142, fit: 'inside' })
+      .toBuffer({ resolveWithObject: true });
+    const logoLeft = 994 - logoBuf.info.width;
+    const logoTop = Math.round(134 - logoBuf.info.height / 2);
+    composites.push({ input: logoBuf.data, top: logoTop, left: logoLeft });
+  }
   const qrPath = path.join(rootDir, 'images', 'werset-dnia', 'biblia-cc-qr.png');
   const qrIncluded = fs.existsSync(qrPath);
   if (qrIncluded) {
@@ -1022,7 +1039,7 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
     .jpeg({ quality: 94, progressive: true })
     .toBuffer();
 
-  return { finalBuffer, qrIncluded };
+  return { finalBuffer, qrIncluded, logoIncluded };
 }
 
   const { scene, bgPath: thematicBgPath, hash } = selectThematicScene(info, rootDir);
