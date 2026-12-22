@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "AMO",
+  "slug": "amosa",
+  "bookName": "Księga Amosa",
+  "shortRef": "Am 2",
+  "chapter": 2,
+  "chapterTitle": "Księga Amosa — Rozdział 2",
+  "expectedVerseCount": 16,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS11-AMO3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/amosa/2/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Moab",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Juda",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Izrael: sprawiedliwy za srebro",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "A Ja wytępiłem Amorytę; prorocy i nazirejczycy",
+      "startVerse": 9,
+      "endVerse": 12
+    },
+    {
+      "title": "Oto Ja cisnę pod wami",
+      "startVerse": 13,
+      "endVerse": 16
+    }
+  ],
+  "verses": [
+    {
+      "id": "AMO.2.1",
+      "number": 1,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Moabu i z powodu czterech nie cofnę tego; z powodu spalenia przez niego kości króla Edomu na wapno.",
+      "sourceRefs": [
+        "orig.AMO.2.1"
+      ]
+    },
+    {
+      "id": "AMO.2.2",
+      "number": 2,
+      "text": "I poślę ogień w Moabie i pożre pałace Kerijot; i umrze Moab wśród wrzawy, wśród okrzyku, przy głosie szofaru.",
+      "sourceRefs": [
+        "orig.AMO.2.2"
+      ]
+    },
+    {
+      "id": "AMO.2.3",
+      "number": 3,
+      "text": "I wytępię sędziego z jej wnętrza i wszystkich jej książąt zabiję z nim, powiedział PAN.",
+      "sourceRefs": [
+        "orig.AMO.2.3"
+      ]
+    },
+    {
+      "id": "AMO.2.4",
+      "number": 4,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Judy i z powodu czterech nie cofnę tego; z powodu odrzucenia przez nich Prawa PANA i niestrzeżenia jego ustaw; i zwiodły ich ich kłamstwa, za którymi chodzili ich ojcowie.",
+      "sourceRefs": [
+        "orig.AMO.2.4"
+      ]
+    },
+    {
+      "id": "AMO.2.5",
+      "number": 5,
+      "text": "I poślę ogień w Judzie i pożre pałace Jerozolimy.",
+      "sourceRefs": [
+        "orig.AMO.2.5"
+      ]
+    },
+    {
+      "id": "AMO.2.6",
+      "number": 6,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Izraela i z powodu czterech nie cofnę tego; z powodu sprzedawania przez nich za srebro sprawiedliwego, a ubogiego za parę sandałów.",
+      "sourceRefs": [
+        "orig.AMO.2.6"
+      ]
+    },
+    {
+      "id": "AMO.2.7",
+      "number": 7,
+      "text": "Którzy dyszą nad prochem ziemi na głowie biednych i drogę pokornych skręcają; i mężczyzna i jego ojciec chodzą do dziewczyny, aby bezcześcić moje święte imię.",
+      "sourceRefs": [
+        "orig.AMO.2.7"
+      ]
+    },
+    {
+      "id": "AMO.2.8",
+      "number": 8,
+      "text": "I na szatach wziętych w zastaw rozciągają się obok każdego ołtarza, i wino ukaranych grzywną piją w domu swojego Boga.",
+      "sourceRefs": [
+        "orig.AMO.2.8"
+      ]
+    },
+    {
+      "id": "AMO.2.9",
+      "number": 9,
+      "text": "A Ja wytępiłem przed nimi Amorytę, którego wzrost był jak wzrost cedrów i który był mocny jak dęby; i wytępiłem jego owoc w górze i jego korzenie w dole.",
+      "sourceRefs": [
+        "orig.AMO.2.9"
+      ]
+    },
+    {
+      "id": "AMO.2.10",
+      "number": 10,
+      "text": "A Ja wyprowadziłem was z ziemi Egiptu i prowadziłem was po pustyni czterdzieści lat, abyście posiedli ziemię Amoryty.",
+      "sourceRefs": [
+        "orig.AMO.2.10"
+      ]
+    },
+    {
+      "id": "AMO.2.11",
+      "number": 11,
+      "text": "I wzbudziłem spośród waszych synów proroków i spośród waszych młodzieńców nazirejczyków. Czyż nie tak jest, synowie Izraela? — oświadczenie PANA.",
+      "sourceRefs": [
+        "orig.AMO.2.11"
+      ]
+    },
+    {
+      "id": "AMO.2.12",
+      "number": 12,
+      "text": "A wy napoiliście nazirejczyków winem i prorokom rozkazaliście, mówiąc: Nie prorokujcie.",
+      "sourceRefs": [
+        "orig.AMO.2.12"
+      ]
+    },
+    {
+      "id": "AMO.2.13",
+      "number": 13,
+      "text": "Oto Ja cisnę pod wami, jak ciśnie wóz pełny snopów.",
+      "sourceRefs": [
+        "orig.AMO.2.13"
+      ]
+    },
+    {
+      "id": "AMO.2.14",
+      "number": 14,
+      "text": "I zginie ucieczka przed szybkim, i silny nie wzmocni swojej siły, i bohater nie ocali swojego życia.",
+      "sourceRefs": [
+        "orig.AMO.2.14"
+      ]
+    },
+    {
+      "id": "AMO.2.15",
+      "number": 15,
+      "text": "I trzymający łuk nie ostoi się, i szybki na nogach nie ocali się, i jeżdżący na koniu nie ocali swojego życia.",
+      "sourceRefs": [
+        "orig.AMO.2.15"
+      ]
+    },
+    {
+      "id": "AMO.2.16",
+      "number": 16,
+      "text": "I mocny sercem wśród bohaterów nagi ucieknie w tym dniu — oświadczenie PANA.",
+      "sourceRefs": [
+        "orig.AMO.2.16"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.AMO.2.1",
+      "verseNumber": 1,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י מוֹאָ֔ב וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־שָׂרְפ֛וֹ עַצְמ֥וֹת מֶֽלֶךְ־אֱד֖וֹם לַשִּֽׂיד ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); מוֹאָ֔ב (4124; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַל (5921 a; HR); שָׂרְפ֛וֹ (8313; HVqc/Sp3ms); עַצְמ֥וֹת (6106; HNcfpc); מֶֽלֶךְ (4428; HNcmsc); אֱד֖וֹם (123; HNp); לַשִּֽׂיד (l/7875; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.AMO.2.2",
+      "verseNumber": 2,
+      "text": "וְשִׁלַּחְתִּי־אֵ֣שׁ בְּמוֹאָ֔ב וְאָכְלָ֖ה אַרְמְנ֣וֹת הַקְּרִיּ֑וֹת וּמֵ֤ת בְּשָׁאוֹן֙ מוֹאָ֔ב בִּתְרוּעָ֖ה בְּק֥וֹל שׁוֹפָֽר ׃ Lematy: וְשִׁלַּחְתִּי (c/7971; HC/Vpq1cs); אֵ֣שׁ (784; HNcbsa); בְּמוֹאָ֔ב (b/4124; HR/Np); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנ֣וֹת (759; HNcmpc); הַקְּרִיּ֑וֹת (d/7152; HTd/Np); וּמֵ֤ת (c/4191; HC/Vqq3ms); בְּשָׁאוֹן֙ (b/7588; HR/Ncmsa); מוֹאָ֔ב (4124; HNp); בִּתְרוּעָ֖ה (b/8643; HR/Ncfsa); בְּק֥וֹל (b/6963 a; HR/Ncmsc); שׁוֹפָֽר (7782; HNcmsa)."
+    },
+    {
+      "id": "orig.AMO.2.3",
+      "verseNumber": 3,
+      "text": "וְהִכְרַתִּ֥י שׁוֹפֵ֖ט מִקִּרְבָּ֑הּ וְכָל־שָׂרֶ֛יהָ אֶהֱר֥וֹג עִמּ֖וֹ אָמַ֥ר יְהוָֽה ׃ פ Lematy: וְהִכְרַתִּ֥י (c/3772; HC/Vhq1cs); שׁוֹפֵ֖ט (8199; HVqrmsa); מִקִּרְבָּ֑הּ (m/7130; HR/Ncmsc/Sp3fs); וְכָל (c/3605; HC/Ncmsc); שָׂרֶ֛יהָ (8269; HNcmpc/Sp3fs); אֶהֱר֥וֹג (2026; HVqi1cs); עִמּ֖וֹ (5973 a; HR/Sp3ms); אָמַ֥ר (559; HVqp3ms); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.AMO.2.4",
+      "verseNumber": 4,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י יְהוּדָ֔ה וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַֽל־מָאֳסָ֞ם אֶת־תּוֹרַ֣ת יְהוָ֗ה וְחֻקָּיו֙ לֹ֣א שָׁמָ֔רוּ וַיַּתְעוּם֙ כִּזְבֵיהֶ֔ם אֲשֶׁר־הָלְכ֥וּ אֲבוֹתָ֖ם אַחֲרֵיהֶֽם ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); יְהוּדָ֔ה (3063; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַֽל (5921 a; HR); מָאֳסָ֞ם (3988 a; HVqc/Sp3mp); אֶת (853; HTo); תּוֹרַ֣ת (8451; HNcfsc); יְהוָ֗ה (3068; HNp); וְחֻקָּיו֙ (c/2706; HC/Ncmpc/Sp3ms); לֹ֣א (3808; HTn); שָׁמָ֔רוּ (8104; HVqp3cp); וַיַּתְעוּם֙ (c/8582; HC/Vhw3mp/Sp3mp); כִּזְבֵיהֶ֔ם (3577; HNcmpc/Sp3mp); אֲשֶׁר (834 a; HTr); הָלְכ֥וּ (1980; HVqp3cp); אֲבוֹתָ֖ם (1; HNcmpc/Sp3mp); אַחֲרֵיהֶֽם (310 a; HR/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.2.5",
+      "verseNumber": 5,
+      "text": "וְשִׁלַּ֥חְתִּי אֵ֖שׁ בִּֽיהוּדָ֑ה וְאָכְלָ֖ה אַרְמְנ֥וֹת יְרוּשָׁלִָֽם ׃ פ Lematy: וְשִׁלַּ֥חְתִּי (c/7971; HC/Vpq1cs); אֵ֖שׁ (784; HNcbsa); בִּֽיהוּדָ֑ה (b/3063; HR/Np); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנ֥וֹת (759; HNcmpc); יְרוּשָׁלִָֽם (3389; HNp)."
+    },
+    {
+      "id": "orig.AMO.2.6",
+      "verseNumber": 6,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י יִשְׂרָאֵ֔ל וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־מִכְרָ֤ם בַּכֶּ֨סֶף֙ צַדִּ֔יק וְאֶבְי֖וֹן בַּעֲב֥וּר נַעֲלָֽיִם ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); יִשְׂרָאֵ֔ל (3478; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַל (5921 a; HR); מִכְרָ֤ם (4376; HVqc/Sp3mp); בַּכֶּ֨סֶף֙ (b/3701; HRd/Ncmsa); צַדִּ֔יק (6662; HAamsa); וְאֶבְי֖וֹן (c/34; HC/Aamsa); בַּעֲב֥וּר (b/5668; HR/Ncmsc); נַעֲלָֽיִם (5275; HNcfda)."
+    },
+    {
+      "id": "orig.AMO.2.7",
+      "verseNumber": 7,
+      "text": "הַשֹּׁאֲפִ֤ים עַל־עֲפַר־אֶ֨רֶץ֙ בְּרֹ֣אשׁ דַּלִּ֔ים וְדֶ֥רֶךְ עֲנָוִ֖ים יַטּ֑וּ וְאִ֣ישׁ וְאָבִ֗יו יֵֽלְכוּ֙ אֶל־הַֽנַּעֲרָ֔ה לְמַ֥עַן חַלֵּ֖ל אֶת־שֵׁ֥ם קָדְשִֽׁי ׃ Lematy: הַשֹּׁאֲפִ֤ים (d/7602 b; HTd/Vqrmpa); עַל (5921 a; HR); עֲפַר (6083; HNcmsc); אֶ֨רֶץ֙ (776; HNcbsa); בְּרֹ֣אשׁ (b/7218 a; HR/Ncmsc); דַּלִּ֔ים (1800; HAampa); וְדֶ֥רֶךְ (c/1870; HC/Ncbsc); עֲנָוִ֖ים (6035; HAampa); יַטּ֑וּ (5186; HVhi3mp); וְאִ֣ישׁ (c/376; HC/Ncmsa); וְאָבִ֗יו (c/1; HC/Ncmsc/Sp3ms); יֵֽלְכוּ֙ (3212; HVqi3mp); אֶל (413; HR); הַֽנַּעֲרָ֔ה (d/5291; HTd/Ncfsa); לְמַ֥עַן (4616; HR); חַלֵּ֖ל (2490 c; HVpc); אֶת (853; HTo); שֵׁ֥ם (8034; HNcmsc); קָדְשִֽׁי (6944; HNcmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.AMO.2.8",
+      "verseNumber": 8,
+      "text": "וְעַל־בְּגָדִ֤ים חֲבֻלִים֙ יַטּ֔וּ אֵ֖צֶל כָּל־מִזְבֵּ֑חַ וְיֵ֤ין עֲנוּשִׁים֙ יִשְׁתּ֔וּ בֵּ֖ית אֱלֹהֵיהֶֽם ׃ Lematy: וְעַל (c/5921 a; HC/R); בְּגָדִ֤ים (899 b; HNcmpa); חֲבֻלִים֙ (2254 a; HVqsmpa); יַטּ֔וּ (5186; HVhi3mp); אֵ֖צֶל (681; HR); כָּל (3605; HNcmsc); מִזְבֵּ֑חַ (4196; HNcmsa); וְיֵ֤ין (c/3196; HC/Ncmsc); עֲנוּשִׁים֙ (6064; HNcmpa); יִשְׁתּ֔וּ (8354; HVqi3mp); בֵּ֖ית (1004 b; HNcmsc); אֱלֹהֵיהֶֽם (430; HNcmpc/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.2.9",
+      "verseNumber": 9,
+      "text": "וְאָ֨נֹכִ֜י הִשְׁמַ֤דְתִּי אֶת־הָֽאֱמֹרִי֙ מִפְּנֵיהֶ֔ם אֲשֶׁ֨ר כְּגֹ֤בַהּ אֲרָזִים֙ גָּבְה֔וֹ וְחָסֹ֥ן ה֖וּא כָּֽאַלּוֹנִ֑ים וָאַשְׁמִ֤יד פִּרְיוֹ֙ מִמַּ֔עַל וְשָׁרָשָׁ֖יו מִתָּֽחַת ׃ Lematy: וְאָ֨נֹכִ֜י (c/595; HC/Pp1cs); הִשְׁמַ֤דְתִּי (8045; HVhp1cs); אֶת (853; HTo); הָֽאֱמֹרִי֙ (d/567; HTd/Ngmsa); מִפְּנֵיהֶ֔ם (m/6440; HR/Ncbpc/Sp3mp); אֲשֶׁ֨ר (834 a; HTr); כְּגֹ֤בַהּ (k/1363; HR/Ncmsc); אֲרָזִים֙ (730; HNcmpa); גָּבְה֔וֹ (1363; HNcmsc/Sp3ms); וְחָסֹ֥ן (c/2634; HC/Aamsa); ה֖וּא (1931; HPp3ms); כָּֽאַלּוֹנִ֑ים (k/437; HRd/Ncmpa); וָאַשְׁמִ֤יד (c/8045; HC/Vhw1cs); פִּרְיוֹ֙ (6529; HNcmsc/Sp3ms); מִמַּ֔עַל (m/4605; HR/D); וְשָׁרָשָׁ֖יו (c/8328; HC/Ncmpc/Sp3ms); מִתָּֽחַת (m/8478; HR/R)."
+    },
+    {
+      "id": "orig.AMO.2.10",
+      "verseNumber": 10,
+      "text": "וְאָנֹכִ֛י הֶעֱלֵ֥יתִי אֶתְכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם וָאוֹלֵ֨ךְ אֶתְכֶ֤ם בַּמִּדְבָּר֙ אַרְבָּעִ֣ים שָׁנָ֔ה לָרֶ֖שֶׁת אֶת־אֶ֥רֶץ הָאֱמֹרִֽי ׃ Lematy: וְאָנֹכִ֛י (c/595; HC/Pp1cs); הֶעֱלֵ֥יתִי (5927; HVhp1cs); אֶתְכֶ֖ם (853; HTo/Sp2mp); מֵאֶ֣רֶץ (m/776; HR/Ncbsc); מִצְרָ֑יִם (4714; HNp); וָאוֹלֵ֨ךְ (c/3212; HC/Vhw1cs); אֶתְכֶ֤ם (853; HTo/Sp2mp); בַּמִּדְבָּר֙ (b/4057 b; HRd/Ncmsa); אַרְבָּעִ֣ים (705; HAcbpa); שָׁנָ֔ה (8141; HNcfsa); לָרֶ֖שֶׁת (l/3423; HR/Vqc); אֶת (853; HTo); אֶ֥רֶץ (776; HNcbsc); הָאֱמֹרִֽי (d/567; HTd/Ngmsa)."
+    },
+    {
+      "id": "orig.AMO.2.11",
+      "verseNumber": 11,
+      "text": "וָאָקִ֤ים מִבְּנֵיכֶם֙ לִנְבִיאִ֔ים וּמִבַּחוּרֵיכֶ֖ם לִנְזִרִ֑ים הַאַ֥ף אֵֽין־זֹ֛את בְּנֵ֥י יִשְׂרָאֵ֖ל נְאֻם־יְהוָֽה ׃ Lematy: וָאָקִ֤ים (c/6965 b; HC/Vhw1cs); מִבְּנֵיכֶם֙ (m/1121 a; HR/Ncmpc/Sp2mp); לִנְבִיאִ֔ים (l/5030; HR/Ncmpa); וּמִבַּחוּרֵיכֶ֖ם (c/m/970; HC/R/Ncmpc/Sp2mp); לִנְזִרִ֑ים (l/5139; HR/Ncmpa); הַאַ֥ף (i/637; HTi/Ta); אֵֽין (369; HTn); זֹ֛את (2063; HPdxfs); בְּנֵ֥י (1121 a; HNcmpc); יִשְׂרָאֵ֖ל (3478; HNp); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.AMO.2.12",
+      "verseNumber": 12,
+      "text": "וַתַּשְׁק֥וּ אֶת־הַנְּזִרִ֖ים יָ֑יִן וְעַל־הַנְּבִיאִים֙ צִוִּיתֶ֣ם לֵאמֹ֔ר לֹ֖א תִּנָּבְאֽוּ ׃ Lematy: וַתַּשְׁק֥וּ (c/8248; HC/Vhw2mp); אֶת (853; HTo); הַנְּזִרִ֖ים (d/5139; HTd/Ncmpa); יָ֑יִן (3196; HNcmsa); וְעַל (c/5921 a; HC/R); הַנְּבִיאִים֙ (d/5030; HTd/Ncmpa); צִוִּיתֶ֣ם (6680; HVpp2mp); לֵאמֹ֔ר (l/559; HR/Vqc); לֹ֖א (3808; HTn); תִּנָּבְאֽוּ (5012; HVNi2mp)."
+    },
+    {
+      "id": "orig.AMO.2.13",
+      "verseNumber": 13,
+      "text": "הִנֵּ֛ה אָנֹכִ֥י מֵעִ֖יק תַּחְתֵּיכֶ֑ם כַּאֲשֶׁ֤ר תָּעִיק֙ הָעֲגָלָ֔ה הַֽמְלֵאָ֥ה לָ֖הּ עָמִֽיר ׃ Lematy: הִנֵּ֛ה (2009; HTm); אָנֹכִ֥י (595; HPp1cs); מֵעִ֖יק (5781; HVhrmsa); תַּחְתֵּיכֶ֑ם (8478; HR/Sp2mp); כַּאֲשֶׁ֤ר (k/834 d; HR/Tr); תָּעִיק֙ (5781; HVhi3fs); הָעֲגָלָ֔ה (d/5699; HTd/Ncfsa); הַֽמְלֵאָ֥ה (d/4395; HTd/Aafsa); לָ֖הּ (l; HR/Sp3fs); עָמִֽיר (5995; HNcmsa)."
+    },
+    {
+      "id": "orig.AMO.2.14",
+      "verseNumber": 14,
+      "text": "וְאָבַ֤ד מָנוֹס֙ מִקָּ֔ל וְחָזָ֖ק לֹא־יְאַמֵּ֣ץ כֹּח֑וֹ וְגִבּ֖וֹר לֹא־יְמַלֵּ֥ט נַפְשֽׁוֹ ׃ Lematy: וְאָבַ֤ד (c/6; HC/Vqq3ms); מָנוֹס֙ (4498; HNcmsa); מִקָּ֔ל (m/7031; HR/Aamsa); וְחָזָ֖ק (c/2389; HC/Aamsa); לֹא (3808; HTn); יְאַמֵּ֣ץ (553; HVpi3ms); כֹּח֑וֹ (3581 b; HNcmsc/Sp3ms); וְגִבּ֖וֹר (c/1368; HC/Aamsa); לֹא (3808; HTn); יְמַלֵּ֥ט (4422; HVpi3ms); נַפְשֽׁוֹ (5315; HNcbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.AMO.2.15",
+      "verseNumber": 15,
+      "text": "וְתֹפֵ֤שׂ הַקֶּ֨שֶׁת֙ לֹ֣א יַעֲמֹ֔ד וְקַ֥ל בְּרַגְלָ֖יו לֹ֣א יְמַלֵּ֑ט וְרֹכֵ֣ב הַסּ֔וּס לֹ֥א יְמַלֵּ֖ט נַפְשֽׁוֹ ׃ Lematy: וְתֹפֵ֤שׂ (c/8610; HC/Vqrmsc); הַקֶּ֨שֶׁת֙ (d/7198; HTd/Ncfsa); לֹ֣א (3808; HTn); יַעֲמֹ֔ד (5975; HVqi3ms); וְקַ֥ל (c/7031; HC/Aamsa); בְּרַגְלָ֖יו (b/7272; HR/Ncfdc/Sp3ms); לֹ֣א (3808; HTn); יְמַלֵּ֑ט (4422; HVpi3ms); וְרֹכֵ֣ב (c/7392; HC/Vqrmsc); הַסּ֔וּס (d/5483 b; HTd/Ncmsa); לֹ֥א (3808; HTn); יְמַלֵּ֖ט (4422; HVpi3ms); נַפְשֽׁוֹ (5315; HNcbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.AMO.2.16",
+      "verseNumber": 16,
+      "text": "וְאַמִּ֥יץ לִבּ֖וֹ בַּגִּבּוֹרִ֑ים עָר֛וֹם יָנ֥וּס בַּיּוֹם־הַה֖וּא נְאֻם־יְהוָֽה ׃ פ Lematy: וְאַמִּ֥יץ (c/533; HC/Aamsc); לִבּ֖וֹ (3820 a; HNcmsc/Sp3ms); בַּגִּבּוֹרִ֑ים (b/1368; HRd/Aampa); עָר֛וֹם (6174; HAamsa); יָנ֥וּס (5127; HVqi3ms); בַּיּוֹם (b/3117; HRd/Ncmsa); הַה֖וּא (d/1931; HTd/Pp3ms); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.AMO.2",
+      "title": "Warstwa Głębia",
+      "text": "- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י מוֹאָ֔ב וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־שָׂרְפ֛וֹ עַצְמ֥וֹת מֶֽלֶךְ־אֱד֖וֹם לַשִּֽׂיד ׃ (werset pierwszy) oddano „Tak powiedział PAN: Z powodu trzech występków Moabu i z powodu czterech nie cofnę tego; z powodu spalenia przez niego kości króla Edomu na wapno.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּחְתִּי־אֵ֣שׁ בְּמוֹאָ֔ב וְאָכְלָ֖ה אַרְמְנ֣וֹת הַקְּרִיּ֑וֹת וּמֵ֤ת בְּשָׁאוֹן֙ מוֹאָ֔ב בִּתְרוּעָ֖ה בְּק֥וֹל שׁוֹפָֽר ׃ (werset drugi) oddano „I poślę ogień w Moabie i pożre pałace Kerijot; i umrze Moab wśród wrzawy, wśród okrzyku, przy głosie szofaru.” — karta decyzji YELLOW poniżej.\n- וְהִכְרַתִּ֥י שׁוֹפֵ֖ט מִקִּרְבָּ֑הּ וְכָל־שָׂרֶ֛יהָ אֶהֱר֥וֹג עִמּ֖וֹ אָמַ֥ר יְהוָֽה ׃ פ (werset trzeci) oddano „I wytępię sędziego z jej wnętrza i wszystkich jej książąt zabiję z nim, powiedział PAN.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י יְהוּדָ֔ה וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַֽל־מָאֳסָ֞ם אֶת־תּוֹרַ֣ת יְהוָ֗ה וְחֻקָּיו֙ לֹ֣א שָׁמָ֔רוּ וַיַּתְעוּם֙ כִּזְבֵיהֶ֔ם אֲשֶׁר־הָלְכ֥וּ אֲבוֹתָ֖ם אַחֲרֵיהֶֽם ׃ (werset czwarty) oddano „Tak powiedział PAN: Z powodu trzech występków Judy i z powodu czterech nie cofnę tego; z powodu odrzucenia przez nich Prawa PANA i niestrzeżenia jego ustaw; i zwiodły ich ich kłamstwa, za którymi chodzili ich ojcowie.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּ֥חְתִּי אֵ֖שׁ בִּֽיהוּדָ֑ה וְאָכְלָ֖ה אַרְמְנ֥וֹת יְרוּשָׁלִָֽם ׃ פ (werset piąty) oddano „I poślę ogień w Judzie i pożre pałace Jerozolimy.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י יִשְׂרָאֵ֔ל וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־מִכְרָ֤ם בַּכֶּ֨סֶף֙ צַדִּ֔יק וְאֶבְי֖וֹן בַּעֲב֥וּר נַעֲלָֽיִם ׃ (werset szósty) oddano „Tak powiedział PAN: Z powodu trzech występków Izraela i z powodu czterech nie cofnę tego; z powodu sprzedawania przez nich za srebro sprawiedliwego, a ubogiego za parę sandałów.” — karta decyzji YELLOW poniżej.\n- הַשֹּׁאֲפִ֤ים עַל־עֲפַר־אֶ֨רֶץ֙ בְּרֹ֣אשׁ דַּלִּ֔ים וְדֶ֥רֶךְ עֲנָוִ֖ים יַטּ֑וּ וְאִ֣ישׁ וְאָבִ֗יו יֵֽלְכוּ֙ אֶל־הַֽנַּעֲרָ֔ה לְמַ֥עַן חַלֵּ֖ל אֶת־שֵׁ֥ם קָדְשִֽׁי ׃ (werset siódmy) oddano „Którzy dyszą nad prochem ziemi na głowie biednych i drogę pokornych skręcają; i mężczyzna i jego ojciec chodzą do dziewczyny, aby bezcześcić moje święte imię.” — karta decyzji YELLOW poniżej.\n- וְעַל־בְּגָדִ֤ים חֲבֻלִים֙ יַטּ֔וּ אֵ֖צֶל כָּל־מִזְבֵּ֑חַ וְיֵ֤ין עֲנוּשִׁים֙ יִשְׁתּ֔וּ בֵּ֖ית אֱלֹהֵיהֶֽם ׃ (werset ósmy) oddano „I na szatach wziętych w zastaw rozciągają się obok każdego ołtarza, i wino ukaranych grzywną piją w domu swojego Boga.” — karta decyzji YELLOW poniżej.\n- וְאָ֨נֹכִ֜י הִשְׁמַ֤דְתִּי אֶת־הָֽאֱמֹרִי֙ מִפְּנֵיהֶ֔ם אֲשֶׁ֨ר כְּגֹ֤בַהּ אֲרָזִים֙ גָּבְה֔וֹ וְחָסֹ֥ן ה֖וּא כָּֽאַלּוֹנִ֑ים וָאַשְׁמִ֤יד פִּרְיוֹ֙ מִמַּ֔עַל וְשָׁרָשָׁ֖יו מִתָּֽחַת ׃ (werset dziewiąty) oddano „A Ja wytępiłem przed nimi Amorytę, którego wzrost był jak wzrost cedrów i który był mocny jak dęby; i wytępiłem jego owoc w górze i jego korzenie w dole.” — karta decyzji YELLOW poniżej.\n- וְאָנֹכִ֛י הֶעֱלֵ֥יתִי אֶתְכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם וָאוֹלֵ֨ךְ אֶתְכֶ֤ם בַּמִּדְבָּר֙ אַרְבָּעִ֣ים שָׁנָ֔ה לָרֶ֖שֶׁת אֶת־אֶ֥רֶץ הָאֱמֹרִֽי ׃ (werset dziesiąty) oddano „A Ja wyprowadziłem was z ziemi Egiptu i prowadziłem was po pustyni czterdzieści lat, abyście posiedli ziemię Amoryty.” — karta decyzji YELLOW poniżej.\n- וָאָקִ֤ים מִבְּנֵיכֶם֙ לִנְבִיאִ֔ים וּמִבַּחוּרֵיכֶ֖ם לִנְזִרִ֑ים הַאַ֥ף אֵֽין־זֹ֛את בְּנֵ֥י יִשְׂרָאֵ֖ל נְאֻם־יְהוָֽה ׃ (werset jedenasty) oddano „I wzbudziłem spośród waszych synów proroków i spośród waszych młodzieńców nazirejczyków. Czyż nie tak jest, synowie Izraela? — oświadczenie PANA.” — karta decyzji YELLOW poniżej.\n- וַתַּשְׁק֥וּ אֶת־הַנְּזִרִ֖ים יָ֑יִן וְעַל־הַנְּבִיאִים֙ צִוִּיתֶ֣ם לֵאמֹ֔ר לֹ֖א תִּנָּבְאֽוּ ׃ (werset dwunasty) oddano „A wy napoiliście nazirejczyków winem i prorokom rozkazaliście, mówiąc: Nie prorokujcie.” — karta decyzji YELLOW poniżej.\n- הִנֵּ֛ה אָנֹכִ֥י מֵעִ֖יק תַּחְתֵּיכֶ֑ם כַּאֲשֶׁ֤ר תָּעִיק֙ הָעֲגָלָ֔ה הַֽמְלֵאָ֥ה לָ֖הּ עָמִֽיר ׃ (werset trzynasty) oddano „Oto Ja cisnę pod wami, jak ciśnie wóz pełny snopów.” — karta decyzji YELLOW poniżej.\n- וְאָבַ֤ד מָנוֹס֙ מִקָּ֔ל וְחָזָ֖ק לֹא־יְאַמֵּ֣ץ כֹּח֑וֹ וְגִבּ֖וֹר לֹא־יְמַלֵּ֥ט נַפְשֽׁוֹ ׃ (werset czternasty) oddano „I zginie ucieczka przed szybkim, i silny nie wzmocni swojej siły, i bohater nie ocali swojego życia.” — karta decyzji YELLOW poniżej.\n- וְתֹפֵ֤שׂ הַקֶּ֨שֶׁת֙ לֹ֣א יַעֲמֹ֔ד וְקַ֥ל בְּרַגְלָ֖יו לֹ֣א יְמַלֵּ֑ט וְרֹכֵ֣ב הַסּ֔וּס לֹ֥א יְמַלֵּ֖ט נַפְשֽׁוֹ ׃ (werset piętnasty) oddano „I trzymający łuk nie ostoi się, i szybki na nogach nie ocali się, i jeżdżący na koniu nie ocali swojego życia.” — karta decyzji YELLOW poniżej.\n- וְאַמִּ֥יץ לִבּ֖וֹ בַּגִּבּוֹרִ֑ים עָר֛וֹם יָנ֥וּס בַּיּוֹם־הַה֖וּא נְאֻם־יְהוָֽה ׃ פ (werset szesnasty) oddano „I mocny sercem wśród bohaterów nagi ucieknie w tym dniu — oświadczenie PANA.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 7 razy — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) nie występuje; חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — trzy występki Moabu i cztery; kości króla Edomu spalone na wapno (werset pierwszy)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Moabu i z powodu czterech nie cofnę tego; z powodu spalenia przez niego kości króla Edomu na wapno.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Moabu, a nawet czterech, nie odwrócę wyroku; bo spalił kości króla Edomu na wapno”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”, imię JHWH (Strong 3068) jako PAN; עַל־שְׁלֹשָׁה פִּשְׁעֵי מוֹאָב וְעַל־אַרְבָּעָה jako „z powodu trzech występków Moabu i z powodu czterech”, liczby zapisano słownie; negację לֹא אֲשִׁיבֶנּוּ jako „nie cofnę tego” (dosłownie „nie zwrócę go”), bez dopisywania słowa „wyrok” — do decyzji Prezesa; עַל־שָׂרְפוֹ עַצְמוֹת מֶלֶךְ־אֱדוֹם לַשִּׁיד jako „z powodu spalenia przez niego kości króla Edomu na wapno”. Status: YELLOW.\n\n### YELLOW 2 — ogień w Moabie; pałace Kerijot; śmierć wśród wrzawy i głosu szofaru (werset drugi)\nPropozycja: „I poślę ogień w Moabie i pożre pałace Kerijot; i umrze Moab wśród wrzawy, wśród okrzyku, przy głosie szofaru.” (rekomenduję). Alternatywa: „I ześlę ogień na Moab, a pochłonie pałace Kerijot; i Moab zginie wśród wrzawy bitwy, przy dźwięku rogu”. Uzasadnienie: וְשִׁלַּחְתִּי־אֵשׁ בְּמוֹאָב jako „i poślę ogień w Moabie”; וְאָכְלָה אַרְמְנוֹת הַקְּרִיּוֹת jako „i pożre pałace Kerijot”, nazwę własną zachowano z rodzajnikiem hebrajskim w transliteracji Kerijot; וּמֵת בְּשָׁאוֹן מוֹאָב jako „i umrze Moab wśród wrzawy” (שָׁאוֹן: wrzawa, tumult); בִּתְרוּעָה בְּקוֹל שׁוֹפָר jako „wśród okrzyku, przy głosie szofaru”, שׁוֹפָר zachowano jako szofar. Status: YELLOW.\n\n### YELLOW 3 — sędzia z jej wnętrza; wszyscy jej książęta zabici z nim (werset trzeci)\nPropozycja: „I wytępię sędziego z jej wnętrza i wszystkich jej książąt zabiję z nim, powiedział PAN.” (rekomenduję). Alternatywa: „I wytnę władcę spośród niego i wszystkich jego dostojników zabiję wraz z nim”. Uzasadnienie: וְהִכְרַתִּי שׁוֹפֵט מִקִּרְבָּהּ jako „i wytępię sędziego z jej wnętrza” — zaimek żeński „jej” zachowano dosłownie, choć odnosi się do Moabu, do decyzji Prezesa; וְכָל־שָׂרֶיהָ אֶהֱרוֹג עִמּוֹ jako „i wszystkich jej książąt zabiję z nim”; אָמַר יְהוָה jako „powiedział PAN”. Status: YELLOW.\n\n### YELLOW 4 — trzy występki Judy i cztery; odrzucenie Prawa PANA; kłamstwa ojców (werset czwarty)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Judy i z powodu czterech nie cofnę tego; z powodu odrzucenia przez nich Prawa PANA i niestrzeżenia jego ustaw; i zwiodły ich ich kłamstwa, za którymi chodzili ich ojcowie.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Judy, a nawet czterech, nie odwrócę wyroku; bo odrzucili Torę PANA i nie przestrzegali jego przepisów, a zwiodły ich kłamstwa, za którymi chodzili ich ojcowie”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי יְהוּדָה וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ jako „z powodu trzech występków Judy i z powodu czterech nie cofnę tego”, negację zachowano, liczby zapisano słownie; עַל־מָאֳסָם אֶת־תּוֹרַת יְהוָה jako „z powodu odrzucenia przez nich Prawa PANA” (תּוֹרָה: Prawo, Tora, nauka — do decyzji Prezesa), imię JHWH jako PAN; negację וְחֻקָּיו לֹא שָׁמָרוּ jako „i niestrzeżenia jego ustaw”; וַיַּתְעוּם כִּזְבֵיהֶם אֲשֶׁר־הָלְכוּ אֲבוֹתָם אַחֲרֵיהֶם jako „i zwiodły ich ich kłamstwa, za którymi chodzili ich ojcowie”. Status: YELLOW.\n\n### YELLOW 5 — ogień w Judzie; pałace Jerozolimy (werset piąty)\nPropozycja: „I poślę ogień w Judzie i pożre pałace Jerozolimy.” (rekomenduję). Alternatywa: „I ześlę ogień na Judę, a pochłonie pałace Jerozolimy”. Uzasadnienie: וְשִׁלַּחְתִּי אֵשׁ בִּיהוּדָה jako „i poślę ogień w Judzie”; וְאָכְלָה אַרְמְנוֹת יְרוּשָׁלִָם jako „i pożre pałace Jerozolimy”; zapis nazwy Jerozolimy w pliku źródłowym jest skrócony, Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 6 — trzy występki Izraela i cztery; sprawiedliwy za srebro, ubogi za parę sandałów (werset szósty)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Izraela i z powodu czterech nie cofnę tego; z powodu sprzedawania przez nich za srebro sprawiedliwego, a ubogiego za parę sandałów.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Izraela, a nawet czterech, nie odwrócę wyroku; bo sprzedają sprawiedliwego za srebro, a ubogiego za parę sandałów”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי יִשְׂרָאֵל וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ jako „z powodu trzech występków Izraela i z powodu czterech nie cofnę tego”, negację zachowano; עַל־מִכְרָם בַּכֶּסֶף צַדִּיק jako „z powodu sprzedawania przez nich za srebro sprawiedliwego”; וְאֶבְיוֹן בַּעֲבוּר נַעֲלָיִם jako „a ubogiego za parę sandałów” (נַעֲלָיִם: para sandałów, liczba podwójna). Status: YELLOW.\n\n### YELLOW 7 — proch ziemi na głowie biednych; droga pokornych; bezczeszczenie świętego imienia (werset siódmy)\nPropozycja: „Którzy dyszą nad prochem ziemi na głowie biednych i drogę pokornych skręcają; i mężczyzna i jego ojciec chodzą do dziewczyny, aby bezcześcić moje święte imię.” (rekomenduję). Alternatywa: „Którzy depczą głowę biednych w proch ziemi i wypaczają drogę pokornych; i mężczyzna z ojcem chodzą do tej samej dziewczyny, aby znieważyć moje święte imię”. Uzasadnienie: הַשֹּׁאֲפִים עַל־עֲפַר־אֶרֶץ בְּרֹאשׁ דַּלִּים jako „którzy dyszą nad prochem ziemi na głowie biednych” — obraz hebrajski jest trudny i bywa oddawany jako deptanie głowy biednych w proch, do decyzji Prezesa; וְדֶרֶךְ עֲנָוִים יַטּוּ jako „i drogę pokornych skręcają” (עֲנָוִים: pokorni, ubodzy); וְאִישׁ וְאָבִיו יֵלְכוּ אֶל־הַנַּעֲרָה jako „i mężczyzna i jego ojciec chodzą do dziewczyny”, bez dopisywania „tej samej”; לְמַעַן חַלֵּל אֶת־שֵׁם קָדְשִׁי jako „aby bezcześcić moje święte imię”. Status: YELLOW.\n\n### YELLOW 8 — szaty wzięte w zastaw przy ołtarzu; wino ukaranych grzywną (werset ósmy)\nPropozycja: „I na szatach wziętych w zastaw rozciągają się obok każdego ołtarza, i wino ukaranych grzywną piją w domu swojego Boga.” (rekomenduję). Alternatywa: „I na zastawionych szatach kładą się przy każdym ołtarzu i piją wino z grzywien w domu swojego boga”. Uzasadnienie: וְעַל־בְּגָדִים חֲבֻלִים יַטּוּ אֵצֶל כָּל־מִזְבֵּחַ jako „i na szatach wziętych w zastaw rozciągają się obok każdego ołtarza”; וְיֵין עֲנוּשִׁים יִשְׁתּוּ jako „i wino ukaranych grzywną piją” (עֲנוּשִׁים: ukarani, obciążeni grzywną); בֵּית אֱלֹהֵיהֶם jako „w domu swojego Boga” — forma אֱלֹהִים z zaimkiem „ich”, oddana w liczbie pojedynczej jako Bóg, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 9 — A Ja wytępiłem Amorytę; cedry i dęby; owoc i korzenie (werset dziewiąty)\nPropozycja: „A Ja wytępiłem przed nimi Amorytę, którego wzrost był jak wzrost cedrów i który był mocny jak dęby; i wytępiłem jego owoc w górze i jego korzenie w dole.” (rekomenduję). Alternatywa: „A Ja zniszczyłem przed nimi Amorytę, wysokiego jak cedry i mocnego jak dęby; zniszczyłem jego owoc u góry i jego korzenie u dołu”. Uzasadnienie: וְאָנֹכִי הִשְׁמַדְתִּי אֶת־הָאֱמֹרִי מִפְּנֵיהֶם jako „a Ja wytępiłem przed nimi Amorytę”, zaimek „Ja” zachowano; אֲשֶׁר כְּגֹבַהּ אֲרָזִים גָּבְהוֹ jako „którego wzrost był jak wzrost cedrów”; וְחָסֹן הוּא כָּאַלּוֹנִים jako „i który był mocny jak dęby”; וָאַשְׁמִיד פִּרְיוֹ מִמַּעַל וְשָׁרָשָׁיו מִתָּחַת jako „i wytępiłem jego owoc w górze i jego korzenie w dole”. Status: YELLOW.\n\n### YELLOW 10 — wyprowadzenie z Egiptu; czterdzieści lat na pustyni; ziemia Amoryty (werset dziesiąty)\nPropozycja: „A Ja wyprowadziłem was z ziemi Egiptu i prowadziłem was po pustyni czterdzieści lat, abyście posiedli ziemię Amoryty.” (rekomenduję). Alternatywa: „A Ja wywiodłem was z ziemi egipskiej i wiodłem was przez pustynię czterdzieści lat, abyście objęli w posiadanie ziemię Amoryty”. Uzasadnienie: וְאָנֹכִי הֶעֱלֵיתִי אֶתְכֶם מֵאֶרֶץ מִצְרָיִם jako „a Ja wyprowadziłem was z ziemi Egiptu” (הֶעֱלֵיתִי dosłownie „wywiodłem w górę”); וָאוֹלֵךְ אֶתְכֶם בַּמִּדְבָּר אַרְבָּעִים שָׁנָה jako „i prowadziłem was po pustyni czterdzieści lat”, liczbę zapisano słownie; לָרֶשֶׁת אֶת־אֶרֶץ הָאֱמֹרִי jako „abyście posiedli ziemię Amoryty”. Status: YELLOW.\n\n### YELLOW 11 — prorocy i nazirejczycy spośród synów; oświadczenie PANA (werset jedenasty)\nPropozycja: „I wzbudziłem spośród waszych synów proroków i spośród waszych młodzieńców nazirejczyków. Czyż nie tak jest, synowie Izraela? — oświadczenie PANA.” (rekomenduję). Alternatywa: „I powołałem spośród waszych synów proroków, a spośród waszych młodzieńców nazirejczyków. Czyż nie jest tak, synowie Izraela? — wyrocznia PANA”. Uzasadnienie: וָאָקִים מִבְּנֵיכֶם לִנְבִיאִים jako „i wzbudziłem spośród waszych synów proroków” (dosłownie „postawiłem spośród waszych synów na proroków”); וּמִבַּחוּרֵיכֶם לִנְזִרִים jako „i spośród waszych młodzieńców nazirejczyków”; pytanie הַאַף אֵין־זֹאת בְּנֵי יִשְׂרָאֵל jako „czyż nie tak jest, synowie Izraela?”, negację w pytaniu zachowano; נְאֻם־יְהוָה jako „oświadczenie PANA”, imię JHWH jako PAN — oddanie נְאֻם do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 12 — nazirejczycy napojeni winem; zakaz prorokowania (werset dwunasty)\nPropozycja: „A wy napoiliście nazirejczyków winem i prorokom rozkazaliście, mówiąc: Nie prorokujcie.” (rekomenduję). Alternatywa: „A wy dawaliście nazirejczykom wino do picia i nakazywaliście prorokom: Nie prorokujcie”. Uzasadnienie: וַתַּשְׁקוּ אֶת־הַנְּזִרִים יָיִן jako „a wy napoiliście nazirejczyków winem”; וְעַל־הַנְּבִיאִים צִוִּיתֶם לֵאמֹר jako „i prorokom rozkazaliście, mówiąc”; negację לֹא תִנָּבְאוּ jako „nie prorokujcie”. Status: YELLOW.\n\n### YELLOW 13 — Oto Ja cisnę pod wami; wóz pełny snopów (werset trzynasty)\nPropozycja: „Oto Ja cisnę pod wami, jak ciśnie wóz pełny snopów.” (rekomenduję). Alternatywa: „Oto Ja przygniotę was, jak przygniata wóz pełen snopów”. Uzasadnienie: הִנֵּה אָנֹכִי מֵעִיק תַּחְתֵּיכֶם jako „oto Ja cisnę pod wami” (מֵעִיק: cisnący, uciskający; obraz skrzypienia pod ciężarem bywa też rozważany — do decyzji Prezesa); כַּאֲשֶׁר תָּעִיק הָעֲגָלָה הַמְלֵאָה לָהּ עָמִיר jako „jak ciśnie wóz pełny snopów”, bez dopisywania dopełnienia przy „pełny”. Status: YELLOW.\n\n### YELLOW 14 — ucieczka przed szybkim; silny i bohater nie ocalą się (werset czternasty)\nPropozycja: „I zginie ucieczka przed szybkim, i silny nie wzmocni swojej siły, i bohater nie ocali swojego życia.” (rekomenduję). Alternatywa: „I szybki nie znajdzie ucieczki, silny nie umocni swojej siły, a bohater nie uratuje swojego życia”. Uzasadnienie: וְאָבַד מָנוֹס מִקָּל jako „i zginie ucieczka przed szybkim” (dosłownie „zginie ucieczka od szybkiego”); negację וְחָזָק לֹא־יְאַמֵּץ כֹּחוֹ jako „i silny nie wzmocni swojej siły”; negację וְגִבּוֹר לֹא־יְמַלֵּט נַפְשׁוֹ jako „i bohater nie ocali swojego życia” (נֶפֶשׁ: życie, dusza — do decyzji Prezesa). Status: YELLOW.\n\n### YELLOW 15 — trzymający łuk; szybki na nogach; jeżdżący na koniu (werset piętnasty)\nPropozycja: „I trzymający łuk nie ostoi się, i szybki na nogach nie ocali się, i jeżdżący na koniu nie ocali swojego życia.” (rekomenduję). Alternatywa: „I łucznik się nie utrzyma, szybkonogi się nie uratuje, a jeździec na koniu nie uratuje swojego życia”. Uzasadnienie: negację וְתֹפֵשׂ הַקֶּשֶׁת לֹא יַעֲמֹד jako „i trzymający łuk nie ostoi się”; negację וְקַל בְּרַגְלָיו לֹא יְמַלֵּט jako „i szybki na nogach nie ocali się”; negację וְרֹכֵב הַסּוּס לֹא יְמַלֵּט נַפְשׁוֹ jako „i jeżdżący na koniu nie ocali swojego życia”. Status: YELLOW.\n\n### YELLOW 16 — mocny sercem nagi ucieknie w tym dniu; oświadczenie PANA (werset szesnasty)\nPropozycja: „I mocny sercem wśród bohaterów nagi ucieknie w tym dniu — oświadczenie PANA.” (rekomenduję). Alternatywa: „I najodważniejszy spośród bohaterów ucieknie nagi w tym dniu — wyrocznia PANA”. Uzasadnienie: וְאַמִּיץ לִבּוֹ בַּגִּבּוֹרִים jako „i mocny sercem wśród bohaterów” (dosłownie „i mocny jego sercem”); עָרוֹם יָנוּס בַּיּוֹם־הַהוּא jako „nagi ucieknie w tym dniu”; נְאֻם־יְהוָה jako „oświadczenie PANA”, imię JHWH jako PAN. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.AMO.2",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nWyrok, który w pierwszym rozdziale szedł od sąsiada do sąsiada, teraz dochodzi do Judy i do Izraela. Sprawiedliwy sprzedany za srebro, ubogi za parę sandałów, szaty zastawne przy ołtarzu i wino z grzywien w domu Boga — a naprzeciw tego pamięć: Ja wytępiłem Amorytę, Ja wyprowadziłem was z Egiptu, Ja wzbudziłem proroków i nazirejczyków. Odpowiedź ludzi brzmi: napoić nazirejczyków winem i kazać prorokom milczeć.\n\nPytania: Czy nie sprzedaję sprawiedliwego za srebro, a ubogiego za drobiazg? Czy nie każę milczeć głosowi, który PAN posłał do mnie?\n\nGest na dziś: zrób dziś jeden czyn sprawiedliwości wobec człowieka ubogiego i wysłuchaj do końca jednego słowa, które zwykle uciszasz.\n\nModlitwa: PANIE, który wyprowadziłeś swój lud z Egiptu, naucz mnie nie sprzedawać sprawiedliwego i nie uciszać Twoich proroków. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

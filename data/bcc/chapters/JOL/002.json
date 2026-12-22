@@ -1,0 +1,444 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOL",
+  "slug": "joela",
+  "bookName": "Księga Joela",
+  "shortRef": "Jl 2",
+  "chapter": 2,
+  "chapterTitle": "Księga Joela — Rozdział 2",
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS11-AMO3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/joela/2/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Róg na Syjonie",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Ogień przed nim",
+      "startVerse": 3,
+      "endVerse": 6
+    },
+    {
+      "title": "Jak bohaterowie biegną",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Drży ziemia",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Wróćcie do Mnie",
+      "startVerse": 12,
+      "endVerse": 14
+    },
+    {
+      "title": "Dmijcie w róg; zgromadzenie",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Gorliwość PANA o ziemię",
+      "startVerse": 18,
+      "endVerse": 20
+    },
+    {
+      "title": "Nie bój się, ziemio",
+      "startVerse": 21,
+      "endVerse": 24
+    },
+    {
+      "title": "Wynagrodzę lata",
+      "startVerse": 25,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOL.2.1",
+      "number": 1,
+      "text": "Dmijcie w róg na Syjonie i głośno wołajcie na mojej świętej górze! Niech drżą wszyscy mieszkańcy ziemi, bo przyszedł dzień PANA, bo jest bliski.",
+      "sourceRefs": [
+        "orig.JOL.2.1"
+      ]
+    },
+    {
+      "id": "JOL.2.2",
+      "number": 2,
+      "text": "Dzień ciemności i mroku, dzień obłoku i gęstej ciemności; jak świt rozpostarty na górach — lud wielki i mocny; jak on nie było od wieków i po nim nie będzie aż do lat pokolenia i pokolenia.",
+      "sourceRefs": [
+        "orig.JOL.2.2"
+      ]
+    },
+    {
+      "id": "JOL.2.3",
+      "number": 3,
+      "text": "Przed nim pożera ogień, a za nim płonie płomień; jak ogród Eden ziemia przed nim, a za nim pustynia spustoszenia; także ucieczka nie była dla niego.",
+      "sourceRefs": [
+        "orig.JOL.2.3"
+      ]
+    },
+    {
+      "id": "JOL.2.4",
+      "number": 4,
+      "text": "Jak wygląd koni jego wygląd, i jak jeźdźcy, tak biegną.",
+      "sourceRefs": [
+        "orig.JOL.2.4"
+      ]
+    },
+    {
+      "id": "JOL.2.5",
+      "number": 5,
+      "text": "Jak głos rydwanów na szczytach gór skaczą, jak głos płomienia ognia pożerającego ściernisko, jak lud mocny ustawiony do wojny.",
+      "sourceRefs": [
+        "orig.JOL.2.5"
+      ]
+    },
+    {
+      "id": "JOL.2.6",
+      "number": 6,
+      "text": "Przed nim drżą ludy, wszystkie twarze zbierają bladość.",
+      "sourceRefs": [
+        "orig.JOL.2.6"
+      ]
+    },
+    {
+      "id": "JOL.2.7",
+      "number": 7,
+      "text": "Jak bohaterowie biegną, jak mężowie wojenni wchodzą na mur; i każdy swoją drogą idzie i nie zbaczają ze swoich ścieżek.",
+      "sourceRefs": [
+        "orig.JOL.2.7"
+      ]
+    },
+    {
+      "id": "JOL.2.8",
+      "number": 8,
+      "text": "I jeden drugiego nie popycha, każdy swoją ścieżką idzie; i wśród pocisków padają, nie łamią szyku.",
+      "sourceRefs": [
+        "orig.JOL.2.8"
+      ]
+    },
+    {
+      "id": "JOL.2.9",
+      "number": 9,
+      "text": "Po mieście biegają, na murze biegną, do domów wchodzą, oknami wchodzą jak złodziej.",
+      "sourceRefs": [
+        "orig.JOL.2.9"
+      ]
+    },
+    {
+      "id": "JOL.2.10",
+      "number": 10,
+      "text": "Przed nim drży ziemia, trzęsą się niebiosa, słońce i księżyc ciemnieją, a gwiazdy zbierają swój blask.",
+      "sourceRefs": [
+        "orig.JOL.2.10"
+      ]
+    },
+    {
+      "id": "JOL.2.11",
+      "number": 11,
+      "text": "I PAN wydał swój głos przed swoim wojskiem, bo bardzo wielki jest jego obóz, bo mocny jest wykonawca jego słowa; bo wielki jest dzień PANA i bardzo straszny, i kto go zniesie?",
+      "sourceRefs": [
+        "orig.JOL.2.11"
+      ]
+    },
+    {
+      "id": "JOL.2.12",
+      "number": 12,
+      "text": "A także teraz — wyrocznia PANA — wróćcie do Mnie całym swoim sercem i w poście, i w płaczu, i w lamencie.",
+      "sourceRefs": [
+        "orig.JOL.2.12"
+      ]
+    },
+    {
+      "id": "JOL.2.13",
+      "number": 13,
+      "text": "I rozdzierajcie swoje serce, a nie swoje szaty, i wróćcie do PANA, waszego Boga, bo łaskawy i miłosierny jest On, nieskory do gniewu i wielki w wiernej miłości, i żałuje zła.",
+      "sourceRefs": [
+        "orig.JOL.2.13"
+      ]
+    },
+    {
+      "id": "JOL.2.14",
+      "number": 14,
+      "text": "Kto wie, czy nie zawróci i nie pożałuje, i nie zostawi za sobą błogosławieństwa — ofiary z pokarmów i ofiary z płynów dla PANA, waszego Boga?",
+      "sourceRefs": [
+        "orig.JOL.2.14"
+      ]
+    },
+    {
+      "id": "JOL.2.15",
+      "number": 15,
+      "text": "Dmijcie w róg na Syjonie, poświęćcie post, ogłoście zgromadzenie.",
+      "sourceRefs": [
+        "orig.JOL.2.15"
+      ]
+    },
+    {
+      "id": "JOL.2.16",
+      "number": 16,
+      "text": "Zgromadźcie lud, poświęćcie zgromadzenie, zbierzcie starców, zgromadźcie dzieci i ssące piersi; niech wyjdzie oblubieniec ze swojej komnaty, a oblubienica ze swojej alkowy.",
+      "sourceRefs": [
+        "orig.JOL.2.16"
+      ]
+    },
+    {
+      "id": "JOL.2.17",
+      "number": 17,
+      "text": "Między przedsionkiem a ołtarzem niech płaczą kapłani, słudzy PANA, i niech mówią: Oszczędź, PANIE, swój lud i nie wydawaj swojego dziedzictwa na hańbę, aby nad nimi panowały narody; dlaczego mają mówić wśród ludów: Gdzie jest ich Bóg?",
+      "sourceRefs": [
+        "orig.JOL.2.17"
+      ]
+    },
+    {
+      "id": "JOL.2.18",
+      "number": 18,
+      "text": "I PAN okazał gorliwość o swoją ziemię i zlitował się nad swoim ludem.",
+      "sourceRefs": [
+        "orig.JOL.2.18"
+      ]
+    },
+    {
+      "id": "JOL.2.19",
+      "number": 19,
+      "text": "I odpowiedział PAN, i powiedział do swojego ludu: Oto Ja posyłam wam zboże i moszcz, i świeżą oliwę, i nasycicie się nią, i nie wydam was już na hańbę wśród narodów.",
+      "sourceRefs": [
+        "orig.JOL.2.19"
+      ]
+    },
+    {
+      "id": "JOL.2.20",
+      "number": 20,
+      "text": "A północnego oddalę od was i wypędzę go do ziemi suchej i spustoszonej, jego przód do morza wschodniego, a jego tył do morza zachodniego; i wzniesie się jego smród i wzniesie się jego odór, bo wielkich rzeczy dokonał.",
+      "sourceRefs": [
+        "orig.JOL.2.20"
+      ]
+    },
+    {
+      "id": "JOL.2.21",
+      "number": 21,
+      "text": "Nie bój się, ziemio, raduj się i wesel, bo PAN wielkich rzeczy dokonał.",
+      "sourceRefs": [
+        "orig.JOL.2.21"
+      ]
+    },
+    {
+      "id": "JOL.2.22",
+      "number": 22,
+      "text": "Nie bójcie się, zwierzęta pola, bo zazieleniły się pastwiska pustyni, bo drzewo przyniosło swój owoc, figa i winorośl dały swoją siłę.",
+      "sourceRefs": [
+        "orig.JOL.2.22"
+      ]
+    },
+    {
+      "id": "JOL.2.23",
+      "number": 23,
+      "text": "A wy, synowie Syjonu, radujcie się i weselcie w PANU, waszym Bogu, bo dał wam deszcz wczesny ku sprawiedliwości i spuścił wam deszcz, deszcz wczesny i późny, jak na początku.",
+      "sourceRefs": [
+        "orig.JOL.2.23"
+      ]
+    },
+    {
+      "id": "JOL.2.24",
+      "number": 24,
+      "text": "I napełnią się klepiska zbożem, a tłocznie przeleją się moszczem i świeżą oliwą.",
+      "sourceRefs": [
+        "orig.JOL.2.24"
+      ]
+    },
+    {
+      "id": "JOL.2.25",
+      "number": 25,
+      "text": "I wynagrodzę wam lata, które zjadła szarańcza, jelek i chasil, i gazam — moje wielkie wojsko, które posłałem przeciw wam.",
+      "sourceRefs": [
+        "orig.JOL.2.25"
+      ]
+    },
+    {
+      "id": "JOL.2.26",
+      "number": 26,
+      "text": "I będziecie jeść, jedząc i nasycając się, i będziecie chwalić imię PANA, waszego Boga, który postąpił z wami cudownie; i nie zawstydzi się mój lud na wieki.",
+      "sourceRefs": [
+        "orig.JOL.2.26"
+      ]
+    },
+    {
+      "id": "JOL.2.27",
+      "number": 27,
+      "text": "I poznacie, że Ja jestem pośród Izraela i Ja jestem PAN, wasz Bóg, i nie ma innego; i nie zawstydzi się mój lud na wieki.",
+      "sourceRefs": [
+        "orig.JOL.2.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOL.2.1",
+      "verseNumber": 1,
+      "text": "תִּקְע֨וּ שׁוֹפָ֜ר בְּצִיּ֗וֹן וְהָרִ֨יעוּ֙ בְּהַ֣ר קָדְשִׁ֔י יִרְגְּז֕וּ כֹּ֖ל יֹשְׁבֵ֣י הָאָ֑רֶץ כִּֽי־בָ֥א יוֹם־יְהוָ֖ה כִּ֥י קָרֽוֹב ׃ Lematy: תִּקְע֨וּ (8628; HVqv2mp); שׁוֹפָ֜ר (7782; HNcmsa); בְּצִיּ֗וֹן (b/6726; HR/Np); וְהָרִ֨יעוּ֙ (c/7321; HC/Vhv2mp); בְּהַ֣ר (b/2022; HR/Ncmsc); קָדְשִׁ֔י (6944; HNcmsc/Sp1cs); יִרְגְּז֕וּ (7264; HVqj3mp); כֹּ֖ל (3605; HNcmsc); יֹשְׁבֵ֣י (3427; HVqrmpc); הָאָ֑רֶץ (d/776; HTd/Ncbsa); כִּֽי (3588 a; HC); בָ֥א (935; HVqrmsa); יוֹם (3117; HNcmsc); יְהוָ֖ה (3068; HNp); כִּ֥י (3588 a; HC); קָרֽוֹב (7138; HAamsa)."
+    },
+    {
+      "id": "orig.JOL.2.2",
+      "verseNumber": 2,
+      "text": "י֧וֹם חֹ֣שֶׁךְ וַאֲפֵלָ֗ה י֤וֹם עָנָן֙ וַעֲרָפֶ֔ל כְּשַׁ֖חַר פָּרֻ֣שׂ עַל־הֶֽהָרִ֑ים עַ֚ם רַ֣ב וְעָצ֔וּם כָּמֹ֗הוּ לֹ֤א נִֽהְיָה֙ מִן־הָ֣עוֹלָ֔ם וְאַֽחֲרָיו֙ לֹ֣א יוֹסֵ֔ף עַד־שְׁנֵ֖י דּ֥וֹר וָדֽוֹר ׃ Lematy: י֧וֹם (3117; HNcmsc); חֹ֣שֶׁךְ (2822; HNcmsa); וַאֲפֵלָ֗ה (c/653; HC/Ncfsa); י֤וֹם (3117; HNcmsc); עָנָן֙ (6051; HNcmsa); וַעֲרָפֶ֔ל (c/6205; HC/Ncmsa); כְּשַׁ֖חַר (k/7837; HR/Ncmsa); פָּרֻ֣שׂ (6566; HVqsmsa); עַל (5921 a; HR); הֶֽהָרִ֑ים (d/2022; HTd/Ncmpa); עַ֚ם (5971 a; HNcmsa); רַ֣ב (7227 a; HAamsa); וְעָצ֔וּם (c/6099; HC/Aamsa); כָּמֹ֗הוּ (3644; HR/Sp3ms); לֹ֤א (3808; HTn); נִֽהְיָה֙ (1961; HVNp3ms); מִן (4480 a; HR); הָ֣עוֹלָ֔ם (d/5769; HTd/Ncmsa); וְאַֽחֲרָיו֙ (c/310 a; HC/R/Sp3ms); לֹ֣א (3808; HTn); יוֹסֵ֔ף (3254; HVhi3ms); עַד (5704; HR); שְׁנֵ֖י (8141; HAcmdc); דּ֥וֹר (1755; HNcmsa); וָדֽוֹר (c/1755; HC/Ncmsa)."
+    },
+    {
+      "id": "orig.JOL.2.3",
+      "verseNumber": 3,
+      "text": "לְפָנָיו֙ אָ֣כְלָה אֵ֔שׁ וְאַחֲרָ֖יו תְּלַהֵ֣ט לֶֽהָבָ֑ה כְּגַן־עֵ֨דֶן הָאָ֜רֶץ לְפָנָ֗יו וְאַֽחֲרָיו֙ מִדְבַּ֣ר שְׁמָמָ֔ה וְגַם־פְּלֵיטָ֖ה לֹא־הָ֥יְתָה לּֽוֹ ׃ Lematy: לְפָנָיו֙ (l/6440; HR/Ncbpc/Sp3ms); אָ֣כְלָה (398; HVqp3fs); אֵ֔שׁ (784; HNcbsa); וְאַחֲרָ֖יו (c/310 a; HC/R/Sp3ms); תְּלַהֵ֣ט (3857; HVpi3fs); לֶֽהָבָ֑ה (3852; HNcfsa); כְּגַן (k/1588; HR/Ncbsc); עֵ֨דֶן (5731 b; HNp); הָאָ֜רֶץ (d/776; HTd/Ncbsa); לְפָנָ֗יו (l/6440; HR/Ncbpc/Sp3ms); וְאַֽחֲרָיו֙ (c/310 a; HC/R/Sp3ms); מִדְבַּ֣ר (4057 b; HNcmsc); שְׁמָמָ֔ה (8077 a; HNcfsa); וְגַם (c/1571; HC/Ta); פְּלֵיטָ֖ה (6413; HNcfsa); לֹא (3808; HTn); הָ֥יְתָה (1961; HVqp3fs); לּֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.JOL.2.4",
+      "verseNumber": 4,
+      "text": "כְּמַרְאֵ֥ה סוּסִ֖ים מַרְאֵ֑הוּ וּכְפָרָשִׁ֖ים כֵּ֥ן יְרוּצֽוּן ׃ Lematy: כְּמַרְאֵ֥ה (k/4758; HR/Ncmsc); סוּסִ֖ים (5483 b; HNcmpa); מַרְאֵ֑הוּ (4758; HNcmsc/Sp3ms); וּכְפָרָשִׁ֖ים (c/k/6571 a; HC/R/Ncmpa); כֵּ֥ן (3651 c; HTm); יְרוּצֽוּן (7323; HVqi3mp/Sn)."
+    },
+    {
+      "id": "orig.JOL.2.5",
+      "verseNumber": 5,
+      "text": "כְּק֣וֹל מַרְכָּב֗וֹת עַל־רָאשֵׁ֤י הֶֽהָרִים֙ יְרַקֵּד֔וּן כְּקוֹל֙ לַ֣הַב אֵ֔שׁ אֹכְלָ֖ה קָ֑שׁ כְּעַ֣ם עָצ֔וּם עֱר֖וּךְ מִלְחָמָֽה ׃ Lematy: כְּק֣וֹל (k/6963 a; HR/Ncmsc); מַרְכָּב֗וֹת (4818; HNcfpa); עַל (5921 a; HR); רָאשֵׁ֤י (7218 a; HNcmpc); הֶֽהָרִים֙ (d/2022; HTd/Ncmpa); יְרַקֵּד֔וּן (7540; HVpi3mp/Sn); כְּקוֹל֙ (k/6963 a; HR/Ncmsc); לַ֣הַב (3851; HNcmsc); אֵ֔שׁ (784; HNcbsa); אֹכְלָ֖ה (398; HVqrfsa); קָ֑שׁ (7179; HNcmsa); כְּעַ֣ם (k/5971 a; HR/Ncmsa); עָצ֔וּם (6099; HAamsa); עֱר֖וּךְ (6186 a; HVqsmsc); מִלְחָמָֽה (4421; HNcfsa)."
+    },
+    {
+      "id": "orig.JOL.2.6",
+      "verseNumber": 6,
+      "text": "מִפָּנָ֖יו יָחִ֣ילוּ עַמִּ֑ים כָּל־פָּנִ֖ים קִבְּצ֥וּ פָארֽוּר ׃ Lematy: מִפָּנָ֖יו (m/6440; HR/Ncbpc/Sp3ms); יָחִ֣ילוּ (2342 a; HVqi3mp); עַמִּ֑ים (5971 a; HNcmpa); כָּל (3605; HNcmsc); פָּנִ֖ים (6440; HNcbpa); קִבְּצ֥וּ (6908; HVpp3cp); פָארֽוּר (6289; HNcmsa)."
+    },
+    {
+      "id": "orig.JOL.2.7",
+      "verseNumber": 7,
+      "text": "כְּגִבּוֹרִ֣ים יְרֻצ֔וּן כְּאַנְשֵׁ֥י מִלְחָמָ֖ה יַעֲל֣וּ חוֹמָ֑ה וְאִ֤ישׁ בִּדְרָכָיו֙ יֵֽלֵכ֔וּן וְלֹ֥א יְעַבְּט֖וּן אֹרְחוֹתָֽם ׃ Lematy: כְּגִבּוֹרִ֣ים (k/1368; HR/Aampa); יְרֻצ֔וּן (7323; HVqi3mp/Sn); כְּאַנְשֵׁ֥י (k/376; HR/Ncmpc); מִלְחָמָ֖ה (4421; HNcfsa); יַעֲל֣וּ (5927; HVqi3mp); חוֹמָ֑ה (2346; HNcfsa); וְאִ֤ישׁ (c/376; HC/Ncmsa); בִּדְרָכָיו֙ (b/1870; HR/Ncbpc/Sp3ms); יֵֽלֵכ֔וּן (3212; HVqi3mp/Sn); וְלֹ֥א (c/3808; HC/Tn); יְעַבְּט֖וּן (5670; HVpi3mp/Sn); אֹרְחוֹתָֽם (734; HNcbpc/Sp3mp)."
+    },
+    {
+      "id": "orig.JOL.2.8",
+      "verseNumber": 8,
+      "text": "וְאִ֤ישׁ אָחִיו֙ לֹ֣א יִדְחָק֔וּן גֶּ֥בֶר בִּמְסִלָּת֖וֹ יֵֽלֵכ֑וּן וּבְעַ֥ד הַשֶּׁ֛לַח יִפֹּ֖לוּ לֹ֥א יִבְצָֽעוּ ׃ Lematy: וְאִ֤ישׁ (c/376; HC/Ncmsa); אָחִיו֙ (251; HNcmsc/Sp3ms); לֹ֣א (3808; HTn); יִדְחָק֔וּן (1766; HVqi3mp/Sn); גֶּ֥בֶר (1397; HNcmsa); בִּמְסִלָּת֖וֹ (b/4546; HR/Ncfsc/Sp3ms); יֵֽלֵכ֑וּן (3212; HVqi3mp/Sn); וּבְעַ֥ד (c/1157; HC/R); הַשֶּׁ֛לַח (d/7973; HTd/Ncmsa); יִפֹּ֖לוּ (5307; HVqi3mp); לֹ֥א (3808; HTn); יִבְצָֽעוּ (1214; HVqi3mp)."
+    },
+    {
+      "id": "orig.JOL.2.9",
+      "verseNumber": 9,
+      "text": "בָּעִ֣יר יָשֹׁ֗קּוּ בַּֽחוֹמָה֙ יְרֻצ֔וּן בַּבָּתִּ֖ים יַעֲל֑וּ בְּעַ֧ד הַחַלּוֹנִ֛ים יָבֹ֖אוּ כַּגַּנָּֽב ׃ Lematy: בָּעִ֣יר (b/5892 b; HRd/Ncfsa); יָשֹׁ֗קּוּ (8264; HVqi3mp); בַּֽחוֹמָה֙ (b/2346; HRd/Ncfsa); יְרֻצ֔וּן (7323; HVqi3mp/Sn); בַּבָּתִּ֖ים (b/1004 b; HRd/Ncmpa); יַעֲל֑וּ (5927; HVqi3mp); בְּעַ֧ד (1157; HR); הַחַלּוֹנִ֛ים (d/2474; HTd/Ncbpa); יָבֹ֖אוּ (935; HVqi3mp); כַּגַּנָּֽב (k/1590; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.JOL.2.10",
+      "verseNumber": 10,
+      "text": "לְפָנָיו֙ רָ֣גְזָה אֶ֔רֶץ רָעֲשׁ֖וּ שָׁמָ֑יִם שֶׁ֤מֶשׁ וְיָרֵ֨חַ֙ קָדָ֔רוּ וְכוֹכָבִ֖ים אָסְפ֥וּ נָגְהָֽם ׃ Lematy: לְפָנָיו֙ (l/6440; HR/Ncbpc/Sp3ms); רָ֣גְזָה (7264; HVqp3fs); אֶ֔רֶץ (776; HNcbsa); רָעֲשׁ֖וּ (7493; HVqp3cp); שָׁמָ֑יִם (8064; HNcmpa); שֶׁ֤מֶשׁ (8121; HNcbsa); וְיָרֵ֨חַ֙ (c/3394; HC/Ncmsa); קָדָ֔רוּ (6937; HVqp3cp); וְכוֹכָבִ֖ים (c/3556; HC/Ncmpa); אָסְפ֥וּ (622; HVqp3cp); נָגְהָֽם (5051; HNcfsc/Sp3mp)."
+    },
+    {
+      "id": "orig.JOL.2.11",
+      "verseNumber": 11,
+      "text": "וַֽיהוָ֗ה נָתַ֤ן קוֹלוֹ֙ לִפְנֵ֣י חֵיל֔וֹ כִּ֣י רַ֤ב מְאֹד֙ מַחֲנֵ֔הוּ כִּ֥י עָצ֖וּם עֹשֵׂ֣ה דְבָר֑וֹ כִּֽי־גָד֧וֹל יוֹם־יְהוָ֛ה וְנוֹרָ֥א מְאֹ֖ד וּמִ֥י יְכִילֶֽנּוּ ׃ Lematy: וַֽיהוָ֗ה (c/3068; HC/Np); נָתַ֤ן (5414; HVqp3ms); קוֹלוֹ֙ (6963 a; HNcmsc/Sp3ms); לִפְנֵ֣י (l/6440; HR/Ncbpc); חֵיל֔וֹ (2426; HNcmsc/Sp3ms); כִּ֣י (3588 a; HC); רַ֤ב (7227 a; HAamsa); מְאֹד֙ (3966; HD); מַחֲנֵ֔הוּ (4264; HNcbsc/Sp3ms); כִּ֥י (3588 a; HC); עָצ֖וּם (6099; HAamsa); עֹשֵׂ֣ה (6213 a; HVqrmsc); דְבָר֑וֹ (1697; HNcmsc/Sp3ms); כִּֽי (3588 a; HC); גָד֧וֹל (1419 a; HAamsa); יוֹם (3117; HNcmsc); יְהוָ֛ה (3068; HNp); וְנוֹרָ֥א (c/3372; HC/VNrmsa); מְאֹ֖ד (3966; HD); וּמִ֥י (c/4310; HC/Ti); יְכִילֶֽנּוּ (3557; HVhi3ms/Sp3ms)."
+    },
+    {
+      "id": "orig.JOL.2.12",
+      "verseNumber": 12,
+      "text": "וְגַם־עַתָּה֙ נְאֻם־יְהוָ֔ה שֻׁ֥בוּ עָדַ֖י בְּכָל־לְבַבְכֶ֑ם וּבְצ֥וֹם וּבְבְכִ֖י וּבְמִסְפֵּֽד ׃ Lematy: וְגַם (c/1571; HC/Ta); עַתָּה֙ (6258; HD); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); שֻׁ֥בוּ (7725; HVqv2mp); עָדַ֖י (5704; HR/Sp1cs); בְּכָל (b/3605; HR/Ncmsc); לְבַבְכֶ֑ם (3824; HNcmsc/Sp2mp); וּבְצ֥וֹם (c/b/6685; HC/R/Ncmsa); וּבְבְכִ֖י (c/b/1065; HC/R/Ncmsa); וּבְמִסְפֵּֽד (c/b/4553; HC/R/Ncmsa)."
+    },
+    {
+      "id": "orig.JOL.2.13",
+      "verseNumber": 13,
+      "text": "וְקִרְע֤וּ לְבַבְכֶם֙ וְאַל־בִּגְדֵיכֶ֔ם וְשׁ֖וּבוּ אֶל־יְהוָ֣ה אֱלֹֽהֵיכֶ֑ם כִּֽי־חַנּ֤וּן וְרַחוּם֙ ה֔וּא אֶ֤רֶךְ אַפַּ֨יִם֙ וְרַב־חֶ֔סֶד וְנִחָ֖ם עַל־הָרָעָֽה ׃ Lematy: וְקִרְע֤וּ (c/7167; HC/Vqv2mp); לְבַבְכֶם֙ (3824; HNcmsc/Sp2mp); וְאַל (c/408; HC/Tn); בִּגְדֵיכֶ֔ם (899 b; HNcmpc/Sp2mp); וְשׁ֖וּבוּ (c/7725; HC/Vqv2mp); אֶל (413; HR); יְהוָ֣ה (3068; HNp); אֱלֹֽהֵיכֶ֑ם (430; HNcmpc/Sp2mp); כִּֽי (3588 a; HC); חַנּ֤וּן (2587; HAamsa); וְרַחוּם֙ (c/7349; HC/Aamsa); ה֔וּא (1931; HPp3ms); אֶ֤רֶךְ (750; HAamsc); אַפַּ֨יִם֙ (639; HNcmda); וְרַב (c/7227 a; HC/Aamsc); חֶ֔סֶד (2617 a; HNcmsa); וְנִחָ֖ם (c/5162; HC/VNrmsa); עַל (5921 a; HR); הָרָעָֽה (d/7451 c; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.JOL.2.14",
+      "verseNumber": 14,
+      "text": "מִ֥י יוֹדֵ֖עַ יָשׁ֣וּב וְנִחָ֑ם וְהִשְׁאִ֤יר אַֽחֲרָיו֙ בְּרָכָ֔ה מִנְחָ֣ה וָנֶ֔סֶךְ לַיהוָ֖ה אֱלֹהֵיכֶֽם ׃ פ Lematy: מִ֥י (4310; HTi); יוֹדֵ֖עַ (3045; HVqrmsa); יָשׁ֣וּב (7725; HVqi3ms); וְנִחָ֑ם (c/5162; HC/VNq3ms); וְהִשְׁאִ֤יר (c/7604; HC/Vhq3ms); אַֽחֲרָיו֙ (310 a; HR/Sp3ms); בְּרָכָ֔ה (1293; HNcfsa); מִנְחָ֣ה (4503; HNcfsa); וָנֶ֔סֶךְ (c/5262; HC/Ncmsa); לַיהוָ֖ה (l/3068; HR/Np); אֱלֹהֵיכֶֽם (430; HNcmpc/Sp2mp)."
+    },
+    {
+      "id": "orig.JOL.2.15",
+      "verseNumber": 15,
+      "text": "תִּקְע֥וּ שׁוֹפָ֖ר בְּצִיּ֑וֹן קַדְּשׁוּ־צ֖וֹם קִרְא֥וּ עֲצָרָֽה ׃ Lematy: תִּקְע֥וּ (8628; HVqv2mp); שׁוֹפָ֖ר (7782; HNcmsa); בְּצִיּ֑וֹן (b/6726; HR/Np); קַדְּשׁוּ (6942; HVpv2mp); צ֖וֹם (6685; HNcmsa); קִרְא֥וּ (7121; HVqv2mp); עֲצָרָֽה (6116; HNcfsa)."
+    },
+    {
+      "id": "orig.JOL.2.16",
+      "verseNumber": 16,
+      "text": "אִסְפוּ־עָ֞ם קַדְּשׁ֤וּ קָהָל֙ קִבְצ֣וּ זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְיֹנְקֵ֖י שָׁדָ֑יִם יֵצֵ֤א חָתָן֙ מֵֽחֶדְר֔וֹ וְכַלָּ֖ה מֵחֻפָּתָֽהּ ׃ Lematy: אִסְפוּ (622; HVqv2mp); עָ֞ם (5971 a; HNcmsa); קַדְּשׁ֤וּ (6942; HVpv2mp); קָהָל֙ (6951; HNcmsa); קִבְצ֣וּ (6908; HVqv2mp); זְקֵנִ֔ים (2205; HAampa); אִסְפוּ֙ (622; HVqv2mp); עֽוֹלָלִ֔ים (5768; HNcmpa); וְיֹנְקֵ֖י (c/3243; HC/Vqrmpc); שָׁדָ֑יִם (7699 a; HNcmda); יֵצֵ֤א (3318; HVqj3ms); חָתָן֙ (2860; HNcmsa); מֵֽחֶדְר֔וֹ (m/2315; HR/Ncmsc/Sp3ms); וְכַלָּ֖ה (c/3618; HC/Ncfsa); מֵחֻפָּתָֽהּ (m/2646; HR/Ncfsc/Sp3fs)."
+    },
+    {
+      "id": "orig.JOL.2.17",
+      "verseNumber": 17,
+      "text": "בֵּ֤ין הָאוּלָם֙ וְלַמִּזְבֵּ֔חַ יִבְכּוּ֙ הַכֹּ֣הֲנִ֔ים מְשָׁרְתֵ֖י יְהוָ֑ה וְֽיֹאמְר֞וּ ח֧וּסָה יְהוָ֣ה עַל־עַמֶּ֗ךָ וְאַל־תִּתֵּ֨ן נַחֲלָתְךָ֤ לְחֶרְפָּה֙ לִמְשָׁל־בָּ֣ם גּוֹיִ֔ם לָ֚מָּה יֹאמְר֣וּ בָֽעַמִּ֔ים אַיֵּ֖ה אֱלֹהֵיהֶֽם ׃ Lematy: בֵּ֤ין (996; HR); הָאוּלָם֙ (d/197; HTd/Ncmsa); וְלַמִּזְבֵּ֔חַ (c/l/4196; HC/Rd/Ncmsa); יִבְכּוּ֙ (1058; HVqj3mp); הַכֹּ֣הֲנִ֔ים (d/3548; HTd/Ncmpa); מְשָׁרְתֵ֖י (8334; HVprmpc); יְהוָ֑ה (3068; HNp); וְֽיֹאמְר֞וּ (c/559; HC/Vqi3mp); ח֧וּסָה (2347; HVqv2ms/Sh); יְהוָ֣ה (3068; HNp); עַל (5921 a; HR); עַמֶּ֗ךָ (5971 a; HNcmsc/Sp2ms); וְאַל (c/408; HC/Tn); תִּתֵּ֨ן (5414; HVqj2ms); נַחֲלָתְךָ֤ (5159; HNcfsc/Sp2ms); לְחֶרְפָּה֙ (l/2781; HR/Ncfsa); לִמְשָׁל (l/4910; HR/Vqc); בָּ֣ם (b; HR/Sp3mp); גּוֹיִ֔ם (1471 a; HNcmpa); לָ֚מָּה (l/4100; HR/Ti); יֹאמְר֣וּ (559; HVqi3mp); בָֽעַמִּ֔ים (b/5971 a; HRd/Ncmpa); אַיֵּ֖ה (346; HTi); אֱלֹהֵיהֶֽם (430; HNcmpc/Sp3mp)."
+    },
+    {
+      "id": "orig.JOL.2.18",
+      "verseNumber": 18,
+      "text": "וַיְקַנֵּ֥א יְהוָ֖ה לְאַרְצ֑וֹ וַיַּחְמֹ֖ל עַל־עַמּֽוֹ ׃ Lematy: וַיְקַנֵּ֥א (c/7065; HC/Vpw3ms); יְהוָ֖ה (3068; HNp); לְאַרְצ֑וֹ (l/776; HR/Ncbsc/Sp3ms); וַיַּחְמֹ֖ל (c/2550; HC/Vqw3ms); עַל (5921 a; HR); עַמּֽוֹ (5971 a; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.JOL.2.19",
+      "verseNumber": 19,
+      "text": "וַיַּ֨עַן יְהוָ֜ה וַיֹּ֣אמֶר לְעַמּ֗וֹ הִנְנִ֨י שֹׁלֵ֤חַ לָכֶם֙ אֶת־הַדָּגָן֙ וְהַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר וּשְׂבַעְתֶּ֖ם אֹת֑וֹ וְלֹא־אֶתֵּ֨ן אֶתְכֶ֥ם ע֛וֹד חֶרְפָּ֖ה בַּגּוֹיִֽם ׃ Lematy: וַיַּ֨עַן (c/6030 b; HC/Vqw3ms); יְהוָ֜ה (3068; HNp); וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); לְעַמּ֗וֹ (l/5971 a; HR/Ncmsc/Sp3ms); הִנְנִ֨י (2005; HTm/Sp1cs); שֹׁלֵ֤חַ (7971; HVqrmsa); לָכֶם֙ (l; HR/Sp2mp); אֶת (853; HTo); הַדָּגָן֙ (d/1715; HTd/Ncmsa); וְהַתִּיר֣וֹשׁ (c/d/8492; HC/Td/Ncmsa); וְהַיִּצְהָ֔ר (c/d/3323; HC/Td/Ncmsa); וּשְׂבַעְתֶּ֖ם (c/7646; HC/Vqq2mp); אֹת֑וֹ (853; HTo/Sp3ms); וְלֹא (c/3808; HC/Tn); אֶתֵּ֨ן (5414; HVqi1cs); אֶתְכֶ֥ם (853; HTo/Sp2mp); ע֛וֹד (5750; HD); חֶרְפָּ֖ה (2781; HNcfsa); בַּגּוֹיִֽם (b/1471 a; HRd/Ncmpa)."
+    },
+    {
+      "id": "orig.JOL.2.20",
+      "verseNumber": 20,
+      "text": "וְֽאֶת־הַצְּפוֹנִ֞י אַרְחִ֣יק מֵעֲלֵיכֶ֗ם וְהִדַּחְתִּיו֮ אֶל־אֶ֣רֶץ צִיָּ֣ה וּשְׁמָמָה֒ אֶת־פָּנָ֗יו אֶל־הַיָּם֙ הַקַּדְמֹנִ֔י וְסֹפ֖וֹ אֶל־הַיָּ֣ם הָאַֽחֲר֑וֹן וְעָלָ֣ה בָאְשׁ֗וֹ וְתַ֨עַל֙ צַחֲנָת֔וֹ כִּ֥י הִגְדִּ֖יל לַעֲשֽׂוֹת ׃ Lematy: וְֽאֶת (c/853; HC/To); הַצְּפוֹנִ֞י (d/6830; HTd/Aamsa); אַרְחִ֣יק (7368; HVhi1cs); מֵעֲלֵיכֶ֗ם (m/5921 a; HR/R/Sp2mp); וְהִדַּחְתִּיו֮ (c/5080; HC/Vhq1cs/Sp3ms); אֶל (413; HR); אֶ֣רֶץ (776; HNcbsa); צִיָּ֣ה (6723; HAafsa); וּשְׁמָמָה֒ (c/8077 a; HC/Ncfsa); אֶת (854; HR); פָּנָ֗יו (6440; HNcbpc/Sp3ms); אֶל (413; HR); הַיָּם֙ (d/3220; HTd/Ncmsa); הַקַּדְמֹנִ֔י (d/6931; HTd/Aamsa); וְסֹפ֖וֹ (c/5490; HC/Ncmsc/Sp3ms); אֶל (413; HR); הַיָּ֣ם (d/3220; HTd/Ncmsa); הָאַֽחֲר֑וֹן (d/314; HTd/Aamsa); וְעָלָ֣ה (c/5927; HC/Vqq3ms); בָאְשׁ֗וֹ (889; HNcmsc/Sp3ms); וְתַ֨עַל֙ (c/5927; HC/Vqi3fs); צַחֲנָת֔וֹ (6709; HNcfsc/Sp3ms); כִּ֥י (3588 a; HC); הִגְדִּ֖יל (1431; HVhp3ms); לַעֲשֽׂוֹת (l/6213 a; HR/Vqc)."
+    },
+    {
+      "id": "orig.JOL.2.21",
+      "verseNumber": 21,
+      "text": "אַל־תִּֽירְאִ֖י אֲדָמָ֑ה גִּ֣ילִי וּשְׂמָ֔חִי כִּֽי־הִגְדִּ֥יל יְהוָ֖ה לַעֲשֽׂוֹת ׃ Lematy: אַל (408; HTn); תִּֽירְאִ֖י (3372; HVqj2fs); אֲדָמָ֑ה (127; HNcfsa); גִּ֣ילִי (1523; HVqv2fs); וּשְׂמָ֔חִי (c/8055; HC/Vqv2fs); כִּֽי (3588 a; HC); הִגְדִּ֥יל (1431; HVhp3ms); יְהוָ֖ה (3068; HNp); לַעֲשֽׂוֹת (l/6213 a; HR/Vqc)."
+    },
+    {
+      "id": "orig.JOL.2.22",
+      "verseNumber": 22,
+      "text": "אַל־תִּֽירְאוּ֙ בַּהֲמ֣וֹת שָׂדַ֔י כִּ֥י דָשְׁא֖וּ נְא֣וֹת מִדְבָּ֑ר כִּֽי־עֵץ֙ נָשָׂ֣א פִרְי֔וֹ תְּאֵנָ֥ה וָגֶ֖פֶן נָתְנ֥וּ חֵילָֽם ׃ Lematy: אַל (408; HTn); תִּֽירְאוּ֙ (3372; HVqj2mp); בַּהֲמ֣וֹת (929; HNcfpc); שָׂדַ֔י (7704 a; HNcmsa); כִּ֥י (3588 a; HC); דָשְׁא֖וּ (1876; HVqp3cp); נְא֣וֹת (4999; HNcfpc); מִדְבָּ֑ר (4057 b; HNcmsa); כִּֽי (3588 a; HC); עֵץ֙ (6086; HNcmsa); נָשָׂ֣א (5375; HVqp3ms); פִרְי֔וֹ (6529; HNcmsc/Sp3ms); תְּאֵנָ֥ה (8384; HNcfsa); וָגֶ֖פֶן (c/1612; HC/Ncbsa); נָתְנ֥וּ (5414; HVqp3cp); חֵילָֽם (2428; HNcmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.JOL.2.23",
+      "verseNumber": 23,
+      "text": "וּבְנֵ֣י צִיּ֗וֹן גִּ֤ילוּ וְשִׂמְחוּ֙ בַּיהוָ֣ה אֱלֹֽהֵיכֶ֔ם כִּֽי־נָתַ֥ן לָכֶ֛ם אֶת־הַמּוֹרֶ֖ה לִצְדָקָ֑ה וַיּ֣וֹרֶד לָכֶ֗ם גֶּ֛שֶׁם מוֹרֶ֥ה וּמַלְק֖וֹשׁ בָּרִאשֽׁוֹן ׃ Lematy: וּבְנֵ֣י (c/1121 a; HC/Ncmpc); צִיּ֗וֹן (6726; HNp); גִּ֤ילוּ (1523; HVqv2mp); וְשִׂמְחוּ֙ (c/8055; HC/Vqv2mp); בַּיהוָ֣ה (b/3068; HR/Np); אֱלֹֽהֵיכֶ֔ם (430; HNcmpc/Sp2mp); כִּֽי (3588 a; HC); נָתַ֥ן (5414; HVqp3ms); לָכֶ֛ם (l; HR/Sp2mp); אֶת (853; HTo); הַמּוֹרֶ֖ה (d/4175; HTd/Ncmsa); לִצְדָקָ֑ה (l/6666; HR/Ncfsa); וַיּ֣וֹרֶד (c/3381; HC/Vhw3ms); לָכֶ֗ם (l; HR/Sp2mp); גֶּ֛שֶׁם (1653; HNcmsa); מוֹרֶ֥ה (4175; HNcmsa); וּמַלְק֖וֹשׁ (c/4456; HC/Ncmsa); בָּרִאשֽׁוֹן (b/7223; HRd/Aamsa)."
+    },
+    {
+      "id": "orig.JOL.2.24",
+      "verseNumber": 24,
+      "text": "וּמָלְא֥וּ הַגֳּרָנ֖וֹת בָּ֑ר וְהֵשִׁ֥יקוּ הַיְקָבִ֖ים תִּיר֥וֹשׁ וְיִצְהָֽר ׃ Lematy: וּמָלְא֥וּ (c/4390; HC/Vqp3cp); הַגֳּרָנ֖וֹת (d/1637; HTd/Ncbpa); בָּ֑ר (1250 a; HNcmsa); וְהֵשִׁ֥יקוּ (c/7783; HC/Vhp3cp); הַיְקָבִ֖ים (d/3342; HTd/Ncmpa); תִּיר֥וֹשׁ (8492; HNcmsa); וְיִצְהָֽר (c/3323; HC/Ncmsa)."
+    },
+    {
+      "id": "orig.JOL.2.25",
+      "verseNumber": 25,
+      "text": "וְשִׁלַּמְתִּ֤י לָכֶם֙ אֶת־הַשָּׁנִ֔ים אֲשֶׁר֙ אָכַ֣ל הָֽאַרְבֶּ֔ה הַיֶּ֖לֶק וְהֶחָסִ֣יל וְהַגָּזָ֑ם חֵילִי֙ הַגָּד֔וֹל אֲשֶׁ֥ר שִׁלַּ֖חְתִּי בָּכֶֽם ׃ Lematy: וְשִׁלַּמְתִּ֤י (c/7999 a; HC/Vpq1cs); לָכֶם֙ (l; HR/Sp2mp); אֶת (853; HTo); הַשָּׁנִ֔ים (d/8141; HTd/Ncfpa); אֲשֶׁר֙ (834 a; HTr); אָכַ֣ל (398; HVqp3ms); הָֽאַרְבֶּ֔ה (d/697; HTd/Ncmsa); הַיֶּ֖לֶק (d/3218; HTd/Ncmsa); וְהֶחָסִ֣יל (c/d/2625; HC/Td/Ncmsa); וְהַגָּזָ֑ם (c/d/1501; HC/Td/Ncmsa); חֵילִי֙ (2428; HNcmsc/Sp1cs); הַגָּד֔וֹל (d/1419 a; HTd/Aamsa); אֲשֶׁ֥ר (834 a; HTr); שִׁלַּ֖חְתִּי (7971; HVpp1cs); בָּכֶֽם (b; HR/Sp2mp)."
+    },
+    {
+      "id": "orig.JOL.2.26",
+      "verseNumber": 26,
+      "text": "וַאֲכַלְתֶּ֤ם אָכוֹל֙ וְשָׂב֔וֹעַ וְהִלַּלְתֶּ֗ם אֶת־שֵׁ֤ם יְהוָה֙ אֱלֹ֣הֵיכֶ֔ם אֲשֶׁר־עָשָׂ֥ה עִמָּכֶ֖ם לְהַפְלִ֑יא וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם ׃ Lematy: וַאֲכַלְתֶּ֤ם (c/398; HC/Vqq2mp); אָכוֹל֙ (398; HVqa); וְשָׂב֔וֹעַ (c/7646; HC/Vqa); וְהִלַּלְתֶּ֗ם (c/1984 b; HC/Vpq2mp); אֶת (853; HTo); שֵׁ֤ם (8034; HNcmsc); יְהוָה֙ (3068; HNp); אֱלֹ֣הֵיכֶ֔ם (430; HNcmpc/Sp2mp); אֲשֶׁר (834 a; HTr); עָשָׂ֥ה (6213 a; HVqp3ms); עִמָּכֶ֖ם (5973 a; HR/Sp2mp); לְהַפְלִ֑יא (l/6381; HR/Vhc); וְלֹא (c/3808; HC/Tn); יֵבֹ֥שׁוּ (954; HVqi3mp); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); לְעוֹלָֽם (l/5769; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.JOL.2.27",
+      "verseNumber": 27,
+      "text": "וִידַעְתֶּ֗ם כִּ֣י בְקֶ֤רֶב יִשְׂרָאֵל֙ אָ֔נִי וַאֲנִ֛י יְהוָ֥ה אֱלֹהֵיכֶ֖ם וְאֵ֣ין ע֑וֹד וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם ׃ ס Lematy: וִידַעְתֶּ֗ם (c/3045; HC/Vqq2mp); כִּ֣י (3588 a; HC); בְקֶ֤רֶב (b/7130; HR/Ncmsc); יִשְׂרָאֵל֙ (3478; HNp); אָ֔נִי (589; HPp1cs); וַאֲנִ֛י (c/589; HC/Pp1cs); יְהוָ֥ה (3068; HNp); אֱלֹהֵיכֶ֖ם (430; HNcmpc/Sp2mp); וְאֵ֣ין (c/369; HC/Tn); ע֑וֹד (5750; HD); וְלֹא (c/3808; HC/Tn); יֵבֹ֥שׁוּ (954; HVqi3mp); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); לְעוֹלָֽם (l/5769; HR/Ncmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOL.2",
+      "title": "Warstwa Głębia",
+      "text": "- תִּקְע֨וּ שׁוֹפָ֜ר בְּצִיּ֗וֹן וְהָרִ֨יעוּ֙ בְּהַ֣ר קָדְשִׁ֔י יִרְגְּז֕וּ כֹּ֖ל יֹשְׁבֵ֣י הָאָ֑רֶץ כִּֽי־בָ֥א יוֹם־יְהוָ֖ה כִּ֥י קָרֽוֹב ׃ (werset pierwszy) oddano „Dmijcie w róg na Syjonie i głośno wołajcie na mojej świętej górze! Niech drżą wszyscy mieszkańcy ziemi, bo przyszedł dzień PANA, bo jest bliski.” — karta decyzji YELLOW poniżej.\n- י֧וֹם חֹ֣שֶׁךְ וַאֲפֵלָ֗ה י֤וֹם עָנָן֙ וַעֲרָפֶ֔ל כְּשַׁ֖חַר פָּרֻ֣שׂ עַל־הֶֽהָרִ֑ים עַ֚ם רַ֣ב וְעָצ֔וּם כָּמֹ֗הוּ לֹ֤א נִֽהְיָה֙ מִן־הָ֣עוֹלָ֔ם וְאַֽחֲרָיו֙ לֹ֣א יוֹסֵ֔ף עַד־שְׁנֵ֖י דּ֥וֹר וָדֽוֹר ׃ (werset drugi) oddano „Dzień ciemności i mroku, dzień obłoku i gęstej ciemności; jak świt rozpostarty na górach — lud wielki i mocny; jak on nie było od wieków i po nim nie będzie aż do lat pokolenia i pokolenia.” — karta decyzji YELLOW poniżej.\n- לְפָנָיו֙ אָ֣כְלָה אֵ֔שׁ וְאַחֲרָ֖יו תְּלַהֵ֣ט לֶֽהָבָ֑ה כְּגַן־עֵ֨דֶן הָאָ֜רֶץ לְפָנָ֗יו וְאַֽחֲרָיו֙ מִדְבַּ֣ר שְׁמָמָ֔ה וְגַם־פְּלֵיטָ֖ה לֹא־הָ֥יְתָה לּֽוֹ ׃ (werset trzeci) oddano „Przed nim pożera ogień, a za nim płonie płomień; jak ogród Eden ziemia przed nim, a za nim pustynia spustoszenia; także ucieczka nie była dla niego.” — karta decyzji YELLOW poniżej.\n- כְּמַרְאֵ֥ה סוּסִ֖ים מַרְאֵ֑הוּ וּכְפָרָשִׁ֖ים כֵּ֥ן יְרוּצֽוּן ׃ (werset czwarty) oddano „Jak wygląd koni jego wygląd, i jak jeźdźcy, tak biegną.” — karta decyzji YELLOW poniżej.\n- כְּק֣וֹל מַרְכָּב֗וֹת עַל־רָאשֵׁ֤י הֶֽהָרִים֙ יְרַקֵּד֔וּן כְּקוֹל֙ לַ֣הַב אֵ֔שׁ אֹכְלָ֖ה קָ֑שׁ כְּעַ֣ם עָצ֔וּם עֱר֖וּךְ מִלְחָמָֽה ׃ (werset piąty) oddano „Jak głos rydwanów na szczytach gór skaczą, jak głos płomienia ognia pożerającego ściernisko, jak lud mocny ustawiony do wojny.” — karta decyzji YELLOW poniżej.\n- מִפָּנָ֖יו יָחִ֣ילוּ עַמִּ֑ים כָּל־פָּנִ֖ים קִבְּצ֥וּ פָארֽוּר ׃ (werset szósty) oddano „Przed nim drżą ludy, wszystkie twarze zbierają bladość.” — karta decyzji YELLOW poniżej.\n- כְּגִבּוֹרִ֣ים יְרֻצ֔וּן כְּאַנְשֵׁ֥י מִלְחָמָ֖ה יַעֲל֣וּ חוֹמָ֑ה וְאִ֤ישׁ בִּדְרָכָיו֙ יֵֽלֵכ֔וּן וְלֹ֥א יְעַבְּט֖וּן אֹרְחוֹתָֽם ׃ (werset siódmy) oddano „Jak bohaterowie biegną, jak mężowie wojenni wchodzą na mur; i każdy swoją drogą idzie i nie zbaczają ze swoich ścieżek.” — karta decyzji YELLOW poniżej.\n- וְאִ֤ישׁ אָחִיו֙ לֹ֣א יִדְחָק֔וּן גֶּ֥בֶר בִּמְסִלָּת֖וֹ יֵֽלֵכ֑וּן וּבְעַ֥ד הַשֶּׁ֛לַח יִפֹּ֖לוּ לֹ֥א יִבְצָֽעוּ ׃ (werset ósmy) oddano „I jeden drugiego nie popycha, każdy swoją ścieżką idzie; i wśród pocisków padają, nie łamią szyku.” — karta decyzji YELLOW poniżej.\n- בָּעִ֣יר יָשֹׁ֗קּוּ בַּֽחוֹמָה֙ יְרֻצ֔וּן בַּבָּתִּ֖ים יַעֲל֑וּ בְּעַ֧ד הַחַלּוֹנִ֛ים יָבֹ֖אוּ כַּגַּנָּֽב ׃ (werset dziewiąty) oddano „Po mieście biegają, na murze biegną, do domów wchodzą, oknami wchodzą jak złodziej.” — karta decyzji YELLOW poniżej.\n- לְפָנָיו֙ רָ֣גְזָה אֶ֔רֶץ רָעֲשׁ֖וּ שָׁמָ֑יִם שֶׁ֤מֶשׁ וְיָרֵ֨חַ֙ קָדָ֔רוּ וְכוֹכָבִ֖ים אָסְפ֥וּ נָגְהָֽם ׃ (werset dziesiąty) oddano „Przed nim drży ziemia, trzęsą się niebiosa, słońce i księżyc ciemnieją, a gwiazdy zbierają swój blask.” — karta decyzji YELLOW poniżej.\n- וַֽיהוָ֗ה נָתַ֤ן קוֹלוֹ֙ לִפְנֵ֣י חֵיל֔וֹ כִּ֣י רַ֤ב מְאֹד֙ מַחֲנֵ֔הוּ כִּ֥י עָצ֖וּם עֹשֵׂ֣ה דְבָר֑וֹ כִּֽי־גָד֧וֹל יוֹם־יְהוָ֛ה וְנוֹרָ֥א מְאֹ֖ד וּמִ֥י יְכִילֶֽנּוּ ׃ (werset jedenasty) oddano „I PAN wydał swój głos przed swoim wojskiem, bo bardzo wielki jest jego obóz, bo mocny jest wykonawca jego słowa; bo wielki jest dzień PANA i bardzo straszny, i kto go zniesie?” — karta decyzji YELLOW poniżej.\n- וְגַם־עַתָּה֙ נְאֻם־יְהוָ֔ה שֻׁ֥בוּ עָדַ֖י בְּכָל־לְבַבְכֶ֑ם וּבְצ֥וֹם וּבְבְכִ֖י וּבְמִסְפֵּֽד ׃ (werset dwunasty) oddano „A także teraz — wyrocznia PANA — wróćcie do Mnie całym swoim sercem i w poście, i w płaczu, i w lamencie.” — karta decyzji YELLOW poniżej.\n- וְקִרְע֤וּ לְבַבְכֶם֙ וְאַל־בִּגְדֵיכֶ֔ם וְשׁ֖וּבוּ אֶל־יְהוָ֣ה אֱלֹֽהֵיכֶ֑ם כִּֽי־חַנּ֤וּן וְרַחוּם֙ ה֔וּא אֶ֤רֶךְ אַפַּ֨יִם֙ וְרַב־חֶ֔סֶד וְנִחָ֖ם עַל־הָרָעָֽה ׃ (werset trzynasty) oddano „I rozdzierajcie swoje serce, a nie swoje szaty, i wróćcie do PANA, waszego Boga, bo łaskawy i miłosierny jest On, nieskory do gniewu i wielki w wiernej miłości, i żałuje zła.” — karta decyzji YELLOW poniżej.\n- מִ֥י יוֹדֵ֖עַ יָשׁ֣וּב וְנִחָ֑ם וְהִשְׁאִ֤יר אַֽחֲרָיו֙ בְּרָכָ֔ה מִנְחָ֣ה וָנֶ֔סֶךְ לַיהוָ֖ה אֱלֹהֵיכֶֽם ׃ פ (werset czternasty) oddano „Kto wie, czy nie zawróci i nie pożałuje, i nie zostawi za sobą błogosławieństwa — ofiary z pokarmów i ofiary z płynów dla PANA, waszego Boga?” — karta decyzji YELLOW poniżej.\n- תִּקְע֥וּ שׁוֹפָ֖ר בְּצִיּ֑וֹן קַדְּשׁוּ־צ֖וֹם קִרְא֥וּ עֲצָרָֽה ׃ (werset piętnasty) oddano „Dmijcie w róg na Syjonie, poświęćcie post, ogłoście zgromadzenie.” — karta decyzji YELLOW poniżej.\n- אִסְפוּ־עָ֞ם קַדְּשׁ֤וּ קָהָל֙ קִבְצ֣וּ זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְיֹנְקֵ֖י שָׁדָ֑יִם יֵצֵ֤א חָתָן֙ מֵֽחֶדְר֔וֹ וְכַלָּ֖ה מֵחֻפָּתָֽהּ ׃ (werset szesnasty) oddano „Zgromadźcie lud, poświęćcie zgromadzenie, zbierzcie starców, zgromadźcie dzieci i ssące piersi; niech wyjdzie oblubieniec ze swojej komnaty, a oblubienica ze swojej alkowy.” — karta decyzji YELLOW poniżej.\n- בֵּ֤ין הָאוּלָם֙ וְלַמִּזְבֵּ֔חַ יִבְכּוּ֙ הַכֹּ֣הֲנִ֔ים מְשָׁרְתֵ֖י יְהוָ֑ה וְֽיֹאמְר֞וּ ח֧וּסָה יְהוָ֣ה עַל־עַמֶּ֗ךָ וְאַל־תִּתֵּ֨ן נַחֲלָתְךָ֤ לְחֶרְפָּה֙ לִמְשָׁל־בָּ֣ם גּוֹיִ֔ם לָ֚מָּה יֹאמְר֣וּ בָֽעַמִּ֔ים אַיֵּ֖ה אֱלֹהֵיהֶֽם ׃ (werset siedemnasty) oddano „Między przedsionkiem a ołtarzem niech płaczą kapłani, słudzy PANA, i niech mówią: Oszczędź, PANIE, swój lud i nie wydawaj swojego dziedzictwa na hańbę, aby nad nimi panowały narody; dlaczego mają mówić wśród ludów: Gdzie jest ich Bóg?” — karta decyzji YELLOW poniżej.\n- וַיְקַנֵּ֥א יְהוָ֖ה לְאַרְצ֑וֹ וַיַּחְמֹ֖ל עַל־עַמּֽוֹ ׃ (werset osiemnasty) oddano „I PAN okazał gorliwość o swoją ziemię i zlitował się nad swoim ludem.” — karta decyzji YELLOW poniżej.\n- וַיַּ֨עַן יְהוָ֜ה וַיֹּ֣אמֶר לְעַמּ֗וֹ הִנְנִ֨י שֹׁלֵ֤חַ לָכֶם֙ אֶת־הַדָּגָן֙ וְהַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר וּשְׂבַעְתֶּ֖ם אֹת֑וֹ וְלֹא־אֶתֵּ֨ן אֶתְכֶ֥ם ע֛וֹד חֶרְפָּ֖ה בַּגּוֹיִֽם ׃ (werset dziewiętnasty) oddano „I odpowiedział PAN, i powiedział do swojego ludu: Oto Ja posyłam wam zboże i moszcz, i świeżą oliwę, i nasycicie się nią, i nie wydam was już na hańbę wśród narodów.” — karta decyzji YELLOW poniżej.\n- וְֽאֶת־הַצְּפוֹנִ֞י אַרְחִ֣יק מֵעֲלֵיכֶ֗ם וְהִדַּחְתִּיו֮ אֶל־אֶ֣רֶץ צִיָּ֣ה וּשְׁמָמָה֒ אֶת־פָּנָ֗יו אֶל־הַיָּם֙ הַקַּדְמֹנִ֔י וְסֹפ֖וֹ אֶל־הַיָּ֣ם הָאַֽחֲר֑וֹן וְעָלָ֣ה בָאְשׁ֗וֹ וְתַ֨עַל֙ צַחֲנָת֔וֹ כִּ֥י הִגְדִּ֖יל לַעֲשֽׂוֹת ׃ (werset dwudziesty) oddano „A północnego oddalę od was i wypędzę go do ziemi suchej i spustoszonej, jego przód do morza wschodniego, a jego tył do morza zachodniego; i wzniesie się jego smród i wzniesie się jego odór, bo wielkich rzeczy dokonał.” — karta decyzji YELLOW poniżej.\n- אַל־תִּֽירְאִ֖י אֲדָמָ֑ה גִּ֣ילִי וּשְׂמָ֔חִי כִּֽי־הִגְדִּ֥יל יְהוָ֖ה לַעֲשֽׂוֹת ׃ (werset dwudziesty pierwszy) oddano „Nie bój się, ziemio, raduj się i wesel, bo PAN wielkich rzeczy dokonał.” — karta decyzji YELLOW poniżej.\n- אַל־תִּֽירְאוּ֙ בַּהֲמ֣וֹת שָׂדַ֔י כִּ֥י דָשְׁא֖וּ נְא֣וֹת מִדְבָּ֑ר כִּֽי־עֵץ֙ נָשָׂ֣א פִרְי֔וֹ תְּאֵנָ֥ה וָגֶ֖פֶן נָתְנ֥וּ חֵילָֽם ׃ (werset dwudziesty drugi) oddano „Nie bójcie się, zwierzęta pola, bo zazieleniły się pastwiska pustyni, bo drzewo przyniosło swój owoc, figa i winorośl dały swoją siłę.” — karta decyzji YELLOW poniżej.\n- וּבְנֵ֣י צִיּ֗וֹן גִּ֤ילוּ וְשִׂמְחוּ֙ בַּיהוָ֣ה אֱלֹֽהֵיכֶ֔ם כִּֽי־נָתַ֥ן לָכֶ֛ם אֶת־הַמּוֹרֶ֖ה לִצְדָקָ֑ה וַיּ֣וֹרֶד לָכֶ֗ם גֶּ֛שֶׁם מוֹרֶ֥ה וּמַלְק֖וֹשׁ בָּרִאשֽׁוֹן ׃ (werset dwudziesty trzeci) oddano „A wy, synowie Syjonu, radujcie się i weselcie w PANU, waszym Bogu, bo dał wam deszcz wczesny ku sprawiedliwości i spuścił wam deszcz, deszcz wczesny i późny, jak na początku.” — karta decyzji YELLOW poniżej.\n- וּמָלְא֥וּ הַגֳּרָנ֖וֹת בָּ֑ר וְהֵשִׁ֥יקוּ הַיְקָבִ֖ים תִּיר֥וֹשׁ וְיִצְהָֽר ׃ (werset dwudziesty czwarty) oddano „I napełnią się klepiska zbożem, a tłocznie przeleją się moszczem i świeżą oliwą.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּמְתִּ֤י לָכֶם֙ אֶת־הַשָּׁנִ֔ים אֲשֶׁר֙ אָכַ֣ל הָֽאַרְבֶּ֔ה הַיֶּ֖לֶק וְהֶחָסִ֣יל וְהַגָּזָ֑ם חֵילִי֙ הַגָּד֔וֹל אֲשֶׁ֥ר שִׁלַּ֖חְתִּי בָּכֶֽם ׃ (werset dwudziesty piąty) oddano „I wynagrodzę wam lata, które zjadła szarańcza, jelek i chasil, i gazam — moje wielkie wojsko, które posłałem przeciw wam.” — karta decyzji YELLOW poniżej.\n- וַאֲכַלְתֶּ֤ם אָכוֹל֙ וְשָׂב֔וֹעַ וְהִלַּלְתֶּ֗ם אֶת־שֵׁ֤ם יְהוָה֙ אֱלֹ֣הֵיכֶ֔ם אֲשֶׁר־עָשָׂ֥ה עִמָּכֶ֖ם לְהַפְלִ֑יא וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם ׃ (werset dwudziesty szósty) oddano „I będziecie jeść, jedząc i nasycając się, i będziecie chwalić imię PANA, waszego Boga, który postąpił z wami cudownie; i nie zawstydzi się mój lud na wieki.” — karta decyzji YELLOW poniżej.\n- וִידַעְתֶּ֗ם כִּ֣י בְקֶ֤רֶב יִשְׂרָאֵל֙ אָ֔נִי וַאֲנִ֛י יְהוָ֥ה אֱלֹהֵיכֶ֖ם וְאֵ֣ין ע֑וֹד וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם ׃ ס (werset dwudziesty siódmy) oddano „I poznacie, że Ja jestem pośród Izraela i Ja jestem PAN, wasz Bóg, i nie ma innego; i nie zawstydzi się mój lud na wieki.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 14 razy, a forma יְהוִה (lemat Strong 3069) 0 razy — oddano je jako PAN. חֶסֶד występuje 1 raz (werset trzynasty), oddane konsekwentnie „wierna miłość”, z osobną kartą decyzji YELLOW (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n- חֶסֶד (werset trzynasty, lemat Strong 2617) oddano konsekwentnie „wierna miłość”, tu „wielki w wiernej miłości” — osobna obowiązkowa karta decyzji YELLOW na końcu kart tego rozdziału, niezależnie od karty wersetu trzynastego.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — dmijcie w róg na Syjonie; przyszedł dzień PANA (werset pierwszy)\nPropozycja: „Dmijcie w róg na Syjonie i głośno wołajcie na mojej świętej górze! Niech drżą wszyscy mieszkańcy ziemi, bo przyszedł dzień PANA, bo jest bliski.” (rekomenduję). Alternatywa: „Zatrąbcie na rogu na Syjonie i wznieście okrzyk na mojej świętej górze”. Uzasadnienie: תקעו שופר בציון והריעו בהר קדשי jako „dmijcie w róg na Syjonie i głośno wołajcie na mojej świętej górze”; ירגזו כל ישבי הארץ כי־בא יום־יהוה כי קרוב jako „niech drżą wszyscy mieszkańcy ziemi, bo przyszedł dzień PANA, bo jest bliski” — בא w czasie dokonanym oddano „przyszedł”, alternatywa „nadchodzi” na karcie; imię JHWH (Strong 3068) jako PAN. Status: YELLOW.\n\n### YELLOW 2 — dzień ciemności i mroku; jak świt na górach (werset drugi)\nPropozycja: „Dzień ciemności i mroku, dzień obłoku i gęstej ciemności; jak świt rozpostarty na górach — lud wielki i mocny; jak on nie było od wieków i po nim nie będzie aż do lat pokolenia i pokolenia.” (rekomenduję). Alternatywa: „Dzień ciemności i mroku, dzień chmury i gęstego mroku”. Uzasadnienie: יום חשך ואפלה יום ענן וערפל jako „dzień ciemności i mroku, dzień obłoku i gęstej ciemności”; כשחר פרש על־ההרים עם רב ועצום jako „jak świt rozpostarty na górach — lud wielki i mocny”; כמוהו לא נהיה מן־העולם ואחריו לא יוסף עד־שני דור ודור jako „jak on nie było od wieków i po nim nie będzie aż do lat pokolenia i pokolenia”, obie negacje לא zachowano. Status: YELLOW.\n\n### YELLOW 3 — przed nim pożera ogień; ucieczka nie była dla niego (werset trzeci)\nPropozycja: „Przed nim pożera ogień, a za nim płonie płomień; jak ogród Eden ziemia przed nim, a za nim pustynia spustoszenia; także ucieczka nie była dla niego.” (rekomenduję). Alternatywa: „Przed nim ogień trawi, za nim płomień płonie”. Uzasadnienie: לפניו אכלה אש ואחריו תלהט להבה jako „przed nim pożera ogień, a za nim płonie płomień”; כגן־עדן הארץ לפניו ואחריו מדבר שממה jako „jak ogród Eden ziemia przed nim, a za nim pustynia spustoszenia”; וגם־פליטה לא היתה לו jako „także ucieczka nie była dla niego”, negację לא zachowano. Status: YELLOW.\n\n### YELLOW 4 — jak wygląd koni jego wygląd; jak jeźdźcy biegną (werset czwarty)\nPropozycja: „Jak wygląd koni jego wygląd, i jak jeźdźcy, tak biegną.” (rekomenduję). Alternatywa: „Wygląd jego jak wygląd koni, a biegną jak jeźdźcy”. Uzasadnienie: כמראה סוסים מראהו וכפרשים כן ירוצון jako „jak wygląd koni jego wygląd, i jak jeźdźcy, tak biegną” — powtórzenie מראה zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 5 — jak głos rydwanów; lud mocny ustawiony do wojny (werset piąty)\nPropozycja: „Jak głos rydwanów na szczytach gór skaczą, jak głos płomienia ognia pożerającego ściernisko, jak lud mocny ustawiony do wojny.” (rekomenduję). Alternatywa: „Jak turkot rydwanów po szczytach gór podskakują”. Uzasadnienie: כקול מרכבות על־ראשי ההרים ירקדון jako „jak głos rydwanów na szczytach gór skaczą”; כקול להבת אש אכלה קש jako „jak głos płomienia ognia pożerającego ściernisko”; כעם עצום ערוך מלחמה jako „jak lud mocny ustawiony do wojny”. Status: YELLOW.\n\n### YELLOW 6 — przed nim drżą ludy; twarze zbierają bladość (werset szósty)\nPropozycja: „Przed nim drżą ludy, wszystkie twarze zbierają bladość.” (rekomenduję). Alternatywa: „Przed nim ludy drżą, wszystkie twarze bledną”. Uzasadnienie: מפניו יחילו עמים jako „przed nim drżą ludy”; כל־פנים קבצו פארור jako „wszystkie twarze zbierają bladość” — zwrot קבצו פארור oddano dosłownie, sens „bledną” w alternatywie. Status: YELLOW.\n\n### YELLOW 7 — jak bohaterowie biegną; nie zbaczają ze ścieżek (werset siódmy)\nPropozycja: „Jak bohaterowie biegną, jak mężowie wojenni wchodzą na mur; i każdy swoją drogą idzie i nie zbaczają ze swoich ścieżek.” (rekomenduję). Alternatywa: „Jak bohaterowie biegną, jak wojownicy wspinają się na mur”. Uzasadnienie: כגבורים ירוצון כאנשי מלחמה יעלו חומה jako „jak bohaterowie biegną, jak mężowie wojenni wchodzą na mur”; ואיש בדרכיו ילכון ולא יעבטון ארחותם jako „i każdy swoją drogą idzie i nie zbaczają ze swoich ścieżek”, negację לא zachowano, zmianę liczby pojedynczej na mnogą zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 8 — jeden drugiego nie popycha; nie łamią szyku (werset ósmy)\nPropozycja: „I jeden drugiego nie popycha, każdy swoją ścieżką idzie; i wśród pocisków padają, nie łamią szyku.” (rekomenduję). Alternatywa: „Żaden nie popycha drugiego, każdy idzie swoją ścieżką”. Uzasadnienie: ואיש אחיו לא ידחקון jako „i jeden drugiego nie popycha”, negację לא zachowano; גבר במסלתו ילכון jako „każdy swoją ścieżką idzie”; ובעד השלח יפלו לא יבצעו jako „i wśród pocisków padają, nie łamią szyku” — שלח jako „pocisk/broń”, יבצעו jako „łamią/przebijają”, negację לא zachowano. Status: YELLOW.\n\n### YELLOW 9 — po mieście biegają; oknami jak złodziej (werset dziewiąty)\nPropozycja: „Po mieście biegają, na murze biegną, do domów wchodzą, oknami wchodzą jak złodziej.” (rekomenduję). Alternatywa: „Biegają po mieście, biegną po murze, wchodzą do domów”. Uzasadnienie: בעיר ישקו בחומה ירוצון jako „po mieście biegają, na murze biegną”; בבתים יעלו בעד החלונים יבאו כגנב jako „do domów wchodzą, oknami wchodzą jak złodziej” — powtórzenie czasownika „wchodzą” zachowano. Status: YELLOW.\n\n### YELLOW 10 — przed nim drży ziemia; gwiazdy zbierają blask (werset dziesiąty)\nPropozycja: „Przed nim drży ziemia, trzęsą się niebiosa, słońce i księżyc ciemnieją, a gwiazdy zbierają swój blask.” (rekomenduję). Alternatywa: „Przed nim ziemia drży, niebiosa się trzęsą”. Uzasadnienie: לפניו רגזה ארץ רעשו שמים jako „przed nim drży ziemia, trzęsą się niebiosa”; שמש וירח קדרו וכוכבים אספו נגהם jako „słońce i księżyc ciemnieją, a gwiazdy zbierają swój blask”. Status: YELLOW.\n\n### YELLOW 11 — PAN wydał głos przed wojskiem; kto go zniesie (werset jedenasty)\nPropozycja: „I PAN wydał swój głos przed swoim wojskiem, bo bardzo wielki jest jego obóz, bo mocny jest wykonawca jego słowa; bo wielki jest dzień PANA i bardzo straszny, i kto go zniesie?” (rekomenduję). Alternatywa: „I PAN odezwał się przed swoim wojskiem”. Uzasadnienie: ויהוה נתן קולו לפני חילו jako „i PAN wydał swój głos przed swoim wojskiem”, imię JHWH (Strong 3068) jako PAN; כי רב מאד מחנהו כי עצום עשה דברו jako „bo bardzo wielki jest jego obóz, bo mocny jest wykonawca jego słowa”; כי־גדול יום־יהוה ונורא מאד ומי יכילנו jako „bo wielki jest dzień PANA i bardzo straszny, i kto go zniesie?”, pytanie zachowano. Status: YELLOW.\n\n### YELLOW 12 — a także teraz — wyrocznia PANA — wróćcie do Mnie (werset dwunasty)\nPropozycja: „A także teraz — wyrocznia PANA — wróćcie do Mnie całym swoim sercem i w poście, i w płaczu, i w lamencie.” (rekomenduję). Alternatywa: „Lecz i teraz, mówi PAN, wróćcie do Mnie całym sercem”. Uzasadnienie: וגם־עתה נאם־יהוה שבו עדי בכל־לבבכם jako „a także teraz — wyrocznia PANA — wróćcie do Mnie całym swoim sercem”, נאם jako „wyrocznia”, imię JHWH (Strong 3068) jako PAN; ובצום ובבכי ובמספד jako „i w poście, i w płaczu, i w lamencie”; plik źródłowy ma przy tym wersecie notę o nieoczekiwanym odczytaniu zgodnym z BHS i BHQ — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 13 — rozdzierajcie serce, a nie szaty; wielki w wiernej miłości (werset trzynasty)\nPropozycja: „I rozdzierajcie swoje serce, a nie swoje szaty, i wróćcie do PANA, waszego Boga, bo łaskawy i miłosierny jest On, nieskory do gniewu i wielki w wiernej miłości, i żałuje zła.” (rekomenduję). Alternatywa: „Rozdzierajcie serca wasze, a nie szaty wasze”. Uzasadnienie: וקרעו לבבכם ואל־בגדיכם jako „i rozdzierajcie swoje serce, a nie swoje szaty”, negację אל zachowano; ושובו אל־יהוה אלהיכם jako „i wróćcie do PANA, waszego Boga”, imię JHWH (Strong 3068) jako PAN; כי־חנון ורחום הוא ארך אפים ורב־חסד ונחם על־הרעה jako „bo łaskawy i miłosierny jest On, nieskory do gniewu i wielki w wiernej miłości, i żałuje zła” — חסד ma osobną kartę obowiązkową na końcu kart tego rozdziału. Status: YELLOW.\n\n### YELLOW 14 — kto wie, czy nie zawróci i nie pożałuje (werset czternasty)\nPropozycja: „Kto wie, czy nie zawróci i nie pożałuje, i nie zostawi za sobą błogosławieństwa — ofiary z pokarmów i ofiary z płynów dla PANA, waszego Boga?” (rekomenduję). Alternatywa: „Kto wie, może zawróci i zlituje się”. Uzasadnienie: מי יודע ישוב ונחם jako „kto wie, czy nie zawróci i nie pożałuje”, pytanie zachowano bez dopisywania pewności; והשאיר אחריו ברכה מנחה ונסך ליהוה אלהיכם jako „i nie zostawi za sobą błogosławieństwa — ofiary z pokarmów i ofiary z płynów dla PANA, waszego Boga”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW.\n\n### YELLOW 15 — dmijcie w róg na Syjonie; poświęćcie post (werset piętnasty)\nPropozycja: „Dmijcie w róg na Syjonie, poświęćcie post, ogłoście zgromadzenie.” (rekomenduję). Alternatywa: „Zatrąbcie na rogu na Syjonie, ogłoście święty post”. Uzasadnienie: תקעו שופר בציון קדשו־צום קראו עצרה jako „dmijcie w róg na Syjonie, poświęćcie post, ogłoście zgromadzenie” — powtórzenie wezwania z rozdziału pierwszego wersetu czternastego zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 16 — zgromadźcie lud; oblubieniec i oblubienica (werset szesnasty)\nPropozycja: „Zgromadźcie lud, poświęćcie zgromadzenie, zbierzcie starców, zgromadźcie dzieci i ssące piersi; niech wyjdzie oblubieniec ze swojej komnaty, a oblubienica ze swojej alkowy.” (rekomenduję). Alternatywa: „Zbierzcie lud, poświęćcie zgromadzenie, zgromadźcie starców”. Uzasadnienie: אספו־עם קדשו קהל קבצו זקנים jako „zgromadźcie lud, poświęćcie zgromadzenie, zbierzcie starców”; אספו עוללים וינקי שדים jako „zgromadźcie dzieci i ssące piersi”; יצא חתן מחדרו וכלה מחפתה jako „niech wyjdzie oblubieniec ze swojej komnaty, a oblubienica ze swojej alkowy”. Status: YELLOW.\n\n### YELLOW 17 — między przedsionkiem a ołtarzem; gdzie jest ich Bóg (werset siedemnasty)\nPropozycja: „Między przedsionkiem a ołtarzem niech płaczą kapłani, słudzy PANA, i niech mówią: Oszczędź, PANIE, swój lud i nie wydawaj swojego dziedzictwa na hańbę, aby nad nimi panowały narody; dlaczego mają mówić wśród ludów: Gdzie jest ich Bóg?” (rekomenduję). Alternatywa: „Między przedsionkiem a ołtarzem niech płaczą kapłani, słudzy PANA”. Uzasadnienie: בין האולם ולמזבח יבכו הכהנים משרתי יהוה jako „między przedsionkiem a ołtarzem niech płaczą kapłani, słudzy PANA”; ויאמרו חוסה יהוה על־עמך jako „i niech mówią: Oszczędź, PANIE, swój lud”; ואל־תתן נחלתך לחרפה למשל־בם גוים jako „i nie wydawaj swojego dziedzictwa na hańbę, aby nad nimi panowały narody”, negację אל zachowano; למה יאמרו בעמים איה אלהיהם jako „dlaczego mają mówić wśród ludów: Gdzie jest ich Bóg?”, pytanie zachowano; imię JHWH (Strong 3068) dwukrotnie jako PAN. Status: YELLOW.\n\n### YELLOW 18 — PAN okazał gorliwość o ziemię; zlitował się nad ludem (werset osiemnasty)\nPropozycja: „I PAN okazał gorliwość o swoją ziemię i zlitował się nad swoim ludem.” (rekomenduję). Alternatywa: „I PAN zapłonął gorliwością o swoją ziemię”. Uzasadnienie: ויקנא יהוה לארצו ויחמל על־עמו jako „i PAN okazał gorliwość o swoją ziemię i zlitował się nad swoim ludem”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW.\n\n### YELLOW 19 — oto Ja posyłam wam zboże; nie wydam was na hańbę (werset dziewiętnasty)\nPropozycja: „I odpowiedział PAN, i powiedział do swojego ludu: Oto Ja posyłam wam zboże i moszcz, i świeżą oliwę, i nasycicie się nią, i nie wydam was już na hańbę wśród narodów.” (rekomenduję). Alternatywa: „Oto posyłam wam zboże i moszcz, i świeżą oliwę”. Uzasadnienie: ויען יהוה ויאמר לעמו הנני שלח לכם את־הדגן והתירוש והיצהר jako „i odpowiedział PAN, i powiedział do swojego ludu: Oto Ja posyłam wam zboże i moszcz, i świeżą oliwę”, imię JHWH (Strong 3068) jako PAN; ושבעתם אתו jako „i nasycicie się nią”; ולא־אתן אתכם עוד חרפה בגוים jako „i nie wydam was już na hańbę wśród narodów”, negację לא zachowano. Status: YELLOW.\n\n### YELLOW 20 — północnego oddalę; smród i odór; wielkich rzeczy dokonał (werset dwudziesty)\nPropozycja: „A północnego oddalę od was i wypędzę go do ziemi suchej i spustoszonej, jego przód do morza wschodniego, a jego tył do morza zachodniego; i wzniesie się jego smród i wzniesie się jego odór, bo wielkich rzeczy dokonał.” (rekomenduję). Alternatywa: „A tego z północy oddalę od was i wypędzę go na ziemię suchą”. Uzasadnienie: ואת־הצפוני ארחק מעליכם והדחתיו אל־ארץ ציה ושממה jako „a północnego oddalę od was i wypędzę go do ziemi suchej i spustoszonej” — הצפוני jako „północny”, bez dopisywania, kim jest; את־פניו אל־הים הקדמני וספו אל־הים האחרון jako „jego przód do morza wschodniego, a jego tył do morza zachodniego”; ועלה באשו ותעל צחנתו כי הגדיל לעשות jako „i wzniesie się jego smród i wzniesie się jego odór, bo wielkich rzeczy dokonał”. Status: YELLOW.\n\n### YELLOW 21 — nie bój się, ziemio; PAN wielkich rzeczy dokonał (werset dwudziesty pierwszy)\nPropozycja: „Nie bój się, ziemio, raduj się i wesel, bo PAN wielkich rzeczy dokonał.” (rekomenduję). Alternatywa: „Nie lękaj się, ziemio, raduj się i wesel”. Uzasadnienie: אל־תיראי אדמה גילי ושמחי jako „nie bój się, ziemio, raduj się i wesel”, negację אל zachowano; כי־הגדיל יהוה לעשות jako „bo PAN wielkich rzeczy dokonał”, imię JHWH (Strong 3068) jako PAN — to samo wyrażenie הגדיל לעשות co w wersecie poprzednim, o przeciwnym podmiocie, zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 22 — nie bójcie się, zwierzęta pola; drzewo przyniosło owoc (werset dwudziesty drugi)\nPropozycja: „Nie bójcie się, zwierzęta pola, bo zazieleniły się pastwiska pustyni, bo drzewo przyniosło swój owoc, figa i winorośl dały swoją siłę.” (rekomenduję). Alternatywa: „Nie lękajcie się, zwierzęta polne, bo zazieleniły się pastwiska”. Uzasadnienie: אל־תיראו בהמות שדי כי דשאו נאות מדבר jako „nie bójcie się, zwierzęta pola, bo zazieleniły się pastwiska pustyni”, negację אל zachowano; כי־עץ נשא פריו תאנה וגפן נתנו חילם jako „bo drzewo przyniosło swój owoc, figa i winorośl dały swoją siłę”. Status: YELLOW.\n\n### YELLOW 23 — synowie Syjonu; deszcz wczesny ku sprawiedliwości (werset dwudziesty trzeci)\nPropozycja: „A wy, synowie Syjonu, radujcie się i weselcie w PANU, waszym Bogu, bo dał wam deszcz wczesny ku sprawiedliwości i spuścił wam deszcz, deszcz wczesny i późny, jak na początku.” (rekomenduję). Alternatywa: „A wy, synowie Syjonu, radujcie się i weselcie w PANU, waszym Bogu, bo dał wam nauczyciela sprawiedliwości”. Uzasadnienie: ובני ציון גילו ושמחו ביהוה אלהיכם jako „a wy, synowie Syjonu, radujcie się i weselcie w PANU, waszym Bogu”, imię JHWH (Strong 3068) jako PAN; כי־נתן לכם את־המורה לצדקה jako „bo dał wam deszcz wczesny ku sprawiedliwości” — המורה może znaczyć „deszcz wczesny” albo „nauczyciel”, a לצדקה „ku sprawiedliwości” albo „w miarę”; dalszy ciąg wersetu mówi o deszczu, dlatego w Przekładzie „deszcz wczesny”, alternatywa „nauczyciel sprawiedliwości” na karcie do decyzji Prezesa; ויורד לכם גשם מורה ומלקוש בראשון jako „i spuścił wam deszcz, deszcz wczesny i późny, jak na początku”. Status: YELLOW.\n\n### YELLOW 24 — klepiska zbożem; tłocznie moszczem i oliwą (werset dwudziesty czwarty)\nPropozycja: „I napełnią się klepiska zbożem, a tłocznie przeleją się moszczem i świeżą oliwą.” (rekomenduję). Alternatywa: „I klepiska napełnią się zbożem”. Uzasadnienie: ומלאו הגרנות בר והשיקו היקבים תירוש ויצהר jako „i napełnią się klepiska zbożem, a tłocznie przeleją się moszczem i świeżą oliwą”. Status: YELLOW.\n\n### YELLOW 25 — wynagrodzę lata; moje wielkie wojsko (werset dwudziesty piąty)\nPropozycja: „I wynagrodzę wam lata, które zjadła szarańcza, jelek i chasil, i gazam — moje wielkie wojsko, które posłałem przeciw wam.” (rekomenduję). Alternatywa: „I oddam wam lata, które pożarła szarańcza”. Uzasadnienie: ושלמתי לכם את־השנים אשר אכל הארבה jako „i wynagrodzę wam lata, które zjadła szarańcza”; הילק והחסיל והגזם jako „jelek i chasil, i gazam” — te same cztery nazwy co w rozdziale pierwszym wersecie czwartym, w innej kolejności, zachowane w transliteracji poza szarańczą; חילי הגדול אשר שלחתי בכם jako „moje wielkie wojsko, które posłałem przeciw wam”. Status: YELLOW.\n\n### YELLOW 26 — będziecie jeść i nasycać się; nie zawstydzi się mój lud (werset dwudziesty szósty)\nPropozycja: „I będziecie jeść, jedząc i nasycając się, i będziecie chwalić imię PANA, waszego Boga, który postąpił z wami cudownie; i nie zawstydzi się mój lud na wieki.” (rekomenduję). Alternatywa: „I będziecie jeść do syta i chwalić imię PANA, waszego Boga”. Uzasadnienie: ואכלתם אכול ושבוע jako „i będziecie jeść, jedząc i nasycając się” — bezokolicznik wzmacniający אכול zachowano; והללתם את־שם יהוה אלהיכם אשר־עשה עמכם להפליא jako „i będziecie chwalić imię PANA, waszego Boga, który postąpił z wami cudownie”, imię JHWH (Strong 3068) jako PAN; ולא־יבשו עמי לעולם jako „i nie zawstydzi się mój lud na wieki”, negację לא zachowano. Status: YELLOW.\n\n### YELLOW 27 — poznacie, że Ja jestem pośród Izraela; nie ma innego (werset dwudziesty siódmy)\nPropozycja: „I poznacie, że Ja jestem pośród Izraela i Ja jestem PAN, wasz Bóg, i nie ma innego; i nie zawstydzi się mój lud na wieki.” (rekomenduję). Alternatywa: „I poznacie, że Ja jestem wśród Izraela i że Ja jestem PAN, wasz Bóg”. Uzasadnienie: וידעתם כי בקרב ישראל אני jako „i poznacie, że Ja jestem pośród Izraela”; ואני יהוה אלהיכם ואין עוד jako „i Ja jestem PAN, wasz Bóg, i nie ma innego”, negację אין zachowano, imię JHWH (Strong 3068) jako PAN; ולא־יבשו עמי לעולם jako „i nie zawstydzi się mój lud na wieki” — powtórzenie z wersetu poprzedniego zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 28 — חֶסֶד — חֶסֶד (werset trzynasty), karta obowiązkowa\nPropozycja: „wielki w wiernej miłości” (rekomenduję). Alternatywa: „wielki w łasce”. Uzasadnienie: חֶסֶד (lemat Strong 2617) w zwrocie וְרַב־חֶסֶד oddano konsekwentnie „wierna miłość”, tu „wielki w wiernej miłości” — propozycja A „wiernej miłości” (rekomenduję dla tego miejsca; w szeregu łaskawy i miłosierny, nieskory do gniewu, wierna miłość nazywa wierność przymierzu) czy propozycja B „łasce” czy propozycja C „dobroci” albo „miłosierdziu”? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej Biblii Christian Culture należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. To jedyne wystąpienie חֶסֶד w tym rozdziale i ma własną kartę, osobną od karty wersetu trzynastego. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOL.2",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział prowadzi od rogu na Syjonie i dnia ciemności, przez wojsko, przed którym drży ziemia, do zdania: „A także teraz — wyrocznia PANA — wróćcie do Mnie całym swoim sercem”. Potem kapłani płaczą między przedsionkiem a ołtarzem, a PAN okazuje gorliwość o swoją ziemię i obiecuje: „Wynagrodzę wam lata”.\n\nPytania: Czy rozdzieram serce, czy tylko szaty? Czy wierzę, że PAN może wynagrodzić lata zjedzone przez szarańczę — także moje?\n\nGest na dziś: wróć dziś do PANA jedną konkretną decyzją całego serca, nie tylko słowem, i nazwij ją przed Nim po imieniu.\n\nModlitwa: PANIE, łaskawy i miłosierny, nieskory do gniewu i wielki w wiernej miłości, przyjmij moje rozdarte serce i wynagrodź lata, które zjadła szarańcza. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOL",
+  "slug": "joela",
+  "bookName": "Księga Joela",
+  "shortRef": "Jl 3",
+  "chapter": 3,
+  "chapterTitle": "Księga Joela — Rozdział 3",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS11-AMO3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/joela/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Wyleję mojego Ducha na wszelkie ciało",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Znaki na niebie i na ziemi",
+      "startVerse": 3,
+      "endVerse": 3
+    },
+    {
+      "title": "Dzień PANA; każdy, kto wzywa imienia PANA",
+      "startVerse": 4,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOL.3.1",
+      "number": 1,
+      "text": "I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.",
+      "sourceRefs": [
+        "orig.JOL.3.1"
+      ]
+    },
+    {
+      "id": "JOL.3.2",
+      "number": 2,
+      "text": "I także na sługi i na służebnice w tych dniach wyleję mojego Ducha.",
+      "sourceRefs": [
+        "orig.JOL.3.2"
+      ]
+    },
+    {
+      "id": "JOL.3.3",
+      "number": 3,
+      "text": "I dam znaki cudowne na niebie i na ziemi: krew i ogień, i słupy dymu.",
+      "sourceRefs": [
+        "orig.JOL.3.3"
+      ]
+    },
+    {
+      "id": "JOL.3.4",
+      "number": 4,
+      "text": "Słońce obróci się w ciemność, a księżyc w krew, przed przyjściem dnia PANA, wielkiego i strasznego.",
+      "sourceRefs": [
+        "orig.JOL.3.4"
+      ]
+    },
+    {
+      "id": "JOL.3.5",
+      "number": 5,
+      "text": "I będzie: każdy, kto będzie wzywał imienia PANA, będzie ocalony; bo na górze Syjon i w Jerozolimie będzie ocalenie, jak powiedział PAN, i wśród ocalałych, których PAN powołuje.",
+      "sourceRefs": [
+        "orig.JOL.3.5"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOL.3.1",
+      "verseNumber": 1,
+      "text": "וְהָיָ֣ה אַֽחֲרֵי־כֵ֗ן אֶשְׁפּ֤וֹךְ אֶת־רוּחִי֙ עַל־כָּל־בָּשָׂ֔ר וְנִבְּא֖וּ בְּנֵיכֶ֣ם וּבְנֽוֹתֵיכֶ֑ם זִקְנֵיכֶם֙ חֲלֹמ֣וֹת יַחֲלֹמ֔וּן בַּח֣וּרֵיכֶ֔ם חֶזְיֹנ֖וֹת יִרְאֽוּ ׃ Lematy: וְהָיָ֣ה (c/1961; HC/Vqq3ms); אַֽחֲרֵי (310 a; HR); כֵ֗ן (3651 c; HD); אֶשְׁפּ֤וֹךְ (8210; HVqi1cs); אֶת (853; HTo); רוּחִי֙ (7307; HNcbsc/Sp1cs); עַל (5921 a; HR); כָּל (3605; HNcmsc); בָּשָׂ֔ר (1320; HNcmsa); וְנִבְּא֖וּ (c/5012; HC/VNq3cp); בְּנֵיכֶ֣ם (1121 a; HNcmpc/Sp2mp); וּבְנֽוֹתֵיכֶ֑ם (c/1323; HC/Ncfpc/Sp2mp); זִקְנֵיכֶם֙ (2205; HAampc/Sp2mp); חֲלֹמ֣וֹת (2472; HNcmpa); יַחֲלֹמ֔וּן (2492 b; HVqi3mp/Sn); בַּח֣וּרֵיכֶ֔ם (970; HNcmpc/Sp2mp); חֶזְיֹנ֖וֹת (2384; HNcmpa); יִרְאֽוּ (7200; HVqi3mp)."
+    },
+    {
+      "id": "orig.JOL.3.2",
+      "verseNumber": 2,
+      "text": "וְגַ֥ם עַל־הָֽעֲבָדִ֖ים וְעַל־הַשְּׁפָח֑וֹת בַּיָּמִ֣ים הָהֵ֔מָּה אֶשְׁפּ֖וֹךְ אֶת־רוּחִֽי ׃ Lematy: וְגַ֥ם (c/1571; HC/Ta); עַל (5921 a; HR); הָֽעֲבָדִ֖ים (d/5650; HTd/Ncmpa); וְעַל (c/5921 a; HC/R); הַשְּׁפָח֑וֹת (d/8198; HTd/Ncfpa); בַּיָּמִ֣ים (b/3117; HRd/Ncmpa); הָהֵ֔מָּה (d/1992; HTd/Pdxmp); אֶשְׁפּ֖וֹךְ (8210; HVqi1cs); אֶת (853; HTo); רוּחִֽי (7307; HNcbsc/Sp1cs)."
+    },
+    {
+      "id": "orig.JOL.3.3",
+      "verseNumber": 3,
+      "text": "וְנָֽתַתִּי֙ מֽוֹפְתִ֔ים בַּשָּׁמַ֖יִם וּבָאָ֑רֶץ דָּ֣ם וָאֵ֔שׁ וְתִֽימֲר֖וֹת עָשָֽׁן ׃ Lematy: וְנָֽתַתִּי֙ (c/5414; HC/Vqq1cs); מֽוֹפְתִ֔ים (4159; HNcmpa); בַּשָּׁמַ֖יִם (b/8064; HRd/Ncmpa); וּבָאָ֑רֶץ (c/b/776; HC/Rd/Ncbsa); דָּ֣ם (1818; HNcmsa); וָאֵ֔שׁ (c/784; HC/Ncbsa); וְתִֽימֲר֖וֹת (c/8490; HC/Ncfpc); עָשָֽׁן (6227; HNcmsa)."
+    },
+    {
+      "id": "orig.JOL.3.4",
+      "verseNumber": 4,
+      "text": "הַשֶּׁ֨מֶשׁ֙ יֵהָפֵ֣ךְ לְחֹ֔שֶׁךְ וְהַיָּרֵ֖חַ לְדָ֑ם לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא ׃ Lematy: הַשֶּׁ֨מֶשׁ֙ (d/8121; HTd/Ncbsa); יֵהָפֵ֣ךְ (2015; HVNi3ms); לְחֹ֔שֶׁךְ (l/2822; HR/Ncmsa); וְהַיָּרֵ֖חַ (c/d/3394; HC/Td/Ncmsa); לְדָ֑ם (l/1818; HR/Ncmsa); לִפְנֵ֗י (l/6440; HR/Ncbpc); בּ֚וֹא (935; HVqc); י֣וֹם (3117; HNcmsc); יְהוָ֔ה (3068; HNp); הַגָּד֖וֹל (d/1419 a; HTd/Aamsa); וְהַנּוֹרָֽא (c/d/3372; HC/Td/VNrmsa)."
+    },
+    {
+      "id": "orig.JOL.3.5",
+      "verseNumber": 5,
+      "text": "וְהָיָ֗ה כֹּ֧ל אֲשֶׁר־יִקְרָ֛א בְּשֵׁ֥ם יְהוָ֖ה יִמָּלֵ֑ט כִּ֠י בְּהַר־צִיּ֨וֹן וּבִירוּשָׁלִַ֜ם תִּֽהְיֶ֣ה פְלֵיטָ֗ה כַּֽאֲשֶׁר֙ אָמַ֣ר יְהוָ֔ה וּבַ֨שְּׂרִידִ֔ים אֲשֶׁ֥ר יְהוָ֖ה קֹרֵֽא ׃ Lematy: וְהָיָ֗ה (c/1961; HC/Vqq3ms); כֹּ֧ל (3605; HNcmsa); אֲשֶׁר (834 a; HTr); יִקְרָ֛א (7121; HVqi3ms); בְּשֵׁ֥ם (b/8034; HR/Ncmsc); יְהוָ֖ה (3068; HNp); יִמָּלֵ֑ט (4422; HVNi3ms); כִּ֠י (3588 a; HC); בְּהַר (b/2022; HR/Ncmsc); צִיּ֨וֹן (6726; HNp); וּבִירוּשָׁלִַ֜ם (c/b/3389; HC/R/Np); תִּֽהְיֶ֣ה (1961; HVqi3fs); פְלֵיטָ֗ה (6413; HNcfsa); כַּֽאֲשֶׁר֙ (k/834 d; HR/Tr); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); וּבַ֨שְּׂרִידִ֔ים (c/b/8300; HC/Rd/Ncmpa); אֲשֶׁ֥ר (834 a; HTr); יְהוָ֖ה (3068; HNp); קֹרֵֽא (7121; HVqrmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOL.3",
+      "title": "Warstwa Głębia",
+      "text": "- וְהָיָ֣ה אַֽחֲרֵי־כֵ֗ן אֶשְׁפּ֤וֹךְ אֶת־רוּחִי֙ עַל־כָּל־בָּשָׂ֔ר וְנִבְּא֖וּ בְּנֵיכֶ֣ם וּבְנֽוֹתֵיכֶ֑ם זִקְנֵיכֶם֙ חֲלֹמ֣וֹת יַחֲלֹמ֔וּן בַּח֣וּרֵיכֶ֔ם חֶזְיֹנ֖וֹת יִרְאֽוּ ׃ (werset pierwszy) oddano „I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.” — karta decyzji YELLOW poniżej.\n- וְגַ֥ם עַל־הָֽעֲבָדִ֖ים וְעַל־הַשְּׁפָח֑וֹת בַּיָּמִ֣ים הָהֵ֔מָּה אֶשְׁפּ֖וֹךְ אֶת־רוּחִֽי ׃ (werset drugi) oddano „I także na sługi i na służebnice w tych dniach wyleję mojego Ducha.” — karta decyzji YELLOW poniżej.\n- וְנָֽתַתִּי֙ מֽוֹפְתִ֔ים בַּשָּׁמַ֖יִם וּבָאָ֑רֶץ דָּ֣ם וָאֵ֔שׁ וְתִֽימֲר֖וֹת עָשָֽׁן ׃ (werset trzeci) oddano „I dam znaki cudowne na niebie i na ziemi: krew i ogień, i słupy dymu.” — karta decyzji YELLOW poniżej.\n- הַשֶּׁ֨מֶשׁ֙ יֵהָפֵ֣ךְ לְחֹ֔שֶׁךְ וְהַיָּרֵ֖חַ לְדָ֑ם לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא ׃ (werset czwarty) oddano „Słońce obróci się w ciemność, a księżyc w krew, przed przyjściem dnia PANA, wielkiego i strasznego.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֗ה כֹּ֧ל אֲשֶׁר־יִקְרָ֛א בְּשֵׁ֥ם יְהוָ֖ה יִמָּלֵ֑ט כִּ֠י בְּהַר־צִיּ֨וֹן וּבִירוּשָׁלִַ֜ם תִּֽהְיֶ֣ה פְלֵיטָ֗ה כַּֽאֲשֶׁר֙ אָמַ֣ר יְהוָ֔ה וּבַ֨שְּׂרִידִ֔ים אֲשֶׁ֥ר יְהוָ֖ה קֹרֵֽא ׃ (werset piąty) oddano „I będzie: każdy, kto będzie wzywał imienia PANA, będzie ocalony; bo na górze Syjon i w Jerozolimie będzie ocalenie, jak powiedział PAN, i wśród ocalałych, których PAN powołuje.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 4 razy — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — wyleję mojego Ducha na wszelkie ciało; synowie, córki, starcy, młodzieńcy (werset pierwszy)\nPropozycja: „I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.” (rekomenduję). Alternatywa: „I stanie się potem, że wyleję mojego ducha na wszystkich ludzi”. Uzasadnienie: וְהָיָה אַחֲרֵי־כֵן jako „i będzie po tym”; אֶשְׁפּוֹךְ אֶת־רוּחִי עַל־כָּל־בָּשָׂר jako „wyleję mojego Ducha na wszelkie ciało” — רוּחִי z wielkiej litery jako Duch PANA, do decyzji Prezesa; וְנִבְּאוּ בְנֵיכֶם וּבְנוֹתֵיכֶם jako „i będą prorokować wasi synowie i wasze córki”; זִקְנֵיכֶם חֲלֹמוֹת יַחֲלֹמוּן jako „wasi starcy będą śnić sny”; בַּחוּרֵיכֶם חֶזְיֹנוֹת יִרְאוּ jako „wasi młodzieńcy będą widzieć widzenia”. Status: YELLOW.\n\n### YELLOW 2 — także na sługi i na służebnice w tych dniach (werset drugi)\nPropozycja: „I także na sługi i na służebnice w tych dniach wyleję mojego Ducha.” (rekomenduję). Alternatywa: „I także na niewolników i na niewolnice w tych dniach wyleję mojego Ducha”. Uzasadnienie: וְגַם עַל־הָעֲבָדִים וְעַל־הַשְּׁפָחוֹת jako „i także na sługi i na służebnice” — עֲבָדִים i שְׁפָחוֹת mają też odcień niewolników i niewolnic, do decyzji Prezesa; בַּיָּמִים הָהֵמָּה jako „w tych dniach”; powtórzenie אֶשְׁפּוֹךְ אֶת־רוּחִי jako „wyleję mojego Ducha” zachowano. Status: YELLOW.\n\n### YELLOW 3 — znaki cudowne na niebie i na ziemi; krew, ogień, słupy dymu (werset trzeci)\nPropozycja: „I dam znaki cudowne na niebie i na ziemi: krew i ogień, i słupy dymu.” (rekomenduję). Alternatywa: „I ukażę cuda na niebie i na ziemi”. Uzasadnienie: וְנָתַתִּי מוֹפְתִים בַּשָּׁמַיִם וּבָאָרֶץ jako „i dam znaki cudowne na niebie i na ziemi” (מוֹפֵת: znak, cud); דָּם וָאֵשׁ וְתִימֲרוֹת עָשָׁן jako „krew i ogień, i słupy dymu”. Status: YELLOW.\n\n### YELLOW 4 — słońce w ciemność, księżyc w krew; dzień PANA wielki i straszny (werset czwarty)\nPropozycja: „Słońce obróci się w ciemność, a księżyc w krew, przed przyjściem dnia PANA, wielkiego i strasznego.” (rekomenduję). Alternatywa: „Słońce zamieni się w ciemność, a księżyc w krew, zanim nadejdzie wielki i budzący grozę dzień PANA”. Uzasadnienie: הַשֶּׁמֶשׁ יֵהָפֵךְ לְחֹשֶׁךְ jako „słońce obróci się w ciemność”; וְהַיָּרֵחַ לְדָם jako „a księżyc w krew”; לִפְנֵי בּוֹא יוֹם יְהוָה jako „przed przyjściem dnia PANA”, imię JHWH (Strong 3068) jako PAN; הַגָּדוֹל וְהַנּוֹרָא jako „wielkiego i strasznego” (נוֹרָא: straszny, budzący grozę). Status: YELLOW.\n\n### YELLOW 5 — każdy, kto wzywa imienia PANA; ocalenie na Syjonie (werset piąty)\nPropozycja: „I będzie: każdy, kto będzie wzywał imienia PANA, będzie ocalony; bo na górze Syjon i w Jerozolimie będzie ocalenie, jak powiedział PAN, i wśród ocalałych, których PAN powołuje.” (rekomenduję). Alternatywa: „I każdy, kto wezwie imienia PANA, ocaleje; bo na górze Syjon i w Jerozolimie będzie wybawienie”. Uzasadnienie: וְהָיָה כֹּל אֲשֶׁר־יִקְרָא בְּשֵׁם יְהוָה יִמָּלֵט jako „i będzie: każdy, kto będzie wzywał imienia PANA, będzie ocalony”, imię JHWH jako PAN; כִּי בְּהַר־צִיּוֹן וּבִירוּשָׁלַיִם תִּהְיֶה פְלֵיטָה jako „bo na górze Syjon i w Jerozolimie będzie ocalenie” (פְּלֵיטָה: ocalenie, ocalona reszta); כַּאֲשֶׁר אָמַר יְהוָה jako „jak powiedział PAN”; וּבַשְּׂרִידִים אֲשֶׁר יְהוָה קֹרֵא jako „i wśród ocalałych, których PAN powołuje” (קֹרֵא: powołuje, wzywa). Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOL.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od wylania Ducha na wszelkie ciało — synowie i córki, starcy i młodzieńcy, sługi i służebnice — a kończy na imieniu PANA, które ocala. Pośrodku stoją znaki na niebie i na ziemi oraz dzień PANA, wielki i straszny: dar Ducha nie usuwa powagi tego dnia, lecz prowadzi do wzywania imienia.\n\nPytania: Czy przyjmuję Ducha PANA także wtedy, gdy przychodzi do ludzi, których nie postawiłbym w pierwszym rzędzie? Czy wzywam imienia PANA, czy tylko mówię o Nim?\n\nGest na dziś: wezwij dziś imienia PANA na głos, z wdzięcznością, i posłuchaj kogoś młodszego albo starszego, przez kogo Bóg może mówić.\n\nModlitwa: PANIE, wylej swojego Ducha także na mnie i naucz mnie wzywać Twojego imienia z ufnością. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "HOS",
+  "slug": "ozeasza",
+  "bookName": "Księga Ozeasza",
+  "shortRef": "Oz 14",
+  "chapter": 14,
+  "chapterTitle": "Księga Ozeasza — Rozdział 14",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS11-AMO3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ozeasza/14/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Zawinienie Samarii",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Wróć, Izraelu, do PANA; słowa i cielce warg",
+      "startVerse": 2,
+      "endVerse": 3
+    },
+    {
+      "title": "Asyria nie wybawi; sierota i zmiłowanie",
+      "startVerse": 4,
+      "endVerse": 4
+    },
+    {
+      "title": "Uleczę odstępstwo; rosa, lilia i Liban",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Efraim i bożki; zielony cyprys",
+      "startVerse": 9,
+      "endVerse": 9
+    },
+    {
+      "title": "Proste drogi PANA",
+      "startVerse": 10,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "HOS.14.1",
+      "number": 1,
+      "text": "Zawini Samaria, bo zbuntowała się przeciw swojemu Bogu; od miecza padną, ich niemowlęta zostaną roztrzaskane, a jego ciężarne rozprute.",
+      "sourceRefs": [
+        "orig.HOS.14.1"
+      ]
+    },
+    {
+      "id": "HOS.14.2",
+      "number": 2,
+      "text": "Wróć, Izraelu, aż do PANA, twojego Boga, bo potknąłeś się w swojej winie.",
+      "sourceRefs": [
+        "orig.HOS.14.2"
+      ]
+    },
+    {
+      "id": "HOS.14.3",
+      "number": 3,
+      "text": "Weźcie ze sobą słowa i wróćcie do PANA; powiedzcie do niego: Zupełnie odpuść winę i przyjmij dobro, i oddamy cielce naszych warg.",
+      "sourceRefs": [
+        "orig.HOS.14.3"
+      ]
+    },
+    {
+      "id": "HOS.14.4",
+      "number": 4,
+      "text": "Asyria nie wybawi nas, na koniu nie pojedziemy i nie powiemy więcej: Nasz Boże, do dzieła naszych rąk; bo w Tobie sierota znajdzie zmiłowanie.",
+      "sourceRefs": [
+        "orig.HOS.14.4"
+      ]
+    },
+    {
+      "id": "HOS.14.5",
+      "number": 5,
+      "text": "Uleczę ich odstępstwo, umiłuję ich z dobrej woli, bo odwrócił się mój gniew od niego.",
+      "sourceRefs": [
+        "orig.HOS.14.5"
+      ]
+    },
+    {
+      "id": "HOS.14.6",
+      "number": 6,
+      "text": "Będę jak rosa dla Izraela; zakwitnie jak lilia i zapuści swoje korzenie jak Liban.",
+      "sourceRefs": [
+        "orig.HOS.14.6"
+      ]
+    },
+    {
+      "id": "HOS.14.7",
+      "number": 7,
+      "text": "Pójdą jego pędy i będzie jego wspaniałość jak drzewo oliwne, a jego woń jak Liban.",
+      "sourceRefs": [
+        "orig.HOS.14.7"
+      ]
+    },
+    {
+      "id": "HOS.14.8",
+      "number": 8,
+      "text": "Wrócą mieszkający w jego cieniu; ożywią zboże i zakwitną jak winorośl; jego pamięć jak wino Libanu.",
+      "sourceRefs": [
+        "orig.HOS.14.8"
+      ]
+    },
+    {
+      "id": "HOS.14.9",
+      "number": 9,
+      "text": "Efraimie, co mi jeszcze do bożków? Ja odpowiedziałem i będę go strzegł; Ja jestem jak zielony cyprys; ode mnie twój owoc się znajduje.",
+      "sourceRefs": [
+        "orig.HOS.14.9"
+      ]
+    },
+    {
+      "id": "HOS.14.10",
+      "number": 10,
+      "text": "Kto mądry i zrozumie te rzeczy? Rozumny i pozna je? Bo proste są drogi PANA i sprawiedliwi pójdą nimi, a buntownicy potkną się na nich.",
+      "sourceRefs": [
+        "orig.HOS.14.10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.HOS.14.1",
+      "verseNumber": 1,
+      "text": "תֶּאְשַׁם֙ שֹֽׁמְר֔וֹן כִּ֥י מָרְתָ֖ה בֵּֽאלֹהֶ֑יהָ בַּחֶ֣רֶב יִפֹּ֔לוּ עֹלְלֵיהֶ֣ם יְרֻטָּ֔שׁוּ וְהָרִיּוֹתָ֖יו יְבֻקָּֽעוּ ׃ פ Lematy: תֶּאְשַׁם֙ (816; HVqi3fs); שֹֽׁמְר֔וֹן (8111; HNp); כִּ֥י (3588 a; HC); מָרְתָ֖ה (4784; HVqp3fs); בֵּֽאלֹהֶ֑יהָ (b/430; HR/Ncmpc/Sp3fs); בַּחֶ֣רֶב (b/2719; HRd/Ncfsa); יִפֹּ֔לוּ (5307; HVqi3mp); עֹלְלֵיהֶ֣ם (5768; HNcmpc/Sp3mp); יְרֻטָּ֔שׁוּ (7376; HVPi3mp); וְהָרִיּוֹתָ֖יו (c/2030 b; HC/Aafpc/Sp3ms); יְבֻקָּֽעוּ (1234; HVPi3mp)."
+    },
+    {
+      "id": "orig.HOS.14.2",
+      "verseNumber": 2,
+      "text": "שׁ֚וּבָה יִשְׂרָאֵ֔ל עַ֖ד יְהוָ֣ה אֱלֹהֶ֑יךָ כִּ֥י כָשַׁ֖לְתָּ בַּעֲוֺנֶֽךָ ׃ Lematy: שׁ֚וּבָה (7725; HVqv2ms/Sh); יִשְׂרָאֵ֔ל (3478; HNp); עַ֖ד (5704; HR); יְהוָ֣ה (3068; HNp); אֱלֹהֶ֑יךָ (430; HNcmpc/Sp2ms); כִּ֥י (3588 a; HC); כָשַׁ֖לְתָּ (3782; HVqp2ms); בַּעֲוֺנֶֽךָ (b/5771; HR/Ncbsc/Sp2ms)."
+    },
+    {
+      "id": "orig.HOS.14.3",
+      "verseNumber": 3,
+      "text": "קְח֤וּ עִמָּכֶם֙ דְּבָרִ֔ים וְשׁ֖וּבוּ אֶל־יְהוָ֑ה אִמְר֣וּ אֵלָ֗יו כָּל־תִּשָּׂ֤א עָוֺן֙ וְקַח־ט֔וֹב וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ ׃ Lematy: קְח֤וּ (3947; HVqv2mp); עִמָּכֶם֙ (5973 a; HR/Sp2mp); דְּבָרִ֔ים (1697; HNcmpa); וְשׁ֖וּבוּ (c/7725; HC/Vqv2mp); אֶל (413; HR); יְהוָ֑ה (3068; HNp); אִמְר֣וּ (559; HVqv2mp); אֵלָ֗יו (413; HR/Sp3ms); כָּל (3605; HNcmsc); תִּשָּׂ֤א (5375; HVqi2ms); עָוֺן֙ (5771; HNcbsa); וְקַח (c/3947; HC/Vqv2ms); ט֔וֹב (2896 b; HAamsa); וּֽנְשַׁלְּמָ֥ה (c/7999 a; HC/Vph1cp); פָרִ֖ים (6499; HNcmpa); שְׂפָתֵֽינוּ (8193; HNcfdc/Sp1cp)."
+    },
+    {
+      "id": "orig.HOS.14.4",
+      "verseNumber": 4,
+      "text": "אַשּׁ֣וּר ׀ לֹ֣א יוֹשִׁיעֵ֗נוּ עַל־סוּס֙ לֹ֣א נִרְכָּ֔ב וְלֹא־נֹ֥אמַר ע֛וֹד אֱלֹהֵ֖ינוּ לְמַעֲשֵׂ֣ה יָדֵ֑ינוּ אֲשֶׁר־בְּךָ֖ יְרֻחַ֥ם יָתֽוֹם ׃ Lematy: אַשּׁ֣וּר (804; HNp); לֹ֣א (3808; HTn); יוֹשִׁיעֵ֗נוּ (3467; HVhi3ms/Sp1cp); עַל (5921 a; HR); סוּס֙ (5483 b; HNcmsa); לֹ֣א (3808; HTn); נִרְכָּ֔ב (7392; HVqi1cp); וְלֹא (c/3808; HC/Tn); נֹ֥אמַר (559; HVqi1cp); ע֛וֹד (5750; HD); אֱלֹהֵ֖ינוּ (430; HNcmpc/Sp1cp); לְמַעֲשֵׂ֣ה (l/4639; HR/Ncmsc); יָדֵ֑ינוּ (3027; HNcbdc/Sp1cp); אֲשֶׁר (834 a; HTr); בְּךָ֖ (b; HR/Sp2ms); יְרֻחַ֥ם (7355; HVPi3ms); יָתֽוֹם (3490; HNcmsa)."
+    },
+    {
+      "id": "orig.HOS.14.5",
+      "verseNumber": 5,
+      "text": "אֶרְפָּא֙ מְשׁ֣וּבָתָ֔ם אֹהֲבֵ֖ם נְדָבָ֑ה כִּ֛י שָׁ֥ב אַפִּ֖י מִמֶּֽנּוּ ׃ Lematy: אֶרְפָּא֙ (7495; HVqi1cs); מְשׁ֣וּבָתָ֔ם (4878; HNcfsc/Sp3mp); אֹהֲבֵ֖ם (157; HVqi1cs/Sp3mp); נְדָבָ֑ה (5071; HNcfsa); כִּ֛י (3588 a; HC); שָׁ֥ב (7725; HVqp3ms); אַפִּ֖י (639; HNcmsc/Sp1cs); מִמֶּֽנּוּ (4480 a; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.HOS.14.6",
+      "verseNumber": 6,
+      "text": "אֶהְיֶ֤ה כַטַּל֙ לְיִשְׂרָאֵ֔ל יִפְרַ֖ח כַּשּֽׁוֹשַׁנָּ֑ה וְיַ֥ךְ שָׁרָשָׁ֖יו כַּלְּבָנֽוֹן ׃ Lematy: אֶהְיֶ֤ה (1961; HVqi1cs); כַטַּל֙ (k/2919; HRd/Ncmsa); לְיִשְׂרָאֵ֔ל (l/3478; HR/Np); יִפְרַ֖ח (6524 a; HVqi3ms); כַּשּֽׁוֹשַׁנָּ֑ה (k/7799; HRd/Ncbsa); וְיַ֥ךְ (c/5221; HC/Vhi3ms); שָׁרָשָׁ֖יו (8328; HNcmpc/Sp3ms); כַּלְּבָנֽוֹן (k/3844; HRd/Np)."
+    },
+    {
+      "id": "orig.HOS.14.7",
+      "verseNumber": 7,
+      "text": "יֵֽלְכוּ֙ יֹֽנְקוֹתָ֔יו וִיהִ֥י כַזַּ֖יִת הוֹד֑וֹ וְרֵ֥יחַֽ ל֖וֹ כַּלְּבָנֽוֹן ׃ Lematy: יֵֽלְכוּ֙ (3212; HVqj3mp); יֹֽנְקוֹתָ֔יו (3127; HNcfpc/Sp3ms); וִיהִ֥י (c/1961; HC/Vqj3ms); כַזַּ֖יִת (k/2132; HRd/Ncmsa); הוֹד֑וֹ (1935; HNcmsc/Sp3ms); וְרֵ֥יחַֽ (c/7381; HC/Ncmsa); ל֖וֹ (l; HR/Sp3ms); כַּלְּבָנֽוֹן (k/3844; HRd/Np)."
+    },
+    {
+      "id": "orig.HOS.14.8",
+      "verseNumber": 8,
+      "text": "יָשֻׁ֨בוּ֙ יֹשְׁבֵ֣י בְצִלּ֔וֹ יְחַיּ֥וּ דָגָ֖ן וְיִפְרְח֣וּ כַגָּ֑פֶן זִכְר֖וֹ כְּיֵ֥ין לְבָנֽוֹן ׃ ס Lematy: יָשֻׁ֨בוּ֙ (7725; HVqi3mp); יֹשְׁבֵ֣י (3427; HVqrmpc); בְצִלּ֔וֹ (b/6738; HR/Ncmsc/Sp3ms); יְחַיּ֥וּ (2421; HVpi3mp); דָגָ֖ן (1715; HNcmsa); וְיִפְרְח֣וּ (c/6524 a; HC/Vqi3mp); כַגָּ֑פֶן (k/1612; HRd/Ncbsa); זִכְר֖וֹ (2143; HNcmsc/Sp3ms); כְּיֵ֥ין (k/3196; HR/Ncmsc); לְבָנֽוֹן (3844; HNp)."
+    },
+    {
+      "id": "orig.HOS.14.9",
+      "verseNumber": 9,
+      "text": "אֶפְרַ֕יִם מַה־לִּ֥י ע֖וֹד לָֽעֲצַבִּ֑ים אֲנִ֧י עָנִ֣יתִי וַאֲשׁוּרֶ֗נּוּ אֲנִי֙ כִּבְר֣וֹשׁ רַֽעֲנָ֔ן מִמֶּ֖נִּי פֶּרְיְךָ֥ נִמְצָֽא ׃ Lematy: אֶפְרַ֕יִם (669; HNp); מַה (4100; HTi); לִּ֥י (l; HR/Sp1cs); ע֖וֹד (5750; HD); לָֽעֲצַבִּ֑ים (l/6091; HRd/Ncmpa); אֲנִ֧י (589; HPp1cs); עָנִ֣יתִי (6030 b; HVqp1cs); וַאֲשׁוּרֶ֗נּוּ (c/7789; HC/Vqw1cs/Sp3ms); אֲנִי֙ (589; HPp1cs); כִּבְר֣וֹשׁ (k/1265; HR/Ncmsa); רַֽעֲנָ֔ן (7488 b; HAamsa); מִמֶּ֖נִּי (4480 a; HR/Sp1cs); פֶּרְיְךָ֥ (6529; HNcmsc/Sp2ms); נִמְצָֽא (4672; HVNp3ms)."
+    },
+    {
+      "id": "orig.HOS.14.10",
+      "verseNumber": 10,
+      "text": "מִ֤י חָכָם֙ וְיָ֣בֵֽן אֵ֔לֶּה נָב֖וֹן וְיֵֽדָעֵ֑ם כִּֽי־יְשָׁרִ֞ים דַּרְכֵ֣י יְהוָ֗ה וְצַדִּקִים֙ יֵ֣לְכוּ בָ֔ם וּפֹשְׁעִ֖ים יִכָּ֥שְׁלוּ בָֽם ׃ Lematy: מִ֤י (4310; HTi); חָכָם֙ (2450; HAamsa); וְיָ֣בֵֽן (c/995; HC/Vqj3ms); אֵ֔לֶּה (428; HPdxcp); נָב֖וֹן (995; HVNrmsa); וְיֵֽדָעֵ֑ם (c/3045; HC/Vqj3ms/Sp3mp); כִּֽי (3588 a; HC); יְשָׁרִ֞ים (3477; HAampa); דַּרְכֵ֣י (1870; HNcbpc); יְהוָ֗ה (3068; HNp); וְצַדִּקִים֙ (c/6662; HC/Aampa); יֵ֣לְכוּ (3212; HVqi3mp); בָ֔ם (b; HR/Sp3mp); וּפֹשְׁעִ֖ים (c/6586; HC/Vqrmpa); יִכָּ֥שְׁלוּ (3782; HVNi3mp); בָֽם (b; HR/Sp3mp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.HOS.14",
+      "title": "Warstwa Głębia",
+      "text": "- תֶּאְשַׁם֙ שֹֽׁמְר֔וֹן כִּ֥י מָרְתָ֖ה בֵּֽאלֹהֶ֑יהָ בַּחֶ֣רֶב יִפֹּ֔לוּ עֹלְלֵיהֶ֣ם יְרֻטָּ֔שׁוּ וְהָרִיּוֹתָ֖יו יְבֻקָּֽעוּ ׃ פ (werset pierwszy) oddano „Zawini Samaria, bo zbuntowała się przeciw swojemu Bogu; od miecza padną, ich niemowlęta zostaną roztrzaskane, a jego ciężarne rozprute.” — karta decyzji YELLOW poniżej.\n- שׁ֚וּבָה יִשְׂרָאֵ֔ל עַ֖ד יְהוָ֣ה אֱלֹהֶ֑יךָ כִּ֥י כָשַׁ֖לְתָּ בַּעֲוֺנֶֽךָ ׃ (werset drugi) oddano „Wróć, Izraelu, aż do PANA, twojego Boga, bo potknąłeś się w swojej winie.” — karta decyzji YELLOW poniżej.\n- קְח֤וּ עִמָּכֶם֙ דְּבָרִ֔ים וְשׁ֖וּבוּ אֶל־יְהוָ֑ה אִמְר֣וּ אֵלָ֗יו כָּל־תִּשָּׂ֤א עָוֺן֙ וְקַח־ט֔וֹב וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ ׃ (werset trzeci) oddano „Weźcie ze sobą słowa i wróćcie do PANA; powiedzcie do niego: Zupełnie odpuść winę i przyjmij dobro, i oddamy cielce naszych warg.” — karta decyzji YELLOW poniżej.\n- אַשּׁ֣וּר ׀ לֹ֣א יוֹשִׁיעֵ֗נוּ עַל־סוּס֙ לֹ֣א נִרְכָּ֔ב וְלֹא־נֹ֥אמַר ע֛וֹד אֱלֹהֵ֖ינוּ לְמַעֲשֵׂ֣ה יָדֵ֑ינוּ אֲשֶׁר־בְּךָ֖ יְרֻחַ֥ם יָתֽוֹם ׃ (werset czwarty) oddano „Asyria nie wybawi nas, na koniu nie pojedziemy i nie powiemy więcej: Nasz Boże, do dzieła naszych rąk; bo w Tobie sierota znajdzie zmiłowanie.” — karta decyzji YELLOW poniżej.\n- אֶרְפָּא֙ מְשׁ֣וּבָתָ֔ם אֹהֲבֵ֖ם נְדָבָ֑ה כִּ֛י שָׁ֥ב אַפִּ֖י מִמֶּֽנּוּ ׃ (werset piąty) oddano „Uleczę ich odstępstwo, umiłuję ich z dobrej woli, bo odwrócił się mój gniew od niego.” — karta decyzji YELLOW poniżej.\n- אֶהְיֶ֤ה כַטַּל֙ לְיִשְׂרָאֵ֔ל יִפְרַ֖ח כַּשּֽׁוֹשַׁנָּ֑ה וְיַ֥ךְ שָׁרָשָׁ֖יו כַּלְּבָנֽוֹן ׃ (werset szósty) oddano „Będę jak rosa dla Izraela; zakwitnie jak lilia i zapuści swoje korzenie jak Liban.” — karta decyzji YELLOW poniżej.\n- יֵֽלְכוּ֙ יֹֽנְקוֹתָ֔יו וִיהִ֥י כַזַּ֖יִת הוֹד֑וֹ וְרֵ֥יחַֽ ל֖וֹ כַּלְּבָנֽוֹן ׃ (werset siódmy) oddano „Pójdą jego pędy i będzie jego wspaniałość jak drzewo oliwne, a jego woń jak Liban.” — karta decyzji YELLOW poniżej.\n- יָשֻׁ֨בוּ֙ יֹשְׁבֵ֣י בְצִלּ֔וֹ יְחַיּ֥וּ דָגָ֖ן וְיִפְרְח֣וּ כַגָּ֑פֶן זִכְר֖וֹ כְּיֵ֥ין לְבָנֽוֹן ׃ ס (werset ósmy) oddano „Wrócą mieszkający w jego cieniu; ożywią zboże i zakwitną jak winorośl; jego pamięć jak wino Libanu.” — karta decyzji YELLOW poniżej.\n- אֶפְרַ֕יִם מַה־לִּ֥י ע֖וֹד לָֽעֲצַבִּ֑ים אֲנִ֧י עָנִ֣יתִי וַאֲשׁוּרֶ֗נּוּ אֲנִי֙ כִּבְר֣וֹשׁ רַֽעֲנָ֔ן מִמֶּ֖נִּי פֶּרְיְךָ֥ נִמְצָֽא ׃ (werset dziewiąty) oddano „Efraimie, co mi jeszcze do bożków? Ja odpowiedziałem i będę go strzegł; Ja jestem jak zielony cyprys; ode mnie twój owoc się znajduje.” — karta decyzji YELLOW poniżej.\n- מִ֤י חָכָם֙ וְיָ֣בֵֽן אֵ֔לֶּה נָב֖וֹן וְיֵֽדָעֵ֑ם כִּֽי־יְשָׁרִ֞ים דַּרְכֵ֣י יְהוָ֗ה וְצַדִּקִים֙ יֵ֣לְכוּ בָ֔ם וּפֹשְׁעִ֖ים יִכָּ֥שְׁלוּ בָֽם ׃ (werset dziesiąty) oddano „Kto mądry i zrozumie te rzeczy? Rozumny i pozna je? Bo proste są drogi PANA i sprawiedliwi pójdą nimi, a buntownicy potkną się na nich.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 3 razy, a forma יְהוִה (lemat Strong 3069) 0 razy — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — zawini Samaria; miecz, niemowlęta i ciężarne (werset pierwszy)\nPropozycja: „Zawini Samaria, bo zbuntowała się przeciw swojemu Bogu; od miecza padną, ich niemowlęta zostaną roztrzaskane, a jego ciężarne rozprute” (rekomenduję). Alternatywa: „Samaria poniesie winę, bo zbuntowała się przeciw swojemu Bogu”. Uzasadnienie: תֶּאְשַׁם שֹׁמְרוֹן jako „zawini Samaria”; כִּי מָרְתָה בֵּאלֹהֶיהָ jako „bo zbuntowała się przeciw swojemu Bogu”; בַּחֶרֶב יִפֹּלוּ jako „od miecza padną”; עֹלְלֵיהֶם יְרֻטָּשׁוּ jako „ich niemowlęta zostaną roztrzaskane”; וְהָרִיּוֹתָיו יְבֻקָּעוּ jako „a jego ciężarne rozprute” — zaimek męski przy Samarii zachowano dosłownie; numeracja hebrajska WLC/OSHB stawia ten werset na początku rozdziału czternastego, a nota w pliku źródłowym odnotowuje numerację KJV, w której zamyka on rozdział trzynasty. Status: YELLOW.\n\n### YELLOW 2 — wróć, Izraelu, aż do PANA, twojego Boga (werset drugi)\nPropozycja: „Wróć, Izraelu, aż do PANA, twojego Boga, bo potknąłeś się w swojej winie” (rekomenduję). Alternatywa: „Wróć, Izraelu, do PANA, twojego Boga”. Uzasadnienie: שׁוּבָה יִשְׂרָאֵל עַד יְהוָה אֱלֹהֶיךָ jako „wróć, Izraelu, aż do PANA, twojego Boga”, imię JHWH (Strong 3068) jako PAN, a עַד jako „aż do” zachowano, bo powrót ma dojść do samego PANA; כִּי כָשַׁלְתָּ בַּעֲוֺנֶךָ jako „bo potknąłeś się w swojej winie”. Status: YELLOW.\n\n### YELLOW 3 — weźcie ze sobą słowa; cielce naszych warg (werset trzeci)\nPropozycja: „Weźcie ze sobą słowa i wróćcie do PANA; powiedzcie do niego: Zupełnie odpuść winę i przyjmij dobro, i oddamy cielce naszych warg” (rekomenduję). Alternatywa: „Weźcie ze sobą słowa i wróćcie do PANA; oddamy ofiarę naszych warg”. Uzasadnienie: קְחוּ עִמָּכֶם דְּבָרִים וְשׁוּבוּ אֶל־יְהוָה jako „weźcie ze sobą słowa i wróćcie do PANA”, imię JHWH (Strong 3068) jako PAN; אִמְרוּ אֵלָיו jako „powiedzcie do niego”; כָּל־תִּשָּׂא עָוֺן jako „zupełnie odpuść winę” — כָּל może znaczyć także „wszystką”, więc możliwe „odpuść wszystką winę”; וְקַח־טוֹב jako „i przyjmij dobro”; וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ oddano dosłownie „i oddamy cielce naszych warg”, bez zamieniania cielców na ofiarę w Przekładzie. Status: YELLOW.\n\n### YELLOW 4 — Asyria nie wybawi nas; sierota znajdzie zmiłowanie (werset czwarty)\nPropozycja: „Asyria nie wybawi nas, na koniu nie pojedziemy i nie powiemy więcej: Nasz Boże, do dzieła naszych rąk; bo w Tobie sierota znajdzie zmiłowanie” (rekomenduję). Alternatywa: „Asyria nas nie ocali, na koniach nie pojedziemy”. Uzasadnienie: אַשּׁוּר לֹא יוֹשִׁיעֵנוּ jako „Asyria nie wybawi nas”, negację לֹא zachowano; עַל־סוּס לֹא נִרְכָּב jako „na koniu nie pojedziemy”, liczbę pojedynczą konia i negację zachowano; וְלֹא־נֹאמַר עוֹד אֱלֹהֵינוּ לְמַעֲשֵׂה יָדֵינוּ jako „i nie powiemy więcej: Nasz Boże, do dzieła naszych rąk”; אֲשֶׁר־בְּךָ יְרֻחַם יָתוֹם jako „bo w Tobie sierota znajdzie zmiłowanie”. Status: YELLOW.\n\n### YELLOW 5 — uleczę ich odstępstwo; umiłuję ich z dobrej woli (werset piąty)\nPropozycja: „Uleczę ich odstępstwo, umiłuję ich z dobrej woli, bo odwrócił się mój gniew od niego” (rekomenduję). Alternatywa: „Uleczę ich niewierność, pokocham ich dobrowolnie”. Uzasadnienie: אֶרְפָּא מְשׁוּבָתָם jako „uleczę ich odstępstwo”; אֹהֲבֵם נְדָבָה jako „umiłuję ich z dobrej woli” — נְדָבָה znaczy dobrowolność i dar dobrowolny; כִּי שָׁב אַפִּי מִמֶּנּוּ jako „bo odwrócił się mój gniew od niego”, zmianę z „ich” na „niego” zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 6 — będę jak rosa dla Izraela; zakwitnie jak lilia (werset szósty)\nPropozycja: „Będę jak rosa dla Izraela; zakwitnie jak lilia i zapuści swoje korzenie jak Liban” (rekomenduję). Alternatywa: „Będę dla Izraela jak rosa; rozkwitnie jak lilia”. Uzasadnienie: אֶהְיֶה כַטַּל לְיִשְׂרָאֵל jako „będę jak rosa dla Izraela”; יִפְרַח כַּשּׁוֹשַׁנָּה jako „zakwitnie jak lilia”; וְיַךְ שָׁרָשָׁיו כַּלְּבָנוֹן jako „i zapuści swoje korzenie jak Liban” — dosłownie korzenie uderzą, jak Liban zapuszcza korzenie. Status: YELLOW.\n\n### YELLOW 7 — pójdą jego pędy; wspaniałość jak drzewo oliwne (werset siódmy)\nPropozycja: „Pójdą jego pędy i będzie jego wspaniałość jak drzewo oliwne, a jego woń jak Liban” (rekomenduję). Alternatywa: „Rozrosną się jego gałązki i będzie wspaniały jak oliwka”. Uzasadnienie: יֵלְכוּ יֹנְקוֹתָיו jako „pójdą jego pędy”; וִיהִי כַזַּיִת הוֹדוֹ jako „i będzie jego wspaniałość jak drzewo oliwne”; וְרֵיחַ לוֹ כַּלְּבָנוֹן jako „a jego woń jak Liban”. Status: YELLOW.\n\n### YELLOW 8 — mieszkający w jego cieniu; ożywią zboże (werset ósmy)\nPropozycja: „Wrócą mieszkający w jego cieniu; ożywią zboże i zakwitną jak winorośl; jego pamięć jak wino Libanu” (rekomenduję). Alternatywa: „Powrócą ci, którzy mieszkają w jego cieniu; będą uprawiać zboże”. Uzasadnienie: יָשֻׁבוּ יֹשְׁבֵי בְצִלּוֹ jako „wrócą mieszkający w jego cieniu”; יְחַיּוּ דָגָן jako „ożywią zboże”; וְיִפְרְחוּ כַגָּפֶן jako „i zakwitną jak winorośl”; זִכְרוֹ כְּיֵין לְבָנוֹן jako „jego pamięć jak wino Libanu”. Status: YELLOW.\n\n### YELLOW 9 — Efraimie, co mi jeszcze do bożków; zielony cyprys (werset dziewiąty)\nPropozycja: „Efraimie, co mi jeszcze do bożków? Ja odpowiedziałem i będę go strzegł; Ja jestem jak zielony cyprys; ode mnie twój owoc się znajduje” (rekomenduję). Alternatywa: „Co mi jeszcze do bożków, Efraimie? Ja wysłuchałem i będę nad nim czuwał”. Uzasadnienie: אֶפְרַיִם מַה־לִּי עוֹד לָעֲצַבִּים jako „Efraimie, co mi jeszcze do bożków”, pytanie zachowano — mówcą jest tu PAN, a Efraim jest wołany po imieniu; אֲנִי עָנִיתִי וַאֲשׁוּרֶנּוּ jako „Ja odpowiedziałem i będę go strzegł” — וַאֲשׁוּרֶנּוּ jest czasownikiem strzeżenia, nie nazwą Asyrii; אֲנִי כִּבְרוֹשׁ רַעֲנָן jako „Ja jestem jak zielony cyprys”; מִמֶּנִּי פֶּרְיְךָ נִמְצָא jako „ode mnie twój owoc się znajduje”, zmianę osoby z „go” na „twój” zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 10 — kto mądry i zrozumie; proste drogi PANA (werset dziesiąty)\nPropozycja: „Kto mądry i zrozumie te rzeczy? Rozumny i pozna je? Bo proste są drogi PANA i sprawiedliwi pójdą nimi, a buntownicy potkną się na nich” (rekomenduję). Alternatywa: „Kto jest mądry, niech zrozumie te rzeczy”. Uzasadnienie: מִי חָכָם וְיָבֵן אֵלֶּה jako „kto mądry i zrozumie te rzeczy”, pytanie zachowano; נָבוֹן וְיֵדָעֵם jako „rozumny i pozna je”, drugie pytanie zachowano; כִּי־יְשָׁרִים דַּרְכֵי יְהוָה jako „bo proste są drogi PANA”, imię JHWH (Strong 3068) jako PAN; וְצַדִּקִים יֵלְכוּ בָם jako „i sprawiedliwi pójdą nimi”; וּפֹשְׁעִים יִכָּשְׁלוּ בָם jako „a buntownicy potkną się na nich”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.HOS.14",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nOstatni rozdział zaczyna się jeszcze sądem nad Samarią, a zaraz potem otwiera drzwi powrotu: „Wróć, Izraelu, aż do PANA, twojego Boga”. Powrót ma słowa, nie wymówki: zupełne odpuszczenie winy, przyjęcie dobra i cielce warg zamiast dzieła rąk nazwanego bogiem. Odpowiedź PANA jest jak rosa, lilia, korzenie i woń Libanu — życie wraca tam, gdzie gniew się odwrócił.\n\nPytania: Czy wracam do PANA ze słowami prawdy, czy z dziełem własnych rąk? Czy nie mówię „nasz Boże” do tego, co sam uczyniłem? Czy idę prostymi drogami PANA, czy potykam się na nich?\n\nGest na dziś: weź dziś ze sobą słowa powrotu: nazwij jedną winę bez osłaniania jej i poproś PANA o zupełne odpuszczenie.\n\nModlitwa: PANIE, mój Boże, ulecz moje odstępstwo i umiłuj mnie z dobrej woli; bądź dla mnie jak rosa, a mój owoc niech znajduje się od Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
