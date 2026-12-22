@@ -620,18 +620,6 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 
   <!-- środek: feed -->
   <main class="feed" id="feed">
-    <nav class="daily-links" aria-label="Na dziś">
-      <a href="/werset-dnia"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Słowo na dziś</a>
-      <button type="button" data-play-radio><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8m8-8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg>Słuchaj radia</button>
-      <button type="button" id="dailyNews" aria-controls="notifPop"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h5"/></svg>Co nowego</button>
-    </nav>
-    <script>
-      document.getElementById('dailyNews').addEventListener('click',function(e){
-        e.stopPropagation();
-        document.getElementById('bellBtn').click();
-      });
-    </script>
-    <p class="daily-note">Czytaj i oglądaj bez konta. Zaloguj się, jeśli chcesz komentować.</p>
     <section class="composer-card" id="ccComposer" aria-label="Dodaj wpis">
       <div class="composer-row">
         <a class="composer-avatar" href="https://polskieradio.cc/lumina" aria-label="Profil Lumina">
@@ -673,6 +661,19 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
         <button id="viewRolki">Rolki</button>
       </div>
     </div>
+
+    <nav class="daily-links" aria-label="Na dziś">
+      <a href="/werset-dnia"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Słowo na dziś</a>
+      <button type="button" data-play-radio><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8m8-8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg>Słuchaj radia</button>
+      <button type="button" id="dailyNews" aria-controls="notifPop"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h5"/></svg>Co nowego</button>
+    </nav>
+    <script>
+      document.getElementById('dailyNews').addEventListener('click',function(e){
+        e.stopPropagation();
+        document.getElementById('bellBtn').click();
+      });
+    </script>
+    <p class="daily-note">Czytaj i oglądaj bez konta. Zaloguj się, jeśli chcesz komentować.</p>
     <p class="feed-count" id="feedCount"></p>
 
     <div class="posts" id="posts"></div>
