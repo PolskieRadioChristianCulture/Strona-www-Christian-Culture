@@ -184,7 +184,9 @@
   link(shortcut,'Biblia Audio','/biblia-audio/');
   link(shortcut,'Scrolluj Biblię','/sba/');
   link(shortcut,'Ramówka','/program');
-  $('#ccComposer').before(shortcut);
+  const composerEnd=$('.filters')||$('#ccStories')||$('#ccComposer');
+  if(composerEnd) composerEnd.after(shortcut);
+  else $('#ccComposer').before(shortcut);
   const live=card('radio','Radio Christian Culture','Na antenie');
   const now=node(live,'p','Radio 24/7 · Polska');
   const player=node(live,'div','','hub-actions');
@@ -276,7 +278,9 @@
     const featured=[live,verse,tv,help,...priority];
     secondary.replaceChildren(...optional.filter(el=>!priority.includes(el)));
     if(mobile.matches){
-      $('#ccComposer').before(help);
+      const helpAnchor=shortcut||$('.filters')||$('#ccComposer');
+      if(helpAnchor) helpAnchor.after(help);
+      else $('#ccComposer').before(help);
       const visible=[...posts.querySelectorAll(':scope > .post')].filter(el=>el.style.display!=='none');
       const inline=[verse,live,tv,...priority,more];
       const byIndex=new Map();
