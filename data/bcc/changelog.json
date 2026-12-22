@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.76.0",
+  "latestRevision": "0.77.0",
   "entries": [
+    {
+      "revision": "0.77.0",
+      "date": "2026-12-23",
+      "scope": "Księga Daniela 1–12 — cała księga, 357 wersetów (łącznie 64 księgi, 1171 / 1 189 rozdziałów, 30 787 wersetów; licznik poprawiony — Księga Izajasza nie jest liczona podwójnie)",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.76.0 (Księga Nahuma, Księga Habakuka i Księga Sofoniasza ukończone, Księga Aggeusza rozpoczęta; pliki Księgi Daniela scalone w PR #173)",
+      "newReading": "Opublikowano całą Księgę Daniela (rozdziały 1–12) z hebrajskiego i aramejskiego oryginału WLC/OSHB (przekład: Geniuszek) zgodnie ze stałą zasadą tłumaczenia i publikacji BCC Prezesa Christian Culture — Cezarego Rogowskiego z 21 grudnia 2026 r. Księga wstawiona w kolejności kanonicznej między Księgą Ezechiela a Księgą Ozeasza. Wszystkie rozdziały w czterech warstwach z czystym tekstem, status recenzji pending, bez niezależnej recenzji, karty YELLOW w warstwie Głębia.",
+      "reason": "Publikacja kolejnej partii zgodnie ze stałą zasadą tłumaczenia i publikacji BCC z 21 grudnia 2026 r.",
+      "approvedBy": "Prezes Christian Culture — Cezary Rogowski"
+    },
     {
       "revision": "0.76.0",
       "date": "2026-12-22",
