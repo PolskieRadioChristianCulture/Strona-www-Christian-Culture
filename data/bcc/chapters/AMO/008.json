@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "AMO",
+  "slug": "amosa",
+  "bookName": "Księga Amosa",
+  "shortRef": "Am 8",
+  "chapter": 8,
+  "chapterTitle": "Księga Amosa — Rozdział 8",
+  "expectedVerseCount": 14,
+  "edition": "bcc-pl",
+  "revision": "0.74.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JOL4-JON1"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/amosa/8/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Kosz owoców lata; przyszedł koniec",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Depczący potrzebującego; oszustwo miary i wagi",
+      "startVerse": 4,
+      "endVerse": 6
+    },
+    {
+      "title": "Przysięga PANA; ziemia jak Nil",
+      "startVerse": 7,
+      "endVerse": 8
+    },
+    {
+      "title": "Słońce w południe; święta w żałobę",
+      "startVerse": 9,
+      "endVerse": 10
+    },
+    {
+      "title": "Głód słuchania słów PANA",
+      "startVerse": 11,
+      "endVerse": 14
+    }
+  ],
+  "verses": [
+    {
+      "id": "AMO.8.1",
+      "number": 1,
+      "text": "Tak pokazał mi Pan PAN; a oto kosz owoców lata.",
+      "sourceRefs": [
+        "orig.AMO.8.1"
+      ]
+    },
+    {
+      "id": "AMO.8.2",
+      "number": 2,
+      "text": "I powiedział: Co ty widzisz, Amosie? I powiedziałem: Kosz owoców lata. I powiedział PAN do mnie: Przyszedł koniec na mój lud Izraela; nie będę już więcej przechodził obok niego.",
+      "sourceRefs": [
+        "orig.AMO.8.2"
+      ]
+    },
+    {
+      "id": "AMO.8.3",
+      "number": 3,
+      "text": "I zawyją pieśni pałacu w owym dniu — oświadczenie Pana PANA; mnóstwo trupów; w każdym miejscu wyrzucono. Cisza!",
+      "sourceRefs": [
+        "orig.AMO.8.3"
+      ]
+    },
+    {
+      "id": "AMO.8.4",
+      "number": 4,
+      "text": "Słuchajcie tego, depczący potrzebującego i chcący położyć kres ubogim ziemi,",
+      "sourceRefs": [
+        "orig.AMO.8.4"
+      ]
+    },
+    {
+      "id": "AMO.8.5",
+      "number": 5,
+      "text": "mówiąc: Kiedy minie nów, abyśmy sprzedawali zboże, i szabat, abyśmy otworzyli spichlerz zboża, pomniejszając efę i powiększając szekel i fałszując podstępne wagi,",
+      "sourceRefs": [
+        "orig.AMO.8.5"
+      ]
+    },
+    {
+      "id": "AMO.8.6",
+      "number": 6,
+      "text": "aby kupować za srebro ubogich, a potrzebującego za parę sandałów, i sprzedawać odpadki zboża?",
+      "sourceRefs": [
+        "orig.AMO.8.6"
+      ]
+    },
+    {
+      "id": "AMO.8.7",
+      "number": 7,
+      "text": "Przysiągł PAN na dumę Jakuba: Na pewno nie zapomnę na wieki żadnego z ich czynów.",
+      "sourceRefs": [
+        "orig.AMO.8.7"
+      ]
+    },
+    {
+      "id": "AMO.8.8",
+      "number": 8,
+      "text": "Czy z tego powodu nie zadrży ziemia i nie będzie lamentował każdy, kto na niej mieszka? I podniesie się cała jak Nil, i zostanie wzburzona, i opadnie jak Nil Egiptu.",
+      "sourceRefs": [
+        "orig.AMO.8.8"
+      ]
+    },
+    {
+      "id": "AMO.8.9",
+      "number": 9,
+      "text": "I stanie się w owym dniu — oświadczenie Pana PANA — że sprawię, iż słońce zajdzie w południe, i zaciemnię ziemię w dzień światła.",
+      "sourceRefs": [
+        "orig.AMO.8.9"
+      ]
+    },
+    {
+      "id": "AMO.8.10",
+      "number": 10,
+      "text": "I zamienię wasze święta w żałobę, a wszystkie wasze pieśni w lament; i włożę na wszystkie biodra wór, a na każdą głowę łysinę; i uczynię to jak żałobę po jedynaku, a jego koniec jak dzień goryczy.",
+      "sourceRefs": [
+        "orig.AMO.8.10"
+      ]
+    },
+    {
+      "id": "AMO.8.11",
+      "number": 11,
+      "text": "Oto nadchodzą dni — oświadczenie Pana PANA — że poślę głód na ziemię; nie głód chleba ani pragnienie wody, lecz słuchania słów PANA.",
+      "sourceRefs": [
+        "orig.AMO.8.11"
+      ]
+    },
+    {
+      "id": "AMO.8.12",
+      "number": 12,
+      "text": "I będą się tułać od morza do morza i od północy aż do wschodu; będą krążyć, szukając słowa PANA, i nie znajdą.",
+      "sourceRefs": [
+        "orig.AMO.8.12"
+      ]
+    },
+    {
+      "id": "AMO.8.13",
+      "number": 13,
+      "text": "W owym dniu zemdleją z pragnienia piękne dziewice i młodzieńcy.",
+      "sourceRefs": [
+        "orig.AMO.8.13"
+      ]
+    },
+    {
+      "id": "AMO.8.14",
+      "number": 14,
+      "text": "Ci, którzy przysięgają na winę Samarii i mówią: Jak żyje twój bóg, Danie! i: Jak żyje droga do Beer-Szeby! — upadną i już nie powstaną.",
+      "sourceRefs": [
+        "orig.AMO.8.14"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.AMO.8.1",
+      "verseNumber": 1,
+      "text": "כֹּ֥ה הִרְאַ֖נִי אֲדֹנָ֣י יְהוִ֑ה וְהִנֵּ֖ה כְּל֥וּב קָֽיִץ ׃ Lematy: כֹּ֥ה (3541; HD); הִרְאַ֖נִי (7200; HVhp3ms/Sp1cs); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֑ה (3069; HNp); וְהִנֵּ֖ה (c/2009; HC/Tm); כְּל֥וּב (3619; HNcmsc); קָֽיִץ (7019; HNcmsa)."
+    },
+    {
+      "id": "orig.AMO.8.2",
+      "verseNumber": 2,
+      "text": "וַיֹּ֗אמֶר מָֽה־אַתָּ֤ה רֹאֶה֙ עָמ֔וֹס וָאֹמַ֖ר כְּל֣וּב קָ֑יִץ וַיֹּ֨אמֶר יְהוָ֜ה אֵלַ֗י בָּ֤א הַקֵּץ֙ אֶל־עַמִּ֣י יִשְׂרָאֵ֔ל לֹא־אוֹסִ֥יף ע֖וֹד עֲב֥וֹר לֽוֹ ׃ Lematy: וַיֹּ֗אמֶר (c/559; HC/Vqw3ms); מָֽה (4100; HTi); אַתָּ֤ה (859 a; HPp2ms); רֹאֶה֙ (7200; HVqrmsa); עָמ֔וֹס (5986; HNp); וָאֹמַ֖ר (c/559; HC/Vqw1cs); כְּל֣וּב (3619; HNcmsc); קָ֑יִץ (7019; HNcmsa); וַיֹּ֨אמֶר (c/559; HC/Vqw3ms); יְהוָ֜ה (3068; HNp); אֵלַ֗י (413; HR/Sp1cs); בָּ֤א (935; HVqp3ms); הַקֵּץ֙ (d/7093; HTd/Ncmsa); אֶל (413; HR); עַמִּ֣י (5971 a; HNcmsc/Sp1cs); יִשְׂרָאֵ֔ל (3478; HNp); לֹא (3808; HTn); אוֹסִ֥יף (3254; HVhi1cs); ע֖וֹד (5750; HD); עֲב֥וֹר (5674 a; HVqc); לֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.AMO.8.3",
+      "verseNumber": 3,
+      "text": "וְהֵילִ֜ילוּ שִׁיר֤וֹת הֵיכָל֙ בַּיּ֣וֹם הַה֔וּא נְאֻ֖ם אֲדֹנָ֣י יְהוִ֑ה רַ֣ב הַפֶּ֔גֶר בְּכָל־מָק֖וֹם הִשְׁלִ֥יךְ הָֽס ׃ פ Lematy: וְהֵילִ֜ילוּ (c/3213; HC/Vhq3cp); שִׁיר֤וֹת (7892 a; HNcbpc); הֵיכָל֙ (1964; HNcmsa); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֔וּא (d/1931; HTd/Pp3ms); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֑ה (3069; HNp); רַ֣ב (7227 a; HAamsa); הַפֶּ֔גֶר (d/6297; HTd/Ncmsa); בְּכָל (b/3605; HR/Ncmsc); מָק֖וֹם (4725; HNcmsa); הִשְׁלִ֥יךְ (7993; HVhp3ms); הָֽס (2013; HVpv2ms)."
+    },
+    {
+      "id": "orig.AMO.8.4",
+      "verseNumber": 4,
+      "text": "שִׁמְעוּ־זֹ֕את הַשֹּׁאֲפִ֖ים אֶבְי֑וֹן וְלַשְׁבִּ֖ית [ketiw: ענוי] עֲנִיֵּי־אָֽרֶץ ׃ Lematy: שִׁמְעוּ (8085; HVqv2mp); זֹ֕את (2063; HPdxfs); הַשֹּׁאֲפִ֖ים (d/7602 b; HTd/Vqrmpa); אֶבְי֑וֹן (34; HAamsa); וְלַשְׁבִּ֖ית (c/l/7673 a; HC/R/Vhc); [ketiw: ענוי] (6035; HAampc); עֲנִיֵּי (6041; HAampc); אָֽרֶץ (776; HNcbsa)."
+    },
+    {
+      "id": "orig.AMO.8.5",
+      "verseNumber": 5,
+      "text": "לֵאמֹ֗ר מָתַ֞י יַעֲבֹ֤ר הַחֹ֨דֶשׁ֙ וְנַשְׁבִּ֣ירָה שֶּׁ֔בֶר וְהַשַּׁבָּ֖ת וְנִפְתְּחָה־בָּ֑ר לְהַקְטִ֤ין אֵיפָה֙ וּלְהַגְדִּ֣יל שֶׁ֔קֶל וּלְעַוֵּ֖ת מֹאזְנֵ֥י מִרְמָֽה ׃ Lematy: לֵאמֹ֗ר (l/559; HR/Vqc); מָתַ֞י (4970; HTi); יַעֲבֹ֤ר (5674 a; HVqi3ms); הַחֹ֨דֶשׁ֙ (d/2320; HTd/Ncmsa); וְנַשְׁבִּ֣ירָה (c/7666; HC/Vhh1cp); שֶּׁ֔בֶר (7668; HNcmsa); וְהַשַּׁבָּ֖ת (c/d/7676; HC/Td/Ncbsa); וְנִפְתְּחָה (c/6605 a; HC/Vqh1cp); בָּ֑ר (1250 a; HNcmsa); לְהַקְטִ֤ין (l/6994; HR/Vhc); אֵיפָה֙ (374; HNcfsa); וּלְהַגְדִּ֣יל (c/l/1431; HC/R/Vhc); שֶׁ֔קֶל (8255; HNcmsa); וּלְעַוֵּ֖ת (c/l/5791; HC/R/Vpc); מֹאזְנֵ֥י (3976; HNcmdc); מִרְמָֽה (4820; HNcfsa)."
+    },
+    {
+      "id": "orig.AMO.8.6",
+      "verseNumber": 6,
+      "text": "לִקְנ֤וֹת בַּכֶּ֨סֶף֙ דַּלִּ֔ים וְאֶבְי֖וֹן בַּעֲב֣וּר נַעֲלָ֑יִם וּמַפַּ֥ל בַּ֖ר נַשְׁבִּֽיר ׃ Lematy: לִקְנ֤וֹת (l/7069; HR/Vqc); בַּכֶּ֨סֶף֙ (b/3701; HRd/Ncmsa); דַּלִּ֔ים (1800; HAampa); וְאֶבְי֖וֹן (c/34; HC/Aamsa); בַּעֲב֣וּר (b/5668; HR/Ncmsc); נַעֲלָ֑יִם (5275; HNcfda); וּמַפַּ֥ל (c/4651; HC/Ncmsc); בַּ֖ר (1250 a; HNcmsa); נַשְׁבִּֽיר (7666; HVhi1cp)."
+    },
+    {
+      "id": "orig.AMO.8.7",
+      "verseNumber": 7,
+      "text": "נִשְׁבַּ֥ע יְהוָ֖ה בִּגְא֣וֹן יַעֲקֹ֑ב אִם־אֶשְׁכַּ֥ח לָנֶ֖צַח כָּל־מַעֲשֵׂיהֶֽם ׃ Lematy: נִשְׁבַּ֥ע (7650; HVNp3ms); יְהוָ֖ה (3068; HNp); בִּגְא֣וֹן (b/1347; HR/Ncmsc); יַעֲקֹ֑ב (3290; HNp); אִם (518 a; HC); אֶשְׁכַּ֥ח (7911; HVqi1cs); לָנֶ֖צַח (l/5331; HR/Ncmsa); כָּל (3605; HNcmsc); מַעֲשֵׂיהֶֽם (4639; HNcmpc/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.8.8",
+      "verseNumber": 8,
+      "text": "הַ֤עַל זֹאת֙ לֹֽא־תִרְגַּ֣ז הָאָ֔רֶץ וְאָבַ֖ל כָּל־יוֹשֵׁ֣ב בָּ֑הּ וְעָלְתָ֤ה כָאֹר֙ כֻּלָּ֔הּ וְנִגְרְשָׁ֥ה [ketiw: ונשקה] וְנִשְׁקְעָ֖ה כִּיא֥וֹר מִצְרָֽיִם ׃ ס Lematy: הַ֤עַל (i/5921 a; HTi/R); זֹאת֙ (2063; HPdxfs); לֹֽא (3808; HTn); תִרְגַּ֣ז (7264; HVqi3fs); הָאָ֔רֶץ (d/776; HTd/Ncbsa); וְאָבַ֖ל (c/56; HC/Vqq3ms); כָּל (3605; HNcmsc); יוֹשֵׁ֣ב (3427; HVqrmsa); בָּ֑הּ (b; HR/Sp3fs); וְעָלְתָ֤ה (c/5927; HC/Vqq3fs); כָאֹר֙ (k/2975; HRd/Np); כֻּלָּ֔הּ (3605; HNcmsc/Sp3fs); וְנִגְרְשָׁ֥ה (c/1644; HC/VNq3fs); [ketiw: ונשקה] (c/8248; HC/VNq3fs); וְנִשְׁקְעָ֖ה (c/8257; HC/VNq3fs); כִּיא֥וֹר (k/2975; HR/Np); מִצְרָֽיִם (4714; HNp)."
+    },
+    {
+      "id": "orig.AMO.8.9",
+      "verseNumber": 9,
+      "text": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה וְהֵבֵאתִ֥י הַשֶּׁ֖מֶשׁ בַּֽצָּהֳרָ֑יִם וְהַחֲשַׁכְתִּ֥י לָאָ֖רֶץ בְּי֥וֹם אֽוֹר ׃ Lematy: וְהָיָ֣ה (c/1961; HC/Vqq3ms); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֗וּא (d/1931; HTd/Pp3ms); נְאֻם֙ (5002; HNcmsc); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); וְהֵבֵאתִ֥י (c/935; HC/Vhq1cs); הַשֶּׁ֖מֶשׁ (d/8121; HTd/Ncbsa); בַּֽצָּהֳרָ֑יִם (b/6672 a; HRd/Ncmpa); וְהַחֲשַׁכְתִּ֥י (c/2821; HC/Vhq1cs); לָאָ֖רֶץ (l/776; HRd/Ncbsa); בְּי֥וֹם (b/3117; HR/Ncmsc); אֽוֹר (216; HNcbsa)."
+    },
+    {
+      "id": "orig.AMO.8.10",
+      "verseNumber": 10,
+      "text": "וְהָפַכְתִּ֨י חַגֵּיכֶ֜ם לְאֵ֗בֶל וְכָל־שִֽׁירֵיכֶם֙ לְקִינָ֔ה וְהַעֲלֵיתִ֤י עַל־כָּל־מָתְנַ֨יִם֙ שָׂ֔ק וְעַל־כָּל־רֹ֖אשׁ קָרְחָ֑ה וְשַׂמְתִּ֨יהָ֙ כְּאֵ֣בֶל יָחִ֔יד וְאַחֲרִיתָ֖הּ כְּי֥וֹם מָֽר ׃ Lematy: וְהָפַכְתִּ֨י (c/2015; HC/Vqq1cs); חַגֵּיכֶ֜ם (2282; HNcmpc/Sp2mp); לְאֵ֗בֶל (l/60; HR/Ncmsa); וְכָל (c/3605; HC/Ncmsc); שִֽׁירֵיכֶם֙ (7892 a; HNcbpc/Sp2mp); לְקִינָ֔ה (l/7015; HR/Ncfsa); וְהַעֲלֵיתִ֤י (c/5927; HC/Vhq1cs); עַל (5921 a; HR); כָּל (3605; HNcmsc); מָתְנַ֨יִם֙ (4975; HNcmda); שָׂ֔ק (8242; HNcmsa); וְעַל (c/5921 a; HC/R); כָּל (3605; HNcmsc); רֹ֖אשׁ (7218 a; HNcmsa); קָרְחָ֑ה (7144; HNcfsa); וְשַׂמְתִּ֨יהָ֙ (c/7760 a; HC/Vqq1cs/Sp3fs); כְּאֵ֣בֶל (k/60; HR/Ncmsa); יָחִ֔יד (3173; HAamsa); וְאַחֲרִיתָ֖הּ (c/319; HC/Ncfsc/Sp3fs); כְּי֥וֹם (k/3117; HR/Ncmsa); מָֽר (4751; HAamsa)."
+    },
+    {
+      "id": "orig.AMO.8.11",
+      "verseNumber": 11,
+      "text": "הִנֵּ֣ה ׀ יָמִ֣ים בָּאִ֗ים נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה וְהִשְׁלַחְתִּ֥י רָעָ֖ב בָּאָ֑רֶץ לֹֽא־רָעָ֤ב לַלֶּ֨חֶם֙ וְלֹֽא־צָמָ֣א לַמַּ֔יִם כִּ֣י אִם־לִשְׁמֹ֔עַ אֵ֖ת דִּבְרֵ֥י יְהוָֽה ׃ Lematy: הִנֵּ֣ה (2009; HTm); יָמִ֣ים (3117; HNcmpa); בָּאִ֗ים (935; HVqrmpa); נְאֻם֙ (5002; HNcmsc); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); וְהִשְׁלַחְתִּ֥י (c/7971; HC/Vhq1cs); רָעָ֖ב (7458; HNcmsa); בָּאָ֑רֶץ (b/776; HRd/Ncbsa); לֹֽא (3808; HTn); רָעָ֤ב (7458; HNcmsa); לַלֶּ֨חֶם֙ (l/3899; HRd/Ncbsa); וְלֹֽא (c/3808; HC/Tn); צָמָ֣א (6772; HNcmsa); לַמַּ֔יִם (l/4325; HRd/Ncmpa); כִּ֣י (3588 b; HC); אִם (518 b; HC); לִשְׁמֹ֔עַ (l/8085; HR/Vqc); אֵ֖ת (853; HTo); דִּבְרֵ֥י (1697; HNcmpc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.AMO.8.12",
+      "verseNumber": 12,
+      "text": "וְנָעוּ֙ מִיָּ֣ם עַד־יָ֔ם וּמִצָּפ֖וֹן וְעַד־מִזְרָ֑ח יְשֽׁוֹטְט֛וּ לְבַקֵּ֥שׁ אֶת־דְּבַר־יְהוָ֖ה וְלֹ֥א יִמְצָֽאוּ ׃ Lematy: וְנָעוּ֙ (c/5128; HC/Vqq3cp); מִיָּ֣ם (m/3220; HR/Ncmsa); עַד (5704; HR); יָ֔ם (3220; HNcmsa); וּמִצָּפ֖וֹן (c/m/6828; HC/R/Ncfsa); וְעַד (c/5704; HC/R); מִזְרָ֑ח (4217; HNcmsa); יְשֽׁוֹטְט֛וּ (7751 a; HVoi3mp); לְבַקֵּ֥שׁ (l/1245; HR/Vpc); אֶת (853; HTo); דְּבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); וְלֹ֥א (c/3808; HC/Tn); יִמְצָֽאוּ (4672; HVqi3mp)."
+    },
+    {
+      "id": "orig.AMO.8.13",
+      "verseNumber": 13,
+      "text": "בַּיּ֨וֹם הַה֜וּא תִּ֠תְעַלַּפְנָה הַבְּתוּלֹ֧ת הַיָּפ֛וֹת וְהַבַּחוּרִ֖ים בַּצָּמָֽא ׃ Lematy: בַּיּ֨וֹם (b/3117; HRd/Ncmsa); הַה֜וּא (d/1931; HTd/Pp3ms); תִּ֠תְעַלַּפְנָה (5968; HVti3fp); הַבְּתוּלֹ֧ת (d/1330; HTd/Ncfpa); הַיָּפ֛וֹת (d/3303; HTd/Aafpa); וְהַבַּחוּרִ֖ים (c/d/970; HC/Td/Ncmpa); בַּצָּמָֽא (b/6772; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.AMO.8.14",
+      "verseNumber": 14,
+      "text": "הַנִּשְׁבָּעִים֙ בְּאַשְׁמַ֣ת שֹֽׁמְר֔וֹן וְאָמְר֗וּ חֵ֤י אֱלֹהֶ֨יךָ֙ דָּ֔ן וְחֵ֖י דֶּ֣רֶךְ בְּאֵֽר־שָׁ֑בַע וְנָפְל֖וּ וְלֹא־יָק֥וּמוּ עֽוֹד ׃ ס Lematy: הַנִּשְׁבָּעִים֙ (d/7650; HTd/VNrmpa); בְּאַשְׁמַ֣ת (b/819; HR/Ncfsc); שֹֽׁמְר֔וֹן (8111; HNp); וְאָמְר֗וּ (c/559; HC/Vqq3cp); חֵ֤י (2416 a; HAamsa); אֱלֹהֶ֨יךָ֙ (430; HNcmpc/Sp2ms); דָּ֔ן (1835; HNp); וְחֵ֖י (c/2416 a; HC/Aamsa); דֶּ֣רֶךְ (1870; HNcbsc); בְּאֵֽר (884+; HNp); שָׁ֑בַע (884; HNp); וְנָפְל֖וּ (c/5307; HC/Vqq3cp); וְלֹא (c/3808; HC/Tn); יָק֥וּמוּ (6965 b; HVqi3mp); עֽוֹד (5750; HD)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.AMO.8",
+      "title": "Warstwa Głębia",
+      "text": "- כֹּ֥ה הִרְאַ֖נִי אֲדֹנָ֣י יְהוִ֑ה וְהִנֵּ֖ה כְּל֥וּב קָֽיִץ ׃ (werset pierwszy) oddano „Tak pokazał mi Pan PAN; a oto kosz owoców lata.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֗אמֶר מָֽה־אַתָּ֤ה רֹאֶה֙ עָמ֔וֹס וָאֹמַ֖ר כְּל֣וּב קָ֑יִץ וַיֹּ֨אמֶר יְהוָ֜ה אֵלַ֗י בָּ֤א הַקֵּץ֙ אֶל־עַמִּ֣י יִשְׂרָאֵ֔ל לֹא־אוֹסִ֥יף ע֖וֹד עֲב֥וֹר לֽוֹ ׃ (werset drugi) oddano „I powiedział: Co ty widzisz, Amosie? I powiedziałem: Kosz owoców lata. I powiedział PAN do mnie: Przyszedł koniec na mój lud Izraela; nie będę już więcej przechodził obok niego.” — karta decyzji YELLOW poniżej.\n- וְהֵילִ֜ילוּ שִׁיר֤וֹת הֵיכָל֙ בַּיּ֣וֹם הַה֔וּא נְאֻ֖ם אֲדֹנָ֣י יְהוִ֑ה רַ֣ב הַפֶּ֔גֶר בְּכָל־מָק֖וֹם הִשְׁלִ֥יךְ הָֽס ׃ פ (werset trzeci) oddano „I zawyją pieśni pałacu w owym dniu — oświadczenie Pana PANA; mnóstwo trupów; w każdym miejscu wyrzucono. Cisza!” — karta decyzji YELLOW poniżej.\n- שִׁמְעוּ־זֹ֕את הַשֹּׁאֲפִ֖ים אֶבְי֑וֹן וְלַשְׁבִּ֖ית [ketiw: ענוי] עֲנִיֵּי־אָֽרֶץ ׃ (werset czwarty) oddano „Słuchajcie tego, depczący potrzebującego i chcący położyć kres ubogim ziemi,” — karta decyzji YELLOW poniżej.\n- לֵאמֹ֗ר מָתַ֞י יַעֲבֹ֤ר הַחֹ֨דֶשׁ֙ וְנַשְׁבִּ֣ירָה שֶּׁ֔בֶר וְהַשַּׁבָּ֖ת וְנִפְתְּחָה־בָּ֑ר לְהַקְטִ֤ין אֵיפָה֙ וּלְהַגְדִּ֣יל שֶׁ֔קֶל וּלְעַוֵּ֖ת מֹאזְנֵ֥י מִרְמָֽה ׃ (werset piąty) oddano „mówiąc: Kiedy minie nów, abyśmy sprzedawali zboże, i szabat, abyśmy otworzyli spichlerz zboża, pomniejszając efę i powiększając szekel i fałszując podstępne wagi,” — karta decyzji YELLOW poniżej.\n- לִקְנ֤וֹת בַּכֶּ֨סֶף֙ דַּלִּ֔ים וְאֶבְי֖וֹן בַּעֲב֣וּר נַעֲלָ֑יִם וּמַפַּ֥ל בַּ֖ר נַשְׁבִּֽיר ׃ (werset szósty) oddano „aby kupować za srebro ubogich, a potrzebującego za parę sandałów, i sprzedawać odpadki zboża?” — karta decyzji YELLOW poniżej.\n- נִשְׁבַּ֥ע יְהוָ֖ה בִּגְא֣וֹן יַעֲקֹ֑ב אִם־אֶשְׁכַּ֥ח לָנֶ֖צַח כָּל־מַעֲשֵׂיהֶֽם ׃ (werset siódmy) oddano „Przysiągł PAN na dumę Jakuba: Na pewno nie zapomnę na wieki żadnego z ich czynów.” — karta decyzji YELLOW poniżej.\n- הַ֤עַל זֹאת֙ לֹֽא־תִרְגַּ֣ז הָאָ֔רֶץ וְאָבַ֖ל כָּל־יוֹשֵׁ֣ב בָּ֑הּ וְעָלְתָ֤ה כָאֹר֙ כֻּלָּ֔הּ וְנִגְרְשָׁ֥ה [ketiw: ונשקה] וְנִשְׁקְעָ֖ה כִּיא֥וֹר מִצְרָֽיִם ׃ ס (werset ósmy) oddano „Czy z tego powodu nie zadrży ziemia i nie będzie lamentował każdy, kto na niej mieszka? I podniesie się cała jak Nil, i zostanie wzburzona, i opadnie jak Nil Egiptu.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה וְהֵבֵאתִ֥י הַשֶּׁ֖מֶשׁ בַּֽצָּהֳרָ֑יִם וְהַחֲשַׁכְתִּ֥י לָאָ֖רֶץ בְּי֥וֹם אֽוֹר ׃ (werset dziewiąty) oddano „I stanie się w owym dniu — oświadczenie Pana PANA — że sprawię, iż słońce zajdzie w południe, i zaciemnię ziemię w dzień światła.” — karta decyzji YELLOW poniżej.\n- וְהָפַכְתִּ֨י חַגֵּיכֶ֜ם לְאֵ֗בֶל וְכָל־שִֽׁירֵיכֶם֙ לְקִינָ֔ה וְהַעֲלֵיתִ֤י עַל־כָּל־מָתְנַ֨יִם֙ שָׂ֔ק וְעַל־כָּל־רֹ֖אשׁ קָרְחָ֑ה וְשַׂמְתִּ֨יהָ֙ כְּאֵ֣בֶל יָחִ֔יד וְאַחֲרִיתָ֖הּ כְּי֥וֹם מָֽר ׃ (werset dziesiąty) oddano „I zamienię wasze święta w żałobę, a wszystkie wasze pieśni w lament; i włożę na wszystkie biodra wór, a na każdą głowę łysinę; i uczynię to jak żałobę po jedynaku, a jego koniec jak dzień goryczy.” — karta decyzji YELLOW poniżej.\n- הִנֵּ֣ה ׀ יָמִ֣ים בָּאִ֗ים נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה וְהִשְׁלַחְתִּ֥י רָעָ֖ב בָּאָ֑רֶץ לֹֽא־רָעָ֤ב לַלֶּ֨חֶם֙ וְלֹֽא־צָמָ֣א לַמַּ֔יִם כִּ֣י אִם־לִשְׁמֹ֔עַ אֵ֖ת דִּבְרֵ֥י יְהוָֽה ׃ (werset jedenasty) oddano „Oto nadchodzą dni — oświadczenie Pana PANA — że poślę głód na ziemię; nie głód chleba ani pragnienie wody, lecz słuchania słów PANA.” — karta decyzji YELLOW poniżej.\n- וְנָעוּ֙ מִיָּ֣ם עַד־יָ֔ם וּמִצָּפ֖וֹן וְעַד־מִזְרָ֑ח יְשֽׁוֹטְט֛וּ לְבַקֵּ֥שׁ אֶת־דְּבַר־יְהוָ֖ה וְלֹ֥א יִמְצָֽאוּ ׃ (werset dwunasty) oddano „I będą się tułać od morza do morza i od północy aż do wschodu; będą krążyć, szukając słowa PANA, i nie znajdą.” — karta decyzji YELLOW poniżej.\n- בַּיּ֨וֹם הַה֜וּא תִּ֠תְעַלַּפְנָה הַבְּתוּלֹ֧ת הַיָּפ֛וֹת וְהַבַּחוּרִ֖ים בַּצָּמָֽא ׃ (werset trzynasty) oddano „W owym dniu zemdleją z pragnienia piękne dziewice i młodzieńcy.” — karta decyzji YELLOW poniżej.\n- הַנִּשְׁבָּעִים֙ בְּאַשְׁמַ֣ת שֹֽׁמְר֔וֹן וְאָמְר֗וּ חֵ֤י אֱלֹהֶ֨יךָ֙ דָּ֔ן וְחֵ֖י דֶּ֣רֶךְ בְּאֵֽר־שָׁ֑בַע וְנָפְל֖וּ וְלֹא־יָק֥וּמוּ עֽוֹד ׃ ס (werset czternasty) oddano „Ci, którzy przysięgają na winę Samarii i mówią: Jak żyje twój bóg, Danie! i: Jak żyje droga do Beer-Szeby! — upadną i już nie powstaną.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 4 razy, a forma יְהוִה (lemat Strong 3069) 4 razy, zawsze w zestawieniu אֲדֹנָי יְהוִה oddanym „Pan PAN” — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Dwa miejsca ketiw/qere: werset czwarty (ketiw ענוי, qere עֲנִיֵּי) i werset ósmy (ketiw ונשקה, qere וְנִשְׁקְעָ֖ה); Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — kosz owoców lata; Pan PAN pokazuje widzenie (werset pierwszy)\nPropozycja: „Tak pokazał mi Pan PAN; a oto kosz owoców lata.” (rekomenduję). Alternatywa: „Tak ukazał mi Pan PAN: oto kosz letnich owoców”. Uzasadnienie: כֹּה הִרְאַנִי אֲדֹנָי יְהוִה jako „tak pokazał mi Pan PAN” — אֲדֹנָי jako Pan, a forma יְהוִה (Strong 3069) jako PAN; וְהִנֵּה כְּלוּב קָיִץ jako „a oto kosz owoców lata” (קַיִץ: lato, owoce lata) — gra słów z הַקֵּץ, końcem, w wersecie następnym, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 2 — co widzisz, Amosie; przyszedł koniec; nie przechodzić obok (werset drugi)\nPropozycja: „I powiedział: Co ty widzisz, Amosie? I powiedziałem: Kosz owoców lata. I powiedział PAN do mnie: Przyszedł koniec na mój lud Izraela; nie będę już więcej przechodził obok niego.” (rekomenduję). Alternatywa: „Przyszedł koniec na mój lud Izraela; nie będę go już więcej oszczędzał”. Uzasadnienie: וַיֹּאמֶר מָה־אַתָּה רֹאֶה עָמוֹס jako „i powiedział: co ty widzisz, Amosie?”; וָאֹמַר כְּלוּב קָיִץ jako „i powiedziałem: kosz owoców lata”; וַיֹּאמֶר יְהוָה אֵלַי jako „i powiedział PAN do mnie”, imię JHWH (Strong 3068) jako PAN; בָּא הַקֵּץ אֶל־עַמִּי יִשְׂרָאֵל jako „przyszedł koniec na mój lud Izraela”; negację לֹא־אוֹסִיף עוֹד עֲבוֹר לוֹ jako „nie będę już więcej przechodził obok niego” (עָבַר לְ: przechodzić obok, przebaczać) — dosłowność zachowana, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 3 — pieśni pałacu zawyją; mnóstwo trupów; cisza (werset trzeci)\nPropozycja: „I zawyją pieśni pałacu w owym dniu — oświadczenie Pana PANA; mnóstwo trupów; w każdym miejscu wyrzucono. Cisza!” (rekomenduję). Alternatywa: „I zawyją pieśni świątyni w owym dniu; wiele trupów; w każdym miejscu wyrzuca się je. Cisza!”. Uzasadnienie: וְהֵילִילוּ שִׁירוֹת הֵיכָל בַּיּוֹם הַהוּא jako „i zawyją pieśni pałacu w owym dniu” (הֵיכָל: pałac, świątynia — do decyzji Prezesa); נְאֻם אֲדֹנָי יְהוִה jako „oświadczenie Pana PANA”; רַב הַפֶּגֶר jako „mnóstwo trupów”; בְּכָל־מָקוֹם הִשְׁלִיךְ jako „w każdym miejscu wyrzucono”, bez dopisywania dopełnienia; הָס jako „cisza!”. Status: YELLOW.\n\n### YELLOW 4 — depczący potrzebującego; kres ubogich ziemi; ketiw/qere (werset czwarty)\nPropozycja: „Słuchajcie tego, depczący potrzebującego i chcący położyć kres ubogim ziemi,” (rekomenduję). Alternatywa: „Słuchajcie tego, wy, którzy czyhacie na potrzebującego i chcecie zgładzić ubogich ziemi”. Uzasadnienie: שִׁמְעוּ־זֹאת jako „słuchajcie tego”; הַשֹּׁאֲפִים אֶבְיוֹן jako „depczący potrzebującego” (שָׁאַף: dyszeć, czyhać, deptać — do decyzji Prezesa); וְלַשְׁבִּית עֲנִיֵּי־אָרֶץ jako „i chcący położyć kres ubogim ziemi”; miejsce ketiw/qere: ketiw ענוי, qere עֲנִיֵּי — Przekład za qere. Status: YELLOW.\n\n### YELLOW 5 — nów i szabat; efa, szekel i podstępne wagi (werset piąty)\nPropozycja: „mówiąc: Kiedy minie nów, abyśmy sprzedawali zboże, i szabat, abyśmy otworzyli spichlerz zboża, pomniejszając efę i powiększając szekel i fałszując podstępne wagi,” (rekomenduję). Alternatywa: „Kiedy minie miesiąc, abyśmy sprzedawali zboże, i szabat, abyśmy otworzyli spichlerz, pomniejszając efę i powiększając szekel i fałszując wagi oszustwa”. Uzasadnienie: לֵאמֹר מָתַי יַעֲבֹר הַחֹדֶשׁ jako „mówiąc: kiedy minie nów” (הַחֹדֶשׁ: nów, miesiąc — do decyzji Prezesa); וְנַשְׁבִּירָה שֶׁבֶר jako „abyśmy sprzedawali zboże”; וְהַשַּׁבָּת וְנִפְתְּחָה־בָּר jako „i szabat, abyśmy otworzyli spichlerz zboża”; לְהַקְטִין אֵיפָה וּלְהַגְדִּיל שֶׁקֶל jako „pomniejszając efę i powiększając szekel”, miary zachowano w transliteracji; וּלְעַוֵּת מֹאזְנֵי מִרְמָה jako „i fałszując podstępne wagi”. Status: YELLOW.\n\n### YELLOW 6 — kupować ubogich za srebro; odpadki zboża (werset szósty)\nPropozycja: „aby kupować za srebro ubogich, a potrzebującego za parę sandałów, i sprzedawać odpadki zboża?” (rekomenduję). Alternatywa: „Aby kupować ubogich za srebro, a potrzebującego za parę sandałów, i sprzedawać plewy zboża”. Uzasadnienie: לִקְנוֹת בַּכֶּסֶף דַּלִּים jako „aby kupować za srebro ubogich”; וְאֶבְיוֹן בַּעֲבוּר נַעֲלָיִם jako „a potrzebującego za parę sandałów”, liczbę mnogą podwójną oddano „parę”; וּמַפַּל בַּר נַשְׁבִּיר jako „i sprzedawać odpadki zboża” (מַפַּל: odpadki, plewy — do decyzji Prezesa); pytanie retoryczne ciągu wersetów piątego i szóstego zachowano znakiem zapytania. Status: YELLOW.\n\n### YELLOW 7 — przysięga na dumę Jakuba; nie zapomnę czynów (werset siódmy)\nPropozycja: „Przysiągł PAN na dumę Jakuba: Na pewno nie zapomnę na wieki żadnego z ich czynów.” (rekomenduję). Alternatywa: „Przysiągł PAN na chwałę Jakuba: Nie zapomnę na wieki żadnego z ich czynów”. Uzasadnienie: נִשְׁבַּע יְהוָה בִּגְאוֹן יַעֲקֹב jako „przysiągł PAN na dumę Jakuba” (גָּאוֹן: duma, chwała, majestat — do decyzji Prezesa), imię JHWH (Strong 3068) jako PAN; formułę przysięgi אִם־אֶשְׁכַּח לָנֶצַח כָּל־מַעֲשֵׂיהֶם jako „na pewno nie zapomnę na wieki żadnego z ich czynów” — dosłownie „jeśli zapomnę…”, sens przysięgi jest przeczący, negację oddano wprost, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 8 — ziemia zadrży; podniesie się i opadnie jak Nil; ketiw/qere (werset ósmy)\nPropozycja: „Czy z tego powodu nie zadrży ziemia i nie będzie lamentował każdy, kto na niej mieszka? I podniesie się cała jak Nil, i zostanie wzburzona, i opadnie jak Nil Egiptu.” (rekomenduję). Alternatywa: „Czy z tego powodu ziemia nie zadrży i nie zapłacze każdy jej mieszkaniec? I wzbierze cała jak Nil, i wzburzy się, i opadnie jak Nil Egiptu”. Uzasadnienie: pytanie הַעַל זֹאת לֹא־תִרְגַּז הָאָרֶץ jako „czy z tego powodu nie zadrży ziemia”, negację zachowano; וְאָבַל כָּל־יוֹשֵׁב בָּהּ jako „i nie będzie lamentował każdy, kto na niej mieszka”; וְעָלְתָה כָאֹר כֻּלָּהּ jako „i podniesie się cała jak Nil” — zapis כָאֹר w pliku bez jod, lemat wskazuje Nil; וְנִגְרְשָׁה jako „i zostanie wzburzona”; miejsce ketiw/qere: ketiw ונשקה, qere וְנִשְׁקְעָה — Przekład za qere „i opadnie”; כִּיאוֹר מִצְרָיִם jako „jak Nil Egiptu”. Status: YELLOW.\n\n### YELLOW 9 — słońce zajdzie w południe; ziemia w dzień światła (werset dziewiąty)\nPropozycja: „I stanie się w owym dniu — oświadczenie Pana PANA — że sprawię, iż słońce zajdzie w południe, i zaciemnię ziemię w dzień światła.” (rekomenduję). Alternatywa: „I stanie się w owym dniu — oświadczenie Pana PANA — że słońce zajdzie w południe i zaciemnię ziemię w jasny dzień”. Uzasadnienie: וְהָיָה בַּיּוֹם הַהוּא jako „i stanie się w owym dniu”; נְאֻם אֲדֹנָי יְהוִה jako „oświadczenie Pana PANA”; וְהֵבֵאתִי הַשֶּׁמֶשׁ בַּצָּהֳרָיִם jako „sprawię, iż słońce zajdzie w południe” (dosłownie „przyprowadzę słońce w południe”); וְהַחֲשַׁכְתִּי לָאָרֶץ בְּיוֹם אוֹר jako „i zaciemnię ziemię w dzień światła”. Status: YELLOW.\n\n### YELLOW 10 — święta w żałobę; wór i łysina; żałoba po jedynaku (werset dziesiąty)\nPropozycja: „I zamienię wasze święta w żałobę, a wszystkie wasze pieśni w lament; i włożę na wszystkie biodra wór, a na każdą głowę łysinę; i uczynię to jak żałobę po jedynaku, a jego koniec jak dzień goryczy.” (rekomenduję). Alternatywa: „I zamienię wasze święta w żałobę, a wszystkie wasze pieśni w lament; i nałożę na wszystkie biodra wór pokutny, a na każdą głowę łysinę”. Uzasadnienie: וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל jako „i zamienię wasze święta w żałobę”; וְכָל־שִׁירֵיכֶם לְקִינָה jako „a wszystkie wasze pieśni w lament”; וְהַעֲלֵיתִי עַל־כָּל־מָתְנַיִם שָׂק jako „i włożę na wszystkie biodra wór” (שָׂק: wór, wór żałobny); וְעַל־כָּל־רֹאשׁ קָרְחָה jako „a na każdą głowę łysinę”; וְשַׂמְתִּיהָ כְּאֵבֶל יָחִיד jako „i uczynię to jak żałobę po jedynaku”, zaimek żeński oddano „to”, do decyzji Prezesa; וְאַחֲרִיתָהּ כְּיוֹם מָר jako „a jego koniec jak dzień goryczy”. Status: YELLOW.\n\n### YELLOW 11 — głód słuchania słów PANA (werset jedenasty)\nPropozycja: „Oto nadchodzą dni — oświadczenie Pana PANA — że poślę głód na ziemię; nie głód chleba ani pragnienie wody, lecz słuchania słów PANA.” (rekomenduję). Alternatywa: „Oto nadchodzą dni — oświadczenie Pana PANA — i poślę głód na ziemię, nie głód chleba ani pragnienie wody, lecz głód słuchania słów PANA”. Uzasadnienie: הִנֵּה יָמִים בָּאִים jako „oto nadchodzą dni”; נְאֻם אֲדֹנָי יְהוִה jako „oświadczenie Pana PANA”; וְהִשְׁלַחְתִּי רָעָב בָּאָרֶץ jako „poślę głód na ziemię”; negacje לֹא־רָעָב לַלֶּחֶם וְלֹא־צָמָא לַמַּיִם jako „nie głód chleba ani pragnienie wody”; כִּי אִם־לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה jako „lecz słuchania słów PANA”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW.\n\n### YELLOW 12 — od morza do morza; szukać słowa i nie znaleźć (werset dwunasty)\nPropozycja: „I będą się tułać od morza do morza i od północy aż do wschodu; będą krążyć, szukając słowa PANA, i nie znajdą.” (rekomenduję). Alternatywa: „I będą się błąkać od morza do morza i od północy do wschodu; będą biegać, szukając słowa PANA, i nie znajdą”. Uzasadnienie: וְנָעוּ מִיָּם עַד־יָם jako „i będą się tułać od morza do morza”; וּמִצָּפוֹן וְעַד־מִזְרָח jako „i od północy aż do wschodu”; יְשׁוֹטְטוּ לְבַקֵּשׁ אֶת־דְּבַר־יְהוָה jako „będą krążyć, szukając słowa PANA”, imię JHWH (Strong 3068) jako PAN; negację וְלֹא יִמְצָאוּ jako „i nie znajdą”. Status: YELLOW.\n\n### YELLOW 13 — piękne dziewice i młodzieńcy zemdleją z pragnienia (werset trzynasty)\nPropozycja: „W owym dniu zemdleją z pragnienia piękne dziewice i młodzieńcy.” (rekomenduję). Alternatywa: „W owym dniu piękne panny i młodzieńcy zemdleją z pragnienia”. Uzasadnienie: בַּיּוֹם הַהוּא תִּתְעַלַּפְנָה הַבְּתוּלֹת הַיָּפוֹת jako „w owym dniu zemdleją piękne dziewice”; וְהַבַּחוּרִים בַּצָּמָא jako „i młodzieńcy z pragnienia”. Status: YELLOW.\n\n### YELLOW 14 — przysięgający na winę Samarii; Dan i Beer-Szeba (werset czternasty)\nPropozycja: „Ci, którzy przysięgają na winę Samarii i mówią: Jak żyje twój bóg, Danie! i: Jak żyje droga do Beer-Szeby! — upadną i już nie powstaną.” (rekomenduję). Alternatywa: „Ci, którzy przysięgają na Aszimę Samarii i mówią: Jak żyje twój bóg, Danie! i: Jak żyje droga Beer-Szeby! — upadną i już nie powstaną”. Uzasadnienie: הַנִּשְׁבָּעִים בְּאַשְׁמַת שֹׁמְרוֹן jako „ci, którzy przysięgają na winę Samarii” (אַשְׁמָה: wina; możliwe imię bożka Aszima — do decyzji Prezesa); וְאָמְרוּ חֵי אֱלֹהֶיךָ דָּן jako „i mówią: jak żyje twój bóg, Danie!”; וְחֵי דֶּרֶךְ בְּאֵר־שָׁבַע jako „i: jak żyje droga do Beer-Szeby!”; וְנָפְלוּ וְלֹא־יָקוּמוּ עוֹד jako „upadną i już nie powstaną”, negację zachowano. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.AMO.8",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od kosza owoców lata, a gra słów prowadzi prosto do końca: miara się dopełniła. Potem słowo uderza w tych, którzy nie mogą doczekać końca nowiu i szabatu, bo handel jest dla nich ważniejszy od człowieka — pomniejszona efa, powiększony szekel, ubogi kupowany za parę sandałów. A na końcu najcięższy głód: nie chleba ani wody, lecz słuchania słów PANA, i ludzie krążą od morza do morza, i nie znajdują.\n\nPytania: Czy moja miara i waga wobec ludzi są uczciwe? Czy słucham słów PANA, póki jeszcze można je znaleźć?\n\nGest na dziś: oddaj dziś komuś to, co mu się należy, bez pomniejszania miary, i poświęć czas na słuchanie Słowa.\n\nModlitwa: PANIE, który przysiągłeś, że nie zapomnisz czynów, naucz mnie uczciwej miary i głodu Twojego słowa. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
