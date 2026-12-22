@@ -335,8 +335,8 @@
       "chapterCount": 14,
       "expectedVerseCount": 197,
       "status": "published",
-      "availableChapters": 10,
-      "availableVerses": 146
+      "availableChapters": 14,
+      "availableVerses": 197
     },
     {
       "order": 29,
@@ -344,9 +344,11 @@
       "slug": "joela",
       "name": "Księga Joela",
       "testament": "ot",
-      "chapterCount": 3,
+      "chapterCount": 4,
       "expectedVerseCount": 73,
-      "status": "planned"
+      "status": "published",
+      "availableChapters": 3,
+      "availableVerses": 52
     },
     {
       "order": 30,
@@ -356,7 +358,9 @@
       "testament": "ot",
       "chapterCount": 9,
       "expectedVerseCount": 146,
-      "status": "planned"
+      "status": "published",
+      "availableChapters": 3,
+      "availableVerses": 46
     },
     {
       "order": 31,
@@ -444,7 +448,7 @@
       "slug": "malachiasza",
       "name": "Księga Malachiasza",
       "testament": "ot",
-      "chapterCount": 4,
+      "chapterCount": 3,
       "expectedVerseCount": 55,
       "status": "planned"
     },
