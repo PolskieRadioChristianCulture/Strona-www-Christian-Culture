@@ -1,0 +1,406 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOB",
+  "slug": "hioba",
+  "bookName": "Księga Hioba",
+  "shortRef": "Hi 3",
+  "chapter": 3,
+  "chapterTitle": "Księga Hioba — Rozdział 3",
+  "expectedVerseCount": 26,
+  "edition": "bcc-pl",
+  "revision": "0.42.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EST5-JOB4"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/hioba/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Hiob otwiera usta",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Niech zginie dzień i noc",
+      "startVerse": 3,
+      "endVerse": 10
+    },
+    {
+      "title": "Dlaczego nie umarłem przy narodzeniu?",
+      "startVerse": 11,
+      "endVerse": 19
+    },
+    {
+      "title": "Dlaczego światło utrudzonemu?",
+      "startVerse": 20,
+      "endVerse": 26
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOB.3.1",
+      "number": 1,
+      "text": "Potem Hiob otworzył swoje usta",
+      "sourceRefs": [
+        "orig.JOB.3.1"
+      ]
+    },
+    {
+      "id": "JOB.3.2",
+      "number": 2,
+      "text": "I Hiob odpowiedział i powiedział:",
+      "sourceRefs": [
+        "orig.JOB.3.2"
+      ]
+    },
+    {
+      "id": "JOB.3.3",
+      "number": 3,
+      "text": "Niech zginie dzień, w którym się urodziłem,",
+      "sourceRefs": [
+        "orig.JOB.3.3"
+      ]
+    },
+    {
+      "id": "JOB.3.4",
+      "number": 4,
+      "text": "Ten dzień — niech stanie się ciemnością;",
+      "sourceRefs": [
+        "orig.JOB.3.4"
+      ]
+    },
+    {
+      "id": "JOB.3.5",
+      "number": 5,
+      "text": "Niech ciemność i cień śmierci zażądają go dla siebie;",
+      "sourceRefs": [
+        "orig.JOB.3.5"
+      ]
+    },
+    {
+      "id": "JOB.3.6",
+      "number": 6,
+      "text": "Tę noc — niech ją porwie mrok;",
+      "sourceRefs": [
+        "orig.JOB.3.6"
+      ]
+    },
+    {
+      "id": "JOB.3.7",
+      "number": 7,
+      "text": "Oto ta noc — niech będzie bezpłodna;",
+      "sourceRefs": [
+        "orig.JOB.3.7"
+      ]
+    },
+    {
+      "id": "JOB.3.8",
+      "number": 8,
+      "text": "Niech ją przeklną przeklinający dzień,",
+      "sourceRefs": [
+        "orig.JOB.3.8"
+      ]
+    },
+    {
+      "id": "JOB.3.9",
+      "number": 9,
+      "text": "Niech zgasną gwiazdy jej zmierzchu;",
+      "sourceRefs": [
+        "orig.JOB.3.9"
+      ]
+    },
+    {
+      "id": "JOB.3.10",
+      "number": 10,
+      "text": "Bo nie zamknęła drzwi mojego łona",
+      "sourceRefs": [
+        "orig.JOB.3.10"
+      ]
+    },
+    {
+      "id": "JOB.3.11",
+      "number": 11,
+      "text": "Dlaczego nie umarłem, wychodząc z łona matki,",
+      "sourceRefs": [
+        "orig.JOB.3.11"
+      ]
+    },
+    {
+      "id": "JOB.3.12",
+      "number": 12,
+      "text": "Dlaczego kolana mnie przyjęły?",
+      "sourceRefs": [
+        "orig.JOB.3.12"
+      ]
+    },
+    {
+      "id": "JOB.3.13",
+      "number": 13,
+      "text": "Bo teraz leżałbym i był cicho;",
+      "sourceRefs": [
+        "orig.JOB.3.13"
+      ]
+    },
+    {
+      "id": "JOB.3.14",
+      "number": 14,
+      "text": "z królami i doradcami ziemi,",
+      "sourceRefs": [
+        "orig.JOB.3.14"
+      ]
+    },
+    {
+      "id": "JOB.3.15",
+      "number": 15,
+      "text": "albo z książętami, którzy mieli złoto",
+      "sourceRefs": [
+        "orig.JOB.3.15"
+      ]
+    },
+    {
+      "id": "JOB.3.16",
+      "number": 16,
+      "text": "albo jak ukryty poroniony płód — nie istniałbym,",
+      "sourceRefs": [
+        "orig.JOB.3.16"
+      ]
+    },
+    {
+      "id": "JOB.3.17",
+      "number": 17,
+      "text": "Tam bezbożni przestają wzburzenia",
+      "sourceRefs": [
+        "orig.JOB.3.17"
+      ]
+    },
+    {
+      "id": "JOB.3.18",
+      "number": 18,
+      "text": "Razem więźniowie są spokojni;",
+      "sourceRefs": [
+        "orig.JOB.3.18"
+      ]
+    },
+    {
+      "id": "JOB.3.19",
+      "number": 19,
+      "text": "Mały i wielki — tam są tacy sami,",
+      "sourceRefs": [
+        "orig.JOB.3.19"
+      ]
+    },
+    {
+      "id": "JOB.3.20",
+      "number": 20,
+      "text": "Dlaczego daje światło utrudzonemu,",
+      "sourceRefs": [
+        "orig.JOB.3.20"
+      ]
+    },
+    {
+      "id": "JOB.3.21",
+      "number": 21,
+      "text": "którzy czekają na śmierć, a jej nie ma,",
+      "sourceRefs": [
+        "orig.JOB.3.21"
+      ]
+    },
+    {
+      "id": "JOB.3.22",
+      "number": 22,
+      "text": "którzy radują się aż do wesela,",
+      "sourceRefs": [
+        "orig.JOB.3.22"
+      ]
+    },
+    {
+      "id": "JOB.3.23",
+      "number": 23,
+      "text": "mężczyźnie, którego droga jest ukryta,",
+      "sourceRefs": [
+        "orig.JOB.3.23"
+      ]
+    },
+    {
+      "id": "JOB.3.24",
+      "number": 24,
+      "text": "Bo przed moim chlebem przychodzi moje westchnienie,",
+      "sourceRefs": [
+        "orig.JOB.3.24"
+      ]
+    },
+    {
+      "id": "JOB.3.25",
+      "number": 25,
+      "text": "Bo strach, którego się bałem, przyszedł na mnie,",
+      "sourceRefs": [
+        "orig.JOB.3.25"
+      ]
+    },
+    {
+      "id": "JOB.3.26",
+      "number": 26,
+      "text": "Nie byłem spokojny, nie uciszyłem się, nie odpocząłem,",
+      "sourceRefs": [
+        "orig.JOB.3.26"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOB.3.1",
+      "verseNumber": 1,
+      "text": "אַחֲרֵי־כֵ֗ן פָּתַ֤ח אִיּוֹב֙ אֶת־פִּ֔יהוּ וַיְקַלֵּ֖ל אֶת־יוֹמֽוֹ ׃ פ Lematy: אַחֲרֵי (310); כֵ֗ן (3651); פָּתַ֤ח (6605); אִיּוֹב֙ (347); אֶת (853); פִּ֔יהוּ (6310); וַיְקַלֵּ֖ל (7043); אֶת (853); יוֹמֽוֹ (3117)."
+    },
+    {
+      "id": "orig.JOB.3.2",
+      "verseNumber": 2,
+      "text": "וַיַּ֥עַן אִיּ֗וֹב וַיֹּאמַֽר ׃ Lematy: וַיַּ֥עַן (6030); אִיּ֗וֹב (347); וַיֹּאמַֽר (559)."
+    },
+    {
+      "id": "orig.JOB.3.3",
+      "verseNumber": 3,
+      "text": "יֹ֣אבַד י֭וֹם אִוָּ֣לֶד בּ֑וֹ וְהַלַּ֥יְלָה אָ֝מַ֗ר הֹ֣רָה גָֽבֶר ׃ Lematy: יֹ֣אבַד (6); י֭וֹם (3117); אִוָּ֣לֶד (3205); בּ֑וֹ (b); וְהַלַּ֥יְלָה (3915); אָ֝מַ֗ר (559); הֹ֣רָה (2029); גָֽבֶר (1397)."
+    },
+    {
+      "id": "orig.JOB.3.4",
+      "verseNumber": 4,
+      "text": "הַיּ֥וֹם הַה֗וּא יְֽהִ֫י חֹ֥שֶׁךְ אַֽל־יִדְרְשֵׁ֣הוּ אֱל֣וֹהַּ מִמָּ֑עַל וְאַל־תּוֹפַ֖ע עָלָ֣יו נְהָרָֽה ׃ Lematy: הַיּ֥וֹם (3117); הַה֗וּא (1931); יְֽהִ֫י (1961); חֹ֥שֶׁךְ (2822); אַֽל (408); יִדְרְשֵׁ֣הוּ (1875); אֱל֣וֹהַּ (433); מִמָּ֑עַל (4605); וְאַל (408); תּוֹפַ֖ע (3313); עָלָ֣יו (5921); נְהָרָֽה (5105)."
+    },
+    {
+      "id": "orig.JOB.3.5",
+      "verseNumber": 5,
+      "text": "יִגְאָלֻ֡הוּ חֹ֣שֶׁךְ וְ֭צַלְמָוֶת תִּשְׁכָּן־עָלָ֣יו עֲנָנָ֑ה יְ֝בַעֲתֻ֗הוּ כִּֽמְרִ֥ירֵי יֽוֹם ׃ Lematy: יִגְאָלֻ֡הוּ (1350); חֹ֣שֶׁךְ (2822); וְ֭צַלְמָוֶת (6757); תִּשְׁכָּן (7931); עָלָ֣יו (5921); עֲנָנָ֑ה (6053); יְ֝בַעֲתֻ֗הוּ (1204); כִּֽמְרִ֥ירֵי (3650); יֽוֹם (3117)."
+    },
+    {
+      "id": "orig.JOB.3.6",
+      "verseNumber": 6,
+      "text": "הַלַּ֥יְלָה הַהוּא֮ יִקָּחֵ֪ה֫וּ אֹ֥פֶל אַל־יִ֭חַדְּ בִּימֵ֣י שָׁנָ֑ה בְּמִסְפַּ֥ר יְ֝רָחִ֗ים אַל־יָבֹֽא ׃ Lematy: הַלַּ֥יְלָה (3915); הַהוּא֮ (1931); יִקָּחֵ֪ה֫וּ (3947); אֹ֥פֶל (652); אַל (408); יִ֭חַדְּ (2302); בִּימֵ֣י (3117); שָׁנָ֑ה (8141); בְּמִסְפַּ֥ר (4557); יְ֝רָחִ֗ים (3391); אַל (408); יָבֹֽא (935)."
+    },
+    {
+      "id": "orig.JOB.3.7",
+      "verseNumber": 7,
+      "text": "הִנֵּ֤ה הַלַּ֣יְלָה הַ֭הוּא יְהִ֣י גַלְמ֑וּד אַל־תָּבֹ֖א רְנָנָ֣ה בֽוֹ ׃ Lematy: הִנֵּ֤ה (2009); הַלַּ֣יְלָה (3915); הַ֭הוּא (1931); יְהִ֣י (1961); גַלְמ֑וּד (1565); אַל (408); תָּבֹ֖א (935); רְנָנָ֣ה (7445); בֽוֹ (b)."
+    },
+    {
+      "id": "orig.JOB.3.8",
+      "verseNumber": 8,
+      "text": "יִקְּבֻ֥הוּ אֹרְרֵי־י֑וֹם הָ֝עֲתִידִ֗ים עֹרֵ֥ר לִוְיָתָֽן ׃ Lematy: יִקְּבֻ֥הוּ (5344); אֹרְרֵי (779); י֑וֹם (3117); הָ֝עֲתִידִ֗ים (6264); עֹרֵ֥ר (5782); לִוְיָתָֽן (3882)."
+    },
+    {
+      "id": "orig.JOB.3.9",
+      "verseNumber": 9,
+      "text": "יֶחְשְׁכוּ֮ כּוֹכְבֵ֪י נִ֫שְׁפּ֥וֹ יְקַו־לְא֥וֹר וָאַ֑יִן וְאַל־יִ֝רְאֶ֗ה בְּעַפְעַפֵּי־שָֽׁחַר ׃ Lematy: יֶחְשְׁכוּ֮ (2821); כּוֹכְבֵ֪י (3556); נִ֫שְׁפּ֥וֹ (5399); יְקַו (6960); לְא֥וֹר (216); וָאַ֑יִן (369); וְאַל (408); יִ֝רְאֶ֗ה (7200); בְּעַפְעַפֵּי (6079); שָֽׁחַר (7837)."
+    },
+    {
+      "id": "orig.JOB.3.10",
+      "verseNumber": 10,
+      "text": "כִּ֤י לֹ֣א סָ֭גַר דַּלְתֵ֣י בִטְנִ֑י וַיַּסְתֵּ֥ר עָ֝מָ֗ל מֵעֵינָֽי ׃ Lematy: כִּ֤י (3588); לֹ֣א (3808); סָ֭גַר (5462); דַּלְתֵ֣י (1817); בִטְנִ֑י (990); וַיַּסְתֵּ֥ר (5641); עָ֝מָ֗ל (5999); מֵעֵינָֽי (5869)."
+    },
+    {
+      "id": "orig.JOB.3.11",
+      "verseNumber": 11,
+      "text": "לָ֤מָּה לֹּ֣א מֵרֶ֣חֶם אָמ֑וּת מִבֶּ֖טֶן יָצָ֣אתִי וְאֶגְוָֽע ׃ Lematy: לָ֤מָּה (4100); לֹּ֣א (3808); מֵרֶ֣חֶם (7358); אָמ֑וּת (4191); מִבֶּ֖טֶן (990); יָצָ֣אתִי (3318); וְאֶגְוָֽע (1478)."
+    },
+    {
+      "id": "orig.JOB.3.12",
+      "verseNumber": 12,
+      "text": "מַ֭דּוּעַ קִדְּמ֣וּנִי בִרְכָּ֑יִם וּמַה־שָּׁ֝דַ֗יִם כִּ֣י אִינָֽק ׃ Lematy: מַ֭דּוּעַ (4069); קִדְּמ֣וּנִי (6923); בִרְכָּ֑יִם (1290); וּמַה (4100); שָּׁ֝דַ֗יִם (7699); כִּ֣י (3588); אִינָֽק (3243)."
+    },
+    {
+      "id": "orig.JOB.3.13",
+      "verseNumber": 13,
+      "text": "כִּֽי־עַ֭תָּה שָׁכַ֣בְתִּי וְאֶשְׁק֑וֹט יָ֝שַׁ֗נְתִּי אָ֤ז ׀ יָנ֬וּחַֽ לִֽי ׃ Lematy: כִּֽי (3588); עַ֭תָּה (6258); שָׁכַ֣בְתִּי (7901); וְאֶשְׁק֑וֹט (8252); יָ֝שַׁ֗נְתִּי (3462); אָ֤ז (227); יָנ֬וּחַֽ (5117); לִֽי (l)."
+    },
+    {
+      "id": "orig.JOB.3.14",
+      "verseNumber": 14,
+      "text": "עִם־מְ֭לָכִים וְיֹ֣עֲצֵי אָ֑רֶץ הַבֹּנִ֖ים חֳרָב֣וֹת לָֽמוֹ ׃ Lematy: עִם (5973); מְ֭לָכִים (4428); וְיֹ֣עֲצֵי (3289); אָ֑רֶץ (776); הַבֹּנִ֖ים (1129); חֳרָב֣וֹת (2723); לָֽמוֹ (l)."
+    },
+    {
+      "id": "orig.JOB.3.15",
+      "verseNumber": 15,
+      "text": "א֣וֹ עִם־שָׂ֭רִים זָהָ֣ב לָהֶ֑ם הַֽמְמַלְאִ֖ים בָּתֵּיהֶ֣ם כָּֽסֶף ׃ Lematy: א֣וֹ (176); עִם (5973); שָׂ֭רִים (8269); זָהָ֣ב (2091); לָהֶ֑ם (l); הַֽמְמַלְאִ֖ים (4390); בָּתֵּיהֶ֣ם (1004); כָּֽסֶף (3701)."
+    },
+    {
+      "id": "orig.JOB.3.16",
+      "verseNumber": 16,
+      "text": "א֤וֹ כְנֵ֣פֶל טָ֭מוּן לֹ֣א אֶהְיֶ֑ה כְּ֝עֹלְלִ֗ים לֹא־רָ֥אוּ אֽוֹר ׃ Lematy: א֤וֹ (176); כְנֵ֣פֶל (5309); טָ֭מוּן (2934); לֹ֣א (3808); אֶהְיֶ֑ה (1961); כְּ֝עֹלְלִ֗ים (5768); לֹא (3808); רָ֥אוּ (7200); אֽוֹר (216)."
+    },
+    {
+      "id": "orig.JOB.3.17",
+      "verseNumber": 17,
+      "text": "שָׁ֣ם רְ֭שָׁעִים חָ֣דְלוּ רֹ֑גֶז וְשָׁ֥ם יָ֝נ֗וּחוּ יְגִ֣יעֵי כֹֽחַ ׃ Lematy: שָׁ֣ם (8033); רְ֭שָׁעִים (7563); חָ֣דְלוּ (2308); רֹ֑גֶז (7267); וְשָׁ֥ם (8033); יָ֝נ֗וּחוּ (5117); יְגִ֣יעֵי (3019); כֹֽחַ (3581)."
+    },
+    {
+      "id": "orig.JOB.3.18",
+      "verseNumber": 18,
+      "text": "יַ֭חַד אֲסִירִ֣ים שַׁאֲנָ֑נוּ לֹ֥א שָׁ֝מְע֗וּ ק֣וֹל נֹגֵֽשׂ ׃ Lematy: יַ֭חַד (3162); אֲסִירִ֣ים (615); שַׁאֲנָ֑נוּ (7599); לֹ֥א (3808); שָׁ֝מְע֗וּ (8085); ק֣וֹל (6963); נֹגֵֽשׂ (5065)."
+    },
+    {
+      "id": "orig.JOB.3.19",
+      "verseNumber": 19,
+      "text": "קָטֹ֣ן וְ֭גָדוֹל שָׁ֣ם ה֑וּא וְ֝עֶ֗בֶד חָפְשִׁ֥י מֵאֲדֹנָֽיו ׃ Lematy: קָטֹ֣ן (6996); וְ֭גָדוֹל (1419); שָׁ֣ם (8033); ה֑וּא (1931); וְ֝עֶ֗בֶד (5650); חָפְשִׁ֥י (2670); מֵאֲדֹנָֽיו (113)."
+    },
+    {
+      "id": "orig.JOB.3.20",
+      "verseNumber": 20,
+      "text": "לָ֤מָּה יִתֵּ֣ן לְעָמֵ֣ל א֑וֹר וְ֝חַיִּ֗ים לְמָ֣רֵי נָֽפֶשׁ ׃ Lematy: לָ֤מָּה (4100); יִתֵּ֣ן (5414); לְעָמֵ֣ל (6001); א֑וֹר (216); וְ֝חַיִּ֗ים (2416); לְמָ֣רֵי (4751); נָֽפֶשׁ (5315)."
+    },
+    {
+      "id": "orig.JOB.3.21",
+      "verseNumber": 21,
+      "text": "הַֽמְחַכִּ֣ים לַמָּ֣וֶת וְאֵינֶ֑נּוּ וַֽ֝יַּחְפְּרֻ֗הוּ מִמַּטְמוֹנִֽים ׃ Lematy: הַֽמְחַכִּ֣ים (2442); לַמָּ֣וֶת (4194); וְאֵינֶ֑נּוּ (369); וַֽ֝יַּחְפְּרֻ֗הוּ (2658); מִמַּטְמוֹנִֽים (4301)."
+    },
+    {
+      "id": "orig.JOB.3.22",
+      "verseNumber": 22,
+      "text": "הַשְּׂמֵחִ֥ים אֱלֵי־גִ֑יל יָ֝שִׂ֗ישׂוּ כִּ֣י יִמְצְאוּ־קָֽבֶר ׃ Lematy: הַשְּׂמֵחִ֥ים (8055); אֱלֵי (413); גִ֑יל (1524); יָ֝שִׂ֗ישׂוּ (7797); כִּ֣י (3588); יִמְצְאוּ (4672); קָֽבֶר (6913)."
+    },
+    {
+      "id": "orig.JOB.3.23",
+      "verseNumber": 23,
+      "text": "לְ֭גֶבֶר אֲשֶׁר־דַּרְכּ֣וֹ נִסְתָּ֑רָה וַיָּ֖סֶךְ אֱל֣וֹהַּ בַּעֲדֽוֹ ׃ Lematy: לְ֭גֶבֶר (1397); אֲשֶׁר (834); דַּרְכּ֣וֹ (1870); נִסְתָּ֑רָה (5641); וַיָּ֖סֶךְ (5526); אֱל֣וֹהַּ (433); בַּעֲדֽוֹ (1157)."
+    },
+    {
+      "id": "orig.JOB.3.24",
+      "verseNumber": 24,
+      "text": "כִּֽי־לִפְנֵ֣י לַ֭חְמִי אַנְחָתִ֣י תָבֹ֑א וַֽיִּתְּכ֥וּ כַ֝מַּ֗יִם שַׁאֲגֹתָֽי ׃ Lematy: כִּֽי (3588); לִפְנֵ֣י (6440); לַ֭חְמִי (3899); אַנְחָתִ֣י (585); תָבֹ֑א (935); וַֽיִּתְּכ֥וּ (5413); כַ֝מַּ֗יִם (4325); שַׁאֲגֹתָֽי (7581)."
+    },
+    {
+      "id": "orig.JOB.3.25",
+      "verseNumber": 25,
+      "text": "כִּ֤י פַ֣חַד פָּ֭חַדְתִּי וַיֶּאֱתָיֵ֑נִי וַאֲשֶׁ֥ר יָ֝גֹ֗רְתִּי יָ֣בֹא לִֽי ׃ Lematy: כִּ֤י (3588); פַ֣חַד (6343); פָּ֭חַדְתִּי (6342); וַיֶּאֱתָיֵ֑נִי (857); וַאֲשֶׁ֥ר (834); יָ֝גֹ֗רְתִּי (3025); יָ֣בֹא (935); לִֽי (l)."
+    },
+    {
+      "id": "orig.JOB.3.26",
+      "verseNumber": 26,
+      "text": "לֹ֤א שָׁלַ֨וְתִּי ׀ וְלֹ֖א שָׁקַ֥טְתִּי וְֽלֹא־נָ֗חְתִּי וַיָּ֥בֹא רֹֽגֶז ׃ פ Lematy: לֹ֤א (3808); שָׁלַ֨וְתִּי (7951); וְלֹ֖א (3808); שָׁקַ֥טְתִּי (8252); וְֽלֹא (3808); נָ֗חְתִּי (5117); וַיָּ֥בֹא (935); רֹֽגֶז (7267)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOB.3",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Hiob otwiera usta i przeklina swój dzień → niech zginie dzień urodzenia i noc poczęcia → dzień ciemnością, bez szukania Boga (Eloah) i bez światłości → ciemność, cień śmierci, chmura i zaćmienie → noc porwana przez mrok, poza rokiem i miesiącami → noc bezpłodna, bez okrzyku radości → przeklinający dzień i Lewiatan → gwiazdy zmierzchu, światło i powieki poranka → drzwi łona i trud przed oczami → dlaczego nie umrzeć przy narodzeniu → kolana i piersi → cisza snu z królami, doradcami i książętami → ukryty płód i niemowlęta bez światła → tam bez wzburzenia, więźniowie bez nadzorcy, niewolnik wolny → dlaczego światło utrudzonemu i życie gorzkim w duszy → oczekiwanie śmierci, radość z grobu, droga ukryta → westchnienie, jęki jak woda, strach i niepokój.\n- אחרי־כן פתח איוב את־פיהו ויקלל את־יומו ׃ פ (werset pierwszy) oddano „Potem Hiob otworzył swoje usta i przeklął swój dzień.” — karta decyzji.\n- ויען איוב ויאמר ׃ (werset drugi) oddano „I Hiob odpowiedział i powiedział:” — karta decyzji.\n- יאבד יום אולד בו והלילה אמר הרה גבר ׃ (werset trzeci) oddano „Niech zginie dzień, w którym się urodziłem, i noc, która powiedziała: „Począł się mężczyzna”.” — karta decyzji.\n- היום ההוא יהי חשך אל־ידרשהו אלוה ממעל ואל־תופע עליו נהרה ׃ (werset czwarty) oddano „Ten dzień — niech stanie się ciemnością; niech Bóg z wysoka go nie szuka i niech światłość nad nim nie zaświeci.” — karta decyzji.\n- Eloah w wersecie czwarty: אֱלוֹהַּ (lemat Strong 433, Eloah) oddano „Bóg”, odrębnie od אֱלֹהִים (lemat Strong 430, Elohim), które w tym rozdziale nie występuje — osobna karta decyzji.\n- יגאלהו חשך וצלמות תשכן־עליו עננה יבעתהו כמרירי יום ׃ (werset piąty) oddano „Niech ciemność i cień śmierci zażądają go dla siebie; niech zamieszka nad nim chmura; niech go przerazi zaćmienie dnia.” — karta decyzji.\n- הלילה ההוא יקחהו אפל אל־יחד בימי שנה במספר ירחים אל־יבא ׃ (werset szósty) oddano „Tę noc — niech ją porwie mrok; niech się nie raduje wśród dni roku; niech nie wchodzi w liczbę miesięcy.” — karta decyzji.\n- הנה הלילה ההוא יהי גלמוד אל־תבא רננה בו ׃ (werset siódmy) oddano „Oto ta noc — niech będzie bezpłodna; niech nie wchodzi w nią radosny okrzyk.” — karta decyzji.\n- יקבהו אררי־יום העתידים ערר לויתן ׃ (werset ósmy) oddano „Niech ją przeklną przeklinający dzień, gotowi obudzić Lewiatana.” — karta decyzji.\n- יחשכו כוכבי נשפו יקו־לאור ואין ואל־יראה בעפעפי־שחר ׃ (werset dziewiąty) oddano „Niech zgasną gwiazdy jej zmierzchu; niech czeka na światło, a go nie będzie, i niech nie widzi powiek poranka.” — karta decyzji.\n- כי לא סגר דלתי בטני ויסתר עמל מעיני ׃ (werset dziesiąty) oddano „Bo nie zamknęła drzwi mojego łona i nie ukryła trudu przed moimi oczami.” — karta decyzji.\n- למה לא מרחם אמות מבטן יצאתי ואגוע ׃ (werset jedenasty) oddano „Dlaczego nie umarłem, wychodząc z łona matki, nie skonałem, gdy wyszedłem z wnętrza matki?” — karta decyzji.\n- מדוע קדמוני ברכים ומה־שדים כי אינק ׃ (werset dwunasty) oddano „Dlaczego kolana mnie przyjęły? I po co piersi, abym ssał?” — karta decyzji.\n- כי־עתה שכבתי ואשקוט ישנתי אז ׀ ינוח לי ׃ (werset trzynasty) oddano „Bo teraz leżałbym i był cicho; spałbym — wtedy miałbym odpoczynek —” — karta decyzji.\n- עם־מלכים ויעצי ארץ הבנים חרבות למו ׃ (werset czternasty) oddano „z królami i doradcami ziemi, którzy budowali sobie ruiny,” — karta decyzji.\n- או עם־שרים זהב להם הממלאים בתיהם כסף ׃ (werset piętnasty) oddano „albo z książętami, którzy mieli złoto i napełniali swoje domy srebrem;” — karta decyzji.\n- או כנפל טמון לא אהיה כעללים לא־ראו אור ׃ (werset szesnasty) oddano „albo jak ukryty poroniony płód — nie istniałbym, jak niemowlęta, które nie widziały światła.” — karta decyzji.\n- שם רשעים חדלו רגז ושם ינוחו יגיעי כח ׃ (werset siedemnasty) oddano „Tam bezbożni przestają wzburzenia i tam odpoczywają wyczerpani siłą.” — karta decyzji.\n- יחד אסירים שאננו לא שמעו קול נגש ׃ (werset osiemnasty) oddano „Razem więźniowie są spokojni; nie słyszą głosu nadzorcy.” — karta decyzji.\n- קטן וגדול שם הוא ועבד חפשי מאדניו ׃ (werset dziewiętnasty) oddano „Mały i wielki — tam są tacy sami, a niewolnik jest wolny od swojego pana.” — karta decyzji.\n- למה יתן לעמל אור וחיים למרי נפש ׃ (werset dwudziesty) oddano „Dlaczego daje światło utrudzonemu, a życie gorzkim w duszy,” — karta decyzji.\n- המחכים למות ואיננו ויחפרהו ממטמונים ׃ (werset dwudziesty pierwszy) oddano „którzy czekają na śmierć, a jej nie ma, i kopią za nią bardziej niż za ukrytymi skarbami,” — karta decyzji.\n- השמחים אלי־גיל ישישו כי ימצאו־קבר ׃ (werset dwudziesty drugi) oddano „którzy radują się aż do wesela, cieszą się, gdy znajdą grób;” — karta decyzji.\n- לגבר אשר־דרכו נסתרה ויסך אלוה בעדו ׃ (werset dwudziesty trzeci) oddano „mężczyźnie, którego droga jest ukryta, którego Bóg zamknął dokoła?” — karta decyzji.\n- Eloah w wersecie dwudziesty trzeci: אֱלוֹהַּ (lemat Strong 433, Eloah) oddano „Bóg”, odrębnie od אֱלֹהִים (lemat Strong 430, Elohim), które w tym rozdziale nie występuje — osobna karta decyzji.\n- כי־לפני לחמי אנחתי תבא ויתכו כמים שאגתי ׃ (werset dwudziesty czwarty) oddano „Bo przed moim chlebem przychodzi moje westchnienie, a moje jęki wylewają się jak woda.” — karta decyzji.\n- כי פחד פחדתי ויאתיני ואשר יגרתי יבא לי ׃ (werset dwudziesty piąty) oddano „Bo strach, którego się bałem, przyszedł na mnie, a to, czego się lękałem, przychodzi do mnie.” — karta decyzji.\n- לא שלותי ׀ ולא שקטתי ולא־נחתי ויבא רגז ׃ פ (werset dwudziesty szósty) oddano „Nie byłem spokojny, nie uciszyłem się, nie odpocząłem, a przyszedł niepokój.” — karta decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Potem Hiob otworzył swoje usta i przek… (werset pierwszy)\nPropozycja: „Potem Hiob otworzył swoje usta i przeklął swój dzień.” (rekomenduję). Alternatywa: „Następnie Hiob otworzył usta i przeklął dzień swoich narodzin.”. Uzasadnienie: אחרי־כן פתח איוב את־פיהו ויקלל את־יומו ׃ פ. Status: YELLOW.\n\n### YELLOW 2 — I Hiob odpowiedział i powiedział: (werset drugi)\nPropozycja: „I Hiob odpowiedział i powiedział:” (rekomenduję). Alternatywa: „Hiob odezwał się i rzekł:”. Uzasadnienie: ויען איוב ויאמר ׃. Status: YELLOW.\n\n### YELLOW 3 — Niech zginie dzień, w którym się urodz… (werset trzeci)\nPropozycja: „Niech zginie dzień, w którym się urodziłem, i noc, która powiedziała: „Począł się mężczyzna”.” (rekomenduję). Alternatywa: „Niech przepadnie dzień moich narodzin i noc, która oznajmiła poczęcie chłopca.”. Uzasadnienie: יאבד יום אולד בו והלילה אמר הרה גבר ׃. Status: YELLOW.\n\n### YELLOW 4 — Ten dzień — niech stanie się ciemności… (werset czwarty)\nPropozycja: „Ten dzień — niech stanie się ciemnością; niech Bóg z wysoka go nie szuka i niech światłość nad nim nie zaświeci.” (rekomenduję). Alternatywa: „Ów dzień niech będzie ciemnością; niech Eloah z góry o niego nie pyta i niech nie świeci nad nim światło.”. Uzasadnienie: היום ההוא יהי חשך אל־ידרשהו אלוה ממעל ואל־תופע עליו נהרה ׃. Status: YELLOW.\n\n### YELLOW 5 — Eloah, nie Elohim (werset czwarty)\nPropozycja: אֱלוֹהַּ (lemat Strong 433, Eloah) oddać „Bóg” i rozróżniać w kartach od אֱלֹהִים (lemat Strong 430, Elohim) (rekomenduję). Alternatywa: oddać transliteracją „Eloah”, aby odrębność formy była widoczna w samym Przekładzie. Uzasadnienie: w tym rozdziale występuje wyłącznie forma Eloah; Elohim nie występuje, a JHWH jako PAN również nie występuje. Status: YELLOW.\n\n### YELLOW 6 — Niech ciemność i cień śmierci zażądają… (werset piąty)\nPropozycja: „Niech ciemność i cień śmierci zażądają go dla siebie; niech zamieszka nad nim chmura; niech go przerazi zaćmienie dnia.” (rekomenduję). Alternatywa: „Niech go zawłaszczą ciemność i mrok śmierci, niech spocznie nad nim chmura i niech przerazi go czarna gorycz dnia.”. Uzasadnienie: יגאלהו חשך וצלמות תשכן־עליו עננה יבעתהו כמרירי יום ׃. Status: YELLOW.\n\n### YELLOW 7 — Tę noc — niech ją porwie mrok; niech s… (werset szósty)\nPropozycja: „Tę noc — niech ją porwie mrok; niech się nie raduje wśród dni roku; niech nie wchodzi w liczbę miesięcy.” (rekomenduję). Alternatywa: „Tamtą noc niech pochwyci ciemność; niech nie łączy się z dniami roku ani nie wchodzi do liczby miesięcy.”. Uzasadnienie: הלילה ההוא יקחהו אפל אל־יחד בימי שנה במספר ירחים אל־יבא ׃. Status: YELLOW.\n\n### YELLOW 8 — Oto ta noc — niech będzie bezpłodna; n… (werset siódmy)\nPropozycja: „Oto ta noc — niech będzie bezpłodna; niech nie wchodzi w nią radosny okrzyk.” (rekomenduję). Alternatywa: „Oto owa noc niech będzie jałowa i niech nie zabrzmi w niej okrzyk radości.”. Uzasadnienie: הנה הלילה ההוא יהי גלמוד אל־תבא רננה בו ׃. Status: YELLOW.\n\n### YELLOW 9 — Niech ją przeklną przeklinający dzień,… (werset ósmy)\nPropozycja: „Niech ją przeklną przeklinający dzień, gotowi obudzić Lewiatana.” (rekomenduję). Alternatywa: „Niech przeklną ją ci, którzy przeklinają dzień i są gotowi zbudzić Lewiatana.”. Uzasadnienie: יקבהו אררי־יום העתידים ערר לויתן ׃. Status: YELLOW.\n\n### YELLOW 10 — Niech zgasną gwiazdy jej zmierzchu; ni… (werset dziewiąty)\nPropozycja: „Niech zgasną gwiazdy jej zmierzchu; niech czeka na światło, a go nie będzie, i niech nie widzi powiek poranka.” (rekomenduję). Alternatywa: „Niech pociemnieją gwiazdy jej świtu; niech wygląda światła na próżno i nie ujrzy powiek jutrzenki.”. Uzasadnienie: יחשכו כוכבי נשפו יקו־לאור ואין ואל־יראה בעפעפי־שחר ׃. Status: YELLOW.\n\n### YELLOW 11 — Bo nie zamknęła drzwi mojego łona i ni… (werset dziesiąty)\nPropozycja: „Bo nie zamknęła drzwi mojego łona i nie ukryła trudu przed moimi oczami.” (rekomenduję). Alternatywa: „Ponieważ nie zamknęła drzwi łona, z którego wyszedłem, ani nie ukryła udręki przed moimi oczami.”. Uzasadnienie: כי לא סגר דלתי בטני ויסתר עמל מעיני ׃. Status: YELLOW.\n\n### YELLOW 12 — Dlaczego nie umarłem, wychodząc z łona… (werset jedenasty)\nPropozycja: „Dlaczego nie umarłem, wychodząc z łona matki, nie skonałem, gdy wyszedłem z wnętrza matki?” (rekomenduję). Alternatywa: „Czemu nie umarłem w łonie, czemu nie skonałem zaraz po narodzeniu?”. Uzasadnienie: למה לא מרחם אמות מבטן יצאתי ואגוע ׃. Status: YELLOW.\n\n### YELLOW 13 — Dlaczego kolana mnie przyjęły? I po co… (werset dwunasty)\nPropozycja: „Dlaczego kolana mnie przyjęły? I po co piersi, abym ssał?” (rekomenduję). Alternatywa: „Po co przyjęły mnie kolana i po co były piersi do ssania?”. Uzasadnienie: מדוע קדמוני ברכים ומה־שדים כי אינק ׃. Status: YELLOW.\n\n### YELLOW 14 — Bo teraz leżałbym i był cicho; spałbym… (werset trzynasty)\nPropozycja: „Bo teraz leżałbym i był cicho; spałbym — wtedy miałbym odpoczynek —” (rekomenduję). Alternatywa: „Teraz bowiem leżałbym spokojnie, spałbym i odpoczywał,”. Uzasadnienie: כי־עתה שכבתי ואשקוט ישנתי אז ׀ ינוח לי ׃. Status: YELLOW.\n\n### YELLOW 15 — z królami i doradcami ziemi, którzy bu… (werset czternasty)\nPropozycja: „z królami i doradcami ziemi, którzy budowali sobie ruiny,” (rekomenduję). Alternatywa: „wraz z królami i doradcami ziemi, którzy wznosili sobie pustkowia,”. Uzasadnienie: עם־מלכים ויעצי ארץ הבנים חרבות למו ׃. Status: YELLOW.\n\n### YELLOW 16 — albo z książętami, którzy mieli złoto … (werset piętnasty)\nPropozycja: „albo z książętami, którzy mieli złoto i napełniali swoje domy srebrem;” (rekomenduję). Alternatywa: „albo z książętami mającymi złoto, którzy domy swe napełniali srebrem;”. Uzasadnienie: או עם־שרים זהב להם הממלאים בתיהם כסף ׃. Status: YELLOW.\n\n### YELLOW 17 — albo jak ukryty poroniony płód — nie i… (werset szesnasty)\nPropozycja: „albo jak ukryty poroniony płód — nie istniałbym, jak niemowlęta, które nie widziały światła.” (rekomenduję). Alternatywa: „albo byłbym jak ukryty płód poroniony, jak niemowlęta, które światła nie widziały.”. Uzasadnienie: או כנפל טמון לא אהיה כעללים לא־ראו אור ׃. Status: YELLOW.\n\n### YELLOW 18 — Tam bezbożni przestają wzburzenia i ta… (werset siedemnasty)\nPropozycja: „Tam bezbożni przestają wzburzenia i tam odpoczywają wyczerpani siłą.” (rekomenduję). Alternatywa: „Tam bezbożni przestają się burzyć i tam odpoczywają strudzeni.”. Uzasadnienie: שם רשעים חדלו רגז ושם ינוחו יגיעי כח ׃. Status: YELLOW.\n\n### YELLOW 19 — Razem więźniowie są spokojni; nie słys… (werset osiemnasty)\nPropozycja: „Razem więźniowie są spokojni; nie słyszą głosu nadzorcy.” (rekomenduję). Alternatywa: „Więźniowie razem zaznają spokoju i nie słyszą głosu poganiacza.”. Uzasadnienie: יחד אסירים שאננו לא שמעו קול נגש ׃. Status: YELLOW.\n\n### YELLOW 20 — Mały i wielki — tam są tacy sami, a ni… (werset dziewiętnasty)\nPropozycja: „Mały i wielki — tam są tacy sami, a niewolnik jest wolny od swojego pana.” (rekomenduję). Alternatywa: „Mały i wielki są tam jednakowi, a niewolnik wolny od swego pana.”. Uzasadnienie: קטן וגדול שם הוא ועבד חפשי מאדניו ׃. Status: YELLOW.\n\n### YELLOW 21 — Dlaczego daje światło utrudzonemu, a ż… (werset dwudziesty)\nPropozycja: „Dlaczego daje światło utrudzonemu, a życie gorzkim w duszy,” (rekomenduję). Alternatywa: „Czemu daje się światło strudzonemu, a życie tym, którzy mają gorycz w duszy,”. Uzasadnienie: למה יתן לעמל אור וחיים למרי נפש ׃. Status: YELLOW.\n\n### YELLOW 22 — którzy czekają na śmierć, a jej nie ma… (werset dwudziesty pierwszy)\nPropozycja: „którzy czekają na śmierć, a jej nie ma, i kopią za nią bardziej niż za ukrytymi skarbami,” (rekomenduję). Alternatywa: „którzy wypatrują śmierci, lecz jej nie ma, i szukają jej bardziej niż skarbów,”. Uzasadnienie: המחכים למות ואיננו ויחפרהו ממטמונים ׃. Status: YELLOW.\n\n### YELLOW 23 — którzy radują się aż do wesela, cieszą… (werset dwudziesty drugi)\nPropozycja: „którzy radują się aż do wesela, cieszą się, gdy znajdą grób;” (rekomenduję). Alternatywa: „którzy weselą się radością i cieszą się, znalazłszy grób;”. Uzasadnienie: השמחים אלי־גיל ישישו כי ימצאו־קבר ׃. Status: YELLOW.\n\n### YELLOW 24 — mężczyźnie, którego droga jest ukryta,… (werset dwudziesty trzeci)\nPropozycja: „mężczyźnie, którego droga jest ukryta, którego Bóg zamknął dokoła?” (rekomenduję). Alternatywa: „człowiekowi, którego droga jest zakryta i którego Eloah otoczył zewsząd?”. Uzasadnienie: לגבר אשר־דרכו נסתרה ויסך אלוה בעדו ׃. Status: YELLOW.\n\n### YELLOW 25 — Eloah, nie Elohim (werset dwudziesty trzeci)\nPropozycja: אֱלוֹהַּ (lemat Strong 433, Eloah) oddać „Bóg” i rozróżniać w kartach od אֱלֹהִים (lemat Strong 430, Elohim) (rekomenduję). Alternatywa: oddać transliteracją „Eloah”, aby odrębność formy była widoczna w samym Przekładzie. Uzasadnienie: w tym rozdziale występuje wyłącznie forma Eloah; Elohim nie występuje, a JHWH jako PAN również nie występuje. Status: YELLOW.\n\n### YELLOW 26 — Bo przed moim chlebem przychodzi moje … (werset dwudziesty czwarty)\nPropozycja: „Bo przed moim chlebem przychodzi moje westchnienie, a moje jęki wylewają się jak woda.” (rekomenduję). Alternatywa: „Westchnienie bowiem poprzedza mój chleb, a jęki moje płyną jak woda.”. Uzasadnienie: כי־לפני לחמי אנחתי תבא ויתכו כמים שאגתי ׃. Status: YELLOW.\n\n### YELLOW 27 — Bo strach, którego się bałem, przyszed… (werset dwudziesty piąty)\nPropozycja: „Bo strach, którego się bałem, przyszedł na mnie, a to, czego się lękałem, przychodzi do mnie.” (rekomenduję). Alternatywa: „To, czego się lękałem, spotkało mnie, a to, przed czym drżałem, przychodzi do mnie.”. Uzasadnienie: כי פחד פחדתי ויאתיני ואשר יגרתי יבא לי ׃. Status: YELLOW.\n\n### YELLOW 28 — Nie byłem spokojny, nie uciszyłem się,… (werset dwudziesty szósty)\nPropozycja: „Nie byłem spokojny, nie uciszyłem się, nie odpocząłem, a przyszedł niepokój.” (rekomenduję). Alternatywa: „Nie zaznałem spokoju ani ciszy, ani odpoczynku, a przyszło wzburzenie.”. Uzasadnienie: לא שלותי ׀ ולא שקטתי ולא־נחתי ויבא רגז ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, brak zapisów ketiw/qere odnotowany w warstwach Oryginału i Głębi oraz w kontroli."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOB.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nHiob nie przeklina Boga, lecz dzień swoich narodzin. Jego lament nazywa ciemność, grób i ciszę po imieniu — i właśnie dlatego jest modlitwą człowieka, który jeszcze mówi, zamiast zamilknąć.\n\nPytania: Czy potrafię przynieść Bogu ból bez udawania, że go nie ma? Czy słucham cierpiącego, zanim zacznę go wyjaśniać?\n\nGest na dziś: usiądź dziś przy kimś w cierpieniu i najpierw tylko słuchaj.\n\nModlitwa: Boże, przyjmij mój lament i nie zostawiaj mnie samego w ciemności. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
