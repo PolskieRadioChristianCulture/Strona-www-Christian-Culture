@@ -1555,6 +1555,84 @@ service cloud.firestore {
         topCollection != 'family_invite_tokens' &&
         topCollection != 'lumina_family_invite_limits';
     }
+
+    // ── Tablica Christian Culture Etap 2: Follow & Invite sync ───────────────
+    function validTablicaTopic(t) {
+      return t is string && t.size() > 0 && t.size() <= 40;
+    }
+
+    function validTablicaFollower(d, uid) {
+      return validUid(uid) &&
+        d.keys().hasAll(['uid', 'following', 'topics', 'quietHours', 'skipSaturday', 'digestGrouping']) &&
+        d.keys().hasOnly(['uid', 'following', 'topics', 'quietHours', 'skipSaturday', 'digestGrouping',
+          'fcmToken', 'invitedBy', 'refCode', 'updatedAt', 'createdAt']) &&
+        d.uid is string && d.uid == request.auth.uid && d.uid == uid &&
+        d.following is bool &&
+        d.topics is list && d.topics.size() <= 5 &&
+        (d.topics.size() < 1 || validTablicaTopic(d.topics[0])) &&
+        (d.topics.size() < 2 || validTablicaTopic(d.topics[1])) &&
+        (d.topics.size() < 3 || validTablicaTopic(d.topics[2])) &&
+        (d.topics.size() < 4 || validTablicaTopic(d.topics[3])) &&
+        (d.topics.size() < 5 || validTablicaTopic(d.topics[4])) &&
+        d.quietHours is bool &&
+        d.skipSaturday is bool &&
+        d.digestGrouping is bool &&
+        (!('fcmToken' in d) || d.fcmToken == null || (d.fcmToken is string && d.fcmToken.size() <= 4096)) &&
+        (!('invitedBy' in d) || d.invitedBy == null || (d.invitedBy is string && d.invitedBy.size() <= 24)) &&
+        (!('refCode' in d) || d.refCode == null || (d.refCode is string && d.refCode.size() <= 24)) &&
+        (!('updatedAt' in d) || d.updatedAt == null || d.updatedAt is timestamp) &&
+        (!('createdAt' in d) || d.createdAt == null || d.createdAt is timestamp);
+    }
+
+    match /tablica_followers/{uid} {
+      allow get: if (signed() && request.auth.uid == uid) || isMasterAdmin();
+      allow list: if false;
+      allow create: if signed() &&
+        request.auth.uid == uid &&
+        validTablicaFollower(request.resource.data, uid);
+      allow update: if signed() &&
+        request.auth.uid == uid &&
+        validTablicaFollower(request.resource.data, uid) &&
+        request.resource.data.uid == resource.data.uid &&
+        (!('createdAt' in resource.data) || request.resource.data.get('createdAt', null) == resource.data.createdAt);
+      allow delete: if (signed() && request.auth.uid == uid) || isMasterAdmin();
+    }
+
+    function validTablicaInvite(d, refCode) {
+      return refCode.matches('^[a-zA-Z0-9_-]{4,24}$') &&
+        d.keys().hasAll(['ownerUid', 'refCode', 'accepted', 'clicks', 'createdAt', 'updatedAt']) &&
+        d.keys().hasOnly(['ownerUid', 'refCode', 'accepted', 'clicks', 'createdAt', 'updatedAt']) &&
+        validUid(d.ownerUid) &&
+        d.refCode is string && d.refCode == refCode &&
+        d.accepted is int && d.accepted >= 0 &&
+        d.clicks is int && d.clicks >= 0 &&
+        d.createdAt is timestamp &&
+        d.updatedAt is timestamp;
+    }
+
+    match /tablica_invites/{refCode} {
+      allow get: if (signed() && resource.data.ownerUid == request.auth.uid) || isMasterAdmin();
+      allow list: if false;
+      allow create: if signed() &&
+        validTablicaInvite(request.resource.data, refCode) &&
+        request.resource.data.ownerUid == request.auth.uid &&
+        request.resource.data.accepted == 0 &&
+        request.resource.data.clicks == 0;
+      allow update: if signed() &&
+        validTablicaInvite(request.resource.data, refCode) &&
+        request.resource.data.ownerUid == resource.data.ownerUid &&
+        request.resource.data.refCode == resource.data.refCode &&
+        request.resource.data.createdAt == resource.data.createdAt &&
+        (
+          (resource.data.ownerUid == request.auth.uid &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['clicks', 'updatedAt']) &&
+            request.resource.data.clicks == resource.data.clicks + 1) ||
+          (resource.data.ownerUid != request.auth.uid &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['accepted', 'updatedAt']) &&
+            request.resource.data.accepted == resource.data.accepted + 1)
+        );
+      allow delete: if (signed() && resource.data.ownerUid == request.auth.uid) || isMasterAdmin();
+    }
   }
 }
 
