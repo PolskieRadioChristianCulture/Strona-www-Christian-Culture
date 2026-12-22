@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 34",
   "expectedVerseCount": 17,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/34/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/34/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
       "title": "Zbliżcie się, narody, aby słuchać",
       "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Miecz PANA nad Edomem",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Ziemia smołą płonącą",
+      "startVerse": 9,
+      "endVerse": 10
+    },
+    {
+      "title": "Sznur pustki i kamienie bezładu",
+      "startVerse": 11,
+      "endVerse": 15
+    },
+    {
+      "title": "Szukajcie w księdze PANA",
+      "startVerse": 16,
       "endVerse": 17
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.34.1",
       "number": 1,
-      "text": "Zbliżcie się, narody, aby słuchać, a ludy, nastawcie ucha. Niech słucha ziemia i to, co ją napełnia, świat i wszystko, co z niego wychodzi.",
+      "text": "Zbliżcie się, narody, aby słuchać, i ludy, nastawcie ucha! Niech słucha ziemia i jej pełnia, świat i wszystko, co z niego wychodzi.",
       "sourceRefs": [
         "orig.ISA.34.1"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.34.3",
       "number": 3,
-      "text": "Ich zabici będą wyrzuceni, a z ich trupów wzniesie się smród; góry rozpłyną się od ich krwi.",
+      "text": "I ich zabici będą wyrzuceni, a z ich trupów wzniesie się ich smród; i góry rozpłyną się od ich krwi.",
       "sourceRefs": [
         "orig.ISA.34.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.34.4",
       "number": 4,
-      "text": "Całe wojsko niebios zgnije, a niebiosa zwiną się jak zwój; całe ich wojsko opadnie, jak opada liść z winorośli i jak opadający owoc z figowca.",
+      "text": "I całe wojsko niebios zgnije, i niebiosa zwiną się jak zwój księgi, a całe ich wojsko opadnie, jak opada liść z winorośli i jak opadający owoc z figowca.",
       "sourceRefs": [
         "orig.ISA.34.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.34.5",
       "number": 5,
-      "text": "Bo mój miecz upił się w niebiosach; oto zstąpi na Edom, na lud mojej klątwy, na sąd.",
+      "text": "Bo mój miecz upił się w niebiosach; oto zstąpi na Edom i na lud mojej klątwy, na sąd.",
       "sourceRefs": [
         "orig.ISA.34.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.34.6",
       "number": 6,
-      "text": "Miecz PANA jest pełen krwi, natłuszczony tłuszczem, krwią baranków i kozłów, tłuszczem nerek baranów; bo PAN ma ofiarę w Bosrze i wielką rzeź w ziemi Edomu.",
+      "text": "Miecz PANA napełnił się krwią, natłuścił się tłuszczem, krwią baranków i kozłów, tłuszczem nerek baranów; bo PAN ma ofiarę w Bosrze i wielką rzeź w ziemi Edomu.",
       "sourceRefs": [
         "orig.ISA.34.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.34.7",
       "number": 7,
-      "text": "Z nimi zejdą bawoły, byczki z potężnymi; ich ziemia upije się krwią, a ich proch natłuści się tłuszczem.",
+      "text": "I zstąpią z nimi bawoły, i byczki wraz z potężnymi; i ich ziemia upije się krwią, a ich proch natłuści się tłuszczem.",
       "sourceRefs": [
         "orig.ISA.34.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.34.8",
       "number": 8,
-      "text": "Bo PAN ma dzień pomsty, rok odpłaty za spór Syjonu.",
+      "text": "Bo PAN ma dzień pomsty, rok odpłat za spór Syjonu.",
       "sourceRefs": [
         "orig.ISA.34.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.34.9",
       "number": 9,
-      "text": "Jej potoki zamienią się w smołę, a jej proch w siarkę; jej ziemia stanie się płonącą smołą.",
+      "text": "I jej potoki obrócą się w smołę, a jej proch w siarkę; i jej ziemia stanie się smołą płonącą.",
       "sourceRefs": [
         "orig.ISA.34.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.34.10",
       "number": 10,
-      "text": "Nocą i dniem nie zgaśnie, jej dym będzie się wznosił na wieki; z pokolenia na pokolenie będzie pustkowiem, nikt przez nią nie przejdzie na wieki wieków.",
+      "text": "Nocą i dniem nie zgaśnie, jej dym będzie się wznosił na wieki; z pokolenia na pokolenie będzie pustkowiem, nikt nie przejdzie przez nią na wieki wieków.",
       "sourceRefs": [
         "orig.ISA.34.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.34.11",
       "number": 11,
-      "text": "Obejmą ją pelikan i jeż, sowa i kruk w niej zamieszkają; rozciągnie nad nią sznur pustki i kamienie bezładu.",
+      "text": "I obejmą ją pelikan i jeż, i sowa, i kruk będą w niej mieszkać; i rozciągnie nad nią sznur pustki i kamienie bezładu.",
       "sourceRefs": [
         "orig.ISA.34.11"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.34.13",
       "number": 13,
-      "text": "W jej pałacach wyrosną ciernie, pokrzywa i oset w jej twierdzach; będzie siedzibą szakali, dziedzińcem strusi.",
+      "text": "I na jej pałacach wyrosną ciernie, pokrzywa i oset w jej twierdzach; i będzie siedzibą szakali, dziedzińcem strusi.",
       "sourceRefs": [
         "orig.ISA.34.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.34.14",
       "number": 14,
-      "text": "Dzicz spotyka się tam z hienami, a kozioł woła do swego towarzysza; tam też odpocznie nocny upiór i znajdzie sobie spoczynek.",
+      "text": "I dzikie zwierzęta pustyni spotkają się z hienami, a kozioł będzie wołał do swego towarzysza; tam też spocznie lilit i znajdzie sobie odpoczynek.",
       "sourceRefs": [
         "orig.ISA.34.14"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.34.15",
       "number": 15,
-      "text": "Tam sowa założy gniazdo, złoży jaja, wysiedzi je i zgromadzi pod swoim cieniem; tam też zbiorą się sępy, jeden przy drugim.",
+      "text": "Tam sowa założy gniazdo, złoży jaja, wysiedzi je i zgromadzi w swoim cieniu; tam też zbiorą się sępy, jedna przy drugiej.",
       "sourceRefs": [
         "orig.ISA.34.15"
       ]
@@ -154,7 +174,7 @@
     {
       "id": "ISA.34.16",
       "number": 16,
-      "text": "Szukajcie w księdze PANA i czytajcie: żadne z nich nie zbraknie, jedno drugiego nie ominie, bo Jego usta tak rozkazały, a Jego Duch je zgromadził.",
+      "text": "Szukajcie w księdze PANA i czytajcie: żadna z nich nie zbraknie, jedna drugiej nie ominie, bo moje usta rozkazały, a Jego Duch je zgromadził.",
       "sourceRefs": [
         "orig.ISA.34.16"
       ]
@@ -162,7 +182,7 @@
     {
       "id": "ISA.34.17",
       "number": 17,
-      "text": "On rzucił dla nich los, a Jego ręka podzieliła im ją sznurem; na wieki ją odziedziczą, z pokolenia na pokolenie będą w niej mieszkać.",
+      "text": "I On rzucił dla nich los, a Jego ręka podzieliła ją im sznurem; na wieki ją odziedziczą, z pokolenia na pokolenie będą w niej mieszkać.",
       "sourceRefs": [
         "orig.ISA.34.17"
       ]
@@ -172,101 +192,101 @@
     {
       "id": "orig.ISA.34.1",
       "verseNumber": 1,
-      "text": "קִרְבוּ גוֹיִם לִשְׁמֹעַ וּלְאֻמִּים הַקְשִׁיבוּ תִּשְׁמַע הָאָרֶץ וּמְלֹאָהּ תֵּבֵל וְכָל ־ צֶאֱצָאֶֽיהָ ׃ qirəbw gwōyim lišəmō‘a wlə’umiym haqəšiybw tišəma‘ hā’āreṣ wməlō’āh tēbēl wəkāl - ṣe’ĕṣā’eyhā . Lematy: קִרְבוּ (7126); גוֹיִם (1471 a); לִשְׁמֹעַ (8085); וּלְאֻמִּים (3816); הַקְשִׁיבוּ (7181); תִּשְׁמַע (8085); הָאָרֶץ (776); וּמְלֹאָהּ (4393); תֵּבֵל (8398); וְכָל (3605); צֶאֱצָאֶֽיהָ (6631)."
+      "text": "קִרְב֤וּ גוֹיִם֙ לִשְׁמֹ֔עַ וּלְאֻמִּ֖ים הַקְשִׁ֑יבוּ תִּשְׁמַ֤ע הָאָ֨רֶץ֙ וּמְלֹאָ֔הּ תֵּבֵ֖ל וְכָל־צֶאֱצָאֶֽיהָ ׃ Lematy: קִרְב֤וּ (7126; HVqv2mp); גוֹיִם֙ (1471 a; HNcmpa); לִשְׁמֹ֔עַ (l/8085; HR/Vqc); וּלְאֻמִּ֖ים (c/3816; HC/Ncmpa); הַקְשִׁ֑יבוּ (7181; HVhv2mp); תִּשְׁמַ֤ע (8085; HVqi3fs); הָאָ֨רֶץ֙ (d/776; HTd/Ncbsa); וּמְלֹאָ֔הּ (c/4393; HC/Ncmsc/Sp3fs); תֵּבֵ֖ל (8398; HNcfsa); וְכָל (c/3605; HC/Ncmsc); צֶאֱצָאֶֽיהָ (6631; HNcmpc/Sp3fs)."
     },
     {
       "id": "orig.ISA.34.2",
       "verseNumber": 2,
-      "text": "כִּי קֶצֶף לַֽיהוָה עַל ־ כָּל ־ הַגּוֹיִם וְחֵמָה עַל ־ כָּל ־ צְבָאָם הֶחֱרִימָם נְתָנָם לַטָּֽבַח ׃ kiy qeṣep layhwāh ‘al - kāl - hagwōyim wəḥēmāh ‘al - kāl - ṣəbā’ām heḥĕriymām nətānām laṭābaḥ . Lematy: כִּי (3588 a); קֶצֶף (7110 a); לַֽיהוָה (3068); עַל (5921 a); כָּל (3605); הַגּוֹיִם (1471 a); וְחֵמָה (2534); עַל (5921 a); כָּל (3605); צְבָאָם (6635 a); הֶחֱרִימָם (2763 a); נְתָנָם (5414); לַטָּֽבַח (2874)."
+      "text": "כִּ֣י קֶ֤צֶף לַֽיהוָה֙ עַל־כָּל־הַגּוֹיִ֔ם וְחֵמָ֖ה עַל־כָּל־צְבָאָ֑ם הֶחֱרִימָ֖ם נְתָנָ֥ם לַטָּֽבַח ׃ Lematy: כִּ֣י (3588 a; HC); קֶ֤צֶף (7110 a; HNcmsa); לַֽיהוָה֙ (l/3068; HR/Np); עַל (5921 a; HR); כָּל (3605; HNcmsc); הַגּוֹיִ֔ם (d/1471 a; HTd/Ncmpa); וְחֵמָ֖ה (c/2534; HC/Ncfsa); עַל (5921 a; HR); כָּל (3605; HNcmsc); צְבָאָ֑ם (6635 a; HNcbsc/Sp3mp); הֶחֱרִימָ֖ם (2763 a; HVhp3ms/Sp3mp); נְתָנָ֥ם (5414; HVqp3ms/Sp3mp); לַטָּֽבַח (l/2874; HRd/Ncmsa)."
     },
     {
       "id": "orig.ISA.34.3",
       "verseNumber": 3,
-      "text": "וְחַלְלֵיהֶם יֻשְׁלָכוּ וּפִגְרֵיהֶם יַעֲלֶה בָאְשָׁם וְנָמַסּוּ הָרִים מִדָּמָֽם ׃ wəḥaləlēyhem yušəlākw wpigərēyhem ya‘ăleh bā’əšām wənāmasw hāriym midāmām . Lematy: וְחַלְלֵיהֶם (2491 a); יֻשְׁלָכוּ (7993); וּפִגְרֵיהֶם (6297); יַעֲלֶה (5927); בָאְשָׁם (889); וְנָמַסּוּ (4549); הָרִים (2022); מִדָּמָֽם (1818)."
+      "text": "וְחַלְלֵיהֶ֣ם יֻשְׁלָ֔כוּ וּפִגְרֵיהֶ֖ם יַעֲלֶ֣ה בָאְשָׁ֑ם וְנָמַ֥סּוּ הָרִ֖ים מִדָּמָֽם ׃ Lematy: וְחַלְלֵיהֶ֣ם (c/2491 a; HC/Aampc/Sp3mp); יֻשְׁלָ֔כוּ (7993; HVHi3mp); וּפִגְרֵיהֶ֖ם (c/6297; HC/Ncmpc/Sp3mp); יַעֲלֶ֣ה (5927; HVqi3ms); בָאְשָׁ֑ם (889; HNcmsc/Sp3mp); וְנָמַ֥סּוּ (c/4549; HC/VNq3cp); הָרִ֖ים (2022; HNcmpa); מִדָּמָֽם (m/1818; HR/Ncmsc/Sp3mp)."
     },
     {
       "id": "orig.ISA.34.4",
       "verseNumber": 4,
-      "text": "וְנָמַקּוּ כָּל ־ צְבָא הַשָּׁמַיִם וְנָגֹלּוּ כַסֵּפֶר הַשָּׁמָיִם וְכָל ־ צְבָאָם יִבּוֹל כִּנְבֹל עָלֶה מִגֶּפֶן וּכְנֹבֶלֶת מִתְּאֵנָֽה ׃ wənāmaqw kāl - ṣəbā’ hašāmayim wənāgōlw kasēper hašāmāyim wəkāl - ṣəbā’ām yibwōl kinəbōl ‘āleh migepen wkənōbelet mitə’ēnāh . Lematy: וְנָמַקּוּ (4743); כָּל (3605); צְבָא (6635 a); הַשָּׁמַיִם (8064); וְנָגֹלּוּ (1556); כַסֵּפֶר (5612 a); הַשָּׁמָיִם (8064); וְכָל (3605); צְבָאָם (6635 a); יִבּוֹל (5034 b); כִּנְבֹל (5034 b); עָלֶה (5929); מִגֶּפֶן (1612); וּכְנֹבֶלֶת (k/5034 b); מִתְּאֵנָֽה (8384)."
+      "text": "וְנָמַ֨קּוּ֙ כָּל־צְבָ֣א הַשָּׁמַ֔יִם וְנָגֹ֥לּוּ כַסֵּ֖פֶר הַשָּׁמָ֑יִם וְכָל־צְבָאָ֣ם יִבּ֔וֹל כִּנְבֹ֤ל עָלֶה֙ מִגֶּ֔פֶן וּכְנֹבֶ֖לֶת מִתְּאֵנָֽה ׃ Lematy: וְנָמַ֨קּוּ֙ (c/4743; HC/VNq3cp); כָּל (3605; HNcmsc); צְבָ֣א (6635 a; HNcbsc); הַשָּׁמַ֔יִם (d/8064; HTd/Ncmpa); וְנָגֹ֥לּוּ (c/1556; HC/VNq3cp); כַסֵּ֖פֶר (k/5612 a; HRd/Ncmsa); הַשָּׁמָ֑יִם (d/8064; HTd/Ncmpa); וְכָל (c/3605; HC/Ncmsc); צְבָאָ֣ם (6635 a; HNcbsc/Sp3mp); יִבּ֔וֹל (5034 b; HVqi3ms); כִּנְבֹ֤ל (k/5034 b; HR/Vqc); עָלֶה֙ (5929; HNcmsa); מִגֶּ֔פֶן (m/1612; HR/Ncbsa); וּכְנֹבֶ֖לֶת (c/k/5034 b; HC/R/Vqrfsa); מִתְּאֵנָֽה (m/8384; HR/Ncfsa)."
     },
     {
       "id": "orig.ISA.34.5",
       "verseNumber": 5,
-      "text": "כִּֽי ־ רִוְּתָה בַשָּׁמַיִם חַרְבִּי הִנֵּה עַל ־ אֱדוֹם תֵּרֵד וְעַל ־ עַם חֶרְמִי לְמִשְׁפָּֽט ׃ kiy - riwətāh bašāmayim ḥarəbiy hinēh ‘al - ’ĕdwōm tērēd wə‘al - ‘am ḥerəmiy ləmišəpāṭ . Lematy: כִּֽי (3588 a); רִוְּתָה (7301); בַשָּׁמַיִם (8064); חַרְבִּי (2719); הִנֵּה (2009); עַל (5921 a); אֱדוֹם (123); תֵּרֵד (3381); וְעַל (5921 a); עַם (5971 a); חֶרְמִי (2764 a); לְמִשְׁפָּֽט (4941)."
+      "text": "כִּֽי־רִוְּתָ֥ה בַשָּׁמַ֖יִם חַרְבִּ֑י הִנֵּה֙ עַל־אֱד֣וֹם תֵּרֵ֔ד וְעַל־עַ֥ם חֶרְמִ֖י לְמִשְׁפָּֽט ׃ Lematy: כִּֽי (3588 a; HC); רִוְּתָ֥ה (7301; HVpp3fs); בַשָּׁמַ֖יִם (b/8064; HRd/Ncmda); חַרְבִּ֑י (2719; HNcfsc/Sp1cs); הִנֵּה֙ (2009; HTm); עַל (5921 a; HR); אֱד֣וֹם (123; HNp); תֵּרֵ֔ד (3381; HVqi3fs); וְעַל (c/5921 a; HC/R); עַ֥ם (5971 a; HNcmsc); חֶרְמִ֖י (2764 a; HNcmsc/Sp1cs); לְמִשְׁפָּֽט (l/4941; HR/Ncmsa)."
     },
     {
       "id": "orig.ISA.34.6",
       "verseNumber": 6,
-      "text": "חֶרֶב לַיהוָה מָלְאָה דָם הֻדַּשְׁנָה מֵחֵלֶב מִדַּם כָּרִים וְעַתּוּדִים מֵחֵלֶב כִּלְיוֹת אֵילִים כִּי זֶבַח לַֽיהוָה בְּבָצְרָה וְטֶבַח גָּדוֹל בְּאֶרֶץ אֱדֽוֹם ׃ ḥereb layhwāh mālə’āh dām hudašənāh mēḥēleb midam kāriym wə‘atwdiym mēḥēleb kiləywōt ’ēyliym kiy zebaḥ layhwāh bəbāṣərāh wəṭebaḥ gādwōl bə’ereṣ ’ĕdwōm . Lematy: חֶרֶב (2719); לַיהוָה (3068); מָלְאָה (4390); דָם (1818); הֻדַּשְׁנָה (1878); מֵחֵלֶב (2459); מִדַּם (1818); כָּרִים (3733 c); וְעַתּוּדִים (6260); מֵחֵלֶב (2459); כִּלְיוֹת (3629); אֵילִים (352 a); כִּי (3588 a); זֶבַח (2077); לַֽיהוָה (3068); בְּבָצְרָה (1224); וְטֶבַח (2874); גָּדוֹל (1419 a); בְּאֶרֶץ (776); אֱדֽוֹם (123)."
+      "text": "חֶ֣רֶב לַיהוָ֞ה מָלְאָ֥ה דָם֙ הֻדַּ֣שְׁנָה מֵחֵ֔לֶב מִדַּ֤ם כָּרִים֙ וְעַתּוּדִ֔ים מֵחֵ֖לֶב כִּלְי֣וֹת אֵילִ֑ים כִּ֣י זֶ֤בַח לַֽיהוָה֙ בְּבָצְרָ֔ה וְטֶ֥בַח גָּד֖וֹל בְּאֶ֥רֶץ אֱדֽוֹם ׃ Lematy: חֶ֣רֶב (2719; HNcfsa); לַיהוָ֞ה (l/3068; HR/Np); מָלְאָ֥ה (4390; HVqp3fs); דָם֙ (1818; HNcmsa); הֻדַּ֣שְׁנָה (1878; HVup3fs); מֵחֵ֔לֶב (m/2459; HR/Ncmsa); מִדַּ֤ם (m/1818; HR/Ncmsc); כָּרִים֙ (3733 c; HNcmpa); וְעַתּוּדִ֔ים (c/6260; HC/Ncmpa); מֵחֵ֖לֶב (m/2459; HR/Ncmsc); כִּלְי֣וֹת (3629; HNcfpc); אֵילִ֑ים (352 a; HNcmpa); כִּ֣י (3588 a; HC); זֶ֤בַח (2077; HNcmsa); לַֽיהוָה֙ (l/3068; HR/Np); בְּבָצְרָ֔ה (b/1224; HR/Np); וְטֶ֥בַח (c/2874; HC/Ncmsa); גָּד֖וֹל (1419 a; HAamsa); בְּאֶ֥רֶץ (b/776; HR/Ncbsc); אֱדֽוֹם (123; HNp)."
     },
     {
       "id": "orig.ISA.34.7",
       "verseNumber": 7,
-      "text": "וְיָרְדוּ רְאֵמִים עִמָּם וּפָרִים עִם ־ אַבִּירִים וְרִוְּתָה אַרְצָם מִדָּם וַעֲפָרָם מֵחֵלֶב יְדֻשָּֽׁן ׃ wəyārədw rə’ēmiym ‘imām wpāriym ‘im - ’abiyriym wəriwətāh ’arəṣām midām wa‘ăpārām mēḥēleb yədušān . Lematy: וְיָרְדוּ (3381); רְאֵמִים (7214); עִמָּם (5973 a); וּפָרִים (6499); עִם (5973 a); אַבִּירִים (47); וְרִוְּתָה (7301); אַרְצָם (776); מִדָּם (1818); וַעֲפָרָם (6083); מֵחֵלֶב (2459); יְדֻשָּֽׁן (1878)."
+      "text": "וְיָרְד֤וּ רְאֵמִים֙ עִמָּ֔ם וּפָרִ֖ים עִם־אַבִּירִ֑ים וְרִוְּתָ֤ה אַרְצָם֙ מִדָּ֔ם וַעֲפָרָ֖ם מֵחֵ֥לֶב יְדֻשָּֽׁן ׃ Lematy: וְיָרְד֤וּ (c/3381; HC/Vqq3cp); רְאֵמִים֙ (7214; HNcmpa); עִמָּ֔ם (5973 a; HR/Sp3mp); וּפָרִ֖ים (c/6499; HC/Ncmpa); עִם (5973 a; HR); אַבִּירִ֑ים (47; HAampa); וְרִוְּתָ֤ה (c/7301; HC/Vpq3fs); אַרְצָם֙ (776; HNcbsc/Sp3mp); מִדָּ֔ם (m/1818; HR/Ncmsa); וַעֲפָרָ֖ם (c/6083; HC/Ncmsc/Sp3mp); מֵחֵ֥לֶב (m/2459; HR/Ncmsa); יְדֻשָּֽׁן (1878; HVPi3ms)."
     },
     {
       "id": "orig.ISA.34.8",
       "verseNumber": 8,
-      "text": "כִּי יוֹם נָקָם לַֽיהוָה שְׁנַת שִׁלּוּמִים לְרִיב צִיּֽוֹן ׃ kiy ywōm nāqām layhwāh šənat šilwmiym ləriyb ṣiywōn . Lematy: כִּי (3588 a); יוֹם (3117); נָקָם (5359); לַֽיהוָה (3068); שְׁנַת (8141); שִׁלּוּמִים (7966); לְרִיב (7379); צִיּֽוֹן (6726)."
+      "text": "כִּ֛י י֥וֹם נָקָ֖ם לַֽיהוָ֑ה שְׁנַ֥ת שִׁלּוּמִ֖ים לְרִ֥יב צִיּֽוֹן ׃ Lematy: כִּ֛י (3588 a; HC); י֥וֹם (3117; HNcmsc); נָקָ֖ם (5359; HNcmsa); לַֽיהוָ֑ה (l/3068; HR/Np); שְׁנַ֥ת (8141; HNcfsc); שִׁלּוּמִ֖ים (7966; HNcmpa); לְרִ֥יב (l/7379; HR/Ncbsc); צִיּֽוֹן (6726; HNp)."
     },
     {
       "id": "orig.ISA.34.9",
       "verseNumber": 9,
-      "text": "וְנֶהֶפְכוּ נְחָלֶיהָ לְזֶפֶת וַעֲפָרָהּ לְגָפְרִית וְהָיְתָה אַרְצָהּ לְזֶפֶת בֹּעֵרָֽה ׃ wənehepəkw nəḥāleyhā ləzepet wa‘ăpārāh ləgāpəriyt wəhāyətāh ’arəṣāh ləzepet bō‘ērāh . Lematy: וְנֶהֶפְכוּ (2015); נְחָלֶיהָ (5158 a); לְזֶפֶת (2203); וַעֲפָרָהּ (6083); לְגָפְרִית (1614); וְהָיְתָה (1961); אַרְצָהּ (776); לְזֶפֶת (2203); בֹּעֵרָֽה (1197 a)."
+      "text": "וְנֶהֶפְכ֤וּ נְחָלֶ֨יהָ֙ לְזֶ֔פֶת וַעֲפָרָ֖הּ לְגָפְרִ֑ית וְהָיְתָ֣ה אַרְצָ֔הּ לְזֶ֖פֶת בֹּעֵרָֽה ׃ Lematy: וְנֶהֶפְכ֤וּ (c/2015; HC/VNq3cp); נְחָלֶ֨יהָ֙ (5158 a; HNcmpc/Sp3fs); לְזֶ֔פֶת (l/2203; HR/Ncfsa); וַעֲפָרָ֖הּ (c/6083; HC/Ncmsc/Sp3fs); לְגָפְרִ֑ית (l/1614; HR/Ncfsa); וְהָיְתָ֣ה (c/1961; HC/Vqq3fs); אַרְצָ֔הּ (776; HNcbsc/Sp3fs); לְזֶ֖פֶת (l/2203; HR/Ncfsa); בֹּעֵרָֽה (1197 a; HVqrfsa)."
     },
     {
       "id": "orig.ISA.34.10",
       "verseNumber": 10,
-      "text": "לַיְלָה וְיוֹמָם לֹא תִכְבֶּה לְעוֹלָם יַעֲלֶה עֲשָׁנָהּ מִדּוֹר לָדוֹר תֶּחֱרָב לְנֵצַח נְצָחִים אֵין עֹבֵר בָּֽהּ ׃ layəlāh wəywōmām lō’ tikəbeh lə‘wōlām ya‘ăleh ‘ăšānāh midwōr lādwōr teḥĕrāb lənēṣaḥ nəṣāḥiym ’ēyn ‘ōbēr bāh . Lematy: לַיְלָה (3915); וְיוֹמָם (3119); לֹא (3808); תִכְבֶּה (3518); לְעוֹלָם (5769); יַעֲלֶה (5927); עֲשָׁנָהּ (6227); מִדּוֹר (1755); לָדוֹר (1755); תֶּחֱרָב (2717 b); לְנֵצַח (5331); נְצָחִים (5331); אֵין (369); עֹבֵר (5674 a); בָּֽהּ (b)."
+      "text": "לַ֤יְלָה וְיוֹמָם֙ לֹ֣א תִכְבֶּ֔ה לְעוֹלָ֖ם יַעֲלֶ֣ה עֲשָׁנָ֑הּ מִדּ֤וֹר לָדוֹר֙ תֶּחֱרָ֔ב לְנֵ֣צַח נְצָחִ֔ים אֵ֥ין עֹבֵ֖ר בָּֽהּ ׃ Lematy: לַ֤יְלָה (3915; HNcmsa); וְיוֹמָם֙ (c/3119; HC/D); לֹ֣א (3808; HTn); תִכְבֶּ֔ה (3518; HVqi3fs); לְעוֹלָ֖ם (l/5769; HR/Ncmsa); יַעֲלֶ֣ה (5927; HVqi3ms); עֲשָׁנָ֑הּ (6227; HNcmsc/Sp3fs); מִדּ֤וֹר (m/1755; HR/Ncmsa); לָדוֹר֙ (l/1755; HR/Ncmsa); תֶּחֱרָ֔ב (2717 b; HVqi3fs); לְנֵ֣צַח (l/5331; HR/Ncmsc); נְצָחִ֔ים (5331; HNcmpa); אֵ֥ין (369; HTn); עֹבֵ֖ר (5674 a; HVqrmsa); בָּֽהּ (b; HR/Sp3fs)."
     },
     {
       "id": "orig.ISA.34.11",
       "verseNumber": 11,
-      "text": "וִירֵשׁוּהָ קָאַת וְקִפּוֹד וְיַנְשׁוֹף וְעֹרֵב יִשְׁכְּנוּ ־ בָהּ וְנָטָה עָלֶיהָ קַֽו ־ תֹהוּ וְאַבְנֵי ־ בֹֽהוּ ׃ wiyrēšwhā qā’at wəqipwōd wəyanəšwōp wə‘ōrēb yišəkənw - bāh wənāṭāh ‘āleyhā qaw - tōhw wə’abənēy - bōhw . Lematy: וִירֵשׁוּהָ (3423); קָאַת (6893); וְקִפּוֹד (7090); וְיַנְשׁוֹף (3244); וְעֹרֵב (6158); יִשְׁכְּנוּ (7931); בָהּ (b); וְנָטָה (5186); עָלֶיהָ (5921 a); קַֽו (6957 b); תֹהוּ (8414); וְאַבְנֵי (68); בֹֽהוּ (922)."
+      "text": "וִירֵשׁ֨וּהָ֙ קָאַ֣ת וְקִפּ֔וֹד וְיַנְשׁ֥וֹף וְעֹרֵ֖ב יִשְׁכְּנוּ־בָ֑הּ וְנָטָ֥ה עָלֶ֛יהָ קַֽו־תֹ֖הוּ וְאַבְנֵי־בֹֽהוּ ׃ Lematy: וִירֵשׁ֨וּהָ֙ (c/3423; HC/Vqq3cp/Sp3fs); קָאַ֣ת (6893; HNcfsa); וְקִפּ֔וֹד (c/7090; HC/Ncmsa); וְיַנְשׁ֥וֹף (c/3244; HC/Ncmsa); וְעֹרֵ֖ב (c/6158; HC/Ncmsa); יִשְׁכְּנוּ (7931; HVqi3mp); בָ֑הּ (b; HR/Sp3fs); וְנָטָ֥ה (c/5186; HC/Vqq3ms); עָלֶ֛יהָ (5921 a; HR/Sp3fs); קַֽו (6957 b; HNcmsc); תֹ֖הוּ (8414; HNcmsa); וְאַבְנֵי (c/68; HC/Ncfpc); בֹֽהוּ (922; HNcmsa)."
     },
     {
       "id": "orig.ISA.34.12",
       "verseNumber": 12,
-      "text": "חֹרֶיהָ וְאֵֽין ־ שָׁם מְלוּכָה יִקְרָאוּ וְכָל ־ שָׂרֶיהָ יִהְיוּ אָֽפֶס ׃ ḥōreyhā wə’ēyn - šām məlwkāh yiqərā’w wəkāl - šāreyhā yihəyw ’āpes . Lematy: חֹרֶיהָ (2715); וְאֵֽין (369); שָׁם (8033); מְלוּכָה (4410); יִקְרָאוּ (7121); וְכָל (3605); שָׂרֶיהָ (8269); יִהְיוּ (1961); אָֽפֶס (657 a)."
+      "text": "חֹרֶ֥יהָ וְאֵֽין־שָׁ֖ם מְלוּכָ֣ה יִקְרָ֑אוּ וְכָל־שָׂרֶ֖יהָ יִ֥הְיוּ אָֽפֶס ׃ Lematy: חֹרֶ֥יהָ (2715; HNcmpc/Sp3fs); וְאֵֽין (c/369; HC/Tn); שָׁ֖ם (8033; HD); מְלוּכָ֣ה (4410; HNcfsa); יִקְרָ֑אוּ (7121; HVqi3mp); וְכָל (c/3605; HC/Ncmsc); שָׂרֶ֖יהָ (8269; HNcmpc/Sp3fs); יִ֥הְיוּ (1961; HVqi3mp); אָֽפֶס (657 a; HNcmsa)."
     },
     {
       "id": "orig.ISA.34.13",
       "verseNumber": 13,
-      "text": "וְעָלְתָה אַרְמְנֹתֶיהָ סִירִים קִמּוֹשׂ וָחוֹחַ בְּמִבְצָרֶיהָ וְהָיְתָה נְוֵה תַנִּים חָצִיר לִבְנוֹת יַעֲנָֽה ׃ wə‘ālətāh ’arəmənōteyhā siyriym qimwōš wāḥwōḥa bəmibəṣāreyhā wəhāyətāh nəwēh taniym ḥāṣiyr libənwōt ya‘ănāh . Lematy: וְעָלְתָה (5927); אַרְמְנֹתֶיהָ (759); סִירִים (5518 b); קִמּוֹשׂ (7057); וָחוֹחַ (2336); בְּמִבְצָרֶיהָ (4013); וְהָיְתָה (1961); נְוֵה (5116 a); תַנִּים (8577 a); חָצִיר (2681); לִבְנוֹת (1323); יַעֲנָֽה (3284)."
+      "text": "וְעָלְתָ֤ה אַרְמְנֹתֶ֨יהָ֙ סִירִ֔ים קִמּ֥וֹשׂ וָח֖וֹחַ בְּמִבְצָרֶ֑יהָ וְהָיְתָה֙ נְוֵ֣ה תַנִּ֔ים חָצִ֖יר לִבְנ֥וֹת יַעֲנָֽה ׃ Lematy: וְעָלְתָ֤ה (c/5927; HC/Vqq3fs); אַרְמְנֹתֶ֨יהָ֙ (759; HNcmpc/Sp3fs); סִירִ֔ים (5518 b; HNcfpa); קִמּ֥וֹשׂ (7057; HNcmsa); וָח֖וֹחַ (c/2336; HC/Ncmsa); בְּמִבְצָרֶ֑יהָ (b/4013; HR/Ncmpc/Sp3fs); וְהָיְתָה֙ (c/1961; HC/Vqq3fs); נְוֵ֣ה (5116 a; HNcbsc); תַנִּ֔ים (8577 a; HNcmpa); חָצִ֖יר (2681; HNcmsa); לִבְנ֥וֹת (l/1323; HR/Ncfpc); יַעֲנָֽה (3284; HNcfsa)."
     },
     {
       "id": "orig.ISA.34.14",
       "verseNumber": 14,
-      "text": "וּפָגְשׁוּ צִיִּים אֶת ־ אִיִּים וְשָׂעִיר עַל ־ רֵעֵהוּ יִקְרָא אַךְ ־ שָׁם הִרְגִּיעָה לִּילִית וּמָצְאָה לָהּ מָנֽוֹחַ ׃ wpāgəšw ṣiyiym ’et - ’iyiym wəšā‘iyr ‘al - rē‘ēhw yiqərā’ ’akə - šām hirəgiy‘āh liyliyt wmāṣə’āh lāh mānwōḥa . Lematy: וּפָגְשׁוּ (6298); צִיִּים (6728); אֶת (853); אִיִּים (338); וְשָׂעִיר (8163 c); עַל (5921 a); רֵעֵהוּ (7453); יִקְרָא (7121); אַךְ (389); שָׁם (8033); הִרְגִּיעָה (7280 b); לִּילִית (3917); וּמָצְאָה (4672); לָהּ (l); מָנֽוֹחַ (4494)."
+      "text": "וּפָגְשׁ֤וּ צִיִּים֙ אֶת־אִיִּ֔ים וְשָׂעִ֖יר עַל־רֵעֵ֣הוּ יִקְרָ֑א אַךְ־שָׁם֙ הִרְגִּ֣יעָה לִּילִ֔ית וּמָצְאָ֥ה לָ֖הּ מָנֽוֹחַ ׃ Lematy: וּפָגְשׁ֤וּ (c/6298; HC/Vqq3cp); צִיִּים֙ (6728; HNcmpa); אֶת (853; HTo); אִיִּ֔ים (338; HNcmpa); וְשָׂעִ֖יר (c/8163 c; HC/Ncmsa); עַל (5921 a; HR); רֵעֵ֣הוּ (7453; HNcmsc/Sp3ms); יִקְרָ֑א (7121; HVqi3ms); אַךְ (389; HTa); שָׁם֙ (8033; HD); הִרְגִּ֣יעָה (7280 b; HVhp3fs); לִּילִ֔ית (3917; HNcfsa); וּמָצְאָ֥ה (c/4672; HC/Vqq3fs); לָ֖הּ (l; HR/Sp3fs); מָנֽוֹחַ (4494; HNcbsa)."
     },
     {
       "id": "orig.ISA.34.15",
       "verseNumber": 15,
-      "text": "שָׁמָּה קִנְּנָה קִפּוֹז וַתְּמַלֵּט וּבָקְעָה וְדָגְרָה בְצִלָּהּ אַךְ ־ שָׁם נִקְבְּצוּ דַיּוֹת אִשָּׁה רְעוּתָֽהּ ׃ šāmāh qinənāh qipwōz watəmalēṭ wbāqə‘āh wədāgərāh bəṣilāh ’akə - šām niqəbəṣw daywōt ’išāh rə‘wtāh . Lematy: שָׁמָּה (8033); קִנְּנָה (7077); קִפּוֹז (7091); וַתְּמַלֵּט (4422); וּבָקְעָה (1234); וְדָגְרָה (1716); בְצִלָּהּ (6738); אַךְ (389); שָׁם (8033); נִקְבְּצוּ (6908); דַיּוֹת (1772); אִשָּׁה (802); רְעוּתָֽהּ (7468)."
+      "text": "שָׁ֣מָּה קִנְּנָ֤ה קִפּוֹז֙ וַתְּמַלֵּ֔ט וּבָקְעָ֖ה וְדָגְרָ֣ה בְצִלָּ֑הּ אַךְ־שָׁ֛ם נִקְבְּצ֥וּ דַיּ֖וֹת אִשָּׁ֥ה רְעוּתָֽהּ ׃ Lematy: שָׁ֣מָּה (8033; HD/Sd); קִנְּנָ֤ה (7077; HVpp3fs); קִפּוֹז֙ (7091; HNcfsa); וַתְּמַלֵּ֔ט (c/4422; HC/Vpw3fs); וּבָקְעָ֖ה (c/1234; HC/Vqq3fs); וְדָגְרָ֣ה (c/1716; HC/Vqq3fs); בְצִלָּ֑הּ (b/6738; HR/Ncmsc/Sp3fs); אַךְ (389; HTa); שָׁ֛ם (8033; HD); נִקְבְּצ֥וּ (6908; HVNp3cp); דַיּ֖וֹת (1772; HNcfpa); אִשָּׁ֥ה (802; HNcfsa); רְעוּתָֽהּ (7468; HNcfsc/Sp3fs)."
     },
     {
       "id": "orig.ISA.34.16",
       "verseNumber": 16,
-      "text": "דִּרְשׁוּ מֵֽעַל ־ סֵפֶר יְהוָה וּֽקְרָאוּ אַחַת מֵהֵנָּה לֹא נֶעְדָּרָה אִשָּׁה רְעוּתָהּ לֹא פָקָדוּ כִּֽי ־ פִי הוּא צִוָּה וְרוּחוֹ הוּא קִבְּצָֽן ׃ dirəšw mē‘al - sēper yəhwāh wqərā’w ’aḥat mēhēnāh lō’ ne‘ədārāh ’išāh rə‘wtāh lō’ pāqādw kiy - piy hw’ ṣiwāh wərwḥwō hw’ qibəṣān . Lematy: דִּרְשׁוּ (1875); מֵֽעַל (5921 a); סֵפֶר (5612 a); יְהוָה (3068); וּֽקְרָאוּ (7121); אַחַת (259); מֵהֵנָּה (2007); לֹא (3808); נֶעְדָּרָה (5737 c); אִשָּׁה (802); רְעוּתָהּ (7468); לֹא (3808); פָקָדוּ (6485 a); כִּֽי (3588 a); פִי (6310); הוּא (1931); צִוָּה (6680); וְרוּחוֹ (7307); הוּא (1931); קִבְּצָֽן (6908)."
+      "text": "דִּרְשׁ֨וּ מֵֽעַל־סֵ֤פֶר יְהוָה֙ וּֽקְרָ֔אוּ אַחַ֤ת מֵהֵ֨נָּה֙ לֹ֣א נֶעְדָּ֔רָה אִשָּׁ֥ה רְעוּתָ֖הּ לֹ֣א פָקָ֑דוּ כִּֽי־פִי֙ ה֣וּא צִוָּ֔ה וְרוּח֖וֹ ה֥וּא קִבְּצָֽן ׃ Lematy: דִּרְשׁ֨וּ (1875; HVqv2mp); מֵֽעַל (m/5921 a; HR/R); סֵ֤פֶר (5612 a; HNcmsc); יְהוָה֙ (3068; HNp); וּֽקְרָ֔אוּ (c/7121; HC/Vqv2mp); אַחַ֤ת (259; HAcfsa); מֵהֵ֨נָּה֙ (m/2007; HR/Pp3fp); לֹ֣א (3808; HTn); נֶעְדָּ֔רָה (5737 c; HVNp3fs); אִשָּׁ֥ה (802; HNcfsa); רְעוּתָ֖הּ (7468; HNcfsc/Sp3fs); לֹ֣א (3808; HTn); פָקָ֑דוּ (6485 a; HVqp3cp); כִּֽי (3588 a; HC); פִי֙ (6310; HNcmsc/Sp1cs); ה֣וּא (1931; HPp3ms); צִוָּ֔ה (6680; HVpp3ms); וְרוּח֖וֹ (c/7307; HC/Ncbsc/Sp3ms); ה֥וּא (1931; HPp3ms); קִבְּצָֽן (6908; HVpp3ms/Sn)."
     },
     {
       "id": "orig.ISA.34.17",
       "verseNumber": 17,
-      "text": "וְהֽוּא ־ הִפִּיל לָהֶן גּוֹרָל וְיָדוֹ חִלְּקַתָּה לָהֶם בַּקָּו עַד ־ עוֹלָם יִֽירָשׁוּהָ לְדוֹר וָדוֹר יִשְׁכְּנוּ ־ בָֽהּ ׃ wəhw’ - hipiyl lāhen gwōrāl wəyādwō ḥiləqatāh lāhem baqāw ‘ad - ‘wōlām yiyrāšwhā lədwōr wādwōr yišəkənw - bāh . Lematy: וְהֽוּא (1931); הִפִּיל (5307); לָהֶן (l); גּוֹרָל (1486); וְיָדוֹ (3027); חִלְּקַתָּה (2505 a); לָהֶם (l); בַּקָּו (6957 b); עַד (5704); עוֹלָם (5769); יִֽירָשׁוּהָ (3423); לְדוֹר (1755); וָדוֹר (1755); יִשְׁכְּנוּ (7931); בָֽהּ (b)."
+      "text": "וְהֽוּא־הִפִּ֤יל לָהֶן֙ גּוֹרָ֔ל וְיָד֛וֹ חִלְּקַ֥תָּה לָהֶ֖ם בַּקָּ֑ו עַד־עוֹלָם֙ יִֽירָשׁ֔וּהָ לְד֥וֹר וָד֖וֹר יִשְׁכְּנוּ־בָֽהּ ׃ ס Lematy: וְהֽוּא (c/1931; HC/Pp3ms); הִפִּ֤יל (5307; HVhp3ms); לָהֶן֙ (l; HR/Sp3fp); גּוֹרָ֔ל (1486; HNcmsa); וְיָד֛וֹ (c/3027; HC/Ncbsc/Sp3ms); חִלְּקַ֥תָּה (2505 a; HVpp3fs/Sp3fs); לָהֶ֖ם (l; HR/Sp3mp); בַּקָּ֑ו (b/6957 b; HRd/Ncmsa); עַד (5704; HR); עוֹלָם֙ (5769; HNcmsa); יִֽירָשׁ֔וּהָ (3423; HVqi3mp/Sp3fs); לְד֥וֹר (l/1755; HR/Ncmsa); וָד֖וֹר (c/1755; HC/Ncmsa); יִשְׁכְּנוּ (7931; HVqi3mp); בָֽהּ (b; HR/Sp3fs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.34.1",
+      "id": "study.ISA.34",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: wezwanie narodów i ziemi → gniew na narody → niebiosa zwinięte jak zwój → miecz na Edom → ofiara w Bosrze → dzień pomsty, rok odpłaty → smoła i siarka → pustynia zwierząt → księga PANA → los i sznur podziału. Język ofiarniczy (wersety szósty i siódmy) zachowany bez łagodzenia: sąd opisany jako ofiara i rzeź. Przekład nie dopisuje komentarza teologicznego do tekstu. תֹהוּ וָבֹהוּ (werset jedenasty: „sznur pustki i kamienie bezładu”) — to samo słownictwo co w opisie ziemi przed uporządkowaniem w Księdze Rodzaju; sąd cofa ziemię Edomu do bezładu. Nazwy zwierząt (wersety jedenasty–piętnasty) są niepewne w szczegółach; oddane tradycyjnie i oznaczone kartą, bez udawania pewności zoologicznej. „Szukajcie w księdze PANA i czytajcie” — rozdział sam odsyła do zapisanego słowa jako świadka wypełnienia. Karty decyzji Nazwy zwierząt (wersety jedenasty–piętnasty: קָאַת, קִפּוֹד, יַנְשׁוֹף, לִילִית, קִפּוֹז, דַּיּוֹת). A) nazwy tradycyjne przyjęte w Przekładzie (pelikan, jeż, sowa, kruk, nocny upiór, sępy; rekomenduję, z zaznaczeniem niepewności w Głębi) czy B) transkrypcje hebrajskie z objaśnieniem? Status: YELLOW. חֹרֶיהָ וְאֵין־שָׁם מְלוּכָה יִקְרָאוּ (werset dwunasty). A) „Jej dostojnicy — nie ma tam nikogo, kogo by wołali na królestwo” (rekomenduję) czy B) „Jej dostojnicy nie ogłoszą tam królestwa” (dosłowniej wobec podmiotu)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 17; wersety Przekładu: 17; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: zbliżenie narodów i ludów, aby słuchać, ziemia i jej pełnia, świat i wszystko, co z niego wychodzi, gniew PANA na wszystkie narody i zapalczywość na całe ich wojsko, obłożenie klątwą i wydanie na rzeź, zabici wyrzuceni, smród z trupów i góry rozpływające się od krwi, całe wojsko niebios gnijące, niebiosa zwijające się jak zwój księgi i wojsko opadające jak liść z winorośli i opadający owoc z figowca, miecz upity w niebiosach zstępujący na Edom i lud klątwy na sąd, miecz PANA pełen krwi i natłuszczony tłuszczem, krwią baranków i kozłów oraz tłuszczem nerek baranów, ofiara w Bosrze i wielka rzeź w ziemi Edomu, bawoły i byczki z potężnymi, ziemia upita krwią i proch natłuszczony tłuszczem, dzień pomsty PANA i rok odpłat za spór Syjonu, potoki obrócone w smołę, proch w siarkę i ziemia smołą płonącą, ogień niegasnący nocą i dniem, dym wznoszący się na wieki, pustkowie z pokolenia na pokolenie i nikt nieprzechodzący na wieki wieków, pelikan i jeż obejmujące ziemię, sowa i kruk w niej mieszkające, sznur pustki i kamienie bezładu, dostojnicy bez nikogo wołanego na królestwo i książęta niczym, ciernie na pałacach, pokrzywa i oset w twierdzach, siedziba szakali i dziedziniec strusi, dzikie zwierzęta pustyni spotykające hieny, kozioł wołający do towarzysza i lilit znajdująca odpoczynek, sowa zakładająca gniazdo i sępy zbierające się jedna przy drugiej, szukanie w księdze PANA i czytanie, żadna niebrakująca i jedna drugiej nieomijająca, usta rozkazujące i Duch gromadzący oraz los rzucony, ręka dzieląca sznurem, dziedzictwo na wieki i mieszkanie z pokolenia na pokolenie.\n- קרבו גוים לשמע ולאמים הקשיבו תשמע הארץ ומלאה תבל וכל־צאצאיה ׃ (werset pierwszym) oddano „Zbliżcie się, narody, aby słuchać, i ludy, nastawcie ucha! Niech słucha ziemia i jej pełnia, świat i wszystko, co z niego wychodzi.” — karta decyzji.\n- כי קצף ליהוה על־כל־הגוים וחמה על־כל־צבאם החרימם נתנם לטבח ׃ (werset drugim) oddano „Bo PAN ma gniew na wszystkie narody i zapalczywość na całe ich wojsko; obłożył je klątwą, wydał je na rzeź.” — karta decyzji.\n- וחלליהם ישלכו ופגריהם יעלה באשם ונמסו הרים מדמם ׃ (werset trzecim) oddano „I ich zabici będą wyrzuceni, a z ich trupów wzniesie się ich smród; i góry rozpłyną się od ich krwi.” — karta decyzji.\n- ונמקו כל־צבא השמים ונגלו כספר השמים וכל־צבאם יבול כנבל עלה מגפן וכנבלת מתאנה ׃ (werset czwartym) oddano „I całe wojsko niebios zgnije, i niebiosa zwiną się jak zwój księgi, a całe ich wojsko opadnie, jak opada liść z winorośli i jak opadający owoc z figowca.” — karta decyzji.\n- כי־רותה בשמים חרבי הנה על־אדום תרד ועל־עם חרמי למשפט ׃ (werset piątym) oddano „Bo mój miecz upił się w niebiosach; oto zstąpi na Edom i na lud mojej klątwy, na sąd.” — karta decyzji.\n- חרב ליהוה מלאה דם הדשנה מחלב מדם כרים ועתודים מחלב כליות אילים כי זבח ליהוה בבצרה וטבח גדול בארץ אדום ׃ (werset szóstym) oddano „Miecz PANA napełnił się krwią, natłuścił się tłuszczem, krwią baranków i kozłów, tłuszczem nerek baranów; bo PAN ma ofiarę w Bosrze i wielką rzeź w ziemi Edomu.” — karta decyzji.\n- וירדו ראמים עמם ופרים עם־אבירים ורותה ארצם מדם ועפרם מחלב ידשן ׃ (werset siódmym) oddano „I zstąpią z nimi bawoły, i byczki wraz z potężnymi; i ich ziemia upije się krwią, a ich proch natłuści się tłuszczem.” — karta decyzji.\n- כי יום נקם ליהוה שנת שלומים לריב ציון ׃ (werset ósmym) oddano „Bo PAN ma dzień pomsty, rok odpłat za spór Syjonu.” — karta decyzji.\n- ונהפכו נחליה לזפת ועפרה לגפרית והיתה ארצה לזפת בערה ׃ (werset dziewiątym) oddano „I jej potoki obrócą się w smołę, a jej proch w siarkę; i jej ziemia stanie się smołą płonącą.” — karta decyzji.\n- לילה ויומם לא תכבה לעולם יעלה עשנה מדור לדור תחרב לנצח נצחים אין עבר בה ׃ (werset dziesiątym) oddano „Nocą i dniem nie zgaśnie, jej dym będzie się wznosił na wieki; z pokolenia na pokolenie będzie pustkowiem, nikt nie przejdzie przez nią na wieki wieków.” — karta decyzji.\n- וירשוה קאת וקפוד וינשוף וערב ישכנו־בה ונטה עליה קו־תהו ואבני־בהו ׃ (werset jedenastym) oddano „I obejmą ją pelikan i jeż, i sowa, i kruk będą w niej mieszkać; i rozciągnie nad nią sznur pustki i kamienie bezładu.” — karta decyzji.\n- חריה ואין־שם מלוכה יקראו וכל־שריה יהיו אפס ׃ (werset dwunastym) oddano „Jej dostojnicy — nie ma tam nikogo, kogo by wołali na królestwo, a wszyscy jej książęta będą niczym.” — karta decyzji.\n- ועלתה ארמנתיה סירים קמוש וחוח במבצריה והיתה נוה תנים חציר לבנות יענה ׃ (werset trzynastym) oddano „I na jej pałacach wyrosną ciernie, pokrzywa i oset w jej twierdzach; i będzie siedzibą szakali, dziedzińcem strusi.” — karta decyzji.\n- ופגשו ציים את־איים ושעיר על־רעהו יקרא אך־שם הרגיעה לילית ומצאה לה מנוח ׃ (werset czternastym) oddano „I dzikie zwierzęta pustyni spotkają się z hienami, a kozioł będzie wołał do swego towarzysza; tam też spocznie lilit i znajdzie sobie odpoczynek.” — karta decyzji.\n- שמה קננה קפוז ותמלט ובקעה ודגרה בצלה אך־שם נקבצו דיות אשה רעותה ׃ (werset piętnastym) oddano „Tam sowa założy gniazdo, złoży jaja, wysiedzi je i zgromadzi w swoim cieniu; tam też zbiorą się sępy, jedna przy drugiej.” — karta decyzji.\n- דרשו מעל־ספר יהוה וקראו אחת מהנה לא נעדרה אשה רעותה לא פקדו כי־פי הוא צוה ורוחו הוא קבצן ׃ (werset szesnastym) oddano „Szukajcie w księdze PANA i czytajcie: żadna z nich nie zbraknie, jedna drugiej nie ominie, bo moje usta rozkazały, a Jego Duch je zgromadził.” — karta decyzji.\n- והוא־הפיל להן גורל וידו חלקתה להם בקו עד־עולם יירשוה לדור ודור ישכנו־בה ׃ ס (werset siedemnastym) oddano „I On rzucił dla nich los, a Jego ręka podzieliła ją im sznurem; na wieki ją odziedziczą, z pokolenia na pokolenie będą w niej mieszkać.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Edom, Bosra, Syjon i lilit — karta decyzji.\n- Powtórzenia „na wieki” i „z pokolenia na pokolenie” w wersetach dziesiątym i siedemnastym oraz obrazy krwi i tłuszczu w wersetach szóstym i siódmym zachowano w tej samej formie, jak w oryginale. Para smoła–siarka i sznur pustki–kamienie bezładu zachowane dosłownie.\n- Imię JHWH (lemat Strong 3068) występuje pięć razy: w wersetach drugim, szóstym (dwa razy), ósmym i szesnastym — wszędzie oddano je jako PAN, także w formach לַיהוָה („PAN ma”, „miecz PANA”, „PAN ma ofiarę”, „dzień pomsty PANA”) i w złożeniu סֵפֶר יְהוָה („księga PANA”, werset szesnasty). אֲדֹנָי (lemat Strong 136) nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere nie ma.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Zbliżcie się, narody, aby słuchać, i l… (werset pierwszym)\nPropozycja: „Zbliżcie się, narody, aby słuchać, i ludy, nastawcie ucha! Niech słucha ziemia i jej pełnia, świat i wszystko, co z niego wychodzi.” (rekomenduję). Alternatywa: „Przystąpcie, narody, aby słuchać, a ludy, nastawcie ucha! Niech słucha ziemia i to, co ją napełnia, świat i wszystko, co z niego się rodzi.” Uzasadnienie: קרבו גוים לשמע ולאמים הקשיבו תשמע הארץ ומלאה תבל וכל־צאצאיה ׃. Status: YELLOW.\n\n### YELLOW 2 — Bo PAN ma gniew na wszystkie narody i … (werset drugim)\nPropozycja: „Bo PAN ma gniew na wszystkie narody i zapalczywość na całe ich wojsko; obłożył je klątwą, wydał je na rzeź.” (rekomenduję). Alternatywa: „Bo gniew PANA jest na wszystkie narody i zapalczywość na całe ich wojsko; przeznaczył je na zagładę, wydał je na rzeź.” Uzasadnienie: כי קצף ליהוה על־כל־הגוים וחמה על־כל־צבאם החרימם נתנם לטבח ׃. Status: YELLOW.\n\n### YELLOW 3 — I ich zabici będą wyrzuceni, a z ich t… (werset trzecim)\nPropozycja: „I ich zabici będą wyrzuceni, a z ich trupów wzniesie się ich smród; i góry rozpłyną się od ich krwi.” (rekomenduję). Alternatywa: „Ich zabici zostaną wyrzuceni, a z trupów ich wzniesie się smród; góry stopnieją od ich krwi.” Uzasadnienie: וחלליהם ישלכו ופגריהם יעלה באשם ונמסו הרים מדמם ׃. Status: YELLOW.\n\n### YELLOW 4 — I całe wojsko niebios zgnije, i niebio… (werset czwartym)\nPropozycja: „I całe wojsko niebios zgnije, i niebiosa zwiną się jak zwój księgi, a całe ich wojsko opadnie, jak opada liść z winorośli i jak opadający owoc z figowca.” (rekomenduję). Alternatywa: „Całe wojsko niebios rozpadnie się, a niebiosa zwiną się jak zwój; całe ich wojsko opadnie, jak opada liść z winorośli i jak więdnący owoc z figowca.” Uzasadnienie: ונמקו כל־צבא השמים ונגלו כספר השמים וכל־צבאם יבול כנבל עלה מגפן וכנבלת מתאנה ׃. Status: YELLOW.\n\n### YELLOW 5 — Bo mój miecz upił się w niebiosach; ot… (werset piątym)\nPropozycja: „Bo mój miecz upił się w niebiosach; oto zstąpi na Edom i na lud mojej klątwy, na sąd.” (rekomenduję). Alternatywa: „Bo miecz mój nasycił się w niebiosach; oto zstąpi na Edom, na lud mojej zagłady, na sąd.” Uzasadnienie: כי־רותה בשמים חרבי הנה על־אדום תרד ועל־עם חרמי למשפט ׃. Status: YELLOW.\n\n### YELLOW 6 — Miecz PANA napełnił się krwią, natłuśc… (werset szóstym)\nPropozycja: „Miecz PANA napełnił się krwią, natłuścił się tłuszczem, krwią baranków i kozłów, tłuszczem nerek baranów; bo PAN ma ofiarę w Bosrze i wielką rzeź w ziemi Edomu.” (rekomenduję). Alternatywa: „Miecz PANA jest pełen krwi, natłuszczony tłuszczem, krwią jagniąt i kozłów, tłuszczem nerek baranów; bo ofiara PANA jest w Bosrze i wielka rzeź w ziemi Edomu.” Uzasadnienie: חרב ליהוה מלאה דם הדשנה מחלב מדם כרים ועתודים מחלב כליות אילים כי זבח ליהוה בבצרה וטבח גדול בארץ אדום ׃. Status: YELLOW.\n\n### YELLOW 7 — I zstąpią z nimi bawoły, i byczki wraz… (werset siódmym)\nPropozycja: „I zstąpią z nimi bawoły, i byczki wraz z potężnymi; i ich ziemia upije się krwią, a ich proch natłuści się tłuszczem.” (rekomenduję). Alternatywa: „I zejdą z nimi dzikie woły, byczki z mocarzami; ziemia ich upije się krwią, a proch ich natłuści się tłuszczem.” Uzasadnienie: וירדו ראמים עמם ופרים עם־אבירים ורותה ארצם מדם ועפרם מחלב ידשן ׃. Status: YELLOW.\n\n### YELLOW 8 — Bo PAN ma dzień pomsty, rok odpłat za … (werset ósmym)\nPropozycja: „Bo PAN ma dzień pomsty, rok odpłat za spór Syjonu.” (rekomenduję). Alternatywa: „Bo dzień pomsty jest u PANA, rok odpłaty za sprawę Syjonu.” Uzasadnienie: כי יום נקם ליהוה שנת שלומים לריב ציון ׃. Status: YELLOW.\n\n### YELLOW 9 — I jej potoki obrócą się w smołę, a jej… (werset dziewiątym)\nPropozycja: „I jej potoki obrócą się w smołę, a jej proch w siarkę; i jej ziemia stanie się smołą płonącą.” (rekomenduję). Alternatywa: „Jej strumienie zamienią się w smołę, a jej proch w siarkę; jej ziemia stanie się płonącą smołą.” Uzasadnienie: ונהפכו נחליה לזפת ועפרה לגפרית והיתה ארצה לזפת בערה ׃. Status: YELLOW.\n\n### YELLOW 10 — Nocą i dniem nie zgaśnie, jej dym będz… (werset dziesiątym)\nPropozycja: „Nocą i dniem nie zgaśnie, jej dym będzie się wznosił na wieki; z pokolenia na pokolenie będzie pustkowiem, nikt nie przejdzie przez nią na wieki wieków.” (rekomenduję). Alternatywa: „W nocy i w dzień nie zgaśnie, dym jej wznosić się będzie na wieki; z pokolenia na pokolenie pustkowiem będzie, na wieki wieków nikt nią nie przejdzie.” Uzasadnienie: לילה ויומם לא תכבה לעולם יעלה עשנה מדור לדור תחרב לנצח נצחים אין עבר בה ׃. Status: YELLOW.\n\n### YELLOW 11 — I obejmą ją pelikan i jeż, i sowa, i k… (werset jedenastym)\nPropozycja: „I obejmą ją pelikan i jeż, i sowa, i kruk będą w niej mieszkać; i rozciągnie nad nią sznur pustki i kamienie bezładu.” (rekomenduję). Alternatywa: „Posiądą ją pelikan i jeż, sowa i kruk zamieszkają w niej; i naciągnie nad nią sznur spustoszenia i kamienie pustki.” Uzasadnienie: וירשוה קאת וקפוד וינשוף וערב ישכנו־בה ונטה עליה קו־תהו ואבני־בהו ׃. Status: YELLOW.\n\n### YELLOW 12 — Jej dostojnicy — nie ma tam nikogo, ko… (werset dwunastym)\nPropozycja: „Jej dostojnicy — nie ma tam nikogo, kogo by wołali na królestwo, a wszyscy jej książęta będą niczym.” (rekomenduję). Alternatywa: „Jej szlachta — nie ma tam nikogo, kogo wołaliby królem, a wszyscy jej książęta staną się niczym.” Uzasadnienie: חריה ואין־שם מלוכה יקראו וכל־שריה יהיו אפס ׃. Status: YELLOW.\n\n### YELLOW 13 — I na jej pałacach wyrosną ciernie, pok… (werset trzynastym)\nPropozycja: „I na jej pałacach wyrosną ciernie, pokrzywa i oset w jej twierdzach; i będzie siedzibą szakali, dziedzińcem strusi.” (rekomenduję). Alternatywa: „W jej pałacach wyrosną ciernie, pokrzywa i oset w jej warowniach; będzie legowiskiem szakali, dziedzińcem strusi.” Uzasadnienie: ועלתה ארמנתיה סירים קמוש וחוח במבצריה והיתה נוה תנים חציר לבנות יענה ׃. Status: YELLOW.\n\n### YELLOW 14 — I dzikie zwierzęta pustyni spotkają si… (werset czternastym)\nPropozycja: „I dzikie zwierzęta pustyni spotkają się z hienami, a kozioł będzie wołał do swego towarzysza; tam też spocznie lilit i znajdzie sobie odpoczynek.” (rekomenduję). Alternatywa: „Zwierzęta pustynne spotkają się tam z wyjącymi, a kozioł przywoła towarzysza; tam też lilit spocznie i znajdzie sobie miejsce spoczynku.” Uzasadnienie: ופגשו ציים את־איים ושעיר על־רעהו יקרא אך־שם הרגיעה לילית ומצאה לה מנוח ׃. Status: YELLOW.\n\n### YELLOW 15 — Tam sowa założy gniazdo, złoży jaja, w… (werset piętnastym)\nPropozycja: „Tam sowa założy gniazdo, złoży jaja, wysiedzi je i zgromadzi w swoim cieniu; tam też zbiorą się sępy, jedna przy drugiej.” (rekomenduję). Alternatywa: „Tam sowa zagnieździ się, zniesie jaja, wysiedzi i zgromadzi pod swym cieniem; tam też sępy zgromadzą się, jeden przy drugim.” Uzasadnienie: שמה קננה קפוז ותמלט ובקעה ודגרה בצלה אך־שם נקבצו דיות אשה רעותה ׃. Status: YELLOW.\n\n### YELLOW 16 — Szukajcie w księdze PANA i czytajcie: … (werset szesnastym)\nPropozycja: „Szukajcie w księdze PANA i czytajcie: żadna z nich nie zbraknie, jedna drugiej nie ominie, bo moje usta rozkazały, a Jego Duch je zgromadził.” (rekomenduję). Alternatywa: „Badajcie księgę PANA i czytajcie: żadnego z nich nie braknie, jeden drugiego nie ominie, bo usta moje rozkazały, a Duch Jego je zgromadził.” Uzasadnienie: דרשו מעל־ספר יהוה וקראו אחת מהנה לא נעדרה אשה רעותה לא פקדו כי־פי הוא צוה ורוחו הוא קבצן ׃. Status: YELLOW.\n\n### YELLOW 17 — I On rzucił dla nich los, a Jego ręka … (werset siedemnastym)\nPropozycja: „I On rzucił dla nich los, a Jego ręka podzieliła ją im sznurem; na wieki ją odziedziczą, z pokolenia na pokolenie będą w niej mieszkać.” (rekomenduję). Alternatywa: „On rzucił im los, a ręka Jego sznurem im ją podzieliła; na wieki ją posiądą, z pokolenia na pokolenie w niej zamieszkają.” Uzasadnienie: והוא־הפיל להן גורל וידו חלקתה להם בקו עד־עולם יירשוה לדור ודור ישכנו־בה ׃ ס. Status: YELLOW.\n\n### YELLOW 18 — קֶצֶף לַיהוָה עַל־כָּל־הַגּוֹיִם וְחֵמָה (werset drugi)\nPropozycja: „PAN ma gniew na wszystkie narody i zapalczywość” (rekomenduję). Alternatywa: „gniew PANA jest na wszystkie narody i zapalczywość”. Uzasadnienie: קֶצֶף (lemat Strong 7110 a) „gniew”, חֵמָה (lemat Strong 2534) „zapalczywość”; לַיהוָה dosłownie „u PANA, dla PANA” — propozycja czyta „PAN ma gniew”, alternatywa „gniew PANA jest”. צְבָאָם oddano „ich wojsko”. Status: YELLOW.\n\n### YELLOW 19 — הֶחֱרִימָם נְתָנָם לַטָּבַח (werset drugi)\nPropozycja: „obłożył je klątwą, wydał je na rzeź” (rekomenduję). Alternatywa: „przeznaczył je na zagładę, wydał je na rzeź”. Uzasadnienie: הֶחֱרִימָם (lemat Strong 2763 a) to obłożenie klątwą, przeznaczenie na zagładę; טֶבַח (lemat Strong 2874) „rzeź”. Tego samego rdzenia dotyczą חֶרְמִי w wersecie piątym („lud mojej klątwy”). Status: YELLOW.\n\n### YELLOW 20 — וְנָגֹלּוּ כַסֵּפֶר הַשָּׁמָיִם (werset czwarty)\nPropozycja: „niebiosa zwiną się jak zwój księgi” (rekomenduję). Alternatywa: „niebiosa zwiną się jak zwój”. Uzasadnienie: סֵפֶר (lemat Strong 5612 a) to księga, zwój; propozycja trzyma „zwój księgi”, alternatywa samo „zwój”. וְנָמַקּוּ כָל־צְבָא הַשָּׁמַיִם „całe wojsko niebios zgnije”, יִבּוֹל „opadnie”. Status: YELLOW.\n\n### YELLOW 21 — כִּי־רִוְּתָה בַשָּׁמַיִם חַרְבִּי (werset piąty)\nPropozycja: „mój miecz upił się w niebiosach” (rekomenduję). Alternatywa: „miecz mój nasycił się w niebiosach”. Uzasadnienie: רִוְּתָה (lemat Strong 7301) to upojenie, nasycenie piciem; propozycja trzyma obraz „upił się”, alternatywa łagodzi do „nasycił się”. הִנֵּה עַל־אֱדוֹם תֵּרֵד „oto zstąpi na Edom”, לְמִשְׁפָּט „na sąd”. Status: YELLOW.\n\n### YELLOW 22 — כִּי זֶבַח לַיהוָה בְּבָצְרָה (werset szósty)\nPropozycja: „PAN ma ofiarę w Bosrze” (rekomenduję). Alternatywa: „ofiara PANA jest w Bosrze”. Uzasadnienie: זֶבַח (lemat Strong 2077) „ofiara”, בָּצְרָה nazwa Bosra w polskiej transliteracji; krew baranków i kozłów oraz tłuszcz nerek baranów zachowano dosłownie, bez dopisywania objaśnienia obrazu. Status: YELLOW.\n\n### YELLOW 23 — וְיָרְדוּ רְאֵמִים עִמָּם וּפָרִים עִם־אַבִּירִים (werset siódmy)\nPropozycja: „zstąpią z nimi bawoły, i byczki wraz z potężnymi” (rekomenduję). Alternatywa: „zejdą z nimi dzikie woły, byczki z mocarzami”. Uzasadnienie: רְאֵמִים (lemat Strong 7214) to dzikie woły, bawoły; פָּרִים „byczki”, אַבִּירִים (lemat Strong 47) „potężni”. Obraz zwierząt ofiary z wersetu szóstego zachowano bez rozstrzygania gatunków. Status: YELLOW.\n\n### YELLOW 24 — כִּי יוֹם נָקָם לַיהוָה שְׁנַת שִׁלּוּמִים לְרִיב צִיּוֹן (werset ósmy)\nPropozycja: „PAN ma dzień pomsty, rok odpłat za spór Syjonu” (rekomenduję). Alternatywa: „dzień pomsty jest u PANA, rok odpłaty za sprawę Syjonu”. Uzasadnienie: נָקָם (lemat Strong 5359) „pomsta”, שִׁלּוּמִים (lemat Strong 7966) „odpłaty”, רִיב (lemat Strong 7379) „spór, sprawa”. Syjon w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 25 — וְנֶהֶפְכוּ נְחָלֶיהָ לְזֶפֶת (werset dziewiąty)\nPropozycja: „jej potoki obrócą się w smołę” (rekomenduję). Alternatywa: „jej strumienie zamienią się w smołę”. Uzasadnienie: נְחָלִים (lemat Strong 5158 a) „potoki”, זֶפֶת (lemat Strong 2203) „smoła”, גָּפְרִית „siarka”. Zaimek żeński odnosi się do ziemi Edomu; propozycja nie dopisuje nazwy Edom w tym wersecie. Status: YELLOW.\n\n### YELLOW 26 — וִירֵשׁוּהָ קָאַת וְקִפּוֹד וְיַנְשׁוֹף וְעֹרֵב (werset jedenasty)\nPropozycja: „obejmą ją pelikan i jeż, i sowa, i kruk będą w niej mieszkać” (rekomenduję). Alternatywa: „posiądą ją pelikan i jeż, sowa i kruk zamieszkają w niej”. Uzasadnienie: קָאַת (lemat Strong 6893), קִפּוֹד (lemat Strong 7090), יַנְשׁוֹף (lemat Strong 3244) i עֹרֵב (lemat Strong 6158) — nazwy zwierząt pustkowia niepewne co do gatunku; propozycja trzyma pelikana, jeża, sowę i kruka. קַו־תֹהוּ וְאַבְנֵי־בֹהוּ „sznur pustki i kamienie bezładu”. Status: YELLOW.\n\n### YELLOW 27 — חֹרֶיהָ וְאֵין־שָׁם מְלוּכָה יִקְרָאוּ (werset dwunasty)\nPropozycja: „Jej dostojnicy — nie ma tam nikogo, kogo by wołali na królestwo” (rekomenduję). Alternatywa: „Jej szlachta — nie ma tam nikogo, kogo wołaliby królem”. Uzasadnienie: חֹרִים (lemat Strong 2715) „dostojnicy”, מְלוּכָה (lemat Strong 4410) „królestwo, władza królewska”; zdanie jest skrócone w oryginale — propozycja trzyma „wołali na królestwo”, alternatywa „wołaliby królem”. וְכָל־שָׂרֶיהָ יִהְיוּ אָפֶס „wszyscy jej książęta będą niczym”. Status: YELLOW.\n\n### YELLOW 28 — הִרְגִּיעָה לִּילִית וּמָצְאָה לָהּ מָנוֹחַ (werset czternasty)\nPropozycja: „tam też spocznie lilit i znajdzie sobie odpoczynek” (rekomenduję). Alternatywa: „tam też lilit spocznie i znajdzie sobie miejsce spoczynku”. Uzasadnienie: לִּילִית (lemat Strong 3917) oddano nazwą lilit w polskiej transliteracji, bez dopisywania, kim jest; צִיִּים i אִיִּים oddano „dzikie zwierzęta pustyni” i „hieny”, שָׂעִיר „kozioł”. מָנוֹחַ (lemat Strong 4494) „odpoczynek”. Status: YELLOW.\n\n### YELLOW 29 — שָׁמָּה קִנְּנָה קִפּוֹז (werset piętnasty)\nPropozycja: „Tam sowa założy gniazdo” (rekomenduję). Alternatywa: „Tam sowa zagnieździ się”. Uzasadnienie: קִפּוֹז (lemat Strong 7091) — nazwa zwierzęcia niepewna, propozycja trzyma „sowa” jak w wersecie jedenastym dla innego wyrazu; וַתְּמַלֵּט וּבָקְעָה וְדָגְרָה בְצִלָּהּ „złoży jaja, wysiedzi je i zgromadzi w swoim cieniu”, דַּיּוֹת „sępy”. Status: YELLOW.\n\n### YELLOW 30 — דִּרְשׁוּ מֵעַל סֵפֶר יְהוָה וּקְרָאוּ (werset szesnasty)\nPropozycja: „Szukajcie w księdze PANA i czytajcie” (rekomenduję). Alternatywa: „Badajcie księgę PANA i czytajcie”. Uzasadnienie: דִּרְשׁוּ (lemat Strong 1875) „szukajcie, badajcie”; כִּי־פִי הוּא צִוָּה dosłownie „bo moje usta rozkazały” — zaimek pierwszej osoby zachowano, nie zamieniono na „Jego usta”; וְרוּחוֹ הוּא קִבְּצָן „a Jego Duch je zgromadził”. Status: YELLOW.\n\n### YELLOW 31 — וְהוּא־הִפִּיל לָהֶן גּוֹרָל (werset siedemnasty)\nPropozycja: „I On rzucił dla nich los” (rekomenduję). Alternatywa: „On rzucił im los”. Uzasadnienie: גּוֹרָל (lemat Strong 1486) „los”, חִלְּקַתָּה בַקָּו „podzieliła ją sznurem” — podmiotem ręka; עַד־עוֹלָם יִירָשׁוּהָ „na wieki ją odziedziczą”. Rodzaj żeński לָהֶן przy zwierzętach zachowano w sensie „dla nich”. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.34.1",
+      "id": "refl.ISA.34",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. To ciężki rozdział o sądzie. Nie czyta się go lekko, ale uczy, że PAN nie zostawia sporu Syjonu bez odpowiedzi i że Jego słowo zapisane w księdze się wypełnia. Pytania: Czy słucham, gdy PAN woła narody do słuchania? Czy wierzę, że dzień pomsty należy do PANA, a nie do mnie? Czy szukam w księdze PANA i czytam? Gest na dziś: oddaj PANU jeden spór, który chcesz rozstrzygnąć sam, i zostaw Mu odpłatę. Modlitwa: PANIE, Ty masz dzień pomsty i rok odpłaty; naucz mnie słuchać Twojej księgi i nie brać sądu w swoje ręce. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się wezwaniem narodów, aby słuchały: ziemia, jej pełnia i świat mają usłyszeć o gniewie PANA. Miecz upity w niebiosach zstępuje na Edom, potoki stają się smołą, a ziemia pustkowiem, w którym mieszkają pelikan, jeż, sowa i kruk, szakale i strusie. A jednak na końcu stoi księga PANA: żadna z nich nie zbraknie, bo Jego usta rozkazały, a Jego Duch je zgromadził, i los został rzucony sznurem na wieki.\n\nPytania: Czy słucham, gdy PAN wzywa narody i ziemię? Czy szukam w księdze PANA i czytam, zamiast zgadywać? Czy ufam, że Jego Duch zgromadza to, co Jego usta rozkazały?\n\nGest na dziś: Przeczytaj dziś jeden rozdział z księgi PANA powoli, od początku do końca, i nazwij jedną rzecz, która w nim nie zbrakła.\n\nModlitwa: Panie, naucz mnie słuchać i szukać w Twojej księdze. Niech Twoje usta rozkazują, a Twój Duch gromadzi moje rozproszone dni. Amen.\n\n---"
     }
   ],
   "variants": [],

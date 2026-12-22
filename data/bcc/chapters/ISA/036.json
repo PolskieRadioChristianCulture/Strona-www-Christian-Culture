@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 36",
   "expectedVerseCount": 22,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/36/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/36/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Rabszak pod murami Jerozolimy",
+      "title": "Sanheryb zdobywa miasta Judy, Rabszak przy górnej sadzawce",
       "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Co to za ufność?",
+      "startVerse": 4,
+      "endVerse": 10
+    },
+    {
+      "title": "Mów po aramejsku, nie po judzku",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Niech Ezechiasz was nie zwodzi",
+      "startVerse": 14,
+      "endVerse": 20
+    },
+    {
+      "title": "Milczenie i rozdarte szaty",
+      "startVerse": 21,
       "endVerse": 22
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.36.1",
       "number": 1,
-      "text": "W czternastym roku króla Ezechiasza Sancheryb, król Asyrii, wyruszył przeciw wszystkim warownym miastom Judy i zdobył je.",
+      "text": "I stało się w czternastym roku króla Ezechiasza, że Sanheryb, król Asyrii, wyruszył przeciw wszystkim warownym miastom Judy i zdobył je.",
       "sourceRefs": [
         "orig.ISA.36.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.36.2",
       "number": 2,
-      "text": "Król Asyrii posłał Rabszaka z Lakisz do Jerozolimy, do króla Ezechiasza, z wielkim wojskiem. Stanął przy kanale górnej sadzawki, na drodze do pola Folusznika.",
+      "text": "I król Asyrii posłał Rabszaka z Lakisz do Jerozolimy, do króla Ezechiasza, z wielkim wojskiem; i stanął przy kanale górnej sadzawki, na drodze pola Folusznika.",
       "sourceRefs": [
         "orig.ISA.36.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.36.3",
       "number": 3,
-      "text": "Wyszedł do niego Eliakim, syn Chilkiasza, przełożony domu, Szebna, pisarz, i Joach, syn Asafa, kronikarz.",
+      "text": "I wyszedł do niego Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz.",
       "sourceRefs": [
         "orig.ISA.36.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.36.4",
       "number": 4,
-      "text": "Rabszak powiedział do nich: Powiedzcie Ezechiaszowi: Tak mówi wielki król, król Asyrii: Co to za ufność, na której polegasz?",
+      "text": "I Rabszak powiedział do nich: Powiedzcie, proszę, Ezechiaszowi: Tak mówi wielki król, król Asyrii: Co to za ufność, w której ufasz?",
       "sourceRefs": [
         "orig.ISA.36.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.36.5",
       "number": 5,
-      "text": "Mówię: tylko puste słowa — rada i siła do wojny. Na kim więc polegasz, że zbuntowałeś się przeciw mnie?",
+      "text": "Powiedziałem: Tylko słowo warg — rada i siła do wojny. Teraz na kim ufasz, że zbuntowałeś się przeciw mnie?",
       "sourceRefs": [
         "orig.ISA.36.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.36.6",
       "number": 6,
-      "text": "Oto polegasz na tej złamanej trzcinie, na Egipcie, na której jeśli człowiek się oprze, wejdzie mu w dłoń i ją przebije. Taki jest faraon, król Egiptu, dla wszystkich, którzy na nim polegają.",
+      "text": "Oto ufasz na podporze tej złamanej trzciny, na Egipcie, na której jeśli człowiek się oprze, wejdzie w jego dłoń i przebije ją; taki jest faraon, król Egiptu, dla wszystkich, którzy mu ufają.",
       "sourceRefs": [
         "orig.ISA.36.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.36.7",
       "number": 7,
-      "text": "A jeśli powiecie do mnie: Na PANU, naszym Bogu, polegamy — czyż to nie On, którego wyżyny i ołtarze usunął Ezechiasz, mówiąc do Judy i Jerozolimy: Przed tym ołtarzem będziecie się kłaniać?",
+      "text": "A jeśli powiesz do mnie: Ufamy PANU, naszemu Bogu — czyż nie On jest Tym, którego wyżyny i ołtarze Ezechiasz usunął i powiedział Judzie i Jerozolimie: Przed tym ołtarzem kłaniajcie się?",
       "sourceRefs": [
         "orig.ISA.36.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.36.8",
       "number": 8,
-      "text": "Teraz więc załóż się z moim panem, królem Asyrii: dam ci dwa tysiące koni, jeśli zdołasz znaleźć jeźdźców na nie.",
+      "text": "A teraz załóż się, proszę, z moim panem, królem Asyrii, a dam ci dwa tysiące koni, jeśli zdołasz dać sobie jeźdźców na nie.",
       "sourceRefs": [
         "orig.ISA.36.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.36.9",
       "number": 9,
-      "text": "Jak więc odeprzesz choćby jednego namiestnika spośród najmniejszych sług mojego pana, a polegasz na Egipcie co do rydwanów i jeźdźców?",
+      "text": "I jak odeprzesz oblicze jednego namiestnika spośród najmniejszych sług mojego pana, a ufasz Egiptowi co do rydwanów i jeźdźców?",
       "sourceRefs": [
         "orig.ISA.36.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.36.10",
       "number": 10,
-      "text": "A teraz: czy bez PANA wyruszyłem przeciw tej ziemi, aby ją zniszczyć? PAN powiedział do mnie: Wyrusz przeciw tej ziemi i zniszcz ją.",
+      "text": "A teraz, czy bez PANA wyruszyłem przeciw tej ziemi, aby ją zniszczyć? PAN powiedział do mnie: Wyrusz przeciw tej ziemi i zniszcz ją.",
       "sourceRefs": [
         "orig.ISA.36.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.36.11",
       "number": 11,
-      "text": "Eliakim, Szebna i Joach powiedzieli do Rabszaka: Mów, proszę, do swoich sług po aramejsku, bo rozumiemy; nie mów do nas po judzku wobec ludu, który jest na murze.",
+      "text": "I Eliakim, Szebna i Joach powiedzieli do Rabszaka: Mów, proszę, do swoich sług po aramejsku, bo rozumiemy, a nie mów do nas po judzku do uszu ludu, który jest na murze.",
       "sourceRefs": [
         "orig.ISA.36.11"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.36.12",
       "number": 12,
-      "text": "Rabszak powiedział: Czy mój pan posłał mnie, abym mówił te słowa do twojego pana i do ciebie? Czyż nie do ludzi siedzących na murze, którzy będą jeść własne odchody i pić własny mocz razem z wami?",
+      "text": "I Rabszak powiedział: Czy do twojego pana i do ciebie mój pan posłał mnie, aby mówić te słowa? Czy nie do ludzi siedzących na murze, aby jedli swoje odchody i pili wodę swoich nóg razem z wami?",
       "sourceRefs": [
         "orig.ISA.36.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.36.13",
       "number": 13,
-      "text": "I stanął Rabszak, i zawołał donośnym głosem po judzku, mówiąc: Słuchajcie słów wielkiego króla, króla Asyrii!",
+      "text": "I Rabszak stanął i zawołał wielkim głosem po judzku, i powiedział: Słuchajcie słów wielkiego króla, króla Asyrii!",
       "sourceRefs": [
         "orig.ISA.36.13"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.36.15",
       "number": 15,
-      "text": "Niech Ezechiasz nie każe wam ufać PANU, mówiąc: PAN na pewno nas ocali; to miasto nie będzie wydane w rękę króla Asyrii.",
+      "text": "I niech Ezechiasz nie każe wam ufać PANU, mówiąc: PAN na pewno nas ocali, to miasto nie będzie wydane w rękę króla Asyrii.",
       "sourceRefs": [
         "orig.ISA.36.15"
       ]
@@ -154,7 +174,7 @@
     {
       "id": "ISA.36.16",
       "number": 16,
-      "text": "Nie słuchajcie Ezechiasza, bo tak mówi król Asyrii: Zawrzyjcie ze mną pokój i wyjdźcie do mnie, a każdy będzie jadł ze swojej winorośli i ze swojej figi i pił wodę ze swojej studni,",
+      "text": "Nie słuchajcie Ezechiasza, bo tak mówi król Asyrii: Uczyńcie ze mną błogosławieństwo i wyjdźcie do mnie, a jedzcie każdy ze swojej winorośli i każdy ze swojego drzewa figowego, i pijcie każdy wodę ze swojej studni,",
       "sourceRefs": [
         "orig.ISA.36.16"
       ]
@@ -162,7 +182,7 @@
     {
       "id": "ISA.36.17",
       "number": 17,
-      "text": "aż przyjdę i zabiorę was do ziemi podobnej do waszej ziemi, ziemi zboża i moszczu, ziemi chleba i winnic.",
+      "text": "aż przyjdę i zabiorę was do ziemi jak wasza ziemia, ziemi zboża i moszczu, ziemi chleba i winnic.",
       "sourceRefs": [
         "orig.ISA.36.17"
       ]
@@ -170,7 +190,7 @@
     {
       "id": "ISA.36.18",
       "number": 18,
-      "text": "Strzeżcie się, aby Ezechiasz was nie zwiódł, mówiąc: PAN nas ocali. Czy bogowie narodów ocalili każdy swoją ziemię z ręki króla Asyrii?",
+      "text": "Strzeżcie się, aby Ezechiasz was nie zwiódł, mówiąc: PAN nas ocali. Czy bogowie narodów ocalili, każdy swoją ziemię, z ręki króla Asyrii?",
       "sourceRefs": [
         "orig.ISA.36.18"
       ]
@@ -178,7 +198,7 @@
     {
       "id": "ISA.36.19",
       "number": 19,
-      "text": "Gdzie są bogowie Chamat i Arpad? Gdzie bogowie Sefarwaim? Czy ocalili Samarię z mojej ręki?",
+      "text": "Gdzie są bogowie Chamat i Arpad? Gdzie bogowie Sefarwaim? I czy ocalili Samarię z mojej ręki?",
       "sourceRefs": [
         "orig.ISA.36.19"
       ]
@@ -186,7 +206,7 @@
     {
       "id": "ISA.36.20",
       "number": 20,
-      "text": "Kto spośród wszystkich bogów tych ziem ocalił swoją ziemię z mojej ręki, aby PAN miał ocalić Jerozolimę z mojej ręki?",
+      "text": "Kto spośród wszystkich bogów tych ziem ocalił swoją ziemię z mojej ręki, aby PAN ocalił Jerozolimę z mojej ręki?",
       "sourceRefs": [
         "orig.ISA.36.20"
       ]
@@ -194,7 +214,7 @@
     {
       "id": "ISA.36.21",
       "number": 21,
-      "text": "Oni jednak milczeli i nie odpowiedzieli mu ani słowa, bo taki był rozkaz króla: Nie odpowiadajcie mu.",
+      "text": "I milczeli, i nie odpowiedzieli mu ani słowa, bo taki był rozkaz króla, mówiąc: Nie odpowiadajcie mu.",
       "sourceRefs": [
         "orig.ISA.36.21"
       ]
@@ -202,7 +222,7 @@
     {
       "id": "ISA.36.22",
       "number": 22,
-      "text": "Eliakim, syn Chilkiasza, przełożony domu, Szebna, pisarz, i Joach, syn Asafa, kronikarz, przyszli do Ezechiasza w rozdartych szatach i oznajmili mu słowa Rabszaka.",
+      "text": "I Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz, przyszli do Ezechiasza w rozdartych szatach i oznajmili mu słowa Rabszaka.",
       "sourceRefs": [
         "orig.ISA.36.22"
       ]
@@ -212,126 +232,126 @@
     {
       "id": "orig.ISA.36.1",
       "verseNumber": 1,
-      "text": "וַיְהִי בְּאַרְבַּע עֶשְׂרֵה שָׁנָה לַמֶּלֶךְ חִזְקִיָּהוּ עָלָה סַנְחֵרִיב מֶֽלֶךְ ־ אַשּׁוּר עַל כָּל ־ עָרֵי יְהוּדָה הַבְּצֻרוֹת וַֽיִּתְפְּשֵֽׂם ׃ wayəhiy bə’arəba‘ ‘ešərēh šānāh lamelekə ḥizəqiyāhw ‘ālāh sanəḥēriyb melekə - ’ašwr ‘al kāl - ‘ārēy yəhwdāh habəṣurwōt wayitəpəšēm . Lematy: וַיְהִי (1961); בְּאַרְבַּע (702); עֶשְׂרֵה (6240); שָׁנָה (8141); לַמֶּלֶךְ (4428); חִזְקִיָּהוּ (2396); עָלָה (5927); סַנְחֵרִיב (5576); מֶֽלֶךְ (4428); אַשּׁוּר (804); עַל (5921 a); כָּל (3605); עָרֵי (5892 b); יְהוּדָה (3063); הַבְּצֻרוֹת (1219); וַֽיִּתְפְּשֵֽׂם (8610)."
+      "text": "וַיְהִ֡י בְּאַרְבַּע֩ עֶשְׂרֵ֨ה שָׁנָ֜ה לַמֶּ֣לֶךְ חִזְקִיָּ֗הוּ עָלָ֞ה סַנְחֵרִ֤יב מֶֽלֶךְ־אַשּׁוּר֙ עַ֣ל כָּל־עָרֵ֧י יְהוּדָ֛ה הַבְּצֻר֖וֹת וַֽיִּתְפְּשֵֽׂם ׃ Lematy: וַיְהִ֡י (c/1961; HC/Vqw3ms); בְּאַרְבַּע֩ (b/702; HR/Acfsa); עֶשְׂרֵ֨ה (6240; HAcfsa); שָׁנָ֜ה (8141; HNcfsa); לַמֶּ֣לֶךְ (l/4428; HRd/Ncmsa); חִזְקִיָּ֗הוּ (2396; HNp); עָלָ֞ה (5927; HVqp3ms); סַנְחֵרִ֤יב (5576; HNp); מֶֽלֶךְ (4428; HNcmsc); אַשּׁוּר֙ (804; HNp); עַ֣ל (5921 a; HR); כָּל (3605; HNcmsc); עָרֵ֧י (5892 b; HNcfpc); יְהוּדָ֛ה (3063; HNp); הַבְּצֻר֖וֹת (d/1219; HTd/Aafpa); וַֽיִּתְפְּשֵֽׂם (c/8610; HC/Vqw3ms/Sp3mp)."
     },
     {
       "id": "orig.ISA.36.2",
       "verseNumber": 2,
-      "text": "וַיִּשְׁלַח מֶֽלֶךְ ־ אַשּׁוּר ׀ אֶת ־ רַב ־ שָׁקֵה מִלָּכִישׁ יְרוּשָׁלְַמָה אֶל ־ הַמֶּלֶךְ חִזְקִיָּהוּ בְּחֵיל כָּבֵד וַֽיַּעֲמֹד בִּתְעָלַת הַבְּרֵכָה הָעֶלְיוֹנָה בִּמְסִלַּת שְׂדֵה כוֹבֵֽס ׃ wayišəlaḥ melekə - ’ašwr ’et - rab - šāqēh milākiyš yərwšālaəmāh ’el - hamelekə ḥizəqiyāhw bəḥēyl kābēd waya‘ămōd bitə‘ālat habərēkāh hā‘eləywōnāh biməsilat šədēh kwōbēs . Lematy: וַיִּשְׁלַח (7971); מֶֽלֶךְ (4428); אַשּׁוּר (804); אֶת (853); רַב (7262); שָׁקֵה (7262); מִלָּכִישׁ (3923); יְרוּשָׁלְַמָה (3389); אֶל (413); הַמֶּלֶךְ (4428); חִזְקִיָּהוּ (2396); בְּחֵיל (2426); כָּבֵד (3515); וַֽיַּעֲמֹד (5975); בִּתְעָלַת (8585 a); הַבְּרֵכָה (1295); הָעֶלְיוֹנָה (5945 a); בִּמְסִלַּת (4546); שְׂדֵה (7704 b); כוֹבֵֽס (3526)."
+      "text": "וַיִּשְׁלַ֣ח מֶֽלֶךְ־אַשּׁ֣וּר׀ אֶת־רַב־שָׁקֵ֨ה מִלָּכִ֧ישׁ יְרוּשָׁלְַ֛מָה אֶל־הַמֶּ֥לֶךְ חִזְקִיָּ֖הוּ בְּחֵ֣יל כָּבֵ֑ד וַֽיַּעֲמֹ֗ד בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס ׃ Lematy: וַיִּשְׁלַ֣ח (c/7971; HC/Vqw3ms); מֶֽלֶךְ (4428; HNcmsc); אַשּׁ֣וּר (804; HNp); אֶת (853; HTo); רַב (7262+; HNp); שָׁקֵ֨ה (7262; HNp); מִלָּכִ֧ישׁ (m/3923; HR/Np); יְרוּשָׁלְַ֛מָה (3389; HNp/Sd); אֶל (413; HR); הַמֶּ֥לֶךְ (d/4428; HTd/Ncmsa); חִזְקִיָּ֖הוּ (2396; HNp); בְּחֵ֣יל (b/2426; HR/Ncmsc); כָּבֵ֑ד (3515; HAamsa); וַֽיַּעֲמֹ֗ד (c/5975; HC/Vqw3ms); בִּתְעָלַת֙ (b/8585 a; HR/Ncfsc); הַבְּרֵכָ֣ה (d/1295; HTd/Ncfsa); הָעֶלְיוֹנָ֔ה (d/5945 a; HTd/Aafsa); בִּמְסִלַּ֖ת (b/4546; HR/Ncfsc); שְׂדֵ֥ה (7704 b; HNcmsc); כוֹבֵֽס (3526; HVqrmsa)."
     },
     {
       "id": "orig.ISA.36.3",
       "verseNumber": 3,
-      "text": "וַיֵּצֵא אֵלָיו אֶלְיָקִים בֶּן ־ חִלְקִיָּהוּ אֲשֶׁר עַל ־ הַבָּיִת וְשֶׁבְנָא הַסֹּפֵר וְיוֹאָח בֶּן ־ אָסָף הַמַּזְכִּֽיר ׃ wayēṣē’ ’ēlāyw ’eləyāqiym ben - ḥiləqiyāhw ’ăšer ‘al - habāyit wəšebənā’ hasōpēr wəywō’āḥ ben - ’āsāp hamazəkiyr . Lematy: וַיֵּצֵא (3318); אֵלָיו (413); אֶלְיָקִים (471); בֶּן (1121 a); חִלְקִיָּהוּ (2518); אֲשֶׁר (834 a); עַל (5921 a); הַבָּיִת (1004 b); וְשֶׁבְנָא (7644); הַסֹּפֵר (5608 b); וְיוֹאָח (3098); בֶּן (1121 a); אָסָף (623); הַמַּזְכִּֽיר (2142)."
+      "text": "וַיֵּצֵ֥א אֵלָ֛יו אֶלְיָקִ֥ים בֶּן־חִלְקִיָּ֖הוּ אֲשֶׁ֣ר עַל־הַבָּ֑יִת וְשֶׁבְנָא֙ הַסֹּפֵ֔ר וְיוֹאָ֥ח בֶּן־אָסָ֖ף הַמַּזְכִּֽיר ׃ Lematy: וַיֵּצֵ֥א (c/3318; HC/Vqw3ms); אֵלָ֛יו (413; HR/Sp3ms); אֶלְיָקִ֥ים (471; HNp); בֶּן (1121 a; HNcmsc); חִלְקִיָּ֖הוּ (2518; HNp); אֲשֶׁ֣ר (834 a; HTr); עַל (5921 a; HR); הַבָּ֑יִת (d/1004 b; HTd/Ncmsa); וְשֶׁבְנָא֙ (c/7644; HC/Np); הַסֹּפֵ֔ר (d/5608 b; HTd/Ncmsa); וְיוֹאָ֥ח (c/3098; HC/Np); בֶּן (1121 a; HNcmsc); אָסָ֖ף (623; HNp); הַמַּזְכִּֽיר (d/2142; HTd/Vhrmsa)."
     },
     {
       "id": "orig.ISA.36.4",
       "verseNumber": 4,
-      "text": "וַיֹּאמֶר אֲלֵיהֶם רַב ־ שָׁקֵה אִמְרוּ ־ נָא אֶל ־ חִזְקִיָּהוּ כֹּֽה ־ אָמַר הַמֶּלֶךְ הַגָּדוֹל מֶלֶךְ אַשּׁוּר מָה הַבִּטָּחוֹן הַזֶּה אֲשֶׁר בָּטָֽחְתָּ ׃ wayō’mer ’ălēyhem rab - šāqēh ’imərw - nā’ ’el - ḥizəqiyāhw kōh - ’āmar hamelekə hagādwōl melekə ’ašwr māh habiṭāḥwōn hazeh ’ăšer bāṭāḥətā . Lematy: וַיֹּאמֶר (559); אֲלֵיהֶם (413); רַב (7262); שָׁקֵה (7262); אִמְרוּ (559); נָא (4994); אֶל (413); חִזְקִיָּהוּ (2396); כֹּֽה (3541); אָמַר (559); הַמֶּלֶךְ (4428); הַגָּדוֹל (1419 a); מֶלֶךְ (4428); אַשּׁוּר (804); מָה (4100); הַבִּטָּחוֹן (986); הַזֶּה (2088); אֲשֶׁר (834 a); בָּטָֽחְתָּ (982)."
+      "text": "וַיֹּ֤אמֶר אֲלֵיהֶם֙ רַב־שָׁקֵ֔ה אִמְרוּ־נָ֖א אֶל־חִזְקִיָּ֑הוּ כֹּֽה־אָמַ֞ר הַמֶּ֤לֶךְ הַגָּדוֹל֙ מֶ֣לֶךְ אַשּׁ֔וּר מָ֧ה הַבִּטָּח֛וֹן הַזֶּ֖ה אֲשֶׁ֥ר בָּטָֽחְתָּ ׃ Lematy: וַיֹּ֤אמֶר (c/559; HC/Vqw3ms); אֲלֵיהֶם֙ (413; HR/Sp3mp); רַב (7262+; HNp); שָׁקֵ֔ה (7262; HNp); אִמְרוּ (559; HVqv2mp); נָ֖א (4994; HTe); אֶל (413; HR); חִזְקִיָּ֑הוּ (2396; HNp); כֹּֽה (3541; HD); אָמַ֞ר (559; HVqp3ms); הַמֶּ֤לֶךְ (d/4428; HTd/Ncmsa); הַגָּדוֹל֙ (d/1419 a; HTd/Aamsa); מֶ֣לֶךְ (4428; HNcmsc); אַשּׁ֔וּר (804; HNp); מָ֧ה (4100; HTi); הַבִּטָּח֛וֹן (d/986; HTd/Ncmsa); הַזֶּ֖ה (d/2088; HTd/Pdxms); אֲשֶׁ֥ר (834 a; HTr); בָּטָֽחְתָּ (982; HVqp2ms)."
     },
     {
       "id": "orig.ISA.36.5",
       "verseNumber": 5,
-      "text": "אָמַרְתִּי אַךְ ־ דְּבַר ־ שְׂפָתַיִם עֵצָה וּגְבוּרָה לַמִּלְחָמָה עַתָּה עַל ־ מִי בָטַחְתָּ כִּי מָרַדְתָּ בִּֽי ׃ ’āmarətiy ’akə - dəbar - šəpātayim ‘ēṣāh wgəbwrāh lamiləḥāmāh ‘atāh ‘al - miy bāṭaḥətā kiy māradətā biy . Lematy: אָמַרְתִּי (559); אַךְ (389); דְּבַר (1697); שְׂפָתַיִם (8193); עֵצָה (6098); וּגְבוּרָה (1369); לַמִּלְחָמָה (4421); עַתָּה (6258); עַל (5921 a); מִי (4310); בָטַחְתָּ (982); כִּי (3588 a); מָרַדְתָּ (4775); בִּֽי (b)."
+      "text": "אָמַ֨רְתִּי֙ אַךְ־דְּבַר־שְׂפָתַ֔יִם עֵצָ֥ה וּגְבוּרָ֖ה לַמִּלְחָמָ֑ה עַתָּה֙ עַל־מִ֣י בָטַ֔חְתָּ כִּ֥י מָרַ֖דְתָּ בִּֽי ׃ Lematy: אָמַ֨רְתִּי֙ (559; HVqp1cs); אַךְ (389; HTa); דְּבַר (1697; HNcmsc); שְׂפָתַ֔יִם (8193; HNcfda); עֵצָ֥ה (6098; HNcfsa); וּגְבוּרָ֖ה (c/1369; HC/Ncfsa); לַמִּלְחָמָ֑ה (l/4421; HRd/Ncfsa); עַתָּה֙ (6258; HD); עַל (5921 a; HR); מִ֣י (4310; HTi); בָטַ֔חְתָּ (982; HVqp2ms); כִּ֥י (3588 a; HC); מָרַ֖דְתָּ (4775; HVqp2ms); בִּֽי (b; HR/Sp1cs)."
     },
     {
       "id": "orig.ISA.36.6",
       "verseNumber": 6,
-      "text": "הִנֵּה בָטַחְתָּ עַל ־ מִשְׁעֶנֶת הַקָּנֶה הָרָצוּץ הַזֶּה עַל ־ מִצְרַיִם אֲשֶׁר יִסָּמֵךְ אִישׁ עָלָיו וּבָא בְכַפּוֹ וּנְקָבָהּ כֵּן פַּרְעֹה מֶֽלֶךְ ־ מִצְרַיִם לְכָֽל ־ הַבֹּטְחִים עָלָֽיו ׃ hinēh bāṭaḥətā ‘al - mišə‘enet haqāneh hārāṣwṣ hazeh ‘al - miṣərayim ’ăšer yisāmēkə ’iyš ‘ālāyw wbā’ bəkapwō wnəqābāh kēn parə‘ōh melekə - miṣərayim ləkāl - habōṭəḥiym ‘ālāyw . Lematy: הִנֵּה (2009); בָטַחְתָּ (982); עַל (5921 a); מִשְׁעֶנֶת (4938 b); הַקָּנֶה (7070); הָרָצוּץ (7533); הַזֶּה (2088); עַל (5921 a); מִצְרַיִם (4714); אֲשֶׁר (834 a); יִסָּמֵךְ (5564); אִישׁ (376); עָלָיו (5921 a); וּבָא (935); בְכַפּוֹ (3709); וּנְקָבָהּ (5344 a); כֵּן (3651 c); פַּרְעֹה (6547); מֶֽלֶךְ (4428); מִצְרַיִם (4714); לְכָֽל (3605); הַבֹּטְחִים (982); עָלָֽיו (5921 a)."
+      "text": "הִנֵּ֣ה בָטַ֡חְתָּ עַל־מִשְׁעֶנֶת֩ הַקָּנֶ֨ה הָרָצ֤וּץ הַזֶּה֙ עַל־מִצְרַ֔יִם אֲשֶׁ֨ר יִסָּמֵ֥ךְ אִישׁ֙ עָלָ֔יו וּבָ֥א בְכַפּ֖וֹ וּנְקָבָ֑הּ כֵּ֚ן פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרַ֔יִם לְכָֽל־הַבֹּטְחִ֖ים עָלָֽיו ׃ Lematy: הִנֵּ֣ה (2009; HTm); בָטַ֡חְתָּ (982; HVqp2ms); עַל (5921 a; HR); מִשְׁעֶנֶת֩ (4938 b; HNcfsc); הַקָּנֶ֨ה (d/7070; HTd/Ncmsa); הָרָצ֤וּץ (d/7533; HTd/Vqsmsa); הַזֶּה֙ (d/2088; HTd/Pdxms); עַל (5921 a; HR); מִצְרַ֔יִם (4714; HNp); אֲשֶׁ֨ר (834 a; HTr); יִסָּמֵ֥ךְ (5564; HVNi3ms); אִישׁ֙ (376; HNcmsa); עָלָ֔יו (5921 a; HR/Sp3ms); וּבָ֥א (c/935; HC/Vqq3ms); בְכַפּ֖וֹ (b/3709; HR/Ncfsc/Sp3ms); וּנְקָבָ֑הּ (c/5344 a; HC/Vqq3ms/Sp3fs); כֵּ֚ן (3651 c; HTm); פַּרְעֹ֣ה (6547; HNp); מֶֽלֶךְ (4428; HNcmsc); מִצְרַ֔יִם (4714; HNp); לְכָֽל (l/3605; HR/Ncmsc); הַבֹּטְחִ֖ים (d/982; HTd/Vqrmpa); עָלָֽיו (5921 a; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.36.7",
       "verseNumber": 7,
-      "text": "וְכִי ־ תֹאמַר אֵלַי אֶל ־ יְהוָה אֱלֹהֵינוּ בָּטָחְנוּ הֲלוֹא ־ הוּא אֲשֶׁר הֵסִיר חִזְקִיָּהוּ אֶת ־ בָּמֹתָיו וְאֶת ־ מִזְבְּחֹתָיו וַיֹּאמֶר לִֽיהוּדָה וְלִירוּשָׁלִַם לִפְנֵי הַמִּזְבֵּחַ הַזֶּה תִּֽשְׁתַּחֲוֽוּ ׃ wəkiy - tō’mar ’ēlay ’el - yəhwāh ’ĕlōhēynw bāṭāḥənw hălwō’ - hw’ ’ăšer hēsiyr ḥizəqiyāhw ’et - bāmōtāyw wə’et - mizəbəḥōtāyw wayō’mer liyhwdāh wəliyrwšālaim lipənēy hamizəbēḥa hazeh tišətaḥăww . Lematy: וְכִי (3588 a); תֹאמַר (559); אֵלַי (413); אֶל (413); יְהוָה (3068); אֱלֹהֵינוּ (430); בָּטָחְנוּ (982); הֲלוֹא (3808); הוּא (1931); אֲשֶׁר (834 a); הֵסִיר (5493); חִזְקִיָּהוּ (2396); אֶת (853); בָּמֹתָיו (1116); וְאֶת (853); מִזְבְּחֹתָיו (4196); וַיֹּאמֶר (559); לִֽיהוּדָה (3063); וְלִירוּשָׁלִַם (l/3389); לִפְנֵי (6440); הַמִּזְבֵּחַ (4196); הַזֶּה (2088); תִּֽשְׁתַּחֲוֽוּ (7812)."
+      "text": "וְכִי־תֹאמַ֣ר אֵלַ֔י אֶל־יְהוָ֥ה אֱלֹהֵ֖ינוּ בָּטָ֑חְנוּ הֲלוֹא־ה֗וּא אֲשֶׁ֨ר הֵסִ֤יר חִזְקִיָּ֨הוּ֙ אֶת־בָּמֹתָ֣יו וְאֶת־מִזְבְּחֹתָ֔יו וַיֹּ֤אמֶר לִֽיהוּדָה֙ וְלִיר֣וּשָׁלִַ֔ם לִפְנֵ֛י הַמִּזְבֵּ֥חַ הַזֶּ֖ה תִּֽשְׁתַּחֲוֽוּ ׃ Lematy: וְכִי (c/3588 a; HC/C); תֹאמַ֣ר (559; HVqi2ms); אֵלַ֔י (413; HR/Sp1cs); אֶל (413; HR); יְהוָ֥ה (3068; HNp); אֱלֹהֵ֖ינוּ (430; HNcmpc/Sp1cp); בָּטָ֑חְנוּ (982; HVqp1cp); הֲלוֹא (i/3808; HTi/Tn); ה֗וּא (1931; HPp3ms); אֲשֶׁ֨ר (834 a; HTr); הֵסִ֤יר (5493; HVhp3ms); חִזְקִיָּ֨הוּ֙ (2396; HNp); אֶת (853; HTo); בָּמֹתָ֣יו (1116; HNcfpc/Sp3ms); וְאֶת (c/853; HC/To); מִזְבְּחֹתָ֔יו (4196; HNcmpc/Sp3ms); וַיֹּ֤אמֶר (c/559; HC/Vqw3ms); לִֽיהוּדָה֙ (l/3063; HR/Np); וְלִיר֣וּשָׁלִַ֔ם (c/l/3389; HC/R/Np); לִפְנֵ֛י (l/6440; HR/Ncbpc); הַמִּזְבֵּ֥חַ (d/4196; HTd/Ncmsa); הַזֶּ֖ה (d/2088; HTd/Pdxms); תִּֽשְׁתַּחֲוֽוּ (7812; HVvi2mp)."
     },
     {
       "id": "orig.ISA.36.8",
       "verseNumber": 8,
-      "text": "וְעַתָּה הִתְעָרֶב נָא אֶת ־ אֲדֹנִי הַמֶּלֶךְ אַשּׁוּר וְאֶתְּנָה לְךָ אַלְפַּיִם סוּסִים אִם ־ תּוּכַל לָתֶת לְךָ רֹכְבִים עֲלֵיהֶֽם ׃ wə‘atāh hitə‘āreb nā’ ’et - ’ădōniy hamelekə ’ašwr wə’etənāh ləkā ’aləpayim swsiym ’im - twkal lātet ləkā rōkəbiym ‘ălēyhem . Lematy: וְעַתָּה (6258); הִתְעָרֶב (6148); נָא (4994); אֶת (854); אֲדֹנִי (113); הַמֶּלֶךְ (4428); אַשּׁוּר (804); וְאֶתְּנָה (5414); לְךָ (l); אַלְפַּיִם (505); סוּסִים (5483 b); אִם (518 a); תּוּכַל (3201); לָתֶת (5414); לְךָ (l); רֹכְבִים (7392); עֲלֵיהֶֽם (5921 a)."
+      "text": "וְעַתָּה֙ הִתְעָ֣רֶב נָ֔א אֶת־אֲדֹנִ֖י הַמֶּ֣לֶךְ אַשּׁ֑וּר וְאֶתְּנָ֤ה לְךָ֙ אַלְפַּ֣יִם סוּסִ֔ים אִם־תּוּכַ֕ל לָ֥תֶת לְךָ֖ רֹכְבִ֥ים עֲלֵיהֶֽם ׃ Lematy: וְעַתָּה֙ (c/6258; HC/D); הִתְעָ֣רֶב (6148; HVtv2ms); נָ֔א (4994; HTe); אֶת (854; HR); אֲדֹנִ֖י (113; HNcmsc/Sp1cs); הַמֶּ֣לֶךְ (d/4428; HTd/Ncmsa); אַשּׁ֑וּר (804; HNp); וְאֶתְּנָ֤ה (c/5414; HC/Vqh1cs); לְךָ֙ (l; HR/Sp2ms); אַלְפַּ֣יִם (505; HAcbpa); סוּסִ֔ים (5483 b; HNcmpa); אִם (518 a; HC); תּוּכַ֕ל (3201; HVqi2ms); לָ֥תֶת (l/5414; HR/Vqc); לְךָ֖ (l; HR/Sp2ms); רֹכְבִ֥ים (7392; HVqrmpa); עֲלֵיהֶֽם (5921 a; HR/Sp3mp)."
     },
     {
       "id": "orig.ISA.36.9",
       "verseNumber": 9,
-      "text": "וְאֵיךְ תָּשִׁיב אֵת פְּנֵי פַחַת אַחַד עַבְדֵי אֲדֹנִי הַקְטַנִּים וַתִּבְטַח לְךָ עַל ־ מִצְרַיִם לְרֶכֶב וּלְפָרָשִֽׁים ׃ wə’ēykə tāšiyb ’ēt pənēy paḥat ’aḥad ‘abədēy ’ădōniy haqəṭaniym watibəṭaḥ ləkā ‘al - miṣərayim lərekeb wləpārāšiym . Lematy: וְאֵיךְ (349 a); תָּשִׁיב (7725); אֵת (853); פְּנֵי (6440); פַחַת (6346); אַחַד (259); עַבְדֵי (5650); אֲדֹנִי (113); הַקְטַנִּים (6996 a); וַתִּבְטַח (982); לְךָ (l); עַל (5921 a); מִצְרַיִם (4714); לְרֶכֶב (7393); וּלְפָרָשִֽׁים (l/6571 b)."
+      "text": "וְאֵ֣יךְ תָּשִׁ֗יב אֵ֠ת פְּנֵ֨י פַחַ֥ת אַחַ֛ד עַבְדֵ֥י אֲדֹנִ֖י הַקְטַנִּ֑ים וַתִּבְטַ֤ח לְךָ֙ עַל־מִצְרַ֔יִם לְרֶ֖כֶב וּלְפָרָשִֽׁים ׃ Lematy: וְאֵ֣יךְ (c/349 a; HC/Ti); תָּשִׁ֗יב (7725; HVhi2ms); אֵ֠ת (853; HTo); פְּנֵ֨י (6440; HNcbpc); פַחַ֥ת (6346; HNcmsc); אַחַ֛ד (259; HAcmsa); עַבְדֵ֥י (5650; HNcmpc); אֲדֹנִ֖י (113; HNcmsc/Sp1cs); הַקְטַנִּ֑ים (d/6996 a; HTd/Aampa); וַתִּבְטַ֤ח (c/982; HC/Vqw2ms); לְךָ֙ (l; HR/Sp2ms); עַל (5921 a; HR); מִצְרַ֔יִם (4714; HNp); לְרֶ֖כֶב (l/7393; HR/Ncmsa); וּלְפָרָשִֽׁים (c/l/6571 b; HC/R/Ncmpa)."
     },
     {
       "id": "orig.ISA.36.10",
       "verseNumber": 10,
-      "text": "וְעַתָּה הֲמִבַּלְעֲדֵי יְהוָה עָלִיתִי עַל ־ הָאָרֶץ הַזֹּאת לְהַשְׁחִיתָהּ יְהוָה אָמַר אֵלַי עֲלֵה אֶל ־ הָאָרֶץ הַזֹּאת וְהַשְׁחִיתָֽהּ ׃ wə‘atāh hămibalə‘ădēy yəhwāh ‘āliytiy ‘al - hā’āreṣ hazō’t ləhašəḥiytāh yəhwāh ’āmar ’ēlay ‘ălēh ’el - hā’āreṣ hazō’t wəhašəḥiytāh . Lematy: וְעַתָּה (6258); הֲמִבַּלְעֲדֵי (m/1107); יְהוָה (3068); עָלִיתִי (5927); עַל (5921 a); הָאָרֶץ (776); הַזֹּאת (2063); לְהַשְׁחִיתָהּ (7843); יְהוָה (3068); אָמַר (559); אֵלַי (413); עֲלֵה (5927); אֶל (413); הָאָרֶץ (776); הַזֹּאת (2063); וְהַשְׁחִיתָֽהּ (7843)."
+      "text": "וְעַתָּה֙ הֲמִבַּלְעֲדֵ֣י יְהוָ֔ה עָלִ֛יתִי עַל־הָאָ֥רֶץ הַזֹּ֖את לְהַשְׁחִיתָ֑הּ יְהוָה֙ אָמַ֣ר אֵלַ֔י עֲלֵ֛ה אֶל־הָאָ֥רֶץ הַזֹּ֖את וְהַשְׁחִיתָֽהּ ׃ Lematy: וְעַתָּה֙ (c/6258; HC/D); הֲמִבַּלְעֲדֵ֣י (i/m/1107; HTi/R/R); יְהוָ֔ה (3068; HNp); עָלִ֛יתִי (5927; HVqp1cs); עַל (5921 a; HR); הָאָ֥רֶץ (d/776; HTd/Ncbsa); הַזֹּ֖את (d/2063; HTd/Pdxfs); לְהַשְׁחִיתָ֑הּ (l/7843; HR/Vhc/Sp3fs); יְהוָה֙ (3068; HNp); אָמַ֣ר (559; HVqp3ms); אֵלַ֔י (413; HR/Sp1cs); עֲלֵ֛ה (5927; HVqv2ms); אֶל (413; HR); הָאָ֥רֶץ (d/776; HTd/Ncbsa); הַזֹּ֖את (d/2063; HTd/Pdxfs); וְהַשְׁחִיתָֽהּ (c/7843; HC/Vhv2ms/Sp3fs)."
     },
     {
       "id": "orig.ISA.36.11",
       "verseNumber": 11,
-      "text": "וַיֹּאמֶר אֶלְיָקִים וְשֶׁבְנָא וְיוֹאָח אֶל ־ רַב ־ שָׁקֵה דַּבֶּר ־ נָא אֶל ־ עֲבָדֶיךָ אֲרָמִית כִּי שֹׁמְעִים אֲנָחְנוּ וְאַל ־ תְּדַבֵּר אֵלֵינוּ יְהוּדִית בְּאָזְנֵי הָעָם אֲשֶׁר עַל ־ הַחוֹמָֽה ׃ wayō’mer ’eləyāqiym wəšebənā’ wəywō’āḥ ’el - rab - šāqēh daber - nā’ ’el - ‘ăbādeykā ’ărāmiyt kiy šōmə‘iym ’ănāḥənw wə’al - tədabēr ’ēlēynw yəhwdiyt bə’āzənēy hā‘ām ’ăšer ‘al - haḥwōmāh . Lematy: וַיֹּאמֶר (559); אֶלְיָקִים (471); וְשֶׁבְנָא (7644); וְיוֹאָח (3098); אֶל (413); רַב (7262); שָׁקֵה (7262); דַּבֶּר (1696); נָא (4994); אֶל (413); עֲבָדֶיךָ (5650); אֲרָמִית (762); כִּי (3588 a); שֹׁמְעִים (8085); אֲנָחְנוּ (587); וְאַל (408); תְּדַבֵּר (1696); אֵלֵינוּ (413); יְהוּדִית (3066); בְּאָזְנֵי (241); הָעָם (5971 a); אֲשֶׁר (834 a); עַל (5921 a); הַחוֹמָֽה (2346)."
+      "text": "וַיֹּ֣אמֶר אֶלְיָקִים֩ וְשֶׁבְנָ֨א וְיוֹאָ֜ח אֶל־רַב־שָׁקֵ֗ה דַּבֶּר־נָ֤א אֶל־עֲבָדֶ֨יךָ֙ אֲרָמִ֔ית כִּ֥י שֹׁמְעִ֖ים אֲנָ֑חְנוּ וְאַל־תְּדַבֵּ֤ר אֵלֵ֨ינוּ֙ יְהוּדִ֔ית בְּאָזְנֵ֣י הָעָ֔ם אֲשֶׁ֖ר עַל־הַחוֹמָֽה ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֶלְיָקִים֩ (471; HNp); וְשֶׁבְנָ֨א (c/7644; HC/Np); וְיוֹאָ֜ח (c/3098; HC/Np); אֶל (413; HR); רַב (7262+; HNp); שָׁקֵ֗ה (7262; HNp); דַּבֶּר (1696; HVpv2ms); נָ֤א (4994; HTe); אֶל (413; HR); עֲבָדֶ֨יךָ֙ (5650; HNcmpc/Sp2ms); אֲרָמִ֔ית (762; HNgfsa); כִּ֥י (3588 a; HC); שֹׁמְעִ֖ים (8085; HVqrmpa); אֲנָ֑חְנוּ (587; HPp1cp); וְאַל (c/408; HC/Tn); תְּדַבֵּ֤ר (1696; HVpj2ms); אֵלֵ֨ינוּ֙ (413; HR/Sp1cp); יְהוּדִ֔ית (3066; HNgfsa); בְּאָזְנֵ֣י (b/241; HR/Ncfdc); הָעָ֔ם (d/5971 a; HTd/Ncmsa); אֲשֶׁ֖ר (834 a; HTr); עַל (5921 a; HR); הַחוֹמָֽה (d/2346; HTd/Ncfsa)."
     },
     {
       "id": "orig.ISA.36.12",
       "verseNumber": 12,
-      "text": "וַיֹּאמֶר רַב ־ שָׁקֵה הַאֶל אֲדֹנֶיךָ וְאֵלֶיךָ שְׁלָחַנִי אֲדֹנִי לְדַבֵּר אֶת ־ הַדְּבָרִים הָאֵלֶּה הֲלֹא עַל ־ הָאֲנָשִׁים הַיֹּֽשְׁבִים עַל ־ הַחוֹמָה לֶאֱכֹל אֶת ־ חראיהם צוֹאָתָם וְלִשְׁתּוֹת אֶת ־ שיניהם מֵימֵי רַגְלֵיהֶם עִמָּכֶֽם ׃ wayō’mer rab - šāqēh ha’el ’ădōneykā wə’ēleykā šəlāḥaniy ’ădōniy lədabēr ’et - hadəbāriym hā’ēleh hălō’ ‘al - hā’ănāšiym hayōšəbiym ‘al - haḥwōmāh le’ĕkōl ’et - ḥr’yhm ṣwō’ātām wəlišətwōt ’et - šynyhm mēymēy ragəlēyhem ‘imākem . Lematy: וַיֹּאמֶר (559); רַב (7262); שָׁקֵה (7262); הַאֶל (413); אֲדֹנֶיךָ (113); וְאֵלֶיךָ (413); שְׁלָחַנִי (7971); אֲדֹנִי (113); לְדַבֵּר (1696); אֶת (853); הַדְּבָרִים (1697); הָאֵלֶּה (428); הֲלֹא (3808); עַל (5921 a); הָאֲנָשִׁים (376); הַיֹּֽשְׁבִים (3427); עַל (5921 a); הַחוֹמָה (2346); לֶאֱכֹל (398); אֶת (853); חראיהם (2716); צוֹאָתָם (6675); וְלִשְׁתּוֹת (l/8354); אֶת (853); שיניהם (7890); מֵימֵי (4325); רַגְלֵיהֶם (7272); עִמָּכֶֽם (5973 a)."
+      "text": "וַיֹּ֣אמֶר רַב־שָׁקֵ֗ה הַאֶ֨ל אֲדֹנֶ֤יךָ וְאֵלֶ֨יךָ֙ שְׁלָחַ֣נִי אֲדֹנִ֔י לְדַבֵּ֖ר אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה הֲלֹ֣א עַל־הָאֲנָשִׁ֗ים הַיֹּֽשְׁבִים֙ עַל־הַ֣חוֹמָ֔ה לֶאֱכֹ֣ל אֶת־[ketiw: חראיהם] צוֹאָתָ֗ם וְלִשְׁתּ֛וֹת אֶת־[ketiw: שיניהם] מֵימֵ֥י רַגְלֵיהֶ֖ם עִמָּכֶֽם ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); רַב (7262+; HNp); שָׁקֵ֗ה (7262; HNp); הַאֶ֨ל (i/413; HTi/R); אֲדֹנֶ֤יךָ (113; HNcmpc/Sp2ms); וְאֵלֶ֨יךָ֙ (c/413; HC/R/Sp2ms); שְׁלָחַ֣נִי (7971; HVqp3ms/Sp1cs); אֲדֹנִ֔י (113; HNcmsc/Sp1cs); לְדַבֵּ֖ר (l/1696; HR/Vpc); אֶת (853; HTo); הַדְּבָרִ֣ים (d/1697; HTd/Ncmpa); הָאֵ֑לֶּה (d/428; HTd/Pdxcp); הֲלֹ֣א (i/3808; HTi/Tn); עַל (5921 a; HR); הָאֲנָשִׁ֗ים (d/376; HTd/Ncmpa); הַיֹּֽשְׁבִים֙ (d/3427; HTd/Vqrmpa); עַל (5921 a; HR); הַ֣חוֹמָ֔ה (d/2346; HTd/Ncfsa); לֶאֱכֹ֣ל (l/398; HR/Vqc); אֶת (853; HTo); צוֹאָתָ֗ם (6675; HNcfsc/Sp3mp; ketiw חראיהם 2716; HNcmpc/Sp3mp); וְלִשְׁתּ֛וֹת (c/l/8354; HC/R/Vqc); אֶת (853; HTo); מֵימֵ֥י (4325; HNcmpc; ketiw שיניהם 7890; HNcmpc/Sp3mp); רַגְלֵיהֶ֖ם (7272; HNcfdc/Sp3mp); עִמָּכֶֽם (5973 a; HR/Sp2mp)."
     },
     {
       "id": "orig.ISA.36.13",
       "verseNumber": 13,
-      "text": "וַֽיַּעֲמֹד רַב ־ שָׁקֵה וַיִּקְרָא בְקוֹל ־ גָּדוֹל יְהוּדִית וַיֹּאמֶר שִׁמְעוּ אֶת ־ דִּבְרֵי הַמֶּלֶךְ הַגָּדוֹל מֶלֶךְ אַשּֽׁוּר ׃ waya‘ămōd rab - šāqēh wayiqərā’ bəqwōl - gādwōl yəhwdiyt wayō’mer šimə‘w ’et - dibərēy hamelekə hagādwōl melekə ’ašwr . Lematy: וַֽיַּעֲמֹד (5975); רַב (7262); שָׁקֵה (7262); וַיִּקְרָא (7121); בְקוֹל (6963 a); גָּדוֹל (1419 a); יְהוּדִית (3066); וַיֹּאמֶר (559); שִׁמְעוּ (8085); אֶת (853); דִּבְרֵי (1697); הַמֶּלֶךְ (4428); הַגָּדוֹל (1419 a); מֶלֶךְ (4428); אַשּֽׁוּר (804)."
+      "text": "וַֽיַּעֲמֹד֙ רַב־שָׁקֵ֔ה וַיִּקְרָ֥א בְקוֹל־גָּד֖וֹל יְהוּדִ֑ית וַיֹּ֕אמֶר שִׁמְע֗וּ אֶת־דִּבְרֵ֛י הַמֶּ֥לֶךְ הַגָּד֖וֹל מֶ֥לֶךְ אַשּֽׁוּר ׃ Lematy: וַֽיַּעֲמֹד֙ (c/5975; HC/Vqw3ms); רַב (7262+; HNp); שָׁקֵ֔ה (7262; HNp); וַיִּקְרָ֥א (c/7121; HC/Vqw3ms); בְקוֹל (b/6963 a; HR/Ncmsa); גָּד֖וֹל (1419 a; HAamsa); יְהוּדִ֑ית (3066; HNgfsa); וַיֹּ֕אמֶר (c/559; HC/Vqw3ms); שִׁמְע֗וּ (8085; HVqv2mp); אֶת (853; HTo); דִּבְרֵ֛י (1697; HNcmpc); הַמֶּ֥לֶךְ (d/4428; HTd/Ncmsa); הַגָּד֖וֹל (d/1419 a; HTd/Aamsa); מֶ֥לֶךְ (4428; HNcmsc); אַשּֽׁוּר (804; HNp)."
     },
     {
       "id": "orig.ISA.36.14",
       "verseNumber": 14,
-      "text": "כֹּה אָמַר הַמֶּלֶךְ אַל ־ יַשִּׁא לָכֶם חִזְקִיָּהוּ כִּי לֹֽא ־ יוּכַל לְהַצִּיל אֶתְכֶֽם ׃ kōh ’āmar hamelekə ’al - yaši’ lākem ḥizəqiyāhw kiy lō’ - ywkal ləhaṣiyl ’etəkem . Lematy: כֹּה (3541); אָמַר (559); הַמֶּלֶךְ (4428); אַל (408); יַשִּׁא (5377); לָכֶם (l); חִזְקִיָּהוּ (2396); כִּי (3588 a); לֹֽא (3808); יוּכַל (3201); לְהַצִּיל (5337); אֶתְכֶֽם (853)."
+      "text": "כֹּ֚ה אָמַ֣ר הַמֶּ֔לֶךְ אַל־יַשִּׁ֥א לָכֶ֖ם חִזְקִיָּ֑הוּ כִּ֥י לֹֽא־יוּכַ֖ל לְהַצִּ֥יל אֶתְכֶֽם ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); הַמֶּ֔לֶךְ (d/4428; HTd/Ncmsa); אַל (408; HTn); יַשִּׁ֥א (5377; HVhj3ms); לָכֶ֖ם (l; HR/Sp2mp); חִזְקִיָּ֑הוּ (2396; HNp); כִּ֥י (3588 a; HC); לֹֽא (3808; HTn); יוּכַ֖ל (3201; HVqi3ms); לְהַצִּ֥יל (l/5337; HR/Vhc); אֶתְכֶֽם (853; HTo/Sp2mp)."
     },
     {
       "id": "orig.ISA.36.15",
       "verseNumber": 15,
-      "text": "וְאַל ־ יַבְטַח אֶתְכֶם חִזְקִיָּהוּ אֶל ־ יְהוָה לֵאמֹר הַצֵּל יַצִּילֵנוּ יְהוָה לֹא תִנָּתֵן הָעִיר הַזֹּאת בְּיַד מֶלֶךְ אַשּֽׁוּר ׃ wə’al - yabəṭaḥ ’etəkem ḥizəqiyāhw ’el - yəhwāh lē’mōr haṣēl yaṣiylēnw yəhwāh lō’ tinātēn hā‘iyr hazō’t bəyad melekə ’ašwr . Lematy: וְאַל (408); יַבְטַח (982); אֶתְכֶם (853); חִזְקִיָּהוּ (2396); אֶל (413); יְהוָה (3068); לֵאמֹר (559); הַצֵּל (5337); יַצִּילֵנוּ (5337); יְהוָה (3068); לֹא (3808); תִנָּתֵן (5414); הָעִיר (5892 b); הַזֹּאת (2063); בְּיַד (3027); מֶלֶךְ (4428); אַשּֽׁוּר (804)."
+      "text": "וְאַל־יַבְטַ֨ח אֶתְכֶ֤ם חִזְקִיָּ֨הוּ֙ אֶל־יְהוָ֣ה לֵאמֹ֔ר הַצֵּ֥ל יַצִּילֵ֖נוּ יְהוָ֑ה לֹ֤א תִנָּתֵן֙ הָעִ֣יר הַזֹּ֔את בְּיַ֖ד מֶ֥לֶךְ אַשּֽׁוּר ׃ Lematy: וְאַל (c/408; HC/Tn); יַבְטַ֨ח (982; HVhj3ms); אֶתְכֶ֤ם (853; HTo/Sp2mp); חִזְקִיָּ֨הוּ֙ (2396; HNp); אֶל (413; HR); יְהוָ֣ה (3068; HNp); לֵאמֹ֔ר (l/559; HR/Vqc); הַצֵּ֥ל (5337; HVha); יַצִּילֵ֖נוּ (5337; HVhi3ms/Sp1cp); יְהוָ֑ה (3068; HNp); לֹ֤א (3808; HTn); תִנָּתֵן֙ (5414; HVNi3fs); הָעִ֣יר (d/5892 b; HTd/Ncfsa); הַזֹּ֔את (d/2063; HTd/Pdxfs); בְּיַ֖ד (b/3027; HR/Ncbsc); מֶ֥לֶךְ (4428; HNcmsc); אַשּֽׁוּר (804; HNp)."
     },
     {
       "id": "orig.ISA.36.16",
       "verseNumber": 16,
-      "text": "אַֽל ־ תִּשְׁמְעוּ אֶל ־ חִזְקִיָּהוּ כִּי כֹה אָמַר הַמֶּלֶךְ אַשּׁוּר עֲשֽׂוּ ־ אִתִּי בְרָכָה וּצְאוּ אֵלַי וְאִכְלוּ אִישׁ ־ גַּפְנוֹ וְאִישׁ תְּאֵנָתוֹ וּשְׁתוּ אִישׁ מֵי ־ בוֹרֽוֹ ׃ ’al - tišəmə‘w ’el - ḥizəqiyāhw kiy kōh ’āmar hamelekə ’ašwr ‘ăšw - ’itiy bərākāh wṣə’w ’ēlay wə’ikəlw ’iyš - gapənwō wə’iyš tə’ēnātwō wšətw ’iyš mēy - bwōrwō . Lematy: אַֽל (408); תִּשְׁמְעוּ (8085); אֶל (413); חִזְקִיָּהוּ (2396); כִּי (3588 a); כֹה (3541); אָמַר (559); הַמֶּלֶךְ (4428); אַשּׁוּר (804); עֲשֽׂוּ (6213 a); אִתִּי (854); בְרָכָה (1293); וּצְאוּ (3318); אֵלַי (413); וְאִכְלוּ (398); אִישׁ (376); גַּפְנוֹ (1612); וְאִישׁ (376); תְּאֵנָתוֹ (8384); וּשְׁתוּ (8354); אִישׁ (376); מֵי (4325); בוֹרֽוֹ (953 a)."
+      "text": "אַֽל־תִּשְׁמְע֖וּ אֶל־חִזְקִיָּ֑הוּ ס כִּי֩ כֹ֨ה אָמַ֜ר הַמֶּ֣לֶךְ אַשּׁ֗וּר עֲשֽׂוּ־אִתִּ֤י בְרָכָה֙ וּצְא֣וּ אֵלַ֔י וְאִכְל֤וּ אִישׁ־גַּפְנוֹ֙ וְאִ֣ישׁ תְּאֵנָת֔וֹ וּשְׁת֖וּ אִ֥ישׁ מֵי־בוֹרֽוֹ ׃ Lematy: אַֽל (408; HTn); תִּשְׁמְע֖וּ (8085; HVqj2mp); אֶל (413; HR); חִזְקִיָּ֑הוּ (2396; HNp); כִּי֩ (3588 a; HC); כֹ֨ה (3541; HD); אָמַ֜ר (559; HVqp3ms); הַמֶּ֣לֶךְ (d/4428; HTd/Ncmsa); אַשּׁ֗וּר (804; HNp); עֲשֽׂוּ (6213 a; HVqv2mp); אִתִּ֤י (854; HR/Sp1cs); בְרָכָה֙ (1293; HNcfsa); וּצְא֣וּ (c/3318; HC/Vqv2mp); אֵלַ֔י (413; HR/Sp1cs); וְאִכְל֤וּ (c/398; HC/Vqv2mp); אִישׁ (376; HNcmsa); גַּפְנוֹ֙ (1612; HNcbsc/Sp3ms); וְאִ֣ישׁ (c/376; HC/Ncmsa); תְּאֵנָת֔וֹ (8384; HNcfsc/Sp3ms); וּשְׁת֖וּ (c/8354; HC/Vqv2mp); אִ֥ישׁ (376; HNcmsa); מֵי (4325; HNcmpc); בוֹרֽוֹ (953 a; HNcmsc/Sp3ms)."
     },
     {
       "id": "orig.ISA.36.17",
       "verseNumber": 17,
-      "text": "עַד ־ בֹּאִי וְלָקַחְתִּי אֶתְכֶם אֶל ־ אֶרֶץ כְּאַרְצְכֶם אֶרֶץ דָּגָן וְתִירוֹשׁ אֶרֶץ לֶחֶם וּכְרָמִֽים ׃ ‘ad - bō’iy wəlāqaḥətiy ’etəkem ’el - ’ereṣ kə’arəṣəkem ’ereṣ dāgān wətiyrwōš ’ereṣ leḥem wkərāmiym . Lematy: עַד (5704); בֹּאִי (935); וְלָקַחְתִּי (3947); אֶתְכֶם (853); אֶל (413); אֶרֶץ (776); כְּאַרְצְכֶם (776); אֶרֶץ (776); דָּגָן (1715); וְתִירוֹשׁ (8492); אֶרֶץ (776); לֶחֶם (3899); וּכְרָמִֽים (3754)."
+      "text": "עַד־בֹּאִ֕י וְלָקַחְתִּ֥י אֶתְכֶ֖ם אֶל־אֶ֣רֶץ כְּאַרְצְכֶ֑ם אֶ֤רֶץ דָּגָן֙ וְתִיר֔וֹשׁ אֶ֥רֶץ לֶ֖חֶם וּכְרָמִֽים ׃ Lematy: עַד (5704; HR); בֹּאִ֕י (935; HVqc/Sp1cs); וְלָקַחְתִּ֥י (c/3947; HC/Vqq1cs); אֶתְכֶ֖ם (853; HTo/Sp2mp); אֶל (413; HR); אֶ֣רֶץ (776; HNcbsa); כְּאַרְצְכֶ֑ם (k/776; HR/Ncbsc/Sp2mp); אֶ֤רֶץ (776; HNcbsc); דָּגָן֙ (1715; HNcmsa); וְתִיר֔וֹשׁ (c/8492; HC/Ncmsa); אֶ֥רֶץ (776; HNcbsc); לֶ֖חֶם (3899; HNcbsa); וּכְרָמִֽים (c/3754; HC/Ncbpa)."
     },
     {
       "id": "orig.ISA.36.18",
       "verseNumber": 18,
-      "text": "פֶּן ־ יַסִּית אֶתְכֶם חִזְקִיָּהוּ לֵאמֹר יְהוָה יַצִּילֵנוּ הַהִצִּילוּ אֱלֹהֵי הַגּוֹיִם אִישׁ אֶת ־ אַרְצוֹ מִיַּד מֶלֶךְ אַשּֽׁוּר ׃ pen - yasiyt ’etəkem ḥizəqiyāhw lē’mōr yəhwāh yaṣiylēnw hahiṣiylw ’ĕlōhēy hagwōyim ’iyš ’et - ’arəṣwō miyad melekə ’ašwr . Lematy: פֶּן (6435); יַסִּית (5496); אֶתְכֶם (853); חִזְקִיָּהוּ (2396); לֵאמֹר (559); יְהוָה (3068); יַצִּילֵנוּ (5337); הַהִצִּילוּ (5337); אֱלֹהֵי (430); הַגּוֹיִם (1471 a); אִישׁ (376); אֶת (853); אַרְצוֹ (776); מִיַּד (3027); מֶלֶךְ (4428); אַשּֽׁוּר (804)."
+      "text": "פֶּן־יַסִּ֨ית אֶתְכֶ֤ם חִזְקִיָּ֨הוּ֙ לֵאמֹ֔ר יְהוָ֖ה יַצִּילֵ֑נוּ הַהִצִּ֜ילוּ אֱלֹהֵ֤י הַגּוֹיִם֙ אִ֣ישׁ אֶת־אַרְצ֔וֹ מִיַּ֖ד מֶ֥לֶךְ אַשּֽׁוּר ׃ Lematy: פֶּן (6435; HC); יַסִּ֨ית (5496; HVhi3ms); אֶתְכֶ֤ם (853; HTo/Sp2mp); חִזְקִיָּ֨הוּ֙ (2396; HNp); לֵאמֹ֔ר (l/559; HR/Vqc); יְהוָ֖ה (3068; HNp); יַצִּילֵ֑נוּ (5337; HVhi3ms/Sp1cp); הַהִצִּ֜ילוּ (d/5337; HTi/Vhp3cp); אֱלֹהֵ֤י (430; HNcmpc); הַגּוֹיִם֙ (d/1471 a; HTd/Ncmpa); אִ֣ישׁ (376; HNcmsa); אֶת (853; HTo); אַרְצ֔וֹ (776; HNcbsc/Sp3ms); מִיַּ֖ד (m/3027; HR/Ncbsc); מֶ֥לֶךְ (4428; HNcmsc); אַשּֽׁוּר (804; HNp)."
     },
     {
       "id": "orig.ISA.36.19",
       "verseNumber": 19,
-      "text": "אַיֵּה אֱלֹהֵי חֲמָת וְאַרְפָּד אַיֵּה אֱלֹהֵי סְפַרְוָיִם וְכִֽי ־ הִצִּילוּ אֶת ־ שֹׁמְרוֹן מִיָּדִֽי ׃ ’ayēh ’ĕlōhēy ḥămāt wə’arəpād ’ayēh ’ĕlōhēy səparəwāyim wəkiy - hiṣiylw ’et - šōmərwōn miyādiy . Lematy: אַיֵּה (346); אֱלֹהֵי (430); חֲמָת (2574); וְאַרְפָּד (774); אַיֵּה (346); אֱלֹהֵי (430); סְפַרְוָיִם (5617); וְכִֽי (3588 a); הִצִּילוּ (5337); אֶת (853); שֹׁמְרוֹן (8111); מִיָּדִֽי (3027)."
+      "text": "אַיֵּ֞ה אֱלֹהֵ֤י חֲמָת֙ וְאַרְפָּ֔ד אַיֵּ֖ה אֱלֹהֵ֣י סְפַרְוָ֑יִם וְכִֽי־הִצִּ֥ילוּ אֶת־שֹׁמְר֖וֹן מִיָּדִֽי ׃ Lematy: אַיֵּ֞ה (346; HTi); אֱלֹהֵ֤י (430; HNcmpc); חֲמָת֙ (2574; HNp); וְאַרְפָּ֔ד (c/774; HC/Np); אַיֵּ֖ה (346; HTi); אֱלֹהֵ֣י (430; HNcmpc); סְפַרְוָ֑יִם (5617; HNp); וְכִֽי (c/3588 a; HC/C); הִצִּ֥ילוּ (5337; HVhp3cp); אֶת (853; HTo); שֹׁמְר֖וֹן (8111; HNp); מִיָּדִֽי (m/3027; HR/Ncbsc/Sp1cs)."
     },
     {
       "id": "orig.ISA.36.20",
       "verseNumber": 20,
-      "text": "מִי בְּכָל ־ אֱלֹהֵי הָֽאֲרָצוֹת הָאֵלֶּה אֲשֶׁר ־ הִצִּילוּ אֶת ־ אַרְצָם מִיָּדִי כִּֽי ־ יַצִּיל יְהוָה אֶת ־ יְרוּשָׁלִַם מִיָּדִֽי ׃ miy bəkāl - ’ĕlōhēy hā’ărāṣwōt hā’ēleh ’ăšer - hiṣiylw ’et - ’arəṣām miyādiy kiy - yaṣiyl yəhwāh ’et - yərwšālaim miyādiy . Lematy: מִי (4310); בְּכָל (3605); אֱלֹהֵי (430); הָֽאֲרָצוֹת (776); הָאֵלֶּה (428); אֲשֶׁר (834 a); הִצִּילוּ (5337); אֶת (853); אַרְצָם (776); מִיָּדִי (3027); כִּֽי (3588 a); יַצִּיל (5337); יְהוָה (3068); אֶת (853); יְרוּשָׁלִַם (3389); מִיָּדִֽי (3027)."
+      "text": "מִ֗י בְּכָל־אֱלֹהֵ֤י הָֽאֲרָצוֹת֙ הָאֵ֔לֶּה אֲשֶׁר־הִצִּ֥ילוּ אֶת־אַרְצָ֖ם מִיָּדִ֑י כִּֽי־יַצִּ֧יל יְהוָ֛ה אֶת־יְרוּשָׁלִַ֖ם מִיָּדִֽי ׃ Lematy: מִ֗י (4310; HTi); בְּכָל (b/3605; HR/Ncmsc); אֱלֹהֵ֤י (430; HNcmpc); הָֽאֲרָצוֹת֙ (d/776; HTd/Ncbpa); הָאֵ֔לֶּה (d/428; HTd/Pdxcp); אֲשֶׁר (834 a; HTr); הִצִּ֥ילוּ (5337; HVhp3cp); אֶת (853; HTo); אַרְצָ֖ם (776; HNcbsc/Sp3mp); מִיָּדִ֑י (m/3027; HR/Ncbsc/Sp1cs); כִּֽי (3588 a; HC); יַצִּ֧יל (5337; HVhi3ms); יְהוָ֛ה (3068; HNp); אֶת (853; HTo); יְרוּשָׁלִַ֖ם (3389; HNp); מִיָּדִֽי (m/3027; HR/Ncbsc/Sp1cs)."
     },
     {
       "id": "orig.ISA.36.21",
       "verseNumber": 21,
-      "text": "וַֽיַּחֲרִישׁוּ וְלֹֽא ־ עָנוּ אֹתוֹ דָּבָר כִּֽי ־ מִצְוַת הַמֶּלֶךְ הִיא לֵאמֹר לֹא תַעֲנֻֽהוּ ׃ wayaḥăriyšw wəlō’ - ‘ānw ’ōtwō dābār kiy - miṣəwat hamelekə hiy’ lē’mōr lō’ ta‘ănuhw . Lematy: וַֽיַּחֲרִישׁוּ (2790 b); וְלֹֽא (3808); עָנוּ (6030 b); אֹתוֹ (853); דָּבָר (1697); כִּֽי (3588 a); מִצְוַת (4687); הַמֶּלֶךְ (4428); הִיא (1931); לֵאמֹר (559); לֹא (3808); תַעֲנֻֽהוּ (6030 b)."
+      "text": "וַֽיַּחֲרִ֔ישׁוּ וְלֹֽא־עָנ֥וּ אֹת֖וֹ דָּבָ֑ר כִּֽי־מִצְוַ֨ת הַמֶּ֥לֶךְ הִ֛יא לֵאמֹ֖ר לֹ֥א תַעֲנֻֽהוּ ׃ Lematy: וַֽיַּחֲרִ֔ישׁוּ (c/2790 b; HC/Vhw3mp); וְלֹֽא (c/3808; HC/Tn); עָנ֥וּ (6030 b; HVqp3cp); אֹת֖וֹ (853; HTo/Sp3ms); דָּבָ֑ר (1697; HNcmsa); כִּֽי (3588 a; HC); מִצְוַ֨ת (4687; HNcfsc); הַמֶּ֥לֶךְ (d/4428; HTd/Ncmsa); הִ֛יא (1931; HPp3fs); לֵאמֹ֖ר (l/559; HR/Vqc); לֹ֥א (3808; HTn); תַעֲנֻֽהוּ (6030 b; HVqi2mp/Sp3ms)."
     },
     {
       "id": "orig.ISA.36.22",
       "verseNumber": 22,
-      "text": "וַיָּבֹא אֶלְיָקִים בֶּן ־ חִלְקִיָּהוּ אֲשֶׁר ־ עַל ־ הַבַּיִת וְשֶׁבְנָא הַסּוֹפֵר וְיוֹאָח בֶּן ־ אָסָף הַמַּזְכִּיר אֶל ־ חִזְקִיָּהוּ קְרוּעֵי בְגָדִים וַיַּגִּידוּ לוֹ אֵת דִּבְרֵי רַב ־ שָׁקֵֽה ׃ wayābō’ ’eləyāqiym ben - ḥiləqiyāhw ’ăšer - ‘al - habayit wəšebənā’ haswōpēr wəywō’āḥ ben - ’āsāp hamazəkiyr ’el - ḥizəqiyāhw qərw‘ēy bəgādiym wayagiydw lwō ’ēt dibərēy rab - šāqēh . Lematy: וַיָּבֹא (935); אֶלְיָקִים (471); בֶּן (1121 a); חִלְקִיָּהוּ (2518); אֲשֶׁר (834 a); עַל (5921 a); הַבַּיִת (1004 b); וְשֶׁבְנָא (7644); הַסּוֹפֵר (5608 b); וְיוֹאָח (3098); בֶּן (1121 a); אָסָף (623); הַמַּזְכִּיר (2142); אֶל (413); חִזְקִיָּהוּ (2396); קְרוּעֵי (7167); בְגָדִים (899 b); וַיַּגִּידוּ (5046); לוֹ (l); אֵת (853); דִּבְרֵי (1697); רַב (7262); שָׁקֵֽה (7262)."
+      "text": "וַיָּבֹ֣א אֶלְיָקִ֣ים בֶּן־חִלְקִיָּ֣הוּ אֲשֶׁר־עַל־הַ֠בַּיִת וְשֶׁבְנָ֨א הַסּוֹפֵ֜ר וְיוֹאָ֨ח בֶּן־אָסָ֧ף הַמַּזְכִּ֛יר אֶל־חִזְקִיָּ֖הוּ קְרוּעֵ֣י בְגָדִ֑ים וַיַּגִּ֣ידוּ ל֔וֹ אֵ֖ת דִּבְרֵ֥י רַב־שָׁקֵֽה ׃ ס Lematy: וַיָּבֹ֣א (c/935; HC/Vqw3ms); אֶלְיָקִ֣ים (471; HNp); בֶּן (1121 a; HNcmsc); חִלְקִיָּ֣הוּ (2518; HNp); אֲשֶׁר (834 a; HTr); עַל (5921 a; HR); הַ֠בַּיִת (d/1004 b; HTd/Ncmsa); וְשֶׁבְנָ֨א (c/7644; HC/Np); הַסּוֹפֵ֜ר (d/5608 b; HTd/Ncmsa); וְיוֹאָ֨ח (c/3098; HC/Np); בֶּן (1121 a; HNcmsc); אָסָ֧ף (623; HNp); הַמַּזְכִּ֛יר (d/2142; HTd/Vhrmsa); אֶל (413; HR); חִזְקִיָּ֖הוּ (2396; HNp); קְרוּעֵ֣י (7167; HVqsmpc); בְגָדִ֑ים (899 b; HNcmpa); וַיַּגִּ֣ידוּ (c/5046; HC/Vhw3mp); ל֔וֹ (l; HR/Sp3ms); אֵ֖ת (853; HTo); דִּבְרֵ֥י (1697; HNcmpc); רַב (7262+; HNp); שָׁקֵֽה (7262; HNp)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.36.1",
+      "id": "study.ISA.36",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: najazd i zdobycie miast Judy → Rabszak przy górnej sadzawce → „co to za ufność?” → złamana trzcina Egiptu → zarzut o usunięcie wyżyn → zakład o dwa tysiące koni → „PAN powiedział do mnie” → prośba o aramejski → groźba głodu → mowa po judzku do ludu na murze → obietnica winorośli i figi → bogowie narodów → milczenie → rozdarte szaty. Rabszak (רַב־שָׁקֵה) to tytuł urzędnika asyryjskiego, nie imię; zachowany jako nazwa własna według zwyczaju polskich przekładów, zobacz kartę. Mowa Rabszaka jest teologią strachu: miesza prawdę (Egipt jest złamaną trzciną) z kłamstwem (PAN kazał zniszczyć ziemię). Przekład nie poprawia jego słów. Wulgaryzm wersetu dwunastego oddany wprost („własne odchody”, „własny mocz”) według brzmienia czytanego (qere), bez łagodzenia groźby oblężenia. Milczenie ludu (werset dwudziesty pierwszy) jest posłuszeństwem rozkazowi króla, nie brakiem odpowiedzi. Karty decyzji רַב־שָׁקֵה (werset drugi i dalej). A) „Rabszak” jako nazwa własna (rekomenduję; zwyczaj polskich przekładów) czy B) „wielki podczaszy” jako tytuł urzędnika (dosłowniej, mniej rozpoznawalnie)? Status: YELLOW. עֲשׂוּ־אִתִּי בְרָכָה (werset szesnasty). A) „Zawrzyjcie ze mną pokój” (rekomenduję; idiom kapitulacji) czy B) „Uczyńcie ze mną błogosławieństwo” (dosłowniej, niezrozumiale)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: Sanheryb, król Asyrii, wyruszający w czternastym roku króla Ezechiasza przeciw wszystkim warownym miastom Judy i zdobywający je, Rabszak posłany z Lakisz do Jerozolimy z wielkim wojskiem i stojący przy kanale górnej sadzawki na drodze pola Folusznika, Eliakim, syn Chilkiasza, który był nad domem, Szebna, pisarz, i Joach, syn Asafa, kronikarz, wychodzący do niego, pytanie wielkiego króla o ufność, w której ufa Ezechiasz, tylko słowo warg jako rada i siła do wojny, bunt przeciw królowi Asyrii, podpora złamanej trzciny Egiptu wchodząca w dłoń i przebijająca ją, faraon, król Egiptu, dla wszystkich ufających mu, ufność PANU, naszemu Bogu, i zarzut o wyżyny i ołtarze usunięte przez Ezechiasza oraz kłanianie się przed tym ołtarzem w Judzie i Jerozolimie, zakład z panem, królem Asyrii, i dwa tysiące koni bez jeźdźców, nieodparcie oblicza jednego namiestnika spośród najmniejszych sług pana przy ufności Egiptowi co do rydwanów i jeźdźców, wyruszenie przeciw tej ziemi nie bez PANA i słowo PANA nakazujące zniszczyć ją, prośba o mowę po aramejsku do sług rozumiejących, a nie po judzku do uszu ludu na murze, odpowiedź Rabszaka o ludziach siedzących na murze, jedzących swoje odchody i pijących wodę swoich nóg razem z posłami, Rabszak stojący i wołający wielkim głosem po judzku, wezwanie do słuchania słów wielkiego króla, króla Asyrii, ostrzeżenie, by Ezechiasz nie zwodził, bo nie zdoła ocalić, i nie kazał ufać PANU, że PAN na pewno ocali i miasto nie będzie wydane w rękę króla Asyrii, niesłuchanie Ezechiasza, uczynienie błogosławieństwa z królem Asyrii i wyjście do niego, jedzenie każdego ze swojej winorośli i swojego drzewa figowego oraz picie wody ze swojej studni, zabranie do ziemi jak ich ziemia, ziemi zboża i moszczu, ziemi chleba i winnic, strzeżenie się zwiedzenia Ezechiasza mówiącego, że PAN ocali, bogowie narodów nieocalający każdy swojej ziemi z ręki króla Asyrii, bogowie Chamat i Arpad oraz bogowie Sefarwaim nieocalający Samarii, nikt spośród bogów tych ziem nieocalający swojej ziemi, by PAN miał ocalić Jerozolimę, milczenie bez odpowiedzi ani słowem według rozkazu króla oraz Eliakim, Szebna i Joach przychodzący do Ezechiasza w rozdartych szatach i oznajmiający mu słowa Rabszaka.\n- ויהי בארבע עשרה שנה למלך חזקיהו עלה סנחריב מלך־אשור על כל־ערי יהודה הבצרות ויתפשם ׃ (werset pierwszym) oddano „I stało się w czternastym roku króla Ezechiasza, że Sanheryb, król Asyrii, wyruszył przeciw wszystkim warownym miastom Judy i zdobył je.” — karta decyzji.\n- וישלח מלך־אשור׀ את־רב־שקה מלכיש ירושלמה אל־המלך חזקיהו בחיל כבד ויעמד בתעלת הברכה העליונה במסלת שדה כובס ׃ (werset drugim) oddano „I król Asyrii posłał Rabszaka z Lakisz do Jerozolimy, do króla Ezechiasza, z wielkim wojskiem; i stanął przy kanale górnej sadzawki, na drodze pola Folusznika.” — karta decyzji.\n- ויצא אליו אליקים בן־חלקיהו אשר על־הבית ושבנא הספר ויואח בן־אסף המזכיר ׃ (werset trzecim) oddano „I wyszedł do niego Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz.” — karta decyzji.\n- ויאמר אליהם רב־שקה אמרו־נא אל־חזקיהו כה־אמר המלך הגדול מלך אשור מה הבטחון הזה אשר בטחת ׃ (werset czwartym) oddano „I Rabszak powiedział do nich: Powiedzcie, proszę, Ezechiaszowi: Tak mówi wielki król, król Asyrii: Co to za ufność, w której ufasz?” — karta decyzji.\n- אמרתי אך־דבר־שפתים עצה וגבורה למלחמה עתה על־מי בטחת כי מרדת בי ׃ (werset piątym) oddano „Powiedziałem: Tylko słowo warg — rada i siła do wojny. Teraz na kim ufasz, że zbuntowałeś się przeciw mnie?” — karta decyzji.\n- הנה בטחת על־משענת הקנה הרצוץ הזה על־מצרים אשר יסמך איש עליו ובא בכפו ונקבה כן פרעה מלך־מצרים לכל־הבטחים עליו ׃ (werset szóstym) oddano „Oto ufasz na podporze tej złamanej trzciny, na Egipcie, na której jeśli człowiek się oprze, wejdzie w jego dłoń i przebije ją; taki jest faraon, król Egiptu, dla wszystkich, którzy mu ufają.” — karta decyzji.\n- וכי־תאמר אלי אל־יהוה אלהינו בטחנו הלוא־הוא אשר הסיר חזקיהו את־במתיו ואת־מזבחתיו ויאמר ליהודה ולירושלם לפני המזבח הזה תשתחוו ׃ (werset siódmym) oddano „A jeśli powiesz do mnie: Ufamy PANU, naszemu Bogu — czyż nie On jest Tym, którego wyżyny i ołtarze Ezechiasz usunął i powiedział Judzie i Jerozolimie: Przed tym ołtarzem kłaniajcie się?” — karta decyzji.\n- ועתה התערב נא את־אדני המלך אשור ואתנה לך אלפים סוסים אם־תוכל לתת לך רכבים עליהם ׃ (werset ósmym) oddano „A teraz załóż się, proszę, z moim panem, królem Asyrii, a dam ci dwa tysiące koni, jeśli zdołasz dać sobie jeźdźców na nie.” — karta decyzji.\n- ואיך תשיב את פני פחת אחד עבדי אדני הקטנים ותבטח לך על־מצרים לרכב ולפרשים ׃ (werset dziewiątym) oddano „I jak odeprzesz oblicze jednego namiestnika spośród najmniejszych sług mojego pana, a ufasz Egiptowi co do rydwanów i jeźdźców?” — karta decyzji.\n- ועתה המבלעדי יהוה עליתי על־הארץ הזאת להשחיתה יהוה אמר אלי עלה אל־הארץ הזאת והשחיתה ׃ (werset dziesiątym) oddano „A teraz, czy bez PANA wyruszyłem przeciw tej ziemi, aby ją zniszczyć? PAN powiedział do mnie: Wyrusz przeciw tej ziemi i zniszcz ją.” — karta decyzji.\n- ויאמר אליקים ושבנא ויואח אל־רב־שקה דבר־נא אל־עבדיך ארמית כי שמעים אנחנו ואל־תדבר אלינו יהודית באזני העם אשר על־החומה ׃ (werset jedenastym) oddano „I Eliakim, Szebna i Joach powiedzieli do Rabszaka: Mów, proszę, do swoich sług po aramejsku, bo rozumiemy, a nie mów do nas po judzku do uszu ludu, który jest na murze.” — karta decyzji.\n- ויאמר רב־שקה האל אדניך ואליך שלחני אדני לדבר את־הדברים האלה הלא על־האנשים הישבים על־החומה לאכל את־[ketiw: חראיהם] צואתם ולשתות את־[ketiw: שיניהם] מימי רגליהם עמכם ׃ (werset dwunastym) oddano „I Rabszak powiedział: Czy do twojego pana i do ciebie mój pan posłał mnie, aby mówić te słowa? Czy nie do ludzi siedzących na murze, aby jedli swoje odchody i pili wodę swoich nóg razem z wami?” — karta decyzji.\n- ויעמד רב־שקה ויקרא בקול־גדול יהודית ויאמר שמעו את־דברי המלך הגדול מלך אשור ׃ (werset trzynastym) oddano „I Rabszak stanął i zawołał wielkim głosem po judzku, i powiedział: Słuchajcie słów wielkiego króla, króla Asyrii!” — karta decyzji.\n- כה אמר המלך אל־ישא לכם חזקיהו כי לא־יוכל להציל אתכם ׃ (werset czternastym) oddano „Tak mówi król: Niech Ezechiasz was nie zwodzi, bo nie zdoła was ocalić.” — karta decyzji.\n- ואל־יבטח אתכם חזקיהו אל־יהוה לאמר הצל יצילנו יהוה לא תנתן העיר הזאת ביד מלך אשור ׃ (werset piętnastym) oddano „I niech Ezechiasz nie każe wam ufać PANU, mówiąc: PAN na pewno nas ocali, to miasto nie będzie wydane w rękę króla Asyrii.” — karta decyzji.\n- אל־תשמעו אל־חזקיהו ס כי כה אמר המלך אשור עשו־אתי ברכה וצאו אלי ואכלו איש־גפנו ואיש תאנתו ושתו איש מי־בורו ׃ (werset szesnastym) oddano „Nie słuchajcie Ezechiasza, bo tak mówi król Asyrii: Uczyńcie ze mną błogosławieństwo i wyjdźcie do mnie, a jedzcie każdy ze swojej winorośli i każdy ze swojego drzewa figowego, i pijcie każdy wodę ze swojej studni,” — karta decyzji.\n- עד־באי ולקחתי אתכם אל־ארץ כארצכם ארץ דגן ותירוש ארץ לחם וכרמים ׃ (werset siedemnastym) oddano „aż przyjdę i zabiorę was do ziemi jak wasza ziemia, ziemi zboża i moszczu, ziemi chleba i winnic.” — karta decyzji.\n- פן־יסית אתכם חזקיהו לאמר יהוה יצילנו ההצילו אלהי הגוים איש את־ארצו מיד מלך אשור ׃ (werset osiemnastym) oddano „Strzeżcie się, aby Ezechiasz was nie zwiódł, mówiąc: PAN nas ocali. Czy bogowie narodów ocalili, każdy swoją ziemię, z ręki króla Asyrii?” — karta decyzji.\n- איה אלהי חמת וארפד איה אלהי ספרוים וכי־הצילו את־שמרון מידי ׃ (werset dziewiętnastym) oddano „Gdzie są bogowie Chamat i Arpad? Gdzie bogowie Sefarwaim? I czy ocalili Samarię z mojej ręki?” — karta decyzji.\n- מי בכל־אלהי הארצות האלה אשר־הצילו את־ארצם מידי כי־יציל יהוה את־ירושלם מידי ׃ (werset dwudziestym) oddano „Kto spośród wszystkich bogów tych ziem ocalił swoją ziemię z mojej ręki, aby PAN ocalił Jerozolimę z mojej ręki?” — karta decyzji.\n- ויחרישו ולא־ענו אתו דבר כי־מצות המלך היא לאמר לא תענהו ׃ (werset dwudziestym pierwszym) oddano „I milczeli, i nie odpowiedzieli mu ani słowa, bo taki był rozkaz króla, mówiąc: Nie odpowiadajcie mu.” — karta decyzji.\n- ויבא אליקים בן־חלקיהו אשר־על־הבית ושבנא הסופר ויואח בן־אסף המזכיר אל־חזקיהו קרועי בגדים ויגידו לו את דברי רב־שקה ׃ ס (werset dwudziestym drugim) oddano „I Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz, przyszli do Ezechiasza w rozdartych szatach i oznajmili mu słowa Rabszaka.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Ezechiasz, Sanheryb, Asyria, Juda, Rabszak, Lakisz, Jerozolima, Eliakim, Chilkiasz, Szebna, Joach, Asaf, Egipt, faraon, Chamat, Arpad, Sefarwaim i Samaria — karta decyzji.\n- Powtórzenia „Tak mówi wielki król, król Asyrii” i „Tak mówi król” oraz rdzeń ufności בָּטַח w wersetach czwartym–dziesiątym i piętnastym zachowano. Para po aramejsku–po judzku i winorośl–drzewo figowe zachowana dosłownie.\n- Imię JHWH (lemat Strong 3068) występuje siedem razy: w wersetach siódmym, dziesiątym, piętnastym, osiemnastym, dwudziestym — wszędzie oddano je jako PAN. אֲדֹנִי (lemat Strong 113) o królu Asyrii oddano jako „mój pan”, nie jako Pan. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisy ketiw/qere: dwa zapisy ketiw/qere w wersecie dwunastym; Przekład idzie za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I stało się w czternastym roku króla E… (werset pierwszym)\nPropozycja: „I stało się w czternastym roku króla Ezechiasza, że Sanheryb, król Asyrii, wyruszył przeciw wszystkim warownym miastom Judy i zdobył je.” (rekomenduję). Alternatywa: „A w czternastym roku króla Ezechiasza Sanheryb, król Asyrii, wstąpił przeciw wszystkim miastom warownym Judy i zajął je.” Uzasadnienie: ויהי בארבע עשרה שנה למלך חזקיהו עלה סנחריב מלך־אשור על כל־ערי יהודה הבצרות ויתפשם ׃. Status: YELLOW.\n\n### YELLOW 2 — I król Asyrii posłał Rabszaka z Lakisz… (werset drugim)\nPropozycja: „I król Asyrii posłał Rabszaka z Lakisz do Jerozolimy, do króla Ezechiasza, z wielkim wojskiem; i stanął przy kanale górnej sadzawki, na drodze pola Folusznika.” (rekomenduję). Alternatywa: „I posłał król Asyrii Rabszaka z Lakisz do Jerozolimy, do króla Ezechiasza, z ciężką siłą; i stanął przy wodociągu sadzawki górnej, na drodze pola Folusznika.” Uzasadnienie: וישלח מלך־אשור׀ את־רב־שקה מלכיש ירושלמה אל־המלך חזקיהו בחיל כבד ויעמד בתעלת הברכה העליונה במסלת שדה כובס ׃. Status: YELLOW.\n\n### YELLOW 3 — I wyszedł do niego Eliakim, syn Chilki… (werset trzecim)\nPropozycja: „I wyszedł do niego Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz.” (rekomenduję). Alternatywa: „I wyszedł do niego Eliakim, syn Chilkiasza, przełożony domu, i Szebna, pisarz, i Joach, syn Asafa, przypominający.” Uzasadnienie: ויצא אליו אליקים בן־חלקיהו אשר על־הבית ושבנא הספר ויואח בן־אסף המזכיר ׃. Status: YELLOW.\n\n### YELLOW 4 — I Rabszak powiedział do nich: Powiedzc… (werset czwartym)\nPropozycja: „I Rabszak powiedział do nich: Powiedzcie, proszę, Ezechiaszowi: Tak mówi wielki król, król Asyrii: Co to za ufność, w której ufasz?” (rekomenduję). Alternatywa: „I rzekł do nich Rabszak: Powiedzcie, proszę, Ezechiaszowi: Tak mówi król wielki, król Asyrii: Co to za ufność, na której polegasz?” Uzasadnienie: ויאמר אליהם רב־שקה אמרו־נא אל־חזקיהו כה־אמר המלך הגדול מלך אשור מה הבטחון הזה אשר בטחת ׃. Status: YELLOW.\n\n### YELLOW 5 — Powiedziałem: Tylko słowo warg — rada… (werset piątym)\nPropozycja: „Powiedziałem: Tylko słowo warg — rada i siła do wojny. Teraz na kim ufasz, że zbuntowałeś się przeciw mnie?” (rekomenduję). Alternatywa: „Mówię: Tylko puste słowa — rada i moc do wojny. Teraz na kim polegasz, że zbuntowałeś się przeciw mnie?” Uzasadnienie: אמרתי אך־דבר־שפתים עצה וגבורה למלחמה עתה על־מי בטחת כי מרדת בי ׃. Status: YELLOW.\n\n### YELLOW 6 — Oto ufasz na podporze tej złamanej trz… (werset szóstym)\nPropozycja: „Oto ufasz na podporze tej złamanej trzciny, na Egipcie, na której jeśli człowiek się oprze, wejdzie w jego dłoń i przebije ją; taki jest faraon, król Egiptu, dla wszystkich, którzy mu ufają.” (rekomenduję). Alternatywa: „Oto polegasz na podporze trzciny złamanej tej, na Egipcie, na której gdy człowiek się oprze, wejdzie w dłoń jego i przebije ją; taki faraon, król Egiptu, dla wszystkich polegających na nim.” Uzasadnienie: הנה בטחת על־משענת הקנה הרצוץ הזה על־מצרים אשר יסמך איש עליו ובא בכפו ונקבה כן פרעה מלך־מצרים לכל־הבטחים עליו ׃. Status: YELLOW.\n\n### YELLOW 7 — A jeśli powiesz do mnie: Ufamy PANU, n… (werset siódmym)\nPropozycja: „A jeśli powiesz do mnie: Ufamy PANU, naszemu Bogu — czyż nie On jest Tym, którego wyżyny i ołtarze Ezechiasz usunął i powiedział Judzie i Jerozolimie: Przed tym ołtarzem kłaniajcie się?” (rekomenduję). Alternatywa: „A jeśli rzeczesz do mnie: PANU, Bogu naszemu, ufamy — czyż nie On to, którego wyżyny i ołtarze usunął Ezechiasz i rzekł Judzie i Jerozolimie: Przed ołtarzem tym kłaniajcie się?” Uzasadnienie: וכי־תאמר אלי אל־יהוה אלהינו בטחנו הלוא־הוא אשר הסיר חזקיהו את־במתיו ואת־מזבחתיו ויאמר ליהודה ולירושלם לפני המזבח הזה תשתחוו ׃. Status: YELLOW.\n\n### YELLOW 8 — A teraz załóż się, proszę, z moim pane… (werset ósmym)\nPropozycja: „A teraz załóż się, proszę, z moim panem, królem Asyrii, a dam ci dwa tysiące koni, jeśli zdołasz dać sobie jeźdźców na nie.” (rekomenduję). Alternatywa: „A teraz zawrzyj, proszę, zakład z panem moim, królem Asyrii, a dam ci dwa tysiące koni, jeśli zdołasz znaleźć sobie jeźdźców na nie.” Uzasadnienie: ועתה התערב נא את־אדני המלך אשור ואתנה לך אלפים סוסים אם־תוכל לתת לך רכבים עליהם ׃. Status: YELLOW.\n\n### YELLOW 9 — I jak odeprzesz oblicze jednego namies… (werset dziewiątym)\nPropozycja: „I jak odeprzesz oblicze jednego namiestnika spośród najmniejszych sług mojego pana, a ufasz Egiptowi co do rydwanów i jeźdźców?” (rekomenduję). Alternatywa: „I jakże odepchniesz oblicze namiestnika jednego z najmniejszych sług pana mojego, a polegasz na Egipcie co do rydwanów i jeźdźców?” Uzasadnienie: ואיך תשיב את פני פחת אחד עבדי אדני הקטנים ותבטח לך על־מצרים לרכב ולפרשים ׃. Status: YELLOW.\n\n### YELLOW 10 — A teraz, czy bez PANA wyruszyłem przec… (werset dziesiątym)\nPropozycja: „A teraz, czy bez PANA wyruszyłem przeciw tej ziemi, aby ją zniszczyć? PAN powiedział do mnie: Wyrusz przeciw tej ziemi i zniszcz ją.” (rekomenduję). Alternatywa: „A teraz, czy bez PANA wstąpiłem przeciw ziemi tej, aby ją zniszczyć? PAN rzekł do mnie: Wstąp przeciw ziemi tej i zniszcz ją.” Uzasadnienie: ועתה המבלעדי יהוה עליתי על־הארץ הזאת להשחיתה יהוה אמר אלי עלה אל־הארץ הזאת והשחיתה ׃. Status: YELLOW.\n\n### YELLOW 11 — I Eliakim, Szebna i Joach powiedzieli… (werset jedenastym)\nPropozycja: „I Eliakim, Szebna i Joach powiedzieli do Rabszaka: Mów, proszę, do swoich sług po aramejsku, bo rozumiemy, a nie mów do nas po judzku do uszu ludu, który jest na murze.” (rekomenduję). Alternatywa: „I rzekli Eliakim, Szebna i Joach do Rabszaka: Mów, proszę, do sług twoich po aramejsku, bo rozumiemy, a nie mów do nas po judzku wobec ludu, który jest na murze.” Uzasadnienie: ויאמר אליקים ושבנא ויואח אל־רב־שקה דבר־נא אל־עבדיך ארמית כי שמעים אנחנו ואל־תדבר אלינו יהודית באזני העם אשר על־החומה ׃. Status: YELLOW.\n\n### YELLOW 12 — I Rabszak powiedział: Czy do twojego p… (werset dwunastym)\nPropozycja: „I Rabszak powiedział: Czy do twojego pana i do ciebie mój pan posłał mnie, aby mówić te słowa? Czy nie do ludzi siedzących na murze, aby jedli swoje odchody i pili wodę swoich nóg razem z wami?” (rekomenduję). Alternatywa: „I rzekł Rabszak: Czy do pana twojego i do ciebie posłał mnie pan mój, aby mówić słowa te? Czyż nie do ludzi siedzących na murze, aby jedli odchody swoje i pili mocz swój razem z wami?” Uzasadnienie: ויאמר רב־שקה האל אדניך ואליך שלחני אדני לדבר את־הדברים האלה הלא על־האנשים הישבים על־החומה לאכל את־[ketiw: חראיהם] צואתם ולשתות את־[ketiw: שיניהם] מימי רגליהם עמכם ׃. Status: YELLOW.\n\n### YELLOW 13 — I Rabszak stanął i zawołał wielkim gło… (werset trzynastym)\nPropozycja: „I Rabszak stanął i zawołał wielkim głosem po judzku, i powiedział: Słuchajcie słów wielkiego króla, króla Asyrii!” (rekomenduję). Alternatywa: „I stanął Rabszak, i zawołał głosem wielkim po judzku, i rzekł: Słuchajcie słów króla wielkiego, króla Asyrii!” Uzasadnienie: ויעמד רב־שקה ויקרא בקול־גדול יהודית ויאמר שמעו את־דברי המלך הגדול מלך אשור ׃. Status: YELLOW.\n\n### YELLOW 14 — Tak mówi król: Niech Ezechiasz was nie… (werset czternastym)\nPropozycja: „Tak mówi król: Niech Ezechiasz was nie zwodzi, bo nie zdoła was ocalić.” (rekomenduję). Alternatywa: „Tak mówi król: Niech was nie oszukuje Ezechiasz, bo nie zdoła was ocalić.” Uzasadnienie: כה אמר המלך אל־ישא לכם חזקיהו כי לא־יוכל להציל אתכם ׃. Status: YELLOW.\n\n### YELLOW 15 — I niech Ezechiasz nie każe wam ufać PA… (werset piętnastym)\nPropozycja: „I niech Ezechiasz nie każe wam ufać PANU, mówiąc: PAN na pewno nas ocali, to miasto nie będzie wydane w rękę króla Asyrii.” (rekomenduję). Alternatywa: „I niech wam nie każe Ezechiasz ufać PANU, mówiąc: Ocalając, ocali nas PAN, nie będzie wydane miasto to w rękę króla Asyrii.” Uzasadnienie: ואל־יבטח אתכם חזקיהו אל־יהוה לאמר הצל יצילנו יהוה לא תנתן העיר הזאת ביד מלך אשור ׃. Status: YELLOW.\n\n### YELLOW 16 — Nie słuchajcie Ezechiasza, bo tak mówi… (werset szesnastym)\nPropozycja: „Nie słuchajcie Ezechiasza, bo tak mówi król Asyrii: Uczyńcie ze mną błogosławieństwo i wyjdźcie do mnie, a jedzcie każdy ze swojej winorośli i każdy ze swojego drzewa figowego, i pijcie każdy wodę ze swojej studni,” (rekomenduję). Alternatywa: „Nie słuchajcie Ezechiasza, bo tak mówi król Asyrii: Zawrzyjcie ze mną pokój i wyjdźcie do mnie, a jedzcie każdy z winorośli swojej i każdy z figi swojej, i pijcie każdy wodę ze studni swojej,” Uzasadnienie: אל־תשמעו אל־חזקיהו ס כי כה אמר המלך אשור עשו־אתי ברכה וצאו אלי ואכלו איש־גפנו ואיש תאנתו ושתו איש מי־בורו ׃. Status: YELLOW.\n\n### YELLOW 17 — aż przyjdę i zabiorę was do ziemi jak… (werset siedemnastym)\nPropozycja: „aż przyjdę i zabiorę was do ziemi jak wasza ziemia, ziemi zboża i moszczu, ziemi chleba i winnic.” (rekomenduję). Alternatywa: „aż przyjdę i wezmę was do ziemi podobnej ziemi waszej, ziemi zboża i młodego wina, ziemi chleba i winnic.” Uzasadnienie: עד־באי ולקחתי אתכם אל־ארץ כארצכם ארץ דגן ותירוש ארץ לחם וכרמים ׃. Status: YELLOW.\n\n### YELLOW 18 — Strzeżcie się, aby Ezechiasz was nie z… (werset osiemnastym)\nPropozycja: „Strzeżcie się, aby Ezechiasz was nie zwiódł, mówiąc: PAN nas ocali. Czy bogowie narodów ocalili, każdy swoją ziemię, z ręki króla Asyrii?” (rekomenduję). Alternatywa: „Strzeżcie się, aby was nie zwiódł Ezechiasz, mówiąc: PAN nas ocali. Czy ocalili bogowie narodów, każdy ziemię swoją, z ręki króla Asyrii?” Uzasadnienie: פן־יסית אתכם חזקיהו לאמר יהוה יצילנו ההצילו אלהי הגוים איש את־ארצו מיד מלך אשור ׃. Status: YELLOW.\n\n### YELLOW 19 — Gdzie są bogowie Chamat i Arpad? Gdzie… (werset dziewiętnastym)\nPropozycja: „Gdzie są bogowie Chamat i Arpad? Gdzie bogowie Sefarwaim? I czy ocalili Samarię z mojej ręki?” (rekomenduję). Alternatywa: „Gdzie bogowie Chamat i Arpad? Gdzie bogowie Sefarwaim? I czy ocalili Samarię z ręki mojej?” Uzasadnienie: איה אלהי חמת וארפד איה אלהי ספרוים וכי־הצילו את־שמרון מידי ׃. Status: YELLOW.\n\n### YELLOW 20 — Kto spośród wszystkich bogów tych ziem… (werset dwudziestym)\nPropozycja: „Kto spośród wszystkich bogów tych ziem ocalił swoją ziemię z mojej ręki, aby PAN ocalił Jerozolimę z mojej ręki?” (rekomenduję). Alternatywa: „Kto ze wszystkich bogów ziem tych ocalił ziemię swoją z ręki mojej, aby PAN ocalił Jerozolimę z ręki mojej?” Uzasadnienie: מי בכל־אלהי הארצות האלה אשר־הצילו את־ארצם מידי כי־יציל יהוה את־ירושלם מידי ׃. Status: YELLOW.\n\n### YELLOW 21 — I milczeli, i nie odpowiedzieli mu ani… (werset dwudziestym pierwszym)\nPropozycja: „I milczeli, i nie odpowiedzieli mu ani słowa, bo taki był rozkaz króla, mówiąc: Nie odpowiadajcie mu.” (rekomenduję). Alternatywa: „I milczeli, i nie odpowiedzieli mu słowa, bo rozkaz króla to był, mówiąc: Nie odpowiadajcie mu.” Uzasadnienie: ויחרישו ולא־ענו אתו דבר כי־מצות המלך היא לאמר לא תענהו ׃. Status: YELLOW.\n\n### YELLOW 22 — I Eliakim, syn Chilkiasza, który był n… (werset dwudziestym drugim)\nPropozycja: „I Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz, przyszli do Ezechiasza w rozdartych szatach i oznajmili mu słowa Rabszaka.” (rekomenduję). Alternatywa: „I przyszli Eliakim, syn Chilkiasza, który był nad domem, i Szebna, pisarz, i Joach, syn Asafa, kronikarz, do Ezechiasza w szatach rozdartych i oznajmili mu słowa Rabszaka.” Uzasadnienie: ויבא אליקים בן־חלקיהו אשר־על־הבית ושבנא הסופר ויואח בן־אסף המזכיר אל־חזקיהו קרועי בגדים ויגידו לו את דברי רב־שקה ׃ ס. Status: YELLOW.\n\n### YELLOW 23 — רַב־שָׁקֵה (werset drugim)\nPropozycja: „Rabszaka” (rekomenduję). Alternatywa: „wielkiego podczaszego”. Uzasadnienie: רַב־שָׁקֵה (lematy Strong 7262+ i 7262) to tytuł urzędnika asyryjskiego; propozycja zachowuje nazwę Rabszak, alternatywa oddaje tytuł. Mowa Rabszaka zachowana bez poprawiania jej treści. Status: YELLOW.\n\n### YELLOW 24 — בְּחֵיל כָּבֵד (werset drugim)\nPropozycja: „z wielkim wojskiem” (rekomenduję). Alternatywa: „z ciężką siłą”. Uzasadnienie: חַיִל (lemat Strong 2426) to wojsko, siła; כָּבֵד (lemat Strong 3515) ciężki, wielki. בִּתְעָלַת הַבְּרֵכָה הָעֶלְיוֹנָה „przy kanale górnej sadzawki”, שְׂדֵה כוֹבֵס „pola Folusznika”. Status: YELLOW.\n\n### YELLOW 25 — הַמַּזְכִּיר (werset trzecim)\nPropozycja: „kronikarz” (rekomenduję). Alternatywa: „przypominający”. Uzasadnienie: הַמַּזְכִּיר (lemat Strong 2142) dosłownie przypominający, urząd kronikarza; אֲשֶׁר עַל־הַבַּיִת „który był nad domem”, הַסּוֹפֵר „pisarz”. Imiona Eliakim, Chilkiasz, Szebna, Joach i Asaf w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 26 — מַה הַבִּטָּחוֹן הַזֶּה אֲשֶׁר בָּטָחְתָּ (werset czwartym)\nPropozycja: „Co to za ufność, w której ufasz?” (rekomenduję). Alternatywa: „Co to za ufność, na której polegasz?”. Uzasadnienie: בִּטָּחוֹן (lemat Strong 986) ufność, בָּטַח (lemat Strong 982) ufać, polegać; powtórzenie rdzenia ufności w wersetach czwartym–dziesiątym i piętnastym zachowano. Status: YELLOW.\n\n### YELLOW 27 — אַךְ־דְּבַר־שְׂפָתַיִם עֵצָה וּגְבוּרָה לַמִּלְחָמָה (werset piątym)\nPropozycja: „Tylko słowo warg — rada i siła do wojny” (rekomenduję). Alternatywa: „Tylko puste słowa — rada i moc do wojny”. Uzasadnienie: דְּבַר־שְׂפָתַיִם (lematy Strong 1697 i 8193) dosłownie słowo warg; עֵצָה וּגְבוּרָה „rada i siła”. מָרַדְתָּ בִּי „zbuntowałeś się przeciw mnie”. Status: YELLOW.\n\n### YELLOW 28 — מִשְׁעֶנֶת הַקָּנֶה הָרָצוּץ הַזֶּה (werset szóstym)\nPropozycja: „podporze tej złamanej trzciny” (rekomenduję). Alternatywa: „podporze trzciny złamanej tej”. Uzasadnienie: מִשְׁעֶנֶת (lemat Strong 4938 b) podpora, קָנֶה (lemat Strong 7070) trzcina, רָצוּץ (lemat Strong 7533) złamany; וּבָא בְכַפּוֹ וּנְקָבָהּ „wejdzie w jego dłoń i przebije ją”. Status: YELLOW.\n\n### YELLOW 29 — אֲשֶׁר הֵסִיר חִזְקִיָּהוּ אֶת־בָּמֹתָיו וְאֶת־מִזְבְּחֹתָיו (werset siódmym)\nPropozycja: „którego wyżyny i ołtarze Ezechiasz usunął” (rekomenduję). Alternatywa: „którego wyżyny i ołtarze usunął Ezechiasz”. Uzasadnienie: בָּמָה (lemat Strong 1116) wyżyna, מִזְבֵּחַ (lemat Strong 4196) ołtarz; לִפְנֵי הַמִּזְבֵּחַ הַזֶּה תִּשְׁתַּחֲווּ „Przed tym ołtarzem kłaniajcie się”. Zarzut Rabszaka zachowano bez rozstrzygania. Status: YELLOW.\n\n### YELLOW 30 — הִתְעָרֶב נָא אֶת־אֲדֹנִי (werset ósmym)\nPropozycja: „załóż się, proszę, z moim panem” (rekomenduję). Alternatywa: „zawrzyj, proszę, zakład z panem moim”. Uzasadnienie: הִתְעָרֶב (lemat Strong 6148) założyć się, dać zakład; אַלְפַּיִם סוּסִים „dwa tysiące koni” zapisano słownie. אֲדֹנִי (lemat Strong 113) „mój pan” o królu Asyrii, nie אֲדֹנָי. Status: YELLOW.\n\n### YELLOW 31 — פַּחַת אַחַד עַבְדֵי אֲדֹנִי הַקְּטַנִּים (werset dziewiątym)\nPropozycja: „jednego namiestnika spośród najmniejszych sług mojego pana” (rekomenduję). Alternatywa: „namiestnika jednego z najmniejszych sług pana mojego”. Uzasadnienie: פֶּחָה (lemat Strong 6346) namiestnik; תָּשִׁיב אֵת פְּנֵי „odeprzesz oblicze”. לְרֶכֶב וּלְפָרָשִׁים „co do rydwanów i jeźdźców”. Status: YELLOW.\n\n### YELLOW 32 — הֲמִבַּלְעֲדֵי יְהוָה עָלִיתִי (werset dziesiątym)\nPropozycja: „czy bez PANA wyruszyłem” (rekomenduję). Alternatywa: „czy bez PANA wstąpiłem”. Uzasadnienie: מִבַּלְעֲדֵי (lemat Strong 1107) bez, oprócz; יְהוָה oddano jako PAN także w ustach Rabszaka, bez poprawiania jego twierdzenia. עֲלֵה אֶל־הָאָרֶץ הַזֹּאת וְהַשְׁחִיתָהּ „Wyrusz przeciw tej ziemi i zniszcz ją”. Status: YELLOW.\n\n### YELLOW 33 — דַּבֶּר־נָא אֶל־עֲבָדֶיךָ אֲרָמִית (werset jedenastym)\nPropozycja: „Mów, proszę, do swoich sług po aramejsku” (rekomenduję). Alternatywa: „Mów, proszę, do sług twoich po aramejsku”. Uzasadnienie: אֲרָמִית (lemat Strong 762) po aramejsku, יְהוּדִית (lemat Strong 3066) po judzku; בְּאָזְנֵי הָעָם „do uszu ludu” zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 34 — חראיהם / צוֹאָתָם — ketiw/qere (werset dwunastym)\nPropozycja: „swoje odchody” (rekomenduję). Alternatywa: „odchody swoje”. Uzasadnienie: Ketiw חראיהם (lemat Strong 2716), qere צוֹאָתָם (lemat Strong 6675); Przekład idzie za qere. Groźba oblężenia oddana wprost, bez łagodzenia. Status: YELLOW.\n\n### YELLOW 35 — שיניהם / מֵימֵי רַגְלֵיהֶם — ketiw/qere (werset dwunastym)\nPropozycja: „wodę swoich nóg” (rekomenduję). Alternatywa: „mocz swój”. Uzasadnienie: Ketiw שיניהם (lemat Strong 7890), qere מֵימֵי רַגְלֵיהֶם (lematy Strong 4325 i 7272) dosłownie woda ich nóg, eufemizm na mocz; propozycja trzyma dosłowne brzmienie qere, alternatywa sens. Status: YELLOW.\n\n### YELLOW 36 — אַל־יַשִּׁא לָכֶם חִזְקִיָּהוּ (werset czternastym)\nPropozycja: „Niech Ezechiasz was nie zwodzi” (rekomenduję). Alternatywa: „Niech was nie oszukuje Ezechiasz”. Uzasadnienie: יַשִּׁא (lemat Strong 5377) zwodzić, oszukiwać; כִּי לֹא־יוּכַל לְהַצִּיל אֶתְכֶם „bo nie zdoła was ocalić”. Status: YELLOW.\n\n### YELLOW 37 — הַצֵּל יַצִּילֵנוּ יְהוָה (werset piętnastym)\nPropozycja: „PAN na pewno nas ocali” (rekomenduję). Alternatywa: „Ocalając, ocali nas PAN”. Uzasadnienie: הַצֵּל יַצִּילֵנוּ (lemat Strong 5337) bezokolicznik wzmacniający przed formą osobową; propozycja „na pewno ocali”, alternatywa dosłowne „Ocalając, ocali”. לֹא תִנָּתֵן הָעִיר הַזֹּאת „to miasto nie będzie wydane”. Status: YELLOW.\n\n### YELLOW 38 — עֲשׂוּ־אִתִּי בְרָכָה (werset szesnastym)\nPropozycja: „Uczyńcie ze mną błogosławieństwo” (rekomenduję). Alternatywa: „Zawrzyjcie ze mną pokój”. Uzasadnienie: עֲשׂוּ בְרָכָה (lematy Strong 6213 a i 1293) dosłownie uczyńcie błogosławieństwo, idiom zawarcia pokoju i kapitulacji; propozycja trzyma dosłowne brzmienie, alternatywa sens. אִישׁ־גַּפְנוֹ וְאִישׁ תְּאֵנָתוֹ „każdy ze swojej winorośli i każdy ze swojego drzewa figowego”. Status: YELLOW.\n\n### YELLOW 39 — אֶרֶץ דָּגָן וְתִירוֹשׁ אֶרֶץ לֶחֶם וּכְרָמִים (werset siedemnastym)\nPropozycja: „ziemi zboża i moszczu, ziemi chleba i winnic” (rekomenduję). Alternatywa: „ziemi zboża i młodego wina, ziemi chleba i winnic”. Uzasadnienie: תִּירוֹשׁ (lemat Strong 8492) moszcz, młode wino; powtórzenie אֶרֶץ zachowano. עַד־בֹּאִי וְלָקַחְתִּי אֶתְכֶם „aż przyjdę i zabiorę was”. Status: YELLOW.\n\n### YELLOW 40 — וַיַּחֲרִישׁוּ וְלֹא־עָנוּ אֹתוֹ דָבָר (werset dwudziestym pierwszym)\nPropozycja: „I milczeli, i nie odpowiedzieli mu ani słowa” (rekomenduję). Alternatywa: „I milczeli, i nie odpowiedzieli mu słowa”. Uzasadnienie: הֶחֱרִישׁוּ (lemat Strong 2790 b) milczeli; מִצְוַת הַמֶּלֶךְ „rozkaz króla”, לֹא תַעֲנֻהוּ „Nie odpowiadajcie mu”. קְרוּעֵי בְגָדִים w wersecie dwudziestym drugim „w rozdartych szatach”. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.36.1",
+      "id": "refl.ISA.36",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rabszak mówi głośno i po judzku, żeby lud na murze słyszał. Jego bronią nie jest miecz, lecz zwątpienie: „co to za ufność?”. Rozdział uczy rozpoznawać głos, który miesza prawdę z kłamstwem. Pytania: Czy rozpoznaję mowę, która podcina ufność w PANU? Na jakiej złamanej trzcinie się opieram? Czy umiem milczeć, gdy odpowiedź byłaby wejściem w grę przeciwnika? Gest na dziś: nie odpowiadaj na jedną prowokację; zamiast tego zanieś ją PANU w modlitwie. Modlitwa: PANIE, gdy głos pod murami pyta, co to za ufność, naucz mnie milczeć przed ludźmi i mówić do Ciebie. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRabszak stoi przy górnej sadzawce i mówi głośno po judzku, żeby lud na murze słyszał. Jego bronią jest pytanie: Co to za ufność? Miesza prawdę o złamanej trzcinie Egiptu z twierdzeniem, że PAN kazał mu zniszczyć ziemię. Rozdział kończy się milczeniem posłów i rozdartymi szatami, nie odpowiedzią na murze.\n\nPytania: Czy rozpoznaję głos, który podcina ufność w PANU? Na jakiej złamanej trzcinie się opieram? Czy umiem milczeć, gdy odpowiedź byłaby wejściem w grę przeciwnika?\n\nGest na dziś: Nie odpowiadaj dziś na jedną prowokację; zanieś ją PANU w modlitwie, zamiast odpowiadać na murze.\n\nModlitwa: PANIE, gdy głos pod murami pyta, co to za ufność, naucz mnie ufać Tobie, a nie złamanej trzcinie, i milczeć przed ludźmi, mówiąc do Ciebie. Amen.\n\n---"
     }
   ],
   "variants": [],

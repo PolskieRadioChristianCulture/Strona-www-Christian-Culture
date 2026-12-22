@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 35",
   "expectedVerseCount": 10,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/35/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/35/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Pustynia się uraduje",
+      "title": "Pustynia zakwitnie jak krokus",
       "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Wzmocnijcie ręce słabe",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Oczy ślepych i uszy głuchych",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Droga święta",
+      "startVerse": 8,
+      "endVerse": 9
+    },
+    {
+      "title": "Odkupieni PANA powracają",
+      "startVerse": 10,
       "endVerse": 10
     }
   ],
@@ -42,7 +62,7 @@
     {
       "id": "ISA.35.2",
       "number": 2,
-      "text": "Rozkwitnie bujnie, rozraduje się radością i okrzykiem; dana mu będzie chwała Libanu, piękno Karmelu i Saronu. Oni ujrzą chwałę PANA, piękno naszego Boga.",
+      "text": "Bujnie zakwitnie i rozraduje się, zaprawdę z radością i okrzykiem; chwała Libanu będzie jej dana, piękno Karmelu i Saronu; oni ujrzą chwałę PANA, piękno naszego Boga.",
       "sourceRefs": [
         "orig.ISA.35.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.35.3",
       "number": 3,
-      "text": "Wzmocnijcie słabe ręce i utwierdźcie chwiejące się kolana.",
+      "text": "Wzmocnijcie ręce słabe i kolana chwiejące utwierdźcie.",
       "sourceRefs": [
         "orig.ISA.35.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.35.4",
       "number": 4,
-      "text": "Powiedzcie lękliwego serca: Bądźcie mocni, nie bójcie się! Oto wasz Bóg: pomsta nadchodzi, odpłata Boża; On sam przyjdzie i was zbawi.",
+      "text": "Powiedzcie lękliwym sercem: Bądźcie mocni, nie bójcie się! Oto wasz Bóg: pomsta przyjdzie, odpłata Boża; On przyjdzie i was zbawi.",
       "sourceRefs": [
         "orig.ISA.35.4"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.35.6",
       "number": 6,
-      "text": "Wtedy chromy będzie skakał jak jeleń i język niemego zaśpiewa radośnie, bo na pustyni wytrysną wody i potoki na stepie.",
+      "text": "Wtedy chromy będzie skakał jak jeleń, a język niemego zaśpiewa radośnie, bo na pustyni wytrysną wody i potoki na stepie.",
       "sourceRefs": [
         "orig.ISA.35.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.35.7",
       "number": 7,
-      "text": "Spieczona ziemia stanie się jeziorem, a spragniona ziemia źródłami wód; w siedzibie szakali, na ich legowisku, będzie trawa, trzcina i sitowie.",
+      "text": "I spieczona ziemia stanie się jeziorem, a ziemia spragniona źródłami wód; w siedzibie szakali, na ich legowisku, będzie trawa, trzcina i sitowie.",
       "sourceRefs": [
         "orig.ISA.35.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.35.8",
       "number": 8,
-      "text": "I będzie tam gościniec i droga, a nazwą ją drogą świętą; nieczysty nią nie przejdzie, a będzie dla nich; idący tą drogą, nawet głupi, nie zbłądzi.",
+      "text": "I będzie tam gościniec i droga, i drogą świętą ją nazwą; nieczysty nią nie przejdzie, a będzie dla nich; idący tą drogą, nawet głupi, nie zbłądzi.",
       "sourceRefs": [
         "orig.ISA.35.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.35.9",
       "number": 9,
-      "text": "Nie będzie tam lwa i drapieżne zwierzę na nią nie wejdzie, nie znajdzie się tam; pójdą nią wykupieni.",
+      "text": "Nie będzie tam lwa, a drapieżne zwierzę na nią nie wejdzie, nie znajdzie się tam; i pójdą wykupieni.",
       "sourceRefs": [
         "orig.ISA.35.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.35.10",
       "number": 10,
-      "text": "A odkupieni przez PANA powrócą i przyjdą na Syjon z okrzykiem radości, a radość wieczna będzie nad ich głowami; osiągną wesele i radość, a ucieknie smutek i wzdychanie.",
+      "text": "I odkupieni PANA powrócą i przyjdą na Syjon z okrzykiem radości, a radość wieczna nad ich głowami; osiągną wesele i radość, a smutek i wzdychanie uciekną.",
       "sourceRefs": [
         "orig.ISA.35.10"
       ]
@@ -116,66 +136,66 @@
     {
       "id": "orig.ISA.35.1",
       "verseNumber": 1,
-      "text": "יְשֻׂשׂוּם מִדְבָּר וְצִיָּה וְתָגֵל עֲרָבָה וְתִפְרַח כַּחֲבַצָּֽלֶת ׃ yəšušwm midəbār wəṣiyāh wətāgēl ‘ărābāh wətipəraḥ kaḥăbaṣālet . Lematy: יְשֻׂשׂוּם (7797); מִדְבָּר (4057 b); וְצִיָּה (6723); וְתָגֵל (1523); עֲרָבָה (6160); וְתִפְרַח (6524 a); כַּחֲבַצָּֽלֶת (2261)."
+      "text": "יְשֻׂשׂ֥וּם מִדְבָּ֖ר וְצִיָּ֑ה וְתָגֵ֧ל עֲרָבָ֛ה וְתִפְרַ֖ח כַּחֲבַצָּֽלֶת ׃ Lematy: יְשֻׂשׂ֥וּם (7797; HVqi3mp/Sp3mp); מִדְבָּ֖ר (4057 b; HNcmsa); וְצִיָּ֑ה (c/6723; HC/Ncfsa); וְתָגֵ֧ל (c/1523; HC/Vqi3fs); עֲרָבָ֛ה (6160; HNcfsa); וְתִפְרַ֖ח (c/6524 a; HC/Vqi3fs); כַּחֲבַצָּֽלֶת (k/2261; HR/Ncfsa)."
     },
     {
       "id": "orig.ISA.35.2",
       "verseNumber": 2,
-      "text": "פָּרֹחַ תִּפְרַח וְתָגֵל אַף גִּילַת וְרַנֵּן כְּבוֹד הַלְּבָנוֹן נִתַּן ־ לָהּ הֲדַר הַכַּרְמֶל וְהַשָּׁרוֹן הֵמָּה יִרְאוּ כְבוֹד ־ יְהוָה הֲדַר אֱלֹהֵֽינוּ ׃ pārōḥa tipəraḥ wətāgēl ’ap giylat wəranēn kəbwōd haləbānwōn nitan - lāh hădar hakarəmel wəhašārwōn hēmāh yirə’w kəbwōd - yəhwāh hădar ’ĕlōhēynw . Lematy: פָּרֹחַ (6524 a); תִּפְרַח (6524 a); וְתָגֵל (1523); אַף (637); גִּילַת (1525); וְרַנֵּן (7442 b); כְּבוֹד (3519); הַלְּבָנוֹן (3844); נִתַּן (5414); לָהּ (l); הֲדַר (1926); הַכַּרְמֶל (3760); וְהַשָּׁרוֹן (d/8289); הֵמָּה (1992); יִרְאוּ (7200); כְבוֹד (3519); יְהוָה (3068); הֲדַר (1926); אֱלֹהֵֽינוּ (430)."
+      "text": "פָּרֹ֨חַ תִּפְרַ֜ח וְתָגֵ֗ל אַ֚ף גִּילַ֣ת וְרַנֵּ֔ן כְּב֤וֹד הַלְּבָנוֹן֙ נִתַּן־לָ֔הּ הֲדַ֥ר הַכַּרְמֶ֖ל וְהַשָּׁר֑וֹן הֵ֛מָּה יִרְא֥וּ כְבוֹד־יְהוָ֖ה הֲדַ֥ר אֱלֹהֵֽינוּ ׃ ס Lematy: פָּרֹ֨חַ (6524 a; HVqa); תִּפְרַ֜ח (6524 a; HVqi3fs); וְתָגֵ֗ל (c/1523; HC/Vqi3fs); אַ֚ף (637; HTa); גִּילַ֣ת (1525; HNcfsc); וְרַנֵּ֔ן (c/7442 b; HC/Vpc); כְּב֤וֹד (3519; HNcbsc); הַלְּבָנוֹן֙ (d/3844; HTd/Np); נִתַּן (5414; HVNp3ms); לָ֔הּ (l; HR/Sp3fs); הֲדַ֥ר (1926; HNcmsc); הַכַּרְמֶ֖ל (d/3760; HTd/Np); וְהַשָּׁר֑וֹן (c/d/8289; HC/Td/Np); הֵ֛מָּה (1992; HPp3mp); יִרְא֥וּ (7200; HVqi3mp); כְבוֹד (3519; HNcbsc); יְהוָ֖ה (3068; HNp); הֲדַ֥ר (1926; HNcmsc); אֱלֹהֵֽינוּ (430; HNcmpc/Sp1cp)."
     },
     {
       "id": "orig.ISA.35.3",
       "verseNumber": 3,
-      "text": "חַזְּקוּ יָדַיִם רָפוֹת וּבִרְכַּיִם כֹּשְׁלוֹת אַמֵּֽצוּ ׃ ḥazəqw yādayim rāpwōt wbirəkayim kōšəlwōt ’amēṣw . Lematy: חַזְּקוּ (2388); יָדַיִם (3027); רָפוֹת (7504); וּבִרְכַּיִם (1290); כֹּשְׁלוֹת (3782); אַמֵּֽצוּ (553)."
+      "text": "חַזְּק֖וּ יָדַ֣יִם רָפ֑וֹת וּבִרְכַּ֥יִם כֹּשְׁל֖וֹת אַמֵּֽצוּ ׃ Lematy: חַזְּק֖וּ (2388; HVpv2mp); יָדַ֣יִם (3027; HNcbda); רָפ֑וֹת (7504; HAafpa); וּבִרְכַּ֥יִם (c/1290; HC/Ncfda); כֹּשְׁל֖וֹת (3782; HVqrfpa); אַמֵּֽצוּ (553; HVpv2mp)."
     },
     {
       "id": "orig.ISA.35.4",
       "verseNumber": 4,
-      "text": "אִמְרוּ לְנִמְהֲרֵי ־ לֵב חִזְקוּ אַל ־ תִּירָאוּ הִנֵּה אֱלֹֽהֵיכֶם נָקָם יָבוֹא גְּמוּל אֱלֹהִים הוּא יָבוֹא וְיֹשַׁעֲכֶֽם ׃ ’imərw ləniməhărēy - lēb ḥizəqw ’al - tiyrā’w hinēh ’ĕlōhēykem nāqām yābwō’ gəmwl ’ĕlōhiym hw’ yābwō’ wəyōša‘ăkem . Lematy: אִמְרוּ (559); לְנִמְהֲרֵי (4116 a); לֵב (3820 a); חִזְקוּ (2388); אַל (408); תִּירָאוּ (3372); הִנֵּה (2009); אֱלֹֽהֵיכֶם (430); נָקָם (5359); יָבוֹא (935); גְּמוּל (1576); אֱלֹהִים (430); הוּא (1931); יָבוֹא (935); וְיֹשַׁעֲכֶֽם (3467)."
+      "text": "אִמְרוּ֙ לְנִמְהֲרֵי־לֵ֔ב חִזְק֖וּ אַל־תִּירָ֑אוּ הִנֵּ֤ה אֱלֹֽהֵיכֶם֙ נָקָ֣ם יָב֔וֹא גְּמ֣וּל אֱלֹהִ֔ים ה֥וּא יָב֖וֹא וְיֹשַׁעֲכֶֽם ׃ Lematy: אִמְרוּ֙ (559; HVqv2mp); לְנִמְהֲרֵי (l/4116 a; HR/VNrmpc); לֵ֔ב (3820 a; HNcmsa); חִזְק֖וּ (2388; HVqv2mp); אַל (408; HTn); תִּירָ֑אוּ (3372; HVqj2mp); הִנֵּ֤ה (2009; HTm); אֱלֹֽהֵיכֶם֙ (430; HNcmpc/Sp2mp); נָקָ֣ם (5359; HNcmsa); יָב֔וֹא (935; HVqi3ms); גְּמ֣וּל (1576; HNcmsc); אֱלֹהִ֔ים (430; HNcmpa); ה֥וּא (1931; HPp3ms); יָב֖וֹא (935; HVqi3ms); וְיֹשַׁעֲכֶֽם (c/3467; HC/Vhi3ms/Sp2mp)."
     },
     {
       "id": "orig.ISA.35.5",
       "verseNumber": 5,
-      "text": "אָז תִּפָּקַחְנָה עֵינֵי עִוְרִים וְאָזְנֵי חֵרְשִׁים תִּפָּתַֽחְנָה ׃ ’āz tipāqaḥənāh ‘ēynēy ‘iwəriym wə’āzənēy ḥērəšiym tipātaḥənāh . Lematy: אָז (227 a); תִּפָּקַחְנָה (6491); עֵינֵי (5869 a); עִוְרִים (5787); וְאָזְנֵי (241); חֵרְשִׁים (2795); תִּפָּתַֽחְנָה (6605 a)."
+      "text": "אָ֥ז תִּפָּקַ֖חְנָה עֵינֵ֣י עִוְרִ֑ים וְאָזְנֵ֥י חֵרְשִׁ֖ים תִּפָּתַֽחְנָה ׃ Lematy: אָ֥ז (227 a; HD); תִּפָּקַ֖חְנָה (6491; HVNi3fp); עֵינֵ֣י (5869 a; HNcbdc); עִוְרִ֑ים (5787; HAampa); וְאָזְנֵ֥י (c/241; HC/Ncfdc); חֵרְשִׁ֖ים (2795; HAampa); תִּפָּתַֽחְנָה (6605 a; HVNi3fp)."
     },
     {
       "id": "orig.ISA.35.6",
       "verseNumber": 6,
-      "text": "אָז יְדַלֵּג כָּֽאַיָּל פִּסֵּחַ וְתָרֹן לְשׁוֹן אִלֵּם כִּֽי ־ נִבְקְעוּ בַמִּדְבָּר מַיִם וּנְחָלִים בָּעֲרָבָֽה ׃ ’āz yədalēg kā’ayāl pisēḥa wətārōn ləšwōn ’ilēm kiy - nibəqə‘w bamidəbār mayim wnəḥāliym bā‘ărābāh . Lematy: אָז (227 a); יְדַלֵּג (1801); כָּֽאַיָּל (354); פִּסֵּחַ (6455); וְתָרֹן (7442 b); לְשׁוֹן (3956); אִלֵּם (483); כִּֽי (3588 a); נִבְקְעוּ (1234); בַמִּדְבָּר (4057 b); מַיִם (4325); וּנְחָלִים (5158 a); בָּעֲרָבָֽה (6160)."
+      "text": "אָ֣ז יְדַלֵּ֤ג כָּֽאַיָּל֙ פִּסֵּ֔חַ וְתָרֹ֖ן לְשׁ֣וֹן אִלֵּ֑ם כִּֽי־נִבְקְע֤וּ בַמִּדְבָּר֙ מַ֔יִם וּנְחָלִ֖ים בָּעֲרָבָֽה ׃ Lematy: אָ֣ז (227 a; HD); יְדַלֵּ֤ג (1801; HVpi3ms); כָּֽאַיָּל֙ (k/354; HRd/Ncbsa); פִּסֵּ֔חַ (6455; HAamsa); וְתָרֹ֖ן (c/7442 b; HC/Vqi3fs); לְשׁ֣וֹן (3956; HNcbsc); אִלֵּ֑ם (483; HAamsa); כִּֽי (3588 a; HC); נִבְקְע֤וּ (1234; HVNp3cp); בַמִּדְבָּר֙ (b/4057 b; HRd/Ncmsa); מַ֔יִם (4325; HNcmpa); וּנְחָלִ֖ים (c/5158 a; HC/Ncmpa); בָּעֲרָבָֽה (b/6160; HRd/Ncfsa)."
     },
     {
       "id": "orig.ISA.35.7",
       "verseNumber": 7,
-      "text": "וְהָיָה הַשָּׁרָב לַאֲגַם וְצִמָּאוֹן לְמַבּוּעֵי מָיִם בִּנְוֵה תַנִּים רִבְצָהּ חָצִיר לְקָנֶה וָגֹֽמֶא ׃ wəhāyāh hašārāb la’ăgam wəṣimā’wōn ləmabw‘ēy māyim binəwēh taniym ribəṣāh ḥāṣiyr ləqāneh wāgōme’ . Lematy: וְהָיָה (1961); הַשָּׁרָב (8273); לַאֲגַם (98); וְצִמָּאוֹן (6774); לְמַבּוּעֵי (4002); מָיִם (4325); בִּנְוֵה (5116 a); תַנִּים (8577 a); רִבְצָהּ (7258); חָצִיר (2682 a); לְקָנֶה (7070); וָגֹֽמֶא (1573)."
+      "text": "וְהָיָ֤ה הַשָּׁרָב֙ לַאֲגַ֔ם וְצִמָּא֖וֹן לְמַבּ֣וּעֵי מָ֑יִם בִּנְוֵ֤ה תַנִּים֙ רִבְצָ֔הּ חָצִ֖יר לְקָנֶ֥ה וָגֹֽמֶא ׃ Lematy: וְהָיָ֤ה (c/1961; HC/Vqq3ms); הַשָּׁרָב֙ (d/8273; HTd/Ncmsa); לַאֲגַ֔ם (l/98; HR/Ncmsa); וְצִמָּא֖וֹן (c/6774; HC/Ncmsa); לְמַבּ֣וּעֵי (l/4002; HR/Ncmpc); מָ֑יִם (4325; HNcmpa); בִּנְוֵ֤ה (b/5116 a; HR/Ncbsc); תַנִּים֙ (8577 a; HNcmpa); רִבְצָ֔הּ (7258; HNcmsc/Sp3fs); חָצִ֖יר (2682 a; HNcmsa); לְקָנֶ֥ה (l/7070; HR/Ncmsa); וָגֹֽמֶא (c/1573; HC/Ncmsa)."
     },
     {
       "id": "orig.ISA.35.8",
       "verseNumber": 8,
-      "text": "וְהָיָה ־ שָׁם מַסְלוּל וָדֶרֶךְ וְדֶרֶךְ הַקֹּדֶשׁ יִקָּרֵא לָהּ לֹֽא ־ יַעַבְרֶנּוּ טָמֵא וְהוּא ־ לָמוֹ הֹלֵךְ דֶּרֶךְ וֶאֱוִילִים לֹא יִתְעֽוּ ׃ wəhāyāh - šām masəlwl wāderekə wəderekə haqōdeš yiqārē’ lāh lō’ - ya‘abərenw ṭāmē’ wəhw’ - lāmwō hōlēkə derekə we’ĕwiyliym lō’ yitə‘w . Lematy: וְהָיָה (1961); שָׁם (8033); מַסְלוּל (4547); וָדֶרֶךְ (1870); וְדֶרֶךְ (1870); הַקֹּדֶשׁ (6944); יִקָּרֵא (7121); לָהּ (l); לֹֽא (3808); יַעַבְרֶנּוּ (5674 a); טָמֵא (2931); וְהוּא (1931); לָמוֹ (l); הֹלֵךְ (1980); דֶּרֶךְ (1870); וֶאֱוִילִים (191); לֹא (3808); יִתְעֽוּ (8582)."
+      "text": "וְהָיָה־שָׁ֞ם מַסְל֣וּל וָדֶ֗רֶךְ וְדֶ֤רֶךְ הַקֹּ֨דֶשׁ֙ יִקָּ֣רֵא לָ֔הּ לֹֽא־יַעַבְרֶ֥נּוּ טָמֵ֖א וְהוּא־לָ֑מוֹ הֹלֵ֥ךְ דֶּ֛רֶךְ וֶאֱוִילִ֖ים לֹ֥א יִתְעֽוּ ׃ Lematy: וְהָיָה (c/1961; HC/Vqq3ms); שָׁ֞ם (8033; HD); מַסְל֣וּל (4547; HNcmsa); וָדֶ֗רֶךְ (c/1870; HC/Ncbsa); וְדֶ֤רֶךְ (c/1870; HC/Ncbsc); הַקֹּ֨דֶשׁ֙ (d/6944; HTd/Ncmsa); יִקָּ֣רֵא (7121; HVNi3ms); לָ֔הּ (l; HR/Sp3fs); לֹֽא (3808; HTn); יַעַבְרֶ֥נּוּ (5674 a; HVqi3ms/Sp3ms); טָמֵ֖א (2931; HAamsa); וְהוּא (c/1931; HC/Pp3ms); לָ֑מוֹ (l; HR/Sp3mp); הֹלֵ֥ךְ (1980; HVqrmsc); דֶּ֛רֶךְ (1870; HNcbsa); וֶאֱוִילִ֖ים (c/191; HC/Aampa); לֹ֥א (3808; HTn); יִתְעֽוּ (8582; HVqi3mp)."
     },
     {
       "id": "orig.ISA.35.9",
       "verseNumber": 9,
-      "text": "לֹא ־ יִהְיֶה שָׁם אַרְיֵה וּפְרִיץ חַיּוֹת בַּֽל ־ יַעֲלֶנָּה לֹא תִמָּצֵא שָׁם וְהָלְכוּ גְּאוּלִֽים ׃ lō’ - yihəyeh šām ’arəyēh wpəriyṣ ḥaywōt bal - ya‘ălenāh lō’ timāṣē’ šām wəhāləkw gə’wliym . Lematy: לֹא (3808); יִהְיֶה (1961); שָׁם (8033); אַרְיֵה (738 b); וּפְרִיץ (6530); חַיּוֹת (2416 c); בַּֽל (1077); יַעֲלֶנָּה (5927); לֹא (3808); תִמָּצֵא (4672); שָׁם (8033); וְהָלְכוּ (1980); גְּאוּלִֽים (1350 a)."
+      "text": "לֹא־יִהְיֶ֨ה שָׁ֜ם אַרְיֵ֗ה וּפְרִ֤יץ חַיּוֹת֙ בַּֽל־יַעֲלֶ֔נָּה לֹ֥א תִמָּצֵ֖א שָׁ֑ם וְהָלְכ֖וּ גְּאוּלִֽים ׃ Lematy: לֹא (3808; HTn); יִהְיֶ֨ה (1961; HVqi3ms); שָׁ֜ם (8033; HD); אַרְיֵ֗ה (738 b; HNcmsa); וּפְרִ֤יץ (c/6530; HC/Ncmsc); חַיּוֹת֙ (2416 c; HNcfpa); בַּֽל (1077; HTn); יַעֲלֶ֔נָּה (5927; HVqi3ms/Sp3fs); לֹ֥א (3808; HTn); תִמָּצֵ֖א (4672; HVNi3fs); שָׁ֑ם (8033; HD); וְהָלְכ֖וּ (c/1980; HC/Vqq3cp); גְּאוּלִֽים (1350 a; HVqsmpa)."
     },
     {
       "id": "orig.ISA.35.10",
       "verseNumber": 10,
-      "text": "וּפְדוּיֵי יְהוָה יְשֻׁבוּן וּבָאוּ צִיּוֹן בְּרִנָּה וְשִׂמְחַת עוֹלָם עַל ־ רֹאשָׁם שָׂשׂוֹן וְשִׂמְחָה יַשִּׂיגוּ וְנָסוּ יָגוֹן וַאֲנָחָֽה ׃ wpədwyēy yəhwāh yəšubwn wbā’w ṣiywōn bərināh wəšiməḥat ‘wōlām ‘al - rō’šām šāšwōn wəšiməḥāh yašiygw wənāsw yāgwōn wa’ănāḥāh . Lematy: וּפְדוּיֵי (6299); יְהוָה (3068); יְשֻׁבוּן (7725); וּבָאוּ (935); צִיּוֹן (6726); בְּרִנָּה (7440); וְשִׂמְחַת (8057); עוֹלָם (5769); עַל (5921 a); רֹאשָׁם (7218 a); שָׂשׂוֹן (8342); וְשִׂמְחָה (8057); יַשִּׂיגוּ (5381); וְנָסוּ (5127); יָגוֹן (3015); וַאֲנָחָֽה (585)."
+      "text": "וּפְדוּיֵ֨י יְהוָ֜ה יְשֻׁב֗וּן וּבָ֤אוּ צִיּוֹן֙ בְּרִנָּ֔ה וְשִׂמְחַ֥ת עוֹלָ֖ם עַל־רֹאשָׁ֑ם שָׂשׂ֤וֹן וְשִׂמְחָה֙ יַשִּׂ֔יגוּ וְנָ֖סוּ יָג֥וֹן וַאֲנָחָֽה ׃ פ Lematy: וּפְדוּיֵ֨י (c/6299; HC/Vqsmpc); יְהוָ֜ה (3068; HNp); יְשֻׁב֗וּן (7725; HVqi3mp/Sn); וּבָ֤אוּ (c/935; HC/Vqq3cp); צִיּוֹן֙ (6726; HNp); בְּרִנָּ֔ה (b/7440; HR/Ncfsa); וְשִׂמְחַ֥ת (c/8057; HC/Ncfsc); עוֹלָ֖ם (5769; HNcmsa); עַל (5921 a; HR); רֹאשָׁ֑ם (7218 a; HNcmsc/Sp3mp); שָׂשׂ֤וֹן (8342; HNcmsa); וְשִׂמְחָה֙ (c/8057; HC/Ncfsa); יַשִּׂ֔יגוּ (5381; HVhi3mp); וְנָ֖סוּ (c/5127; HC/Vqq3cp); יָג֥וֹן (3015; HNcmsa); וַאֲנָחָֽה (c/585; HC/Ncfsa)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.35.1",
+      "id": "study.ISA.35",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: pustynia zakwita → chwała Libanu, Karmelu i Saronu → wzmocnijcie słabe ręce → nie bójcie się, Bóg przyjdzie i zbawi → oczy, uszy, nogi i język uzdrowione → wody na pustyni → droga święta → wykupieni idą, lwa nie ma → powrót na Syjon, radość wieczna, smutek ucieka. Rozdział stoi po sądzie nad Edomem (rozdział trzydziesty czwarty): ta sama pustynia, która tam była siedzibą szakali, tu staje się jeziorem i drogą świętą. Kontrast zachowany bez komentarza w tekście. „On sam przyjdzie i was zbawi” (werset czwarty) — podmiotem zbawienia jest Bóg; przekład nie dopisuje, kim jeszcze mógłby być przychodzący. Droga święta jest tak prosta, że „nawet głupi nie zbłądzi”; nieczystość nią nie przechodzi, ale lękliwi są na nią zaproszeni. Ostatnie słowo: smutek i wzdychanie uciekają — czasownik ucieczki, nie tylko zniknięcia. Karty decyzji כַּחֲבַצָּלֶת (werset pierwszy). A) „jak krokus” (rekomenduję; kwiat pustynny) czy B) „jak lilia” (tradycyjnie w wielu przekładach)? Status: YELLOW. וְהוּא־לָמוֹ הֹלֵךְ דֶּרֶךְ (werset ósmy). A) brzmienie przyjęte w Przekładzie: „a będzie dla nich; idący tą drogą, nawet głupi, nie zbłądzi” (rekomenduję) czy B) „a On będzie z nimi; idący drogą nie zbłądzi” (z podmiotem Bożym)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 10; wersety Przekładu: 10; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: pustynia i spieczona ziemia radujące się, step radujący się i zakwitający jak krokus, bujny rozkwit z radością i okrzykiem, chwała Libanu dana pustyni, piękno Karmelu i Saronu oraz ujrzenie chwały PANA i piękna naszego Boga, wzmocnienie rąk słabych i utwierdzenie kolan chwiejących, słowo do lękliwych sercem, moc i brak bojaźni, Bóg przychodzący z pomstą i odpłatą Bożą oraz zbawiający, oczy ślepych otwierające się i uszy głuchych otwierające się, chromy skaczący jak jeleń i język niemego śpiewający radośnie, wody wytryskujące na pustyni i potoki na stepie, spieczona ziemia jeziorem i ziemia spragniona źródłami wód, siedziba szakali z trawą, trzciną i sitowiem, gościniec i droga nazwana drogą świętą, nieczysty nią nieprzechodzący, droga dla nich i idący nią nawet głupi niebłądzący, brak lwa i drapieżnego zwierzęcia oraz wykupieni idący drogą i odkupieni PANA powracający na Syjon z okrzykiem radości, radość wieczna nad głowami, wesele i radość osiągane oraz smutek i wzdychanie uciekające.\n- יששום מדבר וציה ותגל ערבה ותפרח כחבצלת ׃ (werset pierwszym) oddano „Pustynia i spieczona ziemia uradują się, step rozraduje się i zakwitnie jak krokus.” — karta decyzji.\n- פרח תפרח ותגל אף גילת ורנן כבוד הלבנון נתן־לה הדר הכרמל והשרון המה יראו כבוד־יהוה הדר אלהינו ׃ ס (werset drugim) oddano „Bujnie zakwitnie i rozraduje się, zaprawdę z radością i okrzykiem; chwała Libanu będzie jej dana, piękno Karmelu i Saronu; oni ujrzą chwałę PANA, piękno naszego Boga.” — karta decyzji.\n- חזקו ידים רפות וברכים כשלות אמצו ׃ (werset trzecim) oddano „Wzmocnijcie ręce słabe i kolana chwiejące utwierdźcie.” — karta decyzji.\n- אמרו לנמהרי־לב חזקו אל־תיראו הנה אלהיכם נקם יבוא גמול אלהים הוא יבוא וישעכם ׃ (werset czwartym) oddano „Powiedzcie lękliwym sercem: Bądźcie mocni, nie bójcie się! Oto wasz Bóg: pomsta przyjdzie, odpłata Boża; On przyjdzie i was zbawi.” — karta decyzji.\n- אז תפקחנה עיני עורים ואזני חרשים תפתחנה ׃ (werset piątym) oddano „Wtedy otworzą się oczy ślepych i uszy głuchych się otworzą.” — karta decyzji.\n- אז ידלג כאיל פסח ותרן לשון אלם כי־נבקעו במדבר מים ונחלים בערבה ׃ (werset szóstym) oddano „Wtedy chromy będzie skakał jak jeleń, a język niemego zaśpiewa radośnie, bo na pustyni wytrysną wody i potoki na stepie.” — karta decyzji.\n- והיה השרב לאגם וצמאון למבועי מים בנוה תנים רבצה חציר לקנה וגמא ׃ (werset siódmym) oddano „I spieczona ziemia stanie się jeziorem, a ziemia spragniona źródłami wód; w siedzibie szakali, na ich legowisku, będzie trawa, trzcina i sitowie.” — karta decyzji.\n- והיה־שם מסלול ודרך ודרך הקדש יקרא לה לא־יעברנו טמא והוא־למו הלך דרך ואוילים לא יתעו ׃ (werset ósmym) oddano „I będzie tam gościniec i droga, i drogą świętą ją nazwą; nieczysty nią nie przejdzie, a będzie dla nich; idący tą drogą, nawet głupi, nie zbłądzi.” — karta decyzji.\n- לא־יהיה שם אריה ופריץ חיות בל־יעלנה לא תמצא שם והלכו גאולים ׃ (werset dziewiątym) oddano „Nie będzie tam lwa, a drapieżne zwierzę na nią nie wejdzie, nie znajdzie się tam; i pójdą wykupieni.” — karta decyzji.\n- ופדויי יהוה ישבון ובאו ציון ברנה ושמחת עולם על־ראשם ששון ושמחה ישיגו ונסו יגון ואנחה ׃ פ (werset dziesiątym) oddano „I odkupieni PANA powrócą i przyjdą na Syjon z okrzykiem radości, a radość wieczna nad ich głowami; osiągną wesele i radość, a smutek i wzdychanie uciekną.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Liban, Karmel, Saron i Syjon — karta decyzji.\n- Powtórzenia „zakwitnie” w wersetach pierwszym i drugim, „otworzą się” w wersecie piątym oraz „radość” w wersetach drugim i dziesiątym zachowano w tej samej formie, jak w oryginale. Para ślepi–głusi i chromy–niemy zachowane dosłownie.\n- Imię JHWH (lemat Strong 3068) występuje dwa razy: w wersetach drugim i dziesiątym — oddano je jako PAN, w złożeniach כְּבוֹד־יְהוָה („chwała PANA”) i פְּדוּיֵי יְהוָה („odkupieni PANA”). אֲדֹנָי (lemat Strong 136) nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere nie ma.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Pustynia i spieczona ziemia uradują si… (werset pierwszym)\nPropozycja: „Pustynia i spieczona ziemia uradują się, step rozraduje się i zakwitnie jak krokus.” (rekomenduję). Alternatywa: „Uradują się pustynia i spieczona ziemia, rozraduje się step i zakwitnie jak lilia.” Uzasadnienie: יששום מדבר וציה ותגל ערבה ותפרח כחבצלת ׃. Status: YELLOW.\n\n### YELLOW 2 — Bujnie zakwitnie i rozraduje się, zapr… (werset drugim)\nPropozycja: „Bujnie zakwitnie i rozraduje się, zaprawdę z radością i okrzykiem; chwała Libanu będzie jej dana, piękno Karmelu i Saronu; oni ujrzą chwałę PANA, piękno naszego Boga.” (rekomenduję). Alternatywa: „Rozkwitnie bujnie i rozraduje się radością i okrzykiem; dana jej będzie chwała Libanu, piękno Karmelu i Saronu; oni ujrzą chwałę PANA, piękno Boga naszego.” Uzasadnienie: פרח תפרח ותגל אף גילת ורנן כבוד הלבנון נתן־לה הדר הכרמל והשרון המה יראו כבוד־יהוה הדר אלהינו ׃ ס. Status: YELLOW.\n\n### YELLOW 3 — Wzmocnijcie ręce słabe i kolana chwiej… (werset trzecim)\nPropozycja: „Wzmocnijcie ręce słabe i kolana chwiejące utwierdźcie.” (rekomenduję). Alternatywa: „Wzmocnijcie słabe ręce i utwierdźcie chwiejące się kolana.” Uzasadnienie: חזקו ידים רפות וברכים כשלות אמצו ׃. Status: YELLOW.\n\n### YELLOW 4 — Powiedzcie lękliwym sercem: Bądźcie mo… (werset czwartym)\nPropozycja: „Powiedzcie lękliwym sercem: Bądźcie mocni, nie bójcie się! Oto wasz Bóg: pomsta przyjdzie, odpłata Boża; On przyjdzie i was zbawi.” (rekomenduję). Alternatywa: „Rzeknijcie lękliwego serca: Bądźcie mocni, nie lękajcie się! Oto Bóg wasz: pomsta nadchodzi, odpłata Boża; On sam przyjdzie i zbawi was.” Uzasadnienie: אמרו לנמהרי־לב חזקו אל־תיראו הנה אלהיכם נקם יבוא גמול אלהים הוא יבוא וישעכם ׃. Status: YELLOW.\n\n### YELLOW 5 — Wtedy otworzą się oczy ślepych i uszy … (werset piątym)\nPropozycja: „Wtedy otworzą się oczy ślepych i uszy głuchych się otworzą.” (rekomenduję). Alternatywa: „Wtedy oczy ślepych się otworzą i uszy głuchych się otworzą.” Uzasadnienie: אז תפקחנה עיני עורים ואזני חרשים תפתחנה ׃. Status: YELLOW.\n\n### YELLOW 6 — Wtedy chromy będzie skakał jak jeleń, … (werset szóstym)\nPropozycja: „Wtedy chromy będzie skakał jak jeleń, a język niemego zaśpiewa radośnie, bo na pustyni wytrysną wody i potoki na stepie.” (rekomenduję). Alternatywa: „Wtedy chromy skakać będzie jak jeleń i język niemego radośnie zaśpiewa, bo wody wytrysną na pustyni i potoki na stepie.” Uzasadnienie: אז ידלג כאיל פסח ותרן לשון אלם כי־נבקעו במדבר מים ונחלים בערבה ׃. Status: YELLOW.\n\n### YELLOW 7 — I spieczona ziemia stanie się jeziorem… (werset siódmym)\nPropozycja: „I spieczona ziemia stanie się jeziorem, a ziemia spragniona źródłami wód; w siedzibie szakali, na ich legowisku, będzie trawa, trzcina i sitowie.” (rekomenduję). Alternatywa: „Spieczona ziemia stanie się jeziorem, a spragniona ziemia źródłami wód; w siedzibie szakali, na legowisku ich, będzie trawa dla trzciny i sitowia.” Uzasadnienie: והיה השרב לאגם וצמאון למבועי מים בנוה תנים רבצה חציר לקנה וגמא ׃. Status: YELLOW.\n\n### YELLOW 8 — I będzie tam gościniec i droga, i drog… (werset ósmym)\nPropozycja: „I będzie tam gościniec i droga, i drogą świętą ją nazwą; nieczysty nią nie przejdzie, a będzie dla nich; idący tą drogą, nawet głupi, nie zbłądzi.” (rekomenduję). Alternatywa: „I będzie tam gościniec i droga, a drogą świętości ją nazwą; nieczysty nią nie przejdzie, a On będzie z nimi; idący drogą, nawet głupi, nie zbłądzi.” Uzasadnienie: והיה־שם מסלול ודרך ודרך הקדש יקרא לה לא־יעברנו טמא והוא־למו הלך דרך ואוילים לא יתעו ׃. Status: YELLOW.\n\n### YELLOW 9 — Nie będzie tam lwa, a drapieżne zwierz… (werset dziewiątym)\nPropozycja: „Nie będzie tam lwa, a drapieżne zwierzę na nią nie wejdzie, nie znajdzie się tam; i pójdą wykupieni.” (rekomenduję). Alternatywa: „Lwa tam nie będzie, a drapieżne zwierzę nie wejdzie na nią, nie znajdzie się tam; pójdą nią wykupieni.” Uzasadnienie: לא־יהיה שם אריה ופריץ חיות בל־יעלנה לא תמצא שם והלכו גאולים ׃. Status: YELLOW.\n\n### YELLOW 10 — I odkupieni PANA powrócą i przyjdą na … (werset dziesiątym)\nPropozycja: „I odkupieni PANA powrócą i przyjdą na Syjon z okrzykiem radości, a radość wieczna nad ich głowami; osiągną wesele i radość, a smutek i wzdychanie uciekną.” (rekomenduję). Alternatywa: „A odkupieni przez PANA wrócą i przyjdą na Syjon z okrzykiem radości, a radość wieczna nad głowami ich; wesele i radość osiągną, a smutek i wzdychanie uciekną.” Uzasadnienie: ופדויי יהוה ישבון ובאו ציון ברנה ושמחת עולם על־ראשם ששון ושמחה ישיגו ונסו יגון ואנחה ׃ פ. Status: YELLOW.\n\n### YELLOW 11 — יְשֻׂשׂוּם מִדְבָּר וְצִיָּה (werset pierwszy)\nPropozycja: „Pustynia i spieczona ziemia uradują się” (rekomenduję). Alternatywa: „Uradują się pustynia i spieczona ziemia”. Uzasadnienie: יְשֻׂשׂוּם (lemat Strong 7797) stoi z przyrostkiem liczby mnogiej przy podmiotach w liczbie pojedynczej; propozycja czyta sens „pustynia i spieczona ziemia uradują się” bez poprawiania formy. מִדְבָּר „pustynia”, צִיָּה „spieczona ziemia”, עֲרָבָה „step”. Status: YELLOW.\n\n### YELLOW 12 — וְתִפְרַח כַּחֲבַצָּלֶת (werset pierwszy)\nPropozycja: „zakwitnie jak krokus” (rekomenduję). Alternatywa: „zakwitnie jak lilia”. Uzasadnienie: חֲבַצָּלֶת (lemat Strong 2261) to kwiat pustynny, krokus albo lilia; propozycja „krokus”, alternatywa tradycyjna „lilia”. וְתָגֵל עֲרָבָה „step rozraduje się”. Status: YELLOW.\n\n### YELLOW 13 — כְּבוֹד הַלְּבָנוֹן נִתַּן־לָהּ הֲדַר הַכַּרְמֶל וְהַשָּׁרוֹן (werset drugi)\nPropozycja: „chwała Libanu będzie jej dana, piękno Karmelu i Saronu” (rekomenduję). Alternatywa: „dana jej będzie chwała Libanu, piękno Karmelu i Saronu”. Uzasadnienie: כָּבוֹד (lemat Strong 3519) „chwała”, הֲדַר (lemat Strong 1926) „piękno”; Liban, Karmel i Saron w polskiej transliteracji. הֵמָּה יִרְאוּ כְבוֹד־יְהוָה „oni ujrzą chwałę PANA”. Status: YELLOW.\n\n### YELLOW 14 — הִנֵּה אֱלֹהֵיכֶם נָקָם יָבוֹא גְּמוּל אֱלֹהִים הוּא יָבוֹא וְיֹשַׁעֲכֶם (werset czwarty)\nPropozycja: „Oto wasz Bóg: pomsta przyjdzie, odpłata Boża; On przyjdzie i was zbawi” (rekomenduję). Alternatywa: „Oto Bóg wasz: pomsta nadchodzi, odpłata Boża; On sam przyjdzie i zbawi was”. Uzasadnienie: נָקָם (lemat Strong 5359) „pomsta”, גְּמוּל (lemat Strong 1576) „odpłata”, וְיֹשַׁעֲכֶם (lemat Strong 3467) „i was zbawi”; podmiotem zbawienia jest Bóg, bez dopisywania, kim jeszcze mógłby być przychodzący. נִמְהֲרֵי־לֵב „lękliwi sercem”. Status: YELLOW.\n\n### YELLOW 15 — אָז תִּפָּקַחְנָה עֵינֵי עִוְרִים וְאָזְנֵי חֵרְשִׁים תִּפָּתַחְנָה (werset piąty)\nPropozycja: „Wtedy otworzą się oczy ślepych i uszy głuchych się otworzą” (rekomenduję). Alternatywa: „Wtedy oczy ślepych się otworzą i uszy głuchych się otworzą”. Uzasadnienie: תִּפָּקַחְנָה (lemat Strong 6491) o oczach i תִּפָּתַחְנָה (lemat Strong 6605 a) o uszach — dwa różne czasowniki otwarcia zachowano jednym polskim „otworzą się”, bez dopisywania sprawcy. Status: YELLOW.\n\n### YELLOW 16 — אָז יְדַלֵּג כָּאַיָּל פִּסֵּחַ וְתָרֹן לְשׁוֹן אִלֵּם (werset szósty)\nPropozycja: „chromy będzie skakał jak jeleń, a język niemego zaśpiewa radośnie” (rekomenduję). Alternatywa: „chromy skakać będzie jak jeleń i język niemego radośnie zaśpiewa”. Uzasadnienie: פִּסֵּחַ (lemat Strong 6455) „chromy”, אַיָּל „jeleń”, אִלֵּם „niemy”; כִּי־נִבְקְעוּ בַמִּדְבָּר מַיִם „bo na pustyni wytrysną wody” — czasownik rozdarcia ziemi zachowano sensem wytryśnięcia. Status: YELLOW.\n\n### YELLOW 17 — בִּנְוֵה תַנִּים רִבְצָהּ חָצִיר לְקָנֶה וָגֹמֶא (werset siódmy)\nPropozycja: „w siedzibie szakali, na ich legowisku, będzie trawa, trzcina i sitowie” (rekomenduję). Alternatywa: „w siedzibie szakali, na legowisku ich, będzie trawa dla trzciny i sitowia”. Uzasadnienie: תַנִּים (lemat Strong 8577 a) „szakale”, חָצִיר (lemat Strong 2682 a) „trawa”, קָנֶה i גֹּמֶא „trzcina i sitowie”; propozycja czyta trzy rośliny, alternatywa „trawa dla trzciny i sitowia”. הַשָּׁרָב לַאֲגַם „spieczona ziemia stanie się jeziorem”. Status: YELLOW.\n\n### YELLOW 18 — וְהוּא־לָמוֹ הֹלֵךְ דֶּרֶךְ וֶאֱוִילִים לֹא יִתְעוּ (werset ósmy)\nPropozycja: „a będzie dla nich; idący tą drogą, nawet głupi, nie zbłądzi” (rekomenduję). Alternatywa: „a On będzie z nimi; idący drogą, nawet głupi, nie zbłądzi”. Uzasadnienie: Zdanie וְהוּא־לָמוֹ jest skrócone w oryginale; propozycja czyta drogę „będzie dla nich”, alternatywa podmiot Boży „On będzie z nimi”. מַסְלוּל וָדֶרֶךְ „gościniec i droga”, דֶּרֶךְ הַקֹּדֶשׁ „droga święta”, טָמֵא „nieczysty”. Status: YELLOW.\n\n### YELLOW 19 — לֹא־יִהְיֶה שָׁם אַרְיֵה וּפְרִיץ חַיּוֹת (werset dziewiąty)\nPropozycja: „Nie będzie tam lwa, a drapieżne zwierzę na nią nie wejdzie” (rekomenduję). Alternatywa: „Lwa tam nie będzie, a drapieżne zwierzę nie wejdzie na nią”. Uzasadnienie: אַרְיֵה (lemat Strong 738 b) „lew”, פְּרִיץ חַיּוֹת „drapieżne zwierzę”; וְהָלְכוּ גְּאוּלִים „i pójdą wykupieni” — גְּאוּלִים (lemat Strong 1350 a) zachowano jako „wykupieni”, obok פְּדוּיֵי יְהוָה w wersecie dziesiątym. Status: YELLOW.\n\n### YELLOW 20 — וּפְדוּיֵי יְהוָה יְשֻׁבוּן וּבָאוּ צִיּוֹן בְּרִנָּה (werset dziesiąty)\nPropozycja: „odkupieni PANA powrócą i przyjdą na Syjon z okrzykiem radości” (rekomenduję). Alternatywa: „odkupieni przez PANA wrócą i przyjdą na Syjon z okrzykiem radości”. Uzasadnienie: פְּדוּיֵי יְהוָה (lemat Strong 6299) dosłownie „odkupieni PANA”; וְשִׂמְחַת עוֹלָם עַל־רֹאשָׁם „radość wieczna nad ich głowami”, וְנָסוּ יָגוֹן וַאֲנָחָה „smutek i wzdychanie uciekną” — czasownik ucieczki zachowano. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.35.1",
+      "id": "refl.ISA.35",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Po rozdziale sądu przychodzi rozdział krokusa na pustyni. Bóg nie tylko karze zło; On otwiera oczy, prostuje kolana i buduje drogę do domu. Pytania: Czy mówię lękliwemu sercu — także swojemu — „bądź mocny, nie bój się”? Czy idę drogą świętą, czy szukam skrótów przez pustynię? Czy wierzę, że smutek i wzdychanie uciekną? Gest na dziś: wzmocnij jedną parę słabych rąk — pomóż komuś konkretnie i powiedz mu: nie bój się. Modlitwa: Boże nasz, przyjdź sam i zbaw nas; otwórz oczy i uszy, a radość wieczną połóż nad naszymi głowami. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPo rozdziale sądu nad Edomem przychodzi rozdział pustyni, która zakwita jak krokus. Ta sama ziemia szakali staje się jeziorem, trzciną i sitowiem, a potem drogą świętą, którą nawet głupi nie zbłądzi. PAN nie tylko sądzi; On wzmacnia słabe ręce, otwiera oczy i uszy, prostuje chromego i prowadzi odkupionych na Syjon z radością wieczną nad głowami.\n\nPytania: Czy mówię lękliwemu sercu — także swojemu — „bądź mocny, nie bój się”? Czy idę drogą świętą, czy szukam skrótów przez pustynię? Czy wierzę, że smutek i wzdychanie uciekną?\n\nGest na dziś: Wzmocnij dziś jedną parę słabych rąk: pomóż komuś konkretnie i powiedz mu wprost: bądź mocny, nie bój się.\n\nModlitwa: Boże nasz, przyjdź i zbaw nas; otwórz nasze oczy i uszy, wzmocnij słabe ręce i połóż radość wieczną nad naszymi głowami. Amen.\n\n---"
     }
   ],
   "variants": [],

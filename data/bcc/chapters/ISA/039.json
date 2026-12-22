@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 39",
   "expectedVerseCount": 8,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/39/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/39/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Posłowie z Babilonu",
+      "title": "Listy i dar z Babilonu",
       "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Pytania Izajasza",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Słowo PANA Zastępów o Babilonie",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Odpowiedź Ezechiasza",
+      "startVerse": 8,
       "endVerse": 8
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.39.1",
       "number": 1,
-      "text": "W tym czasie Merodach-Baladan, syn Baladana, król Babilonu, posłał listy i dar do Ezechiasza, bo usłyszał, że zachorował i wyzdrowiał.",
+      "text": "W owym czasie Merodach-Baladan, syn Baladana, król Babilonu, posłał listy i dar do Ezechiasza, bo usłyszał, że zachorował i wyzdrowiał.",
       "sourceRefs": [
         "orig.ISA.39.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.39.2",
       "number": 2,
-      "text": "Ezechiasz ucieszył się z nich i pokazał im dom swoich skarbów: srebro, złoto, wonności i dobry olej, cały dom swojego oręża i wszystko, co znajdowało się w jego skarbcach. Nie było rzeczy w jego domu i w całym jego władztwie, której by im Ezechiasz nie pokazał.",
+      "text": "I Ezechiasz ucieszył się z nich, i pokazał im dom swoich skarbów: srebro i złoto, i wonności, i dobry olej, i cały dom swoich naczyń, i wszystko, co znajdowało się w jego skarbcach. Nie było rzeczy w jego domu i w całym jego władztwie, której by im Ezechiasz nie pokazał.",
       "sourceRefs": [
         "orig.ISA.39.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.39.3",
       "number": 3,
-      "text": "Wtedy prorok Izajasz przyszedł do króla Ezechiasza i powiedział do niego: Co powiedzieli ci ludzie i skąd przyszli do ciebie? Ezechiasz powiedział: Z dalekiej ziemi przyszli do mnie, z Babilonu.",
+      "text": "I prorok Izajasz przyszedł do króla Ezechiasza, i powiedział do niego: Co powiedzieli ci ludzie i skąd przyszli do ciebie? I Ezechiasz powiedział: Z dalekiej ziemi przyszli do mnie, z Babilonu.",
       "sourceRefs": [
         "orig.ISA.39.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.39.4",
       "number": 4,
-      "text": "Powiedział: Co widzieli w twoim domu? Ezechiasz powiedział: Wszystko, co jest w moim domu, widzieli; nie było rzeczy w moich skarbcach, której bym im nie pokazał.",
+      "text": "I powiedział: Co widzieli w twoim domu? I Ezechiasz powiedział: Wszystko, co w moim domu, widzieli; nie było rzeczy w moich skarbcach, której bym im nie pokazał.",
       "sourceRefs": [
         "orig.ISA.39.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.39.5",
       "number": 5,
-      "text": "Izajasz powiedział do Ezechiasza: Słuchaj słowa PANA Zastępów:",
+      "text": "I Izajasz powiedział do Ezechiasza: Słuchaj słowa PANA Zastępów:",
       "sourceRefs": [
         "orig.ISA.39.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.39.6",
       "number": 6,
-      "text": "Oto nadchodzą dni, gdy wszystko, co jest w twoim domu i co twoi ojcowie zgromadzili aż do tego dnia, zostanie zabrane do Babilonu; nic nie zostanie — mówi PAN.",
+      "text": "Oto nadchodzą dni, gdy wszystko, co w twoim domu i co twoi ojcowie zgromadzili aż do tego dnia, zostanie zabrane do Babilonu; nic nie zostanie, mówi PAN.",
       "sourceRefs": [
         "orig.ISA.39.6"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.39.8",
       "number": 8,
-      "text": "Ezechiasz powiedział do Izajasza: Dobre jest słowo PANA, które wypowiedziałeś. I powiedział: Bo będzie pokój i prawda w moich dniach.",
+      "text": "I Ezechiasz powiedział do Izajasza: Dobre jest słowo PANA, które wypowiedziałeś. I powiedział: Bo będzie pokój i prawda w moich dniach.",
       "sourceRefs": [
         "orig.ISA.39.8"
       ]
@@ -100,56 +115,56 @@
     {
       "id": "orig.ISA.39.1",
       "verseNumber": 1,
-      "text": "בָּעֵת הַהִוא שָׁלַח מְרֹדַךְ בַּלְאֲדָן בֶּֽן ־ בַּלְאֲדָן מֶֽלֶךְ ־ בָּבֶל סְפָרִים וּמִנְחָה אֶל ־ חִזְקִיָּהוּ וַיִּשְׁמַע כִּי חָלָה וַֽיֶּחֱזָֽק ׃ bā‘ēt hahiw’ šālaḥ mərōdakə balə’ădān ben - balə’ădān melekə - bābel səpāriym wminəḥāh ’el - ḥizəqiyāhw wayišəma‘ kiy ḥālāh wayeḥĕzāq . Lematy: בָּעֵת (6256); הַהִוא (1931); שָׁלַח (7971); מְרֹדַךְ (4757); בַּלְאֲדָן (4757); בֶּֽן (1121 a); בַּלְאֲדָן (1081); מֶֽלֶךְ (4428); בָּבֶל (894); סְפָרִים (5612 a); וּמִנְחָה (4503); אֶל (413); חִזְקִיָּהוּ (2396); וַיִּשְׁמַע (8085); כִּי (3588 a); חָלָה (2470 a); וַֽיֶּחֱזָֽק (2388)."
+      "text": "בָּעֵ֣ת הַהִ֡וא שָׁלַ֡ח מְרֹדַ֣ךְ בַּ֠לְאֲדָן בֶּֽן־בַּלְאֲדָ֧ן מֶֽלֶךְ־בָּבֶ֛ל סְפָרִ֥ים וּמִנְחָ֖ה אֶל־חִזְקִיָּ֑הוּ וַיִּשְׁמַ֕ע כִּ֥י חָלָ֖ה וַֽיֶּחֱזָֽק ׃ Lematy: בָּעֵ֣ת (b/6256; HRd/Ncbsa); הַהִ֡וא (d/1931; HTd/Pp3fs); שָׁלַ֡ח (7971; HVqp3ms); מְרֹדַ֣ךְ (4757+; HNp); בַּ֠לְאֲדָן (4757; HNp); בֶּֽן (1121 a; HNcmsc); בַּלְאֲדָ֧ן (1081; HNp); מֶֽלֶךְ (4428; HNcmsc); בָּבֶ֛ל (894; HNp); סְפָרִ֥ים (5612 a; HNcmpa); וּמִנְחָ֖ה (c/4503; HC/Ncfsa); אֶל (413; HR); חִזְקִיָּ֑הוּ (2396; HNp); וַיִּשְׁמַ֕ע (c/8085; HC/Vqw3ms); כִּ֥י (3588 a; HC); חָלָ֖ה (2470 a; HVqp3ms); וַֽיֶּחֱזָֽק (c/2388; HC/Vqw3ms)."
     },
     {
       "id": "orig.ISA.39.2",
       "verseNumber": 2,
-      "text": "וַיִּשְׂמַח עֲלֵיהֶם חִזְקִיָּהוּ וַיַּרְאֵם אֶת ־ בֵּית נכתה נְכֹתוֹ אֶת ־ הַכֶּסֶף וְאֶת ־ הַזָּהָב וְאֶת ־ הַבְּשָׂמִים וְאֵת ׀ הַשֶּׁמֶן הַטּוֹב וְאֵת כָּל ־ בֵּית כֵּלָיו וְאֵת כָּל ־ אֲשֶׁר נִמְצָא בְּאֹֽצְרֹתָיו לֹֽא ־ הָיָה דָבָר אֲשֶׁר לֹֽא ־ הֶרְאָם חִזְקִיָּהוּ בְּבֵיתוֹ וּבְכָל ־ מֶמְשַׁלְתּֽוֹ ׃ wayišəmaḥ ‘ălēyhem ḥizəqiyāhw wayarə’ēm ’et - bēyt nkth nəkōtwō ’et - hakesep wə’et - hazāhāb wə’et - habəšāmiym wə’ēt hašemen haṭwōb wə’ēt kāl - bēyt kēlāyw wə’ēt kāl - ’ăšer niməṣā’ bə’ōṣərōtāyw lō’ - hāyāh dābār ’ăšer lō’ - herə’ām ḥizəqiyāhw bəbēytwō wbəkāl - meməšalətwō . Lematy: וַיִּשְׂמַח (8055); עֲלֵיהֶם (5921 a); חִזְקִיָּהוּ (2396); וַיַּרְאֵם (7200); אֶת (853); בֵּית (1004 b); נכתה (5238); נְכֹתוֹ (5238); אֶת (853); הַכֶּסֶף (3701); וְאֶת (853); הַזָּהָב (2091); וְאֶת (853); הַבְּשָׂמִים (1314); וְאֵת (853); הַשֶּׁמֶן (8081); הַטּוֹב (2896 a); וְאֵת (853); כָּל (3605); בֵּית (1004 b); כֵּלָיו (3627); וְאֵת (853); כָּל (3605); אֲשֶׁר (834 a); נִמְצָא (4672); בְּאֹֽצְרֹתָיו (214); לֹֽא (3808); הָיָה (1961); דָבָר (1697); אֲשֶׁר (834 a); לֹֽא (3808); הֶרְאָם (7200); חִזְקִיָּהוּ (2396); בְּבֵיתוֹ (1004 b); וּבְכָל (b/3605); מֶמְשַׁלְתּֽוֹ (4475)."
+      "text": "וַיִּשְׂמַ֣ח עֲלֵיהֶם֮ חִזְקִיָּהוּ֒ וַיַּרְאֵ֣ם אֶת־בֵּ֣ית [ketiw: נכתה] נְכֹת֡וֹ אֶת־הַכֶּסֶף֩ וְאֶת־הַזָּהָ֨ב וְאֶת־הַבְּשָׂמִ֜ים וְאֵ֣ת ׀ הַשֶּׁ֣מֶן הַטּ֗וֹב וְאֵת֙ כָּל־בֵּ֣ית כֵּלָ֔יו וְאֵ֛ת כָּל־אֲשֶׁ֥ר נִמְצָ֖א בְּאֹֽצְרֹתָ֑יו לֹֽא־הָיָ֣ה דָבָ֗ר אֲ֠שֶׁר לֹֽא־הֶרְאָ֧ם חִזְקִיָּ֛הוּ בְּבֵית֖וֹ וּבְכָל־מֶמְשַׁלְתּֽוֹ ׃ Lematy: וַיִּשְׂמַ֣ח (c/8055; HC/Vqw3ms); עֲלֵיהֶם֮ (5921 a; HR/Sp3mp); חִזְקִיָּהוּ֒ (2396; HNp); וַיַּרְאֵ֣ם (c/7200; HC/Vhw3ms/Sp3mp); אֶת (853; HTo); בֵּ֣ית (1004 b; HNcmsc); נְכֹת֡וֹ (5238; HNcfsc/Sp3ms; ketiw נכתה 5238; HNcfsc/Sp3fs); אֶת (853; HTo); הַכֶּסֶף֩ (d/3701; HTd/Ncmsa); וְאֶת (c/853; HC/To); הַזָּהָ֨ב (d/2091; HTd/Ncmsa); וְאֶת (c/853; HC/To); הַבְּשָׂמִ֜ים (d/1314; HTd/Ncmpa); וְאֵ֣ת (c/853; HC/To); הַשֶּׁ֣מֶן (d/8081; HTd/Ncmsa); הַטּ֗וֹב (d/2896 a; HTd/Aamsa); וְאֵת֙ (c/853; HC/To); כָּל (3605; HNcmsc); בֵּ֣ית (1004 b; HNcmsc); כֵּלָ֔יו (3627; HNcmpc/Sp3ms); וְאֵ֛ת (c/853; HC/To); כָּל (3605; HNcmsc); אֲשֶׁ֥ר (834 a; HTr); נִמְצָ֖א (4672; HVNp3ms); בְּאֹֽצְרֹתָ֑יו (b/214; HR/Ncmpc/Sp3ms); לֹֽא (3808; HTn); הָיָ֣ה (1961; HVqp3ms); דָבָ֗ר (1697; HNcmsa); אֲ֠שֶׁר (834 a; HTr); לֹֽא (3808; HTn); הֶרְאָ֧ם (7200; HVhp3ms/Sp3mp); חִזְקִיָּ֛הוּ (2396; HNp); בְּבֵית֖וֹ (b/1004 b; HR/Ncmsc/Sp3ms); וּבְכָל (c/b/3605; HC/R/Ncmsc); מֶמְשַׁלְתּֽוֹ (4475; HNcbsc/Sp3ms)."
     },
     {
       "id": "orig.ISA.39.3",
       "verseNumber": 3,
-      "text": "וַיָּבֹא יְשַׁעְיָהוּ הַנָּבִיא אֶל ־ הַמֶּלֶךְ חִזְקִיָּהוּ וַיֹּאמֶר אֵלָיו מָה אָמְרוּ ׀ הָאֲנָשִׁים הָאֵלֶּה וּמֵאַיִן יָבֹאוּ אֵלֶיךָ וַיֹּאמֶר חִזְקִיָּהוּ מֵאֶרֶץ רְחוֹקָה בָּאוּ אֵלַי מִבָּבֶֽל ׃ wayābō’ yəša‘əyāhw hanābiy’ ’el - hamelekə ḥizəqiyāhw wayō’mer ’ēlāyw māh ’āmərw hā’ănāšiym hā’ēleh wmē’ayin yābō’w ’ēleykā wayō’mer ḥizəqiyāhw mē’ereṣ rəḥwōqāh bā’w ’ēlay mibābel . Lematy: וַיָּבֹא (935); יְשַׁעְיָהוּ (3470 a); הַנָּבִיא (5030); אֶל (413); הַמֶּלֶךְ (4428); חִזְקִיָּהוּ (2396); וַיֹּאמֶר (559); אֵלָיו (413); מָה (4100); אָמְרוּ (559); הָאֲנָשִׁים (376); הָאֵלֶּה (428); וּמֵאַיִן (m/370); יָבֹאוּ (935); אֵלֶיךָ (413); וַיֹּאמֶר (559); חִזְקִיָּהוּ (2396); מֵאֶרֶץ (776); רְחוֹקָה (7350); בָּאוּ (935); אֵלַי (413); מִבָּבֶֽל (894)."
+      "text": "וַיָּבֹא֙ יְשַׁעְיָ֣הוּ הַנָּבִ֔יא אֶל־הַמֶּ֖לֶךְ חִזְקִיָּ֑הוּ וַיֹּ֨אמֶר אֵלָ֜יו מָ֥ה אָמְר֣וּ ׀ הָאֲנָשִׁ֣ים הָאֵ֗לֶּה וּמֵאַ֨יִן֙ יָבֹ֣אוּ אֵלֶ֔יךָ וַיֹּ֨אמֶר֙ חִזְקִיָּ֔הוּ מֵאֶ֧רֶץ רְחוֹקָ֛ה בָּ֥אוּ אֵלַ֖י מִבָּבֶֽל ׃ Lematy: וַיָּבֹא֙ (c/935; HC/Vqw3ms); יְשַׁעְיָ֣הוּ (3470 a; HNp); הַנָּבִ֔יא (d/5030; HTd/Ncmsa); אֶל (413; HR); הַמֶּ֖לֶךְ (d/4428; HTd/Ncmsa); חִזְקִיָּ֑הוּ (2396; HNp); וַיֹּ֨אמֶר (c/559; HC/Vqw3ms); אֵלָ֜יו (413; HR/Sp3ms); מָ֥ה (4100; HTi); אָמְר֣וּ (559; HVqp3cp); הָאֲנָשִׁ֣ים (d/376; HTd/Ncmpa); הָאֵ֗לֶּה (d/428; HTd/Pdxcp); וּמֵאַ֨יִן֙ (c/m/370; HC/R/Ti); יָבֹ֣אוּ (935; HVqi3mp); אֵלֶ֔יךָ (413; HR/Sp2ms); וַיֹּ֨אמֶר֙ (c/559; HC/Vqw3ms); חִזְקִיָּ֔הוּ (2396; HNp); מֵאֶ֧רֶץ (m/776; HR/Ncbsa); רְחוֹקָ֛ה (7350; HAafsa); בָּ֥אוּ (935; HVqp3cp); אֵלַ֖י (413; HR/Sp1cs); מִבָּבֶֽל (m/894; HR/Np)."
     },
     {
       "id": "orig.ISA.39.4",
       "verseNumber": 4,
-      "text": "וַיֹּאמֶר מָה רָאוּ בְּבֵיתֶךָ וַיֹּאמֶר חִזְקִיָּהוּ אֵת כָּל ־ אֲשֶׁר בְּבֵיתִי רָאוּ לֹֽא ־ הָיָה דָבָר אֲשֶׁר לֹֽא ־ הִרְאִיתִים בְּאוֹצְרֹתָֽי ׃ wayō’mer māh rā’w bəbēytekā wayō’mer ḥizəqiyāhw ’ēt kāl - ’ăšer bəbēytiy rā’w lō’ - hāyāh dābār ’ăšer lō’ - hirə’iytiym bə’wōṣərōtāy . Lematy: וַיֹּאמֶר (559); מָה (4100); רָאוּ (7200); בְּבֵיתֶךָ (1004 b); וַיֹּאמֶר (559); חִזְקִיָּהוּ (2396); אֵת (853); כָּל (3605); אֲשֶׁר (834 a); בְּבֵיתִי (1004 b); רָאוּ (7200); לֹֽא (3808); הָיָה (1961); דָבָר (1697); אֲשֶׁר (834 a); לֹֽא (3808); הִרְאִיתִים (7200); בְּאוֹצְרֹתָֽי (214)."
+      "text": "וַיֹּ֕אמֶר מָ֥ה רָא֖וּ בְּבֵיתֶ֑ךָ וַיֹּ֣אמֶר חִזְקִיָּ֗הוּ אֵ֣ת כָּל־אֲשֶׁ֤ר בְּבֵיתִי֙ רָא֔וּ לֹֽא־הָיָ֥ה דָבָ֛ר אֲשֶׁ֥ר לֹֽא־הִרְאִיתִ֖ים בְּאוֹצְרֹתָֽי ׃ Lematy: וַיֹּ֕אמֶר (c/559; HC/Vqw3ms); מָ֥ה (4100; HTi); רָא֖וּ (7200; HVqp3cp); בְּבֵיתֶ֑ךָ (b/1004 b; HR/Ncmsc/Sp2ms); וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); חִזְקִיָּ֗הוּ (2396; HNp); אֵ֣ת (853; HTo); כָּל (3605; HNcmsc); אֲשֶׁ֤ר (834 a; HTr); בְּבֵיתִי֙ (b/1004 b; HR/Ncmsc/Sp1cs); רָא֔וּ (7200; HVqp3cp); לֹֽא (3808; HTn); הָיָ֥ה (1961; HVqp3ms); דָבָ֛ר (1697; HNcmsa); אֲשֶׁ֥ר (834 a; HTr); לֹֽא (3808; HTn); הִרְאִיתִ֖ים (7200; HVhp1cs/Sp3mp); בְּאוֹצְרֹתָֽי (b/214; HR/Ncmpc/Sp1cs)."
     },
     {
       "id": "orig.ISA.39.5",
       "verseNumber": 5,
-      "text": "וַיֹּאמֶר יְשַׁעְיָהוּ אֶל ־ חִזְקִיָּהוּ שְׁמַע דְּבַר ־ יְהוָה צְבָאֽוֹת ׃ wayō’mer yəša‘əyāhw ’el - ḥizəqiyāhw šəma‘ dəbar - yəhwāh ṣəbā’wōt . Lematy: וַיֹּאמֶר (559); יְשַׁעְיָהוּ (3470 a); אֶל (413); חִזְקִיָּהוּ (2396); שְׁמַע (8085); דְּבַר (1697); יְהוָה (3068); צְבָאֽוֹת (6635 b)."
+      "text": "וַיֹּ֥אמֶר יְשַׁעְיָ֖הוּ אֶל־חִזְקִיָּ֑הוּ שְׁמַ֖ע דְּבַר־יְהוָ֥ה צְבָאֽוֹת ׃ Lematy: וַיֹּ֥אמֶר (c/559; HC/Vqw3ms); יְשַׁעְיָ֖הוּ (3470 a; HNp); אֶל (413; HR); חִזְקִיָּ֑הוּ (2396; HNp); שְׁמַ֖ע (8085; HVqv2ms); דְּבַר (1697; HNcmsc); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
     },
     {
       "id": "orig.ISA.39.6",
       "verseNumber": 6,
-      "text": "הִנֵּה יָמִים בָּאִים וְנִשָּׂא ׀ כָּל ־ אֲשֶׁר בְּבֵיתֶךָ וַאֲשֶׁר אָצְרוּ אֲבֹתֶיךָ עַד ־ הַיּוֹם הַזֶּה בָּבֶל לֹֽא ־ יִוָּתֵר דָּבָר אָמַר יְהוָֽה ׃ hinēh yāmiym bā’iym wənišā’ kāl - ’ăšer bəbēytekā wa’ăšer ’āṣərw ’ăbōteykā ‘ad - haywōm hazeh bābel lō’ - yiwātēr dābār ’āmar yəhwāh . Lematy: הִנֵּה (2009); יָמִים (3117); בָּאִים (935); וְנִשָּׂא (5375); כָּל (3605); אֲשֶׁר (834 a); בְּבֵיתֶךָ (1004 b); וַאֲשֶׁר (834 a); אָצְרוּ (686); אֲבֹתֶיךָ (1); עַד (5704); הַיּוֹם (3117); הַזֶּה (2088); בָּבֶל (894); לֹֽא (3808); יִוָּתֵר (3498); דָּבָר (1697); אָמַר (559); יְהוָֽה (3068)."
+      "text": "הִנֵּה֮ יָמִ֣ים בָּאִים֒ וְנִשָּׂ֣א ׀ כָּל־אֲשֶׁ֣ר בְּבֵיתֶ֗ךָ וַאֲשֶׁ֨ר אָצְר֧וּ אֲבֹתֶ֛יךָ עַד־הַיּ֥וֹם הַזֶּ֖ה בָּבֶ֑ל לֹֽא־יִוָּתֵ֥ר דָּבָ֖ר אָמַ֥ר יְהוָֽה ׃ Lematy: הִנֵּה֮ (2009; HTm); יָמִ֣ים (3117; HNcmpa); בָּאִים֒ (935; HVqrmpa); וְנִשָּׂ֣א (c/5375; HC/VNq3ms); כָּל (3605; HNcmsc); אֲשֶׁ֣ר (834 a; HTr); בְּבֵיתֶ֗ךָ (b/1004 b; HR/Ncmsc/Sp2ms); וַאֲשֶׁ֨ר (c/834 a; HC/Tr); אָצְר֧וּ (686; HVqp3cp); אֲבֹתֶ֛יךָ (1; HNcmpc/Sp2ms); עַד (5704; HR); הַיּ֥וֹם (d/3117; HTd/Ncmsa); הַזֶּ֖ה (d/2088; HTd/Pdxms); בָּבֶ֑ל (894; HNp); לֹֽא (3808; HTn); יִוָּתֵ֥ר (3498; HVNi3ms); דָּבָ֖ר (1697; HNcmsa); אָמַ֥ר (559; HVqp3ms); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.39.7",
       "verseNumber": 7,
-      "text": "וּמִבָּנֶיךָ אֲשֶׁר יֵצְאוּ מִמְּךָ אֲשֶׁר תּוֹלִיד יִקָּחוּ וְהָיוּ סָרִיסִים בְּהֵיכַל מֶלֶךְ בָּבֶֽל ׃ wmibāneykā ’ăšer yēṣə’w miməkā ’ăšer twōliyd yiqāḥw wəhāyw sāriysiym bəhēykal melekə bābel . Lematy: וּמִבָּנֶיךָ (m/1121 a); אֲשֶׁר (834 a); יֵצְאוּ (3318); מִמְּךָ (4480 a); אֲשֶׁר (834 a); תּוֹלִיד (3205); יִקָּחוּ (3947); וְהָיוּ (1961); סָרִיסִים (5631); בְּהֵיכַל (1964); מֶלֶךְ (4428); בָּבֶֽל (894)."
+      "text": "וּמִבָּנֶ֜יךָ אֲשֶׁ֨ר יֵצְא֧וּ מִמְּךָ֛ אֲשֶׁ֥ר תּוֹלִ֖יד יִקָּ֑חוּ וְהָיוּ֙ סָרִיסִ֔ים בְּהֵיכַ֖ל מֶ֥לֶךְ בָּבֶֽל ׃ Lematy: וּמִבָּנֶ֜יךָ (c/m/1121 a; HC/R/Ncmpc/Sp2ms); אֲשֶׁ֨ר (834 a; HTr); יֵצְא֧וּ (3318; HVqi3mp); מִמְּךָ֛ (4480 a; HR/Sp2ms); אֲשֶׁ֥ר (834 a; HTr); תּוֹלִ֖יד (3205; HVhi2ms); יִקָּ֑חוּ (3947; HVqi3mp); וְהָיוּ֙ (c/1961; HC/Vqq3cp); סָרִיסִ֔ים (5631; HNcmpa); בְּהֵיכַ֖ל (b/1964; HR/Ncmsc); מֶ֥לֶךְ (4428; HNcmsc); בָּבֶֽל (894; HNp)."
     },
     {
       "id": "orig.ISA.39.8",
       "verseNumber": 8,
-      "text": "וַיֹּאמֶר חִזְקִיָּהוּ אֶֽל ־ יְשַׁעְיָהוּ טוֹב דְּבַר ־ יְהוָה אֲשֶׁר דִּבַּרְתָּ וַיֹּאמֶר כִּי יִהְיֶה שָׁלוֹם וֶאֱמֶת בְּיָמָֽי ׃ wayō’mer ḥizəqiyāhw ’el - yəša‘əyāhw ṭwōb dəbar - yəhwāh ’ăšer dibarətā wayō’mer kiy yihəyeh šālwōm we’ĕmet bəyāmāy . Lematy: וַיֹּאמֶר (559); חִזְקִיָּהוּ (2396); אֶֽל (413); יְשַׁעְיָהוּ (3470 a); טוֹב (2896 a); דְּבַר (1697); יְהוָה (3068); אֲשֶׁר (834 a); דִּבַּרְתָּ (1696); וַיֹּאמֶר (559); כִּי (3588 a); יִהְיֶה (1961); שָׁלוֹם (7965); וֶאֱמֶת (571); בְּיָמָֽי (3117)."
+      "text": "וַיֹּ֤אמֶר חִזְקִיָּ֨הוּ֙ אֶֽל־יְשַׁעְיָ֔הוּ ט֥וֹב דְּבַר־יְהוָ֖ה אֲשֶׁ֣ר דִּבַּ֑רְתָּ וַיֹּ֕אמֶר כִּ֥י יִהְיֶ֛ה שָׁל֥וֹם וֶאֱמֶ֖ת בְּיָמָֽי ׃ פ Lematy: וַיֹּ֤אמֶר (c/559; HC/Vqw3ms); חִזְקִיָּ֨הוּ֙ (2396; HNp); אֶֽל (413; HR); יְשַׁעְיָ֔הוּ (3470 a; HNp); ט֥וֹב (2896 a; HAamsa); דְּבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֲשֶׁ֣ר (834 a; HTr); דִּבַּ֑רְתָּ (1696; HVpp2ms); וַיֹּ֕אמֶר (c/559; HC/Vqw3ms); כִּ֥י (3588 a; HC); יִהְיֶ֛ה (1961; HVqi3ms); שָׁל֥וֹם (7965; HNcmsa); וֶאֱמֶ֖ת (c/571; HC/Ncfsa); בְּיָמָֽי (b/3117; HR/Ncmpc/Sp1cs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.39.1",
+      "id": "study.ISA.39",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: listy i dar z Babilonu → radość Ezechiasza → pokazany cały skarbiec → pytania Izajasza → „wszystko widzieli” → słowo PANA Zastępów → wszystko do Babilonu, nic nie zostanie → synowie eunuchami → „dobre jest słowo PANA… pokój i prawda w moich dniach”. Powtórzenie „nie było rzeczy… której by nie pokazał” (wersety drugi i czwarty) zachowane; to ono niesie ciężar rozdziału. Ostatnie zdanie Ezechiasza oddane bez dopisywania oceny: tekst nie mówi wprost, czy to pokora, czy ulga, że sąd nie spadnie za jego dni. Neutralność zachowana, zobacz kartę. Babilon pojawia się tu po raz pierwszy jako przyszły zdobywca — rozdział zamyka część historyczną i otwiera drogę do pocieszenia rozdziału czterdziestego. Karty decyzji כִּי יִהְיֶה שָׁלוֹם וֶאֱמֶת בְּיָמָי (werset ósmy). A) „Bo będzie pokój i prawda w moich dniach” bez dopisanej oceny (rekomenduję; neutralność) czy B) z dopiskiem w Głębi o możliwej uldze króla jako głównym odczytaniu? Status: YELLOW. סָרִיסִים (werset siódmy). A) „eunuchami” (rekomenduję; dosłownie) czy B) „dworzanami” (łagodniej, lecz zaciera los synów)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: posłanie listów i daru w owym czasie przez Merodach-Baladana, syna Baladana, króla Babilonu, do Ezechiasza, bo usłyszał, że zachorował i wyzdrowiał, radość Ezechiasza z nich i pokazanie im domu jego skarbów, srebra, złota, wonności i dobrego oleju, całego domu jego naczyń i wszystkiego, co znajdowało się w jego skarbcach, brak rzeczy w jego domu i w całym jego władztwie, której by im Ezechiasz nie pokazał, przyjście proroka Izajasza do króla Ezechiasza z pytaniami, co powiedzieli ci ludzie i skąd przyszli, odpowiedź Ezechiasza o przyjściu z dalekiej ziemi, z Babilonu, pytanie, co widzieli w jego domu, i odpowiedź, że widzieli wszystko, co w jego domu, i nie było rzeczy w jego skarbcach, której by im nie pokazał, polecenie Izajasza słuchania słowa PANA Zastępów, nadchodzące dni zabrania do Babilonu wszystkiego, co w domu Ezechiasza i co jego ojcowie zgromadzili aż do tego dnia, nic niepozostające według słowa PANA, zabranie synów Ezechiasza, którzy wyjdą z niego i których spłodzi, i bycie ich eunuchami w pałacu króla Babilonu, oraz odpowiedź Ezechiasza do Izajasza, że dobre jest słowo PANA, które wypowiedział, bo będzie pokój i prawda w jego dniach.\n- בעת ההוא שלח מרדך בלאדן בן־בלאדן מלך־בבל ספרים ומנחה אל־חזקיהו וישמע כי חלה ויחזק ׃ (werset pierwszym) oddano „W owym czasie Merodach-Baladan, syn Baladana, król Babilonu, posłał listy i dar do Ezechiasza, bo usłyszał, że zachorował i wyzdrowiał.” — karta decyzji.\n- וישמח עליהם חזקיהו ויראם את־בית [ketiw: נכתה] נכתו את־הכסף ואת־הזהב ואת־הבשמים ואת ׀ השמן הטוב ואת כל־בית כליו ואת כל־אשר נמצא באצרתיו לא־היה דבר אשר לא־הראם חזקיהו בביתו ובכל־ממשלתו ׃ (werset drugim) oddano „I Ezechiasz ucieszył się z nich, i pokazał im dom swoich skarbów: srebro i złoto, i wonności, i dobry olej, i cały dom swoich naczyń, i wszystko, co znajdowało się w jego skarbcach. Nie było rzeczy w jego domu i w całym jego władztwie, której by im Ezechiasz nie pokazał.” — karta decyzji.\n- ויבא ישעיהו הנביא אל־המלך חזקיהו ויאמר אליו מה אמרו ׀ האנשים האלה ומאין יבאו אליך ויאמר חזקיהו מארץ רחוקה באו אלי מבבל ׃ (werset trzecim) oddano „I prorok Izajasz przyszedł do króla Ezechiasza, i powiedział do niego: Co powiedzieli ci ludzie i skąd przyszli do ciebie? I Ezechiasz powiedział: Z dalekiej ziemi przyszli do mnie, z Babilonu.” — karta decyzji.\n- ויאמר מה ראו בביתך ויאמר חזקיהו את כל־אשר בביתי ראו לא־היה דבר אשר לא־הראיתים באוצרתי ׃ (werset czwartym) oddano „I powiedział: Co widzieli w twoim domu? I Ezechiasz powiedział: Wszystko, co w moim domu, widzieli; nie było rzeczy w moich skarbcach, której bym im nie pokazał.” — karta decyzji.\n- ויאמר ישעיהו אל־חזקיהו שמע דבר־יהוה צבאות ׃ (werset piątym) oddano „I Izajasz powiedział do Ezechiasza: Słuchaj słowa PANA Zastępów:” — karta decyzji.\n- הנה ימים באים ונשא ׀ כל־אשר בביתך ואשר אצרו אבתיך עד־היום הזה בבל לא־יותר דבר אמר יהוה ׃ (werset szóstym) oddano „Oto nadchodzą dni, gdy wszystko, co w twoim domu i co twoi ojcowie zgromadzili aż do tego dnia, zostanie zabrane do Babilonu; nic nie zostanie, mówi PAN.” — karta decyzji.\n- ומבניך אשר יצאו ממך אשר תוליד יקחו והיו סריסים בהיכל מלך בבל ׃ (werset siódmym) oddano „A z twoich synów, którzy wyjdą z ciebie, których spłodzisz, zabiorą, i będą eunuchami w pałacu króla Babilonu.” — karta decyzji.\n- ויאמר חזקיהו אל־ישעיהו טוב דבר־יהוה אשר דברת ויאמר כי יהיה שלום ואמת בימי ׃ פ (werset ósmym) oddano „I Ezechiasz powiedział do Izajasza: Dobre jest słowo PANA, które wypowiedziałeś. I powiedział: Bo będzie pokój i prawda w moich dniach.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Merodach-Baladan, Baladan, Babilon, Ezechiasz i Izajasz — karta decyzji.\n- Powtórzenie „nie było rzeczy… której by nie pokazał” w wersetach drugim i czwartym zachowano w tej samej formie, jak w oryginale; to ono niesie ciężar rozdziału. Nazwa Babilon wraca w wersetach pierwszym, trzecim, szóstym i siódmym.\n- Imię JHWH (lemat Strong 3068) występuje trzy razy: w wersetach piątym, szóstym i ósmym — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów w wersecie piątym i w formie דְּבַר־יְהוָה („słowo PANA”, werset ósmy). חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapis ketiw/qere jest jeden: w wersecie drugim; Przekład idzie za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — W owym czasie Merodach-Baladan, syn Ba… (werset pierwszym)\nPropozycja: „W owym czasie Merodach-Baladan, syn Baladana, król Babilonu, posłał listy i dar do Ezechiasza, bo usłyszał, że zachorował i wyzdrowiał.” (rekomenduję). Alternatywa: „W tym czasie Merodach-Baladan, syn Baladana, król Babilonu, posłał listy i dar do Ezechiasza, bo usłyszał, że zachorował i nabrał sił.” Uzasadnienie: בעת ההוא שלח מרדך בלאדן בן־בלאדן מלך־בבל ספרים ומנחה אל־חזקיהו וישמע כי חלה ויחזק ׃. Status: YELLOW.\n\n### YELLOW 2 — I Ezechiasz ucieszył się z nich, i pok… (werset drugim)\nPropozycja: „I Ezechiasz ucieszył się z nich, i pokazał im dom swoich skarbów: srebro i złoto, i wonności, i dobry olej, i cały dom swoich naczyń, i wszystko, co znajdowało się w jego skarbcach. Nie było rzeczy w jego domu i w całym jego władztwie, której by im Ezechiasz nie pokazał.” (rekomenduję). Alternatywa: „I ucieszył się z nich Ezechiasz, i pokazał im dom skarbów swoich: srebro i złoto, i wonności, i olej dobry, i cały dom oręża swojego, i wszystko, co było w skarbcach jego. Nie było rzeczy w domu jego i w całym władztwie jego, której by im nie pokazał Ezechiasz.” Uzasadnienie: וישמח עליהם חזקיהו ויראם את־בית [ketiw: נכתה] נכתו את־הכסף ואת־הזהב ואת־הבשמים ואת ׀ השמן הטוב ואת כל־בית כליו ואת כל־אשר נמצא באצרתיו לא־היה דבר אשר לא־הראם חזקיהו בביתו ובכל־ממשלתו ׃. Status: YELLOW.\n\n### YELLOW 3 — I prorok Izajasz przyszedł do króla Ez… (werset trzecim)\nPropozycja: „I prorok Izajasz przyszedł do króla Ezechiasza, i powiedział do niego: Co powiedzieli ci ludzie i skąd przyszli do ciebie? I Ezechiasz powiedział: Z dalekiej ziemi przyszli do mnie, z Babilonu.” (rekomenduję). Alternatywa: „I przyszedł prorok Izajasz do króla Ezechiasza, i rzekł do niego: Co powiedzieli ludzie ci i skąd przyszli do ciebie? I rzekł Ezechiasz: Z ziemi dalekiej przyszli do mnie, z Babilonu.” Uzasadnienie: ויבא ישעיהו הנביא אל־המלך חזקיהו ויאמר אליו מה אמרו ׀ האנשים האלה ומאין יבאו אליך ויאמר חזקיהו מארץ רחוקה באו אלי מבבל ׃. Status: YELLOW.\n\n### YELLOW 4 — I powiedział: Co widzieli w twoim domu… (werset czwartym)\nPropozycja: „I powiedział: Co widzieli w twoim domu? I Ezechiasz powiedział: Wszystko, co w moim domu, widzieli; nie było rzeczy w moich skarbcach, której bym im nie pokazał.” (rekomenduję). Alternatywa: „I rzekł: Co widzieli w domu twoim? I rzekł Ezechiasz: Wszystko, co w domu moim, widzieli; nie było rzeczy w skarbcach moich, której bym im nie pokazał.” Uzasadnienie: ויאמר מה ראו בביתך ויאמר חזקיהו את כל־אשר בביתי ראו לא־היה דבר אשר לא־הראיתים באוצרתי ׃. Status: YELLOW.\n\n### YELLOW 5 — I Izajasz powiedział do Ezechiasza: Sł… (werset piątym)\nPropozycja: „I Izajasz powiedział do Ezechiasza: Słuchaj słowa PANA Zastępów:” (rekomenduję). Alternatywa: „I rzekł Izajasz do Ezechiasza: Słuchaj słowa PANA Zastępów:” Uzasadnienie: ויאמר ישעיהו אל־חזקיהו שמע דבר־יהוה צבאות ׃. Status: YELLOW.\n\n### YELLOW 6 — Oto nadchodzą dni, gdy wszystko, co w… (werset szóstym)\nPropozycja: „Oto nadchodzą dni, gdy wszystko, co w twoim domu i co twoi ojcowie zgromadzili aż do tego dnia, zostanie zabrane do Babilonu; nic nie zostanie, mówi PAN.” (rekomenduję). Alternatywa: „Oto dni nadchodzą, gdy wszystko, co w domu twoim i co zgromadzili ojcowie twoi aż do dnia tego, zabrane będzie do Babilonu; nic nie zostanie, mówi PAN.” Uzasadnienie: הנה ימים באים ונשא ׀ כל־אשר בביתך ואשר אצרו אבתיך עד־היום הזה בבל לא־יותר דבר אמר יהוה ׃. Status: YELLOW.\n\n### YELLOW 7 — A z twoich synów, którzy wyjdą z ciebi… (werset siódmym)\nPropozycja: „A z twoich synów, którzy wyjdą z ciebie, których spłodzisz, zabiorą, i będą eunuchami w pałacu króla Babilonu.” (rekomenduję). Alternatywa: „A z synów twoich, którzy wyjdą z ciebie, których spłodzisz, wezmą, i będą eunuchami w pałacu króla Babilonu.” Uzasadnienie: ומבניך אשר יצאו ממך אשר תוליד יקחו והיו סריסים בהיכל מלך בבל ׃. Status: YELLOW.\n\n### YELLOW 8 — I Ezechiasz powiedział do Izajasza: Do… (werset ósmym)\nPropozycja: „I Ezechiasz powiedział do Izajasza: Dobre jest słowo PANA, które wypowiedziałeś. I powiedział: Bo będzie pokój i prawda w moich dniach.” (rekomenduję). Alternatywa: „I rzekł Ezechiasz do Izajasza: Dobre słowo PANA, które wypowiedziałeś. I rzekł: Bo będzie pokój i prawda w dniach moich.” Uzasadnienie: ויאמר חזקיהו אל־ישעיהו טוב דבר־יהוה אשר דברת ויאמר כי יהיה שלום ואמת בימי ׃ פ. Status: YELLOW.\n\n### YELLOW 9 — מְרֹדַךְ בַּלְאֲדָן בֶּן־בַּלְאֲדָן (werset pierwszy)\nPropozycja: „Merodach-Baladan, syn Baladana” (rekomenduję). Alternatywa: „Merodach-Baladan, syn Baladana”. Uzasadnienie: Imię zapisane w źródle dwoma wyrazami (lematy Strong 4757+ i 4757) oddano jednym imieniem Merodach-Baladan, a בֶּן־בַּלְאֲדָן „syn Baladana”. כִּי חָלָה וַיֶּחֱזָק „bo zachorował i wyzdrowiał” — וַיֶּחֱזָק (lemat Strong 2388) dosłownie „i nabrał sił”, alternatywa trzyma dosłowne brzmienie. Status: YELLOW.\n\n### YELLOW 10 — נכתה / נְכֹתוֹ — ketiw/qere (werset drugi)\nPropozycja: „dom swoich skarbów” (rekomenduję). Alternatywa: „dom skarbów swoich”. Uzasadnienie: Ketiw נכתה (lemat Strong 5238, przyrostek trzeciej osoby liczby pojedynczej rodzaju żeńskiego), qere נְכֹתוֹ (ten sam lemat, przyrostek rodzaju męskiego) po בֵּית; Przekład idzie za qere i czyta „dom swoich skarbów”, o Ezechiaszu. הַכֶּסֶף וְהַזָּהָב וְהַבְּשָׂמִים וְהַשֶּׁמֶן הַטּוֹב „srebro i złoto, i wonności, i dobry olej”. Status: YELLOW.\n\n### YELLOW 11 — כָּל־בֵּית כֵּלָיו (werset drugi)\nPropozycja: „cały dom swoich naczyń” (rekomenduję). Alternatywa: „cały dom swojego oręża”. Uzasadnienie: כְּלִי (lemat Strong 3627) „naczynie, sprzęt, oręż”; propozycja „naczyń” szerzej, alternatywa „oręża” węziej. וְאֵת כָּל־אֲשֶׁר נִמְצָא בְּאֹצְרֹתָיו „i wszystko, co znajdowało się w jego skarbcach”; מֶמְשַׁלְתּוֹ „jego władztwo”. Status: YELLOW.\n\n### YELLOW 12 — מֵאֶרֶץ רְחוֹקָה בָּאוּ אֵלַי מִבָּבֶל (werset trzeci)\nPropozycja: „Z dalekiej ziemi przyszli do mnie, z Babilonu” (rekomenduję). Alternatywa: „Z ziemi dalekiej przyszli do mnie, z Babilonu”. Uzasadnienie: מָה אָמְרוּ הָאֲנָשִׁים הָאֵלֶּה וּמֵאַיִן יָבֹאוּ אֵלֶיךָ „Co powiedzieli ci ludzie i skąd przyszli do ciebie?” — dwa pytania Izajasza zachowano bez dopisywania oceny odpowiedzi Ezechiasza. Status: YELLOW.\n\n### YELLOW 13 — בָּבֶל לֹא־יִוָּתֵר דָּבָר אָמַר יְהוָה (werset szósty)\nPropozycja: „zostanie zabrane do Babilonu; nic nie zostanie, mówi PAN” (rekomenduję). Alternatywa: „zabrane będzie do Babilonu; nic nie zostanie, mówi PAN”. Uzasadnienie: בָּבֶל stoi bez przyimka po וְנִשָּׂא „i zostanie zabrane”; propozycja dopowiada kierunek „do Babilonu” za sensem zdania. לֹא־יִוָּתֵר דָּבָר „nic nie zostanie, żadna rzecz nie zostanie”. Status: YELLOW.\n\n### YELLOW 14 — וְהָיוּ סָרִיסִים בְּהֵיכַל מֶלֶךְ בָּבֶל (werset siódmy)\nPropozycja: „i będą eunuchami w pałacu króla Babilonu” (rekomenduję). Alternatywa: „i będą dworzanami w pałacu króla Babilonu”. Uzasadnienie: סָרִיסִים (lemat Strong 5631) „eunuchowie, dworzanie”; propozycja „eunuchami” dosłownie, alternatywa „dworzanami” łagodniej, lecz zaciera los synów. וּמִבָּנֶיךָ אֲשֶׁר יֵצְאוּ מִמְּךָ אֲשֶׁר תּוֹלִיד יִקָּחוּ „A z twoich synów, którzy wyjdą z ciebie, których spłodzisz, zabiorą”. Status: YELLOW.\n\n### YELLOW 15 — כִּי יִהְיֶה שָׁלוֹם וֶאֱמֶת בְּיָמָי (werset ósmy)\nPropozycja: „Bo będzie pokój i prawda w moich dniach” (rekomenduję). Alternatywa: „Bo będzie pokój i prawda w dniach moich”. Uzasadnienie: שָׁלוֹם וֶאֱמֶת „pokój i prawda” bez dopisywania oceny: tekst nie mówi wprost, czy to pokora, czy ulga, że słowo nie spadnie za dni Ezechiasza; neutralność zachowana. טוֹב דְּבַר־יְהוָה אֲשֶׁר דִּבַּרְתָּ „Dobre jest słowo PANA, które wypowiedziałeś”. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.39.1",
+      "id": "refl.ISA.39",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ezechiasz pokazuje wszystko. Czasem niebezpieczeństwo nie przychodzi z mieczem, lecz z listem i darem, a pycha otwiera drzwi skarbca. Pytania: Co pokazuję innym, aby się pochwalić? Czy słucham słowa PANA także wtedy, gdy mówi o przyszłości moich dzieci? Czy „pokój w moich dniach” mi wystarcza? Gest na dziś: zamiast pokazywać skarbiec, pokaż komuś wierność PANA; jeden skarb zachowaj w ciszy przed Bogiem. Modlitwa: PANIE Zastępów, naucz mnie słuchać Twojego słowa do końca i nie budować pokoju tylko na własne dni. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nEzechiasz pokazuje wszystko: srebro, złoto, wonności, dobry olej, cały dom naczyń i wszystko w skarbcach. Niebezpieczeństwo nie przychodzi tu z mieczem, lecz z listami i darem z dalekiej ziemi. A słowo PANA Zastępów mówi o dniach, gdy wszystko zostanie zabrane do Babilonu i nic nie zostanie. Odpowiedź króla brzmi: dobre jest słowo PANA, bo będzie pokój i prawda w moich dniach.\n\nPytania: Co pokazuję innym, aby się pochwalić? Czy słucham słowa PANA także wtedy, gdy mówi o przyszłości moich dzieci? Czy „pokój w moich dniach” mi wystarcza?\n\nGest na dziś: Zamiast pokazywać skarbiec, pokaż dziś komuś wierność PANA; jeden skarb zachowaj w ciszy przed Bogiem.\n\nModlitwa: PANIE Zastępów, naucz mnie słuchać Twojego słowa do końca i nie budować pokoju tylko na własne dni. Amen.\n\n---"
     }
   ],
   "variants": [],
