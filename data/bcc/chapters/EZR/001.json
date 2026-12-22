@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZR",
+  "slug": "ezdrasza",
+  "bookName": "Księga Ezdrasza",
+  "shortRef": "Ezd 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Ezdrasza — Rozdział 1",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.39.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-2CH34-EZR7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezdrasza/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Ogłoszenie Cyrusa",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Powstający do budowy",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Naczynia domu PANA",
+      "startVerse": 7,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZR.1.1",
+      "number": 1,
+      "text": "A w pierwszym roku Cyrusa, króla Persji, aby wypełniło się słowo PANA z ust Jeremiasza, PAN pobudził ducha Cyrusa, króla Persji, i ogłosił on głosem po całym swoim królestwie, także na piśmie, mówiąc:",
+      "sourceRefs": [
+        "orig.EZR.1.1"
+      ]
+    },
+    {
+      "id": "EZR.1.2",
+      "number": 2,
+      "text": "Tak mówi Cyrus, król Persji: Wszystkie królestwa ziemi dał mi PAN, Bóg nieba, i On polecił mi zbudować Mu dom w Jerozolimie, która jest w Judzie.",
+      "sourceRefs": [
+        "orig.EZR.1.2"
+      ]
+    },
+    {
+      "id": "EZR.1.3",
+      "number": 3,
+      "text": "Kto spośród was, z całego Jego ludu — niech jego Bóg będzie z nim — niech idzie do Jerozolimy, która jest w Judzie, i zbuduje dom PANA, Boga Izraela; On jest Bogiem, który jest w Jerozolimie.",
+      "sourceRefs": [
+        "orig.EZR.1.3"
+      ]
+    },
+    {
+      "id": "EZR.1.4",
+      "number": 4,
+      "text": "A każdy pozostały, ze wszystkich miejsc, gdzie przebywa jako obcy, niech ludzie jego miejsca wesprą go srebrem, złotem, dobytkiem i bydłem, wraz z dobrowolną ofiarą na dom Boga, który jest w Jerozolimie.",
+      "sourceRefs": [
+        "orig.EZR.1.4"
+      ]
+    },
+    {
+      "id": "EZR.1.5",
+      "number": 5,
+      "text": "I powstali zwierzchnicy rodów Judy i Beniamina, i kapłani, i Lewici — każdy, którego ducha Bóg pobudził, aby pójść zbudować dom PANA, który jest w Jerozolimie.",
+      "sourceRefs": [
+        "orig.EZR.1.5"
+      ]
+    },
+    {
+      "id": "EZR.1.6",
+      "number": 6,
+      "text": "A wszyscy wokół nich wzmocnili ich ręce naczyniami srebrnymi, złotem, dobytkiem, bydłem i kosztownościami, oprócz wszystkiego, co dobrowolnie ofiarowano.",
+      "sourceRefs": [
+        "orig.EZR.1.6"
+      ]
+    },
+    {
+      "id": "EZR.1.7",
+      "number": 7,
+      "text": "A król Cyrus wyniósł naczynia domu PANA, które Nebukadneccar wyniósł z Jerozolimy i umieścił w domu swojego boga;",
+      "sourceRefs": [
+        "orig.EZR.1.7"
+      ]
+    },
+    {
+      "id": "EZR.1.8",
+      "number": 8,
+      "text": "i wyniósł je Cyrus, król Persji, przez rękę Mitredata, skarbnika, i policzył je dla Szeszbaccara, księcia Judy.",
+      "sourceRefs": [
+        "orig.EZR.1.8"
+      ]
+    },
+    {
+      "id": "EZR.1.9",
+      "number": 9,
+      "text": "A oto ich liczba: złotych mis trzydzieści, srebrnych mis tysiąc, noży dwadzieścia dziewięć;",
+      "sourceRefs": [
+        "orig.EZR.1.9"
+      ]
+    },
+    {
+      "id": "EZR.1.10",
+      "number": 10,
+      "text": "złotych czasz trzydzieści, srebrnych czasz drugiego rzędu czterysta dziesięć, innych naczyń tysiąc.",
+      "sourceRefs": [
+        "orig.EZR.1.10"
+      ]
+    },
+    {
+      "id": "EZR.1.11",
+      "number": 11,
+      "text": "Wszystkich naczyń złotych i srebrnych: pięć tysięcy czterysta. Wszystko to wyniósł Szeszbaccar wraz z powrotem wygnańców z Babilonu do Jerozolimy.",
+      "sourceRefs": [
+        "orig.EZR.1.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZR.1.1",
+      "verseNumber": 1,
+      "text": "וּבִשְׁנַ֣ת אַחַ֗ת לְכ֨וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס לִכְל֥וֹת דְּבַר־ יְהוָ֖ה מִפִּ֣י יִרְמְיָ֑ה הֵעִ֣יר יְהוָ֗ה אֶת־ ר֨וּחַ֙ כֹּ֣רֶשׁ מֶֽלֶךְ־ פָּרַ֔ס וַיַּֽעֲבֶר־ קוֹל֙ בְּכָל־ מַלְכוּת֔וֹ וְגַם־ בְּמִכְתָּ֖ב לֵאמֹֽר ׃ Lematy: וּבִשְׁנַ֣ת (8141); אַחַ֗ת (259); לְכ֨וֹרֶשׁ֙ (3566); מֶ֣לֶךְ (4428); פָּרַ֔ס (6539); לִכְל֥וֹת (3615); דְּבַר (1697); יְהוָ֖ה (3068); מִפִּ֣י (6310); יִרְמְיָ֑ה (3414); הֵעִ֣יר (5782); יְהוָ֗ה (3068); אֶת (853); ר֨וּחַ֙ (7307); כֹּ֣רֶשׁ (3566); מֶֽלֶךְ (4428); פָּרַ֔ס (6539); וַיַּֽעֲבֶר (5674); קוֹל֙ (6963); בְּכָל (3605); מַלְכוּת֔וֹ (4438); וְגַם (1571); בְּמִכְתָּ֖ב (4385); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.EZR.1.2",
+      "verseNumber": 2,
+      "text": "כֹּ֣ה אָמַ֗ר כֹּ֚רֶשׁ מֶ֣לֶךְ פָּרַ֔ס כֹּ֚ל מַמְלְכ֣וֹת הָאָ֔רֶץ נָ֣תַן לִ֔י יְהוָ֖ה אֱלֹהֵ֣י הַשָּׁמָ֑יִם וְהֽוּא־ פָקַ֤ד עָלַי֙ לִבְנֽוֹת־ ל֣וֹ בַ֔יִת בִּירוּשָׁלִַ֖ם אֲשֶׁ֥ר בִּֽיהוּדָֽה ׃ Lematy: כֹּ֣ה (3541); אָמַ֗ר (559); כֹּ֚רֶשׁ (3566); מֶ֣לֶךְ (4428); פָּרַ֔ס (6539); כֹּ֚ל (3605); מַמְלְכ֣וֹת (4467); הָאָ֔רֶץ (776); נָ֣תַן (5414); לִ֔י (l); יְהוָ֖ה (3068); אֱלֹהֵ֣י (430); הַשָּׁמָ֑יִם (8064); וְהֽוּא (1931); פָקַ֤ד (6485); עָלַי֙ (5921); לִבְנֽוֹת (1129); ל֣וֹ (l); בַ֔יִת (1004); בִּירוּשָׁלִַ֖ם (3389); אֲשֶׁ֥ר (834); בִּֽיהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.EZR.1.3",
+      "verseNumber": 3,
+      "text": "מִֽי־ בָכֶ֣ם מִכָּל־ עַמּ֗וֹ יְהִ֤י אֱלֹהָיו֙ עִמּ֔וֹ וְיַ֕עַל לִירוּשָׁלִַ֖ם אֲשֶׁ֣ר בִּיהוּדָ֑ה וְיִ֗בֶן אֶת־ בֵּ֤ית יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל ה֥וּא הָאֱלֹהִ֖ים אֲשֶׁ֥ר בִּירוּשָׁלִָֽם ׃ Lematy: מִֽי (4310); בָכֶ֣ם (b); מִכָּל (3605); עַמּ֗וֹ (5971); יְהִ֤י (1961); אֱלֹהָיו֙ (430); עִמּ֔וֹ (5973); וְיַ֕עַל (5927); לִירוּשָׁלִַ֖ם (3389); אֲשֶׁ֣ר (834); בִּיהוּדָ֑ה (3063); וְיִ֗בֶן (1129); אֶת (853); בֵּ֤ית (1004); יְהוָה֙ (3068); אֱלֹהֵ֣י (430); יִשְׂרָאֵ֔ל (3478); ה֥וּא (1931); הָאֱלֹהִ֖ים (430); אֲשֶׁ֥ר (834); בִּירוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.EZR.1.4",
+      "verseNumber": 4,
+      "text": "וְכָל־ הַנִּשְׁאָ֗ר מִֽכָּל־ הַמְּקֹמוֹת֮ אֲשֶׁ֣ר ה֣וּא גָֽר־ שָׁם֒ יְנַשְּׂא֨וּהוּ֙ אַנְשֵׁ֣י מְקֹמ֔וֹ בְּכֶ֥סֶף וּבְזָהָ֖ב וּבִרְכ֣וּשׁ וּבִבְהֵמָ֑ה עִם־ הַ֨נְּדָבָ֔ה לְבֵ֥ית הָאֱלֹהִ֖ים אֲשֶׁ֥ר בִּירוּשָׁלִָֽם ׃ Lematy: וְכָל (3605); הַנִּשְׁאָ֗ר (7604); מִֽכָּל (3605); הַמְּקֹמוֹת֮ (4725); אֲשֶׁ֣ר (834); ה֣וּא (1931); גָֽר (1481); שָׁם֒ (8033); יְנַשְּׂא֨וּהוּ֙ (5375); אַנְשֵׁ֣י (376); מְקֹמ֔וֹ (4725); בְּכֶ֥סֶף (3701); וּבְזָהָ֖ב (2091); וּבִרְכ֣וּשׁ (7399); וּבִבְהֵמָ֑ה (929); עִם (5973); הַ֨נְּדָבָ֔ה (5071); לְבֵ֥ית (1004); הָאֱלֹהִ֖ים (430); אֲשֶׁ֥ר (834); בִּירוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.EZR.1.5",
+      "verseNumber": 5,
+      "text": "וַיָּק֜וּמוּ רָאשֵׁ֣י הָאָב֗וֹת לִֽיהוּדָה֙ וּבִנְיָמִ֔ן וְהַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם לְכֹ֨ל הֵעִ֤יר הָאֱלֹהִים֙ אֶת־ רוּח֔וֹ לַעֲל֣וֹת לִבְנ֔וֹת אֶת־ בֵּ֥ית יְהוָ֖ה אֲשֶׁ֥ר בִּירוּשָׁלִָֽם ׃ Lematy: וַיָּק֜וּמוּ (6965); רָאשֵׁ֣י (7218); הָאָב֗וֹת (1); לִֽיהוּדָה֙ (3063); וּבִנְיָמִ֔ן (1144); וְהַכֹּהֲנִ֖ים (3548); וְהַלְוִיִּ֑ם (3881); לְכֹ֨ל (3605); הֵעִ֤יר (5782); הָאֱלֹהִים֙ (430); אֶת (853); רוּח֔וֹ (7307); לַעֲל֣וֹת (5927); לִבְנ֔וֹת (1129); אֶת (853); בֵּ֥ית (1004); יְהוָ֖ה (3068); אֲשֶׁ֥ר (834); בִּירוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.EZR.1.6",
+      "verseNumber": 6,
+      "text": "וְכָל־ סְבִיבֹֽתֵיהֶם֙ חִזְּק֣וּ בִֽידֵיהֶ֔ם בִּכְלֵי־ כֶ֧סֶף בַּזָּהָ֛ב בָּרְכ֥וּשׁ וּבַבְּהֵמָ֖ה וּבַמִּגְדָּנ֑וֹת לְבַ֖ד עַל־ כָּל־ הִתְנַדֵּֽב ׃ ס Lematy: וְכָל (3605); סְבִיבֹֽתֵיהֶם֙ (5439); חִזְּק֣וּ (2388); בִֽידֵיהֶ֔ם (3027); בִּכְלֵי (3627); כֶ֧סֶף (3701); בַּזָּהָ֛ב (2091); בָּרְכ֥וּשׁ (7399); וּבַבְּהֵמָ֖ה (929); וּבַמִּגְדָּנ֑וֹת (4030); לְבַ֖ד (905); עַל (5921); כָּל (3605); הִתְנַדֵּֽב (5068)."
+    },
+    {
+      "id": "orig.EZR.1.7",
+      "verseNumber": 7,
+      "text": "וְהַמֶּ֣לֶךְ כּ֔וֹרֶשׁ הוֹצִ֖יא אֶת־ כְּלֵ֣י בֵית־ יְהוָ֑ה אֲשֶׁ֨ר הוֹצִ֤יא נְבֽוּכַדְנֶצַּר֙ מִיר֣וּשָׁלִַ֔ם וַֽיִּתְּנֵ֖ם בְּבֵ֥ית אֱלֹהָֽיו ׃ Lematy: וְהַמֶּ֣לֶךְ (4428); כּ֔וֹרֶשׁ (3566); הוֹצִ֖יא (3318); אֶת (853); כְּלֵ֣י (3627); בֵית (1004); יְהוָ֑ה (3068); אֲשֶׁ֨ר (834); הוֹצִ֤יא (3318); נְבֽוּכַדְנֶצַּר֙ (5019); מִיר֣וּשָׁלִַ֔ם (3389); וַֽיִּתְּנֵ֖ם (5414); בְּבֵ֥ית (1004); אֱלֹהָֽיו (430)."
+    },
+    {
+      "id": "orig.EZR.1.8",
+      "verseNumber": 8,
+      "text": "וַיּֽוֹצִיאֵ֗ם כּ֚וֹרֶשׁ מֶ֣לֶךְ פָּרַ֔ס עַל־ יַ֖ד מִתְרְדָ֣ת הַגִּזְבָּ֑ר וַֽיִּסְפְּרֵם֙ לְשֵׁשְׁבַּצַּ֔ר הַנָּשִׂ֖יא לִיהוּדָֽה ׃ Lematy: וַיּֽוֹצִיאֵ֗ם (3318); כּ֚וֹרֶשׁ (3566); מֶ֣לֶךְ (4428); פָּרַ֔ס (6539); עַל (5921); יַ֖ד (3027); מִתְרְדָ֣ת (4990); הַגִּזְבָּ֑ר (1489); וַֽיִּסְפְּרֵם֙ (5608); לְשֵׁשְׁבַּצַּ֔ר (8339); הַנָּשִׂ֖יא (5387); לִיהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.EZR.1.9",
+      "verseNumber": 9,
+      "text": "וְאֵ֖לֶּה מִסְפָּרָ֑ם אֲגַרְטְלֵ֨י זָהָ֜ב שְׁלֹשִׁ֗ים אֲגַרְטְלֵי־ כֶ֨סֶף֙ אָ֔לֶף מַחֲלָפִ֖ים תִּשְׁעָ֥ה וְעֶשְׂרִֽים ׃ ס Lematy: וְאֵ֖לֶּה (428); מִסְפָּרָ֑ם (4557); אֲגַרְטְלֵ֨י (105); זָהָ֜ב (2091); שְׁלֹשִׁ֗ים (7970); אֲגַרְטְלֵי (105); כֶ֨סֶף֙ (3701); אָ֔לֶף (505); מַחֲלָפִ֖ים (4252); תִּשְׁעָ֥ה (8672); וְעֶשְׂרִֽים (6242)."
+    },
+    {
+      "id": "orig.EZR.1.10",
+      "verseNumber": 10,
+      "text": "כְּפוֹרֵ֤י זָהָב֙ שְׁלֹשִׁ֔ים כְּפ֤וֹרֵי כֶ֨סֶף֙ מִשְׁנִ֔ים אַרְבַּ֥ע מֵא֖וֹת וַעֲשָׂרָ֑ה כֵּלִ֥ים אֲחֵרִ֖ים אָֽלֶף ׃ ס Lematy: כְּפוֹרֵ֤י (3713); זָהָב֙ (2091); שְׁלֹשִׁ֔ים (7970); כְּפ֤וֹרֵי (3713); כֶ֨סֶף֙ (3701); מִשְׁנִ֔ים (4932); אַרְבַּ֥ע (702); מֵא֖וֹת (3967); וַעֲשָׂרָ֑ה (6235); כֵּלִ֥ים (3627); אֲחֵרִ֖ים (312); אָֽלֶף (505)."
+    },
+    {
+      "id": "orig.EZR.1.11",
+      "verseNumber": 11,
+      "text": "כָּל־ כֵּלִים֙ לַזָּהָ֣ב וְלַכֶּ֔סֶף חֲמֵ֥שֶׁת אֲלָפִ֖ים וְאַרְבַּ֣ע מֵא֑וֹת הַכֹּ֞ל הֶעֱלָ֣ה שֵׁשְׁבַּצַּ֗ר עִ֚ם הֵעָל֣וֹת הַגּוֹלָ֔ה מִבָּבֶ֖ל לִירוּשָׁלִָֽם ׃ פ Lematy: כָּל (3605); כֵּלִים֙ (3627); לַזָּהָ֣ב (2091); וְלַכֶּ֔סֶף (3701); חֲמֵ֥שֶׁת (2568); אֲלָפִ֖ים (505); וְאַרְבַּ֣ע (702); מֵא֑וֹת (3967); הַכֹּ֞ל (3605); הֶעֱלָ֣ה (5927); שֵׁשְׁבַּצַּ֗ר (8339); עִ֚ם (5973); הֵעָל֣וֹת (5927); הַגּוֹלָ֔ה (1473); מִבָּבֶ֖ל (894); לִירוּשָׁלִָֽם (3389)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZR.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: pierwszy rok Cyrusa i pobudzony duch → wszystkie królestwa ziemi i dom w Jerozolimie → kto z Jego ludu, niech idzie i buduje → pozostali wspierani przez ludzi swojego miejsca → zwierzchnicy rodów, kapłani i Lewici powstają → sąsiedzi wzmacniają ich ręce → Cyrus wynosi naczynia domu PANA → Mitredat liczy dla Szeszbaccara → misy i noże → czasze i inne naczynia → pięć tysięcy czterysta i powrót wygnańców.\n- ובשׁנ֣ת אח֗ת לכ֨ורשׁ֙ מ֣לך פר֔ס לכל֥ות דבר־ יהו֖ה מפ֣י ירמי֑ה הע֣יר יהו֗ה את־ ר֨וח֙ כ֣רשׁ מלך־ פר֔ס ויעבר־ קול֙ בכל־ מלכות֔ו וגם־ במכת֖ב לאמר  (werset pierwszy) oddano „A w pierwszym roku Cyrusa, króla Persji, aby wypełniło się słowo PANA z ust Jeremiasza, PAN pobudził ducha Cyrusa, króla Persji, i ogłosił on głosem po całym swoim królestwie, także na piśmie, mówiąc:” — karta decyzji.\n- כ֣ה אמ֗ר כ֚רשׁ מ֣לך פר֔ס כ֚ל ממלכ֣ות הא֔רץ נ֣תן ל֔י יהו֖ה אלה֣י השׁמ֑ים והוא־ פק֤ד עלי֙ לבנות־ ל֣ו ב֔ית בירושׁל֖ם אשׁ֥ר ביהודה  (werset drugi) oddano „Tak mówi Cyrus, król Persji: Wszystkie królestwa ziemi dał mi PAN, Bóg nieba, i On polecił mi zbudować Mu dom w Jerozolimie, która jest w Judzie.” — karta decyzji.\n- מי־ בכ֣ם מכל־ עמ֗ו יה֤י אלהיו֙ עמ֔ו וי֕על לירושׁל֖ם אשׁ֣ר ביהוד֑ה וי֗בן את־ ב֤ית יהוה֙ אלה֣י ישׂרא֔ל ה֥וא האלה֖ים אשׁ֥ר בירושׁלם  (werset trzeci) oddano „Kto spośród was, z całego Jego ludu — niech jego Bóg będzie z nim — niech idzie do Jerozolimy, która jest w Judzie, i zbuduje dom PANA, Boga Izraela; On jest Bogiem, który jest w Jerozolimie.” — karta decyzji.\n- וכל־ הנשׁא֗ר מכל־ המקמות֮ אשׁ֣ר ה֣וא גר־ שׁם֒ ינשׂא֨והו֙ אנשׁ֣י מקמ֔ו בכ֥סף ובזה֖ב וברכ֣ושׁ ובבהמ֑ה עם־ ה֨נדב֔ה לב֥ית האלה֖ים אשׁ֥ר בירושׁלם  (werset czwarty) oddano „A każdy pozostały, ze wszystkich miejsc, gdzie przebywa jako obcy, niech ludzie jego miejsca wesprą go srebrem, złotem, dobytkiem i bydłem, wraz z dobrowolną ofiarą na dom Boga, który jest w Jerozolimie.” — karta decyzji.\n- ויק֜ומו ראשׁ֣י האב֗ות ליהודה֙ ובנימ֔ן והכהנ֖ים והלוי֑ם לכ֨ל הע֤יר האלהים֙ את־ רוח֔ו לעל֣ות לבנ֔ות את־ ב֥ית יהו֖ה אשׁ֥ר בירושׁלם  (werset piąty) oddano „I powstali zwierzchnicy rodów Judy i Beniamina, i kapłani, i Lewici — każdy, którego ducha Bóg pobudził, aby pójść zbudować dom PANA, który jest w Jerozolimie.” — karta decyzji.\n- וכל־ סביבתיהם֙ חזק֣ו בידיה֔ם בכלי־ כ֧סף בזה֛ב ברכ֥ושׁ ובבהמ֖ה ובמגדנ֑ות לב֖ד על־ כל־ התנדב  ס (werset szósty) oddano „A wszyscy wokół nich wzmocnili ich ręce naczyniami srebrnymi, złotem, dobytkiem, bydłem i kosztownościami, oprócz wszystkiego, co dobrowolnie ofiarowano.” — karta decyzji.\n- והמ֣לך כ֔ורשׁ הוצ֖יא את־ כל֣י בית־ יהו֑ה אשׁ֨ר הוצ֤יא נבוכדנצר֙ מיר֣ושׁל֔ם ויתנ֖ם בב֥ית אלהיו  (werset siódmy) oddano „A król Cyrus wyniósł naczynia domu PANA, które Nebukadneccar wyniósł z Jerozolimy i umieścił w domu swojego boga;” — karta decyzji.\n- ויוציא֗ם כ֚ורשׁ מ֣לך פר֔ס על־ י֖ד מתרד֣ת הגזב֑ר ויספרם֙ לשׁשׁבצ֔ר הנשׂ֖יא ליהודה  (werset ósmy) oddano „i wyniósł je Cyrus, król Persji, przez rękę Mitredata, skarbnika, i policzył je dla Szeszbaccara, księcia Judy.” — karta decyzji.\n- וא֖לה מספר֑ם אגרטל֨י זה֜ב שׁלשׁ֗ים אגרטלי־ כ֨סף֙ א֔לף מחלפ֖ים תשׁע֥ה ועשׂרים  ס (werset dziewiąty) oddano „A oto ich liczba: złotych mis trzydzieści, srebrnych mis tysiąc, noży dwadzieścia dziewięć;” — karta decyzji.\n- כפור֤י זהב֙ שׁלשׁ֔ים כפ֤ורי כ֨סף֙ משׁנ֔ים ארב֥ע מא֖ות ועשׂר֑ה כל֥ים אחר֖ים אלף  ס (werset dziesiąty) oddano „złotych czasz trzydzieści, srebrnych czasz drugiego rzędu czterysta dziesięć, innych naczyń tysiąc.” — karta decyzji.\n- כל־ כלים֙ לזה֣ב ולכ֔סף חמ֥שׁת אלפ֖ים וארב֣ע מא֑ות הכ֞ל העל֣ה שׁשׁבצ֗ר ע֚ם העל֣ות הגול֔ה מבב֖ל לירושׁלם  פ (werset jedenasty) oddano „Wszystkich naczyń złotych i srebrnych: pięć tysięcy czterysta. Wszystko to wyniósł Szeszbaccar wraz z powrotem wygnańców z Babilonu do Jerozolimy.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — A w pierwszym roku Cyrusa, króla… (werset pierwszy)\nPropozycja: „A w pierwszym roku Cyrusa, króla Persji, aby wypełniło się słowo PANA z ust Jeremiasza, PAN pobudził ducha Cyrusa, króla Persji, i ogłosił on głosem po całym swoim królestwie, także na piśmie, mówiąc:” (rekomenduję). Alternatywa: „A w pierwszym roku Cyrusa, króla Persji, aby się wypełniło słowo PANA wypowiedziane przez Jeremiasza, PAN wzbudził ducha Cyrusa, króla Persji, który ogłosił po całym swoim królestwie, także na piśmie:”. Uzasadnienie: ובשׁנ֣ת אח֗ת לכ֨ורשׁ֙ מ֣לך פר֔ס לכל֥ות דבר־ יהו֖ה מפ֣י ירמי֑ה הע֣יר יהו֗ה את־ ר֨וח֙ כ֣רשׁ מלך־ פר֔ס ויעבר־ קול֙ בכל־ מלכות֔ו וגם־ במכת֖ב לאמר . Status: YELLOW.\n\n### YELLOW 2 — Tak mówi Cyrus, król Persji: Wszystkie… (werset drugi)\nPropozycja: „Tak mówi Cyrus, król Persji: Wszystkie królestwa ziemi dał mi PAN, Bóg nieba, i On polecił mi zbudować Mu dom w Jerozolimie, która jest w Judzie.” (rekomenduję). Alternatywa: „Tak mówi Cyrus, król Persji: Wszystkie królestwa ziemi dał mi PAN, Bóg niebios, i On nakazał mi zbudować Mu dom w Jerozolimie w Judzie.”. Uzasadnienie: כ֣ה אמ֗ר כ֚רשׁ מ֣לך פר֔ס כ֚ל ממלכ֣ות הא֔רץ נ֣תן ל֔י יהו֖ה אלה֣י השׁמ֑ים והוא־ פק֤ד עלי֙ לבנות־ ל֣ו ב֔ית בירושׁל֖ם אשׁ֥ר ביהודה . Status: YELLOW.\n\n### YELLOW 3 — Kto spośród was, z całego Jego… (werset trzeci)\nPropozycja: „Kto spośród was, z całego Jego ludu — niech jego Bóg będzie z nim — niech idzie do Jerozolimy, która jest w Judzie, i zbuduje dom PANA, Boga Izraela; On jest Bogiem, który jest w Jerozolimie.” (rekomenduję). Alternatywa: „Kto z was należy do całego Jego ludu, z tym niech będzie jego Bóg i niech wyrusza do Jerozolimy w Judzie, i buduje dom PANA, Boga Izraela; On jest Bogiem, który jest w Jerozolimie.”. Uzasadnienie: מי־ בכ֣ם מכל־ עמ֗ו יה֤י אלהיו֙ עמ֔ו וי֕על לירושׁל֖ם אשׁ֣ר ביהוד֑ה וי֗בן את־ ב֤ית יהוה֙ אלה֣י ישׂרא֔ל ה֥וא האלה֖ים אשׁ֥ר בירושׁלם . Status: YELLOW.\n\n### YELLOW 4 — A każdy pozostały, ze wszystkich miejsc,… (werset czwarty)\nPropozycja: „A każdy pozostały, ze wszystkich miejsc, gdzie przebywa jako obcy, niech ludzie jego miejsca wesprą go srebrem, złotem, dobytkiem i bydłem, wraz z dobrowolną ofiarą na dom Boga, który jest w Jerozolimie.” (rekomenduję). Alternatywa: „A każdego, kto pozostał, ze wszystkich miejsc, gdzie mieszka jako przybysz, niech ludzie jego miejsca wspomogą srebrem, złotem, mieniem i bydłem, wraz z dobrowolnym darem na dom Boga w Jerozolimie.”. Uzasadnienie: וכל־ הנשׁא֗ר מכל־ המקמות֮ אשׁ֣ר ה֣וא גר־ שׁם֒ ינשׂא֨והו֙ אנשׁ֣י מקמ֔ו בכ֥סף ובזה֖ב וברכ֣ושׁ ובבהמ֑ה עם־ ה֨נדב֔ה לב֥ית האלה֖ים אשׁ֥ר בירושׁלם . Status: YELLOW.\n\n### YELLOW 5 — I powstali zwierzchnicy rodów Judy i… (werset piąty)\nPropozycja: „I powstali zwierzchnicy rodów Judy i Beniamina, i kapłani, i Lewici — każdy, którego ducha Bóg pobudził, aby pójść zbudować dom PANA, który jest w Jerozolimie.” (rekomenduję). Alternatywa: „I ruszyli głowy rodów Judy i Beniamina oraz kapłani i Lewici, wszyscy, których ducha Bóg wzbudził, by pójść budować dom PANA w Jerozolimie.”. Uzasadnienie: ויק֜ומו ראשׁ֣י האב֗ות ליהודה֙ ובנימ֔ן והכהנ֖ים והלוי֑ם לכ֨ל הע֤יר האלהים֙ את־ רוח֔ו לעל֣ות לבנ֔ות את־ ב֥ית יהו֖ה אשׁ֥ר בירושׁלם . Status: YELLOW.\n\n### YELLOW 6 — A wszyscy wokół nich wzmocnili ich… (werset szósty)\nPropozycja: „A wszyscy wokół nich wzmocnili ich ręce naczyniami srebrnymi, złotem, dobytkiem, bydłem i kosztownościami, oprócz wszystkiego, co dobrowolnie ofiarowano.” (rekomenduję). Alternatywa: „A wszyscy ich sąsiedzi wsparli ich sprzętami srebrnymi, złotem, mieniem, bydłem i kosztownościami, oprócz wszystkich dobrowolnych darów.”. Uzasadnienie: וכל־ סביבתיהם֙ חזק֣ו בידיה֔ם בכלי־ כ֧סף בזה֛ב ברכ֥ושׁ ובבהמ֖ה ובמגדנ֑ות לב֖ד על־ כל־ התנדב  ס. Status: YELLOW.\n\n### YELLOW 7 — A król Cyrus wyniósł naczynia domu… (werset siódmy)\nPropozycja: „A król Cyrus wyniósł naczynia domu PANA, które Nebukadneccar wyniósł z Jerozolimy i umieścił w domu swojego boga;” (rekomenduję). Alternatywa: „A król Cyrus kazał wynieść sprzęty domu PANA, które Nebukadneccar zabrał z Jerozolimy i złożył w domu swojego boga;”. Uzasadnienie: והמ֣לך כ֔ורשׁ הוצ֖יא את־ כל֣י בית־ יהו֑ה אשׁ֨ר הוצ֤יא נבוכדנצר֙ מיר֣ושׁל֔ם ויתנ֖ם בב֥ית אלהיו . Status: YELLOW.\n\n### YELLOW 8 — i wyniósł je Cyrus, król Persji,… (werset ósmy)\nPropozycja: „i wyniósł je Cyrus, król Persji, przez rękę Mitredata, skarbnika, i policzył je dla Szeszbaccara, księcia Judy.” (rekomenduję). Alternatywa: „wyniósł je Cyrus, król Persji, za pośrednictwem Mitredata, skarbnika, który odliczył je Szeszbaccarowi, księciu Judy.”. Uzasadnienie: ויוציא֗ם כ֚ורשׁ מ֣לך פר֔ס על־ י֖ד מתרד֣ת הגזב֑ר ויספרם֙ לשׁשׁבצ֔ר הנשׂ֖יא ליהודה . Status: YELLOW.\n\n### YELLOW 9 — A oto ich liczba: złotych mis… (werset dziewiąty)\nPropozycja: „A oto ich liczba: złotych mis trzydzieści, srebrnych mis tysiąc, noży dwadzieścia dziewięć;” (rekomenduję). Alternatywa: „A oto ich spis: mis złotych trzydzieści, mis srebrnych tysiąc, noży dwadzieścia dziewięć;”. Uzasadnienie: וא֖לה מספר֑ם אגרטל֨י זה֜ב שׁלשׁ֗ים אגרטלי־ כ֨סף֙ א֔לף מחלפ֖ים תשׁע֥ה ועשׂרים  ס. Status: YELLOW.\n\n### YELLOW 10 — złotych czasz trzydzieści, srebrnych czasz drugiego… (werset dziesiąty)\nPropozycja: „złotych czasz trzydzieści, srebrnych czasz drugiego rzędu czterysta dziesięć, innych naczyń tysiąc.” (rekomenduję). Alternatywa: „czasz złotych trzydzieści, czasz srebrnych drugiego gatunku czterysta dziesięć, innych sprzętów tysiąc.”. Uzasadnienie: כפור֤י זהב֙ שׁלשׁ֔ים כפ֤ורי כ֨סף֙ משׁנ֔ים ארב֥ע מא֖ות ועשׂר֑ה כל֥ים אחר֖ים אלף  ס. Status: YELLOW.\n\n### YELLOW 11 — Wszystkich naczyń złotych i srebrnych: pięć… (werset jedenasty)\nPropozycja: „Wszystkich naczyń złotych i srebrnych: pięć tysięcy czterysta. Wszystko to wyniósł Szeszbaccar wraz z powrotem wygnańców z Babilonu do Jerozolimy.” (rekomenduję). Alternatywa: „Wszystkich sprzętów złotych i srebrnych pięć tysięcy czterysta. Wszystko wyniósł Szeszbaccar, gdy wygnańcy wracali z Babilonu do Jerozolimy.”. Uzasadnienie: כל־ כלים֙ לזה֣ב ולכ֔סף חמ֥שׁת אלפ֖ים וארב֣ע מא֑ות הכ֞ל העל֣ה שׁשׁבצ֗ר ע֚ם העל֣ות הגול֔ה מבב֖ל לירושׁלם  פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZR.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPAN pobudza ducha Cyrusa, a potem ducha zwierzchników rodów, kapłanów i Lewitów. Jedni idą budować, inni wzmacniają ich ręce srebrem, złotem i dobrowolną ofiarą.\n\nPytania: Czy mój duch jest pobudzony do budowy domu PANA? Czy wzmacniam ręce tych, którzy idą, nawet jeśli sam zostaję w swoim miejscu?\n\nGest na dziś: wesprzyj dziś konkretnie jedną osobę budującą dzieło PANA — darem, czasem albo modlitwą.\n\nModlitwa: PANIE, Boże nieba, pobudź mojego ducha, niech Twój dom rośnie, a moje ręce wzmacniają innych. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
