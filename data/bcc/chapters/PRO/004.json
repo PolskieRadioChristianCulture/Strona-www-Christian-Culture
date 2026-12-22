@@ -1,0 +1,434 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 4",
+  "chapter": 4,
+  "chapterTitle": "Księga Przysłów — Rozdział 4",
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.47.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO1-PRO10"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/4/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słuchajcie, synowie",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Zdobądź mądrość",
+      "startVerse": 5,
+      "endVerse": 9
+    },
+    {
+      "title": "Droga mądrości",
+      "startVerse": 10,
+      "endVerse": 13
+    },
+    {
+      "title": "Ścieżka występnych",
+      "startVerse": 14,
+      "endVerse": 17
+    },
+    {
+      "title": "Ścieżka sprawiedliwych i droga występnych",
+      "startVerse": 18,
+      "endVerse": 19
+    },
+    {
+      "title": "Słowa zachowane w sercu",
+      "startVerse": 20,
+      "endVerse": 22
+    },
+    {
+      "title": "Strzeż swojego serca",
+      "startVerse": 23,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.4.1",
+      "number": 1,
+      "text": "Słuchajcie, synowie, karcenia ojca i uważajcie, aby poznać zrozumienie.",
+      "sourceRefs": [
+        "orig.PRO.4.1"
+      ]
+    },
+    {
+      "id": "PRO.4.2",
+      "number": 2,
+      "text": "Bo daję wam dobre pouczenie; nie porzucajcie mojej nauki.",
+      "sourceRefs": [
+        "orig.PRO.4.2"
+      ]
+    },
+    {
+      "id": "PRO.4.3",
+      "number": 3,
+      "text": "Bo byłem synem dla mojego ojca, delikatnym i jedynym przed obliczem mojej matki.",
+      "sourceRefs": [
+        "orig.PRO.4.3"
+      ]
+    },
+    {
+      "id": "PRO.4.4",
+      "number": 4,
+      "text": "I uczył mnie, i mówił do mnie: „Niech twoje serce trzyma się moich słów; strzeż moich przykazań i żyj.",
+      "sourceRefs": [
+        "orig.PRO.4.4"
+      ]
+    },
+    {
+      "id": "PRO.4.5",
+      "number": 5,
+      "text": "Zdobądź mądrość, zdobądź zrozumienie; nie zapominaj i nie odwracaj się od słów moich ust.",
+      "sourceRefs": [
+        "orig.PRO.4.5"
+      ]
+    },
+    {
+      "id": "PRO.4.6",
+      "number": 6,
+      "text": "Nie opuszczaj jej, a będzie cię strzegła; miłuj ją, a będzie cię chroniła.",
+      "sourceRefs": [
+        "orig.PRO.4.6"
+      ]
+    },
+    {
+      "id": "PRO.4.7",
+      "number": 7,
+      "text": "Początek mądrości: zdobądź mądrość, a za cały swój dobytek zdobądź zrozumienie.",
+      "sourceRefs": [
+        "orig.PRO.4.7"
+      ]
+    },
+    {
+      "id": "PRO.4.8",
+      "number": 8,
+      "text": "Wywyższaj ją, a ona cię wywyższy; przyniesie ci chwałę, gdy ją przygarniesz.",
+      "sourceRefs": [
+        "orig.PRO.4.8"
+      ]
+    },
+    {
+      "id": "PRO.4.9",
+      "number": 9,
+      "text": "Da twojej głowie wieniec łaski, obdarzy cię koroną chwały”.",
+      "sourceRefs": [
+        "orig.PRO.4.9"
+      ]
+    },
+    {
+      "id": "PRO.4.10",
+      "number": 10,
+      "text": "Słuchaj, synu mój, i przyjmij moje słowa, a pomnożą się ci lata życia.",
+      "sourceRefs": [
+        "orig.PRO.4.10"
+      ]
+    },
+    {
+      "id": "PRO.4.11",
+      "number": 11,
+      "text": "Na drodze mądrości cię uczyłem, prowadziłem cię ścieżkami prawości.",
+      "sourceRefs": [
+        "orig.PRO.4.11"
+      ]
+    },
+    {
+      "id": "PRO.4.12",
+      "number": 12,
+      "text": "Gdy będziesz szedł, twój krok nie będzie skrępowany, a gdy pobiegniesz, nie potkniesz się.",
+      "sourceRefs": [
+        "orig.PRO.4.12"
+      ]
+    },
+    {
+      "id": "PRO.4.13",
+      "number": 13,
+      "text": "Trzymaj się karcenia, nie puszczaj; strzeż go, bo ono jest twoim życiem.",
+      "sourceRefs": [
+        "orig.PRO.4.13"
+      ]
+    },
+    {
+      "id": "PRO.4.14",
+      "number": 14,
+      "text": "Na ścieżkę występnych nie wchodź i nie krocz drogą złych.",
+      "sourceRefs": [
+        "orig.PRO.4.14"
+      ]
+    },
+    {
+      "id": "PRO.4.15",
+      "number": 15,
+      "text": "Unikaj jej, nie przechodź nią; odwróć się od niej i przejdź dalej.",
+      "sourceRefs": [
+        "orig.PRO.4.15"
+      ]
+    },
+    {
+      "id": "PRO.4.16",
+      "number": 16,
+      "text": "Bo nie zasną, jeśli nie uczynią zła, i sen zostanie im odjęty, jeśli nie doprowadzą kogoś do upadku.",
+      "sourceRefs": [
+        "orig.PRO.4.16"
+      ]
+    },
+    {
+      "id": "PRO.4.17",
+      "number": 17,
+      "text": "Bo jedzą chleb występku i piją wino przemocy.",
+      "sourceRefs": [
+        "orig.PRO.4.17"
+      ]
+    },
+    {
+      "id": "PRO.4.18",
+      "number": 18,
+      "text": "A ścieżka sprawiedliwych jest jak światło świtu, które jaśnieje coraz bardziej aż do pełnego dnia.",
+      "sourceRefs": [
+        "orig.PRO.4.18"
+      ]
+    },
+    {
+      "id": "PRO.4.19",
+      "number": 19,
+      "text": "Droga występnych jest jak ciemność; nie wiedzą, o co się potykają.",
+      "sourceRefs": [
+        "orig.PRO.4.19"
+      ]
+    },
+    {
+      "id": "PRO.4.20",
+      "number": 20,
+      "text": "Synu mój, uważaj na moje słowa, nakłoń ucha ku moim wypowiedziom.",
+      "sourceRefs": [
+        "orig.PRO.4.20"
+      ]
+    },
+    {
+      "id": "PRO.4.21",
+      "number": 21,
+      "text": "Niech nie oddalają się od twoich oczu; zachowaj je w głębi swojego serca.",
+      "sourceRefs": [
+        "orig.PRO.4.21"
+      ]
+    },
+    {
+      "id": "PRO.4.22",
+      "number": 22,
+      "text": "Bo są życiem dla tych, którzy je znajdują, i lekarstwem dla całego ich ciała.",
+      "sourceRefs": [
+        "orig.PRO.4.22"
+      ]
+    },
+    {
+      "id": "PRO.4.23",
+      "number": 23,
+      "text": "Bardziej niż wszystkiego strzeż swojego serca, bo z niego wychodzi życie.",
+      "sourceRefs": [
+        "orig.PRO.4.23"
+      ]
+    },
+    {
+      "id": "PRO.4.24",
+      "number": 24,
+      "text": "Usuń od siebie przewrotność ust i oddal od siebie krętactwo warg.",
+      "sourceRefs": [
+        "orig.PRO.4.24"
+      ]
+    },
+    {
+      "id": "PRO.4.25",
+      "number": 25,
+      "text": "Twoje oczy niech patrzą prosto, a twoje powieki niech kierują się przed ciebie.",
+      "sourceRefs": [
+        "orig.PRO.4.25"
+      ]
+    },
+    {
+      "id": "PRO.4.26",
+      "number": 26,
+      "text": "Wyrównaj ścieżkę swojej nogi, a wszystkie twoje drogi będą pewne.",
+      "sourceRefs": [
+        "orig.PRO.4.26"
+      ]
+    },
+    {
+      "id": "PRO.4.27",
+      "number": 27,
+      "text": "Nie zbaczaj na prawo ani na lewo; odwróć swoją nogę od zła.",
+      "sourceRefs": [
+        "orig.PRO.4.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.4.1",
+      "verseNumber": 1,
+      "text": "שִׁמְע֣וּ בָ֭נִים מ֣וּסַר אָ֑ב וְ֝הַקְשִׁ֗יבוּ לָדַ֥עַת בִּינָֽה ׃ Lematy: שִׁמְע֣וּ (8085); בָ֭נִים (1121 a); מ֣וּסַר (4148); אָ֑ב (1); וְ֝הַקְשִׁ֗יבוּ (c/7181); לָדַ֥עַת (l/3045); בִּינָֽה (998)."
+    },
+    {
+      "id": "orig.PRO.4.2",
+      "verseNumber": 2,
+      "text": "כִּ֤י לֶ֣קַח ט֭וֹב נָתַ֣תִּי לָכֶ֑ם תּֽ֝וֹרָתִ֗י אַֽל־תַּעֲזֹֽבוּ ׃ Lematy: כִּ֤י (3588 a); לֶ֣קַח (3948); ט֭וֹב (2896 a); נָתַ֣תִּי (5414); לָכֶ֑ם (l); תּֽ֝וֹרָתִ֗י (8451); אַֽל (408); תַּעֲזֹֽבוּ (5800 a)."
+    },
+    {
+      "id": "orig.PRO.4.3",
+      "verseNumber": 3,
+      "text": "כִּי־בֵ֭ן הָיִ֣יתִי לְאָבִ֑י רַ֥ךְ וְ֝יָחִ֗יד לִפְנֵ֥י אִמִּֽי ׃ Lematy: כִּי (3588 a); בֵ֭ן (1121 a); הָיִ֣יתִי (1961); לְאָבִ֑י (l/1); רַ֥ךְ (7390); וְ֝יָחִ֗יד (c/3173); לִפְנֵ֥י (l/6440); אִמִּֽי (517)."
+    },
+    {
+      "id": "orig.PRO.4.4",
+      "verseNumber": 4,
+      "text": "וַיֹּרֵ֗נִי וַיֹּ֥אמֶר לִ֗י יִֽתְמָךְ־דְּבָרַ֥י לִבֶּ֑ךָ שְׁמֹ֖ר מִצְוֺתַ֣י וֶֽחְיֵֽה ׃ Lematy: וַיֹּרֵ֗נִי (c/3384 b); וַיֹּ֥אמֶר (c/559); לִ֗י (l); יִֽתְמָךְ (8551); דְּבָרַ֥י (1697); לִבֶּ֑ךָ (3820 a); שְׁמֹ֖ר (8104); מִצְוֺתַ֣י (4687); וֶֽחְיֵֽה (c/2421)."
+    },
+    {
+      "id": "orig.PRO.4.5",
+      "verseNumber": 5,
+      "text": "קְנֵ֣ה חָ֭כְמָה קְנֵ֣ה בִינָ֑ה אַל־תִּשְׁכַּ֥ח וְאַל־תֵּ֝֗ט מֵֽאִמְרֵי־פִֽי ׃ Lematy: קְנֵ֣ה (7069); חָ֭כְמָה (2451); קְנֵ֣ה (7069); בִינָ֑ה (998); אַל (408); תִּשְׁכַּ֥ח (7911); וְאַל (c/408); תֵּ֝֗ט (5186); מֵֽאִמְרֵי (m/561); פִֽי (6310)."
+    },
+    {
+      "id": "orig.PRO.4.6",
+      "verseNumber": 6,
+      "text": "אַל־תַּעַזְבֶ֥הָ וְתִשְׁמְרֶ֑ךָּ אֱהָבֶ֥הָ וְתִצְּרֶֽךָּ ׃ Lematy: אַל (408); תַּעַזְבֶ֥הָ (5800 a); וְתִשְׁמְרֶ֑ךָּ (c/8104); אֱהָבֶ֥הָ (157); וְתִצְּרֶֽךָּ (c/5341)."
+    },
+    {
+      "id": "orig.PRO.4.7",
+      "verseNumber": 7,
+      "text": "רֵאשִׁ֣ית חָ֭כְמָה קְנֵ֣ה חָכְמָ֑ה וּבְכָל־קִ֝נְיָנְךָ֗ קְנֵ֣ה בִינָֽה ׃ Lematy: רֵאשִׁ֣ית (7225); חָ֭כְמָה (2451); קְנֵ֣ה (7069); חָכְמָ֑ה (2451); וּבְכָל (c/b/3605); קִ֝נְיָנְךָ֗ (7075); קְנֵ֣ה (7069); בִינָֽה (998)."
+    },
+    {
+      "id": "orig.PRO.4.8",
+      "verseNumber": 8,
+      "text": "סַלְסְלֶ֥הָ וּֽתְרוֹמְמֶ֑ךָּ תְּ֝כַבֵּ֗דְךָ כִּ֣י תְחַבְּקֶֽנָּה ׃ Lematy: סַלְסְלֶ֥הָ (5549); וּֽתְרוֹמְמֶ֑ךָּ (c/7311 a); תְּ֝כַבֵּ֗דְךָ (3513); כִּ֣י (3588 a); תְחַבְּקֶֽנָּה (2263)."
+    },
+    {
+      "id": "orig.PRO.4.9",
+      "verseNumber": 9,
+      "text": "תִּתֵּ֣ן לְ֭רֹאשְׁךָ לִוְיַת־חֵ֑ן עֲטֶ֖רֶת תִּפְאֶ֣רֶת תְּמַגְּנֶֽךָּ ׃ Lematy: תִּתֵּ֣ן (5414); לְ֭רֹאשְׁךָ (l/7218 a); לִוְיַת (3880); חֵ֑ן (2580); עֲטֶ֖רֶת (5850); תִּפְאֶ֣רֶת (8597); תְּמַגְּנֶֽךָּ (4042)."
+    },
+    {
+      "id": "orig.PRO.4.10",
+      "verseNumber": 10,
+      "text": "שְׁמַ֣ע בְּ֭נִי וְקַ֣ח אֲמָרָ֑י וְיִרְבּ֥וּ לְ֝ךָ֗ שְׁנ֣וֹת חַיִּֽים ׃ Lematy: שְׁמַ֣ע (8085); בְּ֭נִי (1121 a); וְקַ֣ח (c/3947); אֲמָרָ֑י (561); וְיִרְבּ֥וּ (c/7235 a); לְ֝ךָ֗ (l); שְׁנ֣וֹת (8141); חַיִּֽים (2416 e)."
+    },
+    {
+      "id": "orig.PRO.4.11",
+      "verseNumber": 11,
+      "text": "בְּדֶ֣רֶךְ חָ֭כְמָה הֹרֵתִ֑יךָ הִ֝דְרַכְתִּ֗יךָ בְּמַעְגְּלֵי־יֹֽשֶׁר ׃ Lematy: בְּדֶ֣רֶךְ (b/1870); חָ֭כְמָה (2451); הֹרֵתִ֑יךָ (3384 b); הִ֝דְרַכְתִּ֗יךָ (1869); בְּמַעְגְּלֵי (b/4570); יֹֽשֶׁר (3476)."
+    },
+    {
+      "id": "orig.PRO.4.12",
+      "verseNumber": 12,
+      "text": "בְּֽ֭לֶכְתְּךָ לֹא־יֵצַ֣ר צַעֲדֶ֑ךָ וְאִם־תָּ֝ר֗וּץ לֹ֣א תִכָּשֵֽׁל ׃ Lematy: בְּֽ֭לֶכְתְּךָ (b/3212); לֹא (3808); יֵצַ֣ר (3334); צַעֲדֶ֑ךָ (6806); וְאִם (c/518 a); תָּ֝ר֗וּץ (7323); לֹ֣א (3808); תִכָּשֵֽׁל (3782)."
+    },
+    {
+      "id": "orig.PRO.4.13",
+      "verseNumber": 13,
+      "text": "הַחֲזֵ֣ק בַּמּוּסָ֣ר אַל־תֶּ֑רֶף נִ֝צְּרֶ֗הָ כִּי־הִ֥יא חַיֶּֽיךָ ׃ Lematy: הַחֲזֵ֣ק (2388); בַּמּוּסָ֣ר (b/4148); אַל (408); תֶּ֑רֶף (7503); נִ֝צְּרֶ֗הָ (5341); כִּי (3588 a); הִ֥יא (1931); חַיֶּֽיךָ (2416 e)."
+    },
+    {
+      "id": "orig.PRO.4.14",
+      "verseNumber": 14,
+      "text": "בְּאֹ֣רַח רְ֭שָׁעִים אַל־תָּבֹ֑א וְאַל־תְּ֝אַשֵּׁ֗ר בְּדֶ֣רֶךְ רָעִֽים ׃ Lematy: בְּאֹ֣רַח (b/734); רְ֭שָׁעִים (7563); אַל (408); תָּבֹ֑א (935); וְאַל (c/408); תְּ֝אַשֵּׁ֗ר (833); בְּדֶ֣רֶךְ (b/1870); רָעִֽים (7451 a)."
+    },
+    {
+      "id": "orig.PRO.4.15",
+      "verseNumber": 15,
+      "text": "פְּרָעֵ֥הוּ אַל־תַּעֲבָר־בּ֑וֹ שְׂטֵ֖ה מֵעָלָ֣יו וַעֲבֽוֹר ׃ Lematy: פְּרָעֵ֥הוּ (6544 b); אַל (408); תַּעֲבָר (5674 a); בּ֑וֹ (b); שְׂטֵ֖ה (7847); מֵעָלָ֣יו (m/5921 a); וַעֲבֽוֹר (c/5674 a)."
+    },
+    {
+      "id": "orig.PRO.4.16",
+      "verseNumber": 16,
+      "text": "כִּ֤י לֹ֣א יִֽ֭שְׁנוּ אִם־לֹ֣א יָרֵ֑עוּ וְֽנִגְזְלָ֥ה שְׁ֝נָתָ֗ם אִם־לֹ֥א יכשולו ׃ Lematy: כִּ֤י (3588 a); לֹ֣א (3808); יִֽ֭שְׁנוּ (3462); אִם (518 a); לֹ֣א (3808); יָרֵ֑עוּ (7489 a); וְֽנִגְזְלָ֥ה (c/1497); שְׁ֝נָתָ֗ם (8142); אִם (518 a); לֹ֥א (3808); יכשולו (3782). Zapis ketiw/qere: ketiw יכשולו; qere יַכְשִֽׁילוּ (lemat 3782); przekład idzie za qere."
+    },
+    {
+      "id": "orig.PRO.4.17",
+      "verseNumber": 17,
+      "text": "כִּ֣י לָ֭חֲמוּ לֶ֣חֶם רֶ֑שַׁע וְיֵ֖ין חֲמָסִ֣ים יִשְׁתּֽוּ ׃ Lematy: כִּ֣י (3588 a); לָ֭חֲמוּ (3898 b); לֶ֣חֶם (3899); רֶ֑שַׁע (7562); וְיֵ֖ין (c/3196); חֲמָסִ֣ים (2555); יִשְׁתּֽוּ (8354)."
+    },
+    {
+      "id": "orig.PRO.4.18",
+      "verseNumber": 18,
+      "text": "וְאֹ֣רַח צַ֭דִּיקִים כְּא֣וֹר נֹ֑גַהּ הוֹלֵ֥ךְ וָ֝א֗וֹר עַד־נְכ֥וֹן הַיּֽוֹם ׃ Lematy: וְאֹ֣רַח (c/734); צַ֭דִּיקִים (6662); כְּא֣וֹר (k/216); נֹ֑גַהּ (5051); הוֹלֵ֥ךְ (1980); וָ֝א֗וֹר (c/215); עַד (5704); נְכ֥וֹן (3559 a); הַיּֽוֹם (d/3117)."
+    },
+    {
+      "id": "orig.PRO.4.19",
+      "verseNumber": 19,
+      "text": "דֶּ֣רֶךְ רְ֭שָׁעִים כָּֽאֲפֵלָ֑ה לֹ֥א יָ֝דְע֗וּ בַּמֶּ֥ה יִכָּשֵֽׁלוּ ׃ פ Lematy: דֶּ֣רֶךְ (1870); רְ֭שָׁעִים (7563); כָּֽאֲפֵלָ֑ה (k/653); לֹ֥א (3808); יָ֝דְע֗וּ (3045); בַּמֶּ֥ה (b/4100); יִכָּשֵֽׁלוּ (3782)."
+    },
+    {
+      "id": "orig.PRO.4.20",
+      "verseNumber": 20,
+      "text": "בְּ֭נִי לִדְבָרַ֣י הַקְשִׁ֑יבָה לַ֝אֲמָרַ֗י הַט־אָזְנֶֽךָ ׃ Lematy: בְּ֭נִי (1121 a); לִדְבָרַ֣י (l/1697); הַקְשִׁ֑יבָה (7181); לַ֝אֲמָרַ֗י (l/561); הַט (5186); אָזְנֶֽךָ (241)."
+    },
+    {
+      "id": "orig.PRO.4.21",
+      "verseNumber": 21,
+      "text": "אַל־יַלִּ֥יזוּ מֵעֵינֶ֑יךָ שָׁ֝מְרֵ֗ם בְּת֣וֹךְ לְבָבֶֽךָ ׃ Lematy: אַל (408); יַלִּ֥יזוּ (3868); מֵעֵינֶ֑יךָ (m/5869 a); שָׁ֝מְרֵ֗ם (8104); בְּת֣וֹךְ (b/8432); לְבָבֶֽךָ (3824)."
+    },
+    {
+      "id": "orig.PRO.4.22",
+      "verseNumber": 22,
+      "text": "כִּֽי־חַיִּ֣ים הֵ֭ם לְמֹצְאֵיהֶ֑ם וּֽלְכָל־בְּשָׂר֥וֹ מַרְפֵּֽא ׃ Lematy: כִּֽי (3588 a); חַיִּ֣ים (2416 e); הֵ֭ם (1992); לְמֹצְאֵיהֶ֑ם (l/4672); וּֽלְכָל (c/l/3605); בְּשָׂר֥וֹ (1320); מַרְפֵּֽא (4832)."
+    },
+    {
+      "id": "orig.PRO.4.23",
+      "verseNumber": 23,
+      "text": "מִֽכָּל־מִ֭שְׁמָר נְצֹ֣ר לִבֶּ֑ךָ כִּֽי־מִ֝מֶּ֗נּוּ תּוֹצְא֥וֹת חַיִּֽים ׃ Lematy: מִֽכָּל (m/3605); מִ֭שְׁמָר (4929); נְצֹ֣ר (5341); לִבֶּ֑ךָ (3820 a); כִּֽי (3588 a); מִ֝מֶּ֗נּוּ (4480 a); תּוֹצְא֥וֹת (8444); חַיִּֽים (2416 e)."
+    },
+    {
+      "id": "orig.PRO.4.24",
+      "verseNumber": 24,
+      "text": "הָסֵ֣ר מִ֭מְּךָ עִקְּשׁ֣וּת פֶּ֑ה וּלְז֥וּת שְׂ֝פָתַ֗יִם הַרְחֵ֥ק מִמֶּֽךָּ ׃ Lematy: הָסֵ֣ר (5493); מִ֭מְּךָ (4480 a); עִקְּשׁ֣וּת (6143); פֶּ֑ה (6310); וּלְז֥וּת (c/3891); שְׂ֝פָתַ֗יִם (8193); הַרְחֵ֥ק (7368); מִמֶּֽךָּ (4480 a)."
+    },
+    {
+      "id": "orig.PRO.4.25",
+      "verseNumber": 25,
+      "text": "עֵ֭ינֶיךָ לְנֹ֣כַח יַבִּ֑יטוּ וְ֝עַפְעַפֶּ֗יךָ יַיְשִׁ֥רוּ נֶגְדֶּֽךָ ׃ Lematy: עֵ֭ינֶיךָ (5869 a); לְנֹ֣כַח (l/5227); יַבִּ֑יטוּ (5027); וְ֝עַפְעַפֶּ֗יךָ (c/6079); יַיְשִׁ֥רוּ (3474); נֶגְדֶּֽךָ (5048)."
+    },
+    {
+      "id": "orig.PRO.4.26",
+      "verseNumber": 26,
+      "text": "פַּ֭לֵּס מַעְגַּ֣ל רַגְלֶ֑ךָ וְֽכָל־דְּרָכֶ֥יךָ יִכֹּֽנוּ ׃ Lematy: פַּ֭לֵּס (6424); מַעְגַּ֣ל (4570); רַגְלֶ֑ךָ (7272); וְֽכָל (c/3605); דְּרָכֶ֥יךָ (1870); יִכֹּֽנוּ (3559 a)."
+    },
+    {
+      "id": "orig.PRO.4.27",
+      "verseNumber": 27,
+      "text": "אַֽל־תֵּט־יָמִ֥ין וּשְׂמֹ֑אול הָסֵ֖ר רַגְלְךָ֣ מֵרָֽע ׃ Lematy: אַֽל (408); תֵּט (5186); יָמִ֥ין (3225); וּשְׂמֹ֑אול (c/8040); הָסֵ֖ר (5493); רַגְלְךָ֣ (7272); מֵרָֽע (m/7451 a)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.4",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: synowie słuchający karcenia ojca i poznający zrozumienie, dobre pouczenie i nauka nieporzucana, syn delikatny i jedyny przed obliczem matki, ojciec uczący trzymania się słów i strzeżenia przykazań, zdobywanie mądrości i zrozumienia bez odwracania się od słów ust, mądrość nieopuszczana, strzegąca i chroniąca miłującego ją, początek mądrości i zrozumienie za cały dobytek, wywyższanie mądrości przynoszące chwałę, wieniec łaski i korona chwały, słuchanie i przyjmowanie słów mnożące lata życia, droga mądrości i ścieżki prawości, krok nieskrępowany i bieg bez potknięcia, trzymanie się karcenia jako życia, niewchodzenie na ścieżkę występnych i drogę złych, unikanie jej i odwracanie się od niej, występni niezasypiający bez uczynienia zła i doprowadzenia kogoś do upadku, chleb występku i wino przemocy, ścieżka sprawiedliwych jak światło świtu aż do pełnego dnia, droga występnych jak ciemność, uważanie na słowa i nakłanianie ucha, słowa zachowane w głębi serca, życie dla znajdujących je i lekarstwo dla całego ciała, strzeżenie serca bardziej niż wszystkiego, usuwanie przewrotności ust i krętactwa warg, oczy patrzące prosto, wyrównywanie ścieżki nogi i pewne drogi, niezbaczanie na prawo ani na lewo i odwracanie nogi od zła.\n- שמעו בנים מוסר אב והקשיבו לדעת בינה  (werset pierwszy) oddano „Słuchajcie, synowie, karcenia ojca i uważajcie, aby poznać zrozumienie.” — karta decyzji.\n- כי לקח טוב נתתי לכם תורתי אל־תעזבו  (werset drugi) oddano „Bo daję wam dobre pouczenie; nie porzucajcie mojej nauki.” — karta decyzji.\n- כי־בן הייתי לאבי רך ויחיד לפני אמי  (werset trzeci) oddano „Bo byłem synem dla mojego ojca, delikatnym i jedynym przed obliczem mojej matki.” — karta decyzji.\n- וירני ויאמר לי יתמך־דברי לבך שמר מצותי וחיה  (werset czwarty) oddano „I uczył mnie, i mówił do mnie: „Niech twoje serce trzyma się moich słów; strzeż moich przykazań i żyj.” — karta decyzji.\n- קנה חכמה קנה בינה אל־תשכח ואל־תט מאמרי־פי  (werset piąty) oddano „Zdobądź mądrość, zdobądź zrozumienie; nie zapominaj i nie odwracaj się od słów moich ust.” — karta decyzji.\n- אל־תעזבה ותשמרך אהבה ותצרך  (werset szósty) oddano „Nie opuszczaj jej, a będzie cię strzegła; miłuj ją, a będzie cię chroniła.” — karta decyzji.\n- ראשית חכמה קנה חכמה ובכל־קנינך קנה בינה  (werset siódmy) oddano „Początek mądrości: zdobądź mądrość, a za cały swój dobytek zdobądź zrozumienie.” — karta decyzji.\n- סלסלה ותרוממך תכבדך כי תחבקנה  (werset ósmy) oddano „Wywyższaj ją, a ona cię wywyższy; przyniesie ci chwałę, gdy ją przygarniesz.” — karta decyzji.\n- תתן לראשך לוית־חן עטרת תפארת תמגנך  (werset dziewiąty) oddano „Da twojej głowie wieniec łaski, obdarzy cię koroną chwały”.” — karta decyzji.\n- שמע בני וקח אמרי וירבו לך שנות חיים  (werset dziesiąty) oddano „Słuchaj, synu mój, i przyjmij moje słowa, a pomnożą się ci lata życia.” — karta decyzji.\n- בדרך חכמה הרתיך הדרכתיך במעגלי־ישר  (werset jedenasty) oddano „Na drodze mądrości cię uczyłem, prowadziłem cię ścieżkami prawości.” — karta decyzji.\n- בלכתך לא־יצר צעדך ואם־תרוץ לא תכשל  (werset dwunasty) oddano „Gdy będziesz szedł, twój krok nie będzie skrępowany, a gdy pobiegniesz, nie potkniesz się.” — karta decyzji.\n- החזק במוסר אל־תרף נצרה כי־היא חייך  (werset trzynasty) oddano „Trzymaj się karcenia, nie puszczaj; strzeż go, bo ono jest twoim życiem.” — karta decyzji.\n- בארח רשעים אל־תבא ואל־תאשר בדרך רעים  (werset czternasty) oddano „Na ścieżkę występnych nie wchodź i nie krocz drogą złych.” — karta decyzji.\n- פרעהו אל־תעבר־בו שטה מעליו ועבור  (werset piętnasty) oddano „Unikaj jej, nie przechodź nią; odwróć się od niej i przejdź dalej.” — karta decyzji.\n- כי לא ישנו אם־לא ירעו ונגזלה שנתם אם־לא יכשולו  (werset szesnasty) oddano „Bo nie zasną, jeśli nie uczynią zła, i sen zostanie im odjęty, jeśli nie doprowadzą kogoś do upadku.” — karta decyzji. Zapis ketiw/qere: ketiw יכשולו, qere יַכְשִֽׁילוּ (lemat 3782); przekład idzie za qere.\n- כי לחמו לחם רשע ויין חמסים ישתו  (werset siedemnasty) oddano „Bo jedzą chleb występku i piją wino przemocy.” — karta decyzji.\n- וארח צדיקים כאור נגה הולך ואור עד־נכון היום  (werset osiemnasty) oddano „A ścieżka sprawiedliwych jest jak światło świtu, które jaśnieje coraz bardziej aż do pełnego dnia.” — karta decyzji.\n- דרך רשעים כאפלה לא ידעו במה יכשלו  פ (werset dziewiętnasty) oddano „Droga występnych jest jak ciemność; nie wiedzą, o co się potykają.” — karta decyzji.\n- בני לדברי הקשיבה לאמרי הט־אזנך  (werset dwudziesty) oddano „Synu mój, uważaj na moje słowa, nakłoń ucha ku moim wypowiedziom.” — karta decyzji.\n- אל־יליזו מעיניך שמרם בתוך לבבך  (werset dwudziesty pierwszy) oddano „Niech nie oddalają się od twoich oczu; zachowaj je w głębi swojego serca.” — karta decyzji.\n- כי־חיים הם למצאיהם ולכל־בשרו מרפא  (werset dwudziesty drugi) oddano „Bo są życiem dla tych, którzy je znajdują, i lekarstwem dla całego ich ciała.” — karta decyzji.\n- מכל־משמר נצר לבך כי־ממנו תוצאות חיים  (werset dwudziesty trzeci) oddano „Bardziej niż wszystkiego strzeż swojego serca, bo z niego wychodzi życie.” — karta decyzji.\n- הסר ממך עקשות פה ולזות שפתים הרחק ממך  (werset dwudziesty czwarty) oddano „Usuń od siebie przewrotność ust i oddal od siebie krętactwo warg.” — karta decyzji.\n- עיניך לנכח יביטו ועפעפיך יישרו נגדך  (werset dwudziesty piąty) oddano „Twoje oczy niech patrzą prosto, a twoje powieki niech kierują się przed ciebie.” — karta decyzji.\n- פלס מעגל רגלך וכל־דרכיך יכנו  (werset dwudziesty szósty) oddano „Wyrównaj ścieżkę swojej nogi, a wszystkie twoje drogi będą pewne.” — karta decyzji.\n- אל־תט־ימין ושמאול הסר רגלך מרע  (werset dwudziesty siódmy) oddano „Nie zbaczaj na prawo ani na lewo; odwróć swoją nogę od zła.” — karta decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Słuchajcie, synowie, karcenia ojca i u… (werset pierwszy)\nPropozycja: „Słuchajcie, synowie, karcenia ojca i uważajcie, aby poznać zrozumienie.” (rekomenduję). Alternatywa: „Słuchajcie, synowie, ojcowskiego karcenia i zwracajcie uwagę, aby poznać zrozumienie.”. Uzasadnienie: שמעו בנים מוסר אב והקשיבו לדעת בינה . Status: YELLOW.\n\n### YELLOW 2 — Bo daję wam dobre pouczenie; nie porzu… (werset drugi)\nPropozycja: „Bo daję wam dobre pouczenie; nie porzucajcie mojej nauki.” (rekomenduję). Alternatywa: „Daję wam bowiem dobrą naukę; nie opuszczajcie mojego pouczenia.”. Uzasadnienie: כי לקח טוב נתתי לכם תורתי אל־תעזבו . Status: YELLOW.\n\n### YELLOW 3 — Bo byłem synem dla mojego ojca, delika… (werset trzeci)\nPropozycja: „Bo byłem synem dla mojego ojca, delikatnym i jedynym przed obliczem mojej matki.” (rekomenduję). Alternatywa: „Byłem bowiem synem mojego ojca, delikatnym i jedynym u mojej matki.”. Uzasadnienie: כי־בן הייתי לאבי רך ויחיד לפני אמי . Status: YELLOW.\n\n### YELLOW 4 — I uczył mnie, i mówił do mnie: „Niech… (werset czwarty)\nPropozycja: „I uczył mnie, i mówił do mnie: „Niech twoje serce trzyma się moich słów; strzeż moich przykazań i żyj.” (rekomenduję). Alternatywa: „On mnie uczył i mówił do mnie: „Niech serce twoje zachowuje moje słowa; przestrzegaj moich przykazań, a będziesz żył.”. Uzasadnienie: וירני ויאמר לי יתמך־דברי לבך שמר מצותי וחיה . Status: YELLOW.\n\n### YELLOW 5 — Zdobądź mądrość, zdobądź zrozumienie;… (werset piąty)\nPropozycja: „Zdobądź mądrość, zdobądź zrozumienie; nie zapominaj i nie odwracaj się od słów moich ust.” (rekomenduję). Alternatywa: „Nabądź mądrości, nabądź zrozumienia; nie zapominaj ani nie odstępuj od słów moich ust.”. Uzasadnienie: קנה חכמה קנה בינה אל־תשכח ואל־תט מאמרי־פי . Status: YELLOW.\n\n### YELLOW 6 — Nie opuszczaj jej, a będzie cię strzeg… (werset szósty)\nPropozycja: „Nie opuszczaj jej, a będzie cię strzegła; miłuj ją, a będzie cię chroniła.” (rekomenduję). Alternatywa: „Nie porzucaj jej, a będzie cię pilnowała; kochaj ją, a będzie cię strzegła.”. Uzasadnienie: אל־תעזבה ותשמרך אהבה ותצרך . Status: YELLOW.\n\n### YELLOW 7 — Początek mądrości: zdobądź mądrość, a… (werset siódmy)\nPropozycja: „Początek mądrości: zdobądź mądrość, a za cały swój dobytek zdobądź zrozumienie.” (rekomenduję). Alternatywa: „Zasadą mądrości jest: nabądź mądrości, a całym swoim majątkiem nabądź zrozumienia.”. Uzasadnienie: ראשית חכמה קנה חכמה ובכל־קנינך קנה בינה . Status: YELLOW.\n\n### YELLOW 8 — Wywyższaj ją, a ona cię wywyższy; przy… (werset ósmy)\nPropozycja: „Wywyższaj ją, a ona cię wywyższy; przyniesie ci chwałę, gdy ją przygarniesz.” (rekomenduję). Alternatywa: „Cen ją wysoko, a ona cię wywyższy; obdarzy cię chwałą, gdy ją obejmiesz.”. Uzasadnienie: סלסלה ותרוממך תכבדך כי תחבקנה . Status: YELLOW.\n\n### YELLOW 9 — Da twojej głowie wieniec łaski, obdarz… (werset dziewiąty)\nPropozycja: „Da twojej głowie wieniec łaski, obdarzy cię koroną chwały”.” (rekomenduję). Alternatywa: „Na twoją głowę włoży wieniec łaski i koroną chwały cię obdarzy”.”. Uzasadnienie: תתן לראשך לוית־חן עטרת תפארת תמגנך . Status: YELLOW.\n\n### YELLOW 10 — Słuchaj, synu mój, i przyjmij moje sło… (werset dziesiąty)\nPropozycja: „Słuchaj, synu mój, i przyjmij moje słowa, a pomnożą się ci lata życia.” (rekomenduję). Alternatywa: „Słuchaj, synu mój, przyjmij moje słowa, a lata twojego życia się pomnożą.”. Uzasadnienie: שמע בני וקח אמרי וירבו לך שנות חיים . Status: YELLOW.\n\n### YELLOW 11 — Na drodze mądrości cię uczyłem, prowad… (werset jedenasty)\nPropozycja: „Na drodze mądrości cię uczyłem, prowadziłem cię ścieżkami prawości.” (rekomenduję). Alternatywa: „Pouczyłem cię o drodze mądrości, prowadziłem cię prostymi ścieżkami.”. Uzasadnienie: בדרך חכמה הרתיך הדרכתיך במעגלי־ישר . Status: YELLOW.\n\n### YELLOW 12 — Gdy będziesz szedł, twój krok nie będz… (werset dwunasty)\nPropozycja: „Gdy będziesz szedł, twój krok nie będzie skrępowany, a gdy pobiegniesz, nie potkniesz się.” (rekomenduję). Alternatywa: „Gdy pójdziesz, twój krok nie będzie ciasny, a gdy pobiegniesz, nie upadniesz.”. Uzasadnienie: בלכתך לא־יצר צעדך ואם־תרוץ לא תכשל . Status: YELLOW.\n\n### YELLOW 13 — Trzymaj się karcenia, nie puszczaj; st… (werset trzynasty)\nPropozycja: „Trzymaj się karcenia, nie puszczaj; strzeż go, bo ono jest twoim życiem.” (rekomenduję). Alternatywa: „Chwyć się karcenia i nie puszczaj go; strzeż go, gdyż jest twoim życiem.”. Uzasadnienie: החזק במוסר אל־תרף נצרה כי־היא חייך . Status: YELLOW.\n\n### YELLOW 14 — Na ścieżkę występnych nie wchodź i nie… (werset czternasty)\nPropozycja: „Na ścieżkę występnych nie wchodź i nie krocz drogą złych.” (rekomenduję). Alternatywa: „Nie wstępuj na ścieżkę występnych ani nie chodź drogą złych ludzi.”. Uzasadnienie: בארח רשעים אל־תבא ואל־תאשר בדרך רעים . Status: YELLOW.\n\n### YELLOW 15 — Unikaj jej, nie przechodź nią; odwróć… (werset piętnasty)\nPropozycja: „Unikaj jej, nie przechodź nią; odwróć się od niej i przejdź dalej.” (rekomenduję). Alternatywa: „Omiń ją, nie przechodź nią; odwróć się od niej i idź dalej.”. Uzasadnienie: פרעהו אל־תעבר־בו שטה מעליו ועבור . Status: YELLOW.\n\n### YELLOW 16 — Bo nie zasną, jeśli nie uczynią zła, i… (werset szesnasty)\nPropozycja: „Bo nie zasną, jeśli nie uczynią zła, i sen zostanie im odjęty, jeśli nie doprowadzą kogoś do upadku.” (rekomenduję). Alternatywa: „Nie zasną bowiem, dopóki nie uczynią zła, i sen ucieknie od nich, dopóki kogoś nie doprowadzą do potknięcia.”. Uzasadnienie: כי לא ישנו אם־לא ירעו ונגזלה שנתם אם־לא יכשולו . Ketiw יכשולו, qere יַכְשִֽׁילוּ (lemat 3782); propozycja idzie za qere. Status: YELLOW.\n\n### YELLOW 17 — Bo jedzą chleb występku i piją wino pr… (werset siedemnasty)\nPropozycja: „Bo jedzą chleb występku i piją wino przemocy.” (rekomenduję). Alternatywa: „Jedzą bowiem chleb niegodziwości i piją wino gwałtu.”. Uzasadnienie: כי לחמו לחם רשע ויין חמסים ישתו . Status: YELLOW.\n\n### YELLOW 18 — A ścieżka sprawiedliwych jest jak świa… (werset osiemnasty)\nPropozycja: „A ścieżka sprawiedliwych jest jak światło świtu, które jaśnieje coraz bardziej aż do pełnego dnia.” (rekomenduję). Alternatywa: „Ścieżka sprawiedliwych zaś jest jak blask poranka, który rozjaśnia się coraz bardziej aż do jasnego dnia.”. Uzasadnienie: וארח צדיקים כאור נגה הולך ואור עד־נכון היום . Status: YELLOW.\n\n### YELLOW 19 — Droga występnych jest jak ciemność; ni… (werset dziewiętnasty)\nPropozycja: „Droga występnych jest jak ciemność; nie wiedzą, o co się potykają.” (rekomenduję). Alternatywa: „Droga występnych jest jak mrok; nie wiedzą, na czym się potykają.”. Uzasadnienie: דרך רשעים כאפלה לא ידעו במה יכשלו  פ. Status: YELLOW.\n\n### YELLOW 20 — Synu mój, uważaj na moje słowa, nakłoń… (werset dwudziesty)\nPropozycja: „Synu mój, uważaj na moje słowa, nakłoń ucha ku moim wypowiedziom.” (rekomenduję). Alternatywa: „Synu mój, zwracaj uwagę na moje słowa, ku moim wypowiedziom nakłoń swoje ucho.”. Uzasadnienie: בני לדברי הקשיבה לאמרי הט־אזנך . Status: YELLOW.\n\n### YELLOW 21 — Niech nie oddalają się od twoich oczu;… (werset dwudziesty pierwszy)\nPropozycja: „Niech nie oddalają się od twoich oczu; zachowaj je w głębi swojego serca.” (rekomenduję). Alternatywa: „Niech nie znikają sprzed twoich oczu; zachowuj je w środku swojego serca.”. Uzasadnienie: אל־יליזו מעיניך שמרם בתוך לבבך . Status: YELLOW.\n\n### YELLOW 22 — Bo są życiem dla tych, którzy je znajd… (werset dwudziesty drugi)\nPropozycja: „Bo są życiem dla tych, którzy je znajdują, i lekarstwem dla całego ich ciała.” (rekomenduję). Alternatywa: „Są bowiem życiem dla tych, którzy je znajdują, i zdrowiem dla całego ich ciała.”. Uzasadnienie: כי־חיים הם למצאיהם ולכל־בשרו מרפא . Status: YELLOW.\n\n### YELLOW 23 — Bardziej niż wszystkiego strzeż swojeg… (werset dwudziesty trzeci)\nPropozycja: „Bardziej niż wszystkiego strzeż swojego serca, bo z niego wychodzi życie.” (rekomenduję). Alternatywa: „Przede wszystkim strzeż swojego serca, bo z niego tryskają źródła życia.”. Uzasadnienie: מכל־משמר נצר לבך כי־ממנו תוצאות חיים . Status: YELLOW.\n\n### YELLOW 24 — Usuń od siebie przewrotność ust i odda… (werset dwudziesty czwarty)\nPropozycja: „Usuń od siebie przewrotność ust i oddal od siebie krętactwo warg.” (rekomenduję). Alternatywa: „Odrzuć od siebie przewrotność ust i oddal od siebie przewrotność warg.”. Uzasadnienie: הסר ממך עקשות פה ולזות שפתים הרחק ממך . Status: YELLOW.\n\n### YELLOW 25 — Twoje oczy niech patrzą prosto, a twoj… (werset dwudziesty piąty)\nPropozycja: „Twoje oczy niech patrzą prosto, a twoje powieki niech kierują się przed ciebie.” (rekomenduję). Alternatywa: „Niech twoje oczy patrzą wprost, a powieki twoje niech kierują się prosto przed ciebie.”. Uzasadnienie: עיניך לנכח יביטו ועפעפיך יישרו נגדך . Status: YELLOW.\n\n### YELLOW 26 — Wyrównaj ścieżkę swojej nogi, a wszyst… (werset dwudziesty szósty)\nPropozycja: „Wyrównaj ścieżkę swojej nogi, a wszystkie twoje drogi będą pewne.” (rekomenduję). Alternatywa: „Toruj ścieżkę dla swojej nogi, a wszystkie twoje drogi będą utwierdzone.”. Uzasadnienie: פלס מעגל רגלך וכל־דרכיך יכנו . Status: YELLOW.\n\n### YELLOW 27 — Nie zbaczaj na prawo ani na lewo; odwr… (werset dwudziesty siódmy)\nPropozycja: „Nie zbaczaj na prawo ani na lewo; odwróć swoją nogę od zła.” (rekomenduję). Alternatywa: „Nie skręcaj ani w prawo, ani w lewo; odwróć swoją nogę od zła.”. Uzasadnienie: אל־תט־ימין ושמאול הסר רגלך מרע . Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset szesnasty: ketiw יכשולו, qere יַכְשִֽׁילוּ (lemat 3782)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.4",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział jest ojcowskim wezwaniem do zdobywania mądrości, trzymania się karcenia i omijania ścieżki występnych. Ścieżka sprawiedliwych jaśnieje jak świt aż do pełnego dnia, a serce ma być strzeżone bardziej niż wszystko, bo z niego wychodzi życie.\n\nPytania: Czy trzymam się słów mądrości w głębi serca, czy pozwalam im oddalać się od moich oczu? Czy moje oczy patrzą prosto, a noga nie zbacza na prawo ani na lewo?\n\nGest na dziś: zapisz dziś jedno słowo mądrości i zachowaj je w sercu, wracając do niego wieczorem.\n\nModlitwa: Boże, daj mi zdobywać mądrość i zrozumienie, strzeż mojego serca bardziej niż wszystkiego i prowadź mnie ścieżką, która jaśnieje jak świt. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
