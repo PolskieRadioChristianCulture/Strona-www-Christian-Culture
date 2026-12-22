@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 3",
   "expectedVerseCount": 26,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.52.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,26 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-SNG8-ISA1-ISA9"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/3/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "PAN usuwa podporę",
+      "title": "Usunięcie podpory",
       "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Sąd nad Jerozolimą, starszymi i książętami",
+      "startVerse": 8,
+      "endVerse": 15
+    },
+    {
+      "title": "Córki Syjonu",
+      "startVerse": 16,
       "endVerse": 26
     }
   ],
@@ -34,7 +44,7 @@
     {
       "id": "ISA.3.1",
       "number": 1,
-      "text": "Bo oto Władca, PAN Zastępów, usuwa z Jerozolimy i z Judy podporę i laskę: wszelką podporę chleba i wszelką podporę wody;",
+      "text": "Bo oto Pan, PAN Zastępów, usuwa z Jerozolimy i z Judy podporę i podporę: wszelką podporę chleba i wszelką podporę wody;",
       "sourceRefs": [
         "orig.ISA.3.1"
       ]
@@ -42,7 +52,7 @@
     {
       "id": "ISA.3.2",
       "number": 2,
-      "text": "bohatera i wojownika, sędziego i proroka, wróżbitę i starca;",
+      "text": "mocarza i męża wojny, sędziego i proroka, wróżbitę i starca;",
       "sourceRefs": [
         "orig.ISA.3.2"
       ]
@@ -50,7 +60,7 @@
     {
       "id": "ISA.3.3",
       "number": 3,
-      "text": "dowódcę pięćdziesięciu i dostojnika, radcę i biegłego rzemieślnika, i znawcę zaklęć.",
+      "text": "dowódcę pięćdziesięciu i dostojnika, doradcę i biegłego rzemieślnika i znawcę zaklęć.",
       "sourceRefs": [
         "orig.ISA.3.3"
       ]
@@ -58,7 +68,7 @@
     {
       "id": "ISA.3.4",
       "number": 4,
-      "text": "I dam im chłopców za książąt, a dzieci będą nad nimi panować.",
+      "text": "Dam im chłopców za książąt, a swawolnicy będą nad nimi panować.",
       "sourceRefs": [
         "orig.ISA.3.4"
       ]
@@ -66,7 +76,7 @@
     {
       "id": "ISA.3.5",
       "number": 5,
-      "text": "I lud będzie uciskany: człowiek przez człowieka, człowiek przez swojego bliźniego; chłopiec będzie się panoszył nad starcem, a nikczemny nad dostojnym.",
+      "text": "Lud będzie uciskany, człowiek przez człowieka, człowiek przez bliźniego swego; chłopiec będzie się wynosił nad starca, a nikczemny nad dostojnego.",
       "sourceRefs": [
         "orig.ISA.3.5"
       ]
@@ -74,7 +84,7 @@
     {
       "id": "ISA.3.6",
       "number": 6,
-      "text": "Gdy człowiek pochwyci swojego brata w domu swojego ojca: Masz płaszcz — bądź naszym władcą, a ta ruina niech będzie pod twoją ręką!",
+      "text": "Gdy człowiek chwyci brata swego w domu ojca swego: „Masz szatę, bądź naszym wodzem, a ta ruina niech będzie pod ręką twoją”,",
       "sourceRefs": [
         "orig.ISA.3.6"
       ]
@@ -82,7 +92,7 @@
     {
       "id": "ISA.3.7",
       "number": 7,
-      "text": "On zaś w owym dniu podniesie głos, mówiąc: Nie będę lekarzem; w moim domu nie ma chleba ani płaszcza — nie ustanawiajcie mnie władcą ludu!",
+      "text": "tego dnia podniesie głos i powie: „Nie będę opatrującym ran; w domu moim nie ma chleba ani szaty; nie ustanawiajcie mnie wodzem ludu”.",
       "sourceRefs": [
         "orig.ISA.3.7"
       ]
@@ -90,7 +100,7 @@
     {
       "id": "ISA.3.8",
       "number": 8,
-      "text": "Bo Jerozolima się zachwiała, a Juda upadła, gdyż ich język i ich uczynki są przeciw PANU, aby drażnić oczy Jego chwały.",
+      "text": "Bo Jerozolima się zachwiała, a Juda upadł, ponieważ język ich i czyny ich są przeciw PANU, aby drażnić oczy chwały Jego.",
       "sourceRefs": [
         "orig.ISA.3.8"
       ]
@@ -98,7 +108,7 @@
     {
       "id": "ISA.3.9",
       "number": 9,
-      "text": "Wyraz ich twarzy świadczy przeciw nim; swój grzech ogłaszają jak Sodoma, nie ukrywają. Biada ich duszy, bo sami sobie wyrządzili zło!",
+      "text": "Wyraz twarzy ich świadczy przeciw nim, a grzech swój ogłaszają jak Sodoma, nie ukrywają; biada duszy ich, bo sami sprowadzili na siebie zło.",
       "sourceRefs": [
         "orig.ISA.3.9"
       ]
@@ -106,7 +116,7 @@
     {
       "id": "ISA.3.10",
       "number": 10,
-      "text": "Powiedzcie o sprawiedliwym, że dobrze mu będzie, bo owoc swoich uczynków będą jeść.",
+      "text": "Powiedzcie sprawiedliwemu, że dobrze mu będzie, bo owoc czynów swoich będą spożywać.",
       "sourceRefs": [
         "orig.ISA.3.10"
       ]
@@ -114,7 +124,7 @@
     {
       "id": "ISA.3.11",
       "number": 11,
-      "text": "Biada bezbożnemu! Źle mu będzie, bo zapłata jego rąk będzie mu dana.",
+      "text": "Biada bezbożnemu! Źle mu będzie, bo zapłata rąk jego będzie mu oddana.",
       "sourceRefs": [
         "orig.ISA.3.11"
       ]
@@ -122,7 +132,7 @@
     {
       "id": "ISA.3.12",
       "number": 12,
-      "text": "Mój lud — jego ciemiężcy są dziećmi, a kobiety nad nim panują. Mój ludu, twoi przewodnicy zwodzą cię i niszczą drogę twoich ścieżek.",
+      "text": "Ludu mój, jego ciemięzcy są chłopcem, a kobiety panują nad nim. Ludu mój, przewodnicy twoi zwodzą cię i niszczą drogę ścieżek twoich.",
       "sourceRefs": [
         "orig.ISA.3.12"
       ]
@@ -130,7 +140,7 @@
     {
       "id": "ISA.3.13",
       "number": 13,
-      "text": "PAN staje do sporu i stoi, aby sądzić ludy.",
+      "text": "PAN stoi, aby się spierać, i stoi, aby sądzić ludy.",
       "sourceRefs": [
         "orig.ISA.3.13"
       ]
@@ -138,7 +148,7 @@
     {
       "id": "ISA.3.14",
       "number": 14,
-      "text": "PAN przychodzi na sąd ze starszymi swojego ludu i jego książętami: To wy spustoszyliście winnicę; łup ubogiego jest w waszych domach!",
+      "text": "PAN wejdzie na sąd ze starszymi ludu swego i książętami jego: „Wy spustoszyliście winnicę; łup z ubogiego jest w domach waszych”.",
       "sourceRefs": [
         "orig.ISA.3.14"
       ]
@@ -146,7 +156,7 @@
     {
       "id": "ISA.3.15",
       "number": 15,
-      "text": "Co wam się stało, że miażdżycie mój lud i mielicie twarze ubogich? — wyrocznia Pana, PANA Zastępów.",
+      "text": "„Co wam do tego, że miażdżycie lud mój i mielicie twarze ubogich?” — wyrocznia Pana, PANA Zastępów.",
       "sourceRefs": [
         "orig.ISA.3.15"
       ]
@@ -154,7 +164,7 @@
     {
       "id": "ISA.3.16",
       "number": 16,
-      "text": "I rzekł PAN: Ponieważ córki Syjonu są wyniosłe i chodzą z wyciągniętą szyją, rzucając spojrzenia oczami, chodząc drobnym krokiem i brzęcząc łańcuszkami u nóg,",
+      "text": "PAN powiedział: „Ponieważ córki Syjonu się wyniosły i chodzą z wyciągniętą szyją, rzucając oczami, idąc drobnymi krokami i brzęcząc ozdobami u nóg,",
       "sourceRefs": [
         "orig.ISA.3.16"
       ]
@@ -162,7 +172,7 @@
     {
       "id": "ISA.3.17",
       "number": 17,
-      "text": "Pan porazi strupem ciemię córek Syjonu, a PAN odkryje ich wstyd.",
+      "text": "Pan dotknie świerzbem ciemię córek Syjonu, a PAN odsłoni ich srom”.",
       "sourceRefs": [
         "orig.ISA.3.17"
       ]
@@ -170,7 +180,7 @@
     {
       "id": "ISA.3.18",
       "number": 18,
-      "text": "W owym dniu Pan usunie ozdobę: łańcuszki u nóg, opaski i półksiężyce;",
+      "text": "W dniu owym Pan usunie ozdobę: brzęczące ozdoby u nóg, opaski na głowę i półksiężyce,",
       "sourceRefs": [
         "orig.ISA.3.18"
       ]
@@ -178,7 +188,7 @@
     {
       "id": "ISA.3.19",
       "number": 19,
-      "text": "kolczyki, bransolety i welony;",
+      "text": "kolczyki wiszące, bransolety i welony,",
       "sourceRefs": [
         "orig.ISA.3.19"
       ]
@@ -186,7 +196,7 @@
     {
       "id": "ISA.3.20",
       "number": 20,
-      "text": "zawije, łańcuszki na nogi, przepaski, flakoniki perfum i amulety;",
+      "text": "zawoje, łańcuszki na nogi, przepaski, flakoniki perfum i amulety,",
       "sourceRefs": [
         "orig.ISA.3.20"
       ]
@@ -194,7 +204,7 @@
     {
       "id": "ISA.3.21",
       "number": 21,
-      "text": "pierścienie i kolczyki nosowe;",
+      "text": "pierścienie i kolczyki do nosa,",
       "sourceRefs": [
         "orig.ISA.3.21"
       ]
@@ -202,7 +212,7 @@
     {
       "id": "ISA.3.22",
       "number": 22,
-      "text": "szaty odświętne, płaszcze, narzutki i torebki;",
+      "text": "szaty uroczyste, okrycia, chusty i torebki,",
       "sourceRefs": [
         "orig.ISA.3.22"
       ]
@@ -210,7 +220,7 @@
     {
       "id": "ISA.3.23",
       "number": 23,
-      "text": "zwierciadła, cienkie płótna, turbany i zasłony.",
+      "text": "zwierciadła, cienkie szaty, turbany i narzutki.",
       "sourceRefs": [
         "orig.ISA.3.23"
       ]
@@ -218,7 +228,7 @@
     {
       "id": "ISA.3.24",
       "number": 24,
-      "text": "I stanie się: zamiast wonności będzie smród, zamiast pasa — powróz, zamiast ułożonych włosów — łysina, zamiast bogatej szaty — przepasanie workiem, wypalenie zamiast piękna.",
+      "text": "Zamiast wonności będzie zgnilizna, zamiast pasa — powróz, zamiast kunsztownej fryzury — łysina, zamiast bogatej szaty — przepaska z wora, piętno zamiast piękna.",
       "sourceRefs": [
         "orig.ISA.3.24"
       ]
@@ -226,7 +236,7 @@
     {
       "id": "ISA.3.25",
       "number": 25,
-      "text": "Twoi mężowie od miecza padną, a twoi bohaterowie na wojnie.",
+      "text": "Mężowie twoi padną od miecza, a moc twoja w wojnie.",
       "sourceRefs": [
         "orig.ISA.3.25"
       ]
@@ -234,7 +244,7 @@
     {
       "id": "ISA.3.26",
       "number": 26,
-      "text": "I będą jęczeć i płakać jej bramy, a ona, opróżniona, usiądzie na ziemi.",
+      "text": "Bramy jej będą jęczeć i lamentować, a ona, ogołocona, usiądzie na ziemi.",
       "sourceRefs": [
         "orig.ISA.3.26"
       ]
@@ -244,146 +254,146 @@
     {
       "id": "orig.ISA.3.1",
       "verseNumber": 1,
-      "text": "כִּי הִנֵּה הָאָדוֹן יְהוָה צְבָאוֹת מֵסִיר מִירוּשָׁלִַם וּמִיהוּדָה מַשְׁעֵן וּמַשְׁעֵנָה כֹּל מִשְׁעַן לֶחֶם וְכֹל מִשְׁעַן מָֽיִם Lematy (Strong): 3588, 2009, 113, 3068, 6635, 5493, 3389, 3063, 4937, 4938, 3605, 4937, 3899, 3605, 4937, 4325."
+      "text": "כִּי֩ הִנֵּ֨ה הָאָד֜וֹן יְהוָ֣ה צְבָא֗וֹת מֵסִ֤יר מִירוּשָׁלִַ֨ם֙ וּמִ֣יהוּדָ֔ה מַשְׁעֵ֖ן וּמַשְׁעֵנָ֑ה כֹּ֚ל מִשְׁעַן־לֶ֔חֶם וְכֹ֖ל מִשְׁעַן־מָֽיִם ׃ Lematy: כִּי֩ (3588 a); הִנֵּ֨ה (2009); הָאָד֜וֹן (d/113); יְהוָ֣ה (3068); צְבָא֗וֹת (6635 b); מֵסִ֤יר (5493); מִירוּשָׁלִַ֨ם֙ (m/3389); וּמִ֣יהוּדָ֔ה (c/m/3063); מַשְׁעֵ֖ן (4937 b); וּמַשְׁעֵנָ֑ה (c/4938 a); כֹּ֚ל (3605); מִשְׁעַן (4937 a); לֶ֔חֶם (3899); וְכֹ֖ל (c/3605); מִשְׁעַן (4937 a); מָֽיִם (4325)."
     },
     {
       "id": "orig.ISA.3.2",
       "verseNumber": 2,
-      "text": "גִּבּוֹר וְאִישׁ מִלְחָמָה שׁוֹפֵט וְנָבִיא וְקֹסֵם וְזָקֵֽן Lematy (Strong): 1368, 376, 4421, 8199, 5030, 7080, 2205."
+      "text": "גִּבּ֖וֹר וְאִ֣ישׁ מִלְחָמָ֑ה שׁוֹפֵ֥ט וְנָבִ֖יא וְקֹסֵ֥ם וְזָקֵֽן ׃ Lematy: גִּבּ֖וֹר (1368); וְאִ֣ישׁ (c/376); מִלְחָמָ֑ה (4421); שׁוֹפֵ֥ט (8199); וְנָבִ֖יא (c/5030); וְקֹסֵ֥ם (c/7080); וְזָקֵֽן (c/2205)."
     },
     {
       "id": "orig.ISA.3.3",
       "verseNumber": 3,
-      "text": "שַׂר חֲמִשִּׁים וּנְשׂוּא פָנִים וְיוֹעֵץ וַחֲכַם חֲרָשִׁים וּנְבוֹן לָֽחַשׁ Lematy (Strong): 8269, 2572, 5375, 6440, 3289, 2450, 2791, 995, 3908."
+      "text": "שַׂר־חֲמִשִּׁ֖ים וּנְשׂ֣וּא פָנִ֑ים וְיוֹעֵ֛ץ וַחֲכַ֥ם חֲרָשִׁ֖ים וּנְב֥וֹן לָֽחַשׁ ׃ Lematy: שַׂר (8269); חֲמִשִּׁ֖ים (2572); וּנְשׂ֣וּא (c/5375); פָנִ֑ים (6440); וְיוֹעֵ֛ץ (c/3289); וַחֲכַ֥ם (c/2450); חֲרָשִׁ֖ים (2791 b); וּנְב֥וֹן (c/995); לָֽחַשׁ (3908)."
     },
     {
       "id": "orig.ISA.3.4",
       "verseNumber": 4,
-      "text": "וְנָתַתִּי נְעָרִים שָׂרֵיהֶם וְתַעֲלוּלִים יִמְשְׁלוּ בָֽם Lematy (Strong): 5414, 5288, 8269, 8586, 4910."
+      "text": "וְנָתַתִּ֥י נְעָרִ֖ים שָׂרֵיהֶ֑ם וְתַעֲלוּלִ֖ים יִמְשְׁלוּ־בָֽם ׃ Lematy: וְנָתַתִּ֥י (c/5414); נְעָרִ֖ים (5288); שָׂרֵיהֶ֑ם (8269); וְתַעֲלוּלִ֖ים (c/8586); יִמְשְׁלוּ (4910); בָֽם (b)."
     },
     {
       "id": "orig.ISA.3.5",
       "verseNumber": 5,
-      "text": "וְנִגַּשׂ הָעָם אִישׁ בְּאִישׁ וְאִישׁ בְּרֵעֵהוּ יִרְהֲבוּ הַנַּעַר בַּזָּקֵן וְהַנִּקְלֶה בַּנִּכְבָּֽד Lematy (Strong): 5065, 5971, 376, 376, 376, 7453, 7292, 5288, 2205, 7034, 3513."
+      "text": "וְנִגַּ֣שׂ הָעָ֔ם אִ֥ישׁ בְּאִ֖ישׁ וְאִ֣ישׁ בְּרֵעֵ֑הוּ יִרְהֲב֗וּ הַנַּ֨עַר֙ בַּזָּקֵ֔ן וְהַנִּקְלֶ֖ה בַּנִּכְבָּֽד ׃ Lematy: וְנִגַּ֣שׂ (c/5065); הָעָ֔ם (d/5971 a); אִ֥ישׁ (376); בְּאִ֖ישׁ (b/376); וְאִ֣ישׁ (c/376); בְּרֵעֵ֑הוּ (b/7453); יִרְהֲב֗וּ (7292); הַנַּ֨עַר֙ (d/5288); בַּזָּקֵ֔ן (b/2205); וְהַנִּקְלֶ֖ה (c/d/7034); בַּנִּכְבָּֽד (b/3513)."
     },
     {
       "id": "orig.ISA.3.6",
       "verseNumber": 6,
-      "text": "כִּֽי יִתְפֹּשׂ אִישׁ בְּאָחִיו בֵּית אָבִיו שִׂמְלָה לְכָה קָצִין תִּֽהְיֶה לָּנוּ וְהַמַּכְשֵׁלָה הַזֹּאת תַּחַת יָדֶֽךָ Lematy (Strong): 3588, 8610, 376, 251, 1004, 1, 8071, 7101, 1961, 4384, 2063, 8478, 3027."
+      "text": "כִּֽי־יִתְפֹּ֨שׂ אִ֤ישׁ בְּאָחִיו֙ בֵּ֣ית אָבִ֔יו שִׂמְלָ֣ה לְכָ֔ה קָצִ֖ין תִּֽהְיֶה־לָּ֑נוּ וְהַמַּכְשֵׁלָ֥ה הַזֹּ֖את תַּ֥חַת יָדֶֽךָ ׃ Lematy: כִּֽי (3588 a); יִתְפֹּ֨שׂ (8610); אִ֤ישׁ (376); בְּאָחִיו֙ (b/251); בֵּ֣ית (1004 b); אָבִ֔יו (1); שִׂמְלָ֣ה (8071); לְכָ֔ה (l); קָצִ֖ין (7101); תִּֽהְיֶה (1961); לָּ֑נוּ (l); וְהַמַּכְשֵׁלָ֥ה (c/d/4384); הַזֹּ֖את (d/2063); תַּ֥חַת (8478); יָדֶֽךָ (3027)."
     },
     {
       "id": "orig.ISA.3.7",
       "verseNumber": 7,
-      "text": "יִשָּׂא בַיּוֹם הַהוּא לֵאמֹר לֹא אֶהְיֶה חֹבֵשׁ וּבְבֵיתִי אֵין לֶחֶם וְאֵין שִׂמְלָה לֹא תְשִׂימֻנִי קְצִין עָֽם Lematy (Strong): 5375, 3117, 1931, 559, 3808, 1961, 2280, 1004, 369, 3899, 369, 8071, 3808, 7760, 7101, 5971."
+      "text": "יִשָּׂא֩ בַיּ֨וֹם הַה֤וּא ׀ לֵאמֹר֙ לֹא־אֶהְיֶ֣ה חֹבֵ֔שׁ וּבְבֵיתִ֕י אֵ֥ין לֶ֖חֶם וְאֵ֣ין שִׂמְלָ֑ה לֹ֥א תְשִׂימֻ֖נִי קְצִ֥ין עָֽם ׃ Lematy: יִשָּׂא֩ (5375); בַיּ֨וֹם (b/3117); הַה֤וּא (d/1931); לֵאמֹר֙ (l/559); לֹא (3808); אֶהְיֶ֣ה (1961); חֹבֵ֔שׁ (2280); וּבְבֵיתִ֕י (c/b/1004 b); אֵ֥ין (369); לֶ֖חֶם (3899); וְאֵ֣ין (c/369); שִׂמְלָ֑ה (8071); לֹ֥א (3808); תְשִׂימֻ֖נִי (7760 a); קְצִ֥ין (7101); עָֽם (5971 a)."
     },
     {
       "id": "orig.ISA.3.8",
       "verseNumber": 8,
-      "text": "כִּי כָשְׁלָה יְרוּשָׁלִַם וִיהוּדָה נָפָל כִּֽי לְשׁוֹנָם וּמַֽעַלְלֵיהֶם אֶל יְהוָה לַמְרוֹת עֵנֵי כְבוֹדֽוֹ Lematy (Strong): 3588, 3782, 3389, 3063, 5307, 3588, 3956, 4611, 413, 3068, 4784, 5869, 3519."
+      "text": "כִּ֤י כָשְׁלָה֙ יְר֣וּשָׁלִַ֔ם וִיהוּדָ֖ה נָפָ֑ל כִּֽי־לְשׁוֹנָ֤ם וּמַֽעַלְלֵיהֶם֙ אֶל־יְהוָ֔ה לַמְר֖וֹת עֵנֵ֥י כְבוֹדֽוֹ ׃ Lematy: כִּ֤י (3588 a); כָשְׁלָה֙ (3782); יְר֣וּשָׁלִַ֔ם (3389); וִיהוּדָ֖ה (c/3063); נָפָ֑ל (5307); כִּֽי (3588 a); לְשׁוֹנָ֤ם (3956); וּמַֽעַלְלֵיהֶם֙ (c/4611); אֶל (413); יְהוָ֔ה (3068); לַמְר֖וֹת (l/4784); עֵנֵ֥י (5869 a); כְבוֹדֽוֹ (3519)."
     },
     {
       "id": "orig.ISA.3.9",
       "verseNumber": 9,
-      "text": "הַכָּרַת פְּנֵיהֶם עָנְתָה בָּם וְחַטָּאתָם כִּסְדֹם הִגִּידוּ לֹא כִחֵדוּ אוֹי לְנַפְשָׁם כִּֽי גָמְלוּ לָהֶם רָעָֽה Lematy (Strong): 1971, 6440, 6030, 2403, 5467, 5046, 3808, 3582, 188, 5315, 3588, 1580, 7451."
+      "text": "הַכָּרַ֤ת פְּנֵיהֶם֙ עָ֣נְתָה בָּ֔ם וְחַטָּאתָ֛ם כִּסְדֹ֥ם הִגִּ֖ידוּ לֹ֣א כִחֵ֑דוּ א֣וֹי לְנַפְשָׁ֔ם כִּֽי־גָמְל֥וּ לָהֶ֖ם רָעָֽה ׃ Lematy: הַכָּרַ֤ת (1971); פְּנֵיהֶם֙ (6440); עָ֣נְתָה (6030 b); בָּ֔ם (b); וְחַטָּאתָ֛ם (c/2403 b); כִּסְדֹ֥ם (k/5467); הִגִּ֖ידוּ (5046); לֹ֣א (3808); כִחֵ֑דוּ (3582); א֣וֹי (188); לְנַפְשָׁ֔ם (l/5315); כִּֽי (3588 a); גָמְל֥וּ (1580); לָהֶ֖ם (l); רָעָֽה (7451 c)."
     },
     {
       "id": "orig.ISA.3.10",
       "verseNumber": 10,
-      "text": "אִמְרוּ צַדִּיק כִּי טוֹב כִּֽי פְרִי מַעַלְלֵיהֶם יֹאכֵֽלוּ Lematy (Strong): 559, 6662, 3588, 2896, 3588, 6529, 4611, 398."
+      "text": "אִמְר֥וּ צַדִּ֖יק כִּי־ט֑וֹב כִּֽי־פְרִ֥י מַעַלְלֵיהֶ֖ם יֹאכֵֽלוּ ׃ Lematy: אִמְר֥וּ (559); צַדִּ֖יק (6662); כִּי (3588 a); ט֑וֹב (2896 a); כִּֽי (3588 a); פְרִ֥י (6529); מַעַלְלֵיהֶ֖ם (4611); יֹאכֵֽלוּ (398)."
     },
     {
       "id": "orig.ISA.3.11",
       "verseNumber": 11,
-      "text": "אוֹי לְרָשָׁע רָע כִּֽי גְמוּל יָדָיו יֵעָשֶׂה לּֽוֹ Lematy (Strong): 188, 7563, 7451, 3588, 1576, 3027, 6213."
+      "text": "א֖וֹי לְרָשָׁ֣ע רָ֑ע כִּֽי־גְמ֥וּל יָדָ֖יו יֵעָ֥שֶׂה לּֽוֹ ׃ Lematy: א֖וֹי (188); לְרָשָׁ֣ע (l/7563); רָ֑ע (7451 a); כִּֽי (3588 a); גְמ֥וּל (1576); יָדָ֖יו (3027); יֵעָ֥שֶׂה (6213 a); לּֽוֹ (l)."
     },
     {
       "id": "orig.ISA.3.12",
       "verseNumber": 12,
-      "text": "עַמִּי נֹגְשָׂיו מְעוֹלֵל וְנָשִׁים מָשְׁלוּ בוֹ עַמִּי מְאַשְּׁרֶיךָ מַתְעִים וְדֶרֶךְ אֹֽרְחֹתֶיךָ בִּלֵּֽעוּ Lematy (Strong): 5971, 5065, 5953, 802, 4910, 5971, 833, 8582, 1870, 734, 1104."
+      "text": "עַמִּי֙ נֹגְשָׂ֣יו מְעוֹלֵ֔ל וְנָשִׁ֖ים מָ֣שְׁלוּ ב֑וֹ עַמִּי֙ מְאַשְּׁרֶ֣יךָ מַתְעִ֔ים וְדֶ֥רֶךְ אֹֽרְחֹתֶ֖יךָ בִּלֵּֽעוּ ׃ ס Lematy: עַמִּי֙ (5971 a); נֹגְשָׂ֣יו (5065); מְעוֹלֵ֔ל (5953 c); וְנָשִׁ֖ים (c/802); מָ֣שְׁלוּ (4910); ב֑וֹ (b); עַמִּי֙ (5971 a); מְאַשְּׁרֶ֣יךָ (833); מַתְעִ֔ים (8582); וְדֶ֥רֶךְ (c/1870); אֹֽרְחֹתֶ֖יךָ (734); בִּלֵּֽעוּ (1104)."
     },
     {
       "id": "orig.ISA.3.13",
       "verseNumber": 13,
-      "text": "נִצָּב לָרִיב יְהוָה וְעֹמֵד לָדִין עַמִּֽים Lematy (Strong): 5324, 7378, 3068, 5975, 1777, 5971."
+      "text": "נִצָּ֥ב לָרִ֖יב יְהוָ֑ה וְעֹמֵ֖ד לָדִ֥ין עַמִּֽים ׃ Lematy: נִצָּ֥ב (5324); לָרִ֖יב (l/7378); יְהוָ֑ה (3068); וְעֹמֵ֖ד (c/5975); לָדִ֥ין (l/1777); עַמִּֽים (5971 a)."
     },
     {
       "id": "orig.ISA.3.14",
       "verseNumber": 14,
-      "text": "יְהוָה בְּמִשְׁפָּט יָבוֹא עִם זִקְנֵי עַמּוֹ וְשָׂרָיו וְאַתֶּם בִּֽעַרְתֶּם הַכֶּרֶם גְּזֵלַת הֶֽעָנִי בְּבָתֵּיכֶֽם Lematy (Strong): 3068, 4941, 935, 5973, 2205, 5971, 8269, 859, 1197, 3754, 1500, 6041, 1004."
+      "text": "יְהוָה֙ בְּמִשְׁפָּ֣ט יָב֔וֹא עִם־זִקְנֵ֥י עַמּ֖וֹ וְשָׂרָ֑יו וְאַתֶּם֙ בִּֽעַרְתֶּ֣ם הַכֶּ֔רֶם גְּזֵלַ֥ת הֶֽעָנִ֖י בְּבָתֵּיכֶֽם ׃ Lematy: יְהוָה֙ (3068); בְּמִשְׁפָּ֣ט (b/4941); יָב֔וֹא (935); עִם (5973 a); זִקְנֵ֥י (2205); עַמּ֖וֹ (5971 a); וְשָׂרָ֑יו (c/8269); וְאַתֶּם֙ (c/859 d); בִּֽעַרְתֶּ֣ם (1197 a); הַכֶּ֔רֶם (d/3754); גְּזֵלַ֥ת (1500); הֶֽעָנִ֖י (d/6041); בְּבָתֵּיכֶֽם (b/1004 b)."
     },
     {
       "id": "orig.ISA.3.15",
       "verseNumber": 15,
-      "text": "מלכם מַה לָּכֶם תְּדַכְּאוּ עַמִּי וּפְנֵי עֲנִיִּים תִּטְחָנוּ נְאֻם אֲדֹנָי יְהוִה צְבָאֽוֹת Lematy (Strong): 4100, 1792, 5971, 6440, 6041, 2912, 5002, 136, 3069, 6635."
+      "text": "מלכם תְּדַכְּא֣וּ עַמִּ֔י וּפְנֵ֥י עֲנִיִּ֖ים תִּטְחָ֑נוּ נְאֻם־אֲדֹנָ֥י יְהוִ֖ה צְבָאֽוֹת ׃ ס [ketiw: מלכם; qere: מַה־לָּכֶם֙] Lematy: מלכם (m/l); תְּדַכְּא֣וּ (1792); עַמִּ֔י (5971 a); וּפְנֵ֥י (c/6440); עֲנִיִּ֖ים (6041); תִּטְחָ֑נוּ (2912); נְאֻם (5002); אֲדֹנָ֥י (136); יְהוִ֖ה (3069); צְבָאֽוֹת (6635 b). Qere: מַה (4100); לָּכֶם֙ (l)."
     },
     {
       "id": "orig.ISA.3.16",
       "verseNumber": 16,
-      "text": "וַיֹּאמֶר יְהוָה יַעַן כִּי גָֽבְהוּ בְּנוֹת צִיּוֹן וַתֵּלַכְנָה נטוות נְטוּיוֹת גָּרוֹן וּֽמְשַׂקְּרוֹת עֵינָיִם הָלוֹךְ וְטָפֹף תֵּלַכְנָה וּבְרַגְלֵיהֶם תְּעַכַּֽסְנָה Lematy (Strong): 559, 3068, 3282, 3588, 1361, 1323, 6726, 3212, 5186, 5186, 1627, 8265, 5869, 1980, 2952, 3212, 7272, 5913."
+      "text": "וַיֹּ֣אמֶר יְהוָ֗ה יַ֚עַן כִּ֤י גָֽבְהוּ֙ בְּנ֣וֹת צִיּ֔וֹן וַתֵּלַ֨כְנָה֙ נטוות גָּר֔וֹן וּֽמְשַׂקְּר֖וֹת עֵינָ֑יִם הָל֤וֹךְ וְטָפֹף֙ תֵּלַ֔כְנָה וּבְרַגְלֵיהֶ֖ם תְּעַכַּֽסְנָה ׃ [ketiw: נטוות; qere: נְטוּי֣וֹת] Lematy: וַיֹּ֣אמֶר (c/559); יְהוָ֗ה (3068); יַ֚עַן (3282); כִּ֤י (3588 a); גָֽבְהוּ֙ (1361); בְּנ֣וֹת (1323); צִיּ֔וֹן (6726); וַתֵּלַ֨כְנָה֙ (c/3212); נטוות (5186); גָּר֔וֹן (1627); וּֽמְשַׂקְּר֖וֹת (c/8265); עֵינָ֑יִם (5869 a); הָל֤וֹךְ (1980); וְטָפֹף֙ (c/2952); תֵּלַ֔כְנָה (3212); וּבְרַגְלֵיהֶ֖ם (c/b/7272); תְּעַכַּֽסְנָה (5913). Qere: נְטוּי֣וֹת (5186)."
     },
     {
       "id": "orig.ISA.3.17",
       "verseNumber": 17,
-      "text": "וְשִׂפַּח אֲדֹנָי קָדְקֹד בְּנוֹת צִיּוֹן וַיהוָה פָּתְהֵן יְעָרֶֽה Lematy (Strong): 5596, 136, 6936, 1323, 6726, 3068, 6596, 6168."
+      "text": "וְשִׂפַּ֣ח אֲדֹנָ֔י קָדְקֹ֖ד בְּנ֣וֹת צִיּ֑וֹן וַיהוָ֖ה פָּתְהֵ֥ן יְעָרֶֽה ׃ ס Lematy: וְשִׂפַּ֣ח (c/5596 b); אֲדֹנָ֔י (136); קָדְקֹ֖ד (6936); בְּנ֣וֹת (1323); צִיּ֑וֹן (6726); וַיהוָ֖ה (c/3068); פָּתְהֵ֥ן (6596); יְעָרֶֽה (6168)."
     },
     {
       "id": "orig.ISA.3.18",
       "verseNumber": 18,
-      "text": "בַּיּוֹם הַהוּא יָסִיר אֲדֹנָי אֵת תִּפְאֶרֶת הָעֲכָסִים וְהַשְּׁבִיסִים וְהַשַּׂהֲרֹנִֽים Lematy (Strong): 3117, 1931, 5493, 136, 853, 8597, 5914, 7636, 7720."
+      "text": "בַּיּ֨וֹם הַה֜וּא יָסִ֣יר אֲדֹנָ֗י אֵ֣ת תִּפְאֶ֧רֶת הָעֲכָסִ֛ים וְהַשְּׁבִיסִ֖ים וְהַשַּׂהֲרֹנִֽים ׃ Lematy: בַּיּ֨וֹם (b/3117); הַה֜וּא (d/1931); יָסִ֣יר (5493); אֲדֹנָ֗י (136); אֵ֣ת (853); תִּפְאֶ֧רֶת (8597); הָעֲכָסִ֛ים (d/5914); וְהַשְּׁבִיסִ֖ים (c/d/7636); וְהַשַּׂהֲרֹנִֽים (c/d/7720)."
     },
     {
       "id": "orig.ISA.3.19",
       "verseNumber": 19,
-      "text": "הַנְּטִיפוֹת וְהַשֵּׁירוֹת וְהָֽרְעָלֽוֹת Lematy (Strong): 5188, 8285, 7479."
+      "text": "הַנְּטִיפ֥וֹת וְהַשֵּׁיר֖וֹת וְהָֽרְעָלֽוֹת ׃ Lematy: הַנְּטִיפ֥וֹת (d/5188); וְהַשֵּׁיר֖וֹת (c/d/8285); וְהָֽרְעָלֽוֹת (c/d/7479)."
     },
     {
       "id": "orig.ISA.3.20",
       "verseNumber": 20,
-      "text": "הַפְּאֵרִים וְהַצְּעָדוֹת וְהַקִּשֻּׁרִים וּבָתֵּי הַנֶּפֶשׁ וְהַלְּחָשִֽׁים Lematy (Strong): 6287, 6807, 7196, 1004, 5315, 3908."
+      "text": "הַפְּאֵרִ֤ים וְהַצְּעָדוֹת֙ וְהַקִּשֻּׁרִ֔ים וּבָתֵּ֥י הַנֶּ֖פֶשׁ וְהַלְּחָשִֽׁים ׃ Lematy: הַפְּאֵרִ֤ים (d/6287); וְהַצְּעָדוֹת֙ (c/d/6807 b); וְהַקִּשֻּׁרִ֔ים (c/d/7196); וּבָתֵּ֥י (c/1004 b); הַנֶּ֖פֶשׁ (d/5315); וְהַלְּחָשִֽׁים (c/d/3908)."
     },
     {
       "id": "orig.ISA.3.21",
       "verseNumber": 21,
-      "text": "הַטַּבָּעוֹת וְנִזְמֵי הָאָֽף Lematy (Strong): 2885, 5141, 639."
+      "text": "הַטַּבָּע֖וֹת וְנִזְמֵ֥י הָאָֽף ׃ Lematy: הַטַּבָּע֖וֹת (d/2885); וְנִזְמֵ֥י (c/5141); הָאָֽף (d/639)."
     },
     {
       "id": "orig.ISA.3.22",
       "verseNumber": 22,
-      "text": "הַמַּֽחֲלָצוֹת וְהַמַּעֲטָפוֹת וְהַמִּטְפָּחוֹת וְהָחֲרִיטִֽים Lematy (Strong): 4254, 4595, 4304, 2754."
+      "text": "הַמַּֽחֲלָצוֹת֙ וְהַמַּ֣עֲטָפ֔וֹת וְהַמִּטְפָּח֖וֹת וְהָחֲרִיטִֽים ׃ Lematy: הַמַּֽחֲלָצוֹת֙ (d/4254); וְהַמַּ֣עֲטָפ֔וֹת (c/d/4595); וְהַמִּטְפָּח֖וֹת (c/d/4304); וְהָחֲרִיטִֽים (c/d/2754)."
     },
     {
       "id": "orig.ISA.3.23",
       "verseNumber": 23,
-      "text": "וְהַגִּלְיֹנִים וְהַסְּדִינִים וְהַצְּנִיפוֹת וְהָרְדִידִֽים Lematy (Strong): 1549, 5466, 6797, 7289."
+      "text": "וְהַגִּלְיֹנִים֙ וְהַסְּדִינִ֔ים וְהַצְּנִיפ֖וֹת וְהָרְדִידִֽים ׃ Lematy: וְהַגִּלְיֹנִים֙ (c/d/1549); וְהַסְּדִינִ֔ים (c/d/5466); וְהַצְּנִיפ֖וֹת (c/d/6797); וְהָרְדִידִֽים (c/d/7289)."
     },
     {
       "id": "orig.ISA.3.24",
       "verseNumber": 24,
-      "text": "וְהָיָה תַחַת בֹּשֶׂם מַק יִֽהְיֶה וְתַחַת חֲגוֹרָה נִקְפָּה וְתַחַת מַעֲשֶׂה מִקְשֶׁה קָרְחָה וְתַחַת פְּתִיגִיל מַחֲגֹרֶת שָׂק כִּי תַחַת יֹֽפִי Lematy (Strong): 1961, 8478, 1314, 4716, 1961, 8478, 2290, 5364, 8478, 4639, 4748, 7144, 8478, 6614, 4228, 8242, 3587, 8478, 3308."
+      "text": "וְהָיָה֩ תַ֨חַת בֹּ֜שֶׂם מַ֣ק יִֽהְיֶ֗ה וְתַ֨חַת חֲגוֹרָ֤ה נִקְפָּה֙ וְתַ֨חַת מַעֲשֶׂ֤ה מִקְשֶׁה֙ קָרְחָ֔ה וְתַ֥חַת פְּתִיגִ֖יל מַחֲגֹ֣רֶת שָׂ֑ק כִּי־תַ֖חַת יֹֽפִי ׃ Lematy: וְהָיָה֩ (c/1961); תַ֨חַת (8478); בֹּ֜שֶׂם (1314); מַ֣ק (4716); יִֽהְיֶ֗ה (1961); וְתַ֨חַת (c/8478); חֲגוֹרָ֤ה (2290 b); נִקְפָּה֙ (5364); וְתַ֨חַת (c/8478); מַעֲשֶׂ֤ה (4639); מִקְשֶׁה֙ (4748); קָרְחָ֔ה (7144); וְתַ֥חַת (c/8478); פְּתִיגִ֖יל (6614); מַחֲגֹ֣רֶת (4228); שָׂ֑ק (8242); כִּי (3587); תַ֖חַת (8478); יֹֽפִי (3308)."
     },
     {
       "id": "orig.ISA.3.25",
       "verseNumber": 25,
-      "text": "מְתַיִךְ בַּחֶרֶב יִפֹּלוּ וּגְבוּרָתֵךְ בַּמִּלְחָמָֽה Lematy (Strong): 4962, 2719, 5307, 1369, 4421."
+      "text": "מְתַ֖יִךְ בַּחֶ֣רֶב יִפֹּ֑לוּ וּגְבוּרָתֵ֖ךְ בַּמִּלְחָמָֽה ׃ Lematy: מְתַ֖יִךְ (4962); בַּחֶ֣רֶב (b/2719); יִפֹּ֑לוּ (5307); וּגְבוּרָתֵ֖ךְ (c/1369); בַּמִּלְחָמָֽה (b/4421)."
     },
     {
       "id": "orig.ISA.3.26",
       "verseNumber": 26,
-      "text": "וְאָנוּ וְאָבְלוּ פְּתָחֶיהָ וְנִקָּתָה לָאָרֶץ תֵּשֵֽׁב Lematy (Strong): 578, 56, 6607, 5352, 776, 3427."
+      "text": "וְאָנ֥וּ וְאָבְל֖וּ פְּתָחֶ֑יהָ וְנִקָּ֖תָה לָאָ֥רֶץ תֵּשֵֽׁב ׃ Lematy: וְאָנ֥וּ (c/578); וְאָבְל֖וּ (c/56); פְּתָחֶ֑יהָ (6607); וְנִקָּ֖תָה (c/5352); לָאָ֥רֶץ (l/776); תֵּשֵֽׁב (3427)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.3.1",
+      "id": "study.ISA.3",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: zapowiedź rozpadu porządku społecznego i sąd nad przywódcami; lista ozdób córek Syjonu jest katalogiem pychy, która zostanie zdjęta. Łuk rozdziału: podpora chleba i wody usunięta → bohaterowie, sędziowie i prorocy usunięci → chłopcy książętami → brat z płaszczem władcą ruiny → grzech jak Sodoma → sprawiedliwemu dobrze, bezbożnemu biada → PAN sądzi starszych za winnicę i łup ubogiego → córki Syjonu wyniosłe → ozdoby zdjęte → zamiast wonności smród → bramy jęczą. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. Winnica i ubogi: zarzut wobec starszych nie jest ogólny — spustoszyli winnicę, a łup ubogiego leży w ich domach. Sąd ma konkretny dowód rzeczowy. Katalog ozdób zachowano w całości, bez skracania: nagromadzenie nazw jest częścią oskarżenia o wyniosłość. Sprawiedliwy i bezbożny — dwa krótkie wyroki w środku rozdziału porządkują cały sąd: owoc uczynków wraca do sprawcy. Karty decyzji מַשְׁעֵן וּמַשְׁעֵנָה (werset pierwszy). A) „podporę i laskę” (rekomenduję; gra słów oryginału, formy męska i żeńska tego samego rdzenia) czy B) samo „wszelką podporę” (krócej, traci grę słów)? Status: YELLOW. חֹבֵשׁ (werset siódmy). A) „Nie będę lekarzem” (rekomenduję; dosłownie opatrujący rany, w kontekście ruiny ludu) czy B) „Nie będę władcą” (powtarza następne zdanie, słabiej wobec rdzenia)? Status: YELLOW. Katalog ozdób (wersety osiemnasty–dwudziesty trzeci). A) nazwy opisowe w polszczyźnie (rekomenduję; czytelne, bez udawania pewności archeologicznej co do każdego przedmiotu) czy B) transkrypcje hebrajskie z objaśnieniami? Status: YELLOW. פָּתְהֵן (werset siedemnasty). A) „odkryje ich wstyd” (rekomenduję; eufemizm oryginału zachowany jako eufemizm) czy B) dosłowne nazwanie części ciała (ostrzejsze niż ton oryginału)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 26; wersety Przekładu: 26; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: usunięcie podpory chleba i wody oraz mocarzy, sędziów, proroków i dostojników, chłopcy za książąt, ucisk bliźniego przez bliźniego, wódz ruiny i odmowa opatrywania ran, zachwiana Jerozolima i upadły Juda, grzech jak Sodoma, owoc sprawiedliwego i zapłata bezbożnego, przewodnicy zwodzący lud, PAN stojący do sporu, sąd ze starszymi i książętami nad spustoszoną winnicą i łupem z ubogiego, miażdżenie ludu, wyniosłe córki Syjonu, świerzb i odsłonięty srom, usunięcie ozdób i szat, zamiany zamiast wonności, pasa, fryzury i piękna, mężowie padający od miecza oraz jęczące bramy ogołoconego miasta.\n- כי הנה האדון יהוה צבאות מסיר מירושלם ומיהודה משען ומשענה כל משען־לחם וכל משען־מים ׃ (werset pierwszy) oddano „Bo oto Pan, PAN Zastępów, usuwa z Jerozolimy i z Judy podporę i podporę: wszelką podporę chleba i wszelką podporę wody;” — הָאָדוֹן יְהוָה צְבָאוֹת „Pan, PAN Zastępów”; מֵסִיר imiesłów hifilu „usuwa”; gra słów מַשְׁעֵן וּמַשְׁעֵנָה „podporę i podporę” oraz מִשְׁעַן־לֶחֶם i מִשְׁעַן־מָיִם.\n- גבור ואיש מלחמה שופט ונביא וקסם וזקן ׃ (werset drugi) oddano „mocarza i męża wojny, sędziego i proroka, wróżbitę i starca;” — Szereg usuwanych: גִּבּוֹר, אִישׁ מִלְחָמָה, שׁוֹפֵט, נָבִיא, קֹסֵם, זָקֵן.\n- שר־חמשים ונשוא פנים ויועץ וחכם חרשים ונבון לחש ׃ (werset trzeci) oddano „dowódcę pięćdziesięciu i dostojnika, doradcę i biegłego rzemieślnika i znawcę zaklęć.” — שַׂר־חֲמִשִּׁים „dowódca pięćdziesięciu” — liczbę zapisano słownie; נְשׂוּא פָנִים „dostojnik”, dosłownie „podniesiony co do twarzy”; חֲכַם חֲרָשִׁים „biegły rzemieślnik”, נְבוֹן לָחַשׁ „znawca zaklęć, szeptów”.\n- ונתתי נערים שריהם ותעלולים ימשלו־בם ׃ (werset czwarty) oddano „Dam im chłopców za książąt, a swawolnicy będą nad nimi panować.” — נְעָרִים „chłopcy, młodzieńcy” jako książęta; תַּעֲלוּלִים trudne — osobna karta.\n- ונגש העם איש באיש ואיש ברעהו ירהבו הנער בזקן והנקלה בנכבד ׃ (werset piąty) oddano „Lud będzie uciskany, człowiek przez człowieka, człowiek przez bliźniego swego; chłopiec będzie się wynosił nad starca, a nikczemny nad dostojnego.” — וְנִגַּשׂ הָעָם „lud będzie uciskany”; יִרְהֲבוּ „będzie się wynosił, powstanie zuchwale”; הַנִּקְלֶה „nikczemny, wzgardzony” przeciw הַנִּכְבָּד „dostojny”.\n- כי־יתפש איש באחיו בית אביו שמלה לכה קצין תהיה־לנו והמכשלה הזאת תחת ידך ׃ (werset szósty) oddano „Gdy człowiek chwyci brata swego w domu ojca swego: „Masz szatę, bądź naszym wodzem, a ta ruina niech będzie pod ręką twoją”,” — יִתְפֹּשׂ „chwyci”; שִׂמְלָה לְכָה „masz szatę”; קָצִין „wódz”; הַמַּכְשֵׁלָה הַזֹּאת „ta ruina, to potknięcie” pod ręką wodza.\n- ישא ביום ההוא ׀ לאמר לא־אהיה חבש ובביתי אין לחם ואין שמלה לא תשימני קצין עם ׃ (werset siódmy) oddano „tego dnia podniesie głos i powie: „Nie będę opatrującym ran; w domu moim nie ma chleba ani szaty; nie ustanawiajcie mnie wodzem ludu”.” — יִשָּׂא בַיּוֹם הַהוּא „podniesie [głos] tego dnia” — słowo „głos” dopowiedziane; חֹבֵשׁ „opatrujący rany”; brak chleba i szaty w domu.\n- כי כשלה ירושלם ויהודה נפל כי־לשונם ומעלליהם אל־יהוה למרות עני כבודו ׃ (werset ósmy) oddano „Bo Jerozolima się zachwiała, a Juda upadł, ponieważ język ich i czyny ich są przeciw PANU, aby drażnić oczy chwały Jego.” — כָּשְׁלָה יְרוּשָׁלִַם „Jerozolima się zachwiała”; לַמְרוֹת עֵנֵי כְבוֹדוֹ — zapis עֵנֵי bez jod, sens „oczy chwały Jego” — osobna karta.\n- הכרת פניהם ענתה בם וחטאתם כסדם הגידו לא כחדו אוי לנפשם כי־גמלו להם רעה ׃ (werset dziewiąty) oddano „Wyraz twarzy ich świadczy przeciw nim, a grzech swój ogłaszają jak Sodoma, nie ukrywają; biada duszy ich, bo sami sprowadzili na siebie zło.” — הַכָּרַת פְּנֵיהֶם „wyraz, rozpoznanie twarzy ich” świadczy przeciw nim; grzech ogłaszany jak Sodoma, bez ukrywania; גָּמְלוּ לָהֶם רָעָה „sprowadzili na siebie zło”.\n- אמרו צדיק כי־טוב כי־פרי מעלליהם יאכלו ׃ (werset dziesiąty) oddano „Powiedzcie sprawiedliwemu, że dobrze mu będzie, bo owoc czynów swoich będą spożywać.” — אִמְרוּ צַדִּיק כִּי־טוֹב „powiedzcie sprawiedliwemu, że dobrze”; פְּרִי מַעַלְלֵיהֶם יֹאכֵלוּ w liczbie mnogiej przy sprawiedliwym w liczbie pojedynczej — zgodność zachowana jak w oryginale.\n- אוי לרשע רע כי־גמול ידיו יעשה לו ׃ (werset jedenasty) oddano „Biada bezbożnemu! Źle mu będzie, bo zapłata rąk jego będzie mu oddana.” — אוֹי לְרָשָׁע רָע „biada bezbożnemu, źle”; גְּמוּל יָדָיו יֵעָשֶׂה לּוֹ „zapłata rąk jego będzie mu oddana”.\n- עמי נגשיו מעולל ונשים משלו בו עמי מאשריך מתעים ודרך ארחתיך בלעו ׃ ס (werset dwunasty) oddano „Ludu mój, jego ciemięzcy są chłopcem, a kobiety panują nad nim. Ludu mój, przewodnicy twoi zwodzą cię i niszczą drogę ścieżek twoich.” — נֹגְשָׂיו מְעוֹלֵל „jego ciemięzcy są chłopcem” — liczba pojedyncza przy mnogim podmiocie; מְאַשְּׁרֶיךָ od rdzenia אשר, nie אַשְׁרֵי — osobna karta; po wersecie znak setuma.\n- נצב לריב יהוה ועמד לדין עמים ׃ (werset trzynasty) oddano „PAN stoi, aby się spierać, i stoi, aby sądzić ludy.” — נִצָּב לָרִיב יְהוָה „PAN stoi, aby się spierać”; וְעֹמֵד לָדִין עַמִּים „stoi, aby sądzić ludy”.\n- יהוה במשפט יבוא עם־זקני עמו ושריו ואתם בערתם הכרם גזלת העני בבתיכם ׃ (werset czternasty) oddano „PAN wejdzie na sąd ze starszymi ludu swego i książętami jego: „Wy spustoszyliście winnicę; łup z ubogiego jest w domach waszych”.” — בְּמִשְׁפָּט יָבוֹא „wejdzie na sąd”; בִּעַרְתֶּם הַכֶּרֶם „spustoszyliście winnicę”; גְּזֵלַת הֶעָנִי „łup z ubogiego” w domach starszych i książąt.\n- מלכם תדכאו עמי ופני עניים תטחנו נאם־אדני יהוה צבאות ׃ ס (werset piętnasty) oddano „„Co wam do tego, że miażdżycie lud mój i mielicie twarze ubogich?” — wyrocznia Pana, PANA Zastępów.” — Ketiw מלכם, qere מַה־לָּכֶם „co wam do tego” — Przekład idzie za qere, osobna karta; תְּדַכְּאוּ „miażdżycie”, תִּטְחָנוּ „mielicie”; נְאֻם אֲדֹנָי יְהוִה צְבָאוֹת z zapisem יְהוִה (lemat 3069), oddanym PAN; po wersecie znak setuma.\n- ויאמר יהוה יען כי גבהו בנות ציון ותלכנה נטוות גרון ומשקרות עינים הלוך וטפף תלכנה וברגליהם תעכסנה ׃ (werset szesnasty) oddano „PAN powiedział: „Ponieważ córki Syjonu się wyniosły i chodzą z wyciągniętą szyją, rzucając oczami, idąc drobnymi krokami i brzęcząc ozdobami u nóg,” — גָּבְהוּ בְּנוֹת צִיּוֹן „córki Syjonu się wyniosły”; ketiw נטוות, qere נְטוּיוֹת גָּרוֹן „z wyciągniętą szyją” — Przekład idzie za qere, osobna karta; מְשַׂקְּרוֹת עֵינָיִם „rzucając oczami”, הָלוֹךְ וְטָפֹף „idąc drobnymi krokami”, תְּעַכַּסְנָה „brzęcząc ozdobami u nóg”.\n- ושפח אדני קדקד בנות ציון ויהוה פתהן יערה ׃ ס (werset siedemnasty) oddano „Pan dotknie świerzbem ciemię córek Syjonu, a PAN odsłoni ich srom”.” — וְשִׂפַּח אֲדֹנָי קָדְקֹד „Pan dotknie świerzbem ciemię”; וַיהוָה פָּתְהֵן יְעָרֶה „PAN odsłoni ich srom” — wiernie i godnie, bez cenzury i bez dopisywania; po wersecie znak setuma.\n- ביום ההוא יסיר אדני את תפארת העכסים והשביסים והשהרנים ׃ (werset osiemnasty) oddano „W dniu owym Pan usunie ozdobę: brzęczące ozdoby u nóg, opaski na głowę i półksiężyce,” — בַּיּוֹם הַהוּא יָסִיר אֲדֹנָי „w dniu owym Pan usunie”; תִּפְאֶרֶת הָעֲכָסִים „ozdobę brzęczących ozdób u nóg”, הַשְּׁבִיסִים, הַשַּׂהֲרֹנִים „półksiężyce”; nazwy ozdób w wersetach od osiemnastego do dwudziestego trzeciego częściowo niepewne — osobna karta zbiorcza.\n- הנטיפות והשירות והרעלות ׃ (werset dziewiętnasty) oddano „kolczyki wiszące, bransolety i welony,” — הַנְּטִיפוֹת „kolczyki wiszące”, הַשֵּׁירוֹת „bransolety”, הָרְעָלוֹת „welony”.\n- הפארים והצעדות והקשרים ובתי הנפש והלחשים ׃ (werset dwudziesty) oddano „zawoje, łańcuszki na nogi, przepaski, flakoniki perfum i amulety,” — הַפְּאֵרִים „zawoje”, הַצְּעָדוֹת „łańcuszki na nogi”, הַקִּשֻּׁרִים „przepaski”, בָּתֵּי הַנֶּפֶשׁ „flakoniki perfum”, dosłownie „domki duszy, wonności”, הַלְּחָשִׁים „amulety”.\n- הטבעות ונזמי האף ׃ (werset dwudziesty pierwszy) oddano „pierścienie i kolczyki do nosa,” — הַטַּבָּעוֹת „pierścienie”, נִזְמֵי הָאָף „kolczyki do nosa”.\n- המחלצות והמעטפות והמטפחות והחריטים ׃ (werset dwudziesty drugi) oddano „szaty uroczyste, okrycia, chusty i torebki,” — הַמַּחֲלָצוֹת „szaty uroczyste”, הַמַּעֲטָפוֹת „okrycia”, הַמִּטְפָּחוֹת „chusty”, הָחֲרִיטִים „torebki”.\n- והגלינים והסדינים והצניפות והרדידים ׃ (werset dwudziesty trzeci) oddano „zwierciadła, cienkie szaty, turbany i narzutki.” — הַגִּלְיֹנִים „zwierciadła”, הַסְּדִינִים „cienkie szaty”, הַצְּנִיפוֹת „turbany”, הָרְדִידִים „narzutki”.\n- והיה תחת בשם מק יהיה ותחת חגורה נקפה ותחת מעשה מקשה קרחה ותחת פתיגיל מחגרת שק כי־תחת יפי ׃ (werset dwudziesty czwarty) oddano „Zamiast wonności będzie zgnilizna, zamiast pasa — powróz, zamiast kunsztownej fryzury — łysina, zamiast bogatej szaty — przepaska z wora, piętno zamiast piękna.” — Szereg zamian תַּחַת „zamiast”: בֹּשֶׂם–מַק, חֲגוֹרָה–נִקְפָּה, מַעֲשֶׂה מִקְשֶׁה–קָרְחָה, פְּתִיגִיל–מַחֲגֹרֶת שָׂק; zakończenie כִּי תַחַת יֹפִי trudne — osobna karta.\n- מתיך בחרב יפלו וגבורתך במלחמה ׃ (werset dwudziesty piąty) oddano „Mężowie twoi padną od miecza, a moc twoja w wojnie.” — מְתַיִךְ „mężowie twoi” — zwrot do miasta w rodzaju żeńskim; וּגְבוּרָתֵךְ „moc twoja” w wojnie.\n- ואנו ואבלו פתחיה ונקתה לארץ תשב ׃ (werset dwudziesty szósty) oddano „Bramy jej będą jęczeć i lamentować, a ona, ogołocona, usiądzie na ziemi.” — וְאָנוּ וְאָבְלוּ פְּתָחֶיהָ „bramy jej będą jęczeć i lamentować”; וְנִקָּתָה „ogołocona, opróżniona” usiądzie na ziemi — osobna karta.\n- Szeregi rzeczownikowe bez czasowników w wersetach drugim i trzecim oraz od osiemnastego do dwudziestego trzeciego zależą od czasownika usuwania z wersetu pierwszego i osiemnastego; Przekład zachowuje szeregi i średniki.\n- Mowa przytoczona: wezwanie na wodza w wersecie szóstym, odmowa w wersecie siódmym, oskarżenie starszych i książąt w wersetach czternastym i piętnastym oraz słowo PANA o córkach Syjonu w wersetach szesnastym i siedemnastym.\n- Niezgodności liczby zachowane jak w oryginale: owoc czynów spożywany w liczbie mnogiej przy sprawiedliwym w liczbie pojedynczej w wersecie dziesiątym, ciemięzcy jak chłopiec w wersecie dwunastym.\n- Znaki podziału w pliku źródłowym: setuma po wersetach dwunastym, piętnastym i siedemnastym.\n- Imię JHWH występuje siedem razy, w tym raz w zapisie יְהוִה w wersecie piętnastym, i oddano je PAN; חֶסֶד nie występuje; אַשְׁרֵי nie występuje — מְאַשְּׁרֶיךָ w wersecie dwunastym to imiesłów od rdzenia אשר, nie אַשְׁרֵי. Zapisy ketiw/qere: werset piętnasty i szesnasty; Przekład idzie za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Bo oto Pan, PAN Zastępów, usuwa z Jero… (werset pierwszy)\nPropozycja: „Bo oto Pan, PAN Zastępów, usuwa z Jerozolimy i z Judy podporę i podporę: wszelką podporę chleba i wszelką podporę wody;” (rekomenduję). Alternatywa: „Bo oto Pan, PAN Zastępów, odbiera Jerozolimie i Judzie podporę i podporę: wszelką podporę chleba i wszelką podporę wody;”. Uzasadnienie: כי הנה האדון יהוה צבאות מסיר מירושלם ומיהודה משען ומשענה כל משען־לחם וכל משען־מים ׃ Status: YELLOW.\n\n### YELLOW 2 — mocarza i męża wojny, sędziego i proro… (werset drugi)\nPropozycja: „mocarza i męża wojny, sędziego i proroka, wróżbitę i starca;” (rekomenduję). Alternatywa: „bohatera i wojownika, sędziego i proroka, wróżbitę i starca;”. Uzasadnienie: גבור ואיש מלחמה שופט ונביא וקסם וזקן ׃ Status: YELLOW.\n\n### YELLOW 3 — dowódcę pięćdziesięciu i dostojnika, d… (werset trzeci)\nPropozycja: „dowódcę pięćdziesięciu i dostojnika, doradcę i biegłego rzemieślnika i znawcę zaklęć.” (rekomenduję). Alternatywa: „przełożonego nad pięćdziesięcioma i człowieka czcigodnego, doradcę i mistrza rzemiosła i znawcę szeptów.”. Uzasadnienie: שר־חמשים ונשוא פנים ויועץ וחכם חרשים ונבון לחש ׃ Status: YELLOW.\n\n### YELLOW 4 — Dam im chłopców za książąt, a swawolni… (werset czwarty)\nPropozycja: „Dam im chłopców za książąt, a swawolnicy będą nad nimi panować.” (rekomenduję). Alternatywa: „Dam im młodzieńców za książąt, a dziecięca swawola będzie nad nimi panować.”. Uzasadnienie: ונתתי נערים שריהם ותעלולים ימשלו־בם ׃ Status: YELLOW.\n\n### YELLOW 5 — Lud będzie uciskany, człowiek przez cz… (werset piąty)\nPropozycja: „Lud będzie uciskany, człowiek przez człowieka, człowiek przez bliźniego swego; chłopiec będzie się wynosił nad starca, a nikczemny nad dostojnego.” (rekomenduję). Alternatywa: „Lud będzie ciemiężony, człowiek przez człowieka i człowiek przez bliźniego swego; młodzieniec powstanie przeciw starcowi, a nikczemny przeciw dostojnemu.”. Uzasadnienie: ונגש העם איש באיש ואיש ברעהו ירהבו הנער בזקן והנקלה בנכבד ׃ Status: YELLOW.\n\n### YELLOW 6 — Gdy człowiek chwyci brata swego w domu… (werset szósty)\nPropozycja: „Gdy człowiek chwyci brata swego w domu ojca swego: „Masz szatę, bądź naszym wodzem, a ta ruina niech będzie pod ręką twoją”,” (rekomenduję). Alternatywa: „Gdy człowiek uchwyci brata swego w domu ojca swego: „Szatę masz, bądź wodzem naszym, a ruina ta pod ręką twoją”,”. Uzasadnienie: כי־יתפש איש באחיו בית אביו שמלה לכה קצין תהיה־לנו והמכשלה הזאת תחת ידך ׃ Status: YELLOW.\n\n### YELLOW 7 — tego dnia podniesie głos i powie: „Nie… (werset siódmy)\nPropozycja: „tego dnia podniesie głos i powie: „Nie będę opatrującym ran; w domu moim nie ma chleba ani szaty; nie ustanawiajcie mnie wodzem ludu”.” (rekomenduję). Alternatywa: „w dniu owym podniesie głos, mówiąc: „Nie będę lekarzem ran; w domu moim nie ma chleba ani szaty; nie czyńcie mnie wodzem ludu”.”. Uzasadnienie: ישא ביום ההוא ׀ לאמר לא־אהיה חבש ובביתי אין לחם ואין שמלה לא תשימני קצין עם ׃ Status: YELLOW.\n\n### YELLOW 8 — Bo Jerozolima się zachwiała, a Juda up… (werset ósmy)\nPropozycja: „Bo Jerozolima się zachwiała, a Juda upadł, ponieważ język ich i czyny ich są przeciw PANU, aby drażnić oczy chwały Jego.” (rekomenduję). Alternatywa: „Bo Jerozolima się zachwiała, a Juda upadł, ponieważ język ich i czyny ich przeciw PANU, aby się buntować przeciw oczom chwały Jego.”. Uzasadnienie: כי כשלה ירושלם ויהודה נפל כי־לשונם ומעלליהם אל־יהוה למרות עני כבודו ׃ Status: YELLOW.\n\n### YELLOW 9 — Wyraz twarzy ich świadczy przeciw nim… (werset dziewiąty)\nPropozycja: „Wyraz twarzy ich świadczy przeciw nim, a grzech swój ogłaszają jak Sodoma, nie ukrywają; biada duszy ich, bo sami sprowadzili na siebie zło.” (rekomenduję). Alternatywa: „Wzgląd twarzy ich świadczy przeciw nim, a grzech swój jak Sodoma ogłaszają, nie tają; biada duszy ich, bo zło sami na siebie sprowadzili.”. Uzasadnienie: הכרת פניהם ענתה בם וחטאתם כסדם הגידו לא כחדו אוי לנפשם כי־גמלו להם רעה ׃ Status: YELLOW.\n\n### YELLOW 10 — Powiedzcie sprawiedliwemu, że dobrze m… (werset dziesiąty)\nPropozycja: „Powiedzcie sprawiedliwemu, że dobrze mu będzie, bo owoc czynów swoich będą spożywać.” (rekomenduję). Alternatywa: „Powiedzcie sprawiedliwemu, że dobrze, bo owoc czynów swoich jeść będą.”. Uzasadnienie: אמרו צדיק כי־טוב כי־פרי מעלליהם יאכלו ׃ Status: YELLOW.\n\n### YELLOW 11 — Biada bezbożnemu! Źle mu będzie, bo za… (werset jedenasty)\nPropozycja: „Biada bezbożnemu! Źle mu będzie, bo zapłata rąk jego będzie mu oddana.” (rekomenduję). Alternatywa: „Biada bezbożnemu! Źle, bo zapłata rąk jego oddana mu będzie.”. Uzasadnienie: אוי לרשע רע כי־גמול ידיו יעשה לו ׃ Status: YELLOW.\n\n### YELLOW 12 — Ludu mój, jego ciemięzcy są chłopcem… (werset dwunasty)\nPropozycja: „Ludu mój, jego ciemięzcy są chłopcem, a kobiety panują nad nim. Ludu mój, przewodnicy twoi zwodzą cię i niszczą drogę ścieżek twoich.” (rekomenduję). Alternatywa: „Ludu mój, ciemięzcy jego dzieckiem są, a kobiety nad nim panują. Ludu mój, ci, którzy cię prowadzą, zwodzą cię i drogę ścieżek twoich niszczą.”. Uzasadnienie: עמי נגשיו מעולל ונשים משלו בו עמי מאשריך מתעים ודרך ארחתיך בלעו ׃ ס Status: YELLOW.\n\n### YELLOW 13 — PAN stoi, aby się spierać, i stoi, aby… (werset trzynasty)\nPropozycja: „PAN stoi, aby się spierać, i stoi, aby sądzić ludy.” (rekomenduję). Alternatywa: „PAN stoi do sporu i stoi, aby sądzić ludy.”. Uzasadnienie: נצב לריב יהוה ועמד לדין עמים ׃ Status: YELLOW.\n\n### YELLOW 14 — PAN wejdzie na sąd ze starszymi ludu s… (werset czternasty)\nPropozycja: „PAN wejdzie na sąd ze starszymi ludu swego i książętami jego: „Wy spustoszyliście winnicę; łup z ubogiego jest w domach waszych”.” (rekomenduję). Alternatywa: „PAN na sąd przyjdzie ze starszymi ludu swego i książętami jego: „Wy winnicę spustoszyliście; grabież ubogiego w domach waszych”.”. Uzasadnienie: יהוה במשפט יבוא עם־זקני עמו ושריו ואתם בערתם הכרם גזלת העני בבתיכם ׃ Status: YELLOW.\n\n### YELLOW 15 — „Co wam do tego, że miażdżycie lud mój… (werset piętnasty)\nPropozycja: „„Co wam do tego, że miażdżycie lud mój i mielicie twarze ubogich?” — wyrocznia Pana, PANA Zastępów.” (rekomenduję). Alternatywa: „„Cóż wam, że lud mój miażdżycie i twarze ubogich mielicie?” — wyrocznia Pana, PANA Zastępów.”. Uzasadnienie: מלכם תדכאו עמי ופני עניים תטחנו נאם־אדני יהוה צבאות ׃ ס Status: YELLOW.\n\n### YELLOW 16 — PAN powiedział: „Ponieważ córki Syjonu… (werset szesnasty)\nPropozycja: „PAN powiedział: „Ponieważ córki Syjonu się wyniosły i chodzą z wyciągniętą szyją, rzucając oczami, idąc drobnymi krokami i brzęcząc ozdobami u nóg,” (rekomenduję). Alternatywa: „I rzekł PAN: „Ponieważ córki Syjonu wyniosłe są i chodzą z szyją wyciągniętą, oczami rzucając, drobno stąpając i ozdobami u nóg brzęcząc,”. Uzasadnienie: ויאמר יהוה יען כי גבהו בנות ציון ותלכנה נטוות גרון ומשקרות עינים הלוך וטפף תלכנה וברגליהם תעכסנה ׃ Status: YELLOW.\n\n### YELLOW 17 — Pan dotknie świerzbem ciemię córek Syj… (werset siedemnasty)\nPropozycja: „Pan dotknie świerzbem ciemię córek Syjonu, a PAN odsłoni ich srom”.” (rekomenduję). Alternatywa: „Pan świerzbem dotknie ciemię córek Syjonu, a PAN wstyd ich odsłoni”.”. Uzasadnienie: ושפח אדני קדקד בנות ציון ויהוה פתהן יערה ׃ ס Status: YELLOW.\n\n### YELLOW 18 — W dniu owym Pan usunie ozdobę: brzęczą… (werset osiemnasty)\nPropozycja: „W dniu owym Pan usunie ozdobę: brzęczące ozdoby u nóg, opaski na głowę i półksiężyce,” (rekomenduję). Alternatywa: „W dniu owym Pan odejmie ozdobę: brzęczące ozdoby u nóg, siatki na głowę i półksiężyce,”. Uzasadnienie: ביום ההוא יסיר אדני את תפארת העכסים והשביסים והשהרנים ׃ Status: YELLOW.\n\n### YELLOW 19 — kolczyki wiszące, bransolety i welony, (werset dziewiętnasty)\nPropozycja: „kolczyki wiszące, bransolety i welony,” (rekomenduję). Alternatywa: „wiszące kolczyki, bransolety i zasłony,”. Uzasadnienie: הנטיפות והשירות והרעלות ׃ Status: YELLOW.\n\n### YELLOW 20 — zawoje, łańcuszki na nogi, przepaski… (werset dwudziesty)\nPropozycja: „zawoje, łańcuszki na nogi, przepaski, flakoniki perfum i amulety,” (rekomenduję). Alternatywa: „turbany, łańcuszki na nogi, przepaski, naczynia wonności i amulety,”. Uzasadnienie: הפארים והצעדות והקשרים ובתי הנפש והלחשים ׃ Status: YELLOW.\n\n### YELLOW 21 — pierścienie i kolczyki do nosa, (werset dwudziesty pierwszy)\nPropozycja: „pierścienie i kolczyki do nosa,” (rekomenduję). Alternatywa: „pierścienie i kółka do nosa,”. Uzasadnienie: הטבעות ונזמי האף ׃ Status: YELLOW.\n\n### YELLOW 22 — szaty uroczyste, okrycia, chusty i tor… (werset dwudziesty drugi)\nPropozycja: „szaty uroczyste, okrycia, chusty i torebki,” (rekomenduję). Alternatywa: „szaty odświętne, płaszcze, chusty i sakiewki,”. Uzasadnienie: המחלצות והמעטפות והמטפחות והחריטים ׃ Status: YELLOW.\n\n### YELLOW 23 — zwierciadła, cienkie szaty, turbany i… (werset dwudziesty trzeci)\nPropozycja: „zwierciadła, cienkie szaty, turbany i narzutki.” (rekomenduję). Alternatywa: „lusterka, cienkie płótna, zawoje i narzutki.”. Uzasadnienie: והגלינים והסדינים והצניפות והרדידים ׃ Status: YELLOW.\n\n### YELLOW 24 — Zamiast wonności będzie zgnilizna, zam… (werset dwudziesty czwarty)\nPropozycja: „Zamiast wonności będzie zgnilizna, zamiast pasa — powróz, zamiast kunsztownej fryzury — łysina, zamiast bogatej szaty — przepaska z wora, piętno zamiast piękna.” (rekomenduję). Alternatywa: „Zamiast wonności zgnilizna będzie, zamiast pasa powróz, zamiast uczesania łysina, zamiast szaty bogatej przepaska worowa, tak — zamiast piękna.”. Uzasadnienie: והיה תחת בשם מק יהיה ותחת חגורה נקפה ותחת מעשה מקשה קרחה ותחת פתיגיל מחגרת שק כי־תחת יפי ׃ Status: YELLOW.\n\n### YELLOW 25 — Mężowie twoi padną od miecza, a moc tw… (werset dwudziesty piąty)\nPropozycja: „Mężowie twoi padną od miecza, a moc twoja w wojnie.” (rekomenduję). Alternatywa: „Mężowie twoi od miecza padną, a siła twoja w wojnie.”. Uzasadnienie: מתיך בחרב יפלו וגבורתך במלחמה ׃ Status: YELLOW.\n\n### YELLOW 26 — Bramy jej będą jęczeć i lamentować, a… (werset dwudziesty szósty)\nPropozycja: „Bramy jej będą jęczeć i lamentować, a ona, ogołocona, usiądzie na ziemi.” (rekomenduję). Alternatywa: „I jęczeć będą i lamentować bramy jej, a ona ogołocona na ziemi usiądzie.”. Uzasadnienie: ואנו ואבלו פתחיה ונקתה לארץ תשב ׃ Status: YELLOW.\n\n### YELLOW 27 — תַּעֲלוּלִים (werset czwarty)\nPropozycja: „a swawolnicy będą nad nimi panować” (rekomenduję). Alternatywa: „a dziecięca swawola będzie nad nimi panować”. Uzasadnienie: תַּעֲלוּלִים znaczy swawolę, kaprysy, a w tym kontekście — swawolnych, dziecinnych władców równolegle do chłopców z pierwszej części wersetu; propozycja trzyma podmiot osobowy, alternatywa rzeczownik oderwany. Status: YELLOW.\n\n### YELLOW 28 — עֵנֵי כְבוֹדוֹ (werset ósmy)\nPropozycja: „aby drażnić oczy chwały Jego” (rekomenduję). Alternatywa: „aby się buntować przeciw oczom chwały Jego”. Uzasadnienie: Zapis עֵנֵי bez jod znaczy „oczy” (עֵינֵי); לַמְרוֹת to hifil od מרה, „buntować się, drażnić do buntu”. Propozycja oddaje sens drażnienia, alternatywa buntu. Status: YELLOW.\n\n### YELLOW 29 — מְאַשְּׁרֶיךָ (werset dwunasty)\nPropozycja: „przewodnicy twoi zwodzą cię” (rekomenduję). Alternatywa: „ci, którzy cię prowadzą, zwodzą cię”. Uzasadnienie: מְאַשְּׁרֶיךָ to imiesłów pielu od rdzenia אשר (lemat 833), „ci, którzy prowadzą, kierują” — nie jest to אַשְׁרֵי „szczęśliwy” (lemat 835), które w rozdziale nie występuje. Sens „nazywający cię szczęśliwym” jest możliwy z tego samego rdzenia, lecz kontekst מַתְעִים „zwodzą” wspiera przewodników. Status: YELLOW.\n\n### YELLOW 30 — Ketiw/qere מלכם / מַה־לָּכֶם (werset piętnasty)\nPropozycja: qere: „Co wam do tego, że miażdżycie lud mój…?” (rekomenduję). Alternatywa: ketiw מלכם bez wokalizacji, bez samodzielnego sensu w tym miejscu. Uzasadnienie: Plik źródłowy podaje ketiw מלכם i qere מַה־לָּכֶם z notą o przystosowaniu do qere, którego kodeks leningradzki i BHS z założenia nie zaznaczają; Przekład idzie za qere zgodnie z tradycją czytania, ketiw odnotowany w warstwie Oryginału. Status: YELLOW.\n\n### YELLOW 31 — Ketiw/qere נטוות / נְטוּיוֹת (werset szesnasty)\nPropozycja: qere: „chodzą z wyciągniętą szyją” (rekomenduję). Alternatywa: ketiw נטוות bez wokalizacji. Uzasadnienie: Plik źródłowy podaje ketiw נטוות i qere נְטוּיוֹת, imiesłów bierny rodzaju żeńskiego liczby mnogiej od נטה, „wyciągnięte” o szyi; Przekład idzie za qere, ketiw odnotowany w warstwie Oryginału. Status: YELLOW.\n\n### YELLOW 32 — Nazwy ozdób i szat (wersety od osiemnastego do dwudziestego trzeciego)\nPropozycja: odpowiedniki przyjęte w Przekładzie, między innymi „półksiężyce”, „flakoniki perfum”, „amulety”, „zwierciadła” (rekomenduję). Alternatywa: odpowiedniki alternatywne z kart wersetów, między innymi „siatki na głowę”, „naczynia wonności”, „lusterka”, „cienkie płótna”. Uzasadnienie: Część nazw występuje tylko tutaj albo rzadko — שְׁבִיסִים, שַׂהֲרֹנִים, צְעָדוֹת, בָּתֵּי הַנֶּפֶשׁ, גִּלְיֹנִים — więc dokładne przedmioty są niepewne; propozycje trzymają się rdzeni i kontekstu ozdoby, bez twierdzenia pewności. Status: YELLOW.\n\n### YELLOW 33 — כִּי תַחַת יֹפִי (werset dwudziesty czwarty)\nPropozycja: „piętno zamiast piękna” (rekomenduję). Alternatywa: „tak — zamiast piękna”. Uzasadnienie: Zakończenie wersetu כִּי תַחַת יֹפִי jest trudne: כִּי bywa spójnikiem „bo, tak”, a szereg zamian תַּחַת „zamiast” każe oczekiwać rzeczownika oznaczającego znak hańby; propozycja domyka szereg rzeczownikiem „piętno”, alternatywa trzyma spójnik dosłownie i zostawia zdanie urwane jak w oryginale. Status: YELLOW.\n\n### YELLOW 34 — וְאָנוּ וְנִקָּתָה (werset dwudziesty szósty)\nPropozycja: „Bramy jej będą jęczeć i lamentować, a ona, ogołocona, usiądzie na ziemi” (rekomenduję). Alternatywa: „I jęczeć będą i lamentować bramy jej, a ona ogołocona na ziemi usiądzie”. Uzasadnienie: וְאָנוּ od rdzenia אנה znaczy jęczeć, wzdychać; וְנִקָּתָה to nifal od נקה, „być opróżnioną, ogołoconą” — obraz miasta siedzącego na ziemi po utracie bram i mężów. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowane przy wersetach i w kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.3.1",
+      "id": "refl.ISA.3",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Gdy Bóg usuwa podporę, okazuje się, na czym naprawdę stoi dom. Ten rozdział pyta, czy w moich domach nie leży czyjś łup i czy moja ozdoba nie zastąpiła pokory."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział pokazuje, co zostaje, gdy Bóg usuwa podpory: chleb, wodę, mocarzy, sędziów i dostojników. Lud szuka wodza u brata z szatą, a starsi i książęta słyszą oskarżenie o winnicę spustoszoną i łup z ubogiego w ich domach. Obok tego córki Syjonu tracą ozdoby jedna po drugiej, aż miasto siada ogołocone na ziemi, a bramy jęczą i lamentują.\n\nPytania: Na jakich podporach opieram życie, gdy Pan je usuwa? Czy w moim domu nie ma łupu z ubogiego? Czy moja ozdoba nie zastąpiła piękna, które trwa?\n\nGest na dziś: Oddaj dziś ubogiemu to, co mu się należy — czas, chleb albo uczciwą zapłatę — i zdejmij jedną ozdobę pychy, zanim dzień owym ją usunie.\n\nModlitwa: PANIE, bądź podporą moją, gdy inne podpory znikają; naucz mnie sprawiedliwości wobec ubogiego i pokory zamiast wyniosłości. Amen.\n\n---"
     }
   ],
   "variants": [],

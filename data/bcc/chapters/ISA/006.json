@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 6",
   "expectedVerseCount": 13,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.52.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-SNG8-ISA1-ISA9"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/6/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/6/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Święty, święty, święty",
+      "title": "Widzenie Pana i wołanie serafinów",
       "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Nieczyste wargi i oczyszczenie",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Kogo poślę?",
+      "startVerse": 8,
+      "endVerse": 10
+    },
+    {
+      "title": "Jak długo, Panie?",
+      "startVerse": 11,
       "endVerse": 13
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.6.1",
       "number": 1,
-      "text": "W roku śmierci króla Uzjasza widziałem Pana siedzącego na tronie wysokim i wyniosłym, a Jego szaty wypełniały świątynię.",
+      "text": "W roku śmierci króla Uzjasza ujrzałem Pana siedzącego na tronie wysokim i wyniosłym, a skraj szaty Jego wypełniał świątynię.",
       "sourceRefs": [
         "orig.ISA.6.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.6.2",
       "number": 2,
-      "text": "Serafini stali nad Nim; każdy miał sześć skrzydeł: dwoma zakrywał swoją twarz, dwoma zakrywał swoje nogi, a dwoma latał.",
+      "text": "Serafini stali nad Nim; każdy miał sześć skrzydeł: dwoma zakrywał twarz swoją, dwoma zakrywał nogi swoje, a dwoma latał.",
       "sourceRefs": [
         "orig.ISA.6.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.6.3",
       "number": 3,
-      "text": "I wołał jeden do drugiego, mówiąc: Święty, święty, święty PAN Zastępów; cała ziemia pełna jest Jego chwały!",
+      "text": "I wołał jeden do drugiego, mówiąc: Święty, Święty, Święty jest PAN Zastępów; cała ziemia jest pełna chwały Jego.",
       "sourceRefs": [
         "orig.ISA.6.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.6.4",
       "number": 4,
-      "text": "I zadrżały podstawy progów od głosu wołającego, a dom napełnił się dymem.",
+      "text": "I zadrżały podwoje progów od głosu wołającego, a dom napełnił się dymem.",
       "sourceRefs": [
         "orig.ISA.6.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.6.5",
       "number": 5,
-      "text": "I rzekłem: Biada mi! Jestem zgubiony, bo człowiekiem nieczystych warg jestem i pośrodku ludu nieczystych warg mieszkam, a moje oczy widziały Króla, PANA Zastępów!",
+      "text": "I rzekłem: Biada mi! Jestem zgubiony, gdyż jestem człowiekiem nieczystych warg i mieszkam pośród ludu nieczystych warg, a oczy moje ujrzały Króla, PANA Zastępów.",
       "sourceRefs": [
         "orig.ISA.6.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.6.6",
       "number": 6,
-      "text": "I przyleciał do mnie jeden z serafinów, mając w ręku rozżarzony węgiel, który szczypcami wziął z ołtarza.",
+      "text": "I przyleciał do mnie jeden z serafinów, mając w ręce rozżarzony węgiel, który szczypcami wziął z ołtarza.",
       "sourceRefs": [
         "orig.ISA.6.6"
       ]
@@ -82,7 +97,7 @@
     {
       "id": "ISA.6.7",
       "number": 7,
-      "text": "I dotknął moich ust, i rzekł: Oto dotknęło to twoich warg; twoja wina jest usunięta, a twój grzech oczyszczony.",
+      "text": "I dotknął ust moich, i rzekł: Oto dotknęło to warg twoich; wina twoja odeszła, a grzech twój został przebłagany.",
       "sourceRefs": [
         "orig.ISA.6.7"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.6.8",
       "number": 8,
-      "text": "I usłyszałem głos Pana mówiącego: Kogo poślę i kto pójdzie dla nas? I rzekłem: Oto jestem, poślij mnie!",
+      "text": "I usłyszałem głos Pana mówiącego: Kogo poślę i kto pójdzie dla nas? I rzekłem: Oto jestem, poślij mnie.",
       "sourceRefs": [
         "orig.ISA.6.8"
       ]
@@ -98,7 +113,7 @@
     {
       "id": "ISA.6.9",
       "number": 9,
-      "text": "I rzekł: Idź i powiedz temu ludowi: Słuchajcie słuchając, a nie rozumiejcie; patrzcie patrząc, a nie poznawajcie.",
+      "text": "I rzekł: Idź i powiedz temu ludowi: Słuchajcie uważnie, lecz nie rozumiejcie; patrzcie uważnie, lecz nie poznawajcie.",
       "sourceRefs": [
         "orig.ISA.6.9"
       ]
@@ -106,7 +121,7 @@
     {
       "id": "ISA.6.10",
       "number": 10,
-      "text": "Uczyń tłustym serce tego ludu, jego uszy obciąż i jego oczy zalep, aby oczami nie widział, uszami nie słyszał, sercem nie rozumiał, nie nawrócił się i nie był uzdrowiony.",
+      "text": "Uczyń serce tego ludu otępiałym, uszy jego ciężkimi, a oczy jego zamknij, aby oczami swoimi nie widział, uszami swoimi nie słyszał i sercem swoim nie rozumiał, i nie zawrócił, i nie został uzdrowiony.",
       "sourceRefs": [
         "orig.ISA.6.10"
       ]
@@ -114,7 +129,7 @@
     {
       "id": "ISA.6.11",
       "number": 11,
-      "text": "I rzekłem: Jak długo, Panie? I rzekł: Aż miasta będą spustoszone bez mieszkańca i domy bez człowieka, a ziemia będzie pustkowiem spustoszoną,",
+      "text": "I rzekłem: Jak długo, Panie? I rzekł: Aż miasta będą spustoszone, bez mieszkańca, i domy bez człowieka, a ziemia będzie spustoszała pustkowiem.",
       "sourceRefs": [
         "orig.ISA.6.11"
       ]
@@ -122,7 +137,7 @@
     {
       "id": "ISA.6.12",
       "number": 12,
-      "text": "i PAN oddali człowieka, a wielkie opuszczenie będzie pośrodku ziemi.",
+      "text": "I oddali PAN człowieka daleko, a wielkie opuszczenie będzie pośrodku ziemi.",
       "sourceRefs": [
         "orig.ISA.6.12"
       ]
@@ -130,7 +145,7 @@
     {
       "id": "ISA.6.13",
       "number": 13,
-      "text": "I choć jeszcze dziesiąta część w niej zostanie, znów będzie na spalenie; jak dąb i jak terebint, które po ścięciu mają pień — świętym nasieniem jest jej pień.",
+      "text": "A jeszcze dziesiąta część w niej pozostanie i znów będzie oddana spaleniu; jak terebint i jak dąb, które przy ścięciu mają pień w sobie, tak święte nasienie będzie jej pniem.",
       "sourceRefs": [
         "orig.ISA.6.13"
       ]
@@ -140,81 +155,81 @@
     {
       "id": "orig.ISA.6.1",
       "verseNumber": 1,
-      "text": "בִּשְׁנַת מוֹת הַמֶּלֶךְ עֻזִּיָּהוּ וָאֶרְאֶה אֶת אֲדֹנָי יֹשֵׁב עַל כִּסֵּא רָם וְנִשָּׂא וְשׁוּלָיו מְלֵאִים אֶת הַהֵיכָֽל Lematy (Strong): 8141, 4194, 4428, 5818, 7200, 853, 136, 3427, 5921, 3678, 7311, 5375, 7757, 4390, 853, 1964."
+      "text": "בִּשְׁנַת־מוֹת֙ הַמֶּ֣לֶךְ עֻזִּיָּ֔הוּ וָאֶרְאֶ֧ה אֶת־אֲדֹנָ֛י יֹשֵׁ֥ב עַל־כִּסֵּ֖א רָ֣ם וְנִשָּׂ֑א וְשׁוּלָ֖יו מְלֵאִ֥ים אֶת־הַהֵיכָֽל ׃ Lematy: בִּשְׁנַת (b/8141); מוֹת֙ (4194); הַמֶּ֣לֶךְ (d/4428); עֻזִּיָּ֔הוּ (5818); וָאֶרְאֶ֧ה (c/7200); אֶת (853); אֲדֹנָ֛י (136); יֹשֵׁ֥ב (3427); עַל (5921 a); כִּסֵּ֖א (3678); רָ֣ם (7311 a); וְנִשָּׂ֑א (c/5375); וְשׁוּלָ֖יו (c/7757); מְלֵאִ֥ים (4390); אֶת (853); הַהֵיכָֽל (d/1964)."
     },
     {
       "id": "orig.ISA.6.2",
       "verseNumber": 2,
-      "text": "שְׂרָפִים עֹמְדִים מִמַּעַל לוֹ שֵׁשׁ כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד בִּשְׁתַּיִם יְכַסֶּה פָנָיו וּבִשְׁתַּיִם יְכַסֶּה רַגְלָיו וּבִשְׁתַּיִם יְעוֹפֵֽף Lematy (Strong): 8314, 5975, 4605, 8337, 3671, 8337, 3671, 259, 8147, 3680, 6440, 8147, 3680, 7272, 8147, 5774."
+      "text": "שְׂרָפִ֨ים עֹמְדִ֤ים ׀ מִמַּ֨עַל֙ ל֔וֹ שֵׁ֧שׁ כְּנָפַ֛יִם שֵׁ֥שׁ כְּנָפַ֖יִם לְאֶחָ֑ד בִּשְׁתַּ֣יִם ׀ יְכַסֶּ֣ה פָנָ֗יו וּבִשְׁתַּ֛יִם יְכַסֶּ֥ה רַגְלָ֖יו וּבִשְׁתַּ֥יִם יְעוֹפֵֽף ׃ Lematy: שְׂרָפִ֨ים (8314 b); עֹמְדִ֤ים (5975); מִמַּ֨עַל֙ (m/4605); ל֔וֹ (l); שֵׁ֧שׁ (8337); כְּנָפַ֛יִם (3671); שֵׁ֥שׁ (8337); כְּנָפַ֖יִם (3671); לְאֶחָ֑ד (l/259); בִּשְׁתַּ֣יִם (b/8147); יְכַסֶּ֣ה (3680); פָנָ֗יו (6440); וּבִשְׁתַּ֛יִם (c/b/8147); יְכַסֶּ֥ה (3680); רַגְלָ֖יו (7272); וּבִשְׁתַּ֥יִם (c/b/8147); יְעוֹפֵֽף (5774 a)."
     },
     {
       "id": "orig.ISA.6.3",
       "verseNumber": 3,
-      "text": "וְקָרָא זֶה אֶל זֶה וְאָמַר קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדֽוֹ Lematy (Strong): 7121, 2088, 413, 2088, 559, 6918, 6918, 6918, 3068, 6635, 4393, 3605, 776, 3519."
+      "text": "וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהוָ֣ה צְבָא֑וֹת מְלֹ֥א כָל־הָאָ֖רֶץ כְּבוֹדֽוֹ ׃ Lematy: וְקָרָ֨א (c/7121); זֶ֤ה (2088); אֶל (413); זֶה֙ (2088); וְאָמַ֔ר (c/559); קָד֧וֹשׁ (6918); קָד֛וֹשׁ (6918); קָד֖וֹשׁ (6918); יְהוָ֣ה (3068); צְבָא֑וֹת (6635 b); מְלֹ֥א (4393); כָל (3605); הָאָ֖רֶץ (d/776); כְּבוֹדֽוֹ (3519)."
     },
     {
       "id": "orig.ISA.6.4",
       "verseNumber": 4,
-      "text": "וַיָּנֻעוּ אַמּוֹת הַסִּפִּים מִקּוֹל הַקּוֹרֵא וְהַבַּיִת יִמָּלֵא עָשָֽׁן Lematy (Strong): 5128, 520, 5592, 6963, 7121, 1004, 4390, 6227."
+      "text": "וַיָּנֻ֨עוּ֙ אַמּ֣וֹת הַסִּפִּ֔ים מִקּ֖וֹל הַקּוֹרֵ֑א וְהַבַּ֖יִת יִמָּלֵ֥א עָשָֽׁן ׃ Lematy: וַיָּנֻ֨עוּ֙ (c/5128); אַמּ֣וֹת (520 b); הַסִּפִּ֔ים (d/5592 b); מִקּ֖וֹל (m/6963 a); הַקּוֹרֵ֑א (d/7121); וְהַבַּ֖יִת (c/d/1004 b); יִמָּלֵ֥א (4390); עָשָֽׁן (6227)."
     },
     {
       "id": "orig.ISA.6.5",
       "verseNumber": 5,
-      "text": "וָאֹמַר אֽוֹי לִי כִֽי נִדְמֵיתִי כִּי אִישׁ טְמֵֽא שְׂפָתַיִם אָנֹכִי וּבְתוֹךְ עַם טְמֵא שְׂפָתַיִם אָנֹכִי יוֹשֵׁב כִּי אֶת הַמֶּלֶךְ יְהוָה צְבָאוֹת רָאוּ עֵינָֽי Lematy (Strong): 559, 188, 3588, 1820, 3588, 376, 2931, 8193, 595, 8432, 5971, 2931, 8193, 595, 3427, 3588, 853, 4428, 3068, 6635, 7200, 5869."
+      "text": "וָאֹמַ֞ר אֽוֹי־לִ֣י כִֽי־נִדְמֵ֗יתִי כִּ֣י אִ֤ישׁ טְמֵֽא־שְׂפָתַ֨יִם֙ אָנֹ֔כִי וּבְתוֹךְ֙ עַם־טְמֵ֣א שְׂפָתַ֔יִם אָנֹכִ֖י יוֹשֵׁ֑ב כִּ֗י אֶת־הַמֶּ֛לֶךְ יְהוָ֥ה צְבָא֖וֹת רָא֥וּ עֵינָֽי ׃ Lematy: וָאֹמַ֞ר (c/559); אֽוֹי (188); לִ֣י (l); כִֽי (3588 a); נִדְמֵ֗יתִי (1820); כִּ֣י (3588 a); אִ֤ישׁ (376); טְמֵֽא (2931); שְׂפָתַ֨יִם֙ (8193); אָנֹ֔כִי (595); וּבְתוֹךְ֙ (c/b/8432); עַם (5971 a); טְמֵ֣א (2931); שְׂפָתַ֔יִם (8193); אָנֹכִ֖י (595); יוֹשֵׁ֑ב (3427); כִּ֗י (3588 a); אֶת (853); הַמֶּ֛לֶךְ (d/4428); יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); רָא֥וּ (7200); עֵינָֽי (5869 a)."
     },
     {
       "id": "orig.ISA.6.6",
       "verseNumber": 6,
-      "text": "וַיָּעָף אֵלַי אֶחָד מִן הַשְּׂרָפִים וּבְיָדוֹ רִצְפָּה בְּמֶלְקַחַיִם לָקַח מֵעַל הַמִּזְבֵּֽחַ Lematy (Strong): 5774, 413, 259, 4480, 8314, 3027, 7531, 4457, 3947, 5921, 4196."
+      "text": "וַיָּ֣עָף אֵלַ֗י אֶחָד֙ מִן־הַשְּׂרָפִ֔ים וּבְיָד֖וֹ רִצְפָּ֑ה בְּמֶ֨לְקַחַ֔יִם לָקַ֖ח מֵעַ֥ל הַמִּזְבֵּֽחַ ׃ Lematy: וַיָּ֣עָף (c/5774 a); אֵלַ֗י (413); אֶחָד֙ (259); מִן (4480 a); הַשְּׂרָפִ֔ים (d/8314 b); וּבְיָד֖וֹ (c/b/3027); רִצְפָּ֑ה (7531 b); בְּמֶ֨לְקַחַ֔יִם (b/4457); לָקַ֖ח (3947); מֵעַ֥ל (m/5921 a); הַמִּזְבֵּֽחַ (d/4196)."
     },
     {
       "id": "orig.ISA.6.7",
       "verseNumber": 7,
-      "text": "וַיַּגַּע עַל פִּי וַיֹּאמֶר הִנֵּה נָגַע זֶה עַל שְׂפָתֶיךָ וְסָר עֲוֺנֶךָ וְחַטָּאתְךָ תְּכֻפָּֽר Lematy (Strong): 5060, 5921, 6310, 559, 2009, 5060, 2088, 5921, 8193, 5493, 5771, 2403, 3722."
+      "text": "וַיַּגַּ֣ע עַל־פִּ֔י וַיֹּ֕אמֶר הִנֵּ֛ה נָגַ֥ע זֶ֖ה עַל־שְׂפָתֶ֑יךָ וְסָ֣ר עֲוֺנֶ֔ךָ וְחַטָּאתְךָ֖ תְּכֻפָּֽר ׃ Lematy: וַיַּגַּ֣ע (c/5060); עַל (5921 a); פִּ֔י (6310); וַיֹּ֕אמֶר (c/559); הִנֵּ֛ה (2009); נָגַ֥ע (5060); זֶ֖ה (2088); עַל (5921 a); שְׂפָתֶ֑יךָ (8193); וְסָ֣ר (c/5493); עֲוֺנֶ֔ךָ (5771); וְחַטָּאתְךָ֖ (c/2403 b); תְּכֻפָּֽר (3722 a)."
     },
     {
       "id": "orig.ISA.6.8",
       "verseNumber": 8,
-      "text": "וָאֶשְׁמַע אֶת קוֹל אֲדֹנָי אֹמֵר אֶת מִי אֶשְׁלַח וּמִי יֵֽלֶךְ לָנוּ וָאֹמַר הִנְנִי שְׁלָחֵֽנִי Lematy (Strong): 8085, 853, 6963, 136, 559, 853, 4310, 7971, 4310, 3212, 559, 2005, 7971."
+      "text": "וָאֶשְׁמַ֞ע אֶת־ק֤וֹל אֲדֹנָי֙ אֹמֵ֔ר אֶת־מִ֥י אֶשְׁלַ֖ח וּמִ֣י יֵֽלֶךְ־לָ֑נוּ וָאֹמַ֖ר הִנְנִ֥י שְׁלָחֵֽנִי ׃ Lematy: וָאֶשְׁמַ֞ע (c/8085); אֶת (853); ק֤וֹל (6963 a); אֲדֹנָי֙ (136); אֹמֵ֔ר (559); אֶת (853); מִ֥י (4310); אֶשְׁלַ֖ח (7971); וּמִ֣י (c/4310); יֵֽלֶךְ (3212); לָ֑נוּ (l); וָאֹמַ֖ר (c/559); הִנְנִ֥י (2005); שְׁלָחֵֽנִי (7971)."
     },
     {
       "id": "orig.ISA.6.9",
       "verseNumber": 9,
-      "text": "וַיֹּאמֶר לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל תָּבִינוּ וּרְאוּ רָאוֹ וְאַל תֵּדָֽעוּ Lematy (Strong): 559, 3212, 559, 5971, 2088, 8085, 8085, 408, 995, 7200, 7200, 408, 3045."
+      "text": "וַיֹּ֕אמֶר לֵ֥ךְ וְאָמַרְתָּ֖ לָעָ֣ם הַזֶּ֑ה שִׁמְע֤וּ שָׁמ֨וֹעַ֙ וְאַל־תָּבִ֔ינוּ וּרְא֥וּ רָא֖וֹ וְאַל־תֵּדָֽעוּ ׃ Lematy: וַיֹּ֕אמֶר (c/559); לֵ֥ךְ (3212); וְאָמַרְתָּ֖ (c/559); לָעָ֣ם (l/5971 a); הַזֶּ֑ה (d/2088); שִׁמְע֤וּ (8085); שָׁמ֨וֹעַ֙ (8085); וְאַל (c/408); תָּבִ֔ינוּ (995); וּרְא֥וּ (c/7200); רָא֖וֹ (7200); וְאַל (c/408); תֵּדָֽעוּ (3045)."
     },
     {
       "id": "orig.ISA.6.10",
       "verseNumber": 10,
-      "text": "הַשְׁמֵן לֵב הָעָם הַזֶּה וְאָזְנָיו הַכְבֵּד וְעֵינָיו הָשַׁע פֶּן יִרְאֶה בְעֵינָיו וּבְאָזְנָיו יִשְׁמָע וּלְבָבוֹ יָבִין וָשָׁב וְרָפָא לֽוֹ Lematy (Strong): 8080, 3820, 5971, 2088, 241, 3513, 5869, 8173, 6435, 7200, 5869, 241, 8085, 3824, 995, 7725, 7495."
+      "text": "הַשְׁמֵן֙ לֵב־הָעָ֣ם הַזֶּ֔ה וְאָזְנָ֥יו הַכְבֵּ֖ד וְעֵינָ֣יו הָשַׁ֑ע פֶּן־יִרְאֶ֨ה בְעֵינָ֜יו וּבְאָזְנָ֣יו יִשְׁמָ֗ע וּלְבָב֥וֹ יָבִ֛ין וָשָׁ֖ב וְרָ֥פָא לֽוֹ ׃ Lematy: הַשְׁמֵן֙ (8080); לֵב (3820 a); הָעָ֣ם (d/5971 a); הַזֶּ֔ה (d/2088); וְאָזְנָ֥יו (c/241); הַכְבֵּ֖ד (3513); וְעֵינָ֣יו (c/5869 a); הָשַׁ֑ע (8173 a); פֶּן (6435); יִרְאֶ֨ה (7200); בְעֵינָ֜יו (b/5869 a); וּבְאָזְנָ֣יו (c/b/241); יִשְׁמָ֗ע (8085); וּלְבָב֥וֹ (c/3824); יָבִ֛ין (995); וָשָׁ֖ב (c/7725); וְרָ֥פָא (c/7495); לֽוֹ (l)."
     },
     {
       "id": "orig.ISA.6.11",
       "verseNumber": 11,
-      "text": "וָאֹמַר עַד מָתַי אֲדֹנָי וַיֹּאמֶר עַד אֲשֶׁר אִם שָׁאוּ עָרִים מֵאֵין יוֹשֵׁב וּבָתִּים מֵאֵין אָדָם וְהָאֲדָמָה תִּשָּׁאֶה שְׁמָמָֽה Lematy (Strong): 559, 5704, 4970, 136, 559, 5704, 834, 518, 7582, 5892, 369, 3427, 1004, 369, 120, 127, 7582, 8077."
+      "text": "וָאֹמַ֕ר עַד־מָתַ֖י אֲדֹנָ֑י וַיֹּ֡אמֶר עַ֣ד אֲשֶׁר֩ אִם־שָׁא֨וּ עָרִ֜ים מֵאֵ֣ין יוֹשֵׁ֗ב וּבָתִּים֙ מֵאֵ֣ין אָדָ֔ם וְהָאֲדָמָ֖ה תִּשָּׁאֶ֥ה שְׁמָמָֽה ׃ Lematy: וָאֹמַ֕ר (c/559); עַד (5704); מָתַ֖י (4970); אֲדֹנָ֑י (136); וַיֹּ֡אמֶר (c/559); עַ֣ד (5704); אֲשֶׁר֩ (834 a); אִם (518 a); שָׁא֨וּ (7582); עָרִ֜ים (5892 b); מֵאֵ֣ין (m/369); יוֹשֵׁ֗ב (3427); וּבָתִּים֙ (c/1004 b); מֵאֵ֣ין (m/369); אָדָ֔ם (120); וְהָאֲדָמָ֖ה (c/d/127); תִּשָּׁאֶ֥ה (7582); שְׁמָמָֽה (8077 a)."
     },
     {
       "id": "orig.ISA.6.12",
       "verseNumber": 12,
-      "text": "וְרִחַק יְהוָה אֶת הָאָדָם וְרַבָּה הָעֲזוּבָה בְּקֶרֶב הָאָֽרֶץ Lematy (Strong): 7368, 3068, 853, 120, 7227, 5805, 7130, 776."
+      "text": "וְרִחַ֥ק יְהוָ֖ה אֶת־הָאָדָ֑ם וְרַבָּ֥ה הָעֲזוּבָ֖ה בְּקֶ֥רֶב הָאָֽרֶץ ׃ Lematy: וְרִחַ֥ק (c/7368); יְהוָ֖ה (3068); אֶת (853); הָאָדָ֑ם (d/120); וְרַבָּ֥ה (c/7227 a); הָעֲזוּבָ֖ה (d/5805); בְּקֶ֥רֶב (b/7130); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.6.13",
       "verseNumber": 13,
-      "text": "וְעוֹד בָּהּ עֲשִׂרִיָּה וְשָׁבָה וְהָיְתָה לְבָעֵר כָּאֵלָה וְכָאַלּוֹן אֲשֶׁר בְּשַׁלֶּכֶת מַצֶּבֶת בָּם זֶרַע קֹדֶשׁ מַצַּבְתָּֽהּ Lematy (Strong): 5750, 6224, 7725, 1961, 1197, 424, 437, 834, 7995, 4678, 2233, 6944, 4678."
+      "text": "וְע֥וֹד בָּהּ֙ עֲשִׂ֣רִיָּ֔ה וְשָׁ֖בָה וְהָיְתָ֣ה לְבָעֵ֑ר כָּאֵלָ֣ה וְכָאַלּ֗וֹן אֲשֶׁ֤ר בְּשַׁלֶּ֨כֶת֙ מַצֶּ֣בֶת בָּ֔ם זֶ֥רַע קֹ֖דֶשׁ מַצַּבְתָּֽהּ ׃ פ Lematy: וְע֥וֹד (c/5750); בָּהּ֙ (b); עֲשִׂ֣רִיָּ֔ה (6224); וְשָׁ֖בָה (c/7725); וְהָיְתָ֣ה (c/1961); לְבָעֵ֑ר (l/1197 a); כָּאֵלָ֣ה (k/424); וְכָאַלּ֗וֹן (c/k/437); אֲשֶׁ֤ר (834 a); בְּשַׁלֶּ֨כֶת֙ (b/7995); מַצֶּ֣בֶת (4678); בָּ֔ם (b); זֶ֥רַע (2233); קֹ֖דֶשׁ (6944); מַצַּבְתָּֽהּ (4678)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.6.1",
+      "id": "study.ISA.6",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: relacja powołania proroka w świątyni; widzenie Pana, oczyszczenie warg i trudne posłanie. Łuk rozdziału: rok śmierci Uzjasza → Pan na wysokim tronie, szaty wypełniają świątynię → serafini o sześciu skrzydłach → święty, święty, święty → progi drżą, dom pełen dymu → biada mi, nieczyste wargi → węgiel z ołtarza dotyka ust → oto jestem, poślij mnie → słuchajcie, a nie rozumiejcie → jak długo, Panie? → miasta spustoszone → dziesiąta część na spalenie → święte nasienie pnia. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. אֲדֹנָי „Pan” i יְהוָה „PAN” rozróżniono w przekładzie: Izajasz widzi Pana, a serafini wołają o PANU Zastępów; Królem jest PAN Zastępów. Oczyszczenie warg poprzedza posłanie: prorok nie posyła sam siebie, a jego „oto jestem” pada dopiero po usunięciu winy. Twarde słowo o zatwardzeniu zachowano bez łagodzenia; rozdział kończy się jednak nie pustką, lecz świętym nasieniem w pniu ściętego drzewa. Karty decyzji שְׂרָפִים (werset drugi). A) „serafini” (rekomenduję; nazwa istot z oryginału, bez dopisywania opisu spoza tekstu) czy B) „płonący” (dosłownie wobec rdzenia, traci nazwę)? Status: YELLOW. נִדְמֵיתִי (werset piąty). A) „Jestem zgubiony” (rekomenduję; sens zagłady/zamilknięcia przed świętością) czy B) „Zamilkłem” (akcent na wargi, węższy)? Status: YELLOW. הַשְׁמֵן לֵב (werset dziesiąty). A) „Uczyń tłustym serce tego ludu” (rekomenduję; obraz oryginału zachowany, bez łagodzenia) czy B) „Zatwardź serce tego ludu” (interpretacyjnie, traci obraz)? Status: YELLOW. מַצֶּבֶת (werset trzynasty). A) „pień” (rekomenduję; to, co zostaje po ścięciu dębu i terebintu) czy B) „kolumna” (dosłowniej wobec innego użycia słowa, nie pasuje do obrazu drzewa)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 13; wersety Przekładu: 13; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: widzenie Pana na wysokim i wyniosłym tronie w roku śmierci króla Uzjasza, serafini o sześciu skrzydłach, wołanie o świętości PANA Zastępów, drżące podwoje i dym, wyznanie nieczystych warg, rozżarzony węgiel z ołtarza i oczyszczenie, pytanie, kogo posłać, posłanie do ludu słyszącego bez zrozumienia, otępienie serca, uszu i oczu, pytanie, jak długo, spustoszenie miast, domów i ziemi, oddalenie człowieka i wielkie opuszczenie oraz dziesiąta część i święte nasienie jako pień.\n- בשנת־מות המלך עזיהו ואראה את־אדני ישב על־כסא רם ונשא ושוליו מלאים את־ההיכל  (werset pierwszy) oddano „W roku śmierci króla Uzjasza ujrzałem Pana siedzącego na tronie wysokim i wyniosłym, a skraj szaty Jego wypełniał świątynię.” — czas widzenie osadza w roku śmierci króla Uzjasza; אֲדֹנָי oddano „Pana”, a שׁוּלָיו jako skraj szaty wypełniający świątynię — bez dopisywania opisu tronu. Karta decyzji.\n- שרפים עמדים  ממעל לו שש כנפים שש כנפים לאחד בשתים  יכסה פניו ובשתים יכסה רגליו ובשתים יעופף  (werset drugi) oddano „Serafini stali nad Nim; każdy miał sześć skrzydeł: dwoma zakrywał twarz swoją, dwoma zakrywał nogi swoje, a dwoma latał.” — שְׂרָפִים oddano „serafini” bez wyjaśniania ich natury; powtórzenie „sześć skrzydeł” i podział na trzy pary zachowano dosłownie, רַגְלָיו jako „nogi swoje”. Karta decyzji.\n- וקרא זה אל־זה ואמר קדוש  קדוש קדוש יהוה צבאות מלא כל־הארץ כבודו  (werset trzeci) oddano „I wołał jeden do drugiego, mówiąc: Święty, Święty, Święty jest PAN Zastępów; cała ziemia jest pełna chwały Jego.” — trzykrotne קָדוֹשׁ zachowano bez dopisywania doktryny; יְהוָה צְבָאוֹת oddano „PAN Zastępów”, a מְלֹא כָל־הָאָרֶץ כְּבוֹדוֹ jako „cała ziemia jest pełna chwały Jego”. Karta decyzji.\n- וינעו אמות הספים מקול הקורא והבית ימלא עשן  (werset czwarty) oddano „I zadrżały podwoje progów od głosu wołającego, a dom napełnił się dymem.” — אַמּוֹת הַסִּפִּים oddano „podwoje progów”; drżenie jest od głosu wołającego, a dom napełnia dym — obraz zachowano bez wyjaśniania. Karta decyzji.\n- ואמר אוי־לי כי־נדמיתי כי איש טמא־שפתים אנכי ובתוך עם־טמא שפתים אנכי יושב כי את־המלך יהוה צבאות ראו עיני  (werset piąty) oddano „I rzekłem: Biada mi! Jestem zgubiony, gdyż jestem człowiekiem nieczystych warg i mieszkam pośród ludu nieczystych warg, a oczy moje ujrzały Króla, PANA Zastępów.” — נִדְמֵיתִי oddano „jestem zgubiony”; wyznanie nieczystych warg dotyczy proroka i ludu, a oczy ujrzały Króla, PANA Zastępów. Karta decyzji.\n- ויעף אלי אחד מן־השרפים ובידו רצפה במלקחים לקח מעל המזבח  (werset szósty) oddano „I przyleciał do mnie jeden z serafinów, mając w ręce rozżarzony węgiel, który szczypcami wziął z ołtarza.” — אֶחָד מִן־הַשְּׂרָפִים to jeden z serafinów; רִצְפָּה oddano „rozżarzony węgiel”, wzięty szczypcami z ołtarza. Karta decyzji.\n- ויגע על־פי ויאמר הנה נגע זה על־שפתיך וסר עונך וחטאתך תכפר  (werset siódmy) oddano „I dotknął ust moich, i rzekł: Oto dotknęło to warg twoich; wina twoja odeszła, a grzech twój został przebłagany.” — dotknięcie ust poprzedza ogłoszenie: wina odeszła, a grzech został przebłagany (תְּכֻפָּר) — kolejność i czasowniki zachowano. Karta decyzji.\n- ואשמע את־קול אדני אמר את־מי אשלח ומי ילך־לנו ואמר הנני שלחני  (werset ósmy) oddano „I usłyszałem głos Pana mówiącego: Kogo poślę i kto pójdzie dla nas? I rzekłem: Oto jestem, poślij mnie.” — pytanie „Kogo poślę i kto pójdzie dla nas?” zachowuje liczbę mnogą לָנוּ bez dopisywania wyjaśnienia; odpowiedź הִנְנִי to „Oto jestem”. Karta decyzji.\n- ויאמר לך ואמרת לעם הזה שמעו שמוע ואל־תבינו וראו ראו ואל־תדעו  (werset dziewiąty) oddano „I rzekł: Idź i powiedz temu ludowi: Słuchajcie uważnie, lecz nie rozumiejcie; patrzcie uważnie, lecz nie poznawajcie.” — bezokoliczniki wzmacniające שָׁמוֹעַ i רָאוֹ oddano „uważnie”; zaprzeczone zrozumienie i poznanie zachowano wprost. Karta decyzji.\n- השמן לב־העם הזה ואזניו הכבד ועיניו השע פן־יראה בעיניו ובאזניו ישמע ולבבו יבין ושב ורפא לו  (werset dziesiąty) oddano „Uczyń serce tego ludu otępiałym, uszy jego ciężkimi, a oczy jego zamknij, aby oczami swoimi nie widział, uszami swoimi nie słyszał i sercem swoim nie rozumiał, i nie zawrócił, i nie został uzdrowiony.” — rozkazy otępienia serca, obciążenia uszu i zamknięcia oczu oddano dosłownie, wraz z łańcuchem skutków: widzenie, słyszenie, rozumienie, zawrócenie i uzdrowienie. Karta decyzji.\n- ואמר עד־מתי אדני ויאמר עד אשר אם־שאו ערים מאין יושב ובתים מאין אדם והאדמה תשאה שממה  (werset jedenasty) oddano „I rzekłem: Jak długo, Panie? I rzekł: Aż miasta będą spustoszone, bez mieszkańca, i domy bez człowieka, a ziemia będzie spustoszała pustkowiem.” — pytanie עַד־מָתַי to „Jak długo?”; odpowiedź wyznacza kres spustoszeniem miast bez mieszkańca, domów bez człowieka i ziemi pustkowiem. Karta decyzji.\n- ורחק יהוה את־האדם ורבה העזובה בקרב הארץ  (werset dwunasty) oddano „I oddali PAN człowieka daleko, a wielkie opuszczenie będzie pośrodku ziemi.” — podmiotem oddalenia człowieka jest PAN; וְרַבָּה הָעֲזוּבָה oddano „wielkie opuszczenie” pośrodku ziemi. Karta decyzji.\n- ועוד בה עשריה ושבה והיתה לבער כאלה וכאלון אשר בשלכת מצבת בם זרע קדש מצבתה  פ (werset trzynasty) oddano „A jeszcze dziesiąta część w niej pozostanie i znów będzie oddana spaleniu; jak terebint i jak dąb, które przy ścięciu mają pień w sobie, tak święte nasienie będzie jej pniem.” — עֲשִׂרִיָּה to dziesiąta część; obraz terebintu i dębu przy ścięciu oraz מַצֶּבֶת jako pień i święte nasienie jako jej pień oddano wiernie, bez rozstrzygania trudnego בְּשַׁלֶּכֶת ponad tekst. Karta decyzji.\n- Mówcy według gramatyki: w wersetach pierwszym, piątym, ósmym i jedenastym mówi prorok w pierwszej osobie; w wersecie trzecim jeden serafin woła do drugiego; w wersecie siódmym mówi serafin dotykający ust; w wersetach dziewiątym, dziesiątym i drugiej części jedenastego oraz w wersetach dwunastym i trzynastym mówi Pan. Liczby w narracji zapisano słownie: sześć skrzydeł, dwoma, dziesiąta część. Imiona własne: Uzjasz w polskiej transliteracji. חֶסֶד nie występuje; אַשְׁרֵי nie występuje. Zapisu ketiw/qere w rozdziale nie ma.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — W roku śmierci króla Uzjasza ujrzałem… (werset pierwszy)\nPropozycja: „W roku śmierci króla Uzjasza ujrzałem Pana siedzącego na tronie wysokim i wyniosłym, a skraj szaty Jego wypełniał świątynię.” (rekomenduję). Alternatywa: „W roku śmierci króla Uzjasza widziałem Pana na tronie wysokim i podniesionym, a poły Jego szaty napełniały świątynię.”. Uzasadnienie: בשנת־מות המלך עזיהו ואראה את־אדני ישב על־כסא רם ונשא ושוליו מלאים את־ההיכל . Status: YELLOW.\n\n### YELLOW 2 — Serafini stali nad Nim; każdy miał sze… (werset drugi)\nPropozycja: „Serafini stali nad Nim; każdy miał sześć skrzydeł: dwoma zakrywał twarz swoją, dwoma zakrywał nogi swoje, a dwoma latał.” (rekomenduję). Alternatywa: „Nad Nim stali serafini; sześć skrzydeł miał każdy: dwoma zakrywał oblicze, dwoma nogi, a dwoma latał.”. Uzasadnienie: שרפים עמדים  ממעל לו שש כנפים שש כנפים לאחד בשתים  יכסה פניו ובשתים יכסה רגליו ובשתים יעופף . Status: YELLOW.\n\n### YELLOW 3 — I wołał jeden do drugiego, mówiąc: Świ… (werset trzeci)\nPropozycja: „I wołał jeden do drugiego, mówiąc: Święty, Święty, Święty jest PAN Zastępów; cała ziemia jest pełna chwały Jego.” (rekomenduję). Alternatywa: „Jeden wołał do drugiego: Święty, Święty, Święty PAN Zastępów; pełnia całej ziemi to chwała Jego.”. Uzasadnienie: וקרא זה אל־זה ואמר קדוש  קדוש קדוש יהוה צבאות מלא כל־הארץ כבודו . Status: YELLOW.\n\n### YELLOW 4 — I zadrżały podwoje progów od głosu woł… (werset czwarty)\nPropozycja: „I zadrżały podwoje progów od głosu wołającego, a dom napełnił się dymem.” (rekomenduję). Alternatywa: „Od głosu wołającego zatrzęsły się posady progów, a dom wypełnił dym.”. Uzasadnienie: וינעו אמות הספים מקול הקורא והבית ימלא עשן . Status: YELLOW.\n\n### YELLOW 5 — I rzekłem: Biada mi! Jestem zgubiony,… (werset piąty)\nPropozycja: „I rzekłem: Biada mi! Jestem zgubiony, gdyż jestem człowiekiem nieczystych warg i mieszkam pośród ludu nieczystych warg, a oczy moje ujrzały Króla, PANA Zastępów.” (rekomenduję). Alternatywa: „Rzekłem: Biada mi, jestem stracony, bom człowiek warg nieczystych i pośród ludu warg nieczystych mieszkam, a oczy moje Króla, PANA Zastępów widziały.”. Uzasadnienie: ואמר אוי־לי כי־נדמיתי כי איש טמא־שפתים אנכי ובתוך עם־טמא שפתים אנכי יושב כי את־המלך יהוה צבאות ראו עיני . Status: YELLOW.\n\n### YELLOW 6 — I przyleciał do mnie jeden z serafinów… (werset szósty)\nPropozycja: „I przyleciał do mnie jeden z serafinów, mając w ręce rozżarzony węgiel, który szczypcami wziął z ołtarza.” (rekomenduję). Alternatywa: „Przyleciał do mnie jeden z serafinów z rozżarzonym kamieniem w ręce, wziętym szczypcami z ołtarza.”. Uzasadnienie: ויעף אלי אחד מן־השרפים ובידו רצפה במלקחים לקח מעל המזבח . Status: YELLOW.\n\n### YELLOW 7 — I dotknął ust moich, i rzekł: Oto dotk… (werset siódmy)\nPropozycja: „I dotknął ust moich, i rzekł: Oto dotknęło to warg twoich; wina twoja odeszła, a grzech twój został przebłagany.” (rekomenduję). Alternatywa: „Dotknął moich ust i rzekł: Oto to dotknęło warg twoich; usunięta jest wina twoja i przebłagany grzech twój.”. Uzasadnienie: ויגע על־פי ויאמר הנה נגע זה על־שפתיך וסר עונך וחטאתך תכפר . Status: YELLOW.\n\n### YELLOW 8 — I usłyszałem głos Pana mówiącego: Kogo… (werset ósmy)\nPropozycja: „I usłyszałem głos Pana mówiącego: Kogo poślę i kto pójdzie dla nas? I rzekłem: Oto jestem, poślij mnie.” (rekomenduję). Alternatywa: „Usłyszałem głos Pana: Kogo mam posłać i kto nam pójdzie? Rzekłem: Oto ja, poślij mnie.”. Uzasadnienie: ואשמע את־קול אדני אמר את־מי אשלח ומי ילך־לנו ואמר הנני שלחני . Status: YELLOW.\n\n### YELLOW 9 — I rzekł: Idź i powiedz temu ludowi: Sł… (werset dziewiąty)\nPropozycja: „I rzekł: Idź i powiedz temu ludowi: Słuchajcie uważnie, lecz nie rozumiejcie; patrzcie uważnie, lecz nie poznawajcie.” (rekomenduję). Alternatywa: „Rzekł: Idź, mów do tego ludu: Słuchając słuchajcie, a nie zrozumiecie; patrząc patrzcie, a nie poznacie.”. Uzasadnienie: ויאמר לך ואמרת לעם הזה שמעו שמוע ואל־תבינו וראו ראו ואל־תדעו . Status: YELLOW.\n\n### YELLOW 10 — Uczyń serce tego ludu otępiałym, uszy… (werset dziesiąty)\nPropozycja: „Uczyń serce tego ludu otępiałym, uszy jego ciężkimi, a oczy jego zamknij, aby oczami swoimi nie widział, uszami swoimi nie słyszał i sercem swoim nie rozumiał, i nie zawrócił, i nie został uzdrowiony.” (rekomenduję). Alternatywa: „Serce ludu tego uczyń tłustym, uszy jego obciąż, oczy jego zaślep, by oczami nie widział, uszami nie słyszał, sercem nie zrozumiał, nie nawrócił się i nie był uzdrowiony.”. Uzasadnienie: השמן לב־העם הזה ואזניו הכבד ועיניו השע פן־יראה בעיניו ובאזניו ישמע ולבבו יבין ושב ורפא לו . Status: YELLOW.\n\n### YELLOW 11 — I rzekłem: Jak długo, Panie? I rzekł:… (werset jedenasty)\nPropozycja: „I rzekłem: Jak długo, Panie? I rzekł: Aż miasta będą spustoszone, bez mieszkańca, i domy bez człowieka, a ziemia będzie spustoszała pustkowiem.” (rekomenduję). Alternatywa: „Rzekłem: Dokądże, Panie? Rzekł: Póki miasta nie legną spustoszone bez mieszkańca, domy bez człowieka, a ziemia nie stanie się pustą pustynią.”. Uzasadnienie: ואמר עד־מתי אדני ויאמר עד אשר אם־שאו ערים מאין יושב ובתים מאין אדם והאדמה תשאה שממה . Status: YELLOW.\n\n### YELLOW 12 — I oddali PAN człowieka daleko, a wielk… (werset dwunasty)\nPropozycja: „I oddali PAN człowieka daleko, a wielkie opuszczenie będzie pośrodku ziemi.” (rekomenduję). Alternatywa: „PAN oddali ludzi daleko, a opuszczenie wielkie będzie w środku ziemi.”. Uzasadnienie: ורחק יהוה את־האדם ורבה העזובה בקרב הארץ . Status: YELLOW.\n\n### YELLOW 13 — A jeszcze dziesiąta część w niej pozos… (werset trzynasty)\nPropozycja: „A jeszcze dziesiąta część w niej pozostanie i znów będzie oddana spaleniu; jak terebint i jak dąb, które przy ścięciu mają pień w sobie, tak święte nasienie będzie jej pniem.” (rekomenduję). Alternatywa: „Jeśli jeszcze dziesiąta część w niej zostanie, znów pójdzie na spalenie; jak terebint i dąb, po ścięciu których pień zostaje, święte nasienie będzie jej pniem.”. Uzasadnienie: ועוד בה עשריה ושבה והיתה לבער כאלה וכאלון אשר בשלכת מצבת בם זרע קדש מצבתה  פ. Status: YELLOW.\n\n### YELLOW 14 — אֲדֹנָי a PAN (wersety pierwszy, ósmy i jedenasty)\nPropozycja: אֲדֹנָי oddawać „Pan” małą literą w odmianie, a יְהוָה jako „PAN” (rekomenduję). Alternatywa: oba tytuły oddawać „PAN”. Uzasadnienie: hebrajski rozróżnia אֲדֹנָי (lemat 136) od יְהוָה (lemat 3068); zapis graficzny zachowuje to rozróżnienie bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 15 — שְׂרָפִים — serafini (werset drugi)\nPropozycja: „serafini” jako transliterację nazwy (rekomenduję). Alternatywa: „płonący” jako przekład znaczenia rdzenia. Uzasadnienie: nazwa występuje tu jako określenie istot stojących nad Panem; transliteracja nie dopisuje ich natury ani nie rozstrzyga etymologii. Status: YELLOW.\n\n### YELLOW 16 — Trzykrotne קָדוֹשׁ i PAN Zastępów (werset trzeci)\nPropozycja: „Święty, Święty, Święty jest PAN Zastępów” (rekomenduję). Alternatywa: „Święty, Święty, Święty PAN Zastępów” bez czasownika „jest”. Uzasadnienie: hebrajski nie ma tu osobnego czasownika „jest”; propozycja dodaje go dla polskiej składni, alternatywa trzyma się elipsy oryginału; żadna nie dopisuje doktryny. Status: YELLOW.\n\n### YELLOW 17 — נִדְמֵיתִי (werset piąty)\nPropozycja: „Jestem zgubiony” (rekomenduję). Alternatywa: „Zamilkłem” albo „jestem stracony”. Uzasadnienie: czasownik dopuszcza pole znaczeń zagłady i milczenia; kontekst wyznania nieczystych warg zostaje decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 18 — רִצְפָּה (werset szósty)\nPropozycja: „rozżarzony węgiel” (rekomenduję). Alternatywa: „rozżarzony kamień”. Uzasadnienie: wyraz oznacza rozżarzony przedmiot z ołtarza wzięty szczypcami; materiał nie jest w wersecie nazwany wprost. Status: YELLOW.\n\n### YELLOW 19 — לָנוּ — „dla nas” (werset ósmy)\nPropozycja: „kto pójdzie dla nas?” dosłownie (rekomenduję). Alternatywa: „kto pójdzie w naszym imieniu?”. Uzasadnienie: liczba mnoga zaimka zachowana bez wyjaśniania, do kogo się odnosi; alternatywa jest interpretacyjna. Status: YELLOW.\n\n### YELLOW 20 — Rozkazy otępienia (werset dziesiąty)\nPropozycja: rozkazy dosłownie: „Uczyń serce tego ludu otępiałym…” (rekomenduję). Alternatywa: tryb oznajmujący o skutku: „Serce tego ludu stanie się otępiałe…”. Uzasadnienie: hebrajskie formy są rozkazujące; propozycja nie łagodzi ich w oznajmienie. Status: YELLOW.\n\n### YELLOW 21 — Dziesiąta część i święte nasienie (werset trzynasty)\nPropozycja: „święte nasienie będzie jej pniem” (rekomenduję). Alternatywa: „święte nasienie jest jej pniem”. Uzasadnienie: מַצַּבְתָּהּ to „jej pień”; czas i składnia zdania nominalnego oraz בְּשַׁלֶּכֶת przy ścięciu drzew są trudne i zostają decyzji Prezesa. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisu ketiw/qere w rozdziale nie ma."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.6.1",
+      "id": "refl.ISA.6",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Izajasz zaczyna od „biada mi”, a kończy na „poślij mnie” — między nimi jest węgiel z ołtarza. Świętość Boga nie miażdży go, lecz oczyszcza wargi do służby, nawet gdy posłanie jest trudne."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się widzeniem Pana na tronie, a nie planem proroka. Zanim padnie pytanie „Kogo poślę?”, usta zostają dotknięte węglem z ołtarza: oczyszczenie poprzedza posłanie. Odpowiedź „Oto jestem, poślij mnie” nie usuwa trudnego słowa o ludzie, który słyszy bez zrozumienia, ani pytania „Jak długo?”. Na końcu, po spustoszeniu, zostaje obraz pnia i świętego nasienia.\n\nPytania: Czy najpierw pozwalam oczyścić wargi, zanim zacznę mówić? Czy odpowiadam gotowością, nie znając całej drogi? Czy umiem pytać „Jak długo?” bez uciekania od posłuszeństwa?\n\nGest na dziś: Wypowiedz dziś jedno czyste, prawdziwe słowo tam, gdzie zwykle mówisz z lęku lub gniewu, i powiedz Bogu: „Oto jestem, poślij mnie”.\n\nModlitwa: Święty Panie Zastępów, dotknij warg moich, oczyść winę moją i naucz mnie słuchać, rozumieć i iść tam, gdzie posyłasz. Amen.\n\n---"
     }
   ],
   "variants": [],
