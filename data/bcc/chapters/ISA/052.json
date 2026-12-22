@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 52",
   "expectedVerseCount": 15,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.57.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA50-ISA59"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/52/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/52/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Zbudź się, zbudź się, Syjonie",
+      "title": "Obudź się, Syjonie",
       "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Za darmo sprzedani, nie za srebro wykupieni",
+      "startVerse": 3,
+      "endVerse": 6
+    },
+    {
+      "title": "Jak piękne są nogi zwiastuna",
+      "startVerse": 7,
+      "endVerse": 10
+    },
+    {
+      "title": "Odejdźcie, nie dotykajcie nieczystego",
+      "startVerse": 11,
+      "endVerse": 12
+    },
+    {
+      "title": "Mój sługa będzie bardzo wyniesiony",
+      "startVerse": 13,
       "endVerse": 15
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.52.1",
       "number": 1,
-      "text": "Zbudź się, zbudź się, przyodziej swoją moc, Syjonie! Przyodziej swoje wspaniałe szaty, Jerozolimo, miasto święte! Bo już nie wejdzie do ciebie nieobrzezany ani nieczysty.",
+      "text": "Obudź się, obudź się, przyodziej swoją siłę, Syjonie; przyodziej szaty swojej chwały, Jerozolimo, święte miasto; bo już nie wejdzie do ciebie nieobrzezany ani nieczysty.",
       "sourceRefs": [
         "orig.ISA.52.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.52.2",
       "number": 2,
-      "text": "Otrząśnij się z prochu, powstań, zasiądź, Jerozolimo! Rozwiąż więzy ze swojej szyi, pojmana córko Syjonu!",
+      "text": "Otrząśnij się z prochu, powstań, zasiądź, Jerozolimo; rozwiąż więzy swojej szyi, pojmana córko Syjonu.",
       "sourceRefs": [
         "orig.ISA.52.2"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.52.4",
       "number": 4,
-      "text": "Bo tak mówi Pan, PAN: Mój lud zstąpił niegdyś do Egiptu, aby tam przebywać jako obcy, a Asyria gnębiła go bez przyczyny.",
+      "text": "Bo tak mówi mój Pan, PAN: Do Egiptu zstąpił najpierw mój lud, aby tam przebywać jako przybysz; a Asyria bez przyczyny go uciskała.",
       "sourceRefs": [
         "orig.ISA.52.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.52.5",
       "number": 5,
-      "text": "A teraz co Ja tu mam — wyrocznia PANA — skoro Mój lud został zabrany za darmo? Jego władcy wyją — wyrocznia PANA — a Moje imię stale, przez cały dzień, jest znieważane.",
+      "text": "A teraz, co Ja tu mam? — wyrocznia PANA — bo mój lud został zabrany za darmo; jego władcy zawodzą — wyrocznia PANA — a moje imię ustawicznie, przez cały dzień, jest znieważane.",
       "sourceRefs": [
         "orig.ISA.52.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.52.6",
       "number": 6,
-      "text": "Dlatego Mój lud pozna Moje imię; dlatego w owym dniu pozna, że Ja jestem Tym, który mówi: Oto Ja jestem!",
+      "text": "Dlatego mój lud pozna moje imię; dlatego w owym dniu pozna, że Ja jestem Tym, który mówi: Oto Ja.",
       "sourceRefs": [
         "orig.ISA.52.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.52.7",
       "number": 7,
-      "text": "Jak piękne są na górach nogi zwiastuna, który ogłasza pokój, zwiastuje dobro, ogłasza zbawienie, który mówi Syjonowi: Twój Bóg króluje!",
+      "text": "Jak piękne są na górach nogi zwiastuna, który ogłasza pokój, zwiastuna dobra, który ogłasza zbawienie, który mówi do Syjonu: Twój Bóg króluje!",
       "sourceRefs": [
         "orig.ISA.52.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.52.8",
       "number": 8,
-      "text": "Głos twoich strażników! Podnoszą głos, razem wołają radośnie, bo oko w oko widzą, jak PAN wraca na Syjon.",
+      "text": "Głos twoich strażników! Podnoszą głos, razem radośnie wołają, bo oko w oko widzą, jak PAN wraca do Syjonu.",
       "sourceRefs": [
         "orig.ISA.52.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.52.9",
       "number": 9,
-      "text": "Wykrzykujcie, wołajcie razem radośnie, ruiny Jerozolimy! Bo PAN pocieszył swój lud, wykupił Jerozolimę.",
+      "text": "Wybuchajcie, wołajcie radośnie razem, ruiny Jerozolimy, bo PAN pocieszył swój lud, wykupił Jerozolimę.",
       "sourceRefs": [
         "orig.ISA.52.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.52.10",
       "number": 10,
-      "text": "PAN odsłonił swoje święte ramię na oczach wszystkich narodów, a wszystkie krańce ziemi zobaczą zbawienie naszego Boga.",
+      "text": "PAN obnażył swoje święte ramię przed oczami wszystkich narodów, a wszystkie krańce ziemi ujrzą zbawienie naszego Boga.",
       "sourceRefs": [
         "orig.ISA.52.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.52.11",
       "number": 11,
-      "text": "Odejdźcie, odejdźcie, wyjdźcie stamtąd, nie dotykajcie nieczystego! Wyjdźcie spośród niego, oczyśćcie się, wy, którzy nosicie naczynia PANA!",
+      "text": "Odejdźcie, odejdźcie, wyjdźcie stamtąd, nieczystego nie dotykajcie; wyjdźcie spośród niej, oczyśćcie się, wy, którzy nosicie naczynia PANA.",
       "sourceRefs": [
         "orig.ISA.52.11"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.52.12",
       "number": 12,
-      "text": "Bo nie wyjdziecie w pośpiechu ani nie pójdziecie w ucieczce, gdyż PAN pójdzie przed wami, a Bóg Izraela będzie waszą tylną strażą.",
+      "text": "Bo nie wyjdziecie w pośpiechu ani nie pójdziecie w ucieczce, bo PAN pójdzie przed wami, a Bóg Izraela będzie waszą tylną strażą.",
       "sourceRefs": [
         "orig.ISA.52.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.52.13",
       "number": 13,
-      "text": "Oto Mój Sługa postąpi roztropnie; będzie wywyższony, podniesiony i bardzo wysoki.",
+      "text": "Oto mój sługa postąpi roztropnie; będzie wywyższony, podniesiony i bardzo wyniesiony.",
       "sourceRefs": [
         "orig.ISA.52.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.52.14",
       "number": 14,
-      "text": "Jak wielu zdumiało się nad tobą — tak zniekształcony, nieludzki był jego wygląd, a jego postać niepodobna do synów człowieczych —",
+      "text": "Jak wielu zdumiało się nad tobą — tak zniekształcony, bardziej niż człowiek, był jego wygląd, a jego postać bardziej niż synów ludzkich —",
       "sourceRefs": [
         "orig.ISA.52.14"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.52.15",
       "number": 15,
-      "text": "tak pokropi wiele narodów; królowie zamkną przed nim usta, bo zobaczą to, czego im nie opowiadano, i zrozumieją to, czego nie słyszeli.",
+      "text": "tak pokropi wiele narodów; królowie zamkną wobec niego swoje usta, bo ujrzą to, czego im nie opowiedziano, a zrozumieją to, czego nie słyszeli.",
       "sourceRefs": [
         "orig.ISA.52.15"
       ]
@@ -156,91 +176,91 @@
     {
       "id": "orig.ISA.52.1",
       "verseNumber": 1,
-      "text": "עוּרִי עוּרִי לִבְשִׁי עֻזֵּךְ צִיּוֹן לִבְשִׁי בִּגְדֵי תִפְאַרְתֵּךְ יְרוּשָׁלִַם עִיר הַקֹּדֶשׁ כִּי לֹא יוֹסִיף יָבֹא בָךְ עוֹד עָרֵל וְטָמֵא ׃ Lematy: עוּרִי (5782); עוּרִי (5782); לִבְשִׁי (3847); עֻזֵּךְ (5797); צִיּוֹן (6726); לִבְשִׁי (3847); בִּגְדֵי (899 b); תִפְאַרְתֵּךְ (8597); יְרוּשָׁלִַם (3389); עִיר (5892 b); הַקֹּדֶשׁ (d/6944); כִּי (3588 a); לֹא (3808); יוֹסִיף (3254); יָבֹא (935); בָךְ (b); עוֹד (5750); עָרֵל (6189); וְטָמֵא (c/2931)."
+      "text": "עוּרִ֥י עוּרִ֛י לִבְשִׁ֥י עֻזֵּ֖ךְ צִיּ֑וֹן לִבְשִׁ֣י ׀ בִּגְדֵ֣י תִפְאַרְתֵּ֗ךְ יְרוּשָׁלִַ֨ם֙ עִ֣יר הַקֹּ֔דֶשׁ כִּ֣י לֹ֥א יוֹסִ֛יף יָבֹא־בָ֥ךְ ע֖וֹד עָרֵ֥ל וְטָמֵֽא ׃ Lematy: עוּרִ֥י (5782; HVqv2fs); עוּרִ֛י (5782; HVqv2fs); לִבְשִׁ֥י (3847; HVqv2fs); עֻזֵּ֖ךְ (5797; HNcmsc/Sp2fs); צִיּ֑וֹן (6726; HNp); לִבְשִׁ֣י (3847; HVqv2fs); בִּגְדֵ֣י (899 b; HNcmpc); תִפְאַרְתֵּ֗ךְ (8597; HNcfsc/Sp2fs); יְרוּשָׁלִַ֨ם֙ (3389; HNp); עִ֣יר (5892 b; HNcfsc); הַקֹּ֔דֶשׁ (d/6944; HTd/Ncmsa); כִּ֣י (3588 a; HC); לֹ֥א (3808; HTn); יוֹסִ֛יף (3254; HVhi3ms); יָבֹא (935; HVqi3ms); בָ֥ךְ (b; HR/Sp2fs); ע֖וֹד (5750; HD); עָרֵ֥ל (6189; HAamsa); וְטָמֵֽא (c/2931; HC/Aamsa)."
     },
     {
       "id": "orig.ISA.52.2",
       "verseNumber": 2,
-      "text": "הִתְנַעֲרִי מֵעָפָר קוּמִי שְּׁבִי יְרוּשָׁלִָם התפתחו הִתְפַּתְּחִי מוֹסְרֵי צַוָּארֵךְ שְׁבִיָּה בַּת צִיּוֹן ׃ Lematy: הִתְנַעֲרִי (5287); מֵעָפָר (m/6083); קוּמִי (6965 b); שְּׁבִי (3427); יְרוּשָׁלִָם (3389); התפתחו (6605 a); הִתְפַּתְּחִי (6605 a); מוֹסְרֵי (4147); צַוָּארֵךְ (6677 a); שְׁבִיָּה (7628 b); בַּת (1323); צִיּוֹן (6726)."
+      "text": "הִתְנַעֲרִ֧י מֵעָפָ֛ר ק֥וּמִי שְּׁבִ֖י יְרֽוּשָׁלִָ֑ם [ketiw: התפתחו] הִֽתְפַּתְּחִי֙ מוֹסְרֵ֣י צַוָּארֵ֔ךְ שְׁבִיָּ֖ה בַּת־צִיּֽוֹן ׃ ס Lematy: הִתְנַעֲרִ֧י (5287; HVtv2fs); מֵעָפָ֛ר (m/6083; HR/Ncmsa); ק֥וּמִי (6965 b; HVqv2fs); שְּׁבִ֖י (3427; HVqv2fs); יְרֽוּשָׁלִָ֑ם (3389; HNp); הִֽתְפַּתְּחִי֙ (6605 a; HVtv2fs); מוֹסְרֵ֣י (4147; HNcbpc); צַוָּארֵ֔ךְ (6677 a; HNcmsc/Sp2fs); שְׁבִיָּ֖ה (7628 b; HAafsa); בַּת (1323; HNcfsc); צִיּֽוֹן (6726; HNp)."
     },
     {
       "id": "orig.ISA.52.3",
       "verseNumber": 3,
-      "text": "כִּי כֹה אָמַר יְהוָה חִנָּם נִמְכַּרְתֶּם וְלֹא בְכֶסֶף תִּגָּאֵלוּ ׃ Lematy: כִּי (3588 a); כֹה (3541); אָמַר (559); יְהוָה (3068); חִנָּם (2600); נִמְכַּרְתֶּם (4376); וְלֹא (c/3808); בְכֶסֶף (b/3701); תִּגָּאֵלוּ (1350 a)."
+      "text": "כִּֽי־כֹה֙ אָמַ֣ר יְהוָ֔ה חִנָּ֖ם נִמְכַּרְתֶּ֑ם וְלֹ֥א בְכֶ֖סֶף תִּגָּאֵֽלוּ ׃ Lematy: כִּֽי (3588 a; HC); כֹה֙ (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); חִנָּ֖ם (2600; HD); נִמְכַּרְתֶּ֑ם (4376; HVNp2mp); וְלֹ֥א (c/3808; HC/Tn); בְכֶ֖סֶף (b/3701; HR/Ncmsa); תִּגָּאֵֽלוּ (1350 a; HVNi2mp)."
     },
     {
       "id": "orig.ISA.52.4",
       "verseNumber": 4,
-      "text": "כִּי כֹה אָמַר אֲדֹנָי יְהוִה מִצְרַיִם יָרַד עַמִּי בָרִאשֹׁנָה לָגוּר שָׁם וְאַשּׁוּר בְּאֶפֶס עֲשָׁקוֹ ׃ Lematy: כִּי (3588 a); כֹה (3541); אָמַר (559); אֲדֹנָי (136); יְהוִה (3069); מִצְרַיִם (4714); יָרַד (3381); עַמִּי (5971 a); בָרִאשֹׁנָה (b/7223); לָגוּר (l/1481 a); שָׁם (8033); וְאַשּׁוּר (c/804); בְּאֶפֶס (b/657 a); עֲשָׁקוֹ (6231)."
+      "text": "כִּ֣י כֹ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה מִצְרַ֛יִם יָֽרַד־עַמִּ֥י בָרִֽאשֹׁנָ֖ה לָג֣וּר שָׁ֑ם וְאַשּׁ֖וּר בְּאֶ֥פֶס עֲשָׁקֽוֹ ׃ Lematy: כִּ֣י (3588 a; HC); כֹ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); מִצְרַ֛יִם (4714; HNp); יָֽרַד (3381; HVqp3ms); עַמִּ֥י (5971 a; HNcmsc/Sp1cs); בָרִֽאשֹׁנָ֖ה (b/7223; HRd/Aafsa); לָג֣וּר (l/1481 a; HR/Vqc); שָׁ֑ם (8033; HD); וְאַשּׁ֖וּר (c/804; HC/Np); בְּאֶ֥פֶס (b/657 a; HR/Ncmsa); עֲשָׁקֽוֹ (6231; HVqp3ms/Sp3ms)."
     },
     {
       "id": "orig.ISA.52.5",
       "verseNumber": 5,
-      "text": "וְעַתָּה מי לי מַה לִּי פֹה נְאֻם יְהוָה כִּי לֻקַּח עַמִּי חִנָּם משלו מֹשְׁלָיו יְהֵילִילוּ נְאֻם יְהוָה וְתָמִיד כָּל הַיּוֹם שְׁמִי מִנֹּאָץ ׃ Lematy: וְעַתָּה (c/6258); מי (4100); לי (l); מַה (4100); לִּי (l); פֹה (6311); נְאֻם (5002); יְהוָה (3068); כִּי (3588 a); לֻקַּח (3947); עַמִּי (5971 a); חִנָּם (2600); משלו (4910); מֹשְׁלָיו (4910); יְהֵילִילוּ (3213); נְאֻם (5002); יְהוָה (3068); וְתָמִיד (c/8548); כָּל (3605); הַיּוֹם (d/3117); שְׁמִי (8034); מִנֹּאָץ (5006)."
+      "text": "וְעַתָּ֤ה [ketiw: מי־לי] מַה־לִּי־פֹה֙ נְאֻם־יְהוָ֔ה כִּֽי־לֻקַּ֥ח עַמִּ֖י חִנָּ֑ם [ketiw: משלו] מֹשְׁלָ֤יו יְהֵילִ֨ילוּ֙ נְאֻם־יְהוָ֔ה וְתָמִ֥יד כָּל־הַיּ֖וֹם שְׁמִ֥י מִנֹּאָֽץ ׃ Lematy: וְעַתָּ֤ה (c/6258; HC/D); מַה (4100; HTi); לִּי (l; HR/Sp1cs); פֹה֙ (6311; HD); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); כִּֽי (3588 a; HC); לֻקַּ֥ח (3947; HVPp3ms); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); חִנָּ֑ם (2600; HD); מֹשְׁלָ֤יו (4910; HVqrmpc/Sp3ms); יְהֵילִ֨ילוּ֙ (3213; HVhi3mp); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); וְתָמִ֥יד (c/8548; HC/Ncmsa); כָּל (3605; HNcmsc); הַיּ֖וֹם (d/3117; HTd/Ncmsa); שְׁמִ֥י (8034; HNcmsc/Sp1cs); מִנֹּאָֽץ (5006; HVrsmsa)."
     },
     {
       "id": "orig.ISA.52.6",
       "verseNumber": 6,
-      "text": "לָכֵן יֵדַע עַמִּי שְׁמִי לָכֵן בַּיּוֹם הַהוּא כִּי אֲנִי הוּא הַמְדַבֵּר הִנֵּנִי ׃ Lematy: לָכֵן (l/3651 c); יֵדַע (3045); עַמִּי (5971 a); שְׁמִי (8034); לָכֵן (l/3651 c); בַּיּוֹם (b/3117); הַהוּא (d/1931); כִּי (3588 a); אֲנִי (589); הוּא (1931); הַמְדַבֵּר (d/1696); הִנֵּנִי (2005)."
+      "text": "לָכֵ֛ן יֵדַ֥ע עַמִּ֖י שְׁמִ֑י לָכֵן֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־אֲנִי־ה֥וּא הַֽמְדַבֵּ֖ר הִנֵּֽנִי ׃ Lematy: לָכֵ֛ן (l/3651 c; HR/D); יֵדַ֥ע (3045; HVqi3ms); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); שְׁמִ֑י (8034; HNcmsc/Sp1cs); לָכֵן֙ (l/3651 c; HR/D); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֔וּא (d/1931; HTd/Pp3ms); כִּֽי (3588 a; HC); אֲנִי (589; HPp1cs); ה֥וּא (1931; HPp3ms); הַֽמְדַבֵּ֖ר (d/1696; HTd/Vprmsa); הִנֵּֽנִי (2005; HTm/Sp1cs)."
     },
     {
       "id": "orig.ISA.52.7",
       "verseNumber": 7,
-      "text": "מַה נָּאווּ עַל הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם מְבַשֵּׂר טוֹב מַשְׁמִיעַ יְשׁוּעָה אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ ׃ Lematy: מַה (4100); נָּאווּ (4998); עַל (5921 a); הֶהָרִים (d/2022); רַגְלֵי (7272); מְבַשֵּׂר (1319); מַשְׁמִיעַ (8085); שָׁלוֹם (7965); מְבַשֵּׂר (1319); טוֹב (2896 b); מַשְׁמִיעַ (8085); יְשׁוּעָה (3444); אֹמֵר (559); לְצִיּוֹן (l/6726); מָלַךְ (4427 a); אֱלֹהָיִךְ (430)."
+      "text": "מַה־נָּאו֨וּ עַל־הֶהָרִ֜ים רַגְלֵ֣י מְבַשֵּׂ֗ר מַשְׁמִ֧יעַ שָׁל֛וֹם מְבַשֵּׂ֥ר ט֖וֹב מַשְׁמִ֣יעַ יְשׁוּעָ֑ה אֹמֵ֥ר לְצִיּ֖וֹן מָלַ֥ךְ אֱלֹהָֽיִךְ ׃ Lematy: מַה (4100; HTi); נָּאו֨וּ (4998; HVqp3cp); עַל (5921 a; HR); הֶהָרִ֜ים (d/2022; HTd/Ncmpa); רַגְלֵ֣י (7272; HNcfdc); מְבַשֵּׂ֗ר (1319; HVprmsa); מַשְׁמִ֧יעַ (8085; HVhrmsa); שָׁל֛וֹם (7965; HNcmsa); מְבַשֵּׂ֥ר (1319; HVprmsa); ט֖וֹב (2896 b; HAamsa); מַשְׁמִ֣יעַ (8085; HVhrmsa); יְשׁוּעָ֑ה (3444; HNcfsa); אֹמֵ֥ר (559; HVqrmsa); לְצִיּ֖וֹן (l/6726; HR/Np); מָלַ֥ךְ (4427 a; HVqp3ms); אֱלֹהָֽיִךְ (430; HNcmpc/Sp2fs)."
     },
     {
       "id": "orig.ISA.52.8",
       "verseNumber": 8,
-      "text": "קוֹל צֹפַיִךְ נָשְׂאוּ קוֹל יַחְדָּו יְרַנֵּנוּ כִּי עַיִן בְּעַיִן יִרְאוּ בְּשׁוּב יְהוָה צִיּוֹן ׃ Lematy: קוֹל (6963 a); צֹפַיִךְ (6822); נָשְׂאוּ (5375); קוֹל (6963 a); יַחְדָּו (3162 b); יְרַנֵּנוּ (7442 b); כִּי (3588 a); עַיִן (5869 a); בְּעַיִן (b/5869 a); יִרְאוּ (7200); בְּשׁוּב (b/7725); יְהוָה (3068); צִיּוֹן (6726)."
+      "text": "ק֥וֹל צֹפַ֛יִךְ נָ֥שְׂאוּ ק֖וֹל יַחְדָּ֣ו יְרַנֵּ֑נוּ כִּ֣י עַ֤יִן בְּעַ֨יִן֙ יִרְא֔וּ בְּשׁ֥וּב יְהוָ֖ה צִיּֽוֹן ׃ Lematy: ק֥וֹל (6963 a; HNcmsc); צֹפַ֛יִךְ (6822; HVqrmpc/Sp2fs); נָ֥שְׂאוּ (5375; HVqp3cp); ק֖וֹל (6963 a; HNcmsa); יַחְדָּ֣ו (3162 b; HD); יְרַנֵּ֑נוּ (7442 b; HVpi3mp); כִּ֣י (3588 a; HC); עַ֤יִן (5869 a; HNcbsa); בְּעַ֨יִן֙ (b/5869 a; HR/Ncbsa); יִרְא֔וּ (7200; HVqi3mp); בְּשׁ֥וּב (b/7725; HR/Vqc); יְהוָ֖ה (3068; HNp); צִיּֽוֹן (6726; HNp)."
     },
     {
       "id": "orig.ISA.52.9",
       "verseNumber": 9,
-      "text": "פִּצְחוּ רַנְּנוּ יַחְדָּו חָרְבוֹת יְרוּשָׁלִָם כִּי נִחַם יְהוָה עַמּוֹ גָּאַל יְרוּשָׁלִָם ׃ Lematy: פִּצְחוּ (6476); רַנְּנוּ (7442 b); יַחְדָּו (3162 b); חָרְבוֹת (2723); יְרוּשָׁלִָם (3389); כִּי (3588 a); נִחַם (5162); יְהוָה (3068); עַמּוֹ (5971 a); גָּאַל (1350 a); יְרוּשָׁלִָם (3389)."
+      "text": "פִּצְח֤וּ רַנְּנוּ֙ יַחְדָּ֔ו חָרְב֖וֹת יְרוּשָׁלִָ֑ם כִּֽי־נִחַ֤ם יְהוָה֙ עַמּ֔וֹ גָּאַ֖ל יְרוּשָׁלִָֽם ׃ Lematy: פִּצְח֤וּ (6476; HVqv2mp); רַנְּנוּ֙ (7442 b; HVpv2mp); יַחְדָּ֔ו (3162 b; HD); חָרְב֖וֹת (2723; HNcfpc); יְרוּשָׁלִָ֑ם (3389; HNp); כִּֽי (3588 a; HC); נִחַ֤ם (5162; HVpp3ms); יְהוָה֙ (3068; HNp); עַמּ֔וֹ (5971 a; HNcmsc/Sp3ms); גָּאַ֖ל (1350 a; HVqp3ms); יְרוּשָׁלִָֽם (3389; HNp)."
     },
     {
       "id": "orig.ISA.52.10",
       "verseNumber": 10,
-      "text": "חָשַׂף יְהוָה אֶת זְרוֹעַ קָדְשׁוֹ לְעֵינֵי כָּל הַגּוֹיִם וְרָאוּ כָּל אַפְסֵי אָרֶץ אֵת יְשׁוּעַת אֱלֹהֵינוּ ׃ Lematy: חָשַׂף (2834); יְהוָה (3068); אֶת (853); זְרוֹעַ (2220); קָדְשׁוֹ (6944); לְעֵינֵי (l/5869 a); כָּל (3605); הַגּוֹיִם (d/1471 a); וְרָאוּ (c/7200); כָּל (3605); אַפְסֵי (657 a); אָרֶץ (776); אֵת (853); יְשׁוּעַת (3444); אֱלֹהֵינוּ (430)."
+      "text": "חָשַׂ֤ף יְהוָה֙ אֶת־זְר֣וֹעַ קָדְשׁ֔וֹ לְעֵינֵ֖י כָּל־הַגּוֹיִ֑ם וְרָאוּ֙ כָּל־אַפְסֵי־אָ֔רֶץ אֵ֖ת יְשׁוּעַ֥ת אֱלֹהֵֽינוּ ׃ ס Lematy: חָשַׂ֤ף (2834; HVqp3ms); יְהוָה֙ (3068; HNp); אֶת (853; HTo); זְר֣וֹעַ (2220; HNcbsc); קָדְשׁ֔וֹ (6944; HNcmsc/Sp3ms); לְעֵינֵ֖י (l/5869 a; HR/Ncbdc); כָּל (3605; HNcmsc); הַגּוֹיִ֑ם (d/1471 a; HTd/Ncmpa); וְרָאוּ֙ (c/7200; HC/Vqq3cp); כָּל (3605; HNcmsc); אַפְסֵי (657 a; HNcmpc); אָ֔רֶץ (776; HNcbsa); אֵ֖ת (853; HTo); יְשׁוּעַ֥ת (3444; HNcfsc); אֱלֹהֵֽינוּ (430; HNcmpc/Sp1cp)."
     },
     {
       "id": "orig.ISA.52.11",
       "verseNumber": 11,
-      "text": "סוּרוּ סוּרוּ צְאוּ מִשָּׁם טָמֵא אַל תִּגָּעוּ צְאוּ מִתּוֹכָהּ הִבָּרוּ נֹשְׂאֵי כְּלֵי יְהוָה ׃ Lematy: סוּרוּ (5493); סוּרוּ (5493); צְאוּ (3318); מִשָּׁם (m/8033); טָמֵא (2931); אַל (408); תִּגָּעוּ (5060); צְאוּ (3318); מִתּוֹכָהּ (m/8432); הִבָּרוּ (1305); נֹשְׂאֵי (5375); כְּלֵי (3627); יְהוָה (3068)."
+      "text": "ס֤וּרוּ ס֨וּרוּ֙ צְא֣וּ מִשָּׁ֔ם טָמֵ֖א אַל־תִּגָּ֑עוּ צְא֣וּ מִתּוֹכָ֔הּ הִבָּ֕רוּ נֹשְׂאֵ֖י כְּלֵ֥י יְהוָֽה ׃ Lematy: ס֤וּרוּ (5493; HVqv2mp); ס֨וּרוּ֙ (5493; HVqv2mp); צְא֣וּ (3318; HVqv2mp); מִשָּׁ֔ם (m/8033; HR/D); טָמֵ֖א (2931; HAamsa); אַל (408; HTn); תִּגָּ֑עוּ (5060; HVqj2mp); צְא֣וּ (3318; HVqv2mp); מִתּוֹכָ֔הּ (m/8432; HR/Ncmsc/Sp3fs); הִבָּ֕רוּ (1305; HVNv2mp); נֹשְׂאֵ֖י (5375; HVqrmpc); כְּלֵ֥י (3627; HNcmpc); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.52.12",
       "verseNumber": 12,
-      "text": "כִּי לֹא בְחִפָּזוֹן תֵּצֵאוּ וּבִמְנוּסָה לֹא תֵלֵכוּן כִּי הֹלֵךְ לִפְנֵיכֶם יְהוָה וּמְאַסִּפְכֶם אֱלֹהֵי יִשְׂרָאֵל ׃ Lematy: כִּי (3588 a); לֹא (3808); בְחִפָּזוֹן (b/2649); תֵּצֵאוּ (3318); וּבִמְנוּסָה (c/b/4499); לֹא (3808); תֵלֵכוּן (3212); כִּי (3588 a); הֹלֵךְ (1980); לִפְנֵיכֶם (l/6440); יְהוָה (3068); וּמְאַסִּפְכֶם (c/622); אֱלֹהֵי (430); יִשְׂרָאֵל (3478)."
+      "text": "כִּ֣י לֹ֤א בְחִפָּזוֹן֙ תֵּצֵ֔אוּ וּבִמְנוּסָ֖ה לֹ֣א תֵלֵכ֑וּן כִּֽי־הֹלֵ֤ךְ לִפְנֵיכֶם֙ יְהוָ֔ה וּמְאַסִּפְכֶ֖ם אֱלֹהֵ֥י יִשְׂרָאֵֽל ׃ ס Lematy: כִּ֣י (3588 a; HC); לֹ֤א (3808; HTn); בְחִפָּזוֹן֙ (b/2649; HR/Ncmsa); תֵּצֵ֔אוּ (3318; HVqi2mp); וּבִמְנוּסָ֖ה (c/b/4499; HC/R/Ncfsa); לֹ֣א (3808; HTn); תֵלֵכ֑וּן (3212; HVqi2mp/Sn); כִּֽי (3588 a; HC); הֹלֵ֤ךְ (1980; HVqrmsa); לִפְנֵיכֶם֙ (l/6440; HR/Ncbpc/Sp2mp); יְהוָ֔ה (3068; HNp); וּמְאַסִּפְכֶ֖ם (c/622; HC/Vprmsc/Sp2mp); אֱלֹהֵ֥י (430; HNcmpc); יִשְׂרָאֵֽל (3478; HNp)."
     },
     {
       "id": "orig.ISA.52.13",
       "verseNumber": 13,
-      "text": "הִנֵּה יַשְׂכִּיל עַבְדִּי יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד ׃ Lematy: הִנֵּה (2009); יַשְׂכִּיל (7919 a); עַבְדִּי (5650); יָרוּם (7311 a); וְנִשָּׂא (c/5375); וְגָבַהּ (c/1361); מְאֹד (3966)."
+      "text": "הִנֵּ֥ה יַשְׂכִּ֖יל עַבְדִּ֑י יָר֧וּם וְנִשָּׂ֛א וְגָבַ֖הּ מְאֹֽד ׃ Lematy: הִנֵּ֥ה (2009; HTm); יַשְׂכִּ֖יל (7919 a; HVhi3ms); עַבְדִּ֑י (5650; HNcmsc/Sp1cs); יָר֧וּם (7311 a; HVqi3ms); וְנִשָּׂ֛א (c/5375; HC/VNq3ms); וְגָבַ֖הּ (c/1361; HC/Vqq3ms); מְאֹֽד (3966; HD)."
     },
     {
       "id": "orig.ISA.52.14",
       "verseNumber": 14,
-      "text": "כַּאֲשֶׁר שָׁמְמוּ עָלֶיךָ רַבִּים כֵּן מִשְׁחַת מֵאִישׁ מַרְאֵהוּ וְתֹאֲרוֹ מִבְּנֵי אָדָם ׃ Lematy: כַּאֲשֶׁר (k/834 d); שָׁמְמוּ (8074); עָלֶיךָ (5921 a); רַבִּים (7227 a); כֵּן (3651 c); מִשְׁחַת (4893 a); מֵאִישׁ (m/376); מַרְאֵהוּ (4758); וְתֹאֲרוֹ (c/8389); מִבְּנֵי (m/1121 a); אָדָם (120)."
+      "text": "כַּאֲשֶׁ֨ר שָׁמְמ֤וּ עָלֶ֨יךָ֙ רַבִּ֔ים כֵּן־מִשְׁחַ֥ת מֵאִ֖ישׁ מַרְאֵ֑הוּ וְתֹאֲר֖וֹ מִבְּנֵ֥י אָדָֽם ׃ Lematy: כַּאֲשֶׁ֨ר (k/834 d; HR/Tr); שָׁמְמ֤וּ (8074; HVqp3cp); עָלֶ֨יךָ֙ (5921 a; HR/Sp2ms); רַבִּ֔ים (7227 a; HAampa); כֵּן (3651 c; HTm); מִשְׁחַ֥ת (4893 a; HNcmsc); מֵאִ֖ישׁ (m/376; HR/Ncmsa); מַרְאֵ֑הוּ (4758; HNcmsc/Sp3ms); וְתֹאֲר֖וֹ (c/8389; HC/Ncmsc/Sp3ms); מִבְּנֵ֥י (m/1121 a; HR/Ncmpc); אָדָֽם (120; HNcmsa)."
     },
     {
       "id": "orig.ISA.52.15",
       "verseNumber": 15,
-      "text": "כֵּן יַזֶּה גּוֹיִם רַבִּים עָלָיו יִקְפְּצוּ מְלָכִים פִּיהֶם כִּי אֲשֶׁר לֹא סֻפַּר לָהֶם רָאוּ וַאֲשֶׁר לֹא שָׁמְעוּ הִתְבּוֹנָנוּ ׃ Lematy: כֵּן (3651 c); יַזֶּה (5137 b); גּוֹיִם (1471 a); רַבִּים (7227 a); עָלָיו (5921 a); יִקְפְּצוּ (7092); מְלָכִים (4428); פִּיהֶם (6310); כִּי (3588 a); אֲשֶׁר (834 a); לֹא (3808); סֻפַּר (5608 a); לָהֶם (l); רָאוּ (7200); וַאֲשֶׁר (c/834 a); לֹא (3808); שָׁמְעוּ (8085); הִתְבּוֹנָנוּ (995)."
+      "text": "כֵּ֤ן יַזֶּה֙ גּוֹיִ֣ם רַבִּ֔ים עָלָ֛יו יִקְפְּצ֥וּ מְלָכִ֖ים פִּיהֶ֑ם כִּ֠י אֲשֶׁ֨ר לֹֽא־סֻפַּ֤ר לָהֶם֙ רָא֔וּ וַאֲשֶׁ֥ר לֹֽא־שָׁמְע֖וּ הִתְבּוֹנָֽנוּ ׃ Lematy: כֵּ֤ן (3651 c; HTm); יַזֶּה֙ (5137 b; HVhi3ms); גּוֹיִ֣ם (1471 a; HNcmpa); רַבִּ֔ים (7227 a; HAampa); עָלָ֛יו (5921 a; HR/Sp3ms); יִקְפְּצ֥וּ (7092; HVqi3mp); מְלָכִ֖ים (4428; HNcmpa); פִּיהֶ֑ם (6310; HNcmsc/Sp3mp); כִּ֠י (3588 a; HC); אֲשֶׁ֨ר (834 a; HTr); לֹֽא (3808; HTn); סֻפַּ֤ר (5608 a; HVPp3ms); לָהֶם֙ (l; HR/Sp3mp); רָא֔וּ (7200; HVqp3cp); וַאֲשֶׁ֥ר (c/834 a; HC/Tr); לֹֽא (3808; HTn); שָׁמְע֖וּ (8085; HVqp3cp); הִתְבּוֹנָֽנוּ (995; HVrp3cp)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.52.1",
+      "id": "study.ISA.52",
       "title": "Warstwa Głębia",
-      "text": "Przebudzenie Syjonu jest przyodzianiem się w moc i wspaniałe szaty: świętość miasta i uwolnienie z więzów idą razem. „Za darmo sprzedani — nie za srebro wykupieni”: wykupienie jest darem PANA, a Jego imię, znieważane przez cały dzień, zostanie poznane przez lud. Zwiastun pokoju ogłasza: Twój Bóg króluje. Strażnicy widzą powrót PANA na Syjon oko w oko, a ruiny wołają radośnie. Wyjście ludu nie jest ucieczką w pośpiechu: PAN idzie przed nimi, a Bóg Izraela zamyka pochód. Ostatnie trzy wersety otwierają pieśń o Słudze: wywyższonym i zarazem zniekształconym, przed którym królowie milkną. Tożsamości Sługi rozdział nie rozstrzyga; tekst zachowuje napięcie między uniżeniem a wywyższeniem. Karty decyzji יַזֶּה (werset piętnasty). A) „pokropi wiele narodów” (rekomenduję; czasownik kropienia, obraz oczyszczenia) czy B) „zadziwi wiele narodów” (według innego odczytania rdzenia)? Status: YELLOW. מְאַסִּפְכֶם (werset dwunasty). A) „będzie waszą tylną strażą” (rekomenduję; Bóg zbiera pochód od tyłu) czy B) „będzie was zbierał” (dosłowniej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 15; wersety Przekładu: 15; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: Syjon ma się obudzić i przyodziać szaty chwały; lud sprzedany za darmo zostanie wykupiony nie za srebro; zwiastun ogłasza pokój i zbawienie; wyjście bez pośpiechu pod strażą PANA; mój sługa będzie wywyższony, choć jego wygląd był zniekształcony, a królowie zamkną wobec niego usta.\n- עורי עורי לבשי עזך ציון לבשי ׀ בגדי תפארתך ירושלם עיר הקדש כי לא יוסיף יבא־בך עוד ערל וטמא ׃ (werset pierwszym) oddano „Obudź się, obudź się, przyodziej swoją siłę, Syjonie; przyodziej szaty swojej chwały, Jerozolimo, święte miasto; bo już nie wejdzie do ciebie nieobrzezany ani nieczysty.” — karta decyzji YELLOW poniżej.\n- התנערי מעפר קומי שבי ירושלם [ketiw: התפתחו] התפתחי מוסרי צוארך שביה בת־ציון ׃ ס (werset drugim) oddano „Otrząśnij się z prochu, powstań, zasiądź, Jerozolimo; rozwiąż więzy swojej szyi, pojmana córko Syjonu.” — karta decyzji YELLOW poniżej.\n- כי־כה אמר יהוה חנם נמכרתם ולא בכסף תגאלו ׃ (werset trzecim) oddano „Bo tak mówi PAN: Za darmo zostaliście sprzedani i nie za srebro zostaniecie wykupieni.” — karta decyzji YELLOW poniżej.\n- כי כה אמר אדני יהוה מצרים ירד־עמי בראשנה לגור שם ואשור באפס עשקו ׃ (werset czwartym) oddano „Bo tak mówi mój Pan, PAN: Do Egiptu zstąpił najpierw mój lud, aby tam przebywać jako przybysz; a Asyria bez przyczyny go uciskała.” — karta decyzji YELLOW poniżej.\n- ועתה [ketiw: מי־לי] מה־לי־פה נאם־יהוה כי־לקח עמי חנם [ketiw: משלו] משליו יהילילו נאם־יהוה ותמיד כל־היום שמי מנאץ ׃ (werset piątym) oddano „A teraz, co Ja tu mam? — wyrocznia PANA — bo mój lud został zabrany za darmo; jego władcy zawodzą — wyrocznia PANA — a moje imię ustawicznie, przez cały dzień, jest znieważane.” — karta decyzji YELLOW poniżej.\n- לכן ידע עמי שמי לכן ביום ההוא כי־אני־הוא המדבר הנני ׃ (werset szóstym) oddano „Dlatego mój lud pozna moje imię; dlatego w owym dniu pozna, że Ja jestem Tym, który mówi: Oto Ja.” — karta decyzji YELLOW poniżej.\n- מה־נאוו על־ההרים רגלי מבשר משמיע שלום מבשר טוב משמיע ישועה אמר לציון מלך אלהיך ׃ (werset siódmym) oddano „Jak piękne są na górach nogi zwiastuna, który ogłasza pokój, zwiastuna dobra, który ogłasza zbawienie, który mówi do Syjonu: Twój Bóg króluje!” — karta decyzji YELLOW poniżej.\n- קול צפיך נשאו קול יחדו ירננו כי עין בעין יראו בשוב יהוה ציון ׃ (werset ósmym) oddano „Głos twoich strażników! Podnoszą głos, razem radośnie wołają, bo oko w oko widzą, jak PAN wraca do Syjonu.” — karta decyzji YELLOW poniżej.\n- פצחו רננו יחדו חרבות ירושלם כי־נחם יהוה עמו גאל ירושלם ׃ (werset dziewiątym) oddano „Wybuchajcie, wołajcie radośnie razem, ruiny Jerozolimy, bo PAN pocieszył swój lud, wykupił Jerozolimę.”.\n- חשף יהוה את־זרוע קדשו לעיני כל־הגוים וראו כל־אפסי־ארץ את ישועת אלהינו ׃ ס (werset dziesiątym) oddano „PAN obnażył swoje święte ramię przed oczami wszystkich narodów, a wszystkie krańce ziemi ujrzą zbawienie naszego Boga.” — karta decyzji YELLOW poniżej.\n- סורו סורו צאו משם טמא אל־תגעו צאו מתוכה הברו נשאי כלי יהוה ׃ (werset jedenastym) oddano „Odejdźcie, odejdźcie, wyjdźcie stamtąd, nieczystego nie dotykajcie; wyjdźcie spośród niej, oczyśćcie się, wy, którzy nosicie naczynia PANA.”.\n- כי לא בחפזון תצאו ובמנוסה לא תלכון כי־הלך לפניכם יהוה ומאספכם אלהי ישראל ׃ ס (werset dwunastym) oddano „Bo nie wyjdziecie w pośpiechu ani nie pójdziecie w ucieczce, bo PAN pójdzie przed wami, a Bóg Izraela będzie waszą tylną strażą.” — karta decyzji YELLOW poniżej.\n- הנה ישכיל עבדי ירום ונשא וגבה מאד ׃ (werset trzynastym) oddano „Oto mój sługa postąpi roztropnie; będzie wywyższony, podniesiony i bardzo wyniesiony.” — karta decyzji YELLOW poniżej.\n- כאשר שממו עליך רבים כן־משחת מאיש מראהו ותארו מבני אדם ׃ (werset czternastym) oddano „Jak wielu zdumiało się nad tobą — tak zniekształcony, bardziej niż człowiek, był jego wygląd, a jego postać bardziej niż synów ludzkich —” — karta decyzji YELLOW poniżej.\n- כן יזה גוים רבים עליו יקפצו מלכים פיהם כי אשר לא־ספר להם ראו ואשר לא־שמעו התבוננו ׃ (werset piętnastym) oddano „tak pokropi wiele narodów; królowie zamkną wobec niego swoje usta, bo ujrzą to, czego im nie opowiedziano, a zrozumieją to, czego nie słyszeli.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale dziewięć razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisy ketiw/qere w wersetach: drugim oraz dwukrotnie w piątym, przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — święte miasto (werset pierwszym)\nPropozycja: „Jerozolimo, święte miasto” (rekomenduję). Alternatywa: „Jerozolimo, miasto świętości”. Uzasadnienie: יְרוּשָׁלִַם עִיר הַקֹּדֶשׁ — dosłownie miasto świętości; propozycja zachowuje sens w naturalnej polszczyźnie, a para nieobrzezany i nieczysty zostaje bez łagodzenia. Status: YELLOW.\n\n### YELLOW 2 — ketiw/qere: rozwiąż więzy swojej szyi (werset drugim)\nPropozycja: „rozwiąż więzy swojej szyi, pojmana córko Syjonu” (za qere הִתְפַּתְּחִי, forma żeńska liczby pojedynczej) (rekomenduję). Alternatywa: forma ketiw הִתְפַּתְּחוּ (liczba mnoga): „rozwiążcie więzy”. Uzasadnienie: Zapis ketiw/qere odnotowany w warstwie Oryginału; Przekład za qere, zgodnym z adresatką całego wersetu, Jerozolimą i córką Syjonu. Status: YELLOW.\n\n### YELLOW 3 — za darmo sprzedani, nie za srebro wykupieni (werset trzecim)\nPropozycja: „Za darmo zostaliście sprzedani i nie za srebro zostaniecie wykupieni” (rekomenduję). Alternatywa: „Bez zapłaty zostaliście sprzedani i nie za srebro zostaniecie wykupieni”. Uzasadnienie: חִנָּם נִמְכַּרְתֶּם וְלֹא בְכֶסֶף תִּגָּאֵלוּ — חִנָּם znaczy bez zapłaty, za nic; wykupienie nie jest tu transakcją kupna. Status: YELLOW.\n\n### YELLOW 4 — Asyria bez przyczyny go uciskała (werset czwartym)\nPropozycja: „a Asyria bez przyczyny go uciskała” (rekomenduję). Alternatywa: „a Asyria za nic go uciskała”. Uzasadnienie: וְאַשּׁוּר בְּאֶפֶס עֲשָׁקוֹ — בְּאֶפֶס to za nic, bez powodu; propozycja nazywa brak przyczyny wprost. Status: YELLOW.\n\n### YELLOW 5 — ketiw/qere: co Ja tu mam (werset piątym)\nPropozycja: „A teraz, co Ja tu mam? — wyrocznia PANA” (za qere מַה־לִּי־פֹה) (rekomenduję). Alternatywa: forma ketiw מִי־לִי: „kto jest dla Mnie tutaj?”. Uzasadnienie: Zapis ketiw/qere odnotowany w warstwie Oryginału; Przekład za qere. Pytanie otwiera skargę PANA na zabranie ludu za darmo. Status: YELLOW.\n\n### YELLOW 6 — ketiw/qere: jego władcy zawodzą (werset piątym)\nPropozycja: „jego władcy zawodzą” (za qere מֹשְׁלָיו, liczba mnoga) (rekomenduję). Alternatywa: forma ketiw מֹשְׁלוֹ (liczba pojedyncza): „jego władca zawodzi”. Uzasadnienie: Zapis ketiw/qere odnotowany w warstwie Oryginału; Przekład za qere. יְהֵילִילוּ to zawodzenie, wycie, nie zwykły płacz. Status: YELLOW.\n\n### YELLOW 7 — moje imię jest znieważane (werset piątym)\nPropozycja: „a moje imię ustawicznie, przez cały dzień, jest znieważane” (rekomenduję). Alternatywa: „a moje imię ustawicznie, przez cały dzień, jest pogardzane”. Uzasadnienie: וְתָמִיד כָּל־הַיּוֹם שְׁמִי מִנֹּאָץ — imiesłów מִנֹּאָץ mówi o znieważaniu i pogardzie wobec imienia PANA. Status: YELLOW.\n\n### YELLOW 8 — Ja jestem Tym, który mówi: Oto Ja (werset szóstym)\nPropozycja: „że Ja jestem Tym, który mówi: Oto Ja” (rekomenduję). Alternatywa: „że Ja jestem Tym, który mówi: Oto jestem”. Uzasadnienie: כִּי־אֲנִי־הוּא הַמְדַבֵּר הִנֵּנִי — הִנֵּנִי to dosłownie oto Ja; propozycja zachowuje formę objawienia bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 9 — Twój Bóg króluje (werset siódmym)\nPropozycja: „który mówi do Syjonu: Twój Bóg króluje!” (rekomenduję). Alternatywa: „Twój Bóg objął królowanie!”. Uzasadnienie: מָלַךְ אֱלֹהָיִךְ — forma dokonana czasownika מָלַךְ może ogłaszać objęcie królowania; propozycja oddaje ją jako trwające królowanie, a nogi zwiastuna jako piękne (מַה־נָּאוּוּ). Status: YELLOW.\n\n### YELLOW 10 — PAN wraca do Syjonu (werset ósmym)\nPropozycja: „bo oko w oko widzą, jak PAN wraca do Syjonu” (rekomenduję). Alternatywa: „bo oko w oko widzą, gdy PAN przywraca Syjon”. Uzasadnienie: בְּשׁוּב יְהוָה צִיּוֹן — przy bezokoliczniku בְּשׁוּב nie ma przyimka przed צִיּוֹן, więc składnia dopuszcza powrót PANA do Syjonu i przywrócenie Syjonu; propozycja wybiera pierwsze, bez rozstrzygania doktrynalnego. Status: YELLOW.\n\n### YELLOW 11 — swoje święte ramię (werset dziesiątym)\nPropozycja: „PAN obnażył swoje święte ramię przed oczami wszystkich narodów” (rekomenduję). Alternatywa: „PAN obnażył ramię swojej świętości przed oczami wszystkich narodów”. Uzasadnienie: חָשַׂף יְהוָה אֶת־זְרוֹעַ קָדְשׁוֹ — dosłownie ramię Jego świętości; propozycja jest krótsza i zachowuje obraz obnażonego ramienia. Status: YELLOW.\n\n### YELLOW 12 — Bóg Izraela będzie waszą tylną strażą (werset dwunastym)\nPropozycja: „a Bóg Izraela będzie waszą tylną strażą” (rekomenduję). Alternatywa: „a Bóg Izraela będzie zbierał was z tyłu”. Uzasadnienie: וּמְאַסִּפְכֶם אֱלֹהֵי יִשְׂרָאֵל — imiesłów od אָסַף, zbierać, zamykać pochód; propozycja oddaje funkcję tylnej straży, alternatywą jest dosłowne zbieranie. Status: YELLOW.\n\n### YELLOW 13 — mój sługa postąpi roztropnie (werset trzynastym)\nPropozycja: „Oto mój sługa postąpi roztropnie; będzie wywyższony, podniesiony i bardzo wyniesiony” (rekomenduję). Alternatywa: „Oto mojemu słudze się powiedzie; będzie wywyższony, podniesiony i bardzo wyniesiony”. Uzasadnienie: הִנֵּה יַשְׂכִּיל עַבְדִּי — יַשְׂכִּיל znaczy działać roztropnie i odnosić powodzenie; tożsamość sługi pozostawiona bez rozstrzygania, zgodnie z neutralnością doktrynalną. Status: YELLOW.\n\n### YELLOW 14 — zniekształcony bardziej niż człowiek (werset czternastym)\nPropozycja: „tak zniekształcony, bardziej niż człowiek, był jego wygląd” (rekomenduję). Alternatywa: „tak oszpecony, bardziej niż człowiek, był jego wygląd”. Uzasadnienie: כֵּן־מִשְׁחַת מֵאִישׁ מַרְאֵהוּ — מִשְׁחַת to zniekształcenie, zepsucie wyglądu; w wersecie następuje przejście od adresata w drugiej osobie do opisu w trzeciej osobie, zachowane bez wygładzania. Status: YELLOW.\n\n### YELLOW 15 — tak pokropi wiele narodów (werset piętnastym)\nPropozycja: „tak pokropi wiele narodów; królowie zamkną wobec niego swoje usta” (rekomenduję). Alternatywa: „tak oczyści przez pokropienie wiele narodów; królowie zamkną wobec niego swoje usta”. Uzasadnienie: כֵּן יַזֶּה גּוֹיִם רַבִּים — יַזֶּה to forma czasownika pokropić; sens przenośny tego pokropienia pozostawiony decyzji Prezesa, bez dopisywania objaśnienia do Przekładu. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.52.1",
+      "id": "refl.ISA.52",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Bóg nie wyprowadza swojego ludu w panice. Idzie przed nami i za nami, a zwiastun pokoju biegnie przez góry. Pytania: Czy żyję jak pojmana córka Syjonu, choć więzy już rozwiązane? Czy moje wyjście z nieczystego jest spokojne, bo PAN idzie przede mną? Gest na dziś: Otrząśnij dziś proch jednej starej porażki i ogłoś komuś pokój. Modlitwa: PANIE, który królujesz, przyodziej mnie w swoją moc i prowadź bez pośpiechu, przed i za mną. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nSyjon ma się obudzić, otrząsnąć z prochu i rozwiązać więzy swojej szyi. Lud sprzedany za darmo zostanie wykupiony nie za srebro, a zwiastun na górach ogłasza pokój i zbawienie: Twój Bóg króluje. Wyjście ma się odbyć bez pośpiechu, bo PAN idzie przed swoim ludem i jest jego tylną strażą. Na końcu rozdziału pojawia się mój sługa, wywyższony i bardzo wyniesiony, choć jego wygląd budził zdumienie, a królowie zamkną wobec niego usta.\n\nPytania: Z jakiego prochu mam się dziś otrząsnąć? Czy słyszę zwiastuna pokoju, czy tylko głos własnych władców? Czy wychodzę bez pośpiechu, ufając Temu, który idzie przede mną i za mną?\n\nGest na dziś: Ogłoś dziś jednej osobie pokój słowami tego rozdziału: Twój Bóg króluje.\n\nModlitwa: PANIE, obudź mnie, rozwiąż więzy mojej szyi i prowadź mnie bez pośpiechu, idąc przede mną i za mną. Amen.\n\n---"
     }
   ],
   "variants": [],

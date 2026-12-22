@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 59",
   "expectedVerseCount": 21,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.57.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,41 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA50-ISA59"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/59/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/59/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
       "title": "Ręka PANA nie jest za krótka",
       "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Jaja żmii i pajęcze sieci",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Czekamy na światło",
+      "startVerse": 9,
+      "endVerse": 11
+    },
+    {
+      "title": "Wyznanie win",
+      "startVerse": 12,
+      "endVerse": 15
+    },
+    {
+      "title": "Nie ma wstawiennika",
+      "startVerse": 16,
+      "endVerse": 19
+    },
+    {
+      "title": "Odkupiciel przyjdzie do Syjonu",
+      "startVerse": 20,
       "endVerse": 21
     }
   ],
@@ -34,7 +59,7 @@
     {
       "id": "ISA.59.1",
       "number": 1,
-      "text": "Oto ręka PANA nie jest za krótka, aby zbawić, ani Jego ucho nie jest przytępione, aby słyszeć;",
+      "text": "Oto ręka PANA nie jest za krótka, aby zbawić, ani Jego ucho nie jest zbyt ciężkie, aby słyszeć;",
       "sourceRefs": [
         "orig.ISA.59.1"
       ]
@@ -42,7 +67,7 @@
     {
       "id": "ISA.59.2",
       "number": 2,
-      "text": "lecz wasze winy oddzieliły was od waszego Boga, a wasze grzechy zakryły przed wami Jego twarz, aby nie słyszał.",
+      "text": "lecz wasze winy stały się oddzieleniem między wami a waszym Bogiem, a wasze grzechy ukryły oblicze przed wami, aby nie słyszał.",
       "sourceRefs": [
         "orig.ISA.59.2"
       ]
@@ -50,7 +75,7 @@
     {
       "id": "ISA.59.3",
       "number": 3,
-      "text": "Bo wasze dłonie splamione są krwią, a wasze palce winą; wasze wargi mówią kłamstwo, wasz język szemrze nieprawość.",
+      "text": "Bo wasze dłonie są splamione krwią, a wasze palce winą; wasze wargi mówiły kłamstwo, wasz język mruczy nieprawość.",
       "sourceRefs": [
         "orig.ISA.59.3"
       ]
@@ -58,7 +83,7 @@
     {
       "id": "ISA.59.4",
       "number": 4,
-      "text": "Nikt nie woła o sprawiedliwość i nikt nie sądzi w prawdzie; ufają pustce i mówią marność, poczynają udrękę i rodzą nieprawość.",
+      "text": "Nikt nie woła w sprawiedliwości i nikt nie sądzi w wierności; ufają pustce i mówią marność, poczynają udrękę i rodzą nieprawość.",
       "sourceRefs": [
         "orig.ISA.59.4"
       ]
@@ -66,7 +91,7 @@
     {
       "id": "ISA.59.5",
       "number": 5,
-      "text": "Wysiadują jaja żmii i tkają pajęczynę; kto je z ich jaj, umiera, a gdy się stłucze, wychodzi żmija.",
+      "text": "Wysiadują jaja żmii i tkają pajęcze sieci; kto je z ich jaj, umrze, a gdy zgniecione zostanie rozbite, wychodzi żmija.",
       "sourceRefs": [
         "orig.ISA.59.5"
       ]
@@ -74,7 +99,7 @@
     {
       "id": "ISA.59.6",
       "number": 6,
-      "text": "Ich pajęczyny nie staną się szatą i nie okryją się swoimi czynami; ich czyny są czynami nieprawości, a dzieło przemocy jest w ich dłoniach.",
+      "text": "Ich sieci nie staną się szatą i nie okryją się swoimi czynami; ich czyny są czynami nieprawości, a dzieło przemocy jest w ich dłoniach.",
       "sourceRefs": [
         "orig.ISA.59.6"
       ]
@@ -82,7 +107,7 @@
     {
       "id": "ISA.59.7",
       "number": 7,
-      "text": "Ich nogi biegną do zła i śpieszą się, aby przelać krew niewinną; ich myśli są myślami nieprawości, spustoszenie i zniszczenie na ich drogach.",
+      "text": "Ich nogi biegną do zła i spieszą się, aby przelać niewinną krew; ich myśli są myślami nieprawości, spustoszenie i zniszczenie są na ich drogach.",
       "sourceRefs": [
         "orig.ISA.59.7"
       ]
@@ -90,7 +115,7 @@
     {
       "id": "ISA.59.8",
       "number": 8,
-      "text": "Drogi pokoju nie znają i nie ma sądu na ich ścieżkach; skrzywili sobie swoje ścieżki, nikt, kto nimi chodzi, nie zna pokoju.",
+      "text": "Drogi pokoju nie znają i nie ma prawa na ich ścieżkach; skrzywili sobie swoje ścieżki; każdy, kto nimi chodzi, nie zna pokoju.",
       "sourceRefs": [
         "orig.ISA.59.8"
       ]
@@ -98,7 +123,7 @@
     {
       "id": "ISA.59.9",
       "number": 9,
-      "text": "Dlatego sąd jest daleko od nas i sprawiedliwość nas nie dosięga; czekamy na światło, a oto ciemność, na jasność, a chodzimy w mrokach.",
+      "text": "Dlatego prawo jest daleko od nas i sprawiedliwość nas nie dosięga; czekamy na światło, a oto ciemność, na jasność, a chodzimy w mrokach.",
       "sourceRefs": [
         "orig.ISA.59.9"
       ]
@@ -106,7 +131,7 @@
     {
       "id": "ISA.59.10",
       "number": 10,
-      "text": "Macamy ścianę jak ślepi i jak bez oczu macamy; potykamy się w południe jak o zmierzchu, wśród zdrowych jesteśmy jak umarli.",
+      "text": "Macamy ścianę jak ślepi i jak ci bez oczu macamy; potykamy się w południe jak o zmierzchu, wśród silnych jesteśmy jak umarli.",
       "sourceRefs": [
         "orig.ISA.59.10"
       ]
@@ -114,7 +139,7 @@
     {
       "id": "ISA.59.11",
       "number": 11,
-      "text": "Wszyscy mruczymy jak niedźwiedzie i gruchamy jak gołębie; czekamy na sąd, a go nie ma, na zbawienie, a jest daleko od nas.",
+      "text": "Wszyscy mruczymy jak niedźwiedzie i bez ustanku gruchamy jak gołębie; czekamy na prawo, a go nie ma, na zbawienie, a jest daleko od nas.",
       "sourceRefs": [
         "orig.ISA.59.11"
       ]
@@ -122,7 +147,7 @@
     {
       "id": "ISA.59.12",
       "number": 12,
-      "text": "Bo wiele jest naszych przestępstw przed Tobą, a nasze grzechy świadczą przeciw nam; bo nasze przestępstwa są z nami i znamy nasze winy:",
+      "text": "Bo liczne są nasze przestępstwa przed Tobą, a nasze grzechy świadczą przeciw nam; bo nasze przestępstwa są z nami i znamy nasze winy:",
       "sourceRefs": [
         "orig.ISA.59.12"
       ]
@@ -130,7 +155,7 @@
     {
       "id": "ISA.59.13",
       "number": 13,
-      "text": "przestępstwo i zaparcie się PANA, odwrócenie się od naszego Boga, mówienie ucisku i buntu, poczynanie i wypowiadanie z serca słów kłamstwa.",
+      "text": "przestępstwo i zapieranie się PANA, odwracanie się od naszego Boga, mówienie ucisku i buntu, poczynanie i wypowiadanie z serca słów kłamstwa.",
       "sourceRefs": [
         "orig.ISA.59.13"
       ]
@@ -138,7 +163,7 @@
     {
       "id": "ISA.59.14",
       "number": 14,
-      "text": "Sąd został cofnięty, a sprawiedliwość stoi daleko; bo prawda potknęła się na ulicy, a prawość nie może wejść.",
+      "text": "Prawo zostało cofnięte, a sprawiedliwość stoi daleko; bo prawda potknęła się na ulicy, a prawość nie może wejść.",
       "sourceRefs": [
         "orig.ISA.59.14"
       ]
@@ -146,7 +171,7 @@
     {
       "id": "ISA.59.15",
       "number": 15,
-      "text": "Prawda zniknęła, a kto odstępuje od zła, staje się łupem. PAN to zobaczył i było to złe w Jego oczach, że nie ma sądu.",
+      "text": "Prawda zniknęła, a kto odstępuje od zła, staje się łupem. PAN to zobaczył i było to złe w Jego oczach, że nie ma prawa.",
       "sourceRefs": [
         "orig.ISA.59.15"
       ]
@@ -178,7 +203,7 @@
     {
       "id": "ISA.59.19",
       "number": 19,
-      "text": "I będą się bać imienia PANA na zachodzie, a Jego chwały na wschodzie słońca; bo przyjdzie jak rzeka rwąca, którą pędzi tchnienie PANA.",
+      "text": "I będą się bać imienia PANA na zachodzie, a Jego chwały na wschodzie słońca; bo przyjdzie jak rwąca rzeka, którą pędzi tchnienie PANA.",
       "sourceRefs": [
         "orig.ISA.59.19"
       ]
@@ -194,7 +219,7 @@
     {
       "id": "ISA.59.21",
       "number": 21,
-      "text": "A co do Mnie, to jest Moje przymierze z nimi — mówi PAN: Mój Duch, który jest na tobie, i Moje słowa, które włożyłem w twoje usta, nie ustąpią z twoich ust, ani z ust twojego potomstwa, ani z ust potomstwa twojego potomstwa — mówi PAN — od teraz i na wieki.",
+      "text": "A co do Mnie, to jest Moje przymierze z nimi — mówi PAN: Mój Duch, który jest na tobie, i Moje słowa, które włożyłem w twoje usta, nie ustąpią z twoich ust ani z ust twojego potomstwa, ani z ust potomstwa twojego potomstwa — mówi PAN — od teraz i na wieki.",
       "sourceRefs": [
         "orig.ISA.59.21"
       ]
@@ -204,121 +229,121 @@
     {
       "id": "orig.ISA.59.1",
       "verseNumber": 1,
-      "text": "הֵן לֹא קָצְרָה יַד יְהוָה מֵהוֹשִׁיעַ וְלֹא כָבְדָה אָזְנוֹ מִשְּׁמוֹעַ ׃ Lematy: הֵן (2005); לֹא (3808); קָצְרָה (7114 a); יַד (3027); יְהוָה (3068); מֵהוֹשִׁיעַ (m/3467); וְלֹא (c/3808); כָבְדָה (3513); אָזְנוֹ (241); מִשְּׁמוֹעַ (m/8085)."
+      "text": "הֵ֛ן לֹֽא־קָצְרָ֥ה יַד־יְהוָ֖ה מֵֽהוֹשִׁ֑יעַ וְלֹא־כָבְדָ֥ה אָזְנ֖וֹ מִשְּׁמֽוֹעַ ׃ Lematy: הֵ֛ן (2005; HTm); לֹֽא (3808; HTn); קָצְרָ֥ה (7114 a; HVqp3fs); יַד (3027; HNcbsc); יְהוָ֖ה (3068; HNp); מֵֽהוֹשִׁ֑יעַ (m/3467; HR/Vhc); וְלֹא (c/3808; HC/Tn); כָבְדָ֥ה (3513; HVqp3fs); אָזְנ֖וֹ (241; HNcfsc/Sp3ms); מִשְּׁמֽוֹעַ (m/8085; HR/Vqc)."
     },
     {
       "id": "orig.ISA.59.2",
       "verseNumber": 2,
-      "text": "כִּי אִם עֲוֺנֹתֵיכֶם הָיוּ מַבְדִּלִים בֵּינֵכֶם לְבֵין אֱלֹהֵיכֶם וְחַטֹּאותֵיכֶם הִסְתִּירוּ פָנִים מִכֶּם מִשְּׁמוֹעַ ׃ Lematy: כִּי (3588 b); אִם (518 b); עֲוֺנֹתֵיכֶם (5771); הָיוּ (1961); מַבְדִּלִים (914); בֵּינֵכֶם (996); לְבֵין (l/996); אֱלֹהֵיכֶם (430); וְחַטֹּאותֵיכֶם (c/2403 b); הִסְתִּירוּ (5641); פָנִים (6440); מִכֶּם (m/4480 a); מִשְּׁמוֹעַ (m/8085)."
+      "text": "כִּ֤י אִם־עֲוֺנֹֽתֵיכֶם֙ הָי֣וּ מַבְדִּלִ֔ים בֵּינֵכֶ֕ם לְבֵ֖ין אֱלֹֽהֵיכֶ֑ם וְחַטֹּֽאותֵיכֶ֗ם הִסְתִּ֧ירוּ פָנִ֛ים מִכֶּ֖ם מִשְּׁמֽוֹעַ ׃ Lematy: כִּ֤י (3588 b; HC); אִם (518 b; HC); עֲוֺנֹֽתֵיכֶם֙ (5771; HNcbpc/Sp2mp); הָי֣וּ (1961; HVqp3cp); מַבְדִּלִ֔ים (914; HVhrmpa); בֵּינֵכֶ֕ם (996; HR/Sp2mp); לְבֵ֖ין (l/996; HR/R); אֱלֹֽהֵיכֶ֑ם (430; HNcmpc/Sp2mp); וְחַטֹּֽאותֵיכֶ֗ם (c/2403 b; HC/Ncfpc/Sp2mp); הִסְתִּ֧ירוּ (5641; HVhp3cp); פָנִ֛ים (6440; HNcbpa); מִכֶּ֖ם (m/4480 a; HR/Sp2mp); מִשְּׁמֽוֹעַ (m/8085; HR/Vqc)."
     },
     {
       "id": "orig.ISA.59.3",
       "verseNumber": 3,
-      "text": "כִּי כַפֵּיכֶם נְגֹאֲלוּ בַדָּם וְאֶצְבְּעוֹתֵיכֶם בֶּעָוֺן שִׂפְתוֹתֵיכֶם דִּבְּרוּ שֶׁקֶר לְשׁוֹנְכֶם עַוְלָה תֶהְגֶּה ׃ Lematy: כִּי (3588 a); כַפֵּיכֶם (3709); נְגֹאֲלוּ (1351); בַדָּם (b/1818); וְאֶצְבְּעוֹתֵיכֶם (c/676); בֶּעָוֺן (b/5771); שִׂפְתוֹתֵיכֶם (8193); דִּבְּרוּ (1696); שֶׁקֶר (8267); לְשׁוֹנְכֶם (3956); עַוְלָה (5766 b); תֶהְגֶּה (1897)."
+      "text": "כִּ֤י כַפֵּיכֶם֙ נְגֹאֲל֣וּ בַדָּ֔ם וְאֶצְבְּעוֹתֵיכֶ֖ם בֶּֽעָוֺ֑ן שִׂפְתֽוֹתֵיכֶם֙ דִּבְּרוּ־שֶׁ֔קֶר לְשׁוֹנְכֶ֖ם עַוְלָ֥ה תֶהְגֶּֽה ׃ Lematy: כִּ֤י (3588 a; HC); כַפֵּיכֶם֙ (3709; HNcfdc/Sp2mp); נְגֹאֲל֣וּ (1351; HVNp3cp); בַדָּ֔ם (b/1818; HRd/Ncmsa); וְאֶצְבְּעוֹתֵיכֶ֖ם (c/676; HC/Ncfpc/Sp2mp); בֶּֽעָוֺ֑ן (b/5771; HRd/Ncbsa); שִׂפְתֽוֹתֵיכֶם֙ (8193; HNcfpc/Sp2mp); דִּבְּרוּ (1696; HVpp3cp); שֶׁ֔קֶר (8267; HNcmsa); לְשׁוֹנְכֶ֖ם (3956; HNcbsc/Sp2mp); עַוְלָ֥ה (5766 b; HNcbsa); תֶהְגֶּֽה (1897; HVqi3fs)."
     },
     {
       "id": "orig.ISA.59.4",
       "verseNumber": 4,
-      "text": "אֵין קֹרֵא בְצֶדֶק וְאֵין נִשְׁפָּט בֶּאֱמוּנָה בָּטוֹחַ עַל תֹּהוּ וְדַבֶּר שָׁוְא הָרוֹ עָמָל וְהוֹלֵיד אָוֶן ׃ Lematy: אֵין (369); קֹרֵא (7121); בְצֶדֶק (b/6664); וְאֵין (c/369); נִשְׁפָּט (8199); בֶּאֱמוּנָה (b/530); בָּטוֹחַ (982); עַל (5921 a); תֹּהוּ (8414); וְדַבֶּר (c/1696); שָׁוְא (7723); הָרוֹ (2029); עָמָל (5999); וְהוֹלֵיד (c/3205); אָוֶן (205)."
+      "text": "אֵין־קֹרֵ֣א בְצֶ֔דֶק וְאֵ֥ין נִשְׁפָּ֖ט בֶּאֱמוּנָ֑ה בָּט֤וֹחַ עַל־תֹּ֨הוּ֙ וְדַבֶּר־שָׁ֔וְא הָר֥וֹ עָמָ֖ל וְהוֹלֵ֥יד אָֽוֶן ׃ Lematy: אֵין (369; HTn); קֹרֵ֣א (7121; HVqrmsa); בְצֶ֔דֶק (b/6664; HR/Ncmsa); וְאֵ֥ין (c/369; HC/Tn); נִשְׁפָּ֖ט (8199; HVNrmsa); בֶּאֱמוּנָ֑ה (b/530; HR/Ncfsa); בָּט֤וֹחַ (982; HVqa); עַל (5921 a; HR); תֹּ֨הוּ֙ (8414; HNcmsa); וְדַבֶּר (c/1696; HC/Vpa); שָׁ֔וְא (7723; HNcmsa); הָר֥וֹ (2029; HVqa); עָמָ֖ל (5999; HNcbsa); וְהוֹלֵ֥יד (c/3205; HC/Vha); אָֽוֶן (205; HNcmsa)."
     },
     {
       "id": "orig.ISA.59.5",
       "verseNumber": 5,
-      "text": "בֵּיצֵי צִפְעוֹנִי בִּקֵּעוּ וְקוּרֵי עַכָּבִישׁ יֶאֱרֹגוּ הָאֹכֵל מִבֵּיצֵיהֶם יָמוּת וְהַזּוּרֶה תִּבָּקַע אֶפְעֶה ׃ Lematy: בֵּיצֵי (1000); צִפְעוֹנִי (6848 b); בִּקֵּעוּ (1234); וְקוּרֵי (c/6980); עַכָּבִישׁ (5908); יֶאֱרֹגוּ (707); הָאֹכֵל (d/398); מִבֵּיצֵיהֶם (m/1000); יָמוּת (4191); וְהַזּוּרֶה (c/d/2116); תִּבָּקַע (1234); אֶפְעֶה (660)."
+      "text": "בֵּיצֵ֤י צִפְעוֹנִי֙ בִּקֵּ֔עוּ וְקוּרֵ֥י עַכָּבִ֖ישׁ יֶאֱרֹ֑גוּ הָאֹכֵ֤ל מִבֵּֽיצֵיהֶם֙ יָמ֔וּת וְהַזּוּרֶ֖ה תִּבָּקַ֥ע אֶפְעֶֽה ׃ Lematy: בֵּיצֵ֤י (1000; HNcfpc); צִפְעוֹנִי֙ (6848 b; HNcmsa); בִּקֵּ֔עוּ (1234; HVpp3cp); וְקוּרֵ֥י (c/6980; HC/Ncmpc); עַכָּבִ֖ישׁ (5908; HNcmsa); יֶאֱרֹ֑גוּ (707; HVqi3mp); הָאֹכֵ֤ל (d/398; HTd/Vqrmsa); מִבֵּֽיצֵיהֶם֙ (m/1000; HR/Ncfpc/Sp3mp); יָמ֔וּת (4191; HVqi3ms); וְהַזּוּרֶ֖ה (c/d/2116; HC/Td/Vqsfsa); תִּבָּקַ֥ע (1234; HVqi3fs); אֶפְעֶֽה (660; HNcmsa)."
     },
     {
       "id": "orig.ISA.59.6",
       "verseNumber": 6,
-      "text": "קוּרֵיהֶם לֹא יִהְיוּ לְבֶגֶד וְלֹא יִתְכַּסּוּ בְּמַעֲשֵׂיהֶם מַעֲשֵׂיהֶם מַעֲשֵׂי אָוֶן וּפֹעַל חָמָס בְּכַפֵּיהֶם ׃ Lematy: קוּרֵיהֶם (6980); לֹא (3808); יִהְיוּ (1961); לְבֶגֶד (l/899 b); וְלֹא (c/3808); יִתְכַּסּוּ (3680); בְּמַעֲשֵׂיהֶם (b/4639); מַעֲשֵׂיהֶם (4639); מַעֲשֵׂי (4639); אָוֶן (205); וּפֹעַל (c/6467); חָמָס (2555); בְּכַפֵּיהֶם (b/3709)."
+      "text": "קֽוּרֵיהֶם֙ לֹא־יִהְי֣וּ לְבֶ֔גֶד וְלֹ֥א יִתְכַּסּ֖וּ בְּמַֽעֲשֵׂיהֶ֑ם מַֽעֲשֵׂיהֶם֙ מַֽעֲשֵׂי־אָ֔וֶן וּפֹ֥עַל חָמָ֖ס בְּכַפֵּיהֶֽם ׃ Lematy: קֽוּרֵיהֶם֙ (6980; HNcmpc/Sp3mp); לֹא (3808; HTn); יִהְי֣וּ (1961; HVqi3mp); לְבֶ֔גֶד (l/899 b; HR/Ncmsa); וְלֹ֥א (c/3808; HC/Tn); יִתְכַּסּ֖וּ (3680; HVti3mp); בְּמַֽעֲשֵׂיהֶ֑ם (b/4639; HR/Ncmpc/Sp3mp); מַֽעֲשֵׂיהֶם֙ (4639; HNcmpc/Sp3mp); מַֽעֲשֵׂי (4639; HNcmpc); אָ֔וֶן (205; HNcmsa); וּפֹ֥עַל (c/6467; HC/Ncmsc); חָמָ֖ס (2555; HNcmsa); בְּכַפֵּיהֶֽם (b/3709; HR/Ncfdc/Sp3mp)."
     },
     {
       "id": "orig.ISA.59.7",
       "verseNumber": 7,
-      "text": "רַגְלֵיהֶם לָרַע יָרֻצוּ וִימַהֲרוּ לִשְׁפֹּךְ דָּם נָקִי מַחְשְׁבוֹתֵיהֶם מַחְשְׁבוֹת אָוֶן שֹׁד וָשֶׁבֶר בִּמְסִלּוֹתָם ׃ Lematy: רַגְלֵיהֶם (7272); לָרַע (l/7451 b); יָרֻצוּ (7323); וִימַהֲרוּ (c/4116 a); לִשְׁפֹּךְ (l/8210); דָּם (1818); נָקִי (5355 a); מַחְשְׁבוֹתֵיהֶם (4284); מַחְשְׁבוֹת (4284); אָוֶן (205); שֹׁד (7701); וָשֶׁבֶר (c/7667); בִּמְסִלּוֹתָם (b/4546)."
+      "text": "רַגְלֵיהֶם֙ לָרַ֣ע יָרֻ֔צוּ וִֽימַהֲר֔וּ לִשְׁפֹּ֖ךְ דָּ֣ם נָקִ֑י מַחְשְׁבֽוֹתֵיהֶם֙ מַחְשְׁב֣וֹת אָ֔וֶן שֹׁ֥ד וָשֶׁ֖בֶר בִּמְסִלּוֹתָֽם ׃ Lematy: רַגְלֵיהֶם֙ (7272; HNcfdc/Sp3mp); לָרַ֣ע (l/7451 b; HRd/Aamsa); יָרֻ֔צוּ (7323; HVqi3mp); וִֽימַהֲר֔וּ (c/4116 a; HC/Vpi3mp); לִשְׁפֹּ֖ךְ (l/8210; HR/Vqc); דָּ֣ם (1818; HNcmsa); נָקִ֑י (5355 a; HAamsa); מַחְשְׁבֽוֹתֵיהֶם֙ (4284; HNcfpc/Sp3mp); מַחְשְׁב֣וֹת (4284; HNcfpc); אָ֔וֶן (205; HNcmsa); שֹׁ֥ד (7701; HNcmsa); וָשֶׁ֖בֶר (c/7667; HC/Ncmsa); בִּמְסִלּוֹתָֽם (b/4546; HR/Ncfpc/Sp3mp)."
     },
     {
       "id": "orig.ISA.59.8",
       "verseNumber": 8,
-      "text": "דֶּרֶךְ שָׁלוֹם לֹא יָדָעוּ וְאֵין מִשְׁפָּט בְּמַעְגְּלוֹתָם נְתִיבוֹתֵיהֶם עִקְּשׁוּ לָהֶם כֹּל דֹּרֵךְ בָּהּ לֹא יָדַע שָׁלוֹם ׃ Lematy: דֶּרֶךְ (1870); שָׁלוֹם (7965); לֹא (3808); יָדָעוּ (3045); וְאֵין (c/369); מִשְׁפָּט (4941); בְּמַעְגְּלוֹתָם (b/4570); נְתִיבוֹתֵיהֶם (5410 b); עִקְּשׁוּ (6140); לָהֶם (l); כֹּל (3605); דֹּרֵךְ (1869); בָּהּ (b); לֹא (3808); יָדַע (3045); שָׁלוֹם (7965)."
+      "text": "דֶּ֤רֶךְ שָׁלוֹם֙ לֹ֣א יָדָ֔עוּ וְאֵ֥ין מִשְׁפָּ֖ט בְּמַעְגְּלוֹתָ֑ם נְתִיבֽוֹתֵיהֶם֙ עִקְּשׁ֣וּ לָהֶ֔ם כֹּ֚ל דֹּרֵ֣ךְ בָּ֔הּ לֹ֥א יָדַ֖ע שָׁלֽוֹם ׃ Lematy: דֶּ֤רֶךְ (1870; HNcbsc); שָׁלוֹם֙ (7965; HNcmsa); לֹ֣א (3808; HTn); יָדָ֔עוּ (3045; HVqp3cp); וְאֵ֥ין (c/369; HC/Tn); מִשְׁפָּ֖ט (4941; HNcmsa); בְּמַעְגְּלוֹתָ֑ם (b/4570; HR/Ncmpc/Sp3mp); נְתִיבֽוֹתֵיהֶם֙ (5410 b; HNcbpc/Sp3mp); עִקְּשׁ֣וּ (6140; HVpp3cp); לָהֶ֔ם (l; HR/Sp3mp); כֹּ֚ל (3605; HNcmsc); דֹּרֵ֣ךְ (1869; HVqrmsa); בָּ֔הּ (b; HR/Sp3fs); לֹ֥א (3808; HTn); יָדַ֖ע (3045; HVqp3ms); שָׁלֽוֹם (7965; HNcmsa)."
     },
     {
       "id": "orig.ISA.59.9",
       "verseNumber": 9,
-      "text": "עַל כֵּן רָחַק מִשְׁפָּט מִמֶּנּוּ וְלֹא תַשִּׂיגֵנוּ צְדָקָה נְקַוֶּה לָאוֹר וְהִנֵּה חֹשֶׁךְ לִנְגֹהוֹת בָּאֲפֵלוֹת נְהַלֵּךְ ׃ Lematy: עַל (5921 a); כֵּן (3651 c); רָחַק (7368); מִשְׁפָּט (4941); מִמֶּנּוּ (4480 a); וְלֹא (c/3808); תַשִּׂיגֵנוּ (5381); צְדָקָה (6666); נְקַוֶּה (6960 a); לָאוֹר (l/216); וְהִנֵּה (c/2009); חֹשֶׁךְ (2822); לִנְגֹהוֹת (l/5054); בָּאֲפֵלוֹת (b/653); נְהַלֵּךְ (1980)."
+      "text": "עַל־כֵּ֗ן רָחַ֤ק מִשְׁפָּט֙ מִמֶּ֔נּוּ וְלֹ֥א תַשִּׂיגֵ֖נוּ צְדָקָ֑ה נְקַוֶּ֤ה לָאוֹר֙ וְהִנֵּה־חֹ֔שֶׁךְ לִנְגֹה֖וֹת בָּאֲפֵל֥וֹת נְהַלֵּֽךְ ׃ Lematy: עַל (5921 a; HR); כֵּ֗ן (3651 c; HTm); רָחַ֤ק (7368; HVqp3ms); מִשְׁפָּט֙ (4941; HNcmsa); מִמֶּ֔נּוּ (4480 a; HR/Sp1cp); וְלֹ֥א (c/3808; HC/Tn); תַשִּׂיגֵ֖נוּ (5381; HVhi3fs/Sp1cp); צְדָקָ֑ה (6666; HNcfsa); נְקַוֶּ֤ה (6960 a; HVpi1cp); לָאוֹר֙ (l/216; HRd/Ncbsa); וְהִנֵּה (c/2009; HC/Tm); חֹ֔שֶׁךְ (2822; HNcmsa); לִנְגֹה֖וֹת (l/5054; HR/Ncbpa); בָּאֲפֵל֥וֹת (b/653; HRd/Ncfpa); נְהַלֵּֽךְ (1980; HVpi1cp)."
     },
     {
       "id": "orig.ISA.59.10",
       "verseNumber": 10,
-      "text": "נְגַשְׁשָׁה כַעִוְרִים קִיר וּכְאֵין עֵינַיִם נְגַשֵּׁשָׁה כָּשַׁלְנוּ בַצָּהֳרַיִם כַּנֶּשֶׁף בָּאַשְׁמַנִּים כַּמֵּתִים ׃ Lematy: נְגַשְׁשָׁה (1659); כַעִוְרִים (k/5787); קִיר (7023); וּכְאֵין (c/k/369); עֵינַיִם (5869 a); נְגַשֵּׁשָׁה (1659); כָּשַׁלְנוּ (3782); בַצָּהֳרַיִם (b/6672 a); כַּנֶּשֶׁף (k/5399); בָּאַשְׁמַנִּים (b/820); כַּמֵּתִים (k/4191)."
+      "text": "נְגַֽשְׁשָׁ֤ה כַֽעִוְרִים֙ קִ֔יר וּכְאֵ֥ין עֵינַ֖יִם נְגַשֵּׁ֑שָׁה כָּשַׁ֤לְנוּ בַֽצָּהֳרַ֨יִם֙ כַּנֶּ֔שֶׁף בָּאַשְׁמַנִּ֖ים כַּמֵּתִֽים ׃ Lematy: נְגַֽשְׁשָׁ֤ה (1659; HVpi1cp); כַֽעִוְרִים֙ (k/5787; HRd/Aampa); קִ֔יר (7023; HNcmsa); וּכְאֵ֥ין (c/k/369; HC/R/Tn); עֵינַ֖יִם (5869 a; HNcbda); נְגַשֵּׁ֑שָׁה (1659; HVpi1cp); כָּשַׁ֤לְנוּ (3782; HVqp1cp); בַֽצָּהֳרַ֨יִם֙ (b/6672 a; HRd/Ncmpa); כַּנֶּ֔שֶׁף (k/5399; HRd/Ncmsa); בָּאַשְׁמַנִּ֖ים (b/820; HRd/Ncmpa); כַּמֵּתִֽים (k/4191; HRd/Vqrmpa)."
     },
     {
       "id": "orig.ISA.59.11",
       "verseNumber": 11,
-      "text": "נֶהֱמֶה כַדֻּבִּים כֻּלָּנוּ וְכַיּוֹנִים הָגֹה נֶהְגֶּה נְקַוֶּה לַמִּשְׁפָּט וָאַיִן לִישׁוּעָה רָחֲקָה מִמֶּנּוּ ׃ Lematy: נֶהֱמֶה (1993); כַדֻּבִּים (k/1677); כֻּלָּנוּ (3605); וְכַיּוֹנִים (c/k/3123); הָגֹה (1897); נֶהְגֶּה (1897); נְקַוֶּה (6960 a); לַמִּשְׁפָּט (l/4941); וָאַיִן (c/369); לִישׁוּעָה (l/3444); רָחֲקָה (7368); מִמֶּנּוּ (4480 a)."
+      "text": "נֶהֱמֶ֤ה כַדֻּבִּים֙ כֻּלָּ֔נוּ וְכַיּוֹנִ֖ים הָגֹ֣ה נֶהְגֶּ֑ה נְקַוֶּ֤ה לַמִּשְׁפָּט֙ וָאַ֔יִן לִֽישׁוּעָ֖ה רָחֲקָ֥ה מִמֶּֽנּוּ ׃ Lematy: נֶהֱמֶ֤ה (1993; HVqi1cp); כַדֻּבִּים֙ (k/1677; HRd/Ncmpa); כֻּלָּ֔נוּ (3605; HNcmsc/Sp1cp); וְכַיּוֹנִ֖ים (c/k/3123; HC/Rd/Ncfpa); הָגֹ֣ה (1897; HVqa); נֶהְגֶּ֑ה (1897; HVqi1cp); נְקַוֶּ֤ה (6960 a; HVpi1cp); לַמִּשְׁפָּט֙ (l/4941; HRd/Ncmsa); וָאַ֔יִן (c/369; HC/Tn); לִֽישׁוּעָ֖ה (l/3444; HR/Ncfsa); רָחֲקָ֥ה (7368; HVqp3fs); מִמֶּֽנּוּ (4480 a; HR/Sp1cp)."
     },
     {
       "id": "orig.ISA.59.12",
       "verseNumber": 12,
-      "text": "כִּי רַבּוּ פְשָׁעֵינוּ נֶגְדֶּךָ וְחַטֹּאותֵינוּ עָנְתָה בָּנוּ כִּי פְשָׁעֵינוּ אִתָּנוּ וַעֲוֺנֹתֵינוּ יְדַעֲנוּם ׃ Lematy: כִּי (3588 a); רַבּוּ (7235 a); פְשָׁעֵינוּ (6588); נֶגְדֶּךָ (5048); וְחַטֹּאותֵינוּ (c/2403 b); עָנְתָה (6030 b); בָּנוּ (b); כִּי (3588 a); פְשָׁעֵינוּ (6588); אִתָּנוּ (854); וַעֲוֺנֹתֵינוּ (c/5771); יְדַעֲנוּם (3045)."
+      "text": "כִּֽי־רַבּ֤וּ פְשָׁעֵ֨ינוּ֙ נֶגְדֶּ֔ךָ וְחַטֹּאותֵ֖ינוּ עָ֣נְתָה בָּ֑נוּ כִּֽי־פְשָׁעֵ֣ינוּ אִתָּ֔נוּ וַעֲוֺנֹתֵ֖ינוּ יְדַֽעֲנֽוּם ׃ Lematy: כִּֽי (3588 a; HC); רַבּ֤וּ (7235 a; HVqp3cp); פְשָׁעֵ֨ינוּ֙ (6588; HNcmpc/Sp1cp); נֶגְדֶּ֔ךָ (5048; HR/Sp2ms); וְחַטֹּאותֵ֖ינוּ (c/2403 b; HC/Ncfpc/Sp1cp); עָ֣נְתָה (6030 b; HVqp3fs); בָּ֑נוּ (b; HR/Sp1cp); כִּֽי (3588 a; HC); פְשָׁעֵ֣ינוּ (6588; HNcmpc/Sp1cp); אִתָּ֔נוּ (854; HR/Sp1cp); וַעֲוֺנֹתֵ֖ינוּ (c/5771; HC/Ncbpc/Sp1cp); יְדַֽעֲנֽוּם (3045; HVqp1cp/Sp3mp)."
     },
     {
       "id": "orig.ISA.59.13",
       "verseNumber": 13,
-      "text": "פָּשֹׁעַ וְכַחֵשׁ בַּיהוָה וְנָסוֹג מֵאַחַר אֱלֹהֵינוּ דַּבֶּר עֹשֶׁק וְסָרָה הֹרוֹ וְהֹגוֹ מִלֵּב דִּבְרֵי שָׁקֶר ׃ Lematy: פָּשֹׁעַ (6586); וְכַחֵשׁ (c/3584); בַּיהוָה (b/3068); וְנָסוֹג (c/5253); מֵאַחַר (m/310 a); אֱלֹהֵינוּ (430); דַּבֶּר (1696); עֹשֶׁק (6233); וְסָרָה (c/5627); הֹרוֹ (2029); וְהֹגוֹ (c/1897); מִלֵּב (m/3820 a); דִּבְרֵי (1697); שָׁקֶר (8267)."
+      "text": "פָּשֹׁ֤עַ וְכַחֵשׁ֙ בַּֽיהוָ֔ה וְנָס֖וֹג מֵאַחַ֣ר אֱלֹהֵ֑ינוּ דַּבֶּר־עֹ֣שֶׁק וְסָרָ֔ה הֹר֧וֹ וְהֹג֛וֹ מִלֵּ֖ב דִּבְרֵי־שָֽׁקֶר ׃ Lematy: פָּשֹׁ֤עַ (6586; HVqa); וְכַחֵשׁ֙ (c/3584; HC/Vpa); בַּֽיהוָ֔ה (b/3068; HR/Np); וְנָס֖וֹג (c/5253; HC/VNa); מֵאַחַ֣ר (m/310 a; HR/R); אֱלֹהֵ֑ינוּ (430; HNcmpc/Sp1cp); דַּבֶּר (1696; HVpa); עֹ֣שֶׁק (6233; HNcmsa); וְסָרָ֔ה (c/5627; HC/Ncfsa); הֹר֧וֹ (2029; HVma); וְהֹג֛וֹ (c/1897; HC/Vma); מִלֵּ֖ב (m/3820 a; HR/Ncmsa); דִּבְרֵי (1697; HNcmpc); שָֽׁקֶר (8267; HNcmsa)."
     },
     {
       "id": "orig.ISA.59.14",
       "verseNumber": 14,
-      "text": "וְהֻסַּג אָחוֹר מִשְׁפָּט וּצְדָקָה מֵרָחוֹק תַּעֲמֹד כִּי כָשְׁלָה בָרְחוֹב אֱמֶת וּנְכֹחָה לֹא תוּכַל לָבוֹא ׃ Lematy: וְהֻסַּג (c/5253); אָחוֹר (268); מִשְׁפָּט (4941); וּצְדָקָה (c/6666); מֵרָחוֹק (m/7350); תַּעֲמֹד (5975); כִּי (3588 a); כָשְׁלָה (3782); בָרְחוֹב (b/7339); אֱמֶת (571); וּנְכֹחָה (c/5229); לֹא (3808); תוּכַל (3201); לָבוֹא (l/935)."
+      "text": "וְהֻסַּ֤ג אָחוֹר֙ מִשְׁפָּ֔ט וּצְדָקָ֖ה מֵרָח֣וֹק תַּעֲמֹ֑ד כִּֽי־כָשְׁלָ֤ה בָֽרְחוֹב֙ אֱמֶ֔ת וּנְכֹחָ֖ה לֹא־תוּכַ֥ל לָבֽוֹא ׃ Lematy: וְהֻסַּ֤ג (c/5253; HC/VHq3ms); אָחוֹר֙ (268; HNcmsa); מִשְׁפָּ֔ט (4941; HNcmsa); וּצְדָקָ֖ה (c/6666; HC/Ncfsa); מֵרָח֣וֹק (m/7350; HR/Aamsa); תַּעֲמֹ֑ד (5975; HVqi3fs); כִּֽי (3588 a; HC); כָשְׁלָ֤ה (3782; HVqp3fs); בָֽרְחוֹב֙ (b/7339; HRd/Ncfsa); אֱמֶ֔ת (571; HNcfsa); וּנְכֹחָ֖ה (c/5229; HC/Aafsa); לֹא (3808; HTn); תוּכַ֥ל (3201; HVqi3fs); לָבֽוֹא (l/935; HR/Vqc)."
     },
     {
       "id": "orig.ISA.59.15",
       "verseNumber": 15,
-      "text": "וַתְּהִי הָאֱמֶת נֶעְדֶּרֶת וְסָר מֵרָע מִשְׁתּוֹלֵל וַיַּרְא יְהוָה וַיֵּרַע בְּעֵינָיו כִּי אֵין מִשְׁפָּט ׃ Lematy: וַתְּהִי (c/1961); הָאֱמֶת (d/571); נֶעְדֶּרֶת (5737 c); וְסָר (c/5493); מֵרָע (m/7451 b); מִשְׁתּוֹלֵל (7997 b); וַיַּרְא (c/7200); יְהוָה (3068); וַיֵּרַע (c/7489 a); בְּעֵינָיו (b/5869 a); כִּי (3588 a); אֵין (369); מִשְׁפָּט (4941)."
+      "text": "וַתְּהִ֤י הָֽאֱמֶת֙ נֶעְדֶּ֔רֶת וְסָ֥ר מֵרָ֖ע מִשְׁתּוֹלֵ֑ל וַיַּ֧רְא יְהוָ֛ה וַיֵּ֥רַע בְּעֵינָ֖יו כִּֽי־אֵ֥ין מִשְׁפָּֽט ׃ Lematy: וַתְּהִ֤י (c/1961; HC/Vqw3fs); הָֽאֱמֶת֙ (d/571; HTd/Ncfsa); נֶעְדֶּ֔רֶת (5737 c; HVNrfsa); וְסָ֥ר (c/5493; HC/Vqrmsa); מֵרָ֖ע (m/7451 b; HR/Aamsa); מִשְׁתּוֹלֵ֑ל (7997 b; HVrrmsa); וַיַּ֧רְא (c/7200; HC/Vqw3ms); יְהוָ֛ה (3068; HNp); וַיֵּ֥רַע (c/7489 a; HC/Vqw3ms); בְּעֵינָ֖יו (b/5869 a; HR/Ncbdc/Sp3ms); כִּֽי (3588 a; HC); אֵ֥ין (369; HTn); מִשְׁפָּֽט (4941; HNcmsa)."
     },
     {
       "id": "orig.ISA.59.16",
       "verseNumber": 16,
-      "text": "וַיַּרְא כִּי אֵין אִישׁ וַיִּשְׁתּוֹמֵם כִּי אֵין מַפְגִּיעַ וַתּוֹשַׁע לוֹ זְרֹעוֹ וְצִדְקָתוֹ הִיא סְמָכָתְהוּ ׃ Lematy: וַיַּרְא (c/7200); כִּי (3588 a); אֵין (369); אִישׁ (376); וַיִּשְׁתּוֹמֵם (c/8074); כִּי (3588 a); אֵין (369); מַפְגִּיעַ (6293); וַתּוֹשַׁע (c/3467); לוֹ (l); זְרֹעוֹ (2220); וְצִדְקָתוֹ (c/6666); הִיא (1931); סְמָכָתְהוּ (5564)."
+      "text": "וַיַּרְא֙ כִּֽי־אֵ֣ין אִ֔ישׁ וַיִּשְׁתּוֹמֵ֖ם כִּ֣י אֵ֣ין מַפְגִּ֑יעַ וַתּ֤וֹשַֽׁע לוֹ֙ זְרֹע֔וֹ וְצִדְקָת֖וֹ הִ֥יא סְמָכָֽתְהוּ ׃ Lematy: וַיַּרְא֙ (c/7200; HC/Vqw3ms); כִּֽי (3588 a; HC); אֵ֣ין (369; HTn); אִ֔ישׁ (376; HNcmsa); וַיִּשְׁתּוֹמֵ֖ם (c/8074; HC/Vrw3ms); כִּ֣י (3588 a; HC); אֵ֣ין (369; HTn); מַפְגִּ֑יעַ (6293; HVhrmsa); וַתּ֤וֹשַֽׁע (c/3467; HC/Vhw3fs); לוֹ֙ (l; HR/Sp3ms); זְרֹע֔וֹ (2220; HNcbsc/Sp3ms); וְצִדְקָת֖וֹ (c/6666; HC/Ncfsc/Sp3ms); הִ֥יא (1931; HPp3fs); סְמָכָֽתְהוּ (5564; HVqp3fs/Sp3ms)."
     },
     {
       "id": "orig.ISA.59.17",
       "verseNumber": 17,
-      "text": "וַיִּלְבַּשׁ צְדָקָה כַּשִּׁרְיָן וְכוֹבַע יְשׁוּעָה בְּרֹאשׁוֹ וַיִּלְבַּשׁ בִּגְדֵי נָקָם תִּלְבֹּשֶׁת וַיַּעַט כַּמְעִיל קִנְאָה ׃ Lematy: וַיִּלְבַּשׁ (c/3847); צְדָקָה (6666); כַּשִּׁרְיָן (k/8302 b); וְכוֹבַע (c/3553); יְשׁוּעָה (3444); בְּרֹאשׁוֹ (b/7218 a); וַיִּלְבַּשׁ (c/3847); בִּגְדֵי (899 b); נָקָם (5359); תִּלְבֹּשֶׁת (8516); וַיַּעַט (c/5844 a); כַּמְעִיל (k/4598); קִנְאָה (7068)."
+      "text": "וַיִּלְבַּ֤שׁ צְדָקָה֙ כַּשִּׁרְיָ֔ן וְכ֥וֹבַע יְשׁוּעָ֖ה בְּרֹאשׁ֑וֹ וַיִּלְבַּ֞שׁ בִּגְדֵ֤י נָקָם֙ תִּלְבֹּ֔שֶׁת וַיַּ֥עַט כַּמְעִ֖יל קִנְאָֽה ׃ Lematy: וַיִּלְבַּ֤שׁ (c/3847; HC/Vqw3ms); צְדָקָה֙ (6666; HNcfsa); כַּשִּׁרְיָ֔ן (k/8302 b; HRd/Ncbsa); וְכ֥וֹבַע (c/3553; HC/Ncmsc); יְשׁוּעָ֖ה (3444; HNcfsa); בְּרֹאשׁ֑וֹ (b/7218 a; HR/Ncmsc/Sp3ms); וַיִּלְבַּ֞שׁ (c/3847; HC/Vqw3ms); בִּגְדֵ֤י (899 b; HNcmpc); נָקָם֙ (5359; HNcmsa); תִּלְבֹּ֔שֶׁת (8516; HNcfsa); וַיַּ֥עַט (c/5844 a; HC/Vqw3ms); כַּמְעִ֖יל (k/4598; HRd/Ncmsa); קִנְאָֽה (7068; HNcfsa)."
     },
     {
       "id": "orig.ISA.59.18",
       "verseNumber": 18,
-      "text": "כְּעַל גְּמֻלוֹת כְּעַל יְשַׁלֵּם חֵמָה לְצָרָיו גְּמוּל לְאֹיְבָיו לָאִיִּים גְּמוּל יְשַׁלֵּם ׃ Lematy: כְּעַל (k/5921 a); גְּמֻלוֹת (1578); כְּעַל (k/5921 a); יְשַׁלֵּם (7999 a); חֵמָה (2534); לְצָרָיו (l/6862 c); גְּמוּל (1576); לְאֹיְבָיו (l/341); לָאִיִּים (l/339); גְּמוּל (1576); יְשַׁלֵּם (7999 a)."
+      "text": "כְּעַ֤ל גְּמֻלוֹת֙ כְּעַ֣ל יְשַׁלֵּ֔ם חֵמָ֣ה לְצָרָ֔יו גְּמ֖וּל לְאֹֽיְבָ֑יו לָאִיִּ֖ים גְּמ֥וּל יְשַׁלֵּֽם ׃ Lematy: כְּעַ֤ל (k/5921 a; HR/R); גְּמֻלוֹת֙ (1578; HNcfpa); כְּעַ֣ל (k/5921 a; HR/R); יְשַׁלֵּ֔ם (7999 a; HVpi3ms); חֵמָ֣ה (2534; HNcfsa); לְצָרָ֔יו (l/6862 c; HR/Ncmpc/Sp3ms); גְּמ֖וּל (1576; HNcmsa); לְאֹֽיְבָ֑יו (l/341; HR/Vqrmpc/Sp3ms); לָאִיִּ֖ים (l/339; HRd/Ncmpa); גְּמ֥וּל (1576; HNcmsa); יְשַׁלֵּֽם (7999 a; HVpi3ms)."
     },
     {
       "id": "orig.ISA.59.19",
       "verseNumber": 19,
-      "text": "וְיִירְאוּ מִמַּעֲרָב אֶת שֵׁם יְהוָה וּמִמִּזְרַח שֶׁמֶשׁ אֶת כְּבוֹדוֹ כִּי יָבוֹא כַנָּהָר צָר רוּחַ יְהוָה נֹסְסָה בוֹ ׃ Lematy: וְיִירְאוּ (c/3372); מִמַּעֲרָב (m/4628); אֶת (853); שֵׁם (8034); יְהוָה (3068); וּמִמִּזְרַח (c/m/4217); שֶׁמֶשׁ (8121); אֶת (853); כְּבוֹדוֹ (3519); כִּי (3588 a); יָבוֹא (935); כַנָּהָר (k/5104); צָר (6862 a); רוּחַ (7307); יְהוָה (3068); נֹסְסָה (5127); בוֹ (b)."
+      "text": "וְיִֽירְא֤וּ מִֽמַּעֲרָב֙ אֶת־שֵׁ֣ם יְהוָ֔ה וּמִמִּזְרַח־שֶׁ֖מֶשׁ אֶת־כְּבוֹד֑וֹ כִּֽי־יָב֤וֹא כַנָּהָר֙ צָ֔ר ר֥וּחַ יְהוָ֖ה נֹ֥סְסָה בֽוֹ ׃ Lematy: וְיִֽירְא֤וּ (c/3372; HC/Vqi3mp); מִֽמַּעֲרָב֙ (m/4628; HR/Ncmsa); אֶת (853; HTo); שֵׁ֣ם (8034; HNcmsc); יְהוָ֔ה (3068; HNp); וּמִמִּזְרַח (c/m/4217; HC/R/Ncmsc); שֶׁ֖מֶשׁ (8121; HNcbsa); אֶת (853; HTo); כְּבוֹד֑וֹ (3519; HNcbsc/Sp3ms); כִּֽי (3588 a; HC); יָב֤וֹא (935; HVqi3ms); כַנָּהָר֙ (k/5104; HRd/Ncmsa); צָ֔ר (6862 a; HVqrmsa); ר֥וּחַ (7307; HNcbsc); יְהוָ֖ה (3068; HNp); נֹ֥סְסָה (5127; HVop3fs); בֽוֹ (b; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.59.20",
       "verseNumber": 20,
-      "text": "וּבָא לְצִיּוֹן גּוֹאֵל וּלְשָׁבֵי פֶשַׁע בְּיַעֲקֹב נְאֻם יְהוָה ׃ Lematy: וּבָא (c/935); לְצִיּוֹן (l/6726); גּוֹאֵל (1350 a); וּלְשָׁבֵי (c/l/7725); פֶשַׁע (6588); בְּיַעֲקֹב (b/3290); נְאֻם (5002); יְהוָה (3068)."
+      "text": "וּבָ֤א לְצִיּוֹן֙ גּוֹאֵ֔ל וּלְשָׁבֵ֥י פֶ֖שַׁע בְּיַֽעֲקֹ֑ב נְאֻ֖ם יְהוָֽה ׃ Lematy: וּבָ֤א (c/935; HC/Vqq3ms); לְצִיּוֹן֙ (l/6726; HR/Np); גּוֹאֵ֔ל (1350 a; HVqrmsa); וּלְשָׁבֵ֥י (c/l/7725; HC/R/Vqrmpc); פֶ֖שַׁע (6588; HNcmsa); בְּיַֽעֲקֹ֑ב (b/3290; HR/Np); נְאֻ֖ם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.59.21",
       "verseNumber": 21,
-      "text": "וַאֲנִי זֹאת בְּרִיתִי אוֹתָם אָמַר יְהוָה רוּחִי אֲשֶׁר עָלֶיךָ וּדְבָרַי אֲשֶׁר שַׂמְתִּי בְּפִיךָ לֹא יָמוּשׁוּ מִפִּיךָ וּמִפִּי זַרְעֲךָ וּמִפִּי זֶרַע זַרְעֲךָ אָמַר יְהוָה מֵעַתָּה וְעַד עוֹלָם ׃ Lematy: וַאֲנִי (c/589); זֹאת (2063); בְּרִיתִי (1285); אוֹתָם (853); אָמַר (559); יְהוָה (3068); רוּחִי (7307); אֲשֶׁר (834 a); עָלֶיךָ (5921 a); וּדְבָרַי (c/1697); אֲשֶׁר (834 a); שַׂמְתִּי (7760 a); בְּפִיךָ (b/6310); לֹא (3808); יָמוּשׁוּ (4185); מִפִּיךָ (m/6310); וּמִפִּי (c/m/6310); זַרְעֲךָ (2233); וּמִפִּי (c/m/6310); זֶרַע (2233); זַרְעֲךָ (2233); אָמַר (559); יְהוָה (3068); מֵעַתָּה (m/6258); וְעַד (c/5704); עוֹלָם (5769)."
+      "text": "וַאֲנִ֗י זֹ֣את בְּרִיתִ֤י אוֹתָם֙ אָמַ֣ר יְהוָ֔ה רוּחִי֙ אֲשֶׁ֣ר עָלֶ֔יךָ וּדְבָרַ֖י אֲשֶׁר־שַׂ֣מְתִּי בְּפִ֑יךָ לֹֽא־יָמ֡וּשׁוּ מִפִּיךָ֩ וּמִפִּ֨י זַרְעֲךָ֜ וּמִפִּ֨י זֶ֤רַע זַרְעֲךָ֙ אָמַ֣ר יְהוָ֔ה מֵעַתָּ֖ה וְעַד־עוֹלָֽם ׃ ס Lematy: וַאֲנִ֗י (c/589; HC/Pp1cs); זֹ֣את (2063; HPdxfs); בְּרִיתִ֤י (1285; HNcfsc/Sp1cs); אוֹתָם֙ (853; HTo/Sp3mp); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); רוּחִי֙ (7307; HNcbsc/Sp1cs); אֲשֶׁ֣ר (834 a; HTr); עָלֶ֔יךָ (5921 a; HR/Sp2ms); וּדְבָרַ֖י (c/1697; HC/Ncmpc/Sp1cs); אֲשֶׁר (834 a; HTr); שַׂ֣מְתִּי (7760 a; HVqp1cs); בְּפִ֑יךָ (b/6310; HR/Ncmsc/Sp2ms); לֹֽא (3808; HTn); יָמ֡וּשׁוּ (4185; HVqi3mp); מִפִּיךָ֩ (m/6310; HR/Ncmsc/Sp2ms); וּמִפִּ֨י (c/m/6310; HC/R/Ncmsc); זַרְעֲךָ֜ (2233; HNcmsc/Sp2ms); וּמִפִּ֨י (c/m/6310; HC/R/Ncmsc); זֶ֤רַע (2233; HNcmsc); זַרְעֲךָ֙ (2233; HNcmsc/Sp2ms); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); מֵעַתָּ֖ה (m/6258; HR/D); וְעַד (c/5704; HC/R); עוֹלָֽם (5769; HNcmsa)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.59.1",
+      "id": "study.ISA.59",
       "title": "Warstwa Głębia",
-      "text": "Problem nie jest w ręce ani uchu PANA, lecz w winach oddzielających i zakrywających twarz; krew, kłamstwo i przemoc wypełniają dłonie, wargi i drogi. Obrazy jaj żmii i pajęczyny pokazują czyny, które nie okrywają i rodzą śmierć; drogi pokoju są nieznane. Wyznanie ludu jest szczere: przestępstwa z nami, winy znamy, prawda potknęła się na ulicy. To punkt zwrotny rozdziału. Gdy nie ma wstawiennika, ramię PANA przynosi zbawienie; zbroja sprawiedliwości i hełm zbawienia poprzedzają przyjście Odkupiciela do Syjonu i przymierze Ducha oraz słów na pokolenia. Karty decyzji מִשְׁתּוֹלֵל (werset piętnasty). A) „staje się łupem” (rekomenduję; odstępujący od zła jest ograbiany) czy B) „uchodzi za szaleńca” (inny odcień rdzenia)? Status: YELLOW. נוֹסְסָה בוֹ (werset dziewiętnasty). A) „którą pędzi tchnienie PANA” (rekomenduję; obraz rwącej rzeki) czy B) „przeciw której wznosi sztandar tchnienie PANA” (obraz chorągwi)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 21; wersety Przekładu: 21; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: winy oddzielające od Boga, wyznanie ludu, brak wstawiennika, zbroja sprawiedliwości i przymierze Ducha oraz słów.\n- הן לא־קצרה יד־יהוה מהושיע ולא־כבדה אזנו משמוע ׃ (werset pierwszym) oddano „Oto ręka PANA nie jest za krótka, aby zbawić, ani Jego ucho nie jest zbyt ciężkie, aby słyszeć;”.\n- כי אם־עונתיכם היו מבדלים בינכם לבין אלהיכם וחטאותיכם הסתירו פנים מכם משמוע ׃ (werset drugim) oddano „lecz wasze winy stały się oddzieleniem między wami a waszym Bogiem, a wasze grzechy ukryły oblicze przed wami, aby nie słyszał.” — karta decyzji YELLOW poniżej.\n- כי כפיכם נגאלו בדם ואצבעותיכם בעון שפתותיכם דברו־שקר לשונכם עולה תהגה ׃ (werset trzecim) oddano „Bo wasze dłonie są splamione krwią, a wasze palce winą; wasze wargi mówiły kłamstwo, wasz język mruczy nieprawość.”.\n- אין־קרא בצדק ואין נשפט באמונה בטוח על־תהו ודבר־שוא הרו עמל והוליד און ׃ (werset czwartym) oddano „Nikt nie woła w sprawiedliwości i nikt nie sądzi w wierności; ufają pustce i mówią marność, poczynają udrękę i rodzą nieprawość.”.\n- ביצי צפעוני בקעו וקורי עכביש יארגו האכל מביציהם ימות והזורה תבקע אפעה ׃ (werset piątym) oddano „Wysiadują jaja żmii i tkają pajęcze sieci; kto je z ich jaj, umrze, a gdy zgniecione zostanie rozbite, wychodzi żmija.” — karta decyzji YELLOW poniżej.\n- קוריהם לא־יהיו לבגד ולא יתכסו במעשיהם מעשיהם מעשי־און ופעל חמס בכפיהם ׃ (werset szóstym) oddano „Ich sieci nie staną się szatą i nie okryją się swoimi czynami; ich czyny są czynami nieprawości, a dzieło przemocy jest w ich dłoniach.”.\n- רגליהם לרע ירצו וימהרו לשפך דם נקי מחשבותיהם מחשבות און שד ושבר במסלותם ׃ (werset siódmym) oddano „Ich nogi biegną do zła i spieszą się, aby przelać niewinną krew; ich myśli są myślami nieprawości, spustoszenie i zniszczenie są na ich drogach.”.\n- דרך שלום לא ידעו ואין משפט במעגלותם נתיבותיהם עקשו להם כל דרך בה לא ידע שלום ׃ (werset ósmym) oddano „Drogi pokoju nie znają i nie ma prawa na ich ścieżkach; skrzywili sobie swoje ścieżki; każdy, kto nimi chodzi, nie zna pokoju.”.\n- על־כן רחק משפט ממנו ולא תשיגנו צדקה נקוה לאור והנה־חשך לנגהות באפלות נהלך ׃ (werset dziewiątym) oddano „Dlatego prawo jest daleko od nas i sprawiedliwość nas nie dosięga; czekamy na światło, a oto ciemność, na jasność, a chodzimy w mrokach.”.\n- נגששה כעורים קיר וכאין עינים נגששה כשלנו בצהרים כנשף באשמנים כמתים ׃ (werset dziesiątym) oddano „Macamy ścianę jak ślepi i jak ci bez oczu macamy; potykamy się w południe jak o zmierzchu, wśród silnych jesteśmy jak umarli.” — karta decyzji YELLOW poniżej.\n- נהמה כדבים כלנו וכיונים הגה נהגה נקוה למשפט ואין לישועה רחקה ממנו ׃ (werset jedenastym) oddano „Wszyscy mruczymy jak niedźwiedzie i bez ustanku gruchamy jak gołębie; czekamy na prawo, a go nie ma, na zbawienie, a jest daleko od nas.”.\n- כי־רבו פשעינו נגדך וחטאותינו ענתה בנו כי־פשעינו אתנו ועונתינו ידענום ׃ (werset dwunastym) oddano „Bo liczne są nasze przestępstwa przed Tobą, a nasze grzechy świadczą przeciw nam; bo nasze przestępstwa są z nami i znamy nasze winy:”.\n- פשע וכחש ביהוה ונסוג מאחר אלהינו דבר־עשק וסרה הרו והגו מלב דברי־שקר ׃ (werset trzynastym) oddano „przestępstwo i zapieranie się PANA, odwracanie się od naszego Boga, mówienie ucisku i buntu, poczynanie i wypowiadanie z serca słów kłamstwa.” — karta decyzji YELLOW poniżej.\n- והסג אחור משפט וצדקה מרחוק תעמד כי־כשלה ברחוב אמת ונכחה לא־תוכל לבוא ׃ (werset czternastym) oddano „Prawo zostało cofnięte, a sprawiedliwość stoi daleko; bo prawda potknęła się na ulicy, a prawość nie może wejść.”.\n- ותהי האמת נעדרת וסר מרע משתולל וירא יהוה וירע בעיניו כי־אין משפט ׃ (werset piętnastym) oddano „Prawda zniknęła, a kto odstępuje od zła, staje się łupem. PAN to zobaczył i było to złe w Jego oczach, że nie ma prawa.” — karta decyzji YELLOW poniżej.\n- וירא כי־אין איש וישתומם כי אין מפגיע ותושע לו זרעו וצדקתו היא סמכתהו ׃ (werset szesnastym) oddano „Zobaczył, że nie ma człowieka, i zdumiał się, że nie ma wstawiennika; wtedy Jego ramię przyniosło Mu zbawienie, a Jego sprawiedliwość Go podparła.” — karta decyzji YELLOW poniżej.\n- וילבש צדקה כשרין וכובע ישועה בראשו וילבש בגדי נקם תלבשת ויעט כמעיל קנאה ׃ (werset siedemnastym) oddano „Przyodział sprawiedliwość jak pancerz i hełm zbawienia na swoją głowę; przyodział szaty pomsty jako odzienie i okrył się gorliwością jak płaszczem.”.\n- כעל גמלות כעל ישלם חמה לצריו גמול לאיביו לאיים גמול ישלם ׃ (werset osiemnastym) oddano „Według czynów, tak odpłaci: gniewem swoim przeciwnikom, odpłatą swoim wrogom; wyspom odpłaci odpłatą.” — karta decyzji YELLOW poniżej.\n- וייראו ממערב את־שם יהוה וממזרח־שמש את־כבודו כי־יבוא כנהר צר רוח יהוה נססה בו ׃ (werset dziewiętnastym) oddano „I będą się bać imienia PANA na zachodzie, a Jego chwały na wschodzie słońca; bo przyjdzie jak rwąca rzeka, którą pędzi tchnienie PANA.” — karta decyzji YELLOW poniżej.\n- ובא לציון גואל ולשבי פשע ביעקב נאם יהוה ׃ (werset dwudziestym) oddano „I przyjdzie do Syjonu Odkupiciel i do tych w Jakubie, którzy odwracają się od przestępstwa — wyrocznia PANA.”.\n- ואני זאת בריתי אותם אמר יהוה רוחי אשר עליך ודברי אשר־שמתי בפיך לא־ימושו מפיך ומפי זרעך ומפי זרע זרעך אמר יהוה מעתה ועד־עולם ׃ ס (werset dwudziestym pierwszym) oddano „A co do Mnie, to jest Moje przymierze z nimi — mówi PAN: Mój Duch, który jest na tobie, i Moje słowa, które włożyłem w twoje usta, nie ustąpią z twoich ust ani z ust twojego potomstwa, ani z ust potomstwa twojego potomstwa — mówi PAN — od teraz i na wieki.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale osiem razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisów ketiw/qere brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — grzechy ukryły oblicze przed wami (werset drugim)\nPropozycja: „wasze grzechy ukryły oblicze przed wami, aby nie słyszał” (rekomenduję). Alternatywa: „wasze grzechy zakryły przed wami Jego twarz” (z dopisanym zaimkiem). Uzasadnienie: וְחַטֹּאותֵיכֶם הִסְתִּירוּ פָנִים מִכֶּם מִשְּׁמוֹעַ — פָנִים bez sufiksu; oblicze Boga z kontekstu, bez dopisywania w tekście. Status: YELLOW.\n\n### YELLOW 2 — gdy zgniecione zostanie rozbite (werset piątym)\nPropozycja: „a gdy zgniecione zostanie rozbite, wychodzi żmija” (rekomenduję). Alternatywa: „a gdy się stłucze, wychodzi żmija”. Uzasadnienie: וְהַזּוּרֶה תִּבָּקַע אֶפְעֶה — הַזּוּרֶה to, co zgniecione, rozbite jajo żmii. Status: YELLOW.\n\n### YELLOW 3 — wśród silnych jesteśmy jak umarli (werset dziesiątym)\nPropozycja: „wśród silnych jesteśmy jak umarli” (rekomenduję). Alternatywa: „wśród zdrowych jesteśmy jak umarli” albo „na pustkowiach jak umarli”. Uzasadnienie: בָּאַשְׁמַנִּים כַּמֵּתִים — אַשְׁמַנִּים silni, zdrowi; obraz potykania się w południe. Status: YELLOW.\n\n### YELLOW 4 — wyznanie w bezokolicznikach (werset trzynastym)\nPropozycja: „przestępstwo i zapieranie się PANA, odwracanie się od naszego Boga, mówienie ucisku i buntu, poczynanie i wypowiadanie z serca słów kłamstwa” (rekomenduję). Alternatywa: „zgrzeszyliśmy i zaparliśmy się PANA…” (formy osobowe). Uzasadnienie: פָּשֹׁעַ וְכַחֵשׁ בַּיהוָה וְנָסוֹג מֵאַחַר אֱלֹהֵינוּ — ciąg bezokoliczników wyznania zachowany jako lista win. Status: YELLOW.\n\n### YELLOW 5 — kto odstępuje od zła, staje się łupem (werset piętnastym)\nPropozycja: „kto odstępuje od zła, staje się łupem” (rekomenduję). Alternatywa: „kto odstępuje od zła, uchodzi za szaleńca”. Uzasadnienie: וְסָר מֵרָע מִשְׁתּוֹלֵל — מִשְׁתּוֹלֵל jako łupiony, ograbiany; prawda zniknęła. Status: YELLOW.\n\n### YELLOW 6 — nie ma wstawiennika (werset szesnastym)\nPropozycja: „zdumiał się, że nie ma wstawiennika; wtedy Jego ramię przyniosło Mu zbawienie” (rekomenduję). Alternatywa: „nie ma orędownika”. Uzasadnienie: וַיִּשְׁתּוֹמֵם כִּי אֵין מַפְגִּיעַ — מַפְגִּיעַ wstawiennik; Jego sprawiedliwość Go podparła. Status: YELLOW.\n\n### YELLOW 7 — Według czynów, tak odpłaci (werset osiemnastym)\nPropozycja: „Według czynów, tak odpłaci: gniewem swoim przeciwnikom, odpłatą swoim wrogom” (rekomenduję). Alternatywa: „Jak zasłużyli, tak odpłaci”. Uzasadnienie: כְּעַל גְּמֻלוֹת כְּעַל יְשַׁלֵּם — trudna składnia כְּעַל; odpłata według czynów, także wyspom. Status: YELLOW.\n\n### YELLOW 8 — rwąca rzeka, którą pędzi tchnienie PANA (werset dziewiętnastym)\nPropozycja: „przyjdzie jak rwąca rzeka, którą pędzi tchnienie PANA” (rekomenduję). Alternatywa: „przyjdzie jak rzeka, przeciw której tchnienie PANA wznosi sztandar”. Uzasadnienie: כִּי־יָבוֹא כַנָּהָר צָר רוּחַ יְהוָה נֹסְסָה בוֹ — צָר rwący, ciasny; נֹסְסָה pędzi albo wznosi chorągiew. Status: YELLOW.\n\n### YELLOW 9 — przymierze z nimi i Duch na tobie (werset dwudziestym pierwszym)\nPropozycja: „to jest Moje przymierze z nimi — mówi PAN: Mój Duch, który jest na tobie, i Moje słowa, które włożyłem w twoje usta” (rekomenduję). Alternatywa: „Moje przymierze z tobą” (ujednolicenie liczby). Uzasadnienie: זֹאת בְּרִיתִי אוֹתָם oraz רוּחִי אֲשֶׁר עָלֶיךָ — zachowano przejście z liczby mnogiej do pojedynczej bez ujednolicania. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.59.1",
+      "id": "refl.ISA.59",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Bóg nie jest daleko z braku mocy; oddzielenie rodzi wina, a wyznanie otwiera drogę Jego ramieniu. Pytania: Czy moje dłonie i wargi są czyste? Czy znam swoje winy tak, jak wyznaje je ten rozdział? Gest na dziś: Wyznaj dziś konkretnie jedną winę i odwróć się od niej ku Odkupicielowi. Modlitwa: PANIE, Twoja ręka nie jest za krótka; przyjdź jako Odkupiciel i włóż swoje słowa w moje usta na wieki. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nBóg nie jest daleko z braku mocy; oddzielenie rodzi wina, a wyznanie otwiera drogę Jego ramieniu. Gdy nie ma wstawiennika, Jego sprawiedliwość Go podpiera, a Odkupiciel przychodzi do tych, którzy odwracają się od przestępstwa.\n\nPytania: Czy moje dłonie i wargi są czyste? Czy znam swoje winy tak, jak wyznaje je ten rozdział? Czy czekam na światło, chodząc w mroku?\n\nGest na dziś: Wyznaj dziś konkretnie jedną winę i odwróć się od niej ku Odkupicielowi; powiedz komuś słowo prawdy zamiast kłamstwa.\n\nModlitwa: PANIE, Twoja ręka nie jest za krótka. Przyjdź jako Odkupiciel i włóż swoje słowa w moje usta na wieki. Amen.\n\n---"
     }
   ],
   "variants": [],
