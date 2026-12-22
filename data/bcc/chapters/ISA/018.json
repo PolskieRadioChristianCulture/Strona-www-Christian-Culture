@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 18",
   "expectedVerseCount": 7,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.53.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA10-ISA19"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/18/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/18/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Posłańcy zza rzek Kusz",
+      "title": "Biada ziemi za rzekami Kusz",
       "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Znak na górach i dźwięk rogu",
+      "startVerse": 3,
+      "endVerse": 3
+    },
+    {
+      "title": "PAN patrzy ze swojego miejsca",
+      "startVerse": 4,
+      "endVerse": 4
+    },
+    {
+      "title": "Obcięte latorośle przed żniwem",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Dar na górę Syjon",
+      "startVerse": 7,
       "endVerse": 7
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.18.1",
       "number": 1,
-      "text": "Biada ziemi brzęczenia skrzydeł, która jest za rzekami Kusz,",
+      "text": "Biada ziemi szelestu skrzydeł, która jest za rzekami Kusz!",
       "sourceRefs": [
         "orig.ISA.18.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.18.2",
       "number": 2,
-      "text": "która posyła posłańców morzem, w łodziach papirusowych po wodach. Idźcie, szybcy posłańcy, do narodu wysokiego i gładkiego, do ludu strasznego od początku i dalej, narodu potężnego i depczącego, którego ziemię przecinają rzeki.",
+      "text": "Posyłającej morzem posłów, w naczyniach z papirusu po powierzchni wód: Idźcie, szybcy posłańcy, do narodu wydłużonego i wygładzonego, do ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki.",
       "sourceRefs": [
         "orig.ISA.18.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.18.3",
       "number": 3,
-      "text": "Wszyscy mieszkańcy świata i żyjący na ziemi, gdy podniosą sztandar na górach, patrzcie; gdy zadmą w róg, słuchajcie.",
+      "text": "Wszyscy mieszkańcy świata i mieszkający na ziemi: gdy podniosą znak na górach, patrzcie, a gdy zadmą w róg, słuchajcie!",
       "sourceRefs": [
         "orig.ISA.18.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.18.4",
       "number": 4,
-      "text": "Bo tak powiedział do mnie PAN: Będę spokojny i patrzył z mego miejsca, jak jasne ciepło w świetle słonecznym, jak obłok rosy w upale żniw.",
+      "text": "Bo tak rzekł PAN do mnie: Będę spokojny i będę patrzył ze swojego miejsca, jak jasny upał nad światłem, jak obłok rosy w upale żniwa.",
       "sourceRefs": [
         "orig.ISA.18.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.18.5",
       "number": 5,
-      "text": "Bo przed żniwem, gdy kwitnienie się skończy i kwiat stanie się dojrzewającym gronem, odetnie pędy nożami, a gałęzie usunie i odetnie.",
+      "text": "Bo przed żniwem, gdy kwitnienie się dopełni, a kwiat stanie się dojrzewającym gronem, obetnie latorośle nożami ogrodniczymi, a pędy usunie i odetnie.",
       "sourceRefs": [
         "orig.ISA.18.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.18.6",
       "number": 6,
-      "text": "Zostawią je razem ptakom drapieżnym gór i zwierzętom ziemi; ptak drapieżny będzie na nich latem, a zwierzę ziemi będzie na nich zimować.",
+      "text": "Zostaną razem pozostawione drapieżnemu ptactwu gór i zwierzęciu ziemi; drapieżne ptactwo spędzi na nich lato, a wszelkie zwierzę ziemi przezimuje na nich.",
       "sourceRefs": [
         "orig.ISA.18.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.18.7",
       "number": 7,
-      "text": "W owym czasie przyniesiony będzie dar PANU Zastępów od ludu wysokiego i gładkiego, od ludu strasznego od początku i dalej, narodu potężnego i depczącego, którego ziemię przecinają rzeki, na miejsce imienia PANA Zastępów, górę Syjon.",
+      "text": "W owym czasie dar zostanie przyniesiony PANU Zastępów od ludu wydłużonego i wygładzonego, i od ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki, na miejsce imienia PANA Zastępów, górę Syjon.",
       "sourceRefs": [
         "orig.ISA.18.7"
       ]
@@ -92,51 +112,51 @@
     {
       "id": "orig.ISA.18.1",
       "verseNumber": 1,
-      "text": "הוֹי אֶרֶץ צִלְצַל כְּנָפָיִם אֲשֶׁר מֵעֵבֶר לְנַֽהֲרֵי כֽוּשׁ ׃ Lematy: הוֹי (1945); אֶרֶץ (776); צִלְצַל (6767); כְּנָפָיִם (3671); אֲשֶׁר (834); מֵעֵבֶר (5676); לְנַֽהֲרֵי (5104); כֽוּשׁ (3568)."
+      "text": "ה֥וֹי אֶ֖רֶץ צִלְצַ֣ל כְּנָפָ֑יִם אֲשֶׁ֥ר מֵעֵ֖בֶר לְנַֽהֲרֵי־כֽוּשׁ ׃ Lematy: ה֥וֹי (1945); אֶ֖רֶץ (776); צִלְצַ֣ל (6767 a); כְּנָפָ֑יִם (3671); אֲשֶׁ֥ר (834 a); מֵעֵ֖בֶר (m/5676); לְנַֽהֲרֵי (l/5104); כֽוּשׁ (3568 a)."
     },
     {
       "id": "orig.ISA.18.2",
       "verseNumber": 2,
-      "text": "הַשֹּׁלֵחַ בַּיָּם צִירִים וּבִכְלֵי גֹמֶא עַל פְּנֵי מַיִם לְכוּ מַלְאָכִים קַלִּים אֶל גּוֹי מְמֻשָּׁךְ וּמוֹרָט אֶל עַם נוֹרָא מִן הוּא וָהָלְאָה גּוֹי קַו קָו וּמְבוּסָה אֲשֶׁר בָּזְאוּ נְהָרִים אַרְצֽוֹ ׃ Lematy: הַשֹּׁלֵחַ (7971); בַּיָּם (3220); צִירִים (6735); וּבִכְלֵי (3627); גֹמֶא (1573); עַל (5921); פְּנֵי (6440); מַיִם (4325); לְכוּ (3212); מַלְאָכִים (4397); קַלִּים (7031); אֶל (413); גּוֹי (1471); מְמֻשָּׁךְ (4900); וּמוֹרָט (4178); אֶל (413); עַם (5971); נוֹרָא (3372); מִן (4480); הוּא (1931); וָהָלְאָה (1973); גּוֹי (1471); קַו (6978); קָו (6978); וּמְבוּסָה (4001); אֲשֶׁר (834); בָּזְאוּ (958); נְהָרִים (5104); אַרְצֽוֹ (776)."
+      "text": "הַשֹּׁלֵ֨חַ בַּיָּ֜ם צִירִ֗ים וּבִכְלֵי־גֹמֶא֮ עַל־פְּנֵי־מַיִם֒ לְכ֣וּ ׀ מַלְאָכִ֣ים קַלִּ֗ים אֶל־גּוֹי֙ מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט אֶל־עַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֚וֹי קַו־קָ֣ו וּמְבוּסָ֔ה אֲשֶׁר־בָּזְא֥וּ נְהָרִ֖ים אַרְצֽוֹ ׃ Lematy: הַשֹּׁלֵ֨חַ (d/7971); בַּיָּ֜ם (b/3220); צִירִ֗ים (6735 a); וּבִכְלֵי (c/b/3627); גֹמֶא֮ (1573); עַל (5921 a); פְּנֵי (6440); מַיִם֒ (4325); לְכ֣וּ (3212); מַלְאָכִ֣ים (4397); קַלִּ֗ים (7031); אֶל (413); גּוֹי֙ (1471 a); מְמֻשָּׁ֣ךְ (4900); וּמוֹרָ֔ט (c/4178); אֶל (413); עַ֥ם (5971 a); נוֹרָ֖א (3372); מִן (4480 a); ה֣וּא (1931); וָהָ֑לְאָה (c/1973); גּ֚וֹי (1471 a); קַו (6978+); קָ֣ו (6978); וּמְבוּסָ֔ה (c/4001); אֲשֶׁר (834 a); בָּזְא֥וּ (958); נְהָרִ֖ים (5104); אַרְצֽוֹ (776)."
     },
     {
       "id": "orig.ISA.18.3",
       "verseNumber": 3,
-      "text": "כָּל יֹשְׁבֵי תֵבֵל וְשֹׁכְנֵי אָרֶץ כִּנְשֹׂא נֵס הָרִים תִּרְאוּ וְכִתְקֹעַ שׁוֹפָר תִּשְׁמָֽעוּ ׃ Lematy: כָּל (3605); יֹשְׁבֵי (3427); תֵבֵל (8398); וְשֹׁכְנֵי (7931); אָרֶץ (776); כִּנְשֹׂא (5375); נֵס (5251); הָרִים (2022); תִּרְאוּ (7200); וְכִתְקֹעַ (8628); שׁוֹפָר (7782); תִּשְׁמָֽעוּ (8085)."
+      "text": "כָּל־יֹשְׁבֵ֥י תֵבֵ֖ל וְשֹׁ֣כְנֵי אָ֑רֶץ כִּנְשֹׂא־נֵ֤ס הָרִים֙ תִּרְא֔וּ וְכִתְקֹ֥עַ שׁוֹפָ֖ר תִּשְׁמָֽעוּ ׃ ס Lematy: כָּל (3605); יֹשְׁבֵ֥י (3427); תֵבֵ֖ל (8398); וְשֹׁ֣כְנֵי (c/7931); אָ֑רֶץ (776); כִּנְשֹׂא (k/5375); נֵ֤ס (5251); הָרִים֙ (2022); תִּרְא֔וּ (7200); וְכִתְקֹ֥עַ (c/k/8628); שׁוֹפָ֖ר (7782); תִּשְׁמָֽעוּ (8085)."
     },
     {
       "id": "orig.ISA.18.4",
       "verseNumber": 4,
-      "text": "כִּי כֹה אָמַר יְהוָה אֵלַי אשקוטה אֶשְׁקֳטָה וְאַבִּיטָה בִמְכוֹנִי כְּחֹם צַח עֲלֵי אוֹר כְּעָב טַל בְּחֹם קָצִֽיר ׃ Lematy: כִּי (3588); כֹה (3541); אָמַר (559); יְהוָה (3068); אֵלַי (413); אשקוטה (8252); אֶשְׁקֳטָה (8252); וְאַבִּיטָה (5027); בִמְכוֹנִי (4349); כְּחֹם (2527); צַח (6703); עֲלֵי (5921); אוֹר (216); כְּעָב (5645); טַל (2919); בְּחֹם (2527); קָצִֽיר (7105)."
+      "text": "כִּי֩ כֹ֨ה אָמַ֤ר יְהוָה֙ אֵלַ֔י [ketiw: אשקוטה] אֶשְׁקֳטָ֖ה וְאַבִּ֣יטָה בִמְכוֹנִ֑י כְּחֹ֥ם צַח֙ עֲלֵי־א֔וֹר כְּעָ֥ב טַ֖ל בְּחֹ֥ם קָצִֽיר ׃ Lematy: כִּי֩ (3588 a); כֹ֨ה (3541); אָמַ֤ר (559); יְהוָה֙ (3068); אֵלַ֔י (413); אֶשְׁקֳטָ֖ה (8252; ketiw אשקוטה 8252); וְאַבִּ֣יטָה (c/5027); בִמְכוֹנִ֑י (b/4349); כְּחֹ֥ם (k/2527); צַח֙ (6703); עֲלֵי (5921 a); א֔וֹר (216); כְּעָ֥ב (k/5645); טַ֖ל (2919); בְּחֹ֥ם (b/2527); קָצִֽיר (7105 a)."
     },
     {
       "id": "orig.ISA.18.5",
       "verseNumber": 5,
-      "text": "כִּֽי לִפְנֵי קָצִיר כְּתָם פֶּרַח וּבֹסֶר גֹּמֵל יִֽהְיֶה נִצָּה וְכָרַת הַזַּלְזַלִּים בַּמַּזְמֵרוֹת וְאֶת הַנְּטִישׁוֹת הֵסִיר הֵתַֽז ׃ Lematy: כִּֽי (3588); לִפְנֵי (6440); קָצִיר (7105); כְּתָם (8552); פֶּרַח (6525); וּבֹסֶר (1155); גֹּמֵל (1580); יִֽהְיֶה (1961); נִצָּה (5328); וְכָרַת (3772); הַזַּלְזַלִּים (2150); בַּמַּזְמֵרוֹת (4211); וְאֶת (853); הַנְּטִישׁוֹת (5189); הֵסִיר (5493); הֵתַֽז (8456)."
+      "text": "כִּֽי־לִפְנֵ֤י קָצִיר֙ כְּתָם־פֶּ֔רַח וּבֹ֥סֶר גֹּמֵ֖ל יִֽהְיֶ֣ה נִצָּ֑ה וְכָרַ֤ת הַזַּלְזַלִּים֙ בַּמַּזְמֵר֔וֹת וְאֶת־הַנְּטִישׁ֖וֹת הֵסִ֥יר הֵתַֽז ׃ Lematy: כִּֽי (3588 a); לִפְנֵ֤י (l/6440); קָצִיר֙ (7105 a); כְּתָם (k/8552); פֶּ֔רַח (6525); וּבֹ֥סֶר (c/1155); גֹּמֵ֖ל (1580); יִֽהְיֶ֣ה (1961); נִצָּ֑ה (5328); וְכָרַ֤ת (c/3772); הַזַּלְזַלִּים֙ (d/2150); בַּמַּזְמֵר֔וֹת (b/4211); וְאֶת (c/853); הַנְּטִישׁ֖וֹת (d/5189); הֵסִ֥יר (5493); הֵתַֽז (8456)."
     },
     {
       "id": "orig.ISA.18.6",
       "verseNumber": 6,
-      "text": "יֵעָזְבוּ יַחְדָּו לְעֵיט הָרִים וּֽלְבֶהֱמַת הָאָרֶץ וְקָץ עָלָיו הָעַיִט וְכָל בֶּהֱמַת הָאָרֶץ עָלָיו תֶּחֱרָֽף ׃ Lematy: יֵעָזְבוּ (5800); יַחְדָּו (3162); לְעֵיט (5861); הָרִים (2022); וּֽלְבֶהֱמַת (929); הָאָרֶץ (776); וְקָץ (6972); עָלָיו (5921); הָעַיִט (5861); וְכָל (3605); בֶּהֱמַת (929); הָאָרֶץ (776); עָלָיו (5921); תֶּחֱרָֽף (2778)."
+      "text": "יֵעָזְב֤וּ יַחְדָּו֙ לְעֵ֣יט הָרִ֔ים וּֽלְבֶהֱמַ֖ת הָאָ֑רֶץ וְקָ֤ץ עָלָיו֙ הָעַ֔יִט וְכָל־בֶּהֱמַ֥ת הָאָ֖רֶץ עָלָ֥יו תֶּחֱרָֽף ׃ Lematy: יֵעָזְב֤וּ (5800 a); יַחְדָּו֙ (3162 b); לְעֵ֣יט (l/5861); הָרִ֔ים (2022); וּֽלְבֶהֱמַ֖ת (c/l/929); הָאָ֑רֶץ (d/776); וְקָ֤ץ (c/6972); עָלָיו֙ (5921 a); הָעַ֔יִט (d/5861); וְכָל (c/3605); בֶּהֱמַ֥ת (929); הָאָ֖רֶץ (d/776); עָלָ֥יו (5921 a); תֶּחֱרָֽף (2778 b)."
     },
     {
       "id": "orig.ISA.18.7",
       "verseNumber": 7,
-      "text": "בָּעֵת הַהִיא יֽוּבַל שַׁי לַיהוָה צְבָאוֹת עַם מְמֻשָּׁךְ וּמוֹרָט וּמֵעַם נוֹרָא מִן הוּא וָהָלְאָה גּוֹי קַו קָו וּמְבוּסָה אֲשֶׁר בָּזְאוּ נְהָרִים אַרְצוֹ אֶל מְקוֹם שֵׁם יְהוָה צְבָאוֹת הַר צִיּֽוֹן ׃ Lematy: בָּעֵת (6256); הַהִיא (1931); יֽוּבַל (2986); שַׁי (7862); לַיהוָה (3068); צְבָאוֹת (6635); עַם (5971); מְמֻשָּׁךְ (4900); וּמוֹרָט (4178); וּמֵעַם (5971); נוֹרָא (3372); מִן (4480); הוּא (1931); וָהָלְאָה (1973); גּוֹי (1471); קַו (6978); קָו (6978); וּמְבוּסָה (4001); אֲשֶׁר (834); בָּזְאוּ (958); נְהָרִים (5104); אַרְצוֹ (776); אֶל (413); מְקוֹם (4725); שֵׁם (8034); יְהוָה (3068); צְבָאוֹת (6635); הַר (2022); צִיּֽוֹן (6726)."
+      "text": "בָּעֵת֩ הַהִ֨יא יֽוּבַל־שַׁ֜י לַיהוָ֣ה צְבָא֗וֹת עַ֚ם מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט וּמֵעַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֣וֹי ׀ קַו־קָ֣ו וּמְבוּסָ֗ה אֲשֶׁ֨ר בָּזְא֤וּ נְהָרִים֙ אַרְצ֔וֹ אֶל־מְק֛וֹם שֵׁם־יְהוָ֥ה צְבָא֖וֹת הַר־צִיּֽוֹן ׃ ס Lematy: בָּעֵת֩ (b/6256); הַהִ֨יא (d/1931); יֽוּבַל (2986); שַׁ֜י (7862); לַיהוָ֣ה (l/3068); צְבָא֗וֹת (6635 b); עַ֚ם (5971 a); מְמֻשָּׁ֣ךְ (4900); וּמוֹרָ֔ט (c/4178); וּמֵעַ֥ם (c/m/5971 a); נוֹרָ֖א (3372); מִן (4480 a); ה֣וּא (1931); וָהָ֑לְאָה (c/1973); גּ֣וֹי (1471 a); קַו (6978+); קָ֣ו (6978); וּמְבוּסָ֗ה (c/4001); אֲשֶׁ֨ר (834 a); בָּזְא֤וּ (958); נְהָרִים֙ (5104); אַרְצ֔וֹ (776); אֶל (413); מְק֛וֹם (4725); שֵׁם (8034); יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); הַר (2022); צִיּֽוֹן (6726)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.18.1",
+      "id": "study.ISA.18",
       "title": "Warstwa Głębia",
-      "text": "Daleki lud wysyła posłańców, a PAN odpowiada ciszą. Przed żniwem pędy są odcinane — sąd w czasie dojrzewania. Koniec to dar przyniesiony na górę Syjon. Karty decyzji צִלְצַל כְּנָפָיִם (werset pierwszy). A) „ziemia brzęczenia skrzydeł” (rekomenduję) czy B) „ziemia szumu skrzydeł”? Status: YELLOW. גּוֹי קַו־קָו וּמְבוּסָה (wersety drugi i siódmy). A) „naród potężny i depczący” (rekomenduję) czy B) dosłownie „sznur, sznur, i podeptanie”? Status: YELLOW. מְמֻשָּׁךְ וּמוֹרָט (wersety drugi i siódmy). A) „wysoki i gładki” (rekomenduję) czy B) „rozciągnięty i wygładzony”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 7; wersety Przekładu: 7; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: biada ziemi szelestu skrzydeł za rzekami Kusz, posłowie wysyłani morzem w naczyniach z papirusu po powierzchni wód do narodu wydłużonego i wygładzonego, ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki, znak podniesiony na górach i dźwięk rogu dla wszystkich mieszkańców świata, PAN spokojny i patrzący ze swojego miejsca jak jasny upał nad światłem i jak obłok rosy w upale żniwa, przed żniwem obcięte latorośle i usunięte pędy, pozostawione drapieżnemu ptactwu gór i zwierzęciu ziemi na lato i zimę, oraz w owym czasie dar przyniesiony PANU Zastępów od tego ludu na miejsce imienia PANA Zastępów, górę Syjon.\n- הוי ארץ צלצל כנפים אשר מעבר לנהרי־כוש ׃ (werset pierwszy) oddano „Biada ziemi szelestu skrzydeł, która jest za rzekami Kusz!” — karta decyzji.\n- השלח בים צירים ובכלי־גמא על־פני־מים לכו ׀ מלאכים קלים אל־גוי ממשך ומורט אל־עם נורא מן־הוא והלאה גוי קו־קו ומבוסה אשר־בזאו נהרים ארצו ׃ (werset drugi) oddano „Posyłającej morzem posłów, w naczyniach z papirusu po powierzchni wód: Idźcie, szybcy posłańcy, do narodu wydłużonego i wygładzonego, do ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki.” — karta decyzji.\n- כל־ישבי תבל ושכני ארץ כנשא־נס הרים תראו וכתקע שופר תשמעו ׃ ס (werset trzeci) oddano „Wszyscy mieszkańcy świata i mieszkający na ziemi: gdy podniosą znak na górach, patrzcie, a gdy zadmą w róg, słuchajcie!” — karta decyzji.\n- כי כה אמר יהוה אלי אשקטה ואביטה במכוני כחם צח עלי־אור כעב טל בחם קציר ׃ (werset czwarty) oddano „Bo tak rzekł PAN do mnie: Będę spokojny i będę patrzył ze swojego miejsca, jak jasny upał nad światłem, jak obłok rosy w upale żniwa.” — karta decyzji.\n- כי־לפני קציר כתם־פרח ובסר גמל יהיה נצה וכרת הזלזלים במזמרות ואת־הנטישות הסיר התז ׃ (werset piąty) oddano „Bo przed żniwem, gdy kwitnienie się dopełni, a kwiat stanie się dojrzewającym gronem, obetnie latorośle nożami ogrodniczymi, a pędy usunie i odetnie.” — karta decyzji.\n- יעזבו יחדו לעיט הרים ולבהמת הארץ וקץ עליו העיט וכל־בהמת הארץ עליו תחרף ׃ (werset szósty) oddano „Zostaną razem pozostawione drapieżnemu ptactwu gór i zwierzęciu ziemi; drapieżne ptactwo spędzi na nich lato, a wszelkie zwierzę ziemi przezimuje na nich.” — karta decyzji.\n- בעת ההיא יובל־שי ליהוה צבאות עם ממשך ומורט ומעם נורא מן־הוא והלאה גוי ׀ קו־קו ומבוסה אשר בזאו נהרים ארצו אל־מקום שם־יהוה צבאות הר־ציון ׃ ס (werset siódmy) oddano „W owym czasie dar zostanie przyniesiony PANU Zastępów od ludu wydłużonego i wygładzonego, i od ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki, na miejsce imienia PANA Zastępów, górę Syjon.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Kusz i Syjon. Opis narodu z wersetów drugiego i siódmego wraca w tej samej formie; Przekład go nie rozjaśnia dopowiedzeniem — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje trzy razy: w wersecie czwartym raz i w wersecie siódmym dwa razy — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów. אֲדֹנָי (lemat Strong 136) nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapis ketiw/qere jest jeden: w wersecie czwartym; Przekład idzie za qere.\n- W wersecie czwartym ketiw אשקוטה stoi bez wokalizacji wobec qere אֶשְׁקֳטָה („będę spokojny”); Przekład idzie za qere, a ketiw zostaje karcie decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Biada ziemi szelestu skrzydeł, która j… (werset pierwszym)\nPropozycja: „Biada ziemi szelestu skrzydeł, która jest za rzekami Kusz!” (rekomenduję). Alternatywa: „Biada ziemi brzęczenia skrzydeł, która leży za rzekami Kusz!” Uzasadnienie: הוי ארץ צלצל כנפים אשר מעבר לנהרי־כוש ׃. Status: YELLOW.\n\n### YELLOW 2 — Posyłającej morzem posłów, w naczyniac… (werset drugim)\nPropozycja: „Posyłającej morzem posłów, w naczyniach z papirusu po powierzchni wód: Idźcie, szybcy posłańcy, do narodu wydłużonego i wygładzonego, do ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki.” (rekomenduję). Alternatywa: „Która wysyła morzem wysłańców w łodziach z sitowia po wodach: Idźcie, prędcy posłańcy, do narodu wysokiego i gładkiego, do ludu budzącego grozę stąd i dalej, narodu sznura mierniczego i deptania, którego kraj dzielą rzeki.” Uzasadnienie: השלח בים צירים ובכלי־גמא על־פני־מים לכו ׀ מלאכים קלים אל־גוי ממשך ומורט אל־עם נורא מן־הוא והלאה גוי קו־קו ומבוסה אשר־בזאו נהרים ארצו ׃. Status: YELLOW.\n\n### YELLOW 3 — Wszyscy mieszkańcy świata i mieszkając… (werset trzecim)\nPropozycja: „Wszyscy mieszkańcy świata i mieszkający na ziemi: gdy podniosą znak na górach, patrzcie, a gdy zadmą w róg, słuchajcie!” (rekomenduję). Alternatywa: „Wszyscy mieszkańcy okręgu ziemi i osiedli na ziemi: gdy sztandar wzniesie się na górach, ujrzycie, a gdy róg zabrzmi, usłyszycie!” Uzasadnienie: כל־ישבי תבל ושכני ארץ כנשא־נס הרים תראו וכתקע שופר תשמעו ׃ ס. Status: YELLOW.\n\n### YELLOW 4 — Bo tak rzekł PAN do mnie: Będę spokojn… (werset czwartym)\nPropozycja: „Bo tak rzekł PAN do mnie: Będę spokojny i będę patrzył ze swojego miejsca, jak jasny upał nad światłem, jak obłok rosy w upale żniwa.” (rekomenduję). Alternatywa: „Bo tak powiedział PAN do mnie: Uciszę się i spoglądać będę z siedziby mojej, jak żar pogodny przy świetle, jak chmura rosy w żarze żniwa.” Uzasadnienie: כי כה אמר יהוה אלי אשקטה ואביטה במכוני כחם צח עלי־אור כעב טל בחם קציר ׃. Status: YELLOW.\n\n### YELLOW 5 — Bo przed żniwem, gdy kwitnienie się do… (werset piątym)\nPropozycja: „Bo przed żniwem, gdy kwitnienie się dopełni, a kwiat stanie się dojrzewającym gronem, obetnie latorośle nożami ogrodniczymi, a pędy usunie i odetnie.” (rekomenduję). Alternatywa: „Bo przed żniwem, gdy kwitnienie dobiegnie końca i kwiat stanie się dojrzewającą jagodą, przytnie gałązki sekatorami, a odrośle odejmie i obetnie.” Uzasadnienie: כי־לפני קציר כתם־פרח ובסר גמל יהיה נצה וכרת הזלזלים במזמרות ואת־הנטישות הסיר התז ׃. Status: YELLOW.\n\n### YELLOW 6 — Zostaną razem pozostawione drapieżnemu… (werset szóstym)\nPropozycja: „Zostaną razem pozostawione drapieżnemu ptactwu gór i zwierzęciu ziemi; drapieżne ptactwo spędzi na nich lato, a wszelkie zwierzę ziemi przezimuje na nich.” (rekomenduję). Alternatywa: „Razem będą zostawione ptakom drapieżnym gór i zwierzętom ziemi; ptactwo drapieżne będzie na nich latować, a wszelka zwierzyna ziemi na nich przezimuje.” Uzasadnienie: יעזבו יחדו לעיט הרים ולבהמת הארץ וקץ עליו העיט וכל־בהמת הארץ עליו תחרף ׃. Status: YELLOW.\n\n### YELLOW 7 — W owym czasie dar zostanie przyniesion… (werset siódmym)\nPropozycja: „W owym czasie dar zostanie przyniesiony PANU Zastępów od ludu wydłużonego i wygładzonego, i od ludu strasznego od tego miejsca i dalej, narodu miary-miary i podeptania, którego ziemię przecinają rzeki, na miejsce imienia PANA Zastępów, górę Syjon.” (rekomenduję). Alternatywa: „W owym czasie przyniesiony będzie dar PANU Zastępów: lud wydłużony i wygładzony, lud straszny stąd i dalej, naród miary-miary i podeptania, którego ziemię przecinają rzeki — na miejsce imienia PANA Zastępów, na górę Syjon.” Uzasadnienie: בעת ההיא יובל־שי ליהוה צבאות עם ממשך ומורט ומעם נורא מן־הוא והלאה גוי ׀ קו־קו ומבוסה אשר בזאו נהרים ארצו אל־מקום שם־יהוה צבאות הר־ציון ׃ ס. Status: YELLOW.\n\n### YELLOW 8 — צִלְצַל כְּנָפַיִם (werset pierwszy)\nPropozycja: „ziemi szelestu skrzydeł” (rekomenduję). Alternatywa: „ziemi brzęczenia skrzydeł” albo „ziemi cymbałów skrzydeł”. Uzasadnienie: צִלְצַל (lemat Strong 6767 a) znaczy „szelest, brzęczenie, cymbał”; propozycja trzyma obraz dźwięku skrzydeł, alternatywa brzmienie instrumentu. Nazwy Kusz tekst nie objaśnia i Przekład jej nie dopowiada. Status: YELLOW.\n\n### YELLOW 9 — מְמֻשָּׁךְ וּמוֹרָט oraz קַו־קָו וּמְבוּסָה (wersety drugi i siódmy)\nPropozycja: „narodu wydłużonego i wygładzonego” oraz „narodu miary-miary i podeptania” (rekomenduję). Alternatywa: „narodu wysokiego i gładkiego” oraz „narodu sznura mierniczego i deptania”. Uzasadnienie: מְמֻשָּׁךְ (lemat Strong 4900) to „rozciągnięty, wydłużony”, מוֹרָט (lemat Strong 4178) „wygładzony, oskubany”; קַו (lemat Strong 6978) to „sznur, miara”, powtórzone קַו־קָו, a מְבוּסָה (lemat Strong 4001) „podeptanie”. Opis jest celowo ciemny i Przekład go nie rozjaśnia dopowiedzeniem; te same słowa wracają w wersecie siódmym w tej samej formie. Status: YELLOW.\n\n### YELLOW 10 — בָּזְאוּ נְהָרִים אַרְצוֹ (wersety drugi i siódmy)\nPropozycja: „którego ziemię przecinają rzeki” (rekomenduję). Alternatywa: „którego kraj dzielą rzeki” albo „którego ziemię plądrują rzeki”. Uzasadnienie: בָּזְאוּ (lemat Strong 958) znaczy „przecinać, dzielić, plądrować”; propozycja wybiera obraz ziemi poprzecinanej rzekami. Status: YELLOW.\n\n### YELLOW 11 — שׁוֹפָר (werset trzeci)\nPropozycja: „gdy zadmą w róg” (rekomenduję). Alternatywa: „gdy zadmą w szofar”. Uzasadnienie: שׁוֹפָר (lemat Strong 7782) to róg barani używany jako instrument sygnałowy; propozycja oddaje go polskim „róg”, alternatywa zostawia nazwę hebrajską. Podmiotów „podniosą” i „zadmą” tekst nie nazywa i Przekład ich nie dopisuje. Status: YELLOW.\n\n### YELLOW 12 — ketiw אשקוטה / qere אֶשְׁקֳטָה (werset czwarty)\nPropozycja: za qere: „Będę spokojny i będę patrzył ze swojego miejsca” (rekomenduję). Alternatywa: „Uciszę się i spoglądać będę z siedziby mojej”. Uzasadnienie: plik źródłowy zapisuje ketiw אשקוטה bez wokalizacji i qere אֶשְׁקֳטָה (lemat Strong 8252, „być spokojnym, cichym”); Przekład idzie za qere. מְכוֹנִי (lemat Strong 4349) to „moje miejsce, moja siedziba”; כְּחֹם צַח עֲלֵי־אוֹר oddano dosłownie „jak jasny upał nad światłem”, bez wygładzania obrazu. Status: YELLOW.\n\n### YELLOW 13 — בֹּסֶר גֹּמֵל יִהְיֶה נִצָּה (werset piąty)\nPropozycja: „gdy kwitnienie się dopełni, a kwiat stanie się dojrzewającym gronem” (rekomenduję). Alternatywa: „gdy kwitnienie dobiegnie końca i kwiat stanie się dojrzewającą jagodą”. Uzasadnienie: כְּתָם־פֶּרַח to „gdy kwitnienie się dopełni”, a בֹּסֶר (lemat Strong 1155) to niedojrzałe grono, גֹּמֵל (lemat Strong 1580) „dojrzewające”, נִצָּה (lemat Strong 5328) „kwiat”. Podmiotu „obetnie” tekst w tym wersecie nie nazywa wprost; Przekład nie dopisuje podmiotu. הַזַּלְזַלִּים (lemat Strong 2150) to latorośle, בַּמַּזְמֵרוֹת (lemat Strong 4211) noże ogrodnicze, הַנְּטִישׁוֹת (lemat Strong 5189) pędy. Status: YELLOW.\n\n### YELLOW 14 — לְעֵיט הָרִים, וְקָץ, תֶּחֱרָף (werset szósty)\nPropozycja: „drapieżnemu ptactwu gór… spędzi na nich lato… przezimuje na nich” (rekomenduję). Alternatywa: „ptakom drapieżnym gór… będzie na nich latować… przezimuje na nich”. Uzasadnienie: עַיִט (lemat Strong 5861) to ptactwo drapieżne; וְקָץ (lemat Strong 6972) znaczy tu „spędzi lato”, a תֶּחֱרָף (lemat Strong 2778 b) „przezimuje” — para lato–zima zachowana bez dopisywania. Status: YELLOW.\n\n### YELLOW 15 — יוּבַל־שַׁי i składnia wersetu siódmego\nPropozycja: „dar zostanie przyniesiony PANU Zastępów od ludu wydłużonego i wygładzonego” (rekomenduję). Alternatywa: „przyniesiony będzie dar PANU Zastępów: lud wydłużony i wygładzony”. Uzasadnienie: שַׁי (lemat Strong 7862) to „dar”; po nim עַם stoi bez przyimka, a dalej וּמֵעַם z przyimkiem „i od ludu”. Propozycja czyta lud jako przynoszącego dar, alternatywa jako sam dar. אֶל־מְקוֹם שֵׁם־יְהוָה צְבָאוֹת הַר־צִיּוֹן oddano „na miejsce imienia PANA Zastępów, górę Syjon” bez dopisywania. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapis ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.18.1",
+      "id": "refl.ISA.18",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy umiem czekać spokojnie jak PAN? Modlitwa: PANIE, naucz mnie Twojego spokoju i przyjmij moje życie jako dar. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od biada ziemi za rzekami Kusz i posłów na wodach, a PAN zapowiada spokój i patrzenie ze swojego miejsca jak upał i rosa; przed żniwem latorośle zostają obcięte i zostawione ptactwu i zwierzęciu, a na końcu ten sam daleki lud przynosi dar na górę Syjon. Sąd i dar stoją obok siebie bez wygładzania.\n\nPytania: Czy patrzę na znak i słucham rogu, czy biegnę własnymi poselstwami? Czy ufam spokojnemu patrzeniu PANA, czy chcę przyspieszać żniwo? Czy mój dar trafia na miejsce imienia PANA?\n\nGest na dziś: Nazwij dziś jedno poselstwo, które trzeba wstrzymać, i jeden dar, który trzeba przynieść PANU bez pośpiechu.\n\nModlitwa: PANIE Zastępów, naucz mnie patrzeć na Twój znak i słuchać Twojego rogu. Dziękuję, że patrzysz ze swojego miejsca i przyjmujesz dar z dalekiej ziemi. Amen.\n\n---"
     }
   ],
   "variants": [],

@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 12",
   "expectedVerseCount": 6,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.53.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA10-ISA19"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/12/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/12/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Pieśń zbawienia i źródła wody",
+      "title": "Wysławiam Cię, PANIE",
       "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Woda ze źródeł zbawienia",
+      "startVerse": 3,
+      "endVerse": 3
+    },
+    {
+      "title": "Ogłaszajcie wśród ludów Jego czyny",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Wielki pośród ciebie Święty Izraela",
+      "startVerse": 6,
       "endVerse": 6
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.12.1",
       "number": 1,
-      "text": "Powiesz w owym dniu: Dziękuję Ci, PANIE, bo choć gniewałeś się na mnie, Twój gniew odwrócił się i pocieszyłeś mnie.",
+      "text": "I powiesz w owym dniu: Wysławiam Cię, PANIE, bo gniewałeś się na mnie; odwróci się Twój gniew i pocieszysz mnie.",
       "sourceRefs": [
         "orig.ISA.12.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.12.2",
       "number": 2,
-      "text": "Oto Bóg jest moim zbawieniem; ufam i nie lękam się, bo moją mocą i pieśnią jest Jah, PAN, i stał się moim zbawieniem.",
+      "text": "Oto Bóg mojego zbawienia; zaufam i nie będę się lękał, bo moją mocą i pieśnią jest Jah, PAN, i stał się dla mnie zbawieniem.",
       "sourceRefs": [
         "orig.ISA.12.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.12.3",
       "number": 3,
-      "text": "Z radością będziecie czerpać wodę ze źródeł zbawienia.",
+      "text": "I czerpać będziecie wody z radością ze źródeł zbawienia.",
       "sourceRefs": [
         "orig.ISA.12.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.12.4",
       "number": 4,
-      "text": "I powiecie w owym dniu: Dziękujcie PANU, wzywajcie Jego imienia, ogłaszajcie wśród ludów Jego dzieła, przypominajcie, że Jego imię jest wywyższone.",
+      "text": "I powiecie w owym dniu: Wysławiajcie PANA, wzywajcie Jego imienia, ogłaszajcie wśród ludów Jego czyny, przypominajcie, że wzniosłe jest Jego imię.",
       "sourceRefs": [
         "orig.ISA.12.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.12.5",
       "number": 5,
-      "text": "Śpiewajcie PANU, bo uczynił rzeczy wspaniałe; niech to będzie znane na całej ziemi.",
+      "text": "Śpiewajcie PANU, bo uczynił rzecz wzniosłą; niech to będzie znane na całej ziemi.",
       "sourceRefs": [
         "orig.ISA.12.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.12.6",
       "number": 6,
-      "text": "Wykrzykuj i śpiewaj, mieszkanko Syjonu, bo wielki jest pośród ciebie Święty Izraela.",
+      "text": "Wykrzykuj i śpiewaj radośnie, mieszkanko Syjonu, bo wielki jest pośród ciebie Święty Izraela.",
       "sourceRefs": [
         "orig.ISA.12.6"
       ]
@@ -84,46 +99,46 @@
     {
       "id": "orig.ISA.12.1",
       "verseNumber": 1,
-      "text": "וְאָֽמַרְתָּ בַּיּוֹם הַהוּא אוֹדְךָ יְהוָה כִּי אָנַפְתָּ בִּי יָשֹׁב אַפְּךָ וּֽתְנַחֲמֵֽנִי ׃ Lematy: וְאָֽמַרְתָּ (559); בַּיּוֹם (3117); הַהוּא (1931); אוֹדְךָ (3034); יְהוָה (3068); כִּי (3588); אָנַפְתָּ (599); יָשֹׁב (7725); אַפְּךָ (639); וּֽתְנַחֲמֵֽנִי (5162)."
+      "text": "וְאָֽמַרְתָּ֙ בַּיּ֣וֹם הַה֔וּא אוֹדְךָ֣ יְהוָ֔ה כִּ֥י אָנַ֖פְתָּ בִּ֑י יָשֹׁ֥ב אַפְּךָ֖ וּֽתְנַחֲמֵֽנִי ׃ Lematy: וְאָֽמַרְתָּ֙ (c/559); בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); אוֹדְךָ֣ (3034); יְהוָ֔ה (3068); כִּ֥י (3588 a); אָנַ֖פְתָּ (599); בִּ֑י (b); יָשֹׁ֥ב (7725); אַפְּךָ֖ (639); וּֽתְנַחֲמֵֽנִי (c/5162)."
     },
     {
       "id": "orig.ISA.12.2",
       "verseNumber": 2,
-      "text": "הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד כִּֽי עָזִּי וְזִמְרָת יָהּ יְהוָה וַֽיְהִי לִי לִֽישׁוּעָֽה ׃ Lematy: הִנֵּה (2009); אֵל (410); יְשׁוּעָתִי (3444); אֶבְטַח (982); וְלֹא (3808); אֶפְחָד (6342); כִּֽי (3588); עָזִּי (5797); וְזִמְרָת (2176); יָהּ (3050); יְהוָה (3068); וַֽיְהִי (1961); לִֽישׁוּעָֽה (3444)."
+      "text": "הִנֵּ֨ה אֵ֧ל יְשׁוּעָתִ֛י אֶבְטַ֖ח וְלֹ֣א אֶפְחָ֑ד כִּֽי־עָזִּ֤י וְזִמְרָת֙ יָ֣הּ יְהוָ֔ה וַֽיְהִי־לִ֖י לִֽישׁוּעָֽה ׃ Lematy: הִנֵּ֨ה (2009); אֵ֧ל (410); יְשׁוּעָתִ֛י (3444); אֶבְטַ֖ח (982); וְלֹ֣א (c/3808); אֶפְחָ֑ד (6342); כִּֽי (3588 a); עָזִּ֤י (5797); וְזִמְרָת֙ (c/2176); יָ֣הּ (3050); יְהוָ֔ה (3068); וַֽיְהִי (c/1961); לִ֖י (l); לִֽישׁוּעָֽה (l/3444)."
     },
     {
       "id": "orig.ISA.12.3",
       "verseNumber": 3,
-      "text": "וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָֽה ׃ Lematy: וּשְׁאַבְתֶּם (7579); מַיִם (4325); בְּשָׂשׂוֹן (8342); מִמַּעַיְנֵי (4599); הַיְשׁוּעָֽה (3444)."
+      "text": "וּשְׁאַבְתֶּם־מַ֖יִם בְּשָׂשׂ֑וֹן מִמַּעַיְנֵ֖י הַיְשׁוּעָֽה ׃ Lematy: וּשְׁאַבְתֶּם (c/7579); מַ֖יִם (4325); בְּשָׂשׂ֑וֹן (b/8342); מִמַּעַיְנֵ֖י (m/4599); הַיְשׁוּעָֽה (d/3444)."
     },
     {
       "id": "orig.ISA.12.4",
       "verseNumber": 4,
-      "text": "וַאֲמַרְתֶּם בַּיּוֹם הַהוּא הוֹדוּ לַֽיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָֽעַמִּים עֲלִֽילֹתָיו הַזְכִּירוּ כִּי נִשְׂגָּב שְׁמֽוֹ ׃ Lematy: וַאֲמַרְתֶּם (559); בַּיּוֹם (3117); הַהוּא (1931); הוֹדוּ (3034); לַֽיהוָה (3068); קִרְאוּ (7121); בִשְׁמוֹ (8034); הוֹדִיעוּ (3045); בָֽעַמִּים (5971); עֲלִֽילֹתָיו (5949); הַזְכִּירוּ (2142); כִּי (3588); נִשְׂגָּב (7682); שְׁמֽוֹ (8034)."
+      "text": "וַאֲמַרְתֶּ֞ם בַּיּ֣וֹם הַה֗וּא הוֹד֤וּ לַֽיהוָה֙ קִרְא֣וּ בִשְׁמ֔וֹ הוֹדִ֥יעוּ בָֽעַמִּ֖ים עֲלִֽילֹתָ֑יו הַזְכִּ֕ירוּ כִּ֥י נִשְׂגָּ֖ב שְׁמֽוֹ ׃ Lematy: וַאֲמַרְתֶּ֞ם (c/559); בַּיּ֣וֹם (b/3117); הַה֗וּא (d/1931); הוֹד֤וּ (3034); לַֽיהוָה֙ (l/3068); קִרְא֣וּ (7121); בִשְׁמ֔וֹ (b/8034); הוֹדִ֥יעוּ (3045); בָֽעַמִּ֖ים (b/5971 a); עֲלִֽילֹתָ֑יו (5949); הַזְכִּ֕ירוּ (2142); כִּ֥י (3588 a); נִשְׂגָּ֖ב (7682); שְׁמֽוֹ (8034)."
     },
     {
       "id": "orig.ISA.12.5",
       "verseNumber": 5,
-      "text": "זַמְּרוּ יְהוָה כִּי גֵאוּת עָשָׂה מידעת מוּדַעַת זֹאת בְּכָל הָאָֽרֶץ ׃ Lematy: זַמְּרוּ (2167); יְהוָה (3068); כִּי (3588); גֵאוּת (1348); עָשָׂה (6213); מידעת (3045); מוּדַעַת (3045); זֹאת (2063); בְּכָל (3605); הָאָֽרֶץ (776)."
+      "text": "זַמְּר֣וּ יְהוָ֔ה כִּ֥י גֵא֖וּת עָשָׂ֑ה [ketiw: מידעת] מוּדַ֥עַת זֹ֖את בְּכָל־הָאָֽרֶץ ׃ Lematy: זַמְּר֣וּ (2167); יְהוָ֔ה (3068); כִּ֥י (3588 a); גֵא֖וּת (1348); עָשָׂ֑ה (6213 a); מוּדַ֥עַת (3045; ketiw מידעת 3045); זֹ֖את (2063); בְּכָל (b/3605); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.12.6",
       "verseNumber": 6,
-      "text": "צַהֲלִי וָרֹנִּי יוֹשֶׁבֶת צִיּוֹן כִּֽי גָדוֹל בְּקִרְבֵּךְ קְדוֹשׁ יִשְׂרָאֵֽל ׃ Lematy: צַהֲלִי (6670); וָרֹנִּי (7442); יוֹשֶׁבֶת (3427); צִיּוֹן (6726); כִּֽי (3588); גָדוֹל (1419); בְּקִרְבֵּךְ (7130); קְדוֹשׁ (6918); יִשְׂרָאֵֽל (3478)."
+      "text": "צַהֲלִ֥י וָרֹ֖נִּי יוֹשֶׁ֣בֶת צִיּ֑וֹן כִּֽי־גָד֥וֹל בְּקִרְבֵּ֖ךְ קְד֥וֹשׁ יִשְׂרָאֵֽל ׃ פ Lematy: צַהֲלִ֥י (6670 a); וָרֹ֖נִּי (c/7442 b); יוֹשֶׁ֣בֶת (3427); צִיּ֑וֹן (6726); כִּֽי (3588 a); גָד֥וֹל (1419 a); בְּקִרְבֵּ֖ךְ (b/7130); קְד֥וֹשׁ (6918); יִשְׂרָאֵֽל (3478)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.12.1",
+      "id": "study.ISA.12",
       "title": "Warstwa Głębia",
-      "text": "Dwie pieśni „w owym dniu”: najpierw jednostkowa, potem wspólnotowa. Zbawienie jest osobą i źródłem: „Bóg jest moim zbawieniem”, a potem woda czerpana z radością. Imię PANA ma być znane na całej ziemi — pieśń nie zostaje w świątyni. Karty decyzji כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה (werset drugi). A) „moją mocą i pieśnią jest Jah, PAN” (rekomenduję) czy B) „PAN jest moją mocą i pieśnią”? Status: YELLOW. מוּדַעַת / מידעת (werset piąty, qere/ketiv). A) „niech to będzie znane na całej ziemi” według qere (rekomenduję) czy B) zaznaczyć ketiv w Głębi? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: wysławianie PANA w owym dniu za gniew odwrócony i pocieszenie, Bóg zbawienia, ufność bez lęku oraz moc i pieśń Jah, PAN, który stał się zbawieniem, czerpanie wody z radością ze źródeł zbawienia, wysławianie PANA, wzywanie Jego imienia, ogłaszanie wśród ludów Jego czynów i przypominanie wzniosłego imienia, śpiewanie PANU za rzecz wzniosłą znaną na całej ziemi oraz wykrzykiwanie mieszkanki Syjonu, bo wielki pośród niej Święty Izraela.\n- ואמרת ביום ההוא אודך יהוה כי אנפת בי ישב אפך ותנחמני ׃ (werset pierwszy) oddano „I powiesz w owym dniu: Wysławiam Cię, PANIE, bo gniewałeś się na mnie; odwróci się Twój gniew i pocieszysz mnie.” — karta decyzji.\n- הנה אל ישועתי אבטח ולא אפחד כי־עזי וזמרת יה יהוה ויהי־לי לישועה ׃ (werset drugi) oddano „Oto Bóg mojego zbawienia; zaufam i nie będę się lękał, bo moją mocą i pieśnią jest Jah, PAN, i stał się dla mnie zbawieniem.” — karta decyzji.\n- ושאבתם־מים בששון ממעיני הישועה ׃ (werset trzeci) oddano „I czerpać będziecie wody z radością ze źródeł zbawienia.” — karta decyzji.\n- ואמרתם ביום ההוא הודו ליהוה קראו בשמו הודיעו בעמים עלילתיו הזכירו כי נשגב שמו ׃ (werset czwarty) oddano „I powiecie w owym dniu: Wysławiajcie PANA, wzywajcie Jego imienia, ogłaszajcie wśród ludów Jego czyny, przypominajcie, że wzniosłe jest Jego imię.” — karta decyzji.\n- זמרו יהוה כי גאות עשה מודעת זאת בכל־הארץ ׃ (werset piąty) oddano „Śpiewajcie PANU, bo uczynił rzecz wzniosłą; niech to będzie znane na całej ziemi.” — karta decyzji.\n- צהלי ורני יושבת ציון כי־גדול בקרבך קדוש ישראל ׃ פ (werset szósty) oddano „Wykrzykuj i śpiewaj radośnie, mieszkanko Syjonu, bo wielki jest pośród ciebie Święty Izraela.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Syjon i Izrael. Tytuł קְדוֹשׁ יִשְׂרָאֵל oddano „Święty Izraela” bez dopisywania doktryny.\n- Imię JHWH (lemat Strong 3068) występuje cztery razy: w wersetach pierwszym, drugim, czwartym i piątym — wszędzie oddano je jako PAN, także w wołaczu PANIE i w formie לַיהוָה („PANU”, werset czwarty). Skrócona forma יָהּ (lemat Strong 3050) w wersecie drugim oddana jako Jah, obok pełnego JHWH w tym samym wersecie — karta decyzji. אֲדֹנָי (lemat Strong 136) nie występuje; הָאָדוֹן nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapis ketiw/qere jest jeden: w wersecie piątym; Przekład idzie za qere.\n- Rzeczownik יְשׁוּעָה („zbawienie”) wraca trzy razy: w wersecie drugim dwukrotnie („Bóg mojego zbawienia”, „stał się dla mnie zbawieniem”) i w wersecie trzecim („źródeł zbawienia”) — w Przekładzie zachowano ten sam odpowiednik.\n- Zwrot בַּיּוֹם הַהוּא („w owym dniu”) otwiera wersety pierwszy i czwarty; podmiot zmienia się z liczby pojedynczej („powiesz”) na mnogą („powiecie”), a werset szósty zwraca się do mieszkanki Syjonu w rodzaju żeńskim — Przekład zachowuje te zmiany bez wygładzania.\n- W wersecie piątym ketiw מידעת stoi wobec qere מוּדַעַת („znane, ogłoszone”, imiesłów bierny rodzaju żeńskiego od ידע); Przekład idzie za qere, a ketiw zostaje karcie decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I powiesz w owym dniu: Wysławiam Cię,… (werset pierwszy)\nPropozycja: „I powiesz w owym dniu: Wysławiam Cię, PANIE, bo gniewałeś się na mnie; odwróci się Twój gniew i pocieszysz mnie.” (rekomenduję). Alternatywa: „I rzekniesz dnia owego: Dziękuję Ci, PANIE, żeś się na mnie gniewał; niech odwróci się gniew Twój i pociesz mnie.” Uzasadnienie: ואמרת ביום ההוא אודך יהוה כי אנפת בי ישב אפך ותנחמני ׃. Status: YELLOW.\n\n### YELLOW 2 — Oto Bóg mojego zbawienia; zaufam i nie… (werset drugi)\nPropozycja: „Oto Bóg mojego zbawienia; zaufam i nie będę się lękał, bo moją mocą i pieśnią jest Jah, PAN, i stał się dla mnie zbawieniem.” (rekomenduję). Alternatywa: „Oto Bóg zbawienia mego; ufam i nie lękam się, bo mocą moją i psalmem jest PAN, PAN, i był mi zbawieniem.” Uzasadnienie: הנה אל ישועתי אבטח ולא אפחד כי־עזי וזמרת יה יהוה ויהי־לי לישועה ׃. Status: YELLOW.\n\n### YELLOW 3 — I czerpać będziecie wody z radością ze… (werset trzeci)\nPropozycja: „I czerpać będziecie wody z radością ze źródeł zbawienia.” (rekomenduję). Alternatywa: „I będziecie czerpać wodę z weselem ze zdrojów zbawienia.” Uzasadnienie: ושאבתם־מים בששון ממעיני הישועה ׃. Status: YELLOW.\n\n### YELLOW 4 — I powiecie w owym dniu: Wysławiajcie P… (werset czwarty)\nPropozycja: „I powiecie w owym dniu: Wysławiajcie PANA, wzywajcie Jego imienia, ogłaszajcie wśród ludów Jego czyny, przypominajcie, że wzniosłe jest Jego imię.” (rekomenduję). Alternatywa: „I rzekniecie dnia owego: Dziękujcie PANU, wzywajcie imienia Jego, opowiadajcie między narodami dzieła Jego, wspominajcie, że wywyższone jest imię Jego.” Uzasadnienie: ואמרתם ביום ההוא הודו ליהוה קראו בשמו הודיעו בעמים עלילתיו הזכירו כי נשגב שמו ׃. Status: YELLOW.\n\n### YELLOW 5 — Śpiewajcie PANU, bo uczynił rzecz wzni… (werset piąty)\nPropozycja: „Śpiewajcie PANU, bo uczynił rzecz wzniosłą; niech to będzie znane na całej ziemi.” (rekomenduję). Alternatywa: „Śpiewajcie PANU, bo wspaniale uczynił; niech się to rozgłosi po całej ziemi.” Uzasadnienie: זמרו יהוה כי גאות עשה מודעת זאת בכל־הארץ ׃. Status: YELLOW.\n\n### YELLOW 6 — Wykrzykuj i śpiewaj radośnie, mieszkan… (werset szósty)\nPropozycja: „Wykrzykuj i śpiewaj radośnie, mieszkanko Syjonu, bo wielki jest pośród ciebie Święty Izraela.” (rekomenduję). Alternatywa: „Krzycz z radości i śpiewaj, mieszkanko Syjonu, bo wielki jest w pośrodku ciebie Święty Izraela.” Uzasadnienie: צהלי ורני יושבת ציון כי־גדול בקרבך קדוש ישראל ׃ פ. Status: YELLOW.\n\n### YELLOW 7 — יָהּ יְהוָה (werset drugi)\nPropozycja: „moją mocą i pieśnią jest Jah, PAN” (rekomenduję). Alternatywa: „moją mocą i pieśnią jest PAN, PAN” albo „mocą moją i psalmem jest Jah-PAN”. Uzasadnienie: יָהּ (lemat Strong 3050) jest skróconą formą imienia, a zaraz po niej stoi pełne יְהוָה (lemat Strong 3068); propozycja zachowuje obie formy rozróżnione („Jah, PAN”), alternatywa ujednolica je kosztem różnicy w oryginale. זִמְרָת (lemat Strong 2176) znaczy „pieśń, psalm”. Status: YELLOW.\n\n### YELLOW 8 — ketiw מידעת / qere מוּדַעַת (werset piąty)\nPropozycja: za qere: „niech to będzie znane na całej ziemi” (rekomenduję). Alternatywa: „rozgłoś to po całej ziemi” albo za ketiw forma bez samogłosek מידעת odczytana jako „ogłaszająca to”. Uzasadnienie: plik źródłowy zapisuje ketiw מידעת (lemat Strong 3045) i qere מוּדַעַת (ten sam lemat, imiesłów bierny rodzaju żeńskiego: „znane, ogłoszone”); tradycja czytania idzie za qere, a podmiotem jest זֹאת („to”). Odczytanie ketiw zostaje decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 9 — אָנַפְתָּ בִּי יָשֹׁב אַפְּךָ (werset pierwszy)\nPropozycja: „bo gniewałeś się na mnie; odwróci się Twój gniew i pocieszysz mnie” (rekomenduję). Alternatywa: „żeś się na mnie rozgniewał; niech odwróci się gniew Twój, a pocieszysz mnie”. Uzasadnienie: אָנַף (lemat Strong 599) znaczy „gniewać się”, a יָשֹׁב jest formą niedokonaną, którą można czytać oznajmująco („odwróci się”) albo życzeniowo („niech odwróci się”); propozycja trzyma oznajmienie jako wyznanie pieśni, alternatywa życzenie. Status: YELLOW.\n\n### YELLOW 10 — עֲלִילֹתָיו i נִשְׂגָּב שְׁמוֹ (werset czwarty)\nPropozycja: „ogłaszajcie wśród ludów Jego czyny, przypominajcie, że wzniosłe jest Jego imię” (rekomenduję). Alternatywa: „opowiadajcie między narodami dzieła Jego, wspominajcie, że wywyższone jest imię Jego”. Uzasadnienie: עֲלִילֹת (lemat Strong 5949) to „czyny, dzieła”, הוֹדִיעוּ „dajcie poznać, ogłaszajcie”, הַזְכִּירוּ „przypominajcie, wspominajcie”, a נִשְׂגָּב (lemat Strong 7682) „wzniosły, wywyższony, niedostępny”. Propozycja wybiera odpowiedniki bliższe rdzeniom. Status: YELLOW.\n\n### YELLOW 11 — גֵאוּת עָשָׂה (werset piąty)\nPropozycja: „bo uczynił rzecz wzniosłą” (rekomenduję). Alternatywa: „bo wspaniale uczynił” albo „bo majestatycznie działał”. Uzasadnienie: גֵאוּת (lemat Strong 1348) znaczy „wzniosłość, majestat, wspaniałość” i stoi tu jako dopełnienie czasownika עָשָׂה („uczynił”); propozycja zachowuje rzeczownik („rzecz wzniosłą”), alternatywa zamienia go na przysłówek. Status: YELLOW.\n\n### YELLOW 12 — צַהֲלִי וָרֹנִּי יוֹשֶׁבֶת צִיּוֹן (werset szósty)\nPropozycja: „Wykrzykuj i śpiewaj radośnie, mieszkanko Syjonu” (rekomenduję). Alternatywa: „Krzycz z radości i śpiewaj, mieszkanko Syjonu” albo „Wykrzykuj głośno i raduj się, mieszkanko Syjonu”. Uzasadnienie: צַהֲלִי (lemat Strong 6670 a) znaczy „wykrzykuj głośno, rżij z radości”, וָרֹנִּי „i śpiewaj radośnie, wykrzykuj”, a יוֹשֶׁבֶת jest imiesłowem rodzaju żeńskiego („mieszkająca, mieszkanka”) — Syjon przedstawiony jako kobieta; Przekład zachowuje rodzaj żeński bez dopisywania doktryny. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.12.1",
+      "id": "refl.ISA.12",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy potrafię dziękować Bogu także za gniew, który się odwrócił? Czy czerpię z radością? Modlitwa: Boże mojego zbawienia, ufam Tobie i nie lękam się; naucz mnie czerpać z radością ze źródeł zbawienia. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział jest krótką pieśnią: gniew odwrócony, pocieszenie, ufność bez lęku i woda czerpana z radością ze źródeł zbawienia. Dziękczynienie nie zostaje prywatne — czyny PANA mają być ogłaszane wśród ludów, a mieszkanka Syjonu wykrzykuje, bo Święty Izraela jest wielki pośród niej.\n\nPytania: Czy wysławiam PANA także za to, że Jego gniew się odwrócił? Czy czerpię z radością ze źródeł zbawienia, czy tylko o nich mówię? Czy ogłaszam Jego czyny wśród ludzi wokół mnie?\n\nGest na dziś: Nazwij dziś jeden czyn PANA i opowiedz o nim jednej osobie; zaczerpnij wody ze źródła zbawienia z radością, nie z lękiem.\n\nModlitwa: PANIE, wysławiam Cię, bo odwróciłeś gniew i pocieszyłeś mnie. Jesteś Bogiem mojego zbawienia; naucz mnie ufać bez lęku i ogłaszać Twoje czyny. Amen.\n\n---"
     }
   ],
   "variants": [],
