@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOB",
+  "slug": "hioba",
+  "bookName": "Księga Hioba",
+  "shortRef": "Hi 25",
+  "chapter": 25,
+  "chapterTitle": "Księga Hioba — Rozdział 25",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.45.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JOB25-JOB34"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/hioba/25/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Rozdział 25",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOB.25.1",
+      "number": 1,
+      "text": "I odpowiedział Bildad Szuchita i rzekł:",
+      "sourceRefs": [
+        "orig.JOB.25.1"
+      ]
+    },
+    {
+      "id": "JOB.25.2",
+      "number": 2,
+      "text": "Panowanie i groza są przy Nim; On czyni pokój na Swoich wysokościach.",
+      "sourceRefs": [
+        "orig.JOB.25.2"
+      ]
+    },
+    {
+      "id": "JOB.25.3",
+      "number": 3,
+      "text": "Czy jest liczba Jego zastępów? I nad kim nie wstaje Jego światło?",
+      "sourceRefs": [
+        "orig.JOB.25.3"
+      ]
+    },
+    {
+      "id": "JOB.25.4",
+      "number": 4,
+      "text": "Jakże więc człowiek ma być sprawiedliwy przed Bogiem? I jak ma być czysty zrodzony z kobiety?",
+      "sourceRefs": [
+        "orig.JOB.25.4"
+      ]
+    },
+    {
+      "id": "JOB.25.5",
+      "number": 5,
+      "text": "Oto księżyc — i nie jaśnieje, a gwiazdy nie są czyste w Jego oczach.",
+      "sourceRefs": [
+        "orig.JOB.25.5"
+      ]
+    },
+    {
+      "id": "JOB.25.6",
+      "number": 6,
+      "text": "Tym bardziej człowiek — robak, a syn człowieczy — czerw.",
+      "sourceRefs": [
+        "orig.JOB.25.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOB.25.1",
+      "verseNumber": 1,
+      "text": "וַ֭יַּעַן בִּלְדַּ֥ד הַשֻּׁחִ֗י וַיֹּאמַֽר ׃ Lematy: וַ֭יַּעַן (6030); בִּלְדַּ֥ד (1085); הַשֻּׁחִ֗י (7747); וַיֹּאמַֽר (559)."
+    },
+    {
+      "id": "orig.JOB.25.2",
+      "verseNumber": 2,
+      "text": "הַמְשֵׁ֣ל וָפַ֣חַד עִמּ֑וֹ עֹשֶׂ֥ה שָׁ֝ל֗וֹם בִּמְרוֹמָֽיו ׃ Lematy: הַמְשֵׁ֣ל (4910); וָפַ֣חַד (6343); עִמּ֑וֹ (5973); עֹשֶׂ֥ה (6213); שָׁ֝ל֗וֹם (7965); בִּמְרוֹמָֽיו (4791)."
+    },
+    {
+      "id": "orig.JOB.25.3",
+      "verseNumber": 3,
+      "text": "הֲיֵ֣שׁ מִ֭סְפָּר לִגְדוּדָ֑יו וְעַל־מִ֝֗י לֹא־יָק֥וּם אוֹרֵֽהוּ ׃ Lematy: הֲיֵ֣שׁ (3426); מִ֭סְפָּר (4557); לִגְדוּדָ֑יו (1416); וְעַל (5921); מִ֝֗י (4310); לֹא (3808); יָק֥וּם (6965); אוֹרֵֽהוּ (216)."
+    },
+    {
+      "id": "orig.JOB.25.4",
+      "verseNumber": 4,
+      "text": "וּמַה־יִּצְדַּ֣ק אֱנ֣וֹשׁ עִם־אֵ֑ל וּמַה־יִּ֝זְכֶּ֗ה יְל֣וּד אִשָּֽׁה ׃ Lematy: וּמַה (4100); יִּצְדַּ֣ק (6663); אֱנ֣וֹשׁ (582); עִם (5973); אֵ֑ל (410); וּמַה (4100); יִּ֝זְכֶּ֗ה (2135); יְל֣וּד (3205); אִשָּֽׁה (802)."
+    },
+    {
+      "id": "orig.JOB.25.5",
+      "verseNumber": 5,
+      "text": "הֵ֣ן עַד־יָ֭רֵחַ וְלֹ֣א יַאֲהִ֑יל וְ֝כוֹכָבִ֗ים לֹא־זַכּ֥וּ בְעֵינָֽיו ׃ Lematy: הֵ֣ן (2005); עַד (5704); יָ֭רֵחַ (3394); וְלֹ֣א (3808); יַאֲהִ֑יל (166); וְ֝כוֹכָבִ֗ים (3556); לֹא (3808); זַכּ֥וּ (2141); בְעֵינָֽיו (5869)."
+    },
+    {
+      "id": "orig.JOB.25.6",
+      "verseNumber": 6,
+      "text": "אַ֭ף כִּֽי־אֱנ֣וֹשׁ רִמָּ֑ה וּבֶן־אָ֝דָ֗ם תּוֹלֵעָֽה ׃ פ Lematy: אַ֭ף (637); כִּֽי (3588); אֱנ֣וֹשׁ (582); רִמָּ֑ה (7415); וּבֶן (1121); אָ֝דָ֗ם (120); תּוֹלֵעָֽה (8438)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOB.25",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: odpowiedź Bildada Szuchity → panowanie i groza przy Nim, pokój na Jego wysokościach → liczba Jego zastępów, Jego światło nad każdym → jak człowiek sprawiedliwy przed Bogiem, jak czysty zrodzony z kobiety → księżyc niejaśnieje, gwiazdy nieczyste w Jego oczach → człowiek robakiem, syn człowieczy czerwiem.\n- ויען בלדד השחי ויאמר ׃ (werset pierwszy) oddano „I odpowiedział Bildad Szuchita i rzekł:” — karta decyzji.\n- המשל ופחד עמו עשה שלום במרומיו ׃ (werset drugi) oddano „Panowanie i groza są przy Nim; On czyni pokój na Swoich wysokościach.” — karta decyzji.\n- היש מספר לגדודיו ועל־מי לא־יקום אורהו ׃ (werset trzeci) oddano „Czy jest liczba Jego zastępów? I nad kim nie wstaje Jego światło?” — karta decyzji.\n- ומה־יצדק אנוש עם־אל ומה־יזכה ילוד אשה ׃ (werset czwarty) oddano „Jakże więc człowiek ma być sprawiedliwy przed Bogiem? I jak ma być czysty zrodzony z kobiety?” — karta decyzji.\n- הן עד־ירח ולא יאהיל וכוכבים לא־זכו בעיניו ׃ (werset piąty) oddano „Oto księżyc — i nie jaśnieje, a gwiazdy nie są czyste w Jego oczach.” — karta decyzji.\n- אף כי־אנוש רמה ובן־אדם תולעה ׃ פ (werset szósty) oddano „Tym bardziej człowiek — robak, a syn człowieczy — czerw.” — karta decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I odpowiedział Bildad Szuchita i rzekł… (werset pierwszy)\nPropozycja: „I odpowiedział Bildad Szuchita i rzekł:” (rekomenduję). Alternatywa: „Wtedy Bildad Szuchita odpowiedział i powiedział:”. Uzasadnienie: ויען בלדד השחי ויאמר ׃. Status: YELLOW.\n\n### YELLOW 2 — Panowanie i groza są przy Nim; On czyn… (werset drugi)\nPropozycja: „Panowanie i groza są przy Nim; On czyni pokój na Swoich wysokościach.” (rekomenduję). Alternatywa: „Władza i strach są u Niego; On zaprowadza pokój na Swoich wysokościach.”. Uzasadnienie: המשל ופחד עמו עשה שלום במרומיו ׃. Status: YELLOW.\n\n### YELLOW 3 — Czy jest liczba Jego zastępów? I nad k… (werset trzeci)\nPropozycja: „Czy jest liczba Jego zastępów? I nad kim nie wstaje Jego światło?” (rekomenduję). Alternatywa: „Czy Jego zastępy można policzyć? I nad kim nie wschodzi Jego światło?”. Uzasadnienie: היש מספר לגדודיו ועל־מי לא־יקום אורהו ׃. Status: YELLOW.\n\n### YELLOW 4 — Jakże więc człowiek ma być sprawiedliw… (werset czwarty)\nPropozycja: „Jakże więc człowiek ma być sprawiedliwy przed Bogiem? I jak ma być czysty zrodzony z kobiety?” (rekomenduję). Alternatywa: „Jak więc śmiertelnik może być prawy wobec Boga i jak może być czysty ten, kto urodził się z kobiety?”. Uzasadnienie: ומה־יצדק אנוש עם־אל ומה־יזכה ילוד אשה ׃. Status: YELLOW.\n\n### YELLOW 5 — Oto księżyc — i nie jaśnieje, a gwiazd… (werset piąty)\nPropozycja: „Oto księżyc — i nie jaśnieje, a gwiazdy nie są czyste w Jego oczach.” (rekomenduję). Alternatywa: „Oto nawet księżyc nie świeci jasno, a gwiazdy nie są czyste w Jego oczach.”. Uzasadnienie: הן עד־ירח ולא יאהיל וכוכבים לא־זכו בעיניו ׃. Status: YELLOW.\n\n### YELLOW 6 — Tym bardziej człowiek — robak, a syn c… (werset szósty)\nPropozycja: „Tym bardziej człowiek — robak, a syn człowieczy — czerw.” (rekomenduję). Alternatywa: „O ileż bardziej człowiek, który jest robakiem, i syn człowieczy, który jest czerwiem.”. Uzasadnienie: אף כי־אנוש רמה ובן־אדם תולעה ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOB.25",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nBildad mówi krótko i ostro: panowanie i groza są przy Bogu, a człowiek wobec Niego jest jak robak. Rozdział stawia pytanie o sprawiedliwość człowieka przed Bogiem i nie pozwala udawać, że sami jesteśmy czyści w Jego oczach.\n\nPytania: Czy pamiętam, że pokój na wysokościach czyni Bóg, a nie moja własna siła? Czy moje słowa o Bogu zostawiają miejsce na Jego światło nad drugim człowiekiem?\n\nGest na dziś: podziękuj dziś Bogu za Jego światło i okaż pokój jednej osobie, zamiast ją pomniejszać.\n\nModlitwa: Boże, panowanie i groza są przy Tobie, a Ty czynisz pokój na Swoich wysokościach; naucz mnie pokory i ufności wobec Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
