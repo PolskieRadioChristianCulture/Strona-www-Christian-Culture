@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JER",
+  "slug": "jeremiasza",
+  "bookName": "Księga Jeremiasza",
+  "shortRef": "Jr 24",
+  "chapter": 24,
+  "chapterTitle": "Księga Jeremiasza — Rozdział 24",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.61.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JER21-JER30"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jeremiasza/24/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Dwa kosze fig",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Dobre figi",
+      "startVerse": 4,
+      "endVerse": 7
+    },
+    {
+      "title": "Złe figi",
+      "startVerse": 8,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "JER.24.1",
+      "number": 1,
+      "text": "PAN ukazał mi, a oto dwa kosze fig ustawione przed świątynią PANA, po tym jak Nebukadnesar, król Babilonu, uprowadził z Jerozolimy Jekoniasza, syna Jehojakima, króla Judy, i książąt Judy oraz rzemieślnika i kowala, i przyprowadził ich do Babilonu.",
+      "sourceRefs": [
+        "orig.JER.24.1"
+      ]
+    },
+    {
+      "id": "JER.24.2",
+      "number": 2,
+      "text": "Jeden kosz — figi bardzo dobre, jak figi pierwocin; a drugi kosz — figi bardzo złe, których nie można jeść z powodu ich złości.",
+      "sourceRefs": [
+        "orig.JER.24.2"
+      ]
+    },
+    {
+      "id": "JER.24.3",
+      "number": 3,
+      "text": "I PAN powiedział do mnie: Co widzisz, Jeremiaszu? I powiedziałem: Figi. Dobre figi są bardzo dobre, a złe są bardzo złe, których nie można jeść z powodu ich złości.",
+      "sourceRefs": [
+        "orig.JER.24.3"
+      ]
+    },
+    {
+      "id": "JER.24.4",
+      "number": 4,
+      "text": "I słowo PANA doszło do mnie, mówiąc:",
+      "sourceRefs": [
+        "orig.JER.24.4"
+      ]
+    },
+    {
+      "id": "JER.24.5",
+      "number": 5,
+      "text": "Tak mówi PAN, Bóg Izraela: Jak te dobre figi, tak uznam za dobrych wygnańców Judy, których wysłałem z tego miejsca do ziemi Chaldejczyków, ku dobru.",
+      "sourceRefs": [
+        "orig.JER.24.5"
+      ]
+    },
+    {
+      "id": "JER.24.6",
+      "number": 6,
+      "text": "I zwrócę na nich Moje oko ku dobru i przyprowadzę ich z powrotem do tej ziemi; zbuduję ich, a nie zburzę, i zasadzę ich, a nie wyrwę.",
+      "sourceRefs": [
+        "orig.JER.24.6"
+      ]
+    },
+    {
+      "id": "JER.24.7",
+      "number": 7,
+      "text": "I dam im serce, aby Mnie poznali, że Ja jestem PAN; i będą Mi ludem, a Ja będę im Bogiem, bo wrócą do Mnie całym swoim sercem.",
+      "sourceRefs": [
+        "orig.JER.24.7"
+      ]
+    },
+    {
+      "id": "JER.24.8",
+      "number": 8,
+      "text": "A jak złe figi, których nie można jeść z powodu ich złości — bo tak mówi PAN — tak wydam Sedecjasza, króla Judy, i jego książąt oraz resztę Jerozolimy, która pozostała w tej ziemi, i tych, którzy mieszkają w ziemi egipskiej.",
+      "sourceRefs": [
+        "orig.JER.24.8"
+      ]
+    },
+    {
+      "id": "JER.24.9",
+      "number": 9,
+      "text": "I uczynię ich przedmiotem grozy, nieszczęściem dla wszystkich królestw ziemi, hańbą i przysłowiem, drwiną i przekleństwem we wszystkich miejscach, dokąd ich rozpędzę.",
+      "sourceRefs": [
+        "orig.JER.24.9"
+      ]
+    },
+    {
+      "id": "JER.24.10",
+      "number": 10,
+      "text": "I poślę na nich miecz, głód i zarazę, aż zginą z ziemi, którą dałem im i ich ojcom.",
+      "sourceRefs": [
+        "orig.JER.24.10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JER.24.1",
+      "verseNumber": 1,
+      "text": "הִרְאַנִי֮ יְהוָה֒ וְהִנֵּ֗ה שְׁנֵי֙ דּוּדָאֵ֣י תְאֵנִ֔ים מוּעָדִ֕ים לִפְנֵ֖י הֵיכַ֣ל יְהוָ֑ה אַחֲרֵ֣י הַגְל֣וֹת נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֡ל אֶת־יְכָנְיָ֣הוּ בֶן־יְהוֹיָקִ֣ים מֶֽלֶךְ־יְהוּדָה֩ וְאֶת־שָׂרֵ֨י יְהוּדָ֜ה וְאֶת־הֶחָרָ֤שׁ וְאֶת־הַמַּסְגֵּר֙ מִיר֣וּשָׁלִַ֔ם וַיְבִאֵ֖ם בָּבֶֽל ׃ Lematy: הִרְאַנִי֮ (7200; HVhp3ms/Sp1cs); יְהוָה֒ (3068; HNp); וְהִנֵּ֗ה (c/2009; HC/Tm); שְׁנֵי֙ (8147; HAcmdc); דּוּדָאֵ֣י (1736; HNcmpc); תְאֵנִ֔ים (8384; HNcfpa); מוּעָדִ֕ים (3259; HVHsmpa); לִפְנֵ֖י (l/6440; HR/Ncbpc); הֵיכַ֣ל (1964; HNcmsc); יְהוָ֑ה (3068; HNp); אַחֲרֵ֣י (310 a; HR); הַגְל֣וֹת (1540; HVhc); נְבוּכַדְרֶאצַּ֣ר (5019; HNp); מֶֽלֶךְ (4428; HNcmsc); בָּבֶ֡ל (894; HNp); אֶת (853; HTo); יְכָנְיָ֣הוּ (3204; HNp); בֶן (1121 a; HNcmsc); יְהוֹיָקִ֣ים (3079; HNp); מֶֽלֶךְ (4428; HNcmsc); יְהוּדָה֩ (3063; HNp); וְאֶת (c/853; HC/To); שָׂרֵ֨י (8269; HNcmpc); יְהוּדָ֜ה (3063; HNp); וְאֶת (c/853; HC/To); הֶחָרָ֤שׁ (d/2796; HTd/Ncmsa); וְאֶת (c/853; HC/To); הַמַּסְגֵּר֙ (d/4525; HTd/Ncmsa); מִיר֣וּשָׁלִַ֔ם (m/3389; HR/Np); וַיְבִאֵ֖ם (c/935; HC/Vhw3ms/Sp3mp); בָּבֶֽל (894; HNp)."
+    },
+    {
+      "id": "orig.JER.24.2",
+      "verseNumber": 2,
+      "text": "הַדּ֣וּד אֶחָ֗ד תְּאֵנִים֙ טֹב֣וֹת מְאֹ֔ד כִּתְאֵנֵ֖י הַבַּכֻּר֑וֹת וְהַדּ֣וּד אֶחָ֗ד תְּאֵנִים֙ רָע֣וֹת מְאֹ֔ד אֲשֶׁ֥ר לֹא־תֵֽאָכַ֖לְנָה מֵרֹֽעַ ׃ ס Lematy: הַדּ֣וּד (d/1731; HTd/Ncmsa); אֶחָ֗ד (259; HAcmsa); תְּאֵנִים֙ (8384; HNcfpa); טֹב֣וֹת (2896 a; HAafpa); מְאֹ֔ד (3966; HD); כִּתְאֵנֵ֖י (k/8384; HR/Ncfpc); הַבַּכֻּר֑וֹת (d/1073; HTd/Ncfpa); וְהַדּ֣וּד (c/d/1731; HC/Td/Ncmsa); אֶחָ֗ד (259; HAcmsa); תְּאֵנִים֙ (8384; HNcfpa); רָע֣וֹת (7451 a; HAafpa); מְאֹ֔ד (3966; HD); אֲשֶׁ֥ר (834 a; HTr); לֹא (3808; HTn); תֵֽאָכַ֖לְנָה (398; HVNi3fp); מֵרֹֽעַ (m/7455; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.JER.24.3",
+      "verseNumber": 3,
+      "text": "וַיֹּ֨אמֶר יְהוָ֜ה אֵלַ֗י מָֽה־אַתָּ֤ה רֹאֶה֙ יִרְמְיָ֔הוּ וָאֹמַ֖ר תְּאֵנִ֑ים הַתְּאֵנִ֤ים הַטֹּבוֹת֙ טֹב֣וֹת מְאֹ֔ד וְהָֽרָעוֹת֙ רָע֣וֹת מְאֹ֔ד אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹֽעַ ׃ פ Lematy: וַיֹּ֨אמֶר (c/559; HC/Vqw3ms); יְהוָ֜ה (3068; HNp); אֵלַ֗י (413; HR/Sp1cs); מָֽה (4100; HTi); אַתָּ֤ה (859 a; HPp2ms); רֹאֶה֙ (7200; HVqrmsa); יִרְמְיָ֔הוּ (3414; HNp); וָאֹמַ֖ר (c/559; HC/Vqw1cs); תְּאֵנִ֑ים (8384; HNcfpa); הַתְּאֵנִ֤ים (d/8384; HTd/Ncfpa); הַטֹּבוֹת֙ (d/2896 a; HTd/Aafpa); טֹב֣וֹת (2896 a; HAafpa); מְאֹ֔ד (3966; HD); וְהָֽרָעוֹת֙ (c/d/7451 a; HC/Td/Aafpa); רָע֣וֹת (7451 a; HAafpa); מְאֹ֔ד (3966; HD); אֲשֶׁ֥ר (834 a; HTr); לֹא (3808; HTn); תֵאָכַ֖לְנָה (398; HVNi3fp); מֵרֹֽעַ (m/7455; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.JER.24.4",
+      "verseNumber": 4,
+      "text": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.JER.24.5",
+      "verseNumber": 5,
+      "text": "כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כַּתְּאֵנִ֥ים הַטֹּב֖וֹת הָאֵ֑לֶּה כֵּֽן־אַכִּ֞יר אֶת־גָּל֣וּת יְהוּדָ֗ה אֲשֶׁ֨ר שִׁלַּ֜חְתִּי מִן־הַמָּק֥וֹם הַזֶּ֛ה אֶ֥רֶץ כַּשְׂדִּ֖ים לְטוֹבָֽה ׃ Lematy: כֹּֽה (3541; HD); אָמַ֤ר (559; HVqp3ms); יְהוָה֙ (3068; HNp); אֱלֹהֵ֣י (430; HNcmpc); יִשְׂרָאֵ֔ל (3478; HNp); כַּתְּאֵנִ֥ים (k/8384; HRd/Ncfpa); הַטֹּב֖וֹת (d/2896 a; HTd/Aafpa); הָאֵ֑לֶּה (d/428; HTd/Pdxcp); כֵּֽן (3651 c; HTm); אַכִּ֞יר (5234 a; HVhi1cs); אֶת (853; HTo); גָּל֣וּת (1546; HNcfsc); יְהוּדָ֗ה (3063; HNp); אֲשֶׁ֨ר (834 a; HTr); שִׁלַּ֜חְתִּי (7971; HVpp1cs); מִן (4480 a; HR); הַמָּק֥וֹם (d/4725; HTd/Ncmsa); הַזֶּ֛ה (d/2088; HTd/Pdxms); אֶ֥רֶץ (776; HNcbsc); כַּשְׂדִּ֖ים (3778; HNp); לְטוֹבָֽה (l/2896 c; HR/Aafsa)."
+    },
+    {
+      "id": "orig.JER.24.6",
+      "verseNumber": 6,
+      "text": "וְשַׂמְתִּ֨י עֵינִ֤י עֲלֵיהֶם֙ לְטוֹבָ֔ה וַהֲשִׁבֹתִ֖ים עַל־הָאָ֣רֶץ הַזֹּ֑את וּבְנִיתִים֙ וְלֹ֣א אֶהֱרֹ֔ס וּנְטַעְתִּ֖ים וְלֹ֥א אֶתּֽוֹשׁ ׃ Lematy: וְשַׂמְתִּ֨י (c/7760 a; HC/Vqq1cs); עֵינִ֤י (5869 a; HNcbsc/Sp1cs); עֲלֵיהֶם֙ (5921 a; HR/Sp3mp); לְטוֹבָ֔ה (l/2896 c; HR/Aafsa); וַהֲשִׁבֹתִ֖ים (c/7725; HC/Vhq1cs/Sp3mp); עַל (5921 a; HR); הָאָ֣רֶץ (d/776; HTd/Ncbsa); הַזֹּ֑את (d/2063; HTd/Pdxfs); וּבְנִיתִים֙ (c/1129; HC/Vqq1cs/Sp3mp); וְלֹ֣א (c/3808; HC/Tn); אֶהֱרֹ֔ס (2040; HVqi1cs); וּנְטַעְתִּ֖ים (c/5193; HC/Vqq1cs/Sp3mp); וְלֹ֥א (c/3808; HC/Tn); אֶתּֽוֹשׁ (5428; HVqi1cs)."
+    },
+    {
+      "id": "orig.JER.24.7",
+      "verseNumber": 7,
+      "text": "וְנָתַתִּי֩ לָהֶ֨ם לֵ֜ב לָדַ֣עַת אֹתִ֗י כִּ֚י אֲנִ֣י יְהוָ֔ה וְהָיוּ־לִ֣י לְעָ֔ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה לָהֶ֖ם לֵאלֹהִ֑ים כִּֽי־יָשֻׁ֥בוּ אֵלַ֖י בְּכָל־לִבָּֽם ׃ ס Lematy: וְנָתַתִּי֩ (c/5414; HC/Vqq1cs); לָהֶ֨ם (l; HR/Sp3mp); לֵ֜ב (3820 a; HNcmsa); לָדַ֣עַת (l/3045; HR/Vqc); אֹתִ֗י (853; HTo/Sp1cs); כִּ֚י (3588 a; HC); אֲנִ֣י (589; HPp1cs); יְהוָ֔ה (3068; HNp); וְהָיוּ (c/1961; HC/Vqq3cp); לִ֣י (l; HR/Sp1cs); לְעָ֔ם (l/5971 a; HR/Ncmsa); וְאָ֣נֹכִ֔י (c/595; HC/Pp1cs); אֶהְיֶ֥ה (1961; HVqi1cs); לָהֶ֖ם (l; HR/Sp3mp); לֵאלֹהִ֑ים (l/430; HR/Ncmpa); כִּֽי (3588 a; HC); יָשֻׁ֥בוּ (7725; HVqi3mp); אֵלַ֖י (413; HR/Sp1cs); בְּכָל (b/3605; HR/Ncmsc); לִבָּֽם (3820 a; HNcmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.JER.24.8",
+      "verseNumber": 8,
+      "text": "וְכַתְּאֵנִים֙ הָֽרָע֔וֹת אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹ֑עַ כִּי־כֹ֣ה ׀ אָמַ֣ר יְהוָ֗ה כֵּ֣ן אֶ֠תֵּן אֶת־צִדְקִיָּ֨הוּ מֶֽלֶךְ־יְהוּדָ֤ה וְאֶת־שָׂרָיו֙ וְאֵ֣ת ׀ שְׁאֵרִ֣ית יְרוּשָׁלִַ֗ם הַנִּשְׁאָרִים֙ בָּאָ֣רֶץ הַזֹּ֔את וְהַיֹּשְׁבִ֖ים בְּאֶ֥רֶץ מִצְרָֽיִם ׃ Lematy: וְכַתְּאֵנִים֙ (c/k/8384; HC/Rd/Ncfpa); הָֽרָע֔וֹת (d/7451 a; HTd/Aafpa); אֲשֶׁ֥ר (834 a; HTr); לֹא (3808; HTn); תֵאָכַ֖לְנָה (398; HVNi3fp); מֵרֹ֑עַ (m/7455; HR/Ncmsa); כִּי (3588 a; HC); כֹ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); כֵּ֣ן (3651 c; HTm); אֶ֠תֵּן (5414; HVqi1cs); אֶת (853; HTo); צִדְקִיָּ֨הוּ (6667; HNp); מֶֽלֶךְ (4428; HNcmsc); יְהוּדָ֤ה (3063; HNp); וְאֶת (c/853; HC/To); שָׂרָיו֙ (8269; HNcmpc/Sp3ms); וְאֵ֣ת (c/853; HC/To); שְׁאֵרִ֣ית (7611; HNcfsc); יְרוּשָׁלִַ֗ם (3389; HNp); הַנִּשְׁאָרִים֙ (d/7604; HTd/VNrmpa); בָּאָ֣רֶץ (b/776; HRd/Ncbsa); הַזֹּ֔את (d/2063; HTd/Pdxfs); וְהַיֹּשְׁבִ֖ים (c/d/3427; HC/Td/Vqrmpa); בְּאֶ֥רֶץ (b/776; HR/Ncbsc); מִצְרָֽיִם (4714; HNp)."
+    },
+    {
+      "id": "orig.JER.24.9",
+      "verseNumber": 9,
+      "text": "וּנְתַתִּים֙ [ketiw: לזועה] לְזַעֲוָ֣ה לְרָעָ֔ה לְכֹ֖ל מַמְלְכ֣וֹת הָאָ֑רֶץ לְחֶרְפָּ֤ה וּלְמָשָׁל֙ לִשְׁנִינָ֣ה וְלִקְלָלָ֔ה בְּכָל־הַמְּקֹמ֖וֹת אֲשֶֽׁר־אַדִּיחֵ֥ם שָֽׁם ׃ Lematy: וּנְתַתִּים֙ (c/5414; HC/Vqq1cs/Sp3mp); [ketiw: לזועה] (l/2113; HR/Ncfsa); לְזַעֲוָ֣ה (l/2113; HR/Ncfsa); לְרָעָ֔ה (l/7451 c; HR/Ncfsa); לְכֹ֖ל (l/3605; HR/Ncmsc); מַמְלְכ֣וֹת (4467; HNcfpc); הָאָ֑רֶץ (d/776; HTd/Ncbsa); לְחֶרְפָּ֤ה (l/2781; HR/Ncfsa); וּלְמָשָׁל֙ (c/l/4912; HC/R/Ncmsa); לִשְׁנִינָ֣ה (l/8148; HR/Ncfsa); וְלִקְלָלָ֔ה (c/l/7045; HC/R/Ncfsa); בְּכָל (b/3605; HR/Ncmsc); הַמְּקֹמ֖וֹת (d/4725; HTd/Ncmpa); אֲשֶֽׁר (834 a; HTr); אַדִּיחֵ֥ם (5080; HVhi1cs/Sp3mp); שָֽׁם (8033; HD)."
+    },
+    {
+      "id": "orig.JER.24.10",
+      "verseNumber": 10,
+      "text": "וְשִׁלַּ֣חְתִּי בָ֔ם אֶת־הַחֶ֖רֶב אֶת־הָרָעָ֣ב וְאֶת־הַדָּ֑בֶר עַד־תֻּמָּם֙ מֵעַ֣ל הָאֲדָמָ֔ה אֲשֶׁר־נָתַ֥תִּי לָהֶ֖ם וְלַאֲבוֹתֵיהֶֽם ׃ פ Lematy: וְשִׁלַּ֣חְתִּי (c/7971; HC/Vpq1cs); בָ֔ם (b; HR/Sp3mp); אֶת (853; HTo); הַחֶ֖רֶב (d/2719; HTd/Ncfsa); אֶת (853; HTo); הָרָעָ֣ב (d/7458; HTd/Ncmsa); וְאֶת (c/853; HC/To); הַדָּ֑בֶר (d/1698; HTd/Ncmsa); עַד (5704; HR); תֻּמָּם֙ (8552; HVqc/Sp3mp); מֵעַ֣ל (m/5921 a; HR/R); הָאֲדָמָ֔ה (d/127; HTd/Ncfsa); אֲשֶׁר (834 a; HTr); נָתַ֥תִּי (5414; HVqp1cs); לָהֶ֖ם (l; HR/Sp3mp); וְלַאֲבוֹתֵיהֶֽם (c/l/1; HC/R/Ncmpc/Sp3mp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JER.24",
+      "title": "Warstwa Głębia",
+      "text": "- הִרְאַנִי יְהוָה וְהִנֵּה שְׁנֵי דּוּדָאֵי תְאֵנִים מוּעָדִים לִפְנֵי הֵיכַל יְהוָה אַחֲרֵי הַגְלוֹת נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל אֶת־יְכָנְיָהוּ בֶן־יְהוֹיָקִים מֶלֶךְ־יְהוּדָה וְאֶת־שָׂרֵי יְהוּדָה וְאֶת־הֶחָרָשׁ וְאֶת־הַמַּסְגֵּר מִירוּשָׁלִַם וַיְבִאֵם בָּבֶל  (werset pierwszym) oddano „PAN ukazał mi, a oto dwa kosze fig ustawione przed świątynią PANA, po tym jak Nebukadnesar, król Babilonu, uprowadził z Jerozolimy Jekoniasza, syna Jehojakima, króla Judy, i książąt Judy oraz rzemieślnika i kowala, i przyprowadził ich do Babilonu.” — karta decyzji YELLOW poniżej.\n- הַדּוּד אֶחָד תְּאֵנִים טֹבוֹת מְאֹד כִּתְאֵנֵי הַבַּכֻּרוֹת וְהַדּוּד אֶחָד תְּאֵנִים רָעוֹת מְאֹד אֲשֶׁר לֹא־תֵאָכַלְנָה מֵרֹעַ  ס (werset drugim) oddano „Jeden kosz — figi bardzo dobre, jak figi pierwocin; a drugi kosz — figi bardzo złe, których nie można jeść z powodu ich złości.” — karta decyzji YELLOW poniżej.\n- וַיֹּאמֶר יְהוָה אֵלַי מָה־אַתָּה רֹאֶה יִרְמְיָהוּ וָאֹמַר תְּאֵנִים הַתְּאֵנִים הַטֹּבוֹת טֹבוֹת מְאֹד וְהָרָעוֹת רָעוֹת מְאֹד אֲשֶׁר לֹא־תֵאָכַלְנָה מֵרֹעַ  פ (werset trzecim) oddano „I PAN powiedział do mnie: Co widzisz, Jeremiaszu? I powiedziałem: Figi. Dobre figi są bardzo dobre, a złe są bardzo złe, których nie można jeść z powodu ich złości.”.\n- וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר  (werset czwartym) oddano „I słowo PANA doszło do mnie, mówiąc:”.\n- כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל כַּתְּאֵנִים הַטֹּבוֹת הָאֵלֶּה כֵּן־אַכִּיר אֶת־גָּלוּת יְהוּדָה אֲשֶׁר שִׁלַּחְתִּי מִן־הַמָּקוֹם הַזֶּה אֶרֶץ כַּשְׂדִּים לְטוֹבָה  (werset piątym) oddano „Tak mówi PAN, Bóg Izraela: Jak te dobre figi, tak uznam za dobrych wygnańców Judy, których wysłałem z tego miejsca do ziemi Chaldejczyków, ku dobru.” — karta decyzji YELLOW poniżej.\n- וְשַׂמְתִּי עֵינִי עֲלֵיהֶם לְטוֹבָה וַהֲשִׁבֹתִים עַל־הָאָרֶץ הַזֹּאת וּבְנִיתִים וְלֹא אֶהֱרֹס וּנְטַעְתִּים וְלֹא אֶתּוֹשׁ  (werset szóstym) oddano „I zwrócę na nich Moje oko ku dobru i przyprowadzę ich z powrotem do tej ziemi; zbuduję ich, a nie zburzę, i zasadzę ich, a nie wyrwę.” — karta decyzji YELLOW poniżej.\n- וְנָתַתִּי לָהֶם לֵב לָדַעַת אֹתִי כִּי אֲנִי יְהוָה וְהָיוּ־לִי לְעָם וְאָנֹכִי אֶהְיֶה לָהֶם לֵאלֹהִים כִּי־יָשֻׁבוּ אֵלַי בְּכָל־לִבָּם  ס (werset siódmym) oddano „I dam im serce, aby Mnie poznali, że Ja jestem PAN; i będą Mi ludem, a Ja będę im Bogiem, bo wrócą do Mnie całym swoim sercem.” — karta decyzji YELLOW poniżej.\n- וְכַתְּאֵנִים הָרָעוֹת אֲשֶׁר לֹא־תֵאָכַלְנָה מֵרֹעַ כִּי־כֹה ׀ אָמַר יְהוָה כֵּן אֶתֵּן אֶת־צִדְקִיָּהוּ מֶלֶךְ־יְהוּדָה וְאֶת־שָׂרָיו וְאֵת ׀ שְׁאֵרִית יְרוּשָׁלִַם הַנִּשְׁאָרִים בָּאָרֶץ הַזֹּאת וְהַיֹּשְׁבִים בְּאֶרֶץ מִצְרָיִם  (werset ósmym) oddano „A jak złe figi, których nie można jeść z powodu ich złości — bo tak mówi PAN — tak wydam Sedecjasza, króla Judy, i jego książąt oraz resztę Jerozolimy, która pozostała w tej ziemi, i tych, którzy mieszkają w ziemi egipskiej.” — karta decyzji YELLOW poniżej.\n- וּנְתַתִּים [ketiw: לזועה] לְזַעֲוָה לְרָעָה לְכֹל מַמְלְכוֹת הָאָרֶץ לְחֶרְפָּה וּלְמָשָׁל לִשְׁנִינָה וְלִקְלָלָה בְּכָל־הַמְּקֹמוֹת אֲשֶׁר־אַדִּיחֵם שָׁם  (werset dziewiątym) oddano „I uczynię ich przedmiotem grozy, nieszczęściem dla wszystkich królestw ziemi, hańbą i przysłowiem, drwiną i przekleństwem we wszystkich miejscach, dokąd ich rozpędzę.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּחְתִּי בָם אֶת־הַחֶרֶב אֶת־הָרָעָב וְאֶת־הַדָּבֶר עַד־תֻּמָּם מֵעַל הָאֲדָמָה אֲשֶׁר־נָתַתִּי לָהֶם וְלַאֲבוֹתֵיהֶם  פ (werset dziesiątym) oddano „I poślę na nich miecz, głód i zarazę, aż zginą z ziemi, którą dałem im i ich ojcom.”.\n- Imię JHWH (lemat 3068) występuje w rozdziale siedem razy — oddano je jako PAN. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Jedno miejsce ketiw/qere: werset dziewiąty (ketiw לזועה, qere לְזַעֲוָה), Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — rzemieślnik i kowal; Jekoniasz (werset pierwszym)\nPropozycja: „uprowadził z Jerozolimy Jekoniasza, syna Jehojakima, króla Judy, i książąt Judy oraz rzemieślnika i kowala” (rekomenduję). Alternatywa: „oraz rzemieślników i ślusarzy” (liczba mnoga zbiorowa). Uzasadnienie: הַגְלוֹת נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל אֶת־יְכָנְיָהוּ בֶן־יְהוֹיָקִים מֶלֶךְ־יְהוּדָה וְאֶת־שָׂרֵי יְהוּדָה וְאֶת־הֶחָרָשׁ וְאֶת־הַמַּסְגֵּר מִירוּשָׁלִַם — הֶחָרָשׁ i הַמַּסְגֵּר w liczbie pojedynczej z rodzajnikiem, sens zbiorowy; imię יְכָנְיָהוּ oddano „Jekoniasz”, a נְבוּכַדְרֶאצַּר „Nebukadnesar”, jak w rozdziale dwudziestym pierwszym. Status: YELLOW.\n\n### YELLOW 2 — figi pierwocin (wersety drugim i trzecim)\nPropozycja: „figi bardzo dobre, jak figi pierwocin” oraz „których nie można jeść z powodu ich złości” (rekomenduję). Alternatywa: „jak wczesne figi” oraz „z powodu ich zepsucia”. Uzasadnienie: תְּאֵנִים טֹבוֹת מְאֹד כִּתְאֵנֵי הַבַּכֻּרוֹת oraz תְּאֵנִים רָעוֹת מְאֹד אֲשֶׁר לֹא־תֵאָכַלְנָה מֵרֹעַ — הַבַּכֻּרוֹת pierwsze, wczesne owoce; מֵרֹעַ z powodu złości, złej jakości; kontrast dobrych i złych fig powtórzony w wersecie trzecim bez dopisywania. Status: YELLOW.\n\n### YELLOW 3 — uznam za dobrych wygnańców (werset piątym)\nPropozycja: „Jak te dobre figi, tak uznam za dobrych wygnańców Judy, których wysłałem z tego miejsca do ziemi Chaldejczyków, ku dobru” (rekomenduję). Alternatywa: „tak spojrzę łaskawie na wygnańców Judy”. Uzasadnienie: כַּתְּאֵנִים הַטֹּבוֹת הָאֵלֶּה כֵּן־אַכִּיר אֶת־גָּלוּת יְהוּדָה אֲשֶׁר שִׁלַּחְתִּי מִן־הַמָּקוֹם הַזֶּה אֶרֶץ כַּשְׂדִּים לְטוֹבָה — אַכִּיר od rdzenia נכר w hifil: uznać, rozpoznać, spojrzeć przychylnie; לְטוֹבָה ku dobru zachowane na końcu zdania. Status: YELLOW.\n\n### YELLOW 4 — Moje oko ku dobru; zbuduję i zasadzę (werset szóstym)\nPropozycja: „I zwrócę na nich Moje oko ku dobru i przyprowadzę ich z powrotem do tej ziemi; zbuduję ich, a nie zburzę, i zasadzę ich, a nie wyrwę” (rekomenduję). Alternatywa: „I skieruję na nich Moje oczy dla ich dobra”. Uzasadnienie: וְשַׂמְתִּי עֵינִי עֲלֵיהֶם לְטוֹבָה וַהֲשִׁבֹתִים עַל־הָאָרֶץ הַזֹּאת וּבְנִיתִים וְלֹא אֶהֱרֹס וּנְטַעְתִּים וְלֹא אֶתּוֹשׁ — עֵינִי w liczbie pojedynczej („Moje oko”); obie pary zaprzeczeń zachowane wprost. Status: YELLOW.\n\n### YELLOW 5 — serce, aby Mnie poznali (werset siódmym)\nPropozycja: „I dam im serce, aby Mnie poznali, że Ja jestem PAN; i będą Mi ludem, a Ja będę im Bogiem, bo wrócą do Mnie całym swoim sercem” (rekomenduję). Alternatywa: „I dam im serce do poznania Mnie”. Uzasadnienie: וְנָתַתִּי לָהֶם לֵב לָדַעַת אֹתִי כִּי אֲנִי יְהוָה וְהָיוּ־לִי לְעָם וְאָנֹכִי אֶהְיֶה לָהֶם לֵאלֹהִים כִּי־יָשֻׁבוּ אֵלַי בְּכָל־לִבָּם — formuła ludu i Boga oraz powrót całym sercem zachowane bez dopisywania warunków spoza wersetu. Status: YELLOW.\n\n### YELLOW 6 — tak wydam Sedecjasza (werset ósmym)\nPropozycja: „tak wydam Sedecjasza, króla Judy, i jego książąt oraz resztę Jerozolimy, która pozostała w tej ziemi, i tych, którzy mieszkają w ziemi egipskiej” (rekomenduję). Alternatywa: „tak postąpię z Sedecjaszem, królem Judy”. Uzasadnienie: כֵּן אֶתֵּן אֶת־צִדְקִיָּהוּ מֶלֶךְ־יְהוּדָה וְאֶת־שָׂרָיו וְאֵת שְׁאֵרִית יְרוּשָׁלִַם הַנִּשְׁאָרִים בָּאָרֶץ הַזֹּאת וְהַיֹּשְׁבִים בְּאֶרֶץ מִצְרָיִם — אֶתֵּן dosłownie „dam, wydam”, bez dopełnienia celu w wersecie; sens dopełnia werset dziewiąty. Status: YELLOW.\n\n### YELLOW 7 — przedmiot grozy; ketiw/qere (werset dziewiątym)\nPropozycja: „I uczynię ich przedmiotem grozy, nieszczęściem dla wszystkich królestw ziemi, hańbą i przysłowiem, drwiną i przekleństwem” (rekomenduję, za qere). Alternatywa: „I wydam ich na grozę i na nieszczęście”. Uzasadnienie: וּנְתַתִּים לְזַעֲוָה לְרָעָה לְכֹל מַמְלְכוֹת הָאָרֶץ לְחֶרְפָּה וּלְמָשָׁל לִשְׁנִינָה וְלִקְלָלָה — ketiw לזועה, qere לְזַעֲוָה („na grozę”); Przekład za qere; cały szereg pięciu określeń zachowany. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JER.24",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPAN widzi wygnańców jak dobre figi: zwróci na nich swoje oko ku dobru, zbuduje ich i zasadzi, i da im serce, aby Go poznali i wrócili do Niego całym sercem.\n\nPytania: Czy ufam, że PAN patrzy na mnie ku dobru nawet na wygnaniu? Czy wracam do Niego całym sercem?\n\nGest na dziś: oddaj dziś PANU jedną sprawę, w której czujesz się jak na wygnaniu, i poproś o serce do poznania Go.\n\nModlitwa: PANIE, Boże Izraela, zwróć na mnie swoje oko ku dobru, zbuduj mnie i zasadź, i daj mi serce, aby Cię poznać. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
