@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "DAN",
+  "slug": "daniela",
+  "bookName": "Księga Daniela",
+  "shortRef": "Dn 7",
+  "chapter": 7,
+  "chapterTitle": "Księga Daniela — Rozdział 7",
+  "expectedVerseCount": 28,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-23",
+    "decisionId": "BCC-2026-12-23-DAN1-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-23",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/daniela/7/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Sen Daniela; cztery wiatry i wielkie morze",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Lew, niedźwiedź i pantera",
+      "startVerse": 4,
+      "endVerse": 6
+    },
+    {
+      "title": "Czwarte zwierzę i mały róg",
+      "startVerse": 7,
+      "endVerse": 8
+    },
+    {
+      "title": "Trony, Odwieczny Dni i sąd",
+      "startVerse": 9,
+      "endVerse": 12
+    },
+    {
+      "title": "Ktoś jak syn człowieka",
+      "startVerse": 13,
+      "endVerse": 14
+    },
+    {
+      "title": "Daniel strapiony; wykład słów",
+      "startVerse": 15,
+      "endVerse": 18
+    },
+    {
+      "title": "Pytanie o czwarte zwierzę i rogi",
+      "startVerse": 19,
+      "endVerse": 20
+    },
+    {
+      "title": "Wojna ze świętymi i sąd świętych",
+      "startVerse": 21,
+      "endVerse": 22
+    },
+    {
+      "title": "Wykład czwartego zwierzęcia i rogów",
+      "startVerse": 23,
+      "endVerse": 25
+    },
+    {
+      "title": "Sąd, królestwo ludu świętych i koniec słowa",
+      "startVerse": 26,
+      "endVerse": 28
+    }
+  ],
+  "verses": [
+    {
+      "id": "DAN.7.1",
+      "number": 1,
+      "text": "W pierwszym roku Belszassara, króla Babilonu, Daniel widział sen i widzenia swojej głowy na swoim łożu; wtedy spisał sen, początek słów opowiedział.",
+      "sourceRefs": [
+        "orig.DAN.7.1"
+      ]
+    },
+    {
+      "id": "DAN.7.2",
+      "number": 2,
+      "text": "Daniel odpowiedział i rzekł: Patrzyłem w moim widzeniu nocą, a oto cztery wiatry nieba wzburzały wielkie morze.",
+      "sourceRefs": [
+        "orig.DAN.7.2"
+      ]
+    },
+    {
+      "id": "DAN.7.3",
+      "number": 3,
+      "text": "A cztery wielkie zwierzęta wychodziły z morza, różne jedno od drugiego.",
+      "sourceRefs": [
+        "orig.DAN.7.3"
+      ]
+    },
+    {
+      "id": "DAN.7.4",
+      "number": 4,
+      "text": "Pierwsze jak lew i miało skrzydła orła. Patrzyłem, aż wyrwano mu skrzydła, i podniesiono je z ziemi, i postawiono na nogach jak człowieka, i dano mu serce człowieka.",
+      "sourceRefs": [
+        "orig.DAN.7.4"
+      ]
+    },
+    {
+      "id": "DAN.7.5",
+      "number": 5,
+      "text": "A oto drugie zwierzę, podobne do niedźwiedzia, i postawiono je na jednym boku, a trzy żebra były w jego paszczy, między jego zębami; i tak mówili do niego: Wstań, jedz dużo mięsa.",
+      "sourceRefs": [
+        "orig.DAN.7.5"
+      ]
+    },
+    {
+      "id": "DAN.7.6",
+      "number": 6,
+      "text": "Potem patrzyłem, a oto inne, jak pantera, i miało cztery skrzydła ptaka na swoim grzbiecie, i cztery głowy miało to zwierzę, i dano mu panowanie.",
+      "sourceRefs": [
+        "orig.DAN.7.6"
+      ]
+    },
+    {
+      "id": "DAN.7.7",
+      "number": 7,
+      "text": "Potem patrzyłem w widzeniach nocnych, a oto czwarte zwierzę, straszne i przerażające, i nadzwyczaj mocne, i miało wielkie zęby z żelaza; pożerało i miażdżyło, a resztę deptało swoimi nogami; i było różne od wszystkich zwierząt, które były przed nim, i miało dziesięć rogów.",
+      "sourceRefs": [
+        "orig.DAN.7.7"
+      ]
+    },
+    {
+      "id": "DAN.7.8",
+      "number": 8,
+      "text": "Przyglądałem się rogom, a oto inny mały róg wyrastał między nimi, i trzy z pierwszych rogów zostały wyrwane przed nim; a oto oczy jak oczy człowieka były w tym rogu i usta mówiące wielkie rzeczy.",
+      "sourceRefs": [
+        "orig.DAN.7.8"
+      ]
+    },
+    {
+      "id": "DAN.7.9",
+      "number": 9,
+      "text": "Patrzyłem, aż ustawiono trony i zasiadł Odwieczny Dni; jego szata biała jak śnieg, a włosy jego głowy jak czysta wełna; jego tron — płomienie ognia, jego koła — ogień płonący.",
+      "sourceRefs": [
+        "orig.DAN.7.9"
+      ]
+    },
+    {
+      "id": "DAN.7.10",
+      "number": 10,
+      "text": "Rzeka ognia płynęła i wychodziła sprzed niego; tysiąc tysięcy mu służyło, a dziesięć tysięcy dziesiątek tysięcy stało przed nim; sąd zasiadł i księgi otwarto.",
+      "sourceRefs": [
+        "orig.DAN.7.10"
+      ]
+    },
+    {
+      "id": "DAN.7.11",
+      "number": 11,
+      "text": "Patrzyłem wtedy z powodu głosu wielkich słów, które róg mówił; patrzyłem, aż zabito zwierzę, a jego ciało zniszczono i oddano na spalenie w ogniu.",
+      "sourceRefs": [
+        "orig.DAN.7.11"
+      ]
+    },
+    {
+      "id": "DAN.7.12",
+      "number": 12,
+      "text": "A pozostałym zwierzętom odebrano panowanie, lecz dano im przedłużenie życia aż do czasu i pory.",
+      "sourceRefs": [
+        "orig.DAN.7.12"
+      ]
+    },
+    {
+      "id": "DAN.7.13",
+      "number": 13,
+      "text": "Patrzyłem w widzeniach nocnych, a oto z obłokami nieba przychodził ktoś jak syn człowieka, i doszedł do Odwiecznego Dni, i przyprowadzono go przed niego.",
+      "sourceRefs": [
+        "orig.DAN.7.13"
+      ]
+    },
+    {
+      "id": "DAN.7.14",
+      "number": 14,
+      "text": "I dano mu panowanie i chwałę, i królestwo, aby służyły mu wszystkie ludy, narody i języki; jego panowanie — panowaniem wiecznym, które nie przeminie, a jego królestwo — tym, które nie zostanie zniszczone.",
+      "sourceRefs": [
+        "orig.DAN.7.14"
+      ]
+    },
+    {
+      "id": "DAN.7.15",
+      "number": 15,
+      "text": "Mój duch, ja, Daniela, był strapiony w głębi ciała, a widzenia mojej głowy mnie przeraziły.",
+      "sourceRefs": [
+        "orig.DAN.7.15"
+      ]
+    },
+    {
+      "id": "DAN.7.16",
+      "number": 16,
+      "text": "Zbliżyłem się do jednego ze stojących i prosiłem go o pewność co do tego wszystkiego; i powiedział mi, i oznajmił mi wykład słów.",
+      "sourceRefs": [
+        "orig.DAN.7.16"
+      ]
+    },
+    {
+      "id": "DAN.7.17",
+      "number": 17,
+      "text": "Te wielkie zwierzęta, których jest cztery, to czterech królów, którzy powstaną z ziemi.",
+      "sourceRefs": [
+        "orig.DAN.7.17"
+      ]
+    },
+    {
+      "id": "DAN.7.18",
+      "number": 18,
+      "text": "Lecz święci Najwyższego otrzymają królestwo i posiądą królestwo na wieki, na wieki wieków.",
+      "sourceRefs": [
+        "orig.DAN.7.18"
+      ]
+    },
+    {
+      "id": "DAN.7.19",
+      "number": 19,
+      "text": "Wtedy zapragnąłem pewności co do czwartego zwierzęcia, które było różne od nich wszystkich, nadzwyczaj straszne, którego zęby były z żelaza, a pazury z miedzi; pożerało, miażdżyło, a resztę deptało swoimi nogami;",
+      "sourceRefs": [
+        "orig.DAN.7.19"
+      ]
+    },
+    {
+      "id": "DAN.7.20",
+      "number": 20,
+      "text": "i co do dziesięciu rogów na jego głowie oraz innego, który wyrósł i przed którym upadły trzy; i co do tego rogu, który miał oczy i usta mówiące wielkie rzeczy, a jego wygląd był większy niż jego towarzyszy.",
+      "sourceRefs": [
+        "orig.DAN.7.20"
+      ]
+    },
+    {
+      "id": "DAN.7.21",
+      "number": 21,
+      "text": "Patrzyłem, a ten róg prowadził wojnę ze świętymi i przemagał ich,",
+      "sourceRefs": [
+        "orig.DAN.7.21"
+      ]
+    },
+    {
+      "id": "DAN.7.22",
+      "number": 22,
+      "text": "aż przyszedł Odwieczny Dni i dano sąd świętym Najwyższego, i nadszedł czas, i święci posiedli królestwo.",
+      "sourceRefs": [
+        "orig.DAN.7.22"
+      ]
+    },
+    {
+      "id": "DAN.7.23",
+      "number": 23,
+      "text": "Tak powiedział: Czwarte zwierzę będzie czwartym królestwem na ziemi, które będzie różne od wszystkich królestw i pożre całą ziemię, i podepcze ją, i zmiażdży.",
+      "sourceRefs": [
+        "orig.DAN.7.23"
+      ]
+    },
+    {
+      "id": "DAN.7.24",
+      "number": 24,
+      "text": "A dziesięć rogów: z tego królestwa powstanie dziesięciu królów, a inny powstanie po nich i będzie różny od poprzednich, i poniży trzech królów.",
+      "sourceRefs": [
+        "orig.DAN.7.24"
+      ]
+    },
+    {
+      "id": "DAN.7.25",
+      "number": 25,
+      "text": "I będzie mówił słowa przeciw Najwyższemu i wyniszczał świętych Najwyższego, i zamierzy zmienić czasy i prawo; i zostaną oddani w jego rękę aż do czasu i czasów, i połowy czasu.",
+      "sourceRefs": [
+        "orig.DAN.7.25"
+      ]
+    },
+    {
+      "id": "DAN.7.26",
+      "number": 26,
+      "text": "Lecz sąd zasiądzie i odbiorą mu panowanie, aby je zniszczyć i zgubić aż do końca.",
+      "sourceRefs": [
+        "orig.DAN.7.26"
+      ]
+    },
+    {
+      "id": "DAN.7.27",
+      "number": 27,
+      "text": "A królestwo i panowanie, i wielkość królestw pod całym niebem zostaną dane ludowi świętych Najwyższego; jego królestwo — królestwem wiecznym, a wszystkie panowania będą mu służyć i będą mu posłuszne.",
+      "sourceRefs": [
+        "orig.DAN.7.27"
+      ]
+    },
+    {
+      "id": "DAN.7.28",
+      "number": 28,
+      "text": "Dotąd koniec słowa. Ja, Daniel, moje myśli bardzo mnie przeraziły i moje oblicze się zmieniło, lecz słowo zachowałem w moim sercu.",
+      "sourceRefs": [
+        "orig.DAN.7.28"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.DAN.7.1",
+      "verseNumber": 1,
+      "text": "בִּשְׁנַ֣ת חֲדָ֗ה לְבֵלְאשַׁצַּר֙ מֶ֣לֶךְ בָּבֶ֔ל דָּנִיֵּאל֙ חֵ֣לֶם חֲזָ֔ה וְחֶזְוֵ֥י רֵאשֵׁ֖הּ עַֽל־מִשְׁכְּבֵ֑הּ בֵּאדַ֨יִן֙ חֶלְמָ֣א כְתַ֔ב רֵ֥אשׁ מִלִּ֖ין אֲמַֽר ׃ Lematy: בִּשְׁנַ֣ת (b/8140; AR/Ncfsc); חֲדָ֗ה (2298; AAcfsa); לְבֵלְאשַׁצַּר֙ (l/1113; AR/Np); מֶ֣לֶךְ (4430; ANcmsc); בָּבֶ֔ל (895; ANp); דָּנִיֵּאל֙ (1841; ANp); חֵ֣לֶם (2493; ANcmsa); חֲזָ֔ה (2370; AVqp3ms); וְחֶזְוֵ֥י (c/2376; AC/Ncmpc); רֵאשֵׁ֖הּ (7217; ANcmsc/Sp3ms); עַֽל (5922; AR); מִשְׁכְּבֵ֑הּ (4903; ANcmsc/Sp3ms); בֵּאדַ֨יִן֙ (b/116; AR/D); חֶלְמָ֣א (2493; ANcmsd/Td); כְתַ֔ב (3790; AVqp3ms); רֵ֥אשׁ (7217; ANcmsc); מִלִּ֖ין (4406; ANcfpa); אֲמַֽר (560; AVqp3ms)."
+    },
+    {
+      "id": "orig.DAN.7.2",
+      "verseNumber": 2,
+      "text": "עָנֵ֤ה דָנִיֵּאל֙ וְאָמַ֔ר חָזֵ֥ה הֲוֵ֛ית בְּחֶזְוִ֖י עִם־לֵֽילְיָ֑א וַאֲר֗וּ אַרְבַּע֙ רוּחֵ֣י שְׁמַיָּ֔א מְגִיחָ֖ן לְיַמָּ֥א רַבָּֽא ׃ Lematy: עָנֵ֤ה (6032; AVqrmsa); דָנִיֵּאל֙ (1841; ANp); וְאָמַ֔ר (c/560; AC/Vqrmsa); חָזֵ֥ה (2370; AVqrmsa); הֲוֵ֛ית (1934; AVqp1cs); בְּחֶזְוִ֖י (b/2376; AR/Ncmsc/Sp1cs); עִם (5974; AR); לֵֽילְיָ֑א (3916; ANcmsd/Td); וַאֲר֗וּ (c/718; AC/Tm); אַרְבַּע֙ (703; AAcbsa); רוּחֵ֣י (7308; ANcfpc); שְׁמַיָּ֔א (8065; ANcmpd/Td); מְגִיחָ֖ן (1519; AVarfpa); לְיַמָּ֥א (l/3221; ATo/Ncmsd/Td); רַבָּֽא (7229; AAamsd/Td)."
+    },
+    {
+      "id": "orig.DAN.7.3",
+      "verseNumber": 3,
+      "text": "וְאַרְבַּ֤ע חֵיוָן֙ רַבְרְבָ֔ן סָלְקָ֖ן מִן־יַמָּ֑א שָׁנְיָ֖ן דָּ֥א מִן־דָּֽא ׃ Lematy: וְאַרְבַּ֤ע (c/703; AC/Acbsa); חֵיוָן֙ (2423; ANcfpa); רַבְרְבָ֔ן (7260; AAafpa); סָלְקָ֖ן (5559; AVqrfpa); מִן (4481; AR); יַמָּ֑א (3221; ANcmsd/Td); שָׁנְיָ֖ן (8133; AVqrfpa); דָּ֥א (1668; APdxfs); מִן (4481; AR); דָּֽא (1668; APdxfs)."
+    },
+    {
+      "id": "orig.DAN.7.4",
+      "verseNumber": 4,
+      "text": "קַדְמָיְתָ֣א כְאַרְיֵ֔ה וְגַפִּ֥ין דִּֽי־נְשַׁ֖ר לַ֑הּ חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּי־מְּרִ֨יטוּ גַפַּ֜יהּ וּנְטִ֣ילַת מִן־אַרְעָ֗א וְעַל־רַגְלַ֨יִן֙ כֶּאֱנָ֣שׁ הֳקִימַ֔ת וּלְבַ֥ב אֱנָ֖שׁ יְהִ֥יב לַֽהּ ׃ Lematy: קַדְמָיְתָ֣א (6933; AAafsd/Td); כְאַרְיֵ֔ה (k/744; AR/Ncmsa); וְגַפִּ֥ין (c/1611; AC/Ncbpa); דִּֽי (1768; ATr); נְשַׁ֖ר (5403; ANcmsa); לַ֑הּ (l; AR/Sp3fs); חָזֵ֣ה (2370; AVqrmsa); הֲוֵ֡ית (1934; AVqp1cs); עַד֩ (5705; AR); דִּי (1768; ATr); מְּרִ֨יטוּ (4804; AVQp3mp); גַפַּ֜יהּ (1611; ANcbpc/Sp3fs); וּנְטִ֣ילַת (c/5191; AC/VQp3fs); מִן (4481; AR); אַרְעָ֗א (772; ANcfsd/Td); וְעַל (c/5922; AC/R); רַגְלַ֨יִן֙ (7271; ANcfda); כֶּאֱנָ֣שׁ (k/606; AR/Ncmsa); הֳקִימַ֔ת (6966; AVHp3fs); וּלְבַ֥ב (c/3825; AC/Ncmsc); אֱנָ֖שׁ (606; ANcmsa); יְהִ֥יב (3052; AVQp3ms); לַֽהּ (l; AR/Sp3fs)."
+    },
+    {
+      "id": "orig.DAN.7.5",
+      "verseNumber": 5,
+      "text": "וַאֲר֣וּ חֵיוָה֩ אָחֳרִ֨י תִנְיָנָ֜ה דָּמְיָ֣ה לְדֹ֗ב וְלִשְׂטַר־חַד֙ הֳקִמַ֔ת וּתְלָ֥ת עִלְעִ֛ין בְּפֻמַּ֖הּ בֵּ֣ין [ketiw: שניה] שִׁנַּ֑הּ וְכֵן֙ אָמְרִ֣ין לַ֔הּ ק֥וּמִֽי אֲכֻ֖לִי בְּשַׂ֥ר שַׂגִּֽיא ׃ Lematy: וַאֲר֣וּ (c/718; AC/Tm); חֵיוָה֩ (2423; ANcfsa); אָחֳרִ֨י (317; AAafsa); תִנְיָנָ֜ה (8578; AAofsa); דָּמְיָ֣ה (1821; AVqrfsa); לְדֹ֗ב (l/1678; AR/Ncmsa); וְלִשְׂטַר (c/l/7859; AC/R/Ncmsa); חַד֙ (2298; AAcmsa); הֳקִמַ֔ת (6966; AVHp3fs); וּתְלָ֥ת (c/8532; AC/Acbsa); עִלְעִ֛ין (5967; ANcfpa); בְּפֻמַּ֖הּ (b/6433; AR/Ncmsc/Sp3fs); בֵּ֣ין (997; AR); [ketiw: שניה] (8128; ANcfpd/Td); שִׁנַּ֑הּ (8128; ANcfsc/Sp3fs); וְכֵן֙ (c/3652; AC/D); אָמְרִ֣ין (560; AVqrmpa); לַ֔הּ (l; AR/Sp3fs); ק֥וּמִֽי (6966; AVqv2fs); אֲכֻ֖לִי (399; AVqv2fs); בְּשַׂ֥ר (1321; ANcmsa); שַׂגִּֽיא (7690; AAamsa)."
+    },
+    {
+      "id": "orig.DAN.7.6",
+      "verseNumber": 6,
+      "text": "בָּאתַ֨ר דְּנָ֜ה חָזֵ֣ה הֲוֵ֗ית וַאֲר֤וּ אָֽחֳרִי֙ כִּנְמַ֔ר וְלַ֨הּ גַּפִּ֥ין אַרְבַּ֛ע דִּי־ע֖וֹף עַל־[ketiw: גביה] גַּבַּ֑הּ וְאַרְבְּעָ֤ה רֵאשִׁין֙ לְחֵ֣יוְתָ֔א וְשָׁלְטָ֖ן יְהִ֥יב לַֽהּ ׃ Lematy: בָּאתַ֨ר (870; AR); דְּנָ֜ה (1836; APdxms); חָזֵ֣ה (2370; AVqrmsa); הֲוֵ֗ית (1934; AVqp1cs); וַאֲר֤וּ (c/718; AC/Tm); אָֽחֳרִי֙ (317; AAafsa); כִּנְמַ֔ר (k/5245; AR/Ncmsa); וְלַ֨הּ (c/l; AC/R/Sp3fs); גַּפִּ֥ין (1611; ANcbpa); אַרְבַּ֛ע (703; AAcbsa); דִּי (1768; ATr); ע֖וֹף (5776; ANcmsa); עַל (5922; AR); [ketiw: גביה] (1355; ANcmpd/Td); גַּבַּ֑הּ (1355; ANcmsc/Sp3fs); וְאַרְבְּעָ֤ה (c/703; AC/Acbsa); רֵאשִׁין֙ (7217; ANcmpa); לְחֵ֣יוְתָ֔א (l/2423; AR/Ncfsd/Td); וְשָׁלְטָ֖ן (c/7985; AC/Ncmsa); יְהִ֥יב (3052; AVQp3ms); לַֽהּ (l; AR/Sp3fs)."
+    },
+    {
+      "id": "orig.DAN.7.7",
+      "verseNumber": 7,
+      "text": "בָּאתַ֣ר דְּנָה֩ חָזֵ֨ה הֲוֵ֜ית בְּחֶזְוֵ֣י לֵֽילְיָ֗א וַאֲר֣וּ חֵיוָ֣ה [ketiw: רביעיה] רְֽבִיעָאָ֡ה דְּחִילָה֩ וְאֵֽימְתָנִ֨י וְתַקִּיפָ֜א יַתִּ֗ירָא וְשִׁנַּ֨יִן דִּֽי־פַרְזֶ֥ל לַהּ֙ רַבְרְבָ֔ן אָֽכְלָ֣ה וּמַדֱּקָ֔ה וּשְׁאָרָ֖א [ketiw: ברגליה] בְּרַגְלַ֣הּ רָפְסָ֑ה וְהִ֣יא מְשַׁנְּיָ֗ה מִן־כָּל־חֵֽיוָתָא֙ דִּ֣י קָֽדָמַ֔יהּ וְקַרְנַ֥יִן עֲשַׂ֖ר לַֽהּ ׃ Lematy: בָּאתַ֣ר (870; AR); דְּנָה֩ (1836; APdxms); חָזֵ֨ה (2370; AVqrmsa); הֲוֵ֜ית (1934; AVqp1cs); בְּחֶזְוֵ֣י (b/2376; AR/Ncmpc); לֵֽילְיָ֗א (3916; ANcmsd/Td); וַאֲר֣וּ (c/718; AC/Tm); חֵיוָ֣ה (2423; ANcfsa); [ketiw: רביעיה] (7244; AAofsa); רְֽבִיעָאָ֡ה (7244; AAofsa); דְּחִילָה֩ (1763; AVQsfsa); וְאֵֽימְתָנִ֨י (c/574; AC/Aafsa); וְתַקִּיפָ֜א (c/8624; AC/Aafsa); יַתִּ֗ירָא (3493; AAafsa); וְשִׁנַּ֨יִן (c/8128; AC/Ncfda); דִּֽי (1768; ATr); פַרְזֶ֥ל (6523; ANcmsa); לַהּ֙ (l; AR/Sp3fs); רַבְרְבָ֔ן (7260; AAafpa); אָֽכְלָ֣ה (399; AVqrfsa); וּמַדֱּקָ֔ה (c/1855; AC/Varfsa); וּשְׁאָרָ֖א (c/7606; AC/Ncmsd/Td); [ketiw: ברגליה] (b/7271; AR/Ncfpd/Td); בְּרַגְלַ֣הּ (b/7271; AR/Ncfsc/Sp3fs); רָפְסָ֑ה (7512; AVqrfsa); וְהִ֣יא (c/1932; AC/Pp3fs); מְשַׁנְּיָ֗ה (8133; AVpsfsa); מִן (4481; AR); כָּל (3606; ANcmsc); חֵֽיוָתָא֙ (2423; ANcfsd/Td); דִּ֣י (1768; ATr); קָֽדָמַ֔יהּ (6925; ANcfsd/Td); וְקַרְנַ֥יִן (c/7162; AC/Ncfda); עֲשַׂ֖ר (6236; AAcbsa); לַֽהּ (l; AR/Sp3fs)."
+    },
+    {
+      "id": "orig.DAN.7.8",
+      "verseNumber": 8,
+      "text": "מִשְׂתַּכַּ֨ל הֲוֵ֜ית בְּקַרְנַיָּ֗א וַ֠אֲלוּ קֶ֣רֶן אָחֳרִ֤י זְעֵירָה֙ סִלְקָ֣ת [ketiw: ביניהון] בֵּֽינֵיהֵ֔ן וּתְלָ֗ת מִן־קַרְנַיָּא֙ קַדְמָ֣יָתָ֔א [ketiw: אתעקרו] אֶתְעֲקַ֖רָה מִן־[ketiw: קדמיה] קֳדָמַ֑הּ וַאֲל֨וּ עַיְנִ֜ין כְּעַיְנֵ֤י אֲנָשָׁא֙ בְּקַרְנָא־דָ֔א וּפֻ֖ם מְמַלִּ֥ל רַבְרְבָֽן ׃ Lematy: מִשְׂתַּכַּ֨ל (7920; AVMrmsa); הֲוֵ֜ית (1934; AVqp1cs); בְּקַרְנַיָּ֗א (b/7162; AR/Ncfpd/Td); וַ֠אֲלוּ (c/431; AC/Tm); קֶ֣רֶן (7162; ANcfsa); אָחֳרִ֤י (317; AAafsa); זְעֵירָה֙ (2192; AAafsa); סִלְקָ֣ת (5559; AVqp3fs); [ketiw: ביניהון] (997; AR/Sp3mp); בֵּֽינֵיהֵ֔ן (997; AR/Sp3fp); וּתְלָ֗ת (c/8532; AC/Acbsa); מִן (4481; AR); קַרְנַיָּא֙ (7162; ANcfpd/Td); קַדְמָ֣יָתָ֔א (6933; AAafpd/Td); [ketiw: אתעקרו] (6132; AVip3mp); אֶתְעֲקַ֖רָה (6132; AVip3mp); מִן (4481; AR); [ketiw: קדמיה] (6925; AAamsd/Td); קֳדָמַ֑הּ (6925; AR/Sp3fs); וַאֲל֨וּ (c/431; AC/Tm); עַיְנִ֜ין (5870; ANcfpa); כְּעַיְנֵ֤י (k/5870; AR/Ncfpc); אֲנָשָׁא֙ (606; ANcmsd/Td); בְּקַרְנָא (b/7162; AR/Ncfsd/Td); דָ֔א (1668; APdxfs); וּפֻ֖ם (c/6433; AC/Ncmsa); מְמַלִּ֥ל (4449; AVprmsa); רַבְרְבָֽן (7260; AAafpa)."
+    },
+    {
+      "id": "orig.DAN.7.9",
+      "verseNumber": 9,
+      "text": "חָזֵ֣ה הֲוֵ֗ית עַ֣ד דִּ֤י כָרְסָוָן֙ רְמִ֔יו וְעַתִּ֥יק יוֹמִ֖ין יְתִ֑ב לְבוּשֵׁ֣הּ ׀ כִּתְלַ֣ג חִוָּ֗ר וּשְׂעַ֤ר רֵאשֵׁהּ֙ כַּעֲמַ֣ר נְקֵ֔א כָּרְסְיֵהּ֙ שְׁבִיבִ֣ין דִּי־נ֔וּר גַּלְגִּלּ֖וֹהִי נ֥וּר דָּלִֽק ׃ Lematy: חָזֵ֣ה (2370; AVqrmsa); הֲוֵ֗ית (1934; AVqp1cs); עַ֣ד (5705; AR); דִּ֤י (1768; ATr); כָרְסָוָן֙ (3764; ANcmpa); רְמִ֔יו (7412; AVQp3mp); וְעַתִּ֥יק (c/6268; AC/Aamsc); יוֹמִ֖ין (3118; ANcmpa); יְתִ֑ב (3488; AVqp3ms); לְבוּשֵׁ֣הּ (3831; ANcmsc/Sp3ms); כִּתְלַ֣ג (k/8517; AR/Ncmsa); חִוָּ֗ר (2358; AAamsa); וּשְׂעַ֤ר (c/8177; AC/Ncmsc); רֵאשֵׁהּ֙ (7217; ANcmsc/Sp3ms); כַּעֲמַ֣ר (k/6015; AR/Ncmsa); נְקֵ֔א (5343; AAamsa); כָּרְסְיֵהּ֙ (3764; ANcmsc/Sp3ms); שְׁבִיבִ֣ין (7631; ANcmpa); דִּי (1768; ATr); נ֔וּר (5135; ANcbsa); גַּלְגִּלּ֖וֹהִי (1535; ANcmpc/Sp3ms); נ֥וּר (5135; ANcbsa); דָּלִֽק (1815; AVqrmsa)."
+    },
+    {
+      "id": "orig.DAN.7.10",
+      "verseNumber": 10,
+      "text": "נְהַ֣ר דִּי־נ֗וּר נָגֵ֤ד וְנָפֵק֙ מִן־קֳדָמ֔וֹהִי אֶ֤לֶף [ketiw: אלפים] אַלְפִין֙ יְשַׁמְּשׁוּנֵּ֔הּ וְרִבּ֥וֹ [ketiw: רבון] רִבְבָ֖ן קָֽדָמ֣וֹהִי יְקוּמ֑וּן דִּינָ֥א יְתִ֖ב וְסִפְרִ֥ין פְּתִֽיחוּ ׃ Lematy: נְהַ֣ר (5103; ANcmsa); דִּי (1768; ATr); נ֗וּר (5135; ANcbsa); נָגֵ֤ד (5047; AVqrmsa); וְנָפֵק֙ (c/5312; AC/Vqrmsa); מִן (4481; AR); קֳדָמ֔וֹהִי (6925; AR/Sp3ms); אֶ֤לֶף (506; AAcmsc); [ketiw: אלפים] (506; AAcmpa); אַלְפִין֙ (506; AAcmpa); יְשַׁמְּשׁוּנֵּ֔הּ (8120; AVpi3mp/Sp3ms); וְרִבּ֥וֹ (c/7240; AC/Acfsc); [ketiw: רבון] (7240; AAcfpa); רִבְבָ֖ן (7240; AAcfpa); קָֽדָמ֣וֹהִי (6925; AR/Sp3ms); יְקוּמ֑וּן (6966; AVqi3mp); דִּינָ֥א (1780; ANcmsd/Td); יְתִ֖ב (3488; AVqp3ms); וְסִפְרִ֥ין (c/5609; AC/Ncmpa); פְּתִֽיחוּ (6606; AVQp3mp)."
+    },
+    {
+      "id": "orig.DAN.7.11",
+      "verseNumber": 11,
+      "text": "חָזֵ֣ה הֲוֵ֔ית בֵּאדַ֗יִן מִן־קָל֙ מִלַּיָּ֣א רַבְרְבָתָ֔א דִּ֥י קַרְנָ֖א מְמַלֱּלָ֑ה חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּ֨י קְטִילַ֤ת חֵֽיוְתָא֙ וְהוּבַ֣ד גִּשְׁמַ֔הּ וִיהִיבַ֖ת לִיקֵדַ֥ת אֶשָּֽׁא ׃ Lematy: חָזֵ֣ה (2370; AVqrmsa); הֲוֵ֔ית (1934; AVqp1cs); בֵּאדַ֗יִן (b/116; AR/D); מִן (4481; AR); קָל֙ (7032; ANcmsc); מִלַּיָּ֣א (4406; ANcfpd/Td); רַבְרְבָתָ֔א (7260; AAafpd/Td); דִּ֥י (1768; ATr); קַרְנָ֖א (7162; ANcfsd/Td); מְמַלֱּלָ֑ה (4449; AVprfsa); חָזֵ֣ה (2370; AVqrmsa); הֲוֵ֡ית (1934; AVqp1cs); עַד֩ (5705; AR); דִּ֨י (1768; ATr); קְטִילַ֤ת (6992; AVQp3fs); חֵֽיוְתָא֙ (2423; ANcfsd/Td); וְהוּבַ֣ד (c/7; AC/VHp3ms); גִּשְׁמַ֔הּ (1655; ANcmsc/Sp3fs); וִיהִיבַ֖ת (c/3052; AC/VQp3fs); לִיקֵדַ֥ת (l/3346; AR/Ncfsc); אֶשָּֽׁא (785; ANcfsa)."
+    },
+    {
+      "id": "orig.DAN.7.12",
+      "verseNumber": 12,
+      "text": "וּשְׁאָר֙ חֵֽיוָתָ֔א הֶעְדִּ֖יו שָׁלְטָנְה֑וֹן וְאַרְכָ֧ה בְחַיִּ֛ין יְהִ֥יבַת לְה֖וֹן עַד־זְמַ֥ן וְעִדָּֽן ׃ Lematy: וּשְׁאָר֙ (c/7606; AC/Ncmsc); חֵֽיוָתָ֔א (2423; ANcfpd/Td); הֶעְדִּ֖יו (5709; AVhp3mp); שָׁלְטָנְה֑וֹן (7985; ANcmsc/Sp3mp); וְאַרְכָ֧ה (c/754; AC/Ncfsa); בְחַיִּ֛ין (b/2417; AR/Ncmpa); יְהִ֥יבַת (3052; AVQp3fs); לְה֖וֹן (l; AR/Sp3mp); עַד (5705; AR); זְמַ֥ן (2166; ANcmsa); וְעִדָּֽן (c/5732; AC/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.7.13",
+      "verseNumber": 13,
+      "text": "חָזֵ֤ה הֲוֵית֙ בְּחֶזְוֵ֣י לֵֽילְיָ֔א וַאֲרוּ֙ עִם־עֲנָנֵ֣י שְׁמַיָּ֔א כְּבַ֥ר אֱנָ֖שׁ אָתֵ֣ה הֲוָ֑ה וְעַד־עַתִּ֤יק יֽוֹמַיָּא֙ מְטָ֔ה וּקְדָמ֖וֹהִי הַקְרְבֽוּהִי ׃ Lematy: חָזֵ֤ה (2370; AVqrmsa); הֲוֵית֙ (1934; AVqp1cs); בְּחֶזְוֵ֣י (b/2376; AR/Ncmpc); לֵֽילְיָ֔א (3916; ANcmsd/Td); וַאֲרוּ֙ (c/718; AC/Tm); עִם (5974; AR); עֲנָנֵ֣י (6050; ANcmpc); שְׁמַיָּ֔א (8065; ANcmpd/Td); כְּבַ֥ר (k/1247; AR/Ncmsc); אֱנָ֖שׁ (606; ANcmsa); אָתֵ֣ה (858; AVqrmsa); הֲוָ֑ה (1934; AVqp3ms); וְעַד (c/5705; AC/R); עַתִּ֤יק (6268; AAamsc); יֽוֹמַיָּא֙ (3118; ANcmpd/Td); מְטָ֔ה (4291; AVqp3ms); וּקְדָמ֖וֹהִי (c/6925; AC/R/Sp3ms); הַקְרְבֽוּהִי (7127; AVhp3mp/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.7.14",
+      "verseNumber": 14,
+      "text": "וְלֵ֨הּ יְהִ֤יב שָׁלְטָן֙ וִיקָ֣ר וּמַלְכ֔וּ וְכֹ֣ל עַֽמְמַיָּ֗א אֻמַיָּ֛א וְלִשָּׁנַיָּ֖א לֵ֣הּ יִפְלְח֑וּן שָׁלְטָנֵ֞הּ שָׁלְטָ֤ן עָלַם֙ דִּֽי־לָ֣א יֶעְדֵּ֔ה וּמַלְכוּתֵ֖הּ דִּי־לָ֥א תִתְחַבַּֽל ׃ פ Lematy: וְלֵ֨הּ (c/l; AC/R/Sp3ms); יְהִ֤יב (3052; AVQp3ms); שָׁלְטָן֙ (7985; ANcmsa); וִיקָ֣ר (c/3367; AC/Ncmsa); וּמַלְכ֔וּ (c/4437; AC/Ncfsa); וְכֹ֣ל (c/3606; AC/Ncmsc); עַֽמְמַיָּ֗א (5972; ANcmpd/Td); אֻמַיָּ֛א (524; ANcfpd/Td); וְלִשָּׁנַיָּ֖א (c/3961; AC/Ncmpd/Td); לֵ֣הּ (l; AR/Sp3ms); יִפְלְח֑וּן (6399; AVqi3mp); שָׁלְטָנֵ֞הּ (7985; ANcmsc/Sp3ms); שָׁלְטָ֤ן (7985; ANcmsc); עָלַם֙ (5957; ANcmsa); דִּֽי (1768; ATr); לָ֣א (3809; ATn); יֶעְדֵּ֔ה (5709; AVqi3ms); וּמַלְכוּתֵ֖הּ (c/4437; AC/Ncfsc/Sp3ms); דִּי (1768; ATr); לָ֥א (3809; ATn); תִתְחַבַּֽל (2255; AVMi3fs)."
+    },
+    {
+      "id": "orig.DAN.7.15",
+      "verseNumber": 15,
+      "text": "אֶתְכְּרִיַּ֥ת רוּחִ֛י אֲנָ֥ה דָנִיֵּ֖אל בְּג֣וֹא נִדְנֶ֑ה וְחֶזְוֵ֥י רֵאשִׁ֖י יְבַהֲלֻנַּֽנִי ׃ Lematy: אֶתְכְּרִיַּ֥ת (3735; AVip3fs); רוּחִ֛י (7308; ANcfsc/Sp1cs); אֲנָ֥ה (576 b; APp1cs); דָנִיֵּ֖אל (1841; ANp); בְּג֣וֹא (b/1459; AR/Ncmsc); נִדְנֶ֑ה (5085; ANcmsa); וְחֶזְוֵ֥י (c/2376; AC/Ncmpc); רֵאשִׁ֖י (7217; ANcmsc/Sp1cs); יְבַהֲלֻנַּֽנִי (927; AVpi3mp/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.7.16",
+      "verseNumber": 16,
+      "text": "קִרְבֵ֗ת עַל־חַד֙ מִן־קָ֣אֲמַיָּ֔א וְיַצִּיבָ֥א אֶבְעֵֽא־מִנֵּ֖הּ עַֽל־כָּל־דְּנָ֑ה וַאֲמַר־לִ֕י וּפְשַׁ֥ר מִלַּיָּ֖א יְהוֹדְעִנַּֽנִי ׃ Lematy: קִרְבֵ֗ת (7127; AVqp1cs); עַל (5922; AR); חַד֙ (2298; AAomsa); מִן (4481; AR); קָ֣אֲמַיָּ֔א (6966; AVqrmpd/Td); וְיַצִּיבָ֥א (c/3330; AC/Aafsa); אֶבְעֵֽא (1156; AVqi1cs); מִנֵּ֖הּ (4481; AR/Sp3ms); עַֽל (5922; AR); כָּל (3606; ANcmsc); דְּנָ֑ה (1836; APdxms); וַאֲמַר (c/560; AC/Vqp3ms); לִ֕י (l; AR/Sp1cs); וּפְשַׁ֥ר (c/6591; AC/Ncmsc); מִלַּיָּ֖א (4406; ANcfpd/Td); יְהוֹדְעִנַּֽנִי (3046; AVhi3ms/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.7.17",
+      "verseNumber": 17,
+      "text": "אִלֵּין֙ חֵיוָתָ֣א רַבְרְבָתָ֔א דִּ֥י אִנִּ֖ין אַרְבַּ֑ע אַרְבְּעָ֥ה מַלְכִ֖ין יְקוּמ֥וּן מִן־אַרְעָֽא ׃ Lematy: אִלֵּין֙ (459; APdxbp); חֵיוָתָ֣א (2423; ANcfpd/Td); רַבְרְבָתָ֔א (7260; AAafpd/Td); דִּ֥י (1768; ATr); אִנִּ֖ין (581 b; APp3fp); אַרְבַּ֑ע (703; AAcbsa); אַרְבְּעָ֥ה (703; AAabsa); מַלְכִ֖ין (4430; ANcmpa); יְקוּמ֥וּן (6966; AVqi3mp); מִן (4481; AR); אַרְעָֽא (772; ANcfsd/Td)."
+    },
+    {
+      "id": "orig.DAN.7.18",
+      "verseNumber": 18,
+      "text": "וִֽיקַבְּלוּן֙ מַלְכוּתָ֔א קַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְיַחְסְנ֤וּן מַלְכוּתָא֙ עַֽד־עָ֣לְמָ֔א וְעַ֖ד עָלַ֥ם עָלְמַיָּֽא ׃ Lematy: וִֽיקַבְּלוּן֙ (c/6902; AC/Vpi3mp); מַלְכוּתָ֔א (4437; ANcfsd/Td); קַדִּישֵׁ֖י (6922; AAampc); עֶלְיוֹנִ֑ין (5946; AAampa); וְיַחְסְנ֤וּן (c/2631; AC/Vai3mp); מַלְכוּתָא֙ (4437; ANcfsd/Td); עַֽד (5705; AR); עָ֣לְמָ֔א (5957; ANcmsd/Td); וְעַ֖ד (c/5705; AC/R); עָלַ֥ם (5957; ANcmsc); עָלְמַיָּֽא (5957; ANcmpd/Td)."
+    },
+    {
+      "id": "orig.DAN.7.19",
+      "verseNumber": 19,
+      "text": "אֱדַ֗יִן צְבִית֙ לְיַצָּבָ֔א עַל־חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א דִּֽי־הֲוָ֥ת שָֽׁנְיָ֖ה מִן־[ketiw: כלהון] כָּלְּהֵ֑ין דְּחִילָ֣ה יַתִּ֗ירָה [ketiw: שניה] שִׁנַּ֤הּ דִּֽי־פַרְזֶל֙ וְטִפְרַ֣יהּ דִּֽי־נְחָ֔שׁ אָֽכְלָ֣ה מַדֲּקָ֔ה וּשְׁאָרָ֖א בְּרַגְלַ֥יהּ רָֽפְסָֽה ׃ Lematy: אֱדַ֗יִן (116; AD); צְבִית֙ (6634; AVqp1cs); לְיַצָּבָ֔א (l/3321; AR/Vpc); עַל (5922; AR); חֵֽיוְתָא֙ (2423; ANcfsd/Td); רְבִיעָ֣יְתָ֔א (7244; AAofsd/Td); דִּֽי (1768; ATr); הֲוָ֥ת (1934; AVqp3fs); שָֽׁנְיָ֖ה (8133; AVqrfsa); מִן (4481; AR); [ketiw: כלהון] (3605; ANcmsc/Sp3mp); כָּלְּהֵ֑ין (3605; ANcmsc/Sp3fs); דְּחִילָ֣ה (1763; AVQsfsa); יַתִּ֗ירָה (3493; AAafsa); [ketiw: שניה] (8128; ANcfdc/Sp3fs); שִׁנַּ֤הּ (8128; ANcfsc/Sp3fs); דִּֽי (1768; ATr); פַרְזֶל֙ (6523; ANcmsa); וְטִפְרַ֣יהּ (c/2953; AC/Ncfpc/Sp3fs); דִּֽי (1768; ATr); נְחָ֔שׁ (5174; ANcmsa); אָֽכְלָ֣ה (399; AVqrfsa); מַדֲּקָ֔ה (1855; AVarfsa); וּשְׁאָרָ֖א (c/7606; AC/Ncmsd/Td); בְּרַגְלַ֥יהּ (b/7271; AR/Ncfpc/Sp3fs); רָֽפְסָֽה (7512; AVqrfsa)."
+    },
+    {
+      "id": "orig.DAN.7.20",
+      "verseNumber": 20,
+      "text": "וְעַל־קַרְנַיָּ֤א עֲשַׂר֙ דִּ֣י בְרֵאשַׁ֔הּ וְאָחֳרִי֙ דִּ֣י סִלְקַ֔ת [ketiw: ונפלו] וּנְפַ֥לָה מִן־[ketiw: קדמיה] קֳדָמַ֖הּ תְּלָ֑ת וְקַרְנָ֨א דִכֵּ֜ן וְעַיְנִ֣ין לַ֗הּ וְפֻם֙ מְמַלִּ֣ל רַבְרְבָ֔ן וְחֶזְוַ֖הּ רַ֥ב מִן־חַבְרָתַֽהּ ׃ Lematy: וְעַל (c/5922; AC/R); קַרְנַיָּ֤א (7162; ANcfpd/Td); עֲשַׂר֙ (6236; AAcbsa); דִּ֣י (1768; ATr); בְרֵאשַׁ֔הּ (b/7217; AR/Ncmsc/Sp3fs); וְאָחֳרִי֙ (c/317; AC/Aafsa); דִּ֣י (1768; ATr); סִלְקַ֔ת (5559; AVqp3fs); [ketiw: ונפלו] (c/5308; AC/Vqp3mp); וּנְפַ֥לָה (c/5308; AC/Vqp3fp); מִן (4481; AR); [ketiw: קדמיה] (6925; AR/Sp3fs); קֳדָמַ֖הּ (6925; AR/Sp3fs); תְּלָ֑ת (8532; AAcbsa); וְקַרְנָ֨א (c/7162; AC/Ncfsd/Td); דִכֵּ֜ן (1797; APdxcs); וְעַיְנִ֣ין (c/5870; AC/Ncfpa); לַ֗הּ (l; AR/Sp3fs); וְפֻם֙ (c/6433; AC/Ncmsa); מְמַלִּ֣ל (4449; AVprmsa); רַבְרְבָ֔ן (7260; AAafpa); וְחֶזְוַ֖הּ (c/2376; AC/Ncmsc/Sp3fs); רַ֥ב (7229; AAamsa); מִן (4481; AR); חַבְרָתַֽהּ (2273; ANcfpc/Sp3fs)."
+    },
+    {
+      "id": "orig.DAN.7.21",
+      "verseNumber": 21,
+      "text": "חָזֵ֣ה הֲוֵ֔ית וְקַרְנָ֣א דִכֵּ֔ן עָבְדָ֥ה קְרָ֖ב עִם־קַדִּישִׁ֑ין וְיָכְלָ֖ה לְהֽוֹן ׃ Lematy: חָזֵ֣ה (2370; AVqrmsa); הֲוֵ֔ית (1934; AVqp1cs); וְקַרְנָ֣א (c/7162; AC/Ncfsd/Td); דִכֵּ֔ן (1797; APdxcs); עָבְדָ֥ה (5648; AVqrfsa); קְרָ֖ב (7129; ANcmsa); עִם (5974; AR); קַדִּישִׁ֑ין (6922; AAampa); וְיָכְלָ֖ה (c/3202; AC/Vqrfsa); לְהֽוֹן (l; AR/Sp3mp)."
+    },
+    {
+      "id": "orig.DAN.7.22",
+      "verseNumber": 22,
+      "text": "עַ֣ד דִּֽי־אֲתָ֗ה עַתִּיק֙ יֽוֹמַיָּ֔א וְדִינָ֣א יְהִ֔ב לְקַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְזִמְנָ֣א מְטָ֔ה וּמַלְכוּתָ֖א הֶחֱסִ֥נוּ קַדִּישִֽׁין ׃ Lematy: עַ֣ד (5705; AR); דִּֽי (1768; ATr); אֲתָ֗ה (858; AVqp3ms); עַתִּיק֙ (6268; ANp); יֽוֹמַיָּ֔א (3118; ANp/Td); וְדִינָ֣א (c/1780; AC/Ncmsd/Td); יְהִ֔ב (3052; AVQp3ms); לְקַדִּישֵׁ֖י (l/6922; AR/Aampc); עֶלְיוֹנִ֑ין (5946; AAamsa); וְזִמְנָ֣א (c/2166; AC/Ncmsd/Td); מְטָ֔ה (4291; AVqp3ms); וּמַלְכוּתָ֖א (c/4437; AC/Ncfsd/Td); הֶחֱסִ֥נוּ (2631; AVhp3mp); קַדִּישִֽׁין (6922; AAampa)."
+    },
+    {
+      "id": "orig.DAN.7.23",
+      "verseNumber": 23,
+      "text": "כֵּן֮ אֲמַר֒ חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א מַלְכ֤וּ [ketiw: רביעיא] רְבִיעָאָה֙ תֶּהֱוֵ֣א בְאַרְעָ֔א דִּ֥י תִשְׁנֵ֖א מִן־כָּל־מַלְכְוָתָ֑א וְתֵאכֻל֙ כָּל־אַרְעָ֔א וּתְדוּשִׁנַּ֖הּ וְתַדְּקִנַּֽהּ ׃ Lematy: כֵּן֮ (3652; AAampa); אֲמַר֒ (560; AVqp3ms); חֵֽיוְתָא֙ (2423; ANcfsd/Td); רְבִיעָ֣יְתָ֔א (7244; AAofsd/Td); מַלְכ֤וּ (4437; ANcfsa); [ketiw: רביעיא] (7244; AAomsd/Td); רְבִיעָאָה֙ (7244; AAofsd/Td); תֶּהֱוֵ֣א (1934; AVqi3fs); בְאַרְעָ֔א (b/772; AR/Ncfsd/Td); דִּ֥י (1768; ATr); תִשְׁנֵ֖א (8133; AVqi3fs); מִן (4481; AR); כָּל (3606; AVqi3fs); מַלְכְוָתָ֑א (4437; ANcfpd/Td); וְתֵאכֻל֙ (c/399; AC/Vqi3fs); כָּל (3606; ANcmsc); אַרְעָ֔א (772; ANcfsd/Td); וּתְדוּשִׁנַּ֖הּ (c/1759; AC/Vqi3fs/Sp3fs); וְתַדְּקִנַּֽהּ (c/1855; AC/Vai3fs/Sp3fs)."
+    },
+    {
+      "id": "orig.DAN.7.24",
+      "verseNumber": 24,
+      "text": "וְקַרְנַיָּ֣א עֲשַׂ֔ר מִנַּהּ֙ מַלְכוּתָ֔ה עַשְׂרָ֥ה מַלְכִ֖ין יְקֻמ֑וּן וְאָחֳרָ֞ן יְק֣וּם אַחֲרֵיה֗וֹן וְה֤וּא יִשְׁנֵא֙ מִן־קַדְמָיֵ֔א וּתְלָתָ֥ה מַלְכִ֖ין יְהַשְׁפִּֽל ׃ Lematy: וְקַרְנַיָּ֣א (c/7162; AC/Ncfpd/Td); עֲשַׂ֔ר (6236; AAcbsa); מִנַּהּ֙ (4481; AR/Sp3fs); מַלְכוּתָ֔ה (4437; ANcfsd/Td); עַשְׂרָ֥ה (6236; AAcbsa); מַלְכִ֖ין (4430; ANcmpa); יְקֻמ֑וּן (6966; AVqi3mp); וְאָחֳרָ֞ן (c/321; AC/Aamsa); יְק֣וּם (6966; AVqi3ms); אַחֲרֵיה֗וֹן (311; AR/Sp3mp); וְה֤וּא (c/1932; AC/Pp3ms); יִשְׁנֵא֙ (8133; AVqi3ms); מִן (4481; AR); קַדְמָיֵ֔א (6933; AAampd/Td); וּתְלָתָ֥ה (c/8532; AC/Acbsa); מַלְכִ֖ין (4430; ANcmpa); יְהַשְׁפִּֽל (8214; AVhi3ms)."
+    },
+    {
+      "id": "orig.DAN.7.25",
+      "verseNumber": 25,
+      "text": "וּמִלִּ֗ין לְצַ֤ד [ketiw: עליא] עִלָּאָה֙ יְמַלִּ֔ל וּלְקַדִּישֵׁ֥י עֶלְיוֹנִ֖ין יְבַלֵּ֑א וְיִסְבַּ֗ר לְהַשְׁנָיָה֙ זִמְנִ֣ין וְדָ֔ת וְיִתְיַהֲב֣וּן בִּידֵ֔הּ עַד־עִדָּ֥ן וְעִדָּנִ֖ין וּפְלַ֥ג עִדָּֽן ׃ Lematy: וּמִלִּ֗ין (c/4406; AC/Ncfpa); לְצַ֤ד (l/6655; AR/Ncmsc); [ketiw: עליא] (5943; AAamsd/Td); עִלָּאָה֙ (5943; AAamsd/Td); יְמַלִּ֔ל (4449; AVpi3ms); וּלְקַדִּישֵׁ֥י (c/l/6922; AC/R/Aampc); עֶלְיוֹנִ֖ין (5946; AAampa); יְבַלֵּ֑א (1080; AVpi3ms); וְיִסְבַּ֗ר (c/5452; AC/Vqi3ms); לְהַשְׁנָיָה֙ (l/8133; AR/Vhc); זִמְנִ֣ין (2166; ANcmpa); וְדָ֔ת (c/1882; AC/Ncfsa); וְיִתְיַהֲב֣וּן (c/3052; AC/Vui3mp); בִּידֵ֔הּ (b/3028; AR/Ncfsc/Sp3ms); עַד (5705; AR); עִדָּ֥ן (5732; ANcmsa); וְעִדָּנִ֖ין (c/5732; AC/Ncmpa); וּפְלַ֥ג (c/6387; AC/Ncmsc); עִדָּֽן (5732; ANcmsa)."
+    },
+    {
+      "id": "orig.DAN.7.26",
+      "verseNumber": 26,
+      "text": "וְדִינָ֖א יִתִּ֑ב וְשָׁלְטָנֵ֣הּ יְהַעְדּ֔וֹן לְהַשְׁמָדָ֥ה וּלְהוֹבָדָ֖ה עַד־סוֹפָֽא ׃ Lematy: וְדִינָ֖א (c/1780; AC/Ncmsd/Td); יִתִּ֑ב (3488; AVqi3ms); וְשָׁלְטָנֵ֣הּ (c/7985; AC/Ncmsc/Sp3ms); יְהַעְדּ֔וֹן (5709; AVhi3mp); לְהַשְׁמָדָ֥ה (l/8046; AR/Vhc); וּלְהוֹבָדָ֖ה (c/l/7; AC/R/Vhc); עַד (5705; AR); סוֹפָֽא (5491; ANcmsd/Td)."
+    },
+    {
+      "id": "orig.DAN.7.27",
+      "verseNumber": 27,
+      "text": "וּמַלְכוּתָ֨ה וְשָׁלְטָנָ֜א וּרְבוּתָ֗א דִּ֚י מַלְכְוָת֙ תְּח֣וֹת כָּל־שְׁמַיָּ֔א יְהִיבַ֕ת לְעַ֖ם קַדִּישֵׁ֣י עֶלְיוֹנִ֑ין מַלְכוּתֵהּ֙ מַלְכ֣וּת עָלַ֔ם וְכֹל֙ שָׁלְטָ֣נַיָּ֔א לֵ֥הּ יִפְלְח֖וּן וְיִֽשְׁתַּמְּעֽוּן ׃ Lematy: וּמַלְכוּתָ֨ה (c/4437; AC/Ncfsd/Td); וְשָׁלְטָנָ֜א (c/7985; AC/Ncmsd/Td); וּרְבוּתָ֗א (c/7238; AC/Ncfsd/Td); דִּ֚י (1768; ATr); מַלְכְוָת֙ (4437; ANcfpc); תְּח֣וֹת (8460; AR); כָּל (3606; ANcmsc); שְׁמַיָּ֔א (8065; ANcmpd/Td); יְהִיבַ֕ת (3052; AVQp3fs); לְעַ֖ם (l/5972; AR/Ncmsc); קַדִּישֵׁ֣י (6922; AAampc); עֶלְיוֹנִ֑ין (5946; AAampa); מַלְכוּתֵהּ֙ (4437; ANcfsc/Sp3ms); מַלְכ֣וּת (4437; ANcfsc); עָלַ֔ם (5957; ANcmsa); וְכֹל֙ (c/3606; AC/Ncmsc); שָׁלְטָ֣נַיָּ֔א (7985; ANcmpd/Td); לֵ֥הּ (l; AR/Sp3ms); יִפְלְח֖וּן (6399; AVqi3mp); וְיִֽשְׁתַּמְּעֽוּן (c/8086; AC/VMi3mp)."
+    },
+    {
+      "id": "orig.DAN.7.28",
+      "verseNumber": 28,
+      "text": "עַד־כָּ֖ה סוֹפָ֣א דִֽי־מִלְּתָ֑א אֲנָ֨ה דָֽנִיֵּ֜אל שַׂגִּ֣יא ׀ רַעְיוֹנַ֣י יְבַהֲלֻנַּ֗נִי וְזִיוַי֙ יִשְׁתַּנּ֣וֹן עֲלַ֔י וּמִלְּתָ֖א בְּלִבִּ֥י נִטְרֵֽת ׃ פ Lematy: עַד (5705; AR); כָּ֖ה (3542; AD); סוֹפָ֣א (5491; ANcmsd/Td); דִֽי (1768; ATr); מִלְּתָ֑א (4406; ANcfsd/Td); אֲנָ֨ה (576 b; APp1cs); דָֽנִיֵּ֜אל (1841; ANp); שַׂגִּ֣יא (7690; AAamsa); רַעְיוֹנַ֣י (7476; ANcmpc/Sp1cs); יְבַהֲלֻנַּ֗נִי (927; AVpi3mp/Sp1cs); וְזִיוַי֙ (c/2122; AC/Ncmpc/Sp1cs); יִשְׁתַּנּ֣וֹן (8133; AVMi3mp); עֲלַ֔י (5922; AR/Sp1cs); וּמִלְּתָ֖א (c/4406; AC/Ncfsd/Td); בְּלִבִּ֥י (b/3821; AR/Ncmsc/Sp1cs); נִטְרֵֽת (5202; AVqp1cs)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.DAN.7",
+      "title": "Warstwa Głębia",
+      "text": "- בִּשְׁנַ֣ת חֲדָ֗ה לְבֵלְאשַׁצַּר֙ מֶ֣לֶךְ בָּבֶ֔ל דָּנִיֵּאל֙ חֵ֣לֶם חֲזָ֔ה וְחֶזְוֵ֥י רֵאשֵׁ֖הּ עַֽל־מִשְׁכְּבֵ֑הּ בֵּאדַ֨יִן֙ חֶלְמָ֣א כְתַ֔ב רֵ֥אשׁ מִלִּ֖ין אֲמַֽר ׃ (werset pierwszy) oddano „W pierwszym roku Belszassara, króla Babilonu, Daniel widział sen i widzenia swojej głowy na swoim łożu; wtedy spisał sen, początek słów opowiedział.” — karta decyzji YELLOW poniżej.\n- עָנֵ֤ה דָנִיֵּאל֙ וְאָמַ֔ר חָזֵ֥ה הֲוֵ֛ית בְּחֶזְוִ֖י עִם־לֵֽילְיָ֑א וַאֲר֗וּ אַרְבַּע֙ רוּחֵ֣י שְׁמַיָּ֔א מְגִיחָ֖ן לְיַמָּ֥א רַבָּֽא ׃ (werset drugi) oddano „Daniel odpowiedział i rzekł: Patrzyłem w moim widzeniu nocą, a oto cztery wiatry nieba wzburzały wielkie morze.” — karta decyzji YELLOW poniżej.\n- וְאַרְבַּ֤ע חֵיוָן֙ רַבְרְבָ֔ן סָלְקָ֖ן מִן־יַמָּ֑א שָׁנְיָ֖ן דָּ֥א מִן־דָּֽא ׃ (werset trzeci) oddano „A cztery wielkie zwierzęta wychodziły z morza, różne jedno od drugiego.” — karta decyzji YELLOW poniżej.\n- קַדְמָיְתָ֣א כְאַרְיֵ֔ה וְגַפִּ֥ין דִּֽי־נְשַׁ֖ר לַ֑הּ חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּי־מְּרִ֨יטוּ גַפַּ֜יהּ וּנְטִ֣ילַת מִן־אַרְעָ֗א וְעַל־רַגְלַ֨יִן֙ כֶּאֱנָ֣שׁ הֳקִימַ֔ת וּלְבַ֥ב אֱנָ֖שׁ יְהִ֥יב לַֽהּ ׃ (werset czwarty) oddano „Pierwsze jak lew i miało skrzydła orła. Patrzyłem, aż wyrwano mu skrzydła, i podniesiono je z ziemi, i postawiono na nogach jak człowieka, i dano mu serce człowieka.” — karta decyzji YELLOW poniżej.\n- וַאֲר֣וּ חֵיוָה֩ אָחֳרִ֨י תִנְיָנָ֜ה דָּמְיָ֣ה לְדֹ֗ב וְלִשְׂטַר־חַד֙ הֳקִמַ֔ת וּתְלָ֥ת עִלְעִ֛ין בְּפֻמַּ֖הּ בֵּ֣ין [ketiw: שניה] שִׁנַּ֑הּ וְכֵן֙ אָמְרִ֣ין לַ֔הּ ק֥וּמִֽי אֲכֻ֖לִי בְּשַׂ֥ר שַׂגִּֽיא ׃ (werset piąty) oddano „A oto drugie zwierzę, podobne do niedźwiedzia, i postawiono je na jednym boku, a trzy żebra były w jego paszczy, między jego zębami; i tak mówili do niego: Wstań, jedz dużo mięsa.” — karta decyzji YELLOW poniżej.\n- בָּאתַ֨ר דְּנָ֜ה חָזֵ֣ה הֲוֵ֗ית וַאֲר֤וּ אָֽחֳרִי֙ כִּנְמַ֔ר וְלַ֨הּ גַּפִּ֥ין אַרְבַּ֛ע דִּי־ע֖וֹף עַל־[ketiw: גביה] גַּבַּ֑הּ וְאַרְבְּעָ֤ה רֵאשִׁין֙ לְחֵ֣יוְתָ֔א וְשָׁלְטָ֖ן יְהִ֥יב לַֽהּ ׃ (werset szósty) oddano „Potem patrzyłem, a oto inne, jak pantera, i miało cztery skrzydła ptaka na swoim grzbiecie, i cztery głowy miało to zwierzę, i dano mu panowanie.” — karta decyzji YELLOW poniżej.\n- בָּאתַ֣ר דְּנָה֩ חָזֵ֨ה הֲוֵ֜ית בְּחֶזְוֵ֣י לֵֽילְיָ֗א וַאֲר֣וּ חֵיוָ֣ה [ketiw: רביעיה] רְֽבִיעָאָ֡ה דְּחִילָה֩ וְאֵֽימְתָנִ֨י וְתַקִּיפָ֜א יַתִּ֗ירָא וְשִׁנַּ֨יִן דִּֽי־פַרְזֶ֥ל לַהּ֙ רַבְרְבָ֔ן אָֽכְלָ֣ה וּמַדֱּקָ֔ה וּשְׁאָרָ֖א [ketiw: ברגליה] בְּרַגְלַ֣הּ רָפְסָ֑ה וְהִ֣יא מְשַׁנְּיָ֗ה מִן־כָּל־חֵֽיוָתָא֙ דִּ֣י קָֽדָמַ֔יהּ וְקַרְנַ֥יִן עֲשַׂ֖ר לַֽהּ ׃ (werset siódmy) oddano „Potem patrzyłem w widzeniach nocnych, a oto czwarte zwierzę, straszne i przerażające, i nadzwyczaj mocne, i miało wielkie zęby z żelaza; pożerało i miażdżyło, a resztę deptało swoimi nogami; i było różne od wszystkich zwierząt, które były przed nim, i miało dziesięć rogów.” — karta decyzji YELLOW poniżej.\n- מִשְׂתַּכַּ֨ל הֲוֵ֜ית בְּקַרְנַיָּ֗א וַ֠אֲלוּ קֶ֣רֶן אָחֳרִ֤י זְעֵירָה֙ סִלְקָ֣ת [ketiw: ביניהון] בֵּֽינֵיהֵ֔ן וּתְלָ֗ת מִן־קַרְנַיָּא֙ קַדְמָ֣יָתָ֔א [ketiw: אתעקרו] אֶתְעֲקַ֖רָה מִן־[ketiw: קדמיה] קֳדָמַ֑הּ וַאֲל֨וּ עַיְנִ֜ין כְּעַיְנֵ֤י אֲנָשָׁא֙ בְּקַרְנָא־דָ֔א וּפֻ֖ם מְמַלִּ֥ל רַבְרְבָֽן ׃ (werset ósmy) oddano „Przyglądałem się rogom, a oto inny mały róg wyrastał między nimi, i trzy z pierwszych rogów zostały wyrwane przed nim; a oto oczy jak oczy człowieka były w tym rogu i usta mówiące wielkie rzeczy.” — karta decyzji YELLOW poniżej.\n- חָזֵ֣ה הֲוֵ֗ית עַ֣ד דִּ֤י כָרְסָוָן֙ רְמִ֔יו וְעַתִּ֥יק יוֹמִ֖ין יְתִ֑ב לְבוּשֵׁ֣הּ ׀ כִּתְלַ֣ג חִוָּ֗ר וּשְׂעַ֤ר רֵאשֵׁהּ֙ כַּעֲמַ֣ר נְקֵ֔א כָּרְסְיֵהּ֙ שְׁבִיבִ֣ין דִּי־נ֔וּר גַּלְגִּלּ֖וֹהִי נ֥וּר דָּלִֽק ׃ (werset dziewiąty) oddano „Patrzyłem, aż ustawiono trony i zasiadł Odwieczny Dni; jego szata biała jak śnieg, a włosy jego głowy jak czysta wełna; jego tron — płomienie ognia, jego koła — ogień płonący.” — karta decyzji YELLOW poniżej.\n- נְהַ֣ר דִּי־נ֗וּר נָגֵ֤ד וְנָפֵק֙ מִן־קֳדָמ֔וֹהִי אֶ֤לֶף [ketiw: אלפים] אַלְפִין֙ יְשַׁמְּשׁוּנֵּ֔הּ וְרִבּ֥וֹ [ketiw: רבון] רִבְבָ֖ן קָֽדָמ֣וֹהִי יְקוּמ֑וּן דִּינָ֥א יְתִ֖ב וְסִפְרִ֥ין פְּתִֽיחוּ ׃ (werset dziesiąty) oddano „Rzeka ognia płynęła i wychodziła sprzed niego; tysiąc tysięcy mu służyło, a dziesięć tysięcy dziesiątek tysięcy stało przed nim; sąd zasiadł i księgi otwarto.” — karta decyzji YELLOW poniżej.\n- חָזֵ֣ה הֲוֵ֔ית בֵּאדַ֗יִן מִן־קָל֙ מִלַּיָּ֣א רַבְרְבָתָ֔א דִּ֥י קַרְנָ֖א מְמַלֱּלָ֑ה חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּ֨י קְטִילַ֤ת חֵֽיוְתָא֙ וְהוּבַ֣ד גִּשְׁמַ֔הּ וִיהִיבַ֖ת לִיקֵדַ֥ת אֶשָּֽׁא ׃ (werset jedenasty) oddano „Patrzyłem wtedy z powodu głosu wielkich słów, które róg mówił; patrzyłem, aż zabito zwierzę, a jego ciało zniszczono i oddano na spalenie w ogniu.” — karta decyzji YELLOW poniżej.\n- וּשְׁאָר֙ חֵֽיוָתָ֔א הֶעְדִּ֖יו שָׁלְטָנְה֑וֹן וְאַרְכָ֧ה בְחַיִּ֛ין יְהִ֥יבַת לְה֖וֹן עַד־זְמַ֥ן וְעִדָּֽן ׃ (werset dwunasty) oddano „A pozostałym zwierzętom odebrano panowanie, lecz dano im przedłużenie życia aż do czasu i pory.” — karta decyzji YELLOW poniżej.\n- חָזֵ֤ה הֲוֵית֙ בְּחֶזְוֵ֣י לֵֽילְיָ֔א וַאֲרוּ֙ עִם־עֲנָנֵ֣י שְׁמַיָּ֔א כְּבַ֥ר אֱנָ֖שׁ אָתֵ֣ה הֲוָ֑ה וְעַד־עַתִּ֤יק יֽוֹמַיָּא֙ מְטָ֔ה וּקְדָמ֖וֹהִי הַקְרְבֽוּהִי ׃ (werset trzynasty) oddano „Patrzyłem w widzeniach nocnych, a oto z obłokami nieba przychodził ktoś jak syn człowieka, i doszedł do Odwiecznego Dni, i przyprowadzono go przed niego.” — karta decyzji YELLOW poniżej.\n- וְלֵ֨הּ יְהִ֤יב שָׁלְטָן֙ וִיקָ֣ר וּמַלְכ֔וּ וְכֹ֣ל עַֽמְמַיָּ֗א אֻמַיָּ֛א וְלִשָּׁנַיָּ֖א לֵ֣הּ יִפְלְח֑וּן שָׁלְטָנֵ֞הּ שָׁלְטָ֤ן עָלַם֙ דִּֽי־לָ֣א יֶעְדֵּ֔ה וּמַלְכוּתֵ֖הּ דִּי־לָ֥א תִתְחַבַּֽל ׃ פ (werset czternasty) oddano „I dano mu panowanie i chwałę, i królestwo, aby służyły mu wszystkie ludy, narody i języki; jego panowanie — panowaniem wiecznym, które nie przeminie, a jego królestwo — tym, które nie zostanie zniszczone.” — karta decyzji YELLOW poniżej.\n- אֶתְכְּרִיַּ֥ת רוּחִ֛י אֲנָ֥ה דָנִיֵּ֖אל בְּג֣וֹא נִדְנֶ֑ה וְחֶזְוֵ֥י רֵאשִׁ֖י יְבַהֲלֻנַּֽנִי ׃ (werset piętnasty) oddano „Mój duch, ja, Daniela, był strapiony w głębi ciała, a widzenia mojej głowy mnie przeraziły.” — karta decyzji YELLOW poniżej.\n- קִרְבֵ֗ת עַל־חַד֙ מִן־קָ֣אֲמַיָּ֔א וְיַצִּיבָ֥א אֶבְעֵֽא־מִנֵּ֖הּ עַֽל־כָּל־דְּנָ֑ה וַאֲמַר־לִ֕י וּפְשַׁ֥ר מִלַּיָּ֖א יְהוֹדְעִנַּֽנִי ׃ (werset szesnasty) oddano „Zbliżyłem się do jednego ze stojących i prosiłem go o pewność co do tego wszystkiego; i powiedział mi, i oznajmił mi wykład słów.” — karta decyzji YELLOW poniżej.\n- אִלֵּין֙ חֵיוָתָ֣א רַבְרְבָתָ֔א דִּ֥י אִנִּ֖ין אַרְבַּ֑ע אַרְבְּעָ֥ה מַלְכִ֖ין יְקוּמ֥וּן מִן־אַרְעָֽא ׃ (werset siedemnasty) oddano „Te wielkie zwierzęta, których jest cztery, to czterech królów, którzy powstaną z ziemi.” — karta decyzji YELLOW poniżej.\n- וִֽיקַבְּלוּן֙ מַלְכוּתָ֔א קַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְיַחְסְנ֤וּן מַלְכוּתָא֙ עַֽד־עָ֣לְמָ֔א וְעַ֖ד עָלַ֥ם עָלְמַיָּֽא ׃ (werset osiemnasty) oddano „Lecz święci Najwyższego otrzymają królestwo i posiądą królestwo na wieki, na wieki wieków.” — karta decyzji YELLOW poniżej.\n- אֱדַ֗יִן צְבִית֙ לְיַצָּבָ֔א עַל־חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א דִּֽי־הֲוָ֥ת שָֽׁנְיָ֖ה מִן־[ketiw: כלהון] כָּלְּהֵ֑ין דְּחִילָ֣ה יַתִּ֗ירָה [ketiw: שניה] שִׁנַּ֤הּ דִּֽי־פַרְזֶל֙ וְטִפְרַ֣יהּ דִּֽי־נְחָ֔שׁ אָֽכְלָ֣ה מַדֲּקָ֔ה וּשְׁאָרָ֖א בְּרַגְלַ֥יהּ רָֽפְסָֽה ׃ (werset dziewiętnasty) oddano „Wtedy zapragnąłem pewności co do czwartego zwierzęcia, które było różne od nich wszystkich, nadzwyczaj straszne, którego zęby były z żelaza, a pazury z miedzi; pożerało, miażdżyło, a resztę deptało swoimi nogami;” — karta decyzji YELLOW poniżej.\n- וְעַל־קַרְנַיָּ֤א עֲשַׂר֙ דִּ֣י בְרֵאשַׁ֔הּ וְאָחֳרִי֙ דִּ֣י סִלְקַ֔ת [ketiw: ונפלו] וּנְפַ֥לָה מִן־[ketiw: קדמיה] קֳדָמַ֖הּ תְּלָ֑ת וְקַרְנָ֨א דִכֵּ֜ן וְעַיְנִ֣ין לַ֗הּ וְפֻם֙ מְמַלִּ֣ל רַבְרְבָ֔ן וְחֶזְוַ֖הּ רַ֥ב מִן־חַבְרָתַֽהּ ׃ (werset dwudziesty) oddano „i co do dziesięciu rogów na jego głowie oraz innego, który wyrósł i przed którym upadły trzy; i co do tego rogu, który miał oczy i usta mówiące wielkie rzeczy, a jego wygląd był większy niż jego towarzyszy.” — karta decyzji YELLOW poniżej.\n- חָזֵ֣ה הֲוֵ֔ית וְקַרְנָ֣א דִכֵּ֔ן עָבְדָ֥ה קְרָ֖ב עִם־קַדִּישִׁ֑ין וְיָכְלָ֖ה לְהֽוֹן ׃ (werset dwudziesty pierwszy) oddano „Patrzyłem, a ten róg prowadził wojnę ze świętymi i przemagał ich,” — karta decyzji YELLOW poniżej.\n- עַ֣ד דִּֽי־אֲתָ֗ה עַתִּיק֙ יֽוֹמַיָּ֔א וְדִינָ֣א יְהִ֔ב לְקַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְזִמְנָ֣א מְטָ֔ה וּמַלְכוּתָ֖א הֶחֱסִ֥נוּ קַדִּישִֽׁין ׃ (werset dwudziesty drugi) oddano „aż przyszedł Odwieczny Dni i dano sąd świętym Najwyższego, i nadszedł czas, i święci posiedli królestwo.” — karta decyzji YELLOW poniżej.\n- כֵּן֮ אֲמַר֒ חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א מַלְכ֤וּ [ketiw: רביעיא] רְבִיעָאָה֙ תֶּהֱוֵ֣א בְאַרְעָ֔א דִּ֥י תִשְׁנֵ֖א מִן־כָּל־מַלְכְוָתָ֑א וְתֵאכֻל֙ כָּל־אַרְעָ֔א וּתְדוּשִׁנַּ֖הּ וְתַדְּקִנַּֽהּ ׃ (werset dwudziesty trzeci) oddano „Tak powiedział: Czwarte zwierzę będzie czwartym królestwem na ziemi, które będzie różne od wszystkich królestw i pożre całą ziemię, i podepcze ją, i zmiażdży.” — karta decyzji YELLOW poniżej.\n- וְקַרְנַיָּ֣א עֲשַׂ֔ר מִנַּהּ֙ מַלְכוּתָ֔ה עַשְׂרָ֥ה מַלְכִ֖ין יְקֻמ֑וּן וְאָחֳרָ֞ן יְק֣וּם אַחֲרֵיה֗וֹן וְה֤וּא יִשְׁנֵא֙ מִן־קַדְמָיֵ֔א וּתְלָתָ֥ה מַלְכִ֖ין יְהַשְׁפִּֽל ׃ (werset dwudziesty czwarty) oddano „A dziesięć rogów: z tego królestwa powstanie dziesięciu królów, a inny powstanie po nich i będzie różny od poprzednich, i poniży trzech królów.” — karta decyzji YELLOW poniżej.\n- וּמִלִּ֗ין לְצַ֤ד [ketiw: עליא] עִלָּאָה֙ יְמַלִּ֔ל וּלְקַדִּישֵׁ֥י עֶלְיוֹנִ֖ין יְבַלֵּ֑א וְיִסְבַּ֗ר לְהַשְׁנָיָה֙ זִמְנִ֣ין וְדָ֔ת וְיִתְיַהֲב֣וּן בִּידֵ֔הּ עַד־עִדָּ֥ן וְעִדָּנִ֖ין וּפְלַ֥ג עִדָּֽן ׃ (werset dwudziesty piąty) oddano „I będzie mówił słowa przeciw Najwyższemu i wyniszczał świętych Najwyższego, i zamierzy zmienić czasy i prawo; i zostaną oddani w jego rękę aż do czasu i czasów, i połowy czasu.” — karta decyzji YELLOW poniżej.\n- וְדִינָ֖א יִתִּ֑ב וְשָׁלְטָנֵ֣הּ יְהַעְדּ֔וֹן לְהַשְׁמָדָ֥ה וּלְהוֹבָדָ֖ה עַד־סוֹפָֽא ׃ (werset dwudziesty szósty) oddano „Lecz sąd zasiądzie i odbiorą mu panowanie, aby je zniszczyć i zgubić aż do końca.” — karta decyzji YELLOW poniżej.\n- וּמַלְכוּתָ֨ה וְשָׁלְטָנָ֜א וּרְבוּתָ֗א דִּ֚י מַלְכְוָת֙ תְּח֣וֹת כָּל־שְׁמַיָּ֔א יְהִיבַ֕ת לְעַ֖ם קַדִּישֵׁ֣י עֶלְיוֹנִ֑ין מַלְכוּתֵהּ֙ מַלְכ֣וּת עָלַ֔ם וְכֹל֙ שָׁלְטָ֣נַיָּ֔א לֵ֥הּ יִפְלְח֖וּן וְיִֽשְׁתַּמְּעֽוּן ׃ (werset dwudziesty siódmy) oddano „A królestwo i panowanie, i wielkość królestw pod całym niebem zostaną dane ludowi świętych Najwyższego; jego królestwo — królestwem wiecznym, a wszystkie panowania będą mu służyć i będą mu posłuszne.” — karta decyzji YELLOW poniżej.\n- עַד־כָּ֖ה סוֹפָ֣א דִֽי־מִלְּתָ֑א אֲנָ֨ה דָֽנִיֵּ֜אל שַׂגִּ֣יא ׀ רַעְיוֹנַ֣י יְבַהֲלֻנַּ֗נִי וְזִיוַי֙ יִשְׁתַּנּ֣וֹן עֲלַ֔י וּמִלְּתָ֖א בְּלִבִּ֥י נִטְרֵֽת ׃ פ (werset dwudziesty ósmy) oddano „Dotąd koniec słowa. Ja, Daniel, moje myśli bardzo mnie przeraziły i moje oblicze się zmieniło, lecz słowo zachowałem w moim sercu.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH nie występuje, a forma יְהוִה po אֲדֹנָי nie występuje. חֶסֶד nie występuje. אַשְׁרֵי nie występuje. Piętnaście miejsc ketiw/qere (werset piąty (ketiw שניה, qere שִׁנַּ֑הּ); werset szósty (ketiw גביה, qere גַּבַּ֑הּ); werset siódmy (ketiw רביעיה, qere רְֽבִיעָאָ֡ה); werset siódmy (ketiw ברגליה, qere בְּרַגְלַ֣הּ); werset ósmy (ketiw ביניהון, qere בֵּֽינֵיהֵ֔ן); werset ósmy (ketiw אתעקרו, qere אֶתְעֲקַ֖רָה); werset ósmy (ketiw קדמיה, qere קֳדָמַ֑הּ); werset dziesiąty (ketiw אלפים, qere אַלְפִין֙); werset dziesiąty (ketiw רבון, qere רִבְבָ֖ן); werset dziewiętnasty (ketiw כלהון, qere כָּלְּהֵ֑ין); werset dziewiętnasty (ketiw שניה, qere שִׁנַּ֤הּ); werset dwudziesty (ketiw ונפלו, qere וּנְפַ֥לָה); werset dwudziesty (ketiw קדמיה, qere קֳדָמַ֖הּ); werset dwudziesty trzeci (ketiw רביעיא, qere רְבִיעָאָה֙); werset dwudziesty piąty (ketiw עליא, qere עִלָּאָה֙)).\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — sen i widzenia głowy; początek słów (werset pierwszy)\nPropozycja: „Daniel widział sen i widzenia swojej głowy na swoim łożu; wtedy spisał sen, początek słów opowiedział” (rekomenduję). Alternatywa: „początek sprawy opowiedział”. Uzasadnienie: בִּשְׁנַ֣ת חֲדָ֗ה לְבֵלְאשַׁצַּר֙ מֶ֣לֶךְ בָּבֶ֔ל דָּנִיֵּאל֙ חֵ֣לֶם חֲזָ֔ה וְחֶזְוֵ֥י רֵאשֵׁ֖הּ עַֽל־מִשְׁכְּבֵ֑הּ בֵּאדַ֨יִן֙ חֶלְמָ֣א כְתַ֔ב רֵ֥אשׁ מִלִּ֖ין אֲמַֽר ׃ — רֵאשׁ מִלִּין oddano dosłownie „początek słów”, bez zamiany na „sprawę”; חֶזְוֵי רֵאשֵׁהּ jako „widzenia swojej głowy”. Status: YELLOW.\n\n### YELLOW 2 — cztery wiatry nieba; wielkie morze (wersety drugi–trzeci)\nPropozycja: „cztery wiatry nieba wzburzały wielkie morze” oraz „cztery wielkie zwierzęta wychodziły z morza, różne jedno od drugiego” (rekomenduję). Alternatywa: „cztery wiatry nieba wybuchały na wielkie morze”. Uzasadnienie: עָנֵ֤ה דָנִיֵּאל֙ וְאָמַ֔ר חָזֵ֥ה הֲוֵ֛ית בְּחֶזְוִ֖י עִם־לֵֽילְיָ֑א וַאֲר֗וּ אַרְבַּע֙ רוּחֵ֣י שְׁמַיָּ֔א מְגִיחָ֖ן לְיַמָּ֥א רַבָּֽא ׃ oraz וְאַרְבַּ֤ע חֵיוָן֙ רַבְרְבָ֔ן סָלְקָ֖ן מִן־יַמָּ֑א שָׁנְיָ֖ן דָּ֥א מִן־דָּֽא ׃ — מְגִיחָן oddano „wzburzały”, kartę oznacza wybór czasownika; liczby zapisano słownie; שָׁנְיָן דָּא מִן־דָּא jako „różne jedno od drugiego”, bez nazywania zwierząt. Status: YELLOW.\n\n### YELLOW 3 — lew ze skrzydłami orła; serce człowieka (werset czwarty)\nPropozycja: „Pierwsze jak lew i miało skrzydła orła… postawiono na nogach jak człowieka, i dano mu serce człowieka” (rekomenduję). Alternatywa: „stanęło na nogach jak człowiek”. Uzasadnienie: קַדְמָיְתָ֣א כְאַרְיֵ֔ה וְגַפִּ֥ין דִּֽי־נְשַׁ֖ר לַ֑הּ חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּי־מְּרִ֨יטוּ גַפַּ֜יהּ וּנְטִ֣ילַת מִן־אַרְעָ֗א וְעַל־רַגְלַ֨יִן֙ כֶּאֱנָ֣שׁ הֳקִימַ֔ת וּלְבַ֥ב אֱנָ֖שׁ יְהִ֥יב לַֽהּ ׃ — formy bierne מְרִיטוּ, נְטִילַת, הֳקִימַת, יְהִיב zachowano jako bierne, bez dopisywania sprawcy; לְבַב אֱנָשׁ jako „serce człowieka”. Status: YELLOW.\n\n### YELLOW 4 — niedźwiedź; trzy żebra; jedz dużo mięsa; ketiw/qere zębów (werset piąty)\nPropozycja: „drugie zwierzę, podobne do niedźwiedzia… trzy żebra były w jego paszczy, między jego zębami… Wstań, jedz dużo mięsa” (rekomenduję). Alternatywa: „postawiono je na jednym boku” zastąpić „podniosło się na jeden bok”. Uzasadnienie: וַאֲר֣וּ חֵיוָה֩ אָחֳרִ֨י תִנְיָנָ֜ה דָּמְיָ֣ה לְדֹ֗ב וְלִשְׂטַר־חַד֙ הֳקִמַ֔ת וּתְלָ֥ת עִלְעִ֛ין בְּפֻמַּ֖הּ בֵּ֣ין [ketiw: שניה] שִׁנַּ֑הּ וְכֵן֙ אָמְרִ֣ין לַ֔הּ ק֥וּמִֽי אֲכֻ֖לִי בְּשַׂ֥ר שַׂגִּֽיא ׃ — עִלְעִין jako „żebra”, liczbę zapisano słownie; Przekład idzie za qere שִׁנַּהּ „jego zębami”, ketiw ma formę liczby mnogiej z rodzajnikiem; rozkaz w rodzaju żeńskim oddano bez zmiany adresata. Status: YELLOW.\n\n### YELLOW 5 — pantera; cztery skrzydła i cztery głowy; ketiw/qere grzbietu (werset szósty)\nPropozycja: „inne, jak pantera, i miało cztery skrzydła ptaka na swoim grzbiecie, i cztery głowy… i dano mu panowanie” (rekomenduję). Alternatywa: „jak lampart”. Uzasadnienie: בָּאתַ֨ר דְּנָ֜ה חָזֵ֣ה הֲוֵ֗ית וַאֲר֤וּ אָֽחֳרִי֙ כִּנְמַ֔ר וְלַ֨הּ גַּפִּ֥ין אַרְבַּ֛ע דִּי־ע֖וֹף עַל־[ketiw: גביה] גַּבַּ֑הּ וְאַרְבְּעָ֤ה רֵאשִׁין֙ לְחֵ֣יוְתָ֔א וְשָׁלְטָ֖ן יְהִ֥יב לַֽהּ ׃ — נְמַר jako „pantera”, karta oznacza wybór nazwy zwierzęcia; Przekład idzie za qere גַּבַּהּ „swoim grzbiecie”, ketiw ma formę liczby mnogiej z rodzajnikiem; liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 6 — czwarte zwierzę; zęby z żelaza; dziesięć rogów; ketiw/qere (werset siódmy)\nPropozycja: „czwarte zwierzę, straszne i przerażające, i nadzwyczaj mocne… pożerało i miażdżyło, a resztę deptało swoimi nogami… i miało dziesięć rogów” (rekomenduję). Alternatywa: „straszne i budzące grozę”. Uzasadnienie: בָּאתַ֣ר דְּנָה֩ חָזֵ֨ה הֲוֵ֜ית בְּחֶזְוֵ֣י לֵֽילְיָ֗א וַאֲר֣וּ חֵיוָ֣ה [ketiw: רביעיה] רְֽבִיעָאָ֡ה דְּחִילָה֩ וְאֵֽימְתָנִ֨י וְתַקִּיפָ֜א יַתִּ֗ירָא וְשִׁנַּ֨יִן דִּֽי־פַרְזֶ֥ל לַהּ֙ רַבְרְבָ֔ן אָֽכְלָ֣ה וּמַדֱּקָ֔ה וּשְׁאָרָ֖א [ketiw: ברגליה] בְּרַגְלַ֣הּ רָפְסָ֑ה וְהִ֣יא מְשַׁנְּיָ֗ה מִן־כָּל־חֵֽיוָתָא֙ דִּ֣י קָֽדָמַ֔יהּ וְקַרְנַ֥יִן עֲשַׂ֖ר לַֽהּ ׃ — trzy określenia דְּחִילָה וְאֵימְתָנִי וְתַקִּיפָא יַתִּירָא zachowano; Przekład idzie za qere רְבִיעָאָה „czwarte” i בְּרַגְלַהּ „swoimi nogami”, ketiw ma inne formy; liczbę rogów zapisano słownie, bez nazywania królestwa. Status: YELLOW.\n\n### YELLOW 7 — mały róg; oczy i usta; ketiw/qere (werset ósmy)\nPropozycja: „inny mały róg wyrastał między nimi, i trzy z pierwszych rogów zostały wyrwane przed nim; a oto oczy jak oczy człowieka… i usta mówiące wielkie rzeczy” (rekomenduję). Alternatywa: „usta mówiące wielkie słowa”. Uzasadnienie: מִשְׂתַּכַּ֨ל הֲוֵ֜ית בְּקַרְנַיָּ֗א וַ֠אֲלוּ קֶ֣רֶן אָחֳרִ֤י זְעֵירָה֙ סִלְקָ֣ת [ketiw: ביניהון] בֵּֽינֵיהֵ֔ן וּתְלָ֗ת מִן־קַרְנַיָּא֙ קַדְמָ֣יָתָ֔א [ketiw: אתעקרו] אֶתְעֲקַ֖רָה מִן־[ketiw: קדמיה] קֳדָמַ֑הּ וַאֲל֨וּ עַיְנִ֜ין כְּעַיְנֵ֤י אֲנָשָׁא֙ בְּקַרְנָא־דָ֔א וּפֻ֖ם מְמַלִּ֥ל רַבְרְבָֽן ׃ — רַבְרְבָן jako „wielkie rzeczy”, bez dopisywania treści; Przekład idzie za qere בֵּינֵיהֵן „między nimi”, אֶתְעֲקַרָה „zostały wyrwane” i קֳדָמַהּ „przed nim”, ketiw ma formy męskie i inną formę przyimka. Status: YELLOW.\n\n### YELLOW 8 — trony; Odwieczny Dni; szata i włosy; tron ognia (werset dziewiąty)\nPropozycja: „aż ustawiono trony i zasiadł Odwieczny Dni; jego szata biała jak śnieg, a włosy jego głowy jak czysta wełna; jego tron — płomienie ognia, jego koła — ogień płonący” (rekomenduję). Alternatywa: „Starzec Dni”. Uzasadnienie: חָזֵ֣ה הֲוֵ֗ית עַ֣ד דִּ֤י כָרְסָוָן֙ רְמִ֔יו וְעַתִּ֥יק יוֹמִ֖ין יְתִ֑ב לְבוּשֵׁ֣הּ ׀ כִּתְלַ֣ג חִוָּ֗ר וּשְׂעַ֤ר רֵאשֵׁהּ֙ כַּעֲמַ֣ר נְקֵ֔א כָּרְסְיֵהּ֙ שְׁבִיבִ֣ין דִּי־נ֔וּר גַּלְגִּלּ֖וֹהִי נ֥וּר דָּלִֽק ׃ — עַתִּיק יוֹמִין oddano „Odwieczny Dni”, karta oznacza ten wybór wobec dosłownego „Starzec Dni”; כָּרְסָוָן w liczbie mnogiej „trony” zachowano bez wyjaśniania, dla kogo; sprawcy ustawienia tronów nie dopisano. Status: YELLOW.\n\n### YELLOW 9 — rzeka ognia; tysiąc tysięcy; sąd i księgi; ketiw/qere (werset dziesiąty)\nPropozycja: „Rzeka ognia płynęła i wychodziła sprzed niego; tysiąc tysięcy mu służyło, a dziesięć tysięcy dziesiątek tysięcy stało przed nim; sąd zasiadł i księgi otwarto” (rekomenduję). Alternatywa: „dziesięć tysięcy razy dziesięć tysięcy”. Uzasadnienie: נְהַ֣ר דִּי־נ֗וּר נָגֵ֤ד וְנָפֵק֙ מִן־קֳדָמ֔וֹהִי אֶ֤לֶף [ketiw: אלפים] אַלְפִין֙ יְשַׁמְּשׁוּנֵּ֔הּ וְרִבּ֥וֹ [ketiw: רבון] רִבְבָ֖ן קָֽדָמ֣וֹהִי יְקוּמ֑וּן דִּינָ֥א יְתִ֖ב וְסִפְרִ֥ין פְּתִֽיחוּ ׃ — אֶלֶף אַלְפִין i רִבּוֹ רִבְבָן zapisano słownie w formie zbliżonej do oryginału; Przekład idzie za qere אַלְפִין i רִבְבָן, ketiw ma formy hebraizujące; דִּינָא יְתִב jako „sąd zasiadł”. Status: YELLOW.\n\n### YELLOW 10 — głos wielkich słów; zwierzę zabite i spalone (werset jedenasty)\nPropozycja: „z powodu głosu wielkich słów, które róg mówił… aż zabito zwierzę, a jego ciało zniszczono i oddano na spalenie w ogniu” (rekomenduję). Alternatywa: „oddano na pastwę ognia”. Uzasadnienie: חָזֵ֣ה הֲוֵ֔ית בֵּאדַ֗יִן מִן־קָל֙ מִלַּיָּ֣א רַבְרְבָתָ֔א דִּ֥י קַרְנָ֖א מְמַלֱּלָ֑ה חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּ֨י קְטִילַ֤ת חֵֽיוְתָא֙ וְהוּבַ֣ד גִּשְׁמַ֔הּ וִיהִיבַ֖ת לִיקֵדַ֥ת אֶשָּֽׁא ׃ — לִיקֵדַת אֶשָּׁא jako „na spalenie w ogniu”; formy bierne zachowano bez dopisywania sprawcy. Status: YELLOW.\n\n### YELLOW 11 — pozostałe zwierzęta; przedłużenie życia (werset dwunasty)\nPropozycja: „pozostałym zwierzętom odebrano panowanie, lecz dano im przedłużenie życia aż do czasu i pory” (rekomenduję). Alternatywa: „aż do wyznaczonego czasu i pory”. Uzasadnienie: וּשְׁאָר֙ חֵֽיוָתָ֔א הֶעְדִּ֖יו שָׁלְטָנְה֑וֹן וְאַרְכָ֧ה בְחַיִּ֛ין יְהִ֥יבַת לְה֖וֹן עַד־זְמַ֥ן וְעִדָּֽן ׃ — אַרְכָה בְחַיִּין jako „przedłużenie życia”; זְמַן וְעִדָּן jako „czas i pora”, bez dopisywania „wyznaczony”. Status: YELLOW.\n\n### YELLOW 12 — ktoś jak syn człowieka; obłoki nieba (werset trzynasty)\nPropozycja: „z obłokami nieba przychodził ktoś jak syn człowieka, i doszedł do Odwiecznego Dni, i przyprowadzono go przed niego” (rekomenduję). Alternatywa: „jakby syn człowieczy”. Uzasadnienie: חָזֵ֤ה הֲוֵית֙ בְּחֶזְוֵ֣י לֵֽילְיָ֔א וַאֲרוּ֙ עִם־עֲנָנֵ֣י שְׁמַיָּ֔א כְּבַ֥ר אֱנָ֖שׁ אָתֵ֣ה הֲוָ֑ה וְעַד־עַתִּ֤יק יֽוֹמַיָּא֙ מְטָ֔ה וּקְדָמ֖וֹהִי הַקְרְבֽוּהִי ׃ — כְּבַר אֱנָשׁ oddano „ktoś jak syn człowieka”, bez wielkiej litery i bez rozstrzygania, kim jest; עִם־עֲנָנֵי שְׁמַיָּא jako „z obłokami nieba”, nie „na obłokach”. Status: YELLOW.\n\n### YELLOW 13 — panowanie, chwała i królestwo; ludy, narody i języki (werset czternasty)\nPropozycja: „dano mu panowanie i chwałę, i królestwo, aby służyły mu wszystkie ludy, narody i języki; jego panowanie — panowaniem wiecznym, które nie przeminie” (rekomenduję). Alternatywa: „aby mu służyły” zastąpić „aby go czciły”. Uzasadnienie: וְלֵ֨הּ יְהִ֤יב שָׁלְטָן֙ וִיקָ֣ר וּמַלְכ֔וּ וְכֹ֣ל עַֽמְמַיָּ֗א אֻמַיָּ֛א וְלִשָּׁנַיָּ֖א לֵ֣הּ יִפְלְח֑וּן שָׁלְטָנֵ֞הּ שָׁלְטָ֤ן עָלַם֙ דִּֽי־לָ֣א יֶעְדֵּ֔ה וּמַלְכוּתֵ֖הּ דִּי־לָ֥א תִתְחַבַּֽל ׃ פ — יִפְלְחוּן jako „służyły”, zgodnie z użyciem tego czasownika w rozdziale; negacje לָא יֶעְדֵּה i לָא תִתְחַבַּל zachowano; עָלַם jako „wieczne”. Status: YELLOW.\n\n### YELLOW 14 — duch strapiony; widzenia przeraziły (wersety piętnasty–szesnasty)\nPropozycja: „Mój duch, ja, Daniela, był strapiony w głębi ciała, a widzenia mojej głowy mnie przeraziły” oraz „prosiłem go o pewność co do tego wszystkiego” (rekomenduję). Alternatywa: „byłem strapiony w duchu”. Uzasadnienie: אֶתְכְּרִיַּ֥ת רוּחִ֛י אֲנָ֥ה דָנִיֵּ֖אל בְּג֣וֹא נִדְנֶ֑ה וְחֶזְוֵ֥י רֵאשִׁ֖י יְבַהֲלֻנַּֽנִי ׃ oraz קִרְבֵ֗ת עַל־חַד֙ מִן־קָ֣אֲמַיָּ֔א וְיַצִּיבָ֥א אֶבְעֵֽא־מִנֵּ֖הּ עַֽל־כָּל־דְּנָ֑ה וַאֲמַר־לִ֕י וּפְשַׁ֥ר מִלַּיָּ֖א יְהוֹדְעִנַּֽנִי ׃ — אֶתְכְּרִיַּת רוּחִי אֲנָה דָנִיֵּאל בְּגוֹא נִדְנֶה oddano z zachowaniem podmiotu „mój duch” i dosłownego obrazu wnętrza jako pochwy, tu „w głębi ciała”, karta oznacza ten wybór; יַצִּיבָא jako „pewność”. Status: YELLOW.\n\n### YELLOW 15 — czterech królów; święci Najwyższego; wieki wieków (wersety siedemnasty–osiemnasty)\nPropozycja: „Te wielkie zwierzęta, których jest cztery, to czterech królów” oraz „święci Najwyższego otrzymają królestwo i posiądą królestwo na wieki, na wieki wieków” (rekomenduję). Alternatywa: „święci Najwyższych”. Uzasadnienie: אִלֵּין֙ חֵיוָתָ֣א רַבְרְבָתָ֔א דִּ֥י אִנִּ֖ין אַרְבַּ֑ע אַרְבְּעָ֥ה מַלְכִ֖ין יְקוּמ֥וּן מִן־אַרְעָֽא ׃ oraz וִֽיקַבְּלוּן֙ מַלְכוּתָ֔א קַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְיַחְסְנ֤וּן מַלְכוּתָא֙ עַֽד־עָ֣לְמָ֔א וְעַ֖ד עָלַ֥ם עָלְמַיָּֽא ׃ — קַדִּישֵׁי עֶלְיוֹנִין oddano „święci Najwyższego” mimo formy liczby mnogiej עֶלְיוֹנִין, karta oznacza ten wybór; liczby zapisano słownie; עַד־עָלְמָא וְעַד עָלַם עָלְמַיָּא jako „na wieki, na wieki wieków”. Status: YELLOW.\n\n### YELLOW 16 — pewność co do czwartego zwierzęcia; pazury z miedzi; ketiw/qere (werset dziewiętnasty)\nPropozycja: „zapragnąłem pewności co do czwartego zwierzęcia, które było różne od nich wszystkich, nadzwyczaj straszne, którego zęby były z żelaza, a pazury z miedzi” (rekomenduję). Alternatywa: „pazury z brązu”. Uzasadnienie: אֱדַ֗יִן צְבִית֙ לְיַצָּבָ֔א עַל־חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א דִּֽי־הֲוָ֥ת שָֽׁנְיָ֖ה מִן־[ketiw: כלהון] כָּלְּהֵ֑ין דְּחִילָ֣ה יַתִּ֗ירָה [ketiw: שניה] שִׁנַּ֤הּ דִּֽי־פַרְזֶל֙ וְטִפְרַ֣יהּ דִּֽי־נְחָ֔שׁ אָֽכְלָ֣ה מַדֲּקָ֔ה וּשְׁאָרָ֖א בְּרַגְלַ֥יהּ רָֽפְסָֽה ׃ — נְחָשׁ jako „miedź”, karta oznacza wybór wobec „brąz”; Przekład idzie za qere כָּלְּהֵין „nich wszystkich” i שִׁנַּהּ „zęby”, ketiw ma formy męskie i liczby mnogiej. Status: YELLOW.\n\n### YELLOW 17 — dziesięć rogów; wygląd większy; ketiw/qere (werset dwudziesty)\nPropozycja: „dziesięciu rogów na jego głowie oraz innego, który wyrósł i przed którym upadły trzy… a jego wygląd był większy niż jego towarzyszy” (rekomenduję). Alternatywa: „jego wygląd był większy niż pozostałych”. Uzasadnienie: וְעַל־קַרְנַיָּ֤א עֲשַׂר֙ דִּ֣י בְרֵאשַׁ֔הּ וְאָחֳרִי֙ דִּ֣י סִלְקַ֔ת [ketiw: ונפלו] וּנְפַ֥לָה מִן־[ketiw: קדמיה] קֳדָמַ֖הּ תְּלָ֑ת וְקַרְנָ֨א דִכֵּ֜ן וְעַיְנִ֣ין לַ֗הּ וְפֻם֙ מְמַלִּ֣ל רַבְרְבָ֔ן וְחֶזְוַ֖הּ רַ֥ב מִן־חַבְרָתַֽהּ ׃ — חֶזְוַהּ רַב מִן־חַבְרָתַהּ jako „wygląd większy niż jego towarzyszy”; Przekład idzie za qere וּנְפַלָה „upadły” i קֳדָמַהּ „przed którym”, ketiw ma formy męskie. Status: YELLOW.\n\n### YELLOW 18 — wojna ze świętymi; sąd dany świętym (wersety dwudziesty pierwszy–dwudziesty drugi)\nPropozycja: „ten róg prowadził wojnę ze świętymi i przemagał ich, aż przyszedł Odwieczny Dni i dano sąd świętym Najwyższego” (rekomenduję). Alternatywa: „i zwyciężał ich”. Uzasadnienie: חָזֵ֣ה הֲוֵ֔ית וְקַרְנָ֣א דִכֵּ֔ן עָבְדָ֥ה קְרָ֖ב עִם־קַדִּישִׁ֑ין וְיָכְלָ֖ה לְהֽוֹן ׃ oraz עַ֣ד דִּֽי־אֲתָ֗ה עַתִּיק֙ יֽוֹמַיָּ֔א וְדִינָ֣א יְהִ֔ב לְקַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְזִמְנָ֣א מְטָ֔ה וּמַלְכוּתָ֖א הֶחֱסִ֥נוּ קַדִּישִֽׁין ׃ — יָכְלָה לְהוֹן jako „przemagał ich”, czas trwania zachowano; דִּינָא יְהִב לְקַדִּישֵׁי עֶלְיוֹנִין jako „dano sąd świętym Najwyższego”, bez dopisywania, na czym sąd polega. Status: YELLOW.\n\n### YELLOW 19 — czwarte królestwo pożre całą ziemię; ketiw/qere (werset dwudziesty trzeci)\nPropozycja: „Czwarte zwierzę będzie czwartym królestwem na ziemi, które będzie różne od wszystkich królestw i pożre całą ziemię, i podepcze ją, i zmiażdży” (rekomenduję). Alternatywa: „i zdepcze ją”. Uzasadnienie: כֵּן֮ אֲמַר֒ חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א מַלְכ֤וּ [ketiw: רביעיא] רְבִיעָאָה֙ תֶּהֱוֵ֣א בְאַרְעָ֔א דִּ֥י תִשְׁנֵ֖א מִן־כָּל־מַלְכְוָתָ֑א וְתֵאכֻל֙ כָּל־אַרְעָ֔א וּתְדוּשִׁנַּ֖הּ וְתַדְּקִנַּֽהּ ׃ — trzy czasowniki וְתֵאכֻל, וּתְדוּשִׁנַּהּ, וְתַדְּקִנַּהּ zachowano; Przekład idzie za qere רְבִיעָאָה „czwartym”, ketiw ma formę męską. Status: YELLOW.\n\n### YELLOW 20 — dziesięciu królów; inny po nich; poniży trzech (werset dwudziesty czwarty)\nPropozycja: „z tego królestwa powstanie dziesięciu królów, a inny powstanie po nich i będzie różny od poprzednich, i poniży trzech królów” (rekomenduję). Alternatywa: „i upokorzy trzech królów”. Uzasadnienie: וְקַרְנַיָּ֣א עֲשַׂ֔ר מִנַּהּ֙ מַלְכוּתָ֔ה עַשְׂרָ֥ה מַלְכִ֖ין יְקֻמ֑וּן וְאָחֳרָ֞ן יְק֣וּם אַחֲרֵיה֗וֹן וְה֤וּא יִשְׁנֵא֙ מִן־קַדְמָיֵ֔א וּתְלָתָ֥ה מַלְכִ֖ין יְהַשְׁפִּֽל ׃ — יְהַשְׁפִּל jako „poniży”; liczby zapisano słownie; królów nie nazwano. Status: YELLOW.\n\n### YELLOW 21 — słowa przeciw Najwyższemu; czasy i prawo; czas i czasy; ketiw/qere (werset dwudziesty piąty)\nPropozycja: „będzie mówił słowa przeciw Najwyższemu i wyniszczał świętych Najwyższego, i zamierzy zmienić czasy i prawo; i zostaną oddani w jego rękę aż do czasu i czasów, i połowy czasu” (rekomenduję). Alternatywa: „aż do czasu, czasów i połowy czasu” bez „i” przed „połowy”. Uzasadnienie: וּמִלִּ֗ין לְצַ֤ד [ketiw: עליא] עִלָּאָה֙ יְמַלִּ֔ל וּלְקַדִּישֵׁ֥י עֶלְיוֹנִ֖ין יְבַלֵּ֑א וְיִסְבַּ֗ר לְהַשְׁנָיָה֙ זִמְנִ֣ין וְדָ֔ת וְיִתְיַהֲב֣וּן בִּידֵ֔הּ עַד־עִדָּ֥ן וְעִדָּנִ֖ין וּפְלַ֥ג עִדָּֽן ׃ — לְצַד עִלָּאָה jako „przeciw Najwyższemu”, Przekład idzie za qere עִלָּאָה, ketiw ma inną formę; יְבַלֵּא jako „wyniszczał”; עִדָּן וְעִדָּנִין וּפְלַג עִדָּן zapisano słownie bez przeliczania na lata. Status: YELLOW.\n\n### YELLOW 22 — sąd zasiądzie; panowanie odebrane (werset dwudziesty szósty)\nPropozycja: „Lecz sąd zasiądzie i odbiorą mu panowanie, aby je zniszczyć i zgubić aż do końca” (rekomenduję). Alternatywa: „aż do końca” zastąpić „na zawsze”. Uzasadnienie: וְדִינָ֖א יִתִּ֑ב וְשָׁלְטָנֵ֣הּ יְהַעְדּ֔וֹן לְהַשְׁמָדָ֥ה וּלְהוֹבָדָ֖ה עַד־סוֹפָֽא ׃ — עַד־סוֹפָא jako „aż do końca”, bez zamiany na „na zawsze”; podmiotu „odbiorą” nie dopisano. Status: YELLOW.\n\n### YELLOW 23 — królestwo dane ludowi świętych; służba i posłuszeństwo (werset dwudziesty siódmy)\nPropozycja: „królestwo i panowanie, i wielkość królestw pod całym niebem zostaną dane ludowi świętych Najwyższego… a wszystkie panowania będą mu służyć i będą mu posłuszne” (rekomenduję). Alternatywa: „będą mu poddane”. Uzasadnienie: וּמַלְכוּתָ֨ה וְשָׁלְטָנָ֜א וּרְבוּתָ֗א דִּ֚י מַלְכְוָת֙ תְּח֣וֹת כָּל־שְׁמַיָּ֔א יְהִיבַ֕ת לְעַ֖ם קַדִּישֵׁ֣י עֶלְיוֹנִ֑ין מַלְכוּתֵהּ֙ מַלְכ֣וּת עָלַ֔ם וְכֹל֙ שָׁלְטָ֣נַיָּ֔א לֵ֥הּ יִפְלְח֖וּן וְיִֽשְׁתַּמְּעֽוּן ׃ — לְעַם קַדִּישֵׁי עֶלְיוֹנִין jako „ludowi świętych Najwyższego”; יִפְלְחוּן וְיִשְׁתַּמְּעוּן jako „służyć i być posłuszne”, oba czasowniki zachowano. Status: YELLOW.\n\n### YELLOW 24 — koniec słowa; myśli przeraziły; słowo w sercu (werset dwudziesty ósmy)\nPropozycja: „Dotąd koniec słowa. Ja, Daniel, moje myśli bardzo mnie przeraziły i moje oblicze się zmieniło, lecz słowo zachowałem w moim sercu” (rekomenduję). Alternatywa: „moja twarz pobladła”. Uzasadnienie: עַד־כָּ֖ה סוֹפָ֣א דִֽי־מִלְּתָ֑א אֲנָ֨ה דָֽנִיֵּ֜אל שַׂגִּ֣יא ׀ רַעְיוֹנַ֣י יְבַהֲלֻנַּ֗נִי וְזִיוַי֙ יִשְׁתַּנּ֣וֹן עֲלַ֔י וּמִלְּתָ֖א בְּלִבִּ֥י נִטְרֵֽת ׃ פ — זִיוַי יִשְׁתַּנּוֹן עֲלַי jako „moje oblicze się zmieniło”, bez dopisywania bladości; מִלְּתָא בְּלִבִּי נִטְרֵת jako „słowo zachowałem w moim sercu”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.DAN.7",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się snem Daniela i czterema zwierzętami wychodzącymi z morza, a kończy słowem zachowanym w sercu mimo przerażenia. W środku stoją trony, Odwieczny Dni, otwarte księgi oraz ktoś jak syn człowieka, któremu dano panowanie wieczne, i święci Najwyższego otrzymujący królestwo.\n\nPytania: Czy patrzę na wielkie słowa rogów dłużej niż na zasiadający sąd? Czy ufam, że panowanie, które nie przeminie, jest darem, a nie zdobyczą? Czy zachowuję słowo w sercu także wtedy, gdy myśli mnie przerażają?\n\nGest na dziś: zapisz dziś jedno słowo, które chcesz zachować w sercu, i wróć do niego wieczorem zamiast do lęku.\n\nModlitwa: Odwieczny Dni, Twoje panowanie nie przeminie. Naucz mnie czekać na Twój sąd i przyjąć Twoje królestwo jako dar. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

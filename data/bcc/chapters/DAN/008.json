@@ -1,0 +1,449 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "DAN",
+  "slug": "daniela",
+  "bookName": "Księga Daniela",
+  "shortRef": "Dn 8",
+  "chapter": 8,
+  "chapterTitle": "Księga Daniela — Rozdział 8",
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-23",
+    "decisionId": "BCC-2026-12-23-DAN1-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-23",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/daniela/8/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Widzenie w Suzie nad kanałem Ulaj",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Baran z dwoma rogami",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Kozioł z zachodu",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Mały róg i wojsko nieba",
+      "startVerse": 9,
+      "endVerse": 10
+    },
+    {
+      "title": "Książę wojska i stała ofiara",
+      "startVerse": 11,
+      "endVerse": 12
+    },
+    {
+      "title": "Jak długo; wieczór i poranek",
+      "startVerse": 13,
+      "endVerse": 14
+    },
+    {
+      "title": "Gabriel: zrozum widzenie",
+      "startVerse": 15,
+      "endVerse": 19
+    },
+    {
+      "title": "Wykład: Media, Persja i Jawan",
+      "startVerse": 20,
+      "endVerse": 22
+    },
+    {
+      "title": "Król zuchwałego oblicza",
+      "startVerse": 23,
+      "endVerse": 25
+    },
+    {
+      "title": "Zapieczętuj widzenie; Daniel zdumiony",
+      "startVerse": 26,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "DAN.8.1",
+      "number": 1,
+      "text": "W trzecim roku panowania króla Belszassara ukazało mi się widzenie, mnie, Danielowi, po tym, które ukazało mi się na początku.",
+      "sourceRefs": [
+        "orig.DAN.8.1"
+      ]
+    },
+    {
+      "id": "DAN.8.2",
+      "number": 2,
+      "text": "I widziałem w widzeniu, a gdy widziałem, byłem w Suzie, twierdzy, która jest w prowincji Elam; i widziałem w widzeniu, a ja byłem nad kanałem Ulaj.",
+      "sourceRefs": [
+        "orig.DAN.8.2"
+      ]
+    },
+    {
+      "id": "DAN.8.3",
+      "number": 3,
+      "text": "I podniosłem moje oczy, i widziałem, a oto jeden baran stał przed kanałem, i miał dwa rogi, a rogi były wysokie, i jeden wyższy od drugiego, a wyższy wyrósł później.",
+      "sourceRefs": [
+        "orig.DAN.8.3"
+      ]
+    },
+    {
+      "id": "DAN.8.4",
+      "number": 4,
+      "text": "Widziałem barana bodącego ku zachodowi, ku północy i ku południowi, i żadne zwierzęta nie mogły stać przed nim, i nie było wybawiciela z jego ręki; i czynił według swojej woli, i urósł w wielkość.",
+      "sourceRefs": [
+        "orig.DAN.8.4"
+      ]
+    },
+    {
+      "id": "DAN.8.5",
+      "number": 5,
+      "text": "A ja przyglądałem się, a oto kozioł przychodził z zachodu na powierzchnię całej ziemi, nie dotykając ziemi; a kozioł miał okazały róg między oczami.",
+      "sourceRefs": [
+        "orig.DAN.8.5"
+      ]
+    },
+    {
+      "id": "DAN.8.6",
+      "number": 6,
+      "text": "I przyszedł do barana, właściciela dwóch rogów, którego widziałem stojącego przed kanałem, i pobiegł ku niemu w gwałtowności swojej siły.",
+      "sourceRefs": [
+        "orig.DAN.8.6"
+      ]
+    },
+    {
+      "id": "DAN.8.7",
+      "number": 7,
+      "text": "I widziałem go docierającego obok barana, i rozgniewał się na niego, i uderzył barana, i złamał jego dwa rogi, a w baranie nie było siły, by stanąć przed nim; i rzucił go na ziemię, i podeptał go, i nie było wybawiciela dla barana z jego ręki.",
+      "sourceRefs": [
+        "orig.DAN.8.7"
+      ]
+    },
+    {
+      "id": "DAN.8.8",
+      "number": 8,
+      "text": "A kozioł urósł bardzo wielki, a gdy stał się mocny, złamał się wielki róg i wyrosły w jego miejsce cztery okazałe ku czterem wiatrom nieba.",
+      "sourceRefs": [
+        "orig.DAN.8.8"
+      ]
+    },
+    {
+      "id": "DAN.8.9",
+      "number": 9,
+      "text": "A z jednego z nich wyszedł jeden mały róg i urósł bardzo ku południowi, ku wschodowi i ku pięknej ziemi.",
+      "sourceRefs": [
+        "orig.DAN.8.9"
+      ]
+    },
+    {
+      "id": "DAN.8.10",
+      "number": 10,
+      "text": "I urósł aż do wojska nieba, i strącił na ziemię część wojska i gwiazd, i podeptał je.",
+      "sourceRefs": [
+        "orig.DAN.8.10"
+      ]
+    },
+    {
+      "id": "DAN.8.11",
+      "number": 11,
+      "text": "I urósł aż do Księcia wojska, i od niego odjęto stałą ofiarę, i strącono miejsce jego świątyni.",
+      "sourceRefs": [
+        "orig.DAN.8.11"
+      ]
+    },
+    {
+      "id": "DAN.8.12",
+      "number": 12,
+      "text": "I wojsko zostało oddane wraz ze stałą ofiarą z powodu występku, i strącił prawdę na ziemię, i działał, i mu się powodziło.",
+      "sourceRefs": [
+        "orig.DAN.8.12"
+      ]
+    },
+    {
+      "id": "DAN.8.13",
+      "number": 13,
+      "text": "I usłyszałem jednego świętego mówiącego, i rzekł jeden święty do tego określonego, który mówił: Jak długo widzenie: stała ofiara i występek spustoszenia, wydanie świątyni i wojska na podeptanie?",
+      "sourceRefs": [
+        "orig.DAN.8.13"
+      ]
+    },
+    {
+      "id": "DAN.8.14",
+      "number": 14,
+      "text": "I rzekł do mnie: Do wieczora i poranka: dwa tysiące trzysta; i świątynia zostanie przywrócona do swojej sprawiedliwości.",
+      "sourceRefs": [
+        "orig.DAN.8.14"
+      ]
+    },
+    {
+      "id": "DAN.8.15",
+      "number": 15,
+      "text": "I stało się, gdy ja, Daniel, widziałem widzenie i szukałem zrozumienia, a oto stał naprzeciw mnie ktoś o wyglądzie męża.",
+      "sourceRefs": [
+        "orig.DAN.8.15"
+      ]
+    },
+    {
+      "id": "DAN.8.16",
+      "number": 16,
+      "text": "I usłyszałem głos człowieka między Ulaj, który zawołał i rzekł: Gabrielu, daj temu zrozumieć widzenie.",
+      "sourceRefs": [
+        "orig.DAN.8.16"
+      ]
+    },
+    {
+      "id": "DAN.8.17",
+      "number": 17,
+      "text": "I przyszedł obok miejsca, gdzie stałem, a gdy przyszedł, przeraziłem się i upadłem na twarz; i rzekł do mnie: Zrozum, synu człowieczy, że widzenie dotyczy czasu końca.",
+      "sourceRefs": [
+        "orig.DAN.8.17"
+      ]
+    },
+    {
+      "id": "DAN.8.18",
+      "number": 18,
+      "text": "A gdy mówił ze mną, zapadłem w głęboki sen twarzą ku ziemi, i dotknął mnie, i postawił mnie na moim miejscu.",
+      "sourceRefs": [
+        "orig.DAN.8.18"
+      ]
+    },
+    {
+      "id": "DAN.8.19",
+      "number": 19,
+      "text": "I rzekł: Oto oznajmiam ci, co będzie w końcu gniewu, bo widzenie dotyczy wyznaczonego czasu końca.",
+      "sourceRefs": [
+        "orig.DAN.8.19"
+      ]
+    },
+    {
+      "id": "DAN.8.20",
+      "number": 20,
+      "text": "Baran, którego widziałeś, właściciel dwóch rogów, to królowie Medii i Persji.",
+      "sourceRefs": [
+        "orig.DAN.8.20"
+      ]
+    },
+    {
+      "id": "DAN.8.21",
+      "number": 21,
+      "text": "A kosmaty kozioł to król Jawanu, a wielki róg między jego oczami to pierwszy król.",
+      "sourceRefs": [
+        "orig.DAN.8.21"
+      ]
+    },
+    {
+      "id": "DAN.8.22",
+      "number": 22,
+      "text": "A to, że się złamał i stanęły cztery w jego miejsce: cztery królestwa powstaną z narodu, lecz nie z jego siłą.",
+      "sourceRefs": [
+        "orig.DAN.8.22"
+      ]
+    },
+    {
+      "id": "DAN.8.23",
+      "number": 23,
+      "text": "A pod koniec ich panowania, gdy występki dopełnią miary, powstanie król zuchwałego oblicza i rozumiejący zagadki.",
+      "sourceRefs": [
+        "orig.DAN.8.23"
+      ]
+    },
+    {
+      "id": "DAN.8.24",
+      "number": 24,
+      "text": "I umocni się jego siła, lecz nie własną siłą, i będzie niszczył w sposób zdumiewający, i będzie mu się powodzić, i będzie działał, i zniszczy mocarzy i lud świętych.",
+      "sourceRefs": [
+        "orig.DAN.8.24"
+      ]
+    },
+    {
+      "id": "DAN.8.25",
+      "number": 25,
+      "text": "I dzięki swojej przebiegłości sprawi, że podstęp będzie się powodził w jego ręce, i wywyższy się w swoim sercu, i w spokoju zniszczy wielu; i powstanie przeciw Księciu książąt, lecz zostanie złamany bez ręki.",
+      "sourceRefs": [
+        "orig.DAN.8.25"
+      ]
+    },
+    {
+      "id": "DAN.8.26",
+      "number": 26,
+      "text": "A widzenie wieczora i poranka, które powiedziano, jest prawdą; a ty zapieczętuj widzenie, bo dotyczy wielu dni.",
+      "sourceRefs": [
+        "orig.DAN.8.26"
+      ]
+    },
+    {
+      "id": "DAN.8.27",
+      "number": 27,
+      "text": "A ja, Daniel, osłabłem i chorowałem przez dni; potem wstałem i wykonywałem pracę króla, i byłem zdumiony widzeniem, a nie było rozumiejącego.",
+      "sourceRefs": [
+        "orig.DAN.8.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.DAN.8.1",
+      "verseNumber": 1,
+      "text": "בִּשְׁנַ֣ת שָׁל֔וֹשׁ לְמַלְכ֖וּת בֵּלְאשַׁצַּ֣ר הַמֶּ֑לֶךְ חָז֞וֹן נִרְאָ֤ה אֵלַי֙ אֲנִ֣י דָנִיֵּ֔אל אַחֲרֵ֛י הַנִּרְאָ֥ה אֵלַ֖י בַּתְּחִלָּֽה ׃ Lematy: בִּשְׁנַ֣ת (b/8141; HR/Ncfsc); שָׁל֔וֹשׁ (7969; HAcfsa); לְמַלְכ֖וּת (l/4438; HR/Ncfsc); בֵּלְאשַׁצַּ֣ר (1112; HNp); הַמֶּ֑לֶךְ (d/4428; HTd/Ncmsa); חָז֞וֹן (2377; HNcmsa); נִרְאָ֤ה (7200; HVNp3ms); אֵלַי֙ (413; HR/Sp1cs); אֲנִ֣י (589; HPp1cs); דָנִיֵּ֔אל (1840; HNp); אַחֲרֵ֛י (310 a; HR); הַנִּרְאָ֥ה (d/7200; HTd/VNp3ms); אֵלַ֖י (413; HR/Sp1cs); בַּתְּחִלָּֽה (b/8462; HRd/Ncfsa)."
+    },
+    {
+      "id": "orig.DAN.8.2",
+      "verseNumber": 2,
+      "text": "וָֽאֶרְאֶה֮ בֶּחָזוֹן֒ וַיְהִי֙ בִּרְאֹתִ֔י וַאֲנִי֙ בְּשׁוּשַׁ֣ן הַבִּירָ֔ה אֲשֶׁ֖ר בְּעֵילָ֣ם הַמְּדִינָ֑ה וָאֶרְאֶה֙ בֶּֽחָז֔וֹן וַאֲנִ֥י הָיִ֖יתִי עַל־אוּבַ֥ל אוּלָֽי ׃ Lematy: וָֽאֶרְאֶה֮ (c/7200; HC/Vqw1cs); בֶּחָזוֹן֒ (b/2377; HRd/Ncmsa); וַיְהִי֙ (c/1961; HC/Vqw3ms); בִּרְאֹתִ֔י (b/7200; HR/Vqc/Sp1cs); וַאֲנִי֙ (c/589; HC/Pp1cs); בְּשׁוּשַׁ֣ן (b/7800; HR/Np); הַבִּירָ֔ה (d/1002; HTd/Ncfsa); אֲשֶׁ֖ר (834 a; HTr); בְּעֵילָ֣ם (b/5867 a; HR/Np); הַמְּדִינָ֑ה (d/4082; HTd/Ncfsa); וָאֶרְאֶה֙ (c/7200; HC/Vqw1cs); בֶּֽחָז֔וֹן (b/2377; HRd/Ncmsa); וַאֲנִ֥י (c/589; HC/Pp1cs); הָיִ֖יתִי (1961; HVqp1cs); עַל (5921 a; HR); אוּבַ֥ל (180; HNcmsc); אוּלָֽי (195; HNp)."
+    },
+    {
+      "id": "orig.DAN.8.3",
+      "verseNumber": 3,
+      "text": "וָאֶשָּׂ֤א עֵינַי֙ וָאֶרְאֶ֔ה וְהִנֵּ֣ה ׀ אַ֣יִל אֶחָ֗ד עֹמֵ֛ד לִפְנֵ֥י הָאֻבָ֖ל וְל֣וֹ קְרָנָ֑יִם וְהַקְּרָנַ֣יִם גְּבֹה֗וֹת וְהָאַחַת֙ גְּבֹהָ֣ה מִן־הַשֵּׁנִ֔ית וְהַ֨גְּבֹהָ֔ה עֹלָ֖ה בָּאַחֲרֹנָֽה ׃ Lematy: וָאֶשָּׂ֤א (c/5375; HC/Vqw1cs); עֵינַי֙ (5869 a; HNcbdc/Sp1cs); וָאֶרְאֶ֔ה (c/7200; HC/Vqw1cs); וְהִנֵּ֣ה (c/2009; HC/Tm); אַ֣יִל (352 a; HNcmsa); אֶחָ֗ד (259; HAcmsa); עֹמֵ֛ד (5975; HVqrmsa); לִפְנֵ֥י (l/6440; HR/Ncbpc); הָאֻבָ֖ל (d/180; HTd/Ncmsa); וְל֣וֹ (c/l; HC/R/Sp3ms); קְרָנָ֑יִם (7161 a; HNcbda); וְהַקְּרָנַ֣יִם (c/d/7161 a; HC/Td/Ncbda); גְּבֹה֗וֹת (1364; HAafpa); וְהָאַחַת֙ (c/d/259; HC/Td/Acfsa); גְּבֹהָ֣ה (1364; HAafsa); מִן (4480 a; HR); הַשֵּׁנִ֔ית (d/8145; HTd/Aofsa); וְהַ֨גְּבֹהָ֔ה (c/d/1364; HC/Td/Aafsa); עֹלָ֖ה (5927; HVqrfsa); בָּאַחֲרֹנָֽה (b/314; HRd/Aafsa)."
+    },
+    {
+      "id": "orig.DAN.8.4",
+      "verseNumber": 4,
+      "text": "רָאִ֣יתִי אֶת־הָאַ֡יִל מְנַגֵּחַ֩ יָ֨מָּה וְצָפ֜וֹנָה וָנֶ֗גְבָּה וְכָל־חַיּוֹת֙ לֹֽא־יַֽעַמְד֣וּ לְפָנָ֔יו וְאֵ֥ין מַצִּ֖יל מִיָּד֑וֹ וְעָשָׂ֥ה כִרְצֹנ֖וֹ וְהִגְדִּֽיל ׃ Lematy: רָאִ֣יתִי (7200; HVqp1cs); אֶת (853; HTo); הָאַ֡יִל (d/352 a; HTd/Ncmsa); מְנַגֵּחַ֩ (5055; HVprmsa); יָ֨מָּה (3220; HNcmsa/Sd); וְצָפ֜וֹנָה (c/6828; HC/Ncfsa/Sd); וָנֶ֗גְבָּה (c/5045; HC/Ncmsa/Sd); וְכָל (c/3605; HC/Ncmsc); חַיּוֹת֙ (2416 c; HNcfpa); לֹֽא (3808; HTn); יַֽעַמְד֣וּ (5975; HVqi3mp); לְפָנָ֔יו (l/6440; HR/Ncbpc/Sp3ms); וְאֵ֥ין (c/369; HC/Tn); מַצִּ֖יל (5337; HVhrmsa); מִיָּד֑וֹ (m/3027; HR/Ncbsc/Sp3ms); וְעָשָׂ֥ה (c/6213 a; HC/Vqq3ms); כִרְצֹנ֖וֹ (k/7522; HR/Ncmsc/Sp3ms); וְהִגְדִּֽיל (c/1431; HC/Vhq3ms)."
+    },
+    {
+      "id": "orig.DAN.8.5",
+      "verseNumber": 5,
+      "text": "וַאֲנִ֣י ׀ הָיִ֣יתִי מֵבִ֗ין וְהִנֵּ֤ה צְפִיר־הָֽעִזִּים֙ בָּ֤א מִן־הַֽמַּעֲרָב֙ עַל־פְּנֵ֣י כָל־הָאָ֔רֶץ וְאֵ֥ין נוֹגֵ֖עַ בָּאָ֑רֶץ וְהַ֨צָּפִ֔יר קֶ֥רֶן חָז֖וּת בֵּ֥ין עֵינָֽיו ׃ Lematy: וַאֲנִ֣י (c/589; HC/Pp1cs); הָיִ֣יתִי (1961; HVqp1cs); מֵבִ֗ין (995; HVhrmsa); וְהִנֵּ֤ה (c/2009; HC/Tm); צְפִיר (6842; HNcmsc); הָֽעִזִּים֙ (d/5795; HTd/Ncfpa); בָּ֤א (935; HVqrmsa); מִן (4480 a; HR); הַֽמַּעֲרָב֙ (d/4628; HTd/Ncmsa); עַל (5921 a; HR); פְּנֵ֣י (6440; HNcbpc); כָל (3605; HNcmsc); הָאָ֔רֶץ (d/776; HTd/Ncbsa); וְאֵ֥ין (c/369; HC/Tn); נוֹגֵ֖עַ (5060; HVqrmsa); בָּאָ֑רֶץ (b/776; HRd/Ncbsa); וְהַ֨צָּפִ֔יר (c/d/6842; HC/Td/Ncmsa); קֶ֥רֶן (7161 a; HNcbsc); חָז֖וּת (2380; HNcfsa); בֵּ֥ין (996; HR); עֵינָֽיו (5869 a; HNcbdc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.8.6",
+      "verseNumber": 6,
+      "text": "וַיָּבֹ֗א עַד־הָאַ֨יִל֙ בַּ֣עַל הַקְּרָנַ֔יִם אֲשֶׁ֣ר רָאִ֔יתִי עֹמֵ֖ד לִפְנֵ֣י הָאֻבָ֑ל וַיָּ֥רָץ אֵלָ֖יו בַּחֲמַ֥ת כֹּחֽוֹ ׃ Lematy: וַיָּבֹ֗א (c/935; HC/Vqw3ms); עַד (5704; HR); הָאַ֨יִל֙ (d/352 a; HTd/Ncmsa); בַּ֣עַל (1167; HNcmsc); הַקְּרָנַ֔יִם (d/7161 a; HTd/Ncbda); אֲשֶׁ֣ר (834 a; HTr); רָאִ֔יתִי (7200; HVqp1cs); עֹמֵ֖ד (5975; HVqrmsa); לִפְנֵ֣י (l/6440; HR/Ncbpc); הָאֻבָ֑ל (d/180; HTd/Ncmsa); וַיָּ֥רָץ (c/7323; HC/Vqw3ms); אֵלָ֖יו (413; HR/Sp3ms); בַּחֲמַ֥ת (b/2534; HR/Ncfsc); כֹּחֽוֹ (3581 b; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.8.7",
+      "verseNumber": 7,
+      "text": "וּרְאִיתִ֞יו מַגִּ֣יעַ ׀ אֵ֣צֶל הָאַ֗יִל וַיִּתְמַרְמַ֤ר אֵלָיו֙ וַיַּ֣ךְ אֶת־הָאַ֔יִל וַיְשַׁבֵּר֙ אֶת־שְׁתֵּ֣י קְרָנָ֔יו וְלֹא־הָ֥יָה כֹ֛חַ בָּאַ֖יִל לַעֲמֹ֣ד לְפָנָ֑יו וַיַּשְׁלִיכֵ֤הוּ אַ֨רְצָה֙ וַֽיִּרְמְסֵ֔הוּ וְלֹא־הָיָ֥ה מַצִּ֛יל לָאַ֖יִל מִיָּדֽוֹ ׃ Lematy: וּרְאִיתִ֞יו (c/7200; HC/Vqp1cs/Sp3ms); מַגִּ֣יעַ (5060; HVhrmsa); אֵ֣צֶל (681; HR); הָאַ֗יִל (d/352 a; HTd/Ncmsa); וַיִּתְמַרְמַ֤ר (c/4843; HC/Vfw3ms); אֵלָיו֙ (413; HR/Sp3ms); וַיַּ֣ךְ (c/5221; HC/Vhw3ms); אֶת (853; HTo); הָאַ֔יִל (d/352 a; HTd/Ncmsa); וַיְשַׁבֵּר֙ (c/7665; HC/Vpw3ms); אֶת (853; HTo); שְׁתֵּ֣י (8147; HAcfdc); קְרָנָ֔יו (7161 a; HNcbdc/Sp3ms); וְלֹא (c/3808; HC/Tn); הָ֥יָה (1961; HVqp3ms); כֹ֛חַ (3581 b; HNcmsa); בָּאַ֖יִל (b/352 a; HRd/Ncmsa); לַעֲמֹ֣ד (l/5975; HR/Vqc); לְפָנָ֑יו (l/6440; HR/Ncbpc/Sp3ms); וַיַּשְׁלִיכֵ֤הוּ (c/7993; HC/Vhw3ms/Sp3ms); אַ֨רְצָה֙ (776; HNcbsa/Sd); וַֽיִּרְמְסֵ֔הוּ (c/7429; HC/Vqw3ms/Sp3ms); וְלֹא (c/3808; HC/Tn); הָיָ֥ה (1961; HVqp3ms); מַצִּ֛יל (5337; HVhrmsa); לָאַ֖יִל (l/352 a; HRd/Ncmsa); מִיָּדֽוֹ (m/3027; HR/Ncbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.8.8",
+      "verseNumber": 8,
+      "text": "וּצְפִ֥יר הָעִזִּ֖ים הִגְדִּ֣יל עַד־מְאֹ֑ד וּכְעָצְמ֗וֹ נִשְׁבְּרָה֙ הַקֶּ֣רֶן הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה חָז֤וּת אַרְבַּע֙ תַּחְתֶּ֔יהָ לְאַרְבַּ֖ע רוּח֥וֹת הַשָּׁמָֽיִם ׃ Lematy: וּצְפִ֥יר (c/6842; HC/Ncmsc); הָעִזִּ֖ים (d/5795; HTd/Ncfpa); הִגְדִּ֣יל (1431; HVhp3ms); עַד (5704; HR); מְאֹ֑ד (3966; HD); וּכְעָצְמ֗וֹ (c/k/6105 a; HC/R/Vqc/Sp3ms); נִשְׁבְּרָה֙ (7665; HVNp3fs); הַקֶּ֣רֶן (d/7161 a; HTd/Ncbsa); הַגְּדוֹלָ֔ה (d/1419 a; HTd/Aafsa); וַֽתַּעֲלֶ֜נָה (c/5927; HC/Vqw3fp); חָז֤וּת (2380; HNcfsa); אַרְבַּע֙ (702; HAcfsa); תַּחְתֶּ֔יהָ (8478; HR/Sp3fs); לְאַרְבַּ֖ע (l/702; HR/Acfsa); רוּח֥וֹת (7307; HNcbpc); הַשָּׁמָֽיִם (d/8064; HTd/Ncmpa)."
+    },
+    {
+      "id": "orig.DAN.8.9",
+      "verseNumber": 9,
+      "text": "וּמִן־הָאַחַ֣ת מֵהֶ֔ם יָצָ֥א קֶֽרֶן־אַחַ֖ת מִצְּעִירָ֑ה וַתִּגְדַּל־יֶ֛תֶר אֶל־הַנֶּ֥גֶב וְאֶל־הַמִּזְרָ֖ח וְאֶל־הַצֶּֽבִי ׃ Lematy: וּמִן (c/4480 a; HC/R); הָאַחַ֣ת (d/259; HTd/Acfsa); מֵהֶ֔ם (m; HR/Sp3mp); יָצָ֥א (3318; HVqp3ms); קֶֽרֶן (7161 a; HNcbsa); אַחַ֖ת (259; HAcfsa); מִצְּעִירָ֑ה (m/4704; HR/Aafsa); וַתִּגְדַּל (c/1431; HC/Vqw3fs); יֶ֛תֶר (3499 a; HNcmsa); אֶל (413; HR); הַנֶּ֥גֶב (d/5045; HTd/Ncmsa); וְאֶל (c/413; HC/R); הַמִּזְרָ֖ח (d/4217; HTd/Ncmsa); וְאֶל (c/413; HC/R); הַצֶּֽבִי (d/6643 a; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.8.10",
+      "verseNumber": 10,
+      "text": "וַתִּגְדַּ֖ל עַד־צְבָ֣א הַשָּׁמָ֑יִם וַתַּפֵּ֥ל אַ֛רְצָה מִן־הַצָּבָ֥א וּמִן־הַכּוֹכָבִ֖ים וַֽתִּרְמְסֵֽם ׃ Lematy: וַתִּגְדַּ֖ל (c/1431; HC/Vqw3fs); עַד (5704; HR); צְבָ֣א (6635 a; HNcbsc); הַשָּׁמָ֑יִם (d/8064; HTd/Ncmpa); וַתַּפֵּ֥ל (c/5307; HC/Vhw3fs); אַ֛רְצָה (776; HNcbsa/Sd); מִן (4480 a; HR); הַצָּבָ֥א (d/6635 a; HTd/Ncbsa); וּמִן (c/4480 a; HC/R); הַכּוֹכָבִ֖ים (d/3556; HTd/Ncmpa); וַֽתִּרְמְסֵֽם (c/7429; HC/Vqw3fs/Sp3mp)."
+    },
+    {
+      "id": "orig.DAN.8.11",
+      "verseNumber": 11,
+      "text": "וְעַ֥ד שַֽׂר־הַצָּבָ֖א הִגְדִּ֑יל וּמִמֶּ֨נּוּ֙ [ketiw: הרים] הוּרַ֣ם הַתָּמִ֔יד וְהֻשְׁלַ֖ךְ מְכ֥וֹן מִקְדָּשֽׁוֹ ׃ Lematy: וְעַ֥ד (c/5704; HC/R); שַֽׂר (8269; HNcmsc); הַצָּבָ֖א (d/6635 a; HTd/Ncbsa); הִגְדִּ֑יל (1431; HVhp3ms); וּמִמֶּ֨נּוּ֙ (c/4480 a; HC/R/Sp3ms); [ketiw: הרים] (7311 a; HVhp3ms); הוּרַ֣ם (7311 a; HVHp3ms); הַתָּמִ֔יד (d/8548; HTd/Ncmsa); וְהֻשְׁלַ֖ךְ (c/7993; HC/VHp3ms); מְכ֥וֹן (4349; HNcmsc); מִקְדָּשֽׁוֹ (4720; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.8.12",
+      "verseNumber": 12,
+      "text": "וְצָבָ֛א תִּנָּתֵ֥ן עַל־הַתָּמִ֖יד בְּפָ֑שַׁע וְתַשְׁלֵ֤ךְ אֱמֶת֙ אַ֔רְצָה וְעָשְׂתָ֖ה וְהִצְלִֽיחָה ׃ Lematy: וְצָבָ֛א (c/6635 a; HC/Ncbsa); תִּנָּתֵ֥ן (5414; HVNi3fs); עַל (5921 a; HR); הַתָּמִ֖יד (d/8548; HTd/Ncmsa); בְּפָ֑שַׁע (b/6588; HR/Ncmsa); וְתַשְׁלֵ֤ךְ (c/7993; HC/Vhi3fs); אֱמֶת֙ (571; HNcfsa); אַ֔רְצָה (776; HNcbsa/Sd); וְעָשְׂתָ֖ה (c/6213 a; HC/Vqq3fs); וְהִצְלִֽיחָה (c/6743 b; HC/Vhq3fs)."
+    },
+    {
+      "id": "orig.DAN.8.13",
+      "verseNumber": 13,
+      "text": "וָאֶשְׁמְעָ֥ה אֶֽחָד־קָד֖וֹשׁ מְדַבֵּ֑ר וַיֹּאמֶר֩ אֶחָ֨ד קָד֜וֹשׁ לַפַּֽלְמוֹנִ֣י הַֽמְדַבֵּ֗ר עַד־מָתַ֞י הֶחָז֤וֹן הַתָּמִיד֙ וְהַפֶּ֣שַׁע שֹׁמֵ֔ם תֵּ֛ת וְקֹ֥דֶשׁ וְצָבָ֖א מִרְמָֽס ׃ Lematy: וָאֶשְׁמְעָ֥ה (c/8085; HC/Vqw1cs/Sh); אֶֽחָד (259; HAcmsa); קָד֖וֹשׁ (6918; HAamsa); מְדַבֵּ֑ר (1696; HVprmsa); וַיֹּאמֶר֩ (c/559; HC/Vqw3ms); אֶחָ֨ד (259; HAcmsa); קָד֜וֹשׁ (6918; HAamsa); לַפַּֽלְמוֹנִ֣י (l/6422; HRd/Pf); הַֽמְדַבֵּ֗ר (d/1696; HTd/Vprmsa); עַד (5704; HR); מָתַ֞י (4970; HTi); הֶחָז֤וֹן (d/2377; HTd/Ncmsa); הַתָּמִיד֙ (d/8548; HTd/Ncmsa); וְהַפֶּ֣שַׁע (c/d/6588; HC/Td/Ncmsa); שֹׁמֵ֔ם (8074; HVqrmsa); תֵּ֛ת (5414; HVqc); וְקֹ֥דֶשׁ (c/6944; HC/Ncmsa); וְצָבָ֖א (c/6635 a; HC/Ncbsa); מִרְמָֽס (4823; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.8.14",
+      "verseNumber": 14,
+      "text": "וַיֹּ֣אמֶר אֵלַ֔י עַ֚ד עֶ֣רֶב בֹּ֔קֶר אַלְפַּ֖יִם וּשְׁלֹ֣שׁ מֵא֑וֹת וְנִצְדַּ֖ק קֹֽדֶשׁ ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַ֔י (413; HR/Sp1cs); עַ֚ד (5704; HR); עֶ֣רֶב (6153; HNcmsa); בֹּ֔קֶר (1242; HNcmsa); אַלְפַּ֖יִם (505; HAcbpa); וּשְׁלֹ֣שׁ (c/7969; HC/Acfsa); מֵא֑וֹת (3967; HAcbpa); וְנִצְדַּ֖ק (c/6663; HC/VNq3ms); קֹֽדֶשׁ (6944; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.8.15",
+      "verseNumber": 15,
+      "text": "וַיְהִ֗י בִּרְאֹתִ֛י אֲנִ֥י דָנִיֵּ֖אל אֶת־הֶחָז֑וֹן וָאֲבַקְשָׁ֣ה בִינָ֔ה וְהִנֵּ֛ה עֹמֵ֥ד לְנֶגְדִּ֖י כְּמַרְאֵה־גָֽבֶר ׃ Lematy: וַיְהִ֗י (c/1961; HC/Vqw3ms); בִּרְאֹתִ֛י (b/7200; HR/Vqc/Sp1cs); אֲנִ֥י (589; HPp1cs); דָנִיֵּ֖אל (1840; HNp); אֶת (853; HTo); הֶחָז֑וֹן (d/2377; HTd/Ncmsa); וָאֲבַקְשָׁ֣ה (c/1245; HC/Vpw1cs/Sh); בִינָ֔ה (998; HNcfsa); וְהִנֵּ֛ה (c/2009; HC/Tm); עֹמֵ֥ד (5975; HVqrmsa); לְנֶגְדִּ֖י (l/5048; HR/R/Sp1cs); כְּמַרְאֵה (k/4758; HR/Ncmsc); גָֽבֶר (1397; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.8.16",
+      "verseNumber": 16,
+      "text": "וָאֶשְׁמַ֥ע קוֹל־אָדָ֖ם בֵּ֣ין אוּלָ֑י וַיִּקְרָא֙ וַיֹּאמַ֔ר גַּבְרִיאֵ֕ל הָבֵ֥ן לְהַלָּ֖ז אֶת־הַמַּרְאֶֽה ׃ Lematy: וָאֶשְׁמַ֥ע (c/8085; HC/Vqw1cs); קוֹל (6963 a; HNcmsc); אָדָ֖ם (120; HNcmsa); בֵּ֣ין (996; HR); אוּלָ֑י (195; HNp); וַיִּקְרָא֙ (c/7121; HC/Vqw3ms); וַיֹּאמַ֔ר (c/559; HC/Vqw3ms); גַּבְרִיאֵ֕ל (1403; HNp); הָבֵ֥ן (995; HVhv2ms); לְהַלָּ֖ז (l/1975; HR/Pdxcs); אֶת (853; HTo); הַמַּרְאֶֽה (d/4758; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.8.17",
+      "verseNumber": 17,
+      "text": "וַיָּבֹא֙ אֵ֣צֶל עָמְדִ֔י וּבְבֹא֣וֹ נִבְעַ֔תִּי וָאֶפְּלָ֖ה עַל־פָּנָ֑י וַיֹּ֤אמֶר אֵלַי֙ הָבֵ֣ן בֶּן־אָדָ֔ם כִּ֖י לְעֶת־קֵ֥ץ הֶחָזֽוֹן ׃ Lematy: וַיָּבֹא֙ (c/935; HC/Vqw3ms); אֵ֣צֶל (681; HR); עָמְדִ֔י (5975; HNcmsc/Sp1cs); וּבְבֹא֣וֹ (c/b/935; HC/R/Vqc/Sp3ms); נִבְעַ֔תִּי (1204; HVNp1cs); וָאֶפְּלָ֖ה (c/5307; HC/Vqw1cs/Sh); עַל (5921 a; HR); פָּנָ֑י (6440; HNcbpc/Sp1cs); וַיֹּ֤אמֶר (c/559; HC/Vqw3ms); אֵלַי֙ (413; HR/Sp1cs); הָבֵ֣ן (995; HVhv2ms); בֶּן (1121 a; HNcmsc); אָדָ֔ם (120; HNcmsa); כִּ֖י (3588 a; HC); לְעֶת (l/6256; HR/Ncbsc); קֵ֥ץ (7093; HNcmsa); הֶחָזֽוֹן (d/2377; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.8.18",
+      "verseNumber": 18,
+      "text": "וּבְדַבְּר֣וֹ עִמִּ֔י נִרְדַּ֥מְתִּי עַל־פָּנַ֖י אָ֑רְצָה וַיִּ֨גַּע־בִּ֔י וַיַּֽעֲמִידֵ֖נִי עַל־עָמְדִֽי ׃ Lematy: וּבְדַבְּר֣וֹ (c/b/1696; HC/R/Vpc/Sp3ms); עִמִּ֔י (5973 a; HR/Sp1cs); נִרְדַּ֥מְתִּי (7290; HVNp1cs); עַל (5921 a; HR); פָּנַ֖י (6440; HNcbpc/Sp1cs); אָ֑רְצָה (776; HNcbsa/Sd); וַיִּ֨גַּע (c/5060; HC/Vqw3ms); בִּ֔י (b; HR/Sp1cs); וַיַּֽעֲמִידֵ֖נִי (c/5975; HC/Vhw3ms/Sp1cs); עַל (5921 a; HR); עָמְדִֽי (5975; HNcmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.8.19",
+      "verseNumber": 19,
+      "text": "וַיֹּ֨אמֶר֙ הִנְנִ֣י מוֹדִֽיעֲךָ֔ אֵ֥ת אֲשֶׁר־יִהְיֶ֖ה בְּאַחֲרִ֣ית הַזָּ֑עַם כִּ֖י לְמוֹעֵ֥ד קֵֽץ ׃ Lematy: וַיֹּ֨אמֶר֙ (c/559; HC/Vqw3ms); הִנְנִ֣י (2005; HTm/Sp1cs); מוֹדִֽיעֲךָ֔ (3045; HVhrmsc/Sp2ms); אֵ֥ת (853; HTo); אֲשֶׁר (834 a; HTr); יִהְיֶ֖ה (1961; HVqi3ms); בְּאַחֲרִ֣ית (b/319; HR/Ncfsc); הַזָּ֑עַם (d/2195; HTd/Ncmsa); כִּ֖י (3588 a; HC); לְמוֹעֵ֥ד (l/4150; HR/Ncmsc); קֵֽץ (7093; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.8.20",
+      "verseNumber": 20,
+      "text": "הָאַ֥יִל אֲשֶׁר־רָאִ֖יתָ בַּ֣עַל הַקְּרָנָ֑יִם מַלְכֵ֖י מָדַ֥י וּפָרָֽס ׃ Lematy: הָאַ֥יִל (d/352 a; HTd/Ncmsa); אֲשֶׁר (834 a; HTr); רָאִ֖יתָ (7200; HVqp2ms); בַּ֣עַל (1167; HNcmsc); הַקְּרָנָ֑יִם (d/7161 a; HTd/Ncbda); מַלְכֵ֖י (4428; HNcmpc); מָדַ֥י (4074; HNp); וּפָרָֽס (c/6539; HC/Np)."
+    },
+    {
+      "id": "orig.DAN.8.21",
+      "verseNumber": 21,
+      "text": "וְהַצָּפִ֥יר הַשָּׂעִ֖יר מֶ֣לֶךְ יָוָ֑ן וְהַקֶּ֤רֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בֵּין־עֵינָ֔יו ה֖וּא הַמֶּ֥לֶךְ הָרִאשֽׁוֹן ׃ Lematy: וְהַצָּפִ֥יר (c/d/6842; HC/Td/Ncmsa); הַשָּׂעִ֖יר (d/8163 b; HTd/Aamsa); מֶ֣לֶךְ (4428; HNcmsc); יָוָ֑ן (3120; HNp); וְהַקֶּ֤רֶן (c/d/7161 a; HC/Td/Ncbsa); הַגְּדוֹלָה֙ (d/1419 a; HTd/Aafsa); אֲשֶׁ֣ר (834 a; HTr); בֵּין (996; HR); עֵינָ֔יו (5869 a; HNcbdc/Sp3ms); ה֖וּא (1931; HPp3ms); הַמֶּ֥לֶךְ (d/4428; HTd/Ncmsa); הָרִאשֽׁוֹן (d/7223; HTd/Aomsa)."
+    },
+    {
+      "id": "orig.DAN.8.22",
+      "verseNumber": 22,
+      "text": "וְהַ֨נִּשְׁבֶּ֔רֶת וַתַּֽעֲמֹ֥דְנָה אַרְבַּ֖ע תַּחְתֶּ֑יהָ אַרְבַּ֧ע מַלְכֻי֛וֹת מִגּ֥וֹי יַעֲמֹ֖דְנָה וְלֹ֥א בְכֹחֽוֹ ׃ Lematy: וְהַ֨נִּשְׁבֶּ֔רֶת (c/d/7665; HC/Td/VNsfsa); וַתַּֽעֲמֹ֥דְנָה (c/5975; HC/Vqw3fp); אַרְבַּ֖ע (702; HAcfsa); תַּחְתֶּ֑יהָ (8478; HR/Sp3fs); אַרְבַּ֧ע (702; HAcfsa); מַלְכֻי֛וֹת (4438; HNcfpa); מִגּ֥וֹי (m/1471 a; HR/Ncmsa); יַעֲמֹ֖דְנָה (5975; HVqi3fp); וְלֹ֥א (c/3808; HC/Tn); בְכֹחֽוֹ (b/3581 b; HR/Ncmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.8.23",
+      "verseNumber": 23,
+      "text": "וּֽבְאַחֲרִית֙ מַלְכוּתָ֔ם כְּהָתֵ֖ם הַפֹּשְׁעִ֑ים יַעֲמֹ֛ד מֶ֥לֶךְ עַז־פָּנִ֖ים וּמֵבִ֥ין חִידֽוֹת ׃ Lematy: וּֽבְאַחֲרִית֙ (c/b/319; HC/R/Ncfsc); מַלְכוּתָ֔ם (4438; HNcfsc/Sp3mp); כְּהָתֵ֖ם (k/8552; HR/Vhc); הַפֹּשְׁעִ֑ים (d/6586; HTd/Vqrmpa); יַעֲמֹ֛ד (5975; HVqi3ms); מֶ֥לֶךְ (4428; HNcmsa); עַז (5794; HAamsc); פָּנִ֖ים (6440; HNcbpa); וּמֵבִ֥ין (c/995; HC/Vhrmsa); חִידֽוֹת (2420; HNcfpa)."
+    },
+    {
+      "id": "orig.DAN.8.24",
+      "verseNumber": 24,
+      "text": "וְעָצַ֤ם כֹּחוֹ֙ וְלֹ֣א בְכֹח֔וֹ וְנִפְלָא֥וֹת יַשְׁחִ֖ית וְהִצְלִ֣יחַ וְעָשָׂ֑ה וְהִשְׁחִ֥ית עֲצוּמִ֖ים וְעַם־קְדֹשִֽׁים ׃ Lematy: וְעָצַ֤ם (c/6105 a; HC/Vqq3ms); כֹּחוֹ֙ (3581 b; HNcmsc/Sp3ms); וְלֹ֣א (c/3808; HC/Tn); בְכֹח֔וֹ (b/3581 b; HR/Ncmsc/Sp3ms); וְנִפְלָא֥וֹת (c/6381; HC/VNrfpa); יַשְׁחִ֖ית (7843; HVhi3ms); וְהִצְלִ֣יחַ (c/6743 b; HC/Vhq3ms); וְעָשָׂ֑ה (c/6213 a; HC/Vqq3ms); וְהִשְׁחִ֥ית (c/7843; HC/Vhq3ms); עֲצוּמִ֖ים (6099; HAampa); וְעַם (c/5971 a; HC/Ncmsc); קְדֹשִֽׁים (6918; HAampa)."
+    },
+    {
+      "id": "orig.DAN.8.25",
+      "verseNumber": 25,
+      "text": "וְעַל־שִׂכְל֗וֹ וְהִצְלִ֤יחַ מִרְמָה֙ בְּיָד֔וֹ וּבִלְבָב֣וֹ יַגְדִּ֔יל וּבְשַׁלְוָ֖ה יַשְׁחִ֣ית רַבִּ֑ים וְעַ֤ל־שַׂר־שָׂרִים֙ יַעֲמֹ֔ד וּבְאֶ֥פֶס יָ֖ד יִשָּׁבֵֽר ׃ Lematy: וְעַל (c/5921 a; HC/R); שִׂכְל֗וֹ (7922; HNcmsc/Sp3ms); וְהִצְלִ֤יחַ (c/6743 b; HC/Vhq3ms); מִרְמָה֙ (4820; HNcfsa); בְּיָד֔וֹ (b/3027; HR/Ncbsc/Sp3ms); וּבִלְבָב֣וֹ (c/b/3824; HC/R/Ncmsc/Sp3ms); יַגְדִּ֔יל (1431; HVhi3ms); וּבְשַׁלְוָ֖ה (c/b/7962; HC/R/Ncfsa); יַשְׁחִ֣ית (7843; HVhi3ms); רַבִּ֑ים (7227 a; HAampa); וְעַ֤ל (c/5921 a; HC/R); שַׂר (8269; HNcmsc); שָׂרִים֙ (8269; HNcmpa); יַעֲמֹ֔ד (5975; HVqi3ms); וּבְאֶ֥פֶס (c/b/657 a; HC/R/Ncmsc); יָ֖ד (3027; HNcbsa); יִשָּׁבֵֽר (7665; HVNi3ms)."
+    },
+    {
+      "id": "orig.DAN.8.26",
+      "verseNumber": 26,
+      "text": "וּמַרְאֵ֨ה הָעֶ֧רֶב וְהַבֹּ֛קֶר אֲשֶׁ֥ר נֶאֱמַ֖ר אֱמֶ֣ת ה֑וּא וְאַתָּה֙ סְתֹ֣ם הֶֽחָז֔וֹן כִּ֖י לְיָמִ֥ים רַבִּֽים ׃ Lematy: וּמַרְאֵ֨ה (c/4758; HC/Ncmsc); הָעֶ֧רֶב (d/6153; HTd/Ncmsa); וְהַבֹּ֛קֶר (c/d/1242; HC/Td/Ncmsa); אֲשֶׁ֥ר (834 a; HTr); נֶאֱמַ֖ר (559; HVNp3ms); אֱמֶ֣ת (571; HNcfsa); ה֑וּא (1931; HPp3ms); וְאַתָּה֙ (c/859 a; HC/Pp2ms); סְתֹ֣ם (5640 a; HVqv2ms); הֶֽחָז֔וֹן (d/2377; HTd/Ncmsa); כִּ֖י (3588 a; HC); לְיָמִ֥ים (l/3117; HR/Ncmpa); רַבִּֽים (7227 a; HAampa)."
+    },
+    {
+      "id": "orig.DAN.8.27",
+      "verseNumber": 27,
+      "text": "וַאֲנִ֣י דָנִיֵּ֗אל נִהְיֵ֤יתִי וְנֶֽחֱלֵ֨יתִי֙ יָמִ֔ים וָאָק֕וּם וָאֶֽעֱשֶׂ֖ה אֶת־מְלֶ֣אכֶת הַמֶּ֑לֶךְ וָאֶשְׁתּוֹמֵ֥ם עַל־הַמַּרְאֶ֖ה וְאֵ֥ין מֵבִֽין ׃ פ Lematy: וַאֲנִ֣י (c/589; HC/Pp1cs); דָנִיֵּ֗אל (1840; HNp); נִהְיֵ֤יתִי (1961; HVNp1cs); וְנֶֽחֱלֵ֨יתִי֙ (c/2470 a; HC/VNp1cs); יָמִ֔ים (3117; HNcmpa); וָאָק֕וּם (c/6965 b; HC/Vqw1cs); וָאֶֽעֱשֶׂ֖ה (c/6213 a; HC/Vqw1cs); אֶת (853; HTo); מְלֶ֣אכֶת (4399; HNcfsc); הַמֶּ֑לֶךְ (d/4428; HTd/Ncmsa); וָאֶשְׁתּוֹמֵ֥ם (c/8074; HC/Vrw1cs); עַל (5921 a; HR); הַמַּרְאֶ֖ה (d/4758; HTd/Ncmsa); וְאֵ֥ין (c/369; HC/Tn); מֵבִֽין (995; HVhrmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.DAN.8",
+      "title": "Warstwa Głębia",
+      "text": "- בִּשְׁנַ֣ת שָׁל֔וֹשׁ לְמַלְכ֖וּת בֵּלְאשַׁצַּ֣ר הַמֶּ֑לֶךְ חָז֞וֹן נִרְאָ֤ה אֵלַי֙ אֲנִ֣י דָנִיֵּ֔אל אַחֲרֵ֛י הַנִּרְאָ֥ה אֵלַ֖י בַּתְּחִלָּֽה ׃ (werset pierwszy) oddano „W trzecim roku panowania króla Belszassara ukazało mi się widzenie, mnie, Danielowi, po tym, które ukazało mi się na początku.” — karta decyzji YELLOW poniżej.\n- וָֽאֶרְאֶה֮ בֶּחָזוֹן֒ וַיְהִי֙ בִּרְאֹתִ֔י וַאֲנִי֙ בְּשׁוּשַׁ֣ן הַבִּירָ֔ה אֲשֶׁ֖ר בְּעֵילָ֣ם הַמְּדִינָ֑ה וָאֶרְאֶה֙ בֶּֽחָז֔וֹן וַאֲנִ֥י הָיִ֖יתִי עַל־אוּבַ֥ל אוּלָֽי ׃ (werset drugi) oddano „I widziałem w widzeniu, a gdy widziałem, byłem w Suzie, twierdzy, która jest w prowincji Elam; i widziałem w widzeniu, a ja byłem nad kanałem Ulaj.” — karta decyzji YELLOW poniżej.\n- וָאֶשָּׂ֤א עֵינַי֙ וָאֶרְאֶ֔ה וְהִנֵּ֣ה ׀ אַ֣יִל אֶחָ֗ד עֹמֵ֛ד לִפְנֵ֥י הָאֻבָ֖ל וְל֣וֹ קְרָנָ֑יִם וְהַקְּרָנַ֣יִם גְּבֹה֗וֹת וְהָאַחַת֙ גְּבֹהָ֣ה מִן־הַשֵּׁנִ֔ית וְהַ֨גְּבֹהָ֔ה עֹלָ֖ה בָּאַחֲרֹנָֽה ׃ (werset trzeci) oddano „I podniosłem moje oczy, i widziałem, a oto jeden baran stał przed kanałem, i miał dwa rogi, a rogi były wysokie, i jeden wyższy od drugiego, a wyższy wyrósł później.” — karta decyzji YELLOW poniżej.\n- רָאִ֣יתִי אֶת־הָאַ֡יִל מְנַגֵּחַ֩ יָ֨מָּה וְצָפ֜וֹנָה וָנֶ֗גְבָּה וְכָל־חַיּוֹת֙ לֹֽא־יַֽעַמְד֣וּ לְפָנָ֔יו וְאֵ֥ין מַצִּ֖יל מִיָּד֑וֹ וְעָשָׂ֥ה כִרְצֹנ֖וֹ וְהִגְדִּֽיל ׃ (werset czwarty) oddano „Widziałem barana bodącego ku zachodowi, ku północy i ku południowi, i żadne zwierzęta nie mogły stać przed nim, i nie było wybawiciela z jego ręki; i czynił według swojej woli, i urósł w wielkość.” — karta decyzji YELLOW poniżej.\n- וַאֲנִ֣י ׀ הָיִ֣יתִי מֵבִ֗ין וְהִנֵּ֤ה צְפִיר־הָֽעִזִּים֙ בָּ֤א מִן־הַֽמַּעֲרָב֙ עַל־פְּנֵ֣י כָל־הָאָ֔רֶץ וְאֵ֥ין נוֹגֵ֖עַ בָּאָ֑רֶץ וְהַ֨צָּפִ֔יר קֶ֥רֶן חָז֖וּת בֵּ֥ין עֵינָֽיו ׃ (werset piąty) oddano „A ja przyglądałem się, a oto kozioł przychodził z zachodu na powierzchnię całej ziemi, nie dotykając ziemi; a kozioł miał okazały róg między oczami.” — karta decyzji YELLOW poniżej.\n- וַיָּבֹ֗א עַד־הָאַ֨יִל֙ בַּ֣עַל הַקְּרָנַ֔יִם אֲשֶׁ֣ר רָאִ֔יתִי עֹמֵ֖ד לִפְנֵ֣י הָאֻבָ֑ל וַיָּ֥רָץ אֵלָ֖יו בַּחֲמַ֥ת כֹּחֽוֹ ׃ (werset szósty) oddano „I przyszedł do barana, właściciela dwóch rogów, którego widziałem stojącego przed kanałem, i pobiegł ku niemu w gwałtowności swojej siły.” — karta decyzji YELLOW poniżej.\n- וּרְאִיתִ֞יו מַגִּ֣יעַ ׀ אֵ֣צֶל הָאַ֗יִל וַיִּתְמַרְמַ֤ר אֵלָיו֙ וַיַּ֣ךְ אֶת־הָאַ֔יִל וַיְשַׁבֵּר֙ אֶת־שְׁתֵּ֣י קְרָנָ֔יו וְלֹא־הָ֥יָה כֹ֛חַ בָּאַ֖יִל לַעֲמֹ֣ד לְפָנָ֑יו וַיַּשְׁלִיכֵ֤הוּ אַ֨רְצָה֙ וַֽיִּרְמְסֵ֔הוּ וְלֹא־הָיָ֥ה מַצִּ֛יל לָאַ֖יִל מִיָּדֽוֹ ׃ (werset siódmy) oddano „I widziałem go docierającego obok barana, i rozgniewał się na niego, i uderzył barana, i złamał jego dwa rogi, a w baranie nie było siły, by stanąć przed nim; i rzucił go na ziemię, i podeptał go, i nie było wybawiciela dla barana z jego ręki.” — karta decyzji YELLOW poniżej.\n- וּצְפִ֥יר הָעִזִּ֖ים הִגְדִּ֣יל עַד־מְאֹ֑ד וּכְעָצְמ֗וֹ נִשְׁבְּרָה֙ הַקֶּ֣רֶן הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה חָז֤וּת אַרְבַּע֙ תַּחְתֶּ֔יהָ לְאַרְבַּ֖ע רוּח֥וֹת הַשָּׁמָֽיִם ׃ (werset ósmy) oddano „A kozioł urósł bardzo wielki, a gdy stał się mocny, złamał się wielki róg i wyrosły w jego miejsce cztery okazałe ku czterem wiatrom nieba.” — karta decyzji YELLOW poniżej.\n- וּמִן־הָאַחַ֣ת מֵהֶ֔ם יָצָ֥א קֶֽרֶן־אַחַ֖ת מִצְּעִירָ֑ה וַתִּגְדַּל־יֶ֛תֶר אֶל־הַנֶּ֥גֶב וְאֶל־הַמִּזְרָ֖ח וְאֶל־הַצֶּֽבִי ׃ (werset dziewiąty) oddano „A z jednego z nich wyszedł jeden mały róg i urósł bardzo ku południowi, ku wschodowi i ku pięknej ziemi.” — karta decyzji YELLOW poniżej.\n- וַתִּגְדַּ֖ל עַד־צְבָ֣א הַשָּׁמָ֑יִם וַתַּפֵּ֥ל אַ֛רְצָה מִן־הַצָּבָ֥א וּמִן־הַכּוֹכָבִ֖ים וַֽתִּרְמְסֵֽם ׃ (werset dziesiąty) oddano „I urósł aż do wojska nieba, i strącił na ziemię część wojska i gwiazd, i podeptał je.” — karta decyzji YELLOW poniżej.\n- וְעַ֥ד שַֽׂר־הַצָּבָ֖א הִגְדִּ֑יל וּמִמֶּ֨נּוּ֙ [ketiw: הרים] הוּרַ֣ם הַתָּמִ֔יד וְהֻשְׁלַ֖ךְ מְכ֥וֹן מִקְדָּשֽׁוֹ ׃ (werset jedenasty) oddano „I urósł aż do Księcia wojska, i od niego odjęto stałą ofiarę, i strącono miejsce jego świątyni.” — karta decyzji YELLOW poniżej.\n- וְצָבָ֛א תִּנָּתֵ֥ן עַל־הַתָּמִ֖יד בְּפָ֑שַׁע וְתַשְׁלֵ֤ךְ אֱמֶת֙ אַ֔רְצָה וְעָשְׂתָ֖ה וְהִצְלִֽיחָה ׃ (werset dwunasty) oddano „I wojsko zostało oddane wraz ze stałą ofiarą z powodu występku, i strącił prawdę na ziemię, i działał, i mu się powodziło.” — karta decyzji YELLOW poniżej.\n- וָאֶשְׁמְעָ֥ה אֶֽחָד־קָד֖וֹשׁ מְדַבֵּ֑ר וַיֹּאמֶר֩ אֶחָ֨ד קָד֜וֹשׁ לַפַּֽלְמוֹנִ֣י הַֽמְדַבֵּ֗ר עַד־מָתַ֞י הֶחָז֤וֹן הַתָּמִיד֙ וְהַפֶּ֣שַׁע שֹׁמֵ֔ם תֵּ֛ת וְקֹ֥דֶשׁ וְצָבָ֖א מִרְמָֽס ׃ (werset trzynasty) oddano „I usłyszałem jednego świętego mówiącego, i rzekł jeden święty do tego określonego, który mówił: Jak długo widzenie: stała ofiara i występek spustoszenia, wydanie świątyni i wojska na podeptanie?” — karta decyzji YELLOW poniżej.\n- וַיֹּ֣אמֶר אֵלַ֔י עַ֚ד עֶ֣רֶב בֹּ֔קֶר אַלְפַּ֖יִם וּשְׁלֹ֣שׁ מֵא֑וֹת וְנִצְדַּ֖ק קֹֽדֶשׁ ׃ (werset czternasty) oddano „I rzekł do mnie: Do wieczora i poranka: dwa tysiące trzysta; i świątynia zostanie przywrócona do swojej sprawiedliwości.” — karta decyzji YELLOW poniżej.\n- וַיְהִ֗י בִּרְאֹתִ֛י אֲנִ֥י דָנִיֵּ֖אל אֶת־הֶחָז֑וֹן וָאֲבַקְשָׁ֣ה בִינָ֔ה וְהִנֵּ֛ה עֹמֵ֥ד לְנֶגְדִּ֖י כְּמַרְאֵה־גָֽבֶר ׃ (werset piętnasty) oddano „I stało się, gdy ja, Daniel, widziałem widzenie i szukałem zrozumienia, a oto stał naprzeciw mnie ktoś o wyglądzie męża.” — karta decyzji YELLOW poniżej.\n- וָאֶשְׁמַ֥ע קוֹל־אָדָ֖ם בֵּ֣ין אוּלָ֑י וַיִּקְרָא֙ וַיֹּאמַ֔ר גַּבְרִיאֵ֕ל הָבֵ֥ן לְהַלָּ֖ז אֶת־הַמַּרְאֶֽה ׃ (werset szesnasty) oddano „I usłyszałem głos człowieka między Ulaj, który zawołał i rzekł: Gabrielu, daj temu zrozumieć widzenie.” — karta decyzji YELLOW poniżej.\n- וַיָּבֹא֙ אֵ֣צֶל עָמְדִ֔י וּבְבֹא֣וֹ נִבְעַ֔תִּי וָאֶפְּלָ֖ה עַל־פָּנָ֑י וַיֹּ֤אמֶר אֵלַי֙ הָבֵ֣ן בֶּן־אָדָ֔ם כִּ֖י לְעֶת־קֵ֥ץ הֶחָזֽוֹן ׃ (werset siedemnasty) oddano „I przyszedł obok miejsca, gdzie stałem, a gdy przyszedł, przeraziłem się i upadłem na twarz; i rzekł do mnie: Zrozum, synu człowieczy, że widzenie dotyczy czasu końca.” — karta decyzji YELLOW poniżej.\n- וּבְדַבְּר֣וֹ עִמִּ֔י נִרְדַּ֥מְתִּי עַל־פָּנַ֖י אָ֑רְצָה וַיִּ֨גַּע־בִּ֔י וַיַּֽעֲמִידֵ֖נִי עַל־עָמְדִֽי ׃ (werset osiemnasty) oddano „A gdy mówił ze mną, zapadłem w głęboki sen twarzą ku ziemi, i dotknął mnie, i postawił mnie na moim miejscu.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֨אמֶר֙ הִנְנִ֣י מוֹדִֽיעֲךָ֔ אֵ֥ת אֲשֶׁר־יִהְיֶ֖ה בְּאַחֲרִ֣ית הַזָּ֑עַם כִּ֖י לְמוֹעֵ֥ד קֵֽץ ׃ (werset dziewiętnasty) oddano „I rzekł: Oto oznajmiam ci, co będzie w końcu gniewu, bo widzenie dotyczy wyznaczonego czasu końca.” — karta decyzji YELLOW poniżej.\n- הָאַ֥יִל אֲשֶׁר־רָאִ֖יתָ בַּ֣עַל הַקְּרָנָ֑יִם מַלְכֵ֖י מָדַ֥י וּפָרָֽס ׃ (werset dwudziesty) oddano „Baran, którego widziałeś, właściciel dwóch rogów, to królowie Medii i Persji.” — karta decyzji YELLOW poniżej.\n- וְהַצָּפִ֥יר הַשָּׂעִ֖יר מֶ֣לֶךְ יָוָ֑ן וְהַקֶּ֤רֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בֵּין־עֵינָ֔יו ה֖וּא הַמֶּ֥לֶךְ הָרִאשֽׁוֹן ׃ (werset dwudziesty pierwszy) oddano „A kosmaty kozioł to król Jawanu, a wielki róg między jego oczami to pierwszy król.” — karta decyzji YELLOW poniżej.\n- וְהַ֨נִּשְׁבֶּ֔רֶת וַתַּֽעֲמֹ֥דְנָה אַרְבַּ֖ע תַּחְתֶּ֑יהָ אַרְבַּ֧ע מַלְכֻי֛וֹת מִגּ֥וֹי יַעֲמֹ֖דְנָה וְלֹ֥א בְכֹחֽוֹ ׃ (werset dwudziesty drugi) oddano „A to, że się złamał i stanęły cztery w jego miejsce: cztery królestwa powstaną z narodu, lecz nie z jego siłą.” — karta decyzji YELLOW poniżej.\n- וּֽבְאַחֲרִית֙ מַלְכוּתָ֔ם כְּהָתֵ֖ם הַפֹּשְׁעִ֑ים יַעֲמֹ֛ד מֶ֥לֶךְ עַז־פָּנִ֖ים וּמֵבִ֥ין חִידֽוֹת ׃ (werset dwudziesty trzeci) oddano „A pod koniec ich panowania, gdy występki dopełnią miary, powstanie król zuchwałego oblicza i rozumiejący zagadki.” — karta decyzji YELLOW poniżej.\n- וְעָצַ֤ם כֹּחוֹ֙ וְלֹ֣א בְכֹח֔וֹ וְנִפְלָא֥וֹת יַשְׁחִ֖ית וְהִצְלִ֣יחַ וְעָשָׂ֑ה וְהִשְׁחִ֥ית עֲצוּמִ֖ים וְעַם־קְדֹשִֽׁים ׃ (werset dwudziesty czwarty) oddano „I umocni się jego siła, lecz nie własną siłą, i będzie niszczył w sposób zdumiewający, i będzie mu się powodzić, i będzie działał, i zniszczy mocarzy i lud świętych.” — karta decyzji YELLOW poniżej.\n- וְעַל־שִׂכְל֗וֹ וְהִצְלִ֤יחַ מִרְמָה֙ בְּיָד֔וֹ וּבִלְבָב֣וֹ יַגְדִּ֔יל וּבְשַׁלְוָ֖ה יַשְׁחִ֣ית רַבִּ֑ים וְעַ֤ל־שַׂר־שָׂרִים֙ יַעֲמֹ֔ד וּבְאֶ֥פֶס יָ֖ד יִשָּׁבֵֽר ׃ (werset dwudziesty piąty) oddano „I dzięki swojej przebiegłości sprawi, że podstęp będzie się powodził w jego ręce, i wywyższy się w swoim sercu, i w spokoju zniszczy wielu; i powstanie przeciw Księciu książąt, lecz zostanie złamany bez ręki.” — karta decyzji YELLOW poniżej.\n- וּמַרְאֵ֨ה הָעֶ֧רֶב וְהַבֹּ֛קֶר אֲשֶׁ֥ר נֶאֱמַ֖ר אֱמֶ֣ת ה֑וּא וְאַתָּה֙ סְתֹ֣ם הֶֽחָז֔וֹן כִּ֖י לְיָמִ֥ים רַבִּֽים ׃ (werset dwudziesty szósty) oddano „A widzenie wieczora i poranka, które powiedziano, jest prawdą; a ty zapieczętuj widzenie, bo dotyczy wielu dni.” — karta decyzji YELLOW poniżej.\n- וַאֲנִ֣י דָנִיֵּ֗אל נִהְיֵ֤יתִי וְנֶֽחֱלֵ֨יתִי֙ יָמִ֔ים וָאָק֕וּם וָאֶֽעֱשֶׂ֖ה אֶת־מְלֶ֣אכֶת הַמֶּ֑לֶךְ וָאֶשְׁתּוֹמֵ֥ם עַל־הַמַּרְאֶ֖ה וְאֵ֥ין מֵבִֽין ׃ פ (werset dwudziesty siódmy) oddano „A ja, Daniel, osłabłem i chorowałem przez dni; potem wstałem i wykonywałem pracę króla, i byłem zdumiony widzeniem, a nie było rozumiejącego.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH nie występuje, a forma יְהוִה po אֲדֹנָי nie występuje. חֶסֶד nie występuje. אַשְׁרֵי nie występuje. Jedno miejsce ketiw/qere (werset jedenasty (ketiw הרים, qere הוּרַ֣ם)).\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — trzeci rok Belszassara; widzenie po pierwszym (werset pierwszy)\nPropozycja: „W trzecim roku panowania króla Belszassara ukazało mi się widzenie, mnie, Danielowi, po tym, które ukazało mi się na początku” (rekomenduję). Alternatywa: „po widzeniu, które ukazało mi się najpierw”. Uzasadnienie: בִּשְׁנַ֣ת שָׁל֔וֹשׁ לְמַלְכ֖וּת בֵּלְאשַׁצַּ֣ר הַמֶּ֑לֶךְ חָז֞וֹן נִרְאָ֤ה אֵלַי֙ אֲנִ֣י דָנִיֵּ֔אל אַחֲרֵ֛י הַנִּרְאָ֥ה אֵלַ֖י בַּתְּחִלָּֽה ׃ — בַּתְּחִלָּה jako „na początku”; liczbę roku zapisano słownie; imię Belszassar w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 2 — Suza, twierdza; prowincja Elam; kanał Ulaj (werset drugi)\nPropozycja: „byłem w Suzie, twierdzy, która jest w prowincji Elam… a ja byłem nad kanałem Ulaj” (rekomenduję). Alternatywa: „w Suzie, stolicy”. Uzasadnienie: וָֽאֶרְאֶה֮ בֶּחָזוֹן֒ וַיְהִי֙ בִּרְאֹתִ֔י וַאֲנִי֙ בְּשׁוּשַׁ֣ן הַבִּירָ֔ה אֲשֶׁ֖ר בְּעֵילָ֣ם הַמְּדִינָ֑ה וָאֶרְאֶה֙ בֶּֽחָז֔וֹן וַאֲנִ֥י הָיִ֖יתִי עַל־אוּבַ֥ל אוּלָֽי ׃ — הַבִּירָה jako „twierdza”, karta oznacza wybór wobec „stolica”; הַמְּדִינָה jako „prowincja”; אוּבַל jako „kanał”, bez dopisywania „rzeka”. Status: YELLOW.\n\n### YELLOW 3 — jeden baran; dwa wysokie rogi; wyższy później (werset trzeci)\nPropozycja: „jeden baran stał przed kanałem, i miał dwa rogi, a rogi były wysokie, i jeden wyższy od drugiego, a wyższy wyrósł później” (rekomenduję). Alternatywa: „a wyższy wyrastał jako ostatni”. Uzasadnienie: וָאֶשָּׂ֤א עֵינַי֙ וָאֶרְאֶ֔ה וְהִנֵּ֣ה ׀ אַ֣יִל אֶחָ֗ד עֹמֵ֛ד לִפְנֵ֥י הָאֻבָ֖ל וְל֣וֹ קְרָנָ֑יִם וְהַקְּרָנַ֣יִם גְּבֹה֗וֹת וְהָאַחַת֙ גְּבֹהָ֣ה מִן־הַשֵּׁנִ֔ית וְהַ֨גְּבֹהָ֔ה עֹלָ֖ה בָּאַחֲרֹנָֽה ׃ — בָּאַחֲרֹנָה jako „później”, bez rozstrzygania kolejności wzrostu; liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 4 — bodący ku zachodowi; nie było wybawiciela (werset czwarty)\nPropozycja: „barana bodącego ku zachodowi, ku północy i ku południowi… i nie było wybawiciela z jego ręki; i czynił według swojej woli, i urósł w wielkość” (rekomenduję). Alternatywa: „ku morzu”. Uzasadnienie: רָאִ֣יתִי אֶת־הָאַ֡יִל מְנַגֵּחַ֩ יָ֨מָּה וְצָפ֜וֹנָה וָנֶ֗גְבָּה וְכָל־חַיּוֹת֙ לֹֽא־יַֽעַמְד֣וּ לְפָנָ֔יו וְאֵ֥ין מַצִּ֖יל מִיָּד֑וֹ וְעָשָׂ֥ה כִרְצֹנ֖וֹ וְהִגְדִּֽיל ׃ — יָמָּה dosłownie „ku morzu” oddano „ku zachodowi” jako kierunek, karta oznacza ten wybór; negacje לֹא־יַעַמְדוּ i אֵין מַצִּיל zachowano. Status: YELLOW.\n\n### YELLOW 5 — kozioł z zachodu; nie dotykając ziemi; okazały róg (werset piąty)\nPropozycja: „kozioł przychodził z zachodu na powierzchnię całej ziemi, nie dotykając ziemi; a kozioł miał okazały róg między oczami” (rekomenduję). Alternatywa: „kozioł kóz”. Uzasadnienie: וַאֲנִ֣י ׀ הָיִ֣יתִי מֵבִ֗ין וְהִנֵּ֤ה צְפִיר־הָֽעִזִּים֙ בָּ֤א מִן־הַֽמַּעֲרָב֙ עַל־פְּנֵ֣י כָל־הָאָ֔רֶץ וְאֵ֥ין נוֹגֵ֖עַ בָּאָ֑רֶץ וְהַ֨צָּפִ֔יר קֶ֥רֶן חָז֖וּת בֵּ֥ין עֵינָֽיו ׃ — צְפִיר־הָעִזִּים oddano jednym słowem „kozioł”, karta oznacza pominięcie dosłownego „kóz”; קֶרֶן חָזוּת jako „okazały róg”; וְאֵין נוֹגֵעַ בָּאָרֶץ jako „nie dotykając ziemi”. Status: YELLOW.\n\n### YELLOW 6 — właściciel dwóch rogów; gwałtowność siły (werset szósty)\nPropozycja: „przyszedł do barana, właściciela dwóch rogów… i pobiegł ku niemu w gwałtowności swojej siły” (rekomenduję). Alternatywa: „pana dwóch rogów”. Uzasadnienie: וַיָּבֹ֗א עַד־הָאַ֨יִל֙ בַּ֣עַל הַקְּרָנַ֔יִם אֲשֶׁ֣ר רָאִ֔יתִי עֹמֵ֖ד לִפְנֵ֣י הָאֻבָ֑ל וַיָּ֥רָץ אֵלָ֖יו בַּחֲמַ֥ת כֹּחֽוֹ ׃ — בַּעַל הַקְּרָנַיִם jako „właściciel dwóch rogów”, zgodnie z wersetem dwudziestym; בַּחֲמַת כֹּחוֹ jako „w gwałtowności swojej siły”. Status: YELLOW.\n\n### YELLOW 7 — złamane dwa rogi; podeptany; nie było wybawiciela (werset siódmy)\nPropozycja: „uderzył barana, i złamał jego dwa rogi, a w baranie nie było siły, by stanąć przed nim; i rzucił go na ziemię, i podeptał go, i nie było wybawiciela dla barana z jego ręki” (rekomenduję). Alternatywa: „nie było nikogo, kto by wybawił barana”. Uzasadnienie: וּרְאִיתִ֞יו מַגִּ֣יעַ ׀ אֵ֣צֶל הָאַ֗יִל וַיִּתְמַרְמַ֤ר אֵלָיו֙ וַיַּ֣ךְ אֶת־הָאַ֔יִל וַיְשַׁבֵּר֙ אֶת־שְׁתֵּ֣י קְרָנָ֔יו וְלֹא־הָ֥יָה כֹ֛חַ בָּאַ֖יִל לַעֲמֹ֣ד לְפָנָ֑יו וַיַּשְׁלִיכֵ֤הוּ אַ֨רְצָה֙ וַֽיִּרְמְסֵ֔הוּ וְלֹא־הָיָ֥ה מַצִּ֛יל לָאַ֖יִל מִיָּדֽוֹ ׃ — וַיִּתְמַרְמַר אֵלָיו jako „rozgniewał się na niego”; negacje zachowano; liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 8 — kozioł bardzo wielki; wielki róg złamany; cztery okazałe (werset ósmy)\nPropozycja: „kozioł urósł bardzo wielki, a gdy stał się mocny, złamał się wielki róg i wyrosły w jego miejsce cztery okazałe ku czterem wiatrom nieba” (rekomenduję). Alternatywa: „cztery okazałe rogi”. Uzasadnienie: וּצְפִ֥יר הָעִזִּ֖ים הִגְדִּ֣יל עַד־מְאֹ֑ד וּכְעָצְמ֗וֹ נִשְׁבְּרָה֙ הַקֶּ֣רֶן הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה חָז֤וּת אַרְבַּע֙ תַּחְתֶּ֔יהָ לְאַרְבַּ֖ע רוּח֥וֹת הַשָּׁמָֽיִם ׃ — חָזוּת אַרְבַּע bez rzeczownika „rogi” oddano „cztery okazałe”, bez dopisywania rzeczownika, karta oznacza ten wybór; liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 9 — mały róg; południe, wschód i piękna ziemia (werset dziewiąty)\nPropozycja: „z jednego z nich wyszedł jeden mały róg i urósł bardzo ku południowi, ku wschodowi i ku pięknej ziemi” (rekomenduję). Alternatywa: „ku ozdobie”. Uzasadnienie: וּמִן־הָאַחַ֣ת מֵהֶ֔ם יָצָ֥א קֶֽרֶן־אַחַ֖ת מִצְּעִירָ֑ה וַתִּגְדַּל־יֶ֛תֶר אֶל־הַנֶּ֥גֶב וְאֶל־הַמִּזְרָ֖ח וְאֶל־הַצֶּֽבִי ׃ — הַצֶּבִי dosłownie „piękność, ozdoba” oddano „piękna ziemia”, karta oznacza doprecyzowanie „ziemia”; מִצְּעִירָה jako „mały”. Status: YELLOW.\n\n### YELLOW 10 — aż do wojska nieba; gwiazdy podeptane (werset dziesiąty)\nPropozycja: „urósł aż do wojska nieba, i strącił na ziemię część wojska i gwiazd, i podeptał je” (rekomenduję). Alternatywa: „i niektóre z wojska i gwiazd”. Uzasadnienie: וַתִּגְדַּ֖ל עַד־צְבָ֣א הַשָּׁמָ֑יִם וַתַּפֵּ֥ל אַ֛רְצָה מִן־הַצָּבָ֥א וּמִן־הַכּוֹכָבִ֖ים וַֽתִּרְמְסֵֽם ׃ — מִן־הַצָּבָא וּמִן־הַכּוֹכָבִים jako „część wojska i gwiazd”; צְבָא הַשָּׁמַיִם jako „wojsko nieba”, bez rozstrzygania, kim jest wojsko. Status: YELLOW.\n\n### YELLOW 11 — Książę wojska; stała ofiara odjęta; ketiw/qere (werset jedenasty)\nPropozycja: „urósł aż do Księcia wojska, i od niego odjęto stałą ofiarę, i strącono miejsce jego świątyni” (rekomenduję). Alternatywa: „to, co nieustanne”. Uzasadnienie: וְעַ֥ד שַֽׂר־הַצָּבָ֖א הִגְדִּ֑יל וּמִמֶּ֨נּוּ֙ [ketiw: הרים] הוּרַ֣ם הַתָּמִ֔יד וְהֻשְׁלַ֖ךְ מְכ֥וֹן מִקְדָּשֽׁוֹ ׃ — הַתָּמִיד oddano „stała ofiara”, karta oznacza doprecyzowanie „ofiara” wobec dosłownego „to, co nieustanne”; Przekład idzie za qere הוּרַם „odjęto”, ketiw ma formę czynną; שַׂר־הַצָּבָא jako „Książę wojska” wielką literą. Status: YELLOW.\n\n### YELLOW 12 — wojsko oddane; prawda strącona na ziemię (werset dwunasty)\nPropozycja: „wojsko zostało oddane wraz ze stałą ofiarą z powodu występku, i strącił prawdę na ziemię, i działał, i mu się powodziło” (rekomenduję). Alternatywa: „w występku”. Uzasadnienie: וְצָבָ֛א תִּנָּתֵ֥ן עַל־הַתָּמִ֖יד בְּפָ֑שַׁע וְתַשְׁלֵ֤ךְ אֱמֶת֙ אַ֔רְצָה וְעָשְׂתָ֖ה וְהִצְלִֽיחָה ׃ — בְּפָשַׁע oddano „z powodu występku”, karta oznacza wybór przyimka; podmiot czasownika „strącił” pozostawiono jak w oryginale, bez nazywania go. Status: YELLOW.\n\n### YELLOW 13 — jeden święty; ten określony; jak długo (werset trzynasty)\nPropozycja: „usłyszałem jednego świętego mówiącego, i rzekł jeden święty do tego określonego, który mówił: Jak długo widzenie: stała ofiara i występek spustoszenia, wydanie świątyni i wojska na podeptanie?” (rekomenduję). Alternatywa: „do pewnego świętego”. Uzasadnienie: וָאֶשְׁמְעָ֥ה אֶֽחָד־קָד֖וֹשׁ מְדַבֵּ֑ר וַיֹּאמֶר֩ אֶחָ֨ד קָד֜וֹשׁ לַפַּֽלְמוֹנִ֣י הַֽמְדַבֵּ֗ר עַד־מָתַ֞י הֶחָז֤וֹן הַתָּמִיד֙ וְהַפֶּ֣שַׁע שֹׁמֵ֔ם תֵּ֛ת וְקֹ֥דֶשׁ וְצָבָ֖א מִרְמָֽס ׃ — לַפַּלְמוֹנִי oddano „do tego określonego”, karta oznacza ten wybór wobec „do pewnego”; pytanie עַד־מָתַי zachowano; הַפֶּשַׁע שֹׁמֵם jako „występek spustoszenia”. Status: YELLOW.\n\n### YELLOW 14 — wieczór i poranek; dwa tysiące trzysta; świątynia przywrócona (werset czternasty)\nPropozycja: „Do wieczora i poranka: dwa tysiące trzysta; i świątynia zostanie przywrócona do swojej sprawiedliwości” (rekomenduję). Alternatywa: „i świętość zostanie usprawiedliwiona”. Uzasadnienie: וַיֹּ֣אמֶר אֵלַ֔י עַ֚ד עֶ֣רֶב בֹּ֔קֶר אַלְפַּ֖יִם וּשְׁלֹ֣שׁ מֵא֑וֹת וְנִצְדַּ֖ק קֹֽדֶשׁ ׃ — עֶרֶב בֹּקֶר אַלְפַּיִם וּשְׁלֹשׁ מֵאוֹת zapisano słownie bez przeliczania na dni ani lata; וְנִצְדַּק קֹדֶשׁ oddano „świątynia zostanie przywrócona do swojej sprawiedliwości”, karta oznacza ten wybór wobec dosłownego „świętość zostanie usprawiedliwiona”. Status: YELLOW.\n\n### YELLOW 15 — szukałem zrozumienia; wygląd męża; głos między Ulaj (wersety piętnasty–szesnasty)\nPropozycja: „szukałem zrozumienia, a oto stał naprzeciw mnie ktoś o wyglądzie męża” oraz „usłyszałem głos człowieka między Ulaj… Gabrielu, daj temu zrozumieć widzenie” (rekomenduję). Alternatywa: „głos ludzki spomiędzy brzegów Ulaj”. Uzasadnienie: וַיְהִ֗י בִּרְאֹתִ֛י אֲנִ֥י דָנִיֵּ֖אל אֶת־הֶחָז֑וֹן וָאֲבַקְשָׁ֣ה בִינָ֔ה וְהִנֵּ֛ה עֹמֵ֥ד לְנֶגְדִּ֖י כְּמַרְאֵה־גָֽבֶר ׃ oraz וָאֶשְׁמַ֥ע קוֹל־אָדָ֖ם בֵּ֣ין אוּלָ֑י וַיִּקְרָא֙ וַיֹּאמַ֔ר גַּבְרִיאֵ֕ל הָבֵ֥ן לְהַלָּ֖ז אֶת־הַמַּרְאֶֽה ׃ — בֵּין אוּלָי oddano dosłownie „między Ulaj”, bez dopisywania „brzegów”, karta oznacza ten wybór; קוֹל־אָדָם jako „głos człowieka”; imię Gabriel w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 16 — synu człowieczy; czas końca; głęboki sen (wersety siedemnasty–osiemnasty)\nPropozycja: „Zrozum, synu człowieczy, że widzenie dotyczy czasu końca” oraz „zapadłem w głęboki sen twarzą ku ziemi, i dotknął mnie, i postawił mnie na moim miejscu” (rekomenduję). Alternatywa: „na czas końca”. Uzasadnienie: וַיָּבֹא֙ אֵ֣צֶל עָמְדִ֔י וּבְבֹא֣וֹ נִבְעַ֔תִּי וָאֶפְּלָ֖ה עַל־פָּנָ֑י וַיֹּ֤אמֶר אֵלַי֙ הָבֵ֣ן בֶּן־אָדָ֔ם כִּ֖י לְעֶת־קֵ֥ץ הֶחָזֽוֹן ׃ oraz וּבְדַבְּר֣וֹ עִמִּ֔י נִרְדַּ֥מְתִּי עַל־פָּנַ֖י אָ֑רְצָה וַיִּ֨גַּע־בִּ֔י וַיַּֽעֲמִידֵ֖נִי עַל־עָמְדִֽי ׃ — לְעֶת־קֵץ jako „czasu końca”; נִרְדַּמְתִּי jako „zapadłem w głęboki sen”; עַל־עָמְדִי jako „na moim miejscu”, dosłownie „na moim staniu”. Status: YELLOW.\n\n### YELLOW 17 — koniec gniewu; wyznaczony czas końca (werset dziewiętnasty)\nPropozycja: „oznajmiam ci, co będzie w końcu gniewu, bo widzenie dotyczy wyznaczonego czasu końca” (rekomenduję). Alternatywa: „w czasie końca gniewu”. Uzasadnienie: וַיֹּ֨אמֶר֙ הִנְנִ֣י מוֹדִֽיעֲךָ֔ אֵ֥ת אֲשֶׁר־יִהְיֶ֖ה בְּאַחֲרִ֣ית הַזָּ֑עַם כִּ֖י לְמוֹעֵ֥ד קֵֽץ ׃ — בְּאַחֲרִית הַזָּעַם jako „w końcu gniewu”; לְמוֹעֵד קֵץ jako „wyznaczonego czasu końca”, bez datowania. Status: YELLOW.\n\n### YELLOW 18 — królowie Medii i Persji; kosmaty kozioł; król Jawanu (wersety dwudziesty–dwudziesty pierwszy)\nPropozycja: „Baran… to królowie Medii i Persji” oraz „kosmaty kozioł to król Jawanu, a wielki róg między jego oczami to pierwszy król” (rekomenduję). Alternatywa: „król Grecji”. Uzasadnienie: הָאַ֥יִל אֲשֶׁר־רָאִ֖יתָ בַּ֣עַל הַקְּרָנָ֑יִם מַלְכֵ֖י מָדַ֥י וּפָרָֽס ׃ oraz וְהַצָּפִ֥יר הַשָּׂעִ֖יר מֶ֣לֶךְ יָוָ֑ן וְהַקֶּ֤רֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בֵּין־עֵינָ֔יו ה֖וּא הַמֶּ֥לֶךְ הָרִאשֽׁוֹן ׃ — מָדַי וּפָרָס jako „Media i Persja”, יָוָן jako „Jawan” w transliteracji, bez zamiany na późniejszą nazwę, karta oznacza ten wybór; הַצָּפִיר הַשָּׂעִיר jako „kosmaty kozioł”. Status: YELLOW.\n\n### YELLOW 19 — cztery królestwa z narodu; nie z jego siłą (werset dwudziesty drugi)\nPropozycja: „cztery królestwa powstaną z narodu, lecz nie z jego siłą” (rekomenduję). Alternatywa: „lecz nie jego mocą”. Uzasadnienie: וְהַ֨נִּשְׁבֶּ֔רֶת וַתַּֽעֲמֹ֥דְנָה אַרְבַּ֖ע תַּחְתֶּ֑יהָ אַרְבַּ֧ע מַלְכֻי֛וֹת מִגּ֥וֹי יַעֲמֹ֖דְנָה וְלֹ֥א בְכֹחֽוֹ ׃ — מִגּוֹי יַעֲמֹדְנָה וְלֹא בְכֹחוֹ oddano z zachowaniem negacji; liczby zapisano słownie; królestw nie nazwano. Status: YELLOW.\n\n### YELLOW 20 — koniec panowania; król zuchwałego oblicza; zagadki (werset dwudziesty trzeci)\nPropozycja: „pod koniec ich panowania, gdy występki dopełnią miary, powstanie król zuchwałego oblicza i rozumiejący zagadki” (rekomenduję). Alternatywa: „gdy występni dopełnią miary”. Uzasadnienie: וּֽבְאַחֲרִית֙ מַלְכוּתָ֔ם כְּהָתֵ֖ם הַפֹּשְׁעִ֑ים יַעֲמֹ֛ד מֶ֥לֶךְ עַז־פָּנִ֖ים וּמֵבִ֥ין חִידֽוֹת ׃ — כְּהָתֵם הַפֹּשְׁעִים oddano „gdy występki dopełnią miary”, karta oznacza zamianę podmiotu osobowego na rzeczownik; עַז־פָּנִים jako „zuchwałego oblicza”; חִידוֹת jako „zagadki”. Status: YELLOW.\n\n### YELLOW 21 — siła nie własna; zdumiewające niszczenie; lud świętych (werset dwudziesty czwarty)\nPropozycja: „umocni się jego siła, lecz nie własną siłą, i będzie niszczył w sposób zdumiewający… i zniszczy mocarzy i lud świętych” (rekomenduję). Alternatywa: „i będzie mu się wiodło”. Uzasadnienie: וְעָצַ֤ם כֹּחוֹ֙ וְלֹ֣א בְכֹח֔וֹ וְנִפְלָא֥וֹת יַשְׁחִ֖ית וְהִצְלִ֣יחַ וְעָשָׂ֑ה וְהִשְׁחִ֥ית עֲצוּמִ֖ים וְעַם־קְדֹשִֽׁים ׃ — וְלֹא בְכֹחוֹ negację zachowano; וְנִפְלָאוֹת יַשְׁחִית jako „będzie niszczył w sposób zdumiewający”; עַם־קְדֹשִׁים jako „lud świętych”. Status: YELLOW.\n\n### YELLOW 22 — przebiegłość i podstęp; w spokoju; Książę książąt; bez ręki (werset dwudziesty piąty)\nPropozycja: „dzięki swojej przebiegłości sprawi, że podstęp będzie się powodził w jego ręce… i w spokoju zniszczy wielu; i powstanie przeciw Księciu książąt, lecz zostanie złamany bez ręki” (rekomenduję). Alternatywa: „w bezpieczeństwie”. Uzasadnienie: וְעַל־שִׂכְל֗וֹ וְהִצְלִ֤יחַ מִרְמָה֙ בְּיָד֔וֹ וּבִלְבָב֣וֹ יַגְדִּ֔יל וּבְשַׁלְוָ֖ה יַשְׁחִ֣ית רַבִּ֑ים וְעַ֤ל־שַׂר־שָׂרִים֙ יַעֲמֹ֔ד וּבְאֶ֥פֶס יָ֖ד יִשָּׁבֵֽר ׃ — עַל־שִׂכְלוֹ jako „dzięki swojej przebiegłości”; וּבְשַׁלְוָה jako „w spokoju”, karta oznacza wybór wobec „w bezpieczeństwie”; וּבְאֶפֶס יָד יִשָּׁבֵר jako „zostanie złamany bez ręki”, bez dopisywania sprawcy. Status: YELLOW.\n\n### YELLOW 23 — widzenie jest prawdą; zapieczętuj widzenie (werset dwudziesty szósty)\nPropozycja: „widzenie wieczora i poranka, które powiedziano, jest prawdą; a ty zapieczętuj widzenie, bo dotyczy wielu dni” (rekomenduję). Alternatywa: „bo to na wiele dni”. Uzasadnienie: וּמַרְאֵ֨ה הָעֶ֧רֶב וְהַבֹּ֛קֶר אֲשֶׁ֥ר נֶאֱמַ֖ר אֱמֶ֣ת ה֑וּא וְאַתָּה֙ סְתֹ֣ם הֶֽחָז֔וֹן כִּ֖י לְיָמִ֥ים רַבִּֽים ׃ — אֱמֶת הוּא jako „jest prawdą”; סְתֹם הֶחָזוֹן jako „zapieczętuj widzenie”; לְיָמִים רַבִּים jako „wielu dni”, bez liczby. Status: YELLOW.\n\n### YELLOW 24 — osłabłem i chorowałem; praca króla; nie było rozumiejącego (werset dwudziesty siódmy)\nPropozycja: „ja, Daniel, osłabłem i chorowałem przez dni; potem wstałem i wykonywałem pracę króla, i byłem zdumiony widzeniem, a nie było rozumiejącego” (rekomenduję). Alternatywa: „byłem oszołomiony widzeniem”. Uzasadnienie: וַאֲנִ֣י דָנִיֵּ֗אל נִהְיֵ֤יתִי וְנֶֽחֱלֵ֨יתִי֙ יָמִ֔ים וָאָק֕וּם וָאֶֽעֱשֶׂ֖ה אֶת־מְלֶ֣אכֶת הַמֶּ֑לֶךְ וָאֶשְׁתּוֹמֵ֥ם עַל־הַמַּרְאֶ֖ה וְאֵ֥ין מֵבִֽין ׃ פ — נִהְיֵיתִי וְנֶחֱלֵיתִי jako „osłabłem i chorowałem”; וָאֶשְׁתּוֹמֵם jako „byłem zdumiony”; וְאֵין מֵבִין negację zachowano jako „nie było rozumiejącego”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.DAN.8",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się widzeniem w Suzie nad kanałem Ulaj, a kończy Danielem osłabłym, chorym i zdumionym, przy którym nie było rozumiejącego. W środku stoją baran i kozioł, mały róg, odjęta stała ofiara, prawda strącona na ziemię oraz Gabriel posłany, by dać zrozumieć widzenie.\n\nPytania: Czy pytam „jak długo” z ufnością, że odpowiedź należy do Boga? Czy szukam zrozumienia, zamiast samemu dopowiadać zakończenie? Czy wracam do codziennej pracy także po widzeniu, które mnie przeraziło?\n\nGest na dziś: nazwij dziś jedną sprawę, w której prawda wydaje się strącona na ziemię, i powierz ją Bogu w modlitwie zamiast w gniewie.\n\nModlitwa: Panie, daj mi zrozumieć tyle, ile trzeba na dziś, i zachowaj mnie przy prawdzie, aż świątynia zostanie przywrócona do swojej sprawiedliwości. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
