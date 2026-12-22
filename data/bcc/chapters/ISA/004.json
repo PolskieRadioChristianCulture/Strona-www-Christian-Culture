@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 4",
   "expectedVerseCount": 6,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.52.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,21 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-SNG8-ISA1-ISA9"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/4/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/4/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Latorośl PANA",
+      "title": "Siedem kobiet i jedno imię",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Latorośl PANA i osłona Syjonu",
+      "startVerse": 2,
       "endVerse": 6
     }
   ],
@@ -34,7 +39,7 @@
     {
       "id": "ISA.4.1",
       "number": 1,
-      "text": "I pochwyci siedem kobiet jednego męża w owym dniu, mówiąc: Swój chleb będziemy jeść i swoją odzież nosić; tylko niech twoje imię będzie nad nami wzywane — zdejmij naszą hańbę!",
+      "text": "I uchwycą się siedem kobiet jednego mężczyzny w owym dniu, mówiąc: „Chleb nasz będziemy jadły i szatę naszą będziemy nosiły; tylko niech twoje imię będzie przyzywane nad nami — zdejmij naszą hańbę!”",
       "sourceRefs": [
         "orig.ISA.4.1"
       ]
@@ -42,7 +47,7 @@
     {
       "id": "ISA.4.2",
       "number": 2,
-      "text": "W owym dniu latorośl PANA będzie ku ozdobie i chwale, a owoc ziemi ku dumie i ozdobie dla ocalałych Izraela.",
+      "text": "W owym dniu Latorośl PANA będzie ku pięknu i ku chwale, a owoc ziemi ku majestatowi i ku ozdobie dla ocalałych Izraela.",
       "sourceRefs": [
         "orig.ISA.4.2"
       ]
@@ -50,7 +55,7 @@
     {
       "id": "ISA.4.3",
       "number": 3,
-      "text": "I stanie się: kto pozostanie na Syjonie i kto zostanie w Jerozolimie, świętym będzie nazwany — każdy zapisany do życia w Jerozolimie —",
+      "text": "I stanie się: kto pozostanie na Syjonie i kto ocaleje w Jerozolimie, nazwany będzie świętym — każdy zapisany do życia w Jerozolimie,",
       "sourceRefs": [
         "orig.ISA.4.3"
       ]
@@ -58,7 +63,7 @@
     {
       "id": "ISA.4.4",
       "number": 4,
-      "text": "gdy Pan obmyje brud córek Syjonu i zmyje krew Jerozolimy z jej wnętrza duchem sądu i duchem spalenia.",
+      "text": "gdy Pan obmyje brud córek Syjonu i spłucze krew Jerozolimy z jej wnętrza duchem sądu i duchem palenia.",
       "sourceRefs": [
         "orig.ISA.4.4"
       ]
@@ -66,7 +71,7 @@
     {
       "id": "ISA.4.5",
       "number": 5,
-      "text": "I stworzy PAN nad całym miejscem góry Syjon i nad jej zgromadzeniami obłok dymu we dnie i blask ognia płonącego w nocy, bo nad całą chwałą będzie baldachim.",
+      "text": "I stworzy PAN nad całym miejscem góry Syjon i nad jej zgromadzeniami obłok za dnia i dym, a nocą blask ognia płonącego; bo nad całą chwałą będzie osłona.",
       "sourceRefs": [
         "orig.ISA.4.5"
       ]
@@ -74,7 +79,7 @@
     {
       "id": "ISA.4.6",
       "number": 6,
-      "text": "I będzie szałas na cień we dnie przed upałem, na schronienie i ukrycie przed burzą i deszczem.",
+      "text": "I będzie szałas cieniem za dnia przed skwarem i schronieniem oraz osłoną przed ulewą i przed deszczem.",
       "sourceRefs": [
         "orig.ISA.4.6"
       ]
@@ -84,46 +89,46 @@
     {
       "id": "orig.ISA.4.1",
       "verseNumber": 1,
-      "text": "וְהֶחֱזִיקוּ שֶׁבַע נָשִׁים בְּאִישׁ אֶחָד בַּיּוֹם הַהוּא לֵאמֹר לַחְמֵנוּ נֹאכֵל וְשִׂמְלָתֵנוּ נִלְבָּשׁ רַק יִקָּרֵא שִׁמְךָ עָלֵינוּ אֱסֹף חֶרְפָּתֵֽנוּ Lematy (Strong): 2388, 7651, 802, 376, 259, 3117, 1931, 559, 3899, 398, 8071, 3847, 7535, 7121, 8034, 5921, 622, 2781."
+      "text": "וְהֶחֱזִיקוּ֩ שֶׁ֨בַע נָשִׁ֜ים בְּאִ֣ישׁ אֶחָ֗ד בַּיּ֤וֹם הַהוּא֙ לֵאמֹ֔ר לַחְמֵ֣נוּ נֹאכֵ֔ל וְשִׂמְלָתֵ֖נוּ נִלְבָּ֑שׁ רַ֗ק יִקָּרֵ֤א שִׁמְךָ֙ עָלֵ֔ינוּ אֱסֹ֖ף חֶרְפָּתֵֽנוּ ׃ ס Lematy: וְהֶחֱזִיקוּ֩ (c/2388); שֶׁ֨בַע (7651); נָשִׁ֜ים (802); בְּאִ֣ישׁ (b/376); אֶחָ֗ד (259); בַּיּ֤וֹם (b/3117); הַהוּא֙ (d/1931); לֵאמֹ֔ר (l/559); לַחְמֵ֣נוּ (3899); נֹאכֵ֔ל (398); וְשִׂמְלָתֵ֖נוּ (c/8071); נִלְבָּ֑שׁ (3847); רַ֗ק (7535); יִקָּרֵ֤א (7121); שִׁמְךָ֙ (8034); עָלֵ֔ינוּ (5921 a); אֱסֹ֖ף (622); חֶרְפָּתֵֽנוּ (2781)."
     },
     {
       "id": "orig.ISA.4.2",
       "verseNumber": 2,
-      "text": "בַּיּוֹם הַהוּא יִֽהְיֶה צֶמַח יְהוָה לִצְבִי וּלְכָבוֹד וּפְרִי הָאָרֶץ לְגָאוֹן וּלְתִפְאֶרֶת לִפְלֵיטַת יִשְׂרָאֵֽל Lematy (Strong): 3117, 1931, 1961, 6780, 3068, 6643, 3519, 6529, 776, 1347, 8597, 6413, 3478."
+      "text": "בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ צֶ֣מַח יְהוָ֔ה לִצְבִ֖י וּלְכָב֑וֹד וּפְרִ֤י הָאָ֨רֶץ֙ לְגָא֣וֹן וּלְתִפְאֶ֔רֶת לִפְלֵיטַ֖ת יִשְׂרָאֵֽל ׃ Lematy: בַּיּ֣וֹם (b/3117); הַה֗וּא (d/1931); יִֽהְיֶה֙ (1961); צֶ֣מַח (6780); יְהוָ֔ה (3068); לִצְבִ֖י (l/6643 a); וּלְכָב֑וֹד (c/l/3519); וּפְרִ֤י (c/6529); הָאָ֨רֶץ֙ (d/776); לְגָא֣וֹן (l/1347); וּלְתִפְאֶ֔רֶת (c/l/8597); לִפְלֵיטַ֖ת (l/6413); יִשְׂרָאֵֽל (3478)."
     },
     {
       "id": "orig.ISA.4.3",
       "verseNumber": 3,
-      "text": "וְהָיָה הַנִּשְׁאָר בְּצִיּוֹן וְהַנּוֹתָר בִּירוּשָׁלִַם קָדוֹשׁ יֵאָמֶר לוֹ כָּל הַכָּתוּב לַחַיִּים בִּירוּשָׁלִָֽם Lematy (Strong): 1961, 7604, 6726, 3498, 3389, 6918, 559, 3605, 3789, 2416, 3389."
+      "text": "וְהָיָ֣ה ׀ הַנִּשְׁאָ֣ר בְּצִיּ֗וֹן וְהַנּוֹתָר֙ בִּיר֣וּשָׁלִַ֔ם קָד֖וֹשׁ יֵאָ֣מֶר ל֑וֹ כָּל־הַכָּת֥וּב לַחַיִּ֖ים בִּירוּשָׁלִָֽם ׃ Lematy: וְהָיָ֣ה (c/1961); הַנִּשְׁאָ֣ר (d/7604); בְּצִיּ֗וֹן (b/6726); וְהַנּוֹתָר֙ (c/d/3498); בִּיר֣וּשָׁלִַ֔ם (b/3389); קָד֖וֹשׁ (6918); יֵאָ֣מֶר (559); ל֑וֹ (l); כָּל (3605); הַכָּת֥וּב (d/3789); לַחַיִּ֖ים (l/2416 e); בִּירוּשָׁלִָֽם (b/3389)."
     },
     {
       "id": "orig.ISA.4.4",
       "verseNumber": 4,
-      "text": "אִם רָחַץ אֲדֹנָי אֵת צֹאַת בְּנוֹת צִיּוֹן וְאֶת דְּמֵי יְרוּשָׁלִַם יָדִיחַ מִקִּרְבָּהּ בְּרוּחַ מִשְׁפָּט וּבְרוּחַ בָּעֵֽר Lematy (Strong): 518, 7364, 136, 853, 6675, 1323, 6726, 853, 1818, 3389, 1740, 7130, 7307, 4941, 7307, 1197."
+      "text": "אִ֣ם ׀ רָחַ֣ץ אֲדֹנָ֗י אֵ֚ת צֹאַ֣ת בְּנוֹת־צִיּ֔וֹן וְאֶת־דְּמֵ֥י יְרוּשָׁלִַ֖ם יָדִ֣יחַ מִקִּרְבָּ֑הּ בְּר֥וּחַ מִשְׁפָּ֖ט וּבְר֥וּחַ בָּעֵֽר ׃ Lematy: אִ֣ם (518 a); רָחַ֣ץ (7364); אֲדֹנָ֗י (136); אֵ֚ת (853); צֹאַ֣ת (6675); בְּנוֹת (1323); צִיּ֔וֹן (6726); וְאֶת (c/853); דְּמֵ֥י (1818); יְרוּשָׁלִַ֖ם (3389); יָדִ֣יחַ (1740); מִקִּרְבָּ֑הּ (m/7130); בְּר֥וּחַ (b/7307); מִשְׁפָּ֖ט (4941); וּבְר֥וּחַ (c/b/7307); בָּעֵֽר (1197 a)."
     },
     {
       "id": "orig.ISA.4.5",
       "verseNumber": 5,
-      "text": "וּבָרָא יְהוָה עַל כָּל מְכוֹן הַר צִיּוֹן וְעַל מִקְרָאֶהָ עָנָן יוֹמָם וְעָשָׁן וְנֹגַהּ אֵשׁ לֶהָבָה לָיְלָה כִּי עַל כָּל כָּבוֹד חֻפָּֽה Lematy (Strong): 1254, 3068, 5921, 3605, 4349, 2022, 6726, 5921, 4744, 6051, 3119, 6227, 5051, 784, 3852, 3915, 3588, 5921, 3605, 3519, 2646."
+      "text": "וּבָרָ֣א יְהוָ֡ה עַל֩ כָּל־מְכ֨וֹן הַר־צִיּ֜וֹן וְעַל־מִקְרָאֶ֗הָ עָנָ֤ן ׀ יוֹמָם֙ וְעָשָׁ֔ן וְנֹ֛גַהּ אֵ֥שׁ לֶהָבָ֖ה לָ֑יְלָה כִּ֥י עַל־כָּל־כָּב֖וֹד חֻפָּֽה ׃ Lematy: וּבָרָ֣א (c/1254 a); יְהוָ֡ה (3068); עַל֩ (5921 a); כָּל (3605); מְכ֨וֹן (4349); הַר (2022); צִיּ֜וֹן (6726); וְעַל (c/5921 a); מִקְרָאֶ֗הָ (4744); עָנָ֤ן (6051); יוֹמָם֙ (3119); וְעָשָׁ֔ן (c/6227); וְנֹ֛גַהּ (c/5051); אֵ֥שׁ (784); לֶהָבָ֖ה (3852); לָ֑יְלָה (3915); כִּ֥י (3588 a); עַל (5921 a); כָּל (3605); כָּב֖וֹד (3519); חֻפָּֽה (2646)."
     },
     {
       "id": "orig.ISA.4.6",
       "verseNumber": 6,
-      "text": "וְסֻכָּה תִּהְיֶה לְצֵל יוֹמָם מֵחֹרֶב וּלְמַחְסֶה וּלְמִסְתּוֹר מִזֶּרֶם וּמִמָּטָֽר Lematy (Strong): 5521, 1961, 6738, 3119, 2721, 4268, 4563, 2230, 4306."
+      "text": "וְסֻכָּ֛ה תִּהְיֶ֥ה לְצֵל־יוֹמָ֖ם מֵחֹ֑רֶב וּלְמַחְסֶה֙ וּלְמִסְתּ֔וֹר מִזֶּ֖רֶם וּמִמָּטָֽר ׃ פ Lematy: וְסֻכָּ֛ה (c/5521); תִּהְיֶ֥ה (1961); לְצֵל (l/6738); יוֹמָ֖ם (3119); מֵחֹ֑רֶב (m/2721 a); וּלְמַחְסֶה֙ (c/l/4268); וּלְמִסְתּ֔וֹר (c/l/4563); מִזֶּ֖רֶם (m/2230); וּמִמָּטָֽר (c/m/4306)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.4.1",
+      "id": "study.ISA.4",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: krótki rozdział przejścia: po sądzie nad córkami Syjonu obraz hańby, a potem latorośl, święta resztka i osłona chwały. Łuk rozdziału: siedem kobiet i jeden mąż → latorośl PANA ku chwale → resztka święta, zapisana do życia → obmycie brudu i krwi duchem sądu i spalenia → obłok we dnie i ogień w nocy → szałas na cień i schronienie. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. צֶמַח יְהוָה „latorośl PANA” — obraz wzrostu po spustoszeniu; przekład nie dopisuje utożsamień, zostawia obraz oryginału. Obłok i ogień nawiązują do wędrówki ludu; tu osłaniają górę Syjon i jej zgromadzenia, a baldachim jest nad całą chwałą. Zapisany do życia — resztka nie jest anonimowa; każdy jest zapisany, nazwany świętym. Karty decyzji צֶמַח יְהוָה (werset drugi). A) „latorośl PANA” (rekomenduję; obraz roślinny oryginału, bez dopisywania utożsamień) czy B) „odrośl PANA” (synonim, mniej utrwalony w polszczyźnie biblijnej)? Status: YELLOW. אִם רָחַץ (werset czwarty). A) „gdy Pan obmyje” (rekomenduję; spójnik warunkowo-czasowy w kontekście zapowiedzi) czy B) „jeśli Pan obmyje” (warunek otwarty, słabiej łączy się z poprzednim wersetem)? Status: YELLOW. חֻפָּה (werset piąty). A) „baldachim” (rekomenduję; osłona nad chwałą) czy B) „zasłona ślubna” (dosłowniej wobec zwyczaju, węższy obraz)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: siedem kobiet uchwytujących się jednego mężczyzny w owym dniu, chleb własny i szata własna, imię przyzywane nad nimi i zdjęcie hańby, Latorośl PANA ku pięknu i ku chwale oraz owoc ziemi ku majestatowi i ku ozdobie dla ocalałych Izraela, pozostali na Syjonie i ocalali w Jerozolimie nazwani świętymi i zapisani do życia, obmycie brudu córek Syjonu i spłukanie krwi Jerozolimy duchem sądu i duchem palenia, stworzony przez PANA obłok za dnia i dym oraz blask ognia płonącego nocą nad górą Syjon i jej zgromadzeniami, osłona nad całą chwałą, szałas cieniem przed skwarem i schronieniem przed ulewą i deszczem.\n- והחזיקו שבע נשים באיש אחד ביום ההוא לאמר לחמנו נאכל ושמלתנו נלבש רק יקרא שמך עלינו אסף חרפתנו ׃ ס (werset pierwszy) oddano „I uchwycą się siedem kobiet jednego mężczyzny w owym dniu, mówiąc: „Chleb nasz będziemy jadły i szatę naszą będziemy nosiły; tylko niech twoje imię będzie przyzywane nad nami — zdejmij naszą hańbę!”” — Czasownik חזק w koniugacji hifil z przyimkiem בְּ znaczy „uchwycić się kogoś”; liczba siedem zapisana słownie. Zwrot יִקָּרֵא שִׁמְךָ עָלֵינוּ to dosłownie „niech imię twoje będzie przyzywane nad nami”, a אֱסֹף חֶרְפָּתֵנוּ — „zdejmij / zbierz naszą hańbę”. Karta decyzji.\n- ביום ההוא יהיה צמח יהוה לצבי ולכבוד ופרי הארץ לגאון ולתפארת לפליטת ישראל ׃ (werset drugi) oddano „W owym dniu Latorośl PANA będzie ku pięknu i ku chwale, a owoc ziemi ku majestatowi i ku ozdobie dla ocalałych Izraela.” — צֶמַח to „latorośl, odrośl, to, co wyrasta”; cztery rzeczowniki chwały — צְבִי, כָּבוֹד, גָּאוֹן i תִּפְאֶרֶת — oddano odrębnie: piękno, chwała, majestat i ozdoba. פְּלֵיטַת יִשְׂרָאֵל to „ocalali Izraela”. Karta decyzji.\n- והיה ׀ הנשאר בציון והנותר בירושלם קדוש יאמר לו כל־הכתוב לחיים בירושלם ׃ (werset trzeci) oddano „I stanie się: kto pozostanie na Syjonie i kto ocaleje w Jerozolimie, nazwany będzie świętym — każdy zapisany do życia w Jerozolimie,” — הַנִּשְׁאָר i הַנּוֹתָר to imiesłowy bierne: „pozostawiony / pozostały” i „ocalały”; קָדוֹשׁ יֵאָמֶר לוֹ dosłownie „święty — powie się o nim / nazwany będzie świętym”. כָּל־הַכָּתוּב לַחַיִּים to „każdy zapisany do życia”. Zdanie przechodzi do wersetu czwartego. Karta decyzji.\n- אם ׀ רחץ אדני את צאת בנות־ציון ואת־דמי ירושלם ידיח מקרבה ברוח משפט וברוח בער ׃ (werset czwarty) oddano „gdy Pan obmyje brud córek Syjonu i spłucze krew Jerozolimy z jej wnętrza duchem sądu i duchem palenia.” — אִם otwiera tu zdanie czasowe „gdy / kiedy”, choć dosłownie bywa warunkowe „jeśli”. אֲדֹנָי oddano „Pan” w odróżnieniu od JHWH jako PAN. צֹאָה to „brud, nieczystość”, דְּמֵי יְרוּשָׁלַיִם — „krew Jerozolimy” w formie mnogiej, a בְּרוּחַ מִשְׁפָּט וּבְרוּחַ בָּעֵר — „duchem sądu i duchem palenia”. Karta decyzji.\n- וברא יהוה על כל־מכון הר־ציון ועל־מקראה ענן ׀ יומם ועשן ונגה אש להבה לילה כי על־כל־כבוד חפה ׃ (werset piąty) oddano „I stworzy PAN nad całym miejscem góry Syjon i nad jej zgromadzeniami obłok za dnia i dym, a nocą blask ognia płonącego; bo nad całą chwałą będzie osłona.” — בָּרָא to „stworzył”; מְכוֹן הַר־צִיּוֹן — „miejsce / siedziba góry Syjon”, מִקְרָאֶיהָ — „jej zgromadzenia”. עָנָן יוֹמָם וְעָשָׁן dosłownie „obłok za dnia i dym”, וְנֹגַהּ אֵשׁ לֶהָבָה לָיְלָה — „a nocą blask ognia płomienia”. חֻפָּה to „osłona, baldachim”. Karta decyzji.\n- וסכה תהיה לצל־יומם מחרב ולמחסה ולמסתור מזרם וממטר ׃ פ (werset szósty) oddano „I będzie szałas cieniem za dnia przed skwarem i schronieniem oraz osłoną przed ulewą i przed deszczem.” — סֻכָּה to „szałas, namiot z gałęzi”; לְצֵל־יוֹמָם מֵחֹרֶב — „cieniem za dnia przed skwarem”, מַחְסֶה — „schronienie”, מִסְתּוֹר — „osłona, kryjówka”, זֶרֶם — „ulewa”, מָטָר — „deszcz”. Karta decyzji.\n- Werset pierwszy zaczyna się łącznikiem וְ־, bo rozdział czwarty kontynuuje wyrok rozdziału trzeciego; znak ס po wersecie pierwszym zamyka poprzednią całość, a znak פ po wersecie szóstym zamyka rozdział.\n- Werset trzeci i czwarty tworzą jedno zdanie: zapisani do życia w Jerozolimie, gdy Pan obmyje brud córek Syjonu. Werset piąty używa czasownika בָּרָא, tego samego, którym otwiera się Pierwsza Księga Mojżeszowa.\n- Imię JHWH występuje w wersetach drugim i piątym; אֲדֹנָי w wersecie czwartym oddano „Pan”. חֶסֶד nie występuje; אַשְׁרֵי nie występuje. Zapisu ketiw/qere w rozdziale nie ma. Liczbę siedem zapisano słownie.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I uchwycą się siedem kobiet jednego mę… (werset pierwszy)\nPropozycja: „I uchwycą się siedem kobiet jednego mężczyzny w owym dniu, mówiąc: „Chleb nasz będziemy jadły i szatę naszą będziemy nosiły; tylko niech twoje imię będzie przyzywane nad nami — zdejmij naszą hańbę!”” (rekomenduję). Alternatywa: „I pochwyci siedem kobiet jednego męża w dzień ów, mówiąc: „Chleb swój jeść będziemy i szatą swoją się okrywać; tylko niech imię twoje nad nami będzie wzywane — zbierz hańbę naszą!””. Uzasadnienie: והחזיקו שבע נשים באיש אחד ביום ההוא לאמר לחמנו נאכל ושמלתנו נלבש רק יקרא שמך עלינו אסף חרפתנו ׃ ס. Czasownik חזק w koniugacji hifil z przyimkiem בְּ znaczy „uchwycić się kogoś”; liczba siedem zapisana słownie. Zwrot יִקָּרֵא שִׁמְךָ עָלֵינוּ to dosłownie „niech imię twoje będzie przyzywane nad nami”, a אֱסֹף חֶרְפָּתֵנוּ — „zdejmij / zbierz naszą hańbę”. Status: YELLOW.\n\n### YELLOW 2 — W owym dniu Latorośl PANA będzie ku pi… (werset drugi)\nPropozycja: „W owym dniu Latorośl PANA będzie ku pięknu i ku chwale, a owoc ziemi ku majestatowi i ku ozdobie dla ocalałych Izraela.” (rekomenduję). Alternatywa: „W dzień ów Odrośl PANA stanie się ozdobą i chwałą, a płód ziemi wielkością i wspaniałością dla resztki Izraela, która ocaleje.”. Uzasadnienie: ביום ההוא יהיה צמח יהוה לצבי ולכבוד ופרי הארץ לגאון ולתפארת לפליטת ישראל ׃. צֶמַח to „latorośl, odrośl, to, co wyrasta”; cztery rzeczowniki chwały — צְבִי, כָּבוֹד, גָּאוֹן i תִּפְאֶרֶת — oddano odrębnie: piękno, chwała, majestat i ozdoba. פְּלֵיטַת יִשְׂרָאֵל to „ocalali Izraela”. Status: YELLOW.\n\n### YELLOW 3 — I stanie się: kto pozostanie na Syjoni… (werset trzeci)\nPropozycja: „I stanie się: kto pozostanie na Syjonie i kto ocaleje w Jerozolimie, nazwany będzie świętym — każdy zapisany do życia w Jerozolimie,” (rekomenduję). Alternatywa: „I będzie tak: pozostały na Syjonie i ocalały w Jerozolimie nazwany zostanie świętym, każdy wpisany ku życiu w Jerozolimie,”. Uzasadnienie: והיה ׀ הנשאר בציון והנותר בירושלם קדוש יאמר לו כל־הכתוב לחיים בירושלם ׃. הַנִּשְׁאָר i הַנּוֹתָר to imiesłowy bierne: „pozostawiony / pozostały” i „ocalały”; קָדוֹשׁ יֵאָמֶר לוֹ dosłownie „święty — powie się o nim / nazwany będzie świętym”. כָּל־הַכָּתוּב לַחַיִּים to „każdy zapisany do życia”. Zdanie przechodzi do wersetu czwartego. Status: YELLOW.\n\n### YELLOW 4 — gdy Pan obmyje brud córek Syjonu i spł… (werset czwarty)\nPropozycja: „gdy Pan obmyje brud córek Syjonu i spłucze krew Jerozolimy z jej wnętrza duchem sądu i duchem palenia.” (rekomenduję). Alternatywa: „jeśli Pan zmyje nieczystość córek Syjonu i krew Jerozolimy wypłucze spośród niej tchnieniem sądu i tchnieniem wypalenia.”. Uzasadnienie: אם ׀ רחץ אדני את צאת בנות־ציון ואת־דמי ירושלם ידיח מקרבה ברוח משפט וברוח בער ׃. אִם otwiera tu zdanie czasowe „gdy / kiedy”, choć dosłownie bywa warunkowe „jeśli”. אֲדֹנָי oddano „Pan” w odróżnieniu od JHWH jako PAN. צֹאָה to „brud, nieczystość”, דְּמֵי יְרוּשָׁלַיִם — „krew Jerozolimy” w formie mnogiej, a בְּרוּחַ מִשְׁפָּט וּבְרוּחַ בָּעֵר — „duchem sądu i duchem palenia”. Status: YELLOW.\n\n### YELLOW 5 — I stworzy PAN nad całym miejscem góry… (werset piąty)\nPropozycja: „I stworzy PAN nad całym miejscem góry Syjon i nad jej zgromadzeniami obłok za dnia i dym, a nocą blask ognia płonącego; bo nad całą chwałą będzie osłona.” (rekomenduję). Alternatywa: „I utworzy PAN nad wszelkim miejscem góry Syjon i nad miejscami jej zgromadzeń chmurę we dnie i dym, a w nocy jasność płomiennego ognia; gdyż nad całą chwałą będzie baldachim.”. Uzasadnienie: וברא יהוה על כל־מכון הר־ציון ועל־מקראה ענן ׀ יומם ועשן ונגה אש להבה לילה כי על־כל־כבוד חפה ׃. בָּרָא to „stworzył”; מְכוֹן הַר־צִיּוֹן — „miejsce / siedziba góry Syjon”, מִקְרָאֶיהָ — „jej zgromadzenia”. עָנָן יוֹמָם וְעָשָׁן dosłownie „obłok za dnia i dym”, וְנֹגַהּ אֵשׁ לֶהָבָה לָיְלָה — „a nocą blask ognia płomienia”. חֻפָּה to „osłona, baldachim”. Status: YELLOW.\n\n### YELLOW 6 — I będzie szałas cieniem za dnia przed… (werset szósty)\nPropozycja: „I będzie szałas cieniem za dnia przed skwarem i schronieniem oraz osłoną przed ulewą i przed deszczem.” (rekomenduję). Alternatywa: „I stanie się namiot cieniem we dnie od upału i ucieczką oraz kryjówką przed burzą i deszczem.”. Uzasadnienie: וסכה תהיה לצל־יומם מחרב ולמחסה ולמסתור מזרם וממטר ׃ פ. סֻכָּה to „szałas, namiot z gałęzi”; לְצֵל־יוֹמָם מֵחֹרֶב — „cieniem za dnia przed skwarem”, מַחְסֶה — „schronienie”, מִסְתּוֹר — „osłona, kryjówka”, זֶרֶם — „ulewa”, מָטָר — „deszcz”. Status: YELLOW.\n\n### YELLOW 7 — אֱסֹף חֶרְפָּתֵנוּ (werset pierwszy)\nPropozycja: „zdejmij naszą hańbę” (rekomenduję). Alternatywa: „zbierz naszą hańbę” — dosłownie według czasownika אָסַף „zbierać, usuwać”. Uzasadnienie: אֱסֹף חֶרְפָּתֵנוּ; zwrot idiomatyczny o zdjęciu hańby przez nadanie imienia męża. Status: YELLOW.\n\n### YELLOW 8 — צֶמַח יְהוָה (werset drugi)\nPropozycja: „Latorośl PANA” wielką literą (rekomenduję). Alternatywa: „latorośl PANA” małą literą, jako obraz roślinny bez tytułu osobowego. Uzasadnienie: צֶמַח יְהוָה; wielka litera jest decyzją redakcyjną Przekładu, tekst hebrajski jej nie rozstrzyga. Status: YELLOW.\n\n### YELLOW 9 — אִם־רָחַץ אֲדֹנָי (werset czwarty)\nPropozycja: „gdy Pan obmyje” (rekomenduję). Alternatywa: „jeśli Pan obmyje” — warunkowe odczytanie אִם. Uzasadnienie: אִם רָחַץ אֲדֹנָי אֵת צֹאַת בְּנוֹת־צִיּוֹן; zdanie łączy się z wersetem trzecim jako określenie czasu zapisania do życia. Status: YELLOW.\n\n### YELLOW 10 — בְּרוּחַ בָּעֵר (werset czwarty)\nPropozycja: „duchem palenia” małą literą (rekomenduję). Alternatywa: „Duchem palenia” wielką literą albo „tchnieniem wypalenia”. Uzasadnienie: בְּרוּחַ מִשְׁפָּט וּבְרוּחַ בָּעֵר; רוּחַ znaczy duch, tchnienie i wiatr, a wielkość litery jest decyzją Prezesa. Status: YELLOW.\n\n### YELLOW 11 — חֻפָּה (werset piąty)\nPropozycja: „osłona” (rekomenduję). Alternatywa: „baldachim” — dosłownie nakrycie ślubne. Uzasadnienie: כִּי עַל־כָּל־כָּבוֹד חֻפָּה; obraz osłony nad chwałą, kontynuowany szałasem wersetu szóstego. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisu ketiw/qere w rozdziale nie ma."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.4.1",
+      "id": "refl.ISA.4",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Po sądzie Bóg nie zostawia pustki: latorośl rośnie, resztka jest zapisana do życia, a nad chwałą rozciąga się baldachim. Cień szałasu przed upałem to obraz Boga, który osłania swoich."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się hańbą, którą siedem kobiet chce zdjąć cudzym imieniem, a kończy szałasem, który sam PAN stawia nad Syjonem: cieniem przed skwarem i osłoną przed ulewą. Pomiędzy nimi obmycie brudu i krwi oraz zapisanie do życia. Ochrona nie przychodzi z uchwycenia się człowieka, lecz z obecności PANA nad zgromadzeniami.\n\nPytania: Czy szukam zdjęcia hańby w cudzym imieniu, czy w obmyciu, które daje Pan? Czy jestem zapisany do życia, czy tylko pozostały w mieście? Czy pozwalam, by osłona PANA była nad całą chwałą, także moją?\n\nGest na dziś: Zrób dziś miejsce cienia dla jednej osoby: osłoń ją przed skwarem dnia dobrym słowem albo praktyczną pomocą, bez przyzywania własnego imienia.\n\nModlitwa: Boże, obmyj brud i krew z mojego wnętrza duchem sądu i duchem palenia, zapisz mnie do życia i bądź osłoną nad moim domem za dnia i nocą. Amen.\n\n---"
     }
   ],
   "variants": [],

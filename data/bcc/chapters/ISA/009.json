@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 9",
   "expectedVerseCount": 20,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.52.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,51 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-SNG8-ISA1-ISA9"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/9/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/9/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Dziecię nam się narodziło",
+      "title": "Wielkie światło w ciemności",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Radość żniwa i złamane jarzmo",
+      "startVerse": 2,
+      "endVerse": 4
+    },
+    {
+      "title": "Dziecię narodzone, syn dany",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Słowo przeciw Jakubowi i pycha Samarii",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Aram i Filistyni pożerają Izraela",
+      "startVerse": 10,
+      "endVerse": 12
+    },
+    {
+      "title": "Głowa i ogon odcięte",
+      "startVerse": 13,
+      "endVerse": 15
+    },
+    {
+      "title": "Bezbożność płonie jak ogień",
+      "startVerse": 16,
+      "endVerse": 18
+    },
+    {
+      "title": "Manasses i Efraim przeciw Judzie",
+      "startVerse": 19,
       "endVerse": 20
     }
   ],
@@ -34,7 +69,7 @@
     {
       "id": "ISA.9.1",
       "number": 1,
-      "text": "Lud chodzący w ciemności ujrzał wielkie światło; nad mieszkańcami ziemi cienia śmierci światło zajaśniało.",
+      "text": "Lud chodzący w ciemności ujrzał wielkie światło; nad mieszkańcami ziemi cienia śmierci światło zaświeciło.",
       "sourceRefs": [
         "orig.ISA.9.1"
       ]
@@ -42,7 +77,7 @@
     {
       "id": "ISA.9.2",
       "number": 2,
-      "text": "Pomnożyłeś naród, powiększyłeś radość; radują się przed Tobą jak radością żniwa, jak się weselą przy dzieleniu łupu.",
+      "text": "Pomnożyłeś naród, powiększyłeś mu radość; radują się przed Tobą jak radością żniwa, jak się weselą, gdy dzielą łup.",
       "sourceRefs": [
         "orig.ISA.9.2"
       ]
@@ -50,7 +85,7 @@
     {
       "id": "ISA.9.3",
       "number": 3,
-      "text": "Bo jarzmo jego ciężaru, laskę na jego ramieniu i kij jego ciemiężcy złamałeś jak w dniu Midianu.",
+      "text": "Bo jarzmo jego ciężaru i drąg na jego ramieniu, laskę jego ciemiężcy złamałeś jak w dniu Midiana.",
       "sourceRefs": [
         "orig.ISA.9.3"
       ]
@@ -58,7 +93,7 @@
     {
       "id": "ISA.9.4",
       "number": 4,
-      "text": "Bo każdy but wojenny w zgiełku i szata zbroczona krwią będą na spalenie, pokarmem ognia.",
+      "text": "Bo każdy but tupiący w zgiełku i szata zbroczona krwią będą na spalenie, pokarmem ognia.",
       "sourceRefs": [
         "orig.ISA.9.4"
       ]
@@ -66,7 +101,7 @@
     {
       "id": "ISA.9.5",
       "number": 5,
-      "text": "Bo dziecię nam się narodziło, syn nam jest dany, a władza na Jego ramieniu spocznie; i nazwą Go: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.",
+      "text": "Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.",
       "sourceRefs": [
         "orig.ISA.9.5"
       ]
@@ -74,7 +109,7 @@
     {
       "id": "ISA.9.6",
       "number": 6,
-      "text": "Pomnożeniu władzy i pokojowi nie będzie końca na tronie Dawida i nad Jego królestwem, aby je utwierdzić i umocnić sprawiedliwością i prawością odtąd aż na wieki. Gorliwość PANA Zastępów to uczyni.",
+      "text": "Pomnożeniu władzy i pokojowi nie będzie końca na tronie Dawida i nad jego królestwem, aby je utwierdzić i wesprzeć prawem i sprawiedliwością, odtąd i aż na wieki. Gorliwość PANA Zastępów to uczyni.",
       "sourceRefs": [
         "orig.ISA.9.6"
       ]
@@ -90,7 +125,7 @@
     {
       "id": "ISA.9.8",
       "number": 8,
-      "text": "I pozna cały lud: Efraim i mieszkaniec Samarii, którzy w pysze i wyniosłości serca mówią:",
+      "text": "I pozna to cały lud, Efraim i mieszkaniec Samarii, mówiąc w pysze i wyniosłości serca:",
       "sourceRefs": [
         "orig.ISA.9.8"
       ]
@@ -98,7 +133,7 @@
     {
       "id": "ISA.9.9",
       "number": 9,
-      "text": "Cegły upadły, lecz ciosanym kamieniem zbudujemy; sykomory wycięto, lecz cedrami je zastąpimy.",
+      "text": "Cegły upadły, lecz zbudujemy z kamienia ciosanego; sykomory wycięto, lecz zastąpimy je cedrami.",
       "sourceRefs": [
         "orig.ISA.9.9"
       ]
@@ -106,7 +141,7 @@
     {
       "id": "ISA.9.10",
       "number": 10,
-      "text": "I PAN wywyższył przeciwników Recina przeciw niemu i jego wrogów podburzył:",
+      "text": "I PAN podniesie przeciw niemu przeciwników Resina i pobudzi jego wrogów:",
       "sourceRefs": [
         "orig.ISA.9.10"
       ]
@@ -114,7 +149,7 @@
     {
       "id": "ISA.9.11",
       "number": 11,
-      "text": "Aram ze wschodu, a Filistynów z zachodu, i pożerają Izraela całą paszczą. Przy tym wszystkim Jego gniew się nie odwrócił, a Jego ręka jeszcze wyciągnięta.",
+      "text": "Arama ze wschodu i Filistynów z zachodu, i pożrą Izraela całą paszczą. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.",
       "sourceRefs": [
         "orig.ISA.9.11"
       ]
@@ -122,7 +157,7 @@
     {
       "id": "ISA.9.12",
       "number": 12,
-      "text": "A lud nie nawrócił się do Tego, który go uderza, i PANA Zastępów nie szukali.",
+      "text": "A lud nie zwrócił się do Tego, który go uderzył, i PANA Zastępów nie szukali.",
       "sourceRefs": [
         "orig.ISA.9.12"
       ]
@@ -130,7 +165,7 @@
     {
       "id": "ISA.9.13",
       "number": 13,
-      "text": "I odciął PAN od Izraela głowę i ogon, gałąź palmową i sitowie w jednym dniu.",
+      "text": "I PAN odetnie od Izraela głowę i ogon, gałąź palmową i sitowie w jednym dniu.",
       "sourceRefs": [
         "orig.ISA.9.13"
       ]
@@ -138,7 +173,7 @@
     {
       "id": "ISA.9.14",
       "number": 14,
-      "text": "Starzec i dostojnik — on jest głową, a prorok uczący kłamstwa — on jest ogonem.",
+      "text": "Starzec i dostojnik — to głowa, a prorok nauczający kłamstwa — to ogon.",
       "sourceRefs": [
         "orig.ISA.9.14"
       ]
@@ -146,7 +181,7 @@
     {
       "id": "ISA.9.15",
       "number": 15,
-      "text": "I przewodnicy tego ludu stali się zwodzicielami, a prowadzeni przez nich — zgubieni.",
+      "text": "I ci, którzy prowadzą ten lud, zwodzą, a prowadzeni przez niego są pochłonięci.",
       "sourceRefs": [
         "orig.ISA.9.15"
       ]
@@ -154,7 +189,7 @@
     {
       "id": "ISA.9.16",
       "number": 16,
-      "text": "Dlatego Pan nie ucieszy się z jego młodzieńców, a jego sierot i wdów nie zlituje się, bo każdy jest bezbożny i złoczyńca, a każde usta mówią głupstwo. Przy tym wszystkim Jego gniew się nie odwrócił, a Jego ręka jeszcze wyciągnięta.",
+      "text": "Dlatego Pan nie ucieszy się z jego młodzieńców i nad jego sierotami i wdowami nie zlituje się, bo wszyscy są bezbożni i czyniący zło, a każde usta mówią głupotę. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.",
       "sourceRefs": [
         "orig.ISA.9.16"
       ]
@@ -162,7 +197,7 @@
     {
       "id": "ISA.9.17",
       "number": 17,
-      "text": "Bo bezbożność płonie jak ogień: pożera cierń i oset, zapala gąszcze lasu, a wznoszą się kłębami dymu.",
+      "text": "Bo bezbożność płonie jak ogień, pożera ciernie i osty, i zapala gęstwiny lasu, i wznoszą się w kłębach dymu.",
       "sourceRefs": [
         "orig.ISA.9.17"
       ]
@@ -170,7 +205,7 @@
     {
       "id": "ISA.9.18",
       "number": 18,
-      "text": "Od gniewu PANA Zastępów ziemia się spaliła, a lud stał się pokarmem ognia; człowiek swojego brata nie oszczędza.",
+      "text": "Przez gniew PANA Zastępów ziemia została spalona, i lud stał się pokarmem ognia; nikt nie oszczędza swojego brata.",
       "sourceRefs": [
         "orig.ISA.9.18"
       ]
@@ -178,7 +213,7 @@
     {
       "id": "ISA.9.19",
       "number": 19,
-      "text": "I tnie po prawej, a jest głodny; je po lewej, a nie syci się; każdy ciało swojego ramienia je:",
+      "text": "I pożre po prawej, a będzie głodny, i zje po lewej, a nie nasycą się; każdy zjada ciało swojego ramienia:",
       "sourceRefs": [
         "orig.ISA.9.19"
       ]
@@ -186,7 +221,7 @@
     {
       "id": "ISA.9.20",
       "number": 20,
-      "text": "Manasses Efraima, a Efraim Manassesa, razem oni przeciw Judzie. Przy tym wszystkim Jego gniew się nie odwrócił, a Jego ręka jeszcze wyciągnięta.",
+      "text": "Manasses Efraima, a Efraim Manassesa, razem oni przeciw Judzie. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.",
       "sourceRefs": [
         "orig.ISA.9.20"
       ]
@@ -196,116 +231,116 @@
     {
       "id": "orig.ISA.9.1",
       "verseNumber": 1,
-      "text": "הָעָם הַהֹלְכִים בַּחֹשֶׁךְ רָאוּ אוֹר גָּדוֹל יֹשְׁבֵי בְּאֶרֶץ צַלְמָוֶת אוֹר נָגַהּ עֲלֵיהֶֽם Lematy (Strong): 5971, 1980, 2822, 7200, 216, 1419, 3427, 776, 6757, 216, 5050, 5921."
+      "text": "הָעָם֙ הַהֹלְכִ֣ים בַּחֹ֔שֶׁךְ רָא֖וּ א֣וֹר גָּד֑וֹל יֹשְׁבֵי֙ בְּאֶ֣רֶץ צַלְמָ֔וֶת א֖וֹר נָגַ֥הּ עֲלֵיהֶֽם ׃ Lematy: הָעָם֙ (d/5971 a); הַהֹלְכִ֣ים (d/1980); בַּחֹ֔שֶׁךְ (b/2822); רָא֖וּ (7200); א֣וֹר (216); גָּד֑וֹל (1419 a); יֹשְׁבֵי֙ (3427); בְּאֶ֣רֶץ (b/776); צַלְמָ֔וֶת (6757); א֖וֹר (216); נָגַ֥הּ (5050); עֲלֵיהֶֽם (5921 a)."
     },
     {
       "id": "orig.ISA.9.2",
       "verseNumber": 2,
-      "text": "הִרְבִּיתָ הַגּוֹי לא לוֹ הִגְדַּלְתָּ הַשִּׂמְחָה שָׂמְחוּ לְפָנֶיךָ כְּשִׂמְחַת בַּקָּצִיר כַּאֲשֶׁר יָגִילוּ בְּחַלְּקָם שָׁלָֽל Lematy (Strong): 7235, 1471, 3808, 1431, 8057, 8055, 6440, 8057, 7105, 834, 1523, 2505, 7998."
+      "text": "הִרְבִּ֣יתָ הַגּ֔וֹי [ketiw: לא] ל֖וֹ הִגְדַּ֣לְתָּ הַשִּׂמְחָ֑ה שָׂמְח֤וּ לְפָנֶ֨יךָ֙ כְּשִׂמְחַ֣ת בַּקָּצִ֔יר כַּאֲשֶׁ֥ר יָגִ֖ילוּ בְּחַלְּקָ֥ם שָׁלָֽל ׃ Lematy: הִרְבִּ֣יתָ (7235 a); הַגּ֔וֹי (d/1471 a); ל֖וֹ (l; ketiw לא 3808); הִגְדַּ֣לְתָּ (1431); הַשִּׂמְחָ֑ה (d/8057); שָׂמְח֤וּ (8055); לְפָנֶ֨יךָ֙ (l/6440); כְּשִׂמְחַ֣ת (k/8057); בַּקָּצִ֔יר (b/7105 a); כַּאֲשֶׁ֥ר (k/834 d); יָגִ֖ילוּ (1523); בְּחַלְּקָ֥ם (b/2505 a); שָׁלָֽל (7998)."
     },
     {
       "id": "orig.ISA.9.3",
       "verseNumber": 3,
-      "text": "כִּי אֶת עֹל סֻבֳּלוֹ וְאֵת מַטֵּה שִׁכְמוֹ שֵׁבֶט הַנֹּגֵשׂ בּוֹ הַחִתֹּתָ כְּיוֹם מִדְיָֽן Lematy (Strong): 3588, 853, 5923, 5448, 853, 4294, 7926, 7626, 5065, 2865, 3117, 4080."
+      "text": "כִּ֣י ׀ אֶת־עֹ֣ל סֻבֳּל֗וֹ וְאֵת֙ מַטֵּ֣ה שִׁכְמ֔וֹ שֵׁ֖בֶט הַנֹּגֵ֣שׂ בּ֑וֹ הַחִתֹּ֖תָ כְּי֥וֹם מִדְיָֽן ׃ Lematy: כִּ֣י (3588 a); אֶת (853); עֹ֣ל (5923); סֻבֳּל֗וֹ (5448); וְאֵת֙ (c/853); מַטֵּ֣ה (4294); שִׁכְמ֔וֹ (7926); שֵׁ֖בֶט (7626); הַנֹּגֵ֣שׂ (d/5065); בּ֑וֹ (b); הַחִתֹּ֖תָ (2865); כְּי֥וֹם (k/3117); מִדְיָֽן (4080)."
     },
     {
       "id": "orig.ISA.9.4",
       "verseNumber": 4,
-      "text": "כִּי כָל סְאוֹן סֹאֵן בְּרַעַשׁ וְשִׂמְלָה מְגוֹלָלָה בְדָמִים וְהָיְתָה לִשְׂרֵפָה מַאֲכֹלֶת אֵֽשׁ Lematy (Strong): 3588, 3605, 5430, 5431, 7494, 8071, 1556, 1818, 1961, 8316, 3980, 784."
+      "text": "כִּ֤י כָל־סְאוֹן֙ סֹאֵ֣ן בְּרַ֔עַשׁ וְשִׂמְלָ֖ה מְגוֹלָלָ֣ה בְדָמִ֑ים וְהָיְתָ֥ה לִשְׂרֵפָ֖ה מַאֲכֹ֥לֶת אֵֽשׁ ׃ Lematy: כִּ֤י (3588 a); כָל (3605); סְאוֹן֙ (5430); סֹאֵ֣ן (5431); בְּרַ֔עַשׁ (b/7494); וְשִׂמְלָ֖ה (c/8071); מְגוֹלָלָ֣ה (1556); בְדָמִ֑ים (b/1818); וְהָיְתָ֥ה (c/1961); לִשְׂרֵפָ֖ה (l/8316); מַאֲכֹ֥לֶת (3980); אֵֽשׁ (784)."
     },
     {
       "id": "orig.ISA.9.5",
       "verseNumber": 5,
-      "text": "כִּי יֶלֶד יֻלַּד לָנוּ בֵּן נִתַּן לָנוּ וַתְּהִי הַמִּשְׂרָה עַל שִׁכְמוֹ וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי עַד שַׂר שָׁלֽוֹם Lematy (Strong): 3588, 3206, 3205, 1121, 5414, 1961, 4951, 5921, 7926, 7121, 8034, 6382, 3289, 410, 1368, 1, 5703, 8269, 7965."
+      "text": "כִּי־יֶ֣לֶד יֻלַּד־לָ֗נוּ בֵּ֚ן נִתַּן־לָ֔נוּ וַתְּהִ֥י הַמִּשְׂרָ֖ה עַל־שִׁכְמ֑וֹ וַיִּקְרָ֨א שְׁמ֜וֹ פֶּ֠לֶא יוֹעֵץ֙ אֵ֣ל גִּבּ֔וֹר אֲבִי עַ֖ד שַׂר־שָׁלֽוֹם ׃ Lematy: כִּי (3588 a); יֶ֣לֶד (3206); יֻלַּד (3205); לָ֗נוּ (l); בֵּ֚ן (1121 a); נִתַּן (5414); לָ֔נוּ (l); וַתְּהִ֥י (c/1961); הַמִּשְׂרָ֖ה (d/4951); עַל (5921 a); שִׁכְמ֑וֹ (7926); וַיִּקְרָ֨א (c/7121); שְׁמ֜וֹ (8034); פֶּ֠לֶא (6382); יוֹעֵץ֙ (3289); אֵ֣ל (410); גִּבּ֔וֹר (1368); אֲבִי (1); עַ֖ד (5703); שַׂר (8269); שָׁלֽוֹם (7965)."
     },
     {
       "id": "orig.ISA.9.6",
       "verseNumber": 6,
-      "text": "לםרבה לְמַרְבֵּה הַמִּשְׂרָה וּלְשָׁלוֹם אֵֽין קֵץ עַל כִּסֵּא דָוִד וְעַל מַמְלַכְתּוֹ לְהָכִין אֹתָהּ וּֽלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה מֵעַתָּה וְעַד עוֹלָם קִנְאַת יְהוָה צְבָאוֹת תַּעֲשֶׂה זֹּֽאת Lematy (Strong): 4766, 4766, 4951, 7965, 369, 7093, 5921, 3678, 1732, 5921, 4467, 3559, 853, 5582, 4941, 6666, 6258, 5704, 5769, 7068, 3068, 6635, 6213, 2063."
+      "text": "[ketiw: לםרבה] לְמַרְבֵּ֨ה הַמִּשְׂרָ֜ה וּלְשָׁל֣וֹם אֵֽין־קֵ֗ץ עַל־כִּסֵּ֤א דָוִד֙ וְעַל־מַמְלַכְתּ֔וֹ לְהָכִ֤ין אֹתָהּ֙ וּֽלְסַעֲדָ֔הּ בְּמִשְׁפָּ֖ט וּבִצְדָקָ֑ה מֵעַתָּה֙ וְעַד־עוֹלָ֔ם קִנְאַ֛ת יְהוָ֥ה צְבָא֖וֹת תַּעֲשֶׂה־זֹּֽאת ׃ ס Lematy: לְמַרְבֵּ֨ה (l/4766; ketiw לםרבה l/4766); הַמִּשְׂרָ֜ה (d/4951); וּלְשָׁל֣וֹם (c/l/7965); אֵֽין (369); קֵ֗ץ (7093); עַל (5921 a); כִּסֵּ֤א (3678); דָוִד֙ (1732); וְעַל (c/5921 a); מַמְלַכְתּ֔וֹ (4467); לְהָכִ֤ין (l/3559 a); אֹתָהּ֙ (853); וּֽלְסַעֲדָ֔הּ (c/l/5582); בְּמִשְׁפָּ֖ט (b/4941); וּבִצְדָקָ֑ה (c/b/6666); מֵעַתָּה֙ (m/6258); וְעַד (c/5704); עוֹלָ֔ם (5769); קִנְאַ֛ת (7068); יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); תַּעֲשֶׂה (6213 a); זֹּֽאת (2063)."
     },
     {
       "id": "orig.ISA.9.7",
       "verseNumber": 7,
-      "text": "דָּבָר שָׁלַח אֲדֹנָי בְּיַעֲקֹב וְנָפַל בְּיִשְׂרָאֵֽל Lematy (Strong): 1697, 7971, 136, 3290, 5307, 3478."
+      "text": "דָּבָ֛ר שָׁלַ֥ח אֲדֹנָ֖י בְּיַעֲקֹ֑ב וְנָפַ֖ל בְּיִשְׂרָאֵֽל ׃ Lematy: דָּבָ֛ר (1697); שָׁלַ֥ח (7971); אֲדֹנָ֖י (136); בְּיַעֲקֹ֑ב (b/3290); וְנָפַ֖ל (c/5307); בְּיִשְׂרָאֵֽל (b/3478)."
     },
     {
       "id": "orig.ISA.9.8",
       "verseNumber": 8,
-      "text": "וְיָדְעוּ הָעָם כֻּלּוֹ אֶפְרַיִם וְיוֹשֵׁב שֹׁמְרוֹן בְּגַאֲוָה וּבְגֹדֶל לֵבָב לֵאמֹֽר Lematy (Strong): 3045, 5971, 3605, 669, 3427, 8111, 1346, 1433, 3824, 559."
+      "text": "וְיָדְעוּ֙ הָעָ֣ם כֻּלּ֔וֹ אֶפְרַ֖יִם וְיוֹשֵׁ֣ב שֹׁמְר֑וֹן בְּגַאֲוָ֛ה וּבְגֹ֥דֶל לֵבָ֖ב לֵאמֹֽר ׃ Lematy: וְיָדְעוּ֙ (c/3045); הָעָ֣ם (d/5971 a); כֻּלּ֔וֹ (3605); אֶפְרַ֖יִם (669); וְיוֹשֵׁ֣ב (c/3427); שֹׁמְר֑וֹן (8111); בְּגַאֲוָ֛ה (b/1346); וּבְגֹ֥דֶל (c/b/1433); לֵבָ֖ב (3824); לֵאמֹֽר (l/559)."
     },
     {
       "id": "orig.ISA.9.9",
       "verseNumber": 9,
-      "text": "לְבֵנִים נָפָלוּ וְגָזִית נִבְנֶה שִׁקְמִים גֻּדָּעוּ וַאֲרָזִים נַחֲלִֽיף Lematy (Strong): 3843, 5307, 1496, 1129, 8256, 1438, 730, 2498."
+      "text": "לְבֵנִ֥ים נָפָ֖לוּ וְגָזִ֣ית נִבְנֶ֑ה שִׁקְמִ֣ים גֻּדָּ֔עוּ וַאֲרָזִ֖ים נַחֲלִֽיף ׃ Lematy: לְבֵנִ֥ים (3843); נָפָ֖לוּ (5307); וְגָזִ֣ית (c/1496); נִבְנֶ֑ה (1129); שִׁקְמִ֣ים (8256); גֻּדָּ֔עוּ (1438); וַאֲרָזִ֖ים (c/730); נַחֲלִֽיף (2498)."
     },
     {
       "id": "orig.ISA.9.10",
       "verseNumber": 10,
-      "text": "וַיְשַׂגֵּב יְהוָה אֶת צָרֵי רְצִין עָלָיו וְאֶת אֹיְבָיו יְסַכְסֵֽךְ Lematy (Strong): 7682, 3068, 853, 6862, 7526, 5921, 853, 341, 5526."
+      "text": "וַיְשַׂגֵּ֧ב יְהוָ֛ה אֶת־צָרֵ֥י רְצִ֖ין עָלָ֑יו וְאֶת־אֹיְבָ֖יו יְסַכְסֵֽךְ ׃ Lematy: וַיְשַׂגֵּ֧ב (c/7682); יְהוָ֛ה (3068); אֶת (853); צָרֵ֥י (6862 c); רְצִ֖ין (7526); עָלָ֑יו (5921 a); וְאֶת (c/853); אֹיְבָ֖יו (341); יְסַכְסֵֽךְ (5526 b)."
     },
     {
       "id": "orig.ISA.9.11",
       "verseNumber": 11,
-      "text": "אֲרָם מִקֶּדֶם וּפְלִשְׁתִּים מֵֽאָחוֹר וַיֹּאכְלוּ אֶת יִשְׂרָאֵל בְּכָל פֶּה בְּכָל זֹאת לֹא שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָֽה Lematy (Strong): 758, 6924, 6430, 268, 398, 853, 3478, 3605, 6310, 3605, 2063, 3808, 7725, 639, 5750, 3027, 5186."
+      "text": "אֲרָ֣ם מִקֶּ֗דֶם וּפְלִשְׁתִּים֙ מֵֽאָח֔וֹר וַיֹּאכְל֥וּ אֶת־יִשְׂרָאֵ֖ל בְּכָל־פֶּ֑ה בְּכָל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה ׃ Lematy: אֲרָ֣ם (758); מִקֶּ֗דֶם (m/6924 a); וּפְלִשְׁתִּים֙ (c/6430); מֵֽאָח֔וֹר (m/268); וַיֹּאכְל֥וּ (c/398); אֶת (853); יִשְׂרָאֵ֖ל (3478); בְּכָל (b/3605); פֶּ֑ה (6310); בְּכָל (b/3605); זֹאת֙ (2063); לֹא (3808); שָׁ֣ב (7725); אַפּ֔וֹ (639); וְע֖וֹד (c/5750); יָד֥וֹ (3027); נְטוּיָֽה (5186)."
     },
     {
       "id": "orig.ISA.9.12",
       "verseNumber": 12,
-      "text": "וְהָעָם לֹא שָׁב עַד הַמַּכֵּהוּ וְאֶת יְהוָה צְבָאוֹת לֹא דָרָֽשׁוּ Lematy (Strong): 5971, 3808, 7725, 5704, 5221, 853, 3068, 6635, 3808, 1875."
+      "text": "וְהָעָ֥ם לֹא־שָׁ֖ב עַד־הַמַּכֵּ֑הוּ וְאֶת־יְהוָ֥ה צְבָא֖וֹת לֹ֥א דָרָֽשׁוּ ׃ ס Lematy: וְהָעָ֥ם (c/d/5971 a); לֹא (3808); שָׁ֖ב (7725); עַד (5704); הַמַּכֵּ֑הוּ (d/5221); וְאֶת (c/853); יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); לֹ֥א (3808); דָרָֽשׁוּ (1875)."
     },
     {
       "id": "orig.ISA.9.13",
       "verseNumber": 13,
-      "text": "וַיַּכְרֵת יְהוָה מִיִּשְׂרָאֵל רֹאשׁ וְזָנָב כִּפָּה וְאַגְמוֹן יוֹם אֶחָֽד Lematy (Strong): 3772, 3068, 3478, 7218, 2180, 3712, 100, 3117, 259."
+      "text": "וַיַּכְרֵ֨ת יְהוָ֜ה מִיִּשְׂרָאֵ֗ל רֹ֧אשׁ וְזָנָ֛ב כִּפָּ֥ה וְאַגְמ֖וֹן י֥וֹם אֶחָֽד ׃ Lematy: וַיַּכְרֵ֨ת (c/3772); יְהוָ֜ה (3068); מִיִּשְׂרָאֵ֗ל (m/3478); רֹ֧אשׁ (7218 a); וְזָנָ֛ב (c/2180); כִּפָּ֥ה (3712); וְאַגְמ֖וֹן (c/100); י֥וֹם (3117); אֶחָֽד (259)."
     },
     {
       "id": "orig.ISA.9.14",
       "verseNumber": 14,
-      "text": "זָקֵן וּנְשׂוּא פָנִים הוּא הָרֹאשׁ וְנָבִיא מֽוֹרֶה שֶּׁקֶר הוּא הַזָּנָֽב Lematy (Strong): 2205, 5375, 6440, 1931, 7218, 5030, 3384, 8267, 1931, 2180."
+      "text": "זָקֵ֥ן וּנְשׂוּא־פָנִ֖ים ה֣וּא הָרֹ֑אשׁ וְנָבִ֥יא מֽוֹרֶה־שֶּׁ֖קֶר ה֥וּא הַזָּנָֽב ׃ Lematy: זָקֵ֥ן (2205); וּנְשׂוּא (c/5375); פָנִ֖ים (6440); ה֣וּא (1931); הָרֹ֑אשׁ (d/7218 a); וְנָבִ֥יא (c/5030); מֽוֹרֶה (3384 b); שֶּׁ֖קֶר (8267); ה֥וּא (1931); הַזָּנָֽב (d/2180)."
     },
     {
       "id": "orig.ISA.9.15",
       "verseNumber": 15,
-      "text": "וַיִּֽהְיוּ מְאַשְּׁרֵי הָֽעָם הַזֶּה מַתְעִים וּמְאֻשָּׁרָיו מְבֻלָּעִֽים Lematy (Strong): 1961, 833, 5971, 2088, 8582, 833, 1104."
+      "text": "וַיִּֽהְי֛וּ מְאַשְּׁרֵ֥י הָֽעָם־הַזֶּ֖ה מַתְעִ֑ים וּמְאֻשָּׁרָ֖יו מְבֻלָּעִֽים ׃ Lematy: וַיִּֽהְי֛וּ (c/1961); מְאַשְּׁרֵ֥י (833); הָֽעָם (d/5971 a); הַזֶּ֖ה (d/2088); מַתְעִ֑ים (8582); וּמְאֻשָּׁרָ֖יו (c/833); מְבֻלָּעִֽים (1104)."
     },
     {
       "id": "orig.ISA.9.16",
       "verseNumber": 16,
-      "text": "עַל כֵּן עַל בַּחוּרָיו לֹֽא יִשְׂמַח אֲדֹנָי וְאֶת יְתֹמָיו וְאֶת אַלְמְנֹתָיו לֹא יְרַחֵם כִּי כֻלּוֹ חָנֵף וּמֵרַע וְכָל פֶּה דֹּבֵר נְבָלָה בְּכָל זֹאת לֹא שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָֽה Lematy (Strong): 5921, 3651, 5921, 970, 3808, 8055, 136, 853, 3490, 853, 490, 3808, 7355, 3588, 3605, 2611, 7489, 3605, 6310, 1696, 5039, 3605, 2063, 3808, 7725, 639, 5750, 3027, 5186."
+      "text": "עַל־כֵּ֨ן עַל־בַּחוּרָ֜יו לֹֽא־יִשְׂמַ֣ח ׀ אֲדֹנָ֗י וְאֶת־יְתֹמָ֤יו וְאֶת־אַלְמְנֹתָיו֙ לֹ֣א יְרַחֵ֔ם כִּ֤י כֻלּוֹ֙ חָנֵ֣ף וּמֵרַ֔ע וְכָל־פֶּ֖ה דֹּבֵ֣ר נְבָלָ֑ה בְּכָל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה ׃ Lematy: עַל (5921 a); כֵּ֨ן (3651 c); עַל (5921 a); בַּחוּרָ֜יו (970); לֹֽא (3808); יִשְׂמַ֣ח (8055); אֲדֹנָ֗י (136); וְאֶת (c/853); יְתֹמָ֤יו (3490); וְאֶת (c/853); אַלְמְנֹתָיו֙ (490); לֹ֣א (3808); יְרַחֵ֔ם (7355); כִּ֤י (3588 a); כֻלּוֹ֙ (3605); חָנֵ֣ף (2611); וּמֵרַ֔ע (c/7489 a); וְכָל (c/3605); פֶּ֖ה (6310); דֹּבֵ֣ר (1696); נְבָלָ֑ה (5039); בְּכָל (b/3605); זֹאת֙ (2063); לֹא (3808); שָׁ֣ב (7725); אַפּ֔וֹ (639); וְע֖וֹד (c/5750); יָד֥וֹ (3027); נְטוּיָֽה (5186)."
     },
     {
       "id": "orig.ISA.9.17",
       "verseNumber": 17,
-      "text": "כִּֽי בָעֲרָה כָאֵשׁ רִשְׁעָה שָׁמִיר וָשַׁיִת תֹּאכֵל וַתִּצַּת בְּסִֽבְכֵי הַיַּעַר וַיִּֽתְאַבְּכוּ גֵּאוּת עָשָֽׁן Lematy (Strong): 3588, 1197, 784, 7564, 8068, 7898, 398, 3341, 5442, 3293, 55, 1348, 6227."
+      "text": "כִּֽי־בָעֲרָ֤ה כָאֵשׁ֙ רִשְׁעָ֔ה שָׁמִ֥יר וָשַׁ֖יִת תֹּאכֵ֑ל וַתִּצַּת֙ בְּסִֽבְכֵ֣י הַיַּ֔עַר וַיִּֽתְאַבְּכ֖וּ גֵּא֥וּת עָשָֽׁן ׃ Lematy: כִּֽי (3588 a); בָעֲרָ֤ה (1197 a); כָאֵשׁ֙ (k/784); רִשְׁעָ֔ה (7564); שָׁמִ֥יר (8068); וָשַׁ֖יִת (c/7898); תֹּאכֵ֑ל (398); וַתִּצַּת֙ (c/3341); בְּסִֽבְכֵ֣י (b/5442); הַיַּ֔עַר (d/3293 a); וַיִּֽתְאַבְּכ֖וּ (c/55); גֵּא֥וּת (1348); עָשָֽׁן (6227)."
     },
     {
       "id": "orig.ISA.9.18",
       "verseNumber": 18,
-      "text": "בְּעֶבְרַת יְהוָה צְבָאוֹת נֶעְתַּם אָרֶץ וַיְהִי הָעָם כְּמַאֲכֹלֶת אֵשׁ אִישׁ אֶל אָחִיו לֹא יַחְמֹֽלוּ Lematy (Strong): 5678, 3068, 6635, 6272, 776, 1961, 5971, 3980, 784, 376, 413, 251, 3808, 2550."
+      "text": "בְּעֶבְרַ֛ת יְהוָ֥ה צְבָא֖וֹת נֶעְתַּ֣ם אָ֑רֶץ וַיְהִ֤י הָעָם֙ כְּמַאֲכֹ֣לֶת אֵ֔שׁ אִ֥ישׁ אֶל־אָחִ֖יו לֹ֥א יַחְמֹֽלוּ ׃ Lematy: בְּעֶבְרַ֛ת (b/5678); יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); נֶעְתַּ֣ם (6272); אָ֑רֶץ (776); וַיְהִ֤י (c/1961); הָעָם֙ (d/5971 a); כְּמַאֲכֹ֣לֶת (k/3980); אֵ֔שׁ (784); אִ֥ישׁ (376); אֶל (413); אָחִ֖יו (251); לֹ֥א (3808); יַחְמֹֽלוּ (2550)."
     },
     {
       "id": "orig.ISA.9.19",
       "verseNumber": 19,
-      "text": "וַיִּגְזֹר עַל יָמִין וְרָעֵב וַיֹּאכַל עַל שְׂמֹאול וְלֹא שָׂבֵעוּ אִישׁ בְּשַׂר זְרֹעוֹ יֹאכֵֽלוּ Lematy (Strong): 1504, 5921, 3225, 7456, 398, 5921, 8040, 3808, 7646, 376, 1320, 2220, 398."
+      "text": "וַיִּגְזֹ֤ר עַל־יָמִין֙ וְרָעֵ֔ב וַיֹּ֥אכַל עַל־שְׂמֹ֖אול וְלֹ֣א שָׂבֵ֑עוּ אִ֥ישׁ בְּשַׂר־זְרֹע֖וֹ יֹאכֵֽלוּ ׃ Lematy: וַיִּגְזֹ֤ר (c/1504); עַל (5921 a); יָמִין֙ (3225); וְרָעֵ֔ב (c/7456); וַיֹּ֥אכַל (c/398); עַל (5921 a); שְׂמֹ֖אול (8040); וְלֹ֣א (c/3808); שָׂבֵ֑עוּ (7646); אִ֥ישׁ (376); בְּשַׂר (1320); זְרֹע֖וֹ (2220); יֹאכֵֽלוּ (398)."
     },
     {
       "id": "orig.ISA.9.20",
       "verseNumber": 20,
-      "text": "מְנַשֶּׁה אֶת אֶפְרַיִם וְאֶפְרַיִם אֶת מְנַשֶּׁה יַחְדָּו הֵמָּה עַל יְהוּדָה בְּכָל זֹאת לֹא שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָֽה Lematy (Strong): 4519, 853, 669, 669, 853, 4519, 3162, 1992, 5921, 3063, 3605, 2063, 3808, 7725, 639, 5750, 3027, 5186."
+      "text": "מְנַשֶּׁ֣ה אֶת־אֶפְרַ֗יִם וְאֶפְרַ֨יִם֙ אֶת־מְנַשֶּׁ֔ה יַחְדָּ֥ו הֵ֖מָּה עַל־יְהוּדָ֑ה בְּכָל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה ׃ ס Lematy: מְנַשֶּׁ֣ה (4519); אֶת (853); אֶפְרַ֗יִם (669); וְאֶפְרַ֨יִם֙ (c/669); אֶת (853); מְנַשֶּׁ֔ה (4519); יַחְדָּ֥ו (3162 b); הֵ֖מָּה (1992); עַל (5921 a); יְהוּדָ֑ה (3063); בְּכָל (b/3605); זֹאת֙ (2063); לֹא (3808); שָׁ֣ב (7725); אַפּ֔וֹ (639); וְע֖וֹד (c/5750); יָד֥וֹ (3027); נְטוּיָֽה (5186)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.9.1",
+      "id": "study.ISA.9",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: zapowiedź światła i dziecięcia królewskiego zestawiona z sądem nad Efraimem; numeracja hebrajska — rozdział dziewiąty ma dwadzieścia wersetów. Łuk rozdziału: lud w ciemności widzi wielkie światło → radość jak żniwo i łup → jarzmo złamane jak w dniu Midianu → buty wojenne na spalenie → dziecię nam się narodziło, cztery imiona → władzy i pokojowi nie będzie końca → gorliwość PANA Zastępów to uczyni → słowo przeciw Jakubowi → cegły i sykomory zastąpimy cedrami → Aram i Filistyni pożerają Izraela → lud nie nawrócił się → głowa i ogon odcięte → przewodnicy zwodzicielami → bezbożność płonie jak ogień → brat brata nie oszczędza → Manasses i Efraim przeciw Judzie. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. Imiona dziecięcia oddano jako cztery tytuły: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju; przekład nie dopisuje utożsamień spoza tekstu. Refren „Jego ręka jeszcze wyciągnięta” powtarza się trzykrotnie w tym rozdziale i łączy sąd nad Efraimem z rozdziałami piątym i dziesiątym. Światło nad ziemią cienia śmierci podejmuje ciemność końca rozdziału ósmego i zapowiedź Galilei narodów. Karty decyzji פֶּלֶא יוֹעֵץ (werset piąty). A) „Cudowny Doradca” jako jeden tytuł (rekomenduję; cztery tytuły dziecięcia) czy B) „Cud, Doradca” jako dwa osobne imiona (pięć tytułów)? Status: YELLOW. אֲבִי־עַד (werset piąty). A) „Ojciec Wieczności” (rekomenduję; dosłownie wobec hebrajskiego) czy B) „Ojciec na wieki” (opisowo, słabiej jako tytuł)? Status: YELLOW. לֹא / לוֹ w wersecie drugim. Tekst pisany ma „nie”, czytany „jemu”: A) „Pomnożyłeś naród, powiększyłeś radość” według czytania (rekomenduję; sens kontekstu radości) czy B) zachować trudne brzmienie tekstu pisanego z przypisem? Status: YELLOW. מְאַשְּׁרֵי (werset piętnasty). A) „przewodnicy” (rekomenduję; ci, którzy prowadzą lud i zwodzą go) czy B) „szczęśliwi” według rdzenia אַשְׁרֵי (nie pasuje do kontekstu zwodzenia)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 20; wersety Przekładu: 20; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: wielkie światło dla ludu chodzącego w ciemności i mieszkańców ziemi cienia śmierci, pomnożony naród i radość żniwa, złamane jarzmo i laska ciemiężcy jak w dniu Midiana, but i szata zbroczona krwią na spalenie, dziecię narodzone i syn dany z imionami Cudowny Doradca, Bóg Mocny, Ojciec Wieczności i Książę Pokoju, władza i pokój bez końca na tronie Dawida w prawie i sprawiedliwości, słowo przeciw Jakubowi, pycha Efraima i Samarii odbudowujących cegły i sykomory, Aram i Filistyni pożerający Izraela, odcięta głowa i ogon, prowadzący zwodzący, bezbożność płonąca jak ogień, ziemia spalona i lud pokarmem ognia, pożeranie bez nasycenia oraz Manasses i Efraim razem przeciw Judzie przy refrenie o jeszcze wyciągniętej ręce.\n- העם ההלכים בחשך ראו אור גדול ישבי בארץ צלמות אור נגה עליהם ׃ (werset pierwszy) oddano „Lud chodzący w ciemności ujrzał wielkie światło; nad mieszkańcami ziemi cienia śmierci światło zaświeciło.” — karta decyzji.\n- הרבית הגוי לו הגדלת השמחה שמחו לפניך כשמחת בקציר כאשר יגילו בחלקם שלל ׃ (werset drugi) oddano „Pomnożyłeś naród, powiększyłeś mu radość; radują się przed Tobą jak radością żniwa, jak się weselą, gdy dzielą łup.” — karta decyzji.\n- כי ׀ את־על סבלו ואת מטה שכמו שבט הנגש בו החתת כיום מדין ׃ (werset trzeci) oddano „Bo jarzmo jego ciężaru i drąg na jego ramieniu, laskę jego ciemiężcy złamałeś jak w dniu Midiana.” — karta decyzji.\n- כי כל־סאון סאן ברעש ושמלה מגוללה בדמים והיתה לשרפה מאכלת אש ׃ (werset czwarty) oddano „Bo każdy but tupiący w zgiełku i szata zbroczona krwią będą na spalenie, pokarmem ognia.” — karta decyzji.\n- כי־ילד ילד־לנו בן נתן־לנו ותהי המשרה על־שכמו ויקרא שמו פלא יועץ אל גבור אבי עד שר־שלום ׃ (werset piąty) oddano „Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.” — karta decyzji.\n- למרבה המשרה ולשלום אין־קץ על־כסא דוד ועל־ממלכתו להכין אתה ולסעדה במשפט ובצדקה מעתה ועד־עולם קנאת יהוה צבאות תעשה־זאת ׃ ס (werset szósty) oddano „Pomnożeniu władzy i pokojowi nie będzie końca na tronie Dawida i nad jego królestwem, aby je utwierdzić i wesprzeć prawem i sprawiedliwością, odtąd i aż na wieki. Gorliwość PANA Zastępów to uczyni.” — karta decyzji.\n- דבר שלח אדני ביעקב ונפל בישראל ׃ (werset siódmy) oddano „Słowo posłał Pan przeciw Jakubowi i spadło na Izraela.” — karta decyzji.\n- וידעו העם כלו אפרים ויושב שמרון בגאוה ובגדל לבב לאמר ׃ (werset ósmy) oddano „I pozna to cały lud, Efraim i mieszkaniec Samarii, mówiąc w pysze i wyniosłości serca:” — karta decyzji.\n- לבנים נפלו וגזית נבנה שקמים גדעו וארזים נחליף ׃ (werset dziewiąty) oddano „Cegły upadły, lecz zbudujemy z kamienia ciosanego; sykomory wycięto, lecz zastąpimy je cedrami.” — karta decyzji.\n- וישגב יהוה את־צרי רצין עליו ואת־איביו יסכסך ׃ (werset dziesiąty) oddano „I PAN podniesie przeciw niemu przeciwników Resina i pobudzi jego wrogów:” — karta decyzji.\n- ארם מקדם ופלשתים מאחור ויאכלו את־ישראל בכל־פה בכל־זאת לא־שב אפו ועוד ידו נטויה ׃ (werset jedenasty) oddano „Arama ze wschodu i Filistynów z zachodu, i pożrą Izraela całą paszczą. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.” — karta decyzji.\n- והעם לא־שב עד־המכהו ואת־יהוה צבאות לא דרשו ׃ ס (werset dwunasty) oddano „A lud nie zwrócił się do Tego, który go uderzył, i PANA Zastępów nie szukali.” — karta decyzji.\n- ויכרת יהוה מישראל ראש וזנב כפה ואגמון יום אחד ׃ (werset trzynasty) oddano „I PAN odetnie od Izraela głowę i ogon, gałąź palmową i sitowie w jednym dniu.” — karta decyzji.\n- זקן ונשוא־פנים הוא הראש ונביא מורה־שקר הוא הזנב ׃ (werset czternasty) oddano „Starzec i dostojnik — to głowa, a prorok nauczający kłamstwa — to ogon.” — karta decyzji.\n- ויהיו מאשרי העם־הזה מתעים ומאשריו מבלעים ׃ (werset piętnasty) oddano „I ci, którzy prowadzą ten lud, zwodzą, a prowadzeni przez niego są pochłonięci.” — karta decyzji.\n- על־כן על־בחוריו לא־ישמח ׀ אדני ואת־יתמיו ואת־אלמנתיו לא ירחם כי כלו חנף ומרע וכל־פה דבר נבלה בכל־זאת לא־שב אפו ועוד ידו נטויה ׃ (werset szesnasty) oddano „Dlatego Pan nie ucieszy się z jego młodzieńców i nad jego sierotami i wdowami nie zlituje się, bo wszyscy są bezbożni i czyniący zło, a każde usta mówią głupotę. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.” — karta decyzji.\n- כי־בערה כאש רשעה שמיר ושית תאכל ותצת בסבכי היער ויתאבכו גאות עשן ׃ (werset siedemnasty) oddano „Bo bezbożność płonie jak ogień, pożera ciernie i osty, i zapala gęstwiny lasu, i wznoszą się w kłębach dymu.” — karta decyzji.\n- בעברת יהוה צבאות נעתם ארץ ויהי העם כמאכלת אש איש אל־אחיו לא יחמלו ׃ (werset osiemnasty) oddano „Przez gniew PANA Zastępów ziemia została spalona, i lud stał się pokarmem ognia; nikt nie oszczędza swojego brata.” — karta decyzji.\n- ויגזר על־ימין ורעב ויאכל על־שמאול ולא שבעו איש בשר־זרעו יאכלו ׃ (werset dziewiętnasty) oddano „I pożre po prawej, a będzie głodny, i zje po lewej, a nie nasycą się; każdy zjada ciało swojego ramienia:” — karta decyzji.\n- מנשה את־אפרים ואפרים את־מנשה יחדו המה על־יהודה בכל־זאת לא־שב אפו ועוד ידו נטויה ׃ ס (werset dwudziesty) oddano „Manasses Efraima, a Efraim Manassesa, razem oni przeciw Judzie. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Midian, Dawid, Jakub, Izrael, Efraim, Samaria, Resin, Aram, Filistyni, Juda i Manasses. Imiona z wersetu piątego oddano jako tytuły złożone: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju — podział na pary i alternatywy na karcie decyzji, bez dopisywania doktryny.\n- Imię JHWH (lemat Strong 3068) występuje pięć razy: w wersetach szóstym, dziesiątym, dwunastym, trzynastym i osiemnastym — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów. אֲדֹנָי (lemat Strong 136) w wersetach siódmym i szesnastym oddano jako Pan. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje — מְאַשְּׁרֵי i מְאֻשָּׁרָיו w wersecie piętnastym pochodzą od lematu Strong 833 („prowadzić, wieść”), nie od אַשְׁרֵי. Zapisy ketiw/qere są dwa: w wersecie drugim i szóstym; Przekład idzie za qere.\n- Numeracja hebrajska WLC/OSHB: werset pierwszy tego rozdziału odpowiada numeracji dziewiątego rozdziału, wersetu drugiego w części przekładów angielskich, a werset dwudziesty wersetowi dwudziestemu pierwszemu; noty pliku źródłowego odnotowują odpowiedniki KJV dla każdego wersetu. Dziecię z wersetu piątego hebrajskiego stoi więc w części przekładów angielskich w wersecie szóstym. BCC trzyma numerację hebrajską — karta decyzji.\n- Refren „Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta” wraca w wersetach jedenastym, szesnastym i dwudziestym w tej samej formie, jak w oryginale.\n- W wersecie drugim ketiw לא („nie”) stoi wobec qere לוֹ („jemu, mu”); Przekład idzie za qere, a odczytanie ketiw zostaje karcie decyzji. W wersecie szóstym ketiw לםרבה ma końcowe mem w środku wyrazu, qere czyta לְמַרְבֵּה („pomnożeniu, wielkiej liczbie”); Przekład idzie za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Lud chodzący w ciemności ujrzał wielki… (werset pierwszy)\nPropozycja: „Lud chodzący w ciemności ujrzał wielkie światło; nad mieszkańcami ziemi cienia śmierci światło zaświeciło.” (rekomenduję). Alternatywa: „Lud idący w ciemności zobaczył światło wielkie; mieszkańcom ziemi mroku światło zabłysło.” Uzasadnienie: העם ההלכים בחשך ראו אור גדול ישבי בארץ צלמות אור נגה עליהם ׃. Status: YELLOW.\n\n### YELLOW 2 — Pomnożyłeś naród, powiększyłeś mu rado… (werset drugi)\nPropozycja: „Pomnożyłeś naród, powiększyłeś mu radość; radują się przed Tobą jak radością żniwa, jak się weselą, gdy dzielą łup.” (rekomenduję). Alternatywa: „Pomnożyłeś naród, lecz nie powiększyłeś radości [według ketiw]; radują się przed Tobą jak przy żniwie, jak się cieszą przy podziale łupu.” Uzasadnienie: הרבית הגוי לו הגדלת השמחה שמחו לפניך כשמחת בקציר כאשר יגילו בחלקם שלל ׃. Status: YELLOW.\n\n### YELLOW 3 — Bo jarzmo jego ciężaru i drąg na jego… (werset trzeci)\nPropozycja: „Bo jarzmo jego ciężaru i drąg na jego ramieniu, laskę jego ciemiężcy złamałeś jak w dniu Midiana.” (rekomenduję). Alternatywa: „Bo jarzmo, które go uciskało, i kij na ramieniu jego, i laskę ciemiężcy jego połamałeś jak w dniu Madianitów.” Uzasadnienie: כי ׀ את־על סבלו ואת מטה שכמו שבט הנגש בו החתת כיום מדין ׃. Status: YELLOW.\n\n### YELLOW 4 — Bo każdy but tupiący w zgiełku i szata… (werset czwarty)\nPropozycja: „Bo każdy but tupiący w zgiełku i szata zbroczona krwią będą na spalenie, pokarmem ognia.” (rekomenduję). Alternatywa: „Bo każde obuwie wojownika w tumulcie i szata we krwi zbroczona pójdą na spalenie, na strawę ognia.” Uzasadnienie: כי כל־סאון סאן ברעש ושמלה מגוללה בדמים והיתה לשרפה מאכלת אש ׃. Status: YELLOW.\n\n### YELLOW 5 — Bo dziecię narodziło się nam, syn zost… (werset piąty)\nPropozycja: „Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.” (rekomenduję). Alternatywa: „Bo dziecko nam się narodziło, syn jest nam dany, a panowanie na ramieniu jego; i nazwano imię jego: Cud-Doradca, Bóg-Bohater, Ojciec na wieki, Książę Pokoju.” Uzasadnienie: כי־ילד ילד־לנו בן נתן־לנו ותהי המשרה על־שכמו ויקרא שמו פלא יועץ אל גבור אבי עד שר־שלום ׃. Status: YELLOW.\n\n### YELLOW 6 — Pomnożeniu władzy i pokojowi nie będzi… (werset szósty)\nPropozycja: „Pomnożeniu władzy i pokojowi nie będzie końca na tronie Dawida i nad jego królestwem, aby je utwierdzić i wesprzeć prawem i sprawiedliwością, odtąd i aż na wieki. Gorliwość PANA Zastępów to uczyni.” (rekomenduję). Alternatywa: „Wielka będzie władza i pokój bez końca na tronie Dawida i w królestwie jego, aby je ustanowić i umocnić sądem i sprawiedliwością, od teraz aż na wieki. Zazdrosna miłość PANA Zastępów to sprawi.” Uzasadnienie: למרבה המשרה ולשלום אין־קץ על־כסא דוד ועל־ממלכתו להכין אתה ולסעדה במשפט ובצדקה מעתה ועד־עולם קנאת יהוה צבאות תעשה־זאת ׃ ס. Status: YELLOW.\n\n### YELLOW 7 — Słowo posłał Pan przeciw Jakubowi i sp… (werset siódmy)\nPropozycja: „Słowo posłał Pan przeciw Jakubowi i spadło na Izraela.” (rekomenduję). Alternatywa: „Słowo wysłał Pan do Jakuba i padło ono na Izraela.” Uzasadnienie: דבר שלח אדני ביעקב ונפל בישראל ׃. Status: YELLOW.\n\n### YELLOW 8 — I pozna to cały lud, Efraim i mieszkan… (werset ósmy)\nPropozycja: „I pozna to cały lud, Efraim i mieszkaniec Samarii, mówiąc w pysze i wyniosłości serca:” (rekomenduję). Alternatywa: „I dowie się cały lud, Efraim i mieszkańcy Samarii, którzy mówią w dumie i hardości serca:” Uzasadnienie: וידעו העם כלו אפרים ויושב שמרון בגאוה ובגדל לבב לאמר ׃. Status: YELLOW.\n\n### YELLOW 9 — Cegły upadły, lecz zbudujemy z kamieni… (werset dziewiąty)\nPropozycja: „Cegły upadły, lecz zbudujemy z kamienia ciosanego; sykomory wycięto, lecz zastąpimy je cedrami.” (rekomenduję). Alternatywa: „Cegły się zawaliły, ale odbudujemy ciosanym kamieniem; sykomory ścięto, ale zastąpimy je cedrami.” Uzasadnienie: לבנים נפלו וגזית נבנה שקמים גדעו וארזים נחליף ׃. Status: YELLOW.\n\n### YELLOW 10 — I PAN podniesie przeciw niemu przeciwn… (werset dziesiąty)\nPropozycja: „I PAN podniesie przeciw niemu przeciwników Resina i pobudzi jego wrogów:” (rekomenduję). Alternatywa: „I PAN wzmocni przeciw niemu wrogów Resina i podjudzi jego nieprzyjaciół:” Uzasadnienie: וישגב יהוה את־צרי רצין עליו ואת־איביו יסכסך ׃. Status: YELLOW.\n\n### YELLOW 11 — Arama ze wschodu i Filistynów z zachod… (werset jedenasty)\nPropozycja: „Arama ze wschodu i Filistynów z zachodu, i pożrą Izraela całą paszczą. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.” (rekomenduję). Alternatywa: „Aramejczyków od wschodu i Filistynów od tyłu, i będą pożerać Izraela otwartą paszczą. Mimo to gniew Jego nie ustał, a ręka Jego wciąż wyciągnięta.” Uzasadnienie: ארם מקדם ופלשתים מאחור ויאכלו את־ישראל בכל־פה בכל־זאת לא־שב אפו ועוד ידו נטויה ׃. Status: YELLOW.\n\n### YELLOW 12 — A lud nie zwrócił się do Tego, który g… (werset dwunasty)\nPropozycja: „A lud nie zwrócił się do Tego, który go uderzył, i PANA Zastępów nie szukali.” (rekomenduję). Alternatywa: „Lecz lud nie nawrócił się do Tego, który go bił, i PANA Zastępów nie szukał.” Uzasadnienie: והעם לא־שב עד־המכהו ואת־יהוה צבאות לא דרשו ׃ ס. Status: YELLOW.\n\n### YELLOW 13 — I PAN odetnie od Izraela głowę i ogon,… (werset trzynasty)\nPropozycja: „I PAN odetnie od Izraela głowę i ogon, gałąź palmową i sitowie w jednym dniu.” (rekomenduję). Alternatywa: „I odetnie PAN od Izraela głowę i ogon, palmę i trzcinę w dzień jeden.” Uzasadnienie: ויכרת יהוה מישראל ראש וזנב כפה ואגמון יום אחד ׃. Status: YELLOW.\n\n### YELLOW 14 — Starzec i dostojnik — to głowa, a pror… (werset czternasty)\nPropozycja: „Starzec i dostojnik — to głowa, a prorok nauczający kłamstwa — to ogon.” (rekomenduję). Alternatywa: „Starszy i poważany — on głową, a prorok, nauczyciel kłamstwa — on ogonem.” Uzasadnienie: זקן ונשוא־פנים הוא הראש ונביא מורה־שקר הוא הזנב ׃. Status: YELLOW.\n\n### YELLOW 15 — I ci, którzy prowadzą ten lud, zwodzą,… (werset piętnasty)\nPropozycja: „I ci, którzy prowadzą ten lud, zwodzą, a prowadzeni przez niego są pochłonięci.” (rekomenduję). Alternatywa: „Bo przewodnicy ludu tego są zwodzicielami, a prowadzeni przez nich giną.” Uzasadnienie: ויהיו מאשרי העם־הזה מתעים ומאשריו מבלעים ׃. Status: YELLOW.\n\n### YELLOW 16 — Dlatego Pan nie ucieszy się z jego mło… (werset szesnasty)\nPropozycja: „Dlatego Pan nie ucieszy się z jego młodzieńców i nad jego sierotami i wdowami nie zlituje się, bo wszyscy są bezbożni i czyniący zło, a każde usta mówią głupotę. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.” (rekomenduję). Alternatywa: „Dlatego Pan nie ma upodobania w młodzieńcach jego, a sierot i wdów jego nie żałuje; bo każdy jest nikczemny i złoczyńca, a każde usta mówią niegodziwość. Mimo to gniew Jego nie ustał, a ręka Jego wciąż wyciągnięta.” Uzasadnienie: על־כן על־בחוריו לא־ישמח ׀ אדני ואת־יתמיו ואת־אלמנתיו לא ירחם כי כלו חנף ומרע וכל־פה דבר נבלה בכל־זאת לא־שב אפו ועוד ידו נטויה ׃. Status: YELLOW.\n\n### YELLOW 17 — Bo bezbożność płonie jak ogień, pożera… (werset siedemnasty)\nPropozycja: „Bo bezbożność płonie jak ogień, pożera ciernie i osty, i zapala gęstwiny lasu, i wznoszą się w kłębach dymu.” (rekomenduję). Alternatywa: „Bo nieprawość gorzeje jak ogień, trawi ciernie i głogi, i pali zarośla leśne, aż wznoszą się słupy dymu.” Uzasadnienie: כי־בערה כאש רשעה שמיר ושית תאכל ותצת בסבכי היער ויתאבכו גאות עשן ׃. Status: YELLOW.\n\n### YELLOW 18 — Przez gniew PANA Zastępów ziemia zosta… (werset osiemnasty)\nPropozycja: „Przez gniew PANA Zastępów ziemia została spalona, i lud stał się pokarmem ognia; nikt nie oszczędza swojego brata.” (rekomenduję). Alternatywa: „Od gniewu PANA Zastępów ziemia pociemniała, a lud jest jak strawa ognia; człowiek brata swego nie oszczędza.” Uzasadnienie: בעברת יהוה צבאות נעתם ארץ ויהי העם כמאכלת אש איש אל־אחיו לא יחמלו ׃. Status: YELLOW.\n\n### YELLOW 19 — I pożre po prawej, a będzie głodny, i… (werset dziewiętnasty)\nPropozycja: „I pożre po prawej, a będzie głodny, i zje po lewej, a nie nasycą się; każdy zjada ciało swojego ramienia:” (rekomenduję). Alternatywa: „I będzie ciął po prawej, a głodny będzie, i jadł po lewej, a nie nasycą się; każdy ciało ramienia swego pożera:” Uzasadnienie: ויגזר על־ימין ורעב ויאכל על־שמאול ולא שבעו איש בשר־זרעו יאכלו ׃. Status: YELLOW.\n\n### YELLOW 20 — Manasses Efraima, a Efraim Manassesa,… (werset dwudziesty)\nPropozycja: „Manasses Efraima, a Efraim Manassesa, razem oni przeciw Judzie. Przy tym wszystkim nie odwrócił się Jego gniew, a ręka Jego jeszcze wyciągnięta.” (rekomenduję). Alternatywa: „Manasses pożera Efraima, a Efraim Manassesa, obaj razem przeciw Judzie. Mimo to gniew Jego nie ustał, a ręka Jego wciąż wyciągnięta.” Uzasadnienie: מנשה את־אפרים ואפרים את־מנשה יחדו המה על־יהודה בכל־זאת לא־שב אפו ועוד ידו נטויה ׃ ס. Status: YELLOW.\n\n### YELLOW 21 — Numeracja rozdziału (werset pierwszy)\nPropozycja: numeracja hebrajska WLC/OSHB: rozdział dziewiąty, werset pierwszy (rekomenduję). Alternatywa: numeracja części przekładów angielskich: rozdział dziewiąty, werset drugi, a dziecię w wersecie szóstym zamiast piątego. Uzasadnienie: noty pliku źródłowego Isa.xml odnotowują odpowiedniki KJV:Isa.9.2 dla wersetu Isa.9.1 i dalej aż do KJV:Isa.9.21 dla Isa.9.20; BCC trzyma numerację hebrajską, a odpowiedniki odnotowano w Metryce i Głębi. Status: YELLOW.\n\n### YELLOW 22 — ketiw לא / qere לוֹ (werset drugi)\nPropozycja: za qere: „Pomnożyłeś naród, powiększyłeś mu radość” (rekomenduję). Alternatywa: za ketiw: „Pomnożyłeś naród, nie powiększyłeś radości”. Uzasadnienie: plik źródłowy zapisuje ketiw לא (lemat Strong 3808, „nie”) i qere לוֹ („jemu”); tradycja czytania idzie za qere, a kontekst radości żniwa w drugiej połowie wersetu wspiera qere. Odczytanie ketiw zostaje decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 23 — ketiw לםרבה / qere לְמַרְבֵּה (werset szósty)\nPropozycja: za qere: „Pomnożeniu władzy i pokojowi nie będzie końca” (rekomenduję). Alternatywa: „Wielka będzie władza i pokój bez końca”. Uzasadnienie: ketiw לםרבה ma końcowe mem w środku wyrazu, co nota pliku źródłowego odnotowuje jako formę anomalną; qere לְמַרְבֵּה (lemat Strong 4766) znaczy „pomnożeniu, wielkiej liczbie”. Przekład idzie za qere i zachowuje składnię z אֵין־קֵץ („nie ma końca”). Status: YELLOW.\n\n### YELLOW 24 — אֶרֶץ צַלְמָוֶת (werset pierwszy)\nPropozycja: „ziemi cienia śmierci” (rekomenduję). Alternatywa: „ziemi głębokiej ciemności” albo „ziemi mroku”. Uzasadnienie: צַלְמָוֶת (lemat Strong 6757) bywa rozumiane jako złożenie „cień śmierci” albo jako „głęboka ciemność”; Przekład trzyma obraz cienia śmierci, alternatywa zostaje karcie decyzji. Status: YELLOW.\n\n### YELLOW 25 — סְאוֹן סֹאֵן (werset czwarty)\nPropozycja: „każdy but tupiący w zgiełku” (rekomenduję). Alternatywa: „każde obuwie wojownika w tumulcie”. Uzasadnienie: סְאוֹן (lemat Strong 5430) występuje tylko tu i znaczy but wojenny, a סֹאֵן (lemat Strong 5431) „tupiący, hałaśliwy”; propozycja trzyma obraz tupotu, alternatywa dopowiada wojownika z kontekstu szaty zbroczonej krwią. Status: YELLOW.\n\n### YELLOW 26 — פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי־עַד שַׂר־שָׁלוֹם (werset piąty)\nPropozycja: „Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju” — cztery tytuły złożone (rekomenduję). Alternatywa: „Cud-Doradca, Bóg-Bohater, Ojciec na wieki, Książę Pokoju” albo podział na zdania imienne bez przecinków. Uzasadnienie: hebrajski ciąg nie ma znaków przestankowych: פֶּלֶא („cud”) z יוֹעֵץ („doradca”), אֵל („Bóg”) z גִּבּוֹר („mocny, bohater”), אֲבִי־עַד („ojciec wieczności, ojciec na wieki”), שַׂר־שָׁלוֹם („książę pokoju”). Przekład oddaje wiernie cztery pary i nie dopisuje doktryny; podział i brzmienie zostają decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 27 — וַיִּקְרָא שְׁמוֹ (werset piąty)\nPropozycja: „i nazwą imię jego” (rekomenduję). Alternatywa: „i nazwano imię jego” albo „i nazwano go”. Uzasadnienie: וַיִּקְרָא jest formą czynną trzeciej osoby liczby pojedynczej bez nazwanego podmiotu; propozycja oddaje ją nieosobowo w liczbie mnogiej, alternatywa biernie. Podmiotu tekst nie nazywa i Przekład go nie dopisuje. Status: YELLOW.\n\n### YELLOW 28 — קִנְאַת יְהוָה צְבָאוֹת (werset szósty)\nPropozycja: „Gorliwość PANA Zastępów to uczyni” (rekomenduję). Alternatywa: „Zazdrosna miłość PANA Zastępów to sprawi” albo „Zazdrość PANA Zastępów to uczyni”. Uzasadnienie: קִנְאָה (lemat Strong 7068) znaczy „gorliwość, zazdrość”; propozycja wybiera „gorliwość” jako odpowiednik bez dopisywania doktryny, alternatywy zostają karcie decyzji. Status: YELLOW.\n\n### YELLOW 29 — צָרֵי רְצִין i יְסַכְסֵךְ (werset dziesiąty)\nPropozycja: „przeciwników Resina i pobudzi jego wrogów” (rekomenduję). Alternatywa: „wrogów Resina i podjudzi jego nieprzyjaciół”. Uzasadnienie: צָרֵי (lemat Strong 6862 c) to „przeciwnicy, ciemięzcy”, a יְסַכְסֵךְ (lemat Strong 5526 b) „pobudzi, podjudzi”; zaimek „przeciw niemu” odnosi się do Izraela z wersetów poprzednich; relacja dopełniacza צָרֵי רְצִין („przeciwnicy Resina” wobec „przeciwnicy przeciw Resinowi”) jest niejednoznaczna i zostaje decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 30 — כִּפָּה וְאַגְמוֹן (werset trzynasty)\nPropozycja: „gałąź palmową i sitowie” (rekomenduję). Alternatywa: „palmę i trzcinę”. Uzasadnienie: כִּפָּה (lemat Strong 3712) to gałąź palmowa, a אַגְמוֹן (lemat Strong 100) sitowie, trzcina; para stoi obok głowy i ogona jako obraz całości odciętej w jednym dniu, co werset czternasty objaśnia. Status: YELLOW.\n\n### YELLOW 31 — מְאַשְּׁרֵי i מְבֻלָּעִים (werset piętnasty)\nPropozycja: „ci, którzy prowadzą ten lud, zwodzą, a prowadzeni przez niego są pochłonięci” (rekomenduję). Alternatywa: „przewodnicy ludu tego są zwodzicielami, a prowadzeni przez nich giną”. Uzasadnienie: מְאַשְּׁרֵי i מְאֻשָּׁרָיו pochodzą od lematu Strong 833 („prowadzić, wieść”), nie od אַשְׁרֵי (lemat Strong 835, „Szczęśliwy”), więc zasady „Szczęśliwy” tu się nie stosuje; מְבֻלָּעִים znaczy „pochłonięci, zgubieni”. Status: YELLOW.\n\n### YELLOW 32 — נֶעְתַּם אָרֶץ (werset osiemnasty)\nPropozycja: „ziemia została spalona” (rekomenduję). Alternatywa: „ziemia pociemniała”. Uzasadnienie: נֶעְתַּם (lemat Strong 6272) bywa oddawane jako „spalona, spalona na węgiel” albo „pociemniała”; kontekst ognia w wersetach siedemnastym i osiemnastym wspiera propozycję. Status: YELLOW.\n\n### YELLOW 33 — וַיִּגְזֹר i בְּשַׂר־זְרֹעוֹ (werset dziewiętnasty)\nPropozycja: „I pożre po prawej… każdy zjada ciało swojego ramienia” (rekomenduję). Alternatywa: „I będzie ciął po prawej… każdy ciało ramienia swego pożera”. Uzasadnienie: גָּזַר (lemat Strong 1504) znaczy „ciąć, odcinać”, a w kontekście jedzenia po prawej i lewej oddano je jako „pożre”; בְּשַׂר־זְרֹעוֹ to dosłownie „ciało jego ramienia”, obraz zachowany bez wygładzania. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.9.1",
+      "id": "refl.ISA.9",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział zaczyna się światłem dla ludu w ciemności i dziecięciem, którego władza jest pokojem bez końca — a potem pokazuje lud, który po uderzeniu nie wraca do Tego, który go uderza. Pytanie brzmi, czy ja wracam."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się światłem dla ludu chodzącego w ciemności, radością żniwa i złamanym jarzmem, a w centrum stoi dziecię narodzone i syn dany, z władzą na ramieniu i pokojem bez końca na tronie Dawida. Zaraz potem słowo spada na Jakuba, pycha Samarii odbudowuje cegły kamieniem ciosanym, a refren wraca trzy razy: ręka jeszcze wyciągnięta. Światło i sąd stoją obok siebie bez wygładzania.\n\nPytania: Czy przyjmuję światło, czy odbudowuję cegły własną pychą? Czy zwracam się do Tego, który uderzył, i szukam PANA Zastępów? Czy mój pokój opiera się na prawie i sprawiedliwości?\n\nGest na dziś: Nazwij dziś jedno jarzmo, które trzeba złamać, i jeden krok powrotu do PANA; nie zastępuj go kamieniem ciosanym własnej pychy.\n\nModlitwa: PANIE Zastępów, dziękuję za światło w ciemności i pokój bez końca. Naucz mnie zwracać się do Ciebie i szukać Cię, zamiast budować na pysze. Amen.\n\n---"
     }
   ],
   "variants": [],

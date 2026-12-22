@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 5",
   "expectedVerseCount": 30,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.52.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-SNG8-ISA1-ISA9"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/5/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
       "title": "Pieśń o winnicy",
       "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Biada tym, którzy dokładają dom do domu",
+      "startVerse": 8,
+      "endVerse": 10
+    },
+    {
+      "title": "Biada ucztom bez patrzenia na PANA",
+      "startVerse": 11,
+      "endVerse": 17
+    },
+    {
+      "title": "Biada ciągnącym winę i odwracającym dobro i zło",
+      "startVerse": 18,
+      "endVerse": 23
+    },
+    {
+      "title": "Gniew PANA i naród z daleka",
+      "startVerse": 24,
       "endVerse": 30
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.5.1",
       "number": 1,
-      "text": "Zaśpiewam mojemu umiłowanemu pieśń mojego ukochanego o jego winnicy. Winnicę miał mój umiłowany na urodzajnym wzgórzu.",
+      "text": "Zaśpiewam memu Umiłowanemu pieśń mego umiłowanego o jego winnicy: Winnicę miał mój Umiłowany na żyznym wzgórzu.",
       "sourceRefs": [
         "orig.ISA.5.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.5.2",
       "number": 2,
-      "text": "I okopał ją, oczyścił z kamieni i zasadził szlachetną winorośl; zbudował wieżę pośrodku niej i wykuł w niej tłocznię. I oczekiwał, że wyda winogrona, a wydała cierpkie owoce.",
+      "text": "Okopał ją i oczyścił z kamieni, zasadził ją szlachetną winoroślą, zbudował wieżę pośrodku niej i także tłocznię w niej wykuł; oczekiwał, że wyda winogrona, lecz wydała dzikie owoce.",
       "sourceRefs": [
         "orig.ISA.5.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.5.3",
       "number": 3,
-      "text": "A teraz, mieszkańcu Jerozolimy i mężu Judy, sądźcie między mną a moją winnicą.",
+      "text": "A teraz, mieszkańcu Jerozolimy i mężu Judy, osądźcie, proszę, między mną a moją winnicą.",
       "sourceRefs": [
         "orig.ISA.5.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.5.4",
       "number": 4,
-      "text": "Co jeszcze można było uczynić mojej winnicy, czego w niej nie uczyniłem? Dlaczego oczekiwałem, że wyda winogrona, a wydała cierpkie owoce?",
+      "text": "Co jeszcze należało uczynić mojej winnicy, czego w niej nie uczyniłem? Dlaczego oczekiwałem, że wyda winogrona, a wydała dzikie owoce?",
       "sourceRefs": [
         "orig.ISA.5.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.5.5",
       "number": 5,
-      "text": "A teraz oznajmię wam, co uczynię mojej winnicy: usunę jej żywopłot, aby była na spalenie; rozwalę jej mur, aby była na podeptanie.",
+      "text": "A teraz oznajmię wam, co uczynię mojej winnicy: usunę jej ogrodzenie, i będzie na pożarcie; zburzę jej mur, i będzie na podeptanie.",
       "sourceRefs": [
         "orig.ISA.5.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.5.6",
       "number": 6,
-      "text": "I uczynię ją pustkowiem; nie będzie przycinana ani okopywana, a wyrośnie cierń i oset; i chmurom rozkażę, aby nie spuszczały na nią deszczu.",
+      "text": "Uczynię ją pustkowiem: nie będzie przycinana ani okopywana, wzejdą ciernie i osty; chmurom też rozkażę, by nie spuszczały na nią deszczu.",
       "sourceRefs": [
         "orig.ISA.5.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.5.7",
       "number": 7,
-      "text": "Bo winnicą PANA Zastępów jest dom Izraela, a mąż Judy — Jego rozkoszną sadzonką. I oczekiwał sprawiedliwości, a oto rozlew krwi; prawości, a oto krzyk.",
+      "text": "Bo winnica PANA Zastępów to dom Izraela, a mąż Judy to szczep Jego rozkoszy. Oczekiwał prawa, a oto krwawy bezład; sprawiedliwości, a oto krzyk.",
       "sourceRefs": [
         "orig.ISA.5.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.5.8",
       "number": 8,
-      "text": "Biada tym, którzy dokładają dom do domu, pole do pola przyłączają, aż nie ma miejsca i sami mieszkacie pośrodku ziemi!",
+      "text": "Biada tym, którzy przyłączają dom do domu i pole do pola dokładają, aż nie ma miejsca, a wy sami zostajecie pośrodku ziemi!",
       "sourceRefs": [
         "orig.ISA.5.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.5.9",
       "number": 9,
-      "text": "W moich uszach PAN Zastępów: Zaprawdę, wiele domów będzie pustkowiem, wielkich i dobrych — bez mieszkańca.",
+      "text": "W moich uszach PAN Zastępów: „Zaprawdę, wiele domów stanie się pustkowiem, wielkie i piękne — bez mieszkańca.”",
       "sourceRefs": [
         "orig.ISA.5.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.5.10",
       "number": 10,
-      "text": "Bo dziesięć jarzm winnicy wyda jeden bat, a chomer ziarna wyda efę.",
+      "text": "Bo dziesięć zaprzęgów winnicy wyda jeden bat, a chomer ziarna wyda jedną efę.",
       "sourceRefs": [
         "orig.ISA.5.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.5.11",
       "number": 11,
-      "text": "Biada wstającym wcześnie rano, aby gonić za mocnym napojem, siedzącym do zmierzchu, aż wino ich rozpali!",
+      "text": "Biada tym, którzy wstają wcześnie rano i gonią za mocnym trunkiem, którzy zwlekają do zmierzchu, aż wino ich rozpala!",
       "sourceRefs": [
         "orig.ISA.5.11"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.5.12",
       "number": 12,
-      "text": "I jest na ich uczcie lira i harfa, bęben i flet, i wino; a na dzieło PANA nie patrzą i czynu Jego rąk nie widzą.",
+      "text": "I jest lira i harfa, bęben i flet, i wino na ich ucztach, lecz na czyn PANA nie patrzą i dzieła rąk Jego nie widzą.",
       "sourceRefs": [
         "orig.ISA.5.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.5.13",
       "number": 13,
-      "text": "Dlatego mój lud pójdzie na wygnanie z braku poznania; jego dostojnicy będą głodni, a jego tłum wyschnie z pragnienia.",
+      "text": "Dlatego mój lud pójdzie na wygnanie z braku poznania; jego dostojnicy będą ludźmi głodu, a jego tłum wyschnie z pragnienia.",
       "sourceRefs": [
         "orig.ISA.5.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.5.14",
       "number": 14,
-      "text": "Dlatego Szeol rozszerzył swoją gardziel i rozwarł swoje usta bez miary; i zstąpi jego blask, jego tłum, jego wrzawa i rozradowany w nim.",
+      "text": "Dlatego Szeol poszerzył swe gardło i rozwarł swe usta bez miary; i zstąpi jej majestat i jej tłum, i jej wrzawa, i ten, który się w niej raduje.",
       "sourceRefs": [
         "orig.ISA.5.14"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.5.15",
       "number": 15,
-      "text": "I pochyli się człowiek, i uniży się mąż, i oczy wyniosłych zostaną poniżone.",
+      "text": "I pochyli się człowiek, i uniży się mąż, i oczy wyniosłych zostaną uniżone.",
       "sourceRefs": [
         "orig.ISA.5.15"
       ]
@@ -154,7 +174,7 @@
     {
       "id": "ISA.5.16",
       "number": 16,
-      "text": "A PAN Zastępów wywyższy się w sądzie, a Bóg Święty uświęci się w sprawiedliwości.",
+      "text": "A PAN Zastępów wywyższy się w sądzie, a Bóg Święty okaże się świętym w sprawiedliwości.",
       "sourceRefs": [
         "orig.ISA.5.16"
       ]
@@ -162,7 +182,7 @@
     {
       "id": "ISA.5.17",
       "number": 17,
-      "text": "I baranki będą się paść jak na swoim pastwisku, a ruiny tucznych przybysze będą jeść.",
+      "text": "I będą się pasły jagnięta jak na swym pastwisku, a ruiny tucznych będą jedli obcy.",
       "sourceRefs": [
         "orig.ISA.5.17"
       ]
@@ -170,7 +190,7 @@
     {
       "id": "ISA.5.18",
       "number": 18,
-      "text": "Biada ciągnącym winę powrozami marności i grzech jak linami wozu,",
+      "text": "Biada tym, którzy ciągną winę sznurami marności i grzech jakby powrozami wozu!",
       "sourceRefs": [
         "orig.ISA.5.18"
       ]
@@ -178,7 +198,7 @@
     {
       "id": "ISA.5.19",
       "number": 19,
-      "text": "mówiącym: Niech przyspieszy, niech pośpieszy swoje dzieło, abyśmy zobaczyli; niech zbliży się i nadejdzie rada Świętego Izraela, abyśmy poznali!",
+      "text": "którzy mówią: „Niech pośpieszy, niech przyspieszy swoje dzieło, abyśmy zobaczyli; niech przybliży się i nadejdzie rada Świętego Izraela, abyśmy poznali!”",
       "sourceRefs": [
         "orig.ISA.5.19"
       ]
@@ -186,7 +206,7 @@
     {
       "id": "ISA.5.20",
       "number": 20,
-      "text": "Biada nazywającym zło dobrem, a dobro złem, zamieniającym ciemność w światło, a światło w ciemność, zamieniającym gorzkie w słodkie, a słodkie w gorzkie!",
+      "text": "Biada tym, którzy zło nazywają dobrem, a dobro złem, którzy ciemność stawiają za światło, a światło za ciemność, którzy gorzkie stawiają za słodkie, a słodkie za gorzkie!",
       "sourceRefs": [
         "orig.ISA.5.20"
       ]
@@ -202,7 +222,7 @@
     {
       "id": "ISA.5.22",
       "number": 22,
-      "text": "Biada bohaterom w piciu wina i mężom dzielnym w mieszaniu mocnego napoju,",
+      "text": "Biada bohaterom w piciu wina i mężom dzielnym w mieszaniu mocnego trunku,",
       "sourceRefs": [
         "orig.ISA.5.22"
       ]
@@ -210,7 +230,7 @@
     {
       "id": "ISA.5.23",
       "number": 23,
-      "text": "którzy za łapówkę uniewinniają bezbożnego, a sprawiedliwość sprawiedliwych od nich odsuwają!",
+      "text": "którzy za łapówkę usprawiedliwiają winnego, a sprawiedliwość sprawiedliwych od nich odsuwają!",
       "sourceRefs": [
         "orig.ISA.5.23"
       ]
@@ -218,7 +238,7 @@
     {
       "id": "ISA.5.24",
       "number": 24,
-      "text": "Dlatego jak język ognia pożera ściernisko i jak siano opada w płomieniu, tak ich korzeń będzie jak zgnilizna, a ich kwiat jak proch uleci, bo odrzucili naukę PANA Zastępów i wzgardzili słowem Świętego Izraela.",
+      "text": "Dlatego, jak język ognia pożera ściernisko i jak płomień trawi suchą trawę, tak ich korzeń stanie się zgnilizną, a ich kwiat uleci jak pył; bo odrzucili Prawo PANA Zastępów i wzgardzili słowem Świętego Izraela.",
       "sourceRefs": [
         "orig.ISA.5.24"
       ]
@@ -226,7 +246,7 @@
     {
       "id": "ISA.5.25",
       "number": 25,
-      "text": "Dlatego zapłonął gniew PANA przeciw Jego ludowi i wyciągnął rękę przeciw niemu, i uderzył go, aż góry zadrżały, a ich trupy jak śmieci pośrodku ulic. Przy tym wszystkim Jego gniew się nie odwrócił, a Jego ręka jeszcze wyciągnięta.",
+      "text": "Dlatego zapłonął gniew PANA przeciw Jego ludowi, wyciągnął rękę przeciw niemu i uderzył go; zadrżały góry, a ich trupy stały się jak śmieci pośrodku ulic. Mimo to wszystko gniew Jego się nie odwrócił, a ręka Jego jeszcze wyciągnięta.",
       "sourceRefs": [
         "orig.ISA.5.25"
       ]
@@ -234,7 +254,7 @@
     {
       "id": "ISA.5.26",
       "number": 26,
-      "text": "I podniesie znak dla narodów z daleka i zagwiżdże na niego z krańca ziemi; i oto spiesznie, szybko przyjdzie.",
+      "text": "I podniesie znak dla narodów z daleka i zagwiżdże na niego z krańca ziemi; a oto spiesznie, szybko nadchodzi.",
       "sourceRefs": [
         "orig.ISA.5.26"
       ]
@@ -242,7 +262,7 @@
     {
       "id": "ISA.5.27",
       "number": 27,
-      "text": "Nie ma w nim zmęczonego ani potykającego się; nie drzemie ani nie śpi; nie rozwiązuje się pas jego bioder ani nie rwie się rzemień jego sandałów.",
+      "text": "Nie ma w nim zmęczonego ani potykającego się; nie drzemie ani nie śpi; nie rozwiąże się pas jego bioder ani nie zerwie się rzemyk jego sandałów.",
       "sourceRefs": [
         "orig.ISA.5.27"
       ]
@@ -250,7 +270,7 @@
     {
       "id": "ISA.5.28",
       "number": 28,
-      "text": "Jego strzały są ostre i wszystkie jego łuki napięte; kopyta jego koni jak krzemień uważane, a jego koła jak wicher.",
+      "text": "Jego strzały ostre, wszystkie jego łuki napięte; kopyta jego koni jak krzemień poczytane, a jego koła jak wicher.",
       "sourceRefs": [
         "orig.ISA.5.28"
       ]
@@ -258,7 +278,7 @@
     {
       "id": "ISA.5.29",
       "number": 29,
-      "text": "Jego ryk jak lwicy; ryczy jak młode lwy, warczy i chwyta zdobycz, unosi ją i nie ma ratującego.",
+      "text": "Jego ryk jak lwicy, ryczy jak młode lwy; warczy, chwyta zdobycz i unosi, a nie ma ratującego.",
       "sourceRefs": [
         "orig.ISA.5.29"
       ]
@@ -266,7 +286,7 @@
     {
       "id": "ISA.5.30",
       "number": 30,
-      "text": "I zawarczy nad nim w owym dniu jak warczenie morza; i spojrzy na ziemię, a oto ciemność, ucisk, a światło ściemniało w jego chmurach.",
+      "text": "I warczy nad nim w owym dniu jak ryk morza; spojrzy się na ziemię, a oto ciemność, ucisk, i światło ściemniało w jej obłokach.",
       "sourceRefs": [
         "orig.ISA.5.30"
       ]
@@ -276,166 +296,166 @@
     {
       "id": "orig.ISA.5.1",
       "verseNumber": 1,
-      "text": "אָשִׁירָה נָּא לִֽידִידִי שִׁירַת דּוֹדִי לְכַרְמוֹ כֶּרֶם הָיָה לִֽידִידִי בְּקֶרֶן בֶּן שָֽׁמֶן Lematy (Strong): 7891, 4994, 3039, 7892, 1730, 3754, 3754, 1961, 3039, 7161, 1121, 8081."
+      "text": "אָשִׁ֤ירָה נָּא֙ לִֽידִידִ֔י שִׁירַ֥ת דּוֹדִ֖י לְכַרְמ֑וֹ כֶּ֛רֶם הָיָ֥ה לִֽידִידִ֖י בְּקֶ֥רֶן בֶּן־שָֽׁמֶן ׃ Lematy: אָשִׁ֤ירָה (7891); נָּא֙ (4994); לִֽידִידִ֔י (l/3039 a); שִׁירַ֥ת (7892 b); דּוֹדִ֖י (1730); לְכַרְמ֑וֹ (l/3754); כֶּ֛רֶם (3754); הָיָ֥ה (1961); לִֽידִידִ֖י (l/3039 a); בְּקֶ֥רֶן (b/7161 a); בֶּן (1121 a); שָֽׁמֶן (8081)."
     },
     {
       "id": "orig.ISA.5.2",
       "verseNumber": 2,
-      "text": "וַֽיְעַזְּקֵהוּ וַֽיְסַקְּלֵהוּ וַיִּטָּעֵהוּ שֹׂרֵק וַיִּבֶן מִגְדָּל בְּתוֹכוֹ וְגַם יֶקֶב חָצֵב בּוֹ וַיְקַו לַעֲשׂוֹת עֲנָבִים וַיַּעַשׂ בְּאֻשִֽׁים Lematy (Strong): 5823, 5619, 5193, 8321, 1129, 4026, 8432, 1571, 3342, 2672, 6960, 6213, 6025, 6213, 891."
+      "text": "וַֽיְעַזְּקֵ֣הוּ וַֽיְסַקְּלֵ֗הוּ וַיִּטָּעֵ֨הוּ֙ שֹׂרֵ֔ק וַיִּ֤בֶן מִגְדָּל֙ בְּתוֹכ֔וֹ וְגַם־יֶ֖קֶב חָצֵ֣ב בּ֑וֹ וַיְקַ֛ו לַעֲשׂ֥וֹת עֲנָבִ֖ים וַיַּ֥עַשׂ בְּאֻשִֽׁים ׃ Lematy: וַֽיְעַזְּקֵ֣הוּ (c/5823); וַֽיְסַקְּלֵ֗הוּ (c/5619); וַיִּטָּעֵ֨הוּ֙ (c/5193); שֹׂרֵ֔ק (8321 a); וַיִּ֤בֶן (c/1129); מִגְדָּל֙ (4026); בְּתוֹכ֔וֹ (b/8432); וְגַם (c/1571); יֶ֖קֶב (3342); חָצֵ֣ב (2672); בּ֑וֹ (b); וַיְקַ֛ו (c/6960 a); לַעֲשׂ֥וֹת (l/6213 a); עֲנָבִ֖ים (6025); וַיַּ֥עַשׂ (c/6213 a); בְּאֻשִֽׁים (891)."
     },
     {
       "id": "orig.ISA.5.3",
       "verseNumber": 3,
-      "text": "וְעַתָּה יוֹשֵׁב יְרוּשָׁלִַם וְאִישׁ יְהוּדָה שִׁפְטוּ נָא בֵּינִי וּבֵין כַּרְמִֽי Lematy (Strong): 6258, 3427, 3389, 376, 3063, 8199, 4994, 996, 996, 3754."
+      "text": "וְעַתָּ֛ה יוֹשֵׁ֥ב יְרוּשָׁלִַ֖ם וְאִ֣ישׁ יְהוּדָ֑ה שִׁפְטוּ־נָ֕א בֵּינִ֖י וּבֵ֥ין כַּרְמִֽי ׃ Lematy: וְעַתָּ֛ה (c/6258); יוֹשֵׁ֥ב (3427); יְרוּשָׁלִַ֖ם (3389); וְאִ֣ישׁ (c/376); יְהוּדָ֑ה (3063); שִׁפְטוּ (8199); נָ֕א (4994); בֵּינִ֖י (996); וּבֵ֥ין (c/996); כַּרְמִֽי (3754)."
     },
     {
       "id": "orig.ISA.5.4",
       "verseNumber": 4,
-      "text": "מַה לַּעֲשׂוֹת עוֹד לְכַרְמִי וְלֹא עָשִׂיתִי בּוֹ מַדּוּעַ קִוֵּיתִי לַעֲשׂוֹת עֲנָבִים וַיַּעַשׂ בְּאֻשִֽׁים Lematy (Strong): 4100, 6213, 5750, 3754, 3808, 6213, 4069, 6960, 6213, 6025, 6213, 891."
+      "text": "מַה־לַּעֲשׂ֥וֹת עוֹד֙ לְכַרְמִ֔י וְלֹ֥א עָשִׂ֖יתִי בּ֑וֹ מַדּ֧וּעַ קִוֵּ֛יתִי לַעֲשׂ֥וֹת עֲנָבִ֖ים וַיַּ֥עַשׂ בְּאֻשִֽׁים ׃ Lematy: מַה (4100); לַּעֲשׂ֥וֹת (l/6213 a); עוֹד֙ (5750); לְכַרְמִ֔י (l/3754); וְלֹ֥א (c/3808); עָשִׂ֖יתִי (6213 a); בּ֑וֹ (b); מַדּ֧וּעַ (4069); קִוֵּ֛יתִי (6960 a); לַעֲשׂ֥וֹת (l/6213 a); עֲנָבִ֖ים (6025); וַיַּ֥עַשׂ (c/6213 a); בְּאֻשִֽׁים (891)."
     },
     {
       "id": "orig.ISA.5.5",
       "verseNumber": 5,
-      "text": "וְעַתָּה אוֹדִֽיעָה נָּא אֶתְכֶם אֵת אֲשֶׁר אֲנִי עֹשֶׂה לְכַרְמִי הָסֵר מְשׂוּכָּתוֹ וְהָיָה לְבָעֵר פָּרֹץ גְּדֵרוֹ וְהָיָה לְמִרְמָֽס Lematy (Strong): 6258, 3045, 4994, 853, 853, 834, 589, 6213, 3754, 5493, 4881, 1961, 1197, 6555, 1447, 1961, 4823."
+      "text": "וְעַתָּה֙ אוֹדִֽיעָה־נָּ֣א אֶתְכֶ֔ם אֵ֛ת אֲשֶׁר־אֲנִ֥י עֹשֶׂ֖ה לְכַרְמִ֑י הָסֵ֤ר מְשׂוּכָּתוֹ֙ וְהָיָ֣ה לְבָעֵ֔ר פָּרֹ֥ץ גְּדֵר֖וֹ וְהָיָ֥ה לְמִרְמָֽס ׃ Lematy: וְעַתָּה֙ (c/6258); אוֹדִֽיעָה (3045); נָּ֣א (4994); אֶתְכֶ֔ם (853); אֵ֛ת (853); אֲשֶׁר (834 a); אֲנִ֥י (589); עֹשֶׂ֖ה (6213 a); לְכַרְמִ֑י (l/3754); הָסֵ֤ר (5493); מְשׂוּכָּתוֹ֙ (4881 b); וְהָיָ֣ה (c/1961); לְבָעֵ֔ר (l/1197 a); פָּרֹ֥ץ (6555); גְּדֵר֖וֹ (1447); וְהָיָ֥ה (c/1961); לְמִרְמָֽס (l/4823)."
     },
     {
       "id": "orig.ISA.5.6",
       "verseNumber": 6,
-      "text": "וַאֲשִׁיתֵהוּ בָתָה לֹא יִזָּמֵר וְלֹא יֵעָדֵר וְעָלָה שָׁמִיר וָשָׁיִת וְעַל הֶעָבִים אֲצַוֶּה מֵהַמְטִיר עָלָיו מָטָֽר Lematy (Strong): 7896, 1326, 3808, 2168, 3808, 5737, 5927, 8068, 7898, 5921, 5645, 6680, 4305, 5921, 4306."
+      "text": "וַאֲשִׁיתֵ֣הוּ בָתָ֗ה לֹ֤א יִזָּמֵר֙ וְלֹ֣א יֵעָדֵ֔ר וְעָלָ֥ה שָׁמִ֖יר וָשָׁ֑יִת וְעַ֤ל הֶעָבִים֙ אֲצַוֶּ֔ה מֵהַמְטִ֥יר עָלָ֖יו מָטָֽר ׃ Lematy: וַאֲשִׁיתֵ֣הוּ (c/7896); בָתָ֗ה (1326); לֹ֤א (3808); יִזָּמֵר֙ (2168); וְלֹ֣א (c/3808); יֵעָדֵ֔ר (5737 b); וְעָלָ֥ה (c/5927); שָׁמִ֖יר (8068); וָשָׁ֑יִת (c/7898); וְעַ֤ל (c/5921 a); הֶעָבִים֙ (d/5645); אֲצַוֶּ֔ה (6680); מֵהַמְטִ֥יר (m/4305); עָלָ֖יו (5921 a); מָטָֽר (4306)."
     },
     {
       "id": "orig.ISA.5.7",
       "verseNumber": 7,
-      "text": "כִּי כֶרֶם יְהוָה צְבָאוֹת בֵּית יִשְׂרָאֵל וְאִישׁ יְהוּדָה נְטַע שַׁעֲשׁוּעָיו וַיְקַו לְמִשְׁפָּט וְהִנֵּה מִשְׂפָּח לִצְדָקָה וְהִנֵּה צְעָקָֽה Lematy (Strong): 3588, 3754, 3068, 6635, 1004, 3478, 376, 3063, 5194, 8191, 6960, 4941, 2009, 4939, 6666, 2009, 6818."
+      "text": "כִּ֣י כֶ֜רֶם יְהוָ֤ה צְבָאוֹת֙ בֵּ֣ית יִשְׂרָאֵ֔ל וְאִ֣ישׁ יְהוּדָ֔ה נְטַ֖ע שַׁעֲשׁוּעָ֑יו וַיְקַ֤ו לְמִשְׁפָּט֙ וְהִנֵּ֣ה מִשְׂפָּ֔ח לִצְדָקָ֖ה וְהִנֵּ֥ה צְעָקָֽה ׃ ס Lematy: כִּ֣י (3588 a); כֶ֜רֶם (3754); יְהוָ֤ה (3068); צְבָאוֹת֙ (6635 b); בֵּ֣ית (1004 b); יִשְׂרָאֵ֔ל (3478); וְאִ֣ישׁ (c/376); יְהוּדָ֔ה (3063); נְטַ֖ע (5194); שַׁעֲשׁוּעָ֑יו (8191); וַיְקַ֤ו (c/6960 a); לְמִשְׁפָּט֙ (l/4941); וְהִנֵּ֣ה (c/2009); מִשְׂפָּ֔ח (4939); לִצְדָקָ֖ה (l/6666); וְהִנֵּ֥ה (c/2009); צְעָקָֽה (6818)."
     },
     {
       "id": "orig.ISA.5.8",
       "verseNumber": 8,
-      "text": "הוֹי מַגִּיעֵי בַיִת בְּבַיִת שָׂדֶה בְשָׂדֶה יַקְרִיבוּ עַד אֶפֶס מָקוֹם וְהֽוּשַׁבְתֶּם לְבַדְּכֶם בְּקֶרֶב הָאָֽרֶץ Lematy (Strong): 1945, 5060, 1004, 1004, 7704, 7704, 7126, 5704, 657, 4725, 3427, 905, 7130, 776."
+      "text": "ה֗וֹי מַגִּיעֵ֥י בַ֨יִת֙ בְּבַ֔יִת שָׂדֶ֥ה בְשָׂדֶ֖ה יַקְרִ֑יבוּ עַ֚ד אֶ֣פֶס מָק֔וֹם וְהֽוּשַׁבְתֶּ֥ם לְבַדְּכֶ֖ם בְּקֶ֥רֶב הָאָֽרֶץ ׃ Lematy: ה֗וֹי (1945); מַגִּיעֵ֥י (5060); בַ֨יִת֙ (1004 b); בְּבַ֔יִת (b/1004 b); שָׂדֶ֥ה (7704 b); בְשָׂדֶ֖ה (b/7704 b); יַקְרִ֑יבוּ (7126); עַ֚ד (5704); אֶ֣פֶס (657 a); מָק֔וֹם (4725); וְהֽוּשַׁבְתֶּ֥ם (c/3427); לְבַדְּכֶ֖ם (l/905); בְּקֶ֥רֶב (b/7130); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.5.9",
       "verseNumber": 9,
-      "text": "בְּאָזְנָי יְהוָה צְבָאוֹת אִם לֹא בָּתִּים רַבִּים לְשַׁמָּה יִֽהְיוּ גְּדֹלִים וְטוֹבִים מֵאֵין יוֹשֵֽׁב Lematy (Strong): 241, 3068, 6635, 518, 3808, 1004, 7227, 8047, 1961, 1419, 2896, 369, 3427."
+      "text": "בְּאָזְנָ֖י יְהוָ֣ה צְבָא֑וֹת אִם־לֹ֞א בָּתִּ֤ים רַבִּים֙ לְשַׁמָּ֣ה יִֽהְי֔וּ גְּדֹלִ֥ים וְטוֹבִ֖ים מֵאֵ֥ין יוֹשֵֽׁב ׃ Lematy: בְּאָזְנָ֖י (b/241); יְהוָ֣ה (3068); צְבָא֑וֹת (6635 b); אִם (518 a); לֹ֞א (3808); בָּתִּ֤ים (1004 b); רַבִּים֙ (7227 a); לְשַׁמָּ֣ה (l/8047); יִֽהְי֔וּ (1961); גְּדֹלִ֥ים (1419 a); וְטוֹבִ֖ים (c/2896 a); מֵאֵ֥ין (m/369); יוֹשֵֽׁב (3427)."
     },
     {
       "id": "orig.ISA.5.10",
       "verseNumber": 10,
-      "text": "כִּי עֲשֶׂרֶת צִמְדֵּי כֶרֶם יַעֲשׂוּ בַּת אֶחָת וְזֶרַע חֹמֶר יַעֲשֶׂה אֵיפָֽה Lematy (Strong): 3588, 6235, 6776, 3754, 6213, 1324, 259, 2233, 2563, 6213, 374."
+      "text": "כִּ֗י עֲשֶׂ֨רֶת֙ צִמְדֵּי־כֶ֔רֶם יַעֲשׂ֖וּ בַּ֣ת אֶחָ֑ת וְזֶ֥רַע חֹ֖מֶר יַעֲשֶׂ֥ה אֵיפָֽה ׃ פ Lematy: כִּ֗י (3588 a); עֲשֶׂ֨רֶת֙ (6235); צִמְדֵּי (6776); כֶ֔רֶם (3754); יַעֲשׂ֖וּ (6213 a); בַּ֣ת (1324); אֶחָ֑ת (259); וְזֶ֥רַע (c/2233); חֹ֖מֶר (2563 c); יַעֲשֶׂ֥ה (6213 a); אֵיפָֽה (374)."
     },
     {
       "id": "orig.ISA.5.11",
       "verseNumber": 11,
-      "text": "הוֹי מַשְׁכִּימֵי בַבֹּקֶר שֵׁכָר יִרְדֹּפוּ מְאַחֲרֵי בַנֶּשֶׁף יַיִן יַדְלִיקֵֽם Lematy (Strong): 1945, 7925, 1242, 7941, 7291, 309, 5399, 3196, 1814."
+      "text": "ה֛וֹי מַשְׁכִּימֵ֥י בַבֹּ֖קֶר שֵׁכָ֣ר יִרְדֹּ֑פוּ מְאַחֲרֵ֣י בַנֶּ֔שֶׁף יַ֖יִן יַדְלִיקֵֽם ׃ Lematy: ה֛וֹי (1945); מַשְׁכִּימֵ֥י (7925); בַבֹּ֖קֶר (b/1242); שֵׁכָ֣ר (7941); יִרְדֹּ֑פוּ (7291); מְאַחֲרֵ֣י (309); בַנֶּ֔שֶׁף (b/5399); יַ֖יִן (3196); יַדְלִיקֵֽם (1814)."
     },
     {
       "id": "orig.ISA.5.12",
       "verseNumber": 12,
-      "text": "וְהָיָה כִנּוֹר וָנֶבֶל תֹּף וְחָלִיל וָיַיִן מִשְׁתֵּיהֶם וְאֵת פֹּעַל יְהוָה לֹא יַבִּיטוּ וּמַעֲשֵׂה יָדָיו לֹא רָאֽוּ Lematy (Strong): 1961, 3658, 5035, 8596, 2485, 3196, 4960, 853, 6467, 3068, 3808, 5027, 4639, 3027, 3808, 7200."
+      "text": "וְהָיָ֨ה כִנּ֜וֹר וָנֶ֗בֶל תֹּ֧ף וְחָלִ֛יל וָיַ֖יִן מִשְׁתֵּיהֶ֑ם וְאֵ֨ת פֹּ֤עַל יְהוָה֙ לֹ֣א יַבִּ֔יטוּ וּמַעֲשֵׂ֥ה יָדָ֖יו לֹ֥א רָאֽוּ ׃ Lematy: וְהָיָ֨ה (c/1961); כִנּ֜וֹר (3658); וָנֶ֗בֶל (c/5035 b); תֹּ֧ף (8596); וְחָלִ֛יל (c/2485); וָיַ֖יִן (c/3196); מִשְׁתֵּיהֶ֑ם (4960); וְאֵ֨ת (c/853); פֹּ֤עַל (6467); יְהוָה֙ (3068); לֹ֣א (3808); יַבִּ֔יטוּ (5027); וּמַעֲשֵׂ֥ה (c/4639); יָדָ֖יו (3027); לֹ֥א (3808); רָאֽוּ (7200)."
     },
     {
       "id": "orig.ISA.5.13",
       "verseNumber": 13,
-      "text": "לָכֵן גָּלָה עַמִּי מִבְּלִי דָעַת וּכְבוֹדוֹ מְתֵי רָעָב וַהֲמוֹנוֹ צִחֵה צָמָֽא Lematy (Strong): 3651, 1540, 5971, 1097, 1847, 3519, 4962, 7458, 1995, 6704, 6772."
+      "text": "לָכֵ֛ן גָּלָ֥ה עַמִּ֖י מִבְּלִי־דָ֑עַת וּכְבוֹדוֹ֙ מְתֵ֣י רָעָ֔ב וַהֲמוֹנ֖וֹ צִחֵ֥ה צָמָֽא ׃ Lematy: לָכֵ֛ן (l/3651 c); גָּלָ֥ה (1540); עַמִּ֖י (5971 a); מִבְּלִי (m/1097); דָ֑עַת (1847); וּכְבוֹדוֹ֙ (c/3519); מְתֵ֣י (4962); רָעָ֔ב (7458); וַהֲמוֹנ֖וֹ (c/1995 a); צִחֵ֥ה (6704); צָמָֽא (6772)."
     },
     {
       "id": "orig.ISA.5.14",
       "verseNumber": 14,
-      "text": "לָכֵן הִרְחִיבָה שְּׁאוֹל נַפְשָׁהּ וּפָעֲרָה פִיהָ לִבְלִי חֹק וְיָרַד הֲדָרָהּ וַהֲמוֹנָהּ וּשְׁאוֹנָהּ וְעָלֵז בָּֽהּ Lematy (Strong): 3651, 7337, 7585, 5315, 6473, 6310, 1097, 2706, 3381, 1926, 1995, 7588, 5938."
+      "text": "לָכֵ֗ן הִרְחִ֤יבָה שְּׁאוֹל֙ נַפְשָׁ֔הּ וּפָעֲרָ֥ה פִ֖יהָ לִבְלִי־חֹ֑ק וְיָרַ֨ד הֲדָרָ֧הּ וַהֲמוֹנָ֛הּ וּשְׁאוֹנָ֖הּ וְעָלֵ֥ז בָּֽהּ ׃ Lematy: לָכֵ֗ן (l/3651 c); הִרְחִ֤יבָה (7337); שְּׁאוֹל֙ (7585); נַפְשָׁ֔הּ (5315); וּפָעֲרָ֥ה (c/6473); פִ֖יהָ (6310); לִבְלִי (l/1097); חֹ֑ק (2706); וְיָרַ֨ד (c/3381); הֲדָרָ֧הּ (1926); וַהֲמוֹנָ֛הּ (c/1995 a); וּשְׁאוֹנָ֖הּ (c/7588); וְעָלֵ֥ז (c/5938); בָּֽהּ (b)."
     },
     {
       "id": "orig.ISA.5.15",
       "verseNumber": 15,
-      "text": "וַיִּשַּׁח אָדָם וַיִּשְׁפַּל אִישׁ וְעֵינֵי גְבֹהִים תִּשְׁפַּֽלְנָה Lematy (Strong): 7817, 120, 8213, 376, 5869, 1364, 8213."
+      "text": "וַיִּשַּׁ֥ח אָדָ֖ם וַיִּשְׁפַּל־אִ֑ישׁ וְעֵינֵ֥י גְבֹהִ֖ים תִּשְׁפַּֽלְנָה ׃ Lematy: וַיִּשַּׁ֥ח (c/7817); אָדָ֖ם (120); וַיִּשְׁפַּל (c/8213); אִ֑ישׁ (376); וְעֵינֵ֥י (c/5869 a); גְבֹהִ֖ים (1364); תִּשְׁפַּֽלְנָה (8213)."
     },
     {
       "id": "orig.ISA.5.16",
       "verseNumber": 16,
-      "text": "וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט וְהָאֵל הַקָּדוֹשׁ נִקְדָּשׁ בִּצְדָקָֽה Lematy (Strong): 1361, 3068, 6635, 4941, 410, 6918, 6942, 6666."
+      "text": "וַיִּגְבַּ֛ה יְהוָ֥ה צְבָא֖וֹת בַּמִּשְׁפָּ֑ט וְהָאֵל֙ הַקָּד֔וֹשׁ נִקְדָּ֖שׁ בִּצְדָקָֽה ׃ Lematy: וַיִּגְבַּ֛ה (c/1361); יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); בַּמִּשְׁפָּ֑ט (b/4941); וְהָאֵל֙ (c/d/410); הַקָּד֔וֹשׁ (d/6918); נִקְדָּ֖שׁ (6942); בִּצְדָקָֽה (b/6666)."
     },
     {
       "id": "orig.ISA.5.17",
       "verseNumber": 17,
-      "text": "וְרָעוּ כְבָשִׂים כְּדָבְרָם וְחָרְבוֹת מֵחִים גָּרִים יֹאכֵֽלוּ Lematy (Strong): 7462, 3532, 1699, 2723, 4220, 1481, 398."
+      "text": "וְרָע֥וּ כְבָשִׂ֖ים כְּדָבְרָ֑ם וְחָרְב֥וֹת מֵחִ֖ים גָּרִ֥ים יֹאכֵֽלוּ ׃ Lematy: וְרָע֥וּ (c/7462 b); כְבָשִׂ֖ים (3532); כְּדָבְרָ֑ם (k/1699 a); וְחָרְב֥וֹת (c/2723); מֵחִ֖ים (4220); גָּרִ֥ים (1481 a); יֹאכֵֽלוּ (398)."
     },
     {
       "id": "orig.ISA.5.18",
       "verseNumber": 18,
-      "text": "הוֹי מֹשְׁכֵי הֶֽעָוֺן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָֽה Lematy (Strong): 1945, 4900, 5771, 2256, 7723, 5688, 5699, 2403."
+      "text": "ה֛וֹי מֹשְׁכֵ֥י הֶֽעָוֺ֖ן בְּחַבְלֵ֣י הַשָּׁ֑וְא וְכַעֲב֥וֹת הָעֲגָלָ֖ה חַטָּאָֽה ׃ Lematy: ה֛וֹי (1945); מֹשְׁכֵ֥י (4900); הֶֽעָוֺ֖ן (d/5771); בְּחַבְלֵ֣י (b/2256 a); הַשָּׁ֑וְא (d/7723); וְכַעֲב֥וֹת (c/k/5688); הָעֲגָלָ֖ה (d/5699); חַטָּאָֽה (2403 a)."
     },
     {
       "id": "orig.ISA.5.19",
       "verseNumber": 19,
-      "text": "הָאֹמְרִים יְמַהֵר יָחִישָׁה מַעֲשֵׂהוּ לְמַעַן נִרְאֶה וְתִקְרַב וְתָבוֹאָה עֲצַת קְדוֹשׁ יִשְׂרָאֵל וְנֵדָֽעָה Lematy (Strong): 559, 4116, 2363, 4639, 4616, 7200, 7126, 935, 6098, 6918, 3478, 3045."
+      "text": "הָאֹמְרִ֗ים יְמַהֵ֧ר ׀ יָחִ֛ישָׁה מַעֲשֵׂ֖הוּ לְמַ֣עַן נִרְאֶ֑ה וְתִקְרַ֣ב וְתָב֗וֹאָה עֲצַ֛ת קְד֥וֹשׁ יִשְׂרָאֵ֖ל וְנֵדָֽעָה ׃ ס Lematy: הָאֹמְרִ֗ים (d/559); יְמַהֵ֧ר (4116 a); יָחִ֛ישָׁה (2363 a); מַעֲשֵׂ֖הוּ (4639); לְמַ֣עַן (4616); נִרְאֶ֑ה (7200); וְתִקְרַ֣ב (c/7126); וְתָב֗וֹאָה (c/935); עֲצַ֛ת (6098); קְד֥וֹשׁ (6918); יִשְׂרָאֵ֖ל (3478); וְנֵדָֽעָה (c/3045)."
     },
     {
       "id": "orig.ISA.5.20",
       "verseNumber": 20,
-      "text": "הוֹי הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע שָׂמִים חֹשֶׁךְ לְאוֹר וְאוֹר לְחֹשֶׁךְ שָׂמִים מַר לְמָתוֹק וּמָתוֹק לְמָֽר Lematy (Strong): 1945, 559, 7451, 2896, 2896, 7451, 7760, 2822, 216, 216, 2822, 7760, 4751, 4966, 4966, 4751."
+      "text": "ה֣וֹי הָאֹמְרִ֥ים לָרַ֛ע ט֖וֹב וְלַטּ֣וֹב רָ֑ע שָׂמִ֨ים חֹ֤שֶׁךְ לְאוֹר֙ וְא֣וֹר לְחֹ֔שֶׁךְ שָׂמִ֥ים מַ֛ר לְמָת֖וֹק וּמָת֥וֹק לְמָֽר ׃ ס Lematy: ה֣וֹי (1945); הָאֹמְרִ֥ים (d/559); לָרַ֛ע (l/7451 b); ט֖וֹב (2896 b); וְלַטּ֣וֹב (c/l/2896 b); רָ֑ע (7451 b); שָׂמִ֨ים (7760 a); חֹ֤שֶׁךְ (2822); לְאוֹר֙ (l/216); וְא֣וֹר (c/216); לְחֹ֔שֶׁךְ (l/2822); שָׂמִ֥ים (7760 a); מַ֛ר (4751); לְמָת֖וֹק (l/4966); וּמָת֥וֹק (c/4966); לְמָֽר (l/4751)."
     },
     {
       "id": "orig.ISA.5.21",
       "verseNumber": 21,
-      "text": "הוֹי חֲכָמִים בְּעֵֽינֵיהֶם וְנֶגֶד פְּנֵיהֶם נְבֹנִֽים Lematy (Strong): 1945, 2450, 5869, 5048, 6440, 995."
+      "text": "ה֖וֹי חֲכָמִ֣ים בְּעֵֽינֵיהֶ֑ם וְנֶ֥גֶד פְּנֵיהֶ֖ם נְבֹנִֽים ׃ Lematy: ה֖וֹי (1945); חֲכָמִ֣ים (2450); בְּעֵֽינֵיהֶ֑ם (b/5869 a); וְנֶ֥גֶד (c/5048); פְּנֵיהֶ֖ם (6440); נְבֹנִֽים (995)."
     },
     {
       "id": "orig.ISA.5.22",
       "verseNumber": 22,
-      "text": "הוֹי גִּבּוֹרִים לִשְׁתּוֹת יָיִן וְאַנְשֵׁי חַיִל לִמְסֹךְ שֵׁכָֽר Lematy (Strong): 1945, 1368, 8354, 3196, 376, 2428, 4537, 7941."
+      "text": "ה֕וֹי גִּבּוֹרִ֖ים לִשְׁתּ֣וֹת יָ֑יִן וְאַנְשֵׁי־חַ֖יִל לִמְסֹ֥ךְ שֵׁכָֽר ׃ Lematy: ה֕וֹי (1945); גִּבּוֹרִ֖ים (1368); לִשְׁתּ֣וֹת (l/8354); יָ֑יִן (3196); וְאַנְשֵׁי (c/376); חַ֖יִל (2428); לִמְסֹ֥ךְ (l/4537); שֵׁכָֽר (7941)."
     },
     {
       "id": "orig.ISA.5.23",
       "verseNumber": 23,
-      "text": "מַצְדִּיקֵי רָשָׁע עֵקֶב שֹׁחַד וְצִדְקַת צַדִּיקִים יָסִירוּ מִמֶּֽנּוּ Lematy (Strong): 6663, 7563, 6118, 7810, 6666, 6662, 5493, 4480."
+      "text": "מַצְדִּיקֵ֥י רָשָׁ֖ע עֵ֣קֶב שֹׁ֑חַד וְצִדְקַ֥ת צַדִּיקִ֖ים יָסִ֥ירוּ מִמֶּֽנּוּ ׃ ס Lematy: מַצְדִּיקֵ֥י (6663); רָשָׁ֖ע (7563); עֵ֣קֶב (6118); שֹׁ֑חַד (7810); וְצִדְקַ֥ת (c/6666); צַדִּיקִ֖ים (6662); יָסִ֥ירוּ (5493); מִמֶּֽנּוּ (4480 a)."
     },
     {
       "id": "orig.ISA.5.24",
       "verseNumber": 24,
-      "text": "לָכֵן כֶּאֱכֹל קַשׁ לְשׁוֹן אֵשׁ וַחֲשַׁשׁ לֶֽהָבָה יִרְפֶּה שָׁרְשָׁם כַּמָּק יִֽהְיֶה וּפִרְחָם כָּאָבָק יַעֲלֶה כִּי מָאֲסוּ אֵת תּוֹרַת יְהוָה צְבָאוֹת וְאֵת אִמְרַת קְדֽוֹשׁ יִשְׂרָאֵל נִאֵֽצוּ Lematy (Strong): 3651, 398, 7179, 3956, 784, 2842, 3852, 7503, 8328, 4716, 1961, 6525, 80, 5927, 3588, 3988, 853, 8451, 3068, 6635, 853, 565, 6918, 3478, 5006."
+      "text": "לָכֵן֩ כֶּאֱכֹ֨ל קַ֜שׁ לְשׁ֣וֹן אֵ֗שׁ וַחֲשַׁ֤שׁ לֶֽהָבָה֙ יִרְפֶּ֔ה שָׁרְשָׁם֙ כַּמָּ֣ק יִֽהְיֶ֔ה וּפִרְחָ֖ם כָּאָבָ֣ק יַעֲלֶ֑ה כִּ֣י מָאֲס֗וּ אֵ֚ת תּוֹרַת֙ יְהוָ֣ה צְבָא֔וֹת וְאֵ֛ת אִמְרַ֥ת קְדֽוֹשׁ־יִשְׂרָאֵ֖ל נִאֵֽצוּ ׃ Lematy: לָכֵן֩ (l/3651 c); כֶּאֱכֹ֨ל (k/398); קַ֜שׁ (7179); לְשׁ֣וֹן (3956); אֵ֗שׁ (784); וַחֲשַׁ֤שׁ (c/2842); לֶֽהָבָה֙ (3852); יִרְפֶּ֔ה (7503); שָׁרְשָׁם֙ (8328); כַּמָּ֣ק (k/4716); יִֽהְיֶ֔ה (1961); וּפִרְחָ֖ם (c/6525); כָּאָבָ֣ק (k/80); יַעֲלֶ֑ה (5927); כִּ֣י (3588 a); מָאֲס֗וּ (3988 a); אֵ֚ת (853); תּוֹרַת֙ (8451); יְהוָ֣ה (3068); צְבָא֔וֹת (6635 b); וְאֵ֛ת (c/853); אִמְרַ֥ת (565 a); קְדֽוֹשׁ (6918); יִשְׂרָאֵ֖ל (3478); נִאֵֽצוּ (5006)."
     },
     {
       "id": "orig.ISA.5.25",
       "verseNumber": 25,
-      "text": "עַל כֵּן חָרָה אַף יְהוָה בְּעַמּוֹ וַיֵּט יָדוֹ עָלָיו וַיַּכֵּהוּ וַֽיִּרְגְּזוּ הֶֽהָרִים וַתְּהִי נִבְלָתָם כַּסּוּחָה בְּקֶרֶב חוּצוֹת בְּכָל זֹאת לֹא שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָֽה Lematy (Strong): 5921, 3651, 2734, 639, 3068, 5971, 5186, 3027, 5921, 5221, 7264, 2022, 1961, 5038, 5478, 7130, 2351, 3605, 2063, 3808, 7725, 639, 5750, 3027, 5186."
+      "text": "עַל־כֵּ֡ן חָרָה֩ אַף־יְהוָ֨ה בְּעַמּ֜וֹ וַיֵּ֣ט יָד֧וֹ עָלָ֣יו וַיַּכֵּ֗הוּ וַֽיִּרְגְּזוּ֙ הֶֽהָרִ֔ים וַתְּהִ֧י נִבְלָתָ֛ם כַּסּוּחָ֖ה בְּקֶ֣רֶב חוּצ֑וֹת בְּכָל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה ׃ Lematy: עַל (5921 a); כֵּ֡ן (3651 c); חָרָה֩ (2734); אַף (639); יְהוָ֨ה (3068); בְּעַמּ֜וֹ (b/5971 a); וַיֵּ֣ט (c/5186); יָד֧וֹ (3027); עָלָ֣יו (5921 a); וַיַּכֵּ֗הוּ (c/5221); וַֽיִּרְגְּזוּ֙ (c/7264); הֶֽהָרִ֔ים (d/2022); וַתְּהִ֧י (c/1961); נִבְלָתָ֛ם (5038); כַּסּוּחָ֖ה (k/5478); בְּקֶ֣רֶב (b/7130); חוּצ֑וֹת (2351); בְּכָל (b/3605); זֹאת֙ (2063); לֹא (3808); שָׁ֣ב (7725); אַפּ֔וֹ (639); וְע֖וֹד (c/5750); יָד֥וֹ (3027); נְטוּיָֽה (5186)."
     },
     {
       "id": "orig.ISA.5.26",
       "verseNumber": 26,
-      "text": "וְנָֽשָׂא נֵס לַגּוֹיִם מֵרָחוֹק וְשָׁרַק לוֹ מִקְצֵה הָאָרֶץ וְהִנֵּה מְהֵרָה קַל יָבֽוֹא Lematy (Strong): 5375, 5251, 1471, 7350, 8319, 7097, 776, 2009, 4120, 7031, 935."
+      "text": "וְנָֽשָׂא־נֵ֤ס לַגּוֹיִם֙ מֵרָח֔וֹק וְשָׁ֥רַק ל֖וֹ מִקְצֵ֣ה הָאָ֑רֶץ וְהִנֵּ֥ה מְהֵרָ֖ה קַ֥ל יָבֽוֹא ׃ Lematy: וְנָֽשָׂא (c/5375); נֵ֤ס (5251); לַגּוֹיִם֙ (l/1471 a); מֵרָח֔וֹק (m/7350); וְשָׁ֥רַק (c/8319); ל֖וֹ (l); מִקְצֵ֣ה (m/7097 a); הָאָ֑רֶץ (d/776); וְהִנֵּ֥ה (c/2009); מְהֵרָ֖ה (4120); קַ֥ל (7031); יָבֽוֹא (935)."
     },
     {
       "id": "orig.ISA.5.27",
       "verseNumber": 27,
-      "text": "אֵין עָיֵף וְאֵין כּוֹשֵׁל בּוֹ לֹא יָנוּם וְלֹא יִישָׁן וְלֹא נִפְתַּח אֵזוֹר חֲלָצָיו וְלֹא נִתַּק שְׂרוֹךְ נְעָלָֽיו Lematy (Strong): 369, 5889, 369, 3782, 3808, 5123, 3808, 3462, 3808, 6605, 232, 2504, 3808, 5423, 8288, 5275."
+      "text": "אֵין־עָיֵ֤ף וְאֵין־כּוֹשֵׁל֙ בּ֔וֹ לֹ֥א יָנ֖וּם וְלֹ֣א יִישָׁ֑ן וְלֹ֤א נִפְתַּח֙ אֵז֣וֹר חֲלָצָ֔יו וְלֹ֥א נִתַּ֖ק שְׂר֥וֹךְ נְעָלָֽיו ׃ Lematy: אֵין (369); עָיֵ֤ף (5889); וְאֵין (c/369); כּוֹשֵׁל֙ (3782); בּ֔וֹ (b); לֹ֥א (3808); יָנ֖וּם (5123); וְלֹ֣א (c/3808); יִישָׁ֑ן (3462); וְלֹ֤א (c/3808); נִפְתַּח֙ (6605 a); אֵז֣וֹר (232); חֲלָצָ֔יו (2504); וְלֹ֥א (c/3808); נִתַּ֖ק (5423); שְׂר֥וֹךְ (8288); נְעָלָֽיו (5275)."
     },
     {
       "id": "orig.ISA.5.28",
       "verseNumber": 28,
-      "text": "אֲשֶׁר חִצָּיו שְׁנוּנִים וְכָל קַשְּׁתֹתָיו דְּרֻכוֹת פַּרְסוֹת סוּסָיו כַּצַּר נֶחְשָׁבוּ וְגַלְגִּלָּיו כַּסּוּפָֽה Lematy (Strong): 834, 2671, 8150, 3605, 7198, 1869, 6541, 5483, 6862, 2803, 1534, 5492."
+      "text": "אֲשֶׁ֤ר חִצָּיו֙ שְׁנוּנִ֔ים וְכָל־קַשְּׁתֹתָ֖יו דְּרֻכ֑וֹת פַּרְס֤וֹת סוּסָיו֙ כַּצַּ֣ר נֶחְשָׁ֔בוּ וְגַלְגִּלָּ֖יו כַּסּוּפָֽה ׃ Lematy: אֲשֶׁ֤ר (834 a); חִצָּיו֙ (2671); שְׁנוּנִ֔ים (8150); וְכָל (c/3605); קַשְּׁתֹתָ֖יו (7198); דְּרֻכ֑וֹת (1869); פַּרְס֤וֹת (6541); סוּסָיו֙ (5483 b); כַּצַּ֣ר (k/6862 d); נֶחְשָׁ֔בוּ (2803); וְגַלְגִּלָּ֖יו (c/1534); כַּסּוּפָֽה (k/5492 a)."
     },
     {
       "id": "orig.ISA.5.29",
       "verseNumber": 29,
-      "text": "שְׁאָגָה לוֹ כַּלָּבִיא ושאג יִשְׁאַג כַּכְּפִירִים וְיִנְהֹם וְיֹאחֵז טֶרֶף וְיַפְלִיט וְאֵין מַצִּֽיל Lematy (Strong): 7581, 3833, 7580, 7580, 3715, 5098, 270, 2964, 6403, 369, 5337."
+      "text": "שְׁאָגָ֥ה ל֖וֹ כַּלָּבִ֑יא ושאג כַּכְּפִירִ֤ים וְיִנְהֹם֙ וְיֹאחֵ֣ז טֶ֔רֶף וְיַפְלִ֖יט וְאֵ֥ין מַצִּֽיל ׃ Lematy: שְׁאָגָ֥ה (7581); ל֖וֹ (l); כַּלָּבִ֑יא (k/3833 c); ושאג (c/7580); כַּכְּפִירִ֤ים (k/3715 a); וְיִנְהֹם֙ (c/5098); וְיֹאחֵ֣ז (c/270); טֶ֔רֶף (2964); וְיַפְלִ֖יט (c/6403); וְאֵ֥ין (c/369); מַצִּֽיל (5337)."
     },
     {
       "id": "orig.ISA.5.30",
       "verseNumber": 30,
-      "text": "וְיִנְהֹם עָלָיו בַּיּוֹם הַהוּא כְּנַהֲמַת יָם וְנִבַּט לָאָרֶץ וְהִנֵּה חֹשֶׁךְ צַר וָאוֹר חָשַׁךְ בַּעֲרִיפֶֽיהָ Lematy (Strong): 5098, 5921, 3117, 1931, 5100, 3220, 5027, 776, 2009, 2822, 6862, 216, 2821, 6183."
+      "text": "וְיִנְהֹ֥ם עָלָ֛יו בַּיּ֥וֹם הַה֖וּא כְּנַהֲמַת־יָ֑ם וְנִבַּ֤ט לָאָ֨רֶץ֙ וְהִנֵּה־חֹ֔שֶׁךְ צַ֣ר וָא֔וֹר חָשַׁ֖ךְ בַּעֲרִיפֶֽיהָ ׃ פ Lematy: וְיִנְהֹ֥ם (c/5098); עָלָ֛יו (5921 a); בַּיּ֥וֹם (b/3117); הַה֖וּא (d/1931); כְּנַהֲמַת (k/5100); יָ֑ם (3220); וְנִבַּ֤ט (c/5027); לָאָ֨רֶץ֙ (l/776); וְהִנֵּה (c/2009); חֹ֔שֶׁךְ (2822); צַ֣ר (6862 b); וָא֔וֹר (c/216); חָשַׁ֖ךְ (2821); בַּעֲרִיפֶֽיהָ (b/6183)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.5.1",
+      "id": "study.ISA.5",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: pieśń miłosna o winnicy, która okazuje się oskarżeniem; potem seria okrzyków biada i opis nadchodzącego wojska. Łuk rozdziału: pieśń umiłowanemu → winnica na wzgórzu, wieża i tłocznia → cierpkie owoce zamiast winogron → sądźcie między mną a winnicą → żywopłot usunięty, cierń i oset → winnicą PANA dom Izraela → biada dokładającym dom do domu → biada goniącym za napojem → Szeol rozszerzył gardziel → PAN wywyższy się w sądzie → biada ciągnącym winę, nazywającym zło dobrem, mądrym we własnych oczach, bohaterom w piciu → korzeń jak zgnilizna → gniew i ręka jeszcze wyciągnięta → znak dla narodu z daleka, ryk jak lwicy. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. Gra słów מִשְׁפָּט / מִשְׂפָּח i צְדָקָה / צְעָקָה (werset siódmy): sprawiedliwość — rozlew krwi, prawość — krzyk. Polskie brzmienie nie oddaje gry dźwiękowej; sens zachowano, grę odnotowano tutaj. „Jego ręka jeszcze wyciągnięta” — refren, który powróci w rozdziałach dziewiątym i dziesiątym; gniew nie jest ostatnim słowem, ale też nie został odwołany. Miary bat, chomer i efa zachowano jako nazwy miar oryginału; obraz jest jasny: wielki zasiew, mały plon. Karty decyzji בְּאֻשִׁים (wersety drugi i czwarty). A) „cierpkie owoce” (rekomenduję; dzikie, kwaśne jagody zamiast winogron) czy B) „zgniłe owoce” (akcent na zepsucie, mniej na dzikość)? Status: YELLOW. מִשְׁפָּט / מִשְׂפָּח, צְדָקָה / צְעָקָה (werset siódmy). A) „sprawiedliwości — rozlew krwi; prawości — krzyk” z odnotowaniem gry słów w Głębi (rekomenduję) czy B) próba polskiej gry dźwiękowej kosztem dosłowności? Status: YELLOW. שְׁאוֹל (werset czternasty). A) „Szeol” (rekomenduję; nazwa własna krainy umarłych w oryginale, bez dopisywania późniejszych wyobrażeń) czy B) „kraina umarłych” (opisowo, traci nazwę)? Status: YELLOW. חֹמֶר i אֵיפָה, בַּת (werset dziesiąty). A) nazwy miar hebrajskich: bat, chomer, efa (rekomenduję; bez przeliczania na litry, którego źródło nie podaje) czy B) przeliczenia przybliżone w tekście? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 30; wersety Przekładu: 30; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: pieśń o winnicy Umiłowanego na żyznym wzgórzu, okopanie i oczyszczenie z kamieni, szlachetna winorośl, wieża i tłocznia, oczekiwane winogrona i dzikie owoce, wezwanie mieszkańca Jerozolimy i męża Judy do osądzenia, pytanie, co jeszcze należało uczynić, usunięcie ogrodzenia i zburzenie muru, pustkowie z cierniami i ostami oraz chmury bez deszczu, winnica PANA Zastępów jako dom Izraela i szczep rozkoszy, oczekiwane prawo i sprawiedliwość wobec krwawego bezładu i krzyku, sześć wołań „biada”: dokładający dom do domu, wstający rano za mocnym trunkiem, ciągnący winę sznurami marności, nazywający zło dobrem, mądrzy we własnych oczach i bohaterowie w piciu wina usprawiedliwiający winnego za łapówkę, domy bez mieszkańca i skąpy plon, uczty z lirą i harfą bez patrzenia na czyn PANA, wygnanie ludu z braku poznania, Szeol rozwierający usta bez miary, uniżenie człowieka i wyniosłych oczu, PAN Zastępów wywyższony w sądzie i Bóg Święty w sprawiedliwości, jagnięta na ruinach, korzeń zgnilizną i kwiat pyłem za odrzucenie Prawa PANA, gniew PANA i ręka jeszcze wyciągnięta, znak dla narodów z daleka i gwizd z krańca ziemi, wojsko bez zmęczonego i potykającego się, ostre strzały i koła jak wicher, ryk jak lwicy i warczenie nad ziemią, ciemność i ucisk oraz światło ściemniałe w obłokach.\n- אשירה נא לידידי שירת דודי לכרמו כרם היה לידידי בקרן בן־שמן ׃ (werset pierwszy) oddano „Zaśpiewam memu Umiłowanemu pieśń mego umiłowanego o jego winnicy: Winnicę miał mój Umiłowany na żyznym wzgórzu.” — יְדִידִי i דּוֹדִי oba znaczą „mój umiłowany”, przy czym pierwsze bliższe jest „mój miły przyjaciel”; w Przekładzie rozróżniono wielką i małą literą. בְּקֶרֶן בֶּן־שָׁמֶן dosłownie „na rogu, synu tłuszczu”, czyli na żyznym wzgórzu. Karta decyzji.\n- ויעזקהו ויסקלהו ויטעהו שרק ויבן מגדל בתוכו וגם־יקב חצב בו ויקו לעשות ענבים ויעש באשים ׃ (werset drugi) oddano „Okopał ją i oczyścił z kamieni, zasadził ją szlachetną winoroślą, zbudował wieżę pośrodku niej i także tłocznię w niej wykuł; oczekiwał, że wyda winogrona, lecz wydała dzikie owoce.” — עָזַק to „okopał”, סִקֵּל — „oczyścił z kamieni”, שֹׂרֵק — „szlachetna winorośl”, יֶקֶב — „tłocznia”, בְּאֻשִׁים — „dzikie, cierpkie owoce” o przykrym zapachu. Karta decyzji.\n- ועתה יושב ירושלם ואיש יהודה שפטו־נא ביני ובין כרמי ׃ (werset trzeci) oddano „A teraz, mieszkańcu Jerozolimy i mężu Judy, osądźcie, proszę, między mną a moją winnicą.” — יוֹשֵׁב יְרוּשָׁלַיִם i אִישׁ יְהוּדָה stoją w liczbie pojedynczej jako zbiorowy zwrot do ludu, a rozkaz שִׁפְטוּ־נָא jest w liczbie mnogiej: „osądźcie, proszę”. Karta decyzji.\n- מה־לעשות עוד לכרמי ולא עשיתי בו מדוע קויתי לעשות ענבים ויעש באשים ׃ (werset czwarty) oddano „Co jeszcze należało uczynić mojej winnicy, czego w niej nie uczyniłem? Dlaczego oczekiwałem, że wyda winogrona, a wydała dzikie owoce?” — מַה־לַּעֲשׂוֹת עוֹד לְכַרְמִי dosłownie „co jeszcze do uczynienia mojej winnicy”; מַדּוּעַ — „dlaczego”. Karta decyzji.\n- ועתה אודיעה־נא אתכם את אשר־אני עשה לכרמי הסר משוכתו והיה לבער פרץ גדרו והיה למרמס ׃ (werset piąty) oddano „A teraz oznajmię wam, co uczynię mojej winnicy: usunę jej ogrodzenie, i będzie na pożarcie; zburzę jej mur, i będzie na podeptanie.” — הָסֵר i פָּרֹץ to bezokoliczniki w funkcji zapowiedzi: „usunąć… zburzyć…”. מְשׂוּכָּה to „ogrodzenie, żywopłot”, גָּדֵר — „mur, ogrodzenie”, לְבָעֵר — „na pożarcie / wypas / spalenie”, לְמִרְמָס — „na podeptanie”. Karta decyzji.\n- ואשיתהו בתה לא יזמר ולא יעדר ועלה שמיר ושית ועל העבים אצוה מהמטיר עליו מטר ׃ (werset szósty) oddano „Uczynię ją pustkowiem: nie będzie przycinana ani okopywana, wzejdą ciernie i osty; chmurom też rozkażę, by nie spuszczały na nią deszczu.” — בָּתָה to „pustkowie, spustoszenie”; יִזָּמֵר — „będzie przycinana”, יֵעָדֵר — „będzie okopywana”; שָׁמִיר וָשַׁיִת — „ciernie i osty”. מֵהַמְטִיר עָלָיו מָטָר dosłownie „od spuszczania na nią deszczu”. Karta decyzji.\n- כי כרם יהוה צבאות בית ישראל ואיש יהודה נטע שעשועיו ויקו למשפט והנה משפח לצדקה והנה צעקה ׃ ס (werset siódmy) oddano „Bo winnica PANA Zastępów to dom Izraela, a mąż Judy to szczep Jego rozkoszy. Oczekiwał prawa, a oto krwawy bezład; sprawiedliwości, a oto krzyk.” — Gra słów: מִשְׁפָּט „prawo, sąd” wobec מִשְׂפָּח „krwawy bezład, rozlew krwi” oraz צְדָקָה „sprawiedliwość” wobec צְעָקָה „krzyk”. נְטַע שַׁעֲשׁוּעָיו to „szczep Jego rozkoszy”. Karta decyzji.\n- הוי מגיעי בית בבית שדה בשדה יקריבו עד אפס מקום והושבתם לבדכם בקרב הארץ ׃ (werset ósmy) oddano „Biada tym, którzy przyłączają dom do domu i pole do pola dokładają, aż nie ma miejsca, a wy sami zostajecie pośrodku ziemi!” — הוֹי to wykrzyknik „biada”; מַגִּיעֵי בַיִת בְּבַיִת — „przyłączający dom do domu”, שָׂדֶה בְשָׂדֶה יַקְרִיבוּ — „pole do pola dokładają”; עַד אֶפֶס מָקוֹם — „aż do braku miejsca”. Karta decyzji.\n- באזני יהוה צבאות אם־לא בתים רבים לשמה יהיו גדלים וטובים מאין יושב ׃ (werset dziewiąty) oddano „W moich uszach PAN Zastępów: „Zaprawdę, wiele domów stanie się pustkowiem, wielkie i piękne — bez mieszkańca.”” — בְּאָזְנָי יְהוָה צְבָאוֹת dosłownie „w moich uszach PAN Zastępów”, formuła przysięgi; אִם־לֹא otwiera przysięgę: „zaprawdę, na pewno”. לְשַׁמָּה — „na pustkowie”, מֵאֵין יוֹשֵׁב — „bez mieszkańca”. Karta decyzji.\n- כי עשרת צמדי־כרם יעשו בת אחת וזרע חמר יעשה איפה ׃ פ (werset dziesiąty) oddano „Bo dziesięć zaprzęgów winnicy wyda jeden bat, a chomer ziarna wyda jedną efę.” — עֲשֶׂרֶת צִמְדֵי־כֶרֶם to „dziesięć zaprzęgów winnicy”, miara powierzchni; בַּת i אֵיפָה oraz חֹמֶר to miary objętości: bat, efa i chomer. Liczby zapisano słownie. Karta decyzji.\n- הוי משכימי בבקר שכר ירדפו מאחרי בנשף יין ידליקם ׃ (werset jedenasty) oddano „Biada tym, którzy wstają wcześnie rano i gonią za mocnym trunkiem, którzy zwlekają do zmierzchu, aż wino ich rozpala!” — מַשְׁכִּימֵי בַבֹּקֶר — „wstający wcześnie rano”, שֵׁכָר — „mocny trunek”, מְאַחֲרֵי בַנֶּשֶׁף — „zwlekający do zmierzchu”, יַיִן יַדְלִיקֵם — „wino ich rozpala”. Karta decyzji.\n- והיה כנור ונבל תף וחליל ויין משתיהם ואת פעל יהוה לא יביטו ומעשה ידיו לא ראו ׃ (werset dwunasty) oddano „I jest lira i harfa, bęben i flet, i wino na ich ucztach, lecz na czyn PANA nie patrzą i dzieła rąk Jego nie widzą.” — כִּנּוֹר — „lira”, נֵבֶל — „harfa”, תֹּף — „bęben”, חָלִיל — „flet”, מִשְׁתֵּיהֶם — „ich uczty”. פֹּעַל יְהוָה — „czyn PANA”, מַעֲשֵׂה יָדָיו — „dzieło rąk Jego”. Karta decyzji.\n- לכן גלה עמי מבלי־דעת וכבודו מתי רעב והמונו צחה צמא ׃ (werset trzynasty) oddano „Dlatego mój lud pójdzie na wygnanie z braku poznania; jego dostojnicy będą ludźmi głodu, a jego tłum wyschnie z pragnienia.” — גָּלָה עַמִּי מִבְּלִי־דָעַת — „mój lud pójdzie na wygnanie z braku poznania”; וּכְבוֹדוֹ מְתֵי רָעָב dosłownie „a jego chwała — ludzie głodu”, וַהֲמוֹנוֹ צִחֵה צָמָא — „a jego tłum — wyschły z pragnienia”. Karta decyzji.\n- לכן הרחיבה שאול נפשה ופערה פיה לבלי־חק וירד הדרה והמונה ושאונה ועלז בה ׃ (werset czternasty) oddano „Dlatego Szeol poszerzył swe gardło i rozwarł swe usta bez miary; i zstąpi jej majestat i jej tłum, i jej wrzawa, i ten, który się w niej raduje.” — שְׁאוֹל oddano „Szeol”; הִרְחִיבָה שְׁאוֹל נַפְשָׁהּ dosłownie „Szeol poszerzył swą duszę / gardło”, וּפָעֲרָה פִיהָ לִבְלִי־חֹק — „rozwarł swe usta bez miary”. Zaimki żeńskie הֲדָרָהּ, הֲמוֹנָהּ, שְׁאוֹנָהּ odnoszą się do miasta. Karta decyzji.\n- וישח אדם וישפל־איש ועיני גבהים תשפלנה ׃ (werset piętnasty) oddano „I pochyli się człowiek, i uniży się mąż, i oczy wyniosłych zostaną uniżone.” — וַיִּשַּׁח אָדָם — „i pochyli się człowiek”, וַיִּשְׁפַּל־אִישׁ — „i uniży się mąż”, וְעֵינֵי גְבֹהִים תִּשְׁפַּלְנָה — „i oczy wyniosłych uniżą się”. Karta decyzji.\n- ויגבה יהוה צבאות במשפט והאל הקדוש נקדש בצדקה ׃ (werset szesnasty) oddano „A PAN Zastępów wywyższy się w sądzie, a Bóg Święty okaże się świętym w sprawiedliwości.” — וַיִּגְבַּהּ — „i wywyższy się / okaże się wyniosłym”; וְהָאֵל הַקָּדוֹשׁ נִקְדָּשׁ בִּצְדָקָה — „a Bóg Święty okaże się świętym w sprawiedliwości”. Plik źródłowy odnotowuje przy formie וַיִּגְבַּהּ uwagę o wierności kodeksowi leningradzkiemu. Karta decyzji.\n- ורעו כבשים כדברם וחרבות מחים גרים יאכלו ׃ (werset siedemnasty) oddano „I będą się pasły jagnięta jak na swym pastwisku, a ruiny tucznych będą jedli obcy.” — וְרָעוּ כְבָשִׂים כְּדָבְרָם — „i będą się pasły jagnięta jak na swym pastwisku / według swej miary”, miejsce trudne; וְחָרְבוֹת מֵחִים גָּרִים יֹאכֵלוּ — „a ruiny tucznych obcy będą jedli”. Karta decyzji.\n- הוי משכי העון בחבלי השוא וכעבות העגלה חטאה ׃ (werset osiemnasty) oddano „Biada tym, którzy ciągną winę sznurami marności i grzech jakby powrozami wozu!” — מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא — „ciągnący winę sznurami marności”, וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה — „i jak powrozami wozu grzech”. Karta decyzji.\n- האמרים ימהר ׀ יחישה מעשהו למען נראה ותקרב ותבואה עצת קדוש ישראל ונדעה ׃ ס (werset dziewiętnasty) oddano „którzy mówią: „Niech pośpieszy, niech przyspieszy swoje dzieło, abyśmy zobaczyli; niech przybliży się i nadejdzie rada Świętego Izraela, abyśmy poznali!”” — יְמַהֵר יָחִישָׁה מַעֲשֵׂהוּ לְמַעַן נִרְאֶה — „niech pośpieszy, niech przyspieszy swoje dzieło, abyśmy zobaczyli”; עֲצַת קְדוֹשׁ יִשְׂרָאֵל — „rada Świętego Izraela”. Karta decyzji.\n- הוי האמרים לרע טוב ולטוב רע שמים חשך לאור ואור לחשך שמים מר למתוק ומתוק למר ׃ ס (werset dwudziesty) oddano „Biada tym, którzy zło nazywają dobrem, a dobro złem, którzy ciemność stawiają za światło, a światło za ciemność, którzy gorzkie stawiają za słodkie, a słodkie za gorzkie!” — הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע dosłownie „mówiący o złem: dobre, a o dobrym: złe”; שָׂמִים — „stawiający”. Trzy pary przeciwieństw zachowano w kolejności oryginału. Karta decyzji.\n- הוי חכמים בעיניהם ונגד פניהם נבנים ׃ (werset dwudziesty pierwszy) oddano „Biada mądrym we własnych oczach i roztropnym przed własnym obliczem!” — חֲכָמִים בְּעֵינֵיהֶם — „mądrzy we własnych oczach”, וְנֶגֶד פְּנֵיהֶם נְבֹנִים — „i roztropni przed własnym obliczem”. Karta decyzji.\n- הוי גבורים לשתות יין ואנשי־חיל למסך שכר ׃ (werset dwudziesty drugi) oddano „Biada bohaterom w piciu wina i mężom dzielnym w mieszaniu mocnego trunku,” — גִּבּוֹרִים לִשְׁתּוֹת יָיִן — „bohaterowie w piciu wina”, וְאַנְשֵׁי־חַיִל לִמְסֹךְ שֵׁכָר — „i mężowie dzielni w mieszaniu mocnego trunku”. Zdanie przechodzi do wersetu dwudziestego trzeciego. Karta decyzji.\n- מצדיקי רשע עקב שחד וצדקת צדיקים יסירו ממנו ׃ ס (werset dwudziesty trzeci) oddano „którzy za łapówkę usprawiedliwiają winnego, a sprawiedliwość sprawiedliwych od nich odsuwają!” — מַצְדִּיקֵי רָשָׁע עֵקֶב שֹׁחַד — „usprawiedliwiający winnego za łapówkę”, וְצִדְקַת צַדִּיקִים יָסִירוּ מִמֶּנּוּ — „a sprawiedliwość sprawiedliwych odsuwają od niego / od nich”. Karta decyzji.\n- לכן כאכל קש לשון אש וחשש להבה ירפה שרשם כמק יהיה ופרחם כאבק יעלה כי מאסו את תורת יהוה צבאות ואת אמרת קדוש־ישראל נאצו ׃ (werset dwudziesty czwarty) oddano „Dlatego, jak język ognia pożera ściernisko i jak płomień trawi suchą trawę, tak ich korzeń stanie się zgnilizną, a ich kwiat uleci jak pył; bo odrzucili Prawo PANA Zastępów i wzgardzili słowem Świętego Izraela.” — כֶּאֱכֹל קַשׁ לְשׁוֹן אֵשׁ — „jak język ognia pożera ściernisko”, וַחֲשַׁשׁ לֶהָבָה יִרְפֶּה — „a sucha trawa od płomienia zapada się / więdnie”; שָׁרְשָׁם כַּמָּק — „ich korzeń jak zgnilizna”, וּפִרְחָם כָּאָבָק יַעֲלֶה — „a ich kwiat jak pył uleci”. תּוֹרַת יְהוָה — „Prawo PANA”. Karta decyzji.\n- על־כן חרה אף־יהוה בעמו ויט ידו עליו ויכהו וירגזו ההרים ותהי נבלתם כסוחה בקרב חוצות בכל־זאת לא־שב אפו ועוד ידו נטויה ׃ (werset dwudziesty piąty) oddano „Dlatego zapłonął gniew PANA przeciw Jego ludowi, wyciągnął rękę przeciw niemu i uderzył go; zadrżały góry, a ich trupy stały się jak śmieci pośrodku ulic. Mimo to wszystko gniew Jego się nie odwrócił, a ręka Jego jeszcze wyciągnięta.” — חָרָה אַף־יְהוָה בְּעַמּוֹ — „zapłonął gniew PANA przeciw Jego ludowi”; וַתְּהִי נִבְלָתָם כַּסּוּחָה בְּקֶרֶב חוּצוֹת — „a ich trupy stały się jak śmieci pośrodku ulic”; בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָה — „mimo to wszystko gniew Jego się nie odwrócił, a ręka Jego jeszcze wyciągnięta”. Karta decyzji.\n- ונשא־נס לגוים מרחוק ושרק לו מקצה הארץ והנה מהרה קל יבוא ׃ (werset dwudziesty szósty) oddano „I podniesie znak dla narodów z daleka i zagwiżdże na niego z krańca ziemi; a oto spiesznie, szybko nadchodzi.” — וְנָשָׂא־נֵס לַגּוֹיִם מֵרָחוֹק — „i podniesie znak dla narodów z daleka”, וְשָׁרַק לוֹ מִקְצֵה הָאָרֶץ — „i zagwiżdże na niego z krańca ziemi”; וְהִנֵּה מְהֵרָה קַל יָבוֹא — „a oto spiesznie, szybko nadchodzi”. Karta decyzji.\n- אין־עיף ואין־כושל בו לא ינום ולא יישן ולא נפתח אזור חלציו ולא נתק שרוך נעליו ׃ (werset dwudziesty siódmy) oddano „Nie ma w nim zmęczonego ani potykającego się; nie drzemie ani nie śpi; nie rozwiąże się pas jego bioder ani nie zerwie się rzemyk jego sandałów.” — אֵין־עָיֵף וְאֵין־כּוֹשֵׁל בּוֹ — „nie ma w nim zmęczonego ani potykającego się”; לֹא יָנוּם וְלֹא יִישָׁן — „nie drzemie ani nie śpi”; אֵזוֹר חֲלָצָיו — „pas jego bioder”, שְׂרוֹךְ נְעָלָיו — „rzemyk jego sandałów”. Karta decyzji.\n- אשר חציו שנונים וכל־קשתתיו דרכות פרסות סוסיו כצר נחשבו וגלגליו כסופה ׃ (werset dwudziesty ósmy) oddano „Jego strzały ostre, wszystkie jego łuki napięte; kopyta jego koni jak krzemień poczytane, a jego koła jak wicher.” — אֲשֶׁר חִצָּיו שְׁנוּנִים — „którego strzały ostre”, וְכָל־קַשְּׁתֹתָיו דְּרֻכוֹת — „a wszystkie jego łuki napięte”; פַּרְסוֹת סוּסָיו כַּצַּר נֶחְשָׁבוּ — „kopyta jego koni jak krzemień poczytane”, וְגַלְגִּלָּיו כַּסּוּפָה — „a jego koła jak wicher”. Karta decyzji.\n- שאגה לו כלביא ושאג ככפירים וינהם ויאחז טרף ויפליט ואין מציל ׃ (werset dwudziesty dziewiąty) oddano „Jego ryk jak lwicy, ryczy jak młode lwy; warczy, chwyta zdobycz i unosi, a nie ma ratującego.” — שְׁאָגָה לוֹ כַּלָּבִיא — „jego ryk jak lwicy”; ketiw ושאג, qere יִשְׁאַג — „ryczy” (Przekład za qere); כַּכְּפִירִים — „jak młode lwy”; וְיִנְהֹם וְיֹאחֵז טֶרֶף וְיַפְלִיט וְאֵין מַצִּיל — „warczy, chwyta zdobycz i unosi, a nie ma ratującego”. Karta decyzji.\n- וינהם עליו ביום ההוא כנהמת־ים ונבט לארץ והנה־חשך צר ואור חשך בעריפיה ׃ פ (werset trzydziesty) oddano „I warczy nad nim w owym dniu jak ryk morza; spojrzy się na ziemię, a oto ciemność, ucisk, i światło ściemniało w jej obłokach.” — וְיִנְהֹם עָלָיו בַּיּוֹם הַהוּא כְּנַהֲמַת־יָם — „i warczy nad nim w owym dniu jak ryk morza”; וְנִבַּט לָאָרֶץ וְהִנֵּה־חֹשֶׁךְ צַר וָאוֹר חָשַׁךְ בַּעֲרִיפֶיהָ — „spojrzy się na ziemię, a oto ciemność, ucisk, i światło ściemniało w jej obłokach”. Karta decyzji.\n- Rozdział układa się w pieśń o winnicy (wersety od pierwszego do siódmego), sześć wołań „biada” (wersety ósmy, jedenasty, osiemnasty, dwudziesty, dwudziesty pierwszy i dwudziesty drugi) oraz zapowiedź gniewu i narodu z daleka (wersety od dwudziestego czwartego do trzydziestego). Znak ס stoi po wersetach siódmym, dziewiętnastym, dwudziestym i dwudziestym trzecim, znak פ po wersetach dziesiątym i trzydziestym.\n- Gra słów wersetu siódmego: מִשְׁפָּט wobec מִשְׂפָּח oraz צְדָקָה wobec צְעָקָה; Przekład oddaje sens, a brzmienie odnotowuje warstwa Głębi i karta decyzji.\n- Imię JHWH występuje w wersetach siódmym, dziewiątym, dwunastym, szesnastym, dwudziestym czwartym i dwudziestym piątym, w tym czterokrotnie w zestawieniu „PAN Zastępów”. חֶסֶד nie występuje; אַשְׁרֵי nie występuje. Występuje jeden zapis ketiw/qere: werset dwudziesty dziewiąty ketiw ושאג, qere יִשְׁאַג; Przekład za qere. Liczby dziesięć, jeden i jedną zapisano słownie.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Zaśpiewam memu Umiłowanemu pieśń mego… (werset pierwszy)\nPropozycja: „Zaśpiewam memu Umiłowanemu pieśń mego umiłowanego o jego winnicy: Winnicę miał mój Umiłowany na żyznym wzgórzu.” (rekomenduję). Alternatywa: „Zaśpiewam, proszę, memu Miłemu pieśń umiłowanego mego o winnicy jego: Winnica była u miłego mego na rogu, synu tłuszczu.”. Uzasadnienie: אשירה נא לידידי שירת דודי לכרמו כרם היה לידידי בקרן בן־שמן ׃. יְדִידִי i דּוֹדִי oba znaczą „mój umiłowany”, przy czym pierwsze bliższe jest „mój miły przyjaciel”; w Przekładzie rozróżniono wielką i małą literą. בְּקֶרֶן בֶּן־שָׁמֶן dosłownie „na rogu, synu tłuszczu”, czyli na żyznym wzgórzu. Status: YELLOW.\n\n### YELLOW 2 — Okopał ją i oczyścił z kamieni, zasadz… (werset drugi)\nPropozycja: „Okopał ją i oczyścił z kamieni, zasadził ją szlachetną winoroślą, zbudował wieżę pośrodku niej i także tłocznię w niej wykuł; oczekiwał, że wyda winogrona, lecz wydała dzikie owoce.” (rekomenduję). Alternatywa: „Przekopał ją, kamienie z niej usunął, obsadził ją wyborową latoroślą, wieżę w środku niej zbudował i prasę w niej wyciosał; czekał, aż wyda grona, a wydała cierpkie jagody.”. Uzasadnienie: ויעזקהו ויסקלהו ויטעהו שרק ויבן מגדל בתוכו וגם־יקב חצב בו ויקו לעשות ענבים ויעש באשים ׃. עָזַק to „okopał”, סִקֵּל — „oczyścił z kamieni”, שֹׂרֵק — „szlachetna winorośl”, יֶקֶב — „tłocznia”, בְּאֻשִׁים — „dzikie, cierpkie owoce” o przykrym zapachu. Status: YELLOW.\n\n### YELLOW 3 — A teraz, mieszkańcu Jerozolimy i mężu… (werset trzeci)\nPropozycja: „A teraz, mieszkańcu Jerozolimy i mężu Judy, osądźcie, proszę, między mną a moją winnicą.” (rekomenduję). Alternatywa: „A teraz, obywatelu Jerozolimy i człowieku Judy, rozsądźcie, proszę, między mną a winnicą moją.”. Uzasadnienie: ועתה יושב ירושלם ואיש יהודה שפטו־נא ביני ובין כרמי ׃. יוֹשֵׁב יְרוּשָׁלַיִם i אִישׁ יְהוּדָה stoją w liczbie pojedynczej jako zbiorowy zwrot do ludu, a rozkaz שִׁפְטוּ־נָא jest w liczbie mnogiej: „osądźcie, proszę”. Status: YELLOW.\n\n### YELLOW 4 — Co jeszcze należało uczynić mojej winn… (werset czwarty)\nPropozycja: „Co jeszcze należało uczynić mojej winnicy, czego w niej nie uczyniłem? Dlaczego oczekiwałem, że wyda winogrona, a wydała dzikie owoce?” (rekomenduję). Alternatywa: „Cóż jeszcze trzeba było zrobić winnicy mojej, czegom w niej nie zrobił? Czemu czekałem, że wyda grona, a wydała cierpkie jagody?”. Uzasadnienie: מה־לעשות עוד לכרמי ולא עשיתי בו מדוע קויתי לעשות ענבים ויעש באשים ׃. מַה־לַּעֲשׂוֹת עוֹד לְכַרְמִי dosłownie „co jeszcze do uczynienia mojej winnicy”; מַדּוּעַ — „dlaczego”. Status: YELLOW.\n\n### YELLOW 5 — A teraz oznajmię wam, co uczynię mojej… (werset piąty)\nPropozycja: „A teraz oznajmię wam, co uczynię mojej winnicy: usunę jej ogrodzenie, i będzie na pożarcie; zburzę jej mur, i będzie na podeptanie.” (rekomenduję). Alternatywa: „A teraz dam wam poznać, co zrobię winnicy mojej: zdejmę jej żywopłot, aby ją wypasano; rozwalę jej ogrodzenie, aby ją deptano.”. Uzasadnienie: ועתה אודיעה־נא אתכם את אשר־אני עשה לכרמי הסר משוכתו והיה לבער פרץ גדרו והיה למרמס ׃. הָסֵר i פָּרֹץ to bezokoliczniki w funkcji zapowiedzi: „usunąć… zburzyć…”. מְשׂוּכָּה to „ogrodzenie, żywopłot”, גָּדֵר — „mur, ogrodzenie”, לְבָעֵר — „na pożarcie / wypas / spalenie”, לְמִרְמָס — „na podeptanie”. Status: YELLOW.\n\n### YELLOW 6 — Uczynię ją pustkowiem: nie będzie przy… (werset szósty)\nPropozycja: „Uczynię ją pustkowiem: nie będzie przycinana ani okopywana, wzejdą ciernie i osty; chmurom też rozkażę, by nie spuszczały na nią deszczu.” (rekomenduję). Alternatywa: „Zrobię z niej pustynię; nie będzie obcinana ni kopana, a wyrosną ciernie i głogi; i obłokom przykażę, aby deszczu na nią nie spuszczały.”. Uzasadnienie: ואשיתהו בתה לא יזמר ולא יעדר ועלה שמיר ושית ועל העבים אצוה מהמטיר עליו מטר ׃. בָּתָה to „pustkowie, spustoszenie”; יִזָּמֵר — „będzie przycinana”, יֵעָדֵר — „będzie okopywana”; שָׁמִיר וָשַׁיִת — „ciernie i osty”. מֵהַמְטִיר עָלָיו מָטָר dosłownie „od spuszczania na nią deszczu”. Status: YELLOW.\n\n### YELLOW 7 — Bo winnica PANA Zastępów to dom Izrael… (werset siódmy)\nPropozycja: „Bo winnica PANA Zastępów to dom Izraela, a mąż Judy to szczep Jego rozkoszy. Oczekiwał prawa, a oto krwawy bezład; sprawiedliwości, a oto krzyk.” (rekomenduję). Alternatywa: „Albowiem winnicą PANA Zastępów jest dom Izraela, a człowiekiem Judy szczep rozkoszy Jego. Czekał sądu, a oto rozlew krwi; sprawiedliwości, a oto wołanie.”. Uzasadnienie: כי כרם יהוה צבאות בית ישראל ואיש יהודה נטע שעשועיו ויקו למשפט והנה משפח לצדקה והנה צעקה ׃ ס. Gra słów: מִשְׁפָּט „prawo, sąd” wobec מִשְׂפָּח „krwawy bezład, rozlew krwi” oraz צְדָקָה „sprawiedliwość” wobec צְעָקָה „krzyk”. נְטַע שַׁעֲשׁוּעָיו to „szczep Jego rozkoszy”. Status: YELLOW.\n\n### YELLOW 8 — Biada tym, którzy przyłączają dom do d… (werset ósmy)\nPropozycja: „Biada tym, którzy przyłączają dom do domu i pole do pola dokładają, aż nie ma miejsca, a wy sami zostajecie pośrodku ziemi!” (rekomenduję). Alternatywa: „Biada dokładającym dom do domu i przybliżającym pole do pola, aż miejsca braknie, a wy sami osiadacie w środku ziemi!”. Uzasadnienie: הוי מגיעי בית בבית שדה בשדה יקריבו עד אפס מקום והושבתם לבדכם בקרב הארץ ׃. הוֹי to wykrzyknik „biada”; מַגִּיעֵי בַיִת בְּבַיִת — „przyłączający dom do domu”, שָׂדֶה בְשָׂדֶה יַקְרִיבוּ — „pole do pola dokładają”; עַד אֶפֶס מָקוֹם — „aż do braku miejsca”. Status: YELLOW.\n\n### YELLOW 9 — W moich uszach PAN Zastępów: „Zaprawdę… (werset dziewiąty)\nPropozycja: „W moich uszach PAN Zastępów: „Zaprawdę, wiele domów stanie się pustkowiem, wielkie i piękne — bez mieszkańca.”” (rekomenduję). Alternatywa: „W uszy moje PAN Zastępów: „Na pewno liczne domy spustoszeją, wielkie i dobre, bez nikogo, kto by w nich mieszkał.””. Uzasadnienie: באזני יהוה צבאות אם־לא בתים רבים לשמה יהיו גדלים וטובים מאין יושב ׃. בְּאָזְנָי יְהוָה צְבָאוֹת dosłownie „w moich uszach PAN Zastępów”, formuła przysięgi; אִם־לֹא otwiera przysięgę: „zaprawdę, na pewno”. לְשַׁמָּה — „na pustkowie”, מֵאֵין יוֹשֵׁב — „bez mieszkańca”. Status: YELLOW.\n\n### YELLOW 10 — Bo dziesięć zaprzęgów winnicy wyda jed… (werset dziesiąty)\nPropozycja: „Bo dziesięć zaprzęgów winnicy wyda jeden bat, a chomer ziarna wyda jedną efę.” (rekomenduję). Alternatywa: „Gdyż dziesięć morgów winnicy da jeden bat, a nasienie chomera da efę.”. Uzasadnienie: כי עשרת צמדי־כרם יעשו בת אחת וזרע חמר יעשה איפה ׃ פ. עֲשֶׂרֶת צִמְדֵי־כֶרֶם to „dziesięć zaprzęgów winnicy”, miara powierzchni; בַּת i אֵיפָה oraz חֹמֶר to miary objętości: bat, efa i chomer. Liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 11 — Biada tym, którzy wstają wcześnie rano… (werset jedenasty)\nPropozycja: „Biada tym, którzy wstają wcześnie rano i gonią za mocnym trunkiem, którzy zwlekają do zmierzchu, aż wino ich rozpala!” (rekomenduję). Alternatywa: „Biada wstającym o świcie, by pędzić za sycera, i siedzącym do zmroku, aż wino ich zapali!”. Uzasadnienie: הוי משכימי בבקר שכר ירדפו מאחרי בנשף יין ידליקם ׃. מַשְׁכִּימֵי בַבֹּקֶר — „wstający wcześnie rano”, שֵׁכָר — „mocny trunek”, מְאַחֲרֵי בַנֶּשֶׁף — „zwlekający do zmierzchu”, יַיִן יַדְלִיקֵם — „wino ich rozpala”. Status: YELLOW.\n\n### YELLOW 12 — I jest lira i harfa, bęben i flet, i w… (werset dwunasty)\nPropozycja: „I jest lira i harfa, bęben i flet, i wino na ich ucztach, lecz na czyn PANA nie patrzą i dzieła rąk Jego nie widzą.” (rekomenduję). Alternatywa: „A na ich biesiadach cytra i lutnia, tamburyn i piszczałka i wino; lecz na dzieło PANA nie zważają i roboty rąk Jego nie widzą.”. Uzasadnienie: והיה כנור ונבל תף וחליל ויין משתיהם ואת פעל יהוה לא יביטו ומעשה ידיו לא ראו ׃. כִּנּוֹר — „lira”, נֵבֶל — „harfa”, תֹּף — „bęben”, חָלִיל — „flet”, מִשְׁתֵּיהֶם — „ich uczty”. פֹּעַל יְהוָה — „czyn PANA”, מַעֲשֵׂה יָדָיו — „dzieło rąk Jego”. Status: YELLOW.\n\n### YELLOW 13 — Dlatego mój lud pójdzie na wygnanie z… (werset trzynasty)\nPropozycja: „Dlatego mój lud pójdzie na wygnanie z braku poznania; jego dostojnicy będą ludźmi głodu, a jego tłum wyschnie z pragnienia.” (rekomenduję). Alternatywa: „Przeto lud mój pójdzie w niewolę, bo nie ma poznania; a jego chwała — ludzie głodu, i jego rzesza wyschła z pragnienia.”. Uzasadnienie: לכן גלה עמי מבלי־דעת וכבודו מתי רעב והמונו צחה צמא ׃. גָּלָה עַמִּי מִבְּלִי־דָעַת — „mój lud pójdzie na wygnanie z braku poznania”; וּכְבוֹדוֹ מְתֵי רָעָב dosłownie „a jego chwała — ludzie głodu”, וַהֲמוֹנוֹ צִחֵה צָמָא — „a jego tłum — wyschły z pragnienia”. Status: YELLOW.\n\n### YELLOW 14 — Dlatego Szeol poszerzył swe gardło i r… (werset czternasty)\nPropozycja: „Dlatego Szeol poszerzył swe gardło i rozwarł swe usta bez miary; i zstąpi jej majestat i jej tłum, i jej wrzawa, i ten, który się w niej raduje.” (rekomenduję). Alternatywa: „Przeto Szeol rozszerzył swą duszę i otworzył usta swe bez granic; i zstąpi jej okazałość i jej rzesza, i jej hałas, i weselący się w niej.”. Uzasadnienie: לכן הרחיבה שאול נפשה ופערה פיה לבלי־חק וירד הדרה והמונה ושאונה ועלז בה ׃. שְׁאוֹל oddano „Szeol”; הִרְחִיבָה שְׁאוֹל נַפְשָׁהּ dosłownie „Szeol poszerzył swą duszę / gardło”, וּפָעֲרָה פִיהָ לִבְלִי־חֹק — „rozwarł swe usta bez miary”. Zaimki żeńskie הֲדָרָהּ, הֲמוֹנָהּ, שְׁאוֹנָהּ odnoszą się do miasta. Status: YELLOW.\n\n### YELLOW 15 — I pochyli się człowiek, i uniży się mą… (werset piętnasty)\nPropozycja: „I pochyli się człowiek, i uniży się mąż, i oczy wyniosłych zostaną uniżone.” (rekomenduję). Alternatywa: „I zegnie się człowiek, i poniży się mąż, a oczy dumnych poniżone będą.”. Uzasadnienie: וישח אדם וישפל־איש ועיני גבהים תשפלנה ׃. וַיִּשַּׁח אָדָם — „i pochyli się człowiek”, וַיִּשְׁפַּל־אִישׁ — „i uniży się mąż”, וְעֵינֵי גְבֹהִים תִּשְׁפַּלְנָה — „i oczy wyniosłych uniżą się”. Status: YELLOW.\n\n### YELLOW 16 — A PAN Zastępów wywyższy się w sądzie,… (werset szesnasty)\nPropozycja: „A PAN Zastępów wywyższy się w sądzie, a Bóg Święty okaże się świętym w sprawiedliwości.” (rekomenduję). Alternatywa: „I wywyższony będzie PAN Zastępów w sądzie, a Bóg, Święty, uświęci się w sprawiedliwości.”. Uzasadnienie: ויגבה יהוה צבאות במשפט והאל הקדוש נקדש בצדקה ׃. וַיִּגְבַּהּ — „i wywyższy się / okaże się wyniosłym”; וְהָאֵל הַקָּדוֹשׁ נִקְדָּשׁ בִּצְדָקָה — „a Bóg Święty okaże się świętym w sprawiedliwości”. Plik źródłowy odnotowuje przy formie וַיִּגְבַּהּ uwagę o wierności kodeksowi leningradzkiemu. Status: YELLOW.\n\n### YELLOW 17 — I będą się pasły jagnięta jak na swym… (werset siedemnasty)\nPropozycja: „I będą się pasły jagnięta jak na swym pastwisku, a ruiny tucznych będą jedli obcy.” (rekomenduję). Alternatywa: „I paść się będą baranki według swego zwyczaju, a zwaliska bogatych przybysze jeść będą.”. Uzasadnienie: ורעו כבשים כדברם וחרבות מחים גרים יאכלו ׃. וְרָעוּ כְבָשִׂים כְּדָבְרָם — „i będą się pasły jagnięta jak na swym pastwisku / według swej miary”, miejsce trudne; וְחָרְבוֹת מֵחִים גָּרִים יֹאכֵלוּ — „a ruiny tucznych obcy będą jedli”. Status: YELLOW.\n\n### YELLOW 18 — Biada tym, którzy ciągną winę sznurami… (werset osiemnasty)\nPropozycja: „Biada tym, którzy ciągną winę sznurami marności i grzech jakby powrozami wozu!” (rekomenduję). Alternatywa: „Biada wlokącym nieprawość sznurami próżności, a grzech jakoby linami wozu!”. Uzasadnienie: הוי משכי העון בחבלי השוא וכעבות העגלה חטאה ׃. מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא — „ciągnący winę sznurami marności”, וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה — „i jak powrozami wozu grzech”. Status: YELLOW.\n\n### YELLOW 19 — którzy mówią: „Niech pośpieszy, niech… (werset dziewiętnasty)\nPropozycja: „którzy mówią: „Niech pośpieszy, niech przyspieszy swoje dzieło, abyśmy zobaczyli; niech przybliży się i nadejdzie rada Świętego Izraela, abyśmy poznali!”” (rekomenduję). Alternatywa: „mówiącym: „Niech się pospieszy, niech przyspieszy dzieło swoje, byśmy widzieli; niech się zbliży i przyjdzie zamysł Świętego Izraela, byśmy poznali!””. Uzasadnienie: האמרים ימהר ׀ יחישה מעשהו למען נראה ותקרב ותבואה עצת קדוש ישראל ונדעה ׃ ס. יְמַהֵר יָחִישָׁה מַעֲשֵׂהוּ לְמַעַן נִרְאֶה — „niech pośpieszy, niech przyspieszy swoje dzieło, abyśmy zobaczyli”; עֲצַת קְדוֹשׁ יִשְׂרָאֵל — „rada Świętego Izraela”. Status: YELLOW.\n\n### YELLOW 20 — Biada tym, którzy zło nazywają dobrem,… (werset dwudziesty)\nPropozycja: „Biada tym, którzy zło nazywają dobrem, a dobro złem, którzy ciemność stawiają za światło, a światło za ciemność, którzy gorzkie stawiają za słodkie, a słodkie za gorzkie!” (rekomenduję). Alternatywa: „Biada mówiącym o złu: „Dobre”, a o dobru: „Złe”; stawiającym ciemność za światłość, a światłość za ciemność; stawiającym gorzkie za słodkie, a słodkie za gorzkie!”. Uzasadnienie: הוי האמרים לרע טוב ולטוב רע שמים חשך לאור ואור לחשך שמים מר למתוק ומתוק למר ׃ ס. הָאֹמְרִים לָרַע טוֹב וְלַטּוֹב רָע dosłownie „mówiący o złem: dobre, a o dobrym: złe”; שָׂמִים — „stawiający”. Trzy pary przeciwieństw zachowano w kolejności oryginału. Status: YELLOW.\n\n### YELLOW 21 — Biada mądrym we własnych oczach i rozt… (werset dwudziesty pierwszy)\nPropozycja: „Biada mądrym we własnych oczach i roztropnym przed własnym obliczem!” (rekomenduję). Alternatywa: „Biada mądrym w oczach swoich i roztropnym we własnym mniemaniu!”. Uzasadnienie: הוי חכמים בעיניהם ונגד פניהם נבנים ׃. חֲכָמִים בְּעֵינֵיהֶם — „mądrzy we własnych oczach”, וְנֶגֶד פְּנֵיהֶם נְבֹנִים — „i roztropni przed własnym obliczem”. Status: YELLOW.\n\n### YELLOW 22 — Biada bohaterom w piciu wina i mężom d… (werset dwudziesty drugi)\nPropozycja: „Biada bohaterom w piciu wina i mężom dzielnym w mieszaniu mocnego trunku,” (rekomenduję). Alternatywa: „Biada mocarzom do picia wina i ludziom siły do mieszania sycera,”. Uzasadnienie: הוי גבורים לשתות יין ואנשי־חיל למסך שכר ׃. גִּבּוֹרִים לִשְׁתּוֹת יָיִן — „bohaterowie w piciu wina”, וְאַנְשֵׁי־חַיִל לִמְסֹךְ שֵׁכָר — „i mężowie dzielni w mieszaniu mocnego trunku”. Zdanie przechodzi do wersetu dwudziestego trzeciego. Status: YELLOW.\n\n### YELLOW 23 — którzy za łapówkę usprawiedliwiają win… (werset dwudziesty trzeci)\nPropozycja: „którzy za łapówkę usprawiedliwiają winnego, a sprawiedliwość sprawiedliwych od nich odsuwają!” (rekomenduję). Alternatywa: „usprawiedliwiającym bezbożnego za podarunek, a sprawiedliwość sprawiedliwych od nich odejmującym!”. Uzasadnienie: מצדיקי רשע עקב שחד וצדקת צדיקים יסירו ממנו ׃ ס. מַצְדִּיקֵי רָשָׁע עֵקֶב שֹׁחַד — „usprawiedliwiający winnego za łapówkę”, וְצִדְקַת צַדִּיקִים יָסִירוּ מִמֶּנּוּ — „a sprawiedliwość sprawiedliwych odsuwają od niego / od nich”. Status: YELLOW.\n\n### YELLOW 24 — Dlatego, jak język ognia pożera ściern… (werset dwudziesty czwarty)\nPropozycja: „Dlatego, jak język ognia pożera ściernisko i jak płomień trawi suchą trawę, tak ich korzeń stanie się zgnilizną, a ich kwiat uleci jak pył; bo odrzucili Prawo PANA Zastępów i wzgardzili słowem Świętego Izraela.” (rekomenduję). Alternatywa: „Przeto jak płomień ognia zjada ścierń i jak słoma w ogniu zapada się, tak korzeń ich będzie jak zgnilizna, a kwiat ich jak proch wzleci; gdyż wzgardzili Prawem PANA Zastępów i słowem Świętego Izraela się brzydzili.”. Uzasadnienie: לכן כאכל קש לשון אש וחשש להבה ירפה שרשם כמק יהיה ופרחם כאבק יעלה כי מאסו את תורת יהוה צבאות ואת אמרת קדוש־ישראל נאצו ׃. כֶּאֱכֹל קַשׁ לְשׁוֹן אֵשׁ — „jak język ognia pożera ściernisko”, וַחֲשַׁשׁ לֶהָבָה יִרְפֶּה — „a sucha trawa od płomienia zapada się / więdnie”; שָׁרְשָׁם כַּמָּק — „ich korzeń jak zgnilizna”, וּפִרְחָם כָּאָבָק יַעֲלֶה — „a ich kwiat jak pył uleci”. תּוֹרַת יְהוָה — „Prawo PANA”. Status: YELLOW.\n\n### YELLOW 25 — Dlatego zapłonął gniew PANA przeciw Je… (werset dwudziesty piąty)\nPropozycja: „Dlatego zapłonął gniew PANA przeciw Jego ludowi, wyciągnął rękę przeciw niemu i uderzył go; zadrżały góry, a ich trupy stały się jak śmieci pośrodku ulic. Mimo to wszystko gniew Jego się nie odwrócił, a ręka Jego jeszcze wyciągnięta.” (rekomenduję). Alternatywa: „Przeto zapalił się gniew PANA na lud Jego i wyciągnął rękę swą nań, i uderzył go, aż góry zadrżały, a trupy ich jak gnój na środku ulic; przy tym wszystkim gniew Jego się nie odwrócił, a ręka Jego jeszcze wyciągnięta.”. Uzasadnienie: על־כן חרה אף־יהוה בעמו ויט ידו עליו ויכהו וירגזו ההרים ותהי נבלתם כסוחה בקרב חוצות בכל־זאת לא־שב אפו ועוד ידו נטויה ׃. חָרָה אַף־יְהוָה בְּעַמּוֹ — „zapłonął gniew PANA przeciw Jego ludowi”; וַתְּהִי נִבְלָתָם כַּסּוּחָה בְּקֶרֶב חוּצוֹת — „a ich trupy stały się jak śmieci pośrodku ulic”; בְּכָל־זֹאת לֹא־שָׁב אַפּוֹ וְעוֹד יָדוֹ נְטוּיָה — „mimo to wszystko gniew Jego się nie odwrócił, a ręka Jego jeszcze wyciągnięta”. Status: YELLOW.\n\n### YELLOW 26 — I podniesie znak dla narodów z daleka… (werset dwudziesty szósty)\nPropozycja: „I podniesie znak dla narodów z daleka i zagwiżdże na niego z krańca ziemi; a oto spiesznie, szybko nadchodzi.” (rekomenduję). Alternatywa: „I wzniesie chorągiew narodom z daleka i zagwiżdże nań od końca ziemi; a oto prędko, szybko przyjdzie.”. Uzasadnienie: ונשא־נס לגוים מרחוק ושרק לו מקצה הארץ והנה מהרה קל יבוא ׃. וְנָשָׂא־נֵס לַגּוֹיִם מֵרָחוֹק — „i podniesie znak dla narodów z daleka”, וְשָׁרַק לוֹ מִקְצֵה הָאָרֶץ — „i zagwiżdże na niego z krańca ziemi”; וְהִנֵּה מְהֵרָה קַל יָבוֹא — „a oto spiesznie, szybko nadchodzi”. Status: YELLOW.\n\n### YELLOW 27 — Nie ma w nim zmęczonego ani potykające… (werset dwudziesty siódmy)\nPropozycja: „Nie ma w nim zmęczonego ani potykającego się; nie drzemie ani nie śpi; nie rozwiąże się pas jego bioder ani nie zerwie się rzemyk jego sandałów.” (rekomenduję). Alternatywa: „Nie ma w nim znużonego ani upadającego; nie drzemie ani nie śpi; pas bioder jego się nie rozwiąże ani rzemień obuwia jego się nie zerwie.”. Uzasadnienie: אין־עיף ואין־כושל בו לא ינום ולא יישן ולא נפתח אזור חלציו ולא נתק שרוך נעליו ׃. אֵין־עָיֵף וְאֵין־כּוֹשֵׁל בּוֹ — „nie ma w nim zmęczonego ani potykającego się”; לֹא יָנוּם וְלֹא יִישָׁן — „nie drzemie ani nie śpi”; אֵזוֹר חֲלָצָיו — „pas jego bioder”, שְׂרוֹךְ נְעָלָיו — „rzemyk jego sandałów”. Status: YELLOW.\n\n### YELLOW 28 — Jego strzały ostre, wszystkie jego łuk… (werset dwudziesty ósmy)\nPropozycja: „Jego strzały ostre, wszystkie jego łuki napięte; kopyta jego koni jak krzemień poczytane, a jego koła jak wicher.” (rekomenduję). Alternatywa: „Strzały jego ostre i wszystkie łuki jego napięte; kopyta koni jego jak krzemień uznane, a koła jego jak burza.”. Uzasadnienie: אשר חציו שנונים וכל־קשתתיו דרכות פרסות סוסיו כצר נחשבו וגלגליו כסופה ׃. אֲשֶׁר חִצָּיו שְׁנוּנִים — „którego strzały ostre”, וְכָל־קַשְּׁתֹתָיו דְּרֻכוֹת — „a wszystkie jego łuki napięte”; פַּרְסוֹת סוּסָיו כַּצַּר נֶחְשָׁבוּ — „kopyta jego koni jak krzemień poczytane”, וְגַלְגִּלָּיו כַּסּוּפָה — „a jego koła jak wicher”. Status: YELLOW.\n\n### YELLOW 29 — Jego ryk jak lwicy, ryczy jak młode lw… (werset dwudziesty dziewiąty)\nPropozycja: „Jego ryk jak lwicy, ryczy jak młode lwy; warczy, chwyta zdobycz i unosi, a nie ma ratującego.” (rekomenduję). Alternatywa: „Ryk jego jak ryk lwicy i ryczy jak lwiątka; warczy i łapie łup, i unosi, a nikt nie ratuje.”. Uzasadnienie: שאגה לו כלביא ושאג ככפירים וינהם ויאחז טרף ויפליט ואין מציל ׃. שְׁאָגָה לוֹ כַּלָּבִיא — „jego ryk jak lwicy”; ketiw ושאג, qere יִשְׁאַג — „ryczy” (Przekład za qere); כַּכְּפִירִים — „jak młode lwy”; וְיִנְהֹם וְיֹאחֵז טֶרֶף וְיַפְלִיט וְאֵין מַצִּיל — „warczy, chwyta zdobycz i unosi, a nie ma ratującego”. Status: YELLOW.\n\n### YELLOW 30 — I warczy nad nim w owym dniu jak ryk m… (werset trzydziesty)\nPropozycja: „I warczy nad nim w owym dniu jak ryk morza; spojrzy się na ziemię, a oto ciemność, ucisk, i światło ściemniało w jej obłokach.” (rekomenduję). Alternatywa: „I zaszumi nad nim w dzień ów jak szum morza; i spojrzy na ziemię, a oto ciemność i ucisk, a światło zaćmiło się w chmurach jej.”. Uzasadnienie: וינהם עליו ביום ההוא כנהמת־ים ונבט לארץ והנה־חשך צר ואור חשך בעריפיה ׃ פ. וְיִנְהֹם עָלָיו בַּיּוֹם הַהוּא כְּנַהֲמַת־יָם — „i warczy nad nim w owym dniu jak ryk morza”; וְנִבַּט לָאָרֶץ וְהִנֵּה־חֹשֶׁךְ צַר וָאוֹר חָשַׁךְ בַּעֲרִיפֶיהָ — „spojrzy się na ziemię, a oto ciemność, ucisk, i światło ściemniało w jej obłokach”. Status: YELLOW.\n\n### YELLOW 31 — בְּקֶרֶן בֶּן־שָׁמֶן (werset pierwszy)\nPropozycja: „na żyznym wzgórzu” (rekomenduję). Alternatywa: „na rogu, synu tłuszczu” — przekład dosłowny obrazu. Uzasadnienie: בְּקֶרֶן בֶּן־שָׁמֶן; קֶרֶן to róg i wzgórze, בֶּן־שֶׁמֶן dosłownie „syn tłuszczu”, czyli miejsce żyzne. Status: YELLOW.\n\n### YELLOW 32 — לְבָעֵר (werset piąty)\nPropozycja: „będzie na pożarcie” (rekomenduję). Alternatywa: „będzie na wypas” albo „będzie spalona”. Uzasadnienie: וְהָיָה לְבָעֵר; בָּעַר znaczy palić, pożerać i wypasać, a kontekst usunięcia ogrodzenia dopuszcza każde z tych odczytań. Status: YELLOW.\n\n### YELLOW 33 — מִשְׁפָּט / מִשְׂפָּח i צְדָקָה / צְעָקָה (werset siódmy)\nPropozycja: „Oczekiwał prawa, a oto krwawy bezład; sprawiedliwości, a oto krzyk” (rekomenduję). Alternatywa: „Oczekiwał sądu, a oto rozlew krwi; sprawiedliwości, a oto wołanie” — bez próby oddania gry dźwięków po polsku. Uzasadnienie: וַיְקַו לְמִשְׁפָּט וְהִנֵּה מִשְׂפָּח לִצְדָקָה וְהִנֵּה צְעָקָה; gra słów oryginału jest nieprzekładalna wprost i odnotowana w warstwie Głębi. Status: YELLOW.\n\n### YELLOW 34 — אִם־לֹא (werset dziewiąty)\nPropozycja: „Zaprawdę, wiele domów stanie się pustkowiem” (rekomenduję). Alternatywa: „Jeśli nie wiele domów stanie się pustkowiem…” — dosłowna forma przysięgi z niedopowiedzianą karą. Uzasadnienie: אִם־לֹא בָּתִּים רַבִּים לְשַׁמָּה יִהְיוּ; formuła przysięgi, w Przekładzie oddana jako uroczyste zapewnienie. Status: YELLOW.\n\n### YELLOW 35 — נַפְשָׁהּ Szeolu (werset czternasty)\nPropozycja: „poszerzył swe gardło” (rekomenduję). Alternatywa: „poszerzył swą duszę / swe pragnienie”. Uzasadnienie: הִרְחִיבָה שְׁאוֹל נַפְשָׁהּ; נֶפֶשׁ znaczy dusza, gardło i pragnienie, a obraz rozwartych ust wspiera „gardło”. Status: YELLOW.\n\n### YELLOW 36 — כְּדָבְרָם i מֵחִים (werset siedemnasty)\nPropozycja: „jak na swym pastwisku” i „ruiny tucznych” (rekomenduję). Alternatywa: „według swej miary” i „ruiny bogatych”. Uzasadnienie: וְרָעוּ כְבָשִׂים כְּדָבְרָם וְחָרְבוֹת מֵחִים גָּרִים יֹאכֵלוּ; miejsce trudne, oba rzeczowniki dopuszczają więcej niż jeden odpowiednik. Status: YELLOW.\n\n### YELLOW 37 — Ketiw/qere ושאג / יִשְׁאַג (werset dwudziesty dziewiąty)\nPropozycja: za qere „ryczy jak młode lwy” (rekomenduję). Alternatywa: za ketiw „i zaryczał jak młode lwy” — forma przeszła z łącznikiem. Uzasadnienie: ketiw ושאג, qere יִשְׁאַג; שְׁאָגָה לוֹ כַּלָּבִיא יִשְׁאַג כַּכְּפִירִים; Przekład za qere, ketiw w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 38 — צַר וָאוֹר (werset trzydziesty)\nPropozycja: „ciemność, ucisk, i światło ściemniało w jej obłokach” (rekomenduję). Alternatywa: „ciemność ucisku, a światło zaćmiło się przez jej chmury”. Uzasadnienie: וְהִנֵּה־חֹשֶׁךְ צַר וָאוֹר חָשַׁךְ בַּעֲרִיפֶיהָ; zestawienie צַר וָאוֹר jest trudne i podział zdań jest decyzją Przekładu. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere odnotowany w warstwach Oryginału i Głębi oraz na karcie decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.5.1",
+      "id": "refl.ISA.5",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Winnica dostała wszystko: wzgórze, oczyszczenie, wieżę i tłocznię — a wydała cierpkie owoce. Pytanie „co jeszcze można było uczynić?” zostaje ze mną: jaki owoc wydaję z tego, co otrzymałem?"
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPieśń zaczyna się czułością: Umiłowany okopuje, oczyszcza z kamieni, buduje wieżę i wykuwa tłocznię. Kończy się warczeniem nad ziemią i światłem ściemniałym w obłokach. Pomiędzy nimi pytanie, które nie daje spokoju: co jeszcze należało uczynić winnicy, czego nie uczyniłem? A wołania „biada” nazywają po imieniu to, co zamienia winogrona w dzikie owoce: chciwość ziemi, uczty bez patrzenia na czyn PANA, ciągnięcie winy sznurami, odwracanie dobra i zła, mądrość we własnych oczach i łapówkę w sądzie.\n\nPytania: Czy wydaję winogrona, czy dzikie owoce, choć tyle dla mnie uczyniono? Czy patrzę na czyn PANA, czy tylko na własne uczty? Czy nazywam zło dobrem, a gorzkie słodkim, żeby było mi wygodniej?\n\nGest na dziś: Usuń dziś jeden kamień z cudzej winnicy: zrób dla kogoś cichą, praktyczną rzecz, której nikt nie zobaczy, i wydaj jeden dobry owoc zamiast dzikiego.\n\nModlitwa: Boże, Ty okopałeś mnie i oczyściłeś z kamieni; spraw, abym wydał winogrona prawa i sprawiedliwości, a nie krzyk. Naucz mnie patrzeć na Twój czyn i nazywać dobro dobrem. Amen.\n\n---"
     }
   ],
   "variants": [],

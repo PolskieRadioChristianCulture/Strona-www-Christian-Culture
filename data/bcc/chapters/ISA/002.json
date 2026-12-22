@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 2",
   "expectedVerseCount": 22,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.52.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-SNG8-ISA1-ISA9"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/2/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/2/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Przekują miecze na lemiesze",
+      "title": "Nagłówek",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Góra PANA i pokój narodów",
+      "startVerse": 2,
+      "endVerse": 4
+    },
+    {
+      "title": "Wezwanie domu Jakuba",
+      "startVerse": 5,
+      "endVerse": 5
+    },
+    {
+      "title": "Pełnia bogactwa i bożków",
+      "startVerse": 6,
+      "endVerse": 9
+    },
+    {
+      "title": "Dzień PANA przeciw wyniosłości",
+      "startVerse": 10,
       "endVerse": 22
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.2.1",
       "number": 1,
-      "text": "Słowo, które widział Izajasz, syn Amoca, o Judzie i Jerozolimie.",
+      "text": "Słowo, które widział Izajasz, syn Amosa, o Judzie i Jerozolimie.",
       "sourceRefs": [
         "orig.ISA.2.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.2.2",
       "number": 2,
-      "text": "I stanie się w dniach ostatnich: góra domu PANA będzie utwierdzona na szczycie gór i wyniesiona ponad pagórki, a wszystkie narody do niej popłyną.",
+      "text": "I będzie w końcu dni: góra domu PANA będzie utwierdzona na szczycie gór i wyniesiona ponad wzgórza, a wszystkie narody popłyną do niej.",
       "sourceRefs": [
         "orig.ISA.2.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.2.3",
       "number": 3,
-      "text": "I pójdzie wiele ludów i powiedzą: Chodźcie, wstąpmy na górę PANA, do domu Boga Jakuba; On nauczy nas swoich dróg i będziemy chodzić Jego ścieżkami. Bo z Syjonu wyjdzie nauka, a słowo PANA z Jerozolimy.",
+      "text": "Pójdzie wiele ludów i powiedzą: „Chodźcie, wstąpmy na górę PANA, do domu Boga Jakuba; On nauczy nas dróg swoich, a my będziemy chodzić ścieżkami Jego”. Bo z Syjonu wyjdzie nauka, a słowo PANA z Jerozolimy.",
       "sourceRefs": [
         "orig.ISA.2.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.2.4",
       "number": 4,
-      "text": "I będzie sądził między narodami i rozstrzygał dla wielu ludów; i przekują swoje miecze na lemiesze, a swoje włócznie na sierpy. Naród przeciw narodowi nie podniesie miecza i nie będą się już uczyć wojny.",
+      "text": "On będzie sądził między narodami i rozstrzygał dla wielu ludów; przekują miecze swoje na lemiesze, a włócznie swoje na sierpy; naród nie podniesie miecza przeciw narodowi i nie będą się już uczyć wojny.",
       "sourceRefs": [
         "orig.ISA.2.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.2.5",
       "number": 5,
-      "text": "Domu Jakuba, chodźcie, chodźmy w świetle PANA!",
+      "text": "Domu Jakuba, chodźcie, chodźmy w świetle PANA.",
       "sourceRefs": [
         "orig.ISA.2.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.2.6",
       "number": 6,
-      "text": "Bo opuściłeś swój lud, dom Jakuba, gdyż są pełni wróżb ze Wschodu i wróżbitów jak Filistyni, i z dziećmi obcych zawierają układy.",
+      "text": "Bo opuściłeś lud swój, dom Jakuba, ponieważ napełnili się ze wschodu i wróżbiarzami jak Filistyni, a z synami obcych zawierają układy.",
       "sourceRefs": [
         "orig.ISA.2.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.2.7",
       "number": 7,
-      "text": "I napełniła się jego ziemia srebrem i złotem, i nie ma końca jego skarbom; napełniła się jego ziemia końmi, i nie ma końca jego rydwanom.",
+      "text": "Ziemia jego napełniła się srebrem i złotem, a skarbom jego nie ma końca; ziemia jego napełniła się końmi, a rydwanom jego nie ma końca.",
       "sourceRefs": [
         "orig.ISA.2.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.2.8",
       "number": 8,
-      "text": "I napełniła się jego ziemia bożkami; kłaniają się dziełu swoich rąk, temu, co uczyniły ich palce.",
+      "text": "Ziemia jego napełniła się bożkami; kłaniają się dziełu rąk swoich, temu, co uczyniły palce ich.",
       "sourceRefs": [
         "orig.ISA.2.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.2.9",
       "number": 9,
-      "text": "I pochylił się człowiek i uniżył się mąż — nie przebaczaj im!",
+      "text": "Człowiek się pochylił i mąż się uniżył; nie przebaczaj im.",
       "sourceRefs": [
         "orig.ISA.2.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.2.10",
       "number": 10,
-      "text": "Wejdź w skałę i ukryj się w prochu przed grozą PANA i przed blaskiem Jego majestatu.",
+      "text": "Wejdź w skałę i ukryj się w prochu przed grozą PANA i przed chwałą majestatu Jego.",
       "sourceRefs": [
         "orig.ISA.2.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.2.11",
       "number": 11,
-      "text": "Pycha oczu człowieka będzie poniżona i duma ludzi zgięta, a PAN sam będzie wywyższony w owym dniu.",
+      "text": "Oczy wyniosłości człowieka będą uniżone i pycha mężów się pochyli, a PAN sam będzie wywyższony w dniu owym.",
       "sourceRefs": [
         "orig.ISA.2.11"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.2.12",
       "number": 12,
-      "text": "Bo dzień PANA Zastępów będzie przeciw każdemu pysznemu i wyniosłemu, przeciw każdemu podniesionemu — i będzie poniżony;",
+      "text": "Bo dzień PANA Zastępów przyjdzie przeciw każdemu pysznemu i wyniosłemu i przeciw każdemu podniesionemu — i będzie uniżony;",
       "sourceRefs": [
         "orig.ISA.2.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.2.13",
       "number": 13,
-      "text": "przeciw wszystkim cedrom Libanu, wysokim i wyniosłym, i przeciw wszystkim dębom Baszanu;",
+      "text": "i przeciw wszystkim cedrom Libanu, wyniosłym i podniesionym, i przeciw wszystkim dębom Baszanu;",
       "sourceRefs": [
         "orig.ISA.2.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.2.14",
       "number": 14,
-      "text": "przeciw wszystkim wysokim górom i przeciw wszystkim wyniesionym pagórkom;",
+      "text": "i przeciw wszystkim wyniosłym górom i przeciw wszystkim podniesionym wzgórzom;",
       "sourceRefs": [
         "orig.ISA.2.14"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.2.15",
       "number": 15,
-      "text": "przeciw każdej wysokiej wieży i przeciw każdemu umocnionemu murowi;",
+      "text": "i przeciw każdej wysokiej wieży i przeciw każdemu warownemu murowi;",
       "sourceRefs": [
         "orig.ISA.2.15"
       ]
@@ -154,7 +174,7 @@
     {
       "id": "ISA.2.16",
       "number": 16,
-      "text": "przeciw wszystkim okrętom Tarszisz i przeciw wszystkim pięknym statkom.",
+      "text": "i przeciw wszystkim okrętom Tarszisz i przeciw wszystkim upragnionym wspaniałościom.",
       "sourceRefs": [
         "orig.ISA.2.16"
       ]
@@ -162,7 +182,7 @@
     {
       "id": "ISA.2.17",
       "number": 17,
-      "text": "I pycha człowieka będzie zgięta, a duma ludzi poniżona, a PAN sam będzie wywyższony w owym dniu.",
+      "text": "Wyniosłość człowieka się pochyli i pycha mężów będzie uniżona, a PAN sam będzie wywyższony w dniu owym.",
       "sourceRefs": [
         "orig.ISA.2.17"
       ]
@@ -170,7 +190,7 @@
     {
       "id": "ISA.2.18",
       "number": 18,
-      "text": "A bożki zupełnie znikną.",
+      "text": "A bożki całkowicie przeminą.",
       "sourceRefs": [
         "orig.ISA.2.18"
       ]
@@ -178,7 +198,7 @@
     {
       "id": "ISA.2.19",
       "number": 19,
-      "text": "I wejdą do jaskiń skalnych i do nor ziemnych przed grozą PANA i przed blaskiem Jego majestatu, gdy powstanie, aby wstrząsnąć ziemią.",
+      "text": "Wejdą do jaskiń skalnych i do nor ziemnych przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby wstrząsnąć ziemią.",
       "sourceRefs": [
         "orig.ISA.2.19"
       ]
@@ -186,7 +206,7 @@
     {
       "id": "ISA.2.20",
       "number": 20,
-      "text": "W owym dniu człowiek wyrzuci swoje bożki srebrne i swoje bożki złote, które uczyniono mu do kłaniania się, kretom i nietoperzom,",
+      "text": "W dniu owym człowiek wyrzuci kretom i nietoperzom bożki srebra swego i bożki złota swego, które uczyniono dla niego, aby się im kłaniał,",
       "sourceRefs": [
         "orig.ISA.2.20"
       ]
@@ -194,7 +214,7 @@
     {
       "id": "ISA.2.21",
       "number": 21,
-      "text": "aby wejść w rozpadliny skał i w szczeliny urwisk przed grozą PANA i przed blaskiem Jego majestatu, gdy powstanie, aby wstrząsnąć ziemią.",
+      "text": "aby wejść w rozpadliny skał i w szczeliny urwisk przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby wstrząsnąć ziemią.",
       "sourceRefs": [
         "orig.ISA.2.21"
       ]
@@ -202,7 +222,7 @@
     {
       "id": "ISA.2.22",
       "number": 22,
-      "text": "Przestańcie ufać człowiekowi, w którego nozdrzach jest tchnienie — bo za cóż go uważać?",
+      "text": "Przestańcie polegać na człowieku, w którego nozdrzach jest tchnienie, bo za co go uważać?",
       "sourceRefs": [
         "orig.ISA.2.22"
       ]
@@ -212,126 +232,126 @@
     {
       "id": "orig.ISA.2.1",
       "verseNumber": 1,
-      "text": "הַדָּבָר אֲשֶׁר חָזָה יְשַֽׁעְיָהוּ בֶּן אָמוֹץ עַל יְהוּדָה וִירוּשָׁלִָֽם Lematy (Strong): 1697, 834, 2372, 3470, 1121, 531, 5921, 3063, 3389."
+      "text": "הַדָּבָר֙ אֲשֶׁ֣ר חָזָ֔ה יְשַֽׁעְיָ֖הוּ בֶּן־אָמ֑וֹץ עַל־יְהוּדָ֖ה וִירוּשָׁלִָֽם ׃ Lematy: הַדָּבָר֙ (d/1697); אֲשֶׁ֣ר (834 a); חָזָ֔ה (2372); יְשַֽׁעְיָ֖הוּ (3470 a); בֶּן (1121 a); אָמ֑וֹץ (531); עַל (5921 a); יְהוּדָ֖ה (3063); וִירוּשָׁלִָֽם (c/3389)."
     },
     {
       "id": "orig.ISA.2.2",
       "verseNumber": 2,
-      "text": "וְהָיָה בְּאַחֲרִית הַיָּמִים נָכוֹן יִֽהְיֶה הַר בֵּית יְהוָה בְּרֹאשׁ הֶהָרִים וְנִשָּׂא מִגְּבָעוֹת וְנָהֲרוּ אֵלָיו כָּל הַגּוֹיִֽם Lematy (Strong): 1961, 319, 3117, 3559, 1961, 2022, 1004, 3068, 7218, 2022, 5375, 1389, 5102, 413, 3605, 1471."
+      "text": "וְהָיָ֣ה ׀ בְּאַחֲרִ֣ית הַיָּמִ֗ים נָכ֨וֹן יִֽהְיֶ֜ה הַ֤ר בֵּית־יְהוָה֙ בְּרֹ֣אשׁ הֶהָרִ֔ים וְנִשָּׂ֖א מִגְּבָע֑וֹת וְנָהֲר֥וּ אֵלָ֖יו כָּל־הַגּוֹיִֽם ׃ Lematy: וְהָיָ֣ה (c/1961); בְּאַחֲרִ֣ית (b/319); הַיָּמִ֗ים (d/3117); נָכ֨וֹן (3559 a); יִֽהְיֶ֜ה (1961); הַ֤ר (2022); בֵּית (1004 b); יְהוָה֙ (3068); בְּרֹ֣אשׁ (b/7218 a); הֶהָרִ֔ים (d/2022); וְנִשָּׂ֖א (c/5375); מִגְּבָע֑וֹת (m/1389); וְנָהֲר֥וּ (c/5102 a); אֵלָ֖יו (413); כָּל (3605); הַגּוֹיִֽם (d/1471 a)."
     },
     {
       "id": "orig.ISA.2.3",
       "verseNumber": 3,
-      "text": "וְֽהָלְכוּ עַמִּים רַבִּים וְאָמְרוּ לְכוּ וְנַעֲלֶה אֶל הַר יְהוָה אֶל בֵּית אֱלֹהֵי יַעֲקֹב וְיֹרֵנוּ מִדְּרָכָיו וְנֵלְכָה בְּאֹרְחֹתָיו כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר יְהוָה מִירוּשָׁלִָֽם Lematy (Strong): 1980, 5971, 7227, 559, 3212, 5927, 413, 2022, 3068, 413, 1004, 430, 3290, 3384, 1870, 3212, 734, 3588, 6726, 3318, 8451, 1697, 3068, 3389."
+      "text": "וְֽהָלְכ֞וּ עַמִּ֣ים רַבִּ֗ים וְאָמְרוּ֙ לְכ֣וּ ׀ וְנַעֲלֶ֣ה אֶל־הַר־יְהוָ֗ה אֶל־בֵּית֙ אֱלֹהֵ֣י יַעֲקֹ֔ב וְיֹרֵ֨נוּ֙ מִדְּרָכָ֔יו וְנֵלְכָ֖ה בְּאֹרְחֹתָ֑יו כִּ֤י מִצִּיּוֹן֙ תֵּצֵ֣א תוֹרָ֔ה וּדְבַר־יְהוָ֖ה מִירוּשָׁלִָֽם ׃ Lematy: וְֽהָלְכ֞וּ (c/1980); עַמִּ֣ים (5971 a); רַבִּ֗ים (7227 a); וְאָמְרוּ֙ (c/559); לְכ֣וּ (3212); וְנַעֲלֶ֣ה (c/5927); אֶל (413); הַר (2022); יְהוָ֗ה (3068); אֶל (413); בֵּית֙ (1004 b); אֱלֹהֵ֣י (430); יַעֲקֹ֔ב (3290); וְיֹרֵ֨נוּ֙ (c/3384 b); מִדְּרָכָ֔יו (m/1870); וְנֵלְכָ֖ה (c/3212); בְּאֹרְחֹתָ֑יו (b/734); כִּ֤י (3588 a); מִצִּיּוֹן֙ (m/6726); תֵּצֵ֣א (3318); תוֹרָ֔ה (8451); וּדְבַר (c/1697); יְהוָ֖ה (3068); מִירוּשָׁלִָֽם (m/3389)."
     },
     {
       "id": "orig.ISA.2.4",
       "verseNumber": 4,
-      "text": "וְשָׁפַט בֵּין הַגּוֹיִם וְהוֹכִיחַ לְעַמִּים רַבִּים וְכִתְּתוּ חַרְבוֹתָם לְאִתִּים וַחֲנִיתֽוֹתֵיהֶם לְמַזְמֵרוֹת לֹא יִשָּׂא גוֹי אֶל גּוֹי חֶרֶב וְלֹא יִלְמְדוּ עוֹד מִלְחָמָֽה Lematy (Strong): 8199, 996, 1471, 3198, 5971, 7227, 3807, 2719, 855, 2595, 4211, 3808, 5375, 1471, 413, 1471, 2719, 3808, 3925, 5750, 4421."
+      "text": "וְשָׁפַט֙ בֵּ֣ין הַגּוֹיִ֔ם וְהוֹכִ֖יחַ לְעַמִּ֣ים רַבִּ֑ים וְכִתְּת֨וּ חַרְבוֹתָ֜ם לְאִתִּ֗ים וַחֲנִיתֽוֹתֵיהֶם֙ לְמַזְמֵר֔וֹת לֹא־יִשָּׂ֨א ג֤וֹי אֶל־גּוֹי֙ חֶ֔רֶב וְלֹא־יִלְמְד֥וּ ע֖וֹד מִלְחָמָֽה ׃ פ Lematy: וְשָׁפַט֙ (c/8199); בֵּ֣ין (996); הַגּוֹיִ֔ם (d/1471 a); וְהוֹכִ֖יחַ (c/3198); לְעַמִּ֣ים (l/5971 a); רַבִּ֑ים (7227 a); וְכִתְּת֨וּ (c/3807); חַרְבוֹתָ֜ם (2719); לְאִתִּ֗ים (l/855); וַחֲנִיתֽוֹתֵיהֶם֙ (c/2595); לְמַזְמֵר֔וֹת (l/4211); לֹא (3808); יִשָּׂ֨א (5375); ג֤וֹי (1471 a); אֶל (413); גּוֹי֙ (1471 a); חֶ֔רֶב (2719); וְלֹא (c/3808); יִלְמְד֥וּ (3925); ע֖וֹד (5750); מִלְחָמָֽה (4421)."
     },
     {
       "id": "orig.ISA.2.5",
       "verseNumber": 5,
-      "text": "בֵּית יַעֲקֹב לְכוּ וְנֵלְכָה בְּאוֹר יְהוָֽה Lematy (Strong): 1004, 3290, 3212, 3212, 216, 3068."
+      "text": "בֵּ֖ית יַעֲקֹ֑ב לְכ֥וּ וְנֵלְכָ֖ה בְּא֥וֹר יְהוָֽה ׃ Lematy: בֵּ֖ית (1004 b); יַעֲקֹ֑ב (3290); לְכ֥וּ (3212); וְנֵלְכָ֖ה (c/3212); בְּא֥וֹר (b/216); יְהוָֽה (3068)."
     },
     {
       "id": "orig.ISA.2.6",
       "verseNumber": 6,
-      "text": "כִּי נָטַשְׁתָּה עַמְּךָ בֵּית יַעֲקֹב כִּי מָלְאוּ מִקֶּדֶם וְעֹֽנְנִים כַּפְּלִשְׁתִּים וּבְיַלְדֵי נָכְרִים יַשְׂפִּֽיקוּ Lematy (Strong): 3588, 5203, 5971, 1004, 3290, 3588, 4390, 6924, 6049, 6430, 3206, 5237, 5606."
+      "text": "כִּ֣י נָטַ֗שְׁתָּה עַמְּךָ֙ בֵּ֣ית יַעֲקֹ֔ב כִּ֤י מָלְאוּ֙ מִקֶּ֔דֶם וְעֹֽנְנִ֖ים כַּפְּלִשְׁתִּ֑ים וּבְיַלְדֵ֥י נָכְרִ֖ים יַשְׂפִּֽיקוּ ׃ Lematy: כִּ֣י (3588 a); נָטַ֗שְׁתָּה (5203); עַמְּךָ֙ (5971 a); בֵּ֣ית (1004 b); יַעֲקֹ֔ב (3290); כִּ֤י (3588 a); מָלְאוּ֙ (4390); מִקֶּ֔דֶם (m/6924 a); וְעֹֽנְנִ֖ים (c/6049 b); כַּפְּלִשְׁתִּ֑ים (k/6430); וּבְיַלְדֵ֥י (c/b/3206); נָכְרִ֖ים (5237); יַשְׂפִּֽיקוּ (5606 a)."
     },
     {
       "id": "orig.ISA.2.7",
       "verseNumber": 7,
-      "text": "וַתִּמָּלֵא אַרְצוֹ כֶּסֶף וְזָהָב וְאֵין קֵצֶה לְאֹצְרֹתָיו וַתִּמָּלֵא אַרְצוֹ סוּסִים וְאֵין קֵצֶה לְמַרְכְּבֹתָֽיו Lematy (Strong): 4390, 776, 3701, 2091, 369, 7097, 214, 4390, 776, 5483, 369, 7097, 4818."
+      "text": "וַתִּמָּלֵ֤א אַרְצוֹ֙ כֶּ֣סֶף וְזָהָ֔ב וְאֵ֥ין קֵ֖צֶה לְאֹצְרֹתָ֑יו וַתִּמָּלֵ֤א אַרְצוֹ֙ סוּסִ֔ים וְאֵ֥ין קֵ֖צֶה לְמַרְכְּבֹתָֽיו ׃ Lematy: וַתִּמָּלֵ֤א (c/4390); אַרְצוֹ֙ (776); כֶּ֣סֶף (3701); וְזָהָ֔ב (c/2091); וְאֵ֥ין (c/369); קֵ֖צֶה (7097 b); לְאֹצְרֹתָ֑יו (l/214); וַתִּמָּלֵ֤א (c/4390); אַרְצוֹ֙ (776); סוּסִ֔ים (5483 b); וְאֵ֥ין (c/369); קֵ֖צֶה (7097 b); לְמַרְכְּבֹתָֽיו (l/4818)."
     },
     {
       "id": "orig.ISA.2.8",
       "verseNumber": 8,
-      "text": "וַתִּמָּלֵא אַרְצוֹ אֱלִילִים לְמַעֲשֵׂה יָדָיו יִֽשְׁתַּחֲווּ לַאֲשֶׁר עָשׂוּ אֶצְבְּעֹתָֽיו Lematy (Strong): 4390, 776, 457, 4639, 3027, 7812, 834, 6213, 676."
+      "text": "וַתִּמָּלֵ֥א אַרְצ֖וֹ אֱלִילִ֑ים לְמַעֲשֵׂ֤ה יָדָיו֙ יִֽשְׁתַּחֲו֔וּ לַאֲשֶׁ֥ר עָשׂ֖וּ אֶצְבְּעֹתָֽיו ׃ Lematy: וַתִּמָּלֵ֥א (c/4390); אַרְצ֖וֹ (776); אֱלִילִ֑ים (457); לְמַעֲשֵׂ֤ה (l/4639); יָדָיו֙ (3027); יִֽשְׁתַּחֲו֔וּ (7812); לַאֲשֶׁ֥ר (l/834 a); עָשׂ֖וּ (6213 a); אֶצְבְּעֹתָֽיו (676)."
     },
     {
       "id": "orig.ISA.2.9",
       "verseNumber": 9,
-      "text": "וַיִּשַּׁח אָדָם וַיִּשְׁפַּל אִישׁ וְאַל תִּשָּׂא לָהֶֽם Lematy (Strong): 7817, 120, 8213, 376, 408, 5375."
+      "text": "וַיִּשַּׁ֥ח אָדָ֖ם וַיִּשְׁפַּל־אִ֑ישׁ וְאַל־תִּשָּׂ֖א לָהֶֽם ׃ Lematy: וַיִּשַּׁ֥ח (c/7817); אָדָ֖ם (120); וַיִּשְׁפַּל (c/8213); אִ֑ישׁ (376); וְאַל (c/408); תִּשָּׂ֖א (5375); לָהֶֽם (l)."
     },
     {
       "id": "orig.ISA.2.10",
       "verseNumber": 10,
-      "text": "בּוֹא בַצּוּר וְהִטָּמֵן בֶּֽעָפָר מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאֹנֽוֹ Lematy (Strong): 935, 6697, 2934, 6083, 6440, 6343, 3068, 1926, 1347."
+      "text": "בּ֣וֹא בַצּ֔וּר וְהִטָּמֵ֖ן בֶּֽעָפָ֑ר מִפְּנֵי֙ פַּ֣חַד יְהוָ֔ה וּמֵהֲדַ֖ר גְּאֹנֽוֹ ׃ Lematy: בּ֣וֹא (935); בַצּ֔וּר (b/6697); וְהִטָּמֵ֖ן (c/2934); בֶּֽעָפָ֑ר (b/6083); מִפְּנֵי֙ (m/6440); פַּ֣חַד (6343); יְהוָ֔ה (3068); וּמֵהֲדַ֖ר (c/m/1926); גְּאֹנֽוֹ (1347)."
     },
     {
       "id": "orig.ISA.2.11",
       "verseNumber": 11,
-      "text": "עֵינֵי גַּבְהוּת אָדָם שָׁפֵל וְשַׁח רוּם אֲנָשִׁים וְנִשְׂגַּב יְהוָה לְבַדּוֹ בַּיּוֹם הַהֽוּא Lematy (Strong): 5869, 1365, 120, 8213, 7817, 7312, 376, 7682, 3068, 905, 3117, 1931."
+      "text": "עֵינֵ֞י גַּבְה֤וּת אָדָם֙ שָׁפֵ֔ל וְשַׁ֖ח ר֣וּם אֲנָשִׁ֑ים וְנִשְׂגַּ֧ב יְהוָ֛ה לְבַדּ֖וֹ בַּיּ֥וֹם הַהֽוּא ׃ ס Lematy: עֵינֵ֞י (5869 a); גַּבְה֤וּת (1365); אָדָם֙ (120); שָׁפֵ֔ל (8213); וְשַׁ֖ח (c/7817); ר֣וּם (7312); אֲנָשִׁ֑ים (376); וְנִשְׂגַּ֧ב (c/7682); יְהוָ֛ה (3068); לְבַדּ֖וֹ (l/905); בַּיּ֥וֹם (b/3117); הַהֽוּא (d/1931)."
     },
     {
       "id": "orig.ISA.2.12",
       "verseNumber": 12,
-      "text": "כִּי יוֹם לַיהוָה צְבָאוֹת עַל כָּל גֵּאֶה וָרָם וְעַל כָּל נִשָּׂא וְשָׁפֵֽל Lematy (Strong): 3588, 3117, 3068, 6635, 5921, 3605, 1343, 7311, 5921, 3605, 5375, 8213."
+      "text": "כִּ֣י י֞וֹם לַיהוָ֧ה צְבָא֛וֹת עַ֥ל כָּל־גֵּאֶ֖ה וָרָ֑ם וְעַ֖ל כָּל־נִשָּׂ֥א וְשָׁפֵֽל ׃ Lematy: כִּ֣י (3588 a); י֞וֹם (3117); לַיהוָ֧ה (l/3068); צְבָא֛וֹת (6635 b); עַ֥ל (5921 a); כָּל (3605); גֵּאֶ֖ה (1343); וָרָ֑ם (c/7311 a); וְעַ֖ל (c/5921 a); כָּל (3605); נִשָּׂ֥א (5375); וְשָׁפֵֽל (c/8213)."
     },
     {
       "id": "orig.ISA.2.13",
       "verseNumber": 13,
-      "text": "וְעַל כָּל אַרְזֵי הַלְּבָנוֹן הָרָמִים וְהַנִּשָּׂאִים וְעַל כָּל אַלּוֹנֵי הַבָּשָֽׁן Lematy (Strong): 5921, 3605, 730, 3844, 7311, 5375, 5921, 3605, 437, 1316."
+      "text": "וְעַל֙ כָּל־אַרְזֵ֣י הַלְּבָנ֔וֹן הָרָמִ֖ים וְהַנִּשָּׂאִ֑ים וְעַ֖ל כָּל־אַלּוֹנֵ֥י הַבָּשָֽׁן ׃ Lematy: וְעַל֙ (c/5921 a); כָּל (3605); אַרְזֵ֣י (730); הַלְּבָנ֔וֹן (d/3844); הָרָמִ֖ים (d/7311 a); וְהַנִּשָּׂאִ֑ים (c/d/5375); וְעַ֖ל (c/5921 a); כָּל (3605); אַלּוֹנֵ֥י (437); הַבָּשָֽׁן (d/1316)."
     },
     {
       "id": "orig.ISA.2.14",
       "verseNumber": 14,
-      "text": "וְעַל כָּל הֶהָרִים הָרָמִים וְעַל כָּל הַגְּבָעוֹת הַנִּשָּׂאֽוֹת Lematy (Strong): 5921, 3605, 2022, 7311, 5921, 3605, 1389, 5375."
+      "text": "וְעַ֖ל כָּל־הֶהָרִ֣ים הָרָמִ֑ים וְעַ֖ל כָּל־הַגְּבָע֥וֹת הַנִּשָּׂאֽוֹת ׃ Lematy: וְעַ֖ל (c/5921 a); כָּל (3605); הֶהָרִ֣ים (d/2022); הָרָמִ֑ים (d/7311 a); וְעַ֖ל (c/5921 a); כָּל (3605); הַגְּבָע֥וֹת (d/1389); הַנִּשָּׂאֽוֹת (d/5375)."
     },
     {
       "id": "orig.ISA.2.15",
       "verseNumber": 15,
-      "text": "וְעַל כָּל מִגְדָּל גָּבֹהַ וְעַל כָּל חוֹמָה בְצוּרָֽה Lematy (Strong): 5921, 3605, 4026, 1364, 5921, 3605, 2346, 1219."
+      "text": "וְעַ֖ל כָּל־מִגְדָּ֣ל גָּבֹ֑הַ וְעַ֖ל כָּל־חוֹמָ֥ה בְצוּרָֽה ׃ Lematy: וְעַ֖ל (c/5921 a); כָּל (3605); מִגְדָּ֣ל (4026); גָּבֹ֑הַ (1364); וְעַ֖ל (c/5921 a); כָּל (3605); חוֹמָ֥ה (2346); בְצוּרָֽה (1219)."
     },
     {
       "id": "orig.ISA.2.16",
       "verseNumber": 16,
-      "text": "וְעַל כָּל אֳנִיּוֹת תַּרְשִׁישׁ וְעַל כָּל שְׂכִיּוֹת הַחֶמְדָּֽה Lematy (Strong): 5921, 3605, 591, 8659, 5921, 3605, 7914, 2532."
+      "text": "וְעַ֖ל כָּל־אֳנִיּ֣וֹת תַּרְשִׁ֑ישׁ וְעַ֖ל כָּל־שְׂכִיּ֥וֹת הַחֶמְדָּֽה ׃ Lematy: וְעַ֖ל (c/5921 a); כָּל (3605); אֳנִיּ֣וֹת (591); תַּרְשִׁ֑ישׁ (8659); וְעַ֖ל (c/5921 a); כָּל (3605); שְׂכִיּ֥וֹת (7914); הַחֶמְדָּֽה (d/2532 a)."
     },
     {
       "id": "orig.ISA.2.17",
       "verseNumber": 17,
-      "text": "וְשַׁח גַּבְהוּת הָאָדָם וְשָׁפֵל רוּם אֲנָשִׁים וְנִשְׂגַּב יְהוָה לְבַדּוֹ בַּיּוֹם הַהֽוּא Lematy (Strong): 7817, 1365, 120, 8213, 7312, 376, 7682, 3068, 905, 3117, 1931."
+      "text": "וְשַׁח֙ גַּבְה֣וּת הָאָדָ֔ם וְשָׁפֵ֖ל ר֣וּם אֲנָשִׁ֑ים וְנִשְׂגַּ֧ב יְהוָ֛ה לְבַדּ֖וֹ בַּיּ֥וֹם הַהֽוּא ׃ Lematy: וְשַׁח֙ (c/7817); גַּבְה֣וּת (1365); הָאָדָ֔ם (d/120); וְשָׁפֵ֖ל (c/8213); ר֣וּם (7312); אֲנָשִׁ֑ים (376); וְנִשְׂגַּ֧ב (c/7682); יְהוָ֛ה (3068); לְבַדּ֖וֹ (l/905); בַּיּ֥וֹם (b/3117); הַהֽוּא (d/1931)."
     },
     {
       "id": "orig.ISA.2.18",
       "verseNumber": 18,
-      "text": "וְהָאֱלִילִים כָּלִיל יַחֲלֹֽף Lematy (Strong): 457, 3632, 2498."
+      "text": "וְהָאֱלִילִ֖ים כָּלִ֥יל יַחֲלֹֽף ׃ Lematy: וְהָאֱלִילִ֖ים (c/d/457); כָּלִ֥יל (3632); יַחֲלֹֽף (2498)."
     },
     {
       "id": "orig.ISA.2.19",
       "verseNumber": 19,
-      "text": "וּבָאוּ בִּמְעָרוֹת צֻרִים וּבִמְחִלּוֹת עָפָר מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאוֹנוֹ בְּקוּמוֹ לַעֲרֹץ הָאָֽרֶץ Lematy (Strong): 935, 4631, 6697, 4247, 6083, 6440, 6343, 3068, 1926, 1347, 6965, 6206, 776."
+      "text": "וּבָ֨אוּ֙ בִּמְעָר֣וֹת צֻרִ֔ים וּבִמְחִלּ֖וֹת עָפָ֑ר מִפְּנֵ֞י פַּ֤חַד יְהוָה֙ וּמֵהֲדַ֣ר גְּאוֹנ֔וֹ בְּקוּמ֖וֹ לַעֲרֹ֥ץ הָאָֽרֶץ ׃ Lematy: וּבָ֨אוּ֙ (c/935); בִּמְעָר֣וֹת (b/4631); צֻרִ֔ים (6697); וּבִמְחִלּ֖וֹת (c/b/4247); עָפָ֑ר (6083); מִפְּנֵ֞י (m/6440); פַּ֤חַד (6343); יְהוָה֙ (3068); וּמֵהֲדַ֣ר (c/m/1926); גְּאוֹנ֔וֹ (1347); בְּקוּמ֖וֹ (b/6965 b); לַעֲרֹ֥ץ (l/6206); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.2.20",
       "verseNumber": 20,
-      "text": "בַּיּוֹם הַהוּא יַשְׁלִיךְ הָאָדָם אֵת אֱלִילֵי כַסְפּוֹ וְאֵת אֱלִילֵי זְהָבוֹ אֲשֶׁר עָֽשׂוּ לוֹ לְהִֽשְׁתַּחֲוֺת לַחְפֹּר פֵּרוֹת וְלָעֲטַלֵּפִֽים Lematy (Strong): 3117, 1931, 7993, 120, 853, 457, 3701, 853, 457, 2091, 834, 6213, 7812, 2661, 6512, 5847."
+      "text": "בַּיּ֤וֹם הַהוּא֙ יַשְׁלִ֣יךְ הָאָדָ֔ם אֵ֚ת אֱלִילֵ֣י כַסְפּ֔וֹ וְאֵ֖ת אֱלִילֵ֣י זְהָב֑וֹ אֲשֶׁ֤ר עָֽשׂוּ־לוֹ֙ לְהִֽשְׁתַּחֲוֺ֔ת לַחְפֹּ֥ר פֵּר֖וֹת וְלָעֲטַלֵּפִֽים ׃ Lematy: בַּיּ֤וֹם (b/3117); הַהוּא֙ (d/1931); יַשְׁלִ֣יךְ (7993); הָאָדָ֔ם (d/120); אֵ֚ת (853); אֱלִילֵ֣י (457); כַסְפּ֔וֹ (3701); וְאֵ֖ת (c/853); אֱלִילֵ֣י (457); זְהָב֑וֹ (2091); אֲשֶׁ֤ר (834 a); עָֽשׂוּ (6213 a); לוֹ֙ (l); לְהִֽשְׁתַּחֲוֺ֔ת (l/7812); לַחְפֹּ֥ר (l/2661); פֵּר֖וֹת (6512); וְלָעֲטַלֵּפִֽים (c/l/5847)."
     },
     {
       "id": "orig.ISA.2.21",
       "verseNumber": 21,
-      "text": "לָבוֹא בְּנִקְרוֹת הַצֻּרִים וּבִסְעִפֵי הַסְּלָעִים מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאוֹנוֹ בְּקוּמוֹ לַעֲרֹץ הָאָֽרֶץ Lematy (Strong): 935, 5366, 6697, 5585, 5553, 6440, 6343, 3068, 1926, 1347, 6965, 6206, 776."
+      "text": "לָבוֹא֙ בְּנִקְר֣וֹת הַצֻּרִ֔ים וּבִסְעִפֵ֖י הַסְּלָעִ֑ים מִפְּנֵ֞י פַּ֤חַד יְהוָה֙ וּמֵהֲדַ֣ר גְּאוֹנ֔וֹ בְּקוּמ֖וֹ לַעֲרֹ֥ץ הָאָֽרֶץ ׃ Lematy: לָבוֹא֙ (l/935); בְּנִקְר֣וֹת (b/5366); הַצֻּרִ֔ים (d/6697); וּבִסְעִפֵ֖י (c/b/5585); הַסְּלָעִ֑ים (d/5553); מִפְּנֵ֞י (m/6440); פַּ֤חַד (6343); יְהוָה֙ (3068); וּמֵהֲדַ֣ר (c/m/1926); גְּאוֹנ֔וֹ (1347); בְּקוּמ֖וֹ (b/6965 b); לַעֲרֹ֥ץ (l/6206); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.2.22",
       "verseNumber": 22,
-      "text": "חִדְלוּ לָכֶם מִן הָאָדָם אֲשֶׁר נְשָׁמָה בְּאַפּוֹ כִּֽי בַמֶּה נֶחְשָׁב הֽוּא Lematy (Strong): 2308, 4480, 120, 834, 5397, 639, 3588, 4100, 2803, 1931."
+      "text": "חִדְל֤וּ לָכֶם֙ מִן־הָ֣אָדָ֔ם אֲשֶׁ֥ר נְשָׁמָ֖ה בְּאַפּ֑וֹ כִּֽי־בַמֶּ֥ה נֶחְשָׁ֖ב הֽוּא ׃ פ Lematy: חִדְל֤וּ (2308); לָכֶם֙ (l); מִן (4480 a); הָ֣אָדָ֔ם (d/120); אֲשֶׁ֥ר (834 a); נְשָׁמָ֖ה (5397); בְּאַפּ֑וֹ (b/639); כִּֽי (3588 a); בַמֶּ֥ה (b/4100); נֶחְשָׁ֖ב (2803); הֽוּא (1931)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.2.1",
+      "id": "study.ISA.2",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: wizja dni ostatnich zestawiona z teraźniejszością pychy; najpierw narody płyną na górę PANA, potem dzień PANA poniża wszystko wyniosłe. Łuk rozdziału: góra domu PANA → narody uczą się dróg → miecze na lemiesze → chodźmy w świetle PANA → lud pełen wróżb, srebra, koni i bożków → ukryj się w prochu → dzień PANA przeciw pysze, cedrom, wieżom i okrętom → bożki wyrzucone kretom i nietoperzom → nie ufaj człowiekowi. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. „PAN sam będzie wywyższony w owym dniu” — refren powtarza się dwukrotnie i jest osią rozdziału: pokój narodów i sąd nad pychą mają ten sam fundament. Nauka z Syjonu: תּוֹרָה oddane jako „nauka”, nie zawężone do samego prawa; narody przychodzą się uczyć dróg PANA. Człowiek z tchnieniem w nozdrzach — ostatnie słowo rozdziału przeciw ufaniu człowiekowi po wizji ufania PANU. Karty decyzji תּוֹרָה (werset trzeci). A) „nauka” (rekomenduję; obejmuje nauczanie dróg PANA dla narodów) czy B) „prawo” (węższe, kojarzone głównie z przepisami)? Status: YELLOW. וְאַל־תִּשָּׂא לָהֶם (werset dziewiąty). A) „nie przebaczaj im!” (rekomenduję; dosłownie „nie podnoś im”, idiom przebaczenia, jako wołanie proroka) czy B) „nie wywyższaj ich” (dosłowniej wobec czasownika, słabiej wobec idiomu)? Status: YELLOW. שְׂכִיּוֹת הַחֶמְדָּה (werset szesnasty). A) „piękne statki” (rekomenduję; znaczenie słowa rzadkie, kontekst okrętów Tarszisz) czy B) „przedmioty pożądania” (dosłownie „widoki/pragnienia”, mniej jasne w obrazie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: nagłówek słowa Izajasza o Judzie i Jerozolimie, góra domu PANA na szczycie gór, narody płynące do niej, ludy wstępujące po naukę, sąd i przekucie mieczy na lemiesze, wezwanie domu Jakuba do światła PANA, opuszczenie ludu pełnego wschodu i wróżbiarzy, ziemia pełna srebra, złota, koni, rydwanów i bożków, człowiek pochylony, ukrycie w skale przed grozą PANA, uniżenie wyniosłości i wywyższenie PANA samego, dzień PANA Zastępów przeciw pysze, cedrom, dębom, górom, wieżom, murom i okrętom, przeminięcie bożków, jaskinie i nory, bożki wyrzucone kretom i nietoperzom, rozpadliny skał oraz przestroga przed poleganiem na człowieku.\n- הדבר אשר חזה ישעיהו בן־אמוץ על־יהודה וירושלם ׃ (werset pierwszy) oddano „Słowo, które widział Izajasz, syn Amosa, o Judzie i Jerozolimie.” — חָזָה znaczy „widział, ujrzał w widzeniu”; nagłówek wiąże słowo z Izajaszem, synem Amosa, i kieruje je do Judy i Jerozolimy.\n- והיה ׀ באחרית הימים נכון יהיה הר בית־יהוה בראש ההרים ונשא מגבעות ונהרו אליו כל־הגוים ׃ (werset drugi) oddano „I będzie w końcu dni: góra domu PANA będzie utwierdzona na szczycie gór i wyniesiona ponad wzgórza, a wszystkie narody popłyną do niej.” — בְּאַחֲרִית הַיָּמִים oddano „w końcu dni”; נָכוֹן to „utwierdzona, mocno stojąca”, a וְנָהֲרוּ — „popłyną” jak rzeka.\n- והלכו עמים רבים ואמרו לכו ׀ ונעלה אל־הר־יהוה אל־בית אלהי יעקב וירנו מדרכיו ונלכה בארחתיו כי מציון תצא תורה ודבר־יהוה מירושלם ׃ (werset trzeci) oddano „Pójdzie wiele ludów i powiedzą: „Chodźcie, wstąpmy na górę PANA, do domu Boga Jakuba; On nauczy nas dróg swoich, a my będziemy chodzić ścieżkami Jego”. Bo z Syjonu wyjdzie nauka, a słowo PANA z Jerozolimy.” — Mowy ludów w liczbie mnogiej; תּוֹרָה oddano „nauka” — osobna karta; יֹרֵנוּ to hifil od ירה, „nauczy nas”.\n- ושפט בין הגוים והוכיח לעמים רבים וכתתו חרבותם לאתים וחניתותיהם למזמרות לא־ישא גוי אל־גוי חרב ולא־ילמדו עוד מלחמה ׃ פ (werset czwarty) oddano „On będzie sądził między narodami i rozstrzygał dla wielu ludów; przekują miecze swoje na lemiesze, a włócznie swoje na sierpy; naród nie podniesie miecza przeciw narodowi i nie będą się już uczyć wojny.” — וְהוֹכִיחַ znaczy „rozstrzygnie, rozsądzi” (także „napomni”); אִתִּים to lemiesze, מַזְמֵרוֹת — sierpy, noże do przycinania winorośli.\n- בית יעקב לכו ונלכה באור יהוה ׃ (werset piąty) oddano „Domu Jakuba, chodźcie, chodźmy w świetle PANA.” — Wezwanie do domu Jakuba zamyka perykopę pokoju; rozkaznik לְכוּ i kohortatyw וְנֵלְכָה.\n- כי נטשתה עמך בית יעקב כי מלאו מקדם ועננים כפלשתים ובילדי נכרים ישפיקו ׃ (werset szósty) oddano „Bo opuściłeś lud swój, dom Jakuba, ponieważ napełnili się ze wschodu i wróżbiarzami jak Filistyni, a z synami obcych zawierają układy.” — Trudny werset: מָלְאוּ מִקֶּדֶם „napełnili się ze wschodu”, וְעֹנְנִים „i wróżbiarzami”, יַשְׂפִּיקוּ — osobne karty.\n- ותמלא ארצו כסף וזהב ואין קצה לאצרתיו ותמלא ארצו סוסים ואין קצה למרכבתיו ׃ (werset siódmy) oddano „Ziemia jego napełniła się srebrem i złotem, a skarbom jego nie ma końca; ziemia jego napełniła się końmi, a rydwanom jego nie ma końca.” — Powtórzenie וַתִּמָּלֵא אַרְצוֹ „ziemia jego napełniła się”; אֵין קֵצֶה „nie ma końca”; zaimek „jego” odnosi się do ludu, domu Jakuba.\n- ותמלא ארצו אלילים למעשה ידיו ישתחוו לאשר עשו אצבעתיו ׃ (werset ósmy) oddano „Ziemia jego napełniła się bożkami; kłaniają się dziełu rąk swoich, temu, co uczyniły palce ich.” — אֱלִילִים to „bożki, marności”; יִשְׁתַּחֲווּ — „kłaniają się, oddają pokłon” dziełu własnych rąk i palców.\n- וישח אדם וישפל־איש ואל־תשא להם ׃ (werset dziewiąty) oddano „Człowiek się pochylił i mąż się uniżył; nie przebaczaj im.” — וַיִּשַּׁח i וַיִּשְׁפַּל — pochylenie i uniżenie człowieka; אַל־תִּשָּׂא לָהֶם dosłownie „nie podnoś im”, w sensie „nie przebaczaj im” — osobna karta.\n- בוא בצור והטמן בעפר מפני פחד יהוה ומהדר גאנו ׃ (werset dziesiąty) oddano „Wejdź w skałę i ukryj się w prochu przed grozą PANA i przed chwałą majestatu Jego.” — Rozkazniki w liczbie pojedynczej: בּוֹא „wejdź”, וְהִטָּמֵן „ukryj się”; מִפְּנֵי פַּחַד יְהוָה „przed grozą PANA”.\n- עיני גבהות אדם שפל ושח רום אנשים ונשגב יהוה לבדו ביום ההוא ׃ ס (werset jedenasty) oddano „Oczy wyniosłości człowieka będą uniżone i pycha mężów się pochyli, a PAN sam będzie wywyższony w dniu owym.” — עֵינֵי גַבְהוּת אָדָם „oczy wyniosłości człowieka”; וְנִשְׂגַּב יְהוָה לְבַדּוֹ „PAN sam będzie wywyższony”; po wersecie znak setuma.\n- כי יום ליהוה צבאות על כל־גאה ורם ועל כל־נשא ושפל ׃ (werset dwunasty) oddano „Bo dzień PANA Zastępów przyjdzie przeciw każdemu pysznemu i wyniosłemu i przeciw każdemu podniesionemu — i będzie uniżony;” — יוֹם לַיהוָה צְבָאוֹת „dzień PANA Zastępów”; szereg określeń wyniosłości: גֵּאֶה, רָם, נִשָּׂא; czasownik „przyjdzie” dopowiedziany z kontekstu dnia.\n- ועל כל־ארזי הלבנון הרמים והנשאים ועל כל־אלוני הבשן ׃ (werset trzynasty) oddano „i przeciw wszystkim cedrom Libanu, wyniosłym i podniesionym, i przeciw wszystkim dębom Baszanu;” — Cedry Libanu i dęby Baszanu jako obrazy wyniosłości; przymiotniki הָרָמִים וְהַנִּשָּׂאִים przy cedrach.\n- ועל כל־ההרים הרמים ועל כל־הגבעות הנשאות ׃ (werset czternasty) oddano „i przeciw wszystkim wyniosłym górom i przeciw wszystkim podniesionym wzgórzom;” — Góry wyniosłe i wzgórza podniesione; szereg „i przeciw…” ciągnie się z wersetu dwunastego.\n- ועל כל־מגדל גבה ועל כל־חומה בצורה ׃ (werset piętnasty) oddano „i przeciw każdej wysokiej wieży i przeciw każdemu warownemu murowi;” — מִגְדָּל גָּבֹהַּ „wysoka wieża”, חוֹמָה בְצוּרָה „warowny mur”; nota pliku źródłowego odnotowuje wierność formie kodeksu leningradzkiego, bez wariantu ketiw/qere.\n- ועל כל־אניות תרשיש ועל כל־שכיות החמדה ׃ (werset szesnasty) oddano „i przeciw wszystkim okrętom Tarszisz i przeciw wszystkim upragnionym wspaniałościom.” — אֳנִיּוֹת תַּרְשִׁישׁ „okręty Tarszisz”; שְׂכִיּוֹת הַחֶמְדָּה trudne — osobna karta.\n- ושח גבהות האדם ושפל רום אנשים ונשגב יהוה לבדו ביום ההוא ׃ (werset siedemnasty) oddano „Wyniosłość człowieka się pochyli i pycha mężów będzie uniżona, a PAN sam będzie wywyższony w dniu owym.” — Powtórzenie myśli wersetu jedenastego z zamianą kolejności: najpierw wyniosłość człowieka, potem pycha mężów.\n- והאלילים כליל יחלף ׃ (werset osiemnasty) oddano „A bożki całkowicie przeminą.” — וְהָאֱלִילִים כָּלִיל יַחֲלֹף — bożki przeminą całkowicie; czasownik w liczbie pojedynczej przy podmiocie mnogim.\n- ובאו במערות צרים ובמחלות עפר מפני פחד יהוה ומהדר גאונו בקומו לערץ הארץ ׃ (werset dziewiętnasty) oddano „Wejdą do jaskiń skalnych i do nor ziemnych przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby wstrząsnąć ziemią.” — מְעָרוֹת צֻרִים „jaskinie skalne”, מְחִלּוֹת עָפָר „nory ziemne”; לַעֲרֹץ הָאָרֶץ „aby wstrząsnąć ziemią, przerazić ziemię”.\n- ביום ההוא ישליך האדם את אלילי כספו ואת אלילי זהבו אשר עשו־לו להשתחות לחפר פרות ולעטלפים ׃ (werset dwudziesty) oddano „W dniu owym człowiek wyrzuci kretom i nietoperzom bożki srebra swego i bożki złota swego, które uczyniono dla niego, aby się im kłaniał,” — יַשְׁלִיךְ „wyrzuci”; לַחְפֹּר פֵּרוֹת trudne, oddano „kretom” — osobna karta; וְלָעֲטַלֵּפִים „i nietoperzom”.\n- לבוא בנקרות הצרים ובסעפי הסלעים מפני פחד יהוה ומהדר גאונו בקומו לערץ הארץ ׃ (werset dwudziesty pierwszy) oddano „aby wejść w rozpadliny skał i w szczeliny urwisk przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby wstrząsnąć ziemią.” — נִקְרוֹת הַצֻּרִים „rozpadliny skał”, סְעִפֵי הַסְּלָעִים „szczeliny urwisk”; powtórzenie refrenu grozy z wersetu dziewiętnastego.\n- חדלו לכם מן־האדם אשר נשמה באפו כי־במה נחשב הוא ׃ פ (werset dwudziesty drugi) oddano „Przestańcie polegać na człowieku, w którego nozdrzach jest tchnienie, bo za co go uważać?” — חִדְלוּ לָכֶם מִן־הָאָדָם „przestańcie polegać na człowieku”; נְשָׁמָה בְּאַפּוֹ „tchnienie w nozdrzach jego”; בַּמֶּה נֶחְשָׁב הוּא „za co go uważać” — osobna karta; po wersecie znak petucha.\n- Formy przyszłości i proroctwa: וְהָיָה „i będzie”, יִהְיֶה „będzie”, וְנָהֲרוּ i וְהָלְכוּ z waw odwracającym, kohortatywy וְנַעֲלֶה i וְנֵלְכָה w mowie ludów i wezwaniu domu Jakuba.\n- Szereg „i przeciw…” w wersetach od dwunastego do szesnastego zależy od dnia PANA Zastępów z wersetu dwunastego; czasownik „przyjdzie” w Przekładzie dopowiedziany, w oryginale dzień stoi bez czasownika.\n- Refren grozy מִפְּנֵי פַּחַד יְהוָה וּמֵהֲדַר גְּאוֹנוֹ powtarza się w wersetach dziesiątym, dziewiętnastym i dwudziestym pierwszym; wersety jedenasty i siedemnasty powtarzają uniżenie wyniosłości i wywyższenie PANA samego.\n- Znaki podziału w pliku źródłowym: setuma po wersecie jedenastym, petucha po wersetach czwartym i dwudziestym drugim.\n- Imię JHWH występuje dziesięć razy i oddano je PAN; חֶסֶד nie występuje; אַשְׁרֵי nie występuje. Zapisu ketiw/qere w rozdziale nie ma; nota pliku przy wersecie piętnastym dotyczy wierności formie kodeksu, bez wariantu.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Słowo, które widział Izajasz, syn Amos… (werset pierwszy)\nPropozycja: „Słowo, które widział Izajasz, syn Amosa, o Judzie i Jerozolimie.” (rekomenduję). Alternatywa: „Słowo, które ujrzał w widzeniu Izajasz, syn Amosa, o Judzie i Jerozolimie.”. Uzasadnienie: הדבר אשר חזה ישעיהו בן־אמוץ על־יהודה וירושלם ׃ Status: YELLOW.\n\n### YELLOW 2 — I będzie w końcu dni: góra domu PANA b… (werset drugi)\nPropozycja: „I będzie w końcu dni: góra domu PANA będzie utwierdzona na szczycie gór i wyniesiona ponad wzgórza, a wszystkie narody popłyną do niej.” (rekomenduję). Alternatywa: „I stanie się w dniach ostatnich: góra domu PANA stanie mocno na wierzchu gór i podniesie się ponad pagórki, a do niej popłyną wszystkie narody.”. Uzasadnienie: והיה ׀ באחרית הימים נכון יהיה הר בית־יהוה בראש ההרים ונשא מגבעות ונהרו אליו כל־הגוים ׃ Status: YELLOW.\n\n### YELLOW 3 — Pójdzie wiele ludów i powiedzą: „Chodź… (werset trzeci)\nPropozycja: „Pójdzie wiele ludów i powiedzą: „Chodźcie, wstąpmy na górę PANA, do domu Boga Jakuba; On nauczy nas dróg swoich, a my będziemy chodzić ścieżkami Jego”. Bo z Syjonu wyjdzie nauka, a słowo PANA z Jerozolimy.” (rekomenduję). Alternatywa: „Pójdzie wiele ludów i rzekną: „Pójdźcie, wstąpmy na górę PANA, do domu Boga Jakuba; On pouczy nas o drogach swoich, a my chodzić będziemy ścieżkami Jego”. Bo z Syjonu wyjdzie prawo, a słowo PANA z Jerozolimy.”. Uzasadnienie: והלכו עמים רבים ואמרו לכו ׀ ונעלה אל־הר־יהוה אל־בית אלהי יעקב וירנו מדרכיו ונלכה בארחתיו כי מציון תצא תורה ודבר־יהוה מירושלם ׃ Status: YELLOW.\n\n### YELLOW 4 — On będzie sądził między narodami i roz… (werset czwarty)\nPropozycja: „On będzie sądził między narodami i rozstrzygał dla wielu ludów; przekują miecze swoje na lemiesze, a włócznie swoje na sierpy; naród nie podniesie miecza przeciw narodowi i nie będą się już uczyć wojny.” (rekomenduję). Alternatywa: „On rozsądzi narody i rozstrzygnie sprawy wielu ludów; przekują miecze swe na lemiesze pługów, a włócznie swe na sierpy do winorośli; naród przeciw narodowi miecza nie podniesie i wojny już się uczyć nie będą.”. Uzasadnienie: ושפט בין הגוים והוכיח לעמים רבים וכתתו חרבותם לאתים וחניתותיהם למזמרות לא־ישא גוי אל־גוי חרב ולא־ילמדו עוד מלחמה ׃ פ Status: YELLOW.\n\n### YELLOW 5 — Domu Jakuba, chodźcie, chodźmy w świet… (werset piąty)\nPropozycja: „Domu Jakuba, chodźcie, chodźmy w świetle PANA.” (rekomenduję). Alternatywa: „Domu Jakuba, pójdźcie, chodźmy w światłości PANA.”. Uzasadnienie: בית יעקב לכו ונלכה באור יהוה ׃ Status: YELLOW.\n\n### YELLOW 6 — Bo opuściłeś lud swój, dom Jakuba, pon… (werset szósty)\nPropozycja: „Bo opuściłeś lud swój, dom Jakuba, ponieważ napełnili się ze wschodu i wróżbiarzami jak Filistyni, a z synami obcych zawierają układy.” (rekomenduję). Alternatywa: „Bo opuściłeś lud swój, dom Jakuba, ponieważ są pełni zwyczajów ze wschodu i wróżbitów jak Filistyni, a z synami obcych przybijają dłonie.”. Uzasadnienie: כי נטשתה עמך בית יעקב כי מלאו מקדם ועננים כפלשתים ובילדי נכרים ישפיקו ׃ Status: YELLOW.\n\n### YELLOW 7 — Ziemia jego napełniła się srebrem i zł… (werset siódmy)\nPropozycja: „Ziemia jego napełniła się srebrem i złotem, a skarbom jego nie ma końca; ziemia jego napełniła się końmi, a rydwanom jego nie ma końca.” (rekomenduję). Alternatywa: „Ziemia jego pełna jest srebra i złota, a skarbom jego nie ma liczby; ziemia jego pełna jest koni, a rydwanom jego nie ma liczby.”. Uzasadnienie: ותמלא ארצו כסף וזהב ואין קצה לאצרתיו ותמלא ארצו סוסים ואין קצה למרכבתיו ׃ Status: YELLOW.\n\n### YELLOW 8 — Ziemia jego napełniła się bożkami; kła… (werset ósmy)\nPropozycja: „Ziemia jego napełniła się bożkami; kłaniają się dziełu rąk swoich, temu, co uczyniły palce ich.” (rekomenduję). Alternatywa: „Ziemia jego pełna jest bożyszcz; oddają pokłon dziełu rąk swoich, temu, co palce ich uczyniły.”. Uzasadnienie: ותמלא ארצו אלילים למעשה ידיו ישתחוו לאשר עשו אצבעתיו ׃ Status: YELLOW.\n\n### YELLOW 9 — Człowiek się pochylił i mąż się uniżył… (werset dziewiąty)\nPropozycja: „Człowiek się pochylił i mąż się uniżył; nie przebaczaj im.” (rekomenduję). Alternatywa: „Człowiek się pochylił i mąż się uniżył; nie podnoś ich.”. Uzasadnienie: וישח אדם וישפל־איש ואל־תשא להם ׃ Status: YELLOW.\n\n### YELLOW 10 — Wejdź w skałę i ukryj się w prochu prz… (werset dziesiąty)\nPropozycja: „Wejdź w skałę i ukryj się w prochu przed grozą PANA i przed chwałą majestatu Jego.” (rekomenduję). Alternatywa: „Wejdź do skały i schowaj się w prochu przed grozą PANA i przed chwałą majestatu Jego.”. Uzasadnienie: בוא בצור והטמן בעפר מפני פחד יהוה ומהדר גאנו ׃ Status: YELLOW.\n\n### YELLOW 11 — Oczy wyniosłości człowieka będą uniżon… (werset jedenasty)\nPropozycja: „Oczy wyniosłości człowieka będą uniżone i pycha mężów się pochyli, a PAN sam będzie wywyższony w dniu owym.” (rekomenduję). Alternatywa: „Wyniosłe oczy człowieka zostaną uniżone i pycha mężów się pochyli, a PAN sam będzie wywyższony w dniu owym.”. Uzasadnienie: עיני גבהות אדם שפל ושח רום אנשים ונשגב יהוה לבדו ביום ההוא ׃ ס Status: YELLOW.\n\n### YELLOW 12 — Bo dzień PANA Zastępów przyjdzie przec… (werset dwunasty)\nPropozycja: „Bo dzień PANA Zastępów przyjdzie przeciw każdemu pysznemu i wyniosłemu i przeciw każdemu podniesionemu — i będzie uniżony;” (rekomenduję). Alternatywa: „Bo dzień PANA Zastępów nad każdym pysznym i wyniosłym i nad każdym podniesionym — i uniżony będzie;”. Uzasadnienie: כי יום ליהוה צבאות על כל־גאה ורם ועל כל־נשא ושפל ׃ Status: YELLOW.\n\n### YELLOW 13 — i przeciw wszystkim cedrom Libanu, wyn… (werset trzynasty)\nPropozycja: „i przeciw wszystkim cedrom Libanu, wyniosłym i podniesionym, i przeciw wszystkim dębom Baszanu;” (rekomenduję). Alternatywa: „i nad wszystkimi cedrami Libanu wyniosłymi i podniesionymi, i nad wszystkimi dębami Baszanu;”. Uzasadnienie: ועל כל־ארזי הלבנון הרמים והנשאים ועל כל־אלוני הבשן ׃ Status: YELLOW.\n\n### YELLOW 14 — i przeciw wszystkim wyniosłym górom i… (werset czternasty)\nPropozycja: „i przeciw wszystkim wyniosłym górom i przeciw wszystkim podniesionym wzgórzom;” (rekomenduję). Alternatywa: „i nad wszystkimi górami wyniosłymi i nad wszystkimi wzgórzami podniesionymi;”. Uzasadnienie: ועל כל־ההרים הרמים ועל כל־הגבעות הנשאות ׃ Status: YELLOW.\n\n### YELLOW 15 — i przeciw każdej wysokiej wieży i prze… (werset piętnasty)\nPropozycja: „i przeciw każdej wysokiej wieży i przeciw każdemu warownemu murowi;” (rekomenduję). Alternatywa: „i nad każdą wieżą wysoką i nad każdym murem warownym;”. Uzasadnienie: ועל כל־מגדל גבה ועל כל־חומה בצורה ׃ Status: YELLOW.\n\n### YELLOW 16 — i przeciw wszystkim okrętom Tarszisz i… (werset szesnasty)\nPropozycja: „i przeciw wszystkim okrętom Tarszisz i przeciw wszystkim upragnionym wspaniałościom.” (rekomenduję). Alternatywa: „i nad wszystkimi okrętami Tarszisz i nad wszystkimi pięknymi statkami.”. Uzasadnienie: ועל כל־אניות תרשיש ועל כל־שכיות החמדה ׃ Status: YELLOW.\n\n### YELLOW 17 — Wyniosłość człowieka się pochyli i pyc… (werset siedemnasty)\nPropozycja: „Wyniosłość człowieka się pochyli i pycha mężów będzie uniżona, a PAN sam będzie wywyższony w dniu owym.” (rekomenduję). Alternatywa: „Wyniosłość człowieka się pochyli i pycha mężów uniżona będzie, a PAN sam będzie wywyższony w dniu owym.”. Uzasadnienie: ושח גבהות האדם ושפל רום אנשים ונשגב יהוה לבדו ביום ההוא ׃ Status: YELLOW.\n\n### YELLOW 18 — A bożki całkowicie przeminą. (werset osiemnasty)\nPropozycja: „A bożki całkowicie przeminą.” (rekomenduję). Alternatywa: „A bożki znikną całkowicie.”. Uzasadnienie: והאלילים כליל יחלף ׃ Status: YELLOW.\n\n### YELLOW 19 — Wejdą do jaskiń skalnych i do nor ziem… (werset dziewiętnasty)\nPropozycja: „Wejdą do jaskiń skalnych i do nor ziemnych przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby wstrząsnąć ziemią.” (rekomenduję). Alternatywa: „Wejdą do pieczar skalnych i do jam ziemnych przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby przerazić ziemię.”. Uzasadnienie: ובאו במערות צרים ובמחלות עפר מפני פחד יהוה ומהדר גאונו בקומו לערץ הארץ ׃ Status: YELLOW.\n\n### YELLOW 20 — W dniu owym człowiek wyrzuci kretom i… (werset dwudziesty)\nPropozycja: „W dniu owym człowiek wyrzuci kretom i nietoperzom bożki srebra swego i bożki złota swego, które uczyniono dla niego, aby się im kłaniał,” (rekomenduję). Alternatywa: „W dniu owym człowiek wyrzuci ryjówkom i nietoperzom bożki srebra swego i bożki złota swego, które dla siebie uczynił, aby się im kłaniał,”. Uzasadnienie: ביום ההוא ישליך האדם את אלילי כספו ואת אלילי זהבו אשר עשו־לו להשתחות לחפר פרות ולעטלפים ׃ Status: YELLOW.\n\n### YELLOW 21 — aby wejść w rozpadliny skał i w szczel… (werset dwudziesty pierwszy)\nPropozycja: „aby wejść w rozpadliny skał i w szczeliny urwisk przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby wstrząsnąć ziemią.” (rekomenduję). Alternatywa: „aby wejść w szczeliny skał i w rozpadliny urwisk przed grozą PANA i przed chwałą majestatu Jego, gdy powstanie, aby przerazić ziemię.”. Uzasadnienie: לבוא בנקרות הצרים ובסעפי הסלעים מפני פחד יהוה ומהדר גאונו בקומו לערץ הארץ ׃ Status: YELLOW.\n\n### YELLOW 22 — Przestańcie polegać na człowieku, w kt… (werset dwudziesty drugi)\nPropozycja: „Przestańcie polegać na człowieku, w którego nozdrzach jest tchnienie, bo za co go uważać?” (rekomenduję). Alternatywa: „Zaniechajcie człowieka, w którego nozdrzach tchnienie, bo za co go mieć?”. Uzasadnienie: חדלו לכם מן־האדם אשר נשמה באפו כי־במה נחשב הוא ׃ פ Status: YELLOW.\n\n### YELLOW 23 — תּוֹרָה (werset trzeci)\nPropozycja: „nauka” — „Bo z Syjonu wyjdzie nauka” (rekomenduję). Alternatywa: „prawo” — „Bo z Syjonu wyjdzie prawo”. Uzasadnienie: תּוֹרָה znaczy pouczenie, naukę i prawo; w kontekście „On nauczy nas dróg swoich” (יֹרֵנוּ, ten sam rdzeń ירה) propozycja trzyma sens pouczenia, a odczytanie prawne zostaje decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 24 — מָלְאוּ מִקֶּדֶם וְעֹנְנִים (werset szósty)\nPropozycja: „napełnili się ze wschodu i wróżbiarzami jak Filistyni” (rekomenduję). Alternatywa: „są pełni zwyczajów ze wschodu i wróżbitów jak Filistyni”. Uzasadnienie: מָלֵא z przyimkiem מִן znaczy „być pełnym czegoś”; מִקֶּדֶם to „ze wschodu, z dawna”, a עֹנְנִים to wróżbiarze, uprawiający wróżby z chmur. Propozycja nie dopisuje słowa „zwyczajów”, choć zdanie polskie jest przez to surowsze. Status: YELLOW.\n\n### YELLOW 25 — יַשְׂפִּיקוּ (werset szósty)\nPropozycja: „a z synami obcych zawierają układy” (rekomenduję). Alternatywa: „a z synami obcych przybijają dłonie”. Uzasadnienie: Forma od rdzenia ספק w hifilu występuje tylko tutaj; sens przybijania dłoni na znak układu jest domniemany z kontekstu בְּיַלְדֵי נָכְרִים „z synami obcych”. Propozycja oddaje sens układu, alternatywa obraz dłoni. Status: YELLOW.\n\n### YELLOW 26 — אַל־תִּשָּׂא לָהֶם (werset dziewiąty)\nPropozycja: „nie przebaczaj im” (rekomenduję). Alternatywa: „nie podnoś ich”. Uzasadnienie: נָשָׂא z dopełnieniem osoby znaczy podnieść, a w zwrocie o winie — przebaczyć, odpuścić; propozycja oddaje sens przebaczenia, alternatywa trzyma dosłowny obraz podnoszenia. Status: YELLOW.\n\n### YELLOW 27 — שְׂכִיּוֹת הַחֶמְדָּה (werset szesnasty)\nPropozycja: „wszystkim upragnionym wspaniałościom” (rekomenduję). Alternatywa: „wszystkim pięknym statkom”. Uzasadnienie: שְׂכִיּוֹת występuje tylko tutaj; הַחֶמְדָּה znaczy „pożądana, upragniona”. Czy chodzi o wspaniałe przedmioty, obrazy, czy statki równolegle do okrętów Tarszisz — tekst nie rozstrzyga; propozycja zostaje przy sensie ogólnym. Status: YELLOW.\n\n### YELLOW 28 — לַחְפֹּר פֵּרוֹת (werset dwudziesty)\nPropozycja: „kretom i nietoperzom” (rekomenduję). Alternatywa: „ryjówkom i nietoperzom”. Uzasadnienie: חֲפַרְפֵּרוֹת (zapisane rozdzielnie לַחְפֹּר פֵּרוֹת) występuje tylko tutaj i oznacza zwierzęta ryjące w ziemi, zestawione z nietoperzami; dokładny gatunek niepewny. Status: YELLOW.\n\n### YELLOW 29 — בַּמֶּה נֶחְשָׁב הוּא (werset dwudziesty drugi)\nPropozycja: „bo za co go uważać?” (rekomenduję). Alternatywa: „bo za co go mieć?”. Uzasadnienie: נֶחְשָׁב to imiesłów nifalu od חשב, „być uważanym, liczonym”; pytanie retoryczne o wartość człowieka, w którego nozdrzach jest tylko tchnienie. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisu ketiw/qere w rozdziale nie ma."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.2.1",
+      "id": "refl.ISA.2",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział zaczyna się pokojem narodów, a kończy przestrogą, by nie ufać człowiekowi. Między nimi stoi dzień, w którym PAN sam będzie wywyższony — i wszystko, co wyniosłe we mnie, ma się przed Nim zgiąć już dziś."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział stawia obok siebie dwie góry: górę domu PANA, na którą płyną narody po naukę i pokój, oraz wyniosłość człowieka, która w dniu PANA pochyla się jak cedry Libanu. Miecze przekute na lemiesze rodzą się nie z ludzkiej siły, lecz z nauki wychodzącej z Syjonu; a bożki srebra i złota kończą u kretów i nietoperzy, gdy człowiek szuka schronienia w rozpadlinach skał.\n\nPytania: Czy wstępuję po naukę PANA, czy tylko podziwiam górę z daleka? Co w moim życiu jest srebrem, końmi i rydwanami, którym nie ma końca? Czy polegam na człowieku, w którego nozdrzach jest tylko tchnienie?\n\nGest na dziś: Zrób dziś jeden krok pokoju — zamień jedno ostre słowo na słowo, które buduje, i wyrzuć z domu jedną rzecz, która zajmuje miejsce należne Bogu.\n\nModlitwa: PANIE, naucz mnie dróg swoich, abym chodził ścieżkami Twoimi; uniż wyniosłość moją i bądź sam wywyższony w życiu moim. Amen.\n\n---"
     }
   ],
   "variants": [],
