@@ -1,0 +1,582 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JER",
+  "slug": "jeremiasza",
+  "bookName": "Księga Jeremiasza",
+  "shortRef": "Jr 52",
+  "chapter": 52,
+  "chapterTitle": "Księga Jeremiasza — Rozdział 52",
+  "expectedVerseCount": 34,
+  "edition": "bcc-pl",
+  "revision": "0.65.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JER51-JER52"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jeremiasza/52/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Upadek Jerozolimy i los Sedecjasza",
+      "startVerse": 1,
+      "endVerse": 11
+    },
+    {
+      "title": "Zburzenie świątyni i uprowadzenie ludu",
+      "startVerse": 12,
+      "endVerse": 23
+    },
+    {
+      "title": "Egzekucja w Ribli i liczba wygnańców",
+      "startVerse": 24,
+      "endVerse": 30
+    },
+    {
+      "title": "Ułaskawienie Jojakina w Babilonie",
+      "startVerse": 31,
+      "endVerse": 34
+    }
+  ],
+  "verses": [
+    {
+      "id": "JER.52.1",
+      "number": 1,
+      "text": "Sedecjasz miał dwadzieścia jeden lat, gdy objął panowanie, i jedenaście lat panował w Jerozolimie. Imię jego matki brzmiało Chamutal, córka Jeremiasza z Libny.",
+      "sourceRefs": [
+        "orig.JER.52.1"
+      ]
+    },
+    {
+      "id": "JER.52.2",
+      "number": 2,
+      "text": "I czynił to, co złe w oczach PANA, dokładnie tak, jak czynił Jojakim.",
+      "sourceRefs": [
+        "orig.JER.52.2"
+      ]
+    },
+    {
+      "id": "JER.52.3",
+      "number": 3,
+      "text": "Bo z powodu gniewu PANA działo się to w Jerozolimie i Judzie, aż odrzucił ich sprzed swojego oblicza. A Sedecjasz zbuntował się przeciwko królowi Babilonu.",
+      "sourceRefs": [
+        "orig.JER.52.3"
+      ]
+    },
+    {
+      "id": "JER.52.4",
+      "number": 4,
+      "text": "I stało się w dziewiątym roku jego panowania, w dziesiątym miesiącu, dziesiątego dnia miesiąca, że przyszedł Nebukadnezar, król Babilonu, on i całe jego wojsko, przeciwko Jerozolimie. Rozłożyli się pod nią obozem i wznieśli wokół niej wał oblężniczy.",
+      "sourceRefs": [
+        "orig.JER.52.4"
+      ]
+    },
+    {
+      "id": "JER.52.5",
+      "number": 5,
+      "text": "I miasto było w oblężeniu aż do jedenastego roku króla Sedecjasza.",
+      "sourceRefs": [
+        "orig.JER.52.5"
+      ]
+    },
+    {
+      "id": "JER.52.6",
+      "number": 6,
+      "text": "W czwartym miesiącu, dziewiątego dnia miesiąca, gdy głód w mieście stał się srogi i nie było chleba dla ludu tej ziemi,",
+      "sourceRefs": [
+        "orig.JER.52.6"
+      ]
+    },
+    {
+      "id": "JER.52.7",
+      "number": 7,
+      "text": "dokonano wyłomu w murach miasta. A wszyscy wojownicy uciekli i wyszli z miasta nocą drogą ku bramie między dwoma murami, przy ogrodzie królewskim — podczas gdy Chaldejczycy otaczali miasto — i poszli drogą ku Arabie.",
+      "sourceRefs": [
+        "orig.JER.52.7"
+      ]
+    },
+    {
+      "id": "JER.52.8",
+      "number": 8,
+      "text": "Ale wojsko Chaldejczyków ścigało króla i dopadło Sedecjasza na równinach Jerycha, a całe jego wojsko rozproszyło się i opuściło go.",
+      "sourceRefs": [
+        "orig.JER.52.8"
+      ]
+    },
+    {
+      "id": "JER.52.9",
+      "number": 9,
+      "text": "Schwytali więc króla i zaprowadzili go do króla Babilonu, do Ribli w ziemi Chamat, a on wydał na niego wyrok.",
+      "sourceRefs": [
+        "orig.JER.52.9"
+      ]
+    },
+    {
+      "id": "JER.52.10",
+      "number": 10,
+      "text": "I król Babilonu zabił synów Sedecjasza na jego oczach, a także wszystkich książąt Judy zabił w Ribli.",
+      "sourceRefs": [
+        "orig.JER.52.10"
+      ]
+    },
+    {
+      "id": "JER.52.11",
+      "number": 11,
+      "text": "Sedecjaszowi zaś wyłupił oczy, zakuł go w spiżowe kajdany, zaprowadził go do Babilonu i osadził w więzieniu aż do dnia jego śmierci.",
+      "sourceRefs": [
+        "orig.JER.52.11"
+      ]
+    },
+    {
+      "id": "JER.52.12",
+      "number": 12,
+      "text": "A w piątym miesiącu, dziesiątego dnia miesiąca — był to dziewiętnasty rok Nebukadnezara, króla Babilonu — przybył do Jerozolimy Nebuzaradan, dowódca straży przybocznej, który stał przed królem Babilonu.",
+      "sourceRefs": [
+        "orig.JER.52.12"
+      ]
+    },
+    {
+      "id": "JER.52.13",
+      "number": 13,
+      "text": "Spalił dom PANA i dom królewski, a wszystkie domy Jerozolimy — każdy wielki dom — spalił ogniem.",
+      "sourceRefs": [
+        "orig.JER.52.13"
+      ]
+    },
+    {
+      "id": "JER.52.14",
+      "number": 14,
+      "text": "Całe wojsko Chaldejczyków, które było z dowódcą straży przybocznej, zburzyło też wszystkie mury wokół Jerozolimy.",
+      "sourceRefs": [
+        "orig.JER.52.14"
+      ]
+    },
+    {
+      "id": "JER.52.15",
+      "number": 15,
+      "text": "Natomiast spośród najuboższych z ludu oraz resztę ludu pozostałą w mieście, zbiegów, którzy przeszli do króla Babilonu, i resztę rzemieślników uprowadził na wygnanie Nebuzaradan, dowódca straży przybocznej.",
+      "sourceRefs": [
+        "orig.JER.52.15"
+      ]
+    },
+    {
+      "id": "JER.52.16",
+      "number": 16,
+      "text": "Tylko część najuboższych w ziemi pozostawił Nebuzaradan, dowódca straży przybocznej, jako winiarzy i rolników.",
+      "sourceRefs": [
+        "orig.JER.52.16"
+      ]
+    },
+    {
+      "id": "JER.52.17",
+      "number": 17,
+      "text": "A kolumny z brązu należące do domu PANA, podstawy oraz morze z brązu, które było w domu PANA, Chaldejczycy rozbili i cały ich brąz wywieźli do Babilonu.",
+      "sourceRefs": [
+        "orig.JER.52.17"
+      ]
+    },
+    {
+      "id": "JER.52.18",
+      "number": 18,
+      "text": "Zabrali też kotły, łopatki, nożyce, kropielnice, czasze i wszystkie naczynia z brązu, którymi pełniono służbę.",
+      "sourceRefs": [
+        "orig.JER.52.18"
+      ]
+    },
+    {
+      "id": "JER.52.19",
+      "number": 19,
+      "text": "A misy, kadzielnice, kropielnice, kotły, świeczniki, czasze i czary — wszystko, co było ze złota, jako złoto, a co ze srebra, jako srebro — zabrał dowódca straży przybocznej.",
+      "sourceRefs": [
+        "orig.JER.52.19"
+      ]
+    },
+    {
+      "id": "JER.52.20",
+      "number": 20,
+      "text": "Co do dwóch kolumn, jednego morza i dwunastu wołów z brązu pod podstawami, które król Salomon uczynił dla domu PANA — nie dało się zważyć brązu wszystkich tych sprzętów.",
+      "sourceRefs": [
+        "orig.JER.52.20"
+      ]
+    },
+    {
+      "id": "JER.52.21",
+      "number": 21,
+      "text": "A kolumny: jedna kolumna miała osiemnaście łokci wysokości, sznur dwunastu łokci ją opasywał, grubość jej wynosiła cztery palce i była wewnątrz pusta.",
+      "sourceRefs": [
+        "orig.JER.52.21"
+      ]
+    },
+    {
+      "id": "JER.52.22",
+      "number": 22,
+      "text": "Na niej była głowica z brązu; wysokość jednej głowicy wynosiła pięć łokci, a siatka i granaty były wokół głowicy — wszystko z brązu. Tak samo było na drugiej kolumnie z granatami.",
+      "sourceRefs": [
+        "orig.JER.52.22"
+      ]
+    },
+    {
+      "id": "JER.52.23",
+      "number": 23,
+      "text": "I było dziewięćdziesiąt sześć granatów po bokach; wszystkich granatów na siatce wokół było sto.",
+      "sourceRefs": [
+        "orig.JER.52.23"
+      ]
+    },
+    {
+      "id": "JER.52.24",
+      "number": 24,
+      "text": "Zabrał też dowódca straży przybocznej arcykapłana Serajasza, drugiego kapłana Sofoniasza i trzech strażników progu.",
+      "sourceRefs": [
+        "orig.JER.52.24"
+      ]
+    },
+    {
+      "id": "JER.52.25",
+      "number": 25,
+      "text": "A z miasta zabrał jednego dworzanina, który był przełożonym nad wojownikami, siedmiu ludzi z otoczenia króla, którzy znaleźli się w mieście, pisarza dowódcy wojska, który zaciągał lud ziemi do służby, oraz sześćdziesięciu mężczyzn z ludu ziemi znalezionych pośród miasta.",
+      "sourceRefs": [
+        "orig.JER.52.25"
+      ]
+    },
+    {
+      "id": "JER.52.26",
+      "number": 26,
+      "text": "Zabrał ich Nebuzaradan, dowódca straży przybocznej, i przyprowadził do króla Babilonu, do Ribli.",
+      "sourceRefs": [
+        "orig.JER.52.26"
+      ]
+    },
+    {
+      "id": "JER.52.27",
+      "number": 27,
+      "text": "Król Babilonu uderzył ich i zabił w Ribli, w ziemi Chamat. Tak Juda poszedł na wygnanie ze swojej ziemi.",
+      "sourceRefs": [
+        "orig.JER.52.27"
+      ]
+    },
+    {
+      "id": "JER.52.28",
+      "number": 28,
+      "text": "Oto lud, który uprowadził Nebukadnezar: w siódmym roku trzy tysiące dwudziestu trzech Judejczyków;",
+      "sourceRefs": [
+        "orig.JER.52.28"
+      ]
+    },
+    {
+      "id": "JER.52.29",
+      "number": 29,
+      "text": "w osiemnastym roku Nebukadnezara z Jerozolimy osiemset trzydzieści dwie dusze;",
+      "sourceRefs": [
+        "orig.JER.52.29"
+      ]
+    },
+    {
+      "id": "JER.52.30",
+      "number": 30,
+      "text": "w dwudziestym trzecim roku Nebukadnezara Nebuzaradan, dowódca straży przybocznej, uprowadził siedemset czterdzieści pięć dusz judejskich; wszystkich razem cztery tysiące sześćset dusz.",
+      "sourceRefs": [
+        "orig.JER.52.30"
+      ]
+    },
+    {
+      "id": "JER.52.31",
+      "number": 31,
+      "text": "A stało się w trzydziestym siódmym roku wygnania Jojakina, króla Judy, w dwunastym miesiącu, dwudziestego piątego dnia miesiąca, że Ewil-Merodach, król Babilonu, w pierwszym roku swojego panowania podniósł głowę Jojakina, króla Judy, i wyprowadził go z domu więzienia.",
+      "sourceRefs": [
+        "orig.JER.52.31"
+      ]
+    },
+    {
+      "id": "JER.52.32",
+      "number": 32,
+      "text": "Rozmawiał z nim łaskawie i ustawił jego tron wyżej niż trony królów, którzy byli z nim w Babilonie.",
+      "sourceRefs": [
+        "orig.JER.52.32"
+      ]
+    },
+    {
+      "id": "JER.52.33",
+      "number": 33,
+      "text": "Zmienił też jego szaty więzienne, a on jadał chleb przed nim stale przez wszystkie dni swojego życia.",
+      "sourceRefs": [
+        "orig.JER.52.33"
+      ]
+    },
+    {
+      "id": "JER.52.34",
+      "number": 34,
+      "text": "A jego utrzymanie — stałe utrzymanie — było mu dawane od króla Babilonu każdego dnia na każdy dzień, aż do dnia jego śmierci, przez wszystkie dni jego życia.",
+      "sourceRefs": [
+        "orig.JER.52.34"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JER.52.1",
+      "verseNumber": 1,
+      "text": "בֶּן־ עֶשְׂרִ֨ים וְאַחַ֤ת שָׁנָה֙ צִדְקִיָּ֣הוּ בְמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירֽוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ בַּֽת־ יִרְמְיָ֖הוּ מִלִּבְנָֽה Lematy: בֶּן־ (H1121; HNcmsc); עֶשְׂרִ֨ים (H6242; HAcmpa); וְאַחַ֤ת (H0259; Acfsc); שָׁנָה֙ (H8141; HNcfsa); צִדְקִיָּ֣הוּ (H6667; HNpm); בְמָלְכ֔וֹ (H4427; Sp3ms); וְאַחַ֤ת (H0259; Acfsc); עֶשְׂרֵה֙ (H6240; HAcbsa); שָׁנָ֔ה (H8141; HNcfsa); מָלַ֖ךְ (H4427; HVqp3ms); בִּירֽוּשָׁלִָ֑ם (H3389; Npl); וְשֵׁ֣ם (H8034; Ncmsc); אִמּ֔וֹ (H0517; Sp3ms); בַּֽת־ (H1323; HNcfsc); יִרְמְיָ֖הוּ (H3414; HNpm); מִלִּבְנָֽה (H3841; Npl)."
+    },
+    {
+      "id": "orig.JER.52.2",
+      "verseNumber": 2,
+      "text": "וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־ עָשָׂ֖ה יְהוֹיָקִֽים Lematy: וַיַּ֥עַשׂ (H6213; Vqw3ms); הָרַ֖ע (H7451; Aamsa); בְּעֵינֵ֣י (H5869; Ncfdc); יְהוָ֑ה (H3068; HNpt); כְּכֹ֥ל (H3605; Ncmsa); אֲשֶׁר־ (H0834; HTr); עָשָׂ֖ה (H6213; HVqp3ms); יְהוֹיָקִֽים (H3079; HNpm)."
+    },
+    {
+      "id": "orig.JER.52.3",
+      "verseNumber": 3,
+      "text": "כִּ֣י׀ עַל־ אַ֣ף יְהוָ֗ה הָֽיְתָה֙ בִּירוּשָׁלִַ֣ם וִֽיהוּדָ֔ה עַד־ הִשְׁלִיכ֥וֹ אוֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל Lematy: כִּ֣י׀ (H3588; HTc); עַל־ (H5921; HR); אַ֣ף (H0639; HNcmsc); יְהוָ֗ה (H3068; HNpt); הָֽיְתָה֙ (H1961; HVqp3fs); בִּירוּשָׁלִַ֣ם (H3389; Npl); וִֽיהוּדָ֔ה (H3063; Npl); עַד־ (H5704; HR); הִשְׁלִיכ֥וֹ (H7993; Sp3ms); אוֹתָ֖ם (H0853; Sp3mp); מֵעַ֣ל (H5921; R); פָּנָ֑יו (H6440; Sp3ms); וַיִּמְרֹ֥ד (H4775; Vqw3ms); צִדְקִיָּ֖הוּ (H6667; HNpm); בְּמֶ֥לֶךְ (H4428; Ncmsc); בָּבֶֽל (H0894; HNpl)."
+    },
+    {
+      "id": "orig.JER.52.4",
+      "verseNumber": 4,
+      "text": "וַיְהִי֩ בַשָּׁנָ֨ה הַתְּשִׁעִ֜ית לְמָלְכ֗וֹ בַּחֹ֣דֶשׁ הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר לַחֹדֶשׁ֒ בָּ֠א נְבוּכַדְרֶאצַּ֨ר מֶֽלֶךְ־ בָּבֶ֜ל ה֤וּא וְכָל־ חֵילוֹ֙ עַל־ יְר֣וּשָׁלִַ֔ם וַֽיַּחֲנ֖וּ עָלֶ֑יהָ וַיִּבְנ֥וּ עָלֶ֛יהָ דָּיֵ֖ק סָבִֽיב Lematy: וַיְהִי֩ (H1961; Vqw3ms); בַשָּׁנָ֨ה (H8141; Ncfsa); הַתְּשִׁעִ֜ית (H8671; Aofsa); לְמָלְכ֗וֹ (H4427; Sp3ms); בַּחֹ֣דֶשׁ (H2320; Ncmsa); הָעֲשִׂירִי֮ (H6224; Aomsa); בֶּעָשׂ֣וֹר (H6218; Ncmsa); לַחֹדֶשׁ֒ (H2320; Ncmsa); בָּ֠א (H0935; HVqp3ms); נְבוּכַדְרֶאצַּ֨ר (H5019; HNpm); מֶֽלֶךְ־ (H4428; HNcmsc); בָּבֶ֜ל (H0894; HNpl); ה֤וּא (H1931; HPp3ms); וְכָל־ (H3605; Ncmsc); חֵילוֹ֙ (H2428; Sp3ms); עַל־ (H5921; HR); יְר֣וּשָׁלִַ֔ם (H3389; HNpl); וַֽיַּחֲנ֖וּ (H2583; Vqw3mp); עָלֶ֑יהָ (H5921; Sp3fs); וַיִּבְנ֥וּ (H1129; Vqw3mp); עָלֶ֛יהָ (H5921; Sp3fs); דָּיֵ֖ק (H1785; HNcmsa); סָבִֽיב (H5439; HNcbsa)."
+    },
+    {
+      "id": "orig.JER.52.5",
+      "verseNumber": 5,
+      "text": "וַתָּבֹ֥א הָעִ֖יר בַּמָּצ֑וֹר עַ֚ד עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ צִדְקִיָּֽהוּ Lematy: וַתָּבֹ֥א (H0935; Vqw3fs); הָעִ֖יר (H5892; Ncfsa); בַּמָּצ֑וֹר (H4692; Ncmsa); עַ֚ד (H5704; HR); עַשְׁתֵּ֣י (H6249; HAcbsc); עֶשְׂרֵ֣ה (H6240; HAcbsa); שָׁנָ֔ה (H8141; HNcfsa); לַמֶּ֖לֶךְ (H4428; Ncmsa); צִדְקִיָּֽהוּ (H6667; HNpm)."
+    },
+    {
+      "id": "orig.JER.52.6",
+      "verseNumber": 6,
+      "text": "בַּחֹ֤דֶשׁ הָֽרְבִיעִי֙ בְּתִשְׁעָ֣ה לַחֹ֔דֶשׁ וַיֶּחֱזַ֥ק הָרָעָ֖ב בָּעִ֑יר וְלֹא־ הָיָ֥ה לֶ֖חֶם לְעַ֥ם הָאָֽרֶץ Lematy: בַּחֹ֤דֶשׁ (H2320; Ncmsa); הָֽרְבִיעִי֙ (H7243; Aomsa); בְּתִשְׁעָ֣ה (H8672; Acbsa); לַחֹ֔דֶשׁ (H2320; Ncmsa); וַיֶּחֱזַ֥ק (H2388; Vqw3ms); הָרָעָ֖ב (H7458; Ncmsa); בָּעִ֑יר (H5892; Ncfsa); וְלֹא־ (H3808; Tn); הָיָ֥ה (H1961; HVqp3ms); לֶ֖חֶם (H3899; HNcmsa); לְעַ֥ם (H5971; Ncmsc); הָאָֽרֶץ (H0776; Ncfsa)."
+    },
+    {
+      "id": "orig.JER.52.7",
+      "verseNumber": 7,
+      "text": "וַתִּבָּקַ֣ע הָעִ֗יר וְכָל־ אַנְשֵׁ֣י הַמִּלְחָמָ֡ה יִבְרְחוּ֩ וַיֵּצְא֨וּ מֵהָעִ֜יר לַ֗יְלָה דֶּ֜רֶךְ שַׁ֤עַר בֵּין־ הַחֹמֹתַ֙יִם֙ אֲשֶׁר֙ עַל־ גַּ֣ן הַמֶּ֔לֶךְ וְכַשְׂדִּ֥ים עַל־ הָעִ֖יר סָבִ֑יב וַיֵּלְכ֖וּ דֶּ֥רֶךְ הָעֲרָבָֽה Lematy: וַתִּבָּקַ֣ע (H1234; VNw3fs); הָעִ֗יר (H5892; Ncfsa); וְכָל־ (H3605; Ncmsc); אַנְשֵׁ֣י (H0582; HNcmpc); הַמִּלְחָמָ֡ה (H4421; Ncfsa); יִבְרְחוּ֩ (H1272; HVqi3mp); וַיֵּצְא֨וּ (H3318; Vqw3mp); מֵהָעִ֜יר (H5892; Ncfsa); לַ֗יְלָה (H3915; HNcmsa); דֶּ֜רֶךְ (H1870; HNcbsc); שַׁ֤עַר (H8179; HNcmsa); בֵּין־ (H0996; HAcmsc); הַחֹמֹתַ֙יִם֙ (H2346; Ncfda); אֲשֶׁר֙ (H0834; HTr); עַל־ (H5921; HR); גַּ֣ן (H1588; HNcbsc); הַמֶּ֔לֶךְ (H4428; Ncmsa); וְכַשְׂדִּ֥ים (H3778; Ngmpa); עַל־ (H5921; HR); הָעִ֖יר (H5892; Ncfsa); סָבִ֑יב (H5439; HNcbsa); וַיֵּלְכ֖וּ (H1980; Vqw3mp); דֶּ֥רֶךְ (H1870; HNcbsc); הָעֲרָבָֽה (H6160; Npl)."
+    },
+    {
+      "id": "orig.JER.52.8",
+      "verseNumber": 8,
+      "text": "וַיִּרְדְּפ֤וּ חֵיל־ כַּשְׂדִּים֙ אַחֲרֵ֣י הַמֶּ֔לֶךְ וַיַּשִּׂ֥יגוּ אֶת־ צִדְקִיָּ֖הוּ בְּעַֽרְבֹ֣ת יְרֵח֑וֹ וְכָל־ חֵיל֔וֹ נָפֹ֖צוּ מֵעָלָֽיו Lematy: וַיִּרְדְּפ֤וּ (H7291; Vqw3mp); חֵיל־ (H2428; HNcmsc); כַּשְׂדִּים֙ (H3778; HNpl); אַחֲרֵ֣י (H0310; HAcmpc); הַמֶּ֔לֶךְ (H4428; Ncmsa); וַיַּשִּׂ֥יגוּ (H5381; Vhw3mp); אֶת־ (H0853; HTo); צִדְקִיָּ֖הוּ (H6667; HNpm); בְּעַֽרְבֹ֣ת (H6160; Ncfpc); יְרֵח֑וֹ (H3405; HNpl); וְכָל־ (H3605; Ncmsc); חֵיל֔וֹ (H2428; Sp3ms); נָפֹ֖צוּ (H6327; HVNp3cp); מֵעָלָֽיו (H5921; Sp3ms)."
+    },
+    {
+      "id": "orig.JER.52.9",
+      "verseNumber": 9,
+      "text": "וַֽיִּתְפְּשׂוּ֙ אֶת־ הַמֶּ֔לֶךְ וַיַּעֲל֨וּ אֹת֜וֹ אֶל־ מֶ֧לֶךְ בָּבֶ֛ל רִבְלָ֖תָה בְּאֶ֣רֶץ חֲמָ֑ת וַיְדַבֵּ֥ר אִתּ֖וֹ מִשְׁפָּטִֽים Lematy: וַֽיִּתְפְּשׂוּ֙ (H8610; Vqw3mp); אֶת־ (H0853; HTo); הַמֶּ֔לֶךְ (H4428; Ncmsa); וַיַּעֲל֨וּ (H5927; Vhw3mp); אֹת֜וֹ (H0853; Sp3ms); אֶל־ (H0413; HR); מֶ֧לֶךְ (H4428; HNcmsc); בָּבֶ֛ל (H0894; HNpl); רִבְלָ֖תָה (H7247; Sd); בְּאֶ֣רֶץ (H0776; Ncfsc); חֲמָ֑ת (H2574; HNpl); וַיְדַבֵּ֥ר (H1696; Vpw3ms); אִתּ֖וֹ (H0854; Sp3ms); מִשְׁפָּטִֽים (H4941; HNcmpa)."
+    },
+    {
+      "id": "orig.JER.52.10",
+      "verseNumber": 10,
+      "text": "וַיִּשְׁחַ֧ט מֶֽלֶךְ־ בָּבֶ֛ל אֶת־ בְּנֵ֥י צִדְקִיָּ֖הוּ לְעֵינָ֑יו וְגַ֛ם אֶת־ כָּל־ שָׂרֵ֥י יְהוּדָ֖ה שָׁחַ֥ט בְּרִבְלָֽתָה Lematy: וַיִּשְׁחַ֧ט (H7819; Vqw3ms); מֶֽלֶךְ־ (H4428; HNcmsc); בָּבֶ֛ל (H0894; HNpl); אֶת־ (H0853; HTo); בְּנֵ֥י (H1121; HNcmpc); צִדְקִיָּ֖הוּ (H6667; HNpm); לְעֵינָ֑יו (H5869; Sp3ms); וְגַ֛ם (H1571; D); אֶת־ (H0853; HTo); כָּל־ (H3605; HNcmsc); שָׂרֵ֥י (H8269; HNcmpc); יְהוּדָ֖ה (H3063; HNpl); שָׁחַ֥ט (H7819; HVqp3ms); בְּרִבְלָֽתָה (H7247; Sd)."
+    },
+    {
+      "id": "orig.JER.52.11",
+      "verseNumber": 11,
+      "text": "וְאֶת־ עֵינֵ֥י צִדְקִיָּ֖הוּ עִוֵּ֑ר וַיַּאַסְרֵ֣הוּ בַֽנְחֻשְׁתַּ֗יִם וַיְבִאֵ֤הוּ מֶֽלֶךְ־ בָּבֶל֙ בָּבֶ֔לָה וַיִּתְּנֵ֥הוּ הַפְּקֻדֹּ֖ת עַד־ י֥וֹם מוֹתֽוֹ Lematy: וְאֶת־ (H0853; To); עֵינֵ֥י (H5869; HNcfdc); צִדְקִיָּ֖הוּ (H6667; HNpm); עִוֵּ֑ר (H5786; HVpp3ms); וַיַּאַסְרֵ֣הוּ (H0631; Sp3ms); בַֽנְחֻשְׁתַּ֗יִם (H5178; Ncfda); וַיְבִאֵ֤הוּ (H0935; Sp3ms); מֶֽלֶךְ־ (H4428; HNcmsc); בָּבֶל֙ (H0894; HNpl); בָּבֶ֔לָה (H0894; Sd); וַיִּתְּנֵ֥הוּ (H5414; Sp3ms); הַפְּקֻדֹּ֖ת (H6486; Ncfpa); עַד־ (H5704; HR); י֥וֹם (H3117; HNcmsc); מוֹתֽוֹ (H4194; Sp3ms)."
+    },
+    {
+      "id": "orig.JER.52.12",
+      "verseNumber": 12,
+      "text": "וּבַחֹ֤דֶשׁ הַֽחֲמִישִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ הִ֗יא שְׁנַת֙ תְּשַֽׁע־ עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־ בָּבֶ֑ל בָּ֗א נְבֽוּזַרְאֲדָן֙ רַב־ טַבָּחִ֔ים עָמַ֛ד לִפְנֵ֥י מֶֽלֶךְ־ בָּבֶ֖ל בִּירוּשָׁלִָֽם Lematy: וּבַחֹ֤דֶשׁ (H2320; Ncmsa); הַֽחֲמִישִׁי֙ (H2549; Aomsa); בֶּעָשׂ֣וֹר (H6218; Ncmsa); לַחֹ֔דֶשׁ (H2320; Ncmsa); הִ֗יא (H1931; HPp3fs); שְׁנַת֙ (H8141; HNcfsc); תְּשַֽׁע־ (H8672; HAcbsc); עֶשְׂרֵ֣ה (H6240; HAcbsa); שָׁנָ֔ה (H8141; HNcfsa); לַמֶּ֖לֶךְ (H4428; Ncmsa); נְבוּכַדְרֶאצַּ֣ר (H5019; HNpm); מֶֽלֶךְ־ (H4428; HNcmsc); בָּבֶ֑ל (H0894; HNpl); בָּ֗א (H0935; HVqp3ms); נְבֽוּזַרְאֲדָן֙ (H5018; HNpm); רַב־ (H7227; HNcmsc); טַבָּחִ֔ים (H2876; HNcmpa); עָמַ֛ד (H5975; HVqp3ms); לִפְנֵ֥י (H6440; Ncmpc); מֶֽלֶךְ־ (H4428; HNcmsc); בָּבֶ֖ל (H0894; HNpl); בִּירוּשָׁלִָֽם (H3389; Npl)."
+    },
+    {
+      "id": "orig.JER.52.13",
+      "verseNumber": 13,
+      "text": "וַיִּשְׂרֹ֥ף אֶת־ בֵּית־ יְהוָ֖ה וְאֶת־ בֵּ֣ית הַמֶּ֑לֶךְ וְאֵ֨ת כָּל־ בָּתֵּ֧י יְרוּשָׁלִַ֛ם וְאֶת־ כָּל־ בֵּ֥ית הַגָּד֖וֹל שָׂרַ֥ף בָּאֵֽשׁ Lematy: וַיִּשְׂרֹ֥ף (H8313; Vqw3ms); אֶת־ (H0853; HTo); בֵּית־ (H1004; HNcmsc); יְהוָ֖ה (H3068; HNpt); וְאֶת־ (H0853; To); בֵּ֣ית (H1004; HNcmsc); הַמֶּ֑לֶךְ (H4428; Ncmsa); וְאֵ֨ת (H0853; To); כָּל־ (H3605; HNcmsc); בָּתֵּ֧י (H1004; HNcmpc); יְרוּשָׁלִַ֛ם (H3389; HNpl); וְאֶת־ (H0853; To); כָּל־ (H3605; HNcmsc); בֵּ֥ית (H1004; HNcmsc); הַגָּד֖וֹל (H1419; Aamsa); שָׂרַ֥ף (H8313; HVqp3ms); בָּאֵֽשׁ (H0784; Ncbsa)."
+    },
+    {
+      "id": "orig.JER.52.14",
+      "verseNumber": 14,
+      "text": "וְאֶת־ כָּל־ חֹמ֥וֹת יְרוּשָׁלִַ֖ם סָבִ֑יב נָֽתְצוּ֙ כָּל־ חֵ֣יל כַּשְׂדִּ֔ים אֲשֶׁ֖ר אֶת־ רַב־ טַבָּחִֽים Lematy: וְאֶת־ (H0853; To); כָּל־ (H3605; HNcmsc); חֹמ֥וֹת (H2346; HNcfpc); יְרוּשָׁלִַ֖ם (H3389; HNpl); סָבִ֑יב (H5439; HNcbsa); נָֽתְצוּ֙ (H5422; HVqp3cp); כָּל־ (H3605; HNcmsc); חֵ֣יל (H2428; HNcmsc); כַּשְׂדִּ֔ים (H3778; HNpl); אֲשֶׁ֖ר (H0834; HTr); אֶת־ (H0854; HR); רַב־ (H7227; HNcmsc); טַבָּחִֽים (H2876; HNcmpa)."
+    },
+    {
+      "id": "orig.JER.52.15",
+      "verseNumber": 15,
+      "text": "וּמִדַּלּ֨וֹת הָעָ֜ם וְֽאֶת־ יֶ֥תֶר הָעָ֣ם׀ הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־ הַנֹּֽפְלִים֙ אֲשֶׁ֤ר נָֽפְלוּ֙ אֶל־ מֶ֣לֶךְ בָּבֶ֔ל וְאֵ֖ת יֶ֣תֶר הָֽאָמ֑וֹן הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן רַב־ טַבָּחִֽים Lematy: וּמִדַּלּ֨וֹת (H1803; Ncfpc); הָעָ֜ם (H5971; Ncmsa); וְֽאֶת־ (H0853; To); יֶ֥תֶר (H3499; HNcmsc); הָעָ֣ם׀ (H5971; Ncmsa); הַנִּשְׁאָרִ֣ים (H7604; VNrmpa); בָּעִ֗יר (H5892; Ncfsa); וְאֶת־ (H0853; To); הַנֹּֽפְלִים֙ (H5307; Vqrmpa); אֲשֶׁ֤ר (H0834; HTr); נָֽפְלוּ֙ (H5307; HVqp3cp); אֶל־ (H0413; HR); מֶ֣לֶךְ (H4428; HNcmsc); בָּבֶ֔ל (H0894; HNpl); וְאֵ֖ת (H0853; To); יֶ֣תֶר (H3499; HNcmsc); הָֽאָמ֑וֹן (H0525; Ncmsa); הֶגְלָ֕ה (H1540; HVhp3ms); נְבוּזַרְאֲדָ֖ן (H5018; HNpm); רַב־ (H7227; HNcmsc); טַבָּחִֽים (H2876; HNcmpa)."
+    },
+    {
+      "id": "orig.JER.52.16",
+      "verseNumber": 16,
+      "text": "וּמִדַּלּ֣וֹת הָאָ֔רֶץ הִשְׁאִ֕יר נְבוּזַרְאֲדָ֖ן רַב־ טַבָּחִ֑ים לְכֹרְמִ֖ים וּלְיֹגְבִֽים Lematy: וּמִדַּלּ֣וֹת (H1803; Ncfpc); הָאָ֔רֶץ (H0776; Ncfsa); הִשְׁאִ֕יר (H7604; HVhp3ms); נְבוּזַרְאֲדָ֖ן (H5018; HNpm); רַב־ (H7227; HNcmsc); טַבָּחִ֑ים (H2876; HNcmpa); לְכֹרְמִ֖ים (H3755; Ncmpa); וּלְיֹגְבִֽים (H3009; Vqrmpa)."
+    },
+    {
+      "id": "orig.JER.52.17",
+      "verseNumber": 17,
+      "text": "וְאֶת־ עַמּוּדֵ֨י הַנְּחֹ֜שֶׁת אֲשֶׁ֣ר לְבֵית־ יְהוָ֗ה וְֽאֶת־ הַמְּכֹנ֞וֹת וְאֶת־ יָ֧ם הַנְּחֹ֛שֶׁת אֲשֶׁ֥ר בְּבֵית־ יְהוָ֖ה שִׁבְּר֣וּ כַשְׂדִּ֑ים וַיִּשְׂא֥וּ אֶת־ כָּל־ נְחֻשְׁתָּ֖ם בָּבֶֽלָה Lematy: וְאֶת־ (H0853; To); עַמּוּדֵ֨י (H5982; HNcmpc); הַנְּחֹ֜שֶׁת (H5178; Ncfsa); אֲשֶׁ֣ר (H0834; HTr); לְבֵית־ (H1004; Ncmsc); יְהוָ֗ה (H3068; HNpt); וְֽאֶת־ (H0853; To); הַמְּכֹנ֞וֹת (H4350; Ncfpa); וְאֶת־ (H0853; To); יָ֧ם (H3220; HNcmsc); הַנְּחֹ֛שֶׁת (H5178; Ncfsa); אֲשֶׁ֥ר (H0834; HTr); בְּבֵית־ (H1004; Ncmsc); יְהוָ֖ה (H3068; HNpt); שִׁבְּר֣וּ (H7665; HVpp3cp); כַשְׂדִּ֑ים (H3778; HNpl); וַיִּשְׂא֥וּ (H5375; Vqw3mp); אֶת־ (H0853; HTo); כָּל־ (H3605; HNcmsc); נְחֻשְׁתָּ֖ם (H5178; Sp3mp); בָּבֶֽלָה (H0894; Sd)."
+    },
+    {
+      "id": "orig.JER.52.18",
+      "verseNumber": 18,
+      "text": "וְאֶת־ הַ֠סִּרוֹת וְאֶת־ הַיָּעִ֨ים וְאֶת־ הַֽמְזַמְּר֜וֹת וְאֶת־ הַמִּזְרָקֹ֣ת וְאֶת־ הַכַּפּ֗וֹת וְאֵ֨ת כָּל־ כְּלֵ֧י הַנְּחֹ֛שֶׁת אֲשֶׁר־ יְשָׁרְת֥וּ בָהֶ֖ם לָקָֽחוּ Lematy: וְאֶת־ (H0853; To); הַ֠סִּרוֹת (H5518; Ncfpa); וְאֶת־ (H0853; To); הַיָּעִ֨ים (H3257; Ncmpa); וְאֶת־ (H0853; To); הַֽמְזַמְּר֜וֹת (H4212; Ncfpa); וְאֶת־ (H0853; To); הַמִּזְרָקֹ֣ת (H4219; Ncfpa); וְאֶת־ (H0853; To); הַכַּפּ֗וֹת (H3709; Ncfpa); וְאֵ֨ת (H0853; To); כָּל־ (H3605; HNcmsc); כְּלֵ֧י (H3627; HNcmpc); הַנְּחֹ֛שֶׁת (H5178; Ncfsa); אֲשֶׁר־ (H0834; HTr); יְשָׁרְת֥וּ (H8334; HVpi3mp); בָהֶ֖ם (H9038; Sp3mp); לָקָֽחוּ (H3947; HVqp3cp)."
+    },
+    {
+      "id": "orig.JER.52.19",
+      "verseNumber": 19,
+      "text": "וְאֶת־ הַ֠סִּפִּים וְאֶת־ הַמַּחְתּ֨וֹת וְאֶת־ הַמִּזְרָק֜וֹת וְאֶת־ הַסִּיר֣וֹת וְאֶת־ הַמְּנֹר֗וֹת וְאֶת־ הַכַּפּוֹת֙ וְאֶת־ הַמְּנַקִי֔וֹת אֲשֶׁ֤ר זָהָב֙ זָהָ֔ב וַאֲשֶׁר־ כֶּ֖סֶף כָּ֑סֶף לָקַ֖ח רַב־ טַבָּחִֽים Lematy: וְאֶת־ (H0853; To); הַ֠סִּפִּים (H5592; Ncmpa); וְאֶת־ (H0853; To); הַמַּחְתּ֨וֹת (H4289; Ncfpa); וְאֶת־ (H0853; To); הַמִּזְרָק֜וֹת (H4219; Ncfpa); וְאֶת־ (H0853; To); הַסִּיר֣וֹת (H5518; Ncfpa); וְאֶת־ (H0853; To); הַמְּנֹר֗וֹת (H4501; Ncfpa); וְאֶת־ (H0853; To); הַכַּפּוֹת֙ (H3709; Ncfpa); וְאֶת־ (H0853; To); הַמְּנַקִי֔וֹת (H4518; Ncfpa); אֲשֶׁ֤ר (H0834; HTr); זָהָב֙ (H2091; HNcmsa); זָהָ֔ב (H2091; HNcmsa); וַאֲשֶׁר־ (H0834; Tr); כֶּ֖סֶף (H3701; HNcmsa); כָּ֑סֶף (H3701; HNcmsa); לָקַ֖ח (H3947; HVqp3ms); רַב־ (H7227; HNcmsc); טַבָּחִֽים (H2876; HNcmpa)."
+    },
+    {
+      "id": "orig.JER.52.20",
+      "verseNumber": 20,
+      "text": "הָעַמּוּדִ֣ים׀ שְׁנַ֗יִם הַיָּ֤ם אֶחָד֙ וְהַבָּקָ֞ר שְׁנֵים־ עָשָׂ֤ר נְחֹ֙שֶׁת֙ אֲשֶׁר־ תַּ֣חַת הַמְּכֹנ֔וֹת אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהוָ֑ה לֹא־ הָיָ֣ה מִשְׁקָ֔ל לִנְחֻשְׁתָּ֖ם כָּל־ הַכֵּלִ֥ים הָאֵֽלֶּה Lematy: הָעַמּוּדִ֣ים׀ (H5982; Ncmpa); שְׁנַ֗יִם (H8147; HAcbda); הַיָּ֤ם (H3220; Ncmsa); אֶחָד֙ (H0259; HAcfsa); וְהַבָּקָ֞ר (H1241; Ncbsa); שְׁנֵים־ (H8147; HAcbda); עָשָׂ֤ר (H6240; HAcbsa); נְחֹ֙שֶׁת֙ (H5178; HNcfsa); אֲשֶׁר־ (H0834; HTr); תַּ֣חַת (H8478; HNcmsc); הַמְּכֹנ֔וֹת (H4350; Ncfpa); אֲשֶׁ֥ר (H0834; HTr); עָשָׂ֛ה (H6213; HVqp3ms); הַמֶּ֥לֶךְ (H4428; Ncmsa); שְׁלֹמֹ֖ה (H8010; HNpm); לְבֵ֣ית (H1004; Ncmsc); יְהוָ֑ה (H3068; HNpt); לֹא־ (H3808; HTn); הָיָ֣ה (H1961; HVqp3ms); מִשְׁקָ֔ל (H4948; HNcmsa); לִנְחֻשְׁתָּ֖ם (H5178; Sp3mp); כָּל־ (H3605; HNcmsc); הַכֵּלִ֥ים (H3627; Ncmpa); הָאֵֽלֶּה (H0428; Tm)."
+    },
+    {
+      "id": "orig.JER.52.21",
+      "verseNumber": 21,
+      "text": "וְהָעַמּוּדִ֗ים שְׁמֹנֶ֨ה עֶשְׂרֵ֤ה אַמָּה֙ הָעַמֻּ֣ד הָאֶחָ֔ד וְח֛וּט שְׁתֵּים־ עֶשְׂרֵ֥ה אַמָּ֖ה יְסֻבֶּ֑נּוּ וְעָבְי֛וֹ אַרְבַּ֥ע אַצְבָּע֖וֹת נָבֽוּב Lematy: וְהָעַמּוּדִ֗ים (H5982; Ncmpa); שְׁמֹנֶ֨ה (H8083; HAcbsa); עֶשְׂרֵ֤ה (H6240; HAcbsa); אַמָּה֙ (H0520; HNcfsa); הָעַמֻּ֣ד (H5982; Ncmsa); הָאֶחָ֔ד (H0259; Acfsa); וְח֛וּט (H2339; Ncmsc); שְׁתֵּים־ (H8147; HAcfda); עֶשְׂרֵ֥ה (H6240; HAcbsa); אַמָּ֖ה (H0520; HNcfsa); יְסֻבֶּ֑נּוּ (H5437; Sp3ms); וְעָבְי֛וֹ (H5672; Sp3ms); אַרְבַּ֥ע (H0702; HAcbsa); אַצְבָּע֖וֹת (H0676; HNcfpa); נָבֽוּב (H5014; HVqsmsa)."
+    },
+    {
+      "id": "orig.JER.52.22",
+      "verseNumber": 22,
+      "text": "וְכֹתֶ֨רֶת עָלָ֜יו נְחֹ֗שֶׁת וְקוֹמַ֨ת הַכֹּתֶ֥רֶת הָאַחַת֮ חָמֵ֣שׁ אַמּוֹת֒ וּשְׂבָכָ֨ה וְרִמּוֹנִ֧ים עַֽל־ הַכּוֹתֶ֛רֶת סָבִ֖יב הַכֹּ֣ל נְחֹ֑שֶׁת וְכָאֵ֛לֶּה לַֽעַמּ֥וּד הַשֵּׁנִ֖י וְרִמּוֹנִֽים Lematy: וְכֹתֶ֨רֶת (H3805; Ncfsa); עָלָ֜יו (H5921; Sp3ms); נְחֹ֗שֶׁת (H5178; HNcfsa); וְקוֹמַ֨ת (H6967; Ncfsc); הַכֹּתֶ֥רֶת (H3805; Ncfsa); הָאַחַת֮ (H0259; Acfsa); חָמֵ֣שׁ (H2568; HAcbsa); אַמּוֹת֒ (H0520; HNcfpa); וּשְׂבָכָ֨ה (H7639; Ncfsa); וְרִמּוֹנִ֧ים (H7416; Ncmpa); עַֽל־ (H5921; HR); הַכּוֹתֶ֛רֶת (H3805; Ncfsa); סָבִ֖יב (H5439; HNcbsa); הַכֹּ֣ל (H3605; Ncmsa); נְחֹ֑שֶׁת (H5178; HNcfsa); וְכָאֵ֛לֶּה (H0428; Tm); לַֽעַמּ֥וּד (H5982; Ncmsa); הַשֵּׁנִ֖י (H8145; Aomsa); וְרִמּוֹנִֽים (H7416; Ncmpa)."
+    },
+    {
+      "id": "orig.JER.52.23",
+      "verseNumber": 23,
+      "text": "וַיִּֽהְיוּ֙ הָֽרִמֹּנִ֔ים תִּשְׁעִ֥ים וְשִׁשָּׁ֖ה ר֑וּחָה כָּל־ הָרִמּוֹנִ֥ים מֵאָ֛ה עַל־ הַשְּׂבָכָ֖ה סָבִֽיב Lematy: וַיִּֽהְיוּ֙ (H1961; Vqw3mp); הָֽרִמֹּנִ֔ים (H7416; Ncmpa); תִּשְׁעִ֥ים (H8673; HAcmpa); וְשִׁשָּׁ֖ה (H8337; Acbsa); ר֑וּחָה (H7307; Sd); כָּל־ (H3605; HNcmsc); הָרִמּוֹנִ֥ים (H7416; Ncmpa); מֵאָ֛ה (H3967; HAcfsa); עַל־ (H5921; HR); הַשְּׂבָכָ֖ה (H7639; Ncfsa); סָבִֽיב (H5439; HNcbsa)."
+    },
+    {
+      "id": "orig.JER.52.24",
+      "verseNumber": 24,
+      "text": "וַיִּקַּ֣ח רַב־ טַבָּחִ֗ים אֶת־ שְׂרָיָה֙ כֹּהֵ֣ן הָרֹ֔אשׁ וְאֶת־ צְפַנְיָ֖ה כֹּהֵ֣ן הַמִּשְׁנֶ֑ה וְאֶת־ שְׁלֹ֖שֶׁת שֹׁמְרֵ֥י הַסַּֽף Lematy: וַיִּקַּ֣ח (H3947; Vqw3ms); רַב־ (H7227; HNcmsc); טַבָּחִ֗ים (H2876; HNcmpa); אֶת־ (H0853; HTo); שְׂרָיָה֙ (H8304; HNpm); כֹּהֵ֣ן (H3548; HNcmsc); הָרֹ֔אשׁ (H7218; Ncmsa); וְאֶת־ (H0853; To); צְפַנְיָ֖ה (H6846; HNpm); כֹּהֵ֣ן (H3548; HNcmsc); הַמִּשְׁנֶ֑ה (H4932; Ncmsa); וְאֶת־ (H0853; To); שְׁלֹ֖שֶׁת (H7969; HAcbsa); שֹׁמְרֵ֥י (H8104; HVqrmpc); הַסַּֽף (H5592; Ncmsa)."
+    },
+    {
+      "id": "orig.JER.52.25",
+      "verseNumber": 25,
+      "text": "וּמִן־ הָעִ֡יר לָקַח֩ סָרִ֨יס אֶחָ֜ד אֲֽשֶׁר־ הָיָ֥ה פָקִ֣יד׀ עַל־ אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וְשִׁבְעָ֨ה אֲנָשִׁ֜ים מֵרֹאֵ֤י פְנֵי־ הַמֶּ֙לֶךְ֙ אֲשֶׁ֣ר נִמְצְא֣וּ בָעִ֔יר וְאֵ֗ת סֹפֵר֙ שַׂ֣ר הַצָּבָ֔א הַמַּצְבִּ֖א אֶת־ עַ֣ם הָאָ֑רֶץ וְשִׁשִּׁ֥ים אִישׁ֙ מֵעַ֣ם הָאָ֔רֶץ הַֽנִּמְצְאִ֖ים בְּת֥וֹךְ הָעִֽיר Lematy: וּמִן־ (H4480; R); הָעִ֡יר (H5892; Ncfsa); לָקַח֩ (H3947; HVqp3ms); סָרִ֨יס (H5631; HNcmsa); אֶחָ֜ד (H0259; HAcfsa); אֲֽשֶׁר־ (H0834; HTr); הָיָ֥ה (H1961; HVqp3ms); פָקִ֣יד׀ (H6496; HNcmsa); עַל־ (H5921; HR); אַנְשֵׁ֣י (H0582; HNcmpc); הַמִּלְחָמָ֗ה (H4421; Ncfsa); וְשִׁבְעָ֨ה (H7651; Acbsa); אֲנָשִׁ֜ים (H0582; HNcmpa); מֵרֹאֵ֤י (H7200; Vqrmpc); פְנֵי־ (H6440; HNcmpc); הַמֶּ֙לֶךְ֙ (H4428; Ncmsa); אֲשֶׁ֣ר (H0834; HTr); נִמְצְא֣וּ (H4672; HVNp3cp); בָעִ֔יר (H5892; Ncfsa); וְאֵ֗ת (H0853; To); סֹפֵר֙ (H5608; HNcmsc); שַׂ֣ר (H8269; HNcmsc); הַצָּבָ֔א (H6635; Ncmsa); הַמַּצְבִּ֖א (H6633; Vhrmsa); אֶת־ (H0853; HTo); עַ֣ם (H5971; HNcmsc); הָאָ֑רֶץ (H0776; Ncfsa); וְשִׁשִּׁ֥ים (H8346; Acmpa); אִישׁ֙ (H0376; HNcmsa); מֵעַ֣ם (H5971; Ncmsc); הָאָ֔רֶץ (H0776; Ncfsa); הַֽנִּמְצְאִ֖ים (H4672; VNrmpa); בְּת֥וֹךְ (H8432; Ncmsc); הָעִֽיר (H5892; Ncfsa)."
+    },
+    {
+      "id": "orig.JER.52.26",
+      "verseNumber": 26,
+      "text": "וַיִּקַּ֣ח אוֹתָ֔ם נְבוּזַרְאֲדָ֖ן רַב־ טַבָּחִ֑ים וַיֹּ֧לֶךְ אוֹתָ֛ם אֶל־ מֶ֥לֶךְ בָּבֶ֖ל רִבְלָֽתָה Lematy: וַיִּקַּ֣ח (H3947; Vqw3ms); אוֹתָ֔ם (H0853; Sp3mp); נְבוּזַרְאֲדָ֖ן (H5018; HNpm); רַב־ (H7227; HNcmsc); טַבָּחִ֑ים (H2876; HNcmpa); וַיֹּ֧לֶךְ (H1980; Vhw3ms); אוֹתָ֛ם (H0853; Sp3mp); אֶל־ (H0413; HR); מֶ֥לֶךְ (H4428; HNcmsc); בָּבֶ֖ל (H0894; HNpl); רִבְלָֽתָה (H7247; Sd)."
+    },
+    {
+      "id": "orig.JER.52.27",
+      "verseNumber": 27,
+      "text": "וַיַּכֶּ֣ה אוֹתָם֩ מֶ֨לֶךְ בָּבֶ֧ל וַיְמִתֵ֛ם בְּרִבְלָ֖ה בְּאֶ֣רֶץ חֲמָ֑ת וַיִּ֥גֶל יְהוּדָ֖ה מֵעַ֥ל אַדְמָתֽוֹ Lematy: וַיַּכֶּ֣ה (H5221; Vhw3ms); אוֹתָם֩ (H0853; Sp3mp); מֶ֨לֶךְ (H4428; HNcmsc); בָּבֶ֧ל (H0894; HNpl); וַיְמִתֵ֛ם (H4191; Sp3mp); בְּרִבְלָ֖ה (H7247; Npl); בְּאֶ֣רֶץ (H0776; Ncfsc); חֲמָ֑ת (H2574; HNpl); וַיִּ֥גֶל (H1540; Vqw3ms); יְהוּדָ֖ה (H3063; HNpl); מֵעַ֥ל (H5921; R); אַדְמָתֽוֹ (H0127; Sp3ms)."
+    },
+    {
+      "id": "orig.JER.52.28",
+      "verseNumber": 28,
+      "text": "זֶ֣ה הָעָ֔ם אֲשֶׁ֥ר הֶגְלָ֖ה נְבֽוּכַדְרֶאצַּ֑ר בִּשְׁנַת־ שֶׁ֕בַע יְהוּדִ֕ים שְׁלֹ֥שֶׁת אֲלָפִ֖ים וְעֶשְׂרִ֥ים וּשְׁלֹשָֽׁה Lematy: זֶ֣ה (H2088; HTm); הָעָ֔ם (H5971; Ncmsa); אֲשֶׁ֥ר (H0834; HTr); הֶגְלָ֖ה (H1540; HVhp3ms); נְבֽוּכַדְרֶאצַּ֑ר (H5019; HNpm); בִּשְׁנַת־ (H8141; Ncfsc); שֶׁ֕בַע (H7651; HAcbsa); יְהוּדִ֕ים (H3064; HNgmpa); שְׁלֹ֥שֶׁת (H7969; HAcbsc); אֲלָפִ֖ים (H0505; HAcbpa); וְעֶשְׂרִ֥ים (H6242; Acmpa); וּשְׁלֹשָֽׁה (H7969; Acbsa)."
+    },
+    {
+      "id": "orig.JER.52.29",
+      "verseNumber": 29,
+      "text": "בִּשְׁנַ֛ת שְׁמוֹנֶ֥ה עֶשְׂרֵ֖ה לִנְבֽוּכַדְרֶאצַּ֑ר מִיר֣וּשָׁלִַ֔ם נֶ֕פֶשׁ שְׁמֹנֶ֥ה מֵא֖וֹת שְׁלֹשִׁ֥ים וּשְׁנָֽיִם Lematy: בִּשְׁנַ֛ת (H8141; Ncfsc); שְׁמוֹנֶ֥ה (H8083; HAcbsa); עֶשְׂרֵ֖ה (H6240; HAcbsa); לִנְבֽוּכַדְרֶאצַּ֑ר (H5019; Npm); מִיר֣וּשָׁלִַ֔ם (H3389; Npl); נֶ֕פֶשׁ (H5315; HNcfsa); שְׁמֹנֶ֥ה (H8083; HAcbsa); מֵא֖וֹת (H3967; HAcfpa); שְׁלֹשִׁ֥ים (H7970; HAcmpa); וּשְׁנָֽיִם (H8147; Acbda)."
+    },
+    {
+      "id": "orig.JER.52.30",
+      "verseNumber": 30,
+      "text": "בִּשְׁנַ֨ת שָׁלֹ֣שׁ וְעֶשְׂרִים֮ לִנְבֽוּכַדְרֶאצַּר֒ הֶגְלָ֗ה נְבֽוּזַרְאֲדָן֙ רַב־ טַבָּחִ֔ים יְהוּדִ֕ים נֶ֕פֶשׁ שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֣ים וַחֲמִשָּׁ֑ה כָּל־ נֶ֕פֶשׁ אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃ פ Lematy: בִּשְׁנַ֨ת (H8141; Ncfsc); שָׁלֹ֣שׁ (H7969; HAcbsa); וְעֶשְׂרִים֮ (H6242; Acmpa); לִנְבֽוּכַדְרֶאצַּר֒ (H5019; Npm); הֶגְלָ֗ה (H1540; HVhp3ms); נְבֽוּזַרְאֲדָן֙ (H5018; HNpm); רַב־ (H7227; HNcmsc); טַבָּחִ֔ים (H2876; HNcmpa); יְהוּדִ֕ים (H3064; HNgmpa); נֶ֕פֶשׁ (H5315; HNcfsa); שְׁבַ֥ע (H7651; HAcbsc); מֵא֖וֹת (H3967; HAcfpa); אַרְבָּעִ֣ים (H0705; HAcmpa); וַחֲמִשָּׁ֑ה (H2568; Acbsa); כָּל־ (H3605; HNcmsc); נֶ֕פֶשׁ (H5315; HNcfsa); אַרְבַּ֥עַת (H0702; HAcbsc); אֲלָפִ֖ים (H0505; HAcbpa); וְשֵׁ֥שׁ (H8337; Acbsa); מֵאֽוֹת׃ פ (H3967; HAcfpa)."
+    },
+    {
+      "id": "orig.JER.52.31",
+      "verseNumber": 31,
+      "text": "וַיְהִי֩ בִשְׁלֹשִׁ֨ים וָשֶׁ֜בַע שָׁנָ֗ה לְגָלוּת֙ יְהוֹיָכִ֣ן מֶֽלֶךְ־ יְהוּדָ֔ה בִּשְׁנֵ֤ים עָשָׂר֙ חֹ֔דֶשׁ בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה לַחֹ֑דֶשׁ נָשָׂ֡א אֱוִ֣יל מְרֹדַךְ֩ מֶ֨לֶךְ בָּבֶ֜ל בִּשְׁנַ֣ת מַלְכֻת֗וֹ אֶת־ רֹאשׁ֙ יְהוֹיָכִ֣ין מֶֽלֶךְ־ יְהוּדָ֔ה וַיֹּצֵ֥א אוֹת֖וֹ מִבֵּ֥ית Lematy: וַיְהִי֩ (H1961; Vqw3ms); בִשְׁלֹשִׁ֨ים (H7970; Acmpa); וָשֶׁ֜בַע (H7651; Acbsa); שָׁנָ֗ה (H8141; HNcfsa); לְגָלוּת֙ (H1546; Ncfsc); יְהוֹיָכִ֣ן (H3078; HNpm); מֶֽלֶךְ־ (H4428; HNcmsc); יְהוּדָ֔ה (H3063; HNpl); בִּשְׁנֵ֤ים (H8147; Acbda); עָשָׂר֙ (H6240; HAcbsa); חֹ֔דֶשׁ (H2320; HNcmsa); בְּעֶשְׂרִ֥ים (H6242; Acmpa); וַחֲמִשָּׁ֖ה (H2568; Acbsa); לַחֹ֑דֶשׁ (H2320; Ncmsa); נָשָׂ֡א (H5375; HVqp3ms); אֱוִ֣יל (H0192; HNpm); מְרֹדַךְ֩ (H0192; HNpm); מֶ֨לֶךְ (H4428; HNcmsc); בָּבֶ֜ל (H0894; HNpl); בִּשְׁנַ֣ת (H8141; Ncfsc); מַלְכֻת֗וֹ (H4438; Sp3ms); אֶת־ (H0853; HTo); רֹאשׁ֙ (H7218; HNcmsc); יְהוֹיָכִ֣ין (H3078; HNpm); מֶֽלֶךְ־ (H4428; HNcmsc); יְהוּדָ֔ה (H3063; HNpl); וַיֹּצֵ֥א (H3318; Vhw3ms); אוֹת֖וֹ (H0853; Sp3ms); מִבֵּ֥ית (H1004; Ncmsc)."
+    },
+    {
+      "id": "orig.JER.52.32",
+      "verseNumber": 32,
+      "text": "וַיְדַבֵּ֥ר אִתּ֖וֹ טֹב֑וֹת וַיִּתֵּן֙ אֶת־ כִּסְא֔וֹ מִמַּ֗עַל לְכִסֵּ֧א אֲשֶׁ֥ר אִתּ֖וֹ בְּבָבֶֽל Lematy: וַיְדַבֵּ֥ר (H1696; Vpw3ms); אִתּ֖וֹ (H0854; Sp3ms); טֹב֑וֹת (H2896; HNcfpa); וַיִּתֵּן֙ (H5414; Vqw3ms); אֶת־ (H0853; HTo); כִּסְא֔וֹ (H3678; Sp3ms); מִמַּ֗עַל (H4605; Acbsa); לְכִסֵּ֧א (H3678; Ncmsc); אֲשֶׁ֥ר (H0834; HTr); אִתּ֖וֹ (H0854; Sp3ms); בְּבָבֶֽל (H0894; Npl)."
+    },
+    {
+      "id": "orig.JER.52.33",
+      "verseNumber": 33,
+      "text": "וְשִׁנָּ֕ה אֵ֖ת בִּגְדֵ֣י כִלְא֑וֹ וְאָכַ֨ל לֶ֧חֶם לְפָנָ֛יו תָּמִ֖יד כָּל־ יְמֵ֥י חַיָּֽו Lematy: וְשִׁנָּ֕ה (H8138; Vpq3ms); אֵ֖ת (H0853; HTo); בִּגְדֵ֣י (H0899; HNcmpc); כִלְא֑וֹ (H3608; Sp3ms); וְאָכַ֨ל (H0398; Vqq3ms); לֶ֧חֶם (H3899; HNcmsa); לְפָנָ֛יו (H6440; Sp3ms); תָּמִ֖יד (H8548; HNcmsa); כָּל־ (H3605; HNcmsc); יְמֵ֥י (H3117; HNcmpc); חַיָּֽו (H2416; Sp3ms)."
+    },
+    {
+      "id": "orig.JER.52.34",
+      "verseNumber": 34,
+      "text": "וַאֲרֻחָת֗וֹ אֲרֻחַת֩ תָּמִ֨יד נִתְּנָה־ לּ֜וֹ מֵאֵ֧ת מֶֽלֶךְ־ בָּבֶ֛ל דְּבַר־ י֥וֹם בְּיוֹמ֖וֹ עַד־ י֣וֹם מוֹת֑וֹ כֹּ֖ל יְמֵ֥י חַיָּֽיו Lematy: וַאֲרֻחָת֗וֹ (H0737; Sp3ms); אֲרֻחַת֩ (H0737; HNcfsc); תָּמִ֨יד (H8548; HNcmsa); נִתְּנָה־ (H5414; HVNp3fs); לּ֜וֹ (H9033; Sp3ms); מֵאֵ֧ת (H0854; R); מֶֽלֶךְ־ (H4428; HNcmsc); בָּבֶ֛ל (H0894; HNpl); דְּבַר־ (H1697; HNcmsc); י֥וֹם (H3117; HNcmsa); בְּיוֹמ֖וֹ (H3117; Sp3ms); עַד־ (H5704; HR); י֣וֹם (H3117; HNcmsc); מוֹת֑וֹ (H4194; Sp3ms); כֹּ֖ל (H3605; HNcmsc); יְמֵ֥י (H3117; HNcmpc); חַיָּֽיו (H2416; Sp3ms)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JER.52",
+      "title": "Warstwa Głębia",
+      "verseRefs": [
+        "JER.52.1",
+        "JER.52.2",
+        "JER.52.3",
+        "JER.52.4",
+        "JER.52.5",
+        "JER.52.6",
+        "JER.52.7",
+        "JER.52.8",
+        "JER.52.9",
+        "JER.52.10",
+        "JER.52.11",
+        "JER.52.12",
+        "JER.52.13",
+        "JER.52.14",
+        "JER.52.15",
+        "JER.52.16",
+        "JER.52.17",
+        "JER.52.18",
+        "JER.52.19",
+        "JER.52.20",
+        "JER.52.21",
+        "JER.52.22",
+        "JER.52.23",
+        "JER.52.24",
+        "JER.52.25",
+        "JER.52.26",
+        "JER.52.27",
+        "JER.52.28",
+        "JER.52.29",
+        "JER.52.30",
+        "JER.52.31",
+        "JER.52.32",
+        "JER.52.33",
+        "JER.52.34"
+      ],
+      "text": "- בֶּן־ עֶשְׂרִ֨ים וְאַחַ֤ת שָׁנָה֙ צִדְקִיָּ֣הוּ בְמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירֽוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ בַּֽת־ יִרְמְיָ֖הוּ מִלִּבְנָֽה (werset 1) oddano: „Sedecjasz miał dwadzieścia jeden lat, gdy objął panowanie, i jedenaście lat panował w Jerozolimie. Imię jego matki brzmiało Chamutal, córka Jeremiasza z Libny.”.\n- וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־ עָשָׂ֖ה יְהוֹיָקִֽים (werset 2) oddano: „I czynił to, co złe w oczach PANA, dokładnie tak, jak czynił Jojakim.”.\n- כִּ֣י׀ עַל־ אַ֣ף יְהוָ֗ה הָֽיְתָה֙ בִּירוּשָׁלִַ֣ם וִֽיהוּדָ֔ה עַד־ הִשְׁלִיכ֥וֹ אוֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל (werset 3) oddano: „Bo z powodu gniewu PANA działo się to w Jerozolimie i Judzie, aż odrzucił ich sprzed swojego oblicza. A Sedecjasz zbuntował się przeciwko królowi Babilonu.”.\n- וַיְהִי֩ בַשָּׁנָ֨ה הַתְּשִׁעִ֜ית לְמָלְכ֗וֹ בַּחֹ֣דֶשׁ הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר לַחֹדֶשׁ֒ בָּ֠א נְבוּכַדְרֶאצַּ֨ר מֶֽלֶךְ־ בָּבֶ֜ל ה֤וּא וְכָל־ חֵילוֹ֙ עַל־ יְר֣וּשָׁלִַ֔ם וַֽיַּחֲנ֖וּ עָלֶ֑יהָ וַיִּבְנ֥וּ עָלֶ֛יהָ דָּיֵ֖ק סָבִֽיב (werset 4) oddano: „I stało się w dziewiątym roku jego panowania, w dziesiątym miesiącu, dziesiątego dnia miesiąca, że przyszedł Nebukadnezar, król Babilonu, on i całe jego wojsko, przeciwko Jerozolimie. Rozłożyli się pod nią obozem i wznieśli wokół niej wał oblężniczy.”.\n- וַתָּבֹ֥א הָעִ֖יר בַּמָּצ֑וֹר עַ֚ד עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ צִדְקִיָּֽהוּ (werset 5) oddano: „I miasto było w oblężeniu aż do jedenastego roku króla Sedecjasza.”.\n- בַּחֹ֤דֶשׁ הָֽרְבִיעִי֙ בְּתִשְׁעָ֣ה לַחֹ֔דֶשׁ וַיֶּחֱזַ֥ק הָרָעָ֖ב בָּעִ֑יר וְלֹא־ הָיָ֥ה לֶ֖חֶם לְעַ֥ם הָאָֽרֶץ (werset 6) oddano: „W czwartym miesiącu, dziewiątego dnia miesiąca, gdy głód w mieście stał się srogi i nie było chleba dla ludu tej ziemi,”.\n- וַתִּבָּקַ֣ע הָעִ֗יר וְכָל־ אַנְשֵׁ֣י הַמִּלְחָמָ֡ה יִבְרְחוּ֩ וַיֵּצְא֨וּ מֵהָעִ֜יר לַ֗יְלָה דֶּ֜רֶךְ שַׁ֤עַר בֵּין־ הַחֹמֹתַ֙יִם֙ אֲשֶׁר֙ עַל־ גַּ֣ן הַמֶּ֔לֶךְ וְכַשְׂדִּ֥ים עַל־ הָעִ֖יר סָבִ֑יב וַיֵּלְכ֖וּ דֶּ֥רֶךְ הָעֲרָבָֽה (werset 7) oddano: „dokonano wyłomu w murach miasta. A wszyscy wojownicy uciekli i wyszli z miasta nocą drogą ku bramie między dwoma murami, przy ogrodzie królewskim — podczas gdy Chaldejczycy otaczali miasto — i poszli drogą ku Arabie.”.\n- וַיִּרְדְּפ֤וּ חֵיל־ כַּשְׂדִּים֙ אַחֲרֵ֣י הַמֶּ֔לֶךְ וַיַּשִּׂ֥יגוּ אֶת־ צִדְקִיָּ֖הוּ בְּעַֽרְבֹ֣ת יְרֵח֑וֹ וְכָל־ חֵיל֔וֹ נָפֹ֖צוּ מֵעָלָֽיו (werset 8) oddano: „Ale wojsko Chaldejczyków ścigało króla i dopadło Sedecjasza na równinach Jerycha, a całe jego wojsko rozproszyło się i opuściło go.”.\n- וַֽיִּתְפְּשׂוּ֙ אֶת־ הַמֶּ֔לֶךְ וַיַּעֲל֨וּ אֹת֜וֹ אֶל־ מֶ֧לֶךְ בָּבֶ֛ל רִבְלָ֖תָה בְּאֶ֣רֶץ חֲמָ֑ת וַיְדַבֵּ֥ר אִתּ֖וֹ מִשְׁפָּטִֽים (werset 9) oddano: „Schwytali więc króla i zaprowadzili go do króla Babilonu, do Ribli w ziemi Chamat, a on wydał na niego wyrok.”.\n- וַיִּשְׁחַ֧ט מֶֽלֶךְ־ בָּבֶ֛ל אֶת־ בְּנֵ֥י צִדְקִיָּ֖הוּ לְעֵינָ֑יו וְגַ֛ם אֶת־ כָּל־ שָׂרֵ֥י יְהוּדָ֖ה שָׁחַ֥ט בְּרִבְלָֽתָה (werset 10) oddano: „I król Babilonu zabił synów Sedecjasza na jego oczach, a także wszystkich książąt Judy zabił w Ribli.”.\n- וְאֶת־ עֵינֵ֥י צִדְקִיָּ֖הוּ עִוֵּ֑ר וַיַּאַסְרֵ֣הוּ בַֽנְחֻשְׁתַּ֗יִם וַיְבִאֵ֤הוּ מֶֽלֶךְ־ בָּבֶל֙ בָּבֶ֔לָה וַיִּתְּנֵ֥הוּ הַפְּקֻדֹּ֖ת עַד־ י֥וֹם מוֹתֽוֹ (werset 11) oddano: „Sedecjaszowi zaś wyłupił oczy, zakuł go w spiżowe kajdany, zaprowadził go do Babilonu i osadził w więzieniu aż do dnia jego śmierci.”.\n- וּבַחֹ֤דֶשׁ הַֽחֲמִישִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ הִ֗יא שְׁנַת֙ תְּשַֽׁע־ עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־ בָּבֶ֑ל בָּ֗א נְבֽוּזַרְאֲדָן֙ רַב־ טַבָּחִ֔ים עָמַ֛ד לִפְנֵ֥י מֶֽלֶךְ־ בָּבֶ֖ל בִּירוּשָׁלִָֽם (werset 12) oddano: „A w piątym miesiącu, dziesiątego dnia miesiąca — był to dziewiętnasty rok Nebukadnezara, króla Babilonu — przybył do Jerozolimy Nebuzaradan, dowódca straży przybocznej, który stał przed królem Babilonu.”.\n- וַיִּשְׂרֹ֥ף אֶת־ בֵּית־ יְהוָ֖ה וְאֶת־ בֵּ֣ית הַמֶּ֑לֶךְ וְאֵ֨ת כָּל־ בָּתֵּ֧י יְרוּשָׁלִַ֛ם וְאֶת־ כָּל־ בֵּ֥ית הַגָּד֖וֹל שָׂרַ֥ף בָּאֵֽשׁ (werset 13) oddano: „Spalił dom PANA i dom królewski, a wszystkie domy Jerozolimy — każdy wielki dom — spalił ogniem.”.\n- וְאֶת־ כָּל־ חֹמ֥וֹת יְרוּשָׁלִַ֖ם סָבִ֑יב נָֽתְצוּ֙ כָּל־ חֵ֣יל כַּשְׂדִּ֔ים אֲשֶׁ֖ר אֶת־ רַב־ טַבָּחִֽים (werset 14) oddano: „Całe wojsko Chaldejczyków, które było z dowódcą straży przybocznej, zburzyło też wszystkie mury wokół Jerozolimy.”.\n- וּמִדַּלּ֨וֹת הָעָ֜ם וְֽאֶת־ יֶ֥תֶר הָעָ֣ם׀ הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־ הַנֹּֽפְלִים֙ אֲשֶׁ֤ר נָֽפְלוּ֙ אֶל־ מֶ֣לֶךְ בָּבֶ֔ל וְאֵ֖ת יֶ֣תֶר הָֽאָמ֑וֹן הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן רַב־ טַבָּחִֽים (werset 15) oddano: „Natomiast spośród najuboższych z ludu oraz resztę ludu pozostałą w mieście, zbiegów, którzy przeszli do króla Babilonu, i resztę rzemieślników uprowadził na wygnanie Nebuzaradan, dowódca straży przybocznej.”.\n- וּמִדַּלּ֣וֹת הָאָ֔רֶץ הִשְׁאִ֕יר נְבוּזַרְאֲדָ֖ן רַב־ טַבָּחִ֑ים לְכֹרְמִ֖ים וּלְיֹגְבִֽים (werset 16) oddano: „Tylko część najuboższych w ziemi pozostawił Nebuzaradan, dowódca straży przybocznej, jako winiarzy i rolników.”.\n- וְאֶת־ עַמּוּדֵ֨י הַנְּחֹ֜שֶׁת אֲשֶׁ֣ר לְבֵית־ יְהוָ֗ה וְֽאֶת־ הַמְּכֹנ֞וֹת וְאֶת־ יָ֧ם הַנְּחֹ֛שֶׁת אֲשֶׁ֥ר בְּבֵית־ יְהוָ֖ה שִׁבְּר֣וּ כַשְׂדִּ֑ים וַיִּשְׂא֥וּ אֶת־ כָּל־ נְחֻשְׁתָּ֖ם בָּבֶֽלָה (werset 17) oddano: „A kolumny z brązu należące do domu PANA, podstawy oraz morze z brązu, które było w domu PANA, Chaldejczycy rozbili i cały ich brąz wywieźli do Babilonu.”.\n- וְאֶת־ הַ֠סִּרוֹת וְאֶת־ הַיָּעִ֨ים וְאֶת־ הַֽמְזַמְּר֜וֹת וְאֶת־ הַמִּזְרָקֹ֣ת וְאֶת־ הַכַּפּ֗וֹת וְאֵ֨ת כָּל־ כְּלֵ֧י הַנְּחֹ֛שֶׁת אֲשֶׁר־ יְשָׁרְת֥וּ בָהֶ֖ם לָקָֽחוּ (werset 18) oddano: „Zabrali też kotły, łopatki, nożyce, kropielnice, czasze i wszystkie naczynia z brązu, którymi pełniono służbę.”.\n- וְאֶת־ הַ֠סִּפִּים וְאֶת־ הַמַּחְתּ֨וֹת וְאֶת־ הַמִּזְרָק֜וֹת וְאֶת־ הַסִּיר֣וֹת וְאֶת־ הַמְּנֹר֗וֹת וְאֶת־ הַכַּפּוֹת֙ וְאֶת־ הַמְּנַקִי֔וֹת אֲשֶׁ֤ר זָהָב֙ זָהָ֔ב וַאֲשֶׁר־ כֶּ֖סֶף כָּ֑סֶף לָקַ֖ח רַב־ טַבָּחִֽים (werset 19) oddano: „A misy, kadzielnice, kropielnice, kotły, świeczniki, czasze i czary — wszystko, co było ze złota, jako złoto, a co ze srebra, jako srebro — zabrał dowódca straży przybocznej.”.\n- הָעַמּוּדִ֣ים׀ שְׁנַ֗יִם הַיָּ֤ם אֶחָד֙ וְהַבָּקָ֞ר שְׁנֵים־ עָשָׂ֤ר נְחֹ֙שֶׁת֙ אֲשֶׁר־ תַּ֣חַת הַמְּכֹנ֔וֹת אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהוָ֑ה לֹא־ הָיָ֣ה מִשְׁקָ֔ל לִנְחֻשְׁתָּ֖ם כָּל־ הַכֵּלִ֥ים הָאֵֽלֶּה (werset 20) oddano: „Co do dwóch kolumn, jednego morza i dwunastu wołów z brązu pod podstawami, które król Salomon uczynił dla domu PANA — nie dało się zważyć brązu wszystkich tych sprzętów.”.\n- וְהָעַמּוּדִ֗ים שְׁמֹנֶ֨ה עֶשְׂרֵ֤ה אַמָּה֙ הָעַמֻּ֣ד הָאֶחָ֔ד וְח֛וּט שְׁתֵּים־ עֶשְׂרֵ֥ה אַמָּ֖ה יְסֻבֶּ֑נּוּ וְעָבְי֛וֹ אַרְבַּ֥ע אַצְבָּע֖וֹת נָבֽוּב (werset 21) oddano: „A kolumny: jedna kolumna miała osiemnaście łokci wysokości, sznur dwunastu łokci ją opasywał, grubość jej wynosiła cztery palce i była wewnątrz pusta.”.\n- וְכֹתֶ֨רֶת עָלָ֜יו נְחֹ֗שֶׁת וְקוֹמַ֨ת הַכֹּתֶ֥רֶת הָאַחַת֮ חָמֵ֣שׁ אַמּוֹת֒ וּשְׂבָכָ֨ה וְרִמּוֹנִ֧ים עַֽל־ הַכּוֹתֶ֛רֶת סָבִ֖יב הַכֹּ֣ל נְחֹ֑שֶׁת וְכָאֵ֛לֶּה לַֽעַמּ֥וּד הַשֵּׁנִ֖י וְרִמּוֹנִֽים (werset 22) oddano: „Na niej była głowica z brązu; wysokość jednej głowicy wynosiła pięć łokci, a siatka i granaty były wokół głowicy — wszystko z brązu. Tak samo było na drugiej kolumnie z granatami.”.\n- וַיִּֽהְיוּ֙ הָֽרִמֹּנִ֔ים תִּשְׁעִ֥ים וְשִׁשָּׁ֖ה ר֑וּחָה כָּל־ הָרִמּוֹנִ֥ים מֵאָ֛ה עַל־ הַשְּׂבָכָ֖ה סָבִֽיב (werset 23) oddano: „I było dziewięćdziesiąt sześć granatów po bokach; wszystkich granatów na siatce wokół było sto.”.\n- וַיִּקַּ֣ח רַב־ טַבָּחִ֗ים אֶת־ שְׂרָיָה֙ כֹּהֵ֣ן הָרֹ֔אשׁ וְאֶת־ צְפַנְיָ֖ה כֹּהֵ֣ן הַמִּשְׁנֶ֑ה וְאֶת־ שְׁלֹ֖שֶׁת שֹׁמְרֵ֥י הַסַּֽף (werset 24) oddano: „Zabrał też dowódca straży przybocznej arcykapłana Serajasza, drugiego kapłana Sofoniasza i trzech strażników progu.”.\n- וּמִן־ הָעִ֡יר לָקַח֩ סָרִ֨יס אֶחָ֜ד אֲֽשֶׁר־ הָיָ֥ה פָקִ֣יד׀ עַל־ אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וְשִׁבְעָ֨ה אֲנָשִׁ֜ים מֵרֹאֵ֤י פְנֵי־ הַמֶּ֙לֶךְ֙ אֲשֶׁ֣ר נִמְצְא֣וּ בָעִ֔יר וְאֵ֗ת סֹפֵר֙ שַׂ֣ר הַצָּבָ֔א הַמַּצְבִּ֖א אֶת־ עַ֣ם הָאָ֑רֶץ וְשִׁשִּׁ֥ים אִישׁ֙ מֵעַ֣ם הָאָ֔רֶץ הַֽנִּמְצְאִ֖ים בְּת֥וֹךְ הָעִֽיר (werset 25) oddano: „A z miasta zabrał jednego dworzanina, który był przełożonym nad wojownikami, siedmiu ludzi z otoczenia króla, którzy znaleźli się w mieście, pisarza dowódcy wojska, który zaciągał lud ziemi do służby, oraz sześćdziesięciu mężczyzn z ludu ziemi znalezionych pośród miasta.”.\n- וַיִּקַּ֣ח אוֹתָ֔ם נְבוּזַרְאֲדָ֖ן רַב־ טַבָּחִ֑ים וַיֹּ֧לֶךְ אוֹתָ֛ם אֶל־ מֶ֥לֶךְ בָּבֶ֖ל רִבְלָֽתָה (werset 26) oddano: „Zabrał ich Nebuzaradan, dowódca straży przybocznej, i przyprowadził do króla Babilonu, do Ribli.”.\n- וַיַּכֶּ֣ה אוֹתָם֩ מֶ֨לֶךְ בָּבֶ֧ל וַיְמִתֵ֛ם בְּרִבְלָ֖ה בְּאֶ֣רֶץ חֲמָ֑ת וַיִּ֥גֶל יְהוּדָ֖ה מֵעַ֥ל אַדְמָתֽוֹ (werset 27) oddano: „Król Babilonu uderzył ich i zabił w Ribli, w ziemi Chamat. Tak Juda poszedł na wygnanie ze swojej ziemi.”.\n- זֶ֣ה הָעָ֔ם אֲשֶׁ֥ר הֶגְלָ֖ה נְבֽוּכַדְרֶאצַּ֑ר בִּשְׁנַת־ שֶׁ֕בַע יְהוּדִ֕ים שְׁלֹ֥שֶׁת אֲלָפִ֖ים וְעֶשְׂרִ֥ים וּשְׁלֹשָֽׁה (werset 28) oddano: „Oto lud, który uprowadził Nebukadnezar: w siódmym roku trzy tysiące dwudziestu trzech Judejczyków;”.\n- בִּשְׁנַ֛ת שְׁמוֹנֶ֥ה עֶשְׂרֵ֖ה לִנְבֽוּכַדְרֶאצַּ֑ר מִיר֣וּשָׁלִַ֔ם נֶ֕פֶשׁ שְׁמֹנֶ֥ה מֵא֖וֹת שְׁלֹשִׁ֥ים וּשְׁנָֽיִם (werset 29) oddano: „w osiemnastym roku Nebukadnezara z Jerozolimy osiemset trzydzieści dwie dusze;”.\n- בִּשְׁנַ֨ת שָׁלֹ֣שׁ וְעֶשְׂרִים֮ לִנְבֽוּכַדְרֶאצַּר֒ הֶגְלָ֗ה נְבֽוּזַרְאֲדָן֙ רַב־ טַבָּחִ֔ים יְהוּדִ֕ים נֶ֕פֶשׁ שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֣ים וַחֲמִשָּׁ֑ה כָּל־ נֶ֕פֶשׁ אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃ פ (werset 30) oddano: „w dwudziestym trzecim roku Nebukadnezara Nebuzaradan, dowódca straży przybocznej, uprowadził siedemset czterdzieści pięć dusz judejskich; wszystkich razem cztery tysiące sześćset dusz.”.\n- וַיְהִי֩ בִשְׁלֹשִׁ֨ים וָשֶׁ֜בַע שָׁנָ֗ה לְגָלוּת֙ יְהוֹיָכִ֣ן מֶֽלֶךְ־ יְהוּדָ֔ה בִּשְׁנֵ֤ים עָשָׂר֙ חֹ֔דֶשׁ בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה לַחֹ֑דֶשׁ נָשָׂ֡א אֱוִ֣יל מְרֹדַךְ֩ מֶ֨לֶךְ בָּבֶ֜ל בִּשְׁנַ֣ת מַלְכֻת֗וֹ אֶת־ רֹאשׁ֙ יְהוֹיָכִ֣ין מֶֽלֶךְ־ יְהוּדָ֔ה וַיֹּצֵ֥א אוֹת֖וֹ מִבֵּ֥ית (werset 31) oddano: „A stało się w trzydziestym siódmym roku wygnania Jojakina, króla Judy, w dwunastym miesiącu, dwudziestego piątego dnia miesiąca, że Ewil-Merodach, król Babilonu, w pierwszym roku swojego panowania podniósł głowę Jojakina, króla Judy, i wyprowadził go z domu więzienia.”.\n- וַיְדַבֵּ֥ר אִתּ֖וֹ טֹב֑וֹת וַיִּתֵּן֙ אֶת־ כִּסְא֔וֹ מִמַּ֗עַל לְכִסֵּ֧א אֲשֶׁ֥ר אִתּ֖וֹ בְּבָבֶֽל (werset 32) oddano: „Rozmawiał z nim łaskawie i ustawił jego tron wyżej niż trony królów, którzy byli z nim w Babilonie.”.\n- וְשִׁנָּ֕ה אֵ֖ת בִּגְדֵ֣י כִלְא֑וֹ וְאָכַ֨ל לֶ֧חֶם לְפָנָ֛יו תָּמִ֖יד כָּל־ יְמֵ֥י חַיָּֽו (werset 33) oddano: „Zmienił też jego szaty więzienne, a on jadał chleb przed nim stale przez wszystkie dni swojego życia.”.\n- וַאֲרֻחָת֗וֹ אֲרֻחַת֩ תָּמִ֨יד נִתְּנָה־ לּ֜וֹ מֵאֵ֧ת מֶֽלֶךְ־ בָּבֶ֛ל דְּבַר־ י֥וֹם בְּיוֹמ֖וֹ עַד־ י֣וֹם מוֹת֑וֹ כֹּ֖ל יְמֵ֥י חַיָּֽיו (werset 34) oddano: „A jego utrzymanie — stałe utrzymanie — było mu dawane od króla Babilonu każdego dnia na każdy dzień, aż do dnia jego śmierci, przez wszystkie dni jego życia.”.\n- Imię JHWH (lemat Strong H3068) występuje 6 razy — oddano je konsekwentnie jako PAN. Przekład bezpośredni z hebrajskiego tekstu WLC/OSHB (status recenzji: pending)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JER.52",
+      "title": "Osobiście",
+      "verseRefs": [
+        "JER.52.1",
+        "JER.52.2",
+        "JER.52.3",
+        "JER.52.4",
+        "JER.52.5",
+        "JER.52.6",
+        "JER.52.7",
+        "JER.52.8",
+        "JER.52.9",
+        "JER.52.10",
+        "JER.52.11",
+        "JER.52.12",
+        "JER.52.13",
+        "JER.52.14",
+        "JER.52.15",
+        "JER.52.16",
+        "JER.52.17",
+        "JER.52.18",
+        "JER.52.19",
+        "JER.52.20",
+        "JER.52.21",
+        "JER.52.22",
+        "JER.52.23",
+        "JER.52.24",
+        "JER.52.25",
+        "JER.52.26",
+        "JER.52.27",
+        "JER.52.28",
+        "JER.52.29",
+        "JER.52.30",
+        "JER.52.31",
+        "JER.52.32",
+        "JER.52.33",
+        "JER.52.34"
+      ],
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKsięga Jeremiasza nie kończy się na popiołach Jerozolimy, lecz na cichym, niespodziewanym geście miłosierdzia po trzydziestu siedmiu latach niewoli: król Babilonu podnosi głowę Jojakina, zdejmuje szaty więzienne i daje mu miejsce przy swoim stole. Bóg nigdy nie gasi do końca lampy nadziei.\n\nPytania: Czy w długim oczekiwaniu nie tracę wiary, że Bóg potrafi jeszcze podnieść moją głowę? Komu mogę dziś okazać cichą życzliwość i przywrócić godność?\n\nGest na dziś: wykonaj jeden prosty gest łaskawości wobec kogoś, kto długo dźwiga ciężki czas.\n\nModlitwa: PANIE, dziękuję Ci, że nawet po długiej nocy otwierasz drzwi więzienia i sadzasz przy stole nadziei. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

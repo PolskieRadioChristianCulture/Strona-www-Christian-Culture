@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.64.0",
+  "latestRevision": "0.65.0",
   "entries": [
+    {
+      "revision": "0.65.0",
+      "date": "2026-12-22",
+      "scope": "Księga Jeremiasza 51–52 — 2 końcowe rozdziały, 98 wersetów (cała Księga Jeremiasza 52/52 ukończona; 1057 / 1189 faktycznych plików JSON w data/bcc/chapters/)",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.64.0 (Jeremiasza 1–50, 1055 plików JSON po PR #159 muse.ai)",
+      "newReading": "Domknięto całą Księgę Jeremiasza (rozdziały 51–52 z hebrajskiego oryginału WLC/OSHB w czterech warstwach, status recenzji pending).",
+      "reason": "Opcja A zatwierdzona przez Prezesa Christian Culture — Cezarego Rogowskiego po zmergowaniu PR #159 (muse.ai).",
+      "approvedBy": "Prezes Christian Culture — Cezary Rogowski"
+    },
     {
       "revision": "0.64.0",
       "date": "2026-12-22",
