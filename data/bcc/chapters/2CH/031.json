@@ -1,0 +1,356 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "2CH",
+  "slug": "2-kronik",
+  "bookName": "Druga Księga Kronik",
+  "shortRef": "2 Krn 31",
+  "chapter": 31,
+  "chapterTitle": "Druga Księga Kronik — Rozdział 31",
+  "expectedVerseCount": 21,
+  "edition": "bcc-pl",
+  "revision": "0.38.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-2CH24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/2-kronik/31/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Oczyszczenie kraju i powrót do posiadłości",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Oddziały kapłanów i Lewitów",
+      "startVerse": 2,
+      "endVerse": 2
+    },
+    {
+      "title": "Udział króla i udział ludu",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Pierwociny, dziesięciny i stosy",
+      "startVerse": 5,
+      "endVerse": 10
+    },
+    {
+      "title": "Komory w domu PANA i nadzorcy",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Wydawanie darów i spisy rodowe",
+      "startVerse": 14,
+      "endVerse": 19
+    },
+    {
+      "title": "Dobre, prawe i prawdziwe przed PANEM",
+      "startVerse": 20,
+      "endVerse": 21
+    }
+  ],
+  "verses": [
+    {
+      "id": "2CH.31.1",
+      "number": 1,
+      "text": "A gdy to wszystko ukończono, wyszli wszyscy Izraelici, którzy się znajdowali, do miast Judy i rozbili słupy, ścięli aszery i zburzyli wyżyny i ołtarze z całej Judy, Beniamina, Efraima i Manassesa aż do końca; i wrócili wszyscy synowie Izraela, każdy do swojej posiadłości, do swoich miast.",
+      "sourceRefs": [
+        "orig.2CH.31.1"
+      ]
+    },
+    {
+      "id": "2CH.31.2",
+      "number": 2,
+      "text": "I Ezechiasz ustanowił oddziały kapłanów i Lewitów według ich oddziałów, każdego według jego służby, kapłanów i Lewitów, do ofiary całopalnej i ofiar pojednania, aby służyć, dziękować i chwalić w bramach obozów PANA.",
+      "sourceRefs": [
+        "orig.2CH.31.2"
+      ]
+    },
+    {
+      "id": "2CH.31.3",
+      "number": 3,
+      "text": "A udział króla z jego majątku był na ofiary całopalne: na ofiary całopalne poranne i wieczorne oraz ofiary całopalne szabatów, nowiów i świąt, jak napisano w Torze PANA.",
+      "sourceRefs": [
+        "orig.2CH.31.3"
+      ]
+    },
+    {
+      "id": "2CH.31.4",
+      "number": 4,
+      "text": "I rzekł do ludu, do mieszkańców Jerozolimy, aby dawali udział kapłanów i Lewitów, aby umocnili się w Torze PANA.",
+      "sourceRefs": [
+        "orig.2CH.31.4"
+      ]
+    },
+    {
+      "id": "2CH.31.5",
+      "number": 5,
+      "text": "A gdy słowo się rozeszło, synowie Izraela przynieśli obficie pierwociny zboża, moszczu, oliwy, miodu i wszelkiego plonu pola, i przynieśli dziesięcinę ze wszystkiego obficie.",
+      "sourceRefs": [
+        "orig.2CH.31.5"
+      ]
+    },
+    {
+      "id": "2CH.31.6",
+      "number": 6,
+      "text": "A synowie Izraela i Judy, mieszkający w miastach Judy, także oni przynieśli dziesięcinę z bydła i owiec i dziesięcinę świętości poświęconych PANU, ich Bogu, i złożyli stosy, stosy.",
+      "sourceRefs": [
+        "orig.2CH.31.6"
+      ]
+    },
+    {
+      "id": "2CH.31.7",
+      "number": 7,
+      "text": "W trzecim miesiącu zaczęli zakładać stosy, a w siódmym miesiącu ukończyli.",
+      "sourceRefs": [
+        "orig.2CH.31.7"
+      ]
+    },
+    {
+      "id": "2CH.31.8",
+      "number": 8,
+      "text": "I przyszli Ezechiasz i książęta i zobaczyli stosy, i błogosławili PANA i Jego lud Izraela.",
+      "sourceRefs": [
+        "orig.2CH.31.8"
+      ]
+    },
+    {
+      "id": "2CH.31.9",
+      "number": 9,
+      "text": "I Ezechiasz zapytał kapłanów i Lewitów o stosy.",
+      "sourceRefs": [
+        "orig.2CH.31.9"
+      ]
+    },
+    {
+      "id": "2CH.31.10",
+      "number": 10,
+      "text": "I rzekł do niego Azariasz kapłan, przełożony domu Sadoka, i rzekł: Odkąd zaczęto przynosić dar do domu PANA, jedliśmy, nasyciliśmy się i pozostało obficie, gdyż PAN błogosławił swojemu ludowi, a to, co pozostało, jest tym wielkim mnóstwem.",
+      "sourceRefs": [
+        "orig.2CH.31.10"
+      ]
+    },
+    {
+      "id": "2CH.31.11",
+      "number": 11,
+      "text": "I Ezechiasz rzekł, aby przygotować komory w domu PANA, i przygotowali.",
+      "sourceRefs": [
+        "orig.2CH.31.11"
+      ]
+    },
+    {
+      "id": "2CH.31.12",
+      "number": 12,
+      "text": "I przynieśli wiernie dar, dziesięcinę i świętości, a nad nimi przełożonym był Kananiasz Lewita, a Szimei, jego brat, drugi.",
+      "sourceRefs": [
+        "orig.2CH.31.12"
+      ]
+    },
+    {
+      "id": "2CH.31.13",
+      "number": 13,
+      "text": "A Jechiel, Azaziasz, Nachat, Asahel, Jerimot, Jozabad, Eliel, Jismakiasz, Machat i Benajasz byli nadzorcami z ręki Kananiasza i Szimejego, jego brata, według zarządzenia Ezechiasza króla i Azariasza, przełożonego domu Boga.",
+      "sourceRefs": [
+        "orig.2CH.31.13"
+      ]
+    },
+    {
+      "id": "2CH.31.14",
+      "number": 14,
+      "text": "A Kore, syn Imny, Lewita, odźwierny na wschodzie, był nad dobrowolnymi darami Boga, aby wydawać dar PANA i najświętsze świętości.",
+      "sourceRefs": [
+        "orig.2CH.31.14"
+      ]
+    },
+    {
+      "id": "2CH.31.15",
+      "number": 15,
+      "text": "A pod jego ręką byli Eden, Minjamin, Jeszua, Szemajasz, Amariasz i Szekaniasz w miastach kapłanów, wiernie, aby dawać ich braciom według oddziałów, wielkiemu jak małemu,",
+      "sourceRefs": [
+        "orig.2CH.31.15"
+      ]
+    },
+    {
+      "id": "2CH.31.16",
+      "number": 16,
+      "text": "oprócz ich spisu rodowego mężczyzn od trzech lat i wyżej, każdego przychodzącego do domu PANA według sprawy dnia w jego dniu, do ich służby w ich strażach według ich oddziałów;",
+      "sourceRefs": [
+        "orig.2CH.31.16"
+      ]
+    },
+    {
+      "id": "2CH.31.17",
+      "number": 17,
+      "text": "i spis kapłanów według domu ich ojców, i Lewitów od dwudziestu lat i wyżej w ich strażach według ich oddziałów,",
+      "sourceRefs": [
+        "orig.2CH.31.17"
+      ]
+    },
+    {
+      "id": "2CH.31.18",
+      "number": 18,
+      "text": "i spis wszystkich ich małych dzieci, ich żon, ich synów i ich córek, całego zgromadzenia, gdyż w swojej wierności poświęcali się świętości.",
+      "sourceRefs": [
+        "orig.2CH.31.18"
+      ]
+    },
+    {
+      "id": "2CH.31.19",
+      "number": 19,
+      "text": "A dla synów Aarona, kapłanów, na polach pastwisk ich miast, w każdym mieście, byli ludzie oznaczeni imiennie, aby dawać udziały każdemu mężczyźnie spośród kapłanów i każdemu spisanemu spośród Lewitów.",
+      "sourceRefs": [
+        "orig.2CH.31.19"
+      ]
+    },
+    {
+      "id": "2CH.31.20",
+      "number": 20,
+      "text": "I tak uczynił Ezechiasz w całej Judzie, i czynił to, co dobre, prawe i prawdziwe przed PANEM, swoim Bogiem.",
+      "sourceRefs": [
+        "orig.2CH.31.20"
+      ]
+    },
+    {
+      "id": "2CH.31.21",
+      "number": 21,
+      "text": "I w każdym dziele, które zaczął w służbie domu Boga, i w Torze, i w przykazaniu, aby szukać swojego Boga, czynił z całego swojego serca i powodziło mu się.",
+      "sourceRefs": [
+        "orig.2CH.31.21"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.2CH.31.1",
+      "verseNumber": 1,
+      "text": "וּכְכַלּ֣וֹת כָּל־ זֹ֗את יָצְא֨וּ כָּל־ יִשְׂרָאֵ֥ל הַֽנִּמְצְאִים֮ לְעָרֵ֣י יְהוּדָה֒ וַיְשַׁבְּר֣וּ הַמַּצֵּב֣וֹת וַיְגַדְּע֣וּ הָאֲשֵׁרִ֡ים וַיְנַתְּצ֣וּ אֶת־ הַ֠בָּמוֹת וְאֶת־ הַֽמִּזְבְּחֹ֞ת מִכָּל־ יְהוּדָ֧ה וּבִנְיָמִ֛ן וּבְאֶפְרַ֥יִם וּמְנַשֶּׁ֖ה עַד־ לְכַלֵּ֑ה וַיָּשׁ֜וּבוּ כָּל־ בְּנֵ֧י יִשְׂרָאֵ֛ל אִ֥ישׁ לַאֲחֻזָּת֖וֹ לְעָרֵיהֶֽם ׃ ס Lematy: וּכְכַלּ֣וֹת (3615); כָּל־ (3605); זֹ֗את (2063); יָצְא֨וּ (3318); כָּל־ (3605); יִשְׂרָאֵ֥ל (3478); הַֽנִּמְצְאִים֮ (4672); לְעָרֵ֣י (5892); יְהוּדָה֒ (3063); וַיְשַׁבְּר֣וּ (7665); הַמַּצֵּב֣וֹת (4676); וַיְגַדְּע֣וּ (1438); הָאֲשֵׁרִ֡ים (842); וַיְנַתְּצ֣וּ (5422); אֶת־ (853); הַ֠בָּמוֹת (1116); וְאֶת־ (853); הַֽמִּזְבְּחֹ֞ת (4196); מִכָּל־ (3605); יְהוּדָ֧ה (3063); וּבִנְיָמִ֛ן (1144); וּבְאֶפְרַ֥יִם (669); וּמְנַשֶּׁ֖ה (4519); עַד־ (5704); לְכַלֵּ֑ה (3615); וַיָּשׁ֜וּבוּ (7725); כָּל־ (3605); בְּנֵ֧י (1121); יִשְׂרָאֵ֛ל (3478); אִ֥ישׁ (376); לַאֲחֻזָּת֖וֹ (272); לְעָרֵיהֶֽם (5892)."
+    },
+    {
+      "id": "orig.2CH.31.2",
+      "verseNumber": 2,
+      "text": "וַיַּעֲמֵ֣ד יְחִזְקִיָּ֡הוּ אֶת־ מַחְלְק֣וֹת הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּם עַֽל־ מַחְלְקוֹתָ֞ם אִ֣ישׁ ׀ כְּפִ֣י עֲבֹדָת֗וֹ לַכֹּהֲנִים֙ וְלַלְוִיִּ֔ם לְעֹלָ֖ה וְלִשְׁלָמִ֑ים לְשָׁרֵת֙ וּלְהֹד֣וֹת וּלְהַלֵּ֔ל בְּשַׁעֲרֵ֖י מַחֲנ֥וֹת יְהוָֽה ׃ ס Lematy: וַיַּעֲמֵ֣ד (5975); יְחִזְקִיָּ֡הוּ (2396); אֶת־ (853); מַחְלְק֣וֹת (4256); הַכֹּהֲנִ֣ים (3548); וְ֠הַלְוִיִּם (3881); עַֽל־ (5921); מַחְלְקוֹתָ֞ם (4256); אִ֣ישׁ (376); כְּפִ֣י (6310); עֲבֹדָת֗וֹ (5656); לַכֹּהֲנִים֙ (3548); וְלַלְוִיִּ֔ם (3881); לְעֹלָ֖ה (5930); וְלִשְׁלָמִ֑ים (8002); לְשָׁרֵת֙ (8334); וּלְהֹד֣וֹת (3034); וּלְהַלֵּ֔ל (1984); בְּשַׁעֲרֵ֖י (8179); מַחֲנ֥וֹת (4264); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.31.3",
+      "verseNumber": 3,
+      "text": "וּמְנָת֩ הַמֶּ֨לֶךְ מִן־ רְכוּשׁ֜וֹ לָעֹל֗וֹת לְעֹלוֹת֙ הַבֹּ֣קֶר וְהָעֶ֔רֶב וְהָ֣עֹל֔וֹת לַשַּׁבָּת֖וֹת וְלֶחֳדָשִׁ֣ים וְלַמֹּעֲדִ֑ים כַּכָּת֖וּב בְּתוֹרַ֥ת יְהוָֽה ׃ Lematy: וּמְנָת֩ (4521); הַמֶּ֨לֶךְ (4428); מִן־ (4480); רְכוּשׁ֜וֹ (7399); לָעֹל֗וֹת (5930); לְעֹלוֹת֙ (5930); הַבֹּ֣קֶר (1242); וְהָעֶ֔רֶב (6153); וְהָ֣עֹל֔וֹת (5930); לַשַּׁבָּת֖וֹת (7676); וְלֶחֳדָשִׁ֣ים (2320); וְלַמֹּעֲדִ֑ים (4150); כַּכָּת֖וּב (3789); בְּתוֹרַ֥ת (8451); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.31.4",
+      "verseNumber": 4,
+      "text": "וַיֹּ֤אמֶר לָעָם֙ לְיוֹשְׁבֵ֣י יְרוּשָׁלִַ֔ם לָתֵ֕ת מְנָ֥ת הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם לְמַ֥עַן יֶחֶזְק֖וּ בְּתוֹרַ֥ת יְהוָֽה ׃ Lematy: וַיֹּ֤אמֶר (559); לָעָם֙ (5971); לְיוֹשְׁבֵ֣י (3427); יְרוּשָׁלִַ֔ם (3389); לָתֵ֕ת (5414); מְנָ֥ת (4521); הַכֹּהֲנִ֖ים (3548); וְהַלְוִיִּ֑ם (3881); לְמַ֥עַן (4616); יֶחֶזְק֖וּ (2388); בְּתוֹרַ֥ת (8451); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.31.5",
+      "verseNumber": 5,
+      "text": "וְכִפְרֹ֣ץ הַדָּבָ֗ר הִרְבּ֤וּ בְנֵֽי־ יִשְׂרָאֵל֙ רֵאשִׁ֣ית דָּגָ֗ן תִּיר֤וֹשׁ וְיִצְהָר֙ וּדְבַ֔שׁ וְכֹ֖ל תְּבוּאַ֣ת שָׂדֶ֑ה וּמַעְשַׂ֥ר הַכֹּ֛ל לָרֹ֖ב הֵבִֽיאוּ ׃ Lematy: וְכִפְרֹ֣ץ (6555); הַדָּבָ֗ר (1697); הִרְבּ֤וּ (7235); בְנֵֽי־ (1121); יִשְׂרָאֵל֙ (3478); רֵאשִׁ֣ית (7225); דָּגָ֗ן (1715); תִּיר֤וֹשׁ (8492); וְיִצְהָר֙ (3323); וּדְבַ֔שׁ (1706); וְכֹ֖ל (3605); תְּבוּאַ֣ת (8393); שָׂדֶ֑ה (7704); וּמַעְשַׂ֥ר (4643); הַכֹּ֛ל (3605); לָרֹ֖ב (7230); הֵבִֽיאוּ (935)."
+    },
+    {
+      "id": "orig.2CH.31.6",
+      "verseNumber": 6,
+      "text": "וּבְנֵ֧י יִשְׂרָאֵ֣ל וִֽיהוּדָ֗ה הַיּֽוֹשְׁבִים֮ בְּעָרֵ֣י יְהוּדָה֒ גַּם־ הֵ֗ם מַעְשַׂ֤ר בָּקָר֙ וָצֹ֔אן וּמַעְשַׂ֣ר קָֽדָשִׁ֔ים הַמְקֻדָּשִׁ֖ים לַיהוָ֣ה אֱלֹהֵיהֶ֑ם הֵבִ֕יאוּ וַֽיִּתְּנ֖וּ עֲרֵמ֥וֹת עֲרֵמֽוֹת ׃ ס Lematy: וּבְנֵ֧י (1121); יִשְׂרָאֵ֣ל (3478); וִֽיהוּדָ֗ה (3063); הַיּֽוֹשְׁבִים֮ (3427); בְּעָרֵ֣י (5892); יְהוּדָה֒ (3063); גַּם־ (1571); הֵ֗ם (1992); מַעְשַׂ֤ר (4643); בָּקָר֙ (1241); וָצֹ֔אן (6629); וּמַעְשַׂ֣ר (4643); קָֽדָשִׁ֔ים (6944); הַמְקֻדָּשִׁ֖ים (6942); לַיהוָ֣ה (3068); אֱלֹהֵיהֶ֑ם (430); הֵבִ֕יאוּ (935); וַֽיִּתְּנ֖וּ (5414); עֲרֵמ֥וֹת (6194); עֲרֵמֽוֹת (6194)."
+    },
+    {
+      "id": "orig.2CH.31.7",
+      "verseNumber": 7,
+      "text": "בַּחֹ֨דֶשׁ֙ הַשְּׁלִשִׁ֔י הֵחֵ֥לּוּ הָעֲרֵמ֖וֹת לְיִסּ֑וֹד וּבַחֹ֥דֶשׁ הַשְּׁבִיעִ֖י כִּלּֽוּ ׃ ס Lematy: בַּחֹ֨דֶשׁ֙ (2320); הַשְּׁלִשִׁ֔י (7992); הֵחֵ֥לּוּ (2490); הָעֲרֵמ֖וֹת (6194); לְיִסּ֑וֹד (3245); וּבַחֹ֥דֶשׁ (2320); הַשְּׁבִיעִ֖י (7637); כִּלּֽוּ (3615)."
+    },
+    {
+      "id": "orig.2CH.31.8",
+      "verseNumber": 8,
+      "text": "וַיָּבֹ֨אוּ֙ יְחִזְקִיָּ֣הוּ וְהַשָּׂרִ֔ים וַיִּרְא֖וּ אֶת־ הָעֲרֵמ֑וֹת וַֽיְבָרֲכוּ֙ אֶת־ יְהוָ֔ה וְאֵ֖ת עַמּ֥וֹ יִשְׂרָאֵֽל ׃ פ Lematy: וַיָּבֹ֨אוּ֙ (935); יְחִזְקִיָּ֣הוּ (2396); וְהַשָּׂרִ֔ים (8269); וַיִּרְא֖וּ (7200); אֶת־ (853); הָעֲרֵמ֑וֹת (6194); וַֽיְבָרֲכוּ֙ (1288); אֶת־ (853); יְהוָ֔ה (3068); וְאֵ֖ת (853); עַמּ֥וֹ (5971); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.2CH.31.9",
+      "verseNumber": 9,
+      "text": "וַיִּדְרֹ֣שׁ יְחִזְקִיָּ֗הוּ עַל־ הַכֹּֽהֲנִ֛ים וְהַלְוִיִּ֖ם עַל־ הָעֲרֵמֽוֹת ׃ Lematy: וַיִּדְרֹ֣שׁ (1875); יְחִזְקִיָּ֗הוּ (2396); עַל־ (5921); הַכֹּֽהֲנִ֛ים (3548); וְהַלְוִיִּ֖ם (3881); עַל־ (5921); הָעֲרֵמֽוֹת (6194)."
+    },
+    {
+      "id": "orig.2CH.31.10",
+      "verseNumber": 10,
+      "text": "וַיֹּ֣אמֶר אֵלָ֗יו עֲזַרְיָ֧הוּ הַכֹּהֵ֛ן הָרֹ֖אשׁ לְבֵ֣ית צָד֑וֹק וַ֠יֹּאמֶר מֵהָחֵ֨ל הַתְּרוּמָ֜ה לָבִ֣יא בֵית־ יְהוָ֗ה אָכ֨וֹל וְשָׂב֤וֹעַ וְהוֹתֵר֙ עַד־ לָר֔וֹב כִּ֤י יְהוָה֙ בֵּרַ֣ךְ אֶת־ עַמּ֔וֹ וְהַנּוֹתָ֖ר אֶת־ הֶהָמ֥וֹן הַזֶּֽה ׃ ס Lematy: וַיֹּ֣אמֶר (559); אֵלָ֗יו (413); עֲזַרְיָ֧הוּ (5838); הַכֹּהֵ֛ן (3548); הָרֹ֖אשׁ (7218); לְבֵ֣ית (1004); צָד֑וֹק (6659); וַ֠יֹּאמֶר (559); מֵהָחֵ֨ל (2490); הַתְּרוּמָ֜ה (8641); לָבִ֣יא (935); בֵית־ (1004); יְהוָ֗ה (3068); אָכ֨וֹל (398); וְשָׂב֤וֹעַ (7646); וְהוֹתֵר֙ (3498); עַד־ (5704); לָר֔וֹב (7230); כִּ֤י (3588); יְהוָה֙ (3068); בֵּרַ֣ךְ (1288); אֶת־ (853); עַמּ֔וֹ (5971); וְהַנּוֹתָ֖ר (3498); אֶת־ (853); הֶהָמ֥וֹן (1995); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.2CH.31.11",
+      "verseNumber": 11,
+      "text": "וַיֹּ֣אמֶר יְחִזְקִיָּ֗הוּ לְהָכִ֧ין לְשָׁכ֛וֹת בְּבֵ֥ית יְהוָ֖ה וַיָּכִֽינוּ ׃ Lematy: וַיֹּ֣אמֶר (559); יְחִזְקִיָּ֗הוּ (2396); לְהָכִ֧ין (3559); לְשָׁכ֛וֹת (3957); בְּבֵ֥ית (1004); יְהוָ֖ה (3068); וַיָּכִֽינוּ (3559)."
+    },
+    {
+      "id": "orig.2CH.31.12",
+      "verseNumber": 12,
+      "text": "וַיָּבִ֨יאוּ אֶת־ הַתְּרוּמָ֧ה וְהַֽמַּעֲשֵׂ֛ר וְהַקֳּדָשִׁ֖ים בֶּאֱמוּנָ֑ה וַעֲלֵיהֶ֤ם נָגִיד֙ כונניהו הַלֵּוִ֔י וְשִׁמְעִ֥י אָחִ֖יהוּ מִשְׁנֶֽה ׃ Lematy: וַיָּבִ֨יאוּ (935); אֶת־ (853); הַתְּרוּמָ֧ה (8641); וְהַֽמַּעֲשֵׂ֛ר (4643); וְהַקֳּדָשִׁ֖ים (6944); בֶּאֱמוּנָ֑ה (530); וַעֲלֵיהֶ֤ם (5921); נָגִיד֙ (5057); כונניהו (3562); הַלֵּוִ֔י (3881); וְשִׁמְעִ֥י (8096); אָחִ֖יהוּ (251); מִשְׁנֶֽה (4932)."
+    },
+    {
+      "id": "orig.2CH.31.13",
+      "verseNumber": 13,
+      "text": "וִֽיחִיאֵ֡ל וַ֠עֲזַזְיָהוּ וְנַ֨חַת וַעֲשָׂהאֵ֜ל וִֽירִימ֤וֹת וְיוֹזָבָד֙ וֶאֱלִיאֵ֣ל וְיִסְמַכְיָ֔הוּ וּמַ֖חַת וּבְנָיָ֑הוּ פְּקִידִ֗ים מִיַּ֤ד כונניהו וְשִׁמְעִ֣י אָחִ֔יו בְּמִפְקַד֙ יְחִזְקִיָּ֣הוּ הַמֶּ֔לֶךְ וַעֲזַרְיָ֖הוּ נְגִ֥יד בֵּית־ הָאֱלֹהִֽים ׃ Lematy: וִֽיחִיאֵ֡ל (3171); וַ֠עֲזַזְיָהוּ (5812); וְנַ֨חַת (5184); וַעֲשָׂהאֵ֜ל (6214); וִֽירִימ֤וֹת (3406); וְיוֹזָבָד֙ (3107); וֶאֱלִיאֵ֣ל (447); וְיִסְמַכְיָ֔הוּ (3253); וּמַ֖חַת (4287); וּבְנָיָ֑הוּ (1141); פְּקִידִ֗ים (6496); מִיַּ֤ד (3027); כונניהו (3562); וְשִׁמְעִ֣י (8096); אָחִ֔יו (251); בְּמִפְקַד֙ (4662); יְחִזְקִיָּ֣הוּ (2396); הַמֶּ֔לֶךְ (4428); וַעֲזַרְיָ֖הוּ (5838); נְגִ֥יד (5057); בֵּית־ (1004); הָאֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.2CH.31.14",
+      "verseNumber": 14,
+      "text": "וְקוֹרֵ֨א בֶן־ יִמְנָ֤ה הַלֵּוִי֙ הַשּׁוֹעֵ֣ר לַמִּזְרָ֔חָה עַ֖ל נִדְב֣וֹת הָאֱלֹהִ֑ים לָתֵת֙ תְּרוּמַ֣ת יְהוָ֔ה וְקָדְשֵׁ֖י הַקֳּדָשִֽׁים ׃ Lematy: וְקוֹרֵ֨א (6981); בֶן־ (1121); יִמְנָ֤ה (3232); הַלֵּוִי֙ (3881); הַשּׁוֹעֵ֣ר (7778); לַמִּזְרָ֔חָה (4217); עַ֖ל (5921); נִדְב֣וֹת (5071); הָאֱלֹהִ֑ים (430); לָתֵת֙ (5414); תְּרוּמַ֣ת (8641); יְהוָ֔ה (3068); וְקָדְשֵׁ֖י (6944); הַקֳּדָשִֽׁים (6944)."
+    },
+    {
+      "id": "orig.2CH.31.15",
+      "verseNumber": 15,
+      "text": "וְעַל־ יָד֡וֹ עֵ֣דֶן וּ֠מִנְיָמִן וְיֵשׁ֨וּעַ וּֽשְׁמַֽעְיָ֜הוּ אֲמַרְיָ֧הוּ וּשְׁכַנְיָ֛הוּ בְּעָרֵ֥י הַכֹּהֲנִ֖ים בֶּאֱמוּנָ֑ה לָתֵ֤ת לַאֲחֵיהֶם֙ בְּמַחְלְק֔וֹת כַּגָּד֖וֹל כַּקָּטָֽן ׃ Lematy: וְעַל־ (5921); יָד֡וֹ (3027); עֵ֣דֶן (5731); וּ֠מִנְיָמִן (4509); וְיֵשׁ֨וּעַ (3442); וּֽשְׁמַֽעְיָ֜הוּ (8098); אֲמַרְיָ֧הוּ (568); וּשְׁכַנְיָ֛הוּ (7935); בְּעָרֵ֥י (5892); הַכֹּהֲנִ֖ים (3548); בֶּאֱמוּנָ֑ה (530); לָתֵ֤ת (5414); לַאֲחֵיהֶם֙ (251); בְּמַחְלְק֔וֹת (4256); כַּגָּד֖וֹל (1419); כַּקָּטָֽן (6996)."
+    },
+    {
+      "id": "orig.2CH.31.16",
+      "verseNumber": 16,
+      "text": "מִלְּבַ֞ד הִתְיַחְשָׂ֣ם לִזְכָרִ֗ים מִבֶּ֨ן שָׁל֤וֹשׁ שָׁנִים֙ וּלְמַ֔עְלָה לְכָל־ הַבָּ֥א לְבֵית־ יְהוָ֖ה לִדְבַר־ י֣וֹם בְּיוֹמ֑וֹ לַעֲב֣וֹדָתָ֔ם בְּמִשְׁמְרוֹתָ֖ם כְּמַחְלְקוֹתֵיהֶֽם ׃ Lematy: מִלְּבַ֞ד (905); הִתְיַחְשָׂ֣ם (3187); לִזְכָרִ֗ים (2145); מִבֶּ֨ן (1121); שָׁל֤וֹשׁ (7969); שָׁנִים֙ (8141); וּלְמַ֔עְלָה (4605); לְכָל־ (3605); הַבָּ֥א (935); לְבֵית־ (1004); יְהוָ֖ה (3068); לִדְבַר־ (1697); י֣וֹם (3117); בְּיוֹמ֑וֹ (3117); לַעֲב֣וֹדָתָ֔ם (5656); בְּמִשְׁמְרוֹתָ֖ם (4931); כְּמַחְלְקוֹתֵיהֶֽם (4256)."
+    },
+    {
+      "id": "orig.2CH.31.17",
+      "verseNumber": 17,
+      "text": "וְאֵ֨ת הִתְיַחֵ֤שׂ הַכֹּהֲנִים֙ לְבֵ֣ית אֲבוֹתֵיהֶ֔ם וְהַ֨לְוִיִּ֔ם מִבֶּ֛ן עֶשְׂרִ֥ים שָׁנָ֖ה וּלְמָ֑עְלָה בְּמִשְׁמְרוֹתֵיהֶ֖ם בְּמַחְלְקוֹתֵיהֶֽם ׃ Lematy: וְאֵ֨ת (853); הִתְיַחֵ֤שׂ (3187); הַכֹּהֲנִים֙ (3548); לְבֵ֣ית (1004); אֲבוֹתֵיהֶ֔ם (1); וְהַ֨לְוִיִּ֔ם (3881); מִבֶּ֛ן (1121); עֶשְׂרִ֥ים (6242); שָׁנָ֖ה (8141); וּלְמָ֑עְלָה (4605); בְּמִשְׁמְרוֹתֵיהֶ֖ם (4931); בְּמַחְלְקוֹתֵיהֶֽם (4256)."
+    },
+    {
+      "id": "orig.2CH.31.18",
+      "verseNumber": 18,
+      "text": "וּלְהִתְיַחֵ֗שׂ בְּכָל־ טַפָּ֧ם נְשֵׁיהֶ֛ם וּבְנֵיהֶ֥ם וּבְנוֹתֵיהֶ֖ם לְכָל־ קָהָ֑ל כִּ֥י בֶאֱמוּנָתָ֖ם יִתְקַדְּשׁוּ־ קֹֽדֶשׁ ׃ Lematy: וּלְהִתְיַחֵ֗שׂ (3187); בְּכָל־ (3605); טַפָּ֧ם (2945); נְשֵׁיהֶ֛ם (802); וּבְנֵיהֶ֥ם (1121); וּבְנוֹתֵיהֶ֖ם (1323); לְכָל־ (3605); קָהָ֑ל (6951); כִּ֥י (3588); בֶאֱמוּנָתָ֖ם (530); יִתְקַדְּשׁוּ־ (6942); קֹֽדֶשׁ (6944)."
+    },
+    {
+      "id": "orig.2CH.31.19",
+      "verseNumber": 19,
+      "text": "וְלִבְנֵי֩ אַהֲרֹ֨ן הַכֹּהֲנִ֜ים בִּשְׂדֵ֨י מִגְרַ֤שׁ עָרֵיהֶם֙ בְּכָל־ עִ֣יר וָעִ֔יר אֲנָשִׁ֕ים אֲשֶׁ֥ר נִקְּב֖וּ בְּשֵׁמ֑וֹת לָתֵ֣ת מָנ֗וֹת לְכָל־ זָכָר֙ בַּכֹּ֣הֲנִ֔ים וּלְכָל־ הִתְיַחֵ֖שׂ בַּלְוִיִּֽם ׃ Lematy: וְלִבְנֵי֩ (1121); אַהֲרֹ֨ן (175); הַכֹּהֲנִ֜ים (3548); בִּשְׂדֵ֨י (7704); מִגְרַ֤שׁ (4054); עָרֵיהֶם֙ (5892); בְּכָל־ (3605); עִ֣יר (5892); וָעִ֔יר (5892); אֲנָשִׁ֕ים (376); אֲשֶׁ֥ר (834); נִקְּב֖וּ (5344); בְּשֵׁמ֑וֹת (8034); לָתֵ֣ת (5414); מָנ֗וֹת (4490); לְכָל־ (3605); זָכָר֙ (2145); בַּכֹּ֣הֲנִ֔ים (3548); וּלְכָל־ (3605); הִתְיַחֵ֖שׂ (3187); בַּלְוִיִּֽם (3881)."
+    },
+    {
+      "id": "orig.2CH.31.20",
+      "verseNumber": 20,
+      "text": "וַיַּ֧עַשׂ כָּזֹ֛את יְחִזְקִיָּ֖הוּ בְּכָל־ יְהוּדָ֑ה וַיַּ֨עַשׂ הַטּ֤וֹב וְהַיָּשָׁר֙ וְהָ֣אֱמֶ֔ת לִפְנֵ֖י יְהוָ֥ה אֱלֹהָֽיו ׃ Lematy: וַיַּ֧עַשׂ (6213); כָּזֹ֛את (2063); יְחִזְקִיָּ֖הוּ (2396); בְּכָל־ (3605); יְהוּדָ֑ה (3063); וַיַּ֨עַשׂ (6213); הַטּ֤וֹב (2896); וְהַיָּשָׁר֙ (3477); וְהָ֣אֱמֶ֔ת (571); לִפְנֵ֖י (6440); יְהוָ֥ה (3068); אֱלֹהָֽיו (430)."
+    },
+    {
+      "id": "orig.2CH.31.21",
+      "verseNumber": 21,
+      "text": "וּבְכָֽל־ מַעֲשֶׂ֞ה אֲשֶׁר־ הֵחֵ֣ל ׀ בַּעֲבוֹדַ֣ת בֵּית־ הָאֱלֹהִ֗ים וּבַתּוֹרָה֙ וּבַמִּצְוָ֔ה לִדְרֹ֖שׁ לֵֽאלֹהָ֑יו בְּכָל־ לְבָב֥וֹ עָשָׂ֖ה וְהִצְלִֽיחַ ׃ פ Lematy: וּבְכָֽל־ (3605); מַעֲשֶׂ֞ה (4639); אֲשֶׁר־ (834); הֵחֵ֣ל (2490); בַּעֲבוֹדַ֣ת (5656); בֵּית־ (1004); הָאֱלֹהִ֗ים (430); וּבַתּוֹרָה֙ (8451); וּבַמִּצְוָ֔ה (4687); לִדְרֹ֖שׁ (1875); לֵֽאלֹהָ֑יו (430); בְּכָל־ (3605); לְבָב֥וֹ (3824); עָשָׂ֖ה (6213); וְהִצְלִֽיחַ (6743)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.2CH.31",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: ukończenie święta i wyjście do miast Judy → rozbicie słupów, ścięcie aszer, zburzenie wyżyn i ołtarzy → powrót każdego do posiadłości → oddziały kapłanów i Lewitów do służby, dziękowania i chwały → udział króla na ofiary poranne, wieczorne, szabatowe, nowiów i świąt → udział ludu dla kapłanów i Lewitów → pierwociny i dziesięcina ze wszystkiego obficie → dziesięcina z bydła, owiec i świętości, stosy → stosy od trzeciego do siódmego miesiąca → Ezechiasz i książęta błogosławiący PANA i Jego lud → pytanie o stosy → odpowiedź Azariasza o nasyceniu i wielkim mnóstwie → komory w domu PANA → wierne przyniesienie daru, dziesięciny i świętości pod Kananiaszem i Szimeim → nadzorcy według zarządzenia króla i Azariasza → Kore nad dobrowolnymi darami → pomocnicy w miastach kapłanów, wielkiemu jak małemu → spis mężczyzn od trzech lat w służbie domu PANA → spis kapłanów i Lewitów od dwudziestu lat → spis małych dzieci, żon, synów i córek → ludzie imiennie oznaczeni dla synów Aarona → dobre, prawe i prawdziwe przed PANEM → dzieło z całego serca i powodzenie.\n- וככלות כל־ זאת יצאו כל־ ישׂראל הנמצאים לערי יהודה וישׁברו המצבות ויגדעו האשׁרים וינתצו את־ הבמות ואת־ המזבחת מכל־ יהודה ובנימן ובאפרים ומנשׁה עד־ לכלה וישׁובו כל־ בני ישׂראל אישׁ לאחזתו לעריהם ׃ ס (werset pierwszy) oddano „A gdy to wszystko ukończono, wyszli wszyscy Izraelici, którzy się znajdowali, do miast Judy i rozbili słupy, ścięli aszery i zburzyli wyżyny i ołtarze z całej Judy, Beniamina, Efraima i Manassesa aż do końca; i wrócili wszyscy synowie Izraela, każdy do swojej posiadłości, do swoich miast.” — karta decyzji.\n- ויעמד יחזקיהו את־ מחלקות הכהנים והלוים על־ מחלקותם אישׁ ׀ כפי עבדתו לכהנים וללוים לעלה ולשׁלמים לשׁרת ולהדות ולהלל בשׁערי מחנות יהוה ׃ ס (werset drugi) oddano „I Ezechiasz ustanowił oddziały kapłanów i Lewitów według ich oddziałów, każdego według jego służby, kapłanów i Lewitów, do ofiary całopalnej i ofiar pojednania, aby służyć, dziękować i chwalić w bramach obozów PANA.” — karta decyzji.\n- ומנת המלך מן־ רכושׁו לעלות לעלות הבקר והערב והעלות לשׁבתות ולחדשׁים ולמעדים ככתוב בתורת יהוה ׃ (werset trzeci) oddano „A udział króla z jego majątku był na ofiary całopalne: na ofiary całopalne poranne i wieczorne oraz ofiary całopalne szabatów, nowiów i świąt, jak napisano w Torze PANA.” — karta decyzji.\n- ויאמר לעם ליושׁבי ירושׁלם לתת מנת הכהנים והלוים למען יחזקו בתורת יהוה ׃ (werset czwarty) oddano „I rzekł do ludu, do mieszkańców Jerozolimy, aby dawali udział kapłanów i Lewitów, aby umocnili się w Torze PANA.” — karta decyzji.\n- וכפרץ הדבר הרבו בני־ ישׂראל ראשׁית דגן תירושׁ ויצהר ודבשׁ וכל תבואת שׂדה ומעשׂר הכל לרב הביאו ׃ (werset piąty) oddano „A gdy słowo się rozeszło, synowie Izraela przynieśli obficie pierwociny zboża, moszczu, oliwy, miodu i wszelkiego plonu pola, i przynieśli dziesięcinę ze wszystkiego obficie.” — karta decyzji.\n- ובני ישׂראל ויהודה היושׁבים בערי יהודה גם־ הם מעשׂר בקר וצאן ומעשׂר קדשׁים המקדשׁים ליהוה אלהיהם הביאו ויתנו ערמות ערמות ׃ ס (werset szósty) oddano „A synowie Izraela i Judy, mieszkający w miastach Judy, także oni przynieśli dziesięcinę z bydła i owiec i dziesięcinę świętości poświęconych PANU, ich Bogu, i złożyli stosy, stosy.” — karta decyzji.\n- בחדשׁ השׁלשׁי החלו הערמות ליסוד ובחדשׁ השׁביעי כלו ׃ ס (werset siódmy) oddano „W trzecim miesiącu zaczęli zakładać stosy, a w siódmym miesiącu ukończyli.” — karta decyzji.\n- ויבאו יחזקיהו והשׂרים ויראו את־ הערמות ויברכו את־ יהוה ואת עמו ישׂראל ׃ פ (werset ósmy) oddano „I przyszli Ezechiasz i książęta i zobaczyli stosy, i błogosławili PANA i Jego lud Izraela.” — karta decyzji.\n- וידרשׁ יחזקיהו על־ הכהנים והלוים על־ הערמות ׃ (werset dziewiąty) oddano „I Ezechiasz zapytał kapłanów i Lewitów o stosy.” — karta decyzji.\n- ויאמר אליו עזריהו הכהן הראשׁ לבית צדוק ויאמר מהחל התרומה לביא בית־ יהוה אכול ושׂבוע והותר עד־ לרוב כי יהוה ברך את־ עמו והנותר את־ ההמון הזה ׃ ס (werset dziesiąty) oddano „I rzekł do niego Azariasz kapłan, przełożony domu Sadoka, i rzekł: Odkąd zaczęto przynosić dar do domu PANA, jedliśmy, nasyciliśmy się i pozostało obficie, gdyż PAN błogosławił swojemu ludowi, a to, co pozostało, jest tym wielkim mnóstwem.” — karta decyzji.\n- ויאמר יחזקיהו להכין לשׁכות בבית יהוה ויכינו ׃ (werset jedenasty) oddano „I Ezechiasz rzekł, aby przygotować komory w domu PANA, i przygotowali.” — karta decyzji.\n- ויביאו את־ התרומה והמעשׂר והקדשׁים באמונה ועליהם נגיד כונניהו הלוי ושׁמעי אחיהו משׁנה ׃ (werset dwunasty) oddano „I przynieśli wiernie dar, dziesięcinę i świętości, a nad nimi przełożonym był Kananiasz Lewita, a Szimei, jego brat, drugi.” — karta decyzji. Ketiw/qere: ketiw כונניהו, qere כָּֽנַנְיָ֣הוּ; Przekład za qere — osobna karta decyzji.\n- ויחיאל ועזזיהו ונחת ועשׂהאל וירימות ויוזבד ואליאל ויסמכיהו ומחת ובניהו פקידים מיד כונניהו ושׁמעי אחיו במפקד יחזקיהו המלך ועזריהו נגיד בית־ האלהים ׃ (werset trzynasty) oddano „A Jechiel, Azaziasz, Nachat, Asahel, Jerimot, Jozabad, Eliel, Jismakiasz, Machat i Benajasz byli nadzorcami z ręki Kananiasza i Szimejego, jego brata, według zarządzenia Ezechiasza króla i Azariasza, przełożonego domu Boga.” — karta decyzji. Ketiw/qere: ketiw כונניהו, qere כָּֽנַנְיָ֨הוּ֙; Przekład za qere — osobna karta decyzji.\n- וקורא בן־ ימנה הלוי השׁוער למזרחה על נדבות האלהים לתת תרומת יהוה וקדשׁי הקדשׁים ׃ (werset czternasty) oddano „A Kore, syn Imny, Lewita, odźwierny na wschodzie, był nad dobrowolnymi darami Boga, aby wydawać dar PANA i najświętsze świętości.” — karta decyzji.\n- ועל־ ידו עדן ומנימן וישׁוע ושׁמעיהו אמריהו ושׁכניהו בערי הכהנים באמונה לתת לאחיהם במחלקות כגדול כקטן ׃ (werset piętnasty) oddano „A pod jego ręką byli Eden, Minjamin, Jeszua, Szemajasz, Amariasz i Szekaniasz w miastach kapłanów, wiernie, aby dawać ich braciom według oddziałów, wielkiemu jak małemu,” — karta decyzji.\n- מלבד התיחשׂם לזכרים מבן שׁלושׁ שׁנים ולמעלה לכל־ הבא לבית־ יהוה לדבר־ יום ביומו לעבודתם במשׁמרותם כמחלקותיהם ׃ (werset szesnasty) oddano „oprócz ich spisu rodowego mężczyzn od trzech lat i wyżej, każdego przychodzącego do domu PANA według sprawy dnia w jego dniu, do ich służby w ich strażach według ich oddziałów;” — karta decyzji.\n- ואת התיחשׂ הכהנים לבית אבותיהם והלוים מבן עשׂרים שׁנה ולמעלה במשׁמרותיהם במחלקותיהם ׃ (werset siedemnasty) oddano „i spis kapłanów według domu ich ojców, i Lewitów od dwudziestu lat i wyżej w ich strażach według ich oddziałów,” — karta decyzji.\n- ולהתיחשׂ בכל־ טפם נשׁיהם ובניהם ובנותיהם לכל־ קהל כי באמונתם יתקדשׁו־ קדשׁ ׃ (werset osiemnasty) oddano „i spis wszystkich ich małych dzieci, ich żon, ich synów i ich córek, całego zgromadzenia, gdyż w swojej wierności poświęcali się świętości.” — karta decyzji.\n- ולבני אהרן הכהנים בשׂדי מגרשׁ עריהם בכל־ עיר ועיר אנשׁים אשׁר נקבו בשׁמות לתת מנות לכל־ זכר בכהנים ולכל־ התיחשׂ בלוים ׃ (werset dziewiętnasty) oddano „A dla synów Aarona, kapłanów, na polach pastwisk ich miast, w każdym mieście, byli ludzie oznaczeni imiennie, aby dawać udziały każdemu mężczyźnie spośród kapłanów i każdemu spisanemu spośród Lewitów.” — karta decyzji.\n- ויעשׂ כזאת יחזקיהו בכל־ יהודה ויעשׂ הטוב והישׁר והאמת לפני יהוה אלהיו ׃ (werset dwudziesty) oddano „I tak uczynił Ezechiasz w całej Judzie, i czynił to, co dobre, prawe i prawdziwe przed PANEM, swoim Bogiem.” — karta decyzji.\n- ובכל־ מעשׂה אשׁר־ החל ׀ בעבודת בית־ האלהים ובתורה ובמצוה לדרשׁ לאלהיו בכל־ לבבו עשׂה והצליח ׃ פ (werset dwudziesty pierwszy) oddano „I w każdym dziele, które zaczął w służbie domu Boga, i w Torze, i w przykazaniu, aby szukać swojego Boga, czynił z całego swojego serca i powodziło mu się.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — A gdy to wszystko ukończono, wyszli wszyscy… (werset pierwszy)\nPropozycja: „A gdy to wszystko ukończono, wyszli wszyscy Izraelici, którzy się znajdowali, do miast Judy i rozbili słupy, ścięli aszery i zburzyli wyżyny i ołtarze z całej Judy, Beniamina, Efraima i Manassesa aż do końca; i wrócili wszyscy synowie Izraela, każdy do swojej posiadłości, do swoich miast.” (rekomenduję). Alternatywa: „Gdy to wszystko się zakończyło, wszyscy obecni Izraelici wyszli do miast Judy, rozbili słupy, wycięli aszery i zburzyli wyżyny i ołtarze w całej Judzie, Beniaminie, Efraimie i Manassesie aż do końca; potem wszyscy synowie Izraela wrócili, każdy do swojej posiadłości i do swoich miast.”. Uzasadnienie: וככלות כל־ זאת יצאו כל־ ישׂראל הנמצאים לערי יהודה וישׁברו המצבות ויגדעו האשׁרים וינתצו את־ הבמות ואת־ המזבחת מכל־ יהודה ובנימן ובאפרים ומנשׁה עד־ לכלה וישׁובו כל־ בני ישׂראל אישׁ לאחזתו לעריהם ׃ ס. Status: YELLOW.\n\n### YELLOW 2 — I Ezechiasz ustanowił oddziały kapłanów i Lewitów… (werset drugi)\nPropozycja: „I Ezechiasz ustanowił oddziały kapłanów i Lewitów według ich oddziałów, każdego według jego służby, kapłanów i Lewitów, do ofiary całopalnej i ofiar pojednania, aby służyć, dziękować i chwalić w bramach obozów PANA.” (rekomenduję). Alternatywa: „I Ezechiasz wyznaczył oddziały kapłanów i Lewitów według ich oddziałów, każdego do jego służby, kapłanów i Lewitów, do ofiar całopalnych i ofiar pojednania, aby służyć, dziękować i chwalić w bramach obozów PANA.”. Uzasadnienie: ויעמד יחזקיהו את־ מחלקות הכהנים והלוים על־ מחלקותם אישׁ ׀ כפי עבדתו לכהנים וללוים לעלה ולשׁלמים לשׁרת ולהדות ולהלל בשׁערי מחנות יהוה ׃ ס. Status: YELLOW.\n\n### YELLOW 3 — A udział króla z jego majątku był… (werset trzeci)\nPropozycja: „A udział króla z jego majątku był na ofiary całopalne: na ofiary całopalne poranne i wieczorne oraz ofiary całopalne szabatów, nowiów i świąt, jak napisano w Torze PANA.” (rekomenduję). Alternatywa: „Udział króla z jego majątku przeznaczono na ofiary całopalne: poranne i wieczorne oraz na ofiary całopalne szabatów, nowiów i świąt, jak napisano w Torze PANA.”. Uzasadnienie: ומנת המלך מן־ רכושׁו לעלות לעלות הבקר והערב והעלות לשׁבתות ולחדשׁים ולמעדים ככתוב בתורת יהוה ׃. Status: YELLOW.\n\n### YELLOW 4 — I rzekł do ludu, do mieszkańców Jerozolimy,… (werset czwarty)\nPropozycja: „I rzekł do ludu, do mieszkańców Jerozolimy, aby dawali udział kapłanów i Lewitów, aby umocnili się w Torze PANA.” (rekomenduję). Alternatywa: „I nakazał ludowi, mieszkańcom Jerozolimy, dawać udział kapłanów i Lewitów, aby mogli oddać się Torze PANA.”. Uzasadnienie: ויאמר לעם ליושׁבי ירושׁלם לתת מנת הכהנים והלוים למען יחזקו בתורת יהוה ׃. Status: YELLOW.\n\n### YELLOW 5 — A gdy słowo się rozeszło, synowie Izraela… (werset piąty)\nPropozycja: „A gdy słowo się rozeszło, synowie Izraela przynieśli obficie pierwociny zboża, moszczu, oliwy, miodu i wszelkiego plonu pola, i przynieśli dziesięcinę ze wszystkiego obficie.” (rekomenduję). Alternatywa: „Gdy to słowo się rozeszło, synowie Izraela przynieśli w obfitości pierwociny zboża, moszczu, oliwy, miodu i wszelkiego plonu pola oraz dziesięcinę ze wszystkiego w obfitości.”. Uzasadnienie: וכפרץ הדבר הרבו בני־ ישׂראל ראשׁית דגן תירושׁ ויצהר ודבשׁ וכל תבואת שׂדה ומעשׂר הכל לרב הביאו ׃. Status: YELLOW.\n\n### YELLOW 6 — A synowie Izraela i Judy, mieszkający w… (werset szósty)\nPropozycja: „A synowie Izraela i Judy, mieszkający w miastach Judy, także oni przynieśli dziesięcinę z bydła i owiec i dziesięcinę świętości poświęconych PANU, ich Bogu, i złożyli stosy, stosy.” (rekomenduję). Alternatywa: „Synowie Izraela i Judy, mieszkający w miastach Judy, również przynieśli dziesięcinę z bydła i owiec oraz dziesięcinę świętości poświęconych PANU, ich Bogu, i składali je w stosy.”. Uzasadnienie: ובני ישׂראל ויהודה היושׁבים בערי יהודה גם־ הם מעשׂר בקר וצאן ומעשׂר קדשׁים המקדשׁים ליהוה אלהיהם הביאו ויתנו ערמות ערמות ׃ ס. Status: YELLOW.\n\n### YELLOW 7 — W trzecim miesiącu zaczęli zakładać stosy, a… (werset siódmy)\nPropozycja: „W trzecim miesiącu zaczęli zakładać stosy, a w siódmym miesiącu ukończyli.” (rekomenduję). Alternatywa: „W trzecim miesiącu zaczęli układać stosy, a w siódmym miesiącu skończyli.”. Uzasadnienie: בחדשׁ השׁלשׁי החלו הערמות ליסוד ובחדשׁ השׁביעי כלו ׃ ס. Status: YELLOW.\n\n### YELLOW 8 — I przyszli Ezechiasz i książęta i zobaczyli… (werset ósmy)\nPropozycja: „I przyszli Ezechiasz i książęta i zobaczyli stosy, i błogosławili PANA i Jego lud Izraela.” (rekomenduję). Alternatywa: „Ezechiasz i książęta przyszli, zobaczyli stosy i błogosławili PANA oraz Jego lud Izraela.”. Uzasadnienie: ויבאו יחזקיהו והשׂרים ויראו את־ הערמות ויברכו את־ יהוה ואת עמו ישׂראל ׃ פ. Status: YELLOW.\n\n### YELLOW 9 — I Ezechiasz zapytał kapłanów i Lewitów o… (werset dziewiąty)\nPropozycja: „I Ezechiasz zapytał kapłanów i Lewitów o stosy.” (rekomenduję). Alternatywa: „Ezechiasz zapytał kapłanów i Lewitów o te stosy.”. Uzasadnienie: וידרשׁ יחזקיהו על־ הכהנים והלוים על־ הערמות ׃. Status: YELLOW.\n\n### YELLOW 10 — I rzekł do niego Azariasz kapłan, przełożony… (werset dziesiąty)\nPropozycja: „I rzekł do niego Azariasz kapłan, przełożony domu Sadoka, i rzekł: Odkąd zaczęto przynosić dar do domu PANA, jedliśmy, nasyciliśmy się i pozostało obficie, gdyż PAN błogosławił swojemu ludowi, a to, co pozostało, jest tym wielkim mnóstwem.” (rekomenduję). Alternatywa: „Azariasz kapłan, przełożony domu Sadoka, odpowiedział mu: Odkąd zaczęto przynosić dar do domu PANA, jedliśmy do syta i jeszcze wiele pozostało, gdyż PAN błogosławił swojemu ludowi, a pozostałość jest tym wielkim mnóstwem.”. Uzasadnienie: ויאמר אליו עזריהו הכהן הראשׁ לבית צדוק ויאמר מהחל התרומה לביא בית־ יהוה אכול ושׂבוע והותר עד־ לרוב כי יהוה ברך את־ עמו והנותר את־ ההמון הזה ׃ ס. Status: YELLOW.\n\n### YELLOW 11 — I Ezechiasz rzekł, aby przygotować komory w… (werset jedenasty)\nPropozycja: „I Ezechiasz rzekł, aby przygotować komory w domu PANA, i przygotowali.” (rekomenduję). Alternatywa: „Ezechiasz polecił przygotować komory w domu PANA i przygotowano je.”. Uzasadnienie: ויאמר יחזקיהו להכין לשׁכות בבית יהוה ויכינו ׃. Status: YELLOW.\n\n### YELLOW 12 — I przynieśli wiernie dar, dziesięcinę i świętości,… (werset dwunasty)\nPropozycja: „I przynieśli wiernie dar, dziesięcinę i świętości, a nad nimi przełożonym był Kananiasz Lewita, a Szimei, jego brat, drugi.” (rekomenduję). Alternatywa: „I wiernie przyniesiono dar, dziesięcinę i świętości, a nadzór nad nimi miał Kananiasz Lewita, a Szimei, jego brat, był drugim.”. Uzasadnienie: ויביאו את־ התרומה והמעשׂר והקדשׁים באמונה ועליהם נגיד כונניהו הלוי ושׁמעי אחיהו משׁנה ׃. Status: YELLOW.\n\n### YELLOW 13 — Ketiw/qere כונניהו / כָּֽנַנְיָ֣הוּ (werset dwunasty)\nPropozycja: za qere כָּֽנַנְיָ֣הוּ, w Przekładzie „Kananiasz” w wersecie dwunasty: „I przynieśli wiernie dar, dziesięcinę i świętości, a nad nimi przełożonym był Kananiasz Lewita, a Szimei, jego brat, drugi.” (rekomenduję). Alternatywa: za ketiw כונניהו, zapis „Konaniasz”. Uzasadnienie: ketiw כונניהו, qere כָּֽנַנְיָ֣הוּ; ויביאו את־ התרומה והמעשׂר והקדשׁים באמונה ועליהם נגיד כונניהו הלוי ושׁמעי אחיהו משׁנה ׃; Przekład za qere. Status: YELLOW.\n\n### YELLOW 14 — A Jechiel, Azaziasz, Nachat, Asahel, Jerimot, Jozabad,… (werset trzynasty)\nPropozycja: „A Jechiel, Azaziasz, Nachat, Asahel, Jerimot, Jozabad, Eliel, Jismakiasz, Machat i Benajasz byli nadzorcami z ręki Kananiasza i Szimejego, jego brata, według zarządzenia Ezechiasza króla i Azariasza, przełożonego domu Boga.” (rekomenduję). Alternatywa: „Jechiel, Azaziasz, Nachat, Asahel, Jerimot, Jozabad, Eliel, Jismakiasz, Machat i Benajasz byli nadzorcami pod ręką Kananiasza i Szimejego, jego brata, z zarządzenia króla Ezechiasza i Azariasza, przełożonego domu Boga.”. Uzasadnienie: ויחיאל ועזזיהו ונחת ועשׂהאל וירימות ויוזבד ואליאל ויסמכיהו ומחת ובניהו פקידים מיד כונניהו ושׁמעי אחיו במפקד יחזקיהו המלך ועזריהו נגיד בית־ האלהים ׃. Status: YELLOW.\n\n### YELLOW 15 — Ketiw/qere כונניהו / כָּֽנַנְיָ֨הוּ֙ (werset trzynasty)\nPropozycja: za qere כָּֽנַנְיָ֨הוּ֙, w Przekładzie „Kananiasz” w wersecie trzynasty: „A Jechiel, Azaziasz, Nachat, Asahel, Jerimot, Jozabad, Eliel, Jismakiasz, Machat i Benajasz byli nadzorcami z ręki Kananiasza i Szimejego, jego brata, według zarządzenia Ezechiasza króla i Azariasza, przełożonego domu Boga.” (rekomenduję). Alternatywa: za ketiw כונניהו, zapis „Konaniasz”. Uzasadnienie: ketiw כונניהו, qere כָּֽנַנְיָ֨הוּ֙; ויחיאל ועזזיהו ונחת ועשׂהאל וירימות ויוזבד ואליאל ויסמכיהו ומחת ובניהו פקידים מיד כונניהו ושׁמעי אחיו במפקד יחזקיהו המלך ועזריהו נגיד בית־ האלהים ׃; Przekład za qere. Status: YELLOW.\n\n### YELLOW 16 — A Kore, syn Imny, Lewita, odźwierny na… (werset czternasty)\nPropozycja: „A Kore, syn Imny, Lewita, odźwierny na wschodzie, był nad dobrowolnymi darami Boga, aby wydawać dar PANA i najświętsze świętości.” (rekomenduję). Alternatywa: „Kore, syn Imny, Lewita, odźwierny wschodni, czuwał nad dobrowolnymi darami Boga, aby rozdzielać dar PANA i najświętsze rzeczy.”. Uzasadnienie: וקורא בן־ ימנה הלוי השׁוער למזרחה על נדבות האלהים לתת תרומת יהוה וקדשׁי הקדשׁים ׃. Status: YELLOW.\n\n### YELLOW 17 — A pod jego ręką byli Eden, Minjamin,… (werset piętnasty)\nPropozycja: „A pod jego ręką byli Eden, Minjamin, Jeszua, Szemajasz, Amariasz i Szekaniasz w miastach kapłanów, wiernie, aby dawać ich braciom według oddziałów, wielkiemu jak małemu,” (rekomenduję). Alternatywa: „Pod jego ręką Eden, Minjamin, Jeszua, Szemajasz, Amariasz i Szekaniasz w miastach kapłanów wiernie rozdzielali braciom według oddziałów, wielkiemu jak małemu,”. Uzasadnienie: ועל־ ידו עדן ומנימן וישׁוע ושׁמעיהו אמריהו ושׁכניהו בערי הכהנים באמונה לתת לאחיהם במחלקות כגדול כקטן ׃. Status: YELLOW.\n\n### YELLOW 18 — oprócz ich spisu rodowego mężczyzn od trzech… (werset szesnasty)\nPropozycja: „oprócz ich spisu rodowego mężczyzn od trzech lat i wyżej, każdego przychodzącego do domu PANA według sprawy dnia w jego dniu, do ich służby w ich strażach według ich oddziałów;” (rekomenduję). Alternatywa: „nie licząc spisu rodowego mężczyzn od trzech lat wzwyż, każdego przychodzącego do domu PANA w sprawie każdego dnia, do ich służby w strażach według oddziałów;”. Uzasadnienie: מלבד התיחשׂם לזכרים מבן שׁלושׁ שׁנים ולמעלה לכל־ הבא לבית־ יהוה לדבר־ יום ביומו לעבודתם במשׁמרותם כמחלקותיהם ׃. Status: YELLOW.\n\n### YELLOW 19 — i spis kapłanów według domu ich ojców,… (werset siedemnasty)\nPropozycja: „i spis kapłanów według domu ich ojców, i Lewitów od dwudziestu lat i wyżej w ich strażach według ich oddziałów,” (rekomenduję). Alternatywa: „oraz spisu kapłanów według domów ich ojców i Lewitów od dwudziestu lat wzwyż w ich strażach według oddziałów,”. Uzasadnienie: ואת התיחשׂ הכהנים לבית אבותיהם והלוים מבן עשׂרים שׁנה ולמעלה במשׁמרותיהם במחלקותיהם ׃. Status: YELLOW.\n\n### YELLOW 20 — i spis wszystkich ich małych dzieci, ich… (werset osiemnasty)\nPropozycja: „i spis wszystkich ich małych dzieci, ich żon, ich synów i ich córek, całego zgromadzenia, gdyż w swojej wierności poświęcali się świętości.” (rekomenduję). Alternatywa: „i spisu wszystkich ich małych dzieci, żon, synów i córek, całego zgromadzenia, gdyż w wierności poświęcali się świętości.”. Uzasadnienie: ולהתיחשׂ בכל־ טפם נשׁיהם ובניהם ובנותיהם לכל־ קהל כי באמונתם יתקדשׁו־ קדשׁ ׃. Status: YELLOW.\n\n### YELLOW 21 — A dla synów Aarona, kapłanów, na polach… (werset dziewiętnasty)\nPropozycja: „A dla synów Aarona, kapłanów, na polach pastwisk ich miast, w każdym mieście, byli ludzie oznaczeni imiennie, aby dawać udziały każdemu mężczyźnie spośród kapłanów i każdemu spisanemu spośród Lewitów.” (rekomenduję). Alternatywa: „Dla synów Aarona, kapłanów, na pastwiskach ich miast, w każdym mieście byli ludzie wyznaczeni imiennie, aby dawać udziały każdemu mężczyźnie spośród kapłanów i każdemu zapisanemu spośród Lewitów.”. Uzasadnienie: ולבני אהרן הכהנים בשׂדי מגרשׁ עריהם בכל־ עיר ועיר אנשׁים אשׁר נקבו בשׁמות לתת מנות לכל־ זכר בכהנים ולכל־ התיחשׂ בלוים ׃. Status: YELLOW.\n\n### YELLOW 22 — I tak uczynił Ezechiasz w całej Judzie,… (werset dwudziesty)\nPropozycja: „I tak uczynił Ezechiasz w całej Judzie, i czynił to, co dobre, prawe i prawdziwe przed PANEM, swoim Bogiem.” (rekomenduję). Alternatywa: „Tak postąpił Ezechiasz w całej Judzie i czynił to, co dobre, słuszne i prawdziwe przed PANEM, swoim Bogiem.”. Uzasadnienie: ויעשׂ כזאת יחזקיהו בכל־ יהודה ויעשׂ הטוב והישׁר והאמת לפני יהוה אלהיו ׃. Status: YELLOW.\n\n### YELLOW 23 — I w każdym dziele, które zaczął w… (werset dwudziesty pierwszy)\nPropozycja: „I w każdym dziele, które zaczął w służbie domu Boga, i w Torze, i w przykazaniu, aby szukać swojego Boga, czynił z całego swojego serca i powodziło mu się.” (rekomenduję). Alternatywa: „W każdym dziele, które podjął w służbie domu Boga, w Torze i w przykazaniu, szukając swojego Boga, działał z całego serca i miał powodzenie.”. Uzasadnienie: ובכל־ מעשׂה אשׁר־ החל ׀ בעבודת בית־ האלהים ובתורה ובמצוה לדרשׁ לאלהיו בכל־ לבבו עשׂה והצליח ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na osobnych kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.2CH.31",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPo radości święta przychodzi porządek: oddziały, udziały, komory, spisy i wierne wydawanie darów wielkiemu jak małemu. Ezechiasz czyni z całego serca, a PAN błogosławi lud tak, że zostaje wielkie mnóstwo.\n\nPytania: Czy moje dawanie jest wierne i uporządkowane? Czy szukam Boga z całego serca także w zwykłych sprawach dnia?\n\nGest na dziś: uporządkuj jedną sprawę dawania lub służby tak, aby była wierna i przejrzysta.\n\nModlitwa: PANIE, naucz mnie czynić to, co dobre, prawe i prawdziwe przed Tobą, z całego serca. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
