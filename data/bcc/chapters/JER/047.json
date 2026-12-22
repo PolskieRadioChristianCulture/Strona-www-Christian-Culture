@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JER",
+  "slug": "jeremiasza",
+  "bookName": "Księga Jeremiasza",
+  "shortRef": "Jr 47",
+  "chapter": 47,
+  "chapterTitle": "Księga Jeremiasza — Rozdział 47",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.64.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JER46-JER50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jeremiasza/47/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowo o Filistynach",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Wody z północy",
+      "startVerse": 2,
+      "endVerse": 4
+    },
+    {
+      "title": "Łysina na Gazę",
+      "startVerse": 5,
+      "endVerse": 5
+    },
+    {
+      "title": "Miecz PANA",
+      "startVerse": 6,
+      "endVerse": 7
+    }
+  ],
+  "verses": [
+    {
+      "id": "JER.47.1",
+      "number": 1,
+      "text": "Słowo PANA, które doszło do proroka Jeremiasza o Filistynach, zanim faraon poraził Gazę.",
+      "sourceRefs": [
+        "orig.JER.47.1"
+      ]
+    },
+    {
+      "id": "JER.47.2",
+      "number": 2,
+      "text": "Tak mówi PAN: Oto wody wznoszą się z północy i staną się zalewającą rzeką; zaleją ziemię i to, co ją napełnia, miasto i jego mieszkańców; ludzie będą krzyczeć i każdy mieszkaniec ziemi będzie zawodził.",
+      "sourceRefs": [
+        "orig.JER.47.2"
+      ]
+    },
+    {
+      "id": "JER.47.3",
+      "number": 3,
+      "text": "Z powodu odgłosu tętentu kopyt jego mocarzy, z powodu grzmotu jego rydwanu, huku jego kół, ojcowie nie odwrócą się ku dzieciom z powodu słabości rąk,",
+      "sourceRefs": [
+        "orig.JER.47.3"
+      ]
+    },
+    {
+      "id": "JER.47.4",
+      "number": 4,
+      "text": "z powodu dnia, który przychodzi, aby spustoszyć wszystkich Filistynów, aby wyciąć Tyrowi i Sydonowi każdego pozostałego pomocnika, bo PAN pustoszy Filistynów, resztkę wyspy Kaftor.",
+      "sourceRefs": [
+        "orig.JER.47.4"
+      ]
+    },
+    {
+      "id": "JER.47.5",
+      "number": 5,
+      "text": "Łysina przyszła na Gazę, Aszkelon zamilkł; resztko ich doliny, jak długo będziesz się nacinać?",
+      "sourceRefs": [
+        "orig.JER.47.5"
+      ]
+    },
+    {
+      "id": "JER.47.6",
+      "number": 6,
+      "text": "Ach, mieczu PANA, jak długo nie spoczniesz? Włóż się do swojej pochwy, uspokój się i ucichnij.",
+      "sourceRefs": [
+        "orig.JER.47.6"
+      ]
+    },
+    {
+      "id": "JER.47.7",
+      "number": 7,
+      "text": "Jak możesz spocząć, skoro PAN wydał mu rozkaz? Przeciw Aszkelonowi i przeciw wybrzeżu morza — tam go wyznaczył.",
+      "sourceRefs": [
+        "orig.JER.47.7"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JER.47.1",
+      "verseNumber": 1,
+      "text": "אֲשֶׁ֨ר הָיָ֧ה דְבַר־יְהוָ֛ה אֶל־יִרְמְיָ֥הוּ הַנָּבִ֖יא אֶל־פְּלִשְׁתִּ֑ים בְּטֶ֛רֶם יַכֶּ֥ה פַרְעֹ֖ה אֶת־עַזָּֽה ׃ ס Lematy: אֲשֶׁ֨ר (834 a; HTr); הָיָ֧ה (1961; HVqp3ms); דְבַר (1697; HNcmsc); יְהוָ֛ה (3068; HNp); אֶל (413; HR); יִרְמְיָ֥הוּ (3414; HNp); הַנָּבִ֖יא (d/5030; HTd/Ncmsa); אֶל (413; HR); פְּלִשְׁתִּ֑ים (6430; HNgmpa); בְּטֶ֛רֶם (b/2962; HR/D); יַכֶּ֥ה (5221; HVhi3ms); פַרְעֹ֖ה (6547; HNp); אֶת (853; HTo); עַזָּֽה (5804; HNp)."
+    },
+    {
+      "id": "orig.JER.47.2",
+      "verseNumber": 2,
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה הִנֵּה־מַ֜יִם עֹלִ֤ים מִצָּפוֹן֙ וְהָיוּ֙ לְנַ֣חַל שׁוֹטֵ֔ף וְיִשְׁטְפוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֣שְׁבֵי בָ֑הּ וְזָֽעֲקוּ֙ הָֽאָדָ֔ם וְהֵילִ֕ל כֹּ֖ל יוֹשֵׁ֥ב הָאָֽרֶץ ׃ Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); הִנֵּה (2009; HTm); מַ֜יִם (4325; HNcmpa); עֹלִ֤ים (5927; HVqrmpa); מִצָּפוֹן֙ (m/6828; HR/Ncfsa); וְהָיוּ֙ (c/1961; HC/Vqq3cp); לְנַ֣חַל (l/5158 a; HR/Ncmsa); שׁוֹטֵ֔ף (7857; HVqrmsa); וְיִשְׁטְפוּ֙ (c/7857; HC/Vqi3mp); אֶ֣רֶץ (776; HNcbsa); וּמְלוֹאָ֔הּ (c/4393; HC/Ncmsc/Sp3fs); עִ֖יר (5892 b; HNcfsa); וְיֹ֣שְׁבֵי (c/3427; HC/Vqrmpc); בָ֑הּ (b; HR/Sp3fs); וְזָֽעֲקוּ֙ (c/2199; HC/Vqq3cp); הָֽאָדָ֔ם (d/120; HTd/Ncmsa); וְהֵילִ֕ל (c/3213; HC/Vhq3ms); כֹּ֖ל (3605; HNcmsc); יוֹשֵׁ֥ב (3427; HVqrmsc); הָאָֽרֶץ (d/776; HTd/Ncbsa)."
+    },
+    {
+      "id": "orig.JER.47.3",
+      "verseNumber": 3,
+      "text": "מִקּ֗וֹל שַֽׁעֲטַת֙ פַּרְס֣וֹת אַבִּירָ֔יו מֵרַ֣עַשׁ לְרִכְבּ֔וֹ הֲמ֖וֹן גַּלְגִּלָּ֑יו לֹֽא־הִפְנ֤וּ אָבוֹת֙ אֶל־בָּנִ֔ים מֵֽרִפְי֖וֹן יָדָֽיִם ׃ Lematy: מִקּ֗וֹל (m/6963 a; HR/Ncmsc); שַֽׁעֲטַת֙ (8161; HNcfsc); פַּרְס֣וֹת (6541; HNcfpc); אַבִּירָ֔יו (47; HAampc/Sp3ms); מֵרַ֣עַשׁ (m/7494; HR/Ncmsc); לְרִכְבּ֔וֹ (l/7393; HR/Ncmsc/Sp3ms); הֲמ֖וֹן (1995 a; HNcmsc); גַּלְגִּלָּ֑יו (1534; HNcmpc/Sp3ms); לֹֽא (3808; HTn); הִפְנ֤וּ (6437; HVhp3cp); אָבוֹת֙ (1; HNcmpa); אֶל (413; HR); בָּנִ֔ים (1121 a; HNcmpa); מֵֽרִפְי֖וֹן (m/7510; HR/Ncmsc); יָדָֽיִם (3027; HNcbda)."
+    },
+    {
+      "id": "orig.JER.47.4",
+      "verseNumber": 4,
+      "text": "עַל־הַיּ֗וֹם הַבָּא֙ לִשְׁד֣וֹד אֶת־כָּל־פְּלִשְׁתִּ֔ים לְהַכְרִ֤ית לְצֹר֙ וּלְצִיד֔וֹן כֹּ֖ל שָׂרִ֣יד עֹזֵ֑ר כִּֽי־שֹׁדֵ֤ד יְהוָה֙ אֶת־פְּלִשְׁתִּ֔ים שְׁאֵרִ֖ית אִ֥י כַפְתּֽוֹר ׃ Lematy: עַל (5921 a; HR); הַיּ֗וֹם (d/3117; HTd/Ncmsa); הַבָּא֙ (d/935; HTd/Vqrmsa); לִשְׁד֣וֹד (l/7703; HR/Vqc); אֶת (853; HTo); כָּל (3605; HNcmsc); פְּלִשְׁתִּ֔ים (6430; HNgmpa); לְהַכְרִ֤ית (l/3772; HR/Vhc); לְצֹר֙ (l/6865; HR/Np); וּלְצִיד֔וֹן (c/l/6721; HC/R/Np); כֹּ֖ל (3605; HNcmsa); שָׂרִ֣יד (8300; HNcmsa); עֹזֵ֑ר (5826; HVqrmsa); כִּֽי (3588 a; HC); שֹׁדֵ֤ד (7703; HVqrmsa); יְהוָה֙ (3068; HNp); אֶת (853; HTo); פְּלִשְׁתִּ֔ים (6430; HNgmpa); שְׁאֵרִ֖ית (7611; HNcfsc); אִ֥י (339; HTj); כַפְתּֽוֹר (3731; HNp)."
+    },
+    {
+      "id": "orig.JER.47.5",
+      "verseNumber": 5,
+      "text": "בָּ֤אָה קָרְחָה֙ אֶל־עַזָּ֔ה נִדְמְתָ֥ה אַשְׁקְל֖וֹן שְׁאֵרִ֣ית עִמְקָ֑ם עַד־מָתַ֖י תִּתְגּוֹדָֽדִי ׃ ס Lematy: בָּ֤אָה (935; HVqp3fs); קָרְחָה֙ (7144; HNcfsa); אֶל (413; HR); עַזָּ֔ה (5804; HNp); נִדְמְתָ֥ה (1820; HVNp3fs); אַשְׁקְל֖וֹן (831; HNp); שְׁאֵרִ֣ית (7611; HNcfsc); עִמְקָ֑ם (6010; HNcmsc/Sp3mp); עַד (5704; HR); מָתַ֖י (4970; HTi); תִּתְגּוֹדָֽדִי (1413; HVri2fs)."
+    },
+    {
+      "id": "orig.JER.47.6",
+      "verseNumber": 6,
+      "text": "ה֗וֹי חֶ֚רֶב לַֽיהוָ֔ה עַד־אָ֖נָה לֹ֣א תִשְׁקֹ֑טִי הֵאָֽסְפִי֙ אַל־תַּעְרֵ֔ךְ הֵרָגְעִ֖י וָדֹֽמִּי ׃ Lematy: ה֗וֹי (1945; HTj); חֶ֚רֶב (2719; HNcfsa); לַֽיהוָ֔ה (l/3068; HR/Np); עַד (5704; HR); אָ֖נָה (575; HD); לֹ֣א (3808; HTn); תִשְׁקֹ֑טִי (8252; HVqi2fs); הֵאָֽסְפִי֙ (622; HVNv2fs); אַל (413; HTn); תַּעְרֵ֔ךְ (8593; HNcbsc/Sp2fs); הֵרָגְעִ֖י (7280 b; HVNv2fs); וָדֹֽמִּי (c/1826 a; HC/Vqv2fs)."
+    },
+    {
+      "id": "orig.JER.47.7",
+      "verseNumber": 7,
+      "text": "אֵ֣יךְ תִּשְׁקֹ֔טִי וַֽיהוָ֖ה צִוָּה־לָ֑הּ אֶֽל־אַשְׁקְל֛וֹן וְאֶל־ח֥וֹף הַיָּ֖ם שָׁ֥ם יְעָדָֽהּ ׃ ס Lematy: אֵ֣יךְ (349 a; HTi); תִּשְׁקֹ֔טִי (8252; HVqi2fs); וַֽיהוָ֖ה (c/3068; HC/Np); צִוָּה (6680; HVpp3ms); לָ֑הּ (l; HR/Sp3fs); אֶֽל (413; HR); אַשְׁקְל֛וֹן (831; HNp); וְאֶל (c/413; HC/R); ח֥וֹף (2348; HNcmsc); הַיָּ֖ם (d/3220; HTd/Ncmsa); שָׁ֥ם (8033; HD); יְעָדָֽהּ (3259; HVqp3ms/Sp3fs)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JER.47",
+      "title": "Warstwa Głębia",
+      "text": "- אֲשֶׁ֨ר הָיָ֧ה דְבַר־יְהוָ֛ה אֶל־יִרְמְיָ֥הוּ הַנָּבִ֖יא אֶל־פְּלִשְׁתִּ֑ים בְּטֶ֛רֶם יַכֶּ֥ה פַרְעֹ֖ה אֶת־עַזָּֽה ׃ ס (werset pierwszym) oddano „Słowo PANA, które doszło do proroka Jeremiasza o Filistynach, zanim faraon poraził Gazę.” — karta decyzji YELLOW poniżej.\n- כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה הִנֵּה־מַ֜יִם עֹלִ֤ים מִצָּפוֹן֙ וְהָיוּ֙ לְנַ֣חַל שׁוֹטֵ֔ף וְיִשְׁטְפוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֣שְׁבֵי בָ֑הּ וְזָֽעֲקוּ֙ הָֽאָדָ֔ם וְהֵילִ֕ל כֹּ֖ל יוֹשֵׁ֥ב הָאָֽרֶץ ׃ (werset drugim) oddano „Tak mówi PAN: Oto wody wznoszą się z północy i staną się zalewającą rzeką; zaleją ziemię i to, co ją napełnia, miasto i jego mieszkańców; ludzie będą krzyczeć i każdy mieszkaniec ziemi będzie zawodził.” — karta decyzji YELLOW poniżej.\n- מִקּ֗וֹל שַֽׁעֲטַת֙ פַּרְס֣וֹת אַבִּירָ֔יו מֵרַ֣עַשׁ לְרִכְבּ֔וֹ הֲמ֖וֹן גַּלְגִּלָּ֑יו לֹֽא־הִפְנ֤וּ אָבוֹת֙ אֶל־בָּנִ֔ים מֵֽרִפְי֖וֹן יָדָֽיִם ׃ (werset trzecim) oddano „Z powodu odgłosu tętentu kopyt jego mocarzy, z powodu grzmotu jego rydwanu, huku jego kół, ojcowie nie odwrócą się ku dzieciom z powodu słabości rąk,” — karta decyzji YELLOW poniżej.\n- עַל־הַיּ֗וֹם הַבָּא֙ לִשְׁד֣וֹד אֶת־כָּל־פְּלִשְׁתִּ֔ים לְהַכְרִ֤ית לְצֹר֙ וּלְצִיד֔וֹן כֹּ֖ל שָׂרִ֣יד עֹזֵ֑ר כִּֽי־שֹׁדֵ֤ד יְהוָה֙ אֶת־פְּלִשְׁתִּ֔ים שְׁאֵרִ֖ית אִ֥י כַפְתּֽוֹר ׃ (werset czwartym) oddano „z powodu dnia, który przychodzi, aby spustoszyć wszystkich Filistynów, aby wyciąć Tyrowi i Sydonowi każdego pozostałego pomocnika, bo PAN pustoszy Filistynów, resztkę wyspy Kaftor.” — karta decyzji YELLOW poniżej.\n- בָּ֤אָה קָרְחָה֙ אֶל־עַזָּ֔ה נִדְמְתָ֥ה אַשְׁקְל֖וֹן שְׁאֵרִ֣ית עִמְקָ֑ם עַד־מָתַ֖י תִּתְגּוֹדָֽדִי ׃ ס (werset piątym) oddano „Łysina przyszła na Gazę, Aszkelon zamilkł; resztko ich doliny, jak długo będziesz się nacinać?” — karta decyzji YELLOW poniżej.\n- ה֗וֹי חֶ֚רֶב לַֽיהוָ֔ה עַד־אָ֖נָה לֹ֣א תִשְׁקֹ֑טִי הֵאָֽסְפִי֙ אַל־תַּעְרֵ֔ךְ הֵרָגְעִ֖י וָדֹֽמִּי ׃ (werset szóstym) oddano „Ach, mieczu PANA, jak długo nie spoczniesz? Włóż się do swojej pochwy, uspokój się i ucichnij.” — karta decyzji YELLOW poniżej.\n- אֵ֣יךְ תִּשְׁקֹ֔טִי וַֽיהוָ֖ה צִוָּה־לָ֑הּ אֶֽל־אַשְׁקְל֛וֹן וְאֶל־ח֥וֹף הַיָּ֖ם שָׁ֥ם יְעָדָֽהּ ׃ ס (werset siódmym) oddano „Jak możesz spocząć, skoro PAN wydał mu rozkaz? Przeciw Aszkelonowi i przeciw wybrzeżu morza — tam go wyznaczył.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje pięć razy — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Miejsc ketiw/qere brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — słowo, które doszło; zanim faraon poraził Gazę (werset pierwszym)\nPropozycja: „Słowo PANA, które doszło do proroka Jeremiasza o Filistynach, zanim faraon poraził Gazę” (rekomenduję). Alternatywa: „przeciw Filistynom”. Uzasadnienie: אֲשֶׁר הָיָה דְבַר־יְהוָה אֶל־יִרְמְיָהוּ הַנָּבִיא אֶל־פְּלִשְׁתִּים בְּטֶרֶם יַכֶּה פַרְעֹה אֶת־עַזָּה — nagłówek i określenie czasu zachowane. Status: YELLOW.\n\n### YELLOW 2 — wody wznoszą się z północy (werset drugim)\nPropozycja: „Tak mówi PAN: Oto wody wznoszą się z północy i staną się zalewającą rzeką; zaleją ziemię i to, co ją napełnia, miasto i jego mieszkańców” (rekomenduję). Alternatywa: „występującą rzeką” oraz „jej pełnię”. Uzasadnienie: כֹּה אָמַר יְהוָה הִנֵּה־מַיִם עֹלִים מִצָּפוֹן וְהָיוּ לְנַחַל שׁוֹטֵף וְיִשְׁטְפוּ אֶרֶץ וּמְלוֹאָהּ עִיר וְיֹשְׁבֵי בָהּ — krzyk ludzi i zawodzenie każdego mieszkańca zachowane. Status: YELLOW.\n\n### YELLOW 3 — ojcowie nie odwrócą się ku dzieciom (werset trzecim)\nPropozycja: „Z powodu odgłosu tętentu kopyt jego mocarzy, z powodu grzmotu jego rydwanu, huku jego kół, ojcowie nie odwrócą się ku dzieciom z powodu słabości rąk” (rekomenduję). Alternatywa: „z powodu opadnięcia rąk”. Uzasadnienie: מִקּוֹל שַׁעֲטַת פַּרְסוֹת אַבִּירָיו מֵרַעַשׁ לְרִכְבּוֹ הֲמוֹן גַּלְגִּלָּיו לֹא־הִפְנוּ אָבוֹת אֶל־בָּנִים מֵרִפְיוֹן יָדָיִם — negacja i trzy określenia hałasu zachowane. Status: YELLOW.\n\n### YELLOW 4 — resztkę wyspy Kaftor (werset czwartym)\nPropozycja: „z powodu dnia, który przychodzi, aby spustoszyć wszystkich Filistynów, aby wyciąć Tyrowi i Sydonowi każdego pozostałego pomocnika, bo PAN pustoszy Filistynów, resztkę wyspy Kaftor” (rekomenduję). Alternatywa: „każdego ocalałego sprzymierzeńca”. Uzasadnienie: עַל־הַיּוֹם הַבָּא לִשְׁדּוֹד אֶת־כָּל־פְּלִשְׁתִּים לְהַכְרִית לְצֹר וּלְצִידוֹן כֹּל שָׂרִיד עֹזֵר כִּי־שֹׁדֵד יְהוָה אֶת־פְּלִשְׁתִּים שְׁאֵרִית אִי כַפְתּוֹר — nazwy Tyr, Sydon i Kaftor zachowane bez dopisywania utożsamień. Status: YELLOW.\n\n### YELLOW 5 — łysina przyszła na Gazę (werset piątym)\nPropozycja: „Łysina przyszła na Gazę, Aszkelon zamilkł; resztko ich doliny, jak długo będziesz się nacinać?” (rekomenduję). Alternatywa: „Aszkelon został zniszczony” oraz „resztko ich równiny”. Uzasadnienie: בָּאָה קָרְחָה אֶל־עַזָּה נִדְמְתָה אַשְׁקְלוֹן שְׁאֵרִית עִמְקָם עַד־מָתַי תִּתְגּוֹדָדִי — pytanie „jak długo” zachowane. Status: YELLOW.\n\n### YELLOW 6 — ach, mieczu PANA (werset szóstym)\nPropozycja: „Ach, mieczu PANA, jak długo nie spoczniesz? Włóż się do swojej pochwy, uspokój się i ucichnij” (rekomenduję). Alternatywa: „O mieczu PANA” oraz „schowaj się do pochwy”. Uzasadnienie: הוֹי חֶרֶב לַיהוָה עַד־אָנָה לֹא תִשְׁקֹטִי הֵאָסְפִי אַל־תַּעְרֵךְ הֵרָגְעִי וָדֹמִּי — zwrot do miecza w rodzaju żeńskim, negacja i trzy wezwania zachowane. Status: YELLOW.\n\n### YELLOW 7 — PAN wydał mu rozkaz (werset siódmym)\nPropozycja: „Jak możesz spocząć, skoro PAN wydał mu rozkaz? Przeciw Aszkelonowi i przeciw wybrzeżu morza — tam go wyznaczył” (rekomenduję). Alternatywa: „skoro PAN mu rozkazał” oraz „tam go przeznaczył”. Uzasadnienie: אֵיךְ תִּשְׁקֹטִי וַיהוָה צִוָּה־לָהּ אֶל־אַשְׁקְלוֹן וְאֶל־חוֹף הַיָּם שָׁם יְעָדָהּ — pytanie i odpowiedź zachowane, bez dopisywania poza tekstem. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JER.47",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nWody z północy zalewają ziemię, a miecz PANA nie spoczywa, bo PAN wydał mu rozkaz; pytanie „jak długo” zostaje bez ludzkiej odpowiedzi.\n\nPytania: Czy proszę o spokój tam, gdzie PAN jeszcze działa? Czy umiem przyjąć Jego rozkaz, zamiast żądać, by miecz ucichł na moje słowo?\n\nGest na dziś: w jednej sprawie, w której chcesz przyspieszyć koniec, zatrzymaj się i zapytaj PANA o Jego czas.\n\nModlitwa: PANIE, Ty wydajesz rozkaz i wyznaczasz miejsce; naucz mnie ufać Twojemu czasowi i Twojej sprawiedliwości. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
