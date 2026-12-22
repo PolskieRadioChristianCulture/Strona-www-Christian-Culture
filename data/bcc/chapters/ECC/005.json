@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ECC",
+  "slug": "koheleta",
+  "bookName": "Księga Koheleta",
+  "shortRef": "Koh 5",
+  "chapter": 5,
+  "chapterTitle": "Księga Koheleta — Rozdział 5",
+  "expectedVerseCount": 19,
+  "edition": "bcc-pl",
+  "revision": "0.50.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO31-ECC1-ECC9"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/koheleta/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Mało słów przed Bogiem",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Śluby: wypełniaj albo nie ślubuj",
+      "startVerse": 3,
+      "endVerse": 6
+    },
+    {
+      "title": "Ucisk w prowincji i korzyść ziemi",
+      "startVerse": 7,
+      "endVerse": 8
+    },
+    {
+      "title": "Srebro, które nie nasyca",
+      "startVerse": 9,
+      "endVerse": 11
+    },
+    {
+      "title": "Bogactwo strzeżone na szkodę",
+      "startVerse": 12,
+      "endVerse": 16
+    },
+    {
+      "title": "Dział człowieka i dar Boga",
+      "startVerse": 17,
+      "endVerse": 19
+    }
+  ],
+  "verses": [
+    {
+      "id": "ECC.5.1",
+      "number": 1,
+      "text": "Nie spiesz się ustami i niech twoje serce nie śpieszy się wypowiedzieć słowa przed Bogiem, bo Bóg jest w niebie, a ty na ziemi; dlatego niech twoich słów będzie mało.",
+      "sourceRefs": [
+        "orig.ECC.5.1"
+      ]
+    },
+    {
+      "id": "ECC.5.2",
+      "number": 2,
+      "text": "Bo sen przychodzi przy wielu zajęciach, a głos głupca przy wielu słowach.",
+      "sourceRefs": [
+        "orig.ECC.5.2"
+      ]
+    },
+    {
+      "id": "ECC.5.3",
+      "number": 3,
+      "text": "Gdy złożysz ślub Bogu, nie zwlekaj z jego wypełnieniem, bo nie ma upodobania w głupcach; co ślubowałeś, wypełnij.",
+      "sourceRefs": [
+        "orig.ECC.5.3"
+      ]
+    },
+    {
+      "id": "ECC.5.4",
+      "number": 4,
+      "text": "Lepiej nie ślubować, niż ślubować i nie wypełnić.",
+      "sourceRefs": [
+        "orig.ECC.5.4"
+      ]
+    },
+    {
+      "id": "ECC.5.5",
+      "number": 5,
+      "text": "Nie pozwól, by twoje usta doprowadziły twoje ciało do grzechu, i nie mów przed posłańcem: „To była pomyłka”. Dlaczego Bóg miałby się gniewać na twój głos i zniszczyć dzieło twoich rąk?",
+      "sourceRefs": [
+        "orig.ECC.5.5"
+      ]
+    },
+    {
+      "id": "ECC.5.6",
+      "number": 6,
+      "text": "Bo przy wielu snach są marności i wiele słów; ty zaś bój się Boga.",
+      "sourceRefs": [
+        "orig.ECC.5.6"
+      ]
+    },
+    {
+      "id": "ECC.5.7",
+      "number": 7,
+      "text": "Jeśli zobaczysz w prowincji ucisk ubogiego i grabież prawa i sprawiedliwości, nie dziw się tej sprawie, bo wyższy nad wysokim czuwa, a jeszcze wyżsi są nad nimi.",
+      "sourceRefs": [
+        "orig.ECC.5.7"
+      ]
+    },
+    {
+      "id": "ECC.5.8",
+      "number": 8,
+      "text": "Korzyść z ziemi jest we wszystkim; król jest dla uprawianego pola.",
+      "sourceRefs": [
+        "orig.ECC.5.8"
+      ]
+    },
+    {
+      "id": "ECC.5.9",
+      "number": 9,
+      "text": "Kto kocha srebro, nie nasyci się srebrem, a kto kocha obfitość, nie ma plonu; także to marność.",
+      "sourceRefs": [
+        "orig.ECC.5.9"
+      ]
+    },
+    {
+      "id": "ECC.5.10",
+      "number": 10,
+      "text": "Gdy mnoży się dobro, mnożą się ci, którzy je jedzą; a jaka korzyść dla właściciela, poza patrzeniem oczu?",
+      "sourceRefs": [
+        "orig.ECC.5.10"
+      ]
+    },
+    {
+      "id": "ECC.5.11",
+      "number": 11,
+      "text": "Słodki jest sen pracującego, czy mało, czy dużo je; a nasycenie bogatego nie pozwala mu spać.",
+      "sourceRefs": [
+        "orig.ECC.5.11"
+      ]
+    },
+    {
+      "id": "ECC.5.12",
+      "number": 12,
+      "text": "Jest złe, bolesne zło, które zobaczyłem pod słońcem: bogactwo strzeżone przez właściciela na jego szkodę.",
+      "sourceRefs": [
+        "orig.ECC.5.12"
+      ]
+    },
+    {
+      "id": "ECC.5.13",
+      "number": 13,
+      "text": "To bogactwo przepadło w złym przedsięwzięciu; spłodził syna, a nie ma nic w ręku.",
+      "sourceRefs": [
+        "orig.ECC.5.13"
+      ]
+    },
+    {
+      "id": "ECC.5.14",
+      "number": 14,
+      "text": "Jak wyszedł z łona matki nagi, tak wróci, odchodząc jak przyszedł, i nic ze swojego trudu nie weźmie, by nieść w ręku.",
+      "sourceRefs": [
+        "orig.ECC.5.14"
+      ]
+    },
+    {
+      "id": "ECC.5.15",
+      "number": 15,
+      "text": "Także to jest bolesne zło: dokładnie tak, jak przyszedł, tak odejdzie; a jaka korzyść, że trudził się dla wiatru?",
+      "sourceRefs": [
+        "orig.ECC.5.15"
+      ]
+    },
+    {
+      "id": "ECC.5.16",
+      "number": 16,
+      "text": "Także przez wszystkie swoje dni je w ciemności, z wielkim utrapieniem, chorobą i gniewem.",
+      "sourceRefs": [
+        "orig.ECC.5.16"
+      ]
+    },
+    {
+      "id": "ECC.5.17",
+      "number": 17,
+      "text": "Oto co zobaczyłem jako dobre i stosowne: jeść, pić i widzieć dobro we wszystkim trudzie, którym trudzi się pod słońcem, przez liczbę dni swojego życia, które dał mu Bóg, bo to jest jego dział.",
+      "sourceRefs": [
+        "orig.ECC.5.17"
+      ]
+    },
+    {
+      "id": "ECC.5.18",
+      "number": 18,
+      "text": "Także każdemu człowiekowi, któremu Bóg dał bogactwo i majątek oraz władzę, by z niego jeść, brać swój dział i cieszyć się swoim trudem — to jest dar Boga.",
+      "sourceRefs": [
+        "orig.ECC.5.18"
+      ]
+    },
+    {
+      "id": "ECC.5.19",
+      "number": 19,
+      "text": "Bo nie będzie wiele pamiętał dni swojego życia, ponieważ Bóg odpowiada mu radością jego serca.",
+      "sourceRefs": [
+        "orig.ECC.5.19"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ECC.5.1",
+      "verseNumber": 1,
+      "text": "אַל־ תְּבַהֵ֨ל עַל־ פִּ֜יךָ וְלִבְּךָ֧ אַל־ יְמַהֵ֛ר לְהוֹצִ֥יא דָבָ֖ר לִפְנֵ֣י הָאֱלֹהִ֑ים כִּ֣י הָאֱלֹהִ֤ים בַּשָּׁמַ֨יִם֙ וְאַתָּ֣ה עַל־ הָאָ֔רֶץ עַֽל־ כֵּ֛ן יִהְי֥וּ דְבָרֶ֖יךָ מְעַטִּֽים׃ Lematy: אַל (408); תְּבַהֵ֨ל (926); עַל (5921 a); פִּ֜יךָ (6310); וְלִבְּךָ֧ (c/3820 a); אַל (408); יְמַהֵ֛ר (4116 a); לְהוֹצִ֥יא (l/3318); דָבָ֖ר (1697); לִפְנֵ֣י (l/6440); הָאֱלֹהִ֑ים (d/430); כִּ֣י (3588 a); הָאֱלֹהִ֤ים (d/430); בַּשָּׁמַ֨יִם֙ (b/8064); וְאַתָּ֣ה (c/859 a); עַל (5921 a); הָאָ֔רֶץ (d/776); עַֽל (5921 a); כֵּ֛ן (3651 c); יִהְי֥וּ (1961); דְבָרֶ֖יךָ (1697); מְעַטִּֽים (4592)."
+    },
+    {
+      "id": "orig.ECC.5.2",
+      "verseNumber": 2,
+      "text": "כִּ֛י בָּ֥א הַחֲל֖וֹם בְּרֹ֣ב עִנְיָ֑ן וְק֥וֹל כְּסִ֖יל בְּרֹ֥ב דְּבָרִֽים׃ Lematy: כִּ֛י (3588 a); בָּ֥א (935); הַחֲל֖וֹם (d/2472); בְּרֹ֣ב (b/7230); עִנְיָ֑ן (6045); וְק֥וֹל (c/6963 a); כְּסִ֖יל (3684); בְּרֹ֥ב (b/7230); דְּבָרִֽים (1697)."
+    },
+    {
+      "id": "orig.ECC.5.3",
+      "verseNumber": 3,
+      "text": "כַּאֲשֶׁר֩ תִּדֹּ֨ר נֶ֜דֶר לֵֽאלֹהִ֗ים אַל־ תְּאַחֵר֙ לְשַׁלְּמ֔וֹ כִּ֛י אֵ֥ין חֵ֖פֶץ בַּכְּסִילִ֑ים אֵ֥ת אֲשֶׁר־ תִּדֹּ֖ר שַׁלֵּֽם׃ Lematy: כַּאֲשֶׁר֩ (k/834 d); תִּדֹּ֨ר (5087); נֶ֜דֶר (5088); לֵֽאלֹהִ֗ים (l/430); אַל (408); תְּאַחֵר֙ (309); לְשַׁלְּמ֔וֹ (l/7999 a); כִּ֛י (3588 a); אֵ֥ין (369); חֵ֖פֶץ (2656); בַּכְּסִילִ֑ים (b/3684); אֵ֥ת (853); אֲשֶׁר (834 a); תִּדֹּ֖ר (5087); שַׁלֵּֽם (7999 a)."
+    },
+    {
+      "id": "orig.ECC.5.4",
+      "verseNumber": 4,
+      "text": "ט֖וֹב אֲשֶׁ֣ר לֹֽא־ תִדֹּ֑ר מִשֶׁתִּדּ֖וֹר וְלֹ֥א תְשַׁלֵּֽם׃ Lematy: ט֖וֹב (2896 a); אֲשֶׁ֣ר (834 a); לֹֽא (3808); תִדֹּ֑ר (5087); מִשֶׁתִּדּ֖וֹר (m/s/5087); וְלֹ֥א (c/3808); תְשַׁלֵּֽם (7999 a)."
+    },
+    {
+      "id": "orig.ECC.5.5",
+      "verseNumber": 5,
+      "text": "אַל־ תִּתֵּ֤ן אֶת־ פִּ֨יךָ֙ לַחֲטִ֣יא אֶת־ בְּשָׂרֶ֔ךָ וְאַל־ תֹּאמַר֙ לִפְנֵ֣י הַמַּלְאָ֔ךְ כִּ֥י שְׁגָגָ֖ה הִ֑יא לָ֣מָּה יִקְצֹ֤ף הָֽאֱלֹהִים֙ עַל־ קוֹלֶ֔ךָ וְחִבֵּ֖ל אֶת־ מַעֲשֵׂ֥ה יָדֶֽיךָ׃ Lematy: אַל (408); תִּתֵּ֤ן (5414); אֶת (853); פִּ֨יךָ֙ (6310); לַחֲטִ֣יא (l/2398); אֶת (853); בְּשָׂרֶ֔ךָ (1320); וְאַל (c/408); תֹּאמַר֙ (559); לִפְנֵ֣י (l/6440); הַמַּלְאָ֔ךְ (d/4397); כִּ֥י (3588 a); שְׁגָגָ֖ה (7684); הִ֑יא (1931); לָ֣מָּה (l/4100); יִקְצֹ֤ף (7107); הָֽאֱלֹהִים֙ (d/430); עַל (5921 a); קוֹלֶ֔ךָ (6963 a); וְחִבֵּ֖ל (c/2254 b); אֶת (853); מַעֲשֵׂ֥ה (4639); יָדֶֽיךָ (3027)."
+    },
+    {
+      "id": "orig.ECC.5.6",
+      "verseNumber": 6,
+      "text": "כִּ֣י בְרֹ֤ב חֲלֹמוֹת֙ וַהֲבָלִ֔ים וּדְבָרִ֖ים הַרְבֵּ֑ה כִּ֥י אֶת־ הָאֱלֹהִ֖ים יְרָֽא׃ Lematy: כִּ֣י (3588 a); בְרֹ֤ב (b/7230); חֲלֹמוֹת֙ (2472); וַהֲבָלִ֔ים (c/1892); וּדְבָרִ֖ים (c/1697); הַרְבֵּ֑ה (7235 a); כִּ֥י (3588 a); אֶת (853); הָאֱלֹהִ֖ים (d/430); יְרָֽא (3372)."
+    },
+    {
+      "id": "orig.ECC.5.7",
+      "verseNumber": 7,
+      "text": "אִם־ עֹ֣שֶׁק רָ֠שׁ וְגֵ֨זֶל מִשְׁפָּ֤ט וָצֶ֨דֶק֙ תִּרְאֶ֣ה בַמְּדִינָ֔ה אַל־ תִּתְמַ֖הּ עַל־ הַחֵ֑פֶץ כִּ֣י גָבֹ֜הַּ מֵעַ֤ל גָּבֹ֨הַ֙ שֹׁמֵ֔ר וּגְבֹהִ֖ים עֲלֵיהֶֽם׃ Lematy: אִם (518 a); עֹ֣שֶׁק (6233); רָ֠שׁ (7326); וְגֵ֨זֶל (c/1499); מִשְׁפָּ֤ט (4941); וָצֶ֨דֶק֙ (c/6664); תִּרְאֶ֣ה (7200); בַמְּדִינָ֔ה (b/4082); אַל (408); תִּתְמַ֖הּ (8539); עַל (5921 a); הַחֵ֑פֶץ (d/2656); כִּ֣י (3588 a); גָבֹ֜הַּ (1364); מֵעַ֤ל (m/5921 a); גָּבֹ֨הַ֙ (1364); שֹׁמֵ֔ר (8104); וּגְבֹהִ֖ים (c/1364); עֲלֵיהֶֽם (5921 a)."
+    },
+    {
+      "id": "orig.ECC.5.8",
+      "verseNumber": 8,
+      "text": "וְיִתְר֥וֹן אֶ֖רֶץ בַּכֹּ֣ל היא [qere: ה֑וּא] מֶ֥לֶךְ לְשָׂדֶ֖ה נֶעֱבָֽד׃ Lematy: וְיִתְר֥וֹן (c/3504); אֶ֖רֶץ (776); בַּכֹּ֣ל (b/3605); היא [qere: ה֑וּא] (1931; qere 1931); מֶ֥לֶךְ (4428); לְשָׂדֶ֖ה (l/7704 b); נֶעֱבָֽד (5647)."
+    },
+    {
+      "id": "orig.ECC.5.9",
+      "verseNumber": 9,
+      "text": "אֹהֵ֥ב כֶּ֨סֶף֙ לֹא־ יִשְׂבַּ֣ע כֶּ֔סֶף וּמִֽי־ אֹהֵ֥ב בֶּהָמ֖וֹן לֹ֣א תְבוּאָ֑ה גַּם־ זֶ֖ה הָֽבֶל׃ Lematy: אֹהֵ֥ב (157); כֶּ֨סֶף֙ (3701); לֹא (3808); יִשְׂבַּ֣ע (7646); כֶּ֔סֶף (3701); וּמִֽי (c/4310); אֹהֵ֥ב (157); בֶּהָמ֖וֹן (b/1995 a); לֹ֣א (3808); תְבוּאָ֑ה (8393); גַּם (1571); זֶ֖ה (2088); הָֽבֶל (1892)."
+    },
+    {
+      "id": "orig.ECC.5.10",
+      "verseNumber": 10,
+      "text": "בִּרְבוֹת֙ הַטּוֹבָ֔ה רַבּ֖וּ אוֹכְלֶ֑יהָ וּמַה־ כִּשְׁרוֹן֙ לִבְעָלֶ֔יהָ כִּ֖י אִם־ ראית [qere: רְא֥וּת] עֵינָֽיו׃ Lematy: בִּרְבוֹת֙ (b/7235 a); הַטּוֹבָ֔ה (d/2896 c); רַבּ֖וּ (7235 a); אוֹכְלֶ֑יהָ (398); וּמַה (c/4100); כִּשְׁרוֹן֙ (3788); לִבְעָלֶ֔יהָ (l/1167); כִּ֖י (3588 b); אִם (518 b); ראית [qere: רְא֥וּת] (7212; qere 7207); עֵינָֽיו (5869 a)."
+    },
+    {
+      "id": "orig.ECC.5.11",
+      "verseNumber": 11,
+      "text": "מְתוּקָה֙ שְׁנַ֣ת הָעֹבֵ֔ד אִם־ מְעַ֥ט וְאִם־ הַרְבֵּ֖ה יֹאכֵ֑ל וְהַשָּׂבָע֙ לֶֽעָשִׁ֔יר אֵינֶ֛נּוּ מַנִּ֥יחַֽ ל֖וֹ לִישֽׁוֹן׃ Lematy: מְתוּקָה֙ (4966); שְׁנַ֣ת (8142); הָעֹבֵ֔ד (d/5647); אִם (518 a); מְעַ֥ט (4592); וְאִם (c/518 a); הַרְבֵּ֖ה (7235 a); יֹאכֵ֑ל (398); וְהַשָּׂבָע֙ (c/d/7647); לֶֽעָשִׁ֔יר (l/6223); אֵינֶ֛נּוּ (369); מַנִּ֥יחַֽ (3240); ל֖וֹ (l); לִישֽׁוֹן (l/3462)."
+    },
+    {
+      "id": "orig.ECC.5.12",
+      "verseNumber": 12,
+      "text": "יֵ֚שׁ רָעָ֣ה חוֹלָ֔ה רָאִ֖יתִי תַּ֣חַת הַשָּׁ֑מֶשׁ עֹ֛שֶׁר שָׁמ֥וּר לִבְעָלָ֖יו לְרָעָתֽוֹ׃ Lematy: יֵ֚שׁ (3426); רָעָ֣ה (7451 c); חוֹלָ֔ה (2470 a); רָאִ֖יתִי (7200); תַּ֣חַת (8478); הַשָּׁ֑מֶשׁ (d/8121); עֹ֛שֶׁר (6239); שָׁמ֥וּר (8104); לִבְעָלָ֖יו (l/1167); לְרָעָתֽוֹ (l/7451 c)."
+    },
+    {
+      "id": "orig.ECC.5.13",
+      "verseNumber": 13,
+      "text": "וְאָבַ֛ד הָעֹ֥שֶׁר הַה֖וּא בְּעִנְיַ֣ן רָ֑ע וְהוֹלִ֣יד בֵּ֔ן וְאֵ֥ין בְּיָד֖וֹ מְאֽוּמָה׃ Lematy: וְאָבַ֛ד (c/6); הָעֹ֥שֶׁר (d/6239); הַה֖וּא (d/1931); בְּעִנְיַ֣ן (b/6045); רָ֑ע (7451 a); וְהוֹלִ֣יד (c/3205); בֵּ֔ן (1121 a); וְאֵ֥ין (c/369); בְּיָד֖וֹ (b/3027); מְאֽוּמָה (3972)."
+    },
+    {
+      "id": "orig.ECC.5.14",
+      "verseNumber": 14,
+      "text": "כַּאֲשֶׁ֤ר יָצָא֙ מִבֶּ֣טֶן אִמּ֔וֹ עָר֛וֹם יָשׁ֥וּב לָלֶ֖כֶת כְּשֶׁבָּ֑א וּמְא֨וּמָה֙ לֹא־ יִשָּׂ֣א בַעֲמָל֔וֹ שֶׁיֹּלֵ֖ךְ בְּיָדֽוֹ׃ Lematy: כַּאֲשֶׁ֤ר (k/834 d); יָצָא֙ (3318); מִבֶּ֣טֶן (m/990); אִמּ֔וֹ (517); עָר֛וֹם (6174); יָשׁ֥וּב (7725); לָלֶ֖כֶת (l/3212); כְּשֶׁבָּ֑א (k/s/935); וּמְא֨וּמָה֙ (c/3972); לֹא (3808); יִשָּׂ֣א (5375); בַעֲמָל֔וֹ (b/5999); שֶׁיֹּלֵ֖ךְ (s/3212); בְּיָדֽוֹ (b/3027)."
+    },
+    {
+      "id": "orig.ECC.5.15",
+      "verseNumber": 15,
+      "text": "וְגַם־ זֹה֙ רָעָ֣ה חוֹלָ֔ה כָּל־ עֻמַּ֥ת שֶׁבָּ֖א כֵּ֣ן יֵלֵ֑ךְ וּמַה־ יִּתְר֣וֹן ל֔וֹ שֶֽׁיַּעֲמֹ֖ל לָרֽוּחַ׃ Lematy: וְגַם (c/1571); זֹה֙ (2090); רָעָ֣ה (7451 c); חוֹלָ֔ה (2470 a); כָּל (k/3605); עֻמַּ֥ת (5980); שֶׁבָּ֖א (s/935); כֵּ֣ן (3651 c); יֵלֵ֑ךְ (3212); וּמַה (c/4100); יִּתְר֣וֹן (3504); ל֔וֹ (l); שֶֽׁיַּעֲמֹ֖ל (s/5998); לָרֽוּחַ (l/7307)."
+    },
+    {
+      "id": "orig.ECC.5.16",
+      "verseNumber": 16,
+      "text": "גַּ֥ם כָּל־ יָמָ֖יו בַּחֹ֣שֶׁךְ יֹאכֵ֑ל וְכָעַ֥ס הַרְבֵּ֖ה וְחָלְי֥וֹ וָקָֽצֶף׃ Lematy: גַּ֥ם (1571); כָּל (3605); יָמָ֖יו (3117); בַּחֹ֣שֶׁךְ (b/2822); יֹאכֵ֑ל (398); וְכָעַ֥ס (c/3707); הַרְבֵּ֖ה (7235 a); וְחָלְי֥וֹ (c/2483); וָקָֽצֶף (c/7110 a)."
+    },
+    {
+      "id": "orig.ECC.5.17",
+      "verseNumber": 17,
+      "text": "הִנֵּ֞ה אֲשֶׁר־ רָאִ֣יתִי אָ֗נִי ט֣וֹב אֲשֶׁר־ יָפֶ֣ה לֶֽאֶכוֹל־ וְ֠לִשְׁתּוֹת וְלִרְא֨וֹת טוֹבָ֜ה בְּכָל־ עֲמָל֣וֹ׀ שֶׁיַּעֲמֹ֣ל תַּֽחַת־ הַשֶּׁ֗מֶשׁ מִסְפַּ֧ר יְמֵי־ חיו [qere: חַיָּ֛יו] אֲשֶׁר־ נָֽתַן־ ל֥וֹ הָאֱלֹהִ֖ים כִּי־ ה֥וּא חֶלְקֽוֹ׃ Lematy: הִנֵּ֞ה (2009); אֲשֶׁר (834 a); רָאִ֣יתִי (7200); אָ֗נִי (589); ט֣וֹב (2896 a); אֲשֶׁר (834 a); יָפֶ֣ה (3303); לֶֽאֶכוֹל (l/398); וְ֠לִשְׁתּוֹת (c/l/8354); וְלִרְא֨וֹת (c/l/7200); טוֹבָ֜ה (2896 c); בְּכָל (b/3605); עֲמָל֣וֹ (5999); שֶׁיַּעֲמֹ֣ל (s/5998); תַּֽחַת (8478); הַשֶּׁ֗מֶשׁ (d/8121); מִסְפַּ֧ר (4557); יְמֵי (3117); חיו [qere: חַיָּ֛יו] (2416 e; qere 2416 e); אֲשֶׁר (834 a); נָֽתַן (5414); ל֥וֹ (l); הָאֱלֹהִ֖ים (d/430); כִּי (3588 a); ה֥וּא (1931); חֶלְקֽוֹ (2506 a)."
+    },
+    {
+      "id": "orig.ECC.5.18",
+      "verseNumber": 18,
+      "text": "גַּ֣ם כָּֽל־ הָאָדָ֡ם אֲשֶׁ֣ר נָֽתַן־ ל֣וֹ הָאֱלֹהִים֩ עֹ֨שֶׁר וּנְכָסִ֜ים וְהִשְׁלִיט֨וֹ לֶאֱכֹ֤ל מִמֶּ֨נּוּ֙ וְלָשֵׂ֣את אֶת־ חֶלְק֔וֹ וְלִשְׂמֹ֖חַ בַּעֲמָל֑וֹ זֹ֕ה מַתַּ֥ת אֱלֹהִ֖ים הִֽיא׃ Lematy: גַּ֣ם (1571); כָּֽל (3605); הָאָדָ֡ם (d/120); אֲשֶׁ֣ר (834 a); נָֽתַן (5414); ל֣וֹ (l); הָאֱלֹהִים֩ (d/430); עֹ֨שֶׁר (6239); וּנְכָסִ֜ים (c/5233); וְהִשְׁלִיט֨וֹ (c/7980); לֶאֱכֹ֤ל (l/398); מִמֶּ֨נּוּ֙ (4480 a); וְלָשֵׂ֣את (c/l/5375); אֶת (853); חֶלְק֔וֹ (2506 a); וְלִשְׂמֹ֖חַ (c/l/8055); בַּעֲמָל֑וֹ (b/5999); זֹ֕ה (2090); מַתַּ֥ת (4991); אֱלֹהִ֖ים (430); הִֽיא (1931)."
+    },
+    {
+      "id": "orig.ECC.5.19",
+      "verseNumber": 19,
+      "text": "כִּ֚י לֹ֣א הַרְבֵּ֔ה יִזְכֹּ֖ר אֶת־ יְמֵ֣י חַיָּ֑יו כִּ֧י הָאֱלֹהִ֛ים מַעֲנֶ֖ה בְּשִׂמְחַ֥ת לִבּֽוֹ׃ Lematy: כִּ֚י (3588 a); לֹ֣א (3808); הַרְבֵּ֔ה (7235 a); יִזְכֹּ֖ר (2142); אֶת (853); יְמֵ֣י (3117); חַיָּ֑יו (2416 e); כִּ֧י (3588 a); הָאֱלֹהִ֛ים (d/430); מַעֲנֶ֖ה (6031 a); בְּשִׂמְחַ֥ת (b/8057); לִבּֽוֹ (3820 a)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ECC.5",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: ostrożność ust i serca przed Bogiem w niebie, sen przy wielu zajęciach i głos głupca przy wielu słowach, wypełnianie ślubu złożonego Bogu i lepsze nieślubowanie niż ślub niewypełniony, usta niedoprowadzające ciała do grzechu i wymówka pomyłki przed posłańcem, wiele snów i słów oraz bojaźń Boga, ucisk ubogiego i grabież prawa w prowincji pod czuwaniem wyższych, korzyść ziemi i król dla uprawianego pola, miłośnik srebra nienasycony srebrem, mnożenie dobra i jedzących, słodki sen pracującego i bezsenność nasyconego bogatego, bogactwo strzeżone na szkodę właściciela i przepadłe w złym przedsięwzięciu, nagi powrót z łona matki bez niczego w ręku, trud dla wiatru i jedzenie w ciemności, dobro jedzenia, picia i widzenia dobra w trudzie przez dni dane przez Boga, bogactwo i majątek jako dar Boga oraz niepamiętanie dni życia dzięki radości serca; numeracja hebrajska WLC/OSHB (dziewiętnaście wersetów), odpowiadająca wersetom od drugiego do dwudziestego rozdziału piątego w polskiej tradycji numeracji; imię JHWH nie występuje.\n- אל־ תבהל על־ פיך ולבך אל־ ימהר להוציא דבר לפני האלהים כי האלהים בשמים ואתה על־ הארץ על־ כן יהיו דבריך מעטים׃ (werset pierwszy) oddano „Nie spiesz się ustami i niech twoje serce nie śpieszy się wypowiedzieć słowa przed Bogiem, bo Bóg jest w niebie, a ty na ziemi; dlatego niech twoich słów będzie mało.” — karta decyzji.\n- כי בא החלום ברב ענין וקול כסיל ברב דברים׃ (werset drugi) oddano „Bo sen przychodzi przy wielu zajęciach, a głos głupca przy wielu słowach.” — karta decyzji.\n- כאשר תדר נדר לאלהים אל־ תאחר לשלמו כי אין חפץ בכסילים את אשר־ תדר שלם׃ (werset trzeci) oddano „Gdy złożysz ślub Bogu, nie zwlekaj z jego wypełnieniem, bo nie ma upodobania w głupcach; co ślubowałeś, wypełnij.” — karta decyzji.\n- טוב אשר לא־ תדר משתדור ולא תשלם׃ (werset czwarty) oddano „Lepiej nie ślubować, niż ślubować i nie wypełnić.” — karta decyzji.\n- אל־ תתן את־ פיך לחטיא את־ בשרך ואל־ תאמר לפני המלאך כי שגגה היא למה יקצף האלהים על־ קולך וחבל את־ מעשה ידיך׃ (werset piąty) oddano „Nie pozwól, by twoje usta doprowadziły twoje ciało do grzechu, i nie mów przed posłańcem: „To była pomyłka”. Dlaczego Bóg miałby się gniewać na twój głos i zniszczyć dzieło twoich rąk?” — karta decyzji.\n- כי ברב חלמות והבלים ודברים הרבה כי את־ האלהים ירא׃ (werset szósty) oddano „Bo przy wielu snach są marności i wiele słów; ty zaś bój się Boga.” — karta decyzji.\n- אם־ עשק רש וגזל משפט וצדק תראה במדינה אל־ תתמה על־ החפץ כי גבה מעל גבה שמר וגבהים עליהם׃ (werset siódmy) oddano „Jeśli zobaczysz w prowincji ucisk ubogiego i grabież prawa i sprawiedliwości, nie dziw się tej sprawie, bo wyższy nad wysokim czuwa, a jeszcze wyżsi są nad nimi.” — karta decyzji.\n- ויתרון ארץ בכל היא [qere: הוא] מלך לשדה נעבד׃ (werset ósmy) oddano „Korzyść z ziemi jest we wszystkim; król jest dla uprawianego pola.” — karta decyzji.\n- אהב כסף לא־ ישבע כסף ומי־ אהב בהמון לא תבואה גם־ זה הבל׃ (werset dziewiąty) oddano „Kto kocha srebro, nie nasyci się srebrem, a kto kocha obfitość, nie ma plonu; także to marność.” — karta decyzji.\n- ברבות הטובה רבו אוכליה ומה־ כשרון לבעליה כי אם־ ראית [qere: ראות] עיניו׃ (werset dziesiąty) oddano „Gdy mnoży się dobro, mnożą się ci, którzy je jedzą; a jaka korzyść dla właściciela, poza patrzeniem oczu?” — karta decyzji.\n- מתוקה שנת העבד אם־ מעט ואם־ הרבה יאכל והשבע לעשיר איננו מניח לו לישון׃ (werset jedenasty) oddano „Słodki jest sen pracującego, czy mało, czy dużo je; a nasycenie bogatego nie pozwala mu spać.” — karta decyzji.\n- יש רעה חולה ראיתי תחת השמש עשר שמור לבעליו לרעתו׃ (werset dwunasty) oddano „Jest złe, bolesne zło, które zobaczyłem pod słońcem: bogactwo strzeżone przez właściciela na jego szkodę.” — karta decyzji.\n- ואבד העשר ההוא בענין רע והוליד בן ואין בידו מאומה׃ (werset trzynasty) oddano „To bogactwo przepadło w złym przedsięwzięciu; spłodził syna, a nie ma nic w ręku.” — karta decyzji.\n- כאשר יצא מבטן אמו ערום ישוב ללכת כשבא ומאומה לא־ ישא בעמלו שילך בידו׃ (werset czternasty) oddano „Jak wyszedł z łona matki nagi, tak wróci, odchodząc jak przyszedł, i nic ze swojego trudu nie weźmie, by nieść w ręku.” — karta decyzji.\n- וגם־ זה רעה חולה כל־ עמת שבא כן ילך ומה־ יתרון לו שיעמל לרוח׃ (werset piętnasty) oddano „Także to jest bolesne zło: dokładnie tak, jak przyszedł, tak odejdzie; a jaka korzyść, że trudził się dla wiatru?” — karta decyzji.\n- גם כל־ ימיו בחשך יאכל וכעס הרבה וחליו וקצף׃ (werset szesnasty) oddano „Także przez wszystkie swoje dni je w ciemności, z wielkim utrapieniem, chorobą i gniewem.” — karta decyzji.\n- הנה אשר־ ראיתי אני טוב אשר־ יפה לאכול־ ולשתות ולראות טובה בכל־ עמלו׀ שיעמל תחת־ השמש מספר ימי־ חיו [qere: חייו] אשר־ נתן־ לו האלהים כי־ הוא חלקו׃ (werset siedemnasty) oddano „Oto co zobaczyłem jako dobre i stosowne: jeść, pić i widzieć dobro we wszystkim trudzie, którym trudzi się pod słońcem, przez liczbę dni swojego życia, które dał mu Bóg, bo to jest jego dział.” — karta decyzji.\n- גם כל־ האדם אשר נתן־ לו האלהים עשר ונכסים והשליטו לאכל ממנו ולשאת את־ חלקו ולשמח בעמלו זה מתת אלהים היא׃ (werset osiemnasty) oddano „Także każdemu człowiekowi, któremu Bóg dał bogactwo i majątek oraz władzę, by z niego jeść, brać swój dział i cieszyć się swoim trudem — to jest dar Boga.” — karta decyzji.\n- כי לא הרבה יזכר את־ ימי חייו כי האלהים מענה בשמחת לבו׃ (werset dziewiętnasty) oddano „Bo nie będzie wiele pamiętał dni swojego życia, ponieważ Bóg odpowiada mu radością jego serca.” — karta decyzji.\n- Rozdział prowadzi od ostrożności słów i ślubów przed Bogiem przez marność srebra i bogactwa aż po dział człowieka jako dar Boga. Imię JHWH, חֶסֶד i אַשְׁרֵי nie występują; zapisy ketiw/qere w wersetach ósmym, dziesiątym i siedemnastym; numeracja hebrajska, wersety od pierwszego do dziewiętnastego odpowiadają polskim wersetom od drugiego do dwudziestego tego rozdziału.\n- Numeracja hebrajska (cały rozdział): wersety od pierwszego do dziewiętnastego tego rozdziału odpowiadają wersetom od drugiego do dwudziestego rozdziału piątego w polskiej tradycji numeracji — osobna karta YELLOW.\n- Ketiw/qere היא / ה֑וּא (werset ósmy): Przekład za qere — osobna karta YELLOW.\n- Ketiw/qere ראית / רְא֥וּת (werset dziesiąty): Przekład za qere — osobna karta YELLOW.\n- Ketiw/qere חיו / חַיָּ֛יו (werset siedemnasty): Przekład za qere — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Nie spiesz się ustami i niech twoje se… (werset pierwszy)\nPropozycja: „Nie spiesz się ustami i niech twoje serce nie śpieszy się wypowiedzieć słowa przed Bogiem, bo Bóg jest w niebie, a ty na ziemi; dlatego niech twoich słów będzie mało.” (rekomenduję). Alternatywa: „Ustami się nie spiesz, serce niech słowa przed Bogiem nie śpieszy; Bóg w niebie, ty na ziemi, słów mało niech będzie.”. Uzasadnienie: אל־ תבהל על־ פיך ולבך אל־ ימהר להוציא דבר לפני האלהים כי האלהים בשמים ואתה על־ הארץ על־ כן יהיו דבריך מעטים׃. Status: YELLOW.\n\n### YELLOW 2 — Bo sen przychodzi przy wielu zajęciach… (werset drugi)\nPropozycja: „Bo sen przychodzi przy wielu zajęciach, a głos głupca przy wielu słowach.” (rekomenduję). Alternatywa: „Sen z mnóstwa zajęcia przychodzi, głos głupca z mnóstwa słów.”. Uzasadnienie: כי בא החלום ברב ענין וקול כסיל ברב דברים׃. Status: YELLOW.\n\n### YELLOW 3 — Gdy złożysz ślub Bogu, nie zwlekaj z j… (werset trzeci)\nPropozycja: „Gdy złożysz ślub Bogu, nie zwlekaj z jego wypełnieniem, bo nie ma upodobania w głupcach; co ślubowałeś, wypełnij.” (rekomenduję). Alternatywa: „Ślub Bogu złożywszy, wypełnić nie zwlekaj; w głupcach upodobania nie ma, co ślubowałeś, wypełnij.”. Uzasadnienie: כאשר תדר נדר לאלהים אל־ תאחר לשלמו כי אין חפץ בכסילים את אשר־ תדר שלם׃. Status: YELLOW.\n\n### YELLOW 4 — Lepiej nie ślubować, niż ślubować i ni… (werset czwarty)\nPropozycja: „Lepiej nie ślubować, niż ślubować i nie wypełnić.” (rekomenduję). Alternatywa: „Lepiej nie ślubować niż ślubowawszy nie wypełnić.”. Uzasadnienie: טוב אשר לא־ תדר משתדור ולא תשלם׃. Status: YELLOW.\n\n### YELLOW 5 — Nie pozwól, by twoje usta doprowadziły… (werset piąty)\nPropozycja: „Nie pozwól, by twoje usta doprowadziły twoje ciało do grzechu, i nie mów przed posłańcem: „To była pomyłka”. Dlaczego Bóg miałby się gniewać na twój głos i zniszczyć dzieło twoich rąk?” (rekomenduję). Alternatywa: „Nie daj ustom ciała twego do grzechu przywieść ani przed posłańcem mówić: pomyłka to była.”. Uzasadnienie: אל־ תתן את־ פיך לחטיא את־ בשרך ואל־ תאמר לפני המלאך כי שגגה היא למה יקצף האלהים על־ קולך וחבל את־ מעשה ידיך׃. Status: YELLOW.\n\n### YELLOW 6 — Bo przy wielu snach są marności i wiel… (werset szósty)\nPropozycja: „Bo przy wielu snach są marności i wiele słów; ty zaś bój się Boga.” (rekomenduję). Alternatywa: „Przy mnóstwie snów marności i słów wiele; Boga się bój.”. Uzasadnienie: כי ברב חלמות והבלים ודברים הרבה כי את־ האלהים ירא׃. Status: YELLOW.\n\n### YELLOW 7 — Jeśli zobaczysz w prowincji ucisk ubog… (werset siódmy)\nPropozycja: „Jeśli zobaczysz w prowincji ucisk ubogiego i grabież prawa i sprawiedliwości, nie dziw się tej sprawie, bo wyższy nad wysokim czuwa, a jeszcze wyżsi są nad nimi.” (rekomenduję). Alternatywa: „Ucisk ubogiego i grabież sądu i sprawiedliwości w prowincji ujrzawszy, sprawie się nie dziw; wyższy nad wysokim czuwa.”. Uzasadnienie: אם־ עשק רש וגזל משפט וצדק תראה במדינה אל־ תתמה על־ החפץ כי גבה מעל גבה שמר וגבהים עליהם׃. Status: YELLOW.\n\n### YELLOW 8 — Korzyść z ziemi jest we wszystkim; kró… (werset ósmy)\nPropozycja: „Korzyść z ziemi jest we wszystkim; król jest dla uprawianego pola.” (rekomenduję). Alternatywa: „Zysk ziemi we wszystkim jest; król polu uprawnemu służy.”. Uzasadnienie: ויתרון ארץ בכל היא [qere: הוא] מלך לשדה נעבד׃. Status: YELLOW.\n\n### YELLOW 9 — Kto kocha srebro, nie nasyci się srebr… (werset dziewiąty)\nPropozycja: „Kto kocha srebro, nie nasyci się srebrem, a kto kocha obfitość, nie ma plonu; także to marność.” (rekomenduję). Alternatywa: „Miłośnik srebra srebrem się nie nasyci, miłośnik obfitości plonu nie ma; i to marność.”. Uzasadnienie: אהב כסף לא־ ישבע כסף ומי־ אהב בהמון לא תבואה גם־ זה הבל׃. Status: YELLOW.\n\n### YELLOW 10 — Gdy mnoży się dobro, mnożą się ci, któ… (werset dziesiąty)\nPropozycja: „Gdy mnoży się dobro, mnożą się ci, którzy je jedzą; a jaka korzyść dla właściciela, poza patrzeniem oczu?” (rekomenduję). Alternatywa: „Dobro się mnoży, jedzący się mnożą; właścicielowi cóż, prócz oczu patrzenia?”. Uzasadnienie: ברבות הטובה רבו אוכליה ומה־ כשרון לבעליה כי אם־ ראית [qere: ראות] עיניו׃. Status: YELLOW.\n\n### YELLOW 11 — Słodki jest sen pracującego, czy mało,… (werset jedenasty)\nPropozycja: „Słodki jest sen pracującego, czy mało, czy dużo je; a nasycenie bogatego nie pozwala mu spać.” (rekomenduję). Alternatywa: „Słodki sen robotnika, mało czy wiele je; sytość bogatego spać mu nie daje.”. Uzasadnienie: מתוקה שנת העבד אם־ מעט ואם־ הרבה יאכל והשבע לעשיר איננו מניח לו לישון׃. Status: YELLOW.\n\n### YELLOW 12 — Jest złe, bolesne zło, które zobaczyłe… (werset dwunasty)\nPropozycja: „Jest złe, bolesne zło, które zobaczyłem pod słońcem: bogactwo strzeżone przez właściciela na jego szkodę.” (rekomenduję). Alternatywa: „Zło bolesne pod słońcem widziałem: bogactwo przez właściciela na szkodę jego strzeżone.”. Uzasadnienie: יש רעה חולה ראיתי תחת השמש עשר שמור לבעליו לרעתו׃. Status: YELLOW.\n\n### YELLOW 13 — To bogactwo przepadło w złym przedsięw… (werset trzynasty)\nPropozycja: „To bogactwo przepadło w złym przedsięwzięciu; spłodził syna, a nie ma nic w ręku.” (rekomenduję). Alternatywa: „Bogactwo w złym zajęciu przepadło; syna spłodził, a w ręku nic nie ma.”. Uzasadnienie: ואבד העשר ההוא בענין רע והוליד בן ואין בידו מאומה׃. Status: YELLOW.\n\n### YELLOW 14 — Jak wyszedł z łona matki nagi, tak wró… (werset czternasty)\nPropozycja: „Jak wyszedł z łona matki nagi, tak wróci, odchodząc jak przyszedł, i nic ze swojego trudu nie weźmie, by nieść w ręku.” (rekomenduję). Alternatywa: „Nagi z łona matki wyszedł, nagi wróci jak przyszedł; z trudu nic w ręku nie wyniesie.”. Uzasadnienie: כאשר יצא מבטן אמו ערום ישוב ללכת כשבא ומאומה לא־ ישא בעמלו שילך בידו׃. Status: YELLOW.\n\n### YELLOW 15 — Także to jest bolesne zło: dokładnie t… (werset piętnasty)\nPropozycja: „Także to jest bolesne zło: dokładnie tak, jak przyszedł, tak odejdzie; a jaka korzyść, że trudził się dla wiatru?” (rekomenduję). Alternatywa: „I to zło bolesne: jak przyszedł, tak odejdzie; cóż za zysk trudzić się dla wiatru?”. Uzasadnienie: וגם־ זה רעה חולה כל־ עמת שבא כן ילך ומה־ יתרון לו שיעמל לרוח׃. Status: YELLOW.\n\n### YELLOW 16 — Także przez wszystkie swoje dni je w c… (werset szesnasty)\nPropozycja: „Także przez wszystkie swoje dni je w ciemności, z wielkim utrapieniem, chorobą i gniewem.” (rekomenduję). Alternatywa: „Wszystkie dni w ciemności je, w utrapieniu wielkim, chorobie i gniewie.”. Uzasadnienie: גם כל־ ימיו בחשך יאכל וכעס הרבה וחליו וקצף׃. Status: YELLOW.\n\n### YELLOW 17 — Oto co zobaczyłem jako dobre i stosown… (werset siedemnasty)\nPropozycja: „Oto co zobaczyłem jako dobre i stosowne: jeść, pić i widzieć dobro we wszystkim trudzie, którym trudzi się pod słońcem, przez liczbę dni swojego życia, które dał mu Bóg, bo to jest jego dział.” (rekomenduję). Alternatywa: „Oto dobre i piękne widziałem: jeść, pić i dobro w trudzie widzieć przez dni życia od Boga dane; to dział jego.”. Uzasadnienie: הנה אשר־ ראיתי אני טוב אשר־ יפה לאכול־ ולשתות ולראות טובה בכל־ עמלו׀ שיעמל תחת־ השמש מספר ימי־ חיו [qere: חייו] אשר־ נתן־ לו האלהים כי־ הוא חלקו׃. Status: YELLOW.\n\n### YELLOW 18 — Także każdemu człowiekowi, któremu Bóg… (werset osiemnasty)\nPropozycja: „Także każdemu człowiekowi, któremu Bóg dał bogactwo i majątek oraz władzę, by z niego jeść, brać swój dział i cieszyć się swoim trudem — to jest dar Boga.” (rekomenduję). Alternatywa: „Każdemu, komu Bóg bogactwo i majątek dał i władzę jeść z niego, dział brać i trudem się cieszyć — dar to Boży.”. Uzasadnienie: גם כל־ האדם אשר נתן־ לו האלהים עשר ונכסים והשליטו לאכל ממנו ולשאת את־ חלקו ולשמח בעמלו זה מתת אלהים היא׃. Status: YELLOW.\n\n### YELLOW 19 — Bo nie będzie wiele pamiętał dni swoje… (werset dziewiętnasty)\nPropozycja: „Bo nie będzie wiele pamiętał dni swojego życia, ponieważ Bóg odpowiada mu radością jego serca.” (rekomenduję). Alternatywa: „Dni życia wiele pamiętać nie będzie, bo Bóg radością serca mu odpowiada.”. Uzasadnienie: כי לא הרבה יזכר את־ ימי חייו כי האלהים מענה בשמחת לבו׃. Status: YELLOW.\n\n### YELLOW 20 — Numeracja hebrajska rozdziału (cały rozdział)\nPropozycja: numeracja hebrajska WLC/OSHB, przy czym wersety od pierwszego do dziewiętnastego tego rozdziału odpowiadają wersetom od drugiego do dwudziestego rozdziału piątego w polskiej tradycji numeracji (rekomenduję). Alternatywa: numeracja polska tradycji z przesunięciem o jeden werset. Uzasadnienie: podział rozdziałów w pliku źródłowym WLC/OSHB `Eccl.xml` wraz z notami odpowiedników; zasada BCC: trzymać się numeracji hebrajskiej i wyraźnie ją odnotować. Status: YELLOW.\n\n### YELLOW 21 — Ketiw/qere היא / ה֑וּא (werset ósmy)\nPropozycja: Przekład za qere ה֑וּא (rekomenduję). Alternatywa: za ketiw היא. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 22 — Ketiw/qere ראית / רְא֥וּת (werset dziesiąty)\nPropozycja: Przekład za qere רְא֥וּת (rekomenduję). Alternatywa: za ketiw ראית. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 23 — Ketiw/qere חיו / חַיָּ֛יו (werset siedemnasty)\nPropozycja: Przekład za qere חַיָּ֛יו (rekomenduję). Alternatywa: za ketiw חיו. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset ósmy ketiw היא / qere ה֑וּא; werset dziesiąty ketiw ראית / qere רְא֥וּת; werset siedemnasty ketiw חיו / qere חַיָּ֛יו; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ECC.5",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKohelet uczy ciszy przed Bogiem, wierności ślubom i wolności od srebra, które nigdy nie syci. Dobro jest proste: jeść, pić i widzieć dobro w trudzie jako dar.\n\nPytania: Czy moje słowa przed Bogiem są nieliczne i prawdziwe? Czy wypełniam to, co ślubowałem? Czy potrafię cieszyć się działem, zamiast gromadzić na własną szkodę?\n\nGest na dziś: zjedz dziś jeden posiłek powoli, z wdzięcznością, i wypełnij jedną zaległą obietnicę.\n\nModlitwa: Boże, jesteś w niebie, a ja na ziemi; naucz mnie bojaźni, wierności słowu i radości z daru, który dajesz. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

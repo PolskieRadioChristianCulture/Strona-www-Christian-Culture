@@ -1,0 +1,455 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ECC",
+  "slug": "koheleta",
+  "bookName": "Księga Koheleta",
+  "shortRef": "Koh 7",
+  "chapter": 7,
+  "chapterTitle": "Księga Koheleta — Rozdział 7",
+  "expectedVerseCount": 29,
+  "edition": "bcc-pl",
+  "revision": "0.50.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO31-ECC1-ECC9"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/koheleta/7/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Dobre imię, dom żałoby i nagana mądrego",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Ciernie pod garnkiem, koniec sprawy i gniew",
+      "startVerse": 6,
+      "endVerse": 10
+    },
+    {
+      "title": "Mądrość z dziedzictwem i dzieło Boga",
+      "startVerse": 11,
+      "endVerse": 14
+    },
+    {
+      "title": "Sprawiedliwy i bezbożny, miara bez nadmiaru",
+      "startVerse": 15,
+      "endVerse": 18
+    },
+    {
+      "title": "Dziesięciu władców, słowa ludzi i własne przekleństwa",
+      "startVerse": 19,
+      "endVerse": 22
+    },
+    {
+      "title": "Badanie mądrości, rachunek i wymysły ludzi",
+      "startVerse": 23,
+      "endVerse": 29
+    }
+  ],
+  "verses": [
+    {
+      "id": "ECC.7.1",
+      "number": 1,
+      "text": "Lepsze jest dobre imię niż dobry olejek, a dzień śmierci niż dzień narodzin.",
+      "sourceRefs": [
+        "orig.ECC.7.1"
+      ]
+    },
+    {
+      "id": "ECC.7.2",
+      "number": 2,
+      "text": "Lepiej iść do domu żałoby niż do domu uczty, bo tam jest koniec każdego człowieka, a żywy bierze to sobie do serca.",
+      "sourceRefs": [
+        "orig.ECC.7.2"
+      ]
+    },
+    {
+      "id": "ECC.7.3",
+      "number": 3,
+      "text": "Lepszy jest smutek niż śmiech, bo przy smutnej twarzy serce staje się lepsze.",
+      "sourceRefs": [
+        "orig.ECC.7.3"
+      ]
+    },
+    {
+      "id": "ECC.7.4",
+      "number": 4,
+      "text": "Serce mądrych jest w domu żałoby, a serce głupców w domu radości.",
+      "sourceRefs": [
+        "orig.ECC.7.4"
+      ]
+    },
+    {
+      "id": "ECC.7.5",
+      "number": 5,
+      "text": "Lepiej słuchać nagany mądrego niż słuchać pieśni głupców.",
+      "sourceRefs": [
+        "orig.ECC.7.5"
+      ]
+    },
+    {
+      "id": "ECC.7.6",
+      "number": 6,
+      "text": "Bo jak trzask cierni pod garnkiem, taki jest śmiech głupca; także to jest marność.",
+      "sourceRefs": [
+        "orig.ECC.7.6"
+      ]
+    },
+    {
+      "id": "ECC.7.7",
+      "number": 7,
+      "text": "Bo ucisk doprowadza mądrego do szaleństwa, a dar niszczy serce.",
+      "sourceRefs": [
+        "orig.ECC.7.7"
+      ]
+    },
+    {
+      "id": "ECC.7.8",
+      "number": 8,
+      "text": "Lepszy jest koniec sprawy niż jej początek; lepszy jest cierpliwy duchem niż wyniosły duchem.",
+      "sourceRefs": [
+        "orig.ECC.7.8"
+      ]
+    },
+    {
+      "id": "ECC.7.9",
+      "number": 9,
+      "text": "Nie spiesz się w swoim duchu do gniewu, bo gniew spoczywa w łonie głupców.",
+      "sourceRefs": [
+        "orig.ECC.7.9"
+      ]
+    },
+    {
+      "id": "ECC.7.10",
+      "number": 10,
+      "text": "Nie mów: „Jak to jest, że dawne dni były lepsze od tych?” Bo nie z mądrości o to pytasz.",
+      "sourceRefs": [
+        "orig.ECC.7.10"
+      ]
+    },
+    {
+      "id": "ECC.7.11",
+      "number": 11,
+      "text": "Dobra jest mądrość z dziedzictwem i korzystna dla widzących słońce.",
+      "sourceRefs": [
+        "orig.ECC.7.11"
+      ]
+    },
+    {
+      "id": "ECC.7.12",
+      "number": 12,
+      "text": "Bo w cieniu mądrości, jak w cieniu srebra; a przewaga poznania jest taka: mądrość daje życie swoim posiadaczom.",
+      "sourceRefs": [
+        "orig.ECC.7.12"
+      ]
+    },
+    {
+      "id": "ECC.7.13",
+      "number": 13,
+      "text": "Patrz na dzieło Boga: kto może wyprostować to, co On skrzywił?",
+      "sourceRefs": [
+        "orig.ECC.7.13"
+      ]
+    },
+    {
+      "id": "ECC.7.14",
+      "number": 14,
+      "text": "W dzień pomyślności bądź w dobrym, a w dzień niedoli patrz: także jedno naprzeciw drugiego uczynił Bóg, aby człowiek nie znalazł niczego po sobie.",
+      "sourceRefs": [
+        "orig.ECC.7.14"
+      ]
+    },
+    {
+      "id": "ECC.7.15",
+      "number": 15,
+      "text": "Wszystko to widziałem w dniach mojej marności: jest sprawiedliwy, który ginie w swojej sprawiedliwości, i jest bezbożny, który długo żyje w swojej złości.",
+      "sourceRefs": [
+        "orig.ECC.7.15"
+      ]
+    },
+    {
+      "id": "ECC.7.16",
+      "number": 16,
+      "text": "Nie bądź nadmiernie sprawiedliwy i nie uważaj się za nadmiernie mądrego; czemu miałbyś się niszczyć?",
+      "sourceRefs": [
+        "orig.ECC.7.16"
+      ]
+    },
+    {
+      "id": "ECC.7.17",
+      "number": 17,
+      "text": "Nie bądź nadmiernie bezbożny i nie bądź głupcem; czemu miałbyś umierać przed swoim czasem?",
+      "sourceRefs": [
+        "orig.ECC.7.17"
+      ]
+    },
+    {
+      "id": "ECC.7.18",
+      "number": 18,
+      "text": "Dobrze jest, gdy trzymasz się jednego, a drugiego nie wypuszczasz z ręki; bo bojący się Boga wyjdzie z obu.",
+      "sourceRefs": [
+        "orig.ECC.7.18"
+      ]
+    },
+    {
+      "id": "ECC.7.19",
+      "number": 19,
+      "text": "Mądrość wzmacnia mądrego bardziej niż dziesięciu władców, którzy są w mieście.",
+      "sourceRefs": [
+        "orig.ECC.7.19"
+      ]
+    },
+    {
+      "id": "ECC.7.20",
+      "number": 20,
+      "text": "Bo nie ma na ziemi człowieka sprawiedliwego, który czyni dobro i nie grzeszy.",
+      "sourceRefs": [
+        "orig.ECC.7.20"
+      ]
+    },
+    {
+      "id": "ECC.7.21",
+      "number": 21,
+      "text": "Także nie przykładaj serca do wszystkich słów, które mówią, abyś nie usłyszał swojego sługi przeklinającego cię.",
+      "sourceRefs": [
+        "orig.ECC.7.21"
+      ]
+    },
+    {
+      "id": "ECC.7.22",
+      "number": 22,
+      "text": "Bo twoje serce wie, że także ty wiele razy przeklinałeś innych.",
+      "sourceRefs": [
+        "orig.ECC.7.22"
+      ]
+    },
+    {
+      "id": "ECC.7.23",
+      "number": 23,
+      "text": "Wszystko to zbadałem mądrością; powiedziałem: „Będę mądry”, lecz ona była daleko ode mnie.",
+      "sourceRefs": [
+        "orig.ECC.7.23"
+      ]
+    },
+    {
+      "id": "ECC.7.24",
+      "number": 24,
+      "text": "Dalekie jest to, co było, i głębokie, głębokie; kto to znajdzie?",
+      "sourceRefs": [
+        "orig.ECC.7.24"
+      ]
+    },
+    {
+      "id": "ECC.7.25",
+      "number": 25,
+      "text": "Zwróciłem się ja i moje serce, aby poznać, zbadać i szukać mądrości i rachunku, i poznać bezbożność głupoty, głupotę i szaleństwo.",
+      "sourceRefs": [
+        "orig.ECC.7.25"
+      ]
+    },
+    {
+      "id": "ECC.7.26",
+      "number": 26,
+      "text": "I znalazłem rzecz bardziej gorzką niż śmierć: kobietę, która jest sidłami, jej serce sieciami, a jej ręce więzami; dobry przed Bogiem ucieknie od niej, a grzesznik zostanie przez nią schwytany.",
+      "sourceRefs": [
+        "orig.ECC.7.26"
+      ]
+    },
+    {
+      "id": "ECC.7.27",
+      "number": 27,
+      "text": "Patrz, to znalazłem — mówi Kohelet — jedno po drugim, aby znaleźć rachunek.",
+      "sourceRefs": [
+        "orig.ECC.7.27"
+      ]
+    },
+    {
+      "id": "ECC.7.28",
+      "number": 28,
+      "text": "Czego jeszcze szukała moja dusza, a nie znalazłem: jednego człowieka spośród tysiąca znalazłem, a kobiety wśród tych wszystkich nie znalazłem.",
+      "sourceRefs": [
+        "orig.ECC.7.28"
+      ]
+    },
+    {
+      "id": "ECC.7.29",
+      "number": 29,
+      "text": "Tylko patrz, to znalazłem: Bóg uczynił człowieka prawym, a oni szukali wielu wymysłów.",
+      "sourceRefs": [
+        "orig.ECC.7.29"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ECC.7.1",
+      "verseNumber": 1,
+      "text": "ט֥וֹב שֵׁ֖ם מִשֶּׁ֣מֶן ט֑וֹב וְי֣וֹם הַמָּ֔וֶת מִיּ֖וֹם הִוָּלְדֽוֹ ׃ Lematy: ט֥וֹב (2896 a); שֵׁ֖ם (8034); מִשֶּׁ֣מֶן (m/8081); ט֑וֹב (2896 a); וְי֣וֹם (c/3117); הַמָּ֔וֶת (d/4194); מִיּ֖וֹם (m/3117); הִוָּלְדֽוֹ (3205)."
+    },
+    {
+      "id": "orig.ECC.7.2",
+      "verseNumber": 2,
+      "text": "ט֞וֹב לָלֶ֣כֶת אֶל־בֵּֽית־אֵ֗בֶל מִלֶּ֨כֶת֙ אֶל־בֵּ֣ית מִשְׁתֶּ֔ה בַּאֲשֶׁ֕ר ה֖וּא ס֣וֹף כָּל־הָאָדָ֑ם וְהַחַ֖י יִתֵּ֥ן אֶל־לִבּֽוֹ ׃ Lematy: ט֞וֹב (2896 a); לָלֶ֣כֶת (l/3212); אֶל (413); בֵּֽית (1004 b); אֵ֗בֶל (60); מִלֶּ֨כֶת֙ (m/3212); אֶל (413); בֵּ֣ית (1004 b); מִשְׁתֶּ֔ה (4960); בַּאֲשֶׁ֕ר (b/834 b); ה֖וּא (1931); ס֣וֹף (5490); כָּל (3605); הָאָדָ֑ם (d/120); וְהַחַ֖י (c/d/2416 a); יִתֵּ֥ן (5414); אֶל (413); לִבּֽוֹ (3820 a)."
+    },
+    {
+      "id": "orig.ECC.7.3",
+      "verseNumber": 3,
+      "text": "ט֥וֹב כַּ֖עַס מִשְּׂחֹ֑ק כִּֽי־בְרֹ֥עַ פָּנִ֖ים יִ֥יטַב לֵֽב ׃ Lematy: ט֥וֹב (2896 a); כַּ֖עַס (3708 a); מִשְּׂחֹ֑ק (m/7814); כִּֽי (3588 a); בְרֹ֥עַ (b/7455); פָּנִ֖ים (6440); יִ֥יטַב (3190); לֵֽב (3820 a)."
+    },
+    {
+      "id": "orig.ECC.7.4",
+      "verseNumber": 4,
+      "text": "לֵ֤ב חֲכָמִים֙ בְּבֵ֣ית אֵ֔בֶל וְלֵ֥ב כְּסִילִ֖ים בְּבֵ֥ית שִׂמְחָֽה ׃ Lematy: לֵ֤ב (3820 a); חֲכָמִים֙ (2450); בְּבֵ֣ית (b/1004 b); אֵ֔בֶל (60); וְלֵ֥ב (c/3820 a); כְּסִילִ֖ים (3684); בְּבֵ֥ית (b/1004 b); שִׂמְחָֽה (8057)."
+    },
+    {
+      "id": "orig.ECC.7.5",
+      "verseNumber": 5,
+      "text": "ט֕וֹב לִשְׁמֹ֖עַ גַּעֲרַ֣ת חָכָ֑ם מֵאִ֕ישׁ שֹׁמֵ֖עַ שִׁ֥יר כְּסִילִֽים ׃ Lematy: ט֕וֹב (2896 a); לִשְׁמֹ֖עַ (l/8085); גַּעֲרַ֣ת (1606); חָכָ֑ם (2450); מֵאִ֕ישׁ (m/376); שֹׁמֵ֖עַ (8085); שִׁ֥יר (7892 a); כְּסִילִֽים (3684)."
+    },
+    {
+      "id": "orig.ECC.7.6",
+      "verseNumber": 6,
+      "text": "כִּ֣י כְק֤וֹל הַסִּירִים֙ תַּ֣חַת הַסִּ֔יר כֵּ֖ן שְׂחֹ֣ק הַכְּסִ֑יל וְגַם־זֶ֖ה הָֽבֶל ׃ Lematy: כִּ֣י (3588 a); כְק֤וֹל (k/6963 a); הַסִּירִים֙ (d/5518 b); תַּ֣חַת (8478); הַסִּ֔יר (d/5518 a); כֵּ֖ן (3651 c); שְׂחֹ֣ק (7814); הַכְּסִ֑יל (d/3684); וְגַם (c/1571); זֶ֖ה (2088); הָֽבֶל (1892)."
+    },
+    {
+      "id": "orig.ECC.7.7",
+      "verseNumber": 7,
+      "text": "כִּ֥י הָעֹ֖שֶׁק יְהוֹלֵ֣ל חָכָ֑ם וִֽיאַבֵּ֥ד אֶת־לֵ֖ב מַתָּנָֽה ׃ Lematy: כִּ֥י (3588 a); הָעֹ֖שֶׁק (d/6233); יְהוֹלֵ֣ל (1984 b); חָכָ֑ם (2450); וִֽיאַבֵּ֥ד (c/6); אֶת (853); לֵ֖ב (3820 a); מַתָּנָֽה (4979)."
+    },
+    {
+      "id": "orig.ECC.7.8",
+      "verseNumber": 8,
+      "text": "ט֛וֹב אַחֲרִ֥ית דָּבָ֖ר מֵֽרֵאשִׁית֑וֹ ט֥וֹב אֶֽרֶךְ־ר֖וּחַ מִגְּבַהּ־רֽוּחַ ׃ Lematy: ט֛וֹב (2896 a); אַחֲרִ֥ית (319); דָּבָ֖ר (1697); מֵֽרֵאשִׁית֑וֹ (m/7225); ט֥וֹב (2896 a); אֶֽרֶךְ (750); ר֖וּחַ (7307); מִגְּבַהּ (m/1362); רֽוּחַ (7307)."
+    },
+    {
+      "id": "orig.ECC.7.9",
+      "verseNumber": 9,
+      "text": "אַל־תְּבַהֵ֥ל בְּרֽוּחֲךָ֖ לִכְע֑וֹס כִּ֣י כַ֔עַס בְּחֵ֥יק כְּסִילִ֖ים יָנֽוּחַ ׃ Lematy: אַל (408); תְּבַהֵ֥ל (926); בְּרֽוּחֲךָ֖ (b/7307); לִכְע֑וֹס (l/3707); כִּ֣י (3588 a); כַ֔עַס (3708 a); בְּחֵ֥יק (b/2436); כְּסִילִ֖ים (3684); יָנֽוּחַ (5117)."
+    },
+    {
+      "id": "orig.ECC.7.10",
+      "verseNumber": 10,
+      "text": "אַל־תֹּאמַר֙ מֶ֣ה הָיָ֔ה שֶׁ֤הַיָּמִים֙ הָרִ֣אשֹׁנִ֔ים הָי֥וּ טוֹבִ֖ים מֵאֵ֑לֶּה כִּ֛י לֹ֥א מֵחָכְמָ֖ה שָׁאַ֥לְתָּ עַל־זֶֽה ׃ Lematy: אַל (408); תֹּאמַר֙ (559); מֶ֣ה (4100); הָיָ֔ה (1961); שֶׁ֤הַיָּמִים֙ (s/d/3117); הָרִ֣אשֹׁנִ֔ים (d/7223); הָי֥וּ (1961); טוֹבִ֖ים (2896 a); מֵאֵ֑לֶּה (m/428); כִּ֛י (3588 a); לֹ֥א (3808); מֵחָכְמָ֖ה (m/2451); שָׁאַ֥לְתָּ (7592); עַל (5921 a); זֶֽה (2088)."
+    },
+    {
+      "id": "orig.ECC.7.11",
+      "verseNumber": 11,
+      "text": "טוֹבָ֥ה חָכְמָ֖ה עִֽם־נַחֲלָ֑ה וְיֹתֵ֖ר לְרֹאֵ֥י הַשָּֽׁמֶשׁ ׃ Lematy: טוֹבָ֥ה (2896 a); חָכְמָ֖ה (2451); עִֽם (5973 a); נַחֲלָ֑ה (5159); וְיֹתֵ֖ר (c/3148); לְרֹאֵ֥י (l/7200); הַשָּֽׁמֶשׁ (d/8121)."
+    },
+    {
+      "id": "orig.ECC.7.12",
+      "verseNumber": 12,
+      "text": "כִּ֛י בְּצֵ֥ל הַֽחָכְמָ֖ה בְּצֵ֣ל הַכָּ֑סֶף וְיִתְר֣וֹן דַּ֔עַת הַֽחָכְמָ֖ה תְּחַיֶּ֥ה בְעָלֶֽיהָ ׃ Lematy: כִּ֛י (3588 a); בְּצֵ֥ל (b/6738); הַֽחָכְמָ֖ה (d/2451); בְּצֵ֣ל (b/6738); הַכָּ֑סֶף (d/3701); וְיִתְר֣וֹן (c/3504); דַּ֔עַת (1847); הַֽחָכְמָ֖ה (d/2451); תְּחַיֶּ֥ה (2421); בְעָלֶֽיהָ (1167)."
+    },
+    {
+      "id": "orig.ECC.7.13",
+      "verseNumber": 13,
+      "text": "רְאֵ֖ה אֶת־מַעֲשֵׂ֣ה הָאֱלֹהִ֑ים כִּ֣י מִ֤י יוּכַל֙ לְתַקֵּ֔ן אֵ֖ת אֲשֶׁ֥ר עִוְּתֽוֹ ׃ Lematy: רְאֵ֖ה (7200); אֶת (853); מַעֲשֵׂ֣ה (4639); הָאֱלֹהִ֑ים (d/430); כִּ֣י (3588 a); מִ֤י (4310); יוּכַל֙ (3201); לְתַקֵּ֔ן (l/8626); אֵ֖ת (853); אֲשֶׁ֥ר (834 a); עִוְּתֽוֹ (5791)."
+    },
+    {
+      "id": "orig.ECC.7.14",
+      "verseNumber": 14,
+      "text": "בְּי֤וֹם טוֹבָה֙ הֱיֵ֣ה בְט֔וֹב וּבְי֥וֹם רָעָ֖ה רְאֵ֑ה גַּ֣ם אֶת־זֶ֤ה לְעֻמַּת־זֶה֙ עָשָׂ֣ה הָֽאֱלֹהִ֔ים עַל־דִּבְרַ֗ת שֶׁלֹּ֨א יִמְצָ֧א הָֽאָדָ֛ם אַחֲרָ֖יו מְאֽוּמָה ׃ Lematy: בְּי֤וֹם (b/3117); טוֹבָה֙ (2896 c); הֱיֵ֣ה (1961); בְט֔וֹב (b/2896 b); וּבְי֥וֹם (c/b/3117); רָעָ֖ה (7451 c); רְאֵ֑ה (7200); גַּ֣ם (1571); אֶת (853); זֶ֤ה (2088); לְעֻמַּת (l/5980); זֶה֙ (2088); עָשָׂ֣ה (6213 a); הָֽאֱלֹהִ֔ים (d/430); עַל (5921 a); דִּבְרַ֗ת (1700); שֶׁלֹּ֨א (s/3808); יִמְצָ֧א (4672); הָֽאָדָ֛ם (d/120); אַחֲרָ֖יו (310 a); מְאֽוּמָה (3972)."
+    },
+    {
+      "id": "orig.ECC.7.15",
+      "verseNumber": 15,
+      "text": "אֶת־הַכֹּ֥ל רָאִ֖יתִי בִּימֵ֣י הֶבְלִ֑י יֵ֤שׁ צַדִּיק֙ אֹבֵ֣ד בְּצִדְק֔וֹ וְיֵ֣שׁ רָשָׁ֔ע מַאֲרִ֖יךְ בְּרָעָתֽוֹ ׃ Lematy: אֶת (853); הַכֹּ֥ל (d/3605); רָאִ֖יתִי (7200); בִּימֵ֣י (b/3117); הֶבְלִ֑י (1892); יֵ֤שׁ (3426); צַדִּיק֙ (6662); אֹבֵ֣ד (6); בְּצִדְק֔וֹ (b/6664); וְיֵ֣שׁ (c/3426); רָשָׁ֔ע (7563); מַאֲרִ֖יךְ (748); בְּרָעָתֽוֹ (b/7451 c)."
+    },
+    {
+      "id": "orig.ECC.7.16",
+      "verseNumber": 16,
+      "text": "אַל־תְּהִ֤י צַדִּיק֙ הַרְבֵּ֔ה וְאַל־תִּתְחַכַּ֖ם יוֹתֵ֑ר לָ֖מָּה תִּשּׁוֹמֵֽם ׃ Lematy: אַל (408); תְּהִ֤י (1961); צַדִּיק֙ (6662); הַרְבֵּ֔ה (7235 a); וְאַל (c/408); תִּתְחַכַּ֖ם (2449); יוֹתֵ֑ר (3148); לָ֖מָּה (l/4100); תִּשּׁוֹמֵֽם (8074)."
+    },
+    {
+      "id": "orig.ECC.7.17",
+      "verseNumber": 17,
+      "text": "אַל־תִּרְשַׁ֥ע הַרְבֵּ֖ה וְאַל־תְּהִ֣י סָכָ֑ל לָ֥מָּה תָמ֖וּת בְּלֹ֥א עִתֶּֽךָ ׃ Lematy: אַל (408); תִּרְשַׁ֥ע (7561); הַרְבֵּ֖ה (7235 a); וְאַל (c/408); תְּהִ֣י (1961); סָכָ֑ל (5530); לָ֥מָּה (l/4100); תָמ֖וּת (4191); בְּלֹ֥א (b/3808); עִתֶּֽךָ (6256)."
+    },
+    {
+      "id": "orig.ECC.7.18",
+      "verseNumber": 18,
+      "text": "ט֚וֹב אֲשֶׁ֣ר תֶּאֱחֹ֣ז בָּזֶ֔ה וְגַם־מִזֶּ֖ה אַל־תַּנַּ֣ח אֶת־יָדֶ֑ךָ כִּֽי־יְרֵ֥א אֱלֹהִ֖ים יֵצֵ֥א אֶת־כֻּלָּֽם ׃ Lematy: ט֚וֹב (2896 a); אֲשֶׁ֣ר (834 a); תֶּאֱחֹ֣ז (270); בָּזֶ֔ה (b/2088); וְגַם (c/1571); מִזֶּ֖ה (m/2088); אַל (408); תַּנַּ֣ח (3240); אֶת (853); יָדֶ֑ךָ (3027); כִּֽי (3588 a); יְרֵ֥א (3373); אֱלֹהִ֖ים (430); יֵצֵ֥א (3318); אֶת (853); כֻּלָּֽם (3605)."
+    },
+    {
+      "id": "orig.ECC.7.19",
+      "verseNumber": 19,
+      "text": "הַֽחָכְמָ֖ה תָּעֹ֣ז לֶחָכָ֑ם מֵֽעֲשָׂרָה֙ שַׁלִּיטִ֔ים אֲשֶׁ֥ר הָי֖וּ בָּעִֽיר ׃ Lematy: הַֽחָכְמָ֖ה (d/2451); תָּעֹ֣ז (5810); לֶחָכָ֑ם (l/2450); מֵֽעֲשָׂרָה֙ (m/6235); שַׁלִּיטִ֔ים (7989); אֲשֶׁ֥ר (834 a); הָי֖וּ (1961); בָּעִֽיר (b/5892 b)."
+    },
+    {
+      "id": "orig.ECC.7.20",
+      "verseNumber": 20,
+      "text": "כִּ֣י אָדָ֔ם אֵ֥ין צַדִּ֖יק בָּאָ֑רֶץ אֲשֶׁ֥ר יַעֲשֶׂה־טּ֖וֹב וְלֹ֥א יֶחֱטָֽא ׃ Lematy: כִּ֣י (3588 a); אָדָ֔ם (120); אֵ֥ין (369); צַדִּ֖יק (6662); בָּאָ֑רֶץ (b/776); אֲשֶׁ֥ר (834 a); יַעֲשֶׂה (6213 a); טּ֖וֹב (2896 b); וְלֹ֥א (c/3808); יֶחֱטָֽא (2398)."
+    },
+    {
+      "id": "orig.ECC.7.21",
+      "verseNumber": 21,
+      "text": "גַּ֤ם לְכָל־הַדְּבָרִים֙ אֲשֶׁ֣ר יְדַבֵּ֔רוּ אַל־תִּתֵּ֖ן לִבֶּ֑ךָ אֲשֶׁ֥ר לֹֽא־תִשְׁמַ֥ע אֶֽת־עַבְדְּךָ֖ מְקַלְלֶֽךָ ׃ Lematy: גַּ֤ם (1571); לְכָל (l/3605); הַדְּבָרִים֙ (d/1697); אֲשֶׁ֣ר (834 a); יְדַבֵּ֔רוּ (1696); אַל (408); תִּתֵּ֖ן (5414); לִבֶּ֑ךָ (3820 a); אֲשֶׁ֥ר (834 a); לֹֽא (3808); תִשְׁמַ֥ע (8085); אֶֽת (853); עַבְדְּךָ֖ (5650); מְקַלְלֶֽךָ (7043)."
+    },
+    {
+      "id": "orig.ECC.7.22",
+      "verseNumber": 22,
+      "text": "כִּ֛י גַּם־פְּעָמִ֥ים רַבּ֖וֹת יָדַ֣ע לִבֶּ֑ךָ אֲשֶׁ֥ר גַּם־את [qere: אַתָּ֖ה] קִלַּ֥לְתָּ אֲחֵרִֽים ׃ Lematy: כִּ֛י (3588 a); גַּם (1571); פְּעָמִ֥ים (6471); רַבּ֖וֹת (7227 a); יָדַ֣ע (3045); לִבֶּ֑ךָ (3820 a); אֲשֶׁ֥ר (834 a); גַּם (1571); את [qere: אַתָּ֖ה] (859 c; qere 859 c); קִלַּ֥לְתָּ (7043); אֲחֵרִֽים (312)."
+    },
+    {
+      "id": "orig.ECC.7.23",
+      "verseNumber": 23,
+      "text": "כָּל־זֹ֖ה נִסִּ֣יתִי בַֽחָכְמָ֑ה אָמַ֣רְתִּי אֶחְכָּ֔מָה וְהִ֖יא רְחוֹקָ֥ה מִמֶּֽנִּי ׃ Lematy: כָּל (3605); זֹ֖ה (2090); נִסִּ֣יתִי (5254); בַֽחָכְמָ֑ה (b/2451); אָמַ֣רְתִּי (559); אֶחְכָּ֔מָה (2449); וְהִ֖יא (c/1931); רְחוֹקָ֥ה (7350); מִמֶּֽנִּי (4480 a)."
+    },
+    {
+      "id": "orig.ECC.7.24",
+      "verseNumber": 24,
+      "text": "רָח֖וֹק מַה־שֶּׁהָיָ֑ה וְעָמֹ֥ק ׀ עָמֹ֖ק מִ֥י יִמְצָאֶֽנּוּ ׃ Lematy: רָח֖וֹק (7350); מַה (4100); שֶּׁהָיָ֑ה (s/1961); וְעָמֹ֥ק (c/6013); עָמֹ֖ק (6013); מִ֥י (4310); יִמְצָאֶֽנּוּ (4672)."
+    },
+    {
+      "id": "orig.ECC.7.25",
+      "verseNumber": 25,
+      "text": "סַבּ֨וֹתִֽי אֲנִ֤י וְלִבִּי֙ לָדַ֣עַת וְלָת֔וּר וּבַקֵּ֥שׁ חָכְמָ֖ה וְחֶשְׁבּ֑וֹן וְלָדַ֨עַת֙ רֶ֣שַׁע כֶּ֔סֶל וְהַסִּכְל֖וּת הוֹלֵלֽוֹת ׃ Lematy: סַבּ֨וֹתִֽי (5437); אֲנִ֤י (589); וְלִבִּי֙ (c/3820 a); לָדַ֣עַת (l/3045); וְלָת֔וּר (c/l/8446); וּבַקֵּ֥שׁ (c/1245); חָכְמָ֖ה (2451); וְחֶשְׁבּ֑וֹן (c/2808); וְלָדַ֨עַת֙ (c/l/3045); רֶ֣שַׁע (7562); כֶּ֔סֶל (3689); וְהַסִּכְל֖וּת (c/d/5531 b); הוֹלֵלֽוֹת (1947)."
+    },
+    {
+      "id": "orig.ECC.7.26",
+      "verseNumber": 26,
+      "text": "וּמוֹצֶ֨א אֲנִ֜י מַ֣ר מִמָּ֗וֶת אֶת־הָֽאִשָּׁה֙ אֲשֶׁר־הִ֨יא מְצוֹדִ֧ים וַחֲרָמִ֛ים לִבָּ֖הּ אֲסוּרִ֣ים יָדֶ֑יהָ ט֞וֹב לִפְנֵ֤י הָאֱלֹהִים֙ יִמָּלֵ֣ט מִמֶּ֔נָּה וְחוֹטֵ֖א יִלָּ֥כֶד בָּֽהּ ׃ Lematy: וּמוֹצֶ֨א (c/4672); אֲנִ֜י (589); מַ֣ר (4751); מִמָּ֗וֶת (m/4194); אֶת (853); הָֽאִשָּׁה֙ (d/802); אֲשֶׁר (834 a); הִ֨יא (1931); מְצוֹדִ֧ים (4685 b); וַחֲרָמִ֛ים (c/2764 b); לִבָּ֖הּ (3820 a); אֲסוּרִ֣ים (612); יָדֶ֑יהָ (3027); ט֞וֹב (2896 a); לִפְנֵ֤י (l/6440); הָאֱלֹהִים֙ (d/430); יִמָּלֵ֣ט (4422); מִמֶּ֔נָּה (4480 a); וְחוֹטֵ֖א (c/2398); יִלָּ֥כֶד (3920); בָּֽהּ (b)."
+    },
+    {
+      "id": "orig.ECC.7.27",
+      "verseNumber": 27,
+      "text": "רְאֵה֙ זֶ֣ה מָצָ֔אתִי אָמְרָ֖ה קֹהֶ֑לֶת אַחַ֥ת לְאַחַ֖ת לִמְצֹ֥א חֶשְׁבּֽוֹן ׃ Lematy: רְאֵה֙ (7200); זֶ֣ה (2088); מָצָ֔אתִי (4672); אָמְרָ֖ה (559); קֹהֶ֑לֶת (6953); אַחַ֥ת (259); לְאַחַ֖ת (l/259); לִמְצֹ֥א (l/4672); חֶשְׁבּֽוֹן (2808)."
+    },
+    {
+      "id": "orig.ECC.7.28",
+      "verseNumber": 28,
+      "text": "אֲשֶׁ֛ר עוֹד־בִּקְשָׁ֥ה נַפְשִׁ֖י וְלֹ֣א מָצָ֑אתִי אָדָ֞ם אֶחָ֤ד מֵאֶ֨לֶף֙ מָצָ֔אתִי וְאִשָּׁ֥ה בְכָל־אֵ֖לֶּה לֹ֥א מָצָֽאתִי ׃ Lematy: אֲשֶׁ֛ר (834 a); עוֹד (5750); בִּקְשָׁ֥ה (1245); נַפְשִׁ֖י (5315); וְלֹ֣א (c/3808); מָצָ֑אתִי (4672); אָדָ֞ם (120); אֶחָ֤ד (259); מֵאֶ֨לֶף֙ (m/505); מָצָ֔אתִי (4672); וְאִשָּׁ֥ה (c/802); בְכָל (b/3605); אֵ֖לֶּה (428); לֹ֥א (3808); מָצָֽאתִי (4672)."
+    },
+    {
+      "id": "orig.ECC.7.29",
+      "verseNumber": 29,
+      "text": "לְבַד֙ רְאֵה־זֶ֣ה מָצָ֔אתִי אֲשֶׁ֨ר עָשָׂ֧ה הָאֱלֹהִ֛ים אֶת־הָאָדָ֖ם יָשָׁ֑ר וְהֵ֥מָּה בִקְשׁ֖וּ חִשְּׁבֹנ֥וֹת רַבִּֽים ׃ Lematy: לְבַד֙ (l/905); רְאֵה (7200); זֶ֣ה (2088); מָצָ֔אתִי (4672); אֲשֶׁ֨ר (834 a); עָשָׂ֧ה (6213 a); הָאֱלֹהִ֛ים (d/430); אֶת (853); הָאָדָ֖ם (d/120); יָשָׁ֑ר (3477); וְהֵ֥מָּה (c/1992); בִקְשׁ֖וּ (1245); חִשְּׁבֹנ֥וֹת (2810); רַבִּֽים (7227 a)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ECC.7",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: lepsze dobre imię niż dobry olejek i dzień śmierci niż dzień narodzin, lepsze iście do domu żałoby niż do domu uczty i żywy biorący koniec człowieka do serca, lepszy smutek niż śmiech i serce lepsze przy smutnej twarzy, serce mądrych w domu żałoby i serce głupców w domu radości, lepsze słuchanie nagany mądrego niż pieśni głupców, trzask cierni pod garnkiem jak śmiech głupca, ucisk doprowadzający mądrego do szaleństwa i dar niszczący serce, lepszy koniec sprawy niż początek i cierpliwy duchem niż wyniosły, niespieszenie się do gniewu i gniew w łonie głupców, zakaz mówienia, że dawne dni były lepsze, dobra mądrość z dziedzictwem, cień mądrości i cień srebra oraz mądrość dająca życie posiadaczom, dzieło Boga i pytanie, kto wyprostuje skrzywione, dzień pomyślności i dzień niedoli uczynione jedno naprzeciw drugiego, sprawiedliwy ginący w sprawiedliwości i bezbożny długo żyjący w złości, zakaz nadmiernej sprawiedliwości i mądrości oraz nadmiernej bezbożności i głupoty, trzymanie jednego bez wypuszczania drugiego i bojący się Boga wychodzący z obu, mądrość wzmacniająca bardziej niż dziesięciu władców, brak człowieka sprawiedliwego czyniącego dobro i niegrzeszącego, nieprzykładanie serca do słów i sługa przeklinający, serce wiedzące o własnych przekleństwach innych, badanie mądrością i jej dal, dalekie i głębokie to, co było, zwrócenie serca ku poznaniu mądrości i rachunku oraz bezbożności głupoty, kobieta bardziej gorzka niż śmierć, sidła, sieci i więzy oraz dobry przed Bogiem uciekający i grzesznik schwytany, rachunek Koheleta jedno po drugim, jeden człowiek spośród tysiąca i kobieta nieznaleziona wśród wszystkich, Bóg czyniący człowieka prawym i ludzie szukający wielu wymysłów.\n- טוב שם משמן טוב ויום המות מיום הולדו ׃ (werset pierwszy) oddano „Lepsze jest dobre imię niż dobry olejek, a dzień śmierci niż dzień narodzin.” — karta decyzji.\n- טוב ללכת אל־בית־אבל מלכת אל־בית משתה באשר הוא סוף כל־האדם והחי יתן אל־לבו ׃ (werset drugi) oddano „Lepiej iść do domu żałoby niż do domu uczty, bo tam jest koniec każdego człowieka, a żywy bierze to sobie do serca.” — karta decyzji.\n- טוב כעס משחק כי־ברע פנים ייטב לב ׃ (werset trzeci) oddano „Lepszy jest smutek niż śmiech, bo przy smutnej twarzy serce staje się lepsze.” — karta decyzji.\n- לב חכמים בבית אבל ולב כסילים בבית שמחה ׃ (werset czwarty) oddano „Serce mądrych jest w domu żałoby, a serce głupców w domu radości.” — karta decyzji.\n- טוב לשמע גערת חכם מאיש שמע שיר כסילים ׃ (werset piąty) oddano „Lepiej słuchać nagany mądrego niż słuchać pieśni głupców.” — karta decyzji.\n- כי כקול הסירים תחת הסיר כן שחק הכסיל וגם־זה הבל ׃ (werset szósty) oddano „Bo jak trzask cierni pod garnkiem, taki jest śmiech głupca; także to jest marność.” — karta decyzji.\n- כי העשק יהולל חכם ויאבד את־לב מתנה ׃ (werset siódmy) oddano „Bo ucisk doprowadza mądrego do szaleństwa, a dar niszczy serce.” — karta decyzji.\n- טוב אחרית דבר מראשיתו טוב ארך־רוח מגבה־רוח ׃ (werset ósmy) oddano „Lepszy jest koniec sprawy niż jej początek; lepszy jest cierpliwy duchem niż wyniosły duchem.” — karta decyzji.\n- אל־תבהל ברוחך לכעוס כי כעס בחיק כסילים ינוח ׃ (werset dziewiąty) oddano „Nie spiesz się w swoim duchu do gniewu, bo gniew spoczywa w łonie głupców.” — karta decyzji.\n- אל־תאמר מה היה שהימים הראשנים היו טובים מאלה כי לא מחכמה שאלת על־זה ׃ (werset dziesiąty) oddano „Nie mów: „Jak to jest, że dawne dni były lepsze od tych?” Bo nie z mądrości o to pytasz.” — karta decyzji.\n- טובה חכמה עם־נחלה ויתר לראי השמש ׃ (werset jedenasty) oddano „Dobra jest mądrość z dziedzictwem i korzystna dla widzących słońce.” — karta decyzji.\n- כי בצל החכמה בצל הכסף ויתרון דעת החכמה תחיה בעליה ׃ (werset dwunasty) oddano „Bo w cieniu mądrości, jak w cieniu srebra; a przewaga poznania jest taka: mądrość daje życie swoim posiadaczom.” — karta decyzji.\n- ראה את־מעשה האלהים כי מי יוכל לתקן את אשר עותו ׃ (werset trzynasty) oddano „Patrz na dzieło Boga: kto może wyprostować to, co On skrzywił?” — karta decyzji.\n- ביום טובה היה בטוב וביום רעה ראה גם את־זה לעמת־זה עשה האלהים על־דברת שלא ימצא האדם אחריו מאומה ׃ (werset czternasty) oddano „W dzień pomyślności bądź w dobrym, a w dzień niedoli patrz: także jedno naprzeciw drugiego uczynił Bóg, aby człowiek nie znalazł niczego po sobie.” — karta decyzji.\n- את־הכל ראיתי בימי הבלי יש צדיק אבד בצדקו ויש רשע מאריך ברעתו ׃ (werset piętnasty) oddano „Wszystko to widziałem w dniach mojej marności: jest sprawiedliwy, który ginie w swojej sprawiedliwości, i jest bezbożny, który długo żyje w swojej złości.” — karta decyzji.\n- אל־תהי צדיק הרבה ואל־תתחכם יותר למה תשומם ׃ (werset szesnasty) oddano „Nie bądź nadmiernie sprawiedliwy i nie uważaj się za nadmiernie mądrego; czemu miałbyś się niszczyć?” — karta decyzji.\n- אל־תרשע הרבה ואל־תהי סכל למה תמות בלא עתך ׃ (werset siedemnasty) oddano „Nie bądź nadmiernie bezbożny i nie bądź głupcem; czemu miałbyś umierać przed swoim czasem?” — karta decyzji.\n- טוב אשר תאחז בזה וגם־מזה אל־תנח את־ידך כי־ירא אלהים יצא את־כלם ׃ (werset osiemnasty) oddano „Dobrze jest, gdy trzymasz się jednego, a drugiego nie wypuszczasz z ręki; bo bojący się Boga wyjdzie z obu.” — karta decyzji.\n- החכמה תעז לחכם מעשרה שליטים אשר היו בעיר ׃ (werset dziewiętnasty) oddano „Mądrość wzmacnia mądrego bardziej niż dziesięciu władców, którzy są w mieście.” — karta decyzji.\n- כי אדם אין צדיק בארץ אשר יעשה־טוב ולא יחטא ׃ (werset dwudziesty) oddano „Bo nie ma na ziemi człowieka sprawiedliwego, który czyni dobro i nie grzeszy.” — karta decyzji.\n- גם לכל־הדברים אשר ידברו אל־תתן לבך אשר לא־תשמע את־עבדך מקללך ׃ (werset dwudziesty pierwszy) oddano „Także nie przykładaj serca do wszystkich słów, które mówią, abyś nie usłyszał swojego sługi przeklinającego cię.” — karta decyzji.\n- כי גם־פעמים רבות ידע לבך אשר גם־את [qere: אתה] קללת אחרים ׃ (werset dwudziesty drugi) oddano „Bo twoje serce wie, że także ty wiele razy przeklinałeś innych.” — karta decyzji.\n- כל־זה נסיתי בחכמה אמרתי אחכמה והיא רחוקה ממני ׃ (werset dwudziesty trzeci) oddano „Wszystko to zbadałem mądrością; powiedziałem: „Będę mądry”, lecz ona była daleko ode mnie.” — karta decyzji.\n- רחוק מה־שהיה ועמק ׀ עמק מי ימצאנו ׃ (werset dwudziesty czwarty) oddano „Dalekie jest to, co było, i głębokie, głębokie; kto to znajdzie?” — karta decyzji.\n- סבותי אני ולבי לדעת ולתור ובקש חכמה וחשבון ולדעת רשע כסל והסכלות הוללות ׃ (werset dwudziesty piąty) oddano „Zwróciłem się ja i moje serce, aby poznać, zbadać i szukać mądrości i rachunku, i poznać bezbożność głupoty, głupotę i szaleństwo.” — karta decyzji.\n- ומוצא אני מר ממות את־האשה אשר־היא מצודים וחרמים לבה אסורים ידיה טוב לפני האלהים ימלט ממנה וחוטא ילכד בה ׃ (werset dwudziesty szósty) oddano „I znalazłem rzecz bardziej gorzką niż śmierć: kobietę, która jest sidłami, jej serce sieciami, a jej ręce więzami; dobry przed Bogiem ucieknie od niej, a grzesznik zostanie przez nią schwytany.” — karta decyzji.\n- ראה זה מצאתי אמרה קהלת אחת לאחת למצא חשבון ׃ (werset dwudziesty siódmy) oddano „Patrz, to znalazłem — mówi Kohelet — jedno po drugim, aby znaleźć rachunek.” — karta decyzji.\n- אשר עוד־בקשה נפשי ולא מצאתי אדם אחד מאלף מצאתי ואשה בכל־אלה לא מצאתי ׃ (werset dwudziesty ósmy) oddano „Czego jeszcze szukała moja dusza, a nie znalazłem: jednego człowieka spośród tysiąca znalazłem, a kobiety wśród tych wszystkich nie znalazłem.” — karta decyzji.\n- לבד ראה־זה מצאתי אשר עשה האלהים את־האדם ישר והמה בקשו חשבנות רבים ׃ (werset dwudziesty dziewiąty) oddano „Tylko patrz, to znalazłem: Bóg uczynił człowieka prawym, a oni szukali wielu wymysłów.” — karta decyzji.\n- Rozdział zestawia dom żałoby z domem uczty, naganę mądrego z pieśnią głupców, miarę bez nadmiernej sprawiedliwości i bezbożności oraz rachunek Koheleta z prawym człowiekiem uczynionym przez Boga. Imię JHWH nie występuje; חֶסֶד i אַשְׁרֵי nie występują; zapis ketiw/qere w wersecie dwudziestym drugim.\n- Ketiw/qere את / אַתָּ֖ה (werset dwudziesty drugi): Przekład za qere — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Lepsze jest dobre imię niż dobr… (werset pierwszy)\nPropozycja: „Lepsze jest dobre imię niż dobry olejek, a dzień śmierci niż dzień narodzin.” (rekomenduję). Alternatywa: „Lepsze imię dobre nad olejek dobry, a dzień śmierci nad dzień narodzenia.”. Uzasadnienie: טוב שם משמן טוב ויום המות מיום הולדו ׃. Status: YELLOW.\n\n### YELLOW 2 — Lepiej iść do domu żałoby niż d… (werset drugi)\nPropozycja: „Lepiej iść do domu żałoby niż do domu uczty, bo tam jest koniec każdego człowieka, a żywy bierze to sobie do serca.” (rekomenduję). Alternatywa: „Lepiej do domu żałoby iść niż do domu biesiady, bo tam koniec wszelkiego człowieka, a żywy do serca to bierze.”. Uzasadnienie: טוב ללכת אל־בית־אבל מלכת אל־בית משתה באשר הוא סוף כל־האדם והחי יתן אל־לבו ׃. Status: YELLOW.\n\n### YELLOW 3 — Lepszy jest smutek niż śmiech, … (werset trzeci)\nPropozycja: „Lepszy jest smutek niż śmiech, bo przy smutnej twarzy serce staje się lepsze.” (rekomenduję). Alternatywa: „Lepszy smutek nad śmiech, bo przy twarzy smutnej serce się poprawia.”. Uzasadnienie: טוב כעס משחק כי־ברע פנים ייטב לב ׃. Status: YELLOW.\n\n### YELLOW 4 — Serce mądrych jest w domu żałob… (werset czwarty)\nPropozycja: „Serce mądrych jest w domu żałoby, a serce głupców w domu radości.” (rekomenduję). Alternatywa: „Serce mądrych w domu żałoby, serce głupców w domu wesela.”. Uzasadnienie: לב חכמים בבית אבל ולב כסילים בבית שמחה ׃. Status: YELLOW.\n\n### YELLOW 5 — Lepiej słuchać nagany mądrego n… (werset piąty)\nPropozycja: „Lepiej słuchać nagany mądrego niż słuchać pieśni głupców.” (rekomenduję). Alternatywa: „Lepiej nagany mądrego słuchać niż pieśni głupców słuchać.”. Uzasadnienie: טוב לשמע גערת חכם מאיש שמע שיר כסילים ׃. Status: YELLOW.\n\n### YELLOW 6 — Bo jak trzask cierni pod garnki… (werset szósty)\nPropozycja: „Bo jak trzask cierni pod garnkiem, taki jest śmiech głupca; także to jest marność.” (rekomenduję). Alternatywa: „Jak trzask cierni pod garncem, tak śmiech głupca; i to marność.”. Uzasadnienie: כי כקול הסירים תחת הסיר כן שחק הכסיל וגם־זה הבל ׃. Status: YELLOW.\n\n### YELLOW 7 — Bo ucisk doprowadza mądrego do … (werset siódmy)\nPropozycja: „Bo ucisk doprowadza mądrego do szaleństwa, a dar niszczy serce.” (rekomenduję). Alternatywa: „Ucisk bowiem mądrego szaleństwem czyni, a dar serce psuje.”. Uzasadnienie: כי העשק יהולל חכם ויאבד את־לב מתנה ׃. Status: YELLOW.\n\n### YELLOW 8 — Lepszy jest koniec sprawy niż j… (werset ósmy)\nPropozycja: „Lepszy jest koniec sprawy niż jej początek; lepszy jest cierpliwy duchem niż wyniosły duchem.” (rekomenduję). Alternatywa: „Lepszy koniec rzeczy nad początek jej; lepszy cierpliwy duchem nad wyniosłego duchem.”. Uzasadnienie: טוב אחרית דבר מראשיתו טוב ארך־רוח מגבה־רוח ׃. Status: YELLOW.\n\n### YELLOW 9 — Nie spiesz się w swoim duchu do… (werset dziewiąty)\nPropozycja: „Nie spiesz się w swoim duchu do gniewu, bo gniew spoczywa w łonie głupców.” (rekomenduję). Alternatywa: „Nie kwap się duchem swoim ku gniewowi, bo gniew w łonie głupców spoczywa.”. Uzasadnienie: אל־תבהל ברוחך לכעוס כי כעס בחיק כסילים ינוח ׃. Status: YELLOW.\n\n### YELLOW 10 — Nie mów: „Jak to jest, że dawne… (werset dziesiąty)\nPropozycja: „Nie mów: „Jak to jest, że dawne dni były lepsze od tych?” Bo nie z mądrości o to pytasz.” (rekomenduję). Alternatywa: „Nie mów: czemu dni dawne lepsze były niż te? Bo nie z mądrości o to się pytasz.”. Uzasadnienie: אל־תאמר מה היה שהימים הראשנים היו טובים מאלה כי לא מחכמה שאלת על־זה ׃. Status: YELLOW.\n\n### YELLOW 11 — Dobra jest mądrość z dziedzictw… (werset jedenasty)\nPropozycja: „Dobra jest mądrość z dziedzictwem i korzystna dla widzących słońce.” (rekomenduję). Alternatywa: „Dobra mądrość z dziedzictwem i pożyteczna widzącym słońce.”. Uzasadnienie: טובה חכמה עם־נחלה ויתר לראי השמש ׃. Status: YELLOW.\n\n### YELLOW 12 — Bo w cieniu mądrości, jak w cie… (werset dwunasty)\nPropozycja: „Bo w cieniu mądrości, jak w cieniu srebra; a przewaga poznania jest taka: mądrość daje życie swoim posiadaczom.” (rekomenduję). Alternatywa: „W cieniu bowiem mądrości jako w cieniu srebra, a zysk poznania: mądrość posiadaczom życie daje.”. Uzasadnienie: כי בצל החכמה בצל הכסף ויתרון דעת החכמה תחיה בעליה ׃. Status: YELLOW.\n\n### YELLOW 13 — Patrz na dzieło Boga: kto może … (werset trzynasty)\nPropozycja: „Patrz na dzieło Boga: kto może wyprostować to, co On skrzywił?” (rekomenduję). Alternatywa: „Patrz na sprawę Bożą: któż wyprostuje, co On skrzywił?”. Uzasadnienie: ראה את־מעשה האלהים כי מי יוכל לתקן את אשר עותו ׃. Status: YELLOW.\n\n### YELLOW 14 — W dzień pomyślności bądź w dobr… (werset czternasty)\nPropozycja: „W dzień pomyślności bądź w dobrym, a w dzień niedoli patrz: także jedno naprzeciw drugiego uczynił Bóg, aby człowiek nie znalazł niczego po sobie.” (rekomenduję). Alternatywa: „W dzień dobry w dobrym bądź, a w dzień zły patrz: i to naprzeciw tamtego Bóg uczynił, by człowiek po sobie nic nie znalazł.”. Uzasadnienie: ביום טובה היה בטוב וביום רעה ראה גם את־זה לעמת־זה עשה האלהים על־דברת שלא ימצא האדם אחריו מאומה ׃. Status: YELLOW.\n\n### YELLOW 15 — Wszystko to widziałem w dniach … (werset piętnasty)\nPropozycja: „Wszystko to widziałem w dniach mojej marności: jest sprawiedliwy, który ginie w swojej sprawiedliwości, i jest bezbożny, który długo żyje w swojej złości.” (rekomenduję). Alternatywa: „Wszystko widziałem w dniach marności mojej: sprawiedliwy ginie w sprawiedliwości swojej, a bezbożny długo trwa w złości swojej.”. Uzasadnienie: את־הכל ראיתי בימי הבלי יש צדיק אבד בצדקו ויש רשע מאריך ברעתו ׃. Status: YELLOW.\n\n### YELLOW 16 — Nie bądź nadmiernie sprawiedliw… (werset szesnasty)\nPropozycja: „Nie bądź nadmiernie sprawiedliwy i nie uważaj się za nadmiernie mądrego; czemu miałbyś się niszczyć?” (rekomenduję). Alternatywa: „Nie bądź sprawiedliwy nazbyt ani mądry nad miarę; czemu masz się gubić?”. Uzasadnienie: אל־תהי צדיק הרבה ואל־תתחכם יותר למה תשומם ׃. Status: YELLOW.\n\n### YELLOW 17 — Nie bądź nadmiernie bezbożny i … (werset siedemnasty)\nPropozycja: „Nie bądź nadmiernie bezbożny i nie bądź głupcem; czemu miałbyś umierać przed swoim czasem?” (rekomenduję). Alternatywa: „Nie bądź bezbożny nazbyt ani głupcem; czemu przed czasem swoim masz umierać?”. Uzasadnienie: אל־תרשע הרבה ואל־תהי סכל למה תמות בלא עתך ׃. Status: YELLOW.\n\n### YELLOW 18 — Dobrze jest, gdy trzymasz się j… (werset osiemnasty)\nPropozycja: „Dobrze jest, gdy trzymasz się jednego, a drugiego nie wypuszczasz z ręki; bo bojący się Boga wyjdzie z obu.” (rekomenduję). Alternatywa: „Dobrze jednego się trzymać, a drugiego z ręki nie puszczać; bojący się Boga z obu wyjdzie.”. Uzasadnienie: טוב אשר תאחז בזה וגם־מזה אל־תנח את־ידך כי־ירא אלהים יצא את־כלם ׃. Status: YELLOW.\n\n### YELLOW 19 — Mądrość wzmacnia mądrego bardzi… (werset dziewiętnasty)\nPropozycja: „Mądrość wzmacnia mądrego bardziej niż dziesięciu władców, którzy są w mieście.” (rekomenduję). Alternatywa: „Mądrość mądrego mocniejszym czyni nad dziesięciu władców w mieście.”. Uzasadnienie: החכמה תעז לחכם מעשרה שליטים אשר היו בעיר ׃. Status: YELLOW.\n\n### YELLOW 20 — Bo nie ma na ziemi człowieka sp… (werset dwudziesty)\nPropozycja: „Bo nie ma na ziemi człowieka sprawiedliwego, który czyni dobro i nie grzeszy.” (rekomenduję). Alternatywa: „Nie masz bowiem na ziemi sprawiedliwego, który dobrze czyni, a nie grzeszy.”. Uzasadnienie: כי אדם אין צדיק בארץ אשר יעשה־טוב ולא יחטא ׃. Status: YELLOW.\n\n### YELLOW 21 — Także nie przykładaj serca do w… (werset dwudziesty pierwszy)\nPropozycja: „Także nie przykładaj serca do wszystkich słów, które mówią, abyś nie usłyszał swojego sługi przeklinającego cię.” (rekomenduję). Alternatywa: „I do wszystkich słów, które mówią, serca nie przykładaj, byś sługi swego cię przeklinającego nie usłyszał.”. Uzasadnienie: גם לכל־הדברים אשר ידברו אל־תתן לבך אשר לא־תשמע את־עבדך מקללך ׃. Status: YELLOW.\n\n### YELLOW 22 — Bo twoje serce wie, że także ty… (werset dwudziesty drugi)\nPropozycja: „Bo twoje serce wie, że także ty wiele razy przeklinałeś innych.” (rekomenduję). Alternatywa: „Serce twe bowiem wie, że i tyś wiele kroć innych przeklinał.”. Uzasadnienie: כי גם־פעמים רבות ידע לבך אשר גם־את [qere: אתה] קללת אחרים ׃. Status: YELLOW.\n\n### YELLOW 23 — Wszystko to zbadałem mądrością;… (werset dwudziesty trzeci)\nPropozycja: „Wszystko to zbadałem mądrością; powiedziałem: „Będę mądry”, lecz ona była daleko ode mnie.” (rekomenduję). Alternatywa: „Wszystko to mądrością doświadczyłem; rzekłem: mądry będę, lecz daleko była ode mnie.”. Uzasadnienie: כל־זה נסיתי בחכמה אמרתי אחכמה והיא רחוקה ממני ׃. Status: YELLOW.\n\n### YELLOW 24 — Dalekie jest to, co było, i głę… (werset dwudziesty czwarty)\nPropozycja: „Dalekie jest to, co było, i głębokie, głębokie; kto to znajdzie?” (rekomenduję). Alternatywa: „Daleko jest, co było, i głęboko, głęboko; któż to znajdzie?”. Uzasadnienie: רחוק מה־שהיה ועמק ׀ עמק מי ימצאנו ׃. Status: YELLOW.\n\n### YELLOW 25 — Zwróciłem się ja i moje serce, … (werset dwudziesty piąty)\nPropozycja: „Zwróciłem się ja i moje serce, aby poznać, zbadać i szukać mądrości i rachunku, i poznać bezbożność głupoty, głupotę i szaleństwo.” (rekomenduję). Alternatywa: „Obróciłem się ja i serce moje, by poznać, wyśledzić i szukać mądrości i rachunku, i poznać bezbożność głupoty, głupstwo i szaleństwo.”. Uzasadnienie: סבותי אני ולבי לדעת ולתור ובקש חכמה וחשבון ולדעת רשע כסל והסכלות הוללות ׃. Status: YELLOW.\n\n### YELLOW 26 — I znalazłem rzecz bardziej gorz… (werset dwudziesty szósty)\nPropozycja: „I znalazłem rzecz bardziej gorzką niż śmierć: kobietę, która jest sidłami, jej serce sieciami, a jej ręce więzami; dobry przed Bogiem ucieknie od niej, a grzesznik zostanie przez nią schwytany.” (rekomenduję). Alternatywa: „Znalazłem rzecz nad śmierć gorzką: kobietę sidłami będącą, serce jej sieciami, ręce jej więzami; dobry przed Bogiem od niej uciecze, a grzesznik przez nią schwytan będzie.”. Uzasadnienie: ומוצא אני מר ממות את־האשה אשר־היא מצודים וחרמים לבה אסורים ידיה טוב לפני האלהים ימלט ממנה וחוטא ילכד בה ׃. Status: YELLOW.\n\n### YELLOW 27 — Patrz, to znalazłem — mówi Kohe… (werset dwudziesty siódmy)\nPropozycja: „Patrz, to znalazłem — mówi Kohelet — jedno po drugim, aby znaleźć rachunek.” (rekomenduję). Alternatywa: „Patrz, tom znalazł, mówi Kohelet, jedno po drugim, by rachunek znaleźć.”. Uzasadnienie: ראה זה מצאתי אמרה קהלת אחת לאחת למצא חשבון ׃. Status: YELLOW.\n\n### YELLOW 28 — Czego jeszcze szukała moja dusz… (werset dwudziesty ósmy)\nPropozycja: „Czego jeszcze szukała moja dusza, a nie znalazłem: jednego człowieka spośród tysiąca znalazłem, a kobiety wśród tych wszystkich nie znalazłem.” (rekomenduję). Alternatywa: „Czego jeszcze dusza moja szukała, a nie znalazłem: jednego człowieka z tysiąca znalazłem, a kobiety między tymi wszystkimi nie znalazłem.”. Uzasadnienie: אשר עוד־בקשה נפשי ולא מצאתי אדם אחד מאלף מצאתי ואשה בכל־אלה לא מצאתי ׃. Status: YELLOW.\n\n### YELLOW 29 — Tylko patrz, to znalazłem: Bóg … (werset dwudziesty dziewiąty)\nPropozycja: „Tylko patrz, to znalazłem: Bóg uczynił człowieka prawym, a oni szukali wielu wymysłów.” (rekomenduję). Alternatywa: „Tylko patrz, tom znalazł: Bóg człowieka prawym uczynił, a oni wielu wymysłów szukali.”. Uzasadnienie: לבד ראה־זה מצאתי אשר עשה האלהים את־האדם ישר והמה בקשו חשבנות רבים ׃. Status: YELLOW.\n\n### YELLOW 30 — Ketiw/qere את / אַתָּ֖ה (werset dwudziesty drugi)\nPropozycja: Przekład za qere אַתָּ֖ה (rekomenduję). Alternatywa: za ketiw את. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset dwudziesty drugi ketiw את / qere אַתָּ֖ה; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ECC.7",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKohelet prowadzi serce do domu żałoby, bo tam żywy bierze koniec człowieka do serca. Miara rozdziału nie jest obojętnością: nie nadmierna sprawiedliwość, nie nadmierna bezbożność, lecz bojaźń Boga i trzymanie obu końców.\n\nPytania: Czy słucham nagany mądrego chętniej niż pieśni głupców? Czy nie mówię, że dawne dni były lepsze, bez mądrości? Czy serce moje pamięta, że i ja przeklinałem innych?\n\nGest na dziś: weź dziś do serca jedną prawdę z domu żałoby: zadzwoń do kogoś, z kim zwlekasz, i nie przykładaj serca do każdego słowa ludzi.\n\nModlitwa: Boże, Ty uczyniłeś człowieka prawym; chroń mnie przed nadmiarem i przed głupotą, i daj mi mądrość, która daje życie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
