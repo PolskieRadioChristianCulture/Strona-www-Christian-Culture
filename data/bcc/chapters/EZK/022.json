@@ -1,0 +1,496 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZK",
+  "slug": "ezechiela",
+  "bookName": "Księga Ezechiela",
+  "shortRef": "Ez 22",
+  "chapter": 22,
+  "chapterTitle": "Księga Ezechiela — Rozdział 22",
+  "expectedVerseCount": 31,
+  "edition": "bcc-pl",
+  "revision": "0.68.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EZK14-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezechiela/22/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Czy będziesz sądził miasto krwi?",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Książęta, rodzice, cudzoziemiec, sierota i wdowa",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Oszczerstwo, góry i rozpusta",
+      "startVerse": 9,
+      "endVerse": 11
+    },
+    {
+      "title": "Łapówka, lichwa i zapomniany PAN",
+      "startVerse": 12,
+      "endVerse": 12
+    },
+    {
+      "title": "Uderzyłem moją dłonią",
+      "startVerse": 13,
+      "endVerse": 16
+    },
+    {
+      "title": "Żużel pośród pieca",
+      "startVerse": 17,
+      "endVerse": 22
+    },
+    {
+      "title": "Ziemia nieoczyszczona",
+      "startVerse": 23,
+      "endVerse": 24
+    },
+    {
+      "title": "Prorocy, kapłani, książęta i lud ziemi",
+      "startVerse": 25,
+      "endVerse": 29
+    },
+    {
+      "title": "Człowieka w wyłomie nie znalazłem",
+      "startVerse": 30,
+      "endVerse": 31
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZK.22.1",
+      "number": 1,
+      "text": "I doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.22.1"
+      ]
+    },
+    {
+      "id": "EZK.22.2",
+      "number": 2,
+      "text": "A ty, synu człowieczy, czy będziesz sądził, czy będziesz sądził miasto krwi? I daj mu poznać wszystkie jego obrzydliwości.",
+      "sourceRefs": [
+        "orig.EZK.22.2"
+      ]
+    },
+    {
+      "id": "EZK.22.3",
+      "number": 3,
+      "text": "I powiesz: Tak mówi Pan PAN: Miasto przelewające krew pośród siebie, aby przyszedł jego czas, i czyniące bożki przeciw sobie, aby się skalać.",
+      "sourceRefs": [
+        "orig.EZK.22.3"
+      ]
+    },
+    {
+      "id": "EZK.22.4",
+      "number": 4,
+      "text": "Przez twoją krew, którą przelałaś, zawiniłaś, i przez twoje bożki, które uczyniłaś, skalałaś się; i przybliżyłaś twoje dni, i przyszłaś do twoich lat; dlatego uczyniłem cię hańbą dla narodów i pośmiewiskiem dla wszystkich ziem.",
+      "sourceRefs": [
+        "orig.EZK.22.4"
+      ]
+    },
+    {
+      "id": "EZK.22.5",
+      "number": 5,
+      "text": "Bliskie i dalekie od ciebie będą się z ciebie wyśmiewać, skalana imieniem, wielka zamieszaniem.",
+      "sourceRefs": [
+        "orig.EZK.22.5"
+      ]
+    },
+    {
+      "id": "EZK.22.6",
+      "number": 6,
+      "text": "Oto książęta Izraela, każdy według swojego ramienia, byli w tobie, aby przelewać krew.",
+      "sourceRefs": [
+        "orig.EZK.22.6"
+      ]
+    },
+    {
+      "id": "EZK.22.7",
+      "number": 7,
+      "text": "Ojca i matkę lekceważyli w tobie; cudzoziemcowi czynili ucisk pośród ciebie; sierotę i wdowę gnębili w tobie.",
+      "sourceRefs": [
+        "orig.EZK.22.7"
+      ]
+    },
+    {
+      "id": "EZK.22.8",
+      "number": 8,
+      "text": "Moje świętości wzgardziłaś i moje szabaty zbezcześciłaś.",
+      "sourceRefs": [
+        "orig.EZK.22.8"
+      ]
+    },
+    {
+      "id": "EZK.22.9",
+      "number": 9,
+      "text": "Ludzie oszczerstwa byli w tobie, aby przelewać krew, i na górach jedli w tobie; rozpustę czynili pośród ciebie.",
+      "sourceRefs": [
+        "orig.EZK.22.9"
+      ]
+    },
+    {
+      "id": "EZK.22.10",
+      "number": 10,
+      "text": "Nagość ojca odkryto w tobie; skalaną nieczystością poniżali w tobie.",
+      "sourceRefs": [
+        "orig.EZK.22.10"
+      ]
+    },
+    {
+      "id": "EZK.22.11",
+      "number": 11,
+      "text": "I człowiek z żoną swojego bliźniego czynił obrzydliwość, i człowiek swoją synową skalał rozpustą, i człowiek swoją siostrę, córkę swojego ojca, poniżał w tobie.",
+      "sourceRefs": [
+        "orig.EZK.22.11"
+      ]
+    },
+    {
+      "id": "EZK.22.12",
+      "number": 12,
+      "text": "Łapówkę brali w tobie, aby przelewać krew; lichwę i odsetki brałaś, i wyzyskiwałaś twoich bliźnich uciskiem, a Mnie zapomniałaś — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.22.12"
+      ]
+    },
+    {
+      "id": "EZK.22.13",
+      "number": 13,
+      "text": "A oto uderzyłem moją dłonią w twój niegodziwy zysk, który uczyniłaś, i w twoją krew, która była pośród ciebie.",
+      "sourceRefs": [
+        "orig.EZK.22.13"
+      ]
+    },
+    {
+      "id": "EZK.22.14",
+      "number": 14,
+      "text": "Czy wytrzyma twoje serce, czy będą mocne twoje ręce w dniach, w których Ja czynię z tobą? Ja, PAN, powiedziałem i uczynię.",
+      "sourceRefs": [
+        "orig.EZK.22.14"
+      ]
+    },
+    {
+      "id": "EZK.22.15",
+      "number": 15,
+      "text": "I rozproszę cię wśród narodów, i rozrzucę cię po ziemiach, i usunę twoją nieczystość z ciebie.",
+      "sourceRefs": [
+        "orig.EZK.22.15"
+      ]
+    },
+    {
+      "id": "EZK.22.16",
+      "number": 16,
+      "text": "I będziesz zbezczeszczona w sobie przed oczami narodów, i poznasz, że Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.EZK.22.16"
+      ]
+    },
+    {
+      "id": "EZK.22.17",
+      "number": 17,
+      "text": "I doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.22.17"
+      ]
+    },
+    {
+      "id": "EZK.22.18",
+      "number": 18,
+      "text": "Synu człowieczy, dom Izraela stał się dla Mnie żużlem; wszyscy oni miedzią i cyną, i żelazem, i ołowiem pośród pieca; żużlem srebra się stali.",
+      "sourceRefs": [
+        "orig.EZK.22.18"
+      ]
+    },
+    {
+      "id": "EZK.22.19",
+      "number": 19,
+      "text": "Dlatego tak mówi Pan PAN: Ponieważ wszyscy staliście się żużlem, dlatego oto Ja zgromadzę was do środka Jerozolimy.",
+      "sourceRefs": [
+        "orig.EZK.22.19"
+      ]
+    },
+    {
+      "id": "EZK.22.20",
+      "number": 20,
+      "text": "Jak zgromadzenie srebra i miedzi, i żelaza, i ołowiu, i cyny do środka pieca, aby dmuchać na niego ogniem, aby stopić, tak zgromadzę w moim gniewie i w mojej zapalczywości, i położę, i stopię was.",
+      "sourceRefs": [
+        "orig.EZK.22.20"
+      ]
+    },
+    {
+      "id": "EZK.22.21",
+      "number": 21,
+      "text": "I zbiorę was, i dmuchnę na was w ogniu mojej zapalczywości, i zostaniecie stopieni pośród niego.",
+      "sourceRefs": [
+        "orig.EZK.22.21"
+      ]
+    },
+    {
+      "id": "EZK.22.22",
+      "number": 22,
+      "text": "Jak topi się srebro pośród pieca, tak zostaniecie stopieni pośród niego; i poznacie, że Ja, PAN, wylałem moją zapalczywość na was.",
+      "sourceRefs": [
+        "orig.EZK.22.22"
+      ]
+    },
+    {
+      "id": "EZK.22.23",
+      "number": 23,
+      "text": "I doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.22.23"
+      ]
+    },
+    {
+      "id": "EZK.22.24",
+      "number": 24,
+      "text": "Synu człowieczy, powiedz jej: Ty jesteś ziemią nieoczyszczoną, ona, nie została zroszona deszczem w dniu gniewu.",
+      "sourceRefs": [
+        "orig.EZK.22.24"
+      ]
+    },
+    {
+      "id": "EZK.22.25",
+      "number": 25,
+      "text": "Spisek jej proroków pośród niej, jak lew ryczący, rozszarpujący zdobycz; duszę pożarli, skarb i cenne rzeczy brali, jej wdowy pomnożyli pośród niej.",
+      "sourceRefs": [
+        "orig.EZK.22.25"
+      ]
+    },
+    {
+      "id": "EZK.22.26",
+      "number": 26,
+      "text": "Jej kapłani gwałcą moje Prawo i bezczeszczą moje świętości; między świętym a pospolitym nie rozróżniają, i między nieczystym a czystym nie dają poznać, i od moich szabatów odwracają swoje oczy, i jestem bezczeszczony pośród nich.",
+      "sourceRefs": [
+        "orig.EZK.22.26"
+      ]
+    },
+    {
+      "id": "EZK.22.27",
+      "number": 27,
+      "text": "Jej książęta pośród niej jak wilki rozszarpujące zdobycz, aby przelewać krew, aby gubić dusze, aby zyskiwać niegodziwy zysk.",
+      "sourceRefs": [
+        "orig.EZK.22.27"
+      ]
+    },
+    {
+      "id": "EZK.22.28",
+      "number": 28,
+      "text": "A jej prorocy bielą dla nich tynkiem, widząc marność i wróżąc im kłamstwo, mówiąc: Tak mówi Pan PAN, a PAN nie powiedział.",
+      "sourceRefs": [
+        "orig.EZK.22.28"
+      ]
+    },
+    {
+      "id": "EZK.22.29",
+      "number": 29,
+      "text": "Lud ziemi uciska uciskiem i grabi grabieżą, i ubogiego i potrzebującego gnębi, i cudzoziemca uciska bez sądu.",
+      "sourceRefs": [
+        "orig.EZK.22.29"
+      ]
+    },
+    {
+      "id": "EZK.22.30",
+      "number": 30,
+      "text": "I szukałem spośród nich człowieka budującego mur i stojącego w wyłomie przede Mną za ziemią, aby jej nie zniszczyć, lecz nie znalazłem.",
+      "sourceRefs": [
+        "orig.EZK.22.30"
+      ]
+    },
+    {
+      "id": "EZK.22.31",
+      "number": 31,
+      "text": "I wylałem na nich mój gniew, w ogniu mojej zapalczywości wyniszczyłem ich; ich drogę na ich głowę położyłem — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.22.31"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZK.22.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.22.2",
+      "verseNumber": 2,
+      "text": "וְאַתָּ֣ה בֶן־אָדָ֔ם הֲתִשְׁפֹּ֥ט הֲתִשְׁפֹּ֖ט אֶת־עִ֣יר הַדָּמִ֑ים וְה֣וֹדַעְתָּ֔הּ אֵ֖ת כָּל־תּוֹעֲבוֹתֶֽיהָ ׃ Lematy: וְאַתָּ֣ה (c/859 a; HC/Pp2ms); בֶן (1121 a; HNcmsc); אָדָ֔ם (120; HNcmsa); הֲתִשְׁפֹּ֥ט (i/8199; HTi/Vqi2ms); הֲתִשְׁפֹּ֖ט (i/8199; HTi/Vqi2ms); אֶת (853; HTo); עִ֣יר (5892 b; HNcfsc); הַדָּמִ֑ים (d/1818; HTd/Ncmpa); וְה֣וֹדַעְתָּ֔הּ (c/3045; HC/Vhq2ms/Sp3fs); אֵ֖ת (853; HTo); כָּל (3605; HNcmsc); תּוֹעֲבוֹתֶֽיהָ (8441; HNcfpc/Sp3fs)."
+    },
+    {
+      "id": "orig.EZK.22.3",
+      "verseNumber": 3,
+      "text": "וְאָמַרְתָּ֗ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה עִ֣יר שֹׁפֶ֥כֶת דָּ֛ם בְּתוֹכָ֖הּ לָב֣וֹא עִתָּ֑הּ וְעָשְׂתָ֧ה גִלּוּלִ֛ים עָלֶ֖יהָ לְטָמְאָֽה ׃ Lematy: וְאָמַרְתָּ֗ (c/559; HC/Vqq2ms); כֹּ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); עִ֣יר (5892 b; HNcfsa); שֹׁפֶ֥כֶת (8210; HVqrfsa); דָּ֛ם (1818; HNcmsa); בְּתוֹכָ֖הּ (b/8432; HR/Ncmsc/Sp3fs); לָב֣וֹא (l/935; HR/Vqc); עִתָּ֑הּ (6256; HNcbsc/Sp3fs); וְעָשְׂתָ֧ה (c/6213 a; HC/Vqq3fs); גִלּוּלִ֛ים (1544; HNcmpa); עָלֶ֖יהָ (5921 a; HR/Sp3fs); לְטָמְאָֽה (l/2930 a; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.22.4",
+      "verseNumber": 4,
+      "text": "בְּדָמֵ֨ךְ אֲשֶׁר־שָׁפַ֜כְתְּ אָשַׁ֗מְתְּ וּבְגִלּוּלַ֤יִךְ אֲשֶׁר־עָשִׂית֙ טָמֵ֔את וַתַּקְרִ֣יבִי יָמַ֔יִךְ וַתָּב֖וֹא עַד־שְׁנוֹתָ֑יִךְ עַל־כֵּ֗ן נְתַתִּ֤יךְ חֶרְפָּה֙ לַגּוֹיִ֔ם וְקַלָּסָ֖ה לְכָל־הָאֲרָצֽוֹת ׃ Lematy: בְּדָמֵ֨ךְ (b/1818; HR/Ncmsc/Sp2fs); אֲשֶׁר (834 a; HTr); שָׁפַ֜כְתְּ (8210; HVqp2fs); אָשַׁ֗מְתְּ (816; HVqp2fs); וּבְגִלּוּלַ֤יִךְ (c/b/1544; HC/R/Ncmpc/Sp2fs); אֲשֶׁר (834 a; HTr); עָשִׂית֙ (6213 a; HVqp2fs); טָמֵ֔את (2930 a; HVqp2fs); וַתַּקְרִ֣יבִי (c/7126; HC/Vhw2fs); יָמַ֔יִךְ (3117; HNcmpc/Sp2fs); וַתָּב֖וֹא (c/935; HC/Vqw3fs); עַד (5704; HR); שְׁנוֹתָ֑יִךְ (8141; HNcfpc/Sp2fs); עַל (5921 a; HR); כֵּ֗ן (3651 c; HTm); נְתַתִּ֤יךְ (5414; HVqp1cs/Sp2fs); חֶרְפָּה֙ (2781; HNcfsa); לַגּוֹיִ֔ם (l/1471 a; HRd/Ncmpa); וְקַלָּסָ֖ה (c/7048; HC/Ncfsa); לְכָל (l/3605; HR/Ncmsc); הָאֲרָצֽוֹת (d/776; HTd/Ncbpa)."
+    },
+    {
+      "id": "orig.EZK.22.5",
+      "verseNumber": 5,
+      "text": "הַקְּרֹב֛וֹת וְהָרְחֹק֥וֹת מִמֵּ֖ךְ יִתְקַלְּסוּ־בָ֑ךְ טְמֵאַ֣ת הַשֵּׁ֔ם רַבַּ֖ת הַמְּהוּמָֽה ׃ Lematy: הַקְּרֹב֛וֹת (d/7138; HTd/Aafpa); וְהָרְחֹק֥וֹת (c/d/7350; HC/Td/Aafpa); מִמֵּ֖ךְ (4480 a; HR/Sp2fs); יִתְקַלְּסוּ (7046; HVti3mp); בָ֑ךְ (b; HR/Sp2fs); טְמֵאַ֣ת (2931; HAafsc); הַשֵּׁ֔ם (d/8034; HTd/Ncmsa); רַבַּ֖ת (7227 a; HAafsc); הַמְּהוּמָֽה (d/4103; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.EZK.22.6",
+      "verseNumber": 6,
+      "text": "הִנֵּה֙ נְשִׂיאֵ֣י יִשְׂרָאֵ֔ל אִ֥ישׁ לִזְרֹע֖וֹ הָ֣יוּ בָ֑ךְ לְמַ֖עַן שְׁפָךְ־דָּֽם ׃ Lematy: הִנֵּה֙ (2009; HTm); נְשִׂיאֵ֣י (5387 a; HNcmpc); יִשְׂרָאֵ֔ל (3478; HNp); אִ֥ישׁ (376; HNcmsa); לִזְרֹע֖וֹ (l/2220; HR/Ncbsc/Sp3ms); הָ֣יוּ (1961; HVqp3cp); בָ֑ךְ (b; HR/Sp2fs); לְמַ֖עַן (4616; HR); שְׁפָךְ (8210; HVqc); דָּֽם (1818; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.22.7",
+      "verseNumber": 7,
+      "text": "אָ֤ב וָאֵם֙ הֵקַ֣לּוּ בָ֔ךְ לַגֵּ֛ר עָשׂ֥וּ בַעֹ֖שֶׁק בְּתוֹכֵ֑ךְ יָת֥וֹם וְאַלְמָנָ֖ה ה֥וֹנוּ בָֽךְ ׃ Lematy: אָ֤ב (1; HNcmsa); וָאֵם֙ (c/517; HC/Ncfsa); הֵקַ֣לּוּ (7043; HVhp3cp); בָ֔ךְ (b; HR/Sp2fs); לַגֵּ֛ר (l/1616; HRd/Ncmsa); עָשׂ֥וּ (6213 a; HVqp3cp); בַעֹ֖שֶׁק (b/6233; HRd/Ncmsa); בְּתוֹכֵ֑ךְ (b/8432; HR/Ncmsc/Sp2fs); יָת֥וֹם (3490; HNcmsa); וְאַלְמָנָ֖ה (c/490; HC/Ncfsa); ה֥וֹנוּ (3238; HVhp3cp); בָֽךְ (b; HR/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.8",
+      "verseNumber": 8,
+      "text": "קָדָשַׁ֖י בָּזִ֑ית וְאֶת־שַׁבְּתֹתַ֖י חִלָּֽלְתְּ ׃ Lematy: קָדָשַׁ֖י (6944; HNcmpc/Sp1cs); בָּזִ֑ית (959; HVqp2fs); וְאֶת (c/853; HC/To); שַׁבְּתֹתַ֖י (7676; HNcbpc/Sp1cs); חִלָּֽלְתְּ (2490 c; HVpp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.9",
+      "verseNumber": 9,
+      "text": "אַנְשֵׁ֥י רָכִ֛יל הָ֥יוּ בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם וְאֶל־הֶֽהָרִים֙ אָ֣כְלוּ בָ֔ךְ זִמָּ֖ה עָשׂ֥וּ בְתוֹכֵֽךְ ׃ Lematy: אַנְשֵׁ֥י (376; HNcmpc); רָכִ֛יל (7400; HNcmsa); הָ֥יוּ (1961; HVqp3cp); בָ֖ךְ (b; HR/Sp2fs); לְמַ֣עַן (4616; HR); שְׁפָךְ (8210; HVqc); דָּ֑ם (1818; HNcmsa); וְאֶל (c/413; HC/R); הֶֽהָרִים֙ (d/2022; HTd/Ncmpa); אָ֣כְלוּ (398; HVqp3cp); בָ֔ךְ (b; HR/Sp2fs); זִמָּ֖ה (2154; HNcfsa); עָשׂ֥וּ (6213 a; HVqp3cp); בְתוֹכֵֽךְ (b/8432; HR/Ncmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.10",
+      "verseNumber": 10,
+      "text": "עֶרְוַת־אָ֖ב גִּלָּה־בָ֑ךְ טְמֵאַ֥ת הַנִּדָּ֖ה עִנּוּ־בָֽךְ ׃ Lematy: עֶרְוַת (6172; HNcfsc); אָ֖ב (1; HNcmsa); גִּלָּה (1540; HVpp3ms); בָ֑ךְ (b; HR/Sp2fs); טְמֵאַ֥ת (2931; HAafsc); הַנִּדָּ֖ה (d/5079; HTd/Ncfsa); עִנּוּ (6031 b; HVpp3cp); בָֽךְ (b; HR/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.11",
+      "verseNumber": 11,
+      "text": "וְאִ֣ישׁ ׀ אֶת־אֵ֣שֶׁת רֵעֵ֗הוּ עָשָׂה֙ תּֽוֹעֵבָ֔ה וְאִ֥ישׁ אֶת־כַּלָּת֖וֹ טִמֵּ֣א בְזִמָּ֑ה וְאִ֛ישׁ אֶת־אֲחֹת֥וֹ בַת־אָבִ֖יו עִנָּה־בָֽךְ ׃ Lematy: וְאִ֣ישׁ (c/376; HC/Ncmsa); אֶת (854; HR); אֵ֣שֶׁת (802; HNcfsc); רֵעֵ֗הוּ (7453; HNcmsc/Sp3ms); עָשָׂה֙ (6213 a; HVqp3ms); תּֽוֹעֵבָ֔ה (8441; HNcfsa); וְאִ֥ישׁ (c/376; HC/Ncmsa); אֶת (853; HTo); כַּלָּת֖וֹ (3618; HNcfsc/Sp3ms); טִמֵּ֣א (2930 a; HVpp3ms); בְזִמָּ֑ה (b/2154; HR/Ncfsa); וְאִ֛ישׁ (c/376; HC/Ncmsa); אֶת (853; HTo); אֲחֹת֥וֹ (269; HNcfsc/Sp3ms); בַת (1323; HNcfsc); אָבִ֖יו (1; HNcmsc/Sp3ms); עִנָּה (6031 b; HVpp3ms); בָֽךְ (b; HR/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.12",
+      "verseNumber": 12,
+      "text": "שֹׁ֥חַד לָֽקְחוּ־בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם נֶ֧שֶׁךְ וְתַרְבִּ֣ית לָקַ֗חַתְּ וַתְּבַצְּעִ֤י רֵעַ֨יִךְ֙ בַּעֹ֔שֶׁק וְאֹתִ֣י שָׁכַ֔חַתְּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ Lematy: שֹׁ֥חַד (7810; HNcmsa); לָֽקְחוּ (3947; HVqp3cp); בָ֖ךְ (b; HR/Sp2fs); לְמַ֣עַן (4616; HR); שְׁפָךְ (8210; HVqc); דָּ֑ם (1818; HNcmsa); נֶ֧שֶׁךְ (5392; HNcmsa); וְתַרְבִּ֣ית (c/8636; HC/Ncfsa); לָקַ֗חַתְּ (3947; HVqp2fs); וַתְּבַצְּעִ֤י (c/1214; HC/Vpw2fs); רֵעַ֨יִךְ֙ (7453; HNcmpc/Sp2fs); בַּעֹ֔שֶׁק (b/6233; HRd/Ncmsa); וְאֹתִ֣י (c/853; HC/To/Sp1cs); שָׁכַ֔חַתְּ (7911; HVqp2fs); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    },
+    {
+      "id": "orig.EZK.22.13",
+      "verseNumber": 13,
+      "text": "וְהִנֵּה֙ הִכֵּ֣יתִי כַפִּ֔י אֶל־בִּצְעֵ֖ךְ אֲשֶׁ֣ר עָשִׂ֑ית וְעַ֨ל־דָּמֵ֔ךְ אֲשֶׁ֥ר הָי֖וּ בְּתוֹכֵֽךְ ׃ Lematy: וְהִנֵּה֙ (c/2009; HC/Tm); הִכֵּ֣יתִי (5221; HVhp1cs); כַפִּ֔י (3709; HNcfsc/Sp1cs); אֶל (413; HR); בִּצְעֵ֖ךְ (1215; HNcmsc/Sp2fs); אֲשֶׁ֣ר (834 a; HTr); עָשִׂ֑ית (6213 a; HVqp2fs); וְעַ֨ל (c/5921 a; HC/R); דָּמֵ֔ךְ (1818; HNcmsc/Sp2fs); אֲשֶׁ֥ר (834 a; HTr); הָי֖וּ (1961; HVqp3cp); בְּתוֹכֵֽךְ (b/8432; HR/Ncmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.14",
+      "verseNumber": 14,
+      "text": "הֲיַעֲמֹ֤ד לִבֵּךְ֙ אִם־תֶּחֱזַ֣קְנָה יָדַ֔יִךְ לַיָּמִ֕ים אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֣ה אוֹתָ֑ךְ אֲנִ֥י יְהוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי ׃ Lematy: הֲיַעֲמֹ֤ד (i/5975; HTi/Vqi3ms); לִבֵּךְ֙ (3820 a; HNcmsc/Sp2fs); אִם (518 a; HC); תֶּחֱזַ֣קְנָה (2388; HVqi3fp); יָדַ֔יִךְ (3027; HNcbdc/Sp2fs); לַיָּמִ֕ים (l/3117; HRd/Ncmpa); אֲשֶׁ֥ר (834 a; HTr); אֲנִ֖י (589; HPp1cs); עֹשֶׂ֣ה (6213 a; HVqrmsa); אוֹתָ֑ךְ (853; HTo/Sp2fs); אֲנִ֥י (589; HPp1cs); יְהוָ֖ה (3068; HNp); דִּבַּ֥רְתִּי (1696; HVpp1cs); וְעָשִֽׂיתִי (c/6213 a; HC/Vqq1cs)."
+    },
+    {
+      "id": "orig.EZK.22.15",
+      "verseNumber": 15,
+      "text": "וַהֲפִיצוֹתִ֤י אוֹתָךְ֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֖יךְ בָּאֲרָצ֑וֹת וַהֲתִמֹּתִ֥י טֻמְאָתֵ֖ךְ מִמֵּֽךְ ׃ Lematy: וַהֲפִיצוֹתִ֤י (c/6327 a; HC/Vhq1cs); אוֹתָךְ֙ (853; HTo/Sp2fs); בַּגּוֹיִ֔ם (b/1471 a; HRd/Ncmpa); וְזֵרִיתִ֖יךְ (c/2219; HC/Vpq1cs/Sp2fs); בָּאֲרָצ֑וֹת (b/776; HRd/Ncbpa); וַהֲתִמֹּתִ֥י (c/8552; HC/Vhq1cs); טֻמְאָתֵ֖ךְ (2932; HNcfsc/Sp2fs); מִמֵּֽךְ (4480 a; HR/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.22.16",
+      "verseNumber": 16,
+      "text": "וְנִחַ֥לְתְּ בָּ֖ךְ לְעֵינֵ֣י גוֹיִ֑ם וְיָדַ֖עַתְּ כִּֽי־אֲנִ֥י יְהוָֽה ׃ פ Lematy: וְנִחַ֥לְתְּ (c/2490 c; HC/VNq2fs); בָּ֖ךְ (b; HR/Sp2fs); לְעֵינֵ֣י (l/5869 a; HR/Ncbdc); גוֹיִ֑ם (1471 a; HNcmpa); וְיָדַ֖עַתְּ (c/3045; HC/Vqq2fs); כִּֽי (3588 a; HC); אֲנִ֥י (589; HPp1cs); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.EZK.22.17",
+      "verseNumber": 17,
+      "text": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.22.18",
+      "verseNumber": 18,
+      "text": "בֶּן־אָדָ֕ם הָיוּ־לִ֥י בֵֽית־יִשְׂרָאֵ֖ל [ketiw: לסוג] לְסִ֑יג כֻּלָּ֡ם נְ֠חֹשֶׁת וּבְדִ֨יל וּבַרְזֶ֤ל וְעוֹפֶ֨רֶת֙ בְּת֣וֹךְ כּ֔וּר סִגִ֥ים כֶּ֖סֶף הָיֽוּ ׃ ס Lematy: בֶּן (1121 a; HNcmsc); אָדָ֕ם (120; HNcmsa); הָיוּ (1961; HVqp3cp); לִ֥י (l; HR/Sp1cs); בֵֽית (1004 b; HNcmsc); יִשְׂרָאֵ֖ל (3478; HNp); [ketiw: לסוג] (l/5509; HR/Ncmsa); לְסִ֑יג (l/5509; HR/Ncmsa); כֻּלָּ֡ם (3605; HNcmsc/Sp3mp); נְ֠חֹשֶׁת (5178 a; HNcfsa); וּבְדִ֨יל (c/913; HC/Ncmsa); וּבַרְזֶ֤ל (c/1270; HC/Ncmsa); וְעוֹפֶ֨רֶת֙ (c/5777; HC/Ncfsa); בְּת֣וֹךְ (b/8432; HR/Ncmsc); כּ֔וּר (3564; HNcmsa); סִגִ֥ים (5509; HNcmpa); כֶּ֖סֶף (3701; HNcmsa); הָיֽוּ (1961; HVqp3cp)."
+    },
+    {
+      "id": "orig.EZK.22.19",
+      "verseNumber": 19,
+      "text": "לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֛עַן הֱי֥וֹת כֻּלְּכֶ֖ם לְסִגִ֑ים לָכֵן֙ הִנְנִ֣י קֹבֵ֣ץ אֶתְכֶ֔ם אֶל־תּ֖וֹךְ יְרוּשָׁלִָֽם ׃ Lematy: לָכֵ֗ן (l/3651 c; HR/D); כֹּ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); יַ֛עַן (3282; HC); הֱי֥וֹת (1961; HVqc); כֻּלְּכֶ֖ם (3605; HNcmsc/Sp2mp); לְסִגִ֑ים (l/5509; HR/Ncmpa); לָכֵן֙ (l/3651 c; HR/D); הִנְנִ֣י (2005; HTm/Sp1cs); קֹבֵ֣ץ (6908; HVqrmsa); אֶתְכֶ֔ם (853; HTo/Sp2mp); אֶל (413; HR); תּ֖וֹךְ (8432; HNcmsc); יְרוּשָׁלִָֽם (3389; HNp)."
+    },
+    {
+      "id": "orig.EZK.22.20",
+      "verseNumber": 20,
+      "text": "קְבֻ֣צַת כֶּ֡סֶף וּ֠נְחֹשֶׁת וּבַרְזֶ֨ל וְעוֹפֶ֤רֶת וּבְדִיל֙ אֶל־תּ֣וֹךְ כּ֔וּר לָפַֽחַת־עָלָ֥יו אֵ֖שׁ לְהַנְתִּ֑יךְ כֵּ֤ן אֶקְבֹּץ֙ בְּאַפִּ֣י וּבַחֲמָתִ֔י וְהִנַּחְתִּ֥י וְהִתַּכְתִּ֖י אֶתְכֶֽם ׃ Lematy: קְבֻ֣צַת (6910; HNcfsc); כֶּ֡סֶף (3701; HNcmsa); וּ֠נְחֹשֶׁת (c/5178 a; HC/Ncfsa); וּבַרְזֶ֨ל (c/1270; HC/Ncmsa); וְעוֹפֶ֤רֶת (c/5777; HC/Ncfsa); וּבְדִיל֙ (c/913; HC/Ncmsa); אֶל (413; HR); תּ֣וֹךְ (8432; HNcmsc); כּ֔וּר (3564; HNcmsa); לָפַֽחַת (l/5301; HR/Vqc); עָלָ֥יו (5921 a; HR/Sp3ms); אֵ֖שׁ (784; HNcbsa); לְהַנְתִּ֑יךְ (l/5413; HR/Vhc); כֵּ֤ן (3651 c; HTm); אֶקְבֹּץ֙ (6908; HVqi1cs); בְּאַפִּ֣י (b/639; HR/Ncmsc/Sp1cs); וּבַחֲמָתִ֔י (c/b/2534; HC/R/Ncfsc/Sp1cs); וְהִנַּחְתִּ֥י (c/3240; HC/Vhq1cs); וְהִתַּכְתִּ֖י (c/5413; HC/Vhq1cs); אֶתְכֶֽם (853; HTo/Sp2mp)."
+    },
+    {
+      "id": "orig.EZK.22.21",
+      "verseNumber": 21,
+      "text": "וְכִנַּסְתִּ֣י אֶתְכֶ֔ם וְנָפַחְתִּ֥י עֲלֵיכֶ֖ם בְּאֵ֣שׁ עֶבְרָתִ֑י וְנִתַּכְתֶּ֖ם בְּתוֹכָֽהּ ׃ Lematy: וְכִנַּסְתִּ֣י (c/3664; HC/Vpq1cs); אֶתְכֶ֔ם (853; HTo/Sp2mp); וְנָפַחְתִּ֥י (c/5301; HC/Vqq1cs); עֲלֵיכֶ֖ם (5921 a; HR/Sp2mp); בְּאֵ֣שׁ (b/784; HR/Ncbsc); עֶבְרָתִ֑י (5678; HNcfsc/Sp1cs); וְנִתַּכְתֶּ֖ם (c/5413; HC/VNq2mp); בְּתוֹכָֽהּ (b/8432; HR/Ncmsc/Sp3fs)."
+    },
+    {
+      "id": "orig.EZK.22.22",
+      "verseNumber": 22,
+      "text": "כְּהִתּ֥וּךְ כֶּ֨סֶף֙ בְּת֣וֹךְ כּ֔וּר כֵּ֖ן תֻּתְּכ֣וּ בְתוֹכָ֑הּ וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהוָ֔ה שָׁפַ֥כְתִּי חֲמָתִ֖י עֲלֵיכֶֽם ׃ פ Lematy: כְּהִתּ֥וּךְ (k/2046; HR/Ncmsc); כֶּ֨סֶף֙ (3701; HNcmsa); בְּת֣וֹךְ (b/8432; HR/Ncmsc); כּ֔וּר (3564; HNcmsa); כֵּ֖ן (3651 c; HTm); תֻּתְּכ֣וּ (5413; HVHi2mp); בְתוֹכָ֑הּ (b/8432; HR/Ncmsc/Sp3fs); וִֽידַעְתֶּם֙ (c/3045; HC/Vqq2mp); כִּֽי (3588 a; HC); אֲנִ֣י (589; HPp1cs); יְהוָ֔ה (3068; HNp); שָׁפַ֥כְתִּי (8210; HVqp1cs); חֲמָתִ֖י (2534; HNcfsc/Sp1cs); עֲלֵיכֶֽם (5921 a; HR/Sp2mp)."
+    },
+    {
+      "id": "orig.EZK.22.23",
+      "verseNumber": 23,
+      "text": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.22.24",
+      "verseNumber": 24,
+      "text": "בֶּן־אָדָ֕ם אֱמָר־לָ֕הּ אַ֣תְּ אֶ֔רֶץ לֹ֥א מְטֹהָרָ֖ה הִ֑יא לֹ֥א גֻשְׁמָ֖הּ בְּי֥וֹם זָֽעַם ׃ Lematy: בֶּן (1121 a; HNcmsc); אָדָ֕ם (120; HNcmsa); אֱמָר (559; HVqv2ms); לָ֕הּ (l; HR/Sp3fs); אַ֣תְּ (859 c; HPp2fs); אֶ֔רֶץ (776; HNcbsa); לֹ֥א (3808; HTn); מְטֹהָרָ֖ה (2891; HVPsfsa); הִ֑יא (1931; HPp3fs); לֹ֥א (3808; HTn); גֻשְׁמָ֖הּ (1656; HNcmsc/Sp3fs); בְּי֥וֹם (b/3117; HR/Ncmsc); זָֽעַם (2195; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.22.25",
+      "verseNumber": 25,
+      "text": "קֶ֤שֶׁר נְבִיאֶ֨יהָ֙ בְּתוֹכָ֔הּ כַּאֲרִ֥י שׁוֹאֵ֖ג טֹ֣רֵֽף טָ֑רֶף נֶ֣פֶשׁ אָכָ֗לוּ חֹ֤סֶן וִיקָר֙ יִקָּ֔חוּ אַלְמְנוֹתֶ֖יהָ הִרְבּ֥וּ בְתוֹכָֽהּ ׃ Lematy: קֶ֤שֶׁר (7195; HNcmsc); נְבִיאֶ֨יהָ֙ (5030; HNcmpc/Sp3fs); בְּתוֹכָ֔הּ (b/8432; HR/Ncmsc/Sp3fs); כַּאֲרִ֥י (k/738 a; HR/Ncmsa); שׁוֹאֵ֖ג (7580; HVqrmsa); טֹ֣רֵֽף (2963; HVqrmsa); טָ֑רֶף (2964; HNcmsa); נֶ֣פֶשׁ (5315; HNcbsa); אָכָ֗לוּ (398; HVqp3cp); חֹ֤סֶן (2633; HNcmsa); וִיקָר֙ (c/3366; HC/Ncmsa); יִקָּ֔חוּ (3947; HVqi3mp); אַלְמְנוֹתֶ֖יהָ (490; HNcfpc/Sp3fs); הִרְבּ֥וּ (7235 a; HVhp3cp); בְתוֹכָֽהּ (b/8432; HR/Ncmsc/Sp3fs)."
+    },
+    {
+      "id": "orig.EZK.22.26",
+      "verseNumber": 26,
+      "text": "כֹּהֲנֶ֜יהָ חָמְס֣וּ תוֹרָתִי֮ וַיְחַלְּל֣וּ קָדָשַׁי֒ בֵּֽין־קֹ֤דֶשׁ לְחֹל֙ לֹ֣א הִבְדִּ֔ילוּ וּבֵין־הַטָּמֵ֥א לְטָה֖וֹר לֹ֣א הוֹדִ֑יעוּ וּמִשַׁבְּתוֹתַי֙ הֶעְלִ֣ימוּ עֵֽינֵיהֶ֔ם וָאֵחַ֖ל בְּתוֹכָֽם ׃ Lematy: כֹּהֲנֶ֜יהָ (3548; HNcmpc/Sp3fs); חָמְס֣וּ (2554; HVqp3cp); תוֹרָתִי֮ (8451; HNcfsc/Sp1cs); וַיְחַלְּל֣וּ (c/2490 c; HC/Vpw3mp); קָדָשַׁי֒ (6944; HNcmpc/Sp1cs); בֵּֽין (996; HR); קֹ֤דֶשׁ (6944; HNcmsa); לְחֹל֙ (l/2455; HR/Ncmsa); לֹ֣א (3808; HTn); הִבְדִּ֔ילוּ (914; HVhp3cp); וּבֵין (c/996; HC/R); הַטָּמֵ֥א (d/2931; HTd/Aamsa); לְטָה֖וֹר (l/2889; HR/Aamsa); לֹ֣א (3808; HTn); הוֹדִ֑יעוּ (3045; HVhp3cp); וּמִשַׁבְּתוֹתַי֙ (c/m/7676; HC/R/Ncbpc/Sp1cs); הֶעְלִ֣ימוּ (5956; HVhp3cp); עֵֽינֵיהֶ֔ם (5869 a; HNcbdc/Sp3mp); וָאֵחַ֖ל (c/2490 c; HC/VNw1cs); בְּתוֹכָֽם (b/8432; HR/Ncmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.EZK.22.27",
+      "verseNumber": 27,
+      "text": "שָׂרֶ֣יהָ בְקִרְבָּ֔הּ כִּזְאֵבִ֖ים טֹ֣רְפֵי טָ֑רֶף לִשְׁפָּךְ־דָּם֙ לְאַבֵּ֣ד נְפָשׁ֔וֹת לְמַ֖עַן בְּצֹ֥עַ בָּֽצַע ׃ Lematy: שָׂרֶ֣יהָ (8269; HNcmpc/Sp3fs); בְקִרְבָּ֔הּ (b/7130; HR/Ncmsc/Sp3fs); כִּזְאֵבִ֖ים (k/2061; HR/Ncmpa); טֹ֣רְפֵי (2963; HVqrmpc); טָ֑רֶף (2964; HNcmsa); לִשְׁפָּךְ (l/8210; HR/Vqc); דָּם֙ (1818; HNcmsa); לְאַבֵּ֣ד (l/6; HR/Vpc); נְפָשׁ֔וֹת (5315; HNcbpa); לְמַ֖עַן (4616; HR); בְּצֹ֥עַ (1214; HVqc); בָּֽצַע (1215; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.22.28",
+      "verseNumber": 28,
+      "text": "וּנְבִיאֶ֗יהָ טָח֤וּ לָהֶם֙ תָּפֵ֔ל חֹזִ֣ים שָׁ֔וְא וְקֹסְמִ֥ים לָהֶ֖ם כָּזָ֑ב אֹמְרִ֗ים כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וַֽיהוָ֖ה לֹ֥א דִבֵּֽר ׃ Lematy: וּנְבִיאֶ֗יהָ (c/5030; HC/Ncmpc/Sp3fs); טָח֤וּ (2902 a; HVqp3cp); לָהֶם֙ (l; HR/Sp3mp); תָּפֵ֔ל (8602 b; HNcmsa); חֹזִ֣ים (2374; HVqrmpa); שָׁ֔וְא (7723; HNcmsa); וְקֹסְמִ֥ים (c/7080; HC/Vqrmpa); לָהֶ֖ם (l; HR/Sp3mp); כָּזָ֑ב (3577; HNcmsa); אֹמְרִ֗ים (559; HVqrmpa); כֹּ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); וַֽיהוָ֖ה (c/3068; HC/Np); לֹ֥א (3808; HTn); דִבֵּֽר (1696; HVpp3ms)."
+    },
+    {
+      "id": "orig.EZK.22.29",
+      "verseNumber": 29,
+      "text": "עַ֤ם הָאָ֨רֶץ֙ עָ֣שְׁקוּ עֹ֔שֶׁק וְגָזְל֖וּ גָּזֵ֑ל וְעָנִ֤י וְאֶבְיוֹן֙ הוֹנ֔וּ וְאֶת־הַגֵּ֥ר עָשְׁק֖וּ בְּלֹ֥א מִשְׁפָּֽט ׃ Lematy: עַ֤ם (5971 a; HNcmsc); הָאָ֨רֶץ֙ (d/776; HTd/Ncbsa); עָ֣שְׁקוּ (6231; HVqp3cp); עֹ֔שֶׁק (6233; HNcmsa); וְגָזְל֖וּ (c/1497; HC/Vqp3cp); גָּזֵ֑ל (1498; HNcmsa); וְעָנִ֤י (c/6041; HC/Aamsa); וְאֶבְיוֹן֙ (c/34; HC/Aamsa); הוֹנ֔וּ (3238; HVhp3cp); וְאֶת (c/853; HC/To); הַגֵּ֥ר (d/1616; HTd/Ncmsa); עָשְׁק֖וּ (6231; HVqp3cp); בְּלֹ֥א (b/3808; HR/Tn); מִשְׁפָּֽט (4941; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.22.30",
+      "verseNumber": 30,
+      "text": "וָאֲבַקֵּ֣שׁ מֵהֶ֡ם אִ֣ישׁ גֹּֽדֵר־גָּדֵר֩ וְעֹמֵ֨ד בַּפֶּ֧רֶץ לְפָנַ֛י בְּעַ֥ד הָאָ֖רֶץ לְבִלְתִּ֣י שַׁחֲתָ֑הּ וְלֹ֖א מָצָֽאתִי ׃ Lematy: וָאֲבַקֵּ֣שׁ (c/1245; HC/Vpw1cs); מֵהֶ֡ם (m; HR/Sp3mp); אִ֣ישׁ (376; HNcmsa); גֹּֽדֵר (1443; HVqrmsa); גָּדֵר֩ (1447; HNcmsa); וְעֹמֵ֨ד (c/5975; HC/Vqrmsa); בַּפֶּ֧רֶץ (b/6556; HRd/Ncmsa); לְפָנַ֛י (l/6440; HR/Ncbpc/Sp1cs); בְּעַ֥ד (1157; HR); הָאָ֖רֶץ (d/776; HTd/Ncbsa); לְבִלְתִּ֣י (l/1115; HR/C); שַׁחֲתָ֑הּ (7843; HVpc/Sp3fs); וְלֹ֖א (c/3808; HC/Tn); מָצָֽאתִי (4672; HVqp1cs)."
+    },
+    {
+      "id": "orig.EZK.22.31",
+      "verseNumber": 31,
+      "text": "וָאֶשְׁפֹּ֤ךְ עֲלֵיהֶם֙ זַעְמִ֔י בְּאֵ֥שׁ עֶבְרָתִ֖י כִּלִּיתִ֑ים דַּרְכָּם֙ בְּרֹאשָׁ֣ם נָתַ֔תִּי נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה ׃ פ Lematy: וָאֶשְׁפֹּ֤ךְ (c/8210; HC/Vqw1cs); עֲלֵיהֶם֙ (5921 a; HR/Sp3mp); זַעְמִ֔י (2195; HNcmsc/Sp1cs); בְּאֵ֥שׁ (b/784; HR/Ncbsc); עֶבְרָתִ֖י (5678; HNcfsc/Sp1cs); כִּלִּיתִ֑ים (3615; HVpp1cs/Sp3mp); דַּרְכָּם֙ (1870; HNcbsc/Sp3mp); בְּרֹאשָׁ֣ם (b/7218 a; HR/Ncmsc/Sp3mp); נָתַ֔תִּי (5414; HVqp1cs); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהֹוִֽה (3069; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZK.22",
+      "title": "Warstwa Głębia",
+      "text": "- וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset pierwszy) oddano „I doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֣ה בֶן־אָדָ֔ם הֲתִשְׁפֹּ֥ט הֲתִשְׁפֹּ֖ט אֶת־עִ֣יר הַדָּמִ֑ים וְה֣וֹדַעְתָּ֔הּ אֵ֖ת כָּל־תּוֹעֲבוֹתֶֽיהָ ׃ (werset drugi) oddano „A ty, synu człowieczy, czy będziesz sądził, czy będziesz sądził miasto krwi? I daj mu poznać wszystkie jego obrzydliwości.” — karta decyzji YELLOW poniżej.\n- וְאָמַרְתָּ֗ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה עִ֣יר שֹׁפֶ֥כֶת דָּ֛ם בְּתוֹכָ֖הּ לָב֣וֹא עִתָּ֑הּ וְעָשְׂתָ֧ה גִלּוּלִ֛ים עָלֶ֖יהָ לְטָמְאָֽה ׃ (werset trzeci) oddano „I powiesz: Tak mówi Pan PAN: Miasto przelewające krew pośród siebie, aby przyszedł jego czas, i czyniące bożki przeciw sobie, aby się skalać.” — karta decyzji YELLOW poniżej.\n- בְּדָמֵ֨ךְ אֲשֶׁר־שָׁפַ֜כְתְּ אָשַׁ֗מְתְּ וּבְגִלּוּלַ֤יִךְ אֲשֶׁר־עָשִׂית֙ טָמֵ֔את וַתַּקְרִ֣יבִי יָמַ֔יִךְ וַתָּב֖וֹא עַד־שְׁנוֹתָ֑יִךְ עַל־כֵּ֗ן נְתַתִּ֤יךְ חֶרְפָּה֙ לַגּוֹיִ֔ם וְקַלָּסָ֖ה לְכָל־הָאֲרָצֽוֹת ׃ (werset czwarty) oddano „Przez twoją krew, którą przelałaś, zawiniłaś, i przez twoje bożki, które uczyniłaś, skalałaś się; i przybliżyłaś twoje dni, i przyszłaś do twoich lat; dlatego uczyniłem cię hańbą dla narodów i pośmiewiskiem dla wszystkich ziem.” — karta decyzji YELLOW poniżej.\n- הַקְּרֹב֛וֹת וְהָרְחֹק֥וֹת מִמֵּ֖ךְ יִתְקַלְּסוּ־בָ֑ךְ טְמֵאַ֣ת הַשֵּׁ֔ם רַבַּ֖ת הַמְּהוּמָֽה ׃ (werset piąty) oddano „Bliskie i dalekie od ciebie będą się z ciebie wyśmiewać, skalana imieniem, wielka zamieszaniem.” — karta decyzji YELLOW poniżej.\n- הִנֵּה֙ נְשִׂיאֵ֣י יִשְׂרָאֵ֔ל אִ֥ישׁ לִזְרֹע֖וֹ הָ֣יוּ בָ֑ךְ לְמַ֖עַן שְׁפָךְ־דָּֽם ׃ (werset szósty) oddano „Oto książęta Izraela, każdy według swojego ramienia, byli w tobie, aby przelewać krew.” — karta decyzji YELLOW poniżej.\n- אָ֤ב וָאֵם֙ הֵקַ֣לּוּ בָ֔ךְ לַגֵּ֛ר עָשׂ֥וּ בַעֹ֖שֶׁק בְּתוֹכֵ֑ךְ יָת֥וֹם וְאַלְמָנָ֖ה ה֥וֹנוּ בָֽךְ ׃ (werset siódmy) oddano „Ojca i matkę lekceważyli w tobie; cudzoziemcowi czynili ucisk pośród ciebie; sierotę i wdowę gnębili w tobie.” — karta decyzji YELLOW poniżej.\n- קָדָשַׁ֖י בָּזִ֑ית וְאֶת־שַׁבְּתֹתַ֖י חִלָּֽלְתְּ ׃ (werset ósmy) oddano „Moje świętości wzgardziłaś i moje szabaty zbezcześciłaś.” — karta decyzji YELLOW poniżej.\n- אַנְשֵׁ֥י רָכִ֛יל הָ֥יוּ בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם וְאֶל־הֶֽהָרִים֙ אָ֣כְלוּ בָ֔ךְ זִמָּ֖ה עָשׂ֥וּ בְתוֹכֵֽךְ ׃ (werset dziewiąty) oddano „Ludzie oszczerstwa byli w tobie, aby przelewać krew, i na górach jedli w tobie; rozpustę czynili pośród ciebie.” — karta decyzji YELLOW poniżej.\n- עֶרְוַת־אָ֖ב גִּלָּה־בָ֑ךְ טְמֵאַ֥ת הַנִּדָּ֖ה עִנּוּ־בָֽךְ ׃ (werset dziesiąty) oddano „Nagość ojca odkryto w tobie; skalaną nieczystością poniżali w tobie.” — karta decyzji YELLOW poniżej.\n- וְאִ֣ישׁ ׀ אֶת־אֵ֣שֶׁת רֵעֵ֗הוּ עָשָׂה֙ תּֽוֹעֵבָ֔ה וְאִ֥ישׁ אֶת־כַּלָּת֖וֹ טִמֵּ֣א בְזִמָּ֑ה וְאִ֛ישׁ אֶת־אֲחֹת֥וֹ בַת־אָבִ֖יו עִנָּה־בָֽךְ ׃ (werset jedenasty) oddano „I człowiek z żoną swojego bliźniego czynił obrzydliwość, i człowiek swoją synową skalał rozpustą, i człowiek swoją siostrę, córkę swojego ojca, poniżał w tobie.” — karta decyzji YELLOW poniżej.\n- שֹׁ֥חַד לָֽקְחוּ־בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם נֶ֧שֶׁךְ וְתַרְבִּ֣ית לָקַ֗חַתְּ וַתְּבַצְּעִ֤י רֵעַ֨יִךְ֙ בַּעֹ֔שֶׁק וְאֹתִ֣י שָׁכַ֔חַתְּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ (werset dwunasty) oddano „Łapówkę brali w tobie, aby przelewać krew; lichwę i odsetki brałaś, i wyzyskiwałaś twoich bliźnich uciskiem, a Mnie zapomniałaś — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- וְהִנֵּה֙ הִכֵּ֣יתִי כַפִּ֔י אֶל־בִּצְעֵ֖ךְ אֲשֶׁ֣ר עָשִׂ֑ית וְעַ֨ל־דָּמֵ֔ךְ אֲשֶׁ֥ר הָי֖וּ בְּתוֹכֵֽךְ ׃ (werset trzynasty) oddano „A oto uderzyłem moją dłonią w twój niegodziwy zysk, który uczyniłaś, i w twoją krew, która była pośród ciebie.” — karta decyzji YELLOW poniżej.\n- הֲיַעֲמֹ֤ד לִבֵּךְ֙ אִם־תֶּחֱזַ֣קְנָה יָדַ֔יִךְ לַיָּמִ֕ים אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֣ה אוֹתָ֑ךְ אֲנִ֥י יְהוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי ׃ (werset czternasty) oddano „Czy wytrzyma twoje serce, czy będą mocne twoje ręce w dniach, w których Ja czynię z tobą? Ja, PAN, powiedziałem i uczynię.” — karta decyzji YELLOW poniżej.\n- וַהֲפִיצוֹתִ֤י אוֹתָךְ֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֖יךְ בָּאֲרָצ֑וֹת וַהֲתִמֹּתִ֥י טֻמְאָתֵ֖ךְ מִמֵּֽךְ ׃ (werset piętnasty) oddano „I rozproszę cię wśród narodów, i rozrzucę cię po ziemiach, i usunę twoją nieczystość z ciebie.” — karta decyzji YELLOW poniżej.\n- וְנִחַ֥לְתְּ בָּ֖ךְ לְעֵינֵ֣י גוֹיִ֑ם וְיָדַ֖עַתְּ כִּֽי־אֲנִ֥י יְהוָֽה ׃ פ (werset szesnasty) oddano „I będziesz zbezczeszczona w sobie przed oczami narodów, i poznasz, że Ja jestem PAN.” — karta decyzji YELLOW poniżej.\n- וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset siedemnasty) oddano „I doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- בֶּן־אָדָ֕ם הָיוּ־לִ֥י בֵֽית־יִשְׂרָאֵ֖ל [ketiw: לסוג] לְסִ֑יג כֻּלָּ֡ם נְ֠חֹשֶׁת וּבְדִ֨יל וּבַרְזֶ֤ל וְעוֹפֶ֨רֶת֙ בְּת֣וֹךְ כּ֔וּר סִגִ֥ים כֶּ֖סֶף הָיֽוּ ׃ ס (werset osiemnasty) oddano „Synu człowieczy, dom Izraela stał się dla Mnie żużlem; wszyscy oni miedzią i cyną, i żelazem, i ołowiem pośród pieca; żużlem srebra się stali.” — karta decyzji YELLOW poniżej.\n- לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֛עַן הֱי֥וֹת כֻּלְּכֶ֖ם לְסִגִ֑ים לָכֵן֙ הִנְנִ֣י קֹבֵ֣ץ אֶתְכֶ֔ם אֶל־תּ֖וֹךְ יְרוּשָׁלִָֽם ׃ (werset dziewiętnasty) oddano „Dlatego tak mówi Pan PAN: Ponieważ wszyscy staliście się żużlem, dlatego oto Ja zgromadzę was do środka Jerozolimy.” — karta decyzji YELLOW poniżej.\n- קְבֻ֣צַת כֶּ֡סֶף וּ֠נְחֹשֶׁת וּבַרְזֶ֨ל וְעוֹפֶ֤רֶת וּבְדִיל֙ אֶל־תּ֣וֹךְ כּ֔וּר לָפַֽחַת־עָלָ֥יו אֵ֖שׁ לְהַנְתִּ֑יךְ כֵּ֤ן אֶקְבֹּץ֙ בְּאַפִּ֣י וּבַחֲמָתִ֔י וְהִנַּחְתִּ֥י וְהִתַּכְתִּ֖י אֶתְכֶֽם ׃ (werset dwudziesty) oddano „Jak zgromadzenie srebra i miedzi, i żelaza, i ołowiu, i cyny do środka pieca, aby dmuchać na niego ogniem, aby stopić, tak zgromadzę w moim gniewie i w mojej zapalczywości, i położę, i stopię was.” — karta decyzji YELLOW poniżej.\n- וְכִנַּסְתִּ֣י אֶתְכֶ֔ם וְנָפַחְתִּ֥י עֲלֵיכֶ֖ם בְּאֵ֣שׁ עֶבְרָתִ֑י וְנִתַּכְתֶּ֖ם בְּתוֹכָֽהּ ׃ (werset dwudziesty pierwszy) oddano „I zbiorę was, i dmuchnę na was w ogniu mojej zapalczywości, i zostaniecie stopieni pośród niego.” — karta decyzji YELLOW poniżej.\n- כְּהִתּ֥וּךְ כֶּ֨סֶף֙ בְּת֣וֹךְ כּ֔וּר כֵּ֖ן תֻּתְּכ֣וּ בְתוֹכָ֑הּ וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהוָ֔ה שָׁפַ֥כְתִּי חֲמָתִ֖י עֲלֵיכֶֽם ׃ פ (werset dwudziesty drugi) oddano „Jak topi się srebro pośród pieca, tak zostaniecie stopieni pośród niego; i poznacie, że Ja, PAN, wylałem moją zapalczywość na was.” — karta decyzji YELLOW poniżej.\n- וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset dwudziesty trzeci) oddano „I doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- בֶּן־אָדָ֕ם אֱמָר־לָ֕הּ אַ֣תְּ אֶ֔רֶץ לֹ֥א מְטֹהָרָ֖ה הִ֑יא לֹ֥א גֻשְׁמָ֖הּ בְּי֥וֹם זָֽעַם ׃ (werset dwudziesty czwarty) oddano „Synu człowieczy, powiedz jej: Ty jesteś ziemią nieoczyszczoną, ona, nie została zroszona deszczem w dniu gniewu.” — karta decyzji YELLOW poniżej.\n- קֶ֤שֶׁר נְבִיאֶ֨יהָ֙ בְּתוֹכָ֔הּ כַּאֲרִ֥י שׁוֹאֵ֖ג טֹ֣רֵֽף טָ֑רֶף נֶ֣פֶשׁ אָכָ֗לוּ חֹ֤סֶן וִיקָר֙ יִקָּ֔חוּ אַלְמְנוֹתֶ֖יהָ הִרְבּ֥וּ בְתוֹכָֽהּ ׃ (werset dwudziesty piąty) oddano „Spisek jej proroków pośród niej, jak lew ryczący, rozszarpujący zdobycz; duszę pożarli, skarb i cenne rzeczy brali, jej wdowy pomnożyli pośród niej.” — karta decyzji YELLOW poniżej.\n- כֹּהֲנֶ֜יהָ חָמְס֣וּ תוֹרָתִי֮ וַיְחַלְּל֣וּ קָדָשַׁי֒ בֵּֽין־קֹ֤דֶשׁ לְחֹל֙ לֹ֣א הִבְדִּ֔ילוּ וּבֵין־הַטָּמֵ֥א לְטָה֖וֹר לֹ֣א הוֹדִ֑יעוּ וּמִשַׁבְּתוֹתַי֙ הֶעְלִ֣ימוּ עֵֽינֵיהֶ֔ם וָאֵחַ֖ל בְּתוֹכָֽם ׃ (werset dwudziesty szósty) oddano „Jej kapłani gwałcą moje Prawo i bezczeszczą moje świętości; między świętym a pospolitym nie rozróżniają, i między nieczystym a czystym nie dają poznać, i od moich szabatów odwracają swoje oczy, i jestem bezczeszczony pośród nich.” — karta decyzji YELLOW poniżej.\n- שָׂרֶ֣יהָ בְקִרְבָּ֔הּ כִּזְאֵבִ֖ים טֹ֣רְפֵי טָ֑רֶף לִשְׁפָּךְ־דָּם֙ לְאַבֵּ֣ד נְפָשׁ֔וֹת לְמַ֖עַן בְּצֹ֥עַ בָּֽצַע ׃ (werset dwudziesty siódmy) oddano „Jej książęta pośród niej jak wilki rozszarpujące zdobycz, aby przelewać krew, aby gubić dusze, aby zyskiwać niegodziwy zysk.” — karta decyzji YELLOW poniżej.\n- וּנְבִיאֶ֗יהָ טָח֤וּ לָהֶם֙ תָּפֵ֔ל חֹזִ֣ים שָׁ֔וְא וְקֹסְמִ֥ים לָהֶ֖ם כָּזָ֑ב אֹמְרִ֗ים כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וַֽיהוָ֖ה לֹ֥א דִבֵּֽר ׃ (werset dwudziesty ósmy) oddano „A jej prorocy bielą dla nich tynkiem, widząc marność i wróżąc im kłamstwo, mówiąc: Tak mówi Pan PAN, a PAN nie powiedział.” — karta decyzji YELLOW poniżej.\n- עַ֤ם הָאָ֨רֶץ֙ עָ֣שְׁקוּ עֹ֔שֶׁק וְגָזְל֖וּ גָּזֵ֑ל וְעָנִ֤י וְאֶבְיוֹן֙ הוֹנ֔וּ וְאֶת־הַגֵּ֥ר עָשְׁק֖וּ בְּלֹ֥א מִשְׁפָּֽט ׃ (werset dwudziesty dziewiąty) oddano „Lud ziemi uciska uciskiem i grabi grabieżą, i ubogiego i potrzebującego gnębi, i cudzoziemca uciska bez sądu.” — karta decyzji YELLOW poniżej.\n- וָאֲבַקֵּ֣שׁ מֵהֶ֡ם אִ֣ישׁ גֹּֽדֵר־גָּדֵר֩ וְעֹמֵ֨ד בַּפֶּ֧רֶץ לְפָנַ֛י בְּעַ֥ד הָאָ֖רֶץ לְבִלְתִּ֣י שַׁחֲתָ֑הּ וְלֹ֖א מָצָֽאתִי ׃ (werset trzydziesty) oddano „I szukałem spośród nich człowieka budującego mur i stojącego w wyłomie przede Mną za ziemią, aby jej nie zniszczyć, lecz nie znalazłem.” — karta decyzji YELLOW poniżej.\n- וָאֶשְׁפֹּ֤ךְ עֲלֵיהֶם֙ זַעְמִ֔י בְּאֵ֥שׁ עֶבְרָתִ֖י כִּלִּיתִ֑ים דַּרְכָּם֙ בְּרֹאשָׁ֣ם נָתַ֔תִּי נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה ׃ פ (werset trzydziesty pierwszy) oddano „I wylałem na nich mój gniew, w ogniu mojej zapalczywości wyniszczyłem ich; ich drogę na ich głowę położyłem — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje siedem razy, a forma יְהוִה (lemat Strong 3069) po אֲדֹנָי pięć razy — oddano je jako PAN, a אֲדֹנָי יְהוִה jako „Pan PAN”; חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Miejsca ketiw/qere: werset osiemnasty (ketiw לסוג, qere לְסִ֑יג) — Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — czy będziesz sądził dwukrotnie; miasto krwi (werset drugi)\nPropozycja: „czy będziesz sądził, czy będziesz sądził miasto krwi? I daj mu poznać wszystkie jego obrzydliwości” (rekomenduję). Alternatywa: „czy osądzisz miasto krwi?”. Uzasadnienie: הֲתִשְׁפֹּט הֲתִשְׁפֹּט אֶת־עִיר הַדָּמִים וְהוֹדַעְתָּהּ אֵת כָּל־תּוֹעֲבוֹתֶיהָ — podwójne pytanie zachowane. Status: YELLOW.\n\n### YELLOW 2 — miasto przelewające krew; bożki przeciw sobie (werset trzeci)\nPropozycja: „Miasto przelewające krew pośród siebie, aby przyszedł jego czas, i czyniące bożki przeciw sobie, aby się skalać” (rekomenduję). Alternatywa: „czyniące bożki na sobie”. Uzasadnienie: עִיר שֹׁפֶכֶת דָּם בְּתוֹכָהּ לָבוֹא עִתָּהּ וְעָשְׂתָה גִלּוּלִים עָלֶיהָ לְטָמְאָה — cel „aby się skalać” zachowany. Status: YELLOW.\n\n### YELLOW 3 — zawiniłaś i skalałaś się; przybliżyłaś dni; hańba i pośmiewisko (werset czwarty)\nPropozycja: „Przez twoją krew, którą przelałaś, zawiniłaś, i przez twoje bożki, które uczyniłaś, skalałaś się; i przybliżyłaś twoje dni, i przyszłaś do twoich lat” (rekomenduję). Alternatywa: „stałaś się winna” oraz „doszłaś do swoich lat”. Uzasadnienie: בְּדָמֵךְ אֲשֶׁר־שָׁפַכְתְּ אָשַׁמְתְּ וּבְגִלּוּלַיִךְ אֲשֶׁר־עָשִׂית טָמֵאת וַתַּקְרִיבִי יָמַיִךְ וַתָּבוֹא עַד־שְׁנוֹתָיִךְ — druga osoba żeńska zgodna z adresatką. Status: YELLOW.\n\n### YELLOW 4 — skalana imieniem; każdy według ramienia (wersety piąty i szósty)\nPropozycja: „Bliskie i dalekie od ciebie będą się z ciebie wyśmiewać, skalana imieniem, wielka zamieszaniem” oraz „książęta Izraela, każdy według swojego ramienia, byli w tobie, aby przelewać krew” (rekomenduję). Alternatywa: „o nieczystym imieniu” oraz „każdy według swojej siły”. Uzasadnienie: טְמֵאַת הַשֵּׁם רַבַּת הַמְּהוּמָה oraz נְשִׂיאֵי יִשְׂרָאֵל אִישׁ לִזְרֹעוֹ הָיוּ בָךְ לְמַעַן שְׁפָךְ־דָּם — refren przelewania krwi zachowany. Status: YELLOW.\n\n### YELLOW 5 — ojciec i matka; cudzoziemiec, sierota i wdowa; świętości i szabaty (wersety siódmy i ósmy)\nPropozycja: „Ojca i matkę lekceważyli w tobie; cudzoziemcowi czynili ucisk pośród ciebie; sierotę i wdowę gnębili w tobie” oraz „Moje świętości wzgardziłaś i moje szabaty zbezcześciłaś” (rekomenduję). Alternatywa: „pogardzali ojcem i matką” oraz „moje rzeczy święte”. Uzasadnienie: אָב וָאֵם הֵקַלּוּ בָךְ לַגֵּר עָשׂוּ בְעֹשֶׁק בְּתוֹכֵךְ יָתוֹם וְאַלְמָנָה הוֹנוּ בָךְ oraz קָדָשַׁי בָּזִית וְאֶת־שַׁבְּתֹתַי חִלָּלְתְּ — lista zachowana w kolejności tekstu. Status: YELLOW.\n\n### YELLOW 6 — ludzie oszczerstwa; jedli na górach; nagość ojca (wersety dziewiąty i dziesiąty)\nPropozycja: „Ludzie oszczerstwa byli w tobie, aby przelewać krew, i na górach jedli w tobie; rozpustę czynili pośród ciebie” oraz „Nagość ojca odkryto w tobie; skalaną nieczystością poniżali w tobie” (rekomenduję). Alternatywa: „oszczercy” oraz „nieczystą miesiączkującą poniżali”. Uzasadnienie: אַנְשֵׁי רָכִיל הָיוּ בָךְ לְמַעַן שְׁפָךְ־דָּם וְאֶל־הֶהָרִים אָכְלוּ בָךְ זִמָּה עָשׂוּ בְתוֹכֵךְ oraz עֶרְוַת־אָב גִּלָּה־בָךְ טְמֵאַת הַנִּדָּה עִנּוּ־בָךְ — niczego nie dopisano do czynności na górach. Status: YELLOW.\n\n### YELLOW 7 — żona bliźniego, synowa, siostra (werset jedenasty)\nPropozycja: „człowiek z żoną swojego bliźniego czynił obrzydliwość, i człowiek swoją synową skalał rozpustą, i człowiek swoją siostrę, córkę swojego ojca, poniżał w tobie” (rekomenduję). Alternatywa: „człowiek żonę bliźniego” bez „z”. Uzasadnienie: וְאִישׁ אֶת־אֵשֶׁת רֵעֵהוּ עָשָׂה תּוֹעֵבָה וְאִישׁ אֶת־כַּלָּתוֹ טִמֵּא בְזִמָּה וְאִישׁ אֶת־אֲחֹתוֹ בַת־אָבִיו עִנָּה־בָךְ — potrójne וְאִישׁ zachowane. Status: YELLOW.\n\n### YELLOW 8 — łapówka; lichwa i odsetki; Mnie zapomniałaś (werset dwunasty)\nPropozycja: „Łapówkę brali w tobie, aby przelewać krew; lichwę i odsetki brałaś, i wyzyskiwałaś twoich bliźnich uciskiem, a Mnie zapomniałaś” (rekomenduję). Alternatywa: „dar brali” oraz „procent i przyrost”. Uzasadnienie: שֹׁחַד לָקְחוּ־בָךְ לְמַעַן שְׁפָךְ־דָּם נֶשֶׁךְ וְתַרְבִּית לָקַחַתְּ וַתְּבַצְּעִי רֵעַיִךְ בַּעֹשֶׁק וְאֹתִי שָׁכַחַתְּ — zmiana podmiotu z „brali” na „brałaś” zachowana. Status: YELLOW.\n\n### YELLOW 9 — uderzyłem dłonią; czy wytrzyma serce; powiedziałem i uczynię (wersety trzynasty i czternasty)\nPropozycja: „uderzyłem moją dłonią w twój niegodziwy zysk, który uczyniłaś, i w twoją krew” oraz „Czy wytrzyma twoje serce, czy będą mocne twoje ręce w dniach, w których Ja czynię z tobą? Ja, PAN, powiedziałem i uczynię” (rekomenduję). Alternatywa: „uderzyłem dłonią o dłoń z powodu twojego zysku”. Uzasadnienie: הִכֵּיתִי כַפִּי אֶל־בִּצְעֵךְ אֲשֶׁר עָשִׂית וְעַל־דָּמֵךְ oraz הֲיַעֲמֹד לִבֵּךְ אִם־תֶּחֱזַקְנָה יָדַיִךְ לַיָּמִים אֲשֶׁר אֲנִי עֹשֶׂה אוֹתָךְ אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי — pytania zachowane. Status: YELLOW.\n\n### YELLOW 10 — rozproszę i rozrzucę; usunę nieczystość; zbezczeszczona w sobie (wersety piętnasty i szesnasty)\nPropozycja: „rozproszę cię wśród narodów, i rozrzucę cię po ziemiach, i usunę twoją nieczystość z ciebie” oraz „będziesz zbezczeszczona w sobie przed oczami narodów, i poznasz, że Ja jestem PAN” (rekomenduję). Alternatywa: „dokończę twoją nieczystość” oraz „zostaniesz zbezczeszczona przez siebie”. Uzasadnienie: וַהֲפִיצוֹתִי אוֹתָךְ בַּגּוֹיִם וְזֵרִיתִיךְ בָּאֲרָצוֹת וַהֲתִמֹּתִי טֻמְאָתֵךְ מִמֵּךְ oraz וְנִחַלְתְּ בָּךְ לְעֵינֵי גוֹיִם וְיָדַעַתְּ כִּי־אֲנִי יְהוָה — refren poznania zachowany. Status: YELLOW.\n\n### YELLOW 11 — ketiw/qere żużla; miedź, cyna, żelazo, ołów (werset osiemnasty)\nPropozycja: „dom Izraela stał się dla Mnie żużlem; wszyscy oni miedzią i cyną, i żelazem, i ołowiem pośród pieca; żużlem srebra się stali” (rekomenduję). Alternatywa: za ketiw לסוג: „stał się dla Mnie odsunięciem”. Uzasadnienie: ketiw לסוג, qere לְסִיג — Przekład za qere; נְחֹשֶׁת וּבְדִיל וּבַרְזֶל וְעוֹפֶרֶת בְּתוֹךְ כּוּר סִגִים כֶּסֶף הָיוּ — kolejność metali jak w tekście. Status: YELLOW.\n\n### YELLOW 12 — zgromadzę do środka Jerozolimy; dmuchać ogniem; położę i stopię (wersety dziewiętnasty i dwudziesty)\nPropozycja: „oto Ja zgromadzę was do środka Jerozolimy” oraz „aby dmuchać na niego ogniem, aby stopić, tak zgromadzę w moim gniewie i w mojej zapalczywości, i położę, i stopię was” (rekomenduję). Alternatywa: „zgromadzę was w Jerozolimie” oraz „i zostawię was, i stopię”. Uzasadnienie: הִנְנִי קֹבֵץ אֶתְכֶם אֶל־תּוֹךְ יְרוּשָׁלִָם oraz לָפַחַת־עָלָיו אֵשׁ לְהַנְתִּיךְ כֵּן אֶקְבֹּץ בְּאַפִּי וּבַחֲמָתִי וְהִנַּחְתִּי וְהִתַּכְתִּי אֶתְכֶם — „do środka” zachowane. Status: YELLOW.\n\n### YELLOW 13 — dmuchnę w ogniu zapalczywości; stopieni pośród niego; wylałem zapalczywość (wersety dwudziesty pierwszy i dwudziesty drugi)\nPropozycja: „dmuchnę na was w ogniu mojej zapalczywości, i zostaniecie stopieni pośród niego” oraz „poznacie, że Ja, PAN, wylałem moją zapalczywość na was” (rekomenduję). Alternatywa: „pośród niej” (miasta). Uzasadnienie: וְנָפַחְתִּי עֲלֵיכֶם בְּאֵשׁ עֶבְרָתִי וְנִתַּכְתֶּם בְּתוֹכָהּ oraz כְּהִתּוּךְ כֶּסֶף בְּתוֹךְ כּוּר כֵּן תֻּתְּכוּ בְתוֹכָהּ וִידַעְתֶּם כִּי־אֲנִי יְהוָה שָׁפַכְתִּי חֲמָתִי עֲלֵיכֶם — zaimek żeński בְּתוֹכָהּ oddano „pośród niego” (pieca/miasta), do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 14 — ziemia nieoczyszczona; nie zroszona deszczem (werset dwudziesty czwarty)\nPropozycja: „Ty jesteś ziemią nieoczyszczoną, ona, nie została zroszona deszczem w dniu gniewu” (rekomenduję). Alternatywa: „nie oczyszczono jej ani nie spadł na nią deszcz”. Uzasadnienie: אַתְּ אֶרֶץ לֹא מְטֹהָרָה הִיא לֹא גֻשְׁמָהּ בְּיוֹם זָעַם — obie negacje i zaimek הִיא zachowane. Status: YELLOW.\n\n### YELLOW 15 — spisek proroków; lew; dusza, skarb i wdowy (werset dwudziesty piąty)\nPropozycja: „Spisek jej proroków pośród niej, jak lew ryczący, rozszarpujący zdobycz; duszę pożarli, skarb i cenne rzeczy brali, jej wdowy pomnożyli pośród niej” (rekomenduję). Alternatywa: „dusze pożarli” oraz „majątek i kosztowności”. Uzasadnienie: קֶשֶׁר נְבִיאֶיהָ בְּתוֹכָהּ כַּאֲרִי שׁוֹאֵג טֹרֵף טָרֶף נֶפֶשׁ אָכָלוּ חֹסֶן וִיקָר יִקָּחוּ אַלְמְנוֹתֶיהָ הִרְבּוּ בְתוֹכָהּ — liczbę pojedynczą נֶפֶשׁ zachowano. Status: YELLOW.\n\n### YELLOW 16 — kapłani i Prawo; święte a pospolite; odwracają oczy od szabatów (werset dwudziesty szósty)\nPropozycja: „Jej kapłani gwałcą moje Prawo i bezczeszczą moje świętości; między świętym a pospolitym nie rozróżniają, i między nieczystym a czystym nie dają poznać, i od moich szabatów odwracają swoje oczy, i jestem bezczeszczony pośród nich” (rekomenduję). Alternatywa: „czynią gwałt mojemu Prawu” oraz „ukrywają oczy przed moimi szabatami”. Uzasadnienie: כֹּהֲנֶיהָ חָמְסוּ תוֹרָתִי וַיְחַלְּלוּ קָדָשָׁי בֵּין־קֹדֶשׁ לְחֹל לֹא הִבְדִּילוּ וּבֵין־הַטָּמֵא לְטָהוֹר לֹא הוֹדִיעוּ וּמִשַּׁבְּתוֹתַי הֶעְלִימוּ עֵינֵיהֶם וָאֵחַל בְּתוֹכָם — negacje zachowane, תוֹרָה jako „Prawo”. Status: YELLOW.\n\n### YELLOW 17 — książęta jak wilki; gubić dusze; niegodziwy zysk (werset dwudziesty siódmy)\nPropozycja: „Jej książęta pośród niej jak wilki rozszarpujące zdobycz, aby przelewać krew, aby gubić dusze, aby zyskiwać niegodziwy zysk” (rekomenduję). Alternatywa: „aby niszczyć życie”. Uzasadnienie: שָׂרֶיהָ בְקִרְבָּהּ כִּזְאֵבִים טֹרְפֵי טָרֶף לִשְׁפָךְ־דָּם לְאַבֵּד נְפָשׁוֹת לְמַעַן בְּצֹעַ בָּצַע — potrójne „aby” zachowane. Status: YELLOW.\n\n### YELLOW 18 — bielą tynkiem; marność i kłamstwo; PAN nie powiedział (werset dwudziesty ósmy)\nPropozycja: „jej prorocy bielą dla nich tynkiem, widząc marność i wróżąc im kłamstwo, mówiąc: Tak mówi Pan PAN, a PAN nie powiedział” (rekomenduję). Alternatywa: „tynkują dla nich wapnem”. Uzasadnienie: וּנְבִיאֶיהָ טָחוּ לָהֶם תָּפֵל חֹזִים שָׁוְא וְקֹסְמִים לָהֶם כָּזָב אֹמְרִים כֹּה אָמַר אֲדֹנָי יְהוִה וַיהוָה לֹא דִבֵּר — negacja zachowana; tu אֲדֹנָי יְהוִה i osobno יְהוָה. Status: YELLOW.\n\n### YELLOW 19 — lud ziemi; ucisk i grabież; bez sądu (werset dwudziesty dziewiąty)\nPropozycja: „Lud ziemi uciska uciskiem i grabi grabieżą, i ubogiego i potrzebującego gnębi, i cudzoziemca uciska bez sądu” (rekomenduję). Alternatywa: „bez prawa”. Uzasadnienie: עַם הָאָרֶץ עָשְׁקוּ עֹשֶׁק וְגָזְלוּ גָּזֵל וְעָנִי וְאֶבְיוֹן הוֹנוּ וְאֶת־הַגֵּר עָשְׁקוּ בְּלֹא מִשְׁפָּט — powtórzenia rdzeni zachowane. Status: YELLOW.\n\n### YELLOW 20 — człowiek budujący mur; wyłom; nie znalazłem (werset trzydziesty)\nPropozycja: „szukałem spośród nich człowieka budującego mur i stojącego w wyłomie przede Mną za ziemią, aby jej nie zniszczyć, lecz nie znalazłem” (rekomenduję). Alternatywa: „człowieka, który odbuduje mur” oraz „wstawiającego się za ziemią”. Uzasadnienie: וָאֲבַקֵּשׁ מֵהֶם אִישׁ גֹּדֵר גָּדֵר וְעֹמֵד בַּפֶּרֶץ לְפָנַי בְּעַד הָאָרֶץ לְבִלְתִּי שַׁחֲתָהּ וְלֹא מָצָאתִי — negacje zachowane, niczego nie dopisano o tożsamości człowieka. Status: YELLOW.\n\n### YELLOW 21 — wylałem gniew; wyniszczyłem; droga na głowę (werset trzydziesty pierwszy)\nPropozycja: „wylałem na nich mój gniew, w ogniu mojej zapalczywości wyniszczyłem ich; ich drogę na ich głowę położyłem — wyrocznia Pana PANA” (rekomenduję). Alternatywa: „drogę ich oddałem na ich głowę”. Uzasadnienie: וָאֶשְׁפֹּךְ עֲלֵיהֶם זַעְמִי בְּאֵשׁ עֶבְרָתִי כִּלִּיתִים דַּרְכָּם בְּרֹאשָׁם נָתַתִּי נְאֻם אֲדֹנָי יְהֹוִה — forma יְהֹוִה nadal אֲדֹנָי יְהֹוִה, oddano „Pan PAN”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZK.22",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nNajcięższe zdanie tego rozdziału nie mówi o ogniu, lecz o pustym miejscu: „szukałem spośród nich człowieka budującego mur i stojącego w wyłomie przede Mną za ziemią… lecz nie znalazłem”. Wśród książąt, kapłanów, proroków i ludu ziemi zabrakło jednego człowieka w wyłomie.\n\nPytania: Czy stoję dziś w jakimś wyłomie za innych, czy tylko bielę tynkiem to, co PAN nazywa marnością? Czy moja ręka wzmacnia ubogiego i potrzebującego, cudzoziemca, sierotę i wdowę, czy ich gnębi?\n\nGest na dziś: stań dziś konkretnie za jedną osobą, która nie ma się czym bronić — słowem, czasem albo pomocą — bez rozgłosu.\n\nModlitwa: PANIE, oczyść mnie jak srebro w piecu, usuń moją nieczystość i postaw mnie w wyłomie za ziemią, abym poznał, że Ty jesteś PAN. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
