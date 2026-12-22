@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NAH",
+  "slug": "nahuma",
+  "bookName": "Księga Nahuma",
+  "shortRef": "Na 3",
+  "chapter": 3,
+  "chapterTitle": "Księga Nahuma — Rozdział 3",
+  "expectedVerseCount": 19,
+  "edition": "bcc-pl",
+  "revision": "0.76.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-NAH1-HAG1"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/nahuma/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Biada miastu krwi; głos bicza i jeźdźca",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Oto Ja przeciw tobie; Niniwa bez pocieszycieli",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "No-Amon; także ty",
+      "startVerse": 8,
+      "endVerse": 11
+    },
+    {
+      "title": "Warownie jak figi; ogień i miecz",
+      "startVerse": 12,
+      "endVerse": 15
+    },
+    {
+      "title": "Kupcy i szarańcza; rana nieuleczalna",
+      "startVerse": 16,
+      "endVerse": 19
+    }
+  ],
+  "verses": [
+    {
+      "id": "NAH.3.1",
+      "number": 1,
+      "text": "Biada miastu krwi! Całe jest kłamstwem, napełnione grabieżą; zdobycz nie ustaje.",
+      "sourceRefs": [
+        "orig.NAH.3.1"
+      ]
+    },
+    {
+      "id": "NAH.3.2",
+      "number": 2,
+      "text": "Głos bicza i głos turkotu koła, i koń cwałujący, i rydwan podskakujący.",
+      "sourceRefs": [
+        "orig.NAH.3.2"
+      ]
+    },
+    {
+      "id": "NAH.3.3",
+      "number": 3,
+      "text": "Jeździec podnosi się, i płomień miecza, i błysk włóczni, i mnóstwo zabitych, i stos trupów, i nie ma końca ciał; i potknęli się o swoje ciała.",
+      "sourceRefs": [
+        "orig.NAH.3.3"
+      ]
+    },
+    {
+      "id": "NAH.3.4",
+      "number": 4,
+      "text": "Z powodu mnóstwa nierządów nierządnicy, pięknej wdziękiem, władczyni czarów, która sprzedaje narody swoimi nierządami i rodziny swoimi czarami.",
+      "sourceRefs": [
+        "orig.NAH.3.4"
+      ]
+    },
+    {
+      "id": "NAH.3.5",
+      "number": 5,
+      "text": "Oto Ja przeciw tobie, wyrocznia PANA Zastępów, i odkryję twoje poły na twoją twarz, i pokażę narodom twoją nagość, a królestwom twoją hańbę.",
+      "sourceRefs": [
+        "orig.NAH.3.5"
+      ]
+    },
+    {
+      "id": "NAH.3.6",
+      "number": 6,
+      "text": "I rzucę na ciebie ohydy, i znieważę cię, i uczynię cię jak widowisko.",
+      "sourceRefs": [
+        "orig.NAH.3.6"
+      ]
+    },
+    {
+      "id": "NAH.3.7",
+      "number": 7,
+      "text": "I będzie tak: każdy, kto cię zobaczy, ucieknie od ciebie i powie: „Zniszczona jest Niniwa; kto będzie jej współczuł? Skąd będę szukał pocieszycieli dla ciebie?”",
+      "sourceRefs": [
+        "orig.NAH.3.7"
+      ]
+    },
+    {
+      "id": "NAH.3.8",
+      "number": 8,
+      "text": "Czy jesteś lepsza od No-Amon, która siedzi nad rzekami, wody wokół niej, której wałem jest morze, z morza jej mur?",
+      "sourceRefs": [
+        "orig.NAH.3.8"
+      ]
+    },
+    {
+      "id": "NAH.3.9",
+      "number": 9,
+      "text": "Kusz była jej siłą i Egipt, i nie ma końca; Put i Libijczycy byli twoją pomocą.",
+      "sourceRefs": [
+        "orig.NAH.3.9"
+      ]
+    },
+    {
+      "id": "NAH.3.10",
+      "number": 10,
+      "text": "Także ona poszła na wygnanie, w niewolę; także jej dzieci będą roztrzaskane u początku każdej ulicy; i o jej dostojników rzucali los, a wszyscy jej wielcy zostali związani kajdanami.",
+      "sourceRefs": [
+        "orig.NAH.3.10"
+      ]
+    },
+    {
+      "id": "NAH.3.11",
+      "number": 11,
+      "text": "Także ty się upijesz, będziesz ukryta; także ty będziesz szukała warowni przed wrogiem.",
+      "sourceRefs": [
+        "orig.NAH.3.11"
+      ]
+    },
+    {
+      "id": "NAH.3.12",
+      "number": 12,
+      "text": "Wszystkie twoje warownie są jak figowce z pierwszymi owocami: jeśli zostaną potrząśnięte, spadną do ust jedzącego.",
+      "sourceRefs": [
+        "orig.NAH.3.12"
+      ]
+    },
+    {
+      "id": "NAH.3.13",
+      "number": 13,
+      "text": "Oto twój lud jest kobietami pośród ciebie; twoim wrogom szeroko otworzyły się bramy twojej ziemi; ogień pożarł twoje zasuwy.",
+      "sourceRefs": [
+        "orig.NAH.3.13"
+      ]
+    },
+    {
+      "id": "NAH.3.14",
+      "number": 14,
+      "text": "Naczep sobie wody na oblężenie, wzmocnij swoje warownie; wejdź w błoto i depcz glinę, trzymaj mocno formę do cegieł.",
+      "sourceRefs": [
+        "orig.NAH.3.14"
+      ]
+    },
+    {
+      "id": "NAH.3.15",
+      "number": 15,
+      "text": "Tam pożre cię ogień, wytępi cię miecz, pożre cię jak młoda szarańcza; pomnóż się jak młoda szarańcza, pomnóż się jak szarańcza.",
+      "sourceRefs": [
+        "orig.NAH.3.15"
+      ]
+    },
+    {
+      "id": "NAH.3.16",
+      "number": 16,
+      "text": "Pomnożyłaś swoich kupców bardziej niż gwiazdy nieba; młoda szarańcza rozprzestrzeniła się i odleciała.",
+      "sourceRefs": [
+        "orig.NAH.3.16"
+      ]
+    },
+    {
+      "id": "NAH.3.17",
+      "number": 17,
+      "text": "Twoi dostojnicy są jak szarańcza, a twoi dowódcy jak rój szarańczy, którzy obozują przy płotach w dniu zimna; słońce wschodzi i ulatuje, i nie wiadomo, gdzie jest jej miejsce.",
+      "sourceRefs": [
+        "orig.NAH.3.17"
+      ]
+    },
+    {
+      "id": "NAH.3.18",
+      "number": 18,
+      "text": "Zasypiają twoi pasterze, królu Asyrii; spoczywają twoi dostojnicy; twój lud rozproszył się po górach i nie ma nikogo, kto by zgromadził.",
+      "sourceRefs": [
+        "orig.NAH.3.18"
+      ]
+    },
+    {
+      "id": "NAH.3.19",
+      "number": 19,
+      "text": "Nie ma lekarstwa na twoje złamanie, twoja rana jest nieuleczalna; wszyscy, którzy słyszą wieść o tobie, klaszczą w dłonie nad tobą, bo na kogo nie przechodziła twoja złość nieustannie?",
+      "sourceRefs": [
+        "orig.NAH.3.19"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NAH.3.1",
+      "verseNumber": 1,
+      "text": "ה֖וֹי עִ֣יר דָּמִ֑ים כֻּלָּ֗הּ כַּ֤חַשׁ פֶּ֨רֶק֙ מְלֵאָ֔ה לֹ֥א יָמִ֖ישׁ טָֽרֶף ׃ Lematy: ה֖וֹי (1945; HTj); עִ֣יר (5892 b; HNcfsc); דָּמִ֑ים (1818; HNcmpa); כֻּלָּ֗הּ (3605; HNcmsc/Sp3fs); כַּ֤חַשׁ (3585; HNcmsa); פֶּ֨רֶק֙ (6563; HNcmsa); מְלֵאָ֔ה (4395; HAafsa); לֹ֥א (3808; HTn); יָמִ֖ישׁ (4185; HVqi3ms); טָֽרֶף (2964; HNcmsa)."
+    },
+    {
+      "id": "orig.NAH.3.2",
+      "verseNumber": 2,
+      "text": "ק֣וֹל שׁ֔וֹט וְק֖וֹל רַ֣עַשׁ אוֹפָ֑ן וְס֣וּס דֹּהֵ֔ר וּמֶרְכָּבָ֖ה מְרַקֵּדָֽה ׃ Lematy: ק֣וֹל (6963 a; HNcmsc); שׁ֔וֹט (7752; HNcmsa); וְק֖וֹל (c/6963 a; HC/Ncmsc); רַ֣עַשׁ (7494; HNcmsc); אוֹפָ֑ן (212; HNcmsa); וְס֣וּס (c/5483 b; HC/Ncmsa); דֹּהֵ֔ר (1725; HVqrmsa); וּמֶרְכָּבָ֖ה (c/4818; HC/Ncfsa); מְרַקֵּדָֽה (7540; HVprfsa)."
+    },
+    {
+      "id": "orig.NAH.3.3",
+      "verseNumber": 3,
+      "text": "פָּרָ֣שׁ מַעֲלֶ֗ה וְלַ֤הַב חֶ֨רֶב֙ וּבְרַ֣ק חֲנִ֔ית וְרֹ֥ב חָלָ֖ל וְכֹ֣בֶד פָּ֑גֶר וְאֵ֥ין קֵ֨צֶה֙ לַגְּוִיָּ֔ה [ketiw: יכשלו] וְכָשְׁל֖וּ בִּגְוִיָּתָֽם ׃ Lematy: פָּרָ֣שׁ (6571 b; HNcmsa); מַעֲלֶ֗ה (5927; HVhrmsa); וְלַ֤הַב (c/3851; HC/Ncmsc); חֶ֨רֶב֙ (2719; HNcfsa); וּבְרַ֣ק (c/1300 b; HC/Ncmsc); חֲנִ֔ית (2595; HNcfsa); וְרֹ֥ב (c/7230; HC/Ncbsc); חָלָ֖ל (2491 a; HAamsa); וְכֹ֣בֶד (c/3514; HC/Ncmsc); פָּ֑גֶר (6297; HNcmsa); וְאֵ֥ין (c/369; HC/Tn); קֵ֨צֶה֙ (7097 b; HNcbsa); לַגְּוִיָּ֔ה (l/1472; HRd/Ncfsa); [ketiw: יכשלו] וְכָשְׁל֖וּ (c/3782; HC/Vqp3cp); בִּגְוִיָּתָֽם (b/1472; HR/Ncfsc/Sp3mp)."
+    },
+    {
+      "id": "orig.NAH.3.4",
+      "verseNumber": 4,
+      "text": "מֵרֹב֙ זְנוּנֵ֣י זוֹנָ֔ה ט֥וֹבַת חֵ֖ן בַּעֲלַ֣ת כְּשָׁפִ֑ים הַמֹּכֶ֤רֶת גּוֹיִם֙ בִּזְנוּנֶ֔יהָ וּמִשְׁפָּח֖וֹת בִּכְשָׁפֶֽיהָ ׃ Lematy: מֵרֹב֙ (m/7230; HR/Ncbsc); זְנוּנֵ֣י (2183; HNcmpc); זוֹנָ֔ה (2181; HVqrfsa); ט֥וֹבַת (2896 a; HAafsc); חֵ֖ן (2580; HNcmsa); בַּעֲלַ֣ת (1172; HNcfsc); כְּשָׁפִ֑ים (3785; HNcmpa); הַמֹּכֶ֤רֶת (d/4376; HTd/Vqrfsa); גּוֹיִם֙ (1471 a; HNcmpa); בִּזְנוּנֶ֔יהָ (b/2183; HR/Ncmpc/Sp3fs); וּמִשְׁפָּח֖וֹת (c/4940; HC/Ncfpa); בִּכְשָׁפֶֽיהָ (b/3785; HR/Ncmpc/Sp3fs)."
+    },
+    {
+      "id": "orig.NAH.3.5",
+      "verseNumber": 5,
+      "text": "הִנְנִ֣י אֵלַ֗יִךְ נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת וְגִלֵּיתִ֥י שׁוּלַ֖יִךְ עַל־פָּנָ֑יִךְ וְהַרְאֵיתִ֤י גוֹיִם֙ מַעְרֵ֔ךְ וּמַמְלָכ֖וֹת קְלוֹנֵֽךְ ׃ Lematy: הִנְנִ֣י (2005; HTm/Sp1cs); אֵלַ֗יִךְ (413; HR/Sp2fs); נְאֻם֙ (5002; HNcmsc); יְהוָ֣ה (3068; HNp); צְבָא֔וֹת (6635 b; HNcbpa); וְגִלֵּיתִ֥י (c/1540; HC/Vpp1cs); שׁוּלַ֖יִךְ (7757; HNcmpc/Sp2fs); עַל (5921 a; HR); פָּנָ֑יִךְ (6440; HNcbpc/Sp2fs); וְהַרְאֵיתִ֤י (c/7200; HC/Vhp1cs); גוֹיִם֙ (1471 a; HNcmpa); מַעְרֵ֔ךְ (4626; HNcmsc/Sp2fs); וּמַמְלָכ֖וֹת (c/4467; HC/Ncfpa); קְלוֹנֵֽךְ (7036; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.NAH.3.6",
+      "verseNumber": 6,
+      "text": "וְהִשְׁלַכְתִּ֥י עָלַ֛יִךְ שִׁקֻּצִ֖ים וְנִבַּלְתִּ֑יךְ וְשַׂמְתִּ֖יךְ כְּרֹֽאִי ׃ Lematy: וְהִשְׁלַכְתִּ֥י (c/7993; HC/Vhp1cs); עָלַ֛יִךְ (5921 a; HR/Sp2fs); שִׁקֻּצִ֖ים (8251; HNcmpa); וְנִבַּלְתִּ֑יךְ (c/5034 a; HC/Vpp1cs/Sp2fs); וְשַׂמְתִּ֖יךְ (c/7760 a; HC/Vqp1cs/Sp2fs); כְּרֹֽאִי (k/7210; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.NAH.3.7",
+      "verseNumber": 7,
+      "text": "וְהָיָ֤ה כָל־רֹאַ֨יִךְ֙ יִדּ֣וֹד מִמֵּ֔ךְ וְאָמַר֙ שָׁדְּדָ֣ה נִֽינְוֵ֔ה מִ֖י יָנ֣וּד לָ֑הּ מֵאַ֛יִן אֲבַקֵּ֥שׁ מְנַחֲמִ֖ים לָֽךְ ׃ Lematy: וְהָיָ֤ה (c/1961; HC/Vqp3ms); כָל (3605; HNcmsc); רֹאַ֨יִךְ֙ (7200; HVqrmpc/Sp2fs); יִדּ֣וֹד (5074; HVqi3ms); מִמֵּ֔ךְ (4480 a; HR/Sp2fs); וְאָמַר֙ (c/559; HC/Vqp3ms); שָׁדְּדָ֣ה (7703; HVPp3fs); נִֽינְוֵ֔ה (5210; HNp); מִ֖י (4310; HTi); יָנ֣וּד (5110; HVqi3ms); לָ֑הּ (l; HR/Sp3fs); מֵאַ֛יִן (m/370; HR/Ti); אֲבַקֵּ֥שׁ (1245; HVpi1cs); מְנַחֲמִ֖ים (5162; HVprmpa); לָֽךְ (l; HR/Sp2fs)."
+    },
+    {
+      "id": "orig.NAH.3.8",
+      "verseNumber": 8,
+      "text": "הֲתֵֽיטְבִי֙ מִנֹּ֣א אָמ֔וֹן הַיֹּֽשְׁבָה֙ בַּיְאֹרִ֔ים מַ֖יִם סָבִ֣יב לָ֑הּ אֲשֶׁר־חֵ֣יל יָ֔ם מִיָּ֖ם חוֹמָתָֽהּ ׃ Lematy: הֲתֵֽיטְבִי֙ (i/3190; HTi/Vhi2fs); מִנֹּ֣א (m/4996; HR/Np); אָמ֔וֹן (528; HNp); הַיֹּֽשְׁבָה֙ (d/3427; HTd/Vqrfsa); בַּיְאֹרִ֔ים (b/2975; HRd/Ncmpa); מַ֖יִם (4325; HNcmpa); סָבִ֣יב (5439; HNcbsa); לָ֑הּ (l; HR/Sp3fs); אֲשֶׁר (834 a; HTr); חֵ֣יל (2426; HNcmsc); יָ֔ם (3220; HNcmsa); מִיָּ֖ם (m/3220; HR/Ncmsa); חוֹמָתָֽהּ (2346; HNcfsc/Sp3fs)."
+    },
+    {
+      "id": "orig.NAH.3.9",
+      "verseNumber": 9,
+      "text": "כּ֥וּשׁ עָצְמָ֛ה וּמִצְרַ֖יִם וְאֵ֣ין קֵ֑צֶה פּ֣וּט וְלוּבִ֔ים הָי֖וּ בְּעֶזְרָתֵֽךְ ׃ Lematy: כּ֥וּשׁ (3568 a; HNp); עָצְמָ֛ה (6109; HNcfsc/Sp3fs); וּמִצְרַ֖יִם (c/4714; HC/Np); וְאֵ֣ין (c/369; HC/Tn); קֵ֑צֶה (7097 b; HNcbsa); פּ֣וּט (6316; HNp); וְלוּבִ֔ים (c/3864; HC/Ngmpa); הָי֖וּ (1961; HVqp3cp); בְּעֶזְרָתֵֽךְ (b/5833; HR/Ncfsc/Sp2fs)."
+    },
+    {
+      "id": "orig.NAH.3.10",
+      "verseNumber": 10,
+      "text": "גַּם־הִ֗יא לַגֹּלָה֙ הָלְכָ֣ה בַשֶּׁ֔בִי גַּ֧ם עֹלָלֶ֛יהָ יְרֻטְּשׁ֖וּ בְּרֹ֣אשׁ כָּל־חוּצ֑וֹת וְעַל־נִכְבַּדֶּ֨יהָ֙ יַדּ֣וּ גוֹרָ֔ל וְכָל־גְּדוֹלֶ֖יהָ רֻתְּק֥וּ בַזִּקִּֽים ׃ Lematy: גַּם (1571; HTa); הִ֗יא (1931; HPp3fs); לַגֹּלָה֙ (l/1473; HRd/Ncfsa); הָלְכָ֣ה (1980; HVqp3fs); בַשֶּׁ֔בִי (b/7628 a; HRd/Ncbsa); גַּ֧ם (1571; HTa); עֹלָלֶ֛יהָ (5768; HNcmpc/Sp3fs); יְרֻטְּשׁ֖וּ (7376; HVPi3mp); בְּרֹ֣אשׁ (b/7218 a; HR/Ncmsc); כָּל (3605; HNcmsc); חוּצ֑וֹת (2351; HNcmpa); וְעַל (c/5921 a; HC/R); נִכְבַּדֶּ֨יהָ֙ (3513; HVNsmpc/Sp3fs); יַדּ֣וּ (3032; HVqp3cp); גוֹרָ֔ל (1486; HNcmsa); וְכָל (c/3605; HC/Ncmsc); גְּדוֹלֶ֖יהָ (1419 a; HAampc/Sp3fs); רֻתְּק֥וּ (7576; HVPp3cp); בַזִּקִּֽים (b/2131 b; HRd/Ncmpa)."
+    },
+    {
+      "id": "orig.NAH.3.11",
+      "verseNumber": 11,
+      "text": "גַּם־אַ֣תְּ תִּשְׁכְּרִ֔י תְּהִ֖י נַֽעֲלָמָ֑ה גַּם־אַ֛תְּ תְּבַקְשִׁ֥י מָע֖וֹז מֵאוֹיֵֽב ׃ Lematy: גַּם (1571; HTa); אַ֣תְּ (859 c; HPp2fs); תִּשְׁכְּרִ֔י (7937; HVqi2fs); תְּהִ֖י (1961; HVqi3fs); נַֽעֲלָמָ֑ה (5956; HVNsfsa); גַּם (1571; HTa); אַ֛תְּ (859 c; HPp2fs); תְּבַקְשִׁ֥י (1245; HVpi2fs); מָע֖וֹז (4581; HNcmsa); מֵאוֹיֵֽב (m/341; HR/Vqrmsa)."
+    },
+    {
+      "id": "orig.NAH.3.12",
+      "verseNumber": 12,
+      "text": "כָּ֨ל־מִבְצָרַ֔יִךְ תְּאֵנִ֖ים עִם־בִּכּוּרִ֑ים אִם־יִנּ֕וֹעוּ וְנָפְל֖וּ עַל־פִּ֥י אוֹכֵֽל ׃ Lematy: כָּ֨ל (3605; HNcmsc); מִבְצָרַ֔יִךְ (4013; HNcmpc/Sp2fs); תְּאֵנִ֖ים (8384; HNcfpa); עִם (5973 a; HR); בִּכּוּרִ֑ים (1061; HNcbpa); אִם (518 a; HC); יִנּ֕וֹעוּ (5128; HVNi3mp); וְנָפְל֖וּ (c/5307; HC/Vqp3cp); עַל (5921 a; HR); פִּ֥י (6310; HNcmsc); אוֹכֵֽל (398; HVqrmsa)."
+    },
+    {
+      "id": "orig.NAH.3.13",
+      "verseNumber": 13,
+      "text": "הִנֵּ֨ה עַמֵּ֤ךְ נָשִׁים֙ בְּקִרְבֵּ֔ךְ לְאֹ֣יְבַ֔יִךְ פָּת֥וֹחַ נִפְתְּח֖וּ שַׁעֲרֵ֣י אַרְצֵ֑ךְ אָכְלָ֥ה אֵ֖שׁ בְּרִיחָֽיִך ׃ Lematy: הִנֵּ֨ה (2009; HTm); עַמֵּ֤ךְ (5971 a; HNcmsc/Sp2fs); נָשִׁים֙ (802; HNcfpa); בְּקִרְבֵּ֔ךְ (b/7130; HR/Ncmsc/Sp2fs); לְאֹ֣יְבַ֔יִךְ (l/341; HR/Vqrmpc/Sp2fs); פָּת֥וֹחַ (6605 a; HVqa); נִפְתְּח֖וּ (6605 a; HVNp3cp); שַׁעֲרֵ֣י (8179; HNcmpc); אַרְצֵ֑ךְ (776; HNcbsc/Sp2fs); אָכְלָ֥ה (398; HVqp3fs); אֵ֖שׁ (784; HNcbsa); בְּרִיחָֽיִך (1280; HNcmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.NAH.3.14",
+      "verseNumber": 14,
+      "text": "מֵ֤י מָצוֹר֙ שַֽׁאֲבִי־לָ֔ךְ חַזְּקִ֖י מִבְצָרָ֑יִךְ בֹּ֧אִי בַטִּ֛יט וְרִמְסִ֥י בַחֹ֖מֶר הַחֲזִ֥יקִי מַלְבֵּֽן ׃ Lematy: מֵ֤י (4325; HNcmpc); מָצוֹר֙ (4692; HNcmsa); שַֽׁאֲבִי (7579; HVqv2fs); לָ֔ךְ (l; HR/Sp2fs); חַזְּקִ֖י (2388; HVpv2fs); מִבְצָרָ֑יִךְ (4013; HNcmpc/Sp2fs); בֹּ֧אִי (935; HVqv2fs); בַטִּ֛יט (b/2916; HRd/Ncmsa); וְרִמְסִ֥י (c/7429; HC/Vqv2fs); בַחֹ֖מֶר (b/2563 a; HRd/Ncmsa); הַחֲזִ֥יקִי (2388; HVhv2fs); מַלְבֵּֽן (4404; HNcmsa)."
+    },
+    {
+      "id": "orig.NAH.3.15",
+      "verseNumber": 15,
+      "text": "שָׁ֚ם תֹּאכְלֵ֣ךְ אֵ֔שׁ תַּכְרִיתֵ֣ךְ חֶ֔רֶב תֹּאכְלֵ֖ךְ כַּיָּ֑לֶק הִתְכַּבֵּ֣ד כַּיֶּ֔לֶק הִֽתְכַּבְּדִ֖י כָּאַרְבֶּֽה ׃ Lematy: שָׁ֚ם (8033; HD); תֹּאכְלֵ֣ךְ (398; HVqi3fs/Sp2fs); אֵ֔שׁ (784; HNcbsa); תַּכְרִיתֵ֣ךְ (3772; HVhi3fs/Sp2fs); חֶ֔רֶב (2719; HNcfsa); תֹּאכְלֵ֖ךְ (398; HVqi3fs/Sp2fs); כַּיָּ֑לֶק (k/3218; HRd/Ncmsa); הִתְכַּבֵּ֣ד (3513; HVtv2ms); כַּיֶּ֔לֶק (k/3218; HRd/Ncmsa); הִֽתְכַּבְּדִ֖י (3513; HVtv2fs); כָּאַרְבֶּֽה (k/697; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.NAH.3.16",
+      "verseNumber": 16,
+      "text": "הִרְבֵּית֙ רֹֽכְלַ֔יִךְ מִכּוֹכְבֵ֖י הַשָּׁמָ֑יִם יֶ֥לֶק פָּשַׁ֖ט וַיָּעֹֽף ׃ Lematy: הִרְבֵּית֙ (7235 a; HVhp2fs); רֹֽכְלַ֔יִךְ (7402; HVqrmpc/Sp2fs); מִכּוֹכְבֵ֖י (m/3556; HR/Ncmpc); הַשָּׁמָ֑יִם (d/8064; HTd/Ncmpa); יֶ֥לֶק (3218; HNcmsa); פָּשַׁ֖ט (6584; HVqp3ms); וַיָּעֹֽף (c/5774 a; HC/Vqw3ms)."
+    },
+    {
+      "id": "orig.NAH.3.17",
+      "verseNumber": 17,
+      "text": "מִנְּזָרַ֨יִךְ֙ כָּֽאַרְבֶּ֔ה וְטַפְסְרַ֖יִךְ כְּג֣וֹב גֹּבָ֑י הַֽחוֹנִ֤ים בַּגְּדֵרוֹת֙ בְּי֣וֹם קָרָ֔ה שֶׁ֤מֶשׁ זָֽרְחָה֙ וְנוֹדַ֔ד וְלֹֽא־נוֹדַ֥ע מְקוֹמ֖וֹ אַיָּֽם ׃ Lematy: מִנְּזָרַ֨יִךְ֙ (4502; HNcmpc/Sp2fs); כָּֽאַרְבֶּ֔ה (k/697; HRd/Ncmsa); וְטַפְסְרַ֖יִךְ (c/2951; HC/Ncmpc/Sp2fs); כְּג֣וֹב (k/1462 a; HR/Ncmsc); גֹּבָ֑י (1462 b; HNcmpa); הַֽחוֹנִ֤ים (d/2583; HTd/Vqrmpa); בַּגְּדֵרוֹת֙ (b/1448; HRd/Ncfpa); בְּי֣וֹם (b/3117; HR/Ncmsc); קָרָ֔ה (7135; HNcfsa); שֶׁ֤מֶשׁ (8121; HNcbsa); זָֽרְחָה֙ (2224; HVqp3fs); וְנוֹדַ֔ד (c/5074; HC/VMp3ms); וְלֹֽא (c/3808; HC/Tn); נוֹדַ֥ע (3045; HVNp3ms); מְקוֹמ֖וֹ (4725; HNcmsc/Sp3ms); אַיָּֽם (335; HTi/Sp3mp)."
+    },
+    {
+      "id": "orig.NAH.3.18",
+      "verseNumber": 18,
+      "text": "נָמ֤וּ רֹעֶ֨יךָ֙ מֶ֣לֶךְ אַשּׁ֔וּר יִשְׁכְּנ֖וּ אַדִּירֶ֑יךָ נָפֹ֧שׁוּ עַמְּךָ֛ עַל־הֶהָרִ֖ים וְאֵ֥ין מְקַבֵּֽץ ׃ Lematy: נָמ֤וּ (5123; HVqp3cp); רֹעֶ֨יךָ֙ (7462 b; HVqrmpc/Sp2ms); מֶ֣לֶךְ (4428; HNcmsc); אַשּׁ֔וּר (804; HNp); יִשְׁכְּנ֖וּ (7931; HVqi3mp); אַדִּירֶ֑יךָ (117; HAampc/Sp2ms); נָפֹ֧שׁוּ (6335 b; HVNp3cp); עַמְּךָ֛ (5971 a; HNcmsc/Sp2ms); עַל (5921 a; HR); הֶהָרִ֖ים (d/2022; HTd/Ncmpa); וְאֵ֥ין (c/369; HC/Tn); מְקַבֵּֽץ (6908; HVprmsa)."
+    },
+    {
+      "id": "orig.NAH.3.19",
+      "verseNumber": 19,
+      "text": "אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַכָּתֶ֑ךָ כֹּ֣ל ׀ שֹׁמְעֵ֣י שִׁמְעֲךָ֗ תָּ֤קְעוּ כַף֙ עָלֶ֔יךָ כִּ֗י עַל־מִ֛י לֹֽא־עָבְרָ֥ה רָעָתְךָ֖ תָּמִֽיד ׃ Lematy: אֵין (369; HTn); כֵּהָ֣ה (3545; HNcfsa); לְשִׁבְרֶ֔ךָ (l/7667; HR/Ncmsc/Sp2ms); נַחְלָ֖ה (2470 a; HVNsfsa); מַכָּתֶ֑ךָ (4347; HNcfsc/Sp2ms); כֹּ֣ל (3605; HNcmsc); שֹׁמְעֵ֣י (8085; HVqrmpc); שִׁמְעֲךָ֗ (8088 b; HNcmsc/Sp2ms); תָּ֤קְעוּ (8628; HVqp3cp); כַף֙ (3709; HNcfsa); עָלֶ֔יךָ (5921 a; HR/Sp2ms); כִּ֗י (3588 a; HC); עַל (5921 a; HR); מִ֛י (4310; HTi); לֹֽא (3808; HTn); עָבְרָ֥ה (5674 a; HVqp3fs); רָעָתְךָ֖ (7451 c; HNcfsc/Sp2ms); תָּמִֽיד (8548; HNcmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NAH.3",
+      "title": "Warstwa Głębia",
+      "text": "- ה֖וֹי עִ֣יר דָּמִ֑ים כֻּלָּ֗הּ כַּ֤חַשׁ פֶּ֨רֶק֙ מְלֵאָ֔ה לֹ֥א יָמִ֖ישׁ טָֽרֶף ׃ (werset pierwszy) oddano „Biada miastu krwi! Całe jest kłamstwem, napełnione grabieżą; zdobycz nie ustaje.” — karta decyzji YELLOW poniżej.\n- ק֣וֹל שׁ֔וֹט וְק֖וֹל רַ֣עַשׁ אוֹפָ֑ן וְס֣וּס דֹּהֵ֔ר וּמֶרְכָּבָ֖ה מְרַקֵּדָֽה ׃ (werset drugi) oddano „Głos bicza i głos turkotu koła, i koń cwałujący, i rydwan podskakujący.” — karta decyzji YELLOW poniżej.\n- פָּרָ֣שׁ מַעֲלֶ֗ה וְלַ֤הַב חֶ֨רֶב֙ וּבְרַ֣ק חֲנִ֔ית וְרֹ֥ב חָלָ֖ל וְכֹ֣בֶד פָּ֑גֶר וְאֵ֥ין קֵ֨צֶה֙ לַגְּוִיָּ֔ה [ketiw: יכשלו] וְכָשְׁל֖וּ בִּגְוִיָּתָֽם ׃ (werset trzeci) oddano „Jeździec podnosi się, i płomień miecza, i błysk włóczni, i mnóstwo zabitych, i stos trupów, i nie ma końca ciał; i potknęli się o swoje ciała.” — karta decyzji YELLOW poniżej.\n- מֵרֹב֙ זְנוּנֵ֣י זוֹנָ֔ה ט֥וֹבַת חֵ֖ן בַּעֲלַ֣ת כְּשָׁפִ֑ים הַמֹּכֶ֤רֶת גּוֹיִם֙ בִּזְנוּנֶ֔יהָ וּמִשְׁפָּח֖וֹת בִּכְשָׁפֶֽיהָ ׃ (werset czwarty) oddano „Z powodu mnóstwa nierządów nierządnicy, pięknej wdziękiem, władczyni czarów, która sprzedaje narody swoimi nierządami i rodziny swoimi czarami.” — karta decyzji YELLOW poniżej.\n- הִנְנִ֣י אֵלַ֗יִךְ נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת וְגִלֵּיתִ֥י שׁוּלַ֖יִךְ עַל־פָּנָ֑יִךְ וְהַרְאֵיתִ֤י גוֹיִם֙ מַעְרֵ֔ךְ וּמַמְלָכ֖וֹת קְלוֹנֵֽךְ ׃ (werset piąty) oddano „Oto Ja przeciw tobie, wyrocznia PANA Zastępów, i odkryję twoje poły na twoją twarz, i pokażę narodom twoją nagość, a królestwom twoją hańbę.” — karta decyzji YELLOW poniżej.\n- וְהִשְׁלַכְתִּ֥י עָלַ֛יִךְ שִׁקֻּצִ֖ים וְנִבַּלְתִּ֑יךְ וְשַׂמְתִּ֖יךְ כְּרֹֽאִי ׃ (werset szósty) oddano „I rzucę na ciebie ohydy, i znieważę cię, i uczynię cię jak widowisko.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֤ה כָל־רֹאַ֨יִךְ֙ יִדּ֣וֹד מִמֵּ֔ךְ וְאָמַר֙ שָׁדְּדָ֣ה נִֽינְוֵ֔ה מִ֖י יָנ֣וּד לָ֑הּ מֵאַ֛יִן אֲבַקֵּ֥שׁ מְנַחֲמִ֖ים לָֽךְ ׃ (werset siódmy) oddano „I będzie tak: każdy, kto cię zobaczy, ucieknie od ciebie i powie: „Zniszczona jest Niniwa; kto będzie jej współczuł? Skąd będę szukał pocieszycieli dla ciebie?”” — karta decyzji YELLOW poniżej.\n- הֲתֵֽיטְבִי֙ מִנֹּ֣א אָמ֔וֹן הַיֹּֽשְׁבָה֙ בַּיְאֹרִ֔ים מַ֖יִם סָבִ֣יב לָ֑הּ אֲשֶׁר־חֵ֣יל יָ֔ם מִיָּ֖ם חוֹמָתָֽהּ ׃ (werset ósmy) oddano „Czy jesteś lepsza od No-Amon, która siedzi nad rzekami, wody wokół niej, której wałem jest morze, z morza jej mur?” — karta decyzji YELLOW poniżej.\n- כּ֥וּשׁ עָצְמָ֛ה וּמִצְרַ֖יִם וְאֵ֣ין קֵ֑צֶה פּ֣וּט וְלוּבִ֔ים הָי֖וּ בְּעֶזְרָתֵֽךְ ׃ (werset dziewiąty) oddano „Kusz była jej siłą i Egipt, i nie ma końca; Put i Libijczycy byli twoją pomocą.” — karta decyzji YELLOW poniżej.\n- גַּם־הִ֗יא לַגֹּלָה֙ הָלְכָ֣ה בַשֶּׁ֔בִי גַּ֧ם עֹלָלֶ֛יהָ יְרֻטְּשׁ֖וּ בְּרֹ֣אשׁ כָּל־חוּצ֑וֹת וְעַל־נִכְבַּדֶּ֨יהָ֙ יַדּ֣וּ גוֹרָ֔ל וְכָל־גְּדוֹלֶ֖יהָ רֻתְּק֥וּ בַזִּקִּֽים ׃ (werset dziesiąty) oddano „Także ona poszła na wygnanie, w niewolę; także jej dzieci będą roztrzaskane u początku każdej ulicy; i o jej dostojników rzucali los, a wszyscy jej wielcy zostali związani kajdanami.” — karta decyzji YELLOW poniżej.\n- גַּם־אַ֣תְּ תִּשְׁכְּרִ֔י תְּהִ֖י נַֽעֲלָמָ֑ה גַּם־אַ֛תְּ תְּבַקְשִׁ֥י מָע֖וֹז מֵאוֹיֵֽב ׃ (werset jedenasty) oddano „Także ty się upijesz, będziesz ukryta; także ty będziesz szukała warowni przed wrogiem.” — karta decyzji YELLOW poniżej.\n- כָּ֨ל־מִבְצָרַ֔יִךְ תְּאֵנִ֖ים עִם־בִּכּוּרִ֑ים אִם־יִנּ֕וֹעוּ וְנָפְל֖וּ עַל־פִּ֥י אוֹכֵֽל ׃ (werset dwunasty) oddano „Wszystkie twoje warownie są jak figowce z pierwszymi owocami: jeśli zostaną potrząśnięte, spadną do ust jedzącego.” — karta decyzji YELLOW poniżej.\n- הִנֵּ֨ה עַמֵּ֤ךְ נָשִׁים֙ בְּקִרְבֵּ֔ךְ לְאֹ֣יְבַ֔יִךְ פָּת֥וֹחַ נִפְתְּח֖וּ שַׁעֲרֵ֣י אַרְצֵ֑ךְ אָכְלָ֥ה אֵ֖שׁ בְּרִיחָֽיִך ׃ (werset trzynasty) oddano „Oto twój lud jest kobietami pośród ciebie; twoim wrogom szeroko otworzyły się bramy twojej ziemi; ogień pożarł twoje zasuwy.” — karta decyzji YELLOW poniżej.\n- מֵ֤י מָצוֹר֙ שַֽׁאֲבִי־לָ֔ךְ חַזְּקִ֖י מִבְצָרָ֑יִךְ בֹּ֧אִי בַטִּ֛יט וְרִמְסִ֥י בַחֹ֖מֶר הַחֲזִ֥יקִי מַלְבֵּֽן ׃ (werset czternasty) oddano „Naczep sobie wody na oblężenie, wzmocnij swoje warownie; wejdź w błoto i depcz glinę, trzymaj mocno formę do cegieł.” — karta decyzji YELLOW poniżej.\n- שָׁ֚ם תֹּאכְלֵ֣ךְ אֵ֔שׁ תַּכְרִיתֵ֣ךְ חֶ֔רֶב תֹּאכְלֵ֖ךְ כַּיָּ֑לֶק הִתְכַּבֵּ֣ד כַּיֶּ֔לֶק הִֽתְכַּבְּדִ֖י כָּאַרְבֶּֽה ׃ (werset piętnasty) oddano „Tam pożre cię ogień, wytępi cię miecz, pożre cię jak młoda szarańcza; pomnóż się jak młoda szarańcza, pomnóż się jak szarańcza.” — karta decyzji YELLOW poniżej.\n- הִרְבֵּית֙ רֹֽכְלַ֔יִךְ מִכּוֹכְבֵ֖י הַשָּׁמָ֑יִם יֶ֥לֶק פָּשַׁ֖ט וַיָּעֹֽף ׃ (werset szesnasty) oddano „Pomnożyłaś swoich kupców bardziej niż gwiazdy nieba; młoda szarańcza rozprzestrzeniła się i odleciała.” — karta decyzji YELLOW poniżej.\n- מִנְּזָרַ֨יִךְ֙ כָּֽאַרְבֶּ֔ה וְטַפְסְרַ֖יִךְ כְּג֣וֹב גֹּבָ֑י הַֽחוֹנִ֤ים בַּגְּדֵרוֹת֙ בְּי֣וֹם קָרָ֔ה שֶׁ֤מֶשׁ זָֽרְחָה֙ וְנוֹדַ֔ד וְלֹֽא־נוֹדַ֥ע מְקוֹמ֖וֹ אַיָּֽם ׃ (werset siedemnasty) oddano „Twoi dostojnicy są jak szarańcza, a twoi dowódcy jak rój szarańczy, którzy obozują przy płotach w dniu zimna; słońce wschodzi i ulatuje, i nie wiadomo, gdzie jest jej miejsce.” — karta decyzji YELLOW poniżej.\n- נָמ֤וּ רֹעֶ֨יךָ֙ מֶ֣לֶךְ אַשּׁ֔וּר יִשְׁכְּנ֖וּ אַדִּירֶ֑יךָ נָפֹ֧שׁוּ עַמְּךָ֛ עַל־הֶהָרִ֖ים וְאֵ֥ין מְקַבֵּֽץ ׃ (werset osiemnasty) oddano „Zasypiają twoi pasterze, królu Asyrii; spoczywają twoi dostojnicy; twój lud rozproszył się po górach i nie ma nikogo, kto by zgromadził.” — karta decyzji YELLOW poniżej.\n- אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַכָּתֶ֑ךָ כֹּ֣ל ׀ שֹׁמְעֵ֣י שִׁמְעֲךָ֗ תָּ֤קְעוּ כַף֙ עָלֶ֔יךָ כִּ֗י עַל־מִ֛י לֹֽא־עָבְרָ֥ה רָעָתְךָ֖ תָּמִֽיד ׃ (werset dziewiętnasty) oddano „Nie ma lekarstwa na twoje złamanie, twoja rana jest nieuleczalna; wszyscy, którzy słyszą wieść o tobie, klaszczą w dłonie nad tobą, bo na kogo nie przechodziła twoja złość nieustannie?” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje raz — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) nie występuje. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Ketiw/qere jedno miejsce: [ketiw: יכשלו] וְכָשְׁלוּ (werset trzeci) — Przekład idzie za qere, miejsce ma osobną kartę YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — biada miastu krwi; zdobycz nie ustaje (werset pierwszy)\nPropozycja: „Biada miastu krwi! Całe jest kłamstwem, napełnione grabieżą; zdobycz nie ustaje.” (rekomenduję). Alternatywa: „Biada miastu krwi, całemu pełnemu kłamstwa i grabieży; łup nie odchodzi.”. Uzasadnienie: הוי עיר דמים jako „biada miastu krwi”; כלה כחש פרק מלאה jako „całe jest kłamstwem, napełnione grabieżą” — פרק oddano „grabież”, do decyzji Prezesa; לא ימיש טרף jako „zdobycz nie ustaje”, negację zachowano. Status: YELLOW.\n\n### YELLOW 2 — głos bicza i koła; koń i rydwan (werset drugi)\nPropozycja: „Głos bicza i głos turkotu koła, i koń cwałujący, i rydwan podskakujący.” (rekomenduję). Alternatywa: „Słychać trzask bicza i turkot kół, konia w galopie i podskakujący rydwan.”. Uzasadnienie: קול שוט וקול רעש אופן jako „głos bicza i głos turkotu koła”, powtórzenie קול zachowano; וסוס דהר ומרכבה מרקדה jako „i koń cwałujący, i rydwan podskakujący”. Status: YELLOW.\n\n### YELLOW 3 — jeździec, miecz i włócznia; ciała bez końca (werset trzeci)\nPropozycja: „Jeździec podnosi się, i płomień miecza, i błysk włóczni, i mnóstwo zabitych, i stos trupów, i nie ma końca ciał; i potknęli się o swoje ciała.” (rekomenduję). Alternatywa: „Jeździec naciera, miecz płonie, włócznia błyska; mnóstwo zabitych i stosy trupów bez końca, a ludzie potykają się o ciała.”. Uzasadnienie: פרש מעלה jako „jeździec podnosi się” — imiesłów מעלה bez dopełnienia w pliku, do decyzji Prezesa; ולהב חרב וברק חנית jako „i płomień miecza, i błysk włóczni”; ורב חלל וכבד פגר jako „i mnóstwo zabitych, i stos trupów”; ואין קצה לגויה jako „i nie ma końca ciał”, negację zachowano; odczytanie qere וכשלו בגויתם jako „i potknęli się o swoje ciała”, ketiw na osobnej karcie YELLOW poniżej. Status: YELLOW.\n\n### YELLOW 4 — ketiw/qere — [ketiw: יכשלו] וְכָשְׁלוּ (werset trzeci)\nPropozycja: „i potknęli się o swoje ciała” (rekomenduję). Alternatywa: „potkną się o swoje ciała (za ketiw יכשלו)”. Uzasadnienie: ketiw יכשלו (lemat Strong 3782, morfologia HVNi3mp, czas przyszły strony biernej) stoi w pliku bez wokalizacji i bez spójnika, a qere וְכָשְׁלוּ (ten sam lemat, morfologia HC/Vqp3cp, czas przeszły ze spójnikiem) jest odczytaniem, za którym idzie Przekład; różnica zmienia czas i stronę czasownika, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 5 — nierządnica władczyni czarów; narody sprzedane (werset czwarty)\nPropozycja: „Z powodu mnóstwa nierządów nierządnicy, pięknej wdziękiem, władczyni czarów, która sprzedaje narody swoimi nierządami i rodziny swoimi czarami.” (rekomenduję). Alternatywa: „Z powodu licznych nierządów nierządnicy pełnej wdzięku, mistrzyni czarów, która swoimi nierządami sprzedawała narody, a czarami rodziny.”. Uzasadnienie: מרב זנוני זונה jako „z powodu mnóstwa nierządów nierządnicy”, bez łagodzenia; טובת חן בעלת כשפים jako „pięknej wdziękiem, władczyni czarów”; המכרת גוים בזנוניה ומשפחות בכשפיה jako „która sprzedaje narody swoimi nierządami i rodziny swoimi czarami”. Status: YELLOW.\n\n### YELLOW 6 — oto Ja przeciw tobie; wyrocznia PANA Zastępów (werset piąty)\nPropozycja: „Oto Ja przeciw tobie, wyrocznia PANA Zastępów, i odkryję twoje poły na twoją twarz, i pokażę narodom twoją nagość, a królestwom twoją hańbę.” (rekomenduję). Alternatywa: „Oto Ja jestem przeciw tobie — wyrocznia PANA Zastępów; podniosę twoje poły na twarz i ukażę narodom twoją nagość, a królestwom hańbę.”. Uzasadnienie: הנני אליך נאם יהוה צבאות jako „oto Ja przeciw tobie, wyrocznia PANA Zastępów”, imię JHWH (Strong 3068) jako PAN; וגליתי שוליך על־פניך jako „i odkryję twoje poły na twoją twarz”; והראיתי גוים מערך וממלכות קלונך jako „i pokażę narodom twoją nagość, a królestwom twoją hańbę” — obraz zachowano bez łagodzenia. Status: YELLOW.\n\n### YELLOW 7 — ohydy i widowisko (werset szósty)\nPropozycja: „I rzucę na ciebie ohydy, i znieważę cię, i uczynię cię jak widowisko.” (rekomenduję). Alternatywa: „Rzucę na ciebie obrzydliwości, uczynię cię nikczemną i wystawię na widowisko.”. Uzasadnienie: והשלכתי עליך שקצים jako „i rzucę na ciebie ohydy”; ונבלתיך jako „i znieważę cię”; ושמתיך כראי jako „i uczynię cię jak widowisko” — כראי do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 8 — Niniwa zniszczona; kto współczuje (werset siódmy)\nPropozycja: „I będzie tak: każdy, kto cię zobaczy, ucieknie od ciebie i powie: „Zniszczona jest Niniwa; kto będzie jej współczuł? Skąd będę szukał pocieszycieli dla ciebie?”” (rekomenduję). Alternatywa: „Każdy, kto cię ujrzy, ucieknie i powie: Niniwa jest zniszczona; kto się nad nią użali? Skąd wezmę dla ciebie pocieszycieli?”. Uzasadnienie: והיה כל־ראיך ידוד ממך jako „i będzie tak: każdy, kto cię zobaczy, ucieknie od ciebie”; ואמר שדדה נינוה jako „i powie: zniszczona jest Niniwa”; מי ינוד לה jako „kto będzie jej współczuł?”; מאין אבקש מנחמים לך jako „skąd będę szukał pocieszycieli dla ciebie?”, oba pytania zachowano. Status: YELLOW.\n\n### YELLOW 9 — No-Amon nad rzekami; mur z morza (werset ósmy)\nPropozycja: „Czy jesteś lepsza od No-Amon, która siedzi nad rzekami, wody wokół niej, której wałem jest morze, z morza jej mur?” (rekomenduję). Alternatywa: „Czy jesteś lepsza niż No-Amon nad rzekami, otoczona wodami, której obroną i murem było morze?”. Uzasadnienie: התיטבי מנא אמון jako „czy jesteś lepsza od No-Amon?”, pytanie zachowano, nazwę No-Amon zostawiono w transliteracji; הישבה ביארים מים סביב לה jako „która siedzi nad rzekami, wody wokół niej”; אשר־חיל ים מים חומתה jako „której wałem jest morze, z morza jej mur” — חיל i מים (m/3220) do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 10 — Kusz, Egipt, Put i Libijczycy (werset dziewiąty)\nPropozycja: „Kusz była jej siłą i Egipt, i nie ma końca; Put i Libijczycy byli twoją pomocą.” (rekomenduję). Alternatywa: „Kusz i Egipt były jej siłą bez miary; Put i Libijczycy byli twoimi pomocnikami.”. Uzasadnienie: כוש עצמה ומצרים ואין קצה jako „Kusz była jej siłą i Egipt, i nie ma końca”, negację zachowano; פוט ולובים היו בעזרתך jako „Put i Libijczycy byli twoją pomocą” — zmiana zaimka z „jej” na „twoją” jest w pliku i została zachowana. Status: YELLOW.\n\n### YELLOW 11 — wygnanie No-Amon; los i kajdany (werset dziesiąty)\nPropozycja: „Także ona poszła na wygnanie, w niewolę; także jej dzieci będą roztrzaskane u początku każdej ulicy; i o jej dostojników rzucali los, a wszyscy jej wielcy zostali związani kajdanami.” (rekomenduję). Alternatywa: „I ona poszła na wygnanie do niewoli; jej niemowlęta roztrzaskiwano na każdym rogu ulicy, o jej dostojników rzucano los, a jej wielkich skuwano kajdanami.”. Uzasadnienie: גם־היא לגלה הלכה בשבי jako „także ona poszła na wygnanie, w niewolę”; גם עלליה ירוטשו בראש כל־חוצות jako „także jej dzieci będą roztrzaskane u początku każdej ulicy” — ראש oddano dosłownie, do decyzji Prezesa; ועל־נכבדיה ידו גורל jako „i o jej dostojników rzucali los”; וכל־גדוליה רתקו בזקים jako „a wszyscy jej wielcy zostali związani kajdanami”. Status: YELLOW.\n\n### YELLOW 12 — także ty; upijesz się i będziesz ukryta (werset jedenasty)\nPropozycja: „Także ty się upijesz, będziesz ukryta; także ty będziesz szukała warowni przed wrogiem.” (rekomenduję). Alternatywa: „I ty się upijesz i znikniesz; i ty będziesz szukać schronienia przed wrogiem.”. Uzasadnienie: גם־את תשכרי תהי נעלמה jako „także ty się upijesz, będziesz ukryta”, powtórzenie גם־את zachowano także w drugiej części; גם־את תבקשי מעוז מאויב jako „także ty będziesz szukała warowni przed wrogiem”. Status: YELLOW.\n\n### YELLOW 13 — warownie jak figowce z pierwszymi owocami (werset dwunasty)\nPropozycja: „Wszystkie twoje warownie są jak figowce z pierwszymi owocami: jeśli zostaną potrząśnięte, spadną do ust jedzącego.” (rekomenduję). Alternatywa: „Twoje twierdze są jak figi wczesne: potrząśnij nimi, a wpadną do ust jedzącego.”. Uzasadnienie: כל־מבצריך תאנים עם־בכורים jako „wszystkie twoje warownie są jak figowce z pierwszymi owocami”; אם־ינועו ונפלו על־פי אוכל jako „jeśli zostaną potrząśnięte, spadną do ust jedzącego”. Status: YELLOW.\n\n### YELLOW 14 — lud kobietami; bramy otwarte wrogom (werset trzynasty)\nPropozycja: „Oto twój lud jest kobietami pośród ciebie; twoim wrogom szeroko otworzyły się bramy twojej ziemi; ogień pożarł twoje zasuwy.” (rekomenduję). Alternatywa: „Twój lud pośród ciebie to kobiety; bramy twojej ziemi otworzyły się na oścież wrogom, a ogień strawił twoje rygle.”. Uzasadnienie: הנה עמך נשים בקרבך jako „oto twój lud jest kobietami pośród ciebie”, obraz zachowano bez łagodzenia; לאויביך פתוח נפתחו שערי ארצך jako „twoim wrogom szeroko otworzyły się bramy twojej ziemi” — bezokolicznik wzmacniający פתוח oddano „szeroko”; אכלה אש בריחיך jako „ogień pożarł twoje zasuwy”. Status: YELLOW.\n\n### YELLOW 15 — woda na oblężenie; błoto i glina (werset czternasty)\nPropozycja: „Naczep sobie wody na oblężenie, wzmocnij swoje warownie; wejdź w błoto i depcz glinę, trzymaj mocno formę do cegieł.” (rekomenduję). Alternatywa: „Czerp wodę na czas oblężenia, umocnij twierdze, wejdź w błoto, depcz glinę i chwyć formę cegielniczą.”. Uzasadnienie: מי מצור שאבי־לך חזקי מבצריך jako „naczep sobie wody na oblężenie, wzmocnij swoje warownie”, rozkazy w formie żeńskiej; באי בטיט ורמסי בחמר jako „wejdź w błoto i depcz glinę”; החזיקי מלבן jako „trzymaj mocno formę do cegieł” — מלבן do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 16 — ogień, miecz i młoda szarańcza (werset piętnasty)\nPropozycja: „Tam pożre cię ogień, wytępi cię miecz, pożre cię jak młoda szarańcza; pomnóż się jak młoda szarańcza, pomnóż się jak szarańcza.” (rekomenduję). Alternatywa: „Tam ogień cię pożre, miecz cię wytępi i pożre jak młoda szarańcza; stań się liczna jak szarańcza.”. Uzasadnienie: שם תאכלך אש תכריתך חרב תאכלך כילק jako „tam pożre cię ogień, wytępi cię miecz, pożre cię jak młoda szarańcza”, powtórzenie תאכלך zachowano; התכבד כילק התכבדי כארבה jako „pomnóż się jak młoda szarańcza, pomnóż się jak szarańcza” — pierwszy rozkaz ma w pliku formę męską, drugi żeńską, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 17 — kupcy liczniejsi niż gwiazdy; szarańcza odlatuje (werset szesnasty)\nPropozycja: „Pomnożyłaś swoich kupców bardziej niż gwiazdy nieba; młoda szarańcza rozprzestrzeniła się i odleciała.” (rekomenduję). Alternatywa: „Twoich kupców jest więcej niż gwiazd na niebie; młoda szarańcza zrzuca osłonę i odlatuje.”. Uzasadnienie: הרבית רכליך מכוכבי השמים jako „pomnożyłaś swoich kupców bardziej niż gwiazdy nieba”; ילק פשט ויעף jako „młoda szarańcza rozprzestrzeniła się i odleciała” — פשט do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 18 — dostojnicy jak szarańcza; słońce wschodzi (werset siedemnasty)\nPropozycja: „Twoi dostojnicy są jak szarańcza, a twoi dowódcy jak rój szarańczy, którzy obozują przy płotach w dniu zimna; słońce wschodzi i ulatuje, i nie wiadomo, gdzie jest jej miejsce.” (rekomenduję). Alternatywa: „Twoi książęta są jak szarańcza, twoi wodzowie jak roje obozujące przy murach w chłodny dzień; gdy słońce wzejdzie, znikają i nie wiadomo, gdzie są.”. Uzasadnienie: מנזריך כארבה וטפסריך כגוב גבי jako „twoi dostojnicy są jak szarańcza, a twoi dowódcy jak rój szarańczy” — מנזרים i טפסרים do decyzji Prezesa; החונים בגדרות ביום קרה jako „którzy obozują przy płotach w dniu zimna”; שמש זרחה ונודד ולא־נודע מקומו אים jako „słońce wschodzi i ulatuje, i nie wiadomo, gdzie jest jej miejsce”, negację zachowano, a zmianę liczby w zaimkach pliku odnotowano. Status: YELLOW.\n\n### YELLOW 19 — pasterze króla Asyrii zasypiają; lud rozproszony (werset osiemnasty)\nPropozycja: „Zasypiają twoi pasterze, królu Asyrii; spoczywają twoi dostojnicy; twój lud rozproszył się po górach i nie ma nikogo, kto by zgromadził.” (rekomenduję). Alternatywa: „Twoi pasterze drzemią, królu Asyrii, twoi dostojnicy spoczywają; lud rozproszył się po górach i nikt go nie zbiera.”. Uzasadnienie: נמו רעיך מלך אשור jako „zasypiają twoi pasterze, królu Asyrii” — adresat zmienia się na męskiego króla; ישכנו אדיריך jako „spoczywają twoi dostojnicy”; נפשו עמך על־ההרים ואין מקבץ jako „twój lud rozproszył się po górach i nie ma nikogo, kto by zgromadził”, negację zachowano. Status: YELLOW.\n\n### YELLOW 20 — rana nieuleczalna; klaskanie w dłonie (werset dziewiętnasty)\nPropozycja: „Nie ma lekarstwa na twoje złamanie, twoja rana jest nieuleczalna; wszyscy, którzy słyszą wieść o tobie, klaszczą w dłonie nad tobą, bo na kogo nie przechodziła twoja złość nieustannie?” (rekomenduję). Alternatywa: „Twoje złamanie nie ma ulgi, rana jest śmiertelna; wszyscy słyszący wieść o tobie klaszczą nad tobą, bo czyja głowa nie zaznała twojej nieustannej złości?”. Uzasadnienie: אין־כהה לשברך נחלה מכתך jako „nie ma lekarstwa na twoje złamanie, twoja rana jest nieuleczalna”, negację zachowano — כהה do decyzji Prezesa; כל שמעי שמעך תקעו כף עליך jako „wszyscy, którzy słyszą wieść o tobie, klaszczą w dłonie nad tobą” (w pliku po כל stoi znak paseq); כי על־מי לא־עברה רעתך תמיד jako „bo na kogo nie przechodziła twoja złość nieustannie?”, pytanie i negację zachowano. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NAH.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od biada nad miastem krwi, w którym zdobycz nie ustaje, a potem słychać bicze, koła, konie i rydwany oraz widać ciała bez końca. PAN Zastępów mówi: „Oto Ja przeciw tobie”, i Niniwa, która sprzedawała narody swoimi czarami, zostaje wystawiona na hańbę, bez pocieszycieli. Porównanie z No-Amon pokazuje, że rzeki, morze i sprzymierzeńcy nie uratowały tamtego miasta; warownie Niniwy są jak wczesne figi, dostojnicy jak szarańcza w zimny dzień, pasterze króla Asyrii zasypiają, a rana jest nieuleczalna.\n\nPytania: Czy moja siła jest tylko grabieżą, która nie ustaje? Czy umiem usłyszeć „oto Ja przeciw tobie”, zanim zostanę bez pocieszycieli?\n\nGest na dziś: zatrzymaj się dziś i nazwij jedną rzecz, którą trzymasz kosztem innych, oraz oddaj ją w modlitwie Bogu.\n\nModlitwa: PANIE Zastępów, który stajesz przeciw miastu krwi, naucz mnie nie budować życia na grabieży i czarach władzy, lecz na Twojej prawdzie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

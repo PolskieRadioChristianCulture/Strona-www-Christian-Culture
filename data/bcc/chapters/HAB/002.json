@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "HAB",
+  "slug": "habakuka",
+  "bookName": "Księga Habakuka",
+  "shortRef": "Ha 2",
+  "chapter": 2,
+  "chapterTitle": "Księga Habakuka — Rozdział 2",
+  "expectedVerseCount": 20,
+  "edition": "bcc-pl",
+  "revision": "0.76.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-NAH1-HAG1"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/habakuka/2/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Prorok na straży; zapisz widzenie",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Pyszny jak Szeol; przypowieść ludów",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Biada zyskowi; kamień woła ze ściany",
+      "startVerse": 9,
+      "endVerse": 11
+    },
+    {
+      "title": "Biada miastu krwi; ziemia pełna poznania",
+      "startVerse": 12,
+      "endVerse": 14
+    },
+    {
+      "title": "Biada pojącemu bliźniego; kielich prawicy PANA",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Niemy posąg; PAN w świętej świątyni",
+      "startVerse": 18,
+      "endVerse": 20
+    }
+  ],
+  "verses": [
+    {
+      "id": "HAB.2.1",
+      "number": 1,
+      "text": "Na mojej straży stanę i stanę na warowni, i będę wypatrywał, aby zobaczyć, co powie do mnie i co odpowiem na moją naganę.",
+      "sourceRefs": [
+        "orig.HAB.2.1"
+      ]
+    },
+    {
+      "id": "HAB.2.2",
+      "number": 2,
+      "text": "I odpowiedział mi PAN i powiedział: Zapisz widzenie i wypisz je wyraźnie na tablicach, aby czytający w nim biegł.",
+      "sourceRefs": [
+        "orig.HAB.2.2"
+      ]
+    },
+    {
+      "id": "HAB.2.3",
+      "number": 3,
+      "text": "Bo jeszcze widzenie jest na wyznaczony czas i śpieszy ku końcowi, i nie skłamie; jeśli się odwleka, czekaj na nie, bo przychodząc, przyjdzie i nie opóźni się.",
+      "sourceRefs": [
+        "orig.HAB.2.3"
+      ]
+    },
+    {
+      "id": "HAB.2.4",
+      "number": 4,
+      "text": "Oto jest nadęta i jego dusza nie jest w nim prosta, a sprawiedliwy będzie żył w swojej wierności.",
+      "sourceRefs": [
+        "orig.HAB.2.4"
+      ]
+    },
+    {
+      "id": "HAB.2.5",
+      "number": 5,
+      "text": "A ponadto wino jest zdradliwe; mąż jest pyszny i nie zazna spokoju, on, który poszerzył jak Szeol swoją duszę i jest jak śmierć, i nie nasyci się, i zebrał do siebie wszystkie narody, i zgromadził do siebie wszystkie ludy.",
+      "sourceRefs": [
+        "orig.HAB.2.5"
+      ]
+    },
+    {
+      "id": "HAB.2.6",
+      "number": 6,
+      "text": "Czy nie ci wszyscy podniosą przeciw niemu przypowieść i drwinę, zagadki o nim, i powiedzą: Biada temu, kto mnoży to, co nie jest jego — jak długo? — i obciąża siebie zastawami?",
+      "sourceRefs": [
+        "orig.HAB.2.6"
+      ]
+    },
+    {
+      "id": "HAB.2.7",
+      "number": 7,
+      "text": "Czy nie powstaną nagle twoi kąsający i obudzą się twoi wstrząsający tobą, i staniesz się dla nich łupami?",
+      "sourceRefs": [
+        "orig.HAB.2.7"
+      ]
+    },
+    {
+      "id": "HAB.2.8",
+      "number": 8,
+      "text": "Bo ty złupiłeś wiele narodów, złupią cię wszystkie pozostałe ludy, z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim.",
+      "sourceRefs": [
+        "orig.HAB.2.8"
+      ]
+    },
+    {
+      "id": "HAB.2.9",
+      "number": 9,
+      "text": "Biada temu, kto zdobywa niegodziwy zysk dla swojego domu, aby umieścić na wysokości swoje gniazdo, aby ocalić się z ręki zła!",
+      "sourceRefs": [
+        "orig.HAB.2.9"
+      ]
+    },
+    {
+      "id": "HAB.2.10",
+      "number": 10,
+      "text": "Uradziłeś wstyd swojemu domowi, wycinając wiele ludów, i grzeszysz przeciw swojej duszy.",
+      "sourceRefs": [
+        "orig.HAB.2.10"
+      ]
+    },
+    {
+      "id": "HAB.2.11",
+      "number": 11,
+      "text": "Bo kamień ze ściany zawoła, a belka z drewna odpowie mu.",
+      "sourceRefs": [
+        "orig.HAB.2.11"
+      ]
+    },
+    {
+      "id": "HAB.2.12",
+      "number": 12,
+      "text": "Biada budującemu miasto krwią i temu, kto umocnił gród nieprawością!",
+      "sourceRefs": [
+        "orig.HAB.2.12"
+      ]
+    },
+    {
+      "id": "HAB.2.13",
+      "number": 13,
+      "text": "Czy nie oto od PANA Zastępów: ludy będą się trudzić dla ognia, a narody będą się męczyć dla marności?",
+      "sourceRefs": [
+        "orig.HAB.2.13"
+      ]
+    },
+    {
+      "id": "HAB.2.14",
+      "number": 14,
+      "text": "Bo ziemia napełni się poznaniem chwały PANA, jak wody pokrywają morze.",
+      "sourceRefs": [
+        "orig.HAB.2.14"
+      ]
+    },
+    {
+      "id": "HAB.2.15",
+      "number": 15,
+      "text": "Biada temu, kto poi swojego bliźniego, dolewając swojego jadu, a także upajając, aby patrzeć na ich nagość!",
+      "sourceRefs": [
+        "orig.HAB.2.15"
+      ]
+    },
+    {
+      "id": "HAB.2.16",
+      "number": 16,
+      "text": "Nasyciłeś się hańbą zamiast chwały; pij także ty i pokaż napletek! Kielich prawicy PANA zwróci się przeciw tobie, a hańba będzie na twojej chwale.",
+      "sourceRefs": [
+        "orig.HAB.2.16"
+      ]
+    },
+    {
+      "id": "HAB.2.17",
+      "number": 17,
+      "text": "Bo przemoc Libanu okryje cię, a zniszczenie zwierząt przerazi je, z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim.",
+      "sourceRefs": [
+        "orig.HAB.2.17"
+      ]
+    },
+    {
+      "id": "HAB.2.18",
+      "number": 18,
+      "text": "Co pomoże posąg, że wyrzeźbił go jego twórca, odlew i nauczyciel kłamstwa, że twórca zaufał swojemu dziełu, aby czynić nieme bożki?",
+      "sourceRefs": [
+        "orig.HAB.2.18"
+      ]
+    },
+    {
+      "id": "HAB.2.19",
+      "number": 19,
+      "text": "Biada mówiącemu do drewna: Obudź się! do niemego kamienia: Przebudź się! Czy on nauczy? Oto jest pokryty złotem i srebrem, a żadnego tchnienia nie ma w jego wnętrzu.",
+      "sourceRefs": [
+        "orig.HAB.2.19"
+      ]
+    },
+    {
+      "id": "HAB.2.20",
+      "number": 20,
+      "text": "A PAN jest w swojej świętej świątyni — cisza przed Nim, cała ziemio!",
+      "sourceRefs": [
+        "orig.HAB.2.20"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.HAB.2.1",
+      "verseNumber": 1,
+      "text": "עַל־מִשְׁמַרְתִּ֣י אֶעֱמֹ֔דָה וְאֶֽתְיַצְּבָ֖ה עַל־מָצ֑וֹר וַאֲצַפֶּ֗ה לִרְאוֹת֙ מַה־יְדַבֶּר־בִּ֔י וּמָ֥ה אָשִׁ֖יב עַל־תּוֹכַחְתִּֽי ׃ Lematy: עַל (5921 a; HR); מִשְׁמַרְתִּ֣י (4931; HNcfsc/Sp1cs); אֶעֱמֹ֔דָה (5975; HVqh1cs); וְאֶֽתְיַצְּבָ֖ה (c/3320; HC/Vth1cs); עַל (5921 a; HR); מָצ֑וֹר (4692; HNcmsa); וַאֲצַפֶּ֗ה (c/6822; HC/Vpi1cs); לִרְאוֹת֙ (l/7200; HR/Vqc); מַה (4100; HTi); יְדַבֶּר (1696; HVpi3ms); בִּ֔י (b; HR/Sp1cs); וּמָ֥ה (c/4100; HC/Ti); אָשִׁ֖יב (7725; HVhi1cs); עַל (5921 a; HR); תּוֹכַחְתִּֽי (8433 b; HNcfsc/Sp1cs)."
+    },
+    {
+      "id": "orig.HAB.2.2",
+      "verseNumber": 2,
+      "text": "וַיַּעֲנֵ֤נִי יְהוָה֙ וַיֹּ֔אמֶר כְּת֣וֹב חָז֔וֹן וּבָאֵ֖ר עַל־הַלֻּח֑וֹת לְמַ֥עַן יָר֖וּץ ק֥וֹרֵא בֽוֹ ׃ Lematy: וַיַּעֲנֵ֤נִי (c/6030 b; HC/Vqw3ms/Sp1cs); יְהוָה֙ (3068; HNp); וַיֹּ֔אמֶר (c/559; HC/Vqw3ms); כְּת֣וֹב (3789; HVqv2ms); חָז֔וֹן (2377; HNcmsa); וּבָאֵ֖ר (c/874; HC/Vpv2ms); עַל (5921 a; HR); הַלֻּח֑וֹת (d/3871; HTd/Ncmpa); לְמַ֥עַן (4616; HR); יָר֖וּץ (7323; HVqi3ms); ק֥וֹרֵא (7121; HVqrmsa); בֽוֹ (b; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.HAB.2.3",
+      "verseNumber": 3,
+      "text": "כִּ֣י ע֤וֹד חָזוֹן֙ לַמּוֹעֵ֔ד וְיָפֵ֥חַ לַקֵּ֖ץ וְלֹ֣א יְכַזֵּ֑ב אִם־יִתְמַהְמָהּ֙ חַכֵּה־ל֔וֹ כִּֽי־בֹ֥א יָבֹ֖א לֹ֥א יְאַחֵֽר ׃ Lematy: כִּ֣י (3588 a; HC); ע֤וֹד (5750; HD); חָזוֹן֙ (2377; HNcmsa); לַמּוֹעֵ֔ד (l/4150; HRd/Ncmsa); וְיָפֵ֥חַ (c/6315; HC/Vhi3ms); לַקֵּ֖ץ (l/7093; HRd/Ncmsa); וְלֹ֣א (c/3808; HC/Tn); יְכַזֵּ֑ב (3576; HVpi3ms); אִם (518 a; HC); יִתְמַהְמָהּ֙ (4102; HVfi3ms); חַכֵּה (2442; HVpv2ms); ל֔וֹ (l; HR/Sp3ms); כִּֽי (3588 a; HC); בֹ֥א (935; HVqa); יָבֹ֖א (935; HVqi3ms); לֹ֥א (3808; HTn); יְאַחֵֽר (309; HVpi3ms)."
+    },
+    {
+      "id": "orig.HAB.2.4",
+      "verseNumber": 4,
+      "text": "הִנֵּ֣ה עֻפְּלָ֔ה לֹא־יָשְׁרָ֥ה נַפְשׁ֖וֹ בּ֑וֹ וְצַדִּ֖יק בֶּאֱמוּנָת֥וֹ יִחְיֶֽה ׃ Lematy: הִנֵּ֣ה (2009; HTm); עֻפְּלָ֔ה (6075 a; HVPp3fs); לֹא (3808; HTn); יָשְׁרָ֥ה (3474; HVqp3fs); נַפְשׁ֖וֹ (5315; HNcbsc/Sp3ms); בּ֑וֹ (b; HR/Sp3ms); וְצַדִּ֖יק (c/6662; HC/Aamsa); בֶּאֱמוּנָת֥וֹ (b/530; HR/Ncfsc/Sp3ms); יִחְיֶֽה (2421; HVqi3ms)."
+    },
+    {
+      "id": "orig.HAB.2.5",
+      "verseNumber": 5,
+      "text": "וְאַף֙ כִּֽי־הַיַּ֣יִן בּוֹגֵ֔ד גֶּ֥בֶר יָהִ֖יר וְלֹ֣א יִנְוֶ֑ה אֲשֶׁר֩ הִרְחִ֨יב כִּשְׁא֜וֹל נַפְשׁ֗וֹ וְה֤וּא כַמָּ֨וֶת֙ וְלֹ֣א יִשְׂבָּ֔ע וַיֶּאֱסֹ֤ף אֵלָיו֙ כָּל־הַגּוֹיִ֔ם וַיִּקְבֹּ֥ץ אֵלָ֖יו כָּל־הָעַמִּֽים ׃ Lematy: וְאַף֙ (c/637; HC/D); כִּֽי (3588 a; HC); הַיַּ֣יִן (d/3196; HTd/Ncmsa); בּוֹגֵ֔ד (898; HVqrmsa); גֶּ֥בֶר (1397; HNcmsa); יָהִ֖יר (3093; HAamsa); וְלֹ֣א (c/3808; HC/Tn); יִנְוֶ֑ה (5115 b; HVqi3ms); אֲשֶׁר֩ (834 a; HTr); הִרְחִ֨יב (7337; HVhp3ms); כִּשְׁא֜וֹל (k/7585; HR/Np); נַפְשׁ֗וֹ (5315; HNcbsc/Sp3ms); וְה֤וּא (c/1931; HC/Pp3ms); כַמָּ֨וֶת֙ (k/4194; HRd/Ncmsa); וְלֹ֣א (c/3808; HC/Tn); יִשְׂבָּ֔ע (7646; HVqi3ms); וַיֶּאֱסֹ֤ף (c/622; HC/Vqw3ms); אֵלָיו֙ (413; HR/Sp3ms); כָּל (3605; HNcmsc); הַגּוֹיִ֔ם (d/1471 a; HTd/Ncmpa); וַיִּקְבֹּ֥ץ (c/6908; HC/Vqw3ms); אֵלָ֖יו (413; HR/Sp3ms); כָּל (3605; HNcmsc); הָעַמִּֽים (d/5971 a; HTd/Ncmpa)."
+    },
+    {
+      "id": "orig.HAB.2.6",
+      "verseNumber": 6,
+      "text": "הֲלוֹא־אֵ֣לֶּה כֻלָּ֗ם עָלָיו֙ מָשָׁ֣ל יִשָּׂ֔אוּ וּמְלִיצָ֖ה חִיד֣וֹת ל֑וֹ וְיֹאמַ֗ר ה֚וֹי הַמַּרְבֶּ֣ה לֹּא־ל֔וֹ עַד־מָתַ֕י וּמַכְבִּ֥יד עָלָ֖יו עַבְטִֽיט ׃ Lematy: הֲלוֹא (i/3808; HTi/Tn); אֵ֣לֶּה (428; HPdxcp); כֻלָּ֗ם (3605; HNcmsc/Sp3mp); עָלָיו֙ (5921 a; HR/Sp3ms); מָשָׁ֣ל (4912; HNcmsa); יִשָּׂ֔אוּ (5375; HVqi3mp); וּמְלִיצָ֖ה (c/4426; HC/Ncfsa); חִיד֣וֹת (2420; HNcfpa); ל֑וֹ (l; HR/Sp3ms); וְיֹאמַ֗ר (c/559; HC/Vqi3ms); ה֚וֹי (1945; HTj); הַמַּרְבֶּ֣ה (d/7235 a; HTd/Vhrmsa); לֹּא (3808; HTn); ל֔וֹ (l; HR/Sp3ms); עַד (5704; HR); מָתַ֕י (4970; HTi); וּמַכְבִּ֥יד (c/3513; HC/Vhrmsa); עָלָ֖יו (5921 a; HR/Sp3ms); עַבְטִֽיט (5671; HNcmsa)."
+    },
+    {
+      "id": "orig.HAB.2.7",
+      "verseNumber": 7,
+      "text": "הֲל֣וֹא פֶ֗תַע יָק֨וּמוּ֙ נֹשְׁכֶ֔יךָ וְיִקְצ֖וּ מְזַעְזְעֶ֑יךָ וְהָיִ֥יתָ לִמְשִׁסּ֖וֹת לָֽמוֹ ׃ Lematy: הֲל֣וֹא (i/3808; HTi/Tn); פֶ֗תַע (6621; HD); יָק֨וּמוּ֙ (6965 b; HVqi3mp); נֹשְׁכֶ֔יךָ (5391 a; HVqrmpc/Sp2ms); וְיִקְצ֖וּ (c/6974; HC/Vqi3mp); מְזַעְזְעֶ֑יךָ (2111; HVlrmpc/Sp2ms); וְהָיִ֥יתָ (c/1961; HC/Vqq2ms); לִמְשִׁסּ֖וֹת (l/4933; HR/Ncfpa); לָֽמוֹ (l; HR/Sp3mp)."
+    },
+    {
+      "id": "orig.HAB.2.8",
+      "verseNumber": 8,
+      "text": "כִּֽי אַתָּ֤ה שַׁלּ֨וֹתָ֙ גּוֹיִ֣ם רַבִּ֔ים יְשָׁלּ֖וּךָ כָּל־יֶ֣תֶר עַמִּ֑ים מִדְּמֵ֤י אָדָם֙ וַחֲמַס־אֶ֔רֶץ קִרְיָ֖ה וְכָל־יֹ֥שְׁבֵי בָֽהּ ׃ פ Lematy: כִּֽי (3588 a; HC); אַתָּ֤ה (859 a; HPp2ms); שַׁלּ֨וֹתָ֙ (7997 b; HVqp2ms); גּוֹיִ֣ם (1471 a; HNcmpa); רַבִּ֔ים (7227 a; HAampa); יְשָׁלּ֖וּךָ (7997 b; HVqi3mp/Sp2ms); כָּל (3605; HNcmsc); יֶ֣תֶר (3499 a; HNcmsc); עַמִּ֑ים (5971 a; HNcmpa); מִדְּמֵ֤י (m/1818; HR/Ncmpc); אָדָם֙ (120; HNcmsa); וַחֲמַס (c/2555; HC/Ncmsc); אֶ֔רֶץ (776; HNcbsa); קִרְיָ֖ה (7151; HNcfsa); וְכָל (c/3605; HC/Ncmsc); יֹ֥שְׁבֵי (3427; HVqrmpc); בָֽהּ (b; HR/Sp3fs)."
+    },
+    {
+      "id": "orig.HAB.2.9",
+      "verseNumber": 9,
+      "text": "ה֗וֹי בֹּצֵ֛עַ בֶּ֥צַע רָ֖ע לְבֵית֑וֹ לָשׂ֤וּם בַּמָּרוֹם֙ קִנּ֔וֹ לְהִנָּצֵ֖ל מִכַּף־רָֽע ׃ Lematy: ה֗וֹי (1945; HTj); בֹּצֵ֛עַ (1214; HVqrmsa); בֶּ֥צַע (1215; HNcmsa); רָ֖ע (7451 a; HAamsa); לְבֵית֑וֹ (l/1004 b; HR/Ncmsc/Sp3ms); לָשׂ֤וּם (l/7760 a; HR/Vqc); בַּמָּרוֹם֙ (b/4791; HRd/Ncmsa); קִנּ֔וֹ (7064; HNcmsc/Sp3ms); לְהִנָּצֵ֖ל (l/5337; HR/VNc); מִכַּף (m/3709; HR/Ncfsc); רָֽע (7451 b; HAamsa)."
+    },
+    {
+      "id": "orig.HAB.2.10",
+      "verseNumber": 10,
+      "text": "יָעַ֥צְתָּ בֹּ֖שֶׁת לְבֵיתֶ֑ךָ קְצוֹת־עַמִּ֥ים רַבִּ֖ים וְחוֹטֵ֥א נַפְשֶֽׁךָ ׃ Lematy: יָעַ֥צְתָּ (3289; HVqp2ms); בֹּ֖שֶׁת (1322; HNcfsa); לְבֵיתֶ֑ךָ (l/1004 b; HR/Ncmsc/Sp2ms); קְצוֹת (7096; HVqc); עַמִּ֥ים (5971 a; HNcmpa); רַבִּ֖ים (7227 a; HAampa); וְחוֹטֵ֥א (c/2398; HC/Vqrmsa); נַפְשֶֽׁךָ (5315; HNcbsc/Sp2ms)."
+    },
+    {
+      "id": "orig.HAB.2.11",
+      "verseNumber": 11,
+      "text": "כִּי־אֶ֖בֶן מִקִּ֣יר תִּזְעָ֑ק וְכָפִ֖יס מֵעֵ֥ץ יַעֲנֶֽנָּה ׃ פ Lematy: כִּי (3588 a; HC); אֶ֖בֶן (68; HNcfsa); מִקִּ֣יר (m/7023; HR/Ncmsa); תִּזְעָ֑ק (2199; HVqi3fs); וְכָפִ֖יס (c/3714; HC/Ncmsa); מֵעֵ֥ץ (m/6086; HR/Ncmsa); יַעֲנֶֽנָּה (6030 b; HVqi3ms/Sp3fs)."
+    },
+    {
+      "id": "orig.HAB.2.12",
+      "verseNumber": 12,
+      "text": "ה֛וֹי בֹּנֶ֥ה עִ֖יר בְּדָמִ֑ים וְכוֹנֵ֥ן קִרְיָ֖ה בְּעַוְלָֽה ׃ Lematy: ה֛וֹי (1945; HTj); בֹּנֶ֥ה (1129; HVqrmsa); עִ֖יר (5892 b; HNcfsa); בְּדָמִ֑ים (b/1818; HR/Ncmpa); וְכוֹנֵ֥ן (c/3559 a; HC/Voq3ms); קִרְיָ֖ה (7151; HNcfsa); בְּעַוְלָֽה (b/5766 b; HR/Ncbsa)."
+    },
+    {
+      "id": "orig.HAB.2.13",
+      "verseNumber": 13,
+      "text": "הֲל֣וֹא הִנֵּ֔ה מֵאֵ֖ת יְהוָ֣ה צְבָא֑וֹת וְיִֽיגְע֤וּ עַמִּים֙ בְּדֵי־אֵ֔שׁ וּלְאֻמִּ֖ים בְּדֵי־רִ֥יק יִעָֽפוּ ׃ Lematy: הֲל֣וֹא (i/3808; HTi/Tn); הִנֵּ֔ה (2009; HTm); מֵאֵ֖ת (m/854; HR/R); יְהוָ֣ה (3068; HNp); צְבָא֑וֹת (6635 b; HNcbpa); וְיִֽיגְע֤וּ (c/3021; HC/Vqi3mp); עַמִּים֙ (5971 a; HNcmpa); בְּדֵי (b/1767; HR/Ncmsc); אֵ֔שׁ (784; HNcbsa); וּלְאֻמִּ֖ים (c/3816; HC/Ncmpa); בְּדֵי (b/1767; HR/Ncmsc); רִ֥יק (7385; HNcmsa); יִעָֽפוּ (3286; HVqi3mp)."
+    },
+    {
+      "id": "orig.HAB.2.14",
+      "verseNumber": 14,
+      "text": "כִּ֚י תִּמָּלֵ֣א הָאָ֔רֶץ לָדַ֖עַת אֶת־כְּב֣וֹד יְהוָ֑ה כַּמַּ֖יִם יְכַסּ֥וּ עַל־יָֽם ׃ ס Lematy: כִּ֚י (3588 a; HC); תִּמָּלֵ֣א (4390; HVNi3fs); הָאָ֔רֶץ (d/776; HTd/Ncbsa); לָדַ֖עַת (l/3045; HR/Vqc); אֶת (853; HTo); כְּב֣וֹד (3519; HNcbsc); יְהוָ֑ה (3068; HNp); כַּמַּ֖יִם (k/4325; HRd/Ncmpa); יְכַסּ֥וּ (3680; HVpi3mp); עַל (5921 a; HR); יָֽם (3220; HNcmsa)."
+    },
+    {
+      "id": "orig.HAB.2.15",
+      "verseNumber": 15,
+      "text": "ה֚וֹי מַשְׁקֵ֣ה רֵעֵ֔הוּ מְסַפֵּ֥חַ חֲמָתְךָ֖ וְאַ֣ף שַׁכֵּ֑ר לְמַ֥עַן הַבִּ֖יט עַל־מְעוֹרֵיהֶֽם ׃ Lematy: ה֚וֹי (1945; HTj); מַשְׁקֵ֣ה (8248; HVhrmsc); רֵעֵ֔הוּ (7453; HNcmsc/Sp3ms); מְסַפֵּ֥חַ (5596 a; HVprmsa); חֲמָתְךָ֖ (2573; HNcfsc/Sp2ms); וְאַ֣ף (c/637; HC/D); שַׁכֵּ֑ר (7937; HVpa); לְמַ֥עַן (4616; HR); הַבִּ֖יט (5027; HVhc); עַל (5921 a; HR); מְעוֹרֵיהֶֽם (4589; HNcmpc/Sp3mp)."
+    },
+    {
+      "id": "orig.HAB.2.16",
+      "verseNumber": 16,
+      "text": "שָׂבַ֤עְתָּ קָלוֹן֙ מִכָּב֔וֹד שְׁתֵ֥ה גַם־אַ֖תָּה וְהֵֽעָרֵ֑ל תִּסּ֣וֹב עָלֶ֗יךָ כּ֚וֹס יְמִ֣ין יְהוָ֔ה וְקִיקָל֖וֹן עַל־כְּבוֹדֶֽךָ ׃ Lematy: שָׂבַ֤עְתָּ (7646; HVqp2ms); קָלוֹן֙ (7036; HNcmsa); מִכָּב֔וֹד (m/3519; HR/Ncbsa); שְׁתֵ֥ה (8354; HVqv2ms); גַם (1571; HD); אַ֖תָּה (859 a; HPp2ms); וְהֵֽעָרֵ֑ל (c/6188; HC/VNv2ms); תִּסּ֣וֹב (5437; HVqi3fs); עָלֶ֗יךָ (5921 a; HR/Sp2ms); כּ֚וֹס (3563 a; HNcfsc); יְמִ֣ין (3225; HNcfsc); יְהוָ֔ה (3068; HNp); וְקִיקָל֖וֹן (c/7022; HC/Ncmsa); עַל (5921 a; HR); כְּבוֹדֶֽךָ (3519; HNcbsc/Sp2ms)."
+    },
+    {
+      "id": "orig.HAB.2.17",
+      "verseNumber": 17,
+      "text": "כִּ֣י חֲמַ֤ס לְבָנוֹן֙ יְכַסֶּ֔ךָּ וְשֹׁ֥ד בְּהֵמ֖וֹת יְחִיתַ֑ן מִדְּמֵ֤י אָדָם֙ וַחֲמַס־אֶ֔רֶץ קִרְיָ֖ה וְכָל־יֹ֥שְׁבֵי בָֽהּ ׃ ס Lematy: כִּ֣י (3588 a; HC); חֲמַ֤ס (2555; HNcmsc); לְבָנוֹן֙ (3844; HNp); יְכַסֶּ֔ךָּ (3680; HVpi3ms/Sp2ms); וְשֹׁ֥ד (c/7701; HC/Ncmsc); בְּהֵמ֖וֹת (929; HNcfpa); יְחִיתַ֑ן (2865; HVhi3ms/Sp3fp); מִדְּמֵ֤י (m/1818; HR/Ncmpc); אָדָם֙ (120; HNcmsa); וַחֲמַס (c/2555; HC/Ncmsc); אֶ֔רֶץ (776; HNcbsa); קִרְיָ֖ה (7151; HNcfsa); וְכָל (c/3605; HC/Ncmsc); יֹ֥שְׁבֵי (3427; HVqrmpc); בָֽהּ (b; HR/Sp3fs)."
+    },
+    {
+      "id": "orig.HAB.2.18",
+      "verseNumber": 18,
+      "text": "מָֽה־הוֹעִ֣יל פֶּ֗סֶל כִּ֤י פְסָלוֹ֙ יֹֽצְר֔וֹ מַסֵּכָ֖ה וּמ֣וֹרֶה שָּׁ֑קֶר כִּ֣י בָטַ֞ח יֹצֵ֤ר יִצְרוֹ֙ עָלָ֔יו לַעֲשׂ֖וֹת אֱלִילִ֥ים אִלְּמִֽים ׃ ס Lematy: מָֽה (4100; HTi); הוֹעִ֣יל (3276; HVhp3ms); פֶּ֗סֶל (6459; HNcmsa); כִּ֤י (3588 a; HC); פְסָלוֹ֙ (6458; HVqp3ms/Sp3ms); יֹֽצְר֔וֹ (3336; HVqrmsc/Sp3ms); מַסֵּכָ֖ה (4541 a; HNcfsa); וּמ֣וֹרֶה (c/3384 b; HC/Vhrmsa); שָּׁ֑קֶר (8267; HNcmsa); כִּ֣י (3588 a; HC); בָטַ֞ח (982; HVqp3ms); יֹצֵ֤ר (3335; HVqrmsa); יִצְרוֹ֙ (3336; HNcmsc/Sp3ms); עָלָ֔יו (5921 a; HR/Sp3ms); לַעֲשׂ֖וֹת (l/6213 a; HR/Vqc); אֱלִילִ֥ים (457; HNcmpa); אִלְּמִֽים (483; HAampa)."
+    },
+    {
+      "id": "orig.HAB.2.19",
+      "verseNumber": 19,
+      "text": "ה֣וֹי אֹמֵ֤ר לָעֵץ֙ הָקִ֔יצָה ע֖וּרִי לְאֶ֣בֶן דּוּמָ֑ם ה֣וּא יוֹרֶ֔ה הִנֵּה־ה֗וּא תָּפוּשׂ֙ זָהָ֣ב וָכֶ֔סֶף וְכָל־ר֖וּחַ אֵ֥ין בְּקִרְבּֽוֹ ׃ Lematy: ה֣וֹי (1945; HTj); אֹמֵ֤ר (559; HVqrmsa); לָעֵץ֙ (l/6086; HRd/Ncmsa); הָקִ֔יצָה (6974; HVhv2ms/Sh); ע֖וּרִי (5782; HVqv2fs); לְאֶ֣בֶן (l/68; HR/Ncfsc); דּוּמָ֑ם (1748; HNcmsa); ה֣וּא (1931; HPp3ms); יוֹרֶ֔ה (3384 b; HVhi3ms); הִנֵּה (2009; HTm); ה֗וּא (1931; HPp3ms); תָּפוּשׂ֙ (8610; HVqsmsa); זָהָ֣ב (2091; HNcmsa); וָכֶ֔סֶף (c/3701; HC/Ncmsa); וְכָל (c/3605; HC/Ncmsc); ר֖וּחַ (7307; HNcbsa); אֵ֥ין (369; HTn); בְּקִרְבּֽוֹ (b/7130; HR/Ncmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.HAB.2.20",
+      "verseNumber": 20,
+      "text": "וַֽיהוָ֖ה בְּהֵיכַ֣ל קָדְשׁ֑וֹ הַ֥ס מִפָּנָ֖יו כָּל־הָאָֽרֶץ ׃ פ Lematy: וַֽיהוָ֖ה (c/3068; HC/Np); בְּהֵיכַ֣ל (b/1964; HR/Ncmsc); קָדְשׁ֑וֹ (6944; HNcmsc/Sp3ms); הַ֥ס (2013; HTj); מִפָּנָ֖יו (m/6440; HR/Ncbpc/Sp3ms); כָּל (3605; HNcmsc); הָאָֽרֶץ (d/776; HTd/Ncbsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.HAB.2",
+      "title": "Warstwa Głębia",
+      "text": "- עַל־מִשְׁמַרְתִּ֣י אֶעֱמֹ֔דָה וְאֶֽתְיַצְּבָ֖ה עַל־מָצ֑וֹר וַאֲצַפֶּ֗ה לִרְאוֹת֙ מַה־יְדַבֶּר־בִּ֔י וּמָ֥ה אָשִׁ֖יב עַל־תּוֹכַחְתִּֽי ׃ (werset pierwszy) oddano „Na mojej straży stanę i stanę na warowni, i będę wypatrywał, aby zobaczyć, co powie do mnie i co odpowiem na moją naganę.” — karta decyzji YELLOW poniżej.\n- וַיַּעֲנֵ֤נִי יְהוָה֙ וַיֹּ֔אמֶר כְּת֣וֹב חָז֔וֹן וּבָאֵ֖ר עַל־הַלֻּח֑וֹת לְמַ֥עַן יָר֖וּץ ק֥וֹרֵא בֽוֹ ׃ (werset drugi) oddano „I odpowiedział mi PAN i powiedział: Zapisz widzenie i wypisz je wyraźnie na tablicach, aby czytający w nim biegł.” — karta decyzji YELLOW poniżej.\n- כִּ֣י ע֤וֹד חָזוֹן֙ לַמּוֹעֵ֔ד וְיָפֵ֥חַ לַקֵּ֖ץ וְלֹ֣א יְכַזֵּ֑ב אִם־יִתְמַהְמָהּ֙ חַכֵּה־ל֔וֹ כִּֽי־בֹ֥א יָבֹ֖א לֹ֥א יְאַחֵֽר ׃ (werset trzeci) oddano „Bo jeszcze widzenie jest na wyznaczony czas i śpieszy ku końcowi, i nie skłamie; jeśli się odwleka, czekaj na nie, bo przychodząc, przyjdzie i nie opóźni się.” — karta decyzji YELLOW poniżej.\n- הִנֵּ֣ה עֻפְּלָ֔ה לֹא־יָשְׁרָ֥ה נַפְשׁ֖וֹ בּ֑וֹ וְצַדִּ֖יק בֶּאֱמוּנָת֥וֹ יִחְיֶֽה ׃ (werset czwarty) oddano „Oto jest nadęta i jego dusza nie jest w nim prosta, a sprawiedliwy będzie żył w swojej wierności.” — karta decyzji YELLOW poniżej.\n- וְאַף֙ כִּֽי־הַיַּ֣יִן בּוֹגֵ֔ד גֶּ֥בֶר יָהִ֖יר וְלֹ֣א יִנְוֶ֑ה אֲשֶׁר֩ הִרְחִ֨יב כִּשְׁא֜וֹל נַפְשׁ֗וֹ וְה֤וּא כַמָּ֨וֶת֙ וְלֹ֣א יִשְׂבָּ֔ע וַיֶּאֱסֹ֤ף אֵלָיו֙ כָּל־הַגּוֹיִ֔ם וַיִּקְבֹּ֥ץ אֵלָ֖יו כָּל־הָעַמִּֽים ׃ (werset piąty) oddano „A ponadto wino jest zdradliwe; mąż jest pyszny i nie zazna spokoju, on, który poszerzył jak Szeol swoją duszę i jest jak śmierć, i nie nasyci się, i zebrał do siebie wszystkie narody, i zgromadził do siebie wszystkie ludy.” — karta decyzji YELLOW poniżej.\n- הֲלוֹא־אֵ֣לֶּה כֻלָּ֗ם עָלָיו֙ מָשָׁ֣ל יִשָּׂ֔אוּ וּמְלִיצָ֖ה חִיד֣וֹת ל֑וֹ וְיֹאמַ֗ר ה֚וֹי הַמַּרְבֶּ֣ה לֹּא־ל֔וֹ עַד־מָתַ֕י וּמַכְבִּ֥יד עָלָ֖יו עַבְטִֽיט ׃ (werset szósty) oddano „Czy nie ci wszyscy podniosą przeciw niemu przypowieść i drwinę, zagadki o nim, i powiedzą: Biada temu, kto mnoży to, co nie jest jego — jak długo? — i obciąża siebie zastawami?” — karta decyzji YELLOW poniżej.\n- הֲל֣וֹא פֶ֗תַע יָק֨וּמוּ֙ נֹשְׁכֶ֔יךָ וְיִקְצ֖וּ מְזַעְזְעֶ֑יךָ וְהָיִ֥יתָ לִמְשִׁסּ֖וֹת לָֽמוֹ ׃ (werset siódmy) oddano „Czy nie powstaną nagle twoi kąsający i obudzą się twoi wstrząsający tobą, i staniesz się dla nich łupami?” — karta decyzji YELLOW poniżej.\n- כִּֽי אַתָּ֤ה שַׁלּ֨וֹתָ֙ גּוֹיִ֣ם רַבִּ֔ים יְשָׁלּ֖וּךָ כָּל־יֶ֣תֶר עַמִּ֑ים מִדְּמֵ֤י אָדָם֙ וַחֲמַס־אֶ֔רֶץ קִרְיָ֖ה וְכָל־יֹ֥שְׁבֵי בָֽהּ ׃ פ (werset ósmy) oddano „Bo ty złupiłeś wiele narodów, złupią cię wszystkie pozostałe ludy, z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim.” — karta decyzji YELLOW poniżej.\n- ה֗וֹי בֹּצֵ֛עַ בֶּ֥צַע רָ֖ע לְבֵית֑וֹ לָשׂ֤וּם בַּמָּרוֹם֙ קִנּ֔וֹ לְהִנָּצֵ֖ל מִכַּף־רָֽע ׃ (werset dziewiąty) oddano „Biada temu, kto zdobywa niegodziwy zysk dla swojego domu, aby umieścić na wysokości swoje gniazdo, aby ocalić się z ręki zła!” — karta decyzji YELLOW poniżej.\n- יָעַ֥צְתָּ בֹּ֖שֶׁת לְבֵיתֶ֑ךָ קְצוֹת־עַמִּ֥ים רַבִּ֖ים וְחוֹטֵ֥א נַפְשֶֽׁךָ ׃ (werset dziesiąty) oddano „Uradziłeś wstyd swojemu domowi, wycinając wiele ludów, i grzeszysz przeciw swojej duszy.” — karta decyzji YELLOW poniżej.\n- כִּי־אֶ֖בֶן מִקִּ֣יר תִּזְעָ֑ק וְכָפִ֖יס מֵעֵ֥ץ יַעֲנֶֽנָּה ׃ פ (werset jedenasty) oddano „Bo kamień ze ściany zawoła, a belka z drewna odpowie mu.” — karta decyzji YELLOW poniżej.\n- ה֛וֹי בֹּנֶ֥ה עִ֖יר בְּדָמִ֑ים וְכוֹנֵ֥ן קִרְיָ֖ה בְּעַוְלָֽה ׃ (werset dwunasty) oddano „Biada budującemu miasto krwią i temu, kto umocnił gród nieprawością!” — karta decyzji YELLOW poniżej.\n- הֲל֣וֹא הִנֵּ֔ה מֵאֵ֖ת יְהוָ֣ה צְבָא֑וֹת וְיִֽיגְע֤וּ עַמִּים֙ בְּדֵי־אֵ֔שׁ וּלְאֻמִּ֖ים בְּדֵי־רִ֥יק יִעָֽפוּ ׃ (werset trzynasty) oddano „Czy nie oto od PANA Zastępów: ludy będą się trudzić dla ognia, a narody będą się męczyć dla marności?” — karta decyzji YELLOW poniżej.\n- כִּ֚י תִּמָּלֵ֣א הָאָ֔רֶץ לָדַ֖עַת אֶת־כְּב֣וֹד יְהוָ֑ה כַּמַּ֖יִם יְכַסּ֥וּ עַל־יָֽם ׃ ס (werset czternasty) oddano „Bo ziemia napełni się poznaniem chwały PANA, jak wody pokrywają morze.” — karta decyzji YELLOW poniżej.\n- ה֚וֹי מַשְׁקֵ֣ה רֵעֵ֔הוּ מְסַפֵּ֥חַ חֲמָתְךָ֖ וְאַ֣ף שַׁכֵּ֑ר לְמַ֥עַן הַבִּ֖יט עַל־מְעוֹרֵיהֶֽם ׃ (werset piętnasty) oddano „Biada temu, kto poi swojego bliźniego, dolewając swojego jadu, a także upajając, aby patrzeć na ich nagość!” — karta decyzji YELLOW poniżej.\n- שָׂבַ֤עְתָּ קָלוֹן֙ מִכָּב֔וֹד שְׁתֵ֥ה גַם־אַ֖תָּה וְהֵֽעָרֵ֑ל תִּסּ֣וֹב עָלֶ֗יךָ כּ֚וֹס יְמִ֣ין יְהוָ֔ה וְקִיקָל֖וֹן עַל־כְּבוֹדֶֽךָ ׃ (werset szesnasty) oddano „Nasyciłeś się hańbą zamiast chwały; pij także ty i pokaż napletek! Kielich prawicy PANA zwróci się przeciw tobie, a hańba będzie na twojej chwale.” — karta decyzji YELLOW poniżej.\n- כִּ֣י חֲמַ֤ס לְבָנוֹן֙ יְכַסֶּ֔ךָּ וְשֹׁ֥ד בְּהֵמ֖וֹת יְחִיתַ֑ן מִדְּמֵ֤י אָדָם֙ וַחֲמַס־אֶ֔רֶץ קִרְיָ֖ה וְכָל־יֹ֥שְׁבֵי בָֽהּ ׃ ס (werset siedemnasty) oddano „Bo przemoc Libanu okryje cię, a zniszczenie zwierząt przerazi je, z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim.” — karta decyzji YELLOW poniżej.\n- מָֽה־הוֹעִ֣יל פֶּ֗סֶל כִּ֤י פְסָלוֹ֙ יֹֽצְר֔וֹ מַסֵּכָ֖ה וּמ֣וֹרֶה שָּׁ֑קֶר כִּ֣י בָטַ֞ח יֹצֵ֤ר יִצְרוֹ֙ עָלָ֔יו לַעֲשׂ֖וֹת אֱלִילִ֥ים אִלְּמִֽים ׃ ס (werset osiemnasty) oddano „Co pomoże posąg, że wyrzeźbił go jego twórca, odlew i nauczyciel kłamstwa, że twórca zaufał swojemu dziełu, aby czynić nieme bożki?” — karta decyzji YELLOW poniżej.\n- ה֣וֹי אֹמֵ֤ר לָעֵץ֙ הָקִ֔יצָה ע֖וּרִי לְאֶ֣בֶן דּוּמָ֑ם ה֣וּא יוֹרֶ֔ה הִנֵּה־ה֗וּא תָּפוּשׂ֙ זָהָ֣ב וָכֶ֔סֶף וְכָל־ר֖וּחַ אֵ֥ין בְּקִרְבּֽוֹ ׃ (werset dziewiętnasty) oddano „Biada mówiącemu do drewna: Obudź się! do niemego kamienia: Przebudź się! Czy on nauczy? Oto jest pokryty złotem i srebrem, a żadnego tchnienia nie ma w jego wnętrzu.” — karta decyzji YELLOW poniżej.\n- וַֽיהוָ֖ה בְּהֵיכַ֣ל קָדְשׁ֑וֹ הַ֥ס מִפָּנָ֖יו כָּל־הָאָֽרֶץ ׃ פ (werset dwudziesty) oddano „A PAN jest w swojej świętej świątyni — cisza przed Nim, cała ziemio!” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje pięć razy — oddano je jako PAN, w tym w połączeniu יְהוָה צְבָאוֹת jako „PAN Zastępów” (werset trzynasty); forma יְהוִה (lemat Strong 3069) nie występuje. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Ketiw/qere miejsc ketiw/qere w pliku tego rozdziału nie ma.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — straż i warownia; co powie do mnie (werset pierwszy)\nPropozycja: „Na mojej straży stanę i stanę na warowni, i będę wypatrywał, aby zobaczyć, co powie do mnie i co odpowiem na moją naganę.” (rekomenduję). Alternatywa: „Na mojej straży stanę i postawię się na wieży strażniczej, i będę czuwał, aby zobaczyć, co powie we mnie i co odpowiem na moją skargę.”. Uzasadnienie: עַל־מִשְׁמַרְתִּי אֶעֱמֹדָה jako „na mojej straży stanę”; וְאֶתְיַצְּבָה עַל־מָצוֹר jako „i stanę na warowni”; וַאֲצַפֶּה לִרְאוֹת מַה־יְדַבֶּר־בִּי jako „i będę wypatrywał, aby zobaczyć, co powie do mnie” — przyimek בְּ w בִּי oddano „do”, do decyzji Prezesa; וּמָה אָשִׁיב עַל־תּוֹכַחְתִּי jako „i co odpowiem na moją naganę” — תּוֹכַחַת może znaczyć także „skarga, upomnienie”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 2 — zapisz widzenie na tablicach (werset drugi)\nPropozycja: „I odpowiedział mi PAN i powiedział: Zapisz widzenie i wypisz je wyraźnie na tablicach, aby czytający w nim biegł.” (rekomenduję). Alternatywa: „I odpowiedział mi PAN i rzekł: Zapisz widzenie i wyryj je czytelnie na tablicach, aby ten, kto je czyta, mógł biec.”. Uzasadnienie: וַיַּעֲנֵנִי יְהוָה וַיֹּאמֶר jako „i odpowiedział mi PAN i powiedział”, imię JHWH (Strong 3068) jako PAN; כְּתוֹב חָזוֹן וּבָאֵר עַל־הַלֻּחוֹת jako „zapisz widzenie i wypisz je wyraźnie na tablicach”; לְמַעַן יָרוּץ קוֹרֵא בוֹ jako „aby czytający w nim biegł” — בוֹ oddano dosłownie „w nim”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 3 — widzenie na wyznaczony czas; czekaj (werset trzeci)\nPropozycja: „Bo jeszcze widzenie jest na wyznaczony czas i śpieszy ku końcowi, i nie skłamie; jeśli się odwleka, czekaj na nie, bo przychodząc, przyjdzie i nie opóźni się.” (rekomenduję). Alternatywa: „Bo widzenie jest jeszcze na oznaczony czas i tchnie ku końcowi, a nie zawiedzie; choćby się odwlekało, czekaj na nie, bo z pewnością przyjdzie i nie zwlecze.”. Uzasadnienie: כִּי עוֹד חָזוֹן לַמּוֹעֵד jako „bo jeszcze widzenie jest na wyznaczony czas”; וְיָפֵחַ לַקֵּץ jako „i śpieszy ku końcowi” — czasownik יָפֵחַ może znaczyć także „tchnie”, do decyzji Prezesa; וְלֹא יְכַזֵּב jako „i nie skłamie”, negację zachowano; אִם־יִתְמַהְמָהּ חַכֵּה־לוֹ jako „jeśli się odwleka, czekaj na nie”; כִּי־בֹא יָבֹא לֹא יְאַחֵר jako „bo przychodząc, przyjdzie i nie opóźni się”, bezokolicznik wzmacniający oddano „przychodząc, przyjdzie”, negację zachowano. Status: YELLOW.\n\n### YELLOW 4 — nadęta dusza; sprawiedliwy i wierność (werset czwarty)\nPropozycja: „Oto jest nadęta i jego dusza nie jest w nim prosta, a sprawiedliwy będzie żył w swojej wierności.” (rekomenduję). Alternatywa: „Oto dusza jego jest pyszna i nie jest w nim prawa, a sprawiedliwy z wiary swojej żyć będzie.”. Uzasadnienie: הִנֵּה עֻפְּלָה לֹא־יָשְׁרָה נַפְשׁוֹ בוֹ jako „oto jest nadęta i jego dusza nie jest w nim prosta” — podmiotem orzeczeń w formie żeńskiej jest נֶפֶשׁ, negację zachowano; וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה jako „a sprawiedliwy będzie żył w swojej wierności” — אֱמוּנָה oddano „wierność”, alternatywnie „wiara”, do decyzji Prezesa, bez dopisywania treści doktrynalnej. Status: YELLOW.\n\n### YELLOW 5 — wino zdradliwe; dusza jak Szeol i śmierć (werset piąty)\nPropozycja: „A ponadto wino jest zdradliwe; mąż jest pyszny i nie zazna spokoju, on, który poszerzył jak Szeol swoją duszę i jest jak śmierć, i nie nasyci się, i zebrał do siebie wszystkie narody, i zgromadził do siebie wszystkie ludy.” (rekomenduję). Alternatywa: „A także wino jest zdrajcą; człowiek pyszny nie spocznie, który jak Szeol poszerzył swoją żądzę i jak śmierć nigdy się nie nasyca, i zebrał do siebie wszystkie narody, i zgromadził do siebie wszystkie ludy.”. Uzasadnienie: וְאַף כִּי־הַיַּיִן בּוֹגֵד jako „a ponadto wino jest zdradliwe”; גֶּבֶר יָהִיר וְלֹא יִנְוֶה jako „mąż jest pyszny i nie zazna spokoju”, negację zachowano; אֲשֶׁר הִרְחִיב כִּשְׁאוֹל נַפְשׁוֹ jako „który poszerzył jak Szeol swoją duszę” — nazwę שְׁאוֹל transliterowano „Szeol”, נֶפֶשׁ oddano „dusza”, do decyzji Prezesa; וְהוּא כַמָּוֶת וְלֹא יִשְׂבָּע jako „i jest jak śmierć, i nie nasyci się”; וַיֶּאֱסֹף אֵלָיו כָּל־הַגּוֹיִם וַיִּקְבֹּץ אֵלָיו כָּל־הָעַמִּים jako „i zebrał do siebie wszystkie narody, i zgromadził do siebie wszystkie ludy”, powtórzenie zachowano. Status: YELLOW.\n\n### YELLOW 6 — przypowieść i zagadki; biada mnożącemu cudze (werset szósty)\nPropozycja: „Czy nie ci wszyscy podniosą przeciw niemu przypowieść i drwinę, zagadki o nim, i powiedzą: Biada temu, kto mnoży to, co nie jest jego — jak długo? — i obciąża siebie zastawami?” (rekomenduję). Alternatywa: „Czyż nie wszyscy ci ułożą o nim przypowieść i szyderstwo, zagadki przeciw niemu, i powiedzą: Biada temu, kto gromadzi cudze — jak długo? — i obciąża się gęstym błotem?”. Uzasadnienie: הֲלוֹא־אֵלֶּה כֻלָּם עָלָיו מָשָׁל יִשָּׂאוּ jako „czy nie ci wszyscy podniosą przeciw niemu przypowieść”, pytanie zachowano; וּמְלִיצָה חִידוֹת לוֹ jako „i drwinę, zagadki o nim”; וְיֹאמַר הוֹי הַמַּרְבֶּה לֹּא־לוֹ עַד־מָתַי jako „i powiedzą: Biada temu, kto mnoży to, co nie jest jego — jak długo?”, negację i pytanie zachowano; וּמַכְבִּיד עָלָיו עַבְטִיט jako „i obciąża siebie zastawami” — עַבְטִיט jest wyrazem trudnym, oddano „zastawy”, alternatywnie „gęste błoto”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 7 — kąsający powstaną nagle; łup (werset siódmy)\nPropozycja: „Czy nie powstaną nagle twoi kąsający i obudzą się twoi wstrząsający tobą, i staniesz się dla nich łupami?” (rekomenduję). Alternatywa: „Czyż nie powstaną nagle twoi wierzyciele i nie obudzą się ci, którzy cię trapią, a ty staniesz się ich łupem?”. Uzasadnienie: הֲלוֹא פֶתַע יָקוּמוּ נֹשְׁכֶיךָ jako „czy nie powstaną nagle twoi kąsający”, pytanie zachowano — נֹשְׁכֶיךָ oddano dosłownie, alternatywnie „wierzyciele”, do decyzji Prezesa; וְיִקְצוּ מְזַעְזְעֶיךָ jako „i obudzą się twoi wstrząsający tobą”; וְהָיִיתָ לִמְשִׁסּוֹת לָמוֹ jako „i staniesz się dla nich łupami”. Status: YELLOW.\n\n### YELLOW 8 — złupiłeś narody; krew i przemoc (werset ósmy)\nPropozycja: „Bo ty złupiłeś wiele narodów, złupią cię wszystkie pozostałe ludy, z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim.” (rekomenduję). Alternatywa: „Ponieważ złupiłeś wiele narodów, wszystkie pozostałe ludy złupią ciebie, za krew ludzką i przemoc wobec kraju, miasta i wszystkich jego mieszkańców.”. Uzasadnienie: כִּי אַתָּה שַׁלּוֹתָ גּוֹיִם רַבִּים jako „bo ty złupiłeś wiele narodów”; יְשָׁלּוּךָ כָּל־יֶתֶר עַמִּים jako „złupią cię wszystkie pozostałe ludy”; מִדְּמֵי אָדָם וַחֲמַס־אֶרֶץ קִרְיָה וְכָל־יֹשְׁבֵי בָהּ jako „z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim” — אֶרֶץ oddano „ziemia”, do decyzji Prezesa; po wersecie w pliku stoi znak pe. Status: YELLOW.\n\n### YELLOW 9 — biada zyskowi; gniazdo na wysokości (werset dziewiąty)\nPropozycja: „Biada temu, kto zdobywa niegodziwy zysk dla swojego domu, aby umieścić na wysokości swoje gniazdo, aby ocalić się z ręki zła!” (rekomenduję). Alternatywa: „Biada temu, kto dla swojego domu zdobywa zły zysk, aby na wysokości umieścić swoje gniazdo i ocalić się od ręki nieszczęścia!”. Uzasadnienie: הוֹי בֹּצֵעַ בֶּצַע רָע לְבֵיתוֹ jako „biada temu, kto zdobywa niegodziwy zysk dla swojego domu”; לָשׂוּם בַּמָּרוֹם קִנּוֹ jako „aby umieścić na wysokości swoje gniazdo”; לְהִנָּצֵל מִכַּף־רָע jako „aby ocalić się z ręki zła” — רָע oddano „zło”, alternatywnie „nieszczęście”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 10 — wstyd domowi; wycinanie ludów (werset dziesiąty)\nPropozycja: „Uradziłeś wstyd swojemu domowi, wycinając wiele ludów, i grzeszysz przeciw swojej duszy.” (rekomenduję). Alternatywa: „Postanowiłeś wstyd dla swojego domu, wygubiwszy wiele ludów, i zgrzeszyłeś przeciw własnej duszy.”. Uzasadnienie: יָעַצְתָּ בֹּשֶׁת לְבֵיתֶךָ jako „uradziłeś wstyd swojemu domowi”; קְצוֹת־עַמִּים רַבִּים jako „wycinając wiele ludów”, bezokolicznik oddano imiesłowem; וְחוֹטֵא נַפְשֶׁךָ jako „i grzeszysz przeciw swojej duszy” — נֶפֶשׁ oddano „dusza”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 11 — kamień woła; belka odpowiada (werset jedenasty)\nPropozycja: „Bo kamień ze ściany zawoła, a belka z drewna odpowie mu.” (rekomenduję). Alternatywa: „Bo kamień ze ściany wołać będzie, a belka z drzewa mu odpowie.”. Uzasadnienie: כִּי־אֶבֶן מִקִּיר תִּזְעָק jako „bo kamień ze ściany zawoła”; וְכָפִיס מֵעֵץ יַעֲנֶנָּה jako „a belka z drewna odpowie mu” — כָּפִיס oddano „belka”, zaimek w יַעֲנֶנָּה odnosi się w pliku do kamienia w rodzaju żeńskim, po polsku „mu”, do decyzji Prezesa; po wersecie w pliku stoi znak pe. Status: YELLOW.\n\n### YELLOW 12 — biada miastu krwi i nieprawości (werset dwunasty)\nPropozycja: „Biada budującemu miasto krwią i temu, kto umocnił gród nieprawością!” (rekomenduję). Alternatywa: „Biada temu, kto buduje miasto na krwi i zakłada gród na nieprawości!”. Uzasadnienie: הוֹי בֹּנֶה עִיר בְּדָמִים jako „biada budującemu miasto krwią”; וְכוֹנֵן קִרְיָה בְּעַוְלָה jako „i temu, kto umocnił gród nieprawością” — forma וְכוֹנֵן w pliku jest czasem przeszłym, Przekład czyta tekst pliku bez zmian, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 13 — od PANA Zastępów; trud dla ognia i marności (werset trzynasty)\nPropozycja: „Czy nie oto od PANA Zastępów: ludy będą się trudzić dla ognia, a narody będą się męczyć dla marności?” (rekomenduję). Alternatywa: „Czyż nie pochodzi to od PANA Zastępów, że ludy trudzą się dla ognia, a narody męczą się na próżno?”. Uzasadnienie: הֲלוֹא הִנֵּה מֵאֵת יְהוָה צְבָאוֹת jako „czy nie oto od PANA Zastępów”, pytanie zachowano, imię JHWH jako PAN, צְבָאוֹת jako „Zastępów”, zdanie w pliku jest eliptyczne, do decyzji Prezesa; וְיִיגְעוּ עַמִּים בְּדֵי־אֵשׁ jako „ludy będą się trudzić dla ognia”; וּלְאֻמִּים בְּדֵי־רִיק יִעָפוּ jako „a narody będą się męczyć dla marności” — בְּדֵי oddano „dla”, רִיק oddano „marność”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 14 — ziemia pełna poznania chwały PANA (werset czternasty)\nPropozycja: „Bo ziemia napełni się poznaniem chwały PANA, jak wody pokrywają morze.” (rekomenduję). Alternatywa: „Bo ziemia będzie pełna poznania chwały PANA, jak wody okrywają morze.”. Uzasadnienie: כִּי תִמָּלֵא הָאָרֶץ לָדַעַת אֶת־כְּבוֹד יְהוָה jako „bo ziemia napełni się poznaniem chwały PANA”, imię JHWH jako PAN; כַּמַּיִם יְכַסּוּ עַל־יָם jako „jak wody pokrywają morze” — עַל־יָם oddano „morze” bez osobnego „nad”, do decyzji Prezesa; po wersecie w pliku stoi znak samekh. Status: YELLOW.\n\n### YELLOW 15 — biada pojącemu bliźniego; nagość (werset piętnasty)\nPropozycja: „Biada temu, kto poi swojego bliźniego, dolewając swojego jadu, a także upajając, aby patrzeć na ich nagość!” (rekomenduję). Alternatywa: „Biada temu, kto poi bliźniego, dolewając swojego gniewu, i upaja go, aby oglądać jego nagość!”. Uzasadnienie: הוֹי מַשְׁקֵה רֵעֵהוּ jako „biada temu, kto poi swojego bliźniego”; מְסַפֵּחַ חֲמָתְךָ jako „dolewając swojego jadu” — חֵמָה oddano „jad”, alternatywnie „gniew”, do decyzji Prezesa; וְאַף שַׁכֵּר jako „a także upajając”, bezokolicznik oddano imiesłowem; לְמַעַן הַבִּיט עַל־מְעוֹרֵיהֶם jako „aby patrzeć na ich nagość” — מְעוֹרֵיהֶם ma w pliku liczbę mnogą „ich”, Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 16 — hańba zamiast chwały; kielich prawicy PANA (werset szesnasty)\nPropozycja: „Nasyciłeś się hańbą zamiast chwały; pij także ty i pokaż napletek! Kielich prawicy PANA zwróci się przeciw tobie, a hańba będzie na twojej chwale.” (rekomenduję). Alternatywa: „Nasyciłeś się hańbą bardziej niż chwałą; pij i ty, i obnaż się! Kielich prawicy PANA obróci się przeciw tobie, a sromota okryje twoją chwałę.”. Uzasadnienie: שָׂבַעְתָּ קָלוֹן מִכָּבוֹד jako „nasyciłeś się hańbą zamiast chwały” — מִכָּבוֹד oddano „zamiast chwały”, alternatywnie „bardziej niż chwałą”, do decyzji Prezesa; שְׁתֵה גַם־אַתָּה וְהֵעָרֵל jako „pij także ty i pokaż napletek”, rozkazy zachowano; תִּסּוֹב עָלֶיךָ כּוֹס יְמִין יְהוָה jako „kielich prawicy PANA zwróci się przeciw tobie”, imię JHWH jako PAN; וְקִיקָלוֹן עַל־כְּבוֹדֶךָ jako „a hańba będzie na twojej chwale” — קִיקָלוֹן jest wyrazem trudnym, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 17 — przemoc Libanu; zniszczenie zwierząt (werset siedemnasty)\nPropozycja: „Bo przemoc Libanu okryje cię, a zniszczenie zwierząt przerazi je, z powodu krwi człowieka i przemocy wobec ziemi, miasta i wszystkich mieszkających w nim.” (rekomenduję). Alternatywa: „Bo przemoc wobec Libanu okryje cię, a zagłada zwierząt przerazi cię, za krew ludzką i przemoc wobec kraju, miasta i wszystkich jego mieszkańców.”. Uzasadnienie: כִּי חֲמַס לְבָנוֹן יְכַסֶּךָּ jako „bo przemoc Libanu okryje cię” — חֲמַס לְבָנוֹן oddano dosłownie, do decyzji Prezesa; וְשֹׁד בְּהֵמוֹת יְחִיתַן jako „a zniszczenie zwierząt przerazi je” — przyrostek w יְחִיתַן ma w pliku rodzaj żeński liczby mnogiej i odnosi się do zwierząt, Przekład czyta tekst pliku bez zmian; מִדְּמֵי אָדָם וַחֲמַס־אֶרֶץ קִרְיָה וְכָל־יֹשְׁבֵי בָהּ jak w wersecie ósmym, powtórzenie zachowano; po wersecie w pliku stoi znak samekh. Status: YELLOW.\n\n### YELLOW 18 — co pomoże posąg; nieme bożki (werset osiemnasty)\nPropozycja: „Co pomoże posąg, że wyrzeźbił go jego twórca, odlew i nauczyciel kłamstwa, że twórca zaufał swojemu dziełu, aby czynić nieme bożki?” (rekomenduję). Alternatywa: „Cóż pomoże rzeźba, którą wyrzeźbił jej twórca, odlewany posąg i nauczyciel kłamstwa, że twórca ufa swojemu dziełu, czyniąc nieme bożki?”. Uzasadnienie: מָה־הוֹעִיל פֶּסֶל jako „co pomoże posąg”, pytanie zachowano; כִּי פְסָלוֹ יֹצְרוֹ מַסֵּכָה וּמוֹרֶה שָּׁקֶר jako „że wyrzeźbił go jego twórca, odlew i nauczyciel kłamstwa”; כִּי בָטַח יֹצֵר יִצְרוֹ עָלָיו jako „że twórca zaufał swojemu dziełu” — עָלָיו oddano bez osobnego odpowiednika, do decyzji Prezesa; לַעֲשׂוֹת אֱלִילִים אִלְּמִים jako „aby czynić nieme bożki”; po wersecie w pliku stoi znak samekh. Status: YELLOW.\n\n### YELLOW 19 — biada mówiącemu do drewna i kamienia; brak tchnienia (werset dziewiętnasty)\nPropozycja: „Biada mówiącemu do drewna: Obudź się! do niemego kamienia: Przebudź się! Czy on nauczy? Oto jest pokryty złotem i srebrem, a żadnego tchnienia nie ma w jego wnętrzu.” (rekomenduję). Alternatywa: „Biada temu, kto mówi do drzewa: Obudź się! do niemego kamienia: Wstań! Czy on może nauczać? Oto pokryty jest złotem i srebrem, a nie ma w nim żadnego ducha.”. Uzasadnienie: הוֹי אֹמֵר לָעֵץ הָקִיצָה jako „biada mówiącemu do drewna: Obudź się!”; עוּרִי לְאֶבֶן דּוּמָם jako „do niemego kamienia: Przebudź się!” — rozkaz עוּרִי ma w pliku formę żeńską, zgodną z אֶבֶן; הוּא יוֹרֶה jako „czy on nauczy?”, pytanie zachowano; הִנֵּה־הוּא תָּפוּשׂ זָהָב וָכֶסֶף jako „oto jest pokryty złotem i srebrem”; וְכָל־רוּחַ אֵין בְּקִרְבּוֹ jako „a żadnego tchnienia nie ma w jego wnętrzu” — רוּחַ oddano „tchnienie”, alternatywnie „duch”, negację zachowano, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 20 — PAN w świętej świątyni; cisza ziemi (werset dwudziesty)\nPropozycja: „A PAN jest w swojej świętej świątyni — cisza przed Nim, cała ziemio!” (rekomenduję). Alternatywa: „Lecz PAN jest w swojej świętej świątyni; milcz przed Nim, cała ziemio!”. Uzasadnienie: וַיהוָה בְּהֵיכַל קָדְשׁוֹ jako „a PAN jest w swojej świętej świątyni”, imię JHWH jako PAN; הַס מִפָּנָיו כָּל־הָאָרֶץ jako „cisza przed Nim, cała ziemio” — הַס oddano rzeczownikiem „cisza”, alternatywnie rozkazem „milcz”, do decyzji Prezesa; po wersecie w pliku stoi znak pe. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.HAB.2",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od proroka stojącego na straży i na warowni, który wypatruje, co PAN powie. Odpowiedź każe zapisać widzenie wyraźnie na tablicach, bo widzenie jest na wyznaczony czas i nie skłamie, a sprawiedliwy będzie żył w swojej wierności. Potem idą zawołania „biada” jedno po drugim: nad mnożącym cudze, nad zyskiem i gniazdem na wysokości, nad miastem budowanym krwią, nad pojącym bliźniego i nad mówiącym do drewna i kamienia. Pośrodku stoi obietnica ziemi napełnionej poznaniem chwały PANA, a rozdział zamyka cisza całej ziemi przed PANEM w jego świętej świątyni.\n\nPytania: Czy stoję na straży i czekam na widzenie, czy sam je przyspieszam? Czy moje życie jest zapisane tak wyraźnie, że czytający może biec?\n\nGest na dziś: zapisz dziś wyraźnie jedną rzecz, którą usłyszałeś od Boga, i czekaj na nią bez skracania drogi.\n\nModlitwa: PANIE, który odpowiadasz stojącemu na straży, naucz mnie czekać na Twoje widzenie i żyć w wierności, a przed Tobą w Twojej świętej świątyni zachować ciszę. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

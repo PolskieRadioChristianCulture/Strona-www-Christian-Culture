@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ZEP",
+  "slug": "sofoniasza",
+  "bookName": "Księga Sofoniasza",
+  "shortRef": "So 3",
+  "chapter": 3,
+  "chapterTitle": "Księga Sofoniasza — Rozdział 3",
+  "expectedVerseCount": 20,
+  "edition": "bcc-pl",
+  "revision": "0.76.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-NAH1-HAG1"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/sofoniasza/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Biada miastu; książęta, prorocy i kapłani",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "PAN sprawiedliwy pośród niej; narody wytępione",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Oczekujcie Mnie; warga czysta ludów",
+      "startVerse": 8,
+      "endVerse": 10
+    },
+    {
+      "title": "Resztka pokorna; schronienie w imieniu PANA",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Córko Syjonu, wykrzykuj; PAN pośród ciebie",
+      "startVerse": 14,
+      "endVerse": 17
+    },
+    {
+      "title": "Zgromadzę zasmucenych; imię i chwała",
+      "startVerse": 18,
+      "endVerse": 20
+    }
+  ],
+  "verses": [
+    {
+      "id": "ZEP.3.1",
+      "number": 1,
+      "text": "Biada zbuntowanej i splugawionej, miastu ucisku!",
+      "sourceRefs": [
+        "orig.ZEP.3.1"
+      ]
+    },
+    {
+      "id": "ZEP.3.2",
+      "number": 2,
+      "text": "Nie słuchała głosu, nie przyjęła pouczenia; PANU nie zaufała, do swojego Boga się nie zbliżyła.",
+      "sourceRefs": [
+        "orig.ZEP.3.2"
+      ]
+    },
+    {
+      "id": "ZEP.3.3",
+      "number": 3,
+      "text": "Jej książęta pośród niej są ryczącymi lwami; jej sędziowie są wilkami wieczornymi, nie zostawiają nic do rana.",
+      "sourceRefs": [
+        "orig.ZEP.3.3"
+      ]
+    },
+    {
+      "id": "ZEP.3.4",
+      "number": 4,
+      "text": "Jej prorocy są lekkomyślni, ludźmi zdrady; jej kapłani splugawiają świętość, gwałcą Prawo.",
+      "sourceRefs": [
+        "orig.ZEP.3.4"
+      ]
+    },
+    {
+      "id": "ZEP.3.5",
+      "number": 5,
+      "text": "PAN sprawiedliwy pośród niej, nie czyni niesprawiedliwości; każdego rana wydaje swój sąd na światło, nie brak go; a niesprawiedliwy nie zna wstydu.",
+      "sourceRefs": [
+        "orig.ZEP.3.5"
+      ]
+    },
+    {
+      "id": "ZEP.3.6",
+      "number": 6,
+      "text": "Wytępiłem narody, ich baszty spustoszone; uczyniłem ich ulice pustymi, bez przechodnia; ich miasta zniszczone, bez człowieka, bez mieszkańca.",
+      "sourceRefs": [
+        "orig.ZEP.3.6"
+      ]
+    },
+    {
+      "id": "ZEP.3.7",
+      "number": 7,
+      "text": "Powiedziałem: Tylko bój się Mnie, przyjmij pouczenie, a jej mieszkanie nie zostanie wytępione, wszystko, co na nią zesłałem. Lecz wstali wcześnie i zepsuli wszystkie swoje czyny.",
+      "sourceRefs": [
+        "orig.ZEP.3.7"
+      ]
+    },
+    {
+      "id": "ZEP.3.8",
+      "number": 8,
+      "text": "Dlatego oczekujcie Mnie — oświadczenie PANA — do dnia, gdy powstanę do łupu; bo mój sąd: zgromadzić narody, zebrać królestwa, wylać na nich moje oburzenie, cały żar mojego gniewu; bo ogniem mojej zazdrości zostanie pochłonięta cała ziemia.",
+      "sourceRefs": [
+        "orig.ZEP.3.8"
+      ]
+    },
+    {
+      "id": "ZEP.3.9",
+      "number": 9,
+      "text": "Bo wtedy zmienię ludom wargę czystą, aby wszyscy wzywali imienia PANA, służąc Mu jednym ramieniem.",
+      "sourceRefs": [
+        "orig.ZEP.3.9"
+      ]
+    },
+    {
+      "id": "ZEP.3.10",
+      "number": 10,
+      "text": "Zza rzek Kusz moi czciciele, córka moich rozproszonych, przyniosą moją ofiarę.",
+      "sourceRefs": [
+        "orig.ZEP.3.10"
+      ]
+    },
+    {
+      "id": "ZEP.3.11",
+      "number": 11,
+      "text": "W tym dniu nie zawstydzisz się z powodu wszystkich swoich czynów, którymi zgrzeszyłaś przeciwko Mnie; bo wtedy usunę spośród ciebie pyszałków twojej pychy i nie będziesz się już wywyższać na mojej świętej górze.",
+      "sourceRefs": [
+        "orig.ZEP.3.11"
+      ]
+    },
+    {
+      "id": "ZEP.3.12",
+      "number": 12,
+      "text": "I pozostawię pośród ciebie lud pokorny i ubogi, i będą szukać schronienia w imieniu PANA.",
+      "sourceRefs": [
+        "orig.ZEP.3.12"
+      ]
+    },
+    {
+      "id": "ZEP.3.13",
+      "number": 13,
+      "text": "Resztka Izraela nie będzie czynić niesprawiedliwości, nie będą mówić kłamstwa, a w ich ustach nie znajdzie się język podstępu; bo oni będą paść się i leżeć, a nikt nie będzie straszył.",
+      "sourceRefs": [
+        "orig.ZEP.3.13"
+      ]
+    },
+    {
+      "id": "ZEP.3.14",
+      "number": 14,
+      "text": "Wykrzykuj, córko Syjonu; wznieście okrzyk, Izraelu; raduj się i wesel się całym sercem, córko Jerozolimy!",
+      "sourceRefs": [
+        "orig.ZEP.3.14"
+      ]
+    },
+    {
+      "id": "ZEP.3.15",
+      "number": 15,
+      "text": "PAN cofnął twoje sądy, odwrócił twojego wroga; Król Izraela, PAN, jest pośród ciebie; nie będziesz już bać się zła.",
+      "sourceRefs": [
+        "orig.ZEP.3.15"
+      ]
+    },
+    {
+      "id": "ZEP.3.16",
+      "number": 16,
+      "text": "W tym dniu powiedzą do Jerozolimy: Nie bój się, Syjonie, niech nie opadają twoje ręce.",
+      "sourceRefs": [
+        "orig.ZEP.3.16"
+      ]
+    },
+    {
+      "id": "ZEP.3.17",
+      "number": 17,
+      "text": "PAN, twój Bóg, pośród ciebie, Mocarz, który zbawia; będzie się radował tobą w radości, uciszy się w swojej miłości, będzie się weselił nad tobą okrzykiem.",
+      "sourceRefs": [
+        "orig.ZEP.3.17"
+      ]
+    },
+    {
+      "id": "ZEP.3.18",
+      "number": 18,
+      "text": "Zgromadzę od ciebie zasmucenych z powodu święta; byli na niej brzemieniem, hańbą.",
+      "sourceRefs": [
+        "orig.ZEP.3.18"
+      ]
+    },
+    {
+      "id": "ZEP.3.19",
+      "number": 19,
+      "text": "Oto Ja rozprawię się ze wszystkimi, którzy cię uciskają, w tym czasie; wybawię kulawą i zgromadzę rozproszoną, i uczynię ich chwałą i imieniem na całej ziemi ich hańby.",
+      "sourceRefs": [
+        "orig.ZEP.3.19"
+      ]
+    },
+    {
+      "id": "ZEP.3.20",
+      "number": 20,
+      "text": "W tym czasie przyprowadzę was, i w czasie, gdy was zgromadzę; bo uczynię was imieniem i chwałą wśród wszystkich ludów ziemi, gdy przywrócę waszą niewolę przed waszymi oczami, mówi PAN.",
+      "sourceRefs": [
+        "orig.ZEP.3.20"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ZEP.3.1",
+      "verseNumber": 1,
+      "text": "ה֥וֹי מֹרְאָ֖ה וְנִגְאָלָ֑ה הָעִ֖יר הַיּוֹנָֽה ׃ Lematy: ה֥וֹי (1945; HTj); מֹרְאָ֖ה (4754; HVqrfsa); וְנִגְאָלָ֑ה (c/1351; HC/VNsfsa); הָעִ֖יר (d/5892 b; HTd/Ncfsa); הַיּוֹנָֽה (d/3238; HTd/Vqrfsa)."
+    },
+    {
+      "id": "orig.ZEP.3.2",
+      "verseNumber": 2,
+      "text": "לֹ֤א שָֽׁמְעָה֙ בְּק֔וֹל לֹ֥א לָקְחָ֖ה מוּסָ֑ר בַּֽיהוָה֙ לֹ֣א בָטָ֔חָה אֶל־אֱלֹהֶ֖יהָ לֹ֥א קָרֵֽבָה ׃ Lematy: לֹ֤א (3808; HTn); שָֽׁמְעָה֙ (8085; HVqp3fs); בְּק֔וֹל (b/6963 a; HR/Ncmsa); לֹ֥א (3808; HTn); לָקְחָ֖ה (3947; HVqp3fs); מוּסָ֑ר (4148; HNcmsa); בַּֽיהוָה֙ (b/3068; HR/Np); לֹ֣א (3808; HTn); בָטָ֔חָה (982; HVqp3fs); אֶל (413; HR); אֱלֹהֶ֖יהָ (430; HNcmpc/Sp3fs); לֹ֥א (3808; HTn); קָרֵֽבָה (7126; HVqp3fs)."
+    },
+    {
+      "id": "orig.ZEP.3.3",
+      "verseNumber": 3,
+      "text": "שָׂרֶ֣יהָ בְקִרְבָּ֔הּ אֲרָי֖וֹת שֹֽׁאֲגִ֑ים שֹׁפְטֶ֨יהָ֙ זְאֵ֣בֵי עֶ֔רֶב לֹ֥א גָרְמ֖וּ לַבֹּֽקֶר ׃ Lematy: שָׂרֶ֣יהָ (8269; HNcmpc/Sp3fs); בְקִרְבָּ֔הּ (b/7130; HR/Ncmsc/Sp3fs); אֲרָי֖וֹת (738 a; HNcmpa); שֹֽׁאֲגִ֑ים (7580; HVqrmpa); שֹׁפְטֶ֨יהָ֙ (8199; HVqrmpc/Sp3fs); זְאֵ֣בֵי (2061; HNcmpc); עֶ֔רֶב (6153; HNcmsa); לֹ֥א (3808; HTn); גָרְמ֖וּ (1633 a; HVqp3cp); לַבֹּֽקֶר (l/1242; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.ZEP.3.4",
+      "verseNumber": 4,
+      "text": "נְבִיאֶ֨יהָ֙ פֹּֽחֲזִ֔ים אַנְשֵׁ֖י בֹּֽגְד֑וֹת כֹּהֲנֶ֨יהָ֙ חִלְּלוּ־קֹ֔דֶשׁ חָמְס֖וּ תּוֹרָֽה ׃ Lematy: נְבִיאֶ֨יהָ֙ (5030; HNcmpc/Sp3fs); פֹּֽחֲזִ֔ים (6348; HVqrmpa); אַנְשֵׁ֖י (376; HNcmpc); בֹּֽגְד֑וֹת (900; HNcfpa); כֹּהֲנֶ֨יהָ֙ (3548; HNcmpc/Sp3fs); חִלְּלוּ (2490 c; HVpp3cp); קֹ֔דֶשׁ (6944; HNcmsa); חָמְס֖וּ (2554; HVqp3cp); תּוֹרָֽה (8451; HNcfsa)."
+    },
+    {
+      "id": "orig.ZEP.3.5",
+      "verseNumber": 5,
+      "text": "יְהוָ֤ה צַדִּיק֙ בְּקִרְבָּ֔הּ לֹ֥א יַעֲשֶׂ֖ה עַוְלָ֑ה בַּבֹּ֨קֶר בַּבֹּ֜קֶר מִשְׁפָּט֨וֹ יִתֵּ֤ן לָאוֹר֙ לֹ֣א נֶעְדָּ֔ר וְלֹֽא־יוֹדֵ֥עַ עַוָּ֖ל בֹּֽשֶׁת ׃ Lematy: יְהוָ֤ה (3068; HNp); צַדִּיק֙ (6662; HAamsa); בְּקִרְבָּ֔הּ (b/7130; HR/Ncmsc/Sp3fs); לֹ֥א (3808; HTn); יַעֲשֶׂ֖ה (6213 a; HVqi3ms); עַוְלָ֑ה (5766 b; HNcbsa); בַּבֹּ֨קֶר (b/1242; HRd/Ncmsa); בַּבֹּ֜קֶר (b/1242; HRd/Ncmsa); מִשְׁפָּט֨וֹ (4941; HNcmsc/Sp3ms); יִתֵּ֤ן (5414; HVqi3ms); לָאוֹר֙ (l/216; HRd/Ncbsa); לֹ֣א (3808; HTn); נֶעְדָּ֔ר (5737 c; HVNp3ms); וְלֹֽא (c/3808; HC/Tn); יוֹדֵ֥עַ (3045; HVqrmsa); עַוָּ֖ל (5767; HNcmsa); בֹּֽשֶׁת (1322; HNcfsa)."
+    },
+    {
+      "id": "orig.ZEP.3.6",
+      "verseNumber": 6,
+      "text": "הִכְרַ֣תִּי גוֹיִ֗ם נָשַׁ֨מּוּ֙ פִּנּוֹתָ֔ם הֶחֱרַ֥בְתִּי חֽוּצוֹתָ֖ם מִבְּלִ֣י עוֹבֵ֑ר נִצְדּ֧וּ עָרֵיהֶ֛ם מִבְּלִי־אִ֖ישׁ מֵאֵ֥ין יוֹשֵֽׁב ׃ Lematy: הִכְרַ֣תִּי (3772; HVhp1cs); גוֹיִ֗ם (1471 a; HNcmpa); נָשַׁ֨מּוּ֙ (8074; HVNp3cp); פִּנּוֹתָ֔ם (6438; HNcfpc/Sp3mp); הֶחֱרַ֥בְתִּי (2717 b; HVhp1cs); חֽוּצוֹתָ֖ם (2351; HNcmpc/Sp3mp); מִבְּלִ֣י (m/1097; HR/Ncmsc); עוֹבֵ֑ר (5674 a; HVqrmsa); נִצְדּ֧וּ (6658 b; HVNp3cp); עָרֵיהֶ֛ם (5892 b; HNcfpc/Sp3mp); מִבְּלִי (m/1097; HR/Ncmsc); אִ֖ישׁ (376; HNcmsa); מֵאֵ֥ין (m/369; HR/Tn); יוֹשֵֽׁב (3427; HVqrmsa)."
+    },
+    {
+      "id": "orig.ZEP.3.7",
+      "verseNumber": 7,
+      "text": "אָמַ֜רְתִּי אַךְ־תִּירְאִ֤י אוֹתִי֙ תִּקְחִ֣י מוּסָ֔ר וְלֹֽא־יִכָּרֵ֣ת מְעוֹנָ֔הּ כֹּ֥ל אֲשֶׁר־פָּקַ֖דְתִּי עָלֶ֑יהָ אָכֵן֙ הִשְׁכִּ֣ימוּ הִשְׁחִ֔יתוּ כֹּ֖ל עֲלִילוֹתָֽם ׃ Lematy: אָמַ֜רְתִּי (559; HVqp1cs); אַךְ (389; HTa); תִּירְאִ֤י (3372; HVqi2fs); אוֹתִי֙ (853; HTo/Sp1cs); תִּקְחִ֣י (3947; HVqi2fs); מוּסָ֔ר (4148; HNcmsa); וְלֹֽא (c/3808; HC/Tn); יִכָּרֵ֣ת (3772; HVNi3ms); מְעוֹנָ֔הּ (4585; HNcbsc/Sp3fs); כֹּ֥ל (3605; HNcmsa); אֲשֶׁר (834 a; HTr); פָּקַ֖דְתִּי (6485 a; HVqp1cs); עָלֶ֑יהָ (5921 a; HR/Sp3fs); אָכֵן֙ (403; HD); הִשְׁכִּ֣ימוּ (7925; HVhp3cp); הִשְׁחִ֔יתוּ (7843; HVhp3cp); כֹּ֖ל (3605; HNcmsc); עֲלִילוֹתָֽם (5949; HNcfpc/Sp3mp)."
+    },
+    {
+      "id": "orig.ZEP.3.8",
+      "verseNumber": 8,
+      "text": "לָכֵ֤ן חַכּוּ־לִי֙ נְאֻם־יְהוָ֔ה לְי֖וֹם קוּמִ֣י לְעַ֑ד כִּ֣י מִשְׁפָּטִי֩ לֶאֱסֹ֨ף גּוֹיִ֜ם לְקָבְצִ֣י מַמְלָכ֗וֹת לִשְׁפֹּ֨ךְ עֲלֵיהֶ֤ם זַעְמִי֙ כֹּ֚ל חֲר֣וֹן אַפִּ֔י כִּ֚י בְּאֵ֣שׁ קִנְאָתִ֔י תֵּאָכֵ֖ל כָּל־הָאָֽרֶץ ׃ Lematy: לָכֵ֤ן (l/3651 c; HR/D); חַכּוּ (2442; HVpv2mp); לִי֙ (l; HR/Sp1cs); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); לְי֖וֹם (l/3117; HR/Ncmsc); קוּמִ֣י (6965 b; HVqc/Sp1cs); לְעַ֑ד (l/5706; HR/Ncmsa); כִּ֣י (3588 a; HC); מִשְׁפָּטִי֩ (4941; HNcmsc/Sp1cs); לֶאֱסֹ֨ף (l/622; HR/Vqc); גּוֹיִ֜ם (1471 a; HNcmpa); לְקָבְצִ֣י (l/6908; HR/Vqc/Sp1cs); מַמְלָכ֗וֹת (4467; HNcfpa); לִשְׁפֹּ֨ךְ (l/8210; HR/Vqc); עֲלֵיהֶ֤ם (5921 a; HR/Sp3mp); זַעְמִי֙ (2195; HNcmsc/Sp1cs); כֹּ֚ל (3605; HNcmsc); חֲר֣וֹן (2740; HNcmsc); אַפִּ֔י (639; HNcmsc/Sp1cs); כִּ֚י (3588 a; HC); בְּאֵ֣שׁ (b/784; HR/Ncbsc); קִנְאָתִ֔י (7068; HNcfsc/Sp1cs); תֵּאָכֵ֖ל (398; HVNi3fs); כָּל (3605; HNcmsc); הָאָֽרֶץ (d/776; HTd/Ncbsa)."
+    },
+    {
+      "id": "orig.ZEP.3.9",
+      "verseNumber": 9,
+      "text": "כִּֽי־אָ֛ז אֶהְפֹּ֥ךְ אֶל־עַמִּ֖ים שָׂפָ֣ה בְרוּרָ֑ה לִקְרֹ֤א כֻלָּם֙ בְּשֵׁ֣ם יְהוָ֔ה לְעָבְד֖וֹ שְׁכֶ֥ם אֶחָֽד ׃ Lematy: כִּֽי (3588 a; HC); אָ֛ז (227 a; HD); אֶהְפֹּ֥ךְ (2015; HVqi1cs); אֶל (413; HR); עַמִּ֖ים (5971 a; HNcmpa); שָׂפָ֣ה (8193; HNcfsa); בְרוּרָ֑ה (1305; HAafsa); לִקְרֹ֤א (l/7121; HR/Vqc); כֻלָּם֙ (3605; HNcmsc/Sp3mp); בְּשֵׁ֣ם (b/8034; HR/Ncmsc); יְהוָ֔ה (3068; HNp); לְעָבְד֖וֹ (l/5647; HR/Vqc/Sp3ms); שְׁכֶ֥ם (7926; HNcmsa); אֶחָֽד (259; HAcmsa)."
+    },
+    {
+      "id": "orig.ZEP.3.10",
+      "verseNumber": 10,
+      "text": "מֵעֵ֖בֶר לְנַֽהֲרֵי־כ֑וּשׁ עֲתָרַי֙ בַּת־פוּצַ֔י יוֹבִל֖וּן מִנְחָתִֽי ׃ Lematy: מֵעֵ֖בֶר (m/5676; HR/Ncmsa); לְנַֽהֲרֵי (l/5104; HR/Ncmpc); כ֑וּשׁ (3568 a; HNp); עֲתָרַי֙ (6282 a; HNcmpc/Sp1cs); בַּת (1323; HNcfsc); פוּצַ֔י (6327 a; HVqsmsc/Sp1cs); יוֹבִל֖וּן (2986; HVhi3mp/Sn); מִנְחָתִֽי (4503; HNcfsc/Sp1cs)."
+    },
+    {
+      "id": "orig.ZEP.3.11",
+      "verseNumber": 11,
+      "text": "בַּיּ֣וֹם הַה֗וּא לֹ֤א תֵב֨וֹשִׁי֙ מִכֹּ֣ל עֲלִילֹתַ֔יִךְ אֲשֶׁ֥ר פָּשַׁ֖עַתְּ בִּ֑י כִּי־אָ֣ז ׀ אָסִ֣יר מִקִּרְבֵּ֗ךְ עַלִּיזֵי֙ גַּאֲוָתֵ֔ךְ וְלֹֽא־תוֹסִ֧פִי לְגָבְהָ֛ה ע֖וֹד בְּהַ֥ר קָדְשִֽׁי ׃ Lematy: בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֗וּא (d/1931; HTd/Pp3ms); לֹ֤א (3808; HTn); תֵב֨וֹשִׁי֙ (954; HVqi2fs); מִכֹּ֣ל (m/3605; HR/Ncmsc); עֲלִילֹתַ֔יִךְ (5949; HNcfpc/Sp2fs); אֲשֶׁ֥ר (834 a; HTr); פָּשַׁ֖עַתְּ (6586; HVqp2fs); בִּ֑י (b; HR/Sp1cs); כִּי (3588 a; HC); אָ֣ז (227 a; HD); אָסִ֣יר (5493; HVhi1cs); מִקִּרְבֵּ֗ךְ (m/7130; HR/Ncmsc/Sp2fs); עַלִּיזֵי֙ (5947; HAampc); גַּאֲוָתֵ֔ךְ (1346; HNcfsc/Sp2fs); וְלֹֽא (c/3808; HC/Tn); תוֹסִ֧פִי (3254; HVhi2fs); לְגָבְהָ֛ה (l/1361; HR/Vqc); ע֖וֹד (5750; HD); בְּהַ֥ר (b/2022; HR/Ncmsc); קָדְשִֽׁי (6944; HNcmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.ZEP.3.12",
+      "verseNumber": 12,
+      "text": "וְהִשְׁאַרְתִּ֣י בְקִרְבֵּ֔ךְ עַ֥ם עָנִ֖י וָדָ֑ל וְחָס֖וּ בְּשֵׁ֥ם יְהוָֽה ׃ Lematy: וְהִשְׁאַרְתִּ֣י (c/7604; HC/Vhq1cs); בְקִרְבֵּ֔ךְ (b/7130; HR/Ncmsc/Sp2fs); עַ֥ם (5971 a; HNcmsa); עָנִ֖י (6041; HAamsa); וָדָ֑ל (c/1800; HC/Aamsa); וְחָס֖וּ (c/2620; HC/Vqq3cp); בְּשֵׁ֥ם (b/8034; HR/Ncmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.ZEP.3.13",
+      "verseNumber": 13,
+      "text": "שְׁאֵרִ֨ית יִשְׂרָאֵ֜ל לֹֽא־יַעֲשׂ֤וּ עַוְלָה֙ וְלֹא־יְדַבְּר֣וּ כָזָ֔ב וְלֹֽא־יִמָּצֵ֥א בְּפִיהֶ֖ם לְשׁ֣וֹן תַּרְמִ֑ית כִּֽי־הֵ֛מָּה יִרְע֥וּ וְרָבְצ֖וּ וְאֵ֥ין מַחֲרִֽיד ׃ ס Lematy: שְׁאֵרִ֨ית (7611; HNcfsc); יִשְׂרָאֵ֜ל (3478; HNp); לֹֽא (3808; HTn); יַעֲשׂ֤וּ (6213 a; HVqi3mp); עַוְלָה֙ (5766 b; HNcbsa); וְלֹא (c/3808; HC/Tn); יְדַבְּר֣וּ (1696; HVpi3mp); כָזָ֔ב (3577; HNcmsa); וְלֹֽא (c/3808; HC/Tn); יִמָּצֵ֥א (4672; HVNi3ms); בְּפִיהֶ֖ם (b/6310; HR/Ncmsc/Sp3mp); לְשׁ֣וֹן (3956; HNcbsc); תַּרְמִ֑ית (8649 b; HNcfsa); כִּֽי (3588 a; HC); הֵ֛מָּה (1992; HPp3mp); יִרְע֥וּ (7462 b; HVqi3mp); וְרָבְצ֖וּ (c/7257; HC/Vqq3cp); וְאֵ֥ין (c/369; HC/Tn); מַחֲרִֽיד (2729; HVhrmsa)."
+    },
+    {
+      "id": "orig.ZEP.3.14",
+      "verseNumber": 14,
+      "text": "רָנִּי֙ בַּת־צִיּ֔וֹן הָרִ֖יעוּ יִשְׂרָאֵ֑ל שִׂמְחִ֤י וְעָלְזִי֙ בְּכָל־לֵ֔ב בַּ֖ת יְרוּשָׁלִָֽם ׃ Lematy: רָנִּי֙ (7442 b; HVqv2fs); בַּת (1323; HNcfsc); צִיּ֔וֹן (6726; HNp); הָרִ֖יעוּ (7321; HVhv2mp); יִשְׂרָאֵ֑ל (3478; HNp); שִׂמְחִ֤י (8055; HVqv2fs); וְעָלְזִי֙ (c/5937; HC/Vqv2fs); בְּכָל (b/3605; HR/Ncmsc); לֵ֔ב (3820 a; HNcmsa); בַּ֖ת (1323; HNcfsc); יְרוּשָׁלִָֽם (3389; HNp)."
+    },
+    {
+      "id": "orig.ZEP.3.15",
+      "verseNumber": 15,
+      "text": "הֵסִ֤יר יְהוָה֙ מִשְׁפָּטַ֔יִךְ פִּנָּ֖ה אֹֽיְבֵ֑ךְ מֶ֣לֶךְ יִשְׂרָאֵ֤ל ׀ יְהוָה֙ בְּקִרְבֵּ֔ךְ לֹא־תִֽירְאִ֥י רָ֖ע עֽוֹד ׃ Lematy: הֵסִ֤יר (5493; HVhp3ms); יְהוָה֙ (3068; HNp); מִשְׁפָּטַ֔יִךְ (4941; HNcmpc/Sp2fs); פִּנָּ֖ה (6437; HVpp3ms); אֹֽיְבֵ֑ךְ (341; HVqrmsc/Sp2fs); מֶ֣לֶךְ (4428; HNcmsc); יִשְׂרָאֵ֤ל (3478; HNp); יְהוָה֙ (3068; HNp); בְּקִרְבֵּ֔ךְ (b/7130; HR/Ncmsc/Sp2fs); לֹא (3808; HTn); תִֽירְאִ֥י (3372; HVqi2fs); רָ֖ע (7451 b; HAamsa); עֽוֹד (5750; HD)."
+    },
+    {
+      "id": "orig.ZEP.3.16",
+      "verseNumber": 16,
+      "text": "בַּיּ֣וֹם הַה֔וּא יֵאָמֵ֥ר לִירֽוּשָׁלִַ֖ם אַל־תִּירָ֑אִי צִיּ֖וֹן אַל־יִרְפּ֥וּ יָדָֽיִךְ ׃ Lematy: בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֔וּא (d/1931; HTd/Pp3ms); יֵאָמֵ֥ר (559; HVNi3ms); לִירֽוּשָׁלִַ֖ם (l/3389; HR/Np); אַל (408; HTn); תִּירָ֑אִי (3372; HVqj2fs); צִיּ֖וֹן (6726; HNp); אַל (408; HTn); יִרְפּ֥וּ (7503; HVqj3mp); יָדָֽיִךְ (3027; HNcbdc/Sp2fs)."
+    },
+    {
+      "id": "orig.ZEP.3.17",
+      "verseNumber": 17,
+      "text": "יְהוָ֧ה אֱלֹהַ֛יִךְ בְּקִרְבֵּ֖ך גִּבּ֣וֹר יוֹשִׁ֑יעַ יָשִׂ֨ישׂ עָלַ֜יִךְ בְּשִׂמְחָ֗ה יַחֲרִישׁ֙ בְּאַ֣הֲבָת֔וֹ יָגִ֥יל עָלַ֖יִךְ בְּרִנָּֽה ׃ Lematy: יְהוָ֧ה (3068; HNp); אֱלֹהַ֛יִךְ (430; HNcmpc/Sp2fs); בְּקִרְבֵּ֖ך (b/7130; HR/Ncmsc/Sp2fs); גִּבּ֣וֹר (1368; HAamsa); יוֹשִׁ֑יעַ (3467; HVhi3ms); יָשִׂ֨ישׂ (7797; HVqi3ms); עָלַ֜יִךְ (5921 a; HR/Sp2fs); בְּשִׂמְחָ֗ה (b/8057; HR/Ncfsa); יַחֲרִישׁ֙ (2790 b; HVhi3ms); בְּאַ֣הֲבָת֔וֹ (b/160; HR/Ncfsc/Sp3ms); יָגִ֥יל (1523; HVqi3ms); עָלַ֖יִךְ (5921 a; HR/Sp2fs); בְּרִנָּֽה (b/7440; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.ZEP.3.18",
+      "verseNumber": 18,
+      "text": "נוּגֵ֧י מִמּוֹעֵ֛ד אָסַ֖פְתִּי מִמֵּ֣ךְ הָי֑וּ מַשְׂאֵ֥ת עָלֶ֖יהָ חֶרְפָּֽה ׃ Lematy: נוּגֵ֧י (3013; HVNrmpc); מִמּוֹעֵ֛ד (m/4150; HR/Ncmsa); אָסַ֖פְתִּי (622; HVqp1cs); מִמֵּ֣ךְ (4480 a; HR/Sp2fs); הָי֑וּ (1961; HVqp3cp); מַשְׂאֵ֥ת (4864; HNcfsa); עָלֶ֖יהָ (5921 a; HR/Sp3fs); חֶרְפָּֽה (2781; HNcfsa)."
+    },
+    {
+      "id": "orig.ZEP.3.19",
+      "verseNumber": 19,
+      "text": "הִנְנִ֥י עֹשֶׂ֛ה אֶת־כָּל־מְעַנַּ֖יִךְ בָּעֵ֣ת הַהִ֑יא וְהוֹשַׁעְתִּ֣י אֶת־הַצֹּלֵעָ֗ה וְהַנִּדָּחָה֙ אֲקַבֵּ֔ץ וְשַׂמְתִּים֙ לִתְהִלָּ֣ה וּלְשֵׁ֔ם בְּכָל־הָאָ֖רֶץ בָּשְׁתָּֽם ׃ Lematy: הִנְנִ֥י (2005; HTm/Sp1cs); עֹשֶׂ֛ה (6213 a; HVqrmsa); אֶת (853; HTo); כָּל (3605; HNcmsc); מְעַנַּ֖יִךְ (6031 b; HVprmpc/Sp2fs); בָּעֵ֣ת (b/6256; HRd/Ncbsa); הַהִ֑יא (d/1931; HTd/Pp3fs); וְהוֹשַׁעְתִּ֣י (c/3467; HC/Vhq1cs); אֶת (853; HTo); הַצֹּלֵעָ֗ה (d/6760; HTd/Vqrfsa); וְהַנִּדָּחָה֙ (c/d/5080; HC/Td/VNsfsa); אֲקַבֵּ֔ץ (6908; HVpi1cs); וְשַׂמְתִּים֙ (c/7760 a; HC/Vqq1cs/Sp3mp); לִתְהִלָּ֣ה (l/8416; HR/Ncfsa); וּלְשֵׁ֔ם (c/l/8034; HC/R/Ncmsa); בְּכָל (b/3605; HR/Ncmsc); הָאָ֖רֶץ (d/776; HTd/Ncbsa); בָּשְׁתָּֽם (1322; HNcfsc/Sp3mp)."
+    },
+    {
+      "id": "orig.ZEP.3.20",
+      "verseNumber": 20,
+      "text": "בָּעֵ֤ת הַהִיא֙ אָבִ֣יא אֶתְכֶ֔ם וּבָעֵ֖ת קַבְּצִ֣י אֶתְכֶ֑ם כִּֽי־אֶתֵּ֨ן אֶתְכֶ֜ם לְשֵׁ֣ם וְלִתְהִלָּ֗ה בְּכֹל֙ עַמֵּ֣י הָאָ֔רֶץ בְּשׁוּבִ֧י אֶת־שְׁבוּתֵיכֶ֛ם לְעֵינֵיכֶ֖ם אָמַ֥ר יְהוָֽה ׃ Lematy: בָּעֵ֤ת (b/6256; HRd/Ncbsa); הַהִיא֙ (d/1931; HTd/Pp3fs); אָבִ֣יא (935; HVhi1cs); אֶתְכֶ֔ם (853; HTo/Sp2mp); וּבָעֵ֖ת (c/b/6256; HC/Rd/Ncbsa); קַבְּצִ֣י (6908; HVpc/Sp1cs); אֶתְכֶ֑ם (853; HTo/Sp2mp); כִּֽי (3588 a; HC); אֶתֵּ֨ן (5414; HVqi1cs); אֶתְכֶ֜ם (853; HTo/Sp2mp); לְשֵׁ֣ם (l/8034; HR/Ncmsa); וְלִתְהִלָּ֗ה (c/l/8416; HC/R/Ncfsa); בְּכֹל֙ (b/3605; HR/Ncmsc); עַמֵּ֣י (5971 a; HNcmpc); הָאָ֔רֶץ (d/776; HTd/Ncbsa); בְּשׁוּבִ֧י (b/7725; HR/Vqc/Sp1cs); אֶת (853; HTo); שְׁבוּתֵיכֶ֛ם (7622; HNcfpc/Sp2mp); לְעֵינֵיכֶ֖ם (l/5869 a; HR/Ncbdc/Sp2mp); אָמַ֥ר (559; HVqp3ms); יְהוָֽה (3068; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ZEP.3",
+      "title": "Warstwa Głębia",
+      "text": "- ה֥וֹי מֹרְאָ֖ה וְנִגְאָלָ֑ה הָעִ֖יר הַיּוֹנָֽה ׃ (werset pierwszy) oddano „Biada zbuntowanej i splugawionej, miastu ucisku!” — karta decyzji YELLOW poniżej.\n- לֹ֤א שָֽׁמְעָה֙ בְּק֔וֹל לֹ֥א לָקְחָ֖ה מוּסָ֑ר בַּֽיהוָה֙ לֹ֣א בָטָ֔חָה אֶל־אֱלֹהֶ֖יהָ לֹ֥א קָרֵֽבָה ׃ (werset drugi) oddano „Nie słuchała głosu, nie przyjęła pouczenia; PANU nie zaufała, do swojego Boga się nie zbliżyła.” — karta decyzji YELLOW poniżej.\n- שָׂרֶ֣יהָ בְקִרְבָּ֔הּ אֲרָי֖וֹת שֹֽׁאֲגִ֑ים שֹׁפְטֶ֨יהָ֙ זְאֵ֣בֵי עֶ֔רֶב לֹ֥א גָרְמ֖וּ לַבֹּֽקֶר ׃ (werset trzeci) oddano „Jej książęta pośród niej są ryczącymi lwami; jej sędziowie są wilkami wieczornymi, nie zostawiają nic do rana.” — karta decyzji YELLOW poniżej.\n- נְבִיאֶ֨יהָ֙ פֹּֽחֲזִ֔ים אַנְשֵׁ֖י בֹּֽגְד֑וֹת כֹּהֲנֶ֨יהָ֙ חִלְּלוּ־קֹ֔דֶשׁ חָמְס֖וּ תּוֹרָֽה ׃ (werset czwarty) oddano „Jej prorocy są lekkomyślni, ludźmi zdrady; jej kapłani splugawiają świętość, gwałcą Prawo.” — karta decyzji YELLOW poniżej.\n- יְהוָ֤ה צַדִּיק֙ בְּקִרְבָּ֔הּ לֹ֥א יַעֲשֶׂ֖ה עַוְלָ֑ה בַּבֹּ֨קֶר בַּבֹּ֜קֶר מִשְׁפָּט֨וֹ יִתֵּ֤ן לָאוֹר֙ לֹ֣א נֶעְדָּ֔ר וְלֹֽא־יוֹדֵ֥עַ עַוָּ֖ל בֹּֽשֶׁת ׃ (werset piąty) oddano „PAN sprawiedliwy pośród niej, nie czyni niesprawiedliwości; każdego rana wydaje swój sąd na światło, nie brak go; a niesprawiedliwy nie zna wstydu.” — karta decyzji YELLOW poniżej.\n- הִכְרַ֣תִּי גוֹיִ֗ם נָשַׁ֨מּוּ֙ פִּנּוֹתָ֔ם הֶחֱרַ֥בְתִּי חֽוּצוֹתָ֖ם מִבְּלִ֣י עוֹבֵ֑ר נִצְדּ֧וּ עָרֵיהֶ֛ם מִבְּלִי־אִ֖ישׁ מֵאֵ֥ין יוֹשֵֽׁב ׃ (werset szósty) oddano „Wytępiłem narody, ich baszty spustoszone; uczyniłem ich ulice pustymi, bez przechodnia; ich miasta zniszczone, bez człowieka, bez mieszkańca.” — karta decyzji YELLOW poniżej.\n- אָמַ֜רְתִּי אַךְ־תִּירְאִ֤י אוֹתִי֙ תִּקְחִ֣י מוּסָ֔ר וְלֹֽא־יִכָּרֵ֣ת מְעוֹנָ֔הּ כֹּ֥ל אֲשֶׁר־פָּקַ֖דְתִּי עָלֶ֑יהָ אָכֵן֙ הִשְׁכִּ֣ימוּ הִשְׁחִ֔יתוּ כֹּ֖ל עֲלִילוֹתָֽם ׃ (werset siódmy) oddano „Powiedziałem: Tylko bój się Mnie, przyjmij pouczenie, a jej mieszkanie nie zostanie wytępione, wszystko, co na nią zesłałem. Lecz wstali wcześnie i zepsuli wszystkie swoje czyny.” — karta decyzji YELLOW poniżej.\n- לָכֵ֤ן חַכּוּ־לִי֙ נְאֻם־יְהוָ֔ה לְי֖וֹם קוּמִ֣י לְעַ֑ד כִּ֣י מִשְׁפָּטִי֩ לֶאֱסֹ֨ף גּוֹיִ֜ם לְקָבְצִ֣י מַמְלָכ֗וֹת לִשְׁפֹּ֨ךְ עֲלֵיהֶ֤ם זַעְמִי֙ כֹּ֚ל חֲר֣וֹן אַפִּ֔י כִּ֚י בְּאֵ֣שׁ קִנְאָתִ֔י תֵּאָכֵ֖ל כָּל־הָאָֽרֶץ ׃ (werset ósmy) oddano „Dlatego oczekujcie Mnie — oświadczenie PANA — do dnia, gdy powstanę do łupu; bo mój sąd: zgromadzić narody, zebrać królestwa, wylać na nich moje oburzenie, cały żar mojego gniewu; bo ogniem mojej zazdrości zostanie pochłonięta cała ziemia.” — karta decyzji YELLOW poniżej.\n- כִּֽי־אָ֛ז אֶהְפֹּ֥ךְ אֶל־עַמִּ֖ים שָׂפָ֣ה בְרוּרָ֑ה לִקְרֹ֤א כֻלָּם֙ בְּשֵׁ֣ם יְהוָ֔ה לְעָבְד֖וֹ שְׁכֶ֥ם אֶחָֽד ׃ (werset dziewiąty) oddano „Bo wtedy zmienię ludom wargę czystą, aby wszyscy wzywali imienia PANA, służąc Mu jednym ramieniem.” — karta decyzji YELLOW poniżej.\n- מֵעֵ֖בֶר לְנַֽהֲרֵי־כ֑וּשׁ עֲתָרַי֙ בַּת־פוּצַ֔י יוֹבִל֖וּן מִנְחָתִֽי ׃ (werset dziesiąty) oddano „Zza rzek Kusz moi czciciele, córka moich rozproszonych, przyniosą moją ofiarę.” — karta decyzji YELLOW poniżej.\n- בַּיּ֣וֹם הַה֗וּא לֹ֤א תֵב֨וֹשִׁי֙ מִכֹּ֣ל עֲלִילֹתַ֔יִךְ אֲשֶׁ֥ר פָּשַׁ֖עַתְּ בִּ֑י כִּי־אָ֣ז ׀ אָסִ֣יר מִקִּרְבֵּ֗ךְ עַלִּיזֵי֙ גַּאֲוָתֵ֔ךְ וְלֹֽא־תוֹסִ֧פִי לְגָבְהָ֛ה ע֖וֹד בְּהַ֥ר קָדְשִֽׁי ׃ (werset jedenasty) oddano „W tym dniu nie zawstydzisz się z powodu wszystkich swoich czynów, którymi zgrzeszyłaś przeciwko Mnie; bo wtedy usunę spośród ciebie pyszałków twojej pychy i nie będziesz się już wywyższać na mojej świętej górze.” — karta decyzji YELLOW poniżej.\n- וְהִשְׁאַרְתִּ֣י בְקִרְבֵּ֔ךְ עַ֥ם עָנִ֖י וָדָ֑ל וְחָס֖וּ בְּשֵׁ֥ם יְהוָֽה ׃ (werset dwunasty) oddano „I pozostawię pośród ciebie lud pokorny i ubogi, i będą szukać schronienia w imieniu PANA.” — karta decyzji YELLOW poniżej.\n- שְׁאֵרִ֨ית יִשְׂרָאֵ֜ל לֹֽא־יַעֲשׂ֤וּ עַוְלָה֙ וְלֹא־יְדַבְּר֣וּ כָזָ֔ב וְלֹֽא־יִמָּצֵ֥א בְּפִיהֶ֖ם לְשׁ֣וֹן תַּרְמִ֑ית כִּֽי־הֵ֛מָּה יִרְע֥וּ וְרָבְצ֖וּ וְאֵ֥ין מַחֲרִֽיד ׃ ס (werset trzynasty) oddano „Resztka Izraela nie będzie czynić niesprawiedliwości, nie będą mówić kłamstwa, a w ich ustach nie znajdzie się język podstępu; bo oni będą paść się i leżeć, a nikt nie będzie straszył.” — karta decyzji YELLOW poniżej.\n- רָנִּי֙ בַּת־צִיּ֔וֹן הָרִ֖יעוּ יִשְׂרָאֵ֑ל שִׂמְחִ֤י וְעָלְזִי֙ בְּכָל־לֵ֔ב בַּ֖ת יְרוּשָׁלִָֽם ׃ (werset czternasty) oddano „Wykrzykuj, córko Syjonu; wznieście okrzyk, Izraelu; raduj się i wesel się całym sercem, córko Jerozolimy!” — karta decyzji YELLOW poniżej.\n- הֵסִ֤יר יְהוָה֙ מִשְׁפָּטַ֔יִךְ פִּנָּ֖ה אֹֽיְבֵ֑ךְ מֶ֣לֶךְ יִשְׂרָאֵ֤ל ׀ יְהוָה֙ בְּקִרְבֵּ֔ךְ לֹא־תִֽירְאִ֥י רָ֖ע עֽוֹד ׃ (werset piętnasty) oddano „PAN cofnął twoje sądy, odwrócił twojego wroga; Król Izraela, PAN, jest pośród ciebie; nie będziesz już bać się zła.” — karta decyzji YELLOW poniżej.\n- בַּיּ֣וֹם הַה֔וּא יֵאָמֵ֥ר לִירֽוּשָׁלִַ֖ם אַל־תִּירָ֑אִי צִיּ֖וֹן אַל־יִרְפּ֥וּ יָדָֽיִךְ ׃ (werset szesnasty) oddano „W tym dniu powiedzą do Jerozolimy: Nie bój się, Syjonie, niech nie opadają twoje ręce.” — karta decyzji YELLOW poniżej.\n- יְהוָ֧ה אֱלֹהַ֛יִךְ בְּקִרְבֵּ֖ך גִּבּ֣וֹר יוֹשִׁ֑יעַ יָשִׂ֨ישׂ עָלַ֜יִךְ בְּשִׂמְחָ֗ה יַחֲרִישׁ֙ בְּאַ֣הֲבָת֔וֹ יָגִ֥יל עָלַ֖יִךְ בְּרִנָּֽה ׃ (werset siedemnasty) oddano „PAN, twój Bóg, pośród ciebie, Mocarz, który zbawia; będzie się radował tobą w radości, uciszy się w swojej miłości, będzie się weselił nad tobą okrzykiem.” — karta decyzji YELLOW poniżej.\n- נוּגֵ֧י מִמּוֹעֵ֛ד אָסַ֖פְתִּי מִמֵּ֣ךְ הָי֑וּ מַשְׂאֵ֥ת עָלֶ֖יהָ חֶרְפָּֽה ׃ (werset osiemnasty) oddano „Zgromadzę od ciebie zasmucenych z powodu święta; byli na niej brzemieniem, hańbą.” — karta decyzji YELLOW poniżej.\n- הִנְנִ֥י עֹשֶׂ֛ה אֶת־כָּל־מְעַנַּ֖יִךְ בָּעֵ֣ת הַהִ֑יא וְהוֹשַׁעְתִּ֣י אֶת־הַצֹּלֵעָ֗ה וְהַנִּדָּחָה֙ אֲקַבֵּ֔ץ וְשַׂמְתִּים֙ לִתְהִלָּ֣ה וּלְשֵׁ֔ם בְּכָל־הָאָ֖רֶץ בָּשְׁתָּֽם ׃ (werset dziewiętnasty) oddano „Oto Ja rozprawię się ze wszystkimi, którzy cię uciskają, w tym czasie; wybawię kulawą i zgromadzę rozproszoną, i uczynię ich chwałą i imieniem na całej ziemi ich hańby.” — karta decyzji YELLOW poniżej.\n- בָּעֵ֤ת הַהִיא֙ אָבִ֣יא אֶתְכֶ֔ם וּבָעֵ֖ת קַבְּצִ֣י אֶתְכֶ֑ם כִּֽי־אֶתֵּ֨ן אֶתְכֶ֜ם לְשֵׁ֣ם וְלִתְהִלָּ֗ה בְּכֹל֙ עַמֵּ֣י הָאָ֔רֶץ בְּשׁוּבִ֧י אֶת־שְׁבוּתֵיכֶ֛ם לְעֵינֵיכֶ֖ם אָמַ֥ר יְהוָֽה ׃ (werset dwudziesty) oddano „W tym czasie przyprowadzę was, i w czasie, gdy was zgromadzę; bo uczynię was imieniem i chwałą wśród wszystkich ludów ziemi, gdy przywrócę waszą niewolę przed waszymi oczami, mówi PAN.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 9 razy — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) występuje 0 razy. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Ketiw/qere miejsc ketiw/qere w tym rozdziale brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — biada miastu ucisku (werset pierwszy)\nPropozycja: „Biada zbuntowanej i splugawionej, miastu ucisku!” (rekomenduję). Alternatywa: „Biada opornej i nieczystej, miastu przemocy!”. Uzasadnienie: הוֹי מֹרְאָה וְנִגְאָלָה הָעִיר הַיּוֹנָה jako „biada zbuntowanej i splugawionej, miastu ucisku” — מֹרְאָה (Strong 4754) i הַיּוֹנָה (Strong 3238) są wyrazami trudnymi, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 2 — nie słuchała głosu; nie zaufała PANU (werset drugi)\nPropozycja: „Nie słuchała głosu, nie przyjęła pouczenia; PANU nie zaufała, do swojego Boga się nie zbliżyła.” (rekomenduję). Alternatywa: „Nie usłuchała głosu i nie przyjęła karcenia; nie zaufała PANU i nie zbliżyła się do swojego Boga.”. Uzasadnienie: cztery negacje לֹא zachowano; בַּיהוָה jako „PANU”, imię JHWH (Strong 3068) jako PAN; אֶל־אֱלֹהֶיהָ jako „do swojego Boga”. Status: YELLOW.\n\n### YELLOW 3 — książęta jak lwy; sędziowie jak wilki (werset trzeci)\nPropozycja: „Jej książęta pośród niej są ryczącymi lwami; jej sędziowie są wilkami wieczornymi, nie zostawiają nic do rana.” (rekomenduję). Alternatywa: „Jej władcy w jej środku to ryczące lwy, jej sędziowie to wilki o zmierzchu, które do rana nic nie zostawiają.”. Uzasadnienie: שָׂרֶיהָ בְקִרְבָּהּ אֲרָיוֹת שֹׁאֲגִים jako „jej książęta pośród niej są ryczącymi lwami”; שֹׁפְטֶיהָ זְאֵבֵי עֶרֶב jako „jej sędziowie są wilkami wieczornymi”; לֹא גָרְמוּ לַבֹּקֶר jako „nie zostawiają nic do rana” — dopełnienia brak w pliku, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 4 — prorocy lekkomyślni; kapłani gwałcą Prawo (werset czwarty)\nPropozycja: „Jej prorocy są lekkomyślni, ludźmi zdrady; jej kapłani splugawiają świętość, gwałcą Prawo.” (rekomenduję). Alternatywa: „Jej prorocy są zuchwali i zdradliwi; jej kapłani bezczeszczą to, co święte, i łamią Torę.”. Uzasadnienie: נְבִיאֶיהָ פֹּחֲזִים אַנְשֵׁי בֹּגְדוֹת jako „jej prorocy są lekkomyślni, ludźmi zdrady”; כֹּהֲנֶיהָ חִלְּלוּ־קֹדֶשׁ חָמְסוּ תּוֹרָה jako „jej kapłani splugawiają świętość, gwałcą Prawo” — תּוֹרָה jako „Prawo”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 5 — PAN sprawiedliwy pośród niej (werset piąty)\nPropozycja: „PAN sprawiedliwy pośród niej, nie czyni niesprawiedliwości; każdego rana wydaje swój sąd na światło, nie brak go; a niesprawiedliwy nie zna wstydu.” (rekomenduję). Alternatywa: „PAN jest sprawiedliwy w jej środku i nie czyni krzywdy; co rano ogłasza swój wyrok jawnie, niezawodnie, lecz człowiek niesprawiedliwy nie zna wstydu.”. Uzasadnienie: יְהוָה צַדִּיק בְּקִרְבָּהּ לֹא יַעֲשֶׂה עַוְלָה jako „PAN sprawiedliwy pośród niej, nie czyni niesprawiedliwości”, imię JHWH jako PAN; powtórzenie בַּבֹּקֶר בַּבֹּקֶר oddano „każdego rana”; מִשְׁפָּטוֹ יִתֵּן לָאוֹר לֹא נֶעְדָּר jako „wydaje swój sąd na światło, nie brak go”; וְלֹא־יוֹדֵעַ עַוָּל בֹּשֶׁת jako „a niesprawiedliwy nie zna wstydu”. Status: YELLOW.\n\n### YELLOW 6 — narody wytępione; miasta bez mieszkańca (werset szósty)\nPropozycja: „Wytępiłem narody, ich baszty spustoszone; uczyniłem ich ulice pustymi, bez przechodnia; ich miasta zniszczone, bez człowieka, bez mieszkańca.” (rekomenduję). Alternatywa: „Wytępiłem narody i spustoszyłem ich narożne wieże; ich ulice uczyniłem pustymi, bez przechodnia, ich miasta zniszczonymi, bez człowieka i bez mieszkańca.”. Uzasadnienie: הִכְרַתִּי גוֹיִם נָשַׁמּוּ פִּנּוֹתָם jako „wytępiłem narody, ich baszty spustoszone” — פִּנּוֹתָם do decyzji Prezesa; הֶחֱרַבְתִּי חוּצוֹתָם מִבְּלִי עוֹבֵר jako „uczyniłem ich ulice pustymi, bez przechodnia”; נִצְדּוּ עָרֵיהֶם מִבְּלִי־אִישׁ מֵאֵין יוֹשֵׁב jako „ich miasta zniszczone, bez człowieka, bez mieszkańca”. Status: YELLOW.\n\n### YELLOW 7 — tylko bój się Mnie; przyjęli zepsucie (werset siódmy)\nPropozycja: „Powiedziałem: Tylko bój się Mnie, przyjmij pouczenie, a jej mieszkanie nie zostanie wytępione, wszystko, co na nią zesłałem. Lecz wstali wcześnie i zepsuli wszystkie swoje czyny.” (rekomenduję). Alternatywa: „Rzekłem: Tylko lękaj się Mnie i przyjmij karcenie, a jej siedziba nie zostanie wytępiona mimo wszystkiego, co na nią zesłałem. Lecz oni wstali wcześnie i zepsuli wszystkie swoje uczynki.”. Uzasadnienie: אָמַרְתִּי אַךְ־תִּירְאִי אוֹתִי תִּקְחִי מוּסָר jako „powiedziałem: tylko bój się Mnie, przyjmij pouczenie” — adresatka w formie żeńskiej liczby pojedynczej; וְלֹא־יִכָּרֵת מְעוֹנָהּ כֹּל אֲשֶׁר־פָּקַדְתִּי עָלֶיהָ jako „a jej mieszkanie nie zostanie wytępione, wszystko, co na nią zesłałem” — składnia trudna, do decyzji Prezesa; אָכֵן הִשְׁכִּימוּ הִשְׁחִיתוּ כֹּל עֲלִילוֹתָם jako „lecz wstali wcześnie i zepsuli wszystkie swoje czyny”. Status: YELLOW.\n\n### YELLOW 8 — oczekujcie Mnie; ogień zazdrości (werset ósmy)\nPropozycja: „Dlatego oczekujcie Mnie — oświadczenie PANA — do dnia, gdy powstanę do łupu; bo mój sąd: zgromadzić narody, zebrać królestwa, wylać na nich moje oburzenie, cały żar mojego gniewu; bo ogniem mojej zazdrości zostanie pochłonięta cała ziemia.” (rekomenduję). Alternatywa: „Dlatego czekajcie na Mnie — oświadczenie PANA — do dnia, gdy powstanę jako świadek; bo moim postanowieniem jest zgromadzić narody i zebrać królestwa, aby wylać na nie moje oburzenie, cały żar mojego gniewu, gdyż ogniem mojej zazdrości cała ziemia zostanie pochłonięta.”. Uzasadnienie: לָכֵן חַכּוּ־לִי נְאֻם־יְהוָה jako „dlatego oczekujcie Mnie — oświadczenie PANA”, imię JHWH jako PAN; לְיוֹם קוּמִי לְעַד jako „do dnia, gdy powstanę do łupu” — לְעַד (Strong 5706) do decyzji Prezesa, alternatywa „jako świadek”; כִּי מִשְׁפָּטִי לֶאֱסֹף גּוֹיִם לְקָבְצִי מַמְלָכוֹת לִשְׁפֹּךְ עֲלֵיהֶם זַעְמִי כֹּל חֲרוֹן אַפִּי jako „bo mój sąd: zgromadzić narody, zebrać królestwa, wylać na nich moje oburzenie, cały żar mojego gniewu”; כִּי בְאֵשׁ קִנְאָתִי תֵּאָכֵל כָּל־הָאָרֶץ jako „bo ogniem mojej zazdrości zostanie pochłonięta cała ziemia”. Status: YELLOW.\n\n### YELLOW 9 — warga czysta; jedno ramię (werset dziewiąty)\nPropozycja: „Bo wtedy zmienię ludom wargę czystą, aby wszyscy wzywali imienia PANA, służąc Mu jednym ramieniem.” (rekomenduję). Alternatywa: „Bo wtedy przywrócę ludom czystą mowę, aby wszyscy wzywali imienia PANA i służyli Mu jednomyślnie.”. Uzasadnienie: כִּי־אָז אֶהְפֹּךְ אֶל־עַמִּים שָׂפָה בְרוּרָה jako „bo wtedy zmienię ludom wargę czystą” — שָׂפָה dosłownie „warga”, do decyzji Prezesa; לִקְרֹא כֻלָּם בְּשֵׁם יְהוָה jako „aby wszyscy wzywali imienia PANA”, imię JHWH jako PAN; לְעָבְדוֹ שְׁכֶם אֶחָד jako „służąc Mu jednym ramieniem”, liczba zapisana słownie. Status: YELLOW.\n\n### YELLOW 10 — zza rzek Kusz; ofiara (werset dziesiąty)\nPropozycja: „Zza rzek Kusz moi czciciele, córka moich rozproszonych, przyniosą moją ofiarę.” (rekomenduję). Alternatywa: „Spod rzek Kusz moi błagalnicy, córka moich rozproszonych, przyniosą mi ofiarę.”. Uzasadnienie: מֵעֵבֶר לְנַהֲרֵי־כוּשׁ jako „zza rzek Kusz”, nazwa własna w polskiej transliteracji; עֲתָרַי בַּת־פּוּצַי יוֹבִלוּן מִנְחָתִי jako „moi czciciele, córka moich rozproszonych, przyniosą moją ofiarę” — עֲתָרַי (Strong 6282) do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 11 — nie zawstydzisz się; pyszałkowie usunięci (werset jedenasty)\nPropozycja: „W tym dniu nie zawstydzisz się z powodu wszystkich swoich czynów, którymi zgrzeszyłaś przeciwko Mnie; bo wtedy usunę spośród ciebie pyszałków twojej pychy i nie będziesz się już wywyższać na mojej świętej górze.” (rekomenduję). Alternatywa: „W owym dniu nie będziesz się wstydzić żadnego ze swoich uczynków, którymi wystąpiłaś przeciwko Mnie; bo wtedy usunę z twojego środka wyniosłych pyszałków i nie będziesz się więcej pysznić na mojej świętej górze.”. Uzasadnienie: בַּיּוֹם הַהוּא לֹא תֵבוֹשִׁי מִכֹּל עֲלִילֹתַיִךְ אֲשֶׁר פָּשַׁעַתְּ בִּי jako „w tym dniu nie zawstydzisz się z powodu wszystkich swoich czynów, którymi zgrzeszyłaś przeciwko Mnie” — adresatka żeńska; כִּי־אָז אָסִיר מִקִּרְבֵּךְ עַלִּיזֵי גַּאֲוָתֵךְ jako „bo wtedy usunę spośród ciebie pyszałków twojej pychy” (w pliku po אָז znak paseq); וְלֹא־תוֹסִפִי לְגָבְהָה עוֹד בְּהַר קָדְשִׁי jako „i nie będziesz się już wywyższać na mojej świętej górze”. Status: YELLOW.\n\n### YELLOW 12 — lud pokorny i ubogi; schronienie w imieniu PANA (werset dwunasty)\nPropozycja: „I pozostawię pośród ciebie lud pokorny i ubogi, i będą szukać schronienia w imieniu PANA.” (rekomenduję). Alternatywa: „I zostawię w twoim środku lud uniżony i biedny, który będzie szukał schronienia w imieniu PANA.”. Uzasadnienie: וְהִשְׁאַרְתִּי בְקִרְבֵּךְ עַם עָנִי וָדָל jako „i pozostawię pośród ciebie lud pokorny i ubogi”; וְחָסוּ בְּשֵׁם יְהוָה jako „i będą szukać schronienia w imieniu PANA”, imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 13 — resztka Izraela; nikt nie straszy (werset trzynasty)\nPropozycja: „Resztka Izraela nie będzie czynić niesprawiedliwości, nie będą mówić kłamstwa, a w ich ustach nie znajdzie się język podstępu; bo oni będą paść się i leżeć, a nikt nie będzie straszył.” (rekomenduję). Alternatywa: „Resztka Izraela nie uczyni krzywdy ani nie powie kłamstwa, a w ich ustach nie znajdzie się zwodniczy język; będą się paść i spoczywać, a nikt ich nie przestraszy.”. Uzasadnienie: שְׁאֵרִית יִשְׂרָאֵל לֹא־יַעֲשׂוּ עַוְלָה jako „resztka Izraela nie będzie czynić niesprawiedliwości” — orzeczenie w liczbie mnogiej przy podmiocie zbiorowym; וְלֹא־יְדַבְּרוּ כָזָב וְלֹא־יִמָּצֵא בְּפִיהֶם לְשׁוֹן תַּרְמִית jako „nie będą mówić kłamstwa, a w ich ustach nie znajdzie się język podstępu”; כִּי־הֵמָּה יִרְעוּ וְרָבְצוּ וְאֵין מַחֲרִיד jako „bo oni będą paść się i leżeć, a nikt nie będzie straszył”; po wersecie w pliku stoi znak samekh. Status: YELLOW.\n\n### YELLOW 14 — wykrzykuj, córko Syjonu (werset czternasty)\nPropozycja: „Wykrzykuj, córko Syjonu; wznieście okrzyk, Izraelu; raduj się i wesel się całym sercem, córko Jerozolimy!” (rekomenduję). Alternatywa: „Śpiewaj radośnie, córko Syjonu; krzyczcie z radości, Izraelu; ciesz się i wesel całym sercem, córko Jerozolimy!”. Uzasadnienie: רָנִּי בַּת־צִיּוֹן jako „wykrzykuj, córko Syjonu” (rozkaz żeński); הָרִיעוּ יִשְׂרָאֵל jako „wznieście okrzyk, Izraelu” (rozkaz męski liczby mnogiej); שִׂמְחִי וְעָלְזִי בְּכָל־לֵב בַּת יְרוּשָׁלָ‍ִם jako „raduj się i wesel się całym sercem, córko Jerozolimy”. Status: YELLOW.\n\n### YELLOW 15 — PAN cofnął sądy; Król pośród ciebie (werset piętnasty)\nPropozycja: „PAN cofnął twoje sądy, odwrócił twojego wroga; Król Izraela, PAN, jest pośród ciebie; nie będziesz już bać się zła.” (rekomenduję). Alternatywa: „PAN odwołał wyroki przeciwko tobie i odpędził twojego nieprzyjaciela; Król Izraela, PAN, jest w twoim środku, nie będziesz się już lękać zła.”. Uzasadnienie: הֵסִיר יְהוָה מִשְׁפָּטַיִךְ jako „PAN cofnął twoje sądy”, imię JHWH jako PAN; פִּנָּה אֹיְבֵךְ jako „odwrócił twojego wroga”; מֶלֶךְ יִשְׂרָאֵל יְהוָה בְּקִרְבֵּךְ jako „Król Izraela, PAN, jest pośród ciebie” (w pliku po יִשְׂרָאֵל znak paseq), imię JHWH drugi raz w wersecie jako PAN; לֹא־תִירְאִי רָע עוֹד jako „nie będziesz już bać się zła”. Status: YELLOW.\n\n### YELLOW 16 — nie bój się, Syjonie (werset szesnasty)\nPropozycja: „W tym dniu powiedzą do Jerozolimy: Nie bój się, Syjonie, niech nie opadają twoje ręce.” (rekomenduję). Alternatywa: „W owym dniu powiedzą Jerozolimie: Nie lękaj się, Syjonie, niech twoje ręce nie słabną.”. Uzasadnienie: בַּיּוֹם הַהוּא יֵאָמֵר לִירוּשָׁלַ‍ִם jako „w tym dniu powiedzą do Jerozolimy”; אַל־תִּירָאִי צִיּוֹן jako „nie bój się, Syjonie” — zakaz z negacją אַל zachowano; אַל־יִרְפּוּ יָדָיִךְ jako „niech nie opadają twoje ręce”. Status: YELLOW.\n\n### YELLOW 17 — PAN, twój Bóg, Mocarz, który zbawia (werset siedemnasty)\nPropozycja: „PAN, twój Bóg, pośród ciebie, Mocarz, który zbawia; będzie się radował tobą w radości, uciszy się w swojej miłości, będzie się weselił nad tobą okrzykiem.” (rekomenduję). Alternatywa: „PAN, twój Bóg, jest w twoim środku, bohater, który wybawia; będzie się tobą cieszył z radością, w swojej miłości będzie milczał, nad tobą będzie się weselił śpiewem.”. Uzasadnienie: יְהוָה אֱלֹהַיִךְ בְּקִרְבֵּךְ גִּבּוֹר יוֹשִׁיעַ jako „PAN, twój Bóg, pośród ciebie, Mocarz, który zbawia”, imię JHWH jako PAN; יָשִׂישׂ עָלַיִךְ בְּשִׂמְחָה jako „będzie się radował tobą w radości”; יַחֲרִישׁ בְּאַהֲבָתוֹ jako „uciszy się w swojej miłości” — יַחֲרִישׁ do decyzji Prezesa; יָגִיל עָלַיִךְ בְּרִנָּה jako „będzie się weselił nad tobą okrzykiem”. Status: YELLOW.\n\n### YELLOW 18 — zasmuceni z powodu święta (werset osiemnasty)\nPropozycja: „Zgromadzę od ciebie zasmucenych z powodu święta; byli na niej brzemieniem, hańbą.” (rekomenduję). Alternatywa: „Zbiorę od ciebie tych, którzy smucą się z powodu uroczystości; byli dla niej ciężarem i hańbą.”. Uzasadnienie: נוּגֵי מִמּוֹעֵד אָסַפְתִּי מִמֵּךְ jako „zgromadzę od ciebie zasmucenych z powodu święta” — składnia trudna, do decyzji Prezesa; הָיוּ מַשְׂאֵת עָלֶיהָ חֶרְפָּה jako „byli na niej brzemieniem, hańbą” — מַשְׂאֵת i zmiana osoby do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 19 — kulawa wybawiona; rozproszona zgromadzona (werset dziewiętnasty)\nPropozycja: „Oto Ja rozprawię się ze wszystkimi, którzy cię uciskają, w tym czasie; wybawię kulawą i zgromadzę rozproszoną, i uczynię ich chwałą i imieniem na całej ziemi ich hańby.” (rekomenduję). Alternatywa: „Oto w owym czasie rozprawię się ze wszystkimi twoimi ciemiężcami; ocalę chromą i zbiorę rozproszoną, i uczynię ich sławą i imieniem na całej ziemi ich hańby.”. Uzasadnienie: הִנְנִי עֹשֶׂה אֶת־כָּל־מְעַנַּיִךְ בָּעֵת הַהִיא jako „oto Ja rozprawię się ze wszystkimi, którzy cię uciskają, w tym czasie” — idiom עָשָׂה אֶת do decyzji Prezesa; וְהוֹשַׁעְתִּי אֶת־הַצֹּלֵעָה וְהַנִּדָּחָה אֲקַבֵּץ jako „wybawię kulawą i zgromadzę rozproszoną”; וְשַׂמְתִּים לִתְהִלָּה וּלְשֵׁם בְּכָל־הָאָרֶץ בָּשְׁתָּם jako „i uczynię ich chwałą i imieniem na całej ziemi ich hańby”. Status: YELLOW.\n\n### YELLOW 20 — przyprowadzę was; imię i chwała (werset dwudziesty)\nPropozycja: „W tym czasie przyprowadzę was, i w czasie, gdy was zgromadzę; bo uczynię was imieniem i chwałą wśród wszystkich ludów ziemi, gdy przywrócę waszą niewolę przed waszymi oczami, mówi PAN.” (rekomenduję). Alternatywa: „W owym czasie was przyprowadzę i wtedy was zgromadzę; bo uczynię was imieniem i sławą wśród wszystkich ludów ziemi, gdy na waszych oczach odmienię wasz los, mówi PAN.”. Uzasadnienie: בָּעֵת הַהִיא אָבִיא אֶתְכֶם וּבָעֵת קַבְּצִי אֶתְכֶם jako „w tym czasie przyprowadzę was, i w czasie, gdy was zgromadzę” — adresaci w liczbie mnogiej; כִּי־אֶתֵּן אֶתְכֶם לְשֵׁם וְלִתְהִלָּה בְּכֹל עַמֵּי הָאָרֶץ jako „bo uczynię was imieniem i chwałą wśród wszystkich ludów ziemi”; בְּשׁוּבִי אֶת־שְׁבוּתֵיכֶם לְעֵינֵיכֶם אָמַר יְהוָה jako „gdy przywrócę waszą niewolę przed waszymi oczami, mówi PAN”, imię JHWH jako PAN; שְׁבוּתֵיכֶם w liczbie mnogiej w pliku, do decyzji Prezesa. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ZEP.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od biada nad miastem, które nie słuchało głosu i nie zaufało PANU, choć PAN sprawiedliwy jest pośród niej i każdego rana wydaje swój sąd na światło. Potem PAN każe oczekiwać na siebie, zmienia ludom wargę na czystą i zostawia lud pokorny i ubogi, który szuka schronienia w Jego imieniu. Koniec jest śpiewem: córka Syjonu wykrzykuje, bo PAN, jej Bóg, Mocarz, który zbawia, jest pośród niej i raduje się nią w swojej miłości.\n\nPytania: Czy słucham głosu, czy tylko czekam, aż ucisk minie? Czy szukam schronienia w imieniu PANA jak lud pokorny i ubogi?\n\nGest na dziś: zatrzymaj się dziś w ciszy i powiedz PANU jedno zdanie zaufania zamiast kolejnego planu obrony.\n\nModlitwa: PANIE, mój Boże, Mocarz, który zbawiasz, naucz mnie słuchać Twojego głosu i szukać schronienia w Twoim imieniu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
