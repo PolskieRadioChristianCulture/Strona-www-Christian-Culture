@@ -39,6 +39,17 @@ export function enforceReleaseBranch(root, env = process.env, log = console.log)
     log('⚠️ Bramka gałęzi wydania WYŁĄCZONA (CC_RELEASE_BRANCH_GUARD=off).');
     return { action: 'skipped' };
   }
+  // Cloudflare Pages klonuje dokładny commit wdrożenia i podaje gałąź źródłową.
+  // Dla produkcji z main dodatkowy fetch całego repozytorium powodował ETIMEDOUT
+  // i blokował publikację; nowszy main wyzwala osobne wdrożenie produkcyjne.
+  if (String(env.CF_PAGES || '') === '1') {
+    const pagesBranch = String(env.CF_PAGES_BRANCH || '');
+    if (pagesBranch !== PRODUCTION_BRANCH) {
+      throw new Error(`Wydanie przerwane — BRAMKA GAŁĘZI: Cloudflare Pages buduje gałąź „${pagesBranch || 'nieznana'}”, a produkcja wolno budować tylko z „${PRODUCTION_BRANCH}”.`);
+    }
+    log(`✅ Bramka gałęzi: Cloudflare Pages, produkcja z ${PRODUCTION_BRANCH} (${String(env.CF_PAGES_COMMIT_SHA || 'commit wdrożenia')}).`);
+    return { action: 'ok' };
+  }
   try { git(root, ['fetch', '--quiet', 'origin', PRODUCTION_BRANCH], { timeout: 120_000 }); }
   catch (e) { throw new Error(`Wydanie przerwane — BRAMKA GAŁĘZI: nie można pobrać origin/${PRODUCTION_BRANCH} (${String(e.message).split('\n')[0]}). Bez tego nie wiadomo, czy wydanie nie cofnie cudzych poprawek.`); }
   let branch = '';
