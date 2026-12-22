@@ -428,6 +428,7 @@ export function normalizeVerseInput(input = {}, rootDir = DEFAULT_ROOT) {
     text,
     theme: input.theme || '',
     hook: input.hook || '',
+    translation: input.translation || '',
     slug: slugBase
   };
 }
@@ -904,10 +905,152 @@ export async function generateVerseGraphic(input = {}, options = {}) {
     };
   }
 
+/**
+ * NOWY STANDARD WERSETU DNIA (Dyrektywa L0 z 22.12.2026):
+ * 1:1 (1080×1080), głęboka czerń (#000000), pomarańcz Christian Culture (#FF7A00),
+ * duża biała typografia szeryfowa (wyrównana do lewej), pomarańczowa pigułka referencji
+ * oraz oficjalny kod QR Biblia Christian Culture (images/werset-dnia/biblia-cc-qr.png).
+ */
+async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) {
+  const ORANGE = '#FF7A00';
+  const quoteText = `„${info.text.replace(/^[„"']+|[”"']+$/g, '').trim()}”`;
+
+  let fontSize = 54;
+  let lineHeight = 68;
+  let maxChars = 27;
+  let maxLines = 7;
+  if (quoteText.length > 260) {
+    fontSize = 36;
+    lineHeight = 46;
+    maxChars = 42;
+    maxLines = 9;
+  } else if (quoteText.length > 190) {
+    fontSize = 42;
+    lineHeight = 54;
+    maxChars = 36;
+    maxLines = 8;
+  } else if (quoteText.length > 130) {
+    fontSize = 48;
+    lineHeight = 61;
+    maxChars = 31;
+    maxLines = 7;
+  }
+
+  const lines = wrapTextLines(quoteText, maxChars, maxLines);
+  const totalTextHeight = lines.length * lineHeight;
+  const quoteAreaCenterY = 498;
+  const startY = Math.round(quoteAreaCenterY - totalTextHeight / 2 + fontSize * 0.35);
+
+  const dayLabel = info.day ? `DZIEŃ ${info.day} / 365` : 'SŁOWO BOŻE NA DZIŚ';
+  const rawTheme = info.theme ? info.theme.toUpperCase() : '';
+  const subParts = [scene.badge];
+  if (rawTheme && !scene.badge.toUpperCase().includes(rawTheme)) {
+    subParts.push(rawTheme);
+  }
+  const subtitleRaw = subParts.join(' • ');
+  const subtitleText = escapeXml(subtitleRaw.length <= 64 ? subtitleRaw : (rawTheme || scene.badge));
+
+  // Uczciwe oznaczenie przekładu (BCC tylko dla jawnie podanego BCC; domyślnie UBG)
+  const trRaw = String(info.translation || '').toUpperCase();
+  const translationBadge = /\bBCC\b|CHRISTIAN\s+CULTURE/.test(trRaw) ? 'PRZEKŁAD BCC' : 'PRZEKŁAD UBG';
+  const refLabelRaw = `${info.reference.toUpperCase()}  •  ${translationBadge}`;
+  const refLabel = escapeXml(refLabelRaw);
+  const pillFontSize = refLabelRaw.length > 36 ? 20 : 23;
+  const pillWidth = Math.min(640, Math.max(380, Math.round(refLabelRaw.length * (pillFontSize * 0.62) + 56)));
+
+  const tspanLines = lines
+    .map((line, idx) => {
+      const y = startY + idx * lineHeight;
+      return `<text x="90" y="${y}" font-family="Georgia, 'Times New Roman', serif" font-size="${fontSize}" font-weight="bold" fill="#FFFFFF" text-anchor="start">${escapeXml(line)}</text>`;
+    })
+    .join('\n      ');
+
+  const svgOverlay = `<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="1080" height="1080" fill="#000000"/>
+
+    <!-- Nagłówek: WERSET DNIA (pomarańczowy) • DZIEŃ N / 365 (biały) -->
+    <text x="90" y="114" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="1.6">
+      <tspan fill="${ORANGE}">WERSET DNIA</tspan>
+      <tspan fill="${ORANGE}">  •  </tspan>
+      <tspan fill="#FFFFFF">${escapeXml(dayLabel)}</tspan>
+    </text>
+
+    <!-- Cienka pozioma linia pomarańczowa -->
+    <line x1="90" y1="138" x2="862" y2="138" stroke="${ORANGE}" stroke-width="3.5"/>
+
+    <!-- Ikona otwartej Biblii (pomarańczowy obrys, prawy górny róg) -->
+    <g transform="translate(894, 86)" fill="none" stroke="${ORANGE}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M6 16 C20 9 36 11 45 20 C54 11 70 9 84 16 V68 C70 61 54 63 45 72 C36 63 20 61 6 68 Z"/>
+      <line x1="45" y1="20" x2="45" y2="72"/>
+    </g>
+
+    <!-- Podtytuł tematyczny -->
+    <text x="90" y="180" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" fill="#E5E5E5" letter-spacing="1.3">${subtitleText}</text>
+
+    <!-- Główny cytat biblijny -->
+    <g>
+      ${tspanLines}
+    </g>
+
+    <!-- Pomarańczowa pigułka z referencją biblijną i przekładem -->
+    <rect x="90" y="888" width="${pillWidth}" height="56" rx="28" fill="${ORANGE}"/>
+    <text x="${90 + Math.round(pillWidth / 2)}" y="${888 + 36}" font-family="Arial, Helvetica, sans-serif" font-size="${pillFontSize}" font-weight="bold" fill="#0A0A0A" letter-spacing="1.1" text-anchor="middle">${refLabel}</text>
+
+    <!-- Stopka marki Christian Culture -->
+    <text x="90" y="990" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" fill="#E5E5E5" letter-spacing="1.6">CHRISTIAN CULTURE  •  POLSKIERADIO.CC/WERSET-DNIA</text>
+  </svg>`;
+
+  const composites = [{ input: Buffer.from(svgOverlay), top: 0, left: 0 }];
+  const qrPath = path.join(rootDir, 'images', 'werset-dnia', 'biblia-cc-qr.png');
+  const qrIncluded = fs.existsSync(qrPath);
+  if (qrIncluded) {
+    const qrBuf = await sharp(qrPath)
+      .resize(286, 286, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 1 } })
+      .toBuffer();
+    composites.push({ input: qrBuf, top: 758, left: 756 });
+  }
+
+  const finalBuffer = await sharp({
+    create: {
+      width: 1080,
+      height: 1080,
+      channels: 3,
+      background: { r: 0, g: 0, b: 0 }
+    }
+  })
+    .composite(composites)
+    .jpeg({ quality: 94, progressive: true })
+    .toBuffer();
+
+  return { finalBuffer, qrIncluded };
+}
+
   const { scene, bgPath: thematicBgPath, hash } = selectThematicScene(info, rootDir);
   const freshBgPath = options.bgPath || findFreshBackgroundForVerse(info, rootDir) || thematicBgPath;
 
-  if (!options.legacy) {
+  if (!options.legacy && !options.glass) {
+    const outDir = path.dirname(outPath);
+    if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
+    const { finalBuffer, qrIncluded } = await composeBlackOrangeVerseCard(info, scene, rootDir);
+    fs.writeFileSync(outPath, finalBuffer);
+
+    if (!noMirror) syncGeneratedGraphicMirrors(outPath, relPath, rootDir);
+
+    return {
+      ok: true,
+      cached: false,
+      style: 'editorial-black-orange-v3',
+      format: '1080x1080',
+      qrIncluded,
+      outPath,
+      relPath,
+      publicUrl: `https://polskieradio.cc/${relPath}`,
+      sceneId: scene.id,
+      verseInfo: info
+    };
+  }
+
+  if (!options.legacy && options.glass) {
     const outDir = path.dirname(outPath);
     if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
     const bgBuffer = freshBgPath && fs.existsSync(freshBgPath)
