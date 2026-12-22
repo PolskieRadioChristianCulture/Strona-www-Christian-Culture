@@ -1,0 +1,330 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "HOS",
+  "slug": "ozeasza",
+  "bookName": "Księga Ozeasza",
+  "shortRef": "Oz 4",
+  "chapter": 4,
+  "chapterTitle": "Księga Ozeasza — Rozdział 4",
+  "expectedVerseCount": 19,
+  "edition": "bcc-pl",
+  "revision": "0.72.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS1-10"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ozeasza/4/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Spór PANA z mieszkańcami ziemi",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Niech żaden człowiek nie spiera się",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Mój lud z braku poznania",
+      "startVerse": 6,
+      "endVerse": 10
+    },
+    {
+      "title": "Nierząd, wino i moszcz",
+      "startVerse": 11,
+      "endVerse": 12
+    },
+    {
+      "title": "Na szczytach gór",
+      "startVerse": 13,
+      "endVerse": 14
+    },
+    {
+      "title": "Nie wchodźcie do Gilgal",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Wiatr związał ją",
+      "startVerse": 18,
+      "endVerse": 19
+    }
+  ],
+  "verses": [
+    {
+      "id": "HOS.4.1",
+      "number": 1,
+      "text": "Słuchajcie słowa PANA, synowie Izraela, bo PAN ma spór z mieszkańcami ziemi, bo nie ma prawdy i nie ma wiernej miłości, i nie ma poznania Boga w ziemi.",
+      "sourceRefs": [
+        "orig.HOS.4.1"
+      ]
+    },
+    {
+      "id": "HOS.4.2",
+      "number": 2,
+      "text": "Przeklinanie i kłamanie, i zabijanie, i kradzież, i cudzołóstwo; przełamali się i krew dotyka krwi.",
+      "sourceRefs": [
+        "orig.HOS.4.2"
+      ]
+    },
+    {
+      "id": "HOS.4.3",
+      "number": 3,
+      "text": "Dlatego ziemia będzie lamentować i omdleje każdy mieszkający w niej, ze zwierzęciem polnym i z ptactwem nieba, a także ryby morza zostaną zabrane.",
+      "sourceRefs": [
+        "orig.HOS.4.3"
+      ]
+    },
+    {
+      "id": "HOS.4.4",
+      "number": 4,
+      "text": "Lecz niech żaden człowiek nie spiera się i niech żaden człowiek nie upomina; a twój lud jak ci, którzy spierają się z kapłanem.",
+      "sourceRefs": [
+        "orig.HOS.4.4"
+      ]
+    },
+    {
+      "id": "HOS.4.5",
+      "number": 5,
+      "text": "I potkniesz się w dzień, i potknie się także prorok z tobą w nocy, i zniszczę twoją matkę.",
+      "sourceRefs": [
+        "orig.HOS.4.5"
+      ]
+    },
+    {
+      "id": "HOS.4.6",
+      "number": 6,
+      "text": "Zniszczony został mój lud z braku poznania; bo ty odrzuciłeś poznanie, odrzucę cię, abyś nie był kapłanem dla mnie; zapomniałeś pouczenia swojego Boga, zapomnę także Ja twoich synów.",
+      "sourceRefs": [
+        "orig.HOS.4.6"
+      ]
+    },
+    {
+      "id": "HOS.4.7",
+      "number": 7,
+      "text": "Jak się rozmnożyli, tak zgrzeszyli przeciwko mnie; ich chwałę zamienię w hańbę.",
+      "sourceRefs": [
+        "orig.HOS.4.7"
+      ]
+    },
+    {
+      "id": "HOS.4.8",
+      "number": 8,
+      "text": "Grzech mojego ludu jedzą i ku ich winie podnoszą jego duszę.",
+      "sourceRefs": [
+        "orig.HOS.4.8"
+      ]
+    },
+    {
+      "id": "HOS.4.9",
+      "number": 9,
+      "text": "I będzie: jak lud, tak kapłan; i nawiedzę go za jego drogi, i jego czyny oddam mu.",
+      "sourceRefs": [
+        "orig.HOS.4.9"
+      ]
+    },
+    {
+      "id": "HOS.4.10",
+      "number": 10,
+      "text": "I będą jeść, a nie nasycą się; uprawiali nierząd, a nie rozmnożą się, bo PANA porzucili, aby strzec.",
+      "sourceRefs": [
+        "orig.HOS.4.10"
+      ]
+    },
+    {
+      "id": "HOS.4.11",
+      "number": 11,
+      "text": "Nierząd i wino, i moszcz zabierają serce.",
+      "sourceRefs": [
+        "orig.HOS.4.11"
+      ]
+    },
+    {
+      "id": "HOS.4.12",
+      "number": 12,
+      "text": "Mój lud pyta swoje drewno, a jego kij mu oznajmia, bo duch nierządu zwiódł go i uprawiali nierząd spod swojego Boga.",
+      "sourceRefs": [
+        "orig.HOS.4.12"
+      ]
+    },
+    {
+      "id": "HOS.4.13",
+      "number": 13,
+      "text": "Na szczytach gór składają ofiary i na pagórkach palą kadzidło pod dębem i topolą, i terebintem, bo dobry jest jej cień; dlatego nierząd uprawiają wasze córki i cudzołożą wasze synowe.",
+      "sourceRefs": [
+        "orig.HOS.4.13"
+      ]
+    },
+    {
+      "id": "HOS.4.14",
+      "number": 14,
+      "text": "Nie nawiedzę waszych córek, gdy uprawiają nierząd, ani waszych synowych, gdy cudzołożą, bo oni z nierządnicami odchodzą na bok i z poświęconymi kobietami składają ofiary; a lud, który nie rozumie, upadnie.",
+      "sourceRefs": [
+        "orig.HOS.4.14"
+      ]
+    },
+    {
+      "id": "HOS.4.15",
+      "number": 15,
+      "text": "Jeśli ty uprawiasz nierząd, Izraelu, niech nie zawini Juda; i nie wchodźcie do Gilgal i nie wstępujcie do Bet-Awen, i nie przysięgajcie: Żywy PAN!",
+      "sourceRefs": [
+        "orig.HOS.4.15"
+      ]
+    },
+    {
+      "id": "HOS.4.16",
+      "number": 16,
+      "text": "Bo jak uparta krowa uparł się Izrael; teraz PAN będzie ich pasł jak jagnię na rozległym miejscu.",
+      "sourceRefs": [
+        "orig.HOS.4.16"
+      ]
+    },
+    {
+      "id": "HOS.4.17",
+      "number": 17,
+      "text": "Związany z bożkami Efraim; zostaw go!",
+      "sourceRefs": [
+        "orig.HOS.4.17"
+      ]
+    },
+    {
+      "id": "HOS.4.18",
+      "number": 18,
+      "text": "Odszedł ich napój; uprawiając nierząd, uprawiali nierząd; ukochali: Dawajcie! Hańba jej tarczom.",
+      "sourceRefs": [
+        "orig.HOS.4.18"
+      ]
+    },
+    {
+      "id": "HOS.4.19",
+      "number": 19,
+      "text": "Wiatr związał ją w jej skrzydłach i zawstydzą się z powodu swoich ofiar.",
+      "sourceRefs": [
+        "orig.HOS.4.19"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.HOS.4.1",
+      "verseNumber": 1,
+      "text": "שִׁמְע֥וּ דְבַר־יְהוָ֖ה בְּנֵ֣י יִשְׂרָאֵ֑ל כִּ֣י רִ֤יב לַֽיהוָה֙ עִם־יוֹשְׁבֵ֣י הָאָ֔רֶץ כִּ֠י אֵין־אֱמֶ֧ת וְֽאֵין־חֶ֛סֶד וְאֵֽין־דַּ֥עַת אֱלֹהִ֖ים בָּאָֽרֶץ ׃ Lematy: שִׁמְע֥וּ (8085; HVqv2mp); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); בְּנֵ֣י (1121 a; HNcmpc); יִשְׂרָאֵ֑ל (3478; HNp); כִּ֣י (3588 a; HC); רִ֤יב (7379; HNcbsa); לַֽיהוָה֙ (l/3068; HR/Np); עִם (5973 a; HR); יוֹשְׁבֵ֣י (3427; HVqrmpc); הָאָ֔רֶץ (d/776; HTd/Ncbsa); כִּ֠י (3588 a; HC); אֵין (369; HTn); אֱמֶ֧ת (571; HNcfsa); וְֽאֵין (c/369; HC/Tn); חֶ֛סֶד (2617 a; HNcmsa); וְאֵֽין (c/369; HC/Tn); דַּ֥עַת (1847; HNcfsc); אֱלֹהִ֖ים (430; HNcmpa); בָּאָֽרֶץ (b/776; HRd/Ncbsa)."
+    },
+    {
+      "id": "orig.HOS.4.2",
+      "verseNumber": 2,
+      "text": "אָלֹ֣ה וְכַחֵ֔שׁ וְרָצֹ֥חַ וְגָנֹ֖ב וְנָאֹ֑ף פָּרָ֕צוּ וְדָמִ֥ים בְּדָמִ֖ים נָגָֽעוּ ׃ Lematy: אָלֹ֣ה (422; HVqa); וְכַחֵ֔שׁ (c/3584; HC/Vpa); וְרָצֹ֥חַ (c/7523; HC/Vqa); וְגָנֹ֖ב (c/1589; HC/Vqa); וְנָאֹ֑ף (c/5003; HC/Vqa); פָּרָ֕צוּ (6555; HVqp3cp); וְדָמִ֥ים (c/1818; HC/Ncmpa); בְּדָמִ֖ים (b/1818; HR/Ncmpa); נָגָֽעוּ (5060; HVqp3cp)."
+    },
+    {
+      "id": "orig.HOS.4.3",
+      "verseNumber": 3,
+      "text": "עַל־כֵּ֣ן ׀ תֶּאֱבַ֣ל הָאָ֗רֶץ וְאֻמְלַל֙ כָּל־יוֹשֵׁ֣ב בָּ֔הּ בְּחַיַּ֥ת הַשָּׂדֶ֖ה וּבְע֣וֹף הַשָּׁמָ֑יִם וְגַם־דְּגֵ֥י הַיָּ֖ם יֵאָסֵֽפוּ ׃ Lematy: עַל (5921 a; HR); כֵּ֣ן (3651 c; HTm); תֶּאֱבַ֣ל (56; HVqi3fs); הָאָ֗רֶץ (d/776; HTd/Ncbsa); וְאֻמְלַל֙ (c/535; HC/VKq3ms); כָּל (3605; HNcmsc); יוֹשֵׁ֣ב (3427; HVqrmsa); בָּ֔הּ (b; HR/Sp3fs); בְּחַיַּ֥ת (b/2416 c; HR/Ncfsc); הַשָּׂדֶ֖ה (d/7704 b; HTd/Ncmsa); וּבְע֣וֹף (c/b/5775; HC/R/Ncmsc); הַשָּׁמָ֑יִם (d/8064; HTd/Ncmpa); וְגַם (c/1571; HC/Ta); דְּגֵ֥י (1709; HNcmpc); הַיָּ֖ם (d/3220; HTd/Ncmsa); יֵאָסֵֽפוּ (622; HVNi3mp)."
+    },
+    {
+      "id": "orig.HOS.4.4",
+      "verseNumber": 4,
+      "text": "אַ֥ךְ אִ֛ישׁ אַל־יָרֵ֖ב וְאַל־יוֹכַ֣ח אִ֑ישׁ וְעַמְּךָ֖ כִּמְרִיבֵ֥י כֹהֵֽן ׃ Lematy: אַ֥ךְ (389; HTa); אִ֛ישׁ (376; HNcmsa); אַל (408; HTn); יָרֵ֖ב (7378; HVqj3ms); וְאַל (c/408; HC/Tn); יוֹכַ֣ח (3198; HVhj3ms); אִ֑ישׁ (376; HNcmsa); וְעַמְּךָ֖ (c/5971 a; HC/Ncmsc/Sp2ms); כִּמְרִיבֵ֥י (k/7378; HR/Vhrmpc); כֹהֵֽן (3548; HNcmsa)."
+    },
+    {
+      "id": "orig.HOS.4.5",
+      "verseNumber": 5,
+      "text": "וְכָשַׁלְתָּ֣ הַיּ֔וֹם וְכָשַׁ֧ל גַּם־נָבִ֛יא עִמְּךָ֖ לָ֑יְלָה וְדָמִ֖יתִי אִמֶּֽךָ ׃ Lematy: וְכָשַׁלְתָּ֣ (c/3782; HC/Vqq2ms); הַיּ֔וֹם (d/3117; HTd/Ncmsa); וְכָשַׁ֧ל (c/3782; HC/Vqq3ms); גַּם (1571; HTa); נָבִ֛יא (5030; HNcmsa); עִמְּךָ֖ (5973 a; HR/Sp2ms); לָ֑יְלָה (3915; HNcmsa); וְדָמִ֖יתִי (c/1820; HC/Vqq1cs); אִמֶּֽךָ (517; HNcfsc/Sp2ms)."
+    },
+    {
+      "id": "orig.HOS.4.6",
+      "verseNumber": 6,
+      "text": "נִדְמ֥וּ עַמִּ֖י מִבְּלִ֣י הַדָּ֑עַת כִּֽי־אַתָּ֞ה הַדַּ֣עַת מָאַ֗סְתָּ וְאֶמְאָֽסְאךָ֙ מִכַּהֵ֣ן לִ֔י וַתִּשְׁכַּח֙ תּוֹרַ֣ת אֱלֹהֶ֔יךָ אֶשְׁכַּ֥ח בָּנֶ֖יךָ גַּם־אָֽנִי ׃ Lematy: נִדְמ֥וּ (1820; HVNp3cp); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); מִבְּלִ֣י (m/1097; HR/Ncmsc); הַדָּ֑עַת (d/1847; HTd/Ncfsa); כִּֽי (3588 a; HC); אַתָּ֞ה (859 a; HPp2ms); הַדַּ֣עַת (d/1847; HTd/Ncfsa); מָאַ֗סְתָּ (3988 a; HVqp2ms); וְאֶמְאָֽסְאךָ֙ (c/3988 a; HC/Vqi1cs/Sp2ms); מִכַּהֵ֣ן (m/3547; HR/Vpc); לִ֔י (l; HR/Sp1cs); וַתִּשְׁכַּח֙ (c/7911; HC/Vqw2ms); תּוֹרַ֣ת (8451; HNcfsc); אֱלֹהֶ֔יךָ (430; HNcmpc/Sp2ms); אֶשְׁכַּ֥ח (7911; HVqi1cs); בָּנֶ֖יךָ (1121 a; HNcmpc/Sp2ms); גַּם (1571; HTa); אָֽנִי (589; HPp1cs)."
+    },
+    {
+      "id": "orig.HOS.4.7",
+      "verseNumber": 7,
+      "text": "כְּרֻבָּ֖ם כֵּ֣ן חָֽטְאוּ־לִ֑י כְּבוֹדָ֖ם בְּקָל֥וֹן אָמִֽיר ׃ Lematy: כְּרֻבָּ֖ם (k/7235 a; HR/Vqc/Sp3mp); כֵּ֣ן (3651 c; HTm); חָֽטְאוּ (2398; HVqp3cp); לִ֑י (l; HR/Sp1cs); כְּבוֹדָ֖ם (3519; HNcbsc/Sp3mp); בְּקָל֥וֹן (b/7036; HR/Ncmsa); אָמִֽיר (4171; HVhi1cs)."
+    },
+    {
+      "id": "orig.HOS.4.8",
+      "verseNumber": 8,
+      "text": "חַטַּ֥את עַמִּ֖י יֹאכֵ֑לוּ וְאֶל־עֲוֺנָ֖ם יִשְׂא֥וּ נַפְשֽׁוֹ ׃ Lematy: חַטַּ֥את (2403 b; HNcfsc); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); יֹאכֵ֑לוּ (398; HVqi3mp); וְאֶל (c/413; HC/R); עֲוֺנָ֖ם (5771; HNcbsc/Sp3mp); יִשְׂא֥וּ (5375; HVqi3mp); נַפְשֽׁוֹ (5315; HNcbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.HOS.4.9",
+      "verseNumber": 9,
+      "text": "וְהָיָ֥ה כָעָ֖ם כַּכֹּהֵ֑ן וּפָקַדְתִּ֤י עָלָיו֙ דְּרָכָ֔יו וּמַעֲלָלָ֖יו אָשִׁ֥יב לֽוֹ ׃ Lematy: וְהָיָ֥ה (c/1961; HC/Vqq3ms); כָעָ֖ם (k/5971 a; HRd/Ncmsa); כַּכֹּהֵ֑ן (k/3548; HRd/Ncmsa); וּפָקַדְתִּ֤י (c/6485 a; HC/Vqq1cs); עָלָיו֙ (5921 a; HR/Sp3ms); דְּרָכָ֔יו (1870; HNcbpc/Sp3ms); וּמַעֲלָלָ֖יו (c/4611; HC/Ncmpc/Sp3ms); אָשִׁ֥יב (7725; HVhi1cs); לֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.HOS.4.10",
+      "verseNumber": 10,
+      "text": "וְאָֽכְלוּ֙ וְלֹ֣א יִשְׂבָּ֔עוּ הִזְנ֖וּ וְלֹ֣א יִפְרֹ֑צוּ כִּֽי־אֶת־יְהוָ֥ה עָזְב֖וּ לִשְׁמֹֽר ׃ Lematy: וְאָֽכְלוּ֙ (c/398; HC/Vqq3cp); וְלֹ֣א (c/3808; HC/Tn); יִשְׂבָּ֔עוּ (7646; HVqi3mp); הִזְנ֖וּ (2181; HVhp3cp); וְלֹ֣א (c/3808; HC/Tn); יִפְרֹ֑צוּ (6555; HVqi3mp); כִּֽי (3588 a; HC); אֶת (853; HTo); יְהוָ֥ה (3068; HNp); עָזְב֖וּ (5800 a; HVqp3cp); לִשְׁמֹֽר (l/8104; HR/Vqc)."
+    },
+    {
+      "id": "orig.HOS.4.11",
+      "verseNumber": 11,
+      "text": "זְנ֛וּת וְיַ֥יִן וְתִיר֖וֹשׁ יִֽקַּֽח־לֵֽב ׃ Lematy: זְנ֛וּת (2184; HNcfsa); וְיַ֥יִן (c/3196; HC/Ncmsa); וְתִיר֖וֹשׁ (c/8492; HC/Ncmsa); יִֽקַּֽח (3947; HVqi3ms); לֵֽב (3820 a; HNcmsa)."
+    },
+    {
+      "id": "orig.HOS.4.12",
+      "verseNumber": 12,
+      "text": "עַמִּי֙ בְּעֵצ֣וֹ יִשְׁאָ֔ל וּמַקְל֖וֹ יַגִּ֣יד ל֑וֹ כִּ֣י ר֤וּחַ זְנוּנִים֙ הִתְעָ֔ה וַיִּזְנ֖וּ מִתַּ֥חַת אֱלֹהֵיהֶֽם ׃ Lematy: עַמִּי֙ (5971 a; HNcmsc/Sp1cs); בְּעֵצ֣וֹ (b/6086; HR/Ncmsc/Sp3ms); יִשְׁאָ֔ל (7592; HVqi3ms); וּמַקְל֖וֹ (c/4731; HC/Ncmsc/Sp3ms); יַגִּ֣יד (5046; HVhi3ms); ל֑וֹ (l; HR/Sp3ms); כִּ֣י (3588 a; HC); ר֤וּחַ (7307; HNcbsc); זְנוּנִים֙ (2183; HNcmpa); הִתְעָ֔ה (8582; HVhp3ms); וַיִּזְנ֖וּ (c/2181; HC/Vqw3mp); מִתַּ֥חַת (m/8478; HR/R); אֱלֹהֵיהֶֽם (430; HNcmpc/Sp3mp)."
+    },
+    {
+      "id": "orig.HOS.4.13",
+      "verseNumber": 13,
+      "text": "עַל־רָאשֵׁ֨י הֶהָרִ֜ים יְזַבֵּ֗חוּ וְעַל־הַגְּבָעוֹת֙ יְקַטֵּ֔רוּ תַּ֣חַת אַלּ֧וֹן וְלִבְנֶ֛ה וְאֵלָ֖ה כִּ֣י ט֣וֹב צִלָּ֑הּ עַל־כֵּ֗ן תִּזְנֶ֨ינָה֙ בְּנ֣וֹתֵיכֶ֔ם וְכַלּוֹתֵיכֶ֖ם תְּנָאַֽפְנָה ׃ Lematy: עַל (5921 a; HR); רָאשֵׁ֨י (7218 a; HNcmpc); הֶהָרִ֜ים (d/2022; HTd/Ncmpa); יְזַבֵּ֗חוּ (2076; HVpi3mp); וְעַל (c/5921 a; HC/R); הַגְּבָעוֹת֙ (d/1389; HTd/Ncfpa); יְקַטֵּ֔רוּ (6999 a; HVpi3mp); תַּ֣חַת (8478; HR); אַלּ֧וֹן (437; HNcmsa); וְלִבְנֶ֛ה (c/3839; HC/Ncmsa); וְאֵלָ֖ה (c/424; HC/Ncfsa); כִּ֣י (3588 a; HC); ט֣וֹב (2896 a; HAamsa); צִלָּ֑הּ (6738; HNcmsc/Sp3fs); עַל (5921 a; HR); כֵּ֗ן (3651 c; HTm); תִּזְנֶ֨ינָה֙ (2181; HVqi3fp); בְּנ֣וֹתֵיכֶ֔ם (1323; HNcfpc/Sp2mp); וְכַלּוֹתֵיכֶ֖ם (c/3618; HC/Ncfpc/Sp2mp); תְּנָאַֽפְנָה (5003; HVpi3fp)."
+    },
+    {
+      "id": "orig.HOS.4.14",
+      "verseNumber": 14,
+      "text": "לֹֽא־אֶפְק֨וֹד עַל־בְּנוֹתֵיכֶ֜ם כִּ֣י תִזְנֶ֗ינָה וְעַל־כַּלּֽוֹתֵיכֶם֙ כִּ֣י תְנָאַ֔פְנָה כִּי־הֵם֙ עִם־הַזֹּנ֣וֹת יְפָרֵ֔דוּ וְעִם־הַקְּדֵשׁ֖וֹת יְזַבֵּ֑חוּ וְעָ֥ם לֹֽא־יָבִ֖ין יִלָּבֵֽט ׃ Lematy: לֹֽא (3808; HTn); אֶפְק֨וֹד (6485 a; HVqi1cs); עַל (5921 a; HR); בְּנוֹתֵיכֶ֜ם (1323; HNcfpc/Sp2mp); כִּ֣י (3588 a; HC); תִזְנֶ֗ינָה (2181; HVqi3fp); וְעַל (c/5921 a; HC/R); כַּלּֽוֹתֵיכֶם֙ (3618; HNcfpc/Sp2mp); כִּ֣י (3588 a; HC); תְנָאַ֔פְנָה (5003; HVpi3fp); כִּי (3588 a; HC); הֵם֙ (1992; HPp3mp); עִם (5973 a; HR); הַזֹּנ֣וֹת (d/2181; HTd/Vqrfpa); יְפָרֵ֔דוּ (6504; HVpi3mp); וְעִם (c/5973 a; HC/R); הַקְּדֵשׁ֖וֹת (d/6948; HTd/Aafpa); יְזַבֵּ֑חוּ (2076; HVpi3mp); וְעָ֥ם (c/5971 a; HC/Ncmsa); לֹֽא (3808; HTn); יָבִ֖ין (995; HVqi3ms); יִלָּבֵֽט (3832; HVNi3ms)."
+    },
+    {
+      "id": "orig.HOS.4.15",
+      "verseNumber": 15,
+      "text": "אִם־זֹנֶ֤ה אַתָּה֙ יִשְׂרָאֵ֔ל אַל־יֶאְשַׁ֖ם יְהוּדָ֑ה וְאַל־תָּבֹ֣אוּ הַגִּלְגָּ֗ל וְאַֽל־תַּעֲלוּ֙ בֵּ֣ית אָ֔וֶן וְאַל־תִּשָּׁבְע֖וּ חַי־יְהוָֽה ׃ Lematy: אִם (518 a; HC); זֹנֶ֤ה (2181; HVqrmsa); אַתָּה֙ (859 a; HPp2ms); יִשְׂרָאֵ֔ל (3478; HNp); אַל (408; HTn); יֶאְשַׁ֖ם (816; HVqj3ms); יְהוּדָ֑ה (3063; HNp); וְאַל (c/408; HC/Tn); תָּבֹ֣אוּ (935; HVqj2mp); הַגִּלְגָּ֗ל (d/1537; HTd/Np); וְאַֽל (c/408; HC/Tn); תַּעֲלוּ֙ (5927; HVqj2mp); בֵּ֣ית (1007+; HNp); אָ֔וֶן (1007; HNp); וְאַל (c/408; HC/Tn); תִּשָּׁבְע֖וּ (7650; HVNj2mp); חַי (2416 a; HAamsa); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.HOS.4.16",
+      "verseNumber": 16,
+      "text": "כִּ֚י כְּפָרָ֣ה סֹֽרֵרָ֔ה סָרַ֖ר יִשְׂרָאֵ֑ל עַתָּה֙ יִרְעֵ֣ם יְהוָ֔ה כְּכֶ֖בֶשׂ בַּמֶּרְחָֽב ׃ Lematy: כִּ֚י (3588 a; HC); כְּפָרָ֣ה (k/6510; HR/Ncfsa); סֹֽרֵרָ֔ה (5637; HVqrfsa); סָרַ֖ר (5637; HVqp3ms); יִשְׂרָאֵ֑ל (3478; HNp); עַתָּה֙ (6258; HD); יִרְעֵ֣ם (7462 b; HVqi3ms/Sp3mp); יְהוָ֔ה (3068; HNp); כְּכֶ֖בֶשׂ (k/3532; HR/Ncmsa); בַּמֶּרְחָֽב (b/4800; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.HOS.4.17",
+      "verseNumber": 17,
+      "text": "חֲב֧וּר עֲצַבִּ֛ים אֶפְרָ֖יִם הַֽנַּֽח־לֽוֹ ׃ Lematy: חֲב֧וּר (2266; HVqsmsc); עֲצַבִּ֛ים (6091; HNcmpa); אֶפְרָ֖יִם (669; HNp); הַֽנַּֽח (3240; HVhv2ms); לֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.HOS.4.18",
+      "verseNumber": 18,
+      "text": "סָ֖ר סָבְאָ֑ם הַזְנֵ֣ה הִזְנ֔וּ אָהֲב֥וּ הֵב֛וּ קָל֖וֹן מָגִנֶּֽיהָ ׃ Lematy: סָ֖ר (5493; HVqp3ms); סָבְאָ֑ם (5435; HNcmsc/Sp3mp); הַזְנֵ֣ה (2181; HVha); הִזְנ֔וּ (2181; HVhp3cp); אָהֲב֥וּ (157; HVqp3cp); הֵב֛וּ (157; HVqv2mp); קָל֖וֹן (7036; HNcmsa); מָגִנֶּֽיהָ (4043; HNcbpc/Sp3fs)."
+    },
+    {
+      "id": "orig.HOS.4.19",
+      "verseNumber": 19,
+      "text": "צָרַ֥ר ר֛וּחַ אוֹתָ֖הּ בִּכְנָפֶ֑יהָ וְיֵבֹ֖שׁוּ מִזִּבְחוֹתָֽם ס Lematy: צָרַ֥ר (6887 b; HVqp3ms); ר֛וּחַ (7307; HNcbsa); אוֹתָ֖הּ (853; HTo/Sp3fs); בִּכְנָפֶ֑יהָ (b/3671; HR/Ncfdc/Sp3fs); וְיֵבֹ֖שׁוּ (c/954; HC/Vqi3mp); מִזִּבְחוֹתָֽם (m/2077; HR/Ncmpc/Sp3mp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.HOS.4",
+      "title": "Warstwa Głębia",
+      "text": "- שִׁמְע֥וּ דְבַר־יְהוָ֖ה בְּנֵ֣י יִשְׂרָאֵ֑ל כִּ֣י רִ֤יב לַֽיהוָה֙ עִם־יוֹשְׁבֵ֣י הָאָ֔רֶץ כִּ֠י אֵין־אֱמֶ֧ת וְֽאֵין־חֶ֛סֶד וְאֵֽין־דַּ֥עַת אֱלֹהִ֖ים בָּאָֽרֶץ ׃ (werset pierwszy) oddano „Słuchajcie słowa PANA, synowie Izraela, bo PAN ma spór z mieszkańcami ziemi, bo nie ma prawdy i nie ma wiernej miłości, i nie ma poznania Boga w ziemi.” — karta decyzji YELLOW poniżej.\n- אָלֹ֣ה וְכַחֵ֔שׁ וְרָצֹ֥חַ וְגָנֹ֖ב וְנָאֹ֑ף פָּרָ֕צוּ וְדָמִ֥ים בְּדָמִ֖ים נָגָֽעוּ ׃ (werset drugi) oddano „Przeklinanie i kłamanie, i zabijanie, i kradzież, i cudzołóstwo; przełamali się i krew dotyka krwi.” — karta decyzji YELLOW poniżej.\n- עַל־כֵּ֣ן ׀ תֶּאֱבַ֣ל הָאָ֗רֶץ וְאֻמְלַל֙ כָּל־יוֹשֵׁ֣ב בָּ֔הּ בְּחַיַּ֥ת הַשָּׂדֶ֖ה וּבְע֣וֹף הַשָּׁמָ֑יִם וְגַם־דְּגֵ֥י הַיָּ֖ם יֵאָסֵֽפוּ ׃ (werset trzeci) oddano „Dlatego ziemia będzie lamentować i omdleje każdy mieszkający w niej, ze zwierzęciem polnym i z ptactwem nieba, a także ryby morza zostaną zabrane.” — karta decyzji YELLOW poniżej.\n- אַ֥ךְ אִ֛ישׁ אַל־יָרֵ֖ב וְאַל־יוֹכַ֣ח אִ֑ישׁ וְעַמְּךָ֖ כִּמְרִיבֵ֥י כֹהֵֽן ׃ (werset czwarty) oddano „Lecz niech żaden człowiek nie spiera się i niech żaden człowiek nie upomina; a twój lud jak ci, którzy spierają się z kapłanem.” — karta decyzji YELLOW poniżej.\n- וְכָשַׁלְתָּ֣ הַיּ֔וֹם וְכָשַׁ֧ל גַּם־נָבִ֛יא עִמְּךָ֖ לָ֑יְלָה וְדָמִ֖יתִי אִמֶּֽךָ ׃ (werset piąty) oddano „I potkniesz się w dzień, i potknie się także prorok z tobą w nocy, i zniszczę twoją matkę.” — karta decyzji YELLOW poniżej.\n- נִדְמ֥וּ עַמִּ֖י מִבְּלִ֣י הַדָּ֑עַת כִּֽי־אַתָּ֞ה הַדַּ֣עַת מָאַ֗סְתָּ וְאֶמְאָֽסְאךָ֙ מִכַּהֵ֣ן לִ֔י וַתִּשְׁכַּח֙ תּוֹרַ֣ת אֱלֹהֶ֔יךָ אֶשְׁכַּ֥ח בָּנֶ֖יךָ גַּם־אָֽנִי ׃ (werset szósty) oddano „Zniszczony został mój lud z braku poznania; bo ty odrzuciłeś poznanie, odrzucę cię, abyś nie był kapłanem dla mnie; zapomniałeś pouczenia swojego Boga, zapomnę także Ja twoich synów.” — karta decyzji YELLOW poniżej.\n- כְּרֻבָּ֖ם כֵּ֣ן חָֽטְאוּ־לִ֑י כְּבוֹדָ֖ם בְּקָל֥וֹן אָמִֽיר ׃ (werset siódmy) oddano „Jak się rozmnożyli, tak zgrzeszyli przeciwko mnie; ich chwałę zamienię w hańbę.” — karta decyzji YELLOW poniżej.\n- חַטַּ֥את עַמִּ֖י יֹאכֵ֑לוּ וְאֶל־עֲוֺנָ֖ם יִשְׂא֥וּ נַפְשֽׁוֹ ׃ (werset ósmy) oddano „Grzech mojego ludu jedzą i ku ich winie podnoszą jego duszę.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֥ה כָעָ֖ם כַּכֹּהֵ֑ן וּפָקַדְתִּ֤י עָלָיו֙ דְּרָכָ֔יו וּמַעֲלָלָ֖יו אָשִׁ֥יב לֽוֹ ׃ (werset dziewiąty) oddano „I będzie: jak lud, tak kapłan; i nawiedzę go za jego drogi, i jego czyny oddam mu.” — karta decyzji YELLOW poniżej.\n- וְאָֽכְלוּ֙ וְלֹ֣א יִשְׂבָּ֔עוּ הִזְנ֖וּ וְלֹ֣א יִפְרֹ֑צוּ כִּֽי־אֶת־יְהוָ֥ה עָזְב֖וּ לִשְׁמֹֽר ׃ (werset dziesiąty) oddano „I będą jeść, a nie nasycą się; uprawiali nierząd, a nie rozmnożą się, bo PANA porzucili, aby strzec.” — karta decyzji YELLOW poniżej.\n- זְנ֛וּת וְיַ֥יִן וְתִיר֖וֹשׁ יִֽקַּֽח־לֵֽב ׃ (werset jedenasty) oddano „Nierząd i wino, i moszcz zabierają serce.” — karta decyzji YELLOW poniżej.\n- עַמִּי֙ בְּעֵצ֣וֹ יִשְׁאָ֔ל וּמַקְל֖וֹ יַגִּ֣יד ל֑וֹ כִּ֣י ר֤וּחַ זְנוּנִים֙ הִתְעָ֔ה וַיִּזְנ֖וּ מִתַּ֥חַת אֱלֹהֵיהֶֽם ׃ (werset dwunasty) oddano „Mój lud pyta swoje drewno, a jego kij mu oznajmia, bo duch nierządu zwiódł go i uprawiali nierząd spod swojego Boga.” — karta decyzji YELLOW poniżej.\n- עַל־רָאשֵׁ֨י הֶהָרִ֜ים יְזַבֵּ֗חוּ וְעַל־הַגְּבָעוֹת֙ יְקַטֵּ֔רוּ תַּ֣חַת אַלּ֧וֹן וְלִבְנֶ֛ה וְאֵלָ֖ה כִּ֣י ט֣וֹב צִלָּ֑הּ עַל־כֵּ֗ן תִּזְנֶ֨ינָה֙ בְּנ֣וֹתֵיכֶ֔ם וְכַלּוֹתֵיכֶ֖ם תְּנָאַֽפְנָה ׃ (werset trzynasty) oddano „Na szczytach gór składają ofiary i na pagórkach palą kadzidło pod dębem i topolą, i terebintem, bo dobry jest jej cień; dlatego nierząd uprawiają wasze córki i cudzołożą wasze synowe.” — karta decyzji YELLOW poniżej.\n- לֹֽא־אֶפְק֨וֹד עַל־בְּנוֹתֵיכֶ֜ם כִּ֣י תִזְנֶ֗ינָה וְעַל־כַּלּֽוֹתֵיכֶם֙ כִּ֣י תְנָאַ֔פְנָה כִּי־הֵם֙ עִם־הַזֹּנ֣וֹת יְפָרֵ֔דוּ וְעִם־הַקְּדֵשׁ֖וֹת יְזַבֵּ֑חוּ וְעָ֥ם לֹֽא־יָבִ֖ין יִלָּבֵֽט ׃ (werset czternasty) oddano „Nie nawiedzę waszych córek, gdy uprawiają nierząd, ani waszych synowych, gdy cudzołożą, bo oni z nierządnicami odchodzą na bok i z poświęconymi kobietami składają ofiary; a lud, który nie rozumie, upadnie.” — karta decyzji YELLOW poniżej.\n- אִם־זֹנֶ֤ה אַתָּה֙ יִשְׂרָאֵ֔ל אַל־יֶאְשַׁ֖ם יְהוּדָ֑ה וְאַל־תָּבֹ֣אוּ הַגִּלְגָּ֗ל וְאַֽל־תַּעֲלוּ֙ בֵּ֣ית אָ֔וֶן וְאַל־תִּשָּׁבְע֖וּ חַי־יְהוָֽה ׃ (werset piętnasty) oddano „Jeśli ty uprawiasz nierząd, Izraelu, niech nie zawini Juda; i nie wchodźcie do Gilgal i nie wstępujcie do Bet-Awen, i nie przysięgajcie: Żywy PAN!” — karta decyzji YELLOW poniżej.\n- כִּ֚י כְּפָרָ֣ה סֹֽרֵרָ֔ה סָרַ֖ר יִשְׂרָאֵ֑ל עַתָּה֙ יִרְעֵ֣ם יְהוָ֔ה כְּכֶ֖בֶשׂ בַּמֶּרְחָֽב ׃ (werset szesnasty) oddano „Bo jak uparta krowa uparł się Izrael; teraz PAN będzie ich pasł jak jagnię na rozległym miejscu.” — karta decyzji YELLOW poniżej.\n- חֲב֧וּר עֲצַבִּ֛ים אֶפְרָ֖יִם הַֽנַּֽח־לֽוֹ ׃ (werset siedemnasty) oddano „Związany z bożkami Efraim; zostaw go!” — karta decyzji YELLOW poniżej.\n- סָ֖ר סָבְאָ֑ם הַזְנֵ֣ה הִזְנ֔וּ אָהֲב֥וּ הֵב֛וּ קָל֖וֹן מָגִנֶּֽיהָ ׃ (werset osiemnasty) oddano „Odszedł ich napój; uprawiając nierząd, uprawiali nierząd; ukochali: Dawajcie! Hańba jej tarczom.” — karta decyzji YELLOW poniżej.\n- צָרַ֥ר ר֛וּחַ אוֹתָ֖הּ בִּכְנָפֶ֑יהָ וְיֵבֹ֖שׁוּ מִזִּבְחוֹתָֽם ס (werset dziewiętnasty) oddano „Wiatr związał ją w jej skrzydłach i zawstydzą się z powodu swoich ofiar.” — karta decyzji YELLOW poniżej.\n- חֶסֶד (werset pierwszy, lemat Strong 2617) oddano konsekwentnie „wierna miłość”, tu „nie ma wiernej miłości” — osobna obowiązkowa karta decyzji YELLOW na końcu kart tego rozdziału, niezależnie od karty wersetu pierwszego.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 5 razy, a forma יְהוִה (lemat Strong 3069) 0 razy — oddano je jako PAN. חֶסֶד występuje 1 raz (werset pierwszy), oddane konsekwentnie „wierna miłość”, z osobną kartą decyzji YELLOW (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — spór PANA; nie ma prawdy i nie ma wiernej miłości, i nie ma poznania Boga (werset pierwszy)\nPropozycja: „Słuchajcie słowa PANA, synowie Izraela, bo PAN ma spór z mieszkańcami ziemi, bo nie ma prawdy i nie ma wiernej miłości, i nie ma poznania Boga w ziemi” (rekomenduję). Alternatywa: „spór PANA jest z mieszkańcami ziemi, bo nie ma wierności i nie ma łaski, i nie ma poznania Boga w ziemi”. Uzasadnienie: שִׁמְעוּ דְבַר־יְהוָה jako „słuchajcie słowa PANA”, adresaci w liczbie mnogiej zachowani; רִיב לַיהוָה עִם־יוֹשְׁבֵי הָאָרֶץ jako „PAN ma spór z mieszkańcami ziemi”; trzykrotne אֵין oddano powtarzanym „nie ma”; אֱמֶת jako „prawdy” (możliwa też „wierność”); חֶסֶד jako „wiernej miłości” — ma osobną obowiązkową kartę YELLOW na końcu kart tego rozdziału; דַּעַת אֱלֹהִים jako „poznania Boga”. Status: YELLOW.\n\n### YELLOW 2 — przeklinanie i kłamanie, i zabijanie, i kradzież, i cudzołóstwo; przełamali się (werset drugi)\nPropozycja: „Przeklinanie i kłamanie, i zabijanie, i kradzież, i cudzołóstwo; przełamali się i krew dotyka krwi” (rekomenduję). Alternatywa: „rozprzestrzenili się i krew dotyka krwi”. Uzasadnienie: אָלֹה וְכַחֵשׁ וְרָצֹחַ וְגָנֹב וְנָאֹף to szereg bezokoliczników bez czasownika głównego, oddany rzeczownikami czynności „przeklinanie i kłamanie, i zabijanie, i kradzież, i cudzołóstwo”; פָּרָצוּ jako „przełamali się”, bez dopisywania „granice”; וְדָמִים בְּדָמִים נָגָעוּ jako „krew dotyka krwi”, liczbę mnogą דָמִים oddano zbiorowo „krew”. Status: YELLOW.\n\n### YELLOW 3 — ziemia będzie lamentować; ryby morza zostaną zabrane (werset trzeci)\nPropozycja: „Dlatego ziemia będzie lamentować i omdleje każdy mieszkający w niej, ze zwierzęciem polnym i z ptactwem nieba, a także ryby morza zostaną zabrane” (rekomenduję). Alternatywa: „Dlatego ziemia wyschnie i zmarnieje każdy mieszkający w niej… a także ryby morza zginą”. Uzasadnienie: עַל־כֵּן jako „dlatego”; תֶּאֱבַל הָאָרֶץ jako „ziemia będzie lamentować” — rdzeń אבל znaczy też „wysychać”, wybrano „lamentować” i odnotowano alternatywę; וְאֻמְלַל jako „omdleje”; בְּחַיַּת הַשָּׂדֶה וּבְעוֹף הַשָּׁמַיִם jako „ze zwierzęciem polnym i z ptactwem nieba”, formy zbiorowe zachowane; וְגַם־דְּגֵי הַיָּם יֵאָסֵפוּ jako „a także ryby morza zostaną zabrane”, dosłownie „zostaną zgromadzone lub zabrane”. Status: YELLOW.\n\n### YELLOW 4 — niech żaden człowiek nie spiera się; twój lud jak ci, którzy spierają się z kapłanem (werset czwarty)\nPropozycja: „Lecz niech żaden człowiek nie spiera się i niech żaden człowiek nie upomina; a twój lud jak ci, którzy spierają się z kapłanem” (rekomenduję). Alternatywa: „a twój lud jest jak ci, którzy spierają się z kapłanem”. Uzasadnienie: אַךְ jako „lecz”; אַל־יָרֵב וְאַל־יוֹכַח אִישׁ to zakazy z אַל, oddane „niech żaden człowiek nie spiera się i niech żaden człowiek nie upomina”, z powtórzeniem אִישׁ „człowiek”; וְעַמְּךָ כִּמְרִיבֵי כֹהֵן jako „a twój lud jak ci, którzy spierają się z kapłanem” — zdanie bez czasownika „jest” zachowano bez dopisywania, adresat w drugiej osobie liczby pojedynczej zachowany. Status: YELLOW.\n\n### YELLOW 5 — potkniesz się w dzień; zniszczę twoją matkę (werset piąty)\nPropozycja: „I potkniesz się w dzień, i potknie się także prorok z tobą w nocy, i zniszczę twoją matkę” (rekomenduję). Alternatywa: „I potkniesz się dziś, i potknie się także prorok z tobą w nocy, i zniszczę twoją matkę”. Uzasadnienie: וְכָשַׁלְתָּ הַיּוֹם jako „potkniesz się w dzień” — הַיּוֹם może znaczyć „dziś” albo „w dzień”, wybrano „w dzień” wobec równoległego לָיְלָה „w nocy”; גַּם־נָבִיא עִמְּךָ jako „także prorok z tobą”; וְדָמִיתִי אִמֶּךָ jako „zniszczę twoją matkę”, dosłownie, bez wyjaśniania w Przekładzie, kogo „matka” oznacza. Status: YELLOW.\n\n### YELLOW 6 — mój lud z braku poznania; pouczenia swojego Boga (werset szósty)\nPropozycja: „Zniszczony został mój lud z braku poznania; bo ty odrzuciłeś poznanie, odrzucę cię, abyś nie był kapłanem dla mnie; zapomniałeś pouczenia swojego Boga, zapomnę także Ja twoich synów” (rekomenduję). Alternatywa: „zapomniałeś Prawa swojego Boga, zapomnę także Ja twoich synów; odrzucę cię od kapłaństwa dla mnie”. Uzasadnienie: נִדְמוּ עַמִּי מִבְּלִי הַדָּעַת jako „zniszczony został mój lud z braku poznania”; כִּי־אַתָּה הַדַּעַת מָאַסְתָּ וְאֶמְאָסְאךָ מִכַּהֵן לִי jako „bo ty odrzuciłeś poznanie, odrzucę cię, abyś nie był kapłanem dla mnie”, z powtórzeniem rdzenia מאס i adresatem w liczbie pojedynczej; תּוֹרַת אֱלֹהֶיךָ jako „pouczenia swojego Boga” — תּוֹרָה to pouczenie lub Prawo, wybrano „pouczenia”; zamianę וַתִּשְׁכַּח… אֶשְׁכַּח… גַּם־אָנִי jako „zapomniałeś… zapomnę także Ja” zachowano. Status: YELLOW.\n\n### YELLOW 7 — jak się rozmnożyli, tak zgrzeszyli przeciwko mnie (werset siódmy)\nPropozycja: „Jak się rozmnożyli, tak zgrzeszyli przeciwko mnie; ich chwałę zamienię w hańbę” (rekomenduję). Alternatywa: „Im więcej ich było, tym bardziej zgrzeszyli przeciwko mnie; ich chwałę zamienię w hańbę”. Uzasadnienie: כְּרֻבָּם כֵּן חָטְאוּ־לִי jako „jak się rozmnożyli, tak zgrzeszyli przeciwko mnie” — podmiot nie jest w tym wersecie nazwany, więc go nie dopisano; כְּבוֹדָם בְּקָלוֹן אָמִיר jako „ich chwałę zamienię w hańbę”, podmiot w pierwszej osobie zachowany. Status: YELLOW.\n\n### YELLOW 8 — grzech mojego ludu jedzą; ku ich winie podnoszą jego duszę (werset ósmy)\nPropozycja: „Grzech mojego ludu jedzą i ku ich winie podnoszą jego duszę” (rekomenduję). Alternatywa: „Ofiarę za grzech mojego ludu jedzą i ku ich winie podnoszą swoją duszę”. Uzasadnienie: חַטַּאת עַמִּי יֹאכֵלוּ jako „grzech mojego ludu jedzą” — חַטַּאת znaczy „grzech” i „ofiara za grzech”, wybrano dosłowne „grzech” i odnotowano alternatywę; וְאֶל־עֲוֹנָם יִשְׂאוּ נַפְשׁוֹ jako „ku ich winie podnoszą jego duszę” — zmianę zaimków z „ich” (עֲוֹנָם) na „jego” (נַפְשׁוֹ) zachowano bez wyrównywania do „swoją”; נֶפֶשׁ jako „duszę”, możliwa też „pragnienie”. Status: YELLOW.\n\n### YELLOW 9 — jak lud, tak kapłan; nawiedzę go za jego drogi (werset dziewiąty)\nPropozycja: „I będzie: jak lud, tak kapłan; i nawiedzę go za jego drogi, i jego czyny oddam mu” (rekomenduję). Alternatywa: „i ukarzę go za jego drogi, i jego czyny oddam mu”. Uzasadnienie: וְהָיָה כָעָם כַּכֹּהֵן jako „i będzie: jak lud, tak kapłan”; וּפָקַדְתִּי עָלָיו דְּרָכָיו jako „nawiedzę go za jego drogi” — פָקַד to „nawiedzić” i w kontekście sądu „ukarać”, wybrano „nawiedzę” spójnie z wersetem czternastym; zaimki w liczbie pojedynczej „go… jego… mu” zachowano; וּמַעֲלָלָיו אָשִׁיב לוֹ jako „jego czyny oddam mu”. Status: YELLOW.\n\n### YELLOW 10 — będą jeść, a nie nasycą się; PANA porzucili, aby strzec (werset dziesiąty)\nPropozycja: „I będą jeść, a nie nasycą się; uprawiali nierząd, a nie rozmnożą się, bo PANA porzucili, aby strzec” (rekomenduję). Alternatywa: „bo przestali zważać na PANA”. Uzasadnienie: negacje וְלֹא יִשְׂבָּעוּ i וְלֹא יִפְרֹצוּ jako „a nie nasycą się” i „a nie rozmnożą się” — יִפְרֹצוּ z tego samego rdzenia co „przełamali się” w wersecie drugim, tu w sensie rozmnożenia; הִזְנוּ jako „uprawiali nierząd”; כִּי אֶת־יְהוָה עָזְבוּ לִשְׁמֹר jako „bo PANA porzucili, aby strzec” — לִשְׁמֹר „aby strzec” nie ma w tym wersecie dopełnienia, więc go nie dopisano; możliwe powiązanie z nierządem z wersetu jedenastego odnotowano tylko tutaj, w karcie. Status: YELLOW.\n\n### YELLOW 11 — nierząd i wino, i moszcz zabierają serce (werset jedenasty)\nPropozycja: „Nierząd i wino, i moszcz zabierają serce” (rekomenduję). Alternatywa: „Nierząd i wino, i moszcz zabiera rozum”. Uzasadnienie: זְנוּת וְיַיִן וְתִירוֹשׁ jako „nierząd i wino, i moszcz” — תִירוֹשׁ to moszcz, świeży sok winogronowy; יִקַּח־לֵב jako „zabierają serce” — czasownik hebrajski stoi w liczbie pojedynczej przy złożonym podmiocie, po polsku oddano liczbą mnogą „zabierają”; לֵב jako „serce”, możliwy też „rozum”. Status: YELLOW.\n\n### YELLOW 12 — mój lud pyta swoje drewno; spod swojego Boga (werset dwunasty)\nPropozycja: „Mój lud pyta swoje drewno, a jego kij mu oznajmia, bo duch nierządu zwiódł go i uprawiali nierząd spod swojego Boga” (rekomenduję). Alternatywa: „Mój lud radzi się swojego bożka z drewna, a jego laska mu oznajmia… i uprawiali nierząd z dala od swojego Boga”. Uzasadnienie: עַמִּי בְּעֵצוֹ יִשְׁאָל jako „mój lud pyta swoje drewno” — עֵץ to drewno lub drzewo, słowa „bożek” tekst nie ma, więc go nie dopisano; וּמַקְלוֹ יַגִּיד לוֹ jako „a jego kij mu oznajmia”; רוּחַ זְנוּנִים הִתְעָה jako „duch nierządu zwiódł go”, dopełnienie „go” wynika z kontekstu ludu; וַיִּזְנוּ מִתַּחַת אֱלֹהֵיהֶם jako „uprawiali nierząd spod swojego Boga”, dosłownie „spod”, ze zmianą liczby z „mój lud” na „uprawiali” zachowaną. Status: YELLOW.\n\n### YELLOW 13 — na szczytach gór; palą kadzidło; dobry jest jej cień (werset trzynasty)\nPropozycja: „Na szczytach gór składają ofiary i na pagórkach palą kadzidło pod dębem i topolą, i terebintem, bo dobry jest jej cień; dlatego nierząd uprawiają wasze córki i cudzołożą wasze synowe” (rekomenduję). Alternatywa: „bo dobry jest ich cień; na pagórkach składają ofiary dymne”. Uzasadnienie: עַל־רָאשֵׁי הֶהָרִים יְזַבֵּחוּ jako „na szczytach gór składają ofiary”; וְעַל־הַגְּבָעוֹת יְקַטֵּרוּ jako „na pagórkach palą kadzidło”; אַלּוֹן וְלִבְנֶה וְאֵלָה jako „dębem i topolą, i terebintem” — nazwy drzew jako propozycja identyfikacji, do decyzji Prezesa; כִּי טוֹב צִלָּהּ jako „bo dobry jest jej cień”, zaimek w liczbie pojedynczej rodzaju żeńskiego zachowano bez wyrównywania do „ich”; עַל־כֵּן jako „dlatego”; בְּנוֹתֵיכֶם i כַּלּוֹתֵיכֶם jako „wasze córki” i „wasze synowe”. Status: YELLOW.\n\n### YELLOW 14 — nie nawiedzę waszych córek; z poświęconymi kobietami; lud, który nie rozumie, upadnie (werset czternasty)\nPropozycja: „Nie nawiedzę waszych córek, gdy uprawiają nierząd, ani waszych synowych, gdy cudzołożą, bo oni z nierządnicami odchodzą na bok i z poświęconymi kobietami składają ofiary; a lud, który nie rozumie, upadnie” (rekomenduję). Alternatywa: „Nie ukarzę waszych córek… z nierządnicami świątynnymi składają ofiary; a lud, który nie rozumie, zginie”. Uzasadnienie: לֹא־אֶפְקוֹד עַל־בְּנוֹתֵיכֶם jako „nie nawiedzę waszych córek”, spójnie z „nawiedzę” w wersecie dziewiątym, negacja zachowana; כִּי תִזְנֶינָה i כִּי תְנָאַפְנָה jako „gdy uprawiają nierząd” i „gdy cudzołożą”; עִם־הַזֹּנוֹת יְפָרֵדוּ jako „z nierządnicami odchodzą na bok”; הַקְּדֵשׁוֹת jako „poświęconymi kobietami”, dosłownie „poświęconymi”, bez dopisywania „nierządnicami świątynnymi” w Przekładzie; וְעָם לֹא־יָבִין יִלָּבֵט jako „a lud, który nie rozumie, upadnie”. Status: YELLOW.\n\n### YELLOW 15 — jeśli ty uprawiasz nierząd, Izraelu; Bet-Awen; Żywy PAN (werset piętnasty)\nPropozycja: „Jeśli ty uprawiasz nierząd, Izraelu, niech nie zawini Juda; i nie wchodźcie do Gilgal i nie wstępujcie do Bet-Awen, i nie przysięgajcie: Żywy PAN!” (rekomenduję). Alternatywa: „i nie przysięgajcie: Jak żyje PAN!”. Uzasadnienie: אִם־זֹנֶה אַתָּה יִשְׂרָאֵל jako „jeśli ty uprawiasz nierząd, Izraelu”, adresat w liczbie pojedynczej, a zakazy וְאַל־תָּבֹאוּ… וְאַל־תַּעֲלוּ… וְאַל־תִּשָּׁבְעוּ w liczbie mnogiej „nie wchodźcie… nie wstępujcie… nie przysięgajcie” — zmianę liczby zachowano; אַל־יֶאְשַׁם יְהוּדָה jako „niech nie zawini Juda”; הַגִּלְגָּל jako „Gilgal”, a בֵּית אָוֶן transliterowano „Bet-Awen”, dosłownie „dom nieprawości”, bez podstawiania nazwy Betel, której w tym wersecie nie ma; חַי־יְהוָה jako „Żywy PAN”, formuła przysięgi oddana dosłownie. Status: YELLOW.\n\n### YELLOW 16 — jak uparta krowa uparł się Izrael; będzie ich pasł jak jagnię na rozległym miejscu (werset szesnasty)\nPropozycja: „Bo jak uparta krowa uparł się Izrael; teraz PAN będzie ich pasł jak jagnię na rozległym miejscu” (rekomenduję). Alternatywa: „teraz PAN będzie ich pasł jak jagnię na szerokim pastwisku”. Uzasadnienie: כִּי כְּפָרָה סֹרֵרָה סָרַר יִשְׂרָאֵל jako „bo jak uparta krowa uparł się Izrael”, powtórzenie rdzenia סרר zachowano; עַתָּה יִרְעֵם יְהוָה jako „teraz PAN będzie ich pasł”, zaimek „ich” w liczbie mnogiej zachowany; כְּכֶבֶשׂ בַּמֶּרְחָב jako „jak jagnię na rozległym miejscu” — słowa „pastwisko” tekst nie ma, więc go nie dopisano. Status: YELLOW.\n\n### YELLOW 17 — związany z bożkami Efraim; zostaw go (werset siedemnasty)\nPropozycja: „Związany z bożkami Efraim; zostaw go!” (rekomenduję). Alternatywa: „Przyłączony do bożków Efraim; daj mu spokój!”. Uzasadnienie: חֲבוּר עֲצַבִּים אֶפְרָיִם jako „związany z bożkami Efraim” — חֲבוּר to „związany, przyłączony”, a עֲצַבִּים jako „bożkami”; הַנַּח־לוֹ jako „zostaw go”, rozkaz w liczbie pojedynczej do nienazwanego adresata zachowano bez dopisywania, do kogo jest skierowany. Status: YELLOW.\n\n### YELLOW 18 — odszedł ich napój; uprawiając nierząd, uprawiali nierząd; Dawajcie! Hańba jej tarczom (werset osiemnasty)\nPropozycja: „Odszedł ich napój; uprawiając nierząd, uprawiali nierząd; ukochali: Dawajcie! Hańba jej tarczom” (rekomenduję). Alternatywa: „Skończyło się ich picie; uprawiali nierząd bez miary; ukochali hańbę”. Uzasadnienie: סָר סָבְאָם jako „odszedł ich napój”, dosłownie, bez rozstrzygania, czy chodzi o koniec picia, czy o zwietrzenie napoju; הַזְנֵה הִזְנוּ to bezokolicznik wzmocnienia z czasownikiem tego samego rdzenia, oddany powtórzeniem „uprawiając nierząd, uprawiali nierząd”; אָהֲבוּ הֵבוּ קָלוֹן מָגִנֶּיהָ jako „ukochali: Dawajcie! Hańba jej tarczom” — הֵבוּ to rozkaz „dawajcie”, a מָגִנֶּיהָ to „jej tarcze” z zaimkiem rodzaju żeńskiego, zachowanym jako „jej”, nie „ich”; składnia tego wersetu jest trudna i celowo nie została wygładzona. Status: YELLOW.\n\n### YELLOW 19 — wiatr związał ją w jej skrzydłach; zawstydzą się z powodu swoich ofiar (werset dziewiętnasty)\nPropozycja: „Wiatr związał ją w jej skrzydłach i zawstydzą się z powodu swoich ofiar” (rekomenduję). Alternatywa: „Wiatr owinął ją w swoich skrzydłach i zawstydzą się przez swoje ofiary”. Uzasadnienie: צָרַר רוּחַ אוֹתָהּ בִּכְנָפֶיהָ jako „wiatr związał ją w jej skrzydłach” — אוֹתָהּ „ją” i בִּכְנָפֶיהָ „w jej skrzydłach” mają zaimki rodzaju żeńskiego, których odniesienie nie jest w wersecie nazwane, więc zachowano je dosłownie; וְיֵבֹשׁוּ מִזִּבְחוֹתָם jako „i zawstydzą się z powodu swoich ofiar”; na końcu rozdziału plik źródłowy zawiera noty redakcyjne o zgodności z BHQ przeciw BHS w odczytaniu Kodeksu Leningradzkiego, o formie anomalnej i o interpunkcji Kodeksu Leningradzkiego odczytanej inaczej niż w BHS — noty nie są tekstem wersetu; werset kończy się znakiem ס, bez znaku sof pasuq w pliku. Status: YELLOW.\n\n### YELLOW 20 — חֶסֶד — חֶסֶד (werset pierwszy), karta obowiązkowa\nPropozycja: „nie ma wiernej miłości” (rekomenduję). Alternatywa: „nie ma łaski”. Uzasadnienie: חֶסֶד (lemat Strong 2617) w zdaniu אֵין־חֶסֶד oddano konsekwentnie „wierna miłość”, tu „nie ma wiernej miłości” — propozycja A „wiernej miłości” (rekomenduję dla tego miejsca; wierność i miłość wobec prawdy i poznania Boga w tym samym wersecie) czy propozycja B „łaski” czy propozycja C „dobroci” albo „miłosierdzia”? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej Biblii Christian Culture należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. To jedyne wystąpienie חֶסֶד w tym rozdziale i ma własną kartę, osobną od karty wersetu pierwszego. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.HOS.4",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od braku: nie ma prawdy, nie ma wiernej miłości, nie ma poznania Boga — a zaraz potem widać owoce tego braku w czynach, w ziemi i w rybach morza. Kapłan, który odrzucił poznanie, słyszy: „zapomniałeś pouczenia swojego Boga, zapomnę także Ja twoich synów”. Obok sądu stoi jednak obraz PANA, który pasie jak jagnię na rozległym miejscu.\n\nPytania: Czy w moim otoczeniu jest prawda, wierna miłość i poznanie Boga, czy tylko ich brak? Czy pytam swoje „drewno”, zamiast słuchać słowa PANA? Co zabiera moje serce: nierząd, wino, moszcz — czy coś innego?\n\nGest na dziś: przeczytaj dziś powoli ten rozdział i zapisz jedną rzecz, w której chcesz wrócić do poznania Boga, zamiast pytać własne „drewno”.\n\nModlitwa: PANIE, przywróć mi prawdę, wierną miłość i poznanie Ciebie; nie daj, by cokolwiek zabrało moje serce. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
