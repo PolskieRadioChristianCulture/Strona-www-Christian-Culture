@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "HOS",
+  "slug": "ozeasza",
+  "bookName": "Księga Ozeasza",
+  "shortRef": "Oz 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Ozeasza — Rozdział 1",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.72.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS1-10"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ozeasza/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowo PANA do Ozeasza",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Żona nierządu i dzieci nierządu",
+      "startVerse": 2,
+      "endVerse": 3
+    },
+    {
+      "title": "Jizreel",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Lo-Ruchama",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Lo-Ammi",
+      "startVerse": 8,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "HOS.1.1",
+      "number": 1,
+      "text": "Słowo PANA, które było do Ozeasza, syna Beeriego, w dniach Uzjasza, Jotama, Achaza i Ezechiasza, królów Judy, i w dniach Jeroboama, syna Joasza, króla Izraela.",
+      "sourceRefs": [
+        "orig.HOS.1.1"
+      ]
+    },
+    {
+      "id": "HOS.1.2",
+      "number": 2,
+      "text": "Początek słowa PANA do Ozeasza. I powiedział PAN do Ozeasza: Idź, weź sobie żonę nierządu i dzieci nierządu, bo nierządnie uprawia nierząd ziemia, odchodząc od PANA.",
+      "sourceRefs": [
+        "orig.HOS.1.2"
+      ]
+    },
+    {
+      "id": "HOS.1.3",
+      "number": 3,
+      "text": "I poszedł, i wziął Gomer, córkę Diblaima, i poczęła, i urodziła mu syna.",
+      "sourceRefs": [
+        "orig.HOS.1.3"
+      ]
+    },
+    {
+      "id": "HOS.1.4",
+      "number": 4,
+      "text": "I powiedział PAN do niego: Nazwij jego imię Jizreel, bo jeszcze trochę, a nawiedzę krew Jizreela na domu Jehu i położę kres królestwu domu Izraela.",
+      "sourceRefs": [
+        "orig.HOS.1.4"
+      ]
+    },
+    {
+      "id": "HOS.1.5",
+      "number": 5,
+      "text": "I będzie w tym dniu: złamię łuk Izraela w dolinie Jizreel.",
+      "sourceRefs": [
+        "orig.HOS.1.5"
+      ]
+    },
+    {
+      "id": "HOS.1.6",
+      "number": 6,
+      "text": "I poczęła jeszcze, i urodziła córkę. I powiedział do niego: Nazwij jej imię Lo-Ruchama, bo nie dodam jeszcze, aby się zmiłować nad domem Izraela, bo unosząc, uniosę ich.",
+      "sourceRefs": [
+        "orig.HOS.1.6"
+      ]
+    },
+    {
+      "id": "HOS.1.7",
+      "number": 7,
+      "text": "A nad domem Judy zmiłuję się i wybawię ich przez PANA, ich Boga, i nie wybawię ich łukiem ani mieczem, ani wojną, końmi ani jeźdźcami.",
+      "sourceRefs": [
+        "orig.HOS.1.7"
+      ]
+    },
+    {
+      "id": "HOS.1.8",
+      "number": 8,
+      "text": "I odstawiła od piersi Lo-Ruchamę, i poczęła, i urodziła syna.",
+      "sourceRefs": [
+        "orig.HOS.1.8"
+      ]
+    },
+    {
+      "id": "HOS.1.9",
+      "number": 9,
+      "text": "I powiedział: Nazwij jego imię Lo-Ammi, bo wy nie jesteście moim ludem, a Ja nie będę dla was.",
+      "sourceRefs": [
+        "orig.HOS.1.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.HOS.1.1",
+      "verseNumber": 1,
+      "text": "דְּבַר־יְהוָ֣ה ׀ אֲשֶׁ֣ר הָיָ֗ה אֶל־הוֹשֵׁ֨עַ֙ בֶּן־בְּאֵרִ֔י בִּימֵ֨י עֻזִּיָּ֥ה יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה וּבִימֵ֛י יָרָבְעָ֥ם בֶּן־יוֹאָ֖שׁ מֶ֥לֶךְ יִשְׂרָאֵֽל ׃ Lematy: דְּבַר (1697; HNcmsc); יְהוָ֣ה (3068; HNp); אֲשֶׁ֣ר (834 a; HTr); הָיָ֗ה (1961; HVqp3ms); אֶל (413; HR); הוֹשֵׁ֨עַ֙ (1954; HNp); בֶּן (1121 a; HNcmsc); בְּאֵרִ֔י (882; HNp); בִּימֵ֨י (b/3117; HR/Ncmpc); עֻזִּיָּ֥ה (5818; HNp); יוֹתָ֛ם (3147; HNp); אָחָ֥ז (271; HNp); יְחִזְקִיָּ֖ה (2396; HNp); מַלְכֵ֣י (4428; HNcmpc); יְהוּדָ֑ה (3063; HNp); וּבִימֵ֛י (c/b/3117; HC/R/Ncmpc); יָרָבְעָ֥ם (3379; HNp); בֶּן (1121 a; HNcmsc); יוֹאָ֖שׁ (3101; HNp); מֶ֥לֶךְ (4428; HNcmsc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.HOS.1.2",
+      "verseNumber": 2,
+      "text": "תְּחִלַּ֥ת דִּבֶּר־יְהוָ֖ה בְּהוֹשֵׁ֑עַ פ וַיֹּ֨אמֶר יְהוָ֜ה אֶל־הוֹשֵׁ֗עַ לֵ֣ךְ קַח־לְךָ֞ אֵ֤שֶׁת זְנוּנִים֙ וְיַלְדֵ֣י זְנוּנִ֔ים כִּֽי־זָנֹ֤ה תִזְנֶה֙ הָאָ֔רֶץ מֵֽאַחֲרֵ֖י יְהוָֽה ׃ Lematy: תְּחִלַּ֥ת (8462; HNcfsc); דִּבֶּר (1696; HVpp3ms); יְהוָ֖ה (3068; HNp); בְּהוֹשֵׁ֑עַ (b/1954; HR/Np); וַיֹּ֨אמֶר (c/559; HC/Vqw3ms); יְהוָ֜ה (3068; HNp); אֶל (413; HR); הוֹשֵׁ֗עַ (1954; HNp); לֵ֣ךְ (3212; HVqv2ms); קַח (3947; HVqv2ms); לְךָ֞ (l; HR/Sp2ms); אֵ֤שֶׁת (802; HNcfsc); זְנוּנִים֙ (2183; HNcmpa); וְיַלְדֵ֣י (c/3206; HC/Ncmpc); זְנוּנִ֔ים (2183; HNcmpa); כִּֽי (3588 a; HC); זָנֹ֤ה (2181; HVqa); תִזְנֶה֙ (2181; HVqi3fs); הָאָ֔רֶץ (d/776; HTd/Ncbsa); מֵֽאַחֲרֵ֖י (m/310 a; HR/R); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.HOS.1.3",
+      "verseNumber": 3,
+      "text": "וַיֵּ֨לֶךְ֙ וַיִּקַּ֔ח אֶת־גֹּ֖מֶר בַּת־דִּבְלָ֑יִם וַתַּ֥הַר וַתֵּֽלֶד־ל֖וֹ בֵּֽן ׃ Lematy: וַיֵּ֨לֶךְ֙ (c/3212; HC/Vqw3ms); וַיִּקַּ֔ח (c/3947; HC/Vqw3ms); אֶת (853; HTo); גֹּ֖מֶר (1586; HNp); בַּת (1323; HNcfsc); דִּבְלָ֑יִם (1691; HNp); וַתַּ֥הַר (c/2029; HC/Vqw3fs); וַתֵּֽלֶד (c/3205; HC/Vqw3fs); ל֖וֹ (l; HR/Sp3ms); בֵּֽן (1121 a; HNcmsa)."
+    },
+    {
+      "id": "orig.HOS.1.4",
+      "verseNumber": 4,
+      "text": "וַיֹּ֤אמֶר יְהוָה֙ אֵלָ֔יו קְרָ֥א שְׁמ֖וֹ יִזְרְעֶ֑אל כִּי־ע֣וֹד מְעַ֗ט וּפָ֨קַדְתִּ֜י אֶת־דְּמֵ֤י יִזְרְעֶאל֙ עַל־בֵּ֣ית יֵה֔וּא וְהִ֨שְׁבַּתִּ֔י מַמְלְכ֖וּת בֵּ֥ית יִשְׂרָאֵֽל ׃ Lematy: וַיֹּ֤אמֶר (c/559; HC/Vqw3ms); יְהוָה֙ (3068; HNp); אֵלָ֔יו (413; HR/Sp3ms); קְרָ֥א (7121; HVqv2ms); שְׁמ֖וֹ (8034; HNcmsc/Sp3ms); יִזְרְעֶ֑אל (3157; HNp); כִּי (3588 a; HC); ע֣וֹד (5750; HD); מְעַ֗ט (4592; HAamsa); וּפָ֨קַדְתִּ֜י (c/6485 a; HC/Vqq1cs); אֶת (853; HTo); דְּמֵ֤י (1818; HNcmpc); יִזְרְעֶאל֙ (3157; HNp); עַל (5921 a; HR); בֵּ֣ית (1004 b; HNcmsc); יֵה֔וּא (3058; HNp); וְהִ֨שְׁבַּתִּ֔י (c/7673 a; HC/Vhq1cs); מַמְלְכ֖וּת (4468; HNcfsc); בֵּ֥ית (1004 b; HNcmsc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.HOS.1.5",
+      "verseNumber": 5,
+      "text": "וְהָיָ֖ה בַּיּ֣וֹם הַה֑וּא וְשָֽׁבַרְתִּי֙ אֶת־קֶ֣שֶׁת יִשְׂרָאֵ֔ל בְּעֵ֖מֶק יִזְרְעֶֽאל ׃ Lematy: וְהָיָ֖ה (c/1961; HC/Vqq3ms); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֑וּא (d/1931; HTd/Pp3ms); וְשָֽׁבַרְתִּי֙ (c/7665; HC/Vqq1cs); אֶת (853; HTo); קֶ֣שֶׁת (7198; HNcfsc); יִשְׂרָאֵ֔ל (3478; HNp); בְּעֵ֖מֶק (b/6010; HR/Ncmsc); יִזְרְעֶֽאל (3157; HNp)."
+    },
+    {
+      "id": "orig.HOS.1.6",
+      "verseNumber": 6,
+      "text": "וַתַּ֤הַר עוֹד֙ וַתֵּ֣לֶד בַּ֔ת וַיֹּ֣אמֶר ל֔וֹ קְרָ֥א שְׁמָ֖הּ לֹ֣א רֻחָ֑מָה כִּי֩ לֹ֨א אוֹסִ֜יף ע֗וֹד אֲרַחֵם֙ אֶת־בֵּ֣ית יִשְׂרָאֵ֔ל כִּֽי־נָשֹׂ֥א אֶשָּׂ֖א לָהֶֽם ׃ Lematy: וַתַּ֤הַר (c/2029; HC/Vqw3fs); עוֹד֙ (5750; HD); וַתֵּ֣לֶד (c/3205; HC/Vqw3fs); בַּ֔ת (1323; HNcfsa); וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); ל֔וֹ (l; HR/Sp3ms); קְרָ֥א (7121; HVqv2ms); שְׁמָ֖הּ (8034; HNcmsc/Sp3fs); לֹ֣א (3819+; HTn); רֻחָ֑מָה (3819; HNp); כִּי֩ (3588 a; HC); לֹ֨א (3808; HTn); אוֹסִ֜יף (3254; HVhi1cs); ע֗וֹד (5750; HD); אֲרַחֵם֙ (7355; HVpi1cs); אֶת (853; HTo); בֵּ֣ית (1004 b; HNcmsc); יִשְׂרָאֵ֔ל (3478; HNp); כִּֽי (3588 a; HC); נָשֹׂ֥א (5375; HVqa); אֶשָּׂ֖א (5375; HVqi1cs); לָהֶֽם (l; HR/Sp3mp)."
+    },
+    {
+      "id": "orig.HOS.1.7",
+      "verseNumber": 7,
+      "text": "וְאֶת־בֵּ֤ית יְהוּדָה֙ אֲרַחֵ֔ם וְהֽוֹשַׁעְתִּ֖ים בַּיהוָ֣ה אֱלֹֽהֵיהֶ֑ם וְלֹ֣א אֽוֹשִׁיעֵ֗ם בְּקֶ֤שֶׁת וּבְחֶ֨רֶב֙ וּבְמִלְחָמָ֔ה בְּסוּסִ֖ים וּבְפָרָשִֽׁים ׃ Lematy: וְאֶת (c/853; HC/To); בֵּ֤ית (1004 b; HNcmsc); יְהוּדָה֙ (3063; HNp); אֲרַחֵ֔ם (7355; HVpi1cs); וְהֽוֹשַׁעְתִּ֖ים (c/3467; HC/Vhq1cs/Sp3mp); בַּיהוָ֣ה (b/3068; HR/Np); אֱלֹֽהֵיהֶ֑ם (430; HNcmpc/Sp3mp); וְלֹ֣א (c/3808; HC/Tn); אֽוֹשִׁיעֵ֗ם (3467; HVhi1cs/Sp3mp); בְּקֶ֤שֶׁת (b/7198; HR/Ncfsa); וּבְחֶ֨רֶב֙ (c/b/2719; HC/R/Ncfsa); וּבְמִלְחָמָ֔ה (c/b/4421; HC/R/Ncfsa); בְּסוּסִ֖ים (b/5483 b; HR/Ncmpa); וּבְפָרָשִֽׁים (c/b/6571 b; HC/R/Ncmpa)."
+    },
+    {
+      "id": "orig.HOS.1.8",
+      "verseNumber": 8,
+      "text": "וַתִּגְמֹ֖ל אֶת־לֹ֣א רֻחָ֑מָה וַתַּ֖הַר וַתֵּ֥לֶד בֵּֽן ׃ Lematy: וַתִּגְמֹ֖ל (c/1580; HC/Vqw3fs); אֶת (853; HTo); לֹ֣א (3819+; HTn); רֻחָ֑מָה (3819; HNp); וַתַּ֖הַר (c/2029; HC/Vqw3fs); וַתֵּ֥לֶד (c/3205; HC/Vqw3fs); בֵּֽן (1121 a; HNcmsa)."
+    },
+    {
+      "id": "orig.HOS.1.9",
+      "verseNumber": 9,
+      "text": "וַיֹּ֕אמֶר קְרָ֥א שְׁמ֖וֹ לֹ֣א עַמִּ֑י כִּ֤י אַתֶּם֙ לֹ֣א עַמִּ֔י וְאָנֹכִ֖י לֹֽא־אֶהְיֶ֥ה לָכֶֽם ׃ ס Lematy: וַיֹּ֕אמֶר (c/559; HC/Vqw3ms); קְרָ֥א (7121; HVqv2ms); שְׁמ֖וֹ (8034; HNcmsc/Sp3ms); לֹ֣א (3818+; HTn); עַמִּ֑י (3818; HNp); כִּ֤י (3588 a; HC); אַתֶּם֙ (859 d; HPp2mp); לֹ֣א (3808; HTn); עַמִּ֔י (5971 a; HNcmsc/Sp1cs); וְאָנֹכִ֖י (c/595; HC/Pp1cs); לֹֽא (3808; HTn); אֶהְיֶ֥ה (1961; HVqi1cs); לָכֶֽם (l; HR/Sp2mp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.HOS.1",
+      "title": "Warstwa Głębia",
+      "text": "- דְּבַר־יְהוָ֣ה ׀ אֲשֶׁ֣ר הָיָ֗ה אֶל־הוֹשֵׁ֨עַ֙ בֶּן־בְּאֵרִ֔י בִּימֵ֨י עֻזִּיָּ֥ה יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה וּבִימֵ֛י יָרָבְעָ֥ם בֶּן־יוֹאָ֖שׁ מֶ֥לֶךְ יִשְׂרָאֵֽל ׃ (werset pierwszy) oddano „Słowo PANA, które było do Ozeasza, syna Beeriego, w dniach Uzjasza, Jotama, Achaza i Ezechiasza, królów Judy, i w dniach Jeroboama, syna Joasza, króla Izraela.” — karta decyzji YELLOW poniżej.\n- תְּחִלַּ֥ת דִּבֶּר־יְהוָ֖ה בְּהוֹשֵׁ֑עַ פ וַיֹּ֨אמֶר יְהוָ֜ה אֶל־הוֹשֵׁ֗עַ לֵ֣ךְ קַח־לְךָ֞ אֵ֤שֶׁת זְנוּנִים֙ וְיַלְדֵ֣י זְנוּנִ֔ים כִּֽי־זָנֹ֤ה תִזְנֶה֙ הָאָ֔רֶץ מֵֽאַחֲרֵ֖י יְהוָֽה ׃ (werset drugi) oddano „Początek słowa PANA do Ozeasza. I powiedział PAN do Ozeasza: Idź, weź sobie żonę nierządu i dzieci nierządu, bo nierządnie uprawia nierząd ziemia, odchodząc od PANA.” — karta decyzji YELLOW poniżej.\n- וַיֵּ֨לֶךְ֙ וַיִּקַּ֔ח אֶת־גֹּ֖מֶר בַּת־דִּבְלָ֑יִם וַתַּ֥הַר וַתֵּֽלֶד־ל֖וֹ בֵּֽן ׃ (werset trzeci) oddano „I poszedł, i wziął Gomer, córkę Diblaima, i poczęła, i urodziła mu syna.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֤אמֶר יְהוָה֙ אֵלָ֔יו קְרָ֥א שְׁמ֖וֹ יִזְרְעֶ֑אל כִּי־ע֣וֹד מְעַ֗ט וּפָ֨קַדְתִּ֜י אֶת־דְּמֵ֤י יִזְרְעֶאל֙ עַל־בֵּ֣ית יֵה֔וּא וְהִ֨שְׁבַּתִּ֔י מַמְלְכ֖וּת בֵּ֥ית יִשְׂרָאֵֽל ׃ (werset czwarty) oddano „I powiedział PAN do niego: Nazwij jego imię Jizreel, bo jeszcze trochę, a nawiedzę krew Jizreela na domu Jehu i położę kres królestwu domu Izraela.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֖ה בַּיּ֣וֹם הַה֑וּא וְשָֽׁבַרְתִּי֙ אֶת־קֶ֣שֶׁת יִשְׂרָאֵ֔ל בְּעֵ֖מֶק יִזְרְעֶֽאל ׃ (werset piąty) oddano „I będzie w tym dniu: złamię łuk Izraela w dolinie Jizreel.” — karta decyzji YELLOW poniżej.\n- וַתַּ֤הַר עוֹד֙ וַתֵּ֣לֶד בַּ֔ת וַיֹּ֣אמֶר ל֔וֹ קְרָ֥א שְׁמָ֖הּ לֹ֣א רֻחָ֑מָה כִּי֩ לֹ֨א אוֹסִ֜יף ע֗וֹד אֲרַחֵם֙ אֶת־בֵּ֣ית יִשְׂרָאֵ֔ל כִּֽי־נָשֹׂ֥א אֶשָּׂ֖א לָהֶֽם ׃ (werset szósty) oddano „I poczęła jeszcze, i urodziła córkę. I powiedział do niego: Nazwij jej imię Lo-Ruchama, bo nie dodam jeszcze, aby się zmiłować nad domem Izraela, bo unosząc, uniosę ich.” — karta decyzji YELLOW poniżej.\n- וְאֶת־בֵּ֤ית יְהוּדָה֙ אֲרַחֵ֔ם וְהֽוֹשַׁעְתִּ֖ים בַּיהוָ֣ה אֱלֹֽהֵיהֶ֑ם וְלֹ֣א אֽוֹשִׁיעֵ֗ם בְּקֶ֤שֶׁת וּבְחֶ֨רֶב֙ וּבְמִלְחָמָ֔ה בְּסוּסִ֖ים וּבְפָרָשִֽׁים ׃ (werset siódmy) oddano „A nad domem Judy zmiłuję się i wybawię ich przez PANA, ich Boga, i nie wybawię ich łukiem ani mieczem, ani wojną, końmi ani jeźdźcami.” — karta decyzji YELLOW poniżej.\n- וַתִּגְמֹ֖ל אֶת־לֹ֣א רֻחָ֑מָה וַתַּ֖הַר וַתֵּ֥לֶד בֵּֽן ׃ (werset ósmy) oddano „I odstawiła od piersi Lo-Ruchamę, i poczęła, i urodziła syna.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֕אמֶר קְרָ֥א שְׁמ֖וֹ לֹ֣א עַמִּ֑י כִּ֤י אַתֶּם֙ לֹ֣א עַמִּ֔י וְאָנֹכִ֖י לֹֽא־אֶהְיֶ֥ה לָכֶֽם ׃ ס (werset dziewiąty) oddano „I powiedział: Nazwij jego imię Lo-Ammi, bo wy nie jesteście moim ludem, a Ja nie będę dla was.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 6 razy, a forma יְהוִה (lemat Strong 3069) 0 razy — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — słowo PANA do Ozeasza; królowie Judy i Izraela (werset pierwszy)\nPropozycja: „Słowo PANA, które było do Ozeasza, syna Beeriego, w dniach Uzjasza, Jotama, Achaza i Ezechiasza, królów Judy, i w dniach Jeroboama, syna Joasza, króla Izraela.” (rekomenduję). Alternatywa: „Słowo PANA, które doszło do Ozeasza”. Uzasadnienie: דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־הוֹשֵׁעַ dosłownie „słowo PANA, które było do Ozeasza”; imiona własne w polskiej transliteracji: Ozeasz, Beeri, Uzjasz, Jotam, Achaz, Ezechiasz, Jeroboam, Joasz. Status: YELLOW.\n\n### YELLOW 2 — żona nierządu i dzieci nierządu; ziemia odchodzi od PANA (werset drugi)\nPropozycja: „Początek słowa PANA do Ozeasza. I powiedział PAN do Ozeasza: Idź, weź sobie żonę nierządu i dzieci nierządu, bo nierządnie uprawia nierząd ziemia, odchodząc od PANA.” (rekomenduję). Alternatywa: „Początek słowa PANA przez Ozeasza… bo ziemia wielkim nierządem odchodzi od PANA”. Uzasadnienie: תְּחִלַּת דִּבֶּר־יְהוָה בְּהוֹשֵׁעַ jako „początek słowa PANA do Ozeasza” (przyimek בְּ może znaczyć także „przez”); אֵשֶׁת זְנוּנִים וְיַלְדֵי זְנוּנִים jako „żona nierządu i dzieci nierządu”; bezokolicznik wzmacniający זָנֹה תִזְנֶה oddano „nierządnie uprawia nierząd”; מֵאַחֲרֵי יְהוָה jako „odchodząc od PANA”. Status: YELLOW.\n\n### YELLOW 3 — Gomer, córka Diblaima; syn (werset trzeci)\nPropozycja: „I poszedł, i wziął Gomer, córkę Diblaima, i poczęła, i urodziła mu syna.” (rekomenduję). Alternatywa: „i wziął sobie Gomer”. Uzasadnienie: וַיֵּלֶךְ וַיִּקַּח אֶת־גֹּמֶר בַּת־דִּבְלָיִם jako „i poszedł, i wziął Gomer, córkę Diblaima”; וַתַּהַר וַתֵּלֶד־לוֹ בֵּן jako „i poczęła, i urodziła mu syna”. Status: YELLOW.\n\n### YELLOW 4 — Jizreel; krew Jizreela na domu Jehu (werset czwarty)\nPropozycja: „I powiedział PAN do niego: Nazwij jego imię Jizreel, bo jeszcze trochę, a nawiedzę krew Jizreela na domu Jehu i położę kres królestwu domu Izraela.” (rekomenduję). Alternatywa: „bo jeszcze trochę, a rozliczę krew Jizreela na domu Jehu”. Uzasadnienie: קְרָא שְׁמוֹ יִזְרְעֶאל jako „nazwij jego imię Jizreel”; וּפָקַדְתִּי אֶת־דְּמֵי יִזְרְעֶאל עַל־בֵּית יֵהוּא jako „nawiedzę krew Jizreela na domu Jehu” (czasownik פקד ma też odcień rozliczenia); וְהִשְׁבַּתִּי מַמְלְכוּת בֵּית יִשְׂרָאֵל jako „i położę kres królestwu domu Izraela”. Status: YELLOW.\n\n### YELLOW 5 — złamię łuk Izraela w dolinie Jizreel (werset piąty)\nPropozycja: „I będzie w tym dniu: złamię łuk Izraela w dolinie Jizreel.” (rekomenduję). Alternatywa: „I stanie się w tym dniu”. Uzasadnienie: וְהָיָה בַּיּוֹם הַהוּא jako „i będzie w tym dniu”; וְשָׁבַרְתִּי אֶת־קֶשֶׁת יִשְׂרָאֵל בְּעֵמֶק יִזְרְעֶאל jako „złamię łuk Izraela w dolinie Jizreel”. Status: YELLOW.\n\n### YELLOW 6 — Lo-Ruchama; nie zmiłuję się; unosząc, uniosę ich (werset szósty)\nPropozycja: „I poczęła jeszcze, i urodziła córkę. I powiedział do niego: Nazwij jej imię Lo-Ruchama, bo nie dodam jeszcze, aby się zmiłować nad domem Izraela, bo unosząc, uniosę ich.” (rekomenduję). Alternatywa: „bo na pewno im odpuszczę”. Uzasadnienie: לֹא רֻחָמָה zachowano jako imię Lo-Ruchama; לֹא אוֹסִיף עוֹד אֲרַחֵם jako „nie dodam jeszcze, aby się zmiłować”; נָשֹׂא אֶשָּׂא לָהֶם oddano „bo unosząc, uniosę ich” (נשא: podnosić, unosić, zabierać; możliwe także „odpuszczać” — do decyzji Prezesa, bo sens zmienia się w przeciwną stronę). Status: YELLOW.\n\n### YELLOW 7 — dom Judy; wybawienie przez PANA, nie łukiem (werset siódmy)\nPropozycja: „A nad domem Judy zmiłuję się i wybawię ich przez PANA, ich Boga, i nie wybawię ich łukiem ani mieczem, ani wojną, końmi ani jeźdźcami.” (rekomenduję). Alternatywa: „i ocalę ich przez PANA, ich Boga”. Uzasadnienie: וְאֶת־בֵּית יְהוּדָה אֲרַחֵם jako „a nad domem Judy zmiłuję się”; וְהוֹשַׁעְתִּים בַּיהוָה אֱלֹהֵיהֶם jako „i wybawię ich przez PANA, ich Boga”; negację וְלֹא אוֹשִׁיעֵם בְּקֶשֶׁת וּבְחֶרֶב וּבְמִלְחָמָה בְּסוּסִים וּבְפָרָשִׁים zachowano w całości. Status: YELLOW.\n\n### YELLOW 8 — odstawienie Lo-Ruchamy od piersi; syn (werset ósmy)\nPropozycja: „I odstawiła od piersi Lo-Ruchamę, i poczęła, i urodziła syna.” (rekomenduję). Alternatywa: „i odłączyła Lo-Ruchamę od piersi”. Uzasadnienie: וַתִּגְמֹל אֶת־לֹא רֻחָמָה jako „i odstawiła od piersi Lo-Ruchamę”; podmiotem jest Gomer, choć imię w wersecie nie pada. Status: YELLOW.\n\n### YELLOW 9 — Lo-Ammi; wy nie moim ludem, Ja nie będę dla was (werset dziewiąty)\nPropozycja: „I powiedział: Nazwij jego imię Lo-Ammi, bo wy nie jesteście moim ludem, a Ja nie będę dla was.” (rekomenduję). Alternatywa: „a Ja nie będę waszym”. Uzasadnienie: לֹא עַמִּי zachowano jako imię Lo-Ammi; כִּי אַתֶּם לֹא עַמִּי וְאָנֹכִי לֹא־אֶהְיֶה לָכֶם dosłownie „bo wy nie jesteście moim ludem, a Ja nie będę dla was” — bez dopisywania „Bogiem”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.HOS.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział stawia proroka w samym środku znaku: imiona dzieci niosą wyrok — Jizreel, Lo-Ruchama, Lo-Ammi — a jednak obok sądu stoi zdanie o domu Judy: wybawienie nie łukiem ani mieczem, lecz przez PANA. Słowo boli, bo dotyka domu, nie tylko murów świątyni.\n\nPytania: Czy słyszę słowo PANA także wtedy, gdy nazywa rzeczy po imieniu w moim domu? Na czym opieram wybawienie — na łuku, czy na PANU?\n\nGest na dziś: nazwij dziś przed Bogiem jedną rzecz jej prawdziwym imieniem, bez usprawiedliwiania, i poproś o zmiłowanie.\n\nModlitwa: PANIE, mów do mnie prawdą, która leczy, i wybawiaj mnie nie moją siłą, lecz swoją wiernością. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
