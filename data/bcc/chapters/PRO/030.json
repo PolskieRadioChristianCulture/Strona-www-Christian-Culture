@@ -1,0 +1,502 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 30",
+  "chapter": 30,
+  "chapterTitle": "Księga Przysłów — Rozdział 30",
+  "expectedVerseCount": 33,
+  "edition": "bcc-pl",
+  "revision": "0.49.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO21-PRO30"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/30/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowa Agura, pytania i oczyszczone słowo Boga",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Dwie prośby, chleb miary i pokolenia",
+      "startVerse": 7,
+      "endVerse": 14
+    },
+    {
+      "title": "Pijawka, rzeczy nienasycone i oko szydzące",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Drogi cudowne i ziemia, która drży",
+      "startVerse": 18,
+      "endVerse": 23
+    },
+    {
+      "title": "Małe a mądre, dostojne kroki i ręka na ustach",
+      "startVerse": 24,
+      "endVerse": 33
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.30.1",
+      "number": 1,
+      "text": "Słowa Agura, syna Jake; wyrocznia. Wypowiedź męża do Itiela, do Itiela i Ukala:",
+      "sourceRefs": [
+        "orig.PRO.30.1"
+      ]
+    },
+    {
+      "id": "PRO.30.2",
+      "number": 2,
+      "text": "Bo jestem bardziej tępy niż człowiek i nie mam ludzkiego zrozumienia.",
+      "sourceRefs": [
+        "orig.PRO.30.2"
+      ]
+    },
+    {
+      "id": "PRO.30.3",
+      "number": 3,
+      "text": "Nie nauczyłem się mądrości i nie znam poznania Świętych.",
+      "sourceRefs": [
+        "orig.PRO.30.3"
+      ]
+    },
+    {
+      "id": "PRO.30.4",
+      "number": 4,
+      "text": "Kto wstąpił do nieba i zstąpił? Kto zebrał wiatr w dłonie? Kto zawiązał wody w szatę? Kto ustanowił wszystkie krańce ziemi? Jakie jest Jego imię i jakie imię Jego syna, jeśli wiesz?",
+      "sourceRefs": [
+        "orig.PRO.30.4"
+      ]
+    },
+    {
+      "id": "PRO.30.5",
+      "number": 5,
+      "text": "Każde słowo Boga jest oczyszczone; On jest tarczą dla tych, którzy się do Niego uciekają.",
+      "sourceRefs": [
+        "orig.PRO.30.5"
+      ]
+    },
+    {
+      "id": "PRO.30.6",
+      "number": 6,
+      "text": "Nie dodawaj do Jego słów, aby cię nie zganił i abyś nie okazał się kłamcą.",
+      "sourceRefs": [
+        "orig.PRO.30.6"
+      ]
+    },
+    {
+      "id": "PRO.30.7",
+      "number": 7,
+      "text": "O dwie rzeczy proszę Cię; nie odmawiaj mi, zanim umrę:",
+      "sourceRefs": [
+        "orig.PRO.30.7"
+      ]
+    },
+    {
+      "id": "PRO.30.8",
+      "number": 8,
+      "text": "Oddal ode mnie marność i słowo kłamstwa; nie dawaj mi ubóstwa ani bogactwa; karm mnie chlebem mojej miary,",
+      "sourceRefs": [
+        "orig.PRO.30.8"
+      ]
+    },
+    {
+      "id": "PRO.30.9",
+      "number": 9,
+      "text": "abym się nie nasycił i nie zaparł, mówiąc: „Kim jest PAN?”, albo nie zubożał, nie kradł i nie znieważył imienia mojego Boga.",
+      "sourceRefs": [
+        "orig.PRO.30.9"
+      ]
+    },
+    {
+      "id": "PRO.30.10",
+      "number": 10,
+      "text": "Nie oczerniaj sługi przed jego panem, aby cię nie przeklął i abyś nie poniósł winy.",
+      "sourceRefs": [
+        "orig.PRO.30.10"
+      ]
+    },
+    {
+      "id": "PRO.30.11",
+      "number": 11,
+      "text": "Jest pokolenie, które przeklina ojca i nie błogosławi matki.",
+      "sourceRefs": [
+        "orig.PRO.30.11"
+      ]
+    },
+    {
+      "id": "PRO.30.12",
+      "number": 12,
+      "text": "Jest pokolenie czyste we własnych oczach, a nie obmyte ze swojego brudu.",
+      "sourceRefs": [
+        "orig.PRO.30.12"
+      ]
+    },
+    {
+      "id": "PRO.30.13",
+      "number": 13,
+      "text": "Jest pokolenie — jakże wyniosłe jego oczy i podniesione powieki!",
+      "sourceRefs": [
+        "orig.PRO.30.13"
+      ]
+    },
+    {
+      "id": "PRO.30.14",
+      "number": 14,
+      "text": "Jest pokolenie, którego zęby są mieczami, a szczęki nożami, aby pożerać ubogich z ziemi i potrzebujących spośród ludzi.",
+      "sourceRefs": [
+        "orig.PRO.30.14"
+      ]
+    },
+    {
+      "id": "PRO.30.15",
+      "number": 15,
+      "text": "Pijawka ma dwie córki: „Daj, daj!” Trzy rzeczy się nie nasycają, cztery nie mówią: „Dość”:",
+      "sourceRefs": [
+        "orig.PRO.30.15"
+      ]
+    },
+    {
+      "id": "PRO.30.16",
+      "number": 16,
+      "text": "Szeol, zamknięte łono, ziemia nienasycona wodą i ogień, który nie mówi: „Dość”.",
+      "sourceRefs": [
+        "orig.PRO.30.16"
+      ]
+    },
+    {
+      "id": "PRO.30.17",
+      "number": 17,
+      "text": "Oko, które szydzi z ojca i gardzi posłuszeństwem matce, wydziobią kruki potoku i zjedzą młode orła.",
+      "sourceRefs": [
+        "orig.PRO.30.17"
+      ]
+    },
+    {
+      "id": "PRO.30.18",
+      "number": 18,
+      "text": "Trzy rzeczy są dla mnie zbyt cudowne, czterech nie rozumiem:",
+      "sourceRefs": [
+        "orig.PRO.30.18"
+      ]
+    },
+    {
+      "id": "PRO.30.19",
+      "number": 19,
+      "text": "drogi orła na niebie, drogi węża na skale, drogi statku pośród morza i drogi mężczyzny z młodą kobietą.",
+      "sourceRefs": [
+        "orig.PRO.30.19"
+      ]
+    },
+    {
+      "id": "PRO.30.20",
+      "number": 20,
+      "text": "Taka jest droga kobiety cudzołożnej: je, ociera usta i mówi: „Nie uczyniłam nieprawości”.",
+      "sourceRefs": [
+        "orig.PRO.30.20"
+      ]
+    },
+    {
+      "id": "PRO.30.21",
+      "number": 21,
+      "text": "Pod trzema rzeczami ziemia drży, czterech nie może znieść:",
+      "sourceRefs": [
+        "orig.PRO.30.21"
+      ]
+    },
+    {
+      "id": "PRO.30.22",
+      "number": 22,
+      "text": "sługi, gdy zostaje królem, głupca nasyconego chlebem,",
+      "sourceRefs": [
+        "orig.PRO.30.22"
+      ]
+    },
+    {
+      "id": "PRO.30.23",
+      "number": 23,
+      "text": "kobiety znienawidzonej, gdy wychodzi za mąż, i służącej, gdy dziedziczy po pani.",
+      "sourceRefs": [
+        "orig.PRO.30.23"
+      ]
+    },
+    {
+      "id": "PRO.30.24",
+      "number": 24,
+      "text": "Cztery są małe na ziemi, a są bardzo mądre:",
+      "sourceRefs": [
+        "orig.PRO.30.24"
+      ]
+    },
+    {
+      "id": "PRO.30.25",
+      "number": 25,
+      "text": "mrówki — lud nie silny, a latem przygotowują pokarm;",
+      "sourceRefs": [
+        "orig.PRO.30.25"
+      ]
+    },
+    {
+      "id": "PRO.30.26",
+      "number": 26,
+      "text": "góralki — lud nie potężny, a budują dom w skale;",
+      "sourceRefs": [
+        "orig.PRO.30.26"
+      ]
+    },
+    {
+      "id": "PRO.30.27",
+      "number": 27,
+      "text": "szarańcza nie ma króla, a cała wychodzi w szyku;",
+      "sourceRefs": [
+        "orig.PRO.30.27"
+      ]
+    },
+    {
+      "id": "PRO.30.28",
+      "number": 28,
+      "text": "jaszczurka, którą można chwycić rękami, a jest w pałacach króla.",
+      "sourceRefs": [
+        "orig.PRO.30.28"
+      ]
+    },
+    {
+      "id": "PRO.30.29",
+      "number": 29,
+      "text": "Trzy mają dostojny krok, cztery dostojnie chodzą:",
+      "sourceRefs": [
+        "orig.PRO.30.29"
+      ]
+    },
+    {
+      "id": "PRO.30.30",
+      "number": 30,
+      "text": "lew, bohater wśród zwierząt, który nie cofa się przed nikim;",
+      "sourceRefs": [
+        "orig.PRO.30.30"
+      ]
+    },
+    {
+      "id": "PRO.30.31",
+      "number": 31,
+      "text": "przepasany w biodrach albo kozioł i król, przy którym jest wojsko.",
+      "sourceRefs": [
+        "orig.PRO.30.31"
+      ]
+    },
+    {
+      "id": "PRO.30.32",
+      "number": 32,
+      "text": "Jeśli postąpiłeś głupio, wynosząc się, i jeśli zamyśliłeś zło, połóż rękę na ustach.",
+      "sourceRefs": [
+        "orig.PRO.30.32"
+      ]
+    },
+    {
+      "id": "PRO.30.33",
+      "number": 33,
+      "text": "Bo ubijanie mleka daje masło, ściskanie nosa daje krew, a pobudzanie gniewu daje spór.",
+      "sourceRefs": [
+        "orig.PRO.30.33"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.30.1",
+      "verseNumber": 1,
+      "text": "דִּבְרֵ֤י ׀ אָג֥וּר בִּן־יָקֶ֗ה הַמַּ֫שָּׂ֥א נְאֻ֣ם הַ֭גֶּבֶר לְאִֽיתִיאֵ֑ל לְאִ֖יתִיאֵ֣ל וְאֻכָֽל ׃ Lematy: דִּבְרֵ֤י (1697); אָג֥וּר (94); בִּן (1121 a); יָקֶ֗ה (3348); הַמַּ֫שָּׂ֥א (d/4853 a); נְאֻ֣ם (5002); הַ֭גֶּבֶר (d/1397); לְאִֽיתִיאֵ֑ל (l/384); לְאִ֖יתִיאֵ֣ל (l/384); וְאֻכָֽל (c/401)."
+    },
+    {
+      "id": "orig.PRO.30.2",
+      "verseNumber": 2,
+      "text": "כִּ֤י בַ֣עַר אָנֹכִ֣י מֵאִ֑ישׁ וְלֹֽא־בִינַ֖ת אָדָ֣ם לִֽי ׃ Lematy: כִּ֤י (3588 a); בַ֣עַר (1198); אָנֹכִ֣י (595); מֵאִ֑ישׁ (m/376); וְלֹֽא (c/3808); בִינַ֖ת (998); אָדָ֣ם (120); לִֽי (l)."
+    },
+    {
+      "id": "orig.PRO.30.3",
+      "verseNumber": 3,
+      "text": "וְלֹֽא־לָמַ֥דְתִּי חָכְמָ֑ה וְדַ֖עַת קְדֹשִׁ֣ים אֵדָֽע ׃ Lematy: וְלֹֽא (c/3808); לָמַ֥דְתִּי (3925); חָכְמָ֑ה (2451); וְדַ֖עַת (c/1847); קְדֹשִׁ֣ים (6918); אֵדָֽע (3045)."
+    },
+    {
+      "id": "orig.PRO.30.4",
+      "verseNumber": 4,
+      "text": "מִ֤י עָלָֽה־שָׁמַ֨יִם ׀ וַיֵּרַ֡ד מִ֤י אָֽסַף־ר֨וּחַ ׀ בְּחָפְנָ֡יו מִ֤י צָֽרַר־מַ֨יִם ׀ בַּשִּׂמְלָ֗ה מִ֭י הֵקִ֣ים כָּל־אַפְסֵי־אָ֑רֶץ מַה־שְּׁמ֥וֹ וּמַֽה־שֶּׁם־בְּ֝נ֗וֹ כִּ֣י תֵדָֽע ׃ Lematy: מִ֤י (4310); עָלָֽה (5927); שָׁמַ֨יִם (8064); וַיֵּרַ֡ד (c/3381); מִ֤י (4310); אָֽסַף (622); ר֨וּחַ (7307); בְּחָפְנָ֡יו (b/2651); מִ֤י (4310); צָֽרַר (6887 b); מַ֨יִם (4325); בַּשִּׂמְלָ֗ה (b/8071); מִ֭י (4310); הֵקִ֣ים (6965 b); כָּל (3605); אַפְסֵי (657 a); אָ֑רֶץ (776); מַה (4100); שְּׁמ֥וֹ (8034); וּמַֽה (c/4100); שֶּׁם (8034); בְּ֝נ֗וֹ (1121 a); כִּ֣י (3588 a); תֵדָֽע (3045)."
+    },
+    {
+      "id": "orig.PRO.30.5",
+      "verseNumber": 5,
+      "text": "כָּל־אִמְרַ֣ת אֱל֣וֹהַּ צְרוּפָ֑ה מָגֵ֥ן ה֝֗וּא לַֽחֹסִ֥ים בּֽוֹ ׃ Lematy: כָּל (3605); אִמְרַ֣ת (565 a); אֱל֣וֹהַּ (433); צְרוּפָ֑ה (6884); מָגֵ֥ן (4043); ה֝֗וּא (1931); לַֽחֹסִ֥ים (l/2620); בּֽוֹ (b)."
+    },
+    {
+      "id": "orig.PRO.30.6",
+      "verseNumber": 6,
+      "text": "אַל־תּ֥וֹסְףְּ עַל־דְּבָרָ֑יו פֶּן־יוֹכִ֖יחַ בְּךָ֣ וְנִכְזָֽבְתָּ ׃ Lematy: אַל (408); תּ֥וֹסְףְּ (3254); עַל (5921 a); דְּבָרָ֑יו (1697); פֶּן (6435); יוֹכִ֖יחַ (3198); בְּךָ֣ (b); וְנִכְזָֽבְתָּ (c/3576)."
+    },
+    {
+      "id": "orig.PRO.30.7",
+      "verseNumber": 7,
+      "text": "שְׁ֭תַּיִם שָׁאַ֣לְתִּי מֵאִתָּ֑ךְ אַל־תִּמְנַ֥ע מִ֝מֶּ֗נִּי בְּטֶ֣רֶם אָמֽוּת ׃ Lematy: שְׁ֭תַּיִם (8147); שָׁאַ֣לְתִּי (7592); מֵאִתָּ֑ךְ (m/854); אַל (408); תִּמְנַ֥ע (4513); מִ֝מֶּ֗נִּי (4480 a); בְּטֶ֣רֶם (b/2962); אָמֽוּת (4191)."
+    },
+    {
+      "id": "orig.PRO.30.8",
+      "verseNumber": 8,
+      "text": "שָׁ֤וְא ׀ וּֽדְבַר־כָּזָ֡ב הַרְחֵ֬ק מִמֶּ֗נִּי רֵ֣אשׁ וָ֭עֹשֶׁר אַל־תִּֽתֶּן־לִ֑י הַ֝טְרִיפֵ֗נִי לֶ֣חֶם חֻקִּֽי ׃ Lematy: שָׁ֤וְא (7723); וּֽדְבַר (c/1697); כָּזָ֡ב (3577); הַרְחֵ֬ק (7368); מִמֶּ֗נִּי (4480 a); רֵ֣אשׁ (7389 a); וָ֭עֹשֶׁר (c/6239); אַל (408); תִּֽתֶּן (5414); לִ֑י (l); הַ֝טְרִיפֵ֗נִי (2963); לֶ֣חֶם (3899); חֻקִּֽי (2706)."
+    },
+    {
+      "id": "orig.PRO.30.9",
+      "verseNumber": 9,
+      "text": "פֶּ֥ן אֶשְׂבַּ֨ע ׀ וְכִחַשְׁתִּי֮ וְאָמַ֗רְתִּי מִ֥י יְה֫וָ֥ה וּפֶֽן־אִוָּרֵ֥שׁ וְגָנַ֑בְתִּי וְ֝תָפַ֗שְׂתִּי שֵׁ֣ם אֱלֹהָֽי ׃ Lematy: פֶּ֥ן (6435); אֶשְׂבַּ֨ע (7646); וְכִחַשְׁתִּי֮ (c/3584); וְאָמַ֗רְתִּי (c/559); מִ֥י (4310); יְה֫וָ֥ה (3068); וּפֶֽן (c/6435); אִוָּרֵ֥שׁ (3423); וְגָנַ֑בְתִּי (c/1589); וְ֝תָפַ֗שְׂתִּי (c/8610); שֵׁ֣ם (8034); אֱלֹהָֽי (430)."
+    },
+    {
+      "id": "orig.PRO.30.10",
+      "verseNumber": 10,
+      "text": "אַל־תַּלְשֵׁ֣ן עֶ֭בֶד אֶל־אדנו [qere: אֲדֹנָ֑יו] פֶּֽן־יְקַלֶּלְךָ֥ וְאָשָֽׁמְתָּ ׃ Lematy: אַל (408); תַּלְשֵׁ֣ן (3960); עֶ֭בֶד (5650); אֶל (413); אדנו [qere: אֲדֹנָ֑יו] (113; qere 113); פֶּֽן (6435); יְקַלֶּלְךָ֥ (7043); וְאָשָֽׁמְתָּ (c/816)."
+    },
+    {
+      "id": "orig.PRO.30.11",
+      "verseNumber": 11,
+      "text": "דּ֭וֹר אָבִ֣יו יְקַלֵּ֑ל וְאֶת־אִ֝מּ֗וֹ לֹ֣א יְבָרֵֽךְ ׃ Lematy: דּ֭וֹר (1755); אָבִ֣יו (1); יְקַלֵּ֑ל (7043); וְאֶת (c/853); אִ֝מּ֗וֹ (517); לֹ֣א (3808); יְבָרֵֽךְ (1288)."
+    },
+    {
+      "id": "orig.PRO.30.12",
+      "verseNumber": 12,
+      "text": "דּ֭וֹר טָה֣וֹר בְּעֵינָ֑יו וּ֝מִצֹּאָת֗וֹ לֹ֣א רֻחָֽץ ׃ Lematy: דּ֭וֹר (1755); טָה֣וֹר (2889); בְּעֵינָ֑יו (b/5869 a); וּ֝מִצֹּאָת֗וֹ (c/m/6675); לֹ֣א (3808); רֻחָֽץ (7364)."
+    },
+    {
+      "id": "orig.PRO.30.13",
+      "verseNumber": 13,
+      "text": "דּ֭וֹר מָה־רָמ֣וּ עֵינָ֑יו וְ֝עַפְעַפָּ֗יו יִנָּשֵֽׂאוּ ׃ Lematy: דּ֭וֹר (1755); מָה (4100); רָמ֣וּ (7311 a); עֵינָ֑יו (5869 a); וְ֝עַפְעַפָּ֗יו (c/6079); יִנָּשֵֽׂאוּ (5375)."
+    },
+    {
+      "id": "orig.PRO.30.14",
+      "verseNumber": 14,
+      "text": "דּ֤וֹר ׀ חֲרָב֣וֹת שִׁנָּיו֮ וּֽמַאֲכָל֪וֹת מְֽתַלְּעֹ֫תָ֥יו לֶאֱכֹ֣ל עֲנִיִּ֣ים מֵאֶ֑רֶץ וְ֝אֶבְיוֹנִ֗ים מֵאָדָֽם ׃ Lematy: דּ֤וֹר (1755); חֲרָב֣וֹת (2719); שִׁנָּיו֮ (8127); וּֽמַאֲכָל֪וֹת (c/3979); מְֽתַלְּעֹ֫תָ֥יו (4973); לֶאֱכֹ֣ל (l/398); עֲנִיִּ֣ים (6041); מֵאֶ֑רֶץ (m/776); וְ֝אֶבְיוֹנִ֗ים (c/34); מֵאָדָֽם (m/120)."
+    },
+    {
+      "id": "orig.PRO.30.15",
+      "verseNumber": 15,
+      "text": "לַֽעֲלוּקָ֨ה ׀ שְׁתֵּ֥י בָנוֹת֮ הַ֤ב ׀ הַ֥ב שָׁל֣וֹשׁ הֵ֭נָּה לֹ֣א תִשְׂבַּ֑עְנָה אַ֝רְבַּ֗ע לֹא־אָ֥מְרוּ הֽוֹן ׃ Lematy: לַֽעֲלוּקָ֨ה (l/5936); שְׁתֵּ֥י (8147); בָנוֹת֮ (1323); הַ֤ב (3051); הַ֥ב (3051); שָׁל֣וֹשׁ (7969); הֵ֭נָּה (2007); לֹ֣א (3808); תִשְׂבַּ֑עְנָה (7646); אַ֝רְבַּ֗ע (702); לֹא (3808); אָ֥מְרוּ (559); הֽוֹן (1952)."
+    },
+    {
+      "id": "orig.PRO.30.16",
+      "verseNumber": 16,
+      "text": "שְׁאוֹל֮ וְעֹ֪צֶ֫ר רָ֥חַם אֶ֭רֶץ לֹא־שָׂ֣בְעָה מַּ֑יִם וְ֝אֵ֗שׁ לֹא־אָ֥מְרָה הֽוֹן ׃ Lematy: שְׁאוֹל֮ (7585); וְעֹ֪צֶ֫ר (c/6115); רָ֥חַם (7356 a); אֶ֭רֶץ (776); לֹא (3808); שָׂ֣בְעָה (7646); מַּ֑יִם (4325); וְ֝אֵ֗שׁ (c/784); לֹא (3808); אָ֥מְרָה (559); הֽוֹן (1952)."
+    },
+    {
+      "id": "orig.PRO.30.17",
+      "verseNumber": 17,
+      "text": "עַ֤יִן ׀ תִּֽלְעַ֣ג לְאָב֮ וְתָב֪וּז לִֽיקֲּהַ֫ת־אֵ֥ם יִקְּר֥וּהָ עֹרְבֵי־נַ֑חַל וְֽיֹאכְל֥וּהָ בְנֵי־נָֽשֶׁר ׃ Lematy: עַ֤יִן (5869 a); תִּֽלְעַ֣ג (3932); לְאָב֮ (l/1); וְתָב֪וּז (c/936); לִֽיקֲּהַ֫ת (l/3349); אֵ֥ם (517); יִקְּר֥וּהָ (5365); עֹרְבֵי (6158); נַ֑חַל (5158 a); וְֽיֹאכְל֥וּהָ (c/398); בְנֵי (1121 a); נָֽשֶׁר (5404)."
+    },
+    {
+      "id": "orig.PRO.30.18",
+      "verseNumber": 18,
+      "text": "שְׁלֹשָׁ֣ה הֵ֭מָּה נִפְלְא֣וּ מִמֶּ֑נִּי וארבע [qere: וְ֝אַרְבָּעָ֗ה] לֹ֣א יְדַעְתִּֽים ׃ Lematy: שְׁלֹשָׁ֣ה (7969); הֵ֭מָּה (1992); נִפְלְא֣וּ (6381); מִמֶּ֑נִּי (4480 a); וארבע [qere: וְ֝אַרְבָּעָ֗ה] (c/702; qere c/702); לֹ֣א (3808); יְדַעְתִּֽים (3045)."
+    },
+    {
+      "id": "orig.PRO.30.19",
+      "verseNumber": 19,
+      "text": "דֶּ֤רֶךְ הַנֶּ֨שֶׁר ׀ בַּשָּׁמַיִם֮ דֶּ֥רֶךְ נָחָ֗שׁ עֲלֵ֫י צ֥וּר דֶּֽרֶךְ־אֳנִיָּ֥ה בְלֶב־יָ֑ם וְדֶ֖רֶךְ גֶּ֣בֶר בְּעַלְמָֽה ׃ Lematy: דֶּ֤רֶךְ (1870); הַנֶּ֨שֶׁר (d/5404); בַּשָּׁמַיִם֮ (b/8064); דֶּ֥רֶךְ (1870); נָחָ֗שׁ (5175); עֲלֵ֫י (5921 a); צ֥וּר (6697); דֶּֽרֶךְ (1870); אֳנִיָּ֥ה (591); בְלֶב (b/3820 a); יָ֑ם (3220); וְדֶ֖רֶךְ (c/1870); גֶּ֣בֶר (1397); בְּעַלְמָֽה (b/5959)."
+    },
+    {
+      "id": "orig.PRO.30.20",
+      "verseNumber": 20,
+      "text": "כֵּ֤ן ׀ דֶּ֥רֶךְ אִשָּׁ֗ה מְנָ֫אָ֥פֶת אָ֭כְלָה וּמָ֣חֲתָה פִ֑יהָ וְ֝אָמְרָ֗ה לֹֽא־פָעַ֥לְתִּי אָֽוֶן ׃ Lematy: כֵּ֤ן (3651 c); דֶּ֥רֶךְ (1870); אִשָּׁ֗ה (802); מְנָ֫אָ֥פֶת (5003); אָ֭כְלָה (398); וּמָ֣חֲתָה (c/4229 a); פִ֑יהָ (6310); וְ֝אָמְרָ֗ה (c/559); לֹֽא (3808); פָעַ֥לְתִּי (6466); אָֽוֶן (205)."
+    },
+    {
+      "id": "orig.PRO.30.21",
+      "verseNumber": 21,
+      "text": "תַּ֣חַת שָׁ֭לוֹשׁ רָ֣גְזָה אֶ֑רֶץ וְתַ֥חַת אַ֝רְבַּ֗ע לֹא־תוּכַ֥ל שְׂאֵֽת ׃ Lematy: תַּ֣חַת (8478); שָׁ֭לוֹשׁ (7969); רָ֣גְזָה (7264); אֶ֑רֶץ (776); וְתַ֥חַת (c/8478); אַ֝רְבַּ֗ע (702); לֹא (3808); תוּכַ֥ל (3201); שְׂאֵֽת (5375)."
+    },
+    {
+      "id": "orig.PRO.30.22",
+      "verseNumber": 22,
+      "text": "תַּֽחַת־עֶ֭בֶד כִּ֣י יִמְל֑וֹךְ וְ֝נָבָ֗ל כִּ֣י יִֽשְׂבַּֽע־לָֽחֶם ׃ Lematy: תַּֽחַת (8478); עֶ֭בֶד (5650); כִּ֣י (3588 a); יִמְל֑וֹךְ (4427 a); וְ֝נָבָ֗ל (c/5036); כִּ֣י (3588 a); יִֽשְׂבַּֽע (7646); לָֽחֶם (3899)."
+    },
+    {
+      "id": "orig.PRO.30.23",
+      "verseNumber": 23,
+      "text": "תַּ֣חַת שְׂ֭נוּאָה כִּ֣י תִבָּעֵ֑ל וְ֝שִׁפְחָ֗ה כִּֽי־תִירַ֥שׁ גְּבִרְתָּֽהּ ׃ Lematy: תַּ֣חַת (8478); שְׂ֭נוּאָה (8130); כִּ֣י (3588 a); תִבָּעֵ֑ל (1166); וְ֝שִׁפְחָ֗ה (c/8198); כִּֽי (3588 a); תִירַ֥שׁ (3423); גְּבִרְתָּֽהּ (1404)."
+    },
+    {
+      "id": "orig.PRO.30.24",
+      "verseNumber": 24,
+      "text": "אַרְבָּ֣עָה הֵ֭ם קְטַנֵּי־אָ֑רֶץ וְ֝הֵ֗מָּה חֲכָמִ֥ים מְחֻכָּמִֽים ׃ Lematy: אַרְבָּ֣עָה (702); הֵ֭ם (1992); קְטַנֵּי (6996 a); אָ֑רֶץ (776); וְ֝הֵ֗מָּה (c/1992); חֲכָמִ֥ים (2450); מְחֻכָּמִֽים (2449)."
+    },
+    {
+      "id": "orig.PRO.30.25",
+      "verseNumber": 25,
+      "text": "הַ֭נְּמָלִים עַ֣ם לֹא־עָ֑ז וַיָּכִ֖ינוּ בַקַּ֣יִץ לַחְמָֽם ׃ Lematy: הַ֭נְּמָלִים (d/5244); עַ֣ם (5971 a); לֹא (3808); עָ֑ז (5794); וַיָּכִ֖ינוּ (c/3559 a); בַקַּ֣יִץ (b/7019); לַחְמָֽם (3899)."
+    },
+    {
+      "id": "orig.PRO.30.26",
+      "verseNumber": 26,
+      "text": "שְׁ֭פַנִּים עַ֣ם לֹא־עָצ֑וּם וַיָּשִׂ֖ימוּ בַסֶּ֣לַע בֵּיתָֽם ׃ Lematy: שְׁ֭פַנִּים (8227 a); עַ֣ם (5971 a); לֹא (3808); עָצ֑וּם (6099); וַיָּשִׂ֖ימוּ (c/7760 a); בַסֶּ֣לַע (b/5553); בֵּיתָֽם (1004 b)."
+    },
+    {
+      "id": "orig.PRO.30.27",
+      "verseNumber": 27,
+      "text": "מֶ֭לֶךְ אֵ֣ין לָאַרְבֶּ֑ה וַיֵּצֵ֖א חֹצֵ֣ץ כֻּלּֽוֹ ׃ Lematy: מֶ֭לֶךְ (4428); אֵ֣ין (369); לָאַרְבֶּ֑ה (l/697); וַיֵּצֵ֖א (c/3318); חֹצֵ֣ץ (2686 a); כֻּלּֽוֹ (3605)."
+    },
+    {
+      "id": "orig.PRO.30.28",
+      "verseNumber": 28,
+      "text": "שְׂ֭מָמִית בְּיָדַ֣יִם תְּתַפֵּ֑שׂ וְ֝הִ֗יא בְּהֵ֣יכְלֵי מֶֽלֶךְ ׃ Lematy: שְׂ֭מָמִית (8079); בְּיָדַ֣יִם (b/3027); תְּתַפֵּ֑שׂ (8610); וְ֝הִ֗יא (c/1931); בְּהֵ֣יכְלֵי (b/1964); מֶֽלֶךְ (4428)."
+    },
+    {
+      "id": "orig.PRO.30.29",
+      "verseNumber": 29,
+      "text": "שְׁלֹשָׁ֣ה הֵ֭מָּה מֵיטִ֣יבֵי צָ֑עַד וְ֝אַרְבָּעָ֗ה מֵיטִ֥בֵי לָֽכֶת ׃ Lematy: שְׁלֹשָׁ֣ה (7969); הֵ֭מָּה (1992); מֵיטִ֣יבֵי (3190); צָ֑עַד (6806); וְ֝אַרְבָּעָ֗ה (c/702); מֵיטִ֥בֵי (3190); לָֽכֶת (3212)."
+    },
+    {
+      "id": "orig.PRO.30.30",
+      "verseNumber": 30,
+      "text": "לַ֭יִשׁ גִּבּ֣וֹר בַּבְּהֵמָ֑ה וְלֹא־יָ֝שׁ֗וּב מִפְּנֵי־כֹֽל ׃ Lematy: לַ֭יִשׁ (3918); גִּבּ֣וֹר (1368); בַּבְּהֵמָ֑ה (b/929); וְלֹא (c/3808); יָ֝שׁ֗וּב (7725); מִפְּנֵי (m/6440); כֹֽל (3605)."
+    },
+    {
+      "id": "orig.PRO.30.31",
+      "verseNumber": 31,
+      "text": "זַרְזִ֣יר מָתְנַ֣יִם אוֹ־תָ֑יִשׁ וּ֝מֶ֗לֶךְ אַלְק֥וּם עִמּֽוֹ ׃ Lematy: זַרְזִ֣יר (2223); מָתְנַ֣יִם (4975); אוֹ (176 a); תָ֑יִשׁ (8495); וּ֝מֶ֗לֶךְ (c/4428); אַלְק֥וּם (510); עִמּֽוֹ (5973 a)."
+    },
+    {
+      "id": "orig.PRO.30.32",
+      "verseNumber": 32,
+      "text": "אִם־נָבַ֥לְתָּ בְהִתְנַשֵּׂ֑א וְאִם־זַ֝מּ֗וֹתָ יָ֣ד לְפֶֽה ׃ Lematy: אִם (518 a); נָבַ֥לְתָּ (5034 a); בְהִתְנַשֵּׂ֑א (b/5375); וְאִם (c/518 a); זַ֝מּ֗וֹתָ (2161); יָ֣ד (3027); לְפֶֽה (l/6310)."
+    },
+    {
+      "id": "orig.PRO.30.33",
+      "verseNumber": 33,
+      "text": "כִּ֤י מִ֪יץ חָלָ֡ב י֘וֹצִ֤יא חֶמְאָ֗ה וּֽמִיץ־אַ֭ף י֣וֹצִיא דָ֑ם וּמִ֥יץ אַ֝פַּ֗יִם י֣וֹצִיא רִֽיב ׃ Lematy: כִּ֤י (3588 a); מִ֪יץ (4330); חָלָ֡ב (2461); י֘וֹצִ֤יא (3318); חֶמְאָ֗ה (2529 a); וּֽמִיץ (c/4330); אַ֭ף (639); י֣וֹצִיא (3318); דָ֑ם (1818); וּמִ֥יץ (c/4330); אַ֝פַּ֗יִם (639); י֣וֹצִיא (3318); רִֽיב (7379)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.30",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: słowa Agura syna Jake i wypowiedź do Itiela i Ukala, wyznanie tępoty i nieznajomości poznania Świętych, pytania o wstępującego do nieba, wiatr w dłoniach, wody w szacie, krańce ziemi oraz imię i imię syna, oczyszczone słowo Boga tarczą uciekających się do Niego, zakaz dodawania do Jego słów, prośba o dwie rzeczy przed śmiercią, oddalenie marności i kłamstwa oraz chleb miary bez ubóstwa i bogactwa, niebezpieczeństwo nasycenia i zaparcia się PANA oraz zubożenia i kradzieży, nieoczernianie sługi przed panem, pokolenie przeklinające ojca, pokolenie czyste we własnych oczach, pokolenie wyniosłych oczu, pokolenie zębów mieczów pożerające ubogich, pijawka i jej córki „Daj, daj” oraz trzy i cztery rzeczy nienasycone, Szeol, zamknięte łono, ziemia i ogień, oko szydzące z ojca wydziobane przez kruki, trzy rzeczy cudowne i cztery niezrozumiałe, droga orła, węża, statku i mężczyzny z młodą kobietą, droga cudzołożnej kobiety, trzy rzeczy wstrząsające ziemią i cztery nie do zniesienia, sługa królem, głupiec nasycony, znienawidzona żona i służąca dziedzicząca, cztery małe i bardzo mądre istoty, mrówki przygotowujące pokarm, góralki w skale, szarańcza bez króla w szyku, jaszczurka w pałacach króla, trzy i cztery dostojne kroki, lew niecofający się, przepasany w biodrach albo kozioł i król z wojskiem, ręka na ustach po głupim wyniesieniu, mleko, nos i gniew dające masło, krew i spór.\n- דברי ׀ אגור בן־יקה המשא נאם הגבר לאיתיאל לאיתיאל ואכל ׃ (werset pierwszy) oddano „Słowa Agura, syna Jake; wyrocznia. Wypowiedź męża do Itiela, do Itiela i Ukala:” — karta decyzji.\n- כי בער אנכי מאיש ולא־בינת אדם לי ׃ (werset drugi) oddano „Bo jestem bardziej tępy niż człowiek i nie mam ludzkiego zrozumienia.” — karta decyzji.\n- ולא־למדתי חכמה ודעת קדשים אדע ׃ (werset trzeci) oddano „Nie nauczyłem się mądrości i nie znam poznania Świętych.” — karta decyzji.\n- מי עלה־שמים ׀ וירד מי אסף־רוח ׀ בחפניו מי צרר־מים ׀ בשמלה מי הקים כל־אפסי־ארץ מה־שמו ומה־שם־בנו כי תדע ׃ (werset czwarty) oddano „Kto wstąpił do nieba i zstąpił? Kto zebrał wiatr w dłonie? Kto zawiązał wody w szatę? Kto ustanowił wszystkie krańce ziemi? Jakie jest Jego imię i jakie imię Jego syna, jeśli wiesz?” — karta decyzji.\n- כל־אמרת אלוה צרופה מגן הוא לחסים בו ׃ (werset piąty) oddano „Każde słowo Boga jest oczyszczone; On jest tarczą dla tych, którzy się do Niego uciekają.” — karta decyzji.\n- אל־תוסף על־דבריו פן־יוכיח בך ונכזבת ׃ (werset szósty) oddano „Nie dodawaj do Jego słów, aby cię nie zganił i abyś nie okazał się kłamcą.” — karta decyzji.\n- שתים שאלתי מאתך אל־תמנע ממני בטרם אמות ׃ (werset siódmy) oddano „O dwie rzeczy proszę Cię; nie odmawiaj mi, zanim umrę:” — karta decyzji.\n- שוא ׀ ודבר־כזב הרחק ממני ראש ועשר אל־תתן־לי הטריפני לחם חקי ׃ (werset ósmy) oddano „Oddal ode mnie marność i słowo kłamstwa; nie dawaj mi ubóstwa ani bogactwa; karm mnie chlebem mojej miary,” — karta decyzji.\n- פן אשבע ׀ וכחשתי ואמרתי מי יהוה ופן־אורש וגנבתי ותפשתי שם אלהי ׃ (werset dziewiąty) oddano „abym się nie nasycił i nie zaparł, mówiąc: „Kim jest PAN?”, albo nie zubożał, nie kradł i nie znieważył imienia mojego Boga.” — karta decyzji.\n- אל־תלשן עבד אל־אדנו [qere: אדניו] פן־יקללך ואשמת ׃ (werset dziesiąty) oddano „Nie oczerniaj sługi przed jego panem, aby cię nie przeklął i abyś nie poniósł winy.” — karta decyzji.\n- דור אביו יקלל ואת־אמו לא יברך ׃ (werset jedenasty) oddano „Jest pokolenie, które przeklina ojca i nie błogosławi matki.” — karta decyzji.\n- דור טהור בעיניו ומצאתו לא רחץ ׃ (werset dwunasty) oddano „Jest pokolenie czyste we własnych oczach, a nie obmyte ze swojego brudu.” — karta decyzji.\n- דור מה־רמו עיניו ועפעפיו ינשאו ׃ (werset trzynasty) oddano „Jest pokolenie — jakże wyniosłe jego oczy i podniesione powieki!” — karta decyzji.\n- דור ׀ חרבות שניו ומאכלות מתלעתיו לאכל עניים מארץ ואביונים מאדם ׃ (werset czternasty) oddano „Jest pokolenie, którego zęby są mieczami, a szczęki nożami, aby pożerać ubogich z ziemi i potrzebujących spośród ludzi.” — karta decyzji.\n- לעלוקה ׀ שתי בנות הב ׀ הב שלוש הנה לא תשבענה ארבע לא־אמרו הון ׃ (werset piętnasty) oddano „Pijawka ma dwie córki: „Daj, daj!” Trzy rzeczy się nie nasycają, cztery nie mówią: „Dość”:” — karta decyzji.\n- שאול ועצר רחם ארץ לא־שבעה מים ואש לא־אמרה הון ׃ (werset szesnasty) oddano „Szeol, zamknięte łono, ziemia nienasycona wodą i ogień, który nie mówi: „Dość”.” — karta decyzji.\n- עין ׀ תלעג לאב ותבוז ליקהת־אם יקרוה ערבי־נחל ויאכלוה בני־נשר ׃ (werset siedemnasty) oddano „Oko, które szydzi z ojca i gardzi posłuszeństwem matce, wydziobią kruki potoku i zjedzą młode orła.” — karta decyzji.\n- שלשה המה נפלאו ממני וארבע [qere: וארבעה] לא ידעתים ׃ (werset osiemnasty) oddano „Trzy rzeczy są dla mnie zbyt cudowne, czterech nie rozumiem:” — karta decyzji.\n- דרך הנשר ׀ בשמים דרך נחש עלי צור דרך־אניה בלב־ים ודרך גבר בעלמה ׃ (werset dziewiętnasty) oddano „drogi orła na niebie, drogi węża na skale, drogi statku pośród morza i drogi mężczyzny z młodą kobietą.” — karta decyzji.\n- כן ׀ דרך אשה מנאפת אכלה ומחתה פיה ואמרה לא־פעלתי און ׃ (werset dwudziesty) oddano „Taka jest droga kobiety cudzołożnej: je, ociera usta i mówi: „Nie uczyniłam nieprawości”.” — karta decyzji.\n- תחת שלוש רגזה ארץ ותחת ארבע לא־תוכל שאת ׃ (werset dwudziesty pierwszy) oddano „Pod trzema rzeczami ziemia drży, czterech nie może znieść:” — karta decyzji.\n- תחת־עבד כי ימלוך ונבל כי ישבע־לחם ׃ (werset dwudziesty drugi) oddano „sługi, gdy zostaje królem, głupca nasyconego chlebem,” — karta decyzji.\n- תחת שנואה כי תבעל ושפחה כי־תירש גברתה ׃ (werset dwudziesty trzeci) oddano „kobiety znienawidzonej, gdy wychodzi za mąż, i służącej, gdy dziedziczy po pani.” — karta decyzji.\n- ארבעה הם קטני־ארץ והמה חכמים מחכמים ׃ (werset dwudziesty czwarty) oddano „Cztery są małe na ziemi, a są bardzo mądre:” — karta decyzji.\n- הנמלים עם לא־עז ויכינו בקיץ לחמם ׃ (werset dwudziesty piąty) oddano „mrówki — lud nie silny, a latem przygotowują pokarm;” — karta decyzji.\n- שפנים עם לא־עצום וישימו בסלע ביתם ׃ (werset dwudziesty szósty) oddano „góralki — lud nie potężny, a budują dom w skale;” — karta decyzji.\n- מלך אין לארבה ויצא חצץ כלו ׃ (werset dwudziesty siódmy) oddano „szarańcza nie ma króla, a cała wychodzi w szyku;” — karta decyzji.\n- שממית בידים תתפש והיא בהיכלי מלך ׃ (werset dwudziesty ósmy) oddano „jaszczurka, którą można chwycić rękami, a jest w pałacach króla.” — karta decyzji.\n- שלשה המה מיטיבי צעד וארבעה מיטבי לכת ׃ (werset dwudziesty dziewiąty) oddano „Trzy mają dostojny krok, cztery dostojnie chodzą:” — karta decyzji.\n- ליש גבור בבהמה ולא־ישוב מפני־כל ׃ (werset trzydziesty) oddano „lew, bohater wśród zwierząt, który nie cofa się przed nikim;” — karta decyzji.\n- זרזיר מתנים או־תיש ומלך אלקום עמו ׃ (werset trzydziesty pierwszy) oddano „przepasany w biodrach albo kozioł i król, przy którym jest wojsko.” — karta decyzji.\n- אם־נבלת בהתנשא ואם־זמות יד לפה ׃ (werset trzydziesty drugi) oddano „Jeśli postąpiłeś głupio, wynosząc się, i jeśli zamyśliłeś zło, połóż rękę na ustach.” — karta decyzji.\n- כי מיץ חלב יוציא חמאה ומיץ־אף יוציא דם ומיץ אפים יוציא ריב ׃ (werset trzydziesty trzeci) oddano „Bo ubijanie mleka daje masło, ściskanie nosa daje krew, a pobudzanie gniewu daje spór.” — karta decyzji.\n- Rozdział Agura zestawia pokorę wobec Boga z obserwacją stworzenia: oczyszczone słowo Boga, prośba o chleb miary, pokolenia wyniosłości oraz listy trzech i czterech rzeczy. Imię JHWH występuje w wersecie dziewiątym; חֶסֶד i אַשְׁרֵי nie występują; zapisy ketiw/qere w wersetach dziesiątym i osiemnastym.\n- Ketiw/qere אדנו / אֲדֹנָ֑יו (werset dziesiąty): Przekład za qere — osobna karta YELLOW.\n- Ketiw/qere וארבע / וְ֝אַרְבָּעָ֗ה (werset osiemnasty): Przekład za qere — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Słowa Agura, syna Jake; wyrocznia. Wyp… (werset pierwszy)\nPropozycja: „Słowa Agura, syna Jake; wyrocznia. Wypowiedź męża do Itiela, do Itiela i Ukala:” (rekomenduję). Alternatywa: „Słowa Agura, syna Jake, wyrocznia męża do Itiela i Ukala.”. Uzasadnienie: דברי ׀ אגור בן־יקה המשא נאם הגבר לאיתיאל לאיתיאל ואכל ׃. Status: YELLOW.\n\n### YELLOW 2 — Bo jestem bardziej tępy niż człowiek i… (werset drugi)\nPropozycja: „Bo jestem bardziej tępy niż człowiek i nie mam ludzkiego zrozumienia.” (rekomenduję). Alternatywa: „Głupszy jestem niż człowiek, a rozumu ludzkiego nie mam.”. Uzasadnienie: כי בער אנכי מאיש ולא־בינת אדם לי ׃. Status: YELLOW.\n\n### YELLOW 3 — Nie nauczyłem się mądrości i nie znam … (werset trzeci)\nPropozycja: „Nie nauczyłem się mądrości i nie znam poznania Świętych.” (rekomenduję). Alternatywa: „Mądrości się nie nauczyłem, a poznania Świętych nie znam.”. Uzasadnienie: ולא־למדתי חכמה ודעת קדשים אדע ׃. Status: YELLOW.\n\n### YELLOW 4 — Kto wstąpił do nieba i zstąpił? Kto ze… (werset czwarty)\nPropozycja: „Kto wstąpił do nieba i zstąpił? Kto zebrał wiatr w dłonie? Kto zawiązał wody w szatę? Kto ustanowił wszystkie krańce ziemi? Jakie jest Jego imię i jakie imię Jego syna, jeśli wiesz?” (rekomenduję). Alternatywa: „Któż wstąpił na niebo i zstąpił, wiatr w garści zebrał, wody w szatę zawiązał i krańce ziemi utwierdził? Jakie imię Jego i syna Jego, jeśli wiesz?”. Uzasadnienie: מי עלה־שמים ׀ וירד מי אסף־רוח ׀ בחפניו מי צרר־מים ׀ בשמלה מי הקים כל־אפסי־ארץ מה־שמו ומה־שם־בנו כי תדע ׃. Status: YELLOW.\n\n### YELLOW 5 — Każde słowo Boga jest oczyszczone; On … (werset piąty)\nPropozycja: „Każde słowo Boga jest oczyszczone; On jest tarczą dla tych, którzy się do Niego uciekają.” (rekomenduję). Alternatywa: „Wszelkie słowo Boże czyste jest, tarczą On ufającym Mu.”. Uzasadnienie: כל־אמרת אלוה צרופה מגן הוא לחסים בו ׃. Status: YELLOW.\n\n### YELLOW 6 — Nie dodawaj do Jego słów, aby cię nie … (werset szósty)\nPropozycja: „Nie dodawaj do Jego słów, aby cię nie zganił i abyś nie okazał się kłamcą.” (rekomenduję). Alternatywa: „Nie dokładaj do słów Jego, by cię nie strofował i kłamcą cię nie znaleziono.”. Uzasadnienie: אל־תוסף על־דבריו פן־יוכיח בך ונכזבת ׃. Status: YELLOW.\n\n### YELLOW 7 — O dwie rzeczy proszę Cię; nie odmawiaj… (werset siódmy)\nPropozycja: „O dwie rzeczy proszę Cię; nie odmawiaj mi, zanim umrę:” (rekomenduję). Alternatywa: „Dwóch rzeczy żądam od Ciebie, nie odmawiaj mi przed śmiercią moją.”. Uzasadnienie: שתים שאלתי מאתך אל־תמנע ממני בטרם אמות ׃. Status: YELLOW.\n\n### YELLOW 8 — Oddal ode mnie marność i słowo kłamstw… (werset ósmy)\nPropozycja: „Oddal ode mnie marność i słowo kłamstwa; nie dawaj mi ubóstwa ani bogactwa; karm mnie chlebem mojej miary,” (rekomenduję). Alternatywa: „Marność i kłamstwo oddal ode mnie, ubóstwa ani bogactwa mi nie dawaj, chlebem wyznaczonym mnie żyw.”. Uzasadnienie: שוא ׀ ודבר־כזב הרחק ממני ראש ועשר אל־תתן־לי הטריפני לחם חקי ׃. Status: YELLOW.\n\n### YELLOW 9 — abym się nie nasycił i nie zaparł, mów… (werset dziewiąty)\nPropozycja: „abym się nie nasycił i nie zaparł, mówiąc: „Kim jest PAN?”, albo nie zubożał, nie kradł i nie znieważył imienia mojego Boga.” (rekomenduję). Alternatywa: „Bym nasycony nie zaparł się, mówiąc: któż jest PAN, ani zubożawszy nie kradł i imienia Boga mego nie znieważył.”. Uzasadnienie: פן אשבע ׀ וכחשתי ואמרתי מי יהוה ופן־אורש וגנבתי ותפשתי שם אלהי ׃. Status: YELLOW.\n\n### YELLOW 10 — Nie oczerniaj sługi przed jego panem, … (werset dziesiąty)\nPropozycja: „Nie oczerniaj sługi przed jego panem, aby cię nie przeklął i abyś nie poniósł winy.” (rekomenduję). Alternatywa: „Nie oskarżaj sługi przed panem jego, by cię nie przeklął i winyś nie poniósł.”. Uzasadnienie: אל־תלשן עבד אל־אדנו [qere: אדניו] פן־יקללך ואשמת ׃. Status: YELLOW.\n\n### YELLOW 11 — Jest pokolenie, które przeklina ojca i… (werset jedenasty)\nPropozycja: „Jest pokolenie, które przeklina ojca i nie błogosławi matki.” (rekomenduję). Alternatywa: „Pokolenie ojcu złorzeczy, a matce nie błogosławi.”. Uzasadnienie: דור אביו יקלל ואת־אמו לא יברך ׃. Status: YELLOW.\n\n### YELLOW 12 — Jest pokolenie czyste we własnych ocza… (werset dwunasty)\nPropozycja: „Jest pokolenie czyste we własnych oczach, a nie obmyte ze swojego brudu.” (rekomenduję). Alternatywa: „Pokolenie w oczach swych czyste, lecz z plugastwa swego nie obmyte.”. Uzasadnienie: דור טהור בעיניו ומצאתו לא רחץ ׃. Status: YELLOW.\n\n### YELLOW 13 — Jest pokolenie — jakże wyniosłe jego o… (werset trzynasty)\nPropozycja: „Jest pokolenie — jakże wyniosłe jego oczy i podniesione powieki!” (rekomenduję). Alternatywa: „Pokolenie oczu wyniosłych i powiek podniesionych.”. Uzasadnienie: דור מה־רמו עיניו ועפעפיו ינשאו ׃. Status: YELLOW.\n\n### YELLOW 14 — Jest pokolenie, którego zęby są miecza… (werset czternasty)\nPropozycja: „Jest pokolenie, którego zęby są mieczami, a szczęki nożami, aby pożerać ubogich z ziemi i potrzebujących spośród ludzi.” (rekomenduję). Alternatywa: „Pokolenie zębów mieczowych i szczęk nożowych, by ubogich z ziemi pożerać.”. Uzasadnienie: דור ׀ חרבות שניו ומאכלות מתלעתיו לאכל עניים מארץ ואביונים מאדם ׃. Status: YELLOW.\n\n### YELLOW 15 — Pijawka ma dwie córki: „Daj, daj!” Trz… (werset piętnasty)\nPropozycja: „Pijawka ma dwie córki: „Daj, daj!” Trzy rzeczy się nie nasycają, cztery nie mówią: „Dość”:” (rekomenduję). Alternatywa: „Pijawka dwie córki ma: daj, daj; trzy się nie nasycają, cztery „dość” nie mówią.”. Uzasadnienie: לעלוקה ׀ שתי בנות הב ׀ הב שלוש הנה לא תשבענה ארבע לא־אמרו הון ׃. Status: YELLOW.\n\n### YELLOW 16 — Szeol, zamknięte łono, ziemia nienasyc… (werset szesnasty)\nPropozycja: „Szeol, zamknięte łono, ziemia nienasycona wodą i ogień, który nie mówi: „Dość”.” (rekomenduję). Alternatywa: „Szeol i łono niepłodne, ziemia wodą nienasycona i ogień „dość” niemówiący.”. Uzasadnienie: שאול ועצר רחם ארץ לא־שבעה מים ואש לא־אמרה הון ׃. Status: YELLOW.\n\n### YELLOW 17 — Oko, które szydzi z ojca i gardzi posł… (werset siedemnasty)\nPropozycja: „Oko, które szydzi z ojca i gardzi posłuszeństwem matce, wydziobią kruki potoku i zjedzą młode orła.” (rekomenduję). Alternatywa: „Oko z ojca szydzące i posłuszeństwem matce gardzące kruki nad potokiem wydziobią.”. Uzasadnienie: עין ׀ תלעג לאב ותבוז ליקהת־אם יקרוה ערבי־נחל ויאכלוה בני־נשר ׃. Status: YELLOW.\n\n### YELLOW 18 — Trzy rzeczy są dla mnie zbyt cudowne, … (werset osiemnasty)\nPropozycja: „Trzy rzeczy są dla mnie zbyt cudowne, czterech nie rozumiem:” (rekomenduję). Alternatywa: „Trzy rzeczy cudowne są mi, czterech nie rozumiem.”. Uzasadnienie: שלשה המה נפלאו ממני וארבע [qere: וארבעה] לא ידעתים ׃. Status: YELLOW.\n\n### YELLOW 19 — drogi orła na niebie, drogi węża na sk… (werset dziewiętnasty)\nPropozycja: „drogi orła na niebie, drogi węża na skale, drogi statku pośród morza i drogi mężczyzny z młodą kobietą.” (rekomenduję). Alternatywa: „Drogi orła w niebie, węża na skale, okrętu w morzu i męża z panną.”. Uzasadnienie: דרך הנשר ׀ בשמים דרך נחש עלי צור דרך־אניה בלב־ים ודרך גבר בעלמה ׃. Status: YELLOW.\n\n### YELLOW 20 — Taka jest droga kobiety cudzołożnej: j… (werset dwudziesty)\nPropozycja: „Taka jest droga kobiety cudzołożnej: je, ociera usta i mówi: „Nie uczyniłam nieprawości”.” (rekomenduję). Alternatywa: „Taka droga cudzołożnicy: je, usta ociera i mówi: nieprawości nie uczyniłam.”. Uzasadnienie: כן ׀ דרך אשה מנאפת אכלה ומחתה פיה ואמרה לא־פעלתי און ׃. Status: YELLOW.\n\n### YELLOW 21 — Pod trzema rzeczami ziemia drży, czter… (werset dwudziesty pierwszy)\nPropozycja: „Pod trzema rzeczami ziemia drży, czterech nie może znieść:” (rekomenduję). Alternatywa: „Pod trzema ziemia się trzęsie, czterech znieść nie może.”. Uzasadnienie: תחת שלוש רגזה ארץ ותחת ארבע לא־תוכל שאת ׃. Status: YELLOW.\n\n### YELLOW 22 — sługi, gdy zostaje królem, głupca nasy… (werset dwudziesty drugi)\nPropozycja: „sługi, gdy zostaje królem, głupca nasyconego chlebem,” (rekomenduję). Alternatywa: „Pod sługą królującym i głupcem chlebem nasyconym.”. Uzasadnienie: תחת־עבד כי ימלוך ונבל כי ישבע־לחם ׃. Status: YELLOW.\n\n### YELLOW 23 — kobiety znienawidzonej, gdy wychodzi z… (werset dwudziesty trzeci)\nPropozycja: „kobiety znienawidzonej, gdy wychodzi za mąż, i służącej, gdy dziedziczy po pani.” (rekomenduję). Alternatywa: „Pod znienawidzoną zamężną i służącą panią dziedziczącą.”. Uzasadnienie: תחת שנואה כי תבעל ושפחה כי־תירש גברתה ׃. Status: YELLOW.\n\n### YELLOW 24 — Cztery są małe na ziemi, a są bardzo m… (werset dwudziesty czwarty)\nPropozycja: „Cztery są małe na ziemi, a są bardzo mądre:” (rekomenduję). Alternatywa: „Cztery małe są na ziemi, a mądre nad mądrych.”. Uzasadnienie: ארבעה הם קטני־ארץ והמה חכמים מחכמים ׃. Status: YELLOW.\n\n### YELLOW 25 — mrówki — lud nie silny, a latem przygo… (werset dwudziesty piąty)\nPropozycja: „mrówki — lud nie silny, a latem przygotowują pokarm;” (rekomenduję). Alternatywa: „Mrówki, lud niesilny, latem żywność gotują.”. Uzasadnienie: הנמלים עם לא־עז ויכינו בקיץ לחמם ׃. Status: YELLOW.\n\n### YELLOW 26 — góralki — lud nie potężny, a budują do… (werset dwudziesty szósty)\nPropozycja: „góralki — lud nie potężny, a budują dom w skale;” (rekomenduję). Alternatywa: „Góralki, lud niemocny, w skale dom stawiają.”. Uzasadnienie: שפנים עם לא־עצום וישימו בסלע ביתם ׃. Status: YELLOW.\n\n### YELLOW 27 — szarańcza nie ma króla, a cała wychodz… (werset dwudziesty siódmy)\nPropozycja: „szarańcza nie ma króla, a cała wychodzi w szyku;” (rekomenduję). Alternatywa: „Szarańcza króla nie ma, a hufcami wychodzi.”. Uzasadnienie: מלך אין לארבה ויצא חצץ כלו ׃. Status: YELLOW.\n\n### YELLOW 28 — jaszczurka, którą można chwycić rękami… (werset dwudziesty ósmy)\nPropozycja: „jaszczurka, którą można chwycić rękami, a jest w pałacach króla.” (rekomenduję). Alternatywa: „Jaszczurkę rękami chwytają, a w pałacach królewskich bywa.”. Uzasadnienie: שממית בידים תתפש והיא בהיכלי מלך ׃. Status: YELLOW.\n\n### YELLOW 29 — Trzy mają dostojny krok, cztery dostoj… (werset dwudziesty dziewiąty)\nPropozycja: „Trzy mają dostojny krok, cztery dostojnie chodzą:” (rekomenduję). Alternatywa: „Trzy pięknie stąpają, cztery pięknie chodzą.”. Uzasadnienie: שלשה המה מיטיבי צעד וארבעה מיטבי לכת ׃. Status: YELLOW.\n\n### YELLOW 30 — lew, bohater wśród zwierząt, który nie… (werset trzydziesty)\nPropozycja: „lew, bohater wśród zwierząt, który nie cofa się przed nikim;” (rekomenduję). Alternatywa: „Lew, mocarz między zwierzętami, przed nikim nie ustępuje.”. Uzasadnienie: ליש גבור בבהמה ולא־ישוב מפני־כל ׃. Status: YELLOW.\n\n### YELLOW 31 — przepasany w biodrach albo kozioł i kr… (werset trzydziesty pierwszy)\nPropozycja: „przepasany w biodrach albo kozioł i król, przy którym jest wojsko.” (rekomenduję). Alternatywa: „Koń bojowy, kozioł i król, któremu nikt się nie oprze.”. Uzasadnienie: זרזיר מתנים או־תיש ומלך אלקום עמו ׃. Status: YELLOW.\n\n### YELLOW 32 — Jeśli postąpiłeś głupio, wynosząc się,… (werset trzydziesty drugi)\nPropozycja: „Jeśli postąpiłeś głupio, wynosząc się, i jeśli zamyśliłeś zło, połóż rękę na ustach.” (rekomenduję). Alternatywa: „Jeśliś głupio się wyniósł albo zło zamyślił, rękę na usta połóż.”. Uzasadnienie: אם־נבלת בהתנשא ואם־זמות יד לפה ׃. Status: YELLOW.\n\n### YELLOW 33 — Bo ubijanie mleka daje masło, ściskani… (werset trzydziesty trzeci)\nPropozycja: „Bo ubijanie mleka daje masło, ściskanie nosa daje krew, a pobudzanie gniewu daje spór.” (rekomenduję). Alternatywa: „Mleko ubijane masło daje, nos ściskany krew, gniew pobudzany zwadę.”. Uzasadnienie: כי מיץ חלב יוציא חמאה ומיץ־אף יוציא דם ומיץ אפים יוציא ריב ׃. Status: YELLOW.\n\n### YELLOW 34 — Ketiw/qere אדנו / אֲדֹנָ֑יו (werset dziesiąty)\nPropozycja: Przekład za qere אֲדֹנָ֑יו: „przed jego panem” (za qere, forma z jod) (rekomenduję). Alternatywa: za ketiw אדנו: „przed jego panem” bez jod w zapisie. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 35 — Ketiw/qere וארבע / וְ֝אַרְבָּעָ֗ה (werset osiemnasty)\nPropozycja: Przekład za qere וְ֝אַרְבָּעָ֗ה: „czterech” (za qere, forma męska z końcówką) (rekomenduję). Alternatywa: za ketiw וארבע: „cztery” w formie żeńskiej. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset dziesiąty ketiw אדנו / qere אֲדֹנָ֑יו, werset osiemnasty ketiw וארבע / qere וְ֝אַרְבָּעָ֗ה; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.30",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nAgur zaczyna od przyznania braku mądrości, a potem prosi nie o bogactwo, lecz o oddalenie kłamstwa i chleb miary. Listy małych, mądrych stworzeń uczą uwagi na to, co ciche i uporządkowane.\n\nPytania: Czy nie dodaję do słów Boga? Czy proszę o miarę zamiast nadmiaru? Czy uczę się od mrówek przygotowania i od szarańczy porządku bez króla?\n\nGest na dziś: odłóż dziś jedno „Daj, daj” i przygotuj jedną potrzebną rzecz na przyszłość, jak mrówki latem; połóż też rękę na ustach przed gniewną odpowiedzią.\n\nModlitwa: Boże, Twoje słowo jest oczyszczone i jesteś tarczą uciekających się do Ciebie; oddal ode mnie marność i kłamstwo i karm mnie chlebem mojej miary. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 25",
+  "chapter": 25,
+  "chapterTitle": "Księga Przysłów — Rozdział 25",
+  "expectedVerseCount": 28,
+  "edition": "bcc-pl",
+  "revision": "0.49.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO21-PRO30"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/25/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Przysłowia Salomona, chwała Boga i królów",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Spór, słowo w swoim czasie i miękki język",
+      "startVerse": 8,
+      "endVerse": 15
+    },
+    {
+      "title": "Miód, fałszywe świadectwo i głodny nienawidzący",
+      "startVerse": 16,
+      "endVerse": 22
+    },
+    {
+      "title": "Wiatr północny, dobra wieść i miasto bez muru",
+      "startVerse": 23,
+      "endVerse": 28
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.25.1",
+      "number": 1,
+      "text": "Także te są przysłowia Salomona, które przepisali mężowie Chizkijahu, króla Judy.",
+      "sourceRefs": [
+        "orig.PRO.25.1"
+      ]
+    },
+    {
+      "id": "PRO.25.2",
+      "number": 2,
+      "text": "Chwałą Boga jest ukryć sprawę, a chwałą królów zbadać sprawę.",
+      "sourceRefs": [
+        "orig.PRO.25.2"
+      ]
+    },
+    {
+      "id": "PRO.25.3",
+      "number": 3,
+      "text": "Niebo pod względem wysokości i ziemia pod względem głębi, a serca królów są niezbadane.",
+      "sourceRefs": [
+        "orig.PRO.25.3"
+      ]
+    },
+    {
+      "id": "PRO.25.4",
+      "number": 4,
+      "text": "Usuń żużel ze srebra, a wyjdzie naczynie dla złotnika.",
+      "sourceRefs": [
+        "orig.PRO.25.4"
+      ]
+    },
+    {
+      "id": "PRO.25.5",
+      "number": 5,
+      "text": "Usuń występnego sprzed oblicza króla, a jego tron utwierdzi się sprawiedliwością.",
+      "sourceRefs": [
+        "orig.PRO.25.5"
+      ]
+    },
+    {
+      "id": "PRO.25.6",
+      "number": 6,
+      "text": "Nie wynoś się przed obliczem króla i nie stawaj na miejscu wielkich.",
+      "sourceRefs": [
+        "orig.PRO.25.6"
+      ]
+    },
+    {
+      "id": "PRO.25.7",
+      "number": 7,
+      "text": "Bo lepiej, gdy ci powiedzą: „Podejdź tutaj”, niż gdyby cię poniżono przed dostojnikiem, którego widziały twoje oczy.",
+      "sourceRefs": [
+        "orig.PRO.25.7"
+      ]
+    },
+    {
+      "id": "PRO.25.8",
+      "number": 8,
+      "text": "Nie wychodź szybko do sporu, bo co zrobisz na jego końcu, gdy twój bliźni cię zawstydzi?",
+      "sourceRefs": [
+        "orig.PRO.25.8"
+      ]
+    },
+    {
+      "id": "PRO.25.9",
+      "number": 9,
+      "text": "Prowadź swój spór ze swoim bliźnim, a tajemnicy innego nie odkrywaj,",
+      "sourceRefs": [
+        "orig.PRO.25.9"
+      ]
+    },
+    {
+      "id": "PRO.25.10",
+      "number": 10,
+      "text": "aby słuchający cię nie zniesławił i twoja zła sława nie wróciła.",
+      "sourceRefs": [
+        "orig.PRO.25.10"
+      ]
+    },
+    {
+      "id": "PRO.25.11",
+      "number": 11,
+      "text": "Złote jabłka w srebrnych oprawach — słowo wypowiedziane w swoim właściwym czasie.",
+      "sourceRefs": [
+        "orig.PRO.25.11"
+      ]
+    },
+    {
+      "id": "PRO.25.12",
+      "number": 12,
+      "text": "Złoty kolczyk i ozdoba z czystego złota — mądry napominający dla ucha słuchającego.",
+      "sourceRefs": [
+        "orig.PRO.25.12"
+      ]
+    },
+    {
+      "id": "PRO.25.13",
+      "number": 13,
+      "text": "Jak chłód śniegu w dzień żniw jest wierny posłaniec dla tych, którzy go posyłają; orzeźwia duszę swojego pana.",
+      "sourceRefs": [
+        "orig.PRO.25.13"
+      ]
+    },
+    {
+      "id": "PRO.25.14",
+      "number": 14,
+      "text": "Jak obłoki i wiatr bez deszczu jest człowiek chwalący się fałszywym darem.",
+      "sourceRefs": [
+        "orig.PRO.25.14"
+      ]
+    },
+    {
+      "id": "PRO.25.15",
+      "number": 15,
+      "text": "Długą cierpliwością przekonywany jest władca, a miękki język łamie kość.",
+      "sourceRefs": [
+        "orig.PRO.25.15"
+      ]
+    },
+    {
+      "id": "PRO.25.16",
+      "number": 16,
+      "text": "Znalazłeś miód? Jedz tyle, ile ci potrzeba, abyś się nim nie przesycił i go nie zwymiotował.",
+      "sourceRefs": [
+        "orig.PRO.25.16"
+      ]
+    },
+    {
+      "id": "PRO.25.17",
+      "number": 17,
+      "text": "Uczyń rzadkimi kroki swojej nogi w domu bliźniego, aby się tobą nie przesycił i cię nie znienawidził.",
+      "sourceRefs": [
+        "orig.PRO.25.17"
+      ]
+    },
+    {
+      "id": "PRO.25.18",
+      "number": 18,
+      "text": "Maczugą, mieczem i ostrą strzałą jest człowiek składający przeciw bliźniemu fałszywe świadectwo.",
+      "sourceRefs": [
+        "orig.PRO.25.18"
+      ]
+    },
+    {
+      "id": "PRO.25.19",
+      "number": 19,
+      "text": "Złamanym zębem i chwiejną nogą jest ufność w niewiernym w dniu ucisku.",
+      "sourceRefs": [
+        "orig.PRO.25.19"
+      ]
+    },
+    {
+      "id": "PRO.25.20",
+      "number": 20,
+      "text": "Jak zdejmowanie szaty w zimny dzień, jak ocet na sodę, tak śpiewający pieśni przy złym sercu.",
+      "sourceRefs": [
+        "orig.PRO.25.20"
+      ]
+    },
+    {
+      "id": "PRO.25.21",
+      "number": 21,
+      "text": "Jeśli twój nienawidzący jest głodny, nakarm go chlebem, a jeśli spragniony, napój go wodą,",
+      "sourceRefs": [
+        "orig.PRO.25.21"
+      ]
+    },
+    {
+      "id": "PRO.25.22",
+      "number": 22,
+      "text": "bo węgle zgarniesz na jego głowę, a PAN ci odpłaci.",
+      "sourceRefs": [
+        "orig.PRO.25.22"
+      ]
+    },
+    {
+      "id": "PRO.25.23",
+      "number": 23,
+      "text": "Wiatr północny rodzi deszcz, a język tajemny — rozgniewane oblicza.",
+      "sourceRefs": [
+        "orig.PRO.25.23"
+      ]
+    },
+    {
+      "id": "PRO.25.24",
+      "number": 24,
+      "text": "Lepiej mieszkać na rogu dachu niż z kłótliwą żoną we wspólnym domu.",
+      "sourceRefs": [
+        "orig.PRO.25.24"
+      ]
+    },
+    {
+      "id": "PRO.25.25",
+      "number": 25,
+      "text": "Zimną wodą dla zmęczonej duszy jest dobra wieść z dalekiej ziemi.",
+      "sourceRefs": [
+        "orig.PRO.25.25"
+      ]
+    },
+    {
+      "id": "PRO.25.26",
+      "number": 26,
+      "text": "Zmąconym źródłem i skażoną studnią jest sprawiedliwy chwiejący się przed występnym.",
+      "sourceRefs": [
+        "orig.PRO.25.26"
+      ]
+    },
+    {
+      "id": "PRO.25.27",
+      "number": 27,
+      "text": "Nie jest dobrze jeść dużo miodu, a badanie ich chwały jest ciężarem.",
+      "sourceRefs": [
+        "orig.PRO.25.27"
+      ]
+    },
+    {
+      "id": "PRO.25.28",
+      "number": 28,
+      "text": "Miastem zburzonym, bez muru, jest człowiek, który nie panuje nad swoim duchem.",
+      "sourceRefs": [
+        "orig.PRO.25.28"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.25.1",
+      "verseNumber": 1,
+      "text": "גַּם־אֵ֭לֶּה מִשְׁלֵ֣י שְׁלֹמֹ֑ה אֲשֶׁ֥ר הֶ֝עְתִּ֗יקוּ אַנְשֵׁ֤י ׀ חִזְקִיָּ֬ה מֶֽלֶךְ־יְהוּדָֽה ׃ Lematy: גַּם (1571); אֵ֭לֶּה (428); מִשְׁלֵ֣י (4912); שְׁלֹמֹ֑ה (8010); אֲשֶׁ֥ר (834 a); הֶ֝עְתִּ֗יקוּ (6275); אַנְשֵׁ֤י (376); חִזְקִיָּ֬ה (2396); מֶֽלֶךְ (4428); יְהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.PRO.25.2",
+      "verseNumber": 2,
+      "text": "כְּבֹ֣ד אֱ֭לֹהִים הַסְתֵּ֣ר דָּבָ֑ר וּכְבֹ֥ד מְ֝לָכִ֗ים חֲקֹ֣ר דָּבָֽר ׃ Lematy: כְּבֹ֣ד (3519); אֱ֭לֹהִים (430); הַסְתֵּ֣ר (5641); דָּבָ֑ר (1697); וּכְבֹ֥ד (c/3519); מְ֝לָכִ֗ים (4428); חֲקֹ֣ר (2713); דָּבָֽר (1697)."
+    },
+    {
+      "id": "orig.PRO.25.3",
+      "verseNumber": 3,
+      "text": "שָׁמַ֣יִם לָ֭רוּם וָאָ֣רֶץ לָעֹ֑מֶק וְלֵ֥ב מְ֝לָכִ֗ים אֵ֣ין חֵֽקֶר ׃ Lematy: שָׁמַ֣יִם (8064); לָ֭רוּם (l/7312); וָאָ֣רֶץ (c/776); לָעֹ֑מֶק (l/6011); וְלֵ֥ב (c/3820 a); מְ֝לָכִ֗ים (4428); אֵ֣ין (369); חֵֽקֶר (2714)."
+    },
+    {
+      "id": "orig.PRO.25.4",
+      "verseNumber": 4,
+      "text": "הָג֣וֹ סִיגִ֣ים מִכָּ֑סֶף וַיֵּצֵ֖א לַצֹּרֵ֣ף כֶּֽלִי ׃ Lematy: הָג֣וֹ (1898); סִיגִ֣ים (5509); מִכָּ֑סֶף (m/3701); וַיֵּצֵ֖א (c/3318); לַצֹּרֵ֣ף (l/6884); כֶּֽלִי (3627)."
+    },
+    {
+      "id": "orig.PRO.25.5",
+      "verseNumber": 5,
+      "text": "הָג֣וֹ רָ֭שָׁע לִפְנֵי־מֶ֑לֶךְ וְיִכּ֖וֹן בַּצֶּ֣דֶק כִּסְאֽוֹ ׃ Lematy: הָג֣וֹ (1898); רָ֭שָׁע (7563); לִפְנֵי (l/6440); מֶ֑לֶךְ (4428); וְיִכּ֖וֹן (c/3559 a); בַּצֶּ֣דֶק (b/6664); כִּסְאֽוֹ (3678)."
+    },
+    {
+      "id": "orig.PRO.25.6",
+      "verseNumber": 6,
+      "text": "אַל־תִּתְהַדַּ֥ר לִפְנֵי־מֶ֑לֶךְ וּבִמְק֥וֹם גְּ֝דֹלִ֗ים אַֽל־תַּעֲמֹֽד ׃ Lematy: אַל (408); תִּתְהַדַּ֥ר (1921); לִפְנֵי (l/6440); מֶ֑לֶךְ (4428); וּבִמְק֥וֹם (c/b/4725); גְּ֝דֹלִ֗ים (1419 a); אַֽל (408); תַּעֲמֹֽד (5975)."
+    },
+    {
+      "id": "orig.PRO.25.7",
+      "verseNumber": 7,
+      "text": "כִּ֤י ט֥וֹב אֲמָר־לְךָ֗ עֲֽלֵ֫ה הֵ֥נָּה מֵֽ֭הַשְׁפִּ֣ילְךָ לִפְנֵ֣י נָדִ֑יב אֲשֶׁ֖ר רָא֣וּ עֵינֶֽיךָ ׃ Lematy: כִּ֤י (3588 a); ט֥וֹב (2896 a); אֲמָר (559); לְךָ֗ (l); עֲֽלֵ֫ה (5927); הֵ֥נָּה (2008); מֵֽ֭הַשְׁפִּ֣ילְךָ (m/8213); לִפְנֵ֣י (l/6440); נָדִ֑יב (5081); אֲשֶׁ֖ר (834 a); רָא֣וּ (7200); עֵינֶֽיךָ (5869 a)."
+    },
+    {
+      "id": "orig.PRO.25.8",
+      "verseNumber": 8,
+      "text": "אַל־תֵּצֵ֥א לָרִ֗ב מַ֫הֵ֥ר פֶּ֣ן מַה־תַּ֭עֲשֶׂה בְּאַחֲרִיתָ֑הּ בְּהַכְלִ֖ים אֹתְךָ֣ רֵעֶֽךָ ׃ Lematy: אַל (408); תֵּצֵ֥א (3318); לָרִ֗ב (l/7378); מַ֫הֵ֥ר (4118 b); פֶּ֣ן (6435); מַה (4100); תַּ֭עֲשֶׂה (6213 a); בְּאַחֲרִיתָ֑הּ (b/319); בְּהַכְלִ֖ים (b/3637); אֹתְךָ֣ (853); רֵעֶֽךָ (7453)."
+    },
+    {
+      "id": "orig.PRO.25.9",
+      "verseNumber": 9,
+      "text": "רִֽ֭יבְךָ רִ֣יב אֶת־רֵעֶ֑ךָ וְס֖וֹד אַחֵ֣ר אַל־תְּגָֽל ׃ Lematy: רִֽ֭יבְךָ (7379); רִ֣יב (7378); אֶת (854); רֵעֶ֑ךָ (7453); וְס֖וֹד (c/5475); אַחֵ֣ר (312); אַל (408); תְּגָֽל (1540)."
+    },
+    {
+      "id": "orig.PRO.25.10",
+      "verseNumber": 10,
+      "text": "פֶּֽן־יְחַסֶּדְךָ֥ שֹׁמֵ֑עַ וְ֝דִבָּתְךָ֗ לֹ֣א תָשֽׁוּב ׃ Lematy: פֶּֽן (6435); יְחַסֶּדְךָ֥ (2616 b); שֹׁמֵ֑עַ (8085); וְ֝דִבָּתְךָ֗ (c/1681); לֹ֣א (3808); תָשֽׁוּב (7725)."
+    },
+    {
+      "id": "orig.PRO.25.11",
+      "verseNumber": 11,
+      "text": "תַּפּוּחֵ֣י זָ֭הָב בְּמַשְׂכִּיּ֥וֹת כָּ֑סֶף דָּ֝בָ֗ר דָּבֻ֥ר עַל־אָפְנָֽיו ׃ Lematy: תַּפּוּחֵ֣י (8598); זָ֭הָב (2091); בְּמַשְׂכִּיּ֥וֹת (b/4906); כָּ֑סֶף (3701); דָּ֝בָ֗ר (1697); דָּבֻ֥ר (1696); עַל (5921 a); אָפְנָֽיו (655)."
+    },
+    {
+      "id": "orig.PRO.25.12",
+      "verseNumber": 12,
+      "text": "נֶ֣זֶם זָ֭הָב וַחֲלִי־כָ֑תֶם מוֹכִ֥יחַ חָ֝כָ֗ם עַל־אֹ֥זֶן שֹׁמָֽעַת ׃ Lematy: נֶ֣זֶם (5141); זָ֭הָב (2091); וַחֲלִי (c/2481); כָ֑תֶם (3800); מוֹכִ֥יחַ (3198); חָ֝כָ֗ם (2450); עַל (5921 a); אֹ֥זֶן (241); שֹׁמָֽעַת (8085)."
+    },
+    {
+      "id": "orig.PRO.25.13",
+      "verseNumber": 13,
+      "text": "כְּצִנַּת־שֶׁ֨לֶג ׀ בְּי֬וֹם קָצִ֗יר צִ֣יר נֶ֭אֱמָן לְשֹׁלְחָ֑יו וְנֶ֖פֶשׁ אֲדֹנָ֣יו יָשִֽׁיב ׃ פ Lematy: כְּצִנַּת (k/6793 b); שֶׁ֨לֶג (7950); בְּי֬וֹם (b/3117); קָצִ֗יר (7105 a); צִ֣יר (6735 a); נֶ֭אֱמָן (539); לְשֹׁלְחָ֑יו (l/7971); וְנֶ֖פֶשׁ (c/5315); אֲדֹנָ֣יו (113); יָשִֽׁיב (7725)."
+    },
+    {
+      "id": "orig.PRO.25.14",
+      "verseNumber": 14,
+      "text": "נְשִׂיאִ֣ים וְ֭רוּחַ וְגֶ֣שֶׁם אָ֑יִן אִ֥ישׁ מִ֝תְהַלֵּ֗ל בְּמַתַּת־שָֽׁקֶר ׃ Lematy: נְשִׂיאִ֣ים (5387 b); וְ֭רוּחַ (c/7307); וְגֶ֣שֶׁם (c/1653); אָ֑יִן (369); אִ֥ישׁ (376); מִ֝תְהַלֵּ֗ל (1984 b); בְּמַתַּת (b/4991); שָֽׁקֶר (8267)."
+    },
+    {
+      "id": "orig.PRO.25.15",
+      "verseNumber": 15,
+      "text": "בְּאֹ֣רֶךְ אַ֭פַּיִם יְפֻתֶּ֣ה קָצִ֑ין וְלָשׁ֥וֹן רַ֝כָּ֗ה תִּשְׁבָּר־גָּֽרֶם ׃ Lematy: בְּאֹ֣רֶךְ (b/753); אַ֭פַּיִם (639); יְפֻתֶּ֣ה (6601 b); קָצִ֑ין (7101); וְלָשׁ֥וֹן (c/3956); רַ֝כָּ֗ה (7390); תִּשְׁבָּר (7665); גָּֽרֶם (1634)."
+    },
+    {
+      "id": "orig.PRO.25.16",
+      "verseNumber": 16,
+      "text": "דְּבַ֣שׁ מָ֭צָאתָ אֱכֹ֣ל דַּיֶּ֑ךָּ פֶּן־תִּ֝שְׂבָּעֶ֗נּוּ וַהֲקֵֽאתֽוֹ ׃ Lematy: דְּבַ֣שׁ (1706); מָ֭צָאתָ (4672); אֱכֹ֣ל (398); דַּיֶּ֑ךָּ (1767); פֶּן (6435); תִּ֝שְׂבָּעֶ֗נּוּ (7646); וַהֲקֵֽאתֽוֹ (c/6958)."
+    },
+    {
+      "id": "orig.PRO.25.17",
+      "verseNumber": 17,
+      "text": "הֹקַ֣ר רַ֭גְלְךָ מִבֵּ֣ית רֵעֶ֑ךָ פֶּן־יִ֝שְׂבָּעֲךָ֗ וּשְׂנֵאֶֽךָ ׃ Lematy: הֹקַ֣ר (3365); רַ֭גְלְךָ (7272); מִבֵּ֣ית (m/1004 b); רֵעֶ֑ךָ (7453); פֶּן (6435); יִ֝שְׂבָּעֲךָ֗ (7646); וּשְׂנֵאֶֽךָ (c/8130)."
+    },
+    {
+      "id": "orig.PRO.25.18",
+      "verseNumber": 18,
+      "text": "מֵפִ֣יץ וְ֭חֶרֶב וְחֵ֣ץ שָׁנ֑וּן אִ֥ישׁ עֹנֶ֥ה בְ֝רֵעֵ֗הוּ עֵ֣ד שָֽׁקֶר ׃ Lematy: מֵפִ֣יץ (4650); וְ֭חֶרֶב (c/2719); וְחֵ֣ץ (c/2671); שָׁנ֑וּן (8150); אִ֥ישׁ (376); עֹנֶ֥ה (6030 b); בְ֝רֵעֵ֗הוּ (b/7453); עֵ֣ד (5707); שָֽׁקֶר (8267)."
+    },
+    {
+      "id": "orig.PRO.25.19",
+      "verseNumber": 19,
+      "text": "שֵׁ֣ן רֹ֭עָה וְרֶ֣גֶל מוּעָ֑דֶת מִבְטָ֥ח בּ֝וֹגֵ֗ד בְּי֣וֹם צָרָֽה ׃ Lematy: שֵׁ֣ן (8127); רֹ֭עָה (7465); וְרֶ֣גֶל (c/7272); מוּעָ֑דֶת (4154); מִבְטָ֥ח (4009); בּ֝וֹגֵ֗ד (898); בְּי֣וֹם (b/3117); צָרָֽה (6869 b)."
+    },
+    {
+      "id": "orig.PRO.25.20",
+      "verseNumber": 20,
+      "text": "מַ֥עֲדֶה בֶּ֨גֶד ׀ בְּי֣וֹם קָ֭רָה חֹ֣מֶץ עַל־נָ֑תֶר וְשָׁ֥ר בַּ֝שִּׁרִ֗ים עַ֣ל לֶב־רָֽע ׃ פ Lematy: מַ֥עֲדֶה (5710 a); בֶּ֨גֶד (899 b); בְּי֣וֹם (b/3117); קָ֭רָה (7135); חֹ֣מֶץ (2558); עַל (5921 a); נָ֑תֶר (5427); וְשָׁ֥ר (c/7891); בַּ֝שִּׁרִ֗ים (b/7892 a); עַ֣ל (5921 a); לֶב (3820 a); רָֽע (7451 a)."
+    },
+    {
+      "id": "orig.PRO.25.21",
+      "verseNumber": 21,
+      "text": "אִם־רָעֵ֣ב שֹׂ֭נַאֲךָ הַאֲכִלֵ֣הוּ לָ֑חֶם וְאִם־צָ֝מֵ֗א הַשְׁקֵ֥הוּ מָֽיִם ׃ Lematy: אִם (518 a); רָעֵ֣ב (7457); שֹׂ֭נַאֲךָ (8130); הַאֲכִלֵ֣הוּ (398); לָ֑חֶם (3899); וְאִם (c/518 a); צָ֝מֵ֗א (6771); הַשְׁקֵ֥הוּ (8248); מָֽיִם (4325)."
+    },
+    {
+      "id": "orig.PRO.25.22",
+      "verseNumber": 22,
+      "text": "כִּ֤י גֶֽחָלִ֗ים אַ֭תָּה חֹתֶ֣ה עַל־רֹאשׁ֑וֹ וַֽ֝יהוָ֗ה יְשַׁלֶּם־לָֽךְ ׃ Lematy: כִּ֤י (3588 a); גֶֽחָלִ֗ים (1513); אַ֭תָּה (859 a); חֹתֶ֣ה (2846); עַל (5921 a); רֹאשׁ֑וֹ (7218 a); וַֽ֝יהוָ֗ה (c/3068); יְשַׁלֶּם (7999 a); לָֽךְ (l)."
+    },
+    {
+      "id": "orig.PRO.25.23",
+      "verseNumber": 23,
+      "text": "ר֣וּחַ צָ֭פוֹן תְּח֣וֹלֵֽל גָּ֑שֶׁם וּפָנִ֥ים נִ֝זְעָמִ֗ים לְשׁ֣וֹן סָֽתֶר ׃ Lematy: ר֣וּחַ (7307); צָ֭פוֹן (6828); תְּח֣וֹלֵֽל (2342 a); גָּ֑שֶׁם (1653); וּפָנִ֥ים (c/6440); נִ֝זְעָמִ֗ים (2194); לְשׁ֣וֹן (3956); סָֽתֶר (5643 a)."
+    },
+    {
+      "id": "orig.PRO.25.24",
+      "verseNumber": 24,
+      "text": "ט֗וֹב שֶׁ֥בֶת עַל־פִּנַּת־גָּ֑ג מֵאֵ֥שֶׁת מדונים [qere: מִ֝דְיָנִ֗ים] וּבֵ֥ית חָֽבֶר ׃ Lematy: ט֗וֹב (2896 a); שֶׁ֥בֶת (3427); עַל (5921 a); פִּנַּת (6438); גָּ֑ג (1406); מֵאֵ֥שֶׁת (m/802); מדונים [qere: מִ֝דְיָנִ֗ים] (4066; qere 4079); וּבֵ֥ית (c/1004 b); חָֽבֶר (2267)."
+    },
+    {
+      "id": "orig.PRO.25.25",
+      "verseNumber": 25,
+      "text": "מַ֣יִם קָ֭רִים עַל־נֶ֣פֶשׁ עֲיֵפָ֑ה וּשְׁמוּעָ֥ה ט֝וֹבָ֗ה מֵאֶ֥רֶץ מֶרְחָֽק ׃ Lematy: מַ֣יִם (4325); קָ֭רִים (7119); עַל (5921 a); נֶ֣פֶשׁ (5315); עֲיֵפָ֑ה (5889); וּשְׁמוּעָ֥ה (c/8052); ט֝וֹבָ֗ה (2896 a); מֵאֶ֥רֶץ (m/776); מֶרְחָֽק (4801)."
+    },
+    {
+      "id": "orig.PRO.25.26",
+      "verseNumber": 26,
+      "text": "מַעְיָ֣ן נִ֭רְפָּשׂ וּמָק֣וֹר מָשְׁחָ֑ת צַ֝דִּ֗יק מָ֣ט לִפְנֵֽי־רָשָֽׁע ׃ Lematy: מַעְיָ֣ן (4599); נִ֭רְפָּשׂ (7515); וּמָק֣וֹר (c/4726); מָשְׁחָ֑ת (7843); צַ֝דִּ֗יק (6662); מָ֣ט (4131); לִפְנֵֽי (l/6440); רָשָֽׁע (7563)."
+    },
+    {
+      "id": "orig.PRO.25.27",
+      "verseNumber": 27,
+      "text": "אָ֘כֹ֤ל דְּבַ֣שׁ הַרְבּ֣וֹת לֹא־ט֑וֹב וְחֵ֖קֶר כְּבֹדָ֣ם כָּבֽוֹד ׃ Lematy: אָ֘כֹ֤ל (398); דְּבַ֣שׁ (1706); הַרְבּ֣וֹת (7235 a); לֹא (3808); ט֑וֹב (2896 a); וְחֵ֖קֶר (c/2714); כְּבֹדָ֣ם (3519); כָּבֽוֹד (3519)."
+    },
+    {
+      "id": "orig.PRO.25.28",
+      "verseNumber": 28,
+      "text": "עִ֣יר פְּ֭רוּצָה אֵ֣ין חוֹמָ֑ה אִ֝֗ישׁ אֲשֶׁ֤ר אֵ֖ין מַעְצָ֣ר לְרוּחֽוֹ ׃ Lematy: עִ֣יר (5892 b); פְּ֭רוּצָה (6555); אֵ֣ין (369); חוֹמָ֑ה (2346); אִ֝֗ישׁ (376); אֲשֶׁ֤ר (834 a); אֵ֖ין (369); מַעְצָ֣ר (4623); לְרוּחֽוֹ (l/7307)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.25",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: przysłowia Salomona przepisane przez mężów Chizkijahu → chwała Boga i królów → niebo, ziemia i serca królów → żużel i srebro → występny sprzed króla → niewynoszenie się przed królem → „podejdź tutaj” → niewychodzenie szybko do sporu → spór bez odkrywania tajemnicy → zniesławienie i zła sława → złote jabłka i słowo w swoim czasie → złoty kolczyk i mądry napominający → chłód śniegu i wierny posłaniec → obłoki bez deszczu → długa cierpliwość i miękki język → miód według potrzeby → rzadkie kroki u bliźniego → fałszywy świadek jak broń → złamany ząb i chwiejna noga → szata, ocet i pieśni → głodny nienawidzący nakarmiony → węgle i odpłata PANA → wiatr północny i tajemny język → róg dachu i kłótliwa żona → zimna woda i dobra wieść → zmącone źródło → dużo miodu i badanie chwały → miasto bez muru.\n- גם־אלה משלי שלמה אשר העתיקו אנשי ׀ חזקיה מלך־יהודה ׃ (werset pierwszy) oddano „Także te są przysłowia Salomona, które przepisali mężowie Chizkijahu, króla Judy.” — karta decyzji.\n- כבד אלהים הסתר דבר וכבד מלכים חקר דבר ׃ (werset drugi) oddano „Chwałą Boga jest ukryć sprawę, a chwałą królów zbadać sprawę.” — karta decyzji.\n- שמים לרום וארץ לעמק ולב מלכים אין חקר ׃ (werset trzeci) oddano „Niebo pod względem wysokości i ziemia pod względem głębi, a serca królów są niezbadane.” — karta decyzji.\n- הגו סיגים מכסף ויצא לצרף כלי ׃ (werset czwarty) oddano „Usuń żużel ze srebra, a wyjdzie naczynie dla złotnika.” — karta decyzji.\n- הגו רשע לפני־מלך ויכון בצדק כסאו ׃ (werset piąty) oddano „Usuń występnego sprzed oblicza króla, a jego tron utwierdzi się sprawiedliwością.” — karta decyzji.\n- אל־תתהדר לפני־מלך ובמקום גדלים אל־תעמד ׃ (werset szósty) oddano „Nie wynoś się przed obliczem króla i nie stawaj na miejscu wielkich.” — karta decyzji.\n- כי טוב אמר־לך עלה הנה מהשפילך לפני נדיב אשר ראו עיניך ׃ (werset siódmy) oddano „Bo lepiej, gdy ci powiedzą: „Podejdź tutaj”, niż gdyby cię poniżono przed dostojnikiem, którego widziały twoje oczy.” — karta decyzji.\n- אל־תצא לרב מהר פן מה־תעשה באחריתה בהכלים אתך רעך ׃ (werset ósmy) oddano „Nie wychodź szybko do sporu, bo co zrobisz na jego końcu, gdy twój bliźni cię zawstydzi?” — karta decyzji.\n- ריבך ריב את־רעך וסוד אחר אל־תגל ׃ (werset dziewiąty) oddano „Prowadź swój spór ze swoim bliźnim, a tajemnicy innego nie odkrywaj,” — karta decyzji.\n- פן־יחסדך שמע ודבתך לא תשוב ׃ (werset dziesiąty) oddano „aby słuchający cię nie zniesławił i twoja zła sława nie wróciła.” — karta decyzji.\n- תפוחי זהב במשכיות כסף דבר דבר על־אפניו ׃ (werset jedenasty) oddano „Złote jabłka w srebrnych oprawach — słowo wypowiedziane w swoim właściwym czasie.” — karta decyzji.\n- נזם זהב וחלי־כתם מוכיח חכם על־אזן שמעת ׃ (werset dwunasty) oddano „Złoty kolczyk i ozdoba z czystego złota — mądry napominający dla ucha słuchającego.” — karta decyzji.\n- כצנת־שלג ׀ ביום קציר ציר נאמן לשלחיו ונפש אדניו ישיב ׃ פ (werset trzynasty) oddano „Jak chłód śniegu w dzień żniw jest wierny posłaniec dla tych, którzy go posyłają; orzeźwia duszę swojego pana.” — karta decyzji.\n- נשיאים ורוח וגשם אין איש מתהלל במתת־שקר ׃ (werset czternasty) oddano „Jak obłoki i wiatr bez deszczu jest człowiek chwalący się fałszywym darem.” — karta decyzji.\n- בארך אפים יפתה קצין ולשון רכה תשבר־גרם ׃ (werset piętnasty) oddano „Długą cierpliwością przekonywany jest władca, a miękki język łamie kość.” — karta decyzji.\n- דבש מצאת אכל דיך פן־תשבענו והקאתו ׃ (werset szesnasty) oddano „Znalazłeś miód? Jedz tyle, ile ci potrzeba, abyś się nim nie przesycił i go nie zwymiotował.” — karta decyzji.\n- הקר רגלך מבית רעך פן־ישבעך ושנאך ׃ (werset siedemnasty) oddano „Uczyń rzadkimi kroki swojej nogi w domu bliźniego, aby się tobą nie przesycił i cię nie znienawidził.” — karta decyzji.\n- מפיץ וחרב וחץ שנון איש ענה ברעהו עד שקר ׃ (werset osiemnasty) oddano „Maczugą, mieczem i ostrą strzałą jest człowiek składający przeciw bliźniemu fałszywe świadectwo.” — karta decyzji.\n- שן רעה ורגל מועדת מבטח בוגד ביום צרה ׃ (werset dziewiętnasty) oddano „Złamanym zębem i chwiejną nogą jest ufność w niewiernym w dniu ucisku.” — karta decyzji.\n- מעדה בגד ׀ ביום קרה חמץ על־נתר ושר בשרים על לב־רע ׃ פ (werset dwudziesty) oddano „Jak zdejmowanie szaty w zimny dzień, jak ocet na sodę, tak śpiewający pieśni przy złym sercu.” — karta decyzji.\n- אם־רעב שנאך האכלהו לחם ואם־צמא השקהו מים ׃ (werset dwudziesty pierwszy) oddano „Jeśli twój nienawidzący jest głodny, nakarm go chlebem, a jeśli spragniony, napój go wodą,” — karta decyzji.\n- כי גחלים אתה חתה על־ראשו ויהוה ישלם־לך ׃ (werset dwudziesty drugi) oddano „bo węgle zgarniesz na jego głowę, a PAN ci odpłaci.” — karta decyzji.\n- רוח צפון תחולל גשם ופנים נזעמים לשון סתר ׃ (werset dwudziesty trzeci) oddano „Wiatr północny rodzi deszcz, a język tajemny — rozgniewane oblicza.” — karta decyzji.\n- טוב שבת על־פנת־גג מאשת מדונים [qere: מדינים] ובית חבר ׃ (werset dwudziesty czwarty) oddano „Lepiej mieszkać na rogu dachu niż z kłótliwą żoną we wspólnym domu.” — karta decyzji.\n- מים קרים על־נפש עיפה ושמועה טובה מארץ מרחק ׃ (werset dwudziesty piąty) oddano „Zimną wodą dla zmęczonej duszy jest dobra wieść z dalekiej ziemi.” — karta decyzji.\n- מעין נרפש ומקור משחת צדיק מט לפני־רשע ׃ (werset dwudziesty szósty) oddano „Zmąconym źródłem i skażoną studnią jest sprawiedliwy chwiejący się przed występnym.” — karta decyzji.\n- אכל דבש הרבות לא־טוב וחקר כבדם כבוד ׃ (werset dwudziesty siódmy) oddano „Nie jest dobrze jeść dużo miodu, a badanie ich chwały jest ciężarem.” — karta decyzji.\n- עיר פרוצה אין חומה איש אשר אין מעצר לרוחו ׃ (werset dwudziesty ósmy) oddano „Miastem zburzonym, bez muru, jest człowiek, który nie panuje nad swoim duchem.” — karta decyzji.\n- Ketiw/qere מדונים / מִדְיָנִים (werset dwudziesty czwarty): Przekład za qere: „kłótliwą żoną” (za qere מִדְיָנִים); alternatywa: za ketiw מדונים: „żoną sporów” — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Także te są przysłowia Salomona, które… (werset pierwszy)\nPropozycja: „Także te są przysłowia Salomona, które przepisali mężowie Chizkijahu, króla Judy.” (rekomenduję). Alternatywa: „Również te przysłowia Salomona przepisali ludzie Chizkijahu, króla Judy.”. Uzasadnienie: גם־אלה משלי שלמה אשר העתיקו אנשי ׀ חזקיה מלך־יהודה ׃. Status: YELLOW.\n\n### YELLOW 2 — Chwałą Boga jest ukryć sprawę, a chwał… (werset drugi)\nPropozycja: „Chwałą Boga jest ukryć sprawę, a chwałą królów zbadać sprawę.” (rekomenduję). Alternatywa: „Chwała Boża ukrywa sprawę, a chwała królów sprawę bada.”. Uzasadnienie: כבד אלהים הסתר דבר וכבד מלכים חקר דבר ׃. Status: YELLOW.\n\n### YELLOW 3 — Niebo pod względem wysokości i ziemia … (werset trzeci)\nPropozycja: „Niebo pod względem wysokości i ziemia pod względem głębi, a serca królów są niezbadane.” (rekomenduję). Alternatywa: „Jak niebo wysokie i ziemia głęboka, tak serce królów niezbadane.”. Uzasadnienie: שמים לרום וארץ לעמק ולב מלכים אין חקר ׃. Status: YELLOW.\n\n### YELLOW 4 — Usuń żużel ze srebra, a wyjdzie naczyn… (werset czwarty)\nPropozycja: „Usuń żużel ze srebra, a wyjdzie naczynie dla złotnika.” (rekomenduję). Alternatywa: „Oddziel żużel od srebra, a złotnikowi wyjdzie naczynie.”. Uzasadnienie: הגו סיגים מכסף ויצא לצרף כלי ׃. Status: YELLOW.\n\n### YELLOW 5 — Usuń występnego sprzed oblicza króla, … (werset piąty)\nPropozycja: „Usuń występnego sprzed oblicza króla, a jego tron utwierdzi się sprawiedliwością.” (rekomenduję). Alternatywa: „Oddal występnego od króla, a tron jego sprawiedliwością się utwierdzi.”. Uzasadnienie: הגו רשע לפני־מלך ויכון בצדק כסאו ׃. Status: YELLOW.\n\n### YELLOW 6 — Nie wynoś się przed obliczem króla i n… (werset szósty)\nPropozycja: „Nie wynoś się przed obliczem króla i nie stawaj na miejscu wielkich.” (rekomenduję). Alternatywa: „Nie chlub się przed królem i na miejscu wielkich nie stawaj.”. Uzasadnienie: אל־תתהדר לפני־מלך ובמקום גדלים אל־תעמד ׃. Status: YELLOW.\n\n### YELLOW 7 — Bo lepiej, gdy ci powiedzą: „Podejdź t… (werset siódmy)\nPropozycja: „Bo lepiej, gdy ci powiedzą: „Podejdź tutaj”, niż gdyby cię poniżono przed dostojnikiem, którego widziały twoje oczy.” (rekomenduję). Alternatywa: „Lepiej bowiem, by ci rzekli „wstąp tutaj”, niż by cię poniżono przed dostojnikiem widzianym twoimi oczami.”. Uzasadnienie: כי טוב אמר־לך עלה הנה מהשפילך לפני נדיב אשר ראו עיניך ׃. Status: YELLOW.\n\n### YELLOW 8 — Nie wychodź szybko do sporu, bo co zro… (werset ósmy)\nPropozycja: „Nie wychodź szybko do sporu, bo co zrobisz na jego końcu, gdy twój bliźni cię zawstydzi?” (rekomenduję). Alternatywa: „Do zwady prędko nie wychodź, bo co uczynisz w końcu jej, gdy bliźni twój cię zawstydzi?”. Uzasadnienie: אל־תצא לרב מהר פן מה־תעשה באחריתה בהכלים אתך רעך ׃. Status: YELLOW.\n\n### YELLOW 9 — Prowadź swój spór ze swoim bliźnim, a … (werset dziewiąty)\nPropozycja: „Prowadź swój spór ze swoim bliźnim, a tajemnicy innego nie odkrywaj,” (rekomenduję). Alternatywa: „Spór swój z bliźnim prowadź, a tajemnicy drugiego nie wyjawiać.”. Uzasadnienie: ריבך ריב את־רעך וסוד אחר אל־תגל ׃. Status: YELLOW.\n\n### YELLOW 10 — aby słuchający cię nie zniesławił i tw… (werset dziesiąty)\nPropozycja: „aby słuchający cię nie zniesławił i twoja zła sława nie wróciła.” (rekomenduję). Alternatywa: „By cię słuchający nie zawstydził i niesława twoja nie powróciła.”. Uzasadnienie: פן־יחסדך שמע ודבתך לא תשוב ׃. Status: YELLOW.\n\n### YELLOW 11 — Złote jabłka w srebrnych oprawach — sł… (werset jedenasty)\nPropozycja: „Złote jabłka w srebrnych oprawach — słowo wypowiedziane w swoim właściwym czasie.” (rekomenduję). Alternatywa: „Jak jabłka złote w oprawach srebrnych, tak słowo na miejscu swoim wypowiedziane.”. Uzasadnienie: תפוחי זהב במשכיות כסף דבר דבר על־אפניו ׃. Status: YELLOW.\n\n### YELLOW 12 — Złoty kolczyk i ozdoba z czystego złot… (werset dwunasty)\nPropozycja: „Złoty kolczyk i ozdoba z czystego złota — mądry napominający dla ucha słuchającego.” (rekomenduję). Alternatywa: „Jak kolczyk złoty i ozdoba ze złota czystego, tak mądry karciciel przy uchu słuchającym.”. Uzasadnienie: נזם זהב וחלי־כתם מוכיח חכם על־אזן שמעת ׃. Status: YELLOW.\n\n### YELLOW 13 — Jak chłód śniegu w dzień żniw jest wie… (werset trzynasty)\nPropozycja: „Jak chłód śniegu w dzień żniw jest wierny posłaniec dla tych, którzy go posyłają; orzeźwia duszę swojego pana.” (rekomenduję). Alternatywa: „Jak zimno śniegu w dzień żniwa, tak posłaniec wierny posyłającym go; duszę pana swego orzeźwia.”. Uzasadnienie: כצנת־שלג ׀ ביום קציר ציר נאמן לשלחיו ונפש אדניו ישיב ׃ פ. Status: YELLOW.\n\n### YELLOW 14 — Jak obłoki i wiatr bez deszczu jest cz… (werset czternasty)\nPropozycja: „Jak obłoki i wiatr bez deszczu jest człowiek chwalący się fałszywym darem.” (rekomenduję). Alternatywa: „Jak obłoki i wiatr bez deszczu, tak człowiek chwalący się darem fałszywym.”. Uzasadnienie: נשיאים ורוח וגשם אין איש מתהלל במתת־שקר ׃. Status: YELLOW.\n\n### YELLOW 15 — Długą cierpliwością przekonywany jest … (werset piętnasty)\nPropozycja: „Długą cierpliwością przekonywany jest władca, a miękki język łamie kość.” (rekomenduję). Alternatywa: „Cierpliwością długą władca bywa przekonywany, a język miękki kość łamie.”. Uzasadnienie: בארך אפים יפתה קצין ולשון רכה תשבר־גרם ׃. Status: YELLOW.\n\n### YELLOW 16 — Znalazłeś miód? Jedz tyle, ile ci potr… (werset szesnasty)\nPropozycja: „Znalazłeś miód? Jedz tyle, ile ci potrzeba, abyś się nim nie przesycił i go nie zwymiotował.” (rekomenduję). Alternatywa: „Miód znalazłszy, jedz, ile ci dosyć, byś się nie przesycił i nie zwymiotował.”. Uzasadnienie: דבש מצאת אכל דיך פן־תשבענו והקאתו ׃. Status: YELLOW.\n\n### YELLOW 17 — Uczyń rzadkimi kroki swojej nogi w dom… (werset siedemnasty)\nPropozycja: „Uczyń rzadkimi kroki swojej nogi w domu bliźniego, aby się tobą nie przesycił i cię nie znienawidził.” (rekomenduję). Alternatywa: „Rzadko stawaj nogą w domu bliźniego, by się tobą nie przesycił i nie znienawidził cię.”. Uzasadnienie: הקר רגלך מבית רעך פן־ישבעך ושנאך ׃. Status: YELLOW.\n\n### YELLOW 18 — Maczugą, mieczem i ostrą strzałą jest … (werset osiemnasty)\nPropozycja: „Maczugą, mieczem i ostrą strzałą jest człowiek składający przeciw bliźniemu fałszywe świadectwo.” (rekomenduję). Alternatywa: „Maczugą i mieczem i strzałą ostrą jest mąż fałszywie świadczący przeciw bliźniemu.”. Uzasadnienie: מפיץ וחרב וחץ שנון איש ענה ברעהו עד שקר ׃. Status: YELLOW.\n\n### YELLOW 19 — Złamanym zębem i chwiejną nogą jest uf… (werset dziewiętnasty)\nPropozycja: „Złamanym zębem i chwiejną nogą jest ufność w niewiernym w dniu ucisku.” (rekomenduję). Alternatywa: „Zębem złamanym i nogą chwiejną jest ufność w niewiernym w dzień ucisku.”. Uzasadnienie: שן רעה ורגל מועדת מבטח בוגד ביום צרה ׃. Status: YELLOW.\n\n### YELLOW 20 — Jak zdejmowanie szaty w zimny dzień, j… (werset dwudziesty)\nPropozycja: „Jak zdejmowanie szaty w zimny dzień, jak ocet na sodę, tak śpiewający pieśni przy złym sercu.” (rekomenduję). Alternatywa: „Jak szatę zdejmować w dzień zimny i ocet na sodę lać, tak pieśni śpiewać sercu złemu.”. Uzasadnienie: מעדה בגד ׀ ביום קרה חמץ על־נתר ושר בשרים על לב־רע ׃ פ. Status: YELLOW.\n\n### YELLOW 21 — Jeśli twój nienawidzący jest głodny, n… (werset dwudziesty pierwszy)\nPropozycja: „Jeśli twój nienawidzący jest głodny, nakarm go chlebem, a jeśli spragniony, napój go wodą,” (rekomenduję). Alternatywa: „Gdy głodny jest nienawidzący cię, chlebem go nakarm, a gdy spragniony, wodą go napój.”. Uzasadnienie: אם־רעב שנאך האכלהו לחם ואם־צמא השקהו מים ׃. Status: YELLOW.\n\n### YELLOW 22 — bo węgle zgarniesz na jego głowę, a PA… (werset dwudziesty drugi)\nPropozycja: „bo węgle zgarniesz na jego głowę, a PAN ci odpłaci.” (rekomenduję). Alternatywa: „Węgle bowiem na głowę jego zgarniesz, a PAN ci odpłaci.”. Uzasadnienie: כי גחלים אתה חתה על־ראשו ויהוה ישלם־לך ׃. Status: YELLOW.\n\n### YELLOW 23 — Wiatr północny rodzi deszcz, a język t… (werset dwudziesty trzeci)\nPropozycja: „Wiatr północny rodzi deszcz, a język tajemny — rozgniewane oblicza.” (rekomenduję). Alternatywa: „Wiatr północny deszcz rodzi, a język skryty oblicza gniewne.”. Uzasadnienie: רוח צפון תחולל גשם ופנים נזעמים לשון סתר ׃. Status: YELLOW.\n\n### YELLOW 24 — Lepiej mieszkać na rogu dachu niż z kł… (werset dwudziesty czwarty)\nPropozycja: „Lepiej mieszkać na rogu dachu niż z kłótliwą żoną we wspólnym domu.” (rekomenduję). Alternatywa: „Lepiej na rogu dachu mieszkać niż z żoną kłótliwą w domu wspólnym.”. Uzasadnienie: טוב שבת על־פנת־גג מאשת מדונים [qere: מדינים] ובית חבר ׃. Status: YELLOW.\n\n### YELLOW 25 — Zimną wodą dla zmęczonej duszy jest do… (werset dwudziesty piąty)\nPropozycja: „Zimną wodą dla zmęczonej duszy jest dobra wieść z dalekiej ziemi.” (rekomenduję). Alternatywa: „Jak woda zimna duszy zmęczonej, tak wieść dobra z ziemi dalekiej.”. Uzasadnienie: מים קרים על־נפש עיפה ושמועה טובה מארץ מרחק ׃. Status: YELLOW.\n\n### YELLOW 26 — Zmąconym źródłem i skażoną studnią jes… (werset dwudziesty szósty)\nPropozycja: „Zmąconym źródłem i skażoną studnią jest sprawiedliwy chwiejący się przed występnym.” (rekomenduję). Alternatywa: „Źródłem zmąconym i studnią skażoną jest sprawiedliwy przed występnym się chwiejący.”. Uzasadnienie: מעין נרפש ומקור משחת צדיק מט לפני־רשע ׃. Status: YELLOW.\n\n### YELLOW 27 — Nie jest dobrze jeść dużo miodu, a bad… (werset dwudziesty siódmy)\nPropozycja: „Nie jest dobrze jeść dużo miodu, a badanie ich chwały jest ciężarem.” (rekomenduję). Alternatywa: „Miodu wiele jeść niedobrze, a chwały ich dociekać jest zaszczytem.”. Uzasadnienie: אכל דבש הרבות לא־טוב וחקר כבדם כבוד ׃. Status: YELLOW.\n\n### YELLOW 28 — Miastem zburzonym, bez muru, jest czło… (werset dwudziesty ósmy)\nPropozycja: „Miastem zburzonym, bez muru, jest człowiek, który nie panuje nad swoim duchem.” (rekomenduję). Alternatywa: „Miastem rozwalonym bez muru jest człowiek nad duchem swoim niepanujący.”. Uzasadnienie: עיר פרוצה אין חומה איש אשר אין מעצר לרוחו ׃. Status: YELLOW.\n\n### YELLOW 29 — Ketiw/qere מדונים / מִדְיָנִים (werset dwudziesty czwarty)\nPropozycja: Przekład za qere מִדְיָנִים: „kłótliwą żoną” (za qere, „żona kłótni”) (rekomenduję). Alternatywa: za ketiw מדונים: „żoną sporów” (inna forma liczby mnogiej tego samego pola znaczeniowego). Uzasadnienie: zapis ketiw מדונים i qere מִדְיָנִים w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset dwudziesty czwarty ketiw מדונים / qere מִ֝דְיָנִ֗ים; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.25",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział uczy pokory przed królem, powściągliwości w sporze, słowa wypowiedzianego w swoim czasie i umiaru nawet w dobrym miodzie. Najmocniej świeci nakarmienie głodnego nienawidzącego i odpłata, która należy do PANA.\n\nPytania: Czy nie wychodzę zbyt szybko do sporu? Czy moje słowo pada w swoim właściwym czasie? Czy umiem nakarmić tego, który mnie nienawidzi?\n\nGest na dziś: wypowiedz dziś jedno dobre słowo we właściwym czasie i nie odkrywaj cudzej tajemnicy; jeśli możesz, okaż dobro komuś, kto cię nie lubi.\n\nModlitwa: PANIE, naucz mnie pokory, umiaru i miękkiego języka; spraw, by mój duch miał mur panowania, a moje serce nie było zmąconym źródłem. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

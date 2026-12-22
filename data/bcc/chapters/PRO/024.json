@@ -1,0 +1,515 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 24",
+  "chapter": 24,
+  "chapterTitle": "Księga Przysłów — Rozdział 24",
+  "expectedVerseCount": 34,
+  "edition": "bcc-pl",
+  "revision": "0.49.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO21-PRO30"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/24/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Zazdrość złym i dom mądrości",
+      "startVerse": 1,
+      "endVerse": 9
+    },
+    {
+      "title": "Siła w ucisku, miód i upadek sprawiedliwego",
+      "startVerse": 10,
+      "endVerse": 16
+    },
+    {
+      "title": "Wróg, PAN i król",
+      "startVerse": 17,
+      "endVerse": 22
+    },
+    {
+      "title": "Sąd bez stronniczości i świadek",
+      "startVerse": 23,
+      "endVerse": 29
+    },
+    {
+      "title": "Pole leniwego",
+      "startVerse": 30,
+      "endVerse": 34
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.24.1",
+      "number": 1,
+      "text": "Nie zazdrość złym ludziom i nie pragnij być z nimi.",
+      "sourceRefs": [
+        "orig.PRO.24.1"
+      ]
+    },
+    {
+      "id": "PRO.24.2",
+      "number": 2,
+      "text": "Bo ich serce rozmyśla o przemocy, a ich wargi mówią o utrapieniu.",
+      "sourceRefs": [
+        "orig.PRO.24.2"
+      ]
+    },
+    {
+      "id": "PRO.24.3",
+      "number": 3,
+      "text": "Mądrością buduje się dom, a zrozumieniem się go umacnia.",
+      "sourceRefs": [
+        "orig.PRO.24.3"
+      ]
+    },
+    {
+      "id": "PRO.24.4",
+      "number": 4,
+      "text": "Poznaniem komory napełniają się wszelkim drogocennym i miłym majątkiem.",
+      "sourceRefs": [
+        "orig.PRO.24.4"
+      ]
+    },
+    {
+      "id": "PRO.24.5",
+      "number": 5,
+      "text": "Człowiek mądry jest w sile, a człowiek poznania umacnia moc.",
+      "sourceRefs": [
+        "orig.PRO.24.5"
+      ]
+    },
+    {
+      "id": "PRO.24.6",
+      "number": 6,
+      "text": "Bo roztropnym kierownictwem poprowadzisz swoją wojnę, a zwycięstwo jest przy wielu doradcach.",
+      "sourceRefs": [
+        "orig.PRO.24.6"
+      ]
+    },
+    {
+      "id": "PRO.24.7",
+      "number": 7,
+      "text": "Mądrość jest zbyt wysoka dla głupca; w bramie nie otworzy swoich ust.",
+      "sourceRefs": [
+        "orig.PRO.24.7"
+      ]
+    },
+    {
+      "id": "PRO.24.8",
+      "number": 8,
+      "text": "Kto zamyśla czynić zło, będzie nazywany panem intryg.",
+      "sourceRefs": [
+        "orig.PRO.24.8"
+      ]
+    },
+    {
+      "id": "PRO.24.9",
+      "number": 9,
+      "text": "Zamysł głupoty jest grzechem, a szyderca jest obrzydliwością dla ludzi.",
+      "sourceRefs": [
+        "orig.PRO.24.9"
+      ]
+    },
+    {
+      "id": "PRO.24.10",
+      "number": 10,
+      "text": "Jeśli opadniesz z sił w dniu ucisku, twoja siła będzie mała.",
+      "sourceRefs": [
+        "orig.PRO.24.10"
+      ]
+    },
+    {
+      "id": "PRO.24.11",
+      "number": 11,
+      "text": "Ratuj prowadzonych na śmierć, a chwiejących się ku zabiciu nie powstrzymuj się ratować.",
+      "sourceRefs": [
+        "orig.PRO.24.11"
+      ]
+    },
+    {
+      "id": "PRO.24.12",
+      "number": 12,
+      "text": "Jeśli powiesz: „Oto nie wiedzieliśmy o tym”, czy Ten, który waży serca, nie rozumie? Ten, który strzeże twojej duszy, wie i odpłaci człowiekowi według jego czynu.",
+      "sourceRefs": [
+        "orig.PRO.24.12"
+      ]
+    },
+    {
+      "id": "PRO.24.13",
+      "number": 13,
+      "text": "Jedz, synu mój, miód, bo jest dobry, a plaster miodu słodki dla twojego podniebienia.",
+      "sourceRefs": [
+        "orig.PRO.24.13"
+      ]
+    },
+    {
+      "id": "PRO.24.14",
+      "number": 14,
+      "text": "Tak poznaj mądrość dla swojej duszy: jeśli ją znajdziesz, jest przyszłość, a twoja nadzieja nie zostanie odcięta.",
+      "sourceRefs": [
+        "orig.PRO.24.14"
+      ]
+    },
+    {
+      "id": "PRO.24.15",
+      "number": 15,
+      "text": "Nie czyhaj, występny, na mieszkanie sprawiedliwego; nie niszcz jego miejsca odpoczynku.",
+      "sourceRefs": [
+        "orig.PRO.24.15"
+      ]
+    },
+    {
+      "id": "PRO.24.16",
+      "number": 16,
+      "text": "Bo sprawiedliwy upadnie siedem razy i wstanie, a występni potkną się w nieszczęściu.",
+      "sourceRefs": [
+        "orig.PRO.24.16"
+      ]
+    },
+    {
+      "id": "PRO.24.17",
+      "number": 17,
+      "text": "Gdy twój wróg upadnie, nie ciesz się, a gdy się potknie, niech twoje serce się nie raduje.",
+      "sourceRefs": [
+        "orig.PRO.24.17"
+      ]
+    },
+    {
+      "id": "PRO.24.18",
+      "number": 18,
+      "text": "Aby PAN nie zobaczył i nie było to złe w Jego oczach, i nie odwrócił od niego swojego gniewu.",
+      "sourceRefs": [
+        "orig.PRO.24.18"
+      ]
+    },
+    {
+      "id": "PRO.24.19",
+      "number": 19,
+      "text": "Nie zapalaj się gniewem z powodu złoczyńców i nie zazdrość występnym.",
+      "sourceRefs": [
+        "orig.PRO.24.19"
+      ]
+    },
+    {
+      "id": "PRO.24.20",
+      "number": 20,
+      "text": "Bo zły nie ma przyszłości; lampa występnych zgaśnie.",
+      "sourceRefs": [
+        "orig.PRO.24.20"
+      ]
+    },
+    {
+      "id": "PRO.24.21",
+      "number": 21,
+      "text": "Bój się PANA, synu mój, i króla; nie zadawaj się z buntownikami.",
+      "sourceRefs": [
+        "orig.PRO.24.21"
+      ]
+    },
+    {
+      "id": "PRO.24.22",
+      "number": 22,
+      "text": "Bo nagle powstanie ich klęska, a zgubę ich obu — kto zna?",
+      "sourceRefs": [
+        "orig.PRO.24.22"
+      ]
+    },
+    {
+      "id": "PRO.24.23",
+      "number": 23,
+      "text": "Także te są dla mądrych: stronniczość w sądzie nie jest dobra.",
+      "sourceRefs": [
+        "orig.PRO.24.23"
+      ]
+    },
+    {
+      "id": "PRO.24.24",
+      "number": 24,
+      "text": "Kto mówi występnemu: „Jesteś sprawiedliwy”, tego przeklną ludy, nim wzgardzą narody.",
+      "sourceRefs": [
+        "orig.PRO.24.24"
+      ]
+    },
+    {
+      "id": "PRO.24.25",
+      "number": 25,
+      "text": "Lecz tym, którzy upominają, będzie miło, a przyjdzie na nich błogosławieństwo dobra.",
+      "sourceRefs": [
+        "orig.PRO.24.25"
+      ]
+    },
+    {
+      "id": "PRO.24.26",
+      "number": 26,
+      "text": "Wargi całuje ten, kto odpowiada słowami prawymi.",
+      "sourceRefs": [
+        "orig.PRO.24.26"
+      ]
+    },
+    {
+      "id": "PRO.24.27",
+      "number": 27,
+      "text": "Przygotuj swoją pracę na zewnątrz i urządź ją dla siebie na polu; potem zbuduj swój dom.",
+      "sourceRefs": [
+        "orig.PRO.24.27"
+      ]
+    },
+    {
+      "id": "PRO.24.28",
+      "number": 28,
+      "text": "Nie bądź świadkiem przeciw swojemu bliźniemu bez powodu; czy chciałbyś zwodzić swoimi wargami?",
+      "sourceRefs": [
+        "orig.PRO.24.28"
+      ]
+    },
+    {
+      "id": "PRO.24.29",
+      "number": 29,
+      "text": "Nie mów: „Jak on uczynił mnie, tak ja uczynię jemu; odpłacę człowiekowi według jego czynu”.",
+      "sourceRefs": [
+        "orig.PRO.24.29"
+      ]
+    },
+    {
+      "id": "PRO.24.30",
+      "number": 30,
+      "text": "Przechodziłem obok pola człowieka leniwego i obok winnicy człowieka pozbawionego rozumu.",
+      "sourceRefs": [
+        "orig.PRO.24.30"
+      ]
+    },
+    {
+      "id": "PRO.24.31",
+      "number": 31,
+      "text": "A oto całe zarosło ostem, jego powierzchnia była pokryta pokrzywami, a jego kamienny mur był zburzony.",
+      "sourceRefs": [
+        "orig.PRO.24.31"
+      ]
+    },
+    {
+      "id": "PRO.24.32",
+      "number": 32,
+      "text": "Ja to zobaczyłem, zwróciłem na to serce; ujrzałem i przyjąłem karcenie.",
+      "sourceRefs": [
+        "orig.PRO.24.32"
+      ]
+    },
+    {
+      "id": "PRO.24.33",
+      "number": 33,
+      "text": "Trochę snu, trochę drzemki, trochę złożenia rąk, aby leżeć.",
+      "sourceRefs": [
+        "orig.PRO.24.33"
+      ]
+    },
+    {
+      "id": "PRO.24.34",
+      "number": 34,
+      "text": "A twoje ubóstwo przyjdzie jak włóczęga i twój niedostatek jak mąż zbrojny.",
+      "sourceRefs": [
+        "orig.PRO.24.34"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.24.1",
+      "verseNumber": 1,
+      "text": "אַל־תְּ֭קַנֵּא בְּאַנְשֵׁ֣י רָעָ֑ה וְאַל־תתאו [qere: תִּ֝תְאָ֗יו] לִהְי֥וֹת אִתָּֽם ׃ Lematy: אַל (408); תְּ֭קַנֵּא (7065); בְּאַנְשֵׁ֣י (b/376); רָעָ֑ה (7451 c); וְאַל (c/408); תתאו [qere: תִּ֝תְאָ֗יו] (183; qere 183); לִהְי֥וֹת (l/1961); אִתָּֽם (854)."
+    },
+    {
+      "id": "orig.PRO.24.2",
+      "verseNumber": 2,
+      "text": "כִּי־שֹׁ֭ד יֶהְגֶּ֣ה לִבָּ֑ם וְ֝עָמָ֗ל שִׂפְתֵיהֶ֥ם תְּדַבֵּֽרְנָה ׃ Lematy: כִּי (3588 a); שֹׁ֭ד (7701); יֶהְגֶּ֣ה (1897); לִבָּ֑ם (3820 a); וְ֝עָמָ֗ל (c/5999); שִׂפְתֵיהֶ֥ם (8193); תְּדַבֵּֽרְנָה (1696)."
+    },
+    {
+      "id": "orig.PRO.24.3",
+      "verseNumber": 3,
+      "text": "בְּ֭חָכְמָה יִבָּ֣נֶה בָּ֑יִת וּ֝בִתְבוּנָ֗ה יִתְכּוֹנָֽן ׃ Lematy: בְּ֭חָכְמָה (b/2451); יִבָּ֣נֶה (1129); בָּ֑יִת (1004 b); וּ֝בִתְבוּנָ֗ה (c/b/8394); יִתְכּוֹנָֽן (3559 a)."
+    },
+    {
+      "id": "orig.PRO.24.4",
+      "verseNumber": 4,
+      "text": "וּ֭בְדַעַת חֲדָרִ֣ים יִמָּלְא֑וּ כָּל־ה֖וֹן יָקָ֣ר וְנָעִֽים ׃ Lematy: וּ֭בְדַעַת (c/b/1847); חֲדָרִ֣ים (2315); יִמָּלְא֑וּ (4390); כָּל (3605); ה֖וֹן (1952); יָקָ֣ר (3368); וְנָעִֽים (c/5273 a)."
+    },
+    {
+      "id": "orig.PRO.24.5",
+      "verseNumber": 5,
+      "text": "גֶּֽבֶר־חָכָ֥ם בַּע֑וֹז וְאִֽישׁ־דַּ֝֗עַת מְאַמֶּץ־כֹּֽחַ ׃ Lematy: גֶּֽבֶר (1397); חָכָ֥ם (2450); בַּע֑וֹז (b/5797); וְאִֽישׁ (c/376); דַּ֝֗עַת (1847); מְאַמֶּץ (553); כֹּֽחַ (3581 b)."
+    },
+    {
+      "id": "orig.PRO.24.6",
+      "verseNumber": 6,
+      "text": "כִּ֣י בְ֭תַחְבֻּלוֹת תַּעֲשֶׂה־לְּךָ֣ מִלְחָמָ֑ה וּ֝תְשׁוּעָ֗ה בְּרֹ֣ב יוֹעֵֽץ ׃ Lematy: כִּ֣י (3588 a); בְ֭תַחְבֻּלוֹת (b/8458); תַּעֲשֶׂה (6213 a); לְּךָ֣ (l); מִלְחָמָ֑ה (4421); וּ֝תְשׁוּעָ֗ה (c/8668); בְּרֹ֣ב (b/7230); יוֹעֵֽץ (3289)."
+    },
+    {
+      "id": "orig.PRO.24.7",
+      "verseNumber": 7,
+      "text": "רָאמ֣וֹת לֶֽאֱוִ֣יל חָכְמ֑וֹת בַּ֝שַּׁ֗עַר לֹ֣א יִפְתַּח־פִּֽיהוּ ׃ Lematy: רָאמ֣וֹת (7311 a); לֶֽאֱוִ֣יל (l/191); חָכְמ֑וֹת (2454); בַּ֝שַּׁ֗עַר (b/8179); לֹ֣א (3808); יִפְתַּח (6605 a); פִּֽיהוּ (6310)."
+    },
+    {
+      "id": "orig.PRO.24.8",
+      "verseNumber": 8,
+      "text": "מְחַשֵּׁ֥ב לְהָרֵ֑עַ ל֝֗וֹ בַּֽעַל־מְזִמּ֥וֹת יִקְרָֽאוּ ׃ Lematy: מְחַשֵּׁ֥ב (2803); לְהָרֵ֑עַ (l/7489 a); ל֝֗וֹ (l); בַּֽעַל (1167); מְזִמּ֥וֹת (4209); יִקְרָֽאוּ (7121)."
+    },
+    {
+      "id": "orig.PRO.24.9",
+      "verseNumber": 9,
+      "text": "זִמַּ֣ת אִוֶּ֣לֶת חַטָּ֑את וְתוֹעֲבַ֖ת לְאָדָ֣ם לֵֽץ ׃ Lematy: זִמַּ֣ת (2154); אִוֶּ֣לֶת (200); חַטָּ֑את (2403 b); וְתוֹעֲבַ֖ת (c/8441); לְאָדָ֣ם (l/120); לֵֽץ (3887)."
+    },
+    {
+      "id": "orig.PRO.24.10",
+      "verseNumber": 10,
+      "text": "הִ֭תְרַפִּיתָ בְּי֥וֹם צָרָ֗ה צַ֣ר כֹּחֶֽכָה ׃ Lematy: הִ֭תְרַפִּיתָ (7503); בְּי֥וֹם (b/3117); צָרָ֗ה (6869 b); צַ֣ר (6862 a); כֹּחֶֽכָה (3581 b)."
+    },
+    {
+      "id": "orig.PRO.24.11",
+      "verseNumber": 11,
+      "text": "הַ֭צֵּל לְקֻחִ֣ים לַמָּ֑וֶת וּמָטִ֥ים לַ֝הֶ֗רֶג אִם־תַּחְשֽׂוֹךְ ׃ Lematy: הַ֭צֵּל (5337); לְקֻחִ֣ים (3947); לַמָּ֑וֶת (l/4194); וּמָטִ֥ים (c/4131); לַ֝הֶ֗רֶג (l/2027); אִם (518 a); תַּחְשֽׂוֹךְ (2820)."
+    },
+    {
+      "id": "orig.PRO.24.12",
+      "verseNumber": 12,
+      "text": "כִּֽי־תֹאמַ֗ר הֵן֮ לֹא־יָדַ֪עְנ֫וּ זֶ֥ה הֲֽלֹא־תֹ֘כֵ֤ן לִבּ֨וֹת ׀ הֽוּא־יָבִ֗ין וְנֹצֵ֣ר נַ֭פְשְׁךָ ה֣וּא יֵדָ֑ע וְהֵשִׁ֖יב לְאָדָ֣ם כְּפָעֳלֽוֹ ׃ Lematy: כִּֽי (3588 a); תֹאמַ֗ר (559); הֵן֮ (2005); לֹא (3808); יָדַ֪עְנ֫וּ (3045); זֶ֥ה (2088); הֲֽלֹא (i/3808); תֹ֘כֵ֤ן (8505); לִבּ֨וֹת (3826); הֽוּא (1931); יָבִ֗ין (995); וְנֹצֵ֣ר (c/5341); נַ֭פְשְׁךָ (5315); ה֣וּא (1931); יֵדָ֑ע (3045); וְהֵשִׁ֖יב (c/7725); לְאָדָ֣ם (l/120); כְּפָעֳלֽוֹ (k/6467)."
+    },
+    {
+      "id": "orig.PRO.24.13",
+      "verseNumber": 13,
+      "text": "אֱכָל־בְּנִ֣י דְבַ֣שׁ כִּי־ט֑וֹב וְנֹ֥פֶת מָ֝ת֗וֹק עַל־חִכֶּֽךָ ׃ Lematy: אֱכָל (398); בְּנִ֣י (1121 a); דְבַ֣שׁ (1706); כִּי (3588 a); ט֑וֹב (2896 a); וְנֹ֥פֶת (c/5317); מָ֝ת֗וֹק (4966); עַל (5921 a); חִכֶּֽךָ (2441)."
+    },
+    {
+      "id": "orig.PRO.24.14",
+      "verseNumber": 14,
+      "text": "כֵּ֤ן ׀ דְּעֶ֥ה חָכְמָ֗ה לְנַ֫פְשֶׁ֥ךָ אִם־מָ֭צָאתָ וְיֵ֣שׁ אַחֲרִ֑ית וְ֝תִקְוָתְךָ֗ לֹ֣א תִכָּרֵֽת ׃ פ Lematy: כֵּ֤ן (3651 c); דְּעֶ֥ה (3045); חָכְמָ֗ה (2451); לְנַ֫פְשֶׁ֥ךָ (l/5315); אִם (518 a); מָ֭צָאתָ (4672); וְיֵ֣שׁ (c/3426); אַחֲרִ֑ית (319); וְ֝תִקְוָתְךָ֗ (c/8615 b); לֹ֣א (3808); תִכָּרֵֽת (3772)."
+    },
+    {
+      "id": "orig.PRO.24.15",
+      "verseNumber": 15,
+      "text": "אַל־תֶּאֱרֹ֣ב רָ֭שָׁע לִנְוֵ֣ה צַדִּ֑יק אַֽל־תְּשַׁדֵּ֥ד רִבְצוֹ ׃ Lematy: אַל (408); תֶּאֱרֹ֣ב (693); רָ֭שָׁע (7563); לִנְוֵ֣ה (l/5116 a); צַדִּ֑יק (6662); אַֽל (408); תְּשַׁדֵּ֥ד (7703); רִבְצוֹ (7258)."
+    },
+    {
+      "id": "orig.PRO.24.16",
+      "verseNumber": 16,
+      "text": "כִּ֤י שֶׁ֨בַע ׀ יִפּ֣וֹל צַדִּ֣יק וָקָ֑ם וּ֝רְשָׁעִ֗ים יִכָּשְׁל֥וּ בְרָעָֽה ׃ Lematy: כִּ֤י (3588 a); שֶׁ֨בַע (7651); יִפּ֣וֹל (5307); צַדִּ֣יק (6662); וָקָ֑ם (c/6965 b); וּ֝רְשָׁעִ֗ים (c/7563); יִכָּשְׁל֥וּ (3782); בְרָעָֽה (b/7451 c)."
+    },
+    {
+      "id": "orig.PRO.24.17",
+      "verseNumber": 17,
+      "text": "בִּנְפֹ֣ל אויביך [qere: אֽ֭וֹיִבְךָ] אַל־תִּשְׂמָ֑ח וּ֝בִכָּשְׁל֗וֹ אַל־יָגֵ֥ל לִבֶּֽךָ ׃ Lematy: בִּנְפֹ֣ל (b/5307); אויביך [qere: אֽ֭וֹיִבְךָ] (341; qere 341); אַל (408); תִּשְׂמָ֑ח (8055); וּ֝בִכָּשְׁל֗וֹ (c/b/3782); אַל (408); יָגֵ֥ל (1523); לִבֶּֽךָ (3820 a)."
+    },
+    {
+      "id": "orig.PRO.24.18",
+      "verseNumber": 18,
+      "text": "פֶּן־יִרְאֶ֣ה יְ֭הוָה וְרַ֣ע בְּעֵינָ֑יו וְהֵשִׁ֖יב מֵעָלָ֣יו אַפּֽוֹ ׃ Lematy: פֶּן (6435); יִרְאֶ֣ה (7200); יְ֭הוָה (3068); וְרַ֣ע (c/7489 a); בְּעֵינָ֑יו (b/5869 a); וְהֵשִׁ֖יב (c/7725); מֵעָלָ֣יו (m/5921 a); אַפּֽוֹ (639)."
+    },
+    {
+      "id": "orig.PRO.24.19",
+      "verseNumber": 19,
+      "text": "אַל־תִּתְחַ֥ר בַּמְּרֵעִ֑ים אַל־תְּ֝קַנֵּ֗א בָּרְשָׁעִֽים ׃ Lematy: אַל (408); תִּתְחַ֥ר (2734); בַּמְּרֵעִ֑ים (b/7489 a); אַל (408); תְּ֝קַנֵּ֗א (7065); בָּרְשָׁעִֽים (b/7563)."
+    },
+    {
+      "id": "orig.PRO.24.20",
+      "verseNumber": 20,
+      "text": "כִּ֤י ׀ לֹֽא־תִהְיֶ֣ה אַחֲרִ֣ית לָרָ֑ע נֵ֖ר רְשָׁעִ֣ים יִדְעָֽךְ ׃ Lematy: כִּ֤י (3588 a); לֹֽא (3808); תִהְיֶ֣ה (1961); אַחֲרִ֣ית (319); לָרָ֑ע (l/7451 a); נֵ֖ר (5216 a); רְשָׁעִ֣ים (7563); יִדְעָֽךְ (1846)."
+    },
+    {
+      "id": "orig.PRO.24.21",
+      "verseNumber": 21,
+      "text": "יְרָֽא־אֶת־יְהוָ֣ה בְּנִ֣י וָמֶ֑לֶךְ עִם־שׁ֝וֹנִ֗ים אַל־תִּתְעָרָֽב ׃ Lematy: יְרָֽא (3372); אֶת (853); יְהוָ֣ה (3068); בְּנִ֣י (1121 a); וָמֶ֑לֶךְ (c/4428); עִם (5973 a); שׁ֝וֹנִ֗ים (8138 a); אַל (408); תִּתְעָרָֽב (6148)."
+    },
+    {
+      "id": "orig.PRO.24.22",
+      "verseNumber": 22,
+      "text": "כִּֽי־פִ֭תְאֹם יָק֣וּם אֵידָ֑ם וּפִ֥יד שְׁ֝נֵיהֶ֗ם מִ֣י יוֹדֵֽעַ ׃ ס Lematy: כִּֽי (3588 a); פִ֭תְאֹם (6597); יָק֣וּם (6965 b); אֵידָ֑ם (343); וּפִ֥יד (c/6365); שְׁ֝נֵיהֶ֗ם (8147); מִ֣י (4310); יוֹדֵֽעַ (3045)."
+    },
+    {
+      "id": "orig.PRO.24.23",
+      "verseNumber": 23,
+      "text": "גַּם־אֵ֥לֶּה לַֽחֲכָמִ֑ים הַֽכֵּר־פָּנִ֖ים בְּמִשְׁפָּ֣ט בַּל־טֽוֹב ׃ Lematy: גַּם (1571); אֵ֥לֶּה (428); לַֽחֲכָמִ֑ים (l/2450); הַֽכֵּר (5234 a); פָּנִ֖ים (6440); בְּמִשְׁפָּ֣ט (b/4941); בַּל (1077); טֽוֹב (2896 a)."
+    },
+    {
+      "id": "orig.PRO.24.24",
+      "verseNumber": 24,
+      "text": "אֹ֤מֵ֨ר ׀ לְרָשָׁע֮ צַדִּ֪יק אָ֥תָּה יִקְּבֻ֥הוּ עַמִּ֑ים יִזְעָמ֥וּהוּ לְאֻמִּֽים ׃ Lematy: אֹ֤מֵ֨ר (559); לְרָשָׁע֮ (l/7563); צַדִּ֪יק (6662); אָ֥תָּה (859 a); יִקְּבֻ֥הוּ (5344 a); עַמִּ֑ים (5971 a); יִזְעָמ֥וּהוּ (2194); לְאֻמִּֽים (3816)."
+    },
+    {
+      "id": "orig.PRO.24.25",
+      "verseNumber": 25,
+      "text": "וְלַמּוֹכִיחִ֥ים יִנְעָ֑ם וַֽ֝עֲלֵיהֶ֗ם תָּב֥וֹא בִרְכַּת־טֽוֹב ׃ Lematy: וְלַמּוֹכִיחִ֥ים (c/l/3198); יִנְעָ֑ם (5276); וַֽ֝עֲלֵיהֶ֗ם (c/5921 a); תָּב֥וֹא (935); בִרְכַּת (1293); טֽוֹב (2896 b)."
+    },
+    {
+      "id": "orig.PRO.24.26",
+      "verseNumber": 26,
+      "text": "שְׂפָתַ֥יִם יִשָּׁ֑ק מֵ֝שִׁ֗יב דְּבָרִ֥ים נְכֹחִֽים ׃ Lematy: שְׂפָתַ֥יִם (8193); יִשָּׁ֑ק (5401 a); מֵ֝שִׁ֗יב (7725); דְּבָרִ֥ים (1697); נְכֹחִֽים (5228)."
+    },
+    {
+      "id": "orig.PRO.24.27",
+      "verseNumber": 27,
+      "text": "הָ֘כֵ֤ן בַּח֨וּץ ׀ מְלַאכְתֶּ֗ךָ וְעַתְּדָ֣הּ בַּשָּׂדֶ֣ה לָ֑ךְ אַ֝חַ֗ר וּבָנִ֥יתָ בֵיתֶֽךָ ׃ פ Lematy: הָ֘כֵ֤ן (3559 a); בַּח֨וּץ (b/2351); מְלַאכְתֶּ֗ךָ (4399); וְעַתְּדָ֣הּ (c/6257); בַּשָּׂדֶ֣ה (b/7704 b); לָ֑ךְ (l); אַ֝חַ֗ר (310 a); וּבָנִ֥יתָ (c/1129); בֵיתֶֽךָ (1004 b)."
+    },
+    {
+      "id": "orig.PRO.24.28",
+      "verseNumber": 28,
+      "text": "אַל־תְּהִ֣י עֵד־חִנָּ֣ם בְּרֵעֶ֑ךָ וַ֝הֲפִתִּ֗יתָ בִּשְׂפָתֶֽיךָ ׃ Lematy: אַל (408); תְּהִ֣י (1961); עֵד (5707); חִנָּ֣ם (2600); בְּרֵעֶ֑ךָ (b/7453); וַ֝הֲפִתִּ֗יתָ (c/i/6601 a); בִּשְׂפָתֶֽיךָ (b/8193)."
+    },
+    {
+      "id": "orig.PRO.24.29",
+      "verseNumber": 29,
+      "text": "אַל־תֹּאמַ֗ר כַּאֲשֶׁ֣ר עָֽשָׂה־לִ֭י כֵּ֤ן אֶֽעֱשֶׂה־לּ֑וֹ אָשִׁ֖יב לָאִ֣ישׁ כְּפָעֳלֽוֹ ׃ Lematy: אַל (408); תֹּאמַ֗ר (559); כַּאֲשֶׁ֣ר (k/834 d); עָֽשָׂה (6213 a); לִ֭י (l); כֵּ֤ן (3651 c); אֶֽעֱשֶׂה (6213 a); לּ֑וֹ (l); אָשִׁ֖יב (7725); לָאִ֣ישׁ (l/376); כְּפָעֳלֽוֹ (k/6467)."
+    },
+    {
+      "id": "orig.PRO.24.30",
+      "verseNumber": 30,
+      "text": "עַל־שְׂדֵ֣ה אִישׁ־עָצֵ֣ל עָבַ֑רְתִּי וְעַל־כֶּ֝֗רֶם אָדָ֥ם חֲסַר־לֵֽב ׃ Lematy: עַל (5921 a); שְׂדֵ֣ה (7704 b); אִישׁ (376); עָצֵ֣ל (6102); עָבַ֑רְתִּי (5674 a); וְעַל (c/5921 a); כֶּ֝֗רֶם (3754); אָדָ֥ם (120); חֲסַר (2638); לֵֽב (3820 a)."
+    },
+    {
+      "id": "orig.PRO.24.31",
+      "verseNumber": 31,
+      "text": "וְהִנֵּ֨ה עָ֘לָ֤ה כֻלּ֨וֹ ׀ קִמְּשֹׂנִ֗ים כָּסּ֣וּ פָנָ֣יו חֲרֻלִּ֑ים וְגֶ֖דֶר אֲבָנָ֣יו נֶהֱרָֽסָה ׃ Lematy: וְהִנֵּ֨ה (c/2009); עָ֘לָ֤ה (5927); כֻלּ֨וֹ (3605); קִמְּשֹׂנִ֗ים (7063); כָּסּ֣וּ (3680); פָנָ֣יו (6440); חֲרֻלִּ֑ים (2738); וְגֶ֖דֶר (c/1444); אֲבָנָ֣יו (68); נֶהֱרָֽסָה (2040)."
+    },
+    {
+      "id": "orig.PRO.24.32",
+      "verseNumber": 32,
+      "text": "וָֽאֶחֱזֶ֣ה אָ֭נֹכִֽי אָשִׁ֣ית לִבִּ֑י רָ֝אִ֗יתִי לָקַ֥חְתִּי מוּסָֽר ׃ Lematy: וָֽאֶחֱזֶ֣ה (c/2372); אָ֭נֹכִֽי (595); אָשִׁ֣ית (7896); לִבִּ֑י (3820 a); רָ֝אִ֗יתִי (7200); לָקַ֥חְתִּי (3947); מוּסָֽר (4148)."
+    },
+    {
+      "id": "orig.PRO.24.33",
+      "verseNumber": 33,
+      "text": "מְעַ֣ט שֵׁ֭נוֹת מְעַ֣ט תְּנוּמ֑וֹת מְעַ֓ט ׀ חִבֻּ֖ק יָדַ֣יִם לִשְׁכָּֽב ׃ Lematy: מְעַ֣ט (4592); שֵׁ֭נוֹת (8142); מְעַ֣ט (4592); תְּנוּמ֑וֹת (8572); מְעַ֓ט (4592); חִבֻּ֖ק (2264); יָדַ֣יִם (3027); לִשְׁכָּֽב (l/7901)."
+    },
+    {
+      "id": "orig.PRO.24.34",
+      "verseNumber": 34,
+      "text": "וּבָֽא־מִתְהַלֵּ֥ךְ רֵישֶׁ֑ךָ וּ֝מַחְסֹרֶ֗יךָ כְּאִ֣ישׁ מָגֵֽן ׃ פ Lematy: וּבָֽא (c/935); מִתְהַלֵּ֥ךְ (1980); רֵישֶׁ֑ךָ (7389 a); וּ֝מַחְסֹרֶ֗יךָ (c/4270); כְּאִ֣ישׁ (k/376); מָגֵֽן (4043)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.24",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: niezazdroszczenie złym → przemoc w sercu i utrapienie na wargach → dom mądrości → komory poznania → siła mądrego → wojna i wielu doradców → mądrość wysoka dla głupca → pan intryg → głupota grzechem, szyderca obrzydliwością → siła w dniu ucisku → ratowanie prowadzonych na śmierć → ważący serca → miód i plaster → mądrość, przyszłość i nadzieja → mieszkanie sprawiedliwego → siedem upadków i wstawanie → upadek wroga bez radości → PAN odwracający gniew → niezapalanie się gniewem → lampa występnych gasnąca → bojaźń PANA i króla → nagła klęska → stronniczość w sądzie → „jesteś sprawiedliwy” do występnego → błogosławieństwo upominających → wargi i słowa prawe → praca przed domem → świadek bez powodu → nieodpłacanie według czynu → pole leniwego → oset, pokrzywy i mur → przyjęcie karcenia → trochę snu → ubóstwo jak włóczęga.\n- אל־תקנא באנשי רעה ואל־תתאו [qere: תתאיו] להיות אתם ׃ (werset pierwszy) oddano „Nie zazdrość złym ludziom i nie pragnij być z nimi.” — karta decyzji.\n- כי־שד יהגה לבם ועמל שפתיהם תדברנה ׃ (werset drugi) oddano „Bo ich serce rozmyśla o przemocy, a ich wargi mówią o utrapieniu.” — karta decyzji.\n- בחכמה יבנה בית ובתבונה יתכונן ׃ (werset trzeci) oddano „Mądrością buduje się dom, a zrozumieniem się go umacnia.” — karta decyzji.\n- ובדעת חדרים ימלאו כל־הון יקר ונעים ׃ (werset czwarty) oddano „Poznaniem komory napełniają się wszelkim drogocennym i miłym majątkiem.” — karta decyzji.\n- גבר־חכם בעוז ואיש־דעת מאמץ־כח ׃ (werset piąty) oddano „Człowiek mądry jest w sile, a człowiek poznania umacnia moc.” — karta decyzji.\n- כי בתחבלות תעשה־לך מלחמה ותשועה ברב יועץ ׃ (werset szósty) oddano „Bo roztropnym kierownictwem poprowadzisz swoją wojnę, a zwycięstwo jest przy wielu doradcach.” — karta decyzji.\n- ראמות לאויל חכמות בשער לא יפתח־פיהו ׃ (werset siódmy) oddano „Mądrość jest zbyt wysoka dla głupca; w bramie nie otworzy swoich ust.” — karta decyzji.\n- מחשב להרע לו בעל־מזמות יקראו ׃ (werset ósmy) oddano „Kto zamyśla czynić zło, będzie nazywany panem intryg.” — karta decyzji.\n- זמת אולת חטאת ותועבת לאדם לץ ׃ (werset dziewiąty) oddano „Zamysł głupoty jest grzechem, a szyderca jest obrzydliwością dla ludzi.” — karta decyzji.\n- התרפית ביום צרה צר כחכה ׃ (werset dziesiąty) oddano „Jeśli opadniesz z sił w dniu ucisku, twoja siła będzie mała.” — karta decyzji.\n- הצל לקחים למות ומטים להרג אם־תחשוך ׃ (werset jedenasty) oddano „Ratuj prowadzonych na śmierć, a chwiejących się ku zabiciu nie powstrzymuj się ratować.” — karta decyzji.\n- כי־תאמר הן לא־ידענו זה הלא־תכן לבות ׀ הוא־יבין ונצר נפשך הוא ידע והשיב לאדם כפעלו ׃ (werset dwunasty) oddano „Jeśli powiesz: „Oto nie wiedzieliśmy o tym”, czy Ten, który waży serca, nie rozumie? Ten, który strzeże twojej duszy, wie i odpłaci człowiekowi według jego czynu.” — karta decyzji.\n- אכל־בני דבש כי־טוב ונפת מתוק על־חכך ׃ (werset trzynasty) oddano „Jedz, synu mój, miód, bo jest dobry, a plaster miodu słodki dla twojego podniebienia.” — karta decyzji.\n- כן ׀ דעה חכמה לנפשך אם־מצאת ויש אחרית ותקותך לא תכרת ׃ פ (werset czternasty) oddano „Tak poznaj mądrość dla swojej duszy: jeśli ją znajdziesz, jest przyszłość, a twoja nadzieja nie zostanie odcięta.” — karta decyzji.\n- אל־תארב רשע לנוה צדיק אל־תשדד רבצו ׃ (werset piętnasty) oddano „Nie czyhaj, występny, na mieszkanie sprawiedliwego; nie niszcz jego miejsca odpoczynku.” — karta decyzji.\n- כי שבע ׀ יפול צדיק וקם ורשעים יכשלו ברעה ׃ (werset szesnasty) oddano „Bo sprawiedliwy upadnie siedem razy i wstanie, a występni potkną się w nieszczęściu.” — karta decyzji.\n- בנפל אויביך [qere: אויבך] אל־תשמח ובכשלו אל־יגל לבך ׃ (werset siedemnasty) oddano „Gdy twój wróg upadnie, nie ciesz się, a gdy się potknie, niech twoje serce się nie raduje.” — karta decyzji.\n- פן־יראה יהוה ורע בעיניו והשיב מעליו אפו ׃ (werset osiemnasty) oddano „Aby PAN nie zobaczył i nie było to złe w Jego oczach, i nie odwrócił od niego swojego gniewu.” — karta decyzji.\n- אל־תתחר במרעים אל־תקנא ברשעים ׃ (werset dziewiętnasty) oddano „Nie zapalaj się gniewem z powodu złoczyńców i nie zazdrość występnym.” — karta decyzji.\n- כי ׀ לא־תהיה אחרית לרע נר רשעים ידעך ׃ (werset dwudziesty) oddano „Bo zły nie ma przyszłości; lampa występnych zgaśnie.” — karta decyzji.\n- ירא־את־יהוה בני ומלך עם־שונים אל־תתערב ׃ (werset dwudziesty pierwszy) oddano „Bój się PANA, synu mój, i króla; nie zadawaj się z buntownikami.” — karta decyzji.\n- כי־פתאם יקום אידם ופיד שניהם מי יודע ׃ ס (werset dwudziesty drugi) oddano „Bo nagle powstanie ich klęska, a zgubę ich obu — kto zna?” — karta decyzji.\n- גם־אלה לחכמים הכר־פנים במשפט בל־טוב ׃ (werset dwudziesty trzeci) oddano „Także te są dla mądrych: stronniczość w sądzie nie jest dobra.” — karta decyzji.\n- אמר ׀ לרשע צדיק אתה יקבהו עמים יזעמוהו לאמים ׃ (werset dwudziesty czwarty) oddano „Kto mówi występnemu: „Jesteś sprawiedliwy”, tego przeklną ludy, nim wzgardzą narody.” — karta decyzji.\n- ולמוכיחים ינעם ועליהם תבוא ברכת־טוב ׃ (werset dwudziesty piąty) oddano „Lecz tym, którzy upominają, będzie miło, a przyjdzie na nich błogosławieństwo dobra.” — karta decyzji.\n- שפתים ישק משיב דברים נכחים ׃ (werset dwudziesty szósty) oddano „Wargi całuje ten, kto odpowiada słowami prawymi.” — karta decyzji.\n- הכן בחוץ ׀ מלאכתך ועתדה בשדה לך אחר ובנית ביתך ׃ פ (werset dwudziesty siódmy) oddano „Przygotuj swoją pracę na zewnątrz i urządź ją dla siebie na polu; potem zbuduj swój dom.” — karta decyzji.\n- אל־תהי עד־חנם ברעך והפתית בשפתיך ׃ (werset dwudziesty ósmy) oddano „Nie bądź świadkiem przeciw swojemu bliźniemu bez powodu; czy chciałbyś zwodzić swoimi wargami?” — karta decyzji.\n- אל־תאמר כאשר עשה־לי כן אעשה־לו אשיב לאיש כפעלו ׃ (werset dwudziesty dziewiąty) oddano „Nie mów: „Jak on uczynił mnie, tak ja uczynię jemu; odpłacę człowiekowi według jego czynu”.” — karta decyzji.\n- על־שדה איש־עצל עברתי ועל־כרם אדם חסר־לב ׃ (werset trzydziesty) oddano „Przechodziłem obok pola człowieka leniwego i obok winnicy człowieka pozbawionego rozumu.” — karta decyzji.\n- והנה עלה כלו ׀ קמשנים כסו פניו חרלים וגדר אבניו נהרסה ׃ (werset trzydziesty pierwszy) oddano „A oto całe zarosło ostem, jego powierzchnia była pokryta pokrzywami, a jego kamienny mur był zburzony.” — karta decyzji.\n- ואחזה אנכי אשית לבי ראיתי לקחתי מוסר ׃ (werset trzydziesty drugi) oddano „Ja to zobaczyłem, zwróciłem na to serce; ujrzałem i przyjąłem karcenie.” — karta decyzji.\n- מעט שנות מעט תנומות מעט ׀ חבק ידים לשכב ׃ (werset trzydziesty trzeci) oddano „Trochę snu, trochę drzemki, trochę złożenia rąk, aby leżeć.” — karta decyzji.\n- ובא־מתהלך רישך ומחסריך כאיש מגן ׃ פ (werset trzydziesty czwarty) oddano „A twoje ubóstwo przyjdzie jak włóczęga i twój niedostatek jak mąż zbrojny.” — karta decyzji.\n- חֶסֶד: w tym rozdziale nie występuje (lemat Strong 2617); brak osobnej karty, zasada „życzliwość” bez zastosowania w tym rozdziale.\n- אַשְׁרֵי: w tym rozdziale nie występuje (lemat Strong 835); brak osobnej karty, zasada „Szczęśliwy/Szczęśliwi” bez zastosowania w tym rozdziale.\n- Ketiw/qere תתאו / תתאיו (werset pierwszy): Przekład za qere: „nie pragnij” (za qere תִּ֝תְאָ֗יו); alternatywa: za ketiw: „nie pożądaj” — osobna karta YELLOW.\n- Ketiw/qere אויביך / אויבך (werset siedemnasty): Przekład za qere: „twój wróg (liczba pojedyncza)” (za qere אֽ֭וֹיִבְךָ); alternatywa: za ketiw: „twoi wrogowie” (liczba mnoga) — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Nie zazdrość złym ludziom i nie pragni… (werset pierwszy)\nPropozycja: „Nie zazdrość złym ludziom i nie pragnij być z nimi.” (rekomenduję). Alternatywa: „Nie zazdrość ludziom złym ani nie pożądaj, by z nimi być.”. Uzasadnienie: אל־תקנא באנשי רעה ואל־תתאו [qere: תתאיו] להיות אתם ׃. Status: YELLOW.\n\n### YELLOW 2 — Bo ich serce rozmyśla o przemocy, a ic… (werset drugi)\nPropozycja: „Bo ich serce rozmyśla o przemocy, a ich wargi mówią o utrapieniu.” (rekomenduję). Alternatywa: „Gdyż serce ich o gwałcie rozmyśla, a wargi ich o utrapieniu mówią.”. Uzasadnienie: כי־שד יהגה לבם ועמל שפתיהם תדברנה ׃. Status: YELLOW.\n\n### YELLOW 3 — Mądrością buduje się dom, a zrozumieni… (werset trzeci)\nPropozycja: „Mądrością buduje się dom, a zrozumieniem się go umacnia.” (rekomenduję). Alternatywa: „Mądrością dom się buduje, a zrozumieniem się umacnia.”. Uzasadnienie: בחכמה יבנה בית ובתבונה יתכונן ׃. Status: YELLOW.\n\n### YELLOW 4 — Poznaniem komory napełniają się wszelk… (werset czwarty)\nPropozycja: „Poznaniem komory napełniają się wszelkim drogocennym i miłym majątkiem.” (rekomenduję). Alternatywa: „Przez poznanie komory napełniają się wszelkim majątkiem drogocennym i miłym.”. Uzasadnienie: ובדעת חדרים ימלאו כל־הון יקר ונעים ׃. Status: YELLOW.\n\n### YELLOW 5 — Człowiek mądry jest w sile, a człowiek… (werset piąty)\nPropozycja: „Człowiek mądry jest w sile, a człowiek poznania umacnia moc.” (rekomenduję). Alternatywa: „Mądry człowiek jest mocny, a mąż poznania siłę umacnia.”. Uzasadnienie: גבר־חכם בעוז ואיש־דעת מאמץ־כח ׃. Status: YELLOW.\n\n### YELLOW 6 — Bo roztropnym kierownictwem poprowadzi… (werset szósty)\nPropozycja: „Bo roztropnym kierownictwem poprowadzisz swoją wojnę, a zwycięstwo jest przy wielu doradcach.” (rekomenduję). Alternatywa: „Gdyż roztropnym przewodnictwem wojnę swoją poprowadzisz, a wybawienie jest przy mnóstwie doradców.”. Uzasadnienie: כי בתחבלות תעשה־לך מלחמה ותשועה ברב יועץ ׃. Status: YELLOW.\n\n### YELLOW 7 — Mądrość jest zbyt wysoka dla głupca; w… (werset siódmy)\nPropozycja: „Mądrość jest zbyt wysoka dla głupca; w bramie nie otworzy swoich ust.” (rekomenduję). Alternatywa: „Zbyt wysoka jest mądrość dla głupca; w bramie ust swoich nie otworzy.”. Uzasadnienie: ראמות לאויל חכמות בשער לא יפתח־פיהו ׃. Status: YELLOW.\n\n### YELLOW 8 — Kto zamyśla czynić zło, będzie nazywan… (werset ósmy)\nPropozycja: „Kto zamyśla czynić zło, będzie nazywany panem intryg.” (rekomenduję). Alternatywa: „Kto zło czynić zamyśla, panem zamysłów będzie nazwany.”. Uzasadnienie: מחשב להרע לו בעל־מזמות יקראו ׃. Status: YELLOW.\n\n### YELLOW 9 — Zamysł głupoty jest grzechem, a szyder… (werset dziewiąty)\nPropozycja: „Zamysł głupoty jest grzechem, a szyderca jest obrzydliwością dla ludzi.” (rekomenduję). Alternatywa: „Zamysł głupstwa jest grzechem, a szyderca obrzydliwością ludziom.”. Uzasadnienie: זמת אולת חטאת ותועבת לאדם לץ ׃. Status: YELLOW.\n\n### YELLOW 10 — Jeśli opadniesz z sił w dniu ucisku, t… (werset dziesiąty)\nPropozycja: „Jeśli opadniesz z sił w dniu ucisku, twoja siła będzie mała.” (rekomenduję). Alternatywa: „Jeśli w dniu ucisku osłabniesz, mała będzie siła twoja.”. Uzasadnienie: התרפית ביום צרה צר כחכה ׃. Status: YELLOW.\n\n### YELLOW 11 — Ratuj prowadzonych na śmierć, a chwiej… (werset jedenasty)\nPropozycja: „Ratuj prowadzonych na śmierć, a chwiejących się ku zabiciu nie powstrzymuj się ratować.” (rekomenduję). Alternatywa: „Wybawiaj wziętych na śmierć, a chwiejących się ku zgładzeniu nie zostawiaj.”. Uzasadnienie: הצל לקחים למות ומטים להרג אם־תחשוך ׃. Status: YELLOW.\n\n### YELLOW 12 — Jeśli powiesz: „Oto nie wiedzieliśmy o… (werset dwunasty)\nPropozycja: „Jeśli powiesz: „Oto nie wiedzieliśmy o tym”, czy Ten, który waży serca, nie rozumie? Ten, który strzeże twojej duszy, wie i odpłaci człowiekowi według jego czynu.” (rekomenduję). Alternatywa: „Jeśli rzeczesz: „Oto nie wiedzieliśmy tego”, czyż Ten, który serca waży, nie rozumie, a Stróż duszy twojej nie wie? On odda człowiekowi według czynu jego.”. Uzasadnienie: כי־תאמר הן לא־ידענו זה הלא־תכן לבות ׀ הוא־יבין ונצר נפשך הוא ידע והשיב לאדם כפעלו ׃. Status: YELLOW.\n\n### YELLOW 13 — Jedz, synu mój, miód, bo jest dobry, a… (werset trzynasty)\nPropozycja: „Jedz, synu mój, miód, bo jest dobry, a plaster miodu słodki dla twojego podniebienia.” (rekomenduję). Alternatywa: „Jedz miód, synu mój, bo dobry jest, a plaster miodu słodki podniebieniu twemu.”. Uzasadnienie: אכל־בני דבש כי־טוב ונפת מתוק על־חכך ׃. Status: YELLOW.\n\n### YELLOW 14 — Tak poznaj mądrość dla swojej duszy: j… (werset czternasty)\nPropozycja: „Tak poznaj mądrość dla swojej duszy: jeśli ją znajdziesz, jest przyszłość, a twoja nadzieja nie zostanie odcięta.” (rekomenduję). Alternatywa: „Tak poznaj mądrość duszy swojej: jeśli ją znajdziesz, jest przyszłość, a nadzieja twoja odcięta nie będzie.”. Uzasadnienie: כן ׀ דעה חכמה לנפשך אם־מצאת ויש אחרית ותקותך לא תכרת ׃ פ. Status: YELLOW.\n\n### YELLOW 15 — Nie czyhaj, występny, na mieszkanie sp… (werset piętnasty)\nPropozycja: „Nie czyhaj, występny, na mieszkanie sprawiedliwego; nie niszcz jego miejsca odpoczynku.” (rekomenduję). Alternatywa: „Nie czyhaj, występny, na mieszkanie sprawiedliwego ani miejsca spoczynku jego nie niszcz.”. Uzasadnienie: אל־תארב רשע לנוה צדיק אל־תשדד רבצו ׃. Status: YELLOW.\n\n### YELLOW 16 — Bo sprawiedliwy upadnie siedem razy i … (werset szesnasty)\nPropozycja: „Bo sprawiedliwy upadnie siedem razy i wstanie, a występni potkną się w nieszczęściu.” (rekomenduję). Alternatywa: „Gdyż siedem razy upadnie sprawiedliwy i wstanie, a występni w nieszczęściu się potkną.”. Uzasadnienie: כי שבע ׀ יפול צדיק וקם ורשעים יכשלו ברעה ׃. Status: YELLOW.\n\n### YELLOW 17 — Gdy twój wróg upadnie, nie ciesz się, … (werset siedemnasty)\nPropozycja: „Gdy twój wróg upadnie, nie ciesz się, a gdy się potknie, niech twoje serce się nie raduje.” (rekomenduję). Alternatywa: „Gdy upadnie wróg twój, nie ciesz się, a gdy się potknie, niech się serce twoje nie raduje.”. Uzasadnienie: בנפל אויביך [qere: אויבך] אל־תשמח ובכשלו אל־יגל לבך ׃. Status: YELLOW.\n\n### YELLOW 18 — Aby PAN nie zobaczył i nie było to złe… (werset osiemnasty)\nPropozycja: „Aby PAN nie zobaczył i nie było to złe w Jego oczach, i nie odwrócił od niego swojego gniewu.” (rekomenduję). Alternatywa: „By PAN nie widział i złe to nie było w oczach Jego, i nie odwrócił gniewu swego od niego.”. Uzasadnienie: פן־יראה יהוה ורע בעיניו והשיב מעליו אפו ׃. Status: YELLOW.\n\n### YELLOW 19 — Nie zapalaj się gniewem z powodu złocz… (werset dziewiętnasty)\nPropozycja: „Nie zapalaj się gniewem z powodu złoczyńców i nie zazdrość występnym.” (rekomenduję). Alternatywa: „Nie gniewaj się na złoczyńców ani występnym nie zazdrość.”. Uzasadnienie: אל־תתחר במרעים אל־תקנא ברשעים ׃. Status: YELLOW.\n\n### YELLOW 20 — Bo zły nie ma przyszłości; lampa wystę… (werset dwudziesty)\nPropozycja: „Bo zły nie ma przyszłości; lampa występnych zgaśnie.” (rekomenduję). Alternatywa: „Gdyż zły przyszłości nie ma, a świeca występnych zgaśnie.”. Uzasadnienie: כי ׀ לא־תהיה אחרית לרע נר רשעים ידעך ׃. Status: YELLOW.\n\n### YELLOW 21 — Bój się PANA, synu mój, i króla; nie z… (werset dwudziesty pierwszy)\nPropozycja: „Bój się PANA, synu mój, i króla; nie zadawaj się z buntownikami.” (rekomenduję). Alternatywa: „Bój się PANA, synu mój, i króla; z buntownikami się nie zadawaj.”. Uzasadnienie: ירא־את־יהוה בני ומלך עם־שונים אל־תתערב ׃. Status: YELLOW.\n\n### YELLOW 22 — Bo nagle powstanie ich klęska, a zgubę… (werset dwudziesty drugi)\nPropozycja: „Bo nagle powstanie ich klęska, a zgubę ich obu — kto zna?” (rekomenduję). Alternatywa: „Gdyż nagle powstanie klęska ich, a zgubę obydwu któż zna?”. Uzasadnienie: כי־פתאם יקום אידם ופיד שניהם מי יודע ׃ ס. Status: YELLOW.\n\n### YELLOW 23 — Także te są dla mądrych: stronniczość … (werset dwudziesty trzeci)\nPropozycja: „Także te są dla mądrych: stronniczość w sądzie nie jest dobra.” (rekomenduję). Alternatywa: „I te są dla mądrych: wzgląd na osobę w sądzie niedobry jest.”. Uzasadnienie: גם־אלה לחכמים הכר־פנים במשפט בל־טוב ׃. Status: YELLOW.\n\n### YELLOW 24 — Kto mówi występnemu: „Jesteś sprawiedl… (werset dwudziesty czwarty)\nPropozycja: „Kto mówi występnemu: „Jesteś sprawiedliwy”, tego przeklną ludy, nim wzgardzą narody.” (rekomenduję). Alternatywa: „Kto występnemu rzecze: „Sprawiedliwy jesteś”, tego ludy przeklną, a narody nim wzgardzą.”. Uzasadnienie: אמר ׀ לרשע צדיק אתה יקבהו עמים יזעמוהו לאמים ׃. Status: YELLOW.\n\n### YELLOW 25 — Lecz tym, którzy upominają, będzie mił… (werset dwudziesty piąty)\nPropozycja: „Lecz tym, którzy upominają, będzie miło, a przyjdzie na nich błogosławieństwo dobra.” (rekomenduję). Alternatywa: „Lecz upominającym miło będzie, a błogosławieństwo dobra na nich przyjdzie.”. Uzasadnienie: ולמוכיחים ינעם ועליהם תבוא ברכת־טוב ׃. Status: YELLOW.\n\n### YELLOW 26 — Wargi całuje ten, kto odpowiada słowam… (werset dwudziesty szósty)\nPropozycja: „Wargi całuje ten, kto odpowiada słowami prawymi.” (rekomenduję). Alternatywa: „Wargi całuje, kto słowami prawymi odpowiada.”. Uzasadnienie: שפתים ישק משיב דברים נכחים ׃. Status: YELLOW.\n\n### YELLOW 27 — Przygotuj swoją pracę na zewnątrz i ur… (werset dwudziesty siódmy)\nPropozycja: „Przygotuj swoją pracę na zewnątrz i urządź ją dla siebie na polu; potem zbuduj swój dom.” (rekomenduję). Alternatywa: „Przygotuj na zewnątrz pracę swoją i urządź ją sobie na polu, potem dom swój zbuduj.”. Uzasadnienie: הכן בחוץ ׀ מלאכתך ועתדה בשדה לך אחר ובנית ביתך ׃ פ. Status: YELLOW.\n\n### YELLOW 28 — Nie bądź świadkiem przeciw swojemu bli… (werset dwudziesty ósmy)\nPropozycja: „Nie bądź świadkiem przeciw swojemu bliźniemu bez powodu; czy chciałbyś zwodzić swoimi wargami?” (rekomenduję). Alternatywa: „Nie bądź bez przyczyny świadkiem przeciw bliźniemu swemu; czyż wargami swymi zwodzić będziesz?”. Uzasadnienie: אל־תהי עד־חנם ברעך והפתית בשפתיך ׃. Status: YELLOW.\n\n### YELLOW 29 — Nie mów: „Jak on uczynił mnie, tak ja … (werset dwudziesty dziewiąty)\nPropozycja: „Nie mów: „Jak on uczynił mnie, tak ja uczynię jemu; odpłacę człowiekowi według jego czynu”.” (rekomenduję). Alternatywa: „Nie mów: „Jak mi uczynił, tak mu uczynię; oddam człowiekowi według czynu jego”.”. Uzasadnienie: אל־תאמר כאשר עשה־לי כן אעשה־לו אשיב לאיש כפעלו ׃. Status: YELLOW.\n\n### YELLOW 30 — Przechodziłem obok pola człowieka leni… (werset trzydziesty)\nPropozycja: „Przechodziłem obok pola człowieka leniwego i obok winnicy człowieka pozbawionego rozumu.” (rekomenduję). Alternatywa: „Mijałem pole człowieka leniwego i winnicę człowieka bez rozumu.”. Uzasadnienie: על־שדה איש־עצל עברתי ועל־כרם אדם חסר־לב ׃. Status: YELLOW.\n\n### YELLOW 31 — A oto całe zarosło ostem, jego powierz… (werset trzydziesty pierwszy)\nPropozycja: „A oto całe zarosło ostem, jego powierzchnia była pokryta pokrzywami, a jego kamienny mur był zburzony.” (rekomenduję). Alternatywa: „A oto wszystko ostem zarosło, powierzchnia jego pokrzywami pokryta, a mur kamienny jego zburzony.”. Uzasadnienie: והנה עלה כלו ׀ קמשנים כסו פניו חרלים וגדר אבניו נהרסה ׃. Status: YELLOW.\n\n### YELLOW 32 — Ja to zobaczyłem, zwróciłem na to serc… (werset trzydziesty drugi)\nPropozycja: „Ja to zobaczyłem, zwróciłem na to serce; ujrzałem i przyjąłem karcenie.” (rekomenduję). Alternatywa: „Ja ujrzałem, serce na to zwróciłem; zobaczyłem i karcenie przyjąłem.”. Uzasadnienie: ואחזה אנכי אשית לבי ראיתי לקחתי מוסר ׃. Status: YELLOW.\n\n### YELLOW 33 — Trochę snu, trochę drzemki, trochę zło… (werset trzydziesty trzeci)\nPropozycja: „Trochę snu, trochę drzemki, trochę złożenia rąk, aby leżeć.” (rekomenduję). Alternatywa: „Mało snu, mało drzemania, mało złożenia rąk do leżenia.”. Uzasadnienie: מעט שנות מעט תנומות מעט ׀ חבק ידים לשכב ׃. Status: YELLOW.\n\n### YELLOW 34 — A twoje ubóstwo przyjdzie jak włóczęga… (werset trzydziesty czwarty)\nPropozycja: „A twoje ubóstwo przyjdzie jak włóczęga i twój niedostatek jak mąż zbrojny.” (rekomenduję). Alternatywa: „A przyjdzie ubóstwo twoje jak włóczęga, a niedostatek twój jak mąż zbrojny.”. Uzasadnienie: ובא־מתהלך רישך ומחסריך כאיש מגן ׃ פ. Status: YELLOW.\n\n### YELLOW 35 — Ketiw/qere תתאו / תתאיו (werset pierwszy)\nPropozycja: Przekład za qere תִּ֝תְאָ֗יו: „nie pragnij” (rekomenduję). Alternatywa: za ketiw: „nie pożądaj”. Uzasadnienie: zapis ketiw תתאו i qere תִּ֝תְאָ֗יו w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 36 — Ketiw/qere אויביך / אויבך (werset siedemnasty)\nPropozycja: Przekład za qere אֽ֭וֹיִבְךָ: „twój wróg (liczba pojedyncza)” (rekomenduję). Alternatywa: za ketiw: „twoi wrogowie” (liczba mnoga). Uzasadnienie: zapis ketiw אויביך i qere אֽ֭וֹיִבְךָ w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset pierwszy ketiw תתאו / qere תִּ֝תְאָ֗יו, werset siedemnasty ketiw אויביך / qere אֽ֭וֹיִבְךָ; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.24",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział buduje dom mądrością, każe ratować prowadzonych na śmierć i nie cieszyć się z upadku wroga, a kończy polem leniwego zarosłym ostem. Sprawiedliwy upada siedem razy i wstaje, bo jego przyszłość nie zależy od jednego upadku.\n\nPytania: Czy nie zazdroszczę złym ludziom? Czy ratuję, zamiast mówić, że nie wiedziałem? Czy moja praca na polu jest przygotowana przed budową domu?\n\nGest na dziś: przygotuj dziś jedną zaległą pracę na zewnątrz, zanim zaczniesz budować coś większego; i nie ciesz się z cudzego potknięcia.\n\nModlitwa: PANIE, Ty ważysz serca i strzeżesz mojej duszy; daj mi mądrość, odwagę ratowania i siłę wstawania po upadku. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
