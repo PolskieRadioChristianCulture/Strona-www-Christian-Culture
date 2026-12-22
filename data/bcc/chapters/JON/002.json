@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JON",
+  "slug": "jonasza",
+  "bookName": "Księga Jonasza",
+  "shortRef": "Jon 2",
+  "chapter": 2,
+  "chapterTitle": "Księga Jonasza — Rozdział 2",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.75.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JON2-MIC7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jonasza/2/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Wielka ryba; trzy dni i trzy noce",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Modlitwa Jonasza z wnętrzności ryby",
+      "startVerse": 2,
+      "endVerse": 3
+    },
+    {
+      "title": "Głębina, wody i zasuwy ziemi",
+      "startVerse": 4,
+      "endVerse": 7
+    },
+    {
+      "title": "Wspomnienie PANA; dziękczynienie i ślub",
+      "startVerse": 8,
+      "endVerse": 10
+    },
+    {
+      "title": "Wyplucie na suchy ląd",
+      "startVerse": 11,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "JON.2.1",
+      "number": 1,
+      "text": "I wyznaczył PAN wielką rybę, aby połknęła Jonasza; i był Jonasz we wnętrznościach ryby trzy dni i trzy noce.",
+      "sourceRefs": [
+        "orig.JON.2.1"
+      ]
+    },
+    {
+      "id": "JON.2.2",
+      "number": 2,
+      "text": "I modlił się Jonasz do PANA, swojego Boga, z wnętrzności ryby.",
+      "sourceRefs": [
+        "orig.JON.2.2"
+      ]
+    },
+    {
+      "id": "JON.2.3",
+      "number": 3,
+      "text": "I powiedział: Wołałem w moim ucisku do PANA i odpowiedział mi; z łona Szeolu wołałem o pomoc, usłyszałeś mój głos.",
+      "sourceRefs": [
+        "orig.JON.2.3"
+      ]
+    },
+    {
+      "id": "JON.2.4",
+      "number": 4,
+      "text": "I rzuciłeś mnie w głębinę, w serce mórz, i rzeka mnie otoczyła; wszystkie Twoje bałwany i Twoje fale przeszły nade mną.",
+      "sourceRefs": [
+        "orig.JON.2.4"
+      ]
+    },
+    {
+      "id": "JON.2.5",
+      "number": 5,
+      "text": "A ja powiedziałem: Zostałem wypędzony sprzed Twoich oczu; jednak znowu spojrzę na Twoją świętą świątynię.",
+      "sourceRefs": [
+        "orig.JON.2.5"
+      ]
+    },
+    {
+      "id": "JON.2.6",
+      "number": 6,
+      "text": "Ogarnęły mnie wody aż po duszę, otchłań mnie otoczyła, wodorosty owinęły się wokół mojej głowy.",
+      "sourceRefs": [
+        "orig.JON.2.6"
+      ]
+    },
+    {
+      "id": "JON.2.7",
+      "number": 7,
+      "text": "Zszedłem do podstaw gór; ziemia zamknęła za mną swoje zasuwy na wieki, lecz wyprowadziłeś z dołu moje życie, PANIE, mój Boże.",
+      "sourceRefs": [
+        "orig.JON.2.7"
+      ]
+    },
+    {
+      "id": "JON.2.8",
+      "number": 8,
+      "text": "Gdy moja dusza omdlewała we mnie, wspomniałem PANA i moja modlitwa przyszła do Ciebie, do Twojej świętej świątyni.",
+      "sourceRefs": [
+        "orig.JON.2.8"
+      ]
+    },
+    {
+      "id": "JON.2.9",
+      "number": 9,
+      "text": "Ci, którzy strzegą marnych nicości, porzucają swoją wierną miłość.",
+      "sourceRefs": [
+        "orig.JON.2.9"
+      ]
+    },
+    {
+      "id": "JON.2.10",
+      "number": 10,
+      "text": "A ja z głosem dziękczynienia złożę Ci ofiarę; co ślubowałem, wypełnię. Zbawienie należy do PANA!",
+      "sourceRefs": [
+        "orig.JON.2.10"
+      ]
+    },
+    {
+      "id": "JON.2.11",
+      "number": 11,
+      "text": "I powiedział PAN do ryby i wypluła Jonasza na suchy ląd.",
+      "sourceRefs": [
+        "orig.JON.2.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JON.2.1",
+      "verseNumber": 1,
+      "text": "וַיְמַ֤ן יְהוָה֙ דָּ֣ג גָּד֔וֹל לִבְלֹ֖עַ אֶת־יוֹנָ֑ה וַיְהִ֤י יוֹנָה֙ בִּמְעֵ֣י הַדָּ֔ג שְׁלֹשָׁ֥ה יָמִ֖ים וּשְׁלֹשָׁ֥ה לֵילֽוֹת ׃ Lematy: וַיְמַ֤ן (c/4487; HC/Vpw3ms); יְהוָה֙ (3068; HNp); דָּ֣ג (1709; HNcmsa); גָּד֔וֹל (1419 a; HAamsa); לִבְלֹ֖עַ (l/1104; HR/Vqc); אֶת (853; HTo); יוֹנָ֑ה (3124; HNp); וַיְהִ֤י (c/1961; HC/Vqw3ms); יוֹנָה֙ (3124; HNp); בִּמְעֵ֣י (b/4578; HR/Ncmpc); הַדָּ֔ג (d/1709; HTd/Ncmsa); שְׁלֹשָׁ֥ה (7969; HAcmsa); יָמִ֖ים (3117; HNcmpa); וּשְׁלֹשָׁ֥ה (c/7969; HC/Acmsa); לֵילֽוֹת (3915; HNcmpa)."
+    },
+    {
+      "id": "orig.JON.2.2",
+      "verseNumber": 2,
+      "text": "וַיִּתְפַּלֵּ֣ל יוֹנָ֔ה אֶל־יְהוָ֖ה אֱלֹהָ֑יו מִמְּעֵ֖י הַדָּגָֽה ׃ Lematy: וַיִּתְפַּלֵּ֣ל (c/6419; HC/Vtw3ms); יוֹנָ֔ה (3124; HNp); אֶל (413; HR); יְהוָ֖ה (3068; HNp); אֱלֹהָ֑יו (430; HNcmpc/Sp3ms); מִמְּעֵ֖י (m/4578; HR/Ncmpc); הַדָּגָֽה (d/1710; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.JON.2.3",
+      "verseNumber": 3,
+      "text": "וַיֹּ֗אמֶר קָ֠רָאתִי מִצָּ֥רָה לִ֛י אֶל־יְהוָ֖ה וַֽיַּעֲנֵ֑נִי מִבֶּ֧טֶן שְׁא֛וֹל שִׁוַּ֖עְתִּי שָׁמַ֥עְתָּ קוֹלִֽי ׃ Lematy: וַיֹּ֗אמֶר (c/559; HC/Vqw3ms); קָ֠רָאתִי (7121; HVqp1cs); מִצָּ֥רָה (m/6869 b; HR/Ncfsa); לִ֛י (l; HR/Sp1cs); אֶל (413; HR); יְהוָ֖ה (3068; HNp); וַֽיַּעֲנֵ֑נִי (c/6030 b; HC/Vqw3ms/Sp1cs); מִבֶּ֧טֶן (m/990; HR/Ncfsc); שְׁא֛וֹל (7585; HNp); שִׁוַּ֖עְתִּי (7768; HVpp1cs); שָׁמַ֥עְתָּ (8085; HVqp2ms); קוֹלִֽי (6963 a; HNcmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.JON.2.4",
+      "verseNumber": 4,
+      "text": "וַתַּשְׁלִיכֵ֤נִי מְצוּלָה֙ בִּלְבַ֣ב יַמִּ֔ים וְנָהָ֖ר יְסֹבְבֵ֑נִי כָּל־מִשְׁבָּרֶ֥יךָ וְגַלֶּ֖יךָ עָלַ֥י עָבָֽרוּ ׃ Lematy: וַתַּשְׁלִיכֵ֤נִי (c/7993; HC/Vhw2ms/Sp1cs); מְצוּלָה֙ (4688; HNcfsa); בִּלְבַ֣ב (b/3824; HR/Ncmsc); יַמִּ֔ים (3220; HNcmpa); וְנָהָ֖ר (c/5104; HR/Ncmsa); יְסֹבְבֵ֑נִי (5437; HVmi3ms/Sp1cs); כָּל (3605; HNcmsc); מִשְׁבָּרֶ֥יךָ (4867; HNcmpc/Sp2ms); וְגַלֶּ֖יךָ (c/1530; HC/Ncmpc/Sp2ms); עָלַ֥י (5921 a; HR/Sp1cs); עָבָֽרוּ (5674 a; HVqp3cp)."
+    },
+    {
+      "id": "orig.JON.2.5",
+      "verseNumber": 5,
+      "text": "וַאֲנִ֣י אָמַ֔רְתִּי נִגְרַ֖שְׁתִּי מִנֶּ֣גֶד עֵינֶ֑יךָ אַ֚ךְ אוֹסִ֣יף לְהַבִּ֔יט אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ ׃ Lematy: וַאֲנִ֣י (c/589; HC/Pp1cs); אָמַ֔רְתִּי (559; HVqp1cs); נִגְרַ֖שְׁתִּי (1644; HVNp1cs); מִנֶּ֣גֶד (m/5048; HR/R); עֵינֶ֑יךָ (5869 a; HNcbdc/Sp2ms); אַ֚ךְ (389; HTa); אוֹסִ֣יף (3254; HVhi1cs); לְהַבִּ֔יט (l/5027; HR/Vhc); אֶל (413; HR); הֵיכַ֖ל (1964; HNcmsc); קָדְשֶֽׁךָ (6944; HNcmsc/Sp2ms)."
+    },
+    {
+      "id": "orig.JON.2.6",
+      "verseNumber": 6,
+      "text": "אֲפָפ֤וּנִי מַ֨יִם֙ עַד־נֶ֔פֶשׁ תְּה֖וֹם יְסֹבְבֵ֑נִי ס֖וּף חָב֥וּשׁ לְרֹאשִֽׁי ׃ Lematy: אֲפָפ֤וּנִי (661; HVqp3cp/Sp1cs); מַ֨יִם֙ (4325; HNcmpa); עַד (5704; HR); נֶ֔פֶשׁ (5315; HNcbsa); תְּה֖וֹם (8415; HNcbsa); יְסֹבְבֵ֑נִי (5437; HVmi3ms/Sp1cs); ס֖וּף (5488; HNcmsa); חָב֥וּשׁ (2280; HVqsmsa); לְרֹאשִֽׁי (l/7218 a; HR/Ncmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.JON.2.7",
+      "verseNumber": 7,
+      "text": "לְקִצְבֵ֤י הָרִים֙ יָרַ֔דְתִּי הָאָ֛רֶץ בְּרִחֶ֥יהָ בַעֲדִ֖י לְעוֹלָ֑ם וַתַּ֧עַל מִשַּׁ֛חַת חַיַּ֖י יְהוָ֥ה אֱלֹהָֽי ׃ Lematy: לְקִצְבֵ֤י (l/7095; HR/Ncmpc); הָרִים֙ (2022; HNcmpa); יָרַ֔דְתִּי (3381; HVqp1cs); הָאָ֛רֶץ (d/776; HTd/Ncbsa); בְּרִחֶ֥יהָ (1280; HNcmpc/Sp3fs); בַעֲדִ֖י (1157; HR/Sp1cs); לְעוֹלָ֑ם (l/5769; HR/Ncmsa); וַתַּ֧עַל (c/5927; HC/Vhw2ms); מִשַּׁ֛חַת (m/7845; HR/Ncfsa); חַיַּ֖י (2416 e; HNcmpc/Sp1cs); יְהוָ֥ה (3068; HNp); אֱלֹהָֽי (430; HNcmpc/Sp1cs)."
+    },
+    {
+      "id": "orig.JON.2.8",
+      "verseNumber": 8,
+      "text": "בְּהִתְעַטֵּ֤ף עָלַי֙ נַפְשִׁ֔י אֶת־יְהוָ֖ה זָכָ֑רְתִּי וַתָּב֤וֹא אֵלֶ֨יךָ֙ תְּפִלָּתִ֔י אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ ׃ Lematy: בְּהִתְעַטֵּ֤ף (b/5848 c; HR/Vtc); עָלַי֙ (5921 a; HR/Sp1cs); נַפְשִׁ֔י (5315; HNcbsc/Sp1cs); אֶת (853; HTo); יְהוָ֖ה (3068; HNp); זָכָ֑רְתִּי (2142; HVqp1cs); וַתָּב֤וֹא (c/935; HC/Vqw3fs); אֵלֶ֨יךָ֙ (413; HR/Sp2ms); תְּפִלָּתִ֔י (8605; HNcfsc/Sp1cs); אֶל (413; HR); הֵיכַ֖ל (1964; HNcmsc); קָדְשֶֽׁךָ (6944; HNcmsc/Sp2ms)."
+    },
+    {
+      "id": "orig.JON.2.9",
+      "verseNumber": 9,
+      "text": "מְשַׁמְּרִ֖ים הַבְלֵי־שָׁ֑וְא חַסְדָּ֖ם יַעֲזֹֽבוּ ׃ Lematy: מְשַׁמְּרִ֖ים (8104; HVprmpa); הַבְלֵי (1892; HNcmpc); שָׁ֑וְא (7723; HNcmsa); חַסְדָּ֖ם (2617 a; HNcmsc/Sp3mp); יַעֲזֹֽבוּ (5800 a; HVqi3mp)."
+    },
+    {
+      "id": "orig.JON.2.10",
+      "verseNumber": 10,
+      "text": "וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהוָֽה ׃ ס Lematy: וַאֲנִ֗י (c/589; HC/Pp1cs); בְּק֤וֹל (b/6963 a; HR/Ncmsc); תּוֹדָה֙ (8426; HNcfsa); אֶזְבְּחָה (2076; HVqh1cs); לָּ֔ךְ (l; HR/Sp2fs); אֲשֶׁ֥ר (834 a; HTr); נָדַ֖רְתִּי (5087; HVqp1cs); אֲשַׁלֵּ֑מָה (7999 a; HVph1cs); יְשׁוּעָ֖תָה (3444; HNcfsa/Sh); לַיהוָֽה (l/3068; HR/Np)."
+    },
+    {
+      "id": "orig.JON.2.11",
+      "verseNumber": 11,
+      "text": "וַיֹּ֥אמֶר יְהוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה ׃ פ Lematy: וַיֹּ֥אמֶר (c/559; HC/Vqw3ms); יְהוָ֖ה (3068; HNp); לַדָּ֑ג (l/1709; HRd/Ncmsa); וַיָּקֵ֥א (c/6958; HC/Vhw3ms); אֶת (853; HTo); יוֹנָ֖ה (3124; HNp); אֶל (413; HR); הַיַּבָּשָֽׁה (d/3004; HTd/Ncfsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JON.2",
+      "title": "Warstwa Głębia",
+      "text": "- וַיְמַ֤ן יְהוָה֙ דָּ֣ג גָּד֔וֹל לִבְלֹ֖עַ אֶת־יוֹנָ֑ה וַיְהִ֤י יוֹנָה֙ בִּמְעֵ֣י הַדָּ֔ג שְׁלֹשָׁ֥ה יָמִ֖ים וּשְׁלֹשָׁ֥ה לֵילֽוֹת ׃ (werset pierwszy) oddano „I wyznaczył PAN wielką rybę, aby połknęła Jonasza; i był Jonasz we wnętrznościach ryby trzy dni i trzy noce.” — karta decyzji YELLOW poniżej.\n- וַיִּתְפַּלֵּ֣ל יוֹנָ֔ה אֶל־יְהוָ֖ה אֱלֹהָ֑יו מִמְּעֵ֖י הַדָּגָֽה ׃ (werset drugi) oddano „I modlił się Jonasz do PANA, swojego Boga, z wnętrzności ryby.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֗אמֶר קָ֠רָאתִי מִצָּ֥רָה לִ֛י אֶל־יְהוָ֖ה וַֽיַּעֲנֵ֑נִי מִבֶּ֧טֶן שְׁא֛וֹל שִׁוַּ֖עְתִּי שָׁמַ֥עְתָּ קוֹלִֽי ׃ (werset trzeci) oddano „I powiedział: Wołałem w moim ucisku do PANA i odpowiedział mi; z łona Szeolu wołałem o pomoc, usłyszałeś mój głos.” — karta decyzji YELLOW poniżej.\n- וַתַּשְׁלִיכֵ֤נִי מְצוּלָה֙ בִּלְבַ֣ב יַמִּ֔ים וְנָהָ֖ר יְסֹבְבֵ֑נִי כָּל־מִשְׁבָּרֶ֥יךָ וְגַלֶּ֖יךָ עָלַ֥י עָבָֽרוּ ׃ (werset czwarty) oddano „I rzuciłeś mnie w głębinę, w serce mórz, i rzeka mnie otoczyła; wszystkie Twoje bałwany i Twoje fale przeszły nade mną.” — karta decyzji YELLOW poniżej.\n- וַאֲנִ֣י אָמַ֔רְתִּי נִגְרַ֖שְׁתִּי מִנֶּ֣גֶד עֵינֶ֑יךָ אַ֚ךְ אוֹסִ֣יף לְהַבִּ֔יט אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ ׃ (werset piąty) oddano „A ja powiedziałem: Zostałem wypędzony sprzed Twoich oczu; jednak znowu spojrzę na Twoją świętą świątynię.” — karta decyzji YELLOW poniżej.\n- אֲפָפ֤וּנִי מַ֨יִם֙ עַד־נֶ֔פֶשׁ תְּה֖וֹם יְסֹבְבֵ֑נִי ס֖וּף חָב֥וּשׁ לְרֹאשִֽׁי ׃ (werset szósty) oddano „Ogarnęły mnie wody aż po duszę, otchłań mnie otoczyła, wodorosty owinęły się wokół mojej głowy.” — karta decyzji YELLOW poniżej.\n- לְקִצְבֵ֤י הָרִים֙ יָרַ֔דְתִּי הָאָ֛רֶץ בְּרִחֶ֥יהָ בַעֲדִ֖י לְעוֹלָ֑ם וַתַּ֧עַל מִשַּׁ֛חַת חַיַּ֖י יְהוָ֥ה אֱלֹהָֽי ׃ (werset siódmy) oddano „Zszedłem do podstaw gór; ziemia zamknęła za mną swoje zasuwy na wieki, lecz wyprowadziłeś z dołu moje życie, PANIE, mój Boże.” — karta decyzji YELLOW poniżej.\n- בְּהִתְעַטֵּ֤ף עָלַי֙ נַפְשִׁ֔י אֶת־יְהוָ֖ה זָכָ֑רְתִּי וַתָּב֤וֹא אֵלֶ֨יךָ֙ תְּפִלָּתִ֔י אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ ׃ (werset ósmy) oddano „Gdy moja dusza omdlewała we mnie, wspomniałem PANA i moja modlitwa przyszła do Ciebie, do Twojej świętej świątyni.” — karta decyzji YELLOW poniżej.\n- מְשַׁמְּרִ֖ים הַבְלֵי־שָׁ֑וְא חַסְדָּ֖ם יַעֲזֹֽבוּ ׃ (werset dziewiąty) oddano „Ci, którzy strzegą marnych nicości, porzucają swoją wierną miłość.” — karta decyzji YELLOW poniżej.\n- וַאֲנִ֗י בְּק֤וֹל תּוֹדָה֙ אֶזְבְּחָה־לָּ֔ךְ אֲשֶׁ֥ר נָדַ֖רְתִּי אֲשַׁלֵּ֑מָה יְשׁוּעָ֖תָה לַיהוָֽה ׃ ס (werset dziesiąty) oddano „A ja z głosem dziękczynienia złożę Ci ofiarę; co ślubowałem, wypełnię. Zbawienie należy do PANA!” — karta decyzji YELLOW poniżej.\n- וַיֹּ֥אמֶר יְהוָ֖ה לַדָּ֑ג וַיָּקֵ֥א אֶת־יוֹנָ֖ה אֶל־הַיַּבָּשָֽׁה ׃ פ (werset jedenasty) oddano „I powiedział PAN do ryby i wypluła Jonasza na suchy ląd.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 7 razy, a forma יְהוִה (lemat Strong 3069) nie występuje — oddano je jako PAN. חֶסֶד występuje 1 raz (lemat Strong 2617, werset dziewiąty) — osobna karta YELLOW. אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — PAN wyznaczył wielką rybę; trzy dni i trzy noce (werset pierwszy)\nPropozycja: „I wyznaczył PAN wielką rybę, aby połknęła Jonasza; i był Jonasz we wnętrznościach ryby trzy dni i trzy noce.” (rekomenduję). Alternatywa: „I PAN przygotował wielką rybę, aby połknęła Jonasza; i Jonasz był we wnętrznościach ryby trzy dni i trzy noce.”. Uzasadnienie: וַיְמַן יְהוָה דָּג גָּדוֹל לִבְלוֹעַ אֶת־יוֹנָה jako „i wyznaczył PAN wielką rybę, aby połknęła Jonasza”, imię JHWH (Strong 3068) jako PAN — מָנָה w formie piel znaczy wyznaczyć, przygotować, do decyzji Prezesa; וַיְהִי יוֹנָה בִּמְעֵי הַדָּג jako „i był Jonasz we wnętrznościach ryby”; שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת jako „trzy dni i trzy noce”, liczby zapisane słownie. Numeracja hebrajska: werset ten otwiera rozdział drugi. Status: YELLOW.\n\n### YELLOW 2 — modlitwa Jonasza z wnętrzności ryby (werset drugi)\nPropozycja: „I modlił się Jonasz do PANA, swojego Boga, z wnętrzności ryby.” (rekomenduję). Alternatywa: „Wtedy Jonasz modlił się do PANA, swojego Boga, z wnętrza ryby.”. Uzasadnienie: וַיִּתְפַּלֵּל יוֹנָה אֶל־יְהוָה אֱלֹהָיו jako „i modlił się Jonasz do PANA, swojego Boga”, imię JHWH jako PAN; מִמְּעֵי הַדָּגָה jako „z wnętrzności ryby” — tu ryba ma formę żeńską הַדָּגָה, w wersecie pierwszym męską הַדָּג, Przekład czyta tekst pliku bez zmian i nie ujednolica rodzaju. Status: YELLOW.\n\n### YELLOW 3 — wołałem w moim ucisku; z łona Szeolu (werset trzeci)\nPropozycja: „I powiedział: Wołałem w moim ucisku do PANA i odpowiedział mi; z łona Szeolu wołałem o pomoc, usłyszałeś mój głos.” (rekomenduję). Alternatywa: „I rzekł: W moim ucisku wołałem do PANA i odpowiedział mi; z głębi Szeolu wołałem o pomoc i usłyszałeś mój głos.”. Uzasadnienie: וַיֹּאמֶר קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי jako „i powiedział: wołałem w moim ucisku do PANA i odpowiedział mi”, imię JHWH jako PAN — dosłownie „z ucisku, który był mój”; מִבֶּטֶן שְׁאוֹל שִׁוַּעְתִּי jako „z łona Szeolu wołałem o pomoc”, nazwa Szeol w polskiej transliteracji, bez dopisywania wyjaśnienia doktrynalnego; שָׁמַעְתָּ קוֹלִי jako „usłyszałeś mój głos”. Status: YELLOW.\n\n### YELLOW 4 — rzucony w głębinę; rzeka; bałwany i fale (werset czwarty)\nPropozycja: „I rzuciłeś mnie w głębinę, w serce mórz, i rzeka mnie otoczyła; wszystkie Twoje bałwany i Twoje fale przeszły nade mną.” (rekomenduję). Alternatywa: „Rzuciłeś mnie w głębinę, w serce mórz, i nurt mnie otoczył; wszystkie Twoje bałwany i fale przeszły nade mną.”. Uzasadnienie: וַתַּשְׁלִיכֵנִי מְצוּלָה בִּלְבַב יַמִּים jako „i rzuciłeś mnie w głębinę, w serce mórz” — podmiotem jest PAN z wersetu poprzedniego, Przekład nie dopisuje podmiotu; וְנָהָר יְסֹבְבֵנִי jako „i rzeka mnie otoczyła”, do decyzji Prezesa, czy „rzeka”, czy „nurt”; כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ jako „wszystkie Twoje bałwany i Twoje fale przeszły nade mną”. Status: YELLOW.\n\n### YELLOW 5 — wypędzony sprzed Twoich oczu; jednak znowu spojrzę (werset piąty)\nPropozycja: „A ja powiedziałem: Zostałem wypędzony sprzed Twoich oczu; jednak znowu spojrzę na Twoją świętą świątynię.” (rekomenduję). Alternatywa: „A ja rzekłem: Zostałem odrzucony sprzed Twoich oczu; lecz jeszcze spojrzę na Twoją świętą świątynię.”. Uzasadnienie: וַאֲנִי אָמַרְתִּי נִגְרַשְׁתִּי מִנֶּגֶד עֵינֶיךָ jako „a ja powiedziałem: zostałem wypędzony sprzed Twoich oczu”; אַךְ אוֹסִיף לְהַבִּיט אֶל־הֵיכַל קָדְשֶׁךָ jako „jednak znowu spojrzę na Twoją świętą świątynię” — dosłownie „dodam patrzeć”, oddano „znowu spojrzę”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 6 — wody aż po duszę; otchłań; wodorosty (werset szósty)\nPropozycja: „Ogarnęły mnie wody aż po duszę, otchłań mnie otoczyła, wodorosty owinęły się wokół mojej głowy.” (rekomenduję). Alternatywa: „Wody ogarnęły mnie aż po gardło, otchłań mnie otoczyła, a wodorosty owinęły się wokół mojej głowy.”. Uzasadnienie: אֲפָפוּנִי מַיִם עַד־נֶפֶשׁ jako „ogarnęły mnie wody aż po duszę” — נֶפֶשׁ to dusza, życie, także gardło, do decyzji Prezesa; תְּהוֹם יְסֹבְבֵנִי jako „otchłań mnie otoczyła”; סוּף חָבוּשׁ לְרֹאשִׁי jako „wodorosty owinęły się wokół mojej głowy” — dosłownie „wodorosty związane przy mojej głowie”, סוּף to trzcina wodna, wodorosty. Status: YELLOW.\n\n### YELLOW 7 — podstawy gór; zasuwy ziemi; wyprowadzone życie (werset siódmy)\nPropozycja: „Zszedłem do podstaw gór; ziemia zamknęła za mną swoje zasuwy na wieki, lecz wyprowadziłeś z dołu moje życie, PANIE, mój Boże.” (rekomenduję). Alternatywa: „Zszedłem do korzeni gór; ziemia i jej zasuwy były za mną na wieki, lecz Ty wyprowadziłeś moje życie z zagłady, PANIE, mój Boże.”. Uzasadnienie: לְקִצְבֵי הָרִים יָרַדְתִּי jako „zszedłem do podstaw gór” — קְצָבִים to krańce, podstawy; הָאָרֶץ בְּרִחֶיהָ בַעֲדִי לְעוֹלָם jako „ziemia zamknęła za mną swoje zasuwy na wieki” — dosłownie „ziemia, jej zasuwy za mną na wieki”, czasownik „zamknęła” dodano dla sensu, do decyzji Prezesa; וַתַּעַל מִשַּׁחַת חַיַּי יְהוָה אֱלֹהָי jako „lecz wyprowadziłeś z dołu moje życie, PANIE, mój Boże”, imię JHWH jako PAN w wołaczu, שַׁחַת to dół, zagłada. Status: YELLOW.\n\n### YELLOW 8 — dusza omdlewała; wspomniałem PANA; modlitwa przyszła (werset ósmy)\nPropozycja: „Gdy moja dusza omdlewała we mnie, wspomniałem PANA i moja modlitwa przyszła do Ciebie, do Twojej świętej świątyni.” (rekomenduję). Alternatywa: „Gdy moja dusza we mnie omdlewała, wspomniałem PANA, a moja modlitwa doszła do Ciebie, do Twojej świętej świątyni.”. Uzasadnienie: בְּהִתְעַטֵּף עָלַי נַפְשִׁי jako „gdy moja dusza omdlewała we mnie” — dosłownie „gdy omdlewała nade mną moja dusza”; אֶת־יְהוָה זָכַרְתִּי jako „wspomniałem PANA”, imię JHWH jako PAN; וַתָּבוֹא אֵלֶיךָ תְּפִלָּתִי אֶל־הֵיכַל קָדְשֶׁךָ jako „i moja modlitwa przyszła do Ciebie, do Twojej świętej świątyni”. Status: YELLOW.\n\n### YELLOW 9 — strzegący marnych nicości porzucają swoją wierną miłość (werset dziewiąty)\nPropozycja: „Ci, którzy strzegą marnych nicości, porzucają swoją wierną miłość.” (rekomenduję). Alternatywa: „Ci, którzy czczą marne bożki, porzucają swoją łaskę.”. Uzasadnienie: מְשַׁמְּרִים הַבְלֵי־שָׁוְא jako „ci, którzy strzegą marnych nicości” — הֶבֶל to tchnienie, marność, שָׁוְא to pustka, fałsz, Przekład nie dopisuje słowa „bożki”, którego nie ma w tekście; חַסְדָּם יַעֲזֹבוּ jako „porzucają swoją wierną miłość” — osobna karta YELLOW dla חֶסֶד poniżej. Status: YELLOW.\n\n### YELLOW 9B — חֶסֶד w wersecie dziewiątym — „swoją wierną miłość”\nPropozycja: „Ci, którzy strzegą marnych nicości, porzucają swoją wierną miłość.” (rekomenduję). Alternatywa: „Ci, którzy strzegą marnych nicości, porzucają łaskę, która była dla nich.”. Uzasadnienie: חַסְדָּם (lemat Strong 2617 a, z zaimkiem trzeciej osoby liczby mnogiej) jako „swoją wierną miłość”: חֶסֶד to wierna, przymierzowa miłość i łaska; zaimek „ich” może oznaczać wierną miłość, którą oni sami okazywali, albo łaskę okazaną im — gramatyka pliku nie rozstrzyga kierunku, dlatego karta osobna do decyzji Prezesa. Propozycja trzyma dosłowne „swoją”, alternatywa oddaje kierunek od Boga ku nim. Status: YELLOW.\n\n### YELLOW 10 — głos dziękczynienia; ślub wypełnię; zbawienie należy do PANA (werset dziesiąty)\nPropozycja: „A ja z głosem dziękczynienia złożę Ci ofiarę; co ślubowałem, wypełnię. Zbawienie należy do PANA!” (rekomenduję). Alternatywa: „A ja złożę Ci ofiarę z głosem dziękczynienia; co ślubowałem, spełnię. Zbawienie jest u PANA!”. Uzasadnienie: וַאֲנִי בְּקוֹל תּוֹדָה אֶזְבְּחָה־לָּךְ jako „a ja z głosem dziękczynienia złożę Ci ofiarę” — zaimek לָּךְ ma formę żeńską, Przekład czyta tekst pliku bez zmian; אֲשֶׁר נָדַרְתִּי אֲשַׁלֵּמָה jako „co ślubowałem, wypełnię”; יְשׁוּעָתָה לַיהוָה jako „zbawienie należy do PANA”, imię JHWH jako PAN — dosłownie „zbawienie do PANA”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 11 — PAN powiedział do ryby; wyplucie na suchy ląd (werset jedenasty)\nPropozycja: „I powiedział PAN do ryby i wypluła Jonasza na suchy ląd.” (rekomenduję). Alternatywa: „I PAN rozkazał rybie, a ta wypluła Jonasza na suchy ląd.”. Uzasadnienie: וַיֹּאמֶר יְהוָה לַדָּג jako „i powiedział PAN do ryby”, imię JHWH jako PAN — Przekład nie zamienia „powiedział” na „rozkazał”, choć treść rozkazu wynika z dalszego ciągu; וַיָּקֵא אֶת־יוֹנָה אֶל־הַיַּבָּשָׁה jako „i wypluła Jonasza na suchy ląd”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JON.2",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od wielkiej ryby, którą PAN wyznaczył, aby połknęła Jonasza, i od trzech dni i trzech nocy we wnętrznościach ryby. Potem modlitwa z głębi: wołanie w ucisku, wody aż po duszę, zasuwy ziemi — i życie wyprowadzone z dołu. Na końcu głos dziękczynienia, ślub do wypełnienia i wyznanie, że zbawienie należy do PANA, a ryba wypluwa Jonasza na suchy ląd.\n\nPytania: Czy w głębi wołam do PANA, czy tylko czekam, aż minie? Czy pamiętam śluby złożone w ucisku?\n\nGest na dziś: podziękuj dziś Bogu głosem za jedno wyprowadzenie z głębi i wypełnij jeden zaległy ślub.\n\nModlitwa: PANIE, mój Boże, gdy moja dusza omdlewa we mnie, niech moja modlitwa przyjdzie do Ciebie. Zbawienie należy do Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

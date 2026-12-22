@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MIC",
+  "slug": "micheasza",
+  "bookName": "Księga Micheasza",
+  "shortRef": "Mi 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Micheasza — Rozdział 1",
+  "expectedVerseCount": 16,
+  "edition": "bcc-pl",
+  "revision": "0.75.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JON2-MIC7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/micheasza/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowo PANA do Micheasza; Pan PAN świadkiem",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "PAN wychodzi ze swojego miejsca; wyżyny ziemi",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Przestępstwo Jakuba; Samaria rumowiskiem",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Lament proroka; rany aż do bramy Jerozolimy",
+      "startVerse": 8,
+      "endVerse": 9
+    },
+    {
+      "title": "Miasta Judy; ogolenie z powodu synów",
+      "startVerse": 10,
+      "endVerse": 16
+    }
+  ],
+  "verses": [
+    {
+      "id": "MIC.1.1",
+      "number": 1,
+      "text": "Słowo PANA, które było do Micheasza Moreszetyty w dniach Jotama, Achaza i Ezechiasza, królów Judy, które widział o Samarii i Jerozolimie.",
+      "sourceRefs": [
+        "orig.MIC.1.1"
+      ]
+    },
+    {
+      "id": "MIC.1.2",
+      "number": 2,
+      "text": "Słuchajcie, ludy, wszyscy; uważaj, ziemio, i to, co ją wypełnia! I niech Pan PAN będzie przeciw wam świadkiem, Pan ze swojej świętej świątyni.",
+      "sourceRefs": [
+        "orig.MIC.1.2"
+      ]
+    },
+    {
+      "id": "MIC.1.3",
+      "number": 3,
+      "text": "Bo oto PAN wychodzi ze swojego miejsca i zejdzie, i będzie stąpał po wyżynach ziemi.",
+      "sourceRefs": [
+        "orig.MIC.1.3"
+      ]
+    },
+    {
+      "id": "MIC.1.4",
+      "number": 4,
+      "text": "I góry stopią się pod Nim, a doliny popękają, jak wosk przed ogniem, jak wody spływające po stromiźnie.",
+      "sourceRefs": [
+        "orig.MIC.1.4"
+      ]
+    },
+    {
+      "id": "MIC.1.5",
+      "number": 5,
+      "text": "Z powodu przestępstwa Jakuba to wszystko i z powodu grzechów domu Izraela. Kto jest przestępstwem Jakuba? Czy nie Samaria? I kto jest wyżynami Judy? Czy nie Jerozolima?",
+      "sourceRefs": [
+        "orig.MIC.1.5"
+      ]
+    },
+    {
+      "id": "MIC.1.6",
+      "number": 6,
+      "text": "I uczynię Samarię rumowiskiem polnym, miejscem sadzenia winnicy, i stoczę jej kamienie do doliny, i odsłonię jej fundamenty.",
+      "sourceRefs": [
+        "orig.MIC.1.6"
+      ]
+    },
+    {
+      "id": "MIC.1.7",
+      "number": 7,
+      "text": "I wszystkie jej rzeźbione posągi zostaną potłuczone, i wszystkie jej zapłaty nierządnicy zostaną spalone ogniem, i wszystkie jej bożki uczynię pustkowiem, bo z zapłaty nierządnicy zebrała i do zapłaty nierządnicy wrócą.",
+      "sourceRefs": [
+        "orig.MIC.1.7"
+      ]
+    },
+    {
+      "id": "MIC.1.8",
+      "number": 8,
+      "text": "Dlatego będę lamentował i zawodził, będę chodził boso i nago, uczynię lament jak szakale i żałobę jak córki strusia.",
+      "sourceRefs": [
+        "orig.MIC.1.8"
+      ]
+    },
+    {
+      "id": "MIC.1.9",
+      "number": 9,
+      "text": "Bo jej rany są nieuleczalne, bo przyszła aż do Judy, dotknęła aż do bramy mojego ludu, aż do Jerozolimy.",
+      "sourceRefs": [
+        "orig.MIC.1.9"
+      ]
+    },
+    {
+      "id": "MIC.1.10",
+      "number": 10,
+      "text": "Nie ogłaszajcie w Gat, płacząc nie płaczcie; w Bet-Leafra w prochu się tarzaj.",
+      "sourceRefs": [
+        "orig.MIC.1.10"
+      ]
+    },
+    {
+      "id": "MIC.1.11",
+      "number": 11,
+      "text": "Przechodźcie, mieszkanko Szafiru, w nagości i wstydzie; nie wyszła mieszkanka Caananu; lament Bet-Ecel zabierze od was swoje oparcie.",
+      "sourceRefs": [
+        "orig.MIC.1.11"
+      ]
+    },
+    {
+      "id": "MIC.1.12",
+      "number": 12,
+      "text": "Bo mieszkanka Marotu wiła się z bólu, oczekując dobra, bo zło zeszło od PANA do bramy Jerozolimy.",
+      "sourceRefs": [
+        "orig.MIC.1.12"
+      ]
+    },
+    {
+      "id": "MIC.1.13",
+      "number": 13,
+      "text": "Zaprzęgnij rydwan do rumaka, mieszkanko Lakisz; ona była początkiem grzechu dla córki Syjonu, bo w tobie znaleziono przestępstwa Izraela.",
+      "sourceRefs": [
+        "orig.MIC.1.13"
+      ]
+    },
+    {
+      "id": "MIC.1.14",
+      "number": 14,
+      "text": "Dlatego dasz dary pożegnalne dla Moreszet-Gat; domy Akzibu będą zwodnicze dla królów Izraela.",
+      "sourceRefs": [
+        "orig.MIC.1.14"
+      ]
+    },
+    {
+      "id": "MIC.1.15",
+      "number": 15,
+      "text": "Jeszcze sprowadzę na ciebie dziedzica, mieszkanko Mareszy; aż do Adullam przyjdzie chwała Izraela.",
+      "sourceRefs": [
+        "orig.MIC.1.15"
+      ]
+    },
+    {
+      "id": "MIC.1.16",
+      "number": 16,
+      "text": "Ogol się i ostrzyż się z powodu synów twojej rozkoszy; poszerz swoją łysinę jak orzeł, bo odeszli od ciebie na wygnanie.",
+      "sourceRefs": [
+        "orig.MIC.1.16"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MIC.1.1",
+      "verseNumber": 1,
+      "text": "דְּבַר־יְהוָ֣ה ׀ אֲשֶׁ֣ר הָיָ֗ה אֶל־מִיכָה֙ הַמֹּ֣רַשְׁתִּ֔י בִּימֵ֥י יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה אֲשֶׁר־חָזָ֥ה עַל־שֹׁמְר֖וֹן וִירֽוּשָׁלִָֽם ׃ Lematy: דְּבַר (1697; HNcmsc); יְהוָ֣ה (3068; HNp); אֲשֶׁ֣ר (834 a; HTr); הָיָ֗ה (1961; HVqp3ms); אֶל (413; HR); מִיכָה֙ (4318; HNp); הַמֹּ֣רַשְׁתִּ֔י (d/4183; HTd/Ngmsa); בִּימֵ֥י (b/3117; HR/Ncmpc); יוֹתָ֛ם (3147; HNp); אָחָ֥ז (271; HNp); יְחִזְקִיָּ֖ה (2396; HNp); מַלְכֵ֣י (4428; HNcmpc); יְהוּדָ֑ה (3063; HNp); אֲשֶׁר (834 a; HTr); חָזָ֥ה (2372; HVqp3ms); עַל (5921 a; HR); שֹׁמְר֖וֹן (8111; HNp); וִירֽוּשָׁלִָֽם (c/3389; HC/Np)."
+    },
+    {
+      "id": "orig.MIC.1.2",
+      "verseNumber": 2,
+      "text": "שִׁמְעוּ֙ עַמִּ֣ים כֻּלָּ֔ם הַקְשִׁ֖יבִי אֶ֣רֶץ וּמְלֹאָ֑הּ וִיהִי֩ אֲדֹנָ֨י יְהוִ֤ה בָּכֶם֙ לְעֵ֔ד אֲדֹנָ֖י מֵהֵיכַ֥ל קָדְשֽׁוֹ ׃ Lematy: שִׁמְעוּ֙ (8085; HVqv2mp); עַמִּ֣ים (5971 a; HNcmpa); כֻּלָּ֔ם (3605; HNcmsc/Sp3mp); הַקְשִׁ֖יבִי (7181; HVhv2fs); אֶ֣רֶץ (776; HNcbsa); וּמְלֹאָ֑הּ (c/4393; HC/Ncmsc/Sp3fs); וִיהִי֩ (c/1961; HC/Vqj3ms); אֲדֹנָ֨י (136; HNcmpc/Sp1cs); יְהוִ֤ה (3069; HNp); בָּכֶם֙ (b; HR/Sp2mp); לְעֵ֔ד (l/5707; HR/Ncmsa); אֲדֹנָ֖י (136; HNcmpc/Sp1cs); מֵהֵיכַ֥ל (m/1964; HR/Ncmsc); קָדְשֽׁוֹ (6944; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.MIC.1.3",
+      "verseNumber": 3,
+      "text": "כִּֽי־הִנֵּ֥ה יְהוָ֖ה יֹצֵ֣א מִמְּקוֹמ֑וֹ וְיָרַ֥ד וְדָרַ֖ךְ עַל־[ketiw: במותי] בָּ֥מֳתֵי אָֽרֶץ ׃ Lematy: כִּֽי (3588 a; HC); הִנֵּ֥ה (2009; HTm); יְהוָ֖ה (3068; HNp); יֹצֵ֣א (3318; HVqrmsa); מִמְּקוֹמ֑וֹ (m/4725; HR/Ncmsc/Sp3ms); וְיָרַ֥ד (c/3381; HC/Vqp3ms); וְדָרַ֖ךְ (c/1869; HC/Vqp3ms); עַל (5921 a; HR); [ketiw: במותי] בָּ֥מֳתֵי (1116; HNcfpc); אָֽרֶץ (776; HNcbsa)."
+    },
+    {
+      "id": "orig.MIC.1.4",
+      "verseNumber": 4,
+      "text": "וְנָמַ֤סּוּ הֶֽהָרִים֙ תַּחְתָּ֔יו וְהָעֲמָקִ֖ים יִתְבַּקָּ֑עוּ כַּדּוֹנַג֙ מִפְּנֵ֣י הָאֵ֔שׁ כְּמַ֖יִם מֻגָּרִ֥ים בְּמוֹרָֽד ׃ Lematy: וְנָמַ֤סּוּ (c/4549; HC/VNq3cp); הֶֽהָרִים֙ (d/2022; HTd/Ncmpa); תַּחְתָּ֔יו (8478; HR/Sp3ms); וְהָעֲמָקִ֖ים (c/d/6010; HC/Td/Ncmpa); יִתְבַּקָּ֑עוּ (1234; HVti3mp); כַּדּוֹנַג֙ (k/1749; HRd/Ncmsa); מִפְּנֵ֣י (m/6440; HR/Ncbpc); הָאֵ֔שׁ (d/784; HTd/Ncbsa); כְּמַ֖יִם (k/4325; HR/Ncmpa); מֻגָּרִ֥ים (5064; HVHsmpa); בְּמוֹרָֽד (b/4174; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.MIC.1.5",
+      "verseNumber": 5,
+      "text": "בְּפֶ֤שַׁע יַֽעֲקֹב֙ כָּל־זֹ֔את וּבְחַטֹּ֖אות בֵּ֣ית יִשְׂרָאֵ֑ל מִֽי־פֶ֣שַׁע יַעֲקֹ֗ב הֲלוֹא֙ שֹֽׁמְר֔וֹן וּמִי֙ בָּמ֣וֹת יְהוּדָ֔ה הֲל֖וֹא יְרוּשָׁלִָֽם ׃ Lematy: בְּפֶ֤שַׁע (b/6588; HR/Ncmsc); יַֽעֲקֹב֙ (3290; HNp); כָּל (3605; HNcmsc); זֹ֔את (2063; HPdxfs); וּבְחַטֹּ֖אות (c/b/2403 b; HC/R/Ncfpc); בֵּ֣ית (1004 b; HNcmsc); יִשְׂרָאֵ֑ל (3478; HNp); מִֽי (4310; HTi); פֶ֣שַׁע (6588; HNcmsc); יַעֲקֹ֗ב (3290; HNp); הֲלוֹא֙ (i/3808; HTi/Tn); שֹֽׁמְר֔וֹן (8111; HNp); וּמִי֙ (c/4310; HC/Ti); בָּמ֣וֹת (1116; HNcfpc); יְהוּדָ֔ה (3063; HNp); הֲל֖וֹא (i/3808; HTi/Tn); יְרוּשָׁלִָֽם (3389; HNp)."
+    },
+    {
+      "id": "orig.MIC.1.6",
+      "verseNumber": 6,
+      "text": "וְשַׂמְתִּ֥י שֹׁמְר֛וֹן לְעִ֥י הַשָּׂדֶ֖ה לְמַטָּ֣עֵי כָ֑רֶם וְהִגַּרְתִּ֤י לַגַּי֙ אֲבָנֶ֔יהָ וִיסֹדֶ֖יהָ אֲגַלֶּֽה ׃ Lematy: וְשַׂמְתִּ֥י (c/7760 a; HC/Vqq1cs); שֹׁמְר֛וֹן (8111; HNp); לְעִ֥י (l/5856; HR/Ncmsc); הַשָּׂדֶ֖ה (d/7704 b; HTd/Ncmsa); לְמַטָּ֣עֵי (l/4302; HR/Ncmpc); כָ֑רֶם (3754; HNcbsa); וְהִגַּרְתִּ֤י (c/5064; HC/Vhq1cs); לַגַּי֙ (l/1516; HRd/Ncbsa); אֲבָנֶ֔יהָ (68; HNcfpc/Sp3fs); וִיסֹדֶ֖יהָ (c/3247; HC/Ncmpc/Sp3fs); אֲגַלֶּֽה (1540; HVpi1cs)."
+    },
+    {
+      "id": "orig.MIC.1.7",
+      "verseNumber": 7,
+      "text": "וְכָל־פְּסִילֶ֣יהָ יֻכַּ֗תּוּ וְכָל־אֶתְנַנֶּ֨יהָ֙ יִשָּׂרְפ֣וּ בָאֵ֔שׁ וְכָל־עֲצַבֶּ֖יהָ אָשִׂ֣ים שְׁמָמָ֑ה כִּ֠י מֵאֶתְנַ֤ן זוֹנָה֙ קִבָּ֔צָה וְעַד־אֶתְנַ֥ן זוֹנָ֖ה יָשֽׁוּבוּ ׃ Lematy: וְכָל (c/3605; HC/Ncmsc); פְּסִילֶ֣יהָ (6456; HNcmpc/Sp3fs); יֻכַּ֗תּוּ (3807; HVHi3mp); וְכָל (c/3605; HC/Ncmsc); אֶתְנַנֶּ֨יהָ֙ (868; HNcmpc/Sp3fs); יִשָּׂרְפ֣וּ (8313; HVNi3mp); בָאֵ֔שׁ (b/784; HRd/Ncbsa); וְכָל (c/3605; HC/Ncmsc); עֲצַבֶּ֖יהָ (6091; HNcmpc/Sp3fs); אָשִׂ֣ים (7760 a; HVqi1cs); שְׁמָמָ֑ה (8077 a; HNcfsa); כִּ֠י (3588 a; HC); מֵאֶתְנַ֤ן (m/868; HR/Ncmsc); זוֹנָה֙ (2181; HVqrfsa); קִבָּ֔צָה (6908; HVpp3fs); וְעַד (c/5704; HC/R); אֶתְנַ֥ן (868; HNcmsc); זוֹנָ֖ה (2181; HVqrfsa); יָשֽׁוּבוּ (7725; HVqi3mp)."
+    },
+    {
+      "id": "orig.MIC.1.8",
+      "verseNumber": 8,
+      "text": "עַל־זֹאת֙ אֶסְפְּדָ֣ה וְאֵילִ֔ילָה אֵילְכָ֥ה [ketiw: שילל] שׁוֹלָ֖ל וְעָר֑וֹם אֶעֱשֶׂ֤ה מִסְפֵּד֙ כַּתַּנִּ֔ים וְאֵ֖בֶל כִּבְנ֥וֹת יַעֲנָֽה ׃ Lematy: עַל (5921 a; HR); זֹאת֙ (2063; HPdxfs); אֶסְפְּדָ֣ה (5594; HVqi1cs); וְאֵילִ֔ילָה (c/3213; HC/Vhh1cs); אֵילְכָ֥ה (3212; HVqi1cs); [ketiw: שילל] שׁוֹלָ֖ל (7758; HAamsa); וְעָר֑וֹם (c/6174; HC/Aamsa); אֶעֱשֶׂ֤ה (6213 a; HVqh1cs); מִסְפֵּד֙ (4553; HNcmsa); כַּתַּנִּ֔ים (k/8577 a; HRd/Ncmpa); וְאֵ֖בֶל (c/60; HC/Ncmsa); כִּבְנ֥וֹת (k/1323; HR/Ncfpc); יַעֲנָֽה (3284; HNcfsa)."
+    },
+    {
+      "id": "orig.MIC.1.9",
+      "verseNumber": 9,
+      "text": "כִּ֥י אֲנוּשָׁ֖ה מַכּוֹתֶ֑יהָ כִּי־בָ֨אָה֙ עַד־יְהוּדָ֔ה נָגַ֛ע עַד־שַׁ֥עַר עַמִּ֖י עַד־יְרוּשָׁלִָֽם ׃ Lematy: כִּ֥י (3588 a; HC); אֲנוּשָׁ֖ה (605; HAafsa); מַכּוֹתֶ֑יהָ (4347; HNcfpc/Sp3fs); כִּי (3588 a; HC); בָ֨אָה֙ (935; HVqp3fs); עַד (5704; HR); יְהוּדָ֔ה (3063; HNp); נָגַ֛ע (5060; HVqp3ms); עַד (5704; HR); שַׁ֥עַר (8179; HNcmsc); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); עַד (5704; HR); יְרוּשָׁלִָֽם (3389; HNp)."
+    },
+    {
+      "id": "orig.MIC.1.10",
+      "verseNumber": 10,
+      "text": "בְּגַת֙ אַל־תַּגִּ֔ידוּ בָּכ֖וֹ אַל־תִּבְכּ֑וּ בְּבֵ֣ית לְעַפְרָ֔ה עָפָ֖ר [ketiw: התפלשתי] הִתְפַּלָּֽשִׁי ׃ Lematy: בְּגַת֙ (b/1661; HR/Np); אַל (408; HTn); תַּגִּ֔ידוּ (5046; HVhj2mp); בָּכ֖וֹ (1058; HVqa); אַל (408; HTn); תִּבְכּ֑וּ (1058; HVqj2mp); בְּבֵ֣ית (b/1036+; HR/Ncmsc); לְעַפְרָ֔ה (1036; HNp); עָפָ֖ר (6083; HNcmsa); [ketiw: התפלשתי] הִתְפַּלָּֽשִׁי (6428; HVtv2fs)."
+    },
+    {
+      "id": "orig.MIC.1.11",
+      "verseNumber": 11,
+      "text": "עִבְרִ֥י לָכֶ֛ם יוֹשֶׁ֥בֶת שָׁפִ֖יר עֶרְיָה־בֹ֑שֶׁת לֹ֤א יָֽצְאָה֙ יוֹשֶׁ֣בֶת צַֽאֲנָ֔ן מִסְפַּד֙ בֵּ֣ית הָאֵ֔צֶל יִקַּ֥ח מִכֶּ֖ם עֶמְדָּתֽוֹ ׃ Lematy: עִבְרִ֥י (5674 a; HVqv2fs); לָכֶ֛ם (l; HR/Sp2mp); יוֹשֶׁ֥בֶת (3427; HVqrfsc); שָׁפִ֖יר (8208; HNp); עֶרְיָה (6181; HNcfsa); בֹ֑שֶׁת (1322; HNcfsa); לֹ֤א (3808; HTn); יָֽצְאָה֙ (3318; HVqp3fs); יוֹשֶׁ֣בֶת (3427; HVqrfsc); צַֽאֲנָ֔ן (6630; HNp); מִסְפַּד֙ (5594; HNcmsc); בֵּ֣ית (1018+; HNcmsc); הָאֵ֔צֶל (1018; HNp); יִקַּ֥ח (3947; HVqi3ms); מִכֶּ֖ם (m/4480 a; HR/Sp2mp); עֶמְדָּתֽוֹ (5979; HNcfsc/Sp3ms)."
+    },
+    {
+      "id": "orig.MIC.1.12",
+      "verseNumber": 12,
+      "text": "כִּֽי־חָ֥לָֽה לְט֖וֹב יוֹשֶׁ֣בֶת מָר֑וֹת כִּֽי־יָ֤רַד רָע֙ מֵאֵ֣ת יְהוָ֔ה לְשַׁ֖עַר יְרוּשָׁלִָֽם ׃ Lematy: כִּֽי (3588 a; HC); חָ֥לָֽה (2342 a; HVqp3fs); לְט֖וֹב (l/2896 b; HR/Aamsa); יוֹשֶׁ֣בֶת (3427; HVqrfsc); מָר֑וֹת (4796; HNp); כִּֽי (3588 a; HC); יָ֤רַד (3381; HVqp3ms); רָע֙ (7451 b; HAamsa); מֵאֵ֣ת (m/854; HR/R); יְהוָ֔ה (3068; HNp); לְשַׁ֖עַר (l/8179; HR/Ncmsc); יְרוּשָׁלִָֽם (3389; HNp)."
+    },
+    {
+      "id": "orig.MIC.1.13",
+      "verseNumber": 13,
+      "text": "רְתֹ֧ם הַמֶּרְכָּבָ֛ה לָרֶ֖כֶשׁ יוֹשֶׁ֣בֶת לָכִ֑ישׁ רֵאשִׁ֨ית חַטָּ֥את הִיא֙ לְבַת־צִיּ֔וֹן כִּי־בָ֥ךְ נִמְצְא֖וּ פִּשְׁעֵ֥י יִשְׂרָאֵֽל ׃ Lematy: רְתֹ֧ם (7573; HVqv2ms); הַמֶּרְכָּבָ֛ה (d/4818; HTd/Ncfsa); לָרֶ֖כֶשׁ (l/7409; HRd/Ncmsa); יוֹשֶׁ֣בֶת (3427; HVqrfsc); לָכִ֑ישׁ (3923; HNp); רֵאשִׁ֨ית (7225; HNcfsc); חַטָּ֥את (2403 b; HNcfsa); הִיא֙ (1931; HPp3fs); לְבַת (l/1323; HR/Ncfsc); צִיּ֔וֹן (6726; HNp); כִּי (3588 a; HC); בָ֥ךְ (b; HR/Sp2fs); נִמְצְא֖וּ (4672; HVNp3cp); פִּשְׁעֵ֥י (6588; HNcmpc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.MIC.1.14",
+      "verseNumber": 14,
+      "text": "לָכֵן֙ תִּתְּנִ֣י שִׁלּוּחִ֔ים עַ֖ל מוֹרֶ֣שֶׁת גַּ֑ת בָּתֵּ֤י אַכְזִיב֙ לְאַכְזָ֔ב לְמַלְכֵ֖י יִשְׂרָאֵֽל ׃ Lematy: לָכֵן֙ (l/3651 c; HR/D); תִּתְּנִ֣י (5414; HVqi2fs); שִׁלּוּחִ֔ים (7964; HNcmpa); עַ֖ל (5921 a; HR); מוֹרֶ֣שֶׁת (4182+; HNp); גַּ֑ת (4182; HNp); בָּתֵּ֤י (1004 b; HNcmpc); אַכְזִיב֙ (392; HNp); לְאַכְזָ֔ב (l/391; HR/Aamsa); לְמַלְכֵ֖י (l/4428; HR/Ncmpc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.MIC.1.15",
+      "verseNumber": 15,
+      "text": "עֹ֗ד הַיֹּרֵשׁ֙ אָ֣בִי לָ֔ךְ יוֹשֶׁ֖בֶת מָֽרֵשָׁ֑ה עַד־עֲדֻּלָּ֥ם יָב֖וֹא כְּב֥וֹד יִשְׂרָאֵֽל ׃ Lematy: עֹ֗ד (5750; HD); הַיֹּרֵשׁ֙ (d/3423; HTd/Vqrmsa); אָ֣בִי (935; HVhi1cs); לָ֔ךְ (l; HR/Sp2fs); יוֹשֶׁ֖בֶת (3427; HVqrfsc); מָֽרֵשָׁ֑ה (4762; HNp); עַד (5704; HR); עֲדֻּלָּ֥ם (5725; HNp); יָב֖וֹא (935; HVqi3ms); כְּב֥וֹד (3519; HNcbsc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.MIC.1.16",
+      "verseNumber": 16,
+      "text": "קָרְחִ֣י וָגֹ֔זִּי עַל־בְּנֵ֖י תַּעֲנוּגָ֑יִךְ הַרְחִ֤בִי קָרְחָתֵךְ֙ כַּנֶּ֔שֶׁר כִּ֥י גָל֖וּ מִמֵּֽךְ ׃ ס Lematy: קָרְחִ֣י (7139; HVqv2fs); וָגֹ֔זִּי (c/1494; HC/Vqv2fs); עַל (5921 a; HR); בְּנֵ֖י (1121 a; HNcmpc); תַּעֲנוּגָ֑יִךְ (8588; HNcmpc/Sp2fs); הַרְחִ֤בִי (7337; HVhv2fs); קָרְחָתֵךְ֙ (7144; HNcfsc/Sp2fs); כַּנֶּ֔שֶׁר (k/5404; HRd/Ncmsa); כִּ֥י (3588 a; HC); גָל֖וּ (1540; HVqp3cp); מִמֵּֽךְ (4480 a; HR/Sp2fs)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MIC.1",
+      "title": "Warstwa Głębia",
+      "text": "- דְּבַר־יְהוָ֣ה ׀ אֲשֶׁ֣ר הָיָ֗ה אֶל־מִיכָה֙ הַמֹּ֣רַשְׁתִּ֔י בִּימֵ֥י יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖ה מַלְכֵ֣י יְהוּדָ֑ה אֲשֶׁר־חָזָ֥ה עַל־שֹׁמְר֖וֹן וִירֽוּשָׁלִָֽם ׃ (werset pierwszy) oddano „Słowo PANA, które było do Micheasza Moreszetyty w dniach Jotama, Achaza i Ezechiasza, królów Judy, które widział o Samarii i Jerozolimie.” — karta decyzji YELLOW poniżej.\n- שִׁמְעוּ֙ עַמִּ֣ים כֻּלָּ֔ם הַקְשִׁ֖יבִי אֶ֣רֶץ וּמְלֹאָ֑הּ וִיהִי֩ אֲדֹנָ֨י יְהוִ֤ה בָּכֶם֙ לְעֵ֔ד אֲדֹנָ֖י מֵהֵיכַ֥ל קָדְשֽׁוֹ ׃ (werset drugi) oddano „Słuchajcie, ludy, wszyscy; uważaj, ziemio, i to, co ją wypełnia! I niech Pan PAN będzie przeciw wam świadkiem, Pan ze swojej świętej świątyni.” — karta decyzji YELLOW poniżej.\n- כִּֽי־הִנֵּ֥ה יְהוָ֖ה יֹצֵ֣א מִמְּקוֹמ֑וֹ וְיָרַ֥ד וְדָרַ֖ךְ עַל־[ketiw: במותי] בָּ֥מֳתֵי אָֽרֶץ ׃ (werset trzeci) oddano „Bo oto PAN wychodzi ze swojego miejsca i zejdzie, i będzie stąpał po wyżynach ziemi.” — karta decyzji YELLOW poniżej.\n- וְנָמַ֤סּוּ הֶֽהָרִים֙ תַּחְתָּ֔יו וְהָעֲמָקִ֖ים יִתְבַּקָּ֑עוּ כַּדּוֹנַג֙ מִפְּנֵ֣י הָאֵ֔שׁ כְּמַ֖יִם מֻגָּרִ֥ים בְּמוֹרָֽד ׃ (werset czwarty) oddano „I góry stopią się pod Nim, a doliny popękają, jak wosk przed ogniem, jak wody spływające po stromiźnie.” — karta decyzji YELLOW poniżej.\n- בְּפֶ֤שַׁע יַֽעֲקֹב֙ כָּל־זֹ֔את וּבְחַטֹּ֖אות בֵּ֣ית יִשְׂרָאֵ֑ל מִֽי־פֶ֣שַׁע יַעֲקֹ֗ב הֲלוֹא֙ שֹֽׁמְר֔וֹן וּמִי֙ בָּמ֣וֹת יְהוּדָ֔ה הֲל֖וֹא יְרוּשָׁלִָֽם ׃ (werset piąty) oddano „Z powodu przestępstwa Jakuba to wszystko i z powodu grzechów domu Izraela. Kto jest przestępstwem Jakuba? Czy nie Samaria? I kto jest wyżynami Judy? Czy nie Jerozolima?” — karta decyzji YELLOW poniżej.\n- וְשַׂמְתִּ֥י שֹׁמְר֛וֹן לְעִ֥י הַשָּׂדֶ֖ה לְמַטָּ֣עֵי כָ֑רֶם וְהִגַּרְתִּ֤י לַגַּי֙ אֲבָנֶ֔יהָ וִיסֹדֶ֖יהָ אֲגַלֶּֽה ׃ (werset szósty) oddano „I uczynię Samarię rumowiskiem polnym, miejscem sadzenia winnicy, i stoczę jej kamienie do doliny, i odsłonię jej fundamenty.” — karta decyzji YELLOW poniżej.\n- וְכָל־פְּסִילֶ֣יהָ יֻכַּ֗תּוּ וְכָל־אֶתְנַנֶּ֨יהָ֙ יִשָּׂרְפ֣וּ בָאֵ֔שׁ וְכָל־עֲצַבֶּ֖יהָ אָשִׂ֣ים שְׁמָמָ֑ה כִּ֠י מֵאֶתְנַ֤ן זוֹנָה֙ קִבָּ֔צָה וְעַד־אֶתְנַ֥ן זוֹנָ֖ה יָשֽׁוּבוּ ׃ (werset siódmy) oddano „I wszystkie jej rzeźbione posągi zostaną potłuczone, i wszystkie jej zapłaty nierządnicy zostaną spalone ogniem, i wszystkie jej bożki uczynię pustkowiem, bo z zapłaty nierządnicy zebrała i do zapłaty nierządnicy wrócą.” — karta decyzji YELLOW poniżej.\n- עַל־זֹאת֙ אֶסְפְּדָ֣ה וְאֵילִ֔ילָה אֵילְכָ֥ה [ketiw: שילל] שׁוֹלָ֖ל וְעָר֑וֹם אֶעֱשֶׂ֤ה מִסְפֵּד֙ כַּתַּנִּ֔ים וְאֵ֖בֶל כִּבְנ֥וֹת יַעֲנָֽה ׃ (werset ósmy) oddano „Dlatego będę lamentował i zawodził, będę chodził boso i nago, uczynię lament jak szakale i żałobę jak córki strusia.” — karta decyzji YELLOW poniżej.\n- כִּ֥י אֲנוּשָׁ֖ה מַכּוֹתֶ֑יהָ כִּי־בָ֨אָה֙ עַד־יְהוּדָ֔ה נָגַ֛ע עַד־שַׁ֥עַר עַמִּ֖י עַד־יְרוּשָׁלִָֽם ׃ (werset dziewiąty) oddano „Bo jej rany są nieuleczalne, bo przyszła aż do Judy, dotknęła aż do bramy mojego ludu, aż do Jerozolimy.” — karta decyzji YELLOW poniżej.\n- בְּגַת֙ אַל־תַּגִּ֔ידוּ בָּכ֖וֹ אַל־תִּבְכּ֑וּ בְּבֵ֣ית לְעַפְרָ֔ה עָפָ֖ר [ketiw: התפלשתי] הִתְפַּלָּֽשִׁי ׃ (werset dziesiąty) oddano „Nie ogłaszajcie w Gat, płacząc nie płaczcie; w Bet-Leafra w prochu się tarzaj.” — karta decyzji YELLOW poniżej.\n- עִבְרִ֥י לָכֶ֛ם יוֹשֶׁ֥בֶת שָׁפִ֖יר עֶרְיָה־בֹ֑שֶׁת לֹ֤א יָֽצְאָה֙ יוֹשֶׁ֣בֶת צַֽאֲנָ֔ן מִסְפַּד֙ בֵּ֣ית הָאֵ֔צֶל יִקַּ֥ח מִכֶּ֖ם עֶמְדָּתֽוֹ ׃ (werset jedenasty) oddano „Przechodźcie, mieszkanko Szafiru, w nagości i wstydzie; nie wyszła mieszkanka Caananu; lament Bet-Ecel zabierze od was swoje oparcie.” — karta decyzji YELLOW poniżej.\n- כִּֽי־חָ֥לָֽה לְט֖וֹב יוֹשֶׁ֣בֶת מָר֑וֹת כִּֽי־יָ֤רַד רָע֙ מֵאֵ֣ת יְהוָ֔ה לְשַׁ֖עַר יְרוּשָׁלִָֽם ׃ (werset dwunasty) oddano „Bo mieszkanka Marotu wiła się z bólu, oczekując dobra, bo zło zeszło od PANA do bramy Jerozolimy.” — karta decyzji YELLOW poniżej.\n- רְתֹ֧ם הַמֶּרְכָּבָ֛ה לָרֶ֖כֶשׁ יוֹשֶׁ֣בֶת לָכִ֑ישׁ רֵאשִׁ֨ית חַטָּ֥את הִיא֙ לְבַת־צִיּ֔וֹן כִּי־בָ֥ךְ נִמְצְא֖וּ פִּשְׁעֵ֥י יִשְׂרָאֵֽל ׃ (werset trzynasty) oddano „Zaprzęgnij rydwan do rumaka, mieszkanko Lakisz; ona była początkiem grzechu dla córki Syjonu, bo w tobie znaleziono przestępstwa Izraela.” — karta decyzji YELLOW poniżej.\n- לָכֵן֙ תִּתְּנִ֣י שִׁלּוּחִ֔ים עַ֖ל מוֹרֶ֣שֶׁת גַּ֑ת בָּתֵּ֤י אַכְזִיב֙ לְאַכְזָ֔ב לְמַלְכֵ֖י יִשְׂרָאֵֽל ׃ (werset czternasty) oddano „Dlatego dasz dary pożegnalne dla Moreszet-Gat; domy Akzibu będą zwodnicze dla królów Izraela.” — karta decyzji YELLOW poniżej.\n- עֹ֗ד הַיֹּרֵשׁ֙ אָ֣בִי לָ֔ךְ יוֹשֶׁ֖בֶת מָֽרֵשָׁ֑ה עַד־עֲדֻּלָּ֥ם יָב֖וֹא כְּב֥וֹד יִשְׂרָאֵֽל ׃ (werset piętnasty) oddano „Jeszcze sprowadzę na ciebie dziedzica, mieszkanko Mareszy; aż do Adullam przyjdzie chwała Izraela.” — karta decyzji YELLOW poniżej.\n- קָרְחִ֣י וָגֹ֔זִּי עַל־בְּנֵ֖י תַּעֲנוּגָ֑יִךְ הַרְחִ֤בִי קָרְחָתֵךְ֙ כַּנֶּ֔שֶׁר כִּ֥י גָל֖וּ מִמֵּֽךְ ׃ ס (werset szesnasty) oddano „Ogol się i ostrzyż się z powodu synów twojej rozkoszy; poszerz swoją łysinę jak orzeł, bo odeszli od ciebie na wygnanie.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje trzy razy — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) występuje raz w połączeniu אֲדֹנָי יְהוִה (werset drugi) — oddano je jako „Pan PAN”, a samo אֲדֹנָי w tym samym wersecie jako „Pan”. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Ketiw/qere trzy miejsca: [ketiw: במותי] בָּמֳתֵי (werset trzeci), [ketiw: שילל] שׁוֹלָל (werset ósmy), [ketiw: התפלשתי] הִתְפַּלָּשִׁי (werset dziesiąty) — Przekład idzie za qere, każde miejsce ma osobną kartę YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — słowo PANA do Micheasza Moreszetyty; Samaria i Jerozolima (werset pierwszy)\nPropozycja: „Słowo PANA, które było do Micheasza Moreszetyty w dniach Jotama, Achaza i Ezechiasza, królów Judy, które widział o Samarii i Jerozolimie.” (rekomenduję). Alternatywa: „Słowo PANA, które doszło do Micheasza z Moreszet za dni Jotama, Achaza i Ezechiasza, królów Judy, które widział przeciw Samarii i Jerozolimie.”. Uzasadnienie: דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל־מִיכָה הַמֹּרַשְׁתִּי jako „słowo PANA, które było do Micheasza Moreszetyty”, imię JHWH (Strong 3068) jako PAN, imiona własne w polskiej transliteracji (w pliku po יְהוָה stoi znak paseq); בִּימֵי יוֹתָם אָחָז יְחִזְקִיָּה מַלְכֵי יְהוּדָה jako „w dniach Jotama, Achaza i Ezechiasza, królów Judy”; אֲשֶׁר־חָזָה עַל־שֹׁמְרוֹן וִירוּשָׁלָ‍ִם jako „które widział o Samarii i Jerozolimie” — עַל oddano „o”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 2 — słuchajcie, ludy; Pan PAN świadkiem (werset drugi)\nPropozycja: „Słuchajcie, ludy, wszyscy; uważaj, ziemio, i to, co ją wypełnia! I niech Pan PAN będzie przeciw wam świadkiem, Pan ze swojej świętej świątyni.” (rekomenduję). Alternatywa: „Słuchajcie, wszystkie ludy; zważaj, ziemio, i wszystko, co cię wypełnia! Niech Pan PAN będzie świadkiem wśród was, Pan ze swojej świętej świątyni.”. Uzasadnienie: שִׁמְעוּ עַמִּים כֻּלָּם jako „słuchajcie, ludy, wszyscy”; הַקְשִׁיבִי אֶרֶץ וּמְלֹאָהּ jako „uważaj, ziemio, i to, co ją wypełnia” (rozkaz w formie żeńskiej do ziemi); וִיהִי אֲדֹנָי יְהוִה בָּכֶם לְעֵד jako „i niech Pan PAN będzie przeciw wam świadkiem” — אֲדֹנָי יְהוִה (Strong 136 i 3069) jako „Pan PAN”, a בָּכֶם לְעֵד oddano „przeciw wam świadkiem”, do decyzji Prezesa; אֲדֹנָי מֵהֵיכַל קָדְשׁוֹ jako „Pan ze swojej świętej świątyni” — samo אֲדֹנָי jako „Pan” w odróżnieniu od JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 3 — PAN wychodzi ze swojego miejsca; wyżyny ziemi (werset trzeci)\nPropozycja: „Bo oto PAN wychodzi ze swojego miejsca i zejdzie, i będzie stąpał po wyżynach ziemi.” (rekomenduję). Alternatywa: „Bo oto PAN wychodzi ze swojego miejsca, zstąpi i będzie deptał wyżyny ziemi.”. Uzasadnienie: כִּי־הִנֵּה יְהוָה יֹצֵא מִמְּקוֹמוֹ jako „bo oto PAN wychodzi ze swojego miejsca”; וְיָרַד וְדָרַךְ עַל־בָּמֳתֵי אָרֶץ jako „i zejdzie, i będzie stąpał po wyżynach ziemi” — odczytanie qere בָּמֳתֵי, ketiw w warstwie Oryginału i na osobnej karcie YELLOW poniżej. Status: YELLOW.\n\n### YELLOW 4 — ketiw/qere — [ketiw: במותי] בָּמֳתֵי (werset trzeci)\nPropozycja: „wyżynach ziemi” (rekomenduję). Alternatywa: „wyżynach ziemi (za ketiw במותי)”. Uzasadnienie: ketiw במותי (lemat Strong 1116, morfologia HNcfpc) stoi w pliku bez wokalizacji, a qere בָּמֳתֵי (ten sam lemat i morfologia) jest odczytaniem, za którym idzie Przekład; różnica dotyczy zapisu spółgłoskowego, znaczenie „wyżyny” w obu odczytaniach to samo. Status: YELLOW.\n\n### YELLOW 5 — góry stopią się; doliny popękają jak wosk (werset czwarty)\nPropozycja: „I góry stopią się pod Nim, a doliny popękają, jak wosk przed ogniem, jak wody spływające po stromiźnie.” (rekomenduję). Alternatywa: „Góry roztopią się pod Nim, a doliny rozpadną się jak wosk od ognia, jak wody lane po zboczu.”. Uzasadnienie: וְנָמַסּוּ הֶהָרִים תַּחְתָּיו jako „i góry stopią się pod Nim”; וְהָעֲמָקִים יִתְבַּקָּעוּ jako „a doliny popękają”; כַּדּוֹנַג מִפְּנֵי הָאֵשׁ jako „jak wosk przed ogniem”; כְּמַיִם מֻגָּרִים בְּמוֹרָד jako „jak wody spływające po stromiźnie”. Status: YELLOW.\n\n### YELLOW 6 — przestępstwo Jakuba; Samaria i Jerozolima (werset piąty)\nPropozycja: „Z powodu przestępstwa Jakuba to wszystko i z powodu grzechów domu Izraela. Kto jest przestępstwem Jakuba? Czy nie Samaria? I kto jest wyżynami Judy? Czy nie Jerozolima?” (rekomenduję). Alternatywa: „Wszystko to z powodu występku Jakuba i grzechów domu Izraela. Co jest występkiem Jakuba? Czy nie Samaria? A co wyżynami Judy? Czy nie Jerozolima?”. Uzasadnienie: בְּפֶשַׁע יַעֲקֹב כָּל־זֹאת jako „z powodu przestępstwa Jakuba to wszystko”; וּבְחַטֹּאות בֵּית יִשְׂרָאֵל jako „i z powodu grzechów domu Izraela”; pytania מִי־פֶשַׁע יַעֲקֹב הֲלוֹא שֹׁמְרוֹן jako „kto jest przestępstwem Jakuba? Czy nie Samaria?” i וּמִי בָּמוֹת יְהוּדָה הֲלוֹא יְרוּשָׁלָ‍ִם jako „i kto jest wyżynami Judy? Czy nie Jerozolima?” — מִי oddano dosłownie „kto”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 7 — Samaria rumowiskiem polnym; fundamenty odsłonięte (werset szósty)\nPropozycja: „I uczynię Samarię rumowiskiem polnym, miejscem sadzenia winnicy, i stoczę jej kamienie do doliny, i odsłonię jej fundamenty.” (rekomenduję). Alternatywa: „Uczynię Samarię stosem gruzu na polu, miejscem na winnicę; zrzucę jej kamienie do wąwozu i odsłonię jej fundamenty.”. Uzasadnienie: וְשַׂמְתִּי שֹׁמְרוֹן לְעִי הַשָּׂדֶה jako „i uczynię Samarię rumowiskiem polnym”; לְמַטָּעֵי כָרֶם jako „miejscem sadzenia winnicy”; וְהִגַּרְתִּי לַגַּי אֲבָנֶיהָ jako „i stoczę jej kamienie do doliny”; וִיסֹדֶיהָ אֲגַלֶּה jako „i odsłonię jej fundamenty”. Status: YELLOW.\n\n### YELLOW 8 — posągi potłuczone; zapłaty nierządnicy spalone (werset siódmy)\nPropozycja: „I wszystkie jej rzeźbione posągi zostaną potłuczone, i wszystkie jej zapłaty nierządnicy zostaną spalone ogniem, i wszystkie jej bożki uczynię pustkowiem, bo z zapłaty nierządnicy zebrała i do zapłaty nierządnicy wrócą.” (rekomenduję). Alternatywa: „Wszystkie jej posągi będą rozbite, wszystkie jej dary nierządnicy spalone w ogniu, a wszystkie jej bożki zamienię w pustkowie, bo z zapłaty nierządnicy je zebrała i do zapłaty nierządnicy wrócą.”. Uzasadnienie: וְכָל־פְּסִילֶיהָ יֻכַּתּוּ jako „i wszystkie jej rzeźbione posągi zostaną potłuczone”; וְכָל־אֶתְנַנֶּיהָ יִשָּׂרְפוּ בָאֵשׁ jako „i wszystkie jej zapłaty nierządnicy zostaną spalone ogniem” — אֶתְנַן oddano dosłownie, bez łagodzenia; וְכָל־עֲצַבֶּיהָ אָשִׂים שְׁמָמָה jako „i wszystkie jej bożki uczynię pustkowiem”; כִּי מֵאֶתְנַן זוֹנָה קִבָּצָה וְעַד־אֶתְנַן זוֹנָה יָשׁוּבוּ jako „bo z zapłaty nierządnicy zebrała i do zapłaty nierządnicy wrócą”. Status: YELLOW.\n\n### YELLOW 9 — lament i zawodzenie; boso i nago (werset ósmy)\nPropozycja: „Dlatego będę lamentował i zawodził, będę chodził boso i nago, uczynię lament jak szakale i żałobę jak córki strusia.” (rekomenduję). Alternatywa: „Dlatego będę płakał i zawodził, chodził ograbiony i nagi, lamentował jak szakale i żalił się jak strusie.”. Uzasadnienie: עַל־זֹאת אֶסְפְּדָה וְאֵילִילָה jako „dlatego będę lamentował i zawodził”; אֵילְכָה שׁוֹלָל וְעָרוֹם jako „będę chodził boso i nago” — odczytanie qere שׁוֹלָל, ketiw w warstwie Oryginału i na osobnej karcie YELLOW poniżej, znaczenie „boso” do decyzji Prezesa; אֶעֱשֶׂה מִסְפֵּד כַּתַּנִּים jako „uczynię lament jak szakale”; וְאֵבֶל כִּבְנוֹת יַעֲנָה jako „i żałobę jak córki strusia”. Status: YELLOW.\n\n### YELLOW 10 — ketiw/qere — [ketiw: שילל] שׁוֹלָל (werset ósmy)\nPropozycja: „boso i nago” (rekomenduję). Alternatywa: „ograbiony i nagi”. Uzasadnienie: ketiw שילל (lemat Strong 7758, morfologia HAamsa) stoi w pliku bez wokalizacji, a qere שׁוֹלָל (ten sam lemat i morfologia) jest odczytaniem, za którym idzie Przekład; znaczenie wyrazu — „boso” albo „ograbiony, ogołocony” — do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 11 — rany nieuleczalne; aż do bramy Jerozolimy (werset dziewiąty)\nPropozycja: „Bo jej rany są nieuleczalne, bo przyszła aż do Judy, dotknęła aż do bramy mojego ludu, aż do Jerozolimy.” (rekomenduję). Alternatywa: „Bo jej cios jest nieuleczalny, bo doszedł aż do Judy, dotknął bramy mojego ludu, aż do Jerozolimy.”. Uzasadnienie: כִּי אֲנוּשָׁה מַכּוֹתֶיהָ jako „bo jej rany są nieuleczalne” (rzeczownik w liczbie mnogiej, orzeczenie w pojedynczej); כִּי־בָאָה עַד־יְהוּדָה jako „bo przyszła aż do Judy”; נָגַע עַד־שַׁעַר עַמִּי עַד־יְרוּשָׁלָ‍ִם jako „dotknęła aż do bramy mojego ludu, aż do Jerozolimy” — zmiana rodzaju czasownika w pliku zachowana w uwadze, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 12 — nie ogłaszajcie w Gat; proch w Bet-Leafra (werset dziesiąty)\nPropozycja: „Nie ogłaszajcie w Gat, płacząc nie płaczcie; w Bet-Leafra w prochu się tarzaj.” (rekomenduję). Alternatywa: „W Gat tego nie ogłaszajcie, wcale nie płaczcie; w Bet-Leafra tarzajcie się w prochu.”. Uzasadnienie: בְּגַת אַל־תַּגִּידוּ jako „nie ogłaszajcie w Gat” — zakaz z negacją אַל zachowano; בָּכוֹ אַל־תִּבְכּוּ jako „płacząc nie płaczcie” (bezokolicznik wzmacniający); בְּבֵית לְעַפְרָה עָפָר הִתְפַּלָּשִׁי jako „w Bet-Leafra w prochu się tarzaj” — odczytanie qere הִתְפַּלָּשִׁי w drugiej osobie liczby pojedynczej rodzaju żeńskiego, ketiw w warstwie Oryginału i na osobnej karcie YELLOW poniżej; gra dźwięków nazw Gat i Leafra z czasownikami zostaje w transliteracji nazw. Status: YELLOW.\n\n### YELLOW 13 — ketiw/qere — [ketiw: התפלשתי] הִתְפַּלָּשִׁי (werset dziesiąty)\nPropozycja: „w prochu się tarzaj” (rekomenduję). Alternatywa: „w prochu się tarzałem (za ketiw התפלשתי)”. Uzasadnienie: ketiw התפלשתי (lemat Strong 6428, morfologia HVtp1cs, pierwsza osoba liczby pojedynczej) stoi w pliku bez wokalizacji, a qere הִתְפַּלָּשִׁי (ten sam lemat, morfologia HVtv2fs, rozkaz w drugiej osobie liczby pojedynczej rodzaju żeńskiego) jest odczytaniem, za którym idzie Przekład; różnica zmienia podmiot i tryb wypowiedzi, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 14 — mieszkanka Szafiru; Caanan i Bet-Ecel (werset jedenasty)\nPropozycja: „Przechodźcie, mieszkanko Szafiru, w nagości i wstydzie; nie wyszła mieszkanka Caananu; lament Bet-Ecel zabierze od was swoje oparcie.” (rekomenduję). Alternatywa: „Przejdź, mieszkanko Szafiru, naga i zawstydzona; mieszkanka Caananu nie wyszła; żałoba Bet-Ecel odbierze wam oparcie.”. Uzasadnienie: עִבְרִי לָכֶם יוֹשֶׁבֶת שָׁפִיר עֶרְיָה־בֹשֶׁת jako „przechodźcie, mieszkanko Szafiru, w nagości i wstydzie” — rozkaz עִבְרִי ma formę żeńską liczby pojedynczej, a לָכֶם formę męską liczby mnogiej, Przekład czyta tekst pliku bez zmian, do decyzji Prezesa; לֹא־יָצְאָה יוֹשֶׁבֶת צַאֲנָן jako „nie wyszła mieszkanka Caananu” — negację zachowano; מִסְפַּד בֵּית הָאֵצֶל יִקַּח מִכֶּם עֶמְדָּתוֹ jako „lament Bet-Ecel zabierze od was swoje oparcie” — עֶמְדָּתוֹ jest wyrazem trudnym, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 15 — mieszkanka Marotu; zło od PANA do bramy Jerozolimy (werset dwunasty)\nPropozycja: „Bo mieszkanka Marotu wiła się z bólu, oczekując dobra, bo zło zeszło od PANA do bramy Jerozolimy.” (rekomenduję). Alternatywa: „Mieszkanka Marotu czekała boleśnie na dobro, lecz nieszczęście zeszło od PANA do bramy Jerozolimy.”. Uzasadnienie: כִּי־חָלָה לְטוֹב יוֹשֶׁבֶת מָרוֹת jako „bo mieszkanka Marotu wiła się z bólu, oczekując dobra” — חָלָה oddano obrazowo, do decyzji Prezesa; כִּי־יָרַד רָע מֵאֵת יְהוָה לְשַׁעַר יְרוּשָׁלָ‍ִם jako „bo zło zeszło od PANA do bramy Jerozolimy”, imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 16 — rydwan i rumak w Lakisz; początek grzechu (werset trzynasty)\nPropozycja: „Zaprzęgnij rydwan do rumaka, mieszkanko Lakisz; ona była początkiem grzechu dla córki Syjonu, bo w tobie znaleziono przestępstwa Izraela.” (rekomenduję). Alternatywa: „Zaprzęgnij rumaka do rydwanu, mieszkanko Lakisz; ona była początkiem grzechu córki Syjonu, bo w tobie znaleziono występki Izraela.”. Uzasadnienie: רְתֹם הַמֶּרְכָּבָה לָרֶכֶשׁ יוֹשֶׁבֶת לָכִישׁ jako „zaprzęgnij rydwan do rumaka, mieszkanko Lakisz” — rozkaz רְתֹם ma w pliku formę męską, a adresatką jest mieszkanka miasta, do decyzji Prezesa; רֵאשִׁית חַטָּאת הִיא לְבַת־צִיּוֹן jako „ona była początkiem grzechu dla córki Syjonu”; כִּי־בָךְ נִמְצְאוּ פִּשְׁעֵי יִשְׂרָאֵל jako „bo w tobie znaleziono przestępstwa Izraela”. Status: YELLOW.\n\n### YELLOW 17 — dary pożegnalne dla Moreszet-Gat; domy Akzibu (werset czternasty)\nPropozycja: „Dlatego dasz dary pożegnalne dla Moreszet-Gat; domy Akzibu będą zwodnicze dla królów Izraela.” (rekomenduję). Alternatywa: „Dlatego dasz odprawę Moreszet-Gat; domy Akzibu będą zawodne dla królów Izraela.”. Uzasadnienie: לָכֵן תִּתְּנִי שִׁלּוּחִים עַל מוֹרֶשֶׁת גַּת jako „dlatego dasz dary pożegnalne dla Moreszet-Gat” — שִׁלּוּחִים i przyimek עַל do decyzji Prezesa; בָּתֵּי אַכְזִיב לְאַכְזָב לְמַלְכֵי יִשְׂרָאֵל jako „domy Akzibu będą zwodnicze dla królów Izraela” — gra dźwięków אַכְזִיב i אַכְזָב zostaje w transliteracji nazwy. Status: YELLOW.\n\n### YELLOW 18 — dziedzic dla Mareszy; chwała Izraela do Adullam (werset piętnasty)\nPropozycja: „Jeszcze sprowadzę na ciebie dziedzica, mieszkanko Mareszy; aż do Adullam przyjdzie chwała Izraela.” (rekomenduję). Alternatywa: „Jeszcze przyprowadzę na ciebie zdobywcę, mieszkanko Mareszy; chwała Izraela przyjdzie aż do Adullam.”. Uzasadnienie: עוֹד הַיֹּרֵשׁ אָבִי לָךְ יוֹשֶׁבֶת מָרֵשָׁה jako „jeszcze sprowadzę na ciebie dziedzica, mieszkanko Mareszy” — הַיֹּרֵשׁ jako „dziedzic”, do decyzji Prezesa; עַד־עֲדֻלָּם יָבוֹא כְּבוֹד יִשְׂרָאֵל jako „aż do Adullam przyjdzie chwała Izraela”; przy nazwie עֲדֻלָּם plik ma noty o odczytaniu, Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 19 — ogolenie i łysina jak orzeł; synowie na wygnaniu (werset szesnasty)\nPropozycja: „Ogol się i ostrzyż się z powodu synów twojej rozkoszy; poszerz swoją łysinę jak orzeł, bo odeszli od ciebie na wygnanie.” (rekomenduję). Alternatywa: „Ogol głowę i ostrzyż włosy z powodu synów, których miłowałaś; uczyń łysinę szeroką jak u sępa, bo poszli od ciebie na wygnanie.”. Uzasadnienie: קָרְחִי וָגֹזִּי עַל־בְּנֵי תַעֲנוּגָיִךְ jako „ogol się i ostrzyż się z powodu synów twojej rozkoszy” — rozkazy w formie żeńskiej liczby pojedynczej; הַרְחִיבִי קָרְחָתֵךְ כַּנֶּשֶׁר jako „poszerz swoją łysinę jak orzeł” — נֶשֶׁר do decyzji Prezesa; כִּי גָלוּ מִמֵּךְ jako „bo odeszli od ciebie na wygnanie”; po wersecie w pliku stoi znak samekh. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MIC.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od słowa PANA do Micheasza Moreszetyty i wezwania ludów oraz ziemi do słuchania, bo Pan PAN jest świadkiem ze swojej świętej świątyni. Potem PAN wychodzi ze swojego miejsca i stąpa po wyżynach ziemi, góry topią się jak wosk, a przestępstwo Jakuba ma imiona: Samaria i Jerozolima. Prorok lamentuje boso i nago, a miasta Judy słyszą swoje imiona jedno po drugim, aż do ogolenia z powodu synów odchodzących na wygnanie.\n\nPytania: Czy słucham, gdy Pan PAN jest świadkiem? Czy lamentuję nad raną ludu, czy tylko ją ogłaszam innym?\n\nGest na dziś: zatrzymaj się dziś w ciszy przed Bogiem i nazwij po imieniu jedną ranę, o której wiesz, zamiast o niej milczeć.\n\nModlitwa: Panie PANIE, świadku ze swojej świętej świątyni, naucz mnie słuchać Twojego słowa i lamentować nad tym, co Ciebie boli. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
