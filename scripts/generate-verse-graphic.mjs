@@ -910,7 +910,7 @@ export async function generateVerseGraphic(input = {}, options = {}) {
  * 1:1 (1080×1080), głęboka czerń (#000000), pomarańcz Christian Culture (#FF7A00),
  * duża biała typografia szeryfowa (wyrównana do lewej), pomarańczowa pigułka referencji
  * oraz oficjalny kod QR Biblia Christian Culture (images/werset-dnia/biblia-cc-qr.png)
- * i logo Biblia Christian Culture (images/werset-dnia/biblia-cc-logo-orange.png).
+ * i przezroczysty krzyż Christian Culture (images/werset-dnia/biblia-cc-cross-orange.png).
  */
 async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) {
   const ORANGE = '#FF7A00';
@@ -966,13 +966,16 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
     })
     .join('\n      ');
 
+  const crossPath = path.join(rootDir, 'images', 'werset-dnia', 'biblia-cc-cross-orange.png');
+  const crossIncluded = fs.existsSync(crossPath);
   const logoPath = path.join(rootDir, 'images', 'werset-dnia', 'biblia-cc-logo-orange.png');
-  const logoIncluded = fs.existsSync(logoPath);
-  const orangeLineX2 = logoIncluded ? 824 : 862;
-  const fallbackBookSvg = logoIncluded
+  const logoIncluded = !crossIncluded && fs.existsSync(logoPath);
+  const hasBrandMark = crossIncluded || logoIncluded;
+  const orangeLineX2 = crossIncluded ? 856 : (logoIncluded ? 824 : 862);
+  const fallbackBookSvg = hasBrandMark
     ? ''
     : `
-    <!-- Ikona otwartej Biblii (fallback, gdy brak logo PNG) -->
+    <!-- Ikona otwartej Biblii (fallback, gdy brak krzyża/logo PNG) -->
     <g transform="translate(894, 86)" fill="none" stroke="${ORANGE}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
       <path d="M6 16 C20 9 36 11 45 20 C54 11 70 9 84 16 V68 C70 61 54 63 45 72 C36 63 20 61 6 68 Z"/>
       <line x1="45" y1="20" x2="45" y2="72"/>
@@ -1009,7 +1012,15 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
   </svg>`;
 
   const composites = [{ input: Buffer.from(svgOverlay), top: 0, left: 0 }];
-  if (logoIncluded) {
+  if (crossIncluded) {
+    const crossBuf = await sharp(crossPath)
+      .trim()
+      .resize({ width: 136, height: 184, fit: 'inside' })
+      .toBuffer({ resolveWithObject: true });
+    const crossLeft = 998 - crossBuf.info.width;
+    const crossTop = 48;
+    composites.push({ input: crossBuf.data, top: crossTop, left: crossLeft });
+  } else if (logoIncluded) {
     const logoBuf = await sharp(logoPath)
       .trim()
       .resize({ width: 142, height: 142, fit: 'inside' })
@@ -1039,7 +1050,7 @@ async function composeBlackOrangeVerseCard(info, scene, rootDir = DEFAULT_ROOT) 
     .jpeg({ quality: 94, progressive: true })
     .toBuffer();
 
-  return { finalBuffer, qrIncluded, logoIncluded };
+  return { finalBuffer, qrIncluded, crossIncluded, logoIncluded };
 }
 
   const { scene, bgPath: thematicBgPath, hash } = selectThematicScene(info, rootDir);
