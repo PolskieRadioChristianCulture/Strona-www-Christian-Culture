@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JON",
+  "slug": "jonasza",
+  "bookName": "Księga Jonasza",
+  "shortRef": "Jon 3",
+  "chapter": 3,
+  "chapterTitle": "Księga Jonasza — Rozdział 3",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.75.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JON2-MIC7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jonasza/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowo PANA drugi raz",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Jonasz w Niniwie; czterdzieści dni",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Post miasta i króla",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Wołanie z mocą; zawrócenie ze złej drogi",
+      "startVerse": 8,
+      "endVerse": 9
+    },
+    {
+      "title": "Bóg zobaczył ich czyny",
+      "startVerse": 10,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "JON.3.1",
+      "number": 1,
+      "text": "I było słowo PANA do Jonasza drugi raz, mówiąc:",
+      "sourceRefs": [
+        "orig.JON.3.1"
+      ]
+    },
+    {
+      "id": "JON.3.2",
+      "number": 2,
+      "text": "Wstań, idź do Niniwy, wielkiego miasta, i wołaj do niego wołaniem, które ja mówię do ciebie.",
+      "sourceRefs": [
+        "orig.JON.3.2"
+      ]
+    },
+    {
+      "id": "JON.3.3",
+      "number": 3,
+      "text": "I wstał Jonasz i poszedł do Niniwy według słowa PANA. A Niniwa była miastem wielkim dla Boga, na trzy dni drogi.",
+      "sourceRefs": [
+        "orig.JON.3.3"
+      ]
+    },
+    {
+      "id": "JON.3.4",
+      "number": 4,
+      "text": "I zaczął Jonasz wchodzić do miasta na jeden dzień drogi, i wołał, i powiedział: Jeszcze czterdzieści dni, a Niniwa będzie obalona.",
+      "sourceRefs": [
+        "orig.JON.3.4"
+      ]
+    },
+    {
+      "id": "JON.3.5",
+      "number": 5,
+      "text": "I uwierzyli ludzie Niniwy Bogu, i ogłosili post, i włożyli wory, od największego z nich aż do najmniejszego z nich.",
+      "sourceRefs": [
+        "orig.JON.3.5"
+      ]
+    },
+    {
+      "id": "JON.3.6",
+      "number": 6,
+      "text": "I doszło słowo do króla Niniwy, i wstał ze swojego tronu, i zdjął z siebie swój płaszcz, i okrył się worem, i usiadł na popiele.",
+      "sourceRefs": [
+        "orig.JON.3.6"
+      ]
+    },
+    {
+      "id": "JON.3.7",
+      "number": 7,
+      "text": "I ogłosił i powiedział w Niniwie z rozkazu króla i jego wielkich, mówiąc: Człowiek i zwierzę, bydło i trzoda, niech niczego nie kosztują, niech się nie pasą i niech nie piją wody.",
+      "sourceRefs": [
+        "orig.JON.3.7"
+      ]
+    },
+    {
+      "id": "JON.3.8",
+      "number": 8,
+      "text": "I niech okryją się worami, człowiek i zwierzę, i niech wołają do Boga z mocą, i niech każdy zawróci ze swojej złej drogi i od przemocy, która jest w ich dłoniach.",
+      "sourceRefs": [
+        "orig.JON.3.8"
+      ]
+    },
+    {
+      "id": "JON.3.9",
+      "number": 9,
+      "text": "Kto wie? Może Bóg zawróci i zlituje się, i zawróci od płomienia swojego gniewu, i nie zginiemy.",
+      "sourceRefs": [
+        "orig.JON.3.9"
+      ]
+    },
+    {
+      "id": "JON.3.10",
+      "number": 10,
+      "text": "I zobaczył Bóg ich czyny, że zawrócili ze swojej złej drogi, i ulitował się Bóg nad złem, które powiedział, że im uczyni, i nie uczynił.",
+      "sourceRefs": [
+        "orig.JON.3.10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JON.3.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֧י דְבַר־יְהוָ֛ה אֶל־יוֹנָ֖ה שֵׁנִ֥ית לֵאמֹֽר ׃ Lematy: וַיְהִ֧י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֛ה (3068; HNp); אֶל (413; HR); יוֹנָ֖ה (3124; HNp); שֵׁנִ֥ית (8145; HAofsa); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.JON.3.2",
+      "verseNumber": 2,
+      "text": "ק֛וּם לֵ֥ךְ אֶל־נִֽינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה וִּקְרָ֤א אֵלֶ֨יהָ֙ אֶת־הַקְּרִיאָ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֥ר אֵלֶֽיךָ ׃ Lematy: ק֛וּם (6965 b; HVqv2ms); לֵ֥ךְ (3212; HVqv2ms); אֶל (413; HR); נִֽינְוֵ֖ה (5210; HNp); הָעִ֣יר (d/5892 b; HTd/Ncfsa); הַגְּדוֹלָ֑ה (d/1419 a; HTd/Aafsa); וִּקְרָ֤א (c/7121; HC/Vqv2ms); אֵלֶ֨יהָ֙ (413; HR/Sp3fs); אֶת (853; HTo); הַקְּרִיאָ֔ה (d/7150; HTd/Ncfsa); אֲשֶׁ֥ר (834 a; HTr); אָנֹכִ֖י (595; HPp1cs); דֹּבֵ֥ר (1696; HVqrmsa); אֵלֶֽיךָ (413; HR/Sp2ms)."
+    },
+    {
+      "id": "orig.JON.3.3",
+      "verseNumber": 3,
+      "text": "וַיָּ֣קָם יוֹנָ֗ה וַיֵּ֛לֶךְ אֶל־נִֽינְוֶ֖ה כִּדְבַ֣ר יְהוָ֑ה וְנִֽינְוֵ֗ה הָיְתָ֤ה עִיר־גְּדוֹלָה֙ לֵֽאלֹהִ֔ים מַהֲלַ֖ךְ שְׁלֹ֥שֶׁת יָמִֽים ׃ Lematy: וַיָּ֣קָם (c/6965 b; HC/Vqw3ms); יוֹנָ֗ה (3124; HNp); וַיֵּ֛לֶךְ (c/3212; HC/Vqw3ms); אֶל (413; HR); נִֽינְוֶ֖ה (5210; HNp); כִּדְבַ֣ר (k/1697; HR/Ncmsc); יְהוָ֑ה (3068; HNp); וְנִֽינְוֵ֗ה (c/5210; HC/Np); הָיְתָ֤ה (1961; HVqp3fs); עִיר (5892 b; HNcfsa); גְּדוֹלָה֙ (1419 a; HAafsa); לֵֽאלֹהִ֔ים (l/430; HR/Ncmpa); מַהֲלַ֖ךְ (4109; HNcmsc); שְׁלֹ֥שֶׁת (7969; HAcmsc); יָמִֽים (3117; HNcmpa)."
+    },
+    {
+      "id": "orig.JON.3.4",
+      "verseNumber": 4,
+      "text": "וַיָּ֤חֶל יוֹנָה֙ לָב֣וֹא בָעִ֔יר מַהֲלַ֖ךְ י֣וֹם אֶחָ֑ד וַיִּקְרָא֙ וַיֹּאמַ֔ר ע֚וֹד אַרְבָּעִ֣ים י֔וֹם וְנִֽינְוֵ֖ה נֶהְפָּֽכֶת ׃ Lematy: וַיָּ֤חֶל (c/2490 c; HC/Vhw3ms); יוֹנָה֙ (3124; HNp); לָב֣וֹא (l/935; HR/Vqc); בָעִ֔יר (b/5892 b; HRd/Ncfsa); מַהֲלַ֖ךְ (4109; HNcmsc); י֣וֹם (3117; HNcmsa); אֶחָ֑ד (259; HAcmsa); וַיִּקְרָא֙ (c/7121; HC/Vqw3ms); וַיֹּאמַ֔ר (c/559; HC/Vqw3ms); ע֚וֹד (5750; HD); אַרְבָּעִ֣ים (705; HAcbpa); י֔וֹם (3117; HNcmsa); וְנִֽינְוֵ֖ה (c/5210; HC/Np); נֶהְפָּֽכֶת (2015; HVNrfsa)."
+    },
+    {
+      "id": "orig.JON.3.5",
+      "verseNumber": 5,
+      "text": "וַֽיַּאֲמִ֛ינוּ אַנְשֵׁ֥י נִֽינְוֵ֖ה בֵּֽאלֹהִ֑ים וַיִּקְרְאוּ־צוֹם֙ וַיִּלְבְּשׁ֣וּ שַׂקִּ֔ים מִגְּדוֹלָ֖ם וְעַד־קְטַנָּֽם ׃ Lematy: וַֽיַּאֲמִ֛ינוּ (c/539; HC/Vhw3mp); אַנְשֵׁ֥י (376; HNcmpc); נִֽינְוֵ֖ה (5210; HNp); בֵּֽאלֹהִ֑ים (b/430; HR/Ncmpa); וַיִּקְרְאוּ (c/7121; HC/Vqw3mp); צוֹם֙ (6685; HNcmsa); וַיִּלְבְּשׁ֣וּ (c/3847; HC/Vqw3mp); שַׂקִּ֔ים (8242; HNcmpa); מִגְּדוֹלָ֖ם (m/1419 a; HR/Aamsc/Sp3mp); וְעַד (c/5704; HR/R); קְטַנָּֽם (6996 a; HAamsc/Sp3mp)."
+    },
+    {
+      "id": "orig.JON.3.6",
+      "verseNumber": 6,
+      "text": "וַיִּגַּ֤ע הַדָּבָר֙ אֶל־מֶ֣לֶך נִֽינְוֵ֔ה וַיָּ֨קָם֙ מִכִּסְא֔וֹ וַיַּעֲבֵ֥ר אַדַּרְתּ֖וֹ מֵֽעָלָ֑יו וַיְכַ֣ס שַׂ֔ק וַיֵּ֖שֶׁב עַל־הָאֵֽפֶר ׃ Lematy: וַיִּגַּ֤ע (c/5060; HC/Vqw3ms); הַדָּבָר֙ (d/1697; HTd/Ncmsa); אֶל (413; HR); מֶ֣לֶך (4428; HNcmsc); נִֽינְוֵ֔ה (5210; HNp); וַיָּ֨קָם֙ (c/6965 b; HC/Vqw3ms); מִכִּסְא֔וֹ (m/3678; HR/Ncmsc/Sp3ms); וַיַּעֲבֵ֥ר (c/5674 a; HC/Vhw3ms); אַדַּרְתּ֖וֹ (155; HNcfsc/Sp3ms); מֵֽעָלָ֑יו (m/5921 a; HR/R/Sp3ms); וַיְכַ֣ס (c/3680; HC/Vpw3ms); שַׂ֔ק (8242; HNcmsa); וַיֵּ֖שֶׁב (c/3427; HC/Vqw3ms); עַל (5921 a; HR); הָאֵֽפֶר (d/665; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.JON.3.7",
+      "verseNumber": 7,
+      "text": "וַיַּזְעֵ֗ק וַיֹּ֨אמֶר֙ בְּנִֽינְוֵ֔ה מִטַּ֧עַם הַמֶּ֛לֶךְ וּגְדֹלָ֖יו לֵאמֹ֑ר הָאָדָ֨ם וְהַבְּהֵמָ֜ה הַבָּקָ֣ר וְהַצֹּ֗אן אַֽל־יִטְעֲמוּ֙ מְא֔וּמָה אַ֨ל־יִרְע֔וּ וּמַ֖יִם אַל־יִשְׁתּֽוּ ׃ Lematy: וַיַּזְעֵ֗ק (c/2199; HC/Vhw3ms); וַיֹּ֨אמֶר֙ (c/559; HC/Vqw3ms); בְּנִֽינְוֵ֔ה (b/5210; HR/Np); מִטַּ֧עַם (m/2940; HR/Ncmsc); הַמֶּ֛לֶךְ (d/4428; HTd/Ncmsa); וּגְדֹלָ֖יו (c/1419 a; HC/Aampc/Sp3ms); לֵאמֹ֑ר (l/559; HR/Vqc); הָאָדָ֨ם (d/120; HTd/Ncmsa); וְהַבְּהֵמָ֜ה (c/d/929; HC/Td/Ncfsa); הַבָּקָ֣ר (d/1241; HTd/Ncbsa); וְהַצֹּ֗אן (c/d/6629; HC/Td/Ncbsa); אַֽל (408; HTn); יִטְעֲמוּ֙ (2938; HVqj3mp); מְא֔וּמָה (3972; HNcfsa); אַ֨ל (408; HTn); יִרְע֔וּ (7462 b; HVqj3mp); וּמַ֖יִם (c/4325; HC/Ncmsa); אַל (408; HTn); יִשְׁתּֽוּ (8354; HVqj3mp)."
+    },
+    {
+      "id": "orig.JON.3.8",
+      "verseNumber": 8,
+      "text": "וְיִתְכַּסּ֣וּ שַׂקִּ֗ים הָֽאָדָם֙ וְהַבְּהֵמָ֔ה וְיִקְרְא֥וּ אֶל־אֱלֹהִ֖ים בְּחָזְקָ֑ה וְיָשֻׁ֗בוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָֽרָעָ֔ה וּמִן־הֶחָמָ֖ס אֲשֶׁ֥ר בְּכַפֵּיהֶֽם ׃ Lematy: וְיִתְכַּסּ֣וּ (c/3680; HC/Vti3mp); שַׂקִּ֗ים (8242; HNcmpa); הָֽאָדָם֙ (d/120; HTd/Ncmsa); וְהַבְּהֵמָ֔ה (c/d/929; HC/Td/Ncfsa); וְיִקְרְא֥וּ (c/7121; HC/Vqi3mp); אֶל (413; HR); אֱלֹהִ֖ים (430; HNcmpa); בְּחָזְקָ֑ה (b/2394; HR/Ncfsa); וְיָשֻׁ֗בוּ (c/7725; HC/Vqi3mp); אִ֚ישׁ (376; HNcmsa); מִדַּרְכּ֣וֹ (m/1870; HR/Ncbsc/Sp3ms); הָֽרָעָ֔ה (d/7451 c; HTd/Aafsa); וּמִן (c/4480 a; HC/R); הֶחָמָ֖ס (d/2555; HTd/Ncmsa); אֲשֶׁ֥ר (834 a; HTr); בְּכַפֵּיהֶֽם (b/3709; HR/Ncfdc/Sp3mp)."
+    },
+    {
+      "id": "orig.JON.3.9",
+      "verseNumber": 9,
+      "text": "מִֽי־יוֹדֵ֣עַ יָשׁ֔וּב וְנִחַ֖ם הָאֱלֹהִ֑ים וְשָׁ֛ב מֵחֲר֥וֹן אַפּ֖וֹ וְלֹ֥א נֹאבֵֽד ׃ Lematy: מִֽי (4310; HTi); יוֹדֵ֣עַ (3045; HVqrmsa); יָשׁ֔וּב (7725; HVqi3ms); וְנִחַ֖ם (c/5162; HC/VNq3ms); הָאֱלֹהִ֑ים (d/430; HTd/Ncmpa); וְשָׁ֛ב (c/7725; HC/Vqq3ms); מֵחֲר֥וֹן (m/2740; HR/Ncmsc); אַפּ֖וֹ (639; HNcmsc/Sp3ms); וְלֹ֥א (c/3808; HC/Tn); נֹאבֵֽד (6; HVqi1cp)."
+    },
+    {
+      "id": "orig.JON.3.10",
+      "verseNumber": 10,
+      "text": "וַיַּ֤רְא הָֽאֱלֹהִים֙ אֶֽת־מַ֣עֲשֵׂיהֶ֔ם כִּי־שָׁ֖בוּ מִדַּרְכָּ֣ם הָרָעָ֑ה וַיִּנָּ֣חֶם הָאֱלֹהִ֗ים עַל־הָרָעָ֛ה אֲשֶׁר־דִּבֶּ֥ר לַעֲשׂוֹת־לָהֶ֖ם וְלֹ֥א עָשָֽׂה ׃ Lematy: וַיַּ֤רְא (c/7200; HC/Vqw3ms); הָֽאֱלֹהִים֙ (d/430; HTd/Ncmpa); אֶֽת (853; HTo); מַ֣עֲשֵׂיהֶ֔ם (4639; HNcmpc/Sp3mp); כִּי (3588 a; HC); שָׁ֖בוּ (7725; HVqp3cp); מִדַּרְכָּ֣ם (m/1870; HR/Ncbsc/Sp3mp); הָרָעָ֑ה (d/7451 c; HTd/Aafsa); וַיִּנָּ֣חֶם (c/5162; HC/VNw3ms); הָאֱלֹהִ֗ים (d/430; HTd/Ncmpa); עַל (5921 a; HR); הָרָעָ֛ה (d/7451 c; HTd/Ncfsa); אֲשֶׁר (834 a; HTr); דִּבֶּ֥ר (1696; HVpp3ms); לַעֲשׂוֹת (l/6213 a; HR/Vqc); לָהֶ֖ם (l; HR/Sp3mp); וְלֹ֥א (c/3808; HC/Tn); עָשָֽׂה (6213 a; HVqp3ms)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JON.3",
+      "title": "Warstwa Głębia",
+      "text": "- וַיְהִ֧י דְבַר־יְהוָ֛ה אֶל־יוֹנָ֖ה שֵׁנִ֥ית לֵאמֹֽר ׃ (werset pierwszy) oddano „I było słowo PANA do Jonasza drugi raz, mówiąc:” — karta decyzji YELLOW poniżej.\n- ק֛וּם לֵ֥ךְ אֶל־נִֽינְוֵ֖ה הָעִ֣יר הַגְּדוֹלָ֑ה וִּקְרָ֤א אֵלֶ֨יהָ֙ אֶת־הַקְּרִיאָ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֥ר אֵלֶֽיךָ ׃ (werset drugi) oddano „Wstań, idź do Niniwy, wielkiego miasta, i wołaj do niego wołaniem, które ja mówię do ciebie.” — karta decyzji YELLOW poniżej.\n- וַיָּ֣קָם יוֹנָ֗ה וַיֵּ֛לֶךְ אֶל־נִֽינְוֶ֖ה כִּדְבַ֣ר יְהוָ֑ה וְנִֽינְוֵ֗ה הָיְתָ֤ה עִיר־גְּדוֹלָה֙ לֵֽאלֹהִ֔ים מַהֲלַ֖ךְ שְׁלֹ֥שֶׁת יָמִֽים ׃ (werset trzeci) oddano „I wstał Jonasz i poszedł do Niniwy według słowa PANA. A Niniwa była miastem wielkim dla Boga, na trzy dni drogi.” — karta decyzji YELLOW poniżej.\n- וַיָּ֤חֶל יוֹנָה֙ לָב֣וֹא בָעִ֔יר מַהֲלַ֖ךְ י֣וֹם אֶחָ֑ד וַיִּקְרָא֙ וַיֹּאמַ֔ר ע֚וֹד אַרְבָּעִ֣ים י֔וֹם וְנִֽינְוֵ֖ה נֶהְפָּֽכֶת ׃ (werset czwarty) oddano „I zaczął Jonasz wchodzić do miasta na jeden dzień drogi, i wołał, i powiedział: Jeszcze czterdzieści dni, a Niniwa będzie obalona.” — karta decyzji YELLOW poniżej.\n- וַֽיַּאֲמִ֛ינוּ אַנְשֵׁ֥י נִֽינְוֵ֖ה בֵּֽאלֹהִ֑ים וַיִּקְרְאוּ־צוֹם֙ וַיִּלְבְּשׁ֣וּ שַׂקִּ֔ים מִגְּדוֹלָ֖ם וְעַד־קְטַנָּֽם ׃ (werset piąty) oddano „I uwierzyli ludzie Niniwy Bogu, i ogłosili post, i włożyli wory, od największego z nich aż do najmniejszego z nich.” — karta decyzji YELLOW poniżej.\n- וַיִּגַּ֤ע הַדָּבָר֙ אֶל־מֶ֣לֶך נִֽינְוֵ֔ה וַיָּ֨קָם֙ מִכִּסְא֔וֹ וַיַּעֲבֵ֥ר אַדַּרְתּ֖וֹ מֵֽעָלָ֑יו וַיְכַ֣ס שַׂ֔ק וַיֵּ֖שֶׁב עַל־הָאֵֽפֶר ׃ (werset szósty) oddano „I doszło słowo do króla Niniwy, i wstał ze swojego tronu, i zdjął z siebie swój płaszcz, i okrył się worem, i usiadł na popiele.” — karta decyzji YELLOW poniżej.\n- וַיַּזְעֵ֗ק וַיֹּ֨אמֶר֙ בְּנִֽינְוֵ֔ה מִטַּ֧עַם הַמֶּ֛לֶךְ וּגְדֹלָ֖יו לֵאמֹ֑ר הָאָדָ֨ם וְהַבְּהֵמָ֜ה הַבָּקָ֣ר וְהַצֹּ֗אן אַֽל־יִטְעֲמוּ֙ מְא֔וּמָה אַ֨ל־יִרְע֔וּ וּמַ֖יִם אַל־יִשְׁתּֽוּ ׃ (werset siódmy) oddano „I ogłosił i powiedział w Niniwie z rozkazu króla i jego wielkich, mówiąc: Człowiek i zwierzę, bydło i trzoda, niech niczego nie kosztują, niech się nie pasą i niech nie piją wody.” — karta decyzji YELLOW poniżej.\n- וְיִתְכַּסּ֣וּ שַׂקִּ֗ים הָֽאָדָם֙ וְהַבְּהֵמָ֔ה וְיִקְרְא֥וּ אֶל־אֱלֹהִ֖ים בְּחָזְקָ֑ה וְיָשֻׁ֗בוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָֽרָעָ֔ה וּמִן־הֶחָמָ֖ס אֲשֶׁ֥ר בְּכַפֵּיהֶֽם ׃ (werset ósmy) oddano „I niech okryją się worami, człowiek i zwierzę, i niech wołają do Boga z mocą, i niech każdy zawróci ze swojej złej drogi i od przemocy, która jest w ich dłoniach.” — karta decyzji YELLOW poniżej.\n- מִֽי־יוֹדֵ֣עַ יָשׁ֔וּב וְנִחַ֖ם הָאֱלֹהִ֑ים וְשָׁ֛ב מֵחֲר֥וֹן אַפּ֖וֹ וְלֹ֥א נֹאבֵֽד ׃ (werset dziewiąty) oddano „Kto wie? Może Bóg zawróci i zlituje się, i zawróci od płomienia swojego gniewu, i nie zginiemy.” — karta decyzji YELLOW poniżej.\n- וַיַּ֤רְא הָֽאֱלֹהִים֙ אֶֽת־מַ֣עֲשֵׂיהֶ֔ם כִּי־שָׁ֖בוּ מִדַּרְכָּ֣ם הָרָעָ֑ה וַיִּנָּ֣חֶם הָאֱלֹהִ֗ים עַל־הָרָעָ֛ה אֲשֶׁר־דִּבֶּ֥ר לַעֲשׂוֹת־לָהֶ֖ם וְלֹ֥א עָשָֽׂה ׃ (werset dziesiąty) oddano „I zobaczył Bóg ich czyny, że zawrócili ze swojej złej drogi, i ulitował się Bóg nad złem, które powiedział, że im uczyni, i nie uczynił.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 2 razy, a forma יְהוִה (lemat Strong 3069) nie występuje — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — słowo PANA do Jonasza drugi raz (werset pierwszy)\nPropozycja: „I było słowo PANA do Jonasza drugi raz, mówiąc:” (rekomenduję). Alternatywa: „I PAN przemówił do Jonasza po raz drugi:”. Uzasadnienie: וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה שֵׁנִית לֵאמֹר jako „i było słowo PANA do Jonasza drugi raz, mówiąc”, imię JHWH (Strong 3068) jako PAN, jak w rozdziale pierwszym Księgi Jonasza. Status: YELLOW.\n\n### YELLOW 2 — wstań, idź do Niniwy; wołaj wołaniem (werset drugi)\nPropozycja: „Wstań, idź do Niniwy, wielkiego miasta, i wołaj do niego wołaniem, które ja mówię do ciebie.” (rekomenduję). Alternatywa: „Wstań, wyrusz do Niniwy, tego wielkiego miasta, i głoś w nim przesłanie, które ci mówię.”. Uzasadnienie: קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה jako „wstań, idź do Niniwy, wielkiego miasta”; וּקְרָא אֵלֶיהָ אֶת־הַקְּרִיאָה jako „i wołaj do niego wołaniem” — zaimek żeński odnosi się do miasta, oddano „do niego”, do decyzji Prezesa; w pliku przy formie וּקְרָא stoi nota o nieoczekiwanym odczytaniu, Przekład czyta tekst pliku bez zmian; אֲשֶׁר אָנֹכִי דֹּבֵר אֵלֶיךָ jako „które ja mówię do ciebie”. Status: YELLOW.\n\n### YELLOW 3 — Jonasz poszedł według słowa PANA; miasto wielkie dla Boga (werset trzeci)\nPropozycja: „I wstał Jonasz i poszedł do Niniwy według słowa PANA. A Niniwa była miastem wielkim dla Boga, na trzy dni drogi.” (rekomenduję). Alternatywa: „I Jonasz wstał i poszedł do Niniwy zgodnie ze słowem PANA. A Niniwa była miastem bardzo wielkim, na trzy dni drogi.”. Uzasadnienie: וַיָּקָם יוֹנָה וַיֵּלֶךְ אֶל־נִינְוֶה כִּדְבַר יְהוָה jako „i wstał Jonasz i poszedł do Niniwy według słowa PANA”, imię JHWH jako PAN — w pliku nazwa miasta ma tu zapis נִינְוֶה i notę o nieoczekiwanym odczytaniu, Przekład czyta tekst pliku bez zmian; וְנִינְוֵה הָיְתָה עִיר־גְּדוֹלָה לֵאלֹהִים jako „a Niniwa była miastem wielkim dla Boga” — dosłownie „wielkim dla Boga”, idiom wielkości, do decyzji Prezesa, czy zostawić dosłowność, czy oddać jako „bardzo wielkim”; מַהֲלַךְ שְׁלֹשֶׁת יָמִים jako „na trzy dni drogi”, liczby zapisane słownie. Status: YELLOW.\n\n### YELLOW 4 — jeden dzień drogi; jeszcze czterdzieści dni; obalona (werset czwarty)\nPropozycja: „I zaczął Jonasz wchodzić do miasta na jeden dzień drogi, i wołał, i powiedział: Jeszcze czterdzieści dni, a Niniwa będzie obalona.” (rekomenduję). Alternatywa: „Jonasz zaczął wchodzić do miasta, przeszedł jeden dzień drogi i wołał: Jeszcze czterdzieści dni, a Niniwa zostanie zniszczona.”. Uzasadnienie: וַיָּחֶל יוֹנָה לָבוֹא בָעִיר מַהֲלַךְ יוֹם אֶחָד jako „i zaczął Jonasz wchodzić do miasta na jeden dzień drogi”; וַיִּקְרָא וַיֹּאמַר jako „i wołał, i powiedział”; עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת jako „jeszcze czterdzieści dni, a Niniwa będzie obalona” — נֶהְפָּכֶת to imiesłów formy biernej: przewrócona, obalona, liczby zapisane słownie. Status: YELLOW.\n\n### YELLOW 5 — ludzie Niniwy uwierzyli Bogu; post i wory (werset piąty)\nPropozycja: „I uwierzyli ludzie Niniwy Bogu, i ogłosili post, i włożyli wory, od największego z nich aż do najmniejszego z nich.” (rekomenduję). Alternatywa: „A mieszkańcy Niniwy uwierzyli Bogu, ogłosili post i włożyli wory, od największego do najmniejszego.”. Uzasadnienie: וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים jako „i uwierzyli ludzie Niniwy Bogu”; וַיִּקְרְאוּ־צוֹם jako „i ogłosili post” — dosłownie „wołali post”; וַיִּלְבְּשׁוּ שַׂקִּים מִגְּדוֹלָם וְעַד־קְטַנָּם jako „i włożyli wory, od największego z nich aż do najmniejszego z nich”. Status: YELLOW.\n\n### YELLOW 6 — słowo doszło do króla; tron, płaszcz, wór, popiół (werset szósty)\nPropozycja: „I doszło słowo do króla Niniwy, i wstał ze swojego tronu, i zdjął z siebie swój płaszcz, i okrył się worem, i usiadł na popiele.” (rekomenduję). Alternatywa: „Gdy wieść doszła do króla Niniwy, wstał ze swojego tronu, zdjął swój płaszcz, okrył się worem i usiadł w popiele.”. Uzasadnienie: וַיִּגַּע הַדָּבָר אֶל־מֶלֶךְ נִינְוֵה jako „i doszło słowo do króla Niniwy” — przy formie מֶלֶךְ w pliku stoi nota o nieoczekiwanym odczytaniu, Przekład czyta tekst pliku bez zmian; וַיָּקָם מִכִּסְאוֹ jako „i wstał ze swojego tronu”; וַיַּעֲבֵר אַדַּרְתּוֹ מֵעָלָיו jako „i zdjął z siebie swój płaszcz” — dosłownie „przeniósł swój płaszcz znad siebie”; וַיְכַס שַׂק וַיֵּשֶׁב עַל־הָאֵפֶר jako „i okrył się worem, i usiadł na popiele”. Status: YELLOW.\n\n### YELLOW 7 — ogłoszenie z rozkazu króla; trzy zakazy (werset siódmy)\nPropozycja: „I ogłosił i powiedział w Niniwie z rozkazu króla i jego wielkich, mówiąc: Człowiek i zwierzę, bydło i trzoda, niech niczego nie kosztują, niech się nie pasą i niech nie piją wody.” (rekomenduję). Alternatywa: „I kazał ogłosić w Niniwie z postanowienia króla i jego możnych: Człowiek i zwierzę, bydło i trzoda niech niczego nie jedzą, niech się nie pasą ani nie piją wody.”. Uzasadnienie: וַיַּזְעֵק וַיֹּאמֶר בְּנִינְוֵה jako „i ogłosił i powiedział w Niniwie”; מִטַּעַם הַמֶּלֶךְ וּגְדֹלָיו לֵאמֹר jako „z rozkazu króla i jego wielkich, mówiąc” — טַעַם to postanowienie, rozkaz, do decyzji Prezesa; הָאָדָם וְהַבְּהֵמָה הַבָּקָר וְהַצֹּאן jako „człowiek i zwierzę, bydło i trzoda”; trzy zakazy z negacją אַל: אַל־יִטְעֲמוּ מְאוּמָה jako „niech niczego nie kosztują”, אַל־יִרְעוּ jako „niech się nie pasą”, וּמַיִם אַל־יִשְׁתּוּ jako „i niech nie piją wody”. Status: YELLOW.\n\n### YELLOW 8 — wory na ludziach i zwierzętach; wołanie z mocą; zawrócenie (werset ósmy)\nPropozycja: „I niech okryją się worami, człowiek i zwierzę, i niech wołają do Boga z mocą, i niech każdy zawróci ze swojej złej drogi i od przemocy, która jest w ich dłoniach.” (rekomenduję). Alternatywa: „Niech ludzie i zwierzęta okryją się worami i wołają do Boga usilnie; niech każdy odwróci się od swojej złej drogi i od przemocy w swoich rękach.”. Uzasadnienie: וְיִתְכַּסּוּ שַׂקִּים הָאָדָם וְהַבְּהֵמָה jako „i niech okryją się worami, człowiek i zwierzę”; וְיִקְרְאוּ אֶל־אֱלֹהִים בְּחָזְקָה jako „i niech wołają do Boga z mocą”; וְיָשֻׁבוּ אִישׁ מִדַּרְכּוֹ הָרָעָה jako „i niech każdy zawróci ze swojej złej drogi”; וּמִן־הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם jako „i od przemocy, która jest w ich dłoniach”. Status: YELLOW.\n\n### YELLOW 9 — kto wie; może Bóg zawróci i zlituje się; nie zginiemy (werset dziewiąty)\nPropozycja: „Kto wie? Może Bóg zawróci i zlituje się, i zawróci od płomienia swojego gniewu, i nie zginiemy.” (rekomenduję). Alternatywa: „Kto wie, czy Bóg nie zawróci i nie zmieni postanowienia, i nie odwróci się od płomienia swojego gniewu, abyśmy nie zginęli?”. Uzasadnienie: מִי־יוֹדֵעַ jako „kto wie?” — pytanie zachowano; יָשׁוּב וְנִחַם הָאֱלֹהִים jako „może Bóg zawróci i zlituje się” — נִחַם w formie nifal znaczy żałować, ulitować się, zmienić postanowienie, neutralność doktrynalna wymaga decyzji Prezesa między „zlituje się” a „zmieni postanowienie”; וְשָׁב מֵחֲרוֹן אַפּוֹ jako „i zawróci od płomienia swojego gniewu”; negację וְלֹא נֹאבֵד jako „i nie zginiemy”. Status: YELLOW.\n\n### YELLOW 10 — Bóg zobaczył ich czyny; ulitował się nad złem; nie uczynił (werset dziesiąty)\nPropozycja: „I zobaczył Bóg ich czyny, że zawrócili ze swojej złej drogi, i ulitował się Bóg nad złem, które powiedział, że im uczyni, i nie uczynił.” (rekomenduję). Alternatywa: „I Bóg zobaczył ich postępowanie, że zawrócili ze swojej złej drogi, i Bóg zmienił postanowienie co do zła, które zapowiedział im uczynić, i nie uczynił go.”. Uzasadnienie: וַיַּרְא הָאֱלֹהִים אֶת־מַעֲשֵׂיהֶם כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה jako „i zobaczył Bóg ich czyny, że zawrócili ze swojej złej drogi”; וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה אֲשֶׁר־דִּבֶּר לַעֲשׂוֹת־לָהֶם jako „i ulitował się Bóg nad złem, które powiedział, że im uczyni” — ta sama forma נִחַם co w wersecie dziewiątym, decyzja Prezesa powinna być spójna dla obu miejsc; negację וְלֹא עָשָׂה jako „i nie uczynił”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JON.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nSłowo PANA przychodzi do Jonasza drugi raz i tym razem Jonasz wstaje i idzie do Niniwy. Jedno wołanie o czterdziestu dniach — i ludzie Niniwy wierzą Bogu, ogłaszają post, król wstaje z tronu, siada na popiele, a post obejmuje nawet zwierzęta. Rozdział kończy się tym, że Bóg widzi ich czyny i nie czyni zła, które zapowiedział.\n\nPytania: Czy wstaję, gdy słowo przychodzi drugi raz? Z jakiej złej drogi mam dziś zawrócić?\n\nGest na dziś: zawróć dziś z jednej złej drogi konkretnym czynem, nie tylko słowem.\n\nModlitwa: Boże, dziękuję, że widzisz czyny zawrócenia. Daj mi serce, które wstaje i idzie tam, dokąd posyłasz. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
