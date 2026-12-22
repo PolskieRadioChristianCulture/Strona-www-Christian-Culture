@@ -376,7 +376,7 @@
         <div class="field">
           <label for="input-dla">Dla kogo jest to błogosławieństwo?</label>
           <input id="input-dla" name="dla" type="text" maxlength="40" autocomplete="off"
-                 placeholder="np. Agnieszka" enterkeyhint="next" />
+                 placeholder="np. Wioletta" enterkeyhint="next" />
         </div>
         <div class="field">
           <label for="input-od">Od kogo? <span class="opt">(opcjonalnie)</span></label>
@@ -387,7 +387,7 @@
         <p class="privacy">Imię znajduje się tylko w linku, który sam wyślesz. Niczego nie zapisujemy ani nie zbieramy — nie wpisuj danych wrażliwych.</p>
       </form>
 
-      <button class="example" id="example-btn" type="button">Zobacz przykład: błogosławieństwo dla Agnieszki</button>
+      <button class="example" id="example-btn" type="button">Zobacz przykład: błogosławieństwo dla Wioletty</button>
 
       <p class="quote-mini">„Niech <span class="pan">PAN</span> cię błogosławi i cię strzeże; niech <span class="pan">PAN</span> rozjaśni nad tobą swoje oblicze i okaże ci łaskę; niech <span class="pan">PAN</span> podniesie nad tobą swoje oblicze i da ci pokój.”</p>
       <p class="quote-ref">Czwarta Księga Mojżeszowa, rozdział szósty, wersety dwudziesty czwarty do dwudziestego szóstego — Biblia Christian Culture</p>
@@ -469,7 +469,7 @@
     var voc = null;
     if (VOCATIVE[lower]) voc = VOCATIVE[lower];
     else if (/^[a-ząćęłńóśźż]+$/i.test(first)) {
-      if (/a$/i.test(first) && first.length > 2) voc = capitalize(first.slice(0, -1) + "o");       /* Agnieszka -> Agnieszko, Maria -> Mario */
+      if (/a$/i.test(first) && first.length > 2) voc = capitalize(first.slice(0, -1) + "o");       /* Wioletta -> Wioletto, Maria -> Mario */
       else if (/(sz|cz|rz|ż|dż|j)$/i.test(first)) voc = capitalize(first + "u");                    /* Tomasz -> Tomaszu */
       else if (/ek$/i.test(first)) voc = capitalize(first.slice(0, -2) + "ku");                     /* Marek -> Marku */
       else if (/k$/i.test(first)) voc = capitalize(first + "u");                                    /* Henryk -> Henryku */
@@ -592,7 +592,7 @@
   });
 
   document.getElementById("example-btn").addEventListener("click", function () {
-    showBlessing("Agnieszka", "Czarek", true);
+    showBlessing("Wioletta", "Czarek", true);
   });
   document.getElementById("again-btn").addEventListener("click", showForm);
   document.getElementById("replay-btn").addEventListener("click", function () {
