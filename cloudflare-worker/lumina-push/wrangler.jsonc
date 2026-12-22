@@ -20,7 +20,8 @@
     "COURSE_PUSH_ENABLED": "true",
     "COURSE_LEGACY_BACKFILL_ENABLED": "true",
     "COURSE_HISTORICAL_PUSH_ENABLED": "false",
-    "PUBLIC_CHAT_PUSH_ENABLED": "true"
+    "PUBLIC_CHAT_PUSH_ENABLED": "true",
+    "TABLICA_DIGEST_PUSH_ENABLED": "true"
   },
   "triggers": {
     "crons": ["* * * * *", "2,17,32,47 * * * *"]

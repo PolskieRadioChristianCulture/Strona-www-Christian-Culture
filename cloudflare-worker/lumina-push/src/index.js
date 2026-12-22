@@ -3,6 +3,7 @@ import { ownerPushTest } from './owner-push-test.js';
 import { backfillCourseSubscriptions } from './course-backfill.js';
 import { classifyFcmResponse } from './fcm-result.js';
 import { chatData, chatFcmMessage, normalizeAvatar, dispatchPublicChat } from './chat-push.js';
+import { dispatchTablicaDigest } from './tablica-digest.js';
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
 const GOOGLE_TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const FIREBASE_LOOKUP_URL = 'https://identitytoolkit.googleapis.com/v1/accounts:lookup';
@@ -482,6 +483,36 @@ export default {
       const result=await dispatchCourseLesson(deps);
       console.log(JSON.stringify({event:'daily_course_push',currentHour,page,...result}));
       if (!result.hasMore || !deps.canContinue()) break;
+    }
+    if (env.TABLICA_DIGEST_PUSH_ENABLED==='true' && env.COURSE_SUBSCRIPTIONS) {
+      try {
+        const digestStats = await dispatchTablicaDigest({
+          loadState: async (k) => { const raw = await env.COURSE_SUBSCRIPTIONS.get(k); return raw ? JSON.parse(raw) : null; },
+          saveState: async (k, v) => { await env.COURSE_SUBSCRIPTIONS.put(k, JSON.stringify(v)); },
+          fetchFeed: async (url) => { const r = await fetch(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(10_000) }); if (!r.ok) throw Error('feed_http_' + r.status); return r.json(); },
+          listFollowers: async () => {
+            const resp = await fetch(`${firestoreBaseUrl(env)}:runQuery`, {
+              method: 'POST',
+              headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+              body: JSON.stringify({
+                structuredQuery: {
+                  from: [{ collectionId: 'tablica_followers' }],
+                  where: { fieldFilter: { field: { fieldPath: 'following' }, op: 'EQUAL', value: { booleanValue: true } } },
+                  limit: 100
+                }
+              }),
+              signal: AbortSignal.timeout(10_000)
+            });
+            if (!resp.ok) throw Error('tablica_followers_query_failed');
+            const rows = await resp.json();
+            return (Array.isArray(rows) ? rows : []).filter((r) => r.document?.fields).map((r) => decodeFirestoreFields(r.document.fields));
+          },
+          sendFcm: (fcmToken, msg) => sendFcm(fcmToken, msg, token, env, AbortSignal.timeout(10_000), true)
+        });
+        console.log(JSON.stringify({ event: 'tablica_digest_push', ...digestStats }));
+      } catch (err) {
+        console.error(JSON.stringify({ event: 'tablica_digest_push_error', error: err instanceof Error ? err.message : 'unknown' }));
+      }
     }
     } catch (_) {
       if (event?.cron===COURSE_LEGACY_BACKFILL_CRON) {
