@@ -10,6 +10,11 @@
     },
     {
       "date": "2026-12-22",
+      "topic": "Błogosławieństwo z imieniem — strona /blogoslawienstwo z osobistym linkiem ?dla=&od= i cytatem Czwartej Księgi Mojżeszowej 6,24–26 (Biblia Christian Culture)",
+      "agent": "G"
+    },
+    {
+      "date": "2026-12-22",
       "topic": "Werset Dnia — nowy kanoniczny standard grafiki 1:1 (1080×1080, czerń + pomarańcz #FF7A00 + oficjalny kod QR Biblia Christian Culture)",
       "agent": "A"
     },
@@ -1711,6 +1716,35 @@
     }
   ],
   "nodes": [
+    {
+      "id": "blogoslawienstwo",
+      "branchId": "biblia-edukacja",
+      "name": "Błogosławieństwo z imieniem (/blogoslawienstwo)",
+      "shortDesc": "Osobiste błogosławieństwo z imieniem bliskiej osoby do wysłania jednym linkiem.",
+      "fullDesc": "Formularz „dla kogo” i opcjonalnie „od kogo” tworzy osobisty link https://polskieradio.cc/blogoslawienstwo?dla=Imię&od=Imię (imię tylko w linku, bez zapisywania danych). Odbiorca widzi animowaną dedykację z imieniem w wołaczu, dokładny cytat Czwartej Księgi Mojżeszowej 6,24–26 z Biblii Christian Culture, słowa „Dobrze, że jesteś”, podpis nadawcy, zaproszenie do radia oraz przyciski udostępniamTO i Kopiuj link.",
+      "type": "app",
+      "url": "https://polskieradio.cc/blogoslawienstwo",
+      "status": "active",
+      "lang": "pl",
+      "icon": "🕊️",
+      "category": "Biblia & Edukacja",
+      "verifiedDate": "2026-12-22",
+      "keywords": [
+        "błogosławieństwo",
+        "blogoslawienstwo",
+        "błogosławieństwo z imieniem",
+        "dedykacja",
+        "czwarta księga mojżeszowa",
+        "biblia christian culture",
+        "dobrze że jesteś"
+      ],
+      "connections": [
+        "werset-dnia-app",
+        "wiadomosc-z-nieba",
+        "radio-main",
+        "lumina-tablica"
+      ]
+    },
     {
       "id": "glebokie-studium",
       "branchId": "biblia-edukacja",
@@ -6662,6 +6696,11 @@
   "recentUpdates": [
     {
       "date": "2026-12-22",
+      "topic": "Błogosławieństwo z imieniem — strona /blogoslawienstwo z osobistym linkiem ?dla=&od= i cytatem Czwartej Księgi Mojżeszowej 6,24–26 (Biblia Christian Culture)",
+      "agent": "G"
+    },
+    {
+      "date": "2026-12-22",
       "topic": "7 audiobooków zatwierdzonych w ElevenReader — strona /audiobooki-elevenreader i promocja na dedykowanych stronach książek",
       "agent": "G"
     },
@@ -6832,6 +6871,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-22",
+      "topic": "Błogosławieństwo z imieniem — strona /blogoslawienstwo z osobistym linkiem ?dla=&od= i cytatem Czwartej Księgi Mojżeszowej 6,24–26 (Biblia Christian Culture)",
+      "agent": "G"
+    },
     {
       "date": "2026-12-22",
       "topic": "7 audiobooków zatwierdzonych w ElevenReader — strona /audiobooki-elevenreader i promocja na dedykowanych stronach książek",
