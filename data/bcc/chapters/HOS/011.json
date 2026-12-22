@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "HOS",
+  "slug": "ozeasza",
+  "bookName": "Księga Ozeasza",
+  "shortRef": "Oz 11",
+  "chapter": 11,
+  "chapterTitle": "Księga Ozeasza — Rozdział 11",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS11-AMO3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ozeasza/11/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Z Egiptu wezwałem mojego syna",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Nie wróci do ziemi Egiptu; miecz w miastach",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Jakże cię wydam, Efraimie?",
+      "startVerse": 8,
+      "endVerse": 9
+    },
+    {
+      "title": "Za PANEM pójdą; lew zaryczy",
+      "startVerse": 10,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "HOS.11.1",
+      "number": 1,
+      "text": "Bo gdy Izrael był chłopcem, umiłowałem go, i z Egiptu wezwałem mojego syna.",
+      "sourceRefs": [
+        "orig.HOS.11.1"
+      ]
+    },
+    {
+      "id": "HOS.11.2",
+      "number": 2,
+      "text": "Wzywali ich, tak odchodzili sprzed ich oblicza; Baalom składali ofiary i bożkom palili kadzidło.",
+      "sourceRefs": [
+        "orig.HOS.11.2"
+      ]
+    },
+    {
+      "id": "HOS.11.3",
+      "number": 3,
+      "text": "A Ja uczyłem Efraima chodzić, brałem ich na ramiona, a oni nie poznali, że Ja ich uleczyłem.",
+      "sourceRefs": [
+        "orig.HOS.11.3"
+      ]
+    },
+    {
+      "id": "HOS.11.4",
+      "number": 4,
+      "text": "Sznurami ludzkimi ciągnąłem ich, więzami miłości; i byłem dla nich jak podnoszący jarzmo nad ich policzki, i nachyliłem się ku niemu, karmiłem go.",
+      "sourceRefs": [
+        "orig.HOS.11.4"
+      ]
+    },
+    {
+      "id": "HOS.11.5",
+      "number": 5,
+      "text": "Nie wróci do ziemi Egiptu, a Asyria będzie jego królem, bo odmówili wrócić.",
+      "sourceRefs": [
+        "orig.HOS.11.5"
+      ]
+    },
+    {
+      "id": "HOS.11.6",
+      "number": 6,
+      "text": "I miecz zawiruje w jego miastach, i zniszczy jego rygle, i pożre z powodu ich zamysłów.",
+      "sourceRefs": [
+        "orig.HOS.11.6"
+      ]
+    },
+    {
+      "id": "HOS.11.7",
+      "number": 7,
+      "text": "A mój lud jest zawieszony na odstępstwie ode mnie; i do Najwyższego wołają go, razem nie podniesie.",
+      "sourceRefs": [
+        "orig.HOS.11.7"
+      ]
+    },
+    {
+      "id": "HOS.11.8",
+      "number": 8,
+      "text": "Jakże cię wydam, Efraimie? Jakże cię oddam, Izraelu? Jakże cię wydam jak Admę? Uczynię cię jak Seboim? Odwróciło się we mnie moje serce, razem rozgorzały moje współczucia.",
+      "sourceRefs": [
+        "orig.HOS.11.8"
+      ]
+    },
+    {
+      "id": "HOS.11.9",
+      "number": 9,
+      "text": "Nie uczynię żaru mojego gniewu, nie wrócę, aby zniszczyć Efraima, bo Bogiem jestem Ja, a nie człowiekiem, Święty pośród ciebie, i nie wejdę do miasta.",
+      "sourceRefs": [
+        "orig.HOS.11.9"
+      ]
+    },
+    {
+      "id": "HOS.11.10",
+      "number": 10,
+      "text": "Za PANEM pójdą; jak lew zaryczy, bo On zaryczy, i z drżeniem przyjdą synowie z morza.",
+      "sourceRefs": [
+        "orig.HOS.11.10"
+      ]
+    },
+    {
+      "id": "HOS.11.11",
+      "number": 11,
+      "text": "Z drżeniem przyjdą jak ptak z Egiptu i jak gołębica z ziemi Asyrii, i posadzę ich w ich domach — oświadczenie PANA.",
+      "sourceRefs": [
+        "orig.HOS.11.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.HOS.11.1",
+      "verseNumber": 1,
+      "text": "כִּ֛י נַ֥עַר יִשְׂרָאֵ֖ל וָאֹהֲבֵ֑הוּ וּמִמִּצְרַ֖יִם קָרָ֥אתִי לִבְנִֽי ׃ Lematy: כִּ֛י (3588 a; HC); נַ֥עַר (5288; HNcmsa); יִשְׂרָאֵ֖ל (3478; HNp); וָאֹהֲבֵ֑הוּ (c/157; HC/Vqw1cs/Sp3ms); וּמִמִּצְרַ֖יִם (c/m/4714; HC/R/Np); קָרָ֥אתִי (7121; HVqp1cs); לִבְנִֽי (l/1121 a; HR/Ncmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.HOS.11.2",
+      "verseNumber": 2,
+      "text": "קָרְא֖וּ לָהֶ֑ם כֵּ֚ן הָלְכ֣וּ מִפְּנֵיהֶ֔ם לַבְּעָלִ֣ים יְזַבֵּ֔חוּ וְלַפְּסִלִ֖ים יְקַטֵּרֽוּן ׃ Lematy: קָרְא֖וּ (7121; HVqp3cp); לָהֶ֑ם (l; HR/Sp3mp); כֵּ֚ן (3651 c; HTm); הָלְכ֣וּ (1980; HVqp3cp); מִפְּנֵיהֶ֔ם (m/6440; HR/Ncbpc/Sp3mp); לַבְּעָלִ֣ים (l/1168 a; HRd/Np); יְזַבֵּ֔חוּ (2076; HVpi3mp); וְלַפְּסִלִ֖ים (c/l/6456; HC/Rd/Ncmpa); יְקַטֵּרֽוּן (6999 a; HVpi3mp/Sn)."
+    },
+    {
+      "id": "orig.HOS.11.3",
+      "verseNumber": 3,
+      "text": "וְאָנֹכִ֤י תִרְגַּ֨לְתִּי֙ לְאֶפְרַ֔יִם קָחָ֖ם עַל־זְרֽוֹעֹתָ֑יו וְלֹ֥א יָדְע֖וּ כִּ֥י רְפָאתִֽים ׃ Lematy: וְאָנֹכִ֤י (c/595; HC/Pp1cs); תִרְגַּ֨לְתִּי֙ (8637; HVcp1cs); לְאֶפְרַ֔יִם (l/669; HR/Np); קָחָ֖ם (3947; HVqp3ms/Sp3mp); עַל (5921 a; HR); זְרֽוֹעֹתָ֑יו (2220; HNcbpc/Sp3ms); וְלֹ֥א (c/3808; HC/Tn); יָדְע֖וּ (3045; HVqp3cp); כִּ֥י (3588 a; HC); רְפָאתִֽים (7495; HVqp1cs/Sp3mp)."
+    },
+    {
+      "id": "orig.HOS.11.4",
+      "verseNumber": 4,
+      "text": "בְּחַבְלֵ֨י אָדָ֤ם אֶמְשְׁכֵם֙ בַּעֲבֹת֣וֹת אַהֲבָ֔ה וָאֶהְיֶ֥ה לָהֶ֛ם כִּמְרִ֥ימֵי עֹ֖ל עַ֣ל לְחֵיהֶ֑ם וְאַ֥ט אֵלָ֖יו אוֹכִֽיל ׃ Lematy: בְּחַבְלֵ֨י (b/2256 a; HR/Ncbpc); אָדָ֤ם (120; HNcmsa); אֶמְשְׁכֵם֙ (4900; HVqi1cs/Sp3mp); בַּעֲבֹת֣וֹת (b/5688; HR/Ncbpc); אַהֲבָ֔ה (160; HNcfsa); וָאֶהְיֶ֥ה (c/1961; HC/Vqw1cs); לָהֶ֛ם (l; HR/Sp3mp); כִּמְרִ֥ימֵי (k/7311 a; HR/Vhrmpc); עֹ֖ל (5923; HNcmsa); עַ֣ל (5921 a; HR); לְחֵיהֶ֑ם (3895; HNcbdc/Sp3mp); וְאַ֥ט (c/5186; HC/Vhi1cs); אֵלָ֖יו (413; HR/Sp3ms); אוֹכִֽיל (398; HVhi1cs)."
+    },
+    {
+      "id": "orig.HOS.11.5",
+      "verseNumber": 5,
+      "text": "לֹ֤א יָשׁוּב֙ אֶל־אֶ֣רֶץ מִצְרַ֔יִם וְאַשּׁ֖וּר ה֣וּא מַלְכּ֑וֹ כִּ֥י מֵאֲנ֖וּ לָשֽׁוּב ׃ Lematy: לֹ֤א (3808; HTn); יָשׁוּב֙ (7725; HVqi3ms); אֶל (413; HR); אֶ֣רֶץ (776; HNcbsc); מִצְרַ֔יִם (4714; HNp); וְאַשּׁ֖וּר (c/804; HC/Np); ה֣וּא (1931; HPp3ms); מַלְכּ֑וֹ (4428; HNcmsc/Sp3ms); כִּ֥י (3588 a; HC); מֵאֲנ֖וּ (3985; HVpp3cp); לָשֽׁוּב (l/7725; HR/Vqc)."
+    },
+    {
+      "id": "orig.HOS.11.6",
+      "verseNumber": 6,
+      "text": "וְחָלָ֥ה חֶ֨רֶב֙ בְּעָרָ֔יו וְכִלְּתָ֥ה בַדָּ֖יו וְאָכָ֑לָה מִֽמֹּעֲצ֖וֹתֵיהֶֽם ׃ Lematy: וְחָלָ֥ה (c/2342 a; HC/Vqq3fs); חֶ֨רֶב֙ (2719; HNcfsa); בְּעָרָ֔יו (b/5892 b; HR/Ncfpc/Sp3ms); וְכִלְּתָ֥ה (c/3615; HC/Vpq3fs); בַדָּ֖יו (905; HNcmpc/Sp3ms); וְאָכָ֑לָה (c/398; HC/Vqq3fs); מִֽמֹּעֲצ֖וֹתֵיהֶֽם (m/4156; HR/Ncfpc/Sp3mp)."
+    },
+    {
+      "id": "orig.HOS.11.7",
+      "verseNumber": 7,
+      "text": "וְעַמִּ֥י תְלוּאִ֖ים לִמְשֽׁוּבָתִ֑י וְאֶל־עַל֙ יִקְרָאֻ֔הוּ יַ֖חַד לֹ֥א יְרוֹמֵם ׃ Lematy: וְעַמִּ֥י (c/5971 a; HC/Ncmsc/Sp1cs); תְלוּאִ֖ים (8511; HVqsmpa); לִמְשֽׁוּבָתִ֑י (l/4878; HR/Ncfsc/Sp1cs); וְאֶל (c/413; HC/R); עַל֙ (5920; HNcmsa); יִקְרָאֻ֔הוּ (7121; HVqi3mp/Sp3ms); יַ֖חַד (3162 a; HD); לֹ֥א (3808; HTn); יְרוֹמֵם (7311 a; HVoi3ms)."
+    },
+    {
+      "id": "orig.HOS.11.8",
+      "verseNumber": 8,
+      "text": "אֵ֞יךְ אֶתֶּנְךָ֣ אֶפְרַ֗יִם אֲמַגֶּנְךָ֙ יִשְׂרָאֵ֔ל אֵ֚יךְ אֶתֶּנְךָ֣ כְאַדְמָ֔ה אֲשִֽׂימְךָ֖ כִּצְבֹאיִ֑ם נֶהְפַּ֤ךְ עָלַי֙ לִבִּ֔י יַ֖חַד נִכְמְר֥וּ נִחוּמָֽי ׃ Lematy: אֵ֞יךְ (349 a; HTi); אֶתֶּנְךָ֣ (5414; HVqi1cs/Sp2ms); אֶפְרַ֗יִם (669; HNp); אֲמַגֶּנְךָ֙ (4042; HVpi1cs/Sp2ms); יִשְׂרָאֵ֔ל (3478; HNp); אֵ֚יךְ (349 a; HTi); אֶתֶּנְךָ֣ (5414; HVqi1cs/Sp2ms); כְאַדְמָ֔ה (k/126; HR/Np); אֲשִֽׂימְךָ֖ (7760 a; HVqi1cs/Sp2ms); כִּצְבֹאיִ֑ם (k/6636; HR/Np); נֶהְפַּ֤ךְ (2015; HVNp3ms); עָלַי֙ (5921 a; HR/Sp1cs); לִבִּ֔י (3820 a; HNcmsc/Sp1cs); יַ֖חַד (3162 a; HD); נִכְמְר֥וּ (3648; HVNp3cp); נִחוּמָֽי (5150; HNcmpc/Sp1cs)."
+    },
+    {
+      "id": "orig.HOS.11.9",
+      "verseNumber": 9,
+      "text": "לֹ֤א אֶֽעֱשֶׂה֙ חֲר֣וֹן אַפִּ֔י לֹ֥א אָשׁ֖וּב לְשַׁחֵ֣ת אֶפְרָ֑יִם כִּ֣י אֵ֤ל אָֽנֹכִי֙ וְלֹא־אִ֔ישׁ בְּקִרְבְּךָ֣ קָד֔וֹשׁ וְלֹ֥א אָב֖וֹא בְּעִֽיר ׃ Lematy: לֹ֤א (3808; HTn); אֶֽעֱשֶׂה֙ (6213 a; HVqi1cs); חֲר֣וֹן (2740; HNcmsc); אַפִּ֔י (639; HNcmsc/Sp1cs); לֹ֥א (3808; HTn); אָשׁ֖וּב (7725; HVqi1cs); לְשַׁחֵ֣ת (l/7843; HR/Vpc); אֶפְרָ֑יִם (669; HNp); כִּ֣י (3588 a; HC); אֵ֤ל (410; HNcmsa); אָֽנֹכִי֙ (595; HPp1cs); וְלֹא (c/3808; HC/Tn); אִ֔ישׁ (376; HNcmsa); בְּקִרְבְּךָ֣ (b/7130; HR/Ncmsc/Sp2ms); קָד֔וֹשׁ (6918; HAamsa); וְלֹ֥א (c/3808; HC/Tn); אָב֖וֹא (935; HVqi1cs); בְּעִֽיר (b/5892 a; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.HOS.11.10",
+      "verseNumber": 10,
+      "text": "אַחֲרֵ֧י יְהוָ֛ה יֵלְכ֖וּ כְּאַרְיֵ֣ה יִשְׁאָ֑ג כִּֽי־ה֣וּא יִשְׁאַ֔ג וְיֶחֶרְד֥וּ בָנִ֖ים מִיָּֽם ׃ Lematy: אַחֲרֵ֧י (310 a; HR); יְהוָ֛ה (3068; HNp); יֵלְכ֖וּ (3212; HVqi3mp); כְּאַרְיֵ֣ה (k/738 b; HR/Ncmsa); יִשְׁאָ֑ג (7580; HVqi3ms); כִּֽי (3588 a; HC); ה֣וּא (1931; HPp3ms); יִשְׁאַ֔ג (7580; HVqi3ms); וְיֶחֶרְד֥וּ (c/2729; HC/Vqi3mp); בָנִ֖ים (1121 a; HNcmpa); מִיָּֽם (m/3220; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.HOS.11.11",
+      "verseNumber": 11,
+      "text": "יֶחֶרְד֤וּ כְצִפּוֹר֙ מִמִּצְרַ֔יִם וּכְיוֹנָ֖ה מֵאֶ֣רֶץ אַשּׁ֑וּר וְהוֹשַׁבְתִּ֥ים עַל־בָּתֵּיהֶ֖ם נְאֻם־יְהוָֽה ׃ ס Lematy: יֶחֶרְד֤וּ (2729; HVqi3mp); כְצִפּוֹר֙ (k/6833; HR/Ncbsa); מִמִּצְרַ֔יִם (m/4714; HR/Np); וּכְיוֹנָ֖ה (c/k/3123; HC/R/Ncfsa); מֵאֶ֣רֶץ (m/776; HR/Ncbsc); אַשּׁ֑וּר (804; HNp); וְהוֹשַׁבְתִּ֥ים (c/3427; HC/Vhq1cs/Sp3mp); עַל (5921 a; HR); בָּתֵּיהֶ֖ם (1004 b; HNcmpc/Sp3mp); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.HOS.11",
+      "title": "Warstwa Głębia",
+      "text": "- כִּ֛י נַ֥עַר יִשְׂרָאֵ֖ל וָאֹהֲבֵ֑הוּ וּמִמִּצְרַ֖יִם קָרָ֥אתִי לִבְנִֽי ׃ (werset pierwszy) oddano „Bo gdy Izrael był chłopcem, umiłowałem go, i z Egiptu wezwałem mojego syna.” — karta decyzji YELLOW poniżej.\n- קָרְא֖וּ לָהֶ֑ם כֵּ֚ן הָלְכ֣וּ מִפְּנֵיהֶ֔ם לַבְּעָלִ֣ים יְזַבֵּ֔חוּ וְלַפְּסִלִ֖ים יְקַטֵּרֽוּן ׃ (werset drugi) oddano „Wzywali ich, tak odchodzili sprzed ich oblicza; Baalom składali ofiary i bożkom palili kadzidło.” — karta decyzji YELLOW poniżej.\n- וְאָנֹכִ֤י תִרְגַּ֨לְתִּי֙ לְאֶפְרַ֔יִם קָחָ֖ם עַל־זְרֽוֹעֹתָ֑יו וְלֹ֥א יָדְע֖וּ כִּ֥י רְפָאתִֽים ׃ (werset trzeci) oddano „A Ja uczyłem Efraima chodzić, brałem ich na ramiona, a oni nie poznali, że Ja ich uleczyłem.” — karta decyzji YELLOW poniżej.\n- בְּחַבְלֵ֨י אָדָ֤ם אֶמְשְׁכֵם֙ בַּעֲבֹת֣וֹת אַהֲבָ֔ה וָאֶהְיֶ֥ה לָהֶ֛ם כִּמְרִ֥ימֵי עֹ֖ל עַ֣ל לְחֵיהֶ֑ם וְאַ֥ט אֵלָ֖יו אוֹכִֽיל ׃ (werset czwarty) oddano „Sznurami ludzkimi ciągnąłem ich, więzami miłości; i byłem dla nich jak podnoszący jarzmo nad ich policzki, i nachyliłem się ku niemu, karmiłem go.” — karta decyzji YELLOW poniżej.\n- לֹ֤א יָשׁוּב֙ אֶל־אֶ֣רֶץ מִצְרַ֔יִם וְאַשּׁ֖וּר ה֣וּא מַלְכּ֑וֹ כִּ֥י מֵאֲנ֖וּ לָשֽׁוּב ׃ (werset piąty) oddano „Nie wróci do ziemi Egiptu, a Asyria będzie jego królem, bo odmówili wrócić.” — karta decyzji YELLOW poniżej.\n- וְחָלָ֥ה חֶ֨רֶב֙ בְּעָרָ֔יו וְכִלְּתָ֥ה בַדָּ֖יו וְאָכָ֑לָה מִֽמֹּעֲצ֖וֹתֵיהֶֽם ׃ (werset szósty) oddano „I miecz zawiruje w jego miastach, i zniszczy jego rygle, i pożre z powodu ich zamysłów.” — karta decyzji YELLOW poniżej.\n- וְעַמִּ֥י תְלוּאִ֖ים לִמְשֽׁוּבָתִ֑י וְאֶל־עַל֙ יִקְרָאֻ֔הוּ יַ֖חַד לֹ֥א יְרוֹמֵם ׃ (werset siódmy) oddano „A mój lud jest zawieszony na odstępstwie ode mnie; i do Najwyższego wołają go, razem nie podniesie.” — karta decyzji YELLOW poniżej.\n- אֵ֞יךְ אֶתֶּנְךָ֣ אֶפְרַ֗יִם אֲמַגֶּנְךָ֙ יִשְׂרָאֵ֔ל אֵ֚יךְ אֶתֶּנְךָ֣ כְאַדְמָ֔ה אֲשִֽׂימְךָ֖ כִּצְבֹאיִ֑ם נֶהְפַּ֤ךְ עָלַי֙ לִבִּ֔י יַ֖חַד נִכְמְר֥וּ נִחוּמָֽי ׃ (werset ósmy) oddano „Jakże cię wydam, Efraimie? Jakże cię oddam, Izraelu? Jakże cię wydam jak Admę? Uczynię cię jak Seboim? Odwróciło się we mnie moje serce, razem rozgorzały moje współczucia.” — karta decyzji YELLOW poniżej.\n- לֹ֤א אֶֽעֱשֶׂה֙ חֲר֣וֹן אַפִּ֔י לֹ֥א אָשׁ֖וּב לְשַׁחֵ֣ת אֶפְרָ֑יִם כִּ֣י אֵ֤ל אָֽנֹכִי֙ וְלֹא־אִ֔ישׁ בְּקִרְבְּךָ֣ קָד֔וֹשׁ וְלֹ֥א אָב֖וֹא בְּעִֽיר ׃ (werset dziewiąty) oddano „Nie uczynię żaru mojego gniewu, nie wrócę, aby zniszczyć Efraima, bo Bogiem jestem Ja, a nie człowiekiem, Święty pośród ciebie, i nie wejdę do miasta.” — karta decyzji YELLOW poniżej.\n- אַחֲרֵ֧י יְהוָ֛ה יֵלְכ֖וּ כְּאַרְיֵ֣ה יִשְׁאָ֑ג כִּֽי־ה֣וּא יִשְׁאַ֔ג וְיֶחֶרְד֥וּ בָנִ֖ים מִיָּֽם ׃ (werset dziesiąty) oddano „Za PANEM pójdą; jak lew zaryczy, bo On zaryczy, i z drżeniem przyjdą synowie z morza.” — karta decyzji YELLOW poniżej.\n- יֶחֶרְד֤וּ כְצִפּוֹר֙ מִמִּצְרַ֔יִם וּכְיוֹנָ֖ה מֵאֶ֣רֶץ אַשּׁ֑וּר וְהוֹשַׁבְתִּ֥ים עַל־בָּתֵּיהֶ֖ם נְאֻם־יְהוָֽה ׃ ס (werset jedenasty) oddano „Z drżeniem przyjdą jak ptak z Egiptu i jak gołębica z ziemi Asyrii, i posadzę ich w ich domach — oświadczenie PANA.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 2 razy, a forma יְהוִה (lemat Strong 3069) 0 razy — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — gdy Izrael był chłopcem; z Egiptu wezwałem mojego syna (werset pierwszy)\nPropozycja: „Bo gdy Izrael był chłopcem, umiłowałem go, i z Egiptu wezwałem mojego syna.” (rekomenduję). Alternatywa: „Bo chłopcem był Izrael, a Ja go umiłowałem, i z Egiptu wezwałem mojego syna”. Uzasadnienie: כִּי נַעַר יִשְׂרָאֵל וָאֹהֲבֵהוּ jako „bo gdy Izrael był chłopcem, umiłowałem go” — כִּי może wprowadzać także czas („gdy”); וּמִמִּצְרַיִם קָרָאתִי לִבְנִי jako „i z Egiptu wezwałem mojego syna”, bez dopisywania, kim syn jest poza tekstem wersetu. Status: YELLOW.\n\n### YELLOW 2 — wzywali ich, tak odchodzili; Baalom i bożkom (werset drugi)\nPropozycja: „Wzywali ich, tak odchodzili sprzed ich oblicza; Baalom składali ofiary i bożkom palili kadzidło.” (rekomenduję). Alternatywa: „Im więcej ich wzywano, tym bardziej odchodzili; Baalom składali ofiary i bożkom palili kadzidło”. Uzasadnienie: קָרְאוּ לָהֶם כֵּן הָלְכוּ מִפְּנֵיהֶם jako „wzywali ich, tak odchodzili sprzed ich oblicza” — podmiotu wzywających tekst nie nazywa; לַבְּעָלִים יְזַבֵּחוּ jako „Baalom składali ofiary”; וְלַפְּסִלִים יְקַטֵּרוּן jako „i bożkom palili kadzidło”. Status: YELLOW.\n\n### YELLOW 3 — uczyłem Efraima chodzić; brałem ich na ramiona (werset trzeci)\nPropozycja: „A Ja uczyłem Efraima chodzić, brałem ich na ramiona, a oni nie poznali, że Ja ich uleczyłem.” (rekomenduję). Alternatywa: „A Ja uczyłem Efraima chodzić, wziął ich na swoje ramiona, a oni nie poznali, że Ja ich uleczyłem”. Uzasadnienie: וְאָנֹכִי תִרְגַּלְתִּי לְאֶפְרַיִם jako „a Ja uczyłem Efraima chodzić”; קָחָם עַל־זְרוֹעֹתָיו oddano „brałem ich na ramiona” za sensem zdania, choć morfologia OSHB oznacza קָחָם jako formę trzeciej osoby liczby pojedynczej i zaimek przy „ramionach” jest „jego” — zmiana osoby zostaje na karcie do decyzji Prezesa; negację וְלֹא יָדְעוּ jako „a oni nie poznali”; כִּי רְפָאתִים jako „że Ja ich uleczyłem”. Status: YELLOW.\n\n### YELLOW 4 — sznurami ludzkimi; więzami miłości; karmiłem go (werset czwarty)\nPropozycja: „Sznurami ludzkimi ciągnąłem ich, więzami miłości; i byłem dla nich jak podnoszący jarzmo nad ich policzki, i nachyliłem się ku niemu, karmiłem go.” (rekomenduję). Alternatywa: „Sznurami ludzkimi ciągnąłem ich, więzami miłości; i byłem dla nich jak ten, który zdejmuje jarzmo z ich policzków, i nachylałem się ku niemu i karmiłem go”. Uzasadnienie: בְּחַבְלֵי אָדָם אֶמְשְׁכֵם jako „sznurami ludzkimi ciągnąłem ich”; בַּעֲבֹתוֹת אַהֲבָה jako „więzami miłości”; כִּמְרִימֵי עֹל עַל לְחֵיהֶם jako „jak podnoszący jarzmo nad ich policzki”, bez zamiany na zdejmowanie jarzma; וְאַט אֵלָיו אוֹכִיל jako „i nachyliłem się ku niemu, karmiłem go” — przejście z liczby mnogiej („ich”, „dla nich”) do pojedynczej („ku niemu”, „go”) zachowano. Status: YELLOW.\n\n### YELLOW 5 — nie wróci do ziemi Egiptu; Asyria jego królem (werset piąty)\nPropozycja: „Nie wróci do ziemi Egiptu, a Asyria będzie jego królem, bo odmówili wrócić.” (rekomenduję). Alternatywa: „Nie wróci do ziemi egipskiej, lecz Asyria będzie jego królem, bo nie chcieli się nawrócić”. Uzasadnienie: negację לֹא יָשׁוּב אֶל־אֶרֶץ מִצְרַיִם jako „nie wróci do ziemi Egiptu”; וְאַשּׁוּר הוּא מַלְכּוֹ jako „a Asyria będzie jego królem”; כִּי מֵאֲנוּ לָשׁוּב jako „bo odmówili wrócić” — ten sam czasownik שׁוּב co w „nie wróci”, bez zamiany na „nawrócić się”. Status: YELLOW.\n\n### YELLOW 6 — miecz zawiruje w jego miastach; rygle i zamysły (werset szósty)\nPropozycja: „I miecz zawiruje w jego miastach, i zniszczy jego rygle, i pożre z powodu ich zamysłów.” (rekomenduję). Alternatywa: „I miecz będzie szalał w jego miastach, i zniszczy jego zasuwy, i pożre ich z powodu ich rad”. Uzasadnienie: וְחָלָה חֶרֶב בְּעָרָיו jako „i miecz zawiruje w jego miastach”; וְכִלְּתָה בַדָּיו jako „i zniszczy jego rygle” (בַדִּים: rygle, zasuwy; możliwe także „gałęzie”); וְאָכָלָה מִמֹּעֲצוֹתֵיהֶם jako „i pożre z powodu ich zamysłów”, bez dopisywania dopełnienia „ich”. Status: YELLOW.\n\n### YELLOW 7 — mój lud zawieszony na odstępstwie; do Najwyższego (werset siódmy)\nPropozycja: „A mój lud jest zawieszony na odstępstwie ode mnie; i do Najwyższego wołają go, razem nie podniesie.” (rekomenduję). Alternatywa: „A mój lud trwa w odstępstwie ode mnie; choć wołają do Najwyższego, On ich razem nie podniesie”. Uzasadnienie: וְעַמִּי תְלוּאִים לִמְשׁוּבָתִי jako „a mój lud jest zawieszony na odstępstwie ode mnie”; וְאֶל־עַל יִקְרָאֻהוּ jako „i do Najwyższego wołają go” (עַל jako „Najwyższy”); יַחַד לֹא יְרוֹמֵם jako „razem nie podniesie”, negację לֹא zachowano, podmiotu tekst nie nazywa ponownie; plik źródłowy ma przy tym wersecie notę o nieoczekiwanym odczytaniu zgodnym z BHS i BHQ — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 8 — jakże cię wydam, Efraimie; serce odwrócone (werset ósmy)\nPropozycja: „Jakże cię wydam, Efraimie? Jakże cię oddam, Izraelu? Jakże cię wydam jak Admę? Uczynię cię jak Seboim? Odwróciło się we mnie moje serce, razem rozgorzały moje współczucia.” (rekomenduję). Alternatywa: „Jakże mam cię wydać, Efraimie? Jakże mam cię oddać, Izraelu? Jakże mam cię wydać jak Admę i uczynić cię jak Seboim? Serce moje odmieniło się we mnie, moje współczucia razem rozgorzały”. Uzasadnienie: cztery pytania אֵיךְ אֶתֶּנְךָ אֶפְרַיִם, אֲמַגֶּנְךָ יִשְׂרָאֵל, אֵיךְ אֶתֶּנְךָ כְאַדְמָה i אֲשִׂימְךָ כִּצְבֹאיִם zachowano jako pytania, z imionami Adma i Seboim w polskiej transliteracji; נֶהְפַּךְ עָלַי לִבִּי jako „odwróciło się we mnie moje serce”; יַחַד נִכְמְרוּ נִחוּמָי jako „razem rozgorzały moje współczucia”. Status: YELLOW.\n\n### YELLOW 9 — nie uczynię żaru gniewu; Święty pośród ciebie (werset dziewiąty)\nPropozycja: „Nie uczynię żaru mojego gniewu, nie wrócę, aby zniszczyć Efraima, bo Bogiem jestem Ja, a nie człowiekiem, Święty pośród ciebie, i nie wejdę do miasta.” (rekomenduję). Alternatywa: „Nie wykonam zapalczywości mojego gniewu, nie wrócę, aby zniszczyć Efraima, bo Ja jestem Bogiem, a nie człowiekiem, Święty pośród ciebie, i nie przyjdę w zapalczywości”. Uzasadnienie: trzy negacje לֹא אֶעֱשֶׂה חֲרוֹן אַפִּי, לֹא אָשׁוּב לְשַׁחֵת אֶפְרָיִם i וְלֹא־אִישׁ zachowano; כִּי אֵל אָנֹכִי jako „bo Bogiem jestem Ja”; בְּקִרְבְּךָ קָדוֹשׁ jako „Święty pośród ciebie”; וְלֹא אָבוֹא בְּעִיר jako „i nie wejdę do miasta” za lematem עִיר „miasto” z pliku źródłowego — alternatywne „nie przyjdę w zapalczywości” wymaga innego odczytania tego samego zapisu i zostaje na karcie. Status: YELLOW.\n\n### YELLOW 10 — za PANEM pójdą; jak lew zaryczy (werset dziesiąty)\nPropozycja: „Za PANEM pójdą; jak lew zaryczy, bo On zaryczy, i z drżeniem przyjdą synowie z morza.” (rekomenduję). Alternatywa: „Za PANEM pójdą, a On zaryczy jak lew; tak, On zaryczy, i synowie przyjdą z drżeniem z zachodu”. Uzasadnienie: אַחֲרֵי יְהוָה יֵלְכוּ jako „za PANEM pójdą”, imię JHWH (Strong 3068) jako PAN; כְּאַרְיֵה יִשְׁאָג jako „jak lew zaryczy”; powtórzenie כִּי־הוּא יִשְׁאַג jako „bo On zaryczy” zachowano; וְיֶחֶרְדוּ בָנִים מִיָּם jako „i z drżeniem przyjdą synowie z morza” (יָם: morze, także zachód). Status: YELLOW.\n\n### YELLOW 11 — jak ptak z Egiptu; posadzę ich w domach (werset jedenasty)\nPropozycja: „Z drżeniem przyjdą jak ptak z Egiptu i jak gołębica z ziemi Asyrii, i posadzę ich w ich domach — oświadczenie PANA.” (rekomenduję). Alternatywa: „Przyjdą z drżeniem jak ptak z Egiptu i jak gołębica z ziemi asyryjskiej, i osiedlę ich w ich domach — oświadczenie PANA”. Uzasadnienie: יֶחֶרְדוּ כְּצִפּוֹר מִמִּצְרַיִם jako „z drżeniem przyjdą jak ptak z Egiptu”, powtórzenie czasownika z wersetu dziesiątego zachowano; וּכְיוֹנָה מֵאֶרֶץ אַשּׁוּר jako „i jak gołębica z ziemi Asyrii”; וְהוֹשַׁבְתִּים עַל־בָּתֵּיהֶם jako „i posadzę ich w ich domach”; נְאֻם־יְהוָה jako „oświadczenie PANA”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.HOS.11",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział mówi o Bogu, który uczył Efraima chodzić i brał go na ramiona, a potem pyta: „Jakże cię wydam, Efraimie?” Sąd nie znika — miecz wiruje w miastach — ale żar gniewu nie ma ostatniego słowa, bo Święty jest pośród swojego ludu, a nie człowiekiem.\n\nPytania: Czy poznaję rękę, która mnie uczyła chodzić i leczyła? Czy nie jestem zawieszony na odstępstwie, wołając do Najwyższego tylko ustami?\n\nGest na dziś: wróć dziś jednym konkretnym krokiem za PANEM, zamiast odchodzić sprzed Jego oblicza.\n\nModlitwa: PANIE, który wezwałeś swojego syna z Egiptu, naucz mnie chodzić za Tobą i nie pozwól, by żar gniewu był ostatnim słowem nad moim domem. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
