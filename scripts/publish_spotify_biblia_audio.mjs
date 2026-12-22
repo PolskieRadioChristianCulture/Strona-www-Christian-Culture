@@ -255,7 +255,14 @@ export function buildV7EpisodesInventory() {
     '27_1-21': 'Ołtarz Całopalenia z Miedzi, Dziedziniec Przybytku i Czysta Oliwa do Świecznika',
     '28_1-43': 'Święte Szaty Aarona, Efod, Pektorał Sądu, Urim i Tummim oraz Korona Świętości',
     '29_1-46': 'Poświęcenie Kapłanów, Ofiary Pojednania, Codzienny Baranek oraz Chwała PANA Pośród Izraela',
-    '30_1-38': 'Ołtarz Kadzenia ze Złota, Okup za Duszę, Kadź Miedziana, Święty Olejek Namaszczenia i Kadzidło PANA'
+    '30_1-38': 'Ołtarz Kadzenia ze Złota, Okup za Duszę, Kadź Miedziana, Święty Olejek Namaszczenia i Kadzidło PANA',
+    '31_1-18': 'Powołanie Besalela i Oholiaba, Święty Szabat i Kamienne Tablice Świadectwa',
+    '32_1-35': 'Złoty Cielec, Złamane Tablice Przymierza i Wstawiennictwo Mojżesza',
+    '33_1-23': 'Namiot Zgromadzenia, Oblicze PANA i Chwała w Rozpadlinie Skalnej',
+    '34_1-35': 'Nowe Kamienne Tablice Przymierza, Objawienie Imienia PANA i Promienne Oblicze Mojżesza',
+    '35_1-35': 'Święty Szabat, Dobrowolne Dary na Przybytek i Powołanie Besalela oraz Oholiaba',
+    '36_1-38': 'Hojność Ludu Ponad Potrzeby, Zasłony z Cherubinami i Konstrukcja Przybytku',
+    '37_1-29': 'Arka Przymierza, Przebłagalnia z Cherubinami, Stół, Złoty Świecznik i Ołtarz Kadzenia'
   };
 
   const items = [];
