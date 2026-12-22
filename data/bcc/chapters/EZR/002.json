@@ -1,0 +1,988 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZR",
+  "slug": "ezdrasza",
+  "bookName": "Księga Ezdrasza",
+  "shortRef": "Ezd 2",
+  "chapter": 2,
+  "chapterTitle": "Księga Ezdrasza — Rozdział 2",
+  "expectedVerseCount": 70,
+  "edition": "bcc-pl",
+  "revision": "0.39.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-2CH34-EZR7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezdrasza/2/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Powrót z wygnania",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Synowie rodów i miast",
+      "startVerse": 3,
+      "endVerse": 35
+    },
+    {
+      "title": "Kapłani, Lewici, śpiewacy i odźwierni",
+      "startVerse": 36,
+      "endVerse": 42
+    },
+    {
+      "title": "Netynimowie i synowie sług Salomona",
+      "startVerse": 43,
+      "endVerse": 58
+    },
+    {
+      "title": "Bez rodowodu i kapłani bez zapisu",
+      "startVerse": 59,
+      "endVerse": 63
+    },
+    {
+      "title": "Całe zgromadzenie i dary",
+      "startVerse": 64,
+      "endVerse": 70
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZR.2.1",
+      "number": 1,
+      "text": "A oto synowie prowincji, którzy wyszli z niewoli wygnania, których Nebukadneccar, król Babilonu, uprowadził do Babilonu, i wrócili do Jerozolimy i Judy, każdy do swojego miasta.",
+      "sourceRefs": [
+        "orig.EZR.2.1"
+      ]
+    },
+    {
+      "id": "EZR.2.2",
+      "number": 2,
+      "text": "którzy przyszli z Zerubabelem, Jeszuą, Nehemiaszem, Serajaszem, Reelajaszem, Mordechajem, Bilsanem, Mispar, Bigwajem, Rechumem i Baaną. Liczba mężów ludu Izraela:",
+      "sourceRefs": [
+        "orig.EZR.2.2"
+      ]
+    },
+    {
+      "id": "EZR.2.3",
+      "number": 3,
+      "text": "Synowie Parosza: dwa tysiące sto siedemdziesiąt dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.3"
+      ]
+    },
+    {
+      "id": "EZR.2.4",
+      "number": 4,
+      "text": "Synowie Szefatjasza: trzysta siedemdziesiąt dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.4"
+      ]
+    },
+    {
+      "id": "EZR.2.5",
+      "number": 5,
+      "text": "Synowie Aracha: siedemset siedemdziesiąt pięć.",
+      "sourceRefs": [
+        "orig.EZR.2.5"
+      ]
+    },
+    {
+      "id": "EZR.2.6",
+      "number": 6,
+      "text": "Synowie Pachat-Moaba, z synów Jeszuy i Joaba: dwa tysiące osiemset dwanaście.",
+      "sourceRefs": [
+        "orig.EZR.2.6"
+      ]
+    },
+    {
+      "id": "EZR.2.7",
+      "number": 7,
+      "text": "Synowie Elama: tysiąc dwieście pięćdziesiąt cztery.",
+      "sourceRefs": [
+        "orig.EZR.2.7"
+      ]
+    },
+    {
+      "id": "EZR.2.8",
+      "number": 8,
+      "text": "Synowie Zattua: dziewięćset czterdzieści pięć.",
+      "sourceRefs": [
+        "orig.EZR.2.8"
+      ]
+    },
+    {
+      "id": "EZR.2.9",
+      "number": 9,
+      "text": "Synowie Zakkaja: siedemset sześćdziesiąt.",
+      "sourceRefs": [
+        "orig.EZR.2.9"
+      ]
+    },
+    {
+      "id": "EZR.2.10",
+      "number": 10,
+      "text": "Synowie Baniego: sześćset czterdzieści dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.10"
+      ]
+    },
+    {
+      "id": "EZR.2.11",
+      "number": 11,
+      "text": "Synowie Bebaja: sześćset dwadzieścia trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.11"
+      ]
+    },
+    {
+      "id": "EZR.2.12",
+      "number": 12,
+      "text": "Synowie Azgada: tysiąc dwieście dwadzieścia dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.12"
+      ]
+    },
+    {
+      "id": "EZR.2.13",
+      "number": 13,
+      "text": "Synowie Adonikama: sześćset sześćdziesiąt sześć.",
+      "sourceRefs": [
+        "orig.EZR.2.13"
+      ]
+    },
+    {
+      "id": "EZR.2.14",
+      "number": 14,
+      "text": "Synowie Bigwaja: dwa tysiące pięćdziesiąt sześć.",
+      "sourceRefs": [
+        "orig.EZR.2.14"
+      ]
+    },
+    {
+      "id": "EZR.2.15",
+      "number": 15,
+      "text": "Synowie Adina: czterysta pięćdziesiąt cztery.",
+      "sourceRefs": [
+        "orig.EZR.2.15"
+      ]
+    },
+    {
+      "id": "EZR.2.16",
+      "number": 16,
+      "text": "Synowie Atera, z Ezechiasza: dziewięćdziesiąt osiem.",
+      "sourceRefs": [
+        "orig.EZR.2.16"
+      ]
+    },
+    {
+      "id": "EZR.2.17",
+      "number": 17,
+      "text": "Synowie Besaja: trzysta dwadzieścia trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.17"
+      ]
+    },
+    {
+      "id": "EZR.2.18",
+      "number": 18,
+      "text": "Synowie Jory: sto dwanaście.",
+      "sourceRefs": [
+        "orig.EZR.2.18"
+      ]
+    },
+    {
+      "id": "EZR.2.19",
+      "number": 19,
+      "text": "Synowie Chaszuma: dwieście dwadzieścia trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.19"
+      ]
+    },
+    {
+      "id": "EZR.2.20",
+      "number": 20,
+      "text": "Synowie Gibbara: dziewięćdziesiąt pięć.",
+      "sourceRefs": [
+        "orig.EZR.2.20"
+      ]
+    },
+    {
+      "id": "EZR.2.21",
+      "number": 21,
+      "text": "Synowie Betlejem: sto dwadzieścia trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.21"
+      ]
+    },
+    {
+      "id": "EZR.2.22",
+      "number": 22,
+      "text": "Mężowie Netofy: pięćdziesiąt sześć.",
+      "sourceRefs": [
+        "orig.EZR.2.22"
+      ]
+    },
+    {
+      "id": "EZR.2.23",
+      "number": 23,
+      "text": "Mężowie Anatot: sto dwadzieścia osiem.",
+      "sourceRefs": [
+        "orig.EZR.2.23"
+      ]
+    },
+    {
+      "id": "EZR.2.24",
+      "number": 24,
+      "text": "Synowie Azmaweta: czterdzieści dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.24"
+      ]
+    },
+    {
+      "id": "EZR.2.25",
+      "number": 25,
+      "text": "Synowie Kirjat-Jearim, Kefiry i Beerot: siedemset czterdzieści trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.25"
+      ]
+    },
+    {
+      "id": "EZR.2.26",
+      "number": 26,
+      "text": "Synowie Ramy i Geby: sześćset dwadzieścia jeden.",
+      "sourceRefs": [
+        "orig.EZR.2.26"
+      ]
+    },
+    {
+      "id": "EZR.2.27",
+      "number": 27,
+      "text": "Mężowie Michmas: sto dwadzieścia dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.27"
+      ]
+    },
+    {
+      "id": "EZR.2.28",
+      "number": 28,
+      "text": "Mężowie Betel i Aj: dwieście dwadzieścia trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.28"
+      ]
+    },
+    {
+      "id": "EZR.2.29",
+      "number": 29,
+      "text": "Synowie Nebo: pięćdziesiąt dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.29"
+      ]
+    },
+    {
+      "id": "EZR.2.30",
+      "number": 30,
+      "text": "Synowie Magbisza: sto pięćdziesiąt sześć.",
+      "sourceRefs": [
+        "orig.EZR.2.30"
+      ]
+    },
+    {
+      "id": "EZR.2.31",
+      "number": 31,
+      "text": "Synowie drugiego Elama: tysiąc dwieście pięćdziesiąt cztery.",
+      "sourceRefs": [
+        "orig.EZR.2.31"
+      ]
+    },
+    {
+      "id": "EZR.2.32",
+      "number": 32,
+      "text": "Synowie Charima: trzysta dwadzieścia.",
+      "sourceRefs": [
+        "orig.EZR.2.32"
+      ]
+    },
+    {
+      "id": "EZR.2.33",
+      "number": 33,
+      "text": "Synowie Lodu, Chadidu i Ono: siedemset dwadzieścia pięć.",
+      "sourceRefs": [
+        "orig.EZR.2.33"
+      ]
+    },
+    {
+      "id": "EZR.2.34",
+      "number": 34,
+      "text": "Synowie Jerycha: trzysta czterdzieści pięć.",
+      "sourceRefs": [
+        "orig.EZR.2.34"
+      ]
+    },
+    {
+      "id": "EZR.2.35",
+      "number": 35,
+      "text": "Synowie Senaa: trzy tysiące sześćset trzydzieści.",
+      "sourceRefs": [
+        "orig.EZR.2.35"
+      ]
+    },
+    {
+      "id": "EZR.2.36",
+      "number": 36,
+      "text": "Kapłani: synowie Jedajasza, z domu Jeszuy: dziewięćset siedemdziesiąt trzy.",
+      "sourceRefs": [
+        "orig.EZR.2.36"
+      ]
+    },
+    {
+      "id": "EZR.2.37",
+      "number": 37,
+      "text": "Synowie Immera: tysiąc pięćdziesiąt dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.37"
+      ]
+    },
+    {
+      "id": "EZR.2.38",
+      "number": 38,
+      "text": "Synowie Paszchura: tysiąc dwieście czterdzieści siedem.",
+      "sourceRefs": [
+        "orig.EZR.2.38"
+      ]
+    },
+    {
+      "id": "EZR.2.39",
+      "number": 39,
+      "text": "Synowie Charima: tysiąc siedemnaście.",
+      "sourceRefs": [
+        "orig.EZR.2.39"
+      ]
+    },
+    {
+      "id": "EZR.2.40",
+      "number": 40,
+      "text": "Lewici: synowie Jeszuy i Kadmiela, z synów Hodawjasza: siedemdziesiąt cztery.",
+      "sourceRefs": [
+        "orig.EZR.2.40"
+      ]
+    },
+    {
+      "id": "EZR.2.41",
+      "number": 41,
+      "text": "Śpiewacy: synowie Asafa: sto dwadzieścia osiem.",
+      "sourceRefs": [
+        "orig.EZR.2.41"
+      ]
+    },
+    {
+      "id": "EZR.2.42",
+      "number": 42,
+      "text": "Synowie odźwiernych: synowie Szalluma, synowie Atera, synowie Talmona, synowie Akkuba, synowie Chatity, synowie Szobaja; wszyscy: sto trzydzieści dziewięć.",
+      "sourceRefs": [
+        "orig.EZR.2.42"
+      ]
+    },
+    {
+      "id": "EZR.2.43",
+      "number": 43,
+      "text": "Netynimowie: synowie Sichy, synowie Chasufy, synowie Tabbaota;",
+      "sourceRefs": [
+        "orig.EZR.2.43"
+      ]
+    },
+    {
+      "id": "EZR.2.44",
+      "number": 44,
+      "text": "synowie Kerosa, synowie Siaha, synowie Padona;",
+      "sourceRefs": [
+        "orig.EZR.2.44"
+      ]
+    },
+    {
+      "id": "EZR.2.45",
+      "number": 45,
+      "text": "synowie Lebany, synowie Chagaby, synowie Akkuba;",
+      "sourceRefs": [
+        "orig.EZR.2.45"
+      ]
+    },
+    {
+      "id": "EZR.2.46",
+      "number": 46,
+      "text": "synowie Chagaba, synowie Szamlaja, synowie Chanana;",
+      "sourceRefs": [
+        "orig.EZR.2.46"
+      ]
+    },
+    {
+      "id": "EZR.2.47",
+      "number": 47,
+      "text": "synowie Giddela, synowie Gachara, synowie Reajasza;",
+      "sourceRefs": [
+        "orig.EZR.2.47"
+      ]
+    },
+    {
+      "id": "EZR.2.48",
+      "number": 48,
+      "text": "synowie Resina, synowie Nekody, synowie Gazzama;",
+      "sourceRefs": [
+        "orig.EZR.2.48"
+      ]
+    },
+    {
+      "id": "EZR.2.49",
+      "number": 49,
+      "text": "synowie Uzzy, synowie Paseacha, synowie Besaja;",
+      "sourceRefs": [
+        "orig.EZR.2.49"
+      ]
+    },
+    {
+      "id": "EZR.2.50",
+      "number": 50,
+      "text": "synowie Asny, synowie Meunimów, synowie Nefusimów;",
+      "sourceRefs": [
+        "orig.EZR.2.50"
+      ]
+    },
+    {
+      "id": "EZR.2.51",
+      "number": 51,
+      "text": "synowie Bakbuka, synowie Chakufy, synowie Charchura;",
+      "sourceRefs": [
+        "orig.EZR.2.51"
+      ]
+    },
+    {
+      "id": "EZR.2.52",
+      "number": 52,
+      "text": "synowie Basluta, synowie Mechidy, synowie Charszy;",
+      "sourceRefs": [
+        "orig.EZR.2.52"
+      ]
+    },
+    {
+      "id": "EZR.2.53",
+      "number": 53,
+      "text": "synowie Barkosa, synowie Sisery, synowie Temacha;",
+      "sourceRefs": [
+        "orig.EZR.2.53"
+      ]
+    },
+    {
+      "id": "EZR.2.54",
+      "number": 54,
+      "text": "synowie Nesjacha, synowie Chatifa.",
+      "sourceRefs": [
+        "orig.EZR.2.54"
+      ]
+    },
+    {
+      "id": "EZR.2.55",
+      "number": 55,
+      "text": "Synowie sług Salomona: synowie Sotaja, synowie Sofereta, synowie Perudy;",
+      "sourceRefs": [
+        "orig.EZR.2.55"
+      ]
+    },
+    {
+      "id": "EZR.2.56",
+      "number": 56,
+      "text": "synowie Jaali, synowie Darkona, synowie Giddela;",
+      "sourceRefs": [
+        "orig.EZR.2.56"
+      ]
+    },
+    {
+      "id": "EZR.2.57",
+      "number": 57,
+      "text": "synowie Szefatjasza, synowie Chattila, synowie Pokeret-Hassebaima, synowie Amiego.",
+      "sourceRefs": [
+        "orig.EZR.2.57"
+      ]
+    },
+    {
+      "id": "EZR.2.58",
+      "number": 58,
+      "text": "Wszyscy netynimowie i synowie sług Salomona: trzysta dziewięćdziesiąt dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.58"
+      ]
+    },
+    {
+      "id": "EZR.2.59",
+      "number": 59,
+      "text": "A oto ci, którzy wyszli z Tel-Melach, Tel-Charszy, Keruba, Addana i Immera, a nie mogli powiedzieć o domu swoich ojców i swoim nasieniu, czy są z Izraela:",
+      "sourceRefs": [
+        "orig.EZR.2.59"
+      ]
+    },
+    {
+      "id": "EZR.2.60",
+      "number": 60,
+      "text": "synowie Delajasza, synowie Tobiasza, synowie Nekody: sześćset pięćdziesiąt dwa.",
+      "sourceRefs": [
+        "orig.EZR.2.60"
+      ]
+    },
+    {
+      "id": "EZR.2.61",
+      "number": 61,
+      "text": "A z synów kapłanów: synowie Chabajasza, synowie Hakkosa, synowie Barzillaja, który wziął żonę z córek Barzillaja Gileadczyka i został nazwany ich imieniem.",
+      "sourceRefs": [
+        "orig.EZR.2.61"
+      ]
+    },
+    {
+      "id": "EZR.2.62",
+      "number": 62,
+      "text": "Ci szukali swojego zapisu w księdze rodowodów, a nie zostali znalezieni, i zostali wyłączeni z kapłaństwa jako nieczyści.",
+      "sourceRefs": [
+        "orig.EZR.2.62"
+      ]
+    },
+    {
+      "id": "EZR.2.63",
+      "number": 63,
+      "text": "I tirszata rzekł do nich, że nie będą jeść z najświętszego, aż stanie kapłan z urim i tummim.",
+      "sourceRefs": [
+        "orig.EZR.2.63"
+      ]
+    },
+    {
+      "id": "EZR.2.64",
+      "number": 64,
+      "text": "Całe zgromadzenie razem: czterdzieści dwa tysiące trzysta sześćdziesiąt,",
+      "sourceRefs": [
+        "orig.EZR.2.64"
+      ]
+    },
+    {
+      "id": "EZR.2.65",
+      "number": 65,
+      "text": "oprócz ich sług i służebnic; tych było siedem tysięcy trzysta trzydzieści siedem; mieli też śpiewaków i śpiewaczki: dwieście.",
+      "sourceRefs": [
+        "orig.EZR.2.65"
+      ]
+    },
+    {
+      "id": "EZR.2.66",
+      "number": 66,
+      "text": "Ich koni: siedemset trzydzieści sześć; ich mułów: dwieście czterdzieści pięć;",
+      "sourceRefs": [
+        "orig.EZR.2.66"
+      ]
+    },
+    {
+      "id": "EZR.2.67",
+      "number": 67,
+      "text": "ich wielbłądów: czterysta trzydzieści pięć; osłów: sześć tysięcy siedemset dwadzieścia.",
+      "sourceRefs": [
+        "orig.EZR.2.67"
+      ]
+    },
+    {
+      "id": "EZR.2.68",
+      "number": 68,
+      "text": "A niektórzy z głów ojców, gdy przyszli do domu PANA, który jest w Jerozolimie, dobrowolnie ofiarowali na dom Boga, aby postawić go na jego miejscu;",
+      "sourceRefs": [
+        "orig.EZR.2.68"
+      ]
+    },
+    {
+      "id": "EZR.2.69",
+      "number": 69,
+      "text": "według swojej możności dali do skarbca dzieła: złota sześćdziesiąt jeden tysięcy drachm, srebra pięć tysięcy min, a szat kapłańskich sto.",
+      "sourceRefs": [
+        "orig.EZR.2.69"
+      ]
+    },
+    {
+      "id": "EZR.2.70",
+      "number": 70,
+      "text": "I zamieszkali kapłani i Lewici, i niektórzy z ludu, i śpiewacy, i odźwierni, i netynimowie w swoich miastach, a cały Izrael w swoich miastach.",
+      "sourceRefs": [
+        "orig.EZR.2.70"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZR.2.1",
+      "verseNumber": 1,
+      "text": "וְאֵ֣לֶּה ׀ בְּנֵ֣י הַמְּדִינָ֗ה הָֽעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֥ר הֶגְלָ֛ה נבוכדנצור מֶֽלֶךְ־ בָּבֶ֖ל לְבָבֶ֑ל וַיָּשׁ֛וּבוּ לִירוּשָׁלִַ֥ם וִֽיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ ׃ Lematy: וְאֵ֣לֶּה (428); בְּנֵ֣י (1121); הַמְּדִינָ֗ה (4082); הָֽעֹלִים֙ (5927); מִשְּׁבִ֣י (7628); הַגּוֹלָ֔ה (1473); אֲשֶׁ֥ר (834); הֶגְלָ֛ה (1540); נבוכדנצור (5020); מֶֽלֶךְ (4428); בָּבֶ֖ל (894); לְבָבֶ֑ל (894); וַיָּשׁ֛וּבוּ (7725); לִירוּשָׁלִַ֥ם (3389); וִֽיהוּדָ֖ה (3063); אִ֥ישׁ (376); לְעִירֽוֹ (5892)."
+    },
+    {
+      "id": "orig.EZR.2.2",
+      "verseNumber": 2,
+      "text": "אֲשֶׁר־ בָּ֣אוּ עִם־ זְרֻבָּבֶ֗ל יֵשׁ֡וּעַ נְ֠חֶמְיָה שְׂרָיָ֨ה רְֽעֵלָיָ֜ה מָרְדֳּכַ֥י בִּלְשָׁ֛ן מִסְפָּ֥ר בִּגְוַ֖י רְח֣וּם בַּעֲנָ֑ה מִסְפַּ֕ר אַנְשֵׁ֖י עַ֥ם יִשְׂרָאֵֽל ׃ ס Lematy: אֲשֶׁר (834); בָּ֣אוּ (935); עִם (5973); זְרֻבָּבֶ֗ל (2216); יֵשׁ֡וּעַ (3442); נְ֠חֶמְיָה (5166); שְׂרָיָ֨ה (8304); רְֽעֵלָיָ֜ה (7480); מָרְדֳּכַ֥י (4782); בִּלְשָׁ֛ן (1114); מִסְפָּ֥ר (4558); בִּגְוַ֖י (902); רְח֣וּם (7348); בַּעֲנָ֑ה (1196); מִסְפַּ֕ר (4557); אַנְשֵׁ֖י (376); עַ֥ם (5971); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.EZR.2.3",
+      "verseNumber": 3,
+      "text": "בְּנֵ֣י פַרְעֹ֔שׁ אַלְפַּ֕יִם מֵאָ֖ה שִׁבְעִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֣י (1121); פַרְעֹ֔שׁ (6551); אַלְפַּ֕יִם (505); מֵאָ֖ה (3967); שִׁבְעִ֥ים (7657); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.4",
+      "verseNumber": 4,
+      "text": "בְּנֵ֣י שְׁפַטְיָ֔ה שְׁלֹ֥שׁ מֵא֖וֹת שִׁבְעִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֣י (1121); שְׁפַטְיָ֔ה (8203); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); שִׁבְעִ֥ים (7657); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.5",
+      "verseNumber": 5,
+      "text": "בְּנֵ֣י אָרַ֔ח שְׁבַ֥ע מֵא֖וֹת חֲמִשָּׁ֥ה וְשִׁבְעִֽים ׃ ס Lematy: בְּנֵ֣י (1121); אָרַ֔ח (733); שְׁבַ֥ע (7651); מֵא֖וֹת (3967); חֲמִשָּׁ֥ה (2568); וְשִׁבְעִֽים (7657)."
+    },
+    {
+      "id": "orig.EZR.2.6",
+      "verseNumber": 6,
+      "text": "בְּנֵֽי־ פַחַ֥ת מוֹאָ֛ב לִבְנֵ֥י יֵשׁ֖וּעַ יוֹאָ֑ב אַלְפַּ֕יִם שְׁמֹנֶ֥ה מֵא֖וֹת וּשְׁנֵ֥ים עָשָֽׂר ׃ ס Lematy: בְּנֵֽי (1121); פַחַ֥ת (6355); מוֹאָ֛ב (6355); לִבְנֵ֥י (1121); יֵשׁ֖וּעַ (3442); יוֹאָ֑ב (3097); אַלְפַּ֕יִם (505); שְׁמֹנֶ֥ה (8083); מֵא֖וֹת (3967); וּשְׁנֵ֥ים (8147); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.EZR.2.7",
+      "verseNumber": 7,
+      "text": "בְּנֵ֣י עֵילָ֔ם אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה ׃ ס Lematy: בְּנֵ֣י (1121); עֵילָ֔ם (5867); אֶ֕לֶף (505); מָאתַ֖יִם (3967); חֲמִשִּׁ֥ים (2572); וְאַרְבָּעָֽה (702)."
+    },
+    {
+      "id": "orig.EZR.2.8",
+      "verseNumber": 8,
+      "text": "בְּנֵ֣י זַתּ֔וּא תְּשַׁ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וַחֲמִשָּֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); זַתּ֔וּא (2240); תְּשַׁ֥ע (8672); מֵא֖וֹת (3967); וְאַרְבָּעִ֥ים (705); וַחֲמִשָּֽׁה (2568)."
+    },
+    {
+      "id": "orig.EZR.2.9",
+      "verseNumber": 9,
+      "text": "בְּנֵ֣י זַכָּ֔י שְׁבַ֥ע מֵא֖וֹת וְשִׁשִּֽׁים ׃ ס Lematy: בְּנֵ֣י (1121); זַכָּ֔י (2140); שְׁבַ֥ע (7651); מֵא֖וֹת (3967); וְשִׁשִּֽׁים (8346)."
+    },
+    {
+      "id": "orig.EZR.2.10",
+      "verseNumber": 10,
+      "text": "בְּנֵ֣י בָנִ֔י שֵׁ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֣י (1121); בָנִ֔י (1137); שֵׁ֥שׁ (8337); מֵא֖וֹת (3967); אַרְבָּעִ֥ים (705); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.11",
+      "verseNumber": 11,
+      "text": "בְּנֵ֣י בֵבָ֔י שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); בֵבָ֔י (893); שֵׁ֥שׁ (8337); מֵא֖וֹת (3967); עֶשְׂרִ֥ים (6242); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.12",
+      "verseNumber": 12,
+      "text": "בְּנֵ֣י עַזְגָּ֔ד אֶ֕לֶף מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֣י (1121); עַזְגָּ֔ד (5803); אֶ֕לֶף (505); מָאתַ֖יִם (3967); עֶשְׂרִ֥ים (6242); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.13",
+      "verseNumber": 13,
+      "text": "בְּנֵי֙ אֲדֹ֣נִיקָ֔ם שֵׁ֥שׁ מֵא֖וֹת שִׁשִּׁ֥ים וְשִׁשָּֽׁה ׃ ס Lematy: בְּנֵי֙ (1121); אֲדֹ֣נִיקָ֔ם (140); שֵׁ֥שׁ (8337); מֵא֖וֹת (3967); שִׁשִּׁ֥ים (8346); וְשִׁשָּֽׁה (8337)."
+    },
+    {
+      "id": "orig.EZR.2.14",
+      "verseNumber": 14,
+      "text": "בְּנֵ֣י בִגְוָ֔י אַלְפַּ֖יִם חֲמִשִּׁ֥ים וְשִׁשָּֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); בִגְוָ֔י (902); אַלְפַּ֖יִם (505); חֲמִשִּׁ֥ים (2572); וְשִׁשָּֽׁה (8337)."
+    },
+    {
+      "id": "orig.EZR.2.15",
+      "verseNumber": 15,
+      "text": "בְּנֵ֣י עָדִ֔ין אַרְבַּ֥ע מֵא֖וֹת חֲמִשִּׁ֥ים וְאַרְבָּעָֽה ׃ ס Lematy: בְּנֵ֣י (1121); עָדִ֔ין (5720); אַרְבַּ֥ע (702); מֵא֖וֹת (3967); חֲמִשִּׁ֥ים (2572); וְאַרְבָּעָֽה (702)."
+    },
+    {
+      "id": "orig.EZR.2.16",
+      "verseNumber": 16,
+      "text": "בְּנֵֽי־ אָטֵ֥ר לִֽיחִזְקִיָּ֖ה תִּשְׁעִ֥ים וּשְׁמֹנָֽה ׃ ס Lematy: בְּנֵֽי (1121); אָטֵ֥ר (333); לִֽיחִזְקִיָּ֖ה (2396); תִּשְׁעִ֥ים (8673); וּשְׁמֹנָֽה (8083)."
+    },
+    {
+      "id": "orig.EZR.2.17",
+      "verseNumber": 17,
+      "text": "בְּנֵ֣י בֵצָ֔י שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); בֵצָ֔י (1209); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); עֶשְׂרִ֥ים (6242); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.18",
+      "verseNumber": 18,
+      "text": "בְּנֵ֣י יוֹרָ֔ה מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר ׃ ס Lematy: בְּנֵ֣י (1121); יוֹרָ֔ה (3139); מֵאָ֖ה (3967); וּשְׁנֵ֥ים (8147); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.EZR.2.19",
+      "verseNumber": 19,
+      "text": "בְּנֵ֣י חָשֻׁ֔ם מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); חָשֻׁ֔ם (2828); מָאתַ֖יִם (3967); עֶשְׂרִ֥ים (6242); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.20",
+      "verseNumber": 20,
+      "text": "בְּנֵ֥י גִבָּ֖ר תִּשְׁעִ֥ים וַחֲמִשָּֽׁה ׃ ס Lematy: בְּנֵ֥י (1121); גִבָּ֖ר (1402); תִּשְׁעִ֥ים (8673); וַחֲמִשָּֽׁה (2568)."
+    },
+    {
+      "id": "orig.EZR.2.21",
+      "verseNumber": 21,
+      "text": "בְּנֵ֣י בֵֽית־ לָ֔חֶם מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); בֵֽית (1035); לָ֔חֶם (1035); מֵאָ֖ה (3967); עֶשְׂרִ֥ים (6242); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.22",
+      "verseNumber": 22,
+      "text": "אַנְשֵׁ֥י נְטֹפָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה ׃ Lematy: אַנְשֵׁ֥י (376); נְטֹפָ֖ה (5199); חֲמִשִּׁ֥ים (2572); וְשִׁשָּֽׁה (8337)."
+    },
+    {
+      "id": "orig.EZR.2.23",
+      "verseNumber": 23,
+      "text": "אַנְשֵׁ֣י עֲנָת֔וֹת מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה ׃ ס Lematy: אַנְשֵׁ֣י (376); עֲנָת֔וֹת (6068); מֵאָ֖ה (3967); עֶשְׂרִ֥ים (6242); וּשְׁמֹנָֽה (8083)."
+    },
+    {
+      "id": "orig.EZR.2.24",
+      "verseNumber": 24,
+      "text": "בְּנֵ֥י עַזְמָ֖וֶת אַרְבָּעִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֥י (1121); עַזְמָ֖וֶת (5820); אַרְבָּעִ֥ים (705); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.25",
+      "verseNumber": 25,
+      "text": "בְּנֵ֨י קִרְיַ֤ת עָרִים֙ כְּפִירָ֣ה וּבְאֵר֔וֹת שְׁבַ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: בְּנֵ֨י (1121); קִרְיַ֤ת (7157); עָרִים֙ (7157); כְּפִירָ֣ה (3716); וּבְאֵר֔וֹת (881); שְׁבַ֥ע (7651); מֵא֖וֹת (3967); וְאַרְבָּעִ֥ים (705); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.26",
+      "verseNumber": 26,
+      "text": "בְּנֵ֤י הָרָמָה֙ וָגָ֔בַע שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאֶחָֽד ׃ ס Lematy: בְּנֵ֤י (1121); הָרָמָה֙ (7414); וָגָ֔בַע (1387); שֵׁ֥שׁ (8337); מֵא֖וֹת (3967); עֶשְׂרִ֥ים (6242); וְאֶחָֽד (259)."
+    },
+    {
+      "id": "orig.EZR.2.27",
+      "verseNumber": 27,
+      "text": "אַנְשֵׁ֣י מִכְמָ֔ס מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: אַנְשֵׁ֣י (376); מִכְמָ֔ס (4363); מֵאָ֖ה (3967); עֶשְׂרִ֥ים (6242); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.28",
+      "verseNumber": 28,
+      "text": "אַנְשֵׁ֤י בֵֽית־ אֵל֙ וְהָעָ֔י מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: אַנְשֵׁ֤י (376); בֵֽית (1008); אֵל֙ (1008); וְהָעָ֔י (5857); מָאתַ֖יִם (3967); עֶשְׂרִ֥ים (6242); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.29",
+      "verseNumber": 29,
+      "text": "בְּנֵ֥י נְב֖וֹ חֲמִשִּׁ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֥י (1121); נְב֖וֹ (5015); חֲמִשִּׁ֥ים (2572); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.30",
+      "verseNumber": 30,
+      "text": "בְּנֵ֣י מַגְבִּ֔ישׁ מֵאָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); מַגְבִּ֔ישׁ (4019); מֵאָ֖ה (3967); חֲמִשִּׁ֥ים (2572); וְשִׁשָּֽׁה (8337)."
+    },
+    {
+      "id": "orig.EZR.2.31",
+      "verseNumber": 31,
+      "text": "בְּנֵי֙ עֵילָ֣ם אַחֵ֔ר אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה ׃ ס Lematy: בְּנֵי֙ (1121); עֵילָ֣ם (5867); אַחֵ֔ר (312); אֶ֕לֶף (505); מָאתַ֖יִם (3967); חֲמִשִּׁ֥ים (2572); וְאַרְבָּעָֽה (702)."
+    },
+    {
+      "id": "orig.EZR.2.32",
+      "verseNumber": 32,
+      "text": "בְּנֵ֣י חָרִ֔ם שְׁלֹ֥שׁ מֵא֖וֹת וְעֶשְׂרִֽים ׃ ס Lematy: בְּנֵ֣י (1121); חָרִ֔ם (2766); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); וְעֶשְׂרִֽים (6242)."
+    },
+    {
+      "id": "orig.EZR.2.33",
+      "verseNumber": 33,
+      "text": "בְּנֵי־ לֹד֙ חָדִ֣יד וְאוֹנ֔וֹ שְׁבַ֥ע מֵא֖וֹת עֶשְׂרִ֥ים וַחֲמִשָּֽׁה ׃ ס Lematy: בְּנֵי (1121); לֹד֙ (3850); חָדִ֣יד (2307); וְאוֹנ֔וֹ (207); שְׁבַ֥ע (7651); מֵא֖וֹת (3967); עֶשְׂרִ֥ים (6242); וַחֲמִשָּֽׁה (2568)."
+    },
+    {
+      "id": "orig.EZR.2.34",
+      "verseNumber": 34,
+      "text": "בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה ׃ ס Lematy: בְּנֵ֣י (1121); יְרֵח֔וֹ (3405); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); אַרְבָּעִ֥ים (705); וַחֲמִשָּֽׁה (2568)."
+    },
+    {
+      "id": "orig.EZR.2.35",
+      "verseNumber": 35,
+      "text": "בְּנֵ֣י סְנָאָ֔ה שְׁלֹ֣שֶׁת אֲלָפִ֔ים וְשֵׁ֥שׁ מֵא֖וֹת וּשְׁלֹשִֽׁים ׃ ס Lematy: בְּנֵ֣י (1121); סְנָאָ֔ה (5570); שְׁלֹ֣שֶׁת (7969); אֲלָפִ֔ים (505); וְשֵׁ֥שׁ (8337); מֵא֖וֹת (3967); וּשְׁלֹשִֽׁים (7970)."
+    },
+    {
+      "id": "orig.EZR.2.36",
+      "verseNumber": 36,
+      "text": "הַֽכֹּהֲנִ֑ים בְּנֵ֤י יְדַֽעְיָה֙ לְבֵ֣ית יֵשׁ֔וּעַ תְּשַׁ֥ע מֵא֖וֹת שִׁבְעִ֥ים וּשְׁלֹשָֽׁה ׃ ס Lematy: הַֽכֹּהֲנִ֑ים (3548); בְּנֵ֤י (1121); יְדַֽעְיָה֙ (3048); לְבֵ֣ית (1004); יֵשׁ֔וּעַ (3442); תְּשַׁ֥ע (8672); מֵא֖וֹת (3967); שִׁבְעִ֥ים (7657); וּשְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EZR.2.37",
+      "verseNumber": 37,
+      "text": "בְּנֵ֣י אִמֵּ֔ר אֶ֖לֶף חֲמִשִּׁ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵ֣י (1121); אִמֵּ֔ר (564); אֶ֖לֶף (505); חֲמִשִּׁ֥ים (2572); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.38",
+      "verseNumber": 38,
+      "text": "בְּנֵ֣י פַשְׁח֔וּר אֶ֕לֶף מָאתַ֖יִם אַרְבָּעִ֥ים וְשִׁבְעָֽה ׃ ס Lematy: בְּנֵ֣י (1121); פַשְׁח֔וּר (6583); אֶ֕לֶף (505); מָאתַ֖יִם (3967); אַרְבָּעִ֥ים (705); וְשִׁבְעָֽה (7651)."
+    },
+    {
+      "id": "orig.EZR.2.39",
+      "verseNumber": 39,
+      "text": "בְּנֵ֣י חָרִ֔ם אֶ֖לֶף וְשִׁבְעָ֥ה עָשָֽׂר ׃ ס Lematy: בְּנֵ֣י (1121); חָרִ֔ם (2766); אֶ֖לֶף (505); וְשִׁבְעָ֥ה (7651); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.EZR.2.40",
+      "verseNumber": 40,
+      "text": "הַלְוִיִּ֑ם בְּנֵי־ יֵשׁ֧וּעַ וְקַדְמִיאֵ֛ל לִבְנֵ֥י הוֹדַוְיָ֖ה שִׁבְעִ֥ים וְאַרְבָּעָֽה ׃ ס Lematy: הַלְוִיִּ֑ם (3881); בְּנֵי (1121); יֵשׁ֧וּעַ (3442); וְקַדְמִיאֵ֛ל (6934); לִבְנֵ֥י (1121); הוֹדַוְיָ֖ה (1938); שִׁבְעִ֥ים (7657); וְאַרְבָּעָֽה (702)."
+    },
+    {
+      "id": "orig.EZR.2.41",
+      "verseNumber": 41,
+      "text": "הַֽמְשֹׁרְרִ֑ים בְּנֵ֣י אָסָ֔ף מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה ׃ פ Lematy: הַֽמְשֹׁרְרִ֑ים (7891); בְּנֵ֣י (1121); אָסָ֔ף (623); מֵאָ֖ה (3967); עֶשְׂרִ֥ים (6242); וּשְׁמֹנָֽה (8083)."
+    },
+    {
+      "id": "orig.EZR.2.42",
+      "verseNumber": 42,
+      "text": "בְּנֵ֣י הַשֹּֽׁעֲרִ֗ים בְּנֵי־ שַׁלּ֤וּם בְּנֵֽי־ אָטֵר֙ בְּנֵי־ טַלְמ֣וֹן בְּנֵי־ עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י הַכֹּ֕ל מֵאָ֖ה שְׁלֹשִׁ֥ים וְתִשְׁעָֽה ׃ פ Lematy: בְּנֵ֣י (1121); הַשֹּֽׁעֲרִ֗ים (7778); בְּנֵי (1121); שַׁלּ֤וּם (7967); בְּנֵֽי (1121); אָטֵר֙ (333); בְּנֵי (1121); טַלְמ֣וֹן (2929); בְּנֵי (1121); עַקּ֔וּב (6126); בְּנֵ֥י (1121); חֲטִיטָ֖א (2410); בְּנֵ֣י (1121); שֹׁבָ֑י (7630); הַכֹּ֕ל (3605); מֵאָ֖ה (3967); שְׁלֹשִׁ֥ים (7970); וְתִשְׁעָֽה (8672)."
+    },
+    {
+      "id": "orig.EZR.2.43",
+      "verseNumber": 43,
+      "text": "הַנְּתִינִ֑ים בְּנֵי־ צִיחָ֥א בְנֵי־ חֲשׂוּפָ֖א בְּנֵ֥י טַבָּעֽוֹת ׃ Lematy: הַנְּתִינִ֑ים (5411); בְּנֵי (1121); צִיחָ֥א (6727); בְנֵי (1121); חֲשׂוּפָ֖א (2817); בְּנֵ֥י (1121); טַבָּעֽוֹת (2884)."
+    },
+    {
+      "id": "orig.EZR.2.44",
+      "verseNumber": 44,
+      "text": "בְּנֵי־ קֵרֹ֥ס בְּֽנֵי־ סִֽיעֲהָ֖א בְּנֵ֥י פָדֽוֹן ׃ Lematy: בְּנֵי (1121); קֵרֹ֥ס (7026); בְּֽנֵי (1121); סִֽיעֲהָ֖א (5517); בְּנֵ֥י (1121); פָדֽוֹן (6303)."
+    },
+    {
+      "id": "orig.EZR.2.45",
+      "verseNumber": 45,
+      "text": "בְּנֵי־ לְבָנָ֥ה בְנֵי־ חֲגָבָ֖ה בְּנֵ֥י עַקּֽוּב ׃ Lematy: בְּנֵי (1121); לְבָנָ֥ה (3838); בְנֵי (1121); חֲגָבָ֖ה (2286); בְּנֵ֥י (1121); עַקּֽוּב (6126)."
+    },
+    {
+      "id": "orig.EZR.2.46",
+      "verseNumber": 46,
+      "text": "בְּנֵי־ חָגָ֥ב בְּנֵי־ שמלי בְּנֵ֥י חָנָֽן ׃ Lematy: בְּנֵי (1121); חָגָ֥ב (2285); בְּנֵי (1121); שמלי (8073); בְּנֵ֥י (1121); חָנָֽן (2605)."
+    },
+    {
+      "id": "orig.EZR.2.47",
+      "verseNumber": 47,
+      "text": "בְּנֵי־ גִדֵּ֥ל בְּנֵי־ גַ֖חַר בְּנֵ֥י רְאָיָֽה ׃ Lematy: בְּנֵי (1121); גִדֵּ֥ל (1435); בְּנֵי (1121); גַ֖חַר (1515); בְּנֵ֥י (1121); רְאָיָֽה (7211)."
+    },
+    {
+      "id": "orig.EZR.2.48",
+      "verseNumber": 48,
+      "text": "בְּנֵי־ רְצִ֥ין בְּנֵי־ נְקוֹדָ֖א בְּנֵ֥י גַזָּֽם ׃ Lematy: בְּנֵי (1121); רְצִ֥ין (7526); בְּנֵי (1121); נְקוֹדָ֖א (5353); בְּנֵ֥י (1121); גַזָּֽם (1502)."
+    },
+    {
+      "id": "orig.EZR.2.49",
+      "verseNumber": 49,
+      "text": "בְּנֵי־ עֻזָּ֥א בְנֵי־ פָסֵ֖חַ בְּנֵ֥י בֵסָֽי ׃ Lematy: בְּנֵי (1121); עֻזָּ֥א (5798); בְנֵי (1121); פָסֵ֖חַ (6454); בְּנֵ֥י (1121); בֵסָֽי (1153)."
+    },
+    {
+      "id": "orig.EZR.2.50",
+      "verseNumber": 50,
+      "text": "בְּנֵי־ אַסְנָ֥ה בְנֵי־ מעינים בְּנֵ֥י נפיסים ׃ Lematy: בְּנֵי (1121); אַסְנָ֥ה (619); בְנֵי (1121); מעינים (4586); בְּנֵ֥י (1121); נפיסים (5304)."
+    },
+    {
+      "id": "orig.EZR.2.51",
+      "verseNumber": 51,
+      "text": "בְּנֵי־ בַקְבּ֥וּק בְּנֵי־ חֲקוּפָ֖א בְּנֵ֥י חַרְחֽוּר ׃ Lematy: בְּנֵי (1121); בַקְבּ֥וּק (1227); בְּנֵי (1121); חֲקוּפָ֖א (2709); בְּנֵ֥י (1121); חַרְחֽוּר (2744)."
+    },
+    {
+      "id": "orig.EZR.2.52",
+      "verseNumber": 52,
+      "text": "בְּנֵי־ בַצְל֥וּת בְּנֵי־ מְחִידָ֖א בְּנֵ֥י חַרְשָֽׁא ׃ Lematy: בְּנֵי (1121); בַצְל֥וּת (1213); בְּנֵי (1121); מְחִידָ֖א (4240); בְּנֵ֥י (1121); חַרְשָֽׁא (2797)."
+    },
+    {
+      "id": "orig.EZR.2.53",
+      "verseNumber": 53,
+      "text": "בְּנֵי־ בַרְק֥וֹס בְּֽנֵי־ סִֽיסְרָ֖א בְּנֵי־ תָֽמַח ׃ Lematy: בְּנֵי (1121); בַרְק֥וֹס (1302); בְּֽנֵי (1121); סִֽיסְרָ֖א (5516); בְּנֵי (1121); תָֽמַח (8547)."
+    },
+    {
+      "id": "orig.EZR.2.54",
+      "verseNumber": 54,
+      "text": "בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא ׃ Lematy: בְּנֵ֥י (1121); נְצִ֖יחַ (5335); בְּנֵ֥י (1121); חֲטִיפָֽא (2412)."
+    },
+    {
+      "id": "orig.EZR.2.55",
+      "verseNumber": 55,
+      "text": "בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־ סֹטַ֥י בְּנֵי־ הַסֹּפֶ֖רֶת בְּנֵ֥י פְרוּדָֽא ׃ Lematy: בְּנֵ֖י (1121); עַבְדֵ֣י (5650); שְׁלֹמֹ֑ה (8010); בְּנֵי (1121); סֹטַ֥י (5479); בְּנֵי (1121); הַסֹּפֶ֖רֶת (5618); בְּנֵ֥י (1121); פְרוּדָֽא (6514)."
+    },
+    {
+      "id": "orig.EZR.2.56",
+      "verseNumber": 56,
+      "text": "בְּנֵי־ יַעְלָ֥ה בְנֵי־ דַרְק֖וֹן בְּנֵ֥י גִדֵּֽל ׃ Lematy: בְּנֵי (1121); יַעְלָ֥ה (3279); בְנֵי (1121); דַרְק֖וֹן (1874); בְּנֵ֥י (1121); גִדֵּֽל (1435)."
+    },
+    {
+      "id": "orig.EZR.2.57",
+      "verseNumber": 57,
+      "text": "בְּנֵ֧י שְׁפַטְיָ֣ה בְנֵֽי־ חַטִּ֗יל בְּנֵ֛י פֹּכֶ֥רֶת הַצְּבָיִ֖ים בְּנֵ֥י אָמִֽי ׃ Lematy: בְּנֵ֧י (1121); שְׁפַטְיָ֣ה (8203); בְנֵֽי (1121); חַטִּ֗יל (2411); בְּנֵ֛י (1121); פֹּכֶ֥רֶת (6380); הַצְּבָיִ֖ים (6380); בְּנֵ֥י (1121); אָמִֽי (532)."
+    },
+    {
+      "id": "orig.EZR.2.58",
+      "verseNumber": 58,
+      "text": "כָּ֨ל־ הַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה שְׁלֹ֥שׁ מֵא֖וֹת תִּשְׁעִ֥ים וּשְׁנָֽיִם ׃ ס Lematy: כָּ֨ל (3605); הַנְּתִינִ֔ים (5411); וּבְנֵ֖י (1121); עַבְדֵ֣י (5650); שְׁלֹמֹ֑ה (8010); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); תִּשְׁעִ֥ים (8673); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.59",
+      "verseNumber": 59,
+      "text": "וְאֵ֗לֶּה הָֽעֹלִים֙ מִתֵּ֥ל מֶ֨לַח֙ תֵּ֣ל חַרְשָׁ֔א כְּר֥וּב אַדָּ֖ן אִמֵּ֑ר וְלֹ֣א יָֽכְל֗וּ לְהַגִּ֤יד בֵּית־ אֲבוֹתָם֙ וְזַרְעָ֔ם אִ֥ם מִיִּשְׂרָאֵ֖ל הֵֽם ׃ Lematy: וְאֵ֗לֶּה (428); הָֽעֹלִים֙ (5927); מִתֵּ֥ל (8528); מֶ֨לַח֙ (8528); תֵּ֣ל (8521); חַרְשָׁ֔א (8521); כְּר֥וּב (3743); אַדָּ֖ן (135); אִמֵּ֑ר (564); וְלֹ֣א (3808); יָֽכְל֗וּ (3201); לְהַגִּ֤יד (5046); בֵּית (1004); אֲבוֹתָם֙ (1); וְזַרְעָ֔ם (2233); אִ֥ם (518); מִיִּשְׂרָאֵ֖ל (3478); הֵֽם (1992)."
+    },
+    {
+      "id": "orig.EZR.2.60",
+      "verseNumber": 60,
+      "text": "בְּנֵי־ דְלָיָ֥ה בְנֵי־ טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וּשְׁנָֽיִם ׃ ס Lematy: בְּנֵי (1121); דְלָיָ֥ה (1806); בְנֵי (1121); טוֹבִיָּ֖ה (2900); בְּנֵ֣י (1121); נְקוֹדָ֑א (5353); שֵׁ֥שׁ (8337); מֵא֖וֹת (3967); חֲמִשִּׁ֥ים (2572); וּשְׁנָֽיִם (8147)."
+    },
+    {
+      "id": "orig.EZR.2.61",
+      "verseNumber": 61,
+      "text": "וּמִבְּנֵי֙ הַכֹּ֣הֲנִ֔ים בְּנֵ֥י חֳבַיָּ֖ה בְּנֵ֣י הַקּ֑וֹץ בְּנֵ֣י בַרְזִלַּ֗י אֲשֶׁ֣ר לָ֠קַח מִבְּנ֞וֹת בַּרְזִלַּ֤י הַגִּלְעָדִי֙ אִשָּׁ֔ה וַיִּקָּרֵ֖א עַל־ שְׁמָֽם ׃ Lematy: וּמִבְּנֵי֙ (1121); הַכֹּ֣הֲנִ֔ים (3548); בְּנֵ֥י (1121); חֳבַיָּ֖ה (2252); בְּנֵ֣י (1121); הַקּ֑וֹץ (6976); בְּנֵ֣י (1121); בַרְזִלַּ֗י (1271); אֲשֶׁ֣ר (834); לָ֠קַח (3947); מִבְּנ֞וֹת (1323); בַּרְזִלַּ֤י (1271); הַגִּלְעָדִי֙ (1569); אִשָּׁ֔ה (802); וַיִּקָּרֵ֖א (7121); עַל (5921); שְׁמָֽם (8034)."
+    },
+    {
+      "id": "orig.EZR.2.62",
+      "verseNumber": 62,
+      "text": "אֵ֗לֶּה בִּקְשׁ֧וּ כְתָבָ֛ם הַמִּתְיַחְשִׂ֖ים וְלֹ֣א נִמְצָ֑אוּ וַֽיְגֹאֲל֖וּ מִן־ הַכְּהֻנָּֽה ׃ Lematy: אֵ֗לֶּה (428); בִּקְשׁ֧וּ (1245); כְתָבָ֛ם (3791); הַמִּתְיַחְשִׂ֖ים (3187); וְלֹ֣א (3808); נִמְצָ֑אוּ (4672); וַֽיְגֹאֲל֖וּ (1351); מִן (4480); הַכְּהֻנָּֽה (3550)."
+    },
+    {
+      "id": "orig.EZR.2.63",
+      "verseNumber": 63,
+      "text": "וַיֹּ֤אמֶר הַתִּרְשָׁ֨תָא֙ לָהֶ֔ם אֲשֶׁ֥ר לֹא־ יֹאכְל֖וּ מִקֹּ֣דֶשׁ הַקֳּדָשִׁ֑ים עַ֛ד עֲמֹ֥ד כֹּהֵ֖ן לְאוּרִ֥ים וּלְתֻמִּֽים ׃ Lematy: וַיֹּ֤אמֶר (559); הַתִּרְשָׁ֨תָא֙ (8660); לָהֶ֔ם (l); אֲשֶׁ֥ר (834); לֹא (3808); יֹאכְל֖וּ (398); מִקֹּ֣דֶשׁ (6944); הַקֳּדָשִׁ֑ים (6944); עַ֛ד (5704); עֲמֹ֥ד (5975); כֹּהֵ֖ן (3548); לְאוּרִ֥ים (224); וּלְתֻמִּֽים (8550)."
+    },
+    {
+      "id": "orig.EZR.2.64",
+      "verseNumber": 64,
+      "text": "כָּל־ הַקָּהָ֖ל כְּאֶחָ֑ד אַרְבַּ֣ע רִבּ֔וֹא אַלְפַּ֖יִם שְׁלֹשׁ־ מֵא֥וֹת שִׁשִּֽׁים ׃ Lematy: כָּל (3605); הַקָּהָ֖ל (6951); כְּאֶחָ֑ד (259); אַרְבַּ֣ע (702); רִבּ֔וֹא (7239); אַלְפַּ֖יִם (505); שְׁלֹשׁ (7969); מֵא֥וֹת (3967); שִׁשִּֽׁים (8346)."
+    },
+    {
+      "id": "orig.EZR.2.65",
+      "verseNumber": 65,
+      "text": "מִ֠לְּבַד עַבְדֵיהֶ֤ם וְאַמְהֹֽתֵיהֶם֙ אֵ֔לֶּה שִׁבְעַ֣ת אֲלָפִ֔ים שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁבְעָ֑ה וְלָהֶ֛ם מְשֹׁרְרִ֥ים וּֽמְשֹׁרְר֖וֹת מָאתָֽיִם ׃ Lematy: מִ֠לְּבַד (905); עַבְדֵיהֶ֤ם (5650); וְאַמְהֹֽתֵיהֶם֙ (519); אֵ֔לֶּה (428); שִׁבְעַ֣ת (7651); אֲלָפִ֔ים (505); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); שְׁלֹשִׁ֣ים (7970); וְשִׁבְעָ֑ה (7651); וְלָהֶ֛ם (l); מְשֹׁרְרִ֥ים (7891); וּֽמְשֹׁרְר֖וֹת (7891); מָאתָֽיִם (3967)."
+    },
+    {
+      "id": "orig.EZR.2.66",
+      "verseNumber": 66,
+      "text": "סוּסֵיהֶ֕ם שְׁבַ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁשָּׁ֑ה פִּרְדֵיהֶ֕ם מָאתַ֖יִם אַרְבָּעִ֥ים וַחֲמִשָּֽׁה ׃ Lematy: סוּסֵיהֶ֕ם (5483); שְׁבַ֥ע (7651); מֵא֖וֹת (3967); שְׁלֹשִׁ֣ים (7970); וְשִׁשָּׁ֑ה (8337); פִּרְדֵיהֶ֕ם (6505); מָאתַ֖יִם (3967); אַרְבָּעִ֥ים (705); וַחֲמִשָּֽׁה (2568)."
+    },
+    {
+      "id": "orig.EZR.2.67",
+      "verseNumber": 67,
+      "text": "גְּמַ֨לֵּיהֶ֔ם אַרְבַּ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וַחֲמִשָּׁ֑ה חֲמֹרִ֕ים שֵׁ֣שֶׁת אֲלָפִ֔ים שְׁבַ֥ע מֵא֖וֹת וְעֶשְׂרִֽים ׃ פ Lematy: גְּמַ֨לֵּיהֶ֔ם (1581); אַרְבַּ֥ע (702); מֵא֖וֹת (3967); שְׁלֹשִׁ֣ים (7970); וַחֲמִשָּׁ֑ה (2568); חֲמֹרִ֕ים (2543); שֵׁ֣שֶׁת (8337); אֲלָפִ֔ים (505); שְׁבַ֥ע (7651); מֵא֖וֹת (3967); וְעֶשְׂרִֽים (6242)."
+    },
+    {
+      "id": "orig.EZR.2.68",
+      "verseNumber": 68,
+      "text": "וּמֵרָאשֵׁי֙ הָֽאָב֔וֹת בְּבוֹאָ֕ם לְבֵ֥ית יְהוָ֖ה אֲשֶׁ֣ר בִּירוּשָׁלִָ֑ם הִֽתְנַדְּבוּ֙ לְבֵ֣ית הָֽאֱלֹהִ֔ים לְהַעֲמִיד֖וֹ עַל־ מְכוֹנֽוֹ ׃ Lematy: וּמֵרָאשֵׁי֙ (7218); הָֽאָב֔וֹת (1); בְּבוֹאָ֕ם (935); לְבֵ֥ית (1004); יְהוָ֖ה (3068); אֲשֶׁ֣ר (834); בִּירוּשָׁלִָ֑ם (3389); הִֽתְנַדְּבוּ֙ (5068); לְבֵ֣ית (1004); הָֽאֱלֹהִ֔ים (430); לְהַעֲמִיד֖וֹ (5975); עַל (5921); מְכוֹנֽוֹ (4349)."
+    },
+    {
+      "id": "orig.EZR.2.69",
+      "verseNumber": 69,
+      "text": "כְּכֹחָ֗ם נָתְנוּ֮ לְאוֹצַ֣ר הַמְּלָאכָה֒ זָהָ֗ב דַּרְכְּמוֹנִים֙ שֵׁשׁ־ רִבֹּ֣אות וָאֶ֔לֶף ס וְכֶ֕סֶף מָנִ֖ים חֲמֵ֣שֶׁת אֲלָפִ֑ים וְכָתְנֹ֥ת כֹּהֲנִ֖ים מֵאָֽה ׃ ס Lematy: כְּכֹחָ֗ם (3581); נָתְנוּ֮ (5414); לְאוֹצַ֣ר (214); הַמְּלָאכָה֒ (4399); זָהָ֗ב (2091); דַּרְכְּמוֹנִים֙ (1871); שֵׁשׁ (8337); רִבֹּ֣אות (7239); וָאֶ֔לֶף (505); וְכֶ֕סֶף (3701); מָנִ֖ים (4488); חֲמֵ֣שֶׁת (2568); אֲלָפִ֑ים (505); וְכָתְנֹ֥ת (3801); כֹּהֲנִ֖ים (3548); מֵאָֽה (3967)."
+    },
+    {
+      "id": "orig.EZR.2.70",
+      "verseNumber": 70,
+      "text": "וַיֵּשְׁב֣וּ הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּם וּֽמִן־ הָעָ֞ם וְהַמְשֹׁרְרִ֧ים וְהַשּׁוֹעֲרִ֛ים וְהַנְּתִינִ֖ים בְּעָרֵיהֶ֑ם וְכָל־ יִשְׂרָאֵ֖ל בְּעָרֵיהֶֽם ׃ ס Lematy: וַיֵּשְׁב֣וּ (3427); הַכֹּהֲנִ֣ים (3548); וְ֠הַלְוִיִּם (3881); וּֽמִן (4480); הָעָ֞ם (5971); וְהַמְשֹׁרְרִ֧ים (7891); וְהַשּׁוֹעֲרִ֛ים (7778); וְהַנְּתִינִ֖ים (5411); בְּעָרֵיהֶ֑ם (5892); וְכָל (3605); יִשְׂרָאֵ֖ל (3478); בְּעָרֵיהֶֽם (5892)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZR.2",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: powrót synów prowincji z niewoli wygnania → Zerubbabel, Jeszua i pozostali → liczba mężów ludu Izraela według rodów i miast → kapłani, Lewici, śpiewacy i odźwierni → netynimowie i synowie sług Salomona → ci bez domu ojców i nasienia → kapłani bez zapisu, wyłączeni z kapłaństwa → całe zgromadzenie, słudzy, zwierzęta → dobrowolne ofiary głów ojców → zamieszkanie w swoich miastach.\n- Ketiw/qere w wersecie pierwszy: ketiw נבוכדנצור, qere נְבוּכַדְנֶצַּ֥ר; Przekład za qere — karta decyzji. ואלה ׀ בני המדינה העלים משׁבי הגולה אשׁר הגלה נבוכדנצור מלך־ בבל לבבל וישׁובו לירושׁלם ויהודה אישׁ לעירו ׃ (werset pierwszy) oddano „A oto synowie prowincji, którzy wyszli z niewoli wygnania, których Nebukadneccar, król Babilonu, uprowadził do Babilonu, i wrócili do Jerozolimy i Judy, każdy do swojego miasta.” — karta decyzji.\n- אשׁר־ באו עם־ זרבבל ישׁוע נחמיה שׂריה רעליה מרדכי בלשׁן מספר בגוי רחום בענה מספר אנשׁי עם ישׂראל ׃ ס (werset drugi) oddano „którzy przyszli z Zerubabelem, Jeszuą, Nehemiaszem, Serajaszem, Reelajaszem, Mordechajem, Bilsanem, Mispar, Bigwajem, Rechumem i Baaną. Liczba mężów ludu Izraela:” — karta decyzji.\n- בני פרעשׁ אלפים מאה שׁבעים ושׁנים ׃ ס (werset trzeci) oddano „Synowie Parosza: dwa tysiące sto siedemdziesiąt dwa.” — karta decyzji.\n- בני שׁפטיה שׁלשׁ מאות שׁבעים ושׁנים ׃ ס (werset czwarty) oddano „Synowie Szefatjasza: trzysta siedemdziesiąt dwa.” — karta decyzji.\n- בני ארח שׁבע מאות חמשׁה ושׁבעים ׃ ס (werset piąty) oddano „Synowie Aracha: siedemset siedemdziesiąt pięć.” — karta decyzji.\n- בני־ פחת מואב לבני ישׁוע יואב אלפים שׁמנה מאות ושׁנים עשׂר ׃ ס (werset szósty) oddano „Synowie Pachat-Moaba, z synów Jeszuy i Joaba: dwa tysiące osiemset dwanaście.” — karta decyzji.\n- בני עילם אלף מאתים חמשׁים וארבעה ׃ ס (werset siódmy) oddano „Synowie Elama: tysiąc dwieście pięćdziesiąt cztery.” — karta decyzji.\n- בני זתוא תשׁע מאות וארבעים וחמשׁה ׃ ס (werset ósmy) oddano „Synowie Zattua: dziewięćset czterdzieści pięć.” — karta decyzji.\n- בני זכי שׁבע מאות ושׁשׁים ׃ ס (werset dziewiąty) oddano „Synowie Zakkaja: siedemset sześćdziesiąt.” — karta decyzji.\n- בני בני שׁשׁ מאות ארבעים ושׁנים ׃ ס (werset dziesiąty) oddano „Synowie Baniego: sześćset czterdzieści dwa.” — karta decyzji.\n- בני בבי שׁשׁ מאות עשׂרים ושׁלשׁה ׃ ס (werset jedenasty) oddano „Synowie Bebaja: sześćset dwadzieścia trzy.” — karta decyzji.\n- בני עזגד אלף מאתים עשׂרים ושׁנים ׃ ס (werset dwunasty) oddano „Synowie Azgada: tysiąc dwieście dwadzieścia dwa.” — karta decyzji.\n- בני אדניקם שׁשׁ מאות שׁשׁים ושׁשׁה ׃ ס (werset trzynasty) oddano „Synowie Adonikama: sześćset sześćdziesiąt sześć.” — karta decyzji.\n- בני בגוי אלפים חמשׁים ושׁשׁה ׃ ס (werset czternasty) oddano „Synowie Bigwaja: dwa tysiące pięćdziesiąt sześć.” — karta decyzji.\n- בני עדין ארבע מאות חמשׁים וארבעה ׃ ס (werset piętnasty) oddano „Synowie Adina: czterysta pięćdziesiąt cztery.” — karta decyzji.\n- בני־ אטר ליחזקיה תשׁעים ושׁמנה ׃ ס (werset szesnasty) oddano „Synowie Atera, z Ezechiasza: dziewięćdziesiąt osiem.” — karta decyzji.\n- בני בצי שׁלשׁ מאות עשׂרים ושׁלשׁה ׃ ס (werset siedemnasty) oddano „Synowie Besaja: trzysta dwadzieścia trzy.” — karta decyzji.\n- בני יורה מאה ושׁנים עשׂר ׃ ס (werset osiemnasty) oddano „Synowie Jory: sto dwanaście.” — karta decyzji.\n- בני חשׁם מאתים עשׂרים ושׁלשׁה ׃ ס (werset dziewiętnasty) oddano „Synowie Chaszuma: dwieście dwadzieścia trzy.” — karta decyzji.\n- בני גבר תשׁעים וחמשׁה ׃ ס (werset dwudziesty) oddano „Synowie Gibbara: dziewięćdziesiąt pięć.” — karta decyzji.\n- בני בית־ לחם מאה עשׂרים ושׁלשׁה ׃ ס (werset dwudziesty pierwszy) oddano „Synowie Betlejem: sto dwadzieścia trzy.” — karta decyzji.\n- אנשׁי נטפה חמשׁים ושׁשׁה ׃ (werset dwudziesty drugi) oddano „Mężowie Netofy: pięćdziesiąt sześć.” — karta decyzji.\n- אנשׁי ענתות מאה עשׂרים ושׁמנה ׃ ס (werset dwudziesty trzeci) oddano „Mężowie Anatot: sto dwadzieścia osiem.” — karta decyzji.\n- בני עזמות ארבעים ושׁנים ׃ ס (werset dwudziesty czwarty) oddano „Synowie Azmaweta: czterdzieści dwa.” — karta decyzji.\n- בני קרית ערים כפירה ובארות שׁבע מאות וארבעים ושׁלשׁה ׃ ס (werset dwudziesty piąty) oddano „Synowie Kirjat-Jearim, Kefiry i Beerot: siedemset czterdzieści trzy.” — karta decyzji.\n- בני הרמה וגבע שׁשׁ מאות עשׂרים ואחד ׃ ס (werset dwudziesty szósty) oddano „Synowie Ramy i Geby: sześćset dwadzieścia jeden.” — karta decyzji.\n- אנשׁי מכמס מאה עשׂרים ושׁנים ׃ ס (werset dwudziesty siódmy) oddano „Mężowie Michmas: sto dwadzieścia dwa.” — karta decyzji.\n- אנשׁי בית־ אל והעי מאתים עשׂרים ושׁלשׁה ׃ ס (werset dwudziesty ósmy) oddano „Mężowie Betel i Aj: dwieście dwadzieścia trzy.” — karta decyzji.\n- בני נבו חמשׁים ושׁנים ׃ ס (werset dwudziesty dziewiąty) oddano „Synowie Nebo: pięćdziesiąt dwa.” — karta decyzji.\n- בני מגבישׁ מאה חמשׁים ושׁשׁה ׃ ס (werset trzydziesty) oddano „Synowie Magbisza: sto pięćdziesiąt sześć.” — karta decyzji.\n- בני עילם אחר אלף מאתים חמשׁים וארבעה ׃ ס (werset trzydziesty pierwszy) oddano „Synowie drugiego Elama: tysiąc dwieście pięćdziesiąt cztery.” — karta decyzji.\n- בני חרם שׁלשׁ מאות ועשׂרים ׃ ס (werset trzydziesty drugi) oddano „Synowie Charima: trzysta dwadzieścia.” — karta decyzji.\n- בני־ לד חדיד ואונו שׁבע מאות עשׂרים וחמשׁה ׃ ס (werset trzydziesty trzeci) oddano „Synowie Lodu, Chadidu i Ono: siedemset dwadzieścia pięć.” — karta decyzji.\n- בני ירחו שׁלשׁ מאות ארבעים וחמשׁה ׃ ס (werset trzydziesty czwarty) oddano „Synowie Jerycha: trzysta czterdzieści pięć.” — karta decyzji.\n- בני סנאה שׁלשׁת אלפים ושׁשׁ מאות ושׁלשׁים ׃ ס (werset trzydziesty piąty) oddano „Synowie Senaa: trzy tysiące sześćset trzydzieści.” — karta decyzji.\n- הכהנים בני ידעיה לבית ישׁוע תשׁע מאות שׁבעים ושׁלשׁה ׃ ס (werset trzydziesty szósty) oddano „Kapłani: synowie Jedajasza, z domu Jeszuy: dziewięćset siedemdziesiąt trzy.” — karta decyzji.\n- בני אמר אלף חמשׁים ושׁנים ׃ ס (werset trzydziesty siódmy) oddano „Synowie Immera: tysiąc pięćdziesiąt dwa.” — karta decyzji.\n- בני פשׁחור אלף מאתים ארבעים ושׁבעה ׃ ס (werset trzydziesty ósmy) oddano „Synowie Paszchura: tysiąc dwieście czterdzieści siedem.” — karta decyzji.\n- בני חרם אלף ושׁבעה עשׂר ׃ ס (werset trzydziesty dziewiąty) oddano „Synowie Charima: tysiąc siedemnaście.” — karta decyzji.\n- הלוים בני־ ישׁוע וקדמיאל לבני הודויה שׁבעים וארבעה ׃ ס (werset czterdziesty) oddano „Lewici: synowie Jeszuy i Kadmiela, z synów Hodawjasza: siedemdziesiąt cztery.” — karta decyzji.\n- המשׁררים בני אסף מאה עשׂרים ושׁמנה ׃ פ (werset czterdziesty pierwszy) oddano „Śpiewacy: synowie Asafa: sto dwadzieścia osiem.” — karta decyzji.\n- בני השׁערים בני־ שׁלום בני־ אטר בני־ טלמון בני־ עקוב בני חטיטא בני שׁבי הכל מאה שׁלשׁים ותשׁעה ׃ פ (werset czterdziesty drugi) oddano „Synowie odźwiernych: synowie Szalluma, synowie Atera, synowie Talmona, synowie Akkuba, synowie Chatity, synowie Szobaja; wszyscy: sto trzydzieści dziewięć.” — karta decyzji.\n- הנתינים בני־ ציחא בני־ חשׂופא בני טבעות ׃ (werset czterdziesty trzeci) oddano „Netynimowie: synowie Sichy, synowie Chasufy, synowie Tabbaota;” — karta decyzji.\n- בני־ קרס בני־ סיעהא בני פדון ׃ (werset czterdziesty czwarty) oddano „synowie Kerosa, synowie Siaha, synowie Padona;” — karta decyzji.\n- בני־ לבנה בני־ חגבה בני עקוב ׃ (werset czterdziesty piąty) oddano „synowie Lebany, synowie Chagaby, synowie Akkuba;” — karta decyzji.\n- Ketiw/qere w wersecie czterdziesty szósty: ketiw שמלי, qere שַׁלְמַ֖י; Przekład za qere — karta decyzji. בני־ חגב בני־ שמלי בני חנן ׃ (werset czterdziesty szósty) oddano „synowie Chagaba, synowie Szamlaja, synowie Chanana;” — karta decyzji.\n- בני־ גדל בני־ גחר בני ראיה ׃ (werset czterdziesty siódmy) oddano „synowie Giddela, synowie Gachara, synowie Reajasza;” — karta decyzji.\n- בני־ רצין בני־ נקודא בני גזם ׃ (werset czterdziesty ósmy) oddano „synowie Resina, synowie Nekody, synowie Gazzama;” — karta decyzji.\n- בני־ עזא בני־ פסח בני בסי ׃ (werset czterdziesty dziewiąty) oddano „synowie Uzzy, synowie Paseacha, synowie Besaja;” — karta decyzji.\n- Ketiw/qere w wersecie pięćdziesiąty: ketiw מעינים, qere מְעוּנִ֖ים; Przekład za qere — karta decyzji. Ketiw/qere w wersecie pięćdziesiąty: ketiw נפיסים, qere נְפוּסִֽים; Przekład za qere — karta decyzji. בני־ אסנה בני־ מעינים בני נפיסים ׃ (werset pięćdziesiąty) oddano „synowie Asny, synowie Meunimów, synowie Nefusimów;” — karta decyzji.\n- בני־ בקבוק בני־ חקופא בני חרחור ׃ (werset pięćdziesiąty pierwszy) oddano „synowie Bakbuka, synowie Chakufy, synowie Charchura;” — karta decyzji.\n- בני־ בצלות בני־ מחידא בני חרשׁא ׃ (werset pięćdziesiąty drugi) oddano „synowie Basluta, synowie Mechidy, synowie Charszy;” — karta decyzji.\n- בני־ ברקוס בני־ סיסרא בני־ תמח ׃ (werset pięćdziesiąty trzeci) oddano „synowie Barkosa, synowie Sisery, synowie Temacha;” — karta decyzji.\n- בני נציח בני חטיפא ׃ (werset pięćdziesiąty czwarty) oddano „synowie Nesjacha, synowie Chatifa.” — karta decyzji.\n- בני עבדי שׁלמה בני־ סטי בני־ הספרת בני פרודא ׃ (werset pięćdziesiąty piąty) oddano „Synowie sług Salomona: synowie Sotaja, synowie Sofereta, synowie Perudy;” — karta decyzji.\n- בני־ יעלה בני־ דרקון בני גדל ׃ (werset pięćdziesiąty szósty) oddano „synowie Jaali, synowie Darkona, synowie Giddela;” — karta decyzji.\n- בני שׁפטיה בני־ חטיל בני פכרת הצביים בני אמי ׃ (werset pięćdziesiąty siódmy) oddano „synowie Szefatjasza, synowie Chattila, synowie Pokeret-Hassebaima, synowie Amiego.” — karta decyzji.\n- כל־ הנתינים ובני עבדי שׁלמה שׁלשׁ מאות תשׁעים ושׁנים ׃ ס (werset pięćdziesiąty ósmy) oddano „Wszyscy netynimowie i synowie sług Salomona: trzysta dziewięćdziesiąt dwa.” — karta decyzji.\n- ואלה העלים מתל מלח תל חרשׁא כרוב אדן אמר ולא יכלו להגיד בית־ אבותם וזרעם אם מישׂראל הם ׃ (werset pięćdziesiąty dziewiąty) oddano „A oto ci, którzy wyszli z Tel-Melach, Tel-Charszy, Keruba, Addana i Immera, a nie mogli powiedzieć o domu swoich ojców i swoim nasieniu, czy są z Izraela:” — karta decyzji.\n- בני־ דליה בני־ טוביה בני נקודא שׁשׁ מאות חמשׁים ושׁנים ׃ ס (werset sześćdziesiąty) oddano „synowie Delajasza, synowie Tobiasza, synowie Nekody: sześćset pięćdziesiąt dwa.” — karta decyzji.\n- ומבני הכהנים בני חביה בני הקוץ בני ברזלי אשׁר לקח מבנות ברזלי הגלעדי אשׁה ויקרא על־ שׁמם ׃ (werset sześćdziesiąty pierwszy) oddano „A z synów kapłanów: synowie Chabajasza, synowie Hakkosa, synowie Barzillaja, który wziął żonę z córek Barzillaja Gileadczyka i został nazwany ich imieniem.” — karta decyzji.\n- אלה בקשׁו כתבם המתיחשׂים ולא נמצאו ויגאלו מן־ הכהנה ׃ (werset sześćdziesiąty drugi) oddano „Ci szukali swojego zapisu w księdze rodowodów, a nie zostali znalezieni, i zostali wyłączeni z kapłaństwa jako nieczyści.” — karta decyzji.\n- ויאמר התרשׁתא להם אשׁר לא־ יאכלו מקדשׁ הקדשׁים עד עמד כהן לאורים ולתמים ׃ (werset sześćdziesiąty trzeci) oddano „I tirszata rzekł do nich, że nie będą jeść z najświętszego, aż stanie kapłan z urim i tummim.” — karta decyzji.\n- כל־ הקהל כאחד ארבע רבוא אלפים שׁלשׁ־ מאות שׁשׁים ׃ (werset sześćdziesiąty czwarty) oddano „Całe zgromadzenie razem: czterdzieści dwa tysiące trzysta sześćdziesiąt,” — karta decyzji.\n- מלבד עבדיהם ואמהתיהם אלה שׁבעת אלפים שׁלשׁ מאות שׁלשׁים ושׁבעה ולהם משׁררים ומשׁררות מאתים ׃ (werset sześćdziesiąty piąty) oddano „oprócz ich sług i służebnic; tych było siedem tysięcy trzysta trzydzieści siedem; mieli też śpiewaków i śpiewaczki: dwieście.” — karta decyzji.\n- סוסיהם שׁבע מאות שׁלשׁים ושׁשׁה פרדיהם מאתים ארבעים וחמשׁה ׃ (werset sześćdziesiąty szósty) oddano „Ich koni: siedemset trzydzieści sześć; ich mułów: dwieście czterdzieści pięć;” — karta decyzji.\n- גמליהם ארבע מאות שׁלשׁים וחמשׁה חמרים שׁשׁת אלפים שׁבע מאות ועשׂרים ׃ פ (werset sześćdziesiąty siódmy) oddano „ich wielbłądów: czterysta trzydzieści pięć; osłów: sześć tysięcy siedemset dwadzieścia.” — karta decyzji.\n- ומראשׁי האבות בבואם לבית יהוה אשׁר בירושׁלם התנדבו לבית האלהים להעמידו על־ מכונו ׃ (werset sześćdziesiąty ósmy) oddano „A niektórzy z głów ojców, gdy przyszli do domu PANA, który jest w Jerozolimie, dobrowolnie ofiarowali na dom Boga, aby postawić go na jego miejscu;” — karta decyzji.\n- ככחם נתנו לאוצר המלאכה זהב דרכמונים שׁשׁ־ רבאות ואלף ס וכסף מנים חמשׁת אלפים וכתנת כהנים מאה ׃ ס (werset sześćdziesiąty dziewiąty) oddano „według swojej możności dali do skarbca dzieła: złota sześćdziesiąt jeden tysięcy drachm, srebra pięć tysięcy min, a szat kapłańskich sto.” — karta decyzji.\n- וישׁבו הכהנים והלוים ומן־ העם והמשׁררים והשׁוערים והנתינים בעריהם וכל־ ישׂראל בעריהם ׃ ס (werset siedemdziesiąty) oddano „I zamieszkali kapłani i Lewici, i niektórzy z ludu, i śpiewacy, i odźwierni, i netynimowie w swoich miastach, a cały Izrael w swoich miastach.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — ketiw נבוכדנצור, qere נְבוּכַדְנֶצַּ֥ר (werset pierwszy)\nPropozycja: Przekład za qere נְבוּכַדְנֶצַּ֥ר, ketiw נבוכדנצור zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נבוכדנצור. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 2 — A oto synowie prowincji, którzy wyszli z… (werset pierwszy)\nPropozycja: „A oto synowie prowincji, którzy wyszli z niewoli wygnania, których Nebukadneccar, król Babilonu, uprowadził do Babilonu, i wrócili do Jerozolimy i Judy, każdy do swojego miasta.” (rekomenduję). Alternatywa: „I oto synowie prowincji, którzy wyszli z niewoli wygnania, których Nebukadneccar, król Babilonu, uprowadził do Babilonu, i wrócili do Jerozolimy i Judy, każdy do swojego miasta.”. Uzasadnienie: ואלה ׀ בני המדינה העלים משׁבי הגולה אשׁר הגלה נבוכדנצור מלך־ בבל לבבל וישׁובו לירושׁלם ויהודה אישׁ לעירו ׃. Status: YELLOW.\n\n### YELLOW 3 — którzy przyszli z Zerubabelem, Jeszuą, Nehemiaszem, Serajaszem,… (werset drugi)\nPropozycja: „którzy przyszli z Zerubabelem, Jeszuą, Nehemiaszem, Serajaszem, Reelajaszem, Mordechajem, Bilsanem, Mispar, Bigwajem, Rechumem i Baaną. Liczba mężów ludu Izraela:” (rekomenduję). Alternatywa: „którzy przyszli z Zerubabelem, Jeszuą, Nehemiaszem, Serajaszem, Reelajaszem, Mordechajem, Bilsanem, Mispar, Bigwajem, Rechumem i Baaną. Liczba mężów ludu Izraela:”. Uzasadnienie: אשׁר־ באו עם־ זרבבל ישׁוע נחמיה שׂריה רעליה מרדכי בלשׁן מספר בגוי רחום בענה מספר אנשׁי עם ישׂראל ׃ ס. Status: YELLOW.\n\n### YELLOW 4 — Synowie Parosza: dwa tysiące sto siedemdziesiąt dwa.… (werset trzeci)\nPropozycja: „Synowie Parosza: dwa tysiące sto siedemdziesiąt dwa.” (rekomenduję). Alternatywa: „Synowie Parosza — dwa tysiące sto siedemdziesiąt dwa.”. Uzasadnienie: בני פרעשׁ אלפים מאה שׁבעים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 5 — Synowie Szefatjasza: trzysta siedemdziesiąt dwa.… (werset czwarty)\nPropozycja: „Synowie Szefatjasza: trzysta siedemdziesiąt dwa.” (rekomenduję). Alternatywa: „Synowie Szefatjasza — trzysta siedemdziesiąt dwa.”. Uzasadnienie: בני שׁפטיה שׁלשׁ מאות שׁבעים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 6 — Synowie Aracha: siedemset siedemdziesiąt pięć.… (werset piąty)\nPropozycja: „Synowie Aracha: siedemset siedemdziesiąt pięć.” (rekomenduję). Alternatywa: „Synowie Aracha — siedemset siedemdziesiąt pięć.”. Uzasadnienie: בני ארח שׁבע מאות חמשׁה ושׁבעים ׃ ס. Status: YELLOW.\n\n### YELLOW 7 — Synowie Pachat-Moaba, z synów Jeszuy i Joaba:… (werset szósty)\nPropozycja: „Synowie Pachat-Moaba, z synów Jeszuy i Joaba: dwa tysiące osiemset dwanaście.” (rekomenduję). Alternatywa: „Synowie Pachat-Moaba, z synów Jeszuy i Joaba — dwa tysiące osiemset dwanaście.”. Uzasadnienie: בני־ פחת מואב לבני ישׁוע יואב אלפים שׁמנה מאות ושׁנים עשׂר ׃ ס. Status: YELLOW.\n\n### YELLOW 8 — Synowie Elama: tysiąc dwieście pięćdziesiąt cztery.… (werset siódmy)\nPropozycja: „Synowie Elama: tysiąc dwieście pięćdziesiąt cztery.” (rekomenduję). Alternatywa: „Synowie Elama — tysiąc dwieście pięćdziesiąt cztery.”. Uzasadnienie: בני עילם אלף מאתים חמשׁים וארבעה ׃ ס. Status: YELLOW.\n\n### YELLOW 9 — Synowie Zattua: dziewięćset czterdzieści pięć.… (werset ósmy)\nPropozycja: „Synowie Zattua: dziewięćset czterdzieści pięć.” (rekomenduję). Alternatywa: „Synowie Zattua — dziewięćset czterdzieści pięć.”. Uzasadnienie: בני זתוא תשׁע מאות וארבעים וחמשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 10 — Synowie Zakkaja: siedemset sześćdziesiąt.… (werset dziewiąty)\nPropozycja: „Synowie Zakkaja: siedemset sześćdziesiąt.” (rekomenduję). Alternatywa: „Synowie Zakkaja — siedemset sześćdziesiąt.”. Uzasadnienie: בני זכי שׁבע מאות ושׁשׁים ׃ ס. Status: YELLOW.\n\n### YELLOW 11 — Synowie Baniego: sześćset czterdzieści dwa.… (werset dziesiąty)\nPropozycja: „Synowie Baniego: sześćset czterdzieści dwa.” (rekomenduję). Alternatywa: „Synowie Baniego — sześćset czterdzieści dwa.”. Uzasadnienie: בני בני שׁשׁ מאות ארבעים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 12 — Synowie Bebaja: sześćset dwadzieścia trzy.… (werset jedenasty)\nPropozycja: „Synowie Bebaja: sześćset dwadzieścia trzy.” (rekomenduję). Alternatywa: „Synowie Bebaja — sześćset dwadzieścia trzy.”. Uzasadnienie: בני בבי שׁשׁ מאות עשׂרים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 13 — Synowie Azgada: tysiąc dwieście dwadzieścia dwa.… (werset dwunasty)\nPropozycja: „Synowie Azgada: tysiąc dwieście dwadzieścia dwa.” (rekomenduję). Alternatywa: „Synowie Azgada — tysiąc dwieście dwadzieścia dwa.”. Uzasadnienie: בני עזגד אלף מאתים עשׂרים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 14 — Synowie Adonikama: sześćset sześćdziesiąt sześć.… (werset trzynasty)\nPropozycja: „Synowie Adonikama: sześćset sześćdziesiąt sześć.” (rekomenduję). Alternatywa: „Synowie Adonikama — sześćset sześćdziesiąt sześć.”. Uzasadnienie: בני אדניקם שׁשׁ מאות שׁשׁים ושׁשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 15 — Synowie Bigwaja: dwa tysiące pięćdziesiąt sześć.… (werset czternasty)\nPropozycja: „Synowie Bigwaja: dwa tysiące pięćdziesiąt sześć.” (rekomenduję). Alternatywa: „Synowie Bigwaja — dwa tysiące pięćdziesiąt sześć.”. Uzasadnienie: בני בגוי אלפים חמשׁים ושׁשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 16 — Synowie Adina: czterysta pięćdziesiąt cztery.… (werset piętnasty)\nPropozycja: „Synowie Adina: czterysta pięćdziesiąt cztery.” (rekomenduję). Alternatywa: „Synowie Adina — czterysta pięćdziesiąt cztery.”. Uzasadnienie: בני עדין ארבע מאות חמשׁים וארבעה ׃ ס. Status: YELLOW.\n\n### YELLOW 17 — Synowie Atera, z Ezechiasza: dziewięćdziesiąt osiem.… (werset szesnasty)\nPropozycja: „Synowie Atera, z Ezechiasza: dziewięćdziesiąt osiem.” (rekomenduję). Alternatywa: „Synowie Atera, z Ezechiasza — dziewięćdziesiąt osiem.”. Uzasadnienie: בני־ אטר ליחזקיה תשׁעים ושׁמנה ׃ ס. Status: YELLOW.\n\n### YELLOW 18 — Synowie Besaja: trzysta dwadzieścia trzy.… (werset siedemnasty)\nPropozycja: „Synowie Besaja: trzysta dwadzieścia trzy.” (rekomenduję). Alternatywa: „Synowie Besaja — trzysta dwadzieścia trzy.”. Uzasadnienie: בני בצי שׁלשׁ מאות עשׂרים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 19 — Synowie Jory: sto dwanaście.… (werset osiemnasty)\nPropozycja: „Synowie Jory: sto dwanaście.” (rekomenduję). Alternatywa: „Synowie Jory — sto dwanaście.”. Uzasadnienie: בני יורה מאה ושׁנים עשׂר ׃ ס. Status: YELLOW.\n\n### YELLOW 20 — Synowie Chaszuma: dwieście dwadzieścia trzy.… (werset dziewiętnasty)\nPropozycja: „Synowie Chaszuma: dwieście dwadzieścia trzy.” (rekomenduję). Alternatywa: „Synowie Chaszuma — dwieście dwadzieścia trzy.”. Uzasadnienie: בני חשׁם מאתים עשׂרים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 21 — Synowie Gibbara: dziewięćdziesiąt pięć.… (werset dwudziesty)\nPropozycja: „Synowie Gibbara: dziewięćdziesiąt pięć.” (rekomenduję). Alternatywa: „Synowie Gibbara — dziewięćdziesiąt pięć.”. Uzasadnienie: בני גבר תשׁעים וחמשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 22 — Synowie Betlejem: sto dwadzieścia trzy.… (werset dwudziesty pierwszy)\nPropozycja: „Synowie Betlejem: sto dwadzieścia trzy.” (rekomenduję). Alternatywa: „Synowie Betlejem — sto dwadzieścia trzy.”. Uzasadnienie: בני בית־ לחם מאה עשׂרים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 23 — Mężowie Netofy: pięćdziesiąt sześć.… (werset dwudziesty drugi)\nPropozycja: „Mężowie Netofy: pięćdziesiąt sześć.” (rekomenduję). Alternatywa: „Mężowie Netofy — pięćdziesiąt sześć.”. Uzasadnienie: אנשׁי נטפה חמשׁים ושׁשׁה ׃. Status: YELLOW.\n\n### YELLOW 24 — Mężowie Anatot: sto dwadzieścia osiem.… (werset dwudziesty trzeci)\nPropozycja: „Mężowie Anatot: sto dwadzieścia osiem.” (rekomenduję). Alternatywa: „Mężowie Anatot — sto dwadzieścia osiem.”. Uzasadnienie: אנשׁי ענתות מאה עשׂרים ושׁמנה ׃ ס. Status: YELLOW.\n\n### YELLOW 25 — Synowie Azmaweta: czterdzieści dwa.… (werset dwudziesty czwarty)\nPropozycja: „Synowie Azmaweta: czterdzieści dwa.” (rekomenduję). Alternatywa: „Synowie Azmaweta — czterdzieści dwa.”. Uzasadnienie: בני עזמות ארבעים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 26 — Synowie Kirjat-Jearim, Kefiry i Beerot: siedemset czterdzieści… (werset dwudziesty piąty)\nPropozycja: „Synowie Kirjat-Jearim, Kefiry i Beerot: siedemset czterdzieści trzy.” (rekomenduję). Alternatywa: „Synowie Kirjat-Jearim, Kefiry i Beerot — siedemset czterdzieści trzy.”. Uzasadnienie: בני קרית ערים כפירה ובארות שׁבע מאות וארבעים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 27 — Synowie Ramy i Geby: sześćset dwadzieścia jeden.… (werset dwudziesty szósty)\nPropozycja: „Synowie Ramy i Geby: sześćset dwadzieścia jeden.” (rekomenduję). Alternatywa: „Synowie Ramy i Geby — sześćset dwadzieścia jeden.”. Uzasadnienie: בני הרמה וגבע שׁשׁ מאות עשׂרים ואחד ׃ ס. Status: YELLOW.\n\n### YELLOW 28 — Mężowie Michmas: sto dwadzieścia dwa.… (werset dwudziesty siódmy)\nPropozycja: „Mężowie Michmas: sto dwadzieścia dwa.” (rekomenduję). Alternatywa: „Mężowie Michmas — sto dwadzieścia dwa.”. Uzasadnienie: אנשׁי מכמס מאה עשׂרים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 29 — Mężowie Betel i Aj: dwieście dwadzieścia trzy.… (werset dwudziesty ósmy)\nPropozycja: „Mężowie Betel i Aj: dwieście dwadzieścia trzy.” (rekomenduję). Alternatywa: „Mężowie Betel i Aj — dwieście dwadzieścia trzy.”. Uzasadnienie: אנשׁי בית־ אל והעי מאתים עשׂרים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 30 — Synowie Nebo: pięćdziesiąt dwa.… (werset dwudziesty dziewiąty)\nPropozycja: „Synowie Nebo: pięćdziesiąt dwa.” (rekomenduję). Alternatywa: „Synowie Nebo — pięćdziesiąt dwa.”. Uzasadnienie: בני נבו חמשׁים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 31 — Synowie Magbisza: sto pięćdziesiąt sześć.… (werset trzydziesty)\nPropozycja: „Synowie Magbisza: sto pięćdziesiąt sześć.” (rekomenduję). Alternatywa: „Synowie Magbisza — sto pięćdziesiąt sześć.”. Uzasadnienie: בני מגבישׁ מאה חמשׁים ושׁשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 32 — Synowie drugiego Elama: tysiąc dwieście pięćdziesiąt cztery.… (werset trzydziesty pierwszy)\nPropozycja: „Synowie drugiego Elama: tysiąc dwieście pięćdziesiąt cztery.” (rekomenduję). Alternatywa: „Synowie drugiego Elama — tysiąc dwieście pięćdziesiąt cztery.”. Uzasadnienie: בני עילם אחר אלף מאתים חמשׁים וארבעה ׃ ס. Status: YELLOW.\n\n### YELLOW 33 — Synowie Charima: trzysta dwadzieścia.… (werset trzydziesty drugi)\nPropozycja: „Synowie Charima: trzysta dwadzieścia.” (rekomenduję). Alternatywa: „Synowie Charima — trzysta dwadzieścia.”. Uzasadnienie: בני חרם שׁלשׁ מאות ועשׂרים ׃ ס. Status: YELLOW.\n\n### YELLOW 34 — Synowie Lodu, Chadidu i Ono: siedemset dwadzieścia… (werset trzydziesty trzeci)\nPropozycja: „Synowie Lodu, Chadidu i Ono: siedemset dwadzieścia pięć.” (rekomenduję). Alternatywa: „Synowie Lodu, Chadidu i Ono — siedemset dwadzieścia pięć.”. Uzasadnienie: בני־ לד חדיד ואונו שׁבע מאות עשׂרים וחמשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 35 — Synowie Jerycha: trzysta czterdzieści pięć.… (werset trzydziesty czwarty)\nPropozycja: „Synowie Jerycha: trzysta czterdzieści pięć.” (rekomenduję). Alternatywa: „Synowie Jerycha — trzysta czterdzieści pięć.”. Uzasadnienie: בני ירחו שׁלשׁ מאות ארבעים וחמשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 36 — Synowie Senaa: trzy tysiące sześćset trzydzieści.… (werset trzydziesty piąty)\nPropozycja: „Synowie Senaa: trzy tysiące sześćset trzydzieści.” (rekomenduję). Alternatywa: „Synowie Senaa — trzy tysiące sześćset trzydzieści.”. Uzasadnienie: בני סנאה שׁלשׁת אלפים ושׁשׁ מאות ושׁלשׁים ׃ ס. Status: YELLOW.\n\n### YELLOW 37 — Kapłani: synowie Jedajasza, z domu Jeszuy: dziewięćset… (werset trzydziesty szósty)\nPropozycja: „Kapłani: synowie Jedajasza, z domu Jeszuy: dziewięćset siedemdziesiąt trzy.” (rekomenduję). Alternatywa: „Kapłani — synowie Jedajasza, z domu Jeszuy: dziewięćset siedemdziesiąt trzy.”. Uzasadnienie: הכהנים בני ידעיה לבית ישׁוע תשׁע מאות שׁבעים ושׁלשׁה ׃ ס. Status: YELLOW.\n\n### YELLOW 38 — Synowie Immera: tysiąc pięćdziesiąt dwa.… (werset trzydziesty siódmy)\nPropozycja: „Synowie Immera: tysiąc pięćdziesiąt dwa.” (rekomenduję). Alternatywa: „Synowie Immera — tysiąc pięćdziesiąt dwa.”. Uzasadnienie: בני אמר אלף חמשׁים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 39 — Synowie Paszchura: tysiąc dwieście czterdzieści siedem.… (werset trzydziesty ósmy)\nPropozycja: „Synowie Paszchura: tysiąc dwieście czterdzieści siedem.” (rekomenduję). Alternatywa: „Synowie Paszchura — tysiąc dwieście czterdzieści siedem.”. Uzasadnienie: בני פשׁחור אלף מאתים ארבעים ושׁבעה ׃ ס. Status: YELLOW.\n\n### YELLOW 40 — Synowie Charima: tysiąc siedemnaście.… (werset trzydziesty dziewiąty)\nPropozycja: „Synowie Charima: tysiąc siedemnaście.” (rekomenduję). Alternatywa: „Synowie Charima — tysiąc siedemnaście.”. Uzasadnienie: בני חרם אלף ושׁבעה עשׂר ׃ ס. Status: YELLOW.\n\n### YELLOW 41 — Lewici: synowie Jeszuy i Kadmiela, z synów… (werset czterdziesty)\nPropozycja: „Lewici: synowie Jeszuy i Kadmiela, z synów Hodawjasza: siedemdziesiąt cztery.” (rekomenduję). Alternatywa: „Lewici — synowie Jeszuy i Kadmiela, z synów Hodawjasza: siedemdziesiąt cztery.”. Uzasadnienie: הלוים בני־ ישׁוע וקדמיאל לבני הודויה שׁבעים וארבעה ׃ ס. Status: YELLOW.\n\n### YELLOW 42 — Śpiewacy: synowie Asafa: sto dwadzieścia osiem.… (werset czterdziesty pierwszy)\nPropozycja: „Śpiewacy: synowie Asafa: sto dwadzieścia osiem.” (rekomenduję). Alternatywa: „Śpiewacy — synowie Asafa: sto dwadzieścia osiem.”. Uzasadnienie: המשׁררים בני אסף מאה עשׂרים ושׁמנה ׃ פ. Status: YELLOW.\n\n### YELLOW 43 — Synowie odźwiernych: synowie Szalluma, synowie Atera, synowie… (werset czterdziesty drugi)\nPropozycja: „Synowie odźwiernych: synowie Szalluma, synowie Atera, synowie Talmona, synowie Akkuba, synowie Chatity, synowie Szobaja; wszyscy: sto trzydzieści dziewięć.” (rekomenduję). Alternatywa: „Synowie odźwiernych — synowie Szalluma, synowie Atera, synowie Talmona, synowie Akkuba, synowie Chatity, synowie Szobaja; wszyscy: sto trzydzieści dziewięć.”. Uzasadnienie: בני השׁערים בני־ שׁלום בני־ אטר בני־ טלמון בני־ עקוב בני חטיטא בני שׁבי הכל מאה שׁלשׁים ותשׁעה ׃ פ. Status: YELLOW.\n\n### YELLOW 44 — Netynimowie: synowie Sichy, synowie Chasufy, synowie Tabbaota;… (werset czterdziesty trzeci)\nPropozycja: „Netynimowie: synowie Sichy, synowie Chasufy, synowie Tabbaota;” (rekomenduję). Alternatywa: „Netynimowie — synowie Sichy, synowie Chasufy, synowie Tabbaota;”. Uzasadnienie: הנתינים בני־ ציחא בני־ חשׂופא בני טבעות ׃. Status: YELLOW.\n\n### YELLOW 45 — synowie Kerosa, synowie Siaha, synowie Padona;… (werset czterdziesty czwarty)\nPropozycja: „synowie Kerosa, synowie Siaha, synowie Padona;” (rekomenduję). Alternatywa: „Synowie Kerosa, synowie Siaha, synowie Padona;”. Uzasadnienie: בני־ קרס בני־ סיעהא בני פדון ׃. Status: YELLOW.\n\n### YELLOW 46 — synowie Lebany, synowie Chagaby, synowie Akkuba;… (werset czterdziesty piąty)\nPropozycja: „synowie Lebany, synowie Chagaby, synowie Akkuba;” (rekomenduję). Alternatywa: „Synowie Lebany, synowie Chagaby, synowie Akkuba;”. Uzasadnienie: בני־ לבנה בני־ חגבה בני עקוב ׃. Status: YELLOW.\n\n### YELLOW 47 — ketiw שמלי, qere שַׁלְמַ֖י (werset czterdziesty szósty)\nPropozycja: Przekład za qere שַׁלְמַ֖י, ketiw שמלי zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw שמלי. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 48 — synowie Chagaba, synowie Szamlaja, synowie Chanana;… (werset czterdziesty szósty)\nPropozycja: „synowie Chagaba, synowie Szamlaja, synowie Chanana;” (rekomenduję). Alternatywa: „Synowie Chagaba, synowie Szamlaja, synowie Chanana;”. Uzasadnienie: בני־ חגב בני־ שמלי בני חנן ׃. Status: YELLOW.\n\n### YELLOW 49 — synowie Giddela, synowie Gachara, synowie Reajasza;… (werset czterdziesty siódmy)\nPropozycja: „synowie Giddela, synowie Gachara, synowie Reajasza;” (rekomenduję). Alternatywa: „Synowie Giddela, synowie Gachara, synowie Reajasza;”. Uzasadnienie: בני־ גדל בני־ גחר בני ראיה ׃. Status: YELLOW.\n\n### YELLOW 50 — synowie Resina, synowie Nekody, synowie Gazzama;… (werset czterdziesty ósmy)\nPropozycja: „synowie Resina, synowie Nekody, synowie Gazzama;” (rekomenduję). Alternatywa: „Synowie Resina, synowie Nekody, synowie Gazzama;”. Uzasadnienie: בני־ רצין בני־ נקודא בני גזם ׃. Status: YELLOW.\n\n### YELLOW 51 — synowie Uzzy, synowie Paseacha, synowie Besaja;… (werset czterdziesty dziewiąty)\nPropozycja: „synowie Uzzy, synowie Paseacha, synowie Besaja;” (rekomenduję). Alternatywa: „Synowie Uzzy, synowie Paseacha, synowie Besaja;”. Uzasadnienie: בני־ עזא בני־ פסח בני בסי ׃. Status: YELLOW.\n\n### YELLOW 52 — ketiw מעינים, qere מְעוּנִ֖ים (werset pięćdziesiąty)\nPropozycja: Przekład za qere מְעוּנִ֖ים, ketiw מעינים zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw מעינים. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 53 — ketiw נפיסים, qere נְפוּסִֽים (werset pięćdziesiąty)\nPropozycja: Przekład za qere נְפוּסִֽים, ketiw נפיסים zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נפיסים. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 54 — synowie Asny, synowie Meunimów, synowie Nefusimów;… (werset pięćdziesiąty)\nPropozycja: „synowie Asny, synowie Meunimów, synowie Nefusimów;” (rekomenduję). Alternatywa: „Synowie Asny, synowie Meunimów, synowie Nefusimów;”. Uzasadnienie: בני־ אסנה בני־ מעינים בני נפיסים ׃. Status: YELLOW.\n\n### YELLOW 55 — synowie Bakbuka, synowie Chakufy, synowie Charchura;… (werset pięćdziesiąty pierwszy)\nPropozycja: „synowie Bakbuka, synowie Chakufy, synowie Charchura;” (rekomenduję). Alternatywa: „Synowie Bakbuka, synowie Chakufy, synowie Charchura;”. Uzasadnienie: בני־ בקבוק בני־ חקופא בני חרחור ׃. Status: YELLOW.\n\n### YELLOW 56 — synowie Basluta, synowie Mechidy, synowie Charszy;… (werset pięćdziesiąty drugi)\nPropozycja: „synowie Basluta, synowie Mechidy, synowie Charszy;” (rekomenduję). Alternatywa: „Synowie Basluta, synowie Mechidy, synowie Charszy;”. Uzasadnienie: בני־ בצלות בני־ מחידא בני חרשׁא ׃. Status: YELLOW.\n\n### YELLOW 57 — synowie Barkosa, synowie Sisery, synowie Temacha;… (werset pięćdziesiąty trzeci)\nPropozycja: „synowie Barkosa, synowie Sisery, synowie Temacha;” (rekomenduję). Alternatywa: „Synowie Barkosa, synowie Sisery, synowie Temacha;”. Uzasadnienie: בני־ ברקוס בני־ סיסרא בני־ תמח ׃. Status: YELLOW.\n\n### YELLOW 58 — synowie Nesjacha, synowie Chatifa.… (werset pięćdziesiąty czwarty)\nPropozycja: „synowie Nesjacha, synowie Chatifa.” (rekomenduję). Alternatywa: „Synowie Nesjacha, synowie Chatifa.”. Uzasadnienie: בני נציח בני חטיפא ׃. Status: YELLOW.\n\n### YELLOW 59 — Synowie sług Salomona: synowie Sotaja, synowie Sofereta,… (werset pięćdziesiąty piąty)\nPropozycja: „Synowie sług Salomona: synowie Sotaja, synowie Sofereta, synowie Perudy;” (rekomenduję). Alternatywa: „Synowie sług Salomona — synowie Sotaja, synowie Sofereta, synowie Perudy;”. Uzasadnienie: בני עבדי שׁלמה בני־ סטי בני־ הספרת בני פרודא ׃. Status: YELLOW.\n\n### YELLOW 60 — synowie Jaali, synowie Darkona, synowie Giddela;… (werset pięćdziesiąty szósty)\nPropozycja: „synowie Jaali, synowie Darkona, synowie Giddela;” (rekomenduję). Alternatywa: „Synowie Jaali, synowie Darkona, synowie Giddela;”. Uzasadnienie: בני־ יעלה בני־ דרקון בני גדל ׃. Status: YELLOW.\n\n### YELLOW 61 — synowie Szefatjasza, synowie Chattila, synowie Pokeret-Hassebaima, synowie… (werset pięćdziesiąty siódmy)\nPropozycja: „synowie Szefatjasza, synowie Chattila, synowie Pokeret-Hassebaima, synowie Amiego.” (rekomenduję). Alternatywa: „Synowie Szefatjasza, synowie Chattila, synowie Pokeret-Hassebaima, synowie Amiego.”. Uzasadnienie: בני שׁפטיה בני־ חטיל בני פכרת הצביים בני אמי ׃. Status: YELLOW.\n\n### YELLOW 62 — Wszyscy netynimowie i synowie sług Salomona: trzysta… (werset pięćdziesiąty ósmy)\nPropozycja: „Wszyscy netynimowie i synowie sług Salomona: trzysta dziewięćdziesiąt dwa.” (rekomenduję). Alternatywa: „Wszyscy netynimowie i synowie sług Salomona — trzysta dziewięćdziesiąt dwa.”. Uzasadnienie: כל־ הנתינים ובני עבדי שׁלמה שׁלשׁ מאות תשׁעים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 63 — A oto ci, którzy wyszli z Tel-Melach,… (werset pięćdziesiąty dziewiąty)\nPropozycja: „A oto ci, którzy wyszli z Tel-Melach, Tel-Charszy, Keruba, Addana i Immera, a nie mogli powiedzieć o domu swoich ojców i swoim nasieniu, czy są z Izraela:” (rekomenduję). Alternatywa: „I oto ci, którzy wyszli z Tel-Melach, Tel-Charszy, Keruba, Addana i Immera, a nie mogli powiedzieć o domu swoich ojców i swoim nasieniu, czy są z Izraela:”. Uzasadnienie: ואלה העלים מתל מלח תל חרשׁא כרוב אדן אמר ולא יכלו להגיד בית־ אבותם וזרעם אם מישׂראל הם ׃. Status: YELLOW.\n\n### YELLOW 64 — synowie Delajasza, synowie Tobiasza, synowie Nekody: sześćset… (werset sześćdziesiąty)\nPropozycja: „synowie Delajasza, synowie Tobiasza, synowie Nekody: sześćset pięćdziesiąt dwa.” (rekomenduję). Alternatywa: „synowie Delajasza, synowie Tobiasza, synowie Nekody — sześćset pięćdziesiąt dwa.”. Uzasadnienie: בני־ דליה בני־ טוביה בני נקודא שׁשׁ מאות חמשׁים ושׁנים ׃ ס. Status: YELLOW.\n\n### YELLOW 65 — A z synów kapłanów: synowie Chabajasza, synowie… (werset sześćdziesiąty pierwszy)\nPropozycja: „A z synów kapłanów: synowie Chabajasza, synowie Hakkosa, synowie Barzillaja, który wziął żonę z córek Barzillaja Gileadczyka i został nazwany ich imieniem.” (rekomenduję). Alternatywa: „A z synów kapłanów — synowie Chabajasza, synowie Hakkosa, synowie Barzillaja, który wziął żonę z córek Barzillaja Gileadczyka i został nazwany ich imieniem.”. Uzasadnienie: ומבני הכהנים בני חביה בני הקוץ בני ברזלי אשׁר לקח מבנות ברזלי הגלעדי אשׁה ויקרא על־ שׁמם ׃. Status: YELLOW.\n\n### YELLOW 66 — Ci szukali swojego zapisu w księdze rodowodów,… (werset sześćdziesiąty drugi)\nPropozycja: „Ci szukali swojego zapisu w księdze rodowodów, a nie zostali znalezieni, i zostali wyłączeni z kapłaństwa jako nieczyści.” (rekomenduję). Alternatywa: „Ci szukali swojego zapisu w księdze rodowodów, a nie zostali znalezieni, i zostali wyłączeni z kapłaństwa jako nieczyści.”. Uzasadnienie: אלה בקשׁו כתבם המתיחשׂים ולא נמצאו ויגאלו מן־ הכהנה ׃. Status: YELLOW.\n\n### YELLOW 67 — I tirszata rzekł do nich, że nie… (werset sześćdziesiąty trzeci)\nPropozycja: „I tirszata rzekł do nich, że nie będą jeść z najświętszego, aż stanie kapłan z urim i tummim.” (rekomenduję). Alternatywa: „A tirszata rzekł do nich, że nie będą jeść z najświętszego, aż stanie kapłan z urim i tummim.”. Uzasadnienie: ויאמר התרשׁתא להם אשׁר לא־ יאכלו מקדשׁ הקדשׁים עד עמד כהן לאורים ולתמים ׃. Status: YELLOW.\n\n### YELLOW 68 — Całe zgromadzenie razem: czterdzieści dwa tysiące trzysta… (werset sześćdziesiąty czwarty)\nPropozycja: „Całe zgromadzenie razem: czterdzieści dwa tysiące trzysta sześćdziesiąt,” (rekomenduję). Alternatywa: „Całe zgromadzenie razem — czterdzieści dwa tysiące trzysta sześćdziesiąt,”. Uzasadnienie: כל־ הקהל כאחד ארבע רבוא אלפים שׁלשׁ־ מאות שׁשׁים ׃. Status: YELLOW.\n\n### YELLOW 69 — oprócz ich sług i służebnic; tych było… (werset sześćdziesiąty piąty)\nPropozycja: „oprócz ich sług i służebnic; tych było siedem tysięcy trzysta trzydzieści siedem; mieli też śpiewaków i śpiewaczki: dwieście.” (rekomenduję). Alternatywa: „oprócz ich sług i służebnic; tych było siedem tysięcy trzysta trzydzieści siedem; mieli też śpiewaków i śpiewaczki — dwieście.”. Uzasadnienie: מלבד עבדיהם ואמהתיהם אלה שׁבעת אלפים שׁלשׁ מאות שׁלשׁים ושׁבעה ולהם משׁררים ומשׁררות מאתים ׃. Status: YELLOW.\n\n### YELLOW 70 — Ich koni: siedemset trzydzieści sześć; ich mułów:… (werset sześćdziesiąty szósty)\nPropozycja: „Ich koni: siedemset trzydzieści sześć; ich mułów: dwieście czterdzieści pięć;” (rekomenduję). Alternatywa: „Ich koni — siedemset trzydzieści sześć; ich mułów: dwieście czterdzieści pięć;”. Uzasadnienie: סוסיהם שׁבע מאות שׁלשׁים ושׁשׁה פרדיהם מאתים ארבעים וחמשׁה ׃. Status: YELLOW.\n\n### YELLOW 71 — ich wielbłądów: czterysta trzydzieści pięć; osłów: sześć… (werset sześćdziesiąty siódmy)\nPropozycja: „ich wielbłądów: czterysta trzydzieści pięć; osłów: sześć tysięcy siedemset dwadzieścia.” (rekomenduję). Alternatywa: „ich wielbłądów — czterysta trzydzieści pięć; osłów: sześć tysięcy siedemset dwadzieścia.”. Uzasadnienie: גמליהם ארבע מאות שׁלשׁים וחמשׁה חמרים שׁשׁת אלפים שׁבע מאות ועשׂרים ׃ פ. Status: YELLOW.\n\n### YELLOW 72 — A niektórzy z głów ojców, gdy przyszli… (werset sześćdziesiąty ósmy)\nPropozycja: „A niektórzy z głów ojców, gdy przyszli do domu PANA, który jest w Jerozolimie, dobrowolnie ofiarowali na dom Boga, aby postawić go na jego miejscu;” (rekomenduję). Alternatywa: „I niektórzy z głów ojców, gdy przyszli do domu PANA, który jest w Jerozolimie, dobrowolnie ofiarowali na dom Boga, aby postawić go na jego miejscu;”. Uzasadnienie: ומראשׁי האבות בבואם לבית יהוה אשׁר בירושׁלם התנדבו לבית האלהים להעמידו על־ מכונו ׃. Status: YELLOW.\n\n### YELLOW 73 — według swojej możności dali do skarbca dzieła:… (werset sześćdziesiąty dziewiąty)\nPropozycja: „według swojej możności dali do skarbca dzieła: złota sześćdziesiąt jeden tysięcy drachm, srebra pięć tysięcy min, a szat kapłańskich sto.” (rekomenduję). Alternatywa: „według swojej możności dali do skarbca dzieła — złota sześćdziesiąt jeden tysięcy drachm, srebra pięć tysięcy min, a szat kapłańskich sto.”. Uzasadnienie: ככחם נתנו לאוצר המלאכה זהב דרכמונים שׁשׁ־ רבאות ואלף ס וכסף מנים חמשׁת אלפים וכתנת כהנים מאה ׃ ס. Status: YELLOW.\n\n### YELLOW 74 — I zamieszkali kapłani i Lewici, i niektórzy… (werset siedemdziesiąty)\nPropozycja: „I zamieszkali kapłani i Lewici, i niektórzy z ludu, i śpiewacy, i odźwierni, i netynimowie w swoich miastach, a cały Izrael w swoich miastach.” (rekomenduję). Alternatywa: „A zamieszkali kapłani i Lewici, i niektórzy z ludu, i śpiewacy, i odźwierni, i netynimowie w swoich miastach, a cały Izrael w swoich miastach.”. Uzasadnienie: וישׁבו הכהנים והלוים ומן־ העם והמשׁררים והשׁוערים והנתינים בעריהם וכל־ ישׂראל בעריהם ׃ ס. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZR.2",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nLista imion i liczb pokazuje, że powrót nie był bezimienny: każdy ród i każde miasto zostały policzone, a ci bez rodowodu nie zostali pominięci w opisie.\n\nPytania: Czy umiem wracać do swojego miejsca tak, jak oni — każdy do swojego miasta? Co dobrowolnie ofiaruję na dom Boga według swojej możności?\n\nGest na dziś: zapisz jedno imię osoby, za którą dziękujesz Bogu, i pomódl się za nią po imieniu.\n\nModlitwa: PANIE, który wyprowadzasz z niewoli i prowadzisz do domu, naucz mnie wierności w moim miejscu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

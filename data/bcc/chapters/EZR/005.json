@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZR",
+  "slug": "ezdrasza",
+  "bookName": "Księga Ezdrasza",
+  "shortRef": "Ezd 5",
+  "chapter": 5,
+  "chapterTitle": "Księga Ezdrasza — Rozdział 5",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.39.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-2CH34-EZR7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezdrasza/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Prorocy i wznowienie budowy — tekst aramejski",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Pytanie Tattenaja",
+      "startVerse": 3,
+      "endVerse": 5
+    },
+    {
+      "title": "List Tattenaja do Dariusza",
+      "startVerse": 6,
+      "endVerse": 10
+    },
+    {
+      "title": "Odpowiedź starszych",
+      "startVerse": 11,
+      "endVerse": 16
+    },
+    {
+      "title": "Prośba o zbadanie domu skarbów",
+      "startVerse": 17,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZR.5.1",
+      "number": 1,
+      "text": "I prorokował prorok Aggeusz i Zachariasz, syn Iddona, prorocy, do Judejczyków, którzy byli w Judzie i w Jerozolimie, w imieniu Boga Izraela, do nich.",
+      "sourceRefs": [
+        "orig.EZR.5.1"
+      ]
+    },
+    {
+      "id": "EZR.5.2",
+      "number": 2,
+      "text": "Wtedy powstali Zerubbabel, syn Szealtiela, i Jeszua, syn Josadaka, i zaczęli budować dom Boga, który jest w Jerozolimie; a z nimi byli prorocy Boga, wspierający ich.",
+      "sourceRefs": [
+        "orig.EZR.5.2"
+      ]
+    },
+    {
+      "id": "EZR.5.3",
+      "number": 3,
+      "text": "W tym czasie przyszedł do nich Tattenaj, namiestnik Zarzecza, i Szetar-Boznaj, i ich towarzysze, i tak rzekli do nich: Kto wydał wam nakaz, aby budować ten dom i wykończyć ten mur?",
+      "sourceRefs": [
+        "orig.EZR.5.3"
+      ]
+    },
+    {
+      "id": "EZR.5.4",
+      "number": 4,
+      "text": "Wtedy tak rzekliśmy do nich: Jakie są imiona mężów, którzy budują tę budowlę?",
+      "sourceRefs": [
+        "orig.EZR.5.4"
+      ]
+    },
+    {
+      "id": "EZR.5.5",
+      "number": 5,
+      "text": "Lecz oko ich Boga było nad starszymi Judejczyków, i nie powstrzymali ich, aż sprawa dojdzie do Dariusza i wtedy odpowiedzą listem w tej sprawie.",
+      "sourceRefs": [
+        "orig.EZR.5.5"
+      ]
+    },
+    {
+      "id": "EZR.5.6",
+      "number": 6,
+      "text": "Odpis listu, który posłał Tattenaj, namiestnik Zarzecza, i Szetar-Boznaj, i jego towarzysze, Afarsekajowie, którzy byli w Zarzeczu, do Dariusza, króla.",
+      "sourceRefs": [
+        "orig.EZR.5.6"
+      ]
+    },
+    {
+      "id": "EZR.5.7",
+      "number": 7,
+      "text": "Posłali do niego sprawozdanie, a tak było napisane w nim: Dariuszowi, królowi, cały pokój.",
+      "sourceRefs": [
+        "orig.EZR.5.7"
+      ]
+    },
+    {
+      "id": "EZR.5.8",
+      "number": 8,
+      "text": "Niech będzie wiadomo królowi, że poszliśmy do prowincji judzkiej, do domu wielkiego Boga, a jest budowany z ciosanego kamienia, i drewno kładzie się w ścianach; a ta praca jest wykonywana pilnie i postępuje w ich rękach.",
+      "sourceRefs": [
+        "orig.EZR.5.8"
+      ]
+    },
+    {
+      "id": "EZR.5.9",
+      "number": 9,
+      "text": "Wtedy zapytaliśmy tych starszych, tak rzekliśmy do nich: Kto wydał wam nakaz, aby budować ten dom i wykończyć ten mur?",
+      "sourceRefs": [
+        "orig.EZR.5.9"
+      ]
+    },
+    {
+      "id": "EZR.5.10",
+      "number": 10,
+      "text": "I także o ich imiona zapytaliśmy ich, aby dać ci znać, abyśmy zapisali imiona mężów, którzy są na ich czele.",
+      "sourceRefs": [
+        "orig.EZR.5.10"
+      ]
+    },
+    {
+      "id": "EZR.5.11",
+      "number": 11,
+      "text": "A taką odpowiedź dali nam, mówiąc: My jesteśmy sługami Boga nieba i ziemi i budujemy dom, który był zbudowany wiele lat temu, a wielki król Izraela zbudował go i wykończył.",
+      "sourceRefs": [
+        "orig.EZR.5.11"
+      ]
+    },
+    {
+      "id": "EZR.5.12",
+      "number": 12,
+      "text": "Lecz ponieważ nasi ojcowie rozgniewali Boga nieba, wydał ich w rękę Nebukadnesara, króla Babilonu, Chaldejczyka, a ten dom zburzył i lud przesiedlił do Babilonu.",
+      "sourceRefs": [
+        "orig.EZR.5.12"
+      ]
+    },
+    {
+      "id": "EZR.5.13",
+      "number": 13,
+      "text": "Lecz w pierwszym roku Cyrusa, króla Babilonu, król Cyrus wydał nakaz, aby budować ten dom Boga.",
+      "sourceRefs": [
+        "orig.EZR.5.13"
+      ]
+    },
+    {
+      "id": "EZR.5.14",
+      "number": 14,
+      "text": "I także naczynia domu Boga, ze złota i srebra, które Nebukadnesar wyniósł ze świątyni, która jest w Jerozolimie, i wniósł je do świątyni, która jest w Babilonie, król Cyrus wyniósł ze świątyni, która jest w Babilonie, i zostały dane Szeszbassarowi, tak mu na imię, którego ustanowił namiestnikiem.",
+      "sourceRefs": [
+        "orig.EZR.5.14"
+      ]
+    },
+    {
+      "id": "EZR.5.15",
+      "number": 15,
+      "text": "I rzekł do niego: Te naczynia weź, idź, złóż je w świątyni, która jest w Jerozolimie, a dom Boga niech będzie budowany na swoim miejscu.",
+      "sourceRefs": [
+        "orig.EZR.5.15"
+      ]
+    },
+    {
+      "id": "EZR.5.16",
+      "number": 16,
+      "text": "Wtedy ten Szeszbassar przyszedł, położył fundamenty domu Boga, który jest w Jerozolimie, a od wtedy aż do teraz jest budowany i nie został ukończony.",
+      "sourceRefs": [
+        "orig.EZR.5.16"
+      ]
+    },
+    {
+      "id": "EZR.5.17",
+      "number": 17,
+      "text": "A teraz, jeśli królowi się podoba, niech zbadają w domu skarbów króla, który tam jest, w Babilonie, czy tak jest, że przez króla Cyrusa został wydany nakaz, aby budować ten dom Boga w Jerozolimie, a wolę króla w tej sprawie niech przyśle do nas.",
+      "sourceRefs": [
+        "orig.EZR.5.17"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZR.5.1",
+      "verseNumber": 1,
+      "text": "וְהִתְנַבִּ֞י חַגַּ֣י נביאה וּזְכַרְיָ֤ה בַר־ עִדּוֹא֙ נביאיא עַל־ יְה֣וּדָיֵ֔א דִּ֥י בִיה֖וּד וּבִירוּשְׁלֶ֑ם בְּשֻׁ֛ם אֱלָ֥הּ יִשְׂרָאֵ֖ל עֲלֵיהֽוֹן ׃ ס Lematy: וְהִתְנַבִּ֞י (5013); חַגַּ֣י (2292); נביאה (5029); וּזְכַרְיָ֤ה (2148); בַר (1247); עִדּוֹא֙ (5714); נביאיא (5029); עַל (5922); יְה֣וּדָיֵ֔א (3062); דִּ֥י (1768); בִיה֖וּד (3061); וּבִירוּשְׁלֶ֑ם (3390); בְּשֻׁ֛ם (8036); אֱלָ֥הּ (426); יִשְׂרָאֵ֖ל (3479); עֲלֵיהֽוֹן (5922)."
+    },
+    {
+      "id": "orig.EZR.5.2",
+      "verseNumber": 2,
+      "text": "בֵּאדַ֡יִן קָ֠מוּ זְרֻבָּבֶ֤ל בַּר־ שְׁאַלְתִּיאֵל֙ וְיֵשׁ֣וּעַ בַּר־ יֽוֹצָדָ֔ק וְשָׁרִ֣יו לְמִבְנֵ֔א בֵּ֥ית אֱלָהָ֖א דִּ֣י בִירֽוּשְׁלֶ֑ם וְעִמְּה֛וֹן נביאיא דִֽי־ אֱלָהָ֖א מְסָעֲדִ֥ין לְהֽוֹן ׃ פ Lematy: בֵּאדַ֡יִן (116); קָ֠מוּ (6966); זְרֻבָּבֶ֤ל (2217); בַּר (1247); שְׁאַלְתִּיאֵל֙ (7598); וְיֵשׁ֣וּעַ (3443); בַּר (1247); יֽוֹצָדָ֔ק (3136); וְשָׁרִ֣יו (8271); לְמִבְנֵ֔א (1124); בֵּ֥ית (1005); אֱלָהָ֖א (426); דִּ֣י (1768); בִירֽוּשְׁלֶ֑ם (3390); וְעִמְּה֛וֹן (5974); נביאיא (5029); דִֽי (1768); אֱלָהָ֖א (426); מְסָעֲדִ֥ין (5583); לְהֽוֹן (l)."
+    },
+    {
+      "id": "orig.EZR.5.3",
+      "verseNumber": 3,
+      "text": "בֵּהּ־ זִמְנָא֩ אֲתָ֨א עֲלֵיה֜וֹן תַּ֠תְּנַי פַּחַ֧ת עֲבַֽר־ נַהֲרָ֛ה וּשְׁתַ֥ר בּוֹזְנַ֖י וּכְנָוָתְה֑וֹן וְכֵן֙ אָמְרִ֣ין לְהֹ֔ם מַן־ שָׂ֨ם לְכֹ֜ם טְעֵ֗ם בַּיְתָ֤א דְנָה֙ לִבְּנֵ֔א וְאֻשַּׁרְנָ֥א דְנָ֖ה לְשַׁכְלָלָֽה ׃ ס Lematy: בֵּהּ (b); זִמְנָא֩ (2166); אֲתָ֨א (858); עֲלֵיה֜וֹן (5922); תַּ֠תְּנַי (8674); פַּחַ֧ת (6347); עֲבַֽר (5675); נַהֲרָ֛ה (5103); וּשְׁתַ֥ר (8370); בּוֹזְנַ֖י (8370); וּכְנָוָתְה֑וֹן (3675); וְכֵן֙ (3652); אָמְרִ֣ין (560); לְהֹ֔ם (l); מַן (4479); שָׂ֨ם (7761); לְכֹ֜ם (l); טְעֵ֗ם (2942); בַּיְתָ֤א (1005); דְנָה֙ (1836); לִבְּנֵ֔א (1124); וְאֻשַּׁרְנָ֥א (846); דְנָ֖ה (1836); לְשַׁכְלָלָֽה (3635)."
+    },
+    {
+      "id": "orig.EZR.5.4",
+      "verseNumber": 4,
+      "text": "אֱדַ֥יִן כְּנֵ֖מָא אֲמַ֣רְנָא לְּהֹ֑ם מַן־ אִנּוּן֙ שְׁמָהָ֣ת גֻּבְרַיָּ֔א דִּֽי־ דְנָ֥ה בִנְיָנָ֖א בָּנַֽיִן ׃ Lematy: אֱדַ֥יִן (116); כְּנֵ֖מָא (3660); אֲמַ֣רְנָא (560); לְּהֹ֑ם (l); מַן (4479); אִנּוּן֙ (581); שְׁמָהָ֣ת (8036); גֻּבְרַיָּ֔א (1400); דִּֽי (1768); דְנָ֥ה (1836); בִנְיָנָ֖א (1147); בָּנַֽיִן (1124)."
+    },
+    {
+      "id": "orig.EZR.5.5",
+      "verseNumber": 5,
+      "text": "וְעֵ֣ין אֱלָהֲהֹ֗ם הֲוָת֙ עַל־ שָׂבֵ֣י יְהוּדָיֵ֔א וְלָא־ בַטִּ֣לוּ הִמּ֔וֹ עַד־ טַעְמָ֖א לְדָרְיָ֣וֶשׁ יְהָ֑ךְ וֶאֱדַ֛יִן יְתִיב֥וּן נִשְׁתְּוָנָ֖א עַל־ דְּנָֽה ׃ פ Lematy: וְעֵ֣ין (5870); אֱלָהֲהֹ֗ם (426); הֲוָת֙ (1934); עַל (5922); שָׂבֵ֣י (7868); יְהוּדָיֵ֔א (3062); וְלָא (3809); בַטִּ֣לוּ (989); הִמּ֔וֹ (1994); עַד (5705); טַעְמָ֖א (2941); לְדָרְיָ֣וֶשׁ (1868); יְהָ֑ךְ (1946); וֶאֱדַ֛יִן (116); יְתִיב֥וּן (8421); נִשְׁתְּוָנָ֖א (5407); עַל (5922); דְּנָֽה (1836)."
+    },
+    {
+      "id": "orig.EZR.5.6",
+      "verseNumber": 6,
+      "text": "פַּרְשֶׁ֣גֶן אִ֠גַּרְתָּא דִּֽי־ שְׁלַ֞ח תַּתְּנַ֣י ׀ פַּחַ֣ת עֲבַֽר־ נַהֲרָ֗ה וּשְׁתַ֤ר בּוֹזְנַי֙ וּכְנָ֣וָתֵ֔הּ אֲפַ֨רְסְכָיֵ֔א דִּ֖י בַּעֲבַ֣ר נַהֲרָ֑ה עַל־ דָּרְיָ֖וֶשׁ מַלְכָּֽא ׃ Lematy: פַּרְשֶׁ֣גֶן (6573); אִ֠גַּרְתָּא (104); דִּֽי (1768); שְׁלַ֞ח (7972); תַּתְּנַ֣י (8674); פַּחַ֣ת (6347); עֲבַֽר (5675); נַהֲרָ֗ה (5103); וּשְׁתַ֤ר (8370); בּוֹזְנַי֙ (8370); וּכְנָ֣וָתֵ֔הּ (3675); אֲפַ֨רְסְכָיֵ֔א (671); דִּ֖י (1768); בַּעֲבַ֣ר (5675); נַהֲרָ֑ה (5103); עַל (5922); דָּרְיָ֖וֶשׁ (1868); מַלְכָּֽא (4430)."
+    },
+    {
+      "id": "orig.EZR.5.7",
+      "verseNumber": 7,
+      "text": "פִּתְגָמָ֖א שְׁלַ֣חוּ עֲל֑וֹהִי וְכִדְנָה֙ כְּתִ֣יב בְּגַוֵּ֔הּ לְדָרְיָ֥וֶשׁ מַלְכָּ֖א שְׁלָמָ֥א כֹֽלָּא ׃ ס Lematy: פִּתְגָמָ֖א (6600); שְׁלַ֣חוּ (7972); עֲל֑וֹהִי (5922); וְכִדְנָה֙ (1836); כְּתִ֣יב (3790); בְּגַוֵּ֔הּ (1459); לְדָרְיָ֥וֶשׁ (1868); מַלְכָּ֖א (4430); שְׁלָמָ֥א (8001); כֹֽלָּא (3606)."
+    },
+    {
+      "id": "orig.EZR.5.8",
+      "verseNumber": 8,
+      "text": "יְדִ֣יעַ ׀ לֶהֱוֵ֣א לְמַלְכָּ֗א דִּֽי־ אֲזַ֜לְנָא לִיה֤וּד מְדִֽינְתָּא֙ לְבֵית֙ אֱלָהָ֣א רַבָּ֔א וְה֤וּא מִתְבְּנֵא֙ אֶ֣בֶן גְּלָ֔ל וְאָ֖ע מִתְּשָׂ֣ם בְּכֻתְלַיָּ֑א וַעֲבִ֥ידְתָּא דָ֛ךְ אָסְפַּ֥רְנָא מִתְעַבְדָ֖א וּמַצְלַ֥ח בְּיֶדְהֹֽם ׃ ס Lematy: יְדִ֣יעַ (3046); לֶהֱוֵ֣א (1934); לְמַלְכָּ֗א (4430); דִּֽי (1768); אֲזַ֜לְנָא (236); לִיה֤וּד (3061); מְדִֽינְתָּא֙ (4083); לְבֵית֙ (1005); אֱלָהָ֣א (426); רַבָּ֔א (7229); וְה֤וּא (1932); מִתְבְּנֵא֙ (1124); אֶ֣בֶן (69); גְּלָ֔ל (1560); וְאָ֖ע (636); מִתְּשָׂ֣ם (7761); בְּכֻתְלַיָּ֑א (3797); וַעֲבִ֥ידְתָּא (5673); דָ֛ךְ (1791); אָסְפַּ֥רְנָא (629); מִתְעַבְדָ֖א (5648); וּמַצְלַ֥ח (6744); בְּיֶדְהֹֽם (3028)."
+    },
+    {
+      "id": "orig.EZR.5.9",
+      "verseNumber": 9,
+      "text": "אֱדַ֗יִן שְׁאֵ֨לְנָא֙ לְשָׂבַיָּ֣א אִלֵּ֔ךְ כְּנֵ֖מָא אֲמַ֣רְנָא לְּהֹ֑ם מַן־ שָׂ֨ם לְכֹ֜ם טְעֵ֗ם בַּיְתָ֤א דְנָה֙ לְמִבְנְיָ֔ה וְאֻשַּׁרְנָ֥א דְנָ֖ה לְשַׁכְלָלָֽה ׃ Lematy: אֱדַ֗יִן (116); שְׁאֵ֨לְנָא֙ (7593); לְשָׂבַיָּ֣א (7868); אִלֵּ֔ךְ (479); כְּנֵ֖מָא (3660); אֲמַ֣רְנָא (560); לְּהֹ֑ם (l); מַן (4479); שָׂ֨ם (7761); לְכֹ֜ם (l); טְעֵ֗ם (2942); בַּיְתָ֤א (1005); דְנָה֙ (1836); לְמִבְנְיָ֔ה (1124); וְאֻשַּׁרְנָ֥א (846); דְנָ֖ה (1836); לְשַׁכְלָלָֽה (3635)."
+    },
+    {
+      "id": "orig.EZR.5.10",
+      "verseNumber": 10,
+      "text": "וְאַ֧ף שְׁמָהָתְהֹ֛ם שְׁאֵ֥לְנָא לְּהֹ֖ם לְהוֹדָעוּתָ֑ךְ דִּ֛י נִכְתֻּ֥ב שֻׁם־ גֻּבְרַיָּ֖א דִּ֥י בְרָאשֵׁיהֹֽם ׃ ס Lematy: וְאַ֧ף (638); שְׁמָהָתְהֹ֛ם (8036); שְׁאֵ֥לְנָא (7593); לְּהֹ֖ם (l); לְהוֹדָעוּתָ֑ךְ (3046); דִּ֛י (1768); נִכְתֻּ֥ב (3790); שֻׁם (8036); גֻּבְרַיָּ֖א (1400); דִּ֥י (1768); בְרָאשֵׁיהֹֽם (7217)."
+    },
+    {
+      "id": "orig.EZR.5.11",
+      "verseNumber": 11,
+      "text": "וּכְנֵ֥מָא פִתְגָמָ֖א הֲתִיב֣וּנָא לְמֵמַ֑ר אֲנַ֣חְנָא הִמּ֡וֹ עַבְדוֹהִי֩ דִֽי־ אֱלָ֨הּ שְׁמַיָּ֜א וְאַרְעָ֗א וּבָנַ֤יִן בַּיְתָא֙ דִּֽי־ הֲוָ֨א בְנֵ֜ה מִקַּדְמַ֤ת דְּנָה֙ שְׁנִ֣ין שַׂגִּיאָ֔ן וּמֶ֤לֶךְ לְיִשְׂרָאֵל֙ רַ֔ב בְּנָ֖הִי וְשַׁכְלְלֵֽהּ ׃ Lematy: וּכְנֵ֥מָא (3660); פִתְגָמָ֖א (6600); הֲתִיב֣וּנָא (8421); לְמֵמַ֑ר (560); אֲנַ֣חְנָא (586); הִמּ֡וֹ (1994); עַבְדוֹהִי֩ (5649); דִֽי (1768); אֱלָ֨הּ (426); שְׁמַיָּ֜א (8065); וְאַרְעָ֗א (772); וּבָנַ֤יִן (1124); בַּיְתָא֙ (1005); דִּֽי (1768); הֲוָ֨א (1934); בְנֵ֜ה (1124); מִקַּדְמַ֤ת (6928); דְּנָה֙ (1836); שְׁנִ֣ין (8140); שַׂגִּיאָ֔ן (7690); וּמֶ֤לֶךְ (4430); לְיִשְׂרָאֵל֙ (3479); רַ֔ב (7229); בְּנָ֖הִי (1124); וְשַׁכְלְלֵֽהּ (3635)."
+    },
+    {
+      "id": "orig.EZR.5.12",
+      "verseNumber": 12,
+      "text": "לָהֵ֗ן מִן־ דִּ֨י הַרְגִּ֤זוּ אֲבָהֳתַ֨נָא֙ לֶאֱלָ֣הּ שְׁמַיָּ֔א יְהַ֣ב הִמּ֔וֹ בְּיַ֛ד נְבוּכַדְנֶצַּ֥ר מֶֽלֶךְ־ בָּבֶ֖ל כסדיא וּבַיְתָ֤ה דְנָה֙ סַתְרֵ֔הּ וְעַמָּ֖ה הַגְלִ֥י לְבָבֶֽל ׃ ס Lematy: לָהֵ֗ן (3861); מִן (4481); דִּ֨י (1768); הַרְגִּ֤זוּ (7265); אֲבָהֳתַ֨נָא֙ (2); לֶאֱלָ֣הּ (426); שְׁמַיָּ֔א (8065); יְהַ֣ב (3052); הִמּ֔וֹ (1994); בְּיַ֛ד (3028); נְבוּכַדְנֶצַּ֥ר (5020); מֶֽלֶךְ (4430); בָּבֶ֖ל (895); כסדיא (3679); וּבַיְתָ֤ה (1005); דְנָה֙ (1836); סַתְרֵ֔הּ (5642); וְעַמָּ֖ה (5972); הַגְלִ֥י (1541); לְבָבֶֽל (895)."
+    },
+    {
+      "id": "orig.EZR.5.13",
+      "verseNumber": 13,
+      "text": "בְּרַם֙ בִּשְׁנַ֣ת חֲדָ֔ה לְכ֥וֹרֶשׁ מַלְכָּ֖א דִּ֣י בָבֶ֑ל כּ֤וֹרֶשׁ מַלְכָּא֙ שָׂ֣ם טְעֵ֔ם בֵּית־ אֱלָהָ֥א דְנָ֖ה לִבְּנֵֽא ׃ Lematy: בְּרַם֙ (1297); בִּשְׁנַ֣ת (8140); חֲדָ֔ה (2298); לְכ֥וֹרֶשׁ (3567); מַלְכָּ֖א (4430); דִּ֣י (1768); בָבֶ֑ל (895); כּ֤וֹרֶשׁ (3567); מַלְכָּא֙ (4430); שָׂ֣ם (7761); טְעֵ֔ם (2942); בֵּית (1005); אֱלָהָ֥א (426); דְנָ֖ה (1836); לִבְּנֵֽא (1124)."
+    },
+    {
+      "id": "orig.EZR.5.14",
+      "verseNumber": 14,
+      "text": "וְ֠אַף מָאנַיָּ֣א דִֽי־ בֵית־ אֱלָהָא֮ דִּ֣י דַהֲבָ֣ה וְכַסְפָּא֒ דִּ֣י נְבוּכַדְנֶצַּ֗ר הַנְפֵּק֙ מִן־ הֵֽיכְלָא֙ דִּ֣י בִֽירוּשְׁלֶ֔ם וְהֵיבֵ֣ל הִמּ֔וֹ לְהֵיכְלָ֖א דִּ֣י בָבֶ֑ל הַנְפֵּ֨ק הִמּ֜וֹ כּ֣וֹרֶשׁ מַלְכָּ֗א מִן־ הֵֽיכְלָא֙ דִּ֣י בָבֶ֔ל וִיהִ֨יבוּ֙ לְשֵׁשְׁבַּצַּ֣ר שְׁמֵ֔הּ דִּ֥י פֶחָ֖ה שָׂמֵֽהּ ׃ Lematy: וְ֠אַף (638); מָאנַיָּ֣א (3984); דִֽי (1768); בֵית (1005); אֱלָהָא֮ (426); דִּ֣י (1768); דַהֲבָ֣ה (1722); וְכַסְפָּא֒ (3702); דִּ֣י (1768); נְבוּכַדְנֶצַּ֗ר (5020); הַנְפֵּק֙ (5312); מִן (4481); הֵֽיכְלָא֙ (1965); דִּ֣י (1768); בִֽירוּשְׁלֶ֔ם (3390); וְהֵיבֵ֣ל (2987); הִמּ֔וֹ (1994); לְהֵיכְלָ֖א (1965); דִּ֣י (1768); בָבֶ֑ל (895); הַנְפֵּ֨ק (5312); הִמּ֜וֹ (1994); כּ֣וֹרֶשׁ (3567); מַלְכָּ֗א (4430); מִן (4481); הֵֽיכְלָא֙ (1965); דִּ֣י (1768); בָבֶ֔ל (895); וִיהִ֨יבוּ֙ (3052); לְשֵׁשְׁבַּצַּ֣ר (8340); שְׁמֵ֔הּ (8036); דִּ֥י (1768); פֶחָ֖ה (6347); שָׂמֵֽהּ (7761)."
+    },
+    {
+      "id": "orig.EZR.5.15",
+      "verseNumber": 15,
+      "text": "וַאֲמַר־ לֵ֓הּ ׀ אלה מָֽאנַיָּ֔א שֵׂ֚א אֵֽזֶל־ אֲחֵ֣ת הִמּ֔וֹ בְּהֵיכְלָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וּבֵ֥ית אֱלָהָ֖א יִתְבְּנֵ֥א עַל־ אַתְרֵֽהּ ׃ ס Lematy: וַאֲמַר (560); לֵ֓הּ (l); אלה (412); מָֽאנַיָּ֔א (3984); שֵׂ֚א (5376); אֵֽזֶל (236); אֲחֵ֣ת (5182); הִמּ֔וֹ (1994); בְּהֵיכְלָ֖א (1965); דִּ֣י (1768); בִירוּשְׁלֶ֑ם (3390); וּבֵ֥ית (1005); אֱלָהָ֖א (426); יִתְבְּנֵ֥א (1124); עַל (5922); אַתְרֵֽהּ (870)."
+    },
+    {
+      "id": "orig.EZR.5.16",
+      "verseNumber": 16,
+      "text": "אֱדַ֨יִן֙ שֵׁשְׁבַּצַּ֣ר דֵּ֔ךְ אֲתָ֗א יְהַ֧ב אֻשַּׁיָּ֛א דִּי־ בֵ֥ית אֱלָהָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וּמִן־ אֱדַ֧יִן וְעַד־ כְּעַ֛ן מִתְבְּנֵ֖א וְלָ֥א שְׁלִֽם ׃ Lematy: אֱדַ֨יִן֙ (116); שֵׁשְׁבַּצַּ֣ר (8340); דֵּ֔ךְ (1791); אֲתָ֗א (858); יְהַ֧ב (3052); אֻשַּׁיָּ֛א (787); דִּי (1768); בֵ֥ית (1005); אֱלָהָ֖א (426); דִּ֣י (1768); בִירוּשְׁלֶ֑ם (3390); וּמִן (4481); אֱדַ֧יִן (116); וְעַד (5705); כְּעַ֛ן (3705); מִתְבְּנֵ֖א (1124); וְלָ֥א (3809); שְׁלִֽם (8000)."
+    },
+    {
+      "id": "orig.EZR.5.17",
+      "verseNumber": 17,
+      "text": "וּכְעַ֞ן הֵ֧ן עַל־ מַלְכָּ֣א טָ֗ב יִ֠תְבַּקַּר בְּבֵ֨ית גִּנְזַיָּ֜א דִּי־ מַלְכָּ֣א תַמָּה֮ דִּ֣י בְּבָבֶל֒ הֵ֣ן אִיתַ֗י דִּֽי־ מִן־ כּ֤וֹרֶשׁ מַלְכָּא֙ שִׂ֣ים טְעֵ֔ם לְמִבְנֵ֛א בֵּית־ אֱלָהָ֥א דֵ֖ךְ בִּירוּשְׁלֶ֑ם וּרְע֥וּת מַלְכָּ֛א עַל־ דְּנָ֖ה יִשְׁלַ֥ח עֲלֶֽינָא ׃ ס Lematy: וּכְעַ֞ן (3705); הֵ֧ן (2006); עַל (5922); מַלְכָּ֣א (4430); טָ֗ב (2869); יִ֠תְבַּקַּר (1240); בְּבֵ֨ית (1005); גִּנְזַיָּ֜א (1596); דִּי (1768); מַלְכָּ֣א (4430); תַמָּה֮ (8536); דִּ֣י (1768); בְּבָבֶל֒ (895); הֵ֣ן (2006); אִיתַ֗י (383); דִּֽי (1768); מִן (4481); כּ֤וֹרֶשׁ (3567); מַלְכָּא֙ (4430); שִׂ֣ים (7761); טְעֵ֔ם (2942); לְמִבְנֵ֛א (1124); בֵּית (1005); אֱלָהָ֥א (426); דֵ֖ךְ (1791); בִּירוּשְׁלֶ֑ם (3390); וּרְע֥וּת (7470); מַלְכָּ֛א (4430); עַל (5922); דְּנָ֖ה (1836); יִשְׁלַ֥ח (7972); עֲלֶֽינָא (5922)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZR.5",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: prorocy Aggeusz i Zachariasz w imieniu Boga Izraela → Zerubbabel i Jeszua zaczynają budować przy wsparciu proroków → Tattenaj pyta o nakaz i imiona → oko Boga nad starszymi, praca niepowstrzymana → list Tattenaja do Dariusza → dom wielkiego Boga z ciosanego kamienia i drewna w ścianach → pytania o nakaz i imiona na czele → odpowiedź: słudzy Boga nieba i ziemi → ojcowie rozgniewali Boga, Nebukadnesar zburzył dom → nakaz Cyrusa w pierwszym roku → zwrot naczyń ze złota i srebra Szeszbassarowi → fundamenty położone, budowa nieukończona → prośba o zbadanie domu skarbów w Babilonie.\n- Ketiw/qere w wersecie pierwszy: ketiw נביאה, qere נְבִיָּ֗א; Przekład za qere — karta decyzji.\n- Ketiw/qere w wersecie pierwszy: ketiw נביאיא, qere נְבִיַּיָּ֔א; Przekład za qere — karta decyzji.\n- והתנבי חגי נביאה וזכריה בר־ עדוא נביאיא על־ יהודיא די ביהוד ובירושׁלם בשׁם אלה ישׂראל עליהון  ס (werset pierwszy) oddano „I prorokował prorok Aggeusz i Zachariasz, syn Iddona, prorocy, do Judejczyków, którzy byli w Judzie i w Jerozolimie, w imieniu Boga Izraela, do nich.” — karta decyzji.\n- Ketiw/qere w wersecie drugi: ketiw נביאיא, qere נְבִיַּיָּ֥א; Przekład za qere — karta decyzji.\n- באדין קמו זרבבל בר־ שׁאלתיאל וישׁוע בר־ יוצדק ושׁריו למבנא בית אלהא די בירושׁלם ועמהון נביאיא די־ אלהא מסעדין להון  פ (werset drugi) oddano „Wtedy powstali Zerubbabel, syn Szealtiela, i Jeszua, syn Josadaka, i zaczęli budować dom Boga, który jest w Jerozolimie; a z nimi byli prorocy Boga, wspierający ich.” — karta decyzji.\n- בה־ זמנא אתא עליהון תתני פחת עבר־ נהרה ושׁתר בוזני וכנותהון וכן אמרין להם מן־ שׂם לכם טעם ביתא דנה לבנא ואשׁרנא דנה לשׁכללה  ס (werset trzeci) oddano „W tym czasie przyszedł do nich Tattenaj, namiestnik Zarzecza, i Szetar-Boznaj, i ich towarzysze, i tak rzekli do nich: Kto wydał wam nakaz, aby budować ten dom i wykończyć ten mur?” — karta decyzji.\n- אדין כנמא אמרנא להם מן־ אנון שׁמהת גבריא די־ דנה בנינא בנין  (werset czwarty) oddano „Wtedy tak rzekliśmy do nich: Jakie są imiona mężów, którzy budują tę budowlę?” — karta decyzji.\n- ועין אלההם הות על־ שׂבי יהודיא ולא־ בטלו המו עד־ טעמא לדריושׁ יהך ואדין יתיבון נשׁתונא על־ דנה  פ (werset piąty) oddano „Lecz oko ich Boga było nad starszymi Judejczyków, i nie powstrzymali ich, aż sprawa dojdzie do Dariusza i wtedy odpowiedzą listem w tej sprawie.” — karta decyzji.\n- פרשׁגן אגרתא די־ שׁלח תתני  פחת עבר־ נהרה ושׁתר בוזני וכנותה אפרסכיא די בעבר נהרה על־ דריושׁ מלכא  (werset szósty) oddano „Odpis listu, który posłał Tattenaj, namiestnik Zarzecza, i Szetar-Boznaj, i jego towarzysze, Afarsekajowie, którzy byli w Zarzeczu, do Dariusza, króla.” — karta decyzji.\n- פתגמא שׁלחו עלוהי וכדנה כתיב בגוה לדריושׁ מלכא שׁלמא כלא  ס (werset siódmy) oddano „Posłali do niego sprawozdanie, a tak było napisane w nim: Dariuszowi, królowi, cały pokój.” — karta decyzji.\n- ידיע  להוא למלכא די־ אזלנא ליהוד מדינתא לבית אלהא רבא והוא מתבנא אבן גלל ואע מתשׂם בכתליא ועבידתא דך אספרנא מתעבדא ומצלח בידהם  ס (werset ósmy) oddano „Niech będzie wiadomo królowi, że poszliśmy do prowincji judzkiej, do domu wielkiego Boga, a jest budowany z ciosanego kamienia, i drewno kładzie się w ścianach; a ta praca jest wykonywana pilnie i postępuje w ich rękach.” — karta decyzji.\n- אדין שׁאלנא לשׂביא אלך כנמא אמרנא להם מן־ שׂם לכם טעם ביתא דנה למבניה ואשׁרנא דנה לשׁכללה  (werset dziewiąty) oddano „Wtedy zapytaliśmy tych starszych, tak rzekliśmy do nich: Kto wydał wam nakaz, aby budować ten dom i wykończyć ten mur?” — karta decyzji.\n- ואף שׁמהתהם שׁאלנא להם להודעותך די נכתב שׁם־ גבריא די בראשׁיהם  ס (werset dziesiąty) oddano „I także o ich imiona zapytaliśmy ich, aby dać ci znać, abyśmy zapisali imiona mężów, którzy są na ich czele.” — karta decyzji.\n- וכנמא פתגמא התיבונא לממר אנחנא המו עבדוהי די־ אלה שׁמיא וארעא ובנין ביתא די־ הוא בנה מקדמת דנה שׁנין שׂגיאן ומלך לישׂראל רב בנהי ושׁכללה  (werset jedenasty) oddano „A taką odpowiedź dali nam, mówiąc: My jesteśmy sługami Boga nieba i ziemi i budujemy dom, który był zbudowany wiele lat temu, a wielki król Izraela zbudował go i wykończył.” — karta decyzji.\n- Ketiw/qere w wersecie dwunasty: ketiw כסדיא, qere כַּסְדָּאָ֑ה; Przekład za qere — karta decyzji.\n- להן מן־ די הרגזו אבהתנא לאלה שׁמיא יהב המו ביד נבוכדנצר מלך־ בבל כסדיא וביתה דנה סתרה ועמה הגלי לבבל  ס (werset dwunasty) oddano „Lecz ponieważ nasi ojcowie rozgniewali Boga nieba, wydał ich w rękę Nebukadnesara, króla Babilonu, Chaldejczyka, a ten dom zburzył i lud przesiedlił do Babilonu.” — karta decyzji.\n- ברם בשׁנת חדה לכורשׁ מלכא די בבל כורשׁ מלכא שׂם טעם בית־ אלהא דנה לבנא  (werset trzynasty) oddano „Lecz w pierwszym roku Cyrusa, króla Babilonu, król Cyrus wydał nakaz, aby budować ten dom Boga.” — karta decyzji.\n- ואף מאניא די־ בית־ אלהא די דהבה וכספא די נבוכדנצר הנפק מן־ היכלא די בירושׁלם והיבל המו להיכלא די בבל הנפק המו כורשׁ מלכא מן־ היכלא די בבל ויהיבו לשׁשׁבצר שׁמה די פחה שׂמה  (werset czternasty) oddano „I także naczynia domu Boga, ze złota i srebra, które Nebukadnesar wyniósł ze świątyni, która jest w Jerozolimie, i wniósł je do świątyni, która jest w Babilonie, król Cyrus wyniósł ze świątyni, która jest w Babilonie, i zostały dane Szeszbassarowi, tak mu na imię, którego ustanowił namiestnikiem.” — karta decyzji.\n- Ketiw/qere w wersecie piętnasty: ketiw אלה, qere אֵ֚ל; Przekład za qere — karta decyzji.\n- ואמר־ לה  אלה מאניא שׂא אזל־ אחת המו בהיכלא די בירושׁלם ובית אלהא יתבנא על־ אתרה  ס (werset piętnasty) oddano „I rzekł do niego: Te naczynia weź, idź, złóż je w świątyni, która jest w Jerozolimie, a dom Boga niech będzie budowany na swoim miejscu.” — karta decyzji.\n- אדין שׁשׁבצר דך אתא יהב אשׁיא די־ בית אלהא די בירושׁלם ומן־ אדין ועד־ כען מתבנא ולא שׁלם  (werset szesnasty) oddano „Wtedy ten Szeszbassar przyszedł, położył fundamenty domu Boga, który jest w Jerozolimie, a od wtedy aż do teraz jest budowany i nie został ukończony.” — karta decyzji.\n- וכען הן על־ מלכא טב יתבקר בבית גנזיא די־ מלכא תמה די בבבל הן איתי די־ מן־ כורשׁ מלכא שׂים טעם למבנא בית־ אלהא דך בירושׁלם ורעות מלכא על־ דנה ישׁלח עלינא  ס (werset siedemnasty) oddano „A teraz, jeśli królowi się podoba, niech zbadają w domu skarbów króla, który tam jest, w Babilonie, czy tak jest, że przez króla Cyrusa został wydany nakaz, aby budować ten dom Boga w Jerozolimie, a wolę króla w tej sprawie niech przyśle do nas.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — ketiw נביאה, qere נְבִיָּ֗א (werset pierwszy)\nPropozycja: Przekład za qere נְבִיָּ֗א, ketiw נביאה zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נביאה. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 2 — ketiw נביאיא, qere נְבִיַּיָּ֔א (werset pierwszy)\nPropozycja: Przekład za qere נְבִיַּיָּ֔א, ketiw נביאיא zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נביאיא. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 3 — I prorokował prorok Aggeusz i Zachariasz, syn… (werset pierwszy)\nPropozycja: „I prorokował prorok Aggeusz i Zachariasz, syn Iddona, prorocy, do Judejczyków, którzy byli w Judzie i w Jerozolimie, w imieniu Boga Izraela, do nich.” (rekomenduję). Alternatywa: „Prorocy Aggeusz i Zachariasz, syn Iddona, prorokowali Judejczykom w Judzie i Jerozolimie w imieniu Boga Izraela.”. Uzasadnienie: והתנבי חגי נביאה וזכריה בר־ עדוא נביאיא על־ יהודיא די ביהוד ובירושׁלם בשׁם אלה ישׂראל עליהון  ס. Status: YELLOW.\n\n### YELLOW 4 — ketiw נביאיא, qere נְבִיַּיָּ֥א (werset drugi)\nPropozycja: Przekład za qere נְבִיַּיָּ֥א, ketiw נביאיא zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נביאיא. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 5 — Wtedy powstali Zerubbabel, syn Szealtiela, i Jeszua,… (werset drugi)\nPropozycja: „Wtedy powstali Zerubbabel, syn Szealtiela, i Jeszua, syn Josadaka, i zaczęli budować dom Boga, który jest w Jerozolimie; a z nimi byli prorocy Boga, wspierający ich.” (rekomenduję). Alternatywa: „Wtedy Zerubbabel, syn Szealtiela, i Jeszua, syn Josadaka, wstali i rozpoczęli budowę domu Boga w Jerozolimie, a prorocy Boga byli z nimi i wspierali ich.”. Uzasadnienie: באדין קמו זרבבל בר־ שׁאלתיאל וישׁוע בר־ יוצדק ושׁריו למבנא בית אלהא די בירושׁלם ועמהון נביאיא די־ אלהא מסעדין להון  פ. Status: YELLOW.\n\n### YELLOW 6 — W tym czasie przyszedł do nich Tattenaj,… (werset trzeci)\nPropozycja: „W tym czasie przyszedł do nich Tattenaj, namiestnik Zarzecza, i Szetar-Boznaj, i ich towarzysze, i tak rzekli do nich: Kto wydał wam nakaz, aby budować ten dom i wykończyć ten mur?” (rekomenduję). Alternatywa: „W tym czasie przybyli do nich Tattenaj, namiestnik Zarzecza, Szetar-Boznaj i ich towarzysze i zapytali: Kto wam nakazał budować ten dom i wykańczać ten mur?”. Uzasadnienie: בה־ זמנא אתא עליהון תתני פחת עבר־ נהרה ושׁתר בוזני וכנותהון וכן אמרין להם מן־ שׂם לכם טעם ביתא דנה לבנא ואשׁרנא דנה לשׁכללה  ס. Status: YELLOW.\n\n### YELLOW 7 — Wtedy tak rzekliśmy do nich: Jakie są… (werset czwarty)\nPropozycja: „Wtedy tak rzekliśmy do nich: Jakie są imiona mężów, którzy budują tę budowlę?” (rekomenduję). Alternatywa: „Zapytaliśmy ich wówczas: Jak nazywają się mężowie budujący tę budowlę?”. Uzasadnienie: אדין כנמא אמרנא להם מן־ אנון שׁמהת גבריא די־ דנה בנינא בנין . Status: YELLOW.\n\n### YELLOW 8 — Lecz oko ich Boga było nad starszymi… (werset piąty)\nPropozycja: „Lecz oko ich Boga było nad starszymi Judejczyków, i nie powstrzymali ich, aż sprawa dojdzie do Dariusza i wtedy odpowiedzą listem w tej sprawie.” (rekomenduję). Alternatywa: „Jednak oko ich Boga czuwało nad starszymi Judejczyków i nie wstrzymano ich, dopóki sprawa nie dotrze do Dariusza i nie nadejdzie odpowiedź listowna.”. Uzasadnienie: ועין אלההם הות על־ שׂבי יהודיא ולא־ בטלו המו עד־ טעמא לדריושׁ יהך ואדין יתיבון נשׁתונא על־ דנה  פ. Status: YELLOW.\n\n### YELLOW 9 — Odpis listu, który posłał Tattenaj, namiestnik Zarzecza,… (werset szósty)\nPropozycja: „Odpis listu, który posłał Tattenaj, namiestnik Zarzecza, i Szetar-Boznaj, i jego towarzysze, Afarsekajowie, którzy byli w Zarzeczu, do Dariusza, króla.” (rekomenduję). Alternatywa: „Kopia listu, który Tattenaj, namiestnik Zarzecza, Szetar-Boznaj i jego towarzysze Afarsekajowie z Zarzecza wysłali do króla Dariusza.”. Uzasadnienie: פרשׁגן אגרתא די־ שׁלח תתני  פחת עבר־ נהרה ושׁתר בוזני וכנותה אפרסכיא די בעבר נהרה על־ דריושׁ מלכא . Status: YELLOW.\n\n### YELLOW 10 — Posłali do niego sprawozdanie, a tak było… (werset siódmy)\nPropozycja: „Posłali do niego sprawozdanie, a tak było napisane w nim: Dariuszowi, królowi, cały pokój.” (rekomenduję). Alternatywa: „Wysłali mu sprawozdanie o następującej treści: Królowi Dariuszowi — pełny pokój!”. Uzasadnienie: פתגמא שׁלחו עלוהי וכדנה כתיב בגוה לדריושׁ מלכא שׁלמא כלא  ס. Status: YELLOW.\n\n### YELLOW 11 — Niech będzie wiadomo królowi, że poszliśmy do… (werset ósmy)\nPropozycja: „Niech będzie wiadomo królowi, że poszliśmy do prowincji judzkiej, do domu wielkiego Boga, a jest budowany z ciosanego kamienia, i drewno kładzie się w ścianach; a ta praca jest wykonywana pilnie i postępuje w ich rękach.” (rekomenduję). Alternatywa: „Niech król wie, że udaliśmy się do prowincji judzkiej, do domu wielkiego Boga; buduje się go z ciosanego kamienia, a w ścianach układa się drewno. Praca idzie pilnie i pomyślnie w ich rękach.”. Uzasadnienie: ידיע  להוא למלכא די־ אזלנא ליהוד מדינתא לבית אלהא רבא והוא מתבנא אבן גלל ואע מתשׂם בכתליא ועבידתא דך אספרנא מתעבדא ומצלח בידהם  ס. Status: YELLOW.\n\n### YELLOW 12 — Wtedy zapytaliśmy tych starszych, tak rzekliśmy do… (werset dziewiąty)\nPropozycja: „Wtedy zapytaliśmy tych starszych, tak rzekliśmy do nich: Kto wydał wam nakaz, aby budować ten dom i wykończyć ten mur?” (rekomenduję). Alternatywa: „Zapytaliśmy więc tych starszych: Kto wam nakazał budować ten dom i wykańczać ten mur?”. Uzasadnienie: אדין שׁאלנא לשׂביא אלך כנמא אמרנא להם מן־ שׂם לכם טעם ביתא דנה למבניה ואשׁרנא דנה לשׁכללה . Status: YELLOW.\n\n### YELLOW 13 — I także o ich imiona zapytaliśmy ich,… (werset dziesiąty)\nPropozycja: „I także o ich imiona zapytaliśmy ich, aby dać ci znać, abyśmy zapisali imiona mężów, którzy są na ich czele.” (rekomenduję). Alternatywa: „Pytaliśmy ich też o imiona, aby cię zawiadomić i spisać imiona ich przywódców.”. Uzasadnienie: ואף שׁמהתהם שׁאלנא להם להודעותך די נכתב שׁם־ גבריא די בראשׁיהם  ס. Status: YELLOW.\n\n### YELLOW 14 — A taką odpowiedź dali nam, mówiąc: My… (werset jedenasty)\nPropozycja: „A taką odpowiedź dali nam, mówiąc: My jesteśmy sługami Boga nieba i ziemi i budujemy dom, który był zbudowany wiele lat temu, a wielki król Izraela zbudował go i wykończył.” (rekomenduję). Alternatywa: „A oni odpowiedzieli nam tak: Jesteśmy sługami Boga nieba i ziemi i odbudowujemy dom, który przed wielu laty zbudował i ukończył wielki król Izraela.”. Uzasadnienie: וכנמא פתגמא התיבונא לממר אנחנא המו עבדוהי די־ אלה שׁמיא וארעא ובנין ביתא די־ הוא בנה מקדמת דנה שׁנין שׂגיאן ומלך לישׂראל רב בנהי ושׁכללה . Status: YELLOW.\n\n### YELLOW 15 — ketiw כסדיא, qere כַּסְדָּאָ֑ה (werset dwunasty)\nPropozycja: Przekład za qere כַּסְדָּאָ֑ה, ketiw כסדיא zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw כסדיא. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 16 — Lecz ponieważ nasi ojcowie rozgniewali Boga nieba,… (werset dwunasty)\nPropozycja: „Lecz ponieważ nasi ojcowie rozgniewali Boga nieba, wydał ich w rękę Nebukadnesara, króla Babilonu, Chaldejczyka, a ten dom zburzył i lud przesiedlił do Babilonu.” (rekomenduję). Alternatywa: „Ponieważ jednak nasi ojcowie rozgniewali Boga nieba, wydał ich w ręce Nebukadnesara, króla Babilonu, Chaldejczyka, który ten dom zburzył, a lud uprowadził do Babilonu.”. Uzasadnienie: להן מן־ די הרגזו אבהתנא לאלה שׁמיא יהב המו ביד נבוכדנצר מלך־ בבל כסדיא וביתה דנה סתרה ועמה הגלי לבבל  ס. Status: YELLOW.\n\n### YELLOW 17 — Lecz w pierwszym roku Cyrusa, króla Babilonu,… (werset trzynasty)\nPropozycja: „Lecz w pierwszym roku Cyrusa, króla Babilonu, król Cyrus wydał nakaz, aby budować ten dom Boga.” (rekomenduję). Alternatywa: „W pierwszym jednak roku Cyrusa, króla Babilonu, król Cyrus wydał rozkaz odbudowy tego domu Boga.”. Uzasadnienie: ברם בשׁנת חדה לכורשׁ מלכא די בבל כורשׁ מלכא שׂם טעם בית־ אלהא דנה לבנא . Status: YELLOW.\n\n### YELLOW 18 — I także naczynia domu Boga, ze złota… (werset czternasty)\nPropozycja: „I także naczynia domu Boga, ze złota i srebra, które Nebukadnesar wyniósł ze świątyni, która jest w Jerozolimie, i wniósł je do świątyni, która jest w Babilonie, król Cyrus wyniósł ze świątyni, która jest w Babilonie, i zostały dane Szeszbassarowi, tak mu na imię, którego ustanowił namiestnikiem.” (rekomenduję). Alternatywa: „Również złote i srebrne naczynia domu Boga, które Nebukadnesar zabrał ze świątyni jerozolimskiej i wniósł do świątyni babilońskiej, król Cyrus wyniósł ze świątyni babilońskiej i przekazano je niejakiemu Szeszbassarowi, którego ustanowił namiestnikiem.”. Uzasadnienie: ואף מאניא די־ בית־ אלהא די דהבה וכספא די נבוכדנצר הנפק מן־ היכלא די בירושׁלם והיבל המו להיכלא די בבל הנפק המו כורשׁ מלכא מן־ היכלא די בבל ויהיבו לשׁשׁבצר שׁמה די פחה שׂמה . Status: YELLOW.\n\n### YELLOW 19 — ketiw אלה, qere אֵ֚ל (werset piętnasty)\nPropozycja: Przekład za qere אֵ֚ל, ketiw אלה zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw אלה. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 20 — I rzekł do niego: Te naczynia weź,… (werset piętnasty)\nPropozycja: „I rzekł do niego: Te naczynia weź, idź, złóż je w świątyni, która jest w Jerozolimie, a dom Boga niech będzie budowany na swoim miejscu.” (rekomenduję). Alternatywa: „Powiedział mu: Weź te naczynia, idź i umieść je w świątyni w Jerozolimie, a dom Boga niech odbudują na jego miejscu.”. Uzasadnienie: ואמר־ לה  אלה מאניא שׂא אזל־ אחת המו בהיכלא די בירושׁלם ובית אלהא יתבנא על־ אתרה  ס. Status: YELLOW.\n\n### YELLOW 21 — Wtedy ten Szeszbassar przyszedł, położył fundamenty domu… (werset szesnasty)\nPropozycja: „Wtedy ten Szeszbassar przyszedł, położył fundamenty domu Boga, który jest w Jerozolimie, a od wtedy aż do teraz jest budowany i nie został ukończony.” (rekomenduję). Alternatywa: „Ten Szeszbassar przybył więc i położył fundamenty domu Boga w Jerozolimie; od tego czasu aż dotąd budowa trwa i nie jest ukończona.”. Uzasadnienie: אדין שׁשׁבצר דך אתא יהב אשׁיא די־ בית אלהא די בירושׁלם ומן־ אדין ועד־ כען מתבנא ולא שׁלם . Status: YELLOW.\n\n### YELLOW 22 — A teraz, jeśli królowi się podoba, niech… (werset siedemnasty)\nPropozycja: „A teraz, jeśli królowi się podoba, niech zbadają w domu skarbów króla, który tam jest, w Babilonie, czy tak jest, że przez króla Cyrusa został wydany nakaz, aby budować ten dom Boga w Jerozolimie, a wolę króla w tej sprawie niech przyśle do nas.” (rekomenduję). Alternatywa: „A teraz, jeśli król uzna za dobre, niech przeszukają królewski dom skarbów tam w Babilonie, czy rzeczywiście król Cyrus wydał rozkaz odbudowy tego domu Boga w Jerozolimie, i niech król prześle nam swoją decyzję w tej sprawie.”. Uzasadnienie: וכען הן על־ מלכא טב יתבקר בבית גנזיא די־ מלכא תמה די בבבל הן איתי די־ מן־ כורשׁ מלכא שׂים טעם למבנא בית־ אלהא דך בירושׁלם ורעות מלכא על־ דנה ישׁלח עלינא  ס. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZR.5",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPo latach wstrzymania prorocy przemówili w imieniu Boga Izraela, a Zerubbabel i Jeszua znów zaczęli budować; oko Boga było nad starszymi, więc pracy nie powstrzymano, choć pytania urzędników trwały.\n\nPytania: Czy potrafię wrócić do zatrzymanego dobrego dzieła, gdy przychodzi słowo zachęty? Czy moje wyjaśnienie brzmi jak starszych: „jesteśmy sługami Boga nieba i ziemi”?\n\nGest na dziś: wróć dziś do jednej zatrzymanej dobrej pracy i wykonaj pierwszy mały krok.\n\nModlitwa: Boże nieba i ziemi, niech Twoje oko będzie nade mną i umocnij moje ręce do budowy. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
