@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 27",
   "expectedVerseCount": 13,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.54.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,51 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA20-ISA29"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/27/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/27/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Winnica strzeżona",
+      "title": "Lewiatan i potwór w morzu",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Winnica rozkoszna strzeżona przez PANA",
+      "startVerse": 2,
+      "endVerse": 3
+    },
+    {
+      "title": "Gniewu nie mam: ciernie, osty i pokój",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Jakub zapuści korzenie",
+      "startVerse": 6,
+      "endVerse": 6
+    },
+    {
+      "title": "Uderzenie i umiar",
+      "startVerse": 7,
+      "endVerse": 8
+    },
+    {
+      "title": "Przebłagana nieprawość Jakuba",
+      "startVerse": 9,
+      "endVerse": 9
+    },
+    {
+      "title": "Miasto warowne opuszczone",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Młócenie i wielki róg",
+      "startVerse": 12,
       "endVerse": 13
     }
   ],
@@ -34,7 +69,7 @@
     {
       "id": "ISA.27.1",
       "number": 1,
-      "text": "W tym dniu PAN nawiedzi swoim mieczem twardym, wielkim i mocnym Lewiatana, węża uciekającego, i Lewiatana, węża zwiniętego, i zabije smoka, który jest w morzu.",
+      "text": "W owym dniu PAN swoim mieczem srogim, wielkim i mocnym nawiedzi Lewiatana, węża uciekającego, i Lewiatana, węża skręconego, i zabije potwora, który jest w morzu.",
       "sourceRefs": [
         "orig.ISA.27.1"
       ]
@@ -42,7 +77,7 @@
     {
       "id": "ISA.27.2",
       "number": 2,
-      "text": "W tym dniu śpiewajcie o winnicy rozkosznej:",
+      "text": "W owym dniu: Winnica rozkoszna — śpiewajcie jej!",
       "sourceRefs": [
         "orig.ISA.27.2"
       ]
@@ -50,7 +85,7 @@
     {
       "id": "ISA.27.3",
       "number": 3,
-      "text": "Ja, PAN, strzegę jej, co chwilę ją podlewam; aby nikt jej nie nawiedził, strzegę jej nocą i w dzień.",
+      "text": "Ja, PAN, strzegę jej, co chwilę ją nawadniam; aby jej nie uszkodzono, strzegę jej nocą i dniem.",
       "sourceRefs": [
         "orig.ISA.27.3"
       ]
@@ -58,7 +93,7 @@
     {
       "id": "ISA.27.4",
       "number": 4,
-      "text": "Nie mam gniewu. Kto postawi przeciw Mnie ciernie i osty do walki? Wystąpię przeciw nim, spalę je razem.",
+      "text": "Gniewu nie mam. Kto da Mi ciernie i osty w walce? Wystąpiłbym przeciw niej, spaliłbym ją razem.",
       "sourceRefs": [
         "orig.ISA.27.4"
       ]
@@ -66,7 +101,7 @@
     {
       "id": "ISA.27.5",
       "number": 5,
-      "text": "Albo niech uchwyci się mojej twierdzy, uczyni ze Mną pokój, pokój ze Mną uczyni.",
+      "text": "Albo niech się uchwyci mojej mocy obronnej, niech zawrze ze Mną pokój; pokój niech zawrze ze Mną.",
       "sourceRefs": [
         "orig.ISA.27.5"
       ]
@@ -74,7 +109,7 @@
     {
       "id": "ISA.27.6",
       "number": 6,
-      "text": "W przyszłości Jakub zapuści korzenie, Izrael zakwitnie i rozkwitnie, i napełnią oblicze świata owocem.",
+      "text": "W nadchodzących dniach Jakub zapuści korzenie, Izrael zakwitnie i rozkwitnie, i napełnią powierzchnię świata plonem.",
       "sourceRefs": [
         "orig.ISA.27.6"
       ]
@@ -82,7 +117,7 @@
     {
       "id": "ISA.27.7",
       "number": 7,
-      "text": "Czy uderzył go tak, jak uderzył tych, którzy jego uderzali? Czy został zabity jak zabici przez niego?",
+      "text": "Czy uderzył go tak, jak uderzył tego, który go uderzał? Czy został zabity tak, jak zabici zostali jego zabici?",
       "sourceRefs": [
         "orig.ISA.27.7"
       ]
@@ -90,7 +125,7 @@
     {
       "id": "ISA.27.8",
       "number": 8,
-      "text": "W miarę, gdy ją odsyłałeś, spierałeś się z nią; usunął ją swoim gwałtownym tchnieniem w dniu wiatru wschodniego.",
+      "text": "Z umiarem, wypędzając ją, spierałeś się z nią; usunął ją swoim srogim tchnieniem w dniu wiatru wschodniego.",
       "sourceRefs": [
         "orig.ISA.27.8"
       ]
@@ -98,7 +133,7 @@
     {
       "id": "ISA.27.9",
       "number": 9,
-      "text": "Dlatego przez to zostanie odpokutowana nieprawość Jakuba, a to będzie cały owoc usunięcia jego grzechu: gdy uczyni wszystkie kamienie ołtarza jak pokruszone kamienie wapienne, nie powstaną aszery ani słupy słoneczne.",
+      "text": "Dlatego przez to zostanie przebłagana nieprawość Jakuba, a to będzie cały owoc usunięcia jego grzechu: gdy uczyni wszystkie kamienie ołtarza jak pokruszone kamienie wapienne, nie powstaną aszery ani słupy słoneczne.",
       "sourceRefs": [
         "orig.ISA.27.9"
       ]
@@ -106,7 +141,7 @@
     {
       "id": "ISA.27.10",
       "number": 10,
-      "text": "Bo miasto warowne jest samotne, mieszkanie opuszczone i pozostawione jak pustynia; tam pasie się cielę, tam leży i ogryza jego gałązki.",
+      "text": "Bo miasto warowne jest opuszczone, siedziba porzucona i opuszczona jak pustynia; tam pasie się cielę, tam się kładzie i ogałaca jej gałęzie.",
       "sourceRefs": [
         "orig.ISA.27.10"
       ]
@@ -114,7 +149,7 @@
     {
       "id": "ISA.27.11",
       "number": 11,
-      "text": "Gdy jego gałązki uschną, zostaną połamane; kobiety przychodzą i podpalają je. Bo to lud bez rozumu; dlatego jego Stwórca nie zlituje się nad nim, a jego Twórca nie okaże mu łaski.",
+      "text": "Gdy jej gałęzie uschną, zostaną połamane; kobiety przychodzą i palą je. Bo to lud bez zrozumienia; dlatego Ten, który go uczynił, nie zmiłuje się nad nim, a Ten, który go ukształtował, nie okaże mu łaski.",
       "sourceRefs": [
         "orig.ISA.27.11"
       ]
@@ -122,7 +157,7 @@
     {
       "id": "ISA.27.12",
       "number": 12,
-      "text": "W tym dniu PAN będzie młócił od nurtu Rzeki aż do potoku Egiptu, a wy zostaniecie zebrani jeden po drugim, synowie Izraela.",
+      "text": "I stanie się w owym dniu: PAN będzie młócił od nurtu Rzeki aż do potoku Egiptu, a wy zostaniecie zebrani jeden po drugim, synowie Izraela.",
       "sourceRefs": [
         "orig.ISA.27.12"
       ]
@@ -130,7 +165,7 @@
     {
       "id": "ISA.27.13",
       "number": 13,
-      "text": "W tym dniu zadmą w wielki róg i przyjdą zagubieni w ziemi Asyrii oraz rozproszeni w ziemi Egiptu, i oddadzą pokłon PANU na świętej górze w Jerozolimie.",
+      "text": "I stanie się w owym dniu: zadmie się w wielki róg, a przyjdą zagubieni w ziemi Asyrii i wygnańcy w ziemi Egiptu, i pokłonią się PANU na świętej górze w Jerozolimie.",
       "sourceRefs": [
         "orig.ISA.27.13"
       ]
@@ -140,81 +175,81 @@
     {
       "id": "orig.ISA.27.1",
       "verseNumber": 1,
-      "text": "בַּיּ֣וֹם הַה֡וּא יִפְקֹ֣ד יְהוָה֩ בְּחַרְב֨וֹ הַקָּשָׁ֜ה וְהַגְּדוֹלָ֣ה וְהַֽחֲזָקָ֗ה עַ֤ל לִוְיָתָן֙ נָחָ֣שׁ בָּרִ֔חַ וְעַל֙ לִוְיָתָ֔ן נָחָ֖שׁ עֲקַלָּת֑וֹן וְהָרַ֥ג אֶת הַתַּנִּ֖ין אֲשֶׁ֥ר בַּיָּֽם Lematy: בַּיּ֣וֹם (3117) ; הַה֡וּא (1931) ; יִפְקֹ֣ד (6485 a) ; יְהוָה֩ (3068) ; בְּחַרְב֨וֹ (2719) ; הַקָּשָׁ֜ה (7186) ; וְהַגְּדוֹלָ֣ה (1419 a) ; וְהַֽחֲזָקָ֗ה (2389) ; עַ֤ל (5921 a) ; לִוְיָתָן֙ (3882) ; נָחָ֣שׁ (5175) ; בָּרִ֔חַ (1281) ; וְעַל֙ (5921 a) ; לִוְיָתָ֔ן (3882) ; נָחָ֖שׁ (5175) ; עֲקַלָּת֑וֹן (6129) ; וְהָרַ֥ג (2026) ; אֶת (853) ; הַתַּנִּ֖ין (8577 b) ; אֲשֶׁ֥ר (834 a) ; בַּיָּֽם (3220)."
+      "text": "בַּיּ֣וֹם הַה֡וּא יִפְקֹ֣ד יְהוָה֩ בְּחַרְב֨וֹ הַקָּשָׁ֜ה וְהַגְּדוֹלָ֣ה וְהַֽחֲזָקָ֗ה עַ֤ל לִוְיָתָן֙ נָחָ֣שׁ בָּרִ֔חַ וְעַל֙ לִוְיָתָ֔ן נָחָ֖שׁ עֲקַלָּת֑וֹן וְהָרַ֥ג אֶת־הַתַּנִּ֖ין אֲשֶׁ֥ר בַּיָּֽם ׃ ס Lematy i morfologia: בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֡וּא (d/1931; HTd/Pp3ms); יִפְקֹ֣ד (6485 a; HVqi3ms); יְהוָה֩ (3068; HNp); בְּחַרְב֨וֹ (b/2719; HR/Ncfsc/Sp3ms); הַקָּשָׁ֜ה (d/7186; HTd/Aafsa); וְהַגְּדוֹלָ֣ה (c/d/1419 a; HC/Td/Aafsa); וְהַֽחֲזָקָ֗ה (c/d/2389; HC/Td/Aafsa); עַ֤ל (5921 a; HR); לִוְיָתָן֙ (3882; HNcmsa); נָחָ֣שׁ (5175; HNcmsa); בָּרִ֔חַ (1281; HAamsa); וְעַל֙ (c/5921 a; HC/R); לִוְיָתָ֔ן (3882; HNcmsa); נָחָ֖שׁ (5175; HNcmsa); עֲקַלָּת֑וֹן (6129; HAamsa); וְהָרַ֥ג (c/2026; HC/Vqq3ms); אֶת (853; HTo); הַתַּנִּ֖ין (d/8577 b; HTd/Ncmsa); אֲשֶׁ֥ר (834 a; HTr); בַּיָּֽם (b/3220; HRd/Ncmsa)."
     },
     {
       "id": "orig.ISA.27.2",
       "verseNumber": 2,
-      "text": "בַּיּ֖וֹם הַה֑וּא כֶּ֥רֶם חֶ֖מֶד עַנּוּ לָֽהּ Lematy: בַּיּ֖וֹם (3117) ; הַה֑וּא (1931) ; כֶּ֥רֶם (3754) ; חֶ֖מֶד (2531) ; עַנּוּ (6030 c) ; לָֽהּ (l)."
+      "text": "בַּיּ֖וֹם הַה֑וּא כֶּ֥רֶם חֶ֖מֶד עַנּוּ־לָֽהּ ׃ Lematy i morfologia: בַּיּ֖וֹם (b/3117; HRd/Ncmsa); הַה֑וּא (d/1931; HTd/Pp3ms); כֶּ֥רֶם (3754; HNcbsc); חֶ֖מֶד (2531; HNcmsa); עַנּוּ (6030 c; HVpv2mp); לָֽהּ (l; HR/Sp3fs)."
     },
     {
       "id": "orig.ISA.27.3",
       "verseNumber": 3,
-      "text": "אֲנִ֤י יְהוָה֙ נֹֽצְרָ֔הּ לִרְגָעִ֖ים אַשְׁקֶ֑נָּה פֶּ֚ן יִפְקֹ֣ד עָלֶ֔יהָ לַ֥יְלָה וָי֖וֹם אֶצֳּרֶֽנָּה Lematy: אֲנִ֤י (589) ; יְהוָה֙ (3068) ; נֹֽצְרָ֔הּ (5341) ; לִרְגָעִ֖ים (7281) ; אַשְׁקֶ֑נָּה (8248) ; פֶּ֚ן (6435) ; יִפְקֹ֣ד (6485 a) ; עָלֶ֔יהָ (5921 a) ; לַ֥יְלָה (3915) ; וָי֖וֹם (3117) ; אֶצֳּרֶֽנָּה (5341)."
+      "text": "אֲנִ֤י יְהוָה֙ נֹֽצְרָ֔הּ לִרְגָעִ֖ים אַשְׁקֶ֑נָּה פֶּ֚ן יִפְקֹ֣ד עָלֶ֔יהָ לַ֥יְלָה וָי֖וֹם אֶצֳּרֶֽנָּה ׃ Lematy i morfologia: אֲנִ֤י (589; HPp1cs); יְהוָה֙ (3068; HNp); נֹֽצְרָ֔הּ (5341; HVqrmsc/Sp3fs); לִרְגָעִ֖ים (l/7281; HR/Ncmpa); אַשְׁקֶ֑נָּה (8248; HVhi1cs/Sp3fs); פֶּ֚ן (6435; HC); יִפְקֹ֣ד (6485 a; HVqi3ms); עָלֶ֔יהָ (5921 a; HR/Sp3fs); לַ֥יְלָה (3915; HNcmsa); וָי֖וֹם (c/3117; HC/Ncmsa); אֶצֳּרֶֽנָּה (5341; HVqi1cs/Sp3fs)."
     },
     {
       "id": "orig.ISA.27.4",
       "verseNumber": 4,
-      "text": "חֵמָ֖ה אֵ֣ין לִ֑י מִֽי יִתְּנֵ֜נִי שָׁמִ֥יר שַׁ֨יִת֙ בַּמִּלְחָמָ֔ה אֶפְשְׂעָ֥ה בָ֖הּ אֲצִיתֶ֥נָּה יָּֽחַד Lematy: חֵמָ֖ה (2534) ; אֵ֣ין (369) ; לִ֑י (l) ; מִֽי (4310) ; יִתְּנֵ֜נִי (5414) ; שָׁמִ֥יר (8068) ; שַׁ֨יִת֙ (7898) ; בַּמִּלְחָמָ֔ה (4421) ; אֶפְשְׂעָ֥ה (6585) ; בָ֖הּ (b) ; אֲצִיתֶ֥נָּה (6702) ; יָּֽחַד (3162 a)."
+      "text": "חֵמָ֖ה אֵ֣ין לִ֑י מִֽי־יִתְּנֵ֜נִי שָׁמִ֥יר שַׁ֨יִת֙ בַּמִּלְחָמָ֔ה אֶפְשְׂעָ֥ה בָ֖הּ אֲצִיתֶ֥נָּה יָּֽחַד ׃ Lematy i morfologia: חֵמָ֖ה (2534; HNcfsa); אֵ֣ין (369; HTn); לִ֑י (l; HR/Sp1cs); מִֽי (4310; HTi); יִתְּנֵ֜נִי (5414; HVqi3ms/Sp1cs); שָׁמִ֥יר (8068; HNcmsa); שַׁ֨יִת֙ (7898; HNcmsa); בַּמִּלְחָמָ֔ה (b/4421; HRd/Ncfsa); אֶפְשְׂעָ֥ה (6585; HVqh1cs); בָ֖הּ (b; HR/Sp3fs); אֲצִיתֶ֥נָּה (6702; HVhi1cs/Sp3fs); יָּֽחַד (3162 a; HD)."
     },
     {
       "id": "orig.ISA.27.5",
       "verseNumber": 5,
-      "text": "א֚וֹ יַחֲזֵ֣ק בְּמָעוּזִּ֔י יַעֲשֶׂ֥ה שָׁל֖וֹם לִ֑י שָׁל֖וֹם יַֽעֲשֶׂה לִּֽי Lematy: א֚וֹ (176 a) ; יַחֲזֵ֣ק (2388) ; בְּמָעוּזִּ֔י (4581) ; יַעֲשֶׂ֥ה (6213 a) ; שָׁל֖וֹם (7965) ; לִ֑י (l) ; שָׁל֖וֹם (7965) ; יַֽעֲשֶׂה (6213 a) ; לִּֽי (l)."
+      "text": "א֚וֹ יַחֲזֵ֣ק בְּמָעוּזִּ֔י יַעֲשֶׂ֥ה שָׁל֖וֹם לִ֑י שָׁל֖וֹם יַֽעֲשֶׂה־לִּֽי ׃ Lematy i morfologia: א֚וֹ (176 a; HC); יַחֲזֵ֣ק (2388; HVhi3ms); בְּמָעוּזִּ֔י (b/4581; HR/Ncmsc/Sp1cs); יַעֲשֶׂ֥ה (6213 a; HVqi3ms); שָׁל֖וֹם (7965; HNcmsa); לִ֑י (l; HR/Sp1cs); שָׁל֖וֹם (7965; HNcmsa); יַֽעֲשֶׂה (6213 a; HVqi3ms); לִּֽי (l; HR/Sp1cs)."
     },
     {
       "id": "orig.ISA.27.6",
       "verseNumber": 6,
-      "text": "הַבָּאִים֙ יַשְׁרֵ֣שׁ יַֽעֲקֹ֔ב יָצִ֥יץ וּפָרַ֖ח יִשְׂרָאֵ֑ל וּמָלְא֥וּ פְנֵי תֵבֵ֖ל תְּנוּבָֽה Lematy: הַבָּאִים֙ (935) ; יַשְׁרֵ֣שׁ (8327) ; יַֽעֲקֹ֔ב (3290) ; יָצִ֥יץ (6692 a) ; וּפָרַ֖ח (6524 a) ; יִשְׂרָאֵ֑ל (3478) ; וּמָלְא֥וּ (4390) ; פְנֵי (6440) ; תֵבֵ֖ל (8398) ; תְּנוּבָֽה (8570)."
+      "text": "הַבָּאִים֙ יַשְׁרֵ֣שׁ יַֽעֲקֹ֔ב יָצִ֥יץ וּפָרַ֖ח יִשְׂרָאֵ֑ל וּמָלְא֥וּ פְנֵי־תֵבֵ֖ל תְּנוּבָֽה ׃ ס Lematy i morfologia: הַבָּאִים֙ (d/935; HTd/Vqrmpa); יַשְׁרֵ֣שׁ (8327; HVhi3ms); יַֽעֲקֹ֔ב (3290; HNp); יָצִ֥יץ (6692 a; HVhi3ms); וּפָרַ֖ח (c/6524 a; HC/Vqq3ms); יִשְׂרָאֵ֑ל (3478; HNp); וּמָלְא֥וּ (c/4390; HC/Vqq3cp); פְנֵי (6440; HNcbpc); תֵבֵ֖ל (8398; HNcfsa); תְּנוּבָֽה (8570; HNcfsa)."
     },
     {
       "id": "orig.ISA.27.7",
       "verseNumber": 7,
-      "text": "הַכְּמַכַּ֥ת מַכֵּ֖הוּ הִכָּ֑הוּ אִם כְּהֶ֥רֶג הֲרֻגָ֖יו הֹרָֽג Lematy: הַכְּמַכַּ֥ת (4347) ; מַכֵּ֖הוּ (5221) ; הִכָּ֑הוּ (5221) ; אִם (518 a) ; כְּהֶ֥רֶג (2027) ; הֲרֻגָ֖יו (2026) ; הֹרָֽג (2026)."
+      "text": "הַכְּמַכַּ֥ת מַכֵּ֖הוּ הִכָּ֑הוּ אִם־כְּהֶ֥רֶג הֲרֻגָ֖יו הֹרָֽג ׃ Lematy i morfologia: הַכְּמַכַּ֥ת (i/k/4347; HTi/R/Ncfsc); מַכֵּ֖הוּ (5221; HVhrmsc/Sp3ms); הִכָּ֑הוּ (5221; HVhp3ms/Sp3ms); אִם (518 a; HC); כְּהֶ֥רֶג (k/2027; HR/Ncmsc); הֲרֻגָ֖יו (2026; HVqsmpc/Sp3ms); הֹרָֽג (2026; HVPp3ms)."
     },
     {
       "id": "orig.ISA.27.8",
       "verseNumber": 8,
-      "text": "בְּסַּאסְּאָ֖ה בְּשַׁלְחָ֣הּ תְּרִיבֶ֑נָּה הָגָ֛ה בְּרוּח֥וֹ הַקָּשָׁ֖ה בְּי֥וֹם קָדִֽים Lematy: בְּסַּאסְּאָ֖ה (5432) ; בְּשַׁלְחָ֣הּ (7971) ; תְּרִיבֶ֑נָּה (7378) ; הָגָ֛ה (1898) ; בְּרוּח֥וֹ (7307) ; הַקָּשָׁ֖ה (7186) ; בְּי֥וֹם (3117) ; קָדִֽים (6921)."
+      "text": "בְּסַּאסְּאָ֖ה בְּשַׁלְחָ֣הּ תְּרִיבֶ֑נָּה הָגָ֛ה בְּרוּח֥וֹ הַקָּשָׁ֖ה בְּי֥וֹם קָדִֽים ׃ Lematy i morfologia: בְּסַּאסְּאָ֖ה (b/5432; HR/Vlc); בְּשַׁלְחָ֣הּ (b/7971; HR/Vpc/Sp3fs); תְּרִיבֶ֑נָּה (7378; HVqi2ms/Sp3fs); הָגָ֛ה (1898; HVqp3ms); בְּרוּח֥וֹ (b/7307; HR/Ncbsc/Sp3ms); הַקָּשָׁ֖ה (d/7186; HTd/Aafsa); בְּי֥וֹם (b/3117; HR/Ncmsc); קָדִֽים (6921; HNcmsa)."
     },
     {
       "id": "orig.ISA.27.9",
       "verseNumber": 9,
-      "text": "לָכֵ֗ן בְּזֹאת֙ יְכֻפַּ֣ר עֲוֺֽן יַעֲקֹ֔ב וְזֶ֕ה כָּל פְּרִ֖י הָסִ֣ר חַטָּאת֑וֹ בְּשׂוּמ֣וֹ כָּל אַבְנֵ֣י מִזְבֵּ֗חַ כְּאַבְנֵי גִר֙ מְנֻפָּצ֔וֹת לֹֽא יָקֻ֥מוּ אֲשֵׁרִ֖ים וְחַמָּנִֽים Lematy: לָכֵ֗ן (3651 c) ; בְּזֹאת֙ (2063) ; יְכֻפַּ֣ר (3722 a) ; עֲוֺֽן (5771) ; יַעֲקֹ֔ב (3290) ; וְזֶ֕ה (2088) ; כָּל (3605) ; פְּרִ֖י (6529) ; הָסִ֣ר (5493) ; חַטָּאת֑וֹ (2403 b) ; בְּשׂוּמ֣וֹ (7760 a) ; כָּל (3605) ; אַבְנֵ֣י (68) ; מִזְבֵּ֗חַ (4196) ; כְּאַבְנֵי (68) ; גִר֙ (1615) ; מְנֻפָּצ֔וֹת (5310 a) ; לֹֽא (3808) ; יָקֻ֥מוּ (6965 b) ; אֲשֵׁרִ֖ים (842) ; וְחַמָּנִֽים (2553)."
+      "text": "לָכֵ֗ן בְּזֹאת֙ יְכֻפַּ֣ר עֲוֺֽן־יַעֲקֹ֔ב וְזֶ֕ה כָּל־פְּרִ֖י הָסִ֣ר חַטָּאת֑וֹ בְּשׂוּמ֣וֹ ׀ כָּל־אַבְנֵ֣י מִזְבֵּ֗חַ כְּאַבְנֵי־גִר֙ מְנֻפָּצ֔וֹת לֹֽא־יָקֻ֥מוּ אֲשֵׁרִ֖ים וְחַמָּנִֽים ׃ Lematy i morfologia: לָכֵ֗ן (l/3651 c; HR/D); בְּזֹאת֙ (b/2063; HR/Pdxfs); יְכֻפַּ֣ר (3722 a; HVPi3ms); עֲוֺֽן (5771; HNcbsc); יַעֲקֹ֔ב (3290; HNp); וְזֶ֕ה (c/2088; HC/Pdxms); כָּל (3605; HNcmsc); פְּרִ֖י (6529; HNcmsc); הָסִ֣ר (5493; HVhc); חַטָּאת֑וֹ (2403 b; HNcfsc/Sp3ms); בְּשׂוּמ֣וֹ (b/7760 a; HR/Vqc/Sp3ms); כָּל (3605; HNcmsc); אַבְנֵ֣י (68; HNcfpc); מִזְבֵּ֗חַ (4196; HNcmsa); כְּאַבְנֵי (k/68; HR/Ncfpc); גִר֙ (1615; HNcmsa); מְנֻפָּצ֔וֹת (5310 a; HVPsfpa); לֹֽא (3808; HTn); יָקֻ֥מוּ (6965 b; HVqi3mp); אֲשֵׁרִ֖ים (842; HNp); וְחַמָּנִֽים (c/2553; HC/Ncmpa)."
     },
     {
       "id": "orig.ISA.27.10",
       "verseNumber": 10,
-      "text": "כִּ֣י עִ֤יר בְּצוּרָה֙ בָּדָ֔ד נָוֶ֕ה מְשֻׁלָּ֥ח וְנֶעֱזָ֖ב כַּמִּדְבָּ֑ר שָׁ֣ם יִרְעֶ֥ה עֵ֛גֶל וְשָׁ֥ם יִרְבָּ֖ץ וְכִלָּ֥ה סְעִפֶֽיהָ Lematy: כִּ֣י (3588 a) ; עִ֤יר (5892 b) ; בְּצוּרָה֙ (1219) ; בָּדָ֔ד (910) ; נָוֶ֕ה (5116 a) ; מְשֻׁלָּ֥ח (7971) ; וְנֶעֱזָ֖ב (5800 a) ; כַּמִּדְבָּ֑ר (4057 b) ; שָׁ֣ם (8033) ; יִרְעֶ֥ה (7462 b) ; עֵ֛גֶל (5695) ; וְשָׁ֥ם (8033) ; יִרְבָּ֖ץ (7257) ; וְכִלָּ֥ה (3615) ; סְעִפֶֽיהָ (5585)."
+      "text": "כִּ֣י עִ֤יר בְּצוּרָה֙ בָּדָ֔ד נָוֶ֕ה מְשֻׁלָּ֥ח וְנֶעֱזָ֖ב כַּמִּדְבָּ֑ר שָׁ֣ם יִרְעֶ֥ה עֵ֛גֶל וְשָׁ֥ם יִרְבָּ֖ץ וְכִלָּ֥ה סְעִפֶֽיהָ ׃ Lematy i morfologia: כִּ֣י (3588 a; HC); עִ֤יר (5892 b; HNcfsa); בְּצוּרָה֙ (1219; HAafsa); בָּדָ֔ד (910; HNcmsa); נָוֶ֕ה (5116 a; HNcbsa); מְשֻׁלָּ֥ח (7971; HVPsmsa); וְנֶעֱזָ֖ב (c/5800 a; HC/VNrmsa); כַּמִּדְבָּ֑ר (k/4057 b; HRd/Ncmsa); שָׁ֣ם (8033; HD); יִרְעֶ֥ה (7462 b; HVqi3ms); עֵ֛גֶל (5695; HNcmsa); וְשָׁ֥ם (c/8033; HC/D); יִרְבָּ֖ץ (7257; HVqi3ms); וְכִלָּ֥ה (c/3615; HC/Vpq3ms); סְעִפֶֽיהָ (5585; HNcmpc/Sp3fs)."
     },
     {
       "id": "orig.ISA.27.11",
       "verseNumber": 11,
-      "text": "בִּיבֹ֤שׁ קְצִירָהּ֙ תִּשָּׁבַ֔רְנָה נָשִׁ֕ים בָּא֖וֹת מְאִיר֣וֹת אוֹתָ֑הּ כִּ֣י לֹ֤א עַם בִּינוֹת֙ ה֔וּא עַל כֵּן֙ לֹֽא יְרַחֲמֶ֣נּוּ עֹשֵׂ֔הוּ וְיֹצְר֖וֹ לֹ֥א יְחֻנֶּֽנּוּ Lematy: בִּיבֹ֤שׁ (3001) ; קְצִירָהּ֙ (7105 b) ; תִּשָּׁבַ֔רְנָה (7665) ; נָשִׁ֕ים (802) ; בָּא֖וֹת (935) ; מְאִיר֣וֹת (215) ; אוֹתָ֑הּ (853) ; כִּ֣י (3588 a) ; לֹ֤א (3808) ; עַם (5971 a) ; בִּינוֹת֙ (998) ; ה֔וּא (1931) ; עַל (5921 a) ; כֵּן֙ (3651 c) ; לֹֽא (3808) ; יְרַחֲמֶ֣נּוּ (7355) ; עֹשֵׂ֔הוּ (6213 a) ; וְיֹצְר֖וֹ (3335) ; לֹ֥א (3808) ; יְחֻנֶּֽנּוּ (2603 a)."
+      "text": "בִּיבֹ֤שׁ קְצִירָהּ֙ תִּשָּׁבַ֔רְנָה נָשִׁ֕ים בָּא֖וֹת מְאִיר֣וֹת אוֹתָ֑הּ כִּ֣י לֹ֤א עַם־בִּינוֹת֙ ה֔וּא עַל־כֵּן֙ לֹֽא־יְרַחֲמֶ֣נּוּ עֹשֵׂ֔הוּ וְיֹצְר֖וֹ לֹ֥א יְחֻנֶּֽנּוּ ׃ ס Lematy i morfologia: בִּיבֹ֤שׁ (b/3001; HR/Vqc); קְצִירָהּ֙ (7105 b; HNcmsc/Sp3fs); תִּשָּׁבַ֔רְנָה (7665; HVNi3fp); נָשִׁ֕ים (802; HNcfpa); בָּא֖וֹת (935; HVqrfpa); מְאִיר֣וֹת (215; HVhrfpa); אוֹתָ֑הּ (853; HTo/Sp3fs); כִּ֣י (3588 a; HC); לֹ֤א (3808; HTn); עַם (5971 a; HNcmsc); בִּינוֹת֙ (998; HNcfpa); ה֔וּא (1931; HPp3ms); עַל (5921 a; HR); כֵּן֙ (3651 c; HTm); לֹֽא (3808; HTn); יְרַחֲמֶ֣נּוּ (7355; HVpi3ms/Sp3ms); עֹשֵׂ֔הוּ (6213 a; HVqrmsc/Sp3ms); וְיֹצְר֖וֹ (c/3335; HC/Vqrmsc/Sp3ms); לֹ֥א (3808; HTn); יְחֻנֶּֽנּוּ (2603 a; HVqi3ms/Sp3ms)."
     },
     {
       "id": "orig.ISA.27.12",
       "verseNumber": 12,
-      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יַחְבֹּ֧ט יְהוָ֛ה מִשִּׁבֹּ֥לֶת הַנָּהָ֖ר עַד נַ֣חַל מִצְרָ֑יִם וְאַתֶּ֧ם תְּלֻקְּט֛וּ לְאַחַ֥ד אֶחָ֖ד בְּנֵ֥י יִשְׂרָאֵֽל Lematy: וְהָיָה֙ (1961) ; בַּיּ֣וֹם (3117) ; הַה֔וּא (1931) ; יַחְבֹּ֧ט (2251) ; יְהוָ֛ה (3068) ; מִשִּׁבֹּ֥לֶת (7641 a) ; הַנָּהָ֖ר (5104) ; עַד (5704) ; נַ֣חַל (5158 a) ; מִצְרָ֑יִם (4714) ; וְאַתֶּ֧ם (859 d) ; תְּלֻקְּט֛וּ (3950) ; לְאַחַ֥ד (259) ; אֶחָ֖ד (259) ; בְּנֵ֥י (1121 a) ; יִשְׂרָאֵֽל (3478)."
+      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יַחְבֹּ֧ט יְהוָ֛ה מִשִּׁבֹּ֥לֶת הַנָּהָ֖ר עַד־נַ֣חַל מִצְרָ֑יִם וְאַתֶּ֧ם תְּלֻקְּט֛וּ לְאַחַ֥ד אֶחָ֖ד בְּנֵ֥י יִשְׂרָאֵֽל ׃ ס Lematy i morfologia: וְהָיָה֙ (c/1961; HC/Vqq3ms); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֔וּא (d/1931; HTd/Pp3ms); יַחְבֹּ֧ט (2251; HVqi3ms); יְהוָ֛ה (3068; HNp); מִשִּׁבֹּ֥לֶת (m/7641 a; HR/Ncfsc); הַנָּהָ֖ר (d/5104; HTd/Ncmsa); עַד (5704; HR); נַ֣חַל (5158 a; HNcmsc); מִצְרָ֑יִם (4714; HNp); וְאַתֶּ֧ם (c/859 d; HC/Pp2mp); תְּלֻקְּט֛וּ (3950; HVPi2mp); לְאַחַ֥ד (l/259; HR/Acmsa); אֶחָ֖ד (259; HAcmsa); בְּנֵ֥י (1121 a; HNcmpc); יִשְׂרָאֵֽל (3478; HNp)."
     },
     {
       "id": "orig.ISA.27.13",
       "verseNumber": 13,
-      "text": "וְהָיָ֣ה בַּיּ֣וֹם הַה֗וּא יִתָּקַע֮ בְּשׁוֹפָ֣ר גָּדוֹל֒ וּבָ֗אוּ הָאֹֽבְדִים֙ בְּאֶ֣רֶץ אַשּׁ֔וּר וְהַנִּדָּחִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם וְהִשְׁתַּחֲו֧וּ לַיהוָ֛ה בְּהַ֥ר הַקֹּ֖דֶשׁ בִּירוּשָׁלִָֽם Lematy: וְהָיָ֣ה (1961) ; בַּיּ֣וֹם (3117) ; הַה֗וּא (1931) ; יִתָּקַע֮ (8628) ; בְּשׁוֹפָ֣ר (7782) ; גָּדוֹל֒ (1419 a) ; וּבָ֗אוּ (935) ; הָאֹֽבְדִים֙ (6) ; בְּאֶ֣רֶץ (776) ; אַשּׁ֔וּר (804) ; וְהַנִּדָּחִ֖ים (5080) ; בְּאֶ֣רֶץ (776) ; מִצְרָ֑יִם (4714) ; וְהִשְׁתַּחֲו֧וּ (7812) ; לַיהוָ֛ה (3068) ; בְּהַ֥ר (2022) ; הַקֹּ֖דֶשׁ (6944) ; בִּירוּשָׁלִָֽם (3389)."
+      "text": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יִתָּקַע֮ בְּשׁוֹפָ֣ר גָּדוֹל֒ וּבָ֗אוּ הָאֹֽבְדִים֙ בְּאֶ֣רֶץ אַשּׁ֔וּר וְהַנִּדָּחִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם וְהִשְׁתַּחֲו֧וּ לַיהוָ֛ה בְּהַ֥ר הַקֹּ֖דֶשׁ בִּירוּשָׁלִָֽם ׃ Lematy i morfologia: וְהָיָ֣ה (c/1961; HC/Vqq3ms); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֗וּא (d/1931; HTd/Pp3ms); יִתָּקַע֮ (8628; HVNi3ms); בְּשׁוֹפָ֣ר (b/7782; HR/Ncmsa); גָּדוֹל֒ (1419 a; HAamsa); וּבָ֗אוּ (c/935; HC/Vqq3cp); הָאֹֽבְדִים֙ (d/6; HTd/Vqrmpa); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); אַשּׁ֔וּר (804; HNp); וְהַנִּדָּחִ֖ים (c/d/5080; HC/Td/VNsmpa); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); מִצְרָ֑יִם (4714; HNp); וְהִשְׁתַּחֲו֧וּ (c/7812; HC/Vvq3cp); לַיהוָ֛ה (l/3068; HR/Np); בְּהַ֥ר (b/2022; HR/Ncmsc); הַקֹּ֖דֶשׁ (d/6944; HTd/Ncmsa); בִּירוּשָׁלִָֽם (b/3389; HR/Np)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.27.1",
+      "id": "study.ISA.27",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: Lewiatan, winnica rozkoszna, pokój z Bogiem, zebranie rozproszonych wielkim rogiem. Sedno: PAN sam strzeże winnicy nocą i w dzień; zaproszenie do pokoju poprzedza sąd nad cierniami. Wierność relacyjna: zachowano podmiot, adresata, negacje, pytania i powtórzenia oryginału; nie dopisano treści doktrynalnej spoza tekstu. חֶסֶד: brak wystąpienia w tym rozdziale według lematów OSHB (Strong 2617). Karty decyzji כֶּרֶם חֶמֶד w wersecie drugim i בְּסַאסְּאָה w wersecie ósmym. A) brzmienie przyjęte w Przekładzie tego rozdziału (rekomenduję; czytelne i wierne obrazowi oryginału) czy B) brzmienie bardziej dosłowne, z objaśnieniem w Głębi (wierniejsze formie, mniej czytelne)? Status: YELLOW. מַשָּׂא tam, gdzie występuje w nagłówkach wyroków. A) „Wyrok” (rekomenduję w Księdze Izajasza) czy B) „Brzemię” (dosłowniej wobec obrazu ciężaru)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 13; wersety Przekładu: 13; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: PAN nawiedzający w owym dniu swoim srogim, wielkim i mocnym mieczem Lewiatana, węża uciekającego, i Lewiatana, węża skręconego, oraz zabijający potwora w morzu, winnica rozkoszna, której mają śpiewać, PAN strzegący winnicy i nawadniający ją co chwilę nocą i dniem, brak gniewu oraz ciernie i osty w walce, wystąpienie przeciw niej i spalenie jej razem, uchwycenie mocy obronnej PANA i zawarcie z Nim pokoju, Jakub zapuszczający korzenie w nadchodzących dniach, Izrael kwitnący i rozkwitający oraz napełniający powierzchnię świata plonem, pytanie o uderzenie tak jak uderzający i zabicie tak jak zabici, spór z umiarem przy wypędzaniu i usunięcie srogim tchnieniem w dniu wiatru wschodniego, przebłagana nieprawość Jakuba i owoc usunięcia jego grzechu, kamienie ołtarza jak pokruszone kamienie wapienne oraz aszery i słupy słoneczne niepowstające, miasto warowne opuszczone i siedziba porzucona jak pustynia, cielę pasące się i ogałacające gałęzie, uschłe gałęzie łamane i palone przez kobiety, lud bez zrozumienia, nad którym Ten, który go uczynił, nie zmiłuje się, a Ten, który go ukształtował, nie okaże łaski, PAN młócący w owym dniu od nurtu Rzeki do potoku Egiptu i synowie Izraela zbierani jeden po drugim, wielki róg, zagubieni w ziemi Asyrii i wygnańcy w ziemi Egiptu przychodzący pokłonić się PANU na świętej górze w Jerozolimie.\n- ביום ההוא יפקד יהוה בחרבו הקשה והגדולה והחזקה על לויתן נחש ברח ועל לויתן נחש עקלתון והרג את־התנין אשר בים ׃ ס (werset pierwszy) oddano „W owym dniu PAN swoim mieczem srogim, wielkim i mocnym nawiedzi Lewiatana, węża uciekającego, i Lewiatana, węża skręconego, i zabije potwora, który jest w morzu.” — karta decyzji.\n- ביום ההוא כרם חמד ענו־לה ׃ (werset drugi) oddano „W owym dniu: Winnica rozkoszna — śpiewajcie jej!” — karta decyzji.\n- אני יהוה נצרה לרגעים אשקנה פן יפקד עליה לילה ויום אצרנה ׃ (werset trzeci) oddano „Ja, PAN, strzegę jej, co chwilę ją nawadniam; aby jej nie uszkodzono, strzegę jej nocą i dniem.” — karta decyzji.\n- חמה אין לי מי־יתנני שמיר שית במלחמה אפשעה בה אציתנה יחד ׃ (werset czwarty) oddano „Gniewu nie mam. Kto da Mi ciernie i osty w walce? Wystąpiłbym przeciw niej, spaliłbym ją razem.” — karta decyzji.\n- או יחזק במעוזי יעשה שלום לי שלום יעשה־לי ׃ (werset piąty) oddano „Albo niech się uchwyci mojej mocy obronnej, niech zawrze ze Mną pokój; pokój niech zawrze ze Mną.” — karta decyzji.\n- הבאים ישרש יעקב יציץ ופרח ישראל ומלאו פני־תבל תנובה ׃ ס (werset szósty) oddano „W nadchodzących dniach Jakub zapuści korzenie, Izrael zakwitnie i rozkwitnie, i napełnią powierzchnię świata plonem.” — karta decyzji.\n- הכמכת מכהו הכהו אם־כהרג הרגיו הרג ׃ (werset siódmy) oddano „Czy uderzył go tak, jak uderzył tego, który go uderzał? Czy został zabity tak, jak zabici zostali jego zabici?” — karta decyzji.\n- בסאסאה בשלחה תריבנה הגה ברוחו הקשה ביום קדים ׃ (werset ósmy) oddano „Z umiarem, wypędzając ją, spierałeś się z nią; usunął ją swoim srogim tchnieniem w dniu wiatru wschodniego.” — karta decyzji.\n- לכן בזאת יכפר עון־יעקב וזה כל־פרי הסר חטאתו בשומו ׀ כל־אבני מזבח כאבני־גר מנפצות לא־יקמו אשרים וחמנים ׃ (werset dziewiąty) oddano „Dlatego przez to zostanie przebłagana nieprawość Jakuba, a to będzie cały owoc usunięcia jego grzechu: gdy uczyni wszystkie kamienie ołtarza jak pokruszone kamienie wapienne, nie powstaną aszery ani słupy słoneczne.” — karta decyzji.\n- כי עיר בצורה בדד נוה משלח ונעזב כמדבר שם ירעה עגל ושם ירבץ וכלה סעפיה ׃ (werset dziesiąty) oddano „Bo miasto warowne jest opuszczone, siedziba porzucona i opuszczona jak pustynia; tam pasie się cielę, tam się kładzie i ogałaca jej gałęzie.” — karta decyzji.\n- ביבש קצירה תשברנה נשים באות מאירות אותה כי לא עם־בינות הוא על־כן לא־ירחמנו עשהו ויצרו לא יחננו ׃ ס (werset jedenasty) oddano „Gdy jej gałęzie uschną, zostaną połamane; kobiety przychodzą i palą je. Bo to lud bez zrozumienia; dlatego Ten, który go uczynił, nie zmiłuje się nad nim, a Ten, który go ukształtował, nie okaże mu łaski.” — karta decyzji.\n- והיה ביום ההוא יחבט יהוה משבלת הנהר עד־נחל מצרים ואתם תלקטו לאחד אחד בני ישראל ׃ ס (werset dwunasty) oddano „I stanie się w owym dniu: PAN będzie młócił od nurtu Rzeki aż do potoku Egiptu, a wy zostaniecie zebrani jeden po drugim, synowie Izraela.” — karta decyzji.\n- והיה ׀ ביום ההוא יתקע בשופר גדול ובאו האבדים בארץ אשור והנדחים בארץ מצרים והשתחוו ליהוה בהר הקדש בירושלם ׃ (werset trzynasty) oddano „I stanie się w owym dniu: zadmie się w wielki róg, a przyjdą zagubieni w ziemi Asyrii i wygnańcy w ziemi Egiptu, i pokłonią się PANU na świętej górze w Jerozolimie.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Lewiatan, Jakub, Izrael, Egipt, Asyria i Jerozolima — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje cztery razy: w wersetach pierwszym, trzecim, dwunastym i trzynastym po jednym razie — wszędzie oddano je jako PAN. אֲדֹנָי (lemat Strong 136), הָאָדוֹן ani אֲדֹנִים nie występują. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje; אֲשֵׁרִים w wersecie dziewiątym pochodzi od lematu Strong 842, nie od אַשְׁרֵי. Zapisów ketiw/qere brak.\n- Zwrot „w owym dniu” wraca w wersetach pierwszym, drugim, dwunastym i trzynastym w tej samej formie, jak w oryginale. Podwojenie „pokój… pokój” z wersetu piątego zachowano dosłownie.\n- Notatki redakcyjne pliku XML w wersetach pierwszym, drugim i ósmym nie są zapisami ketiw/qere i nie zmieniają tekstu; Przekład idzie za tekstem WLC/OSHB bez podstawiania innego odczytania.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — W owym dniu PAN swoim mieczem sr… (werset pierwszym)\nPropozycja: „W owym dniu PAN swoim mieczem srogim, wielkim i mocnym nawiedzi Lewiatana, węża uciekającego, i Lewiatana, węża skręconego, i zabije potwora, który jest w morzu.” (rekomenduję). Alternatywa: „W owym dniu PAN mieczem swoim twardym, wielkim i silnym ukarze Lewiatana, węża płochliwego, i Lewiatana, węża zwiniętego, i zabije smoka, który jest w morzu.”. Uzasadnienie: ביום ההוא יפקד יהוה בחרבו הקשה והגדולה והחזקה על לויתן נחש ברח ועל לויתן נחש עקלתון והרג את־התנין אשר בים ׃ ס. Status: YELLOW.\n\n### YELLOW 2 — W owym dniu: Winnica rozkoszna —… (werset drugim)\nPropozycja: „W owym dniu: Winnica rozkoszna — śpiewajcie jej!” (rekomenduję). Alternatywa: „W owym dniu: Winnica urodzajna, śpiewajcie o niej!”. Uzasadnienie: ביום ההוא כרם חמד ענו־לה ׃. Status: YELLOW.\n\n### YELLOW 3 — Ja, PAN, strzegę jej, co chwilę… (werset trzecim)\nPropozycja: „Ja, PAN, strzegę jej, co chwilę ją nawadniam; aby jej nie uszkodzono, strzegę jej nocą i dniem.” (rekomenduję). Alternatywa: „Ja, PAN, strzegę jej i co chwilę ją podlewam; aby jej nie szkodzono, strzegę jej nocą i dniem.”. Uzasadnienie: אני יהוה נצרה לרגעים אשקנה פן יפקד עליה לילה ויום אצרנה ׃. Status: YELLOW.\n\n### YELLOW 4 — Gniewu nie mam. Kto da Mi cierni… (werset czwartym)\nPropozycja: „Gniewu nie mam. Kto da Mi ciernie i osty w walce? Wystąpiłbym przeciw niej, spaliłbym ją razem.” (rekomenduję). Alternatywa: „Nie mam gniewu. Kto Mi da ciernie i osty do walki? Ruszyłbym na nią i spaliłbym ją doszczętnie.”. Uzasadnienie: חמה אין לי מי־יתנני שמיר שית במלחמה אפשעה בה אציתנה יחד ׃. Status: YELLOW.\n\n### YELLOW 5 — Albo niech się uchwyci mojej moc… (werset piątym)\nPropozycja: „Albo niech się uchwyci mojej mocy obronnej, niech zawrze ze Mną pokój; pokój niech zawrze ze Mną.” (rekomenduję). Alternatywa: „Albo niech się trzyma mojej twierdzy, niech uczyni pokój ze Mną; pokój uczyni ze Mną.”. Uzasadnienie: או יחזק במעוזי יעשה שלום לי שלום יעשה־לי ׃. Status: YELLOW.\n\n### YELLOW 6 — W nadchodzących dniach Jakub zap… (werset szóstym)\nPropozycja: „W nadchodzących dniach Jakub zapuści korzenie, Izrael zakwitnie i rozkwitnie, i napełnią powierzchnię świata plonem.” (rekomenduję). Alternatywa: „W przyszłości zapuści korzenie Jakub, zakwitnie i rozkwitnie Izrael, i napełnią oblicze świata owocem.”. Uzasadnienie: הבאים ישרש יעקב יציץ ופרח ישראל ומלאו פני־תבל תנובה ׃ ס. Status: YELLOW.\n\n### YELLOW 7 — Czy uderzył go tak, jak uderzył… (werset siódmym)\nPropozycja: „Czy uderzył go tak, jak uderzył tego, który go uderzał? Czy został zabity tak, jak zabici zostali jego zabici?” (rekomenduję). Alternatywa: „Czy jak ciosem tego, który go bił, uderzył go? Czy jak zabiciem zabitych jego został zabity?”. Uzasadnienie: הכמכת מכהו הכהו אם־כהרג הרגיו הרג ׃. Status: YELLOW.\n\n### YELLOW 8 — Z umiarem, wypędzając ją, spiera… (werset ósmym)\nPropozycja: „Z umiarem, wypędzając ją, spierałeś się z nią; usunął ją swoim srogim tchnieniem w dniu wiatru wschodniego.” (rekomenduję). Alternatywa: „Wypędzając ją, prowadziłeś z nią spór; wymiótł ją srogim tchnieniem swoim w dzień wiatru wschodniego.”. Uzasadnienie: בסאסאה בשלחה תריבנה הגה ברוחו הקשה ביום קדים ׃. Status: YELLOW.\n\n### YELLOW 9 — Dlatego przez to zostanie przebł… (werset dziewiątym)\nPropozycja: „Dlatego przez to zostanie przebłagana nieprawość Jakuba, a to będzie cały owoc usunięcia jego grzechu: gdy uczyni wszystkie kamienie ołtarza jak pokruszone kamienie wapienne, nie powstaną aszery ani słupy słoneczne.” (rekomenduję). Alternatywa: „Przeto tym przebłagana będzie wina Jakuba, a to cały owoc zgładzenia grzechu jego: gdy uczyni wszystkie kamienie ołtarza jak kamienie wapienne pokruszone, nie powstaną Aszery ani ołtarzyki słoneczne.”. Uzasadnienie: לכן בזאת יכפר עון־יעקב וזה כל־פרי הסר חטאתו בשומו ׀ כל־אבני מזבח כאבני־גר מנפצות לא־יקמו אשרים וחמנים ׃. Status: YELLOW.\n\n### YELLOW 10 — Bo miasto warowne jest opuszczon… (werset dziesiątym)\nPropozycja: „Bo miasto warowne jest opuszczone, siedziba porzucona i opuszczona jak pustynia; tam pasie się cielę, tam się kładzie i ogałaca jej gałęzie.” (rekomenduję). Alternatywa: „Bo miasto obronne jest samotne, osada opuszczona i porzucona jak pustkowie; tam pasie się cielę i tam leży, i objada jej gałązki.”. Uzasadnienie: כי עיר בצורה בדד נוה משלח ונעזב כמדבר שם ירעה עגל ושם ירבץ וכלה סעפיה ׃. Status: YELLOW.\n\n### YELLOW 11 — Gdy jej gałęzie uschną, zostaną… (werset jedenastym)\nPropozycja: „Gdy jej gałęzie uschną, zostaną połamane; kobiety przychodzą i palą je. Bo to lud bez zrozumienia; dlatego Ten, który go uczynił, nie zmiłuje się nad nim, a Ten, który go ukształtował, nie okaże mu łaski.” (rekomenduję). Alternatywa: „Gdy uschną gałęzie jej, będą łamane; kobiety przyjdą i spalą je. Bo lud to bezrozummy; przeto Stwórca jego nie zmiłuje się nad nim, a Ukształtowatel jego łaski mu nie okaże.”. Uzasadnienie: ביבש קצירה תשברנה נשים באות מאירות אותה כי לא עם־בינות הוא על־כן לא־ירחמנו עשהו ויצרו לא יחננו ׃ ס. Status: YELLOW.\n\n### YELLOW 12 — I stanie się w owym dniu: PAN bę… (werset dwunastym)\nPropozycja: „I stanie się w owym dniu: PAN będzie młócił od nurtu Rzeki aż do potoku Egiptu, a wy zostaniecie zebrani jeden po drugim, synowie Izraela.” (rekomenduję). Alternatywa: „I będzie w owym dniu: PAN wymłóci od kłosa Rzeki aż do strumienia Egiptu, a wy zbierani będziecie po jednemu, synowie Izraela.”. Uzasadnienie: והיה ביום ההוא יחבט יהוה משבלת הנהר עד־נחל מצרים ואתם תלקטו לאחד אחד בני ישראל ׃ ס. Status: YELLOW.\n\n### YELLOW 13 — I stanie się w owym dniu: zadmie… (werset trzynastym)\nPropozycja: „I stanie się w owym dniu: zadmie się w wielki róg, a przyjdą zagubieni w ziemi Asyrii i wygnańcy w ziemi Egiptu, i pokłonią się PANU na świętej górze w Jerozolimie.” (rekomenduję). Alternatywa: „I będzie w owym dniu: zadmą w wielki szofar, i przyjdą ginący w ziemi asyryjskiej i wygnani w ziemi egipskiej, i oddadzą pokłon PANU na górze świętej w Jerozolimie.”. Uzasadnienie: והיה ׀ ביום ההוא יתקע בשופר גדול ובאו האבדים בארץ אשור והנדחים בארץ מצרים והשתחוו ליהוה בהר הקדש בירושלם ׃. Status: YELLOW.\n\n### YELLOW 14 — לִוְיָתָן נָחָשׁ בָּרִחַ oraz הַתַּנִּין (werset pierwszy)\nPropozycja: „„Lewiatana, węża uciekającego… i zabije potwora, który jest w morzu”” (rekomenduję). Alternatywa: „„Lewiatana, węża płochliwego… i zabije smoka, który jest w morzu””. Uzasadnienie: בָּרִחַ (lemat Strong 1281) to „uciekający, płochliwy”; עֲקַלָּתוֹן (lemat Strong 6129) „skręcony, zwinięty”. הַתַּנִּין (lemat Strong 8577 b) oddano „potwora”, alternatywnie „smoka”, bez dopisywania doktryny. יִפְקֹד oddano „nawiedzi”, alternatywnie „ukarze”. Status: YELLOW.\n\n### YELLOW 15 — כֶּרֶם חֶמֶד עַנּוּ־לָהּ (werset drugi)\nPropozycja: „„Winnica rozkoszna — śpiewajcie jej!”” (rekomenduję). Alternatywa: „„Winnica urodzajna, śpiewajcie o niej!””. Uzasadnienie: חֶמֶד (lemat Strong 2531) to „rozkosz, uroda, urodzajność”; עַנּוּ־לָהּ (lemat Strong 6030 c) „śpiewajcie jej / o niej”. Propozycja trzyma zwrot do winnicy, alternatywa śpiew o niej. Notatka redakcyjna XML przy tym wersecie nie jest zapisem ketiw/qere. Status: YELLOW.\n\n### YELLOW 16 — פֶּן־יִפְקֹד עָלֶיהָ (werset trzeci)\nPropozycja: „„aby jej nie uszkodzono, strzegę jej nocą i dniem”” (rekomenduję). Alternatywa: „„aby jej nie szkodzono, strzegę jej nocą i dniem””. Uzasadnienie: יִפְקֹד (lemat Strong 6485 a) bez podmiotu oddano bezosobowo „nie uszkodzono”, bez dopisywania, kto miałby szkodzić. לִרְגָעִים אַשְׁקֶנָּה to „co chwilę ją nawadniam”; נֹצְרָהּ i אֶצֳּרֶנָּה oddano tym samym „strzegę jej”. Status: YELLOW.\n\n### YELLOW 17 — חֵמָה אֵין לִי oraz שָׁמִיר שַׁיִת (werset czwarty)\nPropozycja: „„Gniewu nie mam. Kto da Mi ciernie i osty w walce?”” (rekomenduję). Alternatywa: „„Nie mam gniewu. Kto Mi da ciernie i osty do walki?””. Uzasadnienie: חֵמָה (lemat Strong 2534) to „gniew, zapalczywość”; zdanie stoi bez dopełnienia i propozycja go nie dopowiada. שָׁמִיר שַׁיִת (lematy Strong 8068 i 7898) to para „ciernie i osty”, zachowana dosłownie; אֶפְשְׂעָה בָהּ אֲצִיתֶנָּה יָּחַד oddano „Wystąpiłbym przeciw niej, spaliłbym ją razem”. Status: YELLOW.\n\n### YELLOW 18 — יַחֲזֵק בְּמָעוּזִּי oraz שָׁלוֹם (werset piąty)\nPropozycja: „„niech się uchwyci mojej mocy obronnej, niech zawrze ze Mną pokój; pokój niech zawrze ze Mną”” (rekomenduję). Alternatywa: „„niech się trzyma mojej twierdzy, niech uczyni pokój ze Mną; pokój uczyni ze Mną””. Uzasadnienie: מָעוּזִּי (lemat Strong 4581) to „moja moc obronna, twierdza”; propozycja wybiera „moc obronną”, alternatywa „twierdzę”. Podwojenie שָׁלוֹם zachowano w obu członach wersetu, bez wygładzania. Podmiot czasowników nie jest nazwany i propozycja go nie dopowiada. Status: YELLOW.\n\n### YELLOW 19 — הַבָּאִים יַשְׁרֵשׁ יַעֲקֹב (werset szósty)\nPropozycja: „„W nadchodzących dniach Jakub zapuści korzenie”” (rekomenduję). Alternatywa: „„W przyszłości zapuści korzenie Jakub””. Uzasadnienie: הַבָּאִים (lemat Strong 935) dosłownie „przychodzący”; propozycja dopowiada „dniach” w nawiasie sensu zdania, alternatywa oddaje całość jako „w przyszłości”. תְּנוּבָה oddano „plonem”, alternatywnie „owocem”. Status: YELLOW.\n\n### YELLOW 20 — הַכְּמַכַּת מַכֵּהוּ oraz כְּהֶרֶג הֲרֻגָיו (werset siódmy)\nPropozycja: „„Czy uderzył go tak, jak uderzył tego, który go uderzał? Czy został zabity tak, jak zabici zostali jego zabici?”” (rekomenduję). Alternatywa: „„Czy jak ciosem tego, który go bił, uderzył go? Czy jak zabiciem zabitych jego został zabity?””. Uzasadnienie: Werset jest pytaniem bez nazwania podmiotu i dopełnienia; propozycja ich nie dopowiada. מַכַּת (lemat Strong 4347) to „cios”, הֶרֶג (lemat Strong 2027) „zabicie, rzeź”; propozycja oddaje porównanie czasownikami, alternatywa rzeczownikami bliżej formy hebrajskiej. Status: YELLOW.\n\n### YELLOW 21 — בְּסַאסְאָה בְּשַׁלְחָהּ תְּרִיבֶנָּה (werset ósmy)\nPropozycja: „„Z umiarem, wypędzając ją, spierałeś się z nią; usunął ją swoim srogim tchnieniem”” (rekomenduję). Alternatywa: „„Wypędzając ją, prowadziłeś z nią spór; wymiótł ją srogim tchnieniem swoim””. Uzasadnienie: בְּסַאסְאָה (lemat Strong 5432) to forma rzadka, rozumiana jako „z umiarem, według miary” albo związana z wypędzaniem; propozycja trzyma „z umiarem” obok בְּשַׁלְחָהּ („wypędzając ją”), alternatywa sam spór przy wypędzaniu. הָגָה (lemat Strong 1898) oddano „usunął”, alternatywnie „wymiótł”. Notatka redakcyjna XML o interpunkcji nie jest zapisem ketiw/qere. Status: YELLOW.\n\n### YELLOW 22 — יְכֻפַּר עֲוֺן־יַעֲקֹב oraz אֲשֵׁרִים וְחַמָּנִים (werset dziewiąty)\nPropozycja: „„zostanie przebłagana nieprawość Jakuba… nie powstaną aszery ani słupy słoneczne”” (rekomenduję). Alternatywa: „„przebłagana będzie wina Jakuba… nie powstaną Aszery ani ołtarzyki słoneczne””. Uzasadnienie: יְכֻפַּר (lemat Strong 3722 a) to „zostanie przebłagana, odpokutowana”; propozycja trzyma „przebłagana” bez dopisywania doktryny. אֲשֵׁרִים (lemat Strong 842) oddano małą literą „aszery” jako przedmioty kultu, alternatywnie nazwą własną; חַמָּנִים (lemat Strong 2553) to „słupy słoneczne”, alternatywnie „ołtarzyki słoneczne”. כְּאַבְנֵי־גִר מְנֻפָּצוֹת to „jak pokruszone kamienie wapienne”. Status: YELLOW.\n\n### YELLOW 23 — מִשִּׁבֹּלֶת הַנָּהָר oraz שׁוֹפָר גָּדוֹל (wersety dwunasty i trzynasty)\nPropozycja: „„od nurtu Rzeki aż do potoku Egiptu… zadmie się w wielki róg”” (rekomenduję). Alternatywa: „„od kłosa Rzeki aż do strumienia Egiptu… zadmą w wielki szofar””. Uzasadnienie: שִׁבֹּלֶת (lemat Strong 7641 a) to „kłos” i „nurt”; propozycja czyta „nurtu Rzeki” i nie dopowiada nazwy rzeki, alternatywa trzyma „kłosa”. שׁוֹפָר (lemat Strong 7782) oddano „róg”, alternatywnie zachowuje „szofar”. הָאֹבְדִים oddano „zagubieni”, וְהַנִּדָּחִים „wygnańcy”, bez dopisywania. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere w tym rozdziale brak."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.27.1",
+      "id": "refl.ISA.27",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. PAN sam strzeże winnicy nocą i w dzień; zaproszenie do pokoju poprzedza sąd nad cierniami. Pytania: Co w tym rozdziale Bóg mówi do mojego serca? Gdzie szukam schronienia zamiast ufać PANU? Jaki jeden krok posłuszeństwa mogę uczynić dziś? Gest na dziś: zatrzymaj się w ciszy, przeczytaj rozdział jeszcze raz i powierz PANU jedną sprawę, którą próbowałeś rozwiązać własną siłą. Modlitwa: PANIE, naucz mnie ufać Tobie i słuchać Twojego słowa. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się mieczem PANA przeciw Lewiatanowi i potworowi w morzu, a zaraz potem winnicą rozkoszną, którą PAN strzeże nocą i dniem i co chwilę nawadnia. „Gniewu nie mam” stoi obok cierni i ostów oraz zaproszenia do pokoju. Potem Jakub zapuszcza korzenie, nieprawość Jakuba zostaje przebłagana, miasto warowne stoi opuszczone, a na końcu wielki róg zbiera zagubionych i wygnańców na świętą górę w Jerozolimie.\n\nPytania: Czy uchwycę się mocy obronnej PANA i zawrę z Nim pokój? Czy pozwolę, by kamienie ołtarza zostały pokruszone? Czy usłyszę wielki róg?\n\nGest na dziś: Nazwij dziś jedną „aszerę”, którą trzeba usunąć, i jeden krok pokoju z PANEM.\n\nModlitwa: PANIE, strzeż mnie jak winnicy, nawadniaj co chwilę i naucz mnie pokoju z Tobą. Dziękuję, że zbierasz zagubionych i wygnańców. Amen.\n\n---"
     }
   ],
   "variants": [],

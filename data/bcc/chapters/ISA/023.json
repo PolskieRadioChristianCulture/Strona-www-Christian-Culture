@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 23",
   "expectedVerseCount": 18,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.54.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,26 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA20-ISA29"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/23/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/23/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Tyr zapomniany i poświęcony",
+      "title": "Wyrocznia o Tyrze: zawodzenie okrętów Tarszisz",
       "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Postanowienie PANA Zastępów przeciw pysze Tyru",
+      "startVerse": 8,
+      "endVerse": 14
+    },
+    {
+      "title": "Siedemdziesiąt lat zapomnienia i pieśń o nierządnicy",
+      "startVerse": 15,
       "endVerse": 18
     }
   ],
@@ -34,7 +44,7 @@
     {
       "id": "ISA.23.1",
       "number": 1,
-      "text": "Wyrok o Tyrze: Biadajcie, okręty Tarszisz, bo zniszczono go tak, że nie ma domu ani wejścia; z ziemi Kittim im to objawiono.",
+      "text": "Wyrocznia o Tyrze. Zawodźcie, okręty Tarszisz, bo zniszczono go tak, że nie ma domu ani wejścia; z ziemi Kittim zostało im objawione.",
       "sourceRefs": [
         "orig.ISA.23.1"
       ]
@@ -42,7 +52,7 @@
     {
       "id": "ISA.23.2",
       "number": 2,
-      "text": "Milczcie, mieszkańcy wybrzeża, kupcy Sydonu, którzy przeprawiali się przez morze i cię napełniali.",
+      "text": "Umilknijcie, mieszkańcy wybrzeża; kupcy Sydonu, żeglujący po morzu, napełniali cię.",
       "sourceRefs": [
         "orig.ISA.23.2"
       ]
@@ -50,7 +60,7 @@
     {
       "id": "ISA.23.3",
       "number": 3,
-      "text": "Na wielkich wodach ziarno Szichoru, żniwo Nilu, było jego dochodem; stał się targowiskiem narodów.",
+      "text": "I na wielkich wodach ziarno Szichoru, żniwo Nilu, było jego dochodem; i stał się targowiskiem narodów.",
       "sourceRefs": [
         "orig.ISA.23.3"
       ]
@@ -58,7 +68,7 @@
     {
       "id": "ISA.23.4",
       "number": 4,
-      "text": "Zawstydź się, Sydonie, bo morze, twierdza morska, mówi: Nie cierpiałam bólów, nie rodziłam, nie wychowałam młodzieńców ani nie wykarmiłam dziewic.",
+      "text": "Zawstydź się, Sydonie, bo powiedziało morze, twierdza morska: Nie cierpiałam bólów porodowych ani nie urodziłam, nie wychowałam młodzieńców ani nie wychowałam dziewcząt.",
       "sourceRefs": [
         "orig.ISA.23.4"
       ]
@@ -66,7 +76,7 @@
     {
       "id": "ISA.23.5",
       "number": 5,
-      "text": "Gdy wieść dojdzie do Egiptu, zadrżą na wieść o Tyrze.",
+      "text": "Gdy wieść dotrze do Egiptu, zadrżą na wieść o Tyrze.",
       "sourceRefs": [
         "orig.ISA.23.5"
       ]
@@ -74,7 +84,7 @@
     {
       "id": "ISA.23.6",
       "number": 6,
-      "text": "Przeprawcie się do Tarszisz, biadajcie, mieszkańcy wybrzeża!",
+      "text": "Przejdźcie do Tarszisz, zawodźcie, mieszkańcy wybrzeża!",
       "sourceRefs": [
         "orig.ISA.23.6"
       ]
@@ -82,7 +92,7 @@
     {
       "id": "ISA.23.7",
       "number": 7,
-      "text": "Czy to wasze wesołe miasto, którego początek jest z dawnych dni, którego nogi niosły je daleko, aby tam zamieszkać?",
+      "text": "Czy to wasze rozradowane miasto, którego początek sięga dawnych dni, którego nogi niosły je daleko, aby tam zamieszkać?",
       "sourceRefs": [
         "orig.ISA.23.7"
       ]
@@ -90,7 +100,7 @@
     {
       "id": "ISA.23.8",
       "number": 8,
-      "text": "Kto postanowił to przeciw Tyrowi, który rozdawał korony, którego kupcy byli książętami, a handlarze — dostojnikami ziemi?",
+      "text": "Kto postanowił to przeciw Tyrowi, rozdającemu korony, którego kupcy byli książętami, a handlarze dostojnikami ziemi?",
       "sourceRefs": [
         "orig.ISA.23.8"
       ]
@@ -98,7 +108,7 @@
     {
       "id": "ISA.23.9",
       "number": 9,
-      "text": "PAN Zastępów to postanowił, aby zhańbić pychę wszelkiej ozdoby i poniżyć wszystkich dostojników ziemi.",
+      "text": "PAN Zastępów postanowił to, aby zhańbić pychę wszelkiej świetności i poniżyć wszystkich dostojników ziemi.",
       "sourceRefs": [
         "orig.ISA.23.9"
       ]
@@ -106,7 +116,7 @@
     {
       "id": "ISA.23.10",
       "number": 10,
-      "text": "Przejdź przez swoją ziemię jak Nil, córko Tarszisz; nie ma już pasa.",
+      "text": "Przejdź przez swoją ziemię jak Nil, córko Tarszisz; nie ma już ograniczenia.",
       "sourceRefs": [
         "orig.ISA.23.10"
       ]
@@ -114,7 +124,7 @@
     {
       "id": "ISA.23.11",
       "number": 11,
-      "text": "Wyciągnął rękę nad morzem, wstrząsnął królestwami; PAN rozkazał o Kanaanie, aby zniszczyć jego twierdze.",
+      "text": "Wyciągnął rękę nad morze, wstrząsnął królestwami; PAN rozkazał przeciw Kanaanowi, aby zniszczyć jego twierdze.",
       "sourceRefs": [
         "orig.ISA.23.11"
       ]
@@ -122,7 +132,7 @@
     {
       "id": "ISA.23.12",
       "number": 12,
-      "text": "I powiedział: Nie będziesz już się radować, uciśnięta dziewico, córko Sydonu. Wstań, przepraw się do Kittim; i tam nie zaznasz spoczynku.",
+      "text": "I powiedział: Nie będziesz już się radować, uciskana dziewico, córko Sydonu. Wstań, przejdź do Kittim; także tam nie będziesz miała odpoczynku.",
       "sourceRefs": [
         "orig.ISA.23.12"
       ]
@@ -130,7 +140,7 @@
     {
       "id": "ISA.23.13",
       "number": 13,
-      "text": "Oto ziemia Chaldejczyków — lud, którego nie było; Asyryjczycy założyli ją dla mieszkańców pustyni. Wznoszą wieże oblężnicze, burzą jej pałace, czynią ją ruiną.",
+      "text": "Oto ziemia Chaldejczyków; ten lud nie istniał. Asyria przeznaczyła ją dla mieszkańców pustyni. Wznieśli swoje wieże oblężnicze, zburzyli jej pałace, uczynili ją ruiną.",
       "sourceRefs": [
         "orig.ISA.23.13"
       ]
@@ -138,7 +148,7 @@
     {
       "id": "ISA.23.14",
       "number": 14,
-      "text": "Biadajcie, okręty Tarszisz, bo zniszczono waszą twierdzę.",
+      "text": "Zawodźcie, okręty Tarszisz, bo zniszczono waszą twierdzę.",
       "sourceRefs": [
         "orig.ISA.23.14"
       ]
@@ -146,7 +156,7 @@
     {
       "id": "ISA.23.15",
       "number": 15,
-      "text": "W tym dniu Tyr zostanie zapomniany na siedemdziesiąt lat, jak dni jednego króla. Po siedemdziesięciu latach stanie się Tyrowi jak w pieśni o nierządnicy:",
+      "text": "I stanie się w owym dniu: Tyr zostanie zapomniany na siedemdziesiąt lat, jak dni jednego króla. Po upływie siedemdziesięciu lat stanie się Tyrowi jak w pieśni o nierządnicy:",
       "sourceRefs": [
         "orig.ISA.23.15"
       ]
@@ -162,7 +172,7 @@
     {
       "id": "ISA.23.17",
       "number": 17,
-      "text": "Po siedemdziesięciu latach PAN nawiedzi Tyr i powróci on do swego zarobku, i będzie uprawiał nierząd ze wszystkimi królestwami ziemi na obliczu ziemi.",
+      "text": "I stanie się po upływie siedemdziesięciu lat: PAN nawiedzi Tyr; i wróci do swojej zapłaty nierządnicy, i będzie uprawiać nierząd ze wszystkimi królestwami ziemi na obliczu ziemi.",
       "sourceRefs": [
         "orig.ISA.23.17"
       ]
@@ -170,7 +180,7 @@
     {
       "id": "ISA.23.18",
       "number": 18,
-      "text": "Lecz jego zysk i zarobek będą poświęcone PANU; nie będą gromadzone ani przechowywane, bo jego zysk będzie dla mieszkających przed PANEM, aby jedli do syta i mieli trwałą odzież.",
+      "text": "I jej handel i jej zapłata będą święte dla PANA; nie będą gromadzone ani przechowywane, bo jej handel będzie dla mieszkających przed PANEM, aby jedli do sytości i mieli trwałe okrycie.",
       "sourceRefs": [
         "orig.ISA.23.18"
       ]
@@ -180,106 +190,106 @@
     {
       "id": "orig.ISA.23.1",
       "verseNumber": 1,
-      "text": "מַשָּׂ֖א צֹ֑ר הֵילִ֣ילוּ אֳנִיּ֣וֹת תַּרְשִׁ֗ישׁ כִּֽי שֻׁדַּ֤ד מִבַּ֨יִת֙ מִבּ֔וֹא מֵאֶ֥רֶץ כִּתִּ֖ים נִגְלָה לָֽמוֹ Lematy: מַשָּׂ֖א (4853 b) ; צֹ֑ר (6865) ; הֵילִ֣ילוּ (3213) ; אֳנִיּ֣וֹת (591) ; תַּרְשִׁ֗ישׁ (8659) ; כִּֽי (3588 a) ; שֻׁדַּ֤ד (7703) ; מִבַּ֨יִת֙ (1004 b) ; מִבּ֔וֹא (935) ; מֵאֶ֥רֶץ (776) ; כִּתִּ֖ים (3794) ; נִגְלָה (1540) ; לָֽמוֹ (l)."
+      "text": "מַשָּׂ֖א צֹ֑ר הֵילִ֣ילוּ ׀ אֳנִיּ֣וֹת תַּרְשִׁ֗ישׁ כִּֽי־שֻׁדַּ֤ד מִבַּ֨יִת֙ מִבּ֔וֹא מֵאֶ֥רֶץ כִּתִּ֖ים נִגְלָה־לָֽמוֹ ׃ Lematy: מַשָּׂ֖א (4853 b); צֹ֑ר (6865); הֵילִ֣ילוּ (3213); אֳנִיּ֣וֹת (591); תַּרְשִׁ֗ישׁ (8659); כִּֽי (3588 a); שֻׁדַּ֤ד (7703); מִבַּ֨יִת֙ (m/1004 b); מִבּ֔וֹא (m/935); מֵאֶ֥רֶץ (m/776); כִּתִּ֖ים (3794); נִגְלָה (1540); לָֽמוֹ (l). Morfologia: מַשָּׂ֖א (HNcmsc); צֹ֑ר (HNp); הֵילִ֣ילוּ (HVhv2mp); אֳנִיּ֣וֹת (HNcfpc); תַּרְשִׁ֗ישׁ (HNp); כִּֽי (HC); שֻׁדַּ֤ד (HVPp3ms); מִבַּ֨יִת֙ (HR/Ncmsa); מִבּ֔וֹא (HR/Vqc); מֵאֶ֥רֶץ (HR/Ncbsc); כִּתִּ֖ים (HNp); נִגְלָה (HVNp3ms); לָֽמוֹ (HR/Sp3mp)."
     },
     {
       "id": "orig.ISA.23.2",
       "verseNumber": 2,
-      "text": "דֹּ֖מּוּ יֹ֣שְׁבֵי אִ֑י סֹחֵ֥ר צִיד֛וֹן עֹבֵ֥ר יָ֖ם מִלְאֽוּךְ Lematy: דֹּ֖מּוּ (1826 b) ; יֹ֣שְׁבֵי (3427) ; אִ֑י (339) ; סֹחֵ֥ר (5503) ; צִיד֛וֹן (6721) ; עֹבֵ֥ר (5674 a) ; יָ֖ם (3220) ; מִלְאֽוּךְ (4390)."
+      "text": "דֹּ֖מּוּ יֹ֣שְׁבֵי אִ֑י סֹחֵ֥ר צִיד֛וֹן עֹבֵ֥ר יָ֖ם מִלְאֽוּךְ ׃ Lematy: דֹּ֖מּוּ (1826 b); יֹ֣שְׁבֵי (3427); אִ֑י (339); סֹחֵ֥ר (5503); צִיד֛וֹן (6721); עֹבֵ֥ר (5674 a); יָ֖ם (3220); מִלְאֽוּךְ (4390). Morfologia: דֹּ֖מּוּ (HVqv2mp); יֹ֣שְׁבֵי (HVqrmpc); אִ֑י (HTj); סֹחֵ֥ר (HVqrmsc); צִיד֛וֹן (HNp); עֹבֵ֥ר (HVqrmsa); יָ֖ם (HNcmsa); מִלְאֽוּךְ (HVpp3cp/Sp2fs)."
     },
     {
       "id": "orig.ISA.23.3",
       "verseNumber": 3,
-      "text": "וּבְמַ֤יִם רַבִּים֙ זֶ֣רַע שִׁחֹ֔ר קְצִ֥יר יְא֖וֹר תְּבֽוּאָתָ֑הּ וַתְּהִ֖י סְחַ֥ר גּוֹיִֽם Lematy: וּבְמַ֤יִם (4325) ; רַבִּים֙ (7227 a) ; זֶ֣רַע (2233) ; שִׁחֹ֔ר (7883) ; קְצִ֥יר (7105 a) ; יְא֖וֹר (2975) ; תְּבֽוּאָתָ֑הּ (8393) ; וַתְּהִ֖י (1961) ; סְחַ֥ר (5505) ; גּוֹיִֽם (1471 a)."
+      "text": "וּבְמַ֤יִם רַבִּים֙ זֶ֣רַע שִׁחֹ֔ר קְצִ֥יר יְא֖וֹר תְּבֽוּאָתָ֑הּ וַתְּהִ֖י סְחַ֥ר גּוֹיִֽם ׃ Lematy: וּבְמַ֤יִם (c/b/4325); רַבִּים֙ (7227 a); זֶ֣רַע (2233); שִׁחֹ֔ר (7883); קְצִ֥יר (7105 a); יְא֖וֹר (2975); תְּבֽוּאָתָ֑הּ (8393); וַתְּהִ֖י (c/1961); סְחַ֥ר (5505); גּוֹיִֽם (1471 a). Morfologia: וּבְמַ֤יִם (HC/R/Ncmpa); רַבִּים֙ (HAampa); זֶ֣רַע (HNcmsc); שִׁחֹ֔ר (HNp); קְצִ֥יר (HNcmsc); יְא֖וֹר (HNp); תְּבֽוּאָתָ֑הּ (HNcfsc/Sp3fs); וַתְּהִ֖י (HC/Vqw3fs); סְחַ֥ר (HNcmsc); גּוֹיִֽם (HNcmpa)."
     },
     {
       "id": "orig.ISA.23.4",
       "verseNumber": 4,
-      "text": "בּ֣וֹשִׁי צִיד֔וֹן כִּֽי אָמַ֣ר יָ֔ם מָע֥וֹז הַיָּ֖ם לֵאמֹ֑ר לֹֽא חַ֣לְתִּי וְלֹֽא יָלַ֗דְתִּי וְלֹ֥א גִדַּ֛לְתִּי בַּחוּרִ֖ים רוֹמַ֥מְתִּי בְתוּלֽוֹת Lematy: בּ֣וֹשִׁי (954) ; צִיד֔וֹן (6721) ; כִּֽי (3588 a) ; אָמַ֣ר (559) ; יָ֔ם (3220) ; מָע֥וֹז (4581) ; הַיָּ֖ם (3220) ; לֵאמֹ֑ר (559) ; לֹֽא (3808) ; חַ֣לְתִּי (2342 a) ; וְלֹֽא (3808) ; יָלַ֗דְתִּי (3205) ; וְלֹ֥א (3808) ; גִדַּ֛לְתִּי (1431) ; בַּחוּרִ֖ים (970) ; רוֹמַ֥מְתִּי (7311 a) ; בְתוּלֽוֹת (1330)."
+      "text": "בּ֣וֹשִׁי צִיד֔וֹן כִּֽי־אָמַ֣ר יָ֔ם מָע֥וֹז הַיָּ֖ם לֵאמֹ֑ר לֹֽא־חַ֣לְתִּי וְלֹֽא־יָלַ֗דְתִּי וְלֹ֥א גִדַּ֛לְתִּי בַּחוּרִ֖ים רוֹמַ֥מְתִּי בְתוּלֽוֹת ׃ Lematy: בּ֣וֹשִׁי (954); צִיד֔וֹן (6721); כִּֽי (3588 a); אָמַ֣ר (559); יָ֔ם (3220); מָע֥וֹז (4581); הַיָּ֖ם (d/3220); לֵאמֹ֑ר (l/559); לֹֽא (3808); חַ֣לְתִּי (2342 a); וְלֹֽא (c/3808); יָלַ֗דְתִּי (3205); וְלֹ֥א (c/3808); גִדַּ֛לְתִּי (1431); בַּחוּרִ֖ים (970); רוֹמַ֥מְתִּי (7311 a); בְתוּלֽוֹת (1330). Morfologia: בּ֣וֹשִׁי (HVqv2fs); צִיד֔וֹן (HNp); כִּֽי (HC); אָמַ֣ר (HVqp3ms); יָ֔ם (HNcmsa); מָע֥וֹז (HNcmsc); הַיָּ֖ם (HTd/Ncmsa); לֵאמֹ֑ר (HR/Vqc); לֹֽא (HTn); חַ֣לְתִּי (HVqp1cs); וְלֹֽא (HC/Tn); יָלַ֗דְתִּי (HVqp1cs); וְלֹ֥א (HC/Tn); גִדַּ֛לְתִּי (HVpp1cs); בַּחוּרִ֖ים (HNcmpa); רוֹמַ֥מְתִּי (HVop1cs); בְתוּלֽוֹת (HNcfpa)."
     },
     {
       "id": "orig.ISA.23.5",
       "verseNumber": 5,
-      "text": "כַּֽאֲשֶׁר שֵׁ֖מַע לְמִצְרָ֑יִם יָחִ֖ילוּ כְּשֵׁ֥מַע צֹֽר Lematy: כַּֽאֲשֶׁר (834 d) ; שֵׁ֖מַע (8088 b) ; לְמִצְרָ֑יִם (4714) ; יָחִ֖ילוּ (2342 a) ; כְּשֵׁ֥מַע (8088 b) ; צֹֽר (6865)."
+      "text": "כַּֽאֲשֶׁר־שֵׁ֖מַע לְמִצְרָ֑יִם יָחִ֖ילוּ כְּשֵׁ֥מַע צֹֽר ׃ Lematy: כַּֽאֲשֶׁר (k/834 d); שֵׁ֖מַע (8088 b); לְמִצְרָ֑יִם (l/4714); יָחִ֖ילוּ (2342 a); כְּשֵׁ֥מַע (k/8088 b); צֹֽר (6865). Morfologia: כַּֽאֲשֶׁר (HR/Tr); שֵׁ֖מַע (HNcmsa); לְמִצְרָ֑יִם (HR/Np); יָחִ֖ילוּ (HVqi3mp); כְּשֵׁ֥מַע (HR/Ncmsc); צֹֽר (HNp)."
     },
     {
       "id": "orig.ISA.23.6",
       "verseNumber": 6,
-      "text": "עִבְר֖וּ תַּרְשִׁ֑ישָׁה הֵילִ֖ילוּ יֹ֥שְׁבֵי אִֽי Lematy: עִבְר֖וּ (5674 a) ; תַּרְשִׁ֑ישָׁה (8659) ; הֵילִ֖ילוּ (3213) ; יֹ֥שְׁבֵי (3427) ; אִֽי (339)."
+      "text": "עִבְר֖וּ תַּרְשִׁ֑ישָׁה הֵילִ֖ילוּ יֹ֥שְׁבֵי אִֽי ׃ Lematy: עִבְר֖וּ (5674 a); תַּרְשִׁ֑ישָׁה (8659); הֵילִ֖ילוּ (3213); יֹ֥שְׁבֵי (3427); אִֽי (339). Morfologia: עִבְר֖וּ (HVqv2mp); תַּרְשִׁ֑ישָׁה (HNp/Sd); הֵילִ֖ילוּ (HVhv2mp); יֹ֥שְׁבֵי (HVqrmpc); אִֽי (HTj)."
     },
     {
       "id": "orig.ISA.23.7",
       "verseNumber": 7,
-      "text": "הֲזֹ֥את לָכֶ֖ם עַלִּיזָ֑ה מִֽימֵי קֶ֤דֶם קַדְמָתָהּ֙ יֹבִל֣וּהָ רַגְלֶ֔יהָ מֵֽרָח֖וֹק לָגֽוּר Lematy: הֲזֹ֥את (2063) ; לָכֶ֖ם (l) ; עַלִּיזָ֑ה (5947) ; מִֽימֵי (3117) ; קֶ֤דֶם (6924 a) ; קַדְמָתָהּ֙ (6927) ; יֹבִל֣וּהָ (2986) ; רַגְלֶ֔יהָ (7272) ; מֵֽרָח֖וֹק (7350) ; לָגֽוּר (1481 a)."
+      "text": "הֲזֹ֥את לָכֶ֖ם עַלִּיזָ֑ה מִֽימֵי־קֶ֤דֶם קַדְמָתָהּ֙ יֹבִל֣וּהָ רַגְלֶ֔יהָ מֵֽרָח֖וֹק לָגֽוּר ׃ Lematy: הֲזֹ֥את (i/2063); לָכֶ֖ם (l); עַלִּיזָ֑ה (5947); מִֽימֵי (m/3117); קֶ֤דֶם (6924 a); קַדְמָתָהּ֙ (6927); יֹבִל֣וּהָ (2986); רַגְלֶ֔יהָ (7272); מֵֽרָח֖וֹק (m/7350); לָגֽוּר (l/1481 a). Morfologia: הֲזֹ֥את (HTi/Pdxfs); לָכֶ֖ם (HR/Sp2mp); עַלִּיזָ֑ה (HAafsa); מִֽימֵי (HR/Ncmpc); קֶ֤דֶם (HNcmsa); קַדְמָתָהּ֙ (HNcfsc/Sp3fs); יֹבִל֣וּהָ (HVhi3mp/Sp3fs); רַגְלֶ֔יהָ (HNcfdc/Sp3fs); מֵֽרָח֖וֹק (HR/Aamsa); לָגֽוּר (HR/Vqc)."
     },
     {
       "id": "orig.ISA.23.8",
       "verseNumber": 8,
-      "text": "מִ֚י יָעַ֣ץ זֹ֔את עַל צֹ֖ר הַמַּֽעֲטִירָ֑ה אֲשֶׁ֤ר סֹחֲרֶ֨יה֙ שָׂרִ֔ים כִּנְעָנֶ֖יהָ נִכְבַּדֵּי אָֽרֶץ Lematy: מִ֚י (4310) ; יָעַ֣ץ (3289) ; זֹ֔את (2063) ; עַל (5921 a) ; צֹ֖ר (6865) ; הַמַּֽעֲטִירָ֑ה (5849 b) ; אֲשֶׁ֤ר (834 a) ; סֹחֲרֶ֨יה֙ (5503) ; שָׂרִ֔ים (8269) ; כִּנְעָנֶ֖יהָ (3667 b) ; נִכְבַּדֵּי (3513) ; אָֽרֶץ (776)."
+      "text": "מִ֚י יָעַ֣ץ זֹ֔את עַל־צֹ֖ר הַמַּֽעֲטִירָ֑ה אֲשֶׁ֤ר סֹחֲרֶ֨יה֙ שָׂרִ֔ים כִּנְעָנֶ֖יהָ נִכְבַּדֵּי־אָֽרֶץ ׃ Lematy: מִ֚י (4310); יָעַ֣ץ (3289); זֹ֔את (2063); עַל (5921 a); צֹ֖ר (6865); הַמַּֽעֲטִירָ֑ה (d/5849 b); אֲשֶׁ֤ר (834 a); סֹחֲרֶ֨יה֙ (5503); שָׂרִ֔ים (8269); כִּנְעָנֶ֖יהָ (3667 b); נִכְבַּדֵּי (3513); אָֽרֶץ (776). Morfologia: מִ֚י (HTi); יָעַ֣ץ (HVqp3ms); זֹ֔את (HPdxfs); עַל (HR); צֹ֖ר (HNp); הַמַּֽעֲטִירָ֑ה (HTd/Vhrfsa); אֲשֶׁ֤ר (HTr); סֹחֲרֶ֨יה֙ (HVqrmpc/Sp3fs); שָׂרִ֔ים (HNcmpa); כִּנְעָנֶ֖יהָ (HNcmpc/Sp3fs); נִכְבַּדֵּי (HVNrmpc); אָֽרֶץ (HNcbsa)."
     },
     {
       "id": "orig.ISA.23.9",
       "verseNumber": 9,
-      "text": "יְהוָ֥ה צְבָא֖וֹת יְעָצָ֑הּ לְחַלֵּל֙ גְּא֣וֹן כָּל צְבִ֔י לְהָקֵ֖ל כָּל נִכְבַּדֵּי אָֽרֶץ Lematy: יְהוָ֥ה (3068) ; צְבָא֖וֹת (6635 b) ; יְעָצָ֑הּ (3289) ; לְחַלֵּל֙ (2490 c) ; גְּא֣וֹן (1347) ; כָּל (3605) ; צְבִ֔י (6643 a) ; לְהָקֵ֖ל (7043) ; כָּל (3605) ; נִכְבַּדֵּי (3513) ; אָֽרֶץ (776)."
+      "text": "יְהוָ֥ה צְבָא֖וֹת יְעָצָ֑הּ לְחַלֵּל֙ גְּא֣וֹן כָּל־צְבִ֔י לְהָקֵ֖ל כָּל־נִכְבַּדֵּי־אָֽרֶץ ׃ Lematy: יְהוָ֥ה (3068); צְבָא֖וֹת (6635 b); יְעָצָ֑הּ (3289); לְחַלֵּל֙ (l/2490 c); גְּא֣וֹן (1347); כָּל (3605); צְבִ֔י (6643 a); לְהָקֵ֖ל (l/7043); כָּל (3605); נִכְבַּדֵּי (3513); אָֽרֶץ (776). Morfologia: יְהוָ֥ה (HNp); צְבָא֖וֹת (HNcbpa); יְעָצָ֑הּ (HVqp3ms/Sp3fs); לְחַלֵּל֙ (HR/Vpc); גְּא֣וֹן (HNcmsc); כָּל (HNcmsc); צְבִ֔י (HNcmsa); לְהָקֵ֖ל (HR/Vhc); כָּל (HNcmsc); נִכְבַּדֵּי (HVNrmpc); אָֽרֶץ (HNcbsa)."
     },
     {
       "id": "orig.ISA.23.10",
       "verseNumber": 10,
-      "text": "עִבְרִ֥י אַרְצֵ֖ךְ כַּיְאֹ֑ר בַּת תַּרְשִׁ֕ישׁ אֵ֖ין מֵ֥זַח עֽוֹד Lematy: עִבְרִ֥י (5674 a) ; אַרְצֵ֖ךְ (776) ; כַּיְאֹ֑ר (2975) ; בַּת (1323) ; תַּרְשִׁ֕ישׁ (8659) ; אֵ֖ין (369) ; מֵ֥זַח (4206 a) ; עֽוֹד (5750)."
+      "text": "עִבְרִ֥י אַרְצֵ֖ךְ כַּיְאֹ֑ר בַּת־תַּרְשִׁ֕ישׁ אֵ֖ין מֵ֥זַח עֽוֹד ׃ Lematy: עִבְרִ֥י (5674 a); אַרְצֵ֖ךְ (776); כַּיְאֹ֑ר (k/2975); בַּת (1323); תַּרְשִׁ֕ישׁ (8659); אֵ֖ין (369); מֵ֥זַח (4206 a); עֽוֹד (5750). Morfologia: עִבְרִ֥י (HVqv2fs); אַרְצֵ֖ךְ (HNcbsc/Sp2fs); כַּיְאֹ֑ר (HRd/Np); בַּת (HNcfsc); תַּרְשִׁ֕ישׁ (HNp); אֵ֖ין (HTn); מֵ֥זַח (HNcmsa); עֽוֹד (HD)."
     },
     {
       "id": "orig.ISA.23.11",
       "verseNumber": 11,
-      "text": "יָדוֹ֙ נָטָ֣ה עַל הַיָּ֔ם הִרְגִּ֖יז מַמְלָכ֑וֹת יְהוָה֙ צִוָּ֣ה אֶל כְּנַ֔עַן לַשְׁמִ֖ד מָעֻזְנֶֽיהָ Lematy: יָדוֹ֙ (3027) ; נָטָ֣ה (5186) ; עַל (5921 a) ; הַיָּ֔ם (3220) ; הִרְגִּ֖יז (7264) ; מַמְלָכ֑וֹת (4467) ; יְהוָה֙ (3068) ; צִוָּ֣ה (6680) ; אֶל (413) ; כְּנַ֔עַן (3667 a) ; לַשְׁמִ֖ד (8045) ; מָעֻזְנֶֽיהָ (4581)."
+      "text": "יָדוֹ֙ נָטָ֣ה עַל־הַיָּ֔ם הִרְגִּ֖יז מַמְלָכ֑וֹת יְהוָה֙ צִוָּ֣ה אֶל־כְּנַ֔עַן לַשְׁמִ֖ד מָעֻזְנֶֽיהָ ׃ Lematy: יָדוֹ֙ (3027); נָטָ֣ה (5186); עַל (5921 a); הַיָּ֔ם (d/3220); הִרְגִּ֖יז (7264); מַמְלָכ֑וֹת (4467); יְהוָה֙ (3068); צִוָּ֣ה (6680); אֶל (413); כְּנַ֔עַן (3667 a); לַשְׁמִ֖ד (l/8045); מָעֻזְנֶֽיהָ (4581). Morfologia: יָדוֹ֙ (HNcbsc/Sp3ms); נָטָ֣ה (HVqp3ms); עַל (HR); הַיָּ֔ם (HTd/Ncmsa); הִרְגִּ֖יז (HVhp3ms); מַמְלָכ֑וֹת (HNcfpa); יְהוָה֙ (HNp); צִוָּ֣ה (HVpp3ms); אֶל (HR); כְּנַ֔עַן (HNp); לַשְׁמִ֖ד (HR/Vhc); מָעֻזְנֶֽיהָ (HNcmpc/Sp3fs)."
     },
     {
       "id": "orig.ISA.23.12",
       "verseNumber": 12,
-      "text": "וַיֹּ֕אמֶר לֹֽא תוֹסִ֥יפִי ע֖וֹד לַעְל֑וֹז הַֽמְעֻשָּׁקָ֞ה בְּתוּלַ֣ת בַּת צִיד֗וֹן כתיים כִּתִּים֙ ק֣וּמִי עֲבֹ֔רִי גַּם שָׁ֖ם לֹא יָנ֥וּחַֽ לָֽךְ Lematy: וַיֹּ֕אמֶר (559) ; לֹֽא (3808) ; תוֹסִ֥יפִי (3254) ; ע֖וֹד (5750) ; לַעְל֑וֹז (5937) ; הַֽמְעֻשָּׁקָ֞ה (6231) ; בְּתוּלַ֣ת (1330) ; בַּת (1323) ; צִיד֗וֹן (6721) ; כתיים (3794) ; כִּתִּים֙ (3794) ; ק֣וּמִי (6965 b) ; עֲבֹ֔רִי (5674 a) ; גַּם (1571) ; שָׁ֖ם (8033) ; לֹא (3808) ; יָנ֥וּחַֽ (5117) ; לָֽךְ (l)."
+      "text": "וַיֹּ֕אמֶר לֹֽא־תוֹסִ֥יפִי ע֖וֹד לַעְל֑וֹז הַֽמְעֻשָּׁקָ֞ה בְּתוּלַ֣ת בַּת־צִיד֗וֹן כתיים [ketiw] כִּתִּים֙ [qere] ק֣וּמִי עֲבֹ֔רִי גַּם־שָׁ֖ם לֹא־יָנ֥וּחַֽ לָֽךְ ׃ Lematy: וַיֹּ֕אמֶר (c/559); לֹֽא (3808); תוֹסִ֥יפִי (3254); ע֖וֹד (5750); לַעְל֑וֹז (l/5937); הַֽמְעֻשָּׁקָ֞ה (d/6231); בְּתוּלַ֣ת (1330); בַּת (1323); צִיד֗וֹן (6721); כתיים [ketiw] (3794); כִּתִּים֙ [qere] (3794); ק֣וּמִי (6965 b); עֲבֹ֔רִי (5674 a); גַּם (1571); שָׁ֖ם (8033); לֹא (3808); יָנ֥וּחַֽ (5117); לָֽךְ (l). Morfologia: וַיֹּ֕אמֶר (HC/Vqw3ms); לֹֽא (HTn); תוֹסִ֥יפִי (HVhi2fs); ע֖וֹד (HD); לַעְל֑וֹז (HR/Vqc); הַֽמְעֻשָּׁקָ֞ה (HTd/VPsfsa); בְּתוּלַ֣ת (HNcfsc); בַּת (HNcfsc); צִיד֗וֹן (HNp); כתיים [ketiw] (HNp); כִּתִּים֙ [qere] (HNp); ק֣וּמִי (HVqv2fs); עֲבֹ֔רִי (HVqv2fs); גַּם (HTa); שָׁ֖ם (HD); לֹא (HTn); יָנ֥וּחַֽ (HVqi3ms); לָֽךְ (HR/Sp2fs)."
     },
     {
       "id": "orig.ISA.23.13",
       "verseNumber": 13,
-      "text": "הֵ֣ן אֶ֣רֶץ כַּשְׂדִּ֗ים זֶ֤ה הָעָם֙ לֹ֣א הָיָ֔ה אַשּׁ֖וּר יְסָדָ֣הּ לְצִיִּ֑ים הֵקִ֣ימוּ בחיניו בַחוּנָ֗יו עֹרְרוּ֙ אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ לְמַפֵּלָֽה Lematy: הֵ֣ן (2005) ; אֶ֣רֶץ (776) ; כַּשְׂדִּ֗ים (3778) ; זֶ֤ה (2088) ; הָעָם֙ (5971 a) ; לֹ֣א (3808) ; הָיָ֔ה (1961) ; אַשּׁ֖וּר (804) ; יְסָדָ֣הּ (3245) ; לְצִיִּ֑ים (6728) ; הֵקִ֣ימוּ (6965 b) ; בחיניו (971) ; בַחוּנָ֗יו (971) ; עֹרְרוּ֙ (6209) ; אַרְמְנוֹתֶ֔יהָ (759) ; שָׂמָ֖הּ (7760 a) ; לְמַפֵּלָֽה (4654 b)."
+      "text": "הֵ֣ן ׀ אֶ֣רֶץ כַּשְׂדִּ֗ים זֶ֤ה הָעָם֙ לֹ֣א הָיָ֔ה אַשּׁ֖וּר יְסָדָ֣הּ לְצִיִּ֑ים הֵקִ֣ימוּ בחיניו [ketiw] בַחוּנָ֗יו [qere] עֹרְרוּ֙ אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ לְמַפֵּלָֽה ׃ Lematy: הֵ֣ן (2005); אֶ֣רֶץ (776); כַּשְׂדִּ֗ים (3778); זֶ֤ה (2088); הָעָם֙ (d/5971 a); לֹ֣א (3808); הָיָ֔ה (1961); אַשּׁ֖וּר (804); יְסָדָ֣הּ (3245); לְצִיִּ֑ים (l/6728); הֵקִ֣ימוּ (6965 b); בחיניו [ketiw] (971); בַחוּנָ֗יו [qere] (971); עֹרְרוּ֙ (6209); אַרְמְנוֹתֶ֔יהָ (759); שָׂמָ֖הּ (7760 a); לְמַפֵּלָֽה (l/4654 b). Morfologia: הֵ֣ן (HTm); אֶ֣רֶץ (HNcbsc); כַּשְׂדִּ֗ים (HNp); זֶ֤ה (HPdxms); הָעָם֙ (HTd/Ncmsa); לֹ֣א (HTn); הָיָ֔ה (HVqp3ms); אַשּׁ֖וּר (HNp); יְסָדָ֣הּ (HVqp3ms/Sp3fs); לְצִיִּ֑ים (HR/Ncmpa); הֵקִ֣ימוּ (HVhp3cp); בחיניו [ketiw] (HNcmpc/Sp3ms); בַחוּנָ֗יו [qere] (HNcmpc/Sp3ms); עֹרְרוּ֙ (HVmp3cp); אַרְמְנוֹתֶ֔יהָ (HNcmpc/Sp3fs); שָׂמָ֖הּ (HVqp3ms/Sp3fs); לְמַפֵּלָֽה (HR/Ncfsa)."
     },
     {
       "id": "orig.ISA.23.14",
       "verseNumber": 14,
-      "text": "הֵילִ֖ילוּ אֳנִיּ֣וֹת תַּרְשִׁ֑ישׁ כִּ֥י שֻׁדַּ֖ד מָעֻזְּכֶֽן Lematy: הֵילִ֖ילוּ (3213) ; אֳנִיּ֣וֹת (591) ; תַּרְשִׁ֑ישׁ (8659) ; כִּ֥י (3588 a) ; שֻׁדַּ֖ד (7703) ; מָעֻזְּכֶֽן (4581)."
+      "text": "הֵילִ֖ילוּ אֳנִיּ֣וֹת תַּרְשִׁ֑ישׁ כִּ֥י שֻׁדַּ֖ד מָעֻזְּכֶֽן ׃ ס Lematy: הֵילִ֖ילוּ (3213); אֳנִיּ֣וֹת (591); תַּרְשִׁ֑ישׁ (8659); כִּ֥י (3588 a); שֻׁדַּ֖ד (7703); מָעֻזְּכֶֽן (4581). Morfologia: הֵילִ֖ילוּ (HVhv2mp); אֳנִיּ֣וֹת (HNcfpc); תַּרְשִׁ֑ישׁ (HNp); כִּ֥י (HC); שֻׁדַּ֖ד (HVPp3ms); מָעֻזְּכֶֽן (HNcmsc/Sp2fp)."
     },
     {
       "id": "orig.ISA.23.15",
       "verseNumber": 15,
-      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא וְנִשְׁכַּ֤חַת צֹר֙ שִׁבְעִ֣ים שָׁנָ֔ה כִּימֵ֖י מֶ֣לֶךְ אֶחָ֑ד מִקֵּ֞ץ שִׁבְעִ֤ים שָׁנָה֙ יִהְיֶ֣ה לְצֹ֔ר כְּשִׁירַ֖ת הַזּוֹנָֽה Lematy: וְהָיָה֙ (1961) ; בַּיּ֣וֹם (3117) ; הַה֔וּא (1931) ; וְנִשְׁכַּ֤חַת (7911) ; צֹר֙ (6865) ; שִׁבְעִ֣ים (7657) ; שָׁנָ֔ה (8141) ; כִּימֵ֖י (3117) ; מֶ֣לֶךְ (4428) ; אֶחָ֑ד (259) ; מִקֵּ֞ץ (7093) ; שִׁבְעִ֤ים (7657) ; שָׁנָה֙ (8141) ; יִהְיֶ֣ה (1961) ; לְצֹ֔ר (6865) ; כְּשִׁירַ֖ת (7892 b) ; הַזּוֹנָֽה (2181)."
+      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא וְנִשְׁכַּ֤חַת צֹר֙ שִׁבְעִ֣ים שָׁנָ֔ה כִּימֵ֖י מֶ֣לֶךְ אֶחָ֑ד מִקֵּ֞ץ שִׁבְעִ֤ים שָׁנָה֙ יִהְיֶ֣ה לְצֹ֔ר כְּשִׁירַ֖ת הַזּוֹנָֽה ׃ Lematy: וְהָיָה֙ (c/1961); בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); וְנִשְׁכַּ֤חַת (c/7911); צֹר֙ (6865); שִׁבְעִ֣ים (7657); שָׁנָ֔ה (8141); כִּימֵ֖י (k/3117); מֶ֣לֶךְ (4428); אֶחָ֑ד (259); מִקֵּ֞ץ (m/7093); שִׁבְעִ֤ים (7657); שָׁנָה֙ (8141); יִהְיֶ֣ה (1961); לְצֹ֔ר (l/6865); כְּשִׁירַ֖ת (k/7892 b); הַזּוֹנָֽה (d/2181). Morfologia: וְהָיָה֙ (HC/Vqq3ms); בַּיּ֣וֹם (HRd/Ncmsa); הַה֔וּא (HTd/Pp3ms); וְנִשְׁכַּ֤חַת (HC/VNq3fs); צֹר֙ (HNp); שִׁבְעִ֣ים (HAcbpa); שָׁנָ֔ה (HNcfsa); כִּימֵ֖י (HR/Ncmpc); מֶ֣לֶךְ (HNcmsa); אֶחָ֑ד (HAcmsa); מִקֵּ֞ץ (HR/Ncmsc); שִׁבְעִ֤ים (HAcbpa); שָׁנָה֙ (HNcfsa); יִהְיֶ֣ה (HVqi3ms); לְצֹ֔ר (HR/Np); כְּשִׁירַ֖ת (HR/Ncbsc); הַזּוֹנָֽה (HTd/Vqrfsa)."
     },
     {
       "id": "orig.ISA.23.16",
       "verseNumber": 16,
-      "text": "קְחִ֥י כִנּ֛וֹר סֹ֥בִּי עִ֖יר זוֹנָ֣ה נִשְׁכָּחָ֑ה הֵיטִ֤יבִי נַגֵּן֙ הַרְבִּי שִׁ֔יר לְמַ֖עַן תִּזָּכֵֽרִי Lematy: קְחִ֥י (3947) ; כִנּ֛וֹר (3658) ; סֹ֥בִּי (5437) ; עִ֖יר (5892 b) ; זוֹנָ֣ה (2181) ; נִשְׁכָּחָ֑ה (7911) ; הֵיטִ֤יבִי (3190) ; נַגֵּן֙ (5059) ; הַרְבִּי (7235 a) ; שִׁ֔יר (7892 a) ; לְמַ֖עַן (4616) ; תִּזָּכֵֽרִי (2142)."
+      "text": "קְחִ֥י כִנּ֛וֹר סֹ֥בִּי עִ֖יר זוֹנָ֣ה נִשְׁכָּחָ֑ה הֵיטִ֤יבִי נַגֵּן֙ הַרְבִּי־שִׁ֔יר לְמַ֖עַן תִּזָּכֵֽרִי ׃ Lematy: קְחִ֥י (3947); כִנּ֛וֹר (3658); סֹ֥בִּי (5437); עִ֖יר (5892 b); זוֹנָ֣ה (2181); נִשְׁכָּחָ֑ה (7911); הֵיטִ֤יבִי (3190); נַגֵּן֙ (5059); הַרְבִּי (7235 a); שִׁ֔יר (7892 a); לְמַ֖עַן (4616); תִּזָּכֵֽרִי (2142). Morfologia: קְחִ֥י (HVqv2fs); כִנּ֛וֹר (HNcmsa); סֹ֥בִּי (HVqv2fs); עִ֖יר (HNcfsa); זוֹנָ֣ה (HVqrfsa); נִשְׁכָּחָ֑ה (HVNrfsa); הֵיטִ֤יבִי (HVhv2fs); נַגֵּן֙ (HVpc); הַרְבִּי (HVhv2fs); שִׁ֔יר (HNcbsa); לְמַ֖עַן (HR); תִּזָּכֵֽרִי (HVNi2fs)."
     },
     {
       "id": "orig.ISA.23.17",
       "verseNumber": 17,
-      "text": "וְהָיָ֞ה מִקֵּ֣ץ שִׁבְעִ֣ים שָׁנָ֗ה יִפְקֹ֤ד יְהוָה֙ אֶת צֹ֔ר וְשָׁבָ֖ה לְאֶתְנַנָּ֑ה וְזָֽנְתָ֛ה אֶת כָּל מַמְלְכ֥וֹת הָאָ֖רֶץ עַל פְּנֵ֥י הָאֲדָמָֽה Lematy: וְהָיָ֞ה (1961) ; מִקֵּ֣ץ (7093) ; שִׁבְעִ֣ים (7657) ; שָׁנָ֗ה (8141) ; יִפְקֹ֤ד (6485 a) ; יְהוָה֙ (3068) ; אֶת (853) ; צֹ֔ר (6865) ; וְשָׁבָ֖ה (7725) ; לְאֶתְנַנָּ֑ה (868) ; וְזָֽנְתָ֛ה (2181) ; אֶת (853) ; כָּל (3605) ; מַמְלְכ֥וֹת (4467) ; הָאָ֖רֶץ (776) ; עַל (5921 a) ; פְּנֵ֥י (6440) ; הָאֲדָמָֽה (127)."
+      "text": "וְהָיָ֞ה מִקֵּ֣ץ ׀ שִׁבְעִ֣ים שָׁנָ֗ה יִפְקֹ֤ד יְהוָה֙ אֶת־צֹ֔ר וְשָׁבָ֖ה לְאֶתְנַנָּ֑ה וְזָֽנְתָ֛ה אֶת־כָּל־מַמְלְכ֥וֹת הָאָ֖רֶץ עַל־פְּנֵ֥י הָאֲדָמָֽה ׃ Lematy: וְהָיָ֞ה (c/1961); מִקֵּ֣ץ (m/7093); שִׁבְעִ֣ים (7657); שָׁנָ֗ה (8141); יִפְקֹ֤ד (6485 a); יְהוָה֙ (3068); אֶת (853); צֹ֔ר (6865); וְשָׁבָ֖ה (c/7725); לְאֶתְנַנָּ֑ה (l/868); וְזָֽנְתָ֛ה (c/2181); אֶת (853); כָּל (3605); מַמְלְכ֥וֹת (4467); הָאָ֖רֶץ (d/776); עַל (5921 a); פְּנֵ֥י (6440); הָאֲדָמָֽה (d/127). Morfologia: וְהָיָ֞ה (HC/Vqq3ms); מִקֵּ֣ץ (HR/Ncmsc); שִׁבְעִ֣ים (HAcbpa); שָׁנָ֗ה (HNcfsa); יִפְקֹ֤ד (HVqi3ms); יְהוָה֙ (HNp); אֶת (HTo); צֹ֔ר (HNp); וְשָׁבָ֖ה (HC/Vqq3fs); לְאֶתְנַנָּ֑ה (HR/Ncmsc/Sp3fs); וְזָֽנְתָ֛ה (HC/Vqq3fs); אֶת (HTo); כָּל (HNcmsc); מַמְלְכ֥וֹת (HNcfpc); הָאָ֖רֶץ (HTd/Ncbsa); עַל (HR); פְּנֵ֥י (HNcbpc); הָאֲדָמָֽה (HTd/Ncfsa)."
     },
     {
       "id": "orig.ISA.23.18",
       "verseNumber": 18,
-      "text": "וְהָיָ֨ה סַחְרָ֜הּ וְאֶתְנַנָּ֗הּ קֹ֚דֶשׁ לַֽיהוָ֔ה לֹ֥א יֵֽאָצֵ֖ר וְלֹ֣א יֵֽחָסֵ֑ן כִּ֣י לַיֹּשְׁבִ֞ים לִפְנֵ֤י יְהוָה֙ יִֽהְיֶ֣ה סַחְרָ֔הּ לֶאֱכֹ֥ל לְשָׂבְעָ֖ה וְלִמְכַסֶּ֥ה עָתִֽיק Lematy: וְהָיָ֨ה (1961) ; סַחְרָ֜הּ (5504) ; וְאֶתְנַנָּ֗הּ (868) ; קֹ֚דֶשׁ (6944) ; לַֽיהוָ֔ה (3068) ; לֹ֥א (3808) ; יֵֽאָצֵ֖ר (686) ; וְלֹ֣א (3808) ; יֵֽחָסֵ֑ן (2630) ; כִּ֣י (3588 a) ; לַיֹּשְׁבִ֞ים (3427) ; לִפְנֵ֤י (6440) ; יְהוָה֙ (3068) ; יִֽהְיֶ֣ה (1961) ; סַחְרָ֔הּ (5504) ; לֶאֱכֹ֥ל (398) ; לְשָׂבְעָ֖ה (7654) ; וְלִמְכַסֶּ֥ה (4374) ; עָתִֽיק (6266)."
+      "text": "וְהָיָ֨ה סַחְרָ֜הּ וְאֶתְנַנָּ֗הּ קֹ֚דֶשׁ לַֽיהוָ֔ה לֹ֥א יֵֽאָצֵ֖ר וְלֹ֣א יֵֽחָסֵ֑ן כִּ֣י לַיֹּשְׁבִ֞ים לִפְנֵ֤י יְהוָה֙ יִֽהְיֶ֣ה סַחְרָ֔הּ לֶאֱכֹ֥ל לְשָׂבְעָ֖ה וְלִמְכַסֶּ֥ה עָתִֽיק ׃ פ Lematy: וְהָיָ֨ה (c/1961); סַחְרָ֜הּ (5504); וְאֶתְנַנָּ֗הּ (c/868); קֹ֚דֶשׁ (6944); לַֽיהוָ֔ה (l/3068); לֹ֥א (3808); יֵֽאָצֵ֖ר (686); וְלֹ֣א (c/3808); יֵֽחָסֵ֑ן (2630); כִּ֣י (3588 a); לַיֹּשְׁבִ֞ים (l/3427); לִפְנֵ֤י (l/6440); יְהוָה֙ (3068); יִֽהְיֶ֣ה (1961); סַחְרָ֔הּ (5504); לֶאֱכֹ֥ל (l/398); לְשָׂבְעָ֖ה (l/7654); וְלִמְכַסֶּ֥ה (c/l/4374); עָתִֽיק (6266). Morfologia: וְהָיָ֨ה (HC/Vqq3ms); סַחְרָ֜הּ (HNcmsc/Sp3fs); וְאֶתְנַנָּ֗הּ (HC/Ncmsc/Sp3fs); קֹ֚דֶשׁ (HNcmsa); לַֽיהוָ֔ה (HR/Np); לֹ֥א (HTn); יֵֽאָצֵ֖ר (HVNi3ms); וְלֹ֣א (HC/Tn); יֵֽחָסֵ֑ן (HVNi3ms); כִּ֣י (HC); לַיֹּשְׁבִ֞ים (HRd/Vqrmpa); לִפְנֵ֤י (HR/Ncbpc); יְהוָה֙ (HNp); יִֽהְיֶ֣ה (HVqi3ms); סַחְרָ֔הּ (HNcmsc/Sp3fs); לֶאֱכֹ֥ל (HR/Vqc); לְשָׂבְעָ֖ה (HR/Ncfsa); וְלִמְכַסֶּ֥ה (HC/R/Ncmsa); עָתִֽיק (HAamsa)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.23.1",
+      "id": "study.ISA.23",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: wyrok o Tyrze, siedemdziesiąt lat zapomnienia i zysk poświęcony PANU. Sedno: Handel i duma nie są ostateczne; nawet zysk Tyru może stać się święty i służyć mieszkającym przed PANEM. Wierność relacyjna: zachowano podmiot, adresata, negacje, pytania i powtórzenia oryginału; nie dopisano treści doktrynalnej spoza tekstu. חֶסֶד: brak wystąpienia w tym rozdziale według lematów OSHB (Strong 2617). Karty decyzji אֶתְנַן (zapłata nierządnicy) w wersetach siedemnastym i osiemnastym. A) brzmienie przyjęte w Przekładzie tego rozdziału (rekomenduję; czytelne i wierne obrazowi oryginału) czy B) brzmienie bardziej dosłowne, z objaśnieniem w Głębi (wierniejsze formie, mniej czytelne)? Status: YELLOW. מַשָּׂא tam, gdzie występuje w nagłówkach wyroków. A) „Wyrok” (rekomenduję w Księdze Izajasza) czy B) „Brzemię” (dosłowniej wobec obrazu ciężaru)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 18; wersety Przekładu: 18; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: wyrocznia o Tyrze i zawodzenie okrętów Tarszisz, Tyr zniszczony bez domu i wejścia, wieść objawiona z ziemi Kittim, milczenie mieszkańców wybrzeża, kupcy Sydonu żeglujący po morzu i napełniający Tyr, ziarno Szichoru i żniwo Nilu jako dochód na wielkich wodach, Tyr targowiskiem narodów, wstyd Sydonu i mowa morza, twierdzy morskiej, która nie cierpiała bólów porodowych, nie urodziła, nie wychowała młodzieńców ani dziewcząt, drżenie Egiptu na wieść o Tyrze, przejście do Tarszisz i zawodzenie mieszkańców wybrzeża, rozradowane miasto o początku z dawnych dni, którego nogi niosły je daleko, postanowienie przeciw Tyrowi rozdającemu korony, którego kupcy byli książętami, a handlarze dostojnikami ziemi, PAN Zastępów hańbiący pychę wszelkiej świetności i poniżający dostojników ziemi, córka Tarszisz przechodząca przez swoją ziemię jak Nil bez ograniczenia, ręka wyciągnięta nad morze i wstrząśnięte królestwa, rozkaz przeciw Kanaanowi i zniszczenie jego twierdz, uciskana dziewica, córka Sydonu, przechodząca do Kittim bez odpoczynku, ziemia Chaldejczyków i lud, który nie istniał, Asyria przeznaczająca ją dla mieszkańców pustyni, wzniesione wieże oblężnicze, zburzone pałace i ruina, zawodzenie okrętów Tarszisz nad zniszczoną twierdzą, Tyr zapomniany na siedemdziesiąt lat jak dni jednego króla, pieśń o nierządnicy z lirą obchodzącą miasto, nawiedzenie Tyru przez PANA po siedemdziesięciu latach i powrót do zapłaty nierządnicy wobec wszystkich królestw ziemi, oraz handel i zapłata święte dla PANA, niegromadzone ani nieprzechowywane, dla mieszkających przed PANEM na jedzenie do sytości i trwałe okrycie.\n- משא צר הילילו ׀ אניות תרשיש כי־שדד מבית מבוא מארץ כתים נגלה־למו ׃ (werset pierwszy) oddano „Wyrocznia o Tyrze. Zawodźcie, okręty Tarszisz, bo zniszczono go tak, że nie ma domu ani wejścia; z ziemi Kittim zostało im objawione.” — karta decyzji.\n- דמו ישבי אי סחר צידון עבר ים מלאוך ׃ (werset drugi) oddano „Umilknijcie, mieszkańcy wybrzeża; kupcy Sydonu, żeglujący po morzu, napełniali cię.” — karta decyzji.\n- ובמים רבים זרע שחר קציר יאור תבואתה ותהי סחר גוים ׃ (werset trzeci) oddano „I na wielkich wodach ziarno Szichoru, żniwo Nilu, było jego dochodem; i stał się targowiskiem narodów.” — karta decyzji.\n- בושי צידון כי־אמר ים מעוז הים לאמר לא־חלתי ולא־ילדתי ולא גדלתי בחורים רוממתי בתולות ׃ (werset czwarty) oddano „Zawstydź się, Sydonie, bo powiedziało morze, twierdza morska: Nie cierpiałam bólów porodowych ani nie urodziłam, nie wychowałam młodzieńców ani nie wychowałam dziewcząt.” — karta decyzji.\n- כאשר־שמע למצרים יחילו כשמע צר ׃ (werset piąty) oddano „Gdy wieść dotrze do Egiptu, zadrżą na wieść o Tyrze.” — karta decyzji.\n- עברו תרשישה הילילו ישבי אי ׃ (werset szósty) oddano „Przejdźcie do Tarszisz, zawodźcie, mieszkańcy wybrzeża!” — karta decyzji.\n- הזאת לכם עליזה מימי־קדם קדמתה יבלוה רגליה מרחוק לגור ׃ (werset siódmy) oddano „Czy to wasze rozradowane miasto, którego początek sięga dawnych dni, którego nogi niosły je daleko, aby tam zamieszkać?” — karta decyzji.\n- מי יעץ זאת על־צר המעטירה אשר סחריה שרים כנעניה נכבדי־ארץ ׃ (werset ósmy) oddano „Kto postanowił to przeciw Tyrowi, rozdającemu korony, którego kupcy byli książętami, a handlarze dostojnikami ziemi?” — karta decyzji.\n- יהוה צבאות יעצה לחלל גאון כל־צבי להקל כל־נכבדי־ארץ ׃ (werset dziewiąty) oddano „PAN Zastępów postanowił to, aby zhańbić pychę wszelkiej świetności i poniżyć wszystkich dostojników ziemi.” — karta decyzji.\n- עברי ארצך כיאר בת־תרשיש אין מזח עוד ׃ (werset dziesiąty) oddano „Przejdź przez swoją ziemię jak Nil, córko Tarszisz; nie ma już ograniczenia.” — karta decyzji.\n- ידו נטה על־הים הרגיז ממלכות יהוה צוה אל־כנען לשמד מעזניה ׃ (werset jedenasty) oddano „Wyciągnął rękę nad morze, wstrząsnął królestwami; PAN rozkazał przeciw Kanaanowi, aby zniszczyć jego twierdze.” — karta decyzji.\n- ויאמר לא־תוסיפי עוד לעלוז המעשקה בתולת בת־צידון כתיים [ketiw] כתים [qere] קומי עברי גם־שם לא־ינוח לך ׃ (werset dwunasty) oddano „I powiedział: Nie będziesz już się radować, uciskana dziewico, córko Sydonu. Wstań, przejdź do Kittim; także tam nie będziesz miała odpoczynku.” — karta decyzji.\n- הן ׀ ארץ כשדים זה העם לא היה אשור יסדה לציים הקימו בחיניו [ketiw] בחוניו [qere] עררו ארמנותיה שמה למפלה ׃ (werset trzynasty) oddano „Oto ziemia Chaldejczyków; ten lud nie istniał. Asyria przeznaczyła ją dla mieszkańców pustyni. Wznieśli swoje wieże oblężnicze, zburzyli jej pałace, uczynili ją ruiną.” — karta decyzji.\n- הילילו אניות תרשיש כי שדד מעזכן ׃ ס (werset czternasty) oddano „Zawodźcie, okręty Tarszisz, bo zniszczono waszą twierdzę.” — karta decyzji.\n- והיה ביום ההוא ונשכחת צר שבעים שנה כימי מלך אחד מקץ שבעים שנה יהיה לצר כשירת הזונה ׃ (werset piętnasty) oddano „I stanie się w owym dniu: Tyr zostanie zapomniany na siedemdziesiąt lat, jak dni jednego króla. Po upływie siedemdziesięciu lat stanie się Tyrowi jak w pieśni o nierządnicy:” — karta decyzji.\n- קחי כנור סבי עיר זונה נשכחה היטיבי נגן הרבי־שיר למען תזכרי ׃ (werset szesnasty) oddano „Weź lirę, obejdź miasto, zapomniana nierządnico; graj pięknie, śpiewaj wiele pieśni, aby o tobie pamiętano.” — karta decyzji.\n- והיה מקץ ׀ שבעים שנה יפקד יהוה את־צר ושבה לאתננה וזנתה את־כל־ממלכות הארץ על־פני האדמה ׃ (werset siedemnasty) oddano „I stanie się po upływie siedemdziesięciu lat: PAN nawiedzi Tyr; i wróci do swojej zapłaty nierządnicy, i będzie uprawiać nierząd ze wszystkimi królestwami ziemi na obliczu ziemi.” — karta decyzji.\n- והיה סחרה ואתננה קדש ליהוה לא יאצר ולא יחסן כי לישבים לפני יהוה יהיה סחרה לאכל לשבעה ולמכסה עתיק ׃ פ (werset osiemnasty) oddano „I jej handel i jej zapłata będą święte dla PANA; nie będą gromadzone ani przechowywane, bo jej handel będzie dla mieszkających przed PANEM, aby jedli do sytości i mieli trwałe okrycie.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Tyr, Tarszisz, Kittim, Sydon, Szichor, Nil, Egipt, Kanaan, Chaldejczycy i Asyria; יְאֹר w wersetach trzecim i dziesiątym oddano „Nil” — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje pięć razy: w wersetach dziewiątym, jedenastym i siedemnastym po jednym razie, a w wersecie osiemnastym dwa razy — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów. אֲדֹנָי (lemat Strong 136) nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisy ketiw/qere dwa: w wersecie dwunastym ketiw כתיים, qere כִּתִּים, oraz w wersecie trzynastym ketiw בחיניו, qere בַּחוּנָיו; Przekład za qere w obu miejscach.\n- Wezwanie „Zawodźcie, okręty Tarszisz” wraca w wersetach pierwszym i czternastym w tej samej formie. Liczba siedemdziesiąt lat wraca w wersetach piętnastym i siedemnastym; obraz nierządnicy i jej zapłaty zachowano dosłownie, bez wygładzania, aż po handel święty dla PANA w wersecie osiemnastym.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Wyrocznia o Tyrze. Zawodźcie, ok… (werset pierwszym)\nPropozycja: „Wyrocznia o Tyrze. Zawodźcie, okręty Tarszisz, bo zniszczono go tak, że nie ma domu ani wejścia; z ziemi Kittim zostało im objawione.” (rekomenduję). Alternatywa: „Brzemię Tyru. Zawyjcie, okręty Tarszisz, bo spustoszone jest, bez domu i bez przystępu; z ziemi Kittim objawiono im.” Uzasadnienie: משא צר הילילו ׀ אניות תרשיש כי־שדד מבית מבוא מארץ כתים נגלה־למו ׃. Status: YELLOW.\n\n### YELLOW 2 — Umilknijcie, mieszkańcy wybrzeża… (werset drugim)\nPropozycja: „Umilknijcie, mieszkańcy wybrzeża; kupcy Sydonu, żeglujący po morzu, napełniali cię.” (rekomenduję). Alternatywa: „Zamilknijcie, mieszkańcy wyspy; kupiec Sydonu, pływający po morzu, napełniał cię.” Uzasadnienie: דמו ישבי אי סחר צידון עבר ים מלאוך ׃. Status: YELLOW.\n\n### YELLOW 3 — I na wielkich wodach ziarno Szic… (werset trzecim)\nPropozycja: „I na wielkich wodach ziarno Szichoru, żniwo Nilu, było jego dochodem; i stał się targowiskiem narodów.” (rekomenduję). Alternatywa: „A na wodach wielkich siew Szichoru, żniwo Nilu, było dochodem jego; i był targiem narodów.” Uzasadnienie: ובמים רבים זרע שחר קציר יאור תבואתה ותהי סחר גוים ׃. Status: YELLOW.\n\n### YELLOW 4 — Zawstydź się, Sydonie, bo powied… (werset czwartym)\nPropozycja: „Zawstydź się, Sydonie, bo powiedziało morze, twierdza morska: Nie cierpiałam bólów porodowych ani nie urodziłam, nie wychowałam młodzieńców ani nie wychowałam dziewcząt.” (rekomenduję). Alternatywa: „Wstydź się, Sydonie, bo rzekło morze, moc morska: Nie bolałam ani nie rodziłam, nie chowałam młodzieńców ani dziewic nie wychowałam.” Uzasadnienie: בושי צידון כי־אמר ים מעוז הים לאמר לא־חלתי ולא־ילדתי ולא גדלתי בחורים רוממתי בתולות ׃. Status: YELLOW.\n\n### YELLOW 5 — Gdy wieść dotrze do Egiptu, zadr… (werset piątym)\nPropozycja: „Gdy wieść dotrze do Egiptu, zadrżą na wieść o Tyrze.” (rekomenduję). Alternatywa: „Jak wieść do Egiptu, tak zadrżą na wieść o Tyrze.” Uzasadnienie: כאשר־שמע למצרים יחילו כשמע צר ׃. Status: YELLOW.\n\n### YELLOW 6 — Przejdźcie do Tarszisz, zawodźci… (werset szóstym)\nPropozycja: „Przejdźcie do Tarszisz, zawodźcie, mieszkańcy wybrzeża!” (rekomenduję). Alternatywa: „Przeprawcie się do Tarszisz, zawodźcie, mieszkańcy wyspy!” Uzasadnienie: עברו תרשישה הילילו ישבי אי ׃. Status: YELLOW.\n\n### YELLOW 7 — Czy to wasze rozradowane miasto,… (werset siódmym)\nPropozycja: „Czy to wasze rozradowane miasto, którego początek sięga dawnych dni, którego nogi niosły je daleko, aby tam zamieszkać?” (rekomenduję). Alternatywa: „Czy to wasz gród wesoły, którego początek od dni dawnych, którego nogi daleko go niosły, by tam mieszkał?” Uzasadnienie: הזאת לכם עליזה מימי־קדם קדמתה יבלוה רגליה מרחוק לגור ׃. Status: YELLOW.\n\n### YELLOW 8 — Kto postanowił to przeciw Tyrowi… (werset ósmym)\nPropozycja: „Kto postanowił to przeciw Tyrowi, rozdającemu korony, którego kupcy byli książętami, a handlarze dostojnikami ziemi?” (rekomenduję). Alternatywa: „Kto uradził to przeciw Tyrowi, koronującemu, którego kupcy książętami, a handlarze jego dostojnikami ziemi?” Uzasadnienie: מי יעץ זאת על־צר המעטירה אשר סחריה שרים כנעניה נכבדי־ארץ ׃. Status: YELLOW.\n\n### YELLOW 9 — PAN Zastępów postanowił to, aby… (werset dziewiątym)\nPropozycja: „PAN Zastępów postanowił to, aby zhańbić pychę wszelkiej świetności i poniżyć wszystkich dostojników ziemi.” (rekomenduję). Alternatywa: „PAN Zastępów uradził to, by zhańbić pychę wszelkiej ozdoby i poniżyć wszystkich dostojników ziemi.” Uzasadnienie: יהוה צבאות יעצה לחלל גאון כל־צבי להקל כל־נכבדי־ארץ ׃. Status: YELLOW.\n\n### YELLOW 10 — Przejdź przez swoją ziemię jak N… (werset dziesiątym)\nPropozycja: „Przejdź przez swoją ziemię jak Nil, córko Tarszisz; nie ma już ograniczenia.” (rekomenduję). Alternatywa: „Przelej się przez ziemię swoją jak Nil, córko Tarszisz; nie ma już pasa.” Uzasadnienie: עברי ארצך כיאר בת־תרשיש אין מזח עוד ׃. Status: YELLOW.\n\n### YELLOW 11 — Wyciągnął rękę nad morze, wstrzą… (werset jedenastym)\nPropozycja: „Wyciągnął rękę nad morze, wstrząsnął królestwami; PAN rozkazał przeciw Kanaanowi, aby zniszczyć jego twierdze.” (rekomenduję). Alternatywa: „Rękę swoją wyciągnął na morze, zatrząsł królestwami; PAN przykazał przeciw Kanaanowi, by zburzyć twierdze jego.” Uzasadnienie: ידו נטה על־הים הרגיז ממלכות יהוה צוה אל־כנען לשמד מעזניה ׃. Status: YELLOW.\n\n### YELLOW 12 — I powiedział: Nie będziesz już s… (werset dwunastym)\nPropozycja: „I powiedział: Nie będziesz już się radować, uciskana dziewico, córko Sydonu. Wstań, przejdź do Kittim; także tam nie będziesz miała odpoczynku.” (rekomenduję). Alternatywa: „I rzekł: Nie będziesz się więcej weselić, zgwałcona dziewico, córko Sydonu; wstań, przepraw się do Kittim, i tam nie będziesz miała spoczynku.” Uzasadnienie: ויאמר לא־תוסיפי עוד לעלוז המעשקה בתולת בת־צידון כתיים [ketiw] כתים [qere] קומי עברי גם־שם לא־ינוח לך ׃. Status: YELLOW.\n\n### YELLOW 13 — Oto ziemia Chaldejczyków; ten lu… (werset trzynastym)\nPropozycja: „Oto ziemia Chaldejczyków; ten lud nie istniał. Asyria przeznaczyła ją dla mieszkańców pustyni. Wznieśli swoje wieże oblężnicze, zburzyli jej pałace, uczynili ją ruiną.” (rekomenduję). Alternatywa: „Oto ziemia chaldejska: lud ten nie był; Asyria założyła ją dla dzikich mieszkańców pustyni; postawili wieże swoje, zburzyli pałace jego, obrócili go w ruinę.” Uzasadnienie: הן ׀ ארץ כשדים זה העם לא היה אשור יסדה לציים הקימו בחיניו [ketiw] בחוניו [qere] עררו ארמנותיה שמה למפלה ׃. Status: YELLOW.\n\n### YELLOW 14 — Zawodźcie, okręty Tarszisz, bo z… (werset czternastym)\nPropozycja: „Zawodźcie, okręty Tarszisz, bo zniszczono waszą twierdzę.” (rekomenduję). Alternatywa: „Zawyjcie, okręty Tarszisz, bo spustoszona jest twierdza wasza.” Uzasadnienie: הילילו אניות תרשיש כי שדד מעזכן ׃ ס. Status: YELLOW.\n\n### YELLOW 15 — I stanie się w owym dniu: Tyr zo… (werset piętnastym)\nPropozycja: „I stanie się w owym dniu: Tyr zostanie zapomniany na siedemdziesiąt lat, jak dni jednego króla. Po upływie siedemdziesięciu lat stanie się Tyrowi jak w pieśni o nierządnicy:” (rekomenduję). Alternatywa: „I owego dnia Tyr zapomniany będzie przez siedemdziesiąt lat, jak dni króla jednego; po siedemdziesięciu latach będzie Tyrowi jak pieśń nierządnicy:” Uzasadnienie: והיה ביום ההוא ונשכחת צר שבעים שנה כימי מלך אחד מקץ שבעים שנה יהיה לצר כשירת הזונה ׃. Status: YELLOW.\n\n### YELLOW 16 — Weź lirę, obejdź miasto, zapomni… (werset szesnastym)\nPropozycja: „Weź lirę, obejdź miasto, zapomniana nierządnico; graj pięknie, śpiewaj wiele pieśni, aby o tobie pamiętano.” (rekomenduję). Alternatywa: „Weź harfę, obchodź miasto, nierządnico zapomniana; graj dobrze, śpiewaj wiele, by cię wspominano.” Uzasadnienie: קחי כנור סבי עיר זונה נשכחה היטיבי נגן הרבי־שיר למען תזכרי ׃. Status: YELLOW.\n\n### YELLOW 17 — I stanie się po upływie siedemdz… (werset siedemnastym)\nPropozycja: „I stanie się po upływie siedemdziesięciu lat: PAN nawiedzi Tyr; i wróci do swojej zapłaty nierządnicy, i będzie uprawiać nierząd ze wszystkimi królestwami ziemi na obliczu ziemi.” (rekomenduję). Alternatywa: „I po siedemdziesięciu latach PAN nawiedzi Tyr, a on wróci do zarobku swego i będzie nierządnicą wobec wszystkich królestw ziemi na obliczu ziemi.” Uzasadnienie: והיה מקץ ׀ שבעים שנה יפקד יהוה את־צר ושבה לאתננה וזנתה את־כל־ממלכות הארץ על־פני האדמה ׃. Status: YELLOW.\n\n### YELLOW 18 — I jej handel i jej zapłata będą… (werset osiemnastym)\nPropozycja: „I jej handel i jej zapłata będą święte dla PANA; nie będą gromadzone ani przechowywane, bo jej handel będzie dla mieszkających przed PANEM, aby jedli do sytości i mieli trwałe okrycie.” (rekomenduję). Alternatywa: „I handel jego i zarobek jego święte będą PANU; nie będzie zbierany ani chowany, bo handel jego będzie dla mieszkających przed PANEM, na jedzenie do sytości i na okrycie trwałe.” Uzasadnienie: והיה סחרה ואתננה קדש ליהוה לא יאצר ולא יחסן כי לישבים לפני יהוה יהיה סחרה לאכל לשבעה ולמכסה עתיק ׃ פ. Status: YELLOW.\n\n### YELLOW 19 — מַשָּׂא צֹר (werset pierwszy)\nPropozycja: „Wyrocznia o Tyrze” (rekomenduję). Alternatywa: „Brzemię Tyru”. Uzasadnienie: מַשָּׂא (lemat Strong 4853 b) znaczy „brzemię, wyrocznia”; propozycja wybiera „wyrocznia” jako nagłówek mowy, jak w rozdziałach dziewiętnastym i dwudziestym drugim Księgi Izajasza. צֹר (lemat Strong 6865) oddano „Tyr” w polskiej formie ustalonej. Status: YELLOW.\n\n### YELLOW 20 — שֻׁדַּד מִבַּיִת מִבּוֹא מֵאֶרֶץ כִּתִּים נִגְלָה לָמוֹ (werset pierwszy)\nPropozycja: „bo zniszczono go tak, że nie ma domu ani wejścia; z ziemi Kittim zostało im objawione” (rekomenduję). Alternatywa: „bo spustoszone jest, bez domu i bez przystępu; z ziemi Kittim objawiono im”. Uzasadnienie: שֻׁדַּד (lemat Strong 7703) to „został zniszczony, spustoszony”; מִבַּיִת מִבּוֹא dosłownie „od domu, od wejścia”, czyli bez domu i bez wejścia. נִגְלָה לָמוֹ (lemat Strong 1540) „zostało im objawione” bez nazwanego podmiotu; propozycja nie dopisuje, co dokładnie objawiono. Status: YELLOW.\n\n### YELLOW 21 — יֹשְׁבֵי אִי (wersety drugi i szósty)\nPropozycja: „mieszkańcy wybrzeża” (rekomenduję). Alternatywa: „mieszkańcy wyspy”. Uzasadnienie: אִי (lemat Strong 339) znaczy „wyspa, wybrzeże, kraina nadmorska”. Propozycja wybiera „wybrzeże” dla mieszkańców Tyru i Sydonu; alternatywa trzyma dosłowne „wyspy”. דֹּמּוּ w wersecie drugim oddano „Umilknijcie”. Status: YELLOW.\n\n### YELLOW 22 — סֹחֵר צִידוֹן עֹבֵר יָם מִלְאוּךְ (werset drugi)\nPropozycja: „kupcy Sydonu, żeglujący po morzu, napełniali cię” (rekomenduję). Alternatywa: „kupiec Sydonu, pływający po morzu, napełniał cię”. Uzasadnienie: סֹחֵר (lemat Strong 5503) stoi w liczbie pojedynczej zbiorowej, a מִלְאוּךְ (lemat Strong 4390) w liczbie mnogiej „napełniali cię”; propozycja uzgadnia podmiot jako „kupcy”, alternatywa trzyma liczbę pojedynczą. עֹבֵר יָם dosłownie „przechodzący morze”. Status: YELLOW.\n\n### YELLOW 23 — זֶרַע שִׁחֹר קְצִיר יְאֹר תְּבוּאָתָהּ וַתְּהִי סְחַר גּוֹיִם (werset trzeci)\nPropozycja: „ziarno Szichoru, żniwo Nilu, było jego dochodem; i stał się targowiskiem narodów” (rekomenduję). Alternatywa: „siew Szichoru, żniwo Nilu, było dochodem jego; i był targiem narodów”. Uzasadnienie: שִׁחֹר (lemat Strong 7883) oddano „Szichor” bez utożsamiania; יְאֹר (lemat Strong 2975) jako „Nil”, jak w rozdziale dziewiętnastym. סְחַר גּוֹיִם (lemat Strong 5505) to „handel, targowisko narodów”; zaimek żeński w תְּבוּאָתָהּ odnosi się do Tyru. Status: YELLOW.\n\n### YELLOW 24 — מָעוֹז הַיָּם oraz רוֹמַמְתִּי בְתוּלֹת (werset czwarty)\nPropozycja: „powiedziało morze, twierdza morska: Nie cierpiałam bólów porodowych ani nie urodziłam, nie wychowałam młodzieńców ani nie wychowałam dziewcząt” (rekomenduję). Alternatywa: „rzekło morze, moc morska: Nie bolałam ani nie rodziłam, nie chowałam młodzieńców ani dziewic nie wychowałam”. Uzasadnienie: מָעוֹז הַיָּם (lemat Strong 4581) to „twierdza, moc morza”. חַלְתִּי (lemat Strong 2342 a) „cierpiałam bóle porodowe”; רוֹמַמְתִּי (lemat Strong 7311 a) „wychowałam, wywyższyłam”. Mowa morza w formie żeńskiej zachowana bez dopisywania. Status: YELLOW.\n\n### YELLOW 25 — הֲזֹאת לָכֶם עַלִּיזָה מִימֵי־קֶדֶם קַדְמָתָהּ יֹבִלוּהָ רַגְלֶיהָ מֵרָחוֹק לָגוּר (werset siódmy)\nPropozycja: „Czy to wasze rozradowane miasto, którego początek sięga dawnych dni, którego nogi niosły je daleko, aby tam zamieszkać?” (rekomenduję). Alternatywa: „Czy to wasz gród wesoły, którego początek od dni dawnych, którego nogi daleko go niosły, by tam mieszkał?”. Uzasadnienie: עַלִּיזָה (lemat Strong 5947) „rozradowana, wesoła”; קַדְמָתָהּ (lemat Strong 6927) „jej początek, dawność”. יֹבִלוּהָ רַגְלֶיהָ dosłownie „jej nogi ją niosły”; obraz zachowano. Status: YELLOW.\n\n### YELLOW 26 — הַמַּעֲטִירָה oraz כִּנְעָנֶיהָ (werset ósmy)\nPropozycja: „przeciw Tyrowi, rozdającemu korony, którego kupcy byli książętami, a handlarze dostojnikami ziemi” (rekomenduję). Alternatywa: „przeciw Tyrowi, koronującemu, którego kupcy książętami, a handlarze jego dostojnikami ziemi”. Uzasadnienie: הַמַּעֲטִירָה (lemat Strong 5849 b) to „koronująca, rozdająca korony”; forma żeńska odnosi się do Tyru. כִּנְעָנֶיהָ (lemat Strong 3667 b) znaczy „jej handlarze” i gra z nazwą Kanaan; propozycja oddaje sens handlowy bez dopisywania gry słów do Przekładu. Status: YELLOW.\n\n### YELLOW 27 — לְחַלֵּל גְּאוֹן כָּל־צְבִי לְהָקֵל כָּל־נִכְבַּדֵּי־אָרֶץ (werset dziewiąty)\nPropozycja: „aby zhańbić pychę wszelkiej świetności i poniżyć wszystkich dostojników ziemi” (rekomenduję). Alternatywa: „by zhańbić pychę wszelkiej ozdoby i poniżyć wszystkich dostojników ziemi”. Uzasadnienie: לְחַלֵּל (lemat Strong 2490 c) to „zhańbić, sprofanować”; צְבִי (lemat Strong 6643 a) „świetność, ozdoba, chwała”. לְהָקֵל (lemat Strong 7043) „poniżyć, uczynić lekkim”. יְהוָה צְבָאוֹת יְעָצָהּ oddano „PAN Zastępów postanowił to”. Status: YELLOW.\n\n### YELLOW 28 — עִבְרִי אַרְצֵךְ כַּיְאֹר בַּת־תַּרְשִׁישׁ אֵין מֵזַח עוֹד (werset dziesiąty)\nPropozycja: „Przejdź przez swoją ziemię jak Nil, córko Tarszisz; nie ma już ograniczenia” (rekomenduję). Alternatywa: „Przelej się przez ziemię swoją jak Nil, córko Tarszisz; nie ma już pasa”. Uzasadnienie: מֵזַח (lemat Strong 4206 a) to „pas, więź, ograniczenie”; propozycja czyta sens przenośny braku hamulca, alternatywa dosłowny „pas”. כַּיְאֹר „jak Nil” zachowano; adresatka בַּת־תַּרְשִׁישׁ „córko Tarszisz” bez dopisywania, kim jest. Status: YELLOW.\n\n### YELLOW 29 — צִוָּה אֶל־כְּנַעַן לַשְׁמִד מָעֻזְנֶיהָ (werset jedenasty)\nPropozycja: „PAN rozkazał przeciw Kanaanowi, aby zniszczyć jego twierdze” (rekomenduję). Alternatywa: „PAN przykazał przeciw Kanaanowi, by zburzyć twierdze jego”. Uzasadnienie: מָעֻזְנֶיהָ (lemat Strong 4581) to rzadka forma mnoga „jej twierdze”; zaimek żeński odnosi się do Kanaanu lub Tyru. יָדוֹ נָטָה עַל־הַיָּם הִרְגִּיז מַמְלָכוֹת oddano „Wyciągnął rękę nad morze, wstrząsnął królestwami” bez nazywania podmiotu ponad to, co mówi werset. Status: YELLOW.\n\n### YELLOW 30 — כתיים [ketiw] / כִּתִּים [qere] (werset dwunasty)\nPropozycja: „Wstań, przejdź do Kittim; także tam nie będziesz miała odpoczynku” (za qere) (rekomenduję). Alternatywa: „Wstań, przejdź do Kittejczyków; także tam nie będziesz miała odpoczynku” (za ketiw). Uzasadnienie: W źródle WLC/OSHB ketiw כתיים, qere כִּתִּים (lemat Strong 3794). Przekład idzie za qere „Kittim”, jak w wersecie pierwszym; ketiw odnotowano w warstwie Oryginał. הַמְעֻשָּׁקָה בְתוּלַת בַּת־צִידוֹן oddano „uciskana dziewico, córko Sydonu” bez wygładzania. Status: YELLOW.\n\n### YELLOW 31 — בחיניו [ketiw] / בַּחוּנָיו [qere] oraz לְצִיִּים (werset trzynasty)\nPropozycja: „Asyria przeznaczyła ją dla mieszkańców pustyni. Wznieśli swoje wieże oblężnicze, zburzyli jej pałace, uczynili ją ruiną” (za qere) (rekomenduję). Alternatywa: „Asyria założyła ją dla dzikich mieszkańców pustyni; postawili wieże swoje, zburzyli pałace jego, obrócili go w ruinę” (za ketiw). Uzasadnienie: W źródle WLC/OSHB ketiw בחיניו, qere בַּחוּנָיו (lemat Strong 971, „wieże oblężnicze”); Przekład idzie za qere, ketiw odnotowano w warstwie Oryginał. לְצִיִּים (lemat Strong 6728) to „dla mieszkańców pustyni, dzikich stworzeń pustynnych”; propozycja wybiera mieszkańców. זֶה הָעָם לֹא הָיָה oddano „ten lud nie istniał” bez dopisywania, o który lud chodzi; עֹרְרוּ (lemat Strong 6209) „zburzyli, ogołocili”. Status: YELLOW.\n\n### YELLOW 32 — שִׁבְעִים שָׁנָה כִּימֵי מֶלֶךְ אֶחָד oraz שִׁירַת הַזּוֹנָה (werset piętnasty)\nPropozycja: „Tyr zostanie zapomniany na siedemdziesiąt lat, jak dni jednego króla… jak w pieśni o nierządnicy” (rekomenduję). Alternatywa: „Tyr zapomniany będzie przez siedemdziesiąt lat, jak dni króla jednego… jak pieśń nierządnicy”. Uzasadnienie: שִׁבְעִים שָׁנָה (lematy Strong 7657 i 8141) oddano słownie „siedemdziesiąt lat”, jak liczby w całym Przekładzie. כִּימֵי מֶלֶךְ אֶחָד „jak dni jednego króla” bez dopisywania, którego króla. שִׁירַת הַזּוֹנָה (lematy Strong 7892 b i 2181) „pieśń nierządnicy”; obraz zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 33 — וְשָׁבָה לְאֶתְנַנָּהּ וְזָנְתָה אֶת־כָּל־מַמְלְכוֹת הָאָרֶץ (werset siedemnasty)\nPropozycja: „i wróci do swojej zapłaty nierządnicy, i będzie uprawiać nierząd ze wszystkimi królestwami ziemi na obliczu ziemi” (rekomenduję). Alternatywa: „a on wróci do zarobku swego i będzie nierządnicą wobec wszystkich królestw ziemi na obliczu ziemi”. Uzasadnienie: אֶתְנַן (lemat Strong 868) to zapłata nierządnicy; וְזָנְתָה (lemat Strong 2181) „będzie uprawiać nierząd”. Propozycja trzyma ostry obraz bez wygładzania. יִפְקֹד יְהוָה אֶת־צֹר oddano „PAN nawiedzi Tyr”. Status: YELLOW.\n\n### YELLOW 34 — קֹדֶשׁ לַיהוָה לֹא יֵאָצֵר וְלֹא יֵחָסֵן oraz מְכַסֶּה עָתִיק (werset osiemnasty)\nPropozycja: „jej handel i jej zapłata będą święte dla PANA; nie będą gromadzone ani przechowywane… aby jedli do sytości i mieli trwałe okrycie” (rekomenduję). Alternatywa: „handel jego i zarobek jego święte będą PANU; nie będzie zbierany ani chowany… na jedzenie do sytości i na okrycie trwałe”. Uzasadnienie: קֹדֶשׁ לַיהוָה (lematy Strong 6944 i 3068) „święte dla PANA”; לֹא יֵאָצֵר וְלֹא יֵחָסֵן (lematy Strong 686 i 2630) „nie będzie gromadzone ani przechowywane”. מְכַסֶּה עָתִיק (lematy Strong 4374 i 6266) to „trwałe, wyborne okrycie”. לַיֹּשְׁבִים לִפְנֵי יְהוָה oddano „dla mieszkających przed PANEM” bez dopisywania doktryny. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano, Przekład za qere."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.23.1",
+      "id": "refl.ISA.23",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Handel i duma nie są ostateczne; nawet zysk Tyru może stać się święty i służyć mieszkającym przed PANEM. Pytania: Co w tym rozdziale Bóg mówi do mojego serca? Gdzie szukam schronienia zamiast ufać PANU? Jaki jeden krok posłuszeństwa mogę uczynić dziś? Gest na dziś: zatrzymaj się w ciszy, przeczytaj rozdział jeszcze raz i powierz PANU jedną sprawę, którą próbowałeś rozwiązać własną siłą. Modlitwa: PANIE, naucz mnie ufać Tobie i słuchać Twojego słowa. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się zawodzeniem okrętów nad Tyrem bez domu i wejścia, a kończy handlem świętym dla PANA, który nie jest gromadzony ani przechowywany, lecz służy mieszkającym przed PANEM na jedzenie do sytości i trwałe okrycie. Po drodze PAN Zastępów hańbi pychę wszelkiej świetności i poniża dostojników ziemi, a Tyr po siedemdziesięciu latach zapomnienia wraca do dawnej zapłaty. Sąd nad pychą handlu i święte przeznaczenie jego owocu stoją obok siebie bez wygładzania.\n\nPytania: Czy moja świetność jest pychą, którą PAN poniża? Czy gromadzę i przechowuję, czy mój handel służy mieszkającym przed PANEM? Czy po latach zapomnienia wracam do dawnych dróg?\n\nGest na dziś: Nazwij dziś jedną rzecz, którą gromadzisz tylko dla siebie, i przeznacz ją konkretnie komuś na jedzenie lub okrycie.\n\nModlitwa: PANIE Zastępów, zhańb pychę mojej świetności i naucz mnie, by to, co zarabiam, było święte dla Ciebie i służyło ludziom przed Twoim obliczem. Amen.\n\n---"
     }
   ],
   "variants": [],

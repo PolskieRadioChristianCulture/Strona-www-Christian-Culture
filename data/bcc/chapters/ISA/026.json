@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 26",
   "expectedVerseCount": 21,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.54.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,51 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA20-ISA29"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/26/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/26/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Pieśń ufności i zmartwychwstania",
+      "title": "Pieśń w ziemi Judy: miasto warowne i otwarte bramy",
       "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Poniżone miasto wyniosłe i prosta droga sprawiedliwego",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Oczekiwanie PANA i sądy na ziemi",
+      "startVerse": 8,
+      "endVerse": 11
+    },
+    {
+      "title": "Pokój od PANA i inni panowie",
+      "startVerse": 12,
+      "endVerse": 13
+    },
+    {
+      "title": "Umarli, którzy nie powstaną, i pomnożony naród",
+      "startVerse": 14,
+      "endVerse": 15
+    },
+    {
+      "title": "Ucisk, bóle rodzenia i wiatr",
+      "startVerse": 16,
+      "endVerse": 18
+    },
+    {
+      "title": "Twoi umarli ożyją",
+      "startVerse": 19,
+      "endVerse": 19
+    },
+    {
+      "title": "Ukryj się, aż przejdzie gniew",
+      "startVerse": 20,
       "endVerse": 21
     }
   ],
@@ -34,7 +69,7 @@
     {
       "id": "ISA.26.1",
       "number": 1,
-      "text": "W tym dniu zaśpiewają tę pieśń w ziemi Judy: Mamy miasto warowne; zbawienie ustanowił jako mury i wał.",
+      "text": "W owym dniu pieśń ta będzie śpiewana w ziemi Judy: Miasto warowne mamy; zbawienie ustanowi On jako mury i przedmurze.",
       "sourceRefs": [
         "orig.ISA.26.1"
       ]
@@ -42,7 +77,7 @@
     {
       "id": "ISA.26.2",
       "number": 2,
-      "text": "Otwórzcie bramy, niech wejdzie naród sprawiedliwy, strzegący wierności.",
+      "text": "Otwórzcie bramy, niech wejdzie naród sprawiedliwy, dochowujący wierności.",
       "sourceRefs": [
         "orig.ISA.26.2"
       ]
@@ -50,7 +85,7 @@
     {
       "id": "ISA.26.3",
       "number": 3,
-      "text": "Umysł oparty na Tobie zachowasz w pokoju, w pokoju, bo Tobie ufa.",
+      "text": "Zamysł oparty na Tobie zachowasz w pokoju, pokoju, bo Tobie ufa.",
       "sourceRefs": [
         "orig.ISA.26.3"
       ]
@@ -58,7 +93,7 @@
     {
       "id": "ISA.26.4",
       "number": 4,
-      "text": "Ufajcie PANU na wieki, bo w PANU, PANU jest Skała wieków.",
+      "text": "Ufajcie PANU na wieki, bo PAN, PAN jest Skałą wieków.",
       "sourceRefs": [
         "orig.ISA.26.4"
       ]
@@ -66,7 +101,7 @@
     {
       "id": "ISA.26.5",
       "number": 5,
-      "text": "Bo poniżył mieszkających na wysokości, miasto wyniosłe; strąca je, strąca aż do ziemi, powala aż do prochu.",
+      "text": "Bo poniżył mieszkańców wysokości, miasto wyniosłe; poniży je, poniży aż do ziemi, strąci je aż do prochu.",
       "sourceRefs": [
         "orig.ISA.26.5"
       ]
@@ -74,7 +109,7 @@
     {
       "id": "ISA.26.6",
       "number": 6,
-      "text": "Deptać je będzie noga, stopy ubogiego, kroki nędzarzy.",
+      "text": "Podepcze je noga, stopy ubogiego, kroki nędzarzy.",
       "sourceRefs": [
         "orig.ISA.26.6"
       ]
@@ -82,7 +117,7 @@
     {
       "id": "ISA.26.7",
       "number": 7,
-      "text": "Ścieżka sprawiedliwego jest prosta; Ty, Prawy, wyrównujesz drogę sprawiedliwego.",
+      "text": "Droga sprawiedliwego jest prosta; Ty, Prawy, wyrównujesz ścieżkę sprawiedliwego.",
       "sourceRefs": [
         "orig.ISA.26.7"
       ]
@@ -90,7 +125,7 @@
     {
       "id": "ISA.26.8",
       "number": 8,
-      "text": "Także na drodze Twoich sądów, PANIE, oczekiwaliśmy Cię; ku Twojemu imieniu i ku Twojej pamięci pragnie dusza.",
+      "text": "Także na drodze Twoich sądów, PANIE, oczekiwaliśmy Ciebie; Twoje imię i Twoja pamięć są pragnieniem duszy.",
       "sourceRefs": [
         "orig.ISA.26.8"
       ]
@@ -98,7 +133,7 @@
     {
       "id": "ISA.26.9",
       "number": 9,
-      "text": "Dusza moja pragnie Cię nocą, duch mój we mnie szuka Cię gorliwie; bo gdy Twoje sądy są na ziemi, mieszkańcy świata uczą się sprawiedliwości.",
+      "text": "Moja dusza pragnie Ciebie w nocy, także mój duch we mnie szuka Cię o świcie; bo gdy Twoje sądy są na ziemi, mieszkańcy świata uczą się sprawiedliwości.",
       "sourceRefs": [
         "orig.ISA.26.9"
       ]
@@ -106,7 +141,7 @@
     {
       "id": "ISA.26.10",
       "number": 10,
-      "text": "Gdy bezbożny doznaje łaski, nie uczy się sprawiedliwości; w ziemi prawości czyni nieprawość i nie widzi majestatu PANA.",
+      "text": "Gdy bezbożny doznaje łaski, nie uczy się sprawiedliwości; w ziemi prawości postępuje przewrotnie i nie widzi majestatu PANA.",
       "sourceRefs": [
         "orig.ISA.26.10"
       ]
@@ -114,7 +149,7 @@
     {
       "id": "ISA.26.11",
       "number": 11,
-      "text": "PANIE, Twoja ręka jest podniesiona, lecz oni nie widzą; zobaczą gorliwość o lud i zawstydzą się; tak, ogień pochłonie Twoich przeciwników.",
+      "text": "PANIE, Twoja ręka jest podniesiona, lecz oni nie widzą; zobaczą gorliwość o lud i zawstydzą się; także ogień pochłonie Twoich przeciwników.",
       "sourceRefs": [
         "orig.ISA.26.11"
       ]
@@ -122,7 +157,7 @@
     {
       "id": "ISA.26.12",
       "number": 12,
-      "text": "PANIE, ustanowisz nam pokój, bo także wszystkie nasze dzieła Ty dla nas uczyniłeś.",
+      "text": "PANIE, ustanowisz nam pokój, bo także wszystkie nasze dzieła dokonałeś dla nas.",
       "sourceRefs": [
         "orig.ISA.26.12"
       ]
@@ -130,7 +165,7 @@
     {
       "id": "ISA.26.13",
       "number": 13,
-      "text": "PANIE, nasz Boże, panowali nad nami inni panowie oprócz Ciebie; lecz tylko Twoje imię wspominamy.",
+      "text": "PANIE, Boże nasz, inni panowie niż Ty panowali nad nami; lecz tylko przy Tobie wspominamy Twoje imię.",
       "sourceRefs": [
         "orig.ISA.26.13"
       ]
@@ -138,7 +173,7 @@
     {
       "id": "ISA.26.14",
       "number": 14,
-      "text": "Umarli nie ożyją, cienie nie powstaną; dlatego nawiedziłeś ich i zniszczyłeś, zgładziłeś wszelką pamięć o nich.",
+      "text": "Umarli nie ożyją, cienie zmarłych nie powstaną; dlatego nawiedziłeś i wytępiłeś ich, i zgładziłeś wszelką pamięć o nich.",
       "sourceRefs": [
         "orig.ISA.26.14"
       ]
@@ -146,7 +181,7 @@
     {
       "id": "ISA.26.15",
       "number": 15,
-      "text": "Rozmnożyłeś naród, PANIE, rozmnożyłeś naród, zostałeś uwielbiony; rozszerzyłeś wszystkie granice ziemi.",
+      "text": "Pomnożyłeś naród, PANIE, pomnożyłeś naród, wsławiłeś się; rozszerzyłeś wszystkie krańce ziemi.",
       "sourceRefs": [
         "orig.ISA.26.15"
       ]
@@ -154,7 +189,7 @@
     {
       "id": "ISA.26.16",
       "number": 16,
-      "text": "PANIE, w ucisku szukali Cię; wylewali szept, gdy ich karciłeś.",
+      "text": "PANIE, w ucisku szukali Cię; wylewali szept, gdy Twoje karcenie było nad nimi.",
       "sourceRefs": [
         "orig.ISA.26.16"
       ]
@@ -162,7 +197,7 @@
     {
       "id": "ISA.26.17",
       "number": 17,
-      "text": "Jak brzemienna zbliżająca się do porodu wije się i krzyczy w bólach, tak byliśmy przed Tobą, PANIE.",
+      "text": "Jak brzemienna, gdy zbliża się poród, wije się i krzyczy w bólach, tak byliśmy przed Tobą, PANIE.",
       "sourceRefs": [
         "orig.ISA.26.17"
       ]
@@ -170,7 +205,7 @@
     {
       "id": "ISA.26.18",
       "number": 18,
-      "text": "Poczęliśmy, wijemy się, jakbyśmy rodzili wiatr; nie dokonaliśmy zbawienia na ziemi i nie padli mieszkańcy świata.",
+      "text": "Byliśmy brzemienni, wijaliśmy się, jakbyśmy rodzili wiatr; nie dokonaliśmy zbawienia ziemi, a mieszkańcy świata nie upadli.",
       "sourceRefs": [
         "orig.ISA.26.18"
       ]
@@ -178,7 +213,7 @@
     {
       "id": "ISA.26.19",
       "number": 19,
-      "text": "Twoi umarli ożyją, moje zwłoki powstaną. Obudźcie się i śpiewajcie radośnie, mieszkający w prochu! Bo Twoja rosa jest rosą świateł, a ziemia wyda cienie.",
+      "text": "Twoi umarli ożyją, moje zwłoki powstaną. Obudźcie się i śpiewajcie radośnie, mieszkańcy prochu! Bo Twoja rosa jest rosą świateł, a ziemia wyda cienie zmarłych.",
       "sourceRefs": [
         "orig.ISA.26.19"
       ]
@@ -186,7 +221,7 @@
     {
       "id": "ISA.26.20",
       "number": 20,
-      "text": "Idź, mój ludu, wejdź do swoich komnat i zamknij za sobą drzwi; ukryj się na krótką chwilę, aż przeminie gniew.",
+      "text": "Idź, mój ludu, wejdź do swoich komór i zamknij za sobą drzwi; ukryj się na krótką chwilę, aż przejdzie gniew.",
       "sourceRefs": [
         "orig.ISA.26.20"
       ]
@@ -194,7 +229,7 @@
     {
       "id": "ISA.26.21",
       "number": 21,
-      "text": "Bo oto PAN wychodzi ze swego miejsca, aby nawiedzić nieprawość mieszkańca ziemi przeciw niemu; ziemia odsłoni swoją krew i nie zakryje już swoich zabitych.",
+      "text": "Bo oto PAN wychodzi ze swojego miejsca, aby nawiedzić nieprawość mieszkańców ziemi na nich; ziemia odsłoni swoją krew i nie zakryje już swoich zabitych.",
       "sourceRefs": [
         "orig.ISA.26.21"
       ]
@@ -204,121 +239,121 @@
     {
       "id": "orig.ISA.26.1",
       "verseNumber": 1,
-      "text": "בַּיּ֣וֹם הַה֔וּא יוּשַׁ֥ר הַשִּׁיר הַזֶּ֖ה בְּאֶ֣רֶץ יְהוּדָ֑ה עִ֣יר עָז לָ֔נוּ יְשׁוּעָ֥ה יָשִׁ֖ית חוֹמ֥וֹת וָחֵֽל Lematy: בַּיּ֣וֹם (3117) ; הַה֔וּא (1931) ; יוּשַׁ֥ר (7891) ; הַשִּׁיר (7892 a) ; הַזֶּ֖ה (2088) ; בְּאֶ֣רֶץ (776) ; יְהוּדָ֑ה (3063) ; עִ֣יר (5892 b) ; עָז (5794) ; לָ֔נוּ (l) ; יְשׁוּעָ֥ה (3444) ; יָשִׁ֖ית (7896) ; חוֹמ֥וֹת (2346) ; וָחֵֽל (2426)."
+      "text": "בַּיּ֣וֹם הַה֔וּא יוּשַׁ֥ר הַשִּׁיר־הַזֶּ֖ה בְּאֶ֣רֶץ יְהוּדָ֑ה עִ֣יר עָז־לָ֔נוּ יְשׁוּעָ֥ה יָשִׁ֖ית חוֹמ֥וֹת וָחֵֽל ׃ Lematy i morfologia: בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֔וּא (d/1931; HTd/Pp3ms); יוּשַׁ֥ר (7891; HVHi3ms); הַשִּׁיר (d/7892 a; HTd/Ncbsa); הַזֶּ֖ה (d/2088; HTd/Pdxms); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); יְהוּדָ֑ה (3063; HNp); עִ֣יר (5892 b; HNcfsc); עָז (5794; HNcmsa); לָ֔נוּ (l; HR/Sp1cp); יְשׁוּעָ֥ה (3444; HNcfsa); יָשִׁ֖ית (7896; HVqi3ms); חוֹמ֥וֹת (2346; HNcfpa); וָחֵֽל (c/2426; HC/Ncmsa)."
     },
     {
       "id": "orig.ISA.26.2",
       "verseNumber": 2,
-      "text": "פִּתְח֖וּ שְׁעָרִ֑ים וְיָבֹ֥א גוֹי צַדִּ֖יק שֹׁמֵ֥ר אֱמֻנִֽים Lematy: פִּתְח֖וּ (6605 a) ; שְׁעָרִ֑ים (8179) ; וְיָבֹ֥א (935) ; גוֹי (1471 a) ; צַדִּ֖יק (6662) ; שֹׁמֵ֥ר (8104) ; אֱמֻנִֽים (529)."
+      "text": "פִּתְח֖וּ שְׁעָרִ֑ים וְיָבֹ֥א גוֹי־צַדִּ֖יק שֹׁמֵ֥ר אֱמֻנִֽים ׃ Lematy i morfologia: פִּתְח֖וּ (6605 a; HVqv2mp); שְׁעָרִ֑ים (8179; HNcmpa); וְיָבֹ֥א (c/935; HC/Vqi3ms); גוֹי (1471 a; HNcmsa); צַדִּ֖יק (6662; HAamsa); שֹׁמֵ֥ר (8104; HVqrmsa); אֱמֻנִֽים (529; HNcmpa)."
     },
     {
       "id": "orig.ISA.26.3",
       "verseNumber": 3,
-      "text": "יֵ֣צֶר סָמ֔וּךְ תִּצֹּ֖ר שָׁל֣וֹם שָׁל֑וֹם כִּ֥י בְךָ֖ בָּטֽוּחַ Lematy: יֵ֣צֶר (3336) ; סָמ֔וּךְ (5564) ; תִּצֹּ֖ר (5341) ; שָׁל֣וֹם (7965) ; שָׁל֑וֹם (7965) ; כִּ֥י (3588 a) ; בְךָ֖ (b) ; בָּטֽוּחַ (982)."
+      "text": "יֵ֣צֶר סָמ֔וּךְ תִּצֹּ֖ר שָׁל֣וֹם ׀ שָׁל֑וֹם כִּ֥י בְךָ֖ בָּטֽוּחַ ׃ Lematy i morfologia: יֵ֣צֶר (3336; HNcmsa); סָמ֔וּךְ (5564; HVqsmsa); תִּצֹּ֖ר (5341; HVqi2ms); שָׁל֣וֹם (7965; HNcmsa); שָׁל֑וֹם (7965; HNcmsa); כִּ֥י (3588 a; HC); בְךָ֖ (b; HR/Sp2ms); בָּטֽוּחַ (982; HVqsmsa)."
     },
     {
       "id": "orig.ISA.26.4",
       "verseNumber": 4,
-      "text": "בִּטְח֥וּ בַֽיהוָ֖ה עֲדֵי עַ֑ד כִּ֚י בְּיָ֣הּ יְהוָ֔ה צ֖וּר עוֹלָמִֽים Lematy: בִּטְח֥וּ (982) ; בַֽיהוָ֖ה (3068) ; עֲדֵי (5704) ; עַ֑ד (5703) ; כִּ֚י (3588 a) ; בְּיָ֣הּ (3050) ; יְהוָ֔ה (3068) ; צ֖וּר (6697) ; עוֹלָמִֽים (5769)."
+      "text": "בִּטְח֥וּ בַֽיהוָ֖ה עֲדֵי־עַ֑ד כִּ֚י בְּיָ֣הּ יְהוָ֔ה צ֖וּר עוֹלָמִֽים ׃ Lematy i morfologia: בִּטְח֥וּ (982; HVqv2mp); בַֽיהוָ֖ה (b/3068; HR/Np); עֲדֵי (5704; HR); עַ֑ד (5703; HNcmsa); כִּ֚י (3588 a; HC); בְּיָ֣הּ (b/3050; HR/Np); יְהוָ֔ה (3068; HNp); צ֖וּר (6697; HNcmsc); עוֹלָמִֽים (5769; HNcmpa)."
     },
     {
       "id": "orig.ISA.26.5",
       "verseNumber": 5,
-      "text": "כִּ֤י הֵשַׁח֙ יֹשְׁבֵ֣י מָר֔וֹם קִרְיָ֖ה נִשְׂגָּבָ֑ה יַשְׁפִּילֶ֤נָּה יַשְׁפִּילָהּ֙ עַד אֶ֔רֶץ יַגִּיעֶ֖נָּה עַד עָפָֽר Lematy: כִּ֤י (3588 a) ; הֵשַׁח֙ (7817) ; יֹשְׁבֵ֣י (3427) ; מָר֔וֹם (4791) ; קִרְיָ֖ה (7151) ; נִשְׂגָּבָ֑ה (7682) ; יַשְׁפִּילֶ֤נָּה (8213) ; יַשְׁפִּילָהּ֙ (8213) ; עַד (5704) ; אֶ֔רֶץ (776) ; יַגִּיעֶ֖נָּה (5060) ; עַד (5704) ; עָפָֽר (6083)."
+      "text": "כִּ֤י הֵשַׁח֙ יֹשְׁבֵ֣י מָר֔וֹם קִרְיָ֖ה נִשְׂגָּבָ֑ה יַשְׁפִּילֶ֤נָּה יַשְׁפִּילָהּ֙ עַד־אֶ֔רֶץ יַגִּיעֶ֖נָּה עַד־עָפָֽר ׃ Lematy i morfologia: כִּ֤י (3588 a; HC); הֵשַׁח֙ (7817; HVhp3ms); יֹשְׁבֵ֣י (3427; HVqrmpc); מָר֔וֹם (4791; HNcmsa); קִרְיָ֖ה (7151; HNcfsa); נִשְׂגָּבָ֑ה (7682; HVNrfsa); יַשְׁפִּילֶ֤נָּה (8213; HVhi3ms/Sp3fs); יַשְׁפִּילָהּ֙ (8213; HVhi3ms/Sp3fs); עַד (5704; HR); אֶ֔רֶץ (776; HNcbsa); יַגִּיעֶ֖נָּה (5060; HVhi3ms/Sp3fs); עַד (5704; HR); עָפָֽר (6083; HNcmsa)."
     },
     {
       "id": "orig.ISA.26.6",
       "verseNumber": 6,
-      "text": "תִּרְמְסֶ֖נָּה רָ֑גֶל רַגְלֵ֥י עָנִ֖י פַּעֲמֵ֥י דַלִּֽים Lematy: תִּרְמְסֶ֖נָּה (7429) ; רָ֑גֶל (7272) ; רַגְלֵ֥י (7272) ; עָנִ֖י (6041) ; פַּעֲמֵ֥י (6471) ; דַלִּֽים (1800)."
+      "text": "תִּרְמְסֶ֖נָּה רָ֑גֶל רַגְלֵ֥י עָנִ֖י פַּעֲמֵ֥י דַלִּֽים ׃ Lematy i morfologia: תִּרְמְסֶ֖נָּה (7429; HVqi3fs/Sp3fs); רָ֑גֶל (7272; HNcfsa); רַגְלֵ֥י (7272; HNcfdc); עָנִ֖י (6041; HAamsa); פַּעֲמֵ֥י (6471; HNcfpc); דַלִּֽים (1800; HAampa)."
     },
     {
       "id": "orig.ISA.26.7",
       "verseNumber": 7,
-      "text": "אֹ֥רַח לַצַּדִּ֖יק מֵֽישָׁרִ֑ים יָשָׁ֕ר מַעְגַּ֥ל צַדִּ֖יק תְּפַלֵּֽס Lematy: אֹ֥רַח (734) ; לַצַּדִּ֖יק (6662) ; מֵֽישָׁרִ֑ים (4339) ; יָשָׁ֕ר (3477) ; מַעְגַּ֥ל (4570) ; צַדִּ֖יק (6662) ; תְּפַלֵּֽס (6424)."
+      "text": "אֹ֥רַח לַצַּדִּ֖יק מֵֽישָׁרִ֑ים יָשָׁ֕ר מַעְגַּ֥ל צַדִּ֖יק תְּפַלֵּֽס ׃ Lematy i morfologia: אֹ֥רַח (734; HNcbsa); לַצַּדִּ֖יק (l/6662; HRd/Aamsa); מֵֽישָׁרִ֑ים (4339; HNcmpa); יָשָׁ֕ר (3477; HAamsa); מַעְגַּ֥ל (4570; HNcmsc); צַדִּ֖יק (6662; HAamsa); תְּפַלֵּֽס (6424; HVpi2ms)."
     },
     {
       "id": "orig.ISA.26.8",
       "verseNumber": 8,
-      "text": "אַ֣ף אֹ֧רַח מִשְׁפָּטֶ֛יךָ יְהוָ֖ה קִוִּינ֑וּךָ לְשִׁמְךָ֥ וּֽלְזִכְרְךָ֖ תַּאֲוַת נָֽפֶשׁ Lematy: אַ֣ף (637) ; אֹ֧רַח (734) ; מִשְׁפָּטֶ֛יךָ (4941) ; יְהוָ֖ה (3068) ; קִוִּינ֑וּךָ (6960 a) ; לְשִׁמְךָ֥ (8034) ; וּֽלְזִכְרְךָ֖ (2143) ; תַּאֲוַת (8378) ; נָֽפֶשׁ (5315)."
+      "text": "אַ֣ף אֹ֧רַח מִשְׁפָּטֶ֛יךָ יְהוָ֖ה קִוִּינ֑וּךָ לְשִׁמְךָ֥ וּֽלְזִכְרְךָ֖ תַּאֲוַת־נָֽפֶשׁ ׃ Lematy i morfologia: אַ֣ף (637; HTa); אֹ֧רַח (734; HNcbsc); מִשְׁפָּטֶ֛יךָ (4941; HNcmpc/Sp2ms); יְהוָ֖ה (3068; HNp); קִוִּינ֑וּךָ (6960 a; HVpp1cp/Sp2ms); לְשִׁמְךָ֥ (l/8034; HR/Ncmsc/Sp2ms); וּֽלְזִכְרְךָ֖ (c/l/2143; HC/R/Ncmsc/Sp2ms); תַּאֲוַת (8378; HNcfsc); נָֽפֶשׁ (5315; HNcbsa)."
     },
     {
       "id": "orig.ISA.26.9",
       "verseNumber": 9,
-      "text": "נַפְשִׁ֤י אִוִּיתִ֨יךָ֙ בַּלַּ֔יְלָה אַף רוּחִ֥י בְקִרְבִּ֖י אֲשַֽׁחֲרֶ֑ךָּ כִּ֞י כַּאֲשֶׁ֤ר מִשְׁפָּטֶ֨יךָ֙ לָאָ֔רֶץ צֶ֥דֶק לָמְד֖וּ יֹשְׁבֵ֥י תֵבֵֽל Lematy: נַפְשִׁ֤י (5315) ; אִוִּיתִ֨יךָ֙ (183) ; בַּלַּ֔יְלָה (3915) ; אַף (637) ; רוּחִ֥י (7307) ; בְקִרְבִּ֖י (7130) ; אֲשַֽׁחֲרֶ֑ךָּ (7836) ; כִּ֞י (3588 a) ; כַּאֲשֶׁ֤ר (834 d) ; מִשְׁפָּטֶ֨יךָ֙ (4941) ; לָאָ֔רֶץ (776) ; צֶ֥דֶק (6664) ; לָמְד֖וּ (3925) ; יֹשְׁבֵ֥י (3427) ; תֵבֵֽל (8398)."
+      "text": "נַפְשִׁ֤י אִוִּיתִ֨יךָ֙ בַּלַּ֔יְלָה אַף־רוּחִ֥י בְקִרְבִּ֖י אֲשַֽׁחֲרֶ֑ךָּ כִּ֞י כַּאֲשֶׁ֤ר מִשְׁפָּטֶ֨יךָ֙ לָאָ֔רֶץ צֶ֥דֶק לָמְד֖וּ יֹשְׁבֵ֥י תֵבֵֽל ׃ Lematy i morfologia: נַפְשִׁ֤י (5315; HNcbsc/Sp1cs); אִוִּיתִ֨יךָ֙ (183; HVpp1cs/Sp2ms); בַּלַּ֔יְלָה (b/3915; HRd/Ncmsa); אַף (637; HTa); רוּחִ֥י (7307; HNcbsc/Sp1cs); בְקִרְבִּ֖י (b/7130; HR/Ncmsc/Sp1cs); אֲשַֽׁחֲרֶ֑ךָּ (7836; HVpi1cs/Sp2ms); כִּ֞י (3588 a; HC); כַּאֲשֶׁ֤ר (k/834 d; HR/Tr); מִשְׁפָּטֶ֨יךָ֙ (4941; HNcmpc/Sp2ms); לָאָ֔רֶץ (l/776; HRd/Ncbsa); צֶ֥דֶק (6664; HNcmsa); לָמְד֖וּ (3925; HVqp3cp); יֹשְׁבֵ֥י (3427; HVqrmpc); תֵבֵֽל (8398; HNcfsa)."
     },
     {
       "id": "orig.ISA.26.10",
       "verseNumber": 10,
-      "text": "יֻחַ֤ן רָשָׁע֙ בַּל לָמַ֣ד צֶ֔דֶק בְּאֶ֥רֶץ נְכֹח֖וֹת יְעַוֵּ֑ל וּבַל יִרְאֶ֖ה גֵּא֥וּת יְהוָֽה Lematy: יֻחַ֤ן (2603 a) ; רָשָׁע֙ (7563) ; בַּל (1077) ; לָמַ֣ד (3925) ; צֶ֔דֶק (6664) ; בְּאֶ֥רֶץ (776) ; נְכֹח֖וֹת (5229) ; יְעַוֵּ֑ל (5765) ; וּבַל (1077) ; יִרְאֶ֖ה (7200) ; גֵּא֥וּת (1348) ; יְהוָֽה (3068)."
+      "text": "יֻחַ֤ן רָשָׁע֙ בַּל־לָמַ֣ד צֶ֔דֶק בְּאֶ֥רֶץ נְכֹח֖וֹת יְעַוֵּ֑ל וּבַל־יִרְאֶ֖ה גֵּא֥וּת יְהוָֽה ׃ ס Lematy i morfologia: יֻחַ֤ן (2603 a; HVHi3ms); רָשָׁע֙ (7563; HAamsa); בַּל (1077; HTn); לָמַ֣ד (3925; HVqp3ms); צֶ֔דֶק (6664; HNcmsa); בְּאֶ֥רֶץ (b/776; HR/Ncbsc); נְכֹח֖וֹת (5229; HAafpa); יְעַוֵּ֑ל (5765; HVpi3ms); וּבַל (c/1077; HC/Tn); יִרְאֶ֖ה (7200; HVqi3ms); גֵּא֥וּת (1348; HNcfsc); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.26.11",
       "verseNumber": 11,
-      "text": "יְהוָ֛ה רָ֥מָה יָדְךָ֖ בַּל יֶחֱזָי֑וּן יֶחֱז֤וּ וְיֵבֹ֨שׁוּ֙ קִנְאַת עָ֔ם אַף אֵ֖שׁ צָרֶ֥יךָ תֹאכְלֵֽם Lematy: יְהוָ֛ה (3068) ; רָ֥מָה (7311 a) ; יָדְךָ֖ (3027) ; בַּל (1077) ; יֶחֱזָי֑וּן (2372) ; יֶחֱז֤וּ (2372) ; וְיֵבֹ֨שׁוּ֙ (954) ; קִנְאַת (7068) ; עָ֔ם (5971 a) ; אַף (637) ; אֵ֖שׁ (784) ; צָרֶ֥יךָ (6862 c) ; תֹאכְלֵֽם (398)."
+      "text": "יְהוָ֛ה רָ֥מָה יָדְךָ֖ בַּל־יֶחֱזָי֑וּן יֶחֱז֤וּ וְיֵבֹ֨שׁוּ֙ קִנְאַת־עָ֔ם אַף־אֵ֖שׁ צָרֶ֥יךָ תֹאכְלֵֽם ׃ ס Lematy i morfologia: יְהוָ֛ה (3068; HNp); רָ֥מָה (7311 a; HVqp3fs); יָדְךָ֖ (3027; HNcbsc/Sp2ms); בַּל (1077; HTn); יֶחֱזָי֑וּן (2372; HVqi3mp/Sn); יֶחֱז֤וּ (2372; HVqi3mp); וְיֵבֹ֨שׁוּ֙ (c/954; HC/Vqi3mp); קִנְאַת (7068; HNcfsc); עָ֔ם (5971 a; HNcmsa); אַף (637; HTa); אֵ֖שׁ (784; HNcbsc); צָרֶ֥יךָ (6862 c; HNcmpc/Sp2ms); תֹאכְלֵֽם (398; HVqi3fs/Sp3mp)."
     },
     {
       "id": "orig.ISA.26.12",
       "verseNumber": 12,
-      "text": "יְהוָ֕ה תִּשְׁפֹּ֥ת שָׁל֖וֹם לָ֑נוּ כִּ֛י גַּ֥ם כָּֽל מַעֲשֵׂ֖ינוּ פָּעַ֥לְתָּ לָּֽנוּ Lematy: יְהוָ֕ה (3068) ; תִּשְׁפֹּ֥ת (8239) ; שָׁל֖וֹם (7965) ; לָ֑נוּ (l) ; כִּ֛י (3588 a) ; גַּ֥ם (1571) ; כָּֽל (3605) ; מַעֲשֵׂ֖ינוּ (4639) ; פָּעַ֥לְתָּ (6466) ; לָּֽנוּ (l)."
+      "text": "יְהוָ֕ה תִּשְׁפֹּ֥ת שָׁל֖וֹם לָ֑נוּ כִּ֛י גַּ֥ם כָּֽל־מַעֲשֵׂ֖ינוּ פָּעַ֥לְתָּ לָּֽנוּ ׃ Lematy i morfologia: יְהוָ֕ה (3068; HNp); תִּשְׁפֹּ֥ת (8239; HVqi2ms); שָׁל֖וֹם (7965; HNcmsa); לָ֑נוּ (l; HR/Sp1cp); כִּ֛י (3588 a; HC); גַּ֥ם (1571; HTa); כָּֽל (3605; HNcmsc); מַעֲשֵׂ֖ינוּ (4639; HNcmpc/Sp1cp); פָּעַ֥לְתָּ (6466; HVqp2ms); לָּֽנוּ (l; HR/Sp1cp)."
     },
     {
       "id": "orig.ISA.26.13",
       "verseNumber": 13,
-      "text": "יְהוָ֣ה אֱלֹהֵ֔ינוּ בְּעָל֥וּנוּ אֲדֹנִ֖ים זֽוּלָתֶ֑ךָ לְבַד בְּךָ֖ נַזְכִּ֥יר שְׁמֶֽךָ Lematy: יְהוָ֣ה (3068) ; אֱלֹהֵ֔ינוּ (430) ; בְּעָל֥וּנוּ (1166) ; אֲדֹנִ֖ים (113) ; זֽוּלָתֶ֑ךָ (2108) ; לְבַד (905) ; בְּךָ֖ (b) ; נַזְכִּ֥יר (2142) ; שְׁמֶֽךָ (8034)."
+      "text": "יְהוָ֣ה אֱלֹהֵ֔ינוּ בְּעָל֥וּנוּ אֲדֹנִ֖ים זֽוּלָתֶ֑ךָ לְבַד־בְּךָ֖ נַזְכִּ֥יר שְׁמֶֽךָ ׃ Lematy i morfologia: יְהוָ֣ה (3068; HNp); אֱלֹהֵ֔ינוּ (430; HNcmpc/Sp1cp); בְּעָל֥וּנוּ (1166; HVqp3cp/Sp1cp); אֲדֹנִ֖ים (113; HNcmpa); זֽוּלָתֶ֑ךָ (2108; HR/Sp2ms); לְבַד (l/905; HR/Ncmsa); בְּךָ֖ (b; HR/Sp2ms); נַזְכִּ֥יר (2142; HVhi1cp); שְׁמֶֽךָ (8034; HNcmsc/Sp2ms)."
     },
     {
       "id": "orig.ISA.26.14",
       "verseNumber": 14,
-      "text": "מֵתִים֙ בַּל יִחְי֔וּ רְפָאִ֖ים בַּל יָקֻ֑מוּ לָכֵ֤ן פָּקַ֨דְתָּ֙ וַתַּשְׁמִידֵ֔ם וַתְּאַבֵּ֥ד כָּל זֵ֖כֶר לָֽמוֹ Lematy: מֵתִים֙ (4191) ; בַּל (1077) ; יִחְי֔וּ (2421) ; רְפָאִ֖ים (7496) ; בַּל (1077) ; יָקֻ֑מוּ (6965 b) ; לָכֵ֤ן (3651 c) ; פָּקַ֨דְתָּ֙ (6485 a) ; וַתַּשְׁמִידֵ֔ם (8045) ; וַתְּאַבֵּ֥ד (6) ; כָּל (3605) ; זֵ֖כֶר (2143) ; לָֽמוֹ (l)."
+      "text": "מֵתִים֙ בַּל־יִחְי֔וּ רְפָאִ֖ים בַּל־יָקֻ֑מוּ לָכֵ֤ן פָּקַ֨דְתָּ֙ וַתַּשְׁמִידֵ֔ם וַתְּאַבֵּ֥ד כָּל־זֵ֖כֶר לָֽמוֹ ׃ Lematy i morfologia: מֵתִים֙ (4191; HVqrmpa); בַּל (1077; HTn); יִחְי֔וּ (2421; HVqi3mp); רְפָאִ֖ים (7496; HNcmpa); בַּל (1077; HTn); יָקֻ֑מוּ (6965 b; HVqi3mp); לָכֵ֤ן (l/3651 c; HR/D); פָּקַ֨דְתָּ֙ (6485 a; HVqp2ms); וַתַּשְׁמִידֵ֔ם (c/8045; HC/Vhw2ms/Sp3mp); וַתְּאַבֵּ֥ד (c/6; HC/Vpw2ms); כָּל (3605; HNcmsc); זֵ֖כֶר (2143; HNcmsa); לָֽמוֹ (l; HR/Sp3mp)."
     },
     {
       "id": "orig.ISA.26.15",
       "verseNumber": 15,
-      "text": "יָסַ֤פְתָּ לַגּוֹי֙ יְהוָ֔ה יָסַ֥פְתָּ לַגּ֖וֹי נִכְבָּ֑דְתָּ רִחַ֖קְתָּ כָּל קַצְוֵי אָֽרֶץ Lematy: יָסַ֤פְתָּ (3254) ; לַגּוֹי֙ (1471 a) ; יְהוָ֔ה (3068) ; יָסַ֥פְתָּ (3254) ; לַגּ֖וֹי (1471 a) ; נִכְבָּ֑דְתָּ (3513) ; רִחַ֖קְתָּ (7368) ; כָּל (3605) ; קַצְוֵי (7099) ; אָֽרֶץ (776)."
+      "text": "יָסַ֤פְתָּ לַגּוֹי֙ יְהוָ֔ה יָסַ֥פְתָּ לַגּ֖וֹי נִכְבָּ֑דְתָּ רִחַ֖קְתָּ כָּל־קַצְוֵי־אָֽרֶץ ׃ Lematy i morfologia: יָסַ֤פְתָּ (3254; HVqp2ms); לַגּוֹי֙ (l/1471 a; HRd/Ncmsa); יְהוָ֔ה (3068; HNp); יָסַ֥פְתָּ (3254; HVqp2ms); לַגּ֖וֹי (l/1471 a; HRd/Ncmsa); נִכְבָּ֑דְתָּ (3513; HVNp2ms); רִחַ֖קְתָּ (7368; HVpp2ms); כָּל (3605; HNcmsc); קַצְוֵי (7099; HNcmpc); אָֽרֶץ (776; HNcbsa)."
     },
     {
       "id": "orig.ISA.26.16",
       "verseNumber": 16,
-      "text": "יְהוָ֖ה בַּצַּ֣ר פְּקָד֑וּךָ צָק֣וּן לַ֔חַשׁ מוּסָרְךָ֖ לָֽמוֹ Lematy: יְהוָ֖ה (3068) ; בַּצַּ֣ר (6862 b) ; פְּקָד֑וּךָ (6485 a) ; צָק֣וּן (6694) ; לַ֔חַשׁ (3908) ; מוּסָרְךָ֖ (4148) ; לָֽמוֹ (l)."
+      "text": "יְהוָ֖ה בַּצַּ֣ר פְּקָד֑וּךָ צָק֣וּן לַ֔חַשׁ מוּסָרְךָ֖ לָֽמוֹ ׃ Lematy i morfologia: יְהוָ֖ה (3068; HNp); בַּצַּ֣ר (b/6862 b; HRd/Aamsa); פְּקָד֑וּךָ (6485 a; HVqp3cp/Sp2ms); צָק֣וּן (6694; HVqp3cp/Sn); לַ֔חַשׁ (3908; HNcmsa); מוּסָרְךָ֖ (4148; HNcmsc/Sp2ms); לָֽמוֹ (l; HR/Sp3mp)."
     },
     {
       "id": "orig.ISA.26.17",
       "verseNumber": 17,
-      "text": "כְּמ֤וֹ הָרָה֙ תַּקְרִ֣יב לָלֶ֔דֶת תָּחִ֥יל תִּזְעַ֖ק בַּחֲבָלֶ֑יהָ כֵּ֛ן הָיִ֥ינוּ מִפָּנֶ֖יךָ יְהוָֽה Lematy: כְּמ֤וֹ (3644) ; הָרָה֙ (2030 a) ; תַּקְרִ֣יב (7126) ; לָלֶ֔דֶת (3205) ; תָּחִ֥יל (2342 a) ; תִּזְעַ֖ק (2199) ; בַּחֲבָלֶ֑יהָ (2256 b) ; כֵּ֛ן (3651 c) ; הָיִ֥ינוּ (1961) ; מִפָּנֶ֖יךָ (6440) ; יְהוָֽה (3068)."
+      "text": "כְּמ֤וֹ הָרָה֙ תַּקְרִ֣יב לָלֶ֔דֶת תָּחִ֥יל תִּזְעַ֖ק בַּחֲבָלֶ֑יהָ כֵּ֛ן הָיִ֥ינוּ מִפָּנֶ֖יךָ יְהוָֽה ׃ Lematy i morfologia: כְּמ֤וֹ (3644; HR); הָרָה֙ (2030 a; HAafsa); תַּקְרִ֣יב (7126; HVhi3fs); לָלֶ֔דֶת (l/3205; HR/Vqc); תָּחִ֥יל (2342 a; HVqi3fs); תִּזְעַ֖ק (2199; HVqi3fs); בַּחֲבָלֶ֑יהָ (b/2256 b; HR/Ncmpc/Sp3fs); כֵּ֛ן (3651 c; HTm); הָיִ֥ינוּ (1961; HVqp1cp); מִפָּנֶ֖יךָ (m/6440; HR/Ncbpc/Sp2ms); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.26.18",
       "verseNumber": 18,
-      "text": "הָרִ֣ינוּ חַ֔לְנוּ כְּמ֖וֹ יָלַ֣דְנוּ ר֑וּחַ יְשׁוּעֹת֙ בַּל נַ֣עֲשֶׂה אֶ֔רֶץ וּבַֽל יִפְּל֖וּ יֹשְׁבֵ֥י תֵבֵֽל Lematy: הָרִ֣ינוּ (2029) ; חַ֔לְנוּ (2342 a) ; כְּמ֖וֹ (3644) ; יָלַ֣דְנוּ (3205) ; ר֑וּחַ (7307) ; יְשׁוּעֹת֙ (3444) ; בַּל (1077) ; נַ֣עֲשֶׂה (6213 a) ; אֶ֔רֶץ (776) ; וּבַֽל (1077) ; יִפְּל֖וּ (5307) ; יֹשְׁבֵ֥י (3427) ; תֵבֵֽל (8398)."
+      "text": "הָרִ֣ינוּ חַ֔לְנוּ כְּמ֖וֹ יָלַ֣דְנוּ ר֑וּחַ יְשׁוּעֹת֙ בַּל־נַ֣עֲשֶׂה אֶ֔רֶץ וּבַֽל־יִפְּל֖וּ יֹשְׁבֵ֥י תֵבֵֽל ׃ Lematy i morfologia: הָרִ֣ינוּ (2029; HVqp1cp); חַ֔לְנוּ (2342 a; HVqp1cp); כְּמ֖וֹ (3644; HR); יָלַ֣דְנוּ (3205; HVqp1cp); ר֑וּחַ (7307; HNcbsa); יְשׁוּעֹת֙ (3444; HNcfpa); בַּל (1077; HTn); נַ֣עֲשֶׂה (6213 a; HVqi1cp); אֶ֔רֶץ (776; HNcbsa); וּבַֽל (c/1077; HC/Tn); יִפְּל֖וּ (5307; HVqi3mp); יֹשְׁבֵ֥י (3427; HVqrmpc); תֵבֵֽל (8398; HNcfsa)."
     },
     {
       "id": "orig.ISA.26.19",
       "verseNumber": 19,
-      "text": "יִֽחְי֣וּ מֵתֶ֔יךָ נְבֵלָתִ֖י יְקוּמ֑וּן הָקִ֨יצוּ וְרַנְּנ֜וּ שֹׁכְנֵ֣י עָפָ֗ר כִּ֣י טַ֤ל אוֹרֹת֙ טַלֶּ֔ךָ וָאָ֖רֶץ רְפָאִ֥ים תַּפִּֽיל Lematy: יִֽחְי֣וּ (2421) ; מֵתֶ֔יךָ (4191) ; נְבֵלָתִ֖י (5038) ; יְקוּמ֑וּן (6965 b) ; הָקִ֨יצוּ (6974) ; וְרַנְּנ֜וּ (7442 b) ; שֹׁכְנֵ֣י (7931) ; עָפָ֗ר (6083) ; כִּ֣י (3588 a) ; טַ֤ל (2919) ; אוֹרֹת֙ (219 a) ; טַלֶּ֔ךָ (2919) ; וָאָ֖רֶץ (776) ; רְפָאִ֥ים (7496) ; תַּפִּֽיל (5307)."
+      "text": "יִֽחְי֣וּ מֵתֶ֔יךָ נְבֵלָתִ֖י יְקוּמ֑וּן הָקִ֨יצוּ וְרַנְּנ֜וּ שֹׁכְנֵ֣י עָפָ֗ר כִּ֣י טַ֤ל אוֹרֹת֙ טַלֶּ֔ךָ וָאָ֖רֶץ רְפָאִ֥ים תַּפִּֽיל ׃ ס Lematy i morfologia: יִֽחְי֣וּ (2421; HVqi3mp); מֵתֶ֔יךָ (4191; HVqrmpc/Sp2ms); נְבֵלָתִ֖י (5038; HNcfsc/Sp1cs); יְקוּמ֑וּן (6965 b; HVqi3mp/Sn); הָקִ֨יצוּ (6974; HVhv2mp); וְרַנְּנ֜וּ (c/7442 b; HC/Vpv2mp); שֹׁכְנֵ֣י (7931; HVqrmpc); עָפָ֗ר (6083; HNcmsa); כִּ֣י (3588 a; HC); טַ֤ל (2919; HNcmsc); אוֹרֹת֙ (219 a; HNcfpa); טַלֶּ֔ךָ (2919; HNcmsc/Sp2ms); וָאָ֖רֶץ (c/776; HC/Ncbsa); רְפָאִ֥ים (7496; HNcmpa); תַּפִּֽיל (5307; HVhi3fs)."
     },
     {
       "id": "orig.ISA.26.20",
       "verseNumber": 20,
-      "text": "לֵ֤ךְ עַמִּי֙ בֹּ֣א בַחֲדָרֶ֔יךָ וּֽסְגֹ֥ר דלתיך דְּלָתְךָ֖ בַּעֲדֶ֑ךָ חֲבִ֥י כִמְעַט רֶ֖גַע עַד יעבור יַעֲבָר זָֽעַם Lematy: לֵ֤ךְ (3212) ; עַמִּי֙ (5971 a) ; בֹּ֣א (935) ; בַחֲדָרֶ֔יךָ (2315) ; וּֽסְגֹ֥ר (5462) ; דלתיך (1817 b) ; דְּלָתְךָ֖ (1817 b) ; בַּעֲדֶ֑ךָ (1157) ; חֲבִ֥י (2247) ; כִמְעַט (4592) ; רֶ֖גַע (7281) ; עַד (5704) ; יעבור (5674 a) ; יַעֲבָר (5674 a) ; זָֽעַם (2195)."
+      "text": "לֵ֤ךְ עַמִּי֙ בֹּ֣א בַחֲדָרֶ֔יךָ וּֽסְגֹ֥ר [ketiw: דלתיך] דְּלָתְךָ֖ בַּעֲדֶ֑ךָ חֲבִ֥י כִמְעַט־רֶ֖גַע עַד־[ketiw: יעבור] יַעֲבָר־זָֽעַם ׃ Lematy i morfologia: לֵ֤ךְ (3212; HVqv2ms); עַמִּי֙ (5971 a; HNcmsc/Sp1cs); בֹּ֣א (935; HVqv2ms); בַחֲדָרֶ֔יךָ (b/2315; HR/Ncmpc/Sp2ms); וּֽסְגֹ֥ר (c/5462; HC/Vqv2ms); דְּלָתְךָ֖ (1817 b; HNcfsc/Sp2ms; ketiw דלתיך 1817 b); בַּעֲדֶ֑ךָ (1157; HR/Sp2ms); חֲבִ֥י (2247; HVqv2fs); כִמְעַט (k/4592; HR/Ncmsc); רֶ֖גַע (7281; HNcmsa); עַד (5704; HR); יַעֲבָר (5674 a; HVqi3ms; ketiw יעבור 5674 a); זָֽעַם (2195; HNcmsa)."
     },
     {
       "id": "orig.ISA.26.21",
       "verseNumber": 21,
-      "text": "כִּֽי הִנֵּ֤ה יְהוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ לִפְקֹ֛ד עֲוֺ֥ן יֹֽשֵׁב הָאָ֖רֶץ עָלָ֑יו וְגִלְּתָ֤ה הָאָ֨רֶץ֙ אֶת דָּמֶ֔יהָ וְלֹֽא תְכַסֶּ֥ה ע֖וֹד עַל הֲרוּגֶֽיהָ Lematy: כִּֽי (3588 a) ; הִנֵּ֤ה (2009) ; יְהוָה֙ (3068) ; יֹצֵ֣א (3318) ; מִמְּקוֹמ֔וֹ (4725) ; לִפְקֹ֛ד (6485 a) ; עֲוֺ֥ן (5771) ; יֹֽשֵׁב (3427) ; הָאָ֖רֶץ (776) ; עָלָ֑יו (5921 a) ; וְגִלְּתָ֤ה (1540) ; הָאָ֨רֶץ֙ (776) ; אֶת (853) ; דָּמֶ֔יהָ (1818) ; וְלֹֽא (3808) ; תְכַסֶּ֥ה (3680) ; ע֖וֹד (5750) ; עַל (5921 a) ; הֲרוּגֶֽיהָ (2026)."
+      "text": "כִּֽי־הִנֵּ֤ה יְהוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ לִפְקֹ֛ד עֲוֺ֥ן יֹֽשֵׁב־הָאָ֖רֶץ עָלָ֑יו וְגִלְּתָ֤ה הָאָ֨רֶץ֙ אֶת־דָּמֶ֔יהָ וְלֹֽא־תְכַסֶּ֥ה ע֖וֹד עַל־הֲרוּגֶֽיהָ ׃ ס Lematy i morfologia: כִּֽי (3588 a; HC); הִנֵּ֤ה (2009; HTm); יְהוָה֙ (3068; HNp); יֹצֵ֣א (3318; HVqrmsa); מִמְּקוֹמ֔וֹ (m/4725; HR/Ncmsc/Sp3ms); לִפְקֹ֛ד (l/6485 a; HR/Vqc); עֲוֺ֥ן (5771; HNcbsc); יֹֽשֵׁב (3427; HVqrmsc); הָאָ֖רֶץ (d/776; HTd/Ncbsa); עָלָ֑יו (5921 a; HR/Sp3ms); וְגִלְּתָ֤ה (c/1540; HC/Vpq3fs); הָאָ֨רֶץ֙ (d/776; HTd/Ncbsa); אֶת (853; HTo); דָּמֶ֔יהָ (1818; HNcmpc/Sp3fs); וְלֹֽא (c/3808; HC/Tn); תְכַסֶּ֥ה (3680; HVpi3fs); ע֖וֹד (5750; HD); עַל (5921 a; HR); הֲרוּגֶֽיהָ (2026; HVqsmpc/Sp3fs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.26.1",
+      "id": "study.ISA.26",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: miasto warowne, pokój dla umysłu opartego na Bogu, nocne pragnienie i ożywienie umarłych. Sedno: Pokój rodzi się z oparcia na Skale wieków, a nadzieja sięga poza proch. Wierność relacyjna: zachowano podmiot, adresata, negacje, pytania i powtórzenia oryginału; nie dopisano treści doktrynalnej spoza tekstu. חֶסֶד: brak wystąpienia w tym rozdziale według lematów OSHB (Strong 2617). Karty decyzji יֵצֶר סָמוּךְ w wersecie trzecim i רְפָאִים w wersetach czternastym i dziewiętnastym. A) brzmienie przyjęte w Przekładzie tego rozdziału (rekomenduję; czytelne i wierne obrazowi oryginału) czy B) brzmienie bardziej dosłowne, z objaśnieniem w Głębi (wierniejsze formie, mniej czytelne)? Status: YELLOW. מַשָּׂא tam, gdzie występuje w nagłówkach wyroków. A) „Wyrok” (rekomenduję w Księdze Izajasza) czy B) „Brzemię” (dosłowniej wobec obrazu ciężaru)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 21; wersety Przekładu: 21; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: pieśń śpiewana w owym dniu w ziemi Judy, miasto warowne i zbawienie ustanowione jako mury i przedmurze, otwarte bramy dla narodu sprawiedliwego dochowującego wierności, zamysł oparty na PANU zachowany w pokoju, pokoju, ufność PANU na wieki i PAN Skałą wieków, poniżeni mieszkańcy wysokości i miasto wyniosłe strącone do prochu, stopa ubogiego i kroki nędzarzy depczące je, prosta droga sprawiedliwego i Prawy wyrównujący jego ścieżkę, oczekiwanie PANA na drodze Jego sądów oraz imię i pamięć jako pragnienie duszy, dusza pragnąca PANA w nocy i duch szukający Go o świcie, mieszkańcy świata uczący się sprawiedliwości przy sądach na ziemi, bezbożny doznający łaski i nieuczący się sprawiedliwości, przewrotność w ziemi prawości i niewidzenie majestatu PANA, podniesiona ręka PANA niewidziana przez nich, gorliwość o lud widziana ku zawstydzeniu i ogień pochłaniający przeciwników, pokój ustanowiony przez PANA i wszystkie dzieła dokonane przez Niego, inni panowie panujący nad ludem i wspominanie tylko imienia PANA, umarli nieożywający i cienie zmarłych niepowstające, nawiedzenie, wytępienie i zgładzenie pamięci o nich, pomnożony naród i rozszerzone krańce ziemi, szukanie PANA w ucisku i wylewanie szeptu pod karceniem, brzemienna wijąca się w bólach porodu jako obraz ludu przed PANEM, brzemienność i rodzenie wiatru bez dokonania zbawienia ziemi, umarli PANA ożywający i zwłoki powstające, przebudzenie mieszkańców prochu, rosa świateł i ziemia wydająca cienie zmarłych, lud wchodzący do komór i zamykający drzwi na krótką chwilę aż przejdzie gniew, PAN wychodzący ze swojego miejsca nawiedzić nieprawość mieszkańców ziemi oraz ziemia odsłaniająca swoją krew i niezakrywająca zabitych.\n- ביום ההוא יושר השיר־הזה בארץ יהודה עיר עז־לנו ישועה ישית חומות וחל ׃ (werset pierwszy) oddano „W owym dniu pieśń ta będzie śpiewana w ziemi Judy: Miasto warowne mamy; zbawienie ustanowi On jako mury i przedmurze.” — karta decyzji.\n- פתחו שערים ויבא גוי־צדיק שמר אמנים ׃ (werset drugi) oddano „Otwórzcie bramy, niech wejdzie naród sprawiedliwy, dochowujący wierności.” — karta decyzji.\n- יצר סמוך תצר שלום ׀ שלום כי בך בטוח ׃ (werset trzeci) oddano „Zamysł oparty na Tobie zachowasz w pokoju, pokoju, bo Tobie ufa.” — karta decyzji.\n- בטחו ביהוה עדי־עד כי ביה יהוה צור עולמים ׃ (werset czwarty) oddano „Ufajcie PANU na wieki, bo PAN, PAN jest Skałą wieków.” — karta decyzji.\n- כי השח ישבי מרום קריה נשגבה ישפילנה ישפילה עד־ארץ יגיענה עד־עפר ׃ (werset piąty) oddano „Bo poniżył mieszkańców wysokości, miasto wyniosłe; poniży je, poniży aż do ziemi, strąci je aż do prochu.” — karta decyzji.\n- תרמסנה רגל רגלי עני פעמי דלים ׃ (werset szósty) oddano „Podepcze je noga, stopy ubogiego, kroki nędzarzy.” — karta decyzji.\n- ארח לצדיק מישרים ישר מעגל צדיק תפלס ׃ (werset siódmy) oddano „Droga sprawiedliwego jest prosta; Ty, Prawy, wyrównujesz ścieżkę sprawiedliwego.” — karta decyzji.\n- אף ארח משפטיך יהוה קוינוך לשמך ולזכרך תאות־נפש ׃ (werset ósmy) oddano „Także na drodze Twoich sądów, PANIE, oczekiwaliśmy Ciebie; Twoje imię i Twoja pamięć są pragnieniem duszy.” — karta decyzji.\n- נפשי אויתיך בלילה אף־רוחי בקרבי אשחרך כי כאשר משפטיך לארץ צדק למדו ישבי תבל ׃ (werset dziewiąty) oddano „Moja dusza pragnie Ciebie w nocy, także mój duch we mnie szuka Cię o świcie; bo gdy Twoje sądy są na ziemi, mieszkańcy świata uczą się sprawiedliwości.” — karta decyzji.\n- יחן רשע בל־למד צדק בארץ נכחות יעול ובל־יראה גאות יהוה ׃ ס (werset dziesiąty) oddano „Gdy bezbożny doznaje łaski, nie uczy się sprawiedliwości; w ziemi prawości postępuje przewrotnie i nie widzi majestatu PANA.” — karta decyzji.\n- יהוה רמה ידך בל־יחזיון יחזו ויבשו קנאת־עם אף־אש צריך תאכלם ׃ ס (werset jedenasty) oddano „PANIE, Twoja ręka jest podniesiona, lecz oni nie widzą; zobaczą gorliwość o lud i zawstydzą się; także ogień pochłonie Twoich przeciwników.” — karta decyzji.\n- יהוה תשפת שלום לנו כי גם כל־מעשינו פעלת לנו ׃ (werset dwunasty) oddano „PANIE, ustanowisz nam pokój, bo także wszystkie nasze dzieła dokonałeś dla nas.” — karta decyzji.\n- יהוה אלהינו בעלונו אדנים זולתך לבד־בך נזכיר שמך ׃ (werset trzynasty) oddano „PANIE, Boże nasz, inni panowie niż Ty panowali nad nami; lecz tylko przy Tobie wspominamy Twoje imię.” — karta decyzji.\n- מתים בל־יחיו רפאים בל־יקמו לכן פקדת ותשמידם ותאבד כל־זכר למו ׃ (werset czternasty) oddano „Umarli nie ożyją, cienie zmarłych nie powstaną; dlatego nawiedziłeś i wytępiłeś ich, i zgładziłeś wszelką pamięć o nich.” — karta decyzji.\n- יספת לגוי יהוה יספת לגוי נכבדת רחקת כל־קצוי־ארץ ׃ (werset piętnasty) oddano „Pomnożyłeś naród, PANIE, pomnożyłeś naród, wsławiłeś się; rozszerzyłeś wszystkie krańce ziemi.” — karta decyzji.\n- יהוה בצר פקדוך צקון לחש מוסרך למו ׃ (werset szesnasty) oddano „PANIE, w ucisku szukali Cię; wylewali szept, gdy Twoje karcenie było nad nimi.” — karta decyzji.\n- כמו הרה תקריב ללדת תחיל תזעק בחבליה כן היינו מפניך יהוה ׃ (werset siedemnasty) oddano „Jak brzemienna, gdy zbliża się poród, wije się i krzyczy w bólach, tak byliśmy przed Tobą, PANIE.” — karta decyzji.\n- הרינו חלנו כמו ילדנו רוח ישועת בל־נעשה ארץ ובל־יפלו ישבי תבל ׃ (werset osiemnasty) oddano „Byliśmy brzemienni, wijaliśmy się, jakbyśmy rodzili wiatr; nie dokonaliśmy zbawienia ziemi, a mieszkańcy świata nie upadli.” — karta decyzji.\n- יחיו מתיך נבלתי יקומון הקיצו ורננו שכני עפר כי טל אורת טלך וארץ רפאים תפיל ׃ ס (werset dziewiętnasty) oddano „Twoi umarli ożyją, moje zwłoki powstaną. Obudźcie się i śpiewajcie radośnie, mieszkańcy prochu! Bo Twoja rosa jest rosą świateł, a ziemia wyda cienie zmarłych.” — karta decyzji.\n- לך עמי בא בחדריך וסגר [ketiw: דלתיך] דלתך בעדך חבי כמעט־רגע עד־[ketiw: יעבור] יעבר־זעם ׃ (werset dwudziesty) oddano „Idź, mój ludu, wejdź do swoich komór i zamknij za sobą drzwi; ukryj się na krótką chwilę, aż przejdzie gniew.” — karta decyzji.\n- כי־הנה יהוה יצא ממקומו לפקד עון ישב־הארץ עליו וגלתה הארץ את־דמיה ולא־תכסה עוד על־הרוגיה ׃ ס (werset dwudziesty pierwszy) oddano „Bo oto PAN wychodzi ze swojego miejsca, aby nawiedzić nieprawość mieszkańców ziemi na nich; ziemia odsłoni swoją krew i nie zakryje już swoich zabitych.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Juda — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje jedenaście razy: w wersecie czwartym dwa razy, a w wersetach ósmym, dziesiątym, jedenastym, dwunastym, trzynastym, piętnastym, szesnastym, siedemnastym i dwudziestym pierwszym po jednym razie — wszędzie oddano je jako PAN. Skrócona forma יָהּ (lemat Strong 3050) występuje raz, w wersecie czwartym, i także oddano ją jako PAN. אֲדֹנָי (lemat Strong 136) ani הָאָדוֹן nie występują; אֲדֹנִים (lemat Strong 113) w wersecie trzynastym oddano jako panowie. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisy ketiw/qere są dwa, oba w wersecie dwudziestym; Przekład idzie za qere.\n- W wersecie dwudziestym ketiw דלתי־ך jest formą liczby mnogiej („drzwi twoje”), qere דְּלָתְךָ formą liczby pojedynczej („drzwi twoje” jako jedne drzwi); ketiw יעבור i qere יַעֲבָר znaczą „przejdzie”, różnią się zapisem i wokalizacją. Przekład idzie za qere: „zamknij za sobą drzwi… aż przejdzie gniew”.\n- Zwrot „w owym dniu” otwiera rozdział w wersecie pierwszym, a „pokój, pokoju” z wersetu trzeciego zachowano jako podwojenie שָׁלוֹם שָׁלוֹם, bez zastępowania go jednym określeniem. Para „umarli nie ożyją” z wersetu czternastego i „Twoi umarli ożyją” z wersetu dziewiętnastego stoi w tekście obok siebie bez wygładzania.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — W owym dniu pieśń ta będzie śpie… (werset pierwszym)\nPropozycja: „W owym dniu pieśń ta będzie śpiewana w ziemi Judy: Miasto warowne mamy; zbawienie ustanowi On jako mury i przedmurze.” (rekomenduję). Alternatywa: „W owym dniu śpiewać będą tę pieśń w ziemi judzkiej: Mamy miasto mocne; zbawieniem ustanowi mury i wał.”. Uzasadnienie: ביום ההוא יושר השיר־הזה בארץ יהודה עיר עז־לנו ישועה ישית חומות וחל ׃. Status: YELLOW.\n\n### YELLOW 2 — Otwórzcie bramy, niech wejdzie n… (werset drugim)\nPropozycja: „Otwórzcie bramy, niech wejdzie naród sprawiedliwy, dochowujący wierności.” (rekomenduję). Alternatywa: „Otwórzcie bramy, aby wszedł naród sprawiedliwy, strzegący wierności.”. Uzasadnienie: פתחו שערים ויבא גוי־צדיק שמר אמנים ׃. Status: YELLOW.\n\n### YELLOW 3 — Zamysł oparty na Tobie zachowasz… (werset trzecim)\nPropozycja: „Zamysł oparty na Tobie zachowasz w pokoju, pokoju, bo Tobie ufa.” (rekomenduję). Alternatywa: „Myśl stałą zachowasz w doskonałym pokoju, bo w Tobie pokłada ufność.”. Uzasadnienie: יצר סמוך תצר שלום ׀ שלום כי בך בטוח ׃. Status: YELLOW.\n\n### YELLOW 4 — Ufajcie PANU na wieki, bo PAN, P… (werset czwartym)\nPropozycja: „Ufajcie PANU na wieki, bo PAN, PAN jest Skałą wieków.” (rekomenduję). Alternatywa: „Pokładajcie ufność w PANU na zawsze, bo w Jah, PANU, jest Skała wieków.”. Uzasadnienie: בטחו ביהוה עדי־עד כי ביה יהוה צור עולמים ׃. Status: YELLOW.\n\n### YELLOW 5 — Bo poniżył mieszkańców wysokości… (werset piątym)\nPropozycja: „Bo poniżył mieszkańców wysokości, miasto wyniosłe; poniży je, poniży aż do ziemi, strąci je aż do prochu.” (rekomenduję). Alternatywa: „Bo uniżył mieszkających na wysokości, miasto niedostępne; zniży je, zniży do ziemi, powali je w proch.”. Uzasadnienie: כי השח ישבי מרום קריה נשגבה ישפילנה ישפילה עד־ארץ יגיענה עד־עפר ׃. Status: YELLOW.\n\n### YELLOW 6 — Podepcze je noga, stopy ubogiego… (werset szóstym)\nPropozycja: „Podepcze je noga, stopy ubogiego, kroki nędzarzy.” (rekomenduję). Alternatywa: „Deptać je będzie noga, stopy biednego, kroki ubogich.”. Uzasadnienie: תרמסנה רגל רגלי עני פעמי דלים ׃. Status: YELLOW.\n\n### YELLOW 7 — Droga sprawiedliwego jest prosta… (werset siódmym)\nPropozycja: „Droga sprawiedliwego jest prosta; Ty, Prawy, wyrównujesz ścieżkę sprawiedliwego.” (rekomenduję). Alternatywa: „Ścieżka sprawiedliwego jest równością; prosty jest tor sprawiedliwego, który wyrównujesz.”. Uzasadnienie: ארח לצדיק מישרים ישר מעגל צדיק תפלס ׃. Status: YELLOW.\n\n### YELLOW 8 — Także na drodze Twoich sądów, PA… (werset ósmym)\nPropozycja: „Także na drodze Twoich sądów, PANIE, oczekiwaliśmy Ciebie; Twoje imię i Twoja pamięć są pragnieniem duszy.” (rekomenduję). Alternatywa: „Także na drodze sądów Twoich, PANIE, czekaliśmy na Ciebie; ku imieniu Twemu i pamięci o Tobie lgnie dusza.”. Uzasadnienie: אף ארח משפטיך יהוה קוינוך לשמך ולזכרך תאות־נפש ׃. Status: YELLOW.\n\n### YELLOW 9 — Moja dusza pragnie Ciebie w nocy… (werset dziewiątym)\nPropozycja: „Moja dusza pragnie Ciebie w nocy, także mój duch we mnie szuka Cię o świcie; bo gdy Twoje sądy są na ziemi, mieszkańcy świata uczą się sprawiedliwości.” (rekomenduję). Alternatywa: „Dusza moja pragnie Cię nocą, i duch mój we mnie szuka Cię o poranku; bo gdy sądy Twoje są na ziemi, uczą się sprawiedliwości mieszkańcy świata.”. Uzasadnienie: נפשי אויתיך בלילה אף־רוחי בקרבי אשחרך כי כאשר משפטיך לארץ צדק למדו ישבי תבל ׃. Status: YELLOW.\n\n### YELLOW 10 — Gdy bezbożny doznaje łaski, nie… (werset dziesiątym)\nPropozycja: „Gdy bezbożny doznaje łaski, nie uczy się sprawiedliwości; w ziemi prawości postępuje przewrotnie i nie widzi majestatu PANA.” (rekomenduję). Alternatywa: „Choćby bezbożnemu okazano łaskę, nie nauczy się sprawiedliwości; w ziemi prawości będzie czynił nieprawość i nie ujrzy majestatu PANA.”. Uzasadnienie: יחן רשע בל־למד צדק בארץ נכחות יעול ובל־יראה גאות יהוה ׃ ס. Status: YELLOW.\n\n### YELLOW 11 — PANIE, Twoja ręka jest podniesio… (werset jedenastym)\nPropozycja: „PANIE, Twoja ręka jest podniesiona, lecz oni nie widzą; zobaczą gorliwość o lud i zawstydzą się; także ogień pochłonie Twoich przeciwników.” (rekomenduję). Alternatywa: „PANIE, ręka Twoja podniesiona, a oni nie widzą; ujrzą gorliwość o lud i zawstydzą się, a ogień strawi przeciwników Twoich.”. Uzasadnienie: יהוה רמה ידך בל־יחזיון יחזו ויבשו קנאת־עם אף־אש צריך תאכלם ׃ ס. Status: YELLOW.\n\n### YELLOW 12 — PANIE, ustanowisz nam pokój, bo… (werset dwunastym)\nPropozycja: „PANIE, ustanowisz nam pokój, bo także wszystkie nasze dzieła dokonałeś dla nas.” (rekomenduję). Alternatywa: „PANIE, darz nas pokojem, bo i wszystkie czyny nasze Ty dla nas dokonałeś.”. Uzasadnienie: יהוה תשפת שלום לנו כי גם כל־מעשינו פעלת לנו ׃. Status: YELLOW.\n\n### YELLOW 13 — PANIE, Boże nasz, inni panowie n… (werset trzynastym)\nPropozycja: „PANIE, Boże nasz, inni panowie niż Ty panowali nad nami; lecz tylko przy Tobie wspominamy Twoje imię.” (rekomenduję). Alternatywa: „PANIE, Boże nasz, panowali nad nami panowie inni niż Ty; lecz tylko w Tobie wspominamy imię Twoje.”. Uzasadnienie: יהוה אלהינו בעלונו אדנים זולתך לבד־בך נזכיר שמך ׃. Status: YELLOW.\n\n### YELLOW 14 — Umarli nie ożyją, cienie zmarłyc… (werset czternastym)\nPropozycja: „Umarli nie ożyją, cienie zmarłych nie powstaną; dlatego nawiedziłeś i wytępiłeś ich, i zgładziłeś wszelką pamięć o nich.” (rekomenduję). Alternatywa: „Umarli nie ożyją, Refaim nie powstaną; przeto nawiedziłeś ich i wytępiłeś, i zgładziłeś wszelką o nich pamięć.”. Uzasadnienie: מתים בל־יחיו רפאים בל־יקמו לכן פקדת ותשמידם ותאבד כל־זכר למו ׃. Status: YELLOW.\n\n### YELLOW 15 — Pomnożyłeś naród, PANIE, pomnoży… (werset piętnastym)\nPropozycja: „Pomnożyłeś naród, PANIE, pomnożyłeś naród, wsławiłeś się; rozszerzyłeś wszystkie krańce ziemi.” (rekomenduję). Alternatywa: „Rozmnożyłeś naród, PANIE, rozmnożyłeś naród i wsławiłeś się; oddaliłeś wszystkie krańce ziemi.”. Uzasadnienie: יספת לגוי יהוה יספת לגוי נכבדת רחקת כל־קצוי־ארץ ׃. Status: YELLOW.\n\n### YELLOW 16 — PANIE, w ucisku szukali Cię; wyl… (werset szesnastym)\nPropozycja: „PANIE, w ucisku szukali Cię; wylewali szept, gdy Twoje karcenie było nad nimi.” (rekomenduję). Alternatywa: „PANIE, w utrapieniu szukali Cię; wylewali cichą modlitwę, gdy ich karciłeś.”. Uzasadnienie: יהוה בצר פקדוך צקון לחש מוסרך למו ׃. Status: YELLOW.\n\n### YELLOW 17 — Jak brzemienna, gdy zbliża się p… (werset siedemnastym)\nPropozycja: „Jak brzemienna, gdy zbliża się poród, wije się i krzyczy w bólach, tak byliśmy przed Tobą, PANIE.” (rekomenduję). Alternatywa: „Jak niewiasta brzemienna, bliska porodu, wije się i woła w bólach swoich, tak byliśmy przed obliczem Twoim, PANIE.”. Uzasadnienie: כמו הרה תקריב ללדת תחיל תזעק בחבליה כן היינו מפניך יהוה ׃. Status: YELLOW.\n\n### YELLOW 18 — Byliśmy brzemienni, wijaliśmy si… (werset osiemnastym)\nPropozycja: „Byliśmy brzemienni, wijaliśmy się, jakbyśmy rodzili wiatr; nie dokonaliśmy zbawienia ziemi, a mieszkańcy świata nie upadli.” (rekomenduję). Alternatywa: „Poczęliśmy, wijaliśmy się jak rodząca, lecz porodziliśmy wiatr; zbawienia ziemi nie dokonaliśmy i nie upadli mieszkańcy świata.”. Uzasadnienie: הרינו חלנו כמו ילדנו רוח ישועת בל־נעשה ארץ ובל־יפלו ישבי תבל ׃. Status: YELLOW.\n\n### YELLOW 19 — Twoi umarli ożyją, moje zwłoki p… (werset dziewiętnastym)\nPropozycja: „Twoi umarli ożyją, moje zwłoki powstaną. Obudźcie się i śpiewajcie radośnie, mieszkańcy prochu! Bo Twoja rosa jest rosą świateł, a ziemia wyda cienie zmarłych.” (rekomenduję). Alternatywa: „Ożyją umarli Twoi, powstaną zwłoki moje. Przebudźcie się i radujcie, mieszkający w prochu! Bo rosa Twoja jest rosą poranka, a ziemia wyda zmarłych.”. Uzasadnienie: יחיו מתיך נבלתי יקומון הקיצו ורננו שכני עפר כי טל אורת טלך וארץ רפאים תפיל ׃ ס. Status: YELLOW.\n\n### YELLOW 20 — Idź, mój ludu, wejdź do swoich k… (werset dwudziestym)\nPropozycja: „Idź, mój ludu, wejdź do swoich komór i zamknij za sobą drzwi; ukryj się na krótką chwilę, aż przejdzie gniew.” (rekomenduję). Alternatywa: „Idź, ludu mój, wejdź do komnat swoich i zamknij drzwi za sobą; skryj się na małą chwilę, aż przeminie gniew.”. Uzasadnienie: לך עמי בא בחדריך וסגר [ketiw: דלתיך] דלתך בעדך חבי כמעט־רגע עד־[ketiw: יעבור] יעבר־זעם ׃. Status: YELLOW.\n\n### YELLOW 21 — Bo oto PAN wychodzi ze swojego m… (werset dwudziestym pierwszym)\nPropozycja: „Bo oto PAN wychodzi ze swojego miejsca, aby nawiedzić nieprawość mieszkańców ziemi na nich; ziemia odsłoni swoją krew i nie zakryje już swoich zabitych.” (rekomenduję). Alternatywa: „Bo oto PAN wychodzi z miejsca swojego, aby karać nieprawość mieszkańców ziemi; i odsłoni ziemia krew swoją, i nie zakryje więcej zabitych swoich.”. Uzasadnienie: כי־הנה יהוה יצא ממקומו לפקד עון ישב־הארץ עליו וגלתה הארץ את־דמיה ולא־תכסה עוד על־הרוגיה ׃ ס. Status: YELLOW.\n\n### YELLOW 22 — יֵצֶר סָמוּךְ oraz שָׁלוֹם שָׁלוֹם (werset trzeci)\nPropozycja: „„Zamysł oparty na Tobie zachowasz w pokoju, pokoju, bo Tobie ufa”” (rekomenduję). Alternatywa: „„Myśl stałą zachowasz w doskonałym pokoju, bo w Tobie pokłada ufność””. Uzasadnienie: יֵצֶר (lemat Strong 3336) to zamysł, kształtowanie, usposobienie; סָמוּךְ (lemat Strong 5564) „oparty, podparty” — propozycja dopowiada „na Tobie” z następnego כִּי בְךָ בָּטוּחַ („bo Tobie ufa”), alternatywa tego nie dopowiada. Podwojenie שָׁלוֹם שָׁלוֹם zachowano dosłownie; alternatywa oddaje je jako „doskonały pokój”. Status: YELLOW.\n\n### YELLOW 23 — בְּיָהּ יְהוָה צוּר עוֹלָמִים (werset czwarty)\nPropozycja: „„bo PAN, PAN jest Skałą wieków”” (rekomenduję). Alternatywa: „„bo w Jah, PANU, jest Skała wieków””. Uzasadnienie: יָהּ (lemat Strong 3050) to skrócona forma imienia, stojąca obok pełnego יְהוָה (lemat Strong 3068); propozycja oddaje obie jako PAN według zasady JHWH jako PAN, alternatywa zachowuje „Jah” jako odrębny zapis. צוּר (lemat Strong 6697) oddano wielką literą „Skałą” jako tytuł; עוֹלָמִים to „wieki”. Status: YELLOW.\n\n### YELLOW 24 — רְפָאִים (wersety czternasty i dziewiętnasty)\nPropozycja: „„cienie zmarłych” w obu wersetach” (rekomenduję). Alternatywa: „„Refaim” w wersecie czternastym i „zmarłych” w wersecie dziewiętnastym”. Uzasadnienie: רְפָאִים (lemat Strong 7496) to cienie zmarłych, także nazwa dawnego ludu; propozycja trzyma ten sam polski odpowiednik w obu miejscach rozdziału, bez dopisywania doktryny o stanie zmarłych. Kontrast wersetu czternastego („nie powstaną”) i dziewiętnastego („ziemia wyda”) zachowano. Status: YELLOW.\n\n### YELLOW 25 — צָקוּן לַחַשׁ (werset szesnasty)\nPropozycja: „„wylewali szept, gdy Twoje karcenie było nad nimi”” (rekomenduję). Alternatywa: „„wylewali cichą modlitwę, gdy ich karciłeś””. Uzasadnienie: לַחַשׁ (lemat Strong 3908) to szept, cicha mowa, także zaklęcie; propozycja nie dopowiada „modlitwy”, alternatywa ją nazywa. מוּסָרְךָ לָמוֹ dosłownie „karcenie Twoje dla nich / nad nimi”. Status: YELLOW.\n\n### YELLOW 26 — כְּמוֹ יָלַדְנוּ רוּחַ (werset osiemnasty)\nPropozycja: „„jakbyśmy rodzili wiatr”” (rekomenduję). Alternatywa: „„lecz porodziliśmy wiatr””. Uzasadnienie: יָלַדְנוּ רוּחַ dosłownie „urodziliśmy wiatr”; propozycja łagodzi do „jakbyśmy rodzili” za כְּמוֹ („jak”) na początku wersetu, alternatywa trzyma dosłowne dokonanie. יְשׁוּעֹת בַּל־נַעֲשֶׂה אֶרֶץ oddano „nie dokonaliśmy zbawienia ziemi” bez dopisywania, czyjego. Status: YELLOW.\n\n### YELLOW 27 — טַל אוֹרֹת טַלֶּךָ (werset dziewiętnasty)\nPropozycja: „„Twoja rosa jest rosą świateł”” (rekomenduję). Alternatywa: „„rosa Twoja jest rosą poranka””. Uzasadnienie: אוֹרֹת (lemat Strong 219 a) to „światła”; propozycja trzyma dosłowne „rosą świateł”, alternatywa czyta obraz porannej rosy. נְבֵלָתִי oddano „moje zwłoki” w liczbie mnogiej polskiej za formą zbiorową; שֹׁכְנֵי עָפָר to „mieszkańcy prochu”. Status: YELLOW.\n\n### YELLOW 28 — ketiw/qere w wersecie dwudziestym\nPropozycja: „„zamknij za sobą drzwi; ukryj się na krótką chwilę, aż przejdzie gniew” (za qere)” (rekomenduję). Alternatywa: „„zamknij za sobą drzwi twoje; ukryj się na małą chwilę, aż przeminie gniew” (za ketiw w liczbie mnogiej)”. Uzasadnienie: Dwa zapisy ketiw/qere: ketiw דלתי־ך (liczba mnoga) wobec qere דְּלָתְךָ (liczba pojedyncza) oraz ketiw יעבור wobec qere יַעֲבָר („przejdzie”). Przekład idzie za qere według zasady; כִמְעַט־רֶגַע oddano „na krótką chwilę”, a חֲבִי formą „ukryj się” skierowaną do ludu. Status: YELLOW.\n\n### YELLOW 29 — קִנְאַת־עָם (werset jedenasty)\nPropozycja: „„zobaczą gorliwość o lud i zawstydzą się”” (rekomenduję). Alternatywa: „„ujrzą gorliwość o lud i zawstydzą się””. Uzasadnienie: קִנְאַת־עָם (lematy Strong 7068 i 5971 a) to „gorliwość o lud” bez zaimka dzierżawczego; propozycja nie dopowiada „Twój”, choć kontekst wersetu zwraca się do PANA. בַּל־יֶחֱזָיוּן zachowano jako „oni nie widzą”, a יֶחֱזוּ jako „zobaczą”. Status: YELLOW.\n\n### YELLOW 30 — אֲדֹנִים זוּלָתֶךָ (werset trzynasty)\nPropozycja: „„inni panowie niż Ty panowali nad nami; lecz tylko przy Tobie wspominamy Twoje imię”” (rekomenduję). Alternatywa: „„panowali nad nami panowie inni niż Ty; lecz tylko w Tobie wspominamy imię Twoje””. Uzasadnienie: אֲדֹנִים (lemat Strong 113) oddano „panowie”, nie „Pan”, bo nie jest to אֲדֹנָי ani הָאָדוֹן. לְבַד־בְּךָ נַזְכִּיר שְׁמֶךָ dosłownie „tylko w Tobie wspominamy imię Twoje”; propozycja czyta „przy Tobie”, alternatywa dosłowne „w Tobie”. Status: YELLOW.\n\n### YELLOW 31 — גֵּאוּת יְהוָה oraz יֻחַן רָשָׁע (werset dziesiąty)\nPropozycja: „„Gdy bezbożny doznaje łaski… nie widzi majestatu PANA”” (rekomenduję). Alternatywa: „„Choćby bezbożnemu okazano łaskę… nie ujrzy majestatu PANA””. Uzasadnienie: יֻחַן (lemat Strong 2603 a) to forma bierna „doznaje łaski, jest obdarzony łaską” bez nazwania dawcy; propozycja dawcy nie dopowiada. גֵּאוּת (lemat Strong 1348) oddano „majestat”, alternatywnie „wyniosłość”. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere w wersecie dwudziestym, Przekład za qere."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.26.1",
+      "id": "refl.ISA.26",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pokój rodzi się z oparcia na Skale wieków, a nadzieja sięga poza proch. Pytania: Co w tym rozdziale Bóg mówi do mojego serca? Gdzie szukam schronienia zamiast ufać PANU? Jaki jeden krok posłuszeństwa mogę uczynić dziś? Gest na dziś: zatrzymaj się w ciszy, przeczytaj rozdział jeszcze raz i powierz PANU jedną sprawę, którą próbowałeś rozwiązać własną siłą. Modlitwa: PANIE, naucz mnie ufać Tobie i słuchać Twojego słowa. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział jest pieśnią: miasto warowne, otwarte bramy, pokój, pokój dla zamysłu opartego na PANU i ufność PANU, Skałce wieków. Potem sąd: miasto wyniosłe strącone do prochu, bezbożny, który mimo łaski nie uczy się sprawiedliwości, i lud wijący się jak brzemienna, rodzący wiatr. A jednak: „Twoi umarli ożyją”, mieszkańcy prochu mają się obudzić, a lud ma się ukryć na krótką chwilę, aż przejdzie gniew. Sąd i nadzieja stoją obok siebie bez wygładzania.\n\nPytania: Czy mój zamysł jest oparty na PANU? Czy uczę się sprawiedliwości, gdy Jego sądy są na ziemi? Czy wspominam tylko Jego imię, choć panowali inni panowie?\n\nGest na dziś: Nazwij dziś jedną rzecz, w której rodzisz wiatr, i jeden krok ufności PANU, Skałce wieków.\n\nModlitwa: PANIE, Skało wieków, zachowaj mnie w pokoju, pokoju. Naucz mnie sprawiedliwości i dziękuję, że Twoi umarli ożyją. Amen.\n\n---"
     }
   ],
   "variants": [],
