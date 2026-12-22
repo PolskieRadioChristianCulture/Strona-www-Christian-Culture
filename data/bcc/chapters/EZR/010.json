@@ -1,0 +1,650 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZR",
+  "slug": "ezdrasza",
+  "bookName": "Księga Ezdrasza",
+  "shortRef": "Ezd 10",
+  "chapter": 10,
+  "chapterTitle": "Księga Ezdrasza — Rozdział 10",
+  "expectedVerseCount": 44,
+  "edition": "bcc-pl",
+  "revision": "0.40.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EZR8-NEH7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezdrasza/10/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Płacz przed domem Boga i słowo Szekaniasza",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Przysięga i zgromadzenie wygnańców",
+      "startVerse": 5,
+      "endVerse": 9
+    },
+    {
+      "title": "Wezwanie Ezdrasza i odpowiedź zgromadzenia",
+      "startVerse": 10,
+      "endVerse": 14
+    },
+    {
+      "title": "Badanie sprawy",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Spis kapłanów, Lewitów, śpiewaków i odźwiernych",
+      "startVerse": 18,
+      "endVerse": 24
+    },
+    {
+      "title": "Spis mężczyzn z Izraela",
+      "startVerse": 25,
+      "endVerse": 44
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZR.10.1",
+      "number": 1,
+      "text": "A gdy Ezdrasz modlił się i wyznawał, płacząc i padając przed domem Boga, zgromadził się do niego z Izraela bardzo wielki tłum — mężczyźni, kobiety i dzieci — bo lud płakał wielkim płaczem.",
+      "sourceRefs": [
+        "orig.EZR.10.1"
+      ]
+    },
+    {
+      "id": "EZR.10.2",
+      "number": 2,
+      "text": "I odezwał się Szekaniasz, syn Jechiela, z synów Elama, i rzekł do Ezdrasza: My sprzeniewierzyliśmy się naszemu Bogu i wzięliśmy kobiety cudzoziemskie z ludów ziemi; a teraz jest nadzieja dla Izraela w tej sprawie.",
+      "sourceRefs": [
+        "orig.EZR.10.2"
+      ]
+    },
+    {
+      "id": "EZR.10.3",
+      "number": 3,
+      "text": "A teraz zawrzyjmy przymierze z naszym Bogiem, aby odprawić wszystkie kobiety i to, co się z nich urodziło, według rady Pana i tych, którzy drżą przed przykazaniem naszego Boga, a niech stanie się według Prawa.",
+      "sourceRefs": [
+        "orig.EZR.10.3"
+      ]
+    },
+    {
+      "id": "EZR.10.4",
+      "number": 4,
+      "text": "Wstań, bo do ciebie należy ta sprawa, a my jesteśmy z tobą; bądź mocny i działaj!",
+      "sourceRefs": [
+        "orig.EZR.10.4"
+      ]
+    },
+    {
+      "id": "EZR.10.5",
+      "number": 5,
+      "text": "Wtedy Ezdrasz wstał i zaprzysiągł naczelników kapłanów, Lewitów i całego Izraela, że uczynią według tego słowa; i przysięgli.",
+      "sourceRefs": [
+        "orig.EZR.10.5"
+      ]
+    },
+    {
+      "id": "EZR.10.6",
+      "number": 6,
+      "text": "I Ezdrasz wstał sprzed domu Boga i poszedł do komnaty Jehochanana, syna Eliasziba; i poszedł tam, chleba nie jadł i wody nie pił, bo opłakiwał sprzeniewierzenie wygnańców.",
+      "sourceRefs": [
+        "orig.EZR.10.6"
+      ]
+    },
+    {
+      "id": "EZR.10.7",
+      "number": 7,
+      "text": "I ogłoszono w Judzie i Jerozolimie wszystkim synom wygnania, aby zgromadzili się w Jerozolimie,",
+      "sourceRefs": [
+        "orig.EZR.10.7"
+      ]
+    },
+    {
+      "id": "EZR.10.8",
+      "number": 8,
+      "text": "a każdy, kto nie przyjdzie w ciągu trzech dni, według rady naczelników i starszych, cały jego majątek będzie obłożony klątwą, a on sam zostanie oddzielony od zgromadzenia wygnańców.",
+      "sourceRefs": [
+        "orig.EZR.10.8"
+      ]
+    },
+    {
+      "id": "EZR.10.9",
+      "number": 9,
+      "text": "I zgromadzili się wszyscy mężczyźni Judy i Beniamina w Jerozolimie w ciągu trzech dni; był to dziewiąty miesiąc, dwudziestego dnia miesiąca. I cały lud usiadł na placu domu Boga, drżąc z powodu tej sprawy i z powodu deszczów.",
+      "sourceRefs": [
+        "orig.EZR.10.9"
+      ]
+    },
+    {
+      "id": "EZR.10.10",
+      "number": 10,
+      "text": "Ezdrasz kapłan wstał i rzekł do nich: Wy sprzeniewierzyliście się i wzięliście kobiety cudzoziemskie, aby pomnożyć winę Izraela.",
+      "sourceRefs": [
+        "orig.EZR.10.10"
+      ]
+    },
+    {
+      "id": "EZR.10.11",
+      "number": 11,
+      "text": "A teraz oddajcie chwałę PANU, Bogu waszych ojców, i czyńcie Jego wolę, i oddzielcie się od ludów ziemi i od kobiet cudzoziemskich.",
+      "sourceRefs": [
+        "orig.EZR.10.11"
+      ]
+    },
+    {
+      "id": "EZR.10.12",
+      "number": 12,
+      "text": "Całe zgromadzenie odezwało się i rzekło donośnym głosem: Tak, według twojego słowa do nas należy uczynić.",
+      "sourceRefs": [
+        "orig.EZR.10.12"
+      ]
+    },
+    {
+      "id": "EZR.10.13",
+      "number": 13,
+      "text": "Lecz ludu jest wiele i pora deszczów, i nie ma siły stać na zewnątrz; a praca nie jest na jeden dzień ani na dwa, bo bardzo pomnożyliśmy przestępstwo w tej sprawie.",
+      "sourceRefs": [
+        "orig.EZR.10.13"
+      ]
+    },
+    {
+      "id": "EZR.10.14",
+      "number": 14,
+      "text": "Niech staną, proszę, nasi naczelnicy za całe zgromadzenie, a każdy w naszych miastach, kto wziął kobiety cudzoziemskie, niech przychodzi w wyznaczonych czasach, a z nimi starsi każdego miasta i jego sędziowie, aż odwróci się od nas żar gniewu naszego Boga, aż do [załatwienia] tej sprawy.",
+      "sourceRefs": [
+        "orig.EZR.10.14"
+      ]
+    },
+    {
+      "id": "EZR.10.15",
+      "number": 15,
+      "text": "Tylko Jonatan, syn Asahela, i Jachzejasz, syn Tikwy, stanęli przeciwko temu, a Meszullam i Szabbetaj, Lewita, pomagali im.",
+      "sourceRefs": [
+        "orig.EZR.10.15"
+      ]
+    },
+    {
+      "id": "EZR.10.16",
+      "number": 16,
+      "text": "I synowie wygnania uczynili tak. I Ezdrasz kapłan oddzielił mężów, naczelników rodów według domów ich ojców, wszystkich po imieniu; i zasiedli pierwszego dnia dziesiątego miesiąca, aby zbadać tę sprawę.",
+      "sourceRefs": [
+        "orig.EZR.10.16"
+      ]
+    },
+    {
+      "id": "EZR.10.17",
+      "number": 17,
+      "text": "I skończyli ze wszystkimi mężami, którzy wzięli kobiety cudzoziemskie, do pierwszego dnia pierwszego miesiąca.",
+      "sourceRefs": [
+        "orig.EZR.10.17"
+      ]
+    },
+    {
+      "id": "EZR.10.18",
+      "number": 18,
+      "text": "I znaleziono spośród synów kapłanów, którzy wzięli kobiety cudzoziemskie: spośród synów Jeszuy, syna Jocadaka, i jego braci: Maasejasz, Eliezer, Jarib i Gedaliasz.",
+      "sourceRefs": [
+        "orig.EZR.10.18"
+      ]
+    },
+    {
+      "id": "EZR.10.19",
+      "number": 19,
+      "text": "I dali rękę, że odprawią swoje żony, a jako winni [złożą] barana z trzody za swoją winę.",
+      "sourceRefs": [
+        "orig.EZR.10.19"
+      ]
+    },
+    {
+      "id": "EZR.10.20",
+      "number": 20,
+      "text": "A spośród synów Immera: Chanani i Zebadiasz.",
+      "sourceRefs": [
+        "orig.EZR.10.20"
+      ]
+    },
+    {
+      "id": "EZR.10.21",
+      "number": 21,
+      "text": "Spośród synów Charima: Maasejasz, Eliasz, Szemajasz, Jechiel i Uzjasz.",
+      "sourceRefs": [
+        "orig.EZR.10.21"
+      ]
+    },
+    {
+      "id": "EZR.10.22",
+      "number": 22,
+      "text": "Spośród synów Paszchura: Elioenaj, Maasejasz, Ismael, Netaneel, Jozabad i Eleasa.",
+      "sourceRefs": [
+        "orig.EZR.10.22"
+      ]
+    },
+    {
+      "id": "EZR.10.23",
+      "number": 23,
+      "text": "A spośród Lewitów: Jozabad, Szimej, Kelajasz, to jest Kelita, Petachjasz, Juda i Eliezer.",
+      "sourceRefs": [
+        "orig.EZR.10.23"
+      ]
+    },
+    {
+      "id": "EZR.10.24",
+      "number": 24,
+      "text": "A spośród śpiewaków: Eliaszib. A spośród odźwiernych: Szallum, Telem i Uri.",
+      "sourceRefs": [
+        "orig.EZR.10.24"
+      ]
+    },
+    {
+      "id": "EZR.10.25",
+      "number": 25,
+      "text": "A z Izraela, spośród synów Parosza: Ramiasz, Jizjasz, Malkijasz, Mijamin, Eleazar, Malkijasz i Benajasz.",
+      "sourceRefs": [
+        "orig.EZR.10.25"
+      ]
+    },
+    {
+      "id": "EZR.10.26",
+      "number": 26,
+      "text": "Spośród synów Elama: Mattaniasz, Zachariasz, Jechiel, Abdi, Jeremot i Eliasz.",
+      "sourceRefs": [
+        "orig.EZR.10.26"
+      ]
+    },
+    {
+      "id": "EZR.10.27",
+      "number": 27,
+      "text": "Spośród synów Zattua: Elioenaj, Eliaszib, Mattaniasz, Jeremot, Zabad i Aziza.",
+      "sourceRefs": [
+        "orig.EZR.10.27"
+      ]
+    },
+    {
+      "id": "EZR.10.28",
+      "number": 28,
+      "text": "Spośród synów Bebaja: Jehochanan, Chananiasz, Zabbaj, Atlaj.",
+      "sourceRefs": [
+        "orig.EZR.10.28"
+      ]
+    },
+    {
+      "id": "EZR.10.29",
+      "number": 29,
+      "text": "Spośród synów Baniego: Meszullam, Malluk, Adajasz, Jaszub, Szeal i Ramot.",
+      "sourceRefs": [
+        "orig.EZR.10.29"
+      ]
+    },
+    {
+      "id": "EZR.10.30",
+      "number": 30,
+      "text": "Spośród synów Pachat-Moaba: Adna, Kelal, Benajasz, Maasejasz, Mattaniasz, Becaleel, Binnuj i Manasses.",
+      "sourceRefs": [
+        "orig.EZR.10.30"
+      ]
+    },
+    {
+      "id": "EZR.10.31",
+      "number": 31,
+      "text": "A synowie Charima: Eliezer, Jiszjasz, Malkijasz, Szemajasz, Symeon,",
+      "sourceRefs": [
+        "orig.EZR.10.31"
+      ]
+    },
+    {
+      "id": "EZR.10.32",
+      "number": 32,
+      "text": "Beniamin, Malluk, Szemariasz.",
+      "sourceRefs": [
+        "orig.EZR.10.32"
+      ]
+    },
+    {
+      "id": "EZR.10.33",
+      "number": 33,
+      "text": "Spośród synów Chaszuma: Mattenaj, Mattata, Zabad, Elifelet, Jeremaj, Manasses, Szimej.",
+      "sourceRefs": [
+        "orig.EZR.10.33"
+      ]
+    },
+    {
+      "id": "EZR.10.34",
+      "number": 34,
+      "text": "Spośród synów Baniego: Maadaj, Amram, Uel,",
+      "sourceRefs": [
+        "orig.EZR.10.34"
+      ]
+    },
+    {
+      "id": "EZR.10.35",
+      "number": 35,
+      "text": "Benajasz, Bedejasz, Keluhu.",
+      "sourceRefs": [
+        "orig.EZR.10.35"
+      ]
+    },
+    {
+      "id": "EZR.10.36",
+      "number": 36,
+      "text": "Wania, Meremot, Eliaszib,",
+      "sourceRefs": [
+        "orig.EZR.10.36"
+      ]
+    },
+    {
+      "id": "EZR.10.37",
+      "number": 37,
+      "text": "Mattaniasz, Mattenaj, Jaasaj.",
+      "sourceRefs": [
+        "orig.EZR.10.37"
+      ]
+    },
+    {
+      "id": "EZR.10.38",
+      "number": 38,
+      "text": "I Bani, Binnuj, Szimej,",
+      "sourceRefs": [
+        "orig.EZR.10.38"
+      ]
+    },
+    {
+      "id": "EZR.10.39",
+      "number": 39,
+      "text": "i Szelemiasz, Natan, Adajasz,",
+      "sourceRefs": [
+        "orig.EZR.10.39"
+      ]
+    },
+    {
+      "id": "EZR.10.40",
+      "number": 40,
+      "text": "Maknadbaj, Szaszaj, Szaraj,",
+      "sourceRefs": [
+        "orig.EZR.10.40"
+      ]
+    },
+    {
+      "id": "EZR.10.41",
+      "number": 41,
+      "text": "Azarel, Szelemiaszu, Szemariasz,",
+      "sourceRefs": [
+        "orig.EZR.10.41"
+      ]
+    },
+    {
+      "id": "EZR.10.42",
+      "number": 42,
+      "text": "Szallum, Amariasz, Józef.",
+      "sourceRefs": [
+        "orig.EZR.10.42"
+      ]
+    },
+    {
+      "id": "EZR.10.43",
+      "number": 43,
+      "text": "Spośród synów Nebo: Jejel, Mattitiasz, Zabad, Zebina, Jaddaj, Joel, Benajasz.",
+      "sourceRefs": [
+        "orig.EZR.10.43"
+      ]
+    },
+    {
+      "id": "EZR.10.44",
+      "number": 44,
+      "text": "Ci wszyscy wzięli kobiety cudzoziemskie, a wśród nich były kobiety, które urodziły synów.",
+      "sourceRefs": [
+        "orig.EZR.10.44"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZR.10.1",
+      "verseNumber": 1,
+      "text": "וּכְהִתְפַּלֵּ֤ל עֶזְרָא֙ וּכְ֨הִתְוַדֹּת֔וֹ בֹּכֶה֙ וּמִתְנַפֵּ֔ל לִפְנֵ֖י בֵּ֣ית הָאֱלֹהִ֑ים נִקְבְּצוּ֩ אֵלָ֨יו מִיִּשְׂרָאֵ֜ל קָהָ֣ל רַב ־ מְאֹ֗ד אֲנָשִׁ֤ים וְנָשִׁים֙ וִֽילָדִ֔ים כִּֽי ־ בָכ֥וּ הָעָ֖ם הַרְבֵּה ־ בֶֽכֶה ׃ ס Lematy: וּכְהִתְפַּלֵּ֤ל (6419); עֶזְרָא֙ (5830); וּכְ֨הִתְוַדֹּת֔וֹ (3034); בֹּכֶה֙ (1058); וּמִתְנַפֵּ֔ל (5307); לִפְנֵ֖י (6440); בֵּ֣ית (1004); הָאֱלֹהִ֑ים (430); נִקְבְּצוּ֩ (6908); אֵלָ֨יו (413); מִיִּשְׂרָאֵ֜ל (3478); קָהָ֣ל (6951); רַב (7227); מְאֹ֗ד (3966); אֲנָשִׁ֤ים (376); וְנָשִׁים֙ (802); וִֽילָדִ֔ים (3206); כִּֽי (3588); בָכ֥וּ (1058); הָעָ֖ם (5971); הַרְבֵּה (7235); בֶֽכֶה (1059)."
+    },
+    {
+      "id": "orig.EZR.10.2",
+      "verseNumber": 2,
+      "text": "וַיַּעַן֩ שְׁכַנְיָ֨ה בֶן ־ יְחִיאֵ֜ל מִבְּנֵ֤י עולם וַיֹּ֣אמֶר לְעֶזְרָ֔א אֲנַ֨חְנוּ֙ מָעַ֣לְנוּ בֵאלֹהֵ֔ינוּ וַנֹּ֛שֶׁב נָשִׁ֥ים נָכְרִיּ֖וֹת מֵעַמֵּ֣י הָאָ֑רֶץ וְעַתָּ֛ה יֵשׁ ־ מִקְוֶ֥ה לְיִשְׂרָאֵ֖ל עַל ־ זֹֽאת ׃ Lematy: וַיַּעַן֩ (6030); שְׁכַנְיָ֨ה (7935); בֶן (1121); יְחִיאֵ֜ל (3171); מִבְּנֵ֤י (1121); עולם (5867); וַיֹּ֣אמֶר (559); לְעֶזְרָ֔א (5830); אֲנַ֨חְנוּ֙ (587); מָעַ֣לְנוּ (4603); בֵאלֹהֵ֔ינוּ (430); וַנֹּ֛שֶׁב (3427); נָשִׁ֥ים (802); נָכְרִיּ֖וֹת (5237); מֵעַמֵּ֣י (5971); הָאָ֑רֶץ (776); וְעַתָּ֛ה (6258); יֵשׁ (3426); מִקְוֶ֥ה (4723); לְיִשְׂרָאֵ֖ל (3478); עַל (5921); זֹֽאת (2063)."
+    },
+    {
+      "id": "orig.EZR.10.3",
+      "verseNumber": 3,
+      "text": "וְעַתָּ֣ה נִֽכְרָת ־ בְּרִ֣ית לֵ֠אלֹהֵינוּ לְהוֹצִ֨יא כָל ־ נָשִׁ֜ים וְהַנּוֹלָ֤ד מֵהֶם֙ בַּעֲצַ֣ת אֲדֹנָ֔י וְהַחֲרֵדִ֖ים בְּמִצְוַ֣ת אֱלֹהֵ֑ינוּ וְכַתּוֹרָ֖ה יֵעָשֶֽׂה ׃ Lematy: וְעַתָּ֣ה (6258); נִֽכְרָת (3772); בְּרִ֣ית (1285); לֵ֠אלֹהֵינוּ (430); לְהוֹצִ֨יא (3318); כָל (3605); נָשִׁ֜ים (802); וְהַנּוֹלָ֤ד (3205); מֵהֶם֙ (m); בַּעֲצַ֣ת (6098); אֲדֹנָ֔י (113); וְהַחֲרֵדִ֖ים (2730); בְּמִצְוַ֣ת (4687); אֱלֹהֵ֑ינוּ (430); וְכַתּוֹרָ֖ה (8451); יֵעָשֶֽׂה (6213)."
+    },
+    {
+      "id": "orig.EZR.10.4",
+      "verseNumber": 4,
+      "text": "ק֛וּם כִּֽי ־ עָלֶ֥יךָ הַדָּבָ֖ר וַאֲנַ֣חְנוּ עִמָּ֑ךְ חֲזַ֖ק וַעֲשֵֽׂה ׃ פ Lematy: ק֛וּם (6965); כִּֽי (3588); עָלֶ֥יךָ (5921); הַדָּבָ֖ר (1697); וַאֲנַ֣חְנוּ (587); עִמָּ֑ךְ (5973); חֲזַ֖ק (2388); וַעֲשֵֽׂה (6213)."
+    },
+    {
+      "id": "orig.EZR.10.5",
+      "verseNumber": 5,
+      "text": "וַיָּ֣קָם עֶזְרָ֡א וַיַּשְׁבַּ֣ע אֶת ־ שָׂרֵי֩ הַכֹּהֲנִ֨ים הַלְוִיִּ֜ם וְכָל ־ יִשְׂרָאֵ֗ל לַעֲשׂ֛וֹת כַּדָּבָ֥ר הַזֶּ֖ה וַיִּשָּׁבֵֽעוּ ׃ Lematy: וַיָּ֣קָם (6965); עֶזְרָ֡א (5830); וַיַּשְׁבַּ֣ע (7650); אֶת (853); שָׂרֵי֩ (8269); הַכֹּהֲנִ֨ים (3548); הַלְוִיִּ֜ם (3881); וְכָל (3605); יִשְׂרָאֵ֗ל (3478); לַעֲשׂ֛וֹת (6213); כַּדָּבָ֥ר (1697); הַזֶּ֖ה (2088); וַיִּשָּׁבֵֽעוּ (7650)."
+    },
+    {
+      "id": "orig.EZR.10.6",
+      "verseNumber": 6,
+      "text": "וַיָּ֣קָם עֶזְרָ֗א מִלִּפְנֵי֙ בֵּ֣ית הָֽאֱלֹהִ֔ים וַיֵּ֕לֶךְ אֶל ־ לִשְׁכַּ֖ת יְהוֹחָנָ֣ן בֶּן ־ אֶלְיָשִׁ֑יב וַיֵּ֣לֶךְ שָׁ֗ם לֶ֤חֶם לֹֽא ־ אָכַל֙ וּמַ֣יִם לֹֽא ־ שָׁתָ֔ה כִּ֥י מִתְאַבֵּ֖ל עַל ־ מַ֥עַל הַגּוֹלָֽה ׃ ס Lematy: וַיָּ֣קָם (6965); עֶזְרָ֗א (5830); מִלִּפְנֵי֙ (6440); בֵּ֣ית (1004); הָֽאֱלֹהִ֔ים (430); וַיֵּ֕לֶךְ (3212); אֶל (413); לִשְׁכַּ֖ת (3957); יְהוֹחָנָ֣ן (3076); בֶּן (1121); אֶלְיָשִׁ֑יב (475); וַיֵּ֣לֶךְ (3212); שָׁ֗ם (8033); לֶ֤חֶם (3899); לֹֽא (3808); אָכַל֙ (398); וּמַ֣יִם (4325); לֹֽא (3808); שָׁתָ֔ה (8354); כִּ֥י (3588); מִתְאַבֵּ֖ל (56); עַל (5921); מַ֥עַל (4604); הַגּוֹלָֽה (1473)."
+    },
+    {
+      "id": "orig.EZR.10.7",
+      "verseNumber": 7,
+      "text": "וַיַּעֲבִ֨ירוּ ק֜וֹל בִּיהוּדָ֣ה וִירֽוּשָׁלִַ֗ם לְכֹל֙ בְּנֵ֣י הַגּוֹלָ֔ה לְהִקָּבֵ֖ץ יְרוּשָׁלִָֽם ׃ Lematy: וַיַּעֲבִ֨ירוּ (5674); ק֜וֹל (6963); בִּיהוּדָ֣ה (3063); וִירֽוּשָׁלִַ֗ם (3389); לְכֹל֙ (3605); בְּנֵ֣י (1121); הַגּוֹלָ֔ה (1473); לְהִקָּבֵ֖ץ (6908); יְרוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.EZR.10.8",
+      "verseNumber": 8,
+      "text": "וְכֹל֩ אֲשֶׁ֨ר לֹֽא ־ יָב֜וֹא לִשְׁלֹ֣שֶׁת הַיָּמִ֗ים כַּעֲצַ֤ת הַשָּׂרִים֙ וְהַזְּקֵנִ֔ים יָחֳרַ֖ם כָּל ־ רְכוּשׁ֑וֹ וְה֥וּא יִבָּדֵ֖ל מִקְּהַ֥ל הַגּוֹלָֽה ׃ ס Lematy: וְכֹל֩ (3605); אֲשֶׁ֨ר (834); לֹֽא (3808); יָב֜וֹא (935); לִשְׁלֹ֣שֶׁת (7969); הַיָּמִ֗ים (3117); כַּעֲצַ֤ת (6098); הַשָּׂרִים֙ (8269); וְהַזְּקֵנִ֔ים (2205); יָחֳרַ֖ם (2763); כָּל (3605); רְכוּשׁ֑וֹ (7399); וְה֥וּא (1931); יִבָּדֵ֖ל (914); מִקְּהַ֥ל (6951); הַגּוֹלָֽה (1473)."
+    },
+    {
+      "id": "orig.EZR.10.9",
+      "verseNumber": 9,
+      "text": "וַיִּקָּבְצ֣וּ כָל ־ אַנְשֵֽׁי ־ יְהוּדָה֩ וּבִנְיָמִ֨ן ׀ יְרוּשָׁלִַ֜ם לִשְׁלֹ֣שֶׁת הַיָּמִ֗ים ה֛וּא חֹ֥דֶשׁ הַתְּשִׁיעִ֖י בְּעֶשְׂרִ֣ים בַּחֹ֑דֶשׁ וַיֵּשְׁב֣וּ כָל ־ הָעָ֗ם בִּרְחוֹב֙ בֵּ֣ית הָאֱלֹהִ֔ים מַרְעִידִ֥ים עַל ־ הַדָּבָ֖ר וּמֵהַגְּשָׁמִֽים ׃ פ Lematy: וַיִּקָּבְצ֣וּ (6908); כָל (3605); אַנְשֵֽׁי (376); יְהוּדָה֩ (3063); וּבִנְיָמִ֨ן (1144); יְרוּשָׁלִַ֜ם (3389); לִשְׁלֹ֣שֶׁת (7969); הַיָּמִ֗ים (3117); ה֛וּא (1931); חֹ֥דֶשׁ (2320); הַתְּשִׁיעִ֖י (8671); בְּעֶשְׂרִ֣ים (6242); בַּחֹ֑דֶשׁ (2320); וַיֵּשְׁב֣וּ (3427); כָל (3605); הָעָ֗ם (5971); בִּרְחוֹב֙ (7339); בֵּ֣ית (1004); הָאֱלֹהִ֔ים (430); מַרְעִידִ֥ים (7460); עַל (5921); הַדָּבָ֖ר (1697); וּמֵהַגְּשָׁמִֽים (1653)."
+    },
+    {
+      "id": "orig.EZR.10.10",
+      "verseNumber": 10,
+      "text": "וַיָּ֨קָם עֶזְרָ֤א הַכֹּהֵן֙ וַיֹּ֣אמֶר אֲלֵהֶ֔ם אַתֶּ֣ם מְעַלְתֶּ֔ם וַתֹּשִׁ֖יבוּ נָשִׁ֣ים נָכְרִיּ֑וֹת לְהוֹסִ֖יף עַל ־ אַשְׁמַ֥ת יִשְׂרָאֵֽל ׃ Lematy: וַיָּ֨קָם (6965); עֶזְרָ֤א (5830); הַכֹּהֵן֙ (3548); וַיֹּ֣אמֶר (559); אֲלֵהֶ֔ם (413); אַתֶּ֣ם (859); מְעַלְתֶּ֔ם (4603); וַתֹּשִׁ֖יבוּ (3427); נָשִׁ֣ים (802); נָכְרִיּ֑וֹת (5237); לְהוֹסִ֖יף (3254); עַל (5921); אַשְׁמַ֥ת (819); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.EZR.10.11",
+      "verseNumber": 11,
+      "text": "וְעַתָּ֗ה תְּנ֥וּ תוֹדָ֛ה לַיהוָ֥ה אֱלֹהֵֽי ־ אֲבֹתֵיכֶ֖ם וַעֲשׂ֣וּ רְצוֹנ֑וֹ וְהִבָּֽדְלוּ֙ מֵעַמֵּ֣י הָאָ֔רֶץ וּמִן ־ הַנָּשִׁ֖ים הַנָּכְרִיּֽוֹת ׃ Lematy: וְעַתָּ֗ה (6258); תְּנ֥וּ (5414); תוֹדָ֛ה (8426); לַיהוָ֥ה (3068); אֱלֹהֵֽי (430); אֲבֹתֵיכֶ֖ם (1); וַעֲשׂ֣וּ (6213); רְצוֹנ֑וֹ (7522); וְהִבָּֽדְלוּ֙ (914); מֵעַמֵּ֣י (5971); הָאָ֔רֶץ (776); וּמִן (4480); הַנָּשִׁ֖ים (802); הַנָּכְרִיּֽוֹת (5237)."
+    },
+    {
+      "id": "orig.EZR.10.12",
+      "verseNumber": 12,
+      "text": "וַיַּֽעְנ֧וּ כָֽל ־ הַקָּהָ֛ל וַיֹּאמְר֖וּ ק֣וֹל גָּד֑וֹל כֵּ֛ן כדבריך עָלֵ֖ינוּ לַעֲשֽׂוֹת ׃ Lematy: וַיַּֽעְנ֧וּ (6030); כָֽל (3605); הַקָּהָ֛ל (6951); וַיֹּאמְר֖וּ (559); ק֣וֹל (6963); גָּד֑וֹל (1419); כֵּ֛ן (3651); כדבריך (1697); עָלֵ֖ינוּ (5921); לַעֲשֽׂוֹת (6213)."
+    },
+    {
+      "id": "orig.EZR.10.13",
+      "verseNumber": 13,
+      "text": "אֲבָ֞ל הָעָ֥ם רָב֙ וְהָעֵ֣ת גְּשָׁמִ֔ים וְאֵ֥ין כֹּ֖חַ לַעֲמ֣וֹד בַּח֑וּץ וְהַמְּלָאכָ֗ה לֹֽא ־ לְי֤וֹם אֶחָד֙ וְלֹ֣א לִשְׁנַ֔יִם כִּֽי ־ הִרְבִּ֥ינוּ לִפְשֹׁ֖עַ בַּדָּבָ֥ר הַזֶּֽה ׃ Lematy: אֲבָ֞ל (61); הָעָ֥ם (5971); רָב֙ (7227); וְהָעֵ֣ת (6256); גְּשָׁמִ֔ים (1653); וְאֵ֥ין (369); כֹּ֖חַ (3581); לַעֲמ֣וֹד (5975); בַּח֑וּץ (2351); וְהַמְּלָאכָ֗ה (4399); לֹֽא (3808); לְי֤וֹם (3117); אֶחָד֙ (259); וְלֹ֣א (3808); לִשְׁנַ֔יִם (8147); כִּֽי (3588); הִרְבִּ֥ינוּ (7235); לִפְשֹׁ֖עַ (6586); בַּדָּבָ֥ר (1697); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.EZR.10.14",
+      "verseNumber": 14,
+      "text": "יַֽעֲמְדוּ ־ נָ֣א שָׂ֠רֵינוּ לְֽכָל ־ הַקָּהָ֞ל וְכֹ֣ל ׀ אֲשֶׁ֣ר בֶּעָרֵ֗ינוּ הַהֹשִׁ֞יב נָשִׁ֤ים נָכְרִיּוֹת֙ יָבֹא֙ לְעִתִּ֣ים מְזֻמָּנִ֔ים וְעִמָּהֶ֛ם זִקְנֵי ־ עִ֥יר וָעִ֖יר וְשֹׁפְטֶ֑יהָ עַ֠ד לְהָשִׁ֞יב חֲר֤וֹן אַף ־ אֱלֹהֵ֨ינוּ֙ מִמֶּ֔נּוּ עַ֖ד לַדָּבָ֥ר הַזֶּֽה ׃ פ Lematy: יַֽעֲמְדוּ (5975); נָ֣א (4994); שָׂ֠רֵינוּ (8269); לְֽכָל (3605); הַקָּהָ֞ל (6951); וְכֹ֣ל (3605); אֲשֶׁ֣ר (834); בֶּעָרֵ֗ינוּ (5892); הַהֹשִׁ֞יב (3427); נָשִׁ֤ים (802); נָכְרִיּוֹת֙ (5237); יָבֹא֙ (935); לְעִתִּ֣ים (6256); מְזֻמָּנִ֔ים (2163); וְעִמָּהֶ֛ם (5973); זִקְנֵי (2205); עִ֥יר (5892); וָעִ֖יר (5892); וְשֹׁפְטֶ֑יהָ (8199); עַ֠ד (5704); לְהָשִׁ֞יב (7725); חֲר֤וֹן (2740); אַף (639); אֱלֹהֵ֨ינוּ֙ (430); מִמֶּ֔נּוּ (4480); עַ֖ד (5704); לַדָּבָ֥ר (1697); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.EZR.10.15",
+      "verseNumber": 15,
+      "text": "אַ֣ךְ יוֹנָתָ֧ן בֶּן ־ עֲשָׂהאֵ֛ל וְיַחְזְיָ֥ה בֶן ־ תִּקְוָ֖ה עָמְד֣וּ עַל ־ זֹ֑את וּמְשֻׁלָּ֛ם וְשַׁבְּתַ֥י הַלֵּוִ֖י עֲזָרֻֽם ׃ Lematy: אַ֣ךְ (389); יוֹנָתָ֧ן (3129); בֶּן (1121); עֲשָׂהאֵ֛ל (6214); וְיַחְזְיָ֥ה (3167); בֶן (1121); תִּקְוָ֖ה (8616); עָמְד֣וּ (5975); עַל (5921); זֹ֑את (2063); וּמְשֻׁלָּ֛ם (4918); וְשַׁבְּתַ֥י (7678); הַלֵּוִ֖י (3881); עֲזָרֻֽם (5826)."
+    },
+    {
+      "id": "orig.EZR.10.16",
+      "verseNumber": 16,
+      "text": "וַיַּֽעֲשׂוּ ־ כֵן֮ בְּנֵ֣י הַגּוֹלָה֒ וַיִּבָּדְלוּ֩ עֶזְרָ֨א הַכֹּהֵ֜ן אֲנָשִׁ֨ים רָאשֵׁ֧י הָאָב֛וֹת לְבֵ֥ית אֲבֹתָ֖ם וְכֻלָּ֣ם בְּשֵׁמ֑וֹת וַיֵּשְׁב֗וּ בְּי֤וֹם אֶחָד֙ לַחֹ֣דֶשׁ הָעֲשִׂירִ֔י לְדַרְי֖וֹשׁ הַדָּבָֽר ׃ Lematy: וַיַּֽעֲשׂוּ (6213); כֵן֮ (3651); בְּנֵ֣י (1121); הַגּוֹלָה֒ (1473); וַיִּבָּדְלוּ֩ (914); עֶזְרָ֨א (5830); הַכֹּהֵ֜ן (3548); אֲנָשִׁ֨ים (376); רָאשֵׁ֧י (7218); הָאָב֛וֹת (1); לְבֵ֥ית (1004); אֲבֹתָ֖ם (1); וְכֻלָּ֣ם (3605); בְּשֵׁמ֑וֹת (8034); וַיֵּשְׁב֗וּ (3427); בְּי֤וֹם (3117); אֶחָד֙ (259); לַחֹ֣דֶשׁ (2320); הָעֲשִׂירִ֔י (6224); לְדַרְי֖וֹשׁ (1875); הַדָּבָֽר (1697)."
+    },
+    {
+      "id": "orig.EZR.10.17",
+      "verseNumber": 17,
+      "text": "וַיְכַלּ֣וּ בַכֹּ֔ל אֲנָשִׁ֕ים הַהֹשִׁ֖יבוּ נָשִׁ֣ים נָכְרִיּ֑וֹת עַ֛ד י֥וֹם אֶחָ֖ד לַחֹ֥דֶשׁ הָרִאשֽׁוֹן ׃ פ Lematy: וַיְכַלּ֣וּ (3615); בַכֹּ֔ל (3605); אֲנָשִׁ֕ים (376); הַהֹשִׁ֖יבוּ (3427); נָשִׁ֣ים (802); נָכְרִיּ֑וֹת (5237); עַ֛ד (5704); י֥וֹם (3117); אֶחָ֖ד (259); לַחֹ֥דֶשׁ (2320); הָרִאשֽׁוֹן (7223)."
+    },
+    {
+      "id": "orig.EZR.10.18",
+      "verseNumber": 18,
+      "text": "וַיִּמָּצֵא֙ מִבְּנֵ֣י הַכֹּהֲנִ֔ים אֲשֶׁ֥ר הֹשִׁ֖יבוּ נָשִׁ֣ים נָכְרִיּ֑וֹת מִבְּנֵ֨י יֵשׁ֤וּעַ בֶּן ־ יֽוֹצָדָק֙ וְאֶחָ֔יו מַֽעֲשֵׂיָה֙ וֶֽאֱלִיעֶ֔זֶר וְיָרִ֖יב וּגְדַלְיָֽה ׃ Lematy: וַיִּמָּצֵא֙ (4672); מִבְּנֵ֣י (1121); הַכֹּהֲנִ֔ים (3548); אֲשֶׁ֥ר (834); הֹשִׁ֖יבוּ (3427); נָשִׁ֣ים (802); נָכְרִיּ֑וֹת (5237); מִבְּנֵ֨י (1121); יֵשׁ֤וּעַ (3442); בֶּן (1121); יֽוֹצָדָק֙ (3136); וְאֶחָ֔יו (251); מַֽעֲשֵׂיָה֙ (4641); וֶֽאֱלִיעֶ֔זֶר (461); וְיָרִ֖יב (3402); וּגְדַלְיָֽה (1436)."
+    },
+    {
+      "id": "orig.EZR.10.19",
+      "verseNumber": 19,
+      "text": "וַיִּתְּנ֥וּ יָדָ֖ם לְהוֹצִ֣יא נְשֵׁיהֶ֑ם וַאֲשֵׁמִ֥ים אֵֽיל ־ צֹ֖אן עַל ־ אַשְׁמָתָֽם ׃ ס Lematy: וַיִּתְּנ֥וּ (5414); יָדָ֖ם (3027); לְהוֹצִ֣יא (3318); נְשֵׁיהֶ֑ם (802); וַאֲשֵׁמִ֥ים (818); אֵֽיל (352); צֹ֖אן (6629); עַל (5921); אַשְׁמָתָֽם (819)."
+    },
+    {
+      "id": "orig.EZR.10.20",
+      "verseNumber": 20,
+      "text": "וּמִבְּנֵ֣י אִמֵּ֔ר חֲנָ֖נִי וּזְבַדְיָֽה ׃ ס Lematy: וּמִבְּנֵ֣י (1121); אִמֵּ֔ר (564); חֲנָ֖נִי (2607); וּזְבַדְיָֽה (2069)."
+    },
+    {
+      "id": "orig.EZR.10.21",
+      "verseNumber": 21,
+      "text": "וּמִבְּנֵ֖י חָרִ֑ם מַעֲשֵׂיָ֤ה וְאֵֽלִיָּה֙ וּֽשְׁמַֽעְיָ֔ה וִיחִיאֵ֖ל וְעֻזִיָּֽה ׃ Lematy: וּמִבְּנֵ֖י (1121); חָרִ֑ם (2766); מַעֲשֵׂיָ֤ה (4641); וְאֵֽלִיָּה֙ (452); וּֽשְׁמַֽעְיָ֔ה (8098); וִיחִיאֵ֖ל (3171); וְעֻזִיָּֽה (5818)."
+    },
+    {
+      "id": "orig.EZR.10.22",
+      "verseNumber": 22,
+      "text": "וּמִבְּנֵ֖י פַּשְׁח֑וּר אֶלְיוֹעֵינַ֤י מַֽעֲשֵׂיָה֙ יִשְׁמָעֵ֣אל נְתַנְאֵ֔ל יוֹזָבָ֖ד וְאֶלְעָשָֽׂה ׃ ס Lematy: וּמִבְּנֵ֖י (1121); פַּשְׁח֑וּר (6583); אֶלְיוֹעֵינַ֤י (454); מַֽעֲשֵׂיָה֙ (4641); יִשְׁמָעֵ֣אל (3458); נְתַנְאֵ֔ל (5417); יוֹזָבָ֖ד (3107); וְאֶלְעָשָֽׂה (501)."
+    },
+    {
+      "id": "orig.EZR.10.23",
+      "verseNumber": 23,
+      "text": "וּמִֽן ־ הַלְוִיִּ֑ם יוֹזָבָ֣ד וְשִׁמְעִ֗י וְקֵֽלָיָה֙ ה֣וּא קְלִיטָ֔א פְּתַֽחְיָ֥ה יְהוּדָ֖ה וֶאֱלִיעֶֽזֶר ׃ ס Lematy: וּמִֽן (4480); הַלְוִיִּ֑ם (3881); יוֹזָבָ֣ד (3107); וְשִׁמְעִ֗י (8096); וְקֵֽלָיָה֙ (7041); ה֣וּא (1931); קְלִיטָ֔א (7042); פְּתַֽחְיָ֥ה (6611); יְהוּדָ֖ה (3063); וֶאֱלִיעֶֽזֶר (461)."
+    },
+    {
+      "id": "orig.EZR.10.24",
+      "verseNumber": 24,
+      "text": "וּמִן ־ הַמְשֹׁרְרִ֖ים אֶלְיָשִׁ֑יב וּמִן ־ הַשֹּׁ֣עֲרִ֔ים שַׁלֻּ֥ם וָטֶ֖לֶם וְאוּרִֽי ׃ ס Lematy: וּמִן (4480); הַמְשֹׁרְרִ֖ים (7891); אֶלְיָשִׁ֑יב (475); וּמִן (4480); הַשֹּׁ֣עֲרִ֔ים (7778); שַׁלֻּ֥ם (7967); וָטֶ֖לֶם (2928); וְאוּרִֽי (221)."
+    },
+    {
+      "id": "orig.EZR.10.25",
+      "verseNumber": 25,
+      "text": "וּמִֽיִּשְׂרָאֵ֑ל מִבְּנֵ֣י פַרְעֹ֡שׁ רַ֠מְיָה וְיִזִּיָּ֤ה וּמַלְכִּיָּה֙ וּמִיָּמִ֣ן וְאֶלְעָזָ֔ר וּמַלְכִּיָּ֖ה וּבְנָיָֽה ׃ ס Lematy: וּמִֽיִּשְׂרָאֵ֑ל (3478); מִבְּנֵ֣י (1121); פַרְעֹ֡שׁ (6551); רַ֠מְיָה (7422); וְיִזִּיָּ֤ה (3150); וּמַלְכִּיָּה֙ (4441); וּמִיָּמִ֣ן (4326); וְאֶלְעָזָ֔ר (499); וּמַלְכִּיָּ֖ה (4441); וּבְנָיָֽה (1141)."
+    },
+    {
+      "id": "orig.EZR.10.26",
+      "verseNumber": 26,
+      "text": "וּמִבְּנֵ֖י עֵילָ֑ם מַתַּנְיָ֤ה זְכַרְיָה֙ וִיחִיאֵ֣ל וְעַבְדִּ֔י וִירֵמ֖וֹת וְאֵלִיָּֽה ׃ ס Lematy: וּמִבְּנֵ֖י (1121); עֵילָ֑ם (5867); מַתַּנְיָ֤ה (4983); זְכַרְיָה֙ (2148); וִיחִיאֵ֣ל (3171); וְעַבְדִּ֔י (5660); וִירֵמ֖וֹת (3406); וְאֵלִיָּֽה (452)."
+    },
+    {
+      "id": "orig.EZR.10.27",
+      "verseNumber": 27,
+      "text": "וּמִבְּנֵ֖י זַתּ֑וּא אֶלְיוֹעֵנַ֤י אֶלְיָשִׁיב֙ מַתַּנְיָ֣ה וִֽירֵמ֔וֹת וְזָבָ֖ד וַעֲזִיזָֽא ׃ ס Lematy: וּמִבְּנֵ֖י (1121); זַתּ֑וּא (2240); אֶלְיוֹעֵנַ֤י (454); אֶלְיָשִׁיב֙ (475); מַתַּנְיָ֣ה (4983); וִֽירֵמ֔וֹת (3406); וְזָבָ֖ד (2066); וַעֲזִיזָֽא (5819)."
+    },
+    {
+      "id": "orig.EZR.10.28",
+      "verseNumber": 28,
+      "text": "וּמִבְּנֵ֖י בֵּבָ֑י יְהוֹחָנָ֥ן חֲנַנְיָ֖ה זַבַּ֥י עַתְלָֽי ׃ ס Lematy: וּמִבְּנֵ֖י (1121); בֵּבָ֑י (893); יְהוֹחָנָ֥ן (3076); חֲנַנְיָ֖ה (2608); זַבַּ֥י (2079); עַתְלָֽי (6270)."
+    },
+    {
+      "id": "orig.EZR.10.29",
+      "verseNumber": 29,
+      "text": "וּמִבְּנֵ֖י בָּנִ֑י מְשֻׁלָּ֤ם מַלּוּךְ֙ וַעֲדָיָ֔ה יָשׁ֖וּב וּשְׁאָ֥ל ירמות ׃ ס Lematy: וּמִבְּנֵ֖י (1121); בָּנִ֑י (1137); מְשֻׁלָּ֤ם (4918); מַלּוּךְ֙ (4409); וַעֲדָיָ֔ה (5718); יָשׁ֖וּב (3437); וּשְׁאָ֥ל (7594); ירמות (3406)."
+    },
+    {
+      "id": "orig.EZR.10.30",
+      "verseNumber": 30,
+      "text": "וּמִבְּנֵ֛י פַּחַ֥ת מוֹאָ֖ב עַדְנָ֣א וּכְלָ֑ל בְּנָיָ֤ה מַעֲשֵׂיָה֙ מַתַּנְיָ֣ה בְצַלְאֵ֔ל וּבִנּ֖וּי וּמְנַשֶּֽׁה ׃ ס Lematy: וּמִבְּנֵ֛י (1121); פַּחַ֥ת (6355); מוֹאָ֖ב (6355); עַדְנָ֣א (5733); וּכְלָ֑ל (3636); בְּנָיָ֤ה (1141); מַעֲשֵׂיָה֙ (4641); מַתַּנְיָ֣ה (4983); בְצַלְאֵ֔ל (1212); וּבִנּ֖וּי (1131); וּמְנַשֶּֽׁה (4519)."
+    },
+    {
+      "id": "orig.EZR.10.31",
+      "verseNumber": 31,
+      "text": "וּבְנֵ֖י חָרִ֑ם אֱלִיעֶ֧זֶר יִשִּׁיָּ֛ה מַלְכִּיָּ֖ה שְׁמַֽעְיָ֥ה שִׁמְעֽוֹן ׃ Lematy: וּבְנֵ֖י (1121); חָרִ֑ם (2766); אֱלִיעֶ֧זֶר (461); יִשִּׁיָּ֛ה (3449); מַלְכִּיָּ֖ה (4441); שְׁמַֽעְיָ֥ה (8098); שִׁמְעֽוֹן (8095)."
+    },
+    {
+      "id": "orig.EZR.10.32",
+      "verseNumber": 32,
+      "text": "בְּנְיָמִ֥ן מַלּ֖וּךְ שְׁמַרְיָֽה ׃ ס Lematy: בְּנְיָמִ֥ן (1144); מַלּ֖וּךְ (4409); שְׁמַרְיָֽה (8114)."
+    },
+    {
+      "id": "orig.EZR.10.33",
+      "verseNumber": 33,
+      "text": "מִבְּנֵ֖י חָשֻׁ֑ם מַתְּנַ֤י מַתַּתָּה֙ זָבָ֣ד אֱלִיפֶ֔לֶט יְרֵמַ֥י מְנַשֶּׁ֖ה שִׁמְעִֽי ׃ ס Lematy: מִבְּנֵ֖י (1121); חָשֻׁ֑ם (2828); מַתְּנַ֤י (4982); מַתַּתָּה֙ (4992); זָבָ֣ד (2066); אֱלִיפֶ֔לֶט (467); יְרֵמַ֥י (3413); מְנַשֶּׁ֖ה (4519); שִׁמְעִֽי (8096)."
+    },
+    {
+      "id": "orig.EZR.10.34",
+      "verseNumber": 34,
+      "text": "מִבְּנֵ֣י בָנִ֔י מַעֲדַ֥י עַמְרָ֖ם וְאוּאֵֽל ׃ ס Lematy: מִבְּנֵ֣י (1121); בָנִ֔י (1137); מַעֲדַ֥י (4572); עַמְרָ֖ם (6019); וְאוּאֵֽל (177)."
+    },
+    {
+      "id": "orig.EZR.10.35",
+      "verseNumber": 35,
+      "text": "בְּנָיָ֥ה בֵדְיָ֖ה כלהי ׃ Lematy: בְּנָיָ֥ה (1141); בֵדְיָ֖ה (912); כלהי (3622)."
+    },
+    {
+      "id": "orig.EZR.10.36",
+      "verseNumber": 36,
+      "text": "וַנְיָ֥ה מְרֵמ֖וֹת אֶלְיָשִֽׁיב ׃ Lematy: וַנְיָ֥ה (2057); מְרֵמ֖וֹת (4822); אֶלְיָשִֽׁיב (475)."
+    },
+    {
+      "id": "orig.EZR.10.37",
+      "verseNumber": 37,
+      "text": "מַתַּנְיָ֥ה מַתְּנַ֖י ויעשו ׃ Lematy: מַתַּנְיָ֥ה (4983); מַתְּנַ֖י (4982); ויעשו (3299)."
+    },
+    {
+      "id": "orig.EZR.10.38",
+      "verseNumber": 38,
+      "text": "וּבָנִ֥י וּבִנּ֖וּי שִׁמְעִֽי ׃ Lematy: וּבָנִ֥י (1137); וּבִנּ֖וּי (1131); שִׁמְעִֽי (8096)."
+    },
+    {
+      "id": "orig.EZR.10.39",
+      "verseNumber": 39,
+      "text": "וְשֶֽׁלֶמְיָ֥ה וְנָתָ֖ן וַעֲדָיָֽה ׃ Lematy: וְשֶֽׁלֶמְיָ֥ה (8018); וְנָתָ֖ן (5416); וַעֲדָיָֽה (5718)."
+    },
+    {
+      "id": "orig.EZR.10.40",
+      "verseNumber": 40,
+      "text": "מַכְנַדְבַ֥י שָׁשַׁ֖י שָׁרָֽי ׃ Lematy: מַכְנַדְבַ֥י (4367); שָׁשַׁ֖י (8343); שָׁרָֽי (8298)."
+    },
+    {
+      "id": "orig.EZR.10.41",
+      "verseNumber": 41,
+      "text": "עֲזַרְאֵ֥ל וְשֶׁלֶמְיָ֖הוּ שְׁמַרְיָֽה ׃ Lematy: עֲזַרְאֵ֥ל (5832); וְשֶׁלֶמְיָ֖הוּ (8018); שְׁמַרְיָֽה (8114)."
+    },
+    {
+      "id": "orig.EZR.10.42",
+      "verseNumber": 42,
+      "text": "שַׁלּ֥וּם אֲמַרְיָ֖ה יוֹסֵֽף ׃ ס Lematy: שַׁלּ֥וּם (7967); אֲמַרְיָ֖ה (568); יוֹסֵֽף (3130)."
+    },
+    {
+      "id": "orig.EZR.10.43",
+      "verseNumber": 43,
+      "text": "מִבְּנֵ֖י נְב֑וֹ יְעִיאֵ֤ל מַתִּתְיָה֙ זָבָ֣ד זְבִינָ֔א ידו וְיוֹאֵ֖ל בְּנָיָֽה ׃ Lematy: מִבְּנֵ֖י (1121); נְב֑וֹ (5015); יְעִיאֵ֤ל (3273); מַתִּתְיָה֙ (4993); זָבָ֣ד (2066); זְבִינָ֔א (2081); ידו (3035); וְיוֹאֵ֖ל (3100); בְּנָיָֽה (1141)."
+    },
+    {
+      "id": "orig.EZR.10.44",
+      "verseNumber": 44,
+      "text": "כָּל ־ אֵ֕לֶּה נשאי נָשִׁ֣ים נָכְרִיּ֑וֹת וְיֵ֣שׁ מֵהֶ֣ם נָשִׁ֔ים וַיָּשִׂ֖ימוּ בָּנִֽים ׃ פ Lematy: כָּל (3605); אֵ֕לֶּה (428); נשאי (5375); נָשִׁ֣ים (802); נָכְרִיּ֑וֹת (5237); וְיֵ֣שׁ (3426); מֵהֶ֣ם (m); נָשִׁ֔ים (802); וַיָּשִׂ֖ימוּ (7760); בָּנִֽים (1121)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZR.10",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Ezdrasz modli się, wyznaje, płacze i pada przed domem Boga → bardzo wielki tłum zgromadzony z Izraela → Szekaniasz wyznaje sprzeniewierzenie i wskazuje nadzieję → przymierze, aby odprawić kobiety cudzoziemskie i to, co się z nich urodziło → wezwanie: wstań, bądź mocny i działaj → przysięga naczelników kapłanów, Lewitów i całego Izraela → Ezdrasz w komnacie Jehochanana bez chleba i wody → ogłoszenie synom wygnania i klątwa na majątek nieprzychodzącego w ciągu trzech dni → zgromadzenie Judy i Beniamina dwudziestego dnia dziewiątego miesiąca w deszczu → wezwanie do oddania chwały PANU i oddzielenia się → odpowiedź zgromadzenia i plan wyznaczonych czasów ze starszymi i sędziami miast → sprzeciw Jonatana i Jachzejasza → badanie sprawy od pierwszego dnia dziesiątego miesiąca do pierwszego dnia pierwszego miesiąca → spis kapłanów, Lewitów, śpiewaków i odźwiernych → spis mężczyzn z Izraela → zakończenie o kobietach, które urodziły synów.\n- וכהתפלל עזרא וכהתודתו בכה ומתנפל לפני בית האלהים נקבצו אליו מישראל קהל רב ־ מאד אנשים ונשים וילדים כי ־ בכו העם הרבה ־ בכה ׃ ס (werset pierwszy) oddano „A gdy Ezdrasz modlił się i wyznawał, płacząc i padając przed domem Boga, zgromadził się do niego z Izraela bardzo wielki tłum — mężczyźni, kobiety i dzieci — bo lud płakał wielkim płaczem.” — karta decyzji.\n- Ketiw/qere w wersecie drugi: ketiw עולם, qere עֵילָם֙; Przekład za qere — karta decyzji.\n- ויען שכניה בן ־ יחיאל מבני עולם ויאמר לעזרא אנחנו מעלנו באלהינו ונשב נשים נכריות מעמי הארץ ועתה יש ־ מקוה לישראל על ־ זאת ׃ (werset drugi) oddano „I odezwał się Szekaniasz, syn Jechiela, z synów Elama, i rzekł do Ezdrasza: My sprzeniewierzyliśmy się naszemu Bogu i wzięliśmy kobiety cudzoziemskie z ludów ziemi; a teraz jest nadzieja dla Izraela w tej sprawie.” — karta decyzji.\n- ועתה נכרת ־ ברית לאלהינו להוציא כל ־ נשים והנולד מהם בעצת אדני והחרדים במצות אלהינו וכתורה יעשה ׃ (werset trzeci) oddano „A teraz zawrzyjmy przymierze z naszym Bogiem, aby odprawić wszystkie kobiety i to, co się z nich urodziło, według rady Pana i tych, którzy drżą przed przykazaniem naszego Boga, a niech stanie się według Prawa.” — karta decyzji.\n- קום כי ־ עליך הדבר ואנחנו עמך חזק ועשה ׃ פ (werset czwarty) oddano „Wstań, bo do ciebie należy ta sprawa, a my jesteśmy z tobą; bądź mocny i działaj!” — karta decyzji.\n- ויקם עזרא וישבע את ־ שרי הכהנים הלוים וכל ־ ישראל לעשות כדבר הזה וישבעו ׃ (werset piąty) oddano „Wtedy Ezdrasz wstał i zaprzysiągł naczelników kapłanów, Lewitów i całego Izraela, że uczynią według tego słowa; i przysięgli.” — karta decyzji.\n- ויקם עזרא מלפני בית האלהים וילך אל ־ לשכת יהוחנן בן ־ אלישיב וילך שם לחם לא ־ אכל ומים לא ־ שתה כי מתאבל על ־ מעל הגולה ׃ ס (werset szósty) oddano „I Ezdrasz wstał sprzed domu Boga i poszedł do komnaty Jehochanana, syna Eliasziba; i poszedł tam, chleba nie jadł i wody nie pił, bo opłakiwał sprzeniewierzenie wygnańców.” — karta decyzji.\n- ויעבירו קול ביהודה וירושלם לכל בני הגולה להקבץ ירושלם ׃ (werset siódmy) oddano „I ogłoszono w Judzie i Jerozolimie wszystkim synom wygnania, aby zgromadzili się w Jerozolimie,” — karta decyzji.\n- וכל אשר לא ־ יבוא לשלשת הימים כעצת השרים והזקנים יחרם כל ־ רכושו והוא יבדל מקהל הגולה ׃ ס (werset ósmy) oddano „a każdy, kto nie przyjdzie w ciągu trzech dni, według rady naczelników i starszych, cały jego majątek będzie obłożony klątwą, a on sam zostanie oddzielony od zgromadzenia wygnańców.” — karta decyzji.\n- ויקבצו כל ־ אנשי ־ יהודה ובנימן ׀ ירושלם לשלשת הימים הוא חדש התשיעי בעשרים בחדש וישבו כל ־ העם ברחוב בית האלהים מרעידים על ־ הדבר ומהגשמים ׃ פ (werset dziewiąty) oddano „I zgromadzili się wszyscy mężczyźni Judy i Beniamina w Jerozolimie w ciągu trzech dni; był to dziewiąty miesiąc, dwudziestego dnia miesiąca. I cały lud usiadł na placu domu Boga, drżąc z powodu tej sprawy i z powodu deszczów.” — karta decyzji.\n- ויקם עזרא הכהן ויאמר אלהם אתם מעלתם ותשיבו נשים נכריות להוסיף על ־ אשמת ישראל ׃ (werset dziesiąty) oddano „Ezdrasz kapłan wstał i rzekł do nich: Wy sprzeniewierzyliście się i wzięliście kobiety cudzoziemskie, aby pomnożyć winę Izraela.” — karta decyzji.\n- ועתה תנו תודה ליהוה אלהי ־ אבתיכם ועשו רצונו והבדלו מעמי הארץ ומן ־ הנשים הנכריות ׃ (werset jedenasty) oddano „A teraz oddajcie chwałę PANU, Bogu waszych ojców, i czyńcie Jego wolę, i oddzielcie się od ludów ziemi i od kobiet cudzoziemskich.” — karta decyzji.\n- Ketiw/qere w wersecie dwunasty: ketiw כדבריך, qere כִּדְבָרְךָ֥; Przekład za qere — karta decyzji.\n- ויענו כל ־ הקהל ויאמרו קול גדול כן כדבריך עלינו לעשות ׃ (werset dwunasty) oddano „Całe zgromadzenie odezwało się i rzekło donośnym głosem: Tak, według twojego słowa do nas należy uczynić.” — karta decyzji.\n- אבל העם רב והעת גשמים ואין כח לעמוד בחוץ והמלאכה לא ־ ליום אחד ולא לשנים כי ־ הרבינו לפשע בדבר הזה ׃ (werset trzynasty) oddano „Lecz ludu jest wiele i pora deszczów, i nie ma siły stać na zewnątrz; a praca nie jest na jeden dzień ani na dwa, bo bardzo pomnożyliśmy przestępstwo w tej sprawie.” — karta decyzji.\n- יעמדו ־ נא שרינו לכל ־ הקהל וכל ׀ אשר בערינו ההשיב נשים נכריות יבא לעתים מזמנים ועמהם זקני ־ עיר ועיר ושפטיה עד להשיב חרון אף ־ אלהינו ממנו עד לדבר הזה ׃ פ (werset czternasty) oddano „Niech staną, proszę, nasi naczelnicy za całe zgromadzenie, a każdy w naszych miastach, kto wziął kobiety cudzoziemskie, niech przychodzi w wyznaczonych czasach, a z nimi starsi każdego miasta i jego sędziowie, aż odwróci się od nas żar gniewu naszego Boga, aż do [załatwienia] tej sprawy.” — karta decyzji.\n- אך יונתן בן ־ עשהאל ויחזיה בן ־ תקוה עמדו על ־ זאת ומשלם ושבתי הלוי עזרם ׃ (werset piętnasty) oddano „Tylko Jonatan, syn Asahela, i Jachzejasz, syn Tikwy, stanęli przeciwko temu, a Meszullam i Szabbetaj, Lewita, pomagali im.” — karta decyzji.\n- ויעשו ־ כן בני הגולה ויבדלו עזרא הכהן אנשים ראשי האבות לבית אבתם וכלם בשמות וישבו ביום אחד לחדש העשירי לדריוש הדבר ׃ (werset szesnasty) oddano „I synowie wygnania uczynili tak. I Ezdrasz kapłan oddzielił mężów, naczelników rodów według domów ich ojców, wszystkich po imieniu; i zasiedli pierwszego dnia dziesiątego miesiąca, aby zbadać tę sprawę.” — karta decyzji.\n- ויכלו בכל אנשים ההשיבו נשים נכריות עד יום אחד לחדש הראשון ׃ פ (werset siedemnasty) oddano „I skończyli ze wszystkimi mężami, którzy wzięli kobiety cudzoziemskie, do pierwszego dnia pierwszego miesiąca.” — karta decyzji.\n- וימצא מבני הכהנים אשר השיבו נשים נכריות מבני ישוע בן ־ יוצדק ואחיו מעשיה ואליעזר ויריב וגדליה ׃ (werset osiemnasty) oddano „I znaleziono spośród synów kapłanów, którzy wzięli kobiety cudzoziemskie: spośród synów Jeszuy, syna Jocadaka, i jego braci: Maasejasz, Eliezer, Jarib i Gedaliasz.” — karta decyzji.\n- ויתנו ידם להוציא נשיהם ואשמים איל ־ צאן על ־ אשמתם ׃ ס (werset dziewiętnasty) oddano „I dali rękę, że odprawią swoje żony, a jako winni [złożą] barana z trzody za swoją winę.” — karta decyzji.\n- ומבני אמר חנני וזבדיה ׃ ס (werset dwudziesty) oddano „A spośród synów Immera: Chanani i Zebadiasz.” — karta decyzji.\n- ומבני חרם מעשיה ואליה ושמעיה ויחיאל ועזיה ׃ (werset dwudziesty pierwszy) oddano „Spośród synów Charima: Maasejasz, Eliasz, Szemajasz, Jechiel i Uzjasz.” — karta decyzji.\n- ומבני פשחור אליועיני מעשיה ישמעאל נתנאל יוזבד ואלעשה ׃ ס (werset dwudziesty drugi) oddano „Spośród synów Paszchura: Elioenaj, Maasejasz, Ismael, Netaneel, Jozabad i Eleasa.” — karta decyzji.\n- ומן ־ הלוים יוזבד ושמעי וקליה הוא קליטא פתחיה יהודה ואליעזר ׃ ס (werset dwudziesty trzeci) oddano „A spośród Lewitów: Jozabad, Szimej, Kelajasz, to jest Kelita, Petachjasz, Juda i Eliezer.” — karta decyzji.\n- ומן ־ המשררים אלישיב ומן ־ השערים שלם וטלם ואורי ׃ ס (werset dwudziesty czwarty) oddano „A spośród śpiewaków: Eliaszib. A spośród odźwiernych: Szallum, Telem i Uri.” — karta decyzji.\n- ומישראל מבני פרעש רמיה ויזיה ומלכיה ומימן ואלעזר ומלכיה ובניה ׃ ס (werset dwudziesty piąty) oddano „A z Izraela, spośród synów Parosza: Ramiasz, Jizjasz, Malkijasz, Mijamin, Eleazar, Malkijasz i Benajasz.” — karta decyzji.\n- ומבני עילם מתניה זכריה ויחיאל ועבדי וירמות ואליה ׃ ס (werset dwudziesty szósty) oddano „Spośród synów Elama: Mattaniasz, Zachariasz, Jechiel, Abdi, Jeremot i Eliasz.” — karta decyzji.\n- ומבני זתוא אליועני אלישיב מתניה וירמות וזבד ועזיזא ׃ ס (werset dwudziesty siódmy) oddano „Spośród synów Zattua: Elioenaj, Eliaszib, Mattaniasz, Jeremot, Zabad i Aziza.” — karta decyzji.\n- ומבני בבי יהוחנן חנניה זבי עתלי ׃ ס (werset dwudziesty ósmy) oddano „Spośród synów Bebaja: Jehochanan, Chananiasz, Zabbaj, Atlaj.” — karta decyzji.\n- Ketiw/qere w wersecie dwudziesty dziewiąty: ketiw ירמות, qere וְרָמֽוֹת; Przekład za qere — karta decyzji.\n- ומבני בני משלם מלוך ועדיה ישוב ושאל ירמות ׃ ס (werset dwudziesty dziewiąty) oddano „Spośród synów Baniego: Meszullam, Malluk, Adajasz, Jaszub, Szeal i Ramot.” — karta decyzji.\n- ומבני פחת מואב עדנא וכלל בניה מעשיה מתניה בצלאל ובנוי ומנשה ׃ ס (werset trzydziesty) oddano „Spośród synów Pachat-Moaba: Adna, Kelal, Benajasz, Maasejasz, Mattaniasz, Becaleel, Binnuj i Manasses.” — karta decyzji.\n- ובני חרם אליעזר ישיה מלכיה שמעיה שמעון ׃ (werset trzydziesty pierwszy) oddano „A synowie Charima: Eliezer, Jiszjasz, Malkijasz, Szemajasz, Symeon,” — karta decyzji.\n- בנימן מלוך שמריה ׃ ס (werset trzydziesty drugi) oddano „Beniamin, Malluk, Szemariasz.” — karta decyzji.\n- מבני חשם מתני מתתה זבד אליפלט ירמי מנשה שמעי ׃ ס (werset trzydziesty trzeci) oddano „Spośród synów Chaszuma: Mattenaj, Mattata, Zabad, Elifelet, Jeremaj, Manasses, Szimej.” — karta decyzji.\n- מבני בני מעדי עמרם ואואל ׃ ס (werset trzydziesty czwarty) oddano „Spośród synów Baniego: Maadaj, Amram, Uel,” — karta decyzji.\n- Ketiw/qere w wersecie trzydziesty piąty: ketiw כלהי, qere כְּלֽוּהוּ; Przekład za qere — karta decyzji.\n- בניה בדיה כלהי ׃ (werset trzydziesty piąty) oddano „Benajasz, Bedejasz, Keluhu.” — karta decyzji.\n- וניה מרמות אלישיב ׃ (werset trzydziesty szósty) oddano „Wania, Meremot, Eliaszib,” — karta decyzji.\n- Ketiw/qere w wersecie trzydziesty siódmy: ketiw ויעשו, qere וְיַעֲשָֽׂי; Przekład za qere — karta decyzji.\n- מתניה מתני ויעשו ׃ (werset trzydziesty siódmy) oddano „Mattaniasz, Mattenaj, Jaasaj.” — karta decyzji.\n- ובני ובנוי שמעי ׃ (werset trzydziesty ósmy) oddano „I Bani, Binnuj, Szimej,” — karta decyzji.\n- ושלמיה ונתן ועדיה ׃ (werset trzydziesty dziewiąty) oddano „i Szelemiasz, Natan, Adajasz,” — karta decyzji.\n- מכנדבי ששי שרי ׃ (werset czterdziesty) oddano „Maknadbaj, Szaszaj, Szaraj,” — karta decyzji.\n- עזראל ושלמיהו שמריה ׃ (werset czterdziesty pierwszy) oddano „Azarel, Szelemiaszu, Szemariasz,” — karta decyzji.\n- שלום אמריה יוסף ׃ ס (werset czterdziesty drugi) oddano „Szallum, Amariasz, Józef.” — karta decyzji.\n- Ketiw/qere w wersecie czterdziesty trzeci: ketiw ידו, qere יַדַּ֥י; Przekład za qere — karta decyzji.\n- מבני נבו יעיאל מתתיה זבד זבינא ידו ויואל בניה ׃ (werset czterdziesty trzeci) oddano „Spośród synów Nebo: Jejel, Mattitiasz, Zabad, Zebina, Jaddaj, Joel, Benajasz.” — karta decyzji.\n- Ketiw/qere w wersecie czterdziesty czwarty: ketiw נשאי, qere נָשְׂא֖וּ; Przekład za qere — karta decyzji.\n- כל ־ אלה נשאי נשים נכריות ויש מהם נשים וישימו בנים ׃ פ (werset czterdziesty czwarty) oddano „Ci wszyscy wzięli kobiety cudzoziemskie, a wśród nich były kobiety, które urodziły synów.” — karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — A gdy Ezdrasz modlił się i wyznawał, p… (werset pierwszy)\nPropozycja: „A gdy Ezdrasz modlił się i wyznawał, płacząc i padając przed domem Boga, zgromadził się do niego z Izraela bardzo wielki tłum — mężczyźni, kobiety i dzieci — bo lud płakał wielkim płaczem.” (rekomenduję). Alternatywa: „Gdy Ezdrasz modlił się i wyznawał winę, płacząc i rzucając się na ziemię przed domem Boga, zgromadził się przy nim z Izraela bardzo wielki tłum mężczyzn, kobiet i dzieci, bo lud bardzo płakał.”. Uzasadnienie: וכהתפלל עזרא וכהתודתו בכה ומתנפל לפני בית האלהים נקבצו אליו מישראל קהל רב ־ מאד אנשים ונשים וילדים כי ־ בכו העם הרבה ־ בכה ׃ ס. Status: YELLOW.\n\n### YELLOW 2 — ketiw עולם, qere עֵילָם֙ (werset drugi)\nPropozycja: Przekład za qere עֵילָם֙, ketiw עולם zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw עולם. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 3 — I odezwał się Szekaniasz, syn Jechiela… (werset drugi)\nPropozycja: „I odezwał się Szekaniasz, syn Jechiela, z synów Elama, i rzekł do Ezdrasza: My sprzeniewierzyliśmy się naszemu Bogu i wzięliśmy kobiety cudzoziemskie z ludów ziemi; a teraz jest nadzieja dla Izraela w tej sprawie.” (rekomenduję). Alternatywa: „Wtedy Szekaniasz, syn Jechiela, z synów Elama, rzekł do Ezdrasza: Sprzeniewierzyliśmy się naszemu Bogu, biorąc kobiety cudzoziemskie z ludów ziemi; lecz teraz jest jeszcze nadzieja dla Izraela.”. Uzasadnienie: ויען שכניה בן ־ יחיאל מבני עולם ויאמר לעזרא אנחנו מעלנו באלהינו ונשב נשים נכריות מעמי הארץ ועתה יש ־ מקוה לישראל על ־ זאת ׃. Status: YELLOW.\n\n### YELLOW 4 — A teraz zawrzyjmy przymierze z naszym… (werset trzeci)\nPropozycja: „A teraz zawrzyjmy przymierze z naszym Bogiem, aby odprawić wszystkie kobiety i to, co się z nich urodziło, według rady Pana i tych, którzy drżą przed przykazaniem naszego Boga, a niech stanie się według Prawa.” (rekomenduję). Alternatywa: „Zawrzyjmy więc przymierze z naszym Bogiem, że odprawimy wszystkie te kobiety i dzieci z nich urodzone, według rady Pana i drżących przed przykazaniem naszego Boga; niech się stanie według Prawa.”. Uzasadnienie: ועתה נכרת ־ ברית לאלהינו להוציא כל ־ נשים והנולד מהם בעצת אדני והחרדים במצות אלהינו וכתורה יעשה ׃. Status: YELLOW.\n\n### YELLOW 5 — Wstań, bo do ciebie należy ta sprawa,… (werset czwarty)\nPropozycja: „Wstań, bo do ciebie należy ta sprawa, a my jesteśmy z tobą; bądź mocny i działaj!” (rekomenduję). Alternatywa: „Powstań, bo ta sprawa należy do ciebie, a my jesteśmy z tobą; umocnij się i działaj!”. Uzasadnienie: קום כי ־ עליך הדבר ואנחנו עמך חזק ועשה ׃ פ. Status: YELLOW.\n\n### YELLOW 6 — Wtedy Ezdrasz wstał i zaprzysiągł nacz… (werset piąty)\nPropozycja: „Wtedy Ezdrasz wstał i zaprzysiągł naczelników kapłanów, Lewitów i całego Izraela, że uczynią według tego słowa; i przysięgli.” (rekomenduję). Alternatywa: „Ezdrasz wstał i zobowiązał przysięgą naczelników kapłanów, Lewitów i cały Izrael, że postąpią według tego słowa; i przysięgli.”. Uzasadnienie: ויקם עזרא וישבע את ־ שרי הכהנים הלוים וכל ־ ישראל לעשות כדבר הזה וישבעו ׃. Status: YELLOW.\n\n### YELLOW 7 — I Ezdrasz wstał sprzed domu Boga i pos… (werset szósty)\nPropozycja: „I Ezdrasz wstał sprzed domu Boga i poszedł do komnaty Jehochanana, syna Eliasziba; i poszedł tam, chleba nie jadł i wody nie pił, bo opłakiwał sprzeniewierzenie wygnańców.” (rekomenduję). Alternatywa: „Ezdrasz wstał sprzed domu Boga i udał się do komnaty Jehochanana, syna Eliasziba, a tam nie jadł chleba ani nie pił wody, opłakując niewierność wygnańców.”. Uzasadnienie: ויקם עזרא מלפני בית האלהים וילך אל ־ לשכת יהוחנן בן ־ אלישיב וילך שם לחם לא ־ אכל ומים לא ־ שתה כי מתאבל על ־ מעל הגולה ׃ ס. Status: YELLOW.\n\n### YELLOW 8 — I ogłoszono w Judzie i Jerozolimie wsz… (werset siódmy)\nPropozycja: „I ogłoszono w Judzie i Jerozolimie wszystkim synom wygnania, aby zgromadzili się w Jerozolimie,” (rekomenduję). Alternatywa: „Rozesłano więc wezwanie po Judzie i Jerozolimie do wszystkich synów wygnania, aby zebrali się w Jerozolimie,”. Uzasadnienie: ויעבירו קול ביהודה וירושלם לכל בני הגולה להקבץ ירושלם ׃. Status: YELLOW.\n\n### YELLOW 9 — a każdy, kto nie przyjdzie w ciągu trz… (werset ósmy)\nPropozycja: „a każdy, kto nie przyjdzie w ciągu trzech dni, według rady naczelników i starszych, cały jego majątek będzie obłożony klątwą, a on sam zostanie oddzielony od zgromadzenia wygnańców.” (rekomenduję). Alternatywa: „a kto nie przyjdzie w ciągu trzech dni, według rady naczelników i starszych cały jego majątek przepadnie, a on zostanie wyłączony ze zgromadzenia wygnańców.”. Uzasadnienie: וכל אשר לא ־ יבוא לשלשת הימים כעצת השרים והזקנים יחרם כל ־ רכושו והוא יבדל מקהל הגולה ׃ ס. Status: YELLOW.\n\n### YELLOW 10 — I zgromadzili się wszyscy mężczyźni Ju… (werset dziewiąty)\nPropozycja: „I zgromadzili się wszyscy mężczyźni Judy i Beniamina w Jerozolimie w ciągu trzech dni; był to dziewiąty miesiąc, dwudziestego dnia miesiąca. I cały lud usiadł na placu domu Boga, drżąc z powodu tej sprawy i z powodu deszczów.” (rekomenduję). Alternatywa: „Wszyscy mężczyźni Judy i Beniamina zebrali się w Jerozolimie w ciągu trzech dni; był to dwudziesty dzień dziewiątego miesiąca, a cały lud siedział na placu domu Boga, drżąc z powodu tej sprawy i deszczów.”. Uzasadnienie: ויקבצו כל ־ אנשי ־ יהודה ובנימן ׀ ירושלם לשלשת הימים הוא חדש התשיעי בעשרים בחדש וישבו כל ־ העם ברחוב בית האלהים מרעידים על ־ הדבר ומהגשמים ׃ פ. Status: YELLOW.\n\n### YELLOW 11 — Ezdrasz kapłan wstał i rzekł do nich:… (werset dziesiąty)\nPropozycja: „Ezdrasz kapłan wstał i rzekł do nich: Wy sprzeniewierzyliście się i wzięliście kobiety cudzoziemskie, aby pomnożyć winę Izraela.” (rekomenduję). Alternatywa: „Ezdrasz kapłan powstał i rzekł do nich: Sprzeniewierzyliście się, biorąc kobiety cudzoziemskie, i pomnożyliście winę Izraela.”. Uzasadnienie: ויקם עזרא הכהן ויאמר אלהם אתם מעלתם ותשיבו נשים נכריות להוסיף על ־ אשמת ישראל ׃. Status: YELLOW.\n\n### YELLOW 12 — A teraz oddajcie chwałę PANU, Bogu was… (werset jedenasty)\nPropozycja: „A teraz oddajcie chwałę PANU, Bogu waszych ojców, i czyńcie Jego wolę, i oddzielcie się od ludów ziemi i od kobiet cudzoziemskich.” (rekomenduję). Alternatywa: „Oddajcie więc chwałę PANU, Bogu waszych ojców, wypełnijcie Jego wolę i odłączcie się od ludów ziemi i od kobiet cudzoziemskich.”. Uzasadnienie: ועתה תנו תודה ליהוה אלהי ־ אבתיכם ועשו רצונו והבדלו מעמי הארץ ומן ־ הנשים הנכריות ׃. Status: YELLOW.\n\n### YELLOW 13 — ketiw כדבריך, qere כִּדְבָרְךָ֥ (werset dwunasty)\nPropozycja: Przekład za qere כִּדְבָרְךָ֥, ketiw כדבריך zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw כדבריך. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 14 — Całe zgromadzenie odezwało się i rzekł… (werset dwunasty)\nPropozycja: „Całe zgromadzenie odezwało się i rzekło donośnym głosem: Tak, według twojego słowa do nas należy uczynić.” (rekomenduję). Alternatywa: „Całe zgromadzenie odpowiedziało donośnym głosem: Tak, uczynimy, jak powiedziałeś.”. Uzasadnienie: ויענו כל ־ הקהל ויאמרו קול גדול כן כדבריך עלינו לעשות ׃. Status: YELLOW.\n\n### YELLOW 15 — Lecz ludu jest wiele i pora deszczów,… (werset trzynasty)\nPropozycja: „Lecz ludu jest wiele i pora deszczów, i nie ma siły stać na zewnątrz; a praca nie jest na jeden dzień ani na dwa, bo bardzo pomnożyliśmy przestępstwo w tej sprawie.” (rekomenduję). Alternatywa: „Jednak ludu jest wiele, pora deszczowa i nie ma siły stać na dworze, a sprawa nie jest na jeden ani na dwa dni, bo bardzo się w niej sprzeniewierzyliśmy.”. Uzasadnienie: אבל העם רב והעת גשמים ואין כח לעמוד בחוץ והמלאכה לא ־ ליום אחד ולא לשנים כי ־ הרבינו לפשע בדבר הזה ׃. Status: YELLOW.\n\n### YELLOW 16 — Niech staną, proszę, nasi naczelnicy z… (werset czternasty)\nPropozycja: „Niech staną, proszę, nasi naczelnicy za całe zgromadzenie, a każdy w naszych miastach, kto wziął kobiety cudzoziemskie, niech przychodzi w wyznaczonych czasach, a z nimi starsi każdego miasta i jego sędziowie, aż odwróci się od nas żar gniewu naszego Boga, aż do [załatwienia] tej sprawy.” (rekomenduję). Alternatywa: „Niech nasi naczelnicy staną za całe zgromadzenie, a wszyscy w naszych miastach, którzy wzięli kobiety cudzoziemskie, niech przychodzą w oznaczonych terminach wraz ze starszymi i sędziami każdego miasta, aż odwróci się od nas żar gniewu naszego Boga w tej sprawie.”. Uzasadnienie: יעמדו ־ נא שרינו לכל ־ הקהל וכל ׀ אשר בערינו ההשיב נשים נכריות יבא לעתים מזמנים ועמהם זקני ־ עיר ועיר ושפטיה עד להשיב חרון אף ־ אלהינו ממנו עד לדבר הזה ׃ פ. Status: YELLOW.\n\n### YELLOW 17 — Tylko Jonatan, syn Asahela, i Jachzeja… (werset piętnasty)\nPropozycja: „Tylko Jonatan, syn Asahela, i Jachzejasz, syn Tikwy, stanęli przeciwko temu, a Meszullam i Szabbetaj, Lewita, pomagali im.” (rekomenduję). Alternatywa: „Jedynie Jonatan, syn Asahela, i Jachzejasz, syn Tikwy, sprzeciwili się temu, a Meszullam i Lewita Szabbetaj ich wspierali.”. Uzasadnienie: אך יונתן בן ־ עשהאל ויחזיה בן ־ תקוה עמדו על ־ זאת ומשלם ושבתי הלוי עזרם ׃. Status: YELLOW.\n\n### YELLOW 18 — I synowie wygnania uczynili tak. I Ezd… (werset szesnasty)\nPropozycja: „I synowie wygnania uczynili tak. I Ezdrasz kapłan oddzielił mężów, naczelników rodów według domów ich ojców, wszystkich po imieniu; i zasiedli pierwszego dnia dziesiątego miesiąca, aby zbadać tę sprawę.” (rekomenduję). Alternatywa: „Synowie wygnania postąpili tak; Ezdrasz kapłan wyznaczył mężów, naczelników rodów według domów ich ojców, wszystkich po imieniu, a pierwszego dnia dziesiątego miesiąca zasiedli, by zbadać sprawę.”. Uzasadnienie: ויעשו ־ כן בני הגולה ויבדלו עזרא הכהן אנשים ראשי האבות לבית אבתם וכלם בשמות וישבו ביום אחד לחדש העשירי לדריוש הדבר ׃. Status: YELLOW.\n\n### YELLOW 19 — I skończyli ze wszystkimi mężami, któr… (werset siedemnasty)\nPropozycja: „I skończyli ze wszystkimi mężami, którzy wzięli kobiety cudzoziemskie, do pierwszego dnia pierwszego miesiąca.” (rekomenduję). Alternatywa: „Do pierwszego dnia pierwszego miesiąca skończyli sprawę wszystkich mężów, którzy wzięli kobiety cudzoziemskie.”. Uzasadnienie: ויכלו בכל אנשים ההשיבו נשים נכריות עד יום אחד לחדש הראשון ׃ פ. Status: YELLOW.\n\n### YELLOW 20 — I znaleziono spośród synów kapłanów, k… (werset osiemnasty)\nPropozycja: „I znaleziono spośród synów kapłanów, którzy wzięli kobiety cudzoziemskie: spośród synów Jeszuy, syna Jocadaka, i jego braci: Maasejasz, Eliezer, Jarib i Gedaliasz.” (rekomenduję). Alternatywa: „Znaleziono wśród synów kapłanów, którzy wzięli kobiety cudzoziemskie, spośród synów Jeszuy, syna Jocadaka, i jego braci: Maasejasza, Eliezera, Jariba i Gedaliasza.”. Uzasadnienie: וימצא מבני הכהנים אשר השיבו נשים נכריות מבני ישוע בן ־ יוצדק ואחיו מעשיה ואליעזר ויריב וגדליה ׃. Status: YELLOW.\n\n### YELLOW 21 — I dali rękę, że odprawią swoje żony, a… (werset dziewiętnasty)\nPropozycja: „I dali rękę, że odprawią swoje żony, a jako winni [złożą] barana z trzody za swoją winę.” (rekomenduję). Alternatywa: „Podali rękę, że odprawią swoje żony, a za winę złożą barana z trzody.”. Uzasadnienie: ויתנו ידם להוציא נשיהם ואשמים איל ־ צאן על ־ אשמתם ׃ ס. Status: YELLOW.\n\n### YELLOW 22 — A spośród synów Immera: Chanani i Zeba… (werset dwudziesty)\nPropozycja: „A spośród synów Immera: Chanani i Zebadiasz.” (rekomenduję). Alternatywa: „Z synów Immera: Chanani i Zebadiasz.”. Uzasadnienie: ומבני אמר חנני וזבדיה ׃ ס. Status: YELLOW.\n\n### YELLOW 23 — Spośród synów Charima: Maasejasz, Elia… (werset dwudziesty pierwszy)\nPropozycja: „Spośród synów Charima: Maasejasz, Eliasz, Szemajasz, Jechiel i Uzjasz.” (rekomenduję). Alternatywa: „Z synów Charima: Maasejasz, Eliasz, Szemajasz, Jechiel i Uzjasz.”. Uzasadnienie: ומבני חרם מעשיה ואליה ושמעיה ויחיאל ועזיה ׃. Status: YELLOW.\n\n### YELLOW 24 — Spośród synów Paszchura: Elioenaj, Maa… (werset dwudziesty drugi)\nPropozycja: „Spośród synów Paszchura: Elioenaj, Maasejasz, Ismael, Netaneel, Jozabad i Eleasa.” (rekomenduję). Alternatywa: „Z synów Paszchura: Elioenaj, Maasejasz, Ismael, Netaneel, Jozabad i Eleasa.”. Uzasadnienie: ומבני פשחור אליועיני מעשיה ישמעאל נתנאל יוזבד ואלעשה ׃ ס. Status: YELLOW.\n\n### YELLOW 25 — A spośród Lewitów: Jozabad, Szimej, Ke… (werset dwudziesty trzeci)\nPropozycja: „A spośród Lewitów: Jozabad, Szimej, Kelajasz, to jest Kelita, Petachjasz, Juda i Eliezer.” (rekomenduję). Alternatywa: „Z Lewitów: Jozabad, Szimej, Kelajasz zwany Kelitą, Petachjasz, Juda i Eliezer.”. Uzasadnienie: ומן ־ הלוים יוזבד ושמעי וקליה הוא קליטא פתחיה יהודה ואליעזר ׃ ס. Status: YELLOW.\n\n### YELLOW 26 — A spośród śpiewaków: Eliaszib. A spośr… (werset dwudziesty czwarty)\nPropozycja: „A spośród śpiewaków: Eliaszib. A spośród odźwiernych: Szallum, Telem i Uri.” (rekomenduję). Alternatywa: „Ze śpiewaków: Eliaszib; z odźwiernych: Szallum, Telem i Uri.”. Uzasadnienie: ומן ־ המשררים אלישיב ומן ־ השערים שלם וטלם ואורי ׃ ס. Status: YELLOW.\n\n### YELLOW 27 — A z Izraela, spośród synów Parosza: Ra… (werset dwudziesty piąty)\nPropozycja: „A z Izraela, spośród synów Parosza: Ramiasz, Jizjasz, Malkijasz, Mijamin, Eleazar, Malkijasz i Benajasz.” (rekomenduję). Alternatywa: „Z Izraela, z synów Parosza: Ramiasz, Jizjasz, Malkijasz, Mijamin, Eleazar, Malkijasz i Benajasz.”. Uzasadnienie: ומישראל מבני פרעש רמיה ויזיה ומלכיה ומימן ואלעזר ומלכיה ובניה ׃ ס. Status: YELLOW.\n\n### YELLOW 28 — Spośród synów Elama: Mattaniasz, Zacha… (werset dwudziesty szósty)\nPropozycja: „Spośród synów Elama: Mattaniasz, Zachariasz, Jechiel, Abdi, Jeremot i Eliasz.” (rekomenduję). Alternatywa: „Z synów Elama: Mattaniasz, Zachariasz, Jechiel, Abdi, Jeremot i Eliasz.”. Uzasadnienie: ומבני עילם מתניה זכריה ויחיאל ועבדי וירמות ואליה ׃ ס. Status: YELLOW.\n\n### YELLOW 29 — Spośród synów Zattua: Elioenaj, Eliasz… (werset dwudziesty siódmy)\nPropozycja: „Spośród synów Zattua: Elioenaj, Eliaszib, Mattaniasz, Jeremot, Zabad i Aziza.” (rekomenduję). Alternatywa: „Z synów Zattua: Elioenaj, Eliaszib, Mattaniasz, Jeremot, Zabad i Aziza.”. Uzasadnienie: ומבני זתוא אליועני אלישיב מתניה וירמות וזבד ועזיזא ׃ ס. Status: YELLOW.\n\n### YELLOW 30 — Spośród synów Bebaja: Jehochanan, Chan… (werset dwudziesty ósmy)\nPropozycja: „Spośród synów Bebaja: Jehochanan, Chananiasz, Zabbaj, Atlaj.” (rekomenduję). Alternatywa: „Z synów Bebaja: Jehochanan, Chananiasz, Zabbaj i Atlaj.”. Uzasadnienie: ומבני בבי יהוחנן חנניה זבי עתלי ׃ ס. Status: YELLOW.\n\n### YELLOW 31 — ketiw ירמות, qere וְרָמֽוֹת (werset dwudziesty dziewiąty)\nPropozycja: Przekład za qere וְרָמֽוֹת, ketiw ירמות zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw ירמות. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 32 — Spośród synów Baniego: Meszullam, Mall… (werset dwudziesty dziewiąty)\nPropozycja: „Spośród synów Baniego: Meszullam, Malluk, Adajasz, Jaszub, Szeal i Ramot.” (rekomenduję). Alternatywa: „Z synów Baniego: Meszullam, Malluk, Adajasz, Jaszub, Szeal i Ramot.”. Uzasadnienie: ומבני בני משלם מלוך ועדיה ישוב ושאל ירמות ׃ ס. Status: YELLOW.\n\n### YELLOW 33 — Spośród synów Pachat-Moaba: Adna, Kela… (werset trzydziesty)\nPropozycja: „Spośród synów Pachat-Moaba: Adna, Kelal, Benajasz, Maasejasz, Mattaniasz, Becaleel, Binnuj i Manasses.” (rekomenduję). Alternatywa: „Z synów Pachat-Moaba: Adna, Kelal, Benajasz, Maasejasz, Mattaniasz, Becaleel, Binnuj i Manasses.”. Uzasadnienie: ומבני פחת מואב עדנא וכלל בניה מעשיה מתניה בצלאל ובנוי ומנשה ׃ ס. Status: YELLOW.\n\n### YELLOW 34 — A synowie Charima: Eliezer, Jiszjasz,… (werset trzydziesty pierwszy)\nPropozycja: „A synowie Charima: Eliezer, Jiszjasz, Malkijasz, Szemajasz, Symeon,” (rekomenduję). Alternatywa: „Synowie Charima: Eliezer, Jiszjasz, Malkijasz, Szemajasz i Symeon,”. Uzasadnienie: ובני חרם אליעזר ישיה מלכיה שמעיה שמעון ׃. Status: YELLOW.\n\n### YELLOW 35 — Beniamin, Malluk, Szemariasz. (werset trzydziesty drugi)\nPropozycja: „Beniamin, Malluk, Szemariasz.” (rekomenduję). Alternatywa: „Beniamin, Malluk i Szemariasz.”. Uzasadnienie: בנימן מלוך שמריה ׃ ס. Status: YELLOW.\n\n### YELLOW 36 — Spośród synów Chaszuma: Mattenaj, Matt… (werset trzydziesty trzeci)\nPropozycja: „Spośród synów Chaszuma: Mattenaj, Mattata, Zabad, Elifelet, Jeremaj, Manasses, Szimej.” (rekomenduję). Alternatywa: „Z synów Chaszuma: Mattenaj, Mattata, Zabad, Elifelet, Jeremaj, Manasses i Szimej.”. Uzasadnienie: מבני חשם מתני מתתה זבד אליפלט ירמי מנשה שמעי ׃ ס. Status: YELLOW.\n\n### YELLOW 37 — Spośród synów Baniego: Maadaj, Amram,… (werset trzydziesty czwarty)\nPropozycja: „Spośród synów Baniego: Maadaj, Amram, Uel,” (rekomenduję). Alternatywa: „Z synów Baniego: Maadaj, Amram i Uel,”. Uzasadnienie: מבני בני מעדי עמרם ואואל ׃ ס. Status: YELLOW.\n\n### YELLOW 38 — ketiw כלהי, qere כְּלֽוּהוּ (werset trzydziesty piąty)\nPropozycja: Przekład za qere כְּלֽוּהוּ, ketiw כלהי zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw כלהי. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 39 — Benajasz, Bedejasz, Keluhu. (werset trzydziesty piąty)\nPropozycja: „Benajasz, Bedejasz, Keluhu.” (rekomenduję). Alternatywa: „Benajasz, Bedejasz i Keluhu.”. Uzasadnienie: בניה בדיה כלהי ׃. Status: YELLOW.\n\n### YELLOW 40 — Wania, Meremot, Eliaszib, (werset trzydziesty szósty)\nPropozycja: „Wania, Meremot, Eliaszib,” (rekomenduję). Alternatywa: „Wania, Meremot i Eliaszib,”. Uzasadnienie: וניה מרמות אלישיב ׃. Status: YELLOW.\n\n### YELLOW 41 — ketiw ויעשו, qere וְיַעֲשָֽׂי (werset trzydziesty siódmy)\nPropozycja: Przekład za qere וְיַעֲשָֽׂי, ketiw ויעשו zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw ויעשו. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 42 — Mattaniasz, Mattenaj, Jaasaj. (werset trzydziesty siódmy)\nPropozycja: „Mattaniasz, Mattenaj, Jaasaj.” (rekomenduję). Alternatywa: „Mattaniasz, Mattenaj i Jaasaj.”. Uzasadnienie: מתניה מתני ויעשו ׃. Status: YELLOW.\n\n### YELLOW 43 — I Bani, Binnuj, Szimej, (werset trzydziesty ósmy)\nPropozycja: „I Bani, Binnuj, Szimej,” (rekomenduję). Alternatywa: „Bani, Binnuj i Szimej,”. Uzasadnienie: ובני ובנוי שמעי ׃. Status: YELLOW.\n\n### YELLOW 44 — i Szelemiasz, Natan, Adajasz, (werset trzydziesty dziewiąty)\nPropozycja: „i Szelemiasz, Natan, Adajasz,” (rekomenduję). Alternatywa: „Szelemiasz, Natan i Adajasz,”. Uzasadnienie: ושלמיה ונתן ועדיה ׃. Status: YELLOW.\n\n### YELLOW 45 — Maknadbaj, Szaszaj, Szaraj, (werset czterdziesty)\nPropozycja: „Maknadbaj, Szaszaj, Szaraj,” (rekomenduję). Alternatywa: „Maknadbaj, Szaszaj i Szaraj,”. Uzasadnienie: מכנדבי ששי שרי ׃. Status: YELLOW.\n\n### YELLOW 46 — Azarel, Szelemiaszu, Szemariasz, (werset czterdziesty pierwszy)\nPropozycja: „Azarel, Szelemiaszu, Szemariasz,” (rekomenduję). Alternatywa: „Azarel, Szelemiaszu i Szemariasz,”. Uzasadnienie: עזראל ושלמיהו שמריה ׃. Status: YELLOW.\n\n### YELLOW 47 — Szallum, Amariasz, Józef. (werset czterdziesty drugi)\nPropozycja: „Szallum, Amariasz, Józef.” (rekomenduję). Alternatywa: „Szallum, Amariasz i Józef.”. Uzasadnienie: שלום אמריה יוסף ׃ ס. Status: YELLOW.\n\n### YELLOW 48 — ketiw ידו, qere יַדַּ֥י (werset czterdziesty trzeci)\nPropozycja: Przekład za qere יַדַּ֥י, ketiw ידו zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw ידו. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 49 — Spośród synów Nebo: Jejel, Mattitiasz,… (werset czterdziesty trzeci)\nPropozycja: „Spośród synów Nebo: Jejel, Mattitiasz, Zabad, Zebina, Jaddaj, Joel, Benajasz.” (rekomenduję). Alternatywa: „Z synów Nebo: Jejel, Mattitiasz, Zabad, Zebina, Jaddaj, Joel i Benajasz.”. Uzasadnienie: מבני נבו יעיאל מתתיה זבד זבינא ידו ויואל בניה ׃. Status: YELLOW.\n\n### YELLOW 50 — ketiw נשאי, qere נָשְׂא֖וּ (werset czterdziesty czwarty)\nPropozycja: Przekład za qere נָשְׂא֖וּ, ketiw נשאי zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נשאי. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Ezra.xml`. Status: YELLOW.\n\n### YELLOW 51 — Ci wszyscy wzięli kobiety cudzoziemski… (werset czterdziesty czwarty)\nPropozycja: „Ci wszyscy wzięli kobiety cudzoziemskie, a wśród nich były kobiety, które urodziły synów.” (rekomenduję). Alternatywa: „Wszyscy oni wzięli kobiety cudzoziemskie, a niektórzy mieli z nich synów.”. Uzasadnienie: כל ־ אלה נשאי נשים נכריות ויש מהם נשים וישימו בנים ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZR.10",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nEzdrasz najpierw płacze i wyznaje przed Bogiem, a dopiero potem działa. Zgromadzenie odpowiada: „Tak, według twojego słowa do nas należy uczynić” — i przyjmuje długą, uporządkowaną drogę badania sprawy, miasto po mieście.\n\nPytania: Czy najpierw wyznaję przed Bogiem, zanim zacznę naprawiać? Czy mam cierpliwość do uporządkowanego, uczciwego porządkowania spraw, nawet gdy pada deszcz i jest niewygodnie?\n\nGest na dziś: wyznaj dziś przed Bogiem jedną sprawę szczerze i zrób pierwszy konkretny krok jej uporządkowania.\n\nModlitwa: PANIE, Boże naszych ojców, daję Ci chwałę; naucz mnie czynić Twoją wolę i oddzielać się od tego, co oddala mnie od Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NEH",
+  "slug": "nehemiasza",
+  "bookName": "Księga Nehemiasza",
+  "shortRef": "Neh 5",
+  "chapter": 5,
+  "chapterTitle": "Księga Nehemiasza — Rozdział 5",
+  "expectedVerseCount": 19,
+  "edition": "bcc-pl",
+  "revision": "0.40.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EZR8-NEH7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/nehemiasza/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Krzyk ludu",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Spór z dostojnikami",
+      "startVerse": 6,
+      "endVerse": 11
+    },
+    {
+      "title": "Przysięga i wytrząśnięte zanadrze",
+      "startVerse": 12,
+      "endVerse": 13
+    },
+    {
+      "title": "Namiestnik, który nie jadł chleba namiestnika",
+      "startVerse": 14,
+      "endVerse": 19
+    }
+  ],
+  "verses": [
+    {
+      "id": "NEH.5.1",
+      "number": 1,
+      "text": "I był wielki krzyk ludu i ich żon przeciw ich braciom, Żydom.",
+      "sourceRefs": [
+        "orig.NEH.5.1"
+      ]
+    },
+    {
+      "id": "NEH.5.2",
+      "number": 2,
+      "text": "I byli tacy, którzy mówili: Nas, naszych synów i naszych córek jest wielu; weźmiemy zboże, będziemy jeść i żyć.",
+      "sourceRefs": [
+        "orig.NEH.5.2"
+      ]
+    },
+    {
+      "id": "NEH.5.3",
+      "number": 3,
+      "text": "I byli tacy, którzy mówili: Nasze pola, nasze winnice i nasze domy zastawiamy i weźmiemy zboże w głodzie.",
+      "sourceRefs": [
+        "orig.NEH.5.3"
+      ]
+    },
+    {
+      "id": "NEH.5.4",
+      "number": 4,
+      "text": "I byli tacy, którzy mówili: Pożyczyliśmy pieniądze na podatek króla [pod zastaw] naszych pól i naszych winnic.",
+      "sourceRefs": [
+        "orig.NEH.5.4"
+      ]
+    },
+    {
+      "id": "NEH.5.5",
+      "number": 5,
+      "text": "A teraz nasze ciało jest jak ciało naszych braci, nasi synowie jak ich synowie; a oto my zmuszamy naszych synów i nasze córki do niewoli, i niektóre z naszych córek już są zniewolone, i nie ma mocy w naszej ręce, a nasze pola i nasze winnice należą do innych.",
+      "sourceRefs": [
+        "orig.NEH.5.5"
+      ]
+    },
+    {
+      "id": "NEH.5.6",
+      "number": 6,
+      "text": "I bardzo się rozgniewałem, gdy usłyszałem ich krzyk i te słowa.",
+      "sourceRefs": [
+        "orig.NEH.5.6"
+      ]
+    },
+    {
+      "id": "NEH.5.7",
+      "number": 7,
+      "text": "I moje serce naradzało się we mnie, i spierałem się z dostojnikami i przełożonymi, i powiedziałem do nich: Obciążacie [długiem] każdy swojego brata. I ustanowiłem przeciw nim wielkie zgromadzenie.",
+      "sourceRefs": [
+        "orig.NEH.5.7"
+      ]
+    },
+    {
+      "id": "NEH.5.8",
+      "number": 8,
+      "text": "I powiedziałem do nich: My, według tego, co było w naszej mocy, wykupiliśmy naszych braci, Żydów, sprzedanych narodom; a wy chcecie sprzedawać swoich braci, i mają być sprzedani nam? I zamilkli, i nie znaleźli słowa.",
+      "sourceRefs": [
+        "orig.NEH.5.8"
+      ]
+    },
+    {
+      "id": "NEH.5.9",
+      "number": 9,
+      "text": "I powiedziałem: Nie jest dobra rzecz, którą robicie. Czyż nie w bojaźni naszego Boga powinniście chodzić, [z dala] od hańby narodów, naszych wrogów?",
+      "sourceRefs": [
+        "orig.NEH.5.9"
+      ]
+    },
+    {
+      "id": "NEH.5.10",
+      "number": 10,
+      "text": "Także ja, moi bracia i moi słudzy pożyczamy im pieniądze i zboże; odstąpmy, proszę, od tego obciążenia.",
+      "sourceRefs": [
+        "orig.NEH.5.10"
+      ]
+    },
+    {
+      "id": "NEH.5.11",
+      "number": 11,
+      "text": "Zwróćcie im, proszę, jeszcze dziś ich pola, ich winnice, ich drzewa oliwne i ich domy oraz setną część srebra, zboża, moszczu i oliwy, które od nich pobieracie.",
+      "sourceRefs": [
+        "orig.NEH.5.11"
+      ]
+    },
+    {
+      "id": "NEH.5.12",
+      "number": 12,
+      "text": "I powiedzieli: Zwrócimy i nie będziemy od nich żądać; tak uczynimy, jak mówisz. I zawołałem kapłanów i zaprzysiągłem ich, aby uczynili według tego słowa.",
+      "sourceRefs": [
+        "orig.NEH.5.12"
+      ]
+    },
+    {
+      "id": "NEH.5.13",
+      "number": 13,
+      "text": "Także wytrząsnąłem swoje zanadrze i powiedziałem: Tak niech Bóg wytrząśnie każdego człowieka, który nie dotrzyma tego słowa, z jego domu i z jego dorobku; i tak niech będzie wytrząśnięty i pusty. I całe zgromadzenie powiedziało: Amen; i chwalili PANA. I lud uczynił według tego słowa.",
+      "sourceRefs": [
+        "orig.NEH.5.13"
+      ]
+    },
+    {
+      "id": "NEH.5.14",
+      "number": 14,
+      "text": "Także od dnia, w którym rozkazano mi być ich namiestnikiem w ziemi Judy, od dwudziestego roku aż do trzydziestego drugiego roku Artachszasty, króla, przez dwanaście lat, ja i moi bracia nie jadłem chleba namiestnika.",
+      "sourceRefs": [
+        "orig.NEH.5.14"
+      ]
+    },
+    {
+      "id": "NEH.5.15",
+      "number": 15,
+      "text": "A poprzedni namiestnicy, którzy byli przede mną, obciążali lud i brali od nich chleb i wino, a potem czterdzieści syklów srebra; także ich słudzy panowali nad ludem. A ja tak nie czyniłem z powodu bojaźni Bożej.",
+      "sourceRefs": [
+        "orig.NEH.5.15"
+      ]
+    },
+    {
+      "id": "NEH.5.16",
+      "number": 16,
+      "text": "Także przy pracy tego muru mocno się trzymałem, a pola nie kupiliśmy; i wszyscy moi słudzy byli tam zebrani przy pracy.",
+      "sourceRefs": [
+        "orig.NEH.5.16"
+      ]
+    },
+    {
+      "id": "NEH.5.17",
+      "number": 17,
+      "text": "A Żydzi i przełożeni, stu pięćdziesięciu mężów, oraz przychodzący do nas z narodów, które są wokół nas, [byli] przy moim stole.",
+      "sourceRefs": [
+        "orig.NEH.5.17"
+      ]
+    },
+    {
+      "id": "NEH.5.18",
+      "number": 18,
+      "text": "A to, co przygotowywano na jeden dzień: jeden wół, sześć wyborowych owiec i ptaki przygotowywano dla mnie; a co dziesięć dni wszelkiego wina w obfitości. A mimo to nie żądałem chleba namiestnika, bo służba ciążyła na tym ludzie.",
+      "sourceRefs": [
+        "orig.NEH.5.18"
+      ]
+    },
+    {
+      "id": "NEH.5.19",
+      "number": 19,
+      "text": "Pamiętaj o mnie, mój Boże, ku dobru, wszystko, co uczyniłem dla tego ludu.",
+      "sourceRefs": [
+        "orig.NEH.5.19"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NEH.5.1",
+      "verseNumber": 1,
+      "text": "וַתְּהִ֨י צַעֲקַ֥ת הָעָ֛ם וּנְשֵׁיהֶ֖ם גְּדוֹלָ֑ה אֶל ־ אֲחֵיהֶ֖ם הַיְּהוּדִֽים ׃ Lematy: וַתְּהִ֨י (1961); צַעֲקַ֥ת (6818); הָעָ֛ם (5971); וּנְשֵׁיהֶ֖ם (802); גְּדוֹלָ֑ה (1419); אֶל (413); אֲחֵיהֶ֖ם (251); הַיְּהוּדִֽים (3064)."
+    },
+    {
+      "id": "orig.NEH.5.2",
+      "verseNumber": 2,
+      "text": "וְיֵשׁ֙ אֲשֶׁ֣ר אֹמְרִ֔ים בָּנֵ֥ינוּ וּבְנֹתֵ֖ינוּ אֲנַ֣חְנוּ רַבִּ֑ים וְנִקְחָ֥ה דָגָ֖ן וְנֹאכְלָ֥ה וְנִחְיֶֽה ׃ Lematy: וְיֵשׁ֙ (3426); אֲשֶׁ֣ר (834); אֹמְרִ֔ים (559); בָּנֵ֥ינוּ (1121); וּבְנֹתֵ֖ינוּ (1323); אֲנַ֣חְנוּ (587); רַבִּ֑ים (7227); וְנִקְחָ֥ה (3947); דָגָ֖ן (1715); וְנֹאכְלָ֥ה (398); וְנִחְיֶֽה (2421)."
+    },
+    {
+      "id": "orig.NEH.5.3",
+      "verseNumber": 3,
+      "text": "וְיֵשׁ֙ אֲשֶׁ֣ר אֹמְרִ֔ים שְׂדֹתֵ֛ינוּ וּכְרָמֵ֥ינוּ וּבָתֵּ֖ינוּ אֲנַ֣חְנוּ עֹרְבִ֑ים וְנִקְחָ֥ה דָגָ֖ן בָּרָעָֽב ׃ Lematy: וְיֵשׁ֙ (3426); אֲשֶׁ֣ר (834); אֹמְרִ֔ים (559); שְׂדֹתֵ֛ינוּ (7704); וּכְרָמֵ֥ינוּ (3754); וּבָתֵּ֖ינוּ (1004); אֲנַ֣חְנוּ (587); עֹרְבִ֑ים (6148); וְנִקְחָ֥ה (3947); דָגָ֖ן (1715); בָּרָעָֽב (7458)."
+    },
+    {
+      "id": "orig.NEH.5.4",
+      "verseNumber": 4,
+      "text": "וְיֵשׁ֙ אֲשֶׁ֣ר אֹמְרִ֔ים לָוִ֥ינוּ כֶ֖סֶף לְמִדַּ֣ת הַמֶּ֑לֶךְ שְׂדֹתֵ֖ינוּ וּכְרָמֵֽינוּ ׃ Lematy: וְיֵשׁ֙ (3426); אֲשֶׁ֣ר (834); אֹמְרִ֔ים (559); לָוִ֥ינוּ (3867); כֶ֖סֶף (3701); לְמִדַּ֣ת (4060); הַמֶּ֑לֶךְ (4428); שְׂדֹתֵ֖ינוּ (7704); וּכְרָמֵֽינוּ (3754)."
+    },
+    {
+      "id": "orig.NEH.5.5",
+      "verseNumber": 5,
+      "text": "וְעַתָּ֗ה כִּבְשַׂ֤ר אַחֵ֨ינוּ֙ בְּשָׂרֵ֔נוּ כִּבְנֵיהֶ֖ם בָּנֵ֑ינוּ וְהִנֵּ֣ה אֲנַ֣חְנוּ כֹ֠בְשִׁים אֶת ־ בָּנֵ֨ינוּ וְאֶת ־ בְּנֹתֵ֜ינוּ לַעֲבָדִ֗ים וְיֵ֨שׁ מִבְּנֹתֵ֤ינוּ נִכְבָּשׁוֹת֙ וְאֵ֣ין לְאֵ֣ל יָדֵ֔נוּ וּשְׂדֹתֵ֥ינוּ וּכְרָמֵ֖ינוּ לַאֲחֵרִֽים ׃ Lematy: וְעַתָּ֗ה (6258); כִּבְשַׂ֤ר (1320); אַחֵ֨ינוּ֙ (251); בְּשָׂרֵ֔נוּ (1320); כִּבְנֵיהֶ֖ם (1121); בָּנֵ֑ינוּ (1121); וְהִנֵּ֣ה (2009); אֲנַ֣חְנוּ (587); כֹ֠בְשִׁים (3533); אֶת (853); בָּנֵ֨ינוּ (1121); וְאֶת (853); בְּנֹתֵ֜ינוּ (1323); לַעֲבָדִ֗ים (5650); וְיֵ֨שׁ (3426); מִבְּנֹתֵ֤ינוּ (1323); נִכְבָּשׁוֹת֙ (3533); וְאֵ֣ין (369); לְאֵ֣ל (410); יָדֵ֔נוּ (3027); וּשְׂדֹתֵ֥ינוּ (7704); וּכְרָמֵ֖ינוּ (3754); לַאֲחֵרִֽים (312)."
+    },
+    {
+      "id": "orig.NEH.5.6",
+      "verseNumber": 6,
+      "text": "וַיִּ֥חַר לִ֖י מְאֹ֑ד כַּאֲשֶׁ֤ר שָׁמַ֨עְתִּי֙ אֶת ־ זַֽעֲקָתָ֔ם וְאֵ֖ת הַדְּבָרִ֥ים הָאֵֽלֶּה ׃ Lematy: וַיִּ֥חַר (2734); לִ֖י (l); מְאֹ֑ד (3966); כַּאֲשֶׁ֤ר (834); שָׁמַ֨עְתִּי֙ (8085); אֶת (853); זַֽעֲקָתָ֔ם (2201); וְאֵ֖ת (853); הַדְּבָרִ֥ים (1697); הָאֵֽלֶּה (428)."
+    },
+    {
+      "id": "orig.NEH.5.7",
+      "verseNumber": 7,
+      "text": "וַיִּמָּלֵ֨ךְ לִבִּ֜י עָלַ֗י וָאָרִ֨יבָה֙ אֶת ־ הַחֹרִ֣ים וְאֶת ־ הַסְּגָנִ֔ים וָאֹמְרָ֣ה לָהֶ֔ם מַשָּׁ֥א אִישׁ ־ בְּאָחִ֖יו אַתֶּ֣ם נשאים וָאֶתֵּ֥ן עֲלֵיהֶ֖ם קְהִלָּ֥ה גְדוֹלָֽה ׃ Lematy: וַיִּמָּלֵ֨ךְ (4427); לִבִּ֜י (3820); עָלַ֗י (5921); וָאָרִ֨יבָה֙ (7378); אֶת (854); הַחֹרִ֣ים (2715); וְאֶת (854); הַסְּגָנִ֔ים (5461); וָאֹמְרָ֣ה (559); לָהֶ֔ם (l); מַשָּׁ֥א (4855); אִישׁ (376); בְּאָחִ֖יו (251); אַתֶּ֣ם (859); נשאים (5383); וָאֶתֵּ֥ן (5414); עֲלֵיהֶ֖ם (5921); קְהִלָּ֥ה (6952); גְדוֹלָֽה (1419)."
+    },
+    {
+      "id": "orig.NEH.5.8",
+      "verseNumber": 8,
+      "text": "וָאֹמְרָ֣ה לָהֶ֗ם אֲנַ֣חְנוּ קָ֠נִינוּ אֶת ־ אַחֵ֨ינוּ הַיְּהוּדִ֜ים הַנִּמְכָּרִ֤ים לַגּוֹיִם֙ כְּדֵ֣י בָ֔נוּ וְגַם ־ אַתֶּ֛ם תִּמְכְּר֥וּ אֶת ־ אֲחֵיכֶ֖ם וְנִמְכְּרוּ ־ לָ֑נוּ וַֽיַּחֲרִ֔ישׁוּ וְלֹ֥א מָצְא֖וּ דָּבָֽר ׃ ס Lematy: וָאֹמְרָ֣ה (559); לָהֶ֗ם (l); אֲנַ֣חְנוּ (587); קָ֠נִינוּ (7069); אֶת (853); אַחֵ֨ינוּ (251); הַיְּהוּדִ֜ים (3064); הַנִּמְכָּרִ֤ים (4376); לַגּוֹיִם֙ (1471); כְּדֵ֣י (1767); בָ֔נוּ (b); וְגַם (1571); אַתֶּ֛ם (859); תִּמְכְּר֥וּ (4376); אֶת (853); אֲחֵיכֶ֖ם (251); וְנִמְכְּרוּ (4376); לָ֑נוּ (l); וַֽיַּחֲרִ֔ישׁוּ (2790); וְלֹ֥א (3808); מָצְא֖וּ (4672); דָּבָֽר (1697)."
+    },
+    {
+      "id": "orig.NEH.5.9",
+      "verseNumber": 9,
+      "text": "ויאמר לֹא ־ ט֥וֹב הַדָּבָ֖ר אֲשֶׁר ־ אַתֶּ֣ם עֹשִׂ֑ים הֲל֞וֹא בְּיִרְאַ֤ת אֱלֹהֵ֨ינוּ֙ תֵּלֵ֔כוּ מֵחֶרְפַּ֖ת הַגּוֹיִ֥ם אוֹיְבֵֽינוּ ׃ Lematy: ויאמר (559); לֹא (3808); ט֥וֹב (2896); הַדָּבָ֖ר (1697); אֲשֶׁר (834); אַתֶּ֣ם (859); עֹשִׂ֑ים (6213); הֲל֞וֹא (3808); בְּיִרְאַ֤ת (3374); אֱלֹהֵ֨ינוּ֙ (430); תֵּלֵ֔כוּ (3212); מֵחֶרְפַּ֖ת (2781); הַגּוֹיִ֥ם (1471); אוֹיְבֵֽינוּ (341)."
+    },
+    {
+      "id": "orig.NEH.5.10",
+      "verseNumber": 10,
+      "text": "וְגַם ־ אֲנִי֙ אַחַ֣י וּנְעָרַ֔י נֹשִׁ֥ים בָּהֶ֖ם כֶּ֣סֶף וְדָגָ֑ן נַֽעַזְבָה ־ נָּ֖א אֶת ־ הַמַּשָּׁ֥א הַזֶּֽה ׃ Lematy: וְגַם (1571); אֲנִי֙ (589); אַחַ֣י (251); וּנְעָרַ֔י (5288); נֹשִׁ֥ים (5383); בָּהֶ֖ם (b); כֶּ֣סֶף (3701); וְדָגָ֑ן (1715); נַֽעַזְבָה (5800); נָּ֖א (4994); אֶת (853); הַמַּשָּׁ֥א (4855); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.NEH.5.11",
+      "verseNumber": 11,
+      "text": "הָשִׁיבוּ֩ נָ֨א לָהֶ֜ם כְּהַיּ֗וֹם שְׂדֹתֵיהֶ֛ם כַּרְמֵיהֶ֥ם זֵיתֵיהֶ֖ם וּבָתֵּיהֶ֑ם וּמְאַ֨ת הַכֶּ֤סֶף וְהַדָּגָן֙ הַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר אֲשֶׁ֥ר אַתֶּ֖ם נֹשִׁ֥ים בָּהֶֽם ׃ Lematy: הָשִׁיבוּ֩ (7725); נָ֨א (4994); לָהֶ֜ם (l); כְּהַיּ֗וֹם (3117); שְׂדֹתֵיהֶ֛ם (7704); כַּרְמֵיהֶ֥ם (3754); זֵיתֵיהֶ֖ם (2132); וּבָתֵּיהֶ֑ם (1004); וּמְאַ֨ת (3967); הַכֶּ֤סֶף (3701); וְהַדָּגָן֙ (1715); הַתִּיר֣וֹשׁ (8492); וְהַיִּצְהָ֔ר (3323); אֲשֶׁ֥ר (834); אַתֶּ֖ם (859); נֹשִׁ֥ים (5383); בָּהֶֽם (b)."
+    },
+    {
+      "id": "orig.NEH.5.12",
+      "verseNumber": 12,
+      "text": "וַיֹּאמְר֣וּ נָשִׁ֗יב וּמֵהֶם֙ לֹ֣א נְבַקֵּ֔שׁ כֵּ֣ן נַעֲשֶׂ֔ה כַּאֲשֶׁ֖ר אַתָּ֣ה אוֹמֵ֑ר וָאֶקְרָא֙ אֶת ־ הַכֹּ֣הֲנִ֔ים וָֽאַשְׁבִּיעֵ֔ם לַעֲשׂ֖וֹת כַּדָּבָ֥ר הַזֶּֽה ׃ Lematy: וַיֹּאמְר֣וּ (559); נָשִׁ֗יב (7725); וּמֵהֶם֙ (m); לֹ֣א (3808); נְבַקֵּ֔שׁ (1245); כֵּ֣ן (3651); נַעֲשֶׂ֔ה (6213); כַּאֲשֶׁ֖ר (834); אַתָּ֣ה (859); אוֹמֵ֑ר (559); וָאֶקְרָא֙ (7121); אֶת (853); הַכֹּ֣הֲנִ֔ים (3548); וָֽאַשְׁבִּיעֵ֔ם (7650); לַעֲשׂ֖וֹת (6213); כַּדָּבָ֥ר (1697); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.NEH.5.13",
+      "verseNumber": 13,
+      "text": "גַּם ־ חָצְנִ֣י נָעַ֗רְתִּי וָֽאֹמְרָ֡ה כָּ֣כָה יְנַעֵ֪ר הָֽאֱלֹהִ֟ים אֶת ־ כָּל ־ הָאִישׁ֩ אֲשֶׁ֨ר לֹֽא ־ יָקִ֜ים אֶת ־ הַדָּבָ֣ר הַזֶּ֗ה מִבֵּיתוֹ֙ וּמִ֣יגִיע֔וֹ וְכָ֛כָה יִהְיֶ֥ה נָע֖וּר וָרֵ֑ק וַיֹּאמְר֨וּ כָֽל ־ הַקָּהָ֜ל אָמֵ֗ן וַֽיְהַלְלוּ֙ אֶת ־ יְהוָ֔ה וַיַּ֥עַשׂ הָעָ֖ם כַּדָּבָ֥ר הַזֶּֽה ׃ Lematy: גַּם (1571); חָצְנִ֣י (2684); נָעַ֗רְתִּי (5287); וָֽאֹמְרָ֡ה (559); כָּ֣כָה (3602); יְנַעֵ֪ר (5287); הָֽאֱלֹהִ֟ים (430); אֶת (853); כָּל (3605); הָאִישׁ֩ (376); אֲשֶׁ֨ר (834); לֹֽא (3808); יָקִ֜ים (6965); אֶת (853); הַדָּבָ֣ר (1697); הַזֶּ֗ה (2088); מִבֵּיתוֹ֙ (1004); וּמִ֣יגִיע֔וֹ (3018); וְכָ֛כָה (3602); יִהְיֶ֥ה (1961); נָע֖וּר (5287); וָרֵ֑ק (7386); וַיֹּאמְר֨וּ (559); כָֽל (3605); הַקָּהָ֜ל (6951); אָמֵ֗ן (543); וַֽיְהַלְלוּ֙ (1984); אֶת (853); יְהוָ֔ה (3068); וַיַּ֥עַשׂ (6213); הָעָ֖ם (5971); כַּדָּבָ֥ר (1697); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.NEH.5.14",
+      "verseNumber": 14,
+      "text": "גַּ֞ם מִיּ֣וֹם ׀ אֲשֶׁר ־ צִוָּ֣ה אֹתִ֗י לִהְי֣וֹת פֶּחָם֮ בְּאֶ֣רֶץ יְהוּדָה֒ מִשְּׁנַ֣ת עֶשְׂרִ֗ים וְ֠עַד שְׁנַ֨ת שְׁלֹשִׁ֤ים וּשְׁתַּ֨יִם֙ לְאַרְתַּחְשַׁ֣סְתְּא הַמֶּ֔לֶךְ שָׁנִ֖ים שְׁתֵּ֣ים עֶשְׂרֵ֑ה אֲנִ֣י וְאַחַ֔י לֶ֥חֶם הַפֶּ֖חָה לֹ֥א אָכַֽלְתִּי ׃ Lematy: גַּ֞ם (1571); מִיּ֣וֹם (3117); אֲשֶׁר (834); צִוָּ֣ה (6680); אֹתִ֗י (853); לִהְי֣וֹת (1961); פֶּחָם֮ (6346); בְּאֶ֣רֶץ (776); יְהוּדָה֒ (3063); מִשְּׁנַ֣ת (8141); עֶשְׂרִ֗ים (6242); וְ֠עַד (5704); שְׁנַ֨ת (8141); שְׁלֹשִׁ֤ים (7970); וּשְׁתַּ֨יִם֙ (8147); לְאַרְתַּחְשַׁ֣סְתְּא (783); הַמֶּ֔לֶךְ (4428); שָׁנִ֖ים (8141); שְׁתֵּ֣ים (8147); עֶשְׂרֵ֑ה (6240); אֲנִ֣י (589); וְאַחַ֔י (251); לֶ֥חֶם (3899); הַפֶּ֖חָה (6346); לֹ֥א (3808); אָכַֽלְתִּי (398)."
+    },
+    {
+      "id": "orig.NEH.5.15",
+      "verseNumber": 15,
+      "text": "וְהַפַּחוֹת֩ הָרִאשֹׁנִ֨ים אֲשֶׁר ־ לְפָנַ֜י הִכְבִּ֣ידוּ עַל ־ הָעָ֗ם וַיִּקְח֨וּ מֵהֶ֜ם בְּלֶ֤חֶם וָיַ֨יִן֙ אַחַר֙ כֶּֽסֶף ־ שְׁקָלִ֣ים אַרְבָּעִ֔ים גַּ֥ם נַעֲרֵיהֶ֖ם שָׁלְט֣וּ עַל ־ הָעָ֑ם וַאֲנִי֙ לֹא ־ עָשִׂ֣יתִי כֵ֔ן מִפְּנֵ֖י יִרְאַ֥ת אֱלֹהִֽים ׃ Lematy: וְהַפַּחוֹת֩ (6346); הָרִאשֹׁנִ֨ים (7223); אֲשֶׁר (834); לְפָנַ֜י (6440); הִכְבִּ֣ידוּ (3513); עַל (5921); הָעָ֗ם (5971); וַיִּקְח֨וּ (3947); מֵהֶ֜ם (m); בְּלֶ֤חֶם (3899); וָיַ֨יִן֙ (3196); אַחַר֙ (310); כֶּֽסֶף (3701); שְׁקָלִ֣ים (8255); אַרְבָּעִ֔ים (705); גַּ֥ם (1571); נַעֲרֵיהֶ֖ם (5288); שָׁלְט֣וּ (7980); עַל (5921); הָעָ֑ם (5971); וַאֲנִי֙ (589); לֹא (3808); עָשִׂ֣יתִי (6213); כֵ֔ן (3651); מִפְּנֵ֖י (6440); יִרְאַ֥ת (3374); אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.NEH.5.16",
+      "verseNumber": 16,
+      "text": "וְ֠גַם בִּמְלֶ֜אכֶת הַחוֹמָ֤ה הַזֹּאת֙ הֶחֱזַ֔קְתִּי וְשָׂדֶ֖ה לֹ֣א קָנִ֑ינוּ וְכָל ־ נְעָרַ֔י קְבוּצִ֥ים שָׁ֖ם עַל ־ הַמְּלָאכָֽה ׃ Lematy: וְ֠גַם (1571); בִּמְלֶ֜אכֶת (4399); הַחוֹמָ֤ה (2346); הַזֹּאת֙ (2063); הֶחֱזַ֔קְתִּי (2388); וְשָׂדֶ֖ה (7704); לֹ֣א (3808); קָנִ֑ינוּ (7069); וְכָל (3605); נְעָרַ֔י (5288); קְבוּצִ֥ים (6908); שָׁ֖ם (8033); עַל (5921); הַמְּלָאכָֽה (4399)."
+    },
+    {
+      "id": "orig.NEH.5.17",
+      "verseNumber": 17,
+      "text": "וְהַיְּהוּדִ֨ים וְהַסְּגָנִ֜ים מֵאָ֧ה וַחֲמִשִּׁ֣ים אִ֗ישׁ וְהַבָּאִ֥ים אֵלֵ֛ינוּ מִן ־ הַגּוֹיִ֥ם אֲשֶׁר ־ סְבִיבֹתֵ֖ינוּ עַל ־ שֻׁלְחָנִֽי ׃ Lematy: וְהַיְּהוּדִ֨ים (3064); וְהַסְּגָנִ֜ים (5461); מֵאָ֧ה (3967); וַחֲמִשִּׁ֣ים (2572); אִ֗ישׁ (376); וְהַבָּאִ֥ים (935); אֵלֵ֛ינוּ (413); מִן (4480); הַגּוֹיִ֥ם (1471); אֲשֶׁר (834); סְבִיבֹתֵ֖ינוּ (5439); עַל (5921); שֻׁלְחָנִֽי (7979)."
+    },
+    {
+      "id": "orig.NEH.5.18",
+      "verseNumber": 18,
+      "text": "וַאֲשֶׁר֩ הָיָ֨ה נַעֲשֶׂ֜ה לְי֣וֹם אֶחָ֗ד שׁ֣וֹר אֶחָ֞ד צֹ֠אן שֵׁשׁ ־ בְּרֻר֤וֹת וְצִפֳּרִים֙ נַֽעֲשׂוּ ־ לִ֔י וּבֵ֨ין עֲשֶׂ֧רֶת יָמִ֛ים בְּכָל ־ יַ֖יִן לְהַרְבֵּ֑ה וְעִם ־ זֶ֗ה לֶ֤חֶם הַפֶּחָה֙ לֹ֣א בִקַּ֔שְׁתִּי כִּֽי ־ כָֽבְדָ֥ה הָעֲבֹדָ֖ה עַל ־ הָעָ֥ם הַזֶּֽה ׃ Lematy: וַאֲשֶׁר֩ (834); הָיָ֨ה (1961); נַעֲשֶׂ֜ה (6213); לְי֣וֹם (3117); אֶחָ֗ד (259); שׁ֣וֹר (7794); אֶחָ֞ד (259); צֹ֠אן (6629); שֵׁשׁ (8337); בְּרֻר֤וֹת (1305); וְצִפֳּרִים֙ (6833); נַֽעֲשׂוּ (6213); לִ֔י (l); וּבֵ֨ין (996); עֲשֶׂ֧רֶת (6235); יָמִ֛ים (3117); בְּכָל (3605); יַ֖יִן (3196); לְהַרְבֵּ֑ה (7235); וְעִם (5973); זֶ֗ה (2088); לֶ֤חֶם (3899); הַפֶּחָה֙ (6346); לֹ֣א (3808); בִקַּ֔שְׁתִּי (1245); כִּֽי (3588); כָֽבְדָ֥ה (3513); הָעֲבֹדָ֖ה (5656); עַל (5921); הָעָ֥ם (5971); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.NEH.5.19",
+      "verseNumber": 19,
+      "text": "זָכְרָה ־ לִּ֥י אֱלֹהַ֖י לְטוֹבָ֑ה כֹּ֥ל אֲשֶׁר ־ עָשִׂ֖יתִי עַל ־ הָעָ֥ם הַזֶּֽה ׃ פ Lematy: זָכְרָה (2142); לִּ֥י (l); אֱלֹהַ֖י (430); לְטוֹבָ֑ה (2896); כֹּ֥ל (3605); אֲשֶׁר (834); עָשִׂ֖יתִי (6213); עַל (5921); הָעָ֥ם (5971); הַזֶּֽה (2088)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NEH.5",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: wielki krzyk ludu i żon przeciw braciom → liczni synowie i córki, potrzeba zboża → pola, winnice i domy w zastawie → pożyczka na podatek króla → synowie i córki zmuszani do niewoli, pola u innych → gniew Nehemiasza i serce naradzające się w nim → spór z dostojnikami i wielkie zgromadzenie → wykupieni bracia a sprzedawanie braci, milczenie → chodzenie w bojaźni Boga → odstąpienie od obciążenia → zwrot pól i setnej części jeszcze dziś → obietnica i przysięga kapłanów → wytrząśnięte zanadrze, Amen, chwała PANU → dwanaście lat bez chleba namiestnika → poprzedni namiestnicy obciążali lud → praca muru bez kupowania pola → stu pięćdziesięciu przy stole → wół, sześć owiec i wino w obfitości → Pamiętaj o mnie, mój Boże, ku dobru.\n- ותהי צעקת העם ונשיהם גדולה אל ־ אחיהם היהודים ׃ (werset pierwszy) oddano „I był wielki krzyk ludu i ich żon przeciw ich braciom, Żydom.” — karta decyzji.\n- ויש אשר אמרים בנינו ובנתינו אנחנו רבים ונקחה דגן ונאכלה ונחיה ׃ (werset drugi) oddano „I byli tacy, którzy mówili: Nas, naszych synów i naszych córek jest wielu; weźmiemy zboże, będziemy jeść i żyć.” — karta decyzji.\n- ויש אשר אמרים שדתינו וכרמינו ובתינו אנחנו ערבים ונקחה דגן ברעב ׃ (werset trzeci) oddano „I byli tacy, którzy mówili: Nasze pola, nasze winnice i nasze domy zastawiamy i weźmiemy zboże w głodzie.” — karta decyzji.\n- ויש אשר אמרים לוינו כסף למדת המלך שדתינו וכרמינו ׃ (werset czwarty) oddano „I byli tacy, którzy mówili: Pożyczyliśmy pieniądze na podatek króla [pod zastaw] naszych pól i naszych winnic.” — karta decyzji.\n- ועתה כבשר אחינו בשרנו כבניהם בנינו והנה אנחנו כבשים את ־ בנינו ואת ־ בנתינו לעבדים ויש מבנתינו נכבשות ואין לאל ידנו ושדתינו וכרמינו לאחרים ׃ (werset piąty) oddano „A teraz nasze ciało jest jak ciało naszych braci, nasi synowie jak ich synowie; a oto my zmuszamy naszych synów i nasze córki do niewoli, i niektóre z naszych córek już są zniewolone, i nie ma mocy w naszej ręce, a nasze pola i nasze winnice należą do innych.” — karta decyzji.\n- ויחר לי מאד כאשר שמעתי את ־ זעקתם ואת הדברים האלה ׃ (werset szósty) oddano „I bardzo się rozgniewałem, gdy usłyszałem ich krzyk i te słowa.” — karta decyzji.\n- Ketiw/qere w wersecie siódmy: ketiw נשאים, qere נֹשִׁ֑ים; Przekład za qere — karta decyzji.\n- וימלך לבי עלי ואריבה את ־ החרים ואת ־ הסגנים ואמרה להם משא איש ־ באחיו אתם נשאים ואתן עליהם קהלה גדולה ׃ (werset siódmy) oddano „I moje serce naradzało się we mnie, i spierałem się z dostojnikami i przełożonymi, i powiedziałem do nich: Obciążacie [długiem] każdy swojego brata. I ustanowiłem przeciw nim wielkie zgromadzenie.” — karta decyzji.\n- ואמרה להם אנחנו קנינו את ־ אחינו היהודים הנמכרים לגוים כדי בנו וגם ־ אתם תמכרו את ־ אחיכם ונמכרו ־ לנו ויחרישו ולא מצאו דבר ׃ ס (werset ósmy) oddano „I powiedziałem do nich: My, według tego, co było w naszej mocy, wykupiliśmy naszych braci, Żydów, sprzedanych narodom; a wy chcecie sprzedawać swoich braci, i mają być sprzedani nam? I zamilkli, i nie znaleźli słowa.” — karta decyzji.\n- Ketiw/qere w wersecie dziewiąty: ketiw ויאמר, qere וָאוֹמַ֕ר; Przekład za qere — karta decyzji.\n- ויאמר לא ־ טוב הדבר אשר ־ אתם עשים הלוא ביראת אלהינו תלכו מחרפת הגוים אויבינו ׃ (werset dziewiąty) oddano „I powiedziałem: Nie jest dobra rzecz, którą robicie. Czyż nie w bojaźni naszego Boga powinniście chodzić, [z dala] od hańby narodów, naszych wrogów?” — karta decyzji.\n- וגם ־ אני אחי ונערי נשים בהם כסף ודגן נעזבה ־ נא את ־ המשא הזה ׃ (werset dziesiąty) oddano „Także ja, moi bracia i moi słudzy pożyczamy im pieniądze i zboże; odstąpmy, proszę, od tego obciążenia.” — karta decyzji.\n- השיבו נא להם כהיום שדתיהם כרמיהם זיתיהם ובתיהם ומאת הכסף והדגן התירוש והיצהר אשר אתם נשים בהם ׃ (werset jedenasty) oddano „Zwróćcie im, proszę, jeszcze dziś ich pola, ich winnice, ich drzewa oliwne i ich domy oraz setną część srebra, zboża, moszczu i oliwy, które od nich pobieracie.” — karta decyzji.\n- ויאמרו נשיב ומהם לא נבקש כן נעשה כאשר אתה אומר ואקרא את ־ הכהנים ואשביעם לעשות כדבר הזה ׃ (werset dwunasty) oddano „I powiedzieli: Zwrócimy i nie będziemy od nich żądać; tak uczynimy, jak mówisz. I zawołałem kapłanów i zaprzysiągłem ich, aby uczynili według tego słowa.” — karta decyzji.\n- גם ־ חצני נערתי ואמרה ככה ינער האלהים את ־ כל ־ האיש אשר לא ־ יקים את ־ הדבר הזה מביתו ומיגיעו וככה יהיה נעור ורק ויאמרו כל ־ הקהל אמן ויהללו את ־ יהוה ויעש העם כדבר הזה ׃ (werset trzynasty) oddano „Także wytrząsnąłem swoje zanadrze i powiedziałem: Tak niech Bóg wytrząśnie każdego człowieka, który nie dotrzyma tego słowa, z jego domu i z jego dorobku; i tak niech będzie wytrząśnięty i pusty. I całe zgromadzenie powiedziało: Amen; i chwalili PANA. I lud uczynił według tego słowa.” — karta decyzji.\n- גם מיום ׀ אשר ־ צוה אתי להיות פחם בארץ יהודה משנת עשרים ועד שנת שלשים ושתים לארתחשסתא המלך שנים שתים עשרה אני ואחי לחם הפחה לא אכלתי ׃ (werset czternasty) oddano „Także od dnia, w którym rozkazano mi być ich namiestnikiem w ziemi Judy, od dwudziestego roku aż do trzydziestego drugiego roku Artachszasty, króla, przez dwanaście lat, ja i moi bracia nie jadłem chleba namiestnika.” — karta decyzji.\n- והפחות הראשנים אשר ־ לפני הכבידו על ־ העם ויקחו מהם בלחם ויין אחר כסף ־ שקלים ארבעים גם נעריהם שלטו על ־ העם ואני לא ־ עשיתי כן מפני יראת אלהים ׃ (werset piętnasty) oddano „A poprzedni namiestnicy, którzy byli przede mną, obciążali lud i brali od nich chleb i wino, a potem czterdzieści syklów srebra; także ich słudzy panowali nad ludem. A ja tak nie czyniłem z powodu bojaźni Bożej.” — karta decyzji.\n- וגם במלאכת החומה הזאת החזקתי ושדה לא קנינו וכל ־ נערי קבוצים שם על ־ המלאכה ׃ (werset szesnasty) oddano „Także przy pracy tego muru mocno się trzymałem, a pola nie kupiliśmy; i wszyscy moi słudzy byli tam zebrani przy pracy.” — karta decyzji.\n- והיהודים והסגנים מאה וחמשים איש והבאים אלינו מן ־ הגוים אשר ־ סביבתינו על ־ שלחני ׃ (werset siedemnasty) oddano „A Żydzi i przełożeni, stu pięćdziesięciu mężów, oraz przychodzący do nas z narodów, które są wokół nas, [byli] przy moim stole.” — karta decyzji.\n- ואשר היה נעשה ליום אחד שור אחד צאן שש ־ בררות וצפרים נעשו ־ לי ובין עשרת ימים בכל ־ יין להרבה ועם ־ זה לחם הפחה לא בקשתי כי ־ כבדה העבדה על ־ העם הזה ׃ (werset osiemnasty) oddano „A to, co przygotowywano na jeden dzień: jeden wół, sześć wyborowych owiec i ptaki przygotowywano dla mnie; a co dziesięć dni wszelkiego wina w obfitości. A mimo to nie żądałem chleba namiestnika, bo służba ciążyła na tym ludzie.” — karta decyzji.\n- זכרה ־ לי אלהי לטובה כל אשר ־ עשיתי על ־ העם הזה ׃ פ (werset dziewiętnasty) oddano „Pamiętaj o mnie, mój Boże, ku dobru, wszystko, co uczyniłem dla tego ludu.” — karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I był wielki krzyk ludu i ich żon przeciw… (werset pierwszy)\nPropozycja: „I był wielki krzyk ludu i ich żon przeciw ich braciom, Żydom.” (rekomenduję). Alternatywa: „Podniósł się wielki krzyk ludu i ich żon przeciw ich żydowskim braciom.”. Uzasadnienie: ותהי צעקת העם ונשיהם גדולה אל ־ אחיהם היהודים ׃. Status: YELLOW.\n\n### YELLOW 2 — I byli tacy, którzy mówili: Nas, naszych s… (werset drugi)\nPropozycja: „I byli tacy, którzy mówili: Nas, naszych synów i naszych córek jest wielu; weźmiemy zboże, będziemy jeść i żyć.” (rekomenduję). Alternatywa: „Niektórzy mówili: Jest nas wielu wraz z synami i córkami; musimy dostać zboża, aby jeść i żyć.”. Uzasadnienie: ויש אשר אמרים בנינו ובנתינו אנחנו רבים ונקחה דגן ונאכלה ונחיה ׃. Status: YELLOW.\n\n### YELLOW 3 — I byli tacy, którzy mówili: Nasze pola, na… (werset trzeci)\nPropozycja: „I byli tacy, którzy mówili: Nasze pola, nasze winnice i nasze domy zastawiamy i weźmiemy zboże w głodzie.” (rekomenduję). Alternatywa: „Inni mówili: Zastawiamy pola, winnice i domy, aby dostać zboża w czasie głodu.”. Uzasadnienie: ויש אשר אמרים שדתינו וכרמינו ובתינו אנחנו ערבים ונקחה דגן ברעב ׃. Status: YELLOW.\n\n### YELLOW 4 — I byli tacy, którzy mówili: Pożyczyliśmy p… (werset czwarty)\nPropozycja: „I byli tacy, którzy mówili: Pożyczyliśmy pieniądze na podatek króla [pod zastaw] naszych pól i naszych winnic.” (rekomenduję). Alternatywa: „Inni mówili: Pożyczyliśmy pieniądze na królewski podatek pod zastaw pól i winnic.”. Uzasadnienie: ויש אשר אמרים לוינו כסף למדת המלך שדתינו וכרמינו ׃. Status: YELLOW.\n\n### YELLOW 5 — A teraz nasze ciało jest jak ciało naszych… (werset piąty)\nPropozycja: „A teraz nasze ciało jest jak ciało naszych braci, nasi synowie jak ich synowie; a oto my zmuszamy naszych synów i nasze córki do niewoli, i niektóre z naszych córek już są zniewolone, i nie ma mocy w naszej ręce, a nasze pola i nasze winnice należą do innych.” (rekomenduję). Alternatywa: „Przecież jesteśmy z tego samego ciała co bracia, a nasi synowie jak ich synowie; a jednak oddajemy synów i córki w niewolę, część córek już jest zniewolona, jesteśmy bezsilni, a pola i winnice należą do innych.”. Uzasadnienie: ועתה כבשר אחינו בשרנו כבניהם בנינו והנה אנחנו כבשים את ־ בנינו ואת ־ בנתינו לעבדים ויש מבנתינו נכבשות ואין לאל ידנו ושדתינו וכרמינו לאחרים ׃. Status: YELLOW.\n\n### YELLOW 6 — I bardzo się rozgniewałem, gdy usłyszałem… (werset szósty)\nPropozycja: „I bardzo się rozgniewałem, gdy usłyszałem ich krzyk i te słowa.” (rekomenduję). Alternatywa: „Zapłonąłem wielkim gniewem, słysząc ich krzyk i te słowa.”. Uzasadnienie: ויחר לי מאד כאשר שמעתי את ־ זעקתם ואת הדברים האלה ׃. Status: YELLOW.\n\n### YELLOW 7 — ketiw נשאים, qere נֹשִׁ֑ים (werset siódmy)\nPropozycja: Przekład za qere נֹשִׁ֑ים, ketiw נשאים zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw נשאים. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Neh.xml`. Status: YELLOW.\n\n### YELLOW 8 — I moje serce naradzało się we mnie, i spie… (werset siódmy)\nPropozycja: „I moje serce naradzało się we mnie, i spierałem się z dostojnikami i przełożonymi, i powiedziałem do nich: Obciążacie [długiem] każdy swojego brata. I ustanowiłem przeciw nim wielkie zgromadzenie.” (rekomenduję). Alternatywa: „Rozważyłem to w sercu, zganiłem dostojników i urzędników i rzekłem: Pobieracie odsetki każdy od swojego brata. Zwołałem przeciw nim wielkie zgromadzenie.”. Uzasadnienie: וימלך לבי עלי ואריבה את ־ החרים ואת ־ הסגנים ואמרה להם משא איש ־ באחיו אתם נשאים ואתן עליהם קהלה גדולה ׃. Status: YELLOW.\n\n### YELLOW 9 — I powiedziałem do nich: My, według tego, c… (werset ósmy)\nPropozycja: „I powiedziałem do nich: My, według tego, co było w naszej mocy, wykupiliśmy naszych braci, Żydów, sprzedanych narodom; a wy chcecie sprzedawać swoich braci, i mają być sprzedani nam? I zamilkli, i nie znaleźli słowa.” (rekomenduję). Alternatywa: „Rzekłem im: My wykupiliśmy, na ile nas stać, braci Żydów sprzedanych poganom, a wy sprzedajecie braci, by nam ich sprzedawano? Milczeli i nie znaleźli odpowiedzi.”. Uzasadnienie: ואמרה להם אנחנו קנינו את ־ אחינו היהודים הנמכרים לגוים כדי בנו וגם ־ אתם תמכרו את ־ אחיכם ונמכרו ־ לנו ויחרישו ולא מצאו דבר ׃ ס. Status: YELLOW.\n\n### YELLOW 10 — ketiw ויאמר, qere וָאוֹמַ֕ר (werset dziewiąty)\nPropozycja: Przekład za qere וָאוֹמַ֕ר, ketiw ויאמר zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw ויאמר. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Neh.xml`. Status: YELLOW.\n\n### YELLOW 11 — I powiedziałem: Nie jest dobra rzecz, któr… (werset dziewiąty)\nPropozycja: „I powiedziałem: Nie jest dobra rzecz, którą robicie. Czyż nie w bojaźni naszego Boga powinniście chodzić, [z dala] od hańby narodów, naszych wrogów?” (rekomenduję). Alternatywa: „Rzekłem: Niedobrze postępujecie. Czy nie powinniście chodzić w bojaźni naszego Boga, by uniknąć hańby przed narodami, naszymi wrogami?”. Uzasadnienie: ויאמר לא ־ טוב הדבר אשר ־ אתם עשים הלוא ביראת אלהינו תלכו מחרפת הגוים אויבינו ׃. Status: YELLOW.\n\n### YELLOW 12 — Także ja, moi bracia i moi słudzy pożyczam… (werset dziesiąty)\nPropozycja: „Także ja, moi bracia i moi słudzy pożyczamy im pieniądze i zboże; odstąpmy, proszę, od tego obciążenia.” (rekomenduję). Alternatywa: „Ja też, bracia i słudzy pożyczamy im pieniądze i zboże; darujmy, proszę, ten dług.”. Uzasadnienie: וגם ־ אני אחי ונערי נשים בהם כסף ודגן נעזבה ־ נא את ־ המשא הזה ׃. Status: YELLOW.\n\n### YELLOW 13 — Zwróćcie im, proszę, jeszcze dziś ich pola… (werset jedenasty)\nPropozycja: „Zwróćcie im, proszę, jeszcze dziś ich pola, ich winnice, ich drzewa oliwne i ich domy oraz setną część srebra, zboża, moszczu i oliwy, które od nich pobieracie.” (rekomenduję). Alternatywa: „Oddajcie im jeszcze dziś pola, winnice, gaje oliwne i domy oraz procent od srebra, zboża, moszczu i oliwy, który od nich pobieracie.”. Uzasadnienie: השיבו נא להם כהיום שדתיהם כרמיהם זיתיהם ובתיהם ומאת הכסף והדגן התירוש והיצהר אשר אתם נשים בהם ׃. Status: YELLOW.\n\n### YELLOW 14 — I powiedzieli: Zwrócimy i nie będziemy od… (werset dwunasty)\nPropozycja: „I powiedzieli: Zwrócimy i nie będziemy od nich żądać; tak uczynimy, jak mówisz. I zawołałem kapłanów i zaprzysiągłem ich, aby uczynili według tego słowa.” (rekomenduję). Alternatywa: „Odpowiedzieli: Oddamy i nie będziemy żądać; uczynimy, jak mówisz. Wezwałem kapłanów i kazałem im przysiąc, że tak uczynią.”. Uzasadnienie: ויאמרו נשיב ומהם לא נבקש כן נעשה כאשר אתה אומר ואקרא את ־ הכהנים ואשביעם לעשות כדבר הזה ׃. Status: YELLOW.\n\n### YELLOW 15 — Także wytrząsnąłem swoje zanadrze i powied… (werset trzynasty)\nPropozycja: „Także wytrząsnąłem swoje zanadrze i powiedziałem: Tak niech Bóg wytrząśnie każdego człowieka, który nie dotrzyma tego słowa, z jego domu i z jego dorobku; i tak niech będzie wytrząśnięty i pusty. I całe zgromadzenie powiedziało: Amen; i chwalili PANA. I lud uczynił według tego słowa.” (rekomenduję). Alternatywa: „Wytrząsnąłem też fałdę szaty i rzekłem: Tak niech Bóg wytrząśnie z domu i dorobku każdego, kto nie dotrzyma słowa; niech będzie wytrząśnięty i pusty. Całe zgromadzenie rzekło Amen i chwaliło PANA, a lud tak uczynił.”. Uzasadnienie: גם ־ חצני נערתי ואמרה ככה ינער האלהים את ־ כל ־ האיש אשר לא ־ יקים את ־ הדבר הזה מביתו ומיגיעו וככה יהיה נעור ורק ויאמרו כל ־ הקהל אמן ויהללו את ־ יהוה ויעש העם כדבר הזה ׃. Status: YELLOW.\n\n### YELLOW 16 — Także od dnia, w którym rozkazano mi być i… (werset czternasty)\nPropozycja: „Także od dnia, w którym rozkazano mi być ich namiestnikiem w ziemi Judy, od dwudziestego roku aż do trzydziestego drugiego roku Artachszasty, króla, przez dwanaście lat, ja i moi bracia nie jadłem chleba namiestnika.” (rekomenduję). Alternatywa: „Od dnia, gdy ustanowiono mnie namiestnikiem w ziemi Judy, od dwudziestego do trzydziestego drugiego roku króla Artachszasty, przez dwanaście lat ja i bracia nie jadaliśmy utrzymania namiestnika.”. Uzasadnienie: גם מיום ׀ אשר ־ צוה אתי להיות פחם בארץ יהודה משנת עשרים ועד שנת שלשים ושתים לארתחשסתא המלך שנים שתים עשרה אני ואחי לחם הפחה לא אכלתי ׃. Status: YELLOW.\n\n### YELLOW 17 — A poprzedni namiestnicy, którzy byli przed… (werset piętnasty)\nPropozycja: „A poprzedni namiestnicy, którzy byli przede mną, obciążali lud i brali od nich chleb i wino, a potem czterdzieści syklów srebra; także ich słudzy panowali nad ludem. A ja tak nie czyniłem z powodu bojaźni Bożej.” (rekomenduję). Alternatywa: „Poprzedni namiestnicy obciążali lud, brali chleb i wino oraz czterdzieści syklów srebra, a ich słudzy gnębili lud; ja tak nie czyniłem z bojaźni Bożej.”. Uzasadnienie: והפחות הראשנים אשר ־ לפני הכבידו על ־ העם ויקחו מהם בלחם ויין אחר כסף ־ שקלים ארבעים גם נעריהם שלטו על ־ העם ואני לא ־ עשיתי כן מפני יראת אלהים ׃. Status: YELLOW.\n\n### YELLOW 18 — Także przy pracy tego muru mocno się trzym… (werset szesnasty)\nPropozycja: „Także przy pracy tego muru mocno się trzymałem, a pola nie kupiliśmy; i wszyscy moi słudzy byli tam zebrani przy pracy.” (rekomenduję). Alternatywa: „Sam też pracowałem przy murze, nie kupiliśmy pola, a wszyscy moi słudzy byli zebrani przy robocie.”. Uzasadnienie: וגם במלאכת החומה הזאת החזקתי ושדה לא קנינו וכל ־ נערי קבוצים שם על ־ המלאכה ׃. Status: YELLOW.\n\n### YELLOW 19 — A Żydzi i przełożeni, stu pięćdziesięciu m… (werset siedemnasty)\nPropozycja: „A Żydzi i przełożeni, stu pięćdziesięciu mężów, oraz przychodzący do nas z narodów, które są wokół nas, [byli] przy moim stole.” (rekomenduję). Alternatywa: „Przy moim stole zasiadało stu pięćdziesięciu Żydów i urzędników oraz goście z okolicznych narodów.”. Uzasadnienie: והיהודים והסגנים מאה וחמשים איש והבאים אלינו מן ־ הגוים אשר ־ סביבתינו על ־ שלחני ׃. Status: YELLOW.\n\n### YELLOW 20 — A to, co przygotowywano na jeden dzień: je… (werset osiemnasty)\nPropozycja: „A to, co przygotowywano na jeden dzień: jeden wół, sześć wyborowych owiec i ptaki przygotowywano dla mnie; a co dziesięć dni wszelkiego wina w obfitości. A mimo to nie żądałem chleba namiestnika, bo służba ciążyła na tym ludzie.” (rekomenduję). Alternatywa: „Na jeden dzień przygotowywano wołu, sześć wyborowych owiec i drób, a co dziesięć dni obfitość wszelkiego wina; mimo to nie żądałem utrzymania namiestnika, bo służba ciążyła ludowi.”. Uzasadnienie: ואשר היה נעשה ליום אחד שור אחד צאן שש ־ בררות וצפרים נעשו ־ לי ובין עשרת ימים בכל ־ יין להרבה ועם ־ זה לחם הפחה לא בקשתי כי ־ כבדה העבדה על ־ העם הזה ׃. Status: YELLOW.\n\n### YELLOW 21 — Pamiętaj o mnie, mój Boże, ku dobru, wszys… (werset dziewiętnasty)\nPropozycja: „Pamiętaj o mnie, mój Boże, ku dobru, wszystko, co uczyniłem dla tego ludu.” (rekomenduję). Alternatywa: „Wspomnij mnie, Boże mój, ku dobremu za wszystko, co uczyniłem dla tego ludu.”. Uzasadnienie: זכרה ־ לי אלהי לטובה כל אשר ־ עשיתי על ־ העם הזה ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NEH.5",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nMur można budować, a jednocześnie ranić braci długiem. Nehemiasz słyszy krzyk, gniewa się, naradza się w sercu i żąda zwrotu jeszcze dziś — a sam przez dwanaście lat nie je chleba namiestnika, bo służba ciąży na ludzie.\n\nPytania: Czy słyszę krzyk tych, którzy są blisko, czy tylko hałas wrogów z zewnątrz? Czy moje przywileje nie ciążą na innych?\n\nGest na dziś: zwróć dziś komuś to, co mu się należy, albo odpuść jedno obciążenie, które możesz odpuścić.\n\nModlitwa: Pamiętaj o mnie, mój Boże, ku dobru; ucz mnie chodzić w Twojej bojaźni i nie obciążać braci. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
