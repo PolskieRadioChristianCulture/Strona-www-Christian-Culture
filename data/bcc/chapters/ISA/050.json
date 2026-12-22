@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 50",
   "expectedVerseCount": 11,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.57.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA50-ISA59"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/50/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/50/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Język uczniów",
+      "title": "Gdzie jest list rozwodowy?",
       "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Język uczniów",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Plecy oddane bijącym",
+      "startVerse": 6,
+      "endVerse": 9
+    },
+    {
+      "title": "Ufność w ciemności",
+      "startVerse": 10,
       "endVerse": 11
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.50.1",
       "number": 1,
-      "text": "Tak mówi PAN: Gdzie jest list rozwodowy waszej matki, którym ją odprawiłem? Albo który z Moich wierzycieli jest tym, któremu was sprzedałem? Oto z powodu waszych win zostaliście sprzedani i z powodu waszych przestępstw wasza matka została odprawiona.",
+      "text": "Tak mówi PAN: Gdzie jest list rozwodowy waszej matki, którą odprawiłem? Albo który z moich wierzycieli jest tym, któremu was sprzedałem? Oto za wasze winy zostaliście sprzedani i za wasze przestępstwa wasza matka została odprawiona.",
       "sourceRefs": [
         "orig.ISA.50.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.50.2",
       "number": 2,
-      "text": "Dlaczego, gdy przyszedłem, nie było nikogo? Gdy wołałem, nikt nie odpowiadał? Czy Moja ręka jest za krótka, aby wykupić? Albo czy nie mam siły, aby wybawić? Oto Moim napomnieniem osuszam morze, rzeki czynię pustynią; ich ryby śmierdzą z braku wody i giną z pragnienia.",
+      "text": "Dlaczego, gdy przyszedłem, nie było nikogo? Gdy wołałem, nikt nie odpowiadał? Czy moja ręka jest za krótka, aby odkupić? Albo czy nie mam siły, aby ratować? Oto moim upomnieniem wysuszam morze, rzeki czynię pustynią; ich ryby cuchną z braku wody i umierają z pragnienia.",
       "sourceRefs": [
         "orig.ISA.50.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.50.3",
       "number": 3,
-      "text": "Przyodziewam niebiosa w czerń i wór czynię ich okryciem.",
+      "text": "Ubieram niebiosa w czerń i wór czynię ich okryciem.",
       "sourceRefs": [
         "orig.ISA.50.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.50.4",
       "number": 4,
-      "text": "Mój Pan, PAN, dał mi język uczniów, abym wiedział, jak słowem pokrzepić zmęczonego; budzi co rano, budzi moje ucho, abym słuchał jak uczniowie.",
+      "text": "Mój Pan, PAN, dał mi język uczniów, abym umiał pokrzepić strudzonego słowem. Budzi mnie co rano, budzi moje ucho, abym słuchał jak uczniowie.",
       "sourceRefs": [
         "orig.ISA.50.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.50.5",
       "number": 5,
-      "text": "Mój Pan, PAN, otworzył moje ucho, a ja nie byłem oporny ani się nie cofnąłem.",
+      "text": "Mój Pan, PAN, otworzył mi ucho, a ja się nie zbuntowałem, nie cofnąłem się wstecz.",
       "sourceRefs": [
         "orig.ISA.50.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.50.6",
       "number": 6,
-      "text": "Plecy moje oddałem bijącym, a moje policzki wyrywającym włosy; mojej twarzy nie ukryłem przed zniewagą i pluciem.",
+      "text": "Plecy oddałem bijącym, a policzki wyrywającym; twarzy nie zasłoniłem przed zniewagami i pluciem.",
       "sourceRefs": [
         "orig.ISA.50.6"
       ]
@@ -82,7 +97,7 @@
     {
       "id": "ISA.50.7",
       "number": 7,
-      "text": "Lecz mój Pan, PAN, pomaga mi, dlatego nie zostałem zawstydzony; dlatego uczyniłem moją twarz jak krzemień i wiem, że nie będę zawstydzony.",
+      "text": "Lecz mój Pan, PAN, mi pomaga; dlatego nie zostałem zawstydzony; dlatego uczyniłem twarz jak krzemień i wiem, że nie będę zawstydzony.",
       "sourceRefs": [
         "orig.ISA.50.7"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.50.8",
       "number": 8,
-      "text": "Blisko jest Ten, który mnie usprawiedliwia; kto będzie się ze mną spierał? Stańmy razem; kto jest moim przeciwnikiem w sądzie? Niech zbliży się do mnie.",
+      "text": "Bliski jest Ten, który mnie usprawiedliwia. Kto będzie się ze mną spierał? Stańmy razem. Kto jest panem mojej sprawy? Niech przystąpi do mnie.",
       "sourceRefs": [
         "orig.ISA.50.8"
       ]
@@ -98,7 +113,7 @@
     {
       "id": "ISA.50.9",
       "number": 9,
-      "text": "Oto mój Pan, PAN, pomaga mi; kto mnie potępi? Oto wszyscy oni zużyją się jak szata; mól ich zje.",
+      "text": "Oto mój Pan, PAN, mi pomaga. Kto mnie potępi? Oto wszyscy oni zużyją się jak szata, mól ich zje.",
       "sourceRefs": [
         "orig.ISA.50.9"
       ]
@@ -106,7 +121,7 @@
     {
       "id": "ISA.50.10",
       "number": 10,
-      "text": "Kto spośród was boi się PANA, słucha głosu Jego sługi, chodzi w ciemności i nie ma światła? Niech ufa imieniu PANA i opiera się na swoim Bogu.",
+      "text": "Kto z was boi się PANA, słucha głosu Jego sługi? Kto chodzi w ciemnościach i nie ma światła, niech ufa imieniu PANA i opiera się na swoim Bogu.",
       "sourceRefs": [
         "orig.ISA.50.10"
       ]
@@ -114,7 +129,7 @@
     {
       "id": "ISA.50.11",
       "number": 11,
-      "text": "Oto wy wszyscy rozpalacie ogień, opasujecie się iskrami; chodźcie w świetle swojego ognia i wśród iskier, które rozpaliliście. Z Mojej ręki to na was przyjdzie; w boleści będziecie leżeć.",
+      "text": "Oto wy wszyscy, którzy rozpalacie ogień i opasujecie się iskrami: chodźcie w świetle waszego ognia i w iskrach, które rozpaliliście. Z mojej ręki stanie się to wam: w udręce się położycie.",
       "sourceRefs": [
         "orig.ISA.50.11"
       ]
@@ -124,71 +139,71 @@
     {
       "id": "orig.ISA.50.1",
       "verseNumber": 1,
-      "text": "כֹּה אָמַר יְהוָה אֵי זֶה סֵפֶר כְּרִיתוּת אִמְּכֶם אֲשֶׁר שִׁלַּחְתִּיהָ אוֹ מִי מִנּוֹשַׁי אֲשֶׁר מָכַרְתִּי אֶתְכֶם לוֹ הֵן בַּעֲוֺנֹתֵיכֶם נִמְכַּרְתֶּם וּבְפִשְׁעֵיכֶם שֻׁלְּחָה אִמְּכֶם ׃"
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה אֵ֣י זֶ֠ה סֵ֣פֶר כְּרִית֤וּת אִמְּכֶם֙ אֲשֶׁ֣ר שִׁלַּחְתִּ֔יהָ א֚וֹ מִ֣י מִנּוֹשַׁ֔י אֲשֶׁר־מָכַ֥רְתִּי אֶתְכֶ֖ם ל֑וֹ הֵ֤ן בַּעֲוֺנֹֽתֵיכֶם֙ נִמְכַּרְתֶּ֔ם וּבְפִשְׁעֵיכֶ֖ם שֻׁלְּחָ֥ה אִמְּכֶֽם ׃ Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); אֵ֣י (335; HTi); זֶ֠ה (2088; HPdxms); סֵ֣פֶר (5612 a; HNcmsc); כְּרִית֤וּת (3748; HNcfsc); אִמְּכֶם֙ (517; HNcfsc/Sp2mp); אֲשֶׁ֣ר (834 a; HTr); שִׁלַּחְתִּ֔יהָ (7971; HVpp1cs/Sp3fs); א֚וֹ (176 a; HC); מִ֣י (4310; HTi); מִנּוֹשַׁ֔י (m/5383; HR/Vqrmpc/Sp1cs); אֲשֶׁר (834 a; HTr); מָכַ֥רְתִּי (4376; HVqp1cs); אֶתְכֶ֖ם (853; HTo/Sp2mp); ל֑וֹ (l; HR/Sp3ms); הֵ֤ן (2005; HTm); בַּעֲוֺנֹֽתֵיכֶם֙ (b/5771; HR/Ncbpc/Sp2mp); נִמְכַּרְתֶּ֔ם (4376; HVNp2mp); וּבְפִשְׁעֵיכֶ֖ם (c/b/6588; HC/R/Ncmpc/Sp2mp); שֻׁלְּחָ֥ה (7971; HVPp3fs); אִמְּכֶֽם (517; HNcfsc/Sp2mp)."
     },
     {
       "id": "orig.ISA.50.2",
       "verseNumber": 2,
-      "text": "מַדּוּעַ בָּאתִי וְאֵין אִישׁ קָרָאתִי וְאֵין עוֹנֶה הֲקָצוֹר קָצְרָה יָדִי מִפְּדוּת וְאִם אֵין בִּי כֹחַ לְהַצִּיל הֵן בְּגַעֲרָתִי אַחֲרִיב יָם אָשִׂים נְהָרוֹת מִדְבָּר תִּבְאַשׁ דְּגָתָם מֵאֵין מַיִם וְתָמֹת בַּצָּמָא ׃"
+      "text": "מַדּ֨וּעַ בָּ֜אתִי וְאֵ֣ין אִ֗ישׁ קָרָֽאתִי֮ וְאֵ֣ין עוֹנֶה֒ הֲקָצ֨וֹר קָצְרָ֤ה יָדִי֙ מִפְּד֔וּת וְאִם־אֵֽין־בִּ֥י כֹ֖חַ לְהַצִּ֑יל הֵ֣ן בְּגַעֲרָתִ֞י אַחֲרִ֣יב יָ֗ם אָשִׂ֤ים נְהָרוֹת֙ מִדְבָּ֔ר תִּבְאַ֤שׁ דְּגָתָם֙ מֵאֵ֣ין מַ֔יִם וְתָמֹ֖ת בַּצָּמָֽא ׃ Lematy: מַדּ֨וּעַ (4069; HTi); בָּ֜אתִי (935; HVqp1cs); וְאֵ֣ין (c/369; HC/Tn); אִ֗ישׁ (376; HNcmsa); קָרָֽאתִי֮ (7121; HVqp1cs); וְאֵ֣ין (c/369; HC/Tn); עוֹנֶה֒ (6030 b; HVqrmsa); הֲקָצ֨וֹר (i/7114 a; HTi/Vqa); קָצְרָ֤ה (7114 a; HVqp3fs); יָדִי֙ (3027; HNcbsc/Sp1cs); מִפְּד֔וּת (m/6304; HR/Ncfsa); וְאִם (c/518 a; HC/C); אֵֽין (369; HTn); בִּ֥י (b; HR/Sp1cs); כֹ֖חַ (3581 b; HNcmsa); לְהַצִּ֑יל (l/5337; HR/Vhc); הֵ֣ן (2005; HTm); בְּגַעֲרָתִ֞י (b/1606; HR/Ncfsc/Sp1cs); אַחֲרִ֣יב (2717 a; HVhi1cs); יָ֗ם (3220; HNcmsa); אָשִׂ֤ים (7760 a; HVqi1cs); נְהָרוֹת֙ (5104; HNcmpa); מִדְבָּ֔ר (4057 b; HNcmsa); תִּבְאַ֤שׁ (887; HVqi3fs); דְּגָתָם֙ (1710; HNcfsc/Sp3mp); מֵאֵ֣ין (m/369; HR/Tn); מַ֔יִם (4325; HNcmpa); וְתָמֹ֖ת (c/4191; HC/Vqi3fs); בַּצָּמָֽא (b/6772; HRd/Ncmsa)."
     },
     {
       "id": "orig.ISA.50.3",
       "verseNumber": 3,
-      "text": "אַלְבִּישׁ שָׁמַיִם קַדְרוּת וְשַׂק אָשִׂים כְּסוּתָם ׃"
+      "text": "אַלְבִּ֥ישׁ שָׁמַ֖יִם קַדְר֑וּת וְשַׂ֖ק אָשִׂ֥ים כְּסוּתָֽם ׃ ס Lematy: אַלְבִּ֥ישׁ (3847; HVhi1cs); שָׁמַ֖יִם (8064; HNcmpa); קַדְר֑וּת (6940; HNcfsa); וְשַׂ֖ק (c/8242; HC/Ncmsa); אָשִׂ֥ים (7760 a; HVqi1cs); כְּסוּתָֽם (3682; HNcfsc/Sp3mp)."
     },
     {
       "id": "orig.ISA.50.4",
       "verseNumber": 4,
-      "text": "אֲדֹנָי יְהֹוִה נָתַן לִי לְשׁוֹן לִמּוּדִים לָדַעַת לָעוּת אֶת יָעֵף דָּבָר יָעִיר בַּבֹּקֶר בַּבֹּקֶר יָעִיר לִי אֹזֶן לִשְׁמֹעַ כַּלִּמּוּדִים ׃"
+      "text": "אֲדֹנָ֣י יְהֹוִ֗ה נָ֤תַן לִי֙ לְשׁ֣וֹן לִמּוּדִ֔ים לָדַ֛עַת לָע֥וּת אֶת־יָעֵ֖ף דָּבָ֑ר יָעִ֣יר ׀ בַּבֹּ֣קֶר בַּבֹּ֗קֶר יָעִ֥יר לִי֙ אֹ֔זֶן לִשְׁמֹ֖עַ כַּלִּמּוּדִֽים ׃ Lematy: אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהֹוִ֗ה (3069; HNp); נָ֤תַן (5414; HVqp3ms); לִי֙ (l; HR/Sp1cs); לְשׁ֣וֹן (3956; HNcbsc); לִמּוּדִ֔ים (3928; HAampa); לָדַ֛עַת (l/3045; HR/Vqc); לָע֥וּת (l/5790; HR/Vqc); אֶת (853; HTo); יָעֵ֖ף (3287; HAamsa); דָּבָ֑ר (1697; HNcmsa); יָעִ֣יר (5782; HVhi3ms); בַּבֹּ֣קֶר (b/1242; HRd/Ncmsa); בַּבֹּ֗קֶר (b/1242; HRd/Ncmsa); יָעִ֥יר (5782; HVhi3ms); לִי֙ (l; HR/Sp1cs); אֹ֔זֶן (241; HNcfsa); לִשְׁמֹ֖עַ (l/8085; HR/Vqc); כַּלִּמּוּדִֽים (k/3928; HRd/Aampa)."
     },
     {
       "id": "orig.ISA.50.5",
       "verseNumber": 5,
-      "text": "אֲדֹנָי יְהוִה פָּתַח לִי אֹזֶן וְאָנֹכִי לֹא מָרִיתִי אָחוֹר לֹא נְסוּגֹתִי ׃"
+      "text": "אֲדֹנָ֤י יְהוִה֙ פָּתַֽח־לִ֣י אֹ֔זֶן וְאָנֹכִ֖י לֹ֣א מָרִ֑יתִי אָח֖וֹר לֹ֥א נְסוּגֹֽתִי ׃ Lematy: אֲדֹנָ֤י (136; HNcmpc/Sp1cs); יְהוִה֙ (3069; HNp); פָּתַֽח (6605 a; HVqp3ms); לִ֣י (l; HR/Sp1cs); אֹ֔זֶן (241; HNcfsa); וְאָנֹכִ֖י (c/595; HC/Pp1cs); לֹ֣א (3808; HTn); מָרִ֑יתִי (4784; HVqp1cs); אָח֖וֹר (268; HNcmsa); לֹ֥א (3808; HTn); נְסוּגֹֽתִי (5472; HVNp1cs)."
     },
     {
       "id": "orig.ISA.50.6",
       "verseNumber": 6,
-      "text": "גֵּוִי נָתַתִּי לְמַכִּים וּלְחָיַי לְמֹרְטִים פָּנַי לֹא הִסְתַּרְתִּי מִכְּלִמּוֹת וָרֹק ׃"
+      "text": "גֵּוִי֙ נָתַ֣תִּי לְמַכִּ֔ים וּלְחָיַ֖י לְמֹֽרְטִ֑ים פָּנַי֙ לֹ֣א הִסְתַּ֔רְתִּי מִכְּלִמּ֖וֹת וָרֹֽק ׃ Lematy: גֵּוִי֙ (1460 a; HNcmsc/Sp1cs); נָתַ֣תִּי (5414; HVqp1cs); לְמַכִּ֔ים (l/5221; HR/Vhrmpa); וּלְחָיַ֖י (c/3895; HC/Ncbdc/Sp1cs); לְמֹֽרְטִ֑ים (l/4803; HR/Vqrmpa); פָּנַי֙ (6440; HNcbpc/Sp1cs); לֹ֣א (3808; HTn); הִסְתַּ֔רְתִּי (5641; HVhp1cs); מִכְּלִמּ֖וֹת (m/3639; HR/Ncfpa); וָרֹֽק (c/7536; HC/Ncmsa)."
     },
     {
       "id": "orig.ISA.50.7",
       "verseNumber": 7,
-      "text": "וַאדֹנָי יְהוִה יַעֲזָר לִי עַל כֵּן לֹא נִכְלָמְתִּי עַל כֵּן שַׂמְתִּי פָנַי כַּחַלָּמִישׁ וָאֵדַע כִּי לֹא אֵבוֹשׁ ׃"
+      "text": "וַאדֹנָ֤י יְהוִה֙ יַֽעֲזָר־לִ֔י עַל־כֵּ֖ן לֹ֣א נִכְלָ֑מְתִּי עַל־כֵּ֞ן שַׂ֤מְתִּי פָנַי֙ כַּֽחַלָּמִ֔ישׁ וָאֵדַ֖ע כִּי־לֹ֥א אֵבֽוֹשׁ ׃ Lematy: וַאדֹנָ֤י (c/136; HC/Ncmpc/Sp1cs); יְהוִה֙ (3069; HNp); יַֽעֲזָר (5826; HVqi3ms); לִ֔י (l; HR/Sp1cs); עַל (5921 a; HR); כֵּ֖ן (3651 c; HTm); לֹ֣א (3808; HTn); נִכְלָ֑מְתִּי (3637; HVNp1cs); עַל (5921 a; HR); כֵּ֞ן (3651 c; HTm); שַׂ֤מְתִּי (7760 a; HVqp1cs); פָנַי֙ (6440; HNcbpc/Sp1cs); כַּֽחַלָּמִ֔ישׁ (k/2496; HRd/Ncmsa); וָאֵדַ֖ע (c/3045; HC/Vqw1cs); כִּי (3588 a; HC); לֹ֥א (3808; HTn); אֵבֽוֹשׁ (954; HVqi1cs)."
     },
     {
       "id": "orig.ISA.50.8",
       "verseNumber": 8,
-      "text": "קָרוֹב מַצְדִּיקִי מִי יָרִיב אִתִּי נַעַמְדָה יָּחַד מִי בַעַל מִשְׁפָּטִי יִגַּשׁ אֵלָי ׃"
+      "text": "קָרוֹב֙ מַצְדִּיקִ֔י מִֽי־יָרִ֥יב אִתִּ֖י נַ֣עַמְדָה יָּ֑חַד מִֽי־בַ֥עַל מִשְׁפָּטִ֖י יִגַּ֥שׁ אֵלָֽי ׃ Lematy: קָרוֹב֙ (7138; HAamsa); מַצְדִּיקִ֔י (6663; HVhrmsc/Sp1cs); מִֽי (4310; HTi); יָרִ֥יב (7378; HVqi3ms); אִתִּ֖י (854; HR/Sp1cs); נַ֣עַמְדָה (5975; HVqh1cp); יָּ֑חַד (3162 a; HD); מִֽי (4310; HTi); בַ֥עַל (1167; HNcmsc); מִשְׁפָּטִ֖י (4941; HNcmsc/Sp1cs); יִגַּ֥שׁ (5066; HVqi3ms); אֵלָֽי (413; HR/Sp1cs)."
     },
     {
       "id": "orig.ISA.50.9",
       "verseNumber": 9,
-      "text": "הֵן אֲדֹנָי יְהוִה יַעֲזָר לִי מִי הוּא יַרְשִׁיעֵנִי הֵן כֻּלָּם כַּבֶּגֶד יִבְלוּ עָשׁ יֹאכְלֵם ׃"
+      "text": "הֵ֣ן אֲדֹנָ֤י יְהוִה֙ יַֽעֲזָר־לִ֔י מִי־ה֖וּא יַרְשִׁיעֵ֑נִי הֵ֤ן כֻּלָּם֙ כַּבֶּ֣גֶד יִבְל֔וּ עָ֖שׁ יֹאכְלֵֽם ׃ Lematy: הֵ֣ן (2005; HTm); אֲדֹנָ֤י (136; HNcmpc/Sp1cs); יְהוִה֙ (3069; HNp); יַֽעֲזָר (5826; HVqi3ms); לִ֔י (l; HR/Sp1cs); מִי (4310; HTi); ה֖וּא (1931; HPp3ms); יַרְשִׁיעֵ֑נִי (7561; HVhi3ms/Sp1cs); הֵ֤ן (2005; HTm); כֻּלָּם֙ (3605; HNcmsc/Sp3mp); כַּבֶּ֣גֶד (k/899 b; HRd/Ncmsa); יִבְל֔וּ (1086; HVqi3mp); עָ֖שׁ (6211 a; HNcmsa); יֹאכְלֵֽם (398; HVqi3ms/Sp3mp)."
     },
     {
       "id": "orig.ISA.50.10",
       "verseNumber": 10,
-      "text": "מִי בָכֶם יְרֵא יְהוָה שֹׁמֵעַ בְּקוֹל עַבְדּוֹ אֲשֶׁר הָלַךְ חֲשֵׁכִים וְאֵין נֹגַהּ לוֹ יִבְטַח בְּשֵׁם יְהוָה וְיִשָּׁעֵן בֵּאלֹהָיו ׃"
+      "text": "מִ֤י בָכֶם֙ יְרֵ֣א יְהוָ֔ה שֹׁמֵ֖עַ בְּק֣וֹל עַבְדּ֑וֹ אֲשֶׁ֣ר ׀ הָלַ֣ךְ חֲשֵׁכִ֗ים וְאֵ֥ין נֹ֨גַהּ֙ ל֔וֹ יִבְטַח֙ בְּשֵׁ֣ם יְהוָ֔ה וְיִשָּׁעֵ֖ן בֵּאלֹהָֽיו ׃ Lematy: מִ֤י (4310; HTi); בָכֶם֙ (b; HR/Sp2mp); יְרֵ֣א (3373; HAamsc); יְהוָ֔ה (3068; HNp); שֹׁמֵ֖עַ (8085; HVqrmsa); בְּק֣וֹל (b/6963 a; HR/Ncmsc); עַבְדּ֑וֹ (5650; HNcmsc/Sp3ms); אֲשֶׁ֣ר (834 a; HTr); הָלַ֣ךְ (1980; HVqp3ms); חֲשֵׁכִ֗ים (2825; HNcfpa); וְאֵ֥ין (c/369; HC/Tn); נֹ֨גַהּ֙ (5051; HNcfsa); ל֔וֹ (l; HR/Sp3ms); יִבְטַח֙ (982; HVqi3ms); בְּשֵׁ֣ם (b/8034; HR/Ncmsc); יְהוָ֔ה (3068; HNp); וְיִשָּׁעֵ֖ן (c/8172; HC/VNi3ms); בֵּאלֹהָֽיו (b/430; HR/Ncmpc/Sp3ms)."
     },
     {
       "id": "orig.ISA.50.11",
       "verseNumber": 11,
-      "text": "הֵן כֻּלְּכֶם קֹדְחֵי אֵשׁ מְאַזְּרֵי זִיקוֹת לְכוּ בְּאוּר אֶשְׁכֶם וּבְזִיקוֹת בִּעַרְתֶּם מִיָּדִי הָיְתָה זֹּאת לָכֶם לְמַעֲצֵבָה תִּשְׁכָּבוּן ׃"
+      "text": "הֵ֧ן כֻּלְּכֶ֛ם קֹ֥דְחֵי אֵ֖שׁ מְאַזְּרֵ֣י זִיק֑וֹת לְכ֣וּ ׀ בְּא֣וּר אֶשְׁכֶ֗ם וּבְזִיקוֹת֙ בִּֽעַרְתֶּ֔ם מִיָּדִי֙ הָיְתָה־זֹּ֣את לָכֶ֔ם לְמַעֲצֵבָ֖ה תִּשְׁכָּבֽוּן ׃ פ Lematy: הֵ֧ן (2005; HTm); כֻּלְּכֶ֛ם (3605; HNcmsc/Sp2mp); קֹ֥דְחֵי (6919; HVqrmpc); אֵ֖שׁ (784; HNcbsa); מְאַזְּרֵ֣י (247; HVprmpc); זִיק֑וֹת (2131 a; HNcbpa); לְכ֣וּ (3212; HVqv2mp); בְּא֣וּר (b/217 a; HR/Ncmsc); אֶשְׁכֶ֗ם (784; HNcbsc/Sp2mp); וּבְזִיקוֹת֙ (c/b/2131 a; HC/R/Ncbpa); בִּֽעַרְתֶּ֔ם (1197 a; HVpp2mp); מִיָּדִי֙ (m/3027; HR/Ncbsc/Sp1cs); הָיְתָה (1961; HVqp3fs); זֹּ֣את (2063; HPdxfs); לָכֶ֔ם (l; HR/Sp2mp); לְמַעֲצֵבָ֖ה (l/4620; HR/Ncfsa); תִּשְׁכָּבֽוּן (7901; HVqi2mp/Sn)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.50.1",
+      "id": "study.ISA.50",
       "title": "Warstwa Głębia",
-      "text": "Brak listu rozwodowego i wierzyciela pokazuje, że oddzielenie nie jest ostateczne. Sługa słucha co rano jak uczeń, oddaje plecy bijącym i ufa w ciemności; własny ogień iskier kończy się boleścią. חֶסֶד: nie występuje w tym rozdziale (weryfikacja lematu w pliku źródłowym). Wierność relacyjna: podmiot, adresat, negacje, pytania i powtórzenia zachowane; nie dopisuję tożsamości ani wyjaśnień doktrynalnych do tekstu Przekładu. Karty decyzji לְשׁוֹן לִמּוּדִים (werset czwarty). A) „język uczniów” (rekomenduję; dosłownie) czy B) „język wyćwiczony” (swobodniej)? Status: YELLOW. לָעוּת (werset czwarty). A) „pokrzepić słowem” (rekomenduję) czy B) „wspomóc w porę” (inny odcień trudnego słowa)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 11; wersety Przekładu: 11; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: list rozwodowy matki i ręka PANA, która nie jest za krótka; sługa z językiem uczniów, plecy oddane bijącym, twarz jak krzemień; ufność w ciemności i ogień własny.\n- כה ׀ אמר יהוה אי זה ספר כריתות אמכם אשר שלחתיה או מי מנושי אשר־מכרתי אתכם לו הן בעונתיכם נמכרתם ובפשעיכם שלחה אמכם ׃ (werset pierwszym) oddano „Tak mówi PAN: Gdzie jest list rozwodowy waszej matki, którą odprawiłem? Albo który z moich wierzycieli jest tym, któremu was sprzedałem? Oto za wasze winy zostaliście sprzedani i za wasze przestępstwa wasza matka została odprawiona.” — karta decyzji YELLOW poniżej.\n- מדוע באתי ואין איש קראתי ואין עונה הקצור קצרה ידי מפדות ואם־אין־בי כח להציל הן בגערתי אחריב ים אשים נהרות מדבר תבאש דגתם מאין מים ותמת בצמא ׃ (werset drugim) oddano „Dlaczego, gdy przyszedłem, nie było nikogo? Gdy wołałem, nikt nie odpowiadał? Czy moja ręka jest za krótka, aby odkupić? Albo czy nie mam siły, aby ratować? Oto moim upomnieniem wysuszam morze, rzeki czynię pustynią; ich ryby cuchną z braku wody i umierają z pragnienia.” — karta decyzji YELLOW poniżej.\n- אלביש שמים קדרות ושק אשים כסותם ׃ ס (werset trzecim) oddano „Ubieram niebiosa w czerń i wór czynię ich okryciem.” — karta decyzji YELLOW poniżej.\n- אדני יהוה נתן לי לשון למודים לדעת לעות את־יעף דבר יעיר ׀ בבקר בבקר יעיר לי אזן לשמע כלמודים ׃ (werset czwartym) oddano „Mój Pan, PAN, dał mi język uczniów, abym umiał pokrzepić strudzonego słowem. Budzi mnie co rano, budzi moje ucho, abym słuchał jak uczniowie.” — karta decyzji YELLOW poniżej.\n- אדני יהוה פתח־לי אזן ואנכי לא מריתי אחור לא נסוגתי ׃ (werset piątym) oddano „Mój Pan, PAN, otworzył mi ucho, a ja się nie zbuntowałem, nie cofnąłem się wstecz.” — karta decyzji YELLOW poniżej.\n- גוי נתתי למכים ולחיי למרטים פני לא הסתרתי מכלמות ורק ׃ (werset szóstym) oddano „Plecy oddałem bijącym, a policzki wyrywającym; twarzy nie zasłoniłem przed zniewagami i pluciem.” — karta decyzji YELLOW poniżej.\n- ואדני יהוה יעזר־לי על־כן לא נכלמתי על־כן שמתי פני כחלמיש ואדע כי־לא אבוש ׃ (werset siódmym) oddano „Lecz mój Pan, PAN, mi pomaga; dlatego nie zostałem zawstydzony; dlatego uczyniłem twarz jak krzemień i wiem, że nie będę zawstydzony.” — karta decyzji YELLOW poniżej.\n- קרוב מצדיקי מי־יריב אתי נעמדה יחד מי־בעל משפטי יגש אלי ׃ (werset ósmym) oddano „Bliski jest Ten, który mnie usprawiedliwia. Kto będzie się ze mną spierał? Stańmy razem. Kto jest panem mojej sprawy? Niech przystąpi do mnie.” — karta decyzji YELLOW poniżej.\n- הן אדני יהוה יעזר־לי מי־הוא ירשיעני הן כלם כבגד יבלו עש יאכלם ׃ (werset dziewiątym) oddano „Oto mój Pan, PAN, mi pomaga. Kto mnie potępi? Oto wszyscy oni zużyją się jak szata, mól ich zje.” — karta decyzji YELLOW poniżej.\n- מי בכם ירא יהוה שמע בקול עבדו אשר ׀ הלך חשכים ואין נגה לו יבטח בשם יהוה וישען באלהיו ׃ (werset dziesiątym) oddano „Kto z was boi się PANA, słucha głosu Jego sługi? Kto chodzi w ciemnościach i nie ma światła, niech ufa imieniu PANA i opiera się na swoim Bogu.” — karta decyzji YELLOW poniżej.\n- הן כלכם קדחי אש מאזרי זיקות לכו ׀ באור אשכם ובזיקות בערתם מידי היתה־זאת לכם למעצבה תשכבון ׃ פ (werset jedenastym) oddano „Oto wy wszyscy, którzy rozpalacie ogień i opasujecie się iskrami: chodźcie w świetle waszego ognia i w iskrach, które rozpaliliście. Z mojej ręki stanie się to wam: w udręce się położycie.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale siedem razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisów ketiw/qere brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — list rozwodowy waszej matki (werset pierwszym)\nPropozycja: „Gdzie jest list rozwodowy waszej matki, którą odprawiłem?” (rekomenduję). Alternatywa: „Gdzie jest świadectwo rozwodu waszej matki?”. Uzasadnienie: אֵי זֶה סֵפֶר כְּרִיתוּת אִמְּכֶם אֲשֶׁר שִׁלַּחְתִּיהָ — obraz prawny odprawienia matki; sprzedaż za winy, nie z woli wierzyciela. Status: YELLOW.\n\n### YELLOW 2 — Czy moja ręka jest za krótka (werset drugim)\nPropozycja: „Czy moja ręka jest za krótka, aby odkupić?” (rekomenduję). Alternatywa: „Czy moja ręka skróciła się tak, że nie może odkupić?”. Uzasadnienie: הֲקָצוֹר קָצְרָה יָדִי מִפְּדוּת — idiom ręki za krótkiej do odkupienia. Status: YELLOW.\n\n### YELLOW 3 — moim upomnieniem wysuszam morze (werset drugim)\nPropozycja: „Oto moim upomnieniem wysuszam morze, rzeki czynię pustynią” (rekomenduję). Alternatywa: „Oto moją groźbą osuszam morze”. Uzasadnienie: הֵן בְּגַעֲרָתִי אַחֲרִיב יָם אָשִׂים נְהָרוֹת מִדְבָּר — גְּעָרָה jako upomnienie, nagana. Status: YELLOW.\n\n### YELLOW 4 — Ubieram niebiosa w czerń (werset trzecim)\nPropozycja: „Ubieram niebiosa w czerń i wór czynię ich okryciem” (rekomenduję). Alternatywa: „Okrywam niebiosa ciemnością”. Uzasadnienie: אַלְבִּישׁ שָׁמַיִם קַדְרוּת וְשַׂק אָשִׂים כְּסוּתָם — קַדְרוּת jako czerń, żałobna ciemność. Status: YELLOW.\n\n### YELLOW 5 — język uczniów (werset czwartym)\nPropozycja: „dał mi język uczniów, abym umiał pokrzepić strudzonego słowem” (rekomenduję). Alternatywa: „dał mi język uczonych”. Uzasadnienie: לְשׁוֹן לִמּוּדִים — לִמּוּדִים jako uczniowie, pouczeni; לָעוּת słowo rzadkie, oddane jako pokrzepienie strudzonego. Status: YELLOW.\n\n### YELLOW 6 — nie zbuntowałem się (werset piątym)\nPropozycja: „a ja się nie zbuntowałem, nie cofnąłem się wstecz” (rekomenduję). Alternatywa: „a ja nie byłem oporny”. Uzasadnienie: וְאָנֹכִי לֹא מָרִיתִי אָחוֹר לֹא נְסוּגֹתִי — posłuszeństwo sługi bez cofania się. Status: YELLOW.\n\n### YELLOW 7 — policzki wyrywającym (werset szóstym)\nPropozycja: „Plecy oddałem bijącym, a policzki wyrywającym” (rekomenduję). Alternatywa: „policzki tym, którzy wyrywają brodę” (dopełnienie dopowiedziane). Uzasadnienie: וּלְחָיַי לְמֹרְטִים — tekst nie nazywa brody; bez dopisywania treści zostawiono samo wyrywanie. Status: YELLOW.\n\n### YELLOW 8 — twarz jak krzemień (werset siódmym)\nPropozycja: „uczyniłem twarz jak krzemień i wiem, że nie będę zawstydzony” (rekomenduję). Alternatywa: „uczyniłem twarz twardą jak skała”. Uzasadnienie: שַׂמְתִּי פָנַי כַּחַלָּמִישׁ — חַלָּמִישׁ jako krzemień, twardy kamień. Status: YELLOW.\n\n### YELLOW 9 — panem mojej sprawy (werset ósmym)\nPropozycja: „Kto jest panem mojej sprawy? Niech przystąpi do mnie” (rekomenduję). Alternatywa: „Kto jest moim przeciwnikiem w sporze?”. Uzasadnienie: מִי־בַעַל מִשְׁפָּטִי יִגַּשׁ אֵלָי — בַּעַל מִשְׁפָּט jako strona sporu sądowego. Status: YELLOW.\n\n### YELLOW 10 — Kto mnie potępi (werset dziewiątym)\nPropozycja: „Oto mój Pan, PAN, mi pomaga. Kto mnie potępi?” (rekomenduję). Alternatywa: „Kto ogłosi mnie winnym?”. Uzasadnienie: מִי־הוּא יַרְשִׁיעֵנִי — יַרְשִׁיעַ jako ogłoszenie winnym, potępienie. Status: YELLOW.\n\n### YELLOW 11 — chodzi w ciemnościach (werset dziesiątym)\nPropozycja: „Kto chodzi w ciemnościach i nie ma światła, niech ufa imieniu PANA” (rekomenduję). Alternatywa: „Kto chodzi w mroku bez blasku”. Uzasadnienie: אֲשֶׁר הָלַךְ חֲשֵׁכִים וְאֵין נֹגַהּ לוֹ יִבְטַח בְּשֵׁם יְהוָה — ufność zamiast własnego światła. Status: YELLOW.\n\n### YELLOW 12 — opasujecie się iskrami (werset jedenastym)\nPropozycja: „wy wszyscy, którzy rozpalacie ogień i opasujecie się iskrami” (rekomenduję). Alternatywa: „którzy otaczacie się płomieniami”. Uzasadnienie: קֹדְחֵי אֵשׁ מְאַזְּרֵי זִיקוֹת — opasanie iskrami jako własny ogień. Status: YELLOW.\n\n### YELLOW 13 — w udręce się położycie (werset jedenastym)\nPropozycja: „Z mojej ręki stanie się to wam: w udręce się położycie” (rekomenduję). Alternatywa: „w męce spoczniecie”. Uzasadnienie: מִיָּדִי הָיְתָה־זֹּאת לָכֶם לְמַעֲצֵבָה תִּשְׁכָּבוּן — מַעֲצֵבָה jako udręka, ból. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.50.1",
+      "id": "refl.ISA.50",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. „Budzi co rano moje ucho.” Pytanie: Czy słucham co rano jak uczeń, zanim zacznę mówić? Gest na dziś: Zacznij dzień od słuchania Słowa. Modlitwa: Otwórz moje ucho i daj mi język uczniów. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nSługa ma język uczniów i ucho budzone co rano. Plecy oddaje bijącym, twarz czyni jak krzemień, bo mój Pan, PAN, mu pomaga. Kto chodzi w ciemnościach, ma ufać imieniu PANA, a nie własnemu ogniowi.\n\nPytania: Czy słucham co rano jak uczeń? Czy w ciemności ufam imieniu PANA, czy rozpalam własny ogień? Czy pokrzepiam strudzonego słowem?\n\nGest na dziś: Pokrzep dziś jedną strudzoną osobę jednym dobrym słowem.\n\nModlitwa: PANIE, budź moje ucho co rano. Daj mi język uczniów i ufność w ciemności. Amen.\n\n---"
     }
   ],
   "variants": [],

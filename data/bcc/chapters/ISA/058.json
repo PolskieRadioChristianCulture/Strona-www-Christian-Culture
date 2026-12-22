@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 58",
   "expectedVerseCount": 14,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.57.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA50-ISA59"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/58/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/58/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
       "title": "Czy to jest post, który wybrałem?",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Post, który wybrałem",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Wtedy twoje światło",
+      "startVerse": 8,
+      "endVerse": 12
+    },
+    {
+      "title": "Szabat rozkoszą",
+      "startVerse": 13,
       "endVerse": 14
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.58.1",
       "number": 1,
-      "text": "Wołaj pełnym gardłem, nie oszczędzaj, podnieś głos jak róg i ogłoś Mojemu ludowi jego przestępstwo, a domowi Jakuba jego grzechy!",
+      "text": "Wołaj pełnym gardłem, nie oszczędzaj; podnieś swój głos jak róg i oznajmij Mojemu ludowi jego przestępstwo, a domowi Jakuba ich grzechy.",
       "sourceRefs": [
         "orig.ISA.58.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.58.2",
       "number": 2,
-      "text": "Mnie szukają dzień po dniu i pragną poznać Moje drogi, jak naród, który czyni sprawiedliwość i nie porzucił sądu swojego Boga; pytają Mnie o sprawiedliwe sądy, pragną bliskości Boga.",
+      "text": "A Mnie szukają dzień w dzień i pragną poznania Moich dróg, jak naród, który czynił sprawiedliwość i nie porzucił prawa swojego Boga; pytają Mnie o sprawiedliwe wyroki, pragną bliskości Boga.",
       "sourceRefs": [
         "orig.ISA.58.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.58.3",
       "number": 3,
-      "text": "Dlaczego pościliśmy, a nie widziałeś? Udręczyliśmy swoje dusze, a nie zauważyłeś? Oto w dniu waszego postu znajdujecie upodobanie i uciskacie wszystkich swoich robotników.",
+      "text": "Dlaczego pościliśmy, a nie widziałeś? Udręczyliśmy nasze dusze, a nie zauważyłeś? Oto w dniu waszego postu znajdujecie upodobanie i wszystkich waszych robotników uciskacie.",
       "sourceRefs": [
         "orig.ISA.58.3"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.58.5",
       "number": 5,
-      "text": "Czy taki jest post, który wybrałem: dzień, w którym człowiek dręczy swoją duszę? Czy po to, aby zginać głowę jak sitowie i słać wór i popiół? Czy to nazwiesz postem i dniem upodobania PANA?",
+      "text": "Czy taki ma być post, który wybieram: dzień, w którym człowiek dręczy swoją duszę? Czy chodzi o to, by zginać głowę jak sitowie i słać wór i popiół? Czy to nazwiesz postem i dniem upodobania PANA?",
       "sourceRefs": [
         "orig.ISA.58.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.58.6",
       "number": 6,
-      "text": "Czy nie to jest post, który wybrałem: rozwiązać więzy nieprawości, rozluźnić powrozy jarzma, wypuścić uciskanych wolno i złamać każde jarzmo?",
+      "text": "Czy nie taki jest post, który wybieram: rozwiązywać więzy nieprawości, rozluźniać powrozy jarzma, wypuszczać uciskanych na wolność i łamać każde jarzmo?",
       "sourceRefs": [
         "orig.ISA.58.6"
       ]
@@ -82,7 +97,7 @@
     {
       "id": "ISA.58.7",
       "number": 7,
-      "text": "Czy nie to: dzielić swój chleb z głodnym, wprowadzić do domu ubogich tułaczy, gdy widzisz nagiego, okryć go i nie ukrywać się przed swoim bliźnim?",
+      "text": "Czy nie chodzi o to, by łamać twój chleb dla głodnego i wprowadzać do domu ubogich tułaczy; gdy widzisz nagiego, okryć go i nie ukrywać się przed własnym ciałem?",
       "sourceRefs": [
         "orig.ISA.58.7"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.58.8",
       "number": 8,
-      "text": "Wtedy twoje światło wybuchnie jak zorza, a twoje uzdrowienie szybko zakwitnie; twoja sprawiedliwość pójdzie przed tobą, a chwała PANA będzie twoją tylną strażą.",
+      "text": "Wtedy twoje światło przebije się jak zorza, a twoje uzdrowienie szybko zakwitnie; twoja sprawiedliwość pójdzie przed tobą, a chwała PANA będzie cię osłaniać z tyłu.",
       "sourceRefs": [
         "orig.ISA.58.8"
       ]
@@ -98,7 +113,7 @@
     {
       "id": "ISA.58.9",
       "number": 9,
-      "text": "Wtedy będziesz wołał, a PAN odpowie; będziesz krzyczał, a On powie: Oto Ja jestem! Jeśli usuniesz spośród siebie jarzmo, wskazywanie palcem i mowę nieprawości,",
+      "text": "Wtedy będziesz wołał, a PAN odpowie; będziesz wołał o pomoc, a On powie: Oto jestem. Jeśli usuniesz spośród siebie jarzmo, wskazywanie palcem i mowę nieprawości,",
       "sourceRefs": [
         "orig.ISA.58.9"
       ]
@@ -106,7 +121,7 @@
     {
       "id": "ISA.58.10",
       "number": 10,
-      "text": "jeśli oddasz głodnemu swoją duszę i nasycisz duszę utrapioną, wtedy twoje światło wzejdzie w ciemności, a twoja ciemność będzie jak południe.",
+      "text": "jeśli oddasz głodnemu to, czego pragnie twoja dusza, i nasycisz duszę udręczoną, wtedy twoje światło wzejdzie w ciemności, a twój mrok będzie jak południe.",
       "sourceRefs": [
         "orig.ISA.58.10"
       ]
@@ -114,7 +129,7 @@
     {
       "id": "ISA.58.11",
       "number": 11,
-      "text": "PAN będzie cię stale prowadził i nasyci twoją duszę w miejscach spalonych, wzmocni twoje kości; będziesz jak ogród nawodniony i jak źródło wody, którego wody nie zawodzą.",
+      "text": "PAN będzie cię stale prowadził i nasyci twoją duszę w spalonych miejscach, i wzmocni twoje kości; będziesz jak nawodniony ogród i jak źródło wody, którego wody nie zawodzą.",
       "sourceRefs": [
         "orig.ISA.58.11"
       ]
@@ -122,7 +137,7 @@
     {
       "id": "ISA.58.12",
       "number": 12,
-      "text": "Zbudują z ciebie dawne ruiny, podniesiesz fundamenty wielu pokoleń; nazwą cię naprawcą wyłomu, odnowicielem ścieżek do mieszkania.",
+      "text": "Odbudują przez ciebie dawne ruiny; podniesiesz fundamenty pokolenia po pokoleniu; nazwą cię naprawcą wyłomu, przywracającym ścieżki do mieszkania.",
       "sourceRefs": [
         "orig.ISA.58.12"
       ]
@@ -130,7 +145,7 @@
     {
       "id": "ISA.58.13",
       "number": 13,
-      "text": "Jeśli powstrzymasz nogę od szabatu, od czynienia swoich upodobań w Moim świętym dniu, i nazwiesz szabat rozkoszą, świętość PANA czcigodną, i uczcisz go, nie chodząc swoimi drogami, nie szukając swojego upodobania i nie mówiąc próżnych słów,",
+      "text": "Jeśli powstrzymasz swoją nogę od szabatu, od czynienia swoich upodobań w Moim świętym dniu, i nazwiesz szabat rozkoszą, a Świętego PANA czcigodnym, i uczcisz go, nie chodząc swoimi drogami, nie szukając swojego upodobania i nie mówiąc słowa,",
       "sourceRefs": [
         "orig.ISA.58.13"
       ]
@@ -138,7 +153,7 @@
     {
       "id": "ISA.58.14",
       "number": 14,
-      "text": "wtedy będziesz się rozkoszował PANEM, a Ja posadzę cię na wyżynach ziemi i nakarmię dziedzictwem Jakuba, twojego ojca; bo usta PANA to powiedziały.",
+      "text": "wtedy będziesz się rozkoszował PANEM, a Ja posadzę cię na wyżynach ziemi i nakarmię cię dziedzictwem Jakuba, twojego ojca; bo usta PANA to powiedziały.",
       "sourceRefs": [
         "orig.ISA.58.14"
       ]
@@ -148,86 +163,86 @@
     {
       "id": "orig.ISA.58.1",
       "verseNumber": 1,
-      "text": "קְרָא בְגָרוֹן אַל תַּחְשֹׂךְ כַּשּׁוֹפָר הָרֵם קוֹלֶךָ וְהַגֵּד לְעַמִּי פִּשְׁעָם וּלְבֵית יַעֲקֹב חַטֹּאתָם ׃ Lematy: קְרָא (7121); בְגָרוֹן (b/1627); אַל (408); תַּחְשֹׂךְ (2820); כַּשּׁוֹפָר (k/7782); הָרֵם (7311 a); קוֹלֶךָ (6963 a); וְהַגֵּד (c/5046); לְעַמִּי (l/5971 a); פִּשְׁעָם (6588); וּלְבֵית (c/l/1004 b); יַעֲקֹב (3290); חַטֹּאתָם (2403 b)."
+      "text": "קְרָ֤א בְגָרוֹן֙ אַל־תַּחְשֹׂ֔ךְ כַּשּׁוֹפָ֖ר הָרֵ֣ם קוֹלֶ֑ךָ וְהַגֵּ֤ד לְעַמִּי֙ פִּשְׁעָ֔ם וּלְבֵ֥ית יַעֲקֹ֖ב חַטֹּאתָֽם ׃ Lematy: קְרָ֤א (7121; HVqv2ms); בְגָרוֹן֙ (b/1627; HR/Ncmsa); אַל (408; HTn); תַּחְשֹׂ֔ךְ (2820; HVqj2ms); כַּשּׁוֹפָ֖ר (k/7782; HRd/Ncmsa); הָרֵ֣ם (7311 a; HVhv2ms); קוֹלֶ֑ךָ (6963 a; HNcmsc/Sp2ms); וְהַגֵּ֤ד (c/5046; HC/Vhv2ms); לְעַמִּי֙ (l/5971 a; HR/Ncmsc/Sp1cs); פִּשְׁעָ֔ם (6588; HNcmsc/Sp3mp); וּלְבֵ֥ית (c/l/1004 b; HC/R/Ncmsc); יַעֲקֹ֖ב (3290; HNp); חַטֹּאתָֽם (2403 b; HNcfpc/Sp3mp)."
     },
     {
       "id": "orig.ISA.58.2",
       "verseNumber": 2,
-      "text": "וְאוֹתִי יוֹם יוֹם יִדְרֹשׁוּן וְדַעַת דְּרָכַי יֶחְפָּצוּן כְּגוֹי אֲשֶׁר צְדָקָה עָשָׂה וּמִשְׁפַּט אֱלֹהָיו לֹא עָזָב יִשְׁאָלוּנִי מִשְׁפְּטֵי צֶדֶק קִרְבַת אֱלֹהִים יֶחְפָּצוּן ׃ Lematy: וְאוֹתִי (c/853); יוֹם (3117); יוֹם (3117); יִדְרֹשׁוּן (1875); וְדַעַת (c/1847); דְּרָכַי (1870); יֶחְפָּצוּן (2654 a); כְּגוֹי (k/1471 a); אֲשֶׁר (834 a); צְדָקָה (6666); עָשָׂה (6213 a); וּמִשְׁפַּט (c/4941); אֱלֹהָיו (430); לֹא (3808); עָזָב (5800 a); יִשְׁאָלוּנִי (7592); מִשְׁפְּטֵי (4941); צֶדֶק (6664); קִרְבַת (7132); אֱלֹהִים (430); יֶחְפָּצוּן (2654 a)."
+      "text": "וְאוֹתִ֗י י֥וֹם יוֹם֙ יִדְרֹשׁ֔וּן וְדַ֥עַת דְּרָכַ֖י יֶחְפָּצ֑וּן כְּג֞וֹי אֲשֶׁר־צְדָקָ֣ה עָשָׂ֗ה וּמִשְׁפַּ֤ט אֱלֹהָיו֙ לֹ֣א עָזָ֔ב יִשְׁאָל֨וּנִי֙ מִשְׁפְּטֵי־צֶ֔דֶק קִרְבַ֥ת אֱלֹהִ֖ים יֶחְפָּצֽוּן ׃ Lematy: וְאוֹתִ֗י (c/853; HC/To/Sp1cs); י֥וֹם (3117; HNcmsa); יוֹם֙ (3117; HNcmsa); יִדְרֹשׁ֔וּן (1875; HVqi3mp/Sn); וְדַ֥עַת (c/1847; HC/Ncfsc); דְּרָכַ֖י (1870; HNcbpc/Sp1cs); יֶחְפָּצ֑וּן (2654 a; HVqi3mp/Sn); כְּג֞וֹי (k/1471 a; HR/Ncmsa); אֲשֶׁר (834 a; HTr); צְדָקָ֣ה (6666; HNcfsa); עָשָׂ֗ה (6213 a; HVqp3ms); וּמִשְׁפַּ֤ט (c/4941; HC/Ncmsc); אֱלֹהָיו֙ (430; HNcmpc/Sp3ms); לֹ֣א (3808; HTn); עָזָ֔ב (5800 a; HVqp3ms); יִשְׁאָל֨וּנִי֙ (7592; HVqi3mp/Sp1cs); מִשְׁפְּטֵי (4941; HNcmpc); צֶ֔דֶק (6664; HNcmsa); קִרְבַ֥ת (7132; HNcfsc); אֱלֹהִ֖ים (430; HNcmpa); יֶחְפָּצֽוּן (2654 a; HVqi3mp/Sn)."
     },
     {
       "id": "orig.ISA.58.3",
       "verseNumber": 3,
-      "text": "לָמָּה צַּמְנוּ וְלֹא רָאִיתָ עִנִּינוּ נַפְשֵׁנוּ וְלֹא תֵדָע הֵן בְּיוֹם צֹמְכֶם תִּמְצְאוּ חֵפֶץ וְכָל עַצְּבֵיכֶם תִּנְגֹּשׂוּ ׃ Lematy: לָמָּה (l/4100); צַּמְנוּ (6684); וְלֹא (c/3808); רָאִיתָ (7200); עִנִּינוּ (6031 b); נַפְשֵׁנוּ (5315); וְלֹא (c/3808); תֵדָע (3045); הֵן (2005); בְּיוֹם (b/3117); צֹמְכֶם (6685); תִּמְצְאוּ (4672); חֵפֶץ (2656); וְכָל (c/3605); עַצְּבֵיכֶם (6092); תִּנְגֹּשׂוּ (5065)."
+      "text": "לָ֤מָּה צַּ֨מְנוּ֙ וְלֹ֣א רָאִ֔יתָ עִנִּ֥ינוּ נַפְשֵׁ֖נוּ וְלֹ֣א תֵדָ֑ע הֵ֣ן בְּי֤וֹם צֹֽמְכֶם֙ תִּמְצְאוּ־חֵ֔פֶץ וְכָל־עַצְּבֵיכֶ֖ם תִּנְגֹּֽשׂוּ ׃ Lematy: לָ֤מָּה (l/4100; HR/Ti); צַּ֨מְנוּ֙ (6684; HVqp1cp); וְלֹ֣א (c/3808; HC/Tn); רָאִ֔יתָ (7200; HVqp2ms); עִנִּ֥ינוּ (6031 b; HVpp1cp); נַפְשֵׁ֖נוּ (5315; HNcbsc/Sp1cp); וְלֹ֣א (c/3808; HC/Tn); תֵדָ֑ע (3045; HVqi2ms); הֵ֣ן (2005; HTm); בְּי֤וֹם (b/3117; HR/Ncmsc); צֹֽמְכֶם֙ (6685; HNcmsc/Sp2mp); תִּמְצְאוּ (4672; HVqi2mp); חֵ֔פֶץ (2656; HNcmsa); וְכָל (c/3605; HC/Ncmsc); עַצְּבֵיכֶ֖ם (6092; HNcmpc/Sp2mp); תִּנְגֹּֽשׂוּ (5065; HVqi2mp)."
     },
     {
       "id": "orig.ISA.58.4",
       "verseNumber": 4,
-      "text": "הֵן לְרִיב וּמַצָּה תָּצוּמוּ וּלְהַכּוֹת בְּאֶגְרֹף רֶשַׁע לֹא תָצוּמוּ כַיּוֹם לְהַשְׁמִיעַ בַּמָּרוֹם קוֹלְכֶם ׃ Lematy: הֵן (2005); לְרִיב (l/7379); וּמַצָּה (c/4683); תָּצוּמוּ (6684); וּלְהַכּוֹת (c/l/5221); בְּאֶגְרֹף (b/106); רֶשַׁע (7562); לֹא (3808); תָצוּמוּ (6684); כַיּוֹם (k/3117); לְהַשְׁמִיעַ (l/8085); בַּמָּרוֹם (b/4791); קוֹלְכֶם (6963 a)."
+      "text": "הֵ֣ן לְרִ֤יב וּמַצָּה֙ תָּצ֔וּמוּ וּלְהַכּ֖וֹת בְּאֶגְרֹ֣ף רֶ֑שַׁע לֹא־תָצ֣וּמוּ כַיּ֔וֹם לְהַשְׁמִ֥יעַ בַּמָּר֖וֹם קוֹלְכֶֽם ׃ Lematy: הֵ֣ן (2005; HTm); לְרִ֤יב (l/7379; HR/Ncbsa); וּמַצָּה֙ (c/4683; HC/Ncfsa); תָּצ֔וּמוּ (6684; HVqi2mp); וּלְהַכּ֖וֹת (c/l/5221; HC/R/Vhc); בְּאֶגְרֹ֣ף (b/106; HR/Ncmsc); רֶ֑שַׁע (7562; HNcmsa); לֹא (3808; HTn); תָצ֣וּמוּ (6684; HVqi2mp); כַיּ֔וֹם (k/3117; HRd/Ncmsa); לְהַשְׁמִ֥יעַ (l/8085; HR/Vhc); בַּמָּר֖וֹם (b/4791; HRd/Ncmsa); קוֹלְכֶֽם (6963 a; HNcmsc/Sp2mp)."
     },
     {
       "id": "orig.ISA.58.5",
       "verseNumber": 5,
-      "text": "הֲכָזֶה יִהְיֶה צוֹם אֶבְחָרֵהוּ יוֹם עַנּוֹת אָדָם נַפְשׁוֹ הֲלָכֹף כְּאַגְמֹן רֹאשׁוֹ וְשַׂק וָאֵפֶר יַצִּיעַ הֲלָזֶה תִּקְרָא צוֹם וְיוֹם רָצוֹן לַיהוָה ׃ Lematy: הֲכָזֶה (i/k/2088); יִהְיֶה (1961); צוֹם (6685); אֶבְחָרֵהוּ (977); יוֹם (3117); עַנּוֹת (6031 b); אָדָם (120); נַפְשׁוֹ (5315); הֲלָכֹף (i/l/3721); כְּאַגְמֹן (k/100); רֹאשׁוֹ (7218 a); וְשַׂק (c/8242); וָאֵפֶר (c/665); יַצִּיעַ (3331); הֲלָזֶה (i/l/2088); תִּקְרָא (7121); צוֹם (6685); וְיוֹם (c/3117); רָצוֹן (7522); לַיהוָה (l/3068)."
+      "text": "הֲכָזֶ֗ה יִֽהְיֶה֙ צ֣וֹם אֶבְחָרֵ֔הוּ י֛וֹם עַנּ֥וֹת אָדָ֖ם נַפְשׁ֑וֹ הֲלָכֹ֨ף כְּאַגְמֹ֜ן רֹאשׁ֗וֹ וְשַׂ֤ק וָאֵ֨פֶר֙ יַצִּ֔יעַ הֲלָזֶה֙ תִּקְרָא־צ֔וֹם וְי֥וֹם רָצ֖וֹן לַיהוָֽה ׃ Lematy: הֲכָזֶ֗ה (i/k/2088; HTi/R/Pdxms); יִֽהְיֶה֙ (1961; HVqi3ms); צ֣וֹם (6685; HNcmsa); אֶבְחָרֵ֔הוּ (977; HVqi1cs/Sp3ms); י֛וֹם (3117; HNcmsc); עַנּ֥וֹת (6031 b; HVpc); אָדָ֖ם (120; HNcmsa); נַפְשׁ֑וֹ (5315; HNcbsc/Sp3ms); הֲלָכֹ֨ף (i/l/3721; HTi/R/Vqc); כְּאַגְמֹ֜ן (k/100; HR/Ncmsa); רֹאשׁ֗וֹ (7218 a; HNcmsc/Sp3ms); וְשַׂ֤ק (c/8242; HC/Ncmsa); וָאֵ֨פֶר֙ (c/665; HC/Ncmsa); יַצִּ֔יעַ (3331; HVhi3ms); הֲלָזֶה֙ (i/l/2088; HTi/R/Pdxms); תִּקְרָא (7121; HVqi2ms); צ֔וֹם (6685; HNcmsa); וְי֥וֹם (c/3117; HC/Ncmsc); רָצ֖וֹן (7522; HNcmsa); לַיהוָֽה (l/3068; HR/Np)."
     },
     {
       "id": "orig.ISA.58.6",
       "verseNumber": 6,
-      "text": "הֲלוֹא זֶה צוֹם אֶבְחָרֵהוּ פַּתֵּחַ חַרְצֻבּוֹת רֶשַׁע הַתֵּר אֲגֻדּוֹת מוֹטָה וְשַׁלַּח רְצוּצִים חָפְשִׁים וְכָל מוֹטָה תְּנַתֵּקוּ ׃ Lematy: הֲלוֹא (i/3808); זֶה (2088); צוֹם (6685); אֶבְחָרֵהוּ (977); פַּתֵּחַ (6605 a); חַרְצֻבּוֹת (2784); רֶשַׁע (7562); הַתֵּר (5425 b); אֲגֻדּוֹת (92); מוֹטָה (4133); וְשַׁלַּח (c/7971); רְצוּצִים (7533); חָפְשִׁים (2670); וְכָל (c/3605); מוֹטָה (4133); תְּנַתֵּקוּ (5423)."
+      "text": "הֲל֣וֹא זֶה֮ צ֣וֹם אֶבְחָרֵהוּ֒ פַּתֵּ֨חַ֙ חַרְצֻבּ֣וֹת רֶ֔שַׁע הַתֵּ֖ר אֲגֻדּ֣וֹת מוֹטָ֑ה וְשַׁלַּ֤ח רְצוּצִים֙ חָפְשִׁ֔ים וְכָל־מוֹטָ֖ה תְּנַתֵּֽקוּ ׃ Lematy: הֲל֣וֹא (i/3808; HTi/Tn); זֶה֮ (2088; HPdxms); צ֣וֹם (6685; HNcmsa); אֶבְחָרֵהוּ֒ (977; HVqi1cs/Sp3ms); פַּתֵּ֨חַ֙ (6605 a; HVpa); חַרְצֻבּ֣וֹת (2784; HNcfpc); רֶ֔שַׁע (7562; HNcmsa); הַתֵּ֖ר (5425 b; HVha); אֲגֻדּ֣וֹת (92; HNcfpc); מוֹטָ֑ה (4133; HNcfsa); וְשַׁלַּ֤ח (c/7971; HC/Vpa); רְצוּצִים֙ (7533; HVqsmpa); חָפְשִׁ֔ים (2670; HAampa); וְכָל (c/3605; HC/Ncmsc); מוֹטָ֖ה (4133; HNcfsa); תְּנַתֵּֽקוּ (5423; HVpi2mp)."
     },
     {
       "id": "orig.ISA.58.7",
       "verseNumber": 7,
-      "text": "הֲלוֹא פָרֹס לָרָעֵב לַחְמֶךָ וַעֲנִיִּים מְרוּדִים תָּבִיא בָיִת כִּי תִרְאֶה עָרֹם וְכִסִּיתוֹ וּמִבְּשָׂרְךָ לֹא תִתְעַלָּם ׃ Lematy: הֲלוֹא (i/3808); פָרֹס (6536); לָרָעֵב (l/7457); לַחְמֶךָ (3899); וַעֲנִיִּים (c/6041); מְרוּדִים (4788); תָּבִיא (935); בָיִת (1004 b); כִּי (3588 a); תִרְאֶה (7200); עָרֹם (6174); וְכִסִּיתוֹ (c/3680); וּמִבְּשָׂרְךָ (c/m/1320); לֹא (3808); תִתְעַלָּם (5956)."
+      "text": "הֲל֨וֹא פָרֹ֤ס לָֽרָעֵב֙ לַחְמֶ֔ךָ וַעֲנִיִּ֥ים מְרוּדִ֖ים תָּ֣בִיא בָ֑יִת כִּֽי־תִרְאֶ֤ה עָרֹם֙ וְכִסִּית֔וֹ וּמִבְּשָׂרְךָ֖ לֹ֥א תִתְעַלָּֽם ׃ Lematy: הֲל֨וֹא (i/3808; HTi/Tn); פָרֹ֤ס (6536; HVqa); לָֽרָעֵב֙ (l/7457; HRd/Aamsa); לַחְמֶ֔ךָ (3899; HNcbsc/Sp2ms); וַעֲנִיִּ֥ים (c/6041; HC/Aampa); מְרוּדִ֖ים (4788; HNcmpa); תָּ֣בִיא (935; HVhi2ms); בָ֑יִת (1004 b; HNcmsa); כִּֽי (3588 a; HC); תִרְאֶ֤ה (7200; HVqi2ms); עָרֹם֙ (6174; HAamsa); וְכִסִּית֔וֹ (c/3680; HC/Vpq2ms/Sp3ms); וּמִבְּשָׂרְךָ֖ (c/m/1320; HC/R/Ncmsc/Sp2ms); לֹ֥א (3808; HTn); תִתְעַלָּֽם (5956; HVti2ms)."
     },
     {
       "id": "orig.ISA.58.8",
       "verseNumber": 8,
-      "text": "אָז יִבָּקַע כַּשַּׁחַר אוֹרֶךָ וַאֲרֻכָתְךָ מְהֵרָה תִצְמָח וְהָלַךְ לְפָנֶיךָ צִדְקֶךָ כְּבוֹד יְהוָה יַאַסְפֶךָ ׃ Lematy: אָז (227 a); יִבָּקַע (1234); כַּשַּׁחַר (k/7837); אוֹרֶךָ (216); וַאֲרֻכָתְךָ (c/724); מְהֵרָה (4120); תִצְמָח (6779); וְהָלַךְ (c/1980); לְפָנֶיךָ (l/6440); צִדְקֶךָ (6664); כְּבוֹד (3519); יְהוָה (3068); יַאַסְפֶךָ (622)."
+      "text": "אָ֣ז יִבָּקַ֤ע כַּשַּׁ֨חַר֙ אוֹרֶ֔ךָ וַאֲרֻכָתְךָ֖ מְהֵרָ֣ה תִצְמָ֑ח וְהָלַ֤ךְ לְפָנֶ֨יךָ֙ צִדְקֶ֔ךָ כְּב֥וֹד יְהוָ֖ה יַאַסְפֶֽךָ ׃ Lematy: אָ֣ז (227 a; HD); יִבָּקַ֤ע (1234; HVNi3ms); כַּשַּׁ֨חַר֙ (k/7837; HRd/Ncmsa); אוֹרֶ֔ךָ (216; HNcbsc/Sp2ms); וַאֲרֻכָתְךָ֖ (c/724; HC/Ncfsc/Sp2ms); מְהֵרָ֣ה (4120; HNcfsa); תִצְמָ֑ח (6779; HVqi3fs); וְהָלַ֤ךְ (c/1980; HC/Vqq3ms); לְפָנֶ֨יךָ֙ (l/6440; HR/Ncbpc/Sp2ms); צִדְקֶ֔ךָ (6664; HNcmsc/Sp2ms); כְּב֥וֹד (3519; HNcbsc); יְהוָ֖ה (3068; HNp); יַאַסְפֶֽךָ (622; HVqi3ms/Sp2ms)."
     },
     {
       "id": "orig.ISA.58.9",
       "verseNumber": 9,
-      "text": "אָז תִּקְרָא וַיהוָה יַעֲנֶה תְּשַׁוַּע וְיֹאמַר הִנֵּנִי אִם תָּסִיר מִתּוֹכְךָ מוֹטָה שְׁלַח אֶצְבַּע וְדַבֶּר אָוֶן ׃ Lematy: אָז (227 a); תִּקְרָא (7121); וַיהוָה (c/3068); יַעֲנֶה (6030 b); תְּשַׁוַּע (7768); וְיֹאמַר (c/559); הִנֵּנִי (2005); אִם (518 a); תָּסִיר (5493); מִתּוֹכְךָ (m/8432); מוֹטָה (4133); שְׁלַח (7971); אֶצְבַּע (676); וְדַבֶּר (c/1696); אָוֶן (205)."
+      "text": "אָ֤ז תִּקְרָא֙ וַיהוָ֣ה יַעֲנֶ֔ה תְּשַׁוַּ֖ע וְיֹאמַ֣ר הִנֵּ֑נִי אִם־תָּסִ֤יר מִתּֽוֹכְךָ֙ מוֹטָ֔ה שְׁלַ֥ח אֶצְבַּ֖ע וְדַבֶּר־אָֽוֶן ׃ Lematy: אָ֤ז (227 a; HD); תִּקְרָא֙ (7121; HVqi2ms); וַיהוָ֣ה (c/3068; HC/Np); יַעֲנֶ֔ה (6030 b; HVqi3ms); תְּשַׁוַּ֖ע (7768; HVpi2ms); וְיֹאמַ֣ר (c/559; HC/Vqi3ms); הִנֵּ֑נִי (2005; HTm/Sp1cs); אִם (518 a; HC); תָּסִ֤יר (5493; HVhi2ms); מִתּֽוֹכְךָ֙ (m/8432; HR/Ncmsc/Sp2ms); מוֹטָ֔ה (4133; HNcfsa); שְׁלַ֥ח (7971; HVqc); אֶצְבַּ֖ע (676; HNcfsa); וְדַבֶּר (c/1696; HC/Vpa); אָֽוֶן (205; HNcmsa)."
     },
     {
       "id": "orig.ISA.58.10",
       "verseNumber": 10,
-      "text": "וְתָפֵק לָרָעֵב נַפְשֶׁךָ וְנֶפֶשׁ נַעֲנָה תַּשְׂבִּיעַ וְזָרַח בַּחֹשֶׁךְ אוֹרֶךָ וַאֲפֵלָתְךָ כַּצָּהֳרָיִם ׃ Lematy: וְתָפֵק (c/6329); לָרָעֵב (l/7457); נַפְשֶׁךָ (5315); וְנֶפֶשׁ (c/5315); נַעֲנָה (6031 b); תַּשְׂבִּיעַ (7646); וְזָרַח (c/2224); בַּחֹשֶׁךְ (b/2822); אוֹרֶךָ (216); וַאֲפֵלָתְךָ (c/653); כַּצָּהֳרָיִם (k/6672 a)."
+      "text": "וְתָפֵ֤ק לָֽרָעֵב֙ נַפְשֶׁ֔ךָ וְנֶ֥פֶשׁ נַעֲנָ֖ה תַּשְׂבִּ֑יעַ וְזָרַ֤ח בַּחֹ֨שֶׁךְ֙ אוֹרֶ֔ךָ וַאֲפֵלָתְךָ֖ כַּֽצָּהֳרָֽיִם ׃ Lematy: וְתָפֵ֤ק (c/6329; HC/Vhi2ms); לָֽרָעֵב֙ (l/7457; HRd/Aamsa); נַפְשֶׁ֔ךָ (5315; HNcbsc/Sp2ms); וְנֶ֥פֶשׁ (c/5315; HC/Ncbsc); נַעֲנָ֖ה (6031 b; HVNrfsa); תַּשְׂבִּ֑יעַ (7646; HVhi2ms); וְזָרַ֤ח (c/2224; HC/Vqq3ms); בַּחֹ֨שֶׁךְ֙ (b/2822; HRd/Ncmsa); אוֹרֶ֔ךָ (216; HNcbsc/Sp2ms); וַאֲפֵלָתְךָ֖ (c/653; HC/Ncfsc/Sp2ms); כַּֽצָּהֳרָֽיִם (k/6672 a; HRd/Ncmpa)."
     },
     {
       "id": "orig.ISA.58.11",
       "verseNumber": 11,
-      "text": "וְנָחֲךָ יְהוָה תָּמִיד וְהִשְׂבִּיעַ בְּצַחְצָחוֹת נַפְשֶׁךָ וְעַצְמֹתֶיךָ יַחֲלִיץ וְהָיִיתָ כְּגַן רָוֶה וּכְמוֹצָא מַיִם אֲשֶׁר לֹא יְכַזְּבוּ מֵימָיו ׃ Lematy: וְנָחֲךָ (c/5148); יְהוָה (3068); תָּמִיד (8548); וְהִשְׂבִּיעַ (c/7646); בְּצַחְצָחוֹת (b/6710); נַפְשֶׁךָ (5315); וְעַצְמֹתֶיךָ (c/6106); יַחֲלִיץ (2502 b); וְהָיִיתָ (c/1961); כְּגַן (k/1588); רָוֶה (7302); וּכְמוֹצָא (c/k/4161); מַיִם (4325); אֲשֶׁר (834 a); לֹא (3808); יְכַזְּבוּ (3576); מֵימָיו (4325)."
+      "text": "וְנָחֲךָ֣ יְהוָה֮ תָּמִיד֒ וְהִשְׂבִּ֤יעַ בְּצַחְצָחוֹת֙ נַפְשֶׁ֔ךָ וְעַצְמֹתֶ֖יךָ יַחֲלִ֑יץ וְהָיִ֨יתָ֙ כְּגַ֣ן רָוֶ֔ה וּכְמוֹצָ֣א מַ֔יִם אֲשֶׁ֥ר לֹא־יְכַזְּב֖וּ מֵימָֽיו ׃ Lematy: וְנָחֲךָ֣ (c/5148; HC/Vqq3ms/Sp2ms); יְהוָה֮ (3068; HNp); תָּמִיד֒ (8548; HNcmsa); וְהִשְׂבִּ֤יעַ (c/7646; HC/Vhq3ms); בְּצַחְצָחוֹת֙ (b/6710; HR/Ncfpa); נַפְשֶׁ֔ךָ (5315; HNcbsc/Sp2ms); וְעַצְמֹתֶ֖יךָ (c/6106; HC/Ncfpc/Sp2ms); יַחֲלִ֑יץ (2502 b; HVhi3ms); וְהָיִ֨יתָ֙ (c/1961; HC/Vqq2ms); כְּגַ֣ן (k/1588; HR/Ncbsa); רָוֶ֔ה (7302; HAamsa); וּכְמוֹצָ֣א (c/k/4161; HC/R/Ncmsc); מַ֔יִם (4325; HNcmpa); אֲשֶׁ֥ר (834 a; HTr); לֹא (3808; HTn); יְכַזְּב֖וּ (3576; HVpi3mp); מֵימָֽיו (4325; HNcmpc/Sp3ms)."
     },
     {
       "id": "orig.ISA.58.12",
       "verseNumber": 12,
-      "text": "וּבָנוּ מִמְּךָ חָרְבוֹת עוֹלָם מוֹסְדֵי דוֹר וָדוֹר תְּקוֹמֵם וְקֹרָא לְךָ גֹּדֵר פֶּרֶץ מְשֹׁבֵב נְתִיבוֹת לָשָׁבֶת ׃ Lematy: וּבָנוּ (c/1129); מִמְּךָ (4480 a); חָרְבוֹת (2723); עוֹלָם (5769); מוֹסְדֵי (4146); דוֹר (1755); וָדוֹר (c/1755); תְּקוֹמֵם (6965 b); וְקֹרָא (c/7121); לְךָ (l); גֹּדֵר (1443); פֶּרֶץ (6556); מְשֹׁבֵב (7725); נְתִיבוֹת (5410 b); לָשָׁבֶת (l/3427)."
+      "text": "וּבָנ֤וּ מִמְּךָ֙ חָרְב֣וֹת עוֹלָ֔ם מוֹסְדֵ֥י דוֹר־וָד֖וֹר תְּקוֹמֵ֑ם וְקֹרָ֤א לְךָ֙ גֹּדֵ֣ר פֶּ֔רֶץ מְשֹׁבֵ֥ב נְתִיב֖וֹת לָשָֽׁבֶת ׃ Lematy: וּבָנ֤וּ (c/1129; HC/Vqq3cp); מִמְּךָ֙ (4480 a; HR/Sp2ms); חָרְב֣וֹת (2723; HNcfpc); עוֹלָ֔ם (5769; HNcmsa); מוֹסְדֵ֥י (4146; HNcbpc); דוֹר (1755; HNcmsa); וָד֖וֹר (c/1755; HC/Ncmsa); תְּקוֹמֵ֑ם (6965 b; HVoi2ms); וְקֹרָ֤א (c/7121; HC/VPq3ms); לְךָ֙ (l; HR/Sp2ms); גֹּדֵ֣ר (1443; HVqrmsa); פֶּ֔רֶץ (6556; HNcmsa); מְשֹׁבֵ֥ב (7725; HVormsa); נְתִיב֖וֹת (5410 b; HNcbpa); לָשָֽׁבֶת (l/3427; HR/Vqc)."
     },
     {
       "id": "orig.ISA.58.13",
       "verseNumber": 13,
-      "text": "אִם תָּשִׁיב מִשַּׁבָּת רַגְלֶךָ עֲשׂוֹת חֲפָצֶיךָ בְּיוֹם קָדְשִׁי וְקָרָאתָ לַשַּׁבָּת עֹנֶג לִקְדוֹשׁ יְהוָה מְכֻבָּד וְכִבַּדְתּוֹ מֵעֲשׂוֹת דְּרָכֶיךָ מִמְּצוֹא חֶפְצְךָ וְדַבֵּר דָּבָר ׃ Lematy: אִם (518 a); תָּשִׁיב (7725); מִשַּׁבָּת (m/7676); רַגְלֶךָ (7272); עֲשׂוֹת (6213 a); חֲפָצֶיךָ (2656); בְּיוֹם (b/3117); קָדְשִׁי (6944); וְקָרָאתָ (c/7121); לַשַּׁבָּת (l/7676); עֹנֶג (6027); לִקְדוֹשׁ (l/6918); יְהוָה (3068); מְכֻבָּד (3513); וְכִבַּדְתּוֹ (c/3513); מֵעֲשׂוֹת (m/6213 a); דְּרָכֶיךָ (1870); מִמְּצוֹא (m/4672); חֶפְצְךָ (2656); וְדַבֵּר (c/1696); דָּבָר (1697)."
+      "text": "אִם־תָּשִׁ֤יב מִשַּׁבָּת֙ רַגְלֶ֔ךָ עֲשׂ֥וֹת חֲפָצֶ֖יךָ בְּי֣וֹם קָדְשִׁ֑י וְקָרָ֨אתָ לַשַּׁבָּ֜ת עֹ֗נֶג לִקְד֤וֹשׁ יְהוָה֙ מְכֻבָּ֔ד וְכִבַּדְתּוֹ֙ מֵעֲשׂ֣וֹת דְּרָכֶ֔יךָ מִמְּצ֥וֹא חֶפְצְךָ֖ וְדַבֵּ֥ר דָּבָֽר ׃ Lematy: אִם (518 a; HC); תָּשִׁ֤יב (7725; HVhi2ms); מִשַּׁבָּת֙ (m/7676; HR/Ncbsa); רַגְלֶ֔ךָ (7272; HNcfsc/Sp2ms); עֲשׂ֥וֹת (6213 a; HVqc); חֲפָצֶ֖יךָ (2656; HNcmpc/Sp2ms); בְּי֣וֹם (b/3117; HR/Ncmsc); קָדְשִׁ֑י (6944; HNcmsc/Sp1cs); וְקָרָ֨אתָ (c/7121; HC/Vqq2ms); לַשַּׁבָּ֜ת (l/7676; HRd/Ncbsa); עֹ֗נֶג (6027; HNcmsa); לִקְד֤וֹשׁ (l/6918; HR/Aamsc); יְהוָה֙ (3068; HNp); מְכֻבָּ֔ד (3513; HVPsmsa); וְכִבַּדְתּוֹ֙ (c/3513; HC/Vpq2ms/Sp3ms); מֵעֲשׂ֣וֹת (m/6213 a; HR/Vqc); דְּרָכֶ֔יךָ (1870; HNcbpc/Sp2ms); מִמְּצ֥וֹא (m/4672; HR/Vqc); חֶפְצְךָ֖ (2656; HNcmsc/Sp2ms); וְדַבֵּ֥ר (c/1696; HC/Vpc); דָּבָֽר (1697; HNcmsa)."
     },
     {
       "id": "orig.ISA.58.14",
       "verseNumber": 14,
-      "text": "אָז תִּתְעַנַּג עַל יְהוָה וְהִרְכַּבְתִּיךָ עַל בָּמֳותֵי אָרֶץ וְהַאֲכַלְתִּיךָ נַחֲלַת יַעֲקֹב אָבִיךָ כִּי פִּי יְהוָה דִּבֵּר ׃ Lematy: אָז (227 a); תִּתְעַנַּג (6026); עַל (5921 a); יְהוָה (3068); וְהִרְכַּבְתִּיךָ (c/7392); עַל (5921 a); בָּמֳותֵי (1116); אָרֶץ (776); וְהַאֲכַלְתִּיךָ (c/398); נַחֲלַת (5159); יַעֲקֹב (3290); אָבִיךָ (1); כִּי (3588 a); פִּי (6310); יְהוָה (3068); דִּבֵּר (1696)."
+      "text": "אָ֗ז תִּתְעַנַּג֙ עַל־יְהוָ֔ה וְהִרְכַּבְתִּ֖יךָ עַל־בָּ֣מֳותֵי אָ֑רֶץ וְהַאֲכַלְתִּ֗יךָ נַחֲלַת֙ יַעֲקֹ֣ב אָבִ֔יךָ כִּ֛י פִּ֥י יְהוָ֖ה דִּבֵּֽר ׃ ס Lematy: אָ֗ז (227 a; HD); תִּתְעַנַּג֙ (6026; HVti2ms); עַל (5921 a; HR); יְהוָ֔ה (3068; HNp); וְהִרְכַּבְתִּ֖יךָ (c/7392; HC/Vhq1cs/Sp2ms); עַל (5921 a; HR); בָּ֣מֳותֵי (1116; HNcfpc); אָ֑רֶץ (776; HNcbsa); וְהַאֲכַלְתִּ֗יךָ (c/398; HC/Vhq1cs/Sp2ms); נַחֲלַת֙ (5159; HNcfsc); יַעֲקֹ֣ב (3290; HNp); אָבִ֔יךָ (1; HNcmsc/Sp2ms); כִּ֛י (3588 a; HC); פִּ֥י (6310; HNcmsc); יְהוָ֖ה (3068; HNp); דִּבֵּֽר (1696; HVpp3ms)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.58.1",
+      "id": "study.ISA.58",
       "title": "Warstwa Głębia",
-      "text": "Lud szuka Boga dzień po dniu, lecz post łączy z uciskiem robotników, sporem i pięścią; Bóg odrzuca post jako samoudręczenie bez sprawiedliwości. Prawdziwy post jest społeczny: więzy nieprawości rozwiązane, jarzma złamane, chleb dzielony, tułacze w domu, nagi okryty. Obietnice są obrazowe: światło jak zorza, uzdrowienie zakwitające, chwała PANA jako tylna straż, ogród nawodniony i naprawca wyłomu. Szabat nazwany rozkoszą i czcigodną świętością PANA; rozkoszowanie się PANEM zastępuje szukanie własnego upodobania. Karty decyzji עַצְּבֵיכֶם (werset trzeci). A) „swoich robotników” (rekomenduję; uciskani pracownicy w dniu postu) czy B) „swoich dłużników” (inny odcień zależności)? Status: YELLOW. תָּפֵק לָרָעֵב נַפְשֶׁךָ (werset dziesiąty). A) „jeśli oddasz głodnemu swoją duszę” (rekomenduję; dosłowna dusza jako własne życie) czy B) „jeśli dasz głodnemu to, czego pragniesz” (wyjaśniająco)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 14; wersety Przekładu: 14; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: prawdziwy post: rozwiązać więzy nieprawości, łamać chleb dla głodnego, światło jak zorza i szabat jako rozkosz.\n- קרא בגרון אל־תחשך כשופר הרם קולך והגד לעמי פשעם ולבית יעקב חטאתם ׃ (werset pierwszym) oddano „Wołaj pełnym gardłem, nie oszczędzaj; podnieś swój głos jak róg i oznajmij Mojemu ludowi jego przestępstwo, a domowi Jakuba ich grzechy.” — karta decyzji YELLOW poniżej.\n- ואותי יום יום ידרשון ודעת דרכי יחפצון כגוי אשר־צדקה עשה ומשפט אלהיו לא עזב ישאלוני משפטי־צדק קרבת אלהים יחפצון ׃ (werset drugim) oddano „A Mnie szukają dzień w dzień i pragną poznania Moich dróg, jak naród, który czynił sprawiedliwość i nie porzucił prawa swojego Boga; pytają Mnie o sprawiedliwe wyroki, pragną bliskości Boga.”.\n- למה צמנו ולא ראית ענינו נפשנו ולא תדע הן ביום צמכם תמצאו־חפץ וכל־עצביכם תנגשו ׃ (werset trzecim) oddano „Dlaczego pościliśmy, a nie widziałeś? Udręczyliśmy nasze dusze, a nie zauważyłeś? Oto w dniu waszego postu znajdujecie upodobanie i wszystkich waszych robotników uciskacie.” — karta decyzji YELLOW poniżej.\n- הן לריב ומצה תצומו ולהכות באגרף רשע לא־תצומו כיום להשמיע במרום קולכם ׃ (werset czwartym) oddano „Oto pościcie dla sporu i kłótni i aby bić pięścią nieprawości; nie pościcie dziś tak, aby wasz głos był słyszany na wysokości.”.\n- הכזה יהיה צום אבחרהו יום ענות אדם נפשו הלכף כאגמן ראשו ושק ואפר יציע הלזה תקרא־צום ויום רצון ליהוה ׃ (werset piątym) oddano „Czy taki ma być post, który wybieram: dzień, w którym człowiek dręczy swoją duszę? Czy chodzi o to, by zginać głowę jak sitowie i słać wór i popiół? Czy to nazwiesz postem i dniem upodobania PANA?”.\n- הלוא זה צום אבחרהו פתח חרצבות רשע התר אגדות מוטה ושלח רצוצים חפשים וכל־מוטה תנתקו ׃ (werset szóstym) oddano „Czy nie taki jest post, który wybieram: rozwiązywać więzy nieprawości, rozluźniać powrozy jarzma, wypuszczać uciskanych na wolność i łamać każde jarzmo?”.\n- הלוא פרס לרעב לחמך ועניים מרודים תביא בית כי־תראה ערם וכסיתו ומבשרך לא תתעלם ׃ (werset siódmym) oddano „Czy nie chodzi o to, by łamać twój chleb dla głodnego i wprowadzać do domu ubogich tułaczy; gdy widzisz nagiego, okryć go i nie ukrywać się przed własnym ciałem?” — karta decyzji YELLOW poniżej.\n- אז יבקע כשחר אורך וארכתך מהרה תצמח והלך לפניך צדקך כבוד יהוה יאספך ׃ (werset ósmym) oddano „Wtedy twoje światło przebije się jak zorza, a twoje uzdrowienie szybko zakwitnie; twoja sprawiedliwość pójdzie przed tobą, a chwała PANA będzie cię osłaniać z tyłu.” — karta decyzji YELLOW poniżej.\n- אז תקרא ויהוה יענה תשוע ויאמר הנני אם־תסיר מתוכך מוטה שלח אצבע ודבר־און ׃ (werset dziewiątym) oddano „Wtedy będziesz wołał, a PAN odpowie; będziesz wołał o pomoc, a On powie: Oto jestem. Jeśli usuniesz spośród siebie jarzmo, wskazywanie palcem i mowę nieprawości,”.\n- ותפק לרעב נפשך ונפש נענה תשביע וזרח בחשך אורך ואפלתך כצהרים ׃ (werset dziesiątym) oddano „jeśli oddasz głodnemu to, czego pragnie twoja dusza, i nasycisz duszę udręczoną, wtedy twoje światło wzejdzie w ciemności, a twój mrok będzie jak południe.” — karta decyzji YELLOW poniżej.\n- ונחך יהוה תמיד והשביע בצחצחות נפשך ועצמתיך יחליץ והיית כגן רוה וכמוצא מים אשר לא־יכזבו מימיו ׃ (werset jedenastym) oddano „PAN będzie cię stale prowadził i nasyci twoją duszę w spalonych miejscach, i wzmocni twoje kości; będziesz jak nawodniony ogród i jak źródło wody, którego wody nie zawodzą.”.\n- ובנו ממך חרבות עולם מוסדי דור־ודור תקומם וקרא לך גדר פרץ משבב נתיבות לשבת ׃ (werset dwunastym) oddano „Odbudują przez ciebie dawne ruiny; podniesiesz fundamenty pokolenia po pokoleniu; nazwą cię naprawcą wyłomu, przywracającym ścieżki do mieszkania.” — karta decyzji YELLOW poniżej.\n- אם־תשיב משבת רגלך עשות חפציך ביום קדשי וקראת לשבת ענג לקדוש יהוה מכבד וכבדתו מעשות דרכיך ממצוא חפצך ודבר דבר ׃ (werset trzynastym) oddano „Jeśli powstrzymasz swoją nogę od szabatu, od czynienia swoich upodobań w Moim świętym dniu, i nazwiesz szabat rozkoszą, a Świętego PANA czcigodnym, i uczcisz go, nie chodząc swoimi drogami, nie szukając swojego upodobania i nie mówiąc słowa,” — karta decyzji YELLOW poniżej.\n- אז תתענג על־יהוה והרכבתיך על־במותי ארץ והאכלתיך נחלת יעקב אביך כי פי יהוה דבר ׃ ס (werset czternastym) oddano „wtedy będziesz się rozkoszował PANEM, a Ja posadzę cię na wyżynach ziemi i nakarmię cię dziedzictwem Jakuba, twojego ojca; bo usta PANA to powiedziały.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale siedem razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisów ketiw/qere brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Wołaj pełnym gardłem (werset pierwszym)\nPropozycja: „Wołaj pełnym gardłem, nie oszczędzaj” (rekomenduję). Alternatywa: „Wołaj z gardła, nie wstrzymuj się”. Uzasadnienie: קְרָא בְגָרוֹן אַל־תַּחְשֹׂךְ — głos jak róg, bez oszczędzania. Status: YELLOW.\n\n### YELLOW 2 — wszystkich waszych robotników uciskacie (werset trzecim)\nPropozycja: „wszystkich waszych robotników uciskacie” (rekomenduję). Alternatywa: „wszystkich waszych dłużników uciskacie”. Uzasadnienie: וְכָל־עַצְּבֵיכֶם תִּנְגֹּשׂוּ — עַצְּבֵיכֶם jako robotnicy uciskani w dniu postu. Status: YELLOW.\n\n### YELLOW 3 — nie ukrywać się przed własnym ciałem (werset siódmym)\nPropozycja: „nie ukrywać się przed własnym ciałem” (rekomenduję). Alternatywa: „nie ukrywać się przed swoim bliźnim” (wyjaśniająco). Uzasadnienie: וּמִבְּשָׂרְךָ לֹא תִתְעַלָּם — dosłownie własne ciało, to jest krewni i bliscy; zachowano obraz oryginału. Status: YELLOW.\n\n### YELLOW 4 — chwała PANA będzie cię osłaniać z tyłu (werset ósmym)\nPropozycja: „chwała PANA będzie cię osłaniać z tyłu” (rekomenduję). Alternatywa: „chwała PANA będzie twoją tylną strażą”. Uzasadnienie: כְּבוֹד יְהוָה יַאַסְפֶךָ — יַאַסְפֶךָ zbierze cię, osłoni od tyłu jak tylna straż. Status: YELLOW.\n\n### YELLOW 5 — oddaj głodnemu to, czego pragnie twoja dusza (werset dziesiątym)\nPropozycja: „jeśli oddasz głodnemu to, czego pragnie twoja dusza” (rekomenduję). Alternatywa: „jeśli oddasz głodnemu swoją duszę” (dosłownie). Uzasadnienie: וְתָפֵק לָרָעֵב נַפְשֶׁךָ — נַפְשֶׁךָ twoja dusza, pragnienie; oddanie tego, czego sam pragniesz. Status: YELLOW.\n\n### YELLOW 6 — Odbudują przez ciebie dawne ruiny (werset dwunastym)\nPropozycja: „Odbudują przez ciebie dawne ruiny” (rekomenduję). Alternatywa: „Z ciebie odbudują dawne ruiny”. Uzasadnienie: וּבָנוּ מִמְּךָ חָרְבוֹת עוֹלָם — מִמְּךָ z ciebie, przez ciebie; naprawca wyłomu. Status: YELLOW.\n\n### YELLOW 7 — Świętego PANA czcigodnym i nie mówiąc słowa (werset trzynastym)\nPropozycja: „nazwiesz szabat rozkoszą, a Świętego PANA czcigodnym, i uczcisz go, nie chodząc swoimi drogami, nie szukając swojego upodobania i nie mówiąc słowa” (rekomenduję). Alternatywa: „świętość PANA czcigodną … i nie mówiąc próżnych słów” (wyjaśniająco). Uzasadnienie: לִקְדוֹשׁ יְהוָה מְכֻבָּד oraz וְדַבֵּר דָּבָר — bez dopisywania próżnych; szabat jako rozkosz. Status: YELLOW.\n\n### YELLOW 8 — posadzę cię na wyżynach ziemi (werset czternastym)\nPropozycja: „Ja posadzę cię na wyżynach ziemi” (rekomenduję). Alternatywa: „Ja sprawię, że będziesz jechał po wyżynach ziemi”. Uzasadnienie: וְהִרְכַּבְתִּיךָ עַל־בָּמֳתֵי אָרֶץ — forma בָּמֳתֵי oznaczona w pliku źródłowym jako anomalna, z notą o zapisie ketiw/qere względem BHS; w pliku WLC/OSHB nie ma osobnego elementu ketiw/qere, Przekład za tekstem pliku. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.58.1",
+      "id": "refl.ISA.58",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Post, który Bóg wybrał, mierzy się chlebem dla głodnego i wolnością uciskanych, nie tylko pustym żołądkiem. Pytania: Czy mój post rozwiązuje czyjeś więzy? Czy nazywam szabat rozkoszą? Gest na dziś: Podziel się dziś chlebem lub czasem z głodnym i powstrzymaj palec oskarżenia. Modlitwa: PANIE, naucz mnie postu, który wybrałeś, i niech moje światło wzejdzie w ciemności. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPost, który Bóg wybrał, mierzy się rozwiązanymi więzami, chlebem dla głodnego i wolnością uciskanych, nie tylko pustym żołądkiem. Wtedy światło przebija się jak zorza, a szabat staje się rozkoszą, nie ciężarem.\n\nPytania: Czy mój post rozwiązuje czyjeś więzy? Czy łamię chleb dla głodnego i nie ukrywam się przed własnym ciałem? Czy nazywam szabat rozkoszą?\n\nGest na dziś: Podziel się dziś chlebem lub czasem z głodnym, powstrzymaj palec oskarżenia i usuń jedno jarzmo, które możesz zdjąć z drugiego człowieka.\n\nModlitwa: PANIE, naucz mnie postu, który wybrałeś. Niech moje światło wzejdzie w ciemności, a szabat będzie dla mnie rozkoszą. Amen.\n\n---"
     }
   ],
   "variants": [],

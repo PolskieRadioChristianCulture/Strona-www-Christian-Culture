@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 62",
   "expectedVerseCount": 12,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.58.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA60-ISA66"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/62/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/62/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Nowe imię Syjonu i stróże na murach",
+      "title": "Nowe imię Syjonu",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Stróże na murach",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Przysięga o zbożu i moszczu",
+      "startVerse": 8,
+      "endVerse": 9
+    },
+    {
+      "title": "Przez bramy: Lud Święty",
+      "startVerse": 10,
       "endVerse": 12
     }
   ],
@@ -98,7 +113,7 @@
     {
       "id": "ISA.62.9",
       "number": 9,
-      "text": "Lecz ci, którzy je zebrali, będą je spożywać i chwalić PANA, a ci, którzy go zgromadzili, będą go pić na dziedzińcach mojej świętości.",
+      "text": "Lecz ci, którzy je zebrali, będą je spożywać i chwalić PANA, a ci, którzy go zgromadzili, będą go pić na dziedzińcach Mojej świętości.",
       "sourceRefs": [
         "orig.ISA.62.9"
       ]
@@ -132,76 +147,76 @@
     {
       "id": "orig.ISA.62.1",
       "verseNumber": 1,
-      "text": "לְמַעַן צִיּוֹן לֹא אֶחֱשֶׁה וּלְמַעַן יְרוּשָׁלִַם לֹא אֶשְׁקוֹט עַד ־ יֵצֵא כַנֹּגַהּ צִדְקָהּ וִישׁוּעָתָהּ כְּלַפִּיד יִבְעָר ׃ ləma‘an ṣiywōn lō’ ’eḥĕšeh wləma‘an yərwšālaim lō’ ’ešəqwōṭ ‘ad - yēṣē’ kanōgah ṣidəqāh wiyšw‘ātāh kəlapiyd yibə‘ār . Lematy: לְמַעַן (4616); צִיּוֹן (6726); לֹא (3808); אֶחֱשֶׁה (2814); וּלְמַעַן (c/4616); יְרוּשָׁלִַם (3389); לֹא (3808); אֶשְׁקוֹט (8252); עַד (5704); יֵצֵא (3318); כַנֹּגַהּ (k/5051); צִדְקָהּ (6664); וִישׁוּעָתָהּ (c/3444); כְּלַפִּיד (k/3940); יִבְעָר (1197 a)."
+      "text": "לְמַ֤עַן צִיּוֹן֙ לֹ֣א אֶחֱשֶׁ֔ה וּלְמַ֥עַן יְרוּשָׁלִַ֖ם לֹ֣א אֶשְׁק֑וֹט עַד־יֵצֵ֤א כַנֹּ֨גַהּ֙ צִדְקָ֔הּ וִישׁוּעָתָ֖הּ כְּלַפִּ֥יד יִבְעָֽר ׃ Lematy: לְמַ֤עַן (4616; HR); צִיּוֹן֙ (6726; HNp); לֹ֣א (3808; HTn); אֶחֱשֶׁ֔ה (2814; HVqi1cs); וּלְמַ֥עַן (c/4616; HC/R); יְרוּשָׁלִַ֖ם (3389; HNp); לֹ֣א (3808; HTn); אֶשְׁק֑וֹט (8252; HVqi1cs); עַד (5704; HR); יֵצֵ֤א (3318; HVqi3ms); כַנֹּ֨גַהּ֙ (k/5051; HRd/Ncfsa); צִדְקָ֔הּ (6664; HNcmsc/Sp3fs); וִישׁוּעָתָ֖הּ (c/3444; HC/Ncfsc/Sp3fs); כְּלַפִּ֥יד (k/3940; HR/Ncmsa); יִבְעָֽר (1197 a; HVqi3ms)."
     },
     {
       "id": "orig.ISA.62.2",
       "verseNumber": 2,
-      "text": "וְרָאוּ גוֹיִם צִדְקֵךְ וְכָל ־ מְלָכִים כְּבוֹדֵךְ וְקֹרָא לָךְ שֵׁם חָדָשׁ אֲשֶׁר פִּי יְהוָה יִקֳּבֶנּוּ ׃ wərā’w gwōyim ṣidəqēkə wəkāl - məlākiym kəbwōdēkə wəqōrā’ lākə šēm ḥādāš ’ăšer piy yəhwāh yiqŏbenw . Lematy: וְרָאוּ (c/7200); גוֹיִם (1471 a); צִדְקֵךְ (6664); וְכָל (c/3605); מְלָכִים (4428); כְּבוֹדֵךְ (3519); וְקֹרָא (c/7121); לָךְ (l); שֵׁם (8034); חָדָשׁ (2319); אֲשֶׁר (834 a); פִּי (6310); יְהוָה (3068); יִקֳּבֶנּוּ (5344 a)."
+      "text": "וְרָא֤וּ גוֹיִם֙ צִדְקֵ֔ךְ וְכָל־מְלָכִ֖ים כְּבוֹדֵ֑ךְ וְקֹ֤רָא לָךְ֙ שֵׁ֣ם חָדָ֔שׁ אֲשֶׁ֛ר פִּ֥י יְהוָ֖ה יִקֳּבֶֽנּוּ ׃ Lematy: וְרָא֤וּ (c/7200; HC/Vqq3cp); גוֹיִם֙ (1471 a; HNcmpa); צִדְקֵ֔ךְ (6664; HNcmsc/Sp2fs); וְכָל (c/3605; HC/Ncmsc); מְלָכִ֖ים (4428; HNcmpa); כְּבוֹדֵ֑ךְ (3519; HNcbsc/Sp2fs); וְקֹ֤רָא (c/7121; HC/VPq3ms); לָךְ֙ (l; HR/Sp2fs); שֵׁ֣ם (8034; HNcmsa); חָדָ֔שׁ (2319; HAamsa); אֲשֶׁ֛ר (834 a; HTr); פִּ֥י (6310; HNcmsc); יְהוָ֖ה (3068; HNp); יִקֳּבֶֽנּוּ (5344 a; HVqi3ms/Sp3ms)."
     },
     {
       "id": "orig.ISA.62.3",
       "verseNumber": 3,
-      "text": "וְהָיִיתְ עֲטֶרֶת תִּפְאֶרֶת בְּיַד ־ יְהוָה וצנוף וּצְנִיף מְלוּכָה בְּכַף ־ אֱלֹהָיִךְ ׃ wəhāyiytə ‘ăṭeret tipə’eret bəyad - yəhwāh wṣnwp wṣəniyp məlwkāh bəkap - ’ĕlōhāyikə . Lematy: וְהָיִיתְ (c/1961); עֲטֶרֶת (5850); תִּפְאֶרֶת (8597); בְּיַד (b/3027); יְהוָה (3068); וצנוף (c/6797); וּצְנִיף (c/6797); מְלוּכָה (4410); בְּכַף (b/3709); אֱלֹהָיִךְ (430)."
+      "text": "וְהָיִ֛יתְ עֲטֶ֥רֶת תִּפְאֶ֖רֶת בְּיַד־יְהוָ֑ה [ketiw: וצנוף] וּצְנִ֥יף מְלוּכָ֖ה בְּכַף־אֱלֹהָֽיִךְ ׃ Lematy: וְהָיִ֛יתְ (c/1961; HC/Vqq2fs); עֲטֶ֥רֶת (5850; HNcfsc); תִּפְאֶ֖רֶת (8597; HNcfsa); בְּיַד (b/3027; HR/Ncbsc); יְהוָ֑ה (3068; HNp); [ketiw: וצנוף] (c/6797; HC/Vqa); וּצְנִ֥יף (c/6797; HC/Ncbsc); מְלוּכָ֖ה (4410; HNcfsa); בְּכַף (b/3709; HR/Ncfsc); אֱלֹהָֽיִךְ (430; HNcmpc/Sp2fs)."
     },
     {
       "id": "orig.ISA.62.4",
       "verseNumber": 4,
-      "text": "לֹא ־ יֵאָמֵר לָךְ עוֹד עֲזוּבָה וּלְאַרְצֵךְ לֹא ־ יֵאָמֵר עוֹד שְׁמָמָה כִּי לָךְ יִקָּרֵא חֶפְצִי ־ בָהּ וּלְאַרְצֵךְ בְּעוּלָה כִּי ־ חָפֵץ יְהוָה בָּךְ וְאַרְצֵךְ תִּבָּעֵל ׃ lō’ - yē’āmēr lākə ‘wōd ‘ăzwbāh wlə’arəṣēkə lō’ - yē’āmēr ‘wōd šəmāmāh kiy lākə yiqārē’ ḥepəṣiy - bāh wlə’arəṣēkə bə‘wlāh kiy - ḥāpēṣ yəhwāh bākə wə’arəṣēkə tibā‘ēl . Lematy: לֹא (3808); יֵאָמֵר (559); לָךְ (l); עוֹד (5750); עֲזוּבָה (5800 a); וּלְאַרְצֵךְ (c/l/776); לֹא (3808); יֵאָמֵר (559); עוֹד (5750); שְׁמָמָה (8077 a); כִּי (3588 a); לָךְ (l); יִקָּרֵא (7121); חֶפְצִי (2657+); בָהּ (2657); וּלְאַרְצֵךְ (c/l/776); בְּעוּלָה (1166); כִּי (3588 a); חָפֵץ (2654 a); יְהוָה (3068); בָּךְ (b); וְאַרְצֵךְ (c/776); תִּבָּעֵל (1166)."
+      "text": "לֹֽא־יֵאָמֵר֩ לָ֨ךְ ע֜וֹד עֲזוּבָ֗ה וּלְאַרְצֵךְ֙ לֹא־יֵאָמֵ֥ר עוֹד֙ שְׁמָמָ֔ה כִּ֣י לָ֗ךְ יִקָּרֵא֙ חֶפְצִי־בָ֔הּ וּלְאַרְצֵ֖ךְ בְּעוּלָ֑ה כִּֽי־חָפֵ֤ץ יְהוָה֙ בָּ֔ךְ וְאַרְצֵ֖ךְ תִּבָּעֵֽל ׃ Lematy: לֹֽא (3808; HTn); יֵאָמֵר֩ (559; HVNi3ms); לָ֨ךְ (l; HR/Sp2fs); ע֜וֹד (5750; HD); עֲזוּבָ֗ה (5800 a; HVqsfsa); וּלְאַרְצֵךְ֙ (c/l/776; HC/R/Ncbsc/Sp2fs); לֹא (3808; HTn); יֵאָמֵ֥ר (559; HVNi3ms); עוֹד֙ (5750; HD); שְׁמָמָ֔ה (8077 a; HNcfsa); כִּ֣י (3588 a; HC); לָ֗ךְ (l; HR/Sp2fs); יִקָּרֵא֙ (7121; HVNi3ms); חֶפְצִי (2657+; HNp); בָ֔הּ (2657; HNp); וּלְאַרְצֵ֖ךְ (c/l/776; HC/R/Ncbsc/Sp3fs); בְּעוּלָ֑ה (1166; HVqsfsa); כִּֽי (3588 a; HC); חָפֵ֤ץ (2654 a; HVqp3ms); יְהוָה֙ (3068; HNp); בָּ֔ךְ (b; HR/Sp2fs); וְאַרְצֵ֖ךְ (c/776; HC/Ncbsc/Sp2fs); תִּבָּעֵֽל (1166; HVNi3fs)."
     },
     {
       "id": "orig.ISA.62.5",
       "verseNumber": 5,
-      "text": "כִּי ־ יִבְעַל בָּחוּר בְּתוּלָה יִבְעָלוּךְ בָּנָיִךְ וּמְשׂוֹשׂ חָתָן עַל ־ כַּלָּה יָשִׂישׂ עָלַיִךְ אֱלֹהָיִךְ ׃ kiy - yibə‘al bāḥwr bətwlāh yibə‘ālwkə bānāyikə wməšwōš ḥātān ‘al - kalāh yāšiyš ‘ālayikə ’ĕlōhāyikə . Lematy: כִּי (3588 a); יִבְעַל (1166); בָּחוּר (970); בְּתוּלָה (1330); יִבְעָלוּךְ (1166); בָּנָיִךְ (1121 a); וּמְשׂוֹשׂ (c/4885); חָתָן (2860); עַל (5921 a); כַּלָּה (3618); יָשִׂישׂ (7797); עָלַיִךְ (5921 a); אֱלֹהָיִךְ (430)."
+      "text": "כִּֽי־יִבְעַ֤ל בָּחוּר֙ בְּתוּלָ֔ה יִבְעָל֖וּךְ בָּנָ֑יִךְ וּמְשׂ֤וֹשׂ חָתָן֙ עַל־כַּלָּ֔ה יָשִׂ֥ישׂ עָלַ֖יִךְ אֱלֹהָֽיִךְ ׃ Lematy: כִּֽי (3588 a; HC); יִבְעַ֤ל (1166; HVqi3ms); בָּחוּר֙ (970; HNcmsa); בְּתוּלָ֔ה (1330; HNcfsa); יִבְעָל֖וּךְ (1166; HVqi3mp/Sp2fs); בָּנָ֑יִךְ (1121 a; HNcmpc/Sp2fs); וּמְשׂ֤וֹשׂ (c/4885; HC/Ncmsc); חָתָן֙ (2860; HNcmsa); עַל (5921 a; HR); כַּלָּ֔ה (3618; HNcfsa); יָשִׂ֥ישׂ (7797; HVqi3ms); עָלַ֖יִךְ (5921 a; HR/Sp2fs); אֱלֹהָֽיִךְ (430; HNcmpc/Sp2fs)."
     },
     {
       "id": "orig.ISA.62.6",
       "verseNumber": 6,
-      "text": "עַל ־ חוֹמֹתַיִךְ יְרוּשָׁלִַם הִפְקַדְתִּי שֹׁמְרִים כָּל ־ הַיּוֹם וְכָל ־ הַלַּיְלָה תָּמִיד לֹא יֶחֱשׁוּ הַמַּזְכִּרִים אֶת ־ יְהוָה אַל ־ דֳּמִי לָכֶם ׃ ‘al - ḥwōmōtayikə yərwšālaim hipəqadətiy šōməriym kāl - haywōm wəkāl - halayəlāh tāmiyd lō’ yeḥĕšw hamazəkiriym ’et - yəhwāh ’al - dŏmiy lākem . Lematy: עַל (5921 a); חוֹמֹתַיִךְ (2346); יְרוּשָׁלִַם (3389); הִפְקַדְתִּי (6485 a); שֹׁמְרִים (8104); כָּל (3605); הַיּוֹם (d/3117); וְכָל (c/3605); הַלַּיְלָה (d/3915); תָּמִיד (8548); לֹא (3808); יֶחֱשׁוּ (2814); הַמַּזְכִּרִים (d/2142); אֶת (853); יְהוָה (3068); אַל (408); דֳּמִי (1824); לָכֶם (l)."
+      "text": "עַל־חוֹמֹתַ֣יִךְ יְרוּשָׁלִַ֗ם הִפְקַ֨דְתִּי֙ שֹֽׁמְרִ֔ים כָּל־הַיּ֧וֹם וְכָל־הַלַּ֛יְלָה תָּמִ֖יד לֹ֣א יֶחֱשׁ֑וּ הַמַּזְכִּרִים֙ אֶת־יְהוָ֔ה אַל־דֳּמִ֖י לָכֶֽם ׃ Lematy: עַל (5921 a; HR); חוֹמֹתַ֣יִךְ (2346; HNcfpc/Sp2fs); יְרוּשָׁלִַ֗ם (3389; HNp); הִפְקַ֨דְתִּי֙ (6485 a; HVhp1cs); שֹֽׁמְרִ֔ים (8104; HVqrmpa); כָּל (3605; HNcmsc); הַיּ֧וֹם (d/3117; HTd/Ncmsa); וְכָל (c/3605; HC/Ncmsc); הַלַּ֛יְלָה (d/3915; HTd/Ncmsa); תָּמִ֖יד (8548; HNcmsa); לֹ֣א (3808; HTn); יֶחֱשׁ֑וּ (2814; HVqi3mp); הַמַּזְכִּרִים֙ (d/2142; HTd/Vhrmpa); אֶת (853; HTo); יְהוָ֔ה (3068; HNp); אַל (408; HTn); דֳּמִ֖י (1824; HNcmsa); לָכֶֽם (l; HR/Sp2mp)."
     },
     {
       "id": "orig.ISA.62.7",
       "verseNumber": 7,
-      "text": "וְאַל ־ תִּתְּנוּ דֳמִי לוֹ עַד ־ יְכוֹנֵן וְעַד ־ יָשִׂים אֶת ־ יְרוּשָׁלִַם תְּהִלָּה בָּאָרֶץ ׃ wə’al - titənw dŏmiy lwō ‘ad - yəkwōnēn wə‘ad - yāšiym ’et - yərwšālaim təhilāh bā’āreṣ . Lematy: וְאַל (c/408); תִּתְּנוּ (5414); דֳמִי (1824); לוֹ (l); עַד (5704); יְכוֹנֵן (3559 a); וְעַד (c/5704); יָשִׂים (7760 a); אֶת (853); יְרוּשָׁלִַם (3389); תְּהִלָּה (8416); בָּאָרֶץ (b/776)."
+      "text": "וְאַֽל־תִּתְּנ֥וּ דֳמִ֖י ל֑וֹ עַד־יְכוֹנֵ֞ן וְעַד־יָשִׂ֧ים אֶת־יְרֽוּשָׁלִַ֛ם תְּהִלָּ֖ה בָּאָֽרֶץ ׃ Lematy: וְאַֽל (c/408; HC/Tn); תִּתְּנ֥וּ (5414; HVqj2mp); דֳמִ֖י (1824; HNcmsa); ל֑וֹ (l; HR/Sp3ms); עַד (5704; HR); יְכוֹנֵ֞ן (3559 a; HVoi3ms); וְעַד (c/5704; HC/R); יָשִׂ֧ים (7760 a; HVqi3ms); אֶת (853; HTo); יְרֽוּשָׁלִַ֛ם (3389; HNp); תְּהִלָּ֖ה (8416; HNcfsa); בָּאָֽרֶץ (b/776; HRd/Ncbsa)."
     },
     {
       "id": "orig.ISA.62.8",
       "verseNumber": 8,
-      "text": "נִשְׁבַּע יְהוָה בִּימִינוֹ וּבִזְרוֹעַ עֻזּוֹ אִם ־ אֶתֵּן אֶת ־ דְּגָנֵךְ עוֹד מַאֲכָל לְאֹיְבַיִךְ וְאִם ־ יִשְׁתּוּ בְנֵי ־ נֵכָר תִּירוֹשֵׁךְ אֲשֶׁר יָגַעַתְּ בּוֹ ׃ nišəba‘ yəhwāh biymiynwō wbizərwō‘a ‘uzwō ’im - ’etēn ’et - dəgānēkə ‘wōd ma’ăkāl lə’ōyəbayikə wə’im - yišətw bənēy - nēkār tiyrwōšēkə ’ăšer yāga‘atə bwō . Lematy: נִשְׁבַּע (7650); יְהוָה (3068); בִּימִינוֹ (b/3225); וּבִזְרוֹעַ (c/b/2220); עֻזּוֹ (5797); אִם (518 a); אֶתֵּן (5414); אֶת (853); דְּגָנֵךְ (1715); עוֹד (5750); מַאֲכָל (3978); לְאֹיְבַיִךְ (l/341); וְאִם (c/518 a); יִשְׁתּוּ (8354); בְנֵי (1121 a); נֵכָר (5236); תִּירוֹשֵׁךְ (8492); אֲשֶׁר (834 a); יָגַעַתְּ (3021); בּוֹ (b)."
+      "text": "נִשְׁבַּ֧ע יְהוָ֛ה בִּֽימִינ֖וֹ וּבִזְר֣וֹעַ עֻזּ֑וֹ אִם־אֶתֵּן֩ אֶת־דְּגָנֵ֨ךְ ע֤וֹד מַֽאֲכָל֙ לְאֹ֣יְבַ֔יִךְ וְאִם־יִשְׁתּ֤וּ בְנֵֽי־נֵכָר֙ תִּֽירוֹשֵׁ֔ךְ אֲשֶׁ֥ר יָגַ֖עַתְּ בּֽוֹ ׃ Lematy: נִשְׁבַּ֧ע (7650; HVNp3ms); יְהוָ֛ה (3068; HNp); בִּֽימִינ֖וֹ (b/3225; HR/Ncfsc/Sp3ms); וּבִזְר֣וֹעַ (c/b/2220; HC/R/Ncbsc); עֻזּ֑וֹ (5797; HNcmsc/Sp3ms); אִם (518 a; HC); אֶתֵּן֩ (5414; HVqi1cs); אֶת (853; HTo); דְּגָנֵ֨ךְ (1715; HNcmsc/Sp2fs); ע֤וֹד (5750; HD); מַֽאֲכָל֙ (3978; HNcmsa); לְאֹ֣יְבַ֔יִךְ (l/341; HR/Vqrmpc/Sp2fs); וְאִם (c/518 a; HC/C); יִשְׁתּ֤וּ (8354; HVqi3mp); בְנֵֽי (1121 a; HNcmpc); נֵכָר֙ (5236; HNcmsa); תִּֽירוֹשֵׁ֔ךְ (8492; HNcmsc/Sp2fs); אֲשֶׁ֥ר (834 a; HTr); יָגַ֖עַתְּ (3021; HVqp2fs); בּֽוֹ (b; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.62.9",
       "verseNumber": 9,
-      "text": "כִּי מְאַסְפָיו יֹאכְלֻהוּ וְהִלְלוּ אֶת ־ יְהוָה וּמְקַבְּצָיו יִשְׁתֻּהוּ בְּחַצְרוֹת קָדְשִׁי ׃ ס kiy mə’asəpāyw yō’kəluhw wəhiləlw ’et - yəhwāh wməqabəṣāyw yišətuhw bəḥaṣərwōt qādəšiy . s Lematy: כִּי (3588 a); מְאַסְפָיו (622); יֹאכְלֻהוּ (398); וְהִלְלוּ (c/1984 b); אֶת (853); יְהוָה (3068); וּמְקַבְּצָיו (c/6908); יִשְׁתֻּהוּ (8354); בְּחַצְרוֹת (b/2691 a); קָדְשִׁי (6944)."
+      "text": "כִּ֤י מְאַסְפָיו֙ יֹאכְלֻ֔הוּ וְהִֽלְל֖וּ אֶת־יְהוָ֑ה וּֽמְקַבְּצָ֥יו יִשְׁתֻּ֖הוּ בְּחַצְר֥וֹת קָדְשִֽׁי ׃ ס Lematy: כִּ֤י (3588 a; HC); מְאַסְפָיו֙ (622; HVprmpc/Sp3ms); יֹאכְלֻ֔הוּ (398; HVqi3mp/Sp3ms); וְהִֽלְל֖וּ (c/1984 b; HC/Vpq3cp); אֶת (853; HTo); יְהוָ֑ה (3068; HNp); וּֽמְקַבְּצָ֥יו (c/6908; HC/Vprmpc/Sp3ms); יִשְׁתֻּ֖הוּ (8354; HVqi3mp/Sp3ms); בְּחַצְר֥וֹת (b/2691 a; HR/Ncbpc); קָדְשִֽׁי (6944; HNcmsc/Sp1cs)."
     },
     {
       "id": "orig.ISA.62.10",
       "verseNumber": 10,
-      "text": "עִבְרוּ עִבְרוּ בַּשְּׁעָרִים פַּנּוּ דֶּרֶךְ הָעָם סֹלּוּ סֹלּוּ הַמְסִלָּה סַקְּלוּ מֵאֶבֶן הָרִימוּ נֵס עַל ־ הָעַמִּים ׃ ‘ibərw ‘ibərw bašə‘āriym panw derekə hā‘ām sōlw sōlw haməsilāh saqəlw mē’eben hāriymw nēs ‘al - hā‘amiym . Lematy: עִבְרוּ (5674 a); עִבְרוּ (5674 a); בַּשְּׁעָרִים (b/8179); פַּנּוּ (6437); דֶּרֶךְ (1870); הָעָם (d/5971 a); סֹלּוּ (5549); סֹלּוּ (5549); הַמְסִלָּה (d/4546); סַקְּלוּ (5619); מֵאֶבֶן (m/68); הָרִימוּ (7311 a); נֵס (5251); עַל (5921 a); הָעַמִּים (d/5971 a)."
+      "text": "עִבְר֤וּ עִבְרוּ֙ בַּשְּׁעָרִ֔ים פַּנּ֖וּ דֶּ֣רֶךְ הָעָ֑ם סֹ֣לּוּ סֹ֤לּוּ הַֽמְסִלָּה֙ סַקְּל֣וּ מֵאֶ֔בֶן הָרִ֥ימוּ נֵ֖ס עַל־הָעַמִּֽים ׃ Lematy: עִבְר֤וּ (5674 a; HVqv2mp); עִבְרוּ֙ (5674 a; HVqv2mp); בַּשְּׁעָרִ֔ים (b/8179; HRd/Ncmpa); פַּנּ֖וּ (6437; HVpv2mp); דֶּ֣רֶךְ (1870; HNcbsc); הָעָ֑ם (d/5971 a; HTd/Ncmsa); סֹ֣לּוּ (5549; HVqv2mp); סֹ֤לּוּ (5549; HVqv2mp); הַֽמְסִלָּה֙ (d/4546; HTd/Ncfsa); סַקְּל֣וּ (5619; HVpv2mp); מֵאֶ֔בֶן (m/68; HR/Ncfsa); הָרִ֥ימוּ (7311 a; HVhv2mp); נֵ֖ס (5251; HNcmsa); עַל (5921 a; HR); הָעַמִּֽים (d/5971 a; HTd/Ncmpa)."
     },
     {
       "id": "orig.ISA.62.11",
       "verseNumber": 11,
-      "text": "הִנֵּה יְהוָה הִשְׁמִיעַ אֶל ־ קְצֵה הָאָרֶץ אִמְרוּ לְבַת ־ צִיּוֹן הִנֵּה יִשְׁעֵךְ בָּא הִנֵּה שְׂכָרוֹ אִתּוֹ וּפְעֻלָּתוֹ לְפָנָיו ׃ hinēh yəhwāh hišəmiy‘a ’el - qəṣēh hā’āreṣ ’imərw ləbat - ṣiywōn hinēh yišə‘ēkə bā’ hinēh šəkārwō ’itwō wpə‘ulātwō ləpānāyw . Lematy: הִנֵּה (2009); יְהוָה (3068); הִשְׁמִיעַ (8085); אֶל (413); קְצֵה (7097 a); הָאָרֶץ (d/776); אִמְרוּ (559); לְבַת (l/1323); צִיּוֹן (6726); הִנֵּה (2009); יִשְׁעֵךְ (3468); בָּא (935); הִנֵּה (2009); שְׂכָרוֹ (7939); אִתּוֹ (854); וּפְעֻלָּתוֹ (c/6468); לְפָנָיו (l/6440)."
+      "text": "הִנֵּ֣ה יְהוָ֗ה הִשְׁמִ֨יעַ֙ אֶל־קְצֵ֣ה הָאָ֔רֶץ אִמְרוּ֙ לְבַת־צִיּ֔וֹן הִנֵּ֥ה יִשְׁעֵ֖ךְ בָּ֑א הִנֵּ֤ה שְׂכָרוֹ֙ אִתּ֔וֹ וּפְעֻלָּת֖וֹ לְפָנָֽיו ׃ Lematy: הִנֵּ֣ה (2009; HTm); יְהוָ֗ה (3068; HNp); הִשְׁמִ֨יעַ֙ (8085; HVhp3ms); אֶל (413; HR); קְצֵ֣ה (7097 a; HNcbsc); הָאָ֔רֶץ (d/776; HTd/Ncbsa); אִמְרוּ֙ (559; HVqv2mp); לְבַת (l/1323; HR/Ncfsc); צִיּ֔וֹן (6726; HNp); הִנֵּ֥ה (2009; HTm); יִשְׁעֵ֖ךְ (3468; HNcmsc/Sp2fs); בָּ֑א (935; HVqp3ms); הִנֵּ֤ה (2009; HTm); שְׂכָרוֹ֙ (7939; HNcmsc/Sp3ms); אִתּ֔וֹ (854; HR/Sp3ms); וּפְעֻלָּת֖וֹ (c/6468; HC/Ncfsc/Sp3ms); לְפָנָֽיו (l/6440; HR/Ncbpc/Sp3ms)."
     },
     {
       "id": "orig.ISA.62.12",
       "verseNumber": 12,
-      "text": "וְקָרְאוּ לָהֶם עַם ־ הַקֹּדֶשׁ גְּאוּלֵי יְהוָה וְלָךְ יִקָּרֵא דְרוּשָׁה עִיר לֹא נֶעֱזָבָה ׃ ס wəqārə’w lāhem ‘am - haqōdeš gə’wlēy yəhwāh wəlākə yiqārē’ dərwšāh ‘iyr lō’ ne‘ĕzābāh . s Lematy: וְקָרְאוּ (c/7121); לָהֶם (l); עַם (5971 a); הַקֹּדֶשׁ (d/6944); גְּאוּלֵי (1350 a); יְהוָה (3068); וְלָךְ (c/l); יִקָּרֵא (7121); דְרוּשָׁה (1875); עִיר (5892 b); לֹא (3808); נֶעֱזָבָה (5800 a)."
+      "text": "וְקָרְא֥וּ לָהֶ֛ם עַם־הַקֹּ֖דֶשׁ גְּאוּלֵ֣י יְהוָ֑ה וְלָךְ֙ יִקָּרֵ֣א דְרוּשָׁ֔ה עִ֖יר לֹ֥א נֶעֱזָֽבָה ׃ ס Lematy: וְקָרְא֥וּ (c/7121; HC/Vqq3cp); לָהֶ֛ם (l; HR/Sp3mp); עַם (5971 a; HNcmsc); הַקֹּ֖דֶשׁ (d/6944; HTd/Ncmsa); גְּאוּלֵ֣י (1350 a; HVqsmpc); יְהוָ֑ה (3068; HNp); וְלָךְ֙ (c/l; HC/R/Sp2fs); יִקָּרֵ֣א (7121; HVNi3ms); דְרוּשָׁ֔ה (1875; HVqsfsa); עִ֖יר (5892 b; HNcfsa); לֹ֥א (3808; HTn); נֶעֱזָֽבָה (5800 a; HVNp3fs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.62.1",
+      "id": "study.ISA.62",
       "title": "Warstwa Głębia",
-      "text": "Gatunek i sytuacja: proroctwo o nowym imieniu i odnowie Jerozolimy. Miasto przestaje być Opuszczoną i Spustoszeniem; staje się koroną chwały w ręce PANA. Łuk rozdziału: nie umilknę ze względu na Syjon → sprawiedliwość jak blask → nowe imię → korona i diadem → Moje Upodobanie w Niej i Poślubiona → radość oblubieńca → stróże na murach → przysięga o zbożu i moszczu → bramy i gościniec → zbawienie przychodzi → Lud Święty i Miasto Nieopuszczone. Imiona są treścią rozdziału: Opuszczona, Spustoszenie, Moje Upodobanie w Niej, Poślubiona, Lud Święty, Odkupieni PANA, Poszukiwana, Miasto Nieopuszczone. Przekład oddaje znaczenia, nie tylko brzmienia. Stróże nie milczą i nie dają PANU odpoczynku — obraz wytrwałego przypominania, zachowany bez łagodzenia. חֶסֶד nie występuje w tym rozdziale. Karty decyzji חֶפְצִי־בָהּ i בְּעוּלָה (werset czwarty). A) imiona znaczeniowe „Moje Upodobanie w Niej” i „Poślubiona” (rekomenduję; czytelne dla polskiego czytelnika) czy B) transkrypcje „Chefcibah” i „Beula” z objaśnieniem w Głębi (zachowuje brzmienie imion)? Status: YELLOW. צְנִיף (werset trzeci, zapis i odczytanie źródła). A) „królewskim diademem” (rekomenduję) czy B) „królewskim zawojem” (bliżej nakrycia głowy)? Status: YELLOW. אַל־דֳּמִי לָכֶם (werset szósty). A) „nie milczcie” (rekomenduję) czy B) „nie miejcie odpoczynku” (obraz spokoju zamiast milczenia)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 12; wersety Przekładu: 12; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: nowe imię Syjonu i korona chwały, stróże na murach, którzy nie dają PANU odpoczynku, przysięga o zbożu i moszczu oraz powrót ludu przez bramy jako Lud Święty.\n- למען ציון לא אחשה ולמען ירושלם לא אשקוט עד־יצא כנגה צדקה וישועתה כלפיד יבער ׃ (werset pierwszym) oddano „Ze względu na Syjon nie umilknę i ze względu na Jerozolimę nie spocznę, aż jej sprawiedliwość wyjdzie jak blask, a jej zbawienie jak płonąca pochodnia.”.\n- וראו גוים צדקך וכל־מלכים כבודך וקרא לך שם חדש אשר פי יהוה יקבנו ׃ (werset drugim) oddano „Narody zobaczą twoją sprawiedliwość i wszyscy królowie twoją chwałę; nazwą cię nowym imieniem, które usta PANA określą.”.\n- והיית עטרת תפארת ביד־יהוה [ketiw: וצנוף] וצניף מלוכה בכף־אלהיך ׃ (werset trzecim) oddano „Będziesz koroną chwały w ręce PANA i królewskim diademem w dłoni twojego Boga.” — karta decyzji YELLOW poniżej.\n- לא־יאמר לך עוד עזובה ולארצך לא־יאמר עוד שממה כי לך יקרא חפצי־בה ולארצך בעולה כי־חפץ יהוה בך וארצך תבעל ׃ (werset czwartym) oddano „Nie będą cię już nazywać Opuszczoną, a twojej ziemi nie będą już nazywać Spustoszeniem, lecz nazwą cię Moje Upodobanie w Niej, a twoją ziemię Poślubioną; bo PAN ma w tobie upodobanie, a twoja ziemia będzie poślubiona.” — karta decyzji YELLOW poniżej.\n- כי־יבעל בחור בתולה יבעלוך בניך ומשוש חתן על־כלה ישיש עליך אלהיך ׃ (werset piątym) oddano „Bo jak młodzieniec poślubia pannę, tak twoi synowie poślubią ciebie; i jak oblubieniec raduje się oblubienicą, tak twój Bóg będzie się radował tobą.” — karta decyzji YELLOW poniżej.\n- על־חומתיך ירושלם הפקדתי שמרים כל־היום וכל־הלילה תמיד לא יחשו המזכרים את־יהוה אל־דמי לכם ׃ (werset szóstym) oddano „Na twoich murach, Jerozolimo, ustanowiłem stróżów; przez cały dzień i całą noc nieustannie nie umilkną. Wy, którzy przypominacie PANU, nie milczcie” — karta decyzji YELLOW poniżej.\n- ואל־תתנו דמי לו עד־יכונן ועד־ישים את־ירושלם תהלה בארץ ׃ (werset siódmym) oddano „i nie dawajcie Mu odpoczynku, aż ustanowi i uczyni Jerozolimę chwałą na ziemi.”.\n- נשבע יהוה בימינו ובזרוע עזו אם־אתן את־דגנך עוד מאכל לאיביך ואם־ישתו בני־נכר תירושך אשר יגעת בו ׃ (werset ósmym) oddano „PAN przysiągł na swoją prawicę i na ramię swojej mocy: Nie dam już twojego zboża na pokarm twoim wrogom i synowie obcego nie będą pili twojego moszczu, przy którym się trudziłaś.”.\n- כי מאספיו יאכלהו והללו את־יהוה ומקבציו ישתהו בחצרות קדשי ׃ ס (werset dziewiątym) oddano „Lecz ci, którzy je zebrali, będą je spożywać i chwalić PANA, a ci, którzy go zgromadzili, będą go pić na dziedzińcach Mojej świętości.” — karta decyzji YELLOW poniżej.\n- עברו עברו בשערים פנו דרך העם סלו סלו המסלה סקלו מאבן הרימו נס על־העמים ׃ (werset dziesiątym) oddano „Przechodźcie, przechodźcie przez bramy, przygotujcie drogę ludowi; sypcie, sypcie gościniec, oczyśćcie go z kamieni, podnieście sztandar nad ludami.”.\n- הנה יהוה השמיע אל־קצה הארץ אמרו לבת־ציון הנה ישעך בא הנה שכרו אתו ופעלתו לפניו ׃ (werset jedenastym) oddano „Oto PAN ogłosił aż po krańce ziemi: Powiedzcie córce Syjonu: Oto twoje zbawienie przychodzi; oto Jego zapłata z Nim, a Jego nagroda przed Nim.”.\n- וקראו להם עם־הקדש גאולי יהוה ולך יקרא דרושה עיר לא נעזבה ׃ ס (werset dwunastym) oddano „Nazwą ich Ludem Świętym, Odkupionymi PANA, a ciebie nazwą Poszukiwaną, Miastem Nieopuszczonym.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale osiem razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Jedno miejsce ketiw/qere: werset trzeci, ketiw וצנוף, qere וּצְנִיף — Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — ketiw/qere i królewski diadem (werset trzecim)\nPropozycja: „Będziesz koroną chwały w ręce PANA i królewskim diademem w dłoni twojego Boga” (rekomenduję), za qere וּצְנִיף. Alternatywa: „królewskim zawojem” (bliżej nakrycia głowy). Uzasadnienie: ketiw וצנוף (morfologia HC/Vqa), qere וּצְנִיף (HC/Ncbsc) — Przekład za qere zgodnie z zasadą; צְנִיף מְלוּכָה jako diadem królewski równolegle do korony chwały. Status: YELLOW.\n\n### YELLOW 2 — imiona Moje Upodobanie w Niej i Poślubiona (werset czwartym)\nPropozycja: imiona znaczeniowe „Moje Upodobanie w Niej” i „Poślubiona” (rekomenduję; czytelne dla polskiego czytelnika). Alternatywa: transkrypcje „Chefcibah” i „Beula” z objaśnieniem w Głębi (zachowuje brzmienie imion). Uzasadnienie: חֶפְצִי־בָהּ oraz בְּעוּלָה zastępują Opuszczoną i Spustoszenie; znaczenie jest treścią obietnicy. Status: YELLOW.\n\n### YELLOW 3 — twoi synowie poślubią ciebie (werset piątym)\nPropozycja: „Bo jak młodzieniec poślubia pannę, tak twoi synowie poślubią ciebie” (rekomenduję). Alternatywa: „tak twoi synowie będą cię posiadać” (szerszy zakres בָּעַל: poślubić, posiadać, władać). Uzasadnienie: כִּי־יִבְעַל בָּחוּר בְּתוּלָה יִבְעָלוּךְ בָּנָיִךְ — ten sam czasownik w obu członach porównania i radość oblubieńca w drugiej połowie wersetu; bez podstawiania innego odczytania spoza źródła. Status: YELLOW.\n\n### YELLOW 4 — nie milczcie (werset szóstym)\nPropozycja: „Wy, którzy przypominacie PANU, nie milczcie” (rekomenduję). Alternatywa: „nie miejcie odpoczynku” (obraz spokoju zamiast milczenia). Uzasadnienie: הַמַּזְכִּרִים אֶת־יְהוָה אַל־דֳּמִי לָכֶם oraz werset siódmy „nie dawajcie Mu odpoczynku” — stróże nie umilkną dniem i nocą. Status: YELLOW.\n\n### YELLOW 5 — na dziedzińcach Mojej świętości (werset dziewiątym)\nPropozycja: „będą go pić na dziedzińcach Mojej świętości” (rekomenduję). Alternatywa: „na Moich świętych dziedzińcach”. Uzasadnienie: בְּחַצְרוֹת קָדְשִׁי — dopełniacz קָדְשִׁי zachowany dosłownie. Status: YELLOW.\n\n### YELLOW 6 — Lud Święty (werset dwunastym)\nPropozycja: „Nazwą ich Ludem Świętym, Odkupionymi PANA” (rekomenduję). Alternatywa: „ludem świętości”. Uzasadnienie: עַם־הַקֹּדֶשׁ גְּאוּלֵי יְהוָה — imię ludu równolegle do Poszukiwanej i Miasta Nieopuszczonego. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.62.1",
+      "id": "refl.ISA.62",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Bóg nadaje nowe imię miejscu nazwanemu Opuszczonym. Stróże na murach uczą wytrwałości, która nie milczy. Pytania: Jakie stare imię noszę, które Bóg chce zastąpić nowym? Czy trwam w modlitwie jak stróż, czy milknę po pierwszej nocy? Gest na dziś: nazwij przed Bogiem jedno „opuszczone” miejsce i módl się o nie bez milczenia. Modlitwa: PANIE, uczyń mnie stróżem, który nie milczy, i nazwij mnie imieniem, które określą Twoje usta. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nBóg nadaje nowe imię miejscu nazwanemu Opuszczonym i Spustoszeniem. Stróże na murach uczą wytrwałości, która nie milczy i nie daje Mu odpoczynku, aż Jerozolima stanie się chwałą na ziemi.\n\nPytania: Jakie stare imię noszę, które Bóg chce zastąpić nowym? Czy trwam w modlitwie jak stróż, czy milknę po pierwszej nocy?\n\nGest na dziś: Nazwij przed Bogiem jedno „opuszczone” miejsce i módl się o nie bez milczenia; przygotuj komuś drogę, usuwając jeden kamień z gościńca.\n\nModlitwa: PANIE, uczyń mnie stróżem, który nie milczy, i nazwij mnie imieniem, które określą Twoje usta. Amen.\n\n---"
     }
   ],
   "variants": [],

@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 53",
   "expectedVerseCount": 12,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.57.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA50-ISA59"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/53/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/53/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Któż uwierzył naszemu zwiastowaniu?",
+      "title": "Kto uwierzył naszemu zwiastowaniu",
       "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "On poniósł nasze choroby",
+      "startVerse": 4,
+      "endVerse": 6
+    },
+    {
+      "title": "Jak jagnię prowadzone na rzeź",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Ujrzy potomstwo i przedłuży dni",
+      "startVerse": 10,
       "endVerse": 12
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.53.1",
       "number": 1,
-      "text": "Któż uwierzył naszemu zwiastowaniu? A ramię PANA — komu się objawiło?",
+      "text": "Kto uwierzył naszemu zwiastowaniu, a ramię PANA komu zostało objawione?",
       "sourceRefs": [
         "orig.ISA.53.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.53.2",
       "number": 2,
-      "text": "Wyrósł przed Nim jak młody pęd i jak korzeń z suchej ziemi; nie miał postaci ani urody, abyśmy na niego patrzyli, ani wyglądu, abyśmy go pożądali.",
+      "text": "Wyrósł przed Nim jak młody pęd i jak korzeń z suchej ziemi; nie miał postaci ani blasku, abyśmy na niego patrzyli, ani wyglądu, abyśmy go pożądali.",
       "sourceRefs": [
         "orig.ISA.53.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.53.3",
       "number": 3,
-      "text": "Wzgardzony i odrzucony przez ludzi, mąż boleści i znający chorobę; jak ten, przed którym zakrywa się twarz, wzgardzony — i nie ceniliśmy go.",
+      "text": "Wzgardzony i odrzucony przez ludzi, mąż boleści i zaznajomiony z cierpieniem; jak ktoś, przed kim zakrywa się twarz, był wzgardzony, a my nie ceniliśmy go.",
       "sourceRefs": [
         "orig.ISA.53.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.53.4",
       "number": 4,
-      "text": "Lecz on dźwigał nasze choroby i nosił nasze boleści, a my uważaliśmy go za dotkniętego, uderzonego przez Boga i utrapionego.",
+      "text": "Zaprawdę, on poniósł nasze choroby i dźwigał nasze boleści, a my uważaliśmy go za dotkniętego, uderzonego przez Boga i upokorzonego.",
       "sourceRefs": [
         "orig.ISA.53.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.53.5",
       "number": 5,
-      "text": "Lecz on był przebity za nasze przestępstwa, zmiażdżony za nasze winy; kara dla naszego pokoju była na nim, a jego ranami jesteśmy uzdrowieni.",
+      "text": "Lecz on był przebity z powodu naszych przestępstw, zmiażdżony z powodu naszych win; kara dla naszego pokoju była na nim, a przez jego ranę zostaliśmy uzdrowieni.",
       "sourceRefs": [
         "orig.ISA.53.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.53.6",
       "number": 6,
-      "text": "Wszyscy jak owce zbłądziliśmy, każdy zwrócił się na swoją drogę, a PAN włożył na niego winę nas wszystkich.",
+      "text": "Wszyscy my jak owce zbłądziliśmy, każdy zwrócił się na swoją drogę, a PAN złożył na niego winę nas wszystkich.",
       "sourceRefs": [
         "orig.ISA.53.6"
       ]
@@ -82,7 +97,7 @@
     {
       "id": "ISA.53.7",
       "number": 7,
-      "text": "Był uciskany i utrapiony, lecz nie otworzył ust; jak baranek prowadzony na rzeź i jak owca niema wobec strzygących ją, tak nie otworzył ust.",
+      "text": "Był uciskany i upokarzany, lecz nie otworzył swoich ust; jak jagnię prowadzone na rzeź i jak owca niema przed tymi, którzy ją strzygą, tak nie otworzył swoich ust.",
       "sourceRefs": [
         "orig.ISA.53.7"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.53.8",
       "number": 8,
-      "text": "Z ucisku i sądu został zabrany, a o jego pokoleniu któż opowie? Bo został odcięty od ziemi żyjących; za przestępstwo Mojego ludu spadł na niego cios.",
+      "text": "Z ucisku i sądu został zabrany; a o jego pokoleniu kto opowie? Bo został odcięty od ziemi żyjących; z powodu przestępstwa mojego ludu spadł na niego cios.",
       "sourceRefs": [
         "orig.ISA.53.8"
       ]
@@ -98,7 +113,7 @@
     {
       "id": "ISA.53.9",
       "number": 9,
-      "text": "Wyznaczono mu grób z bezbożnymi, a z bogatym był w swojej śmierci, choć nie popełnił przemocy i nie było podstępu w jego ustach.",
+      "text": "Wyznaczono mu grób z bezbożnymi, a z bogatym w jego śmierci, chociaż nie uczynił przemocy ani nie było podstępu w jego ustach.",
       "sourceRefs": [
         "orig.ISA.53.9"
       ]
@@ -106,7 +121,7 @@
     {
       "id": "ISA.53.10",
       "number": 10,
-      "text": "Lecz PANU upodobało się go zmiażdżyć, dotknąć chorobą. Jeśli złoży swoje życie jako ofiarę za winę, zobaczy potomstwo, przedłuży dni, a upodobanie PANA powiedzie się w jego ręce.",
+      "text": "Lecz PAN upodobał sobie zmiażdżyć go, dotknął go cierpieniem; jeśli jego dusza złoży ofiarę za winę, ujrzy potomstwo, przedłuży dni, a upodobanie PANA powiedzie się w jego ręku.",
       "sourceRefs": [
         "orig.ISA.53.10"
       ]
@@ -114,7 +129,7 @@
     {
       "id": "ISA.53.11",
       "number": 11,
-      "text": "Z udręki swojej duszy zobaczy i nasyci się; przez swoje poznanie Mój sprawiedliwy Sługa usprawiedliwi wielu, a ich winy on poniesie.",
+      "text": "Z trudu swojej duszy ujrzy i nasyci się; swoim poznaniem sprawiedliwy, mój sługa, usprawiedliwi wielu i poniesie ich winy.",
       "sourceRefs": [
         "orig.ISA.53.11"
       ]
@@ -122,7 +137,7 @@
     {
       "id": "ISA.53.12",
       "number": 12,
-      "text": "Dlatego przydzielę mu dział wśród wielkich i z mocnymi będzie dzielił łup, za to, że wylał swoje życie na śmierć i został zaliczony do przestępców; a on dźwigał grzech wielu i wstawiał się za przestępcami.",
+      "text": "Dlatego przydzielę mu dział wśród wielkich, a z mocnymi podzieli łup, ponieważ wylał swoją duszę na śmierć i został zaliczony do przestępców; on poniósł grzech wielu i wstawia się za przestępców.",
       "sourceRefs": [
         "orig.ISA.53.12"
       ]
@@ -132,76 +147,76 @@
     {
       "id": "orig.ISA.53.1",
       "verseNumber": 1,
-      "text": "מִי הֶאֱמִין לִשְׁמֻעָתֵנוּ וּזְרוֹעַ יְהוָה עַל מִי נִגְלָתָה ׃ Lematy: מִי (4310); הֶאֱמִין (539); לִשְׁמֻעָתֵנוּ (l/8052); וּזְרוֹעַ (c/2220); יְהוָה (3068); עַל (5921 a); מִי (4310); נִגְלָתָה (1540)."
+      "text": "מִ֥י הֶאֱמִ֖ין לִשְׁמֻעָתֵ֑נוּ וּזְר֥וֹעַ יְהוָ֖ה עַל־מִ֥י נִגְלָֽתָה ׃ Lematy: מִ֥י (4310; HTi); הֶאֱמִ֖ין (539; HVhp3ms); לִשְׁמֻעָתֵ֑נוּ (l/8052; HR/Ncfsc/Sp1cp); וּזְר֥וֹעַ (c/2220; HC/Ncbsc); יְהוָ֖ה (3068; HNp); עַל (5921 a; HR); מִ֥י (4310; HTi); נִגְלָֽתָה (1540; HVNp3fs)."
     },
     {
       "id": "orig.ISA.53.2",
       "verseNumber": 2,
-      "text": "וַיַּעַל כַּיּוֹנֵק לְפָנָיו וְכַשֹּׁרֶשׁ מֵאֶרֶץ צִיָּה לֹא תֹאַר לוֹ וְלֹא הָדָר וְנִרְאֵהוּ וְלֹא מַרְאֶה וְנֶחְמְדֵהוּ ׃ Lematy: וַיַּעַל (c/5927); כַּיּוֹנֵק (k/3126); לְפָנָיו (l/6440); וְכַשֹּׁרֶשׁ (c/k/8328); מֵאֶרֶץ (m/776); צִיָּה (6723); לֹא (3808); תֹאַר (8389); לוֹ (l); וְלֹא (c/3808); הָדָר (1926); וְנִרְאֵהוּ (c/7200); וְלֹא (c/3808); מַרְאֶה (4758); וְנֶחְמְדֵהוּ (c/2530 a)."
+      "text": "וַיַּ֨עַל כַּיּוֹנֵ֜ק לְפָנָ֗יו וְכַשֹּׁ֨רֶשׁ֙ מֵאֶ֣רֶץ צִיָּ֔ה לֹא־תֹ֥אַר ל֖וֹ וְלֹ֣א הָדָ֑ר וְנִרְאֵ֥הוּ וְלֹֽא־מַרְאֶ֖ה וְנֶחְמְדֵֽהוּ ׃ Lematy: וַיַּ֨עַל (c/5927; HC/Vqw3ms); כַּיּוֹנֵ֜ק (k/3126; HRd/Ncmsa); לְפָנָ֗יו (l/6440; HR/Ncbpc/Sp3ms); וְכַשֹּׁ֨רֶשׁ֙ (c/k/8328; HC/Rd/Ncmsa); מֵאֶ֣רֶץ (m/776; HR/Ncbsc); צִיָּ֔ה (6723; HNcfsa); לֹא (3808; HTn); תֹ֥אַר (8389; HNcmsa); ל֖וֹ (l; HR/Sp3ms); וְלֹ֣א (c/3808; HC/Tn); הָדָ֑ר (1926; HNcmsa); וְנִרְאֵ֥הוּ (c/7200; HC/Vqi1cp/Sp3ms); וְלֹֽא (c/3808; HC/Tn); מַרְאֶ֖ה (4758; HNcmsa); וְנֶחְמְדֵֽהוּ (c/2530 a; HC/Vqi1cp/Sp3ms)."
     },
     {
       "id": "orig.ISA.53.3",
       "verseNumber": 3,
-      "text": "נִבְזֶה וַחֲדַל אִישִׁים אִישׁ מַכְאֹבוֹת וִידוּעַ חֹלִי וּכְמַסְתֵּר פָּנִים מִמֶּנּוּ נִבְזֶה וְלֹא חֲשַׁבְנֻהוּ ׃ Lematy: נִבְזֶה (959); וַחֲדַל (c/2310); אִישִׁים (376); אִישׁ (376); מַכְאֹבוֹת (4341); וִידוּעַ (c/3045); חֹלִי (2483); וּכְמַסְתֵּר (c/k/4564); פָּנִים (6440); מִמֶּנּוּ (4480 a); נִבְזֶה (959); וְלֹא (c/3808); חֲשַׁבְנֻהוּ (2803)."
+      "text": "נִבְזֶה֙ וַחֲדַ֣ל אִישִׁ֔ים אִ֥ישׁ מַכְאֹב֖וֹת וִיד֣וּעַ חֹ֑לִי וּכְמַסְתֵּ֤ר פָּנִים֙ מִמֶּ֔נּוּ נִבְזֶ֖ה וְלֹ֥א חֲשַׁבְנֻֽהוּ ׃ Lematy: נִבְזֶה֙ (959; HVNrmsa); וַחֲדַ֣ל (c/2310; HC/Aamsc); אִישִׁ֔ים (376; HNcmpa); אִ֥ישׁ (376; HNcmsc); מַכְאֹב֖וֹת (4341; HNcmpa); וִיד֣וּעַ (c/3045; HC/Vqsmsc); חֹ֑לִי (2483; HNcmsa); וּכְמַסְתֵּ֤ר (c/k/4564; HC/R/Ncmsc); פָּנִים֙ (6440; HNcbpa); מִמֶּ֔נּוּ (4480 a; HR/Sp1cp); נִבְזֶ֖ה (959; HVNrmsa); וְלֹ֥א (c/3808; HC/Tn); חֲשַׁבְנֻֽהוּ (2803; HVqp1cp/Sp3ms)."
     },
     {
       "id": "orig.ISA.53.4",
       "verseNumber": 4,
-      "text": "אָכֵן חֳלָיֵנוּ הוּא נָשָׂא וּמַכְאֹבֵינוּ סְבָלָם וַאֲנַחְנוּ חֲשַׁבְנֻהוּ נָגוּעַ מֻכֵּה אֱלֹהִים וּמְעֻנֶּה ׃ Lematy: אָכֵן (403); חֳלָיֵנוּ (2483); הוּא (1931); נָשָׂא (5375); וּמַכְאֹבֵינוּ (c/4341); סְבָלָם (5445); וַאֲנַחְנוּ (c/587); חֲשַׁבְנֻהוּ (2803); נָגוּעַ (5060); מֻכֵּה (5221); אֱלֹהִים (430); וּמְעֻנֶּה (c/6031 b)."
+      "text": "אָכֵ֤ן חֳלָיֵ֨נוּ֙ ה֣וּא נָשָׂ֔א וּמַכְאֹבֵ֖ינוּ סְבָלָ֑ם וַאֲנַ֣חְנוּ חֲשַׁבְנֻ֔הוּ נָג֛וּעַ מֻכֵּ֥ה אֱלֹהִ֖ים וּמְעֻנֶּֽה ׃ Lematy: אָכֵ֤ן (403; HD); חֳלָיֵ֨נוּ֙ (2483; HNcmpc/Sp1cp); ה֣וּא (1931; HPp3ms); נָשָׂ֔א (5375; HVqp3ms); וּמַכְאֹבֵ֖ינוּ (c/4341; HC/Ncmpc/Sp1cp); סְבָלָ֑ם (5445; HVqp3ms/Sp3mp); וַאֲנַ֣חְנוּ (c/587; HC/Pp1cp); חֲשַׁבְנֻ֔הוּ (2803; HVqp1cp/Sp3ms); נָג֛וּעַ (5060; HVqsmsa); מֻכֵּ֥ה (5221; HVHsmsc); אֱלֹהִ֖ים (430; HNcmpa); וּמְעֻנֶּֽה (c/6031 b; HC/VPsmsa)."
     },
     {
       "id": "orig.ISA.53.5",
       "verseNumber": 5,
-      "text": "וְהוּא מְחֹלָל מִפְּשָׁעֵנוּ מְדֻכָּא מֵעֲוֺנֹתֵינוּ מוּסַר שְׁלוֹמֵנוּ עָלָיו וּבַחֲבֻרָתוֹ נִרְפָּא לָנוּ ׃ Lematy: וְהוּא (c/1931); מְחֹלָל (2490 a); מִפְּשָׁעֵנוּ (m/6588); מְדֻכָּא (1792); מֵעֲוֺנֹתֵינוּ (m/5771); מוּסַר (4148); שְׁלוֹמֵנוּ (7965); עָלָיו (5921 a); וּבַחֲבֻרָתוֹ (c/b/2250); נִרְפָּא (7495); לָנוּ (l)."
+      "text": "וְהוּא֙ מְחֹלָ֣ל מִפְּשָׁעֵ֔נוּ מְדֻכָּ֖א מֵעֲוֺנֹתֵ֑ינוּ מוּסַ֤ר שְׁלוֹמֵ֨נוּ֙ עָלָ֔יו וּבַחֲבֻרָת֖וֹ נִרְפָּא־לָֽנוּ ׃ Lematy: וְהוּא֙ (c/1931; HC/Pp3ms); מְחֹלָ֣ל (2490 a; HVOsmsa); מִפְּשָׁעֵ֔נוּ (m/6588; HR/Ncmpc/Sp1cp); מְדֻכָּ֖א (1792; HVPsmsa); מֵעֲוֺנֹתֵ֑ינוּ (m/5771; HR/Ncbpc/Sp1cp); מוּסַ֤ר (4148; HNcmsc); שְׁלוֹמֵ֨נוּ֙ (7965; HNcmsc/Sp1cp); עָלָ֔יו (5921 a; HR/Sp3ms); וּבַחֲבֻרָת֖וֹ (c/b/2250; HC/R/Ncfsc/Sp3ms); נִרְפָּא (7495; HVNp3ms); לָֽנוּ (l; HR/Sp1cp)."
     },
     {
       "id": "orig.ISA.53.6",
       "verseNumber": 6,
-      "text": "כֻּלָּנוּ כַּצֹּאן תָּעִינוּ אִישׁ לְדַרְכּוֹ פָּנִינוּ וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ ׃ Lematy: כֻּלָּנוּ (3605); כַּצֹּאן (k/6629); תָּעִינוּ (8582); אִישׁ (376); לְדַרְכּוֹ (l/1870); פָּנִינוּ (6437); וַיהוָה (c/3068); הִפְגִּיעַ (6293); בּוֹ (b); אֵת (853); עֲוֺן (5771); כֻּלָּנוּ (3605)."
+      "text": "כֻּלָּ֨נוּ֙ כַּצֹּ֣אן תָּעִ֔ינוּ אִ֥ישׁ לְדַרְכּ֖וֹ פָּנִ֑ינוּ וַֽיהוָה֙ הִפְגִּ֣יעַ בּ֔וֹ אֵ֖ת עֲוֺ֥ן כֻּלָּֽנוּ ׃ Lematy: כֻּלָּ֨נוּ֙ (3605; HNcmsc/Sp1cp); כַּצֹּ֣אן (k/6629; HRd/Ncbsa); תָּעִ֔ינוּ (8582; HVqp1cp); אִ֥ישׁ (376; HNcmsa); לְדַרְכּ֖וֹ (l/1870; HR/Ncbsc/Sp3ms); פָּנִ֑ינוּ (6437; HVqp1cp); וַֽיהוָה֙ (c/3068; HC/Np); הִפְגִּ֣יעַ (6293; HVhp3ms); בּ֔וֹ (b; HR/Sp3ms); אֵ֖ת (853; HTo); עֲוֺ֥ן (5771; HNcbsc); כֻּלָּֽנוּ (3605; HNcmsc/Sp1cp)."
     },
     {
       "id": "orig.ISA.53.7",
       "verseNumber": 7,
-      "text": "נִגַּשׂ וְהוּא נַעֲנֶה וְלֹא יִפְתַּח פִּיו כַּשֶּׂה לַטֶּבַח יוּבָל וּכְרָחֵל לִפְנֵי גֹזְזֶיהָ נֶאֱלָמָה וְלֹא יִפְתַּח פִּיו ׃ Lematy: נִגַּשׂ (5065); וְהוּא (c/1931); נַעֲנֶה (6031 b); וְלֹא (c/3808); יִפְתַּח (6605 a); פִּיו (6310); כַּשֶּׂה (k/7716); לַטֶּבַח (l/2874); יוּבָל (2986); וּכְרָחֵל (c/k/7353); לִפְנֵי (l/6440); גֹזְזֶיהָ (1494); נֶאֱלָמָה (481); וְלֹא (c/3808); יִפְתַּח (6605 a); פִּיו (6310)."
+      "text": "נִגַּ֨שׂ וְה֣וּא נַעֲנֶה֮ וְלֹ֣א יִפְתַּח־פִּיו֒ כַּשֶּׂה֙ לַטֶּ֣בַח יוּבָ֔ל וּכְרָחֵ֕ל לִפְנֵ֥י גֹזְזֶ֖יהָ נֶאֱלָ֑מָה וְלֹ֥א יִפְתַּ֖ח פִּֽיו ׃ Lematy: נִגַּ֨שׂ (5065; HVNp3ms); וְה֣וּא (c/1931; HC/Pp3ms); נַעֲנֶה֮ (6031 b; HVNrmsa); וְלֹ֣א (c/3808; HC/Tn); יִפְתַּח (6605 a; HVqi3ms); פִּיו֒ (6310; HNcmsc/Sp3ms); כַּשֶּׂה֙ (k/7716; HRd/Ncbsa); לַטֶּ֣בַח (l/2874; HRd/Ncmsa); יוּבָ֔ל (2986; HVHi3ms); וּכְרָחֵ֕ל (c/k/7353; HC/R/Ncfsa); לִפְנֵ֥י (l/6440; HR/Ncbpc); גֹזְזֶ֖יהָ (1494; HVqrmpc/Sp3fs); נֶאֱלָ֑מָה (481; HVNp3fs); וְלֹ֥א (c/3808; HC/Tn); יִפְתַּ֖ח (6605 a; HVqi3ms); פִּֽיו (6310; HNcmsc/Sp3ms)."
     },
     {
       "id": "orig.ISA.53.8",
       "verseNumber": 8,
-      "text": "מֵעֹצֶר וּמִמִּשְׁפָּט לֻקָּח וְאֶת דּוֹרוֹ מִי יְשׂוֹחֵחַ כִּי נִגְזַר מֵאֶרֶץ חַיִּים מִפֶּשַׁע עַמִּי נֶגַע לָמוֹ ׃ Lematy: מֵעֹצֶר (m/6115); וּמִמִּשְׁפָּט (c/m/4941); לֻקָּח (3947); וְאֶת (c/853); דּוֹרוֹ (1755); מִי (4310); יְשׂוֹחֵחַ (7878); כִּי (3588 a); נִגְזַר (1504); מֵאֶרֶץ (m/776); חַיִּים (2416 a); מִפֶּשַׁע (m/6588); עַמִּי (5971 a); נֶגַע (5061); לָמוֹ (l)."
+      "text": "מֵעֹ֤צֶר וּמִמִּשְׁפָּט֙ לֻקָּ֔ח וְאֶת־דּוֹר֖וֹ מִ֣י יְשׂוֹחֵ֑חַ כִּ֤י נִגְזַר֙ מֵאֶ֣רֶץ חַיִּ֔ים מִפֶּ֥שַׁע עַמִּ֖י נֶ֥גַע לָֽמוֹ ׃ Lematy: מֵעֹ֤צֶר (m/6115; HR/Ncmsa); וּמִמִּשְׁפָּט֙ (c/m/4941; HC/R/Ncmsa); לֻקָּ֔ח (3947; HVPp3ms); וְאֶת (c/853; HC/To); דּוֹר֖וֹ (1755; HNcmsc/Sp3ms); מִ֣י (4310; HTi); יְשׂוֹחֵ֑חַ (7878; HVpi3ms); כִּ֤י (3588 a; HC); נִגְזַר֙ (1504; HVNp3ms); מֵאֶ֣רֶץ (m/776; HR/Ncbsc); חַיִּ֔ים (2416 a; HAampa); מִפֶּ֥שַׁע (m/6588; HR/Ncmsc); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); נֶ֥גַע (5061; HNcmsa); לָֽמוֹ (l; HR/Sp3mp)."
     },
     {
       "id": "orig.ISA.53.9",
       "verseNumber": 9,
-      "text": "וַיִּתֵּן אֶת רְשָׁעִים קִבְרוֹ וְאֶת עָשִׁיר בְּמֹתָיו עַל לֹא חָמָס עָשָׂה וְלֹא מִרְמָה בְּפִיו ׃ Lematy: וַיִּתֵּן (c/5414); אֶת (854); רְשָׁעִים (7563); קִבְרוֹ (6913); וְאֶת (c/854); עָשִׁיר (6223); בְּמֹתָיו (b/4194); עַל (5921 a); לֹא (3808); חָמָס (2555); עָשָׂה (6213 a); וְלֹא (c/3808); מִרְמָה (4820); בְּפִיו (b/6310)."
+      "text": "וַיִּתֵּ֤ן אֶת־רְשָׁעִים֙ קִבְר֔וֹ וְאֶת־עָשִׁ֖יר בְּמֹתָ֑יו עַ֚ל לֹא־חָמָ֣ס עָשָׂ֔ה וְלֹ֥א מִרְמָ֖ה בְּפִֽיו ׃ Lematy: וַיִּתֵּ֤ן (c/5414; HC/Vqw3ms); אֶת (854; HR); רְשָׁעִים֙ (7563; HAampa); קִבְר֔וֹ (6913; HNcmsc/Sp3ms); וְאֶת (c/854; HC/R); עָשִׁ֖יר (6223; HAamsa); בְּמֹתָ֑יו (b/4194; HR/Ncmpc/Sp3ms); עַ֚ל (5921 a; HR); לֹא (3808; HTn); חָמָ֣ס (2555; HNcmsa); עָשָׂ֔ה (6213 a; HVqp3ms); וְלֹ֥א (c/3808; HC/Tn); מִרְמָ֖ה (4820; HNcfsa); בְּפִֽיו (b/6310; HR/Ncmsc/Sp3ms)."
     },
     {
       "id": "orig.ISA.53.10",
       "verseNumber": 10,
-      "text": "וַיהוָה חָפֵץ דַּכְּאוֹ הֶחֱלִי אִם תָּשִׂים אָשָׁם נַפְשׁוֹ יִרְאֶה זֶרַע יַאֲרִיךְ יָמִים וְחֵפֶץ יְהוָה בְּיָדוֹ יִצְלָח ׃ Lematy: וַיהוָה (c/3068); חָפֵץ (2654 a); דַּכְּאוֹ (1792); הֶחֱלִי (2470 a); אִם (518 a); תָּשִׂים (7760 a); אָשָׁם (817); נַפְשׁוֹ (5315); יִרְאֶה (7200); זֶרַע (2233); יַאֲרִיךְ (748); יָמִים (3117); וְחֵפֶץ (c/2656); יְהוָה (3068); בְּיָדוֹ (b/3027); יִצְלָח (6743 b)."
+      "text": "וַיהוָ֞ה חָפֵ֤ץ דַּכְּאוֹ֙ הֶֽחֱלִ֔י אִם־תָּשִׂ֤ים אָשָׁם֙ נַפְשׁ֔וֹ יִרְאֶ֥ה זֶ֖רַע יַאֲרִ֣יךְ יָמִ֑ים וְחֵ֥פֶץ יְהוָ֖ה בְּיָד֥וֹ יִצְלָֽח ׃ Lematy: וַיהוָ֞ה (c/3068; HC/Np); חָפֵ֤ץ (2654 a; HVqp3ms); דַּכְּאוֹ֙ (1792; HVpc/Sp3ms); הֶֽחֱלִ֔י (2470 a; HVhp3ms); אִם (518 a; HC); תָּשִׂ֤ים (7760 a; HVqi3fs); אָשָׁם֙ (817; HNcmsa); נַפְשׁ֔וֹ (5315; HNcbsc/Sp3ms); יִרְאֶ֥ה (7200; HVqi3ms); זֶ֖רַע (2233; HNcmsa); יַאֲרִ֣יךְ (748; HVhi3ms); יָמִ֑ים (3117; HNcmpa); וְחֵ֥פֶץ (c/2656; HC/Ncmsc); יְהוָ֖ה (3068; HNp); בְּיָד֥וֹ (b/3027; HR/Ncbsc/Sp3ms); יִצְלָֽח (6743 b; HVqi3ms)."
     },
     {
       "id": "orig.ISA.53.11",
       "verseNumber": 11,
-      "text": "מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע בְּדַעְתּוֹ יַצְדִּיק צַדִּיק עַבְדִּי לָרַבִּים וַעֲוֺנֹתָם הוּא יִסְבֹּל ׃ Lematy: מֵעֲמַל (m/5999); נַפְשׁוֹ (5315); יִרְאֶה (7200); יִשְׂבָּע (7646); בְּדַעְתּוֹ (b/1847); יַצְדִּיק (6663); צַדִּיק (6662); עַבְדִּי (5650); לָרַבִּים (l/7227 a); וַעֲוֺנֹתָם (c/5771); הוּא (1931); יִסְבֹּל (5445)."
+      "text": "מֵעֲמַ֤ל נַפְשׁוֹ֙ יִרְאֶ֣ה יִשְׂבָּ֔ע בְּדַעְתּ֗וֹ יַצְדִּ֥יק צַדִּ֛יק עַבְדִּ֖י לָֽרַבִּ֑ים וַעֲוֺנֹתָ֖ם ה֥וּא יִסְבֹּֽל ׃ Lematy: מֵעֲמַ֤ל (m/5999; HR/Ncbsc); נַפְשׁוֹ֙ (5315; HNcbsc/Sp3ms); יִרְאֶ֣ה (7200; HVqi3ms); יִשְׂבָּ֔ע (7646; HVqi3ms); בְּדַעְתּ֗וֹ (b/1847; HR/Ncfsc/Sp3ms); יַצְדִּ֥יק (6663; HVhi3ms); צַדִּ֛יק (6662; HAamsa); עַבְדִּ֖י (5650; HNcmsc/Sp1cs); לָֽרַבִּ֑ים (l/7227 a; HRd/Aampa); וַעֲוֺנֹתָ֖ם (c/5771; HC/Ncbpc/Sp3mp); ה֥וּא (1931; HPp3ms); יִסְבֹּֽל (5445; HVqi3ms)."
     },
     {
       "id": "orig.ISA.53.12",
       "verseNumber": 12,
-      "text": "לָכֵן אֲחַלֶּק לוֹ בָרַבִּים וְאֶת עֲצוּמִים יְחַלֵּק שָׁלָל תַּחַת אֲשֶׁר הֶעֱרָה לַמָּוֶת נַפְשׁוֹ וְאֶת פֹּשְׁעִים נִמְנָה וְהוּא חֵטְא רַבִּים נָשָׂא וְלַפֹּשְׁעִים יַפְגִּיעַ ׃ Lematy: לָכֵן (l/3651 c); אֲחַלֶּק (2505 a); לוֹ (l); בָרַבִּים (b/7227 a); וְאֶת (c/854); עֲצוּמִים (6099); יְחַלֵּק (2505 a); שָׁלָל (7998); תַּחַת (8478); אֲשֶׁר (834 a); הֶעֱרָה (6168); לַמָּוֶת (l/4194); נַפְשׁוֹ (5315); וְאֶת (c/854); פֹּשְׁעִים (6586); נִמְנָה (4487); וְהוּא (c/1931); חֵטְא (2399); רַבִּים (7227 a); נָשָׂא (5375); וְלַפֹּשְׁעִים (c/l/6586); יַפְגִּיעַ (6293)."
+      "text": "לָכֵ֞ן אֲחַלֶּק־ל֣וֹ בָרַבִּ֗ים וְאֶת־עֲצוּמִים֮ יְחַלֵּ֣ק שָׁלָל֒ תַּ֗חַת אֲשֶׁ֨ר הֶעֱרָ֤ה לַמָּ֨וֶת֙ נַפְשׁ֔וֹ וְאֶת־פֹּשְׁעִ֖ים נִמְנָ֑ה וְהוּא֙ חֵטְא־רַבִּ֣ים נָשָׂ֔א וְלַפֹּשְׁעִ֖ים יַפְגִּֽיעַ ׃ ס Lematy: לָכֵ֞ן (l/3651 c; HR/D); אֲחַלֶּק (2505 a; HVpi1cs); ל֣וֹ (l; HR/Sp3ms); בָרַבִּ֗ים (b/7227 a; HRd/Aampa); וְאֶת (c/854; HC/R); עֲצוּמִים֮ (6099; HAampa); יְחַלֵּ֣ק (2505 a; HVpi3ms); שָׁלָל֒ (7998; HNcmsa); תַּ֗חַת (8478; HR); אֲשֶׁ֨ר (834 a; HTr); הֶעֱרָ֤ה (6168; HVhp3ms); לַמָּ֨וֶת֙ (l/4194; HRd/Ncmsa); נַפְשׁ֔וֹ (5315; HNcbsc/Sp3ms); וְאֶת (c/854; HC/R); פֹּשְׁעִ֖ים (6586; HVqrmpa); נִמְנָ֑ה (4487; HVNp3ms); וְהוּא֙ (c/1931; HC/Pp3ms); חֵטְא (2399; HNcmsc); רַבִּ֣ים (7227 a; HAampa); נָשָׂ֔א (5375; HVqp3ms); וְלַפֹּשְׁעִ֖ים (c/l/6586; HC/Rd/Vqrmpa); יַפְגִּֽיעַ (6293; HVhi3ms)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.53.1",
+      "id": "study.ISA.53",
       "title": "Warstwa Głębia",
-      "text": "Pieśń o Słudze mówi głosem „my”: my nie ceniliśmy go, my zbłądziliśmy jak owce, a on dźwigał nasze choroby, boleści, przestępstwa i winy. Milczenie Sługi — baranek na rzeź, owca wobec strzygących — stoi w centrum; nie otwiera ust ani w ucisku, ani w sądzie. PAN włożył na niego winę wszystkich; kara dla naszego pokoju i uzdrowienie jego ranami są opisane bez dopisywania wyjaśnień spoza tekstu. Koniec pieśni odwraca los: potomstwo, przedłużone dni, usprawiedliwienie wielu i dział wśród wielkich. Tożsamości Sługi tekst wprost nie nazywa; przekład zachowuje neutralność i wierność obrazom oryginału. Karty decyzji אָשָׁם (werset dziesiąty). A) „ofiarę za winę” (rekomenduję; termin ofiarny z Pięcioksięgu) czy B) „zadośćuczynienie” (szerzej, bez odcienia ofiarnego)? Status: YELLOW. מֵעֲמַל נַפְשׁוֹ יִרְאֶה (werset jedenasty). A) „Z udręki swojej duszy zobaczy i nasyci się” (rekomenduję; za tekstem hebrajskim, bez dopisanego przedmiotu) czy B) dopowiedzenie przedmiotu „zobaczy światło” według części świadków tekstu (osobna decyzja tekstualna Prezesa)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 12; wersety Przekładu: 12; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: kto uwierzył zwiastowaniu o ramieniu PANA; sługa wzgardzony i odrzucony, mąż boleści; on poniósł choroby i winy wielu, milczał jak jagnię prowadzone na rzeź, został odcięty od ziemi żyjących, a jednak ujrzy potomstwo, przedłuży dni i wstawia się za przestępców.\n- מי האמין לשמעתנו וזרוע יהוה על־מי נגלתה ׃ (werset pierwszym) oddano „Kto uwierzył naszemu zwiastowaniu, a ramię PANA komu zostało objawione?” — karta decyzji YELLOW poniżej.\n- ויעל כיונק לפניו וכשרש מארץ ציה לא־תאר לו ולא הדר ונראהו ולא־מראה ונחמדהו ׃ (werset drugim) oddano „Wyrósł przed Nim jak młody pęd i jak korzeń z suchej ziemi; nie miał postaci ani blasku, abyśmy na niego patrzyli, ani wyglądu, abyśmy go pożądali.” — karta decyzji YELLOW poniżej.\n- נבזה וחדל אישים איש מכאבות וידוע חלי וכמסתר פנים ממנו נבזה ולא חשבנהו ׃ (werset trzecim) oddano „Wzgardzony i odrzucony przez ludzi, mąż boleści i zaznajomiony z cierpieniem; jak ktoś, przed kim zakrywa się twarz, był wzgardzony, a my nie ceniliśmy go.” — karta decyzji YELLOW poniżej.\n- אכן חלינו הוא נשא ומכאבינו סבלם ואנחנו חשבנהו נגוע מכה אלהים ומענה ׃ (werset czwartym) oddano „Zaprawdę, on poniósł nasze choroby i dźwigał nasze boleści, a my uważaliśmy go za dotkniętego, uderzonego przez Boga i upokorzonego.” — karta decyzji YELLOW poniżej.\n- והוא מחלל מפשענו מדכא מעונתינו מוסר שלומנו עליו ובחברתו נרפא־לנו ׃ (werset piątym) oddano „Lecz on był przebity z powodu naszych przestępstw, zmiażdżony z powodu naszych win; kara dla naszego pokoju była na nim, a przez jego ranę zostaliśmy uzdrowieni.” — karta decyzji YELLOW poniżej.\n- כלנו כצאן תעינו איש לדרכו פנינו ויהוה הפגיע בו את עון כלנו ׃ (werset szóstym) oddano „Wszyscy my jak owce zbłądziliśmy, każdy zwrócił się na swoją drogę, a PAN złożył na niego winę nas wszystkich.” — karta decyzji YELLOW poniżej.\n- נגש והוא נענה ולא יפתח־פיו כשה לטבח יובל וכרחל לפני גזזיה נאלמה ולא יפתח פיו ׃ (werset siódmym) oddano „Był uciskany i upokarzany, lecz nie otworzył swoich ust; jak jagnię prowadzone na rzeź i jak owca niema przed tymi, którzy ją strzygą, tak nie otworzył swoich ust.” — karta decyzji YELLOW poniżej.\n- מעצר וממשפט לקח ואת־דורו מי ישוחח כי נגזר מארץ חיים מפשע עמי נגע למו ׃ (werset ósmym) oddano „Z ucisku i sądu został zabrany; a o jego pokoleniu kto opowie? Bo został odcięty od ziemi żyjących; z powodu przestępstwa mojego ludu spadł na niego cios.” — karta decyzji YELLOW poniżej.\n- ויתן את־רשעים קברו ואת־עשיר במתיו על לא־חמס עשה ולא מרמה בפיו ׃ (werset dziewiątym) oddano „Wyznaczono mu grób z bezbożnymi, a z bogatym w jego śmierci, chociaż nie uczynił przemocy ani nie było podstępu w jego ustach.” — karta decyzji YELLOW poniżej.\n- ויהוה חפץ דכאו החלי אם־תשים אשם נפשו יראה זרע יאריך ימים וחפץ יהוה בידו יצלח ׃ (werset dziesiątym) oddano „Lecz PAN upodobał sobie zmiażdżyć go, dotknął go cierpieniem; jeśli jego dusza złoży ofiarę za winę, ujrzy potomstwo, przedłuży dni, a upodobanie PANA powiedzie się w jego ręku.” — karta decyzji YELLOW poniżej.\n- מעמל נפשו יראה ישבע בדעתו יצדיק צדיק עבדי לרבים ועונתם הוא יסבל ׃ (werset jedenastym) oddano „Z trudu swojej duszy ujrzy i nasyci się; swoim poznaniem sprawiedliwy, mój sługa, usprawiedliwi wielu i poniesie ich winy.” — karta decyzji YELLOW poniżej.\n- לכן אחלק־לו ברבים ואת־עצומים יחלק שלל תחת אשר הערה למות נפשו ואת־פשעים נמנה והוא חטא־רבים נשא ולפשעים יפגיע ׃ ס (werset dwunastym) oddano „Dlatego przydzielę mu dział wśród wielkich, a z mocnymi podzieli łup, ponieważ wylał swoją duszę na śmierć i został zaliczony do przestępców; on poniósł grzech wielu i wstawia się za przestępców.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale cztery razy i oddano je jako PAN. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisów ketiw/qere brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — naszemu zwiastowaniu (werset pierwszym)\nPropozycja: „Kto uwierzył naszemu zwiastowaniu, a ramię PANA komu zostało objawione?” (rekomenduję). Alternatywa: „Kto uwierzył temu, co usłyszeliśmy, a ramię PANA komu zostało objawione?”. Uzasadnienie: מִי הֶאֱמִין לִשְׁמֻעָתֵנוּ — שְׁמֻעָה to wieść, zwiastowanie, to, co się słyszy; propozycja łączy rozdział z zwiastunem z rozdziału poprzedniego bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 2 — jak młody pęd przed Nim (werset drugim)\nPropozycja: „Wyrósł przed Nim jak młody pęd i jak korzeń z suchej ziemi” (rekomenduję). Alternatywa: „Wyrósł przed nim jak młody pęd i jak korzeń z suchej ziemi”. Uzasadnienie: וַיַּעַל כַּיּוֹנֵק לְפָנָיו — zaimek w לְפָנָיו odnosi się do PANA z wersetu pierwszego, stąd wielka litera; יוֹנֵק to młody pęd, odrost. Brak postaci i blasku (לֹא־תֹאַר לוֹ וְלֹא הָדָר) zachowany dosłownie. Status: YELLOW.\n\n### YELLOW 3 — odrzucony przez ludzi (werset trzecim)\nPropozycja: „Wzgardzony i odrzucony przez ludzi, mąż boleści i zaznajomiony z cierpieniem” (rekomenduję). Alternatywa: „Wzgardzony i opuszczony przez ludzi, mąż boleści i zaznajomiony z cierpieniem”. Uzasadnienie: נִבְזֶה וַחֲדַל אִישִׁים — חֲדַל אִישִׁים to porzucony, odrzucony przez ludzi; obraz zakrywania twarzy (וּכְמַסְתֵּר פָּנִים מִמֶּנּוּ) oddano jako zakrywanie twarzy przed nim. Status: YELLOW.\n\n### YELLOW 4 — on poniósł nasze choroby (werset czwartym)\nPropozycja: „Zaprawdę, on poniósł nasze choroby i dźwigał nasze boleści” (rekomenduję). Alternatywa: „Zaprawdę, on wziął na siebie nasze cierpienia i dźwigał nasze boleści”. Uzasadnienie: אָכֵן חֳלָיֵנוּ הוּא נָשָׂא וּמַכְאֹבֵינוּ סְבָלָם — חֳלָיִים to choroby, מַכְאֹבִים boleści; ocena mówiących, że był uderzony przez Boga, zachowana jako ich ocena, nie jako stwierdzenie narratora. Status: YELLOW.\n\n### YELLOW 5 — przebity z powodu naszych przestępstw (werset piątym)\nPropozycja: „Lecz on był przebity z powodu naszych przestępstw, zmiażdżony z powodu naszych win” (rekomenduję). Alternatywa: „Lecz on był przebity za nasze przestępstwa, zmiażdżony za nasze winy”. Uzasadnienie: וְהוּא מְחֹלָל מִפְּשָׁעֵנוּ מְדֻכָּא מֵעֲוֺנֹתֵינוּ — przyimek מִן wskazuje przyczynę, stąd z powodu; מְחֹלָל to przebity, zraniony. Decyzja Prezesa rozstrzygnie między formą przyczynową a zastępczą. Status: YELLOW.\n\n### YELLOW 6 — kara dla naszego pokoju była na nim (werset piątym)\nPropozycja: „kara dla naszego pokoju była na nim, a przez jego ranę zostaliśmy uzdrowieni” (rekomenduję). Alternatywa: „karanie, które nam przynosi pokój, było na nim, a przez jego rany zostaliśmy uzdrowieni”. Uzasadnienie: מוּסַר שְׁלוֹמֵנוּ עָלָיו וּבַחֲבֻרָתוֹ נִרְפָא־לָנוּ — מוּסָר to karcenie, kara; חֲבֻרָה w liczbie pojedynczej, stąd jego rana, nie rany. Status: YELLOW.\n\n### YELLOW 7 — PAN złożył na niego winę nas wszystkich (werset szóstym)\nPropozycja: „a PAN złożył na niego winę nas wszystkich” (rekomenduję). Alternatywa: „a PAN sprawił, że spotkała go wina nas wszystkich”. Uzasadnienie: וַיהוָה הִפְגִּיעַ בּוֹ אֵת עֲוֺן כֻּלָּנוּ — הִפְגִּיעַ to sprawić, by coś kogoś spotkało, złożyć na kogoś; ten sam rdzeń wraca w wersecie dwunastym przy wstawianiu się. Status: YELLOW.\n\n### YELLOW 8 — uciskany i upokarzany, lecz nie otworzył ust (werset siódmym)\nPropozycja: „Był uciskany i upokarzany, lecz nie otworzył swoich ust” (rekomenduję). Alternatywa: „Był dręczony i poniżany, lecz nie otworzył swoich ust”. Uzasadnienie: נִגַּשׂ וְהוּא נַעֲנֶה וְלֹא יִפְתַּח־פִּיו — powtórzenie nieotwierania ust zachowane w obu częściach wersetu, wraz z obrazem jagnięcia i owcy przed strzygącymi. Status: YELLOW.\n\n### YELLOW 9 — o jego pokoleniu kto opowie (werset ósmym)\nPropozycja: „a o jego pokoleniu kto opowie?” (rekomenduję). Alternatywa: „a o jego współczesnych kto się zastanowi?”. Uzasadnienie: וְאֶת־דּוֹרוֹ מִי יְשׂוֹחֵחַ — דּוֹר to pokolenie, współcześni; יְשׂוֹחֵחַ to rozważać, opowiadać. Propozycja zachowuje pokolenie bez rozstrzygania, czy chodzi o potomków, czy współczesnych. Status: YELLOW.\n\n### YELLOW 10 — spadł na niego cios (werset ósmym)\nPropozycja: „z powodu przestępstwa mojego ludu spadł na niego cios” (rekomenduję). Alternatywa: „z powodu przestępstwa mojego ludu spadł na nich cios”. Uzasadnienie: מִפֶּשַׁע עַמִּי נֶגַע לָמוֹ — לָמוֹ jest formą liczby mnogiej, używaną też poetycko o jednostce; propozycja odnosi cios do sługi, alternatywa zachowuje liczbę mnogą. Decyzja Prezesa. Status: YELLOW.\n\n### YELLOW 11 — wyznaczono mu grób z bezbożnymi (werset dziewiątym)\nPropozycja: „Wyznaczono mu grób z bezbożnymi, a z bogatym w jego śmierci” (rekomenduję). Alternatywa: „Dano mu grób z bezbożnymi, a z bogatym w jego śmierciach”. Uzasadnienie: וַיִּתֵּן אֶת־רְשָׁעִים קִבְרוֹ וְאֶת־עָשִׁיר בְּמֹתָיו — podmiot czasownika nie jest nazwany, stąd forma bezosobowa; בְּמֹתָיו jest liczbą mnogą, w Przekładzie oddaną liczbą pojedynczą. Klauzula עַל לֹא־חָמָס עָשָׂה oddana jako chociaż, nie ponieważ. Status: YELLOW.\n\n### YELLOW 12 — jeśli jego dusza złoży ofiarę za winę (werset dziesiątym)\nPropozycja: „jeśli jego dusza złoży ofiarę za winę, ujrzy potomstwo, przedłuży dni” (rekomenduję). Alternatywa: „jeśli złożysz jego duszę jako ofiarę za winę, ujrzy potomstwo, przedłuży dni”. Uzasadnienie: אִם־תָּשִׂים אָשָׁם נַפְשׁוֹ — forma תָּשִׂים może być drugą osobą liczby pojedynczej rodzaju męskiego albo trzecią osobą rodzaju żeńskiego przy podmiocie נֶפֶשׁ; אָשָׁם to wina i ofiara za winę. Początek wersetu, וַיהוָה חָפֵץ דַּכְּאוֹ, oddano bez łagodzenia: PAN upodobał sobie zmiażdżyć go. Status: YELLOW.\n\n### YELLOW 13 — z trudu swojej duszy ujrzy i nasyci się (werset jedenastym)\nPropozycja: „Z trudu swojej duszy ujrzy i nasyci się; swoim poznaniem sprawiedliwy, mój sługa, usprawiedliwi wielu” (rekomenduję). Alternatywa: „Z trudu swojej duszy ujrzy światłość i nasyci się”. Uzasadnienie: מֵעֲמַל נַפְשׁוֹ יִרְאֶה יִשְׂבָּע — w tekście WLC/OSHB czasownik יִרְאֶה nie ma dopełnienia; propozycja niczego nie dopisuje, alternatywa z dopełnieniem wymagałaby osobnej decyzji Prezesa. בְּדַעְתּוֹ oddano swoim poznaniem, a יַצְדִּיק jako usprawiedliwi. Status: YELLOW.\n\n### YELLOW 14 — dział wśród wielkich i wstawia się za przestępców (werset dwunastym)\nPropozycja: „Dlatego przydzielę mu dział wśród wielkich, a z mocnymi podzieli łup” oraz „i wstawia się za przestępców” (rekomenduję). Alternatywa: „Dlatego przydzielę mu dział wśród wielu, a z mocnymi podzieli łup” oraz „i wstawia się za przestępcami”. Uzasadnienie: לָכֵן אֲחַלֶּק־לוֹ בָרַבִּים — רַבִּים znaczy liczni i wielcy; w tym rozdziale oddano je wcześniej jako wielu, tu propozycja wybiera wielkich ze względu na równoległych mocnych. וְלַפֹּשְׁעִים יַפְגִּיעַ to wstawianie się za przestępców, tym samym rdzeniem co złożenie winy w wersecie szóstym. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.53.1",
+      "id": "refl.ISA.53",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten rozdział uczy patrzeć inaczej: wzgardzony okazuje się dźwigającym nasze winy, a milczenie okazuje się siłą. Pytania: Czy nie cenię tego, kogo Bóg posyła, bo nie ma urody? Czy moje zbłąkanie jak owcy już wyznałem? Gest na dziś: Podziękuj dziś za uzdrowienie i pokój, których sam nie mogłeś sobie dać. Modlitwa: PANIE, dziękuję za Sługę, który dźwigał winę wielu i wstawiał się za przestępcami; naucz mnie pokoju i milczenia ufności. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się pytaniem, kto uwierzył zwiastowaniu o ramieniu PANA. Sługa wyrósł jak korzeń z suchej ziemi, był wzgardzony i odrzucony, a my nie ceniliśmy go. On poniósł choroby i boleści, milczał jak jagnię prowadzone na rzeź i został zaliczony do przestępców, choć nie uczynił przemocy ani nie było podstępu w jego ustach. A jednak ujrzy potomstwo, przedłuży dni i wstawia się za przestępców.\n\nPytania: Czy wierzę zwiastowaniu, czy tylko temu, co ma postać i blask? Kogo dziś nie cenię, choć niesie cudzy ciężar? Czy moje usta są wolne od podstępu?\n\nGest na dziś: Stań dziś przy jednej wzgardzonej osobie i nazwij jej ciężar po imieniu, bez odwracania twarzy.\n\nModlitwa: PANIE, otwórz moje oczy na Twoje ramię i naucz mnie nie odwracać twarzy od cierpiących. Amen.\n\n---"
     }
   ],
   "variants": [],
