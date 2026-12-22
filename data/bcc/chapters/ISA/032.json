@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 32",
   "expectedVerseCount": 20,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/32/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/32/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Król będzie panował sprawiedliwie",
+      "title": "Król ku sprawiedliwości, człowiek jak kryjówka",
       "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Głupca nie nazywać szlachetnym",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Kobiety beztroskie, córki pewne siebie",
+      "startVerse": 9,
+      "endVerse": 14
+    },
+    {
+      "title": "Duch z wysokości: pustynia sadem",
+      "startVerse": 15,
+      "endVerse": 19
+    },
+    {
+      "title": "Szczęśliwi siejący nad wodą",
+      "startVerse": 20,
       "endVerse": 20
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.32.1",
       "number": 1,
-      "text": "Oto król będzie panował sprawiedliwie, a książęta będą rządzić według prawa.",
+      "text": "Oto król będzie królował ku sprawiedliwości, a książęta będą rządzić ku prawu.",
       "sourceRefs": [
         "orig.ISA.32.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.32.2",
       "number": 2,
-      "text": "I będzie człowiek jak osłona przed wiatrem i schronienie przed burzą, jak strumienie wody na suchym miejscu, jak cień wielkiej skały w spragnionej ziemi.",
+      "text": "I człowiek będzie jak kryjówka przed wiatrem i osłona przed ulewą, jak strumienie wody na suchym miejscu, jak cień ciężkiej skały w spragnionej ziemi.",
       "sourceRefs": [
         "orig.ISA.32.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.32.3",
       "number": 3,
-      "text": "Oczy widzących nie będą już odwrócone, a uszy słuchających będą uważnie słuchać.",
+      "text": "I oczy widzących nie będą się odwracać, a uszy słuchających będą uważnie słuchać.",
       "sourceRefs": [
         "orig.ISA.32.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.32.4",
       "number": 4,
-      "text": "Serce pochopnych zrozumie poznanie, a język jąkających się będzie szybko mówić wyraźnie.",
+      "text": "I serce pochopnych zrozumie, aby poznać, a język jąkających się pośpieszy mówić wyraźnie.",
       "sourceRefs": [
         "orig.ISA.32.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.32.5",
       "number": 5,
-      "text": "Nie będą już nazywać głupca szlachetnym ani skąpca hojnym.",
+      "text": "Głupca nie będą już nazywać szlachetnym, a o skąpcu nie powie się: hojny.",
       "sourceRefs": [
         "orig.ISA.32.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.32.6",
       "number": 6,
-      "text": "Bo głupiec mówi głupstwa, a jego serce czyni nieprawość: dopuszcza się bezbożności i mówi o PANU błędnie, pozostawia głodnego z pustą duszą i spragnionemu odmawia napoju.",
+      "text": "Bo głupiec mówi głupstwo, a jego serce czyni nieprawość, aby czynić bezbożność i mówić o PANU błędnie, aby opróżnić duszę głodnego i pozbawić spragnionego napoju.",
       "sourceRefs": [
         "orig.ISA.32.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.32.7",
       "number": 7,
-      "text": "A skąpiec — jego narzędzia są złe; układa podstępy, aby niszczyć ubogich kłamliwymi słowami, nawet gdy ubogi mówi słusznie.",
+      "text": "A skąpiec: jego narzędzia są złe; on układa nikczemne zamysły, aby niszczyć ubogich słowami kłamstwa, także gdy ubogi mówi prawo.",
       "sourceRefs": [
         "orig.ISA.32.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.32.8",
       "number": 8,
-      "text": "Szlachetny zaś układa szlachetne rzeczy i przy szlachetnych rzeczach stoi.",
+      "text": "A szlachetny układa rzeczy szlachetne i przy rzeczach szlachetnych stoi.",
       "sourceRefs": [
         "orig.ISA.32.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.32.9",
       "number": 9,
-      "text": "Kobiety beztroskie, wstańcie, słuchajcie mojego głosu; córki ufające sobie, nastawcie ucha na moją mowę.",
+      "text": "Kobiety beztroskie, wstańcie, słuchajcie mojego głosu; córki pewne siebie, nastawcie ucha na moją mowę.",
       "sourceRefs": [
         "orig.ISA.32.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.32.10",
       "number": 10,
-      "text": "Za rok z okładem zadrżycie, ufające sobie, bo skończy się winobranie, a zbioru nie będzie.",
+      "text": "Dni ponad rok zadrżycie, pewne siebie, bo skończy się winobranie, a zbiór nie przyjdzie.",
       "sourceRefs": [
         "orig.ISA.32.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.32.11",
       "number": 11,
-      "text": "Drżyjcie, beztroskie, zadrżyjcie, ufające sobie; rozbierzcie się, obnażcie się i przepaszcie biodra.",
+      "text": "Drżyjcie, beztroskie, zadrżyjcie, pewne siebie; rozbierzcie się i obnażcie, i przepaszcie biodra.",
       "sourceRefs": [
         "orig.ISA.32.11"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.32.12",
       "number": 12,
-      "text": "Bijcie się w piersi nad pięknymi polami, nad owocną winoroślą,",
+      "text": "Bijąc się w piersi, lamentujcie nad polami rozkoszy, nad owocną winoroślą,",
       "sourceRefs": [
         "orig.ISA.32.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.32.13",
       "number": 13,
-      "text": "nad ziemią mojego ludu, na której wyrośnie cierń i oset, nad wszystkimi domami radości w rozbawionym mieście.",
+      "text": "nad ziemią mojego ludu, na której wzejdzie cierń i oset, tak, nad wszystkimi domami radości, miastem wesołym.",
       "sourceRefs": [
         "orig.ISA.32.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.32.14",
       "number": 14,
-      "text": "Bo pałac będzie opuszczony, wrzawa miasta ustanie; wzgórze i wieża staną się na zawsze jaskiniami, radością dzikich osłów, pastwiskiem trzód —",
+      "text": "Bo pałac będzie opuszczony, wrzawa miasta porzucona; wzgórze i wieża strażnicza będą jaskiniami na wieki, radością dzikich osłów, pastwiskiem trzód,",
       "sourceRefs": [
         "orig.ISA.32.14"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.32.15",
       "number": 15,
-      "text": "aż wyleje się na nas Duch z wysokości i pustynia stanie się sadem, a sad będzie uważany za las.",
+      "text": "aż wyleje się na nas Duch z wysokości, i pustynia stanie się sadem, a sad będzie uważany za las.",
       "sourceRefs": [
         "orig.ISA.32.15"
       ]
@@ -154,7 +174,7 @@
     {
       "id": "ISA.32.16",
       "number": 16,
-      "text": "Wtedy prawo zamieszka na pustyni, a sprawiedliwość osiądzie w sadzie.",
+      "text": "I prawo zamieszka na pustyni, a sprawiedliwość osiądzie w sadzie.",
       "sourceRefs": [
         "orig.ISA.32.16"
       ]
@@ -162,7 +182,7 @@
     {
       "id": "ISA.32.17",
       "number": 17,
-      "text": "Dziełem sprawiedliwości będzie pokój, a owocem sprawiedliwości — spokój i bezpieczeństwo na wieki.",
+      "text": "I dziełem sprawiedliwości będzie pokój, a służbą sprawiedliwości spokój i bezpieczeństwo na wieki.",
       "sourceRefs": [
         "orig.ISA.32.17"
       ]
@@ -170,7 +190,7 @@
     {
       "id": "ISA.32.18",
       "number": 18,
-      "text": "Mój lud zamieszka w siedzibie pokoju, w bezpiecznych mieszkaniach i w spokojnych miejscach odpoczynku.",
+      "text": "I mój lud zamieszka w siedzibie pokoju, w bezpiecznych mieszkaniach i w spokojnych miejscach odpoczynku.",
       "sourceRefs": [
         "orig.ISA.32.18"
       ]
@@ -178,7 +198,7 @@
     {
       "id": "ISA.32.19",
       "number": 19,
-      "text": "A spadnie grad, gdy las się powali, i miasto zniży się w niskości.",
+      "text": "I spadnie grad, gdy las się powali, a miasto zniży się w niskości.",
       "sourceRefs": [
         "orig.ISA.32.19"
       ]
@@ -196,116 +216,116 @@
     {
       "id": "orig.ISA.32.1",
       "verseNumber": 1,
-      "text": "הֵן לְצֶדֶק יִמְלָךְ ־ מֶלֶךְ וּלְשָׂרִים לְמִשְׁפָּט יָשֹֽׂרוּ ׃ hēn ləṣedeq yiməlākə - melekə wləšāriym ləmišəpāṭ yāšōrw . Lematy: הֵן (2005); לְצֶדֶק (6664); יִמְלָךְ (4427 a); מֶלֶךְ (4428); וּלְשָׂרִים (l/8269); לְמִשְׁפָּט (4941); יָשֹֽׂרוּ (8323)."
+      "text": "הֵ֥ן לְצֶ֖דֶק יִמְלָךְ־מֶ֑לֶךְ וּלְשָׂרִ֖ים לְמִשְׁפָּ֥ט יָשֹֽׂרוּ ׃ Lematy: הֵ֥ן (2005; HTm); לְצֶ֖דֶק (l/6664; HR/Ncmsa); יִמְלָךְ (4427 a; HVqi3ms); מֶ֑לֶךְ (4428; HNcmsa); וּלְשָׂרִ֖ים (c/l/8269; HC/R/Ncmpa); לְמִשְׁפָּ֥ט (l/4941; HR/Ncmsa); יָשֹֽׂרוּ (8323; HVqi3mp)."
     },
     {
       "id": "orig.ISA.32.2",
       "verseNumber": 2,
-      "text": "וְהָיָה ־ אִישׁ כְּמַֽחֲבֵא ־ רוּחַ וְסֵתֶר זָרֶם כְּפַלְגֵי ־ מַיִם בְּצָיוֹן כְּצֵל סֶֽלַע ־ כָּבֵד בְּאֶרֶץ עֲיֵפָֽה ׃ wəhāyāh - ’iyš kəmaḥăbē’ - rwḥa wəsēter zārem kəpaləgēy - mayim bəṣāywōn kəṣēl sela‘ - kābēd bə’ereṣ ‘ăyēpāh . Lematy: וְהָיָה (1961); אִישׁ (376); כְּמַֽחֲבֵא (4224 a); רוּחַ (7307); וְסֵתֶר (5643 a); זָרֶם (2230); כְּפַלְגֵי (6388); מַיִם (4325); בְּצָיוֹן (6724); כְּצֵל (6738); סֶֽלַע (5553); כָּבֵד (3515); בְּאֶרֶץ (776); עֲיֵפָֽה (5889)."
+      "text": "וְהָיָה־אִ֥ישׁ כְּמַֽחֲבֵא־ר֖וּחַ וְסֵ֣תֶר זָ֑רֶם כְּפַלְגֵי־מַ֣יִם בְּצָי֔וֹן כְּצֵ֥ל סֶֽלַע־כָּבֵ֖ד בְּאֶ֥רֶץ עֲיֵפָֽה ׃ Lematy: וְהָיָה (c/1961; HC/Vqq3ms); אִ֥ישׁ (376; HNcmsa); כְּמַֽחֲבֵא (k/4224 a; HR/Ncmsc); ר֖וּחַ (7307; HNcbsa); וְסֵ֣תֶר (c/5643 a; HC/Ncmsc); זָ֑רֶם (2230; HNcmsa); כְּפַלְגֵי (k/6388; HR/Ncmpc); מַ֣יִם (4325; HNcmpa); בְּצָי֔וֹן (b/6724; HR/Ncmsa); כְּצֵ֥ל (k/6738; HR/Ncmsc); סֶֽלַע (5553; HNcmsa); כָּבֵ֖ד (3515; HAamsa); בְּאֶ֥רֶץ (b/776; HR/Ncbsa); עֲיֵפָֽה (5889; HAafsa)."
     },
     {
       "id": "orig.ISA.32.3",
       "verseNumber": 3,
-      "text": "וְלֹא תִשְׁעֶינָה עֵינֵי רֹאִים וְאָזְנֵי שֹׁמְעִים תִּקְשַֽׁבְנָה ׃ wəlō’ tišə‘eynāh ‘ēynēy rō’iym wə’āzənēy šōmə‘iym tiqəšabənāh . Lematy: וְלֹא (3808); תִשְׁעֶינָה (8159); עֵינֵי (5869 a); רֹאִים (7200); וְאָזְנֵי (241); שֹׁמְעִים (8085); תִּקְשַֽׁבְנָה (7181)."
+      "text": "וְלֹ֥א תִשְׁעֶ֖ינָה עֵינֵ֣י רֹאִ֑ים וְאָזְנֵ֥י שֹׁמְעִ֖ים תִּקְשַֽׁבְנָה ׃ Lematy: וְלֹ֥א (c/3808; HC/Tn); תִשְׁעֶ֖ינָה (8159; HVqi3fp); עֵינֵ֣י (5869 a; HNcbdc); רֹאִ֑ים (7200; HVqrmpa); וְאָזְנֵ֥י (c/241; HC/Ncfdc); שֹׁמְעִ֖ים (8085; HVqrmpa); תִּקְשַֽׁבְנָה (7181; HVqi3fp)."
     },
     {
       "id": "orig.ISA.32.4",
       "verseNumber": 4,
-      "text": "וּלְבַב נִמְהָרִים יָבִין לָדָעַת וּלְשׁוֹן עִלְּגִים תְּמַהֵר לְדַבֵּר צָחֽוֹת ׃ wləbab niməhāriym yābiyn lādā‘at wləšwōn ‘iləgiym təmahēr lədabēr ṣāḥwōt . Lematy: וּלְבַב (3824); נִמְהָרִים (4116 a); יָבִין (995); לָדָעַת (3045); וּלְשׁוֹן (3956); עִלְּגִים (5926); תְּמַהֵר (4116 a); לְדַבֵּר (1696); צָחֽוֹת (6703)."
+      "text": "וּלְבַ֥ב נִמְהָרִ֖ים יָבִ֣ין לָדָ֑עַת וּלְשׁ֣וֹן עִלְּגִ֔ים תְּמַהֵ֖ר לְדַבֵּ֥ר צָחֽוֹת ׃ Lematy: וּלְבַ֥ב (c/3824; HC/Ncmsc); נִמְהָרִ֖ים (4116 a; HVNrmpa); יָבִ֣ין (995; HVqi3ms); לָדָ֑עַת (l/3045; HR/Vqc); וּלְשׁ֣וֹן (c/3956; HC/Ncbsc); עִלְּגִ֔ים (5926; HAampa); תְּמַהֵ֖ר (4116 a; HVpi3fs); לְדַבֵּ֥ר (l/1696; HR/Vpc); צָחֽוֹת (6703; HAafpa)."
     },
     {
       "id": "orig.ISA.32.5",
       "verseNumber": 5,
-      "text": "לֹֽא ־ יִקָּרֵא עוֹד לְנָבָל נָדִיב וּלְכִילַי לֹא יֵֽאָמֵר שֽׁוֹעַ ׃ lō’ - yiqārē’ ‘wōd lənābāl nādiyb wləkiylay lō’ yē’āmēr šwō‘a . Lematy: לֹֽא (3808); יִקָּרֵא (7121); עוֹד (5750); לְנָבָל (5036); נָדִיב (5081); וּלְכִילַי (l/3596); לֹא (3808); יֵֽאָמֵר (559); שֽׁוֹעַ (7771 a)."
+      "text": "לֹֽא־יִקָּרֵ֥א ע֛וֹד לְנָבָ֖ל נָדִ֑יב וּלְכִילַ֕י לֹ֥א יֵֽאָמֵ֖ר שֽׁוֹעַ ׃ Lematy: לֹֽא (3808; HTn); יִקָּרֵ֥א (7121; HVNi3ms); ע֛וֹד (5750; HD); לְנָבָ֖ל (l/5036; HR/Aamsa); נָדִ֑יב (5081; HAamsa); וּלְכִילַ֕י (c/l/3596; HC/R/Ncmsa); לֹ֥א (3808; HTn); יֵֽאָמֵ֖ר (559; HVNi3ms); שֽׁוֹעַ (7771 a; HNcmsa)."
     },
     {
       "id": "orig.ISA.32.6",
       "verseNumber": 6,
-      "text": "כִּי נָבָל נְבָלָה יְדַבֵּר וְלִבּוֹ יַעֲשֶׂה ־ אָוֶן לַעֲשׂוֹת חֹנֶף וּלְדַבֵּר אֶל ־ יְהוָה תּוֹעָה לְהָרִיק נֶפֶשׁ רָעֵב וּמַשְׁקֶה צָמֵא יַחְסִֽיר ׃ kiy nābāl nəbālāh yədabēr wəlibwō ya‘ăšeh - ’āwen la‘ăšwōt ḥōnep wlədabēr ’el - yəhwāh twō‘āh ləhāriyq nepeš rā‘ēb wmašəqeh ṣāmē’ yaḥəsiyr . Lematy: כִּי (3588 a); נָבָל (5036); נְבָלָה (5039); יְדַבֵּר (1696); וְלִבּוֹ (3820 a); יַעֲשֶׂה (6213 a); אָוֶן (205); לַעֲשׂוֹת (6213 a); חֹנֶף (2612); וּלְדַבֵּר (l/1696); אֶל (413); יְהוָה (3068); תּוֹעָה (8442); לְהָרִיק (7324); נֶפֶשׁ (5315); רָעֵב (7457); וּמַשְׁקֶה (4945 b); צָמֵא (6771); יַחְסִֽיר (2637)."
+      "text": "כִּ֤י נָבָל֙ נְבָלָ֣ה יְדַבֵּ֔ר וְלִבּ֖וֹ יַעֲשֶׂה־אָ֑וֶן לַעֲשׂ֣וֹת חֹ֗נֶף וּלְדַבֵּ֤ר אֶל־יְהוָה֙ תּוֹעָ֔ה לְהָרִיק֙ נֶ֣פֶשׁ רָעֵ֔ב וּמַשְׁקֶ֥ה צָמֵ֖א יַחְסִֽיר ׃ Lematy: כִּ֤י (3588 a; HC); נָבָל֙ (5036; HAamsa); נְבָלָ֣ה (5039; HNcfsa); יְדַבֵּ֔ר (1696; HVpi3ms); וְלִבּ֖וֹ (c/3820 a; HC/Ncmsc/Sp3ms); יַעֲשֶׂה (6213 a; HVqi3ms); אָ֑וֶן (205; HNcmsa); לַעֲשׂ֣וֹת (l/6213 a; HR/Vqc); חֹ֗נֶף (2612; HNcmsa); וּלְדַבֵּ֤ר (c/l/1696; HC/R/Vpc); אֶל (413; HR); יְהוָה֙ (3068; HNp); תּוֹעָ֔ה (8442; HNcfsa); לְהָרִיק֙ (l/7324; HR/Vhc); נֶ֣פֶשׁ (5315; HNcbsc); רָעֵ֔ב (7457; HAamsa); וּמַשְׁקֶ֥ה (c/4945 b; HC/Ncmsa); צָמֵ֖א (6771; HAamsa); יַחְסִֽיר (2637; HVhi3ms)."
     },
     {
       "id": "orig.ISA.32.7",
       "verseNumber": 7,
-      "text": "וְכֵלַי כֵּלָיו רָעִים הוּא זִמּוֹת יָעָץ לְחַבֵּל ענוים עֲנִיִּים בְּאִמְרֵי ־ שֶׁקֶר וּבְדַבֵּר אֶבְיוֹן מִשְׁפָּֽט ׃ wəkēlay kēlāyw rā‘iym hw’ zimwōt yā‘āṣ ləḥabēl ‘nwym ‘ăniyiym bə’imərēy - šeqer wbədabēr ’ebəywōn mišəpāṭ . Lematy: וְכֵלַי (3596); כֵּלָיו (3627); רָעִים (7451 a); הוּא (1931); זִמּוֹת (2154); יָעָץ (3289); לְחַבֵּל (2254 b); ענוים (6035); עֲנִיִּים (6041); בְּאִמְרֵי (561); שֶׁקֶר (8267); וּבְדַבֵּר (b/1696); אֶבְיוֹן (34); מִשְׁפָּֽט (4941)."
+      "text": "וְכֵלַ֖י כֵּלָ֣יו רָעִ֑ים ה֚וּא זִמּ֣וֹת יָעָ֔ץ לְחַבֵּ֤ל [ketiw: ענוים] עֲנִיִּים֙ בְּאִמְרֵי־שֶׁ֔קֶר וּבְדַבֵּ֥ר אֶבְי֖וֹן מִשְׁפָּֽט ׃ Lematy: וְכֵלַ֖י (c/3596; HC/Ncmsa); כֵּלָ֣יו (3627; HNcmpc/Sp3ms); רָעִ֑ים (7451 a; HAampa); ה֚וּא (1931; HPp3ms); זִמּ֣וֹת (2154; HNcfpa); יָעָ֔ץ (3289; HVqp3ms); לְחַבֵּ֤ל (l/2254 b; HR/Vpc); עֲנִיִּים֙ (6041; HAampa; ketiw ענוים 6035; HAampa); בְּאִמְרֵי (b/561; HR/Ncmpc); שֶׁ֔קֶר (8267; HNcmsa); וּבְדַבֵּ֥ר (c/b/1696; HC/R/Vpc); אֶבְי֖וֹן (34; HAamsa); מִשְׁפָּֽט (4941; HNcmsa)."
     },
     {
       "id": "orig.ISA.32.8",
       "verseNumber": 8,
-      "text": "וְנָדִיב נְדִיבוֹת יָעָץ וְהוּא עַל ־ נְדִיבוֹת יָקֽוּם ׃ wənādiyb nədiybwōt yā‘āṣ wəhw’ ‘al - nədiybwōt yāqwm . Lematy: וְנָדִיב (5081); נְדִיבוֹת (5081); יָעָץ (3289); וְהוּא (1931); עַל (5921 a); נְדִיבוֹת (5081); יָקֽוּם (6965 b)."
+      "text": "וְנָדִ֖יב נְדִיב֣וֹת יָעָ֑ץ וְה֖וּא עַל־נְדִיב֥וֹת יָקֽוּם ׃ פ Lematy: וְנָדִ֖יב (c/5081; HC/Aamsa); נְדִיב֣וֹת (5081; HNcfpa); יָעָ֑ץ (3289; HVqp3ms); וְה֖וּא (c/1931; HC/Pp3ms); עַל (5921 a; HR); נְדִיב֥וֹת (5081; HNcfpa); יָקֽוּם (6965 b; HVqi3ms)."
     },
     {
       "id": "orig.ISA.32.9",
       "verseNumber": 9,
-      "text": "נָשִׁים שַֽׁאֲנַנּוֹת קֹמְנָה שְׁמַעְנָה קוֹלִי בָּנוֹת בֹּֽטחוֹת הַאְזֵנָּה אִמְרָתִֽי ׃ nāšiym ša’ănanwōt qōmənāh šəma‘ənāh qwōliy bānwōt bōṭḥwōt ha’əzēnāh ’imərātiy . Lematy: נָשִׁים (802); שַֽׁאֲנַנּוֹת (7600); קֹמְנָה (6965 b); שְׁמַעְנָה (8085); קוֹלִי (6963 a); בָּנוֹת (1323); בֹּֽטחוֹת (982); הַאְזֵנָּה (238); אִמְרָתִֽי (565 a)."
+      "text": "נָשִׁים֙ שַֽׁאֲנַנּ֔וֹת קֹ֖מְנָה שְׁמַ֣עְנָה קוֹלִ֑י בָּנוֹת֙ בֹּֽטח֔וֹת הַאְזֵ֖נָּה אִמְרָתִֽי ׃ Lematy: נָשִׁים֙ (802; HNcfpa); שַֽׁאֲנַנּ֔וֹת (7600; HAafpa); קֹ֖מְנָה (6965 b; HVqv2fp); שְׁמַ֣עְנָה (8085; HVqv2fp); קוֹלִ֑י (6963 a; HNcmsc/Sp1cs); בָּנוֹת֙ (1323; HNcfpa); בֹּֽטח֔וֹת (982; HVqrfpa); הַאְזֵ֖נָּה (238; HVhv2fp); אִמְרָתִֽי (565 a; HNcfsc/Sp1cs)."
     },
     {
       "id": "orig.ISA.32.10",
       "verseNumber": 10,
-      "text": "יָמִים עַל ־ שָׁנָה תִּרְגַּזְנָה בֹּֽטְחוֹת כִּי כָּלָה בָצִיר אֹסֶף בְּלִי יָבֽוֹא ׃ yāmiym ‘al - šānāh tirəgazənāh bōṭəḥwōt kiy kālāh bāṣiyr ’ōsep bəliy yābwō’ . Lematy: יָמִים (3117); עַל (5921 a); שָׁנָה (8141); תִּרְגַּזְנָה (7264); בֹּֽטְחוֹת (982); כִּי (3588 a); כָּלָה (3615); בָצִיר (1210); אֹסֶף (625); בְּלִי (1097); יָבֽוֹא (935)."
+      "text": "יָמִים֙ עַל־שָׁנָ֔ה תִּרְגַּ֖זְנָה בֹּֽטְח֑וֹת כִּ֚י כָּלָ֣ה בָצִ֔יר אֹ֖סֶף בְּלִ֥י יָבֽוֹא ׃ Lematy: יָמִים֙ (3117; HNcmpa); עַל (5921 a; HR); שָׁנָ֔ה (8141; HNcfsa); תִּרְגַּ֖זְנָה (7264; HVqi2fp); בֹּֽטְח֑וֹת (982; HVqrfpa); כִּ֚י (3588 a; HC); כָּלָ֣ה (3615; HVqp3ms); בָצִ֔יר (1210; HNcmsa); אֹ֖סֶף (625; HNcmsa); בְּלִ֥י (1097; HTn); יָבֽוֹא (935; HVqi3ms)."
     },
     {
       "id": "orig.ISA.32.11",
       "verseNumber": 11,
-      "text": "חִרְדוּ שַֽׁאֲנַנּוֹת רְגָזָה בֹּֽטְחוֹת פְּשֹׁטָֽה וְעֹרָה וַחֲגוֹרָה עַל ־ חֲלָצָֽיִם ׃ ḥirədw ša’ănanwōt rəgāzāh bōṭəḥwōt pəšōṭāh wə‘ōrāh waḥăgwōrāh ‘al - ḥălāṣāyim . Lematy: חִרְדוּ (2729); שַֽׁאֲנַנּוֹת (7600); רְגָזָה (7264); בֹּֽטְחוֹת (982); פְּשֹׁטָֽה (6584); וְעֹרָה (6209); וַחֲגוֹרָה (2296); עַל (5921 a); חֲלָצָֽיִם (2504)."
+      "text": "חִרְדוּ֙ שַֽׁאֲנַנּ֔וֹת רְגָ֖זָה בֹּֽטְח֑וֹת פְּשֹׁ֣טָֽה וְעֹ֔רָה וַחֲג֖וֹרָה עַל־חֲלָצָֽיִם ׃ Lematy: חִרְדוּ֙ (2729; HVqv2mp); שַֽׁאֲנַנּ֔וֹת (7600; HAafpa); רְגָ֖זָה (7264; HVqv2fp); בֹּֽטְח֑וֹת (982; HVqrfpa); פְּשֹׁ֣טָֽה (6584; HVqv2fp); וְעֹ֔רָה (c/6209; HC/Vqv2fp); וַחֲג֖וֹרָה (c/2296; HC/Vqv2fp); עַל (5921 a; HR); חֲלָצָֽיִם (2504; HNcbda)."
     },
     {
       "id": "orig.ISA.32.12",
       "verseNumber": 12,
-      "text": "עַל ־ שָׁדַיִם סֹֽפְדִים עַל ־ שְׂדֵי ־ חֶמֶד עַל ־ גֶּפֶן פֹּרִיָּֽה ׃ ‘al - šādayim sōpədiym ‘al - šədēy - ḥemed ‘al - gepen pōriyāh . Lematy: עַל (5921 a); שָׁדַיִם (7699 a); סֹֽפְדִים (5594); עַל (5921 a); שְׂדֵי (7704 b); חֶמֶד (2531); עַל (5921 a); גֶּפֶן (1612); פֹּרִיָּֽה (6509)."
+      "text": "עַל־שָׁדַ֖יִם סֹֽפְדִ֑ים עַל־שְׂדֵי־חֶ֕מֶד עַל־גֶּ֖פֶן פֹּרִיָּֽה ׃ Lematy: עַל (5921 a; HR); שָׁדַ֖יִם (7699 a; HNcmda); סֹֽפְדִ֑ים (5594; HVqrmpa); עַל (5921 a; HR); שְׂדֵי (7704 b; HNcmpc); חֶ֕מֶד (2531; HNcmsa); עַל (5921 a; HR); גֶּ֖פֶן (1612; HNcbsa); פֹּרִיָּֽה (6509; HVqrfsa)."
     },
     {
       "id": "orig.ISA.32.13",
       "verseNumber": 13,
-      "text": "עַל אַדְמַת עַמִּי קוֹץ שָׁמִיר תַּֽעֲלֶה כִּי עַל ־ כָּל ־ בָּתֵּי מָשׂוֹשׂ קִרְיָה עַלִּיזָֽה ׃ ‘al ’adəmat ‘amiy qwōṣ šāmiyr ta‘ăleh kiy ‘al - kāl - bātēy māšwōš qirəyāh ‘aliyzāh . Lematy: עַל (5921 a); אַדְמַת (127); עַמִּי (5971 a); קוֹץ (6975); שָׁמִיר (8068); תַּֽעֲלֶה (5927); כִּי (3588 a); עַל (5921 a); כָּל (3605); בָּתֵּי (1004 b); מָשׂוֹשׂ (4885); קִרְיָה (7151); עַלִּיזָֽה (5947)."
+      "text": "עַ֚ל אַדְמַ֣ת עַמִּ֔י ק֥וֹץ שָׁמִ֖יר תַּֽעֲלֶ֑ה כִּ֚י עַל־כָּל־בָּתֵּ֣י מָשׂ֔וֹשׂ קִרְיָ֖ה עַלִּיזָֽה ׃ Lematy: עַ֚ל (5921 a; HR); אַדְמַ֣ת (127; HNcfsc); עַמִּ֔י (5971 a; HNcmsc/Sp1cs); ק֥וֹץ (6975; HNcmsa); שָׁמִ֖יר (8068; HNcmsa); תַּֽעֲלֶ֑ה (5927; HVqi3fs); כִּ֚י (3588 a; HC); עַל (5921 a; HR); כָּל (3605; HNcmsc); בָּתֵּ֣י (1004 b; HNcmpc); מָשׂ֔וֹשׂ (4885; HNcmsa); קִרְיָ֖ה (7151; HNcfsa); עַלִּיזָֽה (5947; HAafsa)."
     },
     {
       "id": "orig.ISA.32.14",
       "verseNumber": 14,
-      "text": "כִּֽי ־ אַרְמוֹן נֻטָּשׁ הֲמוֹן עִיר עֻזָּב עֹפֶל וָבַחַן הָיָה בְעַד מְעָרוֹת עַד ־ עוֹלָם מְשׂוֹשׂ פְּרָאִים מִרְעֵה עֲדָרִֽים ׃ kiy - ’arəmwōn nuṭāš hămwōn ‘iyr ‘uzāb ‘ōpel wābaḥan hāyāh bə‘ad mə‘ārwōt ‘ad - ‘wōlām məšwōš pərā’iym mirə‘ēh ‘ădāriym . Lematy: כִּֽי (3588 a); אַרְמוֹן (759); נֻטָּשׁ (5203); הֲמוֹן (1995 a); עִיר (5892 b); עֻזָּב (5800 a); עֹפֶל (6076 a); וָבַחַן (975); הָיָה (1961); בְעַד (1157); מְעָרוֹת (4631); עַד (5704); עוֹלָם (5769); מְשׂוֹשׂ (4885); פְּרָאִים (6501); מִרְעֵה (4829); עֲדָרִֽים (5739)."
+      "text": "כִּֽי־אַרְמ֣וֹן נֻטָּ֔שׁ הֲמ֥וֹן עִ֖יר עֻזָּ֑ב עֹ֣פֶל וָבַ֜חַן הָיָ֨ה בְעַ֤ד מְעָרוֹת֙ עַד־עוֹלָ֔ם מְשׂ֥וֹשׂ פְּרָאִ֖ים מִרְעֵ֥ה עֲדָרִֽים ׃ Lematy: כִּֽי (3588 a; HC); אַרְמ֣וֹן (759; HNcmsa); נֻטָּ֔שׁ (5203; HVPp3ms); הֲמ֥וֹן (1995 a; HNcmsc); עִ֖יר (5892 b; HNcfsa); עֻזָּ֑ב (5800 a; HVPp3ms); עֹ֣פֶל (6076 a; HNcmsa); וָבַ֜חַן (c/975; HC/Ncmsa); הָיָ֨ה (1961; HVqp3ms); בְעַ֤ד (1157; HR); מְעָרוֹת֙ (4631; HNcfpa); עַד (5704; HR); עוֹלָ֔ם (5769; HNcmsa); מְשׂ֥וֹשׂ (4885; HNcmsc); פְּרָאִ֖ים (6501; HNcmpa); מִרְעֵ֥ה (4829; HNcmsc); עֲדָרִֽים (5739; HNcmpa)."
     },
     {
       "id": "orig.ISA.32.15",
       "verseNumber": 15,
-      "text": "עַד ־ יֵעָרֶה עָלֵינוּ רוּחַ מִמָּרוֹם וְהָיָה מִדְבָּר לַכַּרְמֶל וכרמל וְהַכַּרְמֶל לַיַּעַר יֵחָשֵֽׁב ׃ ‘ad - yē‘āreh ‘ālēynw rwḥa mimārwōm wəhāyāh midəbār lakarəmel wkrml wəhakarəmel laya‘ar yēḥāšēb . Lematy: עַד (5704); יֵעָרֶה (6168); עָלֵינוּ (5921 a); רוּחַ (7307); מִמָּרוֹם (4791); וְהָיָה (1961); מִדְבָּר (4057 b); לַכַּרְמֶל (3759); וכרמל (3759); וְהַכַּרְמֶל (d/3759); לַיַּעַר (3293 a); יֵחָשֵֽׁב (2803)."
+      "text": "עַד־יֵ֨עָרֶ֥ה עָלֵ֛ינוּ ר֖וּחַ מִמָּר֑וֹם וְהָיָ֤ה מִדְבָּר֙ לַכַּרְמֶ֔ל [ketiw: וכרמל] וְהַכַּרְמֶ֖ל לַיַּ֥עַר יֵחָשֵֽׁב ׃ Lematy: עַד (5704; HR); יֵ֨עָרֶ֥ה (6168; HVNi3ms); עָלֵ֛ינוּ (5921 a; HR/Sp1cp); ר֖וּחַ (7307; HNcbsa); מִמָּר֑וֹם (m/4791; HR/Ncmsa); וְהָיָ֤ה (c/1961; HC/Vqq3ms); מִדְבָּר֙ (4057 b; HNcmsa); לַכַּרְמֶ֔ל (l/3759; HRd/Ncmsa); וְהַכַּרְמֶ֖ל (c/d/3759; HC/Td/Ncmsa; ketiw וכרמל c/3759; HC/Ncmsa); לַיַּ֥עַר (l/3293 a; HRd/Ncmsa); יֵחָשֵֽׁב (2803; HVNi3ms)."
     },
     {
       "id": "orig.ISA.32.16",
       "verseNumber": 16,
-      "text": "וְשָׁכַן בַּמִּדְבָּר מִשְׁפָּט וּצְדָקָה בַּכַּרְמֶל תֵּשֵֽׁב ׃ wəšākan bamidəbār mišəpāṭ wṣədāqāh bakarəmel tēšēb . Lematy: וְשָׁכַן (7931); בַּמִּדְבָּר (4057 b); מִשְׁפָּט (4941); וּצְדָקָה (6666); בַּכַּרְמֶל (3759); תֵּשֵֽׁב (3427)."
+      "text": "וְשָׁכַ֥ן בַּמִּדְבָּ֖ר מִשְׁפָּ֑ט וּצְדָקָ֖ה בַּכַּרְמֶ֥ל תֵּשֵֽׁב ׃ Lematy: וְשָׁכַ֥ן (c/7931; HC/Vqq3ms); בַּמִּדְבָּ֖ר (b/4057 b; HRd/Ncmsa); מִשְׁפָּ֑ט (4941; HNcmsa); וּצְדָקָ֖ה (c/6666; HC/Ncfsa); בַּכַּרְמֶ֥ל (b/3759; HRd/Ncmsa); תֵּשֵֽׁב (3427; HVqi3fs)."
     },
     {
       "id": "orig.ISA.32.17",
       "verseNumber": 17,
-      "text": "וְהָיָה מַעֲשֵׂה הַצְּדָקָה שָׁלוֹם וַֽעֲבֹדַת הַצְּדָקָה הַשְׁקֵט וָבֶטַח עַד ־ עוֹלָֽם ׃ wəhāyāh ma‘ăšēh haṣədāqāh šālwōm wa‘ăbōdat haṣədāqāh hašəqēṭ wābeṭaḥ ‘ad - ‘wōlām . Lematy: וְהָיָה (1961); מַעֲשֵׂה (4639); הַצְּדָקָה (6666); שָׁלוֹם (7965); וַֽעֲבֹדַת (5656); הַצְּדָקָה (6666); הַשְׁקֵט (8252); וָבֶטַח (983); עַד (5704); עוֹלָֽם (5769)."
+      "text": "וְהָיָ֛ה מַעֲשֵׂ֥ה הַצְּדָקָ֖ה שָׁל֑וֹם וַֽעֲבֹדַת֙ הַצְּדָקָ֔ה הַשְׁקֵ֥ט וָבֶ֖טַח עַד־עוֹלָֽם ׃ Lematy: וְהָיָ֛ה (c/1961; HC/Vqq3ms); מַעֲשֵׂ֥ה (4639; HNcmsc); הַצְּדָקָ֖ה (d/6666; HTd/Ncfsa); שָׁל֑וֹם (7965; HNcmsa); וַֽעֲבֹדַת֙ (c/5656; HC/Ncfsc); הַצְּדָקָ֔ה (d/6666; HTd/Ncfsa); הַשְׁקֵ֥ט (8252; HVha); וָבֶ֖טַח (c/983; HC/Ncmsa); עַד (5704; HR); עוֹלָֽם (5769; HNcmsa)."
     },
     {
       "id": "orig.ISA.32.18",
       "verseNumber": 18,
-      "text": "וְיָשַׁב עַמִּי בִּנְוֵה שָׁלוֹם וּֽבְמִשְׁכְּנוֹת מִבְטַחִים וּבִמְנוּחֹת שַׁאֲנַנּֽוֹת ׃ wəyāšab ‘amiy binəwēh šālwōm wbəmišəkənwōt mibəṭaḥiym wbimənwḥōt ša’ănanwōt . Lematy: וְיָשַׁב (3427); עַמִּי (5971 a); בִּנְוֵה (5116 a); שָׁלוֹם (7965); וּֽבְמִשְׁכְּנוֹת (b/4908); מִבְטַחִים (4009); וּבִמְנוּחֹת (b/4496); שַׁאֲנַנּֽוֹת (7600)."
+      "text": "וְיָשַׁ֥ב עַמִּ֖י בִּנְוֵ֣ה שָׁל֑וֹם וּֽבְמִשְׁכְּנוֹת֙ מִבְטַחִ֔ים וּבִמְנוּחֹ֖ת שַׁאֲנַנּֽוֹת ׃ Lematy: וְיָשַׁ֥ב (c/3427; HC/Vqq3ms); עַמִּ֖י (5971 a; HNcmsc/Sp1cs); בִּנְוֵ֣ה (b/5116 a; HR/Ncbsc); שָׁל֑וֹם (7965; HNcmsa); וּֽבְמִשְׁכְּנוֹת֙ (c/b/4908; HC/R/Ncmpc); מִבְטַחִ֔ים (4009; HNcmpa); וּבִמְנוּחֹ֖ת (c/b/4496; HC/R/Ncbpc); שַׁאֲנַנּֽוֹת (7600; HAafpa)."
     },
     {
       "id": "orig.ISA.32.19",
       "verseNumber": 19,
-      "text": "וּבָרַד בְּרֶדֶת הַיָּעַר וּבַשִּׁפְלָה תִּשְׁפַּל הָעִֽיר ׃ wbārad bəredet hayā‘ar wbašipəlāh tišəpal hā‘iyr . Lematy: וּבָרַד (1258); בְּרֶדֶת (3381); הַיָּעַר (3293 a); וּבַשִּׁפְלָה (b/8218); תִּשְׁפַּל (8213); הָעִֽיר (5892 b)."
+      "text": "וּבָרַ֖ד בְּרֶ֣דֶת הַיָּ֑עַר וּבַשִּׁפְלָ֖ה תִּשְׁפַּ֥ל הָעִֽיר ׃ Lematy: וּבָרַ֖ד (c/1258; HC/Vqq3ms); בְּרֶ֣דֶת (b/3381; HR/Vqc); הַיָּ֑עַר (d/3293 a; HTd/Ncmsa); וּבַשִּׁפְלָ֖ה (c/b/8218; HC/Rd/Ncfsa); תִּשְׁפַּ֥ל (8213; HVqi3fs); הָעִֽיר (d/5892 b; HTd/Ncfsa)."
     },
     {
       "id": "orig.ISA.32.20",
       "verseNumber": 20,
-      "text": "אַשְׁרֵיכֶם זֹרְעֵי עַל ־ כָּל ־ מָיִם מְשַׁלְּחֵי רֶֽגֶל ־ הַשּׁוֹר וְהַחֲמֽוֹר ׃ ’ašərēykem zōrə‘ēy ‘al - kāl - māyim məšaləḥēy regel - hašwōr wəhaḥămwōr . Lematy: אַשְׁרֵיכֶם (835); זֹרְעֵי (2232); עַל (5921 a); כָּל (3605); מָיִם (4325); מְשַׁלְּחֵי (7971); רֶֽגֶל (7272); הַשּׁוֹר (7794); וְהַחֲמֽוֹר (d/2543)."
+      "text": "אַשְׁרֵיכֶ֕ם זֹרְעֵ֖י עַל־כָּל־מָ֑יִם מְשַׁלְּחֵ֥י רֶֽגֶל־הַשּׁ֖וֹר וְהַחֲמֽוֹר ׃ ס Lematy: אַשְׁרֵיכֶ֕ם (835; HNcmpc/Sp2mp); זֹרְעֵ֖י (2232; HVqrmpc); עַל (5921 a; HR); כָּל (3605; HNcmsc); מָ֑יִם (4325; HNcmpa); מְשַׁלְּחֵ֥י (7971; HVprmpc); רֶֽגֶל (7272; HNcfsc); הַשּׁ֖וֹר (d/7794; HTd/Ncmsa); וְהַחֲמֽוֹר (c/d/2543; HC/Td/Ncbsa)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.32.1",
+      "id": "study.ISA.32",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: król sprawiedliwy → człowiek-osłona → oczy, uszy, serce i język uzdrowione → rzeczy nazwane po imieniu → głupiec, skąpiec i szlachetny → płacz beztroskich → opustoszenie miasta → Duch z wysokości → prawo i sprawiedliwość → pokój → Szczęśliwi siejący nad wodą. אַשְׁרֵיכֶם (werset dwudziesty) oddane według decyzji BCC: „Szczęśliwi jesteście”. Człowiek jak osłona — werset drugi nie mówi wprost, kim jest ten człowiek; przekład nie dopisuje identyfikacji, neutralność doktrynalna zachowana. Nazywanie po imieniu (werset piąty) jest znakiem tego królestwa: głupiec nie będzie zwany szlachetnym. Sprawiedliwość zaczyna się od prawdy w języku. Duch z wysokości (werset piętnasty) — רוּחַ מִמָּרוֹם; wielka litera „Duch” jako decyzja przekładowa do zatwierdzenia, zobacz kartę. Pokój jako dzieło sprawiedliwości — nie odwrotnie: najpierw sprawiedliwość, potem spokój i bezpieczeństwo na wieki. Karty decyzji רוּחַ מִמָּרוֹם (werset piętnasty). A) „Duch z wysokości” wielką literą (rekomenduję; kontekst odnowy ziemi) czy B) „duch z wysokości” małą literą (ostrożniej, bez rozstrzygania)? Status: YELLOW. וּבָרַד בְּרֶדֶת הַיָּעַר (werset dziewiętnasty). A) „A spadnie grad, gdy las się powali” (rekomenduję; brzmienie przyjęte w Przekładzie) czy B) „I będzie gradować przy powaleniu lasu” (dosłowniej, mniej czytelnie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 20; wersety Przekładu: 20; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: król królujący ku sprawiedliwości i książęta rządzący ku prawu, człowiek jak kryjówka przed wiatrem i osłona przed ulewą, strumienie wody na suchym miejscu i cień ciężkiej skały w spragnionej ziemi, oczy widzących nieodwrócone i uszy słuchających uważnie słuchające, serce pochopnych rozumiejące, aby poznać, i język jąkających się mówiący wyraźnie, głupiec nie nazywany już szlachetnym i skąpiec nie nazywany hojnym, głupiec mówiący głupstwo i czyniący nieprawość, bezbożność i błędną mowę o PANU, opróżnianie duszy głodnego i pozbawianie spragnionego napoju, skąpiec o złych narzędziach układający nikczemne zamysły przeciw ubogim słowami kłamstwa, szlachetny układający rzeczy szlachetne i przy nich stojący, kobiety beztroskie i córki pewne siebie wezwane do słuchania, drżenie dni ponad rok, skończone winobranie i zbiór, który nie przyjdzie, rozebranie, obnażenie i przepasanie bioder, lament nad polami rozkoszy i owocną winoroślą, cierń i oset na ziemi ludu PANA, domy radości i miasto wesołe, pałac opuszczony i wrzawa miasta porzucona, wzgórze i wieża strażnicza jaskiniami na wieki, radością dzikich osłów i pastwiskiem trzód, Duch wylany z wysokości, pustynia sadem i sad uważany za las, prawo mieszkające na pustyni i sprawiedliwość osiadająca w sadzie, dzieło sprawiedliwości pokojem oraz spokój i bezpieczeństwo na wieki, lud mieszkający w siedzibie pokoju, bezpiecznych mieszkaniach i spokojnych miejscach odpoczynku, grad przy powaleniu lasu i miasto zniżone w niskości oraz szczęśliwi siejący nad każdą wodą, wypuszczający nogę wołu i osła.\n- הן לצדק ימלך־מלך ולשרים למשפט ישרו ׃ (werset pierwszym) oddano „Oto król będzie królował ku sprawiedliwości, a książęta będą rządzić ku prawu.” — karta decyzji.\n- והיה־איש כמחבא־רוח וסתר זרם כפלגי־מים בציון כצל סלע־כבד בארץ עיפה ׃ (werset drugim) oddano „I człowiek będzie jak kryjówka przed wiatrem i osłona przed ulewą, jak strumienie wody na suchym miejscu, jak cień ciężkiej skały w spragnionej ziemi.” — karta decyzji.\n- ולא תשעינה עיני ראים ואזני שמעים תקשבנה ׃ (werset trzecim) oddano „I oczy widzących nie będą się odwracać, a uszy słuchających będą uważnie słuchać.” — karta decyzji.\n- ולבב נמהרים יבין לדעת ולשון עלגים תמהר לדבר צחות ׃ (werset czwartym) oddano „I serce pochopnych zrozumie, aby poznać, a język jąkających się pośpieszy mówić wyraźnie.” — karta decyzji.\n- לא־יקרא עוד לנבל נדיב ולכילי לא יאמר שוע ׃ (werset piątym) oddano „Głupca nie będą już nazywać szlachetnym, a o skąpcu nie powie się: hojny.” — karta decyzji.\n- כי נבל נבלה ידבר ולבו יעשה־און לעשות חנף ולדבר אל־יהוה תועה להריק נפש רעב ומשקה צמא יחסיר ׃ (werset szóstym) oddano „Bo głupiec mówi głupstwo, a jego serce czyni nieprawość, aby czynić bezbożność i mówić o PANU błędnie, aby opróżnić duszę głodnego i pozbawić spragnionego napoju.” — karta decyzji.\n- וכלי כליו רעים הוא זמות יעץ לחבל [ketiw: ענוים] עניים באמרי־שקר ובדבר אביון משפט ׃ (werset siódmym) oddano „A skąpiec: jego narzędzia są złe; on układa nikczemne zamysły, aby niszczyć ubogich słowami kłamstwa, także gdy ubogi mówi prawo.” — karta decyzji.\n- ונדיב נדיבות יעץ והוא על־נדיבות יקום ׃ פ (werset ósmym) oddano „A szlachetny układa rzeczy szlachetne i przy rzeczach szlachetnych stoi.” — karta decyzji.\n- נשים שאננות קמנה שמענה קולי בנות בטחות האזנה אמרתי ׃ (werset dziewiątym) oddano „Kobiety beztroskie, wstańcie, słuchajcie mojego głosu; córki pewne siebie, nastawcie ucha na moją mowę.” — karta decyzji.\n- ימים על־שנה תרגזנה בטחות כי כלה בציר אסף בלי יבוא ׃ (werset dziesiątym) oddano „Dni ponad rok zadrżycie, pewne siebie, bo skończy się winobranie, a zbiór nie przyjdzie.” — karta decyzji.\n- חרדו שאננות רגזה בטחות פשטה וערה וחגורה על־חלצים ׃ (werset jedenastym) oddano „Drżyjcie, beztroskie, zadrżyjcie, pewne siebie; rozbierzcie się i obnażcie, i przepaszcie biodra.” — karta decyzji.\n- על־שדים ספדים על־שדי־חמד על־גפן פריה ׃ (werset dwunastym) oddano „Bijąc się w piersi, lamentujcie nad polami rozkoszy, nad owocną winoroślą,” — karta decyzji.\n- על אדמת עמי קוץ שמיר תעלה כי על־כל־בתי משוש קריה עליזה ׃ (werset trzynastym) oddano „nad ziemią mojego ludu, na której wzejdzie cierń i oset, tak, nad wszystkimi domami radości, miastem wesołym.” — karta decyzji.\n- כי־ארמון נטש המון עיר עזב עפל ובחן היה בעד מערות עד־עולם משוש פראים מרעה עדרים ׃ (werset czternastym) oddano „Bo pałac będzie opuszczony, wrzawa miasta porzucona; wzgórze i wieża strażnicza będą jaskiniami na wieki, radością dzikich osłów, pastwiskiem trzód,” — karta decyzji.\n- עד־יערה עלינו רוח ממרום והיה מדבר לכרמל [ketiw: וכרמל] והכרמל ליער יחשב ׃ (werset piętnastym) oddano „aż wyleje się na nas Duch z wysokości, i pustynia stanie się sadem, a sad będzie uważany za las.” — karta decyzji.\n- ושכן במדבר משפט וצדקה בכרמל תשב ׃ (werset szesnastym) oddano „I prawo zamieszka na pustyni, a sprawiedliwość osiądzie w sadzie.” — karta decyzji.\n- והיה מעשה הצדקה שלום ועבדת הצדקה השקט ובטח עד־עולם ׃ (werset siedemnastym) oddano „I dziełem sprawiedliwości będzie pokój, a służbą sprawiedliwości spokój i bezpieczeństwo na wieki.” — karta decyzji.\n- וישב עמי בנוה שלום ובמשכנות מבטחים ובמנוחת שאננות ׃ (werset osiemnastym) oddano „I mój lud zamieszka w siedzibie pokoju, w bezpiecznych mieszkaniach i w spokojnych miejscach odpoczynku.” — karta decyzji.\n- וברד ברדת היער ובשפלה תשפל העיר ׃ (werset dziewiętnastym) oddano „I spadnie grad, gdy las się powali, a miasto zniży się w niskości.” — karta decyzji.\n- אשריכם זרעי על־כל־מים משלחי רגל־השור והחמור ׃ ס (werset dwudziestym) oddano „Szczęśliwi jesteście, siejący nad każdą wodą, wypuszczający nogę wołu i osła.” — karta decyzji.\n- Imiona własne w tej części rozdziału nie występują; nazwy miejsc i rzeczy oddano pospolicie: pałac, wzgórze i wieża strażnicza, pustynia, sad i las — karta decyzji.\n- Powtórzenia zachowano: sprawiedliwość i prawo w wersetach pierwszym, szesnastym i siedemnastym, szlachetny i rzeczy szlachetne w wersecie ósmym, beztroskie i pewne siebie w wersetach dziewiątym i jedenastym oraz sad w wersetach piętnastym i szesnastym.\n- Imię JHWH (lemat Strong 3068) występuje jeden raz: w wersecie szóstym — oddano je jako PAN w zwrocie „mówić o PANU błędnie”. אֲדֹנָי w tym rozdziale nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) występuje jeden raz w formie אַשְׁרֵיכֶם w wersecie dwudziestym i oddano je „Szczęśliwi jesteście”. Zapisy ketiw/qere są dwa: w wersetach siódmym i piętnastym; Przekład idzie za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Oto król będzie królował ku sprawiedli… (werset pierwszym)\nPropozycja: „Oto król będzie królował ku sprawiedliwości, a książęta będą rządzić ku prawu.” (rekomenduję). Alternatywa: „Oto król będzie panował sprawiedliwie, a książęta będą rządzić według prawa.” Uzasadnienie: הן לצדק ימלך־מלך ולשרים למשפט ישרו ׃. Status: YELLOW.\n\n### YELLOW 2 — I człowiek będzie jak kryjówka przed w… (werset drugim)\nPropozycja: „I człowiek będzie jak kryjówka przed wiatrem i osłona przed ulewą, jak strumienie wody na suchym miejscu, jak cień ciężkiej skały w spragnionej ziemi.” (rekomenduję). Alternatywa: „I będzie człowiek jak osłona przed wiatrem i schronienie przed burzą, jak strumienie wody na suchym miejscu, jak cień wielkiej skały w spragnionej ziemi.” Uzasadnienie: והיה־איש כמחבא־רוח וסתר זרם כפלגי־מים בציון כצל סלע־כבד בארץ עיפה ׃. Status: YELLOW.\n\n### YELLOW 3 — I oczy widzących nie będą się odwracać… (werset trzecim)\nPropozycja: „I oczy widzących nie będą się odwracać, a uszy słuchających będą uważnie słuchać.” (rekomenduję). Alternatywa: „Oczy widzących nie będą już zaćmione, a uszy słuchających będą uważnie słuchać.” Uzasadnienie: ולא תשעינה עיני ראים ואזני שמעים תקשבנה ׃. Status: YELLOW.\n\n### YELLOW 4 — I serce pochopnych zrozumie, aby pozna… (werset czwartym)\nPropozycja: „I serce pochopnych zrozumie, aby poznać, a język jąkających się pośpieszy mówić wyraźnie.” (rekomenduję). Alternatywa: „Serce pochopnych zrozumie poznanie, a język jąkających się będzie szybko mówić wyraźnie.” Uzasadnienie: ולבב נמהרים יבין לדעת ולשון עלגים תמהר לדבר צחות ׃. Status: YELLOW.\n\n### YELLOW 5 — Głupca nie będą już nazywać szlachetny… (werset piątym)\nPropozycja: „Głupca nie będą już nazywać szlachetnym, a o skąpcu nie powie się: hojny.” (rekomenduję). Alternatywa: „Nie będą już nazywać głupca szlachetnym ani skąpca hojnym.” Uzasadnienie: לא־יקרא עוד לנבל נדיב ולכילי לא יאמר שוע ׃. Status: YELLOW.\n\n### YELLOW 6 — Bo głupiec mówi głupstwo, a jego serce… (werset szóstym)\nPropozycja: „Bo głupiec mówi głupstwo, a jego serce czyni nieprawość, aby czynić bezbożność i mówić o PANU błędnie, aby opróżnić duszę głodnego i pozbawić spragnionego napoju.” (rekomenduję). Alternatywa: „Bo głupiec mówi głupstwa, a jego serce czyni nieprawość: dopuszcza się bezbożności i mówi o PANU błędnie, pozostawia głodnego z pustą duszą i spragnionemu odmawia napoju.” Uzasadnienie: כי נבל נבלה ידבר ולבו יעשה־און לעשות חנף ולדבר אל־יהוה תועה להריק נפש רעב ומשקה צמא יחסיר ׃. Status: YELLOW.\n\n### YELLOW 7 — A skąpiec: jego narzędzia są złe; on u… (werset siódmym)\nPropozycja: „A skąpiec: jego narzędzia są złe; on układa nikczemne zamysły, aby niszczyć ubogich słowami kłamstwa, także gdy ubogi mówi prawo.” (rekomenduję). Alternatywa: „A skąpiec — jego narzędzia są złe; układa podstępy, aby niszczyć ubogich kłamliwymi słowami, nawet gdy ubogi mówi słusznie.” Uzasadnienie: וכלי כליו רעים הוא זמות יעץ לחבל [ketiw: ענוים] עניים באמרי־שקר ובדבר אביון משפט ׃. Status: YELLOW.\n\n### YELLOW 8 — A szlachetny układa rzeczy szlachetne … (werset ósmym)\nPropozycja: „A szlachetny układa rzeczy szlachetne i przy rzeczach szlachetnych stoi.” (rekomenduję). Alternatywa: „Szlachetny zaś układa szlachetne rzeczy i przy szlachetnych rzeczach stoi.” Uzasadnienie: ונדיב נדיבות יעץ והוא על־נדיבות יקום ׃ פ. Status: YELLOW.\n\n### YELLOW 9 — Kobiety beztroskie, wstańcie, słuchajc… (werset dziewiątym)\nPropozycja: „Kobiety beztroskie, wstańcie, słuchajcie mojego głosu; córki pewne siebie, nastawcie ucha na moją mowę.” (rekomenduję). Alternatywa: „Kobiety beztroskie, wstańcie, słuchajcie mojego głosu; córki ufające sobie, nastawcie ucha na moją mowę.” Uzasadnienie: נשים שאננות קמנה שמענה קולי בנות בטחות האזנה אמרתי ׃. Status: YELLOW.\n\n### YELLOW 10 — Dni ponad rok zadrżycie, pewne siebie,… (werset dziesiątym)\nPropozycja: „Dni ponad rok zadrżycie, pewne siebie, bo skończy się winobranie, a zbiór nie przyjdzie.” (rekomenduję). Alternatywa: „Za rok z okładem zadrżycie, ufające sobie, bo skończy się winobranie, a zbioru nie będzie.” Uzasadnienie: ימים על־שנה תרגזנה בטחות כי כלה בציר אסף בלי יבוא ׃. Status: YELLOW.\n\n### YELLOW 11 — Drżyjcie, beztroskie, zadrżyjcie, pewn… (werset jedenastym)\nPropozycja: „Drżyjcie, beztroskie, zadrżyjcie, pewne siebie; rozbierzcie się i obnażcie, i przepaszcie biodra.” (rekomenduję). Alternatywa: „Drżyjcie, beztroskie, zadrżyjcie, ufające sobie; rozbierzcie się, obnażcie się i przepaszcie biodra.” Uzasadnienie: חרדו שאננות רגזה בטחות פשטה וערה וחגורה על־חלצים ׃. Status: YELLOW.\n\n### YELLOW 12 — Bijąc się w piersi, lamentujcie nad po… (werset dwunastym)\nPropozycja: „Bijąc się w piersi, lamentujcie nad polami rozkoszy, nad owocną winoroślą,” (rekomenduję). Alternatywa: „Bijcie się w piersi nad pięknymi polami, nad owocną winoroślą,” Uzasadnienie: על־שדים ספדים על־שדי־חמד על־גפן פריה ׃. Status: YELLOW.\n\n### YELLOW 13 — nad ziemią mojego ludu, na której wzej… (werset trzynastym)\nPropozycja: „nad ziemią mojego ludu, na której wzejdzie cierń i oset, tak, nad wszystkimi domami radości, miastem wesołym.” (rekomenduję). Alternatywa: „nad ziemią mojego ludu, na której wyrośnie cierń i oset, nad wszystkimi domami radości w rozbawionym mieście.” Uzasadnienie: על אדמת עמי קוץ שמיר תעלה כי על־כל־בתי משוש קריה עליזה ׃. Status: YELLOW.\n\n### YELLOW 14 — Bo pałac będzie opuszczony, wrzawa mia… (werset czternastym)\nPropozycja: „Bo pałac będzie opuszczony, wrzawa miasta porzucona; wzgórze i wieża strażnicza będą jaskiniami na wieki, radością dzikich osłów, pastwiskiem trzód,” (rekomenduję). Alternatywa: „Bo pałac będzie opuszczony, wrzawa miasta ustanie; wzgórze i wieża staną się na zawsze jaskiniami, radością dzikich osłów, pastwiskiem trzód —” Uzasadnienie: כי־ארמון נטש המון עיר עזב עפל ובחן היה בעד מערות עד־עולם משוש פראים מרעה עדרים ׃. Status: YELLOW.\n\n### YELLOW 15 — aż wyleje się na nas Duch z wysokości,… (werset piętnastym)\nPropozycja: „aż wyleje się na nas Duch z wysokości, i pustynia stanie się sadem, a sad będzie uważany za las.” (rekomenduję). Alternatywa: „aż wyleje się na nas duch z wysokości i pustynia stanie się sadem, a sad będzie uważany za las.” Uzasadnienie: עד־יערה עלינו רוח ממרום והיה מדבר לכרמל [ketiw: וכרמל] והכרמל ליער יחשב ׃. Status: YELLOW.\n\n### YELLOW 16 — I prawo zamieszka na pustyni, a sprawi… (werset szesnastym)\nPropozycja: „I prawo zamieszka na pustyni, a sprawiedliwość osiądzie w sadzie.” (rekomenduję). Alternatywa: „Wtedy prawo zamieszka na pustyni, a sprawiedliwość osiądzie w sadzie.” Uzasadnienie: ושכן במדבר משפט וצדקה בכרמל תשב ׃. Status: YELLOW.\n\n### YELLOW 17 — I dziełem sprawiedliwości będzie pokój… (werset siedemnastym)\nPropozycja: „I dziełem sprawiedliwości będzie pokój, a służbą sprawiedliwości spokój i bezpieczeństwo na wieki.” (rekomenduję). Alternatywa: „Dziełem sprawiedliwości będzie pokój, a owocem sprawiedliwości — spokój i bezpieczeństwo na wieki.” Uzasadnienie: והיה מעשה הצדקה שלום ועבדת הצדקה השקט ובטח עד־עולם ׃. Status: YELLOW.\n\n### YELLOW 18 — I mój lud zamieszka w siedzibie pokoju… (werset osiemnastym)\nPropozycja: „I mój lud zamieszka w siedzibie pokoju, w bezpiecznych mieszkaniach i w spokojnych miejscach odpoczynku.” (rekomenduję). Alternatywa: „Mój lud zamieszka w siedzibie pokoju, w bezpiecznych mieszkaniach i w spokojnych miejscach odpoczynku.” Uzasadnienie: וישב עמי בנוה שלום ובמשכנות מבטחים ובמנוחת שאננות ׃. Status: YELLOW.\n\n### YELLOW 19 — I spadnie grad, gdy las się powali, a … (werset dziewiętnastym)\nPropozycja: „I spadnie grad, gdy las się powali, a miasto zniży się w niskości.” (rekomenduję). Alternatywa: „A spadnie grad, gdy las się powali, i miasto zniży się w niskości.” Uzasadnienie: וברד ברדת היער ובשפלה תשפל העיר ׃. Status: YELLOW.\n\n### YELLOW 20 — Szczęśliwi jesteście, siejący nad każd… (werset dwudziestym)\nPropozycja: „Szczęśliwi jesteście, siejący nad każdą wodą, wypuszczający nogę wołu i osła.” (rekomenduję). Alternatywa: „Szczęśliwi, siejący nad każdą wodą, wypuszczający nogę wołu i osła.” Uzasadnienie: אשריכם זרעי על־כל־מים משלחי רגל־השור והחמור ׃ ס. Status: YELLOW.\n\n### YELLOW 21 — הֵן לְצֶדֶק יִמְלָךְ־מֶלֶךְ וּלְשָׂרִים לְמִשְׁפָּט יָשֹׂרוּ (werset pierwszy)\nPropozycja: „Oto król będzie królował ku sprawiedliwości, a książęta będą rządzić ku prawu” (rekomenduję). Alternatywa: „Oto król będzie panował sprawiedliwie, a książęta będą rządzić według prawa”. Uzasadnienie: לְצֶדֶק (lemat Strong 6664) i לְמִשְׁפָּט (lemat Strong 4941) stoją z przyimkiem kierunku; propozycja trzyma „ku sprawiedliwości” i „ku prawu”, alternatywa czyta przysłówkowo „sprawiedliwie” i „według prawa”. יָשֹׂרוּ (lemat Strong 8323) „będą rządzić”. Status: YELLOW.\n\n### YELLOW 22 — כְּמַחֲבֵא־רוּחַ וְסֵתֶר זָרֶם (werset drugi)\nPropozycja: „jak kryjówka przed wiatrem i osłona przed ulewą” (rekomenduję). Alternatywa: „jak osłona przed wiatrem i schronienie przed burzą”. Uzasadnienie: מַחֲבֵא (lemat Strong 4224 a) to kryjówka, סֵתֶר (lemat Strong 5643 a) osłona, זָרֶם (lemat Strong 2230) ulewa. כְּפַלְגֵי־מַיִם בְּצָיוֹן „jak strumienie wody na suchym miejscu” — צָיוֹן (lemat Strong 6724) to suche miejsce, nie Syjon; כְּצֵל סֶלַע־כָּבֵד „jak cień ciężkiej skały”. Człowieka z wersetu drugiego nie identyfikowano, bez dopisywania. Status: YELLOW.\n\n### YELLOW 23 — וְלֹא תִשְׁעֶינָה עֵינֵי רֹאִים (werset trzeci)\nPropozycja: „oczy widzących nie będą się odwracać” (rekomenduję). Alternatywa: „oczy widzących nie będą już zaćmione”. Uzasadnienie: תִשְׁעֶינָה (lemat Strong 8159) to odwracać wzrok, patrzeć w inną stronę; propozycja „nie będą się odwracać”, alternatywa „nie będą zaćmione”. וְאָזְנֵי שֹׁמְעִים תִּקְשַׁבְנָה „uszy słuchających będą uważnie słuchać”. Status: YELLOW.\n\n### YELLOW 24 — וּלְבַב נִמְהָרִים יָבִין לָדָעַת (werset czwarty)\nPropozycja: „serce pochopnych zrozumie, aby poznać” (rekomenduję). Alternatywa: „serce pochopnych zrozumie poznanie”. Uzasadnienie: נִמְהָרִים (lemat Strong 4116 a) to pochopni, porywczy; לָדָעַת „aby poznać” trzymano dosłownie. וּלְשׁוֹן עִלְּגִים תְּמַהֵר לְדַבֵּר צָחוֹת „język jąkających się pośpieszy mówić wyraźnie”. Status: YELLOW.\n\n### YELLOW 25 — לֹא־יִקָּרֵא עוֹד לְנָבָל נָדִיב (werset piąty)\nPropozycja: „Głupca nie będą już nazywać szlachetnym, a o skąpcu nie powie się: hojny” (rekomenduję). Alternatywa: „Nie będą już nazywać głupca szlachetnym ani skąpca hojnym”. Uzasadnienie: נָבָל (lemat Strong 5036) „głupiec”, נָדִיב (lemat Strong 5081) „szlachetny”, כִּילַי (lemat Strong 3596) „skąpiec”, שׁוֹעַ (lemat Strong 7771 a) „hojny, szlachetny”. Nazywanie po imieniu zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 26 — לַעֲשׂוֹת חֹנֶף וּלְדַבֵּר אֶל־יְהוָה תּוֹעָה (werset szósty)\nPropozycja: „aby czynić bezbożność i mówić o PANU błędnie” (rekomenduję). Alternatywa: „dopuszcza się bezbożności i mówi o PANU błędnie”. Uzasadnienie: חֹנֶף (lemat Strong 2612) to bezbożność, profanacja; תּוֹעָה (lemat Strong 8442) błąd, zbłądzenie. לְהָרִיק נֶפֶשׁ רָעֵב „aby opróżnić duszę głodnego”, וּמַשְׁקֶה צָמֵא יַחְסִיר „i pozbawić spragnionego napoju”. Status: YELLOW.\n\n### YELLOW 27 — ענוים / עֲנִיִּים — ketiw/qere (werset siódmy)\nPropozycja: „aby niszczyć ubogich słowami kłamstwa” (rekomenduję). Alternatywa: „aby niszczyć pokornych słowami kłamstwa”. Uzasadnienie: Ketiw ענוים (lemat Strong 6035, „pokorni”), qere עֲנִיִּים (lemat Strong 6041, „ubodzy, uciśnieni”); Przekład idzie za qere i czyta „ubogich”. וּבְדַבֵּר אֶבְיוֹן מִשְׁפָּט „także gdy ubogi mówi prawo”. Status: YELLOW.\n\n### YELLOW 28 — וְנָדִיב נְדִיבוֹת יָעָץ (werset ósmy)\nPropozycja: „szlachetny układa rzeczy szlachetne i przy rzeczach szlachetnych stoi” (rekomenduję). Alternatywa: „szlachetny zaś układa szlachetne rzeczy i przy szlachetnych rzeczach stoi”. Uzasadnienie: נָדִיב i נְדִיבוֹת (lemat Strong 5081) powtórzenie zachowano; יָקוּם (lemat Strong 6965 b) „stoi, powstaje” — propozycja „stoi”. Status: YELLOW.\n\n### YELLOW 29 — נָשִׁים שַׁאֲנַנּוֹת קֹמְנָה שְׁמַעְנָה קוֹלִי (werset dziewiąty)\nPropozycja: „Kobiety beztroskie, wstańcie, słuchajcie mojego głosu” (rekomenduję). Alternatywa: „Kobiety beztroskie, wstańcie, słuchajcie mojego głosu; córki ufające sobie, nastawcie ucha na moją mowę”. Uzasadnienie: שַׁאֲנַנּוֹת (lemat Strong 7600) „beztroskie, spokojne”, בֹּטחוֹת (lemat Strong 982) „pewne siebie” — propozycja „pewne siebie”, alternatywa „ufające sobie”. הַאְזֵנָּה אִמְרָתִי „nastawcie ucha na moją mowę”. Status: YELLOW.\n\n### YELLOW 30 — יָמִים עַל־שָׁנָה תִּרְגַּזְנָה בֹּטְחוֹת (werset dziesiąty)\nPropozycja: „Dni ponad rok zadrżycie, pewne siebie” (rekomenduję). Alternatywa: „Za rok z okładem zadrżycie, ufające sobie”. Uzasadnienie: יָמִים עַל־שָׁנָה dosłownie „dni ponad rok”; propozycja trzyma dosłowne brzmienie, alternatywa sens „za rok z okładem”. כִּי כָלָה בָצִיר אֹסֶף בְּלִי יָבוֹא „bo skończy się winobranie, a zbiór nie przyjdzie”. Status: YELLOW.\n\n### YELLOW 31 — עַל־שָׁדַיִם סֹפְדִים עַל־שְׂדֵי־חֶמֶד (werset dwunasty)\nPropozycja: „Bijąc się w piersi, lamentujcie nad polami rozkoszy” (rekomenduję). Alternatywa: „Bijcie się w piersi nad pięknymi polami”. Uzasadnienie: סֹפְדִים (lemat Strong 5594) to lamentujący, bijący się w piersi; שְׂדֵי־חֶמֶד (lematy Strong 7704 b i 2531) „pola rozkoszy” — propozycja dosłowna, alternatywa „piękne pola”. עַל־גֶּפֶן פֹּרִיָּה „nad owocną winoroślą”. Status: YELLOW.\n\n### YELLOW 32 — עֹפֶל וָבַחַן הָיָה בְּעַד מְעָרוֹת עַד־עוֹלָם (werset czternasty)\nPropozycja: „wzgórze i wieża strażnicza będą jaskiniami na wieki” (rekomenduję). Alternatywa: „wzgórze i wieża staną się na zawsze jaskiniami”. Uzasadnienie: עֹפֶל (lemat Strong 6076 a) to wzgórze, בַחַן (lemat Strong 975) wieża strażnicza; nazw nie transliterowano jako imion własnych. מְשׂוֹשׂ פְּרָאִים מִרְעֵה עֲדָרִים „radością dzikich osłów, pastwiskiem trzód”. Status: YELLOW.\n\n### YELLOW 33 — עַד־יֵעָרֶה עָלֵינוּ רוּחַ מִמָּרוֹם (werset piętnasty)\nPropozycja: „aż wyleje się na nas Duch z wysokości” (rekomenduję). Alternatywa: „aż wyleje się na nas duch z wysokości”. Uzasadnienie: יֵעָרֶה (lemat Strong 6168) „zostanie wylany”, רוּחַ מִמָּרוֹם „Duch/duch z wysokości” — propozycja wielką literą „Duch”, alternatywa małą literą bez rozstrzygania. וְהָיָה מִדְבָּר לַכַּרְמֶל „pustynia stanie się sadem”. Status: YELLOW.\n\n### YELLOW 34 — וכרמל / וְהַכַּרְמֶל — ketiw/qere (werset piętnasty)\nPropozycja: „a sad będzie uważany za las” (rekomenduję). Alternatywa: „a sad uważany będzie za las”. Uzasadnienie: Ketiw וכרמל (bez rodzajnika), qere וְהַכַּרְמֶל (lemat Strong 3759, z rodzajnikiem); Przekład idzie za qere. כַּרְמֶל oddano „sad”, jak w Księdze Izajasza, rozdziale dwudziestym dziewiątym, wersecie siedemnastym. Status: YELLOW.\n\n### YELLOW 35 — וְהָיָה מַעֲשֵׂה הַצְּדָקָה שָׁלוֹם (werset siedemnasty)\nPropozycja: „dziełem sprawiedliwości będzie pokój, a służbą sprawiedliwości spokój i bezpieczeństwo na wieki” (rekomenduję). Alternatywa: „dziełem sprawiedliwości będzie pokój, a owocem sprawiedliwości — spokój i bezpieczeństwo na wieki”. Uzasadnienie: מַעֲשֵׂה (lemat Strong 4639) „dzieło”, עֲבֹדַת (lemat Strong 5656) „służba, praca” — propozycja dosłowna „służbą”, alternatywa „owocem”. הַשְׁקֵט וָבֶטַח עַד־עוֹלָם „spokój i bezpieczeństwo na wieki”. Status: YELLOW.\n\n### YELLOW 36 — וּבָרַד בְּרֶדֶת הַיַּעַר (werset dziewiętnasty)\nPropozycja: „spadnie grad, gdy las się powali, a miasto zniży się w niskości” (rekomenduję). Alternatywa: „spadnie grad, gdy las się powali, i miasto zniży się w niskości”. Uzasadnienie: וּבָרַד (lemat Strong 1258) „i spadnie grad”, בְּרֶדֶת הַיַּעַר „przy powaleniu lasu”; וּבַשִּׁפְלָה תִּשְׁפַּל הָעִיר „a miasto zniży się w niskości” — powtórzenie rdzenia zachowano. Status: YELLOW.\n\n### YELLOW 37 — אַשְׁרֵיכֶם זֹרְעֵי עַל־כָּל־מָיִם — אַשְׁרֵי (werset dwudziesty)\nPropozycja: „Szczęśliwi jesteście, siejący nad każdą wodą” (rekomenduję). Alternatywa: „Szczęśliwi, siejący nad każdą wodą”. Uzasadnienie: אַשְׁרֵיכֶם (lemat Strong 835) oddano według decyzji BCC „Szczęśliwi jesteście” — osobna karta dla אַשְׁרֵי. מְשַׁלְּחֵי רֶגֶל־הַשּׁוֹר וְהַחֲמוֹר „wypuszczający nogę wołu i osła” dosłownie. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.32.1",
+      "id": "refl.ISA.32",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten rozdział obiecuje świat, w którym rzeczy nazywa się po imieniu, a pokój rodzi się ze sprawiedliwości. Zaczyna się od króla, a kończy na szczęśliwych siewcach nad wodą. Pytania: Czy nazywam głupstwo głupstwem, czy ubieram je w szlachetne słowa? Czy jestem dla kogoś osłoną przed wiatrem i cieniem skały? Czy sieję nad wodą, ufając Duchowi z wysokości? Gest na dziś: bądź dla jednej osoby schronieniem — wysłuchaj, osłoń, daj napój spragnionemu. Modlitwa: PANIE, wylej na nas Ducha z wysokości, aby pustynia stała się sadem, a dziełem sprawiedliwości był pokój. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od króla ku sprawiedliwości i człowieka jak kryjówki przed wiatrem, strumieni wody na suchym miejscu i cienia ciężkiej skały. Oczy, uszy, serce i język odzyskują swoje zadanie, a rzeczy nazywa się po imieniu: głupca nie nazywa się szlachetnym, skąpca hojnym. Potem kobiety beztroskie drżą, pola rozkoszy ogarnia lament, pałac pustoszeje — aż wyleje się Duch z wysokości, pustynia staje się sadem, a dziełem sprawiedliwości jest pokój. Rozdział kończą szczęśliwi siejący nad każdą wodą.\n\nPytania: Czy nazywam rzeczy po imieniu, czy ubieram głupstwo w szlachetne słowa? Czy jestem dla kogoś kryjówką przed wiatrem i cieniem skały? Czy sieję nad wodą, ufając Duchowi z wysokości?\n\nGest na dziś: Bądź dziś dla jednej osoby schronieniem: wysłuchaj, osłoń, daj napój spragnionemu.\n\nModlitwa: PANIE, wylej na nas Ducha z wysokości, aby pustynia stała się sadem, a dziełem sprawiedliwości był pokój. Amen.\n\n---"
     }
   ],
   "variants": [],

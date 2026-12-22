@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 30",
   "expectedVerseCount": 33,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,51 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/30/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/30/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Szczęśliwi oczekujący PANA",
+      "title": "Biada synom buntowniczym: Egipt nie pomoże",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Brzemię zwierząt Negebu",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Zapisz na tablicy: rzeczy gładkie i złudzenia",
+      "startVerse": 8,
+      "endVerse": 11
+    },
+    {
+      "title": "Pęknięcie w wysokim murze",
+      "startVerse": 12,
+      "endVerse": 14
+    },
+    {
+      "title": "W powrocie i odpoczynku",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Szczęśliwi oczekujący PANA",
+      "startVerse": 18,
+      "endVerse": 22
+    },
+    {
+      "title": "Deszcz, pasza i światło siedmiokrotne",
+      "startVerse": 23,
+      "endVerse": 26
+    },
+    {
+      "title": "Imię PANA przychodzi z daleka",
+      "startVerse": 27,
       "endVerse": 33
     }
   ],
@@ -34,7 +69,7 @@
     {
       "id": "ISA.30.1",
       "number": 1,
-      "text": "Biada synom buntowniczym — wyrocznia PANA — którzy wykonują radę, lecz nie ode Mnie, i zawierają układ, lecz nie z mojego Ducha, aby dodawać grzech do grzechu;",
+      "text": "Biada synom buntowniczym — wyrocznia PANA — którzy wykonują radę, lecz nie ode Mnie, i zawierają układ, lecz nie z mojego Ducha, aby dodawać grzech do grzechu.",
       "sourceRefs": [
         "orig.ISA.30.1"
       ]
@@ -42,7 +77,7 @@
     {
       "id": "ISA.30.2",
       "number": 2,
-      "text": "którzy wyruszają, aby zejść do Egiptu, lecz nie pytali moich ust, aby szukać siły w twierdzy faraona i schronienia w cieniu Egiptu.",
+      "text": "którzy schodzą, aby zejść do Egiptu, a moich ust nie pytali, aby szukać siły w twierdzy faraona i schronienia w cieniu Egiptu.",
       "sourceRefs": [
         "orig.ISA.30.2"
       ]
@@ -50,7 +85,7 @@
     {
       "id": "ISA.30.3",
       "number": 3,
-      "text": "Lecz twierdza faraona będzie dla was wstydem, a schronienie w cieniu Egiptu hańbą.",
+      "text": "I twierdza faraona będzie dla was wstydem, a schronienie w cieniu Egiptu hańbą.",
       "sourceRefs": [
         "orig.ISA.30.3"
       ]
@@ -58,7 +93,7 @@
     {
       "id": "ISA.30.4",
       "number": 4,
-      "text": "Bo jego książęta byli w Soanie, a jego posłańcy doszli do Chanes.",
+      "text": "Bo jego książęta byli w Soanie, a jego posłańcy dotarli do Chanes.",
       "sourceRefs": [
         "orig.ISA.30.4"
       ]
@@ -66,7 +101,7 @@
     {
       "id": "ISA.30.5",
       "number": 5,
-      "text": "Wszyscy będą zawstydzeni przez lud, który im nie pomoże, nie będzie pomocą ani pożytkiem, lecz wstydem i hańbą.",
+      "text": "Wszyscy zawstydzą się przez lud, który im nie pomoże: nie będzie pomocą ani pożytkiem, lecz wstydem i także hańbą.",
       "sourceRefs": [
         "orig.ISA.30.5"
       ]
@@ -74,7 +109,7 @@
     {
       "id": "ISA.30.6",
       "number": 6,
-      "text": "Wyrok o zwierzętach Negebu: Przez ziemię ucisku i udręki, skąd lwica i lew, żmija i latający seraf, niosą na grzbiecie osłów swoje bogactwa i na garbie wielbłądów swoje skarby do ludu, który nie pomoże.",
+      "text": "Brzemię zwierząt Negebu: przez ziemię ucisku i udręki, skąd lwica i lew, żmija i latający seraf, niosą na grzbiecie osłów swoje bogactwa i na garbie wielbłądów swoje skarby do ludu, który nie pomoże.",
       "sourceRefs": [
         "orig.ISA.30.6"
       ]
@@ -82,7 +117,7 @@
     {
       "id": "ISA.30.7",
       "number": 7,
-      "text": "Egipt pomaga daremnie i na próżno; dlatego nazwałem to: Rahab, który siedzi bezczynnie.",
+      "text": "A Egipt — daremnie i na próżno pomaga; dlatego nazwałem to: Rahab, który siedzi bezczynnie.",
       "sourceRefs": [
         "orig.ISA.30.7"
       ]
@@ -90,7 +125,7 @@
     {
       "id": "ISA.30.8",
       "number": 8,
-      "text": "Teraz idź, zapisz to na tablicy przy nich i wyryj w księdze, aby było na przyszły dzień, na świadectwo na wieki.",
+      "text": "Teraz idź, zapisz to na tablicy przy nich i wyryj to w księdze, aby było na dzień przyszły, na świadectwo na wieki.",
       "sourceRefs": [
         "orig.ISA.30.8"
       ]
@@ -98,7 +133,7 @@
     {
       "id": "ISA.30.9",
       "number": 9,
-      "text": "Bo to lud buntowniczy, synowie kłamliwi, synowie, którzy nie chcą słuchać nauki PANA;",
+      "text": "Bo lud buntowniczy to, synowie kłamliwi, synowie, którzy nie chcą słuchać nauki PANA,",
       "sourceRefs": [
         "orig.ISA.30.9"
       ]
@@ -106,7 +141,7 @@
     {
       "id": "ISA.30.10",
       "number": 10,
-      "text": "którzy mówią widzącym: Nie patrzcie; a prorokom: Nie prorokujcie nam prawdy, mówcie nam rzeczy gładkie, prorokujcie złudzenia.",
+      "text": "którzy mówią widzącym: Nie patrzcie; a prorokom: Nie prorokujcie nam tego, co prawe, mówcie nam rzeczy gładkie, prorokujcie złudzenia.",
       "sourceRefs": [
         "orig.ISA.30.10"
       ]
@@ -114,7 +149,7 @@
     {
       "id": "ISA.30.11",
       "number": 11,
-      "text": "Zejdźcie z drogi, zboczcie ze ścieżki, usuńcie sprzed nas Świętego Izraela!",
+      "text": "Zejdźcie z drogi, zboczcie ze ścieżki, usuńcie sprzed naszego oblicza Świętego Izraela!",
       "sourceRefs": [
         "orig.ISA.30.11"
       ]
@@ -122,7 +157,7 @@
     {
       "id": "ISA.30.12",
       "number": 12,
-      "text": "Dlatego tak powiedział Święty Izraela: Ponieważ gardzicie tym słowem, a ufacie uciskowi i przewrotności, i na nich się opieracie,",
+      "text": "Dlatego tak mówi Święty Izraela: Ponieważ gardzicie tym słowem, a ufacie uciskowi i przewrotności, i na nich się opieracie,",
       "sourceRefs": [
         "orig.ISA.30.12"
       ]
@@ -130,7 +165,7 @@
     {
       "id": "ISA.30.13",
       "number": 13,
-      "text": "dlatego ta nieprawość będzie dla was jak pęknięcie grożące zawaleniem w wysokim murze, którego zniszczenie przychodzi nagle, w jednej chwili.",
+      "text": "dlatego ta nieprawość będzie dla was jak pęknięcie upadające, nabrzmiałe w wysokim murze, którego zniszczenie przychodzi nagle, w jednej chwili.",
       "sourceRefs": [
         "orig.ISA.30.13"
       ]
@@ -146,7 +181,7 @@
     {
       "id": "ISA.30.15",
       "number": 15,
-      "text": "Bo tak powiedział Pan, PAN, Święty Izraela: W nawróceniu i odpoczynku będziecie zbawieni; w ciszy i ufności będzie wasza moc. Lecz nie chcieliście.",
+      "text": "Bo tak mówi Pan, PAN, Święty Izraela: W powrocie i odpoczynku będziecie zbawieni; w ciszy i ufności będzie wasza moc. Lecz nie chcieliście.",
       "sourceRefs": [
         "orig.ISA.30.15"
       ]
@@ -154,7 +189,7 @@
     {
       "id": "ISA.30.16",
       "number": 16,
-      "text": "I powiedzieliście: Nie, na koniach uciekniemy — dlatego będziecie uciekać; na szybkich pojedziemy — dlatego szybcy będą wasi prześladowcy.",
+      "text": "I powiedzieliście: Nie, na koniu uciekniemy — dlatego uciekać będziecie; na szybkim pojedziemy — dlatego szybcy będą wasi prześladowcy.",
       "sourceRefs": [
         "orig.ISA.30.16"
       ]
@@ -162,7 +197,7 @@
     {
       "id": "ISA.30.17",
       "number": 17,
-      "text": "Tysiąc przed groźbą jednego, przed groźbą pięciu będziecie uciekać, aż pozostaniecie jak maszt na szczycie góry i jak sztandar na wzgórzu.",
+      "text": "Tysiąc przed groźbą jednego, przed groźbą pięciu uciekać będziecie, aż pozostaniecie jak maszt na szczycie góry i jak sztandar na wzgórzu.",
       "sourceRefs": [
         "orig.ISA.30.17"
       ]
@@ -170,7 +205,7 @@
     {
       "id": "ISA.30.18",
       "number": 18,
-      "text": "Dlatego PAN czeka, aby okazać wam łaskę, i dlatego powstaje, aby się nad wami zlitować; bo PAN jest Bogiem sądu. Szczęśliwi wszyscy, którzy na Niego oczekują!",
+      "text": "Dlatego PAN czeka, aby okazać wam łaskę, i dlatego powstanie, aby się nad wami zlitować; bo PAN jest Bogiem sądu. Szczęśliwi wszyscy, którzy na Niego oczekują!",
       "sourceRefs": [
         "orig.ISA.30.18"
       ]
@@ -178,7 +213,7 @@
     {
       "id": "ISA.30.19",
       "number": 19,
-      "text": "Bo lud na Syjonie, mieszkający w Jerozolimie, nie będziesz już płakać; na pewno okaże ci łaskę na głos twego wołania; gdy usłyszy, odpowie ci.",
+      "text": "Bo ludu, na Syjonie mieszkający w Jerozolimie, nie będziesz już płakać; na pewno okaże ci łaskę na głos twego wołania; gdy usłyszy, odpowie ci.",
       "sourceRefs": [
         "orig.ISA.30.19"
       ]
@@ -194,7 +229,7 @@
     {
       "id": "ISA.30.21",
       "number": 21,
-      "text": "I twoje uszy usłyszą słowo za tobą, mówiące: To jest droga, idźcie nią, gdy zbaczacie w prawo lub w lewo.",
+      "text": "I twoje uszy usłyszą słowo za tobą, mówiące: To jest droga, idźcie nią, gdy pójdziecie w prawo i gdy pójdziecie w lewo.",
       "sourceRefs": [
         "orig.ISA.30.21"
       ]
@@ -202,7 +237,7 @@
     {
       "id": "ISA.30.22",
       "number": 22,
-      "text": "I skalacie powłokę swoich srebrnych posągów i okrycie swoich złotych odlewów; wyrzucicie je jak nieczystość, powiecie do nich: Precz!",
+      "text": "I skalacie powłokę swoich srebrnych posągów i okrycie swoich złotych odlewów; wyrzucisz je jak nieczystość: Precz! — powiesz do niego.",
       "sourceRefs": [
         "orig.ISA.30.22"
       ]
@@ -210,7 +245,7 @@
     {
       "id": "ISA.30.23",
       "number": 23,
-      "text": "I da deszcz na twoje ziarno, którym obsiejesz ziemię, i chleb z plonu ziemi, a będzie obfity i tłusty; w tym dniu twoje bydło będzie się pasło na rozległej łące.",
+      "text": "I da deszcz na twoje ziarno, którym obsiejesz ziemię, i chleb z plonu ziemi, a będzie obfity i tłusty; w owym dniu twoje bydło będzie się pasło na rozległej łące.",
       "sourceRefs": [
         "orig.ISA.30.23"
       ]
@@ -218,7 +253,7 @@
     {
       "id": "ISA.30.24",
       "number": 24,
-      "text": "Woły i osły uprawiające ziemię będą jadły paszę soloną, którą rozwiewano łopatą i widłami.",
+      "text": "I woły i osły uprawiające ziemię będą jadły paszę soloną, którą rozwiewano łopatą i widłami.",
       "sourceRefs": [
         "orig.ISA.30.24"
       ]
@@ -242,7 +277,7 @@
     {
       "id": "ISA.30.27",
       "number": 27,
-      "text": "Oto imię PANA przychodzi z daleka, Jego gniew płonie i ciężki jest dym; Jego wargi są pełne oburzenia, a język jak ogień pożerający.",
+      "text": "Oto imię PANA przychodzi z daleka, Jego gniew płonie i ciężkie jest brzemię; Jego wargi są pełne oburzenia, a język jak ogień pożerający.",
       "sourceRefs": [
         "orig.ISA.30.27"
       ]
@@ -250,7 +285,7 @@
     {
       "id": "ISA.30.28",
       "number": 28,
-      "text": "Jego tchnienie jak potok zalewający, sięgający aż do szyi, aby przesiewać narody sitem marności i włożyć w szczęki ludów wędzidło zwodzące.",
+      "text": "I Jego tchnienie jak potok zalewający, sięgający aż do szyi, aby przesiewać narody sitem marności i włożyć w szczęki ludów wędzidło zwodzące.",
       "sourceRefs": [
         "orig.ISA.30.28"
       ]
@@ -258,7 +293,7 @@
     {
       "id": "ISA.30.29",
       "number": 29,
-      "text": "Pieśń będzie dla was jak noc poświęconego święta, a radość serca jak idącego przy flecie, aby wejść na górę PANA, do Skały Izraela.",
+      "text": "Pieśń będzie dla was jak noc poświęcenia święta, a radość serca jak idącego przy flecie, aby wejść na górę PANA, do Skały Izraela.",
       "sourceRefs": [
         "orig.ISA.30.29"
       ]
@@ -274,7 +309,7 @@
     {
       "id": "ISA.30.31",
       "number": 31,
-      "text": "Bo głosem PANA Asyria zostanie porażona; uderzy ją laską.",
+      "text": "Bo od głosu PANA Asyria zostanie porażona; laską uderzy.",
       "sourceRefs": [
         "orig.ISA.30.31"
       ]
@@ -282,7 +317,7 @@
     {
       "id": "ISA.30.32",
       "number": 32,
-      "text": "I każde uderzenie wyznaczonej laski, którą PAN na nią spuści, będzie przy bębnach i lirach; w walkach potrząsania będzie z nią walczył.",
+      "text": "I każde przejście wyznaczonej laski, którą PAN spuści na niego, będzie przy bębnach i lirach; i w walkach potrząsania będzie z nimi walczył.",
       "sourceRefs": [
         "orig.ISA.30.32"
       ]
@@ -290,7 +325,7 @@
     {
       "id": "ISA.30.33",
       "number": 33,
-      "text": "Bo od dawna przygotowane jest Tofet; także dla króla jest przygotowane, uczynione głębokim i szerokim, z ogniem i wieloma drwami na stosie; tchnienie PANA jak potok siarki je podpala.",
+      "text": "Bo od dawna przygotowane jest Tofet; także ono dla króla jest przygotowane, uczynione głębokim i szerokim; jego stos — ogień i wiele drew; tchnienie PANA jak potok siarki je podpala.",
       "sourceRefs": [
         "orig.ISA.30.33"
       ]
@@ -300,181 +335,181 @@
     {
       "id": "orig.ISA.30.1",
       "verseNumber": 1,
-      "text": "ה֣וֹי בָּנִ֤ים סֽוֹרְרִים֙ נְאֻם יְהוָ֔ה לַעֲשׂ֤וֹת עֵצָה֙ וְלֹ֣א מִנִּ֔י וְלִנְסֹ֥ךְ מַסֵּכָ֖ה וְלֹ֣א רוּחִ֑י לְמַ֛עַן סְפ֥וֹת חַטָּ֖את עַל חַטָּֽאת Lematy: ה֣וֹי (1945) ; בָּנִ֤ים (1121 a) ; סֽוֹרְרִים֙ (5637) ; נְאֻם (5002) ; יְהוָ֔ה (3068) ; לַעֲשׂ֤וֹת (6213 a) ; עֵצָה֙ (6098) ; וְלֹ֣א (3808) ; מִנִּ֔י (4480 a) ; וְלִנְסֹ֥ךְ (5258 a) ; מַסֵּכָ֖ה (4541 a) ; וְלֹ֣א (3808) ; רוּחִ֑י (7307) ; לְמַ֛עַן (4616) ; סְפ֥וֹת (5595) ; חַטָּ֖את (2403 b) ; עַל (5921 a) ; חַטָּֽאת (2403 b)."
+      "text": "ה֣וֹי בָּנִ֤ים סֽוֹרְרִים֙ נְאֻם־יְהוָ֔ה לַעֲשׂ֤וֹת עֵצָה֙ וְלֹ֣א מִנִּ֔י וְלִנְסֹ֥ךְ מַסֵּכָ֖ה וְלֹ֣א רוּחִ֑י לְמַ֛עַן סְפ֥וֹת חַטָּ֖את עַל־חַטָּֽאת ׃ Lematy: ה֣וֹי (1945; HTj); בָּנִ֤ים (1121 a; HNcmpa); סֽוֹרְרִים֙ (5637; HVqrmpa); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); לַעֲשׂ֤וֹת (l/6213 a; HR/Vqc); עֵצָה֙ (6098; HNcfsa); וְלֹ֣א (c/3808; HC/Tn); מִנִּ֔י (m/4480 a; HR/Sp1cs); וְלִנְסֹ֥ךְ (c/l/5258 a; HC/R/Vqc); מַסֵּכָ֖ה (4541 a; HNcfsa); וְלֹ֣א (c/3808; HC/Tn); רוּחִ֑י (7307; HNcbsc/Sp1cs); לְמַ֛עַן (4616; HR); סְפ֥וֹת (5595; HVqc); חַטָּ֖את (2403 b; HNcfsa); עַל (5921 a; HR); חַטָּֽאת (2403 b; HNcfsa)."
     },
     {
       "id": "orig.ISA.30.2",
       "verseNumber": 2,
-      "text": "הַהֹלְכִים֙ לָרֶ֣דֶת מִצְרַ֔יִם וּפִ֖י לֹ֣א שָׁאָ֑לוּ לָעוֹז֙ בְּמָע֣וֹז פַּרְעֹ֔ה וְלַחְס֖וֹת בְּצֵ֥ל מִצְרָֽיִם Lematy: הַהֹלְכִים֙ (1980) ; לָרֶ֣דֶת (3381) ; מִצְרַ֔יִם (4714) ; וּפִ֖י (6310) ; לֹ֣א (3808) ; שָׁאָ֑לוּ (7592) ; לָעוֹז֙ (5810) ; בְּמָע֣וֹז (4581) ; פַּרְעֹ֔ה (6547) ; וְלַחְס֖וֹת (2620) ; בְּצֵ֥ל (6738) ; מִצְרָֽיִם (4714)."
+      "text": "הַהֹלְכִים֙ לָרֶ֣דֶת מִצְרַ֔יִם וּפִ֖י לֹ֣א שָׁאָ֑לוּ לָעוֹז֙ בְּמָע֣וֹז פַּרְעֹ֔ה וְלַחְס֖וֹת בְּצֵ֥ל מִצְרָֽיִם ׃ Lematy: הַהֹלְכִים֙ (d/1980; HTd/Vqrmpa); לָרֶ֣דֶת (l/3381; HR/Vqc); מִצְרַ֔יִם (4714; HNp); וּפִ֖י (c/6310; HC/Ncmsc/Sp1cs); לֹ֣א (3808; HTn); שָׁאָ֑לוּ (7592; HVqp3cp); לָעוֹז֙ (l/5810; HR/Vqc); בְּמָע֣וֹז (b/4581; HR/Ncmsc); פַּרְעֹ֔ה (6547; HNp); וְלַחְס֖וֹת (c/l/2620; HC/R/Vqc); בְּצֵ֥ל (b/6738; HR/Ncmsc); מִצְרָֽיִם (4714; HNp)."
     },
     {
       "id": "orig.ISA.30.3",
       "verseNumber": 3,
-      "text": "וְהָיָ֥ה לָכֶ֛ם מָע֥וֹז פַּרְעֹ֖ה לְבֹ֑שֶׁת וְהֶחָס֥וּת בְּצֵל מִצְרַ֖יִם לִכְלִמָּֽה Lematy: וְהָיָ֥ה (1961) ; לָכֶ֛ם (l) ; מָע֥וֹז (4581) ; פַּרְעֹ֖ה (6547) ; לְבֹ֑שֶׁת (1322) ; וְהֶחָס֥וּת (2622) ; בְּצֵל (6738) ; מִצְרַ֖יִם (4714) ; לִכְלִמָּֽה (3639)."
+      "text": "וְהָיָ֥ה לָכֶ֛ם מָע֥וֹז פַּרְעֹ֖ה לְבֹ֑שֶׁת וְהֶחָס֥וּת בְּצֵל־מִצְרַ֖יִם לִכְלִמָּֽה ׃ Lematy: וְהָיָ֥ה (c/1961; HC/Vqq3ms); לָכֶ֛ם (l; HR/Sp2mp); מָע֥וֹז (4581; HNcmsc); פַּרְעֹ֖ה (6547; HNp); לְבֹ֑שֶׁת (l/1322; HR/Ncfsa); וְהֶחָס֥וּת (c/d/2622; HC/Td/Ncfsa); בְּצֵל (b/6738; HR/Ncmsc); מִצְרַ֖יִם (4714; HNp); לִכְלִמָּֽה (l/3639; HR/Ncfsa)."
     },
     {
       "id": "orig.ISA.30.4",
       "verseNumber": 4,
-      "text": "כִּֽי הָי֥וּ בְצֹ֖עַן שָׂרָ֑יו וּמַלְאָכָ֖יו חָנֵ֥ס יַגִּֽיעוּ Lematy: כִּֽי (3588 a) ; הָי֥וּ (1961) ; בְצֹ֖עַן (6814) ; שָׂרָ֑יו (8269) ; וּמַלְאָכָ֖יו (4397) ; חָנֵ֥ס (2609) ; יַגִּֽיעוּ (5060)."
+      "text": "כִּֽי־הָי֥וּ בְצֹ֖עַן שָׂרָ֑יו וּמַלְאָכָ֖יו חָנֵ֥ס יַגִּֽיעוּ ׃ Lematy: כִּֽי (3588 a; HC); הָי֥וּ (1961; HVqp3cp); בְצֹ֖עַן (b/6814; HR/Np); שָׂרָ֑יו (8269; HNcmpc/Sp3ms); וּמַלְאָכָ֖יו (c/4397; HC/Ncmpc/Sp3ms); חָנֵ֥ס (2609; HNp); יַגִּֽיעוּ (5060; HVhi3mp)."
     },
     {
       "id": "orig.ISA.30.5",
       "verseNumber": 5,
-      "text": "כֹּ֣ל הבאיש הֹבִ֔ישׁ עַל עַ֖ם לֹא יוֹעִ֣ילוּ לָ֑מוֹ לֹ֤א לְעֵ֨זֶר֙ וְלֹ֣א לְהוֹעִ֔יל כִּ֥י לְבֹ֖שֶׁת וְגַם לְחֶרְפָּֽה Lematy: כֹּ֣ל (3605) ; הבאיש (887) ; הֹבִ֔ישׁ (954) ; עַל (5921 a) ; עַ֖ם (5971 a) ; לֹא (3808) ; יוֹעִ֣ילוּ (3276) ; לָ֑מוֹ (l) ; לֹ֤א (3808) ; לְעֵ֨זֶר֙ (5828) ; וְלֹ֣א (3808) ; לְהוֹעִ֔יל (3276) ; כִּ֥י (3588 a) ; לְבֹ֖שֶׁת (1322) ; וְגַם (1571) ; לְחֶרְפָּֽה (2781)."
+      "text": "כֹּ֣ל [ketiw: הבאיש] הֹבִ֔ישׁ עַל־עַ֖ם לֹא־יוֹעִ֣ילוּ לָ֑מוֹ לֹ֤א לְעֵ֨זֶר֙ וְלֹ֣א לְהוֹעִ֔יל כִּ֥י לְבֹ֖שֶׁת וְגַם־לְחֶרְפָּֽה ׃ ס Lematy: כֹּ֣ל (3605; HNcmsa); הֹבִ֔ישׁ (954; HVhp3ms; ketiw הבאיש 887; HVhp3ms); עַל (5921 a; HR); עַ֖ם (5971 a; HNcmsa); לֹא (3808; HTn); יוֹעִ֣ילוּ (3276; HVhi3mp); לָ֑מוֹ (l; HR/Sp3mp); לֹ֤א (3808; HTn); לְעֵ֨זֶר֙ (l/5828; HR/Ncmsa); וְלֹ֣א (c/3808; HC/Tn); לְהוֹעִ֔יל (l/3276; HR/Vhc); כִּ֥י (3588 a; HC); לְבֹ֖שֶׁת (l/1322; HR/Ncfsa); וְגַם (c/1571; HC/Ta); לְחֶרְפָּֽה (l/2781; HR/Ncfsa)."
     },
     {
       "id": "orig.ISA.30.6",
       "verseNumber": 6,
-      "text": "מַשָּׂ֖א בַּהֲמ֣וֹת נֶ֑גֶב בְּאֶרֶץ֩ צָרָ֨ה וְצוּקָ֜ה לָבִ֧יא וָלַ֣יִשׁ מֵהֶ֗ם אֶפְעֶה֙ וְשָׂרָ֣ף מְעוֹפֵ֔ף יִשְׂאוּ֩ עַל כֶּ֨תֶף עֲיָרִ֜ים חֵֽילֵהֶ֗ם וְעַל דַּבֶּ֤שֶׁת גְּמַלִּים֙ אֽוֹצְרֹתָ֔ם עַל עַ֖ם לֹ֥א יוֹעִֽילוּ Lematy: מַשָּׂ֖א (4853 b) ; בַּהֲמ֣וֹת (929) ; נֶ֑גֶב (5045) ; בְּאֶרֶץ֩ (776) ; צָרָ֨ה (6869 b) ; וְצוּקָ֜ה (6695 b) ; לָבִ֧יא (3833 c) ; וָלַ֣יִשׁ (3918) ; מֵהֶ֗ם (m) ; אֶפְעֶה֙ (660) ; וְשָׂרָ֣ף (8314 a) ; מְעוֹפֵ֔ף (5774 a) ; יִשְׂאוּ֩ (5375) ; עַל (5921 a) ; כֶּ֨תֶף (3802) ; עֲיָרִ֜ים (5895) ; חֵֽילֵהֶ֗ם (2428) ; וְעַל (5921 a) ; דַּבֶּ֤שֶׁת (1707) ; גְּמַלִּים֙ (1581) ; אֽוֹצְרֹתָ֔ם (214) ; עַל (5921 a) ; עַ֖ם (5971 a) ; לֹ֥א (3808) ; יוֹעִֽילוּ (3276)."
+      "text": "מַשָּׂ֖א בַּהֲמ֣וֹת נֶ֑גֶב בְּאֶרֶץ֩ צָרָ֨ה וְצוּקָ֜ה לָבִ֧יא וָלַ֣יִשׁ מֵהֶ֗ם אֶפְעֶה֙ וְשָׂרָ֣ף מְעוֹפֵ֔ף יִשְׂאוּ֩ עַל־כֶּ֨תֶף עֲיָרִ֜ים חֵֽילֵהֶ֗ם וְעַל־דַּבֶּ֤שֶׁת גְּמַלִּים֙ אֽוֹצְרֹתָ֔ם עַל־עַ֖ם לֹ֥א יוֹעִֽילוּ ׃ Lematy: מַשָּׂ֖א (4853 b; HNcmsc); בַּהֲמ֣וֹת (929; HNcfpc); נֶ֑גֶב (5045; HNcmsa); בְּאֶרֶץ֩ (b/776; HR/Ncbsc); צָרָ֨ה (6869 b; HNcfsa); וְצוּקָ֜ה (c/6695 b; HC/Ncfsa); לָבִ֧יא (3833 c; HNcbsa); וָלַ֣יִשׁ (c/3918; HC/Ncmsa); מֵהֶ֗ם (m; HR/Sp3mp); אֶפְעֶה֙ (660; HNcmsa); וְשָׂרָ֣ף (c/8314 a; HC/Ncmsa); מְעוֹפֵ֔ף (5774 a; HVormsa); יִשְׂאוּ֩ (5375; HVqi3mp); עַל (5921 a; HR); כֶּ֨תֶף (3802; HNcfsc); עֲיָרִ֜ים (5895; HNcmpa); חֵֽילֵהֶ֗ם (2428; HNcmpc/Sp3mp); וְעַל (c/5921 a; HC/R); דַּבֶּ֤שֶׁת (1707; HNcfsc); גְּמַלִּים֙ (1581; HNcmpa); אֽוֹצְרֹתָ֔ם (214; HNcmpc/Sp3mp); עַל (5921 a; HR); עַ֖ם (5971 a; HNcmsa); לֹ֥א (3808; HTn); יוֹעִֽילוּ (3276; HVhi3mp)."
     },
     {
       "id": "orig.ISA.30.7",
       "verseNumber": 7,
-      "text": "וּמִצְרַ֕יִם הֶ֥בֶל וָרִ֖יק יַעְזֹ֑רוּ לָכֵן֙ קָרָ֣אתִי לָזֹ֔את רַ֥הַב הֵ֖ם שָֽׁבֶת Lematy: וּמִצְרַ֕יִם (4714) ; הֶ֥בֶל (1892) ; וָרִ֖יק (7385) ; יַעְזֹ֑רוּ (5826) ; לָכֵן֙ (3651 c) ; קָרָ֣אתִי (7121) ; לָזֹ֔את (2063) ; רַ֥הַב (7293) ; הֵ֖ם (1992) ; שָֽׁבֶת (7674)."
+      "text": "וּמִצְרַ֕יִם הֶ֥בֶל וָרִ֖יק יַעְזֹ֑רוּ לָכֵן֙ קָרָ֣אתִי לָזֹ֔את רַ֥הַב הֵ֖ם שָֽׁבֶת ׃ Lematy: וּמִצְרַ֕יִם (c/4714; HC/Np); הֶ֥בֶל (1892; HNcmsa); וָרִ֖יק (c/7385; HC/Ncmsa); יַעְזֹ֑רוּ (5826; HVqi3mp); לָכֵן֙ (l/3651 c; HR/D); קָרָ֣אתִי (7121; HVqp1cs); לָזֹ֔את (l/2063; HR/Pdxfs); רַ֥הַב (7293; HNp); הֵ֖ם (1992; HPp3mp); שָֽׁבֶת (7674; HNcfsa)."
     },
     {
       "id": "orig.ISA.30.8",
       "verseNumber": 8,
-      "text": "עַתָּ֗ה בּ֣וֹא כָתְבָ֥הּ עַל ל֛וּחַ אִתָּ֖ם וְעַל סֵ֣פֶר חֻקָּ֑הּ וּתְהִי֙ לְי֣וֹם אַחֲר֔וֹן לָעַ֖ד עַד עוֹלָֽם Lematy: עַתָּ֗ה (6258) ; בּ֣וֹא (935) ; כָתְבָ֥הּ (3789) ; עַל (5921 a) ; ל֛וּחַ (3871) ; אִתָּ֖ם (854) ; וְעַל (5921 a) ; סֵ֣פֶר (5612 a) ; חֻקָּ֑הּ (2710) ; וּתְהִי֙ (1961) ; לְי֣וֹם (3117) ; אַחֲר֔וֹן (314) ; לָעַ֖ד (5707) ; עַד (5704) ; עוֹלָֽם (5769)."
+      "text": "עַתָּ֗ה בּ֣וֹא כָתְבָ֥הּ עַל־ל֛וּחַ אִתָּ֖ם וְעַל־סֵ֣פֶר חֻקָּ֑הּ וּתְהִי֙ לְי֣וֹם אַחֲר֔וֹן לָעַ֖ד עַד־עוֹלָֽם ׃ Lematy: עַתָּ֗ה (6258; HD); בּ֣וֹא (935; HVqv2ms); כָתְבָ֥הּ (3789; HVqv2ms/Sp3fs); עַל (5921 a; HR); ל֛וּחַ (3871; HNcmsa); אִתָּ֖ם (854; HR/Sp3mp); וְעַל (c/5921 a; HC/R); סֵ֣פֶר (5612 a; HNcmsa); חֻקָּ֑הּ (2710; HVqv2ms/Sp3fs); וּתְהִי֙ (c/1961; HC/Vqj3fs); לְי֣וֹם (l/3117; HR/Ncmsa); אַחֲר֔וֹן (314; HAamsa); לָעַ֖ד (l/5707; HR/Ncmsa); עַד (5704; HR); עוֹלָֽם (5769; HNcmsa)."
     },
     {
       "id": "orig.ISA.30.9",
       "verseNumber": 9,
-      "text": "כִּ֣י עַ֤ם מְרִי֙ ה֔וּא בָּנִ֖ים כֶּחָשִׁ֑ים בָּנִ֕ים לֹֽא אָב֥וּ שְׁמ֖וֹעַ תּוֹרַ֥ת יְהוָֽה Lematy: כִּ֣י (3588 a) ; עַ֤ם (5971 a) ; מְרִי֙ (4805) ; ה֔וּא (1931) ; בָּנִ֖ים (1121 a) ; כֶּחָשִׁ֑ים (3586) ; בָּנִ֕ים (1121 a) ; לֹֽא (3808) ; אָב֥וּ (14) ; שְׁמ֖וֹעַ (8085) ; תּוֹרַ֥ת (8451) ; יְהוָֽה (3068)."
+      "text": "כִּ֣י עַ֤ם מְרִי֙ ה֔וּא בָּנִ֖ים כֶּחָשִׁ֑ים בָּנִ֕ים לֹֽא־אָב֥וּ שְׁמ֖וֹעַ תּוֹרַ֥ת יְהוָֽה ׃ Lematy: כִּ֣י (3588 a; HC); עַ֤ם (5971 a; HNcmsc); מְרִי֙ (4805; HNcmsa); ה֔וּא (1931; HPp3ms); בָּנִ֖ים (1121 a; HNcmpa); כֶּחָשִׁ֑ים (3586; HAampa); בָּנִ֕ים (1121 a; HNcmpa); לֹֽא (3808; HTn); אָב֥וּ (14; HVqp3cp); שְׁמ֖וֹעַ (8085; HVqc); תּוֹרַ֥ת (8451; HNcfsc); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.30.10",
       "verseNumber": 10,
-      "text": "אֲשֶׁ֨ר אָמְר֤וּ לָֽרֹאִים֙ לֹ֣א תִרְא֔וּ וְלַ֣חֹזִ֔ים לֹ֥א תֶחֱזוּ לָ֖נוּ נְכֹח֑וֹת דַּבְּרוּ לָ֣נוּ חֲלָק֔וֹת חֲז֖וּ מַהֲתַלּֽוֹת Lematy: אֲשֶׁ֨ר (834 a) ; אָמְר֤וּ (559) ; לָֽרֹאִים֙ (7200) ; לֹ֣א (3808) ; תִרְא֔וּ (7200) ; וְלַ֣חֹזִ֔ים (2374) ; לֹ֥א (3808) ; תֶחֱזוּ (2372) ; לָ֖נוּ (l) ; נְכֹח֑וֹת (5229) ; דַּבְּרוּ (1696) ; לָ֣נוּ (l) ; חֲלָק֔וֹת (2513 b) ; חֲז֖וּ (2372) ; מַהֲתַלּֽוֹת (4123)."
+      "text": "אֲשֶׁ֨ר אָמְר֤וּ לָֽרֹאִים֙ לֹ֣א תִרְא֔וּ וְלַ֣חֹזִ֔ים לֹ֥א תֶחֱזוּ־לָ֖נוּ נְכֹח֑וֹת דַּבְּרוּ־לָ֣נוּ חֲלָק֔וֹת חֲז֖וּ מַהֲתַלּֽוֹת ׃ Lematy: אֲשֶׁ֨ר (834 a; HTr); אָמְר֤וּ (559; HVqp3cp); לָֽרֹאִים֙ (l/7200; HRd/Vqrmpa); לֹ֣א (3808; HTn); תִרְא֔וּ (7200; HVqi2mp); וְלַ֣חֹזִ֔ים (c/l/2374; HC/Rd/Vqrmpa); לֹ֥א (3808; HTn); תֶחֱזוּ (2372; HVqi2mp); לָ֖נוּ (l; HR/Sp1cp); נְכֹח֑וֹת (5229; HAafpa); דַּבְּרוּ (1696; HVpv2mp); לָ֣נוּ (l; HR/Sp1cp); חֲלָק֔וֹת (2513 b; HAafpa); חֲז֖וּ (2372; HVqv2mp); מַהֲתַלּֽוֹת (4123; HNcfpa)."
     },
     {
       "id": "orig.ISA.30.11",
       "verseNumber": 11,
-      "text": "ס֚וּרוּ מִנֵּי דֶ֔רֶךְ הַטּ֖וּ מִנֵּי אֹ֑רַח הַשְׁבִּ֥יתוּ מִפָּנֵ֖ינוּ אֶת קְד֥וֹשׁ יִשְׂרָאֵֽל Lematy: ס֚וּרוּ (5493) ; מִנֵּי (4480 a) ; דֶ֔רֶךְ (1870) ; הַטּ֖וּ (5186) ; מִנֵּי (4480 a) ; אֹ֑רַח (734) ; הַשְׁבִּ֥יתוּ (7673 a) ; מִפָּנֵ֖ינוּ (6440) ; אֶת (853) ; קְד֥וֹשׁ (6918) ; יִשְׂרָאֵֽל (3478)."
+      "text": "ס֚וּרוּ מִנֵּי־דֶ֔רֶךְ הַטּ֖וּ מִנֵּי־אֹ֑רַח הַשְׁבִּ֥יתוּ מִפָּנֵ֖ינוּ אֶת־קְד֥וֹשׁ יִשְׂרָאֵֽל ׃ ס Lematy: ס֚וּרוּ (5493; HVqv2mp); מִנֵּי (4480 a; HR); דֶ֔רֶךְ (1870; HNcbsa); הַטּ֖וּ (5186; HVhv2mp); מִנֵּי (4480 a; HR); אֹ֑רַח (734; HNcbsa); הַשְׁבִּ֥יתוּ (7673 a; HVhv2mp); מִפָּנֵ֖ינוּ (m/6440; HR/Ncbpc/Sp1cp); אֶת (853; HTo); קְד֥וֹשׁ (6918; HAamsc); יִשְׂרָאֵֽל (3478; HNp)."
     },
     {
       "id": "orig.ISA.30.12",
       "verseNumber": 12,
-      "text": "לָכֵ֗ן כֹּ֤ה אָמַר֙ קְד֣וֹשׁ יִשְׂרָאֵ֔ל יַ֥עַן מָֽאָסְכֶ֖ם בַּדָּבָ֣ר הַזֶּ֑ה וַֽתִּבְטְחוּ֙ בְּעֹ֣שֶׁק וְנָל֔וֹז וַתִּֽשָּׁעֲנ֖וּ עָלָֽיו Lematy: לָכֵ֗ן (3651 c) ; כֹּ֤ה (3541) ; אָמַר֙ (559) ; קְד֣וֹשׁ (6918) ; יִשְׂרָאֵ֔ל (3478) ; יַ֥עַן (3282) ; מָֽאָסְכֶ֖ם (3988 a) ; בַּדָּבָ֣ר (1697) ; הַזֶּ֑ה (2088) ; וַֽתִּבְטְחוּ֙ (982) ; בְּעֹ֣שֶׁק (6233) ; וְנָל֔וֹז (3868) ; וַתִּֽשָּׁעֲנ֖וּ (8172) ; עָלָֽיו (5921 a)."
+      "text": "לָכֵ֗ן כֹּ֤ה אָמַר֙ קְד֣וֹשׁ יִשְׂרָאֵ֔ל יַ֥עַן מָֽאָסְכֶ֖ם בַּדָּבָ֣ר הַזֶּ֑ה וַֽתִּבְטְחוּ֙ בְּעֹ֣שֶׁק וְנָל֔וֹז וַתִּֽשָּׁעֲנ֖וּ עָלָֽיו ׃ Lematy: לָכֵ֗ן (l/3651 c; HR/D); כֹּ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); קְד֣וֹשׁ (6918; HAamsc); יִשְׂרָאֵ֔ל (3478; HNp); יַ֥עַן (3282; HC); מָֽאָסְכֶ֖ם (3988 a; HVqc/Sp2mp); בַּדָּבָ֣ר (b/1697; HRd/Ncmsa); הַזֶּ֑ה (d/2088; HTd/Pdxms); וַֽתִּבְטְחוּ֙ (c/982; HC/Vqw2mp); בְּעֹ֣שֶׁק (b/6233; HR/Ncmsa); וְנָל֔וֹז (c/3868; HC/VNrmsa); וַתִּֽשָּׁעֲנ֖וּ (c/8172; HC/VNw2mp); עָלָֽיו (5921 a; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.30.13",
       "verseNumber": 13,
-      "text": "לָכֵ֗ן יִֽהְיֶ֤ה לָכֶם֙ הֶעָוֺ֣ן הַזֶּ֔ה כְּפֶ֣רֶץ נֹפֵ֔ל נִבְעֶ֖ה בְּחוֹמָ֣ה נִשְׂגָּבָ֑ה אֲשֶׁר פִּתְאֹ֥ם לְפֶ֖תַע יָב֥וֹא שִׁבְרָֽהּ Lematy: לָכֵ֗ן (3651 c) ; יִֽהְיֶ֤ה (1961) ; לָכֶם֙ (l) ; הֶעָוֺ֣ן (5771) ; הַזֶּ֔ה (2088) ; כְּפֶ֣רֶץ (6556) ; נֹפֵ֔ל (5307) ; נִבְעֶ֖ה (1158) ; בְּחוֹמָ֣ה (2346) ; נִשְׂגָּבָ֑ה (7682) ; אֲשֶׁר (834 a) ; פִּתְאֹ֥ם (6597) ; לְפֶ֖תַע (6621) ; יָב֥וֹא (935) ; שִׁבְרָֽהּ (7667)."
+      "text": "לָכֵ֗ן יִֽהְיֶ֤ה לָכֶם֙ הֶעָוֺ֣ן הַזֶּ֔ה כְּפֶ֣רֶץ נֹפֵ֔ל נִבְעֶ֖ה בְּחוֹמָ֣ה נִשְׂגָּבָ֑ה אֲשֶׁר־פִּתְאֹ֥ם לְפֶ֖תַע יָב֥וֹא שִׁבְרָֽהּ ׃ Lematy: לָכֵ֗ן (l/3651 c; HR/D); יִֽהְיֶ֤ה (1961; HVqi3ms); לָכֶם֙ (l; HR/Sp2mp); הֶעָוֺ֣ן (d/5771; HTd/Ncbsa); הַזֶּ֔ה (d/2088; HTd/Pdxms); כְּפֶ֣רֶץ (k/6556; HR/Ncmsa); נֹפֵ֔ל (5307; HVqrmsa); נִבְעֶ֖ה (1158; HVNrmsa); בְּחוֹמָ֣ה (b/2346; HR/Ncfsa); נִשְׂגָּבָ֑ה (7682; HVNrfsa); אֲשֶׁר (834 a; HTr); פִּתְאֹ֥ם (6597; HD); לְפֶ֖תַע (l/6621; HR/Ncmsa); יָב֥וֹא (935; HVqi3ms); שִׁבְרָֽהּ (7667; HNcmsc/Sp3fs)."
     },
     {
       "id": "orig.ISA.30.14",
       "verseNumber": 14,
-      "text": "וּ֠שְׁבָרָהּ כְּשֵׁ֨בֶר נֵ֧בֶל יוֹצְרִ֛ים כָּת֖וּת לֹ֣א יַחְמֹ֑ל וְלֹֽא יִמָּצֵ֤א בִמְכִתָּתוֹ֙ חֶ֔רֶשׂ לַחְתּ֥וֹת אֵשׁ֙ מִיָּק֔וּד וְלַחְשֹׂ֥ף מַ֖יִם מִגֶּֽבֶא Lematy: וּ֠שְׁבָרָהּ (7665) ; כְּשֵׁ֨בֶר (7667) ; נֵ֧בֶל (5035 a) ; יוֹצְרִ֛ים (3335) ; כָּת֖וּת (3807) ; לֹ֣א (3808) ; יַחְמֹ֑ל (2550) ; וְלֹֽא (3808) ; יִמָּצֵ֤א (4672) ; בִמְכִתָּתוֹ֙ (4386) ; חֶ֔רֶשׂ (2789) ; לַחְתּ֥וֹת (2846) ; אֵשׁ֙ (784) ; מִיָּק֔וּד (3344) ; וְלַחְשֹׂ֥ף (2834) ; מַ֖יִם (4325) ; מִגֶּֽבֶא (1360)."
+      "text": "וּ֠שְׁבָרָהּ כְּשֵׁ֨בֶר נֵ֧בֶל יוֹצְרִ֛ים כָּת֖וּת לֹ֣א יַחְמֹ֑ל וְלֹֽא־יִמָּצֵ֤א בִמְכִתָּתוֹ֙ חֶ֔רֶשׂ לַחְתּ֥וֹת אֵשׁ֙ מִיָּק֔וּד וְלַחְשֹׂ֥ף מַ֖יִם מִגֶּֽבֶא ׃ פ Lematy: וּ֠שְׁבָרָהּ (c/7665; HC/Vqq3ms/Sp3fs); כְּשֵׁ֨בֶר (k/7667; HR/Ncmsc); נֵ֧בֶל (5035 a; HNcmsa); יוֹצְרִ֛ים (3335; HNcmpa); כָּת֖וּת (3807; HVqsmsa); לֹ֣א (3808; HTn); יַחְמֹ֑ל (2550; HVqi3ms); וְלֹֽא (c/3808; HC/Tn); יִמָּצֵ֤א (4672; HVNi3ms); בִמְכִתָּתוֹ֙ (b/4386; HR/Ncfsc/Sp3ms); חֶ֔רֶשׂ (2789; HNcmsa); לַחְתּ֥וֹת (l/2846; HR/Vqc); אֵשׁ֙ (784; HNcbsa); מִיָּק֔וּד (m/3344; HR/Ncmsa); וְלַחְשֹׂ֥ף (c/l/2834; HC/R/Vqc); מַ֖יִם (4325; HNcmpa); מִגֶּֽבֶא (m/1360; HR/Ncmsa)."
     },
     {
       "id": "orig.ISA.30.15",
       "verseNumber": 15,
-      "text": "כִּ֣י כֹֽה אָמַר֩ אֲדֹנָ֨י יְהוִ֜ה קְד֣וֹשׁ יִשְׂרָאֵ֗ל בְּשׁוּבָ֤ה וָנַ֨חַת֙ תִּוָּ֣שֵׁע֔וּן בְּהַשְׁקֵט֙ וּבְבִטְחָ֔ה תִּהְיֶ֖ה גְּבֽוּרַתְכֶ֑ם וְלֹ֖א אֲבִיתֶֽם Lematy: כִּ֣י (3588 a) ; כֹֽה (3541) ; אָמַר֩ (559) ; אֲדֹנָ֨י (136) ; יְהוִ֜ה (3069) ; קְד֣וֹשׁ (6918) ; יִשְׂרָאֵ֗ל (3478) ; בְּשׁוּבָ֤ה (7729) ; וָנַ֨חַת֙ (5183 a) ; תִּוָּ֣שֵׁע֔וּן (3467) ; בְּהַשְׁקֵט֙ (8252) ; וּבְבִטְחָ֔ה (985) ; תִּהְיֶ֖ה (1961) ; גְּבֽוּרַתְכֶ֑ם (1369) ; וְלֹ֖א (3808) ; אֲבִיתֶֽם (14)."
+      "text": "כִּ֣י כֹֽה־אָמַר֩ אֲדֹנָ֨י יְהוִ֜ה קְד֣וֹשׁ יִשְׂרָאֵ֗ל בְּשׁוּבָ֤ה וָנַ֨חַת֙ תִּוָּ֣שֵׁע֔וּן בְּהַשְׁקֵט֙ וּבְבִטְחָ֔ה תִּהְיֶ֖ה גְּבֽוּרַתְכֶ֑ם וְלֹ֖א אֲבִיתֶֽם ׃ Lematy: כִּ֣י (3588 a; HC); כֹֽה (3541; HD); אָמַר֩ (559; HVqp3ms); אֲדֹנָ֨י (136; HNcmpc/Sp1cs); יְהוִ֜ה (3069; HNp); קְד֣וֹשׁ (6918; HAamsc); יִשְׂרָאֵ֗ל (3478; HNp); בְּשׁוּבָ֤ה (b/7729; HR/Ncfsa); וָנַ֨חַת֙ (c/5183 a; HC/Ncfsa); תִּוָּ֣שֵׁע֔וּן (3467; HVNi2mp/Sn); בְּהַשְׁקֵט֙ (b/8252; HR/Vhc); וּבְבִטְחָ֔ה (c/b/985; HC/R/Ncfsa); תִּהְיֶ֖ה (1961; HVqi3fs); גְּבֽוּרַתְכֶ֑ם (1369; HNcfsc/Sp2mp); וְלֹ֖א (c/3808; HC/Tn); אֲבִיתֶֽם (14; HVqp2mp)."
     },
     {
       "id": "orig.ISA.30.16",
       "verseNumber": 16,
-      "text": "וַתֹּ֨אמְר֥וּ לֹא כִ֛י עַל ס֥וּס נָנ֖וּס עַל כֵּ֣ן תְּנוּס֑וּן וְעַל קַ֣ל נִרְכָּ֔ב עַל כֵּ֖ן יִקַּ֥לּוּ רֹדְפֵיכֶֽם Lematy: וַתֹּ֨אמְר֥וּ (559) ; לֹא (3808) ; כִ֛י (3588 a) ; עַל (5921 a) ; ס֥וּס (5483 b) ; נָנ֖וּס (5127) ; עַל (5921 a) ; כֵּ֣ן (3651 c) ; תְּנוּס֑וּן (5127) ; וְעַל (5921 a) ; קַ֣ל (7031) ; נִרְכָּ֔ב (7392) ; עַל (5921 a) ; כֵּ֖ן (3651 c) ; יִקַּ֥לּוּ (7043) ; רֹדְפֵיכֶֽם (7291)."
+      "text": "וַתֹּ֨אמְר֥וּ לֹא־כִ֛י עַל־ס֥וּס נָנ֖וּס עַל־כֵּ֣ן תְּנוּס֑וּן וְעַל־קַ֣ל נִרְכָּ֔ב עַל־כֵּ֖ן יִקַּ֥לּוּ רֹדְפֵיכֶֽם ׃ Lematy: וַתֹּ֨אמְר֥וּ (c/559; HC/Vqw2mp); לֹא (3808; HTn); כִ֛י (3588 a; HC); עַל (5921 a; HR); ס֥וּס (5483 b; HNcmsa); נָנ֖וּס (5127; HVqi1cp); עַל (5921 a; HR); כֵּ֣ן (3651 c; HTm); תְּנוּס֑וּן (5127; HVqi2mp/Sn); וְעַל (c/5921 a; HC/R); קַ֣ל (7031; HAamsa); נִרְכָּ֔ב (7392; HVqi1cp); עַל (5921 a; HR); כֵּ֖ן (3651 c; HTm); יִקַּ֥לּוּ (7043; HVNi3mp); רֹדְפֵיכֶֽם (7291; HVqrmpc/Sp2mp)."
     },
     {
       "id": "orig.ISA.30.17",
       "verseNumber": 17,
-      "text": "אֶ֣לֶף אֶחָ֗ד מִפְּנֵי֙ גַּעֲרַ֣ת אֶחָ֔ד מִפְּנֵ֛י גַּעֲרַ֥ת חֲמִשָּׁ֖ה תָּנֻ֑סוּ עַ֣ד אִם נוֹתַרְתֶּ֗ם כַּתֹּ֨רֶן֙ עַל רֹ֣אשׁ הָהָ֔ר וְכַנֵּ֖ס עַל הַגִּבְעָֽה Lematy: אֶ֣לֶף (505) ; אֶחָ֗ד (259) ; מִפְּנֵי֙ (6440) ; גַּעֲרַ֣ת (1606) ; אֶחָ֔ד (259) ; מִפְּנֵ֛י (6440) ; גַּעֲרַ֥ת (1606) ; חֲמִשָּׁ֖ה (2568) ; תָּנֻ֑סוּ (5127) ; עַ֣ד (5704) ; אִם (518 a) ; נוֹתַרְתֶּ֗ם (3498) ; כַּתֹּ֨רֶן֙ (8650) ; עַל (5921 a) ; רֹ֣אשׁ (7218 a) ; הָהָ֔ר (2022) ; וְכַנֵּ֖ס (5251) ; עַל (5921 a) ; הַגִּבְעָֽה (1389)."
+      "text": "אֶ֣לֶף אֶחָ֗ד מִפְּנֵי֙ גַּעֲרַ֣ת אֶחָ֔ד מִפְּנֵ֛י גַּעֲרַ֥ת חֲמִשָּׁ֖ה תָּנֻ֑סוּ עַ֣ד אִם־נוֹתַרְתֶּ֗ם כַּתֹּ֨רֶן֙ עַל־רֹ֣אשׁ הָהָ֔ר וְכַנֵּ֖ס עַל־הַגִּבְעָֽה ׃ Lematy: אֶ֣לֶף (505; HAcbsa); אֶחָ֗ד (259; HAcmsa); מִפְּנֵי֙ (m/6440; HR/Ncbpc); גַּעֲרַ֣ת (1606; HNcfsc); אֶחָ֔ד (259; HAcmsa); מִפְּנֵ֛י (m/6440; HR/Ncbpc); גַּעֲרַ֥ת (1606; HNcfsc); חֲמִשָּׁ֖ה (2568; HAcmsa); תָּנֻ֑סוּ (5127; HVqi2mp); עַ֣ד (5704; HR); אִם (518 a; HC); נוֹתַרְתֶּ֗ם (3498; HVNp2mp); כַּתֹּ֨רֶן֙ (k/8650; HRd/Ncmsa); עַל (5921 a; HR); רֹ֣אשׁ (7218 a; HNcmsc); הָהָ֔ר (d/2022; HTd/Ncmsa); וְכַנֵּ֖ס (c/k/5251; HC/Rd/Ncmsa); עַל (5921 a; HR); הַגִּבְעָֽה (d/1389; HTd/Ncfsa)."
     },
     {
       "id": "orig.ISA.30.18",
       "verseNumber": 18,
-      "text": "וְלָכֵ֞ן יְחַכֶּ֤ה יְהוָה֙ לַֽחֲנַנְכֶ֔ם וְלָכֵ֥ן יָר֖וּם לְרַֽחֶמְכֶ֑ם כִּֽי אֱלֹהֵ֤י מִשְׁפָּט֙ יְהוָ֔ה אַשְׁרֵ֖י כָּל ח֥וֹכֵי לֽוֹ Lematy: וְלָכֵ֞ן (3651 c) ; יְחַכֶּ֤ה (2442) ; יְהוָה֙ (3068) ; לַֽחֲנַנְכֶ֔ם (2603 a) ; וְלָכֵ֥ן (3651 c) ; יָר֖וּם (7311 a) ; לְרַֽחֶמְכֶ֑ם (7355) ; כִּֽי (3588 a) ; אֱלֹהֵ֤י (430) ; מִשְׁפָּט֙ (4941) ; יְהוָ֔ה (3068) ; אַשְׁרֵ֖י (835) ; כָּל (3605) ; ח֥וֹכֵי (2442) ; לֽוֹ (l)."
+      "text": "וְלָכֵ֞ן יְחַכֶּ֤ה יְהוָה֙ לַֽחֲנַנְכֶ֔ם וְלָכֵ֥ן יָר֖וּם לְרַֽחֶמְכֶ֑ם כִּֽי־אֱלֹהֵ֤י מִשְׁפָּט֙ יְהוָ֔ה אַשְׁרֵ֖י כָּל־ח֥וֹכֵי לֽוֹ ׃ ס Lematy: וְלָכֵ֞ן (c/l/3651 c; HC/R/D); יְחַכֶּ֤ה (2442; HVpi3ms); יְהוָה֙ (3068; HNp); לַֽחֲנַנְכֶ֔ם (l/2603 a; HR/Vqc/Sp2mp); וְלָכֵ֥ן (c/l/3651 c; HC/R/D); יָר֖וּם (7311 a; HVqi3ms); לְרַֽחֶמְכֶ֑ם (l/7355; HR/Vpc/Sp2mp); כִּֽי (3588 a; HC); אֱלֹהֵ֤י (430; HNcmpc); מִשְׁפָּט֙ (4941; HNcmsa); יְהוָ֔ה (3068; HNp); אַשְׁרֵ֖י (835; HNcmpa); כָּל (3605; HNcmsc); ח֥וֹכֵי (2442; HVqrmpc); לֽוֹ (l; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.30.19",
       "verseNumber": 19,
-      "text": "כִּי עַ֛ם בְּצִיּ֥וֹן יֵשֵׁ֖ב בִּירֽוּשָׁלִָ֑ם בָּכ֣וֹ לֹֽא תִבְכֶּ֗ה חָנ֤וֹן יָחְנְךָ֙ לְק֣וֹל זַעֲקֶ֔ךָ כְּשָׁמְעָת֖וֹ עָנָֽךְ Lematy: כִּי (3588 a) ; עַ֛ם (5971 a) ; בְּצִיּ֥וֹן (6726) ; יֵשֵׁ֖ב (3427) ; בִּירֽוּשָׁלִָ֑ם (3389) ; בָּכ֣וֹ (1058) ; לֹֽא (3808) ; תִבְכֶּ֗ה (1058) ; חָנ֤וֹן (2603 a) ; יָחְנְךָ֙ (2603 a) ; לְק֣וֹל (6963 a) ; זַעֲקֶ֔ךָ (2201) ; כְּשָׁמְעָת֖וֹ (8085) ; עָנָֽךְ (6030 b)."
+      "text": "כִּי־עַ֛ם בְּצִיּ֥וֹן יֵשֵׁ֖ב בִּירֽוּשָׁלִָ֑ם בָּכ֣וֹ לֹֽא־תִבְכֶּ֗ה חָנ֤וֹן יָחְנְךָ֙ לְק֣וֹל זַעֲקֶ֔ךָ כְּשָׁמְעָת֖וֹ עָנָֽךְ ׃ Lematy: כִּי (3588 a; HC); עַ֛ם (5971 a; HNcmsa); בְּצִיּ֥וֹן (b/6726; HR/Np); יֵשֵׁ֖ב (3427; HVqi3ms); בִּירֽוּשָׁלִָ֑ם (b/3389; HR/Np); בָּכ֣וֹ (1058; HVqa); לֹֽא (3808; HTn); תִבְכֶּ֗ה (1058; HVqi2ms); חָנ֤וֹן (2603 a; HVqa); יָחְנְךָ֙ (2603 a; HVqi3ms/Sp2ms); לְק֣וֹל (l/6963 a; HR/Ncmsc); זַעֲקֶ֔ךָ (2201; HVqc/Sp2ms); כְּשָׁמְעָת֖וֹ (k/8085; HR/Vqc/Sp3ms); עָנָֽךְ (6030 b; HVqp3ms/Sp2fs)."
     },
     {
       "id": "orig.ISA.30.20",
       "verseNumber": 20,
-      "text": "וְנָתַ֨ן לָכֶ֧ם אֲדֹנָ֛י לֶ֥חֶם צָ֖ר וּמַ֣יִם לָ֑חַץ וְלֹֽא יִכָּנֵ֥ף עוֹד֙ מוֹרֶ֔יךָ וְהָי֥וּ עֵינֶ֖יךָ רֹא֥וֹת אֶת מוֹרֶֽיךָ Lematy: וְנָתַ֨ן (5414) ; לָכֶ֧ם (l) ; אֲדֹנָ֛י (136) ; לֶ֥חֶם (3899) ; צָ֖ר (6862 b) ; וּמַ֣יִם (4325) ; לָ֑חַץ (3906) ; וְלֹֽא (3808) ; יִכָּנֵ֥ף (3670) ; עוֹד֙ (5750) ; מוֹרֶ֔יךָ (3384 b) ; וְהָי֥וּ (1961) ; עֵינֶ֖יךָ (5869 a) ; רֹא֥וֹת (7200) ; אֶת (853) ; מוֹרֶֽיךָ (3384 b)."
+      "text": "וְנָתַ֨ן לָכֶ֧ם אֲדֹנָ֛י לֶ֥חֶם צָ֖ר וּמַ֣יִם לָ֑חַץ וְלֹֽא־יִכָּנֵ֥ף עוֹד֙ מוֹרֶ֔יךָ וְהָי֥וּ עֵינֶ֖יךָ רֹא֥וֹת אֶת־מוֹרֶֽיךָ ׃ Lematy: וְנָתַ֨ן (c/5414; HC/Vqq3ms); לָכֶ֧ם (l; HR/Sp2mp); אֲדֹנָ֛י (136; HNcmpc/Sp1cs); לֶ֥חֶם (3899; HNcbsa); צָ֖ר (6862 b; HAamsa); וּמַ֣יִם (c/4325; HC/Ncmpa); לָ֑חַץ (3906; HNcmsa); וְלֹֽא (c/3808; HC/Tn); יִכָּנֵ֥ף (3670; HVNi3ms); עוֹד֙ (5750; HD); מוֹרֶ֔יךָ (3384 b; HNcmpc/Sp2ms); וְהָי֥וּ (c/1961; HC/Vqq3cp); עֵינֶ֖יךָ (5869 a; HNcbdc/Sp2ms); רֹא֥וֹת (7200; HVqrfpa); אֶת (853; HTo); מוֹרֶֽיךָ (3384 b; HNcmpc/Sp2ms)."
     },
     {
       "id": "orig.ISA.30.21",
       "verseNumber": 21,
-      "text": "וְאָזְנֶ֨יךָ֙ תִּשְׁמַ֣עְנָה דָבָ֔ר מֵֽאַחֲרֶ֖יךָ לֵאמֹ֑ר זֶ֤ה הַדֶּ֨רֶךְ֙ לְכ֣וּ ב֔וֹ כִּ֥י תַאֲמִ֖ינוּ וְכִ֥י תַשְׂמְאִֽילוּ Lematy: וְאָזְנֶ֨יךָ֙ (241) ; תִּשְׁמַ֣עְנָה (8085) ; דָבָ֔ר (1697) ; מֵֽאַחֲרֶ֖יךָ (310 a) ; לֵאמֹ֑ר (559) ; זֶ֤ה (2088) ; הַדֶּ֨רֶךְ֙ (1870) ; לְכ֣וּ (3212) ; ב֔וֹ (b) ; כִּ֥י (3588 a) ; תַאֲמִ֖ינוּ (541) ; וְכִ֥י (3588 a) ; תַשְׂמְאִֽילוּ (8041)."
+      "text": "וְאָזְנֶ֨יךָ֙ תִּשְׁמַ֣עְנָה דָבָ֔ר מֵֽאַחֲרֶ֖יךָ לֵאמֹ֑ר זֶ֤ה הַדֶּ֨רֶךְ֙ לְכ֣וּ ב֔וֹ כִּ֥י תַאֲמִ֖ינוּ וְכִ֥י תַשְׂמְאִֽילוּ ׃ Lematy: וְאָזְנֶ֨יךָ֙ (c/241; HC/Ncfdc/Sp2ms); תִּשְׁמַ֣עְנָה (8085; HVqi3fp); דָבָ֔ר (1697; HNcmsa); מֵֽאַחֲרֶ֖יךָ (m/310 a; HR/R/Sp2ms); לֵאמֹ֑ר (l/559; HR/Vqc); זֶ֤ה (2088; HPdxms); הַדֶּ֨רֶךְ֙ (d/1870; HTd/Ncbsa); לְכ֣וּ (3212; HVqv2mp); ב֔וֹ (b; HR/Sp3ms); כִּ֥י (3588 a; HC); תַאֲמִ֖ינוּ (541; HVhi2mp); וְכִ֥י (c/3588 a; HC/C); תַשְׂמְאִֽילוּ (8041; HVhi2mp)."
     },
     {
       "id": "orig.ISA.30.22",
       "verseNumber": 22,
-      "text": "וְטִמֵּאתֶ֗ם אֶת צִפּוּי֙ פְּסִילֵ֣י כַסְפֶּ֔ךָ וְאֶת אֲפֻדַּ֖ת מַסֵּכַ֣ת זְהָבֶ֑ךָ תִּזְרֵם֙ כְּמ֣וֹ דָוָ֔ה צֵ֖א תֹּ֥אמַר לֽוֹ Lematy: וְטִמֵּאתֶ֗ם (2930 a) ; אֶת (853) ; צִפּוּי֙ (6826) ; פְּסִילֵ֣י (6456) ; כַסְפֶּ֔ךָ (3701) ; וְאֶת (853) ; אֲפֻדַּ֖ת (642) ; מַסֵּכַ֣ת (4541 a) ; זְהָבֶ֑ךָ (2091) ; תִּזְרֵם֙ (2219) ; כְּמ֣וֹ (3644) ; דָוָ֔ה (1739) ; צֵ֖א (3318) ; תֹּ֥אמַר (559) ; לֽוֹ (l)."
+      "text": "וְטִמֵּאתֶ֗ם אֶת־צִפּוּי֙ פְּסִילֵ֣י כַסְפֶּ֔ךָ וְאֶת־אֲפֻדַּ֖ת מַסֵּכַ֣ת זְהָבֶ֑ךָ תִּזְרֵם֙ כְּמ֣וֹ דָוָ֔ה צֵ֖א תֹּ֥אמַר לֽוֹ ׃ Lematy: וְטִמֵּאתֶ֗ם (c/2930 a; HC/Vpq2mp); אֶת (853; HTo); צִפּוּי֙ (6826; HNcmsc); פְּסִילֵ֣י (6456; HNcmpc); כַסְפֶּ֔ךָ (3701; HNcmsc/Sp2ms); וְאֶת (c/853; HC/To); אֲפֻדַּ֖ת (642; HNcfsc); מַסֵּכַ֣ת (4541 a; HNcfsc); זְהָבֶ֑ךָ (2091; HNcmsc/Sp2ms); תִּזְרֵם֙ (2219; HVqi2ms/Sp3mp); כְּמ֣וֹ (3644; HR); דָוָ֔ה (1739; HAafsa); צֵ֖א (3318; HVqv2ms); תֹּ֥אמַר (559; HVqi2ms); לֽוֹ (l; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.30.23",
       "verseNumber": 23,
-      "text": "וְנָתַן֩ מְטַ֨ר זַרְעֲךָ֜ אֲשֶׁר תִּזְרַ֣ע אֶת הָאֲדָמָ֗ה וְלֶ֨חֶם֙ תְּבוּאַ֣ת הָֽאֲדָמָ֔ה וְהָיָ֥ה דָשֵׁ֖ן וְשָׁמֵ֑ן יִרְעֶ֥ה מִקְנֶ֛יךָ בַּיּ֥וֹם הַה֖וּא כַּ֥ר נִרְחָֽב Lematy: וְנָתַן֩ (5414) ; מְטַ֨ר (4306) ; זַרְעֲךָ֜ (2233) ; אֲשֶׁר (834 a) ; תִּזְרַ֣ע (2232) ; אֶת (853) ; הָאֲדָמָ֗ה (127) ; וְלֶ֨חֶם֙ (3899) ; תְּבוּאַ֣ת (8393) ; הָֽאֲדָמָ֔ה (127) ; וְהָיָ֥ה (1961) ; דָשֵׁ֖ן (1879) ; וְשָׁמֵ֑ן (8082) ; יִרְעֶ֥ה (7462 b) ; מִקְנֶ֛יךָ (4735) ; בַּיּ֥וֹם (3117) ; הַה֖וּא (1931) ; כַּ֥ר (3733 b) ; נִרְחָֽב (7337)."
+      "text": "וְנָתַן֩ מְטַ֨ר זַרְעֲךָ֜ אֲשֶׁר־תִּזְרַ֣ע אֶת־הָאֲדָמָ֗ה וְלֶ֨חֶם֙ תְּבוּאַ֣ת הָֽאֲדָמָ֔ה וְהָיָ֥ה דָשֵׁ֖ן וְשָׁמֵ֑ן יִרְעֶ֥ה מִקְנֶ֛יךָ בַּיּ֥וֹם הַה֖וּא כַּ֥ר נִרְחָֽב ׃ Lematy: וְנָתַן֩ (c/5414; HC/Vqq3ms); מְטַ֨ר (4306; HNcmsc); זַרְעֲךָ֜ (2233; HNcmsc/Sp2ms); אֲשֶׁר (834 a; HTr); תִּזְרַ֣ע (2232; HVqi2ms); אֶת (853; HTo); הָאֲדָמָ֗ה (d/127; HTd/Ncfsa); וְלֶ֨חֶם֙ (c/3899; HC/Ncbsa); תְּבוּאַ֣ת (8393; HNcfsc); הָֽאֲדָמָ֔ה (d/127; HTd/Ncfsa); וְהָיָ֥ה (c/1961; HC/Vqq3ms); דָשֵׁ֖ן (1879; HAamsa); וְשָׁמֵ֑ן (c/8082; HC/Aamsa); יִרְעֶ֥ה (7462 b; HVqi3ms); מִקְנֶ֛יךָ (4735; HNcmsc/Sp2ms); בַּיּ֥וֹם (b/3117; HRd/Ncmsa); הַה֖וּא (d/1931; HTd/Pp3ms); כַּ֥ר (3733 b; HNcmsa); נִרְחָֽב (7337; HVNrmsa)."
     },
     {
       "id": "orig.ISA.30.24",
       "verseNumber": 24,
-      "text": "וְהָאֲלָפִ֣ים וְהָעֲיָרִ֗ים עֹֽבְדֵי֙ הָֽאֲדָמָ֔ה בְּלִ֥יל חָמִ֖יץ יֹאכֵ֑לוּ אֲשֶׁר זֹרֶ֥ה בָרַ֖חַת וּבַמִּזְרֶֽה Lematy: וְהָאֲלָפִ֣ים (504) ; וְהָעֲיָרִ֗ים (5895) ; עֹֽבְדֵי֙ (5647) ; הָֽאֲדָמָ֔ה (127) ; בְּלִ֥יל (1098) ; חָמִ֖יץ (2548) ; יֹאכֵ֑לוּ (398) ; אֲשֶׁר (834 a) ; זֹרֶ֥ה (2219) ; בָרַ֖חַת (7371) ; וּבַמִּזְרֶֽה (4214)."
+      "text": "וְהָאֲלָפִ֣ים וְהָעֲיָרִ֗ים עֹֽבְדֵי֙ הָֽאֲדָמָ֔ה בְּלִ֥יל חָמִ֖יץ יֹאכֵ֑לוּ אֲשֶׁר־זֹרֶ֥ה בָרַ֖חַת וּבַמִּזְרֶֽה ׃ Lematy: וְהָאֲלָפִ֣ים (c/d/504; HC/Td/Ncmpa); וְהָעֲיָרִ֗ים (c/d/5895; HC/Td/Ncmpa); עֹֽבְדֵי֙ (5647; HVqrmpc); הָֽאֲדָמָ֔ה (d/127; HTd/Ncfsa); בְּלִ֥יל (1098; HNcmsc); חָמִ֖יץ (2548; HAamsa); יֹאכֵ֑לוּ (398; HVqi3mp); אֲשֶׁר (834 a; HTr); זֹרֶ֥ה (2219; HVqrmsa); בָרַ֖חַת (b/7371; HRd/Ncfsa); וּבַמִּזְרֶֽה (c/b/4214; HC/Rd/Ncmsa)."
     },
     {
       "id": "orig.ISA.30.25",
       "verseNumber": 25,
-      "text": "וְהָיָ֣ה עַל כָּל הַ֣ר גָּבֹ֗הַ וְעַל֙ כָּל גִּבְעָ֣ה נִשָּׂאָ֔ה פְּלָגִ֖ים יִבְלֵי מָ֑יִם בְּיוֹם֙ הֶ֣רֶג רָ֔ב בִּנְפֹ֖ל מִגְדָּלִֽים Lematy: וְהָיָ֣ה (1961) ; עַל (5921 a) ; כָּל (3605) ; הַ֣ר (2022) ; גָּבֹ֗הַ (1364) ; וְעַל֙ (5921 a) ; כָּל (3605) ; גִּבְעָ֣ה (1389) ; נִשָּׂאָ֔ה (5375) ; פְּלָגִ֖ים (6388) ; יִבְלֵי (2988) ; מָ֑יִם (4325) ; בְּיוֹם֙ (3117) ; הֶ֣רֶג (2027) ; רָ֔ב (7227 a) ; בִּנְפֹ֖ל (5307) ; מִגְדָּלִֽים (4026)."
+      "text": "וְהָיָ֣ה ׀ עַל־כָּל־הַ֣ר גָּבֹ֗הַ וְעַל֙ כָּל־גִּבְעָ֣ה נִשָּׂאָ֔ה פְּלָגִ֖ים יִבְלֵי־מָ֑יִם בְּיוֹם֙ הֶ֣רֶג רָ֔ב בִּנְפֹ֖ל מִגְדָּלִֽים ׃ Lematy: וְהָיָ֣ה (c/1961; HC/Vqq3ms); עַל (5921 a; HR); כָּל (3605; HNcmsc); הַ֣ר (2022; HNcmsa); גָּבֹ֗הַ (1364; HAamsa); וְעַל֙ (c/5921 a; HC/R); כָּל (3605; HNcmsc); גִּבְעָ֣ה (1389; HNcfsa); נִשָּׂאָ֔ה (5375; HVNrfsa); פְּלָגִ֖ים (6388; HNcmpa); יִבְלֵי (2988; HNcmpc); מָ֑יִם (4325; HNcmpa); בְּיוֹם֙ (b/3117; HR/Ncmsc); הֶ֣רֶג (2027; HNcmsa); רָ֔ב (7227 a; HAamsa); בִּנְפֹ֖ל (b/5307; HR/Vqc); מִגְדָּלִֽים (4026; HNcbpa)."
     },
     {
       "id": "orig.ISA.30.26",
       "verseNumber": 26,
-      "text": "וְהָיָ֤ה אֽוֹר הַלְּבָנָה֙ כְּא֣וֹר הַֽחַמָּ֔ה וְא֤וֹר הַֽחַמָּה֙ יִהְיֶ֣ה שִׁבְעָתַ֔יִם כְּא֖וֹר שִׁבְעַ֣ת הַיָּמִ֑ים בְּי֗וֹם חֲבֹ֤שׁ יְהוָה֙ אֶת שֶׁ֣בֶר עַמּ֔וֹ וּמַ֥חַץ מַכָּת֖וֹ יִרְפָּֽא Lematy: וְהָיָ֤ה (1961) ; אֽוֹר (216) ; הַלְּבָנָה֙ (3842) ; כְּא֣וֹר (216) ; הַֽחַמָּ֔ה (2535) ; וְא֤וֹר (216) ; הַֽחַמָּה֙ (2535) ; יִהְיֶ֣ה (1961) ; שִׁבְעָתַ֔יִם (7659) ; כְּא֖וֹר (216) ; שִׁבְעַ֣ת (7651) ; הַיָּמִ֑ים (3117) ; בְּי֗וֹם (3117) ; חֲבֹ֤שׁ (2280) ; יְהוָה֙ (3068) ; אֶת (853) ; שֶׁ֣בֶר (7667) ; עַמּ֔וֹ (5971 a) ; וּמַ֥חַץ (4273) ; מַכָּת֖וֹ (4347) ; יִרְפָּֽא (7495)."
+      "text": "וְהָיָ֤ה אֽוֹר־הַלְּבָנָה֙ כְּא֣וֹר הַֽחַמָּ֔ה וְא֤וֹר הַֽחַמָּה֙ יִהְיֶ֣ה שִׁבְעָתַ֔יִם כְּא֖וֹר שִׁבְעַ֣ת הַיָּמִ֑ים בְּי֗וֹם חֲבֹ֤שׁ יְהוָה֙ אֶת־שֶׁ֣בֶר עַמּ֔וֹ וּמַ֥חַץ מַכָּת֖וֹ יִרְפָּֽא ׃ ס Lematy: וְהָיָ֤ה (c/1961; HC/Vqq3ms); אֽוֹר (216; HNcbsc); הַלְּבָנָה֙ (d/3842; HTd/Ncfsa); כְּא֣וֹר (k/216; HR/Ncbsc); הַֽחַמָּ֔ה (d/2535; HTd/Ncfsa); וְא֤וֹר (c/216; HC/Ncbsc); הַֽחַמָּה֙ (d/2535; HTd/Ncfsa); יִהְיֶ֣ה (1961; HVqi3ms); שִׁבְעָתַ֔יִם (7659; HAcfda); כְּא֖וֹר (k/216; HR/Ncbsc); שִׁבְעַ֣ת (7651; HAcmsc); הַיָּמִ֑ים (d/3117; HTd/Ncmpa); בְּי֗וֹם (b/3117; HR/Ncmsa); חֲבֹ֤שׁ (2280; HVqc); יְהוָה֙ (3068; HNp); אֶת (853; HTo); שֶׁ֣בֶר (7667; HNcmsc); עַמּ֔וֹ (5971 a; HNcmsc/Sp3ms); וּמַ֥חַץ (c/4273; HC/Ncmsc); מַכָּת֖וֹ (4347; HNcfsc/Sp3ms); יִרְפָּֽא (7495; HVqi3ms)."
     },
     {
       "id": "orig.ISA.30.27",
       "verseNumber": 27,
-      "text": "הִנֵּ֤ה שֵׁם יְהוָה֙ בָּ֣א מִמֶּרְחָ֔ק בֹּעֵ֣ר אַפּ֔וֹ וְכֹ֖בֶד מַשָּׂאָ֑ה שְׂפָתָיו֙ מָ֣לְאוּ זַ֔עַם וּלְשׁוֹנ֖וֹ כְּאֵ֥שׁ אֹכָֽלֶת Lematy: הִנֵּ֤ה (2009) ; שֵׁם (8034) ; יְהוָה֙ (3068) ; בָּ֣א (935) ; מִמֶּרְחָ֔ק (4801) ; בֹּעֵ֣ר (1197 a) ; אַפּ֔וֹ (639) ; וְכֹ֖בֶד (3514) ; מַשָּׂאָ֑ה (4858) ; שְׂפָתָיו֙ (8193) ; מָ֣לְאוּ (4390) ; זַ֔עַם (2195) ; וּלְשׁוֹנ֖וֹ (3956) ; כְּאֵ֥שׁ (784) ; אֹכָֽלֶת (398)."
+      "text": "הִנֵּ֤ה שֵׁם־יְהוָה֙ בָּ֣א מִמֶּרְחָ֔ק בֹּעֵ֣ר אַפּ֔וֹ וְכֹ֖בֶד מַשָּׂאָ֑ה שְׂפָתָיו֙ מָ֣לְאוּ זַ֔עַם וּלְשׁוֹנ֖וֹ כְּאֵ֥שׁ אֹכָֽלֶת ׃ Lematy: הִנֵּ֤ה (2009; HTm); שֵׁם (8034; HNcmsc); יְהוָה֙ (3068; HNp); בָּ֣א (935; HVqp3ms); מִמֶּרְחָ֔ק (m/4801; HR/Ncmsa); בֹּעֵ֣ר (1197 a; HVqrmsa); אַפּ֔וֹ (639; HNcmsc/Sp3ms); וְכֹ֖בֶד (c/3514; HC/Ncmsa); מַשָּׂאָ֑ה (4858; HNcfsa); שְׂפָתָיו֙ (8193; HNcfdc/Sp3ms); מָ֣לְאוּ (4390; HVqp3cp); זַ֔עַם (2195; HNcmsa); וּלְשׁוֹנ֖וֹ (c/3956; HC/Ncbsc/Sp3ms); כְּאֵ֥שׁ (k/784; HR/Ncbsa); אֹכָֽלֶת (398; HVqrfsa)."
     },
     {
       "id": "orig.ISA.30.28",
       "verseNumber": 28,
-      "text": "וְרוּח֞וֹ כְּנַ֤חַל שׁוֹטֵף֙ עַד צַוָּ֣אר יֶֽחֱצֶ֔ה לַהֲנָפָ֥ה גוֹיִ֖ם בְּנָ֣פַת שָׁ֑וְא וְרֶ֣סֶן מַתְעֶ֔ה עַ֖ל לְחָיֵ֥י עַמִּֽים Lematy: וְרוּח֞וֹ (7307) ; כְּנַ֤חַל (5158 a) ; שׁוֹטֵף֙ (7857) ; עַד (5704) ; צַוָּ֣אר (6677 a) ; יֶֽחֱצֶ֔ה (2673) ; לַהֲנָפָ֥ה (5130 b) ; גוֹיִ֖ם (1471 a) ; בְּנָ֣פַת (5299 a) ; שָׁ֑וְא (7723) ; וְרֶ֣סֶן (7448) ; מַתְעֶ֔ה (8582) ; עַ֖ל (5921 a) ; לְחָיֵ֥י (3895) ; עַמִּֽים (5971 a)."
+      "text": "וְרוּח֞וֹ כְּנַ֤חַל שׁוֹטֵף֙ עַד־צַוָּ֣אר יֶֽחֱצֶ֔ה לַהֲנָפָ֥ה גוֹיִ֖ם בְּנָ֣פַת שָׁ֑וְא וְרֶ֣סֶן מַתְעֶ֔ה עַ֖ל לְחָיֵ֥י עַמִּֽים ׃ Lematy: וְרוּח֞וֹ (c/7307; HC/Ncbsc/Sp3ms); כְּנַ֤חַל (k/5158 a; HR/Ncmsa); שׁוֹטֵף֙ (7857; HVqrmsa); עַד (5704; HR); צַוָּ֣אר (6677 a; HNcmsa); יֶֽחֱצֶ֔ה (2673; HVqi3ms); לַהֲנָפָ֥ה (l/5130 b; HR/Ncfsa); גוֹיִ֖ם (1471 a; HNcmpa); בְּנָ֣פַת (b/5299 a; HR/Ncfsc); שָׁ֑וְא (7723; HNcmsa); וְרֶ֣סֶן (c/7448; HC/Ncmsa); מַתְעֶ֔ה (8582; HVhrmsa); עַ֖ל (5921 a; HR); לְחָיֵ֥י (3895; HNcbpc); עַמִּֽים (5971 a; HNcmpa)."
     },
     {
       "id": "orig.ISA.30.29",
       "verseNumber": 29,
-      "text": "הַשִּׁיר֙ יִֽהְיֶ֣ה לָכֶ֔ם כְּלֵ֖יל הִתְקַדֶּשׁ חָ֑ג וְשִׂמְחַ֣ת לֵבָ֗ב כַּֽהוֹלֵךְ֙ בֶּֽחָלִ֔יל לָב֥וֹא בְהַר יְהוָ֖ה אֶל צ֥וּר יִשְׂרָאֵֽל Lematy: הַשִּׁיר֙ (7892 a) ; יִֽהְיֶ֣ה (1961) ; לָכֶ֔ם (l) ; כְּלֵ֖יל (3915) ; הִתְקַדֶּשׁ (6942) ; חָ֑ג (2282) ; וְשִׂמְחַ֣ת (8057) ; לֵבָ֗ב (3824) ; כַּֽהוֹלֵךְ֙ (1980) ; בֶּֽחָלִ֔יל (2485) ; לָב֥וֹא (935) ; בְהַר (2022) ; יְהוָ֖ה (3068) ; אֶל (413) ; צ֥וּר (6697) ; יִשְׂרָאֵֽל (3478)."
+      "text": "הַשִּׁיר֙ יִֽהְיֶ֣ה לָכֶ֔ם כְּלֵ֖יל הִתְקַדֶּשׁ־חָ֑ג וְשִׂמְחַ֣ת לֵבָ֗ב כַּֽהוֹלֵךְ֙ בֶּֽחָלִ֔יל לָב֥וֹא בְהַר־יְהוָ֖ה אֶל־צ֥וּר יִשְׂרָאֵֽל ׃ Lematy: הַשִּׁיר֙ (d/7892 a; HTd/Ncbsa); יִֽהְיֶ֣ה (1961; HVqi3ms); לָכֶ֔ם (l; HR/Sp2mp); כְּלֵ֖יל (k/3915; HR/Ncmsc); הִתְקַדֶּשׁ (6942; HVtc); חָ֑ג (2282; HNcmsa); וְשִׂמְחַ֣ת (c/8057; HC/Ncfsc); לֵבָ֗ב (3824; HNcmsa); כַּֽהוֹלֵךְ֙ (k/1980; HRd/Vqrmsa); בֶּֽחָלִ֔יל (b/2485; HRd/Ncmsa); לָב֥וֹא (l/935; HR/Vqc); בְהַר (b/2022; HR/Ncmsc); יְהוָ֖ה (3068; HNp); אֶל (413; HR); צ֥וּר (6697; HNcmsc); יִשְׂרָאֵֽל (3478; HNp)."
     },
     {
       "id": "orig.ISA.30.30",
       "verseNumber": 30,
-      "text": "וְהִשְׁמִ֨יעַ יְהוָ֜ה אֶת ה֣וֹד קוֹל֗וֹ וְנַ֤חַת זְרוֹעוֹ֙ יַרְאֶ֔ה בְּזַ֣עַף אַ֔ף וְלַ֖הַב אֵ֣שׁ אוֹכֵלָ֑ה נֶ֥פֶץ וָזֶ֖רֶם וְאֶ֥בֶן בָּרָֽד Lematy: וְהִשְׁמִ֨יעַ (8085) ; יְהוָ֜ה (3068) ; אֶת (853) ; ה֣וֹד (1935) ; קוֹל֗וֹ (6963 a) ; וְנַ֤חַת (5183 b) ; זְרוֹעוֹ֙ (2220) ; יַרְאֶ֔ה (7200) ; בְּזַ֣עַף (2197) ; אַ֔ף (639) ; וְלַ֖הַב (3851) ; אֵ֣שׁ (784) ; אוֹכֵלָ֑ה (398) ; נֶ֥פֶץ (5311) ; וָזֶ֖רֶם (2230) ; וְאֶ֥בֶן (68) ; בָּרָֽד (1259)."
+      "text": "וְהִשְׁמִ֨יעַ יְהוָ֜ה אֶת־ה֣וֹד קוֹל֗וֹ וְנַ֤חַת זְרוֹעוֹ֙ יַרְאֶ֔ה בְּזַ֣עַף אַ֔ף וְלַ֖הַב אֵ֣שׁ אוֹכֵלָ֑ה נֶ֥פֶץ וָזֶ֖רֶם וְאֶ֥בֶן בָּרָֽד ׃ Lematy: וְהִשְׁמִ֨יעַ (c/8085; HC/Vhq3ms); יְהוָ֜ה (3068; HNp); אֶת (853; HTo); ה֣וֹד (1935; HNcmsc); קוֹל֗וֹ (6963 a; HNcmsc/Sp3ms); וְנַ֤חַת (c/5183 b; HC/Ncmsc); זְרוֹעוֹ֙ (2220; HNcbsc/Sp3ms); יַרְאֶ֔ה (7200; HVhi3ms); בְּזַ֣עַף (b/2197; HR/Ncmsc); אַ֔ף (639; HTa); וְלַ֖הַב (c/3851; HC/Ncmsc); אֵ֣שׁ (784; HNcbsa); אוֹכֵלָ֑ה (398; HVqrfsa); נֶ֥פֶץ (5311; HNcmsa); וָזֶ֖רֶם (c/2230; HC/Ncmsa); וְאֶ֥בֶן (c/68; HC/Ncfsc); בָּרָֽד (1259; HNcmsa)."
     },
     {
       "id": "orig.ISA.30.31",
       "verseNumber": 31,
-      "text": "כִּֽי מִקּ֥וֹל יְהוָ֖ה יֵחַ֣ת אַשּׁ֑וּר בַּשֵּׁ֖בֶט יַכֶּֽה Lematy: כִּֽי (3588 a) ; מִקּ֥וֹל (6963 a) ; יְהוָ֖ה (3068) ; יֵחַ֣ת (2865) ; אַשּׁ֑וּר (804) ; בַּשֵּׁ֖בֶט (7626) ; יַכֶּֽה (5221)."
+      "text": "כִּֽי־מִקּ֥וֹל יְהוָ֖ה יֵחַ֣ת אַשּׁ֑וּר בַּשֵּׁ֖בֶט יַכֶּֽה ׃ Lematy: כִּֽי (3588 a; HC); מִקּ֥וֹל (m/6963 a; HR/Ncmsc); יְהוָ֖ה (3068; HNp); יֵחַ֣ת (2865; HVNi3ms); אַשּׁ֑וּר (804; HNp); בַּשֵּׁ֖בֶט (b/7626; HRd/Ncmsa); יַכֶּֽה (5221; HVhi3ms)."
     },
     {
       "id": "orig.ISA.30.32",
       "verseNumber": 32,
-      "text": "וְהָיָ֗ה כֹּ֤ל מַֽעֲבַר֙ מַטֵּ֣ה מֽוּסָדָ֔ה אֲשֶׁ֨ר יָנִ֤יחַ יְהוָה֙ עָלָ֔יו בְּתֻפִּ֖ים וּבְכִנֹּר֑וֹת וּבְמִלְחֲמ֥וֹת תְּנוּפָ֖ה נִלְחַם בה בָּֽם Lematy: וְהָיָ֗ה (1961) ; כֹּ֤ל (3605) ; מַֽעֲבַר֙ (4569 a) ; מַטֵּ֣ה (4294) ; מֽוּסָדָ֔ה (4145) ; אֲשֶׁ֨ר (834 a) ; יָנִ֤יחַ (5117) ; יְהוָה֙ (3068) ; עָלָ֔יו (5921 a) ; בְּתֻפִּ֖ים (8596) ; וּבְכִנֹּר֑וֹת (3658) ; וּבְמִלְחֲמ֥וֹת (4421) ; תְּנוּפָ֖ה (8573) ; נִלְחַם (3898 a) ; בה (b) ; בָּֽם (b)."
+      "text": "וְהָיָ֗ה כֹּ֤ל מַֽעֲבַר֙ מַטֵּ֣ה מֽוּסָדָ֔ה אֲשֶׁ֨ר יָנִ֤יחַ יְהוָה֙ עָלָ֔יו בְּתֻפִּ֖ים וּבְכִנֹּר֑וֹת וּבְמִלְחֲמ֥וֹת תְּנוּפָ֖ה נִלְחַם־[ketiw: בה] בָּֽם ׃ Lematy: וְהָיָ֗ה (c/1961; HC/Vqq3ms); כֹּ֤ל (3605; HNcmsc); מַֽעֲבַר֙ (4569 a; HNcmsc); מַטֵּ֣ה (4294; HNcmsc); מֽוּסָדָ֔ה (4145; HNcfsa); אֲשֶׁ֨ר (834 a; HTr); יָנִ֤יחַ (5117; HVhi3ms); יְהוָה֙ (3068; HNp); עָלָ֔יו (5921 a; HR/Sp3ms); בְּתֻפִּ֖ים (b/8596; HR/Ncmpa); וּבְכִנֹּר֑וֹת (c/b/3658; HC/R/Ncmpa); וּבְמִלְחֲמ֥וֹת (c/b/4421; HC/R/Ncfpc); תְּנוּפָ֖ה (8573; HNcfsa); נִלְחַם (3898 a; HVNp3ms); בָּֽם (b; HR/Sp3mp; ketiw בה b; HR/Sp3fs)."
     },
     {
       "id": "orig.ISA.30.33",
       "verseNumber": 33,
-      "text": "כִּֽי עָר֤וּךְ מֵֽאֶתְמוּל֙ תָּפְתֶּ֔ה גַּם הוא הִ֛יא לַמֶּ֥לֶךְ הוּכָ֖ן הֶעְמִ֣יק הִרְחִ֑ב מְדֻרָתָ֗הּ אֵ֤שׁ וְעֵצִים֙ הַרְבֵּ֔ה נִשְׁמַ֤ת יְהוָה֙ כְּנַ֣חַל גָּפְרִ֔ית בֹּעֲרָ֖ה בָּֽהּ Lematy: כִּֽי (3588 a) ; עָר֤וּךְ (6186 a) ; מֵֽאֶתְמוּל֙ (865) ; תָּפְתֶּ֔ה (8613) ; גַּם (1571) ; הוא (1931) ; הִ֛יא (1931) ; לַמֶּ֥לֶךְ (4428) ; הוּכָ֖ן (3559 a) ; הֶעְמִ֣יק (6009) ; הִרְחִ֑ב (7337) ; מְדֻרָתָ֗הּ (4071) ; אֵ֤שׁ (784) ; וְעֵצִים֙ (6086) ; הַרְבֵּ֔ה (7235 a) ; נִשְׁמַ֤ת (5397) ; יְהוָה֙ (3068) ; כְּנַ֣חַל (5158 a) ; גָּפְרִ֔ית (1614) ; בֹּעֲרָ֖ה (1197 a) ; בָּֽהּ (b)."
+      "text": "כִּֽי־עָר֤וּךְ מֵֽאֶתְמוּל֙ תָּפְתֶּ֔ה גַּם־[ketiw: הוא] הִ֛יא לַמֶּ֥לֶךְ הוּכָ֖ן הֶעְמִ֣יק הִרְחִ֑ב מְדֻרָתָ֗הּ אֵ֤שׁ וְעֵצִים֙ הַרְבֵּ֔ה נִשְׁמַ֤ת יְהוָה֙ כְּנַ֣חַל גָּפְרִ֔ית בֹּעֲרָ֖ה בָּֽהּ ׃ ס Lematy: כִּֽי (3588 a; HC); עָר֤וּךְ (6186 a; HVqsmsa); מֵֽאֶתְמוּל֙ (m/865; HR/Ncmsa); תָּפְתֶּ֔ה (8613; HNp); גַּם (1571; HTa); הִ֛יא (1931; HPp3fs; ketiw הוא 1931; HPp3ms); לַמֶּ֥לֶךְ (l/4428; HRd/Ncmsa); הוּכָ֖ן (3559 a; HVHp3ms); הֶעְמִ֣יק (6009; HVhp3ms); הִרְחִ֑ב (7337; HVhp3ms); מְדֻרָתָ֗הּ (4071; HNcfsc/Sp3fs); אֵ֤שׁ (784; HNcbsa); וְעֵצִים֙ (c/6086; HC/Ncmpa); הַרְבֵּ֔ה (7235 a; HVha); נִשְׁמַ֤ת (5397; HNcfsc); יְהוָה֙ (3068; HNp); כְּנַ֣חַל (k/5158 a; HR/Ncmsc); גָּפְרִ֔ית (1614; HNcfsa); בֹּעֲרָ֖ה (1197 a; HVqrfsa); בָּֽהּ (b; HR/Sp3fs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.30.1",
+      "id": "study.ISA.30",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: buntowniczy synowie szukający Egiptu, odrzucenie prawdy, nawrócenie i odpoczynek, łaska dla oczekujących, sąd nad Asyrią. Sedno: Moc jest w ciszy i ufności, nie w szybkich koniach; PAN czeka, aby okazać łaskę. Wierność relacyjna: zachowano podmiot, adresata, negacje, pytania i powtórzenia oryginału; nie dopisano treści doktrynalnej spoza tekstu. חֶסֶד: brak wystąpienia w tym rozdziale według lematów OSHB (Strong 2617). Karty decyzji אַשְׁרֵי w wersecie osiemnastym (Szczęśliwi) oraz רַהַב w wersecie siódmym. A) brzmienie przyjęte w Przekładzie tego rozdziału (rekomenduję; czytelne i wierne obrazowi oryginału) czy B) brzmienie bardziej dosłowne, z objaśnieniem w Głębi (wierniejsze formie, mniej czytelne)? Status: YELLOW. מַשָּׂא tam, gdzie występuje w nagłówkach wyroków. A) „Wyrok” (rekomenduję w Księdze Izajasza) czy B) „Brzemię” (dosłowniej wobec obrazu ciężaru)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 33; wersety Przekładu: 33; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: biada synom buntowniczym, rada nie od PANA i układ nie z Jego Ducha, grzech dodawany do grzechu, schodzenie do Egiptu bez pytania ust PANA, siła w twierdzy faraona i schronienie w cieniu Egiptu, twierdza faraona wstydem i cień Egiptu hańbą, książęta w Soanie i posłańcy w Chanes, zawstydzenie ludem, który nie pomoże, brzemię zwierząt Negebu przez ziemię ucisku i udręki, lwica i lew, żmija i latający seraf, bogactwa na grzbiecie osłów i skarby na garbie wielbłądów, Egipt pomagający daremnie i Rahab siedzący bezczynnie, zapis na tablicy i wyrycie w księdze na dzień przyszły i świadectwo na wieki, lud buntowniczy i synowie kłamliwi niechcący słuchać nauki PANA, widzący, którym każą nie patrzeć, i prorocy, którym każą mówić rzeczy gładkie i prorokować złudzenia, zejście z drogi i usunięcie Świętego Izraela sprzed oblicza, gardzenie słowem i ufność w ucisku i przewrotności, nieprawość jak pęknięcie nabrzmiałe w wysokim murze, rozbicie jak naczynie garncarskie bez skorupy do ognia i wody, powrót i odpoczynek, cisza i ufność jako moc, ucieczka na koniu i na szybkim, tysiąc przed groźbą jednego i ucieczka przed groźbą pięciu, maszt na szczycie góry i sztandar na wzgórzu, PAN czekający, aby okazać łaskę i zlitować się, Bóg sądu i szczęśliwi oczekujący na Niego, lud na Syjonie niepłaczący już, łaska na głos wołania i odpowiedź, chleb ucisku i woda udręki oraz nauczyciele nieukryci, słowo za plecami o drodze w prawo i w lewo, skalanie powłoki srebrnych posągów i okrycia złotych odlewów, deszcz na ziarno i chleb z plonu ziemi, bydło na rozległej łące, woły i osły jedzące paszę soloną, strumienie na każdej wysokiej górze w dniu wielkiej rzezi, światło księżyca jak światło słońca i słońce siedmiokrotne, opatrzenie złamania ludu i uleczenie rany, imię PANA przychodzące z daleka, gniew płonący i ciężkie brzemię, wargi pełne oburzenia i język jak ogień pożerający, tchnienie jak potok zalewający do szyi, sito marności i wędzidło zwodzące w szczękach ludów, pieśń jak noc poświęcenia święta i radość serca przy flecie na górę PANA, majestat głosu i opadanie ramienia w burzy, ulewie i gradzie, Asyria porażona od głosu PANA laską, przejście wyznaczonej laski przy bębnach i lirach, Tofet przygotowane od dawna także dla króla, stos ognia i wielu drew oraz tchnienie PANA jak potok siarki.\n- הוי בנים סוררים נאם־יהוה לעשות עצה ולא מני ולנסך מסכה ולא רוחי למען ספות חטאת על־חטאת ׃ (werset pierwszym) oddano „Biada synom buntowniczym — wyrocznia PANA — którzy wykonują radę, lecz nie ode Mnie, i zawierają układ, lecz nie z mojego Ducha, aby dodawać grzech do grzechu.” — karta decyzji.\n- ההלכים לרדת מצרים ופי לא שאלו לעוז במעוז פרעה ולחסות בצל מצרים ׃ (werset drugim) oddano „którzy schodzą, aby zejść do Egiptu, a moich ust nie pytali, aby szukać siły w twierdzy faraona i schronienia w cieniu Egiptu.” — karta decyzji.\n- והיה לכם מעוז פרעה לבשת והחסות בצל־מצרים לכלמה ׃ (werset trzecim) oddano „I twierdza faraona będzie dla was wstydem, a schronienie w cieniu Egiptu hańbą.” — karta decyzji.\n- כי־היו בצען שריו ומלאכיו חנס יגיעו ׃ (werset czwartym) oddano „Bo jego książęta byli w Soanie, a jego posłańcy dotarli do Chanes.” — karta decyzji.\n- כל [ketiw: הבאיש] הביש על־עם לא־יועילו למו לא לעזר ולא להועיל כי לבשת וגם־לחרפה ׃ ס (werset piątym) oddano „Wszyscy zawstydzą się przez lud, który im nie pomoże: nie będzie pomocą ani pożytkiem, lecz wstydem i także hańbą.” — karta decyzji.\n- משא בהמות נגב בארץ צרה וצוקה לביא וליש מהם אפעה ושרף מעופף ישאו על־כתף עירים חילהם ועל־דבשת גמלים אוצרתם על־עם לא יועילו ׃ (werset szóstym) oddano „Brzemię zwierząt Negebu: przez ziemię ucisku i udręki, skąd lwica i lew, żmija i latający seraf, niosą na grzbiecie osłów swoje bogactwa i na garbie wielbłądów swoje skarby do ludu, który nie pomoże.” — karta decyzji.\n- ומצרים הבל וריק יעזרו לכן קראתי לזאת רהב הם שבת ׃ (werset siódmym) oddano „A Egipt — daremnie i na próżno pomaga; dlatego nazwałem to: Rahab, który siedzi bezczynnie.” — karta decyzji.\n- עתה בוא כתבה על־לוח אתם ועל־ספר חקה ותהי ליום אחרון לעד עד־עולם ׃ (werset ósmym) oddano „Teraz idź, zapisz to na tablicy przy nich i wyryj to w księdze, aby było na dzień przyszły, na świadectwo na wieki.” — karta decyzji.\n- כי עם מרי הוא בנים כחשים בנים לא־אבו שמוע תורת יהוה ׃ (werset dziewiątym) oddano „Bo lud buntowniczy to, synowie kłamliwi, synowie, którzy nie chcą słuchać nauki PANA,” — karta decyzji.\n- אשר אמרו לראים לא תראו ולחזים לא תחזו־לנו נכחות דברו־לנו חלקות חזו מהתלות ׃ (werset dziesiątym) oddano „którzy mówią widzącym: Nie patrzcie; a prorokom: Nie prorokujcie nam tego, co prawe, mówcie nam rzeczy gładkie, prorokujcie złudzenia.” — karta decyzji.\n- סורו מני־דרך הטו מני־ארח השביתו מפנינו את־קדוש ישראל ׃ ס (werset jedenastym) oddano „Zejdźcie z drogi, zboczcie ze ścieżki, usuńcie sprzed naszego oblicza Świętego Izraela!” — karta decyzji.\n- לכן כה אמר קדוש ישראל יען מאסכם בדבר הזה ותבטחו בעשק ונלוז ותשענו עליו ׃ (werset dwunastym) oddano „Dlatego tak mówi Święty Izraela: Ponieważ gardzicie tym słowem, a ufacie uciskowi i przewrotności, i na nich się opieracie,” — karta decyzji.\n- לכן יהיה לכם העון הזה כפרץ נפל נבעה בחומה נשגבה אשר־פתאם לפתע יבוא שברה ׃ (werset trzynastym) oddano „dlatego ta nieprawość będzie dla was jak pęknięcie upadające, nabrzmiałe w wysokim murze, którego zniszczenie przychodzi nagle, w jednej chwili.” — karta decyzji.\n- ושברה כשבר נבל יוצרים כתות לא יחמל ולא־ימצא במכתתו חרש לחתות אש מיקוד ולחשף מים מגבא ׃ פ (werset czternastym) oddano „I rozbije go jak rozbicie naczynia garncarskiego, roztrzaskanego bez litości, tak że wśród jego szczątków nie znajdzie się skorupy do wzięcia ognia z paleniska ani do zaczerpnięcia wody z cysterny.” — karta decyzji.\n- כי כה־אמר אדני יהוה קדוש ישראל בשובה ונחת תושעון בהשקט ובבטחה תהיה גבורתכם ולא אביתם ׃ (werset piętnastym) oddano „Bo tak mówi Pan, PAN, Święty Izraela: W powrocie i odpoczynku będziecie zbawieni; w ciszy i ufności będzie wasza moc. Lecz nie chcieliście.” — karta decyzji.\n- ותאמרו לא־כי על־סוס ננוס על־כן תנוסון ועל־קל נרכב על־כן יקלו רדפיכם ׃ (werset szesnastym) oddano „I powiedzieliście: Nie, na koniu uciekniemy — dlatego uciekać będziecie; na szybkim pojedziemy — dlatego szybcy będą wasi prześladowcy.” — karta decyzji.\n- אלף אחד מפני גערת אחד מפני גערת חמשה תנסו עד אם־נותרתם כתרן על־ראש ההר וכנס על־הגבעה ׃ (werset siedemnastym) oddano „Tysiąc przed groźbą jednego, przed groźbą pięciu uciekać będziecie, aż pozostaniecie jak maszt na szczycie góry i jak sztandar na wzgórzu.” — karta decyzji.\n- ולכן יחכה יהוה לחננכם ולכן ירום לרחמכם כי־אלהי משפט יהוה אשרי כל־חוכי לו ׃ ס (werset osiemnastym) oddano „Dlatego PAN czeka, aby okazać wam łaskę, i dlatego powstanie, aby się nad wami zlitować; bo PAN jest Bogiem sądu. Szczęśliwi wszyscy, którzy na Niego oczekują!” — karta decyzji.\n- כי־עם בציון ישב בירושלם בכו לא־תבכה חנון יחנך לקול זעקך כשמעתו ענך ׃ (werset dziewiętnastym) oddano „Bo ludu, na Syjonie mieszkający w Jerozolimie, nie będziesz już płakać; na pewno okaże ci łaskę na głos twego wołania; gdy usłyszy, odpowie ci.” — karta decyzji.\n- ונתן לכם אדני לחם צר ומים לחץ ולא־יכנף עוד מוריך והיו עיניך ראות את־מוריך ׃ (werset dwudziestym) oddano „I Pan da wam chleb ucisku i wodę udręki, lecz twoi nauczyciele nie będą już ukryci, a twoje oczy zobaczą twoich nauczycieli.” — karta decyzji.\n- ואזניך תשמענה דבר מאחריך לאמר זה הדרך לכו בו כי תאמינו וכי תשמאילו ׃ (werset dwudziestym pierwszym) oddano „I twoje uszy usłyszą słowo za tobą, mówiące: To jest droga, idźcie nią, gdy pójdziecie w prawo i gdy pójdziecie w lewo.” — karta decyzji.\n- וטמאתם את־צפוי פסילי כספך ואת־אפדת מסכת זהבך תזרם כמו דוה צא תאמר לו ׃ (werset dwudziestym drugim) oddano „I skalacie powłokę swoich srebrnych posągów i okrycie swoich złotych odlewów; wyrzucisz je jak nieczystość: Precz! — powiesz do niego.” — karta decyzji.\n- ונתן מטר זרעך אשר־תזרע את־האדמה ולחם תבואת האדמה והיה דשן ושמן ירעה מקניך ביום ההוא כר נרחב ׃ (werset dwudziestym trzecim) oddano „I da deszcz na twoje ziarno, którym obsiejesz ziemię, i chleb z plonu ziemi, a będzie obfity i tłusty; w owym dniu twoje bydło będzie się pasło na rozległej łące.” — karta decyzji.\n- והאלפים והעירים עבדי האדמה בליל חמיץ יאכלו אשר־זרה ברחת ובמזרה ׃ (werset dwudziestym czwartym) oddano „I woły i osły uprawiające ziemię będą jadły paszę soloną, którą rozwiewano łopatą i widłami.” — karta decyzji.\n- והיה  על־כל־הר גבה ועל כל־גבעה נשאה פלגים יבלי־מים ביום הרג רב בנפל מגדלים ׃ (werset dwudziestym piątym) oddano „I na każdej wysokiej górze i na każdym wyniosłym wzgórzu będą strumienie, potoki wód, w dniu wielkiej rzezi, gdy padną wieże.” — karta decyzji.\n- והיה אור־הלבנה כאור החמה ואור החמה יהיה שבעתים כאור שבעת הימים ביום חבש יהוה את־שבר עמו ומחץ מכתו ירפא ׃ ס (werset dwudziestym szóstym) oddano „I światło księżyca będzie jak światło słońca, a światło słońca będzie siedmiokrotne, jak światło siedmiu dni, w dniu, gdy PAN opatrzy złamanie swego ludu i uleczy ranę po swoim ciosie.” — karta decyzji.\n- הנה שם־יהוה בא ממרחק בער אפו וכבד משאה שפתיו מלאו זעם ולשונו כאש אכלת ׃ (werset dwudziestym siódmym) oddano „Oto imię PANA przychodzi z daleka, Jego gniew płonie i ciężkie jest brzemię; Jego wargi są pełne oburzenia, a język jak ogień pożerający.” — karta decyzji.\n- ורוחו כנחל שוטף עד־צואר יחצה להנפה גוים בנפת שוא ורסן מתעה על לחיי עמים ׃ (werset dwudziestym ósmym) oddano „I Jego tchnienie jak potok zalewający, sięgający aż do szyi, aby przesiewać narody sitem marności i włożyć w szczęki ludów wędzidło zwodzące.” — karta decyzji.\n- השיר יהיה לכם כליל התקדש־חג ושמחת לבב כהולך בחליל לבוא בהר־יהוה אל־צור ישראל ׃ (werset dwudziestym dziewiątym) oddano „Pieśń będzie dla was jak noc poświęcenia święta, a radość serca jak idącego przy flecie, aby wejść na górę PANA, do Skały Izraela.” — karta decyzji.\n- והשמיע יהוה את־הוד קולו ונחת זרועו יראה בזעף אף ולהב אש אוכלה נפץ וזרם ואבן ברד ׃ (werset trzydziestym) oddano „I PAN da usłyszeć majestat swego głosu i ukaże opadanie swego ramienia w gniewie oburzenia i płomieniu ognia pożerającego, wśród burzy, ulewy i gradu.” — karta decyzji.\n- כי־מקול יהוה יחת אשור בשבט יכה ׃ (werset trzydziestym pierwszym) oddano „Bo od głosu PANA Asyria zostanie porażona; laską uderzy.” — karta decyzji.\n- והיה כל מעבר מטה מוסדה אשר יניח יהוה עליו בתפים ובכנרות ובמלחמות תנופה נלחם־[ketiw: בה] בם ׃ (werset trzydziestym drugim) oddano „I każde przejście wyznaczonej laski, którą PAN spuści na niego, będzie przy bębnach i lirach; i w walkach potrząsania będzie z nimi walczył.” — karta decyzji.\n- כי־ערוך מאתמול תפתה גם־[ketiw: הוא] היא למלך הוכן העמיק הרחב מדרתה אש ועצים הרבה נשמת יהוה כנחל גפרית בערה בה ׃ ס (werset trzydziestym trzecim) oddano „Bo od dawna przygotowane jest Tofet; także ono dla króla jest przygotowane, uczynione głębokim i szerokim; jego stos — ogień i wiele drew; tchnienie PANA jak potok siarki je podpala.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Egipt, Soan, Chanes, Negeb, Rahab, Izrael, Syjon, Jerozolima, Asyria i Tofet — karta decyzji.\n- Powtórzenia „cień Egiptu” w wersetach drugim i trzecim, „lud, który nie pomoże” w wersetach piątym i szóstym, „Święty Izraela” w wersetach jedenastym, dwunastym i piętnastym oraz „Szczęśliwi” tylko w wersecie osiemnastym zachowano w tej samej formie, jak w oryginale. Para chleb ucisku–woda udręki i prawo–lewo zachowana dosłownie.\n- Imię JHWH (lemat Strong 3068) występuje jedenaście razy: w wersetach pierwszym, dziewiątym, osiemnastym, osiemnastym, dwudziestym szóstym, dwudziestym siódmym, dwudziestym dziewiątym, trzydziestym, trzydziestym pierwszym, trzydziestym drugim, trzydziestym trzecim — wszędzie oddano je jako PAN, także w złożeniu wyrocznia PANA i w formie נִשְׁמַת יְהוָה („tchnienie PANA”, werset trzydziesty trzeci). Zapis יְהוִה (lemat Strong 3069) w wersecie piętnastym oddano także jako PAN. אֲדֹנָי (lemat Strong 136) w wersetach piętnastym, dwudziestym oddano jako Pan. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) występuje raz w wersecie osiemnastym i oddano je „Szczęśliwi”. Zapisy ketiw/qere są trzy: w wersetach piątym, trzydziestym drugim, trzydziestym trzecim; Przekład idzie za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Biada synom buntowniczym — wyrocznia P… (werset pierwszym)\nPropozycja: „Biada synom buntowniczym — wyrocznia PANA — którzy wykonują radę, lecz nie ode Mnie, i zawierają układ, lecz nie z mojego Ducha, aby dodawać grzech do grzechu.” (rekomenduję). Alternatywa: „Biada synom opornym — oświadczenie PANA — którzy układają zamysł, lecz nie ode Mnie, i zawierają przymierze, lecz nie z ducha mojego, aby dokładać grzech do grzechu.” Uzasadnienie: הוי בנים סוררים נאם־יהוה לעשות עצה ולא מני ולנסך מסכה ולא רוחי למען ספות חטאת על־חטאת ׃. Status: YELLOW.\n\n### YELLOW 2 — którzy schodzą, aby zejść do Egiptu, a… (werset drugim)\nPropozycja: „którzy schodzą, aby zejść do Egiptu, a moich ust nie pytali, aby szukać siły w twierdzy faraona i schronienia w cieniu Egiptu.” (rekomenduję). Alternatywa: „którzy idą w dół do Egiptu, nie zapytawszy moich ust, aby wzmocnić się twierdzą faraona i schronić się w cieniu Egiptu.” Uzasadnienie: ההלכים לרדת מצרים ופי לא שאלו לעוז במעוז פרעה ולחסות בצל מצרים ׃. Status: YELLOW.\n\n### YELLOW 3 — I twierdza faraona będzie dla was wsty… (werset trzecim)\nPropozycja: „I twierdza faraona będzie dla was wstydem, a schronienie w cieniu Egiptu hańbą.” (rekomenduję). Alternatywa: „I siła faraona stanie się dla was zawstydzeniem, a ucieczka pod cień Egiptu zniewagą.” Uzasadnienie: והיה לכם מעוז פרעה לבשת והחסות בצל־מצרים לכלמה ׃. Status: YELLOW.\n\n### YELLOW 4 — Bo jego książęta byli w Soanie, a jego… (werset czwartym)\nPropozycja: „Bo jego książęta byli w Soanie, a jego posłańcy dotarli do Chanes.” (rekomenduję). Alternatywa: „Bo książęta jego przebywali w Soanie, a posłowie jego doszli aż do Chanes.” Uzasadnienie: כי־היו בצען שריו ומלאכיו חנס יגיעו ׃. Status: YELLOW.\n\n### YELLOW 5 — Wszyscy zawstydzą się przez lud, który… (werset piątym)\nPropozycja: „Wszyscy zawstydzą się przez lud, który im nie pomoże: nie będzie pomocą ani pożytkiem, lecz wstydem i także hańbą.” (rekomenduję). Alternatywa: „Każdy zawstydzi się ludem, który nie przyniesie im pożytku: nie będzie wsparciem ani korzyścią, lecz wstydem i również hańbą.” Uzasadnienie: כל [ketiw: הבאיש] הביש על־עם לא־יועילו למו לא לעזר ולא להועיל כי לבשת וגם־לחרפה ׃ ס. Status: YELLOW.\n\n### YELLOW 6 — Brzemię zwierząt Negebu: przez ziemię … (werset szóstym)\nPropozycja: „Brzemię zwierząt Negebu: przez ziemię ucisku i udręki, skąd lwica i lew, żmija i latający seraf, niosą na grzbiecie osłów swoje bogactwa i na garbie wielbłądów swoje skarby do ludu, który nie pomoże.” (rekomenduję). Alternatywa: „Wyrok o zwierzętach Negebu: przez kraj ucisku i udręczenia, skąd lwica i lew, żmija i seraf latający, na grzbiecie osłów niosą majątki swoje i na garbie wielbłądów skarby swoje do ludu niepomocnego.” Uzasadnienie: משא בהמות נגב בארץ צרה וצוקה לביא וליש מהם אפעה ושרף מעופף ישאו על־כתף עירים חילהם ועל־דבשת גמלים אוצרתם על־עם לא יועילו ׃. Status: YELLOW.\n\n### YELLOW 7 — A Egipt — daremnie i na próżno pomaga;… (werset siódmym)\nPropozycja: „A Egipt — daremnie i na próżno pomaga; dlatego nazwałem to: Rahab, który siedzi bezczynnie.” (rekomenduję). Alternatywa: „A Egipt pomaga marnością i próżnością; dlatego nazwałem go: Rahab bezczynnie siedzący.” Uzasadnienie: ומצרים הבל וריק יעזרו לכן קראתי לזאת רהב הם שבת ׃. Status: YELLOW.\n\n### YELLOW 8 — Teraz idź, zapisz to na tablicy przy n… (werset ósmym)\nPropozycja: „Teraz idź, zapisz to na tablicy przy nich i wyryj to w księdze, aby było na dzień przyszły, na świadectwo na wieki.” (rekomenduję). Alternatywa: „Teraz przyjdź, napisz to na tablicy wobec nich i wyryj w zwoju, aby było na czas przyszły, na wieki wieków.” Uzasadnienie: עתה בוא כתבה על־לוח אתם ועל־ספר חקה ותהי ליום אחרון לעד עד־עולם ׃. Status: YELLOW.\n\n### YELLOW 9 — Bo lud buntowniczy to, synowie kłamliw… (werset dziewiątym)\nPropozycja: „Bo lud buntowniczy to, synowie kłamliwi, synowie, którzy nie chcą słuchać nauki PANA,” (rekomenduję). Alternatywa: „Bo jest to lud oporny, synowie kłamstwa, synowie niechcący słuchać pouczenia PANA,” Uzasadnienie: כי עם מרי הוא בנים כחשים בנים לא־אבו שמוע תורת יהוה ׃. Status: YELLOW.\n\n### YELLOW 10 — którzy mówią widzącym: Nie patrzcie; a… (werset dziesiątym)\nPropozycja: „którzy mówią widzącym: Nie patrzcie; a prorokom: Nie prorokujcie nam tego, co prawe, mówcie nam rzeczy gładkie, prorokujcie złudzenia.” (rekomenduję). Alternatywa: „którzy mówią do widzących: Nie widzcie; a do widzących: Nie prorokujcie nam prostych rzeczy, mówcie nam pochlebstwa, prorokujcie omamy.” Uzasadnienie: אשר אמרו לראים לא תראו ולחזים לא תחזו־לנו נכחות דברו־לנו חלקות חזו מהתלות ׃. Status: YELLOW.\n\n### YELLOW 11 — Zejdźcie z drogi, zboczcie ze ścieżki,… (werset jedenastym)\nPropozycja: „Zejdźcie z drogi, zboczcie ze ścieżki, usuńcie sprzed naszego oblicza Świętego Izraela!” (rekomenduję). Alternatywa: „Ustąpcie z drogi, skręćcie ze ścieżki, zabierzcie sprzed nas Świętego Izraela!” Uzasadnienie: סורו מני־דרך הטו מני־ארח השביתו מפנינו את־קדוש ישראל ׃ ס. Status: YELLOW.\n\n### YELLOW 12 — Dlatego tak mówi Święty Izraela: Ponie… (werset dwunastym)\nPropozycja: „Dlatego tak mówi Święty Izraela: Ponieważ gardzicie tym słowem, a ufacie uciskowi i przewrotności, i na nich się opieracie,” (rekomenduję). Alternatywa: „Przeto tak mówi Święty Izraela: Ponieważ odrzuciliście to słowo, a zawierzyliście uciskowi i krzywiźnie, i na nich polegacie,” Uzasadnienie: לכן כה אמר קדוש ישראל יען מאסכם בדבר הזה ותבטחו בעשק ונלוז ותשענו עליו ׃. Status: YELLOW.\n\n### YELLOW 13 — dlatego ta nieprawość będzie dla was j… (werset trzynastym)\nPropozycja: „dlatego ta nieprawość będzie dla was jak pęknięcie upadające, nabrzmiałe w wysokim murze, którego zniszczenie przychodzi nagle, w jednej chwili.” (rekomenduję). Alternatywa: „dlatego wina ta będzie dla was jak rysą grożąca zawaleniem, wybrzuszeniem w murze wysokim, którego rozpad nadchodzi nagle, w mgnieniu oka.” Uzasadnienie: לכן יהיה לכם העון הזה כפרץ נפל נבעה בחומה נשגבה אשר־פתאם לפתע יבוא שברה ׃. Status: YELLOW.\n\n### YELLOW 14 — I rozbije go jak rozbicie naczynia gar… (werset czternastym)\nPropozycja: „I rozbije go jak rozbicie naczynia garncarskiego, roztrzaskanego bez litości, tak że wśród jego szczątków nie znajdzie się skorupy do wzięcia ognia z paleniska ani do zaczerpnięcia wody z cysterny.” (rekomenduję). Alternatywa: „I skruszy go jak kruszenie dzbana garncarzy, rozbitego bez oszczędzania, tak że w jego odłamkach nie znajdzie się czerepu do podjęcia ognia z ogniska ani do nabrania wody z dołu.” Uzasadnienie: ושברה כשבר נבל יוצרים כתות לא יחמל ולא־ימצא במכתתו חרש לחתות אש מיקוד ולחשף מים מגבא ׃ פ. Status: YELLOW.\n\n### YELLOW 15 — Bo tak mówi Pan, PAN, Święty Izraela: … (werset piętnastym)\nPropozycja: „Bo tak mówi Pan, PAN, Święty Izraela: W powrocie i odpoczynku będziecie zbawieni; w ciszy i ufności będzie wasza moc. Lecz nie chcieliście.” (rekomenduję). Alternatywa: „Bo tak mówi Pan, PAN, Święty Izraela: Przez nawrócenie i spokój ocaleni będziecie; w uciszeniu i zaufaniu będzie siła wasza. Ale nie chcieliście.” Uzasadnienie: כי כה־אמר אדני יהוה קדוש ישראל בשובה ונחת תושעון בהשקט ובבטחה תהיה גבורתכם ולא אביתם ׃. Status: YELLOW.\n\n### YELLOW 16 — I powiedzieliście: Nie, na koniu uciek… (werset szesnastym)\nPropozycja: „I powiedzieliście: Nie, na koniu uciekniemy — dlatego uciekać będziecie; na szybkim pojedziemy — dlatego szybcy będą wasi prześladowcy.” (rekomenduję). Alternatywa: „I rzekliście: Nie, na koniach umkniemy — dlatego umykać będziecie; na rączych pojedziemy — dlatego rączy będą ścigający was.” Uzasadnienie: ותאמרו לא־כי על־סוס ננוס על־כן תנוסון ועל־קל נרכב על־כן יקלו רדפיכם ׃. Status: YELLOW.\n\n### YELLOW 17 — Tysiąc przed groźbą jednego, przed gro… (werset siedemnastym)\nPropozycja: „Tysiąc przed groźbą jednego, przed groźbą pięciu uciekać będziecie, aż pozostaniecie jak maszt na szczycie góry i jak sztandar na wzgórzu.” (rekomenduję). Alternatywa: „Tysiąc przed okrzykiem jednego, przed okrzykiem pięciu uciekniecie, aż zostaniecie jak słup na wierzchołku góry i jak chorągiew na wzgórzu.” Uzasadnienie: אלף אחד מפני גערת אחד מפני גערת חמשה תנסו עד אם־נותרתם כתרן על־ראש ההר וכנס על־הגבעה ׃. Status: YELLOW.\n\n### YELLOW 18 — Dlatego PAN czeka, aby okazać wam łask… (werset osiemnastym)\nPropozycja: „Dlatego PAN czeka, aby okazać wam łaskę, i dlatego powstanie, aby się nad wami zlitować; bo PAN jest Bogiem sądu. Szczęśliwi wszyscy, którzy na Niego oczekują!” (rekomenduję). Alternatywa: „Dlatego PAN wyczekuje, aby was obdarzyć łaską, i dlatego wzniesie się, aby się nad wami zmiłować; bo PAN jest Bogiem sprawiedliwości. Szczęśliwi wszyscy oczekujący na Niego!” Uzasadnienie: ולכן יחכה יהוה לחננכם ולכן ירום לרחמכם כי־אלהי משפט יהוה אשרי כל־חוכי לו ׃ ס. Status: YELLOW.\n\n### YELLOW 19 — Bo ludu, na Syjonie mieszkający w Jero… (werset dziewiętnastym)\nPropozycja: „Bo ludu, na Syjonie mieszkający w Jerozolimie, nie będziesz już płakać; na pewno okaże ci łaskę na głos twego wołania; gdy usłyszy, odpowie ci.” (rekomenduję). Alternatywa: „Bo ludu syjoński, mieszkający w Jerozolimie, płakać już nie będziesz; łaskawie okaże ci łaskę na głos wołania twego; skoro usłyszy, odpowie tobie.” Uzasadnienie: כי־עם בציון ישב בירושלם בכו לא־תבכה חנון יחנך לקול זעקך כשמעתו ענך ׃. Status: YELLOW.\n\n### YELLOW 20 — I Pan da wam chleb ucisku i wodę udręk… (werset dwudziestym)\nPropozycja: „I Pan da wam chleb ucisku i wodę udręki, lecz twoi nauczyciele nie będą już ukryci, a twoje oczy zobaczą twoich nauczycieli.” (rekomenduję). Alternatywa: „I Pan da wam chleb niedoli i wodę ucisku, lecz nauczyciele twoi nie skryją się już, a oczy twoje ujrzą nauczycieli twoich.” Uzasadnienie: ונתן לכם אדני לחם צר ומים לחץ ולא־יכנף עוד מוריך והיו עיניך ראות את־מוריך ׃. Status: YELLOW.\n\n### YELLOW 21 — I twoje uszy usłyszą słowo za tobą, mó… (werset dwudziestym pierwszym)\nPropozycja: „I twoje uszy usłyszą słowo za tobą, mówiące: To jest droga, idźcie nią, gdy pójdziecie w prawo i gdy pójdziecie w lewo.” (rekomenduję). Alternatywa: „I uszy twoje usłyszą głos za tobą, mówiący: Oto droga, chodźcie po niej, czy to skręcając w prawo, czy to skręcając w lewo.” Uzasadnienie: ואזניך תשמענה דבר מאחריך לאמר זה הדרך לכו בו כי תאמינו וכי תשמאילו ׃. Status: YELLOW.\n\n### YELLOW 22 — I skalacie powłokę swoich srebrnych po… (werset dwudziestym drugim)\nPropozycja: „I skalacie powłokę swoich srebrnych posągów i okrycie swoich złotych odlewów; wyrzucisz je jak nieczystość: Precz! — powiesz do niego.” (rekomenduję). Alternatywa: „I splugawicie pokrycie posągów waszych srebrnych i osłonę odlewów waszych złotych; rozrzucisz je jak rzecz nieczystą: Wynoś się! — powiesz do niego.” Uzasadnienie: וטמאתם את־צפוי פסילי כספך ואת־אפדת מסכת זהבך תזרם כמו דוה צא תאמר לו ׃. Status: YELLOW.\n\n### YELLOW 23 — I da deszcz na twoje ziarno, którym ob… (werset dwudziestym trzecim)\nPropozycja: „I da deszcz na twoje ziarno, którym obsiejesz ziemię, i chleb z plonu ziemi, a będzie obfity i tłusty; w owym dniu twoje bydło będzie się pasło na rozległej łące.” (rekomenduję). Alternatywa: „I da deszcz na nasienie twoje, którym zasiejesz ziemię, i chleb z urodzaju ziemi, a będzie tłusty i obfity; w owym dniu bydło twoje paść się będzie na pastwisku przestronnym.” Uzasadnienie: ונתן מטר זרעך אשר־תזרע את־האדמה ולחם תבואת האדמה והיה דשן ושמן ירעה מקניך ביום ההוא כר נרחב ׃. Status: YELLOW.\n\n### YELLOW 24 — I woły i osły uprawiające ziemię będą … (werset dwudziestym czwartym)\nPropozycja: „I woły i osły uprawiające ziemię będą jadły paszę soloną, którą rozwiewano łopatą i widłami.” (rekomenduję). Alternatywa: „I woły i osły, które uprawiają ziemię, jeść będą karmę zaprawioną solą, którą przewiewano łopatą i widłami.” Uzasadnienie: והאלפים והעירים עבדי האדמה בליל חמיץ יאכלו אשר־זרה ברחת ובמזרה ׃. Status: YELLOW.\n\n### YELLOW 25 — I na każdej wysokiej górze i na każdym… (werset dwudziestym piątym)\nPropozycja: „I na każdej wysokiej górze i na każdym wyniosłym wzgórzu będą strumienie, potoki wód, w dniu wielkiej rzezi, gdy padną wieże.” (rekomenduję). Alternatywa: „I na każdej górze wysokiej i na każdym wzgórzu wyniosłym będą potoki, strugi wód, w dniu wielkiego poboju, gdy runą wieże.” Uzasadnienie: והיה  על־כל־הר גבה ועל כל־גבעה נשאה פלגים יבלי־מים ביום הרג רב בנפל מגדלים ׃. Status: YELLOW.\n\n### YELLOW 26 — I światło księżyca będzie jak światło … (werset dwudziestym szóstym)\nPropozycja: „I światło księżyca będzie jak światło słońca, a światło słońca będzie siedmiokrotne, jak światło siedmiu dni, w dniu, gdy PAN opatrzy złamanie swego ludu i uleczy ranę po swoim ciosie.” (rekomenduję). Alternatywa: „I blask księżyca będzie jak blask słońca, a blask słońca będzie siedmiokrotny, jak blask siedmiu dni, w dniu, gdy PAN obwiąże złamanie ludu swego i ranę ciosu swego uleczy.” Uzasadnienie: והיה אור־הלבנה כאור החמה ואור החמה יהיה שבעתים כאור שבעת הימים ביום חבש יהוה את־שבר עמו ומחץ מכתו ירפא ׃ ס. Status: YELLOW.\n\n### YELLOW 27 — Oto imię PANA przychodzi z daleka, Jeg… (werset dwudziestym siódmym)\nPropozycja: „Oto imię PANA przychodzi z daleka, Jego gniew płonie i ciężkie jest brzemię; Jego wargi są pełne oburzenia, a język jak ogień pożerający.” (rekomenduję). Alternatywa: „Oto imię PANA nadchodzi z daleka, gniew Jego płonący i ciężkie wznoszenie dymu; wargi Jego pełne oburzenia, a język Jego jak ogień trawiący.” Uzasadnienie: הנה שם־יהוה בא ממרחק בער אפו וכבד משאה שפתיו מלאו זעם ולשונו כאש אכלת ׃. Status: YELLOW.\n\n### YELLOW 28 — I Jego tchnienie jak potok zalewający,… (werset dwudziestym ósmym)\nPropozycja: „I Jego tchnienie jak potok zalewający, sięgający aż do szyi, aby przesiewać narody sitem marności i włożyć w szczęki ludów wędzidło zwodzące.” (rekomenduję). Alternatywa: „I dech Jego jak rzeka wylewająca, do szyi sięgająca, aby przesiać narody sitem próżności i w szczękach ludów umieścić wędzidło błędu.” Uzasadnienie: ורוחו כנחל שוטף עד־צואר יחצה להנפה גוים בנפת שוא ורסן מתעה על לחיי עמים ׃. Status: YELLOW.\n\n### YELLOW 29 — Pieśń będzie dla was jak noc poświęcen… (werset dwudziestym dziewiątym)\nPropozycja: „Pieśń będzie dla was jak noc poświęcenia święta, a radość serca jak idącego przy flecie, aby wejść na górę PANA, do Skały Izraela.” (rekomenduję). Alternatywa: „Śpiew będzie dla was jak w noc święta poświęconego, a wesołość serca jak u idącego z fletem, aby wejść na górę PANA, do Skały Izraela.” Uzasadnienie: השיר יהיה לכם כליל התקדש־חג ושמחת לבב כהולך בחליל לבוא בהר־יהוה אל־צור ישראל ׃. Status: YELLOW.\n\n### YELLOW 30 — I PAN da usłyszeć majestat swego głosu… (werset trzydziestym)\nPropozycja: „I PAN da usłyszeć majestat swego głosu i ukaże opadanie swego ramienia w gniewie oburzenia i płomieniu ognia pożerającego, wśród burzy, ulewy i gradu.” (rekomenduję). Alternatywa: „I PAN sprawi, że usłyszy się wspaniałość głosu Jego, i ukaże zstępowanie ramienia swego w zapalczywości gniewu i płomieniu ognia trawiącego, z roztrzaskaniem, ulewą i gradem.” Uzasadnienie: והשמיע יהוה את־הוד קולו ונחת זרועו יראה בזעף אף ולהב אש אוכלה נפץ וזרם ואבן ברד ׃. Status: YELLOW.\n\n### YELLOW 31 — Bo od głosu PANA Asyria zostanie poraż… (werset trzydziestym pierwszym)\nPropozycja: „Bo od głosu PANA Asyria zostanie porażona; laską uderzy.” (rekomenduję). Alternatywa: „Bo głosem PANA przerażona będzie Asyria; rózgą uderzy.” Uzasadnienie: כי־מקול יהוה יחת אשור בשבט יכה ׃. Status: YELLOW.\n\n### YELLOW 32 — I każde przejście wyznaczonej laski, k… (werset trzydziestym drugim)\nPropozycja: „I każde przejście wyznaczonej laski, którą PAN spuści na niego, będzie przy bębnach i lirach; i w walkach potrząsania będzie z nimi walczył.” (rekomenduję). Alternatywa: „I każdy cios laski wyznaczonej, którą PAN na niego opuści, będzie przy bębnach i cytrach; i w bojach potrząsania walczyć będzie z nimi.” Uzasadnienie: והיה כל מעבר מטה מוסדה אשר יניח יהוה עליו בתפים ובכנרות ובמלחמות תנופה נלחם־[ketiw: בה] בם ׃. Status: YELLOW.\n\n### YELLOW 33 — Bo od dawna przygotowane jest Tofet; t… (werset trzydziestym trzecim)\nPropozycja: „Bo od dawna przygotowane jest Tofet; także ono dla króla jest przygotowane, uczynione głębokim i szerokim; jego stos — ogień i wiele drew; tchnienie PANA jak potok siarki je podpala.” (rekomenduję). Alternatywa: „Bo dawno przygotowane jest Tofet; także dla króla przygotowane jest ono, głębokie uczynił i szerokie; stos jego ogień i drew wiele; dech PANA jak rzeka siarki zapala je.” Uzasadnienie: כי־ערוך מאתמול תפתה גם־[ketiw: הוא] היא למלך הוכן העמיק הרחב מדרתה אש ועצים הרבה נשמת יהוה כנחל גפרית בערה בה ׃ ס. Status: YELLOW.\n\n### YELLOW 34 — וְלִנְסֹךְ מַסֵּכָה וְלֹא רוּחִי (werset pierwszy)\nPropozycja: „zawierają układ, lecz nie z mojego Ducha” (rekomenduję). Alternatywa: „odlewają odlew, lecz nie z ducha mojego”. Uzasadnienie: לִנְסֹךְ (lemat Strong 5258) znaczy wylewać, a w połączeniu z מַסֵּכָה (lemat Strong 4541) może znaczyć zawierać układ albo odlewać posąg; propozycja „układ” za sensem rady nie od PANA, alternatywa trzyma obraz odlewu. רוּחִי „mój Duch” — wielka litera jest decyzją Prezesa, alternatywa pisze małą. עֵצָה (lemat Strong 6098) „rada”, חַטָּאת עַל־חַטָּאת „grzech do grzechu”. Status: YELLOW.\n\n### YELLOW 35 — בְּמָעוֹז פַּרְעֹה וְלַחְסוֹת בְּצֵל מִצְרָיִם (werset drugi)\nPropozycja: „szukać siły w twierdzy faraona i schronienia w cieniu Egiptu” (rekomenduję). Alternatywa: „wzmocnić się twierdzą faraona i schronić się w cieniu Egiptu”. Uzasadnienie: מָעוֹז (lemat Strong 4581) „twierdza, siła”, לַחְסוֹת (lemat Strong 2620) „schronić się”, צֵל (lemat Strong 6738) „cień”. וּפִי לֹא שָׁאָלוּ „a moich ust nie pytali” bez dopisywania, kogo pytali. Status: YELLOW.\n\n### YELLOW 36 — [ketiw: הבאיש] הֹבִישׁ עַל־עַם לֹא־יוֹעִילוּ (werset piąty)\nPropozycja: „Wszyscy zawstydzą się przez lud, który im nie pomoże” (rekomenduję). Alternatywa: „Każdy zawstydzi się ludem, który nie przyniesie im pożytku”. Uzasadnienie: Zapis ketiw/qere: ketiw הבאיש (lemat Strong 887, „uczynił odrażającym”), qere הֹבִישׁ (lemat Strong 954, „zawstydził się, zawstydził”); Przekład idzie za qere. כֹּל „wszyscy, każdy”; לֹא־יוֹעִילוּ (lemat Strong 3276) „nie pomogą, nie przyniosą pożytku”. לְבֹשֶׁת וְגַם־לְחֶרְפָּה „wstydem i także hańbą”. Status: YELLOW.\n\n### YELLOW 37 — מַשָּׂא בַּהֲמוֹת נֶגֶב (werset szósty)\nPropozycja: „Brzemię zwierząt Negebu” (rekomenduję). Alternatywa: „Wyrok o zwierzętach Negebu”. Uzasadnienie: מַשָּׂא (lemat Strong 4853) to brzemię i zarazem wyrocznia, wyrok; propozycja trzyma „brzemię” jak w nagłówkach wyroczni, alternatywa „wyrok”. בַּהֲמוֹת (lemat Strong 929) „zwierzęta”, נֶגֶב (lemat Strong 5045) Negeb. שָׂרָף מְעוֹפֵף „latający seraf” bez wyjaśniania. Status: YELLOW.\n\n### YELLOW 38 — רַהַב הֵם שָׁבֶת (werset siódmy)\nPropozycja: „Rahab, który siedzi bezczynnie” (rekomenduję). Alternatywa: „Rahab bezczynnie siedzący”. Uzasadnienie: רַהַב (lemat Strong 7293) nazwa Rahab oddana bez wyjaśniania; הֵם שָׁבֶת (lematy Strong 1992 i 7674) „oni — siedzenie, bezczynność”, propozycja dopowiada podmiot w zdaniu względnym, alternatywa trzyma imiesłów. הֶבֶל וָרִיק „daremnie i na próżno” (lematy Strong 1892 i 7385). Status: YELLOW.\n\n### YELLOW 39 — כָּתְבָהּ עַל־לוּחַ אִתָּם וְעַל־סֵפֶר חֻקָּהּ (werset ósmy)\nPropozycja: „zapisz to na tablicy przy nich i wyryj to w księdze” (rekomenduję). Alternatywa: „napisz to na tablicy wobec nich i wyryj w zwoju”. Uzasadnienie: לוּחַ (lemat Strong 3871) „tablica”, סֵפֶר (lemat Strong 5612) „księga, zwój”; חֻקָּהּ (lemat Strong 2710) „wyryj to”. לְיוֹם אַחֲרוֹן לָעַד עַד־עוֹלָם oddano „na dzień przyszły, na świadectwo na wieki”, alternatywa „na wieki wieków” za לָעַד (lemat Strong 5707). Status: YELLOW.\n\n### YELLOW 40 — לָרֹאִים לֹא תִרְאוּ וְלַחֹזִים (werset dziesiąty)\nPropozycja: „mówią widzącym: Nie patrzcie; a prorokom” (rekomenduję). Alternatywa: „mówią do widzących: Nie widzcie; a do widzących”. Uzasadnienie: רֹאִים (lemat Strong 7200) i חֹזִים (lemat Strong 2374) oba znaczą widzących; propozycja rozróżnia „widzącym… prorokom” dla czytelności, alternatywa trzyma to samo słowo dwa razy. נְכֹחוֹת (lemat Strong 5229) „tego, co prawe”, חֲלָקוֹת (lemat Strong 2513) „rzeczy gładkie”, מַהֲתַלּוֹת (lemat Strong 4123) „złudzenia”. Status: YELLOW.\n\n### YELLOW 41 — הַשְׁבִּיתוּ מִפָּנֵינוּ אֶת־קְדוֹשׁ יִשְׂרָאֵל (werset jedenasty)\nPropozycja: „usuńcie sprzed naszego oblicza Świętego Izraela” (rekomenduję). Alternatywa: „zabierzcie sprzed nas Świętego Izraela”. Uzasadnienie: הַשְׁבִּיתוּ (lemat Strong 7673) „usuńcie, sprawcie, by ustał”; מִפָּנֵינוּ „sprzed naszego oblicza”. קְדוֹשׁ יִשְׂרָאֵל (lematy Strong 6918 i 3478) „Święty Izraela” bez dopisywania. סוּרוּ מִנֵּי־דֶרֶךְ הַטּוּ מִנֵּי־אֹרַח „zejdźcie z drogi, zboczcie ze ścieżki”. Status: YELLOW.\n\n### YELLOW 42 — כְּפֶרֶץ נֹפֵל נִבְעֶה בְּחוֹמָה נִשְׂגָּבָה (werset trzynasty)\nPropozycja: „jak pęknięcie upadające, nabrzmiałe w wysokim murze” (rekomenduję). Alternatywa: „jak rysą grożąca zawaleniem, wybrzuszeniem w murze wysokim”. Uzasadnienie: פֶּרֶץ (lemat Strong 6556) „pęknięcie, wyłom”, נֹפֵל (lemat Strong 5307) „upadające”, נִבְעֶה (lemat Strong 1158) „nabrzmiałe, wybrzuszone”; חוֹמָה נִשְׂגָּבָה „wysoki mur”. שִׁבְרָהּ „jego zniszczenie” odnosi się do muru. Status: YELLOW.\n\n### YELLOW 43 — כְּשֵׁבֶר נֵבֶל יוֹצְרִים כָּתוּת לֹא יַחְמֹל (werset czternasty)\nPropozycja: „jak rozbicie naczynia garncarskiego, roztrzaskanego bez litości” (rekomenduję). Alternatywa: „jak kruszenie dzbana garncarzy, rozbitego bez oszczędzania”. Uzasadnienie: נֵבֶל יוֹצְרִים (lematy Strong 5035 i 3335) „naczynie garncarskie”, כָּתוּת (lemat Strong 3807) „roztrzaskane”, לֹא יַחְמֹל (lemat Strong 2550) „nie zlituje się, nie oszczędzi”. חֶרֶשׂ (lemat Strong 2789) „skorupa”, גֶּבֶא (lemat Strong 1360) „cysterna, dół”. Status: YELLOW.\n\n### YELLOW 44 — אֲדֹנָי יְהוִה קְדוֹשׁ יִשְׂרָאֵל (werset piętnasty)\nPropozycja: „Pan, PAN, Święty Izraela” (rekomenduję). Alternatywa: „Pan, PAN, Święty Izraela”. Uzasadnienie: אֲדֹנָי (lemat Strong 136) oddano jako Pan, a יְהוִה (lemat Strong 3069, zapis imienia JHWH z wokalizacją Adonai) jako PAN, zgodnie z zasadą JHWH jako PAN; propozycja i alternatywa brzmią tak samo, bo różnica jest tylko w zapisie hebrajskim, odnotowanym tutaj i w Oryginale. בְּשׁוּבָה וָנַחַת (lematy Strong 7729 i 5183) „w powrocie i odpoczynku”, בְּהַשְׁקֵט וּבְבִטְחָה „w ciszy i ufności”. Status: YELLOW.\n\n### YELLOW 45 — עַל־סוּס נָנוּס וְעַל־קַל נִרְכָּב (werset szesnasty)\nPropozycja: „na koniu uciekniemy… na szybkim pojedziemy” (rekomenduję). Alternatywa: „na koniach umkniemy… na rączych pojedziemy”. Uzasadnienie: סוּס (lemat Strong 5483) i קַל (lemat Strong 7031) w liczbie pojedynczej zbiorowej; propozycja trzyma liczbę pojedynczą oryginału, alternatywa pisze mnogą. רֹדְפֵיכֶם (lemat Strong 7291) „wasi prześladowcy”. Status: YELLOW.\n\n### YELLOW 46 — כַּתֹּרֶן עַל־רֹאשׁ הָהָר וְכַנֵּס עַל־הַגִּבְעָה (werset siedemnasty)\nPropozycja: „jak maszt na szczycie góry i jak sztandar na wzgórzu” (rekomenduję). Alternatywa: „jak słup na wierzchołku góry i jak chorągiew na wzgórzu”. Uzasadnienie: תֹּרֶן (lemat Strong 8650) „maszt, słup”, נֵס (lemat Strong 5251) „sztandar, chorągiew”. אֶלֶף אֶחָד מִפְּנֵי גַּעֲרַת אֶחָד „tysiąc przed groźbą jednego” — liczby w Przekładzie cyframi słownie jak w oryginale, bez zamiany na cyfry. Status: YELLOW.\n\n### YELLOW 47 — אַשְׁרֵי כָּל־חוֹכֵי לוֹ (werset osiemnasty)\nPropozycja: „Szczęśliwi wszyscy, którzy na Niego oczekują” (rekomenduję). Alternatywa: „Szczęśliwi wszyscy oczekujący na Niego”. Uzasadnienie: אַשְׁרֵי (lemat Strong 835) oddano „Szczęśliwi” zgodnie z zasadą BCC, nie „błogosławieni”; חוֹכֵי (lemat Strong 2442) „oczekujący”. לַחֲנַנְכֶם (lemat Strong 2603) „aby okazać wam łaskę”, לְרַחֶמְכֶם (lemat Strong 7355) „aby się nad wami zlitować”; אֱלֹהֵי מִשְׁפָּט „Bóg sądu”, alternatywa pełnego wersetu „Bóg sprawiedliwości”. Status: YELLOW.\n\n### YELLOW 48 — כִּי־עַם בְּצִיּוֹן יֵשֵׁב בִּירוּשָׁלָ‍ִם בָּכוֹ לֹא־תִבְכֶּה (werset dziewiętnasty)\nPropozycja: „ludu, na Syjonie mieszkający w Jerozolimie, nie będziesz już płakać” (rekomenduję). Alternatywa: „ludu syjoński, mieszkający w Jerozolimie, płakać już nie będziesz”. Uzasadnienie: עַם בְּצִיּוֹן יֵשֵׁב בִּירוּשָׁלָ‍ִם jest zwrotem do ludu, a czasownik תִבְכֶּה w drugiej osobie; propozycja trzyma wołacz „ludu”. חָנוֹן יָחְנְךָ „na pewno okaże ci łaskę” — bezokolicznik wzmacniający oddano „na pewno”. Status: YELLOW.\n\n### YELLOW 49 — וְלֹא־יִכָּנֵף עוֹד מוֹרֶיךָ (werset dwudziesty)\nPropozycja: „lecz twoi nauczyciele nie będą już ukryci” (rekomenduję). Alternatywa: „lecz nauczyciele twoi nie skryją się już”. Uzasadnienie: מוֹרֶיךָ (lemat Strong 3384) „twoi nauczyciele” (nie „deszcz”); יִכָּנֵף (lemat Strong 3670) „będzie ukryty, schowa się”. אֲדֹנָי (lemat Strong 136) jako Pan. לֶחֶם צָר וּמַיִם לָחַץ „chleb ucisku i woda udręki”. Status: YELLOW.\n\n### YELLOW 50 — כִּי תַאֲמִינוּ וְכִי תַשְׂמְאִילוּ (werset dwudziesty pierwszy)\nPropozycja: „gdy pójdziecie w prawo i gdy pójdziecie w lewo” (rekomenduję). Alternatywa: „czy to skręcając w prawo, czy to skręcając w lewo”. Uzasadnienie: תַאֲמִינוּ (lemat Strong 541) znaczy tu „pójdziecie w prawo”, nie „uwierzycie”; תַשְׂמְאִילוּ (lemat Strong 8041) „pójdziecie w lewo”. זֶה הַדֶּרֶךְ לְכוּ בוֹ „To jest droga, idźcie nią”. Status: YELLOW.\n\n### YELLOW 51 — צִפּוּי פְּסִילֵי כַסְפֶּךָ וַאֲפֻדַּת מַסֵּכַת זְהָבֶךָ (werset dwudziesty drugi)\nPropozycja: „powłokę swoich srebrnych posągów i okrycie swoich złotych odlewów” (rekomenduję). Alternatywa: „pokrycie posągów waszych srebrnych i osłonę odlewów waszych złotych”. Uzasadnienie: צִפּוּי (lemat Strong 6826) „powłoka, pokrycie”, אֲפֻדָּה (lemat Strong 642) „okrycie, osłona”; פְּסִילִים (lemat Strong 6456) „posągi”, מַסֵּכָה (lemat Strong 4541) „odlew”. כְּמוֹ דָוָה (lemat Strong 1739) „jak nieczystość”, צֵא תֹּאמַר לוֹ „Precz! — powiesz do niego”, dosłownie „Wyjdź!”. Status: YELLOW.\n\n### YELLOW 52 — מְטַר זַרְעֲךָ אֲשֶׁר־תִּזְרַע אֶת־הָאֲדָמָה (werset dwudziesty trzeci)\nPropozycja: „deszcz na twoje ziarno, którym obsiejesz ziemię” (rekomenduję). Alternatywa: „deszcz na nasienie twoje, którym zasiejesz ziemię”. Uzasadnienie: מְטַר זַרְעֲךָ (lematy Strong 4306 i 2233) „deszcz twojego ziarna”; לֶחֶם תְּבוּאַת הָאֲדָמָה „chleb z plonu ziemi”, דָּשֵׁן וְשָׁמֵן „obfity i tłusty”. כַּר נִרְחָב (lematy Strong 3733 i 7337) „rozległa łąka”. Status: YELLOW.\n\n### YELLOW 53 — בְּלִיל חָמִיץ יֹאכֵלוּ אֲשֶׁר־זֹרֶה בָרַחַת וּבַמִּזְרֶה (werset dwudziesty czwarty)\nPropozycja: „paszę soloną, którą rozwiewano łopatą i widłami” (rekomenduję). Alternatywa: „karmę zaprawioną solą, którą przewiewano łopatą i widłami”. Uzasadnienie: בְּלִיל חָמִיץ (lematy Strong 1098 i 2548) „pasza solona, zaprawiona”; רַחַת (lemat Strong 7371) „łopata”, מִזְרֶה (lemat Strong 4214) „widły”. הָאֲלָפִים וְהָעֲיָרִים עֹבְדֵי הָאֲדָמָה „woły i osły uprawiające ziemię”. Status: YELLOW.\n\n### YELLOW 54 — פְּלָגִים יִבְלֵי־מָיִם בְּיוֹם הֶרֶג רָב (werset dwudziesty piąty)\nPropozycja: „strumienie, potoki wód, w dniu wielkiej rzezi” (rekomenduję). Alternatywa: „potoki, strugi wód, w dniu wielkiego poboju”. Uzasadnienie: פְּלָגִים (lemat Strong 6388) i יִבְלֵי־מָיִם (lematy Strong 2988 i 4325) oba o wodach płynących; propozycja „strumienie, potoki”, alternatywa odwraca kolejność. הֶרֶג רָב (lematy Strong 2027 i 7227) „wielka rzeź”, בִּנְפֹל מִגְדָּלִים „gdy padną wieże”. Status: YELLOW.\n\n### YELLOW 55 — וְאוֹר הַחַמָּה יִהְיֶה שִׁבְעָתַיִם כְּאוֹר שִׁבְעַת הַיָּמִים (werset dwudziesty szósty)\nPropozycja: „światło słońca będzie siedmiokrotne, jak światło siedmiu dni” (rekomenduję). Alternatywa: „blask słońca będzie siedmiokrotny, jak blask siedmiu dni”. Uzasadnienie: שִׁבְעָתַיִם (lemat Strong 7659) „siedmiokrotnie”, שִׁבְעַת הַיָּמִים „siedmiu dni” — liczby słownie. חֲבֹשׁ יְהוָה אֶת־שֶׁבֶר עַמּוֹ „PAN opatrzy złamanie swego ludu”, מַחַץ מַכָּתוֹ יִרְפָּא „uleczy ranę po swoim ciosie”. Status: YELLOW.\n\n### YELLOW 56 — בֹּעֵר אַפּוֹ וְכֹבֶד מַשָּׂאָה (werset dwudziesty siódmy)\nPropozycja: „Jego gniew płonie i ciężkie jest brzemię” (rekomenduję). Alternatywa: „gniew Jego płonący i ciężkie wznoszenie dymu”. Uzasadnienie: מַשָּׂאָה (lemat Strong 4858) może znaczyć brzemię albo wznoszenie (dymu); propozycja „brzemię”, alternatywa „wznoszenie dymu” dopowiada dym, którego w hebrajskim nie ma wprost. שְׂפָתָיו מָלְאוּ זַעַם „wargi pełne oburzenia”, לְשׁוֹנוֹ כְּאֵשׁ אֹכָלֶת „język jak ogień pożerający”. Status: YELLOW.\n\n### YELLOW 57 — לַהֲנָפָה גוֹיִם בְּנָפַת שָׁוְא וְרֶסֶן מַתְעֶה (werset dwudziesty ósmy)\nPropozycja: „aby przesiewać narody sitem marności i włożyć w szczęki ludów wędzidło zwodzące” (rekomenduję). Alternatywa: „aby przesiać narody sitem próżności i w szczękach ludów umieścić wędzidło błędu”. Uzasadnienie: נָפָה (lemat Strong 5299) „sito”, שָׁוְא (lemat Strong 7723) „marność”; רֶסֶן מַתְעֶה (lematy Strong 7448 i 8582) „wędzidło zwodzące, prowadzące na manowce”. נַחַל שׁוֹטֵף עַד־צַוָּאר יֶחֱצֶה „potok zalewający, sięgający aż do szyi”. Status: YELLOW.\n\n### YELLOW 58 — כְּלֵיל הִתְקַדֶּשׁ־חָג וְשִׂמְחַת לֵבָב כַּהוֹלֵךְ בֶּחָלִיל (werset dwudziesty dziewiąty)\nPropozycja: „jak noc poświęcenia święta, a radość serca jak idącego przy flecie” (rekomenduję). Alternatywa: „jak w noc święta poświęconego, a wesołość serca jak u idącego z fletem”. Uzasadnienie: הִתְקַדֶּשׁ־חָג (lematy Strong 6942 i 2282) „poświęcenie święta”; חָלִיל (lemat Strong 2485) „flet”. הַר יְהוָה „góra PANA”, צוּר יִשְׂרָאֵל „Skała Izraela” bez dopisywania. Status: YELLOW.\n\n### YELLOW 59 — הוֹד קוֹלוֹ וְנַחַת זְרוֹעוֹ יַרְאֶה (werset trzydziesty)\nPropozycja: „majestat swego głosu i ukaże opadanie swego ramienia” (rekomenduję). Alternatywa: „wspaniałość głosu Jego i ukaże zstępowanie ramienia swego”. Uzasadnienie: הוֹד (lemat Strong 1935) „majestat”, נַחַת (lemat Strong 5183) „opadanie, spoczywanie” ramienia; נֶפֶץ (lemat Strong 5311) „roztrzaskanie, burza”, זֶרֶם (lemat Strong 2230) „ulewa”, אֶבֶן בָּרָד „grad”. Status: YELLOW.\n\n### YELLOW 60 — כֹּל מַעֲבַר מַטֵּה מוּסָדָה אֲשֶׁר יָנִיחַ יְהוָה עָלָיו (werset trzydziesty drugi)\nPropozycja: „każde przejście wyznaczonej laski, którą PAN spuści na niego” (rekomenduję). Alternatywa: „każdy cios laski wyznaczonej, którą PAN na niego opuści”. Uzasadnienie: מַעֲבַר (lemat Strong 4569) „przejście”, מַטֵּה מוּסָדָה (lematy Strong 4294 i 4145) „laska wyznaczona, ustanowiona”; propozycja trzyma „przejście”, alternatywa „cios”. בְּתֻפִּים וּבְכִנֹּרוֹת „przy bębnach i lirach”, מִלְחֲמוֹת תְּנוּפָה „walki potrząsania”. Status: YELLOW.\n\n### YELLOW 61 — נִלְחַם־[ketiw: ב/ה] בָּם (werset trzydziesty drugi)\nPropozycja: „będzie z nimi walczył” (rekomenduję). Alternatywa: „walczyć będzie z nimi”. Uzasadnienie: Zapis ketiw/qere: ketiw ב/ה „z nią” (przyimek z zaimkiem żeńskim, morfologia HR/Sp3fs), qere בָּם „z nimi” (HR/Sp3mp); Przekład idzie za qere, więc podmiotem walki są Asyryjczycy w liczbie mnogiej, nie Asyria jako „ona”. Status: YELLOW.\n\n### YELLOW 62 — גַּם־[ketiw: הוא] הִיא לַמֶּלֶךְ הוּכָן (werset trzydziesty trzeci)\nPropozycja: „także ono dla króla jest przygotowane” (rekomenduję). Alternatywa: „także dla króla przygotowane jest ono”. Uzasadnienie: Zapis ketiw/qere: ketiw הוא „on” (lemat Strong 1931, HPp3ms), qere הִיא „ona, ono” (HPp3fs), odnoszące się do תָּפְתֶּה Tofet; Przekład idzie za qere. תָּפְתֶּה (lemat Strong 8613) nazwę Tofet oddano bez wyjaśniania; מְדֻרָתָהּ „jego stos”, נִשְׁמַת יְהוָה כְּנַחַל גָּפְרִית „tchnienie PANA jak potok siarki”. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.30.1",
+      "id": "refl.ISA.30",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Moc jest w ciszy i ufności, nie w szybkich koniach; PAN czeka, aby okazać łaskę. Pytania: Co w tym rozdziale Bóg mówi do mojego serca? Gdzie szukam schronienia zamiast ufać PANU? Jaki jeden krok posłuszeństwa mogę uczynić dziś? Gest na dziś: zatrzymaj się w ciszy, przeczytaj rozdział jeszcze raz i powierz PANU jedną sprawę, którą próbowałeś rozwiązać własną siłą. Modlitwa: PANIE, naucz mnie ufać Tobie i słuchać Twojego słowa. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się biadaniem nad synami buntowniczymi, którzy schodzą do Egiptu, nie pytając ust PANA, i niosą skarby przez ziemię ucisku do ludu, który nie pomoże. Każą widzącym nie patrzeć i prorokom mówić rzeczy gładkie, a Świętego Izraela chcą usunąć sprzed oblicza. W środku stoi słowo o powrocie i odpoczynku, ciszy i ufności oraz szczęśliwych oczekujących PANA. Potem nauczyciele nie są już ukryci, głos za plecami pokazuje drogę, deszcz pada na ziarno, a światło słońca staje się siedmiokrotne. Kończy imię PANA przychodzące z daleka i Tofet przygotowane od dawna.\n\nPytania: Czy schodzę po pomoc tam, gdzie nie pytałem ust PANA? Czy wolę rzeczy gładkie od tego, co prawe? Czy w ciszy i ufności szukam mocy?\n\nGest na dziś: Nazwij dziś jeden „Egipt”, na którym się opierasz, i jeden krok powrotu i odpoczynku.\n\nModlitwa: Panie, naucz mnie wracać do Ciebie i odpoczywać w ciszy i ufności. Gdy zboczę w prawo albo w lewo, daj mi usłyszeć słowo za mną: To jest droga, idźcie nią. Amen.\n\n---"
     }
   ],
   "variants": [],

@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 38",
   "expectedVerseCount": 22,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.55.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA30-ISA39"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/38/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/38/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Pismo Ezechiasza po chorobie",
+      "title": "Choroba Ezechiasza i słowo o śmierci",
       "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Odpowiedź PANA: piętnaście lat i znak cienia",
+      "startVerse": 4,
+      "endVerse": 8
+    },
+    {
+      "title": "Pismo Ezechiasza: bramy Szeolu",
+      "startVerse": 9,
+      "endVerse": 14
+    },
+    {
+      "title": "Pismo Ezechiasza: żywy wysławia PANA",
+      "startVerse": 15,
+      "endVerse": 20
+    },
+    {
+      "title": "Placek figowy i pytanie o znak",
+      "startVerse": 21,
       "endVerse": 22
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.38.1",
       "number": 1,
-      "text": "W tych dniach Ezechiasz zachorował śmiertelnie. Przyszedł do niego prorok Izajasz, syn Amosa, i powiedział: Tak mówi PAN: Uporządkuj swój dom, bo umrzesz i nie będziesz żył.",
+      "text": "W owych dniach Ezechiasz zachorował na śmierć. I przyszedł do niego Izajasz, syn Amosa, prorok, i powiedział do niego: Tak mówi PAN: Uporządkuj swój dom, bo umrzesz i nie będziesz żył.",
       "sourceRefs": [
         "orig.ISA.38.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.38.2",
       "number": 2,
-      "text": "Ezechiasz odwrócił twarz do ściany i modlił się do PANA,",
+      "text": "I Ezechiasz odwrócił swoją twarz do ściany, i modlił się do PANA.",
       "sourceRefs": [
         "orig.ISA.38.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.38.3",
       "number": 3,
-      "text": "mówiąc: Ach, PANIE, wspomnij, proszę, że chodziłem przed Tobą w prawdzie i całym sercem i czyniłem to, co dobre w Twoich oczach. I zapłakał Ezechiasz wielkim płaczem.",
+      "text": "I powiedział: Ach, PANIE, wspomnij, proszę, że chodziłem przed Tobą w prawdzie i całym sercem i czyniłem to, co dobre w Twoich oczach. I Ezechiasz zapłakał wielkim płaczem.",
       "sourceRefs": [
         "orig.ISA.38.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.38.4",
       "number": 4,
-      "text": "Wtedy słowo PANA doszło do Izajasza, mówiąc:",
+      "text": "I doszło słowo PANA do Izajasza, mówiąc:",
       "sourceRefs": [
         "orig.ISA.38.4"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.38.6",
       "number": 6,
-      "text": "I ocalę cię z ręki króla Asyrii, ciebie i to miasto, i osłonię to miasto.",
+      "text": "I z ręki króla Asyrii wybawię ciebie i to miasto, i osłonię to miasto.",
       "sourceRefs": [
         "orig.ISA.38.6"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.38.12",
       "number": 12,
-      "text": "Moje mieszkanie zerwano i zwinięto ode mnie jak namiot pasterza; zwinąłem jak tkacz swoje życie, od osnowy mnie odcięto; od dnia do nocy kończysz ze mną.",
+      "text": "Moje pokolenie zerwano i zwinięto ode mnie jak namiot pasterza; zwinąłem jak tkacz moje życie, od osnowy mnie odetnie; od dnia do nocy kończysz ze mną.",
       "sourceRefs": [
         "orig.ISA.38.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.38.13",
       "number": 13,
-      "text": "Uspokoiłem się aż do rana; jak lew, tak łamie wszystkie moje kości; od dnia do nocy kończysz ze mną.",
+      "text": "Wyciszyłem się aż do rana; jak lew, tak łamie wszystkie moje kości; od dnia do nocy kończysz ze mną.",
       "sourceRefs": [
         "orig.ISA.38.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.38.14",
       "number": 14,
-      "text": "Jak jaskółka i żuraw tak świergoczę, grucham jak gołębica; moje oczy słabną, patrząc w górę: Panie, jestem uciśniony, bądź moim poręczycielem.",
+      "text": "Jak jaskółka, jak żuraw, tak świergoczę, grucham jak gołębica; słabną moje oczy, patrząc w górę: Panie, ucisk jest dla mnie, bądź moim poręczycielem.",
       "sourceRefs": [
         "orig.ISA.38.14"
       ]
@@ -146,7 +166,7 @@
     {
       "id": "ISA.38.15",
       "number": 15,
-      "text": "Cóż powiem? On mi powiedział i On sam uczynił. Będę chodził powoli przez wszystkie moje lata w goryczy mojej duszy.",
+      "text": "Cóż powiem? I On mi powiedział, i On sam uczynił. Będę chodził powoli przez wszystkie moje lata w goryczy mojej duszy.",
       "sourceRefs": [
         "orig.ISA.38.15"
       ]
@@ -154,7 +174,7 @@
     {
       "id": "ISA.38.16",
       "number": 16,
-      "text": "Panie, przez to żyją, i w tym wszystkim jest życie mojego ducha; uzdrowisz mnie i ożywisz mnie.",
+      "text": "Panie, przez nie żyją i we wszystkim w nich jest życie mojego ducha; uzdrowisz mnie i ożywisz mnie.",
       "sourceRefs": [
         "orig.ISA.38.16"
       ]
@@ -162,7 +182,7 @@
     {
       "id": "ISA.38.17",
       "number": 17,
-      "text": "Oto dla pokoju miałem wielką gorycz, a Ty z miłości do mojej duszy ocaliłeś ją od dołu zniszczenia, bo rzuciłeś za swoje plecy wszystkie moje grzechy.",
+      "text": "Oto dla pokoju była mi gorzka gorycz, a Ty przylgnąłeś do mojej duszy, ocalając ją od dołu zagłady, bo rzuciłeś za swoje plecy wszystkie moje grzechy.",
       "sourceRefs": [
         "orig.ISA.38.17"
       ]
@@ -170,7 +190,7 @@
     {
       "id": "ISA.38.18",
       "number": 18,
-      "text": "Bo Szeol Cię nie wysławia, śmierć Cię nie chwali; ci, którzy schodzą do dołu, nie czekają na Twoją wierność.",
+      "text": "Bo Szeol Cię nie wysławia, śmierć Cię nie chwali; schodzący do dołu nie wyczekują Twojej wierności.",
       "sourceRefs": [
         "orig.ISA.38.18"
       ]
@@ -178,7 +198,7 @@
     {
       "id": "ISA.38.19",
       "number": 19,
-      "text": "Żywy, żywy — on Cię wysławia, jak ja dzisiaj; ojciec opowiada synom o Twojej wierności.",
+      "text": "Żywy, żywy, on Cię wysławia, jak ja dziś; ojciec opowiada synom Twoją wierność.",
       "sourceRefs": [
         "orig.ISA.38.19"
       ]
@@ -186,7 +206,7 @@
     {
       "id": "ISA.38.20",
       "number": 20,
-      "text": "PAN mnie zbawi, a my będziemy grać na strunach przez wszystkie dni naszego życia w domu PANA.",
+      "text": "PAN jest ku mojemu zbawieniu, a my będziemy grać na strunach przez wszystkie dni naszego życia w domu PANA.",
       "sourceRefs": [
         "orig.ISA.38.20"
       ]
@@ -194,7 +214,7 @@
     {
       "id": "ISA.38.21",
       "number": 21,
-      "text": "Izajasz powiedział: Niech wezmą placek figowy i przyłożą na wrzód, a wyzdrowieje.",
+      "text": "I Izajasz powiedział: Niech wezmą placek figowy i przyłożą na wrzód, a wyzdrowieje.",
       "sourceRefs": [
         "orig.ISA.38.21"
       ]
@@ -202,7 +222,7 @@
     {
       "id": "ISA.38.22",
       "number": 22,
-      "text": "Ezechiasz powiedział: Jaki jest znak, że pójdę do domu PANA?",
+      "text": "I Ezechiasz powiedział: Jaki jest znak, że pójdę do domu PANA?",
       "sourceRefs": [
         "orig.ISA.38.22"
       ]
@@ -212,126 +232,126 @@
     {
       "id": "orig.ISA.38.1",
       "verseNumber": 1,
-      "text": "בַּיָּמִים הָהֵם חָלָה חִזְקִיָּהוּ לָמוּת וַיָּבוֹא אֵלָיו יְשַׁעְיָהוּ בֶן ־ אָמוֹץ הַנָּבִיא וַיֹּאמֶר אֵלָיו כֹּֽה ־ אָמַר יְהוָה צַו לְבֵיתֶךָ כִּי מֵת אַתָּה וְלֹא תִֽחְיֶֽה ׃ bayāmiym hāhēm ḥālāh ḥizəqiyāhw lāmwt wayābwō’ ’ēlāyw yəša‘əyāhw ben - ’āmwōṣ hanābiy’ wayō’mer ’ēlāyw kōh - ’āmar yəhwāh ṣaw ləbēytekā kiy mēt ’atāh wəlō’ tiḥəyeh . Lematy: בַּיָּמִים (3117); הָהֵם (1992); חָלָה (2470 a); חִזְקִיָּהוּ (2396); לָמוּת (4191); וַיָּבוֹא (935); אֵלָיו (413); יְשַׁעְיָהוּ (3470 a); בֶן (1121 a); אָמוֹץ (531); הַנָּבִיא (5030); וַיֹּאמֶר (559); אֵלָיו (413); כֹּֽה (3541); אָמַר (559); יְהוָה (3068); צַו (6680); לְבֵיתֶךָ (1004 b); כִּי (3588 a); מֵת (4191); אַתָּה (859 a); וְלֹא (3808); תִֽחְיֶֽה (2421)."
+      "text": "בַּיָּמִ֣ים הָהֵ֔ם חָלָ֥ה חִזְקִיָּ֖הוּ לָמ֑וּת וַיָּב֣וֹא אֵ֠לָיו יְשַׁעְיָ֨הוּ בֶן־אָמ֜וֹץ הַנָּבִ֗יא וַיֹּ֨אמֶר אֵלָ֜יו כֹּֽה־אָמַ֤ר יְהוָה֙ צַ֣ו לְבֵיתֶ֔ךָ כִּ֛י מֵ֥ת אַתָּ֖ה וְלֹ֥א תִֽחְיֶֽה ׃ Lematy: בַּיָּמִ֣ים (b/3117; HRd/Ncmpa); הָהֵ֔ם (d/1992; HTd/Pp3mp); חָלָ֥ה (2470 a; HVqp3ms); חִזְקִיָּ֖הוּ (2396; HNp); לָמ֑וּת (l/4191; HR/Vqc); וַיָּב֣וֹא (c/935; HC/Vqw3ms); אֵ֠לָיו (413; HR/Sp3ms); יְשַׁעְיָ֨הוּ (3470 a; HNp); בֶן (1121 a; HNcmsc); אָמ֜וֹץ (531; HNp); הַנָּבִ֗יא (d/5030; HTd/Ncmsa); וַיֹּ֨אמֶר (c/559; HC/Vqw3ms); אֵלָ֜יו (413; HR/Sp3ms); כֹּֽה (3541; HD); אָמַ֤ר (559; HVqp3ms); יְהוָה֙ (3068; HNp); צַ֣ו (6680; HVpv2ms); לְבֵיתֶ֔ךָ (l/1004 b; HR/Ncmsc/Sp2ms); כִּ֛י (3588 a; HC); מֵ֥ת (4191; HVqrmsa); אַתָּ֖ה (859 a; HPp2ms); וְלֹ֥א (c/3808; HC/Tn); תִֽחְיֶֽה (2421; HVqi2ms)."
     },
     {
       "id": "orig.ISA.38.2",
       "verseNumber": 2,
-      "text": "וַיַּסֵּב חִזְקִיָּהוּ פָּנָיו אֶל ־ הַקִּיר וַיִּתְפַּלֵּל אֶל ־ יְהוָֽה ׃ wayasēb ḥizəqiyāhw pānāyw ’el - haqiyr wayitəpalēl ’el - yəhwāh . Lematy: וַיַּסֵּב (5437); חִזְקִיָּהוּ (2396); פָּנָיו (6440); אֶל (413); הַקִּיר (7023); וַיִּתְפַּלֵּל (6419); אֶל (413); יְהוָֽה (3068)."
+      "text": "וַיַּסֵּ֧ב חִזְקִיָּ֛הוּ פָּנָ֖יו אֶל־הַקִּ֑יר וַיִּתְפַּלֵּ֖ל אֶל־יְהוָֽה ׃ Lematy: וַיַּסֵּ֧ב (c/5437; HC/Vhw3ms); חִזְקִיָּ֛הוּ (2396; HNp); פָּנָ֖יו (6440; HNcbpc/Sp3ms); אֶל (413; HR); הַקִּ֑יר (d/7023; HTd/Ncmsa); וַיִּתְפַּלֵּ֖ל (c/6419; HC/Vtw3ms); אֶל (413; HR); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.38.3",
       "verseNumber": 3,
-      "text": "וַיֹּאמַר אָנָּה יְהוָה זְכָר ־ נָא אֵת אֲשֶׁר הִתְהַלַּכְתִּי לְפָנֶיךָ בֶּֽאֱמֶת וּבְלֵב שָׁלֵם וְהַטּוֹב בְּעֵינֶיךָ עָשִׂיתִי וַיֵּבְךְּ חִזְקִיָּהוּ בְּכִי גָדֽוֹל ׃ wayō’mar ’ānāh yəhwāh zəkār - nā’ ’ēt ’ăšer hitəhalakətiy ləpāneykā be’ĕmet wbəlēb šālēm wəhaṭwōb bə‘ēyneykā ‘āšiytiy wayēbəkə ḥizəqiyāhw bəkiy gādwōl . Lematy: וַיֹּאמַר (559); אָנָּה (577); יְהוָה (3068); זְכָר (2142); נָא (4994); אֵת (853); אֲשֶׁר (834 a); הִתְהַלַּכְתִּי (1980); לְפָנֶיךָ (6440); בֶּֽאֱמֶת (571); וּבְלֵב (b/3820 a); שָׁלֵם (8003); וְהַטּוֹב (d/2896 a); בְּעֵינֶיךָ (5869 a); עָשִׂיתִי (6213 a); וַיֵּבְךְּ (1058); חִזְקִיָּהוּ (2396); בְּכִי (1058); גָדֽוֹל (1419 a)."
+      "text": "וַיֹּאמַ֗ר אָנָּ֤ה יְהוָה֙ זְכָר־נָ֞א אֵ֣ת אֲשֶׁ֧ר הִתְהַלַּ֣כְתִּי לְפָנֶ֗יךָ בֶּֽאֱמֶת֙ וּבְלֵ֣ב שָׁלֵ֔ם וְהַטּ֥וֹב בְּעֵינֶ֖יךָ עָשִׂ֑יתִי וַיֵּ֥בְךְּ חִזְקִיָּ֖הוּ בְּכִ֥י גָדֽוֹל ׃ ס Lematy: וַיֹּאמַ֗ר (c/559; HC/Vqw3ms); אָנָּ֤ה (577; HTj); יְהוָה֙ (3068; HNp); זְכָר (2142; HVqv2ms); נָ֞א (4994; HTe); אֵ֣ת (853; HTo); אֲשֶׁ֧ר (834 a; HTr); הִתְהַלַּ֣כְתִּי (1980; HVtp1cs); לְפָנֶ֗יךָ (l/6440; HR/Ncbpc/Sp2ms); בֶּֽאֱמֶת֙ (b/571; HR/Ncfsa); וּבְלֵ֣ב (c/b/3820 a; HC/R/Ncmsa); שָׁלֵ֔ם (8003; HAamsa); וְהַטּ֥וֹב (c/d/2896 a; HC/Td/Aamsa); בְּעֵינֶ֖יךָ (b/5869 a; HR/Ncbdc/Sp2ms); עָשִׂ֑יתִי (6213 a; HVqp1cs); וַיֵּ֥בְךְּ (c/1058; HC/Vqw3ms); חִזְקִיָּ֖הוּ (2396; HNp); בְּכִ֥י (1058; HNcmsa); גָדֽוֹל (1419 a; HAamsa)."
     },
     {
       "id": "orig.ISA.38.4",
       "verseNumber": 4,
-      "text": "וַֽיְהִי דְּבַר ־ יְהוָה אֶֽל ־ יְשַׁעְיָהוּ לֵאמֹֽר ׃ wayəhiy dəbar - yəhwāh ’el - yəša‘əyāhw lē’mōr . Lematy: וַֽיְהִי (1961); דְּבַר (1697); יְהוָה (3068); אֶֽל (413); יְשַׁעְיָהוּ (3470 a); לֵאמֹֽר (559)."
+      "text": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶֽל־יְשַׁעְיָ֖הוּ לֵאמֹֽר ׃ Lematy: וַֽיְהִי֙ (c/1961; HC/Vqw3ms); דְּבַר (1697; HNcmsc); יְהוָ֔ה (3068; HNp); אֶֽל (413; HR); יְשַׁעְיָ֖הוּ (3470 a; HNp); לֵאמֹֽר (l/559; HR/Vqc)."
     },
     {
       "id": "orig.ISA.38.5",
       "verseNumber": 5,
-      "text": "הָלוֹךְ וְאָמַרְתָּ אֶל ־ חִזְקִיָּהוּ כֹּֽה ־ אָמַר יְהוָה אֱלֹהֵי דָּוִד אָבִיךָ שָׁמַעְתִּי אֶת ־ תְּפִלָּתֶךָ רָאִיתִי אֶת ־ דִּמְעָתֶךָ הִנְנִי יוֹסִף עַל ־ יָמֶיךָ חֲמֵשׁ עֶשְׂרֵה שָׁנָֽה ׃ hālwōkə wə’āmarətā ’el - ḥizəqiyāhw kōh - ’āmar yəhwāh ’ĕlōhēy dāwid ’ābiykā šāma‘ətiy ’et - təpilātekā rā’iytiy ’et - dimə‘ātekā hinəniy ywōsip ‘al - yāmeykā ḥămēš ‘ešərēh šānāh . Lematy: הָלוֹךְ (1980); וְאָמַרְתָּ (559); אֶל (413); חִזְקִיָּהוּ (2396); כֹּֽה (3541); אָמַר (559); יְהוָה (3068); אֱלֹהֵי (430); דָּוִד (1732); אָבִיךָ (1); שָׁמַעְתִּי (8085); אֶת (853); תְּפִלָּתֶךָ (8605); רָאִיתִי (7200); אֶת (853); דִּמְעָתֶךָ (1832); הִנְנִי (2005); יוֹסִף (3254); עַל (5921 a); יָמֶיךָ (3117); חֲמֵשׁ (2568); עֶשְׂרֵה (6240); שָׁנָֽה (8141)."
+      "text": "הָל֞וֹךְ וְאָמַרְתָּ֣ אֶל־חִזְקִיָּ֗הוּ כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵי֙ דָּוִ֣ד אָבִ֔יךָ שָׁמַ֨עְתִּי֙ אֶת־תְּפִלָּתֶ֔ךָ רָאִ֖יתִי אֶת־דִּמְעָתֶ֑ךָ הִנְנִי֙ יוֹסִ֣ף עַל־יָמֶ֔יךָ חֲמֵ֥שׁ עֶשְׂרֵ֖ה שָׁנָֽה ׃ Lematy: הָל֞וֹךְ (1980; HVqa); וְאָמַרְתָּ֣ (c/559; HC/Vqq2ms); אֶל (413; HR); חִזְקִיָּ֗הוּ (2396; HNp); כֹּֽה (3541; HD); אָמַ֤ר (559; HVqp3ms); יְהוָה֙ (3068; HNp); אֱלֹהֵי֙ (430; HNcmpc); דָּוִ֣ד (1732; HNp); אָבִ֔יךָ (1; HNcmsc/Sp2ms); שָׁמַ֨עְתִּי֙ (8085; HVqp1cs); אֶת (853; HTo); תְּפִלָּתֶ֔ךָ (8605; HNcfsc/Sp2ms); רָאִ֖יתִי (7200; HVqp1cs); אֶת (853; HTo); דִּמְעָתֶ֑ךָ (1832; HNcfsc/Sp2ms); הִנְנִי֙ (2005; HTm/Sp1cs); יוֹסִ֣ף (3254; HVhi3ms); עַל (5921 a; HR); יָמֶ֔יךָ (3117; HNcmpc/Sp2ms); חֲמֵ֥שׁ (2568; HAcfsa); עֶשְׂרֵ֖ה (6240; HAcfsa); שָׁנָֽה (8141; HNcfsa)."
     },
     {
       "id": "orig.ISA.38.6",
       "verseNumber": 6,
-      "text": "וּמִכַּף מֶֽלֶךְ ־ אַשּׁוּר אַצִּילְךָ וְאֵת הָעִיר הַזֹּאת וְגַנּוֹתִי עַל ־ הָעִיר הַזֹּֽאת ׃ wmikap melekə - ’ašwr ’aṣiyləkā wə’ēt hā‘iyr hazō’t wəganwōtiy ‘al - hā‘iyr hazō’t . Lematy: וּמִכַּף (m/3709); מֶֽלֶךְ (4428); אַשּׁוּר (804); אַצִּילְךָ (5337); וְאֵת (853); הָעִיר (5892 b); הַזֹּאת (2063); וְגַנּוֹתִי (1598); עַל (5921 a); הָעִיר (5892 b); הַזֹּֽאת (2063)."
+      "text": "וּמִכַּ֤ף מֶֽלֶךְ־אַשּׁוּר֙ אַצִּ֣ילְךָ֔ וְאֵ֖ת הָעִ֣יר הַזֹּ֑את וְגַנּוֹתִ֖י עַל־הָעִ֥יר הַזֹּֽאת ׃ Lematy: וּמִכַּ֤ף (c/m/3709; HC/R/Ncfsc); מֶֽלֶךְ (4428; HNcmsc); אַשּׁוּר֙ (804; HNp); אַצִּ֣ילְךָ֔ (5337; HVhi1cs/Sp2ms); וְאֵ֖ת (c/853; HC/To); הָעִ֣יר (d/5892 b; HTd/Ncfsa); הַזֹּ֑את (d/2063; HTd/Pdxfs); וְגַנּוֹתִ֖י (c/1598; HC/Vqq1cs); עַל (5921 a; HR); הָעִ֥יר (d/5892 b; HTd/Ncfsa); הַזֹּֽאת (d/2063; HTd/Pdxfs)."
     },
     {
       "id": "orig.ISA.38.7",
       "verseNumber": 7,
-      "text": "וְזֶה ־ לְּךָ הָאוֹת מֵאֵת יְהוָה אֲשֶׁר יַעֲשֶׂה יְהוָה אֶת ־ הַדָּבָר הַזֶּה אֲשֶׁר דִּבֵּֽר ׃ wəzeh - ləkā hā’wōt mē’ēt yəhwāh ’ăšer ya‘ăšeh yəhwāh ’et - hadābār hazeh ’ăšer dibēr . Lematy: וְזֶה (2088); לְּךָ (l); הָאוֹת (226); מֵאֵת (854); יְהוָה (3068); אֲשֶׁר (834 a); יַעֲשֶׂה (6213 a); יְהוָה (3068); אֶת (853); הַדָּבָר (1697); הַזֶּה (2088); אֲשֶׁר (834 a); דִּבֵּֽר (1696)."
+      "text": "וְזֶה־לְּךָ֥ הָא֖וֹת מֵאֵ֣ת יְהוָ֑ה אֲשֶׁר֙ יַעֲשֶׂ֣ה יְהוָ֔ה אֶת־הַדָּבָ֥ר הַזֶּ֖ה אֲשֶׁ֥ר דִּבֵּֽר ׃ Lematy: וְזֶה (c/2088; HC/Pdxms); לְּךָ֥ (l; HR/Sp2ms); הָא֖וֹת (d/226; HTd/Ncbsa); מֵאֵ֣ת (m/854; HR/R); יְהוָ֑ה (3068; HNp); אֲשֶׁר֙ (834 a; HTr); יַעֲשֶׂ֣ה (6213 a; HVqi3ms); יְהוָ֔ה (3068; HNp); אֶת (853; HTo); הַדָּבָ֥ר (d/1697; HTd/Ncmsa); הַזֶּ֖ה (d/2088; HTd/Pdxms); אֲשֶׁ֥ר (834 a; HTr); דִּבֵּֽר (1696; HVpp3ms)."
     },
     {
       "id": "orig.ISA.38.8",
       "verseNumber": 8,
-      "text": "הִנְנִי מֵשִׁיב אֶת ־ צֵל הַֽמַּעֲלוֹת אֲשֶׁר יָרְדָה בְמַעֲלוֹת אָחָז בַּשֶּׁמֶשׁ אֲחֹרַנִּית עֶשֶׂר מַעֲלוֹת וַתָּשָׁב הַשֶּׁמֶשׁ עֶשֶׂר מַעֲלוֹת בַּֽמַּעֲלוֹת אֲשֶׁר יָרָֽדָה ׃ hinəniy mēšiyb ’et - ṣēl hama‘ălwōt ’ăšer yārədāh bəma‘ălwōt ’āḥāz bašemeš ’ăḥōraniyt ‘ešer ma‘ălwōt watāšāb hašemeš ‘ešer ma‘ălwōt bama‘ălwōt ’ăšer yārādāh . Lematy: הִנְנִי (2005); מֵשִׁיב (7725); אֶת (853); צֵל (6738); הַֽמַּעֲלוֹת (4609 b); אֲשֶׁר (834 a); יָרְדָה (3381); בְמַעֲלוֹת (4609 b); אָחָז (271); בַּשֶּׁמֶשׁ (8121); אֲחֹרַנִּית (322); עֶשֶׂר (6235); מַעֲלוֹת (4609 b); וַתָּשָׁב (7725); הַשֶּׁמֶשׁ (8121); עֶשֶׂר (6235); מַעֲלוֹת (4609 b); בַּֽמַּעֲלוֹת (4609 b); אֲשֶׁר (834 a); יָרָֽדָה (3381)."
+      "text": "הִנְנִ֣י מֵשִׁ֣יב אֶת־צֵ֣ל הַֽמַּעֲל֡וֹת אֲשֶׁ֣ר יָרְדָה֩ בְמַעֲל֨וֹת אָחָ֥ז בַּשֶּׁ֛מֶשׁ אֲחֹרַנִּ֖ית עֶ֣שֶׂר מַעֲל֑וֹת וַתָּ֤שָׁב הַשֶּׁ֨מֶשׁ֙ עֶ֣שֶׂר מַעֲל֔וֹת בַּֽמַּעֲל֖וֹת אֲשֶׁ֥ר יָרָֽדָה ׃ ס Lematy: הִנְנִ֣י (2005; HTm/Sp1cs); מֵשִׁ֣יב (7725; HVhrmsa); אֶת (853; HTo); צֵ֣ל (6738; HNcmsc); הַֽמַּעֲל֡וֹת (d/4609 b; HTd/Ncfpa); אֲשֶׁ֣ר (834 a; HTr); יָרְדָה֩ (3381; HVqp3fs); בְמַעֲל֨וֹת (b/4609 b; HR/Ncfpc); אָחָ֥ז (271; HNp); בַּשֶּׁ֛מֶשׁ (b/8121; HRd/Ncbsa); אֲחֹרַנִּ֖ית (322; HD); עֶ֣שֶׂר (6235; HAcfsa); מַעֲל֑וֹת (4609 b; HNcfpa); וַתָּ֤שָׁב (c/7725; HC/Vqw3fs); הַשֶּׁ֨מֶשׁ֙ (d/8121; HTd/Ncbsa); עֶ֣שֶׂר (6235; HAcfsa); מַעֲל֔וֹת (4609 b; HNcfpa); בַּֽמַּעֲל֖וֹת (b/4609 b; HRd/Ncfpa); אֲשֶׁ֥ר (834 a; HTr); יָרָֽדָה (3381; HVqp3fs)."
     },
     {
       "id": "orig.ISA.38.9",
       "verseNumber": 9,
-      "text": "מִכְתָּב לְחִזְקִיָּהוּ מֶֽלֶךְ ־ יְהוּדָה בַּחֲלֹתוֹ וַיְחִי מֵחָלְיֽוֹ ׃ mikətāb ləḥizəqiyāhw melekə - yəhwdāh baḥălōtwō wayəḥiy mēḥāləywō . Lematy: מִכְתָּב (4385); לְחִזְקִיָּהוּ (2396); מֶֽלֶךְ (4428); יְהוּדָה (3063); בַּחֲלֹתוֹ (2470 a); וַיְחִי (2421); מֵחָלְיֽוֹ (2483)."
+      "text": "מִכְתָּ֖ב לְחִזְקִיָּ֣הוּ מֶֽלֶךְ־יְהוּדָ֑ה בַּחֲלֹת֕וֹ וַיְחִ֖י מֵחָלְיֽוֹ ׃ Lematy: מִכְתָּ֖ב (4385; HNcmsa); לְחִזְקִיָּ֣הוּ (l/2396; HR/Np); מֶֽלֶךְ (4428; HNcmsc); יְהוּדָ֑ה (3063; HNp); בַּחֲלֹת֕וֹ (b/2470 a; HR/Vqc/Sp3ms); וַיְחִ֖י (c/2421; HC/Vqw3ms); מֵחָלְיֽוֹ (m/2483; HR/Ncmsc/Sp3ms)."
     },
     {
       "id": "orig.ISA.38.10",
       "verseNumber": 10,
-      "text": "אֲנִי אָמַרְתִּי בִּדְמִי יָמַי אֵלֵכָה בְּשַׁעֲרֵי שְׁאוֹל פֻּקַּדְתִּי יֶתֶר שְׁנוֹתָֽי ׃ ’ăniy ’āmarətiy bidəmiy yāmay ’ēlēkāh bəša‘ărēy šə’wōl puqadətiy yeter šənwōtāy . Lematy: אֲנִי (589); אָמַרְתִּי (559); בִּדְמִי (1824); יָמַי (3117); אֵלֵכָה (3212); בְּשַׁעֲרֵי (8179); שְׁאוֹל (7585); פֻּקַּדְתִּי (6485 a); יֶתֶר (3499 a); שְׁנוֹתָֽי (8141)."
+      "text": "אֲנִ֣י אָמַ֗רְתִּי בִּדְמִ֥י יָמַ֛י אֵלֵ֖כָה בְּשַׁעֲרֵ֣י שְׁא֑וֹל פֻּקַּ֖דְתִּי יֶ֥תֶר שְׁנוֹתָֽי ׃ Lematy: אֲנִ֣י (589; HPp1cs); אָמַ֗רְתִּי (559; HVqp1cs); בִּדְמִ֥י (b/1824; HR/Ncmsc); יָמַ֛י (3117; HNcmpc/Sp1cs); אֵלֵ֖כָה (3212; HVqi1cs); בְּשַׁעֲרֵ֣י (b/8179; HR/Ncmpc); שְׁא֑וֹל (7585; HNp); פֻּקַּ֖דְתִּי (6485 a; HVPp1cs); יֶ֥תֶר (3499 a; HNcmsc); שְׁנוֹתָֽי (8141; HNcfpc/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.11",
       "verseNumber": 11,
-      "text": "אָמַרְתִּי לֹא ־ אֶרְאֶה יָהּ יָהּ בְּאֶרֶץ הַחַיִּים לֹא ־ אַבִּיט אָדָם עוֹד עִם ־ יוֹשְׁבֵי חָֽדֶל ׃ ’āmarətiy lō’ - ’erə’eh yāh yāh bə’ereṣ haḥayiym lō’ - ’abiyṭ ’ādām ‘wōd ‘im - ywōšəbēy ḥādel . Lematy: אָמַרְתִּי (559); לֹא (3808); אֶרְאֶה (7200); יָהּ (3050); יָהּ (3050); בְּאֶרֶץ (776); הַחַיִּים (2416 a); לֹא (3808); אַבִּיט (5027); אָדָם (120); עוֹד (5750); עִם (5973 a); יוֹשְׁבֵי (3427); חָֽדֶל (2309)."
+      "text": "אָמַ֨רְתִּי֙ לֹא־אֶרְאֶ֣ה יָ֔הּ יָ֖הּ בְּאֶ֣רֶץ הַחַיִּ֑ים לֹא־אַבִּ֥יט אָדָ֛ם ע֖וֹד עִם־י֥וֹשְׁבֵי חָֽדֶל ׃ Lematy: אָמַ֨רְתִּי֙ (559; HVqp1cs); לֹא (3808; HTn); אֶרְאֶ֣ה (7200; HVqi1cs); יָ֔הּ (3050; HNp); יָ֖הּ (3050; HNp); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); הַחַיִּ֑ים (d/2416 a; HTd/Aampa); לֹא (3808; HTn); אַבִּ֥יט (5027; HVhi1cs); אָדָ֛ם (120; HNcmsa); ע֖וֹד (5750; HD); עִם (5973 a; HR); י֥וֹשְׁבֵי (3427; HVqrmpc); חָֽדֶל (2309; HNcmsa)."
     },
     {
       "id": "orig.ISA.38.12",
       "verseNumber": 12,
-      "text": "דּוֹרִי נִסַּע וְנִגְלָה מִנִּי כְּאֹהֶל רֹעִי קִפַּדְתִּי כָאֹרֵג חַיַּי מִדַּלָּה יְבַצְּעֵנִי מִיּוֹם עַד ־ לַיְלָה תַּשְׁלִימֵֽנִי ׃ dwōriy nisa‘ wənigəlāh miniy kə’ōhel rō‘iy qipadətiy kā’ōrēg ḥayay midalāh yəbaṣə‘ēniy miywōm ‘ad - layəlāh tašəliymēniy . Lematy: דּוֹרִי (1755); נִסַּע (5265); וְנִגְלָה (1540); מִנִּי (4480 a); כְּאֹהֶל (168); רֹעִי (7473); קִפַּדְתִּי (7088); כָאֹרֵג (707); חַיַּי (2416 e); מִדַּלָּה (1803 a); יְבַצְּעֵנִי (1214); מִיּוֹם (3117); עַד (5704); לַיְלָה (3915); תַּשְׁלִימֵֽנִי (7999 a)."
+      "text": "דּוֹרִ֗י נִסַּ֧ע וְנִגְלָ֛ה מִנִּ֖י כְּאֹ֣הֶל רֹעִ֑י קִפַּ֨דְתִּי כָאֹרֵ֤ג חַיַּי֙ מִדַּלָּ֣ה יְבַצְּעֵ֔נִי מִיּ֥וֹם עַד־לַ֖יְלָה תַּשְׁלִימֵֽנִי ׃ Lematy: דּוֹרִ֗י (1755; HNcmsc/Sp1cs); נִסַּ֧ע (5265; HVNp3ms); וְנִגְלָ֛ה (c/1540; HC/VNp3ms); מִנִּ֖י (m/4480 a; HR/Sp1cs); כְּאֹ֣הֶל (k/168; HR/Ncmsc); רֹעִ֑י (7473; HVqrmsc/Sp1cs); קִפַּ֨דְתִּי (7088; HVpp1cs); כָאֹרֵ֤ג (k/707; HRd/Vqrmsa); חַיַּי֙ (2416 e; HNcmpc/Sp1cs); מִדַּלָּ֣ה (m/1803 a; HR/Ncfsa); יְבַצְּעֵ֔נִי (1214; HVpi3ms/Sp1cs); מִיּ֥וֹם (m/3117; HR/Ncmsa); עַד (5704; HR); לַ֖יְלָה (3915; HNcmsa); תַּשְׁלִימֵֽנִי (7999 a; HVhi2ms/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.13",
       "verseNumber": 13,
-      "text": "שִׁוִּיתִי עַד ־ בֹּקֶר כָּֽאֲרִי כֵּן יְשַׁבֵּר כָּל ־ עַצְמוֹתָי מִיּוֹם עַד ־ לַיְלָה תַּשְׁלִימֵֽנִי ׃ šiwiytiy ‘ad - bōqer kā’ăriy kēn yəšabēr kāl - ‘aṣəmwōtāy miywōm ‘ad - layəlāh tašəliymēniy . Lematy: שִׁוִּיתִי (7737 b); עַד (5704); בֹּקֶר (1242); כָּֽאֲרִי (738 a); כֵּן (3651 c); יְשַׁבֵּר (7665); כָּל (3605); עַצְמוֹתָי (6106); מִיּוֹם (3117); עַד (5704); לַיְלָה (3915); תַּשְׁלִימֵֽנִי (7999 a)."
+      "text": "שִׁוִּ֤יתִי עַד־בֹּ֨קֶר֙ כָּֽאֲרִ֔י כֵּ֥ן יְשַׁבֵּ֖ר כָּל־עַצְמוֹתָ֑י מִיּ֥וֹם עַד־לַ֖יְלָה תַּשְׁלִימֵֽנִי ׃ Lematy: שִׁוִּ֤יתִי (7737 b; HVpp1cs); עַד (5704; HR); בֹּ֨קֶר֙ (1242; HNcmsa); כָּֽאֲרִ֔י (k/738 a; HRd/Ncmsa); כֵּ֥ן (3651 c; HTm); יְשַׁבֵּ֖ר (7665; HVpi3ms); כָּל (3605; HNcmsc); עַצְמוֹתָ֑י (6106; HNcfpc/Sp1cs); מִיּ֥וֹם (m/3117; HR/Ncmsa); עַד (5704; HR); לַ֖יְלָה (3915; HNcmsa); תַּשְׁלִימֵֽנִי (7999 a; HVhi2ms/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.14",
       "verseNumber": 14,
-      "text": "כְּסוּס עָגוּר כֵּן אֲצַפְצֵף אֶהְגֶּה כַּיּוֹנָה דַּלּוּ עֵינַי לַמָּרוֹם אֲדֹנָי עָֽשְׁקָה ־ לִּי עָרְבֵֽנִי ׃ kəsws ‘āgwr kēn ’ăṣapəṣēp ’ehəgeh kaywōnāh dalw ‘ēynay lamārwōm ’ădōnāy ‘āšəqāh - liy ‘ārəbēniy . Lematy: כְּסוּס (5483 a); עָגוּר (5693); כֵּן (3651 c); אֲצַפְצֵף (6850); אֶהְגֶּה (1897); כַּיּוֹנָה (3123); דַּלּוּ (1809); עֵינַי (5869 a); לַמָּרוֹם (4791); אֲדֹנָי (136); עָֽשְׁקָה (6234); לִּי (l); עָרְבֵֽנִי (6148)."
+      "text": "כְּס֤וּס עָגוּר֙ כֵּ֣ן אֲצַפְצֵ֔ף אֶהְגֶּ֖ה כַּיּוֹנָ֑ה דַּלּ֤וּ עֵינַי֙ לַמָּר֔וֹם אֲדֹנָ֖י עָֽשְׁקָה־לִּ֥י עָרְבֵֽנִי ׃ Lematy: כְּס֤וּס (k/5483 a; HR/Ncmsc); עָגוּר֙ (5693; HNcmsa); כֵּ֣ן (3651 c; HTm); אֲצַפְצֵ֔ף (6850; HVli1cs); אֶהְגֶּ֖ה (1897; HVqi1cs); כַּיּוֹנָ֑ה (k/3123; HRd/Ncfsa); דַּלּ֤וּ (1809; HVqp3cp); עֵינַי֙ (5869 a; HNcbdc/Sp1cs); לַמָּר֔וֹם (l/4791; HRd/Ncmsa); אֲדֹנָ֖י (136; HNcmpc/Sp1cs); עָֽשְׁקָה (6234; HNcfsa); לִּ֥י (l; HR/Sp1cs); עָרְבֵֽנִי (6148; HVqv2ms/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.15",
       "verseNumber": 15,
-      "text": "מָֽה ־ אֲדַבֵּר וְאָֽמַר ־ לִי וְהוּא עָשָׂה אֶדַּדֶּה כָל ־ שְׁנוֹתַי עַל ־ מַר נַפְשִֽׁי ׃ māh - ’ădabēr wə’āmar - liy wəhw’ ‘āšāh ’edadeh kāl - šənwōtay ‘al - mar napəšiy . Lematy: מָֽה (4100); אֲדַבֵּר (1696); וְאָֽמַר (559); לִי (l); וְהוּא (1931); עָשָׂה (6213 a); אֶדַּדֶּה (1718); כָל (3605); שְׁנוֹתַי (8141); עַל (5921 a); מַר (4751); נַפְשִֽׁי (5315)."
+      "text": "מָֽה־אֲדַבֵּ֥ר וְאָֽמַר־לִ֖י וְה֣וּא עָשָׂ֑ה אֶדַּדֶּ֥ה כָל־שְׁנוֹתַ֖י עַל־מַ֥ר נַפְשִֽׁי ׃ Lematy: מָֽה (4100; HTi); אֲדַבֵּ֥ר (1696; HVpi1cs); וְאָֽמַר (c/559; HC/Vqq3ms); לִ֖י (l; HR/Sp1cs); וְה֣וּא (c/1931; HC/Pp3ms); עָשָׂ֑ה (6213 a; HVqp3ms); אֶדַּדֶּ֥ה (1718; HVti1cs); כָל (3605; HNcmsc); שְׁנוֹתַ֖י (8141; HNcfpc/Sp1cs); עַל (5921 a; HR); מַ֥ר (4751; HAamsc); נַפְשִֽׁי (5315; HNcbsc/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.16",
       "verseNumber": 16,
-      "text": "אֲדֹנָי עֲלֵיהֶם יִֽחְיוּ וּלְכָל ־ בָּהֶן חַיֵּי רוּחִי וְתַחֲלִימֵנִי וְהַחֲיֵֽנִי ׃ ’ădōnāy ‘ălēyhem yiḥəyw wləkāl - bāhen ḥayēy rwḥiy wətaḥăliymēniy wəhaḥăyēniy . Lematy: אֲדֹנָי (136); עֲלֵיהֶם (5921 a); יִֽחְיוּ (2421); וּלְכָל (l/3605); בָּהֶן (b); חַיֵּי (2416 e); רוּחִי (7307); וְתַחֲלִימֵנִי (2492 a); וְהַחֲיֵֽנִי (2421)."
+      "text": "אֲדֹנָ֖י עֲלֵיהֶ֣ם יִֽחְי֑וּ וּלְכָל־בָּהֶן֙ חַיֵּ֣י רוּחִ֔י וְתַחֲלִימֵ֖נִי וְהַחֲיֵֽנִי ׃ Lematy: אֲדֹנָ֖י (136; HNcmpc/Sp1cs); עֲלֵיהֶ֣ם (5921 a; HR/Sp3mp); יִֽחְי֑וּ (2421; HVqi3mp); וּלְכָל (c/l/3605; HC/R/Ncmsc); בָּהֶן֙ (b; HR/Sp3fp); חַיֵּ֣י (2416 e; HNcmpc); רוּחִ֔י (7307; HNcbsc/Sp1cs); וְתַחֲלִימֵ֖נִי (c/2492 a; HC/Vhi2ms/Sp1cs); וְהַחֲיֵֽנִי (c/2421; HC/Vhv2ms/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.17",
       "verseNumber": 17,
-      "text": "הִנֵּה לְשָׁלוֹם מַר ־ לִי מָר וְאַתָּה חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי כִּי הִשְׁלַכְתָּ אַחֲרֵי גֵוְךָ כָּל ־ חֲטָאָֽי ׃ hinēh ləšālwōm mar - liy mār wə’atāh ḥāšaqətā napəšiy mišaḥat bəliy kiy hišəlakətā ’aḥărēy gēwəkā kāl - ḥăṭā’āy . Lematy: הִנֵּה (2009); לְשָׁלוֹם (7965); מַר (4751); לִי (l); מָר (4843); וְאַתָּה (859 a); חָשַׁקְתָּ (2836 a); נַפְשִׁי (5315); מִשַּׁחַת (7845); בְּלִי (1097); כִּי (3588 a); הִשְׁלַכְתָּ (7993); אַחֲרֵי (310 a); גֵוְךָ (1460 a); כָּל (3605); חֲטָאָֽי (2399)."
+      "text": "הִנֵּ֥ה לְשָׁל֖וֹם מַר־לִ֣י מָ֑ר וְאַתָּ֞ה חָשַׁ֤קְתָּ נַפְשִׁי֙ מִשַּׁ֣חַת בְּלִ֔י כִּ֥י הִשְׁלַ֛כְתָּ אַחֲרֵ֥י גֵוְךָ֖ כָּל־חֲטָאָֽי ׃ Lematy: הִנֵּ֥ה (2009; HTm); לְשָׁל֖וֹם (l/7965; HR/Ncmsa); מַר (4751; HAamsa); לִ֣י (l; HR/Sp1cs); מָ֑ר (4843; HVqp3ms); וְאַתָּ֞ה (c/859 a; HC/Pp2ms); חָשַׁ֤קְתָּ (2836 a; HVqp2ms); נַפְשִׁי֙ (5315; HNcbsc/Sp1cs); מִשַּׁ֣חַת (m/7845; HR/Ncfsc); בְּלִ֔י (1097; HTn); כִּ֥י (3588 a; HC); הִשְׁלַ֛כְתָּ (7993; HVhp2ms); אַחֲרֵ֥י (310 a; HR); גֵוְךָ֖ (1460 a; HNcmsc/Sp2ms); כָּל (3605; HNcmsc); חֲטָאָֽי (2399; HNcmpc/Sp1cs)."
     },
     {
       "id": "orig.ISA.38.18",
       "verseNumber": 18,
-      "text": "כִּי לֹא שְׁאוֹל תּוֹדֶךָּ מָוֶת יְהַלְלֶךָּ לֹֽא ־ יְשַׂבְּרוּ יֽוֹרְדֵי ־ בוֹר אֶל ־ אֲמִתֶּֽךָ ׃ kiy lō’ šə’wōl twōdekā māwet yəhaləlekā lō’ - yəšabərw ywōrədēy - bwōr ’el - ’ămitekā . Lematy: כִּי (3588 a); לֹא (3808); שְׁאוֹל (7585); תּוֹדֶךָּ (3034); מָוֶת (4194); יְהַלְלֶךָּ (1984 b); לֹֽא (3808); יְשַׂבְּרוּ (7663 b); יֽוֹרְדֵי (3381); בוֹר (953 a); אֶל (413); אֲמִתֶּֽךָ (571)."
+      "text": "כִּ֣י לֹ֥א שְׁא֛וֹל תּוֹדֶ֖ךָּ מָ֣וֶת יְהַלְלֶ֑ךָּ לֹֽא־יְשַׂבְּר֥וּ יֽוֹרְדֵי־ב֖וֹר אֶל־אֲמִתֶּֽךָ ׃ Lematy: כִּ֣י (3588 a; HC); לֹ֥א (3808; HTn); שְׁא֛וֹל (7585; HNp); תּוֹדֶ֖ךָּ (3034; HVhi3fs/Sp2ms); מָ֣וֶת (4194; HNcmsa); יְהַלְלֶ֑ךָּ (1984 b; HVpi3ms/Sp2ms); לֹֽא (3808; HTn); יְשַׂבְּר֥וּ (7663 b; HVpi3mp); יֽוֹרְדֵי (3381; HVqrmpc); ב֖וֹר (953 a; HNcmsa); אֶל (413; HR); אֲמִתֶּֽךָ (571; HNcfsc/Sp2ms)."
     },
     {
       "id": "orig.ISA.38.19",
       "verseNumber": 19,
-      "text": "חַי חַי הוּא יוֹדֶךָ כָּמוֹנִי הַיּוֹם אָב לְבָנִים יוֹדִיעַ אֶל ־ אֲמִתֶּֽךָ ׃ ḥay ḥay hw’ ywōdekā kāmwōniy haywōm ’āb ləbāniym ywōdiy‘a ’el - ’ămitekā . Lematy: חַי (2416 a); חַי (2416 a); הוּא (1931); יוֹדֶךָ (3034); כָּמוֹנִי (3644); הַיּוֹם (3117); אָב (1); לְבָנִים (1121 a); יוֹדִיעַ (3045); אֶל (413); אֲמִתֶּֽךָ (571)."
+      "text": "חַ֥י חַ֛י ה֥וּא יוֹדֶ֖ךָ כָּמ֣וֹנִי הַיּ֑וֹם אָ֣ב לְבָנִ֔ים יוֹדִ֖יעַ אֶל־אֲמִתֶּֽךָ ׃ Lematy: חַ֥י (2416 a; HAamsa); חַ֛י (2416 a; HAamsa); ה֥וּא (1931; HPp3ms); יוֹדֶ֖ךָ (3034; HVhi3ms/Sp2ms); כָּמ֣וֹנִי (3644; HR/Sp1cs); הַיּ֑וֹם (d/3117; HTd/Ncmsa); אָ֣ב (1; HNcmsa); לְבָנִ֔ים (l/1121 a; HR/Ncmpa); יוֹדִ֖יעַ (3045; HVhi3ms); אֶל (413; HR); אֲמִתֶּֽךָ (571; HNcfsc/Sp2ms)."
     },
     {
       "id": "orig.ISA.38.20",
       "verseNumber": 20,
-      "text": "יְהוָה לְהוֹשִׁיעֵנִי וּנְגִנוֹתַי נְנַגֵּן כָּל ־ יְמֵי חַיֵּינוּ עַל ־ בֵּית יְהוָֽה ׃ yəhwāh ləhwōšiy‘ēniy wnəginwōtay nənagēn kāl - yəmēy ḥayēynw ‘al - bēyt yəhwāh . Lematy: יְהוָה (3068); לְהוֹשִׁיעֵנִי (3467); וּנְגִנוֹתַי (5058); נְנַגֵּן (5059); כָּל (3605); יְמֵי (3117); חַיֵּינוּ (2416 e); עַל (5921 a); בֵּית (1004 b); יְהוָֽה (3068)."
+      "text": "יְהוָ֖ה לְהוֹשִׁיעֵ֑נִי וּנְגִנוֹתַ֧י נְנַגֵּ֛ן כָּל־יְמֵ֥י חַיֵּ֖ינוּ עַל־בֵּ֥ית יְהוָֽה ׃ Lematy: יְהוָ֖ה (3068; HNp); לְהוֹשִׁיעֵ֑נִי (l/3467; HR/Vhc/Sp1cs); וּנְגִנוֹתַ֧י (c/5058; HC/Ncfpc); נְנַגֵּ֛ן (5059; HVpi1cp); כָּל (3605; HNcmsc); יְמֵ֥י (3117; HNcmpc); חַיֵּ֖ינוּ (2416 e; HNcmpc/Sp1cp); עַל (5921 a; HR); בֵּ֥ית (1004 b; HNcmsc); יְהוָֽה (3068; HNp)."
     },
     {
       "id": "orig.ISA.38.21",
       "verseNumber": 21,
-      "text": "וַיֹּאמֶר יְשַׁעְיָהוּ יִשְׂאוּ דְּבֶלֶת תְּאֵנִים וְיִמְרְחוּ עַֽל ־ הַשְּׁחִין וְיֶֽחִי ׃ wayō’mer yəša‘əyāhw yišə’w dəbelet tə’ēniym wəyimərəḥw ‘al - hašəḥiyn wəyeḥiy . Lematy: וַיֹּאמֶר (559); יְשַׁעְיָהוּ (3470 a); יִשְׂאוּ (5375); דְּבֶלֶת (1690); תְּאֵנִים (8384); וְיִמְרְחוּ (4799); עַֽל (5921 a); הַשְּׁחִין (7822); וְיֶֽחִי (2421)."
+      "text": "וַיֹּ֣אמֶר יְשַׁעְיָ֔הוּ יִשְׂא֖וּ דְּבֶ֣לֶת תְּאֵנִ֑ים וְיִמְרְח֥וּ עַֽל־הַשְּׁחִ֖ין וְיֶֽחִי ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); יְשַׁעְיָ֔הוּ (3470 a; HNp); יִשְׂא֖וּ (5375; HVqi3mp); דְּבֶ֣לֶת (1690; HNcfsc); תְּאֵנִ֑ים (8384; HNcfpa); וְיִמְרְח֥וּ (c/4799; HC/Vqi3mp); עַֽל (5921 a; HR); הַשְּׁחִ֖ין (d/7822; HTd/Ncmsa); וְיֶֽחִי (c/2421; HC/Vqi3ms)."
     },
     {
       "id": "orig.ISA.38.22",
       "verseNumber": 22,
-      "text": "וַיֹּאמֶר חִזְקִיָּהוּ מָה אוֹת כִּי אֶעֱלֶה בֵּית יְהוָֽה ׃ wayō’mer ḥizəqiyāhw māh ’wōt kiy ’e‘ĕleh bēyt yəhwāh . Lematy: וַיֹּאמֶר (559); חִזְקִיָּהוּ (2396); מָה (4100); אוֹת (226); כִּי (3588 a); אֶעֱלֶה (5927); בֵּית (1004 b); יְהוָֽה (3068)."
+      "text": "וַיֹּ֥אמֶר חִזְקִיָּ֖הוּ מָ֣ה א֑וֹת כִּ֥י אֶעֱלֶ֖ה בֵּ֥ית יְהוָֽה ׃ ס Lematy: וַיֹּ֥אמֶר (c/559; HC/Vqw3ms); חִזְקִיָּ֖הוּ (2396; HNp); מָ֣ה (4100; HTi); א֑וֹת (226; HNcbsa); כִּ֥י (3588 a; HC); אֶעֱלֶ֖ה (5927; HVqi1cs); בֵּ֥ית (1004 b; HNcmsc); יְהוָֽה (3068; HNp)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.38.1",
+      "id": "study.ISA.38",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: „umrzesz i nie będziesz żył” → twarz do ściany → wielki płacz → usłyszałem modlitwę, zobaczyłem łzy → piętnaście lat → znak cienia → pismo Ezechiasza: bramy Szeolu, namiot pasterza, tkacz, lew, jaskółka i gołębica → grzechy rzucone za plecy Boga → żywy Cię wysławia → gra na strunach w domu PANA → placek figowy → pytanie o znak. יָהּ (werset jedenasty) oddane „Jah” — skrócona forma imienia, zachowana w brzmieniu, nie zamieniona na PAN. אֲדֹנָי (wersety czternasty i szesnasty) oddane „Panie” w wołaczu, zgodnie z rozróżnieniem z rozdziału trzydziestego siódmego. „Rzuciłeś za swoje plecy wszystkie moje grzechy” (werset siedemnasty) — obraz zachowany dosłownie. Kolejność wersetów dwudziestego pierwszego i dwudziestego drugiego zachowana według źródła, choć chronologicznie placek figowy i pytanie o znak stoją po pieśni; przekład nie przestawia tekstu. Karty decyzji יָהּ יָהּ (werset jedenasty). A) „Nie zobaczę Jah, Jah w ziemi żyjących” (rekomenduję; forma imienia zachowana) czy B) „Nie zobaczę PANA w ziemi żyjących” (ujednolicone, lecz gubi powtórzenie i formę)? Status: YELLOW. דּוֹרִי נִסַּע וְנִגְלָה מִנִּי (werset dwunasty). A) „Moje mieszkanie zerwano i zwinięto ode mnie jak namiot pasterza” (rekomenduję) czy B) „Moje pokolenie odeszło i zwinęło się ode mnie” (dosłowniej wobec דּוֹר)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: choroba Ezechiasza na śmierć w owych dniach, prorok Izajasz, syn Amosa, przychodzący do niego ze słowem PANA o uporządkowaniu domu, bo umrze i nie będzie żył, Ezechiasz odwracający twarz do ściany i modlący się do PANA, wołanie o wspomnienie chodzenia przed PANEM w prawdzie i całym sercem oraz czynienia dobra w Jego oczach, wielki płacz Ezechiasza, słowo PANA do Izajasza, polecenie pójścia i powiedzenia Ezechiaszowi słowa PANA, Boga Dawida, jego ojca, usłyszana modlitwa i zobaczone łzy, piętnaście lat dodanych do dni Ezechiasza, wybawienie z ręki króla Asyrii jego i tego miasta oraz osłonięcie tego miasta, znak od PANA, że PAN uczyni słowo, które wypowiedział, cofnięcie cienia stopni, który zszedł na stopniach Achaza od słońca, o dziesięć stopni wstecz, i słońce cofające się o dziesięć stopni na stopniach, po których zeszło, pismo Ezechiasza, króla Judy, gdy zachorował i wyzdrowiał ze swojej choroby, powiedzenie o pójściu w połowie dni do bram Szeolu i pozbawieniu reszty lat, niezobaczenie Jah, Jah w ziemi żyjących i niespojrzenie już na człowieka wśród mieszkańców świata, pokolenie zerwane i zwinięte jak namiot pasterza, zwinięcie życia jak tkacz i odcięcie od osnowy, kończenie od dnia do nocy, wyciszenie aż do rana i łamanie kości jak przez lwa, świergot jak jaskółka i żuraw oraz gruchanie jak gołębica, słabnące oczy patrzące w górę, ucisk i wołanie o poręczyciela, pytanie, co powiedzieć, gdy On powiedział i On sam uczynił, chodzenie powoli przez wszystkie lata w goryczy duszy, życie przez to i życie ducha we wszystkim, uzdrowienie i ożywienie, gorycz dla pokoju, przylgnięcie PANA do duszy i ocalenie od dołu zagłady, wszystkie grzechy rzucone za plecy PANA, Szeol niewysławiający i śmierć niechwaląca oraz schodzący do dołu niewyczekujący wierności, żywy, żywy wysławiający jak dziś i ojciec opowiadający synom wierność, PAN ku zbawieniu i gra na strunach przez wszystkie dni życia w domu PANA, polecenie Izajasza, by wzięli placek figowy i przyłożyli na wrzód, aby wyzdrowiał, oraz pytanie Ezechiasza o znak, że pójdzie do domu PANA.\n- בימים ההם חלה חזקיהו למות ויבוא אליו ישעיהו בן־אמוץ הנביא ויאמר אליו כה־אמר יהוה צו לביתך כי מת אתה ולא תחיה ׃ (werset pierwszym) oddano „W owych dniach Ezechiasz zachorował na śmierć. I przyszedł do niego Izajasz, syn Amosa, prorok, i powiedział do niego: Tak mówi PAN: Uporządkuj swój dom, bo umrzesz i nie będziesz żył.” — karta decyzji.\n- ויסב חזקיהו פניו אל־הקיר ויתפלל אל־יהוה ׃ (werset drugim) oddano „I Ezechiasz odwrócił swoją twarz do ściany, i modlił się do PANA.” — karta decyzji.\n- ויאמר אנה יהוה זכר־נא את אשר התהלכתי לפניך באמת ובלב שלם והטוב בעיניך עשיתי ויבך חזקיהו בכי גדול ׃ ס (werset trzecim) oddano „I powiedział: Ach, PANIE, wspomnij, proszę, że chodziłem przed Tobą w prawdzie i całym sercem i czyniłem to, co dobre w Twoich oczach. I Ezechiasz zapłakał wielkim płaczem.” — karta decyzji.\n- ויהי דבר־יהוה אל־ישעיהו לאמר ׃ (werset czwartym) oddano „I doszło słowo PANA do Izajasza, mówiąc:” — karta decyzji.\n- הלוך ואמרת אל־חזקיהו כה־אמר יהוה אלהי דוד אביך שמעתי את־תפלתך ראיתי את־דמעתך הנני יוסף על־ימיך חמש עשרה שנה ׃ (werset piątym) oddano „Idź i powiedz Ezechiaszowi: Tak mówi PAN, Bóg Dawida, twojego ojca: Usłyszałem twoją modlitwę, zobaczyłem twoje łzy; oto dodaję do twoich dni piętnaście lat.” — karta decyzji.\n- ומכף מלך־אשור אצילך ואת העיר הזאת וגנותי על־העיר הזאת ׃ (werset szóstym) oddano „I z ręki króla Asyrii wybawię ciebie i to miasto, i osłonię to miasto.” — karta decyzji.\n- וזה־לך האות מאת יהוה אשר יעשה יהוה את־הדבר הזה אשר דבר ׃ (werset siódmym) oddano „A to będzie dla ciebie znakiem od PANA, że PAN uczyni to słowo, które wypowiedział:” — karta decyzji.\n- הנני משיב את־צל המעלות אשר ירדה במעלות אחז בשמש אחרנית עשר מעלות ותשב השמש עשר מעלות במעלות אשר ירדה ׃ ס (werset ósmym) oddano „Oto cofam cień stopni, który zszedł na stopniach Achaza od słońca, o dziesięć stopni wstecz. I słońce cofnęło się o dziesięć stopni na stopniach, po których zeszło.” — karta decyzji.\n- מכתב לחזקיהו מלך־יהודה בחלתו ויחי מחליו ׃ (werset dziewiątym) oddano „Pismo Ezechiasza, króla Judy, gdy zachorował i wyzdrowiał ze swojej choroby:” — karta decyzji.\n- אני אמרתי בדמי ימי אלכה בשערי שאול פקדתי יתר שנותי ׃ (werset dziesiątym) oddano „Ja powiedziałem: W połowie moich dni pójdę do bram Szeolu; pozbawiono mnie reszty moich lat.” — karta decyzji.\n- אמרתי לא־אראה יה יה בארץ החיים לא־אביט אדם עוד עם־יושבי חדל ׃ (werset jedenastym) oddano „Powiedziałem: Nie zobaczę Jah, Jah w ziemi żyjących; nie spojrzę już na człowieka wśród mieszkańców świata.” — karta decyzji.\n- דורי נסע ונגלה מני כאהל רעי קפדתי כארג חיי מדלה יבצעני מיום עד־לילה תשלימני ׃ (werset dwunastym) oddano „Moje pokolenie zerwano i zwinięto ode mnie jak namiot pasterza; zwinąłem jak tkacz moje życie, od osnowy mnie odetnie; od dnia do nocy kończysz ze mną.” — karta decyzji.\n- שויתי עד־בקר כארי כן ישבר כל־עצמותי מיום עד־לילה תשלימני ׃ (werset trzynastym) oddano „Wyciszyłem się aż do rana; jak lew, tak łamie wszystkie moje kości; od dnia do nocy kończysz ze mną.” — karta decyzji.\n- כסוס עגור כן אצפצף אהגה כיונה דלו עיני למרום אדני עשקה־לי ערבני ׃ (werset czternastym) oddano „Jak jaskółka, jak żuraw, tak świergoczę, grucham jak gołębica; słabną moje oczy, patrząc w górę: Panie, ucisk jest dla mnie, bądź moim poręczycielem.” — karta decyzji.\n- מה־אדבר ואמר־לי והוא עשה אדדה כל־שנותי על־מר נפשי ׃ (werset piętnastym) oddano „Cóż powiem? I On mi powiedział, i On sam uczynił. Będę chodził powoli przez wszystkie moje lata w goryczy mojej duszy.” — karta decyzji.\n- אדני עליהם יחיו ולכל־בהן חיי רוחי ותחלימני והחיני ׃ (werset szesnastym) oddano „Panie, przez nie żyją i we wszystkim w nich jest życie mojego ducha; uzdrowisz mnie i ożywisz mnie.” — karta decyzji.\n- הנה לשלום מר־לי מר ואתה חשקת נפשי משחת בלי כי השלכת אחרי גוך כל־חטאי ׃ (werset siedemnastym) oddano „Oto dla pokoju była mi gorzka gorycz, a Ty przylgnąłeś do mojej duszy, ocalając ją od dołu zagłady, bo rzuciłeś za swoje plecy wszystkie moje grzechy.” — karta decyzji.\n- כי לא שאול תודך מות יהללך לא־ישברו יורדי־בור אל־אמתך ׃ (werset osiemnastym) oddano „Bo Szeol Cię nie wysławia, śmierć Cię nie chwali; schodzący do dołu nie wyczekują Twojej wierności.” — karta decyzji.\n- חי חי הוא יודך כמוני היום אב לבנים יודיע אל־אמתך ׃ (werset dziewiętnastym) oddano „Żywy, żywy, on Cię wysławia, jak ja dziś; ojciec opowiada synom Twoją wierność.” — karta decyzji.\n- יהוה להושיעני ונגנותי ננגן כל־ימי חיינו על־בית יהוה ׃ (werset dwudziestym) oddano „PAN jest ku mojemu zbawieniu, a my będziemy grać na strunach przez wszystkie dni naszego życia w domu PANA.” — karta decyzji.\n- ויאמר ישעיהו ישאו דבלת תאנים וימרחו על־השחין ויחי ׃ (werset dwudziestym pierwszym) oddano „I Izajasz powiedział: Niech wezmą placek figowy i przyłożą na wrzód, a wyzdrowieje.” — karta decyzji.\n- ויאמר חזקיהו מה אות כי אעלה בית יהוה ׃ ס (werset dwudziestym drugim) oddano „I Ezechiasz powiedział: Jaki jest znak, że pójdę do domu PANA?” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Ezechiasz, Izajasz, Amos, Dawid, Asyria, Achaz, Juda i Szeol — karta decyzji.\n- Powtórzenie „od dnia do nocy kończysz ze mną” w wersetach dwunastym i trzynastym, „żywy, żywy” w wersecie dziewiętnastym oraz „Jah, Jah” w wersecie jedenastym zachowano w tej samej formie, jak w oryginale. Para modlitwa–łzy i uzdrowienie–ożywienie zachowana dosłownie.\n- Imię JHWH (lemat Strong 3068) występuje dziesięć razy: w wersetach pierwszym, drugim, trzecim, czwartym, piątym, dwukrotnie w siódmym, dwukrotnie w dwudziestym i w dwudziestym drugim — wszędzie oddano je jako PAN, także w formie אֶל־יְהוָה („do PANA”, werset drugi) i בֵּית יְהוָה („dom PANA”, wersety dwudziesty i dwudziesty drugi). אֲדֹנָי (lemat Strong 136) w wersetach czternastym i szesnastym oddano jako Panie w wołaczu. יָהּ (lemat Strong 3050) w wersecie jedenastym występuje dwukrotnie i oddano je jako Jah, Jah. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere w tym rozdziale nie ma.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — W owych dniach Ezechiasz zachorował na… (werset pierwszym)\nPropozycja: „W owych dniach Ezechiasz zachorował na śmierć. I przyszedł do niego Izajasz, syn Amosa, prorok, i powiedział do niego: Tak mówi PAN: Uporządkuj swój dom, bo umrzesz i nie będziesz żył.” (rekomenduję). Alternatywa: „W tych dniach Ezechiasz zachorował śmiertelnie. Przyszedł do niego prorok Izajasz, syn Amosa, i powiedział: Tak mówi PAN: Rozporządź swoim domem, bo umrzesz i nie będziesz żył.” Uzasadnienie: בימים ההם חלה חזקיהו למות ויבוא אליו ישעיהו בן־אמוץ הנביא ויאמר אליו כה־אמר יהוה צו לביתך כי מת אתה ולא תחיה ׃. Status: YELLOW.\n\n### YELLOW 2 — I Ezechiasz odwrócił swoją twarz do śc… (werset drugim)\nPropozycja: „I Ezechiasz odwrócił swoją twarz do ściany, i modlił się do PANA.” (rekomenduję). Alternatywa: „I odwrócił Ezechiasz twarz swoją do ściany, i modlił się do PANA.” Uzasadnienie: ויסב חזקיהו פניו אל־הקיר ויתפלל אל־יהוה ׃. Status: YELLOW.\n\n### YELLOW 3 — I powiedział: Ach, PANIE, wspomnij, pr… (werset trzecim)\nPropozycja: „I powiedział: Ach, PANIE, wspomnij, proszę, że chodziłem przed Tobą w prawdzie i całym sercem i czyniłem to, co dobre w Twoich oczach. I Ezechiasz zapłakał wielkim płaczem.” (rekomenduję). Alternatywa: „I rzekł: Ach, PANIE, wspomnij, proszę, żem chodził przed Tobą w prawdzie i sercem całym i czyniłem, co dobre w oczach Twoich. I płakał Ezechiasz płaczem wielkim.” Uzasadnienie: ויאמר אנה יהוה זכר־נא את אשר התהלכתי לפניך באמת ובלב שלם והטוב בעיניך עשיתי ויבך חזקיהו בכי גדול ׃ ס. Status: YELLOW.\n\n### YELLOW 4 — I doszło słowo PANA do Izajasza, mówią… (werset czwartym)\nPropozycja: „I doszło słowo PANA do Izajasza, mówiąc:” (rekomenduję). Alternatywa: „Wtedy słowo PANA doszło do Izajasza, mówiąc:” Uzasadnienie: ויהי דבר־יהוה אל־ישעיהו לאמר ׃. Status: YELLOW.\n\n### YELLOW 5 — Idź i powiedz Ezechiaszowi: Tak mówi P… (werset piątym)\nPropozycja: „Idź i powiedz Ezechiaszowi: Tak mówi PAN, Bóg Dawida, twojego ojca: Usłyszałem twoją modlitwę, zobaczyłem twoje łzy; oto dodaję do twoich dni piętnaście lat.” (rekomenduję). Alternatywa: „Idź i powiedz Ezechiaszowi: Tak mówi PAN, Bóg Dawida, ojca twojego: Usłyszałem modlitwę twoją, widziałem łzy twoje; oto przydaję do dni twoich piętnaście lat.” Uzasadnienie: הלוך ואמרת אל־חזקיהו כה־אמר יהוה אלהי דוד אביך שמעתי את־תפלתך ראיתי את־דמעתך הנני יוסף על־ימיך חמש עשרה שנה ׃. Status: YELLOW.\n\n### YELLOW 6 — I z ręki króla Asyrii wybawię ciebie i… (werset szóstym)\nPropozycja: „I z ręki króla Asyrii wybawię ciebie i to miasto, i osłonię to miasto.” (rekomenduję). Alternatywa: „I z ręki króla Asyrii ocalę ciebie i miasto to, i osłonię miasto to.” Uzasadnienie: ומכף מלך־אשור אצילך ואת העיר הזאת וגנותי על־העיר הזאת ׃. Status: YELLOW.\n\n### YELLOW 7 — A to będzie dla ciebie znakiem od PANA… (werset siódmym)\nPropozycja: „A to będzie dla ciebie znakiem od PANA, że PAN uczyni to słowo, które wypowiedział:” (rekomenduję). Alternatywa: „A to będzie tobie znakiem od PANA, że uczyni PAN słowo to, które wypowiedział:” Uzasadnienie: וזה־לך האות מאת יהוה אשר יעשה יהוה את־הדבר הזה אשר דבר ׃. Status: YELLOW.\n\n### YELLOW 8 — Oto cofam cień stopni, który zszedł na… (werset ósmym)\nPropozycja: „Oto cofam cień stopni, który zszedł na stopniach Achaza od słońca, o dziesięć stopni wstecz. I słońce cofnęło się o dziesięć stopni na stopniach, po których zeszło.” (rekomenduję). Alternatywa: „Oto cofam cień stopni, który zszedł na stopniach Achaza od słońca, wstecz o dziesięć stopni. I cofnęło się słońce o dziesięć stopni na stopniach, po których było zeszło.” Uzasadnienie: הנני משיב את־צל המעלות אשר ירדה במעלות אחז בשמש אחרנית עשר מעלות ותשב השמש עשר מעלות במעלות אשר ירדה ׃ ס. Status: YELLOW.\n\n### YELLOW 9 — Pismo Ezechiasza, króla Judy, gdy zach… (werset dziewiątym)\nPropozycja: „Pismo Ezechiasza, króla Judy, gdy zachorował i wyzdrowiał ze swojej choroby:” (rekomenduję). Alternatywa: „Pismo Ezechiasza, króla Judy, gdy chorował i wyzdrowiał z choroby swojej:” Uzasadnienie: מכתב לחזקיהו מלך־יהודה בחלתו ויחי מחליו ׃. Status: YELLOW.\n\n### YELLOW 10 — Ja powiedziałem: W połowie moich dni p… (werset dziesiątym)\nPropozycja: „Ja powiedziałem: W połowie moich dni pójdę do bram Szeolu; pozbawiono mnie reszty moich lat.” (rekomenduję). Alternatywa: „Ja rzekłem: W połowie dni moich pójdę do bram Szeolu; pozbawiony jestem reszty lat moich.” Uzasadnienie: אני אמרתי בדמי ימי אלכה בשערי שאול פקדתי יתר שנותי ׃. Status: YELLOW.\n\n### YELLOW 11 — Powiedziałem: Nie zobaczę Jah, Jah w z… (werset jedenastym)\nPropozycja: „Powiedziałem: Nie zobaczę Jah, Jah w ziemi żyjących; nie spojrzę już na człowieka wśród mieszkańców świata.” (rekomenduję). Alternatywa: „Rzekłem: Nie ujrzę Jah, Jah w ziemi żyjących; nie spojrzę już na człowieka z mieszkańcami świata.” Uzasadnienie: אמרתי לא־אראה יה יה בארץ החיים לא־אביט אדם עוד עם־יושבי חדל ׃. Status: YELLOW.\n\n### YELLOW 12 — Moje pokolenie zerwano i zwinięto ode… (werset dwunastym)\nPropozycja: „Moje pokolenie zerwano i zwinięto ode mnie jak namiot pasterza; zwinąłem jak tkacz moje życie, od osnowy mnie odetnie; od dnia do nocy kończysz ze mną.” (rekomenduję). Alternatywa: „Mieszkanie moje zerwano i zwinięto ode mnie jak namiot pasterza; zwinąłem jak tkacz życie moje, od osnowy odetnie mnie; od dnia do nocy kończysz ze mną.” Uzasadnienie: דורי נסע ונגלה מני כאהל רעי קפדתי כארג חיי מדלה יבצעני מיום עד־לילה תשלימני ׃. Status: YELLOW.\n\n### YELLOW 13 — Wyciszyłem się aż do rana; jak lew, ta… (werset trzynastym)\nPropozycja: „Wyciszyłem się aż do rana; jak lew, tak łamie wszystkie moje kości; od dnia do nocy kończysz ze mną.” (rekomenduję). Alternatywa: „Czekałem spokojnie aż do rana; jak lew, tak łamie wszystkie kości moje; od dnia do nocy kończysz ze mną.” Uzasadnienie: שויתי עד־בקר כארי כן ישבר כל־עצמותי מיום עד־לילה תשלימני ׃. Status: YELLOW.\n\n### YELLOW 14 — Jak jaskółka, jak żuraw, tak świergocz… (werset czternastym)\nPropozycja: „Jak jaskółka, jak żuraw, tak świergoczę, grucham jak gołębica; słabną moje oczy, patrząc w górę: Panie, ucisk jest dla mnie, bądź moim poręczycielem.” (rekomenduję). Alternatywa: „Jak jaskółka i żuraw tak świergoczę, grucham jak gołębica; słabną oczy moje, patrząc w górę: Panie, jestem uciśniony, poręcz za mnie.” Uzasadnienie: כסוס עגור כן אצפצף אהגה כיונה דלו עיני למרום אדני עשקה־לי ערבני ׃. Status: YELLOW.\n\n### YELLOW 15 — Cóż powiem? I On mi powiedział, i On s… (werset piętnastym)\nPropozycja: „Cóż powiem? I On mi powiedział, i On sam uczynił. Będę chodził powoli przez wszystkie moje lata w goryczy mojej duszy.” (rekomenduję). Alternatywa: „Cóż rzeknę? On mi powiedział i On sam uczynił. Chodzić będę powoli przez wszystkie lata moje w goryczy duszy mojej.” Uzasadnienie: מה־אדבר ואמר־לי והוא עשה אדדה כל־שנותי על־מר נפשי ׃. Status: YELLOW.\n\n### YELLOW 16 — Panie, przez nie żyją i we wszystkim w… (werset szesnastym)\nPropozycja: „Panie, przez nie żyją i we wszystkim w nich jest życie mojego ducha; uzdrowisz mnie i ożywisz mnie.” (rekomenduję). Alternatywa: „Panie, na nich żyją i we wszystkim w nich życie ducha mojego; uzdrowisz mnie i ożywisz mnie.” Uzasadnienie: אדני עליהם יחיו ולכל־בהן חיי רוחי ותחלימני והחיני ׃. Status: YELLOW.\n\n### YELLOW 17 — Oto dla pokoju była mi gorzka gorycz,… (werset siedemnastym)\nPropozycja: „Oto dla pokoju była mi gorzka gorycz, a Ty przylgnąłeś do mojej duszy, ocalając ją od dołu zagłady, bo rzuciłeś za swoje plecy wszystkie moje grzechy.” (rekomenduję). Alternatywa: „Oto dla pokoju miałem wielką gorycz, a Ty z miłości do duszy mojej ocaliłeś ją od dołu zniszczenia, bo rzuciłeś za plecy swoje wszystkie grzechy moje.” Uzasadnienie: הנה לשלום מר־לי מר ואתה חשקת נפשי משחת בלי כי השלכת אחרי גוך כל־חטאי ׃. Status: YELLOW.\n\n### YELLOW 18 — Bo Szeol Cię nie wysławia, śmierć Cię… (werset osiemnastym)\nPropozycja: „Bo Szeol Cię nie wysławia, śmierć Cię nie chwali; schodzący do dołu nie wyczekują Twojej wierności.” (rekomenduję). Alternatywa: „Bo Szeol nie wysławia Cię, śmierć nie chwali Cię; zstępujący do dołu nie czekają na wierność Twoją.” Uzasadnienie: כי לא שאול תודך מות יהללך לא־ישברו יורדי־בור אל־אמתך ׃. Status: YELLOW.\n\n### YELLOW 19 — Żywy, żywy, on Cię wysławia, jak ja dz… (werset dziewiętnastym)\nPropozycja: „Żywy, żywy, on Cię wysławia, jak ja dziś; ojciec opowiada synom Twoją wierność.” (rekomenduję). Alternatywa: „Żywy, żywy, ten Cię wysławia, jak ja dziś; ojciec synom opowiada wierność Twoją.” Uzasadnienie: חי חי הוא יודך כמוני היום אב לבנים יודיע אל־אמתך ׃. Status: YELLOW.\n\n### YELLOW 20 — PAN jest ku mojemu zbawieniu, a my będ… (werset dwudziestym)\nPropozycja: „PAN jest ku mojemu zbawieniu, a my będziemy grać na strunach przez wszystkie dni naszego życia w domu PANA.” (rekomenduję). Alternatywa: „PAN mnie zbawi, a my grać będziemy na strunach przez wszystkie dni życia naszego w domu PANA.” Uzasadnienie: יהוה להושיעני ונגנותי ננגן כל־ימי חיינו על־בית יהוה ׃. Status: YELLOW.\n\n### YELLOW 21 — I Izajasz powiedział: Niech wezmą plac… (werset dwudziestym pierwszym)\nPropozycja: „I Izajasz powiedział: Niech wezmą placek figowy i przyłożą na wrzód, a wyzdrowieje.” (rekomenduję). Alternatywa: „I rzekł Izajasz: Niech wezmą placek figowy i przyłożą na wrzód, a ozdrowieje.” Uzasadnienie: ויאמר ישעיהו ישאו דבלת תאנים וימרחו על־השחין ויחי ׃. Status: YELLOW.\n\n### YELLOW 22 — I Ezechiasz powiedział: Jaki jest znak… (werset dwudziestym drugim)\nPropozycja: „I Ezechiasz powiedział: Jaki jest znak, że pójdę do domu PANA?” (rekomenduję). Alternatywa: „I rzekł Ezechiasz: Jaki znak, że wstąpię do domu PANA?” Uzasadnienie: ויאמר חזקיהו מה אות כי אעלה בית יהוה ׃ ס. Status: YELLOW.\n\n### YELLOW 23 — צַו לְבֵיתֶךָ (werset pierwszy)\nPropozycja: „Uporządkuj swój dom” (rekomenduję). Alternatywa: „Rozporządź swoim domem”. Uzasadnienie: צַו (lemat Strong 6680) „poleć, uporządkuj” z לְבֵיתֶךָ „co do swojego domu”; propozycja „Uporządkuj swój dom”, alternatywa „Rozporządź swoim domem”. כִּי מֵת אַתָּה וְלֹא תִחְיֶה „bo umrzesz i nie będziesz żył” bez łagodzenia. Status: YELLOW.\n\n### YELLOW 24 — אָנָּה יְהוָה זְכָר־נָא (werset trzeci)\nPropozycja: „Ach, PANIE, wspomnij, proszę” (rekomenduję). Alternatywa: „Ach, PANIE, wspomnij, proszę”. Uzasadnienie: אָנָּה (lemat Strong 577) wołanie „ach, proszę”, זְכָר־נָא „wspomnij, proszę”. הִתְהַלַּכְתִּי לְפָנֶיךָ בֶּאֱמֶת וּבְלֵב שָׁלֵם „chodziłem przed Tobą w prawdzie i całym sercem”; בְּכִי גָדוֹל „wielkim płaczem”. Status: YELLOW.\n\n### YELLOW 25 — הִנְנִי יוֹסֵף עַל־יָמֶיךָ חֲמֵשׁ עֶשְׂרֵה שָׁנָה (werset piąty)\nPropozycja: „oto dodaję do twoich dni piętnaście lat” (rekomenduję). Alternatywa: „oto przydaję do dni twoich piętnaście lat”. Uzasadnienie: הִנְנִי יוֹסֵף dosłownie „oto ja dodający”, oddano „oto dodaję”. חֲמֵשׁ עֶשְׂרֵה שָׁנָה „piętnaście lat” zapisano słownie. שָׁמַעְתִּי אֶת־תְּפִלָּתֶךָ רָאִיתִי אֶת־דִּמְעָתֶךָ „Usłyszałem twoją modlitwę, zobaczyłem twoje łzy”. Status: YELLOW.\n\n### YELLOW 26 — וְגַנּוֹתִי עַל־הָעִיר הַזֹּאת (werset szósty)\nPropozycja: „i osłonię to miasto” (rekomenduję). Alternatywa: „i osłonię miasto to”. Uzasadnienie: גַּנּוֹתִי (lemat Strong 1598) „osłonię, ochronię” z עַל „nad, przy”. וּמִכַּף מֶלֶךְ־אַשּׁוּר אַצִּילְךָ וְאֵת הָעִיר הַזֹּאת „i z ręki króla Asyrii wybawię ciebie i to miasto” — powtórzenie „to miasto” zachowano. Status: YELLOW.\n\n### YELLOW 27 — וְזֶה־לְּךָ הָאוֹת מֵאֵת יְהוָה (werset siódmy)\nPropozycja: „A to będzie dla ciebie znakiem od PANA” (rekomenduję). Alternatywa: „A to będzie tobie znakiem od PANA”. Uzasadnienie: הָאוֹת (lemat Strong 226) „znak”; מֵאֵת יְהוָה „od PANA”. אֲשֶׁר יַעֲשֶׂה יְהוָה אֶת־הַדָּבָר הַזֶּה אֲשֶׁר דִּבֵּר „że PAN uczyni to słowo, które wypowiedział” — „słowo” i „uczyni” trzymane dosłownie. Status: YELLOW.\n\n### YELLOW 28 — צֵל הַמַּעֲלוֹת אֲשֶׁר יָרְדָה בְמַעֲלוֹת אָחָז (werset ósmy)\nPropozycja: „cień stopni, który zszedł na stopniach Achaza” (rekomenduję). Alternatywa: „cień stopni, który zszedł na stopniach Achaza”. Uzasadnienie: מַעֲלוֹת (lemat Strong 4609 b) „stopnie, stopnie zegara”; propozycja „stopni”, bez dopisywania „zegara słonecznego”. בַּשֶּׁמֶשׁ אֲחֹרַנִּית עֶשֶׂר מַעֲלוֹת „od słońca o dziesięć stopni wstecz”; liczbę zapisano słownie. Status: YELLOW.\n\n### YELLOW 29 — מִכְתָּב לְחִזְקִיָּהוּ מֶלֶךְ־יְהוּדָה (werset dziewiąty)\nPropozycja: „Pismo Ezechiasza, króla Judy” (rekomenduję). Alternatywa: „Pismo Ezechiasza, króla Judy”. Uzasadnienie: מִכְתָּב (lemat Strong 4385) „pismo, zapis”; בַּחֲלֹתוֹ וַיְחִי מֵחָלְיוֹ „gdy zachorował i wyzdrowiał ze swojej choroby”. Nagłówek pisma zachowano jako osobny werset, bez przestawiania. Status: YELLOW.\n\n### YELLOW 30 — בִּדְמִי יָמַי אֵלֵכָה בְּשַׁעֲרֵי שְׁאוֹל (werset dziesiąty)\nPropozycja: „W połowie moich dni pójdę do bram Szeolu” (rekomenduję). Alternatywa: „W połowie dni moich pójdę do bram Szeolu”. Uzasadnienie: דְּמִי (lemat Strong 1824) „połowa, cisza, ustanie”; propozycja „w połowie moich dni”, alternatywa ta sama z innym szykiem, bo „w ciszy moich dni” zacierałoby sens. פֻּקַּדְתִּי יֶתֶר שְׁנוֹתָי „pozbawiono mnie reszty moich lat”. שְׁאוֹל oddano nazwą Szeol. Status: YELLOW.\n\n### YELLOW 31 — לֹא־אֶרְאֶה יָהּ יָהּ בְּאֶרֶץ הַחַיִּים (werset jedenasty)\nPropozycja: „Nie zobaczę Jah, Jah w ziemi żyjących” (rekomenduję). Alternatywa: „Nie zobaczę PANA w ziemi żyjących”. Uzasadnienie: יָהּ (lemat Strong 3050) skrócona forma imienia, dwukrotnie; propozycja trzyma „Jah, Jah” z powtórzeniem, alternatywa ujednolica do PAN i gubi formę oraz powtórzenie. לֹא־אַבִּיט אָדָם עוֹד עִם־יוֹשְׁבֵי חָדֶל „nie spojrzę już na człowieka wśród mieszkańców świata”. Status: YELLOW.\n\n### YELLOW 32 — דּוֹרִי נִסַּע וְנִגְלָה מִנִּי כְּאֹהֶל רֹעִי (werset dwunasty)\nPropozycja: „Moje pokolenie zerwano i zwinięto ode mnie jak namiot pasterza” (rekomenduję). Alternatywa: „Moje mieszkanie zerwano i zwinięto ode mnie jak namiot pasterza”. Uzasadnienie: דּוֹר (lemat Strong 1755) „pokolenie, mieszkanie, krąg życia”; propozycja „moje pokolenie” za lematem, alternatywa „moje mieszkanie” za obrazem namiotu. קִפַּדְתִּי כָאֹרֵג חַיַּי מִדַּלָּה יְבַצְּעֵנִי „zwinąłem jak tkacz moje życie, od osnowy mnie odetnie”. Status: YELLOW.\n\n### YELLOW 33 — שִׁוִּיתִי עַד־בֹּקֶר כָּאֲרִי כֵּן יְשַׁבֵּר כָּל־עַצְמוֹתָי (werset trzynasty)\nPropozycja: „Wyciszyłem się aż do rana; jak lew, tak łamie wszystkie moje kości” (rekomenduję). Alternatywa: „Czekałem spokojnie aż do rana; jak lew, tak łamie wszystkie kości moje”. Uzasadnienie: שִׁוִּיתִי (lemat Strong 7737 b) „wyciszyłem, wyrównałem, czekałem spokojnie”; propozycja „Wyciszyłem się”, alternatywa „Czekałem spokojnie”. מִיּוֹם עַד־לַיְלָה תַּשְׁלִימֵנִי „od dnia do nocy kończysz ze mną” powtórzone jak w wersecie dwunastym. Status: YELLOW.\n\n### YELLOW 34 — כְּסוּס עָגוּר כֵּן אֲצַפְצֵף אֶהְגֶּה כַּיּוֹנָה (werset czternasty)\nPropozycja: „Jak jaskółka, jak żuraw, tak świergoczę, grucham jak gołębica” (rekomenduję). Alternatywa: „Jak jaskółka i żuraw tak świergoczę, grucham jak gołębica”. Uzasadnienie: סוּס (lemat Strong 5483 a) i עָגוּר (lemat Strong 5693) ptaki: jaskółka i żuraw; אֲצַפְצֵף „świergoczę”, אֶהְגֶּה „grucham”. אֲדֹנָי עָשְׁקָה־לִּי עָרְבֵנִי „Panie, ucisk jest dla mnie, bądź moim poręczycielem” — אֲדֹנָי jako Panie. Status: YELLOW.\n\n### YELLOW 35 — אֶדַּדֶּה כָל־שְׁנוֹתַי עַל־מַר נַפְשִׁי (werset piętnasty)\nPropozycja: „Będę chodził powoli przez wszystkie moje lata w goryczy mojej duszy” (rekomenduję). Alternatywa: „Chodzić będę powoli przez wszystkie lata moje w goryczy duszy mojej”. Uzasadnienie: אֶדַּדֶּה (lemat Strong 1718) „będę chodził powoli, uroczyście”; מַר נַפְשִׁי „gorycz mojej duszy”. מָה־אֲדַבֵּר וְאָמַר־לִי וְהוּא עָשָׂה „Cóż powiem? I On mi powiedział, i On sam uczynił”. Status: YELLOW.\n\n### YELLOW 36 — אֲדֹנָי עֲלֵיהֶם יִחְיוּ וּלְכָל־בָּהֶן חַיֵּי רוּחִי (werset szesnasty)\nPropozycja: „Panie, przez nie żyją i we wszystkim w nich jest życie mojego ducha” (rekomenduję). Alternatywa: „Panie, na nich żyją i we wszystkim w nich życie ducha mojego”. Uzasadnienie: עֲלֵיהֶם „przez nie, na nich” — odniesienie nie jest nazwane w wersecie i propozycja go nie dopowiada. וְתַחֲלִימֵנִי וְהַחֲיֵנִי „uzdrowisz mnie i ożywisz mnie”; אֲדֹנָי jako Panie. Status: YELLOW.\n\n### YELLOW 37 — הִנֵּה לְשָׁלוֹם מַר־לִי מָר וְאַתָּה חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי (werset siedemnasty)\nPropozycja: „Oto dla pokoju była mi gorzka gorycz, a Ty przylgnąłeś do mojej duszy, ocalając ją od dołu zagłady” (rekomenduję). Alternatywa: „Oto dla pokoju miałem wielką gorycz, a Ty z miłości do duszy mojej ocaliłeś ją od dołu zniszczenia”. Uzasadnienie: לְשָׁלוֹם מַר־לִי מָר dosłownie „ku pokojowi gorzkie mi, gorycz”; חָשַׁקְתָּ (lemat Strong 2836 a) „przylgnąłeś, umiłowałeś”; שַׁחַת בְּלִי „dół zagłady, dół nicości”. כִּי הִשְׁלַכְתָּ אַחֲרֵי גֵוְךָ כָּל־חֲטָאָי „bo rzuciłeś za swoje plecy wszystkie moje grzechy” — obraz dosłowny. Status: YELLOW.\n\n### YELLOW 38 — לֹא־יְשַׂבְּרוּ יוֹרְדֵי־בוֹר אֶל־אֲמִתֶּךָ (werset osiemnasty)\nPropozycja: „schodzący do dołu nie wyczekują Twojej wierności” (rekomenduję). Alternatywa: „zstępujący do dołu nie czekają na wierność Twoją”. Uzasadnienie: יְשַׂבְּרוּ (lemat Strong 7663 b) „wyczekują, mają nadzieję”; אֱמֶת „wierność, prawda” tu „Twojej wierności”. כִּי לֹא שְׁאוֹל תּוֹדֶךָּ מָוֶת יְהַלְלֶךָּ „Bo Szeol Cię nie wysławia, śmierć Cię nie chwali”. Status: YELLOW.\n\n### YELLOW 39 — יְהוָה לְהוֹשִׁיעֵנִי וּנְגִנוֹתַי נְנַגֵּן (werset dwudziesty)\nPropozycja: „PAN jest ku mojemu zbawieniu, a my będziemy grać na strunach” (rekomenduję). Alternatywa: „PAN mnie zbawi, a my grać będziemy na strunach”. Uzasadnienie: לְהוֹשִׁיעֵנִי bezokolicznik „ku mojemu zbawieniu, aby mnie zbawić”; propozycja trzyma formę „jest ku mojemu zbawieniu”, alternatywa czasownikowo „mnie zbawi”. כָּל־יְמֵי חַיֵּינוּ עַל־בֵּית יְהוָה „przez wszystkie dni naszego życia w domu PANA”. Status: YELLOW.\n\n### YELLOW 40 — יִשְׂאוּ דְבֶלֶת תְּאֵנִים וְיִמְרְחוּ עַל־הַשְּׁחִין וְיֶחִי (werset dwudziesty pierwszy)\nPropozycja: „Niech wezmą placek figowy i przyłożą na wrzód, a wyzdrowieje” (rekomenduję). Alternatywa: „Niech wezmą placek figowy i przyłożą na wrzód, a ozdrowieje”. Uzasadnienie: דְּבֶלֶת תְּאֵנִים (lematy Strong 1690 i 8384) „placek figowy”; יִמְרְחוּ „przyłożą, posmarują”; שְׁחִין (lemat Strong 7822) „wrzód”; וְיֶחִי „i wyzdrowieje, i będzie żył”. Kolejność wersetów dwudziestego pierwszego i dwudziestego drugiego zachowano według źródła, bez przestawiania chronologii. Status: YELLOW.\n\n### YELLOW 41 — מָה אוֹת כִּי אֶעֱלֶה בֵּית יְהוָה (werset dwudziesty drugi)\nPropozycja: „Jaki jest znak, że pójdę do domu PANA?” (rekomenduję). Alternatywa: „Jaki znak, że wstąpię do domu PANA?”. Uzasadnienie: אוֹת (lemat Strong 226) „znak” jak w wersecie siódmym; אֶעֱלֶה „pójdę w górę, wstąpię”. Pytanie Ezechiasza stoi po poleceniu o placku figowym — przekład nie przestawia tekstu. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere w tym rozdziale nie ma."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.38.1",
+      "id": "refl.ISA.38",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ezechiasz odwraca twarz do ściany i płacze. Bóg odpowiada: usłyszałem modlitwę, zobaczyłem łzy. A potem człowiek, który miał umrzeć, pisze pieśń o żywym, który wysławia Boga. Pytania: Czy umiem odwrócić twarz do ściany i mówić do PANA szczerze? Czy wierzę, że On widzi łzy? Czy opowiadam synom — i innym — o Jego wierności? Gest na dziś: opowiedz jednej osobie o wierności PANA w twoim życiu. Modlitwa: PANIE, wspomnij na mnie i ożyw mnie; żywy, żywy będzie Cię wysławiał, jak ja dzisiaj. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się słowem o śmierci: uporządkuj swój dom. Ezechiasz odwraca twarz do ściany i płacze wielkim płaczem, a odpowiedź brzmi: usłyszałem twoją modlitwę, zobaczyłem twoje łzy. Piętnaście lat i cofnięty cień stopni. Potem pismo człowieka, który widział bramy Szeolu, zwijał życie jak tkacz i gruchał jak gołębica, a kończy: żywy, żywy wysławia PANA i ojciec opowiada synom Jego wierność.\n\nPytania: Czy umiem odwrócić twarz do ściany i mówić do PANA szczerze? Czy wierzę, że On słyszy modlitwę i widzi łzy? Czy opowiadam innym o Jego wierności?\n\nGest na dziś: Opowiedz dziś jednej osobie o wierności PANA w twoim życiu, jak ojciec opowiada synom.\n\nModlitwa: PANIE, wspomnij na mnie i ożyw mnie; żywy, żywy będzie Cię wysławiał, jak ja dziś. Amen.\n\n---"
     }
   ],
   "variants": [],
