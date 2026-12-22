@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ZEC",
+  "slug": "zachariasza",
+  "bookName": "Księga Zachariasza",
+  "shortRef": "Za 5",
+  "chapter": 5,
+  "chapterTitle": "Księga Zachariasza — Rozdział 5",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.78.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HAG2-MAL3-FINAL"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/zachariasza/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Latający zwój i przekleństwo",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Efa, kobieta i niegodziwość",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Dwie kobiety niosą efę do ziemi Szinear",
+      "startVerse": 9,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "ZEC.5.1",
+      "number": 1,
+      "text": "I znów podniosłem moje oczy i zobaczyłem, a oto latający zwój.",
+      "sourceRefs": [
+        "orig.ZEC.5.1"
+      ]
+    },
+    {
+      "id": "ZEC.5.2",
+      "number": 2,
+      "text": "I powiedział do mnie: Co ty widzisz? I powiedziałem: Widzę latający zwój; jego długość dwadzieścia łokci, a jego szerokość dziesięć łokci.",
+      "sourceRefs": [
+        "orig.ZEC.5.2"
+      ]
+    },
+    {
+      "id": "ZEC.5.3",
+      "number": 3,
+      "text": "I powiedział do mnie: To jest przekleństwo wychodzące na oblicze całej ziemi. Bo każdy, kto kradnie, z tej strony według niego zostanie usunięty, i każdy, kto przysięga, z tej strony według niego zostanie usunięty.",
+      "sourceRefs": [
+        "orig.ZEC.5.3"
+      ]
+    },
+    {
+      "id": "ZEC.5.4",
+      "number": 4,
+      "text": "Wyprowadziłem je — oświadczenie PANA Zastępów — i wejdzie do domu złodzieja i do domu przysięgającego na moje imię fałszywie; i zamieszka pośrodku jego domu i strawi go wraz z jego drewnem i jego kamieniami.",
+      "sourceRefs": [
+        "orig.ZEC.5.4"
+      ]
+    },
+    {
+      "id": "ZEC.5.5",
+      "number": 5,
+      "text": "I wyszedł posłaniec mówiący we mnie i powiedział do mnie: Podnieś teraz twoje oczy i zobacz, co to wychodzi.",
+      "sourceRefs": [
+        "orig.ZEC.5.5"
+      ]
+    },
+    {
+      "id": "ZEC.5.6",
+      "number": 6,
+      "text": "I powiedziałem: Co to jest? I powiedział: To jest efa, która wychodzi. I powiedział: To jest ich oko na całej ziemi.",
+      "sourceRefs": [
+        "orig.ZEC.5.6"
+      ]
+    },
+    {
+      "id": "ZEC.5.7",
+      "number": 7,
+      "text": "A oto krąg ołowiu został podniesiony, a oto jedna kobieta siedziała pośrodku efy.",
+      "sourceRefs": [
+        "orig.ZEC.5.7"
+      ]
+    },
+    {
+      "id": "ZEC.5.8",
+      "number": 8,
+      "text": "I powiedział: To jest niegodziwość. I wrzucił ją do środka efy i wrzucił kamień ołowiu na jej otwór.",
+      "sourceRefs": [
+        "orig.ZEC.5.8"
+      ]
+    },
+    {
+      "id": "ZEC.5.9",
+      "number": 9,
+      "text": "I podniosłem moje oczy i zobaczyłem, a oto dwie kobiety wychodziły, a wiatr był w ich skrzydłach; a miały skrzydła jak skrzydła bociana. I podniosły efę między ziemię a niebo.",
+      "sourceRefs": [
+        "orig.ZEC.5.9"
+      ]
+    },
+    {
+      "id": "ZEC.5.10",
+      "number": 10,
+      "text": "I powiedziałem do posłańca mówiącego we mnie: Dokąd one niosą efę?",
+      "sourceRefs": [
+        "orig.ZEC.5.10"
+      ]
+    },
+    {
+      "id": "ZEC.5.11",
+      "number": 11,
+      "text": "I powiedział do mnie: Aby zbudować dla niej dom w ziemi Szinear; i gdy będzie przygotowany, zostanie postawiona tam na swoim miejscu.",
+      "sourceRefs": [
+        "orig.ZEC.5.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ZEC.5.1",
+      "verseNumber": 1,
+      "text": "וָאָשׁ֕וּב וָאֶשָּׂ֥א עֵינַ֖י וָֽאֶרְאֶ֑ה וְהִנֵּ֖ה מְגִלָּ֥ה עָפָֽה ׃ Lematy: וָאָשׁ֕וּב (c/7725; HC/Vqw1cs); וָאֶשָּׂ֥א (c/5375; HC/Vqw1cs); עֵינַ֖י (5869 a; HNcbdc/Sp1cs); וָֽאֶרְאֶ֑ה (c/7200; HC/Vqw1cs); וְהִנֵּ֖ה (c/2009; HC/Tm); מְגִלָּ֥ה (4039; HNcfsa); עָפָֽה (5774 a; HVqrfsa)."
+    },
+    {
+      "id": "orig.ZEC.5.2",
+      "verseNumber": 2,
+      "text": "וַיֹּ֣אמֶר אֵלַ֔י מָ֥ה אַתָּ֖ה רֹאֶ֑ה וָאֹמַ֗ר אֲנִ֤י רֹאֶה֙ מְגִלָּ֣ה עָפָ֔ה אָרְכָּהּ֙ עֶשְׂרִ֣ים בָּֽאַמָּ֔ה וְרָחְבָּ֖הּ עֶ֥שֶׂר בָּאַמָּֽה ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַ֔י (413; HR/Sp1cs); מָ֥ה (4100; HTi); אַתָּ֖ה (859 a; HPp2ms); רֹאֶ֑ה (7200; HVqrmsa); וָאֹמַ֗ר (c/559; HC/Vqw1cs); אֲנִ֤י (589; HPp1cs); רֹאֶה֙ (7200; HVqrmsa); מְגִלָּ֣ה (4039; HNcfsa); עָפָ֔ה (5774 a; HVqrfsa); אָרְכָּהּ֙ (753; HNcmsc/Sp3fs); עֶשְׂרִ֣ים (6242; HAcbpa); בָּֽאַמָּ֔ה (b/520 a; HRd/Ncfsa); וְרָחְבָּ֖הּ (c/7341; HC/Ncmsc/Sp3fs); עֶ֥שֶׂר (6235; HAcfsa); בָּאַמָּֽה (b/520 a; HRd/Ncfsa)."
+    },
+    {
+      "id": "orig.ZEC.5.3",
+      "verseNumber": 3,
+      "text": "וַיֹּ֣אמֶר אֵלַ֔י זֹ֚את הָֽאָלָ֔ה הַיּוֹצֵ֖את עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ כִּ֣י כָל־הַגֹּנֵ֗ב מִזֶּה֙ כָּמ֣וֹהָ נִקָּ֔ה וְכָל־הַנִּ֨שְׁבָּ֔ע מִזֶּ֖ה כָּמ֥וֹהָ נִקָּֽה ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַ֔י (413; HR/Sp1cs); זֹ֚את (2063; HPdxfs); הָֽאָלָ֔ה (d/423; HTd/Ncfsa); הַיּוֹצֵ֖את (d/3318; HTd/Vqrfsa); עַל (5921 a; HR); פְּנֵ֣י (6440; HNcbpc); כָל (3605; HNcmsc); הָאָ֑רֶץ (d/776; HTd/Ncbsa); כִּ֣י (3588 a; HC); כָל (3605; HNcmsc); הַגֹּנֵ֗ב (d/1589; HTd/Vqrmsa); מִזֶּה֙ (m/2088; HR/Pdxms); כָּמ֣וֹהָ (3644; HR/Sp3fs); נִקָּ֔ה (5352; HVNp3ms); וְכָל (c/3605; HC/Ncmsc); הַנִּ֨שְׁבָּ֔ע (d/7650; HTd/VNrmsa); מִזֶּ֖ה (m/2088; HR/Pdxms); כָּמ֥וֹהָ (3644; HR/Sp3fs); נִקָּֽה (5352; HVNp3ms)."
+    },
+    {
+      "id": "orig.ZEC.5.4",
+      "verseNumber": 4,
+      "text": "הוֹצֵאתִ֗יהָ נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת וּבָ֨אָה֙ אֶל־בֵּ֣ית הַגַּנָּ֔ב וְאֶל־בֵּ֛ית הַנִּשְׁבָּ֥ע בִּשְׁמִ֖י לַשָּׁ֑קֶר וְלָ֨נֶה֙ בְּת֣וֹךְ בֵּית֔וֹ וְכִלַּ֖תּוּ וְאֶת־עֵצָ֥יו וְאֶת־אֲבָנָֽיו ׃ Lematy: הוֹצֵאתִ֗יהָ (3318; HVhp1cs/Sp3fs); נְאֻם֙ (5002; HNcmsc); יְהוָ֣ה (3068; HNp); צְבָא֔וֹת (6635 b; HNcbpa); וּבָ֨אָה֙ (c/935; HC/Vqq3fs); אֶל (413; HR); בֵּ֣ית (1004 b; HNcmsc); הַגַּנָּ֔ב (d/1590; HTd/Ncmsa); וְאֶל (c/413; HC/R); בֵּ֛ית (1004 b; HNcmsc); הַנִּשְׁבָּ֥ע (d/7650; HTd/VNrmsa); בִּשְׁמִ֖י (b/8034; HR/Ncmsc/Sp1cs); לַשָּׁ֑קֶר (l/8267; HRd/Ncmsa); וְלָ֨נֶה֙ (c/3885 a; HC/Vqq3fs); בְּת֣וֹךְ (b/8432; HR/Ncmsc); בֵּית֔וֹ (1004 b; HNcmsc/Sp3ms); וְכִלַּ֖תּוּ (c/3615; HC/Vpq3fs/Sp3ms); וְאֶת (c/853; HC/To); עֵצָ֥יו (6086; HNcmpc/Sp3ms); וְאֶת (c/853; HC/To); אֲבָנָֽיו (68; HNcfpc/Sp3ms)."
+    },
+    {
+      "id": "orig.ZEC.5.5",
+      "verseNumber": 5,
+      "text": "וַיֵּצֵ֕א הַמַּלְאָ֖ךְ הַדֹּבֵ֣ר בִּ֑י וַיֹּ֣אמֶר אֵלַ֔י שָׂ֣א נָ֤א עֵינֶ֨יךָ֙ וּרְאֵ֔ה מָ֖ה הַיּוֹצֵ֥את הַזֹּֽאת ׃ Lematy: וַיֵּצֵ֕א (c/3318; HC/Vqw3ms); הַמַּלְאָ֖ךְ (d/4397; HTd/Ncmsa); הַדֹּבֵ֣ר (d/1696; HTd/Vqrmsa); בִּ֑י (b; HR/Sp1cs); וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַ֔י (413; HR/Sp1cs); שָׂ֣א (5375; HVqv2ms); נָ֤א (4994; HTe); עֵינֶ֨יךָ֙ (5869 a; HNcbdc/Sp2ms); וּרְאֵ֔ה (c/7200; HC/Vqv2ms); מָ֖ה (4100; HTi); הַיּוֹצֵ֥את (d/3318; HTd/Vqrfsa); הַזֹּֽאת (d/2063; HTd/Pdxfs)."
+    },
+    {
+      "id": "orig.ZEC.5.6",
+      "verseNumber": 6,
+      "text": "וָאֹמַ֖ר מַה־הִ֑יא וַיֹּ֗אמֶר זֹ֤את הָֽאֵיפָה֙ הַיּוֹצֵ֔את וַיֹּ֕אמֶר זֹ֥את עֵינָ֖ם בְּכָל־הָאָֽרֶץ ׃ Lematy: וָאֹמַ֖ר (c/559; HC/Vqw1cs); מַה (4100; HTi); הִ֑יא (1931; HPp3fs); וַיֹּ֗אמֶר (c/559; HC/Vqw3ms); זֹ֤את (2063; HPdxfs); הָֽאֵיפָה֙ (d/374; HTd/Ncfsa); הַיּוֹצֵ֔את (d/3318; HTd/Vqrfsa); וַיֹּ֕אמֶר (c/559; HC/Vqw3ms); זֹ֥את (2063; HPdxfs); עֵינָ֖ם (5869 a; HNcbsc/Sp3mp); בְּכָל (b/3605; HR/Ncmsc); הָאָֽרֶץ (d/776; HTd/Ncbsa)."
+    },
+    {
+      "id": "orig.ZEC.5.7",
+      "verseNumber": 7,
+      "text": "וְהִנֵּ֛ה כִּכַּ֥ר עֹפֶ֖רֶת נִשֵּׂ֑את וְזֹאת֙ אִשָּׁ֣ה אַחַ֔ת יוֹשֶׁ֖בֶת בְּת֥וֹךְ הָאֵיפָֽה ׃ Lematy: וְהִנֵּ֛ה (c/2009; HC/Tm); כִּכַּ֥ר (3603; HNcbsc); עֹפֶ֖רֶת (5777; HNcfsa); נִשֵּׂ֑את (5375; HVNsfsa); וְזֹאת֙ (c/2063; HC/Pdxfs); אִשָּׁ֣ה (802; HNcfsa); אַחַ֔ת (259; HAcfsa); יוֹשֶׁ֖בֶת (3427; HVqrfsa); בְּת֥וֹךְ (b/8432; HR/Ncmsc); הָאֵיפָֽה (d/374; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.ZEC.5.8",
+      "verseNumber": 8,
+      "text": "וַיֹּ֨אמֶר֙ זֹ֣את הָרִשְׁעָ֔ה וַיַּשְׁלֵ֥ךְ אֹתָ֖הּ אֶל־תּ֣וֹךְ הָֽאֵיפָ֑ה וַיַּשְׁלֵ֛ךְ אֶת־אֶ֥בֶן הָעֹפֶ֖רֶת אֶל־פִּֽיהָ ׃ ס Lematy: וַיֹּ֨אמֶר֙ (c/559; HC/Vqw3ms); זֹ֣את (2063; HPdxfs); הָרִשְׁעָ֔ה (d/7564; HTd/Ncfsa); וַיַּשְׁלֵ֥ךְ (c/7993; HC/Vhw3ms); אֹתָ֖הּ (853; HTo/Sp3fs); אֶל (413; HR); תּ֣וֹךְ (8432; HNcmsc); הָֽאֵיפָ֑ה (d/374; HTd/Ncfsa); וַיַּשְׁלֵ֛ךְ (c/7993; HC/Vhw3ms); אֶת (853; HTo); אֶ֥בֶן (68; HNcfsc); הָעֹפֶ֖רֶת (d/5777; HTd/Ncfsa); אֶל (413; HR); פִּֽיהָ (6310; HNcmsc/Sp3fs)."
+    },
+    {
+      "id": "orig.ZEC.5.9",
+      "verseNumber": 9,
+      "text": "וָאֶשָּׂ֨א עֵינַ֜י וָאֵ֗רֶא וְהִנֵּה֩ שְׁתַּ֨יִם נָשִׁ֤ים יֽוֹצְאוֹת֙ וְר֣וּחַ בְּכַנְפֵיהֶ֔ם וְלָהֵ֥נָּה כְנָפַ֖יִם כְּכַנְפֵ֣י הַחֲסִידָ֑ה וַתִּשֶּׂ֨אנָה֙ אֶת־הָ֣אֵיפָ֔ה בֵּ֥ין הָאָ֖רֶץ וּבֵ֥ין הַשָּׁמָֽיִם ׃ Lematy: וָאֶשָּׂ֨א (c/5375; HC/Vqw1cs); עֵינַ֜י (5869 a; HNcbdc/Sp1cs); וָאֵ֗רֶא (c/7200; HC/Vqw1cs); וְהִנֵּה֩ (c/2009; HC/Tm); שְׁתַּ֨יִם (8147; HAcfda); נָשִׁ֤ים (802; HNcfpa); יֽוֹצְאוֹת֙ (3318; HVqrfpa); וְר֣וּחַ (c/7307; HC/Ncbsa); בְּכַנְפֵיהֶ֔ם (b/3671; HR/Ncfdc/Sp3mp); וְלָהֵ֥נָּה (c/l/2007; HC/R/Sp3fp); כְנָפַ֖יִם (3671; HNcfda); כְּכַנְפֵ֣י (k/3671; HR/Ncfdc); הַחֲסִידָ֑ה (d/2624; HTd/Ncfsa); וַתִּשֶּׂ֨אנָה֙ (c/5375; HC/Vqw3fp); אֶת (853; HTo); הָ֣אֵיפָ֔ה (d/374; HTd/Ncfsa); בֵּ֥ין (996; HR); הָאָ֖רֶץ (d/776; HTd/Ncbsa); וּבֵ֥ין (c/996; HC/R); הַשָּׁמָֽיִם (d/8064; HTd/Ncmpa)."
+    },
+    {
+      "id": "orig.ZEC.5.10",
+      "verseNumber": 10,
+      "text": "וָאֹמַ֕ר אֶל־הַמַּלְאָ֖ךְ הַדֹּבֵ֣ר בִּ֑י אָ֛נָה הֵ֥מָּה מֽוֹלִכ֖וֹת אֶת־הָאֵיפָֽה ׃ Lematy: וָאֹמַ֕ר (c/559; HC/Vqw1cs); אֶל (413; HR); הַמַּלְאָ֖ךְ (d/4397; HTd/Ncmsa); הַדֹּבֵ֣ר (d/1696; HTd/Vqrmsa); בִּ֑י (b; HR/Sp1cs); אָ֛נָה (575; HD); הֵ֥מָּה (1992; HPp3mp); מֽוֹלִכ֖וֹת (3212; HVhrfpa); אֶת (853; HTo); הָאֵיפָֽה (d/374; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.ZEC.5.11",
+      "verseNumber": 11,
+      "text": "וַיֹּ֣אמֶר אֵלַ֔י לִבְנֽוֹת־לָ֥הֿ בַ֖יִת בְּאֶ֣רֶץ שִׁנְעָ֑ר וְהוּכַ֛ן וְהֻנִּ֥יחָה שָּׁ֖ם עַל־מְכֻנָתָֽהּ ׃ ס Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַ֔י (413; HR/Sp1cs); לִבְנֽוֹת (l/1129; HR/Vqc); לָ֥הֿ (l; HR/Sp3fs); בַ֖יִת (1004 b; HNcmsa); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); שִׁנְעָ֑ר (8152; HNp); וְהוּכַ֛ן (c/3559 a; HC/VHq3ms); וְהֻנִּ֥יחָה (c/3240; HC/VHq3fs); שָּׁ֖ם (8033; HD); עַל (5921 a; HR); מְכֻנָתָֽהּ (4369; HNcfsc/Sp3fs)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ZEC.5",
+      "title": "Warstwa Głębia",
+      "text": "- וָאָשׁ֕וּב וָאֶשָּׂ֥א עֵינַ֖י וָֽאֶרְאֶ֑ה וְהִנֵּ֖ה מְגִלָּ֥ה עָפָֽה ׃ (werset pierwszy) oddano „I znów podniosłem moje oczy i zobaczyłem, a oto latający zwój.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֣אמֶר אֵלַ֔י מָ֥ה אַתָּ֖ה רֹאֶ֑ה וָאֹמַ֗ר אֲנִ֤י רֹאֶה֙ מְגִלָּ֣ה עָפָ֔ה אָרְכָּהּ֙ עֶשְׂרִ֣ים בָּֽאַמָּ֔ה וְרָחְבָּ֖הּ עֶ֥שֶׂר בָּאַמָּֽה ׃ (werset drugi) oddano „I powiedział do mnie: Co ty widzisz? I powiedziałem: Widzę latający zwój; jego długość dwadzieścia łokci, a jego szerokość dziesięć łokci.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֣אמֶר אֵלַ֔י זֹ֚את הָֽאָלָ֔ה הַיּוֹצֵ֖את עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ כִּ֣י כָל־הַגֹּנֵ֗ב מִזֶּה֙ כָּמ֣וֹהָ נִקָּ֔ה וְכָל־הַנִּ֨שְׁבָּ֔ע מִזֶּ֖ה כָּמ֥וֹהָ נִקָּֽה ׃ (werset trzeci) oddano „I powiedział do mnie: To jest przekleństwo wychodzące na oblicze całej ziemi. Bo każdy, kto kradnie, z tej strony według niego zostanie usunięty, i każdy, kto przysięga, z tej strony według niego zostanie usunięty.” — karta decyzji YELLOW poniżej.\n- הוֹצֵאתִ֗יהָ נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת וּבָ֨אָה֙ אֶל־בֵּ֣ית הַגַּנָּ֔ב וְאֶל־בֵּ֛ית הַנִּשְׁבָּ֥ע בִּשְׁמִ֖י לַשָּׁ֑קֶר וְלָ֨נֶה֙ בְּת֣וֹךְ בֵּית֔וֹ וְכִלַּ֖תּוּ וְאֶת־עֵצָ֥יו וְאֶת־אֲבָנָֽיו ׃ (werset czwarty) oddano „Wyprowadziłem je — oświadczenie PANA Zastępów — i wejdzie do domu złodzieja i do domu przysięgającego na moje imię fałszywie; i zamieszka pośrodku jego domu i strawi go wraz z jego drewnem i jego kamieniami.” — karta decyzji YELLOW poniżej.\n- וַיֵּצֵ֕א הַמַּלְאָ֖ךְ הַדֹּבֵ֣ר בִּ֑י וַיֹּ֣אמֶר אֵלַ֔י שָׂ֣א נָ֤א עֵינֶ֨יךָ֙ וּרְאֵ֔ה מָ֖ה הַיּוֹצֵ֥את הַזֹּֽאת ׃ (werset piąty) oddano „I wyszedł posłaniec mówiący we mnie i powiedział do mnie: Podnieś teraz twoje oczy i zobacz, co to wychodzi.” — karta decyzji YELLOW poniżej.\n- וָאֹמַ֖ר מַה־הִ֑יא וַיֹּ֗אמֶר זֹ֤את הָֽאֵיפָה֙ הַיּוֹצֵ֔את וַיֹּ֕אמֶר זֹ֥את עֵינָ֖ם בְּכָל־הָאָֽרֶץ ׃ (werset szósty) oddano „I powiedziałem: Co to jest? I powiedział: To jest efa, która wychodzi. I powiedział: To jest ich oko na całej ziemi.” — karta decyzji YELLOW poniżej.\n- וְהִנֵּ֛ה כִּכַּ֥ר עֹפֶ֖רֶת נִשֵּׂ֑את וְזֹאת֙ אִשָּׁ֣ה אַחַ֔ת יוֹשֶׁ֖בֶת בְּת֥וֹךְ הָאֵיפָֽה ׃ (werset siódmy) oddano „A oto krąg ołowiu został podniesiony, a oto jedna kobieta siedziała pośrodku efy.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֨אמֶר֙ זֹ֣את הָרִשְׁעָ֔ה וַיַּשְׁלֵ֥ךְ אֹתָ֖הּ אֶל־תּ֣וֹךְ הָֽאֵיפָ֑ה וַיַּשְׁלֵ֛ךְ אֶת־אֶ֥בֶן הָעֹפֶ֖רֶת אֶל־פִּֽיהָ ׃ ס (werset ósmy) oddano „I powiedział: To jest niegodziwość. I wrzucił ją do środka efy i wrzucił kamień ołowiu na jej otwór.” — karta decyzji YELLOW poniżej.\n- וָאֶשָּׂ֨א עֵינַ֜י וָאֵ֗רֶא וְהִנֵּה֩ שְׁתַּ֨יִם נָשִׁ֤ים יֽוֹצְאוֹת֙ וְר֣וּחַ בְּכַנְפֵיהֶ֔ם וְלָהֵ֥נָּה כְנָפַ֖יִם כְּכַנְפֵ֣י הַחֲסִידָ֑ה וַתִּשֶּׂ֨אנָה֙ אֶת־הָ֣אֵיפָ֔ה בֵּ֥ין הָאָ֖רֶץ וּבֵ֥ין הַשָּׁמָֽיִם ׃ (werset dziewiąty) oddano „I podniosłem moje oczy i zobaczyłem, a oto dwie kobiety wychodziły, a wiatr był w ich skrzydłach; a miały skrzydła jak skrzydła bociana. I podniosły efę między ziemię a niebo.” — karta decyzji YELLOW poniżej.\n- וָאֹמַ֕ר אֶל־הַמַּלְאָ֖ךְ הַדֹּבֵ֣ר בִּ֑י אָ֛נָה הֵ֥מָּה מֽוֹלִכ֖וֹת אֶת־הָאֵיפָֽה ׃ (werset dziesiąty) oddano „I powiedziałem do posłańca mówiącego we mnie: Dokąd one niosą efę?” — karta decyzji YELLOW poniżej.\n- וַיֹּ֣אמֶר אֵלַ֔י לִבְנֽוֹת־לָ֥הֿ בַ֖יִת בְּאֶ֣רֶץ שִׁנְעָ֑ר וְהוּכַ֛ן וְהֻנִּ֥יחָה שָּׁ֖ם עַל־מְכֻנָתָֽהּ ׃ ס (werset jedenasty) oddano „I powiedział do mnie: Aby zbudować dla niej dom w ziemi Szinear; i gdy będzie przygotowany, zostanie postawiona tam na swoim miejscu.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 1 razy — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) występuje 0 razy. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Ketiw/qere w tym rozdziale nie występuje.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — znów podniosłem oczy; latający zwój (werset pierwszy)\nPropozycja: „I znów podniosłem moje oczy i zobaczyłem, a oto latający zwój.” (rekomenduję). Alternatywa: „I znowu podniosłem wzrok i ujrzałem latający zwój.”. Uzasadnienie: וָאָשׁוּב וָאֶשָּׂא עֵינַי וָאֶרְאֶה jako „i znów podniosłem moje oczy i zobaczyłem” — וָאָשׁוּב jako „znów”, do decyzji Prezesa; וְהִנֵּה מְגִלָּה עָפָה jako „a oto latający zwój”. Status: YELLOW.\n\n### YELLOW 2 — co ty widzisz? zwój dwadzieścia na dziesięć łokci (werset drugi)\nPropozycja: „I powiedział do mnie: Co ty widzisz? I powiedziałem: Widzę latający zwój; jego długość dwadzieścia łokci, a jego szerokość dziesięć łokci.” (rekomenduję). Alternatywa: „Zapytał mnie: Co widzisz? Odpowiedziałem: Widzę latający zwój, długi na dwadzieścia łokci i szeroki na dziesięć łokci.”. Uzasadnienie: וַיֹּאמֶר אֵלַי מָה אַתָּה רֹאֶה jako „i powiedział do mnie: co ty widzisz?” — pytanie zachowano; וָאֹמַר אֲנִי רֹאֶה מְגִלָּה עָפָה jako „i powiedziałem: widzę latający zwój”; אָרְכָּהּ עֶשְׂרִים בָּאַמָּה וְרָחְבָּהּ עֶשֶׂר בָּאַמָּה jako „jego długość dwadzieścia łokci, a jego szerokość dziesięć łokci” — liczby zapisane słownie. Status: YELLOW.\n\n### YELLOW 3 — przekleństwo na oblicze całej ziemi (werset trzeci)\nPropozycja: „I powiedział do mnie: To jest przekleństwo wychodzące na oblicze całej ziemi. Bo każdy, kto kradnie, z tej strony według niego zostanie usunięty, i każdy, kto przysięga, z tej strony według niego zostanie usunięty.” (rekomenduję). Alternatywa: „Powiedział mi: To przekleństwo, które wychodzi na całą ziemię; każdy złodziej zostanie według niego usunięty z jednej strony, a każdy krzywoprzysięzca z drugiej.”. Uzasadnienie: וַיֹּאמֶר אֵלַי זֹאת הָאָלָה הַיּוֹצֵאת עַל־פְּנֵי כָל־הָאָרֶץ jako „i powiedział do mnie: to jest przekleństwo wychodzące na oblicze całej ziemi”; כִּי כָל־הַגֹּנֵב מִזֶּה כָּמוֹהָ נִקָּה jako „bo każdy, kto kradnie, z tej strony według niego zostanie usunięty”; וְכָל־הַנִּשְׁבָּע מִזֶּה כָּמוֹהָ נִקָּה jako „i każdy, kto przysięga, z tej strony według niego zostanie usunięty” — powtórzenie מִזֶּה כָּמוֹהָ נִקָּה zachowano, נִקָּה do decyzji Prezesa, osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 4 — miejsce trudne — נִקָּה (werset trzeci)\nPropozycja: „zostanie usunięty” (rekomenduję). Alternatywa: „zostanie oczyszczony”. Uzasadnienie: נִקָּה (lemat Strong 5352, morfologia HVNp3ms) występuje dwa razy, przy kradnącym i przy przysięgającym; Przekład wybiera „zostanie usunięty” w kontekście przekleństwa, alternatywa dosłowna „zostanie oczyszczony/uznany za czystego” do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 5 — przekleństwo wejdzie do domu złodzieja (werset czwarty)\nPropozycja: „Wyprowadziłem je — oświadczenie PANA Zastępów — i wejdzie do domu złodzieja i do domu przysięgającego na moje imię fałszywie; i zamieszka pośrodku jego domu i strawi go wraz z jego drewnem i jego kamieniami.” (rekomenduję). Alternatywa: „Posłałem je — oświadczenie PANA Zastępów — i wejdzie do domu złodzieja oraz do domu tego, kto fałszywie przysięga na moje imię; zamieszka w jego domu i strawi go z drewnem i kamieniami.”. Uzasadnienie: הוֹצֵאתִיהָ נְאֻם יְהוָה צְבָאוֹת jako „wyprowadziłem je — oświadczenie PANA Zastępów”, imię JHWH jako PAN; וּבָאָה אֶל־בֵּית הַגַּנָּב וְאֶל־בֵּית הַנִּשְׁבָּע בִּשְׁמִי לַשָּׁקֶר jako „i wejdzie do domu złodzieja i do domu przysięgającego na moje imię fałszywie”; וְלָנֶה בְּתוֹךְ בֵּיתוֹ וְכִלַּתּוּ וְאֶת־עֵצָיו וְאֶת־אֲבָנָיו jako „i zamieszka pośrodku jego domu i strawi go wraz z jego drewnem i jego kamieniami”. Status: YELLOW.\n\n### YELLOW 6 — podnieś oczy i zobacz, co wychodzi (werset piąty)\nPropozycja: „I wyszedł posłaniec mówiący we mnie i powiedział do mnie: Podnieś teraz twoje oczy i zobacz, co to wychodzi.” (rekomenduję). Alternatywa: „Posłaniec mówiący we mnie wyszedł i rzekł: Podnieś teraz wzrok i zobacz, co wychodzi.”. Uzasadnienie: וַיֵּצֵא הַמַּלְאָךְ הַדֹּבֵר בִּי וַיֹּאמֶר אֵלַי jako „i wyszedł posłaniec mówiący we mnie i powiedział do mnie” — מַלְאָךְ jako „posłaniec”, nie „anioł”, do decyzji Prezesa; שָׂא נָא עֵינֶיךָ וּרְאֵה מָה הַיּוֹצֵאת הַזֹּאת jako „podnieś teraz twoje oczy i zobacz, co to wychodzi” — rozkazy i pytanie zachowano. Status: YELLOW.\n\n### YELLOW 7 — efa wychodząca; ich oko na całej ziemi (werset szósty)\nPropozycja: „I powiedziałem: Co to jest? I powiedział: To jest efa, która wychodzi. I powiedział: To jest ich oko na całej ziemi.” (rekomenduję). Alternatywa: „Zapytałem: Co to jest? Powiedział: To wychodząca efa. I dodał: To ich wygląd na całej ziemi.”. Uzasadnienie: וָאֹמַר מַה־הִיא jako „i powiedziałem: co to jest?” — pytanie zachowano; וַיֹּאמֶר זֹאת הָאֵיפָה הַיּוֹצֵאת jako „i powiedział: to jest efa, która wychodzi” — אֵיפָה jako „efa”, miara, do decyzji Prezesa; וַיֹּאמֶר זֹאת עֵינָם בְּכָל־הָאָרֶץ jako „i powiedział: to jest ich oko na całej ziemi” — עֵינָם dosłownie, osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 8 — miejsce trudne — זֹאת עֵינָם בְּכָל־הָאָרֶץ (werset szósty)\nPropozycja: „to jest ich oko na całej ziemi” (rekomenduję). Alternatywa: „to jest ich wygląd na całej ziemi”. Uzasadnienie: עֵינָם (lemat Strong 5869 z sufiksem) dosłownie znaczy „ich oko”; Przekład zachowuje dosłowność bez rozstrzygania, czy chodzi o wygląd, miarę czy sposób patrzenia. Status: YELLOW.\n\n### YELLOW 9 — krąg ołowiu i kobieta w efie (werset siódmy)\nPropozycja: „A oto krąg ołowiu został podniesiony, a oto jedna kobieta siedziała pośrodku efy.” (rekomenduję). Alternatywa: „A oto podniesiono ołowianą pokrywę i ujrzałem kobietę siedzącą w środku efy.”. Uzasadnienie: וְהִנֵּה כִּכַּר עֹפֶרֶת נִשֵּׂאת jako „a oto krąg ołowiu został podniesiony” — כִּכַּר עֹפֶרֶת do decyzji Prezesa; וְזֹאת אִשָּׁה אַחַת יוֹשֶׁבֶת בְּתוֹךְ הָאֵיפָה jako „a oto jedna kobieta siedziała pośrodku efy” — liczba zapisana słownie. Status: YELLOW.\n\n### YELLOW 10 — to jest niegodziwość; kamień ołowiu na otworze (werset ósmy)\nPropozycja: „I powiedział: To jest niegodziwość. I wrzucił ją do środka efy i wrzucił kamień ołowiu na jej otwór.” (rekomenduję). Alternatywa: „Powiedział: To niegodziwość. Wrzucił ją do efy i zamknął jej otwór ołowianym kamieniem.”. Uzasadnienie: וַיֹּאמֶר זֹאת הָרִשְׁעָה jako „i powiedział: to jest niegodziwość”; וַיַּשְׁלֵךְ אֹתָהּ אֶל־תּוֹךְ הָאֵיפָה jako „i wrzucił ją do środka efy”; וַיַּשְׁלֵךְ אֶת־אֶבֶן הָעֹפֶרֶת אֶל־פִּיהָ jako „i wrzucił kamień ołowiu na jej otwór” — powtórzenie וַיַּשְׁלֵךְ zachowano; po wersecie w pliku stoi znak samekh. Status: YELLOW.\n\n### YELLOW 11 — dwie kobiety ze skrzydłami bociana niosą efę (werset dziewiąty)\nPropozycja: „I podniosłem moje oczy i zobaczyłem, a oto dwie kobiety wychodziły, a wiatr był w ich skrzydłach; a miały skrzydła jak skrzydła bociana. I podniosły efę między ziemię a niebo.” (rekomenduję). Alternatywa: „Podniosłem wzrok i ujrzałem dwie kobiety wychodzące, z wiatrem w skrzydłach; skrzydła miały jak bocian. Podniosły efę między ziemię a niebo.”. Uzasadnienie: וָאֶשָּׂא עֵינַי וָאֵרֶא וְהִנֵּה שְׁתַּיִם נָשִׁים יוֹצְאוֹת jako „i podniosłem moje oczy i zobaczyłem, a oto dwie kobiety wychodziły” — liczba zapisana słownie; וְרוּחַ בְּכַנְפֵיהֶם וְלָהֵנָּה כְנָפַיִם כְּכַנְפֵי הַחֲסִידָה jako „a wiatr był w ich skrzydłach; a miały skrzydła jak skrzydła bociana” — רוּחַ jako „wiatr”, הַחֲסִידָה to bocian, nie חֶסֶד; וַתִּשֶּׂאנָה אֶת־הָאֵיפָה בֵּין הָאָרֶץ וּבֵין הַשָּׁמָיִם jako „i podniosły efę między ziemię a niebo”. Status: YELLOW.\n\n### YELLOW 12 — dokąd one niosą efę? (werset dziesiąty)\nPropozycja: „I powiedziałem do posłańca mówiącego we mnie: Dokąd one niosą efę?” (rekomenduję). Alternatywa: „Zapytałem posłańca mówiącego we mnie: Dokąd niosą efę?”. Uzasadnienie: וָאֹמַר אֶל־הַמַּלְאָךְ הַדֹּבֵר בִּי jako „i powiedziałem do posłańca mówiącego we mnie” — מַלְאָךְ jako „posłaniec” do decyzji Prezesa; אָנָה הֵמָּה מוֹלִכוֹת אֶת־הָאֵיפָה jako „dokąd one niosą efę?” — pytanie zachowano. Status: YELLOW.\n\n### YELLOW 13 — dom dla niej w ziemi Szinear (werset jedenasty)\nPropozycja: „I powiedział do mnie: Aby zbudować dla niej dom w ziemi Szinear; i gdy będzie przygotowany, zostanie postawiona tam na swoim miejscu.” (rekomenduję). Alternatywa: „Odpowiedział: Aby zbudować jej dom w ziemi Szinear; gdy będzie gotowy, zostanie tam postawiona na swoim miejscu.”. Uzasadnienie: וַיֹּאמֶר אֵלַי לִבְנוֹת־לָהּ בַיִת בְּאֶרֶץ שִׁנְעָר jako „i powiedział do mnie: aby zbudować dla niej dom w ziemi Szinear” — imiona własne w polskiej transliteracji; וְהוּכַן וְהֻנִּיחָה שָּׁם עַל־מְכֻנָתָהּ jako „i gdy będzie przygotowany, zostanie postawiona tam na swoim miejscu” — zmiana rodzaju orzeczeń zachowana, osobna karta poniżej; po wersecie w pliku stoi znak samekh. Status: YELLOW.\n\n### YELLOW 14 — miejsce trudne — וְהוּכַן וְהֻנִּיחָה (werset jedenasty)\nPropozycja: „i gdy będzie przygotowany, zostanie postawiona tam na swoim miejscu” (rekomenduję). Alternatywa: „i zostanie przygotowana i postawiona tam na swoim miejscu”. Uzasadnienie: וְהוּכַן (lemat Strong 3559, rodzaj męski) i וְהֻנִּיחָה (lemat Strong 3240, rodzaj żeński) mają różne rodzaje gramatyczne; Przekład zachowuje zmianę podmiotu (dom / ona) bez ujednolicania. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ZEC.5",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od latającego zwoju o długości dwudziestu łokci i szerokości dziesięciu łokci. Posłaniec nazywa go przekleństwem wychodzącym na oblicze całej ziemi: wejdzie do domu złodzieja i domu przysięgającego na imię PANA fałszywie i strawi dom z drewnem i kamieniami. Potem prorok widzi efę z kobietą nazwaną niegodziwością, zamkniętą kamieniem ołowiu, a dwie kobiety ze skrzydłami bociana niosą ją między ziemią a niebem do domu w ziemi Szinear.\n\nPytania: Czy w moim domu jest coś, co zwój nazwałby kradzieżą albo fałszywą przysięgą? Czy pozwalam, by niegodziwość siedziała pośrodku, zamiast zostać wyniesiona?\n\nGest na dziś: uporządkuj dziś jedną sprawę uczciwości — oddaj, co nie twoje, i dotrzymaj jednego danego słowa.\n\nModlitwa: PANIE Zastępów, oczyść mój dom z kradzieży i fałszu i naucz mnie mówić prawdę w Twoim imieniu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

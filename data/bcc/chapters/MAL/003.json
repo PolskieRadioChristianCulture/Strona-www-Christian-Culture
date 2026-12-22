@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAL",
+  "slug": "malachiasza",
+  "bookName": "Księga Malachiasza",
+  "shortRef": "Ml 3",
+  "chapter": 3,
+  "chapterTitle": "Księga Malachiasza — Rozdział 3",
+  "expectedVerseCount": 24,
+  "edition": "bcc-pl",
+  "revision": "0.78.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HAG2-MAL3-FINAL"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/malachiasza/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Posłaniec przygotowuje drogę; ogień złotnika",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Ja, PAN, nie zmieniłem się; wróćcie do mnie",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Czy człowiek może okraść Boga?",
+      "startVerse": 8,
+      "endVerse": 12
+    },
+    {
+      "title": "Mocne słowa; księga pamiątki",
+      "startVerse": 13,
+      "endVerse": 18
+    },
+    {
+      "title": "Dzień płonący jak piec; słońce sprawiedliwości",
+      "startVerse": 19,
+      "endVerse": 21
+    },
+    {
+      "title": "Nauka Mojżesza; Eliasz prorok",
+      "startVerse": 22,
+      "endVerse": 24
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAL.3.1",
+      "number": 1,
+      "text": "Oto posyłam mojego posłańca i przygotuje drogę przede mną; a Pan, którego szukacie, nagle przyjdzie do swojej świątyni, i posłaniec przymierza, którego pragniecie — oto przychodzi, mówi PAN Zastępów.",
+      "sourceRefs": [
+        "orig.MAL.3.1"
+      ]
+    },
+    {
+      "id": "MAL.3.2",
+      "number": 2,
+      "text": "Kto zniesie dzień jego przyjścia i kto ostoi się, gdy się ukaże? Bo jest jak ogień złotnika i jak ług praczy.",
+      "sourceRefs": [
+        "orig.MAL.3.2"
+      ]
+    },
+    {
+      "id": "MAL.3.3",
+      "number": 3,
+      "text": "I zasiądzie jak złotnik i oczyszczający srebro; oczyści synów Lewiego i przetopi ich jak złoto i srebro, i będą przynosić PANU ofiarę w sprawiedliwości.",
+      "sourceRefs": [
+        "orig.MAL.3.3"
+      ]
+    },
+    {
+      "id": "MAL.3.4",
+      "number": 4,
+      "text": "I miła będzie PANU ofiara Judy i Jerozolimy jak w dniach dawnych i jak w latach poprzednich.",
+      "sourceRefs": [
+        "orig.MAL.3.4"
+      ]
+    },
+    {
+      "id": "MAL.3.5",
+      "number": 5,
+      "text": "I przybliżę się do was na sąd i będę rychłym świadkiem przeciw czarownikom, cudzołożnikom, przysięgającym fałszywie, uciskającym najemnika w jego zapłacie, wdowę i sierotę, odpychającym obcego przybysza i niebojącym się mnie, mówi PAN Zastępów.",
+      "sourceRefs": [
+        "orig.MAL.3.5"
+      ]
+    },
+    {
+      "id": "MAL.3.6",
+      "number": 6,
+      "text": "Bo Ja, PAN, nie zmieniłem się, a wy, synowie Jakuba, nie zostaliście wyniszczeni.",
+      "sourceRefs": [
+        "orig.MAL.3.6"
+      ]
+    },
+    {
+      "id": "MAL.3.7",
+      "number": 7,
+      "text": "Od dni waszych ojców odeszliście od moich ustaw i nie strzegliście ich. Wróćcie do mnie, a wrócę do was, mówi PAN Zastępów. A mówicie: W czym mamy wrócić?",
+      "sourceRefs": [
+        "orig.MAL.3.7"
+      ]
+    },
+    {
+      "id": "MAL.3.8",
+      "number": 8,
+      "text": "Czy człowiek może okraść Boga? A wy mnie okradacie. I mówicie: W czym cię okradliśmy? W dziesięcinie i daninie.",
+      "sourceRefs": [
+        "orig.MAL.3.8"
+      ]
+    },
+    {
+      "id": "MAL.3.9",
+      "number": 9,
+      "text": "Przekleństwem jesteście przeklęci, a mnie okradacie — cały naród.",
+      "sourceRefs": [
+        "orig.MAL.3.9"
+      ]
+    },
+    {
+      "id": "MAL.3.10",
+      "number": 10,
+      "text": "Przynieście całą dziesięcinę do domu skarbu, aby była żywność w moim domu, i wypróbujcie mnie w tym, mówi PAN Zastępów, czy nie otworzę wam okien nieba i nie wyleję na was błogosławieństwa aż do nadmiaru.",
+      "sourceRefs": [
+        "orig.MAL.3.10"
+      ]
+    },
+    {
+      "id": "MAL.3.11",
+      "number": 11,
+      "text": "I zgromię dla was pożeracza, aby nie niszczył wam płodu ziemi, i winorośl w polu nie będzie dla was bezpłodna, mówi PAN Zastępów.",
+      "sourceRefs": [
+        "orig.MAL.3.11"
+      ]
+    },
+    {
+      "id": "MAL.3.12",
+      "number": 12,
+      "text": "I wszystkie narody nazwą was szczęśliwymi, bo będziecie ziemią upodobania, mówi PAN Zastępów.",
+      "sourceRefs": [
+        "orig.MAL.3.12"
+      ]
+    },
+    {
+      "id": "MAL.3.13",
+      "number": 13,
+      "text": "Mocne były przeciw mnie wasze słowa, mówi PAN. A mówicie: Co mówiliśmy przeciw Tobie?",
+      "sourceRefs": [
+        "orig.MAL.3.13"
+      ]
+    },
+    {
+      "id": "MAL.3.14",
+      "number": 14,
+      "text": "Powiedzieliście: Daremne jest służyć Bogu i jaki pożytek, że strzegliśmy jego nakazu i chodziliśmy w żałobie przed PANEM Zastępów?",
+      "sourceRefs": [
+        "orig.MAL.3.14"
+      ]
+    },
+    {
+      "id": "MAL.3.15",
+      "number": 15,
+      "text": "A teraz my nazywamy szczęśliwymi zuchwałych; także umacniają się czyniący nieprawość, także wystawiają Boga na próbę i uchodzą cało.",
+      "sourceRefs": [
+        "orig.MAL.3.15"
+      ]
+    },
+    {
+      "id": "MAL.3.16",
+      "number": 16,
+      "text": "Wtedy bojący się PANA rozmawiali jeden z drugim, a PAN uważał i słyszał; i zapisano przed Nim księgę pamiątki dla bojących się PANA i myślących o Jego imieniu.",
+      "sourceRefs": [
+        "orig.MAL.3.16"
+      ]
+    },
+    {
+      "id": "MAL.3.17",
+      "number": 17,
+      "text": "I będą moimi, mówi PAN Zastępów, w dniu, który czynię, szczególną własnością; i oszczędzę ich, jak człowiek oszczędza swojego syna, który mu służy.",
+      "sourceRefs": [
+        "orig.MAL.3.17"
+      ]
+    },
+    {
+      "id": "MAL.3.18",
+      "number": 18,
+      "text": "I znów zobaczycie różnicę między sprawiedliwym a niegodziwym, między służącym Bogu a tym, który Mu nie służy.",
+      "sourceRefs": [
+        "orig.MAL.3.18"
+      ]
+    },
+    {
+      "id": "MAL.3.19",
+      "number": 19,
+      "text": "Bo oto nadchodzi dzień, płonący jak piec, a wszyscy zuchwali i każdy czyniący nieprawość będą słomą; i spali ich nadchodzący dzień, mówi PAN Zastępów, tak że nie zostawi im korzenia ani gałęzi.",
+      "sourceRefs": [
+        "orig.MAL.3.19"
+      ]
+    },
+    {
+      "id": "MAL.3.20",
+      "number": 20,
+      "text": "A wam, bojącym się mojego imienia, wzejdzie słońce sprawiedliwości i uzdrowienie w jego skrzydłach; i wyjdziecie i będziecie podskakiwać jak tuczone cielęta.",
+      "sourceRefs": [
+        "orig.MAL.3.20"
+      ]
+    },
+    {
+      "id": "MAL.3.21",
+      "number": 21,
+      "text": "I podepczecie niegodziwych, bo będą prochem pod podeszwami waszych stóp w dniu, który czynię, mówi PAN Zastępów.",
+      "sourceRefs": [
+        "orig.MAL.3.21"
+      ]
+    },
+    {
+      "id": "MAL.3.22",
+      "number": 22,
+      "text": "Pamiętajcie o nauce Mojżesza, mojego sługi, którą mu nakazałem na Horebie dla całego Izraela: ustawach i prawach.",
+      "sourceRefs": [
+        "orig.MAL.3.22"
+      ]
+    },
+    {
+      "id": "MAL.3.23",
+      "number": 23,
+      "text": "Oto Ja posyłam do was Eliasza proroka przed nadejściem wielkiego i strasznego dnia PANA.",
+      "sourceRefs": [
+        "orig.MAL.3.23"
+      ]
+    },
+    {
+      "id": "MAL.3.24",
+      "number": 24,
+      "text": "I zwróci serce ojców ku synom, a serce synów ku ich ojcom, abym nie przyszedł i nie uderzył ziemi klątwą.",
+      "sourceRefs": [
+        "orig.MAL.3.24"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAL.3.1",
+      "verseNumber": 1,
+      "text": "הִנְנִ֤י שֹׁלֵחַ֙ מַלְאָכִ֔י וּפִנָּה־דֶ֖רֶךְ לְפָנָ֑י וּפִתְאֹם֩ יָב֨וֹא אֶל־הֵיכָל֜וֹ הָאָד֣וֹן ׀ אֲשֶׁר־אַתֶּ֣ם מְבַקְשִׁ֗ים וּמַלְאַ֨ךְ הַבְּרִ֜ית אֲשֶׁר־אַתֶּ֤ם חֲפֵצִים֙ הִנֵּה־בָ֔א אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ Lematy: הִנְנִ֤י (2005; HTm/Sp1cs); שֹׁלֵחַ֙ (7971; HVqrmsa); מַלְאָכִ֔י (4397; HNcmsc/Sp1cs); וּפִנָּה (c/6437; HC/Vpq3ms); דֶ֖רֶךְ (1870; HNcbsa); לְפָנָ֑י (l/6440; HR/Ncbpc/Sp1cs); וּפִתְאֹם֩ (c/6597; HC/D); יָב֨וֹא (935; HVqi3ms); אֶל (413; HR); הֵיכָל֜וֹ (1964; HNcmsc/Sp3ms); הָאָד֣וֹן (d/113; HTd/Ncmsa); אֲשֶׁר (834 a; HTr); אַתֶּ֣ם (859 d; HPp2mp); מְבַקְשִׁ֗ים (1245; HVprmpa); וּמַלְאַ֨ךְ (c/4397; HC/Ncmsc); הַבְּרִ֜ית (d/1285; HTd/Ncfsa); אֲשֶׁר (834 a; HTr); אַתֶּ֤ם (859 d; HPp2mp); חֲפֵצִים֙ (2655; HAampa); הִנֵּה (2009; HTm); בָ֔א (935; HVqrmsa); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
+    },
+    {
+      "id": "orig.MAL.3.2",
+      "verseNumber": 2,
+      "text": "וּמִ֤י מְכַלְכֵּל֙ אֶת־י֣וֹם בּוֹא֔וֹ וּמִ֥י הָעֹמֵ֖ד בְּהֵרָֽאוֹת֑וֹ כִּֽי־הוּא֙ כְּאֵ֣שׁ מְצָרֵ֔ף וּכְבֹרִ֖ית מְכַבְּסִֽים ׃ Lematy: וּמִ֤י (c/4310; HC/Ti); מְכַלְכֵּל֙ (3557; HVlrmsa); אֶת (853; HTo); י֣וֹם (3117; HNcmsc); בּוֹא֔וֹ (935; HVqc/Sp3ms); וּמִ֥י (c/4310; HC/Ti); הָעֹמֵ֖ד (d/5975; HTd/Vqrmsa); בְּהֵרָֽאוֹת֑וֹ (b/7200; HR/VNc/Sp3ms); כִּֽי (3588 a; HC); הוּא֙ (1931; HPp3ms); כְּאֵ֣שׁ (k/784; HR/Ncbsa); מְצָרֵ֔ף (6884; HVprmsa); וּכְבֹרִ֖ית (c/k/1287; HC/R/Ncfsa); מְכַבְּסִֽים (3526; HVprmpa)."
+    },
+    {
+      "id": "orig.MAL.3.3",
+      "verseNumber": 3,
+      "text": "וְיָשַׁ֨ב מְצָרֵ֤ף וּמְטַהֵר֙ כֶּ֔סֶף וְטִהַ֤ר אֶת־בְּנֵֽי־לֵוִי֙ וְזִקַּ֣ק אֹתָ֔ם כַּזָּהָ֖ב וְכַכָּ֑סֶף וְהָיוּ֙ לַֽיהוָ֔ה מַגִּישֵׁ֥י מִנְחָ֖ה בִּצְדָקָֽה ׃ Lematy: וְיָשַׁ֨ב (c/3427; HC/Vqq3ms); מְצָרֵ֤ף (6884; HVprmsa); וּמְטַהֵר֙ (c/2891; HC/Vprmsa); כֶּ֔סֶף (3701; HNcmsa); וְטִהַ֤ר (c/2891; HC/Vpq3ms); אֶת (853; HTo); בְּנֵֽי (1121 a; HNcmpc); לֵוִי֙ (3878; HNp); וְזִקַּ֣ק (c/2212; HC/Vpq3ms); אֹתָ֔ם (853; HTo/Sp3mp); כַּזָּהָ֖ב (k/2091; HRd/Ncmsa); וְכַכָּ֑סֶף (c/k/3701; HC/Rd/Ncmsa); וְהָיוּ֙ (c/1961; HC/Vqq3cp); לַֽיהוָ֔ה (l/3068; HR/Np); מַגִּישֵׁ֥י (5066; HVhrmpc); מִנְחָ֖ה (4503; HNcfsa); בִּצְדָקָֽה (b/6666; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.MAL.3.4",
+      "verseNumber": 4,
+      "text": "וְעָֽרְבָה֙ לַֽיהוָ֔ה מִנְחַ֥ת יְהוּדָ֖ה וִירֽוּשָׁלִָ֑ם כִּימֵ֣י עוֹלָ֔ם וּכְשָׁנִ֖ים קַדְמֹנִיּֽוֹת ׃ Lematy: וְעָֽרְבָה֙ (c/6149; HC/Vqq3fs); לַֽיהוָ֔ה (l/3068; HR/Np); מִנְחַ֥ת (4503; HNcfsc); יְהוּדָ֖ה (3063; HNp); וִירֽוּשָׁלִָ֑ם (c/3389; HC/Np); כִּימֵ֣י (k/3117; HR/Ncmpc); עוֹלָ֔ם (5769; HNcmsa); וּכְשָׁנִ֖ים (c/k/8141; HC/R/Ncfpa); קַדְמֹנִיּֽוֹת (6931; HAafpa)."
+    },
+    {
+      "id": "orig.MAL.3.5",
+      "verseNumber": 5,
+      "text": "וְקָרַבְתִּ֣י אֲלֵיכֶם֮ לַמִּשְׁפָּט֒ וְהָיִ֣יתִי ׀ עֵ֣ד מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙ וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר וּבְעֹשְׁקֵ֣י שְׂכַר־שָׂ֠כִיר אַלְמָנָ֨ה וְיָת֤וֹם וּמַטֵּי־גֵר֙ וְלֹ֣א יְרֵא֔וּנִי אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ Lematy: וְקָרַבְתִּ֣י (c/7126; HC/Vqq1cs); אֲלֵיכֶם֮ (413; HR/Sp2mp); לַמִּשְׁפָּט֒ (l/4941; HRd/Ncmsa); וְהָיִ֣יתִי (c/1961; HC/Vqq1cs); עֵ֣ד (5707; HNcmsa); מְמַהֵ֗ר (4116 a; HVprmsa); בַּֽמְכַשְּׁפִים֙ (b/3784; HRd/Vprmpa); וּבַמְנָ֣אֲפִ֔ים (c/b/5003; HC/Rd/Vprmpa); וּבַנִּשְׁבָּעִ֖ים (c/b/7650; HC/Rd/VNrmpa); לַשָּׁ֑קֶר (l/8267; HRd/Ncmsa); וּבְעֹשְׁקֵ֣י (c/b/6231; HC/R/Vqrmpc); שְׂכַר (7939; HNcmsc); שָׂ֠כִיר (7916; HAamsa); אַלְמָנָ֨ה (490; HNcfsa); וְיָת֤וֹם (c/3490; HC/Ncmsa); וּמַטֵּי (c/5186; HC/Vhrmpc); גֵר֙ (1616; HNcmsa); וְלֹ֣א (c/3808; HC/Tn); יְרֵא֔וּנִי (3372; HVqp3cp/Sp1cs); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
+    },
+    {
+      "id": "orig.MAL.3.6",
+      "verseNumber": 6,
+      "text": "כִּ֛י אֲנִ֥י יְהוָ֖ה לֹ֣א שָׁנִ֑יתִי וְאַתֶּ֥ם בְּנֵֽי־יַעֲקֹ֖ב לֹ֥א כְלִיתֶֽם ׃ Lematy: כִּ֛י (3588 a; HC); אֲנִ֥י (589; HPp1cs); יְהוָ֖ה (3068; HNp); לֹ֣א (3808; HTn); שָׁנִ֑יתִי (8138 a; HVqp1cs); וְאַתֶּ֥ם (c/859 d; HC/Pp2mp); בְּנֵֽי (1121 a; HNcmpc); יַעֲקֹ֖ב (3290; HNp); לֹ֥א (3808; HTn); כְלִיתֶֽם (3615; HVqp2mp)."
+    },
+    {
+      "id": "orig.MAL.3.7",
+      "verseNumber": 7,
+      "text": "לְמִימֵ֨י אֲבֹתֵיכֶ֜ם סַרְתֶּ֤ם מֵֽחֻקַּי֙ וְלֹ֣א שְׁמַרְתֶּ֔ם שׁ֤וּבוּ אֵלַי֙ וְאָשׁ֣וּבָה אֲלֵיכֶ֔ם אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת וַאֲמַרְתֶּ֖ם בַּמֶּ֥ה נָשֽׁוּב ׃ Lematy: לְמִימֵ֨י (l/m/3117; HR/R/Ncmpc); אֲבֹתֵיכֶ֜ם (1; HNcmpc/Sp2mp); סַרְתֶּ֤ם (5493; HVqp2mp); מֵֽחֻקַּי֙ (m/2706; HR/Ncmpc/Sp1cs); וְלֹ֣א (c/3808; HC/Tn); שְׁמַרְתֶּ֔ם (8104; HVqp2mp); שׁ֤וּבוּ (7725; HVqv2mp); אֵלַי֙ (413; HR/Sp1cs); וְאָשׁ֣וּבָה (c/7725; HC/Vqh1cs); אֲלֵיכֶ֔ם (413; HR/Sp2mp); אָמַ֖ר (559; HVqp3ms); יְהוָ֣ה (3068; HNp); צְבָא֑וֹת (6635 b; HNcbpa); וַאֲמַרְתֶּ֖ם (c/559; HC/Vqq2mp); בַּמֶּ֥ה (b/4100; HR/Ti); נָשֽׁוּב (7725; HVqi1cp)."
+    },
+    {
+      "id": "orig.MAL.3.8",
+      "verseNumber": 8,
+      "text": "הֲיִקְבַּ֨ע אָדָ֜ם אֱלֹהִ֗ים כִּ֤י אַתֶּם֙ קֹבְעִ֣ים אֹתִ֔י וַאֲמַרְתֶּ֖ם בַּמֶּ֣ה קְבַעֲנ֑וּךָ הַֽמַּעֲשֵׂ֖ר וְהַתְּרוּמָֽה ׃ Lematy: הֲיִקְבַּ֨ע (i/6906; HTi/Vqi3ms); אָדָ֜ם (120; HNcmsa); אֱלֹהִ֗ים (430; HNcmpa); כִּ֤י (3588 a; HC); אַתֶּם֙ (859 d; HPp2mp); קֹבְעִ֣ים (6906; HVqrmpa); אֹתִ֔י (853; HTo/Sp1cs); וַאֲמַרְתֶּ֖ם (c/559; HC/Vqq2mp); בַּמֶּ֣ה (b/4100; HR/Ti); קְבַעֲנ֑וּךָ (6906; HVqp1cp/Sp2ms); הַֽמַּעֲשֵׂ֖ר (d/4643; HTd/Ncmsa); וְהַתְּרוּמָֽה (c/d/8641; HC/Td/Ncfsa)."
+    },
+    {
+      "id": "orig.MAL.3.9",
+      "verseNumber": 9,
+      "text": "בַּמְּאֵרָה֙ אַתֶּ֣ם נֵֽאָרִ֔ים וְאֹתִ֖י אַתֶּ֣ם קֹבְעִ֑ים הַגּ֖וֹי כֻּלּֽוֹ ׃ Lematy: בַּמְּאֵרָה֙ (b/3994; HRd/Ncfsa); אַתֶּ֣ם (859 d; HPp2mp); נֵֽאָרִ֔ים (779; HVNsmpa); וְאֹתִ֖י (c/853; HC/To/Sp1cs); אַתֶּ֣ם (859 d; HPp2mp); קֹבְעִ֑ים (6906; HVqrmpa); הַגּ֖וֹי (d/1471 a; HTd/Ncmsa); כֻּלּֽוֹ (3605; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.MAL.3.10",
+      "verseNumber": 10,
+      "text": "הָבִ֨יאוּ אֶת־כָּל־הַֽמַּעֲשֵׂ֜ר אֶל־בֵּ֣ית הָאוֹצָ֗ר וִיהִ֥י טֶ֨רֶף֙ בְּבֵיתִ֔י וּבְחָנ֤וּנִי נָא֙ בָּזֹ֔את אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת אִם־לֹ֧א אֶפְתַּ֣ח לָכֶ֗ם אֵ֚ת אֲרֻבּ֣וֹת הַשָּׁמַ֔יִם וַהֲרִיקֹתִ֥י לָכֶ֛ם בְּרָכָ֖ה עַד־בְּלִי־דָֽי ׃ Lematy: הָבִ֨יאוּ (935; HVhv2mp); אֶת (853; HTo); כָּל (3605; HNcmsc); הַֽמַּעֲשֵׂ֜ר (d/4643; HTd/Ncmsa); אֶל (413; HR); בֵּ֣ית (1004 b; HNcmsc); הָאוֹצָ֗ר (d/214; HTd/Ncmsa); וִיהִ֥י (c/1961; HC/Vqj3ms); טֶ֨רֶף֙ (2964; HNcmsa); בְּבֵיתִ֔י (b/1004 b; HR/Ncmsc/Sp1cs); וּבְחָנ֤וּנִי (c/974; HC/Vqv2mp/Sp1cs); נָא֙ (4994; HTe); בָּזֹ֔את (b/2063; HR/Pdxfs); אָמַ֖ר (559; HVqp3ms); יְהוָ֣ה (3068; HNp); צְבָא֑וֹת (6635 b; HNcbpa); אִם (518 a; HC); לֹ֧א (3808; HTn); אֶפְתַּ֣ח (6605 a; HVqi1cs); לָכֶ֗ם (l; HR/Sp2mp); אֵ֚ת (853; HTo); אֲרֻבּ֣וֹת (699; HNcfpc); הַשָּׁמַ֔יִם (d/8064; HTd/Ncmpa); וַהֲרִיקֹתִ֥י (c/7324; HC/Vhq1cs); לָכֶ֛ם (l; HR/Sp2mp); בְּרָכָ֖ה (1293; HNcfsa); עַד (5704; HR); בְּלִי (1097; HTn); דָֽי (1767; HNcmsa)."
+    },
+    {
+      "id": "orig.MAL.3.11",
+      "verseNumber": 11,
+      "text": "וְגָעַרְתִּ֤י לָכֶם֙ בָּֽאֹכֵ֔ל וְלֹֽא־יַשְׁחִ֥ת לָכֶ֖ם אֶת־פְּרִ֣י הָאֲדָמָ֑ה וְלֹא־תְשַׁכֵּ֨ל לָכֶ֤ם הַגֶּ֨פֶן֙ בַּשָּׂדֶ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ Lematy: וְגָעַרְתִּ֤י (c/1605; HC/Vqq1cs); לָכֶם֙ (l; HR/Sp2mp); בָּֽאֹכֵ֔ל (b/398; HRd/Vqrmsa); וְלֹֽא (c/3808; HC/Tn); יַשְׁחִ֥ת (7843; HVhi3ms); לָכֶ֖ם (l; HR/Sp2mp); אֶת (853; HTo); פְּרִ֣י (6529; HNcmsc); הָאֲדָמָ֑ה (d/127; HTd/Ncfsa); וְלֹא (c/3808; HC/Tn); תְשַׁכֵּ֨ל (7921 a; HVpi3fs); לָכֶ֤ם (l; HR/Sp2mp); הַגֶּ֨פֶן֙ (d/1612; HTd/Ncbsa); בַּשָּׂדֶ֔ה (b/7704 b; HRd/Ncmsa); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
+    },
+    {
+      "id": "orig.MAL.3.12",
+      "verseNumber": 12,
+      "text": "וְאִשְּׁר֥וּ אֶתְכֶ֖ם כָּל־הַגּוֹיִ֑ם כִּֽי־תִהְי֤וּ אַתֶּם֙ אֶ֣רֶץ חֵ֔פֶץ אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ ס Lematy: וְאִשְּׁר֥וּ (c/833; HC/Vpq3cp); אֶתְכֶ֖ם (853; HTo/Sp2mp); כָּל (3605; HNcmsc); הַגּוֹיִ֑ם (d/1471 a; HTd/Ncmpa); כִּֽי (3588 a; HC); תִהְי֤וּ (1961; HVqi2mp); אַתֶּם֙ (859 d; HPp2mp); אֶ֣רֶץ (776; HNcbsc); חֵ֔פֶץ (2656; HNcmsa); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
+    },
+    {
+      "id": "orig.MAL.3.13",
+      "verseNumber": 13,
+      "text": "חָזְק֥וּ עָלַ֛י דִּבְרֵיכֶ֖ם אָמַ֣ר יְהוָ֑ה וַאֲמַרְתֶּ֕ם מַה־נִּדְבַּ֖רְנוּ עָלֶֽיךָ ׃ Lematy: חָזְק֥וּ (2388; HVqp3cp); עָלַ֛י (5921 a; HR/Sp1cs); דִּבְרֵיכֶ֖ם (1697; HNcmpc/Sp2mp); אָמַ֣ר (559; HVqp3ms); יְהוָ֑ה (3068; HNp); וַאֲמַרְתֶּ֕ם (c/559; HC/Vqq2mp); מַה (4100; HTi); נִּדְבַּ֖רְנוּ (1696; HVNp1cp); עָלֶֽיךָ (5921 a; HR/Sp2ms)."
+    },
+    {
+      "id": "orig.MAL.3.14",
+      "verseNumber": 14,
+      "text": "אֲמַרְתֶּ֕ם שָׁ֖וְא עֲבֹ֣ד אֱלֹהִ֑ים וּמַה־בֶּ֗צַע כִּ֤י שָׁמַ֨רְנוּ֙ מִשְׁמַרְתּ֔וֹ וְכִ֤י הָלַ֨כְנוּ֙ קְדֹ֣רַנִּ֔ית מִפְּנֵ֖י יְהוָ֥ה צְבָאֽוֹת ׃ Lematy: אֲמַרְתֶּ֕ם (559; HVqp2mp); שָׁ֖וְא (7723; HNcmsa); עֲבֹ֣ד (5647; HVqc); אֱלֹהִ֑ים (430; HNcmpa); וּמַה (c/4100; HC/Ti); בֶּ֗צַע (1215; HNcmsa); כִּ֤י (3588 a; HC); שָׁמַ֨רְנוּ֙ (8104; HVqp1cp); מִשְׁמַרְתּ֔וֹ (4931; HNcfsc/Sp3ms); וְכִ֤י (c/3588 a; HC/C); הָלַ֨כְנוּ֙ (1980; HVqp1cp); קְדֹ֣רַנִּ֔ית (6941; HD); מִפְּנֵ֖י (m/6440; HR/Ncbpc); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
+    },
+    {
+      "id": "orig.MAL.3.15",
+      "verseNumber": 15,
+      "text": "וְעַתָּ֕ה אֲנַ֖חְנוּ מְאַשְּׁרִ֣ים זֵדִ֑ים גַּם־נִבְנוּ֙ עֹשֵׂ֣י רִשְׁעָ֔ה גַּ֧ם בָּחֲנ֛וּ אֱלֹהִ֖ים וַיִּמָּלֵֽטוּ ׃ Lematy: וְעַתָּ֕ה (c/6258; HC/D); אֲנַ֖חְנוּ (587; HPp1cp); מְאַשְּׁרִ֣ים (833; HVprmpa); זֵדִ֑ים (2086; HAampa); גַּם (1571; HTa); נִבְנוּ֙ (1129; HVNp3cp); עֹשֵׂ֣י (6213 a; HVqrmpc); רִשְׁעָ֔ה (7564; HNcfsa); גַּ֧ם (1571; HTa); בָּחֲנ֛וּ (974; HVqp3cp); אֱלֹהִ֖ים (430; HNcmpa); וַיִּמָּלֵֽטוּ (c/4422; HC/VNw3mp)."
+    },
+    {
+      "id": "orig.MAL.3.16",
+      "verseNumber": 16,
+      "text": "אָ֧ז נִדְבְּר֛וּ יִרְאֵ֥י יְהוָ֖ה אִ֣ישׁ אֶת־רֵעֵ֑הוּ וַיַּקְשֵׁ֤ב יְהוָה֙ וַיִּשְׁמָ֔ע וַ֠יִּכָּתֵב סֵ֣פֶר זִכָּר֤וֹן לְפָנָיו֙ לְיִרְאֵ֣י יְהוָ֔ה וּלְחֹשְׁבֵ֖י שְׁמֽוֹ ׃ Lematy: אָ֧ז (227 a; HD); נִדְבְּר֛וּ (1696; HVNp3cp); יִרְאֵ֥י (3372; HAampc); יְהוָ֖ה (3068; HNp); אִ֣ישׁ (376; HNcmsa); אֶת (854; HR); רֵעֵ֑הוּ (7453; HNcmsc/Sp3ms); וַיַּקְשֵׁ֤ב (c/7181; HC/Vhw3ms); יְהוָה֙ (3068; HNp); וַיִּשְׁמָ֔ע (c/8085; HC/Vqw3ms); וַ֠יִּכָּתֵב (c/3789; HC/VNw3ms); סֵ֣פֶר (5612 a; HNcmsc); זִכָּר֤וֹן (2146; HNcmsa); לְפָנָיו֙ (l/6440; HR/Ncbpc/Sp3ms); לְיִרְאֵ֣י (l/3372; HR/Aampc); יְהוָ֔ה (3068; HNp); וּלְחֹשְׁבֵ֖י (c/l/2803; HC/R/Vqrmpc); שְׁמֽוֹ (8034; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.MAL.3.17",
+      "verseNumber": 17,
+      "text": "וְהָ֣יוּ לִ֗י אָמַר֙ יְהוָ֣ה צְבָא֔וֹת לַיּ֕וֹם אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֣ה סְגֻלָּ֑ה וְחָמַלְתִּ֣י עֲלֵיהֶ֔ם כַּֽאֲשֶׁר֙ יַחְמֹ֣ל אִ֔ישׁ עַל־בְּנ֖וֹ הָעֹבֵ֥ד אֹתֽוֹ ׃ Lematy: וְהָ֣יוּ (c/1961; HC/Vqq3cp); לִ֗י (l; HR/Sp1cs); אָמַר֙ (559; HVqp3ms); יְהוָ֣ה (3068; HNp); צְבָא֔וֹת (6635 b; HNcbpa); לַיּ֕וֹם (l/3117; HRd/Ncmsa); אֲשֶׁ֥ר (834 a; HTr); אֲנִ֖י (589; HPp1cs); עֹשֶׂ֣ה (6213 a; HVqrmsa); סְגֻלָּ֑ה (5459; HNcfsa); וְחָמַלְתִּ֣י (c/2550; HC/Vqq1cs); עֲלֵיהֶ֔ם (5921 a; HR/Sp3mp); כַּֽאֲשֶׁר֙ (k/834 d; HR/Tr); יַחְמֹ֣ל (2550; HVqi3ms); אִ֔ישׁ (376; HNcmsa); עַל (5921 a; HR); בְּנ֖וֹ (1121 a; HNcmsc/Sp3ms); הָעֹבֵ֥ד (d/5647; HTd/Vqrmsa); אֹתֽוֹ (853; HTo/Sp3ms)."
+    },
+    {
+      "id": "orig.MAL.3.18",
+      "verseNumber": 18,
+      "text": "וְשַׁבְתֶּם֙ וּרְאִיתֶ֔ם בֵּ֥ין צַדִּ֖יק לְרָשָׁ֑ע בֵּ֚ין עֹבֵ֣ד אֱלֹהִ֔ים לַאֲשֶׁ֖ר לֹ֥א עֲבָדֽוֹ ׃ ס Lematy: וְשַׁבְתֶּם֙ (c/7725; HC/Vqq2mp); וּרְאִיתֶ֔ם (c/7200; HC/Vqq2mp); בֵּ֥ין (996; HR); צַדִּ֖יק (6662; HAamsa); לְרָשָׁ֑ע (l/7563; HR/Aamsa); בֵּ֚ין (996; HR); עֹבֵ֣ד (5647; HVqrmsc); אֱלֹהִ֔ים (430; HNcmpa); לַאֲשֶׁ֖ר (l/834 a; HR/Tr); לֹ֥א (3808; HTn); עֲבָדֽוֹ (5647; HVqp3ms/Sp3ms)."
+    },
+    {
+      "id": "orig.MAL.3.19",
+      "verseNumber": 19,
+      "text": "כִּֽי־הִנֵּ֤ה הַיּוֹם֙ בָּ֔א בֹּעֵ֖ר כַּתַּנּ֑וּר וְהָי֨וּ כָל־זֵדִ֜ים וְכָל־עֹשֵׂ֤ה רִשְׁעָה֙ קַ֔שׁ וְלִהַ֨ט אֹתָ֜ם הַיּ֣וֹם הַבָּ֗א אָמַר֙ יְהוָ֣ה צְבָא֔וֹת אֲשֶׁ֛ר לֹא־יַעֲזֹ֥ב לָהֶ֖ם שֹׁ֥רֶשׁ וְעָנָֽף ׃ Lematy: כִּֽי (3588 a; HC); הִנֵּ֤ה (2009; HTm); הַיּוֹם֙ (d/3117; HTd/Ncmsa); בָּ֔א (935; HVqrmsa); בֹּעֵ֖ר (1197 a; HVqrmsa); כַּתַּנּ֑וּר (k/8574; HRd/Ncmsa); וְהָי֨וּ (c/1961; HC/Vqq3cp); כָל (3605; HNcmsc); זֵדִ֜ים (2086; HAampa); וְכָל (c/3605; HC/Ncmsc); עֹשֵׂ֤ה (6213 a; HVqrmsc); רִשְׁעָה֙ (7564; HNcfsa); קַ֔שׁ (7179; HNcmsa); וְלִהַ֨ט (c/3857; HC/Vpp3ms); אֹתָ֜ם (853; HTo/Sp3mp); הַיּ֣וֹם (d/3117; HTd/Ncmsa); הַבָּ֗א (d/935; HTd/Vqrmsa); אָמַר֙ (559; HVqp3ms); יְהוָ֣ה (3068; HNp); צְבָא֔וֹת (6635 b; HNcbpa); אֲשֶׁ֛ר (834 a; HTr); לֹא (3808; HTn); יַעֲזֹ֥ב (5800 a; HVqi3ms); לָהֶ֖ם (l; HR/Sp3mp); שֹׁ֥רֶשׁ (8328; HNcmsa); וְעָנָֽף (c/6057; HC/Ncmsa)."
+    },
+    {
+      "id": "orig.MAL.3.20",
+      "verseNumber": 20,
+      "text": "וְזָרְחָ֨ה לָכֶ֜ם יִרְאֵ֤י שְׁמִי֙ שֶׁ֣מֶשׁ צְדָקָ֔ה וּמַרְפֵּ֖א בִּכְנָפֶ֑יהָ וִֽיצָאתֶ֥ם וּפִשְׁתֶּ֖ם כְּעֶגְלֵ֥י מַרְבֵּֽק ׃ Lematy: וְזָרְחָ֨ה (c/2224; HC/Vqq3fs); לָכֶ֜ם (l; HR/Sp2mp); יִרְאֵ֤י (3373; HAampc); שְׁמִי֙ (8034; HNcmsc/Sp1cs); שֶׁ֣מֶשׁ (8121; HNcbsc); צְדָקָ֔ה (6666; HNcfsa); וּמַרְפֵּ֖א (c/4832; HC/Ncmsa); בִּכְנָפֶ֑יהָ (b/3671; HR/Ncfdc/Sp3fs); וִֽיצָאתֶ֥ם (c/3318; HC/Vqq2mp); וּפִשְׁתֶּ֖ם (c/6335 a; HC/Vqq2mp); כְּעֶגְלֵ֥י (k/5695; HR/Ncmpc); מַרְבֵּֽק (4770; HNcmsa)."
+    },
+    {
+      "id": "orig.MAL.3.21",
+      "verseNumber": 21,
+      "text": "וְעַסּוֹתֶ֣ם רְשָׁעִ֔ים כִּֽי־יִהְי֣וּ אֵ֔פֶר תַּ֖חַת כַּפּ֣וֹת רַגְלֵיכֶ֑ם בַּיּוֹם֙ אֲשֶׁ֣ר אֲנִ֣י עֹשֶׂ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ פ Lematy: וְעַסּוֹתֶ֣ם (c/6072; HC/Vqq2mp); רְשָׁעִ֔ים (7563; HAampa); כִּֽי (3588 a; HC); יִהְי֣וּ (1961; HVqi3mp); אֵ֔פֶר (665; HNcmsa); תַּ֖חַת (8478; HR); כַּפּ֣וֹת (3709; HNcfpc); רַגְלֵיכֶ֑ם (7272; HNcfdc/Sp2mp); בַּיּוֹם֙ (b/3117; HRd/Ncmsa); אֲשֶׁ֣ר (834 a; HTr); אֲנִ֣י (589; HPp1cs); עֹשֶׂ֔ה (6213 a; HVqrmsa); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
+    },
+    {
+      "id": "orig.MAL.3.22",
+      "verseNumber": 22,
+      "text": "זִכְר֕וּ תּוֹרַ֖ת מֹשֶׁ֣ה עַבְדִּ֑י אֲשֶׁר֩ צִוִּ֨יתִי אוֹת֤וֹ בְחֹרֵב֙ עַל־כָּל־יִשְׂרָאֵ֔ל חֻקִּ֖ים וּמִשְׁפָּטִֽים ׃ Lematy: זִכְר֕וּ (2142; HVqv2mp); תּוֹרַ֖ת (8451; HNcfsc); מֹשֶׁ֣ה (4872; HNp); עַבְדִּ֑י (5650; HNcmsc/Sp1cs); אֲשֶׁר֩ (834 a; HTr); צִוִּ֨יתִי (6680; HVpp1cs); אוֹת֤וֹ (853; HTo/Sp3ms); בְחֹרֵב֙ (b/2722; HR/Np); עַל (5921 a; HR); כָּל (3605; HNcmsc); יִשְׂרָאֵ֔ל (3478; HNp); חֻקִּ֖ים (2706; HNcmpa); וּמִשְׁפָּטִֽים (c/4941; HC/Ncmpa)."
+    },
+    {
+      "id": "orig.MAL.3.23",
+      "verseNumber": 23,
+      "text": "הִנֵּ֤ה אָֽנֹכִי֙ שֹׁלֵ֣חַ לָכֶ֔ם אֵ֖ת אֵלִיָּ֣ה הַנָּבִ֑יא לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא ׃ Lematy: הִנֵּ֤ה (2009; HTm); אָֽנֹכִי֙ (595; HPp1cs); שֹׁלֵ֣חַ (7971; HVqrmsa); לָכֶ֔ם (l; HR/Sp2mp); אֵ֖ת (853; HTo); אֵלִיָּ֣ה (452; HNp); הַנָּבִ֑יא (d/5030; HTd/Ncmsa); לִפְנֵ֗י (l/6440; HR/Ncbpc); בּ֚וֹא (935; HVqc); י֣וֹם (3117; HNcmsc); יְהוָ֔ה (3068; HNp); הַגָּד֖וֹל (d/1419 a; HTd/Aamsa); וְהַנּוֹרָֽא (c/d/3372; HC/Td/VNrmsa)."
+    },
+    {
+      "id": "orig.MAL.3.24",
+      "verseNumber": 24,
+      "text": "וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים וְלֵ֥ב בָּנִ֖ים עַל־אֲבוֹתָ֑ם פֶּן־אָב֕וֹא וְהִכֵּיתִ֥י אֶת־הָאָ֖רֶץ חֵֽרֶם ׃ Lematy: וְהֵשִׁ֤יב (c/7725; HC/Vhq3ms); לֵב (3820 a; HNcmsc); אָבוֹת֙ (1; HNcmpa); עַל (5921 a; HR); בָּנִ֔ים (1121 a; HNcmpa); וְלֵ֥ב (c/3820 a; HC/Ncmsc); בָּנִ֖ים (1121 a; HNcmpa); עַל (5921 a; HR); אֲבוֹתָ֑ם (1; HNcmpc/Sp3mp); פֶּן (6435; HC); אָב֕וֹא (935; HVqi1cs); וְהִכֵּיתִ֥י (c/5221; HC/Vhq1cs); אֶת (853; HTo); הָאָ֖רֶץ (d/776; HTd/Ncbsa); חֵֽרֶם (2764 a; HNcmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAL.3",
+      "title": "Warstwa Głębia",
+      "text": "- הִנְנִ֤י שֹׁלֵחַ֙ מַלְאָכִ֔י וּפִנָּה־דֶ֖רֶךְ לְפָנָ֑י וּפִתְאֹם֩ יָב֨וֹא אֶל־הֵיכָל֜וֹ הָאָד֣וֹן ׀ אֲשֶׁר־אַתֶּ֣ם מְבַקְשִׁ֗ים וּמַלְאַ֨ךְ הַבְּרִ֜ית אֲשֶׁר־אַתֶּ֤ם חֲפֵצִים֙ הִנֵּה־בָ֔א אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ (werset pierwszy) oddano „Oto posyłam mojego posłańca i przygotuje drogę przede mną; a Pan, którego szukacie, nagle przyjdzie do swojej świątyni, i posłaniec przymierza, którego pragniecie — oto przychodzi, mówi PAN Zastępów.” — karta decyzji YELLOW poniżej.\n- וּמִ֤י מְכַלְכֵּל֙ אֶת־י֣וֹם בּוֹא֔וֹ וּמִ֥י הָעֹמֵ֖ד בְּהֵרָֽאוֹת֑וֹ כִּֽי־הוּא֙ כְּאֵ֣שׁ מְצָרֵ֔ף וּכְבֹרִ֖ית מְכַבְּסִֽים ׃ (werset drugi) oddano „Kto zniesie dzień jego przyjścia i kto ostoi się, gdy się ukaże? Bo jest jak ogień złotnika i jak ług praczy.” — karta decyzji YELLOW poniżej.\n- וְיָשַׁ֨ב מְצָרֵ֤ף וּמְטַהֵר֙ כֶּ֔סֶף וְטִהַ֤ר אֶת־בְּנֵֽי־לֵוִי֙ וְזִקַּ֣ק אֹתָ֔ם כַּזָּהָ֖ב וְכַכָּ֑סֶף וְהָיוּ֙ לַֽיהוָ֔ה מַגִּישֵׁ֥י מִנְחָ֖ה בִּצְדָקָֽה ׃ (werset trzeci) oddano „I zasiądzie jak złotnik i oczyszczający srebro; oczyści synów Lewiego i przetopi ich jak złoto i srebro, i będą przynosić PANU ofiarę w sprawiedliwości.” — karta decyzji YELLOW poniżej.\n- וְעָֽרְבָה֙ לַֽיהוָ֔ה מִנְחַ֥ת יְהוּדָ֖ה וִירֽוּשָׁלִָ֑ם כִּימֵ֣י עוֹלָ֔ם וּכְשָׁנִ֖ים קַדְמֹנִיּֽוֹת ׃ (werset czwarty) oddano „I miła będzie PANU ofiara Judy i Jerozolimy jak w dniach dawnych i jak w latach poprzednich.” — karta decyzji YELLOW poniżej.\n- וְקָרַבְתִּ֣י אֲלֵיכֶם֮ לַמִּשְׁפָּט֒ וְהָיִ֣יתִי ׀ עֵ֣ד מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙ וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר וּבְעֹשְׁקֵ֣י שְׂכַר־שָׂ֠כִיר אַלְמָנָ֨ה וְיָת֤וֹם וּמַטֵּי־גֵר֙ וְלֹ֣א יְרֵא֔וּנִי אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ (werset piąty) oddano „I przybliżę się do was na sąd i będę rychłym świadkiem przeciw czarownikom, cudzołożnikom, przysięgającym fałszywie, uciskającym najemnika w jego zapłacie, wdowę i sierotę, odpychającym obcego przybysza i niebojącym się mnie, mówi PAN Zastępów.” — karta decyzji YELLOW poniżej.\n- כִּ֛י אֲנִ֥י יְהוָ֖ה לֹ֣א שָׁנִ֑יתִי וְאַתֶּ֥ם בְּנֵֽי־יַעֲקֹ֖ב לֹ֥א כְלִיתֶֽם ׃ (werset szósty) oddano „Bo Ja, PAN, nie zmieniłem się, a wy, synowie Jakuba, nie zostaliście wyniszczeni.” — karta decyzji YELLOW poniżej.\n- לְמִימֵ֨י אֲבֹתֵיכֶ֜ם סַרְתֶּ֤ם מֵֽחֻקַּי֙ וְלֹ֣א שְׁמַרְתֶּ֔ם שׁ֤וּבוּ אֵלַי֙ וְאָשׁ֣וּבָה אֲלֵיכֶ֔ם אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת וַאֲמַרְתֶּ֖ם בַּמֶּ֥ה נָשֽׁוּב ׃ (werset siódmy) oddano „Od dni waszych ojców odeszliście od moich ustaw i nie strzegliście ich. Wróćcie do mnie, a wrócę do was, mówi PAN Zastępów. A mówicie: W czym mamy wrócić?” — karta decyzji YELLOW poniżej.\n- הֲיִקְבַּ֨ע אָדָ֜ם אֱלֹהִ֗ים כִּ֤י אַתֶּם֙ קֹבְעִ֣ים אֹתִ֔י וַאֲמַרְתֶּ֖ם בַּמֶּ֣ה קְבַעֲנ֑וּךָ הַֽמַּעֲשֵׂ֖ר וְהַתְּרוּמָֽה ׃ (werset ósmy) oddano „Czy człowiek może okraść Boga? A wy mnie okradacie. I mówicie: W czym cię okradliśmy? W dziesięcinie i daninie.” — karta decyzji YELLOW poniżej.\n- בַּמְּאֵרָה֙ אַתֶּ֣ם נֵֽאָרִ֔ים וְאֹתִ֖י אַתֶּ֣ם קֹבְעִ֑ים הַגּ֖וֹי כֻּלּֽוֹ ׃ (werset dziewiąty) oddano „Przekleństwem jesteście przeklęci, a mnie okradacie — cały naród.” — karta decyzji YELLOW poniżej.\n- הָבִ֨יאוּ אֶת־כָּל־הַֽמַּעֲשֵׂ֜ר אֶל־בֵּ֣ית הָאוֹצָ֗ר וִיהִ֥י טֶ֨רֶף֙ בְּבֵיתִ֔י וּבְחָנ֤וּנִי נָא֙ בָּזֹ֔את אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת אִם־לֹ֧א אֶפְתַּ֣ח לָכֶ֗ם אֵ֚ת אֲרֻבּ֣וֹת הַשָּׁמַ֔יִם וַהֲרִיקֹתִ֥י לָכֶ֛ם בְּרָכָ֖ה עַד־בְּלִי־דָֽי ׃ (werset dziesiąty) oddano „Przynieście całą dziesięcinę do domu skarbu, aby była żywność w moim domu, i wypróbujcie mnie w tym, mówi PAN Zastępów, czy nie otworzę wam okien nieba i nie wyleję na was błogosławieństwa aż do nadmiaru.” — karta decyzji YELLOW poniżej.\n- וְגָעַרְתִּ֤י לָכֶם֙ בָּֽאֹכֵ֔ל וְלֹֽא־יַשְׁחִ֥ת לָכֶ֖ם אֶת־פְּרִ֣י הָאֲדָמָ֑ה וְלֹא־תְשַׁכֵּ֨ל לָכֶ֤ם הַגֶּ֨פֶן֙ בַּשָּׂדֶ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ (werset jedenasty) oddano „I zgromię dla was pożeracza, aby nie niszczył wam płodu ziemi, i winorośl w polu nie będzie dla was bezpłodna, mówi PAN Zastępów.” — karta decyzji YELLOW poniżej.\n- וְאִשְּׁר֥וּ אֶתְכֶ֖ם כָּל־הַגּוֹיִ֑ם כִּֽי־תִהְי֤וּ אַתֶּם֙ אֶ֣רֶץ חֵ֔פֶץ אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ ס (werset dwunasty) oddano „I wszystkie narody nazwą was szczęśliwymi, bo będziecie ziemią upodobania, mówi PAN Zastępów.” — karta decyzji YELLOW poniżej.\n- חָזְק֥וּ עָלַ֛י דִּבְרֵיכֶ֖ם אָמַ֣ר יְהוָ֑ה וַאֲמַרְתֶּ֕ם מַה־נִּדְבַּ֖רְנוּ עָלֶֽיךָ ׃ (werset trzynasty) oddano „Mocne były przeciw mnie wasze słowa, mówi PAN. A mówicie: Co mówiliśmy przeciw Tobie?” — karta decyzji YELLOW poniżej.\n- אֲמַרְתֶּ֕ם שָׁ֖וְא עֲבֹ֣ד אֱלֹהִ֑ים וּמַה־בֶּ֗צַע כִּ֤י שָׁמַ֨רְנוּ֙ מִשְׁמַרְתּ֔וֹ וְכִ֤י הָלַ֨כְנוּ֙ קְדֹ֣רַנִּ֔ית מִפְּנֵ֖י יְהוָ֥ה צְבָאֽוֹת ׃ (werset czternasty) oddano „Powiedzieliście: Daremne jest służyć Bogu i jaki pożytek, że strzegliśmy jego nakazu i chodziliśmy w żałobie przed PANEM Zastępów?” — karta decyzji YELLOW poniżej.\n- וְעַתָּ֕ה אֲנַ֖חְנוּ מְאַשְּׁרִ֣ים זֵדִ֑ים גַּם־נִבְנוּ֙ עֹשֵׂ֣י רִשְׁעָ֔ה גַּ֧ם בָּחֲנ֛וּ אֱלֹהִ֖ים וַיִּמָּלֵֽטוּ ׃ (werset piętnasty) oddano „A teraz my nazywamy szczęśliwymi zuchwałych; także umacniają się czyniący nieprawość, także wystawiają Boga na próbę i uchodzą cało.” — karta decyzji YELLOW poniżej.\n- אָ֧ז נִדְבְּר֛וּ יִרְאֵ֥י יְהוָ֖ה אִ֣ישׁ אֶת־רֵעֵ֑הוּ וַיַּקְשֵׁ֤ב יְהוָה֙ וַיִּשְׁמָ֔ע וַ֠יִּכָּתֵב סֵ֣פֶר זִכָּר֤וֹן לְפָנָיו֙ לְיִרְאֵ֣י יְהוָ֔ה וּלְחֹשְׁבֵ֖י שְׁמֽוֹ ׃ (werset szesnasty) oddano „Wtedy bojący się PANA rozmawiali jeden z drugim, a PAN uważał i słyszał; i zapisano przed Nim księgę pamiątki dla bojących się PANA i myślących o Jego imieniu.” — karta decyzji YELLOW poniżej.\n- וְהָ֣יוּ לִ֗י אָמַר֙ יְהוָ֣ה צְבָא֔וֹת לַיּ֕וֹם אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֣ה סְגֻלָּ֑ה וְחָמַלְתִּ֣י עֲלֵיהֶ֔ם כַּֽאֲשֶׁר֙ יַחְמֹ֣ל אִ֔ישׁ עַל־בְּנ֖וֹ הָעֹבֵ֥ד אֹתֽוֹ ׃ (werset siedemnasty) oddano „I będą moimi, mówi PAN Zastępów, w dniu, który czynię, szczególną własnością; i oszczędzę ich, jak człowiek oszczędza swojego syna, który mu służy.” — karta decyzji YELLOW poniżej.\n- וְשַׁבְתֶּם֙ וּרְאִיתֶ֔ם בֵּ֥ין צַדִּ֖יק לְרָשָׁ֑ע בֵּ֚ין עֹבֵ֣ד אֱלֹהִ֔ים לַאֲשֶׁ֖ר לֹ֥א עֲבָדֽוֹ ׃ ס (werset osiemnasty) oddano „I znów zobaczycie różnicę między sprawiedliwym a niegodziwym, między służącym Bogu a tym, który Mu nie służy.” — karta decyzji YELLOW poniżej.\n- כִּֽי־הִנֵּ֤ה הַיּוֹם֙ בָּ֔א בֹּעֵ֖ר כַּתַּנּ֑וּר וְהָי֨וּ כָל־זֵדִ֜ים וְכָל־עֹשֵׂ֤ה רִשְׁעָה֙ קַ֔שׁ וְלִהַ֨ט אֹתָ֜ם הַיּ֣וֹם הַבָּ֗א אָמַר֙ יְהוָ֣ה צְבָא֔וֹת אֲשֶׁ֛ר לֹא־יַעֲזֹ֥ב לָהֶ֖ם שֹׁ֥רֶשׁ וְעָנָֽף ׃ (werset dziewiętnasty) oddano „Bo oto nadchodzi dzień, płonący jak piec, a wszyscy zuchwali i każdy czyniący nieprawość będą słomą; i spali ich nadchodzący dzień, mówi PAN Zastępów, tak że nie zostawi im korzenia ani gałęzi.” — karta decyzji YELLOW poniżej.\n- וְזָרְחָ֨ה לָכֶ֜ם יִרְאֵ֤י שְׁמִי֙ שֶׁ֣מֶשׁ צְדָקָ֔ה וּמַרְפֵּ֖א בִּכְנָפֶ֑יהָ וִֽיצָאתֶ֥ם וּפִשְׁתֶּ֖ם כְּעֶגְלֵ֥י מַרְבֵּֽק ׃ (werset dwudziesty) oddano „A wam, bojącym się mojego imienia, wzejdzie słońce sprawiedliwości i uzdrowienie w jego skrzydłach; i wyjdziecie i będziecie podskakiwać jak tuczone cielęta.” — karta decyzji YELLOW poniżej.\n- וְעַסּוֹתֶ֣ם רְשָׁעִ֔ים כִּֽי־יִהְי֣וּ אֵ֔פֶר תַּ֖חַת כַּפּ֣וֹת רַגְלֵיכֶ֑ם בַּיּוֹם֙ אֲשֶׁ֣ר אֲנִ֣י עֹשֶׂ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ פ (werset dwudziesty pierwszy) oddano „I podepczecie niegodziwych, bo będą prochem pod podeszwami waszych stóp w dniu, który czynię, mówi PAN Zastępów.” — karta decyzji YELLOW poniżej.\n- זִכְר֕וּ תּוֹרַ֖ת מֹשֶׁ֣ה עַבְדִּ֑י אֲשֶׁר֩ צִוִּ֨יתִי אוֹת֤וֹ בְחֹרֵב֙ עַל־כָּל־יִשְׂרָאֵ֔ל חֻקִּ֖ים וּמִשְׁפָּטִֽים ׃ (werset dwudziesty drugi) oddano „Pamiętajcie o nauce Mojżesza, mojego sługi, którą mu nakazałem na Horebie dla całego Izraela: ustawach i prawach.” — karta decyzji YELLOW poniżej.\n- הִנֵּ֤ה אָֽנֹכִי֙ שֹׁלֵ֣חַ לָכֶ֔ם אֵ֖ת אֵלִיָּ֣ה הַנָּבִ֑יא לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא ׃ (werset dwudziesty trzeci) oddano „Oto Ja posyłam do was Eliasza proroka przed nadejściem wielkiego i strasznego dnia PANA.” — karta decyzji YELLOW poniżej.\n- וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים וְלֵ֥ב בָּנִ֖ים עַל־אֲבוֹתָ֑ם פֶּן־אָב֕וֹא וְהִכֵּיתִ֥י אֶת־הָאָ֖רֶץ חֵֽרֶם ׃ (werset dwudziesty czwarty) oddano „I zwróci serce ojców ku synom, a serce synów ku ich ojcom, abym nie przyszedł i nie uderzył ziemi klątwą.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 18 razy — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) nie występuje. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Formy rdzenia אשר w wersetach dwunastym i piętnastym stoją formy czasownikowe koniugacji piel rdzenia אשר („nazywać szczęśliwym”), nie rzeczownik אַשְׁרֵי — oddano czasownikowo „nazwą/nazywamy szczęśliwymi”, osobna karta decyzji poniżej.\n- Numeracja wersety od dziewiętnastego do dwudziestego czwartego mają w pliku źródłowym noty z numeracją angielską (rozdział czwarty); tu obowiązuje numeracja hebrajska.\n- Ketiw/qere brak miejsc ketiw/qere w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Oto posyłam mojego posłańca i przygotuje drogę przede mną (werset pierwszy)\nPropozycja: „Oto posyłam mojego posłańca i przygotuje drogę przede mną; a Pan, którego szukacie, nagle przyjdzie do swojej świątyni, i posłaniec przymierza, którego pragniecie — oto przychodzi, mówi PAN Zastępów.” (rekomenduję). Alternatywa: „Oto wysyłam mojego anioła, a on przygotuje drogę przede mną; i nagle do swojej świątyni przyjdzie Pan, którego szukacie, i anioł przymierza, którego pragniecie — oto przychodzi, mówi PAN Zastępów.”. Uzasadnienie: הִנְנִ֤י שֹׁלֵחַ֙ מַלְאָכִ֔י וּפִנָּה־דֶ֖רֶךְ לְפָנָ֑י וּפִתְאֹם֩ יָב֨וֹא אֶל־הֵיכָל֜וֹ הָאָד֣וֹן ׀ אֲשֶׁר־אַתֶּ֣ם מְבַקְשִׁ֗ים וּמַלְאַ֨ךְ הַבְּרִ֜ית אֲשֶׁר־אַתֶּ֤ם חֲפֵצִים֙ הִנֵּה־בָ֔א אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ jako „Oto posyłam mojego posłańca i przygotuje drogę przede mną; a Pan, którego szukacie, nagle przyjdzie do swojej świątyni, i posłaniec przymierza, którego pragniecie — oto przychodzi, mówi PAN Zastępów.” — מַלְאָכִי i מַלְאַךְ הַבְּרִית oddano jako „posłaniec”, הָאָדוֹן jako „Pan”, osobna karta poniżej; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 2 — trudne miejsce — מַלְאָךְ i הָאָדוֹן (werset pierwszy)\nPropozycja: „mojego posłańca; Pan, którego szukacie; posłaniec przymierza” (rekomenduję). Alternatywa: „mojego anioła; Pan, którego szukacie; anioł przymierza”. Uzasadnienie: הִנְנִי שֹׁלֵחַ מַלְאָכִי וּפִנָּה־דֶרֶךְ לְפָנָי וּפִתְאֹם יָבוֹא אֶל־הֵיכָלוֹ הָאָדוֹן אֲשֶׁר־אַתֶּם מְבַקְשִׁים וּמַלְאַךְ הַבְּרִית — מַלְאָךְ w propozycji jako „posłaniec”, w alternatywie jako „anioł”; הָאָדוֹן jako „Pan” w obu; neutralność bez dopisywania tożsamości postaci. Status: YELLOW.\n\n### YELLOW 3 — Kto zniesie dzień jego przyjścia i kto ostoi się, gdy się ukaże? Bo… (werset drugi)\nPropozycja: „Kto zniesie dzień jego przyjścia i kto ostoi się, gdy się ukaże? Bo jest jak ogień złotnika i jak ług praczy.” (rekomenduję). Alternatywa: „Kto wytrzyma dzień jego przyjścia i kto się ostoi, gdy się objawi? Jest bowiem jak ogień wytapiacza i jak ług foluszników.”. Uzasadnienie: וּמִ֤י מְכַלְכֵּל֙ אֶת־י֣וֹם בּוֹא֔וֹ וּמִ֥י הָעֹמֵ֖ד בְּהֵרָֽאוֹת֑וֹ כִּֽי־הוּא֙ כְּאֵ֣שׁ מְצָרֵ֔ף וּכְבֹרִ֖ית מְכַבְּסִֽים ׃ jako „Kto zniesie dzień jego przyjścia i kto ostoi się, gdy się ukaże? Bo jest jak ogień złotnika i jak ług praczy.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 4 — I zasiądzie jak złotnik i oczyszczający srebro (werset trzeci)\nPropozycja: „I zasiądzie jak złotnik i oczyszczający srebro; oczyści synów Lewiego i przetopi ich jak złoto i srebro, i będą przynosić PANU ofiarę w sprawiedliwości.” (rekomenduję). Alternatywa: „Zasiądzie jak wytapiacz i oczyszczający srebro, oczyści synów Lewiego i przetopi ich jak złoto i srebro, aby przynosili PANU ofiarę w sprawiedliwości.”. Uzasadnienie: וְיָשַׁ֨ב מְצָרֵ֤ף וּמְטַהֵר֙ כֶּ֔סֶף וְטִהַ֤ר אֶת־בְּנֵֽי־לֵוִי֙ וְזִקַּ֣ק אֹתָ֔ם כַּזָּהָ֖ב וְכַכָּ֑סֶף וְהָיוּ֙ לַֽיהוָ֔ה מַגִּישֵׁ֥י מִנְחָ֖ה בִּצְדָקָֽה ׃ jako „I zasiądzie jak złotnik i oczyszczający srebro; oczyści synów Lewiego i przetopi ich jak złoto i srebro, i będą przynosić PANU ofiarę w sprawiedliwości.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 5 — I miła będzie PANU ofiara Judy i Jerozolimy jak w dniach dawnych i… (werset czwarty)\nPropozycja: „I miła będzie PANU ofiara Judy i Jerozolimy jak w dniach dawnych i jak w latach poprzednich.” (rekomenduję). Alternatywa: „Wtedy ofiara Judy i Jerozolimy będzie miła PANU jak w dniach dawnych i latach poprzednich.”. Uzasadnienie: וְעָֽרְבָה֙ לַֽיהוָ֔ה מִנְחַ֥ת יְהוּדָ֖ה וִירֽוּשָׁלִָ֑ם כִּימֵ֣י עוֹלָ֔ם וּכְשָׁנִ֖ים קַדְמֹנִיּֽוֹת ׃ jako „I miła będzie PANU ofiara Judy i Jerozolimy jak w dniach dawnych i jak w latach poprzednich.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 6 — I przybliżę się do was na sąd i będę rychłym świadkiem przeciw… (werset piąty)\nPropozycja: „I przybliżę się do was na sąd i będę rychłym świadkiem przeciw czarownikom, cudzołożnikom, przysięgającym fałszywie, uciskającym najemnika w jego zapłacie, wdowę i sierotę, odpychającym obcego przybysza i niebojącym się mnie, mówi PAN Zastępów.” (rekomenduję). Alternatywa: „Przybliżę się do was na sąd i będę szybkim świadkiem przeciw czarownikom, cudzołożnikom i krzywoprzysięzcom, przeciw uciskającym najemnika w zapłacie, wdowę i sierotę, odpychającym cudzoziemca i niebojącym się mnie, mówi PAN Zastępów.”. Uzasadnienie: וְקָרַבְתִּ֣י אֲלֵיכֶם֮ לַמִּשְׁפָּט֒ וְהָיִ֣יתִי ׀ עֵ֣ד מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙ וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר וּבְעֹשְׁקֵ֣י שְׂכַר־שָׂ֠כִיר אַלְמָנָ֨ה וְיָת֤וֹם וּמַטֵּי־גֵר֙ וְלֹ֣א יְרֵא֔וּנִי אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ jako „I przybliżę się do was na sąd i będę rychłym świadkiem przeciw czarownikom, cudzołożnikom, przysięgającym fałszywie, uciskającym najemnika w jego zapłacie, wdowę i sierotę, odpychającym obcego przybysza i niebojącym się mnie, mówi PAN Zastępów.” — גֵּר oddano jako „obcy przybysz”; negacja וְלֹא zachowana; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 7 — Bo Ja, PAN, nie zmieniłem się, a wy, synowie Jakuba, nie zostaliście… (werset szósty)\nPropozycja: „Bo Ja, PAN, nie zmieniłem się, a wy, synowie Jakuba, nie zostaliście wyniszczeni.” (rekomenduję). Alternatywa: „Ja bowiem, PAN, nie zmieniłem się, a wy, synowie Jakuba, nie zostaliście wyniszczeni.”. Uzasadnienie: כִּ֛י אֲנִ֥י יְהוָ֖ה לֹ֣א שָׁנִ֑יתִי וְאַתֶּ֥ם בְּנֵֽי־יַעֲקֹ֖ב לֹ֥א כְלִיתֶֽם ׃ jako „Bo Ja, PAN, nie zmieniłem się, a wy, synowie Jakuba, nie zostaliście wyniszczeni.” — negacje לֹא zachowano; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 8 — Od dni waszych ojców odeszliście od moich ustaw i nie strzegliście… (werset siódmy)\nPropozycja: „Od dni waszych ojców odeszliście od moich ustaw i nie strzegliście ich. Wróćcie do mnie, a wrócę do was, mówi PAN Zastępów. A mówicie: W czym mamy wrócić?” (rekomenduję). Alternatywa: „Od dni waszych ojców odchodziliście od moich ustaw i nie przestrzegaliście ich. Powróćcie do mnie, a Ja powrócę do was, mówi PAN Zastępów. A pytacie: W czym mamy powrócić?”. Uzasadnienie: לְמִימֵ֨י אֲבֹתֵיכֶ֜ם סַרְתֶּ֤ם מֵֽחֻקַּי֙ וְלֹ֣א שְׁמַרְתֶּ֔ם שׁ֤וּבוּ אֵלַי֙ וְאָשׁ֣וּבָה אֲלֵיכֶ֔ם אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת וַאֲמַרְתֶּ֖ם בַּמֶּ֥ה נָשֽׁוּב ׃ jako „Od dni waszych ojców odeszliście od moich ustaw i nie strzegliście ich. Wróćcie do mnie, a wrócę do was, mówi PAN Zastępów. A mówicie: W czym mamy wrócić?” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 9 — Czy człowiek może okraść Boga? A wy mnie okradacie. I mówicie (werset ósmy)\nPropozycja: „Czy człowiek może okraść Boga? A wy mnie okradacie. I mówicie: W czym cię okradliśmy? W dziesięcinie i daninie.” (rekomenduję). Alternatywa: „Czy człowiek może oszukać Boga? Wy zaś mnie oszukujecie. A pytacie: W czym cię oszukaliśmy? W dziesięcinie i ofierze daniny.”. Uzasadnienie: הֲיִקְבַּ֨ע אָדָ֜ם אֱלֹהִ֗ים כִּ֤י אַתֶּם֙ קֹבְעִ֣ים אֹתִ֔י וַאֲמַרְתֶּ֖ם בַּמֶּ֣ה קְבַעֲנ֑וּךָ הַֽמַּעֲשֵׂ֖ר וְהַתְּרוּמָֽה ׃ jako „Czy człowiek może okraść Boga? A wy mnie okradacie. I mówicie: W czym cię okradliśmy? W dziesięcinie i daninie.” — קָבַע oddano jako „okraść”, osobna karta poniżej; pytanie zachowano. Status: YELLOW.\n\n### YELLOW 10 — trudne miejsce — קָבַע (werset ósmy)\nPropozycja: „Czy człowiek może okraść Boga? A wy mnie okradacie.” (rekomenduję). Alternatywa: „Czy człowiek może oszukać Boga? Wy zaś mnie oszukujecie.”. Uzasadnienie: הֲיִקְבַּע אָדָם אֱלֹהִים כִּי אַתֶּם קֹבְעִים אֹתִי — קָבַע oddano w propozycji jako „okraść”, w alternatywie jako „oszukać”; zakres słowa do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 11 — Przekleństwem jesteście przeklęci, a mnie okradacie — cały naród (werset dziewiąty)\nPropozycja: „Przekleństwem jesteście przeklęci, a mnie okradacie — cały naród.” (rekomenduję). Alternatywa: „Jesteście przeklęci przekleństwem, a mnie oszukujecie, cały naród.”. Uzasadnienie: בַּמְּאֵרָה֙ אַתֶּ֣ם נֵֽאָרִ֔ים וְאֹתִ֖י אַתֶּ֣ם קֹבְעִ֑ים הַגּ֖וֹי כֻּלּֽוֹ ׃ jako „Przekleństwem jesteście przeklęci, a mnie okradacie — cały naród.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 12 — Przynieście całą dziesięcinę do domu skarbu, aby była żywność w moim… (werset dziesiąty)\nPropozycja: „Przynieście całą dziesięcinę do domu skarbu, aby była żywność w moim domu, i wypróbujcie mnie w tym, mówi PAN Zastępów, czy nie otworzę wam okien nieba i nie wyleję na was błogosławieństwa aż do nadmiaru.” (rekomenduję). Alternatywa: „Przynieście całą dziesięcinę do spichlerza, aby był pokarm w moim domu, i sprawdźcie mnie w tym, mówi PAN Zastępów, czy nie otworzę wam okien nieba i nie wyleję na was błogosławieństwa, aż nie będzie dość.”. Uzasadnienie: הָבִ֨יאוּ אֶת־כָּל־הַֽמַּעֲשֵׂ֜ר אֶל־בֵּ֣ית הָאוֹצָ֗ר וִיהִ֥י טֶ֨רֶף֙ בְּבֵיתִ֔י וּבְחָנ֤וּנִי נָא֙ בָּזֹ֔את אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת אִם־לֹ֧א אֶפְתַּ֣ח לָכֶ֗ם אֵ֚ת אֲרֻבּ֣וֹת הַשָּׁמַ֔יִם וַהֲרִיקֹתִ֥י לָכֶ֛ם בְּרָכָ֖ה עַד־בְּלִי־דָֽי ׃ jako „Przynieście całą dziesięcinę do domu skarbu, aby była żywność w moim domu, i wypróbujcie mnie w tym, mówi PAN Zastępów, czy nie otworzę wam okien nieba i nie wyleję na was błogosławieństwa aż do nadmiaru.” — עַד־בְּלִי־דָי oddano jako „aż do nadmiaru”, osobna karta poniżej; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 13 — trudne miejsce — עַד־בְּלִי־דָי (werset dziesiąty)\nPropozycja: „aż do nadmiaru” (rekomenduję). Alternatywa: „aż nie będzie dość”. Uzasadnienie: וַהֲרִיקֹתִי לָכֶם בְּרָכָה עַד־בְּלִי־דָי — zwrot עַד־בְּלִי־דָי oddano w propozycji jako „aż do nadmiaru”, w alternatywie dosłowniej „aż nie będzie dość”; negacja בְּלִי zachowana w alternatywie. Status: YELLOW.\n\n### YELLOW 14 — I zgromię dla was pożeracza, aby nie niszczył wam płodu ziemi, i… (werset jedenasty)\nPropozycja: „I zgromię dla was pożeracza, aby nie niszczył wam płodu ziemi, i winorośl w polu nie będzie dla was bezpłodna, mówi PAN Zastępów.” (rekomenduję). Alternatywa: „Zgromię dla was pożeracza, by nie niszczył płodów waszej ziemi, a winorośl na polu nie będzie bezpłodna, mówi PAN Zastępów.”. Uzasadnienie: וְגָעַרְתִּ֤י לָכֶם֙ בָּֽאֹכֵ֔ל וְלֹֽא־יַשְׁחִ֥ת לָכֶ֖ם אֶת־פְּרִ֣י הָאֲדָמָ֑ה וְלֹא־תְשַׁכֵּ֨ל לָכֶ֤ם הַגֶּ֨פֶן֙ בַּשָּׂדֶ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ jako „I zgromię dla was pożeracza, aby nie niszczył wam płodu ziemi, i winorośl w polu nie będzie dla was bezpłodna, mówi PAN Zastępów.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 15 — I wszystkie narody nazwą was szczęśliwymi, bo będziecie ziemią… (werset dwunasty)\nPropozycja: „I wszystkie narody nazwą was szczęśliwymi, bo będziecie ziemią upodobania, mówi PAN Zastępów.” (rekomenduję). Alternatywa: „Wszystkie narody będą was zwać szczęśliwymi, bo będziecie ziemią rozkoszy, mówi PAN Zastępów.”. Uzasadnienie: וְאִשְּׁר֥וּ אֶתְכֶ֖ם כָּל־הַגּוֹיִ֑ם כִּֽי־תִהְי֤וּ אַתֶּם֙ אֶ֣רֶץ חֵ֔פֶץ אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ ס jako „I wszystkie narody nazwą was szczęśliwymi, bo będziecie ziemią upodobania, mówi PAN Zastępów.” — וְאִשְּׁרוּ jest formą czasownikową rdzenia אשר, nie rzeczownikiem אַשְׁרֵי; osobna karta poniżej; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 16 — formy czasownikowe rdzenia אשר — nazwą szczęśliwymi (werset dwunasty)\nPropozycja: „wszystkie narody nazwą was szczęśliwymi; my nazywamy szczęśliwymi zuchwałych” (rekomenduję). Alternatywa: „wszystkie narody będą was zwać szczęśliwymi; zuchwałych nazywamy szczęśliwymi”. Uzasadnienie: וְאִשְּׁרוּ אֶתְכֶם כָּל־הַגּוֹיִם oraz אֲנַחְנוּ מְאַשְּׁרִים זֵדִים — w obu miejscach stoi forma czasownikowa w koniugacji piel rdzenia אשר („nazywać szczęśliwym”), a nie rzeczownik אַשְׁרֵי; dlatego konwencja „Szczęśliwy/Szczęśliwi” dla אַשְׁרֵי nie ma tu zastosowania wprost, a oddano czasownikowo „nazwą/nazywamy szczęśliwymi”. Status: YELLOW.\n\n### YELLOW 17 — Mocne były przeciw mnie wasze słowa, mówi PAN. A mówicie (werset trzynasty)\nPropozycja: „Mocne były przeciw mnie wasze słowa, mówi PAN. A mówicie: Co mówiliśmy przeciw Tobie?” (rekomenduję). Alternatywa: „Wasze słowa były twarde przeciw mnie, mówi PAN. A pytacie: Co mówiliśmy przeciw Tobie?”. Uzasadnienie: חָזְק֥וּ עָלַ֛י דִּבְרֵיכֶ֖ם אָמַ֣ר יְהוָ֑ה וַאֲמַרְתֶּ֕ם מַה־נִּדְבַּ֖רְנוּ עָלֶֽיךָ ׃ jako „Mocne były przeciw mnie wasze słowa, mówi PAN. A mówicie: Co mówiliśmy przeciw Tobie?” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 18 — Powiedzieliście (werset czternasty)\nPropozycja: „Powiedzieliście: Daremne jest służyć Bogu i jaki pożytek, że strzegliśmy jego nakazu i chodziliśmy w żałobie przed PANEM Zastępów?” (rekomenduję). Alternatywa: „Mówiliście: Próżne jest służyć Bogu; jaki pożytek z tego, że strzegliśmy jego zarządzenia i chodziliśmy w żałobie przed PANEM Zastępów?”. Uzasadnienie: אֲמַרְתֶּ֕ם שָׁ֖וְא עֲבֹ֣ד אֱלֹהִ֑ים וּמַה־בֶּ֗צַע כִּ֤י שָׁמַ֨רְנוּ֙ מִשְׁמַרְתּ֔וֹ וְכִ֤י הָלַ֨כְנוּ֙ קְדֹ֣רַנִּ֔ית מִפְּנֵ֖י יְהוָ֥ה צְבָאֽוֹת ׃ jako „Powiedzieliście: Daremne jest służyć Bogu i jaki pożytek, że strzegliśmy jego nakazu i chodziliśmy w żałobie przed PANEM Zastępów?” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 19 — A teraz my nazywamy szczęśliwymi zuchwałych (werset piętnasty)\nPropozycja: „A teraz my nazywamy szczęśliwymi zuchwałych; także umacniają się czyniący nieprawość, także wystawiają Boga na próbę i uchodzą cało.” (rekomenduję). Alternatywa: „A teraz zuchwałych nazywamy szczęśliwymi; czyniący nieprawość budują się, wystawiają Boga na próbę i uchodzą.”. Uzasadnienie: וְעַתָּ֕ה אֲנַ֖חְנוּ מְאַשְּׁרִ֣ים זֵדִ֑ים גַּם־נִבְנוּ֙ עֹשֵׂ֣י רִשְׁעָ֔ה גַּ֧ם בָּחֲנ֛וּ אֱלֹהִ֖ים וַיִּמָּלֵֽטוּ ׃ jako „A teraz my nazywamy szczęśliwymi zuchwałych; także umacniają się czyniący nieprawość, także wystawiają Boga na próbę i uchodzą cało.” — מְאַשְּׁרִים jest formą czasownikową rdzenia אשר, nie rzeczownikiem אַשְׁרֵי; osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 20 — trudne miejsce — גַּם־נִבְנוּ (werset piętnasty)\nPropozycja: „także umacniają się czyniący nieprawość” (rekomenduję). Alternatywa: „czyniący nieprawość budują się”. Uzasadnienie: גַּם־נִבְנוּ עֹשֵׂי רִשְׁעָה — נִבְנוּ dosłownie „zostali zbudowani”; propozycja oddaje sens „umacniają się”, alternatywa trzyma się obrazu budowania. Status: YELLOW.\n\n### YELLOW 21 — Wtedy bojący się PANA rozmawiali jeden z drugim, a PAN uważał i… (werset szesnasty)\nPropozycja: „Wtedy bojący się PANA rozmawiali jeden z drugim, a PAN uważał i słyszał; i zapisano przed Nim księgę pamiątki dla bojących się PANA i myślących o Jego imieniu.” (rekomenduję). Alternatywa: „Wtedy ci, którzy boją się PANA, rozmawiali ze sobą, a PAN uważał i słuchał; i spisano przed Nim księgę pamiątki dla bojących się PANA i pamiętających o Jego imieniu.”. Uzasadnienie: אָ֧ז נִדְבְּר֛וּ יִרְאֵ֥י יְהוָ֖ה אִ֣ישׁ אֶת־רֵעֵ֑הוּ וַיַּקְשֵׁ֤ב יְהוָה֙ וַיִּשְׁמָ֔ע וַ֠יִּכָּתֵב סֵ֣פֶר זִכָּר֤וֹן לְפָנָיו֙ לְיִרְאֵ֣י יְהוָ֔ה וּלְחֹשְׁבֵ֖י שְׁמֽוֹ ׃ jako „Wtedy bojący się PANA rozmawiali jeden z drugim, a PAN uważał i słyszał; i zapisano przed Nim księgę pamiątki dla bojących się PANA i myślących o Jego imieniu.” — imię JHWH trzy razy jako PAN. Status: YELLOW.\n\n### YELLOW 22 — I będą moimi, mówi PAN Zastępów, w dniu, który czynię, szczególną… (werset siedemnasty)\nPropozycja: „I będą moimi, mówi PAN Zastępów, w dniu, który czynię, szczególną własnością; i oszczędzę ich, jak człowiek oszczędza swojego syna, który mu służy.” (rekomenduję). Alternatywa: „Będą moimi, mówi PAN Zastępów, w dniu, który przygotowuję, jako moja szczególna własność; oszczędzę ich, jak człowiek oszczędza syna, który mu służy.”. Uzasadnienie: וְהָ֣יוּ לִ֗י אָמַר֙ יְהוָ֣ה צְבָא֔וֹת לַיּ֕וֹם אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֣ה סְגֻלָּ֑ה וְחָמַלְתִּ֣י עֲלֵיהֶ֔ם כַּֽאֲשֶׁר֙ יַחְמֹ֣ל אִ֔ישׁ עַל־בְּנ֖וֹ הָעֹבֵ֥ד אֹתֽוֹ ׃ jako „I będą moimi, mówi PAN Zastępów, w dniu, który czynię, szczególną własnością; i oszczędzę ich, jak człowiek oszczędza swojego syna, który mu służy.” — סְגֻלָּה i הַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה osobna karta poniżej; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 23 — trudne miejsce — סְגֻלָּה i dzień, który czynię (werset siedemnasty)\nPropozycja: „w dniu, który czynię, szczególną własnością” (rekomenduję). Alternatywa: „w dniu, który przygotowuję, jako moja szczególna własność”. Uzasadnienie: וְהָיוּ לִי אָמַר יְהוָה צְבָאוֹת לַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה סְגֻלָּה — סְגֻלָּה jako „szczególna własność”, עֹשֶׂה dosłownie „czynię” w propozycji, „przygotowuję” w alternatywie; tak samo w wersecie dwudziestym pierwszym; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 24 — I znów zobaczycie różnicę między sprawiedliwym a niegodziwym, między… (werset osiemnasty)\nPropozycja: „I znów zobaczycie różnicę między sprawiedliwym a niegodziwym, między służącym Bogu a tym, który Mu nie służy.” (rekomenduję). Alternatywa: „Wtedy znowu ujrzycie różnicę między sprawiedliwym a niegodziwym, między służącym Bogu a niesłużącym Mu.”. Uzasadnienie: וְשַׁבְתֶּם֙ וּרְאִיתֶ֔ם בֵּ֥ין צַדִּ֖יק לְרָשָׁ֑ע בֵּ֚ין עֹבֵ֣ד אֱלֹהִ֔ים לַאֲשֶׁ֖ר לֹ֥א עֲבָדֽוֹ ׃ ס jako „I znów zobaczycie różnicę między sprawiedliwym a niegodziwym, między służącym Bogu a tym, który Mu nie służy.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 25 — Bo oto nadchodzi dzień, płonący jak piec, a wszyscy zuchwali i każdy… (werset dziewiętnasty)\nPropozycja: „Bo oto nadchodzi dzień, płonący jak piec, a wszyscy zuchwali i każdy czyniący nieprawość będą słomą; i spali ich nadchodzący dzień, mówi PAN Zastępów, tak że nie zostawi im korzenia ani gałęzi.” (rekomenduję). Alternatywa: „Oto bowiem nadchodzi dzień palący jak piec, a wszyscy zuchwali i wszyscy czyniący nieprawość staną się słomą; spali ich ten nadchodzący dzień, mówi PAN Zastępów, i nie zostawi im ani korzenia, ani gałęzi.”. Uzasadnienie: כִּֽי־הִנֵּ֤ה הַיּוֹם֙ בָּ֔א בֹּעֵ֖ר כַּתַּנּ֑וּר וְהָי֨וּ כָל־זֵדִ֜ים וְכָל־עֹשֵׂ֤ה רִשְׁעָה֙ קַ֔שׁ וְלִהַ֨ט אֹתָ֜ם הַיּ֣וֹם הַבָּ֗א אָמַר֙ יְהוָ֣ה צְבָא֔וֹת אֲשֶׁ֛ר לֹא־יַעֲזֹ֥ב לָהֶ֖ם שֹׁ֥רֶשׁ וְעָנָֽף ׃ jako „Bo oto nadchodzi dzień, płonący jak piec, a wszyscy zuchwali i każdy czyniący nieprawość będą słomą; i spali ich nadchodzący dzień, mówi PAN Zastępów, tak że nie zostawi im korzenia ani gałęzi.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 26 — A wam, bojącym się mojego imienia, wzejdzie słońce sprawiedliwości i… (werset dwudziesty)\nPropozycja: „A wam, bojącym się mojego imienia, wzejdzie słońce sprawiedliwości i uzdrowienie w jego skrzydłach; i wyjdziecie i będziecie podskakiwać jak tuczone cielęta.” (rekomenduję). Alternatywa: „Wam zaś, bojącym się mojego imienia, wzejdzie słońce sprawiedliwości, a uzdrowienie będzie w jego skrzydłach; wyjdziecie i będziecie brykać jak cielęta z obory.”. Uzasadnienie: וְזָרְחָ֨ה לָכֶ֜ם יִרְאֵ֤י שְׁמִי֙ שֶׁ֣מֶשׁ צְדָקָ֔ה וּמַרְפֵּ֖א בִּכְנָפֶ֑יהָ וִֽיצָאתֶ֥ם וּפִשְׁתֶּ֖ם כְּעֶגְלֵ֥י מַרְבֵּֽק ׃ jako „A wam, bojącym się mojego imienia, wzejdzie słońce sprawiedliwości i uzdrowienie w jego skrzydłach; i wyjdziecie i będziecie podskakiwać jak tuczone cielęta.” — וּמַרְפֵּא בִּכְנָפֶיהָ osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 27 — trudne miejsce — słońce sprawiedliwości i uzdrowienie w skrzydłach (werset dwudziesty)\nPropozycja: „wzejdzie słońce sprawiedliwości i uzdrowienie w jego skrzydłach” (rekomenduję). Alternatywa: „wzejdzie słońce sprawiedliwości, a uzdrowienie będzie w jego skrzydłach”. Uzasadnienie: וְזָרְחָה לָכֶם יִרְאֵי שְׁמִי שֶׁמֶשׁ צְדָקָה וּמַרְפֵּא בִּכְנָפֶיהָ — מַרְפֵּא jako „uzdrowienie”, zaimek żeński przy כְּנָפֶיהָ odnosi się do שֶׁמֶשׁ; propozycja nie dopisuje podmiotu ani objaśnienia obrazu. Status: YELLOW.\n\n### YELLOW 28 — I podepczecie niegodziwych, bo będą prochem pod podeszwami waszych… (werset dwudziesty pierwszy)\nPropozycja: „I podepczecie niegodziwych, bo będą prochem pod podeszwami waszych stóp w dniu, który czynię, mówi PAN Zastępów.” (rekomenduję). Alternatywa: „Podepczecie niegodziwych, gdyż będą popiołem pod podeszwami waszych stóp w dniu, który przygotowuję, mówi PAN Zastępów.”. Uzasadnienie: וְעַסּוֹתֶ֣ם רְשָׁעִ֔ים כִּֽי־יִהְי֣וּ אֵ֔פֶר תַּ֖חַת כַּפּ֣וֹת רַגְלֵיכֶ֑ם בַּיּוֹם֙ אֲשֶׁ֣ר אֲנִ֣י עֹשֶׂ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ פ jako „I podepczecie niegodziwych, bo będą prochem pod podeszwami waszych stóp w dniu, który czynię, mówi PAN Zastępów.” — הַיּוֹם אֲשֶׁר אֲנִי עֹשֶׂה jak w wersecie siedemnastym; imię JHWH jako PAN. Status: YELLOW.\n\n### YELLOW 29 — Pamiętajcie o nauce Mojżesza, mojego sługi, którą mu nakazałem na… (werset dwudziesty drugi)\nPropozycja: „Pamiętajcie o nauce Mojżesza, mojego sługi, którą mu nakazałem na Horebie dla całego Izraela: ustawach i prawach.” (rekomenduję). Alternatywa: „Pamiętajcie o Prawie Mojżesza, mojego sługi, które mu nakazałem na Horebie dla całego Izraela, o ustawach i prawach.”. Uzasadnienie: זִכְר֕וּ תּוֹרַ֖ת מֹשֶׁ֣ה עַבְדִּ֑י אֲשֶׁר֩ צִוִּ֨יתִי אוֹת֤וֹ בְחֹרֵב֙ עַל־כָּל־יִשְׂרָאֵ֔ל חֻקִּ֖ים וּמִשְׁפָּטִֽים ׃ jako „Pamiętajcie o nauce Mojżesza, mojego sługi, którą mu nakazałem na Horebie dla całego Izraela: ustawach i prawach.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 30 — Oto Ja posyłam do was Eliasza proroka przed nadejściem wielkiego i… (werset dwudziesty trzeci)\nPropozycja: „Oto Ja posyłam do was Eliasza proroka przed nadejściem wielkiego i strasznego dnia PANA.” (rekomenduję). Alternatywa: „Oto posyłam wam Eliasza, proroka, zanim nadejdzie wielki i straszny dzień PANA.”. Uzasadnienie: הִנֵּ֤ה אָֽנֹכִי֙ שֹׁלֵ֣חַ לָכֶ֔ם אֵ֖ת אֵלִיָּ֣ה הַנָּבִ֑יא לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא ׃ jako „Oto Ja posyłam do was Eliasza proroka przed nadejściem wielkiego i strasznego dnia PANA.” — składnia i kolejność członów zachowane, bez dopisywania treści. Status: YELLOW.\n\n### YELLOW 31 — I zwróci serce ojców ku synom, a serce synów ku ich ojcom, abym nie… (werset dwudziesty czwarty)\nPropozycja: „I zwróci serce ojców ku synom, a serce synów ku ich ojcom, abym nie przyszedł i nie uderzył ziemi klątwą.” (rekomenduję). Alternatywa: „On zwróci serca ojców ku synom i serca synów ku ojcom, abym nie przyszedł i nie uderzył ziemi przekleństwem zagłady.”. Uzasadnienie: וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים וְלֵ֥ב בָּנִ֖ים עַל־אֲבוֹתָ֑ם פֶּן־אָב֕וֹא וְהִכֵּיתִ֥י אֶת־הָאָ֖רֶץ חֵֽרֶם ׃ jako „I zwróci serce ojców ku synom, a serce synów ku ich ojcom, abym nie przyszedł i nie uderzył ziemi klątwą.” — חֵרֶם oddano jako „klątwa”, osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 32 — trudne miejsce — חֵרֶם (werset dwudziesty czwarty)\nPropozycja: „nie uderzył ziemi klątwą” (rekomenduję). Alternatywa: „nie uderzył ziemi przekleństwem zagłady”. Uzasadnienie: פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם — חֵרֶם oddano w propozycji jako „klątwa”, w alternatywie jako „przekleństwo zagłady”; zakres słowa do decyzji Prezesa. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAL.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od posłańca przygotowującego drogę i Pana przychodzącego nagle do swojej świątyni, a potem pokazuje ogień złotnika oczyszczający synów Lewiego. W środku brzmi wezwanie: wróćcie do mnie, a wrócę do was, oraz pytanie o okradanie Boga w dziesięcinie. Bojący się PANA rozmawiają jeden z drugim i zostaje zapisana księga pamiątki, a na końcu dzień płonie jak piec, wschodzi słońce sprawiedliwości i Eliasz zwraca serca ojców i synów.\n\nPytania: Czy wracam do PANA tam, gdzie odszedłem od Jego ustaw? Czy moje serce jest zwrócone ku ojcom i synom?\n\nGest na dziś: zrób dziś jeden krok powrotu — pojednaj się z jedną osobą z rodziny.\n\nModlitwa: PANIE Zastępów, który się nie zmieniasz, oczyść mnie jak srebro i zapisz moje imię wśród bojących się Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
