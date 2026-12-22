@@ -1,0 +1,517 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZK",
+  "slug": "ezechiela",
+  "bookName": "Księga Ezechiela",
+  "shortRef": "Ez 33",
+  "chapter": 33,
+  "chapterTitle": "Księga Ezechiela — Rozdział 33",
+  "expectedVerseCount": 33,
+  "edition": "bcc-pl",
+  "revision": "0.69.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EZK24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezechiela/33/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Stróż i róg ostrzeżenia",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Stróżem ustanowiłem cię dla domu Izraela",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Jak mamy żyć? Odwróćcie się i żyjcie",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Sprawiedliwość sprawiedliwego i odwrócenie niegodziwego",
+      "startVerse": 12,
+      "endVerse": 16
+    },
+    {
+      "title": "Droga Pana nie jest słuszna",
+      "startVerse": 17,
+      "endVerse": 20
+    },
+    {
+      "title": "Zbieg z Jerozolimy i otwarte usta",
+      "startVerse": 21,
+      "endVerse": 22
+    },
+    {
+      "title": "Mieszkańcy ruin i ziemia w posiadanie",
+      "startVerse": 23,
+      "endVerse": 29
+    },
+    {
+      "title": "Słuchają słów, a ich nie czynią",
+      "startVerse": 30,
+      "endVerse": 33
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZK.33.1",
+      "number": 1,
+      "text": "I doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.33.1"
+      ]
+    },
+    {
+      "id": "EZK.33.2",
+      "number": 2,
+      "text": "Synu człowieczy, mów do synów twojego ludu i powiedz im: Ziemia — gdy sprowadzę na nią miecz, a lud ziemi weźmie jednego człowieka z ich krańców i ustanowi go dla siebie stróżem,",
+      "sourceRefs": [
+        "orig.EZK.33.2"
+      ]
+    },
+    {
+      "id": "EZK.33.3",
+      "number": 3,
+      "text": "a on zobaczy miecz nadchodzący na ziemię i zadmie w róg, i ostrzeże lud,",
+      "sourceRefs": [
+        "orig.EZK.33.3"
+      ]
+    },
+    {
+      "id": "EZK.33.4",
+      "number": 4,
+      "text": "i ten, kto słucha, usłyszy głos rogu, a nie da się ostrzec, i przyjdzie miecz, i zabierze go — jego krew będzie na jego głowie.",
+      "sourceRefs": [
+        "orig.EZK.33.4"
+      ]
+    },
+    {
+      "id": "EZK.33.5",
+      "number": 5,
+      "text": "Głos rogu usłyszał, a nie dał się ostrzec — jego krew będzie na nim; a on — dał się ostrzec — ocalił swoją duszę.",
+      "sourceRefs": [
+        "orig.EZK.33.5"
+      ]
+    },
+    {
+      "id": "EZK.33.6",
+      "number": 6,
+      "text": "A stróż, gdy zobaczy miecz nadchodzący, a nie zadmie w róg i lud nie da się ostrzec, i przyjdzie miecz, i zabierze spośród nich duszę — on w swojej winie został zabrany, a jego krwi będę żądał z ręki stróża.",
+      "sourceRefs": [
+        "orig.EZK.33.6"
+      ]
+    },
+    {
+      "id": "EZK.33.7",
+      "number": 7,
+      "text": "A ty, synu człowieczy, stróżem ustanowiłem cię dla domu Izraela; i usłyszysz z moich ust słowo, i ostrzeżesz ich ode Mnie.",
+      "sourceRefs": [
+        "orig.EZK.33.7"
+      ]
+    },
+    {
+      "id": "EZK.33.8",
+      "number": 8,
+      "text": "Gdy powiem niegodziwemu: Niegodziwcze, na pewno umrzesz, a ty nie przemówisz, aby ostrzec niegodziwego przed jego drogą — on, niegodziwy, w swojej winie umrze, a jego krwi będę żądał z twojej ręki.",
+      "sourceRefs": [
+        "orig.EZK.33.8"
+      ]
+    },
+    {
+      "id": "EZK.33.9",
+      "number": 9,
+      "text": "A ty, gdy ostrzeżesz niegodziwego przed jego drogą, aby odwrócił się od niej, a on nie odwróci się od swojej drogi — on w swojej winie umrze, a ty ocaliłeś swoją duszę.",
+      "sourceRefs": [
+        "orig.EZK.33.9"
+      ]
+    },
+    {
+      "id": "EZK.33.10",
+      "number": 10,
+      "text": "A ty, synu człowieczy, powiedz do domu Izraela: Tak powiedzieliście, mówiąc: Bo nasze występki i nasze grzechy są na nas i w nich marniejemy — i jak mamy żyć?",
+      "sourceRefs": [
+        "orig.EZK.33.10"
+      ]
+    },
+    {
+      "id": "EZK.33.11",
+      "number": 11,
+      "text": "Powiedz im: Jak żyję — wyrocznia Pana PANA — nie pragnę śmierci niegodziwego, lecz aby niegodziwy odwrócił się od swojej drogi i żył. Odwróćcie się, odwróćcie się od waszych złych dróg! I dlaczego mielibyście umrzeć, domu Izraela?",
+      "sourceRefs": [
+        "orig.EZK.33.11"
+      ]
+    },
+    {
+      "id": "EZK.33.12",
+      "number": 12,
+      "text": "A ty, synu człowieczy, powiedz do synów twojego ludu: Sprawiedliwość sprawiedliwego nie ocali go w dniu jego występku, a niegodziwość niegodziwego — nie potknie się przez nią w dniu, gdy odwróci się od swojej niegodziwości; a sprawiedliwy nie będzie mógł żyć przez nią w dniu, gdy zgrzeszy.",
+      "sourceRefs": [
+        "orig.EZK.33.12"
+      ]
+    },
+    {
+      "id": "EZK.33.13",
+      "number": 13,
+      "text": "Gdy powiem sprawiedliwemu: Na pewno będziesz żył, a on zaufa swojej sprawiedliwości i uczyni nieprawość — wszystkie jego sprawiedliwe czyny nie będą wspomniane, a w swojej nieprawości, którą uczynił, w niej umrze.",
+      "sourceRefs": [
+        "orig.EZK.33.13"
+      ]
+    },
+    {
+      "id": "EZK.33.14",
+      "number": 14,
+      "text": "A gdy powiem niegodziwemu: Na pewno umrzesz, a on odwróci się od swojego grzechu i uczyni prawo i sprawiedliwość,",
+      "sourceRefs": [
+        "orig.EZK.33.14"
+      ]
+    },
+    {
+      "id": "EZK.33.15",
+      "number": 15,
+      "text": "zastaw zwróci, grabież odda, w ustawach życia będzie chodził, aby nie czynić nieprawości — na pewno będzie żył, nie umrze.",
+      "sourceRefs": [
+        "orig.EZK.33.15"
+      ]
+    },
+    {
+      "id": "EZK.33.16",
+      "number": 16,
+      "text": "Wszystkie jego grzechy, którymi zgrzeszył, nie będą mu wspomniane; prawo i sprawiedliwość uczynił — na pewno będzie żył.",
+      "sourceRefs": [
+        "orig.EZK.33.16"
+      ]
+    },
+    {
+      "id": "EZK.33.17",
+      "number": 17,
+      "text": "A synowie twojego ludu powiedzieli: Droga Pana nie jest słuszna. A oni — ich droga nie jest słuszna.",
+      "sourceRefs": [
+        "orig.EZK.33.17"
+      ]
+    },
+    {
+      "id": "EZK.33.18",
+      "number": 18,
+      "text": "Gdy sprawiedliwy odwróci się od swojej sprawiedliwości i uczyni nieprawość, i umrze przez nie,",
+      "sourceRefs": [
+        "orig.EZK.33.18"
+      ]
+    },
+    {
+      "id": "EZK.33.19",
+      "number": 19,
+      "text": "a gdy niegodziwy odwróci się od swojej niegodziwości i uczyni prawo i sprawiedliwość, przez nie on będzie żył.",
+      "sourceRefs": [
+        "orig.EZK.33.19"
+      ]
+    },
+    {
+      "id": "EZK.33.20",
+      "number": 20,
+      "text": "A wy powiedzieliście: Droga Pana nie jest słuszna. Każdego według jego dróg będę sądził was, domu Izraela!",
+      "sourceRefs": [
+        "orig.EZK.33.20"
+      ]
+    },
+    {
+      "id": "EZK.33.21",
+      "number": 21,
+      "text": "I stało się w dwunastym roku, w dziesiątym miesiącu, piątego dnia miesiąca naszego wygnania: przyszedł do mnie zbieg z Jerozolimy, mówiąc: Miasto zostało zdobyte!",
+      "sourceRefs": [
+        "orig.EZK.33.21"
+      ]
+    },
+    {
+      "id": "EZK.33.22",
+      "number": 22,
+      "text": "A ręka PANA była nade mną wieczorem, przed przyjściem zbiega, i otworzył moje usta, aż przyszedł do mnie rano; i otworzyły się moje usta, i już nie byłem niemy.",
+      "sourceRefs": [
+        "orig.EZK.33.22"
+      ]
+    },
+    {
+      "id": "EZK.33.23",
+      "number": 23,
+      "text": "I doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.33.23"
+      ]
+    },
+    {
+      "id": "EZK.33.24",
+      "number": 24,
+      "text": "Synu człowieczy, mieszkańcy tych ruin na ziemi Izraela mówią, mówiąc: Abraham był jeden i odziedziczył ziemię, a nas jest wielu; nam dana została ziemia w posiadanie.",
+      "sourceRefs": [
+        "orig.EZK.33.24"
+      ]
+    },
+    {
+      "id": "EZK.33.25",
+      "number": 25,
+      "text": "Dlatego powiedz im: Tak mówi Pan PAN: Na krwi jadacie i oczy podnosicie ku waszym bożkom, i krew przelewacie — i ziemię mielibyście odziedziczyć?",
+      "sourceRefs": [
+        "orig.EZK.33.25"
+      ]
+    },
+    {
+      "id": "EZK.33.26",
+      "number": 26,
+      "text": "Stanęliście na swoim mieczu, czyniliście obrzydliwość i każdy żonę bliźniego skalał — i ziemię mielibyście odziedziczyć?",
+      "sourceRefs": [
+        "orig.EZK.33.26"
+      ]
+    },
+    {
+      "id": "EZK.33.27",
+      "number": 27,
+      "text": "Tak powiedz im: Tak mówi Pan PAN: Jak żyję, ci, którzy są w ruinach, na pewno padną od miecza, a tego, który jest na polu, dzikiemu zwierzęciu dam na pożarcie, a ci, którzy są w twierdzach i jaskiniach, od zarazy umrą.",
+      "sourceRefs": [
+        "orig.EZK.33.27"
+      ]
+    },
+    {
+      "id": "EZK.33.28",
+      "number": 28,
+      "text": "I uczynię ziemię pustkowiem i spustoszeniem, i ustanie duma jej siły, i spustoszeją góry Izraela, tak że nie będzie przechodnia.",
+      "sourceRefs": [
+        "orig.EZK.33.28"
+      ]
+    },
+    {
+      "id": "EZK.33.29",
+      "number": 29,
+      "text": "I poznają, że Ja jestem PAN, gdy uczynię ziemię pustkowiem i spustoszeniem z powodu wszystkich ich obrzydliwości, które czynili.",
+      "sourceRefs": [
+        "orig.EZK.33.29"
+      ]
+    },
+    {
+      "id": "EZK.33.30",
+      "number": 30,
+      "text": "A ty, synu człowieczy, synowie twojego ludu, którzy mówią o tobie przy murach i w wejściach domów, i mówią jeden do drugiego, każdy do swojego brata, mówiąc: Chodźcie, proszę, i słuchajcie, jakie jest słowo wychodzące od PANA —",
+      "sourceRefs": [
+        "orig.EZK.33.30"
+      ]
+    },
+    {
+      "id": "EZK.33.31",
+      "number": 31,
+      "text": "i przychodzą do ciebie, jak przychodzi lud, i siadają przed tobą, mój lud, i słuchają twoich słów, a ich nie czynią; bo miłosne pieśni w swoich ustach czynią, a za swoim zyskiem idzie ich serce.",
+      "sourceRefs": [
+        "orig.EZK.33.31"
+      ]
+    },
+    {
+      "id": "EZK.33.32",
+      "number": 32,
+      "text": "I oto jesteś dla nich jak pieśń miłosna, piękna głosem i dobrze grająca; i słuchają twoich słów, a ich nie czynią.",
+      "sourceRefs": [
+        "orig.EZK.33.32"
+      ]
+    },
+    {
+      "id": "EZK.33.33",
+      "number": 33,
+      "text": "A gdy to przyjdzie — oto przychodzi — i poznają, że prorok był pośród nich.",
+      "sourceRefs": [
+        "orig.EZK.33.33"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZK.33.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.33.2",
+      "verseNumber": 2,
+      "text": "בֶּן־אָדָ֗ם דַּבֵּ֤ר אֶל־בְּנֵֽי־עַמְּךָ֙ וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם אֶ֕רֶץ כִּֽי־אָבִ֥יא עָלֶ֖יהָ חָ֑רֶב וְלָקְח֨וּ עַם־הָאָ֜רֶץ אִ֤ישׁ אֶחָד֙ מִקְצֵיהֶ֔ם וְנָתְנ֥וּ אֹת֛וֹ לָהֶ֖ם לְצֹפֶֽה ׃ Lematy: בֶּן (1121 a; HNcmsc); אָדָ֗ם (120; HNcmsa); דַּבֵּ֤ר (1696; HVpv2ms); אֶל (413; HR); בְּנֵֽי (1121 a; HNcmpc); עַמְּךָ֙ (5971 a; HNcmsc/Sp2ms); וְאָמַרְתָּ֣ (c/559; HC/Vqq2ms); אֲלֵיהֶ֔ם (413; HR/Sp3mp); אֶ֕רֶץ (776; HNcbsa); כִּֽי (3588 a; HC); אָבִ֥יא (935; HVhi1cs); עָלֶ֖יהָ (5921 a; HR/Sp3fs); חָ֑רֶב (2719; HNcfsa); וְלָקְח֨וּ (c/3947; HC/Vqq3cp); עַם (5971 a; HNcmsc); הָאָ֜רֶץ (d/776; HTd/Ncbsa); אִ֤ישׁ (376; HNcmsa); אֶחָד֙ (259; HAcmsa); מִקְצֵיהֶ֔ם (m/7097 a; HR/Ncbpc/Sp3mp); וְנָתְנ֥וּ (c/5414; HC/Vqq3cp); אֹת֛וֹ (853; HTo/Sp3ms); לָהֶ֖ם (l; HR/Sp3mp); לְצֹפֶֽה (l/6822; HR/Vqrmsa)."
+    },
+    {
+      "id": "orig.EZK.33.3",
+      "verseNumber": 3,
+      "text": "וְרָאָ֥ה אֶת־הַחֶ֖רֶב בָּאָ֣ה עַל־הָאָ֑רֶץ וְתָקַ֥ע בַּשּׁוֹפָ֖ר וְהִזְהִ֥יר אֶת־הָעָֽם ׃ Lematy: וְרָאָ֥ה (c/7200; HC/Vqq3ms); אֶת (853; HTo); הַחֶ֖רֶב (d/2719; HTd/Ncfsa); בָּאָ֣ה (935; HVqrfsa); עַל (5921 a; HR); הָאָ֑רֶץ (d/776; HTd/Ncbsa); וְתָקַ֥ע (c/8628; HC/Vqq3ms); בַּשּׁוֹפָ֖ר (b/7782; HRd/Ncmsa); וְהִזְהִ֥יר (c/2094 b; HC/Vhq3ms); אֶת (853; HTo); הָעָֽם (d/5971 a; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.EZK.33.4",
+      "verseNumber": 4,
+      "text": "וְשָׁמַ֨ע הַשֹּׁמֵ֜עַ אֶת־ק֤וֹל הַשּׁוֹפָר֙ וְלֹ֣א נִזְהָ֔ר וַתָּ֥בוֹא חֶ֖רֶב וַתִּקָּחֵ֑הוּ דָּמ֥וֹ בְרֹאשׁ֖וֹ יִֽהְיֶֽה ׃ Lematy: וְשָׁמַ֨ע (c/8085; HC/Vqq3ms); הַשֹּׁמֵ֜עַ (d/8085; HTd/Vqrmsa); אֶת (853; HTo); ק֤וֹל (6963 a; HNcmsc); הַשּׁוֹפָר֙ (d/7782; HTd/Ncmsa); וְלֹ֣א (c/3808; HC/Tn); נִזְהָ֔ר (2094 b; HVNp3ms); וַתָּ֥בוֹא (c/935; HC/Vqw3fs); חֶ֖רֶב (2719; HNcfsa); וַתִּקָּחֵ֑הוּ (c/3947; HC/Vqw3fs/Sp3ms); דָּמ֥וֹ (1818; HNcmsc/Sp3ms); בְרֹאשׁ֖וֹ (b/7218 a; HR/Ncmsc/Sp3ms); יִֽהְיֶֽה (1961; HVqi3ms)."
+    },
+    {
+      "id": "orig.EZK.33.5",
+      "verseNumber": 5,
+      "text": "אֵת֩ ק֨וֹל הַשּׁוֹפָ֤ר שָׁמַע֙ וְלֹ֣א נִזְהָ֔ר דָּמ֖וֹ בּ֣וֹ יִֽהְיֶ֑ה וְה֥וּא נִזְהָ֖ר נַפְשׁ֥וֹ מִלֵּֽט ׃ Lematy: אֵת֩ (853; HTo); ק֨וֹל (6963 a; HNcmsc); הַשּׁוֹפָ֤ר (d/7782; HTd/Ncmsa); שָׁמַע֙ (8085; HVqp3ms); וְלֹ֣א (c/3808; HC/Tn); נִזְהָ֔ר (2094 b; HVNp3ms); דָּמ֖וֹ (1818; HNcmsc/Sp3ms); בּ֣וֹ (b; HR/Sp3ms); יִֽהְיֶ֑ה (1961; HVqi3ms); וְה֥וּא (c/1931; HC/Pp3ms); נִזְהָ֖ר (2094 b; HVNrmsa); נַפְשׁ֥וֹ (5315; HNcbsc/Sp3ms); מִלֵּֽט (4422; HVpp3ms)."
+    },
+    {
+      "id": "orig.EZK.33.6",
+      "verseNumber": 6,
+      "text": "וְ֠הַצֹּפֶה כִּֽי־יִרְאֶ֨ה אֶת־הַחֶ֜רֶב בָּאָ֗ה וְלֹֽא־תָקַ֤ע בַּשּׁוֹפָר֙ וְהָעָ֣ם לֹֽא־נִזְהָ֔ר וַתָּב֣וֹא חֶ֔רֶב וַתִּקַּ֥ח מֵהֶ֖ם נָ֑פֶשׁ ה֚וּא בַּעֲוֺנ֣וֹ נִלְקָ֔ח וְדָמ֖וֹ מִיַּֽד־הַצֹּפֶ֥ה אֶדְרֹֽשׁ ׃ ס Lematy: וְ֠הַצֹּפֶה (c/d/6822; HC/Td/Vqrmsa); כִּֽי (3588 a; HC); יִרְאֶ֨ה (7200; HVqi3ms); אֶת (853; HTo); הַחֶ֜רֶב (d/2719; HTd/Ncfsa); בָּאָ֗ה (935; HVqrfsa); וְלֹֽא (c/3808; HC/Tn); תָקַ֤ע (8628; HVqp3ms); בַּשּׁוֹפָר֙ (b/7782; HRd/Ncmsa); וְהָעָ֣ם (c/d/5971 a; HC/Td/Ncmsa); לֹֽא (3808; HTn); נִזְהָ֔ר (2094 b; HVNp3ms); וַתָּב֣וֹא (c/935; HC/Vqw3fs); חֶ֔רֶב (2719; HNcfsa); וַתִּקַּ֥ח (c/3947; HC/Vqw3fs); מֵהֶ֖ם (m; HR/Sp3mp); נָ֑פֶשׁ (5315; HNcbsa); ה֚וּא (1931; HPp3ms); בַּעֲוֺנ֣וֹ (b/5771; HR/Ncbsc/Sp3ms); נִלְקָ֔ח (3947; HVNp3ms); וְדָמ֖וֹ (c/1818; HC/Ncmsc/Sp3ms); מִיַּֽד (m/3027; HR/Ncbsc); הַצֹּפֶ֥ה (d/6822; HTd/Vqrmsa); אֶדְרֹֽשׁ (1875; HVqi1cs)."
+    },
+    {
+      "id": "orig.EZK.33.7",
+      "verseNumber": 7,
+      "text": "וְאַתָּ֣ה בֶן־אָדָ֔ם צֹפֶ֥ה נְתַתִּ֖יךָ לְבֵ֣ית יִשְׂרָאֵ֑ל וְשָׁמַעְתָּ֤ מִפִּי֙ דָּבָ֔ר וְהִזְהַרְתָּ֥ אֹתָ֖ם מִמֶּֽנִּי ׃ Lematy: וְאַתָּ֣ה (c/859 a; HC/Pp2ms); בֶן (1121 a; HNcmsc); אָדָ֔ם (120; HNcmsa); צֹפֶ֥ה (6822; HVqrmsa); נְתַתִּ֖יךָ (5414; HVqp1cs/Sp2ms); לְבֵ֣ית (l/1004 b; HR/Ncmsc); יִשְׂרָאֵ֑ל (3478; HNp); וְשָׁמַעְתָּ֤ (c/8085; HC/Vqq2ms); מִפִּי֙ (m/6310; HR/Ncmsc/Sp1cs); דָּבָ֔ר (1697; HNcmsa); וְהִזְהַרְתָּ֥ (c/2094 b; HC/Vhq2ms); אֹתָ֖ם (853; HTo/Sp3mp); מִמֶּֽנִּי (4480 a; HR/Sp1cs)."
+    },
+    {
+      "id": "orig.EZK.33.8",
+      "verseNumber": 8,
+      "text": "בְּאָמְרִ֣י לָרָשָׁ֗ע רָשָׁע֙ מ֣וֹת תָּמ֔וּת וְלֹ֣א דִבַּ֔רְתָּ לְהַזְהִ֥יר רָשָׁ֖ע מִדַּרְכּ֑וֹ ה֤וּא רָשָׁע֙ בַּעֲוֺנ֣וֹ יָמ֔וּת וְדָמ֖וֹ מִיָּדְךָ֥ אֲבַקֵּֽשׁ ׃ Lematy: בְּאָמְרִ֣י (b/559; HR/Vqc/Sp1cs); לָרָשָׁ֗ע (l/7563; HRd/Aamsa); רָשָׁע֙ (7563; HAamsa); מ֣וֹת (4191; HVqa); תָּמ֔וּת (4191; HVqi2ms); וְלֹ֣א (c/3808; HC/Tn); דִבַּ֔רְתָּ (1696; HVpp2ms); לְהַזְהִ֥יר (l/2094 b; HR/Vhc); רָשָׁ֖ע (7563; HAamsa); מִדַּרְכּ֑וֹ (m/1870; HR/Ncbsc/Sp3ms); ה֤וּא (1931; HPp3ms); רָשָׁע֙ (7563; HAamsa); בַּעֲוֺנ֣וֹ (b/5771; HR/Ncbsc/Sp3ms); יָמ֔וּת (4191; HVqi3ms); וְדָמ֖וֹ (c/1818; HC/Ncmsc/Sp3ms); מִיָּדְךָ֥ (m/3027; HR/Ncbsc/Sp2ms); אֲבַקֵּֽשׁ (1245; HVpi1cs)."
+    },
+    {
+      "id": "orig.EZK.33.9",
+      "verseNumber": 9,
+      "text": "וְ֠אַתָּה כִּֽי־הִזְהַ֨רְתָּ רָשָׁ֤ע מִדַּרְכּוֹ֙ לָשׁ֣וּב מִמֶּ֔נָּה וְלֹא־שָׁ֖ב מִדַּרְכּ֑וֹ ה֚וּא בַּעֲוֺנ֣וֹ יָמ֔וּת וְאַתָּ֖ה נַפְשְׁךָ֥ הִצַּֽלְתָּ ׃ ס Lematy: וְ֠אַתָּה (c/859 a; HC/Pp2ms); כִּֽי (3588 a; HC); הִזְהַ֨רְתָּ (2094 b; HVhp2ms); רָשָׁ֤ע (7563; HAamsa); מִדַּרְכּוֹ֙ (m/1870; HR/Ncbsc/Sp3ms); לָשׁ֣וּב (l/7725; HR/Vqc); מִמֶּ֔נָּה (4480 a; HR/Sp3fs); וְלֹא (c/3808; HC/Tn); שָׁ֖ב (7725; HVqp3ms); מִדַּרְכּ֑וֹ (m/1870; HR/Ncbsc/Sp3ms); ה֚וּא (1931; HPp3ms); בַּעֲוֺנ֣וֹ (b/5771; HR/Ncbsc/Sp3ms); יָמ֔וּת (4191; HVqi3ms); וְאַתָּ֖ה (c/859 a; HC/Pp2ms); נַפְשְׁךָ֥ (5315; HNcbsc/Sp2ms); הִצַּֽלְתָּ (5337; HVhp2ms)."
+    },
+    {
+      "id": "orig.EZK.33.10",
+      "verseNumber": 10,
+      "text": "וְאַתָּ֣ה בֶן־אָדָ֗ם אֱמֹר֙ אֶל־בֵּ֣ית יִשְׂרָאֵ֔ל כֵּ֤ן אֲמַרְתֶּם֙ לֵאמֹ֔ר כִּֽי־פְשָׁעֵ֥ינוּ וְחַטֹּאתֵ֖ינוּ עָלֵ֑ינוּ וּבָ֛ם אֲנַ֥חְנוּ נְמַקִּ֖ים וְאֵ֥יךְ נִֽחְיֶֽה ׃ Lematy: וְאַתָּ֣ה (c/859 a; HC/Pp2ms); בֶן (1121 a; HNcmsc); אָדָ֗ם (120; HNcmsa); אֱמֹר֙ (559; HVqv2ms); אֶל (413; HR); בֵּ֣ית (1004 b; HNcmsc); יִשְׂרָאֵ֔ל (3478; HNp); כֵּ֤ן (3651 c; HTm); אֲמַרְתֶּם֙ (559; HVqp2mp); לֵאמֹ֔ר (l/559; HR/Vqc); כִּֽי (3588 a; HC); פְשָׁעֵ֥ינוּ (6588; HNcmpc/Sp1cp); וְחַטֹּאתֵ֖ינוּ (c/2403 b; HC/Ncfpc/Sp1cp); עָלֵ֑ינוּ (5921 a; HR/Sp1cp); וּבָ֛ם (c/b; HC/R/Sp3mp); אֲנַ֥חְנוּ (587; HPp1cp); נְמַקִּ֖ים (4743; HVNsmpa); וְאֵ֥יךְ (c/349 a; HC/Ti); נִֽחְיֶֽה (2421; HVqi1cp)."
+    },
+    {
+      "id": "orig.EZK.33.11",
+      "verseNumber": 11,
+      "text": "אֱמֹ֨ר אֲלֵיהֶ֜ם חַי־אָ֣נִי ׀ נְאֻ֣ם ׀ אֲדֹנָ֣י יְהוִ֗ה אִם־אֶחְפֹּץ֙ בְּמ֣וֹת הָרָשָׁ֔ע כִּ֣י אִם־בְּשׁ֥וּב רָשָׁ֛ע מִדַּרְכּ֖וֹ וְחָיָ֑ה שׁ֣וּבוּ שׁ֜וּבוּ מִדַּרְכֵיכֶ֧ם הָרָעִ֛ים וְלָ֥מָּה תָמ֖וּתוּ בֵּ֥ית יִשְׂרָאֵֽל ׃ פ Lematy: אֱמֹ֨ר (559; HVqv2ms); אֲלֵיהֶ֜ם (413; HR/Sp3mp); חַי (2416 a; HAamsa); אָ֣נִי (589; HPp1cs); נְאֻ֣ם (5002; HNcmsc); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֗ה (3069; HNp); אִם (518 a; HC); אֶחְפֹּץ֙ (2654 a; HVqi1cs); בְּמ֣וֹת (b/4194; HR/Ncmsc); הָרָשָׁ֔ע (d/7563; HTd/Aamsa); כִּ֣י (3588 b; HC); אִם (518 b; HC); בְּשׁ֥וּב (b/7725; HR/Vqc); רָשָׁ֛ע (7563; HAamsa); מִדַּרְכּ֖וֹ (m/1870; HR/Ncbsc/Sp3ms); וְחָיָ֑ה (c/2421; HC/Vqq3ms); שׁ֣וּבוּ (7725; HVqv2mp); שׁ֜וּבוּ (7725; HVqv2mp); מִדַּרְכֵיכֶ֧ם (m/1870; HR/Ncbpc/Sp2mp); הָרָעִ֛ים (d/7451 a; HTd/Aampa); וְלָ֥מָּה (c/l/4100; HC/R/Ti); תָמ֖וּתוּ (4191; HVqi2mp); בֵּ֥ית (1004 b; HNcmsc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.EZK.33.12",
+      "verseNumber": 12,
+      "text": "וְאַתָּ֣ה בֶן־אָדָ֗ם אֱמֹ֤ר אֶל־בְּנֵֽי־עַמְּךָ֙ צִדְקַ֣ת הַצַּדִּ֗יק לֹ֤א תַצִּילֶ֨נּוּ֙ בְּי֣וֹם פִּשְׁע֔וֹ וְרִשְׁעַ֤ת הָֽרָשָׁע֙ לֹֽא־יִכָּ֣שֶׁל בָּ֔הּ בְּי֖וֹם שׁוּב֣וֹ מֵֽרִשְׁע֑וֹ וְצַדִּ֗יק לֹ֥א יוּכַ֛ל לִֽחְי֥וֹת בָּ֖הּ בְּי֥וֹם חֲטֹאתֽוֹ ׃ Lematy: וְאַתָּ֣ה (c/859 a; HC/Pp2ms); בֶן (1121 a; HNcmsc); אָדָ֗ם (120; HNcmsa); אֱמֹ֤ר (559; HVqv2ms); אֶל (413; HR); בְּנֵֽי (1121 a; HNcmpc); עַמְּךָ֙ (5971 a; HNcmsc/Sp2ms); צִדְקַ֣ת (6666; HNcfsc); הַצַּדִּ֗יק (d/6662; HTd/Aamsa); לֹ֤א (3808; HTn); תַצִּילֶ֨נּוּ֙ (5337; HVhi3fs/Sp3ms); בְּי֣וֹם (b/3117; HR/Ncmsc); פִּשְׁע֔וֹ (6588; HNcmsc/Sp3ms); וְרִשְׁעַ֤ת (c/7564; HC/Ncfsc); הָֽרָשָׁע֙ (d/7563; HTd/Aamsa); לֹֽא (3808; HTn); יִכָּ֣שֶׁל (3782; HVNi3ms); בָּ֔הּ (b; HR/Sp3fs); בְּי֖וֹם (b/3117; HR/Ncmsc); שׁוּב֣וֹ (7725; HVqc/Sp3ms); מֵֽרִשְׁע֑וֹ (m/7562; HR/Ncmsc/Sp3ms); וְצַדִּ֗יק (c/6662; HC/Aamsa); לֹ֥א (3808; HTn); יוּכַ֛ל (3201; HVqi3ms); לִֽחְי֥וֹת (l/2421; HR/Vqc); בָּ֖הּ (b; HR/Sp3fs); בְּי֥וֹם (b/3117; HR/Ncmsc); חֲטֹאתֽוֹ (2398; HVqc/Sp3ms)."
+    },
+    {
+      "id": "orig.EZK.33.13",
+      "verseNumber": 13,
+      "text": "בְּאָמְרִ֤י לַצַּדִּיק֙ חָיֹ֣ה יִֽחְיֶ֔ה וְהֽוּא־בָטַ֥ח עַל־צִדְקָת֖וֹ וְעָ֣שָׂה עָ֑וֶל כָּל־[ketiw: צדקתו] צִדְקֹתָיו֙ לֹ֣א תִזָּכַ֔רְנָה וּבְעַוְל֥וֹ אֲשֶׁר־עָשָׂ֖ה בּ֥וֹ יָמֽוּת ׃ Lematy: בְּאָמְרִ֤י (b/559; HR/Vqc/Sp1cs); לַצַּדִּיק֙ (l/6662; HRd/Aamsa); חָיֹ֣ה (2421; HVqa); יִֽחְיֶ֔ה (2421; HVqi3ms); וְהֽוּא (c/1931; HC/Pp3ms); בָטַ֥ח (982; HVqp3ms); עַל (5921 a; HR); צִדְקָת֖וֹ (6666; HNcfsc/Sp3ms); וְעָ֣שָׂה (c/6213 a; HC/Vqq3ms); עָ֑וֶל (5766 a; HNcbsa); כָּל (3605; HNcmsc); [ketiw: צדקתו] (6666; HNcfsc/Sp3ms); צִדְקֹתָיו֙ (6666; HNcfpc/Sp3ms); לֹ֣א (3808; HTn); תִזָּכַ֔רְנָה (2142; HVNi3fp); וּבְעַוְל֥וֹ (c/b/5766 a; HC/R/Ncbsc/Sp3ms); אֲשֶׁר (834 a; HTr); עָשָׂ֖ה (6213 a; HVqp3ms); בּ֥וֹ (b; HR/Sp3ms); יָמֽוּת (4191; HVqi3ms)."
+    },
+    {
+      "id": "orig.EZK.33.14",
+      "verseNumber": 14,
+      "text": "וּבְאָמְרִ֥י לָֽרָשָׁ֖ע מ֣וֹת תָּמ֑וּת וְשָׁב֙ מֵֽחַטָּאת֔וֹ וְעָשָׂ֥ה מִשְׁפָּ֖ט וּצְדָקָֽה ׃ Lematy: וּבְאָמְרִ֥י (c/b/559; HC/R/Vqc/Sp1cs); לָֽרָשָׁ֖ע (l/7563; HRd/Aamsa); מ֣וֹת (4191; HVqa); תָּמ֑וּת (4191; HVqi2ms); וְשָׁב֙ (c/7725; HC/Vqq3ms); מֵֽחַטָּאת֔וֹ (m/2403 b; HR/Ncfsc/Sp3ms); וְעָשָׂ֥ה (c/6213 a; HC/Vqq3ms); מִשְׁפָּ֖ט (4941; HNcmsa); וּצְדָקָֽה (c/6666; HC/Ncfsa)."
+    },
+    {
+      "id": "orig.EZK.33.15",
+      "verseNumber": 15,
+      "text": "חֲבֹ֨ל יָשִׁ֤יב רָשָׁע֙ גְּזֵלָ֣ה יְשַׁלֵּ֔ם בְּחֻקּ֤וֹת הַֽחַיִּים֙ הָלַ֔ךְ לְבִלְתִּ֖י עֲשׂ֣וֹת עָ֑וֶל חָי֥וֹ יִֽחְיֶ֖ה לֹ֥א יָמֽוּת ׃ Lematy: חֲבֹ֨ל (2258 a; HNcmsa); יָשִׁ֤יב (7725; HVhi3ms); רָשָׁע֙ (7563; HAamsa); גְּזֵלָ֣ה (1500; HNcfsa); יְשַׁלֵּ֔ם (7999 a; HVpi3ms); בְּחֻקּ֤וֹת (b/2708; HR/Ncbpc); הַֽחַיִּים֙ (d/2416 e; HTd/Ncmpa); הָלַ֔ךְ (1980; HVqp3ms); לְבִלְתִּ֖י (l/1115; HR/C); עֲשׂ֣וֹת (6213 a; HVqc); עָ֑וֶל (5766 a; HNcbsa); חָי֥וֹ (2421; HVqa); יִֽחְיֶ֖ה (2421; HVqi3ms); לֹ֥א (3808; HTn); יָמֽוּת (4191; HVqi3ms)."
+    },
+    {
+      "id": "orig.EZK.33.16",
+      "verseNumber": 16,
+      "text": "כָּל־[ketiw: חטאתו] חַטֹּאתָיו֙ אֲשֶׁ֣ר חָטָ֔א לֹ֥א תִזָּכַ֖רְנָה ל֑וֹ מִשְׁפָּ֧ט וּצְדָקָ֛ה עָשָׂ֖ה חָי֥וֹ יִֽחְיֶֽה ׃ Lematy: כָּל (3605; HNcmsc); [ketiw: חטאתו] (2403 b; HNcfsc/Sp3ms); חַטֹּאתָיו֙ (2403 b; HNcfpc/Sp3ms); אֲשֶׁ֣ר (834 a; HTr); חָטָ֔א (2398; HVqp3ms); לֹ֥א (3808; HTn); תִזָּכַ֖רְנָה (2142; HVNi3fp); ל֑וֹ (l; HR/Sp3ms); מִשְׁפָּ֧ט (4941; HNcmsa); וּצְדָקָ֛ה (c/6666; HC/Ncfsa); עָשָׂ֖ה (6213 a; HVqp3ms); חָי֥וֹ (2421; HVqa); יִֽחְיֶֽה (2421; HVqi3ms)."
+    },
+    {
+      "id": "orig.EZK.33.17",
+      "verseNumber": 17,
+      "text": "וְאָמְרוּ֙ בְּנֵ֣י עַמְּךָ֔ לֹ֥א יִתָּכֵ֖ן דֶּ֣רֶךְ אֲדֹנָ֑י וְהֵ֖מָּה דַּרְכָּ֥ם לֹֽא־יִתָּכֵֽן ׃ Lematy: וְאָמְרוּ֙ (c/559; HC/Vqq3cp); בְּנֵ֣י (1121 a; HNcmpc); עַמְּךָ֔ (5971 a; HNcmsc/Sp2ms); לֹ֥א (3808; HTn); יִתָּכֵ֖ן (8505; HVNi3ms); דֶּ֣רֶךְ (1870; HNcbsc); אֲדֹנָ֑י (136; HNcmpc/Sp1cs); וְהֵ֖מָּה (c/1992; HC/Pp3mp); דַּרְכָּ֥ם (1870; HNcbsc/Sp3mp); לֹֽא (3808; HTn); יִתָּכֵֽן (8505; HVNi3ms)."
+    },
+    {
+      "id": "orig.EZK.33.18",
+      "verseNumber": 18,
+      "text": "בְּשׁוּב־צַדִּ֥יק מִצִּדְקָת֖וֹ וְעָ֣שָׂה עָ֑וֶל וּמֵ֖ת בָּהֶֽם ׃ Lematy: בְּשׁוּב (b/7725; HR/Vqc); צַדִּ֥יק (6662; HAamsa); מִצִּדְקָת֖וֹ (m/6666; HR/Ncfsc/Sp3ms); וְעָ֣שָׂה (c/6213 a; HC/Vqq3ms); עָ֑וֶל (5766 a; HNcbsa); וּמֵ֖ת (c/4191; HC/Vqq3ms); בָּהֶֽם (b; HR/Sp3mp)."
+    },
+    {
+      "id": "orig.EZK.33.19",
+      "verseNumber": 19,
+      "text": "וּבְשׁ֤וּב רָשָׁע֙ מֵֽרִשְׁעָת֔וֹ וְעָשָׂ֥ה מִשְׁפָּ֖ט וּצְדָקָ֑ה עֲלֵיהֶ֖ם ה֥וּא יִֽחְיֶֽה ׃ Lematy: וּבְשׁ֤וּב (c/b/7725; HC/R/Vqc); רָשָׁע֙ (7563; HAamsa); מֵֽרִשְׁעָת֔וֹ (m/7564; HR/Ncfsc/Sp3ms); וְעָשָׂ֥ה (c/6213 a; HC/Vqq3ms); מִשְׁפָּ֖ט (4941; HNcmsa); וּצְדָקָ֑ה (c/6666; HC/Ncfsa); עֲלֵיהֶ֖ם (5921 a; HR/Sp3mp); ה֥וּא (1931; HPp3ms); יִֽחְיֶֽה (2421; HVqi3ms)."
+    },
+    {
+      "id": "orig.EZK.33.20",
+      "verseNumber": 20,
+      "text": "וַאֲמַרְתֶּ֕ם לֹ֥א יִתָּכֵ֖ן דֶּ֣רֶךְ אֲדֹנָ֑י אִ֧ישׁ כִּדְרָכָ֛יו אֶשְׁפּ֥וֹט אֶתְכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל פ Lematy: וַאֲמַרְתֶּ֕ם (c/559; HC/Vqq2mp); לֹ֥א (3808; HTn); יִתָּכֵ֖ן (8505; HVNi3ms); דֶּ֣רֶךְ (1870; HNcbsc); אֲדֹנָ֑י (136; HNcmpc/Sp1cs); אִ֧ישׁ (376; HNcmsa); כִּדְרָכָ֛יו (k/1870; HR/Ncbpc/Sp3ms); אֶשְׁפּ֥וֹט (8199; HVqi1cs); אֶתְכֶ֖ם (853; HTo/Sp2mp); בֵּ֥ית (1004 b; HNcmsc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.EZK.33.21",
+      "verseNumber": 21,
+      "text": "וַיְהִ֞י בִּשְׁתֵּ֧י עֶשְׂרֵ֣ה שָׁנָ֗ה בָּעֲשִׂרִ֛י בַּחֲמִשָּׁ֥ה לַחֹ֖דֶשׁ לְגָלוּתֵ֑נוּ בָּא־אֵלַ֨י הַפָּלִ֧יט מִירוּשָׁלִַ֛ם לֵאמֹ֖ר הֻכְּתָ֥ה הָעִֽיר ׃ Lematy: וַיְהִ֞י (c/1961; HC/Vqw3ms); בִּשְׁתֵּ֧י (b/8147; HR/Acfdc); עֶשְׂרֵ֣ה (6240; HAcfsa); שָׁנָ֗ה (8141; HNcfsa); בָּעֲשִׂרִ֛י (b/6224; HRd/Aomsa); בַּחֲמִשָּׁ֥ה (b/2568; HR/Acmsa); לַחֹ֖דֶשׁ (l/2320; HRd/Ncmsa); לְגָלוּתֵ֑נוּ (l/1546; HR/Ncfsc/Sp1cp); בָּא (935; HVqp3ms); אֵלַ֨י (413; HR/Sp1cs); הַפָּלִ֧יט (d/6412 a; HTd/Ncmsa); מִירוּשָׁלִַ֛ם (m/3389; HR/Np); לֵאמֹ֖ר (l/559; HR/Vqc); הֻכְּתָ֥ה (5221; HVHp3fs); הָעִֽיר (d/5892 b; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.EZK.33.22",
+      "verseNumber": 22,
+      "text": "וְיַד־יְהוָה֩ הָיְתָ֨ה אֵלַ֜י בָּעֶ֗רֶב לִפְנֵי֙ בּ֣וֹא הַפָּלִ֔יט וַיִּפְתַּ֣ח אֶת־פִּ֔י עַד־בּ֥וֹא אֵלַ֖י בַּבֹּ֑קֶר וַיִּפָּ֣תַח פִּ֔י וְלֹ֥א נֶאֱלַ֖מְתִּי עֽוֹד ׃ פ Lematy: וְיַד (c/3027; HC/Ncbsc); יְהוָה֩ (3068; HNp); הָיְתָ֨ה (1961; HVqp3fs); אֵלַ֜י (413; HR/Sp1cs); בָּעֶ֗רֶב (b/6153; HRd/Ncmsa); לִפְנֵי֙ (l/6440; HR/Ncbpc); בּ֣וֹא (935; HVqc); הַפָּלִ֔יט (d/6412 a; HTd/Ncmsa); וַיִּפְתַּ֣ח (c/6605 a; HC/Vqw3ms); אֶת (853; HTo); פִּ֔י (6310; HNcmsc/Sp1cs); עַד (5704; HR); בּ֥וֹא (935; HVqc); אֵלַ֖י (413; HR/Sp1cs); בַּבֹּ֑קֶר (b/1242; HRd/Ncmsa); וַיִּפָּ֣תַח (c/6605 a; HC/VNw3ms); פִּ֔י (6310; HNcmsc/Sp1cs); וְלֹ֥א (c/3808; HC/Tn); נֶאֱלַ֖מְתִּי (481; HVNp1cs); עֽוֹד (5750; HD)."
+    },
+    {
+      "id": "orig.EZK.33.23",
+      "verseNumber": 23,
+      "text": "וַיְהִ֥י דְבַר־יְהֹוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהֹוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.33.24",
+      "verseNumber": 24,
+      "text": "בֶּן־אָדָ֗ם יֹ֠שְׁבֵי הֶחֳרָב֨וֹת הָאֵ֜לֶּה עַל־אַדְמַ֤ת יִשְׂרָאֵל֙ אֹמְרִ֣ים לֵאמֹ֔ר אֶחָד֙ הָיָ֣ה אַבְרָהָ֔ם וַיִּירַ֖שׁ אֶת־הָאָ֑רֶץ וַאֲנַ֣חְנוּ רַבִּ֔ים לָ֛נוּ נִתְּנָ֥ה הָאָ֖רֶץ לְמוֹרָשָֽׁה ׃ ס Lematy: בֶּן (1121 a; HNcmsc); אָדָ֗ם (120; HNcmsa); יֹ֠שְׁבֵי (3427; HVqrmpc); הֶחֳרָב֨וֹת (d/2723; HTd/Ncfpa); הָאֵ֜לֶּה (d/428; HTd/Pdxcp); עַל (5921 a; HR); אַדְמַ֤ת (127; HNcfsc); יִשְׂרָאֵל֙ (3478; HNp); אֹמְרִ֣ים (559; HVqrmpa); לֵאמֹ֔ר (l/559; HR/Vqc); אֶחָד֙ (259; HAcmsa); הָיָ֣ה (1961; HVqp3ms); אַבְרָהָ֔ם (85; HNp); וַיִּירַ֖שׁ (c/3423; HC/Vqw3ms); אֶת (853; HTo); הָאָ֑רֶץ (d/776; HTd/Ncbsa); וַאֲנַ֣חְנוּ (c/587; HC/Pp1cp); רַבִּ֔ים (7227 a; HAampa); לָ֛נוּ (l; HR/Sp1cp); נִתְּנָ֥ה (5414; HVNp3fs); הָאָ֖רֶץ (d/776; HTd/Ncbsa); לְמוֹרָשָֽׁה (l/4181; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.EZK.33.25",
+      "verseNumber": 25,
+      "text": "לָכֵן֩ אֱמֹ֨ר אֲלֵיהֶ֜ם כֹּֽה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהֹוִ֗ה עַל־הַדָּ֧ם ׀ תֹּאכֵ֛לוּ וְעֵינֵכֶ֛ם תִּשְׂא֥וּ אֶל־גִּלּוּלֵיכֶ֖ם וְדָ֣ם תִּשְׁפֹּ֑כוּ וְהָאָ֖רֶץ תִּירָֽשׁוּ ׃ Lematy: לָכֵן֩ (l/3651 c; HR/D); אֱמֹ֨ר (559; HVqv2ms); אֲלֵיהֶ֜ם (413; HR/Sp3mp); כֹּֽה (3541; HD); אָמַ֣ר (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהֹוִ֗ה (3069; HNp); עַל (5921 a; HR); הַדָּ֧ם (d/1818; HTd/Ncmsa); תֹּאכֵ֛לוּ (398; HVqi2mp); וְעֵינֵכֶ֛ם (c/5869 a; HC/Ncbdc/Sp2mp); תִּשְׂא֥וּ (5375; HVqi2mp); אֶל (413; HR); גִּלּוּלֵיכֶ֖ם (1544; HNcmpc/Sp2mp); וְדָ֣ם (c/1818; HC/Ncmsa); תִּשְׁפֹּ֑כוּ (8210; HVqi2mp); וְהָאָ֖רֶץ (c/d/776; HC/Td/Ncbsa); תִּירָֽשׁוּ (3423; HVqi2mp)."
+    },
+    {
+      "id": "orig.EZK.33.26",
+      "verseNumber": 26,
+      "text": "עֲמַדְתֶּ֤ם עַֽל־חַרְבְּכֶם֙ עֲשִׂיתֶ֣ן תּוֹעֵבָ֔ה וְאִ֛ישׁ אֶת־אֵ֥שֶׁת רֵעֵ֖הוּ טִמֵּאתֶ֑ם וְהָאָ֖רֶץ תִּירָֽשׁוּ ׃ ס Lematy: עֲמַדְתֶּ֤ם (5975; HVqp2mp); עַֽל (5921 a; HR); חַרְבְּכֶם֙ (2719; HNcfsc/Sp2mp); עֲשִׂיתֶ֣ן (6213 a; HVqp2fp); תּוֹעֵבָ֔ה (8441; HNcfsa); וְאִ֛ישׁ (c/376; HC/Ncmsa); אֶת (853; HTo); אֵ֥שֶׁת (802; HNcfsc); רֵעֵ֖הוּ (7453; HNcmsc/Sp3ms); טִמֵּאתֶ֑ם (2930 a; HVpp2mp); וְהָאָ֖רֶץ (c/d/776; HC/Td/Ncbsa); תִּירָֽשׁוּ (3423; HVqi2mp)."
+    },
+    {
+      "id": "orig.EZK.33.27",
+      "verseNumber": 27,
+      "text": "כֹּֽה־תֹאמַ֨ר אֲלֵהֶ֜ם כֹּה־אָמַ֨ר אֲדֹנָ֣י יְהוִה֮ חַי־אָנִי֒ אִם־לֹ֞א אֲשֶׁ֤ר בֶּֽחֳרָבוֹת֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וַֽאֲשֶׁר֙ עַל־פְּנֵ֣י הַשָּׂדֶ֔ה לַחַיָּ֥ה נְתַתִּ֖יו לְאָכְל֑וֹ וַאֲשֶׁ֛ר בַּמְּצָד֥וֹת וּבַמְּעָר֖וֹת בַּדֶּ֥בֶר יָמֽוּתוּ ׃ Lematy: כֹּֽה (3541; HD); תֹאמַ֨ר (559; HVqi2ms); אֲלֵהֶ֜ם (413; HR/Sp3mp); כֹּה (3541; HD); אָמַ֨ר (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִה֮ (3069; HNp); חַי (2416 a; HAamsa); אָנִי֒ (589; HPp1cs); אִם (518 a; HC); לֹ֞א (3808; HTn); אֲשֶׁ֤ר (834 a; HTr); בֶּֽחֳרָבוֹת֙ (b/2723; HRd/Ncfpa); בַּחֶ֣רֶב (b/2719; HRd/Ncfsa); יִפֹּ֔לוּ (5307; HVqi3mp); וַֽאֲשֶׁר֙ (c/834 a; HC/Tr); עַל (5921 a; HR); פְּנֵ֣י (6440; HNcbpc); הַשָּׂדֶ֔ה (d/7704 b; HTd/Ncmsa); לַחַיָּ֥ה (l/2416 c; HRd/Ncfsa); נְתַתִּ֖יו (5414; HVqp1cs/Sp3ms); לְאָכְל֑וֹ (l/398; HR/Vqc/Sp3ms); וַאֲשֶׁ֛ר (c/834 a; HC/Tr); בַּמְּצָד֥וֹת (b/4686 b; HRd/Ncbpa); וּבַמְּעָר֖וֹת (c/b/4631; HC/Rd/Ncfpa); בַּדֶּ֥בֶר (b/1698; HRd/Ncmsa); יָמֽוּתוּ (4191; HVqi3mp)."
+    },
+    {
+      "id": "orig.EZK.33.28",
+      "verseNumber": 28,
+      "text": "וְנָתַתִּ֤י אֶת־הָאָ֨רֶץ֙ שְׁמָמָ֣ה וּמְשַׁמָּ֔ה וְנִשְׁבַּ֖ת גְּא֣וֹן עֻזָּ֑הּ וְשָֽׁמְמ֛וּ הָרֵ֥י יִשְׂרָאֵ֖ל מֵאֵ֥ין עוֹבֵֽר ׃ Lematy: וְנָתַתִּ֤י (c/5414; HC/Vqq1cs); אֶת (853; HTo); הָאָ֨רֶץ֙ (d/776; HTd/Ncbsa); שְׁמָמָ֣ה (8077 a; HNcfsa); וּמְשַׁמָּ֔ה (c/4923; HC/Ncfsa); וְנִשְׁבַּ֖ת (c/7673 a; HC/VNq3ms); גְּא֣וֹן (1347; HNcmsc); עֻזָּ֑הּ (5797; HNcmsc/Sp3fs); וְשָֽׁמְמ֛וּ (c/8074; HC/Vqq3cp); הָרֵ֥י (2022; HNcmpc); יִשְׂרָאֵ֖ל (3478; HNp); מֵאֵ֥ין (m/369; HR/Tn); עוֹבֵֽר (5674 a; HVqrmsa)."
+    },
+    {
+      "id": "orig.EZK.33.29",
+      "verseNumber": 29,
+      "text": "וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה בְּתִתִּ֤י אֶת־הָאָ֨רֶץ֙ שְׁמָמָ֣ה וּמְשַׁמָּ֔ה עַ֥ל כָּל־תּוֹעֲבֹתָ֖ם אֲשֶׁ֥ר עָשֽׂוּ ׃ ס Lematy: וְיָדְע֖וּ (c/3045; HC/Vqq3cp); כִּֽי (3588 a; HC); אֲנִ֣י (589; HPp1cs); יְהוָ֑ה (3068; HNp); בְּתִתִּ֤י (b/5414; HR/Vqc/Sp1cs); אֶת (853; HTo); הָאָ֨רֶץ֙ (d/776; HTd/Ncbsa); שְׁמָמָ֣ה (8077 a; HNcfsa); וּמְשַׁמָּ֔ה (c/4923; HC/Ncfsa); עַ֥ל (5921 a; HR); כָּל (3605; HNcmsc); תּוֹעֲבֹתָ֖ם (8441; HNcfpc/Sp3mp); אֲשֶׁ֥ר (834 a; HTr); עָשֽׂוּ (6213 a; HVqp3cp)."
+    },
+    {
+      "id": "orig.EZK.33.30",
+      "verseNumber": 30,
+      "text": "וְאַתָּ֣ה בֶן־אָדָ֔ם בְּנֵ֣י עַמְּךָ֗ הַנִּדְבָּרִ֤ים בְּךָ֙ אֵ֣צֶל הַקִּיר֔וֹת וּבְפִתְחֵ֖י הַבָּתִּ֑ים וְדִבֶּר־חַ֣ד אֶת־אַחַ֗ד אִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר בֹּֽאוּ־נָ֣א וְשִׁמְע֔וּ מָ֣ה הַדָּבָ֔ר הַיּוֹצֵ֖א מֵאֵ֥ת יְהוָֽה ׃ Lematy: וְאַתָּ֣ה (c/859 a; HC/Pp2ms); בֶן (1121 a; HNcmsc); אָדָ֔ם (120; HNcmsa); בְּנֵ֣י (1121 a; HNcmpc); עַמְּךָ֗ (5971 a; HNcmsc/Sp2ms); הַנִּדְבָּרִ֤ים (d/1696; HTd/VNrmpa); בְּךָ֙ (b; HR/Sp2ms); אֵ֣צֶל (681; HR); הַקִּיר֔וֹת (d/7023; HTd/Ncmpa); וּבְפִתְחֵ֖י (c/b/6607; HC/R/Ncmpc); הַבָּתִּ֑ים (d/1004 b; HTd/Ncmpa); וְדִבֶּר (c/1696; HC/Vpq3ms); חַ֣ד (2297; HAcmsa); אֶת (854; HR); אַחַ֗ד (259; HAcmsa); אִ֤ישׁ (376; HNcmsa); אֶת (854; HR); אָחִיו֙ (251; HNcmsc/Sp3ms); לֵאמֹ֔ר (l/559; HR/Vqc); בֹּֽאוּ (935; HVqv2mp); נָ֣א (4994; HTe); וְשִׁמְע֔וּ (c/8085; HC/Vqv2mp); מָ֣ה (4100; HTi); הַדָּבָ֔ר (d/1697; HTd/Ncmsa); הַיּוֹצֵ֖א (d/3318; HTd/Vqrmsa); מֵאֵ֥ת (m/854; HR/R); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.EZK.33.31",
+      "verseNumber": 31,
+      "text": "וְיָב֣וֹאוּ אֵ֠לֶיךָ כִּמְבוֹא־עָ֞ם וְיֵשְׁב֤וּ לְפָנֶ֨יךָ֙ עַמִּ֔י וְשָֽׁמְעוּ֙ אֶת־דְּבָרֶ֔יךָ וְאוֹתָ֖ם לֹ֣א יַֽעֲשׂ֑וּ כִּֽי־עֲגָבִ֤ים בְּפִיהֶם֙ הֵ֣מָּה עֹשִׂ֔ים אַחֲרֵ֥י בִצְעָ֖ם לִבָּ֥ם הֹלֵֽךְ ׃ Lematy: וְיָב֣וֹאוּ (c/935; HC/Vqi3mp); אֵ֠לֶיךָ (413; HR/Sp2ms); כִּמְבוֹא (k/3996; HR/Ncmsc); עָ֞ם (5971 a; HNcmsa); וְיֵשְׁב֤וּ (c/3427; HC/Vqi3mp); לְפָנֶ֨יךָ֙ (l/6440; HR/Ncbpc/Sp2ms); עַמִּ֔י (5971 a; HNcmsc/Sp1cs); וְשָֽׁמְעוּ֙ (c/8085; HC/Vqq3cp); אֶת (853; HTo); דְּבָרֶ֔יךָ (1697; HNcmpc/Sp2ms); וְאוֹתָ֖ם (c/853; HC/To/Sp3mp); לֹ֣א (3808; HTn); יַֽעֲשׂ֑וּ (6213 a; HVqi3mp); כִּֽי (3588 a; HC); עֲגָבִ֤ים (5690; HNcmpa); בְּפִיהֶם֙ (b/6310; HR/Ncmsc/Sp3mp); הֵ֣מָּה (1992; HPp3mp); עֹשִׂ֔ים (6213 a; HVqrmpa); אַחֲרֵ֥י (310 a; HR); בִצְעָ֖ם (1215; HNcmsc/Sp3mp); לִבָּ֥ם (3820 a; HNcmsc/Sp3mp); הֹלֵֽךְ (1980; HVqrmsa)."
+    },
+    {
+      "id": "orig.EZK.33.32",
+      "verseNumber": 32,
+      "text": "וְהִנְּךָ֤ לָהֶם֙ כְּשִׁ֣יר עֲגָבִ֔ים יְפֵ֥ה ק֖וֹל וּמֵטִ֣ב נַגֵּ֑ן וְשָֽׁמְעוּ֙ אֶת־דְּבָרֶ֔יךָ וְעֹשִׂ֥ים אֵינָ֖ם אוֹתָֽם ׃ Lematy: וְהִנְּךָ֤ (c/2005; HC/Tj/Sp2ms); לָהֶם֙ (l; HR/Sp3mp); כְּשִׁ֣יר (k/7892 a; HR/Ncbsc); עֲגָבִ֔ים (5690; HNcmpa); יְפֵ֥ה (3303; HAamsc); ק֖וֹל (6963 a; HNcmsa); וּמֵטִ֣ב (c/2895; HC/Vhrmsa); נַגֵּ֑ן (5059; HVpc); וְשָֽׁמְעוּ֙ (c/8085; HC/Vqq3cp); אֶת (853; HTo); דְּבָרֶ֔יךָ (1697; HNcmpc/Sp2ms); וְעֹשִׂ֥ים (c/6213 a; HC/Vqrmpa); אֵינָ֖ם (369; HTn/Sp3mp); אוֹתָֽם (853; HTo/Sp3mp)."
+    },
+    {
+      "id": "orig.EZK.33.33",
+      "verseNumber": 33,
+      "text": "וּבְבֹאָ֑הּ הִנֵּ֣ה בָאָ֔ה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם ׃ ס Lematy: וּבְבֹאָ֑הּ (c/b/935; HC/R/Vqc/Sp3fs); הִנֵּ֣ה (2009; HTm); בָאָ֔ה (935; HVqrfsa); וְיָ֣דְע֔וּ (c/3045; HC/Vqq3cp); כִּ֥י (3588 a; HC); נָבִ֖יא (5030; HNcmsa); הָיָ֥ה (1961; HVqp3ms); בְתוֹכָֽם (b/8432; HR/Ncmsc/Sp3mp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZK.33",
+      "title": "Warstwa Głębia",
+      "text": "- וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset pierwszy) oddano „I doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- בֶּן־אָדָ֗ם דַּבֵּ֤ר אֶל־בְּנֵֽי־עַמְּךָ֙ וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם אֶ֕רֶץ כִּֽי־אָבִ֥יא עָלֶ֖יהָ חָ֑רֶב וְלָקְח֨וּ עַם־הָאָ֜רֶץ אִ֤ישׁ אֶחָד֙ מִקְצֵיהֶ֔ם וְנָתְנ֥וּ אֹת֛וֹ לָהֶ֖ם לְצֹפֶֽה ׃ (werset drugi) oddano „Synu człowieczy, mów do synów twojego ludu i powiedz im: Ziemia — gdy sprowadzę na nią miecz, a lud ziemi weźmie jednego człowieka z ich krańców i ustanowi go dla siebie stróżem,” — karta decyzji YELLOW poniżej.\n- וְרָאָ֥ה אֶת־הַחֶ֖רֶב בָּאָ֣ה עַל־הָאָ֑רֶץ וְתָקַ֥ע בַּשּׁוֹפָ֖ר וְהִזְהִ֥יר אֶת־הָעָֽם ׃ (werset trzeci) oddano „a on zobaczy miecz nadchodzący na ziemię i zadmie w róg, i ostrzeże lud,” — karta decyzji YELLOW poniżej.\n- וְשָׁמַ֨ע הַשֹּׁמֵ֜עַ אֶת־ק֤וֹל הַשּׁוֹפָר֙ וְלֹ֣א נִזְהָ֔ר וַתָּ֥בוֹא חֶ֖רֶב וַתִּקָּחֵ֑הוּ דָּמ֥וֹ בְרֹאשׁ֖וֹ יִֽהְיֶֽה ׃ (werset czwarty) oddano „i ten, kto słucha, usłyszy głos rogu, a nie da się ostrzec, i przyjdzie miecz, i zabierze go — jego krew będzie na jego głowie.” — karta decyzji YELLOW poniżej.\n- אֵת֩ ק֨וֹל הַשּׁוֹפָ֤ר שָׁמַע֙ וְלֹ֣א נִזְהָ֔ר דָּמ֖וֹ בּ֣וֹ יִֽהְיֶ֑ה וְה֥וּא נִזְהָ֖ר נַפְשׁ֥וֹ מִלֵּֽט ׃ (werset piąty) oddano „Głos rogu usłyszał, a nie dał się ostrzec — jego krew będzie na nim; a on — dał się ostrzec — ocalił swoją duszę.” — karta decyzji YELLOW poniżej.\n- וְ֠הַצֹּפֶה כִּֽי־יִרְאֶ֨ה אֶת־הַחֶ֜רֶב בָּאָ֗ה וְלֹֽא־תָקַ֤ע בַּשּׁוֹפָר֙ וְהָעָ֣ם לֹֽא־נִזְהָ֔ר וַתָּב֣וֹא חֶ֔רֶב וַתִּקַּ֥ח מֵהֶ֖ם נָ֑פֶשׁ ה֚וּא בַּעֲוֺנ֣וֹ נִלְקָ֔ח וְדָמ֖וֹ מִיַּֽד־הַצֹּפֶ֥ה אֶדְרֹֽשׁ ׃ ס (werset szósty) oddano „A stróż, gdy zobaczy miecz nadchodzący, a nie zadmie w róg i lud nie da się ostrzec, i przyjdzie miecz, i zabierze spośród nich duszę — on w swojej winie został zabrany, a jego krwi będę żądał z ręki stróża.” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֣ה בֶן־אָדָ֔ם צֹפֶ֥ה נְתַתִּ֖יךָ לְבֵ֣ית יִשְׂרָאֵ֑ל וְשָׁמַעְתָּ֤ מִפִּי֙ דָּבָ֔ר וְהִזְהַרְתָּ֥ אֹתָ֖ם מִמֶּֽנִּי ׃ (werset siódmy) oddano „A ty, synu człowieczy, stróżem ustanowiłem cię dla domu Izraela; i usłyszysz z moich ust słowo, i ostrzeżesz ich ode Mnie.” — karta decyzji YELLOW poniżej.\n- בְּאָמְרִ֣י לָרָשָׁ֗ע רָשָׁע֙ מ֣וֹת תָּמ֔וּת וְלֹ֣א דִבַּ֔רְתָּ לְהַזְהִ֥יר רָשָׁ֖ע מִדַּרְכּ֑וֹ ה֤וּא רָשָׁע֙ בַּעֲוֺנ֣וֹ יָמ֔וּת וְדָמ֖וֹ מִיָּדְךָ֥ אֲבַקֵּֽשׁ ׃ (werset ósmy) oddano „Gdy powiem niegodziwemu: Niegodziwcze, na pewno umrzesz, a ty nie przemówisz, aby ostrzec niegodziwego przed jego drogą — on, niegodziwy, w swojej winie umrze, a jego krwi będę żądał z twojej ręki.” — karta decyzji YELLOW poniżej.\n- וְ֠אַתָּה כִּֽי־הִזְהַ֨רְתָּ רָשָׁ֤ע מִדַּרְכּוֹ֙ לָשׁ֣וּב מִמֶּ֔נָּה וְלֹא־שָׁ֖ב מִדַּרְכּ֑וֹ ה֚וּא בַּעֲוֺנ֣וֹ יָמ֔וּת וְאַתָּ֖ה נַפְשְׁךָ֥ הִצַּֽלְתָּ ׃ ס (werset dziewiąty) oddano „A ty, gdy ostrzeżesz niegodziwego przed jego drogą, aby odwrócił się od niej, a on nie odwróci się od swojej drogi — on w swojej winie umrze, a ty ocaliłeś swoją duszę.” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֣ה בֶן־אָדָ֗ם אֱמֹר֙ אֶל־בֵּ֣ית יִשְׂרָאֵ֔ל כֵּ֤ן אֲמַרְתֶּם֙ לֵאמֹ֔ר כִּֽי־פְשָׁעֵ֥ינוּ וְחַטֹּאתֵ֖ינוּ עָלֵ֑ינוּ וּבָ֛ם אֲנַ֥חְנוּ נְמַקִּ֖ים וְאֵ֥יךְ נִֽחְיֶֽה ׃ (werset dziesiąty) oddano „A ty, synu człowieczy, powiedz do domu Izraela: Tak powiedzieliście, mówiąc: Bo nasze występki i nasze grzechy są na nas i w nich marniejemy — i jak mamy żyć?” — karta decyzji YELLOW poniżej.\n- אֱמֹ֨ר אֲלֵיהֶ֜ם חַי־אָ֣נִי ׀ נְאֻ֣ם ׀ אֲדֹנָ֣י יְהוִ֗ה אִם־אֶחְפֹּץ֙ בְּמ֣וֹת הָרָשָׁ֔ע כִּ֣י אִם־בְּשׁ֥וּב רָשָׁ֛ע מִדַּרְכּ֖וֹ וְחָיָ֑ה שׁ֣וּבוּ שׁ֜וּבוּ מִדַּרְכֵיכֶ֧ם הָרָעִ֛ים וְלָ֥מָּה תָמ֖וּתוּ בֵּ֥ית יִשְׂרָאֵֽל ׃ פ (werset jedenasty) oddano „Powiedz im: Jak żyję — wyrocznia Pana PANA — nie pragnę śmierci niegodziwego, lecz aby niegodziwy odwrócił się od swojej drogi i żył. Odwróćcie się, odwróćcie się od waszych złych dróg! I dlaczego mielibyście umrzeć, domu Izraela?” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֣ה בֶן־אָדָ֗ם אֱמֹ֤ר אֶל־בְּנֵֽי־עַמְּךָ֙ צִדְקַ֣ת הַצַּדִּ֗יק לֹ֤א תַצִּילֶ֨נּוּ֙ בְּי֣וֹם פִּשְׁע֔וֹ וְרִשְׁעַ֤ת הָֽרָשָׁע֙ לֹֽא־יִכָּ֣שֶׁל בָּ֔הּ בְּי֖וֹם שׁוּב֣וֹ מֵֽרִשְׁע֑וֹ וְצַדִּ֗יק לֹ֥א יוּכַ֛ל לִֽחְי֥וֹת בָּ֖הּ בְּי֥וֹם חֲטֹאתֽוֹ ׃ (werset dwunasty) oddano „A ty, synu człowieczy, powiedz do synów twojego ludu: Sprawiedliwość sprawiedliwego nie ocali go w dniu jego występku, a niegodziwość niegodziwego — nie potknie się przez nią w dniu, gdy odwróci się od swojej niegodziwości; a sprawiedliwy nie będzie mógł żyć przez nią w dniu, gdy zgrzeszy.” — karta decyzji YELLOW poniżej.\n- בְּאָמְרִ֤י לַצַּדִּיק֙ חָיֹ֣ה יִֽחְיֶ֔ה וְהֽוּא־בָטַ֥ח עַל־צִדְקָת֖וֹ וְעָ֣שָׂה עָ֑וֶל כָּל־[ketiw: צדקתו] צִדְקֹתָיו֙ לֹ֣א תִזָּכַ֔רְנָה וּבְעַוְל֥וֹ אֲשֶׁר־עָשָׂ֖ה בּ֥וֹ יָמֽוּת ׃ (werset trzynasty) oddano „Gdy powiem sprawiedliwemu: Na pewno będziesz żył, a on zaufa swojej sprawiedliwości i uczyni nieprawość — wszystkie jego sprawiedliwe czyny nie będą wspomniane, a w swojej nieprawości, którą uczynił, w niej umrze.” — karta decyzji YELLOW poniżej.\n- וּבְאָמְרִ֥י לָֽרָשָׁ֖ע מ֣וֹת תָּמ֑וּת וְשָׁב֙ מֵֽחַטָּאת֔וֹ וְעָשָׂ֥ה מִשְׁפָּ֖ט וּצְדָקָֽה ׃ (werset czternasty) oddano „A gdy powiem niegodziwemu: Na pewno umrzesz, a on odwróci się od swojego grzechu i uczyni prawo i sprawiedliwość,” — karta decyzji YELLOW poniżej.\n- חֲבֹ֨ל יָשִׁ֤יב רָשָׁע֙ גְּזֵלָ֣ה יְשַׁלֵּ֔ם בְּחֻקּ֤וֹת הַֽחַיִּים֙ הָלַ֔ךְ לְבִלְתִּ֖י עֲשׂ֣וֹת עָ֑וֶל חָי֥וֹ יִֽחְיֶ֖ה לֹ֥א יָמֽוּת ׃ (werset piętnasty) oddano „zastaw zwróci, grabież odda, w ustawach życia będzie chodził, aby nie czynić nieprawości — na pewno będzie żył, nie umrze.” — karta decyzji YELLOW poniżej.\n- כָּל־[ketiw: חטאתו] חַטֹּאתָיו֙ אֲשֶׁ֣ר חָטָ֔א לֹ֥א תִזָּכַ֖רְנָה ל֑וֹ מִשְׁפָּ֧ט וּצְדָקָ֛ה עָשָׂ֖ה חָי֥וֹ יִֽחְיֶֽה ׃ (werset szesnasty) oddano „Wszystkie jego grzechy, którymi zgrzeszył, nie będą mu wspomniane; prawo i sprawiedliwość uczynił — na pewno będzie żył.” — karta decyzji YELLOW poniżej.\n- וְאָמְרוּ֙ בְּנֵ֣י עַמְּךָ֔ לֹ֥א יִתָּכֵ֖ן דֶּ֣רֶךְ אֲדֹנָ֑י וְהֵ֖מָּה דַּרְכָּ֥ם לֹֽא־יִתָּכֵֽן ׃ (werset siedemnasty) oddano „A synowie twojego ludu powiedzieli: Droga Pana nie jest słuszna. A oni — ich droga nie jest słuszna.” — karta decyzji YELLOW poniżej.\n- בְּשׁוּב־צַדִּ֥יק מִצִּדְקָת֖וֹ וְעָ֣שָׂה עָ֑וֶל וּמֵ֖ת בָּהֶֽם ׃ (werset osiemnasty) oddano „Gdy sprawiedliwy odwróci się od swojej sprawiedliwości i uczyni nieprawość, i umrze przez nie,” — karta decyzji YELLOW poniżej.\n- וּבְשׁ֤וּב רָשָׁע֙ מֵֽרִשְׁעָת֔וֹ וְעָשָׂ֥ה מִשְׁפָּ֖ט וּצְדָקָ֑ה עֲלֵיהֶ֖ם ה֥וּא יִֽחְיֶֽה ׃ (werset dziewiętnasty) oddano „a gdy niegodziwy odwróci się od swojej niegodziwości i uczyni prawo i sprawiedliwość, przez nie on będzie żył.” — karta decyzji YELLOW poniżej.\n- וַאֲמַרְתֶּ֕ם לֹ֥א יִתָּכֵ֖ן דֶּ֣רֶךְ אֲדֹנָ֑י אִ֧ישׁ כִּדְרָכָ֛יו אֶשְׁפּ֥וֹט אֶתְכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל פ (werset dwudziesty) oddano „A wy powiedzieliście: Droga Pana nie jest słuszna. Każdego według jego dróg będę sądził was, domu Izraela!” — karta decyzji YELLOW poniżej.\n- וַיְהִ֞י בִּשְׁתֵּ֧י עֶשְׂרֵ֣ה שָׁנָ֗ה בָּעֲשִׂרִ֛י בַּחֲמִשָּׁ֥ה לַחֹ֖דֶשׁ לְגָלוּתֵ֑נוּ בָּא־אֵלַ֨י הַפָּלִ֧יט מִירוּשָׁלִַ֛ם לֵאמֹ֖ר הֻכְּתָ֥ה הָעִֽיר ׃ (werset dwudziesty pierwszy) oddano „I stało się w dwunastym roku, w dziesiątym miesiącu, piątego dnia miesiąca naszego wygnania: przyszedł do mnie zbieg z Jerozolimy, mówiąc: Miasto zostało zdobyte!” — karta decyzji YELLOW poniżej.\n- וְיַד־יְהוָה֩ הָיְתָ֨ה אֵלַ֜י בָּעֶ֗רֶב לִפְנֵי֙ בּ֣וֹא הַפָּלִ֔יט וַיִּפְתַּ֣ח אֶת־פִּ֔י עַד־בּ֥וֹא אֵלַ֖י בַּבֹּ֑קֶר וַיִּפָּ֣תַח פִּ֔י וְלֹ֥א נֶאֱלַ֖מְתִּי עֽוֹד ׃ פ (werset dwudziesty drugi) oddano „A ręka PANA była nade mną wieczorem, przed przyjściem zbiega, i otworzył moje usta, aż przyszedł do mnie rano; i otworzyły się moje usta, i już nie byłem niemy.” — karta decyzji YELLOW poniżej.\n- וַיְהִ֥י דְבַר־יְהֹוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset dwudziesty trzeci) oddano „I doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- בֶּן־אָדָ֗ם יֹ֠שְׁבֵי הֶחֳרָב֨וֹת הָאֵ֜לֶּה עַל־אַדְמַ֤ת יִשְׂרָאֵל֙ אֹמְרִ֣ים לֵאמֹ֔ר אֶחָד֙ הָיָ֣ה אַבְרָהָ֔ם וַיִּירַ֖שׁ אֶת־הָאָ֑רֶץ וַאֲנַ֣חְנוּ רַבִּ֔ים לָ֛נוּ נִתְּנָ֥ה הָאָ֖רֶץ לְמוֹרָשָֽׁה ׃ ס (werset dwudziesty czwarty) oddano „Synu człowieczy, mieszkańcy tych ruin na ziemi Izraela mówią, mówiąc: Abraham był jeden i odziedziczył ziemię, a nas jest wielu; nam dana została ziemia w posiadanie.” — karta decyzji YELLOW poniżej.\n- לָכֵן֩ אֱמֹ֨ר אֲלֵיהֶ֜ם כֹּֽה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהֹוִ֗ה עַל־הַדָּ֧ם ׀ תֹּאכֵ֛לוּ וְעֵינֵכֶ֛ם תִּשְׂא֥וּ אֶל־גִּלּוּלֵיכֶ֖ם וְדָ֣ם תִּשְׁפֹּ֑כוּ וְהָאָ֖רֶץ תִּירָֽשׁוּ ׃ (werset dwudziesty piąty) oddano „Dlatego powiedz im: Tak mówi Pan PAN: Na krwi jadacie i oczy podnosicie ku waszym bożkom, i krew przelewacie — i ziemię mielibyście odziedziczyć?” — karta decyzji YELLOW poniżej.\n- עֲמַדְתֶּ֤ם עַֽל־חַרְבְּכֶם֙ עֲשִׂיתֶ֣ן תּוֹעֵבָ֔ה וְאִ֛ישׁ אֶת־אֵ֥שֶׁת רֵעֵ֖הוּ טִמֵּאתֶ֑ם וְהָאָ֖רֶץ תִּירָֽשׁוּ ׃ ס (werset dwudziesty szósty) oddano „Stanęliście na swoim mieczu, czyniliście obrzydliwość i każdy żonę bliźniego skalał — i ziemię mielibyście odziedziczyć?” — karta decyzji YELLOW poniżej.\n- כֹּֽה־תֹאמַ֨ר אֲלֵהֶ֜ם כֹּה־אָמַ֨ר אֲדֹנָ֣י יְהוִה֮ חַי־אָנִי֒ אִם־לֹ֞א אֲשֶׁ֤ר בֶּֽחֳרָבוֹת֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וַֽאֲשֶׁר֙ עַל־פְּנֵ֣י הַשָּׂדֶ֔ה לַחַיָּ֥ה נְתַתִּ֖יו לְאָכְל֑וֹ וַאֲשֶׁ֛ר בַּמְּצָד֥וֹת וּבַמְּעָר֖וֹת בַּדֶּ֥בֶר יָמֽוּתוּ ׃ (werset dwudziesty siódmy) oddano „Tak powiedz im: Tak mówi Pan PAN: Jak żyję, ci, którzy są w ruinach, na pewno padną od miecza, a tego, który jest na polu, dzikiemu zwierzęciu dam na pożarcie, a ci, którzy są w twierdzach i jaskiniach, od zarazy umrą.” — karta decyzji YELLOW poniżej.\n- וְנָתַתִּ֤י אֶת־הָאָ֨רֶץ֙ שְׁמָמָ֣ה וּמְשַׁמָּ֔ה וְנִשְׁבַּ֖ת גְּא֣וֹן עֻזָּ֑הּ וְשָֽׁמְמ֛וּ הָרֵ֥י יִשְׂרָאֵ֖ל מֵאֵ֥ין עוֹבֵֽר ׃ (werset dwudziesty ósmy) oddano „I uczynię ziemię pustkowiem i spustoszeniem, i ustanie duma jej siły, i spustoszeją góry Izraela, tak że nie będzie przechodnia.” — karta decyzji YELLOW poniżej.\n- וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה בְּתִתִּ֤י אֶת־הָאָ֨רֶץ֙ שְׁמָמָ֣ה וּמְשַׁמָּ֔ה עַ֥ל כָּל־תּוֹעֲבֹתָ֖ם אֲשֶׁ֥ר עָשֽׂוּ ׃ ס (werset dwudziesty dziewiąty) oddano „I poznają, że Ja jestem PAN, gdy uczynię ziemię pustkowiem i spustoszeniem z powodu wszystkich ich obrzydliwości, które czynili.” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֣ה בֶן־אָדָ֔ם בְּנֵ֣י עַמְּךָ֗ הַנִּדְבָּרִ֤ים בְּךָ֙ אֵ֣צֶל הַקִּיר֔וֹת וּבְפִתְחֵ֖י הַבָּתִּ֑ים וְדִבֶּר־חַ֣ד אֶת־אַחַ֗ד אִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר בֹּֽאוּ־נָ֣א וְשִׁמְע֔וּ מָ֣ה הַדָּבָ֔ר הַיּוֹצֵ֖א מֵאֵ֥ת יְהוָֽה ׃ (werset trzydziesty) oddano „A ty, synu człowieczy, synowie twojego ludu, którzy mówią o tobie przy murach i w wejściach domów, i mówią jeden do drugiego, każdy do swojego brata, mówiąc: Chodźcie, proszę, i słuchajcie, jakie jest słowo wychodzące od PANA —” — karta decyzji YELLOW poniżej.\n- וְיָב֣וֹאוּ אֵ֠לֶיךָ כִּמְבוֹא־עָ֞ם וְיֵשְׁב֤וּ לְפָנֶ֨יךָ֙ עַמִּ֔י וְשָֽׁמְעוּ֙ אֶת־דְּבָרֶ֔יךָ וְאוֹתָ֖ם לֹ֣א יַֽעֲשׂ֑וּ כִּֽי־עֲגָבִ֤ים בְּפִיהֶם֙ הֵ֣מָּה עֹשִׂ֔ים אַחֲרֵ֥י בִצְעָ֖ם לִבָּ֥ם הֹלֵֽךְ ׃ (werset trzydziesty pierwszy) oddano „i przychodzą do ciebie, jak przychodzi lud, i siadają przed tobą, mój lud, i słuchają twoich słów, a ich nie czynią; bo miłosne pieśni w swoich ustach czynią, a za swoim zyskiem idzie ich serce.” — karta decyzji YELLOW poniżej.\n- וְהִנְּךָ֤ לָהֶם֙ כְּשִׁ֣יר עֲגָבִ֔ים יְפֵ֥ה ק֖וֹל וּמֵטִ֣ב נַגֵּ֑ן וְשָֽׁמְעוּ֙ אֶת־דְּבָרֶ֔יךָ וְעֹשִׂ֥ים אֵינָ֖ם אוֹתָֽם ׃ (werset trzydziesty drugi) oddano „I oto jesteś dla nich jak pieśń miłosna, piękna głosem i dobrze grająca; i słuchają twoich słów, a ich nie czynią.” — karta decyzji YELLOW poniżej.\n- וּבְבֹאָ֑הּ הִנֵּ֣ה בָאָ֔ה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם ׃ ס (werset trzydziesty trzeci) oddano „A gdy to przyjdzie — oto przychodzi — i poznają, że prorok był pośród nich.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje pięć razy, a forma יְהוִה (lemat Strong 3069) po אֲדֹנָי trzy razy — oddano je jako PAN, a אֲדֹנָי יְהוִה jako „Pan PAN”; samo אֲדֹנָי (lemat Strong 136) występuje ponadto dwa razy w zwrocie „droga Pana”, łącznie pięć razy. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Dwa miejsca ketiw/qere: werset trzynasty (ketiw צדקתו, qere צִדְקֹתָיו) i werset szesnasty (ketiw חטאתו, qere חַטֹּאתָיו); Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — stróż z krańców ludu; miecz sprowadzony na ziemię (wersety pierwszy i drugi)\nPropozycja: „Ziemia — gdy sprowadzę na nią miecz, a lud ziemi weźmie jednego człowieka z ich krańców i ustanowi go dla siebie stróżem” (rekomenduję). Alternatywa: „gdy sprowadzę miecz na ziemię, a lud ziemi weźmie jednego spośród siebie i ustanowi go strażnikiem”. Uzasadnienie: אֶרֶץ כִּי־אָבִיא עָלֶיהָ חָרֶב וְלָקְחוּ עַם־הָאָרֶץ אִישׁ אֶחָד מִקְצֵיהֶם וְנָתְנוּ אֹתוֹ לָהֶם לְצֹפֶה — צֹפֶה oddano „stróż”, jak w rozdziale trzecim Księgi Ezechiela; מִקְצֵיהֶם zachowano dosłownie „z ich krańców”, bez zamiany na „spośród siebie”; zdanie zaczyna się od „Ziemia” jak w źródle. Status: YELLOW.\n\n### YELLOW 2 — róg; dać się ostrzec; krew na głowie (wersety trzeci do szóstego)\nPropozycja: „zadmie w róg, i ostrzeże lud” oraz „nie da się ostrzec… jego krew będzie na jego głowie” i „a on — dał się ostrzec — ocalił swoją duszę” (rekomenduję). Alternatywa: „zadmie w szofar / w trąbę” oraz „nie przyjmie ostrzeżenia” i „gdyby przyjął ostrzeżenie, ocaliłby swoją duszę”. Uzasadnienie: וְתָקַע בַּשּׁוֹפָר וְהִזְהִיר אֶת־הָעָם oraz וְלֹא נִזְהָר… דָּמוֹ בְרֹאשׁוֹ יִהְיֶה oraz וְהוּא נִזְהָר נַפְשׁוֹ מִלֵּט — שׁוֹפָר oddano „róg”; נִזְהָר zachowano jako „dał się ostrzec”, bez dopisywania warunku; negacje i powtórzenie głosu rogu zachowano. Status: YELLOW.\n\n### YELLOW 3 — krew z ręki stróża; niegodziwy umrze w swojej winie (wersety szósty do dziewiątego)\nPropozycja: „jego krwi będę żądał z ręki stróża” oraz „on, niegodziwy, w swojej winie umrze, a jego krwi będę żądał z twojej ręki” (rekomenduję). Alternatywa: „jego krwi zażądam z ręki stróża” oraz „bezbożny umrze w swojej winie”. Uzasadnienie: וְדָמוֹ מִיַּד־הַצֹּפֶה אֶדְרֹשׁ oraz הוּא רָשָׁע בַּעֲוֺנוֹ יָמוּת וְדָמוֹ מִיָּדְךָ אֲבַקֵּשׁ — רָשָׁע oddano „niegodziwy”, jak w rozdziale osiemnastym Księgi Ezechiela (w rozdziale trzecim było „bezbożny” — do ujednolicenia decyzją Prezesa); אֶדְרֹשׁ i אֲבַקֵּשׁ rozróżniono jako „będę żądał” w obu miejscach. Status: YELLOW.\n\n### YELLOW 4 — marniejemy w występkach i grzechach; jak mamy żyć (werset dziesiąty)\nPropozycja: „Bo nasze występki i nasze grzechy są na nas i w nich marniejemy — i jak mamy żyć?” (rekomenduję). Alternatywa: „i w nich gnijemy — jakże będziemy żyli?”. Uzasadnienie: כִּי־פְשָׁעֵינוּ וְחַטֹּאתֵינוּ עָלֵינוּ וּבָם אֲנַחְנוּ נְמַקִּים וְאֵיךְ נִחְיֶה — נְמַקִּים oddano „marniejemy”, pytanie zachowano bez odpowiedzi dopisanej w tekście. Status: YELLOW.\n\n### YELLOW 5 — jak żyję; nie pragnę śmierci niegodziwego; odwróćcie się, odwróćcie się (werset jedenasty)\nPropozycja: „Jak żyję — wyrocznia Pana PANA — nie pragnę śmierci niegodziwego, lecz aby niegodziwy odwrócił się od swojej drogi i żył. Odwróćcie się, odwróćcie się od waszych złych dróg!” (rekomenduję). Alternatywa: „Czy pragnę śmierci niegodziwego…? Zawróćcie, zawróćcie…”. Uzasadnienie: חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה אִם־אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם־בְּשׁוּב רָשָׁע מִדַּרְכּוֹ וְחָיָה שׁוּבוּ שׁוּבוּ מִדַּרְכֵיכֶם הָרָעִים — formułę przysięgi z אִם oddano przeczeniem „nie pragnę”; podwójne „odwróćcie się” i pytanie „dlaczego mielibyście umrzeć” zachowano. Status: YELLOW.\n\n### YELLOW 6 — sprawiedliwość nie ocali; nie potknie się przez niegodziwość (werset dwunasty)\nPropozycja: „Sprawiedliwość sprawiedliwego nie ocali go w dniu jego występku, a niegodziwość niegodziwego — nie potknie się przez nią w dniu, gdy odwróci się od swojej niegodziwości” (rekomenduję). Alternatywa: „niegodziwość niegodziwego nie zgubi go w dniu jego odwrócenia”. Uzasadnienie: צִדְקַת הַצַּדִּיק לֹא תַצִּילֶנּוּ בְּיוֹם פִּשְׁעוֹ וְרִשְׁעַת הָרָשָׁע לֹא־יִכָּשֶׁל בָּהּ בְּיוֹם שׁוּבוֹ מֵרִשְׁעוֹ — יִכָּשֶׁל zachowano obrazowo „nie potknie się”; wszystkie negacje wersetu zachowano, także „nie będzie mógł żyć przez nią”. Status: YELLOW.\n\n### YELLOW 7 — ketiw/qere: sprawiedliwe czyny nie będą wspomniane (werset trzynasty)\nPropozycja: „wszystkie jego sprawiedliwe czyny nie będą wspomniane, a w swojej nieprawości, którą uczynił, w niej umrze” (rekomenduję). Alternatywa: „cała jego sprawiedliwość nie będzie wspomniana” (za ketiw). Uzasadnienie: כָּל־צִדְקֹתָיו לֹא תִזָּכַרְנָה וּבְעַוְלוֹ אֲשֶׁר־עָשָׂה בּוֹ יָמוּת — Przekład za qere צִדְקֹתָיו „jego sprawiedliwe czyny” w liczbie mnogiej; ketiw צדקתו „jego sprawiedliwość” w liczbie pojedynczej odnotowano w warstwie Oryginału i Głębi. Status: YELLOW.\n\n### YELLOW 8 — zastaw zwróci, grabież odda; ustawy życia (wersety czternasty i piętnasty)\nPropozycja: „zastaw zwróci, grabież odda, w ustawach życia będzie chodził, aby nie czynić nieprawości — na pewno będzie żył, nie umrze” (rekomenduję). Alternatywa: „zastaw dłużnika zwróci, grabież wynagrodzi, w przepisach życia będzie chodził”. Uzasadnienie: חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם בְּחֻקּוֹת הַחַיִּים הָלַךְ לְבִלְתִּי עֲשׂוֹת עָוֶל חָיוֹ יִחְיֶה לֹא יָמוּת — podmiot „niegodziwy” w środku wersetu piętnastego nie jest powtórzony w Przekładzie, bo niesie go werset czternasty; negacje לְבִלְתִּי i לֹא zachowano. Status: YELLOW.\n\n### YELLOW 9 — ketiw/qere: grzechy nie będą mu wspomniane (werset szesnasty)\nPropozycja: „Wszystkie jego grzechy, którymi zgrzeszył, nie będą mu wspomniane; prawo i sprawiedliwość uczynił — na pewno będzie żył” (rekomenduję). Alternatywa: „cały jego grzech, którym zgrzeszył, nie będzie mu wspomniany” (za ketiw). Uzasadnienie: כָּל־חַטֹּאתָיו אֲשֶׁר חָטָא לֹא תִזָּכַרְנָה לּוֹ מִשְׁפָּט וּצְדָקָה עָשָׂה חָיוֹ יִחְיֶה — Przekład za qere חַטֹּאתָיו „jego grzechy” w liczbie mnogiej; ketiw חטאתו „jego grzech” w liczbie pojedynczej odnotowano w warstwie Oryginału i Głębi. Status: YELLOW.\n\n### YELLOW 10 — droga Pana nie jest słuszna; ich droga nie jest słuszna (wersety siedemnasty i dwudziesty)\nPropozycja: „Droga Pana nie jest słuszna. A oni — ich droga nie jest słuszna” oraz „Każdego według jego dróg będę sądził was, domu Izraela!” (rekomenduję). Alternatywa: „Droga Pana nie jest prosta… każdego według jego dróg osądzę was”. Uzasadnienie: לֹא יִתָּכֵן דֶּרֶךְ אֲדֹנָי וְהֵמָּה דַּרְכָּם לֹא־יִתָּכֵן oraz אִישׁ כִּדְרָכָיו אֶשְׁפּוֹט אֶתְכֶם בֵּית יִשְׂרָאֵל — tu samo אֲדֹנָי bez יְהוִה, dlatego „Pana”, nie „Pana PANA”, jak w rozdziale osiemnastym Księgi Ezechiela; יִתָּכֵן oddano „jest słuszna”; kolejność „będę sądził was” zachowano. Status: YELLOW.\n\n### YELLOW 11 — umrze przez nie; przez nie będzie żył (wersety osiemnasty i dziewiętnasty)\nPropozycja: „i umrze przez nie” oraz „przez nie on będzie żył” (rekomenduję). Alternatywa: „i umrze z ich powodu” oraz „z ich powodu będzie żył”. Uzasadnienie: וּמֵת בָּהֶם oraz עֲלֵיהֶם הוּא יִחְיֶה — zaimki zachowano bez nazywania poza tekstem, do czego „nie” się odnosi; powtórzenie odwrócenia sprawiedliwego i niegodziwego zachowano. Status: YELLOW.\n\n### YELLOW 12 — data wygnania; zbieg; miasto zdobyte; ręka PANA i niemota (wersety dwudziesty pierwszy i dwudziesty drugi)\nPropozycja: „w dwunastym roku, w dziesiątym miesiącu, piątego dnia miesiąca naszego wygnania: przyszedł do mnie zbieg z Jerozolimy, mówiąc: Miasto zostało zdobyte!” oraz „ręka PANA była nade mną wieczorem… i już nie byłem niemy” (rekomenduję). Alternatywa: „Miasto zostało pobite!” oraz „ręka PANA była przy mnie… i nie byłem już niemową”. Uzasadnienie: וַיְהִי בִּשְׁתֵּי עֶשְׂרֵה שָׁנָה בָּעֲשִׂרִי בַּחֲמִשָּׁה לַחֹדֶשׁ לְגָלוּתֵנוּ בָּא־אֵלַי הַפָּלִיט מִירוּשָׁלִַם לֵאמֹר הֻכְּתָה הָעִיר oraz וְיַד־יְהוָה הָיְתָה אֵלַי בָּעֶרֶב… וְלֹא נֶאֱלַמְתִּי עוֹד — liczby zapisano słownie; הֻכְּתָה oddano „zostało zdobyte”; אֵלַי przy ręce PANA oddano „nade mną”, choć dosłownie „do mnie”. Status: YELLOW.\n\n### YELLOW 13 — Abraham był jeden; nam dana ziemia w posiadanie (werset dwudziesty czwarty)\nPropozycja: „Abraham był jeden i odziedziczył ziemię, a nas jest wielu; nam dana została ziemia w posiadanie” (rekomenduję). Alternatywa: „Abraham był sam jeden i wziął ziemię w posiadanie, a nas jest wielu — nam dana jest ziemia na własność”. Uzasadnienie: אֶחָד הָיָה אַבְרָהָם וַיִּירַשׁ אֶת־הָאָרֶץ וַאֲנַחְנוּ רַבִּים לָנוּ נִתְּנָה הָאָרֶץ לְמוֹרָשָׁה — imię Abraham w polskiej transliteracji; לְמוֹרָשָׁה oddano „w posiadanie”, bez rozstrzygania roszczenia mieszkańców ruin. Status: YELLOW.\n\n### YELLOW 14 — na krwi jadacie; stanęliście na mieczu; ziemię mielibyście odziedziczyć (wersety dwudziesty piąty i dwudziesty szósty)\nPropozycja: „Na krwi jadacie i oczy podnosicie ku waszym bożkom, i krew przelewacie — i ziemię mielibyście odziedziczyć?” oraz „Stanęliście na swoim mieczu, czyniliście obrzydliwość” (rekomenduję). Alternatywa: „Z krwią jadacie…” oraz „Opieracie się na swoim mieczu…”. Uzasadnienie: עַל־הַדָּם תֹּאכֵלוּ וְעֵינֵכֶם תִּשְׂאוּ אֶל־גִּלּוּלֵיכֶם וְדָם תִּשְׁפֹּכוּ וְהָאָרֶץ תִּירָשׁוּ oraz עֲמַדְתֶּם עַל־חַרְבְּכֶם עֲשִׂיתֶן תּוֹעֵבָה — גִּלּוּלִים oddano „bożki”, jak wcześniej w Księdze Ezechiela; pytanie o odziedziczenie ziemi powtórzono w obu wersetach; forma עֲשִׂיתֶן jest w źródle żeńską formą drugiej osoby liczby mnogiej, w Przekładzie „czyniliście” bez ujednolicania źródła. Status: YELLOW.\n\n### YELLOW 15 — jak żyję; ruiny, pole, twierdze i jaskinie (werset dwudziesty siódmy)\nPropozycja: „Jak żyję, ci, którzy są w ruinach, na pewno padną od miecza, a tego, który jest na polu, dzikiemu zwierzęciu dam na pożarcie, a ci, którzy są w twierdzach i jaskiniach, od zarazy umrą” (rekomenduję). Alternatywa: „Czyż nie ci w ruinach padną od miecza…?”. Uzasadnienie: חַי־אָנִי אִם־לֹא אֲשֶׁר בֶּחֳרָבוֹת בַּחֶרֶב יִפֹּלוּ וַאֲשֶׁר עַל־פְּנֵי הַשָּׂדֶה לַחַיָּה נְתַתִּיו לְאָכְלוֹ וַאֲשֶׁר בַּמְּצָדוֹת וּבַמְּעָרוֹת בַּדֶּבֶר יָמוּתוּ — formułę przysięgi אִם־לֹא oddano „na pewno”; trzy miejsca i trzy losy zachowano w kolejności źródła. Status: YELLOW.\n\n### YELLOW 16 — pustkowie i spustoszenie; duma siły; nie będzie przechodnia (wersety dwudziesty ósmy i dwudziesty dziewiąty)\nPropozycja: „uczynię ziemię pustkowiem i spustoszeniem, i ustanie duma jej siły, i spustoszeją góry Izraela, tak że nie będzie przechodnia” oraz „poznają, że Ja jestem PAN” (rekomenduję). Alternatywa: „uczynię ziemię pustynią i ruiną… tak że nikt nie przejdzie”. Uzasadnienie: וְנָתַתִּי אֶת־הָאָרֶץ שְׁמָמָה וּמְשַׁמָּה וְנִשְׁבַּת גְּאוֹן עֻזָּהּ וְשָׁמְמוּ הָרֵי יִשְׂרָאֵל מֵאֵין עוֹבֵר oraz וְיָדְעוּ כִּי־אֲנִי יְהוָה — parę שְׁמָמָה וּמְשַׁמָּה zachowano jako „pustkowie i spustoszenie” w obu wersetach; מֵאֵין עוֹבֵר jako „nie będzie przechodnia”. Status: YELLOW.\n\n### YELLOW 17 — mówią o tobie przy murach; chodźcie i słuchajcie (werset trzydziesty)\nPropozycja: „synowie twojego ludu, którzy mówią o tobie przy murach i w wejściach domów, i mówią jeden do drugiego, każdy do swojego brata, mówiąc: Chodźcie, proszę, i słuchajcie, jakie jest słowo wychodzące od PANA” (rekomenduję). Alternatywa: „którzy rozmawiają o tobie przy ścianach i w drzwiach domów… chodźcie, słuchajcie słowa, które wychodzi od PANA”. Uzasadnienie: בְּנֵי עַמְּךָ הַנִּדְבָּרִים בְּךָ אֵצֶל הַקִּירוֹת וּבְפִתְחֵי הַבָּתִּים וְדִבֶּר־חַד אֶת־אַחַד אִישׁ אֶת־אָחִיו לֵאמֹר בֹּאוּ־נָא וּשְׁמָעוּ מָה הַדָּבָר הַיּוֹצֵא מֵאֵת יְהוָה — הַנִּדְבָּרִים בְּךָ oddano „mówią o tobie”; נָא jako „proszę”; pytanie „jakie jest słowo” zachowano. Status: YELLOW.\n\n### YELLOW 18 — miłosne pieśni w ustach; serce za zyskiem; pieśń piękna głosem (wersety trzydziesty pierwszy i trzydziesty drugi)\nPropozycja: „miłosne pieśni w swoich ustach czynią, a za swoim zyskiem idzie ich serce” oraz „jesteś dla nich jak pieśń miłosna, piękna głosem i dobrze grająca; i słuchają twoich słów, a ich nie czynią” (rekomenduję). Alternatywa: „zaloty na ich ustach… jak pieśń zalotna pięknego głosu i dobrze grającego”. Uzasadnienie: כִּי־עֲגָבִים בְּפִיהֶם הֵמָּה עֹשִׂים אַחֲרֵי בִצְעָם לִבָּם הֹלֵךְ oraz וְהִנְּךָ לָהֶם כְּשִׁיר עֲגָבִים יְפֵה קוֹל וּמֵטִיב נַגֵּן וְשָׁמְעוּ אֶת־דְּבָרֶיךָ וְעֹשִׂים אֵינָם אוֹתָם — עֲגָבִים oddano „miłosne pieśni / pieśń miłosna” w obu wersetach; negację „a ich nie czynią” powtórzono jak w źródle. Status: YELLOW.\n\n### YELLOW 19 — gdy to przyjdzie, oto przychodzi; prorok był pośród nich (werset trzydziesty trzeci)\nPropozycja: „A gdy to przyjdzie — oto przychodzi — i poznają, że prorok był pośród nich” (rekomenduję). Alternatywa: „A gdy ona przyjdzie — oto nadchodzi — poznają, że prorok był wśród nich”. Uzasadnienie: וּבְבֹאָהּ הִנֵּה בָאָה וְיָדְעוּ כִּי נָבִיא הָיָה בְתוֹכָם — forma żeńska וּבְבֹאָהּ i בָאָה oddana neutralnie „to przyjdzie… przychodzi”, bez nazywania, co przychodzi, poza tekstem. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZK.33",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział stawia stróża między mieczem a ludem i nie pozwala schować się ani za cudzą winą, ani za własną dawną sprawiedliwością. Słuchacze z końca rozdziału przychodzą chętnie, siadają przed prorokiem i słuchają — a słów nie czynią, bo serce idzie za zyskiem.\n\nPytania: Czy dmę w róg, gdy widzę nadchodzący miecz, czy milczę, żeby nie stracić słuchaczy? Czy nie jestem słuchaczem pieśni miłosnej — zachwyconym głosem, a nieposłusznym słowu? Od jakiej złej drogi mam się dziś odwrócić, aby żyć?\n\nGest na dziś: ostrzeż dziś jedną osobę z miłością i wprost, albo zwróć zastaw i oddaj to, co należy do bliźniego.\n\nModlitwa: PANIE, Ty nie pragniesz śmierci niegodziwego; daj mi odwrócić się od moich złych dróg i żyć, i nie tylko słuchać Twoich słów, lecz je czynić. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

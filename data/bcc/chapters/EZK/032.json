@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZK",
+  "slug": "ezechiela",
+  "bookName": "Księga Ezechiela",
+  "shortRef": "Ez 32",
+  "chapter": 32,
+  "chapterTitle": "Księga Ezechiela — Rozdział 32",
+  "expectedVerseCount": 32,
+  "edition": "bcc-pl",
+  "revision": "0.69.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EZK24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezechiela/32/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Lament nad faraonem — potwór w morzach",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Sieć, pole i ptaki nieba",
+      "startVerse": 3,
+      "endVerse": 6
+    },
+    {
+      "title": "Zakryte niebo i ciemność na ziemi",
+      "startVerse": 7,
+      "endVerse": 10
+    },
+    {
+      "title": "Miecz króla Babilonu",
+      "startVerse": 11,
+      "endVerse": 15
+    },
+    {
+      "title": "Córki narodów będą zawodzić",
+      "startVerse": 16,
+      "endVerse": 16
+    },
+    {
+      "title": "Zejście do ziemi najniższych miejsc",
+      "startVerse": 17,
+      "endVerse": 21
+    },
+    {
+      "title": "Tam Asyria, Elam, Meszech i Tubal",
+      "startVerse": 22,
+      "endVerse": 28
+    },
+    {
+      "title": "Edom, książęta północy i Sydończycy",
+      "startVerse": 29,
+      "endVerse": 30
+    },
+    {
+      "title": "Faraon ujrzy ich i pocieszy się",
+      "startVerse": 31,
+      "endVerse": 32
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZK.32.1",
+      "number": 1,
+      "text": "I stało się w dwunastym roku, w dwunastym miesiącu, pierwszego dnia miesiąca, doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.32.1"
+      ]
+    },
+    {
+      "id": "EZK.32.2",
+      "number": 2,
+      "text": "Synu człowieczy, podnieś lament nad faraonem, królem Egiptu, i powiedz do niego: Byłeś podobny do młodego lwa narodów, a jesteś jak potwór w morzach; i wybuchałeś w swoich rzekach, i mąciłeś wody swoimi nogami, i deptałeś ich rzeki.",
+      "sourceRefs": [
+        "orig.EZK.32.2"
+      ]
+    },
+    {
+      "id": "EZK.32.3",
+      "number": 3,
+      "text": "Tak mówi Pan PAN: I rozciągnę nad tobą moją sieć w zgromadzeniu licznych ludów, i wyciągną cię moją siecią.",
+      "sourceRefs": [
+        "orig.EZK.32.3"
+      ]
+    },
+    {
+      "id": "EZK.32.4",
+      "number": 4,
+      "text": "I porzucę cię na ziemi, na powierzchni pola cię rzucę; i sprawię, że na tobie zamieszkają wszystkie ptaki nieba, i nasycę tobą zwierzęta całej ziemi.",
+      "sourceRefs": [
+        "orig.EZK.32.4"
+      ]
+    },
+    {
+      "id": "EZK.32.5",
+      "number": 5,
+      "text": "I położę twoje ciało na górach i napełnię doliny twoją wysokością.",
+      "sourceRefs": [
+        "orig.EZK.32.5"
+      ]
+    },
+    {
+      "id": "EZK.32.6",
+      "number": 6,
+      "text": "I napoję ziemię twoim wylewem, twoją krwią, aż do gór; a koryta będą pełne ciebie.",
+      "sourceRefs": [
+        "orig.EZK.32.6"
+      ]
+    },
+    {
+      "id": "EZK.32.7",
+      "number": 7,
+      "text": "I zakryję, gdy cię zgaszę, niebo i przyciemnię jego gwiazdy; słońce zakryję chmurą, a księżyc nie zaświeci swoim światłem.",
+      "sourceRefs": [
+        "orig.EZK.32.7"
+      ]
+    },
+    {
+      "id": "EZK.32.8",
+      "number": 8,
+      "text": "Wszystkie światła świecące na niebie przyciemnię nad tobą i dam ciemność na twoją ziemię — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.32.8"
+      ]
+    },
+    {
+      "id": "EZK.32.9",
+      "number": 9,
+      "text": "I rozgniewam serce licznych ludów, gdy sprowadzę twoją klęskę między narody, do ziem, których nie znałeś.",
+      "sourceRefs": [
+        "orig.EZK.32.9"
+      ]
+    },
+    {
+      "id": "EZK.32.10",
+      "number": 10,
+      "text": "I sprawię, że zdumieją się nad tobą liczne ludy, a ich królowie zadrżą z twojego powodu, gdy wymacham moim mieczem przed ich twarzami; i będą drżeć co chwila, każdy o swoją duszę, w dniu twojego upadku.",
+      "sourceRefs": [
+        "orig.EZK.32.10"
+      ]
+    },
+    {
+      "id": "EZK.32.11",
+      "number": 11,
+      "text": "Bo tak mówi Pan PAN: Miecz króla Babilonu przyjdzie na ciebie.",
+      "sourceRefs": [
+        "orig.EZK.32.11"
+      ]
+    },
+    {
+      "id": "EZK.32.12",
+      "number": 12,
+      "text": "Mieczami mocarzy powalę twoje mnóstwo; okrutni spośród narodów wszyscy; i zniszczą pychę Egiptu, i zostanie zniszczone całe jego mnóstwo.",
+      "sourceRefs": [
+        "orig.EZK.32.12"
+      ]
+    },
+    {
+      "id": "EZK.32.13",
+      "number": 13,
+      "text": "I wytracę całe jego bydło znad licznych wód, i już nie zmąci ich noga człowieka ani kopyta bydła ich nie zmącą.",
+      "sourceRefs": [
+        "orig.EZK.32.13"
+      ]
+    },
+    {
+      "id": "EZK.32.14",
+      "number": 14,
+      "text": "Wtedy uspokoję ich wody, a ich rzeki poprowadzę jak oliwę — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.32.14"
+      ]
+    },
+    {
+      "id": "EZK.32.15",
+      "number": 15,
+      "text": "Gdy uczynię ziemię Egiptu pustkowiem, a ziemia zostanie ogołocona ze swojej pełni, gdy uderzę wszystkich, którzy w niej mieszkają, poznają, że Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.EZK.32.15"
+      ]
+    },
+    {
+      "id": "EZK.32.16",
+      "number": 16,
+      "text": "To lament i będą go zawodzić; córki narodów będą go zawodzić; nad Egiptem i nad całym jego mnóstwem będą go zawodzić — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.32.16"
+      ]
+    },
+    {
+      "id": "EZK.32.17",
+      "number": 17,
+      "text": "I stało się w dwunastym roku, piętnastego dnia miesiąca, doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.32.17"
+      ]
+    },
+    {
+      "id": "EZK.32.18",
+      "number": 18,
+      "text": "Synu człowieczy, zawodź nad mnóstwem Egiptu i sprowadź je w dół — ją i córki potężnych narodów — do ziemi najniższych miejsc, z tymi, którzy schodzą do dołu.",
+      "sourceRefs": [
+        "orig.EZK.32.18"
+      ]
+    },
+    {
+      "id": "EZK.32.19",
+      "number": 19,
+      "text": "Od kogo jesteś piękniejszy? Zejdź i połóż się z nieobrzezanymi.",
+      "sourceRefs": [
+        "orig.EZK.32.19"
+      ]
+    },
+    {
+      "id": "EZK.32.20",
+      "number": 20,
+      "text": "Pośród zabitych mieczem upadną; miecz został dany; pociągnijcie ją i całe jej mnóstwo.",
+      "sourceRefs": [
+        "orig.EZK.32.20"
+      ]
+    },
+    {
+      "id": "EZK.32.21",
+      "number": 21,
+      "text": "Mocni bohaterowie będą do niego mówić spośród Szeolu, z jego pomocnikami: Zeszli, położyli się nieobrzezani, zabici mieczem.",
+      "sourceRefs": [
+        "orig.EZK.32.21"
+      ]
+    },
+    {
+      "id": "EZK.32.22",
+      "number": 22,
+      "text": "Tam Asyria i całe jej zgromadzenie; wokół niego jego groby; wszyscy zabici, którzy upadli od miecza,",
+      "sourceRefs": [
+        "orig.EZK.32.22"
+      ]
+    },
+    {
+      "id": "EZK.32.23",
+      "number": 23,
+      "text": "których groby położono w najgłębszych zakątkach dołu, a jej zgromadzenie było wokół jej grobu; wszyscy zabici, którzy upadli od miecza, którzy szerzyli postrach w ziemi żyjących.",
+      "sourceRefs": [
+        "orig.EZK.32.23"
+      ]
+    },
+    {
+      "id": "EZK.32.24",
+      "number": 24,
+      "text": "Tam Elam i całe jego mnóstwo wokół jego grobu; wszyscy zabici, którzy upadli od miecza, którzy zeszli nieobrzezani do ziemi najniższych miejsc, którzy szerzyli swój postrach w ziemi żyjących; i ponieśli swoją hańbę z tymi, którzy schodzą do dołu.",
+      "sourceRefs": [
+        "orig.EZK.32.24"
+      ]
+    },
+    {
+      "id": "EZK.32.25",
+      "number": 25,
+      "text": "Pośród zabitych położono jej łoże z całym jej mnóstwem; wokół niego jej groby; wszyscy nieobrzezani, zabici mieczem, bo szerzony był ich postrach w ziemi żyjących; i ponieśli swoją hańbę z tymi, którzy schodzą do dołu; pośród zabitych został położony.",
+      "sourceRefs": [
+        "orig.EZK.32.25"
+      ]
+    },
+    {
+      "id": "EZK.32.26",
+      "number": 26,
+      "text": "Tam Meszech, Tubal i całe jego mnóstwo; wokół niego jego groby; wszyscy nieobrzezani, przebici mieczem, bo szerzyli swój postrach w ziemi żyjących.",
+      "sourceRefs": [
+        "orig.EZK.32.26"
+      ]
+    },
+    {
+      "id": "EZK.32.27",
+      "number": 27,
+      "text": "I nie położą się z bohaterami, którzy upadli spośród nieobrzezanych, którzy zeszli do Szeolu ze swoim wojennym rynsztunkiem i położyli swoje miecze pod swoimi głowami, a ich winy są na ich kościach, bo byli postrachem bohaterów w ziemi żyjących.",
+      "sourceRefs": [
+        "orig.EZK.32.27"
+      ]
+    },
+    {
+      "id": "EZK.32.28",
+      "number": 28,
+      "text": "A ty pośród nieobrzezanych zostaniesz złamany i położysz się z zabitymi mieczem.",
+      "sourceRefs": [
+        "orig.EZK.32.28"
+      ]
+    },
+    {
+      "id": "EZK.32.29",
+      "number": 29,
+      "text": "Tam Edom, jego królowie i wszyscy jego książęta, którzy w swojej potędze zostali położeni z zabitymi mieczem; oni z nieobrzezanymi się położą i z tymi, którzy schodzą do dołu.",
+      "sourceRefs": [
+        "orig.EZK.32.29"
+      ]
+    },
+    {
+      "id": "EZK.32.30",
+      "number": 30,
+      "text": "Tam książęta północy wszyscy i wszyscy Sydończycy, którzy zeszli z zabitymi, zawstydzeni swoim postrachem przez swoją potęgę; i położyli się nieobrzezani z zabitymi mieczem, i ponieśli swoją hańbę z tymi, którzy schodzą do dołu.",
+      "sourceRefs": [
+        "orig.EZK.32.30"
+      ]
+    },
+    {
+      "id": "EZK.32.31",
+      "number": 31,
+      "text": "Ich ujrzy faraon i pocieszy się nad całym swoim mnóstwem; zabici mieczem — faraon i całe jego wojsko — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.32.31"
+      ]
+    },
+    {
+      "id": "EZK.32.32",
+      "number": 32,
+      "text": "Bo szerzyłem mój postrach w ziemi żyjących; i zostanie położony pośród nieobrzezanych z zabitymi mieczem, faraon i całe jego mnóstwo — wyrocznia Pana PANA.",
+      "sourceRefs": [
+        "orig.EZK.32.32"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZK.32.1",
+      "verseNumber": 1,
+      "text": "וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בִּשְׁנֵי־עָשָׂ֥ר חֹ֖דֶשׁ בְּאֶחָ֣ד לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַֽיְהִי֙ (c/1961; HC/Vqw3ms); בִּשְׁתֵּ֣י (b/8147; HR/Acfdc); עֶשְׂרֵ֣ה (6240; HAcfsa); שָׁנָ֔ה (8141; HNcfsa); בִּשְׁנֵי (b/8147; HR/Acmdc); עָשָׂ֥ר (6240; HAcmsa); חֹ֖דֶשׁ (2320; HNcmsa); בְּאֶחָ֣ד (b/259; HR/Acmsa); לַחֹ֑דֶשׁ (l/2320; HRd/Ncmsa); הָיָ֥ה (1961; HVqp3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.32.2",
+      "verseNumber": 2,
+      "text": "בֶּן־אָדָ֗ם שָׂ֤א קִינָה֙ עַל־פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרַ֔יִם וְאָמַרְתָּ֣ אֵלָ֔יו כְּפִ֥יר גּוֹיִ֖ם נִדְמֵ֑יתָ וְאַתָּה֙ כַּתַּנִּ֣ים בַּיַּמִּ֔ים וַתָּ֣גַח בְּנַהֲרוֹתֶ֗יךָ וַתִּדְלַח־מַ֨יִם֙ בְּרַגְלֶ֔יךָ וַתִּרְפֹּ֖ס נַהֲרוֹתָֽם ׃ Lematy: בֶּן (1121 a; HNcmsc); אָדָ֗ם (120; HNcmsa); שָׂ֤א (5375; HVqv2ms); קִינָה֙ (7015; HNcfsa); עַל (5921 a; HR); פַּרְעֹ֣ה (6547; HNp); מֶֽלֶךְ (4428; HNcmsc); מִצְרַ֔יִם (4714; HNp); וְאָמַרְתָּ֣ (c/559; HC/Vqp2ms); אֵלָ֔יו (413; HR/Sp3ms); כְּפִ֥יר (3715 a; HNcmsc); גּוֹיִ֖ם (1471 a; HNcmpa); נִדְמֵ֑יתָ (1819; HVNp2ms); וְאַתָּה֙ (c/859 a; HC/Pp2ms); כַּתַּנִּ֣ים (k/8565; HRd/Ncmsa); בַּיַּמִּ֔ים (b/3220; HRd/Ncmpa); וַתָּ֣גַח (c/1518; HC/Vhw2ms); בְּנַהֲרוֹתֶ֗יךָ (b/5104; HR/Ncmpc/Sp2ms); וַתִּדְלַח (c/1804; HC/Vqw2ms); מַ֨יִם֙ (4325; HNcmpa); בְּרַגְלֶ֔יךָ (b/7272; HR/Ncfdc/Sp2ms); וַתִּרְפֹּ֖ס (c/7515; HC/Vqw2ms); נַהֲרוֹתָֽם (5104; HNcmpc/Sp3mp)."
+    },
+    {
+      "id": "orig.EZK.32.3",
+      "verseNumber": 3,
+      "text": "כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וּפָרַשְׂתִּ֤י עָלֶ֨יךָ֙ אֶת־רִשְׁתִּ֔י בִּקְהַ֖ל עַמִּ֣ים רַבִּ֑ים וְהֶעֱל֖וּךָ בְּחֶרְמִֽי ׃ Lematy: כֹּ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); וּפָרַשְׂתִּ֤י (c/6566; HC/Vqq1cs); עָלֶ֨יךָ֙ (5921 a; HR/Sp2ms); אֶת (853; HTo); רִשְׁתִּ֔י (7568; HNcfsc/Sp1cs); בִּקְהַ֖ל (b/6951; HR/Ncmsc); עַמִּ֣ים (5971 a; HNcmpa); רַבִּ֑ים (7227 a; HAampa); וְהֶעֱל֖וּךָ (c/5927; HC/Vhq3cp/Sp2ms); בְּחֶרְמִֽי (b/2764 b; HR/Ncmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.EZK.32.4",
+      "verseNumber": 4,
+      "text": "וּנְטַשְׁתִּ֣יךָ בָאָ֔רֶץ עַל־פְּנֵ֥י הַשָּׂדֶ֖ה אֲטִילֶ֑ךָ וְהִשְׁכַּנְתִּ֤י עָלֶ֨יךָ֙ כָּל־ע֣וֹף הַשָּׁמַ֔יִם וְהִשְׂבַּעְתִּ֥י מִמְּךָ֖ חַיַּ֥ת כָּל־הָאָֽרֶץ ׃ Lematy: וּנְטַשְׁתִּ֣יךָ (c/5203; HC/Vqq1cs/Sp2ms); בָאָ֔רֶץ (b/776; HRd/Ncbsa); עַל (5921 a; HR); פְּנֵ֥י (6440; HNcbpc); הַשָּׂדֶ֖ה (d/7704 b; HTd/Ncmsa); אֲטִילֶ֑ךָ (2904; HVhi1cs/Sp2ms); וְהִשְׁכַּנְתִּ֤י (c/7931; HC/Vhq1cs); עָלֶ֨יךָ֙ (5921 a; HR/Sp2ms); כָּל (3605; HNcmsc); ע֣וֹף (5775; HNcmsc); הַשָּׁמַ֔יִם (d/8064; HTd/Ncmpa); וְהִשְׂבַּעְתִּ֥י (c/7646; HC/Vhq1cs); מִמְּךָ֖ (4480 a; HR/Sp2ms); חַיַּ֥ת (2416 c; HNcfsc); כָּל (3605; HNcmsc); הָאָֽרֶץ (d/776; HTd/Ncbsa)."
+    },
+    {
+      "id": "orig.EZK.32.5",
+      "verseNumber": 5,
+      "text": "וְנָתַתִּ֥י אֶת־בְּשָׂרְךָ֖ עַל־הֶֽהָרִ֑ים וּמִלֵּאתִ֥י הַגֵּאָי֖וֹת רָמוּתֶֽךָ ׃ Lematy: וְנָתַתִּ֥י (c/5414; HC/Vqq1cs); אֶת (853; HTo); בְּשָׂרְךָ֖ (1320; HNcmsc/Sp2ms); עַל (5921 a; HR); הֶֽהָרִ֑ים (d/2022; HTd/Ncmpa); וּמִלֵּאתִ֥י (c/4390; HC/Vpq1cs); הַגֵּאָי֖וֹת (d/1516; HTd/Ncbpa); רָמוּתֶֽךָ (7419; HNcfsc/Sp2ms)."
+    },
+    {
+      "id": "orig.EZK.32.6",
+      "verseNumber": 6,
+      "text": "וְהִשְׁקֵיתִ֨י אֶ֧רֶץ צָפָתְךָ֛ מִדָּמְךָ֖ אֶל־הֶֽהָרִ֑ים וַאֲפִקִ֖ים יִמָּלְא֥וּן מִמֶּֽךָּ ׃ Lematy: וְהִשְׁקֵיתִ֨י (c/8248; HC/Vhq1cs); אֶ֧רֶץ (776; HNcbsc); צָפָתְךָ֛ (6824; HNcfsc/Sp2ms); מִדָּמְךָ֖ (m/1818; HR/Ncmsc/Sp2ms); אֶל (413; HR); הֶֽהָרִ֑ים (d/2022; HTd/Ncmpa); וַאֲפִקִ֖ים (c/650; HC/Ncmpa); יִמָּלְא֥וּן (4390; HVNi3mp/Sn); מִמֶּֽךָּ (4480 a; HR/Sp2ms)."
+    },
+    {
+      "id": "orig.EZK.32.7",
+      "verseNumber": 7,
+      "text": "וְכִסֵּיתִ֤י בְכַבּֽוֹתְךָ֙ שָׁמַ֔יִם וְהִקְדַּרְתִּ֖י אֶת־כֹּֽכְבֵיהֶ֑ם שֶׁ֚מֶשׁ בֶּעָנָ֣ן אֲכַסֶּ֔נּוּ וְיָרֵ֖חַ לֹא־יָאִ֥יר אוֹרֽוֹ ׃ Lematy: וְכִסֵּיתִ֤י (c/3680; HC/Vpq1cs); בְכַבּֽוֹתְךָ֙ (b/3518; HR/Vpc/Sp2ms); שָׁמַ֔יִם (8064; HNcmpa); וְהִקְדַּרְתִּ֖י (c/6937; HC/Vhq1cs); אֶת (853; HTo); כֹּֽכְבֵיהֶ֑ם (3556; HNcmpc/Sp3mp); שֶׁ֚מֶשׁ (8121; HNcbsa); בֶּעָנָ֣ן (b/6051; HRd/Ncmsa); אֲכַסֶּ֔נּוּ (3680; HVpi1cs/Sp3ms); וְיָרֵ֖חַ (c/3394; HC/Ncmsa); לֹא (3808; HTn); יָאִ֥יר (215; HVhi3ms); אוֹרֽוֹ (216; HNcbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.EZK.32.8",
+      "verseNumber": 8,
+      "text": "כָּל־מְא֤וֹרֵי אוֹר֙ בַּשָּׁמַ֔יִם אַקְדִּירֵ֖ם עָלֶ֑יךָ וְנָתַ֤תִּי חֹ֨שֶׁךְ֙ עַֽל־אַרְצְךָ֔ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ Lematy: כָּל (3605; HNcmsc); מְא֤וֹרֵי (3974; HNcmpc); אוֹר֙ (216; HNcbsa); בַּשָּׁמַ֔יִם (b/8064; HRd/Ncmpa); אַקְדִּירֵ֖ם (6937; HVhi1cs/Sp3mp); עָלֶ֑יךָ (5921 a; HR/Sp2ms); וְנָתַ֤תִּי (c/5414; HC/Vqq1cs); חֹ֨שֶׁךְ֙ (2822; HNcmsa); עַֽל (5921 a; HR); אַרְצְךָ֔ (776; HNcbsc/Sp2ms); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    },
+    {
+      "id": "orig.EZK.32.9",
+      "verseNumber": 9,
+      "text": "וְהִ֨כְעַסְתִּ֔י לֵ֖ב עַמִּ֣ים רַבִּ֑ים בַּהֲבִיאִ֤י שִׁבְרְךָ֙ בַּגּוֹיִ֔ם עַל־אֲרָצ֖וֹת אֲשֶׁ֥ר לֹֽא־יְדַעְתָּֽם ׃ Lematy: וְהִ֨כְעַסְתִּ֔י (c/3707; HC/Vhq1cs); לֵ֖ב (3820 a; HNcmsc); עַמִּ֣ים (5971 a; HNcmpa); רַבִּ֑ים (7227 a; HAampa); בַּהֲבִיאִ֤י (b/935; HR/Vhc/Sp1cs); שִׁבְרְךָ֙ (7667; HNcmsc/Sp2ms); בַּגּוֹיִ֔ם (b/1471 a; HRd/Ncmpa); עַל (5921 a; HR); אֲרָצ֖וֹת (776; HNcbpa); אֲשֶׁ֥ר (834 a; HTr); לֹֽא (3808; HTn); יְדַעְתָּֽם (3045; HVqp2ms/Sp3mp)."
+    },
+    {
+      "id": "orig.EZK.32.10",
+      "verseNumber": 10,
+      "text": "וַהֲשִׁמּוֹתִ֨י עָלֶ֜יךָ עַמִּ֣ים רַבִּ֗ים וּמַלְכֵיהֶם֙ יִשְׂעֲר֤וּ עָלֶ֨יךָ֙ שַׂ֔עַר בְּעוֹפְפִ֥י חַרְבִּ֖י עַל־פְּנֵיהֶ֑ם וְחָרְד֤וּ לִרְגָעִים֙ אִ֣ישׁ לְנַפְשׁ֔וֹ בְּי֖וֹם מַפַּלְתֶּֽךָ ׃ ס Lematy: וַהֲשִׁמּוֹתִ֨י (c/8074; HC/Vhq1cs); עָלֶ֜יךָ (5921 a; HR/Sp2ms); עַמִּ֣ים (5971 a; HNcmpa); רַבִּ֗ים (7227 a; HAampa); וּמַלְכֵיהֶם֙ (c/4428; HC/Ncmpc/Sp3mp); יִשְׂעֲר֤וּ (8175 a; HVqi3mp); עָלֶ֨יךָ֙ (5921 a; HR/Sp2ms); שַׂ֔עַר (8178 a; HNcmsa); בְּעוֹפְפִ֥י (b/5774 a; HR/Voc/Sp1cs); חַרְבִּ֖י (2719; HNcfsc/Sp1cs); עַל (5921 a; HR); פְּנֵיהֶ֑ם (6440; HNcbpc/Sp3mp); וְחָרְד֤וּ (c/2729; HC/Vqq3cp); לִרְגָעִים֙ (l/7281; HR/Ncmpa); אִ֣ישׁ (376; HNcmsa); לְנַפְשׁ֔וֹ (l/5315; HR/Ncbsc/Sp3ms); בְּי֖וֹם (b/3117; HR/Ncmsc); מַפַּלְתֶּֽךָ (4658; HNcfsc/Sp2ms)."
+    },
+    {
+      "id": "orig.EZK.32.11",
+      "verseNumber": 11,
+      "text": "כִּ֛י כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה חֶ֥רֶב מֶֽלֶךְ־בָּבֶ֖ל תְּבוֹאֶֽךָ ׃ Lematy: כִּ֛י (3588 a; HC); כֹּ֥ה (3541; HD); אָמַ֖ר (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֑ה (3069; HNp); חֶ֥רֶב (2719; HNcfsc); מֶֽלֶךְ (4428; HNcmsc); בָּבֶ֖ל (894; HNp); תְּבוֹאֶֽךָ (935; HVqi3fs/Sp2ms)."
+    },
+    {
+      "id": "orig.EZK.32.12",
+      "verseNumber": 12,
+      "text": "בְּחַרְב֤וֹת גִּבּוֹרִים֙ אַפִּ֣יל הֲמוֹנֶ֔ךָ עָרִיצֵ֥י גוֹיִ֖ם כֻּלָּ֑ם וְשָֽׁדְדוּ֙ אֶת־גְּא֣וֹן מִצְרַ֔יִם וְנִשְׁמַ֖ד כָּל־הֲמוֹנָֽהּ ׃ Lematy: בְּחַרְב֤וֹת (b/2719; HR/Ncfpc); גִּבּוֹרִים֙ (1368; HAampa); אַפִּ֣יל (5307; HVhi1cs); הֲמוֹנֶ֔ךָ (1995 a; HNcmsc/Sp2ms); עָרִיצֵ֥י (6184; HAampc); גוֹיִ֖ם (1471 a; HNcmpa); כֻּלָּ֑ם (3605; HNcmsc/Sp3mp); וְשָֽׁדְדוּ֙ (c/7703; HC/Vqq3cp); אֶת (853; HTo); גְּא֣וֹן (1347; HNcmsc); מִצְרַ֔יִם (4714; HNp); וְנִשְׁמַ֖ד (c/8045; HC/VNq3ms); כָּל (3605; HNcmsc); הֲמוֹנָֽהּ (1995 a; HNcmsc/Sp3fs)."
+    },
+    {
+      "id": "orig.EZK.32.13",
+      "verseNumber": 13,
+      "text": "וְהַֽאֲבַדְתִּי֙ אֶת־כָּל־בְּהֶמְתָּ֔הּ מֵעַ֖ל מַ֣יִם רַבִּ֑ים וְלֹ֨א תִדְלָחֵ֤ם רֶֽגֶל־אָדָם֙ ע֔וֹד וּפַרְס֥וֹת בְּהֵמָ֖ה לֹ֥א תִדְלָחֵֽם ׃ Lematy: וְהַֽאֲבַדְתִּי֙ (c/6; HC/Vhq1cs); אֶת (853; HTo); כָּל (3605; HNcmsc); בְּהֶמְתָּ֔הּ (929; HNcfsc/Sp3fs); מֵעַ֖ל (m/5921 a; HR/R); מַ֣יִם (4325; HNcmpa); רַבִּ֑ים (7227 a; HAampa); וְלֹ֨א (c/3808; HC/Tn); תִדְלָחֵ֤ם (1804; HVqi3fs/Sp3mp); רֶֽגֶל (7272; HNcfsc); אָדָם֙ (120; HNcmsa); ע֔וֹד (5750; HD); וּפַרְס֥וֹת (c/6541; HC/Ncfpc); בְּהֵמָ֖ה (929; HNcfsa); לֹ֥א (3808; HTn); תִדְלָחֵֽם (1804; HVqi3fs/Sp3mp)."
+    },
+    {
+      "id": "orig.EZK.32.14",
+      "verseNumber": 14,
+      "text": "אָ֚ז אַשְׁקִ֣יעַ מֵֽימֵיהֶ֔ם וְנַהֲרוֹתָ֖ם כַּשֶּׁ֣מֶן אוֹלִ֑יךְ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ Lematy: אָ֚ז (227 a; HD); אַשְׁקִ֣יעַ (8257; HVhi1cs); מֵֽימֵיהֶ֔ם (4325; HNcmpc/Sp3mp); וְנַהֲרוֹתָ֖ם (c/5104; HC/Ncmpc/Sp3mp); כַּשֶּׁ֣מֶן (k/8081; HRd/Ncmsa); אוֹלִ֑יךְ (3212; HVhi1cs); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    },
+    {
+      "id": "orig.EZK.32.15",
+      "verseNumber": 15,
+      "text": "בְּתִתִּי֩ אֶת־אֶ֨רֶץ מִצְרַ֜יִם שְׁמָמָ֣ה וּנְשַׁמָּ֗ה אֶ֚רֶץ מִמְּלֹאָ֔הּ בְּהַכּוֹתִ֖י אֶת־כָּל־י֣וֹשְׁבֵי בָ֑הּ וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה ׃ Lematy: בְּתִתִּי֩ (b/5414; HR/Vqc/Sp1cs); אֶת (853; HTo); אֶ֨רֶץ (776; HNcbsc); מִצְרַ֜יִם (4714; HNp); שְׁמָמָ֣ה (8077 a; HNcfsa); וּנְשַׁמָּ֗ה (c/8074; HC/VNsfsa); אֶ֚רֶץ (776; HNcbsa); מִמְּלֹאָ֔הּ (m/4393; HR/Ncmsc/Sp3fs); בְּהַכּוֹתִ֖י (b/5221; HR/Vhc/Sp1cs); אֶת (853; HTo); כָּל (3605; HNcmsc); י֣וֹשְׁבֵי (3427; HVqrmpc); בָ֑הּ (b; HR/Sp3fs); וְיָדְע֖וּ (c/3045; HC/Vqq3cp); כִּֽי (3588 a; HC); אֲנִ֥י (589; HPp1cs); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.EZK.32.16",
+      "verseNumber": 16,
+      "text": "קִינָ֥ה הִיא֙ וְק֣וֹנְנ֔וּהָ בְּנ֥וֹת הַגּוֹיִ֖ם תְּקוֹנֵ֣נָּה אוֹתָ֑הּ עַל־מִצְרַ֤יִם וְעַל־כָּל־הֲמוֹנָהּ֙ תְּקוֹנֵ֣נָּה אוֹתָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ פ Lematy: קִינָ֥ה (7015; HNcfsa); הִיא֙ (1931; HPp3fs); וְק֣וֹנְנ֔וּהָ (c/6969; HC/Voq3cp/Sp3fs); בְּנ֥וֹת (1323; HNcfpc); הַגּוֹיִ֖ם (d/1471 a; HTd/Ncmpa); תְּקוֹנֵ֣נָּה (6969; HVoi3fp); אוֹתָ֑הּ (853; HTo/Sp3fs); עַל (5921 a; HR); מִצְרַ֤יִם (4714; HNp); וְעַל (c/5921 a; HC/R); כָּל (3605; HNcmsc); הֲמוֹנָהּ֙ (1995 a; HNcmsc/Sp3fs); תְּקוֹנֵ֣נָּה (6969; HVoi3fp); אוֹתָ֔הּ (853; HTo/Sp3fs); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    },
+    {
+      "id": "orig.EZK.32.17",
+      "verseNumber": 17,
+      "text": "וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בַּחֲמִשָּׁ֥ה עָשָׂ֖ר לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַֽיְהִי֙ (c/1961; HC/Vqw3ms); בִּשְׁתֵּ֣י (b/8147; HR/Acfdc); עֶשְׂרֵ֣ה (6240; HAcfsa); שָׁנָ֔ה (8141; HNcfsa); בַּחֲמִשָּׁ֥ה (b/2568; HR/Acmsa); עָשָׂ֖ר (6240; HAcmsa); לַחֹ֑דֶשׁ (l/2320; HRd/Ncmsa); הָיָ֥ה (1961; HVqp3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.32.18",
+      "verseNumber": 18,
+      "text": "בֶּן־אָדָ֕ם נְהֵ֛ה עַל־הֲמ֥וֹן מִצְרַ֖יִם וְהוֹרִדֵ֑הוּ א֠וֹתָהּ וּבְנ֨וֹת גּוֹיִ֧ם אַדִּרִ֛ם אֶל־אֶ֥רֶץ תַּחְתִּיּ֖וֹת אֶת־י֥וֹרְדֵי בֽוֹר ׃ Lematy: בֶּן (1121 a; HNcmsc); אָדָ֕ם (120; HNcmsa); נְהֵ֛ה (5091; HVqv2ms); עַל (5921 a; HR); הֲמ֥וֹן (1995 a; HNcmsc); מִצְרַ֖יִם (4714; HNp); וְהוֹרִדֵ֑הוּ (c/3381; HC/Vhv2ms/Sp3ms); א֠וֹתָהּ (853; HTo/Sp3fs); וּבְנ֨וֹת (c/1323; HC/Ncfpc); גּוֹיִ֧ם (1471 a; HNcmpa); אַדִּרִ֛ם (117; HAampa); אֶל (413; HR); אֶ֥רֶץ (776; HNcbsa); תַּחְתִּיּ֖וֹת (8482; HAafpa); אֶת (854; HR); י֥וֹרְדֵי (3381; HVqrmpc); בֽוֹר (953 a; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.32.19",
+      "verseNumber": 19,
+      "text": "מִמִּ֖י נָעָ֑מְתָּ רְדָ֥ה וְהָשְׁכְּבָ֖ה אֶת־עֲרֵלִֽים ׃ Lematy: מִמִּ֖י (m/4310; HR/Ti); נָעָ֑מְתָּ (5276; HVqp2ms); רְדָ֥ה (3381; HVqv2ms/Sh); וְהָשְׁכְּבָ֖ה (c/7901; HC/VHv2ms/Sh); אֶת (854; HR); עֲרֵלִֽים (6189; HAampa)."
+    },
+    {
+      "id": "orig.EZK.32.20",
+      "verseNumber": 20,
+      "text": "בְּת֥וֹךְ חַלְלֵי־חֶ֖רֶב יִפֹּ֑לוּ חֶ֣רֶב נִתָּ֔נָה מָשְׁכ֥וּ אוֹתָ֖הּ וְכָל־הֲמוֹנֶֽיהָ ׃ Lematy: בְּת֥וֹךְ (b/8432; HR/Ncmsc); חַלְלֵי (2491 a; HAampc); חֶ֖רֶב (2719; HNcfsa); יִפֹּ֑לוּ (5307; HVqi3mp); חֶ֣רֶב (2719; HNcfsa); נִתָּ֔נָה (5414; HVNp3fs); מָשְׁכ֥וּ (4900; HVqv2mp); אוֹתָ֖הּ (853; HTo/Sp3fs); וְכָל (c/3605; HC/Ncmsc); הֲמוֹנֶֽיהָ (1995 a; HNcmpc/Sp3fs)."
+    },
+    {
+      "id": "orig.EZK.32.21",
+      "verseNumber": 21,
+      "text": "יְדַבְּרוּ־ל֞וֹ אֵלֵ֧י גִבּוֹרִ֛ים מִתּ֥וֹךְ שְׁא֖וֹל אֶת־עֹֽזְרָ֑יו יָֽרְד֛וּ שָׁכְב֥וּ הָעֲרֵלִ֖ים חַלְלֵי־חָֽרֶב ׃ Lematy: יְדַבְּרוּ (1696; HVpi3mp); ל֞וֹ (l; HR/Sp3ms); אֵלֵ֧י (410; HNcmpc); גִבּוֹרִ֛ים (1368; HAampa); מִתּ֥וֹךְ (m/8432; HR/Ncmsc); שְׁא֖וֹל (7585; HNp); אֶת (854; HR); עֹֽזְרָ֑יו (5826; HVqrmpc/Sp3ms); יָֽרְד֛וּ (3381; HVqp3cp); שָׁכְב֥וּ (7901; HVqp3cp); הָעֲרֵלִ֖ים (d/6189; HTd/Aampa); חַלְלֵי (2491 a; HAampc); חָֽרֶב (2719; HNcfsa)."
+    },
+    {
+      "id": "orig.EZK.32.22",
+      "verseNumber": 22,
+      "text": "שָׁ֤ם אַשּׁוּר֙ וְכָל־קְהָלָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרֹתָ֑יו כֻּלָּ֣ם חֲלָלִ֔ים הַנֹּפְלִ֖ים בֶּחָֽרֶב ׃ Lematy: שָׁ֤ם (8033; HD); אַשּׁוּר֙ (804; HNp); וְכָל (c/3605; HC/Ncmsc); קְהָלָ֔הּ (6951; HNcmsc/Sp3fs); סְבִֽיבוֹתָ֖יו (5439; HNcbpc/Sp3ms); קִבְרֹתָ֑יו (6913; HNcmpc/Sp3ms); כֻּלָּ֣ם (3605; HNcmsc/Sp3mp); חֲלָלִ֔ים (2491 a; HAampa); הַנֹּפְלִ֖ים (d/5307; HTd/Vqrmpa); בֶּחָֽרֶב (b/2719; HRd/Ncfsa)."
+    },
+    {
+      "id": "orig.EZK.32.23",
+      "verseNumber": 23,
+      "text": "אֲשֶׁ֨ר נִתְּנ֤וּ קִבְרֹתֶ֨יהָ֙ בְּיַרְכְּתֵי־ב֔וֹר וַיְהִ֣י קְהָלָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֤ם חֲלָלִים֙ נֹפְלִ֣ים בַּחֶ֔רֶב אֲשֶׁר־נָתְנ֥וּ חִתִּ֖ית בְּאֶ֥רֶץ חַיִּֽים ׃ Lematy: אֲשֶׁ֨ר (834 a; HTr); נִתְּנ֤וּ (5414; HVNp3cp); קִבְרֹתֶ֨יהָ֙ (6913; HNcmpc/Sp3fs); בְּיַרְכְּתֵי (b/3411; HR/Ncfdc); ב֔וֹר (953 a; HNcmsa); וַיְהִ֣י (c/1961; HC/Vqw3ms); קְהָלָ֔הּ (6951; HNcmsc/Sp3fs); סְבִיב֖וֹת (5439; HNcbpc); קְבֻרָתָ֑הּ (6900; HNcfsc/Sp3fs); כֻּלָּ֤ם (3605; HNcmsc/Sp3mp); חֲלָלִים֙ (2491 a; HAampa); נֹפְלִ֣ים (5307; HVqrmpa); בַּחֶ֔רֶב (b/2719; HRd/Ncfsa); אֲשֶׁר (834 a; HTr); נָתְנ֥וּ (5414; HVqp3cp); חִתִּ֖ית (2851; HNcfsa); בְּאֶ֥רֶץ (b/776; HR/Ncbsc); חַיִּֽים (2416 a; HAampa)."
+    },
+    {
+      "id": "orig.EZK.32.24",
+      "verseNumber": 24,
+      "text": "שָׁ֤ם עֵילָם֙ וְכָל־הֲמוֹנָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֣ם חֲלָלִים֩ הַנֹּפְלִ֨ים בַּחֶ֜רֶב אֲֽשֶׁר־יָרְד֥וּ עֲרֵלִ֣ים ׀ אֶל־אֶ֣רֶץ תַּחְתִּיּ֗וֹת אֲשֶׁ֨ר נָתְנ֤וּ חִתִּיתָם֙ בְּאֶ֣רֶץ חַיִּ֔ים וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר ׃ Lematy: שָׁ֤ם (8033; HD); עֵילָם֙ (5867 a; HNp); וְכָל (c/3605; HC/Ncmsc); הֲמוֹנָ֔הּ (1995 a; HNcmsc/Sp3fs); סְבִיב֖וֹת (5439; HNcbpc); קְבֻרָתָ֑הּ (6900; HNcfsc/Sp3fs); כֻּלָּ֣ם (3605; HNcmsc/Sp3mp); חֲלָלִים֩ (2491 a; HAampa); הַנֹּפְלִ֨ים (d/5307; HTd/Vqrmpa); בַּחֶ֜רֶב (b/2719; HRd/Ncfsa); אֲֽשֶׁר (834 a; HTr); יָרְד֥וּ (3381; HVqp3cp); עֲרֵלִ֣ים (6189; HAampa); אֶל (413; HR); אֶ֣רֶץ (776; HNcbsa); תַּחְתִּיּ֗וֹת (8482; HAafpa); אֲשֶׁ֨ר (834 a; HTr); נָתְנ֤וּ (5414; HVqp3cp); חִתִּיתָם֙ (2851; HNcfsc/Sp3mp); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); חַיִּ֔ים (2416 a; HAampa); וַיִּשְׂא֥וּ (c/5375; HC/Vqw3mp); כְלִמָּתָ֖ם (3639; HNcfsc/Sp3mp); אֶת (854; HR); י֥וֹרְדֵי (3381; HVqrmpc); בֽוֹר (953 a; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.32.25",
+      "verseNumber": 25,
+      "text": "בְּת֣וֹךְ חֲ֠לָלִים נָתְנ֨וּ מִשְׁכָּ֥ב לָהּ֙ בְּכָל־הֲמוֹנָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרֹתֶ֑הָ כֻּלָּ֣ם עֲרֵלִ֣ים חַלְלֵי־חֶ֡רֶב כִּֽי־נִתַּ֨ן חִתִּיתָ֜ם בְּאֶ֣רֶץ חַיִּ֗ים וַיִּשְׂא֤וּ כְלִמָּתָם֙ אֶת־י֣וֹרְדֵי ב֔וֹר בְּת֥וֹךְ חֲלָלִ֖ים נִתָּֽן ׃ Lematy: בְּת֣וֹךְ (b/8432; HR/Ncmsc); חֲ֠לָלִים (2491 a; HAampa); נָתְנ֨וּ (5414; HVqp3cp); מִשְׁכָּ֥ב (4904; HNcmsa); לָהּ֙ (l; HR/Sp3fs); בְּכָל (b/3605; HR/Ncmsc); הֲמוֹנָ֔הּ (1995 a; HNcmsc/Sp3fs); סְבִֽיבוֹתָ֖יו (5439; HNcbpc/Sp3ms); קִבְרֹתֶ֑הָ (6913; HNcmpc/Sp3fs); כֻּלָּ֣ם (3605; HNcmsc/Sp3mp); עֲרֵלִ֣ים (6189; HAampa); חַלְלֵי (2491 a; HAampc); חֶ֡רֶב (2719; HNcfsa); כִּֽי (3588 a; HC); נִתַּ֨ן (5414; HVNp3ms); חִתִּיתָ֜ם (2851; HNcfsc/Sp3mp); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); חַיִּ֗ים (2416 a; HAampa); וַיִּשְׂא֤וּ (c/5375; HC/Vqw3mp); כְלִמָּתָם֙ (3639; HNcfsc/Sp3mp); אֶת (854; HR); י֣וֹרְדֵי (3381; HVqrmpc); ב֔וֹר (953 a; HNcmsa); בְּת֥וֹךְ (b/8432; HR/Ncmsc); חֲלָלִ֖ים (2491 a; HAampa); נִתָּֽן (5414; HVNrmsa)."
+    },
+    {
+      "id": "orig.EZK.32.26",
+      "verseNumber": 26,
+      "text": "שָׁ֣ם מֶ֤שֶׁךְ תֻּבַל֙ וְכָל־הֲמוֹנָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרוֹתֶ֑יהָ כֻּלָּ֤ם עֲרֵלִים֙ מְחֻ֣לְלֵי חֶ֔רֶב כִּֽי־נָתְנ֥וּ חִתִּיתָ֖ם בְּאֶ֥רֶץ חַיִּֽים ׃ Lematy: שָׁ֣ם (8033; HD); מֶ֤שֶׁךְ (4902; HNp); תֻּבַל֙ (8422; HNp); וְכָל (c/3605; HC/Ncmsc); הֲמוֹנָ֔הּ (1995 a; HNcmsc/Sp3fs); סְבִֽיבוֹתָ֖יו (5439; HNcbpc/Sp3ms); קִבְרוֹתֶ֑יהָ (6913; HNcmpc/Sp3fs); כֻּלָּ֤ם (3605; HNcmsc/Sp3mp); עֲרֵלִים֙ (6189; HAampa); מְחֻ֣לְלֵי (2490 a; HVPsmpc); חֶ֔רֶב (2719; HNcfsa); כִּֽי (3588 a; HC); נָתְנ֥וּ (5414; HVqp3cp); חִתִּיתָ֖ם (2851; HNcfsc/Sp3mp); בְּאֶ֥רֶץ (b/776; HR/Ncbsc); חַיִּֽים (2416 a; HAampa)."
+    },
+    {
+      "id": "orig.EZK.32.27",
+      "verseNumber": 27,
+      "text": "וְלֹ֤א יִשְׁכְּבוּ֙ אֶת־גִּבּוֹרִ֔ים נֹפְלִ֖ים מֵעֲרֵלִ֑ים אֲשֶׁ֣ר יָרְדֽוּ־שְׁא֣וֹל בִּכְלֵֽי־מִלְחַמְתָּם֩ וַיִּתְּנ֨וּ אֶת־חַרְבוֹתָ֜ם תַּ֣חַת רָאשֵׁיהֶ֗ם וַתְּהִ֤י עֲוֺֽנֹתָם֙ עַל־עַצְמוֹתָ֔ם כִּֽי־חִתִּ֥ית גִּבּוֹרִ֖ים בְּאֶ֥רֶץ חַיִּֽים ׃ Lematy: וְלֹ֤א (c/3808; HC/Tn); יִשְׁכְּבוּ֙ (7901; HVqi3mp); אֶת (854; HR); גִּבּוֹרִ֔ים (1368; HAampa); נֹפְלִ֖ים (5307; HVqrmpa); מֵעֲרֵלִ֑ים (m/6189; HR/Aampa); אֲשֶׁ֣ר (834 a; HTr); יָרְדֽוּ (3381; HVqp3cp); שְׁא֣וֹל (7585; HNp); בִּכְלֵֽי (b/3627; HR/Ncmpc); מִלְחַמְתָּם֩ (4421; HNcfsc/Sp3mp); וַיִּתְּנ֨וּ (c/5414; HC/Vqw3mp); אֶת (853; HTo); חַרְבוֹתָ֜ם (2719; HNcfpc/Sp3mp); תַּ֣חַת (8478; HR); רָאשֵׁיהֶ֗ם (7218 a; HNcmpc/Sp3mp); וַתְּהִ֤י (c/1961; HC/Vqw3fs); עֲוֺֽנֹתָם֙ (5771; HNcbpc/Sp3mp); עַל (5921 a; HR); עַצְמוֹתָ֔ם (6106; HNcfpc/Sp3mp); כִּֽי (3588 a; HC); חִתִּ֥ית (2851; HNcfsc); גִּבּוֹרִ֖ים (1368; HAampa); בְּאֶ֥רֶץ (b/776; HR/Ncbsc); חַיִּֽים (2416 a; HAampa)."
+    },
+    {
+      "id": "orig.EZK.32.28",
+      "verseNumber": 28,
+      "text": "וְאַתָּ֗ה בְּת֧וֹךְ עֲרֵלִ֛ים תִּשָּׁבַ֥ר וְתִשְׁכַּ֖ב אֶת־חַלְלֵי־חָֽרֶב ׃ Lematy: וְאַתָּ֗ה (c/859 a; HC/Pp2ms); בְּת֧וֹךְ (b/8432; HR/Ncmsc); עֲרֵלִ֛ים (6189; HAampa); תִּשָּׁבַ֥ר (7665; HVNi2ms); וְתִשְׁכַּ֖ב (c/7901; HC/Vqi2ms); אֶת (854; HR); חַלְלֵי (2491 a; HAampc); חָֽרֶב (2719; HNcfsa)."
+    },
+    {
+      "id": "orig.EZK.32.29",
+      "verseNumber": 29,
+      "text": "שָׁ֣מָּה אֱד֗וֹם מְלָכֶ֨יהָ֙ וְכָל־נְשִׂיאֶ֔יהָ אֲשֶׁר־נִתְּנ֥וּ בִגְבוּרָתָ֖ם אֶת־חַלְלֵי־חָ֑רֶב הֵ֛מָּה אֶת־עֲרֵלִ֥ים יִשְׁכָּ֖בוּ וְאֶת־יֹ֥רְדֵי בֽוֹר ׃ Lematy: שָׁ֣מָּה (8033; HD/Sd); אֱד֗וֹם (123; HNp); מְלָכֶ֨יהָ֙ (4428; HNcmpc/Sp3fs); וְכָל (c/3605; HC/Ncmsc); נְשִׂיאֶ֔יהָ (5387 a; HNcmpc/Sp3fs); אֲשֶׁר (834 a; HTr); נִתְּנ֥וּ (5414; HVNp3cp); בִגְבוּרָתָ֖ם (b/1369; HR/Ncfsc/Sp3mp); אֶת (854; HR); חַלְלֵי (2491 a; HAampc); חָ֑רֶב (2719; HNcfsa); הֵ֛מָּה (1992; HPp3mp); אֶת (854; HR); עֲרֵלִ֥ים (6189; HAampa); יִשְׁכָּ֖בוּ (7901; HVqi3mp); וְאֶת (c/854; HC/R); יֹ֥רְדֵי (3381; HVqrmpc); בֽוֹר (953 a; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.32.30",
+      "verseNumber": 30,
+      "text": "שָׁ֣מָּה נְסִיכֵ֥י צָפ֛וֹן כֻּלָּ֖ם וְכָל־צִֽדֹנִ֑י אֲשֶׁר־יָרְד֣וּ אֶת־חֲלָלִ֗ים בְּחִתִּיתָ֤ם מִגְבֽוּרָתָם֙ בּוֹשִׁ֔ים וַיִּשְׁכְּב֤וּ עֲרֵלִים֙ אֶת־חַלְלֵי־חֶ֔רֶב וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר ׃ Lematy: שָׁ֣מָּה (8033; HD/Sd); נְסִיכֵ֥י (5257 b; HNcmpc); צָפ֛וֹן (6828; HNcfsa); כֻּלָּ֖ם (3605; HNcmsc/Sp3mp); וְכָל (c/3605; HC/Ncmsc); צִֽדֹנִ֑י (6722; HNgmsa); אֲשֶׁר (834 a; HTr); יָרְד֣וּ (3381; HVqp3cp); אֶת (854; HR); חֲלָלִ֗ים (2491 a; HAampa); בְּחִתִּיתָ֤ם (b/2851; HR/Ncfsc/Sp3mp); מִגְבֽוּרָתָם֙ (m/1369; HR/Ncfsc/Sp3mp); בּוֹשִׁ֔ים (954; HVqrmpa); וַיִּשְׁכְּב֤וּ (c/7901; HC/Vqw3mp); עֲרֵלִים֙ (6189; HAampa); אֶת (854; HR); חַלְלֵי (2491 a; HAampc); חֶ֔רֶב (2719; HNcfsa); וַיִּשְׂא֥וּ (c/5375; HC/Vqw3mp); כְלִמָּתָ֖ם (3639; HNcfsc/Sp3mp); אֶת (854; HR); י֥וֹרְדֵי (3381; HVqrmpc); בֽוֹר (953 a; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.32.31",
+      "verseNumber": 31,
+      "text": "אוֹתָם֙ יִרְאֶ֣ה פַרְעֹ֔ה וְנִחַ֖ם עַל־כָּל־[ketiw: המונה] הֲמוֹנ֑וֹ חַלְלֵי־חֶ֨רֶב֙ פַּרְעֹ֣ה וְכָל־חֵיל֔וֹ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ Lematy: אוֹתָם֙ (853; HTo/Sp3mp); יִרְאֶ֣ה (7200; HVqi3ms); פַרְעֹ֔ה (6547; HNp); וְנִחַ֖ם (c/5162; HC/VNq3ms); עַל (5921 a; HR); כָּל (3605; HNcmsc); הֲמוֹנ֑וֹ (1995 a; HNcmsc/Sp3ms) [qere]; חַלְלֵי (2491 a; HAampc); חֶ֨רֶב֙ (2719; HNcfsa); פַּרְעֹ֣ה (6547; HNp); וְכָל (c/3605; HC/Ncmsc); חֵיל֔וֹ (2428; HNcmsc/Sp3ms); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    },
+    {
+      "id": "orig.EZK.32.32",
+      "verseNumber": 32,
+      "text": "כִּֽי־נָתַ֥תִּי אֶת־[ketiw: חתיתו] חִתִּיתִ֖י בְּאֶ֣רֶץ חַיִּ֑ים וְהֻשְׁכַּב֩ בְּת֨וֹךְ עֲרֵלִ֜ים אֶת־חַלְלֵי־חֶ֗רֶב פַּרְעֹה֙ וְכָל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ פ Lematy: כִּֽי (3588 a; HC); נָתַ֥תִּי (5414; HVqp1cs); אֶת (853; HTo); חִתִּיתִ֖י (2851; HNcfsc/Sp1cs) [qere]; בְּאֶ֣רֶץ (b/776; HR/Ncbsc); חַיִּ֑ים (2416 a; HAampa); וְהֻשְׁכַּב֩ (c/7901; HC/VHq3ms); בְּת֨וֹךְ (b/8432; HR/Ncmsc); עֲרֵלִ֜ים (6189; HAampa); אֶת (854; HR); חַלְלֵי (2491 a; HAampc); חֶ֗רֶב (2719; HNcfsa); פַּרְעֹה֙ (6547; HNp); וְכָל (c/3605; HC/Ncmsc); הֲמוֹנֹ֔ה (1995 a; HNcmsc/Sp3ms); נְאֻ֖ם (5002; HNcmsc); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZK.32",
+      "title": "Warstwa Głębia",
+      "text": "- וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בִּשְׁנֵי־עָשָׂ֥ר חֹ֖דֶשׁ בְּאֶחָ֣ד לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset pierwszy) oddano „I stało się w dwunastym roku, w dwunastym miesiącu, pierwszego dnia miesiąca, doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- בֶּן־אָדָ֗ם שָׂ֤א קִינָה֙ עַל־פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרַ֔יִם וְאָמַרְתָּ֣ אֵלָ֔יו כְּפִ֥יר גּוֹיִ֖ם נִדְמֵ֑יתָ וְאַתָּה֙ כַּתַּנִּ֣ים בַּיַּמִּ֔ים וַתָּ֣גַח בְּנַהֲרוֹתֶ֗יךָ וַתִּדְלַח־מַ֨יִם֙ בְּרַגְלֶ֔יךָ וַתִּרְפֹּ֖ס נַהֲרוֹתָֽם ׃ (werset drugi) oddano „Synu człowieczy, podnieś lament nad faraonem, królem Egiptu, i powiedz do niego: Byłeś podobny do młodego lwa narodów, a jesteś jak potwór w morzach; i wybuchałeś w swoich rzekach, i mąciłeś wody swoimi nogami, i deptałeś ich rzeki.” — karta decyzji YELLOW poniżej.\n- כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וּפָרַשְׂתִּ֤י עָלֶ֨יךָ֙ אֶת־רִשְׁתִּ֔י בִּקְהַ֖ל עַמִּ֣ים רַבִּ֑ים וְהֶעֱל֖וּךָ בְּחֶרְמִֽי ׃ (werset trzeci) oddano „Tak mówi Pan PAN: I rozciągnę nad tobą moją sieć w zgromadzeniu licznych ludów, i wyciągną cię moją siecią.” — karta decyzji YELLOW poniżej.\n- וּנְטַשְׁתִּ֣יךָ בָאָ֔רֶץ עַל־פְּנֵ֥י הַשָּׂדֶ֖ה אֲטִילֶ֑ךָ וְהִשְׁכַּנְתִּ֤י עָלֶ֨יךָ֙ כָּל־ע֣וֹף הַשָּׁמַ֔יִם וְהִשְׂבַּעְתִּ֥י מִמְּךָ֖ חַיַּ֥ת כָּל־הָאָֽרֶץ ׃ (werset czwarty) oddano „I porzucę cię na ziemi, na powierzchni pola cię rzucę; i sprawię, że na tobie zamieszkają wszystkie ptaki nieba, i nasycę tobą zwierzęta całej ziemi.” — karta decyzji YELLOW poniżej.\n- וְנָתַתִּ֥י אֶת־בְּשָׂרְךָ֖ עַל־הֶֽהָרִ֑ים וּמִלֵּאתִ֥י הַגֵּאָי֖וֹת רָמוּתֶֽךָ ׃ (werset piąty) oddano „I położę twoje ciało na górach i napełnię doliny twoją wysokością.” — karta decyzji YELLOW poniżej.\n- וְהִשְׁקֵיתִ֨י אֶ֧רֶץ צָפָתְךָ֛ מִדָּמְךָ֖ אֶל־הֶֽהָרִ֑ים וַאֲפִקִ֖ים יִמָּלְא֥וּן מִמֶּֽךָּ ׃ (werset szósty) oddano „I napoję ziemię twoim wylewem, twoją krwią, aż do gór; a koryta będą pełne ciebie.” — karta decyzji YELLOW poniżej.\n- וְכִסֵּיתִ֤י בְכַבּֽוֹתְךָ֙ שָׁמַ֔יִם וְהִקְדַּרְתִּ֖י אֶת־כֹּֽכְבֵיהֶ֑ם שֶׁ֚מֶשׁ בֶּעָנָ֣ן אֲכַסֶּ֔נּוּ וְיָרֵ֖חַ לֹא־יָאִ֥יר אוֹרֽוֹ ׃ (werset siódmy) oddano „I zakryję, gdy cię zgaszę, niebo i przyciemnię jego gwiazdy; słońce zakryję chmurą, a księżyc nie zaświeci swoim światłem.” — karta decyzji YELLOW poniżej.\n- כָּל־מְא֤וֹרֵי אוֹר֙ בַּשָּׁמַ֔יִם אַקְדִּירֵ֖ם עָלֶ֑יךָ וְנָתַ֤תִּי חֹ֨שֶׁךְ֙ עַֽל־אַרְצְךָ֔ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ (werset ósmy) oddano „Wszystkie światła świecące na niebie przyciemnię nad tobą i dam ciemność na twoją ziemię — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- וְהִ֨כְעַסְתִּ֔י לֵ֖ב עַמִּ֣ים רַבִּ֑ים בַּהֲבִיאִ֤י שִׁבְרְךָ֙ בַּגּוֹיִ֔ם עַל־אֲרָצ֖וֹת אֲשֶׁ֥ר לֹֽא־יְדַעְתָּֽם ׃ (werset dziewiąty) oddano „I rozgniewam serce licznych ludów, gdy sprowadzę twoją klęskę między narody, do ziem, których nie znałeś.” — karta decyzji YELLOW poniżej.\n- וַהֲשִׁמּוֹתִ֨י עָלֶ֜יךָ עַמִּ֣ים רַבִּ֗ים וּמַלְכֵיהֶם֙ יִשְׂעֲר֤וּ עָלֶ֨יךָ֙ שַׂ֔עַר בְּעוֹפְפִ֥י חַרְבִּ֖י עַל־פְּנֵיהֶ֑ם וְחָרְד֤וּ לִרְגָעִים֙ אִ֣ישׁ לְנַפְשׁ֔וֹ בְּי֖וֹם מַפַּלְתֶּֽךָ ׃ ס (werset dziesiąty) oddano „I sprawię, że zdumieją się nad tobą liczne ludy, a ich królowie zadrżą z twojego powodu, gdy wymacham moim mieczem przed ich twarzami; i będą drżeć co chwila, każdy o swoją duszę, w dniu twojego upadku.” — karta decyzji YELLOW poniżej.\n- כִּ֛י כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה חֶ֥רֶב מֶֽלֶךְ־בָּבֶ֖ל תְּבוֹאֶֽךָ ׃ (werset jedenasty) oddano „Bo tak mówi Pan PAN: Miecz króla Babilonu przyjdzie na ciebie.” — karta decyzji YELLOW poniżej.\n- בְּחַרְב֤וֹת גִּבּוֹרִים֙ אַפִּ֣יל הֲמוֹנֶ֔ךָ עָרִיצֵ֥י גוֹיִ֖ם כֻּלָּ֑ם וְשָֽׁדְדוּ֙ אֶת־גְּא֣וֹן מִצְרַ֔יִם וְנִשְׁמַ֖ד כָּל־הֲמוֹנָֽהּ ׃ (werset dwunasty) oddano „Mieczami mocarzy powalę twoje mnóstwo; okrutni spośród narodów wszyscy; i zniszczą pychę Egiptu, i zostanie zniszczone całe jego mnóstwo.” — karta decyzji YELLOW poniżej.\n- וְהַֽאֲבַדְתִּי֙ אֶת־כָּל־בְּהֶמְתָּ֔הּ מֵעַ֖ל מַ֣יִם רַבִּ֑ים וְלֹ֨א תִדְלָחֵ֤ם רֶֽגֶל־אָדָם֙ ע֔וֹד וּפַרְס֥וֹת בְּהֵמָ֖ה לֹ֥א תִדְלָחֵֽם ׃ (werset trzynasty) oddano „I wytracę całe jego bydło znad licznych wód, i już nie zmąci ich noga człowieka ani kopyta bydła ich nie zmącą.” — karta decyzji YELLOW poniżej.\n- אָ֚ז אַשְׁקִ֣יעַ מֵֽימֵיהֶ֔ם וְנַהֲרוֹתָ֖ם כַּשֶּׁ֣מֶן אוֹלִ֑יךְ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ (werset czternasty) oddano „Wtedy uspokoję ich wody, a ich rzeki poprowadzę jak oliwę — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- בְּתִתִּי֩ אֶת־אֶ֨רֶץ מִצְרַ֜יִם שְׁמָמָ֣ה וּנְשַׁמָּ֗ה אֶ֚רֶץ מִמְּלֹאָ֔הּ בְּהַכּוֹתִ֖י אֶת־כָּל־י֣וֹשְׁבֵי בָ֑הּ וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה ׃ (werset piętnasty) oddano „Gdy uczynię ziemię Egiptu pustkowiem, a ziemia zostanie ogołocona ze swojej pełni, gdy uderzę wszystkich, którzy w niej mieszkają, poznają, że Ja jestem PAN.” — karta decyzji YELLOW poniżej.\n- קִינָ֥ה הִיא֙ וְק֣וֹנְנ֔וּהָ בְּנ֥וֹת הַגּוֹיִ֖ם תְּקוֹנֵ֣נָּה אוֹתָ֑הּ עַל־מִצְרַ֤יִם וְעַל־כָּל־הֲמוֹנָהּ֙ תְּקוֹנֵ֣נָּה אוֹתָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ פ (werset szesnasty) oddano „To lament i będą go zawodzić; córki narodów będą go zawodzić; nad Egiptem i nad całym jego mnóstwem będą go zawodzić — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בַּחֲמִשָּׁ֥ה עָשָׂ֖ר לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset siedemnasty) oddano „I stało się w dwunastym roku, piętnastego dnia miesiąca, doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- בֶּן־אָדָ֕ם נְהֵ֛ה עַל־הֲמ֥וֹן מִצְרַ֖יִם וְהוֹרִדֵ֑הוּ א֠וֹתָהּ וּבְנ֨וֹת גּוֹיִ֧ם אַדִּרִ֛ם אֶל־אֶ֥רֶץ תַּחְתִּיּ֖וֹת אֶת־י֥וֹרְדֵי בֽוֹר ׃ (werset osiemnasty) oddano „Synu człowieczy, zawodź nad mnóstwem Egiptu i sprowadź je w dół — ją i córki potężnych narodów — do ziemi najniższych miejsc, z tymi, którzy schodzą do dołu.” — karta decyzji YELLOW poniżej.\n- מִמִּ֖י נָעָ֑מְתָּ רְדָ֥ה וְהָשְׁכְּבָ֖ה אֶת־עֲרֵלִֽים ׃ (werset dziewiętnasty) oddano „Od kogo jesteś piękniejszy? Zejdź i połóż się z nieobrzezanymi.” — karta decyzji YELLOW poniżej.\n- בְּת֥וֹךְ חַלְלֵי־חֶ֖רֶב יִפֹּ֑לוּ חֶ֣רֶב נִתָּ֔נָה מָשְׁכ֥וּ אוֹתָ֖הּ וְכָל־הֲמוֹנֶֽיהָ ׃ (werset dwudziesty) oddano „Pośród zabitych mieczem upadną; miecz został dany; pociągnijcie ją i całe jej mnóstwo.” — karta decyzji YELLOW poniżej.\n- יְדַבְּרוּ־ל֞וֹ אֵלֵ֧י גִבּוֹרִ֛ים מִתּ֥וֹךְ שְׁא֖וֹל אֶת־עֹֽזְרָ֑יו יָֽרְד֛וּ שָׁכְב֥וּ הָעֲרֵלִ֖ים חַלְלֵי־חָֽרֶב ׃ (werset dwudziesty pierwszy) oddano „Mocni bohaterowie będą do niego mówić spośród Szeolu, z jego pomocnikami: Zeszli, położyli się nieobrzezani, zabici mieczem.” — karta decyzji YELLOW poniżej.\n- שָׁ֤ם אַשּׁוּר֙ וְכָל־קְהָלָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרֹתָ֑יו כֻּלָּ֣ם חֲלָלִ֔ים הַנֹּפְלִ֖ים בֶּחָֽרֶב ׃ (werset dwudziesty drugi) oddano „Tam Asyria i całe jej zgromadzenie; wokół niego jego groby; wszyscy zabici, którzy upadli od miecza,” — karta decyzji YELLOW poniżej.\n- אֲשֶׁ֨ר נִתְּנ֤וּ קִבְרֹתֶ֨יהָ֙ בְּיַרְכְּתֵי־ב֔וֹר וַיְהִ֣י קְהָלָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֤ם חֲלָלִים֙ נֹפְלִ֣ים בַּחֶ֔רֶב אֲשֶׁר־נָתְנ֥וּ חִתִּ֖ית בְּאֶ֥רֶץ חַיִּֽים ׃ (werset dwudziesty trzeci) oddano „których groby położono w najgłębszych zakątkach dołu, a jej zgromadzenie było wokół jej grobu; wszyscy zabici, którzy upadli od miecza, którzy szerzyli postrach w ziemi żyjących.” — karta decyzji YELLOW poniżej.\n- שָׁ֤ם עֵילָם֙ וְכָל־הֲמוֹנָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֣ם חֲלָלִים֩ הַנֹּפְלִ֨ים בַּחֶ֜רֶב אֲֽשֶׁר־יָרְד֥וּ עֲרֵלִ֣ים ׀ אֶל־אֶ֣רֶץ תַּחְתִּיּ֗וֹת אֲשֶׁ֨ר נָתְנ֤וּ חִתִּיתָם֙ בְּאֶ֣רֶץ חַיִּ֔ים וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר ׃ (werset dwudziesty czwarty) oddano „Tam Elam i całe jego mnóstwo wokół jego grobu; wszyscy zabici, którzy upadli od miecza, którzy zeszli nieobrzezani do ziemi najniższych miejsc, którzy szerzyli swój postrach w ziemi żyjących; i ponieśli swoją hańbę z tymi, którzy schodzą do dołu.” — karta decyzji YELLOW poniżej.\n- בְּת֣וֹךְ חֲ֠לָלִים נָתְנ֨וּ מִשְׁכָּ֥ב לָהּ֙ בְּכָל־הֲמוֹנָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרֹתֶ֑הָ כֻּלָּ֣ם עֲרֵלִ֣ים חַלְלֵי־חֶ֡רֶב כִּֽי־נִתַּ֨ן חִתִּיתָ֜ם בְּאֶ֣רֶץ חַיִּ֗ים וַיִּשְׂא֤וּ כְלִמָּתָם֙ אֶת־י֣וֹרְדֵי ב֔וֹר בְּת֥וֹךְ חֲלָלִ֖ים נִתָּֽן ׃ (werset dwudziesty piąty) oddano „Pośród zabitych położono jej łoże z całym jej mnóstwem; wokół niego jej groby; wszyscy nieobrzezani, zabici mieczem, bo szerzony był ich postrach w ziemi żyjących; i ponieśli swoją hańbę z tymi, którzy schodzą do dołu; pośród zabitych został położony.” — karta decyzji YELLOW poniżej.\n- שָׁ֣ם מֶ֤שֶׁךְ תֻּבַל֙ וְכָל־הֲמוֹנָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרוֹתֶ֑יהָ כֻּלָּ֤ם עֲרֵלִים֙ מְחֻ֣לְלֵי חֶ֔רֶב כִּֽי־נָתְנ֥וּ חִתִּיתָ֖ם בְּאֶ֥רֶץ חַיִּֽים ׃ (werset dwudziesty szósty) oddano „Tam Meszech, Tubal i całe jego mnóstwo; wokół niego jego groby; wszyscy nieobrzezani, przebici mieczem, bo szerzyli swój postrach w ziemi żyjących.” — karta decyzji YELLOW poniżej.\n- וְלֹ֤א יִשְׁכְּבוּ֙ אֶת־גִּבּוֹרִ֔ים נֹפְלִ֖ים מֵעֲרֵלִ֑ים אֲשֶׁ֣ר יָרְדֽוּ־שְׁא֣וֹל בִּכְלֵֽי־מִלְחַמְתָּם֩ וַיִּתְּנ֨וּ אֶת־חַרְבוֹתָ֜ם תַּ֣חַת רָאשֵׁיהֶ֗ם וַתְּהִ֤י עֲוֺֽנֹתָם֙ עַל־עַצְמוֹתָ֔ם כִּֽי־חִתִּ֥ית גִּבּוֹרִ֖ים בְּאֶ֥רֶץ חַיִּֽים ׃ (werset dwudziesty siódmy) oddano „I nie położą się z bohaterami, którzy upadli spośród nieobrzezanych, którzy zeszli do Szeolu ze swoim wojennym rynsztunkiem i położyli swoje miecze pod swoimi głowami, a ich winy są na ich kościach, bo byli postrachem bohaterów w ziemi żyjących.” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֗ה בְּת֧וֹךְ עֲרֵלִ֛ים תִּשָּׁבַ֥ר וְתִשְׁכַּ֖ב אֶת־חַלְלֵי־חָֽרֶב ׃ (werset dwudziesty ósmy) oddano „A ty pośród nieobrzezanych zostaniesz złamany i położysz się z zabitymi mieczem.” — karta decyzji YELLOW poniżej.\n- שָׁ֣מָּה אֱד֗וֹם מְלָכֶ֨יהָ֙ וְכָל־נְשִׂיאֶ֔יהָ אֲשֶׁר־נִתְּנ֥וּ בִגְבוּרָתָ֖ם אֶת־חַלְלֵי־חָ֑רֶב הֵ֛מָּה אֶת־עֲרֵלִ֥ים יִשְׁכָּ֖בוּ וְאֶת־יֹ֥רְדֵי בֽוֹר ׃ (werset dwudziesty dziewiąty) oddano „Tam Edom, jego królowie i wszyscy jego książęta, którzy w swojej potędze zostali położeni z zabitymi mieczem; oni z nieobrzezanymi się położą i z tymi, którzy schodzą do dołu.” — karta decyzji YELLOW poniżej.\n- שָׁ֣מָּה נְסִיכֵ֥י צָפ֛וֹן כֻּלָּ֖ם וְכָל־צִֽדֹנִ֑י אֲשֶׁר־יָרְד֣וּ אֶת־חֲלָלִ֗ים בְּחִתִּיתָ֤ם מִגְבֽוּרָתָם֙ בּוֹשִׁ֔ים וַיִּשְׁכְּב֤וּ עֲרֵלִים֙ אֶת־חַלְלֵי־חֶ֔רֶב וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר ׃ (werset trzydziesty) oddano „Tam książęta północy wszyscy i wszyscy Sydończycy, którzy zeszli z zabitymi, zawstydzeni swoim postrachem przez swoją potęgę; i położyli się nieobrzezani z zabitymi mieczem, i ponieśli swoją hańbę z tymi, którzy schodzą do dołu.” — karta decyzji YELLOW poniżej.\n- אוֹתָם֙ יִרְאֶ֣ה פַרְעֹ֔ה וְנִחַ֖ם עַל־כָּל־[ketiw: המונה] הֲמוֹנ֑וֹ חַלְלֵי־חֶ֨רֶב֙ פַּרְעֹ֣ה וְכָל־חֵיל֔וֹ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ (werset trzydziesty pierwszy) oddano „Ich ujrzy faraon i pocieszy się nad całym swoim mnóstwem; zabici mieczem — faraon i całe jego wojsko — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- כִּֽי־נָתַ֥תִּי אֶת־[ketiw: חתיתו] חִתִּיתִ֖י בְּאֶ֣רֶץ חַיִּ֑ים וְהֻשְׁכַּב֩ בְּת֨וֹךְ עֲרֵלִ֜ים אֶת־חַלְלֵי־חֶ֗רֶב פַּרְעֹה֙ וְכָל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה ׃ פ (werset trzydziesty drugi) oddano „Bo szerzyłem mój postrach w ziemi żyjących; i zostanie położony pośród nieobrzezanych z zabitymi mieczem, faraon i całe jego mnóstwo — wyrocznia Pana PANA.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje trzy razy, a forma יְהוִה (lemat Strong 3069) po אֲדֹנָי siedem razy — oddano je jako PAN, a אֲדֹנָי יְהוִה jako „Pan PAN”. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Dwa miejsca ketiw/qere (wersety trzydziesty pierwszy i trzydziesty drugi).\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — data: dwunasty rok, dwunasty miesiąc, pierwszy dzień (werset pierwszy)\nPropozycja: „I stało się w dwunastym roku, w dwunastym miesiącu, pierwszego dnia miesiąca, doszło do mnie słowo PANA, mówiąc:” (rekomenduję). Alternatywa: „I stało się w roku dwunastym, w miesiącu dwunastym, w pierwszym dniu miesiąca…”. Uzasadnienie: בִּשְׁתֵּי עֶשְׂרֵה שָׁנָה בִּשְׁנֵי־עָשָׂר חֹדֶשׁ בְּאֶחָד לַחֹדֶשׁ — liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 2 — lament; młody lew; potwór w morzach; mącenie wód (werset drugi)\nPropozycja: „podnieś lament nad faraonem, królem Egiptu… Byłeś podobny do młodego lwa narodów, a jesteś jak potwór w morzach; i wybuchałeś w swoich rzekach, i mąciłeś wody swoimi nogami, i deptałeś ich rzeki” (rekomenduję). Alternatywa: „…jesteś jak smok w morzach; i miotałeś się w swoich rzekach…”. Uzasadnienie: שָׂא קִינָה עַל־פַּרְעֹה מֶלֶךְ־מִצְרַיִם… כְּפִיר גּוֹיִם נִדְמֵיתָ וְאַתָּה כַּתַּנִּים בַּיַּמִּים וַתָּגַח בְּנַהֲרוֹתֶיךָ וַתִּדְלַח־מַיִם בְּרַגְלֶיךָ וַתִּרְפֹּס נַהֲרוֹתָם — קִינָה jako „lament”, כְּפִיר jako „młody lew”, תַּנִּים jako „potwór” bez rozstrzygania gatunku; וַתָּגַח jako „wybuchałeś”. Status: YELLOW.\n\n### YELLOW 3 — sieć w zgromadzeniu ludów; wyciągnięcie siecią (werset trzeci)\nPropozycja: „I rozciągnę nad tobą moją sieć w zgromadzeniu licznych ludów, i wyciągną cię moją siecią” (rekomenduję). Alternatywa: „…przy pomocy zgromadzenia licznych ludów…”. Uzasadnienie: וּפָרַשְׂתִּי עָלֶיךָ אֶת־רִשְׁתִּי בִּקְהַל עַמִּים רַבִּים וְהֶעֱלוּךָ בְּחֶרְמִי — dwa słowa na sieć (רֶשֶׁת i חֵרֶם) oddano jednym „sieć”, powtórzenie zachowano. Status: YELLOW.\n\n### YELLOW 4 — porzucenie na polu; ptaki i zwierzęta nasycone (werset czwarty)\nPropozycja: „I porzucę cię na ziemi, na powierzchni pola cię rzucę; i sprawię, że na tobie zamieszkają wszystkie ptaki nieba, i nasycę tobą zwierzęta całej ziemi” (rekomenduję). Alternatywa: „…i sprawię, że na tobie osiądą wszystkie ptaki nieba…”. Uzasadnienie: וּנְטַשְׁתִּיךָ בָאָרֶץ עַל־פְּנֵי הַשָּׂדֶה אֲטִילֶךָ וְהִשְׁכַּנְתִּי עָלֶיךָ כָּל־עוֹף הַשָּׁמַיִם וְהִשְׂבַּעְתִּי מִמְּךָ חַיַּת כָּל־הָאָרֶץ — obraz zachowano bez łagodzenia. Status: YELLOW.\n\n### YELLOW 5 — ciało na górach; doliny i wysokość; wylew krwi; koryta pełne (wersety piąty–szósty)\nPropozycja: „I położę twoje ciało na górach i napełnię doliny twoją wysokością” oraz „I napoję ziemię twoim wylewem, twoją krwią, aż do gór; a koryta będą pełne ciebie” (rekomenduję). Alternatywa: „…i napełnię doliny twoim ogromem” oraz „I napoję ziemię twoją posoką…”. Uzasadnienie: וְנָתַתִּי אֶת־בְּשָׂרְךָ עַל־הֶהָרִים וּמִלֵּאתִי הַגֵּאָיוֹת רָמוּתֶךָ oraz וְהִשְׁקֵיתִי אֶרֶץ צָפָתְךָ מִדָּמְךָ אֶל־הֶהָרִים וַאֲפִקִים יִמָּלְאוּן מִמֶּךָּ — רָמוּתֶךָ jako „twoją wysokością”, צָפָתְךָ jako „twoim wylewem”; oba słowa są rzadkie i oznaczone tą kartą. Status: YELLOW.\n\n### YELLOW 6 — zgaszony; zakryte niebo; słońce i księżyc; światła świecące (wersety siódmy–ósmy)\nPropozycja: „I zakryję, gdy cię zgaszę, niebo i przyciemnię jego gwiazdy; słońce zakryję chmurą, a księżyc nie zaświeci swoim światłem” oraz „Wszystkie światła świecące na niebie przyciemnię nad tobą i dam ciemność na twoją ziemię” (rekomenduję). Alternatywa: „Gdy cię zgaszę, zakryję niebo…”. Uzasadnienie: וְכִסֵּיתִי בְכַבּוֹתְךָ שָׁמַיִם וְהִקְדַּרְתִּי אֶת־כּוֹכְבֵיהֶם שֶׁמֶשׁ בֶּעָנָן אֲכַסֶּנּוּ וְיָרֵחַ לֹא־יָאִיר אוֹרוֹ oraz כָּל־מְאוֹרֵי אוֹר בַּשָּׁמַיִם אַקְדִּירֵם עָלֶיךָ וְנָתַתִּי חֹשֶׁךְ עַל־אַרְצְךָ — negację לֹא zachowano; מְאוֹרֵי אוֹר jako „światła świecące”. Status: YELLOW.\n\n### YELLOW 7 — rozgniewane serca; klęska między narodami; ziemie nieznane (werset dziewiąty)\nPropozycja: „I rozgniewam serce licznych ludów, gdy sprowadzę twoją klęskę między narody, do ziem, których nie znałeś” (rekomenduję). Alternatywa: „…gdy sprowadzę wieść o twojej klęsce między narody…”. Uzasadnienie: וְהִכְעַסְתִּי לֵב עַמִּים רַבִּים בַּהֲבִיאִי שִׁבְרְךָ בַּגּוֹיִם עַל־אֲרָצוֹת אֲשֶׁר לֹא־יְדַעְתָּם — שִׁבְרְךָ jako „twoją klęskę” bez dopisywania „wieści”; negację לֹא zachowano. Status: YELLOW.\n\n### YELLOW 8 — zdumienie ludów; drżenie królów; miecz przed twarzami; każdy o swoją duszę (werset dziesiąty)\nPropozycja: „I sprawię, że zdumieją się nad tobą liczne ludy, a ich królowie zadrżą z twojego powodu, gdy wymacham moim mieczem przed ich twarzami; i będą drżeć co chwila, każdy o swoją duszę, w dniu twojego upadku” (rekomenduję). Alternatywa: „…a ich królom włosy staną dęba z twojego powodu…”. Uzasadnienie: וַהֲשִׁמּוֹתִי עָלֶיךָ עַמִּים רַבִּים וּמַלְכֵיהֶם יִשְׂעֲרוּ עָלֶיךָ שָׂעַר בְּעוֹפְפִי חַרְבִּי עַל־פְּנֵיהֶם וְחָרְדוּ לִרְגָעִים אִישׁ לְנַפְשׁוֹ בְּיוֹם מַפַּלְתֶּךָ — יִשְׂעֲרוּ שָׂעַר jako „zadrżą”; לִרְגָעִים jako „co chwila” jak w rozdziale dwudziestym szóstym; נֶפֶשׁ jako „dusza”. Status: YELLOW.\n\n### YELLOW 9 — miecz Babilonu; miecze mocarzy; pycha Egiptu (wersety jedenasty–dwunasty)\nPropozycja: „Miecz króla Babilonu przyjdzie na ciebie” oraz „Mieczami mocarzy powalę twoje mnóstwo; okrutni spośród narodów wszyscy; i zniszczą pychę Egiptu, i zostanie zniszczone całe jego mnóstwo” (rekomenduję). Alternatywa: „…i spustoszą dumę Egiptu…”. Uzasadnienie: חֶרֶב מֶלֶךְ־בָּבֶל תְּבוֹאֶךָ oraz בְּחַרְבוֹת גִּבּוֹרִים אַפִּיל הֲמוֹנֶךָ עָרִיצֵי גוֹיִם כֻּלָּם וְשָׁדְדוּ אֶת־גְּאוֹן מִצְרַיִם וְנִשְׁמַד כָּל־הֲמוֹנָהּ — גְּאוֹן jako „pycha”; zmianę rodzaju zaimka przy Egipcie zachowano. Status: YELLOW.\n\n### YELLOW 10 — bydło znad wód; noga i kopyta; wody jak oliwa (wersety trzynasty–czternasty)\nPropozycja: „I wytracę całe jego bydło znad licznych wód, i już nie zmąci ich noga człowieka ani kopyta bydła ich nie zmącą” oraz „Wtedy uspokoję ich wody, a ich rzeki poprowadzę jak oliwę” (rekomenduję). Alternatywa: „…Wtedy pozwolę ich wodom osiąść, a ich rzeki popłyną jak oliwa”. Uzasadnienie: וְהַאֲבַדְתִּי אֶת־כָּל־בְּהֶמְתָּהּ מֵעַל מַיִם רַבִּים וְלֹא תִדְלָחֵם רֶגֶל־אָדָם עוֹד וּפַרְסוֹת בְּהֵמָה לֹא תִדְלָחֵם oraz אָז אַשְׁקִיעַ מֵימֵיהֶם וְנַהֲרוֹתָם כַּשֶּׁמֶן אוֹלִיךְ — obie negacje zachowano; אַשְׁקִיעַ jako „uspokoję”. Status: YELLOW.\n\n### YELLOW 11 — pustkowie i pełnia; poznają, że Ja jestem PAN (werset piętnasty)\nPropozycja: „Gdy uczynię ziemię Egiptu pustkowiem, a ziemia zostanie ogołocona ze swojej pełni, gdy uderzę wszystkich, którzy w niej mieszkają, poznają, że Ja jestem PAN” (rekomenduję). Alternatywa: „…a ziemia zostanie pozbawiona wszystkiego, co ją napełnia…”. Uzasadnienie: בְּתִתִּי אֶת־אֶרֶץ מִצְרַיִם שְׁמָמָה וּנְשַׁמָּה אֶרֶץ מִמְּלֹאָהּ בְּהַכּוֹתִי אֶת־כָּל־יוֹשְׁבֵי בָהּ וְיָדְעוּ כִּי־אֲנִי יְהוָה — refren zachowano dosłownie. Status: YELLOW.\n\n### YELLOW 12 — lament zawodzony przez córki narodów (werset szesnasty)\nPropozycja: „To lament i będą go zawodzić; córki narodów będą go zawodzić; nad Egiptem i nad całym jego mnóstwem będą go zawodzić” (rekomenduję). Alternatywa: „To jest pieśń żałobna i będą ją śpiewać…”. Uzasadnienie: קִינָה הִיא וְקוֹנְנוּהָ בְּנוֹת הַגּוֹיִם תְּקוֹנֵנָּה אוֹתָהּ עַל־מִצְרַיִם וְעַל־כָּל־הֲמוֹנָהּ תְּקוֹנֵנָּה אוֹתָהּ — potrójne powtórzenie „będą go zawodzić” zachowano; „córki narodów” dosłownie. Status: YELLOW.\n\n### YELLOW 13 — druga data; piętnasty dzień; miesiąc nienazwany (werset siedemnasty)\nPropozycja: „I stało się w dwunastym roku, piętnastego dnia miesiąca, doszło do mnie słowo PANA, mówiąc:” (rekomenduję). Alternatywa: „I stało się w roku dwunastym, w piętnastym dniu miesiąca…”. Uzasadnienie: וַיְהִי בִּשְׁתֵּי עֶשְׂרֵה שָׁנָה בַּחֲמִשָּׁה עָשָׂר לַחֹדֶשׁ הָיָה דְבַר־יְהוָה אֵלַי לֵאמֹר — numer miesiąca nie jest podany w źródle, więc go nie dopisano; liczby słownie. Status: YELLOW.\n\n### YELLOW 14 — zawodzenie; sprowadzenie w dół; córki potężnych narodów (werset osiemnasty)\nPropozycja: „Synu człowieczy, zawodź nad mnóstwem Egiptu i sprowadź je w dół — ją i córki potężnych narodów — do ziemi najniższych miejsc, z tymi, którzy schodzą do dołu” (rekomenduję). Alternatywa: „…i strąć je do krainy umarłych…”. Uzasadnienie: בֶּן־אָדָם נְהֵה עַל־הֲמוֹן מִצְרַיִם וְהוֹרִדֵהוּ אוֹתָהּ וּבְנוֹת גּוֹיִם אַדִּרִם אֶל־אֶרֶץ תַּחְתִּיּוֹת אֶת־יוֹרְדֵי בוֹר — zmianę zaimka „je — ją” zachowano; אַדִּרִם jako „potężnych”. Status: YELLOW.\n\n### YELLOW 15 — pytanie: od kogo piękniejszy; miecz dany; pociągnijcie ją (wersety dziewiętnasty–dwudziesty)\nPropozycja: „Od kogo jesteś piękniejszy? Zejdź i połóż się z nieobrzezanymi” oraz „Pośród zabitych mieczem upadną; miecz został dany; pociągnijcie ją i całe jej mnóstwo” (rekomenduję). Alternatywa: „Czy jesteś lepszy od innych? Zejdź…” oraz „…wywleczcie ją i całe jej mnóstwo”. Uzasadnienie: מִמִּי נָעָמְתָּ רְדָה וְהָשְׁכְּבָה אֶת־עֲרֵלִים oraz בְּתוֹךְ חַלְלֵי־חֶרֶב יִפֹּלוּ חֶרֶב נִתָּנָה מָשְׁכוּ אוֹתָהּ וְכָל־הֲמוֹנֶיהָ — pytanie zachowano; נָעָמְתָּ jako „jesteś piękniejszy”; מָשְׁכוּ jako „pociągnijcie”. Status: YELLOW.\n\n### YELLOW 16 — mocni bohaterowie spośród Szeolu; pomocnicy (werset dwudziesty pierwszy)\nPropozycja: „Mocni bohaterowie będą do niego mówić spośród Szeolu, z jego pomocnikami: Zeszli, położyli się nieobrzezani, zabici mieczem” (rekomenduję). Alternatywa: „Najpotężniejsi bohaterowie będą do niego mówić z krainy umarłych…”. Uzasadnienie: יְדַבְּרוּ־לוֹ אֵלֵי גִבּוֹרִים מִתּוֹךְ שְׁאוֹל אֶת־עֹזְרָיו יָרְדוּ שָׁכְבוּ הָעֲרֵלִים חַלְלֵי־חָרֶב — אֵלֵי גִבּוֹרִים jako „mocni bohaterowie”; שְׁאוֹל jako „Szeol” bez dopisywania doktryny. Status: YELLOW.\n\n### YELLOW 17 — Asyria i groby; zakątki dołu; postrach w ziemi żyjących (wersety dwudziesty drugi–dwudziesty trzeci)\nPropozycja: „Tam Asyria i całe jej zgromadzenie; wokół niego jego groby; wszyscy zabici, którzy upadli od miecza, których groby położono w najgłębszych zakątkach dołu, a jej zgromadzenie było wokół jej grobu; wszyscy zabici, którzy upadli od miecza, którzy szerzyli postrach w ziemi żyjących” (rekomenduję). Alternatywa: „Tam jest Asyria… których groby są w najgłębszej części grobu…”. Uzasadnienie: שָׁם אַשּׁוּר וְכָל־קְהָלָהּ סְבִיבוֹתָיו קִבְרֹתָיו כֻּלָּם חֲלָלִים הַנֹּפְלִים בֶּחָרֶב אֲשֶׁר נִתְּנוּ קִבְרֹתֶיהָ בְּיַרְכְּתֵי־בוֹר וַיְהִי קְהָלָהּ סְבִיבוֹת קְבֻרָתָהּ כֻּלָּם חֲלָלִים נֹפְלִים בַּחֶרֶב אֲשֶׁר־נָתְנוּ חִתִּית בְּאֶרֶץ חַיִּים — zmiany rodzaju zaimków zachowano; חִתִּית jako „postrach” konsekwentnie w całym rozdziale. Status: YELLOW.\n\n### YELLOW 18 — Elam; hańba z tymi, którzy schodzą do dołu (werset dwudziesty czwarty)\nPropozycja: „Tam Elam i całe jego mnóstwo wokół jego grobu; wszyscy zabici, którzy upadli od miecza, którzy zeszli nieobrzezani do ziemi najniższych miejsc, którzy szerzyli swój postrach w ziemi żyjących; i ponieśli swoją hańbę z tymi, którzy schodzą do dołu” (rekomenduję). Alternatywa: „…i znoszą swoją hańbę…”. Uzasadnienie: שָׁם עֵילָם וְכָל־הֲמוֹנָהּ סְבִיבוֹת קְבֻרָתָהּ כֻּלָּם חֲלָלִים הַנֹּפְלִים בַּחֶרֶב אֲשֶׁר־יָרְדוּ עֲרֵלִים אֶל־אֶרֶץ תַּחְתִּיּוֹת אֲשֶׁר נָתְנוּ חִתִּיתָם בְּאֶרֶץ חַיִּים וַיִּשְׂאוּ כְלִמָּתָם אֶת־יוֹרְדֵי בוֹר — עֵילָם jako „Elam”; כְּלִמָּה jako „hańba”. Status: YELLOW.\n\n### YELLOW 19 — łoże pośród zabitych; został położony (werset dwudziesty piąty)\nPropozycja: „Pośród zabitych położono jej łoże z całym jej mnóstwem; wokół niego jej groby; wszyscy nieobrzezani, zabici mieczem, bo szerzony był ich postrach w ziemi żyjących; i ponieśli swoją hańbę z tymi, którzy schodzą do dołu; pośród zabitych został położony” (rekomenduję). Alternatywa: „…pośród zabitych go położono”. Uzasadnienie: בְּתוֹךְ חֲלָלִים נָתְנוּ מִשְׁכָּב לָהּ בְּכָל־הֲמוֹנָהּ סְבִיבוֹתָיו קִבְרֹתֶהָ כֻּלָּם עֲרֵלִים חַלְלֵי־חֶרֶב כִּי־נִתַּן חִתִּיתָם בְּאֶרֶץ חַיִּים וַיִּשְׂאוּ כְלִמָּתָם אֶת־יוֹרְדֵי בוֹר בְּתוֹךְ חֲלָלִים נִתָּן — מִשְׁכָּב jako „łoże”; końcowe נִתָּן w rodzaju męskim zachowano jako „został położony”. Status: YELLOW.\n\n### YELLOW 20 — Meszech i Tubal; przebici mieczem (werset dwudziesty szósty)\nPropozycja: „Tam Meszech, Tubal i całe jego mnóstwo; wokół niego jego groby; wszyscy nieobrzezani, przebici mieczem, bo szerzyli swój postrach w ziemi żyjących” (rekomenduję). Alternatywa: „Tam Meszech i Tubal…”. Uzasadnienie: שָׁם מֶשֶׁךְ תֻּבַל וְכָל־הֲמוֹנָהּ סְבִיבוֹתָיו קִבְרוֹתֶיהָ כֻּלָּם עֲרֵלִים מְחֻלְלֵי חֶרֶב כִּי־נָתְנוּ חִתִּיתָם בְּאֶרֶץ חַיִּים — מֶשֶׁךְ jako „Meszech”, תֻּבַל jako „Tubal”; מְחֻלְלֵי jako „przebici”. Status: YELLOW.\n\n### YELLOW 21 — nie położą się z bohaterami; miecze pod głowami; winy na kościach (werset dwudziesty siódmy)\nPropozycja: „I nie położą się z bohaterami, którzy upadli spośród nieobrzezanych, którzy zeszli do Szeolu ze swoim wojennym rynsztunkiem i położyli swoje miecze pod swoimi głowami, a ich winy są na ich kościach, bo byli postrachem bohaterów w ziemi żyjących” (rekomenduję). Alternatywa: „…bo postrach bohaterów był w ziemi żyjących”. Uzasadnienie: וְלֹא יִשְׁכְּבוּ אֶת־גִּבּוֹרִים נֹפְלִים מֵעֲרֵלִים אֲשֶׁר יָרְדוּ־שְׁאוֹל בִּכְלֵי־מִלְחַמְתָּם וַיִּתְּנוּ אֶת־חַרְבוֹתָם תַּחַת רָאשֵׁיהֶם וַתְּהִי עֲוֺנוֹתָם עַל־עַצְמוֹתָם כִּי־חִתִּית גִּבּוֹרִים בְּאֶרֶץ חַיִּים — negację וְלֹא zachowano; עֲוֺנוֹתָם jako „ich winy”; ostatnie zdanie bez czasownika oddano „bo byli postrachem bohaterów” i oznaczono tą kartą. Status: YELLOW.\n\n### YELLOW 22 — a ty zostaniesz złamany; Edom i jego książęta (wersety dwudziesty ósmy–dwudziesty dziewiąty)\nPropozycja: „A ty pośród nieobrzezanych zostaniesz złamany i położysz się z zabitymi mieczem” oraz „Tam Edom, jego królowie i wszyscy jego książęta, którzy w swojej potędze zostali położeni z zabitymi mieczem; oni z nieobrzezanymi się położą i z tymi, którzy schodzą do dołu” (rekomenduję). Alternatywa: „…którzy mimo swojej potęgi zostali położeni…”. Uzasadnienie: וְאַתָּה בְּתוֹךְ עֲרֵלִים תִּשָּׁבַר וְתִשְׁכַּב אֶת־חַלְלֵי־חָרֶב oraz שָׁמָּה אֱדוֹם מְלָכֶיהָ וְכָל־נְשִׂיאֶיהָ אֲשֶׁר־נִתְּנוּ בִגְבוּרָתָם אֶת־חַלְלֵי־חָרֶב הֵמָּה אֶת־עֲרֵלִים יִשְׁכָּבוּ וְאֶת־יֹרְדֵי בוֹר — בִּגְבוּרָתָם jako „w swojej potędze” bez dopisywania „mimo”. Status: YELLOW.\n\n### YELLOW 23 — książęta północy; Sydończycy; zawstydzeni postrachem (werset trzydziesty)\nPropozycja: „Tam książęta północy wszyscy i wszyscy Sydończycy, którzy zeszli z zabitymi, zawstydzeni swoim postrachem przez swoją potęgę; i położyli się nieobrzezani z zabitymi mieczem, i ponieśli swoją hańbę z tymi, którzy schodzą do dołu” (rekomenduję). Alternatywa: „…którzy zeszli w hańbie mimo postrachu, jaki szerzyli swoją potęgą…”. Uzasadnienie: שָׁמָּה נְסִיכֵי צָפוֹן כֻּלָּם וְכָל־צִדֹנִי אֲשֶׁר־יָרְדוּ אֶת־חֲלָלִים בְּחִתִּיתָם מִגְּבוּרָתָם בּוֹשִׁים וַיִּשְׁכְּבוּ עֲרֵלִים אֶת־חַלְלֵי־חֶרֶב וַיִּשְׂאוּ כְלִמָּתָם אֶת־יֹרְדֵי בוֹר — נְסִיכֵי jako „książęta”, צִדֹנִי jako „Sydończycy”; składnię בְּחִתִּיתָם מִגְּבוּרָתָם בּוֹשִׁים oddano dosłownie i oznaczono tą kartą. Status: YELLOW.\n\n### YELLOW 24 — ketiw/qere: pocieszy się nad swoim mnóstwem (werset trzydziesty pierwszy)\nPropozycja: „Ich ujrzy faraon i pocieszy się nad całym swoim mnóstwem; zabici mieczem — faraon i całe jego wojsko — wyrocznia Pana PANA” — za qere הֲמוֹנוֹ (rekomenduję). Alternatywa: „…pocieszy się nad całym jej mnóstwem” za ketiw המונה. Uzasadnienie: Miejsce ketiw/qere: ketiw המונה (jej mnóstwo), qere הֲמוֹנוֹ (jego mnóstwo) — Przekład idzie za qere, ketiw odnotowano w Oryginale i tutaj. וְנִחַם עַל־כָּל־הֲמוֹנוֹ jako „i pocieszy się nad całym swoim mnóstwem” bez rozstrzygania, na czym pocieszenie polega. Status: YELLOW.\n\n### YELLOW 25 — ketiw/qere: mój postrach; zostanie położony (werset trzydziesty drugi)\nPropozycja: „Bo szerzyłem mój postrach w ziemi żyjących; i zostanie położony pośród nieobrzezanych z zabitymi mieczem, faraon i całe jego mnóstwo — wyrocznia Pana PANA” — za qere חִתִּיתִי (rekomenduję). Alternatywa: „Bo szerzyłem jego postrach w ziemi żyjących…” za ketiw חתיתו. Uzasadnienie: Miejsce ketiw/qere: ketiw חתיתו (jego postrach), qere חִתִּיתִי (mój postrach) — Przekład idzie za qere, ketiw odnotowano w Oryginale i tutaj. כִּי־נָתַתִּי אֶת־חִתִּיתִי בְּאֶרֶץ חַיִּים וְהֻשְׁכַּב בְּתוֹךְ עֲרֵלִים אֶת־חַלְלֵי־חֶרֶב פַּרְעֹה וְכָל־הֲמוֹנֹה נְאֻם אֲדֹנָי יְהוִה — podmiotem „szerzyłem” jest PAN. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZK.32",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nFaraon mącił wody swoimi nogami jak potwór w morzach, a rozdział kończy się listą narodów, które szerzyły postrach w ziemi żyjących i teraz leżą pośród zabitych. Jedyna „pociecha” faraona to widok innych w tym samym miejscu.\n\nPytania: Czy mącę wody wokół siebie, czy je uspokajam? Czy mój postrach jest moją chwałą? Z kim chcę leżeć — z bohaterami własnej potęgi czy z tymi, którzy ufali PANU?\n\nGest na dziś: uspokój dziś jedne „wody” — zakończ spór, przeproś albo przestań deptać czyjeś rzeki słowem.\n\nModlitwa: PANIE, zgaszony jest każdy potwór, który mąci wody; naucz mnie pokory, zanim ciemność spadnie na moją ziemię. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

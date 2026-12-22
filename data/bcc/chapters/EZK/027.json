@@ -1,0 +1,551 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EZK",
+  "slug": "ezechiela",
+  "bookName": "Księga Ezechiela",
+  "shortRef": "Ez 27",
+  "chapter": 27,
+  "chapterTitle": "Księga Ezechiela — Rozdział 27",
+  "expectedVerseCount": 36,
+  "edition": "bcc-pl",
+  "revision": "0.69.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EZK24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/ezechiela/27/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Lament nad Tyrem",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Okręt doskonałej piękności",
+      "startVerse": 4,
+      "endVerse": 9
+    },
+    {
+      "title": "Wojsko na murach",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Kupcy i towary świata",
+      "startVerse": 12,
+      "endVerse": 24
+    },
+    {
+      "title": "Wiatr wschodni rozbija okręt",
+      "startVerse": 25,
+      "endVerse": 27
+    },
+    {
+      "title": "Płacz żeglarzy",
+      "startVerse": 28,
+      "endVerse": 32
+    },
+    {
+      "title": "Kto jak Tyr?",
+      "startVerse": 33,
+      "endVerse": 36
+    }
+  ],
+  "verses": [
+    {
+      "id": "EZK.27.1",
+      "number": 1,
+      "text": "I doszło do mnie słowo PANA, mówiąc:",
+      "sourceRefs": [
+        "orig.EZK.27.1"
+      ]
+    },
+    {
+      "id": "EZK.27.2",
+      "number": 2,
+      "text": "A ty, synu człowieczy, podnieś lament nad Tyrem",
+      "sourceRefs": [
+        "orig.EZK.27.2"
+      ]
+    },
+    {
+      "id": "EZK.27.3",
+      "number": 3,
+      "text": "i powiedz do Tyru, który mieszka u wejść morza, kupca ludów do wielu wysp: Tak mówi Pan PAN: Tyrze, ty mówiłaś: Ja jestem doskonałej piękności.",
+      "sourceRefs": [
+        "orig.EZK.27.3"
+      ]
+    },
+    {
+      "id": "EZK.27.4",
+      "number": 4,
+      "text": "W sercu mórz są twoje granice; twoi budowniczowie dopełnili twojej piękności.",
+      "sourceRefs": [
+        "orig.EZK.27.4"
+      ]
+    },
+    {
+      "id": "EZK.27.5",
+      "number": 5,
+      "text": "Z cyprysów z Seniru zbudowali dla ciebie wszystkie twoje deski; cedr z Libanu wzięli, aby uczynić dla ciebie maszt.",
+      "sourceRefs": [
+        "orig.EZK.27.5"
+      ]
+    },
+    {
+      "id": "EZK.27.6",
+      "number": 6,
+      "text": "Z dębów Baszanu uczynili twoje wiosła; twój pokład uczynili z kości słoniowej, córki Aszurim, z wysp Kittim.",
+      "sourceRefs": [
+        "orig.EZK.27.6"
+      ]
+    },
+    {
+      "id": "EZK.27.7",
+      "number": 7,
+      "text": "Bisior haftowany z Egiptu był twoim żaglem, aby był dla ciebie znakiem; błękit i purpura z wysp Eliszy były twoim przykryciem.",
+      "sourceRefs": [
+        "orig.EZK.27.7"
+      ]
+    },
+    {
+      "id": "EZK.27.8",
+      "number": 8,
+      "text": "Mieszkańcy Sydonu i Arwadu byli twoimi wioślarzami; twoi mędrcy, Tyrze, byli w tobie, oni byli twoimi sternikami.",
+      "sourceRefs": [
+        "orig.EZK.27.8"
+      ]
+    },
+    {
+      "id": "EZK.27.9",
+      "number": 9,
+      "text": "Starsi Gebalu i jego mędrcy byli w tobie, naprawiający twoje uszkodzenia; wszystkie okręty morza i ich żeglarze byli w tobie, aby handlować twoim towarem.",
+      "sourceRefs": [
+        "orig.EZK.27.9"
+      ]
+    },
+    {
+      "id": "EZK.27.10",
+      "number": 10,
+      "text": "Persja i Lud, i Put byli w twoim wojsku, mężowie twojej wojny; tarczę i hełm zawiesili w tobie; oni dali twoją wspaniałość.",
+      "sourceRefs": [
+        "orig.EZK.27.10"
+      ]
+    },
+    {
+      "id": "EZK.27.11",
+      "number": 11,
+      "text": "Synowie Arwadu i twoje wojsko na twoich murach dokoła, a Gammadowie byli w twoich wieżach; swoje tarcze zawiesili na twoich murach dokoła; oni dopełnili twojej piękności.",
+      "sourceRefs": [
+        "orig.EZK.27.11"
+      ]
+    },
+    {
+      "id": "EZK.27.12",
+      "number": 12,
+      "text": "Tarszisz był twoim kupcem z powodu mnóstwa wszelkiego bogactwa; srebro, żelazo, cynę i ołów dawali za twoje towary.",
+      "sourceRefs": [
+        "orig.EZK.27.12"
+      ]
+    },
+    {
+      "id": "EZK.27.13",
+      "number": 13,
+      "text": "Jawan, Tubal i Meszek, oni byli twoimi kupcami; ludzkie dusze i naczynia miedziane dawali za twój towar.",
+      "sourceRefs": [
+        "orig.EZK.27.13"
+      ]
+    },
+    {
+      "id": "EZK.27.14",
+      "number": 14,
+      "text": "Z domu Togarmy konie, rumaki i muły dawali za twoje towary.",
+      "sourceRefs": [
+        "orig.EZK.27.14"
+      ]
+    },
+    {
+      "id": "EZK.27.15",
+      "number": 15,
+      "text": "Synowie Dedanu byli twoimi kupcami; wiele wysp było targiem twojej ręki; rogi kości słoniowej i heban przynosili jako twój dar.",
+      "sourceRefs": [
+        "orig.EZK.27.15"
+      ]
+    },
+    {
+      "id": "EZK.27.16",
+      "number": 16,
+      "text": "Aram był twoim kupcem z powodu mnóstwa twoich wyrobów; turkus, purpurę, haft, bisior, korale i rubiny dawali za twoje towary.",
+      "sourceRefs": [
+        "orig.EZK.27.16"
+      ]
+    },
+    {
+      "id": "EZK.27.17",
+      "number": 17,
+      "text": "Juda i ziemia Izraela, oni byli twoimi kupcami; pszenicę z Minnitu, Pannag, miód, oliwę i balsam dawali za twój towar.",
+      "sourceRefs": [
+        "orig.EZK.27.17"
+      ]
+    },
+    {
+      "id": "EZK.27.18",
+      "number": 18,
+      "text": "Damaszek był twoim kupcem z powodu mnóstwa twoich wyrobów, z powodu mnóstwa wszelkiego bogactwa; wino z Helbonu i białą wełnę.",
+      "sourceRefs": [
+        "orig.EZK.27.18"
+      ]
+    },
+    {
+      "id": "EZK.27.19",
+      "number": 19,
+      "text": "Wedan i Jawan z Uzalu dawali za twoje towary; żelazo kute, kasja i trzcina były w twoim towarze.",
+      "sourceRefs": [
+        "orig.EZK.27.19"
+      ]
+    },
+    {
+      "id": "EZK.27.20",
+      "number": 20,
+      "text": "Dedan był twoim kupcem w czaprakach do jazdy.",
+      "sourceRefs": [
+        "orig.EZK.27.20"
+      ]
+    },
+    {
+      "id": "EZK.27.21",
+      "number": 21,
+      "text": "Arabia i wszyscy książęta Kedaru, oni byli kupcami twojej ręki; jagnięta, barany i kozły — w nich byli twoimi kupcami.",
+      "sourceRefs": [
+        "orig.EZK.27.21"
+      ]
+    },
+    {
+      "id": "EZK.27.22",
+      "number": 22,
+      "text": "Kupcy Szeby i Raamy, oni byli twoimi kupcami; najlepszymi spośród wszelkich wonności, wszelkim drogim kamieniem i złotem dawali za twoje towary.",
+      "sourceRefs": [
+        "orig.EZK.27.22"
+      ]
+    },
+    {
+      "id": "EZK.27.23",
+      "number": 23,
+      "text": "Haran, Kanne i Eden, kupcy Szeby, Aszur i Kilmad byli twoim kupcem.",
+      "sourceRefs": [
+        "orig.EZK.27.23"
+      ]
+    },
+    {
+      "id": "EZK.27.24",
+      "number": 24,
+      "text": "Oni byli twoimi kupcami w doskonałych rzeczach, w płaszczach błękitnych i haftowanych, i w skrzyniach wielobarwnych tkanin, związanych sznurami i cedrowych, na twoim targu.",
+      "sourceRefs": [
+        "orig.EZK.27.24"
+      ]
+    },
+    {
+      "id": "EZK.27.25",
+      "number": 25,
+      "text": "Okręty Tarszisz były twoimi karawanami dla twojego towaru; i napełniłaś się, i bardzo stałaś się ciężka w sercu mórz.",
+      "sourceRefs": [
+        "orig.EZK.27.25"
+      ]
+    },
+    {
+      "id": "EZK.27.26",
+      "number": 26,
+      "text": "Na wielkie wody zaprowadzili cię twoi wioślarze; wiatr wschodni rozbił cię w sercu mórz.",
+      "sourceRefs": [
+        "orig.EZK.27.26"
+      ]
+    },
+    {
+      "id": "EZK.27.27",
+      "number": 27,
+      "text": "Twoje bogactwo, twoje towary, twój towar, twoi żeglarze i twoi sternicy, naprawiający twoje uszkodzenia i handlujący twoim towarem, i wszyscy mężowie twojej wojny, którzy są w tobie, i całe twoje zgromadzenie, które jest pośród ciebie, wpadną w serce mórz w dniu twojego upadku.",
+      "sourceRefs": [
+        "orig.EZK.27.27"
+      ]
+    },
+    {
+      "id": "EZK.27.28",
+      "number": 28,
+      "text": "Na głos krzyku twoich sterników zadrżą pastwiska.",
+      "sourceRefs": [
+        "orig.EZK.27.28"
+      ]
+    },
+    {
+      "id": "EZK.27.29",
+      "number": 29,
+      "text": "I zejdą ze swoich okrętów wszyscy trzymający wiosło, żeglarze, wszyscy sternicy morza; na ziemi staną.",
+      "sourceRefs": [
+        "orig.EZK.27.29"
+      ]
+    },
+    {
+      "id": "EZK.27.30",
+      "number": 30,
+      "text": "I podniosą nad tobą swoim głosem i będą krzyczeć gorzko, i sypać proch na swoje głowy, w popiele będą się tarzać.",
+      "sourceRefs": [
+        "orig.EZK.27.30"
+      ]
+    },
+    {
+      "id": "EZK.27.31",
+      "number": 31,
+      "text": "I ogolą sobie z powodu ciebie łysinę i przepaszą się worami, i będą płakać nad tobą w goryczy duszy, gorzkim lamentem.",
+      "sourceRefs": [
+        "orig.EZK.27.31"
+      ]
+    },
+    {
+      "id": "EZK.27.32",
+      "number": 32,
+      "text": "I podniosą nad tobą w swoim lamencie lament i będą lamentować nad tobą: Kto jak Tyr, jak zniszczona pośród morza?",
+      "sourceRefs": [
+        "orig.EZK.27.32"
+      ]
+    },
+    {
+      "id": "EZK.27.33",
+      "number": 33,
+      "text": "Gdy wychodziły twoje towary z mórz, nasyciłaś wiele ludów; mnóstwem twojego bogactwa i twoich towarów wzbogaciłaś królów ziemi.",
+      "sourceRefs": [
+        "orig.EZK.27.33"
+      ]
+    },
+    {
+      "id": "EZK.27.34",
+      "number": 34,
+      "text": "W czasie, gdy jesteś rozbita z mórz w głębinach wód, twój towar i całe twoje zgromadzenie pośród ciebie upadły.",
+      "sourceRefs": [
+        "orig.EZK.27.34"
+      ]
+    },
+    {
+      "id": "EZK.27.35",
+      "number": 35,
+      "text": "Wszyscy mieszkańcy wysp zdumieli się nad tobą, a ich królowie bardzo się zlękli, zadrżały ich twarze.",
+      "sourceRefs": [
+        "orig.EZK.27.35"
+      ]
+    },
+    {
+      "id": "EZK.27.36",
+      "number": 36,
+      "text": "Kupcy wśród ludów zagwizdali nad tobą; stałaś się przerażeniem i nie ma cię aż na wieki.",
+      "sourceRefs": [
+        "orig.EZK.27.36"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EZK.27.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ Lematy: וַיְהִ֥י (c/1961; HC/Vqw3ms); דְבַר (1697; HNcmsc); יְהוָ֖ה (3068; HNp); אֵלַ֥י (413; HR/Sp1cs); לֵאמֹֽר (l/559; HR/Vqc)."
+    },
+    {
+      "id": "orig.EZK.27.2",
+      "verseNumber": 2,
+      "text": "וְאַתָּ֣ה בֶן־אָדָ֔ם שָׂ֥א עַל־צֹ֖ר קִינָֽה ׃ Lematy: וְאַתָּ֣ה (c/859 a; HC/Pp2ms); בֶן (1121 a; HNcmsc); אָדָ֔ם (120; HNcmsa); שָׂ֥א (5375; HVqv2ms); עַל (5921 a; HR); צֹ֖ר (6865; HNp); קִינָֽה (7015; HNcfsa)."
+    },
+    {
+      "id": "orig.EZK.27.3",
+      "verseNumber": 3,
+      "text": "וְאָמַרְתָּ֣ לְצ֗וֹר [ketiw: הישבתי] הַיֹּשֶׁ֨בֶת֙ עַל־מְבוֹאֹ֣ת יָ֔ם רֹכֶ֨לֶת֙ הָֽעַמִּ֔ים אֶל־אִיִּ֖ים רַבִּ֑ים כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה צ֕וֹר אַ֣תְּ אָמַ֔רְתְּ אֲנִ֖י כְּלִ֥ילַת יֹֽפִי ׃ Lematy: וְאָמַרְתָּ֣ (c/559; HC/Vqq2ms); לְצ֗וֹר (l/6865; HR/Np); [ketiw: הישבתי] (d/3427; HTd/Vqrfsa); הַיֹּשֶׁ֨בֶת֙ (d/3427; HTd/Vqrfsa); עַל (5921 a; HR); מְבוֹאֹ֣ת (3997; HNcmpc); יָ֔ם (3220; HNcmsa); רֹכֶ֨לֶת֙ (7402; HVqrfsc); הָֽעַמִּ֔ים (d/5971 a; HTd/Ncmpa); אֶל (413; HR); אִיִּ֖ים (339; HNcmpa); רַבִּ֑ים (7227 a; HAampa); כֹּ֤ה (3541; HD); אָמַר֙ (559; HVqp3ms); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֔ה (3069; HNp); צ֕וֹר (6865; HNp); אַ֣תְּ (859 c; HPp2fs); אָמַ֔רְתְּ (559; HVqp2fs); אֲנִ֖י (589; HPp1cs); כְּלִ֥ילַת (3632; HAafsc); יֹֽפִי (3308; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.27.4",
+      "verseNumber": 4,
+      "text": "בְּלֵ֥ב יַמִּ֖ים גְּבוּלָ֑יִךְ בֹּנַ֕יִךְ כָּלְל֖וּ יָפְיֵֽךְ ׃ Lematy: בְּלֵ֥ב (b/3820 a; HR/Ncmsc); יַמִּ֖ים (3220; HNcmpa); גְּבוּלָ֑יִךְ (1366; HNcmpc/Sp2fs); בֹּנַ֕יִךְ (1129; HVqrmpc/Sp2fs); כָּלְל֖וּ (3634; HVqp3cp); יָפְיֵֽךְ (3308; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.5",
+      "verseNumber": 5,
+      "text": "בְּרוֹשִׁ֤ים מִשְּׂנִיר֙ בָּ֣נוּ לָ֔ךְ אֵ֖ת כָּל־לֻֽחֹתָ֑יִם אֶ֤רֶז מִלְּבָנוֹן֙ לָקָ֔חוּ לַעֲשׂ֥וֹת תֹּ֖רֶן עָלָֽיִךְ ׃ Lematy: בְּרוֹשִׁ֤ים (1265; HNcmpa); מִשְּׂנִיר֙ (m/8149; HR/Np); בָּ֣נוּ (1129; HVqp3cp); לָ֔ךְ (l; HR/Sp2fs); אֵ֖ת (853; HTo); כָּל (3605; HNcmsc); לֻֽחֹתָ֑יִם (3871; HNcmda); אֶ֤רֶז (730; HNcmsa); מִלְּבָנוֹן֙ (m/3844; HR/Np); לָקָ֔חוּ (3947; HVqp3cp); לַעֲשׂ֥וֹת (l/6213 a; HR/Vqc); תֹּ֖רֶן (8650; HNcmsa); עָלָֽיִךְ (5921 a; HR/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.6",
+      "verseNumber": 6,
+      "text": "אַלּוֹנִים֙ מִבָּ֔שָׁן עָשׂ֖וּ מִשּׁוֹטָ֑יִךְ קַרְשֵׁ֤ךְ עָֽשׂוּ־שֵׁן֙ בַּת־אֲשֻׁרִ֔ים מֵאִיֵּ֖י [ketiw: כתים] כִּתִּיִּֽים ׃ Lematy: אַלּוֹנִים֙ (437; HNcmpa); מִבָּ֔שָׁן (m/1316; HR/Np); עָשׂ֖וּ (6213 a; HVqp3cp); מִשּׁוֹטָ֑יִךְ (4880 b; HNcmpc/Sp2fs); קַרְשֵׁ֤ךְ (7175; HNcmsc/Sp2fs); עָֽשׂוּ (6213 a; HVqp3cp); שֵׁן֙ (8127; HNcbsa); בַּת (1323; HNcfsc); אֲשֻׁרִ֔ים (839; HNp); מֵאִיֵּ֖י (m/339; HR/Ncmpc); [ketiw: כתים] (3794; HNgmpa); כִּתִּיִּֽים (3794; HNgmpa)."
+    },
+    {
+      "id": "orig.EZK.27.7",
+      "verseNumber": 7,
+      "text": "שֵׁשׁ־בְּרִקְמָ֤ה מִמִּצְרַ֨יִם֙ הָיָ֣ה מִפְרָשֵׂ֔ךְ לִהְי֥וֹת לָ֖ךְ לְנֵ֑ס תְּכֵ֧לֶת וְאַרְגָּמָ֛ן מֵאִיֵּ֥י אֱלִישָׁ֖ה הָיָ֥ה מְכַסֵּֽךְ ׃ Lematy: שֵׁשׁ (8336 b; HAcfsa); בְּרִקְמָ֤ה (b/7553; HR/Ncfsa); מִמִּצְרַ֨יִם֙ (m/4714; HR/Np); הָיָ֣ה (1961; HVqp3ms); מִפְרָשֵׂ֔ךְ (4666; HNcmsc/Sp2fs); לִהְי֥וֹת (l/1961; HR/Vqc); לָ֖ךְ (l; HR/Sp2fs); לְנֵ֑ס (l/5251; HR/Ncmsa); תְּכֵ֧לֶת (8504; HNcfsa); וְאַרְגָּמָ֛ן (c/713; HC/Ncmsa); מֵאִיֵּ֥י (m/339; HR/Ncmpc); אֱלִישָׁ֖ה (473; HNp); הָיָ֥ה (1961; HVqp3ms); מְכַסֵּֽךְ (4374; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.8",
+      "verseNumber": 8,
+      "text": "יֹשְׁבֵ֤י צִידוֹן֙ וְאַרְוַ֔ד הָי֥וּ שָׁטִ֖ים לָ֑ךְ חֲכָמַ֤יִךְ צוֹר֙ הָ֣יוּ בָ֔ךְ הֵ֖מָּה חֹבְלָֽיִךְ ׃ Lematy: יֹשְׁבֵ֤י (3427; HVqrmpc); צִידוֹן֙ (6721; HNp); וְאַרְוַ֔ד (c/719; HC/Np); הָי֥וּ (1961; HVqp3cp); שָׁטִ֖ים (7751 b; HVqrmpa); לָ֑ךְ (l; HR/Sp2fs); חֲכָמַ֤יִךְ (2450; HAampc/Sp2fs); צוֹר֙ (6865; HNp); הָ֣יוּ (1961; HVqp3cp); בָ֔ךְ (b; HR/Sp2fs); הֵ֖מָּה (1992; HPp3mp); חֹבְלָֽיִךְ (2259; HNcmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.9",
+      "verseNumber": 9,
+      "text": "זִקְנֵ֨י גְבַ֤ל וַחֲכָמֶ֨יהָ֙ הָ֣יוּ בָ֔ךְ מַחֲזִיקֵ֖י בִּדְקֵ֑ךְ כָּל־אֳנִיּ֨וֹת הַיָּ֤ם וּמַלָּֽחֵיהֶם֙ הָ֣יוּ בָ֔ךְ לַעֲרֹ֖ב מַעֲרָבֵֽךְ ׃ Lematy: זִקְנֵ֨י (2205; HAampc); גְבַ֤ל (1380; HNp); וַחֲכָמֶ֨יהָ֙ (c/2450; HC/Aampc/Sp3fs); הָ֣יוּ (1961; HVqp3cp); בָ֔ךְ (b; HR/Sp2fs); מַחֲזִיקֵ֖י (2388; HVhrmpc); בִּדְקֵ֑ךְ (919; HNcmsc/Sp2fs); כָּל (3605; HNcmsc); אֳנִיּ֨וֹת (591; HNcfpc); הַיָּ֤ם (d/3220; HTd/Ncmsa); וּמַלָּֽחֵיהֶם֙ (c/4419; HC/Ncmpc/Sp3mp); הָ֣יוּ (1961; HVqp3cp); בָ֔ךְ (b; HR/Sp2fs); לַעֲרֹ֖ב (l/6148; HR/Vqc); מַעֲרָבֵֽךְ (4627; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.10",
+      "verseNumber": 10,
+      "text": "פָּרַ֨ס וְל֤וּד וּפוּט֙ הָי֣וּ בְחֵילֵ֔ךְ אַנְשֵׁ֖י מִלְחַמְתֵּ֑ךְ מָגֵ֤ן וְכוֹבַע֙ תִּלּוּ־בָ֔ךְ הֵ֖מָּה נָתְנ֥וּ הֲדָרֵֽךְ ׃ Lematy: פָּרַ֨ס (6539; HNp); וְל֤וּד (c/3865; HC/Np); וּפוּט֙ (c/6316; HC/Np); הָי֣וּ (1961; HVqp3cp); בְחֵילֵ֔ךְ (b/2428; HR/Ncmsc/Sp2fs); אַנְשֵׁ֖י (376; HNcmpc); מִלְחַמְתֵּ֑ךְ (4421; HNcfsc/Sp2fs); מָגֵ֤ן (4043; HNcbsa); וְכוֹבַע֙ (c/3553; HC/Ncmsa); תִּלּוּ (8518; HVpp3cp); בָ֔ךְ (b; HR/Sp2fs); הֵ֖מָּה (1992; HPp3mp); נָתְנ֥וּ (5414; HVqp3cp); הֲדָרֵֽךְ (1926; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.11",
+      "verseNumber": 11,
+      "text": "בְּנֵ֧י אַרְוַ֣ד וְחֵילֵ֗ךְ עַל־חוֹמוֹתַ֨יִךְ֙ סָבִ֔יב וְגַ֨מָּדִ֔ים בְּמִגְדְּלוֹתַ֖יִךְ הָי֑וּ שִׁלְטֵיהֶ֞ם תִּלּ֤וּ עַל־חוֹמוֹתַ֨יִךְ֙ סָבִ֔יב הֵ֖מָּה כָּלְל֥וּ יָפְיֵֽךְ ׃ Lematy: בְּנֵ֧י (1121 a; HNcmpc); אַרְוַ֣ד (719; HNp); וְחֵילֵ֗ךְ (c/2428; HC/Np); עַל (5921 a; HR); חוֹמוֹתַ֨יִךְ֙ (2346; HNcfpc/Sp2fs); סָבִ֔יב (5439; HNcbsa); וְגַ֨מָּדִ֔ים (c/1575; HC/Np); בְּמִגְדְּלוֹתַ֖יִךְ (b/4026; HR/Ncbpc/Sp2fs); הָי֑וּ (1961; HVqp3cp); שִׁלְטֵיהֶ֞ם (7982; HNcmpc/Sp3mp); תִּלּ֤וּ (8518; HVpp3cp); עַל (5921 a; HR); חוֹמוֹתַ֨יִךְ֙ (2346; HNcfpc/Sp2fs); סָבִ֔יב (5439; HNcbsa); הֵ֖מָּה (1992; HPp3mp); כָּלְל֥וּ (3634; HVqp3cp); יָפְיֵֽךְ (3308; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.12",
+      "verseNumber": 12,
+      "text": "תַּרְשִׁ֥ישׁ סֹחַרְתֵּ֖ךְ מֵרֹ֣ב כָּל־ה֑וֹן בְּכֶ֤סֶף בַּרְזֶל֙ בְּדִ֣יל וְעוֹפֶ֔רֶת נָתְנ֖וּ עִזְבוֹנָֽיִךְ ׃ Lematy: תַּרְשִׁ֥ישׁ (8659; HNp); סֹחַרְתֵּ֖ךְ (5503; HVqrfsc/Sp2fs); מֵרֹ֣ב (m/7230; HR/Ncbsc); כָּל (3605; HNcmsc); ה֑וֹן (1952; HNcmsa); בְּכֶ֤סֶף (b/3701; HR/Ncmsa); בַּרְזֶל֙ (1270; HNcmsa); בְּדִ֣יל (913; HNcmsa); וְעוֹפֶ֔רֶת (c/5777; HC/Ncfsa); נָתְנ֖וּ (5414; HVqp3cp); עִזְבוֹנָֽיִךְ (5801; HNcmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.13",
+      "verseNumber": 13,
+      "text": "יָוָ֤ן תֻּבַל֙ וָמֶ֔שֶׁךְ הֵ֖מָּה רֹֽכְלָ֑יִךְ בְּנֶ֤פֶשׁ אָדָם֙ וּכְלֵ֣י נְחֹ֔שֶׁת נָתְנ֖וּ מַעֲרָבֵֽךְ ׃ Lematy: יָוָ֤ן (3120; HNp); תֻּבַל֙ (8422; HNp); וָמֶ֔שֶׁךְ (c/4902; HC/Np); הֵ֖מָּה (1992; HPp3mp); רֹֽכְלָ֑יִךְ (7402; HVqrmpc/Sp2fs); בְּנֶ֤פֶשׁ (b/5315; HR/Ncbsc); אָדָם֙ (120; HNcmsa); וּכְלֵ֣י (c/3627; HC/Ncmpc); נְחֹ֔שֶׁת (5178 a; HNcfsa); נָתְנ֖וּ (5414; HVqp3cp); מַעֲרָבֵֽךְ (4627; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.14",
+      "verseNumber": 14,
+      "text": "מִבֵּ֖ית תּוֹגַרְמָ֑ה סוּסִ֤ים וּפָֽרָשִׁים֙ וּפְרָדִ֔ים נָתְנ֖וּ עִזְבוֹנָֽיִךְ ׃ Lematy: מִבֵּ֖ית (m/1004 b; HR/Ncmsc); תּוֹגַרְמָ֑ה (8425; HNp); סוּסִ֤ים (5483 b; HNcmpa); וּפָֽרָשִׁים֙ (c/6571 a; HC/Ncmpa); וּפְרָדִ֔ים (c/6505; HC/Ncmpa); נָתְנ֖וּ (5414; HVqp3cp); עִזְבוֹנָֽיִךְ (5801; HNcmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.15",
+      "verseNumber": 15,
+      "text": "בְּנֵ֤י דְדָן֙ רֹֽכְלַ֔יִךְ אִיִּ֥ים רַבִּ֖ים סְחֹרַ֣ת יָדֵ֑ךְ קַרְנ֥וֹת שֵׁן֙ [ketiw: והובנים] וְהָבְנִ֔ים הֵשִׁ֖יבוּ אֶשְׁכָּרֵֽךְ ׃ Lematy: בְּנֵ֤י (1121 a; HNcmpc); דְדָן֙ (1719 b; HNp); רֹֽכְלַ֔יִךְ (7402; HVqrmpc/Sp2fs); אִיִּ֥ים (339; HNcmpa); רַבִּ֖ים (7227 a; HAampa); סְחֹרַ֣ת (5506; HNcfsc); יָדֵ֑ךְ (3027; HNcbsc/Sp2fs); קַרְנ֥וֹת (7161 a; HNcbpc); שֵׁן֙ (8127; HNcbsa); [ketiw: והובנים] (c/1894; HC/Ncmpa); וְהָבְנִ֔ים (c/1894; HC/Ncmpa); הֵשִׁ֖יבוּ (7725; HVhp3cp); אֶשְׁכָּרֵֽךְ (814; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.16",
+      "verseNumber": 16,
+      "text": "אֲרָ֥ם סֹחַרְתֵּ֖ךְ מֵרֹ֣ב מַעֲשָׂ֑יִךְ בְּ֠נֹפֶךְ אַרְגָּמָ֨ן וְרִקְמָ֤ה וּבוּץ֙ וְרָאמֹ֣ת וְכַדְכֹּ֔ד נָתְנ֖וּ בְּעִזְבוֹנָֽיִךְ ׃ Lematy: אֲרָ֥ם (758; HNp); סֹחַרְתֵּ֖ךְ (5503; HVqrfsc/Sp2fs); מֵרֹ֣ב (m/7230; HR/Ncbsc); מַעֲשָׂ֑יִךְ (4639; HNcmpc/Sp2fs); בְּ֠נֹפֶךְ (b/5306; HR/Ncmsa); אַרְגָּמָ֨ן (713; HNcmsa); וְרִקְמָ֤ה (c/7553; HC/Ncfsa); וּבוּץ֙ (c/948; HC/Ncmsa); וְרָאמֹ֣ת (c/7215; HC/Ncfpa); וְכַדְכֹּ֔ד (c/3539; HC/Ncmsa); נָתְנ֖וּ (5414; HVqp3cp); בְּעִזְבוֹנָֽיִךְ (b/5801; HR/Ncmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.17",
+      "verseNumber": 17,
+      "text": "יְהוּדָה֙ וְאֶ֣רֶץ יִשְׂרָאֵ֔ל הֵ֖מָּה רֹכְלָ֑יִךְ בְּחִטֵּ֣י מִ֠נִּית וּפַנַּ֨ג וּדְבַ֤שׁ וָשֶׁ֨מֶן֙ וָצֹ֔רִי נָתְנ֖וּ מַעֲרָבֵֽךְ ׃ Lematy: יְהוּדָה֙ (3063; HNp); וְאֶ֣רֶץ (c/776; HC/Ncbsc); יִשְׂרָאֵ֔ל (3478; HNp); הֵ֖מָּה (1992; HPp3mp); רֹכְלָ֑יִךְ (7402; HVqrmpc/Sp2fs); בְּחִטֵּ֣י (b/2406; HR/Ncfpc); מִ֠נִּית (4511; HNp); וּפַנַּ֨ג (c/6436; HC/Ncmsa); וּדְבַ֤שׁ (c/1706; HC/Ncmsa); וָשֶׁ֨מֶן֙ (c/8081; HC/Ncmsa); וָצֹ֔רִי (c/6875; HC/Ncmsa); נָתְנ֖וּ (5414; HVqp3cp); מַעֲרָבֵֽךְ (4627; HNcmsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.18",
+      "verseNumber": 18,
+      "text": "דַּמֶּ֧שֶׂק סֹחַרְתֵּ֛ךְ בְּרֹ֥ב מַעֲשַׂ֖יִךְ מֵרֹ֣ב כָּל־ה֑וֹן בְּיֵ֥ין חֶלְבּ֖וֹן וְצֶ֥מֶר צָֽחַר ׃ Lematy: דַּמֶּ֧שֶׂק (1834; HNp); סֹחַרְתֵּ֛ךְ (5503; HVqrfsc/Sp2fs); בְּרֹ֥ב (b/7230; HR/Ncbsc); מַעֲשַׂ֖יִךְ (4639; HNcmpc/Sp2fs); מֵרֹ֣ב (m/7230; HR/Ncbsc); כָּל (3605; HNcmsc); ה֑וֹן (1952; HNcmsa); בְּיֵ֥ין (b/3196; HR/Ncmsc); חֶלְבּ֖וֹן (2463; HNp); וְצֶ֥מֶר (c/6785; HC/Ncmsc); צָֽחַר (6713; HNcmsa)."
+    },
+    {
+      "id": "orig.EZK.27.19",
+      "verseNumber": 19,
+      "text": "וְדָ֤ן וְיָוָן֙ מְאוּזָּ֔ל בְּעִזְבוֹנַ֖יִךְ נָתָ֑נּוּ בַּרְזֶ֤ל עָשׁוֹת֙ קִדָּ֣ה וְקָנֶ֔ה בְּמַעֲרָבֵ֖ךְ הָיָֽה ׃ Lematy: וְדָ֤ן (2051; HNp); וְיָוָן֙ (c/3120; HC/Np); מְאוּזָּ֔ל (m/187; HR/Np); בְּעִזְבוֹנַ֖יִךְ (b/5801; HR/Ncmpc/Sp2fs); נָתָ֑נּוּ (5414; HVqp3cp); בַּרְזֶ֤ל (1270; HNcmsa); עָשׁוֹת֙ (6219; HAamsa); קִדָּ֣ה (6916; HNcfsa); וְקָנֶ֔ה (c/7070; HC/Ncmsa); בְּמַעֲרָבֵ֖ךְ (b/4627; HR/Ncmsc/Sp2fs); הָיָֽה (1961; HVqp3ms)."
+    },
+    {
+      "id": "orig.EZK.27.20",
+      "verseNumber": 20,
+      "text": "דְּדָן֙ רֹֽכַלְתֵּ֔ךְ בְבִגְדֵי־חֹ֖פֶשׁ לְרִכְבָּֽה ׃ Lematy: דְּדָן֙ (1719 a; HNp); רֹֽכַלְתֵּ֔ךְ (7402; HVqrfsc/Sp2fs); בְבִגְדֵי (b/899 b; HR/Ncmpc); חֹ֖פֶשׁ (2667; HNcmsa); לְרִכְבָּֽה (l/7396; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.EZK.27.21",
+      "verseNumber": 21,
+      "text": "עֲרַב֙ וְכָל־נְשִׂיאֵ֣י קֵדָ֔ר הֵ֖מָּה סֹחֲרֵ֣י יָדֵ֑ךְ בְּכָרִ֤ים וְאֵילִים֙ וְעַתּוּדִ֔ים בָּ֖ם סֹחֲרָֽיִךְ ׃ Lematy: עֲרַב֙ (6152 b; HNp); וְכָל (c/3605; HC/Ncmsc); נְשִׂיאֵ֣י (5387 a; HNcmpc); קֵדָ֔ר (6938; HNp); הֵ֖מָּה (1992; HPp3mp); סֹחֲרֵ֣י (5503; HVqrmpc); יָדֵ֑ךְ (3027; HNcbsc/Sp2fs); בְּכָרִ֤ים (b/3733 c; HR/Ncmpa); וְאֵילִים֙ (c/352 a; HC/Ncmpa); וְעַתּוּדִ֔ים (c/6260; HC/Ncmpa); בָּ֖ם (b; HR/Sp3mp); סֹחֲרָֽיִךְ (5503; HVqrmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.22",
+      "verseNumber": 22,
+      "text": "רֹכְלֵ֤י שְׁבָא֙ וְרַעְמָ֔ה הֵ֖מָּה רֹכְלָ֑יִךְ בְּרֹ֨אשׁ כָּל־בֹּ֜שֶׂם וּבְכָל־אֶ֤בֶן יְקָרָה֙ וְזָהָ֔ב נָתְנ֖וּ עִזְבוֹנָֽיִךְ ׃ Lematy: רֹכְלֵ֤י (7402; HVqrmpc); שְׁבָא֙ (7614; HNp); וְרַעְמָ֔ה (c/7484; HC/Np); הֵ֖מָּה (1992; HPp3mp); רֹכְלָ֑יִךְ (7402; HVqrmpc/Sp2fs); בְּרֹ֨אשׁ (b/7218 a; HR/Ncmsc); כָּל (3605; HNcmsc); בֹּ֜שֶׂם (1314; HNcmsa); וּבְכָל (c/b/3605; HC/R/Ncmsc); אֶ֤בֶן (68; HNcfsa); יְקָרָה֙ (3368; HAafsa); וְזָהָ֔ב (c/2091; HC/Ncmsa); נָתְנ֖וּ (5414; HVqp3cp); עִזְבוֹנָֽיִךְ (5801; HNcmpc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.23",
+      "verseNumber": 23,
+      "text": "חָרָ֤ן וְכַנֵּה֙ וָעֶ֔דֶן רֹכְלֵ֖י שְׁבָ֑א אַשּׁ֖וּר כִּלְמַ֥ד רֹכַלְתֵּֽךְ ׃ Lematy: חָרָ֤ן (2771 a; HNp); וְכַנֵּה֙ (c/3656; HC/Np); וָעֶ֔דֶן (c/5729; HC/Np); רֹכְלֵ֖י (7402; HVqrmpc); שְׁבָ֑א (7614; HNp); אַשּׁ֖וּר (804; HNp); כִּלְמַ֥ד (3638; HNp); רֹכַלְתֵּֽךְ (7402; HVqrfsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.24",
+      "verseNumber": 24,
+      "text": "הֵ֤מָּה רֹכְלַ֨יִךְ֙ בְּמַכְלֻלִ֔ים בִּגְלוֹמֵי֙ תְּכֵ֣לֶת וְרִקְמָ֔ה וּבְגִנְזֵ֖י בְּרֹמִ֑ים בַּחֲבָלִ֧ים חֲבֻשִׁ֛ים וַאֲרֻזִ֖ים בְּמַרְכֻלְתֵּֽךְ ׃ Lematy: הֵ֤מָּה (1992; HPp3mp); רֹכְלַ֨יִךְ֙ (7402; HVqrmpc/Sp2fs); בְּמַכְלֻלִ֔ים (b/4360; HR/Ncmpa); בִּגְלוֹמֵי֙ (b/1545; HR/Ncmpc); תְּכֵ֣לֶת (8504; HNcfsa); וְרִקְמָ֔ה (c/7553; HC/Ncfsa); וּבְגִנְזֵ֖י (c/b/1595; HC/R/Ncmpc); בְּרֹמִ֑ים (1264; HNcmpa); בַּחֲבָלִ֧ים (b/2256 a; HR/Ncbpa); חֲבֻשִׁ֛ים (2280; HVqsmpa); וַאֲרֻזִ֖ים (c/729; HC/Aampa); בְּמַרְכֻלְתֵּֽךְ (b/4819; HR/Ncfsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.25",
+      "verseNumber": 25,
+      "text": "אֳנִיּ֣וֹת תַּרְשִׁ֔ישׁ שָׁרוֹתַ֖יִךְ מַעֲרָבֵ֑ךְ וַתִּמָּלְאִ֧י וַֽתִּכְבְּדִ֛י מְאֹ֖ד בְּלֵ֥ב־יַמִּֽים ׃ Lematy: אֳנִיּ֣וֹת (591; HNcfpc); תַּרְשִׁ֔ישׁ (8659; HNp); שָׁרוֹתַ֖יִךְ (7788; HVqrfpc/Sp2fs); מַעֲרָבֵ֑ךְ (4627; HNcmsc/Sp2fs); וַתִּמָּלְאִ֧י (c/4390; HC/VNw2fs); וַֽתִּכְבְּדִ֛י (c/3513; HC/Vqw2fs); מְאֹ֖ד (3966; HD); בְּלֵ֥ב (b/3820 a; HR/Ncmsc); יַמִּֽים (3220; HNcmpa)."
+    },
+    {
+      "id": "orig.EZK.27.26",
+      "verseNumber": 26,
+      "text": "בְּמַ֤יִם רַבִּים֙ הֱבִיא֔וּךְ הַשָּׁטִ֖ים אֹתָ֑ךְ ר֚וּחַ הַקָּדִ֔ים שְׁבָרֵ֖ךְ בְּלֵ֥ב יַמִּֽים ׃ Lematy: בְּמַ֤יִם (b/4325; HR/Ncmpa); רַבִּים֙ (7227 a; HAampa); הֱבִיא֔וּךְ (935; HVhp3cp/Sp2fs); הַשָּׁטִ֖ים (d/7751 b; HTd/Vqrmpa); אֹתָ֑ךְ (853; HTo/Sp2fs); ר֚וּחַ (7307; HNcbsc); הַקָּדִ֔ים (d/6921; HTd/Ncmsa); שְׁבָרֵ֖ךְ (7665; HVqp3ms/Sp2fs); בְּלֵ֥ב (b/3820 a; HR/Ncmsc); יַמִּֽים (3220; HNcmpa)."
+    },
+    {
+      "id": "orig.EZK.27.27",
+      "verseNumber": 27,
+      "text": "הוֹנֵךְ֙ וְעִזְבוֹנַ֔יִךְ מַעֲרָבֵ֕ךְ מַלָּחַ֖יִךְ וְחֹבְלָ֑יִךְ מַחֲזִיקֵ֣י בִדְקֵ֣ך וְֽעֹרְבֵ֣י מַ֠עֲרָבֵךְ וְכָל־אַנְשֵׁ֨י מִלְחַמְתֵּ֜ךְ אֲשֶׁר־בָּ֗ךְ וּבְכָל־קְהָלֵךְ֙ אֲשֶׁ֣ר בְּתוֹכֵ֔ךְ יִפְּלוּ֙ בְּלֵ֣ב יַמִּ֔ים בְּי֖וֹם מַפַּלְתֵּֽךְ ׃ Lematy: הוֹנֵךְ֙ (1952; HNcmsc/Sp2fs); וְעִזְבוֹנַ֔יִךְ (c/5801; HC/Ncmpc/Sp2fs); מַעֲרָבֵ֕ךְ (4627; HNcmsc/Sp2fs); מַלָּחַ֖יִךְ (4419; HNcmpc/Sp2fs); וְחֹבְלָ֑יִךְ (c/2259; HC/Ncmpc/Sp2fs); מַחֲזִיקֵ֣י (2388; HVhrmpc); בִדְקֵ֣ך (919; HNcmsc/Sp2fs); וְֽעֹרְבֵ֣י (c/6148; HC/Vqrmpc); מַ֠עֲרָבֵךְ (4627; HNcmsc/Sp2fs); וְכָל (c/3605; HC/Ncmsc); אַנְשֵׁ֨י (376; HNcmpc); מִלְחַמְתֵּ֜ךְ (4421; HNcfsc/Sp2fs); אֲשֶׁר (834 a; HTr); בָּ֗ךְ (b; HR/Sp2fs); וּבְכָל (c/b/3605; HC/R/Ncmsc); קְהָלֵךְ֙ (6951; HNcmsc/Sp2fs); אֲשֶׁ֣ר (834 a; HTr); בְּתוֹכֵ֔ךְ (b/8432; HR/Ncmsc/Sp2fs); יִפְּלוּ֙ (5307; HVqi3mp); בְּלֵ֣ב (b/3820 a; HR/Ncmsc); יַמִּ֔ים (3220; HNcmpa); בְּי֖וֹם (b/3117; HR/Ncmsc); מַפַּלְתֵּֽךְ (4658; HNcfsc/Sp2fs)."
+    },
+    {
+      "id": "orig.EZK.27.28",
+      "verseNumber": 28,
+      "text": "לְק֖וֹל זַעֲקַ֣ת חֹבְלָ֑יִךְ יִרְעֲשׁ֖וּ מִגְרֹשֽׁוֹת ׃ Lematy: לְק֖וֹל (l/6963 a; HR/Ncmsc); זַעֲקַ֣ת (2201; HNcfsc); חֹבְלָ֑יִךְ (2259; HNcmpc/Sp2fs); יִרְעֲשׁ֖וּ (7493; HVqi3mp); מִגְרֹשֽׁוֹת (4054; HNcmpa)."
+    },
+    {
+      "id": "orig.EZK.27.29",
+      "verseNumber": 29,
+      "text": "וְֽיָרְד֞וּ מֵאָנִיּֽוֹתֵיהֶ֗ם כֹּ֚ל תֹּפְשֵׂ֣י מָשׁ֔וֹט מַלָּחִ֕ים כֹּ֖ל חֹבְלֵ֣י הַיָּ֑ם אֶל־הָאָ֖רֶץ יַעֲמֹֽדוּ ׃ Lematy: וְֽיָרְד֞וּ (c/3381; HC/Vqq3cp); מֵאָנִיּֽוֹתֵיהֶ֗ם (m/591; HR/Ncfpc/Sp3mp); כֹּ֚ל (3605; HNcmsc); תֹּפְשֵׂ֣י (8610; HVqrmpc); מָשׁ֔וֹט (4880 a; HNcmsa); מַלָּחִ֕ים (4419; HNcmpa); כֹּ֖ל (3605; HNcmsc); חֹבְלֵ֣י (2259; HNcmpc); הַיָּ֑ם (d/3220; HTd/Ncmsa); אֶל (413; HR); הָאָ֖רֶץ (d/776; HTd/Ncbsa); יַעֲמֹֽדוּ (5975; HVqi3mp)."
+    },
+    {
+      "id": "orig.EZK.27.30",
+      "verseNumber": 30,
+      "text": "וְהִשְׁמִ֤יעוּ עָלַ֨יִךְ֙ בְּקוֹלָ֔ם וְיִזְעֲק֖וּ מָרָ֑ה וְיַעֲל֤וּ עָֽפָר֙ עַל־רָ֣אשֵׁיהֶ֔ם בָּאֵ֖פֶר יִתְפַּלָּֽשׁוּ ׃ Lematy: וְהִשְׁמִ֤יעוּ (c/8085; HC/Vhq3cp); עָלַ֨יִךְ֙ (5921 a; HR/Sp2fs); בְּקוֹלָ֔ם (b/6963 a; HR/Ncmsc/Sp3mp); וְיִזְעֲק֖וּ (c/2199; HC/Vqi3mp); מָרָ֑ה (4751; HAafsa); וְיַעֲל֤וּ (c/5927; HC/Vhi3mp); עָֽפָר֙ (6083; HNcmsa); עַל (5921 a; HR); רָ֣אשֵׁיהֶ֔ם (7218 a; HNcmpc/Sp3mp); בָּאֵ֖פֶר (b/665; HRd/Ncmsa); יִתְפַּלָּֽשׁוּ (6428; HVti3mp)."
+    },
+    {
+      "id": "orig.EZK.27.31",
+      "verseNumber": 31,
+      "text": "וְהִקְרִ֤יחוּ אֵלַ֨יִךְ֙ קָרְחָ֔ה וְחָגְר֖וּ שַׂקִּ֑ים וּבָכ֥וּ אֵלַ֛יִךְ בְּמַר־נֶ֖פֶשׁ מִסְפֵּ֥ד מָֽר ׃ Lematy: וְהִקְרִ֤יחוּ (c/7139; HC/Vhq3cp); אֵלַ֨יִךְ֙ (413; HR/Sp2fs); קָרְחָ֔ה (7144; HNcfsa); וְחָגְר֖וּ (c/2296; HC/Vqq3cp); שַׂקִּ֑ים (8242; HNcmpa); וּבָכ֥וּ (c/1058; HC/Vqq3cp); אֵלַ֛יִךְ (413; HR/Sp2fs); בְּמַר (b/4751; HR/Aamsc); נֶ֖פֶשׁ (5315; HNcbsa); מִסְפֵּ֥ד (4553; HNcmsa); מָֽר (4751; HAamsa)."
+    },
+    {
+      "id": "orig.EZK.27.32",
+      "verseNumber": 32,
+      "text": "וְנָשְׂא֨וּ אֵלַ֤יִךְ בְּנִיהֶם֙ קִינָ֔ה וְקוֹנְנ֖וּ עָלָ֑יִךְ מִ֣י כְצ֔וֹר כְּדֻמָ֖ה בְּת֥וֹךְ הַיָּֽם ׃ Lematy: וְנָשְׂא֨וּ (c/5375; HC/Vqq3cp); אֵלַ֤יִךְ (413; HR/Sp2fs); בְּנִיהֶם֙ (b/5204; HR/Ncmsc/Sp3mp); קִינָ֔ה (7015; HNcfsa); וְקוֹנְנ֖וּ (c/6969; HC/Voq3cp); עָלָ֑יִךְ (5921 a; HR/Sp2fs); מִ֣י (4310; HTi); כְצ֔וֹר (k/6865; HR/Np); כְּדֻמָ֖ה (k/1822; HR/Ncfsa); בְּת֥וֹךְ (b/8432; HR/Ncmsc); הַיָּֽם (d/3220; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.EZK.27.33",
+      "verseNumber": 33,
+      "text": "בְּצֵ֤את עִזְבוֹנַ֨יִךְ֙ מִיַּמִּ֔ים הִשְׂבַּ֖עַתְּ עַמִּ֣ים רַבִּ֑ים בְּרֹ֤ב הוֹנַ֨יִךְ֙ וּמַ֣עֲרָבַ֔יִךְ הֶעֱשַׁ֖רְתְּ מַלְכֵי־אָֽרֶץ ׃ Lematy: בְּצֵ֤את (b/3318; HR/Vqc); עִזְבוֹנַ֨יִךְ֙ (5801; HNcmpc/Sp2fs); מִיַּמִּ֔ים (m/3220; HR/Ncmpa); הִשְׂבַּ֖עַתְּ (7646; HVhp2fs); עַמִּ֣ים (5971 a; HNcmpa); רַבִּ֑ים (7227 a; HAampa); בְּרֹ֤ב (b/7230; HR/Ncbsc); הוֹנַ֨יִךְ֙ (1952; HNcmpc/Sp2fs); וּמַ֣עֲרָבַ֔יִךְ (c/4627; HC/Ncmpc/Sp2fs); הֶעֱשַׁ֖רְתְּ (6238; HVhp2fs); מַלְכֵי (4428; HNcmpc); אָֽרֶץ (776; HNcbsa)."
+    },
+    {
+      "id": "orig.EZK.27.34",
+      "verseNumber": 34,
+      "text": "עֵ֛ת נִשְׁבֶּ֥רֶת מִיַּמִּ֖ים בְּמַֽעֲמַקֵּי־מָ֑יִם מַעֲרָבֵ֥ךְ וְכָל־קְהָלֵ֖ךְ בְּתוֹכֵ֥ךְ נָפָֽלוּ ׃ Lematy: עֵ֛ת (6256; HNcbsc); נִשְׁבֶּ֥רֶת (7665; HVNsfsa); מִיַּמִּ֖ים (m/3220; HR/Ncmpa); בְּמַֽעֲמַקֵּי (b/4615; HR/Ncmpc); מָ֑יִם (4325; HNcmpa); מַעֲרָבֵ֥ךְ (4627; HNcmsc/Sp2fs); וְכָל (c/3605; HC/Ncmsc); קְהָלֵ֖ךְ (6951; HNcmsc/Sp2fs); בְּתוֹכֵ֥ךְ (b/8432; HR/Ncmsc/Sp2fs); נָפָֽלוּ (5307; HVqp3cp)."
+    },
+    {
+      "id": "orig.EZK.27.35",
+      "verseNumber": 35,
+      "text": "כֹּ֚ל יֹשְׁבֵ֣י הָאִיִּ֔ים שָׁמְמ֖וּ עָלָ֑יִךְ וּמַלְכֵיהֶם֙ שָׂ֣עֲרוּ שַׂ֔עַר רָעֲמ֖וּ פָּנִֽים ׃ Lematy: כֹּ֚ל (3605; HNcmsc); יֹשְׁבֵ֣י (3427; HVqrmpc); הָאִיִּ֔ים (d/339; HTd/Ncmpa); שָׁמְמ֖וּ (8074; HVqp3cp); עָלָ֑יִךְ (5921 a; HR/Sp2fs); וּמַלְכֵיהֶם֙ (c/4428; HC/Ncmpc/Sp3mp); שָׂ֣עֲרוּ (8175 a; HVqp3cp); שַׂ֔עַר (8178 a; HNcmsa); רָעֲמ֖וּ (7481; HVqp3cp); פָּנִֽים (6440; HNcbpa)."
+    },
+    {
+      "id": "orig.EZK.27.36",
+      "verseNumber": 36,
+      "text": "סֹֽחֲרִים֙ בָּ֣עַמִּ֔ים שָׁרְק֖וּ עָלָ֑יִךְ בַּלָּה֣וֹת הָיִ֔ית וְאֵינֵ֖ךְ עַד־עוֹלָֽם ׃ ס Lematy: סֹֽחֲרִים֙ (5503; HVqrmpa); בָּ֣עַמִּ֔ים (b/5971 a; HRd/Ncmpa); שָׁרְק֖וּ (8319; HVqp3cp); עָלָ֑יִךְ (5921 a; HR/Sp2fs); בַּלָּה֣וֹת (1091; HNcfpa); הָיִ֔ית (1961; HVqp2fs); וְאֵינֵ֖ךְ (c/369; HC/Tn/Sp2fs); עַד (5704; HR); עוֹלָֽם (5769; HNcmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EZK.27",
+      "title": "Warstwa Głębia",
+      "text": "- וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר ׃ (werset pierwszy) oddano „I doszło do mnie słowo PANA, mówiąc:” — karta decyzji YELLOW poniżej.\n- וְאַתָּ֣ה בֶן־אָדָ֔ם שָׂ֥א עַל־צֹ֖ר קִינָֽה ׃ (werset drugi) oddano „A ty, synu człowieczy, podnieś lament nad Tyrem” — karta decyzji YELLOW poniżej.\n- וְאָמַרְתָּ֣ לְצ֗וֹר [ketiw: הישבתי] הַיֹּשֶׁ֨בֶת֙ עַל־מְבוֹאֹ֣ת יָ֔ם רֹכֶ֨לֶת֙ הָֽעַמִּ֔ים אֶל־אִיִּ֖ים רַבִּ֑ים כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה צ֕וֹר אַ֣תְּ אָמַ֔רְתְּ אֲנִ֖י כְּלִ֥ילַת יֹֽפִי ׃ (werset trzeci) oddano „i powiedz do Tyru, który mieszka u wejść morza, kupca ludów do wielu wysp: Tak mówi Pan PAN: Tyrze, ty mówiłaś: Ja jestem doskonałej piękności.” — karta decyzji YELLOW poniżej.\n- בְּלֵ֥ב יַמִּ֖ים גְּבוּלָ֑יִךְ בֹּנַ֕יִךְ כָּלְל֖וּ יָפְיֵֽךְ ׃ (werset czwarty) oddano „W sercu mórz są twoje granice; twoi budowniczowie dopełnili twojej piękności.” — karta decyzji YELLOW poniżej.\n- בְּרוֹשִׁ֤ים מִשְּׂנִיר֙ בָּ֣נוּ לָ֔ךְ אֵ֖ת כָּל־לֻֽחֹתָ֑יִם אֶ֤רֶז מִלְּבָנוֹן֙ לָקָ֔חוּ לַעֲשׂ֥וֹת תֹּ֖רֶן עָלָֽיִךְ ׃ (werset piąty) oddano „Z cyprysów z Seniru zbudowali dla ciebie wszystkie twoje deski; cedr z Libanu wzięli, aby uczynić dla ciebie maszt.” — karta decyzji YELLOW poniżej.\n- אַלּוֹנִים֙ מִבָּ֔שָׁן עָשׂ֖וּ מִשּׁוֹטָ֑יִךְ קַרְשֵׁ֤ךְ עָֽשׂוּ־שֵׁן֙ בַּת־אֲשֻׁרִ֔ים מֵאִיֵּ֖י [ketiw: כתים] כִּתִּיִּֽים ׃ (werset szósty) oddano „Z dębów Baszanu uczynili twoje wiosła; twój pokład uczynili z kości słoniowej, córki Aszurim, z wysp Kittim.” — karta decyzji YELLOW poniżej.\n- שֵׁשׁ־בְּרִקְמָ֤ה מִמִּצְרַ֨יִם֙ הָיָ֣ה מִפְרָשֵׂ֔ךְ לִהְי֥וֹת לָ֖ךְ לְנֵ֑ס תְּכֵ֧לֶת וְאַרְגָּמָ֛ן מֵאִיֵּ֥י אֱלִישָׁ֖ה הָיָ֥ה מְכַסֵּֽךְ ׃ (werset siódmy) oddano „Bisior haftowany z Egiptu był twoim żaglem, aby był dla ciebie znakiem; błękit i purpura z wysp Eliszy były twoim przykryciem.” — karta decyzji YELLOW poniżej.\n- יֹשְׁבֵ֤י צִידוֹן֙ וְאַרְוַ֔ד הָי֥וּ שָׁטִ֖ים לָ֑ךְ חֲכָמַ֤יִךְ צוֹר֙ הָ֣יוּ בָ֔ךְ הֵ֖מָּה חֹבְלָֽיִךְ ׃ (werset ósmy) oddano „Mieszkańcy Sydonu i Arwadu byli twoimi wioślarzami; twoi mędrcy, Tyrze, byli w tobie, oni byli twoimi sternikami.” — karta decyzji YELLOW poniżej.\n- זִקְנֵ֨י גְבַ֤ל וַחֲכָמֶ֨יהָ֙ הָ֣יוּ בָ֔ךְ מַחֲזִיקֵ֖י בִּדְקֵ֑ךְ כָּל־אֳנִיּ֨וֹת הַיָּ֤ם וּמַלָּֽחֵיהֶם֙ הָ֣יוּ בָ֔ךְ לַעֲרֹ֖ב מַעֲרָבֵֽךְ ׃ (werset dziewiąty) oddano „Starsi Gebalu i jego mędrcy byli w tobie, naprawiający twoje uszkodzenia; wszystkie okręty morza i ich żeglarze byli w tobie, aby handlować twoim towarem.” — karta decyzji YELLOW poniżej.\n- פָּרַ֨ס וְל֤וּד וּפוּט֙ הָי֣וּ בְחֵילֵ֔ךְ אַנְשֵׁ֖י מִלְחַמְתֵּ֑ךְ מָגֵ֤ן וְכוֹבַע֙ תִּלּוּ־בָ֔ךְ הֵ֖מָּה נָתְנ֥וּ הֲדָרֵֽךְ ׃ (werset dziesiąty) oddano „Persja i Lud, i Put byli w twoim wojsku, mężowie twojej wojny; tarczę i hełm zawiesili w tobie; oni dali twoją wspaniałość.” — karta decyzji YELLOW poniżej.\n- בְּנֵ֧י אַרְוַ֣ד וְחֵילֵ֗ךְ עַל־חוֹמוֹתַ֨יִךְ֙ סָבִ֔יב וְגַ֨מָּדִ֔ים בְּמִגְדְּלוֹתַ֖יִךְ הָי֑וּ שִׁלְטֵיהֶ֞ם תִּלּ֤וּ עַל־חוֹמוֹתַ֨יִךְ֙ סָבִ֔יב הֵ֖מָּה כָּלְל֥וּ יָפְיֵֽךְ ׃ (werset jedenasty) oddano „Synowie Arwadu i twoje wojsko na twoich murach dokoła, a Gammadowie byli w twoich wieżach; swoje tarcze zawiesili na twoich murach dokoła; oni dopełnili twojej piękności.” — karta decyzji YELLOW poniżej.\n- תַּרְשִׁ֥ישׁ סֹחַרְתֵּ֖ךְ מֵרֹ֣ב כָּל־ה֑וֹן בְּכֶ֤סֶף בַּרְזֶל֙ בְּדִ֣יל וְעוֹפֶ֔רֶת נָתְנ֖וּ עִזְבוֹנָֽיִךְ ׃ (werset dwunasty) oddano „Tarszisz był twoim kupcem z powodu mnóstwa wszelkiego bogactwa; srebro, żelazo, cynę i ołów dawali za twoje towary.” — karta decyzji YELLOW poniżej.\n- יָוָ֤ן תֻּבַל֙ וָמֶ֔שֶׁךְ הֵ֖מָּה רֹֽכְלָ֑יִךְ בְּנֶ֤פֶשׁ אָדָם֙ וּכְלֵ֣י נְחֹ֔שֶׁת נָתְנ֖וּ מַעֲרָבֵֽךְ ׃ (werset trzynasty) oddano „Jawan, Tubal i Meszek, oni byli twoimi kupcami; ludzkie dusze i naczynia miedziane dawali za twój towar.” — karta decyzji YELLOW poniżej.\n- מִבֵּ֖ית תּוֹגַרְמָ֑ה סוּסִ֤ים וּפָֽרָשִׁים֙ וּפְרָדִ֔ים נָתְנ֖וּ עִזְבוֹנָֽיִךְ ׃ (werset czternasty) oddano „Z domu Togarmy konie, rumaki i muły dawali za twoje towary.” — karta decyzji YELLOW poniżej.\n- בְּנֵ֤י דְדָן֙ רֹֽכְלַ֔יִךְ אִיִּ֥ים רַבִּ֖ים סְחֹרַ֣ת יָדֵ֑ךְ קַרְנ֥וֹת שֵׁן֙ [ketiw: והובנים] וְהָבְנִ֔ים הֵשִׁ֖יבוּ אֶשְׁכָּרֵֽךְ ׃ (werset piętnasty) oddano „Synowie Dedanu byli twoimi kupcami; wiele wysp było targiem twojej ręki; rogi kości słoniowej i heban przynosili jako twój dar.” — karta decyzji YELLOW poniżej.\n- אֲרָ֥ם סֹחַרְתֵּ֖ךְ מֵרֹ֣ב מַעֲשָׂ֑יִךְ בְּ֠נֹפֶךְ אַרְגָּמָ֨ן וְרִקְמָ֤ה וּבוּץ֙ וְרָאמֹ֣ת וְכַדְכֹּ֔ד נָתְנ֖וּ בְּעִזְבוֹנָֽיִךְ ׃ (werset szesnasty) oddano „Aram był twoim kupcem z powodu mnóstwa twoich wyrobów; turkus, purpurę, haft, bisior, korale i rubiny dawali za twoje towary.” — karta decyzji YELLOW poniżej.\n- יְהוּדָה֙ וְאֶ֣רֶץ יִשְׂרָאֵ֔ל הֵ֖מָּה רֹכְלָ֑יִךְ בְּחִטֵּ֣י מִ֠נִּית וּפַנַּ֨ג וּדְבַ֤שׁ וָשֶׁ֨מֶן֙ וָצֹ֔רִי נָתְנ֖וּ מַעֲרָבֵֽךְ ׃ (werset siedemnasty) oddano „Juda i ziemia Izraela, oni byli twoimi kupcami; pszenicę z Minnitu, Pannag, miód, oliwę i balsam dawali za twój towar.” — karta decyzji YELLOW poniżej.\n- דַּמֶּ֧שֶׂק סֹחַרְתֵּ֛ךְ בְּרֹ֥ב מַעֲשַׂ֖יִךְ מֵרֹ֣ב כָּל־ה֑וֹן בְּיֵ֥ין חֶלְבּ֖וֹן וְצֶ֥מֶר צָֽחַר ׃ (werset osiemnasty) oddano „Damaszek był twoim kupcem z powodu mnóstwa twoich wyrobów, z powodu mnóstwa wszelkiego bogactwa; wino z Helbonu i białą wełnę.” — karta decyzji YELLOW poniżej.\n- וְדָ֤ן וְיָוָן֙ מְאוּזָּ֔ל בְּעִזְבוֹנַ֖יִךְ נָתָ֑נּוּ בַּרְזֶ֤ל עָשׁוֹת֙ קִדָּ֣ה וְקָנֶ֔ה בְּמַעֲרָבֵ֖ךְ הָיָֽה ׃ (werset dziewiętnasty) oddano „Wedan i Jawan z Uzalu dawali za twoje towary; żelazo kute, kasja i trzcina były w twoim towarze.” — karta decyzji YELLOW poniżej.\n- דְּדָן֙ רֹֽכַלְתֵּ֔ךְ בְבִגְדֵי־חֹ֖פֶשׁ לְרִכְבָּֽה ׃ (werset dwudziesty) oddano „Dedan był twoim kupcem w czaprakach do jazdy.” — karta decyzji YELLOW poniżej.\n- עֲרַב֙ וְכָל־נְשִׂיאֵ֣י קֵדָ֔ר הֵ֖מָּה סֹחֲרֵ֣י יָדֵ֑ךְ בְּכָרִ֤ים וְאֵילִים֙ וְעַתּוּדִ֔ים בָּ֖ם סֹחֲרָֽיִךְ ׃ (werset dwudziesty pierwszy) oddano „Arabia i wszyscy książęta Kedaru, oni byli kupcami twojej ręki; jagnięta, barany i kozły — w nich byli twoimi kupcami.” — karta decyzji YELLOW poniżej.\n- רֹכְלֵ֤י שְׁבָא֙ וְרַעְמָ֔ה הֵ֖מָּה רֹכְלָ֑יִךְ בְּרֹ֨אשׁ כָּל־בֹּ֜שֶׂם וּבְכָל־אֶ֤בֶן יְקָרָה֙ וְזָהָ֔ב נָתְנ֖וּ עִזְבוֹנָֽיִךְ ׃ (werset dwudziesty drugi) oddano „Kupcy Szeby i Raamy, oni byli twoimi kupcami; najlepszymi spośród wszelkich wonności, wszelkim drogim kamieniem i złotem dawali za twoje towary.” — karta decyzji YELLOW poniżej.\n- חָרָ֤ן וְכַנֵּה֙ וָעֶ֔דֶן רֹכְלֵ֖י שְׁבָ֑א אַשּׁ֖וּר כִּלְמַ֥ד רֹכַלְתֵּֽךְ ׃ (werset dwudziesty trzeci) oddano „Haran, Kanne i Eden, kupcy Szeby, Aszur i Kilmad byli twoim kupcem.” — karta decyzji YELLOW poniżej.\n- הֵ֤מָּה רֹכְלַ֨יִךְ֙ בְּמַכְלֻלִ֔ים בִּגְלוֹמֵי֙ תְּכֵ֣לֶת וְרִקְמָ֔ה וּבְגִנְזֵ֖י בְּרֹמִ֑ים בַּחֲבָלִ֧ים חֲבֻשִׁ֛ים וַאֲרֻזִ֖ים בְּמַרְכֻלְתֵּֽךְ ׃ (werset dwudziesty czwarty) oddano „Oni byli twoimi kupcami w doskonałych rzeczach, w płaszczach błękitnych i haftowanych, i w skrzyniach wielobarwnych tkanin, związanych sznurami i cedrowych, na twoim targu.” — karta decyzji YELLOW poniżej.\n- אֳנִיּ֣וֹת תַּרְשִׁ֔ישׁ שָׁרוֹתַ֖יִךְ מַעֲרָבֵ֑ךְ וַתִּמָּלְאִ֧י וַֽתִּכְבְּדִ֛י מְאֹ֖ד בְּלֵ֥ב־יַמִּֽים ׃ (werset dwudziesty piąty) oddano „Okręty Tarszisz były twoimi karawanami dla twojego towaru; i napełniłaś się, i bardzo stałaś się ciężka w sercu mórz.” — karta decyzji YELLOW poniżej.\n- בְּמַ֤יִם רַבִּים֙ הֱבִיא֔וּךְ הַשָּׁטִ֖ים אֹתָ֑ךְ ר֚וּחַ הַקָּדִ֔ים שְׁבָרֵ֖ךְ בְּלֵ֥ב יַמִּֽים ׃ (werset dwudziesty szósty) oddano „Na wielkie wody zaprowadzili cię twoi wioślarze; wiatr wschodni rozbił cię w sercu mórz.” — karta decyzji YELLOW poniżej.\n- הוֹנֵךְ֙ וְעִזְבוֹנַ֔יִךְ מַעֲרָבֵ֕ךְ מַלָּחַ֖יִךְ וְחֹבְלָ֑יִךְ מַחֲזִיקֵ֣י בִדְקֵ֣ך וְֽעֹרְבֵ֣י מַ֠עֲרָבֵךְ וְכָל־אַנְשֵׁ֨י מִלְחַמְתֵּ֜ךְ אֲשֶׁר־בָּ֗ךְ וּבְכָל־קְהָלֵךְ֙ אֲשֶׁ֣ר בְּתוֹכֵ֔ךְ יִפְּלוּ֙ בְּלֵ֣ב יַמִּ֔ים בְּי֖וֹם מַפַּלְתֵּֽךְ ׃ (werset dwudziesty siódmy) oddano „Twoje bogactwo, twoje towary, twój towar, twoi żeglarze i twoi sternicy, naprawiający twoje uszkodzenia i handlujący twoim towarem, i wszyscy mężowie twojej wojny, którzy są w tobie, i całe twoje zgromadzenie, które jest pośród ciebie, wpadną w serce mórz w dniu twojego upadku.” — karta decyzji YELLOW poniżej.\n- לְק֖וֹל זַעֲקַ֣ת חֹבְלָ֑יִךְ יִרְעֲשׁ֖וּ מִגְרֹשֽׁוֹת ׃ (werset dwudziesty ósmy) oddano „Na głos krzyku twoich sterników zadrżą pastwiska.” — karta decyzji YELLOW poniżej.\n- וְֽיָרְד֞וּ מֵאָנִיּֽוֹתֵיהֶ֗ם כֹּ֚ל תֹּפְשֵׂ֣י מָשׁ֔וֹט מַלָּחִ֕ים כֹּ֖ל חֹבְלֵ֣י הַיָּ֑ם אֶל־הָאָ֖רֶץ יַעֲמֹֽדוּ ׃ (werset dwudziesty dziewiąty) oddano „I zejdą ze swoich okrętów wszyscy trzymający wiosło, żeglarze, wszyscy sternicy morza; na ziemi staną.” — karta decyzji YELLOW poniżej.\n- וְהִשְׁמִ֤יעוּ עָלַ֨יִךְ֙ בְּקוֹלָ֔ם וְיִזְעֲק֖וּ מָרָ֑ה וְיַעֲל֤וּ עָֽפָר֙ עַל־רָ֣אשֵׁיהֶ֔ם בָּאֵ֖פֶר יִתְפַּלָּֽשׁוּ ׃ (werset trzydziesty) oddano „I podniosą nad tobą swoim głosem i będą krzyczeć gorzko, i sypać proch na swoje głowy, w popiele będą się tarzać.” — karta decyzji YELLOW poniżej.\n- וְהִקְרִ֤יחוּ אֵלַ֨יִךְ֙ קָרְחָ֔ה וְחָגְר֖וּ שַׂקִּ֑ים וּבָכ֥וּ אֵלַ֛יִךְ בְּמַר־נֶ֖פֶשׁ מִסְפֵּ֥ד מָֽר ׃ (werset trzydziesty pierwszy) oddano „I ogolą sobie z powodu ciebie łysinę i przepaszą się worami, i będą płakać nad tobą w goryczy duszy, gorzkim lamentem.” — karta decyzji YELLOW poniżej.\n- וְנָשְׂא֨וּ אֵלַ֤יִךְ בְּנִיהֶם֙ קִינָ֔ה וְקוֹנְנ֖וּ עָלָ֑יִךְ מִ֣י כְצ֔וֹר כְּדֻמָ֖ה בְּת֥וֹךְ הַיָּֽם ׃ (werset trzydziesty drugi) oddano „I podniosą nad tobą w swoim lamencie lament i będą lamentować nad tobą: Kto jak Tyr, jak zniszczona pośród morza?” — karta decyzji YELLOW poniżej.\n- בְּצֵ֤את עִזְבוֹנַ֨יִךְ֙ מִיַּמִּ֔ים הִשְׂבַּ֖עַתְּ עַמִּ֣ים רַבִּ֑ים בְּרֹ֤ב הוֹנַ֨יִךְ֙ וּמַ֣עֲרָבַ֔יִךְ הֶעֱשַׁ֖רְתְּ מַלְכֵי־אָֽרֶץ ׃ (werset trzydziesty trzeci) oddano „Gdy wychodziły twoje towary z mórz, nasyciłaś wiele ludów; mnóstwem twojego bogactwa i twoich towarów wzbogaciłaś królów ziemi.” — karta decyzji YELLOW poniżej.\n- עֵ֛ת נִשְׁבֶּ֥רֶת מִיַּמִּ֖ים בְּמַֽעֲמַקֵּי־מָ֑יִם מַעֲרָבֵ֥ךְ וְכָל־קְהָלֵ֖ךְ בְּתוֹכֵ֥ךְ נָפָֽלוּ ׃ (werset trzydziesty czwarty) oddano „W czasie, gdy jesteś rozbita z mórz w głębinach wód, twój towar i całe twoje zgromadzenie pośród ciebie upadły.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ל יֹשְׁבֵ֣י הָאִיִּ֔ים שָׁמְמ֖וּ עָלָ֑יִךְ וּמַלְכֵיהֶם֙ שָׂ֣עֲרוּ שַׂ֔עַר רָעֲמ֖וּ פָּנִֽים ׃ (werset trzydziesty piąty) oddano „Wszyscy mieszkańcy wysp zdumieli się nad tobą, a ich królowie bardzo się zlękli, zadrżały ich twarze.” — karta decyzji YELLOW poniżej.\n- סֹֽחֲרִים֙ בָּ֣עַמִּ֔ים שָׁרְק֖וּ עָלָ֑יִךְ בַּלָּה֣וֹת הָיִ֔ית וְאֵינֵ֖ךְ עַד־עוֹלָֽם ׃ ס (werset trzydziesty szósty) oddano „Kupcy wśród ludów zagwizdali nad tobą; stałaś się przerażeniem i nie ma cię aż na wieki.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje jeden raz, a forma יְהוִה (lemat Strong 3069) po אֲדֹנָי jeden raz — oddano je jako PAN, a אֲדֹנָי יְהוִה jako „Pan PAN”; חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Trzy miejsca ketiw/qere (werset trzeci: ketiw הישבתי, qere הַיֹּשֶׁבֶת; werset szósty: ketiw כתים, qere כִּתִּיִּים; werset piętnasty: ketiw וְהוֹבְנִים, qere וְהָבְנִים).\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — lament; doskonałej piękności; ketiw/qere (wersety pierwszy–trzeci)\nPropozycja: „A ty, synu człowieczy, podnieś lament nad Tyrem” oraz „Tyrze, ty mówiłaś: Ja jestem doskonałej piękności” (rekomenduję). Alternatywa: „Ja jestem w pełni piękna”. Uzasadnienie: וְאַתָּה בֶן־אָדָם שָׂא עַל־צֹר קִינָה oraz אַתְּ אָמַרְתְּ אֲנִי כְּלִילַת יֹפִי — Tyr jest adresowany w rodzaju żeńskim, dlatego „ty mówiłaś”, „napełniłaś się”, „stałaś się”. W wersecie trzecim ketiw הישבתי, qere הַיֹּשֶׁבֶת — Przekład za qere: „który mieszka u wejść morza”; מְבוֹאֹת יָם oddano dosłownie „wejścia morza”, רֹכֶלֶת הָעַמִּים jako „kupca ludów”. Status: YELLOW.\n\n### YELLOW 2 — serce mórz; cyprysy Seniru; cedr Libanu (wersety czwarty–piąty)\nPropozycja: „W sercu mórz są twoje granice” oraz „Z cyprysów z Seniru zbudowali dla ciebie wszystkie twoje deski; cedr z Libanu wzięli, aby uczynić dla ciebie maszt” (rekomenduję). Alternatywa: „Z jodeł z Seniru…”. Uzasadnienie: בְּלֵב יַמִּים גְּבוּלָיִךְ בֹּנַיִךְ כָּלְלוּ יָפְיֵךְ oraz בְּרוֹשִׁים מִשְּׂנִיר בָּנוּ לָךְ אֵת כָּל־לֻחֹתָיִם אֶרֶז מִלְּבָנוֹן לָקָחוּ לַעֲשׂוֹת תֹּרֶן עָלָיִךְ — בְּרוֹשׁ oddano „cyprys”, לֻחֹתָיִם (liczba podwójna) jako „deski” okrętu, תֹּרֶן jako „maszt”. Status: YELLOW.\n\n### YELLOW 3 — dęby Baszanu; kość słoniowa; Kittim; bisior i znak (wersety szósty–siódmy)\nPropozycja: „twój pokład uczynili z kości słoniowej, córki Aszurim, z wysp Kittim” oraz „Bisior haftowany z Egiptu był twoim żaglem, aby był dla ciebie znakiem” (rekomenduję). Alternatywa: „twój pokład wyłożyli kością słoniową z wysp Kittim” oraz „aby był dla ciebie chorągwią”. Uzasadnienie: אַלּוֹנִים מִבָּשָׁן עָשׂוּ מִשּׁוֹטָיִךְ קַרְשֵׁךְ עָשׂוּ־שֵׁן בַּת־אֲשֻׁרִים מֵאִיֵּי כִּתִּיִּים — שֵׁן בַּת־אֲשֻׁרִים zachowano dosłownie, bez rozstrzygania, czym jest „córka Aszurim”; ketiw כתים, qere כִּתִּיִּים — Przekład za qere „Kittim”. שֵׁשׁ בְּרִקְמָה מִמִּצְרַיִם הָיָה מִפְרָשֵׂךְ לִהְיוֹת לָךְ לְנֵס — נֵס jako „znak”, מְכַסֵּךְ jako „twoje przykrycie”. Status: YELLOW.\n\n### YELLOW 4 — wioślarze, sternicy, naprawiający uszkodzenia (wersety ósmy–dziewiąty)\nPropozycja: „twoi mędrcy, Tyrze, byli w tobie, oni byli twoimi sternikami” oraz „naprawiający twoje uszkodzenia… aby handlować twoim towarem” (rekomenduję). Alternatywa: „oni byli twoimi pilotami” oraz „uszczelniający twoje pęknięcia”. Uzasadnienie: יֹשְׁבֵי צִידוֹן וְאַרְוַד הָיוּ שָׁטִים לָךְ חֲכָמַיִךְ צוֹר הָיוּ בָךְ הֵמָּה חֹבְלָיִךְ oraz מַחֲזִיקֵי בִּדְקֵךְ… לַעֲרֹב מַעֲרָבֵךְ — שָׁטִים jako „wioślarze”, חֹבְלִים jako „sternicy”, בֶּדֶק jako „uszkodzenie”, מַעֲרָב jako „towar” (w całym rozdziale konsekwentnie). Status: YELLOW.\n\n### YELLOW 5 — wojsko, tarcze i hełm; Gammadowie (wersety dziesiąty–jedenasty)\nPropozycja: „Persja i Lud, i Put byli w twoim wojsku, mężowie twojej wojny; tarczę i hełm zawiesili w tobie; oni dali twoją wspaniałość” (rekomenduję). Alternatywa: „oni przydali ci blasku”. Uzasadnienie: פָּרַס וְלוּד וּפוּט הָיוּ בְחֵילֵךְ אַנְשֵׁי מִלְחַמְתֵּךְ מָגֵן וְכוֹבַע תִּלּוּ בָךְ הֵמָּה נָתְנוּ הֲדָרֵךְ — חֵיל jako „wojsko”, הָדָר jako „wspaniałość”. W wersecie jedenastym וְחֵילֵךְ ma w morfologii źródła oznaczenie nazwy własnej, lecz lemat wskazuje „wojsko” — tak oddano; גַּמָּדִים jako „Gammadowie”, bez dopisywania, kim byli. Status: YELLOW.\n\n### YELLOW 6 — Tarszisz; ludzkie dusze; konie i muły (wersety dwunasty–czternasty)\nPropozycja: „ludzkie dusze i naczynia miedziane dawali za twój towar” oraz „Z domu Togarmy konie, rumaki i muły dawali za twoje towary” (rekomenduję). Alternatywa: „niewolników i naczynia z brązu…”. Uzasadnienie: תַּרְשִׁישׁ סֹחַרְתֵּךְ מֵרֹב כָּל־הוֹן בְּכֶסֶף בַּרְזֶל בְּדִיל וְעוֹפֶרֶת נָתְנוּ עִזְבוֹנָיִךְ oraz בְּנֶפֶשׁ אָדָם וּכְלֵי נְחֹשֶׁת נָתְנוּ מַעֲרָבֵךְ — נֶפֶשׁ אָדָם zachowano dosłownie „ludzkie dusze”, bez zamiany na „niewolnicy”, której źródło nie nazywa; נְחֹשֶׁת jako „miedź”, עִזְבוֹנִים jako „towary”. פָּרָשִׁים w wersecie czternastym oddano „rumaki”, by odróżnić od סוּסִים „konie”. Status: YELLOW.\n\n### YELLOW 7 — Dedan; heban; ketiw/qere; kamienie Aramu (wersety piętnasty–szesnasty)\nPropozycja: „rogi kości słoniowej i heban przynosili jako twój dar” oraz „turkus, purpurę, haft, bisior, korale i rubiny dawali za twoje towary” (rekomenduję). Alternatywa: „przynosili ci w darze” oraz inne nazwy kamieni. Uzasadnienie: בְּנֵי דְדָן רֹכְלַיִךְ אִיִּים רַבִּים סְחֹרַת יָדֵךְ קַרְנוֹת שֵׁן וְהָבְנִים הֵשִׁיבוּ אֶשְׁכָּרֵךְ — ketiw וְהוֹבְנִים (zapis ו/הובנים), qere וְהָבְנִים — Przekład za qere „heban”; הֵשִׁיבוּ אֶשְׁכָּרֵךְ jako „przynosili jako twój dar”. בְּנֹפֶךְ אַרְגָּמָן וְרִקְמָה וּבוּץ וְרָאמֹת וְכַדְכֹּד — nazwy kamieni נֹפֶךְ, רָאמֹת i כַּדְכֹּד są niepewne; propozycja „turkus, korale, rubiny” do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 8 — Juda i Izrael; Pannag; Damaszek bez czasownika (wersety siedemnasty–osiemnasty)\nPropozycja: „pszenicę z Minnitu, Pannag, miód, oliwę i balsam dawali za twój towar” oraz „wino z Helbonu i białą wełnę” (rekomenduję). Alternatywa: „pszenicę z Minnitu i proso…”. Uzasadnienie: יְהוּדָה וְאֶרֶץ יִשְׂרָאֵל הֵמָּה רֹכְלָיִךְ בְּחִטֵּי מִנִּית וּפַנַּג וּדְבַשׁ וָשֶׁמֶן וָצֹרִי נָתְנוּ מַעֲרָבֵךְ — פַּנַּג zachowano w transliteracji „Pannag”, bez zgadywania znaczenia; צֹרִי jako „balsam”. W wersecie osiemnastym źródło nie ma czasownika przy winie i wełnie — fragment zachowano bez dopisywania „dawali”. Status: YELLOW.\n\n### YELLOW 9 — Wedan i Uzal; żelazo kute; czapraki Dedanu (wersety dziewiętnasty–dwudziesty)\nPropozycja: „żelazo kute, kasja i trzcina były w twoim towarze” oraz „Dedan był twoim kupcem w czaprakach do jazdy” (rekomenduję). Alternatywa: „żelazo wypolerowane, kasja i trzcina wonna” oraz „w szatach wolności do jazdy”. Uzasadnienie: וְדָן וְיָוָן מְאוּזָּל בְּעִזְבוֹנַיִךְ נָתָנּוּ בַּרְזֶל עָשׁוֹת קִדָּה וְקָנֶה בְּמַעֲרָבֵךְ הָיָה — עָשׁוֹת jako „kute”, קִדָּה jako „kasja”, קָנֶה jako „trzcina” bez dopisywania „wonna”. דְּדָן רֹכַלְתֵּךְ בְּבִגְדֵי־חֹפֶשׁ לְרִכְבָּה — בִּגְדֵי חֹפֶשׁ oddano „czapraki”, dosłownie „szaty wolności/swobody”. Status: YELLOW.\n\n### YELLOW 10 — Arabia i Kedar; Szeba i Raama; Haran, Kanne, Eden (wersety dwudziesty pierwszy–dwudziesty trzeci)\nPropozycja: „jagnięta, barany i kozły — w nich byli twoimi kupcami” oraz „najlepszymi spośród wszelkich wonności, wszelkim drogim kamieniem i złotem dawali za twoje towary” (rekomenduję). Alternatywa: „wszystkimi najlepszymi wonnościami…”. Uzasadnienie: עֲרַב וְכָל־נְשִׂיאֵי קֵדָר הֵמָּה סֹחֲרֵי יָדֵךְ בְּכָרִים וְאֵילִים וְעַתּוּדִים בָּם סֹחֲרָיִךְ oraz בְּרֹאשׁ כָּל־בֹּשֶׂם וּבְכָל־אֶבֶן יְקָרָה וְזָהָב נָתְנוּ עִזְבוֹנָיִךְ — בְּרֹאשׁ oddano „najlepszymi spośród”, dosłownie „w głowie”. W wersecie dwudziestym trzecim רֹכַלְתֵּךְ jest formą żeńską liczby pojedynczej — „byli twoim kupcem”, bez ujednolicania. Status: YELLOW.\n\n### YELLOW 11 — doskonałe rzeczy i skrzynie; karawany Tarszisz (wersety dwudziesty czwarty–dwudziesty piąty)\nPropozycja: „w płaszczach błękitnych i haftowanych, i w skrzyniach wielobarwnych tkanin, związanych sznurami i cedrowych, na twoim targu” oraz „Okręty Tarszisz były twoimi karawanami dla twojego towaru” (rekomenduję). Alternatywa: „w szatach wielobarwnych, związanych sznurami, i w cedrze…” oraz „były twoimi śpiewaczkami”. Uzasadnienie: הֵמָּה רֹכְלַיִךְ בְּמַכְלֻלִים בִּגְלוֹמֵי תְכֵלֶת וְרִקְמָה וּבְגִנְזֵי בְרֹמִים בַּחֲבָלִים חֲבֻשִׁים וַאֲרֻזִים בְּמַרְכֻלְתֵּךְ — składnia listy jest trudna; גִּנְזֵי בְרֹמִים jako „skrzynie wielobarwnych tkanin”, וַאֲרֻזִים jako „i cedrowych”. אֳנִיּוֹת תַּרְשִׁישׁ שָׁרוֹתַיִךְ מַעֲרָבֵךְ — שָׁרוֹתַיִךְ jako „twoje karawany”; וַתִּמָּלְאִי וַתִּכְבְּדִי מְאֹד jako „napełniłaś się i bardzo stałaś się ciężka”. Status: YELLOW.\n\n### YELLOW 12 — wiatr wschodni; wszystko wpada w serce mórz; pastwiska (wersety dwudziesty szósty–dwudziesty ósmy)\nPropozycja: „wiatr wschodni rozbił cię w sercu mórz” oraz „Na głos krzyku twoich sterników zadrżą pastwiska” (rekomenduję). Alternatywa: „zadrżą wybrzeża”. Uzasadnienie: בְּמַיִם רַבִּים הֱבִיאוּךְ הַשָּׁטִים אֹתָךְ רוּחַ הַקָּדִים שְׁבָרֵךְ בְּלֵב יַמִּים oraz לְקוֹל זַעֲקַת חֹבְלָיִךְ יִרְעֲשׁוּ מִגְרֹשׁוֹת — מִגְרֹשׁוֹת oddano dosłownie „pastwiska”, bez zamiany na wybrzeża. Długą listę wersetu dwudziestego siódmego zachowano w całości, z powtórzeniami „towary/towar”. Status: YELLOW.\n\n### YELLOW 13 — żeglarze na ziemi; proch i popiół; łysina i wory (wersety dwudziesty dziewiąty–trzydziesty pierwszy)\nPropozycja: „I zejdą ze swoich okrętów wszyscy trzymający wiosło… na ziemi staną” oraz „ogolą sobie z powodu ciebie łysinę i przepaszą się worami” (rekomenduję). Alternatywa: „wszyscy wioślarze…”. Uzasadnienie: וְיָרְדוּ מֵאָנִיּוֹתֵיהֶם כֹּל תֹּפְשֵׂי מָשׁוֹט מַלָּחִים כֹּל חֹבְלֵי הַיָּם אֶל־הָאָרֶץ יַעֲמֹדוּ oraz וְהִקְרִיחוּ אֵלַיִךְ קָרְחָה וְחָגְרוּ שַׂקִּים וּבָכוּ אֵלַיִךְ בְּמַר־נֶפֶשׁ מִסְפֵּד מָר — תֹּפְשֵׂי מָשׁוֹט dosłownie „trzymający wiosło”; powtórzenie goryczy zachowano: „w goryczy duszy, gorzkim lamentem”. Status: YELLOW.\n\n### YELLOW 14 — kto jak Tyr; zniszczona; nasyciłaś ludy (wersety trzydziesty drugi–trzydziesty trzeci)\nPropozycja: „Kto jak Tyr, jak zniszczona pośród morza?” oraz „Gdy wychodziły twoje towary z mórz, nasyciłaś wiele ludów” (rekomenduję). Alternatywa: „jak umilkła pośród morza?”. Uzasadnienie: מִי כְצוֹר כְּדֻמָה בְּתוֹךְ הַיָּם — דֻּמָה oddano „zniszczona”, z alternatywą „umilkła”; pytanie zachowano. בְּצֵאת עִזְבוֹנַיִךְ מִיָּמִים הִשְׂבַּעַתְּ עַמִּים רַבִּים בְּרֹב הוֹנַיִךְ וּמַעֲרָבַיִךְ הֶעֱשַׁרְתְּ מַלְכֵי אָרֶץ — „wzbogaciłaś królów ziemi” bez dopisywania, czym. Status: YELLOW.\n\n### YELLOW 15 — rozbita w głębinach; zdumienie wysp; gwizd kupców (wersety trzydziesty czwarty–trzydziesty szósty)\nPropozycja: „W czasie, gdy jesteś rozbita z mórz w głębinach wód, twój towar i całe twoje zgromadzenie pośród ciebie upadły” oraz „stałaś się przerażeniem i nie ma cię aż na wieki” (rekomenduję). Alternatywa: „gdy zostaniesz rozbita…” oraz „nie będzie cię na wieki”. Uzasadnienie: עֵת נִשְׁבֶּרֶת מִיָּמִים בְּמַעֲמַקֵּי מָיִם מַעֲרָבֵךְ וְכָל־קְהָלֵךְ בְּתוֹכֵךְ נָפָלוּ oraz סֹחֲרִים בָּעַמִּים שָׁרְקוּ עָלָיִךְ בַּלָּהוֹת הָיִית וְאֵינֵךְ עַד־עוֹלָם — שָׁרְקוּ jako „zagwizdali”, בַּלָּהוֹת jako „przerażeniem”, וְאֵינֵךְ עַד־עוֹלָם jako „i nie ma cię aż na wieki”, bez łagodzenia. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EZK.27",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nTyr jest w tym lamencie pięknym okrętem zbudowanym z najlepszych materiałów świata i obsługiwanym przez najlepszych ludzi świata — a jednak jeden wiatr wschodni wystarcza, by wszystko, co było w nim, wpadło w serce mórz. Piękność, handel i bezpieczeństwo nie są kotwicą.\n\nPytania: Co w moim życiu jest tylko pięknym pokładem, a co prawdziwą kotwicą? Czy moje „doskonałej piękności” nie zagłusza pytania, dokąd płynie mój okręt? Kogo dziś mogę pocieszyć, zamiast gwizdać nad czyimś upadkiem?\n\nGest na dziś: napisz dziś jedno dobre słowo do człowieka, którego „okręt” właśnie się rozbił — bez gwizdu, z lamentem i pomocą.\n\nModlitwa: PANIE, gdy wiatr wschodni uderzy w moje plany, bądź moją kotwicą; nie pozwól mi ufać samej piękności okrętu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
