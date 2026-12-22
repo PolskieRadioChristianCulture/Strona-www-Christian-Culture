@@ -1,0 +1,633 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JER",
+  "slug": "jeremiasza",
+  "bookName": "Księga Jeremiasza",
+  "shortRef": "Jr 31",
+  "chapter": 31,
+  "chapterTitle": "Księga Jeremiasza — Rozdział 31",
+  "expectedVerseCount": 40,
+  "edition": "bcc-pl",
+  "revision": "0.62.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JER31-JER40"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jeremiasza/31/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Miłość wieczna",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Zgromadzenie z ziemi północnej",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Pasterz trzody",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Radość na wyżynie Syjonu",
+      "startVerse": 12,
+      "endVerse": 14
+    },
+    {
+      "title": "Płacz Racheli w Rama",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Żal Efraima",
+      "startVerse": 18,
+      "endVerse": 20
+    },
+    {
+      "title": "Znaki drogowe i nowość",
+      "startVerse": 21,
+      "endVerse": 22
+    },
+    {
+      "title": "Mieszkanie sprawiedliwości",
+      "startVerse": 23,
+      "endVerse": 26
+    },
+    {
+      "title": "Obsiew i czuwanie",
+      "startVerse": 27,
+      "endVerse": 28
+    },
+    {
+      "title": "Kwaśne jagody",
+      "startVerse": 29,
+      "endVerse": 30
+    },
+    {
+      "title": "Nowe przymierze",
+      "startVerse": 31,
+      "endVerse": 34
+    },
+    {
+      "title": "Słońce i księżyc",
+      "startVerse": 35,
+      "endVerse": 37
+    },
+    {
+      "title": "Odbudowa miasta",
+      "startVerse": 38,
+      "endVerse": 40
+    }
+  ],
+  "verses": [
+    {
+      "id": "JER.31.1",
+      "number": 1,
+      "text": "W tym czasie — wyrocznia PANA — będę Bogiem wszystkich rodów Izraela, a oni będą Moim ludem.",
+      "sourceRefs": [
+        "orig.JER.31.1"
+      ]
+    },
+    {
+      "id": "JER.31.2",
+      "number": 2,
+      "text": "Tak mówi PAN: Lud, który ocalał od miecza, znalazł łaskę na pustyni; Izrael idzie ku swojemu odpoczynkowi.",
+      "sourceRefs": [
+        "orig.JER.31.2"
+      ]
+    },
+    {
+      "id": "JER.31.3",
+      "number": 3,
+      "text": "Z daleka PAN ukazał mi się: Umiłowałem cię miłością wieczną, dlatego przyciągnąłem cię wierną miłością.",
+      "sourceRefs": [
+        "orig.JER.31.3"
+      ]
+    },
+    {
+      "id": "JER.31.4",
+      "number": 4,
+      "text": "Znowu cię zbuduję i zostaniesz zbudowana, dziewico Izraela; znowu przyozdobisz się swoimi bębenkami i wyjdziesz w tańcu bawiących się.",
+      "sourceRefs": [
+        "orig.JER.31.4"
+      ]
+    },
+    {
+      "id": "JER.31.5",
+      "number": 5,
+      "text": "Znowu zasadzisz winnice na górach Samarii; sadzący zasadzą i będą spożywać owoce.",
+      "sourceRefs": [
+        "orig.JER.31.5"
+      ]
+    },
+    {
+      "id": "JER.31.6",
+      "number": 6,
+      "text": "Bo nadchodzi dzień, gdy strażnicy zawołają na górze Efraima: Wstańcie, pójdźmy na Syjon, do PANA, naszego Boga.",
+      "sourceRefs": [
+        "orig.JER.31.6"
+      ]
+    },
+    {
+      "id": "JER.31.7",
+      "number": 7,
+      "text": "Bo tak mówi PAN: Śpiewajcie radośnie Jakubowi i krzyczcie na czele narodów; ogłaszajcie, chwalcie i mówcie: Wybaw, PANIE, Twój lud, resztę Izraela.",
+      "sourceRefs": [
+        "orig.JER.31.7"
+      ]
+    },
+    {
+      "id": "JER.31.8",
+      "number": 8,
+      "text": "Oto przyprowadzę ich z ziemi północnej i zgromadzę ich z krańców ziemi; wśród nich ślepy i chromy, brzemienna i rodząca razem; wielkie zgromadzenie powróci tu.",
+      "sourceRefs": [
+        "orig.JER.31.8"
+      ]
+    },
+    {
+      "id": "JER.31.9",
+      "number": 9,
+      "text": "Przyjdą z płaczem, a Ja poprowadzę ich wśród błagań; poprowadzę ich nad strumienie wód prostą drogą, na której się nie potkną, bo jestem Ojcem dla Izraela, a Efraim jest Moim pierworodnym.",
+      "sourceRefs": [
+        "orig.JER.31.9"
+      ]
+    },
+    {
+      "id": "JER.31.10",
+      "number": 10,
+      "text": "Słuchajcie słowa PANA, narody, i ogłaszajcie na odległych wyspach, i mówcie: Ten, który rozproszył Izraela, zgromadzi go i będzie go strzegł jak pasterz swojej trzody.",
+      "sourceRefs": [
+        "orig.JER.31.10"
+      ]
+    },
+    {
+      "id": "JER.31.11",
+      "number": 11,
+      "text": "Bo PAN wykupił Jakuba i wybawił go z ręki silniejszego od niego.",
+      "sourceRefs": [
+        "orig.JER.31.11"
+      ]
+    },
+    {
+      "id": "JER.31.12",
+      "number": 12,
+      "text": "I przyjdą i będą śpiewać na wyżynie Syjonu, i popłyną ku dobru PANA: ku zbożu, winu i oliwie, ku młodym trzody i bydła; ich dusza będzie jak nawodniony ogród i już nie będą omdlewać z żalu.",
+      "sourceRefs": [
+        "orig.JER.31.12"
+      ]
+    },
+    {
+      "id": "JER.31.13",
+      "number": 13,
+      "text": "Wtedy dziewica uraduje się w tańcu, młodzieńcy i starcy razem; zamienię ich żałobę w radość, pocieszę ich i rozweselę ich po ich smutku.",
+      "sourceRefs": [
+        "orig.JER.31.13"
+      ]
+    },
+    {
+      "id": "JER.31.14",
+      "number": 14,
+      "text": "I nasycę duszę kapłanów tłustością, a Mój lud nasyci się Moim dobrem — wyrocznia PANA.",
+      "sourceRefs": [
+        "orig.JER.31.14"
+      ]
+    },
+    {
+      "id": "JER.31.15",
+      "number": 15,
+      "text": "Tak mówi PAN: Głos w Rama słychać, lament, gorzki płacz; Rachela płacze nad swoimi dziećmi, odmawia pocieszenia po swoich dzieciach, bo ich nie ma.",
+      "sourceRefs": [
+        "orig.JER.31.15"
+      ]
+    },
+    {
+      "id": "JER.31.16",
+      "number": 16,
+      "text": "Tak mówi PAN: Powstrzymaj swój głos od płaczu i swoje oczy od łez, bo jest nagroda za twoją pracę — wyrocznia PANA — i powrócą z ziemi wroga.",
+      "sourceRefs": [
+        "orig.JER.31.16"
+      ]
+    },
+    {
+      "id": "JER.31.17",
+      "number": 17,
+      "text": "Jest nadzieja dla twojej przyszłości — wyrocznia PANA — i dzieci powrócą do swojej granicy.",
+      "sourceRefs": [
+        "orig.JER.31.17"
+      ]
+    },
+    {
+      "id": "JER.31.18",
+      "number": 18,
+      "text": "Słyszałem wyraźnie Efraima, jak się żalił: Skarciłeś mnie i zostałem skarcony jak nieoswojony cielec; przyprowadź mnie z powrotem, a powrócę, bo Ty jesteś PAN, mój Bóg.",
+      "sourceRefs": [
+        "orig.JER.31.18"
+      ]
+    },
+    {
+      "id": "JER.31.19",
+      "number": 19,
+      "text": "Bo po moim powrocie żałowałem, a po pouczeniu mnie uderzałem się w biodro; wstydziłem się i byłem zawstydzony, bo nosiłem hańbę mojej młodości.",
+      "sourceRefs": [
+        "orig.JER.31.19"
+      ]
+    },
+    {
+      "id": "JER.31.20",
+      "number": 20,
+      "text": "Czy Efraim jest Mi drogim synem? Czy jest dzieckiem rozkoszy? Bo ilekroć mówię o nim, wciąż go wspominam; dlatego Moje wnętrze wzrusza się dla niego; z pewnością zlituję się nad nim — wyrocznia PANA.",
+      "sourceRefs": [
+        "orig.JER.31.20"
+      ]
+    },
+    {
+      "id": "JER.31.21",
+      "number": 21,
+      "text": "Postaw sobie znaki drogowe, ustaw sobie słupy; zwróć swoje serce ku drodze, ku drodze, którą szłaś; wróć, dziewico Izraela, wróć do tych swoich miast.",
+      "sourceRefs": [
+        "orig.JER.31.21"
+      ]
+    },
+    {
+      "id": "JER.31.22",
+      "number": 22,
+      "text": "Jak długo będziesz się wahać, córko odstępna? Bo PAN stworzył nowość na ziemi: kobieta otoczy mężczyznę.",
+      "sourceRefs": [
+        "orig.JER.31.22"
+      ]
+    },
+    {
+      "id": "JER.31.23",
+      "number": 23,
+      "text": "Tak mówi PAN Zastępów, Bóg Izraela: Jeszcze będą mówić to słowo w ziemi Judy i w jej miastach, gdy odmienię ich los: Niech PAN cię błogosławi, mieszkanie sprawiedliwości, góro święta!",
+      "sourceRefs": [
+        "orig.JER.31.23"
+      ]
+    },
+    {
+      "id": "JER.31.24",
+      "number": 24,
+      "text": "I będą w niej mieszkać Juda i wszystkie jego miasta razem, rolnicy i ci, którzy wędrują z trzodą.",
+      "sourceRefs": [
+        "orig.JER.31.24"
+      ]
+    },
+    {
+      "id": "JER.31.25",
+      "number": 25,
+      "text": "Bo orzeźwiłem duszę zmęczoną i każdą duszę omdlewającą napełniłem.",
+      "sourceRefs": [
+        "orig.JER.31.25"
+      ]
+    },
+    {
+      "id": "JER.31.26",
+      "number": 26,
+      "text": "Dlatego obudziłem się i zobaczyłem, a mój sen był mi miły.",
+      "sourceRefs": [
+        "orig.JER.31.26"
+      ]
+    },
+    {
+      "id": "JER.31.27",
+      "number": 27,
+      "text": "Oto nadchodzą dni — wyrocznia PANA — gdy obsieję dom Izraela i dom Judy nasieniem człowieka i nasieniem bydła.",
+      "sourceRefs": [
+        "orig.JER.31.27"
+      ]
+    },
+    {
+      "id": "JER.31.28",
+      "number": 28,
+      "text": "I stanie się: jak czuwałem nad nimi, aby wykorzeniać, burzyć, niszczyć, gubić i szkodzić, tak będę czuwał nad nimi, aby budować i sadzić — wyrocznia PANA.",
+      "sourceRefs": [
+        "orig.JER.31.28"
+      ]
+    },
+    {
+      "id": "JER.31.29",
+      "number": 29,
+      "text": "W tych dniach już nie będą mówić: Ojcowie jedli kwaśne jagody, a zęby dzieci ścierpły.",
+      "sourceRefs": [
+        "orig.JER.31.29"
+      ]
+    },
+    {
+      "id": "JER.31.30",
+      "number": 30,
+      "text": "Lecz każdy umrze za swoją winę; każdy człowiek, który je kwaśne jagody, jego zęby ścierpną.",
+      "sourceRefs": [
+        "orig.JER.31.30"
+      ]
+    },
+    {
+      "id": "JER.31.31",
+      "number": 31,
+      "text": "Oto nadchodzą dni — wyrocznia PANA — gdy zawrę z domem Izraela i z domem Judy nowe przymierze.",
+      "sourceRefs": [
+        "orig.JER.31.31"
+      ]
+    },
+    {
+      "id": "JER.31.32",
+      "number": 32,
+      "text": "Nie takie jak przymierze, które zawarłem z ich ojcami w dniu, gdy ująłem ich za rękę, aby wyprowadzić ich z ziemi egipskiej; oni złamali Moje przymierze, a Ja byłem ich panem — wyrocznia PANA.",
+      "sourceRefs": [
+        "orig.JER.31.32"
+      ]
+    },
+    {
+      "id": "JER.31.33",
+      "number": 33,
+      "text": "Bo to jest przymierze, które zawrę z domem Izraela po tych dniach — wyrocznia PANA: włożę Moje Prawo w ich wnętrze i napiszę je na ich sercu; i będę ich Bogiem, a oni będą Moim ludem.",
+      "sourceRefs": [
+        "orig.JER.31.33"
+      ]
+    },
+    {
+      "id": "JER.31.34",
+      "number": 34,
+      "text": "I już nie będą uczyć jeden drugiego ani każdy swojego brata, mówiąc: Poznajcie PANA, bo wszyscy będą Mnie znać, od najmniejszego z nich do największego — wyrocznia PANA — bo przebaczę ich winę i ich grzechu już nie wspomnę.",
+      "sourceRefs": [
+        "orig.JER.31.34"
+      ]
+    },
+    {
+      "id": "JER.31.35",
+      "number": 35,
+      "text": "Tak mówi PAN, który daje słońce jako światło dnia, ustawy księżyca i gwiazd jako światło nocy, który wzburza morze, a jego fale huczą: PAN Zastępów jest Jego imię.",
+      "sourceRefs": [
+        "orig.JER.31.35"
+      ]
+    },
+    {
+      "id": "JER.31.36",
+      "number": 36,
+      "text": "Jeśli te ustawy odejdą sprzed Mojego oblicza — wyrocznia PANA — to i potomstwo Izraela przestanie być narodem przed Moim obliczem na wszystkie dni.",
+      "sourceRefs": [
+        "orig.JER.31.36"
+      ]
+    },
+    {
+      "id": "JER.31.37",
+      "number": 37,
+      "text": "Tak mówi PAN: Jeśli niebo w górze zostanie zmierzone i fundamenty ziemi w dole zostaną zbadane, to i Ja odrzucę całe potomstwo Izraela za wszystko, co uczynili — wyrocznia PANA.",
+      "sourceRefs": [
+        "orig.JER.31.37"
+      ]
+    },
+    {
+      "id": "JER.31.38",
+      "number": 38,
+      "text": "Oto nadchodzą dni — wyrocznia PANA — gdy miasto zostanie odbudowane dla PANA od wieży Chananela do Bramy Narożnej.",
+      "sourceRefs": [
+        "orig.JER.31.38"
+      ]
+    },
+    {
+      "id": "JER.31.39",
+      "number": 39,
+      "text": "I jeszcze wyjdzie sznur mierniczy prosto do wzgórza Gareb i skręci do Goat.",
+      "sourceRefs": [
+        "orig.JER.31.39"
+      ]
+    },
+    {
+      "id": "JER.31.40",
+      "number": 40,
+      "text": "I cała dolina zwłok i popiołu oraz wszystkie pola aż do potoku Kidron, aż do narożnika Bramy Końskiej na wschód, będą świętością dla PANA; już nigdy nie zostanie wykorzenione ani zburzone.",
+      "sourceRefs": [
+        "orig.JER.31.40"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JER.31.1",
+      "verseNumber": 1,
+      "text": "בָּעֵ֤ת הַהִיא֙ נְאֻם־יְהוָ֔ה אֶֽהְיֶה֙ לֵֽאלֹהִ֔ים לְכֹ֖ל מִשְׁפְּח֣וֹת יִשְׂרָאֵ֑ל וְהֵ֖מָּה יִֽהְיוּ־לִ֥י לְעָֽם ׃ ס Lematy: בָּעֵ֤ת (b/6256; HRd/Ncbsa); הַהִיא֙ (d/1931; HTd/Pp3fs); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); אֶֽהְיֶה֙ (1961; HVqi1cs); לֵֽאלֹהִ֔ים (l/430; HR/Ncmpa); לְכֹ֖ל (l/3605; HR/Ncmsc); מִשְׁפְּח֣וֹת (4940; HNcfpc); יִשְׂרָאֵ֑ל (3478; HNp); וְהֵ֖מָּה (c/1992; HC/Pp3mp); יִֽהְיוּ (1961; HVqi3mp); לִ֥י (l; HR/Sp1cs); לְעָֽם (l/5971 a; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.JER.31.2",
+      "verseNumber": 2,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה מָצָ֥א חֵן֙ בַּמִּדְבָּ֔ר עַ֖ם שְׂרִ֣ידֵי חָ֑רֶב הָל֥וֹךְ לְהַרְגִּיע֖וֹ יִשְׂרָאֵֽל ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); מָצָ֥א (4672; HVqp3ms); חֵן֙ (2580; HNcmsa); בַּמִּדְבָּ֔ר (b/4057 b; HRd/Ncmsa); עַ֖ם (5971 a; HNcmsc); שְׂרִ֣ידֵי (8300; HNcmpc); חָ֑רֶב (2719; HNcfsa); הָל֥וֹךְ (1980; HVqa); לְהַרְגִּיע֖וֹ (l/7280 b; HR/Vhc/Sp3ms); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.JER.31.3",
+      "verseNumber": 3,
+      "text": "מֵרָח֕וֹק יְהוָ֖ה נִרְאָ֣ה לִ֑י וְאַהֲבַ֤ת עוֹלָם֙ אֲהַבְתִּ֔יךְ עַל־כֵּ֖ן מְשַׁכְתִּ֥יךְ חָֽסֶד ׃ Lematy: מֵרָח֕וֹק (m/7350; HR/Aamsa); יְהוָ֖ה (3068; HNp); נִרְאָ֣ה (7200; HVNp3ms); לִ֑י (l; HR/Sp1cs); וְאַהֲבַ֤ת (c/160; HC/Ncfsc); עוֹלָם֙ (5769; HNcmsa); אֲהַבְתִּ֔יךְ (157; HVqp1cs/Sp2fs); עַל (5921 a; HR); כֵּ֖ן (3651 c; HTm); מְשַׁכְתִּ֥יךְ (4900; HVqp1cs/Sp2fs); חָֽסֶד (2617 a; HNcmsa)."
+    },
+    {
+      "id": "orig.JER.31.4",
+      "verseNumber": 4,
+      "text": "ע֤וֹד אֶבְנֵךְ֙ וְֽנִבְנֵ֔ית בְּתוּלַ֖ת יִשְׂרָאֵ֑ל ע֚וֹד תַּעְדִּ֣י תֻפַּ֔יִךְ וְיָצָ֖את בִּמְח֥וֹל מְשַׂחֲקִֽים ׃ Lematy: ע֤וֹד (5750; HD); אֶבְנֵךְ֙ (1129; HVqi1cs/Sp2fs); וְֽנִבְנֵ֔ית (c/1129; HC/VNq2fs); בְּתוּלַ֖ת (1330; HNcfsc); יִשְׂרָאֵ֑ל (3478; HNp); ע֚וֹד (5750; HD); תַּעְדִּ֣י (5710 b; HVqi2fs); תֻפַּ֔יִךְ (8596; HNcmpc/Sp2fs); וְיָצָ֖את (c/3318; HC/Vqq2fs); בִּמְח֥וֹל (b/4234; HR/Ncmsc); מְשַׂחֲקִֽים (7832; HVprmpa)."
+    },
+    {
+      "id": "orig.JER.31.5",
+      "verseNumber": 5,
+      "text": "ע֚וֹד תִּטְּעִ֣י כְרָמִ֔ים בְּהָרֵ֖י שֹֽׁמְר֑וֹן נָטְע֥וּ נֹטְעִ֖ים וְחִלֵּֽלוּ ׃ Lematy: ע֚וֹד (5750; HD); תִּטְּעִ֣י (5193; HVqi2fs); כְרָמִ֔ים (3754; HNcbpa); בְּהָרֵ֖י (b/2022; HR/Ncmpc); שֹֽׁמְר֑וֹן (8111; HNp); נָטְע֥וּ (5193; HVqp3cp); נֹטְעִ֖ים (5193; HVqrmpa); וְחִלֵּֽלוּ (c/2490 c; HC/Vpq3cp)."
+    },
+    {
+      "id": "orig.JER.31.6",
+      "verseNumber": 6,
+      "text": "כִּ֣י יֶשׁ־י֔וֹם קָרְא֥וּ נֹצְרִ֖ים בְּהַ֣ר אֶפְרָ֑יִם ק֚וּמוּ וְנַעֲלֶ֣ה צִיּ֔וֹן אֶל־יְהוָ֖ה אֱלֹהֵֽינוּ ׃ פ Lematy: כִּ֣י (3588 a; HC); יֶשׁ (3426; HTm); י֔וֹם (3117; HNcmsa); קָרְא֥וּ (7121; HVqp3cp); נֹצְרִ֖ים (5341; HVqrmpa); בְּהַ֣ר (b/2022; HR/Ncmsc); אֶפְרָ֑יִם (669; HNp); ק֚וּמוּ (6965 b; HVqv2mp); וְנַעֲלֶ֣ה (c/5927; HC/Vqh1cp); צִיּ֔וֹן (6726; HNp); אֶל (413; HR); יְהוָ֖ה (3068; HNp); אֱלֹהֵֽינוּ (430; HNcmpc/Sp1cp)."
+    },
+    {
+      "id": "orig.JER.31.7",
+      "verseNumber": 7,
+      "text": "כִּי־כֹ֣ה ׀ אָמַ֣ר יְהוָ֗ה רָנּ֤וּ לְיַֽעֲקֹב֙ שִׂמְחָ֔ה וְצַהֲל֖וּ בְּרֹ֣אשׁ הַגּוֹיִ֑ם הַשְׁמִ֤יעוּ הַֽלְלוּ֙ וְאִמְר֔וּ הוֹשַׁ֤ע יְהוָה֙ אֶֽת־עַמְּךָ֔ אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל ׃ Lematy: כִּי (3588 a; HC); כֹ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); רָנּ֤וּ (7442 b; HVqv2mp); לְיַֽעֲקֹב֙ (l/3290; HR/Np); שִׂמְחָ֔ה (8057; HNcfsa); וְצַהֲל֖וּ (c/6670 a; HC/Vqv2mp); בְּרֹ֣אשׁ (b/7218 a; HR/Ncmsc); הַגּוֹיִ֑ם (d/1471 a; HTd/Ncmpa); הַשְׁמִ֤יעוּ (8085; HVhv2mp); הַֽלְלוּ֙ (1984 b; HVpv2mp); וְאִמְר֔וּ (c/559; HC/Vqv2mp); הוֹשַׁ֤ע (3467; HVhv2ms); יְהוָה֙ (3068; HNp); אֶֽת (853; HTo); עַמְּךָ֔ (5971 a; HNcmsc/Sp2ms); אֵ֖ת (853; HTo); שְׁאֵרִ֥ית (7611; HNcfsc); יִשְׂרָאֵֽל (3478; HNp)."
+    },
+    {
+      "id": "orig.JER.31.8",
+      "verseNumber": 8,
+      "text": "הִנְנִי֩ מֵבִ֨יא אוֹתָ֜ם מֵאֶ֣רֶץ צָפ֗וֹן וְקִבַּצְתִּים֮ מִיַּרְכְּתֵי־אָרֶץ֒ בָּ֚ם עִוֵּ֣ר וּפִסֵּ֔חַ הָרָ֥ה וְיֹלֶ֖דֶת יַחְדָּ֑ו קָהָ֥ל גָּד֖וֹל יָשׁ֥וּבוּ הֵֽנָּה ׃ Lematy: הִנְנִי֩ (2005; HTm/Sp1cs); מֵבִ֨יא (935; HVhrmsa); אוֹתָ֜ם (853; HTo/Sp3mp); מֵאֶ֣רֶץ (m/776; HR/Ncbsc); צָפ֗וֹן (6828; HNcfsa); וְקִבַּצְתִּים֮ (c/6908; HC/Vpq1cs/Sp3mp); מִיַּרְכְּתֵי (m/3411; HR/Ncfdc); אָרֶץ֒ (776; HNcbsa); בָּ֚ם (b; HR/Sp3mp); עִוֵּ֣ר (5787; HAamsa); וּפִסֵּ֔חַ (c/6455; HC/Aamsa); הָרָ֥ה (2030 a; HAafsa); וְיֹלֶ֖דֶת (c/3205; HC/Vqrfsa); יַחְדָּ֑ו (3162 b; HD); קָהָ֥ל (6951; HNcmsa); גָּד֖וֹל (1419 a; HAamsa); יָשׁ֥וּבוּ (7725; HVqi3mp); הֵֽנָּה (2008; HD)."
+    },
+    {
+      "id": "orig.JER.31.9",
+      "verseNumber": 9,
+      "text": "בִּבְכִ֣י יָבֹ֗אוּ וּֽבְתַחֲנוּנִים֮ אֽוֹבִילֵם֒ אֽוֹלִיכֵם֙ אֶל־נַ֣חֲלֵי מַ֔יִם בְּדֶ֣רֶךְ יָשָׁ֔ר לֹ֥א יִכָּשְׁל֖וּ בָּ֑הּ כִּֽי־הָיִ֤יתִי לְיִשְׂרָאֵל֙ לְאָ֔ב וְאֶפְרַ֖יִם בְּכֹ֥רִי הֽוּא ׃ ס Lematy: בִּבְכִ֣י (b/1065; HR/Ncmsa); יָבֹ֗אוּ (935; HVqi3mp); וּֽבְתַחֲנוּנִים֮ (c/b/8469; HC/R/Ncmpa); אֽוֹבִילֵם֒ (2986; HVhi1cs/Sp3mp); אֽוֹלִיכֵם֙ (3212; HVhi1cs/Sp3mp); אֶל (413; HR); נַ֣חֲלֵי (5158 a; HNcmpc); מַ֔יִם (4325; HNcmpa); בְּדֶ֣רֶךְ (b/1870; HR/Ncbsa); יָשָׁ֔ר (3477; HAamsa); לֹ֥א (3808; HTn); יִכָּשְׁל֖וּ (3782; HVNi3mp); בָּ֑הּ (b; HR/Sp3fs); כִּֽי (3588 a; HC); הָיִ֤יתִי (1961; HVqp1cs); לְיִשְׂרָאֵל֙ (l/3478; HR/Np); לְאָ֔ב (l/1; HR/Ncmsa); וְאֶפְרַ֖יִם (c/669; HC/Np); בְּכֹ֥רִי (1060; HNcmsc/Sp1cs); הֽוּא (1931; HPp3ms)."
+    },
+    {
+      "id": "orig.JER.31.10",
+      "verseNumber": 10,
+      "text": "שִׁמְע֤וּ דְבַר־יְהוָה֙ גּוֹיִ֔ם וְהַגִּ֥ידוּ בָאִיִּ֖ים מִמֶּרְחָ֑ק וְאִמְר֗וּ מְזָרֵ֤ה יִשְׂרָאֵל֙ יְקַבְּצֶ֔נּוּ וּשְׁמָר֖וֹ כְּרֹעֶ֥ה עֶדְרֽוֹ ׃ Lematy: שִׁמְע֤וּ (8085; HVqv2mp); דְבַר (1697; HNcmsc); יְהוָה֙ (3068; HNp); גּוֹיִ֔ם (1471 a; HNcmpa); וְהַגִּ֥ידוּ (c/5046; HC/Vhv2mp); בָאִיִּ֖ים (b/339; HRd/Ncmpa); מִמֶּרְחָ֑ק (m/4801; HR/Ncmsa); וְאִמְר֗וּ (c/559; HC/Vqv2mp); מְזָרֵ֤ה (2219; HVprmsc); יִשְׂרָאֵל֙ (3478; HNp); יְקַבְּצֶ֔נּוּ (6908; HVpi3ms/Sp3ms); וּשְׁמָר֖וֹ (c/8104; HC/Vqq3ms/Sp3ms); כְּרֹעֶ֥ה (k/7462 b; HR/Vqrmsa); עֶדְרֽוֹ (5739; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.JER.31.11",
+      "verseNumber": 11,
+      "text": "כִּֽי־פָדָ֥ה יְהוָ֖ה אֶֽת־יַעֲקֹ֑ב וּגְאָל֕וֹ מִיַּ֖ד חָזָ֥ק מִמֶּֽנּוּ ׃ Lematy: כִּֽי (3588 a; HC); פָדָ֥ה (6299; HVqp3ms); יְהוָ֖ה (3068; HNp); אֶֽת (853; HTo); יַעֲקֹ֑ב (3290; HNp); וּגְאָל֕וֹ (c/1350 a; HC/Vqp3ms/Sp3ms); מִיַּ֖ד (m/3027; HR/Ncbsc); חָזָ֥ק (2389; HAamsa); מִמֶּֽנּוּ (4480 a; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.JER.31.12",
+      "verseNumber": 12,
+      "text": "וּבָאוּ֮ וְרִנְּנ֣וּ בִמְרוֹם־צִיּוֹן֒ וְנָהֲר֞וּ אֶל־ט֣וּב יְהוָ֗ה עַל־דָּגָן֙ וְעַל־תִּירֹ֣שׁ וְעַל־יִצְהָ֔ר וְעַל־בְּנֵי־צֹ֖אן וּבָקָ֑ר וְהָיְתָ֤ה נַפְשָׁם֙ כְּגַ֣ן רָוֶ֔ה וְלֹא־יוֹסִ֥יפוּ לְדַאֲבָ֖ה עֽוֹד ׃ Lematy: וּבָאוּ֮ (c/935; HC/Vqq3cp); וְרִנְּנ֣וּ (c/7442 b; HC/Vpq3cp); בִמְרוֹם (b/4791; HR/Ncmsc); צִיּוֹן֒ (6726; HNp); וְנָהֲר֞וּ (c/5102 a; HC/Vqq3cp); אֶל (413; HR); ט֣וּב (2898; HNcmsc); יְהוָ֗ה (3068; HNp); עַל (5921 a; HR); דָּגָן֙ (1715; HNcmsa); וְעַל (c/5921 a; HC/R); תִּירֹ֣שׁ (8492; HNcmsa); וְעַל (c/5921 a; HC/R); יִצְהָ֔ר (3323; HNcmsa); וְעַל (c/5921 a; HC/R); בְּנֵי (1121 a; HNcmpc); צֹ֖אן (6629; HNcbsa); וּבָקָ֑ר (c/1241; HC/Ncbsa); וְהָיְתָ֤ה (c/1961; HC/Vqq3fs); נַפְשָׁם֙ (5315; HNcbsc/Sp3mp); כְּגַ֣ן (k/1588; HR/Ncbsa); רָוֶ֔ה (7302; HAamsa); וְלֹא (c/3808; HC/Tn); יוֹסִ֥יפוּ (3254; HVhi3mp); לְדַאֲבָ֖ה (l/1669; HR/Vqc); עֽוֹד (5750; HD)."
+    },
+    {
+      "id": "orig.JER.31.13",
+      "verseNumber": 13,
+      "text": "אָ֣ז תִּשְׂמַ֤ח בְּתוּלָה֙ בְּמָח֔וֹל וּבַחֻרִ֥ים וּזְקֵנִ֖ים יַחְדָּ֑ו וְהָפַכְתִּ֨י אֶבְלָ֤ם לְשָׂשׂוֹן֙ וְנִ֣חַמְתִּ֔ים וְשִׂמַּחְתִּ֖ים מִיגוֹנָֽם ׃ Lematy: אָ֣ז (227 a; HD); תִּשְׂמַ֤ח (8055; HVqi3fs); בְּתוּלָה֙ (1330; HNcfsa); בְּמָח֔וֹל (b/4234; HR/Ncmsa); וּבַחֻרִ֥ים (c/970; HC/Ncmpa); וּזְקֵנִ֖ים (c/2205; HC/Aampa); יַחְדָּ֑ו (3162 b; HD); וְהָפַכְתִּ֨י (c/2015; HC/Vqq1cs); אֶבְלָ֤ם (60; HNcmsc/Sp3mp); לְשָׂשׂוֹן֙ (l/8342; HR/Ncmsa); וְנִ֣חַמְתִּ֔ים (c/5162; HC/Vpq1cs/Sp3mp); וְשִׂמַּחְתִּ֖ים (c/8055; HC/Vpp1cs/Sp3mp); מִיגוֹנָֽם (m/3015; HR/Ncmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.JER.31.14",
+      "verseNumber": 14,
+      "text": "וְרִוֵּיתִ֛י נֶ֥פֶשׁ הַכֹּהֲנִ֖ים דָּ֑שֶׁן וְעַמִּ֛י אֶת־טוּבִ֥י יִשְׂבָּ֖עוּ נְאֻם־יְהוָֽה ׃ ס Lematy: וְרִוֵּיתִ֛י (c/7301; HC/Vpq1cs); נֶ֥פֶשׁ (5315; HNcbsc); הַכֹּהֲנִ֖ים (d/3548; HTd/Ncmpa); דָּ֑שֶׁן (1880; HNcmsa); וְעַמִּ֛י (c/5971 a; HC/Ncmsc/Sp1cs); אֶת (853; HTo); טוּבִ֥י (2898; HNcmsc/Sp1cs); יִשְׂבָּ֖עוּ (7646; HVqi3mp); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.JER.31.15",
+      "verseNumber": 15,
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה ק֣וֹל בְּרָמָ֤ה נִשְׁמָע֙ נְהִי֙ בְּכִ֣י תַמְרוּרִ֔ים רָחֵ֖ל מְבַכָּ֣ה עַל־בָּנֶ֑יהָ מֵאֲנָ֛ה לְהִנָּחֵ֥ם עַל־בָּנֶ֖יהָ כִּ֥י אֵינֶֽנּוּ ׃ ס Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); ק֣וֹל (6963 a; HNcmsa); בְּרָמָ֤ה (b/7414; HR/Np); נִשְׁמָע֙ (8085; HVNsmsa); נְהִי֙ (5092; HNcmsa); בְּכִ֣י (1065; HNcmsc); תַמְרוּרִ֔ים (8563; HNcmpa); רָחֵ֖ל (7354; HNp); מְבַכָּ֣ה (1058; HVprfsa); עַל (5921 a; HR); בָּנֶ֑יהָ (1121 a; HNcmpc/Sp3fs); מֵאֲנָ֛ה (3985; HVpp3fs); לְהִנָּחֵ֥ם (l/5162; HR/VNc); עַל (5921 a; HR); בָּנֶ֖יהָ (1121 a; HNcmpc/Sp3fs); כִּ֥י (3588 a; HC); אֵינֶֽנּוּ (369; HTn/Sp3ms)."
+    },
+    {
+      "id": "orig.JER.31.16",
+      "verseNumber": 16,
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה מִנְעִ֤י קוֹלֵךְ֙ מִבֶּ֔כִי וְעֵינַ֖יִךְ מִדִּמְעָ֑ה כִּי֩ יֵ֨שׁ שָׂכָ֤ר לִפְעֻלָּתֵךְ֙ נְאֻם־יְהוָ֔ה וְשָׁ֖בוּ מֵאֶ֥רֶץ אוֹיֵֽב ׃ Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); מִנְעִ֤י (4513; HVqv2fs); קוֹלֵךְ֙ (6963 a; HNcmsc/Sp2fs); מִבֶּ֔כִי (m/1065; HR/Ncmsa); וְעֵינַ֖יִךְ (c/5869 a; HC/Ncbdc/Sp2fs); מִדִּמְעָ֑ה (m/1832; HR/Ncfsa); כִּי֩ (3588 a; HC); יֵ֨שׁ (3426; HTm); שָׂכָ֤ר (7939; HNcmsa); לִפְעֻלָּתֵךְ֙ (l/6468; HR/Ncfsc/Sp2fs); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); וְשָׁ֖בוּ (c/7725; HC/Vqq3cp); מֵאֶ֥רֶץ (m/776; HR/Ncbsa); אוֹיֵֽב (341; HVqrmsa)."
+    },
+    {
+      "id": "orig.JER.31.17",
+      "verseNumber": 17,
+      "text": "וְיֵשׁ־תִּקְוָ֥ה לְאַחֲרִיתֵ֖ךְ נְאֻם־יְהוָ֑ה וְשָׁ֥בוּ בָנִ֖ים לִגְבוּלָֽם ׃ ס Lematy: וְיֵשׁ (c/3426; HC/Tm); תִּקְוָ֥ה (8615 b; HNcfsa); לְאַחֲרִיתֵ֖ךְ (l/319; HR/Ncfsc/Sp2fs); נְאֻם (5002; HNcmsc); יְהוָ֑ה (3068; HNp); וְשָׁ֥בוּ (c/7725; HC/Vqq3cp); בָנִ֖ים (1121 a; HNcmpa); לִגְבוּלָֽם (l/1366; HR/Ncmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.JER.31.18",
+      "verseNumber": 18,
+      "text": "שָׁמ֣וֹעַ שָׁמַ֗עְתִּי אֶפְרַ֨יִם֙ מִתְנוֹדֵ֔ד יִסַּרְתַּ֨נִי֙ וָֽאִוָּסֵ֔ר כְּעֵ֖גֶל לֹ֣א לֻמָּ֑ד הֲשִׁיבֵ֣נִי וְאָשׁ֔וּבָה כִּ֥י אַתָּ֖ה יְהוָ֥ה אֱלֹהָֽי ׃ Lematy: שָׁמ֣וֹעַ (8085; HVqa); שָׁמַ֗עְתִּי (8085; HVqp1cs); אֶפְרַ֨יִם֙ (669; HNp); מִתְנוֹדֵ֔ד (5110; HVrrmsa); יִסַּרְתַּ֨נִי֙ (3256; HVpp2ms/Sp1cs); וָֽאִוָּסֵ֔ר (c/3256; HC/VNw1cs); כְּעֵ֖גֶל (k/5695; HR/Ncmsa); לֹ֣א (3808; HTn); לֻמָּ֑ד (3925; HVPp3ms); הֲשִׁיבֵ֣נִי (7725; HVhv2ms/Sp1cs); וְאָשׁ֔וּבָה (c/7725; HC/Vqh1cs); כִּ֥י (3588 a; HC); אַתָּ֖ה (859 a; HPp2ms); יְהוָ֥ה (3068; HNp); אֱלֹהָֽי (430; HNcmpc/Sp1cs)."
+    },
+    {
+      "id": "orig.JER.31.19",
+      "verseNumber": 19,
+      "text": "כִּֽי־אַחֲרֵ֤י שׁוּבִי֙ נִחַ֔מְתִּי וְאַֽחֲרֵי֙ הִוָּ֣דְעִ֔י סָפַ֖קְתִּי עַל־יָרֵ֑ךְ בֹּ֚שְׁתִּי וְגַם־נִכְלַ֔מְתִּי כִּ֥י נָשָׂ֖אתִי חֶרְפַּ֥ת נְעוּרָֽי ׃ Lematy: כִּֽי (3588 a; HC); אַחֲרֵ֤י (310 a; HR); שׁוּבִי֙ (7725; HVqc/Sp1cs); נִחַ֔מְתִּי (5162; HVNp1cs); וְאַֽחֲרֵי֙ (c/310 a; HC/R); הִוָּ֣דְעִ֔י (3045; HVNc/Sp1cs); סָפַ֖קְתִּי (5606 a; HVqp1cs); עַל (5921 a; HR); יָרֵ֑ךְ (3409; HNcfsa); בֹּ֚שְׁתִּי (954; HVqp1cs); וְגַם (c/1571; HC/Ta); נִכְלַ֔מְתִּי (3637; HVNp1cs); כִּ֥י (3588 a; HC); נָשָׂ֖אתִי (5375; HVqp1cs); חֶרְפַּ֥ת (2781; HNcfsc); נְעוּרָֽי (5271 a; HNcbpc/Sp1cs)."
+    },
+    {
+      "id": "orig.JER.31.20",
+      "verseNumber": 20,
+      "text": "הֲבֵן֩ יַקִּ֨יר לִ֜י אֶפְרַ֗יִם אִ֚ם יֶ֣לֶד שַׁעֲשֻׁעִ֔ים כִּֽי־מִדֵּ֤י דַבְּרִי֙ בּ֔וֹ זָכֹ֥ר אֶזְכְּרֶ֖נּוּ ע֑וֹד עַל־כֵּ֗ן הָמ֤וּ מֵעַי֙ ל֔וֹ רַחֵ֥ם אֲֽרַחֲמֶ֖נּוּ נְאֻם־יְהוָֽה ׃ ס Lematy: הֲבֵן֩ (i/1121 a; HTi/Ncmsa); יַקִּ֨יר (3357; HAamsa); לִ֜י (l; HR/Sp1cs); אֶפְרַ֗יִם (669; HNp); אִ֚ם (518 a; HC); יֶ֣לֶד (3206; HNcmsc); שַׁעֲשֻׁעִ֔ים (8191; HNcmpa); כִּֽי (3588 a; HC); מִדֵּ֤י (m/1767; HR/Ncmsc); דַבְּרִי֙ (1696; HVpc/Sp1cs); בּ֔וֹ (b; HR/Sp3ms); זָכֹ֥ר (2142; HVqa); אֶזְכְּרֶ֖נּוּ (2142; HVqi1cs/Sp3ms); ע֑וֹד (5750; HD); עַל (5921 a; HR); כֵּ֗ן (3651 c; HTm); הָמ֤וּ (1993; HVqp3cp); מֵעַי֙ (4578; HNcmpc/Sp1cs); ל֔וֹ (l; HR/Sp3ms); רַחֵ֥ם (7355; HVpa); אֲֽרַחֲמֶ֖נּוּ (7355; HVpi1cs/Sp3ms); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.JER.31.21",
+      "verseNumber": 21,
+      "text": "הַצִּ֧יבִי לָ֣ךְ צִיֻּנִ֗ים שִׂ֤מִי לָךְ֙ תַּמְרוּרִ֔ים שִׁ֣תִי לִבֵּ֔ךְ לַֽמְסִלָּ֖ה דֶּ֣רֶךְ [ketiw: הלכתי] הָלָ֑כְתְּ שׁ֚וּבִי בְּתוּלַ֣ת יִשְׂרָאֵ֔ל שֻׁ֖בִי אֶל־עָרַ֥יִךְ אֵֽלֶּה ׃ Lematy: הַצִּ֧יבִי (5324; HVhv2fs); לָ֣ךְ (l; HR/Sp2fs); צִיֻּנִ֗ים (6725; HNcmpa); שִׂ֤מִי (7760 a; HVqv2fs); לָךְ֙ (l; HR/Sp2fs); תַּמְרוּרִ֔ים (8564; HNcmpa); שִׁ֣תִי (7896; HVqv2fs); לִבֵּ֔ךְ (3820 a; HNcmsc/Sp2fs); לַֽמְסִלָּ֖ה (l/4546; HRd/Ncfsa); דֶּ֣רֶךְ (1870; HNcbsa); [ketiw: הלכתי] (1980; HVqp2fs); הָלָ֑כְתְּ (1980; HVqp2fs); שׁ֚וּבִי (7725; HVqv2fs); בְּתוּלַ֣ת (1330; HNcfsc); יִשְׂרָאֵ֔ל (3478; HNp); שֻׁ֖בִי (7725; HVqv2fs); אֶל (413; HR); עָרַ֥יִךְ (5892 b; HNcfpc/Sp2fs); אֵֽלֶּה (428; HPdxcp)."
+    },
+    {
+      "id": "orig.JER.31.22",
+      "verseNumber": 22,
+      "text": "עַד־מָתַי֙ תִּתְחַמָּקִ֔ין הַבַּ֖ת הַשּֽׁוֹבֵבָ֑ה כִּֽי־בָרָ֨א יְהוָ֤ה חֲדָשָׁה֙ בָּאָ֔רֶץ נְקֵבָ֖ה תְּס֥וֹבֵֽב גָּֽבֶר ׃ ס Lematy: עַד (5704; HR); מָתַי֙ (4970; HTi); תִּתְחַמָּקִ֔ין (2559; HVti2fs/Sn); הַבַּ֖ת (d/1323; HTd/Ncfsa); הַשּֽׁוֹבֵבָ֑ה (d/7728; HTd/Aafsa); כִּֽי (3588 a; HC); בָרָ֨א (1254 a; HVqp3ms); יְהוָ֤ה (3068; HNp); חֲדָשָׁה֙ (2319; HAafsa); בָּאָ֔רֶץ (b/776; HRd/Ncbsa); נְקֵבָ֖ה (5347; HNcfsa); תְּס֥וֹבֵֽב (5437; HVmi3fs); גָּֽבֶר (1397; HNcmsa)."
+    },
+    {
+      "id": "orig.JER.31.23",
+      "verseNumber": 23,
+      "text": "כֹּֽה־אָמַ֞ר יְהוָ֤ה צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל ע֣וֹד יֹאמְר֞וּ אֶת־הַדָּבָ֣ר הַזֶּ֗ה בְּאֶ֤רֶץ יְהוּדָה֙ וּבְעָרָ֔יו בְּשׁוּבִ֖י אֶת־שְׁבוּתָ֑ם יְבָרֶכְךָ֧ יְהוָ֛ה נְוֵה־צֶ֖דֶק הַ֥ר הַקֹּֽדֶשׁ ׃ Lematy: כֹּֽה (3541; HD); אָמַ֞ר (559; HVqp3ms); יְהוָ֤ה (3068; HNp); צְבָאוֹת֙ (6635 b; HNcbpa); אֱלֹהֵ֣י (430; HNcmpc); יִשְׂרָאֵ֔ל (3478; HNp); ע֣וֹד (5750; HD); יֹאמְר֞וּ (559; HVqi3mp); אֶת (853; HTo); הַדָּבָ֣ר (d/1697; HTd/Ncmsa); הַזֶּ֗ה (d/2088; HTd/Pdxms); בְּאֶ֤רֶץ (b/776; HR/Ncbsc); יְהוּדָה֙ (3063; HNp); וּבְעָרָ֔יו (c/b/5892 b; HC/R/Ncfpc/Sp3ms); בְּשׁוּבִ֖י (b/7725; HR/Vqc/Sp1cs); אֶת (853; HTo); שְׁבוּתָ֑ם (7622; HNcfsc/Sp3mp); יְבָרֶכְךָ֧ (1288; HVpi3ms/Sp2ms); יְהוָ֛ה (3068; HNp); נְוֵה (5116 a; HNcbsc); צֶ֖דֶק (6664; HNcmsa); הַ֥ר (2022; HNcmsc); הַקֹּֽדֶשׁ (d/6944; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.JER.31.24",
+      "verseNumber": 24,
+      "text": "וְיָ֥שְׁבוּ בָ֛הּ יְהוּדָ֥ה וְכָל־עָרָ֖יו יַחְדָּ֑ו אִכָּרִ֕ים וְנָסְע֖וּ בַּעֵֽדֶר ׃ Lematy: וְיָ֥שְׁבוּ (c/3427; HC/Vqq3cp); בָ֛הּ (b; HR/Sp3fs); יְהוּדָ֥ה (3063; HNp); וְכָל (c/3605; HC/Ncmsc); עָרָ֖יו (5892 b; HNcfpc/Sp3ms); יַחְדָּ֑ו (3162 b; HD); אִכָּרִ֕ים (406; HNcmpa); וְנָסְע֖וּ (c/5265; HC/Vqq3cp); בַּעֵֽדֶר (b/5739; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.JER.31.25",
+      "verseNumber": 25,
+      "text": "כִּ֥י הִרְוֵ֖יתִי נֶ֣פֶשׁ עֲיֵפָ֑ה וְכָל־נֶ֥פֶשׁ דָּאֲבָ֖ה מִלֵּֽאתִי ׃ Lematy: כִּ֥י (3588 a; HC); הִרְוֵ֖יתִי (7301; HVhp1cs); נֶ֣פֶשׁ (5315; HNcbsa); עֲיֵפָ֑ה (5889; HAafsa); וְכָל (c/3605; HC/Ncmsc); נֶ֥פֶשׁ (5315; HNcbsa); דָּאֲבָ֖ה (1669; HVqp3fs); מִלֵּֽאתִי (4390; HVpp1cs)."
+    },
+    {
+      "id": "orig.JER.31.26",
+      "verseNumber": 26,
+      "text": "עַל־זֹ֖את הֱקִיצֹ֣תִי וָאֶרְאֶ֑ה וּשְׁנָתִ֖י עָ֥רְבָה לִּֽי ׃ ס Lematy: עַל (5921 a; HR); זֹ֖את (2063; HPdxfs); הֱקִיצֹ֣תִי (6974; HVhp1cs); וָאֶרְאֶ֑ה (c/7200; HC/Vqw1cs); וּשְׁנָתִ֖י (c/8142; HC/Ncfsc/Sp1cs); עָ֥רְבָה (6149; HVqp3fs); לִּֽי (l; HR/Sp1cs)."
+    },
+    {
+      "id": "orig.JER.31.27",
+      "verseNumber": 27,
+      "text": "הִנֵּ֛ה יָמִ֥ים בָּאִ֖ים נְאֻם־יְהוָ֑ה וְזָרַעְתִּ֗י אֶת־בֵּ֤ית יִשְׂרָאֵל֙ וְאֶת־בֵּ֣ית יְהוּדָ֔ה זֶ֥רַע אָדָ֖ם וְזֶ֥רַע בְּהֵמָֽה ׃ Lematy: הִנֵּ֛ה (2009; HTm); יָמִ֥ים (3117; HNcmpa); בָּאִ֖ים (935; HVqrmpa); נְאֻם (5002; HNcmsc); יְהוָ֑ה (3068; HNp); וְזָרַעְתִּ֗י (c/2232; HC/Vqq1cs); אֶת (853; HTo); בֵּ֤ית (1004 b; HNcmsc); יִשְׂרָאֵל֙ (3478; HNp); וְאֶת (c/853; HC/To); בֵּ֣ית (1004 b; HNcmsc); יְהוּדָ֔ה (3063; HNp); זֶ֥רַע (2233; HNcmsc); אָדָ֖ם (120; HNcmsa); וְזֶ֥רַע (c/2233; HC/Ncmsc); בְּהֵמָֽה (929; HNcfsa)."
+    },
+    {
+      "id": "orig.JER.31.28",
+      "verseNumber": 28,
+      "text": "וְהָיָ֞ה כַּאֲשֶׁ֧ר שָׁקַ֣דְתִּי עֲלֵיהֶ֗ם לִנְת֧וֹשׁ וְלִנְת֛וֹץ וְלַהֲרֹ֖ס וּלְהַאֲבִ֣יד וּלְהָרֵ֑עַ כֵּ֣ן אֶשְׁקֹ֧ד עֲלֵיהֶ֛ם לִבְנ֥וֹת וְלִנְט֖וֹעַ נְאֻם־יְהוָֽה ׃ Lematy: וְהָיָ֞ה (c/1961; HC/Vqq3ms); כַּאֲשֶׁ֧ר (k/834 d; HR/Tr); שָׁקַ֣דְתִּי (8245; HVqp1cs); עֲלֵיהֶ֗ם (5921 a; HR/Sp3mp); לִנְת֧וֹשׁ (l/5428; HR/Vqc); וְלִנְת֛וֹץ (c/l/5422; HC/R/Vqc); וְלַהֲרֹ֖ס (c/l/2040; HC/R/Vqc); וּלְהַאֲבִ֣יד (c/l/6; HC/R/Vhc); וּלְהָרֵ֑עַ (c/l/7489 a; HC/R/Vhc); כֵּ֣ן (3651 c; HTm); אֶשְׁקֹ֧ד (8245; HVqi1cs); עֲלֵיהֶ֛ם (5921 a; HR/Sp3mp); לִבְנ֥וֹת (l/1129; HR/Vqc); וְלִנְט֖וֹעַ (c/l/5193; HC/R/Vqc); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.JER.31.29",
+      "verseNumber": 29,
+      "text": "בַּיָּמִ֣ים הָהֵ֔ם לֹא־יֹאמְר֣וּ ע֔וֹד אָב֖וֹת אָ֣כְלוּ בֹ֑סֶר וְשִׁנֵּ֥י בָנִ֖ים תִּקְהֶֽינָה ׃ Lematy: בַּיָּמִ֣ים (b/3117; HRd/Ncmpa); הָהֵ֔ם (d/1992; HTd/Pp3mp); לֹא (3808; HTn); יֹאמְר֣וּ (559; HVqi3mp); ע֔וֹד (5750; HD); אָב֖וֹת (1; HNcmpa); אָ֣כְלוּ (398; HVqp3cp); בֹ֑סֶר (1155; HNcmsa); וְשִׁנֵּ֥י (c/8127; HC/Ncbdc); בָנִ֖ים (1121 a; HNcmpa); תִּקְהֶֽינָה (6949; HVqi3fp)."
+    },
+    {
+      "id": "orig.JER.31.30",
+      "verseNumber": 30,
+      "text": "כִּ֛י אִם־אִ֥ישׁ בַּעֲוֺנ֖וֹ יָמ֑וּת כָּל־הָֽאָדָ֛ם הָאֹכֵ֥ל הַבֹּ֖סֶר תִּקְהֶ֥ינָה שִׁנָּֽיו ׃ ס Lematy: כִּ֛י (3588 b; HC); אִם (518 b; HC); אִ֥ישׁ (376; HNcmsa); בַּעֲוֺנ֖וֹ (b/5771; HR/Ncbsc/Sp3ms); יָמ֑וּת (4191; HVqi3ms); כָּל (3605; HNcmsc); הָֽאָדָ֛ם (d/120; HTd/Ncmsa); הָאֹכֵ֥ל (d/398; HTd/Vqrmsa); הַבֹּ֖סֶר (d/1155; HTd/Ncmsa); תִּקְהֶ֥ינָה (6949; HVqi3fp); שִׁנָּֽיו (8127; HNcbdc/Sp3ms)."
+    },
+    {
+      "id": "orig.JER.31.31",
+      "verseNumber": 31,
+      "text": "הִנֵּ֛ה יָמִ֥ים בָּאִ֖ים נְאֻם־יְהוָ֑ה וְכָרַתִּ֗י אֶת־בֵּ֧ית יִשְׂרָאֵ֛ל וְאֶת־בֵּ֥ית יְהוּדָ֖ה בְּרִ֥ית חֲדָשָֽׁה ׃ Lematy: הִנֵּ֛ה (2009; HTm); יָמִ֥ים (3117; HNcmpa); בָּאִ֖ים (935; HVqrmpa); נְאֻם (5002; HNcmsc); יְהוָ֑ה (3068; HNp); וְכָרַתִּ֗י (c/3772; HC/Vqq1cs); אֶת (854; HR); בֵּ֧ית (1004 b; HNcmsc); יִשְׂרָאֵ֛ל (3478; HNp); וְאֶת (c/854; HC/R); בֵּ֥ית (1004 b; HNcmsc); יְהוּדָ֖ה (3063; HNp); בְּרִ֥ית (1285; HNcfsa); חֲדָשָֽׁה (2319; HAafsa)."
+    },
+    {
+      "id": "orig.JER.31.32",
+      "verseNumber": 32,
+      "text": "לֹ֣א כַבְּרִ֗ית אֲשֶׁ֤ר כָּרַ֨תִּי֙ אֶת־אֲבוֹתָ֔ם בְּיוֹם֙ הֶחֱזִיקִ֣י בְיָדָ֔ם לְהוֹצִיאָ֖ם מֵאֶ֖רֶץ מִצְרָ֑יִם אֲשֶׁר־הֵ֜מָּה הֵפֵ֣רוּ אֶת־בְּרִיתִ֗י וְאָנֹכִ֛י בָּעַ֥לְתִּי בָ֖ם נְאֻם־יְהוָֽה ׃ Lematy: לֹ֣א (3808; HTn); כַבְּרִ֗ית (k/1285; HRd/Ncfsa); אֲשֶׁ֤ר (834 a; HTr); כָּרַ֨תִּי֙ (3772; HVqp1cs); אֶת (854; HR); אֲבוֹתָ֔ם (1; HNcmpc/Sp3mp); בְּיוֹם֙ (b/3117; HR/Ncmsc); הֶחֱזִיקִ֣י (2388; HVhc/Sp1cs); בְיָדָ֔ם (b/3027; HR/Ncbsc/Sp3mp); לְהוֹצִיאָ֖ם (l/3318; HR/Vhc/Sp3mp); מֵאֶ֖רֶץ (m/776; HR/Ncbsc); מִצְרָ֑יִם (4714; HNp); אֲשֶׁר (834 a; HTr); הֵ֜מָּה (1992; HPp3mp); הֵפֵ֣רוּ (6565 a; HVhp3cp); אֶת (853; HTo); בְּרִיתִ֗י (1285; HNcfsc/Sp1cs); וְאָנֹכִ֛י (c/595; HC/Pp1cs); בָּעַ֥לְתִּי (1166; HVqp1cs); בָ֖ם (b; HR/Sp3mp); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.JER.31.33",
+      "verseNumber": 33,
+      "text": "כִּ֣י זֹ֣את הַבְּרִ֡ית אֲשֶׁ֣ר אֶכְרֹת֩ אֶת־בֵּ֨ית יִשְׂרָאֵ֜ל אַחֲרֵ֨י הַיָּמִ֤ים הָהֵם֙ נְאֻם־יְהוָ֔ה נָתַ֤תִּי אֶת־תּֽוֹרָתִי֙ בְּקִרְבָּ֔ם וְעַל־לִבָּ֖ם אֶכְתֲּבֶ֑נָּה וְהָיִ֤יתִי לָהֶם֙ לֵֽאלֹהִ֔ים וְהֵ֖מָּה יִֽהְיוּ־לִ֥י לְעָֽם ׃ Lematy: כִּ֣י (3588 a; HC); זֹ֣את (2063; HPdxfs); הַבְּרִ֡ית (d/1285; HTd/Ncfsa); אֲשֶׁ֣ר (834 a; HTr); אֶכְרֹת֩ (3772; HVqi1cs); אֶת (854; HR); בֵּ֨ית (1004 b; HNcmsc); יִשְׂרָאֵ֜ל (3478; HNp); אַחֲרֵ֨י (310 a; HR); הַיָּמִ֤ים (d/3117; HTd/Ncmpa); הָהֵם֙ (d/1992; HTd/Pp3mp); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); נָתַ֤תִּי (5414; HVqp1cs); אֶת (853; HTo); תּֽוֹרָתִי֙ (8451; HNcfsc/Sp1cs); בְּקִרְבָּ֔ם (b/7130; HR/Ncmsc/Sp3mp); וְעַל (c/5921 a; HC/R); לִבָּ֖ם (3820 a; HNcmsc/Sp3mp); אֶכְתֲּבֶ֑נָּה (3789; HVqi1cs/Sp3fs); וְהָיִ֤יתִי (c/1961; HC/Vqp1cs); לָהֶם֙ (l; HR/Sp3mp); לֵֽאלֹהִ֔ים (l/430; HR/Ncmpa); וְהֵ֖מָּה (c/1992; HC/Pp3mp); יִֽהְיוּ (1961; HVqi3mp); לִ֥י (l; HR/Sp1cs); לְעָֽם (l/5971 a; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.JER.31.34",
+      "verseNumber": 34,
+      "text": "וְלֹ֧א יְלַמְּד֣וּ ע֗וֹד אִ֣ישׁ אֶת־רֵעֵ֜הוּ וְאִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר דְּע֖וּ אֶת־יְהוָ֑ה כִּֽי־כוּלָּם֩ יֵדְע֨וּ אוֹתִ֜י לְמִקְטַנָּ֤ם וְעַד־גְּדוֹלָם֙ נְאֻם־יְהוָ֔ה כִּ֤י אֶסְלַח֙ לַֽעֲוֺנָ֔ם וּלְחַטָּאתָ֖ם לֹ֥א אֶזְכָּר־עֽוֹד ׃ ס Lematy: וְלֹ֧א (c/3808; HC/Tn); יְלַמְּד֣וּ (3925; HVpi3mp); ע֗וֹד (5750; HD); אִ֣ישׁ (376; HNcmsa); אֶת (853; HTo); רֵעֵ֜הוּ (7453; HNcmsc/Sp3ms); וְאִ֤ישׁ (c/376; HC/Ncmsa); אֶת (853; HTo); אָחִיו֙ (251; HNcmsc/Sp3ms); לֵאמֹ֔ר (l/559; HR/Vqc); דְּע֖וּ (3045; HVqv2mp); אֶת (853; HTo); יְהוָ֑ה (3068; HNp); כִּֽי (3588 a; HC); כוּלָּם֩ (3605; HNcmsc/Sp3mp); יֵדְע֨וּ (3045; HVqi3mp); אוֹתִ֜י (853; HTo/Sp1cs); לְמִקְטַנָּ֤ם (l/m/6996 a; HR/R/Aamsc/Sp3mp); וְעַד (c/5704; HC/R); גְּדוֹלָם֙ (1419 a; HAamsc/Sp3mp); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); כִּ֤י (3588 a; HC); אֶסְלַח֙ (5545; HVqi1cs); לַֽעֲוֺנָ֔ם (l/5771; HR/Ncbsc/Sp3mp); וּלְחַטָּאתָ֖ם (c/l/2403 b; HC/R/Ncfsc/Sp3mp); לֹ֥א (3808; HTn); אֶזְכָּר (2142; HVqi1cs); עֽוֹד (5750; HD)."
+    },
+    {
+      "id": "orig.JER.31.35",
+      "verseNumber": 35,
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה נֹתֵ֥ן שֶׁ֨מֶשׁ֙ לְא֣וֹר יוֹמָ֔ם חֻקֹּ֛ת יָרֵ֥חַ וְכוֹכָבִ֖ים לְא֣וֹר לָ֑יְלָה רֹגַ֤ע הַיָּם֙ וַיֶּהֱמ֣וּ גַלָּ֔יו יְהוָ֥ה צְבָא֖וֹת שְׁמֽוֹ ׃ Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); נֹתֵ֥ן (5414; HVqrmsa); שֶׁ֨מֶשׁ֙ (8121; HNcbsa); לְא֣וֹר (l/216; HR/Ncbsa); יוֹמָ֔ם (3119; HD); חֻקֹּ֛ת (2708; HNcbpc); יָרֵ֥חַ (3394; HNcmsa); וְכוֹכָבִ֖ים (c/3556; HC/Ncmpa); לְא֣וֹר (l/216; HR/Ncbsa); לָ֑יְלָה (3915; HNcmsa); רֹגַ֤ע (7280 a; HVqrmsa); הַיָּם֙ (d/3220; HTd/Ncmsa); וַיֶּהֱמ֣וּ (c/1993; HC/Vqw3mp); גַלָּ֔יו (1530; HNcmpc/Sp3ms); יְהוָ֥ה (3068; HNp); צְבָא֖וֹת (6635 b; HNcbpa); שְׁמֽוֹ (8034; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.JER.31.36",
+      "verseNumber": 36,
+      "text": "אִם־יָמֻ֜שׁוּ הַחֻקִּ֥ים הָאֵ֛לֶּה מִלְּפָנַ֖י נְאֻם־יְהוָ֑ה גַּם֩ זֶ֨רַע יִשְׂרָאֵ֜ל יִשְׁבְּת֗וּ מִֽהְי֥וֹת גּ֛וֹי לְפָנַ֖י כָּל־הַיָּמִֽים ׃ ס Lematy: אִם (518 a; HC); יָמֻ֜שׁוּ (4185; HVqi3mp); הַחֻקִּ֥ים (d/2706; HTd/Ncmpa); הָאֵ֛לֶּה (d/428; HTd/Pdxcp); מִלְּפָנַ֖י (m/l/6440; HR/R/Ncbpc/Sp1cs); נְאֻם (5002; HNcmsc); יְהוָ֑ה (3068; HNp); גַּם֩ (1571; HTa); זֶ֨רַע (2233; HNcmsc); יִשְׂרָאֵ֜ל (3478; HNp); יִשְׁבְּת֗וּ (7673 a; HVqi3mp); מִֽהְי֥וֹת (m/1961; HR/Vqc); גּ֛וֹי (1471 a; HNcmsa); לְפָנַ֖י (l/6440; HR/Ncbpc/Sp1cs); כָּל (3605; HNcmsc); הַיָּמִֽים (d/3117; HTd/Ncmpa)."
+    },
+    {
+      "id": "orig.JER.31.37",
+      "verseNumber": 37,
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה אִם־יִמַּ֤דּוּ שָׁמַ֨יִם֙ מִלְמַ֔עְלָה וְיֵחָקְר֥וּ מֽוֹסְדֵי־אֶ֖רֶץ לְמָ֑טָּה גַּם־אֲנִ֞י אֶמְאַ֨ס בְּכָל־זֶ֧רַע יִשְׂרָאֵ֛ל עַֽל־כָּל־אֲשֶׁ֥ר עָשׂ֖וּ נְאֻם־יְהוָֽה ׃ ס Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); אִם (518 a; HC); יִמַּ֤דּוּ (4058; HVNi3mp); שָׁמַ֨יִם֙ (8064; HNcmpa); מִלְמַ֔עְלָה (m/l/4605; HR/R/D/Sd); וְיֵחָקְר֥וּ (c/2713; HC/VNi3mp); מֽוֹסְדֵי (4146; HNcbpc); אֶ֖רֶץ (776; HNcbsa); לְמָ֑טָּה (l/4295; HR/D); גַּם (1571; HTa); אֲנִ֞י (589; HPp1cs); אֶמְאַ֨ס (3988 a; HVqi1cs); בְּכָל (b/3605; HR/Ncmsc); זֶ֧רַע (2233; HNcmsc); יִשְׂרָאֵ֛ל (3478; HNp); עַֽל (5921 a; HR); כָּל (3605; HNcmsc); אֲשֶׁ֥ר (834 a; HTr); עָשׂ֖וּ (6213 a; HVqp3cp); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.JER.31.38",
+      "verseNumber": 38,
+      "text": "הִנֵּ֛ה יָמִ֥ים בָּאִ֖ים נְאֻם־יְהוָ֑ה וְנִבְנְתָ֤ה הָעִיר֙ לַֽיהוָ֔ה מִמִּגְדַּ֥ל חֲנַנְאֵ֖ל שַׁ֥עַר הַפִּנָּֽה ׃ Lematy: הִנֵּ֛ה (2009; HTm); יָמִ֥ים (3117; HNcmpa); בָּאִ֖ים (935; HVqrmpa); נְאֻם (5002; HNcmsc); יְהוָ֑ה (3068; HNp); וְנִבְנְתָ֤ה (c/1129; HC/VNq3fs); הָעִיר֙ (d/5892 b; HTd/Ncfsa); לַֽיהוָ֔ה (l/3068; HR/Np); מִמִּגְדַּ֥ל (m/4026; HR/Ncbsc); חֲנַנְאֵ֖ל (2606; HNp); שַׁ֥עַר (8179; HNcmsc); הַפִּנָּֽה (d/6438; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.JER.31.39",
+      "verseNumber": 39,
+      "text": "וְיָצָ֨א ע֜וֹד [ketiw: קוה] קָ֤ו הַמִּדָּה֙ נֶגְדּ֔וֹ עַ֖ל גִּבְעַ֣ת גָּרֵ֑ב וְנָסַ֖ב גֹּעָֽתָה ׃ Lematy: וְיָצָ֨א (c/3318; HC/Vqq3ms); ע֜וֹד (5750; HD); [ketiw: קוה] (6961; HNcmsc); קָ֤ו (6957 b; HNcmsc); הַמִּדָּה֙ (d/4060 a; HTd/Ncfsa); נֶגְדּ֔וֹ (5048; HR/Sp3ms); עַ֖ל (5921 a; HR); גִּבְעַ֣ת (1389; HNcfsc); גָּרֵ֑ב (1619; HNp); וְנָסַ֖ב (c/5437; HC/VNq3ms); גֹּעָֽתָה (1601; HNp/Sd)."
+    },
+    {
+      "id": "orig.JER.31.40",
+      "verseNumber": 40,
+      "text": "וְכָל־הָעֵ֣מֶק הַפְּגָרִ֣ים ׀ וְהַדֶּ֡שֶׁן וְכָֽל־[ketiw: השרמות] הַשְּׁדֵמוֹת֩ עַד־נַ֨חַל קִדְר֜וֹן עַד־פִּנַּ֨ת שַׁ֤עַר הַסּוּסִים֙ מִזְרָ֔חָה קֹ֖דֶשׁ לַֽיהוָ֑ה לֹֽא־יִנָּתֵ֧שׁ וְֽלֹא־יֵהָרֵ֛ס ע֖וֹד לְעוֹלָֽם ׃ ס Lematy: וְכָל (c/3605; HC/Ncmsc); הָעֵ֣מֶק (d/6010; HTd/Ncmsa); הַפְּגָרִ֣ים (d/6297; HTd/Ncmpa); וְהַדֶּ֡שֶׁן (c/d/1880; HC/Td/Ncmsa); וְכָֽל (c/3605; HC/Ncmsc); [ketiw: השרמות] (d/8309; HTd/Ncfpa); הַשְּׁדֵמוֹת֩ (d/7709; HTd/Ncfpa); עַד (5704; HR); נַ֨חַל (5158 a; HNcmsc); קִדְר֜וֹן (6939; HNp); עַד (5704; HR); פִּנַּ֨ת (6438; HNcfsc); שַׁ֤עַר (8179; HNcmsc); הַסּוּסִים֙ (d/5483 b; HTd/Ncmpa); מִזְרָ֔חָה (4217; HNcmsa/Sd); קֹ֖דֶשׁ (6944; HNcmsa); לַֽיהוָ֑ה (l/3068; HR/Np); לֹֽא (3808; HTn); יִנָּתֵ֧שׁ (5428; HVNi3ms); וְֽלֹא (c/3808; HC/Tn); יֵהָרֵ֛ס (2040; HVNi3ms); ע֖וֹד (5750; HD); לְעוֹלָֽם (l/5769; HR/Ncmsa)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JER.31",
+      "title": "Warstwa Głębia",
+      "text": "- בָּעֵת הַהִיא נְאֻם־יְהוָה אֶֽהְיֶה לֵֽאלֹהִים לְכֹל מִשְׁפְּחוֹת יִשְׂרָאֵל וְהֵמָּה יִֽהְיוּ־לִי לְעָֽם ׃ ס (werset pierwszym) oddano „W tym czasie — wyrocznia PANA — będę Bogiem wszystkich rodów Izraela, a oni będą Moim ludem.”.\n- כֹּה אָמַר יְהוָה מָצָא חֵן בַּמִּדְבָּר עַם שְׂרִידֵי חָרֶב הָלוֹךְ לְהַרְגִּיעוֹ יִשְׂרָאֵֽל ׃ (werset drugim) oddano „Tak mówi PAN: Lud, który ocalał od miecza, znalazł łaskę na pustyni; Izrael idzie ku swojemu odpoczynkowi.” — karta decyzji YELLOW poniżej.\n- מֵרָחוֹק יְהוָה נִרְאָה לִי וְאַהֲבַת עוֹלָם אֲהַבְתִּיךְ עַל־כֵּן מְשַׁכְתִּיךְ חָֽסֶד ׃ (werset trzecim) oddano „Z daleka PAN ukazał mi się: Umiłowałem cię miłością wieczną, dlatego przyciągnąłem cię wierną miłością.” — karta decyzji YELLOW poniżej.\n- עוֹד אֶבְנֵךְ וְֽנִבְנֵית בְּתוּלַת יִשְׂרָאֵל עוֹד תַּעְדִּי תֻפַּיִךְ וְיָצָאת בִּמְחוֹל מְשַׂחֲקִֽים ׃ (werset czwartym) oddano „Znowu cię zbuduję i zostaniesz zbudowana, dziewico Izraela; znowu przyozdobisz się swoimi bębenkami i wyjdziesz w tańcu bawiących się.”.\n- עוֹד תִּטְּעִי כְרָמִים בְּהָרֵי שֹֽׁמְרוֹן נָטְעוּ נֹטְעִים וְחִלֵּֽלוּ ׃ (werset piątym) oddano „Znowu zasadzisz winnice na górach Samarii; sadzący zasadzą i będą spożywać owoce.” — karta decyzji YELLOW poniżej.\n- כִּי יֶשׁ־יוֹם קָרְאוּ נֹצְרִים בְּהַר אֶפְרָיִם קוּמוּ וְנַעֲלֶה צִיּוֹן אֶל־יְהוָה אֱלֹהֵֽינוּ ׃ פ (werset szóstym) oddano „Bo nadchodzi dzień, gdy strażnicy zawołają na górze Efraima: Wstańcie, pójdźmy na Syjon, do PANA, naszego Boga.”.\n- כִּי־כֹה ׀ אָמַר יְהוָה רָנּוּ לְיַֽעֲקֹב שִׂמְחָה וְצַהֲלוּ בְּרֹאשׁ הַגּוֹיִם הַשְׁמִיעוּ הַֽלְלוּ וְאִמְרוּ הוֹשַׁע יְהוָה אֶֽת־עַמְּךָ אֵת שְׁאֵרִית יִשְׂרָאֵֽל ׃ (werset siódmym) oddano „Bo tak mówi PAN: Śpiewajcie radośnie Jakubowi i krzyczcie na czele narodów; ogłaszajcie, chwalcie i mówcie: Wybaw, PANIE, Twój lud, resztę Izraela.”.\n- הִנְנִי מֵבִיא אוֹתָם מֵאֶרֶץ צָפוֹן וְקִבַּצְתִּים מִיַּרְכְּתֵי־אָרֶץ בָּם עִוֵּר וּפִסֵּחַ הָרָה וְיֹלֶדֶת יַחְדָּו קָהָל גָּדוֹל יָשׁוּבוּ הֵֽנָּה ׃ (werset ósmym) oddano „Oto przyprowadzę ich z ziemi północnej i zgromadzę ich z krańców ziemi; wśród nich ślepy i chromy, brzemienna i rodząca razem; wielkie zgromadzenie powróci tu.”.\n- בִּבְכִי יָבֹאוּ וּֽבְתַחֲנוּנִים אֽוֹבִילֵם אֽוֹלִיכֵם אֶל־נַחֲלֵי מַיִם בְּדֶרֶךְ יָשָׁר לֹא יִכָּשְׁלוּ בָּהּ כִּֽי־הָיִיתִי לְיִשְׂרָאֵל לְאָב וְאֶפְרַיִם בְּכֹרִי הֽוּא ׃ ס (werset dziewiątym) oddano „Przyjdą z płaczem, a Ja poprowadzę ich wśród błagań; poprowadzę ich nad strumienie wód prostą drogą, na której się nie potkną, bo jestem Ojcem dla Izraela, a Efraim jest Moim pierworodnym.” — karta decyzji YELLOW poniżej.\n- שִׁמְעוּ דְבַר־יְהוָה גּוֹיִם וְהַגִּידוּ בָאִיִּים מִמֶּרְחָק וְאִמְרוּ מְזָרֵה יִשְׂרָאֵל יְקַבְּצֶנּוּ וּשְׁמָרוֹ כְּרֹעֶה עֶדְרֽוֹ ׃ (werset dziesiątym) oddano „Słuchajcie słowa PANA, narody, i ogłaszajcie na odległych wyspach, i mówcie: Ten, który rozproszył Izraela, zgromadzi go i będzie go strzegł jak pasterz swojej trzody.”.\n- כִּֽי־פָדָה יְהוָה אֶֽת־יַעֲקֹב וּגְאָלוֹ מִיַּד חָזָק מִמֶּֽנּוּ ׃ (werset jedenastym) oddano „Bo PAN wykupił Jakuba i wybawił go z ręki silniejszego od niego.”.\n- וּבָאוּ וְרִנְּנוּ בִמְרוֹם־צִיּוֹן וְנָהֲרוּ אֶל־טוּב יְהוָה עַל־דָּגָן וְעַל־תִּירֹשׁ וְעַל־יִצְהָר וְעַל־בְּנֵי־צֹאן וּבָקָר וְהָיְתָה נַפְשָׁם כְּגַן רָוֶה וְלֹא־יוֹסִיפוּ לְדַאֲבָה עֽוֹד ׃ (werset dwunastym) oddano „I przyjdą i będą śpiewać na wyżynie Syjonu, i popłyną ku dobru PANA: ku zbożu, winu i oliwie, ku młodym trzody i bydła; ich dusza będzie jak nawodniony ogród i już nie będą omdlewać z żalu.” — karta decyzji YELLOW poniżej.\n- אָז תִּשְׂמַח בְּתוּלָה בְּמָחוֹל וּבַחֻרִים וּזְקֵנִים יַחְדָּו וְהָפַכְתִּי אֶבְלָם לְשָׂשׂוֹן וְנִחַמְתִּים וְשִׂמַּחְתִּים מִיגוֹנָֽם ׃ (werset trzynastym) oddano „Wtedy dziewica uraduje się w tańcu, młodzieńcy i starcy razem; zamienię ich żałobę w radość, pocieszę ich i rozweselę ich po ich smutku.”.\n- וְרִוֵּיתִי נֶפֶשׁ הַכֹּהֲנִים דָּשֶׁן וְעַמִּי אֶת־טוּבִי יִשְׂבָּעוּ נְאֻם־יְהוָֽה ׃ ס (werset czternastym) oddano „I nasycę duszę kapłanów tłustością, a Mój lud nasyci się Moim dobrem — wyrocznia PANA.”.\n- כֹּה ׀ אָמַר יְהוָה קוֹל בְּרָמָה נִשְׁמָע נְהִי בְּכִי תַמְרוּרִים רָחֵל מְבַכָּה עַל־בָּנֶיהָ מֵאֲנָה לְהִנָּחֵם עַל־בָּנֶיהָ כִּי אֵינֶֽנּוּ ׃ ס (werset piętnastym) oddano „Tak mówi PAN: Głos w Rama słychać, lament, gorzki płacz; Rachela płacze nad swoimi dziećmi, odmawia pocieszenia po swoich dzieciach, bo ich nie ma.” — karta decyzji YELLOW poniżej.\n- כֹּה ׀ אָמַר יְהוָה מִנְעִי קוֹלֵךְ מִבֶּכִי וְעֵינַיִךְ מִדִּמְעָה כִּי יֵשׁ שָׂכָר לִפְעֻלָּתֵךְ נְאֻם־יְהוָה וְשָׁבוּ מֵאֶרֶץ אוֹיֵֽב ׃ (werset szesnastym) oddano „Tak mówi PAN: Powstrzymaj swój głos od płaczu i swoje oczy od łez, bo jest nagroda za twoją pracę — wyrocznia PANA — i powrócą z ziemi wroga.”.\n- וְיֵשׁ־תִּקְוָה לְאַחֲרִיתֵךְ נְאֻם־יְהוָה וְשָׁבוּ בָנִים לִגְבוּלָֽם ׃ ס (werset siedemnastym) oddano „Jest nadzieja dla twojej przyszłości — wyrocznia PANA — i dzieci powrócą do swojej granicy.”.\n- שָׁמוֹעַ שָׁמַעְתִּי אֶפְרַיִם מִתְנוֹדֵד יִסַּרְתַּנִי וָֽאִוָּסֵר כְּעֵגֶל לֹא לֻמָּד הֲשִׁיבֵנִי וְאָשׁוּבָה כִּי אַתָּה יְהוָה אֱלֹהָֽי ׃ (werset osiemnastym) oddano „Słyszałem wyraźnie Efraima, jak się żalił: Skarciłeś mnie i zostałem skarcony jak nieoswojony cielec; przyprowadź mnie z powrotem, a powrócę, bo Ty jesteś PAN, mój Bóg.” — karta decyzji YELLOW poniżej.\n- כִּֽי־אַחֲרֵי שׁוּבִי נִחַמְתִּי וְאַֽחֲרֵי הִוָּדְעִי סָפַקְתִּי עַל־יָרֵךְ בֹּשְׁתִּי וְגַם־נִכְלַמְתִּי כִּי נָשָׂאתִי חֶרְפַּת נְעוּרָֽי ׃ (werset dziewiętnastym) oddano „Bo po moim powrocie żałowałem, a po pouczeniu mnie uderzałem się w biodro; wstydziłem się i byłem zawstydzony, bo nosiłem hańbę mojej młodości.” — karta decyzji YELLOW poniżej.\n- הֲבֵן יַקִּיר לִי אֶפְרַיִם אִם יֶלֶד שַׁעֲשֻׁעִים כִּֽי־מִדֵּי דַבְּרִי בּוֹ זָכֹר אֶזְכְּרֶנּוּ עוֹד עַל־כֵּן הָמוּ מֵעַי לוֹ רַחֵם אֲֽרַחֲמֶנּוּ נְאֻם־יְהוָֽה ׃ ס (werset dwudziestym) oddano „Czy Efraim jest Mi drogim synem? Czy jest dzieckiem rozkoszy? Bo ilekroć mówię o nim, wciąż go wspominam; dlatego Moje wnętrze wzrusza się dla niego; z pewnością zlituję się nad nim — wyrocznia PANA.” — karta decyzji YELLOW poniżej.\n- הַצִּיבִי לָךְ צִיֻּנִים שִׂמִי לָךְ תַּמְרוּרִים שִׁתִי לִבֵּךְ לַֽמְסִלָּה דֶּרֶךְ [ketiw: הלכתי] הָלָכְתְּ שׁוּבִי בְּתוּלַת יִשְׂרָאֵל שֻׁבִי אֶל־עָרַיִךְ אֵֽלֶּה ׃ (werset dwudziestym pierwszym) oddano „Postaw sobie znaki drogowe, ustaw sobie słupy; zwróć swoje serce ku drodze, ku drodze, którą szłaś; wróć, dziewico Izraela, wróć do tych swoich miast.” — karta decyzji YELLOW poniżej.\n- עַד־מָתַי תִּתְחַמָּקִין הַבַּת הַשּֽׁוֹבֵבָה כִּֽי־בָרָא יְהוָה חֲדָשָׁה בָּאָרֶץ נְקֵבָה תְּסוֹבֵֽב גָּֽבֶר ׃ ס (werset dwudziestym drugim) oddano „Jak długo będziesz się wahać, córko odstępna? Bo PAN stworzył nowość na ziemi: kobieta otoczy mężczyznę.” — karta decyzji YELLOW poniżej.\n- כֹּֽה־אָמַר יְהוָה צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל עוֹד יֹאמְרוּ אֶת־הַדָּבָר הַזֶּה בְּאֶרֶץ יְהוּדָה וּבְעָרָיו בְּשׁוּבִי אֶת־שְׁבוּתָם יְבָרֶכְךָ יְהוָה נְוֵה־צֶדֶק הַר הַקֹּֽדֶשׁ ׃ (werset dwudziestym trzecim) oddano „Tak mówi PAN Zastępów, Bóg Izraela: Jeszcze będą mówić to słowo w ziemi Judy i w jej miastach, gdy odmienię ich los: Niech PAN cię błogosławi, mieszkanie sprawiedliwości, góro święta!”.\n- וְיָשְׁבוּ בָהּ יְהוּדָה וְכָל־עָרָיו יַחְדָּו אִכָּרִים וְנָסְעוּ בַּעֵֽדֶר ׃ (werset dwudziestym czwartym) oddano „I będą w niej mieszkać Juda i wszystkie jego miasta razem, rolnicy i ci, którzy wędrują z trzodą.” — karta decyzji YELLOW poniżej.\n- כִּי הִרְוֵיתִי נֶפֶשׁ עֲיֵפָה וְכָל־נֶפֶשׁ דָּאֲבָה מִלֵּֽאתִי ׃ (werset dwudziestym piątym) oddano „Bo orzeźwiłem duszę zmęczoną i każdą duszę omdlewającą napełniłem.” — karta decyzji YELLOW poniżej.\n- עַל־זֹאת הֱקִיצֹתִי וָאֶרְאֶה וּשְׁנָתִי עָרְבָה לִּֽי ׃ ס (werset dwudziestym szóstym) oddano „Dlatego obudziłem się i zobaczyłem, a mój sen był mi miły.”.\n- הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְזָרַעְתִּי אֶת־בֵּית יִשְׂרָאֵל וְאֶת־בֵּית יְהוּדָה זֶרַע אָדָם וְזֶרַע בְּהֵמָֽה ׃ (werset dwudziestym siódmym) oddano „Oto nadchodzą dni — wyrocznia PANA — gdy obsieję dom Izraela i dom Judy nasieniem człowieka i nasieniem bydła.”.\n- וְהָיָה כַּאֲשֶׁר שָׁקַדְתִּי עֲלֵיהֶם לִנְתוֹשׁ וְלִנְתוֹץ וְלַהֲרֹס וּלְהַאֲבִיד וּלְהָרֵעַ כֵּן אֶשְׁקֹד עֲלֵיהֶם לִבְנוֹת וְלִנְטוֹעַ נְאֻם־יְהוָֽה ׃ (werset dwudziestym ósmym) oddano „I stanie się: jak czuwałem nad nimi, aby wykorzeniać, burzyć, niszczyć, gubić i szkodzić, tak będę czuwał nad nimi, aby budować i sadzić — wyrocznia PANA.”.\n- בַּיָּמִים הָהֵם לֹא־יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר וְשִׁנֵּי בָנִים תִּקְהֶֽינָה ׃ (werset dwudziestym dziewiątym) oddano „W tych dniach już nie będą mówić: Ojcowie jedli kwaśne jagody, a zęby dzieci ścierpły.”.\n- כִּי אִם־אִישׁ בַּעֲוֺנוֹ יָמוּת כָּל־הָֽאָדָם הָאֹכֵל הַבֹּסֶר תִּקְהֶינָה שִׁנָּֽיו ׃ ס (werset trzydziestym) oddano „Lecz każdy umrze za swoją winę; każdy człowiek, który je kwaśne jagody, jego zęby ścierpną.”.\n- הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְכָרַתִּי אֶת־בֵּית יִשְׂרָאֵל וְאֶת־בֵּית יְהוּדָה בְּרִית חֲדָשָֽׁה ׃ (werset trzydziestym pierwszym) oddano „Oto nadchodzą dni — wyrocznia PANA — gdy zawrę z domem Izraela i z domem Judy nowe przymierze.”.\n- לֹא כַבְּרִית אֲשֶׁר כָּרַתִּי אֶת־אֲבוֹתָם בְּיוֹם הֶחֱזִיקִי בְיָדָם לְהוֹצִיאָם מֵאֶרֶץ מִצְרָיִם אֲשֶׁר־הֵמָּה הֵפֵרוּ אֶת־בְּרִיתִי וְאָנֹכִי בָּעַלְתִּי בָם נְאֻם־יְהוָֽה ׃ (werset trzydziestym drugim) oddano „Nie takie jak przymierze, które zawarłem z ich ojcami w dniu, gdy ująłem ich za rękę, aby wyprowadzić ich z ziemi egipskiej; oni złamali Moje przymierze, a Ja byłem ich panem — wyrocznia PANA.” — karta decyzji YELLOW poniżej.\n- כִּי זֹאת הַבְּרִית אֲשֶׁר אֶכְרֹת אֶת־בֵּית יִשְׂרָאֵל אַחֲרֵי הַיָּמִים הָהֵם נְאֻם־יְהוָה נָתַתִּי אֶת־תּֽוֹרָתִי בְּקִרְבָּם וְעַל־לִבָּם אֶכְתֲּבֶנָּה וְהָיִיתִי לָהֶם לֵֽאלֹהִים וְהֵמָּה יִֽהְיוּ־לִי לְעָֽם ׃ (werset trzydziestym trzecim) oddano „Bo to jest przymierze, które zawrę z domem Izraela po tych dniach — wyrocznia PANA: włożę Moje Prawo w ich wnętrze i napiszę je na ich sercu; i będę ich Bogiem, a oni będą Moim ludem.”.\n- וְלֹא יְלַמְּדוּ עוֹד אִישׁ אֶת־רֵעֵהוּ וְאִישׁ אֶת־אָחִיו לֵאמֹר דְּעוּ אֶת־יְהוָה כִּֽי־כוּלָּם יֵדְעוּ אוֹתִי לְמִקְטַנָּם וְעַד־גְּדוֹלָם נְאֻם־יְהוָה כִּי אֶסְלַח לַֽעֲוֺנָם וּלְחַטָּאתָם לֹא אֶזְכָּר־עֽוֹד ׃ ס (werset trzydziestym czwartym) oddano „I już nie będą uczyć jeden drugiego ani każdy swojego brata, mówiąc: Poznajcie PANA, bo wszyscy będą Mnie znać, od najmniejszego z nich do największego — wyrocznia PANA — bo przebaczę ich winę i ich grzechu już nie wspomnę.”.\n- כֹּה ׀ אָמַר יְהוָה נֹתֵן שֶׁמֶשׁ לְאוֹר יוֹמָם חֻקֹּת יָרֵחַ וְכוֹכָבִים לְאוֹר לָיְלָה רֹגַע הַיָּם וַיֶּהֱמוּ גַלָּיו יְהוָה צְבָאוֹת שְׁמֽוֹ ׃ (werset trzydziestym piątym) oddano „Tak mówi PAN, który daje słońce jako światło dnia, ustawy księżyca i gwiazd jako światło nocy, który wzburza morze, a jego fale huczą: PAN Zastępów jest Jego imię.”.\n- אִם־יָמֻשׁוּ הַחֻקִּים הָאֵלֶּה מִלְּפָנַי נְאֻם־יְהוָה גַּם זֶרַע יִשְׂרָאֵל יִשְׁבְּתוּ מִֽהְיוֹת גּוֹי לְפָנַי כָּל־הַיָּמִֽים ׃ ס (werset trzydziestym szóstym) oddano „Jeśli te ustawy odejdą sprzed Mojego oblicza — wyrocznia PANA — to i potomstwo Izraela przestanie być narodem przed Moim obliczem na wszystkie dni.”.\n- כֹּה ׀ אָמַר יְהוָה אִם־יִמַּדּוּ שָׁמַיִם מִלְמַעְלָה וְיֵחָקְרוּ מֽוֹסְדֵי־אֶרֶץ לְמָטָּה גַּם־אֲנִי אֶמְאַס בְּכָל־זֶרַע יִשְׂרָאֵל עַֽל־כָּל־אֲשֶׁר עָשׂוּ נְאֻם־יְהוָֽה ׃ ס (werset trzydziestym siódmym) oddano „Tak mówi PAN: Jeśli niebo w górze zostanie zmierzone i fundamenty ziemi w dole zostaną zbadane, to i Ja odrzucę całe potomstwo Izraela za wszystko, co uczynili — wyrocznia PANA.”.\n- הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְנִבְנְתָה הָעִיר לַֽיהוָה מִמִּגְדַּל חֲנַנְאֵל שַׁעַר הַפִּנָּֽה ׃ (werset trzydziestym ósmym) oddano „Oto nadchodzą dni — wyrocznia PANA — gdy miasto zostanie odbudowane dla PANA od wieży Chananela do Bramy Narożnej.” — karta decyzji YELLOW poniżej.\n- וְיָצָא עוֹד [ketiw: קוה] קָו הַמִּדָּה נֶגְדּוֹ עַל גִּבְעַת גָּרֵב וְנָסַב גֹּעָֽתָה ׃ (werset trzydziestym dziewiątym) oddano „I jeszcze wyjdzie sznur mierniczy prosto do wzgórza Gareb i skręci do Goat.” — karta decyzji YELLOW poniżej.\n- וְכָל־הָעֵמֶק הַפְּגָרִים ׀ וְהַדֶּשֶׁן וְכָֽל־[ketiw: השרמות] הַשְּׁדֵמוֹת עַד־נַחַל קִדְרוֹן עַד־פִּנַּת שַׁעַר הַסּוּסִים מִזְרָחָה קֹדֶשׁ לַֽיהוָה לֹֽא־יִנָּתֵשׁ וְֽלֹא־יֵהָרֵס עוֹד לְעוֹלָֽם ׃ ס (werset czterdziestym) oddano „I cała dolina zwłok i popiołu oraz wszystkie pola aż do potoku Kidron, aż do narożnika Bramy Końskiej na wschód, będą świętością dla PANA; już nigdy nie zostanie wykorzenione ani zburzone.” — karta decyzji YELLOW poniżej.\n- Imię JHWH (lemat 3068) występuje w rozdziale trzydzieści cztery razy — oddano je jako PAN. חֶסֶד występuje raz (werset trzecim) i ma własną kartę YELLOW; אַשְׁרֵי nie występuje (lemat Strong 835). Miejsca ketiw/qere cztery: werset dwudziesty pierwszy (ketiw הלכתי, qere הָלָכְתְּ), werset trzydziesty ósmy (qere בָּאִים zapisane w nocie wariantu pliku, bez osobnej formy ketiw w XML), werset trzydziesty dziewiąty (ketiw קוה, qere קָו) i werset czterdziesty (ketiw השרמות, qere הַשְּׁדֵמוֹת), Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — łaska na pustyni; Izrael idzie ku odpoczynkowi (werset drugim)\nPropozycja: „Lud, który ocalał od miecza, znalazł łaskę na pustyni; Izrael idzie ku swojemu odpoczynkowi” (rekomenduję). Alternatywa: „gdy Izrael szedł, by dać mu odpoczynek”. Uzasadnienie: מָצָא חֵן בַּמִּדְבָּר עַם שְׂרִידֵי חָרֶב הָלוֹךְ לְהַרְגִּיעוֹ יִשְׂרָאֵל — składnia końca wersetu jest trudna: bezokolicznik הָלוֹךְ i לְהַרְגִּיעוֹ przy podmiocie יִשְׂרָאֵל; sens odpoczynku Izraela zachowany bez dopisywania. Status: YELLOW.\n\n### YELLOW 2 — חֶסֶד — wierna miłość (werset trzecim), karta obowiązkowa\nPropozycja: „Umiłowałem cię miłością wieczną, dlatego przyciągnąłem cię wierną miłością” (rekomenduję). Alternatywa: „dlatego przyciągnąłem cię łaskawością”. Uzasadnienie: וְאַהֲבַת עוֹלָם אֲהַבְתִּיךְ עַל־כֵּן מְשַׁכְתִּיךְ חָסֶד — חֶסֶד (lemat 2617) oddano „wierna miłość” jak w rozdziale szesnastym Księgi Jeremiasza; tu stoi bez przyimka jako sposób przyciągnięcia: מָשַׁךְ przyciągnąć, pociągnąć; miłość wieczna i ukazanie się PANA z daleka zachowane wprost. Status: YELLOW.\n\n### YELLOW 3 — sadzący zasadzą i będą spożywać owoce (werset piątym)\nPropozycja: „Znowu zasadzisz winnice na górach Samarii; sadzący zasadzą i będą spożywać owoce” (rekomenduję). Alternatywa: „i będą korzystać z owoców”. Uzasadnienie: עוֹד תִּטְּעִי כְרָמִים בְּהָרֵי שֹׁמְרוֹן נָטְעוּ נֹטְעִים וְחִלֵּלוּ — חָלַל w piel: zacząć spożywać, korzystać z owocu winnicy; „owoce” dopowiedziane z kontekstu winnic, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 4 — Ojciec dla Izraela, Efraim pierworodny (werset dziewiątym)\nPropozycja: „bo jestem Ojcem dla Izraela, a Efraim jest Moim pierworodnym” (rekomenduję). Alternatywa: „bo stałem się Ojcem dla Izraela”. Uzasadnienie: כִּי־הָיִיתִי לְיִשְׂרָאֵל לְאָב וְאֶפְרַיִם בְּכֹרִי הוּא — הָיִיתִי לְאָב byłem, jestem Ojcem; płacz i błagania oraz prosta droga nad strumieniami wód zachowane; neutralność doktrynalna bez dopisywania. Status: YELLOW.\n\n### YELLOW 5 — dusza jak nawodniony ogród (werset dwunastym)\nPropozycja: „ich dusza będzie jak nawodniony ogród i już nie będą omdlewać z żalu” (rekomenduję). Alternatywa: „i już nie będą więdnąć”. Uzasadnienie: וְהָיְתָה נַפְשָׁם כְּגַן רָוֶה וְלֹא־יוֹסִיפוּ לְדַאֲבָה עוֹד — דָּאַב omdlewać, więdnąć z żalu; popłynięcie ku dobru PANA: zbożu, winu, oliwie i młodym trzody zachowane wprost. Status: YELLOW.\n\n### YELLOW 6 — Rachela odmawia pocieszenia (werset piętnastym)\nPropozycja: „Rachela płacze nad swoimi dziećmi, odmawia pocieszenia po swoich dzieciach, bo ich nie ma” (rekomenduję). Alternatywa: „bo już ich nie ma”. Uzasadnienie: רָחֵל מְבַכָּה עַל־בָּנֶיהָ מֵאֲנָה לְהִנָּחֵם עַל־בָּנֶיהָ כִּי אֵינֶנּוּ — אֵינֶנּוּ w liczbie pojedynczej przy dzieciach w liczbie mnogiej oddano zbiorczo „ich nie ma”; głos w Rama i gorzki płacz zachowane bez dopisywania późniejszych odczytań. Status: YELLOW.\n\n### YELLOW 7 — Efraim żali się; nieoswojony cielec (werset osiemnastym)\nPropozycja: „Słyszałem wyraźnie Efraima, jak się żalił: Skarciłeś mnie i zostałem skarcony jak nieoswojony cielec; przyprowadź mnie z powrotem, a powrócę” (rekomenduję). Alternatywa: „jak cielec nieprzyuczony do jarzma”. Uzasadnienie: שָׁמוֹעַ שָׁמַעְתִּי אֶפְרַיִם מִתְנוֹדֵד יִסַּרְתַּנִי וָאִוָּסֵר כְּעֵגֶל לֹא לֻמָּד הֲשִׁיבֵנִי וְאָשׁוּבָה — מִתְנוֹדֵד żalący się, kołyszący się w żalu; bezokolicznik wzmacniający שָׁמוֹעַ oddano „wyraźnie”. Status: YELLOW.\n\n### YELLOW 8 — po pouczeniu mnie uderzałem się w biodro (werset dziewiętnastym)\nPropozycja: „Bo po moim powrocie żałowałem, a po pouczeniu mnie uderzałem się w biodro; wstydziłem się i byłem zawstydzony” (rekomenduję). Alternatywa: „a gdy zostałem poznany, uderzałem się w biodro”. Uzasadnienie: כִּי־אַחֲרֵי שׁוּבִי נִחַמְתִּי וְאַחֲרֵי הִוָּדְעִי סָפַקְתִּי עַל־יָרֵךְ — הִוָּדְעִי być pouczonym, dać się poznać; hańba młodości zachowana wprost. Status: YELLOW.\n\n### YELLOW 9 — drogie dziecko; Moje wnętrze wzrusza się (werset dwudziestym)\nPropozycja: „Czy Efraim jest Mi drogim synem? Czy jest dzieckiem rozkoszy?… dlatego Moje wnętrze wzrusza się dla niego; z pewnością zlituję się nad nim” (rekomenduję). Alternatywa: „Moje serce wzrusza się dla niego”. Uzasadnienie: הֲבֵן יַקִּיר לִי אֶפְרַיִם אִם יֶלֶד שַׁעֲשֻׁעִים oraz עַל־כֵּן הָמוּ מֵעַי לוֹ רַחֵם אֲרַחֲמֶנּוּ — מֵעַי wnętrzności jako siedlisko wzruszenia; bezokolicznik רַחֵם oddano „z pewnością”. Status: YELLOW.\n\n### YELLOW 10 — znaki drogowe; ketiw/qere (werset dwudziestym pierwszym)\nPropozycja: „zwróć swoje serce ku drodze, ku drodze, którą szłaś; wróć, dziewico Izraela, wróć do tych swoich miast” (rekomenduję, za qere). Alternatywa za ketiw: „ku drodze, którą ja szedłem”. Uzasadnienie: שִׁתִי לִבֵּךְ לַמְסִלָּה דֶּרֶךְ הָלָכְתְּ שׁוּבִי בְּתוּלַת יִשְׂרָאֵל — ketiw הלכתי („szedłem”), qere הָלָכְתְּ („szłaś”, forma żeńska zgodna z adresatką); Przekład za qere; znaki i słupy zachowane. Status: YELLOW.\n\n### YELLOW 11 — nowość na ziemi; kobieta otoczy mężczyznę (werset dwudziestym drugim)\nPropozycja: „Jak długo będziesz się wahać, córko odstępna? Bo PAN stworzył nowość na ziemi: kobieta otoczy mężczyznę” (rekomenduję). Alternatywa: „kobieta obejmie mężczyznę” albo „będzie zabiegać o mężczyznę”. Uzasadnienie: עַד־מָתַי תִּתְחַמָּקִין הַבַּת הַשּׁוֹבֵבָה כִּי־בָרָא יְהוָה חֲדָשָׁה בָּאָרֶץ נְקֵבָה תְּסוֹבֵב גָּבֶר — תִּתְחַמָּקִין wahać się, wymykać się; סָבַב otoczyć, obejść; obraz zachowany dosłownie, bez dopisywania wykładni. Status: YELLOW.\n\n### YELLOW 12 — rolnicy i wędrujący z trzodą (werset dwudziestym czwartym)\nPropozycja: „I będą w niej mieszkać Juda i wszystkie jego miasta razem, rolnicy i ci, którzy wędrują z trzodą” (rekomenduję). Alternatywa: „i pasterze wędrujący z trzodą”. Uzasadnienie: וְיָשְׁבוּ בָהּ יְהוּדָה וְכָל־עָרָיו יַחְדָּו אִכָּרִים וְנָסְעוּ בָּעֵדֶר — נָסַע wyruszać, wędrować; „pasterze” byłoby dopisaniem podmiotu, więc zostaje „ci, którzy wędrują”. Status: YELLOW.\n\n### YELLOW 13 — orzeźwiłem duszę zmęczoną (werset dwudziestym piątym)\nPropozycja: „Bo orzeźwiłem duszę zmęczoną i każdą duszę omdlewającą napełniłem” (rekomenduję). Alternatywa: „nasyciłem duszę zmęczoną”. Uzasadnienie: כִּי הִרְוֵיתִי נֶפֶשׁ עֲיֵפָה וְכָל־נֶפֶשׁ דָּאֲבָה מִלֵּאתִי — רָוָה w hifil: napoić, orzeźwić; sen miły z wersetu następnego zachowany wprost. Status: YELLOW.\n\n### YELLOW 14 — Ja byłem ich panem (werset trzydziestym drugim)\nPropozycja: „oni złamali Moje przymierze, a Ja byłem ich panem — wyrocznia PANA” (rekomenduję). Alternatywa: „a Ja byłem ich mężem”. Uzasadnienie: אֲשֶׁר־הֵמָּה הֵפֵרוּ אֶת־בְּרִיתִי וְאָנֹכִי בָּעַלְתִּי בָם נְאֻם־יְהוָה — בָּעַל znaczy panować jako pan i jako mąż; wybrano „panem” dla neutralności doktrynalnej, alternatywę odnotowano; nowe przymierze i Prawo na sercu z wersetów sąsiednich zachowane bez dopisywania. Status: YELLOW.\n\n### YELLOW 15 — miasto odbudowane dla PANA; qere w nocie (werset trzydziestym ósmym)\nPropozycja: „Oto nadchodzą dni — wyrocznia PANA — gdy miasto zostanie odbudowane dla PANA od wieży Chananela do Bramy Narożnej” (rekomenduję, za qere). Alternatywa: brak osobnej formy ketiw w pliku XML do zestawienia. Uzasadnienie: הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה וְנִבְנְתָה הָעִיר לַיהוָה מִמִּגְדַּל חֲנַנְאֵל שַׁעַר הַפִּנָּה — qere בָּאִים zapisane w nocie wariantu pliku źródłowego, bez osobnej formy ketiw w XML; Przekład za qere, nazw własnych nie zmieniano. Status: YELLOW.\n\n### YELLOW 16 — sznur mierniczy; ketiw/qere (werset trzydziestym dziewiątym)\nPropozycja: „I jeszcze wyjdzie sznur mierniczy prosto do wzgórza Gareb i skręci do Goat” (rekomenduję, za qere). Alternatywa za ketiw: forma קוה bez ustalonego odczytu w tym miejscu. Uzasadnienie: וְיָצָא עוֹד קָו הַמִּדָּה נֶגְדּוֹ עַל גִּבְעַת גָּרֵב וְנָסַב גֹּעָתָה — ketiw קוה, qere קָו (sznur); נֶגְדּוֹ prosto, naprzeciw; Przekład za qere. Status: YELLOW.\n\n### YELLOW 17 — dolina zwłok i popiołu; ketiw/qere (werset czterdziestym)\nPropozycja: „I cała dolina zwłok i popiołu oraz wszystkie pola aż do potoku Kidron, aż do narożnika Bramy Końskiej na wschód, będą świętością dla PANA; już nigdy nie zostanie wykorzenione ani zburzone” (rekomenduję, za qere). Alternatywa za ketiw: „wszystkie tarasy” (השרמות). Uzasadnienie: וְכָל־הָעֵמֶק הַפְּגָרִים וְהַדֶּשֶׁן וְכָל הַשְּׁדֵמוֹת עַד־נַחַל קִדְרוֹן עַד פִּנַּת שַׁעַר הַסּוּסִים מִזְרָחָה קֹדֶשׁ לַיהוָה — ketiw השרמות, qere הַשְּׁדֵמוֹת (pola); Przekład za qere; „już nigdy” oddaje לֹא…עוֹד לְעוֹלָם. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JER.31",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPAN umiłował miłością wieczną i przyciągnął wierną miłością; Rachela płacze w Rama, a PAN mówi: powstrzymaj głos od płaczu, bo jest nadzieja dla twojej przyszłości, a nowe przymierze napisze Prawo na sercu.\n\nPytania: Czy wracam drogą, którą szedłem, stawiając znaki ku powrotowi? Czy pozwalam, by PAN napisał swoje Prawo w moim wnętrzu i przebaczył moją winę?\n\nGest na dziś: postaw dziś jeden znak powrotu — jedną konkretną decyzję ku PANU — i powiedz Mu: przyprowadź mnie z powrotem, a powrócę.\n\nModlitwa: PANIE Zastępów, przyciągnij mnie wierną miłością, zamień żałobę w radość i napisz swoje Prawo na moim sercu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
