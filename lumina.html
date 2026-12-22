@@ -4659,6 +4659,43 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
 @media (max-width: 400px) {
   body .lumina-nav :is(.nav-circle-btn, .notif-bell-btn, .nav-menu-btn) { width: 44px !important; height: 44px !important; min-width: 44px !important; flex-basis: 44px !important; }
 }
+/* Przełącznik motywu jasny/ciemny przeniesiony na górną belkę */
+html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch-btn,
+html[data-lumina-theme="light"] body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch-btn,
+html[data-lumina-theme="dark"] body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch-btn {
+  position: static !important;
+  inset: auto !important;
+  bottom: auto !important;
+  right: auto !important;
+  top: auto !important;
+  left: auto !important;
+  z-index: auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  flex: 0 0 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch-btn:hover {
+  transform: translateY(-1px) scale(1.04) !important;
+}
+html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch-btn i {
+  font-size: 1.05rem !important;
+  margin: 0 !important;
+}
+@media (max-width: 767px) {
+  html.cc-edge-theme-ready body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch-btn {
+    display: inline-flex !important;
+  }
+}
 </style>
 <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge11">
 <link rel="stylesheet" href="/css/cc-edge-cue.css?v=20261021_1">
@@ -4808,6 +4845,11 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
             <button type="button" class="btn-nav-support" onclick="openSupportModal()" data-i18n-title="nav.supportTitle" title="Wspieraj Dzieło LUMINA">
                 <i class="fa-solid fa-hand-holding-heart"></i>
                 <span class="btn-nav-cta-text" data-i18n="nav.support">Wspieraj</span>
+            </button>
+
+            <!-- 3b. Przełącznik motywu (Jasny / Ciemny) na górnej belce -->
+            <button type="button" class="lumina-theme-switch-pill nav-theme-switch-btn" id="luminaThemeSwitchBtn" onclick="toggleLuminaTheme()" title="Przełącz motyw (Jasny / Ciemny)" aria-label="Przełącz motyw (Jasny / Ciemny)">
+                <i class="fa-solid fa-moon theme-icon" id="luminaThemeIcon"></i>
             </button>
 
             <!-- 4. User Avatar Profile (when logged in) -->
@@ -15370,10 +15412,7 @@ window.addEventListener('lumina-auth-state', () => {
     });
     </script>
     
-    <!-- ══════════ PŁYWAJĄCY PRZEŁĄCZNIK MOTYWU (LUMINA LIGHT & PURE EDITION) ══════════ -->
-    <button type="button" class="lumina-theme-switch-pill" id="luminaThemeSwitchBtn" onclick="toggleLuminaTheme()" title="Przełącz motyw (Jasny / Ciemny)">
-        <i class="fa-solid fa-moon theme-icon" id="luminaThemeIcon"></i>
-    </button>
+    <!-- Przełącznik motywu (#luminaThemeSwitchBtn) przeniesiony na górną belkę (.lumina-nav-actions) -->
     <script defer src="/js/cc-owner-push-test.js?v=20261008_sender2"></script>
     <script src="/js/lumina-photo-nudge.js?v=20261011_1" defer></script>
     <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
