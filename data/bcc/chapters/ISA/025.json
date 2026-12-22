@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 25",
   "expectedVerseCount": 12,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.54.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA20-ISA29"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/25/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/25/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Uczta i zniszczona śmierć",
+      "title": "PANIE, mój Boże, wywyższam Cię",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Uczta dla wszystkich ludów",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Oto nasz Bóg",
+      "startVerse": 9,
+      "endVerse": 9
+    },
+    {
+      "title": "Ręka PANA spoczywa na tej górze",
+      "startVerse": 10,
       "endVerse": 12
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.25.1",
       "number": 1,
-      "text": "PANIE, Ty jesteś moim Bogiem; wywyższę Cię, będę dziękował Twojemu imieniu, bo uczyniłeś cud, zamysły z dawna — wierność i prawdę.",
+      "text": "PANIE, mój Boże, Ty jesteś; wywyższam Cię, wysławiam Twoje imię, bo uczyniłeś cud, postanowienia z dawna — wierność i prawda.",
       "sourceRefs": [
         "orig.ISA.25.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.25.2",
       "number": 2,
-      "text": "Bo uczyniłeś miasto kupą gruzu, warowne miasto ruiną; pałac obcych nie jest już miastem, nigdy nie zostanie odbudowany.",
+      "text": "Bo uczyniłeś z miasta kopiec gruzów, z warownego miasta ruinę; pałac cudzoziemców nie jest już miastem, nigdy nie będzie odbudowany.",
       "sourceRefs": [
         "orig.ISA.25.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.25.3",
       "number": 3,
-      "text": "Dlatego lud silny będzie Cię czcił, miasto narodów okrutnych będzie się Ciebie bało.",
+      "text": "Dlatego będzie Cię czcić silny lud, miasto okrutnych narodów będzie się Ciebie bać.",
       "sourceRefs": [
         "orig.ISA.25.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.25.4",
       "number": 4,
-      "text": "Bo byłeś twierdzą dla ubogiego, twierdzą dla nędzarza w jego ucisku, schronieniem przed ulewą, cieniem przed upałem, gdy tchnienie okrutników jest jak ulewa bijąca w mur.",
+      "text": "Bo byłeś warownią dla ubogiego, warownią dla biednego w jego ucisku, schronieniem przed ulewą, cieniem przed upałem; bo tchnienie okrutnych jest jak ulewa przeciw murowi.",
       "sourceRefs": [
         "orig.ISA.25.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.25.5",
       "number": 5,
-      "text": "Jak upał na suchej ziemi, tak uciszysz wrzawę obcych; jak upał cieniem obłoku, tak pieśń okrutników zostanie uciszona.",
+      "text": "Jak upał na suchej ziemi, ukrócisz hałas cudzoziemców; jak upał cieniem obłoku, tak śpiew okrutnych zostanie poniżony.",
       "sourceRefs": [
         "orig.ISA.25.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.25.6",
       "number": 6,
-      "text": "PAN Zastępów uczyni dla wszystkich ludów na tej górze ucztę z tłustych potraw, ucztę z win dojrzałych, z potraw tłustych, szpikowych, z win dojrzałych, oczyszczonych.",
+      "text": "I PAN Zastępów uczyni dla wszystkich ludów na tej górze ucztę z tłustych potraw, ucztę z win na osadzie, tłustych potraw pełnych szpiku, win na osadzie dobrze przecedzonych.",
       "sourceRefs": [
         "orig.ISA.25.6"
       ]
@@ -82,7 +97,7 @@
     {
       "id": "ISA.25.7",
       "number": 7,
-      "text": "I zniszczy na tej górze zasłonę zakrywającą wszystkie ludy i przykrycie rozpostarte nad wszystkimi narodami.",
+      "text": "I pochłonie na tej górze oblicze zasłony, zasłony nad wszystkimi ludami, i przykrycie rozpostarte nad wszystkimi narodami.",
       "sourceRefs": [
         "orig.ISA.25.7"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.25.8",
       "number": 8,
-      "text": "Zniszczy śmierć na zawsze; Pan, PAN, otrze łzę z każdej twarzy i usunie hańbę swego ludu z całej ziemi, bo PAN przemówił.",
+      "text": "Pochłonął śmierć na zawsze; i Pan PAN otrze łzę z każdego oblicza, i zdejmie hańbę swojego ludu z całej ziemi, bo PAN powiedział.",
       "sourceRefs": [
         "orig.ISA.25.8"
       ]
@@ -98,7 +113,7 @@
     {
       "id": "ISA.25.9",
       "number": 9,
-      "text": "I powiedzą w tym dniu: Oto nasz Bóg; oczekiwaliśmy Go i On nas zbawi. Oto PAN; oczekiwaliśmy Go, radujmy się i weselmy się Jego zbawieniem.",
+      "text": "I powie się w owym dniu: Oto nasz Bóg, ten, na którego czekaliśmy, aby nas wybawił; to PAN, na którego czekaliśmy; radujmy się i cieszmy się z Jego zbawienia.",
       "sourceRefs": [
         "orig.ISA.25.9"
       ]
@@ -106,7 +121,7 @@
     {
       "id": "ISA.25.10",
       "number": 10,
-      "text": "Bo ręka PANA spocznie na tej górze, a Moab zostanie podeptany na swoim miejscu, jak słoma deptana w gnojowisku.",
+      "text": "Bo ręka PANA spocznie na tej górze, a Moab zostanie podeptany pod Nim, jak depcze się słomę w gnojowisku.",
       "sourceRefs": [
         "orig.ISA.25.10"
       ]
@@ -114,7 +129,7 @@
     {
       "id": "ISA.25.11",
       "number": 11,
-      "text": "I rozciągnie swoje ręce pośrodku niego, jak pływak rozciąga je, by pływać, i poniży jego pychę wraz z przebiegłością jego rąk.",
+      "text": "I rozpostrze swoje ręce pośrodku niego, jak pływak rozpościera je, aby pływać; i poniży jego pychę wraz z przebiegłością jego rąk.",
       "sourceRefs": [
         "orig.ISA.25.11"
       ]
@@ -122,7 +137,7 @@
     {
       "id": "ISA.25.12",
       "number": 12,
-      "text": "I warownię wysokich twoich murów poniży, strąci, powali na ziemię, aż do prochu.",
+      "text": "I warowną twierdzę twoich murów zniży, poniży, powali na ziemię, aż do prochu.",
       "sourceRefs": [
         "orig.ISA.25.12"
       ]
@@ -132,76 +147,76 @@
     {
       "id": "orig.ISA.25.1",
       "verseNumber": 1,
-      "text": "יְהוָ֤ה אֱלֹהַי֙ אַתָּ֔ה אֲרֽוֹמִמְךָ֙ אוֹדֶ֣ה שִׁמְךָ֔ כִּ֥י עָשִׂ֖יתָ פֶּ֑לֶא עֵצ֥וֹת מֵֽרָח֖וֹק אֱמ֥וּנָה אֹֽמֶן Lematy: יְהוָ֤ה (3068) ; אֱלֹהַי֙ (430) ; אַתָּ֔ה (859 a) ; אֲרֽוֹמִמְךָ֙ (7311 a) ; אוֹדֶ֣ה (3034) ; שִׁמְךָ֔ (8034) ; כִּ֥י (3588 a) ; עָשִׂ֖יתָ (6213 a) ; פֶּ֑לֶא (6382) ; עֵצ֥וֹת (6098) ; מֵֽרָח֖וֹק (7350) ; אֱמ֥וּנָה (530) ; אֹֽמֶן (544)."
+      "text": "יְהוָ֤ה אֱלֹהַי֙ אַתָּ֔ה אֲרֽוֹמִמְךָ֙ אוֹדֶ֣ה שִׁמְךָ֔ כִּ֥י עָשִׂ֖יתָ פֶּ֑לֶא עֵצ֥וֹת מֵֽרָח֖וֹק אֱמ֥וּנָה אֹֽמֶן ׃ Lematy: יְהוָ֤ה (3068); אֱלֹהַי֙ (430); אַתָּ֔ה (859 a); אֲרֽוֹמִמְךָ֙ (7311 a); אוֹדֶ֣ה (3034); שִׁמְךָ֔ (8034); כִּ֥י (3588 a); עָשִׂ֖יתָ (6213 a); פֶּ֑לֶא (6382); עֵצ֥וֹת (6098); מֵֽרָח֖וֹק (m/7350); אֱמ֥וּנָה (530); אֹֽמֶן (544). Morfologia: יְהוָ֤ה (HNp); אֱלֹהַי֙ (HNcmpc/Sp1cs); אַתָּ֔ה (HPp2ms); אֲרֽוֹמִמְךָ֙ (HVoi1cs/Sp2ms); אוֹדֶ֣ה (HVhi1cs); שִׁמְךָ֔ (HNcmsc/Sp2ms); כִּ֥י (HC); עָשִׂ֖יתָ (HVqp2ms); פֶּ֑לֶא (HNcmsa); עֵצ֥וֹת (HNcfpa); מֵֽרָח֖וֹק (HR/Aamsa); אֱמ֥וּנָה (HNcfsa); אֹֽמֶן (HNcmsa)."
     },
     {
       "id": "orig.ISA.25.2",
       "verseNumber": 2,
-      "text": "כִּ֣י שַׂ֤מְתָּ מֵעִיר֙ לַגָּ֔ל קִרְיָ֥ה בְצוּרָ֖ה לְמַפֵּלָ֑ה אַרְמ֤וֹן זָרִים֙ מֵעִ֔יר לְעוֹלָ֖ם לֹ֥א יִבָּנֶֽה Lematy: כִּ֣י (3588 a) ; שַׂ֤מְתָּ (7760 a) ; מֵעִיר֙ (5892 b) ; לַגָּ֔ל (1530) ; קִרְיָ֥ה (7151) ; בְצוּרָ֖ה (1219) ; לְמַפֵּלָ֑ה (4654 b) ; אַרְמ֤וֹן (759) ; זָרִים֙ (2114 a) ; מֵעִ֔יר (5892 b) ; לְעוֹלָ֖ם (5769) ; לֹ֥א (3808) ; יִבָּנֶֽה (1129)."
+      "text": "כִּ֣י שַׂ֤מְתָּ מֵעִיר֙ לַגָּ֔ל קִרְיָ֥ה בְצוּרָ֖ה לְמַפֵּלָ֑ה אַרְמ֤וֹן זָרִים֙ מֵעִ֔יר לְעוֹלָ֖ם לֹ֥א יִבָּנֶֽה ׃ Lematy: כִּ֣י (3588 a); שַׂ֤מְתָּ (7760 a); מֵעִיר֙ (m/5892 b); לַגָּ֔ל (l/1530); קִרְיָ֥ה (7151); בְצוּרָ֖ה (1219); לְמַפֵּלָ֑ה (l/4654 b); אַרְמ֤וֹן (759); זָרִים֙ (2114 a); מֵעִ֔יר (m/5892 b); לְעוֹלָ֖ם (l/5769); לֹ֥א (3808); יִבָּנֶֽה (1129). Morfologia: כִּ֣י (HC); שַׂ֤מְתָּ (HVqp2ms); מֵעִיר֙ (HR/Ncfsa); לַגָּ֔ל (HRd/Ncmsa); קִרְיָ֥ה (HNcfsa); בְצוּרָ֖ה (HAafsa); לְמַפֵּלָ֑ה (HR/Ncfsa); אַרְמ֤וֹן (HNcmsc); זָרִים֙ (HAampa); מֵעִ֔יר (HR/Ncfsa); לְעוֹלָ֖ם (HR/Ncmsa); לֹ֥א (HTn); יִבָּנֶֽה (HVNi3ms)."
     },
     {
       "id": "orig.ISA.25.3",
       "verseNumber": 3,
-      "text": "עַל כֵּ֖ן יְכַבְּד֣וּךָ עַם עָ֑ז קִרְיַ֛ת גּוֹיִ֥ם עָרִיצִ֖ים יִירָאֽוּךָ Lematy: עַל (5921 a) ; כֵּ֖ן (3651 c) ; יְכַבְּד֣וּךָ (3513) ; עַם (5971 a) ; עָ֑ז (5794) ; קִרְיַ֛ת (7151) ; גּוֹיִ֥ם (1471 a) ; עָרִיצִ֖ים (6184) ; יִירָאֽוּךָ (3372)."
+      "text": "עַל־כֵּ֖ן יְכַבְּד֣וּךָ עַם־עָ֑ז קִרְיַ֛ת גּוֹיִ֥ם עָרִיצִ֖ים יִירָאֽוּךָ ׃ Lematy: עַל (5921 a); כֵּ֖ן (3651 c); יְכַבְּד֣וּךָ (3513); עַם (5971 a); עָ֑ז (5794); קִרְיַ֛ת (7151); גּוֹיִ֥ם (1471 a); עָרִיצִ֖ים (6184); יִירָאֽוּךָ (3372). Morfologia: עַל (HR); כֵּ֖ן (HTm); יְכַבְּד֣וּךָ (HVpi3mp/Sp2ms); עַם (HNcmsa); עָ֑ז (HAamsa); קִרְיַ֛ת (HNcfsc); גּוֹיִ֥ם (HNcmpa); עָרִיצִ֖ים (HAampa); יִירָאֽוּךָ (HVqi3mp/Sp2ms)."
     },
     {
       "id": "orig.ISA.25.4",
       "verseNumber": 4,
-      "text": "כִּֽי הָיִ֨יתָ מָע֥וֹז לַדָּ֛ל מָע֥וֹז לָאֶבְי֖וֹן בַּצַּר ל֑וֹ מַחְסֶ֤ה מִזֶּ֨רֶם֙ צֵ֣ל מֵחֹ֔רֶב כִּ֛י ר֥וּחַ עָרִיצִ֖ים כְּזֶ֥רֶם קִֽיר Lematy: כִּֽי (3588 a) ; הָיִ֨יתָ (1961) ; מָע֥וֹז (4581) ; לַדָּ֛ל (1800) ; מָע֥וֹז (4581) ; לָאֶבְי֖וֹן (34) ; בַּצַּר (6862 b) ; ל֑וֹ (l) ; מַחְסֶ֤ה (4268) ; מִזֶּ֨רֶם֙ (2230) ; צֵ֣ל (6738) ; מֵחֹ֔רֶב (2721 a) ; כִּ֛י (3588 a) ; ר֥וּחַ (7307) ; עָרִיצִ֖ים (6184) ; כְּזֶ֥רֶם (2230) ; קִֽיר (7023)."
+      "text": "כִּֽי־הָיִ֨יתָ מָע֥וֹז לַדָּ֛ל מָע֥וֹז לָאֶבְי֖וֹן בַּצַּר־ל֑וֹ מַחְסֶ֤ה מִזֶּ֨רֶם֙ צֵ֣ל מֵחֹ֔רֶב כִּ֛י ר֥וּחַ עָרִיצִ֖ים כְּזֶ֥רֶם קִֽיר ׃ Lematy: כִּֽי (3588 a); הָיִ֨יתָ (1961); מָע֥וֹז (4581); לַדָּ֛ל (l/1800); מָע֥וֹז (4581); לָאֶבְי֖וֹן (l/34); בַּצַּר (b/6862 b); ל֑וֹ (l); מַחְסֶ֤ה (4268); מִזֶּ֨רֶם֙ (m/2230); צֵ֣ל (6738); מֵחֹ֔רֶב (m/2721 a); כִּ֛י (3588 a); ר֥וּחַ (7307); עָרִיצִ֖ים (6184); כְּזֶ֥רֶם (k/2230); קִֽיר (7023). Morfologia: כִּֽי (HC); הָיִ֨יתָ (HVqp2ms); מָע֥וֹז (HNcmsa); לַדָּ֛ל (HRd/Aamsa); מָע֥וֹז (HNcmsa); לָאֶבְי֖וֹן (HRd/Aamsa); בַּצַּר (HRd/Aamsa); ל֑וֹ (HR/Sp3ms); מַחְסֶ֤ה (HNcmsa); מִזֶּ֨רֶם֙ (HR/Ncmsa); צֵ֣ל (HNcmsa); מֵחֹ֔רֶב (HR/Ncmsa); כִּ֛י (HC); ר֥וּחַ (HNcbsc); עָרִיצִ֖ים (HAampa); כְּזֶ֥רֶם (HR/Ncmsc); קִֽיר (HNcmsa)."
     },
     {
       "id": "orig.ISA.25.5",
       "verseNumber": 5,
-      "text": "כְּחֹ֣רֶב בְּצָי֔וֹן שְׁא֥וֹן זָרִ֖ים תַּכְנִ֑יעַ חֹ֚רֶב בְּצֵ֣ל עָ֔ב זְמִ֥יר עָֽרִיצִ֖ים יַעֲנֶֽה Lematy: כְּחֹ֣רֶב (2721 a) ; בְּצָי֔וֹן (6724) ; שְׁא֥וֹן (7588) ; זָרִ֖ים (2114 a) ; תַּכְנִ֑יעַ (3665) ; חֹ֚רֶב (2721 a) ; בְּצֵ֣ל (6738) ; עָ֔ב (5645) ; זְמִ֥יר (2158) ; עָֽרִיצִ֖ים (6184) ; יַעֲנֶֽה (6030 b)."
+      "text": "כְּחֹ֣רֶב בְּצָי֔וֹן שְׁא֥וֹן זָרִ֖ים תַּכְנִ֑יעַ חֹ֚רֶב בְּצֵ֣ל עָ֔ב זְמִ֥יר עָֽרִיצִ֖ים יַעֲנֶֽה ׃ פ Lematy: כְּחֹ֣רֶב (k/2721 a); בְּצָי֔וֹן (b/6724); שְׁא֥וֹן (7588); זָרִ֖ים (2114 a); תַּכְנִ֑יעַ (3665); חֹ֚רֶב (2721 a); בְּצֵ֣ל (b/6738); עָ֔ב (5645); זְמִ֥יר (2158); עָֽרִיצִ֖ים (6184); יַעֲנֶֽה (6030 b). Morfologia: כְּחֹ֣רֶב (HR/Ncmsa); בְּצָי֔וֹן (HR/Ncmsa); שְׁא֥וֹן (HNcmsc); זָרִ֖ים (HAampa); תַּכְנִ֑יעַ (HVhi2ms); חֹ֚רֶב (HNcmsa); בְּצֵ֣ל (HR/Ncmsc); עָ֔ב (HNcbsa); זְמִ֥יר (HNcmsc); עָֽרִיצִ֖ים (HAampa); יַעֲנֶֽה (HVqi3ms)."
     },
     {
       "id": "orig.ISA.25.6",
       "verseNumber": 6,
-      "text": "וְעָשָׂה֩ יְהוָ֨ה צְבָא֜וֹת לְכָל הָֽעַמִּים֙ בָּהָ֣ר הַזֶּ֔ה מִשְׁתֵּ֥ה שְׁמָנִ֖ים מִשְׁתֵּ֣ה שְׁמָרִ֑ים שְׁמָנִים֙ מְמֻ֣חָיִ֔ם שְׁמָרִ֖ים מְזֻקָּקִֽים Lematy: וְעָשָׂה֩ (6213 a) ; יְהוָ֨ה (3068) ; צְבָא֜וֹת (6635 b) ; לְכָל (3605) ; הָֽעַמִּים֙ (5971 a) ; בָּהָ֣ר (2022) ; הַזֶּ֔ה (2088) ; מִשְׁתֵּ֥ה (4960) ; שְׁמָנִ֖ים (8081) ; מִשְׁתֵּ֣ה (4960) ; שְׁמָרִ֑ים (8105) ; שְׁמָנִים֙ (8081) ; מְמֻ֣חָיִ֔ם (4229 c) ; שְׁמָרִ֖ים (8105) ; מְזֻקָּקִֽים (2212)."
+      "text": "וְעָשָׂה֩ יְהוָ֨ה צְבָא֜וֹת לְכָל־הָֽעַמִּים֙ בָּהָ֣ר הַזֶּ֔ה מִשְׁתֵּ֥ה שְׁמָנִ֖ים מִשְׁתֵּ֣ה שְׁמָרִ֑ים שְׁמָנִים֙ מְמֻ֣חָיִ֔ם שְׁמָרִ֖ים מְזֻקָּקִֽים ׃ Lematy: וְעָשָׂה֩ (c/6213 a); יְהוָ֨ה (3068); צְבָא֜וֹת (6635 b); לְכָל (l/3605); הָֽעַמִּים֙ (d/5971 a); בָּהָ֣ר (b/2022); הַזֶּ֔ה (d/2088); מִשְׁתֵּ֥ה (4960); שְׁמָנִ֖ים (8081); מִשְׁתֵּ֣ה (4960); שְׁמָרִ֑ים (8105); שְׁמָנִים֙ (8081); מְמֻ֣חָיִ֔ם (4229 c); שְׁמָרִ֖ים (8105); מְזֻקָּקִֽים (2212). Morfologia: וְעָשָׂה֩ (HC/Vqq3ms); יְהוָ֨ה (HNp); צְבָא֜וֹת (HNcbpa); לְכָל (HR/Ncmsc); הָֽעַמִּים֙ (HTd/Ncmpa); בָּהָ֣ר (HRd/Ncmsa); הַזֶּ֔ה (HTd/Pdxms); מִשְׁתֵּ֥ה (HNcmsc); שְׁמָנִ֖ים (HNcmpa); מִשְׁתֵּ֣ה (HNcmsc); שְׁמָרִ֑ים (HNcmpa); שְׁמָנִים֙ (HNcmpa); מְמֻ֣חָיִ֔ם (HVPsmpa); שְׁמָרִ֖ים (HNcmpa); מְזֻקָּקִֽים (HVPsmpa)."
     },
     {
       "id": "orig.ISA.25.7",
       "verseNumber": 7,
-      "text": "וּבִלַּע֙ בָּהָ֣ר הַזֶּ֔ה פְּנֵֽי הַלּ֥וֹט הַלּ֖וֹט עַל כָּל הָֽעַמִּ֑ים וְהַמַּסֵּכָ֥ה הַנְּסוּכָ֖ה עַל כָּל הַגּוֹיִֽם Lematy: וּבִלַּע֙ (1104) ; בָּהָ֣ר (2022) ; הַזֶּ֔ה (2088) ; פְּנֵֽי (6440) ; הַלּ֥וֹט (3875) ; הַלּ֖וֹט (3874) ; עַל (5921 a) ; כָּל (3605) ; הָֽעַמִּ֑ים (5971 a) ; וְהַמַּסֵּכָ֥ה (4541 b) ; הַנְּסוּכָ֖ה (5259) ; עַל (5921 a) ; כָּל (3605) ; הַגּוֹיִֽם (1471 a)."
+      "text": "וּבִלַּע֙ בָּהָ֣ר הַזֶּ֔ה פְּנֵֽי־הַלּ֥וֹט ׀ הַלּ֖וֹט עַל־כָּל־הָֽעַמִּ֑ים וְהַמַּסֵּכָ֥ה הַנְּסוּכָ֖ה עַל־כָּל־הַגּוֹיִֽם ׃ Lematy: וּבִלַּע֙ (c/1104); בָּהָ֣ר (b/2022); הַזֶּ֔ה (d/2088); פְּנֵֽי (6440); הַלּ֥וֹט (d/3875); הַלּ֖וֹט (d/3874); עַל (5921 a); כָּל (3605); הָֽעַמִּ֑ים (d/5971 a); וְהַמַּסֵּכָ֥ה (c/d/4541 b); הַנְּסוּכָ֖ה (d/5259); עַל (5921 a); כָּל (3605); הַגּוֹיִֽם (d/1471 a). Morfologia: וּבִלַּע֙ (HC/Vpq3ms); בָּהָ֣ר (HRd/Ncmsa); הַזֶּ֔ה (HTd/Pdxms); פְּנֵֽי (HNcbpc); הַלּ֥וֹט (HTd/Vqrmsa); הַלּ֖וֹט (HTd/Vqrmsa); עַל (HR); כָּל (HNcmsc); הָֽעַמִּ֑ים (HTd/Ncmpa); וְהַמַּסֵּכָ֥ה (HC/Td/Ncfsa); הַנְּסוּכָ֖ה (HTd/Vqsfsa); עַל (HR); כָּל (HNcmsc); הַגּוֹיִֽם (HTd/Ncmpa)."
     },
     {
       "id": "orig.ISA.25.8",
       "verseNumber": 8,
-      "text": "בִּלַּ֤ע הַמָּ֨וֶת֙ לָנֶ֔צַח וּמָחָ֨ה אֲדֹנָ֧י יְהוִ֛ה דִּמְעָ֖ה מֵעַ֣ל כָּל פָּנִ֑ים וְחֶרְפַּ֣ת עַמּ֗וֹ יָסִיר֙ מֵעַ֣ל כָּל הָאָ֔רֶץ כִּ֥י יְהוָ֖ה דִּבֵּֽר Lematy: בִּלַּ֤ע (1104) ; הַמָּ֨וֶת֙ (4194) ; לָנֶ֔צַח (5331) ; וּמָחָ֨ה (4229 a) ; אֲדֹנָ֧י (136) ; יְהוִ֛ה (3069) ; דִּמְעָ֖ה (1832) ; מֵעַ֣ל (5921 a) ; כָּל (3605) ; פָּנִ֑ים (6440) ; וְחֶרְפַּ֣ת (2781) ; עַמּ֗וֹ (5971 a) ; יָסִיר֙ (5493) ; מֵעַ֣ל (5921 a) ; כָּל (3605) ; הָאָ֔רֶץ (776) ; כִּ֥י (3588 a) ; יְהוָ֖ה (3068) ; דִּבֵּֽר (1696)."
+      "text": "בִּלַּ֤ע הַמָּ֨וֶת֙ לָנֶ֔צַח וּמָחָ֨ה אֲדֹנָ֧י יְהוִ֛ה דִּמְעָ֖ה מֵעַ֣ל כָּל־פָּנִ֑ים וְחֶרְפַּ֣ת עַמּ֗וֹ יָסִיר֙ מֵעַ֣ל כָּל־הָאָ֔רֶץ כִּ֥י יְהוָ֖ה דִּבֵּֽר ׃ פ Lematy: בִּלַּ֤ע (1104); הַמָּ֨וֶת֙ (d/4194); לָנֶ֔צַח (l/5331); וּמָחָ֨ה (c/4229 a); אֲדֹנָ֧י (136); יְהוִ֛ה (3069); דִּמְעָ֖ה (1832); מֵעַ֣ל (m/5921 a); כָּל (3605); פָּנִ֑ים (6440); וְחֶרְפַּ֣ת (c/2781); עַמּ֗וֹ (5971 a); יָסִיר֙ (5493); מֵעַ֣ל (m/5921 a); כָּל (3605); הָאָ֔רֶץ (d/776); כִּ֥י (3588 a); יְהוָ֖ה (3068); דִּבֵּֽר (1696). Morfologia: בִּלַּ֤ע (HVpp3ms); הַמָּ֨וֶת֙ (HTd/Ncmsa); לָנֶ֔צַח (HR/Ncmsa); וּמָחָ֨ה (HC/Vqq3ms); אֲדֹנָ֧י (HNcmpc/Sp1cs); יְהוִ֛ה (HNp); דִּמְעָ֖ה (HNcfsa); מֵעַ֣ל (HR/R); כָּל (HNcmsc); פָּנִ֑ים (HNcbpa); וְחֶרְפַּ֣ת (HC/Ncfsc); עַמּ֗וֹ (HNcmsc/Sp3ms); יָסִיר֙ (HVhi3ms); מֵעַ֣ל (HR/R); כָּל (HNcmsc); הָאָ֔רֶץ (HTd/Ncbsa); כִּ֥י (HC); יְהוָ֖ה (HNp); דִּבֵּֽר (HVpp3ms)."
     },
     {
       "id": "orig.ISA.25.9",
       "verseNumber": 9,
-      "text": "וְאָמַר֙ בַּיּ֣וֹם הַה֔וּא הִנֵּ֨ה אֱלֹהֵ֥ינוּ זֶ֛ה קִוִּ֥ינוּ ל֖וֹ וְיֽוֹשִׁיעֵ֑נוּ זֶ֤ה יְהוָה֙ קִוִּ֣ינוּ ל֔וֹ נָגִ֥ילָה וְנִשְׂמְחָ֖ה בִּישׁוּעָתֽוֹ Lematy: וְאָמַר֙ (559) ; בַּיּ֣וֹם (3117) ; הַה֔וּא (1931) ; הִנֵּ֨ה (2009) ; אֱלֹהֵ֥ינוּ (430) ; זֶ֛ה (2088) ; קִוִּ֥ינוּ (6960 a) ; ל֖וֹ (l) ; וְיֽוֹשִׁיעֵ֑נוּ (3467) ; זֶ֤ה (2088) ; יְהוָה֙ (3068) ; קִוִּ֣ינוּ (6960 a) ; ל֔וֹ (l) ; נָגִ֥ילָה (1523) ; וְנִשְׂמְחָ֖ה (8055) ; בִּישׁוּעָתֽוֹ (3444)."
+      "text": "וְאָמַר֙ בַּיּ֣וֹם הַה֔וּא הִנֵּ֨ה אֱלֹהֵ֥ינוּ זֶ֛ה קִוִּ֥ינוּ ל֖וֹ וְיֽוֹשִׁיעֵ֑נוּ זֶ֤ה יְהוָה֙ קִוִּ֣ינוּ ל֔וֹ נָגִ֥ילָה וְנִשְׂמְחָ֖ה בִּישׁוּעָתֽוֹ ׃ Lematy: וְאָמַר֙ (c/559); בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); הִנֵּ֨ה (2009); אֱלֹהֵ֥ינוּ (430); זֶ֛ה (2088); קִוִּ֥ינוּ (6960 a); ל֖וֹ (l); וְיֽוֹשִׁיעֵ֑נוּ (c/3467); זֶ֤ה (2088); יְהוָה֙ (3068); קִוִּ֣ינוּ (6960 a); ל֔וֹ (l); נָגִ֥ילָה (1523); וְנִשְׂמְחָ֖ה (c/8055); בִּישׁוּעָתֽוֹ (b/3444). Morfologia: וְאָמַר֙ (HC/Vqq3ms); בַּיּ֣וֹם (HRd/Ncmsa); הַה֔וּא (HTd/Pp3ms); הִנֵּ֨ה (HTm); אֱלֹהֵ֥ינוּ (HNcmpc/Sp1cp); זֶ֛ה (HPdxms); קִוִּ֥ינוּ (HVpp1cp); ל֖וֹ (HR/Sp3ms); וְיֽוֹשִׁיעֵ֑נוּ (HC/Vhi3ms/Sp1cp); זֶ֤ה (HPdxms); יְהוָה֙ (HNp); קִוִּ֣ינוּ (HVpp1cp); ל֔וֹ (HR/Sp3ms); נָגִ֥ילָה (HVqh1cp); וְנִשְׂמְחָ֖ה (HC/Vqh1cp); בִּישׁוּעָתֽוֹ (HR/Ncfsc/Sp3ms)."
     },
     {
       "id": "orig.ISA.25.10",
       "verseNumber": 10,
-      "text": "כִּֽי תָנ֥וּחַ יַד יְהוָ֖ה בָּהָ֣ר הַזֶּ֑ה וְנָ֤דוֹשׁ מוֹאָב֙ תַּחְתָּ֔יו כְּהִדּ֥וּשׁ מַתְבֵּ֖ן במי בְּמ֥וֹ מַדְמֵנָֽה Lematy: כִּֽי (3588 a) ; תָנ֥וּחַ (5117) ; יַד (3027) ; יְהוָ֖ה (3068) ; בָּהָ֣ר (2022) ; הַזֶּ֑ה (2088) ; וְנָ֤דוֹשׁ (1758) ; מוֹאָב֙ (4124) ; תַּחְתָּ֔יו (8478) ; כְּהִדּ֥וּשׁ (1758) ; מַתְבֵּ֖ן (4963) ; במי (1119) ; בְּמ֥וֹ (1119) ; מַדְמֵנָֽה (4087)."
+      "text": "כִּֽי־תָנ֥וּחַ יַד־יְהוָ֖ה בָּהָ֣ר הַזֶּ֑ה וְנָ֤דוֹשׁ מוֹאָב֙ תַּחְתָּ֔יו כְּהִדּ֥וּשׁ מַתְבֵּ֖ן [ketiw: במי] בְּמ֥וֹ מַדְמֵנָֽה ׃ Lematy: כִּֽי (3588 a); תָנ֥וּחַ (5117); יַד (3027); יְהוָ֖ה (3068); בָּהָ֣ר (b/2022); הַזֶּ֑ה (d/2088); וְנָ֤דוֹשׁ (c/1758); מוֹאָב֙ (4124); תַּחְתָּ֔יו (8478); כְּהִדּ֥וּשׁ (k/1758); מַתְבֵּ֖ן (4963); בְּמ֥וֹ (1119; ketiw במי b/1119); מַדְמֵנָֽה (4087). Morfologia: כִּֽי (HC); תָנ֥וּחַ (HVqi3fs); יַד (HNcbsc); יְהוָ֖ה (HNp); בָּהָ֣ר (HRd/Ncmsa); הַזֶּ֑ה (HTd/Pdxms); וְנָ֤דוֹשׁ (HC/VNq3ms); מוֹאָב֙ (HNp); תַּחְתָּ֔יו (HR/Sp3ms); כְּהִדּ֥וּשׁ (HR/VNc); מַתְבֵּ֖ן (HNcmsa); בְּמ֥וֹ (HR; ketiw במי HR/Ncmpc); מַדְמֵנָֽה (HNcfsa)."
     },
     {
       "id": "orig.ISA.25.11",
       "verseNumber": 11,
-      "text": "וּפֵרַ֤שׂ יָדָיו֙ בְּקִרְבּ֔וֹ כַּאֲשֶׁ֛ר יְפָרֵ֥שׂ הַשֹּׂחֶ֖ה לִשְׂח֑וֹת וְהִשְׁפִּיל֙ גַּֽאֲוָת֔וֹ עִ֖ם אָרְבּ֥וֹת יָדָֽיו Lematy: וּפֵרַ֤שׂ (6566) ; יָדָיו֙ (3027) ; בְּקִרְבּ֔וֹ (7130) ; כַּאֲשֶׁ֛ר (834 d) ; יְפָרֵ֥שׂ (6566) ; הַשֹּׂחֶ֖ה (7811) ; לִשְׂח֑וֹת (7811) ; וְהִשְׁפִּיל֙ (8213) ; גַּֽאֲוָת֔וֹ (1346) ; עִ֖ם (5973 a) ; אָרְבּ֥וֹת (698) ; יָדָֽיו (3027)."
+      "text": "וּפֵרַ֤שׂ יָדָיו֙ בְּקִרְבּ֔וֹ כַּאֲשֶׁ֛ר יְפָרֵ֥שׂ הַשֹּׂחֶ֖ה לִשְׂח֑וֹת וְהִשְׁפִּיל֙ גַּֽאֲוָת֔וֹ עִ֖ם אָרְבּ֥וֹת יָדָֽיו ׃ Lematy: וּפֵרַ֤שׂ (c/6566); יָדָיו֙ (3027); בְּקִרְבּ֔וֹ (b/7130); כַּאֲשֶׁ֛ר (k/834 d); יְפָרֵ֥שׂ (6566); הַשֹּׂחֶ֖ה (d/7811); לִשְׂח֑וֹת (l/7811); וְהִשְׁפִּיל֙ (c/8213); גַּֽאֲוָת֔וֹ (1346); עִ֖ם (5973 a); אָרְבּ֥וֹת (698); יָדָֽיו (3027). Morfologia: וּפֵרַ֤שׂ (HC/Vpq3ms); יָדָיו֙ (HNcbdc/Sp3ms); בְּקִרְבּ֔וֹ (HR/Ncmsc/Sp3ms); כַּאֲשֶׁ֛ר (HR/Tr); יְפָרֵ֥שׂ (HVpi3ms); הַשֹּׂחֶ֖ה (HTd/Vqrmsa); לִשְׂח֑וֹת (HR/Vqc); וְהִשְׁפִּיל֙ (HC/Vhq3ms); גַּֽאֲוָת֔וֹ (HNcfsc/Sp3ms); עִ֖ם (HR); אָרְבּ֥וֹת (HNcfpc); יָדָֽיו (HNcbdc/Sp3ms)."
     },
     {
       "id": "orig.ISA.25.12",
       "verseNumber": 12,
-      "text": "וּמִבְצַ֞ר מִשְׂגַּ֣ב חוֹמֹתֶ֗יךָ הֵשַׁ֥ח הִשְׁפִּ֛יל הִגִּ֥יעַ לָאָ֖רֶץ עַד עָפָֽר Lematy: וּמִבְצַ֞ר (4013) ; מִשְׂגַּ֣ב (4869 a) ; חוֹמֹתֶ֗יךָ (2346) ; הֵשַׁ֥ח (7817) ; הִשְׁפִּ֛יל (8213) ; הִגִּ֥יעַ (5060) ; לָאָ֖רֶץ (776) ; עַד (5704) ; עָפָֽר (6083)."
+      "text": "וּמִבְצַ֞ר מִשְׂגַּ֣ב חוֹמֹתֶ֗יךָ הֵשַׁ֥ח הִשְׁפִּ֛יל הִגִּ֥יעַ לָאָ֖רֶץ עַד־עָפָֽר ׃ ס Lematy: וּמִבְצַ֞ר (c/4013); מִשְׂגַּ֣ב (4869 a); חוֹמֹתֶ֗יךָ (2346); הֵשַׁ֥ח (7817); הִשְׁפִּ֛יל (8213); הִגִּ֥יעַ (5060); לָאָ֖רֶץ (l/776); עַד (5704); עָפָֽר (6083). Morfologia: וּמִבְצַ֞ר (HC/Ncmsc); מִשְׂגַּ֣ב (HNcmsc); חוֹמֹתֶ֗יךָ (HNcfpc/Sp2ms); הֵשַׁ֥ח (HVhp3ms); הִשְׁפִּ֛יל (HVhp3ms); הִגִּ֥יעַ (HVhp3ms); לָאָ֖רֶץ (HRd/Ncbsa); עַד (HR); עָפָֽר (HNcmsa)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.25.1",
+      "id": "study.ISA.25",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: dziękczynienie, uczta dla wszystkich ludów, zniszczenie śmierci i otarcie łez. Sedno: Bóg, który jest twierdzą ubogiego, przygotowuje ucztę i usuwa hańbę swego ludu. Wierność relacyjna: zachowano podmiot, adresata, negacje, pytania i powtórzenia oryginału; nie dopisano treści doktrynalnej spoza tekstu. חֶסֶד: brak wystąpienia w tym rozdziale według lematów OSHB (Strong 2617). Karty decyzji לוֹט i מַסֵּכָה w wersecie siódmym. A) brzmienie przyjęte w Przekładzie tego rozdziału (rekomenduję; czytelne i wierne obrazowi oryginału) czy B) brzmienie bardziej dosłowne, z objaśnieniem w Głębi (wierniejsze formie, mniej czytelne)? Status: YELLOW. מַשָּׂא tam, gdzie występuje w nagłówkach wyroków. A) „Wyrok” (rekomenduję w Księdze Izajasza) czy B) „Brzemię” (dosłowniej wobec obrazu ciężaru)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 12; wersety Przekładu: 12; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: PAN, Bóg mówiącego, wywyższony i wysławiany za cud i postanowienia z dawna, wierność i prawdę, miasto uczynione kopcem gruzów, warowne miasto ruiną i pałac cudzoziemców niebędący już miastem ani nigdy nieodbudowywany, silny lud czczący PANA i miasto okrutnych narodów bojące się Go, PAN warownią dla ubogiego i biednego w ucisku, schronieniem przed ulewą i cieniem przed upałem, tchnienie okrutnych jak ulewa przeciw murowi, hałas cudzoziemców ukrócony jak upał na suchej ziemi i śpiew okrutnych poniżony jak upał cieniem obłoku, uczta PANA Zastępów dla wszystkich ludów na tej górze z tłustych potraw i win na osadzie, tłustych potraw pełnych szpiku i win na osadzie dobrze przecedzonych, oblicze zasłony nad wszystkimi ludami i przykrycie rozpostarte nad wszystkimi narodami pochłonięte na tej górze, śmierć pochłonięta na zawsze, Pan PAN ocierający łzę z każdego oblicza i zdejmujący hańbę swojego ludu z całej ziemi według słowa PANA, wyznanie w owym dniu: oto nasz Bóg, na którego czekaliśmy, aby nas wybawił, to PAN, na którego czekaliśmy, radość i cieszenie się z Jego zbawienia, ręka PANA spoczywająca na tej górze i Moab podeptany pod Nim, jak depcze się słomę w gnojowisku, ręce rozpostarte pośrodku niego, jak pływak rozpościera je, aby pływać, pycha poniżona wraz z przebiegłością rąk oraz warowna twierdza murów zniżona, poniżona i powalona na ziemię, aż do prochu.\n- יהוה אלהי אתה ארוממך אודה שמך כי עשית פלא עצות מרחוק אמונה אמן ׃ (werset pierwszym) oddano „PANIE, mój Boże, Ty jesteś; wywyższam Cię, wysławiam Twoje imię, bo uczyniłeś cud, postanowienia z dawna — wierność i prawda.” — karta decyzji.\n- כי שמת מעיר לגל קריה בצורה למפלה ארמון זרים מעיר לעולם לא יבנה ׃ (werset drugim) oddano „Bo uczyniłeś z miasta kopiec gruzów, z warownego miasta ruinę; pałac cudzoziemców nie jest już miastem, nigdy nie będzie odbudowany.” — karta decyzji.\n- על־כן יכבדוך עם־עז קרית גוים עריצים ייראוך ׃ (werset trzecim) oddano „Dlatego będzie Cię czcić silny lud, miasto okrutnych narodów będzie się Ciebie bać.” — karta decyzji.\n- כי־היית מעוז לדל מעוז לאביון בצר־לו מחסה מזרם צל מחרב כי רוח עריצים כזרם קיר ׃ (werset czwartym) oddano „Bo byłeś warownią dla ubogiego, warownią dla biednego w jego ucisku, schronieniem przed ulewą, cieniem przed upałem; bo tchnienie okrutnych jest jak ulewa przeciw murowi.” — karta decyzji.\n- כחרב בציון שאון זרים תכניע חרב בצל עב זמיר עריצים יענה ׃ פ (werset piątym) oddano „Jak upał na suchej ziemi, ukrócisz hałas cudzoziemców; jak upał cieniem obłoku, tak śpiew okrutnych zostanie poniżony.” — karta decyzji.\n- ועשה יהוה צבאות לכל־העמים בהר הזה משתה שמנים משתה שמרים שמנים ממחים שמרים מזקקים ׃ (werset szóstym) oddano „I PAN Zastępów uczyni dla wszystkich ludów na tej górze ucztę z tłustych potraw, ucztę z win na osadzie, tłustych potraw pełnych szpiku, win na osadzie dobrze przecedzonych.” — karta decyzji.\n- ובלע בהר הזה פני־הלוט ׀ הלוט על־כל־העמים והמסכה הנסוכה על־כל־הגוים ׃ (werset siódmym) oddano „I pochłonie na tej górze oblicze zasłony, zasłony nad wszystkimi ludami, i przykrycie rozpostarte nad wszystkimi narodami.” — karta decyzji.\n- בלע המות לנצח ומחה אדני יהוה דמעה מעל כל־פנים וחרפת עמו יסיר מעל כל־הארץ כי יהוה דבר ׃ פ (werset ósmym) oddano „Pochłonął śmierć na zawsze; i Pan PAN otrze łzę z każdego oblicza, i zdejmie hańbę swojego ludu z całej ziemi, bo PAN powiedział.” — karta decyzji.\n- ואמר ביום ההוא הנה אלהינו זה קוינו לו ויושיענו זה יהוה קוינו לו נגילה ונשמחה בישועתו ׃ (werset dziewiątym) oddano „I powie się w owym dniu: Oto nasz Bóg, ten, na którego czekaliśmy, aby nas wybawił; to PAN, na którego czekaliśmy; radujmy się i cieszmy się z Jego zbawienia.” — karta decyzji.\n- כי־תנוח יד־יהוה בהר הזה ונדוש מואב תחתיו כהדוש מתבן [ketiw: במי] במו מדמנה ׃ (werset dziesiątym) oddano „Bo ręka PANA spocznie na tej górze, a Moab zostanie podeptany pod Nim, jak depcze się słomę w gnojowisku.” — karta decyzji.\n- ופרש ידיו בקרבו כאשר יפרש השחה לשחות והשפיל גאותו עם ארבות ידיו ׃ (werset jedenastym) oddano „I rozpostrze swoje ręce pośrodku niego, jak pływak rozpościera je, aby pływać; i poniży jego pychę wraz z przebiegłością jego rąk.” — karta decyzji.\n- ומבצר משגב חומתיך השח השפיל הגיע לארץ עד־עפר ׃ ס (werset dwunastym) oddano „I warowną twierdzę twoich murów zniży, poniży, powali na ziemię, aż do prochu.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Moab; góry, miasta i ludów nie nazywano nazwami własnymi, bo oryginał ich tu nie nazywa — karta decyzji.\n- Imię JHWH występuje sześć razy: jako lemat Strong 3068 pięć razy, w wersetach pierwszym, szóstym, ósmym, dziewiątym i dziesiątym, oraz jako יְהוִה, lemat Strong 3069, jeden raz w wersecie ósmym, w złożeniu z אֲדֹנָי — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów. אֲדֹנָי (lemat Strong 136) w wersecie ósmym oddano jako Pan, więc złożenie brzmi „Pan PAN”. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapis ketiw/qere jest jeden, w wersecie dziesiątym; Przekład idzie za qere.\n- W wersecie dziesiątym ketiw במי (lemat Strong b/1119) stoi wobec qere בְּמוֹ (lemat Strong 1119, „w nim, w”); Przekład idzie za qere: „jak depcze się słomę w gnojowisku”. Znaki petycha po wersetach piątym i ósmym oraz znak setuma po wersecie dwunastym odnotowano w warstwie Oryginału.\n- Powtórzenia oryginału zachowano: „warownią” dwukrotnie w wersecie czwartym, „okrutnych” w wersetach trzecim, czwartym i piątym, listę uczty w wersecie szóstym, „zasłony” dwukrotnie w wersecie siódmym oraz „czekaliśmy” dwukrotnie w wersecie dziewiątym.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — PANIE, mój Boże, Ty jesteś; wywy… (werset pierwszym)\nPropozycja: „PANIE, mój Boże, Ty jesteś; wywyższam Cię, wysławiam Twoje imię, bo uczyniłeś cud, postanowienia z dawna — wierność i prawda.” (rekomenduję). Alternatywa: „PANIE, Boże mój, Tyś jest; wywyższę Cię, będę sławił imię Twoje, bo dokonałeś dziwu, rad odwiecznych, wierności niezłomnej.” Uzasadnienie: יהוה אלהי אתה ארוממך אודה שמך כי עשית פלא עצות מרחוק אמונה אמן ׃. Status: YELLOW.\n\n### YELLOW 2 — Bo uczyniłeś z miasta kopiec gru… (werset drugim)\nPropozycja: „Bo uczyniłeś z miasta kopiec gruzów, z warownego miasta ruinę; pałac cudzoziemców nie jest już miastem, nigdy nie będzie odbudowany.” (rekomenduję). Alternatywa: „Bo obróciłeś miasto w stos gruzów, gród warowny w ruinę, pałac obcych — by nie był miastem; na wieki nie będzie odbudowany.” Uzasadnienie: כי שמת מעיר לגל קריה בצורה למפלה ארמון זרים מעיר לעולם לא יבנה ׃. Status: YELLOW.\n\n### YELLOW 3 — Dlatego będzie Cię czcić silny l… (werset trzecim)\nPropozycja: „Dlatego będzie Cię czcić silny lud, miasto okrutnych narodów będzie się Ciebie bać.” (rekomenduję). Alternatywa: „Dlatego czcić Cię będzie lud mocny, miasto narodów okrutnych bać się Ciebie będzie.” Uzasadnienie: על־כן יכבדוך עם־עז קרית גוים עריצים ייראוך ׃. Status: YELLOW.\n\n### YELLOW 4 — Bo byłeś warownią dla ubogiego,… (werset czwartym)\nPropozycja: „Bo byłeś warownią dla ubogiego, warownią dla biednego w jego ucisku, schronieniem przed ulewą, cieniem przed upałem; bo tchnienie okrutnych jest jak ulewa przeciw murowi.” (rekomenduję). Alternatywa: „Bo byłeś twierdzą ubogiemu, twierdzą nędzarzowi w ucisku jego, ucieczką przed burzą, cieniem przed skwarem, gdy tchnienie okrutnych jest jak burza przeciw ścianie.” Uzasadnienie: כי־היית מעוז לדל מעוז לאביון בצר־לו מחסה מזרם צל מחרב כי רוח עריצים כזרם קיר ׃. Status: YELLOW.\n\n### YELLOW 5 — Jak upał na suchej ziemi, ukróci… (werset piątym)\nPropozycja: „Jak upał na suchej ziemi, ukrócisz hałas cudzoziemców; jak upał cieniem obłoku, tak śpiew okrutnych zostanie poniżony.” (rekomenduję). Alternatywa: „Jak skwar na pustyni ukrócisz wrzawę obcych; jak skwar cieniem obłoku, tak pieśń okrutnych ucichnie.” Uzasadnienie: כחרב בציון שאון זרים תכניע חרב בצל עב זמיר עריצים יענה ׃ פ. Status: YELLOW.\n\n### YELLOW 6 — I PAN Zastępów uczyni dla wszyst… (werset szóstym)\nPropozycja: „I PAN Zastępów uczyni dla wszystkich ludów na tej górze ucztę z tłustych potraw, ucztę z win na osadzie, tłustych potraw pełnych szpiku, win na osadzie dobrze przecedzonych.” (rekomenduję). Alternatywa: „I sprawi PAN Zastępów wszystkim ludom na tej górze ucztę z potraw tłustych, ucztę z win wystałych, z potraw tłustych, szpikiem napełnionych, z win wystałych, dobrze przecedzonych.” Uzasadnienie: ועשה יהוה צבאות לכל־העמים בהר הזה משתה שמנים משתה שמרים שמנים ממחים שמרים מזקקים ׃. Status: YELLOW.\n\n### YELLOW 7 — I pochłonie na tej górze oblicze… (werset siódmym)\nPropozycja: „I pochłonie na tej górze oblicze zasłony, zasłony nad wszystkimi ludami, i przykrycie rozpostarte nad wszystkimi narodami.” (rekomenduję). Alternatywa: „I zniszczy na tej górze powierzchnię nakrycia, które nakrywa wszystkie ludy, i zasłonę rozciągniętą nad wszystkimi narodami.” Uzasadnienie: ובלע בהר הזה פני־הלוט ׀ הלוט על־כל־העמים והמסכה הנסוכה על־כל־הגוים ׃. Status: YELLOW.\n\n### YELLOW 8 — Pochłonął śmierć na zawsze; i Pa… (werset ósmym)\nPropozycja: „Pochłonął śmierć na zawsze; i Pan PAN otrze łzę z każdego oblicza, i zdejmie hańbę swojego ludu z całej ziemi, bo PAN powiedział.” (rekomenduję). Alternatywa: „Zniszczy śmierć na wieki; i otrze Pan PAN łzę z każdego oblicza, i hańbę ludu swego usunie z całej ziemi, bo PAN to rzekł.” Uzasadnienie: בלע המות לנצח ומחה אדני יהוה דמעה מעל כל־פנים וחרפת עמו יסיר מעל כל־הארץ כי יהוה דבר ׃ פ. Status: YELLOW.\n\n### YELLOW 9 — I powie się w owym dniu: Oto nas… (werset dziewiątym)\nPropozycja: „I powie się w owym dniu: Oto nasz Bóg, ten, na którego czekaliśmy, aby nas wybawił; to PAN, na którego czekaliśmy; radujmy się i cieszmy się z Jego zbawienia.” (rekomenduję). Alternatywa: „I rzekną w owym dniu: Oto Bóg nasz, na Niego czekaliśmy i wybawi nas; to PAN, na Niego czekaliśmy; weselmy się i radujmy się z Jego wybawienia.” Uzasadnienie: ואמר ביום ההוא הנה אלהינו זה קוינו לו ויושיענו זה יהוה קוינו לו נגילה ונשמחה בישועתו ׃. Status: YELLOW.\n\n### YELLOW 10 — Bo ręka PANA spocznie na tej gór… (werset dziesiątym)\nPropozycja: „Bo ręka PANA spocznie na tej górze, a Moab zostanie podeptany pod Nim, jak depcze się słomę w gnojowisku.” (rekomenduję). Alternatywa: „Bo ręka PANA spocznie na tej górze, a Moab podeptany będzie na miejscu swoim, jak depcze się słomę w wodzie gnojowej.” Uzasadnienie: כי־תנוח יד־יהוה בהר הזה ונדוש מואב תחתיו כהדוש מתבן [ketiw: במי] במו מדמנה ׃. Status: YELLOW.\n\n### YELLOW 11 — I rozpostrze swoje ręce pośrodku… (werset jedenastym)\nPropozycja: „I rozpostrze swoje ręce pośrodku niego, jak pływak rozpościera je, aby pływać; i poniży jego pychę wraz z przebiegłością jego rąk.” (rekomenduję). Alternatywa: „I rozciągnie ręce swoje wpośród niego, jak pływak rozciąga je do pływania, i poniży pychę jego wraz z podstępami rąk jego.” Uzasadnienie: ופרש ידיו בקרבו כאשר יפרש השחה לשחות והשפיל גאותו עם ארבות ידיו ׃. Status: YELLOW.\n\n### YELLOW 12 — I warowną twierdzę twoich murów… (werset dwunastym)\nPropozycja: „I warowną twierdzę twoich murów zniży, poniży, powali na ziemię, aż do prochu.” (rekomenduję). Alternatywa: „I twierdzę warowną murów twoich zniży, poniży i rzuci na ziemię, w proch.” Uzasadnienie: ומבצר משגב חומתיך השח השפיל הגיע לארץ עד־עפר ׃ ס. Status: YELLOW.\n\n### YELLOW 13 — יְהוָה אֱלֹהַי אַתָּה oraz עֵצוֹת מֵרָחוֹק אֱמוּנָה אֹמֶן (werset pierwszy)\nPropozycja: „PANIE, mój Boże, Ty jesteś; wywyższam Cię, wysławiam Twoje imię, bo uczyniłeś cud, postanowienia z dawna — wierność i prawda” (rekomenduję). Alternatywa: „PANIE, Boże mój, Tyś jest; wywyższę Cię, będę sławił imię Twoje, bo dokonałeś dziwu, rad odwiecznych, wierności niezłomnej”. Uzasadnienie: אֱלֹהַי (lemat Strong 430 z zaimkiem) oddano „mój Boże”, a אַתָּה (lemat Strong 859 a) zachowano jako „Ty jesteś”, bez opuszczania. פֶּלֶא (lemat Strong 6382) to „cud”, עֵצוֹת מֵרָחוֹק (lematy Strong 6098 i 7350) „postanowienia z dawna”, אֱמוּנָה אֹמֶן (lematy Strong 530 i 544) para „wierność i prawda” zachowana dwoma słowami. Status: YELLOW.\n\n### YELLOW 14 — שַׂמְתָּ מֵעִיר לַגָּל oraz אַרְמוֹן זָרִים מֵעִיר (werset drugi)\nPropozycja: „uczyniłeś z miasta kopiec gruzów, z warownego miasta ruinę; pałac cudzoziemców nie jest już miastem” (rekomenduję). Alternatywa: „obróciłeś miasto w stos gruzów, gród warowny w ruinę, pałac obcych — by nie był miastem”. Uzasadnienie: גָּל (lemat Strong 1530) to „kopiec, stos gruzów”, מַפֵּלָה (lemat Strong 4654 b) „ruina”, אַרְמוֹן זָרִים (lematy Strong 759 i 2114 a) „pałac cudzoziemców”. לְעוֹלָם לֹא יִבָּנֶה oddano „nigdy nie będzie odbudowany”, bez nazywania miasta, którego oryginał nie nazywa. Status: YELLOW.\n\n### YELLOW 15 — עַם־עָז oraz קִרְיַת גּוֹיִם עָרִיצִים (werset trzeci)\nPropozycja: „będzie Cię czcić silny lud, miasto okrutnych narodów będzie się Ciebie bać” (rekomenduję). Alternatywa: „czcić Cię będzie lud mocny, miasto narodów okrutnych bać się Ciebie będzie”. Uzasadnienie: עָז (lemat Strong 5794) to „silny, mocny”, עָרִיצִים (lemat Strong 6184) „okrutni, budzący grozę”; to samo słowo wraca w wersetach czwartym i piątym i oddano je tam tak samo „okrutnych”. יְכַבְּדוּךָ i יִירָאוּךָ mają zaimek „Cię”, zachowany w przekładzie. Status: YELLOW.\n\n### YELLOW 16 — מָעוֹז לַדָּל oraz רוּחַ עָרִיצִים כְּזֶרֶם קִיר (werset czwarty)\nPropozycja: „byłeś warownią dla ubogiego, warownią dla biednego w jego ucisku, schronieniem przed ulewą, cieniem przed upałem; bo tchnienie okrutnych jest jak ulewa przeciw murowi” (rekomenduję). Alternatywa: „byłeś twierdzą ubogiemu, twierdzą nędzarzowi w ucisku jego, ucieczką przed burzą, cieniem przed skwarem, gdy tchnienie okrutnych jest jak burza przeciw ścianie”. Uzasadnienie: מָעוֹז (lemat Strong 4581) powtórzone dwukrotnie oddano dwukrotnie „warownią”. דָּל (lemat Strong 1800) i אֶבְיוֹן (lemat Strong 34) to „ubogi” i „biedny”. זֶרֶם (lemat Strong 2230) to „ulewa, gwałtowny deszcz”, קִיר (lemat Strong 7023) „mur, ściana”; obrazu nie zamieniano na burzę. Status: YELLOW.\n\n### YELLOW 17 — כְּחֹרֶב בְּצָיוֹן oraz זְמִיר עָרִיצִים יַעֲנֶה (werset piąty)\nPropozycja: „Jak upał na suchej ziemi, ukrócisz hałas cudzoziemców; jak upał cieniem obłoku, tak śpiew okrutnych zostanie poniżony” (rekomenduję). Alternatywa: „Jak skwar na pustyni ukrócisz wrzawę obcych; jak skwar cieniem obłoku, tak pieśń okrutnych ucichnie”. Uzasadnienie: חֹרֶב (lemat Strong 2721 a) to „upał, susza”, צָיוֹן (lemat Strong 6724) „sucha ziemia, pustkowie” — nie Syjon, który w Księdze Izajasza zapisuje się צִיּוֹן. שְׁאוֹן זָרִים oddano „hałas cudzoziemców”. יַעֲנֶה (lemat Strong 6030 b) znaczy „zostanie poniżony, uciszony”; propozycja trzyma „poniżony”. Po wersecie znak petycha. Status: YELLOW.\n\n### YELLOW 18 — מִשְׁתֵּה שְׁמָנִים oraz מִשְׁתֵּה שְׁמָרִים (werset szósty)\nPropozycja: „ucztę z tłustych potraw, ucztę z win na osadzie, tłustych potraw pełnych szpiku, win na osadzie dobrze przecedzonych” (rekomenduję). Alternatywa: „ucztę z potraw tłustych, ucztę z win wystałych, z potraw tłustych, szpikiem napełnionych, z win wystałych, dobrze przecedzonych”. Uzasadnienie: מִשְׁתֶּה (lemat Strong 4960) to „uczta”, שְׁמָנִים (lemat Strong 8081) „tłuste potrawy, oleje”, שְׁמָרִים (lemat Strong 8105) „osad winny, wino na osadzie”. מְמֻחָיִם (lemat Strong 4229 c) to „pełne szpiku”, מְזֻקָּקִים (lemat Strong 2212) „dobrze przecedzone”. Powtórzenia oryginału zachowano, nie skracano listy. Status: YELLOW.\n\n### YELLOW 19 — פְּנֵי־הַלּוֹט הַלּוֹט oraz הַמַּסֵּכָה הַנְּסוּכָה (werset siódmy)\nPropozycja: „pochłonie na tej górze oblicze zasłony, zasłony nad wszystkimi ludami, i przykrycie rozpostarte nad wszystkimi narodami” (rekomenduję). Alternatywa: „zniszczy na tej górze powierzchnię nakrycia, które nakrywa wszystkie ludy, i zasłonę rozciągniętą nad wszystkimi narodami”. Uzasadnienie: לוֹט (lematy Strong 3875 i 3874) powtórzone dwukrotnie z znakiem paseq oddano dwukrotnie „zasłony”; פְּנֵי (lemat Strong 6440) „oblicze, powierzchnię”. מַסֵּכָה (lemat Strong 4541 b) to „przykrycie, zasłona”, נְסוּכָה (lemat Strong 5259) „rozpostarte”. וּבִלַּע (lemat Strong 1104) oddano „pochłonie”, tym samym czasownikiem co w wersecie ósmym. Status: YELLOW.\n\n### YELLOW 20 — בִּלַּע הַמָּוֶת לָנֶצַח oraz אֲדֹנָי יְהוִה (werset ósmy)\nPropozycja: „Pochłonął śmierć na zawsze; i Pan PAN otrze łzę z każdego oblicza” (rekomenduję). Alternatywa: „Zniszczy śmierć na wieki; i otrze Pan PAN łzę z każdego oblicza”. Uzasadnienie: בִּלַּע (lemat Strong 1104) stoi w formie dokonanej, stąd „pochłonął”, nie „pochłonie”. לָנֶצַח (lemat Strong 5331) oddano „na zawsze”. אֲדֹנָי (lemat Strong 136) oddano jako Pan, a יְהוִה (lemat Strong 3069) jest imieniem JHWH z wokalizacją odmienną od zwykłej, występującą po אֲדֹנָי; zasada JHWH jako PAN daje „Pan PAN”, bez opuszczania żadnego członu. דִּמְעָה stoi w liczbie pojedynczej: „łzę”, nie „łzy”. Po wersecie znak petycha. Status: YELLOW.\n\n### YELLOW 21 — הִנֵּה אֱלֹהֵינוּ זֶה קִוִּינוּ לוֹ (werset dziewiąty)\nPropozycja: „Oto nasz Bóg, ten, na którego czekaliśmy, aby nas wybawił; to PAN, na którego czekaliśmy” (rekomenduję). Alternatywa: „Oto Bóg nasz, na Niego czekaliśmy i wybawi nas; to PAN, na Niego czekaliśmy”. Uzasadnienie: קִוִּינוּ (lemat Strong 6960 a) powtórzone dwukrotnie oddano dwukrotnie „czekaliśmy”. וְיוֹשִׁיעֵנוּ (lemat Strong 3467) to „i wybawi nas”; propozycja łączy je z poprzednim zdaniem jako cel czekania, alternatywa trzyma osobne zdanie. נָגִילָה וְנִשְׂמְחָה oddano „radujmy się i cieszmy się”, a בִּישׁוּעָתוֹ „z Jego zbawienia”, bez dopisywania doktryny. Status: YELLOW.\n\n### YELLOW 22 — ketiw במי / qere בְּמוֹ oraz מַדְמֵנָה (werset dziesiąty)\nPropozycja: za qere: „jak depcze się słomę w gnojowisku” (rekomenduję). Alternatywa: za ketiw: „jak depcze się słomę w wodzie gnojowej”. Uzasadnienie: Plik źródłowy zapisuje ketiw במי (lemat Strong b/1119) i qere בְּמוֹ (lemat Strong 1119, „w nim, w”); Przekład idzie za qere. מַתְבֵּן (lemat Strong 4963) to „słoma”, מַדְמֵנָה (lemat Strong 4087) „gnojowisko, miejsce gnoju”; propozycja nie zamienia go na nazwę własną. וְנָדוֹשׁ מוֹאָב תַּחְתָּיו oddano „Moab zostanie podeptany pod Nim”. Status: YELLOW.\n\n### YELLOW 23 — וּפֵרַשׂ יָדָיו בְּקִרְבּוֹ oraz אָרְבּוֹת יָדָיו (werset jedenasty)\nPropozycja: „rozpostrze swoje ręce pośrodku niego, jak pływak rozpościera je, aby pływać; i poniży jego pychę wraz z przebiegłością jego rąk” (rekomenduję). Alternatywa: „rozciągnie ręce swoje wpośród niego, jak pływak rozciąga je do pływania, i poniży pychę jego wraz z podstępami rąk jego”. Uzasadnienie: שֹׂחֶה (lemat Strong 7811) to „pływak”, לִשְׂחוֹת „aby pływać”. גַּאֲוָתוֹ (lemat Strong 1346) oddano „jego pychę”, a אָרְבּוֹת יָדָיו (lematy Strong 698 i 3027) dosłownie „zasadzki jego rąk”; propozycja oddaje sens „przebiegłością jego rąk”. Podmiotem zdań jest Moab z wersetu poprzedniego, czego przekład nie dopowiada. Status: YELLOW.\n\n### YELLOW 24 — וּמִבְצַר מִשְׂגַּב חוֹמֹתֶיךָ (werset dwunasty)\nPropozycja: „warowną twierdzę twoich murów zniży, poniży, powali na ziemię, aż do prochu” (rekomenduję). Alternatywa: „twierdzę warowną murów twoich zniży, poniży i rzuci na ziemię, w proch”. Uzasadnienie: מִבְצָר (lemat Strong 4013) i מִשְׂגָּב (lemat Strong 4869 a) to dwa określenia warowni; propozycja łączy je w „warowną twierdzę”. Trzy czasowniki הֵשַׁח, הִשְׁפִּיל i הִגִּיעַ (lematy Strong 7817, 8213 i 5060) zachowano trzema czasownikami. Zaimek w חוֹמֹתֶיךָ („twoich murów”) zachowano bez nazywania adresata. Po wersecie znak setuma. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapis ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.25.1",
+      "id": "refl.ISA.25",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Bóg, który jest twierdzą ubogiego, przygotowuje ucztę i usuwa hańbę swego ludu. Pytania: Co w tym rozdziale Bóg mówi do mojego serca? Gdzie szukam schronienia zamiast ufać PANU? Jaki jeden krok posłuszeństwa mogę uczynić dziś? Gest na dziś: zatrzymaj się w ciszy, przeczytaj rozdział jeszcze raz i powierz PANU jedną sprawę, którą próbowałeś rozwiązać własną siłą. Modlitwa: PANIE, naucz mnie ufać Tobie i słuchać Twojego słowa. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się wyznaniem: PANIE, mój Boże, Ty jesteś — a potem miasto leży w gruzach, silny lud czci PANA, a ubogi i biedny znajdują w Nim warownię, schronienie przed ulewą i cień przed upałem. Na tej górze PAN Zastępów ucztuje ze wszystkimi ludami, pochłania zasłonę nad narodami i śmierć na zawsze, a Pan PAN ociera łzę z każdego oblicza. Obok uczty stoi podeptany Moab i powalona twierdza murów; radość i sąd nie są tu rozdzielane.\n\nPytania: Czy czekam na PANA, aby mnie wybawił, czy szukam warowni gdzie indziej? Czy wierzę, że Pan PAN otrze łzę z każdego oblicza? Czy raduję się z Jego zbawienia już dziś?\n\nGest na dziś: Podziękuj dziś PANU za jedną rzecz, w której był Twoją warownią, i otrzyj czyjąś łzę konkretną pomocą.\n\nModlitwa: PANIE, mój Boże, wywyższam Cię i wysławiam Twoje imię. Dziękuję, że pochłonąłeś śmierć na zawsze i ocierasz łzę z każdego oblicza. Amen.\n\n---"
     }
   ],
   "variants": [],

@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 24",
   "expectedVerseCount": 23,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.54.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,46 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA20-ISA29"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/24/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/24/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Ziemia spustoszone",
+      "title": "PAN opróżnia ziemię",
       "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Złamane przymierze wieczne",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Ustaje radość ziemi",
+      "startVerse": 7,
+      "endVerse": 13
+    },
+    {
+      "title": "Śpiew z krańca ziemi",
+      "startVerse": 14,
+      "endVerse": 16
+    },
+    {
+      "title": "Strach, dół i sidło",
+      "startVerse": 17,
+      "endVerse": 18
+    },
+    {
+      "title": "Ziemia pęka i chwieje się",
+      "startVerse": 19,
+      "endVerse": 20
+    },
+    {
+      "title": "PAN króluje na górze Syjon",
+      "startVerse": 21,
       "endVerse": 23
     }
   ],
@@ -34,7 +64,7 @@
     {
       "id": "ISA.24.1",
       "number": 1,
-      "text": "Oto PAN pustoszy ziemię i czyni ją pustkowiem, wywraca jej oblicze i rozprasza jej mieszkańców.",
+      "text": "Oto PAN opróżnia ziemię i ogołaca ją, wykrzywia jej oblicze i rozprasza jej mieszkańców.",
       "sourceRefs": [
         "orig.ISA.24.1"
       ]
@@ -42,7 +72,7 @@
     {
       "id": "ISA.24.2",
       "number": 2,
-      "text": "I będzie tak samo z ludem jak z kapłanem, ze sługą jak z jego panem, ze służącą jak z jej panią, z kupującym jak ze sprzedającym, z pożyczającym jak z dającym pożyczkę, z wierzycielem jak z tym, który mu jest winien.",
+      "text": "I stanie się: jak lud, tak kapłan; jak sługa, tak jego pan; jak służebnica, tak jej pani; jak kupujący, tak sprzedający; jak dający pożyczkę, tak biorący pożyczkę; jak wierzyciel, tak ten, od którego się domaga.",
       "sourceRefs": [
         "orig.ISA.24.2"
       ]
@@ -50,7 +80,7 @@
     {
       "id": "ISA.24.3",
       "number": 3,
-      "text": "Ziemia zostanie całkowicie spustoszone i całkowicie ograbiona, bo PAN wypowiedział to słowo.",
+      "text": "Ziemia zostanie całkowicie opróżniona i całkowicie ograbiona, bo PAN wypowiedział to słowo.",
       "sourceRefs": [
         "orig.ISA.24.3"
       ]
@@ -58,7 +88,7 @@
     {
       "id": "ISA.24.4",
       "number": 4,
-      "text": "Ziemia płacze i więdnie, świat marnieje i więdnie, marnieją dostojnicy ludu ziemi.",
+      "text": "Ziemia płacze i więdnie, świat marnieje i więdnie; marnieją wyniośli ludu ziemi.",
       "sourceRefs": [
         "orig.ISA.24.4"
       ]
@@ -66,7 +96,7 @@
     {
       "id": "ISA.24.5",
       "number": 5,
-      "text": "Ziemia została skalana pod swymi mieszkańcami, bo przekroczyli prawa, zmienili ustawę, złamali przymierze wieczne.",
+      "text": "A ziemia została skalana pod swoimi mieszkańcami, bo przekroczyli nauki, zmienili ustawę, złamali przymierze wieczne.",
       "sourceRefs": [
         "orig.ISA.24.5"
       ]
@@ -74,7 +104,7 @@
     {
       "id": "ISA.24.6",
       "number": 6,
-      "text": "Dlatego przekleństwo pożera ziemię i jej mieszkańcy ponoszą winę; dlatego mieszkańcy ziemi spłonęli i niewielu ludzi pozostało.",
+      "text": "Dlatego przekleństwo pożera ziemię, a jej mieszkańcy ponoszą winę; dlatego mieszkańcy ziemi zostali spaleni i niewielu ludzi pozostało.",
       "sourceRefs": [
         "orig.ISA.24.6"
       ]
@@ -82,7 +112,7 @@
     {
       "id": "ISA.24.7",
       "number": 7,
-      "text": "Młode wino płacze, winorośl więdnie, wzdychają wszyscy radośni sercem.",
+      "text": "Młode wino płacze, winorośl marnieje, wzdychają wszyscy radośni sercem.",
       "sourceRefs": [
         "orig.ISA.24.7"
       ]
@@ -90,7 +120,7 @@
     {
       "id": "ISA.24.8",
       "number": 8,
-      "text": "Ustała radość bębnów, ucichł hałas weselących się, ustała radość liry.",
+      "text": "Ustała radość bębnów, ucichł hałas wesołych, ustała radość lutni.",
       "sourceRefs": [
         "orig.ISA.24.8"
       ]
@@ -98,7 +128,7 @@
     {
       "id": "ISA.24.9",
       "number": 9,
-      "text": "Nie piją wina przy pieśni, gorzki jest mocny napój dla pijących.",
+      "text": "Nie piją wina z pieśnią, gorzki jest mocny napój dla pijących go.",
       "sourceRefs": [
         "orig.ISA.24.9"
       ]
@@ -106,7 +136,7 @@
     {
       "id": "ISA.24.10",
       "number": 10,
-      "text": "Zburzone jest miasto pustki, każdy dom zamknięty, tak że nie można wejść.",
+      "text": "Złamane jest miasto pustki; każdy dom zamknięty, aby nikt nie wszedł.",
       "sourceRefs": [
         "orig.ISA.24.10"
       ]
@@ -114,7 +144,7 @@
     {
       "id": "ISA.24.11",
       "number": 11,
-      "text": "Krzyk o wino na ulicach; zgasła wszelka radość, odeszła wesołość ziemi.",
+      "text": "Krzyk o wino na ulicach; zmierzchła wszelka radość, radość ziemi odeszła na wygnanie.",
       "sourceRefs": [
         "orig.ISA.24.11"
       ]
@@ -122,7 +152,7 @@
     {
       "id": "ISA.24.12",
       "number": 12,
-      "text": "W mieście pozostało spustoszenie, a brama rozbita w ruiny.",
+      "text": "W mieście pozostało spustoszenie, a brama rozbita w gruzy.",
       "sourceRefs": [
         "orig.ISA.24.12"
       ]
@@ -130,7 +160,7 @@
     {
       "id": "ISA.24.13",
       "number": 13,
-      "text": "Bo tak będzie pośrodku ziemi, wśród narodów, jak przy otrząsaniu oliwki, jak resztki po winobraniu.",
+      "text": "Bo tak będzie pośrodku ziemi, wśród ludów, jak przy otrząsaniu oliwki, jak resztki po winobraniu, gdy się ono skończyło.",
       "sourceRefs": [
         "orig.ISA.24.13"
       ]
@@ -138,7 +168,7 @@
     {
       "id": "ISA.24.14",
       "number": 14,
-      "text": "Oni podniosą głos, będą śpiewać radośnie o majestacie PANA, będą wołać z zachodu.",
+      "text": "Oni podnoszą głos, śpiewają radośnie; nad majestatem PANA wołają radośnie od morza.",
       "sourceRefs": [
         "orig.ISA.24.14"
       ]
@@ -146,7 +176,7 @@
     {
       "id": "ISA.24.15",
       "number": 15,
-      "text": "Dlatego na wschodzie oddajcie chwałę PANU, na wybrzeżach morskich — imieniu PANA, Boga Izraela.",
+      "text": "Dlatego w światłach czcijcie PANA, na wyspach morza imię PANA, Boga Izraela.",
       "sourceRefs": [
         "orig.ISA.24.15"
       ]
@@ -154,7 +184,7 @@
     {
       "id": "ISA.24.16",
       "number": 16,
-      "text": "Z krańca ziemi słyszeliśmy pieśni: Ozdoba dla Sprawiedliwego! Lecz ja powiedziałem: Biada mi, biada mi, biada mi! Zdrajcy zdradzają, zdradą zdrajcy zdradzają.",
+      "text": "Z krańca ziemi słyszeliśmy śpiewy: Chwała Sprawiedliwemu! A ja rzekłem: Wyniszczenie moje, wyniszczenie moje, biada mi! Zdrajcy zdradzają, zdradą zdrajcy zdradzają.",
       "sourceRefs": [
         "orig.ISA.24.16"
       ]
@@ -170,7 +200,7 @@
     {
       "id": "ISA.24.18",
       "number": 18,
-      "text": "Kto ucieknie przed głosem strachu, wpadnie do dołu, a kto wyjdzie z dołu, wpadnie w sidło; bo otworzą się upusty z wysokości i zadrżą fundamenty ziemi.",
+      "text": "I stanie się: kto ucieka przed głosem strachu, wpadnie w dół; a kto wychodzi z dołu, zostanie złapany w sidło; bo otworzyły się upusty z wysokości, a fundamenty ziemi się trzęsą.",
       "sourceRefs": [
         "orig.ISA.24.18"
       ]
@@ -178,7 +208,7 @@
     {
       "id": "ISA.24.19",
       "number": 19,
-      "text": "Ziemia rozpadnie się w kawałki, ziemia roztrzaska się, ziemia zachwieje się gwałtownie.",
+      "text": "Ziemia pęka, pęka; ziemia rozdziera się, rozdziera się; ziemia chwieje się, chwieje się.",
       "sourceRefs": [
         "orig.ISA.24.19"
       ]
@@ -186,7 +216,7 @@
     {
       "id": "ISA.24.20",
       "number": 20,
-      "text": "Ziemia zatoczy się jak pijany i zachwieje się jak budka; jej przestępstwo zaciąży na niej, upadnie i już nie wstanie.",
+      "text": "Ziemia zatacza się jak pijany i kołysze się jak budka; ciąży na niej jej przestępstwo, upadnie i już nie wstanie.",
       "sourceRefs": [
         "orig.ISA.24.20"
       ]
@@ -194,7 +224,7 @@
     {
       "id": "ISA.24.21",
       "number": 21,
-      "text": "W tym dniu PAN nawiedzi wojsko wysokości na wysokości i królów ziemi na ziemi.",
+      "text": "I stanie się w owym dniu: PAN nawiedzi zastęp wysokości na wysokości i królów ziemi na ziemi.",
       "sourceRefs": [
         "orig.ISA.24.21"
       ]
@@ -202,7 +232,7 @@
     {
       "id": "ISA.24.22",
       "number": 22,
-      "text": "I zostaną zgromadzeni jak więźniowie w lochu, zamknięci w więzieniu, a po wielu dniach zostaną nawiedzeni.",
+      "text": "I zostaną zgromadzeni jak więźniowie w dole i zamknięci w lochu; a po wielu dniach zostaną nawiedzeni.",
       "sourceRefs": [
         "orig.ISA.24.22"
       ]
@@ -210,7 +240,7 @@
     {
       "id": "ISA.24.23",
       "number": 23,
-      "text": "Księżyc się zawstydzi i słońce się zarumieni, bo PAN Zastępów króluje na górze Syjon i w Jerozolimie, a przed Jego starszymi jest chwała.",
+      "text": "I księżyc się zawstydzi, a słońce się zmiesza, bo PAN Zastępów zakróluje na górze Syjon i w Jerozolimie, a wobec jego starszych będzie chwała.",
       "sourceRefs": [
         "orig.ISA.24.23"
       ]
@@ -220,131 +250,131 @@
     {
       "id": "orig.ISA.24.1",
       "verseNumber": 1,
-      "text": "הִנֵּ֧ה יְהוָ֛ה בּוֹקֵ֥ק הָאָ֖רֶץ וּבֽוֹלְקָ֑הּ וְעִוָּ֣ה פָנֶ֔יהָ וְהֵפִ֖יץ יֹשְׁבֶֽיהָ Lematy: הִנֵּ֧ה (2009) ; יְהוָ֛ה (3068) ; בּוֹקֵ֥ק (1238 b) ; הָאָ֖רֶץ (776) ; וּבֽוֹלְקָ֑הּ (1110) ; וְעִוָּ֣ה (5753 a) ; פָנֶ֔יהָ (6440) ; וְהֵפִ֖יץ (6327 a) ; יֹשְׁבֶֽיהָ (3427)."
+      "text": "הִנֵּ֧ה יְהוָ֛ה בּוֹקֵ֥ק הָאָ֖רֶץ וּבֽוֹלְקָ֑הּ וְעִוָּ֣ה פָנֶ֔יהָ וְהֵפִ֖יץ יֹשְׁבֶֽיהָ ׃ Lematy: הִנֵּ֧ה (2009); יְהוָ֛ה (3068); בּוֹקֵ֥ק (1238 b); הָאָ֖רֶץ (d/776); וּבֽוֹלְקָ֑הּ (c/1110); וְעִוָּ֣ה (c/5753 a); פָנֶ֔יהָ (6440); וְהֵפִ֖יץ (c/6327 a); יֹשְׁבֶֽיהָ (3427). Morfologia: הִנֵּ֧ה (HTm); יְהוָ֛ה (HNp); בּוֹקֵ֥ק (HVqrmsa); הָאָ֖רֶץ (HTd/Ncbsa); וּבֽוֹלְקָ֑הּ (HC/Vqrmsc/Sp3fs); וְעִוָּ֣ה (HC/Vpq3ms); פָנֶ֔יהָ (HNcbpc/Sp3fs); וְהֵפִ֖יץ (HC/Vhq3ms); יֹשְׁבֶֽיהָ (HVqrmpc/Sp3fs)."
     },
     {
       "id": "orig.ISA.24.2",
       "verseNumber": 2,
-      "text": "וְהָיָ֤ה כָעָם֙ כַּכֹּהֵ֔ן כַּעֶ֨בֶד֙ כַּֽאדֹנָ֔יו כַּשִּׁפְחָ֖ה כַּגְּבִרְתָּ֑הּ כַּקּוֹנֶה֙ כַּמּוֹכֵ֔ר כַּמַּלְוֶה֙ כַּלֹּוֶ֔ה כַּנֹּשֶׁ֕ה כַּאֲשֶׁ֖ר נֹשֶׁ֥א בֽוֹ Lematy: וְהָיָ֤ה (1961) ; כָעָם֙ (5971 a) ; כַּכֹּהֵ֔ן (3548) ; כַּעֶ֨בֶד֙ (5650) ; כַּֽאדֹנָ֔יו (113) ; כַּשִּׁפְחָ֖ה (8198) ; כַּגְּבִרְתָּ֑הּ (1404) ; כַּקּוֹנֶה֙ (7069) ; כַּמּוֹכֵ֔ר (4376) ; כַּמַּלְוֶה֙ (3867 b) ; כַּלֹּוֶ֔ה (3867 b) ; כַּנֹּשֶׁ֕ה (5383) ; כַּאֲשֶׁ֖ר (834 d) ; נֹשֶׁ֥א (5378) ; בֽוֹ (b)."
+      "text": "וְהָיָ֤ה כָעָם֙ כַּכֹּהֵ֔ן כַּעֶ֨בֶד֙ כַּֽאדֹנָ֔יו כַּשִּׁפְחָ֖ה כַּגְּבִרְתָּ֑הּ כַּקּוֹנֶה֙ כַּמּוֹכֵ֔ר כַּמַּלְוֶה֙ כַּלֹּוֶ֔ה כַּנֹּשֶׁ֕ה כַּאֲשֶׁ֖ר נֹשֶׁ֥א בֽוֹ ׃ Lematy: וְהָיָ֤ה (c/1961); כָעָם֙ (k/5971 a); כַּכֹּהֵ֔ן (k/3548); כַּעֶ֨בֶד֙ (k/5650); כַּֽאדֹנָ֔יו (k/113); כַּשִּׁפְחָ֖ה (k/8198); כַּגְּבִרְתָּ֑הּ (k/1404); כַּקּוֹנֶה֙ (k/7069); כַּמּוֹכֵ֔ר (k/4376); כַּמַּלְוֶה֙ (k/3867 b); כַּלֹּוֶ֔ה (k/3867 b); כַּנֹּשֶׁ֕ה (k/5383); כַּאֲשֶׁ֖ר (k/834 d); נֹשֶׁ֥א (5378); בֽוֹ (b). Morfologia: וְהָיָ֤ה (HC/Vqq3ms); כָעָם֙ (HRd/Ncmsa); כַּכֹּהֵ֔ן (HRd/Ncmsa); כַּעֶ֨בֶד֙ (HRd/Ncmsa); כַּֽאדֹנָ֔יו (HR/Ncmpc/Sp3ms); כַּשִּׁפְחָ֖ה (HRd/Ncfsa); כַּגְּבִרְתָּ֑הּ (HRd/Ncfsc/Sp3fs); כַּקּוֹנֶה֙ (HRd/Vqrmsa); כַּמּוֹכֵ֔ר (HRd/Vqrmsa); כַּמַּלְוֶה֙ (HRd/Vhrmsa); כַּלֹּוֶ֔ה (HRd/Vqrmsa); כַּנֹּשֶׁ֕ה (HRd/Vqrmsa); כַּאֲשֶׁ֖ר (HR/Tr); נֹשֶׁ֥א (HVqrmsa); בֽוֹ (HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.24.3",
       "verseNumber": 3,
-      "text": "הִבּ֧וֹק תִּבּ֛וֹק הָאָ֖רֶץ וְהִבּ֣וֹז תִּבּ֑וֹז כִּ֣י יְהוָ֔ה דִּבֶּ֖ר אֶת הַדָּבָ֥ר הַזֶּֽה Lematy: הִבּ֧וֹק (1238 b) ; תִּבּ֛וֹק (1238 b) ; הָאָ֖רֶץ (776) ; וְהִבּ֣וֹז (962) ; תִּבּ֑וֹז (962) ; כִּ֣י (3588 a) ; יְהוָ֔ה (3068) ; דִּבֶּ֖ר (1696) ; אֶת (853) ; הַדָּבָ֥ר (1697) ; הַזֶּֽה (2088)."
+      "text": "הִבּ֧וֹק ׀ תִּבּ֛וֹק הָאָ֖רֶץ וְהִבּ֣וֹז ׀ תִּבּ֑וֹז כִּ֣י יְהוָ֔ה דִּבֶּ֖ר אֶת־הַדָּבָ֥ר הַזֶּֽה ׃ Lematy: הִבּ֧וֹק (1238 b); תִּבּ֛וֹק (1238 b); הָאָ֖רֶץ (d/776); וְהִבּ֣וֹז (c/962); תִּבּ֑וֹז (962); כִּ֣י (3588 a); יְהוָ֔ה (3068); דִּבֶּ֖ר (1696); אֶת (853); הַדָּבָ֥ר (d/1697); הַזֶּֽה (d/2088). Morfologia: הִבּ֧וֹק (HVNa); תִּבּ֛וֹק (HVNi3fs); הָאָ֖רֶץ (HTd/Ncbsa); וְהִבּ֣וֹז (HC/VNa); תִּבּ֑וֹז (HVNi3fs); כִּ֣י (HC); יְהוָ֔ה (HNp); דִּבֶּ֖ר (HVpp3ms); אֶת (HTo); הַדָּבָ֥ר (HTd/Ncmsa); הַזֶּֽה (HTd/Pdxms)."
     },
     {
       "id": "orig.ISA.24.4",
       "verseNumber": 4,
-      "text": "אָבְלָ֤ה נָֽבְלָה֙ הָאָ֔רֶץ אֻמְלְלָ֥ה נָבְלָ֖ה תֵּבֵ֑ל אֻמְלָ֖לוּ מְר֥וֹם עַם הָאָֽרֶץ Lematy: אָבְלָ֤ה (56) ; נָֽבְלָה֙ (5034 b) ; הָאָ֔רֶץ (776) ; אֻמְלְלָ֥ה (535) ; נָבְלָ֖ה (5034 b) ; תֵּבֵ֑ל (8398) ; אֻמְלָ֖לוּ (535) ; מְר֥וֹם (4791) ; עַם (5971 a) ; הָאָֽרֶץ (776)."
+      "text": "אָבְלָ֤ה נָֽבְלָה֙ הָאָ֔רֶץ אֻמְלְלָ֥ה נָבְלָ֖ה תֵּבֵ֑ל אֻמְלָ֖לוּ מְר֥וֹם עַם־הָאָֽרֶץ ׃ Lematy: אָבְלָ֤ה (56); נָֽבְלָה֙ (5034 b); הָאָ֔רֶץ (d/776); אֻמְלְלָ֥ה (535); נָבְלָ֖ה (5034 b); תֵּבֵ֑ל (8398); אֻמְלָ֖לוּ (535); מְר֥וֹם (4791); עַם (5971 a); הָאָֽרֶץ (d/776). Morfologia: אָבְלָ֤ה (HVqp3fs); נָֽבְלָה֙ (HVqp3fs); הָאָ֔רֶץ (HTd/Ncbsa); אֻמְלְלָ֥ה (HVKp3fs); נָבְלָ֖ה (HVqp3fs); תֵּבֵ֑ל (HNcfsa); אֻמְלָ֖לוּ (HVKp3cp); מְר֥וֹם (HNcmsc); עַם (HNcmsc); הָאָֽרֶץ (HTd/Ncbsa)."
     },
     {
       "id": "orig.ISA.24.5",
       "verseNumber": 5,
-      "text": "וְהָאָ֥רֶץ חָנְפָ֖ה תַּ֣חַת יֹשְׁבֶ֑יהָ כִּֽי עָבְר֤וּ תוֹרֹת֙ חָ֣לְפוּ חֹ֔ק הֵפֵ֖רוּ בְּרִ֥ית עוֹלָֽם Lematy: וְהָאָ֥רֶץ (776) ; חָנְפָ֖ה (2610) ; תַּ֣חַת (8478) ; יֹשְׁבֶ֑יהָ (3427) ; כִּֽי (3588 a) ; עָבְר֤וּ (5674 a) ; תוֹרֹת֙ (8451) ; חָ֣לְפוּ (2498) ; חֹ֔ק (2706) ; הֵפֵ֖רוּ (6565 a) ; בְּרִ֥ית (1285) ; עוֹלָֽם (5769)."
+      "text": "וְהָאָ֥רֶץ חָנְפָ֖ה תַּ֣חַת יֹשְׁבֶ֑יהָ כִּֽי־עָבְר֤וּ תוֹרֹת֙ חָ֣לְפוּ חֹ֔ק הֵפֵ֖רוּ בְּרִ֥ית עוֹלָֽם ׃ Lematy: וְהָאָ֥רֶץ (c/d/776); חָנְפָ֖ה (2610); תַּ֣חַת (8478); יֹשְׁבֶ֑יהָ (3427); כִּֽי (3588 a); עָבְר֤וּ (5674 a); תוֹרֹת֙ (8451); חָ֣לְפוּ (2498); חֹ֔ק (2706); הֵפֵ֖רוּ (6565 a); בְּרִ֥ית (1285); עוֹלָֽם (5769). Morfologia: וְהָאָ֥רֶץ (HC/Td/Ncbsa); חָנְפָ֖ה (HVqp3fs); תַּ֣חַת (HR); יֹשְׁבֶ֑יהָ (HVqrmpc/Sp3fs); כִּֽי (HC); עָבְר֤וּ (HVqp3cp); תוֹרֹת֙ (HNcfpa); חָ֣לְפוּ (HVqp3cp); חֹ֔ק (HNcmsa); הֵפֵ֖רוּ (HVhp3cp); בְּרִ֥ית (HNcfsc); עוֹלָֽם (HNcmsa)."
     },
     {
       "id": "orig.ISA.24.6",
       "verseNumber": 6,
-      "text": "עַל כֵּ֗ן אָלָה֙ אָ֣כְלָה אֶ֔רֶץ וַֽיֶּאְשְׁמ֖וּ יֹ֣שְׁבֵי בָ֑הּ עַל כֵּ֗ן חָרוּ֙ יֹ֣שְׁבֵי אֶ֔רֶץ וְנִשְׁאַ֥ר אֱנ֖וֹשׁ מִזְעָֽר Lematy: עַל (5921 a) ; כֵּ֗ן (3651 c) ; אָלָה֙ (423) ; אָ֣כְלָה (398) ; אֶ֔רֶץ (776) ; וַֽיֶּאְשְׁמ֖וּ (816) ; יֹ֣שְׁבֵי (3427) ; בָ֑הּ (b) ; עַל (5921 a) ; כֵּ֗ן (3651 c) ; חָרוּ֙ (2787) ; יֹ֣שְׁבֵי (3427) ; אֶ֔רֶץ (776) ; וְנִשְׁאַ֥ר (7604) ; אֱנ֖וֹשׁ (582) ; מִזְעָֽר (4213)."
+      "text": "עַל־כֵּ֗ן אָלָה֙ אָ֣כְלָה אֶ֔רֶץ וַֽיֶּאְשְׁמ֖וּ יֹ֣שְׁבֵי בָ֑הּ עַל־כֵּ֗ן חָרוּ֙ יֹ֣שְׁבֵי אֶ֔רֶץ וְנִשְׁאַ֥ר אֱנ֖וֹשׁ מִזְעָֽר ׃ Lematy: עַל (5921 a); כֵּ֗ן (3651 c); אָלָה֙ (423); אָ֣כְלָה (398); אֶ֔רֶץ (776); וַֽיֶּאְשְׁמ֖וּ (c/816); יֹ֣שְׁבֵי (3427); בָ֑הּ (b); עַל (5921 a); כֵּ֗ן (3651 c); חָרוּ֙ (2787); יֹ֣שְׁבֵי (3427); אֶ֔רֶץ (776); וְנִשְׁאַ֥ר (c/7604); אֱנ֖וֹשׁ (582); מִזְעָֽר (4213). Morfologia: עַל (HR); כֵּ֗ן (HTm); אָלָה֙ (HNcfsa); אָ֣כְלָה (HVqp3fs); אֶ֔רֶץ (HNcbsa); וַֽיֶּאְשְׁמ֖וּ (HC/Vqw3mp); יֹ֣שְׁבֵי (HVqrmpc); בָ֑הּ (HR/Sp3fs); עַל (HR); כֵּ֗ן (HTm); חָרוּ֙ (HVqp3cp); יֹ֣שְׁבֵי (HVqrmpc); אֶ֔רֶץ (HNcbsa); וְנִשְׁאַ֥ר (HC/VNp3ms); אֱנ֖וֹשׁ (HNcmsc); מִזְעָֽר (HNcmsa)."
     },
     {
       "id": "orig.ISA.24.7",
       "verseNumber": 7,
-      "text": "אָבַ֥ל תִּיר֖וֹשׁ אֻמְלְלָה גָ֑פֶן נֶאֶנְח֖וּ כָּל שִׂמְחֵי לֵֽב Lematy: אָבַ֥ל (56) ; תִּיר֖וֹשׁ (8492) ; אֻמְלְלָה (535) ; גָ֑פֶן (1612) ; נֶאֶנְח֖וּ (584) ; כָּל (3605) ; שִׂמְחֵי (8056) ; לֵֽב (3820 a)."
+      "text": "אָבַ֥ל תִּיר֖וֹשׁ אֻמְלְלָה־גָ֑פֶן נֶאֶנְח֖וּ כָּל־שִׂמְחֵי־לֵֽב ׃ Lematy: אָבַ֥ל (56); תִּיר֖וֹשׁ (8492); אֻמְלְלָה (535); גָ֑פֶן (1612); נֶאֶנְח֖וּ (584); כָּל (3605); שִׂמְחֵי (8056); לֵֽב (3820 a). Morfologia: אָבַ֥ל (HVqp3ms); תִּיר֖וֹשׁ (HNcmsa); אֻמְלְלָה (HVKp3fs); גָ֑פֶן (HNcbsa); נֶאֶנְח֖וּ (HVNp3cp); כָּל (HNcmsc); שִׂמְחֵי (HAampc); לֵֽב (HNcmsa)."
     },
     {
       "id": "orig.ISA.24.8",
       "verseNumber": 8,
-      "text": "שָׁבַת֙ מְשׂ֣וֹשׂ תֻּפִּ֔ים חָדַ֖ל שְׁא֣וֹן עַלִּיזִ֑ים שָׁבַ֖ת מְשׂ֥וֹשׂ כִּנּֽוֹר Lematy: שָׁבַת֙ (7673 a) ; מְשׂ֣וֹשׂ (4885) ; תֻּפִּ֔ים (8596) ; חָדַ֖ל (2308) ; שְׁא֣וֹן (7588) ; עַלִּיזִ֑ים (5947) ; שָׁבַ֖ת (7673 a) ; מְשׂ֥וֹשׂ (4885) ; כִּנּֽוֹר (3658)."
+      "text": "שָׁבַת֙ מְשׂ֣וֹשׂ תֻּפִּ֔ים חָדַ֖ל שְׁא֣וֹן עַלִּיזִ֑ים שָׁבַ֖ת מְשׂ֥וֹשׂ כִּנּֽוֹר ׃ Lematy: שָׁבַת֙ (7673 a); מְשׂ֣וֹשׂ (4885); תֻּפִּ֔ים (8596); חָדַ֖ל (2308); שְׁא֣וֹן (7588); עַלִּיזִ֑ים (5947); שָׁבַ֖ת (7673 a); מְשׂ֥וֹשׂ (4885); כִּנּֽוֹר (3658). Morfologia: שָׁבַת֙ (HVqp3ms); מְשׂ֣וֹשׂ (HNcmsc); תֻּפִּ֔ים (HNcmpa); חָדַ֖ל (HVqp3ms); שְׁא֣וֹן (HNcmsc); עַלִּיזִ֑ים (HAampa); שָׁבַ֖ת (HVqp3ms); מְשׂ֥וֹשׂ (HNcmsc); כִּנּֽוֹר (HNcmsa)."
     },
     {
       "id": "orig.ISA.24.9",
       "verseNumber": 9,
-      "text": "בַּשִּׁ֖יר לֹ֣א יִשְׁתּוּ יָ֑יִן יֵמַ֥ר שֵׁכָ֖ר לְשֹׁתָֽיו Lematy: בַּשִּׁ֖יר (7892 a) ; לֹ֣א (3808) ; יִשְׁתּוּ (8354) ; יָ֑יִן (3196) ; יֵמַ֥ר (4843) ; שֵׁכָ֖ר (7941) ; לְשֹׁתָֽיו (8354)."
+      "text": "בַּשִּׁ֖יר לֹ֣א יִשְׁתּוּ־יָ֑יִן יֵמַ֥ר שֵׁכָ֖ר לְשֹׁתָֽיו ׃ Lematy: בַּשִּׁ֖יר (b/7892 a); לֹ֣א (3808); יִשְׁתּוּ (8354); יָ֑יִן (3196); יֵמַ֥ר (4843); שֵׁכָ֖ר (7941); לְשֹׁתָֽיו (l/8354). Morfologia: בַּשִּׁ֖יר (HRd/Ncbsa); לֹ֣א (HTn); יִשְׁתּוּ (HVqi3mp); יָ֑יִן (HNcmsa); יֵמַ֥ר (HVqi3ms); שֵׁכָ֖ר (HNcmsa); לְשֹׁתָֽיו (HR/Vqrmpc/Sp3ms)."
     },
     {
       "id": "orig.ISA.24.10",
       "verseNumber": 10,
-      "text": "נִשְׁבְּרָ֖ה קִרְיַת תֹּ֑הוּ סֻגַּ֥ר כָּל בַּ֖יִת מִבּֽוֹא Lematy: נִשְׁבְּרָ֖ה (7665) ; קִרְיַת (7151) ; תֹּ֑הוּ (8414) ; סֻגַּ֥ר (5462) ; כָּל (3605) ; בַּ֖יִת (1004 b) ; מִבּֽוֹא (935)."
+      "text": "נִשְׁבְּרָ֖ה קִרְיַת־תֹּ֑הוּ סֻגַּ֥ר כָּל־בַּ֖יִת מִבּֽוֹא ׃ Lematy: נִשְׁבְּרָ֖ה (7665); קִרְיַת (7151); תֹּ֑הוּ (8414); סֻגַּ֥ר (5462); כָּל (3605); בַּ֖יִת (1004 b); מִבּֽוֹא (m/935). Morfologia: נִשְׁבְּרָ֖ה (HVNp3fs); קִרְיַת (HNcfsc); תֹּ֑הוּ (HNcmsa); סֻגַּ֥ר (HVPp3ms); כָּל (HNcmsc); בַּ֖יִת (HNcmsa); מִבּֽוֹא (HR/Vqc)."
     },
     {
       "id": "orig.ISA.24.11",
       "verseNumber": 11,
-      "text": "צְוָחָ֥ה עַל הַיַּ֖יִן בַּֽחוּצ֑וֹת עָֽרְבָה֙ כָּל שִׂמְחָ֔ה גָּלָ֖ה מְשׂ֥וֹשׂ הָאָֽרֶץ Lematy: צְוָחָ֥ה (6682) ; עַל (5921 a) ; הַיַּ֖יִן (3196) ; בַּֽחוּצ֑וֹת (2351) ; עָֽרְבָה֙ (6150) ; כָּל (3605) ; שִׂמְחָ֔ה (8057) ; גָּלָ֖ה (1540) ; מְשׂ֥וֹשׂ (4885) ; הָאָֽרֶץ (776)."
+      "text": "צְוָחָ֥ה עַל־הַיַּ֖יִן בַּֽחוּצ֑וֹת עָֽרְבָה֙ כָּל־שִׂמְחָ֔ה גָּלָ֖ה מְשׂ֥וֹשׂ הָאָֽרֶץ ׃ Lematy: צְוָחָ֥ה (6682); עַל (5921 a); הַיַּ֖יִן (d/3196); בַּֽחוּצ֑וֹת (b/2351); עָֽרְבָה֙ (6150); כָּל (3605); שִׂמְחָ֔ה (8057); גָּלָ֖ה (1540); מְשׂ֥וֹשׂ (4885); הָאָֽרֶץ (d/776). Morfologia: צְוָחָ֥ה (HNcfsa); עַל (HR); הַיַּ֖יִן (HTd/Ncmsa); בַּֽחוּצ֑וֹת (HRd/Ncmpa); עָֽרְבָה֙ (HVqp3fs); כָּל (HNcmsc); שִׂמְחָ֔ה (HNcfsa); גָּלָ֖ה (HVqp3ms); מְשׂ֥וֹשׂ (HNcmsc); הָאָֽרֶץ (HTd/Ncbsa)."
     },
     {
       "id": "orig.ISA.24.12",
       "verseNumber": 12,
-      "text": "נִשְׁאַ֥ר בָּעִ֖יר שַׁמָּ֑ה וּשְׁאִיָּ֖ה יֻכַּת שָֽׁעַר Lematy: נִשְׁאַ֥ר (7604) ; בָּעִ֖יר (5892 b) ; שַׁמָּ֑ה (8047) ; וּשְׁאִיָּ֖ה (7591) ; יֻכַּת (3807) ; שָֽׁעַר (8179)."
+      "text": "נִשְׁאַ֥ר בָּעִ֖יר שַׁמָּ֑ה וּשְׁאִיָּ֖ה יֻכַּת־שָֽׁעַר ׃ Lematy: נִשְׁאַ֥ר (7604); בָּעִ֖יר (b/5892 b); שַׁמָּ֑ה (8047); וּשְׁאִיָּ֖ה (c/7591); יֻכַּת (3807); שָֽׁעַר (8179). Morfologia: נִשְׁאַ֥ר (HVNp3ms); בָּעִ֖יר (HRd/Ncfsa); שַׁמָּ֑ה (HNcfsa); וּשְׁאִיָּ֖ה (HC/Ncfsa); יֻכַּת (HVHi3ms); שָֽׁעַר (HNcmsa)."
     },
     {
       "id": "orig.ISA.24.13",
       "verseNumber": 13,
-      "text": "כִּ֣י כֹ֥ה יִהְיֶ֛ה בְּקֶ֥רֶב הָאָ֖רֶץ בְּת֣וֹךְ הָֽעַמִּ֑ים כְּנֹ֣קֶף זַ֔יִת כְּעוֹלֵלֹ֖ת אִם כָּלָ֥ה בָצִֽיר Lematy: כִּ֣י (3588 a) ; כֹ֥ה (3541) ; יִהְיֶ֛ה (1961) ; בְּקֶ֥רֶב (7130) ; הָאָ֖רֶץ (776) ; בְּת֣וֹךְ (8432) ; הָֽעַמִּ֑ים (5971 a) ; כְּנֹ֣קֶף (5363) ; זַ֔יִת (2132) ; כְּעוֹלֵלֹ֖ת (5955) ; אִם (518 a) ; כָּלָ֥ה (3615) ; בָצִֽיר (1210)."
+      "text": "כִּ֣י כֹ֥ה יִהְיֶ֛ה בְּקֶ֥רֶב הָאָ֖רֶץ בְּת֣וֹךְ הָֽעַמִּ֑ים כְּנֹ֣קֶף זַ֔יִת כְּעוֹלֵלֹ֖ת אִם־כָּלָ֥ה בָצִֽיר ׃ Lematy: כִּ֣י (3588 a); כֹ֥ה (3541); יִהְיֶ֛ה (1961); בְּקֶ֥רֶב (b/7130); הָאָ֖רֶץ (d/776); בְּת֣וֹךְ (b/8432); הָֽעַמִּ֑ים (d/5971 a); כְּנֹ֣קֶף (k/5363); זַ֔יִת (2132); כְּעוֹלֵלֹ֖ת (k/5955); אִם (518 a); כָּלָ֥ה (3615); בָצִֽיר (1210). Morfologia: כִּ֣י (HC); כֹ֥ה (HD); יִהְיֶ֛ה (HVqi3ms); בְּקֶ֥רֶב (HR/Ncmsc); הָאָ֖רֶץ (HTd/Ncbsa); בְּת֣וֹךְ (HR/Ncmsc); הָֽעַמִּ֑ים (HTd/Ncmpa); כְּנֹ֣קֶף (HR/Ncmsc); זַ֔יִת (HNcmsa); כְּעוֹלֵלֹ֖ת (HR/Ncfpa); אִם (HC); כָּלָ֥ה (HVqp3ms); בָצִֽיר (HNcmsa)."
     },
     {
       "id": "orig.ISA.24.14",
       "verseNumber": 14,
-      "text": "הֵ֛מָּה יִשְׂא֥וּ קוֹלָ֖ם יָרֹ֑נּוּ בִּגְא֣וֹן יְהוָ֔ה צָהֲל֖וּ מִיָּֽם Lematy: הֵ֛מָּה (1992) ; יִשְׂא֥וּ (5375) ; קוֹלָ֖ם (6963 a) ; יָרֹ֑נּוּ (7442 b) ; בִּגְא֣וֹן (1347) ; יְהוָ֔ה (3068) ; צָהֲל֖וּ (6670 a) ; מִיָּֽם (3220)."
+      "text": "הֵ֛מָּה יִשְׂא֥וּ קוֹלָ֖ם יָרֹ֑נּוּ בִּגְא֣וֹן יְהוָ֔ה צָהֲל֖וּ מִיָּֽם ׃ Lematy: הֵ֛מָּה (1992); יִשְׂא֥וּ (5375); קוֹלָ֖ם (6963 a); יָרֹ֑נּוּ (7442 b); בִּגְא֣וֹן (b/1347); יְהוָ֔ה (3068); צָהֲל֖וּ (6670 a); מִיָּֽם (m/3220). Morfologia: הֵ֛מָּה (HPp3mp); יִשְׂא֥וּ (HVqi3mp); קוֹלָ֖ם (HNcmsc/Sp3mp); יָרֹ֑נּוּ (HVqi3mp); בִּגְא֣וֹן (HR/Ncmsc); יְהוָ֔ה (HNp); צָהֲל֖וּ (HVqp3cp); מִיָּֽם (HR/Ncmsa)."
     },
     {
       "id": "orig.ISA.24.15",
       "verseNumber": 15,
-      "text": "עַל כֵּ֥ן בָּאֻרִ֖ים כַּבְּד֣וּ יְהוָ֑ה בְּאִיֵּ֣י הַיָּ֔ם שֵׁ֥ם יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל Lematy: עַל (5921 a) ; כֵּ֥ן (3651 c) ; בָּאֻרִ֖ים (217 b) ; כַּבְּד֣וּ (3513) ; יְהוָ֑ה (3068) ; בְּאִיֵּ֣י (339) ; הַיָּ֔ם (3220) ; שֵׁ֥ם (8034) ; יְהוָ֖ה (3068) ; אֱלֹהֵ֥י (430) ; יִשְׂרָאֵֽל (3478)."
+      "text": "עַל־כֵּ֥ן בָּאֻרִ֖ים כַּבְּד֣וּ יְהוָ֑ה בְּאִיֵּ֣י הַיָּ֔ם שֵׁ֥ם יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל ׃ ס Lematy: עַל (5921 a); כֵּ֥ן (3651 c); בָּאֻרִ֖ים (b/217 b); כַּבְּד֣וּ (3513); יְהוָ֑ה (3068); בְּאִיֵּ֣י (b/339); הַיָּ֔ם (d/3220); שֵׁ֥ם (8034); יְהוָ֖ה (3068); אֱלֹהֵ֥י (430); יִשְׂרָאֵֽל (3478). Morfologia: עַל (HR); כֵּ֥ן (HTm); בָּאֻרִ֖ים (HRd/Ncmpa); כַּבְּד֣וּ (HVpv2mp); יְהוָ֑ה (HNp); בְּאִיֵּ֣י (HR/Ncmpc); הַיָּ֔ם (HTd/Ncmsa); שֵׁ֥ם (HNcmsc); יְהוָ֖ה (HNp); אֱלֹהֵ֥י (HNcmpc); יִשְׂרָאֵֽל (HNp)."
     },
     {
       "id": "orig.ISA.24.16",
       "verseNumber": 16,
-      "text": "מִכְּנַ֨ף הָאָ֜רֶץ זְמִרֹ֤ת שָׁמַ֨עְנוּ֙ צְבִ֣י לַצַּדִּ֔יק וָאֹמַ֛ר רָזִי לִ֥י רָֽזִי לִ֖י א֣וֹי לִ֑י בֹּגְדִ֣ים בָּגָ֔דוּ וּבֶ֥גֶד בּוֹגְדִ֖ים בָּגָֽדוּ Lematy: מִכְּנַ֨ף (3671) ; הָאָ֜רֶץ (776) ; זְמִרֹ֤ת (2158) ; שָׁמַ֨עְנוּ֙ (8085) ; צְבִ֣י (6643 a) ; לַצַּדִּ֔יק (6662) ; וָאֹמַ֛ר (559) ; רָזִי (7334) ; לִ֥י (l) ; רָֽזִי (7334) ; לִ֖י (l) ; א֣וֹי (188) ; לִ֑י (l) ; בֹּגְדִ֣ים (898) ; בָּגָ֔דוּ (898) ; וּבֶ֥גֶד (899 a) ; בּוֹגְדִ֖ים (898) ; בָּגָֽדוּ (898)."
+      "text": "מִכְּנַ֨ף הָאָ֜רֶץ זְמִרֹ֤ת שָׁמַ֨עְנוּ֙ צְבִ֣י לַצַּדִּ֔יק וָאֹמַ֛ר רָזִי־לִ֥י רָֽזִי־לִ֖י א֣וֹי לִ֑י בֹּגְדִ֣ים בָּגָ֔דוּ וּבֶ֥גֶד בּוֹגְדִ֖ים בָּגָֽדוּ ׃ Lematy: מִכְּנַ֨ף (m/3671); הָאָ֜רֶץ (d/776); זְמִרֹ֤ת (2158); שָׁמַ֨עְנוּ֙ (8085); צְבִ֣י (6643 a); לַצַּדִּ֔יק (l/6662); וָאֹמַ֛ר (c/559); רָזִי (7334); לִ֥י (l); רָֽזִי (7334); לִ֖י (l); א֣וֹי (188); לִ֑י (l); בֹּגְדִ֣ים (898); בָּגָ֔דוּ (898); וּבֶ֥גֶד (c/899 a); בּוֹגְדִ֖ים (898); בָּגָֽדוּ (898). Morfologia: מִכְּנַ֨ף (HR/Ncfsc); הָאָ֜רֶץ (HTd/Ncbsa); זְמִרֹ֤ת (HNcmpa); שָׁמַ֨עְנוּ֙ (HVqp1cp); צְבִ֣י (HNcmsa); לַצַּדִּ֔יק (HRd/Aamsa); וָאֹמַ֛ר (HC/Vqw1cs); רָזִי (HNcmsa); לִ֥י (HR/Sp1cs); רָֽזִי (HNcmsa); לִ֖י (HR/Sp1cs); א֣וֹי (HTj); לִ֑י (HR/Sp1cs); בֹּגְדִ֣ים (HVqrmpa); בָּגָ֔דוּ (HVqp3cp); וּבֶ֥גֶד (HC/Ncmsa); בּוֹגְדִ֖ים (HVqrmpa); בָּגָֽדוּ (HVqp3cp)."
     },
     {
       "id": "orig.ISA.24.17",
       "verseNumber": 17,
-      "text": "פַּ֥חַד וָפַ֖חַת וָפָ֑ח עָלֶ֖יךָ יוֹשֵׁ֥ב הָאָֽרֶץ Lematy: פַּ֥חַד (6343) ; וָפַ֖חַת (6354) ; וָפָ֑ח (6341 a) ; עָלֶ֖יךָ (5921 a) ; יוֹשֵׁ֥ב (3427) ; הָאָֽרֶץ (776)."
+      "text": "פַּ֥חַד וָפַ֖חַת וָפָ֑ח עָלֶ֖יךָ יוֹשֵׁ֥ב הָאָֽרֶץ ׃ Lematy: פַּ֥חַד (6343); וָפַ֖חַת (c/6354); וָפָ֑ח (c/6341 a); עָלֶ֖יךָ (5921 a); יוֹשֵׁ֥ב (3427); הָאָֽרֶץ (d/776). Morfologia: פַּ֥חַד (HNcmsa); וָפַ֖חַת (HC/Ncmsa); וָפָ֑ח (HC/Ncmsa); עָלֶ֖יךָ (HR/Sp2ms); יוֹשֵׁ֥ב (HVqrmsc); הָאָֽרֶץ (HTd/Ncbsa)."
     },
     {
       "id": "orig.ISA.24.18",
       "verseNumber": 18,
-      "text": "וְֽ֠הָיָה הַנָּ֞ס מִקּ֤וֹל הַפַּ֨חַד֙ יִפֹּ֣ל אֶל הַפַּ֔חַת וְהָֽעוֹלֶה֙ מִתּ֣וֹךְ הַפַּ֔חַת יִלָּכֵ֖ד בַּפָּ֑ח כִּֽי אֲרֻבּ֤וֹת מִמָּרוֹם֙ נִפְתָּ֔חוּ וַֽיִּרְעֲשׁ֖וּ מ֥וֹסְדֵי אָֽרֶץ Lematy: וְֽ֠הָיָה (1961) ; הַנָּ֞ס (5127) ; מִקּ֤וֹל (6963 a) ; הַפַּ֨חַד֙ (6343) ; יִפֹּ֣ל (5307) ; אֶל (413) ; הַפַּ֔חַת (6354) ; וְהָֽעוֹלֶה֙ (5927) ; מִתּ֣וֹךְ (8432) ; הַפַּ֔חַת (6354) ; יִלָּכֵ֖ד (3920) ; בַּפָּ֑ח (6341 a) ; כִּֽי (3588 a) ; אֲרֻבּ֤וֹת (699) ; מִמָּרוֹם֙ (4791) ; נִפְתָּ֔חוּ (6605 a) ; וַֽיִּרְעֲשׁ֖וּ (7493) ; מ֥וֹסְדֵי (4146) ; אָֽרֶץ (776)."
+      "text": "וְֽ֠הָיָה הַנָּ֞ס מִקּ֤וֹל הַפַּ֨חַד֙ יִפֹּ֣ל אֶל־הַפַּ֔חַת וְהָֽעוֹלֶה֙ מִתּ֣וֹךְ הַפַּ֔חַת יִלָּכֵ֖ד בַּפָּ֑ח כִּֽי־אֲרֻבּ֤וֹת מִמָּרוֹם֙ נִפְתָּ֔חוּ וַֽיִּרְעֲשׁ֖וּ מ֥וֹסְדֵי אָֽרֶץ ׃ Lematy: וְֽ֠הָיָה (c/1961); הַנָּ֞ס (d/5127); מִקּ֤וֹל (m/6963 a); הַפַּ֨חַד֙ (d/6343); יִפֹּ֣ל (5307); אֶל (413); הַפַּ֔חַת (d/6354); וְהָֽעוֹלֶה֙ (c/d/5927); מִתּ֣וֹךְ (m/8432); הַפַּ֔חַת (d/6354); יִלָּכֵ֖ד (3920); בַּפָּ֑ח (b/6341 a); כִּֽי (3588 a); אֲרֻבּ֤וֹת (699); מִמָּרוֹם֙ (m/4791); נִפְתָּ֔חוּ (6605 a); וַֽיִּרְעֲשׁ֖וּ (c/7493); מ֥וֹסְדֵי (4146); אָֽרֶץ (776). Morfologia: וְֽ֠הָיָה (HC/Vqq3ms); הַנָּ֞ס (HTd/Vqrmsa); מִקּ֤וֹל (HR/Ncmsc); הַפַּ֨חַד֙ (HTd/Ncmsa); יִפֹּ֣ל (HVqi3ms); אֶל (HR); הַפַּ֔חַת (HTd/Ncmsa); וְהָֽעוֹלֶה֙ (HC/Td/Vqrmsa); מִתּ֣וֹךְ (HR/Ncmsc); הַפַּ֔חַת (HTd/Ncmsa); יִלָּכֵ֖ד (HVNi3ms); בַּפָּ֑ח (HRd/Ncmsa); כִּֽי (HC); אֲרֻבּ֤וֹת (HNcfpa); מִמָּרוֹם֙ (HR/Ncmsa); נִפְתָּ֔חוּ (HVNp3cp); וַֽיִּרְעֲשׁ֖וּ (HC/Vqw3mp); מ֥וֹסְדֵי (HNcbpc); אָֽרֶץ (HNcbsa)."
     },
     {
       "id": "orig.ISA.24.19",
       "verseNumber": 19,
-      "text": "רֹ֥עָה הִֽתְרֹעֲעָ֖ה הָאָ֑רֶץ פּ֤וֹר הִֽתְפּוֹרְרָה֙ אֶ֔רֶץ מ֥וֹט הִֽתְמוֹטְטָ֖ה אָֽרֶץ Lematy: רֹ֥עָה (7489 b) ; הִֽתְרֹעֲעָ֖ה (7489 b) ; הָאָ֑רֶץ (776) ; פּ֤וֹר (6565 b) ; הִֽתְפּוֹרְרָה֙ (6565 b) ; אֶ֔רֶץ (776) ; מ֥וֹט (4131) ; הִֽתְמוֹטְטָ֖ה (4131) ; אָֽרֶץ (776)."
+      "text": "רֹ֥עָה הִֽתְרֹעֲעָ֖ה הָאָ֑רֶץ פּ֤וֹר הִֽתְפּוֹרְרָה֙ אֶ֔רֶץ מ֥וֹט הִֽתְמוֹטְטָ֖ה אָֽרֶץ ׃ Lematy: רֹ֥עָה (7489 b); הִֽתְרֹעֲעָ֖ה (7489 b); הָאָ֑רֶץ (d/776); פּ֤וֹר (6565 b); הִֽתְפּוֹרְרָה֙ (6565 b); אֶ֔רֶץ (776); מ֥וֹט (4131); הִֽתְמוֹטְטָ֖ה (4131); אָֽרֶץ (776). Morfologia: רֹ֥עָה (HVqa); הִֽתְרֹעֲעָ֖ה (HVrp3fs); הָאָ֑רֶץ (HTd/Ncbsa); פּ֤וֹר (HVqa); הִֽתְפּוֹרְרָה֙ (HVrp3fs); אֶ֔רֶץ (HNcbsa); מ֥וֹט (HVqa); הִֽתְמוֹטְטָ֖ה (HVrp3fs); אָֽרֶץ (HNcbsa)."
     },
     {
       "id": "orig.ISA.24.20",
       "verseNumber": 20,
-      "text": "נ֣וֹעַ תָּנ֤וּעַ אֶ֨רֶץ֙ כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה כַּמְּלוּנָ֑ה וְכָבַ֤ד עָלֶ֨יהָ֙ פִּשְׁעָ֔הּ וְנָפְלָ֖ה וְלֹא תֹסִ֥יף קֽוּם Lematy: נ֣וֹעַ (5128) ; תָּנ֤וּעַ (5128) ; אֶ֨רֶץ֙ (776) ; כַּשִּׁכּ֔וֹר (7910) ; וְהִֽתְנוֹדְדָ֖ה (5110) ; כַּמְּלוּנָ֑ה (4412) ; וְכָבַ֤ד (3513) ; עָלֶ֨יהָ֙ (5921 a) ; פִּשְׁעָ֔הּ (6588) ; וְנָפְלָ֖ה (5307) ; וְלֹא (3808) ; תֹסִ֥יף (3254) ; קֽוּם (6965 b)."
+      "text": "נ֣וֹעַ תָּנ֤וּעַ אֶ֨רֶץ֙ כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה כַּמְּלוּנָ֑ה וְכָבַ֤ד עָלֶ֨יהָ֙ פִּשְׁעָ֔הּ וְנָפְלָ֖ה וְלֹא־תֹסִ֥יף קֽוּם ׃ ס Lematy: נ֣וֹעַ (5128); תָּנ֤וּעַ (5128); אֶ֨רֶץ֙ (776); כַּשִּׁכּ֔וֹר (k/7910); וְהִֽתְנוֹדְדָ֖ה (c/5110); כַּמְּלוּנָ֑ה (k/4412); וְכָבַ֤ד (c/3513); עָלֶ֨יהָ֙ (5921 a); פִּשְׁעָ֔הּ (6588); וְנָפְלָ֖ה (c/5307); וְלֹא (c/3808); תֹסִ֥יף (3254); קֽוּם (6965 b). Morfologia: נ֣וֹעַ (HVqa); תָּנ֤וּעַ (HVqi3fs); אֶ֨רֶץ֙ (HNcbsa); כַּשִּׁכּ֔וֹר (HRd/Aamsa); וְהִֽתְנוֹדְדָ֖ה (HC/Vrq3fs); כַּמְּלוּנָ֑ה (HRd/Ncfsa); וְכָבַ֤ד (HC/Vqq3ms); עָלֶ֨יהָ֙ (HR/Sp3fs); פִּשְׁעָ֔הּ (HNcmsc/Sp3fs); וְנָפְלָ֖ה (HC/Vqq3fs); וְלֹא (HC/Tn); תֹסִ֥יף (HVhi3fs); קֽוּם (HVqc)."
     },
     {
       "id": "orig.ISA.24.21",
       "verseNumber": 21,
-      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יִפְקֹ֧ד יְהוָ֛ה עַל צְבָ֥א הַמָּר֖וֹם בַּמָּר֑וֹם וְעַל מַלְכֵ֥י הָאֲדָמָ֖ה עַל הָאֲדָמָֽה Lematy: וְהָיָה֙ (1961) ; בַּיּ֣וֹם (3117) ; הַה֔וּא (1931) ; יִפְקֹ֧ד (6485 a) ; יְהוָ֛ה (3068) ; עַל (5921 a) ; צְבָ֥א (6635 a) ; הַמָּר֖וֹם (4791) ; בַּמָּר֑וֹם (4791) ; וְעַל (5921 a) ; מַלְכֵ֥י (4428) ; הָאֲדָמָ֖ה (127) ; עַל (5921 a) ; הָאֲדָמָֽה (127)."
+      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יִפְקֹ֧ד יְהוָ֛ה עַל־צְבָ֥א הַמָּר֖וֹם בַּמָּר֑וֹם וְעַל־מַלְכֵ֥י הָאֲדָמָ֖ה עַל־הָאֲדָמָֽה ׃ Lematy: וְהָיָה֙ (c/1961); בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); יִפְקֹ֧ד (6485 a); יְהוָ֛ה (3068); עַל (5921 a); צְבָ֥א (6635 a); הַמָּר֖וֹם (d/4791); בַּמָּר֑וֹם (b/4791); וְעַל (c/5921 a); מַלְכֵ֥י (4428); הָאֲדָמָ֖ה (d/127); עַל (5921 a); הָאֲדָמָֽה (d/127). Morfologia: וְהָיָה֙ (HC/Vqq3ms); בַּיּ֣וֹם (HRd/Ncmsa); הַה֔וּא (HTd/Pp3ms); יִפְקֹ֧ד (HVqi3ms); יְהוָ֛ה (HNp); עַל (HR); צְבָ֥א (HNcbsc); הַמָּר֖וֹם (HTd/Ncmsa); בַּמָּר֑וֹם (HRd/Ncmsa); וְעַל (HC/R); מַלְכֵ֥י (HNcmpc); הָאֲדָמָ֖ה (HTd/Ncfsa); עַל (HR); הָאֲדָמָֽה (HTd/Ncfsa)."
     },
     {
       "id": "orig.ISA.24.22",
       "verseNumber": 22,
-      "text": "וְאֻסְּפ֨וּ אֲסֵפָ֤ה אַסִּיר֙ עַל בּ֔וֹר וְסֻגְּר֖וּ עַל מַסְגֵּ֑ר וּמֵרֹ֥ב יָמִ֖ים יִפָּקֵֽדוּ Lematy: וְאֻסְּפ֨וּ (622) ; אֲסֵפָ֤ה (626) ; אַסִּיר֙ (616) ; עַל (5921 a) ; בּ֔וֹר (953 a) ; וְסֻגְּר֖וּ (5462) ; עַל (5921 a) ; מַסְגֵּ֑ר (4525) ; וּמֵרֹ֥ב (7230) ; יָמִ֖ים (3117) ; יִפָּקֵֽדוּ (6485 a)."
+      "text": "וְאֻסְּפ֨וּ אֲסֵפָ֤ה אַסִּיר֙ עַל־בּ֔וֹר וְסֻגְּר֖וּ עַל־מַסְגֵּ֑ר וּמֵרֹ֥ב יָמִ֖ים יִפָּקֵֽדוּ ׃ Lematy: וְאֻסְּפ֨וּ (c/622); אֲסֵפָ֤ה (626); אַסִּיר֙ (616); עַל (5921 a); בּ֔וֹר (953 a); וְסֻגְּר֖וּ (c/5462); עַל (5921 a); מַסְגֵּ֑ר (4525); וּמֵרֹ֥ב (c/m/7230); יָמִ֖ים (3117); יִפָּקֵֽדוּ (6485 a). Morfologia: וְאֻסְּפ֨וּ (HC/VPq3cp); אֲסֵפָ֤ה (HNcfsa); אַסִּיר֙ (HNcmsa); עַל (HR); בּ֔וֹר (HNcmsa); וְסֻגְּר֖וּ (HC/VPq3cp); עַל (HR); מַסְגֵּ֑ר (HNcmsa); וּמֵרֹ֥ב (HC/R/Ncbsc); יָמִ֖ים (HNcmpa); יִפָּקֵֽדוּ (HVNi3mp)."
     },
     {
       "id": "orig.ISA.24.23",
       "verseNumber": 23,
-      "text": "וְחָֽפְרָה֙ הַלְּבָנָ֔ה וּבוֹשָׁ֖ה הַֽחַמָּ֑ה כִּֽי מָלַ֞ךְ יְהוָ֣ה צְבָא֗וֹת בְּהַ֤ר צִיּוֹן֙ וּבִיר֣וּשָׁלִַ֔ם וְנֶ֥גֶד זְקֵנָ֖יו כָּבֽוֹד Lematy: וְחָֽפְרָה֙ (2659) ; הַלְּבָנָ֔ה (3842) ; וּבוֹשָׁ֖ה (954) ; הַֽחַמָּ֑ה (2535) ; כִּֽי (3588 a) ; מָלַ֞ךְ (4427 a) ; יְהוָ֣ה (3068) ; צְבָא֗וֹת (6635 b) ; בְּהַ֤ר (2022) ; צִיּוֹן֙ (6726) ; וּבִיר֣וּשָׁלִַ֔ם (3389) ; וְנֶ֥גֶד (5048) ; זְקֵנָ֖יו (2205) ; כָּבֽוֹד (3519)."
+      "text": "וְחָֽפְרָה֙ הַלְּבָנָ֔ה וּבוֹשָׁ֖ה הַֽחַמָּ֑ה כִּֽי־מָלַ֞ךְ יְהוָ֣ה צְבָא֗וֹת בְּהַ֤ר צִיּוֹן֙ וּבִיר֣וּשָׁלִַ֔ם וְנֶ֥גֶד זְקֵנָ֖יו כָּבֽוֹד ׃ פ Lematy: וְחָֽפְרָה֙ (c/2659); הַלְּבָנָ֔ה (d/3842); וּבוֹשָׁ֖ה (c/954); הַֽחַמָּ֑ה (d/2535); כִּֽי (3588 a); מָלַ֞ךְ (4427 a); יְהוָ֣ה (3068); צְבָא֗וֹת (6635 b); בְּהַ֤ר (b/2022); צִיּוֹן֙ (6726); וּבִיר֣וּשָׁלִַ֔ם (c/b/3389); וְנֶ֥גֶד (c/5048); זְקֵנָ֖יו (2205); כָּבֽוֹד (3519). Morfologia: וְחָֽפְרָה֙ (HC/Vqq3fs); הַלְּבָנָ֔ה (HTd/Ncfsa); וּבוֹשָׁ֖ה (HC/Vqq3fs); הַֽחַמָּ֑ה (HTd/Ncfsa); כִּֽי (HC); מָלַ֞ךְ (HVqp3ms); יְהוָ֣ה (HNp); צְבָא֗וֹת (HNcbpa); בְּהַ֤ר (HR/Ncmsc); צִיּוֹן֙ (HNp); וּבִיר֣וּשָׁלִַ֔ם (HC/R/Np); וְנֶ֥גֶד (HC/R); זְקֵנָ֖יו (HAampc/Sp3ms); כָּבֽוֹד (HNcbsa)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.24.1",
+      "id": "study.ISA.24",
       "title": "Warstwa Głębia",
-      "text": "Łuk rozdziału: powszechny sąd, złamane przymierze wieczne, resztka śpiewająca i PAN królujący na Syjonie. Sedno: Sąd nie omija stanów ani narodów, lecz resztka podnosi pieśń o majestacie PANA. Wierność relacyjna: zachowano podmiot, adresata, negacje, pytania i powtórzenia oryginału; nie dopisano treści doktrynalnej spoza tekstu. חֶסֶד: brak wystąpienia w tym rozdziale według lematów OSHB (Strong 2617). Karty decyzji אֻרִים w wersecie piętnastym i רָזִי w wersecie szesnastym. A) brzmienie przyjęte w Przekładzie tego rozdziału (rekomenduję; czytelne i wierne obrazowi oryginału) czy B) brzmienie bardziej dosłowne, z objaśnieniem w Głębi (wierniejsze formie, mniej czytelne)? Status: YELLOW. מַשָּׂא tam, gdzie występuje w nagłówkach wyroków. A) „Wyrok” (rekomenduję w Księdze Izajasza) czy B) „Brzemię” (dosłowniej wobec obrazu ciężaru)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 23; wersety Przekładu: 23; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: PAN opróżniający ziemię i ogołacający ją, wykrzywiający jej oblicze i rozpraszający jej mieszkańców, lud jak kapłan, sługa jak jego pan, służebnica jak jej pani, kupujący jak sprzedający, dający pożyczkę jak biorący pożyczkę i wierzyciel jak ten, od którego się domaga, ziemia całkowicie opróżniona i całkowicie ograbiona według słowa wypowiedzianego przez PANA, ziemia płacząca i więdnąca, świat marniejący i więdnący oraz wyniośli ludu ziemi marniejący, ziemia skalana pod swoimi mieszkańcami za przekroczenie nauk, zmienienie ustawy i złamanie przymierza wiecznego, przekleństwo pożerające ziemię, mieszkańcy ponoszący winę i spaleni oraz niewielu ludzi pozostałych, młode wino płaczące, winorośl marniejąca i wszyscy radośni sercem wzdychający, ustała radość bębnów, ucichły hałas wesołych i ustała radość lutni, wino niepite z pieśnią i gorzki mocny napój dla pijących go, złamane miasto pustki i każdy dom zamknięty, aby nikt nie wszedł, krzyk o wino na ulicach, zmierzchła wszelka radość i radość ziemi odeszła na wygnanie, spustoszenie pozostałe w mieście i brama rozbita w gruzy, ziemia pośrodku ludów jak przy otrząsaniu oliwki i jak resztki po winobraniu, podnoszący głos i śpiewający radośnie nad majestatem PANA od morza, cześć dla PANA w światłach i na wyspach morza dla imienia PANA, Boga Izraela, śpiewy z krańca ziemi o chwale Sprawiedliwego, wyniszczenie i biada mówiącego oraz zdrajcy zdradzający zdradą, strach, dół i sidło nad mieszkańcem ziemi, uciekający przed głosem strachu wpadający w dół, wychodzący z dołu złapany w sidło, upusty otwarte z wysokości i fundamenty ziemi trzęsące się, ziemia pękająca, rozdzierająca się i chwiejąca się, ziemia zataczająca się jak pijany i kołysząca się jak budka pod ciężarem swojego przestępstwa, upadająca i już niewstająca, PAN w owym dniu nawiedzający zastęp wysokości na wysokości i królów ziemi na ziemi, zgromadzeni jak więźniowie w dole i zamknięci w lochu oraz po wielu dniach nawiedzeni, księżyc zawstydzony i słońce zmieszane, bo PAN Zastępów zakróluje na górze Syjon i w Jerozolimie, a wobec jego starszych będzie chwała.\n- הנה יהוה בוקק הארץ ובולקה ועוה פניה והפיץ ישביה ׃ (werset pierwszym) oddano „Oto PAN opróżnia ziemię i ogołaca ją, wykrzywia jej oblicze i rozprasza jej mieszkańców.” — karta decyzji.\n- והיה כעם ככהן כעבד כאדניו כשפחה כגברתה כקונה כמוכר כמלוה כלוה כנשה כאשר נשא בו ׃ (werset drugim) oddano „I stanie się: jak lud, tak kapłan; jak sługa, tak jego pan; jak służebnica, tak jej pani; jak kupujący, tak sprzedający; jak dający pożyczkę, tak biorący pożyczkę; jak wierzyciel, tak ten, od którego się domaga.” — karta decyzji.\n- הבוק ׀ תבוק הארץ והבוז ׀ תבוז כי יהוה דבר את־הדבר הזה ׃ (werset trzecim) oddano „Ziemia zostanie całkowicie opróżniona i całkowicie ograbiona, bo PAN wypowiedział to słowo.” — karta decyzji.\n- אבלה נבלה הארץ אמללה נבלה תבל אמללו מרום עם־הארץ ׃ (werset czwartym) oddano „Ziemia płacze i więdnie, świat marnieje i więdnie; marnieją wyniośli ludu ziemi.” — karta decyzji.\n- והארץ חנפה תחת ישביה כי־עברו תורת חלפו חק הפרו ברית עולם ׃ (werset piątym) oddano „A ziemia została skalana pod swoimi mieszkańcami, bo przekroczyli nauki, zmienili ustawę, złamali przymierze wieczne.” — karta decyzji.\n- על־כן אלה אכלה ארץ ויאשמו ישבי בה על־כן חרו ישבי ארץ ונשאר אנוש מזער ׃ (werset szóstym) oddano „Dlatego przekleństwo pożera ziemię, a jej mieszkańcy ponoszą winę; dlatego mieszkańcy ziemi zostali spaleni i niewielu ludzi pozostało.” — karta decyzji.\n- אבל תירוש אמללה־גפן נאנחו כל־שמחי־לב ׃ (werset siódmym) oddano „Młode wino płacze, winorośl marnieje, wzdychają wszyscy radośni sercem.” — karta decyzji.\n- שבת משוש תפים חדל שאון עליזים שבת משוש כנור ׃ (werset ósmym) oddano „Ustała radość bębnów, ucichł hałas wesołych, ustała radość lutni.” — karta decyzji.\n- בשיר לא ישתו־יין ימר שכר לשתיו ׃ (werset dziewiątym) oddano „Nie piją wina z pieśnią, gorzki jest mocny napój dla pijących go.” — karta decyzji.\n- נשברה קרית־תהו סגר כל־בית מבוא ׃ (werset dziesiątym) oddano „Złamane jest miasto pustki; każdy dom zamknięty, aby nikt nie wszedł.” — karta decyzji.\n- צוחה על־היין בחוצות ערבה כל־שמחה גלה משוש הארץ ׃ (werset jedenastym) oddano „Krzyk o wino na ulicach; zmierzchła wszelka radość, radość ziemi odeszła na wygnanie.” — karta decyzji.\n- נשאר בעיר שמה ושאיה יכת־שער ׃ (werset dwunastym) oddano „W mieście pozostało spustoszenie, a brama rozbita w gruzy.” — karta decyzji.\n- כי כה יהיה בקרב הארץ בתוך העמים כנקף זית כעוללת אם־כלה בציר ׃ (werset trzynastym) oddano „Bo tak będzie pośrodku ziemi, wśród ludów, jak przy otrząsaniu oliwki, jak resztki po winobraniu, gdy się ono skończyło.” — karta decyzji.\n- המה ישאו קולם ירנו בגאון יהוה צהלו מים ׃ (werset czternastym) oddano „Oni podnoszą głos, śpiewają radośnie; nad majestatem PANA wołają radośnie od morza.” — karta decyzji.\n- על־כן בארים כבדו יהוה באיי הים שם יהוה אלהי ישראל ׃ ס (werset piętnastym) oddano „Dlatego w światłach czcijcie PANA, na wyspach morza imię PANA, Boga Izraela.” — karta decyzji.\n- מכנף הארץ זמרת שמענו צבי לצדיק ואמר רזי־לי רזי־לי אוי לי בגדים בגדו ובגד בוגדים בגדו ׃ (werset szesnastym) oddano „Z krańca ziemi słyszeliśmy śpiewy: Chwała Sprawiedliwemu! A ja rzekłem: Wyniszczenie moje, wyniszczenie moje, biada mi! Zdrajcy zdradzają, zdradą zdrajcy zdradzają.” — karta decyzji.\n- פחד ופחת ופח עליך יושב הארץ ׃ (werset siedemnastym) oddano „Strach, dół i sidło nad tobą, mieszkańcu ziemi!” — karta decyzji.\n- והיה הנס מקול הפחד יפל אל־הפחת והעולה מתוך הפחת ילכד בפח כי־ארבות ממרום נפתחו וירעשו מוסדי ארץ ׃ (werset osiemnastym) oddano „I stanie się: kto ucieka przed głosem strachu, wpadnie w dół; a kto wychodzi z dołu, zostanie złapany w sidło; bo otworzyły się upusty z wysokości, a fundamenty ziemi się trzęsą.” — karta decyzji.\n- רעה התרעעה הארץ פור התפוררה ארץ מוט התמוטטה ארץ ׃ (werset dziewiętnastym) oddano „Ziemia pęka, pęka; ziemia rozdziera się, rozdziera się; ziemia chwieje się, chwieje się.” — karta decyzji.\n- נוע תנוע ארץ כשכור והתנודדה כמלונה וכבד עליה פשעה ונפלה ולא־תסיף קום ׃ ס (werset dwudziestym) oddano „Ziemia zatacza się jak pijany i kołysze się jak budka; ciąży na niej jej przestępstwo, upadnie i już nie wstanie.” — karta decyzji.\n- והיה ביום ההוא יפקד יהוה על־צבא המרום במרום ועל־מלכי האדמה על־האדמה ׃ (werset dwudziestym pierwszym) oddano „I stanie się w owym dniu: PAN nawiedzi zastęp wysokości na wysokości i królów ziemi na ziemi.” — karta decyzji.\n- ואספו אספה אסיר על־בור וסגרו על־מסגר ומרב ימים יפקדו ׃ (werset dwudziestym drugim) oddano „I zostaną zgromadzeni jak więźniowie w dole i zamknięci w lochu; a po wielu dniach zostaną nawiedzeni.” — karta decyzji.\n- וחפרה הלבנה ובושה החמה כי־מלך יהוה צבאות בהר ציון ובירושלם ונגד זקניו כבוד ׃ פ (werset dwudziestym trzecim) oddano „I księżyc się zawstydzi, a słońce się zmiesza, bo PAN Zastępów zakróluje na górze Syjon i w Jerozolimie, a wobec jego starszych będzie chwała.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Syjon, Jerozolima i Izrael; ziemi i świata nie nazywano nazwami własnymi, bo oryginał ich tu nie nazywa — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje siedem razy: w wersetach pierwszym, trzecim, czternastym, dwudziestym pierwszym i dwudziestym trzecim po jednym razie, a w wersecie piętnastym dwa razy — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów. אֲדֹנָי (lemat Strong 136) nie występuje; כַּאדֹנָיו w wersecie drugim to forma lematu Strong 113 z zaimkiem i oddano ją „tak jego pan”. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere brak.\n- Powtórzenia oryginału zachowano: pary w wersecie drugim, „całkowicie” dwukrotnie w wersecie trzecim, „wyniszczenie moje” dwukrotnie w wersecie szesnastym, strach–dół–sidło w wersetach siedemnastym i osiemnastym oraz trzy podwojone czasowniki w wersecie dziewiętnastym. Znaki setuma po wersetach piętnastym i dwudziestym oraz znak petycha po wersecie dwudziestym trzecim odnotowano w warstwie Oryginału.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Oto PAN opróżnia ziemię i ogołac… (werset pierwszym)\nPropozycja: „Oto PAN opróżnia ziemię i ogołaca ją, wykrzywia jej oblicze i rozprasza jej mieszkańców.” (rekomenduję). Alternatywa: „Oto PAN spustoszy ziemię i wyniszczy ją, przewróci jej powierzchnię i rozproszy mieszkających na niej.” Uzasadnienie: הנה יהוה בוקק הארץ ובולקה ועוה פניה והפיץ ישביה ׃. Status: YELLOW.\n\n### YELLOW 2 — I stanie się: jak lud, tak kapła… (werset drugim)\nPropozycja: „I stanie się: jak lud, tak kapłan; jak sługa, tak jego pan; jak służebnica, tak jej pani; jak kupujący, tak sprzedający; jak dający pożyczkę, tak biorący pożyczkę; jak wierzyciel, tak ten, od którego się domaga.” (rekomenduję). Alternatywa: „I będzie jak z ludem, tak z kapłanem; jak ze sługą, tak z jego panem; jak ze służebnicą, tak z jej panią; jak z nabywcą, tak ze sprzedawcą; jak z pożyczającym, tak z dłużnikiem.” Uzasadnienie: והיה כעם ככהן כעבד כאדניו כשפחה כגברתה כקונה כמוכר כמלוה כלוה כנשה כאשר נשא בו ׃. Status: YELLOW.\n\n### YELLOW 3 — Ziemia zostanie całkowicie opróż… (werset trzecim)\nPropozycja: „Ziemia zostanie całkowicie opróżniona i całkowicie ograbiona, bo PAN wypowiedział to słowo.” (rekomenduję). Alternatywa: „Ziemia do szczętu spustoszeje i do szczętu zostanie złupiona, gdyż PAN to powiedział.” Uzasadnienie: הבוק ׀ תבוק הארץ והבוז ׀ תבוז כי יהוה דבר את־הדבר הזה ׃. Status: YELLOW.\n\n### YELLOW 4 — Ziemia płacze i więdnie, świat m… (werset czwartym)\nPropozycja: „Ziemia płacze i więdnie, świat marnieje i więdnie; marnieją wyniośli ludu ziemi.” (rekomenduję). Alternatywa: „Żałobą okryła się ziemia i uschła, omdlał świat i uschł, omdleli wyniośli spośród ludu ziemi.” Uzasadnienie: אבלה נבלה הארץ אמללה נבלה תבל אמללו מרום עם־הארץ ׃. Status: YELLOW.\n\n### YELLOW 5 — A ziemia została skalana pod swo… (werset piątym)\nPropozycja: „A ziemia została skalana pod swoimi mieszkańcami, bo przekroczyli nauki, zmienili ustawę, złamali przymierze wieczne.” (rekomenduję). Alternatywa: „I ziemia stała się bezbożna pod mieszkańcami swymi, bo przestąpili prawa, odmienili przepis, zerwali przymierze wieczne.” Uzasadnienie: והארץ חנפה תחת ישביה כי־עברו תורת חלפו חק הפרו ברית עולם ׃. Status: YELLOW.\n\n### YELLOW 6 — Dlatego przekleństwo pożera ziem… (werset szóstym)\nPropozycja: „Dlatego przekleństwo pożera ziemię, a jej mieszkańcy ponoszą winę; dlatego mieszkańcy ziemi zostali spaleni i niewielu ludzi pozostało.” (rekomenduję). Alternatywa: „Dlatego klątwa trawi ziemię, a mieszkający na niej są winni; dlatego spaleni są mieszkańcy ziemi, a ludzi zostało mało.” Uzasadnienie: על־כן אלה אכלה ארץ ויאשמו ישבי בה על־כן חרו ישבי ארץ ונשאר אנוש מזער ׃. Status: YELLOW.\n\n### YELLOW 7 — Młode wino płacze, winorośl marn… (werset siódmym)\nPropozycja: „Młode wino płacze, winorośl marnieje, wzdychają wszyscy radośni sercem.” (rekomenduję). Alternatywa: „Smutnieje moszcz, marnieje winorośl, wzdychają wszyscy weseli sercem.” Uzasadnienie: אבל תירוש אמללה־גפן נאנחו כל־שמחי־לב ׃. Status: YELLOW.\n\n### YELLOW 8 — Ustała radość bębnów, ucichł hał… (werset ósmym)\nPropozycja: „Ustała radość bębnów, ucichł hałas wesołych, ustała radość lutni.” (rekomenduję). Alternatywa: „Przestała wesołość bębnów, ucichł gwar rozbawionych, przestała wesołość cytry.” Uzasadnienie: שבת משוש תפים חדל שאון עליזים שבת משוש כנור ׃. Status: YELLOW.\n\n### YELLOW 9 — Nie piją wina z pieśnią, gorzki… (werset dziewiątym)\nPropozycja: „Nie piją wina z pieśnią, gorzki jest mocny napój dla pijących go.” (rekomenduję). Alternatywa: „Przy pieśni nie piją wina, gorzkim stał się trunek dla pijących go.” Uzasadnienie: בשיר לא ישתו־יין ימר שכר לשתיו ׃. Status: YELLOW.\n\n### YELLOW 10 — Złamane jest miasto pustki; każd… (werset dziesiątym)\nPropozycja: „Złamane jest miasto pustki; każdy dom zamknięty, aby nikt nie wszedł.” (rekomenduję). Alternatywa: „Rozbite jest miasto chaosu, każdy dom zamknięty przed wejściem.” Uzasadnienie: נשברה קרית־תהו סגר כל־בית מבוא ׃. Status: YELLOW.\n\n### YELLOW 11 — Krzyk o wino na ulicach; zmierzc… (werset jedenastym)\nPropozycja: „Krzyk o wino na ulicach; zmierzchła wszelka radość, radość ziemi odeszła na wygnanie.” (rekomenduję). Alternatywa: „Na ulicach wołanie o wino; pociemniała wszelka wesołość, wygnana została radość ziemi.” Uzasadnienie: צוחה על־היין בחוצות ערבה כל־שמחה גלה משוש הארץ ׃. Status: YELLOW.\n\n### YELLOW 12 — W mieście pozostało spustoszenie… (werset dwunastym)\nPropozycja: „W mieście pozostało spustoszenie, a brama rozbita w gruzy.” (rekomenduję). Alternatywa: „W mieście pozostała ruina, a brama strzaskana.” Uzasadnienie: נשאר בעיר שמה ושאיה יכת־שער ׃. Status: YELLOW.\n\n### YELLOW 13 — Bo tak będzie pośrodku ziemi, wś… (werset trzynastym)\nPropozycja: „Bo tak będzie pośrodku ziemi, wśród ludów, jak przy otrząsaniu oliwki, jak resztki po winobraniu, gdy się ono skończyło.” (rekomenduję). Alternatywa: „Gdyż tak będzie na ziemi pośród narodów, jak otrząśnięta oliwka, jak pokłosie, gdy skończy się winobranie.” Uzasadnienie: כי כה יהיה בקרב הארץ בתוך העמים כנקף זית כעוללת אם־כלה בציר ׃. Status: YELLOW.\n\n### YELLOW 14 — Oni podnoszą głos, śpiewają rado… (werset czternastym)\nPropozycja: „Oni podnoszą głos, śpiewają radośnie; nad majestatem PANA wołają radośnie od morza.” (rekomenduję). Alternatywa: „Ci podniosą głos swój i zaśpiewają; dla majestatu PANA głośno wołać będą od morza.” Uzasadnienie: המה ישאו קולם ירנו בגאון יהוה צהלו מים ׃. Status: YELLOW.\n\n### YELLOW 15 — Dlatego w światłach czcijcie PAN… (werset piętnastym)\nPropozycja: „Dlatego w światłach czcijcie PANA, na wyspach morza imię PANA, Boga Izraela.” (rekomenduję). Alternatywa: „Dlatego na wschodzie uwielbiajcie PANA, na wyspach morskich imię PANA, Boga Izraela.” Uzasadnienie: על־כן בארים כבדו יהוה באיי הים שם יהוה אלהי ישראל ׃ ס. Status: YELLOW.\n\n### YELLOW 16 — Z krańca ziemi słyszeliśmy śpiew… (werset szesnastym)\nPropozycja: „Z krańca ziemi słyszeliśmy śpiewy: Chwała Sprawiedliwemu! A ja rzekłem: Wyniszczenie moje, wyniszczenie moje, biada mi! Zdrajcy zdradzają, zdradą zdrajcy zdradzają.” (rekomenduję). Alternatywa: „Od krańców ziemi słyszeliśmy pieśni: Ozdoba Sprawiedliwego! Lecz ja mówię: Zniszczenie moje, zniszczenie moje, biada mi; przewrotni postępują przewrotnie, przewrotnością przewrotnych.” Uzasadnienie: מכנף הארץ זמרת שמענו צבי לצדיק ואמר רזי־לי רזי־לי אוי לי בגדים בגדו ובגד בוגדים בגדו ׃. Status: YELLOW.\n\n### YELLOW 17 — Strach, dół i sidło nad tobą, mi… (werset siedemnastym)\nPropozycja: „Strach, dół i sidło nad tobą, mieszkańcu ziemi!” (rekomenduję). Alternatywa: „Przerażenie i dół, i sidło na ciebie, mieszkańcu ziemi!” Uzasadnienie: פחד ופחת ופח עליך יושב הארץ ׃. Status: YELLOW.\n\n### YELLOW 18 — I stanie się: kto ucieka przed g… (werset osiemnastym)\nPropozycja: „I stanie się: kto ucieka przed głosem strachu, wpadnie w dół; a kto wychodzi z dołu, zostanie złapany w sidło; bo otworzyły się upusty z wysokości, a fundamenty ziemi się trzęsą.” (rekomenduję). Alternatywa: „I kto ucieknie przed głosem przerażenia, wpadnie do dołu, a kto wyjdzie z dołu, wpadnie w sidło; bo okna na wysokości się otworzyły i zatrzęsły się posady ziemi.” Uzasadnienie: והיה הנס מקול הפחד יפל אל־הפחת והעולה מתוך הפחת ילכד בפח כי־ארבות ממרום נפתחו וירעשו מוסדי ארץ ׃. Status: YELLOW.\n\n### YELLOW 19 — Ziemia pęka, pęka; ziemia rozdzi… (werset dziewiętnastym)\nPropozycja: „Ziemia pęka, pęka; ziemia rozdziera się, rozdziera się; ziemia chwieje się, chwieje się.” (rekomenduję). Alternatywa: „Ziemia kruszy się, kruszy się; ziemia rozłamuje się, rozłamuje się; ziemia trzęsie się, trzęsie się.” Uzasadnienie: רעה התרעעה הארץ פור התפוררה ארץ מוט התמוטטה ארץ ׃. Status: YELLOW.\n\n### YELLOW 20 — Ziemia zatacza się jak pijany i… (werset dwudziestym)\nPropozycja: „Ziemia zatacza się jak pijany i kołysze się jak budka; ciąży na niej jej przestępstwo, upadnie i już nie wstanie.” (rekomenduję). Alternatywa: „Ziemia chwieje się jak pijany i kołysze jak szałas; przygniata ją jej występek, upadnie i nie powstanie więcej.” Uzasadnienie: נוע תנוע ארץ כשכור והתנודדה כמלונה וכבד עליה פשעה ונפלה ולא־תסיף קום ׃ ס. Status: YELLOW.\n\n### YELLOW 21 — I stanie się w owym dniu: PAN na… (werset dwudziestym pierwszym)\nPropozycja: „I stanie się w owym dniu: PAN nawiedzi zastęp wysokości na wysokości i królów ziemi na ziemi.” (rekomenduję). Alternatywa: „I w owym dniu PAN ukarze wojsko niebieskie na wysokości i królów ziemskich na ziemi.” Uzasadnienie: והיה ביום ההוא יפקד יהוה על־צבא המרום במרום ועל־מלכי האדמה על־האדמה ׃. Status: YELLOW.\n\n### YELLOW 22 — I zostaną zgromadzeni jak więźni… (werset dwudziestym drugim)\nPropozycja: „I zostaną zgromadzeni jak więźniowie w dole i zamknięci w lochu; a po wielu dniach zostaną nawiedzeni.” (rekomenduję). Alternatywa: „I będą zebrani jak więźniowie do więzienia i zamknięci w ciemnicy, a po wielu dniach będą ukarani.” Uzasadnienie: ואספו אספה אסיר על־בור וסגרו על־מסגר ומרב ימים יפקדו ׃. Status: YELLOW.\n\n### YELLOW 23 — I księżyc się zawstydzi, a słońc… (werset dwudziestym trzecim)\nPropozycja: „I księżyc się zawstydzi, a słońce się zmiesza, bo PAN Zastępów zakróluje na górze Syjon i w Jerozolimie, a wobec jego starszych będzie chwała.” (rekomenduję). Alternatywa: „I zarumieni się księżyc, a wstydem okryje się słońce, gdy PAN Zastępów królować będzie na górze Syjon i w Jerozolimie, a przed starszymi jego będzie chwała.” Uzasadnienie: וחפרה הלבנה ובושה החמה כי־מלך יהוה צבאות בהר ציון ובירושלם ונגד זקניו כבוד ׃ פ. Status: YELLOW.\n\n### YELLOW 24 — בּוֹקֵק הָאָרֶץ וּבוֹלְקָהּ oraz עִוָּה פָנֶיהָ (werset pierwszy)\nPropozycja: „Oto PAN opróżnia ziemię i ogołaca ją, wykrzywia jej oblicze” (rekomenduję). Alternatywa: „Oto PAN spustoszy ziemię i wyniszczy ją, przewróci jej powierzchnię”. Uzasadnienie: בּוֹקֵק (lemat Strong 1238 b) to „opróżniający”, וּבוֹלְקָהּ (lemat Strong 1110) „i ogołaca ją”; וְעִוָּה פָנֶיהָ (lematy Strong 5753 a i 6440) dosłownie „wykrzywia jej oblicze”. Propozycja trzyma obraz opróżnienia i oblicza bez dopisywania, kogo ziemia oznacza. Status: YELLOW.\n\n### YELLOW 25 — כָּעָם כַּכֹּהֵן oraz כַּנֹּשֶׁה כַּאֲשֶׁר נֹשֶׁא בוֹ (werset drugi)\nPropozycja: „jak lud, tak kapłan… jak wierzyciel, tak ten, od którego się domaga” (rekomenduję). Alternatywa: „jak z ludem, tak z kapłanem… jak z wierzycielem, tak z dłużnikiem”. Uzasadnienie: Szereg par z przyimkiem כְּ (lemat Strong 5971 a, 3548, 5650, 113, 8198, 1404, 7069, 4376, 3867 b i 5383) zachowano w tej samej kolejności. כַּאדֹנָיו oddano „tak jego pan” — אֲדֹנָיו to forma lematu Strong 113 z zaimkiem, nie אֲדֹנָי (lemat Strong 136). Ostatnia para נֹשֶׁה i נֹשֶׁא בוֹ oddana opisowo, bez wstawiania słowa „dłużnik”, którego w oryginale nie ma. Status: YELLOW.\n\n### YELLOW 26 — הִבּוֹק תִּבּוֹק הָאָרֶץ וְהִבּוֹז תִּבּוֹז (werset trzeci)\nPropozycja: „Ziemia zostanie całkowicie opróżniona i całkowicie ograbiona” (rekomenduję). Alternatywa: „Ziemia do szczętu spustoszeje i do szczętu zostanie złupiona”. Uzasadnienie: Bezokoliczniki הִבּוֹק (lemat Strong 1238 b) i הִבּוֹז (lemat Strong 962) przed formami osobowymi wzmacniają czynność; oddano to słowem „całkowicie” dwukrotnie. Znaki paseq w wersecie zachowano w warstwie Oryginału. Status: YELLOW.\n\n### YELLOW 27 — אָבְלָה נָבְלָה הָאָרֶץ oraz מְרוֹם עַם־הָאָרֶץ (werset czwarty)\nPropozycja: „Ziemia płacze i więdnie… marnieją wyniośli ludu ziemi” (rekomenduję). Alternatywa: „Żałobą okryła się ziemia i uschła… omdleli wyniośli spośród ludu ziemi”. Uzasadnienie: אָבְלָה (lemat Strong 56) to „płacze, jest w żałobie”, נָבְלָה (lemat Strong 5034 b) „więdnie”, אֻמְלְלָה (lemat Strong 535) „marnieje”. מְרוֹם עַם־הָאָרֶץ (lematy Strong 4791 i 5971 a) dosłownie „wysokość ludu ziemi”; propozycja oddaje sens „wyniośli ludu ziemi”. Status: YELLOW.\n\n### YELLOW 28 — חָנְפָה oraz תוֹרֹת, חֹק i בְּרִית עוֹלָם (werset piąty)\nPropozycja: „ziemia została skalana pod swoimi mieszkańcami, bo przekroczyli nauki, zmienili ustawę, złamali przymierze wieczne” (rekomenduję). Alternatywa: „ziemia stała się bezbożna pod mieszkańcami swymi, bo przestąpili prawa, odmienili przepis, zerwali przymierze wieczne”. Uzasadnienie: חָנְפָה (lemat Strong 2610) znaczy „została skalana, stała się bezbożna”; תוֹרֹת (lemat Strong 8451) stoi w liczbie mnogiej, stąd „nauki”, nie pojedyncza „nauka”. חֹק (lemat Strong 2706) oddano „ustawa”, a בְּרִית עוֹלָם (lematy Strong 1285 i 5769) „przymierze wieczne”, bez dopisywania doktryny o tym przymierzu. Status: YELLOW.\n\n### YELLOW 29 — אָלָה אָכְלָה אֶרֶץ oraz חָרוּ יֹשְׁבֵי אֶרֶץ (werset szósty)\nPropozycja: „przekleństwo pożera ziemię, a jej mieszkańcy ponoszą winę; dlatego mieszkańcy ziemi zostali spaleni” (rekomenduję). Alternatywa: „klątwa trawi ziemię, a mieszkający na niej są winni; dlatego spaleni są mieszkańcy ziemi”. Uzasadnienie: אָלָה (lemat Strong 423) to „przekleństwo, klątwa”; וַיֶּאְשְׁמוּ (lemat Strong 816) „ponoszą winę, zostali uznani winnymi”. חָרוּ (lemat Strong 2787) to „spłonęli, zostali spaleni”; propozycja trzyma obraz ognia, nie zamienia go na samo „zmniejszenie się”. אֱנוֹשׁ מִזְעָר oddano „niewielu ludzi”. Status: YELLOW.\n\n### YELLOW 30 — קִרְיַת־תֹּהוּ oraz סֻגַּר כָּל־בַּיִת מִבּוֹא (werset dziesiąty)\nPropozycja: „Złamane jest miasto pustki; każdy dom zamknięty, aby nikt nie wszedł” (rekomenduję). Alternatywa: „Rozbite jest miasto chaosu, każdy dom zamknięty przed wejściem”. Uzasadnienie: תֹּהוּ (lemat Strong 8414) znaczy „pustka, bezład, chaos”; propozycja wybiera „pustki”, alternatywa „chaosu”. סֻגַּר (lemat Strong 5462) z מִבּוֹא (lemat Strong 935) dosłownie „zamknięty przed wejściem”; propozycja dopowiada tylko podmiot „nikt” dla polskiej składni. Status: YELLOW.\n\n### YELLOW 31 — עָרְבָה כָּל־שִׂמְחָה oraz גָּלָה מְשׂוֹשׂ הָאָרֶץ (werset jedenasty)\nPropozycja: „zmierzchła wszelka radość, radość ziemi odeszła na wygnanie” (rekomenduję). Alternatywa: „pociemniała wszelka wesołość, wygnana została radość ziemi”. Uzasadnienie: עָרְבָה (lemat Strong 6150) wiąże się z wieczorem i ciemnieniem; propozycja oddaje obraz zmierzchu radości. גָּלָה (lemat Strong 1540) to „odeszła na wygnanie”; obrazu nie wygładzano. Status: YELLOW.\n\n### YELLOW 32 — כְּנֹקֶף זַיִת oraz כְּעוֹלֵלֹת אִם־כָּלָה בָצִיר (werset trzynasty)\nPropozycja: „jak przy otrząsaniu oliwki, jak resztki po winobraniu, gdy się ono skończyło” (rekomenduję). Alternatywa: „jak otrząśnięta oliwka, jak pokłosie, gdy skończy się winobranie”. Uzasadnienie: נֹקֶף (lemat Strong 5363) to otrząsanie oliwki, עוֹלֵלֹת (lemat Strong 5955) resztki gron po winobraniu. Propozycja zachowuje oba obrazy rolnicze bez dopisywania, kim jest resztka. Status: YELLOW.\n\n### YELLOW 33 — בָּאֻרִים כַּבְּדוּ יְהוָה (werset piętnasty)\nPropozycja: „w światłach czcijcie PANA” (rekomenduję). Alternatywa: „na wschodzie uwielbiajcie PANA”. Uzasadnienie: אֻרִים (lemat Strong 217 b) znaczy „światła” i bywa rozumiane jako strony wschodnie, krainy światła. Propozycja trzyma dosłowne „w światłach”, alternatywa sens geograficzny „na wschodzie”; rozstrzygnięcie zostaje Prezesowi. אִיֵּי הַיָּם oddano „wyspach morza”. Status: YELLOW.\n\n### YELLOW 34 — צְבִי לַצַּדִּיק oraz רָזִי־לִי רָזִי־לִי אוֹי לִי (werset szesnasty)\nPropozycja: „Chwała Sprawiedliwemu! A ja rzekłem: Wyniszczenie moje, wyniszczenie moje, biada mi!” (rekomenduję). Alternatywa: „Ozdoba Sprawiedliwego! Lecz ja mówię: Zniszczenie moje, zniszczenie moje, biada mi”. Uzasadnienie: צְבִי (lemat Strong 6643 a) to „chwała, ozdoba”, לַצַּדִּיק (lemat Strong 6662) „Sprawiedliwemu”. רָזִי (lemat Strong 7334) znaczy „wyniszczenie, wychudzenie”, bywa też łączone z tajemnicą; propozycja trzyma „wyniszczenie moje” powtórzone dwukrotnie, jak w oryginale. Po wersecie piętnastym stoi znak setuma, odnotowany w Oryginale. Status: YELLOW.\n\n### YELLOW 35 — פַּחַד וָפַחַת וָפָח (werset siedemnasty i osiemnasty)\nPropozycja: „Strach, dół i sidło” (rekomenduję). Alternatywa: „Przerażenie i dół, i sidło”. Uzasadnienie: Trzy podobne brzmieniowo słowa פַּחַד (lemat Strong 6343), פַּחַת (lemat Strong 6354) i פָּח (lemat Strong 6341 a) tworzą grę dźwięków, której polski przekład nie odtwarza; propozycja trzyma sens każdego z nich i tę samą kolejność w obu wersetach. אֲרֻבּוֹת מִמָּרוֹם oddano „upusty z wysokości”. Status: YELLOW.\n\n### YELLOW 36 — רֹעָה הִתְרֹעֲעָה oraz פּוֹר הִתְפּוֹרְרָה i מוֹט הִתְמוֹטְטָה (werset dziewiętnasty)\nPropozycja: „Ziemia pęka, pęka; ziemia rozdziera się, rozdziera się; ziemia chwieje się, chwieje się” (rekomenduję). Alternatywa: „Ziemia kruszy się, kruszy się; ziemia rozłamuje się, rozłamuje się; ziemia trzęsie się, trzęsie się”. Uzasadnienie: Trzy pary bezokolicznika i formy osobowej (lematy Strong 7489 b, 6565 b i 4131) oddano powtórzeniem czasownika, jak w oryginale, bez zamiany na jedno wzmocnienie. הָאָרֶץ i אֶרֶץ oddano jednakowo „ziemia”. Status: YELLOW.\n\n### YELLOW 37 — נוֹעַ תָּנוּעַ אֶרֶץ כַּשִּׁכּוֹר oraz כַּמְּלוּנָה (werset dwudziesty)\nPropozycja: „Ziemia zatacza się jak pijany i kołysze się jak budka” (rekomenduję). Alternatywa: „Ziemia chwieje się jak pijany i kołysze jak szałas”. Uzasadnienie: נוֹעַ תָּנוּעַ (lemat Strong 5128) to zataczanie się; כַּשִּׁכּוֹר (lemat Strong 7910) „jak pijany”, כַּמְּלוּנָה (lemat Strong 4412) „jak budka, szałas nocny”. וְכָבַד עָלֶיהָ פִּשְׁעָהּ oddano „ciąży na niej jej przestępstwo”. Po wersecie znak setuma. Status: YELLOW.\n\n### YELLOW 38 — יִפְקֹד יְהוָה עַל־צְבָא הַמָּרוֹם (werset dwudziesty pierwszy)\nPropozycja: „PAN nawiedzi zastęp wysokości na wysokości i królów ziemi na ziemi” (rekomenduję). Alternatywa: „PAN ukarze wojsko niebieskie na wysokości i królów ziemskich na ziemi”. Uzasadnienie: פָּקַד עַל (lemat Strong 6485 a) znaczy „nawiedzić, pociągnąć do odpowiedzialności, ukarać”; propozycja wybiera szersze „nawiedzi”, alternatywa węższe „ukarze”. צְבָא הַמָּרוֹם (lematy Strong 6635 a i 4791) dosłownie „zastęp wysokości”, bez dopisywania „niebieski” ani „anielski”. Status: YELLOW.\n\n### YELLOW 39 — אֲסֵפָה אַסִּיר עַל־בּוֹר oraz וּמֵרֹב יָמִים יִפָּקֵדוּ (werset dwudziesty drugi)\nPropozycja: „zostaną zgromadzeni jak więźniowie w dole i zamknięci w lochu; a po wielu dniach zostaną nawiedzeni” (rekomenduję). Alternatywa: „będą zebrani jak więźniowie do więzienia i zamknięci w ciemnicy, a po wielu dniach będą ukarani”. Uzasadnienie: אֲסֵפָה (lemat Strong 626) i אַסִּיר (lemat Strong 616) tworzą grę słów „zgromadzenie więźniów”; בּוֹר (lemat Strong 953 a) to „dół, cysterna, więzienie”, מַסְגֵּר (lemat Strong 4525) „lochu, zamknięcie”. יִפָּקֵדוּ (lemat Strong 6485 a) oddano tym samym „zostaną nawiedzeni” co w wersecie poprzednim, bez rozstrzygania, czy chodzi o karę, czy o uwolnienie. Status: YELLOW.\n\n### YELLOW 40 — וְחָפְרָה הַלְּבָנָה וּבוֹשָׁה הַחַמָּה oraz וְנֶגֶד זְקֵנָיו כָּבוֹד (werset dwudziesty trzeci)\nPropozycja: „księżyc się zawstydzi, a słońce się zmiesza… a wobec jego starszych będzie chwała” (rekomenduję). Alternatywa: „zarumieni się księżyc, a wstydem okryje się słońce… a przed starszymi jego będzie chwała”. Uzasadnienie: לְבָנָה (lemat Strong 3842) to „księżyc” (dosłownie „biała”), חַמָּה (lemat Strong 2535) „słońce” (dosłownie „gorąca”); propozycja nazywa je wprost. מָלַךְ יְהוָה צְבָאוֹת oddano „PAN Zastępów zakróluje”. וְנֶגֶד זְקֵנָיו כָּבוֹד (lematy Strong 5048, 2205 i 3519) jest zdaniem bez orzeczenia; „będzie” dopowiedziano dla polskiej składni. Po wersecie znak petycha. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere w tym rozdziale brak."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.24.1",
+      "id": "refl.ISA.24",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Sąd nie omija stanów ani narodów, lecz resztka podnosi pieśń o majestacie PANA. Pytania: Co w tym rozdziale Bóg mówi do mojego serca? Gdzie szukam schronienia zamiast ufać PANU? Jaki jeden krok posłuszeństwa mogę uczynić dziś? Gest na dziś: zatrzymaj się w ciszy, przeczytaj rozdział jeszcze raz i powierz PANU jedną sprawę, którą próbowałeś rozwiązać własną siłą. Modlitwa: PANIE, naucz mnie ufać Tobie i słuchać Twojego słowa. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od ziemi opróżnianej przez PANA: lud i kapłan, sługa i pan stają na równi, przekleństwo pożera ziemię za złamane przymierze wieczne, radość bębnów i lutni ustaje, a miasto pustki stoi zamknięte. Pośród tego słychać śpiew z krańca ziemi: Chwała Sprawiedliwemu, a zaraz potem strach, dół i sidło oraz ziemię pękającą i zataczającą się jak pijany. Koniec nie wygładza sądu: PAN nawiedza zastęp wysokości i królów ziemi, a księżyc i słońce wstydzą się, bo PAN Zastępów króluje na górze Syjon i w Jerozolimie.\n\nPytania: Czy łamię przymierze i nauki, a potem dziwię się pustce? Czy słyszę śpiew o chwale Sprawiedliwego pośród ziemi, która pęka? Czy uciekam przed strachem wprost w dół i sidło?\n\nGest na dziś: Nazwij dziś jedno złamane zobowiązanie i zrób pierwszy krok, aby je naprawić, zamiast uciekać dalej.\n\nModlitwa: PANIE Zastępów, który królujesz na górze Syjon, naucz mnie trzymać się Twojego przymierza i Twoich nauk. Gdy ziemia się chwieje, daj mi słyszeć chwałę Sprawiedliwego. Amen.\n\n---"
     }
   ],
   "variants": [],

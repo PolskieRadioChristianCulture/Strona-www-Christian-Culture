@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 20",
   "expectedVerseCount": 6,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.54.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA20-ISA29"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/20/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/20/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Znak nagiego proroka",
+      "title": "Tartan zdobywa Aszdod",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Izajasz chodzi nago i boso",
+      "startVerse": 2,
+      "endVerse": 2
+    },
+    {
+      "title": "Znak przeciw Egiptowi i Kusz",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Nadzieja zawiedziona",
+      "startVerse": 5,
       "endVerse": 6
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.20.1",
       "number": 1,
-      "text": "W roku, gdy Tartan przyszedł do Aszdodu, gdy Sargon, król Asyrii, posłał go, walczył przeciw Aszdodowi i zdobył go,",
+      "text": "W roku, w którym Tartan przybył do Aszdodu, gdy Sargon, król Asyrii, posłał go, i walczył przeciw Aszdodowi, i zdobył go —",
       "sourceRefs": [
         "orig.ISA.20.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.20.2",
       "number": 2,
-      "text": "w tym czasie PAN przemówił przez Izajasza, syna Amosa: Idź, rozwiąż wór z bioder i zdejmij sandał z nóg. I uczynił tak, chodząc nago i boso.",
+      "text": "w owym czasie PAN przemówił przez Izajasza, syna Amosa, mówiąc: Idź, rozwiąż wór z twoich bioder i zdejmij sandał z twoich nóg. I uczynił tak, chodząc nago i boso.",
       "sourceRefs": [
         "orig.ISA.20.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.20.3",
       "number": 3,
-      "text": "PAN powiedział: Jak mój sługa Izajasz chodził nago i boso przez trzy lata jako znak i zapowiedź przeciw Egiptowi i Kusz,",
+      "text": "I PAN powiedział: Jak mój sługa Izajasz chodził nago i boso trzy lata, jako znak i zapowiedź przeciw Egiptowi i przeciw Kusz,",
       "sourceRefs": [
         "orig.ISA.20.3"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.20.5",
       "number": 5,
-      "text": "Przestraszą się i zawstydzą z powodu Kusz, ich nadziei, i Egiptu, ich chwały.",
+      "text": "I przerażą się i zawstydzą z powodu Kusz, swojej nadziei, i z powodu Egiptu, swojej chwały.",
       "sourceRefs": [
         "orig.ISA.20.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.20.6",
       "number": 6,
-      "text": "Mieszkaniec tego wybrzeża powie w owym dniu: Oto tak jest z naszą nadzieją, do której uciekaliśmy po pomoc, aby ocalić się przed królem Asyrii; jakże my się uratujemy?",
+      "text": "I mieszkaniec tego wybrzeża powie w owym dniu: Oto tak się stało z naszą nadzieją, do której uciekliśmy po pomoc, aby ocalić się przed królem Asyrii; jak więc my ujdziemy?",
       "sourceRefs": [
         "orig.ISA.20.6"
       ]
@@ -84,46 +99,46 @@
     {
       "id": "orig.ISA.20.1",
       "verseNumber": 1,
-      "text": "בִּשְׁנַת בֹּא תַרְתָּן אַשְׁדּוֹדָה בִּשְׁלֹח אֹתוֹ סַֽרְגוֹן מֶלֶךְ אַשּׁוּר וַיִּלָּחֶם בְּאַשְׁדּוֹד וַֽיִּלְכְּדָֽהּ ׃ Lematy: בִּשְׁנַת (8141); בֹּא (935); תַרְתָּן (8661); אַשְׁדּוֹדָה (795); בִּשְׁלֹח (7971); אֹתוֹ (853); סַֽרְגוֹן (5623); מֶלֶךְ (4428); אַשּׁוּר (804); וַיִּלָּחֶם (3898); בְּאַשְׁדּוֹד (795); וַֽיִּלְכְּדָֽהּ (3920)."
+      "text": "בִּשְׁנַ֨ת בֹּ֤א תַרְתָּן֙ אַשְׁדּ֔וֹדָה בִּשְׁלֹ֣ח אֹת֔וֹ סַֽרְג֖וֹן מֶ֣לֶךְ אַשּׁ֑וּר וַיִּלָּ֥חֶם בְּאַשְׁדּ֖וֹד וַֽיִּלְכְּדָֽהּ ׃ Lematy: בִּשְׁנַ֨ת (b/8141); בֹּ֤א (935); תַרְתָּן֙ (8661); אַשְׁדּ֔וֹדָה (795); בִּשְׁלֹ֣ח (b/7971); אֹת֔וֹ (853); סַֽרְג֖וֹן (5623); מֶ֣לֶךְ (4428); אַשּׁ֑וּר (804); וַיִּלָּ֥חֶם (c/3898 a); בְּאַשְׁדּ֖וֹד (b/795); וַֽיִּלְכְּדָֽהּ (c/3920)."
     },
     {
       "id": "orig.ISA.20.2",
       "verseNumber": 2,
-      "text": "בָּעֵת הַהִיא דִּבֶּר יְהוָה בְּיַד יְשַׁעְיָהוּ בֶן אָמוֹץ לֵאמֹר לֵךְ וּפִתַּחְתָּ הַשַּׂק מֵעַל מָתְנֶיךָ וְנַעַלְךָ תַחֲלֹץ מֵעַל רַגְלֶיךָ וַיַּעַשׂ כֵּן הָלֹךְ עָרוֹם וְיָחֵֽף ׃ Lematy: בָּעֵת (6256); הַהִיא (1931); דִּבֶּר (1696); יְהוָה (3068); בְּיַד (3027); יְשַׁעְיָהוּ (3470); בֶן (1121); אָמוֹץ (531); לֵאמֹר (559); לֵךְ (3212); וּפִתַּחְתָּ (6605); הַשַּׂק (8242); מֵעַל (5921); מָתְנֶיךָ (4975); וְנַעַלְךָ (5275); תַחֲלֹץ (2502); מֵעַל (5921); רַגְלֶיךָ (7272); וַיַּעַשׂ (6213); כֵּן (3651); הָלֹךְ (1980); עָרוֹם (6174); וְיָחֵֽף (3182)."
+      "text": "בָּעֵ֣ת הַהִ֗יא דִּבֶּ֣ר יְהוָה֮ בְּיַ֣ד יְשַׁעְיָ֣הוּ בֶן־אָמוֹץ֮ לֵאמֹר֒ לֵ֗ךְ וּפִתַּחְתָּ֤ הַשַּׂק֙ מֵעַ֣ל מָתְנֶ֔יךָ וְנַעַלְךָ֥ תַחֲלֹ֖ץ מֵעַ֣ל רַגְלֶ֑יךָ וַיַּ֣עַשׂ כֵּ֔ן הָלֹ֖ךְ עָר֥וֹם וְיָחֵֽף ׃ ס Lematy: בָּעֵ֣ת (b/6256); הַהִ֗יא (d/1931); דִּבֶּ֣ר (1696); יְהוָה֮ (3068); בְּיַ֣ד (b/3027); יְשַׁעְיָ֣הוּ (3470 a); בֶן (1121 a); אָמוֹץ֮ (531); לֵאמֹר֒ (l/559); לֵ֗ךְ (3212); וּפִתַּחְתָּ֤ (c/6605 a); הַשַּׂק֙ (d/8242); מֵעַ֣ל (m/5921 a); מָתְנֶ֔יךָ (4975); וְנַעַלְךָ֥ (c/5275); תַחֲלֹ֖ץ (2502 a); מֵעַ֣ל (m/5921 a); רַגְלֶ֑יךָ (7272); וַיַּ֣עַשׂ (c/6213 a); כֵּ֔ן (3651 c); הָלֹ֖ךְ (1980); עָר֥וֹם (6174); וְיָחֵֽף (c/3182)."
     },
     {
       "id": "orig.ISA.20.3",
       "verseNumber": 3,
-      "text": "וַיֹּאמֶר יְהוָה כַּאֲשֶׁר הָלַךְ עַבְדִּי יְשַׁעְיָהוּ עָרוֹם וְיָחֵף שָׁלֹשׁ שָׁנִים אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּֽוּשׁ ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); כַּאֲשֶׁר (834); הָלַךְ (1980); עַבְדִּי (5650); יְשַׁעְיָהוּ (3470); עָרוֹם (6174); וְיָחֵף (3182); שָׁלֹשׁ (7969); שָׁנִים (8141); אוֹת (226); וּמוֹפֵת (4159); עַל (5921); מִצְרַיִם (4714); וְעַל (5921); כּֽוּשׁ (3568)."
+      "text": "וַיֹּ֣אמֶר יְהוָ֔ה כַּאֲשֶׁ֥ר הָלַ֛ךְ עַבְדִּ֥י יְשַׁעְיָ֖הוּ עָר֣וֹם וְיָחֵ֑ף שָׁלֹ֤שׁ שָׁנִים֙ א֣וֹת וּמוֹפֵ֔ת עַל־מִצְרַ֖יִם וְעַל־כּֽוּשׁ ׃ Lematy: וַיֹּ֣אמֶר (c/559); יְהוָ֔ה (3068); כַּאֲשֶׁ֥ר (k/834 d); הָלַ֛ךְ (1980); עַבְדִּ֥י (5650); יְשַׁעְיָ֖הוּ (3470 a); עָר֣וֹם (6174); וְיָחֵ֑ף (c/3182); שָׁלֹ֤שׁ (7969); שָׁנִים֙ (8141); א֣וֹת (226); וּמוֹפֵ֔ת (c/4159); עַל (5921 a); מִצְרַ֖יִם (4714); וְעַל (c/5921 a); כּֽוּשׁ (3568 a)."
     },
     {
       "id": "orig.ISA.20.4",
       "verseNumber": 4,
-      "text": "כֵּן יִנְהַג מֶֽלֶךְ אַשּׁוּר אֶת שְׁבִי מִצְרַיִם וְאֶת גָּלוּת כּוּשׁ נְעָרִים וּזְקֵנִים עָרוֹם וְיָחֵף וַחֲשׂוּפַי שֵׁת עֶרְוַת מִצְרָֽיִם ׃ Lematy: כֵּן (3651); יִנְהַג (5090); מֶֽלֶךְ (4428); אַשּׁוּר (804); אֶת (853); שְׁבִי (7628); מִצְרַיִם (4714); וְאֶת (853); גָּלוּת (1546); כּוּשׁ (3568); נְעָרִים (5288); וּזְקֵנִים (2205); עָרוֹם (6174); וְיָחֵף (3182); וַחֲשׂוּפַי (2834); שֵׁת (8357); עֶרְוַת (6172); מִצְרָֽיִם (4714)."
+      "text": "כֵּ֣ן יִנְהַ֣ג מֶֽלֶךְ־אַ֠שּׁוּר אֶת־שְׁבִ֨י מִצְרַ֜יִם וְאֶת־גָּל֥וּת כּ֛וּשׁ נְעָרִ֥ים וּזְקֵנִ֖ים עָר֣וֹם וְיָחֵ֑ף וַחֲשׂוּפַ֥י שֵׁ֖ת עֶרְוַ֥ת מִצְרָֽיִם ׃ Lematy: כֵּ֣ן (3651 c); יִנְהַ֣ג (5090 a); מֶֽלֶךְ (4428); אַ֠שּׁוּר (804); אֶת (853); שְׁבִ֨י (7628 a); מִצְרַ֜יִם (4714); וְאֶת (c/853); גָּל֥וּת (1546); כּ֛וּשׁ (3568 a); נְעָרִ֥ים (5288); וּזְקֵנִ֖ים (c/2205); עָר֣וֹם (6174); וְיָחֵ֑ף (c/3182); וַחֲשׂוּפַ֥י (c/2834); שֵׁ֖ת (8357); עֶרְוַ֥ת (6172); מִצְרָֽיִם (4714)."
     },
     {
       "id": "orig.ISA.20.5",
       "verseNumber": 5,
-      "text": "וְחַתּוּ וָבֹשׁוּ מִכּוּשׁ מַבָּטָם וּמִן מִצְרַיִם תִּפְאַרְתָּֽם ׃ Lematy: וְחַתּוּ (2865); וָבֹשׁוּ (954); מִכּוּשׁ (3568); מַבָּטָם (4007); וּמִן (4480); מִצְרַיִם (4714); תִּפְאַרְתָּֽם (8597)."
+      "text": "וְחַתּ֖וּ וָבֹ֑שׁוּ מִכּוּשׁ֙ מַבָּטָ֔ם וּמִן־מִצְרַ֖יִם תִּפְאַרְתָּֽם ׃ Lematy: וְחַתּ֖וּ (c/2865); וָבֹ֑שׁוּ (c/954); מִכּוּשׁ֙ (m/3568 a); מַבָּטָ֔ם (4007); וּמִן (c/4480 a); מִצְרַ֖יִם (4714); תִּפְאַרְתָּֽם (8597)."
     },
     {
       "id": "orig.ISA.20.6",
       "verseNumber": 6,
-      "text": "וְאָמַר יֹשֵׁב הָאִי הַזֶּה בַּיּוֹם הַהוּא הִנֵּה כֹה מַבָּטֵנוּ אֲשֶׁר נַסְנוּ שָׁם לְעֶזְרָה לְהִנָּצֵל מִפְּנֵי מֶלֶךְ אַשּׁוּר וְאֵיךְ נִמָּלֵט אֲנָֽחְנוּ ׃ Lematy: וְאָמַר (559); יֹשֵׁב (3427); הָאִי (339); הַזֶּה (2088); בַּיּוֹם (3117); הַהוּא (1931); הִנֵּה (2009); כֹה (3541); מַבָּטֵנוּ (4007); אֲשֶׁר (834); נַסְנוּ (5127); שָׁם (8033); לְעֶזְרָה (5833); לְהִנָּצֵל (5337); מִפְּנֵי (6440); מֶלֶךְ (4428); אַשּׁוּר (804); וְאֵיךְ (349); נִמָּלֵט (4422); אֲנָֽחְנוּ (587)."
+      "text": "וְ֠אָמַר יֹשֵׁ֨ב הָאִ֣י הַזֶּה֮ בַּיּ֣וֹם הַהוּא֒ הִנֵּה־כֹ֣ה מַבָּטֵ֗נוּ אֲשֶׁר־נַ֤סְנוּ שָׁם֙ לְעֶזְרָ֔ה לְהִ֨נָּצֵ֔ל מִפְּנֵ֖י מֶ֣לֶךְ אַשּׁ֑וּר וְאֵ֖יךְ נִמָּלֵ֥ט אֲנָֽחְנוּ ׃ ס Lematy: וְ֠אָמַר (c/559); יֹשֵׁ֨ב (3427); הָאִ֣י (d/339); הַזֶּה֮ (d/2088); בַּיּ֣וֹם (b/3117); הַהוּא֒ (d/1931); הִנֵּה (2009); כֹ֣ה (3541); מַבָּטֵ֗נוּ (4007); אֲשֶׁר (834 a); נַ֤סְנוּ (5127); שָׁם֙ (8033); לְעֶזְרָ֔ה (l/5833); לְהִ֨נָּצֵ֔ל (l/5337); מִפְּנֵ֖י (m/6440); מֶ֣לֶךְ (4428); אַשּׁ֑וּר (804); וְאֵ֖יךְ (c/349 a); נִמָּלֵ֥ט (4422); אֲנָֽחְנוּ (587)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.20.1",
+      "id": "study.ISA.20",
       "title": "Warstwa Głębia",
-      "text": "Znak jest ciałem proroka: trzy lata nago i boso. Egipt i Kusz, nadzieja wybrzeża, sami idą w niewolę. Ostatnie słowo to pytanie: „jakże my się uratujemy?” Karty decyzji עָרוֹם וְיָחֵף (wersety drugi, trzeci i czwarty). A) „nago i boso” (rekomenduję) czy B) „w samej bieliźnie i boso”? Status: YELLOW. יֹשֵׁב הָאִי הַזֶּה (werset szósty). A) „mieszkaniec tego wybrzeża” (rekomenduję) czy B) „mieszkaniec tej wyspy”? Status: YELLOW. תַּרְתָּן (werset pierwszy). A) „Tartan” jako tytuł dowódcy (rekomenduję) czy B) „dowódca wojsk”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: Tartan przybywający do Aszdodu w roku, w którym Sargon, król Asyrii, posłał go przeciw Aszdodowi i zdobył go, PAN przemawiający w owym czasie przez Izajasza, syna Amosa, polecenie rozwiązania wora z bioder i zdjęcia sandała z nóg, Izajasz chodzący nago i boso, sługa PANA chodzący nago i boso trzy lata jako znak i zapowiedź przeciw Egiptowi i przeciw Kusz, król Asyrii prowadzący jeńców Egiptu i wygnańców Kusz, młodych i starych, nagich i bosych, z odsłoniętymi pośladkami, na hańbę Egiptu, przerażenie i zawstydzenie z powodu Kusz jako nadziei i Egiptu jako chwały oraz mieszkaniec tego wybrzeża mówiący w owym dniu o nadziei, do której uciekli po pomoc przed królem Asyrii, i pytający, jak oni ujdą.\n- בשנת בא תרתן אשדודה בשלח אתו סרגון מלך אשור וילחם באשדוד וילכדה ׃ (werset pierwszy) oddano „W roku, w którym Tartan przybył do Aszdodu, gdy Sargon, król Asyrii, posłał go, i walczył przeciw Aszdodowi, i zdobył go —” — karta decyzji.\n- בעת ההיא דבר יהוה ביד ישעיהו בן־אמוץ לאמר לך ופתחת השק מעל מתניך ונעלך תחלץ מעל רגליך ויעש כן הלך ערום ויחף ׃ ס (werset drugi) oddano „w owym czasie PAN przemówił przez Izajasza, syna Amosa, mówiąc: Idź, rozwiąż wór z twoich bioder i zdejmij sandał z twoich nóg. I uczynił tak, chodząc nago i boso.” — karta decyzji.\n- ויאמר יהוה כאשר הלך עבדי ישעיהו ערום ויחף שלש שנים אות ומופת על־מצרים ועל־כוש ׃ (werset trzeci) oddano „I PAN powiedział: Jak mój sługa Izajasz chodził nago i boso trzy lata, jako znak i zapowiedź przeciw Egiptowi i przeciw Kusz,” — karta decyzji.\n- כן ינהג מלך־אשור את־שבי מצרים ואת־גלות כוש נערים וזקנים ערום ויחף וחשופי שת ערות מצרים ׃ (werset czwarty) oddano „tak król Asyrii poprowadzi jeńców Egiptu i wygnańców Kusz, młodych i starych, nagich i bosych, z odsłoniętymi pośladkami, na hańbę Egiptu.” — karta decyzji.\n- וחתו ובשו מכוש מבטם ומן־מצרים תפארתם ׃ (werset piąty) oddano „I przerażą się i zawstydzą z powodu Kusz, swojej nadziei, i z powodu Egiptu, swojej chwały.” — karta decyzji.\n- ואמר ישב האי הזה ביום ההוא הנה־כה מבטנו אשר־נסנו שם לעזרה להנצל מפני מלך אשור ואיך נמלט אנחנו ׃ ס (werset szósty) oddano „I mieszkaniec tego wybrzeża powie w owym dniu: Oto tak się stało z naszą nadzieją, do której uciekliśmy po pomoc, aby ocalić się przed królem Asyrii; jak więc my ujdziemy?” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Tartan, Aszdod, Sargon, Asyria, Izajasz, Amos, Egipt i Kusz — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje dwa razy: w wersetach drugim i trzecim po jednym razie — wszędzie oddano je jako PAN. אֲדֹנָי (lemat Strong 136) nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere brak.\n- Para „nago i boso” wraca w wersetach drugim, trzecim i czwartym w tej samej formie, jak w oryginale; „nadzieja” z wersetów piątego i szóstego trzyma ten sam lemat.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — W roku, w którym Tartan przybył do Asz… (werset pierwszym)\nPropozycja: „W roku, w którym Tartan przybył do Aszdodu, gdy Sargon, król Asyrii, posłał go, i walczył przeciw Aszdodowi, i zdobył go —” (rekomenduję). Alternatywa: „W roku przybycia Tartana do Aszdodu, gdy go posłał Sargon, król asyryjski, i walczył z Aszdodem, i wziął go —”. Uzasadnienie: בשנת בא תרתן אשדודה בשלח אתו סרגון מלך אשור וילחם באשדוד וילכדה ׃. Status: YELLOW.\n\n### YELLOW 2 — w owym czasie PAN przemówił przez Izaj… (werset drugim)\nPropozycja: „w owym czasie PAN przemówił przez Izajasza, syna Amosa, mówiąc: Idź, rozwiąż wór z twoich bioder i zdejmij sandał z twoich nóg. I uczynił tak, chodząc nago i boso.” (rekomenduję). Alternatywa: „w owym czasie przemówił PAN przez Izajasza, syna Amosowego, mówiąc: Idź i rozwiąż wór z bioder twoich, a obuwie zdejmij z nóg twoich. I uczynił tak, idąc nago i boso.”. Uzasadnienie: בעת ההיא דבר יהוה ביד ישעיהו בן־אמוץ לאמר לך ופתחת השק מעל מתניך ונעלך תחלץ מעל רגליך ויעש כן הלך ערום ויחף ׃ ס. Status: YELLOW.\n\n### YELLOW 3 — I PAN powiedział: Jak mój sługa Izajas… (werset trzecim)\nPropozycja: „I PAN powiedział: Jak mój sługa Izajasz chodził nago i boso trzy lata, jako znak i zapowiedź przeciw Egiptowi i przeciw Kusz,” (rekomenduję). Alternatywa: „I rzekł PAN: Jako sługa mój Izajasz chodził nago i boso przez trzy lata na znak i cud przeciw Egiptowi i Kusz,”. Uzasadnienie: ויאמר יהוה כאשר הלך עבדי ישעיהו ערום ויחף שלש שנים אות ומופת על־מצרים ועל־כוש ׃. Status: YELLOW.\n\n### YELLOW 4 — tak król Asyrii poprowadzi jeńców Egip… (werset czwartym)\nPropozycja: „tak król Asyrii poprowadzi jeńców Egiptu i wygnańców Kusz, młodych i starych, nagich i bosych, z odsłoniętymi pośladkami, na hańbę Egiptu.” (rekomenduję). Alternatywa: „tak poprowadzi król asyryjski jeńców egipskich i wygnańców kuszyckich, młodych i starych, nagich i bosych, z obnażonym tyłem, ku hańbie Egiptu.”. Uzasadnienie: כן ינהג מלך־אשור את־שבי מצרים ואת־גלות כוש נערים וזקנים ערום ויחף וחשופי שת ערות מצרים ׃. Status: YELLOW.\n\n### YELLOW 5 — I przerażą się i zawstydzą z powodu Ku… (werset piątym)\nPropozycja: „I przerażą się i zawstydzą z powodu Kusz, swojej nadziei, i z powodu Egiptu, swojej chwały.” (rekomenduję). Alternatywa: „I zatrwożą się i wstydzić się będą Kusz, nadziei swojej, i Egiptu, chluby swojej.”. Uzasadnienie: וחתו ובשו מכוש מבטם ומן־מצרים תפארתם ׃. Status: YELLOW.\n\n### YELLOW 6 — I mieszkaniec tego wybrzeża powie w ow… (werset szóstym)\nPropozycja: „I mieszkaniec tego wybrzeża powie w owym dniu: Oto tak się stało z naszą nadzieją, do której uciekliśmy po pomoc, aby ocalić się przed królem Asyrii; jak więc my ujdziemy?” (rekomenduję). Alternatywa: „I rzeknie mieszkaniec tego wybrzeża w owym dniu: Oto taka jest nadzieja nasza, do której uciekliśmy o pomoc, aby być wybawionymi od króla asyryjskiego; jakże my ujdziemy?”. Uzasadnienie: ואמר ישב האי הזה ביום ההוא הנה־כה מבטנו אשר־נסנו שם לעזרה להנצל מפני מלך אשור ואיך נמלט אנחנו ׃ ס. Status: YELLOW.\n\n### YELLOW 7 — תַּרְתָּן oraz סַרְגוֹן (werset pierwszy)\nPropozycja: „„Tartan przybył do Aszdodu, gdy Sargon, król Asyrii, posłał go”” (rekomenduję). Alternatywa: „„dowódca przybył do Aszdodu, gdy Sargon, król Asyrii, posłał go””. Uzasadnienie: תַּרְתָּן (lemat Strong 8661) to tytuł asyryjskiego dowódcy; propozycja trzyma zapis „Tartan” jako nazwę własną w tekście, alternatywa oddaje tytuł. סַרְגוֹן (lemat Strong 5623) oddano „Sargon”, אַשְׁדּוֹד (lemat Strong 795) „Aszdod” w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 8 — בְּיַד יְשַׁעְיָהוּ בֶן־אָמוֹץ (werset drugi)\nPropozycja: „„PAN przemówił przez Izajasza, syna Amosa”” (rekomenduję). Alternatywa: „„PAN przemówił ręką Izajasza, syna Amosa””. Uzasadnienie: בְּיַד dosłownie „w ręce, przez rękę”; propozycja czyta idiom „przez”, alternatywa trzyma dosłowną rękę. יְשַׁעְיָהוּ (lemat Strong 3470 a) oddano „Izajasz”, אָמוֹץ (lemat Strong 531) „Amos”. הַשַּׂק oddano „wór”, וְנַעַלְךָ „sandał” w liczbie pojedynczej, jak w oryginale. Status: YELLOW.\n\n### YELLOW 9 — עָרוֹם וְיָחֵף oraz אוֹת וּמוֹפֵת (wersety drugi i trzeci)\nPropozycja: „„chodząc nago i boso… jako znak i zapowiedź”” (rekomenduję). Alternatywa: „„idąc nago i boso… na znak i cud””. Uzasadnienie: עָרוֹם (lemat Strong 6174) to „nagi”, יָחֵף (lemat Strong 3182) „bosy”; propozycja nie łagodzi obrazu. אוֹת (lemat Strong 226) to „znak”, מוֹפֵת (lemat Strong 4159) „zapowiedź, cud, znak”; propozycja wybiera „zapowiedź”, alternatywa „cud”. שָׁלֹשׁ שָׁנִים oddano „trzy lata”. Status: YELLOW.\n\n### YELLOW 10 — כּוּשׁ (wersety trzeci, czwarty i piąty)\nPropozycja: „„przeciw Kusz… wygnańców Kusz… z powodu Kusz”” (rekomenduję). Alternatywa: „„przeciw Etiopii… wygnańców Etiopii… z powodu Etiopii””. Uzasadnienie: כּוּשׁ (lemat Strong 3568 a) oddano w polskiej transliteracji „Kusz”, bez zamiany na późniejszą nazwę geograficzną; alternatywa zostaje decyzji Prezesa. מִצְרַיִם oddano „Egipt”. Status: YELLOW.\n\n### YELLOW 11 — שְׁבִי מִצְרַיִם וְגָלוּת כּוּשׁ oraz חֲשׂוּפַי שֵׁת (werset czwarty)\nPropozycja: „„jeńców Egiptu i wygnańców Kusz… z odsłoniętymi pośladkami”” (rekomenduję). Alternatywa: „„niewolników egipskich i wygnańców kuszyckich… z obnażonym tyłem””. Uzasadnienie: שְׁבִי (lemat Strong 7628 a) to „jeńcy, niewola”, גָּלוּת (lemat Strong 1546) „wygnańcy, wygnanie”. חֲשׂוּפַי שֵׁת (lematy Strong 2834 i 8357) dosłownie „odsłonięci co do pośladków”; propozycja trzyma obraz bez wygładzania, עֶרְוַת מִצְרָיִם oddano „hańbę Egiptu”. Status: YELLOW.\n\n### YELLOW 12 — מַבָּטָם oraz תִּפְאַרְתָּם (werset piąty)\nPropozycja: „„z powodu Kusz, swojej nadziei, i z powodu Egiptu, swojej chwały”” (rekomenduję). Alternatywa: „„Kusz, nadziei swojej, i Egiptu, chluby swojej””. Uzasadnienie: מַבָּט (lemat Strong 4007) to „nadzieja, oczekiwanie”, תִּפְאֶרֶת (lemat Strong 8597) „chwała, chluba”. וְחַתּוּ וָבֹשׁוּ oddano „przerażą się i zawstydzą” bez dopisywania podmiotu poza tekstem. Status: YELLOW.\n\n### YELLOW 13 — יֹשֵׁב הָאִי הַזֶּה oraz מַבָּטֵנוּ (werset szósty)\nPropozycja: „„mieszkaniec tego wybrzeża… Oto tak się stało z naszą nadzieją”” (rekomenduję). Alternatywa: „„mieszkaniec tej wyspy… Oto taka jest nadzieja nasza””. Uzasadnienie: אִי (lemat Strong 339) znaczy „wybrzeże, wyspa, kraina nadmorska”; propozycja wybiera „wybrzeże”, alternatywa „wyspę”. הִנֵּה־כֹה מַבָּטֵנוּ dosłownie „oto tak nasza nadzieja”; propozycja dopowiada orzeczenie „tak się stało” dla polskiej składni, alternatywa trzyma się bliżej oryginału. נַסְנוּ oddano „uciekliśmy”, נִמָּלֵט „ujdziemy”. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere w tym rozdziale brak."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.20.1",
+      "id": "refl.ISA.20",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Na kim opieram nadzieję: na Egiptach tego świata czy na PANU? Modlitwa: PANIE, Ty bądź moją nadzieją i chwałą. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział łączy zdobycie Aszdodu przez Tartana posłanego przez Sargona z poleceniem danym Izajaszowi: rozwiązać wór z bioder, zdjąć sandał i chodzić nago i boso. Trzy lata takiego chodzenia są znakiem i zapowiedzią przeciw Egiptowi i Kusz: król Asyrii poprowadzi jeńców i wygnańców nagich i bosych na hańbę Egiptu. Kończy pytanie mieszkańca wybrzeża o nadzieję, do której uciekli po pomoc, a która nie ocaliła przed królem Asyrii.\n\nPytania: W czym pokładam nadzieję, która może zawstydzić? Czy słucham znaku, zanim nadzieja upadnie? Do kogo uciekam po pomoc?\n\nGest na dziś: Nazwij dziś jedną nadzieję, która nie może ocalić, i jeden krok posłuszeństwa słowu PANA.\n\nModlitwa: PANIE, naucz mnie słuchać Twojego słowa i nie uciekać po pomoc tam, gdzie nie ma ocalenia. Amen.\n\n---"
     }
   ],
   "variants": [],
