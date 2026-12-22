@@ -1,0 +1,333 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ECC",
+  "slug": "koheleta",
+  "bookName": "Księga Koheleta",
+  "shortRef": "Koh 10",
+  "chapter": 10,
+  "chapterTitle": "Księga Koheleta — Rozdział 10",
+  "expectedVerseCount": 20,
+  "edition": "bcc-pl",
+  "revision": "0.51.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ECC10-ECC12-SNG1-SNG7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/koheleta/10/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Martwe muchy, serce mądrego i gniew władcy",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Błąd od władcy i odwrócony porządek",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Dół, mur, kamienie, żelazo i wąż",
+      "startVerse": 8,
+      "endVerse": 11
+    },
+    {
+      "title": "Usta mądrego i słowa głupca",
+      "startVerse": 12,
+      "endVerse": 15
+    },
+    {
+      "title": "Ziemia pod młodzieńcem i ziemia szczęśliwa, dom i przekleństwo",
+      "startVerse": 16,
+      "endVerse": 20
+    }
+  ],
+  "verses": [
+    {
+      "id": "ECC.10.1",
+      "number": 1,
+      "text": "Martwe muchy sprawiają, że olej wonnościarza cuchnie i kiśnie; odrobina głupoty przeważa mądrość i cześć.",
+      "sourceRefs": [
+        "orig.ECC.10.1"
+      ]
+    },
+    {
+      "id": "ECC.10.2",
+      "number": 2,
+      "text": "Serce mędrca jest po jego prawicy, a serce głupca po jego lewicy.",
+      "sourceRefs": [
+        "orig.ECC.10.2"
+      ]
+    },
+    {
+      "id": "ECC.10.3",
+      "number": 3,
+      "text": "Także gdy głupiec idzie drogą, brakuje mu rozumu i mówi do wszystkich, że jest głupcem.",
+      "sourceRefs": [
+        "orig.ECC.10.3"
+      ]
+    },
+    {
+      "id": "ECC.10.4",
+      "number": 4,
+      "text": "Jeśli gniew władcy podniesie się przeciw tobie, nie opuszczaj swojego miejsca, bo łagodność odwraca wielkie winy.",
+      "sourceRefs": [
+        "orig.ECC.10.4"
+      ]
+    },
+    {
+      "id": "ECC.10.5",
+      "number": 5,
+      "text": "Jest zło, które widziałem pod słońcem, jak błąd wychodzący od władcy:",
+      "sourceRefs": [
+        "orig.ECC.10.5"
+      ]
+    },
+    {
+      "id": "ECC.10.6",
+      "number": 6,
+      "text": "głupota postawiona na wielkich wysokościach, a bogaci siedzą nisko.",
+      "sourceRefs": [
+        "orig.ECC.10.6"
+      ]
+    },
+    {
+      "id": "ECC.10.7",
+      "number": 7,
+      "text": "Widziałem sługi na koniach, a książąt idących pieszo jak słudzy po ziemi.",
+      "sourceRefs": [
+        "orig.ECC.10.7"
+      ]
+    },
+    {
+      "id": "ECC.10.8",
+      "number": 8,
+      "text": "Kto kopie dół, sam weń wpadnie, a kto burzy mur, tego ukąsi wąż.",
+      "sourceRefs": [
+        "orig.ECC.10.8"
+      ]
+    },
+    {
+      "id": "ECC.10.9",
+      "number": 9,
+      "text": "Kto przesuwa kamienie, przy nich dozna bólu; kto rąbie drzewo, naraża się przy nim na niebezpieczeństwo.",
+      "sourceRefs": [
+        "orig.ECC.10.9"
+      ]
+    },
+    {
+      "id": "ECC.10.10",
+      "number": 10,
+      "text": "Jeśli żelazo się stępi i ostrza się nie naostrzy, trzeba wytężyć siły; a mądrość daje przewagę powodzenia.",
+      "sourceRefs": [
+        "orig.ECC.10.10"
+      ]
+    },
+    {
+      "id": "ECC.10.11",
+      "number": 11,
+      "text": "Jeśli wąż ukąsi, zanim zostanie zaklęty, władający językiem nie ma przewagi.",
+      "sourceRefs": [
+        "orig.ECC.10.11"
+      ]
+    },
+    {
+      "id": "ECC.10.12",
+      "number": 12,
+      "text": "Słowa ust mądrego są łaską, a wargi głupca pochłaniają go samego.",
+      "sourceRefs": [
+        "orig.ECC.10.12"
+      ]
+    },
+    {
+      "id": "ECC.10.13",
+      "number": 13,
+      "text": "Początek słów jego ust to głupota, a koniec jego ust to zgubne szaleństwo.",
+      "sourceRefs": [
+        "orig.ECC.10.13"
+      ]
+    },
+    {
+      "id": "ECC.10.14",
+      "number": 14,
+      "text": "Głupiec mnoży słowa, a człowiek nie wie, co będzie; a co będzie po nim, kto mu powie?",
+      "sourceRefs": [
+        "orig.ECC.10.14"
+      ]
+    },
+    {
+      "id": "ECC.10.15",
+      "number": 15,
+      "text": "Trud głupców wyczerpuje każdego z nich, bo nie wie, jak dojść do miasta.",
+      "sourceRefs": [
+        "orig.ECC.10.15"
+      ]
+    },
+    {
+      "id": "ECC.10.16",
+      "number": 16,
+      "text": "Biada ci, ziemio, której król jest młodzieńcem, a książęta ucztują rano!",
+      "sourceRefs": [
+        "orig.ECC.10.16"
+      ]
+    },
+    {
+      "id": "ECC.10.17",
+      "number": 17,
+      "text": "Szczęśliwa jesteś, ziemio, której król jest synem szlachetnych, a książęta jedzą w porze właściwej, dla pokrzepienia, a nie dla pijaństwa!",
+      "sourceRefs": [
+        "orig.ECC.10.17"
+      ]
+    },
+    {
+      "id": "ECC.10.18",
+      "number": 18,
+      "text": "Przez lenistwo zapada się strop, a przez opieszałość rąk przecieka dom.",
+      "sourceRefs": [
+        "orig.ECC.10.18"
+      ]
+    },
+    {
+      "id": "ECC.10.19",
+      "number": 19,
+      "text": "Dla radości przygotowują ucztę, a wino rozwesela życie; pieniądz zaś odpowiada na wszystko.",
+      "sourceRefs": [
+        "orig.ECC.10.19"
+      ]
+    },
+    {
+      "id": "ECC.10.20",
+      "number": 20,
+      "text": "Nawet w myśli nie przeklinaj króla, a w swojej sypialni nie przeklinaj bogatego, bo ptak niebieski poniesie głos, a skrzydlaty doniesie słowo.",
+      "sourceRefs": [
+        "orig.ECC.10.20"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ECC.10.1",
+      "verseNumber": 1,
+      "text": "זְב֣וּבֵי מָ֔וֶת יַבְאִ֥ישׁ יַבִּ֖יעַ שֶׁ֣מֶן רוֹקֵ֑חַ יָקָ֛ר מֵחָכְמָ֥ה מִכָּב֖וֹד סִכְל֥וּת מְעָֽט ׃ Lematy: זְב֣וּבֵי (2070); מָ֔וֶת (4194); יַבְאִ֥ישׁ (887); יַבִּ֖יעַ (5042); שֶׁ֣מֶן (8081); רוֹקֵ֑חַ (7543); יָקָ֛ר (3368); מֵחָכְמָ֥ה (m/2451); מִכָּב֖וֹד (m/3519); סִכְל֥וּת (5531 b); מְעָֽט (4592)."
+    },
+    {
+      "id": "orig.ECC.10.2",
+      "verseNumber": 2,
+      "text": "לֵ֤ב חָכָם֙ לִֽימִינ֔וֹ וְלֵ֥ב כְּסִ֖יל לִשְׂמֹאלֽוֹ ׃ Lematy: לֵ֤ב (3820 a); חָכָם֙ (2450); לִֽימִינ֔וֹ (l/3225); וְלֵ֥ב (c/3820 a); כְּסִ֖יל (3684); לִשְׂמֹאלֽוֹ (l/8040)."
+    },
+    {
+      "id": "orig.ECC.10.3",
+      "verseNumber": 3,
+      "text": "וְגַם־בַּדֶּ֛רֶךְ כשהסכל [qere: כְּשֶׁסָּכָ֥ל] הֹלֵ֖ךְ לִבּ֣וֹ חָסֵ֑ר וְאָמַ֥ר לַכֹּ֖ל סָכָ֥ל הֽוּא ׃ Lematy: וְגַם (c/1571); בַּדֶּ֛רֶךְ (b/1870); כשהסכל [qere: כְּשֶׁסָּכָ֥ל] (k/s/d/5530; qere k/s/5530); הֹלֵ֖ךְ (1980); לִבּ֣וֹ (3820 a); חָסֵ֑ר (2638); וְאָמַ֥ר (c/559); לַכֹּ֖ל (l/3605); סָכָ֥ל (5530); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.ECC.10.4",
+      "verseNumber": 4,
+      "text": "אִם־ר֤וּחַ הַמּוֹשֵׁל֙ תַּעֲלֶ֣ה עָלֶ֔יךָ מְקוֹמְךָ֖ אַל־תַּנַּ֑ח כִּ֣י מַרְפֵּ֔א יַנִּ֖יחַ חֲטָאִ֥ים גְּדוֹלִֽים ׃ Lematy: אִם (518 a); ר֤וּחַ (7307); הַמּוֹשֵׁל֙ (d/4910); תַּעֲלֶ֣ה (5927); עָלֶ֔יךָ (5921 a); מְקוֹמְךָ֖ (4725); אַל (408); תַּנַּ֑ח (3240); כִּ֣י (3588 a); מַרְפֵּ֔א (4832); יַנִּ֖יחַ (3240); חֲטָאִ֥ים (2399); גְּדוֹלִֽים (1419 a)."
+    },
+    {
+      "id": "orig.ECC.10.5",
+      "verseNumber": 5,
+      "text": "יֵ֣שׁ רָעָ֔ה רָאִ֖יתִי תַּ֣חַת הַשָּׁ֑מֶשׁ כִּשְׁגָגָ֕ה שֶׁיֹּצָ֖א מִלִּפְנֵ֥י הַשַּׁלִּֽיט ׃ Lematy: יֵ֣שׁ (3426); רָעָ֔ה (7451 c); רָאִ֖יתִי (7200); תַּ֣חַת (8478); הַשָּׁ֑מֶשׁ (d/8121); כִּשְׁגָגָ֕ה (k/7684); שֶׁיֹּצָ֖א (s/3318); מִלִּפְנֵ֥י (m/l/6440); הַשַּׁלִּֽיט (d/7989)."
+    },
+    {
+      "id": "orig.ECC.10.6",
+      "verseNumber": 6,
+      "text": "נִתַּ֣ן הַסֶּ֔כֶל בַּמְּרוֹמִ֖ים רַבִּ֑ים וַעֲשִׁירִ֖ים בַּשֵּׁ֥פֶל יֵשֵֽׁבוּ ׃ Lematy: נִתַּ֣ן (5414); הַסֶּ֔כֶל (d/5529); בַּמְּרוֹמִ֖ים (b/4791); רַבִּ֑ים (7227 a); וַעֲשִׁירִ֖ים (c/6223); בַּשֵּׁ֥פֶל (b/8216); יֵשֵֽׁבוּ (3427)."
+    },
+    {
+      "id": "orig.ECC.10.7",
+      "verseNumber": 7,
+      "text": "רָאִ֥יתִי עֲבָדִ֖ים עַל־סוּסִ֑ים וְשָׂרִ֛ים הֹלְכִ֥ים כַּעֲבָדִ֖ים עַל־הָאָֽרֶץ ׃ Lematy: רָאִ֥יתִי (7200); עֲבָדִ֖ים (5650); עַל (5921 a); סוּסִ֑ים (5483 b); וְשָׂרִ֛ים (c/8269); הֹלְכִ֥ים (1980); כַּעֲבָדִ֖ים (k/5650); עַל (5921 a); הָאָֽרֶץ (d/776)."
+    },
+    {
+      "id": "orig.ECC.10.8",
+      "verseNumber": 8,
+      "text": "חֹפֵ֥ר גּוּמָּ֖ץ בּ֣וֹ יִפּ֑וֹל וּפֹרֵ֥ץ גָּדֵ֖ר יִשְּׁכֶ֥נּוּ נָחָֽשׁ ׃ Lematy: חֹפֵ֥ר (2658); גּוּמָּ֖ץ (1475); בּ֣וֹ (b); יִפּ֑וֹל (5307); וּפֹרֵ֥ץ (c/6555); גָּדֵ֖ר (1447); יִשְּׁכֶ֥נּוּ (5391 a); נָחָֽשׁ (5175)."
+    },
+    {
+      "id": "orig.ECC.10.9",
+      "verseNumber": 9,
+      "text": "מַסִּ֣יעַ אֲבָנִ֔ים יֵעָצֵ֖ב בָּהֶ֑ם בּוֹקֵ֥עַ עֵצִ֖ים יִסָּ֥כֶן בָּֽם ׃ Lematy: מַסִּ֣יעַ (5265); אֲבָנִ֔ים (68); יֵעָצֵ֖ב (6087 a); בָּהֶ֑ם (b); בּוֹקֵ֥עַ (1234); עֵצִ֖ים (6086); יִסָּ֥כֶן (5533 a); בָּֽם (b)."
+    },
+    {
+      "id": "orig.ECC.10.10",
+      "verseNumber": 10,
+      "text": "אִם־קֵהָ֣ה הַבַּרְזֶ֗ל וְהוּא֙ לֹא־פָנִ֣ים קִלְקַ֔ל וַחֲיָלִ֖ים יְגַבֵּ֑ר וְיִתְר֥וֹן הכשיר [qere: הַכְשֵׁ֖ר] חָכְמָֽה ׃ Lematy: אִם (518 a); קֵהָ֣ה (6949); הַבַּרְזֶ֗ל (d/1270); וְהוּא֙ (c/1931); לֹא (3808); פָנִ֣ים (6440); קִלְקַ֔ל (7043); וַחֲיָלִ֖ים (c/2428); יְגַבֵּ֑ר (1396); וְיִתְר֥וֹן (c/3504); הכשיר [qere: הַכְשֵׁ֖ר] (3787; qere 3787); חָכְמָֽה (2451)."
+    },
+    {
+      "id": "orig.ECC.10.11",
+      "verseNumber": 11,
+      "text": "אִם־יִשֹּׁ֥ךְ הַנָּחָ֖שׁ בְּלוֹא־לָ֑חַשׁ וְאֵ֣ין יִתְר֔וֹן לְבַ֖עַל הַלָּשֽׁוֹן ׃ Lematy: אִם (518 a); יִשֹּׁ֥ךְ (5391 a); הַנָּחָ֖שׁ (d/5175); בְּלוֹא (b/3808); לָ֑חַשׁ (3908); וְאֵ֣ין (c/369); יִתְר֔וֹן (3504); לְבַ֖עַל (l/1167); הַלָּשֽׁוֹן (d/3956)."
+    },
+    {
+      "id": "orig.ECC.10.12",
+      "verseNumber": 12,
+      "text": "דִּבְרֵ֥י פִי־חָכָ֖ם חֵ֑ן וְשִׂפְת֥וֹת כְּסִ֖יל תְּבַלְּעֶֽנּוּ ׃ Lematy: דִּבְרֵ֥י (1697); פִי (6310); חָכָ֖ם (2450); חֵ֑ן (2580); וְשִׂפְת֥וֹת (c/8193); כְּסִ֖יל (3684); תְּבַלְּעֶֽנּוּ (1104)."
+    },
+    {
+      "id": "orig.ECC.10.13",
+      "verseNumber": 13,
+      "text": "תְּחִלַּ֥ת דִּבְרֵי־פִ֖יהוּ סִכְל֑וּת וְאַחֲרִ֣ית פִּ֔יהוּ הוֹלֵל֖וּת רָעָֽה ׃ Lematy: תְּחִלַּ֥ת (8462); דִּבְרֵי (1697); פִ֖יהוּ (6310); סִכְל֑וּת (5531 b); וְאַחֲרִ֣ית (c/319); פִּ֔יהוּ (6310); הוֹלֵל֖וּת (1948); רָעָֽה (7451 a)."
+    },
+    {
+      "id": "orig.ECC.10.14",
+      "verseNumber": 14,
+      "text": "וְהַסָּכָ֖ל יַרְבֶּ֣ה דְבָרִ֑ים לֹא־יֵדַ֤ע הָאָדָם֙ מַה־שֶׁיִּֽהְיֶ֔ה וַאֲשֶׁ֤ר יִֽהְיֶה֙ מֵֽאַחֲרָ֔יו מִ֖י יַגִּ֥יד לֽוֹ ׃ Lematy: וְהַסָּכָ֖ל (c/d/5530); יַרְבֶּ֣ה (7235 a); דְבָרִ֑ים (1697); לֹא (3808); יֵדַ֤ע (3045); הָאָדָם֙ (d/120); מַה (4100); שֶׁיִּֽהְיֶ֔ה (s/1961); וַאֲשֶׁ֤ר (c/834 a); יִֽהְיֶה֙ (1961); מֵֽאַחֲרָ֔יו (m/310 a); מִ֖י (4310); יַגִּ֥יד (5046); לֽוֹ (l)."
+    },
+    {
+      "id": "orig.ECC.10.15",
+      "verseNumber": 15,
+      "text": "עֲמַ֥ל הַכְּסִילִ֖ים תְּיַגְּעֶ֑נּוּ אֲשֶׁ֥ר לֹֽא־יָדַ֖ע לָלֶ֥כֶת אֶל־עִֽיר ׃ Lematy: עֲמַ֥ל (5999); הַכְּסִילִ֖ים (d/3684); תְּיַגְּעֶ֑נּוּ (3021); אֲשֶׁ֥ר (834 a); לֹֽא (3808); יָדַ֖ע (3045); לָלֶ֥כֶת (l/3212); אֶל (413); עִֽיר (5892 b)."
+    },
+    {
+      "id": "orig.ECC.10.16",
+      "verseNumber": 16,
+      "text": "אִֽי־לָ֣ךְ אֶ֔רֶץ שֶׁמַּלְכֵּ֖ךְ נָ֑עַר וְשָׂרַ֖יִךְ בַּבֹּ֥קֶר יֹאכֵֽלוּ ׃ Lematy: אִֽי (337); לָ֣ךְ (l); אֶ֔רֶץ (776); שֶׁמַּלְכֵּ֖ךְ (s/4428); נָ֑עַר (5288); וְשָׂרַ֖יִךְ (c/8269); בַּבֹּ֥קֶר (b/1242); יֹאכֵֽלוּ (398)."
+    },
+    {
+      "id": "orig.ECC.10.17",
+      "verseNumber": 17,
+      "text": "אַשְׁרֵ֣יךְ אֶ֔רֶץ שֶׁמַּלְכֵּ֖ךְ בֶּן־חוֹרִ֑ים וְשָׂרַ֨יִךְ֙ בָּעֵ֣ת יֹאכֵ֔לוּ בִּגְבוּרָ֖ה וְלֹ֥א בַשְּׁתִֽי ׃ Lematy: אַשְׁרֵ֣יךְ (835); אֶ֔רֶץ (776); שֶׁמַּלְכֵּ֖ךְ (s/4428); בֶּן (1121 a); חוֹרִ֑ים (2715); וְשָׂרַ֨יִךְ֙ (c/8269); בָּעֵ֣ת (b/6256); יֹאכֵ֔לוּ (398); בִּגְבוּרָ֖ה (b/1369); וְלֹ֥א (c/3808); בַשְּׁתִֽי (b/8358)."
+    },
+    {
+      "id": "orig.ECC.10.18",
+      "verseNumber": 18,
+      "text": "בַּעֲצַלְתַּ֖יִם יִמַּ֣ךְ הַמְּקָרֶ֑ה וּבְשִׁפְל֥וּת יָדַ֖יִם יִדְלֹ֥ף הַבָּֽיִת ׃ Lematy: בַּעֲצַלְתַּ֖יִם (b/6103); יִמַּ֣ךְ (4355); הַמְּקָרֶ֑ה (d/4746); וּבְשִׁפְל֥וּת (c/b/8220); יָדַ֖יִם (3027); יִדְלֹ֥ף (1811); הַבָּֽיִת (d/1004 b)."
+    },
+    {
+      "id": "orig.ECC.10.19",
+      "verseNumber": 19,
+      "text": "לִשְׂחוֹק֙ עֹשִׂ֣ים לֶ֔חֶם וְיַ֖יִן יְשַׂמַּ֣ח חַיִּ֑ים וְהַכֶּ֖סֶף יַעֲנֶ֥ה אֶת־הַכֹּֽל ׃ Lematy: לִשְׂחוֹק֙ (l/7814); עֹשִׂ֣ים (6213 a); לֶ֔חֶם (3899); וְיַ֖יִן (c/3196); יְשַׂמַּ֣ח (8055); חַיִּ֑ים (2416 e); וְהַכֶּ֖סֶף (c/d/3701); יַעֲנֶ֥ה (6030 b); אֶת (853); הַכֹּֽל (d/3605)."
+    },
+    {
+      "id": "orig.ECC.10.20",
+      "verseNumber": 20,
+      "text": "גַּ֣ם בְּמַדָּֽעֲךָ֗ מֶ֚לֶךְ אַל־תְּקַלֵּ֔ל וּבְחַדְרֵי֙ מִשְׁכָּ֣בְךָ֔ אַל־תְּקַלֵּ֖ל עָשִׁ֑יר כִּ֣י ע֤וֹף הַשָּׁמַ֨יִם֙ יוֹלִ֣יךְ אֶת־הַקּ֔וֹל וּבַ֥עַל הכנפים [qere: כְּנָפַ֖יִם] יַגֵּ֥יד דָּבָֽר ׃ Lematy: גַּ֣ם (1571); בְּמַדָּֽעֲךָ֗ (b/4093); מֶ֚לֶךְ (4428); אַל (408); תְּקַלֵּ֔ל (7043); וּבְחַדְרֵי֙ (c/b/2315); מִשְׁכָּ֣בְךָ֔ (4904); אַל (408); תְּקַלֵּ֖ל (7043); עָשִׁ֑יר (6223); כִּ֣י (3588 a); ע֤וֹף (5775); הַשָּׁמַ֨יִם֙ (d/8064); יוֹלִ֣יךְ (3212); אֶת (853); הַקּ֔וֹל (d/6963 a); וּבַ֥עַל (c/1167); הכנפים [qere: כְּנָפַ֖יִם] (d/3671; qere 3671); יַגֵּ֥יד (5046); דָּבָֽר (1697)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ECC.10",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: martwe muchy psujące olej wonnościarza i odrobina głupoty przeważająca mądrość i cześć, serce mędrca po prawicy i serce głupca po lewicy, głupiec na drodze pozbawiony rozumu i mówiący wszystkim, że jest głupcem, gniew władcy i nieopuszczanie swojego miejsca oraz łagodność odwracająca wielkie winy, zło pod słońcem jak błąd od władcy, głupota na wielkich wysokościach i bogaci siedzący nisko, słudzy na koniach i książęta idący pieszo jak słudzy, kopanie dołu i burzenie muru oraz wąż, przesuwanie kamieni i rąbanie drzewa, stępione żelazo i mądrość dająca przewagę powodzenia, wąż kąsający przed zaklęciem i władający językiem bez przewagi, słowa ust mądrego jako łaska i wargi głupca pochłaniające go samego, początek słów głupca jako głupota i koniec jako zgubne szaleństwo, głupiec mnożący słowa i człowiek niewiedzący, co będzie po nim, trud głupców wyczerpujący nieznającego drogi do miasta, biada ziemi, której król jest młodzieńcem, a książęta ucztują rano, szczęśliwa ziemia, której król jest synem szlachetnych, a książęta jedzą w porze właściwej dla pokrzepienia, a nie dla pijaństwa, lenistwo i zapadający się strop oraz opieszałość rąk i przeciekający dom, uczta dla radości, wino rozweselające życie i pieniądz odpowiadający na wszystko, zakaz przeklinania króla w myśli i bogatego w sypialni wobec ptaka niebieskiego ponoszącego głos i skrzydlatego donoszącego słowo.\n- זבובי מות יבאיש יביע שמן רוקח יקר מחכמה מכבוד סכלות מעט ׃ (werset pierwszy) oddano „Martwe muchy sprawiają, że olej wonnościarza cuchnie i kiśnie; odrobina głupoty przeważa mądrość i cześć.” — karta decyzji.\n- לב חכם לימינו ולב כסיל לשמאלו ׃ (werset drugi) oddano „Serce mędrca jest po jego prawicy, a serce głupca po jego lewicy.” — karta decyzji.\n- וגם־בדרך כשהסכל [qere: כשסכל] הלך לבו חסר ואמר לכל סכל הוא ׃ (werset trzeci) oddano „Także gdy głupiec idzie drogą, brakuje mu rozumu i mówi do wszystkich, że jest głupcem.” — karta decyzji.\n- אם־רוח המושל תעלה עליך מקומך אל־תנח כי מרפא יניח חטאים גדולים ׃ (werset czwarty) oddano „Jeśli gniew władcy podniesie się przeciw tobie, nie opuszczaj swojego miejsca, bo łagodność odwraca wielkie winy.” — karta decyzji.\n- יש רעה ראיתי תחת השמש כשגגה שיצא מלפני השליט ׃ (werset piąty) oddano „Jest zło, które widziałem pod słońcem, jak błąd wychodzący od władcy:” — karta decyzji.\n- נתן הסכל במרומים רבים ועשירים בשפל ישבו ׃ (werset szósty) oddano „głupota postawiona na wielkich wysokościach, a bogaci siedzą nisko.” — karta decyzji.\n- ראיתי עבדים על־סוסים ושרים הלכים כעבדים על־הארץ ׃ (werset siódmy) oddano „Widziałem sługi na koniach, a książąt idących pieszo jak słudzy po ziemi.” — karta decyzji.\n- חפר גומץ בו יפול ופרץ גדר ישכנו נחש ׃ (werset ósmy) oddano „Kto kopie dół, sam weń wpadnie, a kto burzy mur, tego ukąsi wąż.” — karta decyzji.\n- מסיע אבנים יעצב בהם בוקע עצים יסכן בם ׃ (werset dziewiąty) oddano „Kto przesuwa kamienie, przy nich dozna bólu; kto rąbie drzewo, naraża się przy nim na niebezpieczeństwo.” — karta decyzji.\n- אם־קהה הברזל והוא לא־פנים קלקל וחילים יגבר ויתרון הכשיר [qere: הכשר] חכמה ׃ (werset dziesiąty) oddano „Jeśli żelazo się stępi i ostrza się nie naostrzy, trzeba wytężyć siły; a mądrość daje przewagę powodzenia.” — karta decyzji.\n- אם־ישך הנחש בלוא־לחש ואין יתרון לבעל הלשון ׃ (werset jedenasty) oddano „Jeśli wąż ukąsi, zanim zostanie zaklęty, władający językiem nie ma przewagi.” — karta decyzji.\n- דברי פי־חכם חן ושפתות כסיל תבלענו ׃ (werset dwunasty) oddano „Słowa ust mądrego są łaską, a wargi głupca pochłaniają go samego.” — karta decyzji.\n- תחלת דברי־פיהו סכלות ואחרית פיהו הוללות רעה ׃ (werset trzynasty) oddano „Początek słów jego ust to głupota, a koniec jego ust to zgubne szaleństwo.” — karta decyzji.\n- והסכל ירבה דברים לא־ידע האדם מה־שיהיה ואשר יהיה מאחריו מי יגיד לו ׃ (werset czternasty) oddano „Głupiec mnoży słowa, a człowiek nie wie, co będzie; a co będzie po nim, kto mu powie?” — karta decyzji.\n- עמל הכסילים תיגענו אשר לא־ידע ללכת אל־עיר ׃ (werset piętnasty) oddano „Trud głupców wyczerpuje każdego z nich, bo nie wie, jak dojść do miasta.” — karta decyzji.\n- אי־לך ארץ שמלכך נער ושריך בבקר יאכלו ׃ (werset szesnasty) oddano „Biada ci, ziemio, której król jest młodzieńcem, a książęta ucztują rano!” — karta decyzji.\n- אשריך ארץ שמלכך בן־חורים ושריך בעת יאכלו בגבורה ולא בשתי ׃ (werset siedemnasty) oddano „Szczęśliwa jesteś, ziemio, której król jest synem szlachetnych, a książęta jedzą w porze właściwej, dla pokrzepienia, a nie dla pijaństwa!” — karta decyzji.\n- בעצלתים ימך המקרה ובשפלות ידים ידלף הבית ׃ (werset osiemnasty) oddano „Przez lenistwo zapada się strop, a przez opieszałość rąk przecieka dom.” — karta decyzji.\n- לשחוק עשים לחם ויין ישמח חיים והכסף יענה את־הכל ׃ (werset dziewiętnasty) oddano „Dla radości przygotowują ucztę, a wino rozwesela życie; pieniądz zaś odpowiada na wszystko.” — karta decyzji.\n- גם במדעך מלך אל־תקלל ובחדרי משכבך אל־תקלל עשיר כי עוף השמים יוליך את־הקול ובעל הכנפים [qere: כנפים] יגיד דבר ׃ (werset dwudziesty) oddano „Nawet w myśli nie przeklinaj króla, a w swojej sypialni nie przeklinaj bogatego, bo ptak niebieski poniesie głos, a skrzydlaty doniesie słowo.” — karta decyzji.\n- Rozdział zestawia odrobinę głupoty psującą mądrość i cześć z odwróconym porządkiem władzy, niebezpieczeństwami pracy, ustami mądrego i głupca oraz ziemią pod młodzieńcem i ziemią szczęśliwą pod synem szlachetnych. Imię JHWH nie występuje; Bóg z אֱלֹהִים nie występuje; חֶסֶד nie występuje; אַשְׁרֵי występuje jeden raz w formie אַשְׁרֵיךְ w wersecie siedemnastym; zapisy ketiw/qere w wersetach trzecim, dziesiątym i dwudziestym.\n- Ketiw/qere כשהסכל / כְּשֶׁסָּכָ֥ל (werset trzeci): Przekład za qere — osobna karta YELLOW.\n- Ketiw/qere הכשיר / הַכְשֵׁ֖ר (werset dziesiąty): Przekład za qere — osobna karta YELLOW.\n- Ketiw/qere הכנפים / כְּנָפַ֖יִם (werset dwudziesty): Przekład za qere — osobna karta YELLOW.\n- אַשְׁרֵיךְ (werset siedemnasty): oddano „Szczęśliwa jesteś” — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Martwe muchy sprawiają, że olej wonnoś… (werset pierwszy)\nPropozycja: „Martwe muchy sprawiają, że olej wonnościarza cuchnie i kiśnie; odrobina głupoty przeważa mądrość i cześć.” (rekomenduję). Alternatywa: „Muchy martwe olej maściarza cuchnącym i kiśniejącym czynią; trochę głupoty mądrość i cześć przeważa.”. Uzasadnienie: זבובי מות יבאיש יביע שמן רוקח יקר מחכמה מכבוד סכלות מעט ׃. Status: YELLOW.\n\n### YELLOW 2 — Serce mędrca jest po jego prawicy, a s… (werset drugi)\nPropozycja: „Serce mędrca jest po jego prawicy, a serce głupca po jego lewicy.” (rekomenduję). Alternatywa: „Mędrca serce ku prawicy jego, głupca serce ku lewicy jego.”. Uzasadnienie: לב חכם לימינו ולב כסיל לשמאלו ׃. Status: YELLOW.\n\n### YELLOW 3 — Także gdy głupiec idzie drogą, brakuje… (werset trzeci)\nPropozycja: „Także gdy głupiec idzie drogą, brakuje mu rozumu i mówi do wszystkich, że jest głupcem.” (rekomenduję). Alternatywa: „I gdy drogą głupiec idzie, rozumu mu brak, a wszystkim mówi, że głupcem jest.”. Uzasadnienie: וגם־בדרך כשהסכל [qere: כשסכל] הלך לבו חסר ואמר לכל סכל הוא ׃. Status: YELLOW.\n\n### YELLOW 4 — Jeśli gniew władcy podniesie się przec… (werset czwarty)\nPropozycja: „Jeśli gniew władcy podniesie się przeciw tobie, nie opuszczaj swojego miejsca, bo łagodność odwraca wielkie winy.” (rekomenduję). Alternatywa: „Gdy duch władcy przeciw tobie się podniesie, miejsca swego nie opuszczaj, bo spokój wielkie grzechy ucisza.”. Uzasadnienie: אם־רוח המושל תעלה עליך מקומך אל־תנח כי מרפא יניח חטאים גדולים ׃. Status: YELLOW.\n\n### YELLOW 5 — Jest zło, które widziałem pod słońcem,… (werset piąty)\nPropozycja: „Jest zło, które widziałem pod słońcem, jak błąd wychodzący od władcy:” (rekomenduję). Alternatywa: „Zło jest, które pod słońcem widziałem, niby pomyłka od władcy wychodząca:”. Uzasadnienie: יש רעה ראיתי תחת השמש כשגגה שיצא מלפני השליט ׃. Status: YELLOW.\n\n### YELLOW 6 — głupota postawiona na wielkich wysokoś… (werset szósty)\nPropozycja: „głupota postawiona na wielkich wysokościach, a bogaci siedzą nisko.” (rekomenduję). Alternatywa: „głupota na wysokościach wielkich postawiona, bogaci zaś nisko siedzą.”. Uzasadnienie: נתן הסכל במרומים רבים ועשירים בשפל ישבו ׃. Status: YELLOW.\n\n### YELLOW 7 — Widziałem sługi na koniach, a książąt… (werset siódmy)\nPropozycja: „Widziałem sługi na koniach, a książąt idących pieszo jak słudzy po ziemi.” (rekomenduję). Alternatywa: „Sługi na koniach widziałem, książąt zaś pieszo jak sługi po ziemi chodzących.”. Uzasadnienie: ראיתי עבדים על־סוסים ושרים הלכים כעבדים על־הארץ ׃. Status: YELLOW.\n\n### YELLOW 8 — Kto kopie dół, sam weń wpadnie, a kto… (werset ósmy)\nPropozycja: „Kto kopie dół, sam weń wpadnie, a kto burzy mur, tego ukąsi wąż.” (rekomenduję). Alternatywa: „Dół kopiącemu samemu weń wpaść, mur burzącego wąż ukąsi.”. Uzasadnienie: חפר גומץ בו יפול ופרץ גדר ישכנו נחש ׃. Status: YELLOW.\n\n### YELLOW 9 — Kto przesuwa kamienie, przy nich dozna… (werset dziewiąty)\nPropozycja: „Kto przesuwa kamienie, przy nich dozna bólu; kto rąbie drzewo, naraża się przy nim na niebezpieczeństwo.” (rekomenduję). Alternatywa: „Kamienie przesuwający przy nich boleje, drzewo rąbiący przy nim zagrożony.”. Uzasadnienie: מסיע אבנים יעצב בהם בוקע עצים יסכן בם ׃. Status: YELLOW.\n\n### YELLOW 10 — Jeśli żelazo się stępi i ostrza się ni… (werset dziesiąty)\nPropozycja: „Jeśli żelazo się stępi i ostrza się nie naostrzy, trzeba wytężyć siły; a mądrość daje przewagę powodzenia.” (rekomenduję). Alternatywa: „Gdy żelazo stępione, a ostrza nie naostrzono, sił natężyć trzeba; przewagę powodzenia mądrość daje.”. Uzasadnienie: אם־קהה הברזל והוא לא־פנים קלקל וחילים יגבר ויתרון הכשיר [qere: הכשר] חכמה ׃. Status: YELLOW.\n\n### YELLOW 11 — Jeśli wąż ukąsi, zanim zostanie zaklęt… (werset jedenasty)\nPropozycja: „Jeśli wąż ukąsi, zanim zostanie zaklęty, władający językiem nie ma przewagi.” (rekomenduję). Alternatywa: „Gdy wąż przed zaklęciem ukąsi, przewagi zaklinacz nie ma.”. Uzasadnienie: אם־ישך הנחש בלוא־לחש ואין יתרון לבעל הלשון ׃. Status: YELLOW.\n\n### YELLOW 12 — Słowa ust mądrego są łaską, a wargi gł… (werset dwunasty)\nPropozycja: „Słowa ust mądrego są łaską, a wargi głupca pochłaniają go samego.” (rekomenduję). Alternatywa: „Słowa ust mędrca łaską są, wargi głupca jego samego pochłaniają.”. Uzasadnienie: דברי פי־חכם חן ושפתות כסיל תבלענו ׃. Status: YELLOW.\n\n### YELLOW 13 — Początek słów jego ust to głupota, a k… (werset trzynasty)\nPropozycja: „Początek słów jego ust to głupota, a koniec jego ust to zgubne szaleństwo.” (rekomenduję). Alternatywa: „Początek słów ust jego głupotą, koniec ust jego szaleństwem zgubnym.”. Uzasadnienie: תחלת דברי־פיהו סכלות ואחרית פיהו הוללות רעה ׃. Status: YELLOW.\n\n### YELLOW 14 — Głupiec mnoży słowa, a człowiek nie wi… (werset czternasty)\nPropozycja: „Głupiec mnoży słowa, a człowiek nie wie, co będzie; a co będzie po nim, kto mu powie?” (rekomenduję). Alternatywa: „Słów głupiec mnoży, człowiek zaś nie wie, co będzie, a co po nim będzie, któż mu oznajmi?”. Uzasadnienie: והסכל ירבה דברים לא־ידע האדם מה־שיהיה ואשר יהיה מאחריו מי יגיד לו ׃. Status: YELLOW.\n\n### YELLOW 15 — Trud głupców wyczerpuje każdego z nich… (werset piętnasty)\nPropozycja: „Trud głupców wyczerpuje każdego z nich, bo nie wie, jak dojść do miasta.” (rekomenduję). Alternatywa: „Trud głupców każdego z nich męczy, który drogi do miasta nie zna.”. Uzasadnienie: עמל הכסילים תיגענו אשר לא־ידע ללכת אל־עיר ׃. Status: YELLOW.\n\n### YELLOW 16 — Biada ci, ziemio, której król jest mło… (werset szesnasty)\nPropozycja: „Biada ci, ziemio, której król jest młodzieńcem, a książęta ucztują rano!” (rekomenduję). Alternatywa: „Biada tobie, ziemio, której królem młodzieniec, a książęta rano ucztują!”. Uzasadnienie: אי־לך ארץ שמלכך נער ושריך בבקר יאכלו ׃. Status: YELLOW.\n\n### YELLOW 17 — Szczęśliwa jesteś, ziemio, której król… (werset siedemnasty)\nPropozycja: „Szczęśliwa jesteś, ziemio, której król jest synem szlachetnych, a książęta jedzą w porze właściwej, dla pokrzepienia, a nie dla pijaństwa!” (rekomenduję). Alternatywa: „Szczęśliwaś, ziemio, której królem syn szlachetnych, a książęta w porze jedzą, ku mocy, nie ku pijaństwu!”. Uzasadnienie: אשריך ארץ שמלכך בן־חורים ושריך בעת יאכלו בגבורה ולא בשתי ׃. Status: YELLOW.\n\n### YELLOW 18 — Przez lenistwo zapada się strop, a prz… (werset osiemnasty)\nPropozycja: „Przez lenistwo zapada się strop, a przez opieszałość rąk przecieka dom.” (rekomenduję). Alternatywa: „Z lenistwa strop się ugina, z opieszałości rąk dom przecieka.”. Uzasadnienie: בעצלתים ימך המקרה ובשפלות ידים ידלף הבית ׃. Status: YELLOW.\n\n### YELLOW 19 — Dla radości przygotowują ucztę, a wino… (werset dziewiętnasty)\nPropozycja: „Dla radości przygotowują ucztę, a wino rozwesela życie; pieniądz zaś odpowiada na wszystko.” (rekomenduję). Alternatywa: „Ku śmiechowi ucztę czynią, wino życie rozwesela, a srebro na wszystko odpowiada.”. Uzasadnienie: לשחוק עשים לחם ויין ישמח חיים והכסף יענה את־הכל ׃. Status: YELLOW.\n\n### YELLOW 20 — Nawet w myśli nie przeklinaj króla, a… (werset dwudziesty)\nPropozycja: „Nawet w myśli nie przeklinaj króla, a w swojej sypialni nie przeklinaj bogatego, bo ptak niebieski poniesie głos, a skrzydlaty doniesie słowo.” (rekomenduję). Alternatywa: „I w myśli króla nie przeklinaj, i w sypialni bogatego nie przeklinaj, bo ptak niebios głos poniesie, a skrzydlaty słowo doniesie.”. Uzasadnienie: גם במדעך מלך אל־תקלל ובחדרי משכבך אל־תקלל עשיר כי עוף השמים יוליך את־הקול ובעל הכנפים [qere: כנפים] יגיד דבר ׃. Status: YELLOW.\n\n### YELLOW 21 — אַשְׁרֵיךְ (werset siedemnasty)\nPropozycja: אַשְׁרֵיךְ oddane „Szczęśliwa jesteś, ziemio” (rekomenduję). Alternatywa: „Błogosławiona jesteś, ziemio”. Uzasadnienie: אַשְׁרֵי (lemat Strong 835) z sufiksem drugiej osoby liczby pojedynczej rodzaju żeńskiego, skierowane do ziemi; zasada BCC: אַשְׁרֵי jako szczęśliwy/szczęśliwi, tu w formie żeńskiej „szczęśliwa”. Status: YELLOW.\n\n### YELLOW 22 — Ketiw/qere כשהסכל / כְּשֶׁסָּכָ֥ל (werset trzeci)\nPropozycja: Przekład za qere כְּשֶׁסָּכָ֥ל: „gdy głupiec idzie drogą” (rekomenduję). Alternatywa: za ketiw כשהסכל: „jak ten głupiec idzie drogą”. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 23 — Ketiw/qere הכשיר / הַכְשֵׁ֖ר (werset dziesiąty)\nPropozycja: Przekład za qere הַכְשֵׁ֖ר: „mądrość daje przewagę powodzenia” (rekomenduję). Alternatywa: za ketiw הכשיר: „przewaga jest jak powodzenie mądrości”. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 24 — Ketiw/qere הכנפים / כְּנָפַ֖יִם (werset dwudziesty)\nPropozycja: Przekład za qere כְּנָפַ֖יִם: „a skrzydlaty doniesie słowo” (rekomenduję). Alternatywa: za ketiw הכנפים: „a władający skrzydłami doniesie słowo”. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset trzeci ketiw כשהסכל / qere כְּשֶׁסָּכָ֥ל; werset dziesiąty ketiw הכשיר / qere הַכְשֵׁ֖ר; werset dwudziesty ketiw הכנפים / qere כְּנָפַ֖יִם; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ECC.10",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nOdrobina głupoty potrafi zepsuć olej wonnościarza, a głupota wyniesiona na wysokości odwraca porządek ziemi; tym bardziej liczy się łagodność wobec gniewu władcy, mądrość przy stępionym żelazie i słowa łaski zamiast warg, które pochłaniają samego mówiącego. Szczęśliwa ziemia ma władców jedzących w porze właściwej, dla pokrzepienia, a nie dla pijaństwa.\n\nPytania: Czy moja odrobina głupoty nie psuje dobra? Czy wobec gniewu zostaję na swoim miejscu z łagodnością? Czy moje słowa są łaską, a nie sidłem na mnie samego?\n\nGest na dziś: Zatrzymaj się dziś przed jednym pochopnym słowem, naostrz jedno narzędzie przed pracą i powiedz komuś słowo łaski.\n\nModlitwa: Boże, daj mi serce mędrca po prawicy, łagodność wobec gniewu i usta pełne łaski; strzeż mnie przed głupotą, która psuje wiele dobra. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

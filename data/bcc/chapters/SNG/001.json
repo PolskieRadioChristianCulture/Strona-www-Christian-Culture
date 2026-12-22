@@ -1,0 +1,304 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "SNG",
+  "slug": "piesn-nad-piesniami",
+  "bookName": "Pieśń nad Pieśniami",
+  "shortRef": "Pnp 1",
+  "chapter": 1,
+  "chapterTitle": "Pieśń nad Pieśniami — Rozdział 1",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.51.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ECC10-ECC12-SNG1-SNG7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/piesn-nad-piesniami/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Tytuł pieśni",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Pocałunki, wonne oleje i komnaty króla",
+      "startVerse": 2,
+      "endVerse": 4
+    },
+    {
+      "title": "Czarna i piękna, winnice i południe",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Odpowiedź do najpiękniejszej wśród kobiet",
+      "startVerse": 8,
+      "endVerse": 8
+    },
+    {
+      "title": "Klacz faraona i ozdoby przyjaciółki",
+      "startVerse": 9,
+      "endVerse": 11
+    },
+    {
+      "title": "Nard, mirra i kiść henny",
+      "startVerse": 12,
+      "endVerse": 14
+    },
+    {
+      "title": "Piękna przyjaciółka, piękny ukochany i dom z cedrów",
+      "startVerse": 15,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "SNG.1.1",
+      "number": 1,
+      "text": "Pieśń nad pieśniami, która jest Salomona.",
+      "sourceRefs": [
+        "orig.SNG.1.1"
+      ]
+    },
+    {
+      "id": "SNG.1.2",
+      "number": 2,
+      "text": "Niech mnie pocałuje pocałunkami swoich ust, bo twoja miłość jest lepsza niż wino.",
+      "sourceRefs": [
+        "orig.SNG.1.2"
+      ]
+    },
+    {
+      "id": "SNG.1.3",
+      "number": 3,
+      "text": "Twoje oleje są wonne i dobre; twoje imię jest jak rozlany olej, dlatego dziewczęta cię kochają.",
+      "sourceRefs": [
+        "orig.SNG.1.3"
+      ]
+    },
+    {
+      "id": "SNG.1.4",
+      "number": 4,
+      "text": "Pociągnij mnie za sobą, pobiegniemy; król wprowadził mnie do swoich komnat. Będziemy się radować i cieszyć tobą, będziemy wspominać twoją miłość bardziej niż wino; słusznie cię kochają.",
+      "sourceRefs": [
+        "orig.SNG.1.4"
+      ]
+    },
+    {
+      "id": "SNG.1.5",
+      "number": 5,
+      "text": "Czarna jestem i piękna, córki Jerozolimy, jak namioty Kedaru, jak zasłony Salomona.",
+      "sourceRefs": [
+        "orig.SNG.1.5"
+      ]
+    },
+    {
+      "id": "SNG.1.6",
+      "number": 6,
+      "text": "Nie patrzcie na mnie, że jestem śniada, bo słońce mnie opaliło; synowie mojej matki rozgniewali się na mnie, ustanowili mnie stróżką winnic, a mojej własnej winnicy nie ustrzegłam.",
+      "sourceRefs": [
+        "orig.SNG.1.6"
+      ]
+    },
+    {
+      "id": "SNG.1.7",
+      "number": 7,
+      "text": "Powiedz mi, ty, którego miłuje moja dusza, gdzie pasiesz, gdzie dajesz odpoczynek w południe; dlaczego miałabym być jak zakwefiona przy stadach twoich towarzyszy?",
+      "sourceRefs": [
+        "orig.SNG.1.7"
+      ]
+    },
+    {
+      "id": "SNG.1.8",
+      "number": 8,
+      "text": "Jeśli nie wiesz, najpiękniejsza wśród kobiet, wyjdź śladami trzody i paś swoje koźlątka przy siedzibach pasterzy.",
+      "sourceRefs": [
+        "orig.SNG.1.8"
+      ]
+    },
+    {
+      "id": "SNG.1.9",
+      "number": 9,
+      "text": "Do mojej klaczy w zaprzęgach faraona przyrównałem cię, przyjaciółko moja.",
+      "sourceRefs": [
+        "orig.SNG.1.9"
+      ]
+    },
+    {
+      "id": "SNG.1.10",
+      "number": 10,
+      "text": "Piękne są twoje policzki wśród ozdób, twoja szyja wśród sznurów korali.",
+      "sourceRefs": [
+        "orig.SNG.1.10"
+      ]
+    },
+    {
+      "id": "SNG.1.11",
+      "number": 11,
+      "text": "Złote ozdoby zrobimy ci ze srebrnymi kropkami.",
+      "sourceRefs": [
+        "orig.SNG.1.11"
+      ]
+    },
+    {
+      "id": "SNG.1.12",
+      "number": 12,
+      "text": "Gdy król był przy swoim stole, mój nard roztoczył swoją woń.",
+      "sourceRefs": [
+        "orig.SNG.1.12"
+      ]
+    },
+    {
+      "id": "SNG.1.13",
+      "number": 13,
+      "text": "Mój ukochany jest dla mnie woreczkiem mirry, nocującym między moimi piersiami.",
+      "sourceRefs": [
+        "orig.SNG.1.13"
+      ]
+    },
+    {
+      "id": "SNG.1.14",
+      "number": 14,
+      "text": "Mój ukochany jest dla mnie kiścią henny w winnicach En-Gedi.",
+      "sourceRefs": [
+        "orig.SNG.1.14"
+      ]
+    },
+    {
+      "id": "SNG.1.15",
+      "number": 15,
+      "text": "Oto jesteś piękna, przyjaciółko moja, oto jesteś piękna; twoje oczy są jak gołębice.",
+      "sourceRefs": [
+        "orig.SNG.1.15"
+      ]
+    },
+    {
+      "id": "SNG.1.16",
+      "number": 16,
+      "text": "Oto jesteś piękny, mój ukochany, także miły; także nasze łoże jest zielone.",
+      "sourceRefs": [
+        "orig.SNG.1.16"
+      ]
+    },
+    {
+      "id": "SNG.1.17",
+      "number": 17,
+      "text": "Belki naszych domów są cedrowe, nasze krokwie cyprysowe.",
+      "sourceRefs": [
+        "orig.SNG.1.17"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.SNG.1.1",
+      "verseNumber": 1,
+      "text": "שִׁ֥יר הַשִּׁירִ֖ים אֲשֶׁ֥ר לִשְׁלֹמֹֽה ׃ Lematy: שִׁ֥יר (7892 a); הַשִּׁירִ֖ים (d/7892 a); אֲשֶׁ֥ר (834 a); לִשְׁלֹמֹֽה (l/8010)."
+    },
+    {
+      "id": "orig.SNG.1.2",
+      "verseNumber": 2,
+      "text": "יִשָּׁקֵ֨נִי֙ מִנְּשִׁיק֣וֹת פִּ֔יהוּ כִּֽי־טוֹבִ֥ים דֹּדֶ֖יךָ מִיָּֽיִן ׃ Lematy: יִשָּׁקֵ֨נִי֙ (5401 a); מִנְּשִׁיק֣וֹת (m/5390); פִּ֔יהוּ (6310); כִּֽי (3588 a); טוֹבִ֥ים (2896 a); דֹּדֶ֖יךָ (1730); מִיָּֽיִן (m/3196)."
+    },
+    {
+      "id": "orig.SNG.1.3",
+      "verseNumber": 3,
+      "text": "לְרֵ֨יחַ֙ שְׁמָנֶ֣יךָ טוֹבִ֔ים שֶׁ֖מֶן תּוּרַ֣ק שְׁמֶ֑ךָ עַל־כֵּ֖ן עֲלָמ֥וֹת אֲהֵבֽוּךָ ׃ Lematy: לְרֵ֨יחַ֙ (l/7381); שְׁמָנֶ֣יךָ (8081); טוֹבִ֔ים (2896 a); שֶׁ֖מֶן (8081); תּוּרַ֣ק (7324); שְׁמֶ֑ךָ (8034); עַל (5921 a); כֵּ֖ן (3651 c); עֲלָמ֥וֹת (5959); אֲהֵבֽוּךָ (157)."
+    },
+    {
+      "id": "orig.SNG.1.4",
+      "verseNumber": 4,
+      "text": "מָשְׁכֵ֖נִי אַחֲרֶ֣יךָ נָּר֑וּצָה הֱבִיאַ֨נִי הַמֶּ֜לֶךְ חֲדָרָ֗יו נָגִ֤ילָה וְנִשְׂמְחָה֙ בָּ֔ךְ נַזְכִּ֤ירָה דֹדֶ֨יךָ֙ מִיַּ֔יִן מֵישָׁרִ֖ים אֲהֵבֽוּךָ ׃ ס Lematy: מָשְׁכֵ֖נִי (4900); אַחֲרֶ֣יךָ (310 a); נָּר֑וּצָה (7323); הֱבִיאַ֨נִי (935); הַמֶּ֜לֶךְ (d/4428); חֲדָרָ֗יו (2315); נָגִ֤ילָה (1523); וְנִשְׂמְחָה֙ (c/8055); בָּ֔ךְ (b); נַזְכִּ֤ירָה (2142); דֹדֶ֨יךָ֙ (1730); מִיַּ֔יִן (m/3196); מֵישָׁרִ֖ים (4339); אֲהֵבֽוּךָ (157)."
+    },
+    {
+      "id": "orig.SNG.1.5",
+      "verseNumber": 5,
+      "text": "שְׁחוֹרָ֤ה אֲנִי֙ וְֽנָאוָ֔ה בְּנ֖וֹת יְרוּשָׁלִָ֑ם כְּאָהֳלֵ֣י קֵדָ֔ר כִּירִיע֖וֹת שְׁלֹמֹֽה ׃ Lematy: שְׁחוֹרָ֤ה (7838); אֲנִי֙ (589); וְֽנָאוָ֔ה (c/5000); בְּנ֖וֹת (1323); יְרוּשָׁלִָ֑ם (3389); כְּאָהֳלֵ֣י (k/168); קֵדָ֔ר (6938); כִּירִיע֖וֹת (k/3407); שְׁלֹמֹֽה (8010)."
+    },
+    {
+      "id": "orig.SNG.1.6",
+      "verseNumber": 6,
+      "text": "אַל־תִּרְא֨וּנִי֙ שֶׁאֲנִ֣י שְׁחַרְחֹ֔רֶת שֶׁשֱּׁזָפַ֖תְנִי הַשָּׁ֑מֶשׁ בְּנֵ֧י אִמִּ֣י נִֽחֲרוּ־בִ֗י שָׂמֻ֨נִי֙ נֹטֵרָ֣ה אֶת־הַכְּרָמִ֔ים כַּרְמִ֥י שֶׁלִּ֖י לֹ֥א נָטָֽרְתִּי ׃ Lematy: אַל (408); תִּרְא֨וּנִי֙ (7200); שֶׁאֲנִ֣י (s/589); שְׁחַרְחֹ֔רֶת (7840); שֶׁשֱּׁזָפַ֖תְנִי (s/7805); הַשָּׁ֑מֶשׁ (d/8121); בְּנֵ֧י (1121 a); אִמִּ֣י (517); נִֽחֲרוּ (2787); בִ֗י (b); שָׂמֻ֨נִי֙ (7760 a); נֹטֵרָ֣ה (5201); אֶת (853); הַכְּרָמִ֔ים (d/3754); כַּרְמִ֥י (3754); שֶׁלִּ֖י (s/l); לֹ֥א (3808); נָטָֽרְתִּי (5201)."
+    },
+    {
+      "id": "orig.SNG.1.7",
+      "verseNumber": 7,
+      "text": "הַגִּ֣ידָה לִּ֗י שֶׁ֤אָהֲבָה֙ נַפְשִׁ֔י אֵיכָ֣ה תִרְעֶ֔ה אֵיכָ֖ה תַּרְבִּ֣יץ בַּֽצָּהֳרָ֑יִם שַׁלָּמָ֤ה אֶֽהְיֶה֙ כְּעֹ֣טְיָ֔ה עַ֖ל עֶדְרֵ֥י חֲבֵרֶֽיךָ ׃ Lematy: הַגִּ֣ידָה (5046); לִּ֗י (l); שֶׁ֤אָהֲבָה֙ (s/157); נַפְשִׁ֔י (5315); אֵיכָ֣ה (349 b); תִרְעֶ֔ה (7462 b); אֵיכָ֖ה (349 b); תַּרְבִּ֣יץ (7257); בַּֽצָּהֳרָ֑יִם (b/6672 a); שַׁלָּמָ֤ה (s/l/4100); אֶֽהְיֶה֙ (1961); כְּעֹ֣טְיָ֔ה (k/5844 a); עַ֖ל (5921 a); עֶדְרֵ֥י (5739); חֲבֵרֶֽיךָ (2270)."
+    },
+    {
+      "id": "orig.SNG.1.8",
+      "verseNumber": 8,
+      "text": "אִם־לֹ֤א תֵדְעִי֙ לָ֔ךְ הַיָּפָ֖ה בַּנָּשִׁ֑ים צְֽאִי־לָ֞ךְ בְּעִקְבֵ֣י הַצֹּ֗אן וּרְעִי֙ אֶת־גְּדִיֹּתַ֔יִךְ עַ֖ל מִשְׁכְּנ֥וֹת הָרֹעִֽים ׃ ס Lematy: אִם (518 a); לֹ֤א (3808); תֵדְעִי֙ (3045); לָ֔ךְ (l); הַיָּפָ֖ה (d/3303); בַּנָּשִׁ֑ים (b/802); צְֽאִי (3318); לָ֞ךְ (l); בְּעִקְבֵ֣י (b/6119); הַצֹּ֗אן (d/6629); וּרְעִי֙ (c/7462 b); אֶת (853); גְּדִיֹּתַ֔יִךְ (1429); עַ֖ל (5921 a); מִשְׁכְּנ֥וֹת (4908); הָרֹעִֽים (d/7462 b)."
+    },
+    {
+      "id": "orig.SNG.1.9",
+      "verseNumber": 9,
+      "text": "לְסֻסָתִי֙ בְּרִכְבֵ֣י פַרְעֹ֔ה דִּמִּיתִ֖יךְ רַעְיָתִֽי ׃ Lematy: לְסֻסָתִי֙ (l/5484); בְּרִכְבֵ֣י (b/7393); פַרְעֹ֔ה (6547); דִּמִּיתִ֖יךְ (1819); רַעְיָתִֽי (7474)."
+    },
+    {
+      "id": "orig.SNG.1.10",
+      "verseNumber": 10,
+      "text": "נָאו֤וּ לְחָיַ֨יִךְ֙ בַּתֹּרִ֔ים צַוָּארֵ֖ךְ בַּחֲרוּזִֽים ׃ Lematy: נָאו֤וּ (4998); לְחָיַ֨יִךְ֙ (3895); בַּתֹּרִ֔ים (b/8447); צַוָּארֵ֖ךְ (6677 a); בַּחֲרוּזִֽים (b/2737)."
+    },
+    {
+      "id": "orig.SNG.1.11",
+      "verseNumber": 11,
+      "text": "תּוֹרֵ֤י זָהָב֙ נַעֲשֶׂה־לָּ֔ךְ עִ֖ם נְקֻדּ֥וֹת הַכָּֽסֶף ׃ Lematy: תּוֹרֵ֤י (8447); זָהָב֙ (2091); נַעֲשֶׂה (6213 a); לָּ֔ךְ (l); עִ֖ם (5973 a); נְקֻדּ֥וֹת (5351); הַכָּֽסֶף (d/3701)."
+    },
+    {
+      "id": "orig.SNG.1.12",
+      "verseNumber": 12,
+      "text": "עַד־שֶׁ֤הַמֶּ֨לֶךְ֙ בִּמְסִבּ֔וֹ נִרְדִּ֖י נָתַ֥ן רֵיחֽוֹ ׃ Lematy: עַד (5704); שֶׁ֤הַמֶּ֨לֶךְ֙ (s/d/4428); בִּמְסִבּ֔וֹ (b/4524); נִרְדִּ֖י (5373); נָתַ֥ן (5414); רֵיחֽוֹ (7381)."
+    },
+    {
+      "id": "orig.SNG.1.13",
+      "verseNumber": 13,
+      "text": "צְר֨וֹר הַמֹּ֤ר ׀ דּוֹדִי֙ לִ֔י בֵּ֥ין שָׁדַ֖י יָלִֽין ׃ Lematy: צְר֨וֹר (6872 a); הַמֹּ֤ר (d/4753); דּוֹדִי֙ (1730); לִ֔י (l); בֵּ֥ין (996); שָׁדַ֖י (7699 a); יָלִֽין (3885 a)."
+    },
+    {
+      "id": "orig.SNG.1.14",
+      "verseNumber": 14,
+      "text": "אֶשְׁכֹּ֨ל הַכֹּ֤פֶר ׀ דּוֹדִי֙ לִ֔י בְּכַרְמֵ֖י עֵ֥ין גֶּֽדִי ׃ ס Lematy: אֶשְׁכֹּ֨ל (811); הַכֹּ֤פֶר (d/3724 c); דּוֹדִי֙ (1730); לִ֔י (l); בְּכַרְמֵ֖י (b/3754); עֵ֥ין (5872+); גֶּֽדִי (5872)."
+    },
+    {
+      "id": "orig.SNG.1.15",
+      "verseNumber": 15,
+      "text": "הִנָּ֤ךְ יָפָה֙ רַעְיָתִ֔י הִנָּ֥ךְ יָפָ֖ה עֵינַ֥יִךְ יוֹנִֽים ׃ Lematy: הִנָּ֤ךְ (2005); יָפָה֙ (3303); רַעְיָתִ֔י (7474); הִנָּ֥ךְ (2005); יָפָ֖ה (3303); עֵינַ֥יִךְ (5869 a); יוֹנִֽים (3123)."
+    },
+    {
+      "id": "orig.SNG.1.16",
+      "verseNumber": 16,
+      "text": "הִנְּךָ֨ יָפֶ֤ה דוֹדִי֙ אַ֣ף נָעִ֔ים אַף־עַרְשֵׂ֖נוּ רַעֲנָנָֽה ׃ Lematy: הִנְּךָ֨ (2005); יָפֶ֤ה (3303); דוֹדִי֙ (1730); אַ֣ף (637); נָעִ֔ים (5273 a); אַף (637); עַרְשֵׂ֖נוּ (6210); רַעֲנָנָֽה (7488 b)."
+    },
+    {
+      "id": "orig.SNG.1.17",
+      "verseNumber": 17,
+      "text": "קֹר֤וֹת בָּתֵּ֨ינוּ֙ אֲרָזִ֔ים רחיטנו [qere: רַהִיטֵ֖נוּ] בְּרוֹתִֽים ׃ Lematy: קֹר֤וֹת (6982); בָּתֵּ֨ינוּ֙ (1004 b); אֲרָזִ֔ים (730); רחיטנו [qere: רַהִיטֵ֖נוּ] (7351; qere 7351); בְּרוֹתִֽים (1266)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.SNG.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: tytuł pieśni, która jest Salomona, pocałunki ust i miłość lepsza od wina, wonne oleje i imię jak rozlany olej oraz miłość dziewcząt, pociągnięcie za ukochanym, król wprowadzający do swoich komnat, radość i wspominanie miłości bardziej niż wina, czarna i piękna wobec córek Jerozolimy jak namioty Kedaru i zasłony Salomona, śniada skóra opalona przez słońce, gniew synów matki i strzeżenie winnic bez ustrzeżenia własnej winnicy, pytanie do ukochanego duszy o pasienie i odpoczynek w południe oraz lęk przed byciem jak zakwefiona przy stadach towarzyszy, odpowiedź do najpiękniejszej wśród kobiet, by poszła śladami trzody i pasła koźlątka przy siedzibach pasterzy, przyrównanie przyjaciółki do klaczy w zaprzęgach faraona, piękne policzki wśród ozdób i szyja wśród sznurów, złote ozdoby ze srebrnymi kropkami, król przy swoim stole i nard roztaczający woń, ukochany jako woreczek mirry nocujący między piersiami i jako kiść henny w winnicach En-Gedi, piękna przyjaciółka o oczach jak gołębice, piękny i miły ukochany, zielone łoże oraz cedrowe belki domów i cyprysowe krokwie.\n- שיר השירים אשר לשלמה ׃ (werset pierwszy) oddano „Pieśń nad pieśniami, która jest Salomona.” — karta decyzji.\n- ישקני מנשיקות פיהו כי־טובים דדיך מיין ׃ (werset drugi) oddano „Niech mnie pocałuje pocałunkami swoich ust, bo twoja miłość jest lepsza niż wino.” — karta decyzji.\n- לריח שמניך טובים שמן תורק שמך על־כן עלמות אהבוך ׃ (werset trzeci) oddano „Twoje oleje są wonne i dobre; twoje imię jest jak rozlany olej, dlatego dziewczęta cię kochają.” — karta decyzji.\n- משכני אחריך נרוצה הביאני המלך חדריו נגילה ונשמחה בך נזכירה דדיך מיין מישרים אהבוך ׃ ס (werset czwarty) oddano „Pociągnij mnie za sobą, pobiegniemy; król wprowadził mnie do swoich komnat. Będziemy się radować i cieszyć tobą, będziemy wspominać twoją miłość bardziej niż wino; słusznie cię kochają.” — karta decyzji.\n- שחורה אני ונאוה בנות ירושלם כאהלי קדר כיריעות שלמה ׃ (werset piąty) oddano „Czarna jestem i piękna, córki Jerozolimy, jak namioty Kedaru, jak zasłony Salomona.” — karta decyzji.\n- אל־תראוני שאני שחרחרת ששזפתני השמש בני אמי נחרו־בי שמני נטרה את־הכרמים כרמי שלי לא נטרתי ׃ (werset szósty) oddano „Nie patrzcie na mnie, że jestem śniada, bo słońce mnie opaliło; synowie mojej matki rozgniewali się na mnie, ustanowili mnie stróżką winnic, a mojej własnej winnicy nie ustrzegłam.” — karta decyzji.\n- הגידה לי שאהבה נפשי איכה תרעה איכה תרביץ בצהרים שלמה אהיה כעטיה על עדרי חבריך ׃ (werset siódmy) oddano „Powiedz mi, ty, którego miłuje moja dusza, gdzie pasiesz, gdzie dajesz odpoczynek w południe; dlaczego miałabym być jak zakwefiona przy stadach twoich towarzyszy?” — karta decyzji.\n- אם־לא תדעי לך היפה בנשים צאי־לך בעקבי הצאן ורעי את־גדיתיך על משכנות הרעים ׃ ס (werset ósmy) oddano „Jeśli nie wiesz, najpiękniejsza wśród kobiet, wyjdź śladami trzody i paś swoje koźlątka przy siedzibach pasterzy.” — karta decyzji.\n- לססתי ברכבי פרעה דמיתיך רעיתי ׃ (werset dziewiąty) oddano „Do mojej klaczy w zaprzęgach faraona przyrównałem cię, przyjaciółko moja.” — karta decyzji.\n- נאוו לחייך בתרים צוארך בחרוזים ׃ (werset dziesiąty) oddano „Piękne są twoje policzki wśród ozdób, twoja szyja wśród sznurów korali.” — karta decyzji.\n- תורי זהב נעשה־לך עם נקדות הכסף ׃ (werset jedenasty) oddano „Złote ozdoby zrobimy ci ze srebrnymi kropkami.” — karta decyzji.\n- עד־שהמלך במסבו נרדי נתן ריחו ׃ (werset dwunasty) oddano „Gdy król był przy swoim stole, mój nard roztoczył swoją woń.” — karta decyzji.\n- צרור המר  דודי לי בין שדי ילין ׃ (werset trzynasty) oddano „Mój ukochany jest dla mnie woreczkiem mirry, nocującym między moimi piersiami.” — karta decyzji.\n- אשכל הכפר  דודי לי בכרמי עין גדי ׃ ס (werset czternasty) oddano „Mój ukochany jest dla mnie kiścią henny w winnicach En-Gedi.” — karta decyzji.\n- הנך יפה רעיתי הנך יפה עיניך יונים ׃ (werset piętnasty) oddano „Oto jesteś piękna, przyjaciółko moja, oto jesteś piękna; twoje oczy są jak gołębice.” — karta decyzji.\n- הנך יפה דודי אף נעים אף־ערשנו רעננה ׃ (werset szesnasty) oddano „Oto jesteś piękny, mój ukochany, także miły; także nasze łoże jest zielone.” — karta decyzji.\n- קרות בתינו ארזים רחיטנו [qere: רהיטנו] ברותים ׃ (werset siedemnasty) oddano „Belki naszych domów są cedrowe, nasze krokwie cyprysowe.” — karta decyzji.\n- Rozdział otwiera księgę tytułem, głosem tęsknoty za pocałunkami i wonnościami ukochanego, wyznaniem czarnej i pięknej mówiącej wobec córek Jerozolimy, pytaniem o pasienie w południe, odpowiedzią do najpiękniejszej wśród kobiet, pochwałą przyjaciółki i jej ozdób, obrazami nardu, mirry i henny oraz wzajemną pochwałą piękna i domem z cedrów i cyprysów. Imię JHWH nie występuje; חֶסֶד i אַשְׁרֵי nie występują; zapis ketiw/qere w wersecie siedemnastym.\n- Ketiw/qere רחיטנו / רַהִיטֵ֖נוּ (werset siedemnasty): Przekład za qere — osobna karta YELLOW.\n- Mówcy: tekst hebrajski nie ma nagłówków mówców. Rodzaj gramatyczny wspiera jedynie tyle: adresat wersetów od drugiego do czwartego jest męski (דֹּדֶיךָ), lecz בָּךְ w wersecie czwartym jest formą żeńską, co może wskazywać zmianę adresata lub głosu zbiorowego — Przekład tego nie rozstrzyga; mówiąca wersetów od piątego do siódmego jest żeńska (שְׁחוֹרָה אֲנִי, נֹטֵרָה); adresatka wersetu ósmego, wersetów od dziewiątego do jedenastego i piętnastego jest żeńska (רַעְיָתִי); w wersetach od dwunastego do czternastego i szesnastym mówi się o ukochanym jako דּוֹדִי; werset siedemnasty („naszych domów”, „nasze krokwie”) pozostawiono bez przypisania jednemu mówiącemu. Nie dopisano alegorii doktrynalnej.\n- Nazwa księgi: שִׁיר הַשִּׁירִים oddano „Pieśń nad pieśniami”, a księgę nazwano „Pieśń nad Pieśniami” (w przyszłości slug piesn-nad-piesniami) — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Pieśń nad pieśniami, która jest Salomo… (werset pierwszy)\nPropozycja: „Pieśń nad pieśniami, która jest Salomona.” (rekomenduję). Alternatywa: „Pieśń pieśni, która Salomona jest.”. Uzasadnienie: שיר השירים אשר לשלמה ׃. Status: YELLOW.\n\n### YELLOW 2 — Niech mnie pocałuje pocałunkami swoich… (werset drugi)\nPropozycja: „Niech mnie pocałuje pocałunkami swoich ust, bo twoja miłość jest lepsza niż wino.” (rekomenduję). Alternatywa: „Niech pocałunkami ust swoich mnie pocałuje, bo miłość twoja lepsza niż wino.”. Uzasadnienie: ישקני מנשיקות פיהו כי־טובים דדיך מיין ׃. Status: YELLOW.\n\n### YELLOW 3 — Twoje oleje są wonne i dobre; twoje im… (werset trzeci)\nPropozycja: „Twoje oleje są wonne i dobre; twoje imię jest jak rozlany olej, dlatego dziewczęta cię kochają.” (rekomenduję). Alternatywa: „Wonności twoje dobre, imię twoje jako olej rozlany, dlatego panny cię miłują.”. Uzasadnienie: לריח שמניך טובים שמן תורק שמך על־כן עלמות אהבוך ׃. Status: YELLOW.\n\n### YELLOW 4 — Pociągnij mnie za sobą, pobiegniemy; k… (werset czwarty)\nPropozycja: „Pociągnij mnie za sobą, pobiegniemy; król wprowadził mnie do swoich komnat. Będziemy się radować i cieszyć tobą, będziemy wspominać twoją miłość bardziej niż wino; słusznie cię kochają.” (rekomenduję). Alternatywa: „Za sobą mnie pociągnij, pobiegnijmy; do komnat swoich król mnie wprowadził. Radować się i cieszyć tobą będziemy, miłość twoją nad wino wspominać; słusznie cię miłują.”. Uzasadnienie: משכני אחריך נרוצה הביאני המלך חדריו נגילה ונשמחה בך נזכירה דדיך מיין מישרים אהבוך ׃ ס. Status: YELLOW.\n\n### YELLOW 5 — Czarna jestem i piękna, córki Jerozoli… (werset piąty)\nPropozycja: „Czarna jestem i piękna, córki Jerozolimy, jak namioty Kedaru, jak zasłony Salomona.” (rekomenduję). Alternatywa: „Czarna ja i piękna, córki jerozolimskie, jako namioty Kedaru, jako zasłony Salomonowe.”. Uzasadnienie: שחורה אני ונאוה בנות ירושלם כאהלי קדר כיריעות שלמה ׃. Status: YELLOW.\n\n### YELLOW 6 — Nie patrzcie na mnie, że jestem śniada… (werset szósty)\nPropozycja: „Nie patrzcie na mnie, że jestem śniada, bo słońce mnie opaliło; synowie mojej matki rozgniewali się na mnie, ustanowili mnie stróżką winnic, a mojej własnej winnicy nie ustrzegłam.” (rekomenduję). Alternatywa: „Nie patrzcie na mnie, żem śniada, bo słońce mnie opaliło; synowie matki mojej na mnie się rozgniewali, stróżką winnic mnie uczynili, a winnicy mojej własnej nie ustrzegłam.”. Uzasadnienie: אל־תראוני שאני שחרחרת ששזפתני השמש בני אמי נחרו־בי שמני נטרה את־הכרמים כרמי שלי לא נטרתי ׃. Status: YELLOW.\n\n### YELLOW 7 — Powiedz mi, ty, którego miłuje moja du… (werset siódmy)\nPropozycja: „Powiedz mi, ty, którego miłuje moja dusza, gdzie pasiesz, gdzie dajesz odpoczynek w południe; dlaczego miałabym być jak zakwefiona przy stadach twoich towarzyszy?” (rekomenduję). Alternatywa: „Oznajmij mi, którego dusza moja miłuje, gdzie pasiesz, gdzie w południe odpoczynek dajesz; czemu jako zakwefiona przy stadach towarzyszy twoich być mam?”. Uzasadnienie: הגידה לי שאהבה נפשי איכה תרעה איכה תרביץ בצהרים שלמה אהיה כעטיה על עדרי חבריך ׃. Status: YELLOW.\n\n### YELLOW 8 — Jeśli nie wiesz, najpiękniejsza wśród… (werset ósmy)\nPropozycja: „Jeśli nie wiesz, najpiękniejsza wśród kobiet, wyjdź śladami trzody i paś swoje koźlątka przy siedzibach pasterzy.” (rekomenduję). Alternatywa: „Jeśli nie wiesz, najpiękniejsza między kobietami, śladami trzody wyjdź i koźlątka swoje przy siedzibach pasterzy paś.”. Uzasadnienie: אם־לא תדעי לך היפה בנשים צאי־לך בעקבי הצאן ורעי את־גדיתיך על משכנות הרעים ׃ ס. Status: YELLOW.\n\n### YELLOW 9 — Do mojej klaczy w zaprzęgach faraona p… (werset dziewiąty)\nPropozycja: „Do mojej klaczy w zaprzęgach faraona przyrównałem cię, przyjaciółko moja.” (rekomenduję). Alternatywa: „Klaczy mojej w zaprzęgach faraonowych cię przyrównałem, przyjaciółko moja.”. Uzasadnienie: לססתי ברכבי פרעה דמיתיך רעיתי ׃. Status: YELLOW.\n\n### YELLOW 10 — Piękne są twoje policzki wśród ozdób,… (werset dziesiąty)\nPropozycja: „Piękne są twoje policzki wśród ozdób, twoja szyja wśród sznurów korali.” (rekomenduję). Alternatywa: „Policzki twoje wśród ozdób piękne, szyja twoja wśród sznurów.”. Uzasadnienie: נאוו לחייך בתרים צוארך בחרוזים ׃. Status: YELLOW.\n\n### YELLOW 11 — Złote ozdoby zrobimy ci ze srebrnymi k… (werset jedenasty)\nPropozycja: „Złote ozdoby zrobimy ci ze srebrnymi kropkami.” (rekomenduję). Alternatywa: „Ozdoby złote ze srebrnymi kropkami ci zrobimy.”. Uzasadnienie: תורי זהב נעשה־לך עם נקדות הכסף ׃. Status: YELLOW.\n\n### YELLOW 12 — Gdy król był przy swoim stole, mój nar… (werset dwunasty)\nPropozycja: „Gdy król był przy swoim stole, mój nard roztoczył swoją woń.” (rekomenduję). Alternatywa: „Gdy król przy stole swoim był, nard mój woń swoją roztoczył.”. Uzasadnienie: עד־שהמלך במסבו נרדי נתן ריחו ׃. Status: YELLOW.\n\n### YELLOW 13 — Mój ukochany jest dla mnie woreczkiem… (werset trzynasty)\nPropozycja: „Mój ukochany jest dla mnie woreczkiem mirry, nocującym między moimi piersiami.” (rekomenduję). Alternatywa: „Woreczkiem mirry ukochany mój mi jest, między piersiami moimi nocującym.”. Uzasadnienie: צרור המר  דודי לי בין שדי ילין ׃. Status: YELLOW.\n\n### YELLOW 14 — Mój ukochany jest dla mnie kiścią henn… (werset czternasty)\nPropozycja: „Mój ukochany jest dla mnie kiścią henny w winnicach En-Gedi.” (rekomenduję). Alternatywa: „Kiścią henny w winnicach En-Gedi ukochany mój mi jest.”. Uzasadnienie: אשכל הכפר  דודי לי בכרמי עין גדי ׃ ס. Status: YELLOW.\n\n### YELLOW 15 — Oto jesteś piękna, przyjaciółko moja,… (werset piętnasty)\nPropozycja: „Oto jesteś piękna, przyjaciółko moja, oto jesteś piękna; twoje oczy są jak gołębice.” (rekomenduję). Alternatywa: „Oto piękna jesteś, przyjaciółko moja, oto piękna; oczy twoje jako gołębice.”. Uzasadnienie: הנך יפה רעיתי הנך יפה עיניך יונים ׃. Status: YELLOW.\n\n### YELLOW 16 — Oto jesteś piękny, mój ukochany, także… (werset szesnasty)\nPropozycja: „Oto jesteś piękny, mój ukochany, także miły; także nasze łoże jest zielone.” (rekomenduję). Alternatywa: „Oto piękny jesteś, ukochany mój, i miły; łoże nasze też zielone.”. Uzasadnienie: הנך יפה דודי אף נעים אף־ערשנו רעננה ׃. Status: YELLOW.\n\n### YELLOW 17 — Belki naszych domów są cedrowe, nasze… (werset siedemnasty)\nPropozycja: „Belki naszych domów są cedrowe, nasze krokwie cyprysowe.” (rekomenduję). Alternatywa: „Cedrowe belki domów naszych, krokwie nasze cyprysowe.”. Uzasadnienie: קרות בתינו ארזים רחיטנו [qere: רהיטנו] ברותים ׃. Status: YELLOW.\n\n### YELLOW 18 — Ketiw/qere רחיטנו / רַהִיטֵ֖נוּ (werset siedemnasty)\nPropozycja: Przekład za qere רַהִיטֵ֖נוּ: „nasze krokwie cyprysowe” (rekomenduję). Alternatywa: za ketiw רחיטנו bez wokalizacji, oddane tak samo „nasze krokwie”, z odnotowaniem zapisu spółgłoskowego. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 19 — Nazwa księgi i oddanie שִׁיר הַשִּׁירִים (werset pierwszy)\nPropozycja: księga „Pieśń nad Pieśniami”, w przyszłości slug piesn-nad-piesniami, a שִׁיר הַשִּׁירִים w wersecie pierwszym „Pieśń nad pieśniami” (rekomenduję). Alternatywa: „Pieśń pieśni” jako dosłowny superlatyw hebrajski, z nazwą księgi „Pieśń pieśni”. Uzasadnienie: שִׁיר הַשִּׁירִים to konstrukcja dopełniaczowa o znaczeniu superlatywnym („najwspanialsza pieśń”); forma „Pieśń nad Pieśniami” zachowuje to znaczenie i ustaloną polską nazwę księgi, bez dopisywania alegorii doktrynalnej. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapis ketiw/qere: werset siedemnasty ketiw רחיטנו / qere רַהִיטֵ֖נוּ; Przekład za qere, z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.SNG.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPieśń zaczyna się nie od wyjaśnienia, lecz od tęsknoty: pocałunki, woń olejów, imię jak rozlany olej. Czarna i piękna mówi o słońcu, gniewie braci i własnej nieustrzeżonej winnicy, a potem pyta ukochanego, gdzie pasie w południe. Odpowiedź prowadzi śladami trzody, a pochwała piękna przechodzi w nard, mirrę i hennę.\n\nPytania: Czy umiem nazwać piękno bez ukrywania śladów słońca i pracy? Czy pytam ukochanego wprost, gdzie go znaleźć w południe dnia? Czy moje słowa o bliskiej osobie pachną dobrem, jak nard przy stole króla?\n\nGest na dziś: Powiedz dziś jednej bliskiej osobie konkretne, czyste słowo pochwały — o jej pięknie, dobroci lub obecności — bez żartu, który je odbiera. Zadbaj też o jedną własną „winnicę”, którą dotąd odkładałeś dla innych.\n\nModlitwa: Boże, Dawco miłości i piękna, naucz mnie mówić o bliskich z czułością i prawdą, szukać ukochanego w południe i strzec tego, co mi powierzyłeś. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
