@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 9",
+  "chapter": 9,
+  "chapterTitle": "Księga Przysłów — Rozdział 9",
+  "expectedVerseCount": 18,
+  "edition": "bcc-pl",
+  "revision": "0.47.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO1-PRO10"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/9/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Zaproszenie Mądrości",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Napomnienie, mądrość i bojaźń PANA",
+      "startVerse": 7,
+      "endVerse": 12
+    },
+    {
+      "title": "Zaproszenie Głupoty",
+      "startVerse": 13,
+      "endVerse": 18
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.9.1",
+      "number": 1,
+      "text": "Mądrość zbudowała swój dom, wyciosała siedem swoich kolumn.",
+      "sourceRefs": [
+        "orig.PRO.9.1"
+      ]
+    },
+    {
+      "id": "PRO.9.2",
+      "number": 2,
+      "text": "Zarżnęła swoje zwierzęta rzeźne, zmieszała swoje wino, także zastawiła swój stół.",
+      "sourceRefs": [
+        "orig.PRO.9.2"
+      ]
+    },
+    {
+      "id": "PRO.9.3",
+      "number": 3,
+      "text": "Posłała swoje służebnice; woła na szczytach wyżyn miasta:",
+      "sourceRefs": [
+        "orig.PRO.9.3"
+      ]
+    },
+    {
+      "id": "PRO.9.4",
+      "number": 4,
+      "text": "„Kto prosty, niech wstąpi tutaj!” Do pozbawionego rozumu powiedziała:",
+      "sourceRefs": [
+        "orig.PRO.9.4"
+      ]
+    },
+    {
+      "id": "PRO.9.5",
+      "number": 5,
+      "text": "„Chodźcie, jedzcie z mojego chleba i pijcie wino, które zmieszałam.",
+      "sourceRefs": [
+        "orig.PRO.9.5"
+      ]
+    },
+    {
+      "id": "PRO.9.6",
+      "number": 6,
+      "text": "Porzućcie prostotę i żyjcie, i chodźcie drogą zrozumienia”.",
+      "sourceRefs": [
+        "orig.PRO.9.6"
+      ]
+    },
+    {
+      "id": "PRO.9.7",
+      "number": 7,
+      "text": "Kto karci szydercę, ściąga na siebie hańbę, a kto upomina występnego, swoją skazę.",
+      "sourceRefs": [
+        "orig.PRO.9.7"
+      ]
+    },
+    {
+      "id": "PRO.9.8",
+      "number": 8,
+      "text": "Nie upominaj szydercy, aby cię nie znienawidził; upomnij mądrego, a będzie cię miłował.",
+      "sourceRefs": [
+        "orig.PRO.9.8"
+      ]
+    },
+    {
+      "id": "PRO.9.9",
+      "number": 9,
+      "text": "Daj mądremu, a stanie się jeszcze mądrzejszy; poucz sprawiedliwego, a pomnoży naukę.",
+      "sourceRefs": [
+        "orig.PRO.9.9"
+      ]
+    },
+    {
+      "id": "PRO.9.10",
+      "number": 10,
+      "text": "Początek mądrości to bojaźń PANA, a poznanie Świętego to zrozumienie.",
+      "sourceRefs": [
+        "orig.PRO.9.10"
+      ]
+    },
+    {
+      "id": "PRO.9.11",
+      "number": 11,
+      "text": "Bo przeze mnie pomnożą się twoje dni i przydadzą ci się lata życia.",
+      "sourceRefs": [
+        "orig.PRO.9.11"
+      ]
+    },
+    {
+      "id": "PRO.9.12",
+      "number": 12,
+      "text": "Jeśli jesteś mądry, jesteś mądry dla siebie, a jeśli szydzisz, sam to poniesiesz.",
+      "sourceRefs": [
+        "orig.PRO.9.12"
+      ]
+    },
+    {
+      "id": "PRO.9.13",
+      "number": 13,
+      "text": "Kobieta Głupota jest hałaśliwa, prosta i nic nie wie.",
+      "sourceRefs": [
+        "orig.PRO.9.13"
+      ]
+    },
+    {
+      "id": "PRO.9.14",
+      "number": 14,
+      "text": "Siedzi u wejścia do swojego domu, na krześle na wyżynach miasta,",
+      "sourceRefs": [
+        "orig.PRO.9.14"
+      ]
+    },
+    {
+      "id": "PRO.9.15",
+      "number": 15,
+      "text": "aby wołać przechodzących drogą, którzy prostują swoje ścieżki:",
+      "sourceRefs": [
+        "orig.PRO.9.15"
+      ]
+    },
+    {
+      "id": "PRO.9.16",
+      "number": 16,
+      "text": "„Kto prosty, niech wstąpi tutaj!” A do pozbawionego rozumu mówi:",
+      "sourceRefs": [
+        "orig.PRO.9.16"
+      ]
+    },
+    {
+      "id": "PRO.9.17",
+      "number": 17,
+      "text": "„Wody kradzione są słodkie, a chleb jedzony w ukryciu jest przyjemny”.",
+      "sourceRefs": [
+        "orig.PRO.9.17"
+      ]
+    },
+    {
+      "id": "PRO.9.18",
+      "number": 18,
+      "text": "Lecz on nie wie, że tam są cienie zmarłych, a jej zaproszeni w głębinach Szeolu.",
+      "sourceRefs": [
+        "orig.PRO.9.18"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.9.1",
+      "verseNumber": 1,
+      "text": "חָ֭כְמוֹת בָּנְתָ֣ה בֵיתָ֑הּ חָצְבָ֖ה עַמּוּדֶ֣יהָ שִׁבְעָֽה ׃ Lematy: חָ֭כְמוֹת (2454); בָּנְתָ֣ה (1129); בֵיתָ֑הּ (1004 b); חָצְבָ֖ה (2672); עַמּוּדֶ֣יהָ (5982); שִׁבְעָֽה (7651)."
+    },
+    {
+      "id": "orig.PRO.9.2",
+      "verseNumber": 2,
+      "text": "טָבְחָ֣ה טִ֭בְחָהּ מָסְכָ֣ה יֵינָ֑הּ אַ֝֗ף עָֽרְכָ֥ה שֻׁלְחָנָֽהּ ׃ Lematy: טָבְחָ֣ה (2873); טִ֭בְחָהּ (2874); מָסְכָ֣ה (4537); יֵינָ֑הּ (3196); אַ֝֗ף (637); עָֽרְכָ֥ה (6186 a); שֻׁלְחָנָֽהּ (7979)."
+    },
+    {
+      "id": "orig.PRO.9.3",
+      "verseNumber": 3,
+      "text": "שָֽׁלְחָ֣ה נַעֲרֹתֶ֣יהָ תִקְרָ֑א עַל־גַּ֝פֵּ֗י מְרֹ֣מֵי קָֽרֶת ׃ Lematy: שָֽׁלְחָ֣ה (7971); נַעֲרֹתֶ֣יהָ (5291); תִקְרָ֑א (7121); עַל (5921 a); גַּ֝פֵּ֗י (1610); מְרֹ֣מֵי (4791); קָֽרֶת (7176)."
+    },
+    {
+      "id": "orig.PRO.9.4",
+      "verseNumber": 4,
+      "text": "מִי־פֶ֭תִי יָסֻ֣ר הֵ֑נָּה חֲסַר־לֵ֝֗ב אָ֣מְרָה לּֽוֹ ׃ Lematy: מִי (4310); פֶ֭תִי (6612 a); יָסֻ֣ר (5493); הֵ֑נָּה (2008); חֲסַר (2638); לֵ֝֗ב (3820 a); אָ֣מְרָה (559); לּֽוֹ (l)."
+    },
+    {
+      "id": "orig.PRO.9.5",
+      "verseNumber": 5,
+      "text": "לְ֭כוּ לַחֲמ֣וּ בְֽלַחֲמִ֑י וּ֝שְׁת֗וּ בְּיַ֣יִן מָסָֽכְתִּי ׃ Lematy: לְ֭כוּ (3212); לַחֲמ֣וּ (3898 b); בְֽלַחֲמִ֑י (b/3899); וּ֝שְׁת֗וּ (c/8354); בְּיַ֣יִן (b/3196); מָסָֽכְתִּי (4537)."
+    },
+    {
+      "id": "orig.PRO.9.6",
+      "verseNumber": 6,
+      "text": "עִזְב֣וּ פְתָאיִ֣ם וִֽחְי֑וּ וְ֝אִשְׁר֗וּ בְּדֶ֣רֶךְ בִּינָֽה ׃ Lematy: עִזְב֣וּ (5800 a); פְתָאיִ֣ם (6612 a); וִֽחְי֑וּ (c/2421); וְ֝אִשְׁר֗וּ (c/833); בְּדֶ֣רֶךְ (b/1870); בִּינָֽה (998)."
+    },
+    {
+      "id": "orig.PRO.9.7",
+      "verseNumber": 7,
+      "text": "יֹ֤סֵ֨ר ׀ לֵ֗ץ לֹקֵ֣חַֽ ל֣וֹ קָל֑וֹן וּמוֹכִ֖יחַ לְרָשָׁ֣ע מוּמֽוֹ ׃ Lematy: יֹ֤סֵ֨ר (3256); לֵ֗ץ (3887); לֹקֵ֣חַֽ (3947); ל֣וֹ (l); קָל֑וֹן (7036); וּמוֹכִ֖יחַ (c/3198); לְרָשָׁ֣ע (l/7563); מוּמֽוֹ (3971 b)."
+    },
+    {
+      "id": "orig.PRO.9.8",
+      "verseNumber": 8,
+      "text": "אַל־תּ֣וֹכַח לֵ֭ץ פֶּן־יִשְׂנָאֶ֑ךָּ הוֹכַ֥ח לְ֝חָכָ֗ם וְיֶאֱהָבֶֽךָּ ׃ Lematy: אַל (408); תּ֣וֹכַח (3198); לֵ֭ץ (3887); פֶּן (6435); יִשְׂנָאֶ֑ךָּ (8130); הוֹכַ֥ח (3198); לְ֝חָכָ֗ם (l/2450); וְיֶאֱהָבֶֽךָּ (c/157)."
+    },
+    {
+      "id": "orig.PRO.9.9",
+      "verseNumber": 9,
+      "text": "תֵּ֣ן לְ֭חָכָם וְיֶחְכַּם־ע֑וֹד הוֹדַ֥ע לְ֝צַדִּ֗יק וְי֣וֹסֶף לֶֽקַח ׃ פ Lematy: תֵּ֣ן (5414); לְ֭חָכָם (l/2450); וְיֶחְכַּם (c/2449); ע֑וֹד (5750); הוֹדַ֥ע (3045); לְ֝צַדִּ֗יק (l/6662); וְי֣וֹסֶף (c/3254); לֶֽקַח (3948)."
+    },
+    {
+      "id": "orig.PRO.9.10",
+      "verseNumber": 10,
+      "text": "תְּחִלַּ֣ת חָ֭כְמָה יִרְאַ֣ת יְהוָ֑ה וְדַ֖עַת קְדֹשִׁ֣ים בִּינָֽה ׃ Lematy: תְּחִלַּ֣ת (8462); חָ֭כְמָה (2451); יִרְאַ֣ת (3374); יְהוָ֑ה (3068); וְדַ֖עַת (c/1847); קְדֹשִׁ֣ים (6918); בִּינָֽה (998)."
+    },
+    {
+      "id": "orig.PRO.9.11",
+      "verseNumber": 11,
+      "text": "כִּי־בִ֭י יִרְבּ֣וּ יָמֶ֑יךָ וְיוֹסִ֥יפוּ לְּ֝ךָ֗ שְׁנ֣וֹת חַיִּֽים ׃ Lematy: כִּי (3588 a); בִ֭י (b); יִרְבּ֣וּ (7235 a); יָמֶ֑יךָ (3117); וְיוֹסִ֥יפוּ (c/3254); לְּ֝ךָ֗ (l); שְׁנ֣וֹת (8141); חַיִּֽים (2416 e)."
+    },
+    {
+      "id": "orig.PRO.9.12",
+      "verseNumber": 12,
+      "text": "אִם־חָ֭כַמְתָּ חָכַ֣מְתָּ לָּ֑ךְ וְ֝לַ֗צְתָּ לְֽבַדְּךָ֥ תִשָּֽׂא ׃ Lematy: אִם (518 a); חָ֭כַמְתָּ (2449); חָכַ֣מְתָּ (2449); לָּ֑ךְ (l); וְ֝לַ֗צְתָּ (c/3887); לְֽבַדְּךָ֥ (l/905); תִשָּֽׂא (5375)."
+    },
+    {
+      "id": "orig.PRO.9.13",
+      "verseNumber": 13,
+      "text": "אֵ֣שֶׁת כְּ֭סִילוּת הֹֽמִיָּ֑ה פְּ֝תַיּ֗וּת וּבַל־יָ֥דְעָה מָּֽה ׃ Lematy: אֵ֣שֶׁת (802); כְּ֭סִילוּת (3687); הֹֽמִיָּ֑ה (1993); פְּ֝תַיּ֗וּת (6615); וּבַל (c/1077); יָ֥דְעָה (3045); מָּֽה (4100)."
+    },
+    {
+      "id": "orig.PRO.9.14",
+      "verseNumber": 14,
+      "text": "וְֽ֭יָשְׁבָה לְפֶ֣תַח בֵּיתָ֑הּ עַל־כִּ֝סֵּ֗א מְרֹ֣מֵי קָֽרֶת ׃ Lematy: וְֽ֭יָשְׁבָה (c/3427); לְפֶ֣תַח (l/6607); בֵּיתָ֑הּ (1004 b); עַל (5921 a); כִּ֝סֵּ֗א (3678); מְרֹ֣מֵי (4791); קָֽרֶת (7176)."
+    },
+    {
+      "id": "orig.PRO.9.15",
+      "verseNumber": 15,
+      "text": "לִקְרֹ֥א לְעֹֽבְרֵי־דָ֑רֶךְ הַֽ֝מְיַשְּׁרִ֗ים אֹֽרְחוֹתָֽם ׃ Lematy: לִקְרֹ֥א (l/7121); לְעֹֽבְרֵי (l/5674 a); דָ֑רֶךְ (1870); הַֽ֝מְיַשְּׁרִ֗ים (d/3474); אֹֽרְחוֹתָֽם (734)."
+    },
+    {
+      "id": "orig.PRO.9.16",
+      "verseNumber": 16,
+      "text": "מִי־פֶ֭תִי יָסֻ֣ר הֵ֑נָּה וַחֲסַר־לֵ֝֗ב וְאָ֣מְרָה לּֽוֹ ׃ Lematy: מִי (4310); פֶ֭תִי (6612 a); יָסֻ֣ר (5493); הֵ֑נָּה (2008); וַחֲסַר (c/2638); לֵ֝֗ב (3820 a); וְאָ֣מְרָה (c/559); לּֽוֹ (l)."
+    },
+    {
+      "id": "orig.PRO.9.17",
+      "verseNumber": 17,
+      "text": "מַֽיִם־גְּנוּבִ֥ים יִמְתָּ֑קוּ וְלֶ֖חֶם סְתָרִ֣ים יִנְעָֽם ׃ Lematy: מַֽיִם (4325); גְּנוּבִ֥ים (1589); יִמְתָּ֑קוּ (4985); וְלֶ֖חֶם (c/3899); סְתָרִ֣ים (5643 a); יִנְעָֽם (5276)."
+    },
+    {
+      "id": "orig.PRO.9.18",
+      "verseNumber": 18,
+      "text": "וְֽלֹא־יָ֭דַע כִּֽי־רְפָאִ֣ים שָׁ֑ם בְּעִמְקֵ֖י שְׁא֣וֹל קְרֻאֶֽיהָ ׃ פ Lematy: וְֽלֹא (c/3808); יָ֭דַע (3045); כִּֽי (3588 a); רְפָאִ֣ים (7496); שָׁ֑ם (8033); בְּעִמְקֵ֖י (b/6012); שְׁא֣וֹל (7585); קְרֻאֶֽיהָ (7121)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.9",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Mądrość buduje dom, siedem kolumn → uczta Mądrości → służebnice wołają na wyżynach miasta → zaproszenie prostego → chleb i wino Mądrości → porzućcie prostotę, żyjcie → karcenie szydercy i upominanie występnego → upomnij mądrego → daj mądremu, poucz sprawiedliwego → początek mądrości: bojaźń PANA → pomnożone dni i lata życia → mądry dla siebie, szyderca sam poniesie → Kobieta Głupota hałaśliwa → siedzi u wejścia domu → woła przechodzących drogą → to samo zaproszenie prostego → wody kradzione i chleb w ukryciu → cienie zmarłych w głębinach Szeolu.\n- חכמות בנתה ביתה חצבה עמודיה שבעה ׃ (werset pierwszy) oddano „Mądrość zbudowała swój dom, wyciosała siedem swoich kolumn.” — karta decyzji.\n- טבחה טבחה מסכה יינה אף ערכה שלחנה ׃ (werset drugi) oddano „Zarżnęła swoje zwierzęta rzeźne, zmieszała swoje wino, także zastawiła swój stół.” — karta decyzji.\n- שלחה נערתיה תקרא על־גפי מרמי קרת ׃ (werset trzeci) oddano „Posłała swoje służebnice; woła na szczytach wyżyn miasta:” — karta decyzji.\n- מי־פתי יסר הנה חסר־לב אמרה לו ׃ (werset czwarty) oddano „„Kto prosty, niech wstąpi tutaj!” Do pozbawionego rozumu powiedziała:” — karta decyzji.\n- לכו לחמו בלחמי ושתו ביין מסכתי ׃ (werset piąty) oddano „„Chodźcie, jedzcie z mojego chleba i pijcie wino, które zmieszałam.” — karta decyzji.\n- עזבו פתאים וחיו ואשרו בדרך בינה ׃ (werset szósty) oddano „Porzućcie prostotę i żyjcie, i chodźcie drogą zrozumienia”.” — karta decyzji.\n- יסר ׀ לץ לקח לו קלון ומוכיח לרשע מומו ׃ (werset siódmy) oddano „Kto karci szydercę, ściąga na siebie hańbę, a kto upomina występnego, swoją skazę.” — karta decyzji.\n- אל־תוכח לץ פן־ישנאך הוכח לחכם ויאהבך ׃ (werset ósmy) oddano „Nie upominaj szydercy, aby cię nie znienawidził; upomnij mądrego, a będzie cię miłował.” — karta decyzji.\n- תן לחכם ויחכם־עוד הודע לצדיק ויוסף לקח ׃ פ (werset dziewiąty) oddano „Daj mądremu, a stanie się jeszcze mądrzejszy; poucz sprawiedliwego, a pomnoży naukę.” — karta decyzji.\n- תחלת חכמה יראת יהוה ודעת קדשים בינה ׃ (werset dziesiąty) oddano „Początek mądrości to bojaźń PANA, a poznanie Świętego to zrozumienie.” — karta decyzji.\n- כי־בי ירבו ימיך ויוסיפו לך שנות חיים ׃ (werset jedenasty) oddano „Bo przeze mnie pomnożą się twoje dni i przydadzą ci się lata życia.” — karta decyzji.\n- אם־חכמת חכמת לך ולצת לבדך תשא ׃ (werset dwunasty) oddano „Jeśli jesteś mądry, jesteś mądry dla siebie, a jeśli szydzisz, sam to poniesiesz.” — karta decyzji.\n- אשת כסילות המיה פתיות ובל־ידעה מה ׃ (werset trzynasty) oddano „Kobieta Głupota jest hałaśliwa, prosta i nic nie wie.” — karta decyzji.\n- וישבה לפתח ביתה על־כסא מרמי קרת ׃ (werset czternasty) oddano „Siedzi u wejścia do swojego domu, na krześle na wyżynach miasta,” — karta decyzji.\n- לקרא לעברי־דרך המישרים ארחותם ׃ (werset piętnasty) oddano „aby wołać przechodzących drogą, którzy prostują swoje ścieżki:” — karta decyzji.\n- מי־פתי יסר הנה וחסר־לב ואמרה לו ׃ (werset szesnasty) oddano „„Kto prosty, niech wstąpi tutaj!” A do pozbawionego rozumu mówi:” — karta decyzji.\n- מים־גנובים ימתקו ולחם סתרים ינעם ׃ (werset siedemnasty) oddano „„Wody kradzione są słodkie, a chleb jedzony w ukryciu jest przyjemny”.” — karta decyzji.\n- ולא־ידע כי־רפאים שם בעמקי שאול קראיה ׃ פ (werset osiemnasty) oddano „Lecz on nie wie, że tam są cienie zmarłych, a jej zaproszeni w głębinach Szeolu.” — karta decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Mądrość zbudowała swój dom, wyciosała… (werset pierwszy)\nPropozycja: „Mądrość zbudowała swój dom, wyciosała siedem swoich kolumn.” (rekomenduję). Alternatywa: „Mądrość zbudowała dom swój, wyciosała siedem kolumn swoich.”. Uzasadnienie: חכמות בנתה ביתה חצבה עמודיה שבעה ׃. Status: YELLOW.\n\n### YELLOW 2 — Zarżnęła swoje zwierzęta rzeźne, zmies… (werset drugi)\nPropozycja: „Zarżnęła swoje zwierzęta rzeźne, zmieszała swoje wino, także zastawiła swój stół.” (rekomenduję). Alternatywa: „Zabiła bydło swoje, zmieszała wino swoje i zastawiła stół swój.”. Uzasadnienie: טבחה טבחה מסכה יינה אף ערכה שלחנה ׃. Status: YELLOW.\n\n### YELLOW 3 — Posłała swoje służebnice; woła na szcz… (werset trzeci)\nPropozycja: „Posłała swoje służebnice; woła na szczytach wyżyn miasta:” (rekomenduję). Alternatywa: „Wysłała służebnice swoje i woła na szczytach wyżyn miejskich:”. Uzasadnienie: שלחה נערתיה תקרא על־גפי מרמי קרת ׃. Status: YELLOW.\n\n### YELLOW 4 — „Kto prosty, niech wstąpi tutaj!” Do p… (werset czwarty)\nPropozycja: „„Kto prosty, niech wstąpi tutaj!” Do pozbawionego rozumu powiedziała:” (rekomenduję). Alternatywa: „„Kto jest prosty, niech tu wstąpi!” Temu, któremu brak serca, rzekła:”. Uzasadnienie: מי־פתי יסר הנה חסר־לב אמרה לו ׃. Status: YELLOW.\n\n### YELLOW 5 — „Chodźcie, jedzcie z mojego chleba i p… (werset piąty)\nPropozycja: „„Chodźcie, jedzcie z mojego chleba i pijcie wino, które zmieszałam.” (rekomenduję). Alternatywa: „„Przyjdźcie, spożywajcie chleb mój i pijcie wino, którem zmieszała.”. Uzasadnienie: לכו לחמו בלחמי ושתו ביין מסכתי ׃. Status: YELLOW.\n\n### YELLOW 6 — Porzućcie prostotę i żyjcie, i chodźci… (werset szósty)\nPropozycja: „Porzućcie prostotę i żyjcie, i chodźcie drogą zrozumienia”.” (rekomenduję). Alternatywa: „Opuśćcie prostactwo, a żyć będziecie, i chodźcie drogą roztropności”.”. Uzasadnienie: עזבו פתאים וחיו ואשרו בדרך בינה ׃. Status: YELLOW.\n\n### YELLOW 7 — Kto karci szydercę, ściąga na siebie h… (werset siódmy)\nPropozycja: „Kto karci szydercę, ściąga na siebie hańbę, a kto upomina występnego, swoją skazę.” (rekomenduję). Alternatywa: „Karujący szydercę bierze na siebie hańbę, a upominający występnego — własną skazę.”. Uzasadnienie: יסר ׀ לץ לקח לו קלון ומוכיח לרשע מומו ׃. Status: YELLOW.\n\n### YELLOW 8 — Nie upominaj szydercy, aby cię nie zni… (werset ósmy)\nPropozycja: „Nie upominaj szydercy, aby cię nie znienawidził; upomnij mądrego, a będzie cię miłował.” (rekomenduję). Alternatywa: „Nie karć szydercy, by cię nie znienawidził; karć mądrego, a umiłuje cię.”. Uzasadnienie: אל־תוכח לץ פן־ישנאך הוכח לחכם ויאהבך ׃. Status: YELLOW.\n\n### YELLOW 9 — Daj mądremu, a stanie się jeszcze mądr… (werset dziewiąty)\nPropozycja: „Daj mądremu, a stanie się jeszcze mądrzejszy; poucz sprawiedliwego, a pomnoży naukę.” (rekomenduję). Alternatywa: „Udziel mądremu, a jeszcze mądrzejszy będzie; poucz sprawiedliwego, a przybędzie mu nauki.”. Uzasadnienie: תן לחכם ויחכם־עוד הודע לצדיק ויוסף לקח ׃ פ. Status: YELLOW.\n\n### YELLOW 10 — Początek mądrości to bojaźń PANA, a po… (werset dziesiąty)\nPropozycja: „Początek mądrości to bojaźń PANA, a poznanie Świętego to zrozumienie.” (rekomenduję). Alternatywa: „Początkiem mądrości jest bojaźń PANA, a poznanie Świętych jest zrozumieniem.”. Uzasadnienie: תחלת חכמה יראת יהוה ודעת קדשים בינה ׃. Status: YELLOW.\n\n### YELLOW 11 — Bo przeze mnie pomnożą się twoje dni i… (werset jedenasty)\nPropozycja: „Bo przeze mnie pomnożą się twoje dni i przydadzą ci się lata życia.” (rekomenduję). Alternatywa: „Przeze mnie bowiem rozmnożą się dni twoje i przybędzie ci lat życia.”. Uzasadnienie: כי־בי ירבו ימיך ויוסיפו לך שנות חיים ׃. Status: YELLOW.\n\n### YELLOW 12 — Jeśli jesteś mądry, jesteś mądry dla s… (werset dwunasty)\nPropozycja: „Jeśli jesteś mądry, jesteś mądry dla siebie, a jeśli szydzisz, sam to poniesiesz.” (rekomenduję). Alternatywa: „Jeżeliś mądry, dla siebie jesteś mądry; jeżeli szydzisz, sam poniesiesz.”. Uzasadnienie: אם־חכמת חכמת לך ולצת לבדך תשא ׃. Status: YELLOW.\n\n### YELLOW 13 — Kobieta Głupota jest hałaśliwa, prosta… (werset trzynasty)\nPropozycja: „Kobieta Głupota jest hałaśliwa, prosta i nic nie wie.” (rekomenduję). Alternatywa: „Niewiasta głupoty jest wrzaskliwa, prosta i nic nie wie.”. Uzasadnienie: אשת כסילות המיה פתיות ובל־ידעה מה ׃. Status: YELLOW.\n\n### YELLOW 14 — Siedzi u wejścia do swojego domu, na k… (werset czternasty)\nPropozycja: „Siedzi u wejścia do swojego domu, na krześle na wyżynach miasta,” (rekomenduję). Alternatywa: „I siada u drzwi domu swego, na krześle na wyżynach miasta,”. Uzasadnienie: וישבה לפתח ביתה על־כסא מרמי קרת ׃. Status: YELLOW.\n\n### YELLOW 15 — aby wołać przechodzących drogą, którzy… (werset piętnasty)\nPropozycja: „aby wołać przechodzących drogą, którzy prostują swoje ścieżki:” (rekomenduję). Alternatywa: „aby wołać przechodzących drogą, idących prosto ścieżkami swymi:”. Uzasadnienie: לקרא לעברי־דרך המישרים ארחותם ׃. Status: YELLOW.\n\n### YELLOW 16 — „Kto prosty, niech wstąpi tutaj!” A do… (werset szesnasty)\nPropozycja: „„Kto prosty, niech wstąpi tutaj!” A do pozbawionego rozumu mówi:” (rekomenduję). Alternatywa: „„Kto prosty, niech tu wstąpi!” A temu, któremu brak serca, mówi:”. Uzasadnienie: מי־פתי יסר הנה וחסר־לב ואמרה לו ׃. Status: YELLOW.\n\n### YELLOW 17 — „Wody kradzione są słodkie, a chleb je… (werset siedemnasty)\nPropozycja: „„Wody kradzione są słodkie, a chleb jedzony w ukryciu jest przyjemny”.” (rekomenduję). Alternatywa: „„Wody kradzione słodkie są, a chleb w ukryciu spożywany przyjemny”.”. Uzasadnienie: מים־גנובים ימתקו ולחם סתרים ינעם ׃. Status: YELLOW.\n\n### YELLOW 18 — Lecz on nie wie, że tam są cienie zmar… (werset osiemnasty)\nPropozycja: „Lecz on nie wie, że tam są cienie zmarłych, a jej zaproszeni w głębinach Szeolu.” (rekomenduję). Alternatywa: „A on nie wie, że tam są zmarli, a goście jej w głębokościach Szeolu.”. Uzasadnienie: ולא־ידע כי־רפאים שם בעמקי שאול קראיה ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere w tym rozdziale nie ma."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.9",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nDwie gospodynie wołają z wyżyn miasta tym samym zaproszeniem, lecz jedna zastawia stół życia, a druga ukrywa cienie zmarłych. Początkiem mądrości jest bojaźń PANA, a mądry przyjmuje upomnienie i pomnaża naukę.\n\nPytania: Czyje zaproszenie wybieram, gdy prostota ciągnie ku ukrytemu chlebowi? Czy przyjmuję upomnienie jak mądry, który będzie miłował upominającego?\n\nGest na dziś: przyjmij dziś jedno upomnienie bez obrony i podziękuj osobie, która je wypowiedziała.\n\nModlitwa: PANIE, bojaźń przed Tobą jest początkiem mądrości; prowadź mnie drogą zrozumienia i strzeż przed słodyczą kradzionych wód. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

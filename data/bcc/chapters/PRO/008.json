@@ -1,0 +1,536 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 8",
+  "chapter": 8,
+  "chapterTitle": "Księga Przysłów — Rozdział 8",
+  "expectedVerseCount": 36,
+  "edition": "bcc-pl",
+  "revision": "0.47.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO1-PRO10"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/8/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Mądrość woła",
+      "startVerse": 1,
+      "endVerse": 11
+    },
+    {
+      "title": "Mądrość i bojaźń PANA",
+      "startVerse": 12,
+      "endVerse": 21
+    },
+    {
+      "title": "Mądrość przed ziemią",
+      "startVerse": 22,
+      "endVerse": 31
+    },
+    {
+      "title": "Szczęśliwi słuchający",
+      "startVerse": 32,
+      "endVerse": 36
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.8.1",
+      "number": 1,
+      "text": "Czyż mądrość nie woła, a rozum nie podnosi swojego głosu?",
+      "sourceRefs": [
+        "orig.PRO.8.1"
+      ]
+    },
+    {
+      "id": "PRO.8.2",
+      "number": 2,
+      "text": "Na szczytach wyżyn, przy drodze, na rozstajach ścieżek stoi;",
+      "sourceRefs": [
+        "orig.PRO.8.2"
+      ]
+    },
+    {
+      "id": "PRO.8.3",
+      "number": 3,
+      "text": "przy bramach, u wejścia do miasta, przy wejściu w drzwi głośno woła:",
+      "sourceRefs": [
+        "orig.PRO.8.3"
+      ]
+    },
+    {
+      "id": "PRO.8.4",
+      "number": 4,
+      "text": "„Do was, ludzie, wołam, a mój głos do synów ludzkich.",
+      "sourceRefs": [
+        "orig.PRO.8.4"
+      ]
+    },
+    {
+      "id": "PRO.8.5",
+      "number": 5,
+      "text": "Prostaczkowie, nauczcie się roztropności, a głupcy, nauczcie się rozumu.",
+      "sourceRefs": [
+        "orig.PRO.8.5"
+      ]
+    },
+    {
+      "id": "PRO.8.6",
+      "number": 6,
+      "text": "Słuchajcie, bo mówię rzeczy szlachetne, a otwarcie moich warg to rzeczy prawe.",
+      "sourceRefs": [
+        "orig.PRO.8.6"
+      ]
+    },
+    {
+      "id": "PRO.8.7",
+      "number": 7,
+      "text": "Bo moje podniebienie mówi prawdę, a nieprawość jest obrzydliwością dla moich warg.",
+      "sourceRefs": [
+        "orig.PRO.8.7"
+      ]
+    },
+    {
+      "id": "PRO.8.8",
+      "number": 8,
+      "text": "Wszystkie słowa moich ust są w sprawiedliwości; nie ma w nich nic przewrotnego ani krętego.",
+      "sourceRefs": [
+        "orig.PRO.8.8"
+      ]
+    },
+    {
+      "id": "PRO.8.9",
+      "number": 9,
+      "text": "Wszystkie są proste dla rozumnego i prawe dla tych, którzy znajdują poznanie.",
+      "sourceRefs": [
+        "orig.PRO.8.9"
+      ]
+    },
+    {
+      "id": "PRO.8.10",
+      "number": 10,
+      "text": "Przyjmijcie moje pouczenie, a nie srebro, i poznanie raczej niż wyborne złoto.",
+      "sourceRefs": [
+        "orig.PRO.8.10"
+      ]
+    },
+    {
+      "id": "PRO.8.11",
+      "number": 11,
+      "text": "Bo mądrość jest lepsza niż perły i żadne kosztowności jej nie dorównują.",
+      "sourceRefs": [
+        "orig.PRO.8.11"
+      ]
+    },
+    {
+      "id": "PRO.8.12",
+      "number": 12,
+      "text": "Ja, mądrość, mieszkam z roztropnością i znajduję poznanie rozwagi.",
+      "sourceRefs": [
+        "orig.PRO.8.12"
+      ]
+    },
+    {
+      "id": "PRO.8.13",
+      "number": 13,
+      "text": "Bojaźń PANA to nienawidzić zła; pychy i wyniosłości, złej drogi i przewrotnych ust nienawidzę.",
+      "sourceRefs": [
+        "orig.PRO.8.13"
+      ]
+    },
+    {
+      "id": "PRO.8.14",
+      "number": 14,
+      "text": "U mnie rada i zdrowy sąd; ja jestem rozumem, u mnie moc.",
+      "sourceRefs": [
+        "orig.PRO.8.14"
+      ]
+    },
+    {
+      "id": "PRO.8.15",
+      "number": 15,
+      "text": "Przeze mnie królowie królują, a władcy stanowią sprawiedliwość.",
+      "sourceRefs": [
+        "orig.PRO.8.15"
+      ]
+    },
+    {
+      "id": "PRO.8.16",
+      "number": 16,
+      "text": "Przeze mnie rządzą książęta i dostojnicy, wszyscy sędziowie sprawiedliwości.",
+      "sourceRefs": [
+        "orig.PRO.8.16"
+      ]
+    },
+    {
+      "id": "PRO.8.17",
+      "number": 17,
+      "text": "Ja miłuję tych, którzy mnie miłują, a ci, którzy mnie pilnie szukają, znajdują mnie.",
+      "sourceRefs": [
+        "orig.PRO.8.17"
+      ]
+    },
+    {
+      "id": "PRO.8.18",
+      "number": 18,
+      "text": "Bogactwo i chwała są przy mnie, trwały majątek i sprawiedliwość.",
+      "sourceRefs": [
+        "orig.PRO.8.18"
+      ]
+    },
+    {
+      "id": "PRO.8.19",
+      "number": 19,
+      "text": "Mój owoc jest lepszy niż złoto, nawet najczystsze, a mój plon niż wyborne srebro.",
+      "sourceRefs": [
+        "orig.PRO.8.19"
+      ]
+    },
+    {
+      "id": "PRO.8.20",
+      "number": 20,
+      "text": "Chodzę ścieżką sprawiedliwości, pośród ścieżek prawa,",
+      "sourceRefs": [
+        "orig.PRO.8.20"
+      ]
+    },
+    {
+      "id": "PRO.8.21",
+      "number": 21,
+      "text": "aby dać dziedzictwo tym, którzy mnie miłują, i napełnić ich skarbce.",
+      "sourceRefs": [
+        "orig.PRO.8.21"
+      ]
+    },
+    {
+      "id": "PRO.8.22",
+      "number": 22,
+      "text": "PAN mnie nabył jako początek swojej drogi, przed swoimi dziełami, od dawna.",
+      "sourceRefs": [
+        "orig.PRO.8.22"
+      ]
+    },
+    {
+      "id": "PRO.8.23",
+      "number": 23,
+      "text": "Od wieków zostałam ustanowiona, od początku, przed pradawnymi czasami ziemi.",
+      "sourceRefs": [
+        "orig.PRO.8.23"
+      ]
+    },
+    {
+      "id": "PRO.8.24",
+      "number": 24,
+      "text": "Gdy nie było głębin, zostałam zrodzona, gdy nie było źródeł obfitych w wody.",
+      "sourceRefs": [
+        "orig.PRO.8.24"
+      ]
+    },
+    {
+      "id": "PRO.8.25",
+      "number": 25,
+      "text": "Zanim góry zostały osadzone, przed pagórkami zostałam zrodzona;",
+      "sourceRefs": [
+        "orig.PRO.8.25"
+      ]
+    },
+    {
+      "id": "PRO.8.26",
+      "number": 26,
+      "text": "zanim uczynił ziemię i pola i początek prochów świata.",
+      "sourceRefs": [
+        "orig.PRO.8.26"
+      ]
+    },
+    {
+      "id": "PRO.8.27",
+      "number": 27,
+      "text": "Gdy przygotowywał niebiosa, tam byłam; gdy zakreślał krąg nad obliczem głębi;",
+      "sourceRefs": [
+        "orig.PRO.8.27"
+      ]
+    },
+    {
+      "id": "PRO.8.28",
+      "number": 28,
+      "text": "gdy utwierdzał obłoki w górze, gdy wzmacniał źródła głębi;",
+      "sourceRefs": [
+        "orig.PRO.8.28"
+      ]
+    },
+    {
+      "id": "PRO.8.29",
+      "number": 29,
+      "text": "gdy morzu wyznaczał jego granicę, aby wody nie przekraczały Jego rozkazu, gdy zakreślał fundamenty ziemi;",
+      "sourceRefs": [
+        "orig.PRO.8.29"
+      ]
+    },
+    {
+      "id": "PRO.8.30",
+      "number": 30,
+      "text": "wtedy byłam przy Nim jako mistrzyni i byłam codzienną rozkoszą, igrając przed Nim w każdym czasie,",
+      "sourceRefs": [
+        "orig.PRO.8.30"
+      ]
+    },
+    {
+      "id": "PRO.8.31",
+      "number": 31,
+      "text": "igrając na Jego zamieszkałej ziemi, a moja rozkosz przy synach ludzkich.",
+      "sourceRefs": [
+        "orig.PRO.8.31"
+      ]
+    },
+    {
+      "id": "PRO.8.32",
+      "number": 32,
+      "text": "Teraz więc, synowie, słuchajcie mnie: Szczęśliwi ci, którzy strzegą moich dróg.",
+      "sourceRefs": [
+        "orig.PRO.8.32"
+      ]
+    },
+    {
+      "id": "PRO.8.33",
+      "number": 33,
+      "text": "Słuchajcie pouczenia i bądźcie mądrzy, nie odrzucajcie go.",
+      "sourceRefs": [
+        "orig.PRO.8.33"
+      ]
+    },
+    {
+      "id": "PRO.8.34",
+      "number": 34,
+      "text": "Szczęśliwy człowiek, który mnie słucha, czuwając codziennie u moich drzwi, strzegąc odrzwi moich bram.",
+      "sourceRefs": [
+        "orig.PRO.8.34"
+      ]
+    },
+    {
+      "id": "PRO.8.35",
+      "number": 35,
+      "text": "Bo kto mnie znajduje, znajduje życie i uzyskuje łaskę od PANA.",
+      "sourceRefs": [
+        "orig.PRO.8.35"
+      ]
+    },
+    {
+      "id": "PRO.8.36",
+      "number": 36,
+      "text": "Lecz kto mnie mija, szkodzi swojej duszy; wszyscy, którzy mnie nienawidzą, miłują śmierć.",
+      "sourceRefs": [
+        "orig.PRO.8.36"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.8.1",
+      "verseNumber": 1,
+      "text": "הֲלֹֽא־חָכְמָ֥ה תִקְרָ֑א וּ֝תְבוּנָ֗ה תִּתֵּ֥ן קוֹלָֽהּ ׃ Lematy: הֲלֹֽא (3808); חָכְמָ֥ה (2451); תִקְרָ֑א (7121); וּ֝תְבוּנָ֗ה (8394); תִּתֵּ֥ן (5414); קוֹלָֽהּ (6963)."
+    },
+    {
+      "id": "orig.PRO.8.2",
+      "verseNumber": 2,
+      "text": "בְּרֹאשׁ־מְרוֹמִ֥ים עֲלֵי־דָ֑רֶךְ בֵּ֖ית נְתִיב֣וֹת נִצָּֽבָה ׃ Lematy: בְּרֹאשׁ (7218); מְרוֹמִ֥ים (4791); עֲלֵי (5921); דָ֑רֶךְ (1870); בֵּ֖ית (1004); נְתִיב֣וֹת (5410); נִצָּֽבָה (5324)."
+    },
+    {
+      "id": "orig.PRO.8.3",
+      "verseNumber": 3,
+      "text": "לְיַד־שְׁעָרִ֥ים לְפִי־קָ֑רֶת מְב֖וֹא פְתָחִ֣ים תָּרֹֽנָּה ׃ Lematy: לְיַד (3027); שְׁעָרִ֥ים (8179); לְפִי (6310); קָ֑רֶת (7176); מְב֖וֹא (3996); פְתָחִ֣ים (6607); תָּרֹֽנָּה (7442)."
+    },
+    {
+      "id": "orig.PRO.8.4",
+      "verseNumber": 4,
+      "text": "אֲלֵיכֶ֣ם אִישִׁ֣ים אֶקְרָ֑א וְ֝קוֹלִ֗י אֶל־בְּנֵ֥י אָדָֽם ׃ Lematy: אֲלֵיכֶ֣ם (413); אִישִׁ֣ים (376); אֶקְרָ֑א (7121); וְ֝קוֹלִ֗י (6963); אֶל (413); בְּנֵ֥י (1121); אָדָֽם (120)."
+    },
+    {
+      "id": "orig.PRO.8.5",
+      "verseNumber": 5,
+      "text": "הָבִ֣ינוּ פְתָאיִ֣ם עָרְמָ֑ה וּ֝כְסִילִ֗ים הָבִ֥ינוּ לֵֽב ׃ Lematy: הָבִ֣ינוּ (995); פְתָאיִ֣ם (6612); עָרְמָ֑ה (6195); וּ֝כְסִילִ֗ים (3684); הָבִ֥ינוּ (995); לֵֽב (3820)."
+    },
+    {
+      "id": "orig.PRO.8.6",
+      "verseNumber": 6,
+      "text": "שִׁ֭מְעוּ כִּֽי־נְגִידִ֣ים אֲדַבֵּ֑ר וּמִפְתַּ֥ח שְׂ֝פָתַ֗י מֵישָׁרִֽים ׃ Lematy: שִׁ֭מְעוּ (8085); כִּֽי (3588); נְגִידִ֣ים (5057); אֲדַבֵּ֑ר (1696); וּמִפְתַּ֥ח (4669); שְׂ֝פָתַ֗י (8193); מֵישָׁרִֽים (4339)."
+    },
+    {
+      "id": "orig.PRO.8.7",
+      "verseNumber": 7,
+      "text": "כִּֽי־אֱ֭מֶת יֶהְגֶּ֣ה חִכִּ֑י וְתוֹעֲבַ֖ת שְׂפָתַ֣י רֶֽשַׁע ׃ Lematy: כִּֽי (3588); אֱ֭מֶת (571); יֶהְגֶּ֣ה (1897); חִכִּ֑י (2441); וְתוֹעֲבַ֖ת (8441); שְׂפָתַ֣י (8193); רֶֽשַׁע (7562)."
+    },
+    {
+      "id": "orig.PRO.8.8",
+      "verseNumber": 8,
+      "text": "בְּצֶ֥דֶק כָּל־אִמְרֵי־פִ֑י אֵ֥ין בָּ֝הֶ֗ם נִפְתָּ֥ל וְעִקֵּֽשׁ ׃ Lematy: בְּצֶ֥דֶק (6664); כָּל (3605); אִמְרֵי (561); פִ֑י (6310); אֵ֥ין (369); בָּ֝הֶ֗ם (b); נִפְתָּ֥ל (6617); וְעִקֵּֽשׁ (6141)."
+    },
+    {
+      "id": "orig.PRO.8.9",
+      "verseNumber": 9,
+      "text": "כֻּלָּ֣ם נְ֭כֹחִים לַמֵּבִ֑ין וִֽ֝ישָׁרִ֗ים לְמֹ֣צְאֵי דָֽעַת ׃ Lematy: כֻּלָּ֣ם (3605); נְ֭כֹחִים (5228); לַמֵּבִ֑ין (995); וִֽ֝ישָׁרִ֗ים (3477); לְמֹ֣צְאֵי (4672); דָֽעַת (1847)."
+    },
+    {
+      "id": "orig.PRO.8.10",
+      "verseNumber": 10,
+      "text": "קְחֽוּ־מוּסָרִ֥י וְאַל־כָּ֑סֶף וְ֝דַ֗עַת מֵחָר֥וּץ נִבְחָֽר ׃ Lematy: קְחֽוּ (3947); מוּסָרִ֥י (4148); וְאַל (408); כָּ֑סֶף (3701); וְ֝דַ֗עַת (1847); מֵחָר֥וּץ (2742); נִבְחָֽר (977)."
+    },
+    {
+      "id": "orig.PRO.8.11",
+      "verseNumber": 11,
+      "text": "כִּֽי־טוֹבָ֣ה חָ֭כְמָה מִפְּנִינִ֑ים וְכָל־חֲ֝פָצִ֗ים לֹ֣א יִֽשְׁווּ־בָֽהּ ׃ Lematy: כִּֽי (3588); טוֹבָ֣ה (2896); חָ֭כְמָה (2451); מִפְּנִינִ֑ים (6443); וְכָל (3605); חֲ֝פָצִ֗ים (2656); לֹ֣א (3808); יִֽשְׁווּ (7737); בָֽהּ (b)."
+    },
+    {
+      "id": "orig.PRO.8.12",
+      "verseNumber": 12,
+      "text": "אֲֽנִי־חָ֭כְמָה שָׁכַ֣נְתִּי עָרְמָ֑ה וְדַ֖עַת מְזִמּ֣וֹת אֶמְצָֽא ׃ Lematy: אֲֽנִי (589); חָ֭כְמָה (2451); שָׁכַ֣נְתִּי (7931); עָרְמָ֑ה (6195); וְדַ֖עַת (1847); מְזִמּ֣וֹת (4209); אֶמְצָֽא (4672)."
+    },
+    {
+      "id": "orig.PRO.8.13",
+      "verseNumber": 13,
+      "text": "יִֽרְאַ֣ת יְהוָה֮ שְֽׂנֹ֫את רָ֥ע גֵּ֘אָ֤ה וְגָא֨וֹן ׀ וְדֶ֣רֶךְ רָ֭ע וּפִ֨י תַהְפֻּכ֬וֹת שָׂנֵֽאתִי ׃ Lematy: יִֽרְאַ֣ת (3374); יְהוָה֮ (3068); שְֽׂנֹ֫את (8130); רָ֥ע (7451); גֵּ֘אָ֤ה (1344); וְגָא֨וֹן (1347); וְדֶ֣רֶךְ (1870); רָ֭ע (7451); וּפִ֨י (6310); תַהְפֻּכ֬וֹת (8419); שָׂנֵֽאתִי (8130)."
+    },
+    {
+      "id": "orig.PRO.8.14",
+      "verseNumber": 14,
+      "text": "לִֽי־עֵ֭צָה וְתוּשִׁיָּ֑ה אֲנִ֥י בִ֝ינָ֗ה לִ֣י גְבוּרָֽה ׃ Lematy: לִֽי (l); עֵ֭צָה (6098); וְתוּשִׁיָּ֑ה (8454); אֲנִ֥י (589); בִ֝ינָ֗ה (998); לִ֣י (l); גְבוּרָֽה (1369)."
+    },
+    {
+      "id": "orig.PRO.8.15",
+      "verseNumber": 15,
+      "text": "בִּ֭י מְלָכִ֣ים יִמְלֹ֑כוּ וְ֝רוֹזְנִ֗ים יְחֹ֣קְקוּ צֶֽדֶק ׃ Lematy: בִּ֭י (b); מְלָכִ֣ים (4428); יִמְלֹ֑כוּ (4427); וְ֝רוֹזְנִ֗ים (7336); יְחֹ֣קְקוּ (2710); צֶֽדֶק (6664)."
+    },
+    {
+      "id": "orig.PRO.8.16",
+      "verseNumber": 16,
+      "text": "בִּ֭י שָׂרִ֣ים יָשֹׂ֑רוּ וּ֝נְדִיבִ֗ים כָּל־שֹׁ֥פְטֵי צֶֽדֶק ׃ Lematy: בִּ֭י (b); שָׂרִ֣ים (8269); יָשֹׂ֑רוּ (8323); וּ֝נְדִיבִ֗ים (5081); כָּל (3605); שֹׁ֥פְטֵי (8199); צֶֽדֶק (6664)."
+    },
+    {
+      "id": "orig.PRO.8.17",
+      "verseNumber": 17,
+      "text": "אֲ֭נִי אֹהֲבַ֣י אֵהָ֑ב וּ֝מְשַׁחֲרַ֗י יִמְצָאֻֽנְנִי ׃ Lematy: אֲ֭נִי (589); אֹהֲבַ֣י (157); אֵהָ֑ב (157); וּ֝מְשַׁחֲרַ֗י (7836); יִמְצָאֻֽנְנִי (4672). Ketiw: אהביה; qere: אֹהֲבַ֣י — warstwa Oryginału i Przekład idą za qere."
+    },
+    {
+      "id": "orig.PRO.8.18",
+      "verseNumber": 18,
+      "text": "עֹֽשֶׁר־וְכָב֥וֹד אִתִּ֑י ה֥וֹן עָ֝תֵ֗ק וּצְדָקָֽה ׃ Lematy: עֹֽשֶׁר (6239); וְכָב֥וֹד (3519); אִתִּ֑י (854); ה֥וֹן (1952); עָ֝תֵ֗ק (6276); וּצְדָקָֽה (6666)."
+    },
+    {
+      "id": "orig.PRO.8.19",
+      "verseNumber": 19,
+      "text": "ט֣וֹב פִּ֭רְיִי מֵחָר֣וּץ וּמִפָּ֑ז וּ֝תְבוּאָתִ֗י מִכֶּ֥סֶף נִבְחָֽר ׃ Lematy: ט֣וֹב (2896); פִּ֭רְיִי (6529); מֵחָר֣וּץ (2742); וּמִפָּ֑ז (6337); וּ֝תְבוּאָתִ֗י (8393); מִכֶּ֥סֶף (3701); נִבְחָֽר (977)."
+    },
+    {
+      "id": "orig.PRO.8.20",
+      "verseNumber": 20,
+      "text": "בְּאֹֽרַח־צְדָקָ֥ה אֲהַלֵּ֑ך בְּ֝ת֗וֹךְ נְתִיב֥וֹת מִשְׁפָּֽט ׃ Lematy: בְּאֹֽרַח (734); צְדָקָ֥ה (6666); אֲהַלֵּ֑ך (1980); בְּ֝ת֗וֹךְ (8432); נְתִיב֥וֹת (5410); מִשְׁפָּֽט (4941)."
+    },
+    {
+      "id": "orig.PRO.8.21",
+      "verseNumber": 21,
+      "text": "לְהַנְחִ֖יל אֹהֲבַ֥י ׀ יֵ֑שׁ וְאֹצְרֹ֖תֵיהֶ֣ם אֲמַלֵּֽא ׃ פ Lematy: לְהַנְחִ֖יל (5157); אֹהֲבַ֥י (157); יֵ֑שׁ (3426); וְאֹצְרֹ֖תֵיהֶ֣ם (214); אֲמַלֵּֽא (4390)."
+    },
+    {
+      "id": "orig.PRO.8.22",
+      "verseNumber": 22,
+      "text": "יְֽהוָ֗ה קָ֭נָנִי רֵאשִׁ֣ית דַּרְכּ֑וֹ קֶ֖דֶם מִפְעָלָ֣יו מֵאָֽז ׃ Lematy: יְֽהוָ֗ה (3068); קָ֭נָנִי (7069); רֵאשִׁ֣ית (7225); דַּרְכּ֑וֹ (1870); קֶ֖דֶם (6924); מִפְעָלָ֣יו (4659); מֵאָֽז (227)."
+    },
+    {
+      "id": "orig.PRO.8.23",
+      "verseNumber": 23,
+      "text": "מֵ֭עוֹלָם נִסַּ֥כְתִּי מֵרֹ֗אשׁ מִקַּדְמֵי־אָֽרֶץ ׃ Lematy: מֵ֭עוֹלָם (5769); נִסַּ֥כְתִּי (5258); מֵרֹ֗אשׁ (7218); מִקַּדְמֵי (6924); אָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.PRO.8.24",
+      "verseNumber": 24,
+      "text": "בְּאֵין־תְּהֹמ֥וֹת חוֹלָ֑לְתִּי בְּאֵ֥ין מַ֝עְיָנ֗וֹת נִכְבַּדֵּי־מָֽיִם ׃ Lematy: בְּאֵין (369); תְּהֹמ֥וֹת (8415); חוֹלָ֑לְתִּי (2342); בְּאֵ֥ין (369); מַ֝עְיָנ֗וֹת (4599); נִכְבַּדֵּי (3513); מָֽיִם (4325)."
+    },
+    {
+      "id": "orig.PRO.8.25",
+      "verseNumber": 25,
+      "text": "בְּטֶ֣רֶם הָרִ֣ים הָטְבָּ֑עוּ לִפְנֵ֖י גְבָע֣וֹת חוֹלָֽלְתִּי ׃ Lematy: בְּטֶ֣רֶם (2962); הָרִ֣ים (2022); הָטְבָּ֑עוּ (2883); לִפְנֵ֖י (6440); גְבָע֣וֹת (1389); חוֹלָֽלְתִּי (2342)."
+    },
+    {
+      "id": "orig.PRO.8.26",
+      "verseNumber": 26,
+      "text": "עַד־לֹ֣א עָ֭שָׂה אֶ֣רֶץ וְחוּצ֑וֹת וְ֝רֹ֗אשׁ עָפְר֥וֹת תֵּבֵֽל ׃ Lematy: עַד (5704); לֹ֣א (3808); עָ֭שָׂה (6213); אֶ֣רֶץ (776); וְחוּצ֑וֹת (2351); וְ֝רֹ֗אשׁ (7218); עָפְר֥וֹת (6083); תֵּבֵֽל (8398)."
+    },
+    {
+      "id": "orig.PRO.8.27",
+      "verseNumber": 27,
+      "text": "בַּהֲכִינ֣וֹ שָׁ֭מַיִם שָׁ֣ם אָ֑נִי בְּח֥וּקוֹ ח֝֗וּג עַל־פְּנֵ֥י תְהֽוֹם ׃ Lematy: בַּהֲכִינ֣וֹ (3559); שָׁ֭מַיִם (8064); שָׁ֣ם (8033); אָ֑נִי (589); בְּח֥וּקוֹ (2710); ח֝֗וּג (2329); עַל (5921); פְּנֵ֥י (6440); תְהֽוֹם (8415)."
+    },
+    {
+      "id": "orig.PRO.8.28",
+      "verseNumber": 28,
+      "text": "בְּאַמְּצ֣וֹ שְׁחָקִ֣ים מִמָּ֑עַל בַּ֝עֲז֗וֹז עִינ֥וֹת תְּהוֹם ׃ Lematy: בְּאַמְּצ֣וֹ (553); שְׁחָקִ֣ים (7834); מִמָּ֑עַל (4605); בַּ֝עֲז֗וֹז (5810); עִינ֥וֹת (5869); תְּהוֹם (8415)."
+    },
+    {
+      "id": "orig.PRO.8.29",
+      "verseNumber": 29,
+      "text": "בְּשׂ֘וּמ֤וֹ לַיָּ֨ם ׀ חֻקּ֗וֹ וּ֭מַיִם לֹ֣א יַֽעַבְרוּ־פִ֑יו בְּ֝חוּק֗וֹ מ֣וֹסְדֵי אָֽרֶץ ׃ Lematy: בְּשׂ֘וּמ֤וֹ (7760); לַיָּ֨ם (3220); חֻקּ֗וֹ (2706); וּ֭מַיִם (4325); לֹ֣א (3808); יַֽעַבְרוּ (5674); פִ֑יו (6310); בְּ֝חוּק֗וֹ (2710); מ֣וֹסְדֵי (4144); אָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.PRO.8.30",
+      "verseNumber": 30,
+      "text": "וָֽאֶהְיֶ֥ה אֶצְל֗וֹ אָ֫מ֥וֹן וָֽאֶהְיֶ֣ה שַׁ֭עֲשֻׁעִים י֤וֹם ׀ י֑וֹם מְשַׂחֶ֖קֶת לְפָנָ֣יו בְּכָל־עֵֽת ׃ Lematy: וָֽאֶהְיֶ֥ה (1961); אֶצְל֗וֹ (681); אָ֫מ֥וֹן (525); וָֽאֶהְיֶ֣ה (1961); שַׁ֭עֲשֻׁעִים (8191); י֤וֹם (3117); י֑וֹם (3117); מְשַׂחֶ֖קֶת (7832); לְפָנָ֣יו (6440); בְּכָל (3605); עֵֽת (6256)."
+    },
+    {
+      "id": "orig.PRO.8.31",
+      "verseNumber": 31,
+      "text": "מְ֭שַׂחֶקֶת בְּתֵבֵ֣ל אַרְצ֑וֹ וְ֝שַׁעֲשֻׁעַ֗י אֶת־בְּנֵ֥י אָדָֽם ׃ פ Lematy: מְ֭שַׂחֶקֶת (7832); בְּתֵבֵ֣ל (8398); אַרְצ֑וֹ (776); וְ֝שַׁעֲשֻׁעַ֗י (8191); אֶת (854); בְּנֵ֥י (1121); אָדָֽם (120)."
+    },
+    {
+      "id": "orig.PRO.8.32",
+      "verseNumber": 32,
+      "text": "וְעַתָּ֣ה בָ֭נִים שִׁמְעוּ־לִ֑י וְ֝אַשְׁרֵ֗י דְּרָכַ֥י יִשְׁמֹֽרוּ ׃ Lematy: וְעַתָּ֣ה (6258); בָ֭נִים (1121); שִׁמְעוּ (8085); לִ֑י (l); וְ֝אַשְׁרֵ֗י (835); דְּרָכַ֥י (1870); יִשְׁמֹֽרוּ (8104)."
+    },
+    {
+      "id": "orig.PRO.8.33",
+      "verseNumber": 33,
+      "text": "שִׁמְע֖וּ מוּסָ֥ר וַחֲכָ֗מוּ וְאַל־תִּפְרָֽעוּ ׃ Lematy: שִׁמְע֖וּ (8085); מוּסָ֥ר (4148); וַחֲכָ֗מוּ (2449); וְאַל (408); תִּפְרָֽעוּ (6544)."
+    },
+    {
+      "id": "orig.PRO.8.34",
+      "verseNumber": 34,
+      "text": "אַ֥שְֽׁרֵי אָדָם֮ שֹׁמֵ֪עַֽ֫ לִ֥י לִשְׁקֹ֣ד עַל־דַּ֭לְתֹתַי י֤וֹם ׀ י֑וֹם לִ֝שְׁמֹ֗ר מְזוּזֹ֥ת פְּתָחָֽי ׃ Lematy: אַ֥שְֽׁרֵי (835); אָדָם֮ (120); שֹׁמֵ֪עַֽ֫ (8085); לִ֥י (l); לִשְׁקֹ֣ד (8245); עַל (5921); דַּ֭לְתֹתַי (1817); י֤וֹם (3117); י֑וֹם (3117); לִ֝שְׁמֹ֗ר (8104); מְזוּזֹ֥ת (4201); פְּתָחָֽי (6607)."
+    },
+    {
+      "id": "orig.PRO.8.35",
+      "verseNumber": 35,
+      "text": "כִּ֣י מֹ֭צְאִי מָצָ֣א חַיִּ֑ים וַיָּ֥פֶק רָ֝צ֗וֹן מֵיְהוָֽה ׃ Lematy: כִּ֣י (3588); מֹ֭צְאִי (4672); מָצָ֣א (4672); חַיִּ֑ים (2416); וַיָּ֥פֶק (6329); רָ֝צ֗וֹן (7522); מֵיְהוָֽה (3068). Ketiw: מצאי; qere: מָצָ֣א — warstwa Oryginału i Przekład idą za qere."
+    },
+    {
+      "id": "orig.PRO.8.36",
+      "verseNumber": 36,
+      "text": "וְֽ֭חֹטְאִי חֹמֵ֣ס נַפְשׁ֑וֹ כָּל־מְ֝שַׂנְאַ֗י אָ֣הֲבוּ מָֽוֶת ׃ פ Lematy: וְֽ֭חֹטְאִי (2398); חֹמֵ֣ס (2554); נַפְשׁ֑וֹ (5315); כָּל (3605); מְ֝שַׂנְאַ֗י (8130); אָ֣הֲבוּ (157); מָֽוֶת (4194)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.8",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: mądrość woła, rozum podnosi głos → wyżyny, droga i rozstaje → bramy i wejście do miasta → do was, ludzie, wołam → prostaczkowie i głupcy, uczcie się → słowa szlachetne i prawe → podniebienie mówi prawdę → bez przewrotności i krętości → proste dla rozumnego → pouczenie zamiast srebra → mądrość lepsza niż perły → mieszka z roztropnością → bojaźń PANA nienawidzi zła → rada, rozum i moc → królowie królują przez nią → książęta i sędziowie sprawiedliwości → miłuję miłujących mnie → bogactwo, chwała i trwały majątek → owoc lepszy niż złoto → ścieżka sprawiedliwości → dziedzictwo i skarbce → PAN nabył ją jako początek drogi → ustanowiona od wieków → zrodzona przed głębinami → przed górami i pagórkami → przed ziemią i polami → przy niebiosach i kręgu głębi → obłoki i źródła głębi → granica morza i fundamenty ziemi → mistrzyni i codzienna rozkosz → igra przy synach ludzkich → synowie, słuchajcie mnie → słuchajcie pouczenia → szczęśliwy czuwający u drzwi → życie i łaska od PANA → szkoda duszy i miłość śmierci.\n- הלא־חכמה תקרא ותבונה תתן קולה ׃ (werset pierwszy) oddano „Czyż mądrość nie woła, a rozum nie podnosi swojego głosu?” — karta decyzji.\n- בראש־מרומים עלי־דרך בית נתיבות נצבה ׃ (werset drugi) oddano „Na szczytach wyżyn, przy drodze, na rozstajach ścieżek stoi;” — karta decyzji.\n- ליד־שערים לפי־קרת מבוא פתחים תרנה ׃ (werset trzeci) oddano „przy bramach, u wejścia do miasta, przy wejściu w drzwi głośno woła:” — karta decyzji.\n- אליכם אישים אקרא וקולי אל־בני אדם ׃ (werset czwarty) oddano „„Do was, ludzie, wołam, a mój głos do synów ludzkich.” — karta decyzji.\n- הבינו פתאים ערמה וכסילים הבינו לב ׃ (werset piąty) oddano „Prostaczkowie, nauczcie się roztropności, a głupcy, nauczcie się rozumu.” — karta decyzji.\n- שמעו כי־נגידים אדבר ומפתח שפתי מישרים ׃ (werset szósty) oddano „Słuchajcie, bo mówię rzeczy szlachetne, a otwarcie moich warg to rzeczy prawe.” — karta decyzji.\n- כי־אמת יהגה חכי ותועבת שפתי רשע ׃ (werset siódmy) oddano „Bo moje podniebienie mówi prawdę, a nieprawość jest obrzydliwością dla moich warg.” — karta decyzji.\n- בצדק כל־אמרי־פי אין בהם נפתל ועקש ׃ (werset ósmy) oddano „Wszystkie słowa moich ust są w sprawiedliwości; nie ma w nich nic przewrotnego ani krętego.” — karta decyzji.\n- כלם נכחים למבין וישרים למצאי דעת ׃ (werset dziewiąty) oddano „Wszystkie są proste dla rozumnego i prawe dla tych, którzy znajdują poznanie.” — karta decyzji.\n- קחו־מוסרי ואל־כסף ודעת מחרוץ נבחר ׃ (werset dziesiąty) oddano „Przyjmijcie moje pouczenie, a nie srebro, i poznanie raczej niż wyborne złoto.” — karta decyzji.\n- כי־טובה חכמה מפנינים וכל־חפצים לא ישוו־בה ׃ (werset jedenasty) oddano „Bo mądrość jest lepsza niż perły i żadne kosztowności jej nie dorównują.” — karta decyzji.\n- אני־חכמה שכנתי ערמה ודעת מזמות אמצא ׃ (werset dwunasty) oddano „Ja, mądrość, mieszkam z roztropnością i znajduję poznanie rozwagi.” — karta decyzji.\n- יראת יהוה שנאת רע גאה וגאון ׀ ודרך רע ופי תהפכות שנאתי ׃ (werset trzynasty) oddano „Bojaźń PANA to nienawidzić zła; pychy i wyniosłości, złej drogi i przewrotnych ust nienawidzę.” — karta decyzji.\n- לי־עצה ותושיה אני בינה לי גבורה ׃ (werset czternasty) oddano „U mnie rada i zdrowy sąd; ja jestem rozumem, u mnie moc.” — karta decyzji.\n- בי מלכים ימלכו ורוזנים יחקקו צדק ׃ (werset piętnasty) oddano „Przeze mnie królowie królują, a władcy stanowią sprawiedliwość.” — karta decyzji.\n- בי שרים ישרו ונדיבים כל־שפטי צדק ׃ (werset szesnasty) oddano „Przeze mnie rządzą książęta i dostojnicy, wszyscy sędziowie sprawiedliwości.” — karta decyzji.\n- אני אהבי אהב ומשחרי ימצאנני ׃ (werset siedemnasty) oddano „Ja miłuję tych, którzy mnie miłują, a ci, którzy mnie pilnie szukają, znajdują mnie.” — karta decyzji.\n- עשר־וכבוד אתי הון עתק וצדקה ׃ (werset osiemnasty) oddano „Bogactwo i chwała są przy mnie, trwały majątek i sprawiedliwość.” — karta decyzji.\n- טוב פריי מחרוץ ומפז ותבואתי מכסף נבחר ׃ (werset dziewiętnasty) oddano „Mój owoc jest lepszy niż złoto, nawet najczystsze, a mój plon niż wyborne srebro.” — karta decyzji.\n- בארח־צדקה אהלך בתוך נתיבות משפט ׃ (werset dwudziesty) oddano „Chodzę ścieżką sprawiedliwości, pośród ścieżek prawa,” — karta decyzji.\n- להנחיל אהבי ׀ יש ואצרתיהם אמלא ׃ פ (werset dwudziesty pierwszy) oddano „aby dać dziedzictwo tym, którzy mnie miłują, i napełnić ich skarbce.” — karta decyzji.\n- יהוה קנני ראשית דרכו קדם מפעליו מאז ׃ (werset dwudziesty drugi) oddano „PAN mnie nabył jako początek swojej drogi, przed swoimi dziełami, od dawna.” — karta decyzji.\n- מעולם נסכתי מראש מקדמי־ארץ ׃ (werset dwudziesty trzeci) oddano „Od wieków zostałam ustanowiona, od początku, przed pradawnymi czasami ziemi.” — karta decyzji.\n- באין־תהמות חוללתי באין מעינות נכבדי־מים ׃ (werset dwudziesty czwarty) oddano „Gdy nie było głębin, zostałam zrodzona, gdy nie było źródeł obfitych w wody.” — karta decyzji.\n- בטרם הרים הטבעו לפני גבעות חוללתי ׃ (werset dwudziesty piąty) oddano „Zanim góry zostały osadzone, przed pagórkami zostałam zrodzona;” — karta decyzji.\n- עד־לא עשה ארץ וחוצות וראש עפרות תבל ׃ (werset dwudziesty szósty) oddano „zanim uczynił ziemię i pola i początek prochów świata.” — karta decyzji.\n- בהכינו שמים שם אני בחוקו חוג על־פני תהום ׃ (werset dwudziesty siódmy) oddano „Gdy przygotowywał niebiosa, tam byłam; gdy zakreślał krąg nad obliczem głębi;” — karta decyzji.\n- באמצו שחקים ממעל בעזוז עינות תהום ׃ (werset dwudziesty ósmy) oddano „gdy utwierdzał obłoki w górze, gdy wzmacniał źródła głębi;” — karta decyzji.\n- בשומו לים ׀ חקו ומים לא יעברו־פיו בחוקו מוסדי ארץ ׃ (werset dwudziesty dziewiąty) oddano „gdy morzu wyznaczał jego granicę, aby wody nie przekraczały Jego rozkazu, gdy zakreślał fundamenty ziemi;” — karta decyzji.\n- ואהיה אצלו אמון ואהיה שעשעים יום ׀ יום משחקת לפניו בכל־עת ׃ (werset trzydziesty) oddano „wtedy byłam przy Nim jako mistrzyni i byłam codzienną rozkoszą, igrając przed Nim w każdym czasie,” — karta decyzji.\n- משחקת בתבל ארצו ושעשעי את־בני אדם ׃ פ (werset trzydziesty pierwszy) oddano „igrając na Jego zamieszkałej ziemi, a moja rozkosz przy synach ludzkich.” — karta decyzji.\n- ועתה בנים שמעו־לי ואשרי דרכי ישמרו ׃ (werset trzydziesty drugi) oddano „Teraz więc, synowie, słuchajcie mnie: Szczęśliwi ci, którzy strzegą moich dróg.” — karta decyzji.\n- שמעו מוסר וחכמו ואל־תפרעו ׃ (werset trzydziesty trzeci) oddano „Słuchajcie pouczenia i bądźcie mądrzy, nie odrzucajcie go.” — karta decyzji.\n- אשרי אדם שמע לי לשקד על־דלתתי יום ׀ יום לשמר מזוזת פתחי ׃ (werset trzydziesty czwarty) oddano „Szczęśliwy człowiek, który mnie słucha, czuwając codziennie u moich drzwi, strzegąc odrzwi moich bram.” — karta decyzji.\n- כי מצאי מצא חיים ויפק רצון מיהוה ׃ (werset trzydziesty piąty) oddano „Bo kto mnie znajduje, znajduje życie i uzyskuje łaskę od PANA.” — karta decyzji.\n- וחטאי חמס נפשו כל־משנאי אהבו מות ׃ פ (werset trzydziesty szósty) oddano „Lecz kto mnie mija, szkodzi swojej duszy; wszyscy, którzy mnie nienawidzą, miłują śmierć.” — karta decyzji.\n- פנינים (werset jedenasty) oddano „perły” — alternatywa „korale” w karcie decyzji; źródło nie rozstrzyga polskiego odpowiednika.\n- תושיה (werset czternasty) oddano „zdrowy sąd” — alternatywa „rozwaga” w karcie decyzji.\n- Ketiw/qere (werset siedemnasty): ketiw אהביה, qere אֹהֲבַי („tych, którzy mnie miłują”) — Przekład idzie za qere.\n- קנני (werset dwudziesty drugi) oddano „nabył mnie” — czasownik קנה znaczy nabywać, posiadać, a w kontekstach stwórczych także tworzyć; alternatywa „stworzył mnie” w karcie decyzji, bez rozstrzygania doktrynalnego przez agenta.\n- נסכתי (werset dwudziesty trzeci) oddano „zostałam ustanowiona” — forma bierna od rdzenia związanego z wylewaniem i ustanawianiem.\n- חוללתי (wersety dwudziesty czwarty i dwudziesty piąty) oddano „zostałam zrodzona” — język rodzenia zachowany dosłownie.\n- אמון (werset trzydziesty) oddano „mistrzyni” — alternatywa „wychowanka” w karcie decyzji; wyraz dopuszcza oba odczytania i agent nie rozstrzyga ponad źródło.\n- אשרי (wersety trzydziesty drugi i trzydziesty czwarty) oddano „Szczęśliwi” i „Szczęśliwy” zgodnie z zasadą BCC.\n- Ketiw/qere (werset trzydziesty piąty): ketiw מצאי, qere מָצָא („znajduje”) — Przekład idzie za qere: „kto mnie znajduje, znajduje życie”.\n- חטאי (werset trzydziesty szósty) oddano „kto mnie mija” — dosłownie „grzeszący przeciw mnie / chybiający mnie”; alternatywa w karcie decyzji przez „omija”.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Czyż mądrość nie woła, a rozum nie po… (werset pierwszy)\nPropozycja: „Czyż mądrość nie woła, a rozum nie podnosi swojego głosu?” (rekomenduję). Alternatywa: „Czy mądrość nie woła i rozum nie podnosi głosu swego?”. Uzasadnienie: הלא־חכמה תקרא ותבונה תתן קולה ׃. Status: YELLOW.\n\n### YELLOW 2 — Na szczytach wyżyn, przy drodze, na r… (werset drugi)\nPropozycja: „Na szczytach wyżyn, przy drodze, na rozstajach ścieżek stoi;” (rekomenduję). Alternatywa: „Na wierzchołkach wzgórz, przy drodze, na skrzyżowaniach ścieżek stoi;”. Uzasadnienie: בראש־מרומים עלי־דרך בית נתיבות נצבה ׃. Status: YELLOW.\n\n### YELLOW 3 — przy bramach, u wejścia do miasta, pr… (werset trzeci)\nPropozycja: „przy bramach, u wejścia do miasta, przy wejściu w drzwi głośno woła:” (rekomenduję). Alternatywa: „przy bramach, u wlotu do miasta, u wejścia drzwi woła donośnie:”. Uzasadnienie: ליד־שערים לפי־קרת מבוא פתחים תרנה ׃. Status: YELLOW.\n\n### YELLOW 4 — „Do was, ludzie, wołam, a mój głos do… (werset czwarty)\nPropozycja: „„Do was, ludzie, wołam, a mój głos do synów ludzkich.” (rekomenduję). Alternatywa: „„Do was, mężowie, wołam, a głos mój do synów człowieczych.”. Uzasadnienie: אליכם אישים אקרא וקולי אל־בני אדם ׃. Status: YELLOW.\n\n### YELLOW 5 — Prostaczkowie, nauczcie się roztropno… (werset piąty)\nPropozycja: „Prostaczkowie, nauczcie się roztropności, a głupcy, nauczcie się rozumu.” (rekomenduję). Alternatywa: „Prości, zrozumcie roztropność, a głupcy, zrozumcie serce.”. Uzasadnienie: הבינו פתאים ערמה וכסילים הבינו לב ׃. Status: YELLOW.\n\n### YELLOW 6 — Słuchajcie, bo mówię rzeczy szlachetn… (werset szósty)\nPropozycja: „Słuchajcie, bo mówię rzeczy szlachetne, a otwarcie moich warg to rzeczy prawe.” (rekomenduję). Alternatywa: „Słuchajcie, gdyż mówię rzeczy wzniosłe, a wargi moje otwierają się na prawość.”. Uzasadnienie: שמעו כי־נגידים אדבר ומפתח שפתי מישרים ׃. Status: YELLOW.\n\n### YELLOW 7 — Bo moje podniebienie mówi prawdę, a n… (werset siódmy)\nPropozycja: „Bo moje podniebienie mówi prawdę, a nieprawość jest obrzydliwością dla moich warg.” (rekomenduję). Alternatywa: „Podniebienie moje bowiem głosi prawdę, a nieprawość jest obrzydliwością warg moich.”. Uzasadnienie: כי־אמת יהגה חכי ותועבת שפתי רשע ׃. Status: YELLOW.\n\n### YELLOW 8 — Wszystkie słowa moich ust są w sprawi… (werset ósmy)\nPropozycja: „Wszystkie słowa moich ust są w sprawiedliwości; nie ma w nich nic przewrotnego ani krętego.” (rekomenduję). Alternatywa: „Wszystkie słowa ust moich są sprawiedliwe; nie ma w nich nic krętego ani przewrotnego.”. Uzasadnienie: בצדק כל־אמרי־פי אין בהם נפתל ועקש ׃. Status: YELLOW.\n\n### YELLOW 9 — Wszystkie są proste dla rozumnego i p… (werset dziewiąty)\nPropozycja: „Wszystkie są proste dla rozumnego i prawe dla tych, którzy znajdują poznanie.” (rekomenduję). Alternatywa: „Wszystkie są jasne dla rozumnego i prawe dla znajdujących wiedzę.”. Uzasadnienie: כלם נכחים למבין וישרים למצאי דעת ׃. Status: YELLOW.\n\n### YELLOW 10 — Przyjmijcie moje pouczenie, a nie sre… (werset dziesiąty)\nPropozycja: „Przyjmijcie moje pouczenie, a nie srebro, i poznanie raczej niż wyborne złoto.” (rekomenduję). Alternatywa: „Bierzcie pouczenie moje zamiast srebra i wiedzę raczej niż złoto wyborne.”. Uzasadnienie: קחו־מוסרי ואל־כסף ודעת מחרוץ נבחר ׃. Status: YELLOW.\n\n### YELLOW 11 — Bo mądrość jest lepsza niż perły i ża… (werset jedenasty)\nPropozycja: „Bo mądrość jest lepsza niż perły i żadne kosztowności jej nie dorównują.” (rekomenduję). Alternatywa: „Mądrość bowiem lepsza jest od korali i żadne klejnoty jej nie dorównają.”. Uzasadnienie: כי־טובה חכמה מפנינים וכל־חפצים לא ישוו־בה ׃. Status: YELLOW.\n\n### YELLOW 12 — Ja, mądrość, mieszkam z roztropnością… (werset dwunasty)\nPropozycja: „Ja, mądrość, mieszkam z roztropnością i znajduję poznanie rozwagi.” (rekomenduję). Alternatywa: „Ja, mądrość, mieszkam z roztropnością i znajduję wiedzę roztropnych zamysłów.”. Uzasadnienie: אני־חכמה שכנתי ערמה ודעת מזמות אמצא ׃. Status: YELLOW.\n\n### YELLOW 13 — Bojaźń PANA to nienawidzić zła; pychy… (werset trzynasty)\nPropozycja: „Bojaźń PANA to nienawidzić zła; pychy i wyniosłości, złej drogi i przewrotnych ust nienawidzę.” (rekomenduję). Alternatywa: „Bojaźń PANA jest nienawiścią zła; pychy, wyniosłości, złej drogi i ust przewrotnych nienawidzę.”. Uzasadnienie: יראת יהוה שנאת רע גאה וגאון ׀ ודרך רע ופי תהפכות שנאתי ׃. Status: YELLOW.\n\n### YELLOW 14 — U mnie rada i zdrowy sąd; ja jestem r… (werset czternasty)\nPropozycja: „U mnie rada i zdrowy sąd; ja jestem rozumem, u mnie moc.” (rekomenduję). Alternatywa: „Moja jest rada i rozwaga; ja jestem rozumem, moja jest moc.”. Uzasadnienie: לי־עצה ותושיה אני בינה לי גבורה ׃. Status: YELLOW.\n\n### YELLOW 15 — Przeze mnie królowie królują, a władc… (werset piętnasty)\nPropozycja: „Przeze mnie królowie królują, a władcy stanowią sprawiedliwość.” (rekomenduję). Alternatywa: „Przeze mnie królują królowie, a książęta ustanawiają sprawiedliwość.”. Uzasadnienie: בי מלכים ימלכו ורוזנים יחקקו צדק ׃. Status: YELLOW.\n\n### YELLOW 16 — Przeze mnie rządzą książęta i dostojn… (werset szesnasty)\nPropozycja: „Przeze mnie rządzą książęta i dostojnicy, wszyscy sędziowie sprawiedliwości.” (rekomenduję). Alternatywa: „Przeze mnie panują książęta i dostojnicy, wszyscy sędziowie sprawiedliwi.”. Uzasadnienie: בי שרים ישרו ונדיבים כל־שפטי צדק ׃. Status: YELLOW.\n\n### YELLOW 17 — Ja miłuję tych, którzy mnie miłują, a… (werset siedemnasty)\nPropozycja: „Ja miłuję tych, którzy mnie miłują, a ci, którzy mnie pilnie szukają, znajdują mnie.” (rekomenduję). Alternatywa: „Miłuję miłujących mnie, a szukający mnie pilnie znajdują mnie.”. Uzasadnienie: אני אהבי אהב ומשחרי ימצאנני ׃. Status: YELLOW.\n\n### YELLOW 18 — Bogactwo i chwała są przy mnie, trwał… (werset osiemnasty)\nPropozycja: „Bogactwo i chwała są przy mnie, trwały majątek i sprawiedliwość.” (rekomenduję). Alternatywa: „Przy mnie jest bogactwo i chwała, majątek trwały i sprawiedliwość.”. Uzasadnienie: עשר־וכבוד אתי הון עתק וצדקה ׃. Status: YELLOW.\n\n### YELLOW 19 — Mój owoc jest lepszy niż złoto, nawet… (werset dziewiętnasty)\nPropozycja: „Mój owoc jest lepszy niż złoto, nawet najczystsze, a mój plon niż wyborne srebro.” (rekomenduję). Alternatywa: „Owoc mój lepszy jest niż złoto, niż złoto czyste, a plon mój niż srebro wyborne.”. Uzasadnienie: טוב פריי מחרוץ ומפז ותבואתי מכסף נבחר ׃. Status: YELLOW.\n\n### YELLOW 20 — Chodzę ścieżką sprawiedliwości, pośró… (werset dwudziesty)\nPropozycja: „Chodzę ścieżką sprawiedliwości, pośród ścieżek prawa,” (rekomenduję). Alternatywa: „Kroczę drogą sprawiedliwości, pośród ścieżek sądu,”. Uzasadnienie: בארח־צדקה אהלך בתוך נתיבות משפט ׃. Status: YELLOW.\n\n### YELLOW 21 — aby dać dziedzictwo tym, którzy mnie… (werset dwudziesty pierwszy)\nPropozycja: „aby dać dziedzictwo tym, którzy mnie miłują, i napełnić ich skarbce.” (rekomenduję). Alternatywa: „aby miłującym mnie dać dziedzictwo i skarbce ich napełnić.”. Uzasadnienie: להנחיל אהבי ׀ יש ואצרתיהם אמלא ׃ פ. Status: YELLOW.\n\n### YELLOW 22 — PAN mnie nabył jako początek swojej d… (werset dwudziesty drugi)\nPropozycja: „PAN mnie nabył jako początek swojej drogi, przed swoimi dziełami, od dawna.” (rekomenduję). Alternatywa: „PAN mnie stworzył na początku drogi swojej, przed dziełami swymi, od dawna.”. Uzasadnienie: יהוה קנני ראשית דרכו קדם מפעליו מאז ׃. Status: YELLOW.\n\n### YELLOW 23 — Od wieków zostałam ustanowiona, od po… (werset dwudziesty trzeci)\nPropozycja: „Od wieków zostałam ustanowiona, od początku, przed pradawnymi czasami ziemi.” (rekomenduję). Alternatywa: „Od wieków jestem ustanowiona, od początku, przed powstaniem ziemi.”. Uzasadnienie: מעולם נסכתי מראש מקדמי־ארץ ׃. Status: YELLOW.\n\n### YELLOW 24 — Gdy nie było głębin, zostałam zrodzon… (werset dwudziesty czwarty)\nPropozycja: „Gdy nie było głębin, zostałam zrodzona, gdy nie było źródeł obfitych w wody.” (rekomenduję). Alternatywa: „Gdy nie było otchłani, zostałam zrodzona, gdy nie było źródeł pełnych wody.”. Uzasadnienie: באין־תהמות חוללתי באין מעינות נכבדי־מים ׃. Status: YELLOW.\n\n### YELLOW 25 — Zanim góry zostały osadzone, przed pa… (werset dwudziesty piąty)\nPropozycja: „Zanim góry zostały osadzone, przed pagórkami zostałam zrodzona;” (rekomenduję). Alternatywa: „Zanim góry zostały ugruntowane, przed pagórkami zostałam zrodzona;”. Uzasadnienie: בטרם הרים הטבעו לפני גבעות חוללתי ׃. Status: YELLOW.\n\n### YELLOW 26 — zanim uczynił ziemię i pola i począte… (werset dwudziesty szósty)\nPropozycja: „zanim uczynił ziemię i pola i początek prochów świata.” (rekomenduję). Alternatywa: „zanim uczynił ziemię i otwarte przestrzenie, i pierwsze prochy świata.”. Uzasadnienie: עד־לא עשה ארץ וחוצות וראש עפרות תבל ׃. Status: YELLOW.\n\n### YELLOW 27 — Gdy przygotowywał niebiosa, tam byłam… (werset dwudziesty siódmy)\nPropozycja: „Gdy przygotowywał niebiosa, tam byłam; gdy zakreślał krąg nad obliczem głębi;” (rekomenduję). Alternatywa: „Gdy umacniał niebiosa, byłam tam; gdy zakreślał okrąg nad powierzchnią otchłani;”. Uzasadnienie: בהכינו שמים שם אני בחוקו חוג על־פני תהום ׃. Status: YELLOW.\n\n### YELLOW 28 — gdy utwierdzał obłoki w górze, gdy wz… (werset dwudziesty ósmy)\nPropozycja: „gdy utwierdzał obłoki w górze, gdy wzmacniał źródła głębi;” (rekomenduję). Alternatywa: „gdy utwierdzał chmury w górze, gdy umacniał źródła otchłani;”. Uzasadnienie: באמצו שחקים ממעל בעזוז עינות תהום ׃. Status: YELLOW.\n\n### YELLOW 29 — gdy morzu wyznaczał jego granicę, aby… (werset dwudziesty dziewiąty)\nPropozycja: „gdy morzu wyznaczał jego granicę, aby wody nie przekraczały Jego rozkazu, gdy zakreślał fundamenty ziemi;” (rekomenduję). Alternatywa: „gdy morzu stawiał granicę, by wody nie przekraczały rozkazu Jego, gdy zakreślał posady ziemi;”. Uzasadnienie: בשומו לים ׀ חקו ומים לא יעברו־פיו בחוקו מוסדי ארץ ׃. Status: YELLOW.\n\n### YELLOW 30 — wtedy byłam przy Nim jako mistrzyni i… (werset trzydziesty)\nPropozycja: „wtedy byłam przy Nim jako mistrzyni i byłam codzienną rozkoszą, igrając przed Nim w każdym czasie,” (rekomenduję). Alternatywa: „byłam wtedy przy Nim jako wychowanka i codziennie byłam Jego rozkoszą, igrając przed Nim zawsze,”. Uzasadnienie: ואהיה אצלו אמון ואהיה שעשעים יום ׀ יום משחקת לפניו בכל־עת ׃. Status: YELLOW.\n\n### YELLOW 31 — igrając na Jego zamieszkałej ziemi, a… (werset trzydziesty pierwszy)\nPropozycja: „igrając na Jego zamieszkałej ziemi, a moja rozkosz przy synach ludzkich.” (rekomenduję). Alternatywa: „igrając na okręgu ziemi Jego, a rozkosz moja przy synach człowieczych.”. Uzasadnienie: משחקת בתבל ארצו ושעשעי את־בני אדם ׃ פ. Status: YELLOW.\n\n### YELLOW 32 — Teraz więc, synowie, słuchajcie mnie:… (werset trzydziesty drugi)\nPropozycja: „Teraz więc, synowie, słuchajcie mnie: Szczęśliwi ci, którzy strzegą moich dróg.” (rekomenduję). Alternatywa: „A teraz, synowie, słuchajcie mnie: Szczęśliwi, którzy dróg moich strzegą.”. Uzasadnienie: ועתה בנים שמעו־לי ואשרי דרכי ישמרו ׃. Status: YELLOW.\n\n### YELLOW 33 — Słuchajcie pouczenia i bądźcie mądrzy… (werset trzydziesty trzeci)\nPropozycja: „Słuchajcie pouczenia i bądźcie mądrzy, nie odrzucajcie go.” (rekomenduję). Alternatywa: „Słuchajcie pouczenia i mądrzejcie, a nie odrzucajcie go.”. Uzasadnienie: שמעו מוסר וחכמו ואל־תפרעו ׃. Status: YELLOW.\n\n### YELLOW 34 — Szczęśliwy człowiek, który mnie słuch… (werset trzydziesty czwarty)\nPropozycja: „Szczęśliwy człowiek, który mnie słucha, czuwając codziennie u moich drzwi, strzegąc odrzwi moich bram.” (rekomenduję). Alternatywa: „Szczęśliwy człowiek słuchający mnie, czuwający co dzień u drzwi moich, strzegący progów bram moich.”. Uzasadnienie: אשרי אדם שמע לי לשקד על־דלתתי יום ׀ יום לשמר מזוזת פתחי ׃. Status: YELLOW.\n\n### YELLOW 35 — Bo kto mnie znajduje, znajduje życie… (werset trzydziesty piąty)\nPropozycja: „Bo kto mnie znajduje, znajduje życie i uzyskuje łaskę od PANA.” (rekomenduję). Alternatywa: „Kto mnie bowiem znajduje, znajduje życie i otrzymuje łaskę od PANA.”. Uzasadnienie: כי מצאי מצא חיים ויפק רצון מיהוה ׃. Status: YELLOW.\n\n### YELLOW 36 — Lecz kto mnie mija, szkodzi swojej du… (werset trzydziesty szósty)\nPropozycja: „Lecz kto mnie mija, szkodzi swojej duszy; wszyscy, którzy mnie nienawidzą, miłują śmierć.” (rekomenduję). Alternatywa: „A kto mnie omija, krzywdzi duszę swoją; wszyscy nienawidzący mnie miłują śmierć.”. Uzasadnienie: וחטאי חמס נפשו כל־משנאי אהבו מות ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere wersetów siedemnastego i trzydziestego piątego odnotowane."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.8",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nMądrość nie szepcze w ukryciu — woła przy bramach i na rozstajach, a potem opowiada o czasie, gdy jeszcze nie było głębin, gór i ziemi. Słuchanie jej jest więc powrotem do porządku starszego niż nasze pośpiechy.\n\nPytania: Czy czuwam codziennie u drzwi mądrości, czy tylko zaglądam, gdy jest źle? Czy bojaźń PANA widać u mnie w nienawiści zła, pychy i przewrotnych ust?\n\nGest na dziś: wybierz dziś pouczenie zamiast szybkiego zysku w jednej konkretnej sprawie i zapisz, co wybrałeś.\n\nModlitwa: PANIE, który jesteś początkiem drogi mądrości, naucz mnie jej słuchać codziennie, abym znalazł życie i łaskę u Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

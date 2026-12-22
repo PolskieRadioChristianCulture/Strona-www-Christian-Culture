@@ -1,0 +1,533 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 6",
+  "chapter": 6,
+  "chapterTitle": "Księga Przysłów — Rozdział 6",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.47.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO1-PRO10"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/6/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Poręczenie za bliźniego: ratuj się jak gazela",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Idź do mrówki, leniwcze",
+      "startVerse": 6,
+      "endVerse": 11
+    },
+    {
+      "title": "Człowiek nikczemny i jego nagła klęska",
+      "startVerse": 12,
+      "endVerse": 15
+    },
+    {
+      "title": "Sześć rzeczy nienawidzi PAN, a siedem jest obrzydliwością",
+      "startVerse": 16,
+      "endVerse": 19
+    },
+    {
+      "title": "Przykazanie ojca i nauka matki: strzeż się złej kobiety",
+      "startVerse": 20,
+      "endVerse": 26
+    },
+    {
+      "title": "Ogień na łonie: cudzołóstwo niszczy duszę",
+      "startVerse": 27,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.6.1",
+      "number": 1,
+      "text": "Synu mój, jeśli poręczyłeś za bliźniego, podałeś rękę za obcego,",
+      "sourceRefs": [
+        "orig.PRO.6.1"
+      ]
+    },
+    {
+      "id": "PRO.6.2",
+      "number": 2,
+      "text": "usidliłeś się słowami swoich ust, zostałeś schwytany słowami swoich ust.",
+      "sourceRefs": [
+        "orig.PRO.6.2"
+      ]
+    },
+    {
+      "id": "PRO.6.3",
+      "number": 3,
+      "text": "Uczyń więc to, synu mój, i ratuj się, bo dostałeś się w rękę bliźniego: idź, upokórz się i nalegaj na bliźniego.",
+      "sourceRefs": [
+        "orig.PRO.6.3"
+      ]
+    },
+    {
+      "id": "PRO.6.4",
+      "number": 4,
+      "text": "Nie daj snu swoim oczom ani drzemki swoim powiekom;",
+      "sourceRefs": [
+        "orig.PRO.6.4"
+      ]
+    },
+    {
+      "id": "PRO.6.5",
+      "number": 5,
+      "text": "ratuj się jak gazela z ręki i jak ptak z ręki ptasznika.",
+      "sourceRefs": [
+        "orig.PRO.6.5"
+      ]
+    },
+    {
+      "id": "PRO.6.6",
+      "number": 6,
+      "text": "Idź do mrówki, leniwcze, zobacz jej drogi i bądź mądry.",
+      "sourceRefs": [
+        "orig.PRO.6.6"
+      ]
+    },
+    {
+      "id": "PRO.6.7",
+      "number": 7,
+      "text": "Nie ma wodza, nadzorcy ani władcy,",
+      "sourceRefs": [
+        "orig.PRO.6.7"
+      ]
+    },
+    {
+      "id": "PRO.6.8",
+      "number": 8,
+      "text": "a latem przygotowuje swój chleb, w żniwa gromadzi swój pokarm.",
+      "sourceRefs": [
+        "orig.PRO.6.8"
+      ]
+    },
+    {
+      "id": "PRO.6.9",
+      "number": 9,
+      "text": "Jak długo, leniwcze, będziesz leżał? Kiedy wstaniesz ze swojego snu?",
+      "sourceRefs": [
+        "orig.PRO.6.9"
+      ]
+    },
+    {
+      "id": "PRO.6.10",
+      "number": 10,
+      "text": "Trochę snu, trochę drzemki, trochę złożenia rąk, aby leżeć —",
+      "sourceRefs": [
+        "orig.PRO.6.10"
+      ]
+    },
+    {
+      "id": "PRO.6.11",
+      "number": 11,
+      "text": "a twoje ubóstwo przyjdzie jak wędrowiec, a twój niedostatek jak mąż z tarczą.",
+      "sourceRefs": [
+        "orig.PRO.6.11"
+      ]
+    },
+    {
+      "id": "PRO.6.12",
+      "number": 12,
+      "text": "Człowiek nikczemny, mąż nieprawości, chodzi z przewrotnymi ustami;",
+      "sourceRefs": [
+        "orig.PRO.6.12"
+      ]
+    },
+    {
+      "id": "PRO.6.13",
+      "number": 13,
+      "text": "mruga okiem, daje znaki nogą, wskazuje palcami;",
+      "sourceRefs": [
+        "orig.PRO.6.13"
+      ]
+    },
+    {
+      "id": "PRO.6.14",
+      "number": 14,
+      "text": "przewrotność jest w jego sercu, knuje zło w każdym czasie, sieje spory.",
+      "sourceRefs": [
+        "orig.PRO.6.14"
+      ]
+    },
+    {
+      "id": "PRO.6.15",
+      "number": 15,
+      "text": "Dlatego nagle przyjdzie jego klęska; w jednej chwili zostanie złamany i nie będzie lekarstwa.",
+      "sourceRefs": [
+        "orig.PRO.6.15"
+      ]
+    },
+    {
+      "id": "PRO.6.16",
+      "number": 16,
+      "text": "Sześć rzeczy nienawidzi PAN, a siedem jest obrzydliwością dla Jego duszy:",
+      "sourceRefs": [
+        "orig.PRO.6.16"
+      ]
+    },
+    {
+      "id": "PRO.6.17",
+      "number": 17,
+      "text": "wyniosłe oczy, kłamliwy język i ręce przelewające krew niewinną,",
+      "sourceRefs": [
+        "orig.PRO.6.17"
+      ]
+    },
+    {
+      "id": "PRO.6.18",
+      "number": 18,
+      "text": "serce knujące zamysły nieprawości, nogi spieszne, aby biec ku złu,",
+      "sourceRefs": [
+        "orig.PRO.6.18"
+      ]
+    },
+    {
+      "id": "PRO.6.19",
+      "number": 19,
+      "text": "świadek fałszywy, który tchnie kłamstwami, i ten, który sieje spory między braćmi.",
+      "sourceRefs": [
+        "orig.PRO.6.19"
+      ]
+    },
+    {
+      "id": "PRO.6.20",
+      "number": 20,
+      "text": "Strzeż, synu mój, przykazania swojego ojca i nie porzucaj nauki swojej matki.",
+      "sourceRefs": [
+        "orig.PRO.6.20"
+      ]
+    },
+    {
+      "id": "PRO.6.21",
+      "number": 21,
+      "text": "Przywiąż je zawsze na swoim sercu, zawiąż na swojej szyi.",
+      "sourceRefs": [
+        "orig.PRO.6.21"
+      ]
+    },
+    {
+      "id": "PRO.6.22",
+      "number": 22,
+      "text": "Gdy będziesz chodził, poprowadzi cię; gdy się położysz, będzie cię strzegła; a gdy się obudzisz, będzie z tobą rozmawiała.",
+      "sourceRefs": [
+        "orig.PRO.6.22"
+      ]
+    },
+    {
+      "id": "PRO.6.23",
+      "number": 23,
+      "text": "Bo przykazanie jest lampą, a nauka światłem, a napomnienia karcenia drogą życia,",
+      "sourceRefs": [
+        "orig.PRO.6.23"
+      ]
+    },
+    {
+      "id": "PRO.6.24",
+      "number": 24,
+      "text": "aby strzec cię przed złą kobietą, przed gładkością języka cudzoziemki.",
+      "sourceRefs": [
+        "orig.PRO.6.24"
+      ]
+    },
+    {
+      "id": "PRO.6.25",
+      "number": 25,
+      "text": "Nie pożądaj w swoim sercu jej piękności i niech cię nie schwyta swoimi powiekami.",
+      "sourceRefs": [
+        "orig.PRO.6.25"
+      ]
+    },
+    {
+      "id": "PRO.6.26",
+      "number": 26,
+      "text": "Bo za kobietę nierządną schodzi się do bochenka chleba, a żona męża poluje na cenną duszę.",
+      "sourceRefs": [
+        "orig.PRO.6.26"
+      ]
+    },
+    {
+      "id": "PRO.6.27",
+      "number": 27,
+      "text": "Czy mąż może wziąć ogień na swoje łono, a jego szaty się nie spalą?",
+      "sourceRefs": [
+        "orig.PRO.6.27"
+      ]
+    },
+    {
+      "id": "PRO.6.28",
+      "number": 28,
+      "text": "Czy mąż może chodzić po rozżarzonych węglach, a jego nogi się nie poparzą?",
+      "sourceRefs": [
+        "orig.PRO.6.28"
+      ]
+    },
+    {
+      "id": "PRO.6.29",
+      "number": 29,
+      "text": "Tak ten, kto wchodzi do żony swojego bliźniego; nie będzie niewinny każdy, kto jej dotyka.",
+      "sourceRefs": [
+        "orig.PRO.6.29"
+      ]
+    },
+    {
+      "id": "PRO.6.30",
+      "number": 30,
+      "text": "Nie gardzą złodziejem, gdy kradnie, aby nasycić swoją duszę, gdy jest głodny;",
+      "sourceRefs": [
+        "orig.PRO.6.30"
+      ]
+    },
+    {
+      "id": "PRO.6.31",
+      "number": 31,
+      "text": "lecz gdy zostanie znaleziony, zapłaci siedmiokrotnie, odda cały majątek swojego domu.",
+      "sourceRefs": [
+        "orig.PRO.6.31"
+      ]
+    },
+    {
+      "id": "PRO.6.32",
+      "number": 32,
+      "text": "Kto cudzołoży z kobietą, jest pozbawiony rozumu; kto to czyni, niszczy swoją duszę.",
+      "sourceRefs": [
+        "orig.PRO.6.32"
+      ]
+    },
+    {
+      "id": "PRO.6.33",
+      "number": 33,
+      "text": "Znajdzie cios i hańbę, a jego wstyd nie zostanie wymazany.",
+      "sourceRefs": [
+        "orig.PRO.6.33"
+      ]
+    },
+    {
+      "id": "PRO.6.34",
+      "number": 34,
+      "text": "Bo zazdrość jest gniewem męża i nie okaże litości w dniu zemsty;",
+      "sourceRefs": [
+        "orig.PRO.6.34"
+      ]
+    },
+    {
+      "id": "PRO.6.35",
+      "number": 35,
+      "text": "nie będzie miał względu na żaden okup i nie zgodzi się, choćbyś mnożył dar.",
+      "sourceRefs": [
+        "orig.PRO.6.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.6.1",
+      "verseNumber": 1,
+      "text": "בְּ֭נִי אִם־עָרַ֣בְתָּ לְרֵעֶ֑ךָ תָּקַ֖עְתָּ לַזָּ֣ר כַּפֶּֽיךָ ׃ Lematy: בְּ֭נִי (1121); אִם (518); עָרַ֣בְתָּ (6148); לְרֵעֶ֑ךָ (7453); תָּקַ֖עְתָּ (8628); לַזָּ֣ר (2114); כַּפֶּֽיךָ (3709)."
+    },
+    {
+      "id": "orig.PRO.6.2",
+      "verseNumber": 2,
+      "text": "נוֹקַ֥שְׁתָּ בְאִמְרֵי־פִ֑יךָ נִ֝לְכַּ֗דְתָּ בְּאִמְרֵי־פִֽיךָ ׃ Lematy: נוֹקַ֥שְׁתָּ (3369); בְאִמְרֵי (561); פִ֑יךָ (6310); נִ֝לְכַּ֗דְתָּ (3920); בְּאִמְרֵי (561); פִֽיךָ (6310)."
+    },
+    {
+      "id": "orig.PRO.6.3",
+      "verseNumber": 3,
+      "text": "עֲשֵׂ֨ה זֹ֥את אֵפ֪וֹא ׀ בְּנִ֡י וְֽהִנָּצֵ֗ל כִּ֘י בָ֤אתָ בְכַף־רֵעֶ֑ךָ לֵ֥ךְ הִ֝תְרַפֵּ֗ס וּרְהַ֥ב רֵעֶֽיךָ ׃ Lematy: עֲשֵׂ֨ה (6213); זֹ֥את (2063); אֵפ֪וֹא (645); בְּנִ֡י (1121); וְֽהִנָּצֵ֗ל (5337); כִּ֘י (3588); בָ֤אתָ (935); בְכַף (3709); רֵעֶ֑ךָ (7453); לֵ֥ךְ (3212); הִ֝תְרַפֵּ֗ס (7511); וּרְהַ֥ב (7292); רֵעֶֽיךָ (7453)."
+    },
+    {
+      "id": "orig.PRO.6.4",
+      "verseNumber": 4,
+      "text": "אַל־תִּתֵּ֣ן שֵׁנָ֣ה לְעֵינֶ֑יךָ וּ֝תְנוּמָ֗ה לְעַפְעַפֶּֽיךָ ׃ Lematy: אַל (408); תִּתֵּ֣ן (5414); שֵׁנָ֣ה (8142); לְעֵינֶ֑יךָ (5869); וּ֝תְנוּמָ֗ה (8572); לְעַפְעַפֶּֽיךָ (6079)."
+    },
+    {
+      "id": "orig.PRO.6.5",
+      "verseNumber": 5,
+      "text": "הִ֭נָּצֵל כִּצְבִ֣י מִיָּ֑ד וּ֝כְצִפּ֗וֹר מִיַּ֥ד יָקֽוּשׁ ׃ פ Lematy: הִ֭נָּצֵל (5337); כִּצְבִ֣י (6643); מִיָּ֑ד (3027); וּ֝כְצִפּ֗וֹר (6833); מִיַּ֥ד (3027); יָקֽוּשׁ (3353)."
+    },
+    {
+      "id": "orig.PRO.6.6",
+      "verseNumber": 6,
+      "text": "לֵֽךְ־אֶל־נְמָלָ֥ה עָצֵ֑ל רְאֵ֖ה דְרָכֶ֣יהָ וַחֲכָֽם ׃ Lematy: לֵֽךְ (3212); אֶל (413); נְמָלָ֥ה (5244); עָצֵ֑ל (6102); רְאֵ֖ה (7200); דְרָכֶ֣יהָ (1870); וַחֲכָֽם (2449)."
+    },
+    {
+      "id": "orig.PRO.6.7",
+      "verseNumber": 7,
+      "text": "אֲשֶׁ֖ר אֵֽין־לָ֥הּ קָצִ֗ין שֹׁטֵ֥ר וּמֹשֵֽׁל ׃ Lematy: אֲשֶׁ֖ר (834); אֵֽין (369); לָ֥הּ (l); קָצִ֗ין (7101); שֹׁטֵ֥ר (7860); וּמֹשֵֽׁל (4910)."
+    },
+    {
+      "id": "orig.PRO.6.8",
+      "verseNumber": 8,
+      "text": "תָּכִ֣ין בַּקַּ֣יִץ לַחְמָ֑הּ אָגְרָ֥ה בַ֝קָּצִ֗יר מַאֲכָלָֽהּ ׃ Lematy: תָּכִ֣ין (3559); בַּקַּ֣יִץ (7019); לַחְמָ֑הּ (3899); אָגְרָ֥ה (103); בַ֝קָּצִ֗יר (7105); מַאֲכָלָֽהּ (3978)."
+    },
+    {
+      "id": "orig.PRO.6.9",
+      "verseNumber": 9,
+      "text": "עַד־מָתַ֖י עָצֵ֥ל ׀ תִּשְׁכָּ֑ב מָ֝תַ֗י תָּק֥וּם מִשְּׁנָתֶֽךָ ׃ Lematy: עַד (5704); מָתַ֖י (4970); עָצֵ֥ל (6102); תִּשְׁכָּ֑ב (7901); מָ֝תַ֗י (4970); תָּק֥וּם (6965); מִשְּׁנָתֶֽךָ (8142)."
+    },
+    {
+      "id": "orig.PRO.6.10",
+      "verseNumber": 10,
+      "text": "מְעַ֣ט שֵׁ֭נוֹת מְעַ֣ט תְּנוּמ֑וֹת מְעַ֓ט ׀ חִבֻּ֖ק יָדַ֣יִם לִשְׁכָּֽב ׃ Lematy: מְעַ֣ט (4592); שֵׁ֭נוֹת (8142); מְעַ֣ט (4592); תְּנוּמ֑וֹת (8572); מְעַ֓ט (4592); חִבֻּ֖ק (2264); יָדַ֣יִם (3027); לִשְׁכָּֽב (7901)."
+    },
+    {
+      "id": "orig.PRO.6.11",
+      "verseNumber": 11,
+      "text": "וּבָֽא־כִמְהַלֵּ֥ךְ רֵאשֶׁ֑ךָ וּ֝מַחְסֹֽרְךָ֗ כְּאִ֣ישׁ מָגֵֽן ׃ פ Lematy: וּבָֽא (935); כִמְהַלֵּ֥ךְ (1980); רֵאשֶׁ֑ךָ (7389); וּ֝מַחְסֹֽרְךָ֗ (4270); כְּאִ֣ישׁ (376); מָגֵֽן (4043)."
+    },
+    {
+      "id": "orig.PRO.6.12",
+      "verseNumber": 12,
+      "text": "אָדָ֣ם בְּ֭לִיַּעַל אִ֣ישׁ אָ֑וֶן ה֝וֹלֵ֗ךְ עִקְּשׁ֥וּת פֶּֽה ׃ Lematy: אָדָ֣ם (120); בְּ֭לִיַּעַל (1100); אִ֣ישׁ (376); אָ֑וֶן (205); ה֝וֹלֵ֗ךְ (1980); עִקְּשׁ֥וּת (6143); פֶּֽה (6310)."
+    },
+    {
+      "id": "orig.PRO.6.13",
+      "verseNumber": 13,
+      "text": "קֹרֵ֣ץ בְּ֭עֵינָו מֹלֵ֣ל בְּרַגְלָ֑ו מֹ֝רֶ֗ה בְּאֶצְבְּעֹתָֽיו ׃ Lematy: קֹרֵ֣ץ (7169); בְּ֭עֵינָו (5869); מֹלֵ֣ל (4448); בְּרַגְלָ֑ו (7272); מֹ֝רֶ֗ה (3384); בְּאֶצְבְּעֹתָֽיו (676)."
+    },
+    {
+      "id": "orig.PRO.6.14",
+      "verseNumber": 14,
+      "text": "תַּֽהְפֻּכ֨וֹת ׀ בְּלִבּ֗וֹ חֹרֵ֣שׁ רָ֣ע בְּכָל־עֵ֑ת מִדְיָנִ֥ים (ketiw: מדנים) יְשַׁלֵּֽחַ ׃ Lematy: תַּֽהְפֻּכ֨וֹת (8419); בְּלִבּ֗וֹ (3820); חֹרֵ֣שׁ (2790); רָ֣ע (7451); בְּכָל (3605); עֵ֑ת (6256); מִדְיָנִ֥ים (4066; ketiw מדנים); יְשַׁלֵּֽחַ (7971)."
+    },
+    {
+      "id": "orig.PRO.6.15",
+      "verseNumber": 15,
+      "text": "עַל־כֵּ֗ן פִּ֭תְאֹם יָב֣וֹא אֵיד֑וֹ פֶּ֥תַע יִ֝שָּׁבֵ֗ר וְאֵ֣ין מַרְפֵּֽא ׃ פ Lematy: עַל (5921); כֵּ֗ן (3651); פִּ֭תְאֹם (6597); יָב֣וֹא (935); אֵיד֑וֹ (343); פֶּ֥תַע (6621); יִ֝שָּׁבֵ֗ר (7665); וְאֵ֣ין (369); מַרְפֵּֽא (4832)."
+    },
+    {
+      "id": "orig.PRO.6.16",
+      "verseNumber": 16,
+      "text": "שֶׁשׁ־הֵ֭נָּה שָׂנֵ֣א יְהוָ֑ה וְ֝שֶׁ֗בַע תּוֹעֲבַ֥ת (ketiw: תועבות) נַפְשֽׁוֹ ׃ Lematy: שֶׁשׁ (8337); הֵ֭נָּה (2007); שָׂנֵ֣א (8130); יְהוָ֑ה (3068); וְ֝שֶׁ֗בַע (7651); תּוֹעֲבַ֥ת (8441; ketiw תועבות); נַפְשֽׁוֹ (5315)."
+    },
+    {
+      "id": "orig.PRO.6.17",
+      "verseNumber": 17,
+      "text": "עֵינַ֣יִם רָ֭מוֹת לְשׁ֣וֹן שָׁ֑קֶר וְ֝יָדַ֗יִם שֹׁפְכ֥וֹת דָּם־נָקִֽי ׃ Lematy: עֵינַ֣יִם (5869); רָ֭מוֹת (7311); לְשׁ֣וֹן (3956); שָׁ֑קֶר (8267); וְ֝יָדַ֗יִם (3027); שֹׁפְכ֥וֹת (8210); דָּם (1818); נָקִֽי (5355)."
+    },
+    {
+      "id": "orig.PRO.6.18",
+      "verseNumber": 18,
+      "text": "לֵ֗ב חֹ֭רֵשׁ מַחְשְׁב֣וֹת אָ֑וֶן רַגְלַ֥יִם מְ֝מַהֲר֗וֹת לָר֥וּץ לָֽרָעָה ׃ Lematy: לֵ֗ב (3820); חֹ֭רֵשׁ (2790); מַחְשְׁב֣וֹת (4284); אָ֑וֶן (205); רַגְלַ֥יִם (7272); מְ֝מַהֲר֗וֹת (4116); לָר֥וּץ (7323); לָֽרָעָה (7451)."
+    },
+    {
+      "id": "orig.PRO.6.19",
+      "verseNumber": 19,
+      "text": "יָפִ֣יחַ כְּ֭זָבִים עֵ֣ד שָׁ֑קֶר וּמְשַׁלֵּ֥חַ מְ֝דָנִ֗ים בֵּ֣ין אַחִֽים ׃ פ Lematy: יָפִ֣יחַ (6315); כְּ֭זָבִים (3577); עֵ֣ד (5707); שָׁ֑קֶר (8267); וּמְשַׁלֵּ֥חַ (7971); מְ֝דָנִ֗ים (4090); בֵּ֣ין (996); אַחִֽים (251)."
+    },
+    {
+      "id": "orig.PRO.6.20",
+      "verseNumber": 20,
+      "text": "נְצֹ֣ר בְּ֭נִי מִצְוַ֣ת אָבִ֑יךָ וְאַל־תִּ֝טֹּ֗שׁ תּוֹרַ֥ת אִמֶּֽךָ ׃ Lematy: נְצֹ֣ר (5341); בְּ֭נִי (1121); מִצְוַ֣ת (4687); אָבִ֑יךָ (1); וְאַל (408); תִּ֝טֹּ֗שׁ (5203); תּוֹרַ֥ת (8451); אִמֶּֽךָ (517)."
+    },
+    {
+      "id": "orig.PRO.6.21",
+      "verseNumber": 21,
+      "text": "קָשְׁרֵ֣ם עַל־לִבְּךָ֣ תָמִ֑יד עָ֝נְדֵ֗ם עַל־גַּרְגְּרֹתֶֽךָ ׃ Lematy: קָשְׁרֵ֣ם (7194); עַל (5921); לִבְּךָ֣ (3820); תָמִ֑יד (8548); עָ֝נְדֵ֗ם (6029); עַל (5921); גַּרְגְּרֹתֶֽךָ (1621)."
+    },
+    {
+      "id": "orig.PRO.6.22",
+      "verseNumber": 22,
+      "text": "בְּהִתְהַלֶּכְךָ֨ ׀ תַּנְחֶ֬ה אֹתָ֗ךְ בְּֽ֭שָׁכְבְּךָ תִּשְׁמֹ֣ר עָלֶ֑יךָ וַ֝הֲקִיצ֗וֹתָ הִ֣יא תְשִׂיחֶֽךָ ׃ Lematy: בְּהִתְהַלֶּכְךָ֨ (1980); תַּנְחֶ֬ה (5148); אֹתָ֗ךְ (853); בְּֽ֭שָׁכְבְּךָ (7901); תִּשְׁמֹ֣ר (8104); עָלֶ֑יךָ (5921); וַ֝הֲקִיצ֗וֹתָ (6974); הִ֣יא (1931); תְשִׂיחֶֽךָ (7878)."
+    },
+    {
+      "id": "orig.PRO.6.23",
+      "verseNumber": 23,
+      "text": "כִּ֤י נֵ֣ר מִ֭צְוָה וְת֣וֹרָה א֑וֹר וְדֶ֥רֶךְ חַ֝יִּ֗ים תּוֹכְח֥וֹת מוּסָֽר ׃ Lematy: כִּ֤י (3588); נֵ֣ר (5216); מִ֭צְוָה (4687); וְת֣וֹרָה (8451); א֑וֹר (216); וְדֶ֥רֶךְ (1870); חַ֝יִּ֗ים (2416); תּוֹכְח֥וֹת (8433); מוּסָֽר (4148)."
+    },
+    {
+      "id": "orig.PRO.6.24",
+      "verseNumber": 24,
+      "text": "לִ֭שְׁמָרְךָ מֵאֵ֣שֶׁת רָ֑ע מֵֽ֝חֶלְקַ֗ת לָשׁ֥וֹן נָכְרִיָּֽה ׃ Lematy: לִ֭שְׁמָרְךָ (8104); מֵאֵ֣שֶׁת (802); רָ֑ע (7451); מֵֽ֝חֶלְקַ֗ת (2513); לָשׁ֥וֹן (3956); נָכְרִיָּֽה (5237)."
+    },
+    {
+      "id": "orig.PRO.6.25",
+      "verseNumber": 25,
+      "text": "אַל־תַּחְמֹ֣ד יָ֭פְיָהּ בִּלְבָבֶ֑ךָ וְאַל־תִּ֝קָּֽחֲךָ֗ בְּעַפְעַפֶּֽיהָ ׃ Lematy: אַל (408); תַּחְמֹ֣ד (2530); יָ֭פְיָהּ (3308); בִּלְבָבֶ֑ךָ (3824); וְאַל (408); תִּ֝קָּֽחֲךָ֗ (3947); בְּעַפְעַפֶּֽיהָ (6079)."
+    },
+    {
+      "id": "orig.PRO.6.26",
+      "verseNumber": 26,
+      "text": "כִּ֤י בְעַד־אִשָּׁ֥ה זוֹנָ֗ה עַֽד־כִּכַּ֫ר לָ֥חֶם וְאֵ֥שֶׁת אִ֑ישׁ נֶ֖פֶשׁ יְקָרָ֣ה תָצֽוּד ׃ פ Lematy: כִּ֤י (3588); בְעַד (1157); אִשָּׁ֥ה (802); זוֹנָ֗ה (2181); עַֽד (5704); כִּכַּ֫ר (3603); לָ֥חֶם (3899); וְאֵ֥שֶׁת (802); אִ֑ישׁ (376); נֶ֖פֶשׁ (5315); יְקָרָ֣ה (3368); תָצֽוּד (6679)."
+    },
+    {
+      "id": "orig.PRO.6.27",
+      "verseNumber": 27,
+      "text": "הֲיַחְתֶּ֤ה אִ֓ישׁ אֵ֬שׁ בְּחֵיק֑וֹ וּ֝בְגָדָ֗יו לֹ֣א תִשָּׂרַֽפְנָה ׃ Lematy: הֲיַחְתֶּ֤ה (2846); אִ֓ישׁ (376); אֵ֬שׁ (784); בְּחֵיק֑וֹ (2436); וּ֝בְגָדָ֗יו (899); לֹ֣א (3808); תִשָּׂרַֽפְנָה (8313)."
+    },
+    {
+      "id": "orig.PRO.6.28",
+      "verseNumber": 28,
+      "text": "אִם־יְהַלֵּ֣ךְ אִ֭ישׁ עַל־הַגֶּחָלִ֑ים וְ֝רַגְלָ֗יו לֹ֣א תִכָּוֶֽינָה ׃ Lematy: אִם (518); יְהַלֵּ֣ךְ (1980); אִ֭ישׁ (376); עַל (5921); הַגֶּחָלִ֑ים (1513); וְ֝רַגְלָ֗יו (7272); לֹ֣א (3808); תִכָּוֶֽינָה (3554)."
+    },
+    {
+      "id": "orig.PRO.6.29",
+      "verseNumber": 29,
+      "text": "כֵּ֗ן הַ֭בָּא אֶל־אֵ֣שֶׁת רֵעֵ֑הוּ לֹ֥א יִ֝נָּקֶ֗ה כָּֽל־הַנֹּגֵ֥עַ בָּֽהּ ׃ Lematy: כֵּ֗ן (3651); הַ֭בָּא (935); אֶל (413); אֵ֣שֶׁת (802); רֵעֵ֑הוּ (7453); לֹ֥א (3808); יִ֝נָּקֶ֗ה (5352); כָּֽל (3605); הַנֹּגֵ֥עַ (5060); בָּֽהּ (b)."
+    },
+    {
+      "id": "orig.PRO.6.30",
+      "verseNumber": 30,
+      "text": "לֹא־יָב֣וּזוּ לַ֭גַּנָּב כִּ֣י יִגְנ֑וֹב לְמַלֵּ֥א נַ֝פְשׁ֗וֹ כִּ֣י יִרְעָֽב ׃ Lematy: לֹא (3808); יָב֣וּזוּ (936); לַ֭גַּנָּב (1590); כִּ֣י (3588); יִגְנ֑וֹב (1589); לְמַלֵּ֥א (4390); נַ֝פְשׁ֗וֹ (5315); כִּ֣י (3588); יִרְעָֽב (7456)."
+    },
+    {
+      "id": "orig.PRO.6.31",
+      "verseNumber": 31,
+      "text": "וְ֭נִמְצָא יְשַׁלֵּ֣ם שִׁבְעָתָ֑יִם אֶת־כָּל־ה֖וֹן בֵּית֣וֹ יִתֵּֽן ׃ Lematy: וְ֭נִמְצָא (4672); יְשַׁלֵּ֣ם (7999); שִׁבְעָתָ֑יִם (7659); אֶת (853); כָּל (3605); ה֖וֹן (1952); בֵּית֣וֹ (1004); יִתֵּֽן (5414)."
+    },
+    {
+      "id": "orig.PRO.6.32",
+      "verseNumber": 32,
+      "text": "נֹאֵ֣ף אִשָּׁ֣ה חֲסַר־לֵ֑ב מַֽשְׁחִ֥ית נַ֝פְשׁ֗וֹ ה֣וּא יַעֲשֶֽׂנָּה ׃ Lematy: נֹאֵ֣ף (5003); אִשָּׁ֣ה (802); חֲסַר (2638); לֵ֑ב (3820); מַֽשְׁחִ֥ית (7843); נַ֝פְשׁ֗וֹ (5315); ה֣וּא (1931); יַעֲשֶֽׂנָּה (6213)."
+    },
+    {
+      "id": "orig.PRO.6.33",
+      "verseNumber": 33,
+      "text": "נֶֽגַע־וְקָל֥וֹן יִמְצָ֑א וְ֝חֶרְפָּת֗וֹ לֹ֣א תִמָּחֶֽה ׃ Lematy: נֶֽגַע (5061); וְקָל֥וֹן (7036); יִמְצָ֑א (4672); וְ֝חֶרְפָּת֗וֹ (2781); לֹ֣א (3808); תִמָּחֶֽה (4229)."
+    },
+    {
+      "id": "orig.PRO.6.34",
+      "verseNumber": 34,
+      "text": "כִּֽי־קִנְאָ֥ה חֲמַת־גָּ֑בֶר וְלֹֽא־יַ֝חְמ֗וֹל בְּי֣וֹם נָקָֽם ׃ Lematy: כִּֽי (3588); קִנְאָ֥ה (7068); חֲמַת (2534); גָּ֑בֶר (1397); וְלֹֽא (3808); יַ֝חְמ֗וֹל (2550); בְּי֣וֹם (3117); נָקָֽם (5359)."
+    },
+    {
+      "id": "orig.PRO.6.35",
+      "verseNumber": 35,
+      "text": "לֹא־יִ֭שָּׂא פְּנֵ֣י כָל־כֹּ֑פֶר וְלֹֽא־יֹ֝אבֶ֗ה כִּ֣י תַרְבֶּה־שֹֽׁחַד ׃ פ Lematy: לֹא (3808); יִ֭שָּׂא (5375); פְּנֵ֣י (6440); כָל (3605); כֹּ֑פֶר (3724); וְלֹֽא (3808); יֹ֝אבֶ֗ה (14); כִּ֣י (3588); תַרְבֶּה (7235); שֹֽׁחַד (7810)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.6",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: poręczyłeś za bliźniego → usidliłeś się słowami ust → ratuj się i nalegaj na bliźniego → nie daj snu oczom → ratuj się jak gazela i ptak → idź do mrówki, leniwcze → bez wodza, nadzorcy i władcy → latem przygotowuje chleb → jak długo będziesz leżał → trochę snu, trochę drzemki → ubóstwo jak wędrowiec → człowiek nikczemny, przewrotne usta → mruga okiem, wskazuje palcami → przewrotność w sercu, sieje spory → nagle przyjdzie klęska → sześć rzeczy nienawidzi PAN, siedem obrzydliwości → wyniosłe oczy, kłamliwy język, ręce przelewające krew → serce knujące nieprawość, nogi spieszne ku złu → świadek fałszywy, spory między braćmi → strzeż przykazania ojca, nauki matki → przywiąż je na sercu, zawiąż na szyi → poprowadzi, będzie strzegła, będzie rozmawiała → przykazanie lampą, nauka światłem → aby strzec cię przed złą kobietą → nie pożądaj jej piękności → bochenek chleba i cenna dusza → ogień na łonie → chodzenie po węglach → wchodzący do żony bliźniego → nie gardzą złodziejem z głodu → zapłaci siedmiokrotnie → cudzołożący pozbawiony rozumu → cios, hańba, niewymazany wstyd → zazdrość gniewem męża → brak względu na okup.\n- בני אם־ערבת לרעך תקעת לזר כפיך ׃ (werset pierwszy) oddano „Synu mój, jeśli poręczyłeś za bliźniego, podałeś rękę za obcego,” — karta decyzji.\n- נוקשת באמרי־פיך נלכדת באמרי־פיך ׃ (werset drugi) oddano „usidliłeś się słowami swoich ust, zostałeś schwytany słowami swoich ust.” — karta decyzji.\n- עשה זאת אפוא ׀ בני והנצל כי באת בכף־רעך לך התרפס ורהב רעיך ׃ (werset trzeci) oddano „Uczyń więc to, synu mój, i ratuj się, bo dostałeś się w rękę bliźniego: idź, upokórz się i nalegaj na bliźniego.” — karta decyzji.\n- אל־תתן שנה לעיניך ותנומה לעפעפיך ׃ (werset czwarty) oddano „Nie daj snu swoim oczom ani drzemki swoim powiekom;” — karta decyzji.\n- הנצל כצבי מיד וכצפור מיד יקוש ׃ פ (werset piąty) oddano „ratuj się jak gazela z ręki i jak ptak z ręki ptasznika.” — karta decyzji.\n- לך־אל־נמלה עצל ראה דרכיה וחכם ׃ (werset szósty) oddano „Idź do mrówki, leniwcze, zobacz jej drogi i bądź mądry.” — karta decyzji.\n- אשר אין־לה קצין שטר ומשל ׃ (werset siódmy) oddano „Nie ma wodza, nadzorcy ani władcy,” — karta decyzji.\n- תכין בקיץ לחמה אגרה בקציר מאכלה ׃ (werset ósmy) oddano „a latem przygotowuje swój chleb, w żniwa gromadzi swój pokarm.” — karta decyzji.\n- עד־מתי עצל ׀ תשכב מתי תקום משנתך ׃ (werset dziewiąty) oddano „Jak długo, leniwcze, będziesz leżał? Kiedy wstaniesz ze swojego snu?” — karta decyzji.\n- מעט שנות מעט תנומות מעט ׀ חבק ידים לשכב ׃ (werset dziesiąty) oddano „Trochę snu, trochę drzemki, trochę złożenia rąk, aby leżeć —” — karta decyzji.\n- ובא־כמהלך ראשך ומחסרך כאיש מגן ׃ פ (werset jedenasty) oddano „a twoje ubóstwo przyjdzie jak wędrowiec, a twój niedostatek jak mąż z tarczą.” — karta decyzji.\n- אדם בליעל איש און הולך עקשות פה ׃ (werset dwunasty) oddano „Człowiek nikczemny, mąż nieprawości, chodzi z przewrotnymi ustami;” — karta decyzji.\n- קרץ בעינו מלל ברגלו מרה באצבעתיו ׃ (werset trzynasty) oddano „mruga okiem, daje znaki nogą, wskazuje palcami;” — karta decyzji.\n- תהפכות ׀ בלבו חרש רע בכל־עת מדינים ישלח ׃ (werset czternasty) oddano „przewrotność jest w jego sercu, knuje zło w każdym czasie, sieje spory.” — karta decyzji.\n- על־כן פתאם יבוא אידו פתע ישבר ואין מרפא ׃ פ (werset piętnasty) oddano „Dlatego nagle przyjdzie jego klęska; w jednej chwili zostanie złamany i nie będzie lekarstwa.” — karta decyzji.\n- שש־הנה שנא יהוה ושבע תועבת נפשו ׃ (werset szesnasty) oddano „Sześć rzeczy nienawidzi PAN, a siedem jest obrzydliwością dla Jego duszy:” — karta decyzji.\n- עינים רמות לשון שקר וידים שפכות דם־נקי ׃ (werset siedemnasty) oddano „wyniosłe oczy, kłamliwy język i ręce przelewające krew niewinną,” — karta decyzji.\n- לב חרש מחשבות און רגלים ממהרות לרוץ לרעה ׃ (werset osiemnasty) oddano „serce knujące zamysły nieprawości, nogi spieszne, aby biec ku złu,” — karta decyzji.\n- יפיח כזבים עד שקר ומשלח מדנים בין אחים ׃ פ (werset dziewiętnasty) oddano „świadek fałszywy, który tchnie kłamstwami, i ten, który sieje spory między braćmi.” — karta decyzji.\n- נצר בני מצות אביך ואל־תטש תורת אמך ׃ (werset dwudziesty) oddano „Strzeż, synu mój, przykazania swojego ojca i nie porzucaj nauki swojej matki.” — karta decyzji.\n- קשרם על־לבך תמיד ענדם על־גרגרתך ׃ (werset dwudziesty pierwszy) oddano „Przywiąż je zawsze na swoim sercu, zawiąż na swojej szyi.” — karta decyzji.\n- בהתהלכך ׀ תנחה אתך בשכבך תשמר עליך והקיצות היא תשיחך ׃ (werset dwudziesty drugi) oddano „Gdy będziesz chodził, poprowadzi cię; gdy się położysz, będzie cię strzegła; a gdy się obudzisz, będzie z tobą rozmawiała.” — karta decyzji.\n- כי נר מצוה ותורה אור ודרך חיים תוכחות מוסר ׃ (werset dwudziesty trzeci) oddano „Bo przykazanie jest lampą, a nauka światłem, a napomnienia karcenia drogą życia,” — karta decyzji.\n- לשמרך מאשת רע מחלקת לשון נכריה ׃ (werset dwudziesty czwarty) oddano „aby strzec cię przed złą kobietą, przed gładkością języka cudzoziemki.” — karta decyzji.\n- אל־תחמד יפיה בלבבך ואל־תקחך בעפעפיה ׃ (werset dwudziesty piąty) oddano „Nie pożądaj w swoim sercu jej piękności i niech cię nie schwyta swoimi powiekami.” — karta decyzji.\n- כי בעד־אשה זונה עד־ככר לחם ואשת איש נפש יקרה תצוד ׃ פ (werset dwudziesty szósty) oddano „Bo za kobietę nierządną schodzi się do bochenka chleba, a żona męża poluje na cenną duszę.” — karta decyzji.\n- היחתה איש אש בחיקו ובגדיו לא תשרפנה ׃ (werset dwudziesty siódmy) oddano „Czy mąż może wziąć ogień na swoje łono, a jego szaty się nie spalą?” — karta decyzji.\n- אם־יהלך איש על־הגחלים ורגליו לא תכוינה ׃ (werset dwudziesty ósmy) oddano „Czy mąż może chodzić po rozżarzonych węglach, a jego nogi się nie poparzą?” — karta decyzji.\n- כן הבא אל־אשת רעהו לא ינקה כל־הנגע בה ׃ (werset dwudziesty dziewiąty) oddano „Tak ten, kto wchodzi do żony swojego bliźniego; nie będzie niewinny każdy, kto jej dotyka.” — karta decyzji.\n- לא־יבוזו לגנב כי יגנוב למלא נפשו כי ירעב ׃ (werset trzydziesty) oddano „Nie gardzą złodziejem, gdy kradnie, aby nasycić swoją duszę, gdy jest głodny;” — karta decyzji.\n- ונמצא ישלם שבעתים את־כל־הון ביתו יתן ׃ (werset trzydziesty pierwszy) oddano „lecz gdy zostanie znaleziony, zapłaci siedmiokrotnie, odda cały majątek swojego domu.” — karta decyzji.\n- נאף אשה חסר־לב משחית נפשו הוא יעשנה ׃ (werset trzydziesty drugi) oddano „Kto cudzołoży z kobietą, jest pozbawiony rozumu; kto to czyni, niszczy swoją duszę.” — karta decyzji.\n- נגע־וקלון ימצא וחרפתו לא תמחה ׃ (werset trzydziesty trzeci) oddano „Znajdzie cios i hańbę, a jego wstyd nie zostanie wymazany.” — karta decyzji.\n- כי־קנאה חמת־גבר ולא־יחמול ביום נקם ׃ (werset trzydziesty czwarty) oddano „Bo zazdrość jest gniewem męża i nie okaże litości w dniu zemsty;” — karta decyzji.\n- לא־ישא פני כל־כפר ולא־יאבה כי תרבה־שחד ׃ פ (werset trzydziesty piąty) oddano „nie będzie miał względu na żaden okup i nie zgodzi się, choćbyś mnożył dar.” — karta decyzji.\n- Ketiw/qere: werset czternasty — ketiw מדנים, qere מִדְיָנִים („spory”); werset szesnasty — ketiw תועבות, qere תּוֹעֲבַת („obrzydliwością”); Przekład idzie za qere. W wersecie trzynastym plik źródłowy odnotowuje przy בְּעֵינָו i בְּרַגְלָו noty o odczytaniu ketiw/qere względem BHS (zgodność z L), bez osobnego zapisu ketiw w tekście.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Synu mój, jeśli poręczyłeś za bliźnieg… (werset pierwszy)\nPropozycja: „Synu mój, jeśli poręczyłeś za bliźniego, podałeś rękę za obcego,” (rekomenduję). Alternatywa: „Synu mój, jeżeli poręczyłeś za bliźniego swego, jeżeli podałeś rękę za obcego,”. Uzasadnienie: בני אם־ערבת לרעך תקעת לזר כפיך ׃. Status: YELLOW.\n\n### YELLOW 2 — usidliłeś się słowami swoich ust, zost… (werset drugi)\nPropozycja: „usidliłeś się słowami swoich ust, zostałeś schwytany słowami swoich ust.” (rekomenduję). Alternatywa: „zostałeś usidlony słowami ust swoich, schwytany słowami ust swoich.”. Uzasadnienie: נוקשת באמרי־פיך נלכדת באמרי־פיך ׃. Status: YELLOW.\n\n### YELLOW 3 — Uczyń więc to, synu mój, i ratuj się,… (werset trzeci)\nPropozycja: „Uczyń więc to, synu mój, i ratuj się, bo dostałeś się w rękę bliźniego: idź, upokórz się i nalegaj na bliźniego.” (rekomenduję). Alternatywa: „Uczyń więc to, synu mój, i wybaw się, gdyż dostałeś się w rękę bliźniego swego: idź, uniż się i nalegaj na bliźniego swego.”. Uzasadnienie: עשה זאת אפוא ׀ בני והנצל כי באת בכף־רעך לך התרפס ורהב רעיך ׃. Status: YELLOW.\n\n### YELLOW 4 — Nie daj snu swoim oczom ani drzemki sw… (werset czwarty)\nPropozycja: „Nie daj snu swoim oczom ani drzemki swoim powiekom;” (rekomenduję). Alternatywa: „Nie dawaj snu oczom swoim ani drzemki powiekom swoim;”. Uzasadnienie: אל־תתן שנה לעיניך ותנומה לעפעפיך ׃. Status: YELLOW.\n\n### YELLOW 5 — ratuj się jak gazela z ręki i jak ptak… (werset piąty)\nPropozycja: „ratuj się jak gazela z ręki i jak ptak z ręki ptasznika.” (rekomenduję). Alternatywa: „wybaw się jak gazela z ręki myśliwego i jak ptak z ręki ptasznika.”. Uzasadnienie: הנצל כצבי מיד וכצפור מיד יקוש ׃ פ. Status: YELLOW.\n\n### YELLOW 6 — Idź do mrówki, leniwcze, zobacz jej dr… (werset szósty)\nPropozycja: „Idź do mrówki, leniwcze, zobacz jej drogi i bądź mądry.” (rekomenduję). Alternatywa: „Idź do mrówki, leniwcze, przypatrz się drogom jej i nabierz mądrości.”. Uzasadnienie: לך־אל־נמלה עצל ראה דרכיה וחכם ׃. Status: YELLOW.\n\n### YELLOW 7 — Nie ma wodza, nadzorcy ani władcy,… (werset siódmy)\nPropozycja: „Nie ma wodza, nadzorcy ani władcy,” (rekomenduję). Alternatywa: „Nie ma ona wodza, nadzorcy ani władcy,”. Uzasadnienie: אשר אין־לה קצין שטר ומשל ׃. Status: YELLOW.\n\n### YELLOW 8 — a latem przygotowuje swój chleb, w żni… (werset ósmy)\nPropozycja: „a latem przygotowuje swój chleb, w żniwa gromadzi swój pokarm.” (rekomenduję). Alternatywa: „a w lecie przygotowuje chleb swój, w żniwa gromadzi pokarm swój.”. Uzasadnienie: תכין בקיץ לחמה אגרה בקציר מאכלה ׃. Status: YELLOW.\n\n### YELLOW 9 — Jak długo, leniwcze, będziesz leżał? K… (werset dziewiąty)\nPropozycja: „Jak długo, leniwcze, będziesz leżał? Kiedy wstaniesz ze swojego snu?” (rekomenduję). Alternatywa: „Dokądże, leniwcze, będziesz leżał? Kiedy wstaniesz ze snu swego?”. Uzasadnienie: עד־מתי עצל ׀ תשכב מתי תקום משנתך ׃. Status: YELLOW.\n\n### YELLOW 10 — Trochę snu, trochę drzemki, trochę zło… (werset dziesiąty)\nPropozycja: „Trochę snu, trochę drzemki, trochę złożenia rąk, aby leżeć —” (rekomenduję). Alternatywa: „Trochę snu, trochę drzemki, trochę założenia rąk, aby poleżeć —”. Uzasadnienie: מעט שנות מעט תנומות מעט ׀ חבק ידים לשכב ׃. Status: YELLOW.\n\n### YELLOW 11 — a twoje ubóstwo przyjdzie jak wędrowie… (werset jedenasty)\nPropozycja: „a twoje ubóstwo przyjdzie jak wędrowiec, a twój niedostatek jak mąż z tarczą.” (rekomenduję). Alternatywa: „a ubóstwo twoje przyjdzie jak włóczęga, a niedostatek twój jak mąż zbrojny.”. Uzasadnienie: ובא־כמהלך ראשך ומחסרך כאיש מגן ׃ פ. Status: YELLOW.\n\n### YELLOW 12 — Człowiek nikczemny, mąż nieprawości, c… (werset dwunasty)\nPropozycja: „Człowiek nikczemny, mąż nieprawości, chodzi z przewrotnymi ustami;” (rekomenduję). Alternatywa: „Człowiek podły, mąż nieprawości, chodzi z ustami przewrotnymi;”. Uzasadnienie: אדם בליעל איש און הולך עקשות פה ׃. Status: YELLOW.\n\n### YELLOW 13 — mruga okiem, daje znaki nogą, wskazuje… (werset trzynasty)\nPropozycja: „mruga okiem, daje znaki nogą, wskazuje palcami;” (rekomenduję). Alternatywa: „mruga oczami, szura nogą, daje znaki palcami;”. Uzasadnienie: קרץ בעינו מלל ברגלו מרה באצבעתיו ׃. Status: YELLOW.\n\n### YELLOW 14 — przewrotność jest w jego sercu, knuje… (werset czternasty)\nPropozycja: „przewrotność jest w jego sercu, knuje zło w każdym czasie, sieje spory.” (rekomenduję). Alternatywa: „przewrotności są w sercu jego, zło knuje w każdym czasie, spory wznieca.”. Uzasadnienie: תהפכות ׀ בלבו חרש רע בכל־עת מדינים ישלח ׃. Status: YELLOW.\n\n### YELLOW 15 — Dlatego nagle przyjdzie jego klęska; w… (werset piętnasty)\nPropozycja: „Dlatego nagle przyjdzie jego klęska; w jednej chwili zostanie złamany i nie będzie lekarstwa.” (rekomenduję). Alternatywa: „Dlatego nagle przyjdzie na niego klęska; w jednej chwili zostanie skruszony i nie będzie uleczenia.”. Uzasadnienie: על־כן פתאם יבוא אידו פתע ישבר ואין מרפא ׃ פ. Status: YELLOW.\n\n### YELLOW 16 — Sześć rzeczy nienawidzi PAN, a siedem… (werset szesnasty)\nPropozycja: „Sześć rzeczy nienawidzi PAN, a siedem jest obrzydliwością dla Jego duszy:” (rekomenduję). Alternatywa: „Sześciu rzeczy nienawidzi PAN, a siedem jest obrzydliwością duszy Jego:”. Uzasadnienie: שש־הנה שנא יהוה ושבע תועבת נפשו ׃. Status: YELLOW.\n\n### YELLOW 17 — wyniosłe oczy, kłamliwy język i ręce p… (werset siedemnasty)\nPropozycja: „wyniosłe oczy, kłamliwy język i ręce przelewające krew niewinną,” (rekomenduję). Alternatywa: „oczy wyniosłe, język kłamliwy i ręce, które przelewają krew niewinną,”. Uzasadnienie: עינים רמות לשון שקר וידים שפכות דם־נקי ׃. Status: YELLOW.\n\n### YELLOW 18 — serce knujące zamysły nieprawości, nog… (werset osiemnasty)\nPropozycja: „serce knujące zamysły nieprawości, nogi spieszne, aby biec ku złu,” (rekomenduję). Alternatywa: „serce, które knuje zamysły nieprawości, nogi, które spieszą biec ku złu,”. Uzasadnienie: לב חרש מחשבות און רגלים ממהרות לרוץ לרעה ׃. Status: YELLOW.\n\n### YELLOW 19 — świadek fałszywy, który tchnie kłamstw… (werset dziewiętnasty)\nPropozycja: „świadek fałszywy, który tchnie kłamstwami, i ten, który sieje spory między braćmi.” (rekomenduję). Alternatywa: „świadek fałszywy, który tchnie kłamstwem, i ten, który wznieca spory między braćmi.”. Uzasadnienie: יפיח כזבים עד שקר ומשלח מדנים בין אחים ׃ פ. Status: YELLOW.\n\n### YELLOW 20 — Strzeż, synu mój, przykazania swojego… (werset dwudziesty)\nPropozycja: „Strzeż, synu mój, przykazania swojego ojca i nie porzucaj nauki swojej matki.” (rekomenduję). Alternatywa: „Strzeż, synu mój, przykazania ojca swego i nie odrzucaj nauki matki swojej.”. Uzasadnienie: נצר בני מצות אביך ואל־תטש תורת אמך ׃. Status: YELLOW.\n\n### YELLOW 21 — Przywiąż je zawsze na swoim sercu, zaw… (werset dwudziesty pierwszy)\nPropozycja: „Przywiąż je zawsze na swoim sercu, zawiąż na swojej szyi.” (rekomenduję). Alternatywa: „Przywiąż je na zawsze do serca swego, zawiąż je na szyi swojej.”. Uzasadnienie: קשרם על־לבך תמיד ענדם על־גרגרתך ׃. Status: YELLOW.\n\n### YELLOW 22 — Gdy będziesz chodził, poprowadzi cię;… (werset dwudziesty drugi)\nPropozycja: „Gdy będziesz chodził, poprowadzi cię; gdy się położysz, będzie cię strzegła; a gdy się obudzisz, będzie z tobą rozmawiała.” (rekomenduję). Alternatywa: „Gdy chodzić będziesz, poprowadzi cię; gdy się położysz, strzec cię będzie; a gdy się obudzisz, rozmawiać z tobą będzie.”. Uzasadnienie: בהתהלכך ׀ תנחה אתך בשכבך תשמר עליך והקיצות היא תשיחך ׃. Status: YELLOW.\n\n### YELLOW 23 — Bo przykazanie jest lampą, a nauka świ… (werset dwudziesty trzeci)\nPropozycja: „Bo przykazanie jest lampą, a nauka światłem, a napomnienia karcenia drogą życia,” (rekomenduję). Alternatywa: „Przykazanie bowiem jest lampą, a nauka światłem, a napomnienia pouczenia drogą życia,”. Uzasadnienie: כי נר מצוה ותורה אור ודרך חיים תוכחות מוסר ׃. Status: YELLOW.\n\n### YELLOW 24 — aby strzec cię przed złą kobietą, prze… (werset dwudziesty czwarty)\nPropozycja: „aby strzec cię przed złą kobietą, przed gładkością języka cudzoziemki.” (rekomenduję). Alternatywa: „aby cię ustrzec przed złą kobietą, przed gładkim językiem cudzoziemki.”. Uzasadnienie: לשמרך מאשת רע מחלקת לשון נכריה ׃. Status: YELLOW.\n\n### YELLOW 25 — Nie pożądaj w swoim sercu jej pięknośc… (werset dwudziesty piąty)\nPropozycja: „Nie pożądaj w swoim sercu jej piękności i niech cię nie schwyta swoimi powiekami.” (rekomenduję). Alternatywa: „Nie pożądaj w sercu swoim piękności jej i niech cię nie pochwyci powiekami swoimi.”. Uzasadnienie: אל־תחמד יפיה בלבבך ואל־תקחך בעפעפיה ׃. Status: YELLOW.\n\n### YELLOW 26 — Bo za kobietę nierządną schodzi się do… (werset dwudziesty szósty)\nPropozycja: „Bo za kobietę nierządną schodzi się do bochenka chleba, a żona męża poluje na cenną duszę.” (rekomenduję). Alternatywa: „Przez kobietę bowiem nierządną schodzi człowiek do bochenka chleba, a żona męża czyha na cenne życie.”. Uzasadnienie: כי בעד־אשה זונה עד־ככר לחם ואשת איש נפש יקרה תצוד ׃ פ. Status: YELLOW.\n\n### YELLOW 27 — Czy mąż może wziąć ogień na swoje łono… (werset dwudziesty siódmy)\nPropozycja: „Czy mąż może wziąć ogień na swoje łono, a jego szaty się nie spalą?” (rekomenduję). Alternatywa: „Czy może mąż wziąć ogień na łono swoje, a szaty jego się nie spalą?”. Uzasadnienie: היחתה איש אש בחיקו ובגדיו לא תשרפנה ׃. Status: YELLOW.\n\n### YELLOW 28 — Czy mąż może chodzić po rozżarzonych w… (werset dwudziesty ósmy)\nPropozycja: „Czy mąż może chodzić po rozżarzonych węglach, a jego nogi się nie poparzą?” (rekomenduję). Alternatywa: „Czy może mąż chodzić po rozżarzonych węglach, a nogi jego się nie poparzą?”. Uzasadnienie: אם־יהלך איש על־הגחלים ורגליו לא תכוינה ׃. Status: YELLOW.\n\n### YELLOW 29 — Tak ten, kto wchodzi do żony swojego b… (werset dwudziesty dziewiąty)\nPropozycja: „Tak ten, kto wchodzi do żony swojego bliźniego; nie będzie niewinny każdy, kto jej dotyka.” (rekomenduję). Alternatywa: „Tak jest z tym, kto wchodzi do żony bliźniego swego; nie ujdzie bezkarnie każdy, kto jej dotyka.”. Uzasadnienie: כן הבא אל־אשת רעהו לא ינקה כל־הנגע בה ׃. Status: YELLOW.\n\n### YELLOW 30 — Nie gardzą złodziejem, gdy kradnie, ab… (werset trzydziesty)\nPropozycja: „Nie gardzą złodziejem, gdy kradnie, aby nasycić swoją duszę, gdy jest głodny;” (rekomenduję). Alternatywa: „Nie gardzi się złodziejem, gdy kradnie, aby nasycić duszę swoją, gdy jest głodny;”. Uzasadnienie: לא־יבוזו לגנב כי יגנוב למלא נפשו כי ירעב ׃. Status: YELLOW.\n\n### YELLOW 31 — lecz gdy zostanie znaleziony, zapłaci… (werset trzydziesty pierwszy)\nPropozycja: „lecz gdy zostanie znaleziony, zapłaci siedmiokrotnie, odda cały majątek swojego domu.” (rekomenduję). Alternatywa: „lecz gdy go znajdą, zapłaci siedmiokrotnie, odda cały dobytek domu swego.”. Uzasadnienie: ונמצא ישלם שבעתים את־כל־הון ביתו יתן ׃. Status: YELLOW.\n\n### YELLOW 32 — Kto cudzołoży z kobietą, jest pozbawio… (werset trzydziesty drugi)\nPropozycja: „Kto cudzołoży z kobietą, jest pozbawiony rozumu; kto to czyni, niszczy swoją duszę.” (rekomenduję). Alternatywa: „Kto cudzołoży z kobietą, rozumu jest pozbawiony; kto tak czyni, duszę swoją niszczy.”. Uzasadnienie: נאף אשה חסר־לב משחית נפשו הוא יעשנה ׃. Status: YELLOW.\n\n### YELLOW 33 — Znajdzie cios i hańbę, a jego wstyd ni… (werset trzydziesty trzeci)\nPropozycja: „Znajdzie cios i hańbę, a jego wstyd nie zostanie wymazany.” (rekomenduję). Alternatywa: „Uderzenie i hańbę znajdzie, a wstyd jego nie zostanie starty.”. Uzasadnienie: נגע־וקלון ימצא וחרפתו לא תמחה ׃. Status: YELLOW.\n\n### YELLOW 34 — Bo zazdrość jest gniewem męża i nie ok… (werset trzydziesty czwarty)\nPropozycja: „Bo zazdrość jest gniewem męża i nie okaże litości w dniu zemsty;” (rekomenduję). Alternatywa: „Zazdrość bowiem jest zapalczywością męża i nie zlituje się w dniu pomsty;”. Uzasadnienie: כי־קנאה חמת־גבר ולא־יחמול ביום נקם ׃. Status: YELLOW.\n\n### YELLOW 35 — nie będzie miał względu na żaden okup… (werset trzydziesty piąty)\nPropozycja: „nie będzie miał względu na żaden okup i nie zgodzi się, choćbyś mnożył dar.” (rekomenduję). Alternatywa: „nie będzie miał względu na żaden okup i nie zgodzi się, choćbyś dar mnożył.”. Uzasadnienie: לא־ישא פני כל־כפר ולא־יאבה כי תרבה־שחד ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset czternasty (ketiw מדנים, qere מִדְיָנִים — Przekład idzie za qere „spory”) i werset szesnasty (ketiw תועבות, qere תּוֹעֲבַת — Przekład idzie za qere „obrzydliwością”); w wersecie trzynastym plik źródłowy odnotowuje przy formach בְּעֵינָו i בְּרַגְלָו noty o odczytaniu ketiw/qere względem BHS (zgodność z L), bez osobnego zapisu ketiw w tekście — Przekład idzie za tekstem pliku."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.6",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział uczy pilności mrówki zamiast snu leniwca, nazywa rzeczy nienawidzone przez PANA i ostrzega przed cudzołóstwem jak przed ogniem na łonie; przykazanie ojca i nauka matki są lampą i światłem na drodze życia.\n\nPytania: Czy nie usidliłem się słowami własnych ust i czy ratuję się bez zwłoki? Czy uczę się od mrówki pracować bez nadzorcy, a przykazanie i naukę trzymam przywiązane na sercu?\n\nGest na dziś: wykonać dziś jedną odkładaną pracę bez przypominania i nie dać snu sprawie wymagającej pilnego ratunku.\n\nModlitwa: PANIE, który nienawidzisz kłamstwa i sporów między braćmi, przywiąż swoje przykazanie do mojego serca, prowadź mnie w chodzeniu i strzeż w leżeniu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
