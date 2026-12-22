@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "AMO",
+  "slug": "amosa",
+  "bookName": "Księga Amosa",
+  "shortRef": "Am 9",
+  "chapter": 9,
+  "chapterTitle": "Księga Amosa — Rozdział 9",
+  "expectedVerseCount": 15,
+  "edition": "bcc-pl",
+  "revision": "0.74.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-JOL4-JON1"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/amosa/9/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Pan przy ołtarzu; nie ma ucieczki",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Pan PAN Zastępów; ziemia topnieje",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Jak synowie Kuszytów; grzeszne królestwo",
+      "startVerse": 7,
+      "endVerse": 10
+    },
+    {
+      "title": "Szałas Dawida podniesiony",
+      "startVerse": 11,
+      "endVerse": 12
+    },
+    {
+      "title": "Oracz i żniwiarz; góry ociekają moszczem",
+      "startVerse": 13,
+      "endVerse": 15
+    }
+  ],
+  "verses": [
+    {
+      "id": "AMO.9.1",
+      "number": 1,
+      "text": "Widziałem Pana stojącego przy ołtarzu i powiedział: Uderz głowicę, a zachwieją się progi; i rozbij je na głowach ich wszystkich, a ich pozostałych zabiję mieczem; nie ucieknie im uciekający ani nie umknie im ocalały.",
+      "sourceRefs": [
+        "orig.AMO.9.1"
+      ]
+    },
+    {
+      "id": "AMO.9.2",
+      "number": 2,
+      "text": "Jeśli wkopią się do Szeolu, stamtąd moja ręka ich weźmie; a jeśli wstąpią do nieba, stamtąd ich ściągnę.",
+      "sourceRefs": [
+        "orig.AMO.9.2"
+      ]
+    },
+    {
+      "id": "AMO.9.3",
+      "number": 3,
+      "text": "A jeśli ukryją się na szczycie Karmelu, stamtąd ich wytropię i wezmę; a jeśli ukryją się sprzed moich oczu na dnie morza, stamtąd rozkażę wężowi i ukąsi ich.",
+      "sourceRefs": [
+        "orig.AMO.9.3"
+      ]
+    },
+    {
+      "id": "AMO.9.4",
+      "number": 4,
+      "text": "A jeśli pójdą w niewolę przed swoimi wrogami, stamtąd rozkażę mieczowi i zabije ich; i zwrócę moje oko na nich ku złu, a nie ku dobru.",
+      "sourceRefs": [
+        "orig.AMO.9.4"
+      ]
+    },
+    {
+      "id": "AMO.9.5",
+      "number": 5,
+      "text": "A Pan PAN Zastępów, który dotyka ziemi i ona topnieje, i lamentują wszyscy, którzy na niej mieszkają; i podnosi się cała jak Nil i opada jak Nil Egiptu;",
+      "sourceRefs": [
+        "orig.AMO.9.5"
+      ]
+    },
+    {
+      "id": "AMO.9.6",
+      "number": 6,
+      "text": "który buduje w niebie swoje stopnie i swoje sklepienie założył na ziemi; który wzywa wody morza i wylewa je na powierzchnię ziemi — PAN jest jego imię.",
+      "sourceRefs": [
+        "orig.AMO.9.6"
+      ]
+    },
+    {
+      "id": "AMO.9.7",
+      "number": 7,
+      "text": "Czyż nie jesteście dla mnie jak synowie Kuszytów, synowie Izraela? — oświadczenie PANA. Czyż nie wyprowadziłem Izraela z ziemi Egiptu, a Filistynów z Kaftoru i Arama z Kir?",
+      "sourceRefs": [
+        "orig.AMO.9.7"
+      ]
+    },
+    {
+      "id": "AMO.9.8",
+      "number": 8,
+      "text": "Oto oczy Pana PANA zwrócone na grzeszne królestwo i wyniszczę je z powierzchni ziemi; lecz nie wyniszczę doszczętnie domu Jakuba — oświadczenie PANA.",
+      "sourceRefs": [
+        "orig.AMO.9.8"
+      ]
+    },
+    {
+      "id": "AMO.9.9",
+      "number": 9,
+      "text": "Bo oto Ja rozkazuję i przetrząsnę dom Izraela pośród wszystkich narodów, jak się przesiewa przetakiem, a żaden kamyk nie upadnie na ziemię.",
+      "sourceRefs": [
+        "orig.AMO.9.9"
+      ]
+    },
+    {
+      "id": "AMO.9.10",
+      "number": 10,
+      "text": "Od miecza umrą wszyscy grzesznicy mojego ludu, którzy mówią: Nie zbliży się ani nie wyjdzie nam naprzeciw zło.",
+      "sourceRefs": [
+        "orig.AMO.9.10"
+      ]
+    },
+    {
+      "id": "AMO.9.11",
+      "number": 11,
+      "text": "W owym dniu podniosę upadły szałas Dawida i zamuruję jego wyłomy, i podniosę jego ruiny, i odbuduję go jak za dni dawnych,",
+      "sourceRefs": [
+        "orig.AMO.9.11"
+      ]
+    },
+    {
+      "id": "AMO.9.12",
+      "number": 12,
+      "text": "aby posiedli resztę Edomu i wszystkie narody, nad którymi wzywane jest moje imię — oświadczenie PANA, który to czyni.",
+      "sourceRefs": [
+        "orig.AMO.9.12"
+      ]
+    },
+    {
+      "id": "AMO.9.13",
+      "number": 13,
+      "text": "Oto nadchodzą dni — oświadczenie PANA — gdy oracz zbliży się do żniwiarza, a depczący winogrona do siejącego ziarno; i góry będą ociekać moszczem, a wszystkie pagórki się rozpłyną.",
+      "sourceRefs": [
+        "orig.AMO.9.13"
+      ]
+    },
+    {
+      "id": "AMO.9.14",
+      "number": 14,
+      "text": "I odmienię los mojego ludu Izraela, i odbudują spustoszone miasta i zamieszkają, i zasadzą winnice i będą pili ich wino, i założą ogrody i będą jedli ich owoc.",
+      "sourceRefs": [
+        "orig.AMO.9.14"
+      ]
+    },
+    {
+      "id": "AMO.9.15",
+      "number": 15,
+      "text": "I zasadzę ich na ich ziemi i już nie zostaną wyrwani ze swojej ziemi, którą im dałem — powiedział PAN, twój Bóg.",
+      "sourceRefs": [
+        "orig.AMO.9.15"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.AMO.9.1",
+      "verseNumber": 1,
+      "text": "רָאִ֨יתִי אֶת־אֲדֹנָ֜י נִצָּ֣ב עַֽל־הַמִּזְבֵּ֗חַ וַיֹּאמֶר֩ הַ֨ךְ הַכַּפְתּ֜וֹר וְיִרְעֲשׁ֣וּ הַסִּפִּ֗ים וּבְצַ֨עַם֙ בְּרֹ֣אשׁ כֻּלָּ֔ם וְאַחֲרִיתָ֖ם בַּחֶ֣רֶב אֶהֱרֹ֑ג לֹֽא־יָנ֤וּס לָהֶם֙ נָ֔ס וְלֹֽא־יִמָּלֵ֥ט לָהֶ֖ם פָּלִֽיט ׃ Lematy: רָאִ֨יתִי (7200; HVqp1cs); אֶת (853; HTo); אֲדֹנָ֜י (136; HNcmpc/Sp1cs); נִצָּ֣ב (5324; HVNrmsa); עַֽל (5921 a; HR); הַמִּזְבֵּ֗חַ (d/4196; HTd/Ncmsa); וַיֹּאמֶר֩ (c/559; HC/Vqw3ms); הַ֨ךְ (5221; HVhv2ms); הַכַּפְתּ֜וֹר (d/3730; HTd/Ncmsa); וְיִרְעֲשׁ֣וּ (c/7493; HC/Vqi3mp); הַסִּפִּ֗ים (d/5592 b; HTd/Ncmpa); וּבְצַ֨עַם֙ (c/1214; HC/Vqv2ms/Sp3mp); בְּרֹ֣אשׁ (b/7218 a; HR/Ncmsc); כֻּלָּ֔ם (3605; HNcmsc/Sp3mp); וְאַחֲרִיתָ֖ם (c/319; HC/Ncfsc/Sp3mp); בַּחֶ֣רֶב (b/2719; HRd/Ncfsa); אֶהֱרֹ֑ג (2026; HVqi1cs); לֹֽא (3808; HTn); יָנ֤וּס (5127; HVqi3ms); לָהֶם֙ (l; HR/Sp3mp); נָ֔ס (5127; HVqrmsa); וְלֹֽא (c/3808; HC/Tn); יִמָּלֵ֥ט (4422; HVNi3ms); לָהֶ֖ם (l; HR/Sp3mp); פָּלִֽיט (6412 a; HNcmsa)."
+    },
+    {
+      "id": "orig.AMO.9.2",
+      "verseNumber": 2,
+      "text": "אִם־יַחְתְּר֣וּ בִשְׁא֔וֹל מִשָּׁ֖ם יָדִ֣י תִקָּחֵ֑ם וְאִֽם־יַעֲלוּ֙ הַשָּׁמַ֔יִם מִשָּׁ֖ם אוֹרִידֵֽם ׃ Lematy: אִם (518 a; HC); יַחְתְּר֣וּ (2864; HVqi3mp); בִשְׁא֔וֹל (b/7585; HR/Np); מִשָּׁ֖ם (m/8033; HR/D); יָדִ֣י (3027; HNcbsc/Sp1cs); תִקָּחֵ֑ם (3947; HVqi3fs/Sp3mp); וְאִֽם (c/518 a; HC/C); יַעֲלוּ֙ (5927; HVqi3mp); הַשָּׁמַ֔יִם (d/8064; HTd/Ncmpa); מִשָּׁ֖ם (m/8033; HR/D); אוֹרִידֵֽם (3381; HVhi1cs/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.9.3",
+      "verseNumber": 3,
+      "text": "וְאִם־יֵחָֽבְאוּ֙ בְּרֹ֣אשׁ הַכַּרְמֶ֔ל מִשָּׁ֥ם אֲחַפֵּ֖שׂ וּלְקַחְתִּ֑ים וְאִם־יִסָּ֨תְר֜וּ מִנֶּ֤גֶד עֵינַי֙ בְּקַרְקַ֣ע הַיָּ֔ם מִשָּׁ֛ם אֲצַוֶּ֥ה אֶת־הַנָּחָ֖שׁ וּנְשָׁכָֽם ׃ Lematy: וְאִם (c/518 a; HC/C); יֵחָֽבְאוּ֙ (2244; HVNi3mp); בְּרֹ֣אשׁ (b/7218 a; HR/Ncmsc); הַכַּרְמֶ֔ל (d/3760; HTd/Np); מִשָּׁ֥ם (m/8033; HR/D); אֲחַפֵּ֖שׂ (2664; HVpi1cs); וּלְקַחְתִּ֑ים (c/3947; HC/Vqp1cs/Sp3mp); וְאִם (c/518 a; HC/C); יִסָּ֨תְר֜וּ (5641; HVNi3mp); מִנֶּ֤גֶד (m/5048; HR/R); עֵינַי֙ (5869 a; HNcbdc/Sp1cs); בְּקַרְקַ֣ע (b/7172; HR/Ncmsc); הַיָּ֔ם (d/3220; HTd/Ncmsa); מִשָּׁ֛ם (m/8033; HR/D); אֲצַוֶּ֥ה (6680; HVpi1cs); אֶת (853; HTo); הַנָּחָ֖שׁ (d/5175; HTd/Ncmsa); וּנְשָׁכָֽם (c/5391 a; HC/Vqp3ms/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.9.4",
+      "verseNumber": 4,
+      "text": "וְאִם־יֵלְכ֤וּ בַשְּׁבִי֙ לִפְנֵ֣י אֹֽיבֵיהֶ֔ם מִשָּׁ֛ם אֲצַוֶּ֥ה אֶת־הַחֶ֖רֶב וַהֲרָגָ֑תַם וְשַׂמְתִּ֨י עֵינִ֧י עֲלֵיהֶ֛ם לְרָעָ֖ה וְלֹ֥א לְטוֹבָֽה ׃ Lematy: וְאִם (c/518 a; HC/C); יֵלְכ֤וּ (3212; HVqi3mp); בַשְּׁבִי֙ (b/7628 a; HRd/Ncbsa); לִפְנֵ֣י (l/6440; HR/Ncbpc); אֹֽיבֵיהֶ֔ם (341; HVqrmpc/Sp3mp); מִשָּׁ֛ם (m/8033; HR/D); אֲצַוֶּ֥ה (6680; HVpi1cs); אֶת (853; HTo); הַחֶ֖רֶב (d/2719; HTd/Ncfsa); וַהֲרָגָ֑תַם (c/2026; HC/Vqp3fs/Sp3mp); וְשַׂמְתִּ֨י (c/7760 a; HC/Vqp1cs); עֵינִ֧י (5869 a; HNcbsc/Sp1cs); עֲלֵיהֶ֛ם (5921 a; HR/Sp3mp); לְרָעָ֖ה (l/7451 c; HR/Ncfsa); וְלֹ֥א (c/3808; HC/Tn); לְטוֹבָֽה (l/2896 c; HR/Aafsa)."
+    },
+    {
+      "id": "orig.AMO.9.5",
+      "verseNumber": 5,
+      "text": "וַאדֹנָ֨י יְהוִ֜ה הַצְּבָא֗וֹת הַנּוֹגֵ֤עַ בָּאָ֨רֶץ֙ וַתָּמ֔וֹג וְאָבְל֖וּ כָּל־י֣וֹשְׁבֵי בָ֑הּ וְעָלְתָ֤ה כַיְאֹר֙ כֻּלָּ֔הּ וְשָׁקְעָ֖ה כִּיאֹ֥ר מִצְרָֽיִם Lematy: וַאדֹנָ֨י (c/136; HC/Ncmpc/Sp1cs); יְהוִ֜ה (3069; HNp); הַצְּבָא֗וֹת (d/6635 b; HTd/Ncbpa); הַנּוֹגֵ֤עַ (d/5060; HTd/Vqrmsa); בָּאָ֨רֶץ֙ (b/776; HRd/Ncbsa); וַתָּמ֔וֹג (c/4127; HC/Vqw3fs); וְאָבְל֖וּ (c/56; HC/Vqp3cp); כָּל (3605; HNcmsc); י֣וֹשְׁבֵי (3427; HVqrmpc); בָ֑הּ (b; HR/Sp3fs); וְעָלְתָ֤ה (c/5927; HC/Vqp3fs); כַיְאֹר֙ (k/2975; HRd/Np); כֻּלָּ֔הּ (3605; HNcmsc/Sp3fs); וְשָׁקְעָ֖ה (c/8257; HC/Vqp3fs); כִּיאֹ֥ר (k/2975; HR/Np); מִצְרָֽיִם (4714; HNp)."
+    },
+    {
+      "id": "orig.AMO.9.6",
+      "verseNumber": 6,
+      "text": "הַבּוֹנֶ֤ה בַשָּׁמַ֨יִם֙ [ketiw: מעלותו] מַעֲלוֹתָ֔יו וַאֲגֻדָּת֖וֹ עַל־אֶ֣רֶץ יְסָדָ֑הּ הַקֹּרֵ֣א לְמֵֽי־הַיָּ֗ם וַֽיִּשְׁפְּכֵ֛ם עַל־פְּנֵ֥י הָאָ֖רֶץ יְהוָ֥ה שְׁמֽוֹ ׃ Lematy: הַבּוֹנֶ֤ה (d/1129; HTd/Vqrmsa); בַשָּׁמַ֨יִם֙ (b/8064; HRd/Ncmda); [ketiw: מעלותו] (4609 b; HNcfpc/Sp3ms); מַעֲלוֹתָ֔יו (4609 b; HNcfpc/Sp3ms); וַאֲגֻדָּת֖וֹ (c/92; HC/Ncfsc/Sp3ms); עַל (5921 a; HR); אֶ֣רֶץ (776; HNcbsa); יְסָדָ֑הּ (3245; HVqp3ms/Sp3fs); הַקֹּרֵ֣א (d/7121; HTd/Vqrmsa); לְמֵֽי (l/4325; HR/Ncmpc); הַיָּ֗ם (d/3220; HTd/Ncmsa); וַֽיִּשְׁפְּכֵ֛ם (c/8210; HC/Vqw3ms/Sp3mp); עַל (5921 a; HR); פְּנֵ֥י (6440; HNcbpc); הָאָ֖רֶץ (d/776; HTd/Ncbsa); יְהוָ֥ה (3068; HNp); שְׁמֽוֹ (8034; HNcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.AMO.9.7",
+      "verseNumber": 7,
+      "text": "הֲל֣וֹא כִבְנֵי֩ כֻשִׁיִּ֨ים אַתֶּ֥ם לִ֛י בְּנֵ֥י יִשְׂרָאֵ֖ל נְאֻם־יְהוָ֑ה הֲל֣וֹא אֶת־יִשְׂרָאֵ֗ל הֶעֱלֵ֨יתִי֙ מֵאֶ֣רֶץ מִצְרַ֔יִם וּפְלִשְׁתִּיִּ֥ים מִכַּפְתּ֖וֹר וַאֲרָ֥ם מִקִּֽיר ׃ Lematy: הֲל֣וֹא (i/3808; HTi/Tn); כִבְנֵי֩ (k/1121 a; HR/Ncmpc); כֻשִׁיִּ֨ים (3569; HNgmpa); אַתֶּ֥ם (859 d; HPp2mp); לִ֛י (l; HR/Sp1cs); בְּנֵ֥י (1121 a; HNcmpc); יִשְׂרָאֵ֖ל (3478; HNp); נְאֻם (5002; HNcmsc); יְהוָ֑ה (3068; HNp); הֲל֣וֹא (i/3808; HTi/Tn); אֶת (853; HTo); יִשְׂרָאֵ֗ל (3478; HNp); הֶעֱלֵ֨יתִי֙ (5927; HVhp1cs); מֵאֶ֣רֶץ (m/776; HR/Ncbsc); מִצְרַ֔יִם (4714; HNp); וּפְלִשְׁתִּיִּ֥ים (c/6430; HC/Ngmpa); מִכַּפְתּ֖וֹר (m/3731; HR/Np); וַאֲרָ֥ם (c/758; HC/Np); מִקִּֽיר (m/7024 b; HR/Np)."
+    },
+    {
+      "id": "orig.AMO.9.8",
+      "verseNumber": 8,
+      "text": "הִנֵּ֞ה עֵינֵ֣י ׀ אֲדֹנָ֣י יְהוִ֗ה בַּמַּמְלָכָה֙ הַֽחַטָּאָ֔ה וְהִשְׁמַדְתִּ֣י אֹתָ֔הּ מֵעַ֖ל פְּנֵ֣י הָאֲדָמָ֑ה אֶ֗פֶס כִּ֠י לֹ֣א הַשְׁמֵ֥יד אַשְׁמִ֛יד אֶת־בֵּ֥ית יַעֲקֹ֖ב נְאֻם־יְהוָֽה ׃ Lematy: הִנֵּ֞ה (2009; HTm); עֵינֵ֣י (5869 a; HNcbdc); אֲדֹנָ֣י (136; HNcmpc/Sp1cs); יְהוִ֗ה (3069; HNp); בַּמַּמְלָכָה֙ (b/4467; HRd/Ncfsa); הַֽחַטָּאָ֔ה (d/2400; HTd/Aafsa); וְהִשְׁמַדְתִּ֣י (c/8045; HC/Vhq1cs); אֹתָ֔הּ (853; HTo/Sp3fs); מֵעַ֖ל (m/5921 a; HR/R); פְּנֵ֣י (6440; HNcbpc); הָאֲדָמָ֑ה (d/127; HTd/Ncfsa); אֶ֗פֶס (657 a; HNcmsa); כִּ֠י (3588 a; HC); לֹ֣א (3808; HTn); הַשְׁמֵ֥יד (8045; HVha); אַשְׁמִ֛יד (8045; HVhi1cs); אֶת (853; HTo); בֵּ֥ית (1004 b; HNcmsc); יַעֲקֹ֖ב (3290; HNp); נְאֻם (5002; HNcmsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.AMO.9.9",
+      "verseNumber": 9,
+      "text": "כִּֽי־הִנֵּ֤ה אָֽנֹכִי֙ מְצַוֶּ֔ה וַהֲנִע֥וֹתִי בְכָֽל־הַגּוֹיִ֖ם אֶת־בֵּ֣ית יִשְׂרָאֵ֑ל כַּאֲשֶׁ֤ר יִנּ֨וֹעַ֙ בַּכְּבָרָ֔ה וְלֹֽא־יִפּ֥וֹל צְר֖וֹר אָֽרֶץ ׃ Lematy: כִּֽי (3588 a; HC); הִנֵּ֤ה (2009; HTm); אָֽנֹכִי֙ (595; HPp1cs); מְצַוֶּ֔ה (6680; HVprmsa); וַהֲנִע֥וֹתִי (c/5128; HC/Vhp1cs); בְכָֽל (b/3605; HR/Ncmsc); הַגּוֹיִ֖ם (d/1471 a; HTd/Ncmpa); אֶת (853; HTo); בֵּ֣ית (1004 b; HNcmsc); יִשְׂרָאֵ֑ל (3478; HNp); כַּאֲשֶׁ֤ר (k/834 d; HR/Tr); יִנּ֨וֹעַ֙ (5128; HVNi3ms); בַּכְּבָרָ֔ה (b/3531; HRd/Ncfsa); וְלֹֽא (c/3808; HC/Tn); יִפּ֥וֹל (5307; HVqi3ms); צְר֖וֹר (6872 b; HNcmsa); אָֽרֶץ (776; HNcbsa)."
+    },
+    {
+      "id": "orig.AMO.9.10",
+      "verseNumber": 10,
+      "text": "בַּחֶ֣רֶב יָמ֔וּתוּ כֹּ֖ל חַטָּאֵ֣י עַמִּ֑י הָאֹמְרִ֗ים לֹֽא־תַגִּ֧ישׁ וְתַקְדִּ֛ים בַּעֲדֵ֖ינוּ הָרָעָֽה ׃ Lematy: בַּחֶ֣רֶב (b/2719; HRd/Ncfsa); יָמ֔וּתוּ (4191; HVqi3mp); כֹּ֖ל (3605; HNcmsc); חַטָּאֵ֣י (2400; HAampc); עַמִּ֑י (5971 a; HNcmsc/Sp1cs); הָאֹמְרִ֗ים (d/559; HTd/Vqrmpa); לֹֽא (3808; HTn); תַגִּ֧ישׁ (5066; HVhi3fs); וְתַקְדִּ֛ים (c/6923; HC/Vhi3fs); בַּעֲדֵ֖ינוּ (5704; HR/Sp1cp); הָרָעָֽה (d/7451 c; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.AMO.9.11",
+      "verseNumber": 11,
+      "text": "בַּיּ֣וֹם הַה֔וּא אָקִ֛ים אֶת־סֻכַּ֥ת דָּוִ֖יד הַנֹּפֶ֑לֶת וְגָדַרְתִּ֣י אֶת־פִּרְצֵיהֶ֗ן וַהֲרִֽסֹתָיו֙ אָקִ֔ים וּבְנִיתִ֖יהָ כִּימֵ֥י עוֹלָֽם ׃ Lematy: בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֔וּא (d/1931; HTd/Pp3ms); אָקִ֛ים (6965 b; HVhi1cs); אֶת (853; HTo); סֻכַּ֥ת (5521; HNcfsc); דָּוִ֖יד (1732; HNp); הַנֹּפֶ֑לֶת (d/5307; HTd/Vqrfsa); וְגָדַרְתִּ֣י (c/1443; HC/Vqq1cs); אֶת (853; HTo); פִּרְצֵיהֶ֗ן (6556; HNcmpc/Sp3fp); וַהֲרִֽסֹתָיו֙ (c/2034; HC/Ncfpc/Sp3ms); אָקִ֔ים (6965 b; HVhi1cs); וּבְנִיתִ֖יהָ (c/1129; HC/Vqp1cs/Sp3fs); כִּימֵ֥י (k/3117; HR/Ncmpc); עוֹלָֽם (5769; HNcmsa)."
+    },
+    {
+      "id": "orig.AMO.9.12",
+      "verseNumber": 12,
+      "text": "לְמַ֨עַן יִֽירְשׁ֜וּ אֶת־שְׁאֵרִ֤ית אֱדוֹם֙ וְכָל־הַגּוֹיִ֔ם אֲשֶׁר־נִקְרָ֥א שְׁמִ֖י עֲלֵיהֶ֑ם נְאֻם־יְהוָ֖ה עֹ֥שֶׂה זֹּֽאת ׃ פ Lematy: לְמַ֨עַן (4616; HR); יִֽירְשׁ֜וּ (3423; HVqi3mp); אֶת (853; HTo); שְׁאֵרִ֤ית (7611; HNcfsc); אֱדוֹם֙ (123; HNp); וְכָל (c/3605; HC/Ncmsc); הַגּוֹיִ֔ם (d/1471 a; HTd/Ncmpa); אֲשֶׁר (834 a; HTr); נִקְרָ֥א (7121; HVNp3ms); שְׁמִ֖י (8034; HNcmsc/Sp1cs); עֲלֵיהֶ֑ם (5921 a; HR/Sp3mp); נְאֻם (5002; HNcmsc); יְהוָ֖ה (3068; HNp); עֹ֥שֶׂה (6213 a; HVqrmsa); זֹּֽאת (2063; HPdxfs)."
+    },
+    {
+      "id": "orig.AMO.9.13",
+      "verseNumber": 13,
+      "text": "הִנֵּ֨ה יָמִ֤ים בָּאִים֙ נְאֻם־יְהוָ֔ה וְנִגַּ֤שׁ חוֹרֵשׁ֙ בַּקֹּצֵ֔ר וְדֹרֵ֥ךְ עֲנָבִ֖ים בְּמֹשֵׁ֣ךְ הַזָּ֑רַע וְהִטִּ֤יפוּ הֶֽהָרִים֙ עָסִ֔יס וְכָל־הַגְּבָע֖וֹת תִּתְמוֹגַֽגְנָה ׃ Lematy: הִנֵּ֨ה (2009; HTm); יָמִ֤ים (3117; HNcmpa); בָּאִים֙ (935; HVqrmpa); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); וְנִגַּ֤שׁ (c/5066; HC/VNq3ms); חוֹרֵשׁ֙ (2790 a; HVqrmsa); בַּקֹּצֵ֔ר (b/7114 b; HRd/Vqrmsa); וְדֹרֵ֥ךְ (c/1869; HC/Vqrmsc); עֲנָבִ֖ים (6025; HNcmpa); בְּמֹשֵׁ֣ךְ (b/4900; HR/Vqrmsc); הַזָּ֑רַע (d/2233; HTd/Ncmsa); וְהִטִּ֤יפוּ (c/5197; HC/Vhp3cp); הֶֽהָרִים֙ (d/2022; HTd/Ncmpa); עָסִ֔יס (6071; HNcmsa); וְכָל (c/3605; HC/Ncmsc); הַגְּבָע֖וֹת (d/1389; HTd/Ncfpa); תִּתְמוֹגַֽגְנָה (4127; HVri3fp)."
+    },
+    {
+      "id": "orig.AMO.9.14",
+      "verseNumber": 14,
+      "text": "וְשַׁבְתִּי֮ אֶת־שְׁב֣וּת עַמִּ֣י יִשְׂרָאֵל֒ וּבָנ֞וּ עָרִ֤ים נְשַׁמּוֹת֙ וְיָשָׁ֔בוּ וְנָטְע֣וּ כְרָמִ֔ים וְשָׁת֖וּ אֶת־יֵינָ֑ם וְעָשׂ֣וּ גַנּ֔וֹת וְאָכְל֖וּ אֶת־פְּרִיהֶֽם ׃ Lematy: וְשַׁבְתִּי֮ (c/7725; HC/Vqq1cs); אֶת (853; HTo); שְׁב֣וּת (7622; HNcfsc); עַמִּ֣י (5971 a; HNcmsc/Sp1cs); יִשְׂרָאֵל֒ (3478; HNp); וּבָנ֞וּ (c/1129; HC/Vqq3cp); עָרִ֤ים (5892 b; HNcfpa); נְשַׁמּוֹת֙ (8074; HVNrfpa); וְיָשָׁ֔בוּ (c/3427; HC/Vqq3cp); וְנָטְע֣וּ (c/5193; HC/Vqq3cp); כְרָמִ֔ים (3754; HNcbpa); וְשָׁת֖וּ (c/8354; HC/Vqq3cp); אֶת (853; HTo); יֵינָ֑ם (3196; HNcmsc/Sp3mp); וְעָשׂ֣וּ (c/6213 a; HC/Vqq3cp); גַנּ֔וֹת (1593; HNcfpa); וְאָכְל֖וּ (c/398; HC/Vqq3cp); אֶת (853; HTo); פְּרִיהֶֽם (6529; HNcmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.9.15",
+      "verseNumber": 15,
+      "text": "וּנְטַעְתִּ֖ים עַל־אַדְמָתָ֑ם וְלֹ֨א יִנָּתְשׁ֜וּ ע֗וֹד מֵעַ֤ל אַדְמָתָם֙ אֲשֶׁ֣ר נָתַ֣תִּי לָהֶ֔ם אָמַ֖ר יְהוָ֥ה אֱלֹהֶֽיךָ ׃ Lematy: וּנְטַעְתִּ֖ים (c/5193; HC/Vqq1cs/Sp3mp); עַל (5921 a; HR); אַדְמָתָ֑ם (127; HNcfsc/Sp3mp); וְלֹ֨א (c/3808; HC/Tn); יִנָּתְשׁ֜וּ (5428; HVNi3mp); ע֗וֹד (5750; HD); מֵעַ֤ל (m/5921 a; HR/R); אַדְמָתָם֙ (127; HNcfsc/Sp3mp); אֲשֶׁ֣ר (834 a; HTr); נָתַ֣תִּי (5414; HVqp1cs); לָהֶ֔ם (l; HR/Sp3mp); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); אֱלֹהֶֽיךָ (430; HNcmpc/Sp2ms)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.AMO.9",
+      "title": "Warstwa Głębia",
+      "text": "- רָאִ֨יתִי אֶת־אֲדֹנָ֜י נִצָּ֣ב עַֽל־הַמִּזְבֵּ֗חַ וַיֹּאמֶר֩ הַ֨ךְ הַכַּפְתּ֜וֹר וְיִרְעֲשׁ֣וּ הַסִּפִּ֗ים וּבְצַ֨עַם֙ בְּרֹ֣אשׁ כֻּלָּ֔ם וְאַחֲרִיתָ֖ם בַּחֶ֣רֶב אֶהֱרֹ֑ג לֹֽא־יָנ֤וּס לָהֶם֙ נָ֔ס וְלֹֽא־יִמָּלֵ֥ט לָהֶ֖ם פָּלִֽיט ׃ (werset pierwszy) oddano „Widziałem Pana stojącego przy ołtarzu i powiedział: Uderz głowicę, a zachwieją się progi; i rozbij je na głowach ich wszystkich, a ich pozostałych zabiję mieczem; nie ucieknie im uciekający ani nie umknie im ocalały.” — karta decyzji YELLOW poniżej.\n- אִם־יַחְתְּר֣וּ בִשְׁא֔וֹל מִשָּׁ֖ם יָדִ֣י תִקָּחֵ֑ם וְאִֽם־יַעֲלוּ֙ הַשָּׁמַ֔יִם מִשָּׁ֖ם אוֹרִידֵֽם ׃ (werset drugi) oddano „Jeśli wkopią się do Szeolu, stamtąd moja ręka ich weźmie; a jeśli wstąpią do nieba, stamtąd ich ściągnę.” — karta decyzji YELLOW poniżej.\n- וְאִם־יֵחָֽבְאוּ֙ בְּרֹ֣אשׁ הַכַּרְמֶ֔ל מִשָּׁ֥ם אֲחַפֵּ֖שׂ וּלְקַחְתִּ֑ים וְאִם־יִסָּ֨תְר֜וּ מִנֶּ֤גֶד עֵינַי֙ בְּקַרְקַ֣ע הַיָּ֔ם מִשָּׁ֛ם אֲצַוֶּ֥ה אֶת־הַנָּחָ֖שׁ וּנְשָׁכָֽם ׃ (werset trzeci) oddano „A jeśli ukryją się na szczycie Karmelu, stamtąd ich wytropię i wezmę; a jeśli ukryją się sprzed moich oczu na dnie morza, stamtąd rozkażę wężowi i ukąsi ich.” — karta decyzji YELLOW poniżej.\n- וְאִם־יֵלְכ֤וּ בַשְּׁבִי֙ לִפְנֵ֣י אֹֽיבֵיהֶ֔ם מִשָּׁ֛ם אֲצַוֶּ֥ה אֶת־הַחֶ֖רֶב וַהֲרָגָ֑תַם וְשַׂמְתִּ֨י עֵינִ֧י עֲלֵיהֶ֛ם לְרָעָ֖ה וְלֹ֥א לְטוֹבָֽה ׃ (werset czwarty) oddano „A jeśli pójdą w niewolę przed swoimi wrogami, stamtąd rozkażę mieczowi i zabije ich; i zwrócę moje oko na nich ku złu, a nie ku dobru.” — karta decyzji YELLOW poniżej.\n- וַאדֹנָ֨י יְהוִ֜ה הַצְּבָא֗וֹת הַנּוֹגֵ֤עַ בָּאָ֨רֶץ֙ וַתָּמ֔וֹג וְאָבְל֖וּ כָּל־י֣וֹשְׁבֵי בָ֑הּ וְעָלְתָ֤ה כַיְאֹר֙ כֻּלָּ֔הּ וְשָׁקְעָ֖ה כִּיאֹ֥ר מִצְרָֽיִם (werset piąty) oddano „A Pan PAN Zastępów, który dotyka ziemi i ona topnieje, i lamentują wszyscy, którzy na niej mieszkają; i podnosi się cała jak Nil i opada jak Nil Egiptu;” — karta decyzji YELLOW poniżej.\n- הַבּוֹנֶ֤ה בַשָּׁמַ֨יִם֙ [ketiw: מעלותו] מַעֲלוֹתָ֔יו וַאֲגֻדָּת֖וֹ עַל־אֶ֣רֶץ יְסָדָ֑הּ הַקֹּרֵ֣א לְמֵֽי־הַיָּ֗ם וַֽיִּשְׁפְּכֵ֛ם עַל־פְּנֵ֥י הָאָ֖רֶץ יְהוָ֥ה שְׁמֽוֹ ׃ (werset szósty) oddano „który buduje w niebie swoje stopnie i swoje sklepienie założył na ziemi; który wzywa wody morza i wylewa je na powierzchnię ziemi — PAN jest jego imię.” — karta decyzji YELLOW poniżej.\n- הֲל֣וֹא כִבְנֵי֩ כֻשִׁיִּ֨ים אַתֶּ֥ם לִ֛י בְּנֵ֥י יִשְׂרָאֵ֖ל נְאֻם־יְהוָ֑ה הֲל֣וֹא אֶת־יִשְׂרָאֵ֗ל הֶעֱלֵ֨יתִי֙ מֵאֶ֣רֶץ מִצְרַ֔יִם וּפְלִשְׁתִּיִּ֥ים מִכַּפְתּ֖וֹר וַאֲרָ֥ם מִקִּֽיר ׃ (werset siódmy) oddano „Czyż nie jesteście dla mnie jak synowie Kuszytów, synowie Izraela? — oświadczenie PANA. Czyż nie wyprowadziłem Izraela z ziemi Egiptu, a Filistynów z Kaftoru i Arama z Kir?” — karta decyzji YELLOW poniżej.\n- הִנֵּ֞ה עֵינֵ֣י ׀ אֲדֹנָ֣י יְהוִ֗ה בַּמַּמְלָכָה֙ הַֽחַטָּאָ֔ה וְהִשְׁמַדְתִּ֣י אֹתָ֔הּ מֵעַ֖ל פְּנֵ֣י הָאֲדָמָ֑ה אֶ֗פֶס כִּ֠י לֹ֣א הַשְׁמֵ֥יד אַשְׁמִ֛יד אֶת־בֵּ֥ית יַעֲקֹ֖ב נְאֻם־יְהוָֽה ׃ (werset ósmy) oddano „Oto oczy Pana PANA zwrócone na grzeszne królestwo i wyniszczę je z powierzchni ziemi; lecz nie wyniszczę doszczętnie domu Jakuba — oświadczenie PANA.” — karta decyzji YELLOW poniżej.\n- כִּֽי־הִנֵּ֤ה אָֽנֹכִי֙ מְצַוֶּ֔ה וַהֲנִע֥וֹתִי בְכָֽל־הַגּוֹיִ֖ם אֶת־בֵּ֣ית יִשְׂרָאֵ֑ל כַּאֲשֶׁ֤ר יִנּ֨וֹעַ֙ בַּכְּבָרָ֔ה וְלֹֽא־יִפּ֥וֹל צְר֖וֹר אָֽרֶץ ׃ (werset dziewiąty) oddano „Bo oto Ja rozkazuję i przetrząsnę dom Izraela pośród wszystkich narodów, jak się przesiewa przetakiem, a żaden kamyk nie upadnie na ziemię.” — karta decyzji YELLOW poniżej.\n- בַּחֶ֣רֶב יָמ֔וּתוּ כֹּ֖ל חַטָּאֵ֣י עַמִּ֑י הָאֹמְרִ֗ים לֹֽא־תַגִּ֧ישׁ וְתַקְדִּ֛ים בַּעֲדֵ֖ינוּ הָרָעָֽה ׃ (werset dziesiąty) oddano „Od miecza umrą wszyscy grzesznicy mojego ludu, którzy mówią: Nie zbliży się ani nie wyjdzie nam naprzeciw zło.” — karta decyzji YELLOW poniżej.\n- בַּיּ֣וֹם הַה֔וּא אָקִ֛ים אֶת־סֻכַּ֥ת דָּוִ֖יד הַנֹּפֶ֑לֶת וְגָדַרְתִּ֣י אֶת־פִּרְצֵיהֶ֗ן וַהֲרִֽסֹתָיו֙ אָקִ֔ים וּבְנִיתִ֖יהָ כִּימֵ֥י עוֹלָֽם ׃ (werset jedenasty) oddano „W owym dniu podniosę upadły szałas Dawida i zamuruję jego wyłomy, i podniosę jego ruiny, i odbuduję go jak za dni dawnych,” — karta decyzji YELLOW poniżej.\n- לְמַ֨עַן יִֽירְשׁ֜וּ אֶת־שְׁאֵרִ֤ית אֱדוֹם֙ וְכָל־הַגּוֹיִ֔ם אֲשֶׁר־נִקְרָ֥א שְׁמִ֖י עֲלֵיהֶ֑ם נְאֻם־יְהוָ֖ה עֹ֥שֶׂה זֹּֽאת ׃ פ (werset dwunasty) oddano „aby posiedli resztę Edomu i wszystkie narody, nad którymi wzywane jest moje imię — oświadczenie PANA, który to czyni.” — karta decyzji YELLOW poniżej.\n- הִנֵּ֨ה יָמִ֤ים בָּאִים֙ נְאֻם־יְהוָ֔ה וְנִגַּ֤שׁ חוֹרֵשׁ֙ בַּקֹּצֵ֔ר וְדֹרֵ֥ךְ עֲנָבִ֖ים בְּמֹשֵׁ֣ךְ הַזָּ֑רַע וְהִטִּ֤יפוּ הֶֽהָרִים֙ עָסִ֔יס וְכָל־הַגְּבָע֖וֹת תִּתְמוֹגַֽגְנָה ׃ (werset trzynasty) oddano „Oto nadchodzą dni — oświadczenie PANA — gdy oracz zbliży się do żniwiarza, a depczący winogrona do siejącego ziarno; i góry będą ociekać moszczem, a wszystkie pagórki się rozpłyną.” — karta decyzji YELLOW poniżej.\n- וְשַׁבְתִּי֮ אֶת־שְׁב֣וּת עַמִּ֣י יִשְׂרָאֵל֒ וּבָנ֞וּ עָרִ֤ים נְשַׁמּוֹת֙ וְיָשָׁ֔בוּ וְנָטְע֣וּ כְרָמִ֔ים וְשָׁת֖וּ אֶת־יֵינָ֑ם וְעָשׂ֣וּ גַנּ֔וֹת וְאָכְל֖וּ אֶת־פְּרִיהֶֽם ׃ (werset czternasty) oddano „I odmienię los mojego ludu Izraela, i odbudują spustoszone miasta i zamieszkają, i zasadzą winnice i będą pili ich wino, i założą ogrody i będą jedli ich owoc.” — karta decyzji YELLOW poniżej.\n- וּנְטַעְתִּ֖ים עַל־אַדְמָתָ֑ם וְלֹ֨א יִנָּתְשׁ֜וּ ע֗וֹד מֵעַ֤ל אַדְמָתָם֙ אֲשֶׁ֣ר נָתַ֣תִּי לָהֶ֔ם אָמַ֖ר יְהוָ֥ה אֱלֹהֶֽיךָ ׃ (werset piętnasty) oddano „I zasadzę ich na ich ziemi i już nie zostaną wyrwani ze swojej ziemi, którą im dałem — powiedział PAN, twój Bóg.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 6 razy, a forma יְהוִה (lemat Strong 3069) 2 razy, w zestawieniu אֲדֹנָי יְהוִה oddanym „Pan PAN” — oddano je jako PAN; samo אֲדֹנָי w wersecie pierwszym oddano „Pana”. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Jedno miejsce ketiw/qere: werset szósty (ketiw מעלותו, qere מַעֲלוֹתָ֔יו); Przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Pan przy ołtarzu; uderz głowicę; nie ma ucieczki (werset pierwszy)\nPropozycja: „Widziałem Pana stojącego przy ołtarzu i powiedział: Uderz głowicę, a zachwieją się progi; i rozbij je na głowach ich wszystkich, a ich pozostałych zabiję mieczem; nie ucieknie im uciekający ani nie umknie im ocalały.” (rekomenduję). Alternatywa: „Widziałem Pana stojącego nad ołtarzem i powiedział: Uderz kapitel, a zatrzęsą się progi”. Uzasadnienie: רָאִיתִי אֶת־אֲדֹנָי נִצָּב עַל־הַמִּזְבֵּחַ jako „widziałem Pana stojącego przy ołtarzu” — samo אֲדֹנָי (Strong 136) bez imienia JHWH oddano „Pana”, nie „PANA”, do decyzji Prezesa; וַיֹּאמֶר הַךְ הַכַּפְתּוֹר jako „i powiedział: uderz głowicę” (כַּפְתּוֹר: głowica kolumny, kapitel); וְיִרְעֲשׁוּ הַסִּפִּים jako „a zachwieją się progi”; וּבְצָעַם בְּרֹאשׁ כֻּלָּם jako „i rozbij je na głowach ich wszystkich”; וְאַחֲרִיתָם בַּחֶרֶב אֶהֱרֹג jako „a ich pozostałych zabiję mieczem”; negacje לֹא־יָנוּס לָהֶם נָס וְלֹא־יִמָּלֵט לָהֶם פָּלִיט jako „nie ucieknie im uciekający ani nie umknie im ocalały”. Status: YELLOW.\n\n### YELLOW 2 — Szeol i niebo; ręka, która bierze i ściąga (werset drugi)\nPropozycja: „Jeśli wkopią się do Szeolu, stamtąd moja ręka ich weźmie; a jeśli wstąpią do nieba, stamtąd ich ściągnę.” (rekomenduję). Alternatywa: „Jeśli zakopią się w Szeolu, stamtąd moja ręka ich wyciągnie; a jeśli wstąpią do niebios, stamtąd ich sprowadzę”. Uzasadnienie: אִם־יַחְתְּרוּ בִשְׁאוֹל jako „jeśli wkopią się do Szeolu”, nazwę Szeol zachowano w transliteracji; מִשָּׁם יָדִי תִקָּחֵם jako „stamtąd moja ręka ich weźmie”; וְאִם־יַעֲלוּ הַשָּׁמַיִם jako „a jeśli wstąpią do nieba”; מִשָּׁם אוֹרִידֵם jako „stamtąd ich ściągnę”. Status: YELLOW.\n\n### YELLOW 3 — szczyt Karmelu i dno morza; wąż (werset trzeci)\nPropozycja: „A jeśli ukryją się na szczycie Karmelu, stamtąd ich wytropię i wezmę; a jeśli ukryją się sprzed moich oczu na dnie morza, stamtąd rozkażę wężowi i ukąsi ich.” (rekomenduję). Alternatywa: „A jeśli ukryją się na szczycie Karmelu, stamtąd ich odszukam i wezmę; a jeśli skryją się przed moimi oczami na dnie morza, stamtąd rozkażę wężowi, a ukąsi ich”. Uzasadnienie: וְאִם־יֵחָבְאוּ בְּרֹאשׁ הַכַּרְמֶל jako „a jeśli ukryją się na szczycie Karmelu”; מִשָּׁם אֲחַפֵּשׂ וּלְקַחְתִּים jako „stamtąd ich wytropię i wezmę”, dopełnienie przy „wytropię” wynika z kontekstu; וְאִם־יִסָּתְרוּ מִנֶּגֶד עֵינַי בְּקַרְקַע הַיָּם jako „a jeśli ukryją się sprzed moich oczu na dnie morza”; מִשָּׁם אֲצַוֶּה אֶת־הַנָּחָשׁ וּנְשָׁכָם jako „stamtąd rozkażę wężowi i ukąsi ich”. Status: YELLOW.\n\n### YELLOW 4 — niewola przed wrogami; oko ku złu, nie ku dobru (werset czwarty)\nPropozycja: „A jeśli pójdą w niewolę przed swoimi wrogami, stamtąd rozkażę mieczowi i zabije ich; i zwrócę moje oko na nich ku złu, a nie ku dobru.” (rekomenduję). Alternatywa: „A jeśli pójdą w niewolę przed swoimi nieprzyjaciółmi, stamtąd rozkażę mieczowi, a zabije ich; i zwrócę na nich moje oko ku złu, a nie ku dobru”. Uzasadnienie: וְאִם־יֵלְכוּ בַשְּׁבִי לִפְנֵי אֹיְבֵיהֶם jako „a jeśli pójdą w niewolę przed swoimi wrogami”; מִשָּׁם אֲצַוֶּה אֶת־הַחֶרֶב וַהֲרָגָתַם jako „stamtąd rozkażę mieczowi i zabije ich”; וְשַׂמְתִּי עֵינִי עֲלֵיהֶם לְרָעָה jako „i zwrócę moje oko na nich ku złu”; negację וְלֹא לְטוֹבָה jako „a nie ku dobru”; plik źródłowy ma przy tym wersecie notę o odczytaniu zgodnym z BHS i BHQ — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 5 — Pan PAN Zastępów dotyka ziemi; ziemia topnieje (werset piąty)\nPropozycja: „A Pan PAN Zastępów, który dotyka ziemi i ona topnieje, i lamentują wszyscy, którzy na niej mieszkają; i podnosi się cała jak Nil i opada jak Nil Egiptu;” (rekomenduję). Alternatywa: „A Pan PAN Zastępów, który dotyka ziemi, a ona topnieje, i płaczą wszyscy jej mieszkańcy; i wzbiera cała jak Nil, i opada jak Nil Egiptu”. Uzasadnienie: וַאדֹנָי יְהוִה הַצְּבָאוֹת jako „a Pan PAN Zastępów” — אֲדֹנָי jako Pan, forma יְהוִה (Strong 3069) jako PAN; הַנּוֹגֵעַ בָּאָרֶץ וַתָּמוֹג jako „który dotyka ziemi i ona topnieje”; וְאָבְלוּ כָּל־יוֹשְׁבֵי בָהּ jako „i lamentują wszyscy, którzy na niej mieszkają”; וְעָלְתָה כַיְאֹר כֻּלָּהּ וְשָׁקְעָה כִּיאֹר מִצְרָיִם jako „i podnosi się cała jak Nil i opada jak Nil Egiptu”; w pliku źródłowym po tym wersecie nie ma znaku końca wersetu, a plik ma przy nim noty o odczytaniu zgodnym z BHQ przeciw BHS, formie nieregularnej i interpunkcji — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 6 — stopnie w niebie i sklepienie na ziemi; PAN jego imię; ketiw/qere (werset szósty)\nPropozycja: „który buduje w niebie swoje stopnie i swoje sklepienie założył na ziemi; który wzywa wody morza i wylewa je na powierzchnię ziemi — PAN jest jego imię.” (rekomenduję). Alternatywa: „Który buduje w niebie swoje komnaty i swoje sklepienie założył na ziemi; który wzywa wody morza i wylewa je na powierzchnię ziemi — PAN jest imieniem jego”. Uzasadnienie: הַבּוֹנֶה בַשָּׁמַיִם מַעֲלוֹתָיו jako „który buduje w niebie swoje stopnie” (מַעֲלוֹת: stopnie, komnaty na wysokości — do decyzji Prezesa); miejsce ketiw/qere: ketiw מעלותו, qere מַעֲלוֹתָיו — Przekład za qere; וַאֲגֻדָּתוֹ עַל־אֶרֶץ יְסָדָהּ jako „i swoje sklepienie założył na ziemi”; הַקֹּרֵא לְמֵי־הַיָּם וַיִּשְׁפְּכֵם עַל־פְּנֵי הָאָרֶץ jako „który wzywa wody morza i wylewa je na powierzchnię ziemi”; יְהוָה שְׁמוֹ jako „PAN jest jego imię”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW.\n\n### YELLOW 7 — jak synowie Kuszytów; Egipt, Kaftor i Kir (werset siódmy)\nPropozycja: „Czyż nie jesteście dla mnie jak synowie Kuszytów, synowie Izraela? — oświadczenie PANA. Czyż nie wyprowadziłem Izraela z ziemi Egiptu, a Filistynów z Kaftoru i Arama z Kir?” (rekomenduję). Alternatywa: „Czyż nie jesteście dla mnie jak synowie Kuszytów, synowie Izraela? — oświadczenie PANA. Czyż nie wyprowadziłem Izraela z ziemi egipskiej, a Filistynów z Kaftoru i Aramejczyków z Kir?”. Uzasadnienie: pytanie הֲלוֹא כִבְנֵי כֻשִׁיִּים אַתֶּם לִי בְּנֵי יִשְׂרָאֵל jako „czyż nie jesteście dla mnie jak synowie Kuszytów, synowie Izraela?”, negację w pytaniu zachowano; נְאֻם־יְהוָה jako „oświadczenie PANA”, imię JHWH (Strong 3068) jako PAN; pytanie הֲלוֹא אֶת־יִשְׂרָאֵל הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם jako „czyż nie wyprowadziłem Izraela z ziemi Egiptu”; וּפְלִשְׁתִּיִּים מִכַּפְתּוֹר וַאֲרָם מִקִּיר jako „a Filistynów z Kaftoru i Arama z Kir”, nazwy własne w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 8 — oczy Pana PANA na grzesznym królestwie; dom Jakuba (werset ósmy)\nPropozycja: „Oto oczy Pana PANA zwrócone na grzeszne królestwo i wyniszczę je z powierzchni ziemi; lecz nie wyniszczę doszczętnie domu Jakuba — oświadczenie PANA.” (rekomenduję). Alternatywa: „Oto oczy Pana PANA na grzesznym królestwie i wyniszczę je z powierzchni ziemi; lecz nie wyniszczę całkowicie domu Jakuba — oświadczenie PANA”. Uzasadnienie: הִנֵּה עֵינֵי אֲדֹנָי יְהוִה בַּמַּמְלָכָה הַחַטָּאָה jako „oto oczy Pana PANA zwrócone na grzeszne królestwo” — אֲדֹנָי jako Pan, forma יְהוִה (Strong 3069) jako PAN, słowo „zwrócone” oddaje przyimek בְּ, do decyzji Prezesa; וְהִשְׁמַדְתִּי אֹתָהּ מֵעַל פְּנֵי הָאֲדָמָה jako „i wyniszczę je z powierzchni ziemi”; אֶפֶס כִּי לֹא הַשְׁמֵד אַשְׁמִיד אֶת־בֵּית יַעֲקֹב jako „lecz nie wyniszczę doszczętnie domu Jakuba”, negację i wzmocnienie bezokolicznikiem zachowano; נְאֻם־יְהוָה jako „oświadczenie PANA”. Status: YELLOW.\n\n### YELLOW 9 — przetrząśnięcie domu Izraela przetakiem; kamyk (werset dziewiąty)\nPropozycja: „Bo oto Ja rozkazuję i przetrząsnę dom Izraela pośród wszystkich narodów, jak się przesiewa przetakiem, a żaden kamyk nie upadnie na ziemię.” (rekomenduję). Alternatywa: „Bo oto Ja rozkazuję i przetrząsnę dom Izraela pośród wszystkich narodów, jak przesiewa się sitem, a żadne ziarenko nie upadnie na ziemię”. Uzasadnienie: כִּי־הִנֵּה אָנֹכִי מְצַוֶּה jako „bo oto Ja rozkazuję”; וַהֲנִעוֹתִי בְכָל־הַגּוֹיִם אֶת־בֵּית יִשְׂרָאֵל jako „i przetrząsnę dom Izraela pośród wszystkich narodów”; כַּאֲשֶׁר יִנּוֹעַ בַּכְּבָרָה jako „jak się przesiewa przetakiem” (כְּבָרָה: przetak, sito); negację וְלֹא־יִפּוֹל צְרוֹר אָרֶץ jako „a żaden kamyk nie upadnie na ziemię” (צְרוֹר: kamyk, ziarenko — do decyzji Prezesa). Status: YELLOW.\n\n### YELLOW 10 — grzesznicy umrą od miecza; zło nie wyjdzie naprzeciw (werset dziesiąty)\nPropozycja: „Od miecza umrą wszyscy grzesznicy mojego ludu, którzy mówią: Nie zbliży się ani nie wyjdzie nam naprzeciw zło.” (rekomenduję). Alternatywa: „Od miecza umrą wszyscy grzesznicy mojego ludu, którzy mówią: Nie zbliży się i nie dosięgnie nas zło”. Uzasadnienie: בַּחֶרֶב יָמוּתוּ כֹּל חַטָּאֵי עַמִּי jako „od miecza umrą wszyscy grzesznicy mojego ludu”; הָאֹמְרִים jako „którzy mówią”; negacje לֹא־תַגִּישׁ וְתַקְדִּים בַּעֲדֵינוּ הָרָעָה jako „nie zbliży się ani nie wyjdzie nam naprzeciw zło” (הִקְדִּים בַּעַד: wyjść naprzeciw, uprzedzić — do decyzji Prezesa). Status: YELLOW.\n\n### YELLOW 11 — upadły szałas Dawida podniesiony; wyłomy i ruiny (werset jedenasty)\nPropozycja: „W owym dniu podniosę upadły szałas Dawida i zamuruję jego wyłomy, i podniosę jego ruiny, i odbuduję go jak za dni dawnych,” (rekomenduję). Alternatywa: „W owym dniu podniosę upadły namiot Dawida i zamuruję jego wyłomy, i podniosę jego ruiny, i odbuduję go jak za dni dawnych”. Uzasadnienie: בַּיּוֹם הַהוּא אָקִים אֶת־סֻכַּת דָּוִיד הַנֹּפֶלֶת jako „w owym dniu podniosę upadły szałas Dawida” (סֻכָּה: szałas, namiot, budka — do decyzji Prezesa); וְגָדַרְתִּי אֶת־פִּרְצֵיהֶן jako „i zamuruję jego wyłomy”, zaimek żeński liczby mnogiej w pliku oddano „jego”; וַהֲרִסֹתָיו אָקִים jako „i podniosę jego ruiny”; וּבְנִיתִיהָ כִּימֵי עוֹלָם jako „i odbuduję go jak za dni dawnych”, zaimek żeński oddano „go”, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 12 — reszta Edomu i narody; imię wzywane nad nimi (werset dwunasty)\nPropozycja: „aby posiedli resztę Edomu i wszystkie narody, nad którymi wzywane jest moje imię — oświadczenie PANA, który to czyni.” (rekomenduję). Alternatywa: „Aby posiedli resztę Edomu i wszystkie narody, nad którymi wzywano mojego imienia — oświadczenie PANA, który to czyni”. Uzasadnienie: לְמַעַן יִירְשׁוּ אֶת־שְׁאֵרִית אֱדוֹם jako „aby posiedli resztę Edomu”; וְכָל־הַגּוֹיִם אֲשֶׁר־נִקְרָא שְׁמִי עֲלֵיהֶם jako „i wszystkie narody, nad którymi wzywane jest moje imię”; נְאֻם־יְהוָה עֹשֶׂה זֹּאת jako „oświadczenie PANA, który to czyni”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW.\n\n### YELLOW 13 — oracz i żniwiarz; góry ociekają moszczem (werset trzynasty)\nPropozycja: „Oto nadchodzą dni — oświadczenie PANA — gdy oracz zbliży się do żniwiarza, a depczący winogrona do siejącego ziarno; i góry będą ociekać moszczem, a wszystkie pagórki się rozpłyną.” (rekomenduję). Alternatywa: „Oto nadchodzą dni — oświadczenie PANA — gdy oracz dogoni żniwiarza, a depczący winogrona siejącego ziarno; i góry będą ociekać słodkim winem, a wszystkie pagórki się rozpłyną”. Uzasadnienie: הִנֵּה יָמִים בָּאִים נְאֻם־יְהוָה jako „oto nadchodzą dni — oświadczenie PANA”, imię JHWH (Strong 3068) jako PAN; וְנִגַּשׁ חוֹרֵשׁ בַּקֹּצֵר jako „gdy oracz zbliży się do żniwiarza”; וְדֹרֵךְ עֲנָבִים בְּמֹשֵׁךְ הַזָּרַע jako „a depczący winogrona do siejącego ziarno”; וְהִטִּיפוּ הֶהָרִים עָסִיס jako „i góry będą ociekać moszczem” (עָסִיס: moszcz, słodkie wino); וְכָל־הַגְּבָעוֹת תִּתְמוֹגַגְנָה jako „a wszystkie pagórki się rozpłyną”. Status: YELLOW.\n\n### YELLOW 14 — odmienienie losu ludu; miasta, winnice i ogrody (werset czternasty)\nPropozycja: „I odmienię los mojego ludu Izraela, i odbudują spustoszone miasta i zamieszkają, i zasadzą winnice i będą pili ich wino, i założą ogrody i będą jedli ich owoc.” (rekomenduję). Alternatywa: „I przywrócę niewolę mojego ludu Izraela, i odbudują spustoszone miasta i zamieszkają w nich, i zasadzą winnice i będą pili ich wino, i założą ogrody i będą jedli ich owoc”. Uzasadnienie: וְשַׁבְתִּי אֶת־שְׁבוּת עַמִּי יִשְׂרָאֵל jako „i odmienię los mojego ludu Izraela” (שׁוּב שְׁבוּת: odmienić los, przywrócić z niewoli — do decyzji Prezesa); וּבָנוּ עָרִים נְשַׁמּוֹת וְיָשָׁבוּ jako „i odbudują spustoszone miasta i zamieszkają”; וְנָטְעוּ כְרָמִים וְשָׁתוּ אֶת־יֵינָם jako „i zasadzą winnice i będą pili ich wino”; וְעָשׂוּ גַנּוֹת וְאָכְלוּ אֶת־פְּרִיהֶם jako „i założą ogrody i będą jedli ich owoc”. Status: YELLOW.\n\n### YELLOW 15 — zasadzeni na ziemi; już nie wyrwani; twój Bóg (werset piętnasty)\nPropozycja: „I zasadzę ich na ich ziemi i już nie zostaną wyrwani ze swojej ziemi, którą im dałem — powiedział PAN, twój Bóg.” (rekomenduję). Alternatywa: „I zasadzę ich na ich ziemi i nie zostaną już wyrwani ze swojej ziemi, którą im dałem — powiedział PAN, twój Bóg”. Uzasadnienie: וּנְטַעְתִּים עַל־אַדְמָתָם jako „i zasadzę ich na ich ziemi”; negację וְלֹא יִנָּתְשׁוּ עוֹד מֵעַל אַדְמָתָם jako „i już nie zostaną wyrwani ze swojej ziemi”; אֲשֶׁר נָתַתִּי לָהֶם jako „którą im dałem”; אָמַר יְהוָה אֱלֹהֶיךָ jako „powiedział PAN, twój Bóg” — zaimek „twój” w liczbie pojedynczej zachowano dosłownie, imię JHWH (Strong 3068) jako PAN, do decyzji Prezesa. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.AMO.9",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKsięga kończy się dwoma obrazami, które trzeba trzymać razem. Najpierw nie ma ucieczki: Szeol, niebo, szczyt Karmelu, dno morza, niewola — wszędzie sięga ręka PANA, a grzesznicy, którzy mówią, że zło ich nie dosięgnie, umrą od miecza. A potem, bez zaprzeczania sądowi, PAN podnosi upadły szałas Dawida, góry ociekają moszczem, ludzie odbudowują miasta, sadzą winnice i ogrody, a zasadzonych na ziemi już nikt nie wyrwie.\n\nPytania: Czy nie mówię sobie, że zło mnie nie dosięgnie? Czy wierzę, że PAN podnosi to, co upadło?\n\nGest na dziś: nazwij przed Bogiem jedną rzecz, przed którą uciekasz, i zasadź dziś coś dobrego — dosłownie albo w życiu człowieka obok.\n\nModlitwa: PANIE, przed którym nie ma ucieczki i który podnosisz upadły szałas Dawida, zasadź mnie w Twojej wierności. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
