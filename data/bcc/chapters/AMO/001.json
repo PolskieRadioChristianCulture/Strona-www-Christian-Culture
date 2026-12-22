@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "AMO",
+  "slug": "amosa",
+  "bookName": "Księga Amosa",
+  "shortRef": "Am 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Amosa — Rozdział 1",
+  "expectedVerseCount": 15,
+  "edition": "bcc-pl",
+  "revision": "0.73.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HOS11-AMO3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/amosa/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowa Amosa; PAN ryczy z Syjonu",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Damaszek",
+      "startVerse": 3,
+      "endVerse": 5
+    },
+    {
+      "title": "Gaza",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Tyr",
+      "startVerse": 9,
+      "endVerse": 10
+    },
+    {
+      "title": "Edom",
+      "startVerse": 11,
+      "endVerse": 12
+    },
+    {
+      "title": "Synowie Ammona",
+      "startVerse": 13,
+      "endVerse": 15
+    }
+  ],
+  "verses": [
+    {
+      "id": "AMO.1.1",
+      "number": 1,
+      "text": "Słowa Amosa, który był spośród hodowców owiec z Tekoa, które widział o Izraelu w dniach Uzjasza, króla Judy, i w dniach Jeroboama, syna Joasza, króla Izraela, dwa lata przed trzęsieniem ziemi.",
+      "sourceRefs": [
+        "orig.AMO.1.1"
+      ]
+    },
+    {
+      "id": "AMO.1.2",
+      "number": 2,
+      "text": "I powiedział: PAN z Syjonu ryczy i z Jerozolimy wydaje swój głos; i żałobą okryją się pastwiska pasterzy, i uschnie szczyt Karmelu.",
+      "sourceRefs": [
+        "orig.AMO.1.2"
+      ]
+    },
+    {
+      "id": "AMO.1.3",
+      "number": 3,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Damaszku i z powodu czterech nie cofnę tego; z powodu młócenia przez nich Gileadu żelaznymi saniami młockarskimi.",
+      "sourceRefs": [
+        "orig.AMO.1.3"
+      ]
+    },
+    {
+      "id": "AMO.1.4",
+      "number": 4,
+      "text": "I poślę ogień na dom Chazaela i pożre pałace Ben-Hadada.",
+      "sourceRefs": [
+        "orig.AMO.1.4"
+      ]
+    },
+    {
+      "id": "AMO.1.5",
+      "number": 5,
+      "text": "I złamię rygiel Damaszku i wytępię mieszkańca z doliny Awen i trzymającego berło z domu Eden; i lud Aramu pójdzie na wygnanie do Kir, powiedział PAN.",
+      "sourceRefs": [
+        "orig.AMO.1.5"
+      ]
+    },
+    {
+      "id": "AMO.1.6",
+      "number": 6,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Gazy i z powodu czterech nie cofnę tego; z powodu uprowadzenia przez nich całego wygnania, aby wydać je Edomowi.",
+      "sourceRefs": [
+        "orig.AMO.1.6"
+      ]
+    },
+    {
+      "id": "AMO.1.7",
+      "number": 7,
+      "text": "I poślę ogień na mur Gazy i pożre jej pałace.",
+      "sourceRefs": [
+        "orig.AMO.1.7"
+      ]
+    },
+    {
+      "id": "AMO.1.8",
+      "number": 8,
+      "text": "I wytępię mieszkańca z Aszdodu i trzymającego berło z Aszkelonu, i zwrócę moją rękę przeciw Ekronowi, i zginie reszta Filistynów, powiedział Pan PAN.",
+      "sourceRefs": [
+        "orig.AMO.1.8"
+      ]
+    },
+    {
+      "id": "AMO.1.9",
+      "number": 9,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Tyru i z powodu czterech nie cofnę tego; z powodu wydania przez nich całego wygnania Edomowi i niepamiętania przymierza braci.",
+      "sourceRefs": [
+        "orig.AMO.1.9"
+      ]
+    },
+    {
+      "id": "AMO.1.10",
+      "number": 10,
+      "text": "I poślę ogień na mur Tyru i pożre jej pałace.",
+      "sourceRefs": [
+        "orig.AMO.1.10"
+      ]
+    },
+    {
+      "id": "AMO.1.11",
+      "number": 11,
+      "text": "Tak powiedział PAN: Z powodu trzech występków Edomu i z powodu czterech nie cofnę tego; z powodu ścigania przez niego mieczem swojego brata i zniszczenia swojego współczucia, i szarpał na zawsze swój gniew, a swoją zapalczywość zachował na wieki.",
+      "sourceRefs": [
+        "orig.AMO.1.11"
+      ]
+    },
+    {
+      "id": "AMO.1.12",
+      "number": 12,
+      "text": "I poślę ogień w Temanie i pożre pałace Bosry.",
+      "sourceRefs": [
+        "orig.AMO.1.12"
+      ]
+    },
+    {
+      "id": "AMO.1.13",
+      "number": 13,
+      "text": "Tak powiedział PAN: Z powodu trzech występków synów Ammona i z powodu czterech nie cofnę tego; z powodu rozcinania przez nich ciężarnych Gileadu, aby poszerzyć swoją granicę.",
+      "sourceRefs": [
+        "orig.AMO.1.13"
+      ]
+    },
+    {
+      "id": "AMO.1.14",
+      "number": 14,
+      "text": "I rozpalę ogień na murze Rabby i pożre jej pałace wśród okrzyku w dniu wojny, wśród wichury w dniu burzy.",
+      "sourceRefs": [
+        "orig.AMO.1.14"
+      ]
+    },
+    {
+      "id": "AMO.1.15",
+      "number": 15,
+      "text": "I pójdzie ich król na wygnanie, on i jego książęta razem, powiedział PAN.",
+      "sourceRefs": [
+        "orig.AMO.1.15"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.AMO.1.1",
+      "verseNumber": 1,
+      "text": "דִּבְרֵ֣י עָמ֔וֹס אֲשֶׁר־הָיָ֥ה בַנֹּקְדִ֖ים מִתְּק֑וֹעַ אֲשֶׁר֩ חָזָ֨ה עַל־יִשְׂרָאֵ֜ל בִּימֵ֣י ׀ עֻזִיָּ֣ה מֶֽלֶךְ־יְהוּדָ֗ה וּבִימֵ֞י יָרָבְעָ֤ם בֶּן־יוֹאָשׁ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל שְׁנָתַ֖יִם לִפְנֵ֥י הָרָֽעַשׁ ׃ Lematy: דִּבְרֵ֣י (1697; HNcmpc); עָמ֔וֹס (5986; HNp); אֲשֶׁר (834 a; HTr); הָיָ֥ה (1961; HVqp3ms); בַנֹּקְדִ֖ים (b/5349; HRd/Ncmpa); מִתְּק֑וֹעַ (m/8620; HR/Np); אֲשֶׁר֩ (834 a; HTr); חָזָ֨ה (2372; HVqp3ms); עַל (5921 a; HR); יִשְׂרָאֵ֜ל (3478; HNp); בִּימֵ֣י (b/3117; HR/Ncmpc); עֻזִיָּ֣ה (5818; HNp); מֶֽלֶךְ (4428; HNcmsc); יְהוּדָ֗ה (3063; HNp); וּבִימֵ֞י (c/b/3117; HC/R/Ncmpc); יָרָבְעָ֤ם (3379; HNp); בֶּן (1121 a; HNcmsc); יוֹאָשׁ֙ (3101; HNp); מֶ֣לֶךְ (4428; HNcmsc); יִשְׂרָאֵ֔ל (3478; HNp); שְׁנָתַ֖יִם (8141; HNcfda); לִפְנֵ֥י (l/6440; HR/Ncbpc); הָרָֽעַשׁ (d/7494; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.AMO.1.2",
+      "verseNumber": 2,
+      "text": "וַיֹּאמַ֓ר ׀ יְהוָה֙ מִצִיּ֣וֹן יִשְׁאָ֔ג וּמִירוּשָׁלִַ֖ם יִתֵּ֣ן קוֹל֑וֹ וְאָֽבְלוּ֙ נְא֣וֹת הָרֹעִ֔ים וְיָבֵ֖שׁ רֹ֥אשׁ הַכַּרְמֶֽל ׃ פ Lematy: וַיֹּאמַ֓ר (c/559; HC/Vqw3ms); יְהוָה֙ (3068; HNp); מִצִיּ֣וֹן (m/6726; HR/Np); יִשְׁאָ֔ג (7580; HVqi3ms); וּמִירוּשָׁלִַ֖ם (c/m/3389; HC/R/Np); יִתֵּ֣ן (5414; HVqi3ms); קוֹל֑וֹ (6963 a; HNcmsc/Sp3ms); וְאָֽבְלוּ֙ (c/56; HC/Vqp3cp); נְא֣וֹת (4999; HNcfpc); הָרֹעִ֔ים (d/7462 b; HTd/Vqrmpa); וְיָבֵ֖שׁ (c/3001; HC/Vqp3ms); רֹ֥אשׁ (7218 a; HNcmsc); הַכַּרְמֶֽל (d/3760; HTd/Np)."
+    },
+    {
+      "id": "orig.AMO.1.3",
+      "verseNumber": 3,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י דַמֶּ֔שֶׂק וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־דּוּשָׁ֛ם בַּחֲרֻצ֥וֹת הַבַּרְזֶ֖ל אֶת־הַגִּלְעָֽד ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); דַמֶּ֔שֶׂק (1834; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַל (5921 a; HR); דּוּשָׁ֛ם (1758; HVqc/Sp3mp); בַּחֲרֻצ֥וֹת (b/2742 a; HR/Ncmpc); הַבַּרְזֶ֖ל (d/1270; HTd/Ncmsa); אֶת (853; HTo); הַגִּלְעָֽד (d/1568; HTd/Np)."
+    },
+    {
+      "id": "orig.AMO.1.4",
+      "verseNumber": 4,
+      "text": "וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּבֵ֣ית חֲזָאֵ֑ל וְאָכְלָ֖ה אַרְמְנ֥וֹת בֶּן־הֲדָֽד ׃ Lematy: וְשִׁלַּ֥חְתִּי (c/7971; HC/Vpq1cs); אֵ֖שׁ (784; HNcbsa); בְּבֵ֣ית (b/1004 b; HR/Ncmsc); חֲזָאֵ֑ל (2371; HNp); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנ֥וֹת (759; HNcmpc); בֶּן (1130+; HNp); הֲדָֽד (1130; HNp)."
+    },
+    {
+      "id": "orig.AMO.1.5",
+      "verseNumber": 5,
+      "text": "וְשָֽׁבַרְתִּי֙ בְּרִ֣יחַ דַּמֶּ֔שֶׂק וְהִכְרַתִּ֤י יוֹשֵׁב֙ מִבִּקְעַת־אָ֔וֶן וְתוֹמֵ֥ךְ שֵׁ֖בֶט מִבֵּ֣ית עֶ֑דֶן וְגָל֧וּ עַם־אֲרָ֛ם קִ֖ירָה אָמַ֥ר יְהוָֽה ׃ פ Lematy: וְשָֽׁבַרְתִּי֙ (c/7665; HC/Vqq1cs); בְּרִ֣יחַ (1280; HNcmsc); דַּמֶּ֔שֶׂק (1834; HNp); וְהִכְרַתִּ֤י (c/3772; HC/Vhq1cs); יוֹשֵׁב֙ (3427; HVqrmsa); מִבִּקְעַת (m/1237; HR/Np); אָ֔וֶן (206; HNp); וְתוֹמֵ֥ךְ (c/8551; HC/Vqrmsc); שֵׁ֖בֶט (7626; HNcmsa); מִבֵּ֣ית (m/1004 b; HR/Np); עֶ֑דֶן (5730 b; HNp); וְגָל֧וּ (c/1540; HC/Vqq3cp); עַם (5971 a; HNcmsc); אֲרָ֛ם (758; HNp); קִ֖ירָה (7024 b; HNp/Sd); אָמַ֥ר (559; HVqp3ms); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.AMO.1.6",
+      "verseNumber": 6,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י עַזָּ֔ה וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־הַגְלוֹתָ֛ם גָּל֥וּת שְׁלֵמָ֖ה לְהַסְגִּ֥יר לֶאֱדֽוֹם ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); עַזָּ֔ה (5804; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַל (5921 a; HR); הַגְלוֹתָ֛ם (1540; HVhc/Sp3mp); גָּל֥וּת (1546; HNcfsa); שְׁלֵמָ֖ה (8003; HAafsa); לְהַסְגִּ֥יר (l/5462; HR/Vhc); לֶאֱדֽוֹם (l/123; HR/Np)."
+    },
+    {
+      "id": "orig.AMO.1.7",
+      "verseNumber": 7,
+      "text": "וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּחוֹמַ֣ת עַזָּ֑ה וְאָכְלָ֖ה אַרְמְנֹתֶֽיהָ ׃ Lematy: וְשִׁלַּ֥חְתִּי (c/7971; HC/Vpq1cs); אֵ֖שׁ (784; HNcbsa); בְּחוֹמַ֣ת (b/2346; HR/Ncfsc); עַזָּ֑ה (5804; HNp); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנֹתֶֽיהָ (759; HNcmpc/Sp3fs)."
+    },
+    {
+      "id": "orig.AMO.1.8",
+      "verseNumber": 8,
+      "text": "וְהִכְרַתִּ֤י יוֹשֵׁב֙ מֵֽאַשְׁדּ֔וֹד וְתוֹמֵ֥ךְ שֵׁ֖בֶט מֵֽאַשְׁקְל֑וֹן וַהֲשִׁיב֨וֹתִי יָדִ֜י עַל־עֶקְר֗וֹן וְאָֽבְדוּ֙ שְׁאֵרִ֣ית פְּלִשְׁתִּ֔ים אָמַ֖ר אֲדֹנָ֥י יְהוִֽה ׃ פ Lematy: וְהִכְרַתִּ֤י (c/3772; HC/Vhq1cs); יוֹשֵׁב֙ (3427; HVqrmsa); מֵֽאַשְׁדּ֔וֹד (m/795; HR/Np); וְתוֹמֵ֥ךְ (c/8551; HC/Vqrmsc); שֵׁ֖בֶט (7626; HNcmsa); מֵֽאַשְׁקְל֑וֹן (m/831; HR/Np); וַהֲשִׁיב֨וֹתִי (c/7725; HC/Vhq1cs); יָדִ֜י (3027; HNcbsc/Sp1cs); עַל (5921 a; HR); עֶקְר֗וֹן (6138; HNp); וְאָֽבְדוּ֙ (c/6; HC/Vqq3cp); שְׁאֵרִ֣ית (7611; HNcfsc); פְּלִשְׁתִּ֔ים (6430; HNgmpa); אָמַ֖ר (559; HVqp3ms); אֲדֹנָ֥י (136; HNcmpc/Sp1cs); יְהוִֽה (3069; HNp)."
+    },
+    {
+      "id": "orig.AMO.1.9",
+      "verseNumber": 9,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵי־צֹ֔ר וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַֽל־הַסְגִּירָ֞ם גָּל֤וּת שְׁלֵמָה֙ לֶאֱד֔וֹם וְלֹ֥א זָכְר֖וּ בְּרִ֥ית אַחִֽים ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵי (6588; HNcmpc); צֹ֔ר (6865; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַֽל (5921 a; HR); הַסְגִּירָ֞ם (5462; HVhc/Sp3mp); גָּל֤וּת (1546; HNcfsa); שְׁלֵמָה֙ (8003; HAafsa); לֶאֱד֔וֹם (l/123; HR/Np); וְלֹ֥א (c/3808; HC/Tn); זָכְר֖וּ (2142; HVqp3cp); בְּרִ֥ית (1285; HNcfsc); אַחִֽים (251; HNcmpa)."
+    },
+    {
+      "id": "orig.AMO.1.10",
+      "verseNumber": 10,
+      "text": "וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּח֣וֹמַת צֹ֑ר וְאָכְלָ֖ה אַרְמְנֹתֶֽיהָ ׃ פ Lematy: וְשִׁלַּ֥חְתִּי (c/7971; HC/Vpq1cs); אֵ֖שׁ (784; HNcbsa); בְּח֣וֹמַת (b/2346; HR/Ncfsc); צֹ֑ר (6865; HNp); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנֹתֶֽיהָ (759; HNcmpc/Sp3fs)."
+    },
+    {
+      "id": "orig.AMO.1.11",
+      "verseNumber": 11,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י אֱד֔וֹם וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־רָדְפ֨וֹ בַחֶ֤רֶב אָחִיו֙ וְשִׁחֵ֣ת רַחֲמָ֔יו וַיִּטְרֹ֤ף לָעַד֙ אַפּ֔וֹ וְעֶבְרָת֖וֹ שְׁמָ֥רָה נֶֽצַח ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); אֱד֔וֹם (123; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַל (5921 a; HR); רָדְפ֨וֹ (7291; HVqc/Sp3ms); בַחֶ֤רֶב (b/2719; HRd/Ncfsa); אָחִיו֙ (251; HNcmsc/Sp3ms); וְשִׁחֵ֣ת (c/7843; HC/Vpp3ms); רַחֲמָ֔יו (7356 b; HNcmpc/Sp3ms); וַיִּטְרֹ֤ף (c/2963; HC/Vqw3ms); לָעַד֙ (l/5703; HR/Ncmsa); אַפּ֔וֹ (639; HNcmsc/Sp3ms); וְעֶבְרָת֖וֹ (c/5678; HC/Ncfsc/Sp3ms); שְׁמָ֥רָה (8104; HVqp3ms/Sp3fs); נֶֽצַח (5331; HNcmsa)."
+    },
+    {
+      "id": "orig.AMO.1.12",
+      "verseNumber": 12,
+      "text": "וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּתֵימָ֑ן וְאָכְלָ֖ה אַרְמְנ֥וֹת בָּצְרָֽה ׃ פ Lematy: וְשִׁלַּ֥חְתִּי (c/7971; HC/Vpq1cs); אֵ֖שׁ (784; HNcbsa); בְּתֵימָ֑ן (b/8487; HR/Np); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנ֥וֹת (759; HNcmpc); בָּצְרָֽה (1224; HNp)."
+    },
+    {
+      "id": "orig.AMO.1.13",
+      "verseNumber": 13,
+      "text": "כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י בְנֵֽי־עַמּ֔וֹן וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־בִּקְעָם֙ הָר֣וֹת הַגִּלְעָ֔ד לְמַ֖עַן הַרְחִ֥יב אֶת־גְּבוּלָֽם ׃ Lematy: כֹּ֚ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֔ה (3068; HNp); עַל (5921 a; HR); שְׁלֹשָׁה֙ (7969; HAcmsa); פִּשְׁעֵ֣י (6588; HNcmpc); בְנֵֽי (1121 a; HNcmpc); עַמּ֔וֹן (5983; HNp); וְעַל (c/5921 a; HC/R); אַרְבָּעָ֖ה (702; HAcmsa); לֹ֣א (3808; HTn); אֲשִׁיבֶ֑נּוּ (7725; HVhi1cs/Sp3ms); עַל (5921 a; HR); בִּקְעָם֙ (1234; HVqc/Sp3mp); הָר֣וֹת (2030 a; HAafpc); הַגִּלְעָ֔ד (d/1568; HTd/Np); לְמַ֖עַן (4616; HR); הַרְחִ֥יב (7337; HVhc); אֶת (853; HTo); גְּבוּלָֽם (1366; HNcmsc/Sp3mp)."
+    },
+    {
+      "id": "orig.AMO.1.14",
+      "verseNumber": 14,
+      "text": "וְהִצַּ֤תִּי אֵשׁ֙ בְּחוֹמַ֣ת רַבָּ֔ה וְאָכְלָ֖ה אַרְמְנוֹתֶ֑יהָ בִּתְרוּעָה֙ בְּי֣וֹם מִלְחָמָ֔ה בְּסַ֖עַר בְּי֥וֹם סוּפָֽה Lematy: וְהִצַּ֤תִּי (c/3341; HC/Vhq1cs); אֵשׁ֙ (784; HNcbsa); בְּחוֹמַ֣ת (b/2346; HR/Ncfsc); רַבָּ֔ה (7237; HNp); וְאָכְלָ֖ה (c/398; HC/Vqq3fs); אַרְמְנוֹתֶ֑יהָ (759; HNcmpc/Sp3fs); בִּתְרוּעָה֙ (b/8643; HR/Ncfsa); בְּי֣וֹם (b/3117; HR/Ncmsc); מִלְחָמָ֔ה (4421; HNcfsa); בְּסַ֖עַר (b/5591 a; HR/Ncmsa); בְּי֥וֹם (b/3117; HR/Ncmsc); סוּפָֽה (5492 a; HNcfsa)."
+    },
+    {
+      "id": "orig.AMO.1.15",
+      "verseNumber": 15,
+      "text": "וְהָלַ֥ךְ מַלְכָּ֖ם בַּגּוֹלָ֑ה ה֧וּא וְשָׂרָ֛יו יַחְדָּ֖ו אָמַ֥ר יְהוָֽה ׃ פ Lematy: וְהָלַ֥ךְ (c/1980; HC/Vqq3ms); מַלְכָּ֖ם (4428; HNcmsc/Sp3mp); בַּגּוֹלָ֑ה (b/1473; HRd/Ncfsa); ה֧וּא (1931; HPp3ms); וְשָׂרָ֛יו (c/8269; HC/Ncmpc/Sp3ms); יַחְדָּ֖ו (3162 b; HD); אָמַ֥ר (559; HVqp3ms); יְהוָֽה (3068; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.AMO.1",
+      "title": "Warstwa Głębia",
+      "text": "- דִּבְרֵ֣י עָמ֔וֹס אֲשֶׁר־הָיָ֥ה בַנֹּקְדִ֖ים מִתְּק֑וֹעַ אֲשֶׁר֩ חָזָ֨ה עַל־יִשְׂרָאֵ֜ל בִּימֵ֣י ׀ עֻזִיָּ֣ה מֶֽלֶךְ־יְהוּדָ֗ה וּבִימֵ֞י יָרָבְעָ֤ם בֶּן־יוֹאָשׁ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל שְׁנָתַ֖יִם לִפְנֵ֥י הָרָֽעַשׁ ׃ (werset pierwszy) oddano „Słowa Amosa, który był spośród hodowców owiec z Tekoa, które widział o Izraelu w dniach Uzjasza, króla Judy, i w dniach Jeroboama, syna Joasza, króla Izraela, dwa lata przed trzęsieniem ziemi.” — karta decyzji YELLOW poniżej.\n- וַיֹּאמַ֓ר ׀ יְהוָה֙ מִצִיּ֣וֹן יִשְׁאָ֔ג וּמִירוּשָׁלִַ֖ם יִתֵּ֣ן קוֹל֑וֹ וְאָֽבְלוּ֙ נְא֣וֹת הָרֹעִ֔ים וְיָבֵ֖שׁ רֹ֥אשׁ הַכַּרְמֶֽל ׃ פ (werset drugi) oddano „I powiedział: PAN z Syjonu ryczy i z Jerozolimy wydaje swój głos; i żałobą okryją się pastwiska pasterzy, i uschnie szczyt Karmelu.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י דַמֶּ֔שֶׂק וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־דּוּשָׁ֛ם בַּחֲרֻצ֥וֹת הַבַּרְזֶ֖ל אֶת־הַגִּלְעָֽד ׃ (werset trzeci) oddano „Tak powiedział PAN: Z powodu trzech występków Damaszku i z powodu czterech nie cofnę tego; z powodu młócenia przez nich Gileadu żelaznymi saniami młockarskimi.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּבֵ֣ית חֲזָאֵ֑ל וְאָכְלָ֖ה אַרְמְנ֥וֹת בֶּן־הֲדָֽד ׃ (werset czwarty) oddano „I poślę ogień na dom Chazaela i pożre pałace Ben-Hadada.” — karta decyzji YELLOW poniżej.\n- וְשָֽׁבַרְתִּי֙ בְּרִ֣יחַ דַּמֶּ֔שֶׂק וְהִכְרַתִּ֤י יוֹשֵׁב֙ מִבִּקְעַת־אָ֔וֶן וְתוֹמֵ֥ךְ שֵׁ֖בֶט מִבֵּ֣ית עֶ֑דֶן וְגָל֧וּ עַם־אֲרָ֛ם קִ֖ירָה אָמַ֥ר יְהוָֽה ׃ פ (werset piąty) oddano „I złamię rygiel Damaszku i wytępię mieszkańca z doliny Awen i trzymającego berło z domu Eden; i lud Aramu pójdzie na wygnanie do Kir, powiedział PAN.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י עַזָּ֔ה וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־הַגְלוֹתָ֛ם גָּל֥וּת שְׁלֵמָ֖ה לְהַסְגִּ֥יר לֶאֱדֽוֹם ׃ (werset szósty) oddano „Tak powiedział PAN: Z powodu trzech występków Gazy i z powodu czterech nie cofnę tego; z powodu uprowadzenia przez nich całego wygnania, aby wydać je Edomowi.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּחוֹמַ֣ת עַזָּ֑ה וְאָכְלָ֖ה אַרְמְנֹתֶֽיהָ ׃ (werset siódmy) oddano „I poślę ogień na mur Gazy i pożre jej pałace.” — karta decyzji YELLOW poniżej.\n- וְהִכְרַתִּ֤י יוֹשֵׁב֙ מֵֽאַשְׁדּ֔וֹד וְתוֹמֵ֥ךְ שֵׁ֖בֶט מֵֽאַשְׁקְל֑וֹן וַהֲשִׁיב֨וֹתִי יָדִ֜י עַל־עֶקְר֗וֹן וְאָֽבְדוּ֙ שְׁאֵרִ֣ית פְּלִשְׁתִּ֔ים אָמַ֖ר אֲדֹנָ֥י יְהוִֽה ׃ פ (werset ósmy) oddano „I wytępię mieszkańca z Aszdodu i trzymającego berło z Aszkelonu, i zwrócę moją rękę przeciw Ekronowi, i zginie reszta Filistynów, powiedział Pan PAN.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵי־צֹ֔ר וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַֽל־הַסְגִּירָ֞ם גָּל֤וּת שְׁלֵמָה֙ לֶאֱד֔וֹם וְלֹ֥א זָכְר֖וּ בְּרִ֥ית אַחִֽים ׃ (werset dziewiąty) oddano „Tak powiedział PAN: Z powodu trzech występków Tyru i z powodu czterech nie cofnę tego; z powodu wydania przez nich całego wygnania Edomowi i niepamiętania przymierza braci.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּח֣וֹמַת צֹ֑ר וְאָכְלָ֖ה אַרְמְנֹתֶֽיהָ ׃ פ (werset dziesiąty) oddano „I poślę ogień na mur Tyru i pożre jej pałace.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י אֱד֔וֹם וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־רָדְפ֨וֹ בַחֶ֤רֶב אָחִיו֙ וְשִׁחֵ֣ת רַחֲמָ֔יו וַיִּטְרֹ֤ף לָעַד֙ אַפּ֔וֹ וְעֶבְרָת֖וֹ שְׁמָ֥רָה נֶֽצַח ׃ (werset jedenasty) oddano „Tak powiedział PAN: Z powodu trzech występków Edomu i z powodu czterech nie cofnę tego; z powodu ścigania przez niego mieczem swojego brata i zniszczenia swojego współczucia, i szarpał na zawsze swój gniew, a swoją zapalczywość zachował na wieki.” — karta decyzji YELLOW poniżej.\n- וְשִׁלַּ֥חְתִּי אֵ֖שׁ בְּתֵימָ֑ן וְאָכְלָ֖ה אַרְמְנ֥וֹת בָּצְרָֽה ׃ פ (werset dwunasty) oddano „I poślę ogień w Temanie i pożre pałace Bosry.” — karta decyzji YELLOW poniżej.\n- כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ פִּשְׁעֵ֣י בְנֵֽי־עַמּ֔וֹן וְעַל־אַרְבָּעָ֖ה לֹ֣א אֲשִׁיבֶ֑נּוּ עַל־בִּקְעָם֙ הָר֣וֹת הַגִּלְעָ֔ד לְמַ֖עַן הַרְחִ֥יב אֶת־גְּבוּלָֽם ׃ (werset trzynasty) oddano „Tak powiedział PAN: Z powodu trzech występków synów Ammona i z powodu czterech nie cofnę tego; z powodu rozcinania przez nich ciężarnych Gileadu, aby poszerzyć swoją granicę.” — karta decyzji YELLOW poniżej.\n- וְהִצַּ֤תִּי אֵשׁ֙ בְּחוֹמַ֣ת רַבָּ֔ה וְאָכְלָ֖ה אַרְמְנוֹתֶ֑יהָ בִּתְרוּעָה֙ בְּי֣וֹם מִלְחָמָ֔ה בְּסַ֖עַר בְּי֥וֹם סוּפָֽה (werset czternasty) oddano „I rozpalę ogień na murze Rabby i pożre jej pałace wśród okrzyku w dniu wojny, wśród wichury w dniu burzy.” — karta decyzji YELLOW poniżej.\n- וְהָלַ֥ךְ מַלְכָּ֖ם בַּגּוֹלָ֑ה ה֧וּא וְשָׂרָ֛יו יַחְדָּ֖ו אָמַ֥ר יְהוָֽה ׃ פ (werset piętnasty) oddano „I pójdzie ich król na wygnanie, on i jego książęta razem, powiedział PAN.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 8 razy, a forma יְהוִה (lemat Strong 3069) jeden raz, w zestawieniu אֲדֹנָי יְהוִה oddanym „Pan PAN” — oddano je jako PAN. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835). Brak miejsc ketiw/qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — słowa Amosa spośród hodowców owiec z Tekoa; dwa lata przed trzęsieniem ziemi (werset pierwszy)\nPropozycja: „Słowa Amosa, który był spośród hodowców owiec z Tekoa, które widział o Izraelu w dniach Uzjasza, króla Judy, i w dniach Jeroboama, syna Joasza, króla Izraela, dwa lata przed trzęsieniem ziemi.” (rekomenduję). Alternatywa: „Słowa Amosa, jednego z pasterzy z Tekoa, które widział w widzeniu o Izraelu”. Uzasadnienie: דִּבְרֵי עָמוֹס אֲשֶׁר־הָיָה בַנֹּקְדִים מִתְּקוֹעַ jako „słowa Amosa, który był spośród hodowców owiec z Tekoa” (נֹקֵד: hodowca owiec, pasterz); אֲשֶׁר חָזָה עַל־יִשְׂרָאֵל jako „które widział o Izraelu”; imiona własne w polskiej transliteracji: Amos, Tekoa, Uzjasz, Jeroboam, Joasz; שְׁנָתַיִם לִפְנֵי הָרָעַשׁ jako „dwa lata przed trzęsieniem ziemi”, liczbę zapisano słownie; plik źródłowy ma przy imieniu Uzjasza noty o odczytaniu zgodnym z BHQ przeciw BHS, formie nieregularnej i interpunkcji — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 2 — PAN z Syjonu ryczy; pastwiska w żałobie, szczyt Karmelu uschnie (werset drugi)\nPropozycja: „I powiedział: PAN z Syjonu ryczy i z Jerozolimy wydaje swój głos; i żałobą okryją się pastwiska pasterzy, i uschnie szczyt Karmelu.” (rekomenduję). Alternatywa: „PAN ryczy z Syjonu i z Jerozolimy podnosi swój głos; uschną pastwiska pasterzy i wyschnie szczyt Karmelu”. Uzasadnienie: וַיֹּאמֶר יְהוָה מִצִּיּוֹן יִשְׁאָג jako „i powiedział: PAN z Syjonu ryczy”, imię JHWH (Strong 3068) jako PAN; וּמִירוּשָׁלַיִם יִתֵּן קוֹלוֹ jako „i z Jerozolimy wydaje swój głos”; וְאָבְלוּ נְאוֹת הָרֹעִים jako „i żałobą okryją się pastwiska pasterzy” (אָבַל: być w żałobie, więdnąć — do decyzji Prezesa); וְיָבֵשׁ רֹאשׁ הַכַּרְמֶל jako „i uschnie szczyt Karmelu”; plik źródłowy ma przy nazwie Syjonu noty o odczytaniu, formie nieregularnej i interpunkcji — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 3 — trzy występki Damaszku i cztery; młócenie Gileadu (werset trzeci)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Damaszku i z powodu czterech nie cofnę tego; z powodu młócenia przez nich Gileadu żelaznymi saniami młockarskimi.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Damaszku, a nawet czterech, nie odwrócę wyroku”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק וְעַל־אַרְבָּעָה jako „z powodu trzech występków Damaszku i z powodu czterech”, liczby zapisano słownie; negację לֹא אֲשִׁיבֶנּוּ jako „nie cofnę tego” (dosłownie „nie zwrócę go”), bez dopisywania słowa „wyrok” — do decyzji Prezesa; עַל־דּוּשָׁם בַּחֲרֻצוֹת הַבַּרְזֶל אֶת־הַגִּלְעָד jako „z powodu młócenia przez nich Gileadu żelaznymi saniami młockarskimi”. Status: YELLOW.\n\n### YELLOW 4 — ogień na dom Chazaela; pałace Ben-Hadada (werset czwarty)\nPropozycja: „I poślę ogień na dom Chazaela i pożre pałace Ben-Hadada.” (rekomenduję). Alternatywa: „I ześlę ogień na dom Chazaela, a pochłonie pałace Ben-Hadada”. Uzasadnienie: וְשִׁלַּחְתִּי אֵשׁ בְּבֵית חֲזָאֵל jako „i poślę ogień na dom Chazaela”; וְאָכְלָה אַרְמְנוֹת בֶּן־הֲדָד jako „i pożre pałace Ben-Hadada”; imiona własne w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 5 — rygiel Damaszku; dolina Awen; wygnanie do Kir (werset piąty)\nPropozycja: „I złamię rygiel Damaszku i wytępię mieszkańca z doliny Awen i trzymającego berło z domu Eden; i lud Aramu pójdzie na wygnanie do Kir, powiedział PAN.” (rekomenduję). Alternatywa: „I złamię zasuwę Damaszku i wytnę mieszkańca z doliny nieprawości”. Uzasadnienie: וְשָׁבַרְתִּי בְּרִיחַ דַּמֶּשֶׂק jako „i złamię rygiel Damaszku”; וְהִכְרַתִּי יוֹשֵׁב מִבִּקְעַת־אָוֶן jako „i wytępię mieszkańca z doliny Awen” — אָוֶן zachowano jako nazwę własną, choć znaczy też nieprawość, do decyzji Prezesa; וְתוֹמֵךְ שֵׁבֶט מִבֵּית עֶדֶן jako „i trzymającego berło z domu Eden”; וְגָלוּ עַם־אֲרָם קִירָה jako „i lud Aramu pójdzie na wygnanie do Kir”; אָמַר יְהוָה jako „powiedział PAN”. Status: YELLOW.\n\n### YELLOW 6 — trzy występki Gazy i cztery; całe wygnanie wydane Edomowi (werset szósty)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Gazy i z powodu czterech nie cofnę tego; z powodu uprowadzenia przez nich całego wygnania, aby wydać je Edomowi.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Gazy, a nawet czterech, nie odwrócę wyroku; bo uprowadzili wszystkich jeńców, aby ich wydać Edomowi”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי עַזָּה וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ jako „z powodu trzech występków Gazy i z powodu czterech nie cofnę tego”, negację zachowano; עַל־הַגְלוֹתָם גָּלוּת שְׁלֵמָה לְהַסְגִּיר לֶאֱדוֹם jako „z powodu uprowadzenia przez nich całego wygnania, aby wydać je Edomowi” (גָּלוּת שְׁלֵמָה: całe, kompletne wygnanie). Status: YELLOW.\n\n### YELLOW 7 — ogień na mur Gazy; jej pałace (werset siódmy)\nPropozycja: „I poślę ogień na mur Gazy i pożre jej pałace.” (rekomenduję). Alternatywa: „I ześlę ogień na mur Gazy, a pochłonie jej pałace”. Uzasadnienie: וְשִׁלַּחְתִּי אֵשׁ בְּחוֹמַת עַזָּה jako „i poślę ogień na mur Gazy”; וְאָכְלָה אַרְמְנֹתֶיהָ jako „i pożre jej pałace”, zaimek „jej” odnosi się do Gazy. Status: YELLOW.\n\n### YELLOW 8 — Aszdod, Aszkelon, Ekron; reszta Filistynów; Pan PAN (werset ósmy)\nPropozycja: „I wytępię mieszkańca z Aszdodu i trzymającego berło z Aszkelonu, i zwrócę moją rękę przeciw Ekronowi, i zginie reszta Filistynów, powiedział Pan PAN.” (rekomenduję). Alternatywa: „I wytnę mieszkańca Aszdodu i władcę Aszkelonu, i obrócę rękę przeciw Ekronowi”. Uzasadnienie: וְהִכְרַתִּי יוֹשֵׁב מֵאַשְׁדּוֹד jako „i wytępię mieszkańca z Aszdodu”; וְתוֹמֵךְ שֵׁבֶט מֵאַשְׁקְלוֹן jako „i trzymającego berło z Aszkelonu”; וַהֲשִׁיבוֹתִי יָדִי עַל־עֶקְרוֹן jako „i zwrócę moją rękę przeciw Ekronowi”; וְאָבְדוּ שְׁאֵרִית פְּלִשְׁתִּים jako „i zginie reszta Filistynów”; אָמַר אֲדֹנָי יְהוִה jako „powiedział Pan PAN” — אֲדֹנָי jako Pan, a forma יְהוִה (Strong 3069) jako PAN, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 9 — trzy występki Tyru i cztery; niepamiętanie przymierza braci (werset dziewiąty)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Tyru i z powodu czterech nie cofnę tego; z powodu wydania przez nich całego wygnania Edomowi i niepamiętania przymierza braci.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Tyru, a nawet czterech, nie odwrócę wyroku; bo wydali wszystkich jeńców Edomowi i nie pamiętali o przymierzu braterskim”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי־צֹר וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ jako „z powodu trzech występków Tyru i z powodu czterech nie cofnę tego”, negację zachowano; עַל־הַסְגִּירָם גָּלוּת שְׁלֵמָה לֶאֱדוֹם jako „z powodu wydania przez nich całego wygnania Edomowi”; negację וְלֹא זָכְרוּ בְּרִית אַחִים jako „i niepamiętania przymierza braci”. Status: YELLOW.\n\n### YELLOW 10 — ogień na mur Tyru; jej pałace (werset dziesiąty)\nPropozycja: „I poślę ogień na mur Tyru i pożre jej pałace.” (rekomenduję). Alternatywa: „I ześlę ogień na mur Tyru, a pochłonie jego pałace”. Uzasadnienie: וְשִׁלַּחְתִּי אֵשׁ בְּחוֹמַת צֹר jako „i poślę ogień na mur Tyru”; וְאָכְלָה אַרְמְנֹתֶיהָ jako „i pożre jej pałace” — zaimek żeński „jej” zachowano dosłownie, choć po polsku Tyr jest męski, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 11 — trzy występki Edomu i cztery; zniszczone współczucie, gniew na zawsze (werset jedenasty)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków Edomu i z powodu czterech nie cofnę tego; z powodu ścigania przez niego mieczem swojego brata i zniszczenia swojego współczucia, i szarpał na zawsze swój gniew, a swoją zapalczywość zachował na wieki.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Edomu, a nawet czterech, nie odwrócę wyroku; bo ścigał mieczem swojego brata i stłumił swoje miłosierdzie”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי אֱדוֹם וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ jako „z powodu trzech występków Edomu i z powodu czterech nie cofnę tego”, negację zachowano; עַל־רָדְפוֹ בַחֶרֶב אָחִיו jako „z powodu ścigania przez niego mieczem swojego brata”; וְשִׁחֵת רַחֲמָיו jako „i zniszczenia swojego współczucia” (רַחֲמִים: współczucie, miłosierdzie); וַיִּטְרֹף לָעַד אַפּוֹ jako „i szarpał na zawsze swój gniew” — podmiot i dopełnienie przy czasowniku טָרַף są nieoczywiste, do decyzji Prezesa; וְעֶבְרָתוֹ שְׁמָרָהּ נֶצַח jako „a swoją zapalczywość zachował na wieki”. Status: YELLOW.\n\n### YELLOW 12 — ogień w Temanie; pałace Bosry (werset dwunasty)\nPropozycja: „I poślę ogień w Temanie i pożre pałace Bosry.” (rekomenduję). Alternatywa: „I ześlę ogień na Teman, a pochłonie pałace Bosry”. Uzasadnienie: וְשִׁלַּחְתִּי אֵשׁ בְּתֵימָן jako „i poślę ogień w Temanie”; וְאָכְלָה אַרְמְנוֹת בָּצְרָה jako „i pożre pałace Bosry”; imiona własne w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 13 — trzy występki synów Ammona i cztery; ciężarne Gileadu (werset trzynasty)\nPropozycja: „Tak powiedział PAN: Z powodu trzech występków synów Ammona i z powodu czterech nie cofnę tego; z powodu rozcinania przez nich ciężarnych Gileadu, aby poszerzyć swoją granicę.” (rekomenduję). Alternatywa: „Z powodu trzech zbrodni Ammonitów, a nawet czterech, nie odwrócę wyroku; bo rozpruwali ciężarne w Gileadzie, aby poszerzyć swoje granice”. Uzasadnienie: כֹּה אָמַר יְהוָה jako „tak powiedział PAN”; עַל־שְׁלֹשָׁה פִּשְׁעֵי בְנֵי־עַמּוֹן וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ jako „z powodu trzech występków synów Ammona i z powodu czterech nie cofnę tego”, negację zachowano, בְּנֵי־עַמּוֹן dosłownie „synowie Ammona”; עַל־בִּקְעָם הָרוֹת הַגִּלְעָד jako „z powodu rozcinania przez nich ciężarnych Gileadu”; לְמַעַן הַרְחִיב אֶת־גְּבוּלָם jako „aby poszerzyć swoją granicę”. Status: YELLOW.\n\n### YELLOW 14 — ogień na murze Rabby; okrzyk i wichura (werset czternasty)\nPropozycja: „I rozpalę ogień na murze Rabby i pożre jej pałace wśród okrzyku w dniu wojny, wśród wichury w dniu burzy.” (rekomenduję). Alternatywa: „I rozniecę ogień na murze Rabby, a pochłonie jej pałace przy wrzawie w dniu bitwy”. Uzasadnienie: וְהִצַּתִּי אֵשׁ בְּחוֹמַת רַבָּה jako „i rozpalę ogień na murze Rabby”; וְאָכְלָה אַרְמְנוֹתֶיהָ jako „i pożre jej pałace”; בִּתְרוּעָה בְּיוֹם מִלְחָמָה jako „wśród okrzyku w dniu wojny”; בְּסַעַר בְּיוֹם סוּפָה jako „wśród wichury w dniu burzy”; w pliku źródłowym po tym wersecie nie ma znaku końca wersetu, a plik ma przy nim noty o odczytaniu, formie nieregularnej i interpunkcji — Przekład czyta tekst pliku bez zmian. Status: YELLOW.\n\n### YELLOW 15 — król na wygnanie, on i jego książęta razem (werset piętnasty)\nPropozycja: „I pójdzie ich król na wygnanie, on i jego książęta razem, powiedział PAN.” (rekomenduję). Alternatywa: „I ich król pójdzie na wygnanie, on i jego dostojnicy razem”. Uzasadnienie: וְהָלַךְ מַלְכָּם בַּגּוֹלָה jako „i pójdzie ich król na wygnanie”; הוּא וְשָׂרָיו יַחְדָּו jako „on i jego książęta razem”; אָמַר יְהוָה jako „powiedział PAN”, imię JHWH (Strong 3068) jako PAN. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.AMO.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od pasterza z Tekoa i ryku PANA z Syjonu, a potem wyrok idzie od miasta do miasta: Damaszek, Gaza, Tyr, Edom, synowie Ammona. Za każdym razem wraca to samo zdanie o trzech występkach i czterech — miara się dopełniła, a krzywda ludzi, których wydano, ścigano i rozcinano, nie zostaje zapomniana.\n\nPytania: Czy słyszę głos PANA, gdy mówi o krzywdzie ludzi spoza mojego domu? Czy nie niszczę współczucia, trzymając gniew na zawsze?\n\nGest na dziś: oddaj dziś Bogu jeden gniew, który trzymasz od dawna, i zrób jeden czyn współczucia wobec człowieka, którego łatwo byłoby pominąć.\n\nModlitwa: PANIE, który ryczysz z Syjonu, naucz mnie słyszeć Twój głos i nie niszczyć współczucia. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
