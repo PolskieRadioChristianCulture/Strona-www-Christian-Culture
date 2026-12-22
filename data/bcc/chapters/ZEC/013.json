@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ZEC",
+  "slug": "zachariasza",
+  "bookName": "Księga Zachariasza",
+  "shortRef": "Za 13",
+  "chapter": 13,
+  "chapterTitle": "Księga Zachariasza — Rozdział 13",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.78.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-HAG2-MAL3-FINAL"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/zachariasza/13/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Źródło otwarte; imiona bożków i duch nieczystości usunięte",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Prorokujący przebity przez ojca i matkę; prorocy zawstydzeni",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Nie jestem prorokiem; rany między rękami",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Miecz przeciw pasterzowi; owce rozproszone",
+      "startVerse": 7,
+      "endVerse": 7
+    },
+    {
+      "title": "Trzecia część przez ogień: to mój lud",
+      "startVerse": 8,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "ZEC.13.1",
+      "number": 1,
+      "text": "W tym dniu będzie źródło otwarte dla domu Dawida i dla mieszkańców Jerozolimy, na grzech i na nieczystość.",
+      "sourceRefs": [
+        "orig.ZEC.13.1"
+      ]
+    },
+    {
+      "id": "ZEC.13.2",
+      "number": 2,
+      "text": "I stanie się w tym dniu — oświadczenie PANA Zastępów — wytępię imiona bożków z ziemi i nie będą już wspominane; także proroków i ducha nieczystości usunę z ziemi.",
+      "sourceRefs": [
+        "orig.ZEC.13.2"
+      ]
+    },
+    {
+      "id": "ZEC.13.3",
+      "number": 3,
+      "text": "I stanie się, gdy ktoś jeszcze będzie prorokował, powiedzą do niego jego ojciec i jego matka, którzy go zrodzili: Nie będziesz żył, bo mówiłeś kłamstwo w imieniu PANA. I jego ojciec i jego matka, którzy go zrodzili, przebiją go, gdy będzie prorokował.",
+      "sourceRefs": [
+        "orig.ZEC.13.3"
+      ]
+    },
+    {
+      "id": "ZEC.13.4",
+      "number": 4,
+      "text": "I stanie się w tym dniu: prorocy zawstydzą się, każdy ze swojego widzenia, gdy prorokuje; i nie włożą włochatego płaszcza, aby zwodzić.",
+      "sourceRefs": [
+        "orig.ZEC.13.4"
+      ]
+    },
+    {
+      "id": "ZEC.13.5",
+      "number": 5,
+      "text": "I powie: Nie jestem prorokiem; jestem człowiekiem uprawiającym ziemię, bo człowiek nabył mnie od mojej młodości.",
+      "sourceRefs": [
+        "orig.ZEC.13.5"
+      ]
+    },
+    {
+      "id": "ZEC.13.6",
+      "number": 6,
+      "text": "I powiedzą do niego: Co to za rany między twoimi rękami? I powie: Te, którymi zostałem pobity w domu moich miłujących.",
+      "sourceRefs": [
+        "orig.ZEC.13.6"
+      ]
+    },
+    {
+      "id": "ZEC.13.7",
+      "number": 7,
+      "text": "Mieczu, obudź się przeciw mojemu pasterzowi i przeciw mężowi, mojemu towarzyszowi — oświadczenie PANA Zastępów. Uderz pasterza, a owce się rozproszą; i zwrócę moją rękę przeciw małym.",
+      "sourceRefs": [
+        "orig.ZEC.13.7"
+      ]
+    },
+    {
+      "id": "ZEC.13.8",
+      "number": 8,
+      "text": "I stanie się na całej ziemi — oświadczenie PANA — dwie części w niej zostaną wytępione i zginą, a trzecia część pozostanie w niej.",
+      "sourceRefs": [
+        "orig.ZEC.13.8"
+      ]
+    },
+    {
+      "id": "ZEC.13.9",
+      "number": 9,
+      "text": "I przeprowadzę trzecią część przez ogień i oczyszczę ich, jak oczyszcza się srebro, i wypróbuję ich, jak próbuje się złoto. On będzie wzywał mojego imienia, a Ja mu odpowiem. Powiem: To mój lud, a on powie: PAN jest moim Bogiem.",
+      "sourceRefs": [
+        "orig.ZEC.13.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ZEC.13.1",
+      "verseNumber": 1,
+      "text": "בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ מָק֣וֹר נִפְתָּ֔ח לְבֵ֥ית דָּוִ֖יד וּלְיֹשְׁבֵ֣י יְרֽוּשָׁלִָ֑ם לְחַטַּ֖את וּלְנִדָּֽה ׃ Lematy: בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֗וּא (d/1931; HTd/Pp3ms); יִֽהְיֶה֙ (1961; HVqi3ms); מָק֣וֹר (4726; HNcmsa); נִפְתָּ֔ח (6605 a; HVNsmsa); לְבֵ֥ית (l/1004 b; HR/Ncmsc); דָּוִ֖יד (1732; HNp); וּלְיֹשְׁבֵ֣י (c/l/3427; HC/R/Vqrmpc); יְרֽוּשָׁלִָ֑ם (3389; HNp); לְחַטַּ֖את (l/2403 b; HR/Ncfsc); וּלְנִדָּֽה (c/l/5079; HC/R/Ncfsa)."
+    },
+    {
+      "id": "orig.ZEC.13.2",
+      "verseNumber": 2,
+      "text": "וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם ׀ יְהוָ֣ה צְבָא֗וֹת אַכְרִ֞ית אֶת־שְׁמ֤וֹת הָֽעֲצַבִּים֙ מִן־הָאָ֔רֶץ וְלֹ֥א יִזָּכְר֖וּ ע֑וֹד וְגַ֧ם אֶת־הַנְּבִיאִ֛ים וְאֶת־ר֥וּחַ הַטֻּמְאָ֖ה אַעֲבִ֥יר מִן־הָאָֽרֶץ ׃ Lematy: וְהָיָה֩ (c/1961; HC/Vqq3ms); בַיּ֨וֹם (b/3117; HRd/Ncmsa); הַה֜וּא (d/1931; HTd/Pp3ms); נְאֻ֣ם (5002; HNcmsc); יְהוָ֣ה (3068; HNp); צְבָא֗וֹת (6635 b; HNcbpa); אַכְרִ֞ית (3772; HVhi1cs); אֶת (853; HTo); שְׁמ֤וֹת (8034; HNcmpc); הָֽעֲצַבִּים֙ (d/6091; HTd/Ncmpa); מִן (4480 a; HR); הָאָ֔רֶץ (d/776; HTd/Ncbsa); וְלֹ֥א (c/3808; HC/Tn); יִזָּכְר֖וּ (2142; HVNi3mp); ע֑וֹד (5750; HD); וְגַ֧ם (c/1571; HC/Ta); אֶת (853; HTo); הַנְּבִיאִ֛ים (d/5030; HTd/Ncmpa); וְאֶת (c/853; HC/To); ר֥וּחַ (7307; HNcbsc); הַטֻּמְאָ֖ה (d/2932; HTd/Ncfsa); אַעֲבִ֥יר (5674 a; HVhi1cs); מִן (4480 a; HR); הָאָֽרֶץ (d/776; HTd/Ncbsa)."
+    },
+    {
+      "id": "orig.ZEC.13.3",
+      "verseNumber": 3,
+      "text": "וְהָיָ֗ה כִּֽי־יִנָּבֵ֣א אִישׁ֮ עוֹד֒ וְאָמְר֣וּ אֵ֠לָיו אָבִ֨יו וְאִמּ֤וֹ יֹֽלְדָיו֙ לֹ֣א תִֽחְיֶ֔ה כִּ֛י שֶׁ֥קֶר דִּבַּ֖רְתָּ בְּשֵׁ֣ם יְהוָ֑ה וּדְקָרֻ֜הוּ אָבִ֧יהוּ וְאִמּ֛וֹ יֹלְדָ֖יו בְּהִנָּבְאֽוֹ ׃ Lematy: וְהָיָ֗ה (c/1961; HC/Vqq3ms); כִּֽי (3588 a; HC); יִנָּבֵ֣א (5012; HVNi3ms); אִישׁ֮ (376; HNcmsa); עוֹד֒ (5750; HD); וְאָמְר֣וּ (c/559; HC/Vqq3cp); אֵ֠לָיו (413; HR/Sp3ms); אָבִ֨יו (1; HNcmsc/Sp3ms); וְאִמּ֤וֹ (c/517; HC/Ncfsc/Sp3ms); יֹֽלְדָיו֙ (3205; HVqrmpc/Sp3ms); לֹ֣א (3808; HTn); תִֽחְיֶ֔ה (2421; HVqi2ms); כִּ֛י (3588 a; HC); שֶׁ֥קֶר (8267; HNcmsa); דִּבַּ֖רְתָּ (1696; HVpp2ms); בְּשֵׁ֣ם (b/8034; HR/Ncmsc); יְהוָ֑ה (3068; HNp); וּדְקָרֻ֜הוּ (c/1856; HC/Vqq3cp/Sp3ms); אָבִ֧יהוּ (1; HNcmsc/Sp3ms); וְאִמּ֛וֹ (c/517; HC/Ncfsc/Sp3ms); יֹלְדָ֖יו (3205; HVqrmpc/Sp3ms); בְּהִנָּבְאֽוֹ (b/5012; HR/VNc/Sp3ms)."
+    },
+    {
+      "id": "orig.ZEC.13.4",
+      "verseNumber": 4,
+      "text": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יֵבֹ֧שׁוּ הַנְּבִיאִ֛ים אִ֥ישׁ מֵחֶזְיֹנ֖וֹ בְּהִנָּֽבְאֹת֑וֹ וְלֹ֧א יִלְבְּשׁ֛וּ אַדֶּ֥רֶת שֵׂעָ֖ר לְמַ֥עַן כַּחֵֽשׁ ׃ Lematy: וְהָיָ֣ה (c/1961; HC/Vqq3ms); בַּיּ֣וֹם (b/3117; HRd/Ncmsa); הַה֗וּא (d/1931; HTd/Pp3ms); יֵבֹ֧שׁוּ (954; HVqi3mp); הַנְּבִיאִ֛ים (d/5030; HTd/Ncmpa); אִ֥ישׁ (376; HNcmsa); מֵחֶזְיֹנ֖וֹ (m/2384; HR/Ncmsc/Sp3ms); בְּהִנָּֽבְאֹת֑וֹ (b/5012; HR/VNc/Sp3ms); וְלֹ֧א (c/3808; HC/Tn); יִלְבְּשׁ֛וּ (3847; HVqi3mp); אַדֶּ֥רֶת (155; HNcfsc); שֵׂעָ֖ר (8181; HNcmsa); לְמַ֥עַן (4616; HR); כַּחֵֽשׁ (3584; HVpc)."
+    },
+    {
+      "id": "orig.ZEC.13.5",
+      "verseNumber": 5,
+      "text": "וְאָמַ֕ר לֹ֥א נָבִ֖יא אָנֹ֑כִי אִישׁ־עֹבֵ֤ד אֲדָמָה֙ אָנֹ֔כִי כִּ֥י אָדָ֖ם הִקְנַ֥נִי מִנְּעוּרָֽי ׃ Lematy: וְאָמַ֕ר (c/559; HC/Vqq3ms); לֹ֥א (3808; HTn); נָבִ֖יא (5030; HNcmsa); אָנֹ֑כִי (595; HPp1cs); אִישׁ (376; HNcmsa); עֹבֵ֤ד (5647; HVqrmsa); אֲדָמָה֙ (127; HNcfsa); אָנֹ֔כִי (595; HPp1cs); כִּ֥י (3588 a; HC); אָדָ֖ם (120; HNcmsa); הִקְנַ֥נִי (7069; HVhp3ms/Sp1cs); מִנְּעוּרָֽי (m/5271 a; HR/Ncbpc/Sp1cs)."
+    },
+    {
+      "id": "orig.ZEC.13.6",
+      "verseNumber": 6,
+      "text": "וְאָמַ֣ר אֵלָ֔יו מָ֧ה הַמַּכּ֛וֹת הָאֵ֖לֶּה בֵּ֣ין יָדֶ֑יךָ וְאָמַ֕ר אֲשֶׁ֥ר הֻכֵּ֖יתִי בֵּ֥ית מְאַהֲבָֽי ׃ ס Lematy: וְאָמַ֣ר (c/559; HC/Vqq3ms); אֵלָ֔יו (413; HR/Sp3ms); מָ֧ה (4100; HTi); הַמַּכּ֛וֹת (d/4347; HTd/Ncfpa); הָאֵ֖לֶּה (d/428; HTd/Pdxcp); בֵּ֣ין (996; HR); יָדֶ֑יךָ (3027; HNcbdc/Sp2ms); וְאָמַ֕ר (c/559; HC/Vqq3ms); אֲשֶׁ֥ר (834 a; HTr); הֻכֵּ֖יתִי (5221; HVHp1cs); בֵּ֥ית (1004 b; HNcmsc); מְאַהֲבָֽי (157; HVprmpc/Sp1cs)."
+    },
+    {
+      "id": "orig.ZEC.13.7",
+      "verseNumber": 7,
+      "text": "חֶ֗רֶב עוּרִ֤י עַל־רֹעִי֙ וְעַל־גֶּ֣בֶר עֲמִיתִ֔י נְאֻ֖ם יְהוָ֣ה צְבָא֑וֹת הַ֤ךְ אֶת־הָֽרֹעֶה֙ וּתְפוּצֶ֣יןָ הַצֹּ֔אן וַהֲשִׁבֹתִ֥י יָדִ֖י עַל־הַצֹּעֲרִֽים ׃ Lematy: חֶ֗רֶב (2719; HNcfsa); עוּרִ֤י (5782; HVqv2fs); עַל (5921 a; HR); רֹעִי֙ (7473; HVqrmsc/Sp1cs); וְעַל (c/5921 a; HC/R); גֶּ֣בֶר (1397; HNcmsc); עֲמִיתִ֔י (5997; HNcmsc/Sp1cs); נְאֻ֖ם (5002; HNcmsc); יְהוָ֣ה (3068; HNp); צְבָא֑וֹת (6635 b; HNcbpa); הַ֤ךְ (5221; HVhv2ms); אֶת (853; HTo); הָֽרֹעֶה֙ (d/7462 b; HTd/Vqrmsa); וּתְפוּצֶ֣יןָ (c/6327 a; HC/Vqi3fp); הַצֹּ֔אן (d/6629; HTd/Ncbsa); וַהֲשִׁבֹתִ֥י (c/7725; HC/Vhq1cs); יָדִ֖י (3027; HNcbsc/Sp1cs); עַל (5921 a; HR); הַצֹּעֲרִֽים (d/6819; HTd/Vqrmpa)."
+    },
+    {
+      "id": "orig.ZEC.13.8",
+      "verseNumber": 8,
+      "text": "וְהָיָ֤ה בְכָל־הָאָ֨רֶץ֙ נְאֻם־יְהוָ֔ה פִּֽי־שְׁנַ֣יִם בָּ֔הּ יִכָּרְת֖וּ יִגְוָ֑עוּ וְהַשְּׁלִשִׁ֖ית יִוָּ֥תֶר בָּֽהּ ׃ Lematy: וְהָיָ֤ה (c/1961; HC/Vqq3ms); בְכָל (b/3605; HR/Ncmsc); הָאָ֨רֶץ֙ (d/776; HTd/Ncbsa); נְאֻם (5002; HNcmsc); יְהוָ֔ה (3068; HNp); פִּֽי (6310; HNcmsc); שְׁנַ֣יִם (8147; HAcmda); בָּ֔הּ (b; HR/Sp3fs); יִכָּרְת֖וּ (3772; HVNi3mp); יִגְוָ֑עוּ (1478; HVqi3mp); וְהַשְּׁלִשִׁ֖ית (c/d/7992; HC/Td/Ncfsa); יִוָּ֥תֶר (3498; HVNi3ms); בָּֽהּ (b; HR/Sp3fs)."
+    },
+    {
+      "id": "orig.ZEC.13.9",
+      "verseNumber": 9,
+      "text": "וְהֵבֵאתִ֤י אֶת־הַשְּׁלִשִׁית֙ בָּאֵ֔שׁ וּצְרַפְתִּים֙ כִּצְרֹ֣ף אֶת־הַכֶּ֔סֶף וּבְחַנְתִּ֖ים כִּבְחֹ֣ן אֶת־הַזָּהָ֑ב ה֣וּא ׀ יִקְרָ֣א בִשְׁמִ֗י וַֽאֲנִי֙ אֶעֱנֶ֣ה אֹת֔וֹ אָמַ֨רְתִּי֙ עַמִּ֣י ה֔וּא וְה֥וּא יֹאמַ֖ר יְהוָ֥ה אֱלֹהָֽי ׃ ס Lematy: וְהֵבֵאתִ֤י (c/935; HC/Vhq1cs); אֶת (853; HTo); הַשְּׁלִשִׁית֙ (d/7992; HTd/Ncfsa); בָּאֵ֔שׁ (b/784; HRd/Ncbsa); וּצְרַפְתִּים֙ (c/6884; HC/Vqq1cs/Sp3mp); כִּצְרֹ֣ף (k/6884; HR/Vqc); אֶת (853; HTo); הַכֶּ֔סֶף (d/3701; HTd/Ncmsa); וּבְחַנְתִּ֖ים (c/974; HC/Vqq1cs/Sp3mp); כִּבְחֹ֣ן (k/974; HR/Vqc); אֶת (853; HTo); הַזָּהָ֑ב (d/2091; HTd/Ncmsa); ה֣וּא (1931; HPp3ms); יִקְרָ֣א (7121; HVqi3ms); בִשְׁמִ֗י (b/8034; HR/Ncmsc/Sp1cs); וַֽאֲנִי֙ (c/589; HC/Pp1cs); אֶעֱנֶ֣ה (6030 b; HVqi1cs); אֹת֔וֹ (853; HTo/Sp3ms); אָמַ֨רְתִּי֙ (559; HVqp1cs); עַמִּ֣י (5971 a; HNcmsc/Sp1cs); ה֔וּא (1931; HPp3ms); וְה֥וּא (c/1931; HC/Pp3ms); יֹאמַ֖ר (559; HVqi3ms); יְהוָ֥ה (3068; HNp); אֱלֹהָֽי (430; HNcmpc/Sp1cs)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ZEC.13",
+      "title": "Warstwa Głębia",
+      "text": "- בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ מָק֣וֹר נִפְתָּ֔ח לְבֵ֥ית דָּוִ֖יד וּלְיֹשְׁבֵ֣י יְרֽוּשָׁלִָ֑ם לְחַטַּ֖את וּלְנִדָּֽה ׃ (werset pierwszy) oddano „W tym dniu będzie źródło otwarte dla domu Dawida i dla mieszkańców Jerozolimy, na grzech i na nieczystość.” — karta decyzji YELLOW poniżej.\n- וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם ׀ יְהוָ֣ה צְבָא֗וֹת אַכְרִ֞ית אֶת־שְׁמ֤וֹת הָֽעֲצַבִּים֙ מִן־הָאָ֔רֶץ וְלֹ֥א יִזָּכְר֖וּ ע֑וֹד וְגַ֧ם אֶת־הַנְּבִיאִ֛ים וְאֶת־ר֥וּחַ הַטֻּמְאָ֖ה אַעֲבִ֥יר מִן־הָאָֽרֶץ ׃ (werset drugi) oddano „I stanie się w tym dniu — oświadczenie PANA Zastępów — wytępię imiona bożków z ziemi i nie będą już wspominane; także proroków i ducha nieczystości usunę z ziemi.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֗ה כִּֽי־יִנָּבֵ֣א אִישׁ֮ עוֹד֒ וְאָמְר֣וּ אֵ֠לָיו אָבִ֨יו וְאִמּ֤וֹ יֹֽלְדָיו֙ לֹ֣א תִֽחְיֶ֔ה כִּ֛י שֶׁ֥קֶר דִּבַּ֖רְתָּ בְּשֵׁ֣ם יְהוָ֑ה וּדְקָרֻ֜הוּ אָבִ֧יהוּ וְאִמּ֛וֹ יֹלְדָ֖יו בְּהִנָּבְאֽוֹ ׃ (werset trzeci) oddano „I stanie się, gdy ktoś jeszcze będzie prorokował, powiedzą do niego jego ojciec i jego matka, którzy go zrodzili: Nie będziesz żył, bo mówiłeś kłamstwo w imieniu PANA. I jego ojciec i jego matka, którzy go zrodzili, przebiją go, gdy będzie prorokował.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יֵבֹ֧שׁוּ הַנְּבִיאִ֛ים אִ֥ישׁ מֵחֶזְיֹנ֖וֹ בְּהִנָּֽבְאֹת֑וֹ וְלֹ֧א יִלְבְּשׁ֛וּ אַדֶּ֥רֶת שֵׂעָ֖ר לְמַ֥עַן כַּחֵֽשׁ ׃ (werset czwarty) oddano „I stanie się w tym dniu: prorocy zawstydzą się, każdy ze swojego widzenia, gdy prorokuje; i nie włożą włochatego płaszcza, aby zwodzić.” — karta decyzji YELLOW poniżej.\n- וְאָמַ֕ר לֹ֥א נָבִ֖יא אָנֹ֑כִי אִישׁ־עֹבֵ֤ד אֲדָמָה֙ אָנֹ֔כִי כִּ֥י אָדָ֖ם הִקְנַ֥נִי מִנְּעוּרָֽי ׃ (werset piąty) oddano „I powie: Nie jestem prorokiem; jestem człowiekiem uprawiającym ziemię, bo człowiek nabył mnie od mojej młodości.” — karta decyzji YELLOW poniżej.\n- וְאָמַ֣ר אֵלָ֔יו מָ֧ה הַמַּכּ֛וֹת הָאֵ֖לֶּה בֵּ֣ין יָדֶ֑יךָ וְאָמַ֕ר אֲשֶׁ֥ר הֻכֵּ֖יתִי בֵּ֥ית מְאַהֲבָֽי ׃ ס (werset szósty) oddano „I powiedzą do niego: Co to za rany między twoimi rękami? I powie: Te, którymi zostałem pobity w domu moich miłujących.” — karta decyzji YELLOW poniżej.\n- חֶ֗רֶב עוּרִ֤י עַל־רֹעִי֙ וְעַל־גֶּ֣בֶר עֲמִיתִ֔י נְאֻ֖ם יְהוָ֣ה צְבָא֑וֹת הַ֤ךְ אֶת־הָֽרֹעֶה֙ וּתְפוּצֶ֣יןָ הַצֹּ֔אן וַהֲשִׁבֹתִ֥י יָדִ֖י עַל־הַצֹּעֲרִֽים ׃ (werset siódmy) oddano „Mieczu, obudź się przeciw mojemu pasterzowi i przeciw mężowi, mojemu towarzyszowi — oświadczenie PANA Zastępów. Uderz pasterza, a owce się rozproszą; i zwrócę moją rękę przeciw małym.” — karta decyzji YELLOW poniżej.\n- וְהָיָ֤ה בְכָל־הָאָ֨רֶץ֙ נְאֻם־יְהוָ֔ה פִּֽי־שְׁנַ֣יִם בָּ֔הּ יִכָּרְת֖וּ יִגְוָ֑עוּ וְהַשְּׁלִשִׁ֖ית יִוָּ֥תֶר בָּֽהּ ׃ (werset ósmy) oddano „I stanie się na całej ziemi — oświadczenie PANA — dwie części w niej zostaną wytępione i zginą, a trzecia część pozostanie w niej.” — karta decyzji YELLOW poniżej.\n- וְהֵבֵאתִ֤י אֶת־הַשְּׁלִשִׁית֙ בָּאֵ֔שׁ וּצְרַפְתִּים֙ כִּצְרֹ֣ף אֶת־הַכֶּ֔סֶף וּבְחַנְתִּ֖ים כִּבְחֹ֣ן אֶת־הַזָּהָ֑ב ה֣וּא ׀ יִקְרָ֣א בִשְׁמִ֗י וַֽאֲנִי֙ אֶעֱנֶ֣ה אֹת֔וֹ אָמַ֨רְתִּי֙ עַמִּ֣י ה֔וּא וְה֥וּא יֹאמַ֖ר יְהוָ֥ה אֱלֹהָֽי ׃ ס (werset dziewiąty) oddano „I przeprowadzę trzecią część przez ogień i oczyszczę ich, jak oczyszcza się srebro, i wypróbuję ich, jak próbuje się złoto. On będzie wzywał mojego imienia, a Ja mu odpowiem. Powiem: To mój lud, a on powie: PAN jest moim Bogiem.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje 5 razy — oddano je jako PAN; forma יְהוִה (lemat Strong 3069) nie występuje. חֶסֶד nie występuje (lemat Strong 2617). אַשְׁרֵי nie występuje (lemat Strong 835).\n- Ketiw/qere brak miejsc ketiw/qere w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — źródło otwarte na grzech i na nieczystość (werset pierwszy)\nPropozycja: „W tym dniu będzie źródło otwarte dla domu Dawida i dla mieszkańców Jerozolimy, na grzech i na nieczystość.” (rekomenduję). Alternatywa: „W owym dniu otworzy się źródło dla domu Dawida i mieszkańców Jerozolimy przeciw grzechowi i nieczystości.”. Uzasadnienie: בַּיּוֹם הַהוּא יִהְיֶה מָקוֹר נִפְתָּח לְבֵית דָּוִיד וּלְיֹשְׁבֵי יְרוּשָׁלָם jako „w tym dniu będzie źródło otwarte dla domu Dawida i dla mieszkańców Jerozolimy”; לְחַטַּאת וּלְנִדָּה jako „na grzech i na nieczystość” — osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 2 — trudne miejsce — לְחַטַּאת וּלְנִדָּה (werset pierwszy)\nPropozycja: „na grzech i na nieczystość” (rekomenduję). Alternatywa: „przeciw grzechowi i nieczystości”. Uzasadnienie: מָקוֹר נִפְתָּח לְבֵית דָּוִיד וּלְיֹשְׁבֵי יְרוּשָׁלָם לְחַטַּאת וּלְנִדָּה — przyimek לְ przy obu rzeczownikach; propozycja „na grzech i na nieczystość” nie dopisuje czasownika „oczyszczać”, alternatywa „przeciw” jest interpretacyjna; חַטַּאת (Strong 2403) i נִדָּה (Strong 5079). Status: YELLOW.\n\n### YELLOW 3 — wytępię imiona bożków; usunę proroków i ducha nieczystości (werset drugi)\nPropozycja: „I stanie się w tym dniu — oświadczenie PANA Zastępów — wytępię imiona bożków z ziemi i nie będą już wspominane; także proroków i ducha nieczystości usunę z ziemi.” (rekomenduję). Alternatywa: „W owym dniu — oświadczenie PANA Zastępów — zgładzę imiona bałwanów z ziemi, aby ich już nie wspominano; usunę też z ziemi proroków i ducha nieczystości.”. Uzasadnienie: וְהָיָה בַיּוֹם הַהוּא נְאֻם יְהוָה צְבָאוֹת אַכְרִית אֶת־שְׁמוֹת הָעֲצַבִּים מִן־הָאָרֶץ jako „i stanie się w tym dniu — oświadczenie PANA Zastępów — wytępię imiona bożków z ziemi”, imię JHWH jako PAN — הָעֲצַבִּים osobna karta poniżej; וְלֹא יִזָּכְרוּ עוֹד jako „i nie będą już wspominane” — negacja לֹא zachowana; וְגַם אֶת־הַנְּבִיאִים וְאֶת־רוּחַ הַטֻּמְאָה אַעֲבִיר מִן־הָאָרֶץ jako „także proroków i ducha nieczystości usunę z ziemi”. Status: YELLOW.\n\n### YELLOW 4 — trudne miejsce — הָעֲצַבִּים (werset drugi)\nPropozycja: „imiona bożków” (rekomenduję). Alternatywa: „imiona bałwanów”. Uzasadnienie: אַכְרִית אֶת־שְׁמוֹת הָעֲצַבִּים מִן־הָאָרֶץ — עֲצַבִּים (Strong 6091) jako „bożkowie” w propozycji, „bałwany” w alternatywie; wytępione mają być „imiona”, co propozycja zachowuje dosłownie. Status: YELLOW.\n\n### YELLOW 5 — ojciec i matka przebiją prorokującego (werset trzeci)\nPropozycja: „I stanie się, gdy ktoś jeszcze będzie prorokował, powiedzą do niego jego ojciec i jego matka, którzy go zrodzili: Nie będziesz żył, bo mówiłeś kłamstwo w imieniu PANA. I jego ojciec i jego matka, którzy go zrodzili, przebiją go, gdy będzie prorokował.” (rekomenduję). Alternatywa: „A jeśli ktoś jeszcze będzie prorokował, ojciec i matka, którzy go urodzili, powiedzą mu: Nie będziesz żył, bo głosiłeś kłamstwo w imieniu PANA; i przebiją go ojciec i matka, którzy go urodzili, gdy będzie prorokował.”. Uzasadnienie: וְהָיָה כִּי־יִנָּבֵא אִישׁ עוֹד וְאָמְרוּ אֵלָיו אָבִיו וְאִמּוֹ יֹלְדָיו jako „i stanie się, gdy ktoś jeszcze będzie prorokował, powiedzą do niego jego ojciec i jego matka, którzy go zrodzili”; לֹא תִחְיֶה כִּי שֶׁקֶר דִּבַּרְתָּ בְּשֵׁם יְהוָה jako „nie będziesz żył, bo mówiłeś kłamstwo w imieniu PANA”, imię JHWH jako PAN, negacja לֹא zachowana; וּדְקָרֻהוּ אָבִיו וְאִמּוֹ יֹלְדָיו בְּהִנָּבְאוֹ jako „i jego ojciec i jego matka, którzy go zrodzili, przebiją go, gdy będzie prorokował” — powtórzenie „jego ojciec i jego matka, którzy go zrodzili” zachowano. Status: YELLOW.\n\n### YELLOW 6 — prorocy zawstydzeni; nie włożą włochatego płaszcza (werset czwarty)\nPropozycja: „I stanie się w tym dniu: prorocy zawstydzą się, każdy ze swojego widzenia, gdy prorokuje; i nie włożą włochatego płaszcza, aby zwodzić.” (rekomenduję). Alternatywa: „W owym dniu prorocy będą się wstydzić, każdy swojego widzenia, gdy prorokuje, i nie będą nosić płaszcza z włosów, aby oszukiwać.”. Uzasadnienie: וְהָיָה בַּיּוֹם הַהוּא יֵבֹשׁוּ הַנְּבִיאִים אִישׁ מֵחֶזְיֹנוֹ בְּהִנָּבְאֹתוֹ jako „i stanie się w tym dniu: prorocy zawstydzą się, każdy ze swojego widzenia, gdy prorokuje”; וְלֹא יִלְבְּשׁוּ אַדֶּרֶת שֵׂעָר לְמַעַן כַּחֵשׁ jako „i nie włożą włochatego płaszcza, aby zwodzić” — negacja לֹא zachowana, כַּחֵשׁ jako „zwodzić”. Status: YELLOW.\n\n### YELLOW 7 — nie jestem prorokiem; człowiek uprawiający ziemię (werset piąty)\nPropozycja: „I powie: Nie jestem prorokiem; jestem człowiekiem uprawiającym ziemię, bo człowiek nabył mnie od mojej młodości.” (rekomenduję). Alternatywa: „I powie: Nie jestem prorokiem, jestem rolnikiem, bo człowiek uczynił mnie swoją własnością od mojej młodości.”. Uzasadnienie: וְאָמַר לֹא נָבִיא אָנֹכִי jako „i powie: nie jestem prorokiem” — negacja לֹא zachowana; אִישׁ־עֹבֵד אֲדָמָה אָנֹכִי jako „jestem człowiekiem uprawiającym ziemię”; כִּי אָדָם הִקְנַנִי מִנְּעוּרָי jako „bo człowiek nabył mnie od mojej młodości” — הִקְנַנִי osobna karta poniżej. Status: YELLOW.\n\n### YELLOW 8 — trudne miejsce — אָדָם הִקְנַנִי (werset piąty)\nPropozycja: „bo człowiek nabył mnie od mojej młodości” (rekomenduję). Alternatywa: „bo człowiek uczynił mnie swoją własnością od mojej młodości”. Uzasadnienie: כִּי אָדָם הִקְנַנִי מִנְּעוּרָי — הִקְנַנִי jest formą przyczynową rdzenia קנה z zaimkiem „mnie”; propozycja „nabył mnie” zachowuje dosłowność, alternatywa wyjaśnia skutek; podmiot אָדָם jako „człowiek”, bez dopisywania, kim jest. Status: YELLOW.\n\n### YELLOW 9 — rany między rękami; pobity w domu miłujących (werset szósty)\nPropozycja: „I powiedzą do niego: Co to za rany między twoimi rękami? I powie: Te, którymi zostałem pobity w domu moich miłujących.” (rekomenduję). Alternatywa: „I zapytają go: Co to za rany na twoich rękach? A on powie: Zostałem pobity w domu moich kochanków.”. Uzasadnienie: וְאָמַר אֵלָיו מָה הַמַּכּוֹת הָאֵלֶּה בֵּין יָדֶיךָ jako „i powiedzą do niego: co to za rany między twoimi rękami?” — pytanie zachowano, בֵּין יָדֶיךָ dosłownie „między twoimi rękami”; וְאָמַר אֲשֶׁר הֻכֵּיתִי בֵּית מְאַהֲבָי jako „i powie: te, którymi zostałem pobity w domu moich miłujących” — מְאַהֲבָי osobna karta poniżej, po wersecie znak samekh. Status: YELLOW.\n\n### YELLOW 10 — trudne miejsce — בֵּית מְאַהֲבָי (werset szósty)\nPropozycja: „w domu moich miłujących” (rekomenduję). Alternatywa: „w domu moich kochanków”. Uzasadnienie: אֲשֶׁר הֻכֵּיתִי בֵּית מְאַהֲבָי — מְאַהֲבָי jest imiesłowem rdzenia אהב z zaimkiem „moi”; propozycja „moich miłujących” nie rozstrzyga zakresu, alternatywa „moich kochanków” zawęża znaczenie i wymaga decyzji Prezesa; בֵּין יָדֶיךָ w pytaniu zachowano dosłownie „między twoimi rękami”. Status: YELLOW.\n\n### YELLOW 11 — mieczu, obudź się przeciw mojemu pasterzowi (werset siódmy)\nPropozycja: „Mieczu, obudź się przeciw mojemu pasterzowi i przeciw mężowi, mojemu towarzyszowi — oświadczenie PANA Zastępów. Uderz pasterza, a owce się rozproszą; i zwrócę moją rękę przeciw małym.” (rekomenduję). Alternatywa: „Mieczu, przebudź się przeciw mojemu pasterzowi, przeciw człowiekowi, który jest moim bliźnim — oświadczenie PANA Zastępów. Poraz pasterza, a trzoda się rozproszy; zwrócę rękę przeciw małym.”. Uzasadnienie: חֶרֶב עוּרִי עַל־רֹעִי וְעַל־גֶּבֶר עֲמִיתִי נְאֻם יְהוָה צְבָאוֹת jako „mieczu, obudź się przeciw mojemu pasterzowi i przeciw mężowi, mojemu towarzyszowi — oświadczenie PANA Zastępów”, imię JHWH jako PAN — רֹעִי i עֲמִיתִי osobna karta poniżej; הַךְ אֶת־הָרֹעֶה וּתְפוּצֶיןָ הַצֹּאן jako „uderz pasterza, a owce się rozproszą”; וַהֲשִׁבֹתִי יָדִי עַל־הַצֹּעֲרִים jako „i zwrócę moją rękę przeciw małym”. Status: YELLOW.\n\n### YELLOW 12 — trudne miejsce — רֹעִי i עֲמִיתִי (werset siódmy)\nPropozycja: „przeciw mojemu pasterzowi i przeciw mężowi, mojemu towarzyszowi” (rekomenduję). Alternatywa: „przeciw mojemu pasterzowi, przeciw człowiekowi, który jest moim bliźnim”. Uzasadnienie: חֶרֶב עוּרִי עַל־רֹעִי וְעַל־גֶּבֶר עֲמִיתִי — רֹעִי z zaimkiem „mój”, w tym samym wersecie dalej הָרֹעֶה „pasterza” z rodzajnikiem; עֲמִיתִי jako „mój towarzysz” w propozycji, „mój bliźni” w alternatywie; neutralność bez dopisywania, kim jest pasterz. Status: YELLOW.\n\n### YELLOW 13 — dwie części wytępione, trzecia pozostanie (werset ósmy)\nPropozycja: „I stanie się na całej ziemi — oświadczenie PANA — dwie części w niej zostaną wytępione i zginą, a trzecia część pozostanie w niej.” (rekomenduję). Alternatywa: „Na całej ziemi — oświadczenie PANA — dwie trzecie zostaną zgładzone i zginą, a jedna trzecia pozostanie w niej.”. Uzasadnienie: וְהָיָה בְכָל־הָאָרֶץ נְאֻם־יְהוָה jako „i stanie się na całej ziemi — oświadczenie PANA”, imię JHWH jako PAN; פִּי־שְׁנַיִם בָּהּ יִכָּרְתוּ יִגְוָעוּ jako „dwie części w niej zostaną wytępione i zginą” — פִּי־שְׁנַיִם osobna karta poniżej, liczba słownie; וְהַשְּׁלִשִׁית יִוָּתֶר בָּהּ jako „a trzecia część pozostanie w niej”. Status: YELLOW.\n\n### YELLOW 14 — trudne miejsce — פִּי־שְׁנַיִם (werset ósmy)\nPropozycja: „dwie części w niej zostaną wytępione i zginą, a trzecia część pozostanie w niej” (rekomenduję). Alternatywa: „dwie trzecie zostaną zgładzone i zginą, a jedna trzecia pozostanie w niej”. Uzasadnienie: פִּי־שְׁנַיִם בָּהּ יִכָּרְתוּ יִגְוָעוּ וְהַשְּׁלִשִׁית יִוָּתֶר בָּהּ — dosłownie „usta dwóch” jako idiom części; propozycja „dwie części” wobec „trzeciej części” zachowuje proporcję bez dopisywania ułamka, alternatywa podaje ułamek wprost; liczby słownie. Status: YELLOW.\n\n### YELLOW 15 — trzecia część przez ogień; to mój lud (werset dziewiąty)\nPropozycja: „I przeprowadzę trzecią część przez ogień i oczyszczę ich, jak oczyszcza się srebro, i wypróbuję ich, jak próbuje się złoto. On będzie wzywał mojego imienia, a Ja mu odpowiem. Powiem: To mój lud, a on powie: PAN jest moim Bogiem.” (rekomenduję). Alternatywa: „Przeprowadzę tę trzecią część przez ogień, przetopię ich jak srebro i wypróbuję jak złoto. Będzie wzywał mojego imienia, a Ja odpowiem; powiem: To mój lud, a on powie: PAN moim Bogiem.”. Uzasadnienie: וְהֵבֵאתִי אֶת־הַשְּׁלִשִׁית בָּאֵשׁ וּצְרַפְתִּים כִּצְרֹף אֶת־הַכֶּסֶף וּבְחַנְתִּים כִּבְחֹן אֶת־הַזָּהָב jako „i przeprowadzę trzecią część przez ogień i oczyszczę ich, jak oczyszcza się srebro, i wypróbuję ich, jak próbuje się złoto” — powtórzenia rdzeni צרף i בחן zachowano; הוּא יִקְרָא בִשְׁמִי וַאֲנִי אֶעֱנֶה אֹתוֹ jako „on będzie wzywał mojego imienia, a Ja mu odpowiem”; אָמַרְתִּי עַמִּי הוּא וְהוּא יֹאמַר יְהוָה אֱלֹהָי jako „powiem: to mój lud, a on powie: PAN jest moim Bogiem”, imię JHWH jako PAN, po wersecie znak samekh. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ZEC.13",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od źródła otwartego na grzech i na nieczystość, a potem usuwa imiona bożków, proroków i ducha nieczystości. Człowiek, który wcześniej prorokował, mówi: nie jestem prorokiem, jestem człowiekiem uprawiającym ziemię, a rany między rękami tłumaczy pobiciem w domu miłujących. Na końcu miecz budzi się przeciw pasterzowi, owce się rozpraszają, a trzecia część przechodzi przez ogień jak srebro i złoto — aż padają słowa: „To mój lud” i „PAN jest moim Bogiem”.\n\nCzy przychodzę do otwartego źródła, czy wolę ukrywać rany i mówić, że to nic? Czy pozwalam, aby ogień próby oczyścił mnie jak srebro?\n\nGest na dziś: nazwij dziś przed Bogiem jedną nieczystość, którą zwykle usprawiedliwiasz, i poproś o oczyszczenie zamiast o wymówkę.\n\nModlitwa: PANIE Zastępów, który otwierasz źródło na grzech i nieczystość, oczyść mnie jak srebro i wypróbuj jak złoto, abym mógł powiedzieć: PAN jest moim Bogiem. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
