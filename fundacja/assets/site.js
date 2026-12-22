@@ -254,15 +254,89 @@
       }
     }
     const rem = Math.max(0, data.goalPln - data.raisedPln);
+    const fmtNum = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
+    const pluralCegielki = n => {
+      if (n === 1) return 'cegiełka';
+      const mod10 = n % 10;
+      const mod100 = n % 100;
+      if (mod10 >= 2 && mod10 <= 4 && !(mod100 >= 12 && mod100 <= 14)) return 'cegiełki';
+      return 'cegiełek';
+    };
+    const raisedText = fmt(data.raisedPln);
     if (remEl) {
       remEl.textContent = fmt(rem);
     }
     if (bricksEl) {
-      bricksEl.textContent = rem > 0 ? ('~' + Math.ceil(rem / 50) + ' cegiełek po 50 zł') : 'Cel osiągnięty!';
+      const bricks50 = Math.ceil(rem / 50);
+      bricksEl.textContent = rem > 0 ? ('~' + bricks50 + ' ' + pluralCegielki(bricks50) + ' po 50 zł') : 'Cel osiągnięty!';
+    }
+    const kwTitleEl = $('#kw-title');
+    if (kwTitleEl) {
+      const emEl = document.createElement('em');
+      emEl.textContent = rem > 0 ? ('Brakuje ' + fmt(rem)) : 'Cel osiągnięty!';
+      if (rem > 0) {
+        kwTitleEl.replaceChildren(raisedText + ' już świeci. ', emEl, ' do fundamentu.');
+      } else {
+        kwTitleEl.replaceChildren(raisedText + ' już świeci. ', emEl);
+      }
+    }
+    const ringSubEl = $('#ring-sub');
+    if (ringSubEl) {
+      ringSubEl.textContent = '✨ ' + raisedText + ' już świeci • ' + pctDisplay + '%';
+    }
+    const ringWrapEl = $('#ring-wrap');
+    if (ringWrapEl) {
+      const curLabel = ringWrapEl.getAttribute('aria-label') || '';
+      const updatedSuffix = 'Zebrano ' + fmtNum(data.raisedPln) + ' złotych, czyli ' + pctDisplay + ' procent celu.';
+      if (/Zebrano .*? procent celu\./.test(curLabel)) {
+        ringWrapEl.setAttribute('aria-label', curLabel.replace(/Zebrano .*? procent celu\./, updatedSuffix));
+      }
+    }
+    const floatSupportEl = $('.float-support');
+    if (floatSupportEl) {
+      floatSupportEl.textContent = '♥ wspieramTO — ' + fmtNum(data.raisedPln) + '\u00a0/\u00a0' + fmtNum(data.goalPln) + '\u00a0zł';
+    }
+    const wallEl = $('.wall');
+    if (wallEl) {
+      const wallBricks = $$('i', wallEl);
+      const litCount = Math.round((wallBricks.length * pctRaw) / 100);
+      wallBricks.forEach((b, idx) => b.classList.toggle('on', idx < litCount));
+      wallEl.setAttribute('aria-label', 'Fundament: ' + pctDisplay + ' procent cegiełek już świeci');
+    }
+    $$('[data-fund-ticker-bricks]').forEach(el => {
+      const b20 = Math.ceil(rem / 20);
+      el.textContent = rem > 0 ? (b20 + ' ' + pluralCegielki(b20)) : 'Cel osiągnięty';
+    });
+    $$('[data-fund-brick-text]').forEach(el => {
+      const denom = Number(el.getAttribute('data-fund-brick-text'));
+      if (!Number.isFinite(denom) || denom <= 0) return;
+      const n = Math.ceil(rem / denom);
+      if (n <= 0) {
+        el.textContent = 'Cel zbiórki został osiągnięty!';
+      } else if (n === 1) {
+        el.textContent = '1 taka cegiełka domyka zbiórkę.';
+      } else {
+        const mod10 = n % 10;
+        const mod100 = n % 100;
+        if (mod10 >= 2 && mod10 <= 4 && !(mod100 >= 12 && mod100 <= 14)) {
+          el.textContent = n + ' takie cegiełki domykają zbiórkę.';
+        } else {
+          el.textContent = n + ' takich cegiełek domyka zbiórkę.';
+        }
+      }
+    });
+    const kwUpdatedEl = $('#kw-updated');
+    const ts = data.fetchedAt || data.verifiedAt;
+    const d = ts ? new Date(ts) : null;
+    if (kwUpdatedEl && d && !Number.isNaN(d.getTime())) {
+      kwUpdatedEl.textContent = new Intl.DateTimeFormat('pl-PL', {
+        timeZone: 'Europe/Warsaw',
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric'
+      }).format(d);
     }
     if (metaEl) {
-      const ts = data.fetchedAt || data.verifiedAt;
-      const d = ts ? new Date(ts) : null;
       const when = d && !Number.isNaN(d.getTime())
         ? d.toLocaleString('pl-PL', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : '';
       if (mode === 'live') {
