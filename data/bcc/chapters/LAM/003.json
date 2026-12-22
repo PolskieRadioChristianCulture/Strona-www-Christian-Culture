@@ -1,0 +1,936 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LAM",
+  "slug": "lamentacje",
+  "bookName": "Lamentacje Jeremiasza",
+  "shortRef": "Lm 3",
+  "chapter": 3,
+  "chapterTitle": "Lamentacje Jeremiasza — Rozdział 3",
+  "expectedVerseCount": 66,
+  "edition": "bcc-pl",
+  "revision": "0.66.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-LAM1-EZK3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/lamentacje/3/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Ja jestem mężem, który zobaczył ucisk",
+      "startVerse": 1,
+      "endVerse": 18
+    },
+    {
+      "title": "To przywracam do mojego serca",
+      "startVerse": 19,
+      "endVerse": 24
+    },
+    {
+      "title": "Dobry jest PAN",
+      "startVerse": 25,
+      "endVerse": 30
+    },
+    {
+      "title": "Pan nie odrzuca na wieki",
+      "startVerse": 31,
+      "endVerse": 39
+    },
+    {
+      "title": "Wróćmy do PANA",
+      "startVerse": 40,
+      "endVerse": 54
+    },
+    {
+      "title": "Wzywałem Twojego imienia, PANIE",
+      "startVerse": 55,
+      "endVerse": 66
+    }
+  ],
+  "verses": [
+    {
+      "id": "LAM.3.1",
+      "number": 1,
+      "text": "Ja jestem mężem, który zobaczył ucisk pod rózgą Jego zapalczywości.",
+      "sourceRefs": [
+        "orig.LAM.3.1"
+      ]
+    },
+    {
+      "id": "LAM.3.2",
+      "number": 2,
+      "text": "Mnie prowadził i sprawił, że chodziłem w ciemności, a nie w świetle.",
+      "sourceRefs": [
+        "orig.LAM.3.2"
+      ]
+    },
+    {
+      "id": "LAM.3.3",
+      "number": 3,
+      "text": "Zaprawdę przeciw mnie znów obraca swoją rękę cały dzień.",
+      "sourceRefs": [
+        "orig.LAM.3.3"
+      ]
+    },
+    {
+      "id": "LAM.3.4",
+      "number": 4,
+      "text": "Zużył moje ciało i moją skórę, połamał moje kości.",
+      "sourceRefs": [
+        "orig.LAM.3.4"
+      ]
+    },
+    {
+      "id": "LAM.3.5",
+      "number": 5,
+      "text": "Zbudował przeciw mnie i otoczył mnie goryczą i trudem.",
+      "sourceRefs": [
+        "orig.LAM.3.5"
+      ]
+    },
+    {
+      "id": "LAM.3.6",
+      "number": 6,
+      "text": "Osadził mnie w ciemnościach jak zmarłych od dawna.",
+      "sourceRefs": [
+        "orig.LAM.3.6"
+      ]
+    },
+    {
+      "id": "LAM.3.7",
+      "number": 7,
+      "text": "Ogrodził mnie, abym nie wyszedł; uczynił ciężkim mój miedziany łańcuch.",
+      "sourceRefs": [
+        "orig.LAM.3.7"
+      ]
+    },
+    {
+      "id": "LAM.3.8",
+      "number": 8,
+      "text": "Także gdy wołam i krzyczę o pomoc, zagradza moją modlitwę.",
+      "sourceRefs": [
+        "orig.LAM.3.8"
+      ]
+    },
+    {
+      "id": "LAM.3.9",
+      "number": 9,
+      "text": "Ogrodził moje drogi ciosanym kamieniem, pokrzywił moje ścieżki.",
+      "sourceRefs": [
+        "orig.LAM.3.9"
+      ]
+    },
+    {
+      "id": "LAM.3.10",
+      "number": 10,
+      "text": "Niedźwiedź czyhający jest dla mnie, lew w ukryciach.",
+      "sourceRefs": [
+        "orig.LAM.3.10"
+      ]
+    },
+    {
+      "id": "LAM.3.11",
+      "number": 11,
+      "text": "Moje drogi zawrócił i rozszarpał mnie, uczynił mnie opustoszeniem.",
+      "sourceRefs": [
+        "orig.LAM.3.11"
+      ]
+    },
+    {
+      "id": "LAM.3.12",
+      "number": 12,
+      "text": "Napiął swój łuk i postawił mnie jak cel dla strzały.",
+      "sourceRefs": [
+        "orig.LAM.3.12"
+      ]
+    },
+    {
+      "id": "LAM.3.13",
+      "number": 13,
+      "text": "Wprowadził w moje nerki synów swojego kołczanu.",
+      "sourceRefs": [
+        "orig.LAM.3.13"
+      ]
+    },
+    {
+      "id": "LAM.3.14",
+      "number": 14,
+      "text": "Stałem się pośmiewiskiem dla całego mojego ludu, ich pieśnią cały dzień.",
+      "sourceRefs": [
+        "orig.LAM.3.14"
+      ]
+    },
+    {
+      "id": "LAM.3.15",
+      "number": 15,
+      "text": "Nasycił mnie goryczami, upoił mnie piołunem.",
+      "sourceRefs": [
+        "orig.LAM.3.15"
+      ]
+    },
+    {
+      "id": "LAM.3.16",
+      "number": 16,
+      "text": "I skruszył żwirem moje zęby, przycisnął mnie do popiołu.",
+      "sourceRefs": [
+        "orig.LAM.3.16"
+      ]
+    },
+    {
+      "id": "LAM.3.17",
+      "number": 17,
+      "text": "I moja dusza oddaliła się od pokoju; zapomniałem o dobru.",
+      "sourceRefs": [
+        "orig.LAM.3.17"
+      ]
+    },
+    {
+      "id": "LAM.3.18",
+      "number": 18,
+      "text": "I powiedziałem: Zginęła moja siła i moja nadzieja od PANA.",
+      "sourceRefs": [
+        "orig.LAM.3.18"
+      ]
+    },
+    {
+      "id": "LAM.3.19",
+      "number": 19,
+      "text": "Pamiętaj mój ucisk i moją tułaczkę, piołun i gorycz.",
+      "sourceRefs": [
+        "orig.LAM.3.19"
+      ]
+    },
+    {
+      "id": "LAM.3.20",
+      "number": 20,
+      "text": "Zaprawdę pamięta i ugina się we mnie moja dusza.",
+      "sourceRefs": [
+        "orig.LAM.3.20"
+      ]
+    },
+    {
+      "id": "LAM.3.21",
+      "number": 21,
+      "text": "To przywracam do mojego serca, dlatego mam nadzieję.",
+      "sourceRefs": [
+        "orig.LAM.3.21"
+      ]
+    },
+    {
+      "id": "LAM.3.22",
+      "number": 22,
+      "text": "Łaski PANA — zaprawdę nie skończyliśmy się, zaprawdę nie ustały Jego miłosierdzia.",
+      "sourceRefs": [
+        "orig.LAM.3.22"
+      ]
+    },
+    {
+      "id": "LAM.3.23",
+      "number": 23,
+      "text": "Nowe każdego ranka; wielka jest Twoja wierność.",
+      "sourceRefs": [
+        "orig.LAM.3.23"
+      ]
+    },
+    {
+      "id": "LAM.3.24",
+      "number": 24,
+      "text": "PAN jest moim działem, mówi moja dusza, dlatego mam w Nim nadzieję.",
+      "sourceRefs": [
+        "orig.LAM.3.24"
+      ]
+    },
+    {
+      "id": "LAM.3.25",
+      "number": 25,
+      "text": "Dobry jest PAN dla tych, którzy Go oczekują, dla duszy, która Go szuka.",
+      "sourceRefs": [
+        "orig.LAM.3.25"
+      ]
+    },
+    {
+      "id": "LAM.3.26",
+      "number": 26,
+      "text": "Dobrze jest czekać w milczeniu na zbawienie PANA.",
+      "sourceRefs": [
+        "orig.LAM.3.26"
+      ]
+    },
+    {
+      "id": "LAM.3.27",
+      "number": 27,
+      "text": "Dobrze jest mężowi, gdy nosi jarzmo w swojej młodości.",
+      "sourceRefs": [
+        "orig.LAM.3.27"
+      ]
+    },
+    {
+      "id": "LAM.3.28",
+      "number": 28,
+      "text": "Niech siedzi samotnie i milczy, bo nałożył je na niego.",
+      "sourceRefs": [
+        "orig.LAM.3.28"
+      ]
+    },
+    {
+      "id": "LAM.3.29",
+      "number": 29,
+      "text": "Niech włoży swoje usta w proch; może jest nadzieja.",
+      "sourceRefs": [
+        "orig.LAM.3.29"
+      ]
+    },
+    {
+      "id": "LAM.3.30",
+      "number": 30,
+      "text": "Niech nadstawi policzek temu, kto go bije; niech nasyci się hańbą.",
+      "sourceRefs": [
+        "orig.LAM.3.30"
+      ]
+    },
+    {
+      "id": "LAM.3.31",
+      "number": 31,
+      "text": "Bo Pan nie odrzuca na wieki.",
+      "sourceRefs": [
+        "orig.LAM.3.31"
+      ]
+    },
+    {
+      "id": "LAM.3.32",
+      "number": 32,
+      "text": "Bo jeśli zasmuca, to okazuje miłosierdzie według mnóstwa swoich łask.",
+      "sourceRefs": [
+        "orig.LAM.3.32"
+      ]
+    },
+    {
+      "id": "LAM.3.33",
+      "number": 33,
+      "text": "Bo nie z serca uciska i zasmuca synów człowieka.",
+      "sourceRefs": [
+        "orig.LAM.3.33"
+      ]
+    },
+    {
+      "id": "LAM.3.34",
+      "number": 34,
+      "text": "Aby miażdżyć pod swoimi stopami wszystkich więźniów ziemi,",
+      "sourceRefs": [
+        "orig.LAM.3.34"
+      ]
+    },
+    {
+      "id": "LAM.3.35",
+      "number": 35,
+      "text": "aby naginać prawo męża przed obliczem Najwyższego,",
+      "sourceRefs": [
+        "orig.LAM.3.35"
+      ]
+    },
+    {
+      "id": "LAM.3.36",
+      "number": 36,
+      "text": "aby krzywdzić człowieka w jego sprawie — Pan tego nie widzi.",
+      "sourceRefs": [
+        "orig.LAM.3.36"
+      ]
+    },
+    {
+      "id": "LAM.3.37",
+      "number": 37,
+      "text": "Kto to powiedział i stało się, jeśli Pan nie nakazał?",
+      "sourceRefs": [
+        "orig.LAM.3.37"
+      ]
+    },
+    {
+      "id": "LAM.3.38",
+      "number": 38,
+      "text": "Czy z ust Najwyższego nie wychodzą nieszczęścia i dobro?",
+      "sourceRefs": [
+        "orig.LAM.3.38"
+      ]
+    },
+    {
+      "id": "LAM.3.39",
+      "number": 39,
+      "text": "Dlaczego skarży się człowiek żyjący, mąż z powodu swoich grzechów?",
+      "sourceRefs": [
+        "orig.LAM.3.39"
+      ]
+    },
+    {
+      "id": "LAM.3.40",
+      "number": 40,
+      "text": "Badajmy nasze drogi i doświadczajmy, i wróćmy do PANA.",
+      "sourceRefs": [
+        "orig.LAM.3.40"
+      ]
+    },
+    {
+      "id": "LAM.3.41",
+      "number": 41,
+      "text": "Podnieśmy nasze serca wraz z dłońmi do Boga w niebiosach.",
+      "sourceRefs": [
+        "orig.LAM.3.41"
+      ]
+    },
+    {
+      "id": "LAM.3.42",
+      "number": 42,
+      "text": "My zgrzeszyliśmy i zbuntowaliśmy się; Ty nie przebaczyłeś.",
+      "sourceRefs": [
+        "orig.LAM.3.42"
+      ]
+    },
+    {
+      "id": "LAM.3.43",
+      "number": 43,
+      "text": "Okryłeś się gniewem i prześladowałeś nas, zabiłeś, nie oszczędziłeś.",
+      "sourceRefs": [
+        "orig.LAM.3.43"
+      ]
+    },
+    {
+      "id": "LAM.3.44",
+      "number": 44,
+      "text": "Okryłeś się chmurą, aby modlitwa nie przeszła.",
+      "sourceRefs": [
+        "orig.LAM.3.44"
+      ]
+    },
+    {
+      "id": "LAM.3.45",
+      "number": 45,
+      "text": "Uczyniłeś nas śmieciem i odrazą pośród ludów.",
+      "sourceRefs": [
+        "orig.LAM.3.45"
+      ]
+    },
+    {
+      "id": "LAM.3.46",
+      "number": 46,
+      "text": "Otworzyli na nas swoje usta wszyscy nasi wrogowie.",
+      "sourceRefs": [
+        "orig.LAM.3.46"
+      ]
+    },
+    {
+      "id": "LAM.3.47",
+      "number": 47,
+      "text": "Strach i dół były dla nas, spustoszenie i złamanie.",
+      "sourceRefs": [
+        "orig.LAM.3.47"
+      ]
+    },
+    {
+      "id": "LAM.3.48",
+      "number": 48,
+      "text": "Strumienie wód spływają z mojego oka z powodu złamania córki mojego ludu.",
+      "sourceRefs": [
+        "orig.LAM.3.48"
+      ]
+    },
+    {
+      "id": "LAM.3.49",
+      "number": 49,
+      "text": "Moje oko płynie i nie milknie, bez wytchnienia,",
+      "sourceRefs": [
+        "orig.LAM.3.49"
+      ]
+    },
+    {
+      "id": "LAM.3.50",
+      "number": 50,
+      "text": "aż PAN spojrzy i zobaczy z niebios.",
+      "sourceRefs": [
+        "orig.LAM.3.50"
+      ]
+    },
+    {
+      "id": "LAM.3.51",
+      "number": 51,
+      "text": "Moje oko zadaje ból mojej duszy z powodu wszystkich córek mojego miasta.",
+      "sourceRefs": [
+        "orig.LAM.3.51"
+      ]
+    },
+    {
+      "id": "LAM.3.52",
+      "number": 52,
+      "text": "Polowali na mnie jak na ptaka moi wrogowie bez powodu.",
+      "sourceRefs": [
+        "orig.LAM.3.52"
+      ]
+    },
+    {
+      "id": "LAM.3.53",
+      "number": 53,
+      "text": "Zniszczyli w dole moje życie i rzucili na mnie kamień.",
+      "sourceRefs": [
+        "orig.LAM.3.53"
+      ]
+    },
+    {
+      "id": "LAM.3.54",
+      "number": 54,
+      "text": "Wody popłynęły nad moją głową; powiedziałem: Jestem odcięty.",
+      "sourceRefs": [
+        "orig.LAM.3.54"
+      ]
+    },
+    {
+      "id": "LAM.3.55",
+      "number": 55,
+      "text": "Wzywałem Twojego imienia, PANIE, z najgłębszego dołu.",
+      "sourceRefs": [
+        "orig.LAM.3.55"
+      ]
+    },
+    {
+      "id": "LAM.3.56",
+      "number": 56,
+      "text": "Usłyszałeś mój głos: Nie zakrywaj swojego ucha przed moją ulgą, przed moim wołaniem o pomoc.",
+      "sourceRefs": [
+        "orig.LAM.3.56"
+      ]
+    },
+    {
+      "id": "LAM.3.57",
+      "number": 57,
+      "text": "Przybliżyłeś się w dniu, gdy Cię wzywałem; powiedziałeś: Nie bój się.",
+      "sourceRefs": [
+        "orig.LAM.3.57"
+      ]
+    },
+    {
+      "id": "LAM.3.58",
+      "number": 58,
+      "text": "Prowadziłeś, Panie, sprawy mojej duszy; wykupiłeś moje życie.",
+      "sourceRefs": [
+        "orig.LAM.3.58"
+      ]
+    },
+    {
+      "id": "LAM.3.59",
+      "number": 59,
+      "text": "Zobaczyłeś, PANIE, moją krzywdę; osądź moją sprawę.",
+      "sourceRefs": [
+        "orig.LAM.3.59"
+      ]
+    },
+    {
+      "id": "LAM.3.60",
+      "number": 60,
+      "text": "Zobaczyłeś całą ich pomstę, wszystkie ich zamysły przeciw mnie.",
+      "sourceRefs": [
+        "orig.LAM.3.60"
+      ]
+    },
+    {
+      "id": "LAM.3.61",
+      "number": 61,
+      "text": "Usłyszałeś ich hańbę, PANIE, wszystkie ich zamysły przeciw mnie,",
+      "sourceRefs": [
+        "orig.LAM.3.61"
+      ]
+    },
+    {
+      "id": "LAM.3.62",
+      "number": 62,
+      "text": "wargi powstających przeciw mnie i ich szept przeciw mnie cały dzień.",
+      "sourceRefs": [
+        "orig.LAM.3.62"
+      ]
+    },
+    {
+      "id": "LAM.3.63",
+      "number": 63,
+      "text": "Spójrz na ich siedzenie i ich wstawanie; ja jestem ich pieśnią.",
+      "sourceRefs": [
+        "orig.LAM.3.63"
+      ]
+    },
+    {
+      "id": "LAM.3.64",
+      "number": 64,
+      "text": "Oddasz im zapłatę, PANIE, według dzieła ich rąk.",
+      "sourceRefs": [
+        "orig.LAM.3.64"
+      ]
+    },
+    {
+      "id": "LAM.3.65",
+      "number": 65,
+      "text": "Dasz im zatwardziałość serca, Twoje przekleństwo na nich.",
+      "sourceRefs": [
+        "orig.LAM.3.65"
+      ]
+    },
+    {
+      "id": "LAM.3.66",
+      "number": 66,
+      "text": "Będziesz ich prześladował w gniewie i wytępisz ich spod niebios PANA.",
+      "sourceRefs": [
+        "orig.LAM.3.66"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LAM.3.1",
+      "verseNumber": 1,
+      "text": "אֲנִ֤י הַגֶּ֨בֶר֙ רָאָ֣ה עֳנִ֔י בְּשֵׁ֖בֶט עֶבְרָתֽוֹ ׃ Lematy: אֲנִ֤י (589; HPp1cs); הַגֶּ֨בֶר֙ (d/1397; HTd/Ncmsa); רָאָ֣ה (7200; HVqp3ms); עֳנִ֔י (6040; HNcmsa); בְּשֵׁ֖בֶט (b/7626; HR/Ncmsc); עֶבְרָתֽוֹ (5678; HNcfsc/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.2",
+      "verseNumber": 2,
+      "text": "אוֹתִ֥י נָהַ֛ג וַיֹּלַ֖ךְ חֹ֥שֶׁךְ וְלֹא־אֽוֹר ׃ Lematy: אוֹתִ֥י (853; HTo/Sp1cs); נָהַ֛ג (5090 a; HVqp3ms); וַיֹּלַ֖ךְ (c/3212; HC/Vhw3ms); חֹ֥שֶׁךְ (2822; HNcmsa); וְלֹא (c/3808; HC/Tn); אֽוֹר (216; HNcbsa)."
+    },
+    {
+      "id": "orig.LAM.3.3",
+      "verseNumber": 3,
+      "text": "אַ֣ךְ בִּ֥י יָשֻׁ֛ב יַהֲפֹ֥ךְ יָד֖וֹ כָּל־הַיּֽוֹם ׃ ס Lematy: אַ֣ךְ (389; HTa); בִּ֥י (b; HR/Sp1cs); יָשֻׁ֛ב (7725; HVqi3ms); יַהֲפֹ֥ךְ (2015; HVqi3ms); יָד֖וֹ (3027; HNcbsc/Sp3ms); כָּל (3605; HNcmsc); הַיּֽוֹם (d/3117; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.4",
+      "verseNumber": 4,
+      "text": "בִּלָּ֤ה בְשָׂרִי֙ וְעוֹרִ֔י שִׁבַּ֖ר עַצְמוֹתָֽי ׃ Lematy: בִּלָּ֤ה (1086; HVpp3ms); בְשָׂרִי֙ (1320; HNcmsc/Sp1cs); וְעוֹרִ֔י (c/5785; HC/Ncmsc/Sp1cs); שִׁבַּ֖ר (7665; HVpp3ms); עַצְמוֹתָֽי (6106; HNcfpc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.5",
+      "verseNumber": 5,
+      "text": "בָּנָ֥ה עָלַ֛י וַיַּקַּ֖ף רֹ֥אשׁ וּתְלָאָֽה ׃ Lematy: בָּנָ֥ה (1129; HVqp3ms); עָלַ֛י (5921 a; HR/Sp1cs); וַיַּקַּ֖ף (c/5362 b; HC/Vhw3ms); רֹ֥אשׁ (7219; HNcmsa); וּתְלָאָֽה (c/8513; HC/Ncfsa)."
+    },
+    {
+      "id": "orig.LAM.3.6",
+      "verseNumber": 6,
+      "text": "בְּמַחֲשַׁכִּ֥ים הוֹשִׁיבַ֖נִי כְּמֵתֵ֥י עוֹלָֽם ׃ ס Lematy: בְּמַחֲשַׁכִּ֥ים (b/4285; HR/Ncmpa); הוֹשִׁיבַ֖נִי (3427; HVhp3ms/Sp1cs); כְּמֵתֵ֥י (k/4191; HR/Vqrmpc); עוֹלָֽם (5769; HNcmsa)."
+    },
+    {
+      "id": "orig.LAM.3.7",
+      "verseNumber": 7,
+      "text": "גָּדַ֧ר בַּעֲדִ֛י וְלֹ֥א אֵצֵ֖א הִכְבִּ֥יד נְחָשְׁתִּֽי ׃ Lematy: גָּדַ֧ר (1443; HVqp3ms); בַּעֲדִ֛י (1157; HR/Sp1cs); וְלֹ֥א (c/3808; HC/Tn); אֵצֵ֖א (3318; HVqi1cs); הִכְבִּ֥יד (3513; HVhp3ms); נְחָשְׁתִּֽי (5178 a; HNcfsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.8",
+      "verseNumber": 8,
+      "text": "גַּ֣ם כִּ֤י אֶזְעַק֙ וַאֲשַׁוֵּ֔עַ שָׂתַ֖ם תְּפִלָּתִֽי ׃ Lematy: גַּ֣ם (1571; HTa); כִּ֤י (3588 a; HC); אֶזְעַק֙ (2199; HVqi1cs); וַאֲשַׁוֵּ֔עַ (c/7768; HC/Vpi1cs); שָׂתַ֖ם (5640 b; HVqp3ms); תְּפִלָּתִֽי (8605; HNcfsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.9",
+      "verseNumber": 9,
+      "text": "גָּדַ֤ר דְּרָכַי֙ בְּגָזִ֔ית נְתִיבֹתַ֖י עִוָּֽה ׃ ס Lematy: גָּדַ֤ר (1443; HVqp3ms); דְּרָכַי֙ (1870; HNcbpc/Sp1cs); בְּגָזִ֔ית (b/1496; HR/Ncfsa); נְתִיבֹתַ֖י (5410 b; HNcbpc/Sp1cs); עִוָּֽה (5753 a; HVpp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.10",
+      "verseNumber": 10,
+      "text": "דֹּ֣ב אֹרֵ֥ב הוּא֙ לִ֔י [ketiw: אריה] אֲרִ֖י בְּמִסְתָּרִֽים ׃ Lematy: דֹּ֣ב (1677; HNcmsa); אֹרֵ֥ב (693; HVqrmsa); הוּא֙ (1931; HPp3ms); לִ֔י (l; HR/Sp1cs); [ketiw: אריה] (738 a; HNcmsa); אֲרִ֖י (738 a; HNcmsa); בְּמִסְתָּרִֽים (b/4565; HR/Ncmpa)."
+    },
+    {
+      "id": "orig.LAM.3.11",
+      "verseNumber": 11,
+      "text": "דְּרָכַ֥י סוֹרֵ֛ר וַֽיְפַשְּׁחֵ֖נִי שָׂמַ֥נִי שֹׁמֵֽם ׃ Lematy: דְּרָכַ֥י (1870; HNcbpc/Sp1cs); סוֹרֵ֛ר (5493; HVop3ms); וַֽיְפַשְּׁחֵ֖נִי (c/6582; HC/Vpw3ms/Sp1cs); שָׂמַ֥נִי (7760 a; HVqp3ms/Sp1cs); שֹׁמֵֽם (8076; HVqrmsa)."
+    },
+    {
+      "id": "orig.LAM.3.12",
+      "verseNumber": 12,
+      "text": "דָּרַ֤ךְ קַשְׁתוֹ֙ וַיַּצִּיבֵ֔נִי כַּמַּטָּרָ֖א לַחֵֽץ ׃ ס Lematy: דָּרַ֤ךְ (1869; HVqp3ms); קַשְׁתוֹ֙ (7198; HNcfsc/Sp3ms); וַיַּצִּיבֵ֔נִי (c/5324; HC/Vhw3ms/Sp1cs); כַּמַּטָּרָ֖א (k/4307; HRd/Ncfsa); לַחֵֽץ (l/2671; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.13",
+      "verseNumber": 13,
+      "text": "הֵבִיא֙ בְּכִלְיוֹתָ֔י בְּנֵ֖י אַשְׁפָּתֽוֹ ׃ Lematy: הֵבִיא֙ (935; HVhp3ms); בְּכִלְיוֹתָ֔י (b/3629; HR/Ncfpc/Sp1cs); בְּנֵ֖י (1121 a; HNcmpc); אַשְׁפָּתֽוֹ (827; HNcfsc/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.14",
+      "verseNumber": 14,
+      "text": "הָיִ֤יתִי שְּׂחֹק֙ לְכָל־עַמִּ֔י נְגִינָתָ֖ם כָּל־הַיּֽוֹם ׃ Lematy: הָיִ֤יתִי (1961; HVqp1cs); שְּׂחֹק֙ (7814; HNcmsa); לְכָל (l/3605; HR/Ncmsc); עַמִּ֔י (5971 a; HNcmsc/Sp1cs); נְגִינָתָ֖ם (5058; HNcfsc/Sp3mp); כָּל (3605; HNcmsc); הַיּֽוֹם (d/3117; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.15",
+      "verseNumber": 15,
+      "text": "הִשְׂבִּיעַ֥נִי בַמְּרוֹרִ֖ים הִרְוַ֥נִי לַעֲנָֽה ׃ ס Lematy: הִשְׂבִּיעַ֥נִי (7646; HVhp3ms/Sp1cs); בַמְּרוֹרִ֖ים (b/4844; HRd/Ncmpa); הִרְוַ֥נִי (7301; HVhp3ms/Sp1cs); לַעֲנָֽה (3939; HNcfsa)."
+    },
+    {
+      "id": "orig.LAM.3.16",
+      "verseNumber": 16,
+      "text": "וַיַּגְרֵ֤ס בֶּֽחָצָץ֙ שִׁנָּ֔י הִכְפִּישַׁ֖נִי בָּאֵֽפֶר ׃ Lematy: וַיַּגְרֵ֤ס (c/1638; HC/Vhw3ms); בֶּֽחָצָץ֙ (b/2687; HRd/Ncmsa); שִׁנָּ֔י (8127; HNcbdc/Sp1cs); הִכְפִּישַׁ֖נִי (3728; HVhp3ms/Sp1cs); בָּאֵֽפֶר (b/665; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.17",
+      "verseNumber": 17,
+      "text": "וַתִּזְנַ֧ח מִשָּׁל֛וֹם נַפְשִׁ֖י נָשִׁ֥יתִי טוֹבָֽה ׃ Lematy: וַתִּזְנַ֧ח (c/2186 a; HC/Vqw3fs); מִשָּׁל֛וֹם (m/7965; HR/Ncmsa); נַפְשִׁ֖י (5315; HNcbsc/Sp1cs); נָשִׁ֥יתִי (5382; HVqp1cs); טוֹבָֽה (2896 c; HAafsa)."
+    },
+    {
+      "id": "orig.LAM.3.18",
+      "verseNumber": 18,
+      "text": "וָאֹמַר֙ אָבַ֣ד נִצְחִ֔י וְתוֹחַלְתִּ֖י מֵיְהוָֽה ׃ ס Lematy: וָאֹמַר֙ (c/559; HC/Vqw1cs); אָבַ֣ד (6; HVqp3ms); נִצְחִ֔י (5331; HNcmsc/Sp1cs); וְתוֹחַלְתִּ֖י (c/8431; HC/Ncfsc/Sp1cs); מֵיְהוָֽה (m/3068; HR/Np)."
+    },
+    {
+      "id": "orig.LAM.3.19",
+      "verseNumber": 19,
+      "text": "זְכָר־עָנְיִ֥י וּמְרוּדִ֖י לַעֲנָ֥ה וָרֹֽאשׁ ׃ Lematy: זְכָר (2142; HVqv2ms); עָנְיִ֥י (6040; HNcmsc/Sp1cs); וּמְרוּדִ֖י (c/4788; HC/Ncmsc/Sp1cs); לַעֲנָ֥ה (3939; HNcfsa); וָרֹֽאשׁ (c/7219; HC/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.20",
+      "verseNumber": 20,
+      "text": "זָכ֣וֹר תִּזְכּ֔וֹר [ketiw: ותשיח] וְתָשׁ֥וֹחַ עָלַ֖י נַפְשִֽׁי ׃ Lematy: זָכ֣וֹר (2142; HVqa); תִּזְכּ֔וֹר (2142; HVqi3fs); [ketiw: ותשיח] (c/7743; HC/Vhi3fs); וְתָשׁ֥וֹחַ (c/7743; HC/Vqi3fs); עָלַ֖י (5921 a; HR/Sp1cs); נַפְשִֽׁי (5315; HNcbsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.21",
+      "verseNumber": 21,
+      "text": "זֹ֛את אָשִׁ֥יב אֶל־לִבִּ֖י עַל־כֵּ֥ן אוֹחִֽיל ׃ ס Lematy: זֹ֛את (2063; HPdxfs); אָשִׁ֥יב (7725; HVhi1cs); אֶל (413; HR); לִבִּ֖י (3820 a; HNcmsc/Sp1cs); עַל (5921 a; HR); כֵּ֥ן (3651 c; HTm); אוֹחִֽיל (3176; HVhi1cs)."
+    },
+    {
+      "id": "orig.LAM.3.22",
+      "verseNumber": 22,
+      "text": "חַֽסְדֵ֤י יְהוָה֙ כִּ֣י לֹא־תָ֔מְנוּ כִּ֥י לֹא־כָל֖וּ רַחֲמָֽיו ׃ Lematy: חַֽסְדֵ֤י (2617 a; HNcmpc); יְהוָה֙ (3068; HNp); כִּ֣י (3588 a; HC); לֹא (3808; HTn); תָ֔מְנוּ (8552; HVqp1cp); כִּ֥י (3588 a; HC); לֹא (3808; HTn); כָל֖וּ (3615; HVqp3cp); רַחֲמָֽיו (7356 b; HNcmpc/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.23",
+      "verseNumber": 23,
+      "text": "חֲדָשִׁים֙ לַבְּקָרִ֔ים רַבָּ֖ה אֱמוּנָתֶֽךָ ׃ Lematy: חֲדָשִׁים֙ (2319; HAampa); לַבְּקָרִ֔ים (l/1242; HRd/Ncmpa); רַבָּ֖ה (7227 a; HAafsa); אֱמוּנָתֶֽךָ (530; HNcfsc/Sp2ms)."
+    },
+    {
+      "id": "orig.LAM.3.24",
+      "verseNumber": 24,
+      "text": "חֶלְקִ֤י יְהוָה֙ אָמְרָ֣ה נַפְשִׁ֔י עַל־כֵּ֖ן אוֹחִ֥יל לֽוֹ ׃ ס Lematy: חֶלְקִ֤י (2506 a; HNcmsc/Sp1cs); יְהוָה֙ (3068; HNp); אָמְרָ֣ה (559; HVqp3fs); נַפְשִׁ֔י (5315; HNcbsc/Sp1cs); עַל (5921 a; HR); כֵּ֖ן (3651 c; HTm); אוֹחִ֥יל (3176; HVhi1cs); לֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.25",
+      "verseNumber": 25,
+      "text": "ט֤וֹב יְהוָה֙ לְקוָֹ֔ו לְנֶ֖פֶשׁ תִּדְרְשֶֽׁנּוּ ׃ Lematy: ט֤וֹב (2896 a; HAamsa); יְהוָה֙ (3068; HNp); לְקוָֹ֔ו (l/6960 a; HR/Vqrmpc/Sp3ms); לְנֶ֖פֶשׁ (l/5315; HR/Ncbsa); תִּדְרְשֶֽׁנּוּ (1875; HVqi3fs/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.26",
+      "verseNumber": 26,
+      "text": "ט֤וֹב וְיָחִיל֙ וְדוּמָ֔ם לִתְשׁוּעַ֖ת יְהוָֽה ׃ Lematy: ט֤וֹב (2896 a; HAamsa); וְיָחִיל֙ (c/3175; HC/Aamsa); וְדוּמָ֔ם (c/1748; HC/D); לִתְשׁוּעַ֖ת (l/8668; HR/Ncfsc); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.LAM.3.27",
+      "verseNumber": 27,
+      "text": "ט֣וֹב לַגֶּ֔בֶר כִּֽי־יִשָּׂ֥א עֹ֖ל בִּנְעוּרָֽיו ׃ ס Lematy: ט֣וֹב (2896 a; HAamsa); לַגֶּ֔בֶר (l/1397; HRd/Ncmsa); כִּֽי (3588 a; HC); יִשָּׂ֥א (5375; HVqi3ms); עֹ֖ל (5923; HNcmsa); בִּנְעוּרָֽיו (b/5271 a; HR/Ncbpc/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.28",
+      "verseNumber": 28,
+      "text": "יֵשֵׁ֤ב בָּדָד֙ וְיִדֹּ֔ם כִּ֥י נָטַ֖ל עָלָֽיו ׃ Lematy: יֵשֵׁ֤ב (3427; HVqj3ms); בָּדָד֙ (910; HNcmsa); וְיִדֹּ֔ם (c/1826 a; HC/Vqj3ms); כִּ֥י (3588 a; HC); נָטַ֖ל (5190; HVqp3ms); עָלָֽיו (5921 a; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.29",
+      "verseNumber": 29,
+      "text": "יִתֵּ֤ן בֶּֽעָפָר֙ פִּ֔יהוּ אוּלַ֖י יֵ֥שׁ תִּקְוָֽה ׃ Lematy: יִתֵּ֤ן (5414; HVqi3ms); בֶּֽעָפָר֙ (b/6083; HRd/Ncmsa); פִּ֔יהוּ (6310; HNcmsc/Sp3ms); אוּלַ֖י (194; HD); יֵ֥שׁ (3426; HTm); תִּקְוָֽה (8615 b; HNcfsa)."
+    },
+    {
+      "id": "orig.LAM.3.30",
+      "verseNumber": 30,
+      "text": "יִתֵּ֧ן לְמַכֵּ֛הוּ לֶ֖חִי יִשְׂבַּ֥ע בְּחֶרְפָּֽה ׃ ס Lematy: יִתֵּ֧ן (5414; HVqi3ms); לְמַכֵּ֛הוּ (l/5221; HR/Vhrmsc/Sp3ms); לֶ֖חִי (3895; HNcbsa); יִשְׂבַּ֥ע (7646; HVqj3ms); בְּחֶרְפָּֽה (b/2781; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.LAM.3.31",
+      "verseNumber": 31,
+      "text": "כִּ֣י לֹ֥א יִזְנַ֛ח לְעוֹלָ֖ם אֲדֹנָֽי ׃ Lematy: כִּ֣י (3588 a; HC); לֹ֥א (3808; HTn); יִזְנַ֛ח (2186 a; HVqi3ms); לְעוֹלָ֖ם (l/5769; HR/Ncmsa); אֲדֹנָֽי (136; HNcmpc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.32",
+      "verseNumber": 32,
+      "text": "כִּ֣י אִם־הוֹגָ֔ה וְרִחַ֖ם כְּרֹ֥ב [ketiw: חסדו] חֲסָדָֽיו ׃ Lematy: כִּ֣י (3588 b; HC); אִם (518 b; HC); הוֹגָ֔ה (3013; HVhp3ms); וְרִחַ֖ם (c/7355; HC/Vpq3ms); כְּרֹ֥ב (k/7230; HR/Ncbsc); [ketiw: חסדו] (2617 a; HNcmsc/Sp3ms); חֲסָדָֽיו (2617 a; HNcmpc/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.33",
+      "verseNumber": 33,
+      "text": "כִּ֣י לֹ֤א עִנָּה֙ מִלִּבּ֔וֹ וַיַּגֶּ֖ה בְנֵי־אִֽישׁ ׃ ס Lematy: כִּ֣י (3588 a; HC); לֹ֤א (3808; HTn); עִנָּה֙ (6031 b; HVpp3ms); מִלִּבּ֔וֹ (m/3820 a; HR/Ncmsc/Sp3ms); וַיַּגֶּ֖ה (c/3013; HC/Vpw3ms); בְנֵי (1121 a; HNcmpc); אִֽישׁ (376; HNcmsa)."
+    },
+    {
+      "id": "orig.LAM.3.34",
+      "verseNumber": 34,
+      "text": "לְדַכֵּא֙ תַּ֣חַת רַגְלָ֔יו כֹּ֖ל אֲסִ֥ירֵי אָֽרֶץ ׃ Lematy: לְדַכֵּא֙ (l/1792; HR/Vpc); תַּ֣חַת (8478; HR); רַגְלָ֔יו (7272; HNcfdc/Sp3ms); כֹּ֖ל (3605; HNcmsc); אֲסִ֥ירֵי (615; HNcmpc); אָֽרֶץ (776; HNcbsa)."
+    },
+    {
+      "id": "orig.LAM.3.35",
+      "verseNumber": 35,
+      "text": "לְהַטּוֹת֙ מִשְׁפַּט־גָּ֔בֶר נֶ֖גֶד פְּנֵ֥י עֶלְיֽוֹן ׃ Lematy: לְהַטּוֹת֙ (l/5186; HR/Vhc); מִשְׁפַּט (4941; HNcmsc); גָּ֔בֶר (1397; HNcmsa); נֶ֖גֶד (5048; HR); פְּנֵ֥י (6440; HNcbpc); עֶלְיֽוֹן (5945 b; HAamsa)."
+    },
+    {
+      "id": "orig.LAM.3.36",
+      "verseNumber": 36,
+      "text": "לְעַוֵּ֤ת אָדָם֙ בְּרִיב֔וֹ אֲדֹנָ֖י לֹ֥א רָאָֽה ׃ ס Lematy: לְעַוֵּ֤ת (l/5791; HR/Vpc); אָדָם֙ (120; HNcmsa); בְּרִיב֔וֹ (b/7379; HR/Ncbsc/Sp3ms); אֲדֹנָ֖י (136; HNcmpc/Sp1cs); לֹ֥א (3808; HTn); רָאָֽה (7200; HVqp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.37",
+      "verseNumber": 37,
+      "text": "מִ֣י זֶ֤ה אָמַר֙ וַתֶּ֔הִי אֲדֹנָ֖י לֹ֥א צִוָּֽה ׃ Lematy: מִ֣י (4310; HTi); זֶ֤ה (2088; HPdxms); אָמַר֙ (559; HVqp3ms); וַתֶּ֔הִי (c/1961; HC/Vqw3fs); אֲדֹנָ֖י (136; HNcmpc/Sp1cs); לֹ֥א (3808; HTn); צִוָּֽה (6680; HVpp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.38",
+      "verseNumber": 38,
+      "text": "מִפִּ֤י עֶלְיוֹן֙ לֹ֣א תֵצֵ֔א הָרָע֖וֹת וְהַטּֽוֹב ׃ Lematy: מִפִּ֤י (m/6310; HR/Ncmsc); עֶלְיוֹן֙ (5945 b; HAamsa); לֹ֣א (3808; HTn); תֵצֵ֔א (3318; HVqi3fs); הָרָע֖וֹת (d/7451 c; HTd/Ncfpa); וְהַטּֽוֹב (c/d/2896 a; HC/Td/Aamsa)."
+    },
+    {
+      "id": "orig.LAM.3.39",
+      "verseNumber": 39,
+      "text": "מַה־יִּתְאוֹנֵן֙ אָדָ֣ם חָ֔י גֶּ֖בֶר עַל־[ketiw: חטאו] חֲטָאָֽיו ׃ ס Lematy: מַה (4100; HTi); יִּתְאוֹנֵן֙ (596; HVri3ms); אָדָ֣ם (120; HNcmsa); חָ֔י (2416 a; HAamsa); גֶּ֖בֶר (1397; HNcmsa); עַל (5921 a; HR); [ketiw: חטאו] (2399; HNcmsc/Sp3ms); חֲטָאָֽיו (2399; HNcmpc/Sp3ms)."
+    },
+    {
+      "id": "orig.LAM.3.40",
+      "verseNumber": 40,
+      "text": "נַחְפְּשָׂ֤ה דְרָכֵ֨ינוּ֙ וְֽנַחְקֹ֔רָה וְנָשׁ֖וּבָה עַד־יְהוָֽה ׃ Lematy: נַחְפְּשָׂ֤ה (2664; HVqh1cp); דְרָכֵ֨ינוּ֙ (1870; HNcbpc/Sp1cp); וְֽנַחְקֹ֔רָה (c/2713; HC/Vqh1cp); וְנָשׁ֖וּבָה (c/7725; HC/Vqh1cp); עַד (5704; HR); יְהוָֽה (3068; HNp)."
+    },
+    {
+      "id": "orig.LAM.3.41",
+      "verseNumber": 41,
+      "text": "נִשָּׂ֤א לְבָבֵ֨נוּ֙ אֶל־כַּפָּ֔יִם אֶל־אֵ֖ל בַּשָּׁמָֽיִם ׃ Lematy: נִשָּׂ֤א (5375; HVqh1cp); לְבָבֵ֨נוּ֙ (3824; HNcmsc/Sp1cp); אֶל (413; HR); כַּפָּ֔יִם (3709; HNcfda); אֶל (413; HR); אֵ֖ל (410; HNcmsa); בַּשָּׁמָֽיִם (b/8064; HRd/Ncmpa)."
+    },
+    {
+      "id": "orig.LAM.3.42",
+      "verseNumber": 42,
+      "text": "נַ֤חְנוּ פָשַׁ֨עְנוּ֙ וּמָרִ֔ינוּ אַתָּ֖ה לֹ֥א סָלָֽחְתָּ ׃ ס Lematy: נַ֤חְנוּ (5168; HPp1cp); פָשַׁ֨עְנוּ֙ (6586; HVqp1cp); וּמָרִ֔ינוּ (c/4784; HC/Vqp1cp); אַתָּ֖ה (859 a; HPp2ms); לֹ֥א (3808; HTn); סָלָֽחְתָּ (5545; HVqp2ms)."
+    },
+    {
+      "id": "orig.LAM.3.43",
+      "verseNumber": 43,
+      "text": "סַכֹּ֤תָה בָאַף֙ וַֽתִּרְדְּפֵ֔נוּ הָרַ֖גְתָּ לֹ֥א חָמָֽלְתָּ ׃ Lematy: סַכֹּ֤תָה (5526 b; HVqp2ms); בָאַף֙ (b/639; HR/Ncmsa); וַֽתִּרְדְּפֵ֔נוּ (c/7291; HC/Vqw2ms/Sp1cp); הָרַ֖גְתָּ (2026; HVqp2ms); לֹ֥א (3808; HTn); חָמָֽלְתָּ (2550; HVqp2ms)."
+    },
+    {
+      "id": "orig.LAM.3.44",
+      "verseNumber": 44,
+      "text": "סַכּ֤וֹתָה בֶֽעָנָן֙ לָ֔ךְ מֵעֲב֖וֹר תְּפִלָּֽה ׃ Lematy: סַכּ֤וֹתָה (5526 b; HVqp2ms); בֶֽעָנָן֙ (b/6051; HRd/Ncmsa); לָ֔ךְ (l; HR/Sp2fs); מֵעֲב֖וֹר (m/5674 a; HR/Vqc); תְּפִלָּֽה (8605; HNcfsa)."
+    },
+    {
+      "id": "orig.LAM.3.45",
+      "verseNumber": 45,
+      "text": "סְחִ֧י וּמָא֛וֹס תְּשִׂימֵ֖נוּ בְּקֶ֥רֶב הָעַמִּֽים ׃ ס Lematy: סְחִ֧י (5501; HNcmsa); וּמָא֛וֹס (c/3973; HC/Ncmsa); תְּשִׂימֵ֖נוּ (7760 a; HVqi2ms/Sp1cp); בְּקֶ֥רֶב (b/7130; HR/Ncmsc); הָעַמִּֽים (d/5971 a; HTd/Ncmpa)."
+    },
+    {
+      "id": "orig.LAM.3.46",
+      "verseNumber": 46,
+      "text": "פָּצ֥וּ עָלֵ֛ינוּ פִּיהֶ֖ם כָּל־אֹיְבֵֽינוּ ׃ Lematy: פָּצ֥וּ (6475; HVqp3cp); עָלֵ֛ינוּ (5921 a; HR/Sp1cp); פִּיהֶ֖ם (6310; HNcmsc/Sp3mp); כָּל (3605; HNcmsc); אֹיְבֵֽינוּ (341; HVqrmpc/Sp1cp)."
+    },
+    {
+      "id": "orig.LAM.3.47",
+      "verseNumber": 47,
+      "text": "פַּ֧חַד וָפַ֛חַת הָ֥יָה לָ֖נוּ הַשֵּׁ֥את וְהַשָּֽׁבֶר ׃ Lematy: פַּ֧חַד (6343; HNcmsa); וָפַ֛חַת (c/6354; HC/Ncmsa); הָ֥יָה (1961; HVqp3ms); לָ֖נוּ (l; HR/Sp1cp); הַשֵּׁ֥את (d/7612; HTd/Ncfsa); וְהַשָּֽׁבֶר (c/d/7667; HC/Td/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.48",
+      "verseNumber": 48,
+      "text": "פַּלְגֵי־מַ֨יִם֙ תֵּרַ֣ד עֵינִ֔י עַל־שֶׁ֖בֶר בַּת־עַמִּֽי ׃ ס Lematy: פַּלְגֵי (6388; HNcmpc); מַ֨יִם֙ (4325; HNcmpa); תֵּרַ֣ד (3381; HVqi3fs); עֵינִ֔י (5869 a; HNcbsc/Sp1cs); עַל (5921 a; HR); שֶׁ֖בֶר (7667; HNcmsc); בַּת (1323; HNcfsc); עַמִּֽי (5971 a; HNcmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.49",
+      "verseNumber": 49,
+      "text": "עֵינִ֧י נִגְּרָ֛ה וְלֹ֥א תִדְמֶ֖ה מֵאֵ֥ין הֲפֻגֽוֹת ׃ Lematy: עֵינִ֧י (5869 a; HNcbsc/Sp1cs); נִגְּרָ֛ה (5064; HVNp3fs); וְלֹ֥א (c/3808; HC/Tn); תִדְמֶ֖ה (1820; HVqi3fs); מֵאֵ֥ין (m/369; HR/Tn); הֲפֻגֽוֹת (2014; HNcfpa)."
+    },
+    {
+      "id": "orig.LAM.3.50",
+      "verseNumber": 50,
+      "text": "עַד־יַשְׁקִ֣יף וְיֵ֔רֶא יְהוָ֖ה מִשָּׁמָֽיִם ׃ Lematy: עַד (5704; HR); יַשְׁקִ֣יף (8259; HVhi3ms); וְיֵ֔רֶא (c/7200; HC/Vqi3ms); יְהוָ֖ה (3068; HNp); מִשָּׁמָֽיִם (m/8064; HR/Ncmpa)."
+    },
+    {
+      "id": "orig.LAM.3.51",
+      "verseNumber": 51,
+      "text": "עֵינִי֙ עֽוֹלְלָ֣ה לְנַפְשִׁ֔י מִכֹּ֖ל בְּנ֥וֹת עִירִֽי ׃ ס Lematy: עֵינִי֙ (5869 a; HNcbsc/Sp1cs); עֽוֹלְלָ֣ה (5953 a; HVmp3fs); לְנַפְשִׁ֔י (l/5315; HR/Ncbsc/Sp1cs); מִכֹּ֖ל (m/3605; HR/Ncmsc); בְּנ֥וֹת (1323; HNcfpc); עִירִֽי (5892 b; HNcfsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.52",
+      "verseNumber": 52,
+      "text": "צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם ׃ Lematy: צ֥וֹד (6679 a; HVqa); צָד֛וּנִי (6679 a; HVqp3cp/Sp1cs); כַּצִּפּ֖וֹר (k/6833; HRd/Ncbsa); אֹיְבַ֥י (341; HVqrmpc/Sp1cs); חִנָּֽם (2600; HD)."
+    },
+    {
+      "id": "orig.LAM.3.53",
+      "verseNumber": 53,
+      "text": "צָֽמְת֤וּ בַבּוֹר֙ חַיָּ֔י וַיַּדּוּ־אֶ֖בֶן בִּֽי ׃ Lematy: צָֽמְת֤וּ (6789; HVqp3cp); בַבּוֹר֙ (b/953 a; HRd/Ncmsa); חַיָּ֔י (2416 e; HNcmpc/Sp1cs); וַיַּדּוּ (c/3034; HC/Vpw3mp); אֶ֖בֶן (68; HNcfsa); בִּֽי (b; HR/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.54",
+      "verseNumber": 54,
+      "text": "צָֽפוּ־מַ֥יִם עַל־רֹאשִׁ֖י אָמַ֥רְתִּי נִגְזָֽרְתִּי ׃ ס Lematy: צָֽפוּ (6687; HVqp3cp); מַ֥יִם (4325; HNcmpa); עַל (5921 a; HR); רֹאשִׁ֖י (7218 a; HNcmsc/Sp1cs); אָמַ֥רְתִּי (559; HVqp1cs); נִגְזָֽרְתִּי (1504; HVNp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.55",
+      "verseNumber": 55,
+      "text": "קָרָ֤אתִי שִׁמְךָ֙ יְהוָ֔ה מִבּ֖וֹר תַּחְתִּיּֽוֹת ׃ Lematy: קָרָ֤אתִי (7121; HVqp1cs); שִׁמְךָ֙ (8034; HNcmsc/Sp2ms); יְהוָ֔ה (3068; HNp); מִבּ֖וֹר (m/953 a; HR/Ncmsc); תַּחְתִּיּֽוֹת (8482; HAafpa)."
+    },
+    {
+      "id": "orig.LAM.3.56",
+      "verseNumber": 56,
+      "text": "קוֹלִ֖י שָׁמָ֑עְתָּ אַל־תַּעְלֵ֧ם אָזְנְךָ֛ לְרַוְחָתִ֖י לְשַׁוְעָתִֽי ׃ Lematy: קוֹלִ֖י (6963 a; HNcmsc/Sp1cs); שָׁמָ֑עְתָּ (8085; HVqp2ms); אַל (408; HTn); תַּעְלֵ֧ם (5956; HVhj2ms); אָזְנְךָ֛ (241; HNcfsc/Sp2ms); לְרַוְחָתִ֖י (l/7309; HR/Ncfsc/Sp1cs); לְשַׁוְעָתִֽי (l/7775; HR/Ncfsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.57",
+      "verseNumber": 57,
+      "text": "קָרַ֨בְתָּ֙ בְּי֣וֹם אֶקְרָאֶ֔ךָּ אָמַ֖רְתָּ אַל־תִּירָֽא ׃ ס Lematy: קָרַ֨בְתָּ֙ (7126; HVqp2ms); בְּי֣וֹם (b/3117; HR/Ncmsa); אֶקְרָאֶ֔ךָּ (7121; HVqi1cs/Sp2ms); אָמַ֖רְתָּ (559; HVqp2ms); אַל (408; HTn); תִּירָֽא (3372; HVqj2ms)."
+    },
+    {
+      "id": "orig.LAM.3.58",
+      "verseNumber": 58,
+      "text": "רַ֧בְתָּ אֲדֹנָ֛י רִיבֵ֥י נַפְשִׁ֖י גָּאַ֥לְתָּ חַיָּֽי ׃ Lematy: רַ֧בְתָּ (7378; HVqp2ms); אֲדֹנָ֛י (136; HNcmpc/Sp1cs); רִיבֵ֥י (7379; HNcbpc); נַפְשִׁ֖י (5315; HNcbsc/Sp1cs); גָּאַ֥לְתָּ (1350 a; HVqp2ms); חַיָּֽי (2416 e; HNcmpc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.59",
+      "verseNumber": 59,
+      "text": "רָאִ֤יתָה יְהוָה֙ עַוָּ֣תָתִ֔י שָׁפְטָ֖ה מִשְׁפָּטִֽי ׃ Lematy: רָאִ֤יתָה (7200; HVqp2ms); יְהוָה֙ (3068; HNp); עַוָּ֣תָתִ֔י (5792; HNcfsc/Sp1cs); שָׁפְטָ֖ה (8199; HVqv2ms/Sh); מִשְׁפָּטִֽי (4941; HNcmsc/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.60",
+      "verseNumber": 60,
+      "text": "רָאִ֨יתָה֙ כָּל־נִקְמָתָ֔ם כָּל־מַחְשְׁבֹתָ֖ם לִֽי ׃ ס Lematy: רָאִ֨יתָה֙ (7200; HVqp2ms); כָּל (3605; HNcmsc); נִקְמָתָ֔ם (5360; HNcfsc/Sp3mp); כָּל (3605; HNcmsc); מַחְשְׁבֹתָ֖ם (4284; HNcfpc/Sp3mp); לִֽי (l; HR/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.61",
+      "verseNumber": 61,
+      "text": "שָׁמַ֤עְתָּ חֶרְפָּתָם֙ יְהוָ֔ה כָּל־מַחְשְׁבֹתָ֖ם עָלָֽי ׃ Lematy: שָׁמַ֤עְתָּ (8085; HVqp2ms); חֶרְפָּתָם֙ (2781; HNcfsc/Sp3mp); יְהוָ֔ה (3068; HNp); כָּל (3605; HNcmsc); מַחְשְׁבֹתָ֖ם (4284; HNcfpc/Sp3mp); עָלָֽי (5921 a; HR/Sp1cs)."
+    },
+    {
+      "id": "orig.LAM.3.62",
+      "verseNumber": 62,
+      "text": "שִׂפְתֵ֤י קָמַי֙ וְהֶגְיוֹנָ֔ם עָלַ֖י כָּל־הַיּֽוֹם ׃ Lematy: שִׂפְתֵ֤י (8193; HNcfdc); קָמַי֙ (6965 b; HVqrmpc/Sp1cs); וְהֶגְיוֹנָ֔ם (c/1902; HC/Ncmsc/Sp3mp); עָלַ֖י (5921 a; HR/Sp1cs); כָּל (3605; HNcmsc); הַיּֽוֹם (d/3117; HTd/Ncmsa)."
+    },
+    {
+      "id": "orig.LAM.3.63",
+      "verseNumber": 63,
+      "text": "שִׁבְתָּ֤ם וְקִֽימָתָם֙ הַבִּ֔יטָה אֲנִ֖י מַנְגִּינָתָֽם ׃ ס Lematy: שִׁבְתָּ֤ם (3427; HVqc/Sp3mp); וְקִֽימָתָם֙ (c/7012; HC/Ncfsc/Sp3mp); הַבִּ֔יטָה (5027; HVhv2ms/Sh); אֲנִ֖י (589; HPp1cs); מַנְגִּינָתָֽם (4485; HNcfsc/Sp3mp)."
+    },
+    {
+      "id": "orig.LAM.3.64",
+      "verseNumber": 64,
+      "text": "תָּשִׁ֨יב לָהֶ֥ם גְּמ֛וּל יְהוָ֖ה כְּמַעֲשֵׂ֥ה יְדֵיהֶֽם ׃ Lematy: תָּשִׁ֨יב (7725; HVhi2ms); לָהֶ֥ם (l; HR/Sp3mp); גְּמ֛וּל (1576; HNcmsa); יְהוָ֖ה (3068; HNp); כְּמַעֲשֵׂ֥ה (k/4639; HR/Ncmsc); יְדֵיהֶֽם (3027; HNcbdc/Sp3mp)."
+    },
+    {
+      "id": "orig.LAM.3.65",
+      "verseNumber": 65,
+      "text": "תִּתֵּ֤ן לָהֶם֙ מְגִנַּת־לֵ֔ב תַּאֲלָֽתְךָ֖ לָהֶֽם ׃ Lematy: תִּתֵּ֤ן (5414; HVqi2ms); לָהֶם֙ (l; HR/Sp3mp); מְגִנַּת (4044; HNcfsc); לֵ֔ב (3820 a; HNcmsa); תַּאֲלָֽתְךָ֖ (8381; HNcfsc/Sp2ms); לָהֶֽם (l; HR/Sp3mp)."
+    },
+    {
+      "id": "orig.LAM.3.66",
+      "verseNumber": 66,
+      "text": "תִּרְדֹּ֤ף בְּאַף֙ וְתַשְׁמִידֵ֔ם מִתַּ֖חַת שְׁמֵ֥י יְהוָֽה ׃ פ Lematy: תִּרְדֹּ֤ף (7291; HVqi2ms); בְּאַף֙ (b/639; HR/Ncmsa); וְתַשְׁמִידֵ֔ם (c/8045; HC/Vhi2ms/Sp3mp); מִתַּ֖חַת (m/8478; HR/R); שְׁמֵ֥י (8064; HNcmpc); יְהוָֽה (3068; HNp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LAM.3",
+      "title": "Warstwa Głębia",
+      "text": "- אֲנִ֤י הַגֶּ֨בֶר֙ רָאָ֣ה עֳנִ֔י בְּשֵׁ֖בֶט עֶבְרָתֽוֹ ׃ (werset pierwszym) oddano „Ja jestem mężem, który zobaczył ucisk pod rózgą Jego zapalczywości.” — karta decyzji YELLOW poniżej.\n- אוֹתִ֥י נָהַ֛ג וַיֹּלַ֖ךְ חֹ֥שֶׁךְ וְלֹא־אֽוֹר ׃ (werset drugim) oddano „Mnie prowadził i sprawił, że chodziłem w ciemności, a nie w świetle.”.\n- אַ֣ךְ בִּ֥י יָשֻׁ֛ב יַהֲפֹ֥ךְ יָד֖וֹ כָּל־הַיּֽוֹם ׃ ס (werset trzecim) oddano „Zaprawdę przeciw mnie znów obraca swoją rękę cały dzień.”.\n- בִּלָּ֤ה בְשָׂרִי֙ וְעוֹרִ֔י שִׁבַּ֖ר עַצְמוֹתָֽי ׃ (werset czwartym) oddano „Zużył moje ciało i moją skórę, połamał moje kości.”.\n- בָּנָ֥ה עָלַ֛י וַיַּקַּ֖ף רֹ֥אשׁ וּתְלָאָֽה ׃ (werset piątym) oddano „Zbudował przeciw mnie i otoczył mnie goryczą i trudem.” — karta decyzji YELLOW poniżej.\n- בְּמַחֲשַׁכִּ֥ים הוֹשִׁיבַ֖נִי כְּמֵתֵ֥י עוֹלָֽם ׃ ס (werset szóstym) oddano „Osadził mnie w ciemnościach jak zmarłych od dawna.”.\n- גָּדַ֧ר בַּעֲדִ֛י וְלֹ֥א אֵצֵ֖א הִכְבִּ֥יד נְחָשְׁתִּֽי ׃ (werset siódmym) oddano „Ogrodził mnie, abym nie wyszedł; uczynił ciężkim mój miedziany łańcuch.”.\n- גַּ֣ם כִּ֤י אֶזְעַק֙ וַאֲשַׁוֵּ֔עַ שָׂתַ֖ם תְּפִלָּתִֽי ׃ (werset ósmym) oddano „Także gdy wołam i krzyczę o pomoc, zagradza moją modlitwę.”.\n- גָּדַ֤ר דְּרָכַי֙ בְּגָזִ֔ית נְתִיבֹתַ֖י עִוָּֽה ׃ ס (werset dziewiątym) oddano „Ogrodził moje drogi ciosanym kamieniem, pokrzywił moje ścieżki.”.\n- דֹּ֣ב אֹרֵ֥ב הוּא֙ לִ֔י [ketiw: אריה] אֲרִ֖י בְּמִסְתָּרִֽים ׃ (werset dziesiątym) oddano „Niedźwiedź czyhający jest dla mnie, lew w ukryciach.” — karta decyzji YELLOW poniżej.\n- דְּרָכַ֥י סוֹרֵ֛ר וַֽיְפַשְּׁחֵ֖נִי שָׂמַ֥נִי שֹׁמֵֽם ׃ (werset jedenastym) oddano „Moje drogi zawrócił i rozszarpał mnie, uczynił mnie opustoszeniem.” — karta decyzji YELLOW poniżej.\n- דָּרַ֤ךְ קַשְׁתוֹ֙ וַיַּצִּיבֵ֔נִי כַּמַּטָּרָ֖א לַחֵֽץ ׃ ס (werset dwunastym) oddano „Napiął swój łuk i postawił mnie jak cel dla strzały.”.\n- הֵבִיא֙ בְּכִלְיוֹתָ֔י בְּנֵ֖י אַשְׁפָּתֽוֹ ׃ (werset trzynastym) oddano „Wprowadził w moje nerki synów swojego kołczanu.”.\n- הָיִ֤יתִי שְּׂחֹק֙ לְכָל־עַמִּ֔י נְגִינָתָ֖ם כָּל־הַיּֽוֹם ׃ (werset czternastym) oddano „Stałem się pośmiewiskiem dla całego mojego ludu, ich pieśnią cały dzień.”.\n- הִשְׂבִּיעַ֥נִי בַמְּרוֹרִ֖ים הִרְוַ֥נִי לַעֲנָֽה ׃ ס (werset piętnastym) oddano „Nasycił mnie goryczami, upoił mnie piołunem.”.\n- וַיַּגְרֵ֤ס בֶּֽחָצָץ֙ שִׁנָּ֔י הִכְפִּישַׁ֖נִי בָּאֵֽפֶר ׃ (werset szesnastym) oddano „I skruszył żwirem moje zęby, przycisnął mnie do popiołu.”.\n- וַתִּזְנַ֧ח מִשָּׁל֛וֹם נַפְשִׁ֖י נָשִׁ֥יתִי טוֹבָֽה ׃ (werset siedemnastym) oddano „I moja dusza oddaliła się od pokoju; zapomniałem o dobru.”.\n- וָאֹמַר֙ אָבַ֣ד נִצְחִ֔י וְתוֹחַלְתִּ֖י מֵיְהוָֽה ׃ ס (werset osiemnastym) oddano „I powiedziałem: Zginęła moja siła i moja nadzieja od PANA.” — karta decyzji YELLOW poniżej.\n- זְכָר־עָנְיִ֥י וּמְרוּדִ֖י לַעֲנָ֥ה וָרֹֽאשׁ ׃ (werset dziewiętnastym) oddano „Pamiętaj mój ucisk i moją tułaczkę, piołun i gorycz.” — karta decyzji YELLOW poniżej.\n- זָכ֣וֹר תִּזְכּ֔וֹר [ketiw: ותשיח] וְתָשׁ֥וֹחַ עָלַ֖י נַפְשִֽׁי ׃ (werset dwudziestym) oddano „Zaprawdę pamięta i ugina się we mnie moja dusza.” — karta decyzji YELLOW poniżej.\n- זֹ֛את אָשִׁ֥יב אֶל־לִבִּ֖י עַל־כֵּ֥ן אוֹחִֽיל ׃ ס (werset dwudziestym pierwszym) oddano „To przywracam do mojego serca, dlatego mam nadzieję.”.\n- חַֽסְדֵ֤י יְהוָה֙ כִּ֣י לֹא־תָ֔מְנוּ כִּ֥י לֹא־כָל֖וּ רַחֲמָֽיו ׃ (werset dwudziestym drugim) oddano „Łaski PANA — zaprawdę nie skończyliśmy się, zaprawdę nie ustały Jego miłosierdzia.” — karta decyzji YELLOW poniżej.\n- חֲדָשִׁים֙ לַבְּקָרִ֔ים רַבָּ֖ה אֱמוּנָתֶֽךָ ׃ (werset dwudziestym trzecim) oddano „Nowe każdego ranka; wielka jest Twoja wierność.”.\n- חֶלְקִ֤י יְהוָה֙ אָמְרָ֣ה נַפְשִׁ֔י עַל־כֵּ֖ן אוֹחִ֥יל לֽוֹ ׃ ס (werset dwudziestym czwartym) oddano „PAN jest moim działem, mówi moja dusza, dlatego mam w Nim nadzieję.”.\n- ט֤וֹב יְהוָה֙ לְקוָֹ֔ו לְנֶ֖פֶשׁ תִּדְרְשֶֽׁנּוּ ׃ (werset dwudziestym piątym) oddano „Dobry jest PAN dla tych, którzy Go oczekują, dla duszy, która Go szuka.”.\n- ט֤וֹב וְיָחִיל֙ וְדוּמָ֔ם לִתְשׁוּעַ֖ת יְהוָֽה ׃ (werset dwudziestym szóstym) oddano „Dobrze jest czekać w milczeniu na zbawienie PANA.”.\n- ט֣וֹב לַגֶּ֔בֶר כִּֽי־יִשָּׂ֥א עֹ֖ל בִּנְעוּרָֽיו ׃ ס (werset dwudziestym siódmym) oddano „Dobrze jest mężowi, gdy nosi jarzmo w swojej młodości.”.\n- יֵשֵׁ֤ב בָּדָד֙ וְיִדֹּ֔ם כִּ֥י נָטַ֖ל עָלָֽיו ׃ (werset dwudziestym ósmym) oddano „Niech siedzi samotnie i milczy, bo nałożył je na niego.”.\n- יִתֵּ֤ן בֶּֽעָפָר֙ פִּ֔יהוּ אוּלַ֖י יֵ֥שׁ תִּקְוָֽה ׃ (werset dwudziestym dziewiątym) oddano „Niech włoży swoje usta w proch; może jest nadzieja.”.\n- יִתֵּ֧ן לְמַכֵּ֛הוּ לֶ֖חִי יִשְׂבַּ֥ע בְּחֶרְפָּֽה ׃ ס (werset trzydziestym) oddano „Niech nadstawi policzek temu, kto go bije; niech nasyci się hańbą.”.\n- כִּ֣י לֹ֥א יִזְנַ֛ח לְעוֹלָ֖ם אֲדֹנָֽי ׃ (werset trzydziestym pierwszym) oddano „Bo Pan nie odrzuca na wieki.” — karta decyzji YELLOW poniżej.\n- כִּ֣י אִם־הוֹגָ֔ה וְרִחַ֖ם כְּרֹ֥ב [ketiw: חסדו] חֲסָדָֽיו ׃ (werset trzydziestym drugim) oddano „Bo jeśli zasmuca, to okazuje miłosierdzie według mnóstwa swoich łask.” — karta decyzji YELLOW poniżej.\n- כִּ֣י לֹ֤א עִנָּה֙ מִלִּבּ֔וֹ וַיַּגֶּ֖ה בְנֵי־אִֽישׁ ׃ ס (werset trzydziestym trzecim) oddano „Bo nie z serca uciska i zasmuca synów człowieka.”.\n- לְדַכֵּא֙ תַּ֣חַת רַגְלָ֔יו כֹּ֖ל אֲסִ֥ירֵי אָֽרֶץ ׃ (werset trzydziestym czwartym) oddano „Aby miażdżyć pod swoimi stopami wszystkich więźniów ziemi,”.\n- לְהַטּוֹת֙ מִשְׁפַּט־גָּ֔בֶר נֶ֖גֶד פְּנֵ֥י עֶלְיֽוֹן ׃ (werset trzydziestym piątym) oddano „aby naginać prawo męża przed obliczem Najwyższego,”.\n- לְעַוֵּ֤ת אָדָם֙ בְּרִיב֔וֹ אֲדֹנָ֖י לֹ֥א רָאָֽה ׃ ס (werset trzydziestym szóstym) oddano „aby krzywdzić człowieka w jego sprawie — Pan tego nie widzi.” — karta decyzji YELLOW poniżej.\n- מִ֣י זֶ֤ה אָמַר֙ וַתֶּ֔הִי אֲדֹנָ֖י לֹ֥א צִוָּֽה ׃ (werset trzydziestym siódmym) oddano „Kto to powiedział i stało się, jeśli Pan nie nakazał?”.\n- מִפִּ֤י עֶלְיוֹן֙ לֹ֣א תֵצֵ֔א הָרָע֖וֹת וְהַטּֽוֹב ׃ (werset trzydziestym ósmym) oddano „Czy z ust Najwyższego nie wychodzą nieszczęścia i dobro?”.\n- מַה־יִּתְאוֹנֵן֙ אָדָ֣ם חָ֔י גֶּ֖בֶר עַל־[ketiw: חטאו] חֲטָאָֽיו ׃ ס (werset trzydziestym dziewiątym) oddano „Dlaczego skarży się człowiek żyjący, mąż z powodu swoich grzechów?” — karta decyzji YELLOW poniżej.\n- נַחְפְּשָׂ֤ה דְרָכֵ֨ינוּ֙ וְֽנַחְקֹ֔רָה וְנָשׁ֖וּבָה עַד־יְהוָֽה ׃ (werset czterdziestym) oddano „Badajmy nasze drogi i doświadczajmy, i wróćmy do PANA.”.\n- נִשָּׂ֤א לְבָבֵ֨נוּ֙ אֶל־כַּפָּ֔יִם אֶל־אֵ֖ל בַּשָּׁמָֽיִם ׃ (werset czterdziestym pierwszym) oddano „Podnieśmy nasze serca wraz z dłońmi do Boga w niebiosach.” — karta decyzji YELLOW poniżej.\n- נַ֤חְנוּ פָשַׁ֨עְנוּ֙ וּמָרִ֔ינוּ אַתָּ֖ה לֹ֥א סָלָֽחְתָּ ׃ ס (werset czterdziestym drugim) oddano „My zgrzeszyliśmy i zbuntowaliśmy się; Ty nie przebaczyłeś.”.\n- סַכֹּ֤תָה בָאַף֙ וַֽתִּרְדְּפֵ֔נוּ הָרַ֖גְתָּ לֹ֥א חָמָֽלְתָּ ׃ (werset czterdziestym trzecim) oddano „Okryłeś się gniewem i prześladowałeś nas, zabiłeś, nie oszczędziłeś.”.\n- סַכּ֤וֹתָה בֶֽעָנָן֙ לָ֔ךְ מֵעֲב֖וֹר תְּפִלָּֽה ׃ (werset czterdziestym czwartym) oddano „Okryłeś się chmurą, aby modlitwa nie przeszła.”.\n- סְחִ֧י וּמָא֛וֹס תְּשִׂימֵ֖נוּ בְּקֶ֥רֶב הָעַמִּֽים ׃ ס (werset czterdziestym piątym) oddano „Uczyniłeś nas śmieciem i odrazą pośród ludów.”.\n- פָּצ֥וּ עָלֵ֛ינוּ פִּיהֶ֖ם כָּל־אֹיְבֵֽינוּ ׃ (werset czterdziestym szóstym) oddano „Otworzyli na nas swoje usta wszyscy nasi wrogowie.”.\n- פַּ֧חַד וָפַ֛חַת הָ֥יָה לָ֖נוּ הַשֵּׁ֥את וְהַשָּֽׁבֶר ׃ (werset czterdziestym siódmym) oddano „Strach i dół były dla nas, spustoszenie i złamanie.”.\n- פַּלְגֵי־מַ֨יִם֙ תֵּרַ֣ד עֵינִ֔י עַל־שֶׁ֖בֶר בַּת־עַמִּֽי ׃ ס (werset czterdziestym ósmym) oddano „Strumienie wód spływają z mojego oka z powodu złamania córki mojego ludu.”.\n- עֵינִ֧י נִגְּרָ֛ה וְלֹ֥א תִדְמֶ֖ה מֵאֵ֥ין הֲפֻגֽוֹת ׃ (werset czterdziestym dziewiątym) oddano „Moje oko płynie i nie milknie, bez wytchnienia,”.\n- עַד־יַשְׁקִ֣יף וְיֵ֔רֶא יְהוָ֖ה מִשָּׁמָֽיִם ׃ (werset pięćdziesiątym) oddano „aż PAN spojrzy i zobaczy z niebios.”.\n- עֵינִי֙ עֽוֹלְלָ֣ה לְנַפְשִׁ֔י מִכֹּ֖ל בְּנ֥וֹת עִירִֽי ׃ ס (werset pięćdziesiątym pierwszym) oddano „Moje oko zadaje ból mojej duszy z powodu wszystkich córek mojego miasta.”.\n- צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם ׃ (werset pięćdziesiątym drugim) oddano „Polowali na mnie jak na ptaka moi wrogowie bez powodu.”.\n- צָֽמְת֤וּ בַבּוֹר֙ חַיָּ֔י וַיַּדּוּ־אֶ֖בֶן בִּֽי ׃ (werset pięćdziesiątym trzecim) oddano „Zniszczyli w dole moje życie i rzucili na mnie kamień.”.\n- צָֽפוּ־מַ֥יִם עַל־רֹאשִׁ֖י אָמַ֥רְתִּי נִגְזָֽרְתִּי ׃ ס (werset pięćdziesiątym czwartym) oddano „Wody popłynęły nad moją głową; powiedziałem: Jestem odcięty.”.\n- קָרָ֤אתִי שִׁמְךָ֙ יְהוָ֔ה מִבּ֖וֹר תַּחְתִּיּֽוֹת ׃ (werset pięćdziesiątym piątym) oddano „Wzywałem Twojego imienia, PANIE, z najgłębszego dołu.”.\n- קוֹלִ֖י שָׁמָ֑עְתָּ אַל־תַּעְלֵ֧ם אָזְנְךָ֛ לְרַוְחָתִ֖י לְשַׁוְעָתִֽי ׃ (werset pięćdziesiątym szóstym) oddano „Usłyszałeś mój głos: Nie zakrywaj swojego ucha przed moją ulgą, przed moim wołaniem o pomoc.”.\n- קָרַ֨בְתָּ֙ בְּי֣וֹם אֶקְרָאֶ֔ךָּ אָמַ֖רְתָּ אַל־תִּירָֽא ׃ ס (werset pięćdziesiątym siódmym) oddano „Przybliżyłeś się w dniu, gdy Cię wzywałem; powiedziałeś: Nie bój się.”.\n- רַ֧בְתָּ אֲדֹנָ֛י רִיבֵ֥י נַפְשִׁ֖י גָּאַ֥לְתָּ חַיָּֽי ׃ (werset pięćdziesiątym ósmym) oddano „Prowadziłeś, Panie, sprawy mojej duszy; wykupiłeś moje życie.”.\n- רָאִ֤יתָה יְהוָה֙ עַוָּ֣תָתִ֔י שָׁפְטָ֖ה מִשְׁפָּטִֽי ׃ (werset pięćdziesiątym dziewiątym) oddano „Zobaczyłeś, PANIE, moją krzywdę; osądź moją sprawę.”.\n- רָאִ֨יתָה֙ כָּל־נִקְמָתָ֔ם כָּל־מַחְשְׁבֹתָ֖ם לִֽי ׃ ס (werset sześćdziesiątym) oddano „Zobaczyłeś całą ich pomstę, wszystkie ich zamysły przeciw mnie.”.\n- שָׁמַ֤עְתָּ חֶרְפָּתָם֙ יְהוָ֔ה כָּל־מַחְשְׁבֹתָ֖ם עָלָֽי ׃ (werset sześćdziesiątym pierwszym) oddano „Usłyszałeś ich hańbę, PANIE, wszystkie ich zamysły przeciw mnie,”.\n- שִׂפְתֵ֤י קָמַי֙ וְהֶגְיוֹנָ֔ם עָלַ֖י כָּל־הַיּֽוֹם ׃ (werset sześćdziesiątym drugim) oddano „wargi powstających przeciw mnie i ich szept przeciw mnie cały dzień.”.\n- שִׁבְתָּ֤ם וְקִֽימָתָם֙ הַבִּ֔יטָה אֲנִ֖י מַנְגִּינָתָֽם ׃ ס (werset sześćdziesiątym trzecim) oddano „Spójrz na ich siedzenie i ich wstawanie; ja jestem ich pieśnią.”.\n- תָּשִׁ֨יב לָהֶ֥ם גְּמ֛וּל יְהוָ֖ה כְּמַעֲשֵׂ֥ה יְדֵיהֶֽם ׃ (werset sześćdziesiątym czwartym) oddano „Oddasz im zapłatę, PANIE, według dzieła ich rąk.”.\n- תִּתֵּ֤ן לָהֶם֙ מְגִנַּת־לֵ֔ב תַּאֲלָֽתְךָ֖ לָהֶֽם ׃ (werset sześćdziesiątym piątym) oddano „Dasz im zatwardziałość serca, Twoje przekleństwo na nich.” — karta decyzji YELLOW poniżej.\n- תִּרְדֹּ֤ף בְּאַף֙ וְתַשְׁמִידֵ֔ם מִתַּ֖חַת שְׁמֵ֥י יְהוָֽה ׃ פ (werset sześćdziesiątym szóstym) oddano „Będziesz ich prześladował w gniewie i wytępisz ich spod niebios PANA.”.\n- Imię JHWH imię JHWH (lemat Strong 3068) występuje dwanaście razy — oddano je jako PAN; אֲדֹנָי (lemat Strong 136) występuje cztery razy — oddano je jako Pan. חֶסֶד (lemat Strong 2617) występuje dwa razy w odczycie qere: werset dwudziesty drugi (חַסְדֵי, liczba mnoga w stanie sprzężonym) i werset trzydziesty drugi (qere חֲסָדָיו, liczba mnoga z zaimkiem; ketiw חסדו, liczba pojedyncza) — każde wystąpienie ma osobną kartę YELLOW. אַשְׁרֵי nie występuje (lemat Strong 835). Cztery miejsca ketiw/qere: werset dziesiąty (ketiw אריה, qere אֲרִי), werset dwudziesty (ketiw ותשיח, qere וְתָשׁוֹחַ), werset trzydziesty drugi (ketiw חסדו, qere חֲסָדָיו) i werset trzydziesty dziewiąty (ketiw חטאו, qere חֲטָאָיו) — Przekład za qere.\n- Akrostych: rozdział jest akrostychem potrójnym — każda litera alfabetu hebrajskiego od alef do taw rozpoczyna trzy kolejne wersety (od אֲנִי w wersecie pierwszym do תִּרְדֹּף w wersecie sześćdziesiątym szóstym), przy czym litera pe rozpoczyna wersety czterdziesty szósty do czterdziestego ósmego (פָּצוּ, פַּחַד, פַּלְגֵי), a litera ajin wersety czterdziesty dziewiąty do pięćdziesiątego pierwszego (עֵינִי, עַד, עֵינִי); w Przekładzie akrostychu nie odtwarzano, odnotowano go tutaj i na karcie decyzji, bez rozstrzygania autorstwa księgi poza tekstem.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — akrostych potrójny, pe przed ajin (cały rozdział)\nPropozycja: akrostych odnotowany w metryce i Głębi, w Przekładzie nieodtwarzany (rekomenduję). Alternatywa: próba odtworzenia akrostychu w języku polskim. Uzasadnienie: każda litera alfabetu hebrajskiego od alef do taw rozpoczyna trzy kolejne wersety, przy czym litera pe (wersety czterdziesty szósty do czterdziestego ósmego) poprzedza literę ajin (wersety czterdziesty dziewiąty do pięćdziesiątego pierwszego); autorstwa księgi nie rozstrzygano poza tekstem rozdziału, w którym autor nie jest nazwany. Status: YELLOW.\n\n### YELLOW 2 — mąż, który zobaczył ucisk (werset pierwszym)\nPropozycja: „Ja jestem mężem, który zobaczył ucisk pod rózgą Jego zapalczywości” (rekomenduję). Alternatywa: „Ja jestem człowiekiem, który zobaczył ucisk”. Uzasadnienie: אֲנִי הַגֶּבֶר רָאָה עֳנִי בְּשֵׁבֶט עֶבְרָתוֹ — podmiot mówiący w pierwszej osobie i obraz rózgi zachowane bez nazywania mówiącego poza tekstem. Status: YELLOW.\n\n### YELLOW 3 — Pan a PAN: אֲדֹנָי (wersety trzydziestym pierwszym, trzydziestym szóstym, trzydziestym siódmym i pięćdziesiątym ósmym)\nPropozycja: אֲדֹנָי oddano jako „Pan”, w odróżnieniu od JHWH oddawanego jako „PAN” (rekomenduję). Alternatywa: „PAN” także dla אֲדֹנָי. Uzasadnienie: imię JHWH (lemat Strong 3068) występuje dwanaście razy, a אֲדֹנָי (lemat Strong 136) cztery razy; rozróżnienie zapisu do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 4 — gorycz i trud; piołun i gorycz (wersety piątym i dziewiętnastym)\nPropozycja: „otoczył mnie goryczą i trudem” oraz „Pamiętaj mój ucisk i moją tułaczkę, piołun i gorycz” (rekomenduję). Alternatywa: „trucizną i trudem” oraz „piołun i truciznę”. Uzasadnienie: בָּנָה עָלַי וַיַּקַּף רֹאשׁ וּתְלָאָה oraz לַעֲנָה וָרֹאשׁ — słowo רֹאשׁ w tych miejscach oddano jako „gorycz”, wybór do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 5 — lew w ukryciach; ketiw/qere (werset dziesiątym)\nPropozycja: „Niedźwiedź czyhający jest dla mnie, lew w ukryciach” (za qere אֲרִי) (rekomenduję). Alternatywa: za ketiw אריה: „lew” w pełniejszej formie zapisu, bez zmiany sensu. Uzasadnienie: ketiw אריה wobec qere אֲרִי בְּמִסְתָּרִים; Przekład za qere, obrazy niedźwiedzia i lwa zachowane. Status: YELLOW.\n\n### YELLOW 6 — moje drogi zawrócił i rozszarpał mnie (werset jedenastym)\nPropozycja: „Moje drogi zawrócił i rozszarpał mnie, uczynił mnie opustoszeniem” (rekomenduję). Alternatywa: „Zawrócił mnie z moich dróg i rozszarpał mnie”. Uzasadnienie: דְּרָכַי סוֹרֵר וַיְפַשְּׁחֵנִי שָׂמַנִי שֹׁמֵם — podmiot działający i obraz opustoszenia zachowane bez dopisywania. Status: YELLOW.\n\n### YELLOW 7 — zginęła moja siła i moja nadzieja (werset osiemnastym)\nPropozycja: „I powiedziałem: Zginęła moja siła i moja nadzieja od PANA” (rekomenduję). Alternatywa: „Zginęło moje zwycięstwo i moja nadzieja od PANA”. Uzasadnienie: וָאֹמַר אָבַד נִצְחִי וְתוֹחַלְתִּי מֵיְהוָה — słowo נִצְחִי oddano jako „moja siła”, wybór do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 8 — ugina się we mnie moja dusza; ketiw/qere (werset dwudziestym)\nPropozycja: „Zaprawdę pamięta i ugina się we mnie moja dusza” (za qere וְתָשׁוֹחַ) (rekomenduję). Alternatywa: za ketiw ותשיח: „i rozmyśla we mnie moja dusza”. Uzasadnienie: ketiw ותשיח wobec qere וְתָשׁוֹחַ עָלַי נַפְשִׁי; Przekład za qere, przejście do nadziei w wersecie dwudziestym pierwszym zachowane. Status: YELLOW.\n\n### YELLOW 9 — חֶסֶד — łaski PANA (werset dwudziestym drugim)\nPropozycja: „Łaski PANA — zaprawdę nie skończyliśmy się, zaprawdę nie ustały Jego miłosierdzia” (rekomenduję). Alternatywa: „Dzięki łaskom PANA nie zostaliśmy wytępieni, bo nie ustały Jego miłosierdzia”. Uzasadnienie: חַסְדֵי יְהוָה כִּי לֹא־תָמְנוּ כִּי לֹא־כָלוּ רַחֲמָיו — חֶסֶד (lemat Strong 2617) występuje tu w liczbie mnogiej w stanie sprzężonym (חַסְדֵי); osobna karta dla tego wystąpienia, bez rozstrzygania doktrynalnego poza tekstem. Status: YELLOW.\n\n### YELLOW 10 — חֶסֶד — mnóstwo Jego łask; ketiw/qere (werset trzydziestym drugim)\nPropozycja: „Bo jeśli zasmuca, to okazuje miłosierdzie według mnóstwa swoich łask” (za qere חֲסָדָיו) (rekomenduję). Alternatywa: za ketiw חסדו: „według mnóstwa swojej łaski”. Uzasadnienie: כִּי אִם־הוֹגָה וְרִחַם כְּרֹב חֲסָדָיו — חֶסֶד (lemat Strong 2617) występuje tu w liczbie mnogiej z zaimkiem (qere חֲסָדָיו), ketiw חסדו w liczbie pojedynczej odnotowane; osobna karta dla tego wystąpienia, Przekład za qere. Status: YELLOW.\n\n### YELLOW 11 — Pan tego nie widzi (werset trzydziestym szóstym)\nPropozycja: „aby krzywdzić człowieka w jego sprawie — Pan tego nie widzi” (rekomenduję). Alternatywa: „czy Pan tego nie widzi?” albo „Pan tego nie pochwala”. Uzasadnienie: לְעַוֵּת אָדָם בְּרִיבוֹ אֲדֹנָי לֹא רָאָה — zdanie z negacją bez znaku zapytania w tekście hebrajskim; czy czytać je jako stwierdzenie, pytanie czy zaprzeczenie pochwały, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 12 — z powodu swoich grzechów; ketiw/qere (werset trzydziestym dziewiątym)\nPropozycja: „Dlaczego skarży się człowiek żyjący, mąż z powodu swoich grzechów?” (za qere חֲטָאָיו) (rekomenduję). Alternatywa: za ketiw חטאו: „z powodu swojego grzechu”. Uzasadnienie: מַה־יִּתְאוֹנֵן אָדָם חָי גֶּבֶר עַל־חֲטָאָיו; ketiw חטאו odnotowane, Przekład za qere, pytanie zachowane. Status: YELLOW.\n\n### YELLOW 13 — do Boga w niebiosach: אֵל (werset czterdziestym pierwszym)\nPropozycja: „Podnieśmy nasze serca wraz z dłońmi do Boga w niebiosach” (rekomenduję). Alternatywa: „do El w niebiosach”. Uzasadnienie: נִשָּׂא לְבָבֵנוּ אֶל־כַּפָּיִם אֶל־אֵל בַּשָּׁמָיִם — אֵל (lemat Strong 410) oddano jako „Bóg”, wybór do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 14 — zatwardziałość serca (werset sześćdziesiątym piątym)\nPropozycja: „Dasz im zatwardziałość serca, Twoje przekleństwo na nich” (rekomenduję). Alternatywa: „Dasz im zasłonę na serce”. Uzasadnienie: תִּתֵּן לָהֶם מְגִנַּת־לֵב תַּאֲלָתְךָ לָהֶם — obraz serca i przekleństwa zachowany bez dopisywania, prośba o sąd pozostawiona w brzmieniu tekstu. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LAM.3",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nMąż z tego rozdziału mówi najpierw o ciemności, zagrodzonej modlitwie i zębach skruszonych żwirem, a potem — nie zaprzeczając bólowi — przywraca do serca jedno zdanie: „Łaski PANA — zaprawdę nie skończyliśmy się”, i „wielka jest Twoja wierność”. Nadzieja rodzi się tu pośrodku lamentu, a końcem jest wołanie z dołu i odpowiedź: „Nie bój się”.\n\nPytania: Co przywracam do swojego serca, gdy moja dusza ugina się we mnie? Czy umiem czekać w milczeniu na zbawienie PANA i jednocześnie wołać do Niego z dołu?\n\nGest na dziś: zapisz dziś jedno zdanie o wierności PANA i wróć do niego wieczorem, tak jak mówiący przywraca je do serca.\n\nModlitwa: PANIE, wielka jest Twoja wierność; bądź moim działem, usłysz mój głos z dołu i powiedz mojej duszy: Nie bój się. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
