@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 47",
   "expectedVerseCount": 15,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.56.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA40-ISA49"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/47/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/47/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Zejdź i siadaj w prochu",
+      "title": "Zejdź i siadaj w prochu, córko Babilonu",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Nie okazałaś miłosierdzia",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Ja jestem i nie ma nikogo oprócz mnie",
+      "startVerse": 8,
+      "endVerse": 11
+    },
+    {
+      "title": "Stań przy swoich zaklęciach",
+      "startVerse": 12,
       "endVerse": 15
     }
   ],
@@ -156,91 +171,91 @@
     {
       "id": "orig.ISA.47.1",
       "verseNumber": 1,
-      "text": "רְדִי וּשְׁבִי עַל עָפָר בְּתוּלַת בַּת בָּבֶל שְׁבִי לָאָרֶץ אֵין כִּסֵּא בַּת כַּשְׂדִּים כִּי לֹא תוֹסִיפִי יִקְרְאוּ לָךְ רַכָּה וַעֲנֻגָּה ׃"
+      "text": "רְדִ֣י ׀ וּשְׁבִ֣י עַל־עָפָ֗ר בְּתוּלַת֙ בַּת־בָּבֶ֔ל שְׁבִי־לָאָ֥רֶץ אֵין־כִּסֵּ֖א בַּת־כַּשְׂדִּ֑ים כִּ֣י לֹ֤א תוֹסִ֨יפִי֙ יִקְרְאוּ־לָ֔ךְ רַכָּ֖ה וַעֲנֻגָּֽה ׃ Lematy: רְדִ֣י (3381; HVqv2fs); וּשְׁבִ֣י (c/3427; HC/Vqv2fs); עַל (5921 a; HR); עָפָ֗ר (6083; HNcmsa); בְּתוּלַת֙ (1330; HNcfsc); בַּת (1323; HNcfsc); בָּבֶ֔ל (894; HNp); שְׁבִי (3427; HVqv2fs); לָאָ֥רֶץ (l/776; HRd/Ncbsa); אֵין (369; HTn); כִּסֵּ֖א (3678; HNcmsa); בַּת (1323; HNcfsc); כַּשְׂדִּ֑ים (3778; HNp); כִּ֣י (3588 a; HC); לֹ֤א (3808; HTn); תוֹסִ֨יפִי֙ (3254; HVhi2fs); יִקְרְאוּ (7121; HVqi3mp); לָ֔ךְ (l; HR/Sp2fs); רַכָּ֖ה (7390; HAafsa); וַעֲנֻגָּֽה (c/6028; HC/Aafsa)."
     },
     {
       "id": "orig.ISA.47.2",
       "verseNumber": 2,
-      "text": "קְחִי רֵחַיִם וְטַחֲנִי קָמַח גַּלִּי צַמָּתֵךְ חֶשְׂפִּי שֹׁבֶל גַּלִּי שׁוֹק עִבְרִי נְהָרוֹת ׃"
+      "text": "קְחִ֥י רֵחַ֖יִם וְטַ֣חֲנִי קָ֑מַח גַּלִּ֨י צַמָּתֵ֧ךְ חֶשְׂפִּי־שֹׁ֛בֶל גַּלִּי־שׁ֖וֹק עִבְרִ֥י נְהָרֽוֹת ׃ Lematy: קְחִ֥י (3947; HVqv2fs); רֵחַ֖יִם (7347; HNcmda); וְטַ֣חֲנִי (c/2912; HC/Vqv2fs); קָ֑מַח (7058; HNcmsa); גַּלִּ֨י (1540; HVpv2fs); צַמָּתֵ֧ךְ (6777; HNcfsc/Sp2fs); חֶשְׂפִּי (2834; HVqv2fs); שֹׁ֛בֶל (7640; HNcmsa); גַּלִּי (1540; HVpv2fs); שׁ֖וֹק (7785; HNcfsa); עִבְרִ֥י (5674 a; HVqv2fs); נְהָרֽוֹת (5104; HNcmpa)."
     },
     {
       "id": "orig.ISA.47.3",
       "verseNumber": 3,
-      "text": "תִּגָּל עֶרְוָתֵךְ גַּם תֵּרָאֶה חֶרְפָּתֵךְ נָקָם אֶקָּח וְלֹא אֶפְגַּע אָדָם ׃"
+      "text": "תִּגָּל֙ עֶרְוָתֵ֔ךְ גַּ֥ם תֵּרָאֶ֖ה חֶרְפָּתֵ֑ךְ נָקָ֣ם אֶקָּ֔ח וְלֹ֥א אֶפְגַּ֖ע אָדָֽם ׃ ס Lematy: תִּגָּל֙ (1540; HVNi3fs); עֶרְוָתֵ֔ךְ (6172; HNcfsc/Sp2fs); גַּ֥ם (1571; HTa); תֵּרָאֶ֖ה (7200; HVNi3fs); חֶרְפָּתֵ֑ךְ (2781; HNcfsc/Sp2fs); נָקָ֣ם (5359; HNcmsa); אֶקָּ֔ח (3947; HVqi1cs); וְלֹ֥א (c/3808; HC/Tn); אֶפְגַּ֖ע (6293; HVqi1cs); אָדָֽם (120; HNcmsa)."
     },
     {
       "id": "orig.ISA.47.4",
       "verseNumber": 4,
-      "text": "גֹּאֲלֵנוּ יְהוָה צְבָאוֹת שְׁמוֹ קְדוֹשׁ יִשְׂרָאֵל ׃"
+      "text": "גֹּאֲלֵ֕נוּ יְהוָ֥ה צְבָא֖וֹת שְׁמ֑וֹ קְד֖וֹשׁ יִשְׂרָאֵֽל ׃ Lematy: גֹּאֲלֵ֕נוּ (1350 a; HVqrmsc/Sp1cp); יְהוָ֥ה (3068; HNp); צְבָא֖וֹת (6635 b; HNcbpa); שְׁמ֑וֹ (8034; HNcmsc/Sp3ms); קְד֖וֹשׁ (6918; HAamsc); יִשְׂרָאֵֽל (3478; HNp)."
     },
     {
       "id": "orig.ISA.47.5",
       "verseNumber": 5,
-      "text": "שְׁבִי דוּמָם וּבֹאִי בַחֹשֶׁךְ בַּת כַּשְׂדִּים כִּי לֹא תוֹסִיפִי יִקְרְאוּ לָךְ גְּבֶרֶת מַמְלָכוֹת ׃"
+      "text": "שְׁבִ֥י דוּמָ֛ם וּבֹ֥אִי בַחֹ֖שֶׁךְ בַּת־כַּשְׂדִּ֑ים כִּ֣י לֹ֤א תוֹסִ֨יפִי֙ יִקְרְאוּ־לָ֔ךְ גְּבֶ֖רֶת מַמְלָכֽוֹת ׃ Lematy: שְׁבִ֥י (3427; HVqv2fs); דוּמָ֛ם (1748; HD); וּבֹ֥אִי (c/935; HC/Vqv2fs); בַחֹ֖שֶׁךְ (b/2822; HRd/Ncmsa); בַּת (1323; HNcfsc); כַּשְׂדִּ֑ים (3778; HNp); כִּ֣י (3588 a; HC); לֹ֤א (3808; HTn); תוֹסִ֨יפִי֙ (3254; HVhi2fs); יִקְרְאוּ (7121; HVqi3mp); לָ֔ךְ (l; HR/Sp2fs); גְּבֶ֖רֶת (1404; HNcfsc); מַמְלָכֽוֹת (4467; HNcfpa)."
     },
     {
       "id": "orig.ISA.47.6",
       "verseNumber": 6,
-      "text": "קָצַפְתִּי עַל עַמִּי חִלַּלְתִּי נַחֲלָתִי וָאֶתְּנֵם בְּיָדֵךְ לֹא שַׂמְתְּ לָהֶם רַחֲמִים עַל זָקֵן הִכְבַּדְתְּ עֻלֵּךְ מְאֹד ׃"
+      "text": "קָצַ֣פְתִּי עַל־עַמִּ֗י חִלַּ֨לְתִּי֙ נַחֲלָתִ֔י וָאֶתְּנֵ֖ם בְּיָדֵ֑ךְ לֹא־שַׂ֤מְתְּ לָהֶם֙ רַחֲמִ֔ים עַל־זָקֵ֕ן הִכְבַּ֥דְתְּ עֻלֵּ֖ךְ מְאֹֽד ׃ Lematy: קָצַ֣פְתִּי (7107; HVqp1cs); עַל (5921 a; HR); עַמִּ֗י (5971 a; HNcmsc/Sp1cs); חִלַּ֨לְתִּי֙ (2490 c; HVpp1cs); נַחֲלָתִ֔י (5159; HNcfsc/Sp1cs); וָאֶתְּנֵ֖ם (c/5414; HC/Vqw1cs/Sp3mp); בְּיָדֵ֑ךְ (b/3027; HR/Ncbsc/Sp2fs); לֹא (3808; HTn); שַׂ֤מְתְּ (7760 a; HVqp2fs); לָהֶם֙ (l; HR/Sp3mp); רַחֲמִ֔ים (7356 b; HNcmpa); עַל (5921 a; HR); זָקֵ֕ן (2205; HAamsa); הִכְבַּ֥דְתְּ (3513; HVhp2fs); עֻלֵּ֖ךְ (5923; HNcmsc/Sp2fs); מְאֹֽד (3966; HD)."
     },
     {
       "id": "orig.ISA.47.7",
       "verseNumber": 7,
-      "text": "וַתֹּאמְרִי לְעוֹלָם אֶהְיֶה גְבָרֶת עַד לֹא שַׂמְתְּ אֵלֶּה עַל לִבֵּךְ לֹא זָכַרְתְּ אַחֲרִיתָהּ ׃"
+      "text": "וַתֹּ֣אמְרִ֔י לְעוֹלָ֖ם אֶהְיֶ֣ה גְבָ֑רֶת עַ֣ד לֹא־שַׂ֥מְתְּ אֵ֨לֶּה֙ עַל־לִבֵּ֔ךְ לֹ֥א זָכַ֖רְתְּ אַחֲרִיתָֽהּ ׃ ס Lematy: וַתֹּ֣אמְרִ֔י (c/559; HC/Vqw2fs); לְעוֹלָ֖ם (l/5769; HR/Ncmsa); אֶהְיֶ֣ה (1961; HVqi1cs); גְבָ֑רֶת (1404; HNcfsa); עַ֣ד (5704; HR); לֹא (3808; HTn); שַׂ֥מְתְּ (7760 a; HVqp2fs); אֵ֨לֶּה֙ (428; HPdxcp); עַל (5921 a; HR); לִבֵּ֔ךְ (3820 a; HNcmsc/Sp2fs); לֹ֥א (3808; HTn); זָכַ֖רְתְּ (2142; HVqp2fs); אַחֲרִיתָֽהּ (319; HNcfsc/Sp3fs)."
     },
     {
       "id": "orig.ISA.47.8",
       "verseNumber": 8,
-      "text": "וְעַתָּה שִׁמְעִי זֹאת עֲדִינָה הַיּוֹשֶׁבֶת לָבֶטַח הָאֹמְרָה בִּלְבָבָהּ אֲנִי וְאַפְסִי עוֹד לֹא אֵשֵׁב אַלְמָנָה וְלֹא אֵדַע שְׁכוֹל ׃"
+      "text": "וְעַתָּ֞ה שִׁמְעִי־זֹ֤את עֲדִינָה֙ הַיּוֹשֶׁ֣בֶת לָבֶ֔טַח הָאֹֽמְרָה֙ בִּלְבָ֔בָהּ אֲנִ֖י וְאַפְסִ֣י ע֑וֹד לֹ֤א אֵשֵׁב֙ אַלְמָנָ֔ה וְלֹ֥א אֵדַ֖ע שְׁכֽוֹל ׃ Lematy: וְעַתָּ֞ה (c/6258; HC/D); שִׁמְעִי (8085; HVqv2fs); זֹ֤את (2063; HPdxfs); עֲדִינָה֙ (5719; HAafsa); הַיּוֹשֶׁ֣בֶת (d/3427; HTd/Vqrfsa); לָבֶ֔טַח (l/983; HR/Ncmsa); הָאֹֽמְרָה֙ (d/559; HTd/Vqrfsa); בִּלְבָ֔בָהּ (b/3824; HR/Ncmsc/Sp3fs); אֲנִ֖י (589; HPp1cs); וְאַפְסִ֣י (c/657 a; HC/Ncmsc/Sp1cs); ע֑וֹד (5750; HD); לֹ֤א (3808; HTn); אֵשֵׁב֙ (3427; HVqi1cs); אַלְמָנָ֔ה (490; HNcfsa); וְלֹ֥א (c/3808; HC/Tn); אֵדַ֖ע (3045; HVqi1cs); שְׁכֽוֹל (7908; HNcmsa)."
     },
     {
       "id": "orig.ISA.47.9",
       "verseNumber": 9,
-      "text": "וְתָבֹאנָה לָּךְ שְׁתֵּי אֵלֶּה רֶגַע בְּיוֹם אֶחָד שְׁכוֹל וְאַלְמֹן כְּתֻמָּם בָּאוּ עָלַיִךְ בְּרֹב כְּשָׁפַיִךְ בְּעָצְמַת חֲבָרַיִךְ מְאֹד ׃"
+      "text": "וְתָבֹאנָה֩ לָּ֨ךְ שְׁתֵּי־אֵ֥לֶּה רֶ֛גַע בְּי֥וֹם אֶחָ֖ד שְׁכ֣וֹל וְאַלְמֹ֑ן כְּתֻמָּם֙ בָּ֣אוּ עָלַ֔יִךְ בְּרֹ֣ב כְּשָׁפַ֔יִךְ בְּעָצְמַ֥ת חֲבָרַ֖יִךְ מְאֹֽד ׃ Lematy: וְתָבֹאנָה֩ (c/935; HC/Vqi3fp); לָּ֨ךְ (l; HR/Sp2fs); שְׁתֵּי (8147; HAcfdc); אֵ֥לֶּה (428; HPdxcp); רֶ֛גַע (7281; HNcmsa); בְּי֥וֹם (b/3117; HR/Ncmsa); אֶחָ֖ד (259; HAcmsa); שְׁכ֣וֹל (7908; HNcmsa); וְאַלְמֹ֑ן (c/489; HC/Ncmsa); כְּתֻמָּם֙ (k/8537; HR/Ncmsc/Sp3mp); בָּ֣אוּ (935; HVqp3cp); עָלַ֔יִךְ (5921 a; HR/Sp2fs); בְּרֹ֣ב (b/7230; HR/Ncbsc); כְּשָׁפַ֔יִךְ (3785; HNcmpc/Sp2fs); בְּעָצְמַ֥ת (b/6109; HR/Ncfsc); חֲבָרַ֖יִךְ (2267; HNcmpc/Sp2fs); מְאֹֽד (3966; HD)."
     },
     {
       "id": "orig.ISA.47.10",
       "verseNumber": 10,
-      "text": "וַתִּבְטְחִי בְרָעָתֵךְ אָמַרְתְּ אֵין רֹאָנִי חָכְמָתֵךְ וְדַעְתֵּךְ הִיא שׁוֹבְבָתֶךְ וַתֹּאמְרִי בְלִבֵּךְ אֲנִי וְאַפְסִי עוֹד ׃"
+      "text": "וַתִּבְטְחִ֣י בְרָעָתֵ֗ךְ אָמַרְתְּ֙ אֵ֣ין רֹאָ֔נִי חָכְמָתֵ֥ךְ וְדַעְתֵּ֖ךְ הִ֣יא שׁוֹבְבָ֑תֶךְ וַתֹּאמְרִ֣י בְלִבֵּ֔ךְ אֲנִ֖י וְאַפְסִ֥י עֽוֹד ׃ Lematy: וַתִּבְטְחִ֣י (c/982; HC/Vqw2fs); בְרָעָתֵ֗ךְ (b/7451 c; HR/Ncfsc/Sp2fs); אָמַרְתְּ֙ (559; HVqp2fs); אֵ֣ין (369; HTn); רֹאָ֔נִי (7200; HVqrmsc/Sp1cs); חָכְמָתֵ֥ךְ (2451; HNcfsc/Sp2fs); וְדַעְתֵּ֖ךְ (c/1847; HC/Ncfsc/Sp2fs); הִ֣יא (1931; HPp3fs); שׁוֹבְבָ֑תֶךְ (7725; HVop3fs/Sp2fs); וַתֹּאמְרִ֣י (c/559; HC/Vqw2fs); בְלִבֵּ֔ךְ (b/3820 a; HR/Ncmsc/Sp2fs); אֲנִ֖י (589; HPp1cs); וְאַפְסִ֥י (c/657 a; HC/Ncmsc/Sp1cs); עֽוֹד (5750; HD)."
     },
     {
       "id": "orig.ISA.47.11",
       "verseNumber": 11,
-      "text": "וּבָא עָלַיִךְ רָעָה לֹא תֵדְעִי שַׁחְרָהּ וְתִפֹּל עָלַיִךְ הֹוָה לֹא תוּכְלִי כַּפְּרָהּ וְתָבֹא עָלַיִךְ פִּתְאֹם שׁוֹאָה לֹא תֵדָעִי ׃"
+      "text": "וּבָ֧א עָלַ֣יִךְ רָעָ֗ה לֹ֤א תֵדְעִי֙ שַׁחְרָ֔הּ וְתִפֹּ֤ל עָלַ֨יִךְ֙ הֹוָ֔ה לֹ֥א תוּכְלִ֖י כַּפְּרָ֑הּ וְתָבֹ֨א עָלַ֧יִךְ פִּתְאֹ֛ם שׁוֹאָ֖ה לֹ֥א תֵדָֽעִי ׃ Lematy: וּבָ֧א (c/935; HC/Vqp3ms); עָלַ֣יִךְ (5921 a; HR/Sp2fs); רָעָ֗ה (7451 c; HNcfsa); לֹ֤א (3808; HTn); תֵדְעִי֙ (3045; HVqi2fs); שַׁחְרָ֔הּ (7837; HVpc/Sp3fs); וְתִפֹּ֤ל (c/5307; HC/Vqi3fs); עָלַ֨יִךְ֙ (5921 a; HR/Sp2fs); הֹוָ֔ה (1943; HNcfsa); לֹ֥א (3808; HTn); תוּכְלִ֖י (3201; HVqi2fs); כַּפְּרָ֑הּ (3722 a; HVpc/Sp3fs); וְתָבֹ֨א (c/935; HC/Vqi3fs); עָלַ֧יִךְ (5921 a; HR/Sp2fs); פִּתְאֹ֛ם (6597; HD); שׁוֹאָ֖ה (7722 b; HNcfsa); לֹ֥א (3808; HTn); תֵדָֽעִי (3045; HVqi2fs)."
     },
     {
       "id": "orig.ISA.47.12",
       "verseNumber": 12,
-      "text": "עִמְדִי נָא בַחֲבָרַיִךְ וּבְרֹב כְּשָׁפַיִךְ בַּאֲשֶׁר יָגַעַתְּ מִנְּעוּרָיִךְ אוּלַי תּוּכְלִי הוֹעִיל אוּלַי תַּעֲרוֹצִי ׃"
+      "text": "עִמְדִי־נָ֤א בַחֲבָרַ֨יִךְ֙ וּבְרֹ֣ב כְּשָׁפַ֔יִךְ בַּאֲשֶׁ֥ר יָגַ֖עַתְּ מִנְּעוּרָ֑יִךְ אוּלַ֛י תּוּכְלִ֥י הוֹעִ֖יל אוּלַ֥י תַּעֲרֽוֹצִי ׃ Lematy: עִמְדִי (5975; HVqv2fs); נָ֤א (4994; HTe); בַחֲבָרַ֨יִךְ֙ (b/2267; HR/Ncmpc/Sp2fs); וּבְרֹ֣ב (c/b/7230; HC/R/Ncbsc); כְּשָׁפַ֔יִךְ (3785; HNcmpc/Sp2fs); בַּאֲשֶׁ֥ר (b/834 b; HR/Tr); יָגַ֖עַתְּ (3021; HVqp2fs); מִנְּעוּרָ֑יִךְ (m/5271 a; HR/Ncbpc/Sp2fs); אוּלַ֛י (194; HD); תּוּכְלִ֥י (3201; HVqi2fs); הוֹעִ֖יל (3276; HVhc); אוּלַ֥י (194; HD); תַּעֲרֽוֹצִי (6206; HVqi2fs)."
     },
     {
       "id": "orig.ISA.47.13",
       "verseNumber": 13,
-      "text": "נִלְאֵית בְּרֹב עֲצָתָיִךְ יַעַמְדוּ נָא וְיוֹשִׁיעֻךְ הברו הֹבְרֵי שָׁמַיִם הַחֹזִים בַּכּוֹכָבִים מוֹדִיעִם לֶחֳדָשִׁים מֵאֲשֶׁר יָבֹאוּ עָלָיִךְ ׃"
+      "text": "נִלְאֵ֖ית בְּרֹ֣ב עֲצָתָ֑יִךְ יַעַמְדוּ־נָ֨א וְיוֹשִׁיעֻ֜ךְ [ketiw: הברו] הֹבְרֵ֣י שָׁמַ֗יִם הַֽחֹזִים֙ בַּכּ֣וֹכָבִ֔ים מֽוֹדִיעִם֙ לֶחֳדָשִׁ֔ים מֵאֲשֶׁ֥ר יָבֹ֖אוּ עָלָֽיִךְ ׃ Lematy: נִלְאֵ֖ית (3811; HVNp2fs); בְּרֹ֣ב (b/7230; HR/Ncbsc); עֲצָתָ֑יִךְ (6098; HNcfpc/Sp2fs); יַעַמְדוּ (5975; HVqj3mp); נָ֨א (4994; HTe); וְיוֹשִׁיעֻ֜ךְ (c/3467; HC/Vhj3mp/Sp2fs); הֹבְרֵ֣י (1895; HVqrmpc); שָׁמַ֗יִם (8064; HNcmpa); הַֽחֹזִים֙ (d/2374; HTd/Vqrmpa); בַּכּ֣וֹכָבִ֔ים (b/3556; HRd/Ncmpa); מֽוֹדִיעִם֙ (3045; HVhrmpa); לֶחֳדָשִׁ֔ים (l/2320; HRd/Ncmpa); מֵאֲשֶׁ֥ר (m/834 c; HR/Tr); יָבֹ֖אוּ (935; HVqi3mp); עָלָֽיִךְ (5921 a; HR/Sp2fs)."
     },
     {
       "id": "orig.ISA.47.14",
       "verseNumber": 14,
-      "text": "הִנֵּה הָיוּ כְקַשׁ אֵשׁ שְׂרָפָתַם לֹא יַצִּילוּ אֶת נַפְשָׁם מִיַּד לֶהָבָה אֵין גַּחֶלֶת לַחְמָם אוּר לָשֶׁבֶת נֶגְדּוֹ ׃"
+      "text": "הִנֵּ֨ה הָי֤וּ כְקַשׁ֙ אֵ֣שׁ שְׂרָפָ֔תַם לֹֽא־יַצִּ֥ילוּ אֶת־נַפְשָׁ֖ם מִיַּ֣ד לֶֽהָבָ֑ה אֵין־גַּחֶ֣לֶת לַחְמָ֔ם א֖וּר לָשֶׁ֥בֶת נֶגְדּֽוֹ ׃ Lematy: הִנֵּ֨ה (2009; HTm); הָי֤וּ (1961; HVqp3cp); כְקַשׁ֙ (k/7179; HR/Ncmsa); אֵ֣שׁ (784; HNcbsa); שְׂרָפָ֔תַם (8313; HVqp3fs/Sp3mp); לֹֽא (3808; HTn); יַצִּ֥ילוּ (5337; HVhi3mp); אֶת (853; HTo); נַפְשָׁ֖ם (5315; HNcbsc/Sp3mp); מִיַּ֣ד (m/3027; HR/Ncbsc); לֶֽהָבָ֑ה (3852; HNcfsa); אֵין (369; HTn); גַּחֶ֣לֶת (1513; HNcbsa); לַחְמָ֔ם (l/2552; HR/Vqc); א֖וּר (217 a; HNcmsa); לָשֶׁ֥בֶת (l/3427; HR/Vqc); נֶגְדּֽוֹ (5048; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.47.15",
       "verseNumber": 15,
-      "text": "כֵּן הָיוּ לָךְ אֲשֶׁר יָגָעַתְּ סֹחֲרַיִךְ מִנְּעוּרַיִךְ אִישׁ לְעֶבְרוֹ תָּעוּ אֵין מוֹשִׁיעֵךְ ׃"
+      "text": "כֵּ֥ן הָיוּ־לָ֖ךְ אֲשֶׁ֣ר יָגָ֑עַתְּ סֹחֲרַ֣יִךְ מִנְּעוּרַ֗יִךְ אִ֤ישׁ לְעֶבְרוֹ֙ תָּע֔וּ אֵ֖ין מוֹשִׁיעֵֽךְ ׃ ס Lematy: כֵּ֥ן (3651 c; HTm); הָיוּ (1961; HVqp3cp); לָ֖ךְ (l; HR/Sp2fs); אֲשֶׁ֣ר (834 a; HTr); יָגָ֑עַתְּ (3021; HVqp2fs); סֹחֲרַ֣יִךְ (5503; HVqrmpc/Sp2fs); מִנְּעוּרַ֗יִךְ (m/5271 a; HR/Ncbpc/Sp2fs); אִ֤ישׁ (376; HNcmsa); לְעֶבְרוֹ֙ (l/5676; HR/Ncmsc/Sp3ms); תָּע֔וּ (8582; HVqp3cp); אֵ֖ין (369; HTn); מוֹשִׁיעֵֽךְ (3467; HVhrmsc/Sp2fs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.47.1",
+      "id": "study.ISA.47",
       "title": "Warstwa Głębia",
-      "text": "Córka Babilonu mówi „ja jestem i nie ma nikogo oprócz mnie” — to samo roszczenie, które w poprzednich rozdziałach należy tylko do PANA. Czary, zaklęcia i astrologowie nie zbawiają; kupcy rozchodzą się każdy swoją drogą. חֶסֶד: nie występuje w tym rozdziale (weryfikacja lematu w pliku źródłowym). Wierność relacyjna: podmiot, adresat, negacje, pytania i powtórzenia zachowane; nie dopisuję tożsamości ani wyjaśnień doktrynalnych do tekstu Przekładu. Karty decyzji בְּתוּלַת בַּת בָּבֶל (werset pierwszy). A) „dziewicza córko Babilonu” (rekomenduję; dosłownie) czy B) „córko Babilonu” bez „dziewicza” (łagodniej)? Status: YELLOW. לֹא אֶפְגַּע אָדָם (werset trzeci). A) „nie oszczędzę człowieka” (rekomenduję ostrożnie) czy B) „nikt Mi nie przeszkodzi” (inny odcień)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 15; wersety Przekładu: 15; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: upadek córki Babilonu: z tronu na żarna, wdowieństwo i utrata dzieci w jednym dniu, czary i astrologowie, którzy nie mogą zbawić.\n- רדי ׀ ושבי על־עפר בתולת בת־בבל שבי־לארץ אין־כסא בת־כשדים כי לא תוסיפי יקראו־לך רכה וענגה ׃ (werset pierwszym) oddano „Zejdź i siadaj w prochu, dziewicza córko Babilonu; siadaj na ziemi bez tronu, córko Chaldejczyków, bo nie będą cię już nazywać delikatną i rozpieszczoną.” — karta decyzji YELLOW poniżej.\n- קחי רחים וטחני קמח גלי צמתך חשפי־שבל גלי־שוק עברי נהרות ׃ (werset drugim) oddano „Weź żarna i miel mąkę; zdejmij zasłonę, podkasz suknię, odsłoń nogę, przechodź przez rzeki.” — karta decyzji YELLOW poniżej.\n- תגל ערותך גם תראה חרפתך נקם אקח ולא אפגע אדם ׃ ס (werset trzecim) oddano „Twoja nagość zostanie odsłonięta, tak, twoja hańba będzie widziana; wezmę pomstę i nie oszczędzę człowieka.” — karta decyzji YELLOW poniżej.\n- גאלנו יהוה צבאות שמו קדוש ישראל ׃ (werset czwartym) oddano „Naszym Odkupicielem jest PAN Zastępów, to Jego imię, Święty Izraela.”.\n- שבי דומם ובאי בחשך בת־כשדים כי לא תוסיפי יקראו־לך גברת ממלכות ׃ (werset piątym) oddano „Siadaj w milczeniu i wejdź w ciemność, córko Chaldejczyków, bo nie będą cię już nazywać panią królestw.”.\n- קצפתי על־עמי חללתי נחלתי ואתנם בידך לא־שמת להם רחמים על־זקן הכבדת עלך מאד ׃ (werset szóstym) oddano „Rozgniewałem się na Mój lud, znieważyłem Moje dziedzictwo i dałem ich w twoją rękę; nie okazałaś im miłosierdzia, na starca włożyłaś bardzo ciężkie jarzmo.” — karta decyzji YELLOW poniżej.\n- ותאמרי לעולם אהיה גברת עד לא־שמת אלה על־לבך לא זכרת אחריתה ׃ ס (werset siódmym) oddano „I powiedziałaś: Na wieki będę panią, tak że nie wzięłaś tego do serca ani nie pamiętałaś jego końca.”.\n- ועתה שמעי־זאת עדינה היושבת לבטח האמרה בלבבה אני ואפסי עוד לא אשב אלמנה ולא אדע שכול ׃ (werset ósmym) oddano „A teraz słuchaj tego, rozpieszczona, mieszkająca bezpiecznie, mówiąca w swoim sercu: Ja jestem i nie ma nikogo oprócz mnie; nie będę siedzieć jako wdowa ani nie poznam utraty dzieci.” — karta decyzji YELLOW poniżej.\n- ותבאנה לך שתי־אלה רגע ביום אחד שכול ואלמן כתמם באו עליך ברב כשפיך בעצמת חבריך מאד ׃ (werset dziewiątym) oddano „Lecz te dwie rzeczy przyjdą na ciebie nagle, w jednym dniu: utrata dzieci i wdowieństwo; przyjdą na ciebie w pełni mimo mnóstwa twoich czarów i wielkiej mocy twoich zaklęć.” — karta decyzji YELLOW poniżej.\n- ותבטחי ברעתך אמרת אין ראני חכמתך ודעתך היא שובבתך ותאמרי בלבך אני ואפסי עוד ׃ (werset dziesiątym) oddano „Ufałaś swojej złości, powiedziałaś: Nikt mnie nie widzi. Twoja mądrość i twoja wiedza cię zwiodły, a powiedziałaś w swoim sercu: Ja jestem i nie ma nikogo oprócz mnie.”.\n- ובא עליך רעה לא תדעי שחרה ותפל עליך הוה לא תוכלי כפרה ותבא עליך פתאם שואה לא תדעי ׃ (werset jedenastym) oddano „Lecz przyjdzie na ciebie zło, którego świtu nie poznasz; spadnie na ciebie nieszczęście, którego nie będziesz mogła odpokutować, i nagle przyjdzie na ciebie zniszczenie, którego nie poznasz.” — karta decyzji YELLOW poniżej.\n- עמדי־נא בחבריך וברב כשפיך באשר יגעת מנעוריך אולי תוכלי הועיל אולי תערוצי ׃ (werset dwunastym) oddano „Stań więc przy swoich zaklęciach i mnóstwie swoich czarów, którymi trudziłaś się od młodości; może będziesz mogła skorzystać, może wzbudzisz lęk.”.\n- נלאית ברב עצתיך יעמדו־נא ויושיעך [ketiw: הברו] הברי שמים החזים בכוכבים מודיעם לחדשים מאשר יבאו עליך ׃ (werset trzynastym) oddano „Zmęczyłaś się mnóstwem swoich rad; niech staną i zbawią cię ci, którzy dzielą niebo, patrzą w gwiazdy i co miesiąc oznajmiają to, co na ciebie przyjdzie.” — karta decyzji YELLOW poniżej.\n- הנה היו כקש אש שרפתם לא־יצילו את־נפשם מיד להבה אין־גחלת לחמם אור לשבת נגדו ׃ (werset czternastym) oddano „Oto stali się jak słoma, ogień ich spalił; nie wybawią swojej duszy z mocy płomienia; nie ma węglika do ogrzania ani ognia, aby przy nim siadać.” — karta decyzji YELLOW poniżej.\n- כן היו־לך אשר יגעת סחריך מנעוריך איש לעברו תעו אין מושיעך ׃ ס (werset piętnastym) oddano „Takimi stali się dla ciebie ci, którymi się trudziłaś, twoi kupcy od młodości; każdy zbłądził swoją drogą; nie ma nikogo, kto by cię zbawił.”.\n- Imię JHWH występuje w rozdziale jeden raz i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisy ketiw/qere w wersetach: trzynastym, przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — dziewicza córko Babilonu (werset pierwszym)\nPropozycja: „dziewicza córko Babilonu” (rekomenduję). Alternatywa: „panno, córko Babilonu”. Uzasadnienie: בְּתוּלַת בַּת־בָּבֶל — personifikacja miasta jako córki. Status: YELLOW.\n\n### YELLOW 2 — podkasz suknię, odsłoń nogę (werset drugim)\nPropozycja: „podkasz suknię, odsłoń nogę, przechodź przez rzeki” (rekomenduję). Alternatywa: „podnieś tren, odsłoń udo”. Uzasadnienie: חֶשְׂפִּי־שֹׁבֶל גַּלִּי־שׁוֹק — obraz niewolnicy przechodzącej przez rzeki. Status: YELLOW.\n\n### YELLOW 3 — nie oszczędzę człowieka (werset trzecim)\nPropozycja: „wezmę pomstę i nie oszczędzę człowieka” (rekomenduję). Alternatywa: „nie spotkam się z człowiekiem”. Uzasadnienie: נָקָם אֶקָּח וְלֹא אֶפְגַּע אָדָם — פָּגַע jako oszczędzić, spotkać z łaską. Status: YELLOW.\n\n### YELLOW 4 — nie okazałaś im miłosierdzia (werset szóstym)\nPropozycja: „nie okazałaś im miłosierdzia” (rekomenduję). Alternatywa: „nie okazałaś im litości”. Uzasadnienie: לֹא־שַׂמְתְּ לָהֶם רַחֲמִים — רַחֲמִים, nie חֶסֶד; miłosierdzie. Status: YELLOW.\n\n### YELLOW 5 — rozpieszczona, mieszkająca bezpiecznie (werset ósmym)\nPropozycja: „słuchaj tego, rozpieszczona, mieszkająca bezpiecznie” (rekomenduję). Alternatywa: „słuchaj tego, miłośnico rozkoszy”. Uzasadnienie: שִׁמְעִי־זֹאת עֲדִינָה הַיּוֹשֶׁבֶת לָבֶטַח — bezpieczeństwo jako złudzenie. Status: YELLOW.\n\n### YELLOW 6 — utrata dzieci i wdowieństwo (werset dziewiątym)\nPropozycja: „utrata dzieci i wdowieństwo” (rekomenduję). Alternatywa: „osierocenie i wdowieństwo”. Uzasadnienie: שְׁכוֹל וְאַלְמֹן — dwie rzeczy w jednym dniu. Status: YELLOW.\n\n### YELLOW 7 — zło, którego świtu nie poznasz (werset jedenastym)\nPropozycja: „zło, którego świtu nie poznasz” (rekomenduję). Alternatywa: „zło, którego nie będziesz umiała odwrócić”. Uzasadnienie: וּבָאָה עָלַיִךְ רָעָה לֹא תֵדְעִי שַׁחְרָהּ — שַׁחַר jako świt albo czar. Status: YELLOW.\n\n### YELLOW 8 — ketiw/qere w wersecie trzynastym (werset trzynastym)\nPropozycja: „ci, którzy dzielą niebo, patrzą w gwiazdy” (za qere) (rekomenduję). Alternatywa: forma ketiw w Oryginale. Uzasadnienie: Zapis ketiw/qere odnotowany w warstwie Oryginału; Przekład za qere. Status: YELLOW.\n\n### YELLOW 9 — nie ma węglika do ogrzania (werset czternastym)\nPropozycja: „nie ma węglika do ogrzania ani ognia, aby przy nim siadać” (rekomenduję). Alternatywa: „nie ma żaru, by się ogrzać”. Uzasadnienie: אֵין־גַּחֶלֶת לַחְמָם אוּר לָשֶׁבֶת נֶגְדּוֹ — ogień sądu, nie ogniska. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.47.1",
+      "id": "refl.ISA.47",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. „Ja jestem i nie ma nikogo oprócz mnie.” Pytanie: Gdzie mówię w sercu jak Babilon, zamiast uznać jedynego Boga? Gest na dziś: Zrób dziś miejsce pokory zamiast tronu. Modlitwa: Uznaję: Ty jesteś Bogiem, nie ja. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nCórka Babilonu schodzi z tronu do żaren. Mówiła: ja jestem i nie ma nikogo oprócz mnie, a w jednym dniu przychodzą wdowieństwo i utrata dzieci. Czary, zaklęcia i wróżbici gwiazd stają się słomą w ogniu; nie ma nikogo, kto by ją zbawił.\n\nPytania: Czy mówię w sercu: nikt mnie nie widzi? Czy okazałem miłosierdzie tym, którzy byli w mojej ręce? Na czym opieram bezpieczeństwo?\n\nGest na dziś: Okaż dziś miłosierdzie jednej osobie słabszej od ciebie, zamiast ciężkiego jarzma.\n\nModlitwa: PANIE Zastępów, Święty Izraela, Ty jesteś naszym Odkupicielem; chroń mnie przed pychą Babilonu. Amen.\n\n---"
     }
   ],
   "variants": [],
