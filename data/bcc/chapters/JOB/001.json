@@ -1,0 +1,354 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOB",
+  "slug": "hioba",
+  "bookName": "Księga Hioba",
+  "shortRef": "Hi 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Hioba — Rozdział 1",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.42.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EST5-JOB4"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/hioba/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Hiob i jego dom",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Przed PANEM",
+      "startVerse": 6,
+      "endVerse": 12
+    },
+    {
+      "title": "Cztery wieści jednego dnia",
+      "startVerse": 13,
+      "endVerse": 19
+    },
+    {
+      "title": "Pokłon Hioba",
+      "startVerse": 20,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOB.1.1",
+      "number": 1,
+      "text": "Był mąż w ziemi Us, Hiob było jego imię; i był ten mąż nienaganny i prosty, bojący się Boga i odwracający się od zła.",
+      "sourceRefs": [
+        "orig.JOB.1.1"
+      ]
+    },
+    {
+      "id": "JOB.1.2",
+      "number": 2,
+      "text": "I urodzili mu się siedmiu synowie i trzy córki.",
+      "sourceRefs": [
+        "orig.JOB.1.2"
+      ]
+    },
+    {
+      "id": "JOB.1.3",
+      "number": 3,
+      "text": "I był jego dobytek: siedem tysięcy owiec i trzy tysiące wielbłądów, i pięćset jarzem bydła, i pięćset oślic, i bardzo liczna służba; i był ten mąż większy od wszystkich synów Wschodu.",
+      "sourceRefs": [
+        "orig.JOB.1.3"
+      ]
+    },
+    {
+      "id": "JOB.1.4",
+      "number": 4,
+      "text": "I jego synowie chodzili i urządzali ucztę w domu każdego w jego dniu, i posyłali i wzywali swoje trzy siostry, aby jadły i piły z nimi.",
+      "sourceRefs": [
+        "orig.JOB.1.4"
+      ]
+    },
+    {
+      "id": "JOB.1.5",
+      "number": 5,
+      "text": "I było, gdy dopełniły się dni uczty, Hiob posyłał i uświęcał ich, i wstawał wcześnie rano, i składał ofiary całopalne według liczby ich wszystkich; bo Hiob mówił: Może moi synowie zgrzeszyli i błogosławili Boga w swoim sercu. Tak czynił Hiob przez wszystkie dni.",
+      "sourceRefs": [
+        "orig.JOB.1.5"
+      ]
+    },
+    {
+      "id": "JOB.1.6",
+      "number": 6,
+      "text": "I był dzień, gdy synowie Boga przyszli, aby stanąć przed PANEM, i przyszedł także Przeciwnik (Satan) pośród nich.",
+      "sourceRefs": [
+        "orig.JOB.1.6"
+      ]
+    },
+    {
+      "id": "JOB.1.7",
+      "number": 7,
+      "text": "I PAN powiedział do Przeciwnika (Satana): Skąd przychodzisz? A Przeciwnik (Satan) odpowiedział PANU i powiedział: Z wędrowania po ziemi i z przechadzania się po niej.",
+      "sourceRefs": [
+        "orig.JOB.1.7"
+      ]
+    },
+    {
+      "id": "JOB.1.8",
+      "number": 8,
+      "text": "I PAN powiedział do Przeciwnika (Satana): Czy zwróciłeś swoje serce na mojego sługę Hioba? Bo nie ma takiego jak on na ziemi: mąż nienaganny i prosty, bojący się Boga i odwracający się od zła.",
+      "sourceRefs": [
+        "orig.JOB.1.8"
+      ]
+    },
+    {
+      "id": "JOB.1.9",
+      "number": 9,
+      "text": "A Przeciwnik (Satan) odpowiedział PANU i powiedział: Czy bez przyczyny Hiob boi się Boga?",
+      "sourceRefs": [
+        "orig.JOB.1.9"
+      ]
+    },
+    {
+      "id": "JOB.1.10",
+      "number": 10,
+      "text": "Czy Ty nie ogrodziłeś go i jego domu, i wszystkiego, co ma, dokoła? Dzieło jego rąk pobłogosławiłeś, a jego dobytek rozprzestrzenił się na ziemi.",
+      "sourceRefs": [
+        "orig.JOB.1.10"
+      ]
+    },
+    {
+      "id": "JOB.1.11",
+      "number": 11,
+      "text": "Jednak wyciągnij, proszę, swoją rękę i dotknij wszystkiego, co ma: czy nie w twarz będzie Cię błogosławił?",
+      "sourceRefs": [
+        "orig.JOB.1.11"
+      ]
+    },
+    {
+      "id": "JOB.1.12",
+      "number": 12,
+      "text": "I PAN powiedział do Przeciwnika (Satana): Oto wszystko, co ma, jest w twojej ręce; tylko na niego samego nie wyciągaj swojej ręki. I Przeciwnik (Satan) wyszedł sprzed oblicza PANA.",
+      "sourceRefs": [
+        "orig.JOB.1.12"
+      ]
+    },
+    {
+      "id": "JOB.1.13",
+      "number": 13,
+      "text": "I był dzień, gdy jego synowie i jego córki jedli i pili wino w domu swojego brata, pierworodnego,",
+      "sourceRefs": [
+        "orig.JOB.1.13"
+      ]
+    },
+    {
+      "id": "JOB.1.14",
+      "number": 14,
+      "text": "a posłaniec przyszedł do Hioba i powiedział: Bydło orało, a oślice pasły się obok nich,",
+      "sourceRefs": [
+        "orig.JOB.1.14"
+      ]
+    },
+    {
+      "id": "JOB.1.15",
+      "number": 15,
+      "text": "a Szeba napadła i zabrała je, a młodzieńców wybili ustami miecza; i uszedłem tylko ja sam, aby ci oznajmić.",
+      "sourceRefs": [
+        "orig.JOB.1.15"
+      ]
+    },
+    {
+      "id": "JOB.1.16",
+      "number": 16,
+      "text": "Jeszcze ten mówił, a inny przyszedł i powiedział: Ogień Boga spadł z nieba i spalił owce i młodzieńców, i pochłonął ich; i uszedłem tylko ja sam, aby ci oznajmić.",
+      "sourceRefs": [
+        "orig.JOB.1.16"
+      ]
+    },
+    {
+      "id": "JOB.1.17",
+      "number": 17,
+      "text": "Jeszcze ten mówił, a inny przyszedł i powiedział: Chaldejczycy utworzyli trzy oddziały i rzucili się na wielbłądy, i zabrali je, a młodzieńców wybili ustami miecza; i uszedłem tylko ja sam, aby ci oznajmić.",
+      "sourceRefs": [
+        "orig.JOB.1.17"
+      ]
+    },
+    {
+      "id": "JOB.1.18",
+      "number": 18,
+      "text": "Jeszcze ten mówił, a inny przyszedł i powiedział: Twoi synowie i twoje córki jedli i pili wino w domu swojego brata, pierworodnego,",
+      "sourceRefs": [
+        "orig.JOB.1.18"
+      ]
+    },
+    {
+      "id": "JOB.1.19",
+      "number": 19,
+      "text": "a oto wielki wiatr przyszedł zza pustyni i uderzył w cztery narożniki domu, i dom upadł na młodzieńców, i umarli; i uszedłem tylko ja sam, aby ci oznajmić.",
+      "sourceRefs": [
+        "orig.JOB.1.19"
+      ]
+    },
+    {
+      "id": "JOB.1.20",
+      "number": 20,
+      "text": "I Hiob wstał i rozdarł swój płaszcz, i ogolił swoją głowę, i padł na ziemię, i oddał pokłon.",
+      "sourceRefs": [
+        "orig.JOB.1.20"
+      ]
+    },
+    {
+      "id": "JOB.1.21",
+      "number": 21,
+      "text": "I powiedział: Nagi wyszedłem z łona mojej matki i nagi tam powrócę; PAN dał i PAN wziął; niech imię PANA będzie błogosławione.",
+      "sourceRefs": [
+        "orig.JOB.1.21"
+      ]
+    },
+    {
+      "id": "JOB.1.22",
+      "number": 22,
+      "text": "W tym wszystkim Hiob nie zgrzeszył i nie przypisał Bogu niedorzeczności.",
+      "sourceRefs": [
+        "orig.JOB.1.22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOB.1.1",
+      "verseNumber": 1,
+      "text": "אִ֛ישׁ הָיָ֥ה בְאֶֽרֶץ־ע֖וּץ אִיּ֣וֹב שְׁמ֑וֹ וְהָיָ֣ה ׀ הָאִ֣ישׁ הַה֗וּא תָּ֧ם וְיָשָׁ֛ר וִירֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע ׃ Lematy: אִ֛ישׁ (376); הָיָ֥ה (1961); בְאֶֽרֶץ (776); ע֖וּץ (5780); אִיּ֣וֹב (347); שְׁמ֑וֹ (8034); וְהָיָ֣ה (1961); הָאִ֣ישׁ (376); הַה֗וּא (1931); תָּ֧ם (8535); וְיָשָׁ֛ר (3477); וִירֵ֥א (3373); אֱלֹהִ֖ים (430); וְסָ֥ר (5493); מֵרָֽע (7451)."
+    },
+    {
+      "id": "orig.JOB.1.2",
+      "verseNumber": 2,
+      "text": "וַיִּוָּ֥לְדוּ ל֛וֹ שִׁבְעָ֥ה בָנִ֖ים וְשָׁל֥וֹשׁ בָּנֽוֹת ׃ Lematy: וַיִּוָּ֥לְדוּ (3205); ל֛וֹ (l); שִׁבְעָ֥ה (7651); בָנִ֖ים (1121); וְשָׁל֥וֹשׁ (7969); בָּנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.JOB.1.3",
+      "verseNumber": 3,
+      "text": "וַיְהִ֣י מִ֠קְנֵהוּ שִֽׁבְעַ֨ת אַלְפֵי־צֹ֜אן וּשְׁלֹ֧שֶׁת אַלְפֵ֣י גְמַלִּ֗ים וַחֲמֵ֨שׁ מֵא֤וֹת צֶֽמֶד־בָּקָר֙ וַחֲמֵ֣שׁ מֵא֣וֹת אֲתוֹנ֔וֹת וַעֲבֻדָּ֖ה רַבָּ֣ה מְאֹ֑ד וַיְהִי֙ הָאִ֣ישׁ הַה֔וּא גָּד֖וֹל מִכָּל־בְּנֵי־קֶֽדֶם ׃ Lematy: וַיְהִ֣י (1961); מִ֠קְנֵהוּ (4735); שִֽׁבְעַ֨ת (7651); אַלְפֵי (505); צֹ֜אן (6629); וּשְׁלֹ֧שֶׁת (7969); אַלְפֵ֣י (505); גְמַלִּ֗ים (1581); וַחֲמֵ֨שׁ (2568); מֵא֤וֹת (3967); צֶֽמֶד (6776); בָּקָר֙ (1241); וַחֲמֵ֣שׁ (2568); מֵא֣וֹת (3967); אֲתוֹנ֔וֹת (860); וַעֲבֻדָּ֖ה (5657); רַבָּ֣ה (7227); מְאֹ֑ד (3966); וַיְהִי֙ (1961); הָאִ֣ישׁ (376); הַה֔וּא (1931); גָּד֖וֹל (1419); מִכָּל (3605); בְּנֵי (1121); קֶֽדֶם (6924)."
+    },
+    {
+      "id": "orig.JOB.1.4",
+      "verseNumber": 4,
+      "text": "וְהָלְכ֤וּ בָנָיו֙ וְעָשׂ֣וּ מִשְׁתֶּ֔ה בֵּ֖ית אִ֣ישׁ יוֹמ֑וֹ וְשָׁלְח֗וּ וְקָרְאוּ֙ לִשְׁלֹ֣שֶׁת אחיתיהם לֶאֱכֹ֥ל וְלִשְׁתּ֖וֹת עִמָּהֶֽם ׃ Lematy: וְהָלְכ֤וּ (1980); בָנָיו֙ (1121); וְעָשׂ֣וּ (6213); מִשְׁתֶּ֔ה (4960); בֵּ֖ית (1004); אִ֣ישׁ (376); יוֹמ֑וֹ (3117); וְשָׁלְח֗וּ (7971); וְקָרְאוּ֙ (7121); לִשְׁלֹ֣שֶׁת (7969); אחיתיהם (269); לֶאֱכֹ֥ל (398); וְלִשְׁתּ֖וֹת (8354); עִמָּהֶֽם (5973)."
+    },
+    {
+      "id": "orig.JOB.1.5",
+      "verseNumber": 5,
+      "text": "וַיְהִ֡י כִּ֣י הִקִּיפֽוּ֩ יְמֵ֨י הַמִּשְׁתֶּ֜ה וַיִּשְׁלַ֧ח אִיּ֣וֹב וַֽיְקַדְּשֵׁ֗ם וְהִשְׁכִּ֣ים בַּבֹּקֶר֮ וְהֶעֱלָ֣ה עֹלוֹת֮ מִסְפַּ֣ר כֻּלָּם֒ כִּ֚י אָמַ֣ר אִיּ֔וֹב אוּלַי֙ חָטְא֣וּ בָנַ֔י וּבֵרֲכ֥וּ אֱלֹהִ֖ים בִּלְבָבָ֑ם כָּ֛כָה יַעֲשֶׂ֥ה אִיּ֖וֹב כָּל־הַיָּמִֽים ׃ פ Lematy: וַיְהִ֡י (1961); כִּ֣י (3588); הִקִּיפֽוּ֩ (5362); יְמֵ֨י (3117); הַמִּשְׁתֶּ֜ה (4960); וַיִּשְׁלַ֧ח (7971); אִיּ֣וֹב (347); וַֽיְקַדְּשֵׁ֗ם (6942); וְהִשְׁכִּ֣ים (7925); בַּבֹּקֶר֮ (1242); וְהֶעֱלָ֣ה (5927); עֹלוֹת֮ (5930); מִסְפַּ֣ר (4557); כֻּלָּם֒ (3605); כִּ֚י (3588); אָמַ֣ר (559); אִיּ֔וֹב (347); אוּלַי֙ (194); חָטְא֣וּ (2398); בָנַ֔י (1121); וּבֵרֲכ֥וּ (1288); אֱלֹהִ֖ים (430); בִּלְבָבָ֑ם (3824); כָּ֛כָה (3602); יַעֲשֶׂ֥ה (6213); אִיּ֖וֹב (347); כָּל (3605); הַיָּמִֽים (3117)."
+    },
+    {
+      "id": "orig.JOB.1.6",
+      "verseNumber": 6,
+      "text": "וַיְהִ֣י הַיּ֔וֹם וַיָּבֹ֨אוּ֙ בְּנֵ֣י הָאֱלֹהִ֔ים לְהִתְיַצֵּ֖ב עַל־יְהוָ֑ה וַיָּב֥וֹא גַֽם־הַשָּׂטָ֖ן בְּתוֹכָֽם ׃ Lematy: וַיְהִ֣י (1961); הַיּ֔וֹם (3117); וַיָּבֹ֨אוּ֙ (935); בְּנֵ֣י (1121); הָאֱלֹהִ֔ים (430); לְהִתְיַצֵּ֖ב (3320); עַל (5921); יְהוָ֑ה (3068); וַיָּב֥וֹא (935); גַֽם (1571); הַשָּׂטָ֖ן (7854); בְּתוֹכָֽם (8432)."
+    },
+    {
+      "id": "orig.JOB.1.7",
+      "verseNumber": 7,
+      "text": "וַיֹּ֧אמֶר יְהוָ֛ה אֶל־הַשָּׂטָ֖ן מֵאַ֣יִן תָּבֹ֑א וַיַּ֨עַן הַשָּׂטָ֤ן אֶת־יְהוָה֙ וַיֹּאמַ֔ר מִשּׁ֣וּט בָּאָ֔רֶץ וּמֵֽהִתְהַלֵּ֖ךְ בָּֽהּ ׃ Lematy: וַיֹּ֧אמֶר (559); יְהוָ֛ה (3068); אֶל (413); הַשָּׂטָ֖ן (7854); מֵאַ֣יִן (370); תָּבֹ֑א (935); וַיַּ֨עַן (6030); הַשָּׂטָ֤ן (7854); אֶת (853); יְהוָה֙ (3068); וַיֹּאמַ֔ר (559); מִשּׁ֣וּט (7751); בָּאָ֔רֶץ (776); וּמֵֽהִתְהַלֵּ֖ךְ (1980); בָּֽהּ (b)."
+    },
+    {
+      "id": "orig.JOB.1.8",
+      "verseNumber": 8,
+      "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־הַשָּׂטָ֔ן הֲשַׂ֥מְתָּ לִבְּךָ֖ עַל־עַבְדִּ֣י אִיּ֑וֹב כִּ֣י אֵ֤ין כָּמֹ֨הוּ֙ בָּאָ֔רֶץ אִ֣ישׁ תָּ֧ם וְיָשָׁ֛ר יְרֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע ׃ Lematy: וַיֹּ֤אמֶר (559); יְהוָה֙ (3068); אֶל (413); הַשָּׂטָ֔ן (7854); הֲשַׂ֥מְתָּ (7760); לִבְּךָ֖ (3820); עַל (5921); עַבְדִּ֣י (5650); אִיּ֑וֹב (347); כִּ֣י (3588); אֵ֤ין (369); כָּמֹ֨הוּ֙ (3644); בָּאָ֔רֶץ (776); אִ֣ישׁ (376); תָּ֧ם (8535); וְיָשָׁ֛ר (3477); יְרֵ֥א (3373); אֱלֹהִ֖ים (430); וְסָ֥ר (5493); מֵרָֽע (7451)."
+    },
+    {
+      "id": "orig.JOB.1.9",
+      "verseNumber": 9,
+      "text": "וַיַּ֧עַן הַשָּׂטָ֛ן אֶת־יְהוָ֖ה וַיֹּאמַ֑ר הַֽחִנָּ֔ם יָרֵ֥א אִיּ֖וֹב אֱלֹהִֽים ׃ Lematy: וַיַּ֧עַן (6030); הַשָּׂטָ֛ן (7854); אֶת (853); יְהוָ֖ה (3068); וַיֹּאמַ֑ר (559); הַֽחִנָּ֔ם (2600); יָרֵ֥א (3372); אִיּ֖וֹב (347); אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.JOB.1.10",
+      "verseNumber": 10,
+      "text": "הֲלֹֽא־את שַׂ֣כְתָּ בַעֲד֧וֹ וּבְעַד־בֵּית֛וֹ וּבְעַ֥ד כָּל־אֲשֶׁר־ל֖וֹ מִסָּבִ֑יב מַעֲשֵׂ֤ה יָדָיו֙ בֵּרַ֔כְתָּ וּמִקְנֵ֖הוּ פָּרַ֥ץ בָּאָֽרֶץ ׃ Lematy: הֲלֹֽא (3808); את (859); שַׂ֣כְתָּ (7753); בַעֲד֧וֹ (1157); וּבְעַד (1157); בֵּית֛וֹ (1004); וּבְעַ֥ד (1157); כָּל (3605); אֲשֶׁר (834); ל֖וֹ (l); מִסָּבִ֑יב (5439); מַעֲשֵׂ֤ה (4639); יָדָיו֙ (3027); בֵּרַ֔כְתָּ (1288); וּמִקְנֵ֖הוּ (4735); פָּרַ֥ץ (6555); בָּאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.JOB.1.11",
+      "verseNumber": 11,
+      "text": "וְאוּלָם֙ שְֽׁלַֽח־נָ֣א יָֽדְךָ֔ וְגַ֖ע בְּכָל־אֲשֶׁר־ל֑וֹ אִם־לֹ֥א עַל־פָּנֶ֖יךָ יְבָרֲכֶֽךָּ ׃ Lematy: וְאוּלָם֙ (199); שְֽׁלַֽח (7971); נָ֣א (4994); יָֽדְךָ֔ (3027); וְגַ֖ע (5060); בְּכָל (3605); אֲשֶׁר (834); ל֑וֹ (l); אִם (518); לֹ֥א (3808); עַל (5921); פָּנֶ֖יךָ (6440); יְבָרֲכֶֽךָּ (1288)."
+    },
+    {
+      "id": "orig.JOB.1.12",
+      "verseNumber": 12,
+      "text": "וַיֹּ֨אמֶר יְהוָ֜ה אֶל־הַשָּׂטָ֗ן הִנֵּ֤ה כָל־אֲשֶׁר־לוֹ֙ בְּיָדֶ֔ךָ רַ֣ק אֵלָ֔יו אַל־תִּשְׁלַ֖ח יָדֶ֑ךָ וַיֵּצֵא֙ הַשָּׂטָ֔ן מֵעִ֖ם פְּנֵ֥י יְהוָֽה ׃ Lematy: וַיֹּ֨אמֶר (559); יְהוָ֜ה (3068); אֶל (413); הַשָּׂטָ֗ן (7854); הִנֵּ֤ה (2009); כָל (3605); אֲשֶׁר (834); לוֹ֙ (l); בְּיָדֶ֔ךָ (3027); רַ֣ק (7535); אֵלָ֔יו (413); אַל (408); תִּשְׁלַ֖ח (7971); יָדֶ֑ךָ (3027); וַיֵּצֵא֙ (3318); הַשָּׂטָ֔ן (7854); מֵעִ֖ם (5973); פְּנֵ֥י (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.JOB.1.13",
+      "verseNumber": 13,
+      "text": "וַיְהִ֖י הַיּ֑וֹם וּבָנָ֨יו וּבְנֹתָ֤יו אֹֽכְלִים֙ וְשֹׁתִ֣ים יַ֔יִן בְּבֵ֖ית אֲחִיהֶ֥ם הַבְּכֽוֹר ׃ Lematy: וַיְהִ֖י (1961); הַיּ֑וֹם (3117); וּבָנָ֨יו (1121); וּבְנֹתָ֤יו (1323); אֹֽכְלִים֙ (398); וְשֹׁתִ֣ים (8354); יַ֔יִן (3196); בְּבֵ֖ית (1004); אֲחִיהֶ֥ם (251); הַבְּכֽוֹר (1060)."
+    },
+    {
+      "id": "orig.JOB.1.14",
+      "verseNumber": 14,
+      "text": "וּמַלְאָ֛ךְ בָּ֥א אֶל־אִיּ֖וֹב וַיֹּאמַ֑ר הַבָּקָר֙ הָי֣וּ חֹֽרְשׁ֔וֹת וְהָאֲתֹנ֖וֹת רֹע֥וֹת עַל־יְדֵיהֶֽם ׃ Lematy: וּמַלְאָ֛ךְ (4397); בָּ֥א (935); אֶל (413); אִיּ֖וֹב (347); וַיֹּאמַ֑ר (559); הַבָּקָר֙ (1241); הָי֣וּ (1961); חֹֽרְשׁ֔וֹת (2790); וְהָאֲתֹנ֖וֹת (860); רֹע֥וֹת (7462); עַל (5921); יְדֵיהֶֽם (3027)."
+    },
+    {
+      "id": "orig.JOB.1.15",
+      "verseNumber": 15,
+      "text": "וַתִּפֹּ֤ל שְׁבָא֙ וַתִּקָּחֵ֔ם וְאֶת־הַנְּעָרִ֖ים הִכּ֣וּ לְפִי־חָ֑רֶב וָֽאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ ׃ Lematy: וַתִּפֹּ֤ל (5307); שְׁבָא֙ (7614); וַתִּקָּחֵ֔ם (3947); וְאֶת (853); הַנְּעָרִ֖ים (5288); הִכּ֣וּ (5221); לְפִי (6310); חָ֑רֶב (2719); וָֽאִמָּ֨לְטָ֧ה (4422); רַק (7535); אֲנִ֛י (589); לְבַדִּ֖י (905); לְהַגִּ֥יד (5046); לָֽךְ (l)."
+    },
+    {
+      "id": "orig.JOB.1.16",
+      "verseNumber": 16,
+      "text": "ע֣וֹד ׀ זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ אֵ֣שׁ אֱלֹהִ֗ים נָֽפְלָה֙ מִן־הַשָּׁמַ֔יִם וַתִּבְעַ֥ר בַּצֹּ֛אן וּבַנְּעָרִ֖ים וַתֹּאכְלֵ֑ם וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ ׃ Lematy: ע֣וֹד (5750); זֶ֣ה (2088); מְדַבֵּ֗ר (1696); וְזֶה֮ (2088); בָּ֣א (935); וַיֹּאמַר֒ (559); אֵ֣שׁ (784); אֱלֹהִ֗ים (430); נָֽפְלָה֙ (5307); מִן (4480); הַשָּׁמַ֔יִם (8064); וַתִּבְעַ֥ר (1197); בַּצֹּ֛אן (6629); וּבַנְּעָרִ֖ים (5288); וַתֹּאכְלֵ֑ם (398); וָאִמָּ֨לְטָ֧ה (4422); רַק (7535); אֲנִ֛י (589); לְבַדִּ֖י (905); לְהַגִּ֥יד (5046); לָֽךְ (l)."
+    },
+    {
+      "id": "orig.JOB.1.17",
+      "verseNumber": 17,
+      "text": "ע֣וֹד ׀ זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ כַּשְׂדִּ֞ים שָׂ֣מוּ ׀ שְׁלֹשָׁ֣ה רָאשִׁ֗ים וַֽיִּפְשְׁט֤וּ עַל־הַגְּמַלִּים֙ וַיִּקָּח֔וּם וְאֶת־הַנְּעָרִ֖ים הִכּ֣וּ לְפִי־חָ֑רֶב וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ ׃ Lematy: ע֣וֹד (5750); זֶ֣ה (2088); מְדַבֵּ֗ר (1696); וְזֶה֮ (2088); בָּ֣א (935); וַיֹּאמַר֒ (559); כַּשְׂדִּ֞ים (3778); שָׂ֣מוּ (7760); שְׁלֹשָׁ֣ה (7969); רָאשִׁ֗ים (7218); וַֽיִּפְשְׁט֤וּ (6584); עַל (5921); הַגְּמַלִּים֙ (1581); וַיִּקָּח֔וּם (3947); וְאֶת (853); הַנְּעָרִ֖ים (5288); הִכּ֣וּ (5221); לְפִי (6310); חָ֑רֶב (2719); וָאִמָּ֨לְטָ֧ה (4422); רַק (7535); אֲנִ֛י (589); לְבַדִּ֖י (905); לְהַגִּ֥יד (5046); לָֽךְ (l)."
+    },
+    {
+      "id": "orig.JOB.1.18",
+      "verseNumber": 18,
+      "text": "עַ֚ד זֶ֣ה מְדַבֵּ֔ר וְזֶ֖ה בָּ֣א וַיֹּאמַ֑ר בָּנֶ֨יךָ וּבְנוֹתֶ֤יךָ אֹֽכְלִים֙ וְשֹׁתִ֣ים יַ֔יִן בְּבֵ֖ית אֲחִיהֶ֥ם הַבְּכֽוֹר ׃ Lematy: עַ֚ד (5704); זֶ֣ה (2088); מְדַבֵּ֔ר (1696); וְזֶ֖ה (2088); בָּ֣א (935); וַיֹּאמַ֑ר (559); בָּנֶ֨יךָ (1121); וּבְנוֹתֶ֤יךָ (1323); אֹֽכְלִים֙ (398); וְשֹׁתִ֣ים (8354); יַ֔יִן (3196); בְּבֵ֖ית (1004); אֲחִיהֶ֥ם (251); הַבְּכֽוֹר (1060)."
+    },
+    {
+      "id": "orig.JOB.1.19",
+      "verseNumber": 19,
+      "text": "וְהִנֵּה֩ ר֨וּחַ גְּדוֹלָ֜ה בָּ֣אָה ׀ מֵעֵ֣בֶר הַמִּדְבָּ֗ר וַיִּגַּע֙ בְּאַרְבַּע֙ פִּנּ֣וֹת הַבַּ֔יִת וַיִּפֹּ֥ל עַל־הַנְּעָרִ֖ים וַיָּמ֑וּתוּ וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ ׃ Lematy: וְהִנֵּה֩ (2009); ר֨וּחַ (7307); גְּדוֹלָ֜ה (1419); בָּ֣אָה (935); מֵעֵ֣בֶר (5676); הַמִּדְבָּ֗ר (4057); וַיִּגַּע֙ (5060); בְּאַרְבַּע֙ (702); פִּנּ֣וֹת (6438); הַבַּ֔יִת (1004); וַיִּפֹּ֥ל (5307); עַל (5921); הַנְּעָרִ֖ים (5288); וַיָּמ֑וּתוּ (4191); וָאִמָּ֨לְטָ֧ה (4422); רַק (7535); אֲנִ֛י (589); לְבַדִּ֖י (905); לְהַגִּ֥יד (5046); לָֽךְ (l)."
+    },
+    {
+      "id": "orig.JOB.1.20",
+      "verseNumber": 20,
+      "text": "וַיָּ֤קָם אִיּוֹב֙ וַיִּקְרַ֣ע אֶת־מְעִל֔וֹ וַיָּ֖גָז אֶת־רֹאשׁ֑וֹ וַיִּפֹּ֥ל אַ֖רְצָה וַיִּשְׁתָּֽחוּ ׃ Lematy: וַיָּ֤קָם (6965); אִיּוֹב֙ (347); וַיִּקְרַ֣ע (7167); אֶת (853); מְעִל֔וֹ (4598); וַיָּ֖גָז (1494); אֶת (853); רֹאשׁ֑וֹ (7218); וַיִּפֹּ֥ל (5307); אַ֖רְצָה (776); וַיִּשְׁתָּֽחוּ (7812)."
+    },
+    {
+      "id": "orig.JOB.1.21",
+      "verseNumber": 21,
+      "text": "וַיֹּאמֶר֩ עָרֹ֨ם יצתי מִבֶּ֣טֶן אִמִּ֗י וְעָרֹם֙ אָשׁ֣וּב שָׁ֔מָה יְהוָ֣ה נָתַ֔ן וַיהוָ֖ה לָקָ֑ח יְהִ֛י שֵׁ֥ם יְהוָ֖ה מְבֹרָֽךְ ׃ Lematy: וַיֹּאמֶר֩ (559); עָרֹ֨ם (6174); יצתי (3318); מִבֶּ֣טֶן (990); אִמִּ֗י (517); וְעָרֹם֙ (6174); אָשׁ֣וּב (7725); שָׁ֔מָה (8033); יְהוָ֣ה (3068); נָתַ֔ן (5414); וַיהוָ֖ה (3068); לָקָ֑ח (3947); יְהִ֛י (1961); שֵׁ֥ם (8034); יְהוָ֖ה (3068); מְבֹרָֽךְ (1288)."
+    },
+    {
+      "id": "orig.JOB.1.22",
+      "verseNumber": 22,
+      "text": "בְּכָל־זֹ֖את לֹא־חָטָ֣א אִיּ֑וֹב וְלֹא־נָתַ֥ן תִּפְלָ֖ה לֵאלֹהִֽים ׃ פ Lematy: בְּכָל (3605); זֹ֖את (2063); לֹא (3808); חָטָ֣א (2398); אִיּ֑וֹב (347); וְלֹא (3808); נָתַ֥ן (5414); תִּפְלָ֖ה (8604); לֵאלֹהִֽים (430)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOB.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Hiob w ziemi Us, nienaganny i prosty → siedmiu synów i trzy córki → dobytek i wielkość wśród synów Wschodu → uczty dzieci i ofiary ojca → synowie Boga przed PANEM i Przeciwnik (Satan) pośród nich → skąd przychodzisz → czy zwróciłeś serce na Hioba → czy bez przyczyny boi się Boga → ogrodzenie dokoła → dotknij wszystkiego, co ma → wszystko w twojej ręce, jego samego nie dotykaj → uczta w domu pierworodnego → Szeba i miecz → ogień Boga z nieba → Chaldejczycy i wielbłądy → wielki wiatr i dom → rozdarcie płaszcza, ogolenie głowy, pokłon → nagi wyszedłem, PAN dał i PAN wziął → nie zgrzeszył i nie przypisał Bogu niedorzeczności.\n- איש היה בארץ־עוץ איוב שמו והיה ׀ האיש ההוא תם וישר וירא אלהים וסר מרע ׃ (werset pierwszy) oddano „Był mąż w ziemi Us, Hiob było jego imię; i był ten mąż nienaganny i prosty, bojący się Boga i odwracający się od zła.” — karta decyzji.\n- ויולדו לו שבעה בנים ושלוש בנות ׃ (werset drugi) oddano „I urodzili mu się siedmiu synowie i trzy córki.” — karta decyzji.\n- ויהי מקנהו שבעת אלפי־צאן ושלשת אלפי גמלים וחמש מאות צמד־בקר וחמש מאות אתונות ועבדה רבה מאד ויהי האיש ההוא גדול מכל־בני־קדם ׃ (werset trzeci) oddano „I był jego dobytek: siedem tysięcy owiec i trzy tysiące wielbłądów, i pięćset jarzem bydła, i pięćset oślic, i bardzo liczna służba; i był ten mąż większy od wszystkich synów Wschodu.” — karta decyzji.\n- Ketiw/qere w wersecie czwarty: ketiw אחיתי/הם, qere אַחְיֽוֹתֵיהֶ֔ם; Przekład za qere — karta decyzji.\n- והלכו בניו ועשו משתה בית איש יומו ושלחו וקראו לשלשת אחיתיהם לאכל ולשתות עמהם ׃ (werset czwarty) oddano „I jego synowie chodzili i urządzali ucztę w domu każdego w jego dniu, i posyłali i wzywali swoje trzy siostry, aby jadły i piły z nimi.” — karta decyzji.\n- ויהי כי הקיפו ימי המשתה וישלח איוב ויקדשם והשכים בבקר והעלה עלות מספר כלם כי אמר איוב אולי חטאו בני וברכו אלהים בלבבם ככה יעשה איוב כל־הימים ׃ פ (werset piąty) oddano „I było, gdy dopełniły się dni uczty, Hiob posyłał i uświęcał ich, i wstawał wcześnie rano, i składał ofiary całopalne według liczby ich wszystkich; bo Hiob mówił: Może moi synowie zgrzeszyli i błogosławili Boga w swoim sercu. Tak czynił Hiob przez wszystkie dni.” — karta decyzji.\n- ויהי היום ויבאו בני האלהים להתיצב על־יהוה ויבוא גם־השטן בתוכם ׃ (werset szósty) oddano „I był dzień, gdy synowie Boga przyszli, aby stanąć przed PANEM, i przyszedł także Przeciwnik (Satan) pośród nich.” — karta decyzji.\n- ויאמר יהוה אל־השטן מאין תבא ויען השטן את־יהוה ויאמר משוט בארץ ומהתהלך בה ׃ (werset siódmy) oddano „I PAN powiedział do Przeciwnika (Satana): Skąd przychodzisz? A Przeciwnik (Satan) odpowiedział PANU i powiedział: Z wędrowania po ziemi i z przechadzania się po niej.” — karta decyzji.\n- ויאמר יהוה אל־השטן השמת לבך על־עבדי איוב כי אין כמהו בארץ איש תם וישר ירא אלהים וסר מרע ׃ (werset ósmy) oddano „I PAN powiedział do Przeciwnika (Satana): Czy zwróciłeś swoje serce na mojego sługę Hioba? Bo nie ma takiego jak on na ziemi: mąż nienaganny i prosty, bojący się Boga i odwracający się od zła.” — karta decyzji.\n- ויען השטן את־יהוה ויאמר החנם ירא איוב אלהים ׃ (werset dziewiąty) oddano „A Przeciwnik (Satan) odpowiedział PANU i powiedział: Czy bez przyczyny Hiob boi się Boga?” — karta decyzji.\n- Ketiw/qere w wersecie dziesiąty: ketiw את, qere אַ֠תָּה; Przekład za qere — karta decyzji.\n- הלא־את שכת בעדו ובעד־ביתו ובעד כל־אשר־לו מסביב מעשה ידיו ברכת ומקנהו פרץ בארץ ׃ (werset dziesiąty) oddano „Czy Ty nie ogrodziłeś go i jego domu, i wszystkiego, co ma, dokoła? Dzieło jego rąk pobłogosławiłeś, a jego dobytek rozprzestrzenił się na ziemi.” — karta decyzji.\n- ואולם שלח־נא ידך וגע בכל־אשר־לו אם־לא על־פניך יברכך ׃ (werset jedenasty) oddano „Jednak wyciągnij, proszę, swoją rękę i dotknij wszystkiego, co ma: czy nie w twarz będzie Cię błogosławił?” — karta decyzji.\n- ויאמר יהוה אל־השטן הנה כל־אשר־לו בידך רק אליו אל־תשלח ידך ויצא השטן מעם פני יהוה ׃ (werset dwunasty) oddano „I PAN powiedział do Przeciwnika (Satana): Oto wszystko, co ma, jest w twojej ręce; tylko na niego samego nie wyciągaj swojej ręki. I Przeciwnik (Satan) wyszedł sprzed oblicza PANA.” — karta decyzji.\n- ויהי היום ובניו ובנתיו אכלים ושתים יין בבית אחיהם הבכור ׃ (werset trzynasty) oddano „I był dzień, gdy jego synowie i jego córki jedli i pili wino w domu swojego brata, pierworodnego,” — karta decyzji.\n- ומלאך בא אל־איוב ויאמר הבקר היו חרשות והאתנות רעות על־ידיהם ׃ (werset czternasty) oddano „a posłaniec przyszedł do Hioba i powiedział: Bydło orało, a oślice pasły się obok nich,” — karta decyzji.\n- ותפל שבא ותקחם ואת־הנערים הכו לפי־חרב ואמלטה רק־אני לבדי להגיד לך ׃ (werset piętnasty) oddano „a Szeba napadła i zabrała je, a młodzieńców wybili ustami miecza; i uszedłem tylko ja sam, aby ci oznajmić.” — karta decyzji.\n- עוד ׀ זה מדבר וזה בא ויאמר אש אלהים נפלה מן־השמים ותבער בצאן ובנערים ותאכלם ואמלטה רק־אני לבדי להגיד לך ׃ (werset szesnasty) oddano „Jeszcze ten mówił, a inny przyszedł i powiedział: Ogień Boga spadł z nieba i spalił owce i młodzieńców, i pochłonął ich; i uszedłem tylko ja sam, aby ci oznajmić.” — karta decyzji.\n- עוד ׀ זה מדבר וזה בא ויאמר כשדים שמו ׀ שלשה ראשים ויפשטו על־הגמלים ויקחום ואת־הנערים הכו לפי־חרב ואמלטה רק־אני לבדי להגיד לך ׃ (werset siedemnasty) oddano „Jeszcze ten mówił, a inny przyszedł i powiedział: Chaldejczycy utworzyli trzy oddziały i rzucili się na wielbłądy, i zabrali je, a młodzieńców wybili ustami miecza; i uszedłem tylko ja sam, aby ci oznajmić.” — karta decyzji.\n- עד זה מדבר וזה בא ויאמר בניך ובנותיך אכלים ושתים יין בבית אחיהם הבכור ׃ (werset osiemnasty) oddano „Jeszcze ten mówił, a inny przyszedł i powiedział: Twoi synowie i twoje córki jedli i pili wino w domu swojego brata, pierworodnego,” — karta decyzji.\n- והנה רוח גדולה באה ׀ מעבר המדבר ויגע בארבע פנות הבית ויפל על־הנערים וימותו ואמלטה רק־אני לבדי להגיד לך ׃ (werset dziewiętnasty) oddano „a oto wielki wiatr przyszedł zza pustyni i uderzył w cztery narożniki domu, i dom upadł na młodzieńców, i umarli; i uszedłem tylko ja sam, aby ci oznajmić.” — karta decyzji.\n- ויקם איוב ויקרע את־מעלו ויגז את־ראשו ויפל ארצה וישתחו ׃ (werset dwudziesty) oddano „I Hiob wstał i rozdarł swój płaszcz, i ogolił swoją głowę, i padł na ziemię, i oddał pokłon.” — karta decyzji.\n- Ketiw/qere w wersecie dwudziesty pierwszy: ketiw יצתי, qere יָצָ֜אתִי; Przekład za qere — karta decyzji.\n- ויאמר ערם יצתי מבטן אמי וערם אשוב שמה יהוה נתן ויהוה לקח יהי שם יהוה מברך ׃ (werset dwudziesty pierwszy) oddano „I powiedział: Nagi wyszedłem z łona mojej matki i nagi tam powrócę; PAN dał i PAN wziął; niech imię PANA będzie błogosławione.” — karta decyzji.\n- בכל־זאת לא־חטא איוב ולא־נתן תפלה לאלהים ׃ פ (werset dwudziesty drugi) oddano „W tym wszystkim Hiob nie zgrzeszył i nie przypisał Bogu niedorzeczności.” — karta decyzji.\n- בְּנֵי הָאֱלֹהִים (werset szósty) oddano „synowie Boga” — bez rozstrzygania w Przekładzie, kim są; tekst pokazuje ich stających przed PANEM.\n- בֵּרַךְ w wersetach piątym i jedenastym oddano dosłownie „błogosławić” — w tych miejscach czasownik pełni rolę eufemizmu; dosłowność zachowuje formę oryginału, a alternatywa na kartach pokazuje sens eufemistyczny, bez dopisywania go do tekstu Przekładu.\n- לְפִי־חֶרֶב (wersety piętnasty i siedemnasty) oddano dosłownie „ustami miecza” — idiom hebrajski; alternatywa „ostrzem miecza” na kartach.\n- Powtórzenie „i uszedłem tylko ja sam, aby ci oznajmić” (wersety piętnasty, szesnasty, siedemnasty i dziewiętnasty) zachowane w tej samej formie, jak w oryginale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — הַשָּׂטָן jako „Przeciwnik (Satan)” (cały rozdział)\nPropozycja: הַשָּׂטָן (z rodzajnikiem określonym, lemat Strong 7854) oddawać konsekwentnie jako „Przeciwnik (Satan)” we wszystkich wystąpieniach rozdziału (rekomenduję). Alternatywa: samo „Przeciwnik” bez nawiasu albo samo imię „Satan” bez rodzajnika. Uzasadnienie: w tekście hebrajskim występuje rzeczownik pospolity z rodzajnikiem הַ־, nie samo imię własne bez rodzajnika; oddanie „Przeciwnik” zachowuje tę formę i znaczenie lematu (przeciwnik, oskarżyciel), a nawias „(Satan)” zachowuje rozpoznawalność postaci dla czytelnika polskiego, bez dopisywania doktryny o naturze czy randze tej postaci — tekst rozdziału pokazuje ją wyłącznie w scenie przed PANEM i w działaniu za Jego dopuszczeniem, i tylko to Przekład oddaje. Status: YELLOW.\n\n### YELLOW 2 — Był mąż w ziemi Us, Hiob było jego imi… (werset pierwszy)\nPropozycja: „Był mąż w ziemi Us, Hiob było jego imię; i był ten mąż nienaganny i prosty, bojący się Boga i odwracający się od zła.” (rekomenduję). Alternatywa: „W ziemi Us żył mąż imieniem Hiob; był to człowiek nienaganny i prawy, bojący się Boga i stroniący od zła.”. Uzasadnienie: איש היה בארץ־עוץ איוב שמו והיה ׀ האיש ההוא תם וישר וירא אלהים וסר מרע ׃. Status: YELLOW.\n\n### YELLOW 3 — I urodzili mu się siedmiu synowie i tr… (werset drugi)\nPropozycja: „I urodzili mu się siedmiu synowie i trzy córki.” (rekomenduję). Alternatywa: „Urodziło mu się siedmiu synów i trzy córki.”. Uzasadnienie: ויולדו לו שבעה בנים ושלוש בנות ׃. Status: YELLOW.\n\n### YELLOW 4 — I był jego dobytek: siedem tysięcy owi… (werset trzeci)\nPropozycja: „I był jego dobytek: siedem tysięcy owiec i trzy tysiące wielbłądów, i pięćset jarzem bydła, i pięćset oślic, i bardzo liczna służba; i był ten mąż większy od wszystkich synów Wschodu.” (rekomenduję). Alternatywa: „Miał siedem tysięcy owiec, trzy tysiące wielbłądów, pięćset par wołów, pięćset oślic i bardzo liczną służbę; był większy od wszystkich ludzi Wschodu.”. Uzasadnienie: ויהי מקנהו שבעת אלפי־צאן ושלשת אלפי גמלים וחמש מאות צמד־בקר וחמש מאות אתונות ועבדה רבה מאד ויהי האיש ההוא גדול מכל־בני־קדם ׃. Status: YELLOW.\n\n### YELLOW 5 — ketiw אחיתי/הם, qere אַחְיֽוֹתֵיהֶ֔ם (werset czwarty)\nPropozycja: Przekład za qere אַחְיֽוֹתֵיהֶ֔ם, ketiw אחיתי/הם zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw אחיתי/הם. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Job.xml`. Status: YELLOW.\n\n### YELLOW 6 — I jego synowie chodzili i urządzali uc… (werset czwarty)\nPropozycja: „I jego synowie chodzili i urządzali ucztę w domu każdego w jego dniu, i posyłali i wzywali swoje trzy siostry, aby jadły i piły z nimi.” (rekomenduję). Alternatywa: „Jego synowie urządzali uczty, każdy w swoim dniu w swoim domu, i zapraszali trzy siostry, aby jadły i piły z nimi.”. Uzasadnienie: והלכו בניו ועשו משתה בית איש יומו ושלחו וקראו לשלשת אחיתיהם לאכל ולשתות עמהם ׃. Status: YELLOW.\n\n### YELLOW 7 — I było, gdy dopełniły się dni uczty, H… (werset piąty)\nPropozycja: „I było, gdy dopełniły się dni uczty, Hiob posyłał i uświęcał ich, i wstawał wcześnie rano, i składał ofiary całopalne według liczby ich wszystkich; bo Hiob mówił: Może moi synowie zgrzeszyli i błogosławili Boga w swoim sercu. Tak czynił Hiob przez wszystkie dni.” (rekomenduję). Alternatywa: „Gdy dni uczt dobiegały końca, Hiob posyłał po nich, uświęcał ich, wstawał wcześnie rano i składał całopalenia za każdego z nich, mówiąc: Może moi synowie zgrzeszyli i w sercu złorzeczyli Bogu. Tak czynił zawsze.”. Uzasadnienie: ויהי כי הקיפו ימי המשתה וישלח איוב ויקדשם והשכים בבקר והעלה עלות מספר כלם כי אמר איוב אולי חטאו בני וברכו אלהים בלבבם ככה יעשה איוב כל־הימים ׃ פ. Status: YELLOW.\n\n### YELLOW 8 — I był dzień, gdy synowie Boga przyszli… (werset szósty)\nPropozycja: „I był dzień, gdy synowie Boga przyszli, aby stanąć przed PANEM, i przyszedł także Przeciwnik (Satan) pośród nich.” (rekomenduję). Alternatywa: „Pewnego dnia synowie Boga przyszli stanąć przed PANEM, a pośród nich przyszedł też Przeciwnik (Satan).”. Uzasadnienie: ויהי היום ויבאו בני האלהים להתיצב על־יהוה ויבוא גם־השטן בתוכם ׃. Status: YELLOW.\n\n### YELLOW 9 — I PAN powiedział do Przeciwnika (Satan… (werset siódmy)\nPropozycja: „I PAN powiedział do Przeciwnika (Satana): Skąd przychodzisz? A Przeciwnik (Satan) odpowiedział PANU i powiedział: Z wędrowania po ziemi i z przechadzania się po niej.” (rekomenduję). Alternatywa: „PAN zapytał Przeciwnika (Satana): Skąd przychodzisz? Przeciwnik (Satan) odpowiedział: Z wędrówki po ziemi i przechadzania się po niej.”. Uzasadnienie: ויאמר יהוה אל־השטן מאין תבא ויען השטן את־יהוה ויאמר משוט בארץ ומהתהלך בה ׃. Status: YELLOW.\n\n### YELLOW 10 — I PAN powiedział do Przeciwnika (Satan… (werset ósmy)\nPropozycja: „I PAN powiedział do Przeciwnika (Satana): Czy zwróciłeś swoje serce na mojego sługę Hioba? Bo nie ma takiego jak on na ziemi: mąż nienaganny i prosty, bojący się Boga i odwracający się od zła.” (rekomenduję). Alternatywa: „PAN rzekł do Przeciwnika (Satana): Czy zwróciłeś uwagę na mojego sługę Hioba? Nie ma na ziemi takiego jak on: nienaganny i prosty, bojący się Boga i odwracający się od zła.”. Uzasadnienie: ויאמר יהוה אל־השטן השמת לבך על־עבדי איוב כי אין כמהו בארץ איש תם וישר ירא אלהים וסר מרע ׃. Status: YELLOW.\n\n### YELLOW 11 — A Przeciwnik (Satan) odpowiedział PANU… (werset dziewiąty)\nPropozycja: „A Przeciwnik (Satan) odpowiedział PANU i powiedział: Czy bez przyczyny Hiob boi się Boga?” (rekomenduję). Alternatywa: „Przeciwnik (Satan) odpowiedział PANU: Czy Hiob boi się Boga za darmo?”. Uzasadnienie: ויען השטן את־יהוה ויאמר החנם ירא איוב אלהים ׃. Status: YELLOW.\n\n### YELLOW 12 — ketiw את, qere אַ֠תָּה (werset dziesiąty)\nPropozycja: Przekład za qere אַ֠תָּה, ketiw את zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw את. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Job.xml`. Status: YELLOW.\n\n### YELLOW 13 — Czy Ty nie ogrodziłeś go i jego domu,… (werset dziesiąty)\nPropozycja: „Czy Ty nie ogrodziłeś go i jego domu, i wszystkiego, co ma, dokoła? Dzieło jego rąk pobłogosławiłeś, a jego dobytek rozprzestrzenił się na ziemi.” (rekomenduję). Alternatywa: „Czy nie otoczył go płotem, jego i jego domu, i wszystkiego, co ma? Pobłogosławiłeś dzieło jego rąk, a dobytek jego rozmnożył się na ziemi.”. Uzasadnienie: הלא־את שכת בעדו ובעד־ביתו ובעד כל־אשר־לו מסביב מעשה ידיו ברכת ומקנהו פרץ בארץ ׃. Status: YELLOW.\n\n### YELLOW 14 — Jednak wyciągnij, proszę, swoją rękę i… (werset jedenasty)\nPropozycja: „Jednak wyciągnij, proszę, swoją rękę i dotknij wszystkiego, co ma: czy nie w twarz będzie Cię błogosławił?” (rekomenduję). Alternatywa: „Ale wyciągnij rękę i dotknij wszystkiego, co ma, a zobaczysz, czy nie złorzeczy Ci w twarz.”. Uzasadnienie: ואולם שלח־נא ידך וגע בכל־אשר־לו אם־לא על־פניך יברכך ׃. Status: YELLOW.\n\n### YELLOW 15 — I PAN powiedział do Przeciwnika (Satan… (werset dwunasty)\nPropozycja: „I PAN powiedział do Przeciwnika (Satana): Oto wszystko, co ma, jest w twojej ręce; tylko na niego samego nie wyciągaj swojej ręki. I Przeciwnik (Satan) wyszedł sprzed oblicza PANA.” (rekomenduję). Alternatywa: „PAN rzekł do Przeciwnika (Satana): Oto wszystko, co ma, oddaję w twoją rękę, tylko jego samego nie dotykaj. I Przeciwnik (Satan) odszedł sprzed oblicza PANA.”. Uzasadnienie: ויאמר יהוה אל־השטן הנה כל־אשר־לו בידך רק אליו אל־תשלח ידך ויצא השטן מעם פני יהוה ׃. Status: YELLOW.\n\n### YELLOW 16 — I był dzień, gdy jego synowie i jego c… (werset trzynasty)\nPropozycja: „I był dzień, gdy jego synowie i jego córki jedli i pili wino w domu swojego brata, pierworodnego,” (rekomenduję). Alternatywa: „Pewnego dnia, gdy synowie i córki Hioba jedli i pili wino w domu najstarszego brata,”. Uzasadnienie: ויהי היום ובניו ובנתיו אכלים ושתים יין בבית אחיהם הבכור ׃. Status: YELLOW.\n\n### YELLOW 17 — a posłaniec przyszedł do Hioba i powie… (werset czternasty)\nPropozycja: „a posłaniec przyszedł do Hioba i powiedział: Bydło orało, a oślice pasły się obok nich,” (rekomenduję). Alternatywa: „przyszedł do Hioba posłaniec i rzekł: Woły orały, a oślice pasły się obok nich,”. Uzasadnienie: ומלאך בא אל־איוב ויאמר הבקר היו חרשות והאתנות רעות על־ידיהם ׃. Status: YELLOW.\n\n### YELLOW 18 — a Szeba napadła i zabrała je, a młodzi… (werset piętnasty)\nPropozycja: „a Szeba napadła i zabrała je, a młodzieńców wybili ustami miecza; i uszedłem tylko ja sam, aby ci oznajmić.” (rekomenduję). Alternatywa: „gdy Szeba napadła i zabrała je, a sługi wybiła ostrzem miecza; uszedłem tylko ja, aby ci donieść.”. Uzasadnienie: ותפל שבא ותקחם ואת־הנערים הכו לפי־חרב ואמלטה רק־אני לבדי להגיד לך ׃. Status: YELLOW.\n\n### YELLOW 19 — Jeszcze ten mówił, a inny przyszedł i… (werset szesnasty)\nPropozycja: „Jeszcze ten mówił, a inny przyszedł i powiedział: Ogień Boga spadł z nieba i spalił owce i młodzieńców, i pochłonął ich; i uszedłem tylko ja sam, aby ci oznajmić.” (rekomenduję). Alternatywa: „Jeszcze mówił, gdy przyszedł inny i rzekł: Ogień Boga spadł z nieba, spalił owce i sługi i pochłonął ich; uszedłem tylko ja, aby ci donieść.”. Uzasadnienie: עוד ׀ זה מדבר וזה בא ויאמר אש אלהים נפלה מן־השמים ותבער בצאן ובנערים ותאכלם ואמלטה רק־אני לבדי להגיד לך ׃. Status: YELLOW.\n\n### YELLOW 20 — Jeszcze ten mówił, a inny przyszedł i… (werset siedemnasty)\nPropozycja: „Jeszcze ten mówił, a inny przyszedł i powiedział: Chaldejczycy utworzyli trzy oddziały i rzucili się na wielbłądy, i zabrali je, a młodzieńców wybili ustami miecza; i uszedłem tylko ja sam, aby ci oznajmić.” (rekomenduję). Alternatywa: „Jeszcze mówił, gdy przyszedł inny i rzekł: Chaldejczycy podzielili się na trzy oddziały, rzucili się na wielbłądy i zabrali je, a sługi wybili ostrzem miecza; uszedłem tylko ja, aby ci donieść.”. Uzasadnienie: עוד ׀ זה מדבר וזה בא ויאמר כשדים שמו ׀ שלשה ראשים ויפשטו על־הגמלים ויקחום ואת־הנערים הכו לפי־חרב ואמלטה רק־אני לבדי להגיד לך ׃. Status: YELLOW.\n\n### YELLOW 21 — Jeszcze ten mówił, a inny przyszedł i… (werset osiemnasty)\nPropozycja: „Jeszcze ten mówił, a inny przyszedł i powiedział: Twoi synowie i twoje córki jedli i pili wino w domu swojego brata, pierworodnego,” (rekomenduję). Alternatywa: „Jeszcze mówił, gdy przyszedł inny i rzekł: Twoi synowie i córki jedli i pili wino w domu najstarszego brata,”. Uzasadnienie: עד זה מדבר וזה בא ויאמר בניך ובנותיך אכלים ושתים יין בבית אחיהם הבכור ׃. Status: YELLOW.\n\n### YELLOW 22 — a oto wielki wiatr przyszedł zza pusty… (werset dziewiętnasty)\nPropozycja: „a oto wielki wiatr przyszedł zza pustyni i uderzył w cztery narożniki domu, i dom upadł na młodzieńców, i umarli; i uszedłem tylko ja sam, aby ci oznajmić.” (rekomenduję). Alternatywa: „a oto wielki wiatr nadszedł zza pustyni, uderzył w cztery narożniki domu i dom zawalił się na młodych ludzi, i zginęli; uszedłem tylko ja, aby ci donieść.”. Uzasadnienie: והנה רוח גדולה באה ׀ מעבר המדבר ויגע בארבע פנות הבית ויפל על־הנערים וימותו ואמלטה רק־אני לבדי להגיד לך ׃. Status: YELLOW.\n\n### YELLOW 23 — I Hiob wstał i rozdarł swój płaszcz, i… (werset dwudziesty)\nPropozycja: „I Hiob wstał i rozdarł swój płaszcz, i ogolił swoją głowę, i padł na ziemię, i oddał pokłon.” (rekomenduję). Alternatywa: „Hiob wstał, rozdarł płaszcz, ogolił głowę, padł na ziemię i oddał pokłon.”. Uzasadnienie: ויקם איוב ויקרע את־מעלו ויגז את־ראשו ויפל ארצה וישתחו ׃. Status: YELLOW.\n\n### YELLOW 24 — ketiw יצתי, qere יָצָ֜אתִי (werset dwudziesty pierwszy)\nPropozycja: Przekład za qere יָצָ֜אתִי, ketiw יצתי zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw יצתי. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Job.xml`. Status: YELLOW.\n\n### YELLOW 25 — I powiedział: Nagi wyszedłem z łona mo… (werset dwudziesty pierwszy)\nPropozycja: „I powiedział: Nagi wyszedłem z łona mojej matki i nagi tam powrócę; PAN dał i PAN wziął; niech imię PANA będzie błogosławione.” (rekomenduję). Alternatywa: „I rzekł: Nagi wyszedłem z łona matki i nagi tam wrócę. PAN dał, PAN wziął; niech imię PANA będzie błogosławione.”. Uzasadnienie: ויאמר ערם יצתי מבטן אמי וערם אשוב שמה יהוה נתן ויהוה לקח יהי שם יהוה מברך ׃. Status: YELLOW.\n\n### YELLOW 26 — W tym wszystkim Hiob nie zgrzeszył i n… (werset dwudziesty drugi)\nPropozycja: „W tym wszystkim Hiob nie zgrzeszył i nie przypisał Bogu niedorzeczności.” (rekomenduję). Alternatywa: „W tym wszystkim Hiob nie zgrzeszył ani nie zarzucił Bogu niczego niestosownego.”. Uzasadnienie: בכל־זאת לא־חטא איוב ולא־נתן תפלה לאלהים ׃ פ. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOB.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nHiob traci w jednym dniu dobytek, sługi i dzieci — a pierwszą odpowiedzią jest rozdarcie płaszcza, ogolenie głowy, padnięcie na ziemię i pokłon: „PAN dał i PAN wziął; niech imię PANA będzie błogosławione”.\n\nPytania: Czy moja wiara trzyma się Boga, czy tylko ogrodzenia dokoła mnie? Czy potrafię błogosławić imię PANA także wtedy, gdy wieści przychodzą jedna za drugą?\n\nGest na dziś: nazwij przed Bogiem jedną rzecz, którą masz, i podziękuj za nią jako za dar, nie własność.\n\nModlitwa: PANIE, naucz mnie pokłonu Hioba — serca, które błogosławi Twoje imię i w darze, i w stracie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

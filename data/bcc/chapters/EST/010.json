@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EST",
+  "slug": "estery",
+  "bookName": "Księga Estery",
+  "shortRef": "Est 10",
+  "chapter": 10,
+  "chapterTitle": "Księga Estery — Rozdział 10",
+  "expectedVerseCount": 3,
+  "edition": "bcc-pl",
+  "revision": "0.42.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-EST5-JOB4"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/estery/10/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Rozdział 10",
+      "startVerse": 1,
+      "endVerse": 3
+    }
+  ],
+  "verses": [
+    {
+      "id": "EST.10.1",
+      "number": 1,
+      "text": "I król Aswerus nałożył daninę na ziemię i wyspy morza.",
+      "sourceRefs": [
+        "orig.EST.10.1"
+      ]
+    },
+    {
+      "id": "EST.10.2",
+      "number": 2,
+      "text": "A wszystkie dzieła jego mocy i jego potęgi, i dokładny opis wielkości Mordechaja, którego król wywyższył, czy nie są zapisane w księdze dziejów królów Medii i Persji?",
+      "sourceRefs": [
+        "orig.EST.10.2"
+      ]
+    },
+    {
+      "id": "EST.10.3",
+      "number": 3,
+      "text": "Bo Mordechaj Żyd był drugi po królu Aswerusie, i wielki u Żydów, i miły większości swoich braci, szukający dobra swojego ludu i mówiący pokój do całego swojego potomstwa.",
+      "sourceRefs": [
+        "orig.EST.10.3"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EST.10.1",
+      "verseNumber": 1,
+      "text": "וַיָּשֶׂם֩ הַמֶּ֨לֶךְ אחשרש ׀ מַ֛ס עַל־הָאָ֖רֶץ וְאִיֵּ֥י הַיָּֽם ׃ Lematy: וַיָּשֶׂם֩ (7760); הַמֶּ֨לֶךְ (4428); אחשרש (325); מַ֛ס (4522); עַל (5921); הָאָ֖רֶץ (776); וְאִיֵּ֥י (339); הַיָּֽם (3220)."
+    },
+    {
+      "id": "orig.EST.10.2",
+      "verseNumber": 2,
+      "text": "וְכָל־מַעֲשֵׂ֤ה תָקְפּוֹ֙ וּגְב֣וּרָת֔וֹ וּפָרָשַׁת֙ גְּדֻלַּ֣ת מָרְדֳּכַ֔י אֲשֶׁ֥ר גִּדְּל֖וֹ הַמֶּ֑לֶךְ הֲלוֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֨פֶר֙ דִּבְרֵ֣י הַיָּמִ֔ים לְמַלְכֵ֖י מָדַ֥י וּפָרָֽס ׃ Lematy: וְכָל (3605); מַעֲשֵׂ֤ה (4639); תָקְפּוֹ֙ (8633); וּגְב֣וּרָת֔וֹ (1369); וּפָרָשַׁת֙ (6575); גְּדֻלַּ֣ת (1420); מָרְדֳּכַ֔י (4782); אֲשֶׁ֥ר (834); גִּדְּל֖וֹ (1431); הַמֶּ֑לֶךְ (4428); הֲלוֹא (3808); הֵ֣ם (1992); כְּתוּבִ֗ים (3789); עַל (5921); סֵ֨פֶר֙ (5612); דִּבְרֵ֣י (1697); הַיָּמִ֔ים (3117); לְמַלְכֵ֖י (4428); מָדַ֥י (4074); וּפָרָֽס (6539)."
+    },
+    {
+      "id": "orig.EST.10.3",
+      "verseNumber": 3,
+      "text": "כִּ֣י ׀ מָרְדֳּכַ֣י הַיְּהוּדִ֗י מִשְׁנֶה֙ לַמֶּ֣לֶךְ אֲחַשְׁוֵר֔וֹשׁ וְגָדוֹל֙ לַיְּהוּדִ֔ים וְרָצ֖וּי לְרֹ֣ב אֶחָ֑יו דֹּרֵ֥שׁ טוֹב֙ לְעַמּ֔וֹ וְדֹבֵ֥ר שָׁל֖וֹם לְכָל־זַרְעֽוֹ ׃ Lematy: כִּ֣י (3588); מָרְדֳּכַ֣י (4782); הַיְּהוּדִ֗י (3064); מִשְׁנֶה֙ (4932); לַמֶּ֣לֶךְ (4428); אֲחַשְׁוֵר֔וֹשׁ (325); וְגָדוֹל֙ (1419); לַיְּהוּדִ֔ים (3064); וְרָצ֖וּי (7521); לְרֹ֣ב (7230); אֶחָ֑יו (251); דֹּרֵ֥שׁ (1875); טוֹב֙ (2896); לְעַמּ֔וֹ (5971); וְדֹבֵ֥ר (1696); שָׁל֖וֹם (7965); לְכָל (3605); זַרְעֽוֹ (2233)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EST.10",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: danina na ziemię i wyspy morza → dzieła mocy i potęgi króla oraz wielkość Mordechaja w księdze dziejów królów Medii i Persji → Mordechaj drugi po królu, wielki u Żydów, miły braciom, szukający dobra ludu i mówiący pokój potomstwu.\n- Ketiw/qere w wersecie pierwszym: ketiw אחשרש, qere אֲחַשְׁוֵר֧וֹשׁ; Przekład za qere — karta decyzji.\n- וישם המלך אחשרש ׀ מס על־הארץ ואיי הים ׃ (werset pierwszy) oddano „I król Aswerus nałożył daninę na ziemię i wyspy morza.” — karta decyzji.\n- וכל־מעשה תקפו וגבורתו ופרשת גדלת מרדכי אשר גדלו המלך הלוא־הם כתובים על־ספר דברי הימים למלכי מדי ופרס ׃ (werset drugi) oddano „A wszystkie dzieła jego mocy i jego potęgi, i dokładny opis wielkości Mordechaja, którego król wywyższył, czy nie są zapisane w księdze dziejów królów Medii i Persji?” — karta decyzji.\n- כי ׀ מרדכי היהודי משנה למלך אחשורוש וגדול ליהודים ורצוי לרב אחיו דרש טוב לעמו ודבר שלום לכל־זרעו ׃ (werset trzeci) oddano „Bo Mordechaj Żyd był drugi po królu Aswerusie, i wielki u Żydów, i miły większości swoich braci, szukający dobra swojego ludu i mówiący pokój do całego swojego potomstwa.” — karta decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — ketiw אחשרש, qere אֲחַשְׁוֵר֧וֹשׁ (werset pierwszy)\nPropozycja: Przekład za qere אֲחַשְׁוֵר֧וֹשׁ, ketiw אחשרש zachowane w warstwie Oryginał (rekomenduję). Alternatywa: Przekład za ketiw אחשרש. Uzasadnienie: zapis ketiw/qere w pliku źródłowym `Esth.xml`. Status: YELLOW.\n\n### YELLOW 2 — I król Aswerus nałożył daninę na z… (werset pierwszy)\nPropozycja: „I król Aswerus nałożył daninę na ziemię i wyspy morza.” (rekomenduję). Alternatywa: „Król Aswerus nałożył daninę na kraj i na wyspy morza.”. Uzasadnienie: וישם המלך אחשרש ׀ מס על־הארץ ואיי הים ׃. Status: YELLOW.\n\n### YELLOW 3 — A wszystkie dzieła jego mocy i jeg… (werset drugi)\nPropozycja: „A wszystkie dzieła jego mocy i jego potęgi, i dokładny opis wielkości Mordechaja, którego król wywyższył, czy nie są zapisane w księdze dziejów królów Medii i Persji?” (rekomenduję). Alternatywa: „Wszystkie dzieła jego mocy i potęgi oraz dokładny opis wielkości Mordechaja, którego król wywyższył, są przecież zapisane w księdze dziejów królów Medii i Persji.”. Uzasadnienie: וכל־מעשה תקפו וגבורתו ופרשת גדלת מרדכי אשר גדלו המלך הלוא־הם כתובים על־ספר דברי הימים למלכי מדי ופרס ׃. Status: YELLOW.\n\n### YELLOW 4 — Bo Mordechaj Żyd był drugi po król… (werset trzeci)\nPropozycja: „Bo Mordechaj Żyd był drugi po królu Aswerusie, i wielki u Żydów, i miły większości swoich braci, szukający dobra swojego ludu i mówiący pokój do całego swojego potomstwa.” (rekomenduję). Alternatywa: „Mordechaj Żyd był bowiem drugi po królu Aswerusie, wielki wśród Żydów i miły większości swoich braci; szukał dobra swojego ludu i mówił pokój do całego swojego potomstwa.”. Uzasadnienie: כי ׀ מרדכי היהודי משנה למלך אחשורוש וגדול ליהודים ורצוי לרב אחיו דרש טוב לעמו ודבר שלום לכל־זרעו ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EST.10",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKsięga kończy się nie tronem, lecz służbą: Mordechaj drugi po królu szuka dobra swojego ludu i mówi pokój do całego potomstwa. Wielkość zapisana w księdze dziejów okazuje się wielkością dla innych.\n\nPytania: Czy moja pozycja służy dobru ludzi, czy tylko mnie? Czy mówię pokój do tych, którzy przyjdą po mnie?\n\nGest na dziś: zrób dziś jedną rzecz dla dobra swojej wspólnoty i powiedz słowo pokoju jednej osobie.\n\nModlitwa: Boże, daj mi serce Mordechaja: szukać dobra ludu i mówić pokój potomstwu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
