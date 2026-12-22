@@ -1,0 +1,470 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "DAN",
+  "slug": "daniela",
+  "bookName": "Księga Daniela",
+  "shortRef": "Dn 6",
+  "chapter": 6,
+  "chapterTitle": "Księga Daniela — Rozdział 6",
+  "expectedVerseCount": 29,
+  "edition": "bcc-pl",
+  "revision": "0.76.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-23",
+    "decisionId": "BCC-2026-12-23-DAN1-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-23",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/daniela/6/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Dariusz i stu dwudziestu satrapów",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Powód tylko w prawie jego Boga",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Zakaz na trzydzieści dni",
+      "startVerse": 7,
+      "endVerse": 10
+    },
+    {
+      "title": "Okna otwarte ku Jerozolimie",
+      "startVerse": 11,
+      "endVerse": 14
+    },
+    {
+      "title": "Król usiłuje ocalić",
+      "startVerse": 15,
+      "endVerse": 16
+    },
+    {
+      "title": "Jama lwów i kamień",
+      "startVerse": 17,
+      "endVerse": 19
+    },
+    {
+      "title": "O świcie przy jamie",
+      "startVerse": 20,
+      "endVerse": 23
+    },
+    {
+      "title": "Wyciągnięty z jamy",
+      "startVerse": 24,
+      "endVerse": 25
+    },
+    {
+      "title": "Rozkaz Dariusza; Bóg żywy",
+      "startVerse": 26,
+      "endVerse": 29
+    }
+  ],
+  "verses": [
+    {
+      "id": "DAN.6.1",
+      "number": 1,
+      "text": "A Dariusz Med przyjął królestwo, mając około sześćdziesięciu dwóch lat.",
+      "sourceRefs": [
+        "orig.DAN.6.1"
+      ]
+    },
+    {
+      "id": "DAN.6.2",
+      "number": 2,
+      "text": "Spodobało się Dariuszowi i ustanowił nad królestwem stu dwudziestu satrapów, aby byli w całym królestwie,",
+      "sourceRefs": [
+        "orig.DAN.6.2"
+      ]
+    },
+    {
+      "id": "DAN.6.3",
+      "number": 3,
+      "text": "a nad nimi trzech zwierzchników, z których jednym był Daniel, aby ci satrapowie zdawali im rachunek, a król nie ponosił szkody.",
+      "sourceRefs": [
+        "orig.DAN.6.3"
+      ]
+    },
+    {
+      "id": "DAN.6.4",
+      "number": 4,
+      "text": "Wtedy ten Daniel przewyższał zwierzchników i satrapów, ponieważ był w nim nadzwyczajny duch, a król zamierzał ustanowić go nad całym królestwem.",
+      "sourceRefs": [
+        "orig.DAN.6.4"
+      ]
+    },
+    {
+      "id": "DAN.6.5",
+      "number": 5,
+      "text": "Wtedy zwierzchnicy i satrapowie szukali powodu przeciw Danielowi ze strony królestwa, lecz nie mogli znaleźć żadnego powodu ani przewinienia, ponieważ był wierny i nie znaleziono przy nim żadnego zaniedbania ani przewinienia.",
+      "sourceRefs": [
+        "orig.DAN.6.5"
+      ]
+    },
+    {
+      "id": "DAN.6.6",
+      "number": 6,
+      "text": "Wtedy ci mężowie rzekli: Nie znajdziemy przeciw temu Danielowi żadnego powodu, chyba że znajdziemy przeciw niemu w prawie jego Boga.",
+      "sourceRefs": [
+        "orig.DAN.6.6"
+      ]
+    },
+    {
+      "id": "DAN.6.7",
+      "number": 7,
+      "text": "Wtedy ci zwierzchnicy i satrapowie wtargnęli do króla i tak mu rzekli: Królu Dariuszu, żyj na wieki!",
+      "sourceRefs": [
+        "orig.DAN.6.7"
+      ]
+    },
+    {
+      "id": "DAN.6.8",
+      "number": 8,
+      "text": "Wszyscy zwierzchnicy królestwa, namiestnicy i satrapowie, doradcy i zarządcy uradzili, aby ustanowić królewskie postanowienie i umocnić zakaz, że każdy, kto w ciągu trzydziestu dni będzie zanosił prośbę do jakiegokolwiek boga lub człowieka, oprócz ciebie, królu, zostanie wrzucony do jamy lwów.",
+      "sourceRefs": [
+        "orig.DAN.6.8"
+      ]
+    },
+    {
+      "id": "DAN.6.9",
+      "number": 9,
+      "text": "Teraz, królu, ustanów zakaz i podpisz pismo, aby nie można go było zmienić, według prawa Medów i Persów, które nie przemija.",
+      "sourceRefs": [
+        "orig.DAN.6.9"
+      ]
+    },
+    {
+      "id": "DAN.6.10",
+      "number": 10,
+      "text": "Z tego powodu król Dariusz podpisał pismo i zakaz.",
+      "sourceRefs": [
+        "orig.DAN.6.10"
+      ]
+    },
+    {
+      "id": "DAN.6.11",
+      "number": 11,
+      "text": "A Daniel, gdy dowiedział się, że pismo zostało podpisane, poszedł do swojego domu; a okna w jego górnej izbie były otwarte ku Jerozolimie; i trzy razy dziennie klękał na kolana, modlił się i dziękował przed swoim Bogiem, tak jak czynił wcześniej.",
+      "sourceRefs": [
+        "orig.DAN.6.11"
+      ]
+    },
+    {
+      "id": "DAN.6.12",
+      "number": 12,
+      "text": "Wtedy ci mężowie wtargnęli i znaleźli Daniela proszącego i błagającego łaski przed swoim Bogiem.",
+      "sourceRefs": [
+        "orig.DAN.6.12"
+      ]
+    },
+    {
+      "id": "DAN.6.13",
+      "number": 13,
+      "text": "Wtedy podeszli i rzekli przed królem o zakazie króla: Czy nie podpisałeś zakazu, że każdy człowiek, który w ciągu trzydziestu dni będzie zanosił prośbę do jakiegokolwiek boga lub człowieka, oprócz ciebie, królu, zostanie wrzucony do jamy lwów? Król odpowiedział i rzekł: Słowo jest pewne, według prawa Medów i Persów, które nie przemija.",
+      "sourceRefs": [
+        "orig.DAN.6.13"
+      ]
+    },
+    {
+      "id": "DAN.6.14",
+      "number": 14,
+      "text": "Wtedy odpowiedzieli i rzekli przed królem: Daniel, jeden z synów wygnania judzkiego, nie zważa na ciebie, królu, ani na zakaz, który podpisałeś, lecz trzy razy dziennie zanosi swoją prośbę.",
+      "sourceRefs": [
+        "orig.DAN.6.14"
+      ]
+    },
+    {
+      "id": "DAN.6.15",
+      "number": 15,
+      "text": "Wtedy król, gdy usłyszał to słowo, bardzo się zasmucił z jego powodu i skierował uwagę na Daniela, aby go ocalić; i aż do zachodu słońca usiłował go wyratować.",
+      "sourceRefs": [
+        "orig.DAN.6.15"
+      ]
+    },
+    {
+      "id": "DAN.6.16",
+      "number": 16,
+      "text": "Wtedy ci mężowie wtargnęli do króla i rzekli do króla: Wiedz, królu, że prawem Medów i Persów jest, iż żaden zakaz ani postanowienie, które król ustanowi, nie może zostać zmienione.",
+      "sourceRefs": [
+        "orig.DAN.6.16"
+      ]
+    },
+    {
+      "id": "DAN.6.17",
+      "number": 17,
+      "text": "Wtedy król rozkazał i przyprowadzono Daniela, i wrzucono go do jamy lwów. Król odpowiedział i rzekł do Daniela: Twój Bóg, któremu nieustannie służysz, On cię ocali.",
+      "sourceRefs": [
+        "orig.DAN.6.17"
+      ]
+    },
+    {
+      "id": "DAN.6.18",
+      "number": 18,
+      "text": "I przyniesiono jeden kamień, i położono go na otworze jamy, a król zapieczętował go swoim sygnetem i sygnetami swoich dostojników, aby nic nie zmieniło się w sprawie Daniela.",
+      "sourceRefs": [
+        "orig.DAN.6.18"
+      ]
+    },
+    {
+      "id": "DAN.6.19",
+      "number": 19,
+      "text": "Wtedy król poszedł do swojego pałacu i spędził noc w poście; i nie przyniesiono przed niego rozrywek, a jego sen uciekł od niego.",
+      "sourceRefs": [
+        "orig.DAN.6.19"
+      ]
+    },
+    {
+      "id": "DAN.6.20",
+      "number": 20,
+      "text": "Wtedy król wstał o świcie, o brzasku, i z przerażeniem poszedł do jamy lwów.",
+      "sourceRefs": [
+        "orig.DAN.6.20"
+      ]
+    },
+    {
+      "id": "DAN.6.21",
+      "number": 21,
+      "text": "A gdy zbliżył się do jamy, zawołał do Daniela żałosnym głosem. Król odpowiedział i rzekł do Daniela: Danielu, sługo Boga żywego, czy twój Bóg, któremu nieustannie służysz, mógł cię ocalić od lwów?",
+      "sourceRefs": [
+        "orig.DAN.6.21"
+      ]
+    },
+    {
+      "id": "DAN.6.22",
+      "number": 22,
+      "text": "Wtedy Daniel przemówił do króla: Królu, żyj na wieki!",
+      "sourceRefs": [
+        "orig.DAN.6.22"
+      ]
+    },
+    {
+      "id": "DAN.6.23",
+      "number": 23,
+      "text": "Mój Bóg posłał swojego anioła i zamknął paszcze lwów, i nie skrzywdziły mnie, ponieważ przed Nim znaleziono we mnie niewinność, a także przed tobą, królu, nie uczyniłem przestępstwa.",
+      "sourceRefs": [
+        "orig.DAN.6.23"
+      ]
+    },
+    {
+      "id": "DAN.6.24",
+      "number": 24,
+      "text": "Wtedy król bardzo się uradował z jego powodu i rozkazał, aby Daniela wyciągnięto z jamy. I wyciągnięto Daniela z jamy, i nie znaleziono na nim żadnej krzywdy, ponieważ zaufał swojemu Bogu.",
+      "sourceRefs": [
+        "orig.DAN.6.24"
+      ]
+    },
+    {
+      "id": "DAN.6.25",
+      "number": 25,
+      "text": "I król rozkazał, i przyprowadzono tych mężów, którzy oskarżyli Daniela, i wrzucono ich do jamy lwów, ich, ich dzieci i ich żony; i nie dosięgli dna jamy, zanim lwy ich opanowały i zmiażdżyły wszystkie ich kości.",
+      "sourceRefs": [
+        "orig.DAN.6.25"
+      ]
+    },
+    {
+      "id": "DAN.6.26",
+      "number": 26,
+      "text": "Wtedy król Dariusz napisał do wszystkich ludów, narodów i języków, które mieszkają na całej ziemi: Niech wasz pokój się pomnoży!",
+      "sourceRefs": [
+        "orig.DAN.6.26"
+      ]
+    },
+    {
+      "id": "DAN.6.27",
+      "number": 27,
+      "text": "Ode mnie wydano rozkaz, aby w całym panowaniu mojego królestwa drżano i bano się przed Bogiem Daniela, ponieważ On jest Bogiem żywym i trwającym na wieki, a Jego królestwo nie zostanie zniszczone, a Jego panowanie aż do końca.",
+      "sourceRefs": [
+        "orig.DAN.6.27"
+      ]
+    },
+    {
+      "id": "DAN.6.28",
+      "number": 28,
+      "text": "On ocala i wyratowuje, i czyni znaki i cuda na niebie i na ziemi; On ocalił Daniela z ręki lwów.",
+      "sourceRefs": [
+        "orig.DAN.6.28"
+      ]
+    },
+    {
+      "id": "DAN.6.29",
+      "number": 29,
+      "text": "A ten Daniel miał powodzenie w królestwie Dariusza i w królestwie Cyrusa Persa.",
+      "sourceRefs": [
+        "orig.DAN.6.29"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.DAN.6.1",
+      "verseNumber": 1,
+      "text": "וְדָרְיָ֨וֶשׁ֙ מָֽדָיָ֔א קַבֵּ֖ל מַלְכוּתָ֑א כְּבַ֥ר שְׁנִ֖ין שִׁתִּ֥ין וְתַרְתֵּֽין ׃ Lematy: וְדָרְיָ֨וֶשׁ֙ (c/1868; AC/Np); מָֽדָיָ֔א (4077; ANgmsd/Td); קַבֵּ֖ל (6902; AVpp3ms); מַלְכוּתָ֑א (4437; ANcfsd/Td); כְּבַ֥ר (k/1247; AR/Ncmsc); שְׁנִ֖ין (8140; ANcfpa); שִׁתִּ֥ין (8361; AAcbpa); וְתַרְתֵּֽין (c/8648; AC/Acbpa)."
+    },
+    {
+      "id": "orig.DAN.6.2",
+      "verseNumber": 2,
+      "text": "שְׁפַר֙ קֳדָ֣ם דָּרְיָ֔וֶשׁ וַהֲקִים֙ עַל ־ מַלְכוּתָ֔א לַאֲחַשְׁדַּרְפְּנַיָּ֖א מְאָ֣ה וְעֶשְׂרִ֑ין דִּ֥י לֶהֱוֺ֖ן בְּכָל ־ מַלְכוּתָֽא ׃ Lematy: שְׁפַר֙ (8232; AVqp3ms); קֳדָ֣ם (6925; AR); דָּרְיָ֔וֶשׁ (1868; ANp); וַהֲקִים֙ (c/6966; AC/Vhp3ms); עַל (5922; AR); מַלְכוּתָ֔א (4437; ANcfsd/Td); לַאֲחַשְׁדַּרְפְּנַיָּ֖א (l/324; ATo/Ncmpd/Td); מְאָ֣ה (3969; AAcbsa); וְעֶשְׂרִ֑ין (c/6243; AC/Acbpa); דִּ֥י (1768; ATr); לֶהֱוֺ֖ן (1934; AVqi3mp); בְּכָל (b/3606; AR/Ncmsc); מַלְכוּתָֽא (4437; ANcfsd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.3",
+      "verseNumber": 3,
+      "text": "וְעֵ֤לָּא מִנְּהוֹן֙ סָרְכִ֣ין תְּלָתָ֔א דִּ֥י דָנִיֵּ֖אל חַֽד ־ מִנְּה֑וֹן דִּֽי ־ לֶהֱוֺ֞ן אֲחַשְׁדַּרְפְּנַיָּ֣א אִלֵּ֗ין יָהֲבִ֤ין לְהוֹן֙ טַעְמָ֔א וּמַלְכָּ֖א לָֽא ־ לֶהֱוֵ֥א נָזִֽק ׃ Lematy: וְעֵ֤לָּא (c/5924; AC/D); מִנְּהוֹן֙ (4481; AR/Sp3mp); סָרְכִ֣ין (5632; ANcmpa); תְּלָתָ֔א (8532; AAcmsa); דִּ֥י (1768; ATr); דָנִיֵּ֖אל (1841; ANp); חַֽד (2298; AAcmsa); מִנְּה֑וֹן (4481; AR/Sp3mp); דִּֽי (1768; ATr); לֶהֱוֺ֞ן (1934; AVqi3mp); אֲחַשְׁדַּרְפְּנַיָּ֣א (324; ANcmpd/Td); אִלֵּ֗ין (459; APdxmp); יָהֲבִ֤ין (3052; AVqrmpa); לְהוֹן֙ (l; AR/Sp3mp); טַעְמָ֔א (2941; ANcmsd/Td); וּמַלְכָּ֖א (c/4430; AC/Ncmsd/Td); לָֽא (3809; ATn); לֶהֱוֵ֥א (1934; AVqi3ms); נָזִֽק (5142; AVqrmsa)."
+    },
+    {
+      "id": "orig.DAN.6.4",
+      "verseNumber": 4,
+      "text": "אֱדַ֨יִן֙ דָּנִיֵּ֣אל דְּנָ֔ה הֲוָ֣א מִתְנַצַּ֔ח עַל ־ סָרְכַיָּ֖א וַאֲחַשְׁדַּרְפְּנַיָּ֑א כָּל ־ קֳבֵ֗ל דִּ֣י ר֤וּחַ יַתִּירָא֙ בֵּ֔הּ וּמַלְכָּ֣א עֲשִׁ֔ית לַהֲקָמוּתֵ֖הּ עַל ־ כָּל ־ מַלְכוּתָֽא ׃ Lematy: אֱדַ֨יִן֙ (116; AD); דָּנִיֵּ֣אל (1841; ANp); דְּנָ֔ה (1836; APdxms); הֲוָ֣א (1934; AVqp3ms); מִתְנַצַּ֔ח (5330; AVMrmsa); עַל (5922; AR); סָרְכַיָּ֖א (5632; ANcmpd/Td); וַאֲחַשְׁדַּרְפְּנַיָּ֑א (c/324; AC/Ncmsd/Td); כָּל (k/3606; AC/C); קֳבֵ֗ל (6903; AC); דִּ֣י (1768; AC); ר֤וּחַ (7308; ANcfsa); יַתִּירָא֙ (3493; AAafsa); בֵּ֔הּ (b; AR/Sp3ms); וּמַלְכָּ֣א (c/4430; AC/Ncmsd/Td); עֲשִׁ֔ית (6246; AVQsmsa); לַהֲקָמוּתֵ֖הּ (l/6966; AR/Vhc/Sp3ms); עַל (5922; AR); כָּל (3606; ANcmsc); מַלְכוּתָֽא (4437; ANcfsd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.5",
+      "verseNumber": 5,
+      "text": "אֱדַ֨יִן סָֽרְכַיָּ֜א וַאֲחַשְׁדַּרְפְּנַיָּ֗א הֲו֨וֹ בָעַ֧יִן עִלָּ֛ה לְהַשְׁכָּחָ֥ה לְדָנִיֵּ֖אל מִצַּ֣ד מַלְכוּתָ֑א וְכָל ־ עִלָּ֨ה וּשְׁחִיתָ֜ה לָא ־ יָכְלִ֣ין לְהַשְׁכָּחָ֗ה כָּל ־ קֳבֵל֙ דִּֽי ־ מְהֵימַ֣ן ה֔וּא וְכָל ־ שָׁלוּ֙ וּשְׁחִיתָ֔ה לָ֥א הִשְׁתְּכַ֖חַת עֲלֽוֹהִי ׃ Lematy: אֱדַ֨יִן (116; AD); סָֽרְכַיָּ֜א (5632; ANcmpd/Td); וַאֲחַשְׁדַּרְפְּנַיָּ֗א (c/324; AC/Ncmpd/Td); הֲו֨וֹ (1934; AVqp3mp); בָעַ֧יִן (1156; AVqrmpa); עִלָּ֛ה (5931; ANcfsa); לְהַשְׁכָּחָ֥ה (l/7912; AR/Vhc); לְדָנִיֵּ֖אל (l/1841; AR/Np); מִצַּ֣ד (m/6655; AR/Ncmsc); מַלְכוּתָ֑א (4437; ANcfsd/Td); וְכָל (c/3606; AC/Ncmsc); עִלָּ֨ה (5931; ANcfsa); וּשְׁחִיתָ֜ה (c/7844; AC/VQsfsa); לָא (3809; ATn); יָכְלִ֣ין (3202; AVqrmpa); לְהַשְׁכָּחָ֗ה (l/7912; AR/Vhc); כָּל (k/3606; AC/C); קֳבֵל֙ (6903; AC); דִּֽי (1768; AC); מְהֵימַ֣ן (540; AVhsmsa); ה֔וּא (1932; APp3ms); וְכָל (c/3606; AC/Ncmsc); שָׁלוּ֙ (7960; ANcfsa); וּשְׁחִיתָ֔ה (c/7844; AC/VQsfsa); לָ֥א (3809; ATn); הִשְׁתְּכַ֖חַת (7912; AVup3fs); עֲלֽוֹהִי (5922; AR/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.6",
+      "verseNumber": 6,
+      "text": "אֱ֠דַיִן גֻּבְרַיָּ֤א אִלֵּךְ֙ אָֽמְרִ֔ין דִּ֣י לָ֧א נְהַשְׁכַּ֛ח לְדָנִיֵּ֥אל דְּנָ֖ה כָּל ־ עִלָּ֑א לָהֵ֕ן הַשְׁכַּ֥חְנָֽה עֲל֖וֹהִי בְּדָ֥ת אֱלָהֵֽהּ ׃ ס Lematy: אֱ֠דַיִן (116; AD); גֻּבְרַיָּ֤א (1400; ANcmpd/Td); אִלֵּךְ֙ (479; APdxmp); אָֽמְרִ֔ין (560; AVqrmpa); דִּ֣י (1768; ATr); לָ֧א (3809; ATn); נְהַשְׁכַּ֛ח (7912; AVhi1cp); לְדָנִיֵּ֥אל (l/1841; AR/Np); דְּנָ֖ה (1836; APdxms); כָּל (3606; ANcmsc); עִלָּ֑א (5931; ANcfsa); לָהֵ֕ן (3861; AC); הַשְׁכַּ֥חְנָֽה (7912; AVhp1cp); עֲל֖וֹהִי (5922; AR/Sp3ms); בְּדָ֥ת (b/1882; AR/Ncfsc); אֱלָהֵֽהּ (426; ANcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.7",
+      "verseNumber": 7,
+      "text": "אֱ֠דַיִן סָרְכַיָּ֤א וַאֲחַשְׁדַּרְפְּנַיָּא֙ אִלֵּ֔ן הַרְגִּ֖שׁוּ עַל ־ מַלְכָּ֑א וְכֵן֙ אָמְרִ֣ין לֵ֔הּ דָּרְיָ֥וֶשׁ מַלְכָּ֖א לְעָלְמִ֥ין חֱיִֽי ׃ Lematy: אֱ֠דַיִן (116; AD); סָרְכַיָּ֤א (5632; ANcmpd/Td); וַאֲחַשְׁדַּרְפְּנַיָּא֙ (c/324; AC/Ncmpd/Td); אִלֵּ֔ן (459; APdxmp); הַרְגִּ֖שׁוּ (7284; AVhp3mp); עַל (5922; AR); מַלְכָּ֑א (4430; ANcmsd/Td); וְכֵן֙ (c/3652; AC/D); אָמְרִ֣ין (560; AVqrmpa); לֵ֔הּ (l; AR/Sp3ms); דָּרְיָ֥וֶשׁ (1868; ANp); מַלְכָּ֖א (4430; ANcmsd/Td); לְעָלְמִ֥ין (l/5957; AR/Ncmpa); חֱיִֽי (2418; AVqv2ms)."
+    },
+    {
+      "id": "orig.DAN.6.8",
+      "verseNumber": 8,
+      "text": "אִתְיָעַ֜טוּ כֹּ֣ל ׀ סָרְכֵ֣י מַלְכוּתָ֗א סִגְנַיָּ֤א וַֽאֲחַשְׁדַּרְפְּנַיָּא֙ הַדָּֽבְרַיָּ֣א וּפַחֲוָתָ֔א לְקַיָּמָ֤ה קְיָם֙ מַלְכָּ֔א וּלְתַקָּפָ֖ה אֱסָ֑ר דִּ֣י כָל ־ דִּֽי ־ יִבְעֵ֣ה בָ֠עוּ מִן ־ כָּל ־ אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד ־ יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְגֹ֖ב אַרְיָוָתָֽא ׃ Lematy: אִתְיָעַ֜טוּ (3272 a; AVPp3mp); כֹּ֣ל (3606; ANcmsc); סָרְכֵ֣י (5632; ANcmpc); מַלְכוּתָ֗א (4437; ANcfsd/Td); סִגְנַיָּ֤א (5460; ANcmpd/Td); וַֽאֲחַשְׁדַּרְפְּנַיָּא֙ (c/324; AC/Ncmpd/Td); הַדָּֽבְרַיָּ֣א (1907; ANcmpd/Td); וּפַחֲוָתָ֔א (c/6347; AC/Ncmpd/Td); לְקַיָּמָ֤ה (l/6966; AR/Vpc); קְיָם֙ (7010; ANcmsc); מַלְכָּ֔א (4430; ANcmsd/Td); וּלְתַקָּפָ֖ה (c/l/8631; AC/R/Vpc); אֱסָ֑ר (633; ANcmsa); דִּ֣י (1768; ATr); כָל (3606; ANcmsc); דִּֽי (1768; ATr); יִבְעֵ֣ה (1156; AVqi3ms); בָ֠עוּ (1159; ANcfsa); מִן (4481; AR); כָּל (3606; ANcmsc); אֱלָ֨הּ (426; ANcmsa); וֶֽאֱנָ֜שׁ (c/606; AC/Ncmsa); עַד (5705; AR); יוֹמִ֣ין (3118; ANcmpa); תְּלָתִ֗ין (8533; AAcmpa); לָהֵן֙ (3861; AC); מִנָּ֣ךְ (4481; AR/Sp2ms); מַלְכָּ֔א (4430; ANcmsd/Td); יִתְרְמֵ֕א (7412; AVui3ms); לְגֹ֖ב (l/1358; AR/Ncmsc); אַרְיָוָתָֽא (744; ANcmpd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.9",
+      "verseNumber": 9,
+      "text": "כְּעַ֣ן מַלְכָּ֔א תְּקִ֥ים אֱסָרָ֖א וְתִרְשֻׁ֣ם כְּתָבָ֑א דִּ֣י לָ֧א לְהַשְׁנָיָ֛ה כְּדָת ־ מָדַ֥י וּפָרַ֖ס דִּי ־ לָ֥א תֶעְדֵּֽא ׃ Lematy: כְּעַ֣ן (3705; AD); מַלְכָּ֔א (4430; ANcmsd/Td); תְּקִ֥ים (6966; AVai2ms); אֱסָרָ֖א (633; ANcmsd/Td); וְתִרְשֻׁ֣ם (c/7560; AC/Vqi2ms); כְּתָבָ֑א (3792; ANcmsd/Td); דִּ֣י (1768; ATr); לָ֧א (3809; ATn); לְהַשְׁנָיָ֛ה (l/8133; AR/Vhc); כְּדָת (k/1882; AR/Ncfsc); מָדַ֥י (4076; ANp); וּפָרַ֖ס (c/6540; AC/Np); דִּי (1768; ATr); לָ֥א (3809; ATn); תֶעְדֵּֽא (5709; AVqi3fs)."
+    },
+    {
+      "id": "orig.DAN.6.10",
+      "verseNumber": 10,
+      "text": "כָּל ־ קֳבֵ֖ל דְּנָ֑ה מַלְכָּא֙ דָּֽרְיָ֔וֶשׁ רְשַׁ֥ם כְּתָבָ֖א וֶאֱסָרָֽא ׃ Lematy: כָּל (k/3606; AC/C); קֳבֵ֖ל (6903; AC); דְּנָ֑ה (1836; AC); מַלְכָּא֙ (4430; ANcmsd/Td); דָּֽרְיָ֔וֶשׁ (1868; ANp); רְשַׁ֥ם (7560; AVqp3ms); כְּתָבָ֖א (3792; ANcmsd/Td); וֶאֱסָרָֽא (c/633; AC/Ncmsd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.11",
+      "verseNumber": 11,
+      "text": "וְ֠דָנִיֵּאל כְּדִ֨י יְדַ֜ע דִּֽי ־ רְשִׁ֤ים כְּתָבָא֙ עַ֣ל לְבַיְתֵ֔הּ וְכַוִּ֨ין פְּתִיחָ֥ן לֵהּ֙ בְּעִלִּיתֵ֔הּ נֶ֖גֶד יְרוּשְׁלֶ֑ם וְזִמְנִין֩ תְּלָתָ֨ה בְיוֹמָ֜א ה֣וּא ׀ בָּרֵ֣ךְ עַל ־ בִּרְכ֗וֹהִי וּמְצַלֵּ֤א וּמוֹדֵא֙ קֳדָ֣ם אֱלָהֵ֔הּ כָּל ־ קֳבֵל֙ דִּֽי ־ הֲוָ֣א עָבֵ֔ד מִן ־ קַדְמַ֖ת דְּנָֽה ׃ ס Lematy: וְ֠דָנִיֵּאל (c/1841; AC/Np); כְּדִ֨י (k/1768; AC/C); יְדַ֜ע (3046; AVqp3ms); דִּֽי (1768; ATr); רְשִׁ֤ים (7560; AVQp3ms); כְּתָבָא֙ (3792; ANcmsd/Td); עַ֣ל (5954; AVqp3ms); לְבַיְתֵ֔הּ (l/1005; AR/Ncmsc/Sp3ms); וְכַוִּ֨ין (c/3551; AC/Ncfpa); פְּתִיחָ֥ן (6606; AVQsfpa); לֵהּ֙ (l; AR/Sp3ms); בְּעִלִּיתֵ֔הּ (b/5952; AR/Ncfsc/Sp3ms); נֶ֖גֶד (5049; AR); יְרוּשְׁלֶ֑ם (3390; ANp); וְזִמְנִין֩ (c/2166; AC/Ncmpa); תְּלָתָ֨ה (8532; AAcbsa); בְיוֹמָ֜א (b/3118; AR/Ncmpd/Td); ה֣וּא (1932; APp3ms); בָּרֵ֣ךְ (1289; AVqrmsa); עַל (5922; AR); בִּרְכ֗וֹהִי (1291; ANcfpc/Sp3ms); וּמְצַלֵּ֤א (c/6739; AC/Vprmsa); וּמוֹדֵא֙ (c/3029; AC/Varmsa); קֳדָ֣ם (6925; AR); אֱלָהֵ֔הּ (426; ANcmsc/Sp3ms); כָּל (k/3606; AC/C); קֳבֵל֙ (6903; AC); דִּֽי (1768; AC); הֲוָ֣א (1934; AVqp3ms); עָבֵ֔ד (5648; AVqrmsa); מִן (4481; AR); קַדְמַ֖ת (6928; ANcfsc); דְּנָֽה (1836; APdxms)."
+    },
+    {
+      "id": "orig.DAN.6.12",
+      "verseNumber": 12,
+      "text": "אֱ֠דַיִן גֻּבְרַיָּ֤א אִלֵּךְ֙ הַרְגִּ֔שׁוּ וְהַשְׁכַּ֖חוּ לְדָנִיֵּ֑אל בָּעֵ֥א וּמִתְחַנַּ֖ן קֳדָ֥ם אֱלָהֵֽהּ ׃ Lematy: אֱ֠דַיִן (116; AD); גֻּבְרַיָּ֤א (1400; ANcmpd/Td); אִלֵּךְ֙ (479; APdxmp); הַרְגִּ֔שׁוּ (7284; AVhp3mp); וְהַשְׁכַּ֖חוּ (c/7912; AC/Vhp3mp); לְדָנִיֵּ֑אל (l/1841; ATo/Np); בָּעֵ֥א (1156; AVqrmsa); וּמִתְחַנַּ֖ן (c/2604; AC/VMrmsa); קֳדָ֥ם (6925; AR); אֱלָהֵֽהּ (426; ANcmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.13",
+      "verseNumber": 13,
+      "text": "בֵּ֠אדַיִן קְרִ֨יבוּ וְאָמְרִ֥ין קֳדָם ־ מַלְכָּא֮ עַל ־ אֱסָ֣ר מַלְכָּא֒ הֲלָ֧א אֱסָ֣ר רְשַׁ֗מְתָּ דִּ֣י כָל ־ אֱנָ֡שׁ דִּֽי ־ יִבְעֵה֩ מִן ־ כָּל ־ אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד ־ יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְג֖וֹב אַרְיָותָ֑א עָנֵ֨ה מַלְכָּ֜א וְאָמַ֗ר יַצִּיבָ֧א מִלְּתָ֛א כְּדָת ־ מָדַ֥י וּפָרַ֖ס דִּי ־ לָ֥א תֶעְדֵּֽא ׃ Lematy: בֵּ֠אדַיִן (b/116; AR/D); קְרִ֨יבוּ (7127; AVQp3mp); וְאָמְרִ֥ין (c/560; AC/Vqrmsa); קֳדָם (6925; AR); מַלְכָּא֮ (4430; ANcmsd/Td); עַל (5922; AR); אֱסָ֣ר (633; ANcmsc); מַלְכָּא֒ (4430; ANcmsd/Td); הֲלָ֧א (i/3809; ATi/Tn); אֱסָ֣ר (633; ANcmsa); רְשַׁ֗מְתָּ (7560; AVqp2ms); דִּ֣י (1768; AC); כָל (3606; ANcmsc); אֱנָ֡שׁ (606; ANcmsa); דִּֽי (1768; ATr); יִבְעֵה֩ (1156; AVqi3ms); מִן (4481; AR); כָּל (3606; ANcmsc); אֱלָ֨הּ (426; ANcmsa); וֶֽאֱנָ֜שׁ (c/606; AC/Ncmsa); עַד (5705; AR); יוֹמִ֣ין (3118; ANcmpa); תְּלָתִ֗ין (8533; AAcmpa); לָהֵן֙ (3861; AC); מִנָּ֣ךְ (4481; AR/Sp2ms); מַלְכָּ֔א (4430; ANcmsd/Td); יִתְרְמֵ֕א (7412; AVui3ms); לְג֖וֹב (l/1358; AR/Ncmsc); אַרְיָותָ֑א (744; ANcmpd/Td); עָנֵ֨ה (6032; AVqrmsa); מַלְכָּ֜א (4430; ANcmsd/Td); וְאָמַ֗ר (c/560; AC/Vqrmsa); יַצִּיבָ֧א (3330; AAafsa); מִלְּתָ֛א (4406; ANcfsd/Td); כְּדָת (k/1882; AR/Ncfsc); מָדַ֥י (4076; ANp); וּפָרַ֖ס (c/6540; AC/Np); דִּי (1768; ATr); לָ֥א (3809; ATn); תֶעְדֵּֽא (5709; AVqi3fs)."
+    },
+    {
+      "id": "orig.DAN.6.14",
+      "verseNumber": 14,
+      "text": "בֵּ֠אדַיִן עֲנ֣וֹ וְאָמְרִין֮ קֳדָ֣ם מַלְכָּא֒ דִּ֣י דָנִיֵּ֡אל דִּי֩ מִן ־ בְּנֵ֨י גָלוּתָ֜א דִּ֣י יְה֗וּד לָא ־ שָׂ֨ם [ketiw: עליך] עֲלָ֤ךְ מַלְכָּא֙ טְעֵ֔ם וְעַל ־ אֱסָרָ֖א דִּ֣י רְשַׁ֑מְתָּ וְזִמְנִ֤ין תְּלָתָה֙ בְּיוֹמָ֔א בָּעֵ֖א בָּעוּתֵֽהּ ׃ Lematy: בֵּ֠אדַיִן (b/116; AR/D); עֲנ֣וֹ (6032; AVqp3mp); וְאָמְרִין֮ (c/560; AC/Vqrmpa); קֳדָ֣ם (6925; AR); מַלְכָּא֒ (4430; ANcmsd/Td); דִּ֣י (1768; ATr); דָנִיֵּ֡אל (1841; ANp); דִּי֩ (1768; ATr); מִן (4481; AR); בְּנֵ֨י (1123; ANcmpc); גָלוּתָ֜א (1547; ANcfsd/Td); דִּ֣י (1768; ATr); יְה֗וּד (3061; ANp); לָא (3809; ATn); שָׂ֨ם (7761; AVqp3ms); [ketiw: עליך] (5922; AR/Sp2ms); עֲלָ֤ךְ (5922; AR/Sp2ms); מַלְכָּא֙ (4430; ANcmsd/Td); טְעֵ֔ם (2942; ANcmsa); וְעַל (c/5922; AC/R); אֱסָרָ֖א (633; ANcmsd/Td); דִּ֣י (1768; ATr); רְשַׁ֑מְתָּ (7560; AVqp2ms); וְזִמְנִ֤ין (c/2166; AC/Ncmpa); תְּלָתָה֙ (8532; AAcbsa); בְּיוֹמָ֔א (b/3118; AR/Ncmsd/Td); בָּעֵ֖א (1156; AVqrmsa); בָּעוּתֵֽהּ (1159; ANcfsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.15",
+      "verseNumber": 15,
+      "text": "אֱדַ֨יִן מַלְכָּ֜א כְּדִ֧י מִלְּתָ֣א שְׁמַ֗ע שַׂגִּיא֙ בְּאֵ֣שׁ עֲל֔וֹהִי וְעַ֧ל דָּנִיֵּ֛אל שָׂ֥ם בָּ֖ל לְשֵׁיזָבוּתֵ֑הּ וְעַד֙ מֶֽעָלֵ֣י שִׁמְשָׁ֔א הֲוָ֥א מִשְׁתַּדַּ֖ר לְהַצָּלוּתֵֽהּ ׃ Lematy: אֱדַ֨יִן (116; AD); מַלְכָּ֜א (4430; ANcmsd/Td); כְּדִ֧י (k/1768; AC/C); מִלְּתָ֣א (4406; ANcfsd/Td); שְׁמַ֗ע (8086; AVqp3ms); שַׂגִּיא֙ (7690; AAamsa); בְּאֵ֣שׁ (888; AVqrmsa); עֲל֔וֹהִי (5922; AR/Sp3ms); וְעַ֧ל (c/5922; AC/R); דָּנִיֵּ֛אל (1841; ANp); שָׂ֥ם (7761; AVqp3ms); בָּ֖ל (1079; ANcmsa); לְשֵׁיזָבוּתֵ֑הּ (l/7804; AR/Vec/Sp3ms); וְעַד֙ (c/5705; AC/R); מֶֽעָלֵ֣י (4606; ANcmpc); שִׁמְשָׁ֔א (8122; ANcbsd/Td); הֲוָ֥א (1934; AVqp3ms); מִשְׁתַּדַּ֖ר (7712; AVMrmsa); לְהַצָּלוּתֵֽהּ (l/5338; AR/Vhc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.16",
+      "verseNumber": 16,
+      "text": "בֵּאדַ֨יִן֙ גֻּבְרַיָּ֣א אִלֵּ֔ךְ הַרְגִּ֖שׁוּ עַל ־ מַלְכָּ֑א וְאָמְרִ֣ין לְמַלְכָּ֗א דַּ֤ע מַלְכָּא֙ דִּֽי ־ דָת֙ לְמָדַ֣י וּפָרַ֔ס דִּֽי ־ כָל ־ אֱסָ֥ר וּקְיָ֛ם דִּֽי ־ מַלְכָּ֥א יְהָקֵ֖ים לָ֥א לְהַשְׁנָיָֽה ׃ Lematy: בֵּאדַ֨יִן֙ (b/116; AR/D); גֻּבְרַיָּ֣א (1400; ANcmpd/Td); אִלֵּ֔ךְ (479; APdxmp); הַרְגִּ֖שׁוּ (7284; AVhp3mp); עַל (5922; AR); מַלְכָּ֑א (4430; ANcmsd/Td); וְאָמְרִ֣ין (c/560; AC/Vqrmpa); לְמַלְכָּ֗א (l/4430; AR/Ncmsd/Td); דַּ֤ע (3046; AVqv2ms); מַלְכָּא֙ (4430; ANcmsd/Td); דִּֽי (1768; ATr); דָת֙ (1882; ANcfsa); לְמָדַ֣י (l/4076; AR/Np); וּפָרַ֔ס (c/6540; AC/Np); דִּֽי (1768; ATr); כָל (3606; ANcmsc); אֱסָ֥ר (633; ANcmsc); וּקְיָ֛ם (c/7010; AC/Ncmsa); דִּֽי (1768; ATr); מַלְכָּ֥א (4430; ANcmsd/Td); יְהָקֵ֖ים (6966; AVhi3ms); לָ֥א (3809; ATn); לְהַשְׁנָיָֽה (l/8133; AR/Vhc)."
+    },
+    {
+      "id": "orig.DAN.6.17",
+      "verseNumber": 17,
+      "text": "בֵּאדַ֜יִן מַלְכָּ֣א אֲמַ֗ר וְהַיְתִיו֙ לְדָ֣נִיֵּ֔אל וּרְמ֕וֹ לְגֻבָּ֖א דִּ֣י אַרְיָוָתָ֑א עָנֵ֤ה מַלְכָּא֙ וְאָמַ֣ר לְדָנִיֵּ֔אל אֱלָהָ֗ךְ דִּ֣י [ketiw: אנתה] אַ֤נְתְּ פָּֽלַֽח ־ לֵהּ֙ בִּתְדִירָ֔א ה֖וּא יְשֵׁיזְבִנָּֽךְ ׃ Lematy: בֵּאדַ֜יִן (b/116; AR/D); מַלְכָּ֣א (4430; ANcmsd/Td); אֲמַ֗ר (560; AVqp3ms); וְהַיְתִיו֙ (c/858; AC/Vhp3mp); לְדָ֣נִיֵּ֔אל (l/1841; ATo/Np); וּרְמ֕וֹ (c/7412; AC/Vqp3mp); לְגֻבָּ֖א (l/1358; AR/Ncmsd/Td); דִּ֣י (1768; ATr); אַרְיָוָתָ֑א (744; ANcmpd/Td); עָנֵ֤ה (6032; AVqrmsa); מַלְכָּא֙ (4430; ANcmsd/Td); וְאָמַ֣ר (c/560; AC/Vqrmsa); לְדָנִיֵּ֔אל (l/1841; AR/Np); אֱלָהָ֗ךְ (426; ANcmsc/Sp2ms); דִּ֣י (1768; ATr); [ketiw: אנתה] (607; APp2ms); אַ֤נְתְּ (607; APp2ms); פָּֽלַֽח (6399; AVqrmsa); לֵהּ֙ (l; ATo/Sp3ms); בִּתְדִירָ֔א (b/8411; AR/Ncfsd/Td); ה֖וּא (1932; APp3ms); יְשֵׁיזְבִנָּֽךְ (7804; AVei3ms/Sp2ms)."
+    },
+    {
+      "id": "orig.DAN.6.18",
+      "verseNumber": 18,
+      "text": "וְהֵיתָ֨יִת֙ אֶ֣בֶן חֲדָ֔ה וְשֻׂמַ֖ת עַל ־ פֻּ֣ם גֻּבָּ֑א וְחַתְמַ֨הּ מַלְכָּ֜א בְּעִזְקְתֵ֗הּ וּבְעִזְקָת֙ רַבְרְבָנ֔וֹהִי דִּ֛י לָא ־ תִשְׁנֵ֥א צְב֖וּ בְּדָנִיֵּֽאל ׃ Lematy: וְהֵיתָ֨יִת֙ (c/858; AC/VHp3fs); אֶ֣בֶן (69; ANcfsa); חֲדָ֔ה (2298; ANcfsa); וְשֻׂמַ֖ת (c/7761; AC/VQp3fs); עַל (5922; AR); פֻּ֣ם (6433; ANcmsc); גֻּבָּ֑א (1358; ANcmsd/Td); וְחַתְמַ֨הּ (c/2857; AC/Vqp3ms/Sp3fs); מַלְכָּ֜א (4430; ANcmsd/Td); בְּעִזְקְתֵ֗הּ (b/5824; AR/Ncfsc/Sp3ms); וּבְעִזְקָת֙ (c/b/5824; AC/R/Ncfsc); רַבְרְבָנ֔וֹהִי (7261; ANcmpc/Sp3ms); דִּ֛י (1768; AC); לָא (3809; ATn); תִשְׁנֵ֥א (8133; AVqi3fs); צְב֖וּ (6640; ANcfsa); בְּדָנִיֵּֽאל (b/1841; AR/Np)."
+    },
+    {
+      "id": "orig.DAN.6.19",
+      "verseNumber": 19,
+      "text": "אֱ֠דַיִן אֲזַ֨ל מַלְכָּ֤א לְהֵֽיכְלֵהּ֙ וּבָ֣ת טְוָ֔ת וְדַחֲוָ֖ן לָא ־ הַנְעֵ֣ל קָֽדָמ֑וֹהִי וְשִׁנְתֵּ֖הּ נַדַּ֥ת עֲלֽוֹהִי ׃ Lematy: אֱ֠דַיִן (116; AD); אֲזַ֨ל (236; AVqp3ms); מַלְכָּ֤א (4430; ANcmsd/Td); לְהֵֽיכְלֵהּ֙ (l/1965; AR/Ncmsc/Sp3ms); וּבָ֣ת (c/956; AC/Vqp3ms); טְוָ֔ת (2908; AD); וְדַחֲוָ֖ן (c/1761; AC/Ncfpa); לָא (3809; ATn); הַנְעֵ֣ל (5954; AVhp3ms); קָֽדָמ֑וֹהִי (6925; AR/Sp3ms); וְשִׁנְתֵּ֖הּ (c/8139; AC/Ncfsc/Sp3ms); נַדַּ֥ת (5075; AVqp3fs); עֲלֽוֹהִי (5922; AR/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.20",
+      "verseNumber": 20,
+      "text": "בֵּאדַ֣יִן מַלְכָּ֔א בִּשְׁפַּרְפָּרָ֖א יְק֣וּם בְּנָגְהָ֑א וּבְהִ֨תְבְּהָלָ֔ה לְגֻבָּ֥א דִֽי ־ אַרְיָוָתָ֖א אֲזַֽל ׃ Lematy: בֵּאדַ֣יִן (b/116; AR/D); מַלְכָּ֔א (4430; ANcmsd/Td); בִּשְׁפַּרְפָּרָ֖א (b/8238; AR/Ncmsd/Td); יְק֣וּם (6966; AVqi3ms); בְּנָגְהָ֑א (b/5053; AR/Ncmsd/Td); וּבְהִ֨תְבְּהָלָ֔ה (c/b/927; AC/R/Ncfsa); לְגֻבָּ֥א (l/1358; AR/Ncmsd/Td); דִֽי (1768; ATr); אַרְיָוָתָ֖א (744; ANcmpd/Td); אֲזַֽל (236; AVqp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.21",
+      "verseNumber": 21,
+      "text": "וּכְמִקְרְבֵ֣הּ לְגֻבָּ֔א לְדָ֣נִיֵּ֔אל בְּקָ֥ל עֲצִ֖יב זְעִ֑ק עָנֵ֨ה מַלְכָּ֜א וְאָמַ֣ר לְדָנִיֵּ֗אל דָּֽנִיֵּאל֙ עֲבֵד֙ אֱלָהָ֣א חַיָּ֔א אֱלָהָ֗ךְ דִּ֣י [ketiw: אנתה] אַ֤נְתְּ פָּֽלַֽח ־ לֵהּ֙ בִּתְדִירָ֔א הַיְכִ֥ל לְשֵׁיזָבוּתָ֖ךְ מִן ־ אַרְיָוָתָֽא ׃ Lematy: וּכְמִקְרְבֵ֣הּ (c/k/7127; AC/R/Vqc/Sp3ms); לְגֻבָּ֔א (l/1358; AR/Ncmsd/Td); לְדָ֣נִיֵּ֔אל (l/1841; AR/Np); בְּקָ֥ל (b/7032; AR/Ncmsa); עֲצִ֖יב (6088; AAamsa); זְעִ֑ק (2200; AVqp3ms); עָנֵ֨ה (6032; AVqrmsa); מַלְכָּ֜א (4430; ANcmsd/Td); וְאָמַ֣ר (c/560; AC/Vqrmsa); לְדָנִיֵּ֗אל (l/1841; AR/Np); דָּֽנִיֵּאל֙ (1841; ANp); עֲבֵד֙ (5649; ANcmsc); אֱלָהָ֣א (426; ANcmsd/Td); חַיָּ֔א (2417; AAamsd/Td); אֱלָהָ֗ךְ (426; ANcmsc/Sp2ms); דִּ֣י (1768; ATr); [ketiw: אנתה] (607; APp2ms); אַ֤נְתְּ (607; APp2ms); פָּֽלַֽח (6399; AVqrmsa); לֵהּ֙ (l; ATo/Sp3ms); בִּתְדִירָ֔א (b/8411; AR/Ncfsd/Td); הַיְכִ֥ל (d/3202; ATi/Vqp3ms); לְשֵׁיזָבוּתָ֖ךְ (l/7804; AR/Vec/Sp2ms); מִן (4481; AR); אַרְיָוָתָֽא (744; ANcmpd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.22",
+      "verseNumber": 22,
+      "text": "אֱדַ֨יִן֙ דָּנִיֶּ֔אל עִם ־ מַלְכָּ֖א מַלִּ֑ל מַלְכָּ֖א לְעָלְמִ֥ין חֱיִֽי ׃ Lematy: אֱדַ֨יִן֙ (116; AD); דָּנִיֶּ֔אל (1841; ANp); עִם (5974; AR); מַלְכָּ֖א (4430; ANcmsd/Td); מַלִּ֑ל (4449; AVpp3ms); מַלְכָּ֖א (4430; ANcmsd/Td); לְעָלְמִ֥ין (l/5957; AR/Ncmpa); חֱיִֽי (2418; AVqv2ms)."
+    },
+    {
+      "id": "orig.DAN.6.23",
+      "verseNumber": 23,
+      "text": "אֱלָהִ֞י שְׁלַ֣ח מַלְאֲכֵ֗הּ וּֽסֲגַ֛ר פֻּ֥ם אַרְיָוָתָ֖א וְלָ֣א חַבְּל֑וּנִי כָּל ־ קֳבֵ֗ל דִּ֤י קָֽדָמ֨וֹהִי֙ זָכוּ֙ הִשְׁתְּכַ֣חַת לִ֔י וְאַ֤ף [ketiw: קדמיך] קָֽדָמָךְ֙ מַלְכָּ֔א חֲבוּלָ֖ה לָ֥א עַבְדֵֽת ׃ Lematy: אֱלָהִ֞י (426; ANcmsc/Sp1cs); שְׁלַ֣ח (7972; AVqp3ms); מַלְאֲכֵ֗הּ (4398; ANcmsc/Sp3ms); וּֽסֲגַ֛ר (c/5463; AC/Vqp3ms); פֻּ֥ם (6433; ANcmsc); אַרְיָוָתָ֖א (744; ANcmpd/Td); וְלָ֣א (c/3809; AC/Tn); חַבְּל֑וּנִי (2255; AVpp3mp/Sp1cs); כָּל (k/3606; AC/C); קֳבֵ֗ל (6903; AC); דִּ֤י (1768; AC); קָֽדָמ֨וֹהִי֙ (6925; AR/Sp3ms); זָכוּ֙ (2136; ANcfsa); הִשְׁתְּכַ֣חַת (7912; AVup3fs); לִ֔י (l; AR/Sp1cs); וְאַ֤ף (c/638; AC/Ta); [ketiw: קדמיך] (6925; AR/Sp2ms); קָֽדָמָךְ֙ (6925; AR/Sp2ms); מַלְכָּ֔א (4430; ANcmsd/Td); חֲבוּלָ֖ה (2248; ANcfsa); לָ֥א (3809; ATn); עַבְדֵֽת (5648; AVqp1cs)."
+    },
+    {
+      "id": "orig.DAN.6.24",
+      "verseNumber": 24,
+      "text": "בֵּאדַ֣יִן מַלְכָּ֗א שַׂגִּיא֙ טְאֵ֣ב עֲל֔וֹהִי וּלְדָ֣נִיֵּ֔אל אֲמַ֖ר לְהַנְסָקָ֣ה מִן ־ גֻּבָּ֑א וְהֻסַּ֨ק דָּנִיֵּ֜אל מִן ־ גֻּבָּ֗א וְכָל ־ חֲבָל֙ לָא ־ הִשְׁתְּכַ֣ח בֵּ֔הּ דִּ֖י הֵימִ֥ן בֵּאלָהֵֽהּ ׃ Lematy: בֵּאדַ֣יִן (b/116; AR/D); מַלְכָּ֗א (4430; ANcmsd/Td); שַׂגִּיא֙ (7690; AAamsa); טְאֵ֣ב (2868; AVqp3ms); עֲל֔וֹהִי (5922; AR/Sp3ms); וּלְדָ֣נִיֵּ֔אל (c/l/1841; AC/To/Np); אֲמַ֖ר (560; AVqp3ms); לְהַנְסָקָ֣ה (l/5267; AR/Vhc); מִן (4481; AR); גֻּבָּ֑א (1358; ANcmsd/Td); וְהֻסַּ֨ק (c/5267; AC/VHp3ms); דָּנִיֵּ֜אל (1841; ANp); מִן (4481; AR); גֻּבָּ֗א (1358; ANcmsd/Td); וְכָל (c/3606; AC/Ncmsc); חֲבָל֙ (2257; ANcmsa); לָא (3809; ATn); הִשְׁתְּכַ֣ח (7912; AVup3ms); בֵּ֔הּ (b; AR/Sp3ms); דִּ֖י (1768; AC); הֵימִ֥ן (540; AVhp3ms); בֵּאלָהֵֽהּ (b/426; AR/Ncmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.6.25",
+      "verseNumber": 25,
+      "text": "וַאֲמַ֣ר מַלְכָּ֗א וְהַיְתִ֞יו גֻּבְרַיָּ֤א אִלֵּךְ֙ דִּֽי ־ אֲכַ֤לוּ קַרְצ֨וֹהִי֙ דִּ֣י דָֽנִיֵּ֔אל וּלְגֹ֤ב אַרְיָוָתָא֙ רְמ֔וֹ אִנּ֖וּן בְּנֵיה֣וֹן וּנְשֵׁיה֑וֹן וְלָֽא ־ מְט֞וֹ לְאַרְעִ֣ית גֻּבָּ֗א עַ֠ד דִּֽי ־ שְׁלִ֤טֽוּ בְהוֹן֙ אַרְיָ֣וָתָ֔א וְכָל ־ גַּרְמֵיה֖וֹן הַדִּֽקוּ ׃ Lematy: וַאֲמַ֣ר (c/560; AC/Vqp3ms); מַלְכָּ֗א (4430; ANcmsd/Td); וְהַיְתִ֞יו (c/858; AC/Vhp3mp); גֻּבְרַיָּ֤א (1400; ANcmpd/Td); אִלֵּךְ֙ (479; APdxmp); דִּֽי (1768; ATr); אֲכַ֤לוּ (399; AVqp3mp); קַרְצ֨וֹהִי֙ (7170; ANcmpc/Sp3ms); דִּ֣י (1768; ATr); דָֽנִיֵּ֔אל (1841; ANp); וּלְגֹ֤ב (c/l/1358; AC/R/Ncmsc); אַרְיָוָתָא֙ (744; ANcmpd/Td); רְמ֔וֹ (7412; AVqp3mp); אִנּ֖וּן (581 a; APp3mp); בְּנֵיה֣וֹן (1123; ANcmpc/Sp3mp); וּנְשֵׁיה֑וֹן (c/5389; AC/Ncfpc/Sp3mp); וְלָֽא (c/3809; AC/Tn); מְט֞וֹ (4291; AVqp3mp); לְאַרְעִ֣ית (l/773; AR/Ncfsc); גֻּבָּ֗א (1358; ANcmsd/Td); עַ֠ד (5705; AR); דִּֽי (1768; ATr); שְׁלִ֤טֽוּ (7981; AVqp3mp); בְהוֹן֙ (b; AR/Sp3mp); אַרְיָ֣וָתָ֔א (744; ANcmpd/Td); וְכָל (c/3606; AC/Ncmsc); גַּרְמֵיה֖וֹן (1635; ANcmpc/Sp3mp); הַדִּֽקוּ (1855; AVhp3mp)."
+    },
+    {
+      "id": "orig.DAN.6.26",
+      "verseNumber": 26,
+      "text": "בֵּאדַ֜יִן דָּרְיָ֣וֶשׁ מַלְכָּ֗א כְּ֠תַב לְֽכָל ־ עַֽמְמַיָּ֞א אֻמַיָּ֧א וְלִשָּׁנַיָּ֛א דִּֽי ־ [ketiw: דארין] דָיְרִ֥ין בְּכָל ־ אַרְעָ֖א שְׁלָמְכ֥וֹן יִשְׂגֵּֽא ׃ Lematy: בֵּאדַ֜יִן (b/116; AR/D); דָּרְיָ֣וֶשׁ (1868; ANp); מַלְכָּ֗א (4430; ANcmsd/Td); כְּ֠תַב (3790; AVqp3ms); לְֽכָל (l/3606; AR/Ncmsc); עַֽמְמַיָּ֞א (5972; ANcmpd/Td); אֻמַיָּ֧א (524; ANcfpd/Td); וְלִשָּׁנַיָּ֛א (c/3961; AC/Ncmpd/Td); דִּֽי (1768; ATr); [ketiw: דארין] (1753; AVqrmpa); דָיְרִ֥ין (1753; AVqrmpa); בְּכָל (b/3606; AR/Ncmsc); אַרְעָ֖א (772; ANcfsd/Td); שְׁלָמְכ֥וֹן (8001; ANcmsc/Sp2mp); יִשְׂגֵּֽא (7680; AVqi3ms)."
+    },
+    {
+      "id": "orig.DAN.6.27",
+      "verseNumber": 27,
+      "text": "מִן ־ קֳדָמַי֮ שִׂ֣ים טְעֵם֒ דִּ֣י ׀ בְּכָל ־ שָׁלְטָ֣ן מַלְכוּתִ֗י לֶהֱוֺ֤ן [ketiw: זאעין] זָיְעִין֙ וְדָ֣חֲלִ֔ין מִן ־ קֳדָ֖ם אֱלָהֵ֣הּ דִּי ־ דָֽנִיֵּ֑אל דִּי ־ ה֣וּא ׀ אֱלָהָ֣א חַיָּ֗א וְקַיָּם֙ לְעָ֣לְמִ֔ין וּמַלְכוּתֵהּ֙ דִּֽי ־ לָ֣א תִתְחַבַּ֔ל וְשָׁלְטָנֵ֖הּ עַד ־ סוֹפָֽא ׃ Lematy: מִן (4481; AR); קֳדָמַי֮ (6925; AR/Sp1cs); שִׂ֣ים (7761; AVqp3ms); טְעֵם֒ (2942; ANcmsa); דִּ֣י (1768; AC); בְּכָל (b/3606; AR/Ncmsc); שָׁלְטָ֣ן (7985; ANcmsc); מַלְכוּתִ֗י (4437; ANcfsc/Sp1cs); לֶהֱוֺ֤ן (1934; AVqi3mp); [ketiw: זאעין] (2112; AVqrmpa); זָיְעִין֙ (2112; AVqrmpa); וְדָ֣חֲלִ֔ין (c/1763; AC/Vqrmpa); מִן (4481; AR); קֳדָ֖ם (6925; AR); אֱלָהֵ֣הּ (426; ANcmsc/Sp3ms); דִּי (1768; ATr); דָֽנִיֵּ֑אל (1841; ANp); דִּי (1768; AC); ה֣וּא (1932; APp3ms); אֱלָהָ֣א (426; ANcmsd/Td); חַיָּ֗א (2417; AAamsd/Td); וְקַיָּם֙ (c/7011; AC/Aamsa); לְעָ֣לְמִ֔ין (l/5957; AR/Ncmpa); וּמַלְכוּתֵהּ֙ (c/4437; AC/Ncfsc/Sp3ms); דִּֽי (1768; ATr); לָ֣א (3809; ATn); תִתְחַבַּ֔ל (2255; AVMi3fs); וְשָׁלְטָנֵ֖הּ (c/7985; AC/Ncmsc/Sp3ms); עַד (5705; AR); סוֹפָֽא (5491; ANcmsd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.28",
+      "verseNumber": 28,
+      "text": "מְשֵׁיזִ֣ב וּמַצִּ֗ל וְעָבֵד֙ אָתִ֣ין וְתִמְהִ֔ין בִּשְׁמַיָּ֖א וּבְאַרְעָ֑א דִּ֚י שֵׁיזִ֣יב לְדָֽנִיֵּ֔אל מִן ־ יַ֖ד אַרְיָוָתָֽא ׃ Lematy: מְשֵׁיזִ֣ב (7804; AVermsa); וּמַצִּ֗ל (c/5338; AC/Varmsa); וְעָבֵד֙ (c/5648; AC/Vqrmsa); אָתִ֣ין (852; ANcmpa); וְתִמְהִ֔ין (c/8540; AC/Ncmpa); בִּשְׁמַיָּ֖א (b/8065; AR/Ncmpd/Td); וּבְאַרְעָ֑א (c/b/772; AC/R/Ncfsd/Td); דִּ֚י (1768; AC); שֵׁיזִ֣יב (7804; AVep3ms); לְדָֽנִיֵּ֔אל (l/1841; ATo/Np); מִן (4481; AR); יַ֖ד (3028; ANcfsc); אַרְיָוָתָֽא (744; ANcmpd/Td)."
+    },
+    {
+      "id": "orig.DAN.6.29",
+      "verseNumber": 29,
+      "text": "וְדָנִיֵּ֣אל דְּנָ֔ה הַצְלַ֖ח בְּמַלְכ֣וּת דָּרְיָ֑וֶשׁ וּבְמַלְכ֖וּת כּ֥וֹרֶשׁ [ketiw: פרסיא] פָּרְסָאָֽה ׃ פ Lematy: וְדָנִיֵּ֣אל (c/1841; AC/Np); דְּנָ֔ה (1836; APdxms); הַצְלַ֖ח (6744; AVhp3ms); בְּמַלְכ֣וּת (b/4437; AR/Ncfsc); דָּרְיָ֑וֶשׁ (1868; ANp); וּבְמַלְכ֖וּת (c/b/4437; AC/R/Ncfsc); כּ֥וֹרֶשׁ (3567; ANp); [ketiw: פרסיא] (6543; ANgmsd/Td); פָּרְסָאָֽה (6543; ANgmsd/Td)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.DAN.6",
+      "title": "Warstwa Głębia",
+      "text": "- וְדָרְיָ֨וֶשׁ֙ מָֽדָיָ֔א קַבֵּ֖ל מַלְכוּתָ֑א כְּבַ֥ר שְׁנִ֖ין שִׁתִּ֥ין וְתַרְתֵּֽין ׃ (werset pierwszy) oddano „A Dariusz Med przyjął królestwo, mając około sześćdziesięciu dwóch lat.” — karta decyzji YELLOW poniżej.\n- שְׁפַר֙ קֳדָ֣ם דָּרְיָ֔וֶשׁ וַהֲקִים֙ עַל ־ מַלְכוּתָ֔א לַאֲחַשְׁדַּרְפְּנַיָּ֖א מְאָ֣ה וְעֶשְׂרִ֑ין דִּ֥י לֶהֱוֺ֖ן בְּכָל ־ מַלְכוּתָֽא ׃ (werset drugi) oddano „Spodobało się Dariuszowi i ustanowił nad królestwem stu dwudziestu satrapów, aby byli w całym królestwie,” — karta decyzji YELLOW poniżej.\n- וְעֵ֤לָּא מִנְּהוֹן֙ סָרְכִ֣ין תְּלָתָ֔א דִּ֥י דָנִיֵּ֖אל חַֽד ־ מִנְּה֑וֹן דִּֽי ־ לֶהֱוֺ֞ן אֲחַשְׁדַּרְפְּנַיָּ֣א אִלֵּ֗ין יָהֲבִ֤ין לְהוֹן֙ טַעְמָ֔א וּמַלְכָּ֖א לָֽא ־ לֶהֱוֵ֥א נָזִֽק ׃ (werset trzeci) oddano „a nad nimi trzech zwierzchników, z których jednym był Daniel, aby ci satrapowie zdawali im rachunek, a król nie ponosił szkody.” — karta decyzji YELLOW poniżej.\n- אֱדַ֨יִן֙ דָּנִיֵּ֣אל דְּנָ֔ה הֲוָ֣א מִתְנַצַּ֔ח עַל ־ סָרְכַיָּ֖א וַאֲחַשְׁדַּרְפְּנַיָּ֑א כָּל ־ קֳבֵ֗ל דִּ֣י ר֤וּחַ יַתִּירָא֙ בֵּ֔הּ וּמַלְכָּ֣א עֲשִׁ֔ית לַהֲקָמוּתֵ֖הּ עַל ־ כָּל ־ מַלְכוּתָֽא ׃ (werset czwarty) oddano „Wtedy ten Daniel przewyższał zwierzchników i satrapów, ponieważ był w nim nadzwyczajny duch, a król zamierzał ustanowić go nad całym królestwem.” — karta decyzji YELLOW poniżej.\n- אֱדַ֨יִן סָֽרְכַיָּ֜א וַאֲחַשְׁדַּרְפְּנַיָּ֗א הֲו֨וֹ בָעַ֧יִן עִלָּ֛ה לְהַשְׁכָּחָ֥ה לְדָנִיֵּ֖אל מִצַּ֣ד מַלְכוּתָ֑א וְכָל ־ עִלָּ֨ה וּשְׁחִיתָ֜ה לָא ־ יָכְלִ֣ין לְהַשְׁכָּחָ֗ה כָּל ־ קֳבֵל֙ דִּֽי ־ מְהֵימַ֣ן ה֔וּא וְכָל ־ שָׁלוּ֙ וּשְׁחִיתָ֔ה לָ֥א הִשְׁתְּכַ֖חַת עֲלֽוֹהִי ׃ (werset piąty) oddano „Wtedy zwierzchnicy i satrapowie szukali powodu przeciw Danielowi ze strony królestwa, lecz nie mogli znaleźć żadnego powodu ani przewinienia, ponieważ był wierny i nie znaleziono przy nim żadnego zaniedbania ani przewinienia.” — karta decyzji YELLOW poniżej.\n- אֱ֠דַיִן גֻּבְרַיָּ֤א אִלֵּךְ֙ אָֽמְרִ֔ין דִּ֣י לָ֧א נְהַשְׁכַּ֛ח לְדָנִיֵּ֥אל דְּנָ֖ה כָּל ־ עִלָּ֑א לָהֵ֕ן הַשְׁכַּ֥חְנָֽה עֲל֖וֹהִי בְּדָ֥ת אֱלָהֵֽהּ ׃ ס (werset szósty) oddano „Wtedy ci mężowie rzekli: Nie znajdziemy przeciw temu Danielowi żadnego powodu, chyba że znajdziemy przeciw niemu w prawie jego Boga.” — karta decyzji YELLOW poniżej.\n- אֱ֠דַיִן סָרְכַיָּ֤א וַאֲחַשְׁדַּרְפְּנַיָּא֙ אִלֵּ֔ן הַרְגִּ֖שׁוּ עַל ־ מַלְכָּ֑א וְכֵן֙ אָמְרִ֣ין לֵ֔הּ דָּרְיָ֥וֶשׁ מַלְכָּ֖א לְעָלְמִ֥ין חֱיִֽי ׃ (werset siódmy) oddano „Wtedy ci zwierzchnicy i satrapowie wtargnęli do króla i tak mu rzekli: Królu Dariuszu, żyj na wieki!” — karta decyzji YELLOW poniżej.\n- אִתְיָעַ֜טוּ כֹּ֣ל ׀ סָרְכֵ֣י מַלְכוּתָ֗א סִגְנַיָּ֤א וַֽאֲחַשְׁדַּרְפְּנַיָּא֙ הַדָּֽבְרַיָּ֣א וּפַחֲוָתָ֔א לְקַיָּמָ֤ה קְיָם֙ מַלְכָּ֔א וּלְתַקָּפָ֖ה אֱסָ֑ר דִּ֣י כָל ־ דִּֽי ־ יִבְעֵ֣ה בָ֠עוּ מִן ־ כָּל ־ אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד ־ יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְגֹ֖ב אַרְיָוָתָֽא ׃ (werset ósmy) oddano „Wszyscy zwierzchnicy królestwa, namiestnicy i satrapowie, doradcy i zarządcy uradzili, aby ustanowić królewskie postanowienie i umocnić zakaz, że każdy, kto w ciągu trzydziestu dni będzie zanosił prośbę do jakiegokolwiek boga lub człowieka, oprócz ciebie, królu, zostanie wrzucony do jamy lwów.” — karta decyzji YELLOW poniżej.\n- כְּעַ֣ן מַלְכָּ֔א תְּקִ֥ים אֱסָרָ֖א וְתִרְשֻׁ֣ם כְּתָבָ֑א דִּ֣י לָ֧א לְהַשְׁנָיָ֛ה כְּדָת ־ מָדַ֥י וּפָרַ֖ס דִּי ־ לָ֥א תֶעְדֵּֽא ׃ (werset dziewiąty) oddano „Teraz, królu, ustanów zakaz i podpisz pismo, aby nie można go było zmienić, według prawa Medów i Persów, które nie przemija.” — karta decyzji YELLOW poniżej.\n- כָּל ־ קֳבֵ֖ל דְּנָ֑ה מַלְכָּא֙ דָּֽרְיָ֔וֶשׁ רְשַׁ֥ם כְּתָבָ֖א וֶאֱסָרָֽא ׃ (werset dziesiąty) oddano „Z tego powodu król Dariusz podpisał pismo i zakaz.” — karta decyzji YELLOW poniżej.\n- וְ֠דָנִיֵּאל כְּדִ֨י יְדַ֜ע דִּֽי ־ רְשִׁ֤ים כְּתָבָא֙ עַ֣ל לְבַיְתֵ֔הּ וְכַוִּ֨ין פְּתִיחָ֥ן לֵהּ֙ בְּעִלִּיתֵ֔הּ נֶ֖גֶד יְרוּשְׁלֶ֑ם וְזִמְנִין֩ תְּלָתָ֨ה בְיוֹמָ֜א ה֣וּא ׀ בָּרֵ֣ךְ עַל ־ בִּרְכ֗וֹהִי וּמְצַלֵּ֤א וּמוֹדֵא֙ קֳדָ֣ם אֱלָהֵ֔הּ כָּל ־ קֳבֵל֙ דִּֽי ־ הֲוָ֣א עָבֵ֔ד מִן ־ קַדְמַ֖ת דְּנָֽה ׃ ס (werset jedenasty) oddano „A Daniel, gdy dowiedział się, że pismo zostało podpisane, poszedł do swojego domu; a okna w jego górnej izbie były otwarte ku Jerozolimie; i trzy razy dziennie klękał na kolana, modlił się i dziękował przed swoim Bogiem, tak jak czynił wcześniej.” — karta decyzji YELLOW poniżej.\n- אֱ֠דַיִן גֻּבְרַיָּ֤א אִלֵּךְ֙ הַרְגִּ֔שׁוּ וְהַשְׁכַּ֖חוּ לְדָנִיֵּ֑אל בָּעֵ֥א וּמִתְחַנַּ֖ן קֳדָ֥ם אֱלָהֵֽהּ ׃ (werset dwunasty) oddano „Wtedy ci mężowie wtargnęli i znaleźli Daniela proszącego i błagającego łaski przed swoim Bogiem.” — karta decyzji YELLOW poniżej.\n- בֵּ֠אדַיִן קְרִ֨יבוּ וְאָמְרִ֥ין קֳדָם ־ מַלְכָּא֮ עַל ־ אֱסָ֣ר מַלְכָּא֒ הֲלָ֧א אֱסָ֣ר רְשַׁ֗מְתָּ דִּ֣י כָל ־ אֱנָ֡שׁ דִּֽי ־ יִבְעֵה֩ מִן ־ כָּל ־ אֱלָ֨הּ וֶֽאֱנָ֜שׁ עַד ־ יוֹמִ֣ין תְּלָתִ֗ין לָהֵן֙ מִנָּ֣ךְ מַלְכָּ֔א יִתְרְמֵ֕א לְג֖וֹב אַרְיָותָ֑א עָנֵ֨ה מַלְכָּ֜א וְאָמַ֗ר יַצִּיבָ֧א מִלְּתָ֛א כְּדָת ־ מָדַ֥י וּפָרַ֖ס דִּי ־ לָ֥א תֶעְדֵּֽא ׃ (werset trzynasty) oddano „Wtedy podeszli i rzekli przed królem o zakazie króla: Czy nie podpisałeś zakazu, że każdy człowiek, który w ciągu trzydziestu dni będzie zanosił prośbę do jakiegokolwiek boga lub człowieka, oprócz ciebie, królu, zostanie wrzucony do jamy lwów? Król odpowiedział i rzekł: Słowo jest pewne, według prawa Medów i Persów, które nie przemija.” — karta decyzji YELLOW poniżej.\n- בֵּ֠אדַיִן עֲנ֣וֹ וְאָמְרִין֮ קֳדָ֣ם מַלְכָּא֒ דִּ֣י דָנִיֵּ֡אל דִּי֩ מִן ־ בְּנֵ֨י גָלוּתָ֜א דִּ֣י יְה֗וּד לָא ־ שָׂ֨ם [ketiw: עליך] עֲלָ֤ךְ מַלְכָּא֙ טְעֵ֔ם וְעַל ־ אֱסָרָ֖א דִּ֣י רְשַׁ֑מְתָּ וְזִמְנִ֤ין תְּלָתָה֙ בְּיוֹמָ֔א בָּעֵ֖א בָּעוּתֵֽהּ ׃ (werset czternasty) oddano „Wtedy odpowiedzieli i rzekli przed królem: Daniel, jeden z synów wygnania judzkiego, nie zważa na ciebie, królu, ani na zakaz, który podpisałeś, lecz trzy razy dziennie zanosi swoją prośbę.” — karta decyzji YELLOW poniżej.\n- אֱדַ֨יִן מַלְכָּ֜א כְּדִ֧י מִלְּתָ֣א שְׁמַ֗ע שַׂגִּיא֙ בְּאֵ֣שׁ עֲל֔וֹהִי וְעַ֧ל דָּנִיֵּ֛אל שָׂ֥ם בָּ֖ל לְשֵׁיזָבוּתֵ֑הּ וְעַד֙ מֶֽעָלֵ֣י שִׁמְשָׁ֔א הֲוָ֥א מִשְׁתַּדַּ֖ר לְהַצָּלוּתֵֽהּ ׃ (werset piętnasty) oddano „Wtedy król, gdy usłyszał to słowo, bardzo się zasmucił z jego powodu i skierował uwagę na Daniela, aby go ocalić; i aż do zachodu słońca usiłował go wyratować.” — karta decyzji YELLOW poniżej.\n- בֵּאדַ֨יִן֙ גֻּבְרַיָּ֣א אִלֵּ֔ךְ הַרְגִּ֖שׁוּ עַל ־ מַלְכָּ֑א וְאָמְרִ֣ין לְמַלְכָּ֗א דַּ֤ע מַלְכָּא֙ דִּֽי ־ דָת֙ לְמָדַ֣י וּפָרַ֔ס דִּֽי ־ כָל ־ אֱסָ֥ר וּקְיָ֛ם דִּֽי ־ מַלְכָּ֥א יְהָקֵ֖ים לָ֥א לְהַשְׁנָיָֽה ׃ (werset szesnasty) oddano „Wtedy ci mężowie wtargnęli do króla i rzekli do króla: Wiedz, królu, że prawem Medów i Persów jest, iż żaden zakaz ani postanowienie, które król ustanowi, nie może zostać zmienione.” — karta decyzji YELLOW poniżej.\n- בֵּאדַ֜יִן מַלְכָּ֣א אֲמַ֗ר וְהַיְתִיו֙ לְדָ֣נִיֵּ֔אל וּרְמ֕וֹ לְגֻבָּ֖א דִּ֣י אַרְיָוָתָ֑א עָנֵ֤ה מַלְכָּא֙ וְאָמַ֣ר לְדָנִיֵּ֔אל אֱלָהָ֗ךְ דִּ֣י [ketiw: אנתה] אַ֤נְתְּ פָּֽלַֽח ־ לֵהּ֙ בִּתְדִירָ֔א ה֖וּא יְשֵׁיזְבִנָּֽךְ ׃ (werset siedemnasty) oddano „Wtedy król rozkazał i przyprowadzono Daniela, i wrzucono go do jamy lwów. Król odpowiedział i rzekł do Daniela: Twój Bóg, któremu nieustannie służysz, On cię ocali.” — karta decyzji YELLOW poniżej.\n- וְהֵיתָ֨יִת֙ אֶ֣בֶן חֲדָ֔ה וְשֻׂמַ֖ת עַל ־ פֻּ֣ם גֻּבָּ֑א וְחַתְמַ֨הּ מַלְכָּ֜א בְּעִזְקְתֵ֗הּ וּבְעִזְקָת֙ רַבְרְבָנ֔וֹהִי דִּ֛י לָא ־ תִשְׁנֵ֥א צְב֖וּ בְּדָנִיֵּֽאל ׃ (werset osiemnasty) oddano „I przyniesiono jeden kamień, i położono go na otworze jamy, a król zapieczętował go swoim sygnetem i sygnetami swoich dostojników, aby nic nie zmieniło się w sprawie Daniela.” — karta decyzji YELLOW poniżej.\n- אֱ֠דַיִן אֲזַ֨ל מַלְכָּ֤א לְהֵֽיכְלֵהּ֙ וּבָ֣ת טְוָ֔ת וְדַחֲוָ֖ן לָא ־ הַנְעֵ֣ל קָֽדָמ֑וֹהִי וְשִׁנְתֵּ֖הּ נַדַּ֥ת עֲלֽוֹהִי ׃ (werset dziewiętnasty) oddano „Wtedy król poszedł do swojego pałacu i spędził noc w poście; i nie przyniesiono przed niego rozrywek, a jego sen uciekł od niego.” — karta decyzji YELLOW poniżej.\n- בֵּאדַ֣יִן מַלְכָּ֔א בִּשְׁפַּרְפָּרָ֖א יְק֣וּם בְּנָגְהָ֑א וּבְהִ֨תְבְּהָלָ֔ה לְגֻבָּ֥א דִֽי ־ אַרְיָוָתָ֖א אֲזַֽל ׃ (werset dwudziesty) oddano „Wtedy król wstał o świcie, o brzasku, i z przerażeniem poszedł do jamy lwów.” — karta decyzji YELLOW poniżej.\n- וּכְמִקְרְבֵ֣הּ לְגֻבָּ֔א לְדָ֣נִיֵּ֔אל בְּקָ֥ל עֲצִ֖יב זְעִ֑ק עָנֵ֨ה מַלְכָּ֜א וְאָמַ֣ר לְדָנִיֵּ֗אל דָּֽנִיֵּאל֙ עֲבֵד֙ אֱלָהָ֣א חַיָּ֔א אֱלָהָ֗ךְ דִּ֣י [ketiw: אנתה] אַ֤נְתְּ פָּֽלַֽח ־ לֵהּ֙ בִּתְדִירָ֔א הַיְכִ֥ל לְשֵׁיזָבוּתָ֖ךְ מִן ־ אַרְיָוָתָֽא ׃ (werset dwudziesty pierwszy) oddano „A gdy zbliżył się do jamy, zawołał do Daniela żałosnym głosem. Król odpowiedział i rzekł do Daniela: Danielu, sługo Boga żywego, czy twój Bóg, któremu nieustannie służysz, mógł cię ocalić od lwów?” — karta decyzji YELLOW poniżej.\n- אֱדַ֨יִן֙ דָּנִיֶּ֔אל עִם ־ מַלְכָּ֖א מַלִּ֑ל מַלְכָּ֖א לְעָלְמִ֥ין חֱיִֽי ׃ (werset dwudziesty drugi) oddano „Wtedy Daniel przemówił do króla: Królu, żyj na wieki!” — karta decyzji YELLOW poniżej.\n- אֱלָהִ֞י שְׁלַ֣ח מַלְאֲכֵ֗הּ וּֽסֲגַ֛ר פֻּ֥ם אַרְיָוָתָ֖א וְלָ֣א חַבְּל֑וּנִי כָּל ־ קֳבֵ֗ל דִּ֤י קָֽדָמ֨וֹהִי֙ זָכוּ֙ הִשְׁתְּכַ֣חַת לִ֔י וְאַ֤ף [ketiw: קדמיך] קָֽדָמָךְ֙ מַלְכָּ֔א חֲבוּלָ֖ה לָ֥א עַבְדֵֽת ׃ (werset dwudziesty trzeci) oddano „Mój Bóg posłał swojego anioła i zamknął paszcze lwów, i nie skrzywdziły mnie, ponieważ przed Nim znaleziono we mnie niewinność, a także przed tobą, królu, nie uczyniłem przestępstwa.” — karta decyzji YELLOW poniżej.\n- בֵּאדַ֣יִן מַלְכָּ֗א שַׂגִּיא֙ טְאֵ֣ב עֲל֔וֹהִי וּלְדָ֣נִיֵּ֔אל אֲמַ֖ר לְהַנְסָקָ֣ה מִן ־ גֻּבָּ֑א וְהֻסַּ֨ק דָּנִיֵּ֜אל מִן ־ גֻּבָּ֗א וְכָל ־ חֲבָל֙ לָא ־ הִשְׁתְּכַ֣ח בֵּ֔הּ דִּ֖י הֵימִ֥ן בֵּאלָהֵֽהּ ׃ (werset dwudziesty czwarty) oddano „Wtedy król bardzo się uradował z jego powodu i rozkazał, aby Daniela wyciągnięto z jamy. I wyciągnięto Daniela z jamy, i nie znaleziono na nim żadnej krzywdy, ponieważ zaufał swojemu Bogu.” — karta decyzji YELLOW poniżej.\n- וַאֲמַ֣ר מַלְכָּ֗א וְהַיְתִ֞יו גֻּבְרַיָּ֤א אִלֵּךְ֙ דִּֽי ־ אֲכַ֤לוּ קַרְצ֨וֹהִי֙ דִּ֣י דָֽנִיֵּ֔אל וּלְגֹ֤ב אַרְיָוָתָא֙ רְמ֔וֹ אִנּ֖וּן בְּנֵיה֣וֹן וּנְשֵׁיה֑וֹן וְלָֽא ־ מְט֞וֹ לְאַרְעִ֣ית גֻּבָּ֗א עַ֠ד דִּֽי ־ שְׁלִ֤טֽוּ בְהוֹן֙ אַרְיָ֣וָתָ֔א וְכָל ־ גַּרְמֵיה֖וֹן הַדִּֽקוּ ׃ (werset dwudziesty piąty) oddano „I król rozkazał, i przyprowadzono tych mężów, którzy oskarżyli Daniela, i wrzucono ich do jamy lwów, ich, ich dzieci i ich żony; i nie dosięgli dna jamy, zanim lwy ich opanowały i zmiażdżyły wszystkie ich kości.” — karta decyzji YELLOW poniżej.\n- בֵּאדַ֜יִן דָּרְיָ֣וֶשׁ מַלְכָּ֗א כְּ֠תַב לְֽכָל ־ עַֽמְמַיָּ֞א אֻמַיָּ֧א וְלִשָּׁנַיָּ֛א דִּֽי ־ [ketiw: דארין] דָיְרִ֥ין בְּכָל ־ אַרְעָ֖א שְׁלָמְכ֥וֹן יִשְׂגֵּֽא ׃ (werset dwudziesty szósty) oddano „Wtedy król Dariusz napisał do wszystkich ludów, narodów i języków, które mieszkają na całej ziemi: Niech wasz pokój się pomnoży!” — karta decyzji YELLOW poniżej.\n- מִן ־ קֳדָמַי֮ שִׂ֣ים טְעֵם֒ דִּ֣י ׀ בְּכָל ־ שָׁלְטָ֣ן מַלְכוּתִ֗י לֶהֱוֺ֤ן [ketiw: זאעין] זָיְעִין֙ וְדָ֣חֲלִ֔ין מִן ־ קֳדָ֖ם אֱלָהֵ֣הּ דִּי ־ דָֽנִיֵּ֑אל דִּי ־ ה֣וּא ׀ אֱלָהָ֣א חַיָּ֗א וְקַיָּם֙ לְעָ֣לְמִ֔ין וּמַלְכוּתֵהּ֙ דִּֽי ־ לָ֣א תִתְחַבַּ֔ל וְשָׁלְטָנֵ֖הּ עַד ־ סוֹפָֽא ׃ (werset dwudziesty siódmy) oddano „Ode mnie wydano rozkaz, aby w całym panowaniu mojego królestwa drżano i bano się przed Bogiem Daniela, ponieważ On jest Bogiem żywym i trwającym na wieki, a Jego królestwo nie zostanie zniszczone, a Jego panowanie aż do końca.” — karta decyzji YELLOW poniżej.\n- מְשֵׁיזִ֣ב וּמַצִּ֗ל וְעָבֵד֙ אָתִ֣ין וְתִמְהִ֔ין בִּשְׁמַיָּ֖א וּבְאַרְעָ֑א דִּ֚י שֵׁיזִ֣יב לְדָֽנִיֵּ֔אל מִן ־ יַ֖ד אַרְיָוָתָֽא ׃ (werset dwudziesty ósmy) oddano „On ocala i wyratowuje, i czyni znaki i cuda na niebie i na ziemi; On ocalił Daniela z ręki lwów.” — karta decyzji YELLOW poniżej.\n- וְדָנִיֵּ֣אל דְּנָ֔ה הַצְלַ֖ח בְּמַלְכ֣וּת דָּרְיָ֑וֶשׁ וּבְמַלְכ֖וּת כּ֥וֹרֶשׁ [ketiw: פרסיא] פָּרְסָאָֽה ׃ פ (werset dwudziesty dziewiąty) oddano „A ten Daniel miał powodzenie w królestwie Dariusza i w królestwie Cyrusa Persa.” — karta decyzji YELLOW poniżej.\n- Imię JHWH imię JHWH nie występuje; אֲדֹנָי nie występuje. חֶסֶד nie występuje. אַשְׁרֵי nie występuje. Siedem miejsc ketiw/qere (werset czternasty (ketiw עליך, qere עֲלָ֤ךְ); werset siedemnasty (ketiw אנתה, qere אַ֤נְתְּ); werset dwudziesty pierwszy (ketiw אנתה, qere אַ֤נְתְּ); werset dwudziesty trzeci (ketiw קדמיך, qere קָֽדָמָךְ֙); werset dwudziesty szósty (ketiw דארין, qere דָיְרִ֥ין); werset dwudziesty siódmy (ketiw זאעין, qere זָיְעִין֙); werset dwudziesty dziewiąty (ketiw פרסיא, qere פָּרְסָאָֽה)).\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Dariusz Med; około sześćdziesięciu dwóch lat; numeracja (werset pierwszy)\nPropozycja: „A Dariusz Med przyjął królestwo, mając około sześćdziesięciu dwóch lat” (rekomenduję). Alternatywa: „mając sześćdziesiąt dwa lata”. Uzasadnienie: וְדָרְיָוֶשׁ מָדָיָא קַבֵּל מַלְכוּתָא כְּבַר שְׁנִין שִׁתִּין וּתַרְתֵּין — כְּבַר שְׁנִין dosłownie „jak syn lat”, oddano „mając około”; liczbę zapisano słownie; w numeracji WLC/OSHB to werset pierwszy rozdziału szóstego, w części przekładów ostatni werset rozdziału piątego — karta oznacza numerację. Status: YELLOW.\n\n### YELLOW 2 — stu dwudziestu satrapów; trzech zwierzchników; rachunek; szkoda (wersety drugi–trzeci)\nPropozycja: „ustanowił nad królestwem stu dwudziestu satrapów… a nad nimi trzech zwierzchników… aby ci satrapowie zdawali im rachunek, a król nie ponosił szkody” (rekomenduję). Alternatywa: „zdawali im sprawę; król nie ponosił straty”. Uzasadnienie: שְׁפַר קֳדָם דָּרְיָוֶשׁ וַהֲקִים עַל־מַלְכוּתָא לַאֲחַשְׁדַּרְפְּנַיָּא מְאָה וְעֶשְׂרִין oraz דִּי־לֶהֱוֹן אֲחַשְׁדַּרְפְּנַיָּא אִלֵּין יָהֲבִין לְהוֹן טַעְמָא וּמַלְכָּא לָא־לֶהֱוֵא נָזִק — liczby zapisano słownie; טַעְמָא jako „rachunek” w tym miejscu, w odróżnieniu od „słowo / rozkaz” w innych miejscach. Status: YELLOW.\n\n### YELLOW 3 — przewyższał; nadzwyczajny duch; zamierzał ustanowić (werset czwarty)\nPropozycja: „ten Daniel przewyższał zwierzchników i satrapów, ponieważ był w nim nadzwyczajny duch, a król zamierzał ustanowić go nad całym królestwem” (rekomenduję). Alternatywa: „wyróżniał się; myślał ustanowić”. Uzasadnienie: דָּנִיֵּאל דְּנָה הֲוָא מִתְנַצַּח עַל־סָרְכַיָּא וַאֲחַשְׁדַּרְפְּנַיָּא כָּל־קֳבֵל דִּי רוּחַ יַתִּירָא בֵּהּ וּמַלְכָּא עֲשִׁית לַהֲקָמוּתֵהּ — רוּחַ יַתִּירָא jako „nadzwyczajny duch” małą literą, jak w Księdze Daniela, rozdziale piątym. Status: YELLOW.\n\n### YELLOW 4 — powód i przewinienie; wierny; zaniedbanie (wersety piąty–szósty)\nPropozycja: „szukali powodu przeciw Danielowi… nie mogli znaleźć żadnego powodu ani przewinienia, ponieważ był wierny… chyba że znajdziemy przeciw niemu w prawie jego Boga” (rekomenduję). Alternatywa: „przyczyny oskarżenia; w zakonie jego Boga”. Uzasadnienie: הֲווֹ בָעַיִן עִלָּה לְהַשְׁכָּחָה לְדָנִיֵּאל מִצַּד מַלְכוּתָא וְכָל־עִלָּה וּשְׁחִיתָה לָא־יָכְלִין לְהַשְׁכָּחָה oraz לָהֵן הַשְׁכַּחְנָה עֲלוֹהִי בְּדָת אֱלָהֵהּ — negacje zachowano; דָּת jako „prawo”, konsekwentnie także „prawo Medów i Persów”. Status: YELLOW.\n\n### YELLOW 5 — wtargnęli do króla; żyj na wieki (werset siódmy)\nPropozycja: „ci zwierzchnicy i satrapowie wtargnęli do króla i tak mu rzekli: Królu Dariuszu, żyj na wieki!” (rekomenduję). Alternatywa: „zebrali się tłumnie przed królem”. Uzasadnienie: אֱדַיִן סָרְכַיָּא וַאֲחַשְׁדַּרְפְּנַיָּא אִלֵּן הַרְגִּשׁוּ עַל־מַלְכָּא — הַרְגִּשׁוּ oddano „wtargnęli” konsekwentnie w wersetach siódmym, dwunastym i szesnastym, bez łagodzenia na samo zgromadzenie. Status: YELLOW.\n\n### YELLOW 6 — postanowienie i zakaz; trzydzieści dni; jama lwów (werset ósmy)\nPropozycja: „aby ustanowić królewskie postanowienie i umocnić zakaz, że każdy, kto w ciągu trzydziestu dni będzie zanosił prośbę do jakiegokolwiek boga lub człowieka, oprócz ciebie, królu, zostanie wrzucony do jamy lwów” (rekomenduję). Alternatywa: „prosił jakiegokolwiek boga; jaskinia lwów”. Uzasadnienie: לְקַיָּמָה קְיָם מַלְכָּא וּלְתַקָּפָה אֱסָר דִּי כָל־דִּי־יִבְעֵה בָעוּ מִן־כָּל־אֱלָהּ וֶאֱנָשׁ עַד־יוֹמִין תְּלָתִין לָהֵן מִנָּךְ מַלְכָּא יִתְרְמֵא לְגֹב אַרְיָוָתָא — liczbę zapisano słownie; גֹּב jako „jama” konsekwentnie w całym rozdziale. Status: YELLOW.\n\n### YELLOW 7 — podpisz pismo; prawo, które nie przemija (wersety dziewiąty–dziesiąty)\nPropozycja: „ustanów zakaz i podpisz pismo, aby nie można go było zmienić, według prawa Medów i Persów, które nie przemija… król Dariusz podpisał pismo i zakaz” (rekomenduję). Alternatywa: „nieodwołalne prawo Medów i Persów”. Uzasadnienie: תְּקִים אֱסָרָא וְתִרְשֻׁם כְּתָבָא דִּי לָא לְהַשְׁנָיָה כְּדָת־מָדַי וּפָרַס דִּי־לָא תֶעְדֵּא — negacje zachowano; דִּי־לָא תֶעְדֵּא dosłownie „które nie przejdzie”, oddano „które nie przemija”, bez dopisywania „nieodwołalne”. Status: YELLOW.\n\n### YELLOW 8 — okna otwarte ku Jerozolimie; trzy razy; dziękował (werset jedenasty)\nPropozycja: „okna w jego górnej izbie były otwarte ku Jerozolimie; i trzy razy dziennie klękał na kolana, modlił się i dziękował przed swoim Bogiem, tak jak czynił wcześniej” (rekomenduję). Alternatywa: „trzy razy na dzień; oddawał chwałę”. Uzasadnienie: וְכַוִּין פְּתִיחָן לֵהּ בְּעִלִּיתֵהּ נֶגֶד יְרוּשְׁלֶם וְזִמְנִין תְּלָתָה בְּיוֹמָא הוּא בָּרֵךְ עַל־בִּרְכוֹהִי וּמְצַלֵּא וּמוֹדֵא קֳדָם אֱלָהֵהּ — liczbę zapisano słownie; וּמוֹדֵא jako „dziękował”, bez zamiany na wyznawanie. Status: YELLOW.\n\n### YELLOW 9 — proszący i błagający łaski; czy nie podpisałeś (wersety dwunasty–trzynasty)\nPropozycja: „znaleźli Daniela proszącego i błagającego łaski przed swoim Bogiem… Czy nie podpisałeś zakazu…? Słowo jest pewne” (rekomenduję). Alternatywa: „błagającego o łaskę; rzecz jest pewna”. Uzasadnienie: וְהַשְׁכַּחוּ לְדָנִיֵּאל בָּעֵא וּמִתְחַנַּן קֳדָם אֱלָהֵהּ oraz הֲלָא אֱסָר רְשַׁמְתָּ oraz יַצִּיבָא מִלְּתָא — pytanie zachowano; מִלְּתָא jako „słowo”, jak w Księdze Daniela, rozdziale piątym. Status: YELLOW.\n\n### YELLOW 10 — nie zważa na ciebie; trzy razy zanosi prośbę; ketiw/qere na ciebie (werset czternasty)\nPropozycja: „Daniel… nie zważa na ciebie, królu, ani na zakaz, który podpisałeś, lecz trzy razy dziennie zanosi swoją prośbę” (rekomenduję). Alternatywa: „nie liczy się z tobą”. Uzasadnienie: דָּנִיֵּאל דִּי מִן־בְּנֵי גָלוּתָא דִּי יְהוּד לָא־שָׂם עֲלָךְ מַלְכָּא טְעֵם וְעַל־אֱסָרָא דִּי רְשַׁמְתָּ וְזִמְנִין תְּלָתָה בְּיוֹמָא בָּעֵא בָּעוּתֵהּ — Przekład idzie za qere עֲלָךְ „na ciebie”, ketiw odnotowano; טְעֵם tu jako „zważanie”, karta oznacza zakres słowa. Status: YELLOW.\n\n### YELLOW 11 — bardzo się zasmucił; skierował uwagę; aż do zachodu (werset piętnasty)\nPropozycja: „król… bardzo się zasmucił z jego powodu i skierował uwagę na Daniela, aby go ocalić; i aż do zachodu słońca usiłował go wyratować” (rekomenduję). Alternatywa: „był bardzo niezadowolony; nastawił serce”. Uzasadnienie: מַלְכָּא כְּדִי מִלְּתָא שְׁמַע שַׂגִּיא בְּאֵשׁ עֲלוֹהִי וְעַל דָּנִיֵּאל שָׂם בָּל לְשֵׁיזָבוּתֵהּ וְעַד מֶעָלֵי שִׁמְשָׁא הֲוָא מִשְׁתַּדַּר לְהַצָּלוּתֵהּ — שָׂם בָּל dosłownie „położył serce / uwagę”, oddano „skierował uwagę”. Status: YELLOW.\n\n### YELLOW 12 — żaden zakaz nie może zostać zmienione (werset szesnasty)\nPropozycja: „Wiedz, królu, że prawem Medów i Persów jest, iż żaden zakaz ani postanowienie, które król ustanowi, nie może zostać zmienione” (rekomenduję). Alternatywa: „nie może być odwołany”. Uzasadnienie: דַּע מַלְכָּא דִּי־דָת לְמָדַי וּפָרַס דִּי־כָל־אֱסָר וּקְיָם דִּי־מַלְכָּא יְהָקֵים לָא לְהַשְׁנָיָה — negację zachowano. Status: YELLOW.\n\n### YELLOW 13 — nieustannie służysz; On cię ocali; ketiw/qere ty (werset siedemnasty)\nPropozycja: „Twój Bóg, któremu nieustannie służysz, On cię ocali” (rekomenduję). Alternatywa: „któremu ustawicznie służysz; On cię wybawi”. Uzasadnienie: אֱלָהָךְ דִּי אַנְתְּ פָּלַח־לֵהּ בִּתְדִירָא הוּא יְשֵׁיזְבִנָּךְ — Przekład idzie za qere אַנְתְּ „ty”, ketiw odnotowano; בִּתְדִירָא jako „nieustannie”, także w wersecie dwudziestym pierwszym. Status: YELLOW.\n\n### YELLOW 14 — jeden kamień; sygnety; nic się nie zmieni (werset osiemnasty)\nPropozycja: „przyniesiono jeden kamień… król zapieczętował go swoim sygnetem i sygnetami swoich dostojników, aby nic nie zmieniło się w sprawie Daniela” (rekomenduję). Alternatywa: „aby wyroku nie zmieniono”. Uzasadnienie: וְהֵיתָיִת אֶבֶן חֲדָה וְשֻׂמַת עַל־פֻּם גֻּבָּא וְחַתְמַהּ מַלְכָּא בְּעִזְקְתֵהּ וּבְעִזְקָת רַבְרְבָנוֹהִי דִּי לָא־תִשְׁנֵא צְבוּ בְּדָנִיֵּאל — liczbę zapisano słownie; צְבוּ jako „nic / sprawa”, dosłownie „żadna rzecz”, karta oznacza wybór. Status: YELLOW.\n\n### YELLOW 15 — noc w poście; rozrywki; sen uciekł (werset dziewiętnasty)\nPropozycja: „poszedł do swojego pałacu i spędził noc w poście; i nie przyniesiono przed niego rozrywek, a jego sen uciekł od niego” (rekomenduję). Alternatywa: „nie przyprowadzono nałożnic; sen go opuścił”. Uzasadnienie: אֱדַיִן אֲזַל מַלְכָּא לְהֵיכְלֵהּ וּבָת טְוָת וְדַחֲוָן לָא־הַנְעֵל קָדָמוֹהִי וְשִׁנְתֵּהּ נַדַּת עֲלוֹהִי — דַחֲוָן oddano „rozrywek”, słowo jest niejasne i bywa rozumiane jako instrumenty albo nałożnice; karta oznacza niepewność, bez rozstrzygania. Status: YELLOW.\n\n### YELLOW 16 — o świcie, o brzasku; z przerażeniem; żałosny głos (wersety dwudziesty–dwudziesty pierwszy)\nPropozycja: „król wstał o świcie, o brzasku, i z przerażeniem poszedł do jamy lwów… zawołał do Daniela żałosnym głosem” (rekomenduję). Alternatywa: „o pierwszym brzasku; w pośpiechu”. Uzasadnienie: בֵּאדַיִן מַלְכָּא בִּשְׁפַרְפָּרָא יְקוּם בְּנָגְהָא וּבְהִתְבְּהָלָה לְגֻבָּא דִּי־אַרְיָוָתָא אֲזַל oraz בְּקָל עֲצִיב זְעִק — podwojenie świtu i brzasku zachowano; בְּהִתְבְּהָלָה jako „z przerażeniem”, jak „przeraził” w Księdze Daniela, rozdziale piątym. Status: YELLOW.\n\n### YELLOW 17 — sługo Boga żywego; czy mógł ocalić; ketiw/qere ty (werset dwudziesty pierwszy)\nPropozycja: „Danielu, sługo Boga żywego, czy twój Bóg, któremu nieustannie służysz, mógł cię ocalić od lwów?” (rekomenduję). Alternatywa: „czy zdołał cię ocalić”. Uzasadnienie: דָּנִיֵּאל עֲבֵד אֱלָהָא חַיָּא אֱלָהָךְ דִּי אַנְתְּ פָּלַח־לֵהּ בִּתְדִירָא הַיְכִל לְשֵׁיזָבוּתָךְ מִן־אַרְיָוָתָא — Przekład idzie za qere אַנְתְּ, ketiw odnotowano; pytanie zachowano. Status: YELLOW.\n\n### YELLOW 18 — anioł zamknął paszcze; niewinność; ketiw/qere przed tobą (wersety dwudziesty drugi–dwudziesty trzeci)\nPropozycja: „Mój Bóg posłał swojego anioła i zamknął paszcze lwów… przed Nim znaleziono we mnie niewinność, a także przed tobą, królu, nie uczyniłem przestępstwa” (rekomenduję). Alternatywa: „zamknął pyski lwów; żadnej winy”. Uzasadnienie: אֱלָהִי שְׁלַח מַלְאֲכֵהּ וּסֲגַר פֻּם אַרְיָוָתָא וְלָא חַבְּלוּנִי כָּל־קֳבֵל דִּי קָדָמוֹהִי זָכוּ הִשְׁתְּכַחַת לִי וְאַף קָדָמָךְ מַלְכָּא חֲבוּלָה לָא עַבְדֵת — Przekład idzie za qere קָדָמָךְ „przed tobą”, ketiw odnotowano; מַלְאֲכֵהּ jako „swojego anioła”, bez dopisywania imienia. Status: YELLOW.\n\n### YELLOW 19 — uradował się; wyciągnięto; zaufał Bogu (werset dwudziesty czwarty)\nPropozycja: „król bardzo się uradował… wyciągnięto Daniela z jamy, i nie znaleziono na nim żadnej krzywdy, ponieważ zaufał swojemu Bogu” (rekomenduję). Alternatywa: „był bardzo rad; uwierzył swojemu Bogu”. Uzasadnienie: בֵּאדַיִן מַלְכָּא שַׂגִּיא טְאֵב עֲלוֹהִי oraz וְכָל־חֲבָל לָא־הִשְׁתְּכַח בֵּהּ דִּי הֵימִן בֵּאלָהֵהּ — negację zachowano; הֵימִן jako „zaufał”. Status: YELLOW.\n\n### YELLOW 20 — oskarżyli; dzieci i żony; zmiażdżyły kości (werset dwudziesty piąty)\nPropozycja: „przyprowadzono tych mężów, którzy oskarżyli Daniela, i wrzucono ich do jamy lwów, ich, ich dzieci i ich żony… lwy ich opanowały i zmiażdżyły wszystkie ich kości” (rekomenduję). Alternatywa: „którzy donieśli na Daniela; pokruszyły kości”. Uzasadnienie: וְהַיְתִיו גֻּבְרַיָּא אִלֵּךְ דִּי־אֲכַלוּ קַרְצוֹהִי דִּי דָנִיֵּאל וּלְגֹב אַרְיָוָתָא רְמוֹ אִנּוּן בְּנֵיהוֹן וּנְשֵׁיהוֹן — אֲכַלוּ קַרְצוֹהִי dosłownie „zjedli jego kawałki”, idiom oskarżenia, oddano „oskarżyli”, karta oznacza idiom. Status: YELLOW.\n\n### YELLOW 21 — pokój niech się pomnoży; mieszkający; ketiw/qere mieszkający (werset dwudziesty szósty)\nPropozycja: „napisał do wszystkich ludów, narodów i języków, które mieszkają na całej ziemi: Niech wasz pokój się pomnoży!” (rekomenduję). Alternatywa: „pokój wam obfity”. Uzasadnienie: דָּרְיָוֶשׁ מַלְכָּא כְּתַב לְכָל־עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן יִשְׂגֵּא — Przekład idzie za qere דָיְרִין „mieszkają”, ketiw odnotowano. Status: YELLOW.\n\n### YELLOW 22 — drżano i bano się; Bóg żywy i trwający; ketiw/qere drżano (werset dwudziesty siódmy)\nPropozycja: „aby w całym panowaniu mojego królestwa drżano i bano się przed Bogiem Daniela, ponieważ On jest Bogiem żywym i trwającym na wieki” (rekomenduję). Alternatywa: „trzęśli się i lękali; Bogiem żywym i wiecznym”. Uzasadnienie: שִׂים טְעֵם דִּי בְּכָל־שָׁלְטָן מַלְכוּתִי לֶהֱוֹן זָיְעִין וְדָחֲלִין מִן־קֳדָם אֱלָהֵהּ דִּי־דָנִיֵּאל דִּי־הוּא אֱלָהָא חַיָּא וְקַיָּם לְעָלְמִין — Przekład idzie za qere זָיְעִין „drżano”, ketiw odnotowano; טְעֵם tu jako „rozkaz”. Status: YELLOW.\n\n### YELLOW 23 — ocala i wyratowuje; znaki i cuda; ręka lwów (werset dwudziesty ósmy)\nPropozycja: „On ocala i wyratowuje, i czyni znaki i cuda na niebie i na ziemi; On ocalił Daniela z ręki lwów” (rekomenduję). Alternatywa: „wybawia i ratuje; z mocy lwów”. Uzasadnienie: מְשֵׁיזִב וּמַצִּל וְעָבֵד אָתִין וְתִמְהִין בִּשְׁמַיָּא וּבְאַרְעָא דִּי שֵׁיזִיב לְדָנִיֵּאל מִן־יַד אַרְיָוָתָא — יַד jako „ręka”, bez zamiany na moc. Status: YELLOW.\n\n### YELLOW 24 — powodzenie; Dariusz i Cyrus Pers; ketiw/qere Pers (werset dwudziesty dziewiąty)\nPropozycja: „ten Daniel miał powodzenie w królestwie Dariusza i w królestwie Cyrusa Persa” (rekomenduję). Alternatywa: „powodziło się Danielowi; Koresza Persa”. Uzasadnienie: וְדָנִיֵּאל דְּנָה הַצְלַח בְּמַלְכוּת דָּרְיָוֶשׁ וּבְמַלְכוּת כּוֹרֶשׁ פָּרְסָאָה — Przekład idzie za qere פָּרְסָאָה „Persa”, ketiw odnotowano; כּוֹרֶשׁ oddano polskim „Cyrus”, karta oznacza wybór imienia. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.DAN.6",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się stu dwudziestu satrapami i Danielem, przy którym nie znaleziono przewinienia, a kończy rozkazem Dariusza i powodzeniem Daniela. W środku stoją zakaz na trzydzieści dni, okna otwarte ku Jerozolimie oraz kamień na otworze jamy.\n\nPytania: Czy modlę się tak samo, gdy pismo zostało podpisane? Czy szukam powodu przeciw człowiekowi tylko w prawie jego Boga? Czy ufam Bogu żywemu także w jamie?\n\nGest na dziś: otwórz dziś okno ku Bogu w zwykłej godzinie modlitwy i dziękuj Mu, tak jak czyniłeś wcześniej, bez ukrywania się.\n\nModlitwa: Boże żywy, któremu służę nieustannie, zamknij paszcze tego, co chce mnie skrzywdzić, i naucz mnie ufać Tobie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

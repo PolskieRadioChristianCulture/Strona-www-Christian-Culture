@@ -1,0 +1,366 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "DAN",
+  "slug": "daniela",
+  "bookName": "Księga Daniela",
+  "shortRef": "Dn 10",
+  "chapter": 10,
+  "chapterTitle": "Księga Daniela — Rozdział 10",
+  "expectedVerseCount": 21,
+  "edition": "bcc-pl",
+  "revision": "0.76.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-23",
+    "decisionId": "BCC-2026-12-23-DAN1-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-23",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/daniela/10/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowo objawione Danielowi",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Trzy tygodnie dni żałoby",
+      "startVerse": 2,
+      "endVerse": 4
+    },
+    {
+      "title": "Mąż ubrany w lniane szaty",
+      "startVerse": 5,
+      "endVerse": 6
+    },
+    {
+      "title": "Sam widziałem widzenie",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Ręka dotknęła mnie",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Nie bój się, Danielu",
+      "startVerse": 12,
+      "endVerse": 14
+    },
+    {
+      "title": "Oniemiałem; dotknięte wargi",
+      "startVerse": 15,
+      "endVerse": 18
+    },
+    {
+      "title": "Pokój tobie; bądź mocny",
+      "startVerse": 19,
+      "endVerse": 19
+    },
+    {
+      "title": "Książę Persji i książę Jawanu",
+      "startVerse": 20,
+      "endVerse": 21
+    }
+  ],
+  "verses": [
+    {
+      "id": "DAN.10.1",
+      "number": 1,
+      "text": "W trzecim roku Cyrusa, króla Persji, słowo zostało objawione Danielowi, któremu nadano imię Belteszassar; a słowo to prawda i wielka wojna; i zrozumiał słowo, i miał zrozumienie w widzeniu.",
+      "sourceRefs": [
+        "orig.DAN.10.1"
+      ]
+    },
+    {
+      "id": "DAN.10.2",
+      "number": 2,
+      "text": "W tych dniach ja, Daniel, byłem w żałobie przez trzy tygodnie dni.",
+      "sourceRefs": [
+        "orig.DAN.10.2"
+      ]
+    },
+    {
+      "id": "DAN.10.3",
+      "number": 3,
+      "text": "Smacznego chleba nie jadłem, a mięso i wino nie weszły do moich ust, i wcale się nie namaszczałem, aż dopełniły się trzy tygodnie dni.",
+      "sourceRefs": [
+        "orig.DAN.10.3"
+      ]
+    },
+    {
+      "id": "DAN.10.4",
+      "number": 4,
+      "text": "A dwudziestego czwartego dnia pierwszego miesiąca, gdy byłem nad brzegiem wielkiej rzeki, to jest Chiddekel,",
+      "sourceRefs": [
+        "orig.DAN.10.4"
+      ]
+    },
+    {
+      "id": "DAN.10.5",
+      "number": 5,
+      "text": "podniosłem moje oczy i zobaczyłem, a oto jeden mąż ubrany w lniane szaty, a jego biodra przepasane złotem z Ufaz.",
+      "sourceRefs": [
+        "orig.DAN.10.5"
+      ]
+    },
+    {
+      "id": "DAN.10.6",
+      "number": 6,
+      "text": "A jego ciało jak tarszisz, a jego twarz jak wygląd błyskawicy, a jego oczy jak pochodnie ognia, a jego ramiona i nogi jak wygląd wypolerowanej miedzi, a głos jego słów jak głos tłumu.",
+      "sourceRefs": [
+        "orig.DAN.10.6"
+      ]
+    },
+    {
+      "id": "DAN.10.7",
+      "number": 7,
+      "text": "I ja, Daniel, sam widziałem widzenie, a mężowie, którzy byli ze mną, nie widzieli widzenia; lecz wielki strach padł na nich i uciekli, aby się ukryć.",
+      "sourceRefs": [
+        "orig.DAN.10.7"
+      ]
+    },
+    {
+      "id": "DAN.10.8",
+      "number": 8,
+      "text": "I zostałem sam, i widziałem to wielkie widzenie, i nie pozostała we mnie siła, a moja chwała obróciła się we mnie w zniszczenie, i nie zachowałem siły.",
+      "sourceRefs": [
+        "orig.DAN.10.8"
+      ]
+    },
+    {
+      "id": "DAN.10.9",
+      "number": 9,
+      "text": "I usłyszałem głos jego słów; a gdy usłyszałem głos jego słów, byłem pogrążony w głębokim śnie na mojej twarzy, a moja twarz ku ziemi.",
+      "sourceRefs": [
+        "orig.DAN.10.9"
+      ]
+    },
+    {
+      "id": "DAN.10.10",
+      "number": 10,
+      "text": "A oto ręka dotknęła mnie i podniosła mnie na moje kolana i dłonie moich rąk.",
+      "sourceRefs": [
+        "orig.DAN.10.10"
+      ]
+    },
+    {
+      "id": "DAN.10.11",
+      "number": 11,
+      "text": "I powiedział do mnie: Danielu, mężu bardzo umiłowany, zrozum słowa, które mówię do ciebie, i stań na swoim miejscu, bo teraz zostałem posłany do ciebie. A gdy mówił do mnie to słowo, stanąłem drżąc.",
+      "sourceRefs": [
+        "orig.DAN.10.11"
+      ]
+    },
+    {
+      "id": "DAN.10.12",
+      "number": 12,
+      "text": "I powiedział do mnie: Nie bój się, Danielu, bo od pierwszego dnia, gdy oddałeś swoje serce, aby zrozumieć i ukorzyć się przed swoim Bogiem, twoje słowa zostały wysłuchane, a ja przyszedłem z powodu twoich słów.",
+      "sourceRefs": [
+        "orig.DAN.10.12"
+      ]
+    },
+    {
+      "id": "DAN.10.13",
+      "number": 13,
+      "text": "Lecz książę królestwa Persji stał naprzeciw mnie dwadzieścia jeden dni; a oto Michał, jeden z pierwszych książąt, przyszedł mi pomóc, a ja zostałem tam przy królach Persji.",
+      "sourceRefs": [
+        "orig.DAN.10.13"
+      ]
+    },
+    {
+      "id": "DAN.10.14",
+      "number": 14,
+      "text": "I przyszedłem, aby dać ci zrozumienie, co spotka twój lud w dniach ostatecznych, bo widzenie jeszcze na dni.",
+      "sourceRefs": [
+        "orig.DAN.10.14"
+      ]
+    },
+    {
+      "id": "DAN.10.15",
+      "number": 15,
+      "text": "A gdy mówił do mnie te słowa, zwróciłem moją twarz ku ziemi i oniemiałem.",
+      "sourceRefs": [
+        "orig.DAN.10.15"
+      ]
+    },
+    {
+      "id": "DAN.10.16",
+      "number": 16,
+      "text": "A oto ktoś podobny do synów ludzkich dotknął moich warg; i otworzyłem moje usta, i mówiłem, i powiedziałem do stojącego naprzeciw mnie: Mój panie, z powodu widzenia ogarnęły mnie bóle i nie zachowałem siły.",
+      "sourceRefs": [
+        "orig.DAN.10.16"
+      ]
+    },
+    {
+      "id": "DAN.10.17",
+      "number": 17,
+      "text": "I jak może sługa tego mojego pana mówić z tym moim panem? A ja od teraz nie mam w sobie siły i nie pozostało we mnie tchnienie.",
+      "sourceRefs": [
+        "orig.DAN.10.17"
+      ]
+    },
+    {
+      "id": "DAN.10.18",
+      "number": 18,
+      "text": "I znów dotknął mnie ktoś o wyglądzie człowieka i wzmocnił mnie.",
+      "sourceRefs": [
+        "orig.DAN.10.18"
+      ]
+    },
+    {
+      "id": "DAN.10.19",
+      "number": 19,
+      "text": "I powiedział: Nie bój się, mężu bardzo umiłowany; pokój tobie; bądź mocny, bądź mocny. A gdy mówił ze mną, wzmocniłem się i powiedziałem: Niech mówi mój pan, bo mnie wzmocniłeś.",
+      "sourceRefs": [
+        "orig.DAN.10.19"
+      ]
+    },
+    {
+      "id": "DAN.10.20",
+      "number": 20,
+      "text": "I powiedział: Czy wiesz, dlaczego przyszedłem do ciebie? A teraz wrócę, aby walczyć z księciem Persji; a ja wychodzę, a oto książę Jawanu przychodzi.",
+      "sourceRefs": [
+        "orig.DAN.10.20"
+      ]
+    },
+    {
+      "id": "DAN.10.21",
+      "number": 21,
+      "text": "Lecz oznajmię ci to, co zapisane w księdze prawdy; i nie ma nikogo, kto umacniałby się ze mną przeciwko tym, oprócz Michała, waszego księcia.",
+      "sourceRefs": [
+        "orig.DAN.10.21"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.DAN.10.1",
+      "verseNumber": 1,
+      "text": "בִּשְׁנַ֣ת שָׁל֗וֹשׁ לְכ֨וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס דָּבָר֙ נִגְלָ֣ה לְדָֽנִיֵּ֔אל אֲשֶׁר־נִקְרָ֥א שְׁמ֖וֹ בֵּלְטְשַׁאצַּ֑ר וֶאֱמֶ֤ת הַדָּבָר֙ וְצָבָ֣א גָד֔וֹל וּבִין֙ אֶת־הַדָּבָ֔ר וּבִ֥ינָה ל֖וֹ בַּמַּרְאֶֽה ׃ Lematy: בִּשְׁנַ֣ת (b/8141; HR/Ncfsc); שָׁל֗וֹשׁ (7969; HAcfsa); לְכ֨וֹרֶשׁ֙ (l/3566; HR/Np); מֶ֣לֶךְ (4428; HNcmsc); פָּרַ֔ס (6539; HNp); דָּבָר֙ (1697; HNcmsa); נִגְלָ֣ה (1540; HVNp3ms); לְדָֽנִיֵּ֔אל (l/1840; HR/Np); אֲשֶׁר (834 a; HTr); נִקְרָ֥א (7121; HVNp3ms); שְׁמ֖וֹ (8034; HNcmsc/Sp3ms); בֵּלְטְשַׁאצַּ֑ר (1095; HNp); וֶאֱמֶ֤ת (c/571; HC/Ncfsa); הַדָּבָר֙ (d/1697; HTd/Ncmsa); וְצָבָ֣א (c/6635 a; HC/Ncbsa); גָד֔וֹל (1419 a; HAamsa); וּבִין֙ (c/995; HC/Vqp3ms); אֶת (853; HTo); הַדָּבָ֔ר (d/1697; HTd/Ncmsa); וּבִ֥ינָה (c/998; HC/Ncfsa); ל֖וֹ (l; HR/Sp3ms); בַּמַּרְאֶֽה (b/4758; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.10.2",
+      "verseNumber": 2,
+      "text": "בַּיָּמִ֖ים הָהֵ֑ם אֲנִ֤י דָֽנִיֵּאל֙ הָיִ֣יתִי מִתְאַבֵּ֔ל שְׁלֹשָׁ֥ה שָׁבֻעִ֖ים יָמִֽים ׃ Lematy: בַּיָּמִ֖ים (b/3117; HRd/Ncmpa); הָהֵ֑ם (d/1992; HTd/Pp3mp); אֲנִ֤י (589; HPp1cs); דָֽנִיֵּאל֙ (1840; HNp); הָיִ֣יתִי (1961; HVqp1cs); מִתְאַבֵּ֔ל (56; HVtrmsa); שְׁלֹשָׁ֥ה (7969; HAcmsa); שָׁבֻעִ֖ים (7620; HNcmpa); יָמִֽים (3117; HNcmpa)."
+    },
+    {
+      "id": "orig.DAN.10.3",
+      "verseNumber": 3,
+      "text": "לֶ֣חֶם חֲמֻד֞וֹת לֹ֣א אָכַ֗לְתִּי וּבָשָׂ֥ר וָיַ֛יִן לֹא־בָ֥א אֶל־פִּ֖י וְס֣וֹךְ לֹא־סָ֑כְתִּי עַד־מְלֹ֕את שְׁלֹ֥שֶׁת שָׁבֻעִ֖ים יָמִֽים ׃ פ Lematy: לֶ֣חֶם (3899; HNcbsc); חֲמֻד֞וֹת (2530 b; HNcfpa); לֹ֣א (3808; HTn); אָכַ֗לְתִּי (398; HVqp1cs); וּבָשָׂ֥ר (c/1320; HC/Ncmsa); וָיַ֛יִן (c/3196; HC/Ncmsa); לֹא (3808; HTn); בָ֥א (935; HVqp3ms); אֶל (413; HR); פִּ֖י (6310; HNcmsc/Sp1cs); וְס֣וֹךְ (c/5480; HC/Vqa); לֹא (3808; HTn); סָ֑כְתִּי (5480; HVqp1cs); עַד (5704; HR); מְלֹ֕את (4390; HVqc); שְׁלֹ֥שֶׁת (7969; HAcmsc); שָׁבֻעִ֖ים (7620; HNcmpa); יָמִֽים (3117; HNcmpa)."
+    },
+    {
+      "id": "orig.DAN.10.4",
+      "verseNumber": 4,
+      "text": "וּבְי֛וֹם עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַאֲנִ֗י הָיִ֛יתִי עַ֣ל יַ֧ד הַנָּהָ֛ר הַגָּד֖וֹל ה֥וּא חִדָּֽקֶל ׃ Lematy: וּבְי֛וֹם (c/b/3117; HC/R/Ncmsc); עֶשְׂרִ֥ים (6242; HAcbpa); וְאַרְבָּעָ֖ה (c/702; HC/Acmsa); לַחֹ֣דֶשׁ (l/2320; HRd/Ncmsa); הָרִאשׁ֑וֹן (d/7223; HTd/Aomsa); וַאֲנִ֗י (c/589; HC/Pp1cs); הָיִ֛יתִי (1961; HVqp1cs); עַ֣ל (5921 a; HR); יַ֧ד (3027; HNcbsc); הַנָּהָ֛ר (d/5104; HTd/Ncmsa); הַגָּד֖וֹל (d/1419 a; HTd/Aamsa); ה֥וּא (1931; HPp3ms); חִדָּֽקֶל (2313; HNp)."
+    },
+    {
+      "id": "orig.DAN.10.5",
+      "verseNumber": 5,
+      "text": "וָאֶשָּׂ֤א אֶת־עֵינַי֙ וָאֵ֔רֶא וְהִנֵּ֥ה אִישׁ־אֶחָ֖ד לָב֣וּשׁ בַּדִּ֑ים וּמָתְנָ֥יו חֲגֻרִ֖ים בְּכֶ֥תֶם אוּפָֽז ׃ Lematy: וָאֶשָּׂ֤א (c/5375; HC/Vqw1cs); אֶת (853; HTo); עֵינַי֙ (5869 a; HNcbdc/Sp1cs); וָאֵ֔רֶא (c/7200; HC/Vqw1cs); וְהִנֵּ֥ה (c/2009; HC/Tm); אִישׁ (376; HNcmsa); אֶחָ֖ד (259; HAcmsa); לָב֣וּשׁ (3847; HVqsmsa); בַּדִּ֑ים (906; HNcmpa); וּמָתְנָ֥יו (c/4975; HC/Ncmdc/Sp3ms); חֲגֻרִ֖ים (2296; HVqsmpa); בְּכֶ֥תֶם (b/3800; HR/Ncmsc); אוּפָֽז (210; HNp)."
+    },
+    {
+      "id": "orig.DAN.10.6",
+      "verseNumber": 6,
+      "text": "וּגְוִיָּת֣וֹ כְתַרְשִׁ֗ישׁ וּפָנָ֞יו כְּמַרְאֵ֤ה בָרָק֙ וְעֵינָיו֙ כְּלַפִּ֣ידֵי אֵ֔שׁ וּזְרֹֽעֹתָיו֙ וּמַרְגְּלֹתָ֔יו כְּעֵ֖ין נְחֹ֣שֶׁת קָלָ֑ל וְק֥וֹל דְּבָרָ֖יו כְּק֥וֹל הָמֽוֹן ׃ Lematy: וּגְוִיָּת֣וֹ (c/1472; HC/Ncfsc/Sp3ms); כְתַרְשִׁ֗ישׁ (k/8658; HR/Ncmsa); וּפָנָ֞יו (c/6440; HC/Ncbpc/Sp3ms); כְּמַרְאֵ֤ה (k/4758; HR/Ncmsc); בָרָק֙ (1300 b; HNcmsa); וְעֵינָיו֙ (c/5869 a; HC/Ncbdc/Sp3ms); כְּלַפִּ֣ידֵי (k/3940; HR/Ncmpc); אֵ֔שׁ (784; HNcbsa); וּזְרֹֽעֹתָיו֙ (c/2220; HC/Ncbpc/Sp3ms); וּמַרְגְּלֹתָ֔יו (c/4772; HC/Ncfpc/Sp3ms); כְּעֵ֖ין (k/5869 a; HR/Ncbsc); נְחֹ֣שֶׁת (5178 a; HNcfsa); קָלָ֑ל (7044; HAamsa); וְק֥וֹל (c/6963 a; HC/Ncmsc); דְּבָרָ֖יו (1697; HNcmpc/Sp3ms); כְּק֥וֹל (k/6963 a; HR/Ncmsc); הָמֽוֹן (1995 a; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.10.7",
+      "verseNumber": 7,
+      "text": "וְרָאִיתִי֩ אֲנִ֨י דָנִיֵּ֤אל לְבַדִּי֙ אֶת־הַמַּרְאָ֔ה וְהָאֲנָשִׁים֙ אֲשֶׁ֣ר הָי֣וּ עִמִּ֔י לֹ֥א רָא֖וּ אֶת־הַמַּרְאָ֑ה אֲבָ֗ל חֲרָדָ֤ה גְדֹלָה֙ נָפְלָ֣ה עֲלֵיהֶ֔ם וַֽיִּבְרְח֖וּ בְּהֵחָבֵֽא ׃ Lematy: וְרָאִיתִי֩ (c/7200; HC/Vqp1cs); אֲנִ֨י (589; HPp1cs); דָנִיֵּ֤אל (1840; HNp); לְבַדִּי֙ (l/905; HR/Ncmsc/Sp1cs); אֶת (853; HTo); הַמַּרְאָ֔ה (d/4759 a; HTd/Ncfsa); וְהָאֲנָשִׁים֙ (c/d/376; HC/Td/Ncmpa); אֲשֶׁ֣ר (834 a; HTr); הָי֣וּ (1961; HVqp3cp); עִמִּ֔י (5973 a; HR/Sp1cs); לֹ֥א (3808; HTn); רָא֖וּ (7200; HVqp3cp); אֶת (853; HTo); הַמַּרְאָ֑ה (d/4759 a; HTd/Ncfsa); אֲבָ֗ל (61; HD); חֲרָדָ֤ה (2731; HNcfsa); גְדֹלָה֙ (1419 a; HAafsa); נָפְלָ֣ה (5307; HVqp3fs); עֲלֵיהֶ֔ם (5921 a; HR/Sp3mp); וַֽיִּבְרְח֖וּ (c/1272; HC/Vqw3mp); בְּהֵחָבֵֽא (b/2244; HR/VNc)."
+    },
+    {
+      "id": "orig.DAN.10.8",
+      "verseNumber": 8,
+      "text": "וַאֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י וָֽאֶרְאֶ֗ה אֶת־הַמַּרְאָ֤ה הַגְּדֹלָה֙ הַזֹּ֔את וְלֹ֥א נִשְׁאַר־בִּ֖י כֹּ֑ח וְהוֹדִ֗י נֶהְפַּ֤ךְ עָלַי֙ לְמַשְׁחִ֔ית וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ ׃ Lematy: וַאֲנִי֙ (c/589; HC/Pp1cs); נִשְׁאַ֣רְתִּי (7604; HVNp1cs); לְבַדִּ֔י (l/905; HR/Ncmsc/Sp1cs); וָֽאֶרְאֶ֗ה (c/7200; HC/Vqw1cs); אֶת (853; HTo); הַמַּרְאָ֤ה (d/4759 a; HTd/Ncfsa); הַגְּדֹלָה֙ (d/1419 a; HTd/Aafsa); הַזֹּ֔את (d/2063; HTd/Pdxfs); וְלֹ֥א (c/3808; HC/Tn); נִשְׁאַר (7604; HVNp3ms); בִּ֖י (b; HR/Sp1cs); כֹּ֑ח (3581 b; HNcmsa); וְהוֹדִ֗י (c/1935; HC/Ncmsc/Sp1cs); נֶהְפַּ֤ךְ (2015; HVNp3ms); עָלַי֙ (5921 a; HR/Sp1cs); לְמַשְׁחִ֔ית (l/4889; HR/Ncmsa); וְלֹ֥א (c/3808; HC/Tn); עָצַ֖רְתִּי (6113; HVqp1cs); כֹּֽחַ (3581 b; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.10.9",
+      "verseNumber": 9,
+      "text": "וָאֶשְׁמַ֖ע אֶת־ק֣וֹל דְּבָרָ֑יו וּכְשָׁמְעִי֙ אֶת־ק֣וֹל דְּבָרָ֔יו וַאֲנִ֗י הָיִ֛יתִי נִרְדָּ֥ם עַל־פָּנַ֖י וּפָנַ֥י אָֽרְצָה ׃ Lematy: וָאֶשְׁמַ֖ע (c/8085; HC/Vqw1cs); אֶת (853; HTo); ק֣וֹל (6963 a; HNcmsc); דְּבָרָ֑יו (1697; HNcmpc/Sp3ms); וּכְשָׁמְעִי֙ (c/k/8085; HC/R/Vqc/Sp1cs); אֶת (853; HTo); ק֣וֹל (6963 a; HNcmsc); דְּבָרָ֔יו (1697; HNcmpc/Sp3ms); וַאֲנִ֗י (c/589; HC/Pp1cs); הָיִ֛יתִי (1961; HVqp1cs); נִרְדָּ֥ם (7290; HVNrmsa); עַל (5921 a; HR); פָּנַ֖י (6440; HNcbpc/Sp1cs); וּפָנַ֥י (c/6440; HC/Ncbpc/Sp1cs); אָֽרְצָה (776; HNcbsa/Sd)."
+    },
+    {
+      "id": "orig.DAN.10.10",
+      "verseNumber": 10,
+      "text": "וְהִנֵּה־יָ֖ד נָ֣גְעָה בִּ֑י וַתְּנִיעֵ֥נִי עַל־בִּרְכַּ֖י וְכַפּ֥וֹת יָדָֽי ׃ Lematy: וְהִנֵּה (c/2009; HC/Tm); יָ֖ד (3027; HNcbsa); נָ֣גְעָה (5060; HVqp3fs); בִּ֑י (b; HR/Sp1cs); וַתְּנִיעֵ֥נִי (c/5128; HC/Vhw3fs/Sp1cs); עַל (5921 a; HR); בִּרְכַּ֖י (1290; HNcfdc/Sp1cs); וְכַפּ֥וֹת (c/3709; HC/Ncfpc); יָדָֽי (3027; HNcbdc/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.10.11",
+      "verseNumber": 11,
+      "text": "וַיֹּ֣אמֶר אֵלַ֡י דָּנִיֵּ֣אל אִישׁ־חֲ֠מֻדוֹת הָבֵ֨ן בַּדְּבָרִ֜ים אֲשֶׁר֩ אָנֹכִ֨י דֹבֵ֤ר אֵלֶ֨יךָ֙ וַעֲמֹ֣ד עַל־עָמְדֶ֔ךָ כִּ֥י עַתָּ֖ה שֻׁלַּ֣חְתִּי אֵלֶ֑יךָ וּבְדַבְּר֥וֹ עִמִּ֛י אֶת־הַדָּבָ֥ר הַזֶּ֖ה עָמַ֥דְתִּי מַרְעִֽיד ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַ֡י (413; HR/Sp1cs); דָּנִיֵּ֣אל (1840; HNp); אִישׁ (376; HNcmsc); חֲ֠מֻדוֹת (2530 b; HNcfpa); הָבֵ֨ן (995; HVhv2ms); בַּדְּבָרִ֜ים (b/1697; HRd/Ncmpa); אֲשֶׁר֩ (834 a; HTr); אָנֹכִ֨י (595; HPp1cs); דֹבֵ֤ר (1696; HVqrmsa); אֵלֶ֨יךָ֙ (413; HR/Sp2ms); וַעֲמֹ֣ד (c/5975; HC/Vqv2ms); עַל (5921 a; HR); עָמְדֶ֔ךָ (5975; HNcmsc/Sp2ms); כִּ֥י (3588 a; HC); עַתָּ֖ה (6258; HD); שֻׁלַּ֣חְתִּי (7971; HVPp1cs); אֵלֶ֑יךָ (413; HR/Sp2ms); וּבְדַבְּר֥וֹ (c/b/1696; HC/R/Vpc/Sp3ms); עִמִּ֛י (5973 a; HR/Sp1cs); אֶת (853; HTo); הַדָּבָ֥ר (d/1697; HTd/Ncmsa); הַזֶּ֖ה (d/2088; HTd/Pdxms); עָמַ֥דְתִּי (5975; HVqp1cs); מַרְעִֽיד (7460; HVhrmsa)."
+    },
+    {
+      "id": "orig.DAN.10.12",
+      "verseNumber": 12,
+      "text": "וַיֹּ֣אמֶר אֵלַי֮ אַל־תִּירָ֣א דָנִיֵּאל֒ כִּ֣י ׀ מִן־הַיּ֣וֹם הָרִאשׁ֗וֹן אֲשֶׁ֨ר נָתַ֧תָּ אֶֽת־לִבְּךָ֛ לְהָבִ֧ין וּלְהִתְעַנּ֛וֹת לִפְנֵ֥י אֱלֹהֶ֖יךָ נִשְׁמְע֣וּ דְבָרֶ֑יךָ וַאֲנִי־בָ֖אתִי בִּדְבָרֶֽיךָ ׃ Lematy: וַיֹּ֣אמֶר (c/559; HC/Vqw3ms); אֵלַי֮ (413; HR/Sp1cs); אַל (408; HTn); תִּירָ֣א (3372; HVqj2ms); דָנִיֵּאל֒ (1840; HNp); כִּ֣י (3588 a; HC); מִן (4480 a; HR); הַיּ֣וֹם (d/3117; HTd/Ncmsa); הָרִאשׁ֗וֹן (d/7223; HTd/Aomsa); אֲשֶׁ֨ר (834 a; HTr); נָתַ֧תָּ (5414; HVqp2ms); אֶֽת (853; HTo); לִבְּךָ֛ (3820 a; HNcmsc/Sp2ms); לְהָבִ֧ין (l/995; HR/Vhc); וּלְהִתְעַנּ֛וֹת (c/l/6031 b; HC/R/Vtc); לִפְנֵ֥י (l/6440; HR/Ncbpc); אֱלֹהֶ֖יךָ (430; HNcmpc/Sp2ms); נִשְׁמְע֣וּ (8085; HVNp3cp); דְבָרֶ֑יךָ (1697; HNcmpc/Sp2ms); וַאֲנִי (c/589; HC/Pp1cs); בָ֖אתִי (935; HVqp1cs); בִּדְבָרֶֽיךָ (b/1697; HR/Ncmpc/Sp2ms)."
+    },
+    {
+      "id": "orig.DAN.10.13",
+      "verseNumber": 13,
+      "text": "וְשַׂ֣ר ׀ מַלְכ֣וּת פָּרַ֗ס עֹמֵ֤ד לְנֶגְדִּי֙ עֶשְׂרִ֣ים וְאֶחָ֣ד י֔וֹם וְהִנֵּ֣ה מִֽיכָאֵ֗ל אַחַ֛ד הַשָּׂרִ֥ים הָרִאשֹׁנִ֖ים בָּ֣א לְעָזְרֵ֑נִי וַאֲנִי֙ נוֹתַ֣רְתִּי שָׁ֔ם אֵ֖צֶל מַלְכֵ֥י פָרָֽס ׃ Lematy: וְשַׂ֣ר (c/8269; HC/Ncmsc); מַלְכ֣וּת (4438; HNcfsc); פָּרַ֗ס (6539; HNp); עֹמֵ֤ד (5975; HVqrmsa); לְנֶגְדִּי֙ (l/5048; HR/R/Sp1cs); עֶשְׂרִ֣ים (6242; HAcbpa); וְאֶחָ֣ד (c/259; HC/Acmsa); י֔וֹם (3117; HNcmsa); וְהִנֵּ֣ה (c/2009; HC/Tm); מִֽיכָאֵ֗ל (4317; HNp); אַחַ֛ד (259; HAcmsa); הַשָּׂרִ֥ים (d/8269; HTd/Ncmpa); הָרִאשֹׁנִ֖ים (d/7223; HTd/Aampa); בָּ֣א (935; HVqp3ms); לְעָזְרֵ֑נִי (l/5826; HR/Vqc/Sp1cs); וַאֲנִי֙ (c/589; HC/Pp1cs); נוֹתַ֣רְתִּי (3498; HVNp1cs); שָׁ֔ם (8033; HD); אֵ֖צֶל (681; HR); מַלְכֵ֥י (4428; HNcmpc); פָרָֽס (6539; HNp)."
+    },
+    {
+      "id": "orig.DAN.10.14",
+      "verseNumber": 14,
+      "text": "וּבָ֨אתִי֙ לַהֲבִ֣ינְךָ֔ אֵ֛ת אֲשֶׁר־יִקְרָ֥ה לְעַמְּךָ֖ בְּאַחֲרִ֣ית הַיָּמִ֑ים כִּי־ע֥וֹד חָז֖וֹן לַיָּמִֽים ׃ Lematy: וּבָ֨אתִי֙ (c/935; HC/Vqp1cs); לַהֲבִ֣ינְךָ֔ (l/995; HR/Vhc/Sp2ms); אֵ֛ת (853; HTo); אֲשֶׁר (834 a; HTr); יִקְרָ֥ה (7136 a; HVqi3ms); לְעַמְּךָ֖ (l/5971 a; HR/Ncmsc/Sp2ms); בְּאַחֲרִ֣ית (b/319; HR/Ncfsc); הַיָּמִ֑ים (d/3117; HTd/Ncmpa); כִּי (3588 a; HC); ע֥וֹד (5750; HD); חָז֖וֹן (2377; HNcmsa); לַיָּמִֽים (l/3117; HRd/Ncmpa)."
+    },
+    {
+      "id": "orig.DAN.10.15",
+      "verseNumber": 15,
+      "text": "וּבְדַבְּר֣וֹ עִמִּ֔י כַּדְּבָרִ֖ים הָאֵ֑לֶּה נָתַ֧תִּי פָנַ֛י אַ֖רְצָה וְנֶאֱלָֽמְתִּי ׃ Lematy: וּבְדַבְּר֣וֹ (c/b/1696; HC/R/Vpc/Sp3ms); עִמִּ֔י (5973 a; HR/Sp1cs); כַּדְּבָרִ֖ים (k/1697; HRd/Ncmpa); הָאֵ֑לֶּה (d/428; HTd/Pdxcp); נָתַ֧תִּי (5414; HVqp1cs); פָנַ֛י (6440; HNcbpc/Sp1cs); אַ֖רְצָה (776; HNcbsa/Sd); וְנֶאֱלָֽמְתִּי (c/481; HC/VNp1cs)."
+    },
+    {
+      "id": "orig.DAN.10.16",
+      "verseNumber": 16,
+      "text": "וְהִנֵּ֗ה כִּדְמוּת֙ בְּנֵ֣י אָדָ֔ם נֹגֵ֖עַ עַל־שְׂפָתָ֑י וָאֶפְתַּח־פִּ֗י וָאֲדַבְּרָה֙ וָאֹֽמְרָה֙ אֶל־הָעֹמֵ֣ד לְנֶגְדִּ֔י אֲדֹנִ֗י בַּמַּרְאָה֙ נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ ׃ Lematy: וְהִנֵּ֗ה (c/2009; HC/Tm); כִּדְמוּת֙ (k/1823; HR/Ncfsc); בְּנֵ֣י (1121 a; HNcmpc); אָדָ֔ם (120; HNcmsa); נֹגֵ֖עַ (5060; HVqrmsa); עַל (5921 a; HR); שְׂפָתָ֑י (8193; HNcfdc/Sp1cs); וָאֶפְתַּח (c/6605 a; HC/Vqw1cs); פִּ֗י (6310; HNcmsc/Sp1cs); וָאֲדַבְּרָה֙ (c/1696; HC/Vpw1cs/Sh); וָאֹֽמְרָה֙ (c/559; HC/Vqw1cs/Sh); אֶל (413; HR); הָעֹמֵ֣ד (d/5975; HTd/Vqrmsa); לְנֶגְדִּ֔י (l/5048; HR/R/Sp1cs); אֲדֹנִ֗י (113; HNcmsc/Sp1cs); בַּמַּרְאָה֙ (b/4759 a; HRd/Ncfsa); נֶהֶפְכ֤וּ (2015; HVNp3cp); צִירַי֙ (6735 c; HNcmpc/Sp1cs); עָלַ֔י (5921 a; HR/Sp1cs); וְלֹ֥א (c/3808; HC/Tn); עָצַ֖רְתִּי (6113; HVqp1cs); כֹּֽחַ (3581 b; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.10.17",
+      "verseNumber": 17,
+      "text": "וְהֵ֣יךְ יוּכַ֗ל עֶ֤בֶד אֲדֹנִי֙ זֶ֔ה לְדַבֵּ֖ר עִם־אֲדֹ֣נִי זֶ֑ה וַאֲנִ֤י מֵעַ֨תָּה֙ לֹֽא־יַעֲמָד־בִּ֣י כֹ֔חַ וּנְשָׁמָ֖ה לֹ֥א נִשְׁאֲרָה־בִֽי ׃ Lematy: וְהֵ֣יךְ (c/1963; HC/Ti); יוּכַ֗ל (3201; HVqi3ms); עֶ֤בֶד (5650; HNcmsc); אֲדֹנִי֙ (113; HNcmsc/Sp1cs); זֶ֔ה (2088; HPdxms); לְדַבֵּ֖ר (l/1696; HR/Vpc); עִם (5973 a; HR); אֲדֹ֣נִי (113; HNcmsc/Sp1cs); זֶ֑ה (2088; HPdxms); וַאֲנִ֤י (c/589; HC/Pp1cs); מֵעַ֨תָּה֙ (m/6258; HR/D); לֹֽא (3808; HTn); יַעֲמָד (5975; HVqi3ms); בִּ֣י (b; HR/Sp1cs); כֹ֔חַ (3581 b; HNcmsa); וּנְשָׁמָ֖ה (c/5397; HC/Ncfsa); לֹ֥א (3808; HTn); נִשְׁאֲרָה (7604; HVNp3fs); בִֽי (b; HR/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.10.18",
+      "verseNumber": 18,
+      "text": "וַיֹּ֧סֶף וַיִּגַּע־בִּ֛י כְּמַרְאֵ֥ה אָדָ֖ם וַֽיְחַזְּקֵֽנִי ׃ Lematy: וַיֹּ֧סֶף (c/3254; HC/Vhw3ms); וַיִּגַּע (c/5060; HC/Vqw3ms); בִּ֛י (b; HR/Sp1cs); כְּמַרְאֵ֥ה (k/4758; HR/Ncmsc); אָדָ֖ם (120; HNcmsa); וַֽיְחַזְּקֵֽנִי (c/2388; HC/Vpw3ms/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.10.19",
+      "verseNumber": 19,
+      "text": "וַיֹּ֜אמֶר אַל־תִּירָ֧א אִישׁ־חֲמֻד֛וֹת שָׁל֥וֹם לָ֖ךְ חֲזַ֣ק וַחֲזָ֑ק וּֽבְדַבְּר֤וֹ עִמִּי֙ הִתְחַזַּ֔קְתִּי וָאֹֽמְרָ֛ה יְדַבֵּ֥ר אֲדֹנִ֖י כִּ֥י חִזַּקְתָּֽנִי ׃ Lematy: וַיֹּ֜אמֶר (c/559; HC/Vqw3ms); אַל (408; HTn); תִּירָ֧א (3372; HVqj2ms); אִישׁ (376; HNcmsc); חֲמֻד֛וֹת (2530 b; HNcfpa); שָׁל֥וֹם (7965; HNcmsa); לָ֖ךְ (l; HR/Sp2fs); חֲזַ֣ק (2388; HVqv2ms); וַחֲזָ֑ק (c/2388; HC/Vqv2ms); וּֽבְדַבְּר֤וֹ (c/b/1696; HC/R/Vpc/Sp3ms); עִמִּי֙ (5973 a; HR/Sp1cs); הִתְחַזַּ֔קְתִּי (2388; HVtp1cs); וָאֹֽמְרָ֛ה (c/559; HC/Vqw1cs/Sh); יְדַבֵּ֥ר (1696; HVpj3ms); אֲדֹנִ֖י (113; HNcmsc/Sp1cs); כִּ֥י (3588 a; HC); חִזַּקְתָּֽנִי (2388; HVpp2ms/Sp1cs)."
+    },
+    {
+      "id": "orig.DAN.10.20",
+      "verseNumber": 20,
+      "text": "וַיֹּ֗אמֶר הֲיָדַ֨עְתָּ֙ לָמָּה־בָּ֣אתִי אֵלֶ֔יךָ וְעַתָּ֣ה אָשׁ֔וּב לְהִלָּחֵ֖ם עִם־שַׂ֣ר פָּרָ֑ס וַאֲנִ֣י יוֹצֵ֔א וְהִנֵּ֥ה שַׂר־יָוָ֖ן בָּֽא ׃ Lematy: וַיֹּ֗אמֶר (c/559; HC/Vqw3ms); הֲיָדַ֨עְתָּ֙ (i/3045; HTi/Vqp2ms); לָמָּה (l/4100; HR/Ti); בָּ֣אתִי (935; HVqp1cs); אֵלֶ֔יךָ (413; HR/Sp2ms); וְעַתָּ֣ה (c/6258; HC/D); אָשׁ֔וּב (7725; HVqi1cs); לְהִלָּחֵ֖ם (l/3898 a; HR/VNc); עִם (5973 a; HR); שַׂ֣ר (8269; HNcmsc); פָּרָ֑ס (6539; HNp); וַאֲנִ֣י (c/589; HC/Pp1cs); יוֹצֵ֔א (3318; HVqrmsa); וְהִנֵּ֥ה (c/2009; HC/Tm); שַׂר (8269; HNcmsc); יָוָ֖ן (3120; HNp); בָּֽא (935; HVqrmsa)."
+    },
+    {
+      "id": "orig.DAN.10.21",
+      "verseNumber": 21,
+      "text": "אֲבָל֙ אַגִּ֣יד לְךָ֔ אֶת־הָרָשׁ֥וּם בִּכְתָ֖ב אֱמֶ֑ת וְאֵ֨ין אֶחָ֜ד מִתְחַזֵּ֤ק עִמִּי֙ עַל־אֵ֔לֶּה כִּ֥י אִם־מִיכָאֵ֖ל שַׂרְכֶֽם ׃ פ Lematy: אֲבָל֙ (61; HD); אַגִּ֣יד (5046; HVhi1cs); לְךָ֔ (l; HR/Sp2ms); אֶת (853; HTo); הָרָשׁ֥וּם (d/7559; HTd/Vqsmsa); בִּכְתָ֖ב (b/3791; HR/Ncmsc); אֱמֶ֑ת (571; HNcfsa); וְאֵ֨ין (c/369; HC/Tn); אֶחָ֜ד (259; HAcmsa); מִתְחַזֵּ֤ק (2388; HVtrmsa); עִמִּי֙ (5973 a; HR/Sp1cs); עַל (5921 a; HR); אֵ֔לֶּה (428; HPdxcp); כִּ֥י (3588 b; HC); אִם (518 b; HC); מִיכָאֵ֖ל (4317; HNp); שַׂרְכֶֽם (8269; HNcmsc/Sp2mp)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.DAN.10",
+      "title": "Warstwa Głębia",
+      "text": "- בִּשְׁנַ֣ת שָׁל֗וֹשׁ לְכ֨וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס דָּבָר֙ נִגְלָ֣ה לְדָֽנִיֵּ֔אל אֲשֶׁר־נִקְרָ֥א שְׁמ֖וֹ בֵּלְטְשַׁאצַּ֑ר וֶאֱמֶ֤ת הַדָּבָר֙ וְצָבָ֣א גָד֔וֹל וּבִין֙ אֶת־הַדָּבָ֔ר וּבִ֥ינָה ל֖וֹ בַּמַּרְאֶֽה ׃ (werset pierwszy) oddano „W trzecim roku Cyrusa, króla Persji, słowo zostało objawione Danielowi, któremu nadano imię Belteszassar; a słowo to prawda i wielka wojna; i zrozumiał słowo, i miał zrozumienie w widzeniu.” — karta decyzji YELLOW poniżej.\n- בַּיָּמִ֖ים הָהֵ֑ם אֲנִ֤י דָֽנִיֵּאל֙ הָיִ֣יתִי מִתְאַבֵּ֔ל שְׁלֹשָׁ֥ה שָׁבֻעִ֖ים יָמִֽים ׃ (werset drugi) oddano „W tych dniach ja, Daniel, byłem w żałobie przez trzy tygodnie dni.” — karta decyzji YELLOW poniżej.\n- לֶ֣חֶם חֲמֻד֞וֹת לֹ֣א אָכַ֗לְתִּי וּבָשָׂ֥ר וָיַ֛יִן לֹא־בָ֥א אֶל־פִּ֖י וְס֣וֹךְ לֹא־סָ֑כְתִּי עַד־מְלֹ֕את שְׁלֹ֥שֶׁת שָׁבֻעִ֖ים יָמִֽים ׃ פ (werset trzeci) oddano „Smacznego chleba nie jadłem, a mięso i wino nie weszły do moich ust, i wcale się nie namaszczałem, aż dopełniły się trzy tygodnie dni.” — karta decyzji YELLOW poniżej.\n- וּבְי֛וֹם עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַאֲנִ֗י הָיִ֛יתִי עַ֣ל יַ֧ד הַנָּהָ֛ר הַגָּד֖וֹל ה֥וּא חִדָּֽקֶל ׃ (werset czwarty) oddano „A dwudziestego czwartego dnia pierwszego miesiąca, gdy byłem nad brzegiem wielkiej rzeki, to jest Chiddekel,” — karta decyzji YELLOW poniżej.\n- וָאֶשָּׂ֤א אֶת־עֵינַי֙ וָאֵ֔רֶא וְהִנֵּ֥ה אִישׁ־אֶחָ֖ד לָב֣וּשׁ בַּדִּ֑ים וּמָתְנָ֥יו חֲגֻרִ֖ים בְּכֶ֥תֶם אוּפָֽז ׃ (werset piąty) oddano „podniosłem moje oczy i zobaczyłem, a oto jeden mąż ubrany w lniane szaty, a jego biodra przepasane złotem z Ufaz.” — karta decyzji YELLOW poniżej.\n- וּגְוִיָּת֣וֹ כְתַרְשִׁ֗ישׁ וּפָנָ֞יו כְּמַרְאֵ֤ה בָרָק֙ וְעֵינָיו֙ כְּלַפִּ֣ידֵי אֵ֔שׁ וּזְרֹֽעֹתָיו֙ וּמַרְגְּלֹתָ֔יו כְּעֵ֖ין נְחֹ֣שֶׁת קָלָ֑ל וְק֥וֹל דְּבָרָ֖יו כְּק֥וֹל הָמֽוֹן ׃ (werset szósty) oddano „A jego ciało jak tarszisz, a jego twarz jak wygląd błyskawicy, a jego oczy jak pochodnie ognia, a jego ramiona i nogi jak wygląd wypolerowanej miedzi, a głos jego słów jak głos tłumu.” — karta decyzji YELLOW poniżej.\n- וְרָאִיתִי֩ אֲנִ֨י דָנִיֵּ֤אל לְבַדִּי֙ אֶת־הַמַּרְאָ֔ה וְהָאֲנָשִׁים֙ אֲשֶׁ֣ר הָי֣וּ עִמִּ֔י לֹ֥א רָא֖וּ אֶת־הַמַּרְאָ֑ה אֲבָ֗ל חֲרָדָ֤ה גְדֹלָה֙ נָפְלָ֣ה עֲלֵיהֶ֔ם וַֽיִּבְרְח֖וּ בְּהֵחָבֵֽא ׃ (werset siódmy) oddano „I ja, Daniel, sam widziałem widzenie, a mężowie, którzy byli ze mną, nie widzieli widzenia; lecz wielki strach padł na nich i uciekli, aby się ukryć.” — karta decyzji YELLOW poniżej.\n- וַאֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י וָֽאֶרְאֶ֗ה אֶת־הַמַּרְאָ֤ה הַגְּדֹלָה֙ הַזֹּ֔את וְלֹ֥א נִשְׁאַר־בִּ֖י כֹּ֑ח וְהוֹדִ֗י נֶהְפַּ֤ךְ עָלַי֙ לְמַשְׁחִ֔ית וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ ׃ (werset ósmy) oddano „I zostałem sam, i widziałem to wielkie widzenie, i nie pozostała we mnie siła, a moja chwała obróciła się we mnie w zniszczenie, i nie zachowałem siły.” — karta decyzji YELLOW poniżej.\n- וָאֶשְׁמַ֖ע אֶת־ק֣וֹל דְּבָרָ֑יו וּכְשָׁמְעִי֙ אֶת־ק֣וֹל דְּבָרָ֔יו וַאֲנִ֗י הָיִ֛יתִי נִרְדָּ֥ם עַל־פָּנַ֖י וּפָנַ֥י אָֽרְצָה ׃ (werset dziewiąty) oddano „I usłyszałem głos jego słów; a gdy usłyszałem głos jego słów, byłem pogrążony w głębokim śnie na mojej twarzy, a moja twarz ku ziemi.” — karta decyzji YELLOW poniżej.\n- וְהִנֵּה־יָ֖ד נָ֣גְעָה בִּ֑י וַתְּנִיעֵ֥נִי עַל־בִּרְכַּ֖י וְכַפּ֥וֹת יָדָֽי ׃ (werset dziesiąty) oddano „A oto ręka dotknęła mnie i podniosła mnie na moje kolana i dłonie moich rąk.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֣אמֶר אֵלַ֡י דָּנִיֵּ֣אל אִישׁ־חֲ֠מֻדוֹת הָבֵ֨ן בַּדְּבָרִ֜ים אֲשֶׁר֩ אָנֹכִ֨י דֹבֵ֤ר אֵלֶ֨יךָ֙ וַעֲמֹ֣ד עַל־עָמְדֶ֔ךָ כִּ֥י עַתָּ֖ה שֻׁלַּ֣חְתִּי אֵלֶ֑יךָ וּבְדַבְּר֥וֹ עִמִּ֛י אֶת־הַדָּבָ֥ר הַזֶּ֖ה עָמַ֥דְתִּי מַרְעִֽיד ׃ (werset jedenasty) oddano „I powiedział do mnie: Danielu, mężu bardzo umiłowany, zrozum słowa, które mówię do ciebie, i stań na swoim miejscu, bo teraz zostałem posłany do ciebie. A gdy mówił do mnie to słowo, stanąłem drżąc.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֣אמֶר אֵלַי֮ אַל־תִּירָ֣א דָנִיֵּאל֒ כִּ֣י ׀ מִן־הַיּ֣וֹם הָרִאשׁ֗וֹן אֲשֶׁ֨ר נָתַ֧תָּ אֶֽת־לִבְּךָ֛ לְהָבִ֧ין וּלְהִתְעַנּ֛וֹת לִפְנֵ֥י אֱלֹהֶ֖יךָ נִשְׁמְע֣וּ דְבָרֶ֑יךָ וַאֲנִי־בָ֖אתִי בִּדְבָרֶֽיךָ ׃ (werset dwunasty) oddano „I powiedział do mnie: Nie bój się, Danielu, bo od pierwszego dnia, gdy oddałeś swoje serce, aby zrozumieć i ukorzyć się przed swoim Bogiem, twoje słowa zostały wysłuchane, a ja przyszedłem z powodu twoich słów.” — karta decyzji YELLOW poniżej.\n- וְשַׂ֣ר ׀ מַלְכ֣וּת פָּרַ֗ס עֹמֵ֤ד לְנֶגְדִּי֙ עֶשְׂרִ֣ים וְאֶחָ֣ד י֔וֹם וְהִנֵּ֣ה מִֽיכָאֵ֗ל אַחַ֛ד הַשָּׂרִ֥ים הָרִאשֹׁנִ֖ים בָּ֣א לְעָזְרֵ֑נִי וַאֲנִי֙ נוֹתַ֣רְתִּי שָׁ֔ם אֵ֖צֶל מַלְכֵ֥י פָרָֽס ׃ (werset trzynasty) oddano „Lecz książę królestwa Persji stał naprzeciw mnie dwadzieścia jeden dni; a oto Michał, jeden z pierwszych książąt, przyszedł mi pomóc, a ja zostałem tam przy królach Persji.” — karta decyzji YELLOW poniżej.\n- וּבָ֨אתִי֙ לַהֲבִ֣ינְךָ֔ אֵ֛ת אֲשֶׁר־יִקְרָ֥ה לְעַמְּךָ֖ בְּאַחֲרִ֣ית הַיָּמִ֑ים כִּי־ע֥וֹד חָז֖וֹן לַיָּמִֽים ׃ (werset czternasty) oddano „I przyszedłem, aby dać ci zrozumienie, co spotka twój lud w dniach ostatecznych, bo widzenie jeszcze na dni.” — karta decyzji YELLOW poniżej.\n- וּבְדַבְּר֣וֹ עִמִּ֔י כַּדְּבָרִ֖ים הָאֵ֑לֶּה נָתַ֧תִּי פָנַ֛י אַ֖רְצָה וְנֶאֱלָֽמְתִּי ׃ (werset piętnasty) oddano „A gdy mówił do mnie te słowa, zwróciłem moją twarz ku ziemi i oniemiałem.” — karta decyzji YELLOW poniżej.\n- וְהִנֵּ֗ה כִּדְמוּת֙ בְּנֵ֣י אָדָ֔ם נֹגֵ֖עַ עַל־שְׂפָתָ֑י וָאֶפְתַּח־פִּ֗י וָאֲדַבְּרָה֙ וָאֹֽמְרָה֙ אֶל־הָעֹמֵ֣ד לְנֶגְדִּ֔י אֲדֹנִ֗י בַּמַּרְאָה֙ נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ ׃ (werset szesnasty) oddano „A oto ktoś podobny do synów ludzkich dotknął moich warg; i otworzyłem moje usta, i mówiłem, i powiedziałem do stojącego naprzeciw mnie: Mój panie, z powodu widzenia ogarnęły mnie bóle i nie zachowałem siły.” — karta decyzji YELLOW poniżej.\n- וְהֵ֣יךְ יוּכַ֗ל עֶ֤בֶד אֲדֹנִי֙ זֶ֔ה לְדַבֵּ֖ר עִם־אֲדֹ֣נִי זֶ֑ה וַאֲנִ֤י מֵעַ֨תָּה֙ לֹֽא־יַעֲמָד־בִּ֣י כֹ֔חַ וּנְשָׁמָ֖ה לֹ֥א נִשְׁאֲרָה־בִֽי ׃ (werset siedemnasty) oddano „I jak może sługa tego mojego pana mówić z tym moim panem? A ja od teraz nie mam w sobie siły i nie pozostało we mnie tchnienie.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֧סֶף וַיִּגַּע־בִּ֛י כְּמַרְאֵ֥ה אָדָ֖ם וַֽיְחַזְּקֵֽנִי ׃ (werset osiemnasty) oddano „I znów dotknął mnie ktoś o wyglądzie człowieka i wzmocnił mnie.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֜אמֶר אַל־תִּירָ֧א אִישׁ־חֲמֻד֛וֹת שָׁל֥וֹם לָ֖ךְ חֲזַ֣ק וַחֲזָ֑ק וּֽבְדַבְּר֤וֹ עִמִּי֙ הִתְחַזַּ֔קְתִּי וָאֹֽמְרָ֛ה יְדַבֵּ֥ר אֲדֹנִ֖י כִּ֥י חִזַּקְתָּֽנִי ׃ (werset dziewiętnasty) oddano „I powiedział: Nie bój się, mężu bardzo umiłowany; pokój tobie; bądź mocny, bądź mocny. A gdy mówił ze mną, wzmocniłem się i powiedziałem: Niech mówi mój pan, bo mnie wzmocniłeś.” — karta decyzji YELLOW poniżej.\n- וַיֹּ֗אמֶר הֲיָדַ֨עְתָּ֙ לָמָּה־בָּ֣אתִי אֵלֶ֔יךָ וְעַתָּ֣ה אָשׁ֔וּב לְהִלָּחֵ֖ם עִם־שַׂ֣ר פָּרָ֑ס וַאֲנִ֣י יוֹצֵ֔א וְהִנֵּ֥ה שַׂר־יָוָ֖ן בָּֽא ׃ (werset dwudziesty) oddano „I powiedział: Czy wiesz, dlaczego przyszedłem do ciebie? A teraz wrócę, aby walczyć z księciem Persji; a ja wychodzę, a oto książę Jawanu przychodzi.” — karta decyzji YELLOW poniżej.\n- אֲבָל֙ אַגִּ֣יד לְךָ֔ אֶת־הָרָשׁ֥וּם בִּכְתָ֖ב אֱמֶ֑ת וְאֵ֨ין אֶחָ֜ד מִתְחַזֵּ֤ק עִמִּי֙ עַל־אֵ֔לֶּה כִּ֥י אִם־מִיכָאֵ֖ל שַׂרְכֶֽם ׃ פ (werset dwudziesty pierwszy) oddano „Lecz oznajmię ci to, co zapisane w księdze prawdy; i nie ma nikogo, kto umacniałby się ze mną przeciwko tym, oprócz Michała, waszego księcia.” — karta decyzji YELLOW poniżej.\n- Imię JHWH wersety hebrajskie: 21; wersety Przekładu: 21; wersety Oryginału: 21; wystąpienia JHWH (Strong 3068): 0; wystąpienia אֲדֹנָי (Strong 136): 0; wystąpienia אֲדֹנִי (Strong 113): 4 — oddano je jako „mój pan” małą literą; wystąpienia חֶסֶד: 0; wystąpienia אַשְׁרֵי: 0; miejsca ketiw/qere: 0. חֶסֶד nie występuje. אַשְׁרֵי nie występuje. Miejsc ketiw/qere brak.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — trzeci rok Cyrusa; słowo to prawda i wielka wojna (werset pierwszy)\nPropozycja: „W trzecim roku Cyrusa, króla Persji, słowo zostało objawione Danielowi” oraz „a słowo to prawda i wielka wojna” (rekomenduję). Alternatywa: „a słowo to prawda i wielki bój” albo „i dotyczy wielkiej wojny”. Uzasadnienie: בִּשְׁנַת שָׁלוֹשׁ לְכוֹרֶשׁ מֶלֶךְ פָּרַס דָּבָר נִגְלָה לְדָנִיֵּאל oraz וֶאֱמֶת הַדָּבָר וְצָבָא גָדוֹל — liczby zapisano słownie; וְצָבָא גָדוֹל oddano „i wielka wojna”, bez dopisywania czasownika. Status: YELLOW.\n\n### YELLOW 2 — trzy tygodnie dni żałoby; smaczny chleb (wersety drugi–trzeci)\nPropozycja: „byłem w żałobie przez trzy tygodnie dni” oraz „Smacznego chleba nie jadłem” (rekomenduję). Alternatywa: „przez trzy pełne tygodnie” oraz „Smacznego pokarmu nie jadłem”. Uzasadnienie: הָיִיתִי מִתְאַבֵּל שְׁלֹשָׁה שָׁבֻעִים יָמִים oraz לֶחֶם חֲמֻדוֹת לֹא אָכַלְתִּי — שָׁבֻעִים יָמִים dosłownie „tygodnie dni”, zachowano; negacje zachowano; liczby zapisano słownie. Status: YELLOW.\n\n### YELLOW 3 — dwudziesty czwarty dzień; brzeg Chiddekel (werset czwarty)\nPropozycja: „A dwudziestego czwartego dnia pierwszego miesiąca, gdy byłem nad brzegiem wielkiej rzeki, to jest Chiddekel” (rekomenduję). Alternatywa: „nad wielką rzeką Chiddekel”. Uzasadnienie: וּבְיוֹם עֶשְׂרִים וְאַרְבָּעָה לַחֹדֶשׁ הָרִאשׁוֹן וַאֲנִי הָיִיתִי עַל יַד הַנָּהָר הַגָּדוֹל הוּא חִדָּקֶל — עַל יַד dosłownie „przy ręce”, oddano „nad brzegiem”; nazwy rzeki nie zamieniono na inną. Status: YELLOW.\n\n### YELLOW 4 — lniane szaty; złoto z Ufaz; tarszisz (wersety piąty–szósty)\nPropozycja: „a oto jeden mąż ubrany w lniane szaty, a jego biodra przepasane złotem z Ufaz” oraz „A jego ciało jak tarszisz” (rekomenduję). Alternatywa: „ubrany w len” oraz „A jego ciało jak chryzolit”. Uzasadnienie: וְהִנֵּה אִישׁ־אֶחָד לָבוּשׁ בַּדִּים וּמָתְנָיו חֲגֻרִים בְּכֶתֶם אוּפָז oraz וּגְוִיָּתוֹ כְתַרְשִׁישׁ — בַּדִּים jako „lniane szaty”, כֶּתֶם אוּפָז jako „złoto z Ufaz”, תַּרְשִׁישׁ pozostawiono w transliteracji, bez rozstrzygania, który kamień oznacza. Status: YELLOW.\n\n### YELLOW 5 — sam widziałem widzenie; wielki strach (werset siódmy)\nPropozycja: „I ja, Daniel, sam widziałem widzenie, a mężowie, którzy byli ze mną, nie widzieli widzenia” (rekomenduję). Alternatywa: „Tylko ja, Daniel, widziałem widzenie”. Uzasadnienie: וְרָאִיתִי אֲנִי דָנִיֵּאל לְבַדִּי אֶת־הַמַּרְאָה וְהָאֲנָשִׁים אֲשֶׁר הָיוּ עִמִּי לֹא רָאוּ אֶת־הַמַּרְאָה — negację zachowano; לְבַדִּי jako „sam”. Status: YELLOW.\n\n### YELLOW 6 — zostałem sam; chwała obróciła się w zniszczenie (werset ósmy)\nPropozycja: „i nie pozostała we mnie siła, a moja chwała obróciła się we mnie w zniszczenie, i nie zachowałem siły” (rekomenduję). Alternatywa: „a moja okazałość zmieniła się we mnie aż do zniszczenia”. Uzasadnienie: וְלֹא נִשְׁאַר־בִּי כֹּחַ וְהוֹדִי נֶהְפַּךְ עָלַי לְמַשְׁחִית וְלֹא עָצַרְתִּי כֹּחַ — הוֹדִי jako „moja chwała”, לְמַשְׁחִית jako „w zniszczenie”, bez łagodzenia. Status: YELLOW.\n\n### YELLOW 7 — głos jego słów; głęboki sen na twarzy (werset dziewiąty)\nPropozycja: „byłem pogrążony w głębokim śnie na mojej twarzy, a moja twarz ku ziemi” (rekomenduję). Alternatywa: „padłem twarzą do ziemi w głęboki sen”. Uzasadnienie: וַאֲנִי הָיִיתִי נִרְדָּם עַל־פָּנַי וּפָנַי אָרְצָה — נִרְדָּם jako „pogrążony w głębokim śnie”, bez dopisywania upadku. Status: YELLOW.\n\n### YELLOW 8 — ręka dotknęła mnie; kolana i dłonie (werset dziesiąty)\nPropozycja: „A oto ręka dotknęła mnie i podniosła mnie na moje kolana i dłonie moich rąk” (rekomenduję). Alternatywa: „i poruszyła mnie na moje kolana”. Uzasadnienie: וְהִנֵּה־יָד נָגְעָה בִּי וַתְּנִיעֵנִי עַל־בִּרְכַּי וְכַפּוֹת יָדָי — וַתְּנִיעֵנִי jako „podniosła mnie”, karta oznacza wybór. Status: YELLOW.\n\n### YELLOW 9 — mężu bardzo umiłowany; stań na swoim miejscu (werset jedenasty)\nPropozycja: „Danielu, mężu bardzo umiłowany, zrozum słowa, które mówię do ciebie, i stań na swoim miejscu” (rekomenduję). Alternatywa: „Danielu, mężu umiłowany” oraz „stań tam, gdzie stoisz”. Uzasadnienie: דָּנִיֵּאל אִישׁ־חֲמֻדוֹת הָבֵן בַּדְּבָרִים אֲשֶׁר אָנֹכִי דֹבֵר אֵלֶיךָ וַעֲמֹד עַל־עָמְדֶךָ — אִישׁ־חֲמֻדוֹת jako „mężu bardzo umiłowany”; עַל־עָמְדֶךָ jako „na swoim miejscu”. Status: YELLOW.\n\n### YELLOW 10 — nie bój się; ukorzyć się przed Bogiem (werset dwunasty)\nPropozycja: „bo od pierwszego dnia, gdy oddałeś swoje serce, aby zrozumieć i ukorzyć się przed swoim Bogiem, twoje słowa zostały wysłuchane” (rekomenduję). Alternatywa: „aby zrozumieć i utrapić się przed swoim Bogiem”. Uzasadnienie: מִן־הַיּוֹם הָרִאשׁוֹן אֲשֶׁר נָתַתָּ אֶת־לִבְּךָ לְהָבִין וּלְהִתְעַנּוֹת לִפְנֵי אֱלֹהֶיךָ נִשְׁמְעוּ דְבָרֶיךָ — לְהִתְעַנּוֹת jako „ukorzyć się”, zakaz אַל־תִּירָא jako „nie bój się”. Status: YELLOW.\n\n### YELLOW 11 — książę królestwa Persji; Michał, jeden z pierwszych książąt (werset trzynasty)\nPropozycja: „Lecz książę królestwa Persji stał naprzeciw mnie dwadzieścia jeden dni; a oto Michał, jeden z pierwszych książąt, przyszedł mi pomóc” (rekomenduję). Alternatywa: „Lecz władca królestwa Persji sprzeciwiał mi się”. Uzasadnienie: וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי עֶשְׂרִים וְאֶחָד יוֹם וְהִנֵּה מִיכָאֵל אַחַד הַשָּׂרִים הָרִאשֹׁנִים בָּא לְעָזְרֵנִי — שַׂר jako „książę” w całym rozdziale, bez rozstrzygania natury książąt; liczbę zapisano słownie. Status: YELLOW.\n\n### YELLOW 12 — dni ostateczne; widzenie jeszcze na dni (werset czternasty)\nPropozycja: „co spotka twój lud w dniach ostatecznych, bo widzenie jeszcze na dni” (rekomenduję). Alternatywa: „w ostatnich dniach, bo widzenie dotyczy jeszcze przyszłych dni”. Uzasadnienie: אֵת אֲשֶׁר־יִקְרָה לְעַמְּךָ בְּאַחֲרִית הַיָּמִים כִּי־עוֹד חָזוֹן לַיָּמִים — בְּאַחֲרִית הַיָּמִים jako „w dniach ostatecznych”, bez dopisywania „przyszłych”. Status: YELLOW.\n\n### YELLOW 13 — twarz ku ziemi; oniemiałem (werset piętnasty)\nPropozycja: „zwróciłem moją twarz ku ziemi i oniemiałem” (rekomenduję). Alternatywa: „spuściłem twarz ku ziemi i zamilkłem”. Uzasadnienie: נָתַתִּי פָנַי אַרְצָה וְנֶאֱלָמְתִּי — dosłownie „dałem moją twarz ku ziemi”, oddano „zwróciłem moją twarz ku ziemi”; וְנֶאֱלָמְתִּי jako „oniemiałem”. Status: YELLOW.\n\n### YELLOW 14 — podobny do synów ludzkich; mój panie; bóle (werset szesnasty)\nPropozycja: „A oto ktoś podobny do synów ludzkich dotknął moich warg” oraz „Mój panie, z powodu widzenia ogarnęły mnie bóle” (rekomenduję). Alternatywa: „A oto podobieństwo synów ludzkich dotknęło moich warg” oraz „Panie mój”. Uzasadnienie: וְהִנֵּה כִּדְמוּת בְּנֵי אָדָם נֹגֵעַ עַל־שְׂפָתָי oraz אֲדֹנִי בַּמַּרְאָה נֶהֶפְכוּ צִירַי עָלַי — אֲדֹנִי (nie אֲדֹנָי) oddano małą literą „mój panie”, bo zwrot jest skierowany do stojącego naprzeciw; צִירַי jako „bóle”. Status: YELLOW.\n\n### YELLOW 15 — sługa tego mojego pana; nie pozostało tchnienie (werset siedemnasty)\nPropozycja: „I jak może sługa tego mojego pana mówić z tym moim panem?” oraz „nie pozostało we mnie tchnienie” (rekomenduję). Alternatywa: „I jak może sługa mego pana mówić z moim panem?”. Uzasadnienie: וְהֵיךְ יוּכַל עֶבֶד אֲדֹנִי זֶה לְדַבֵּר עִם־אֲדֹנִי זֶה oraz וּנְשָׁמָה לֹא נִשְׁאֲרָה־בִי — dwukrotne זֶה „tego / tym” zachowano; negacje zachowano. Status: YELLOW.\n\n### YELLOW 16 — znów dotknął; wygląd człowieka; wzmocnił mnie (werset osiemnasty)\nPropozycja: „I znów dotknął mnie ktoś o wyglądzie człowieka i wzmocnił mnie” (rekomenduję). Alternatywa: „I ponownie dotknął mnie ktoś podobny do człowieka”. Uzasadnienie: וַיֹּסֶף וַיִּגַּע־בִּי כְּמַרְאֵה אָדָם וַיְחַזְּקֵנִי — podmiot nie jest nazwany w tym wersecie, oddano „ktoś”, bez dopisywania imienia. Status: YELLOW.\n\n### YELLOW 17 — pokój tobie; bądź mocny, bądź mocny; mój pan (werset dziewiętnasty)\nPropozycja: „Nie bój się, mężu bardzo umiłowany; pokój tobie; bądź mocny, bądź mocny” oraz „Niech mówi mój pan” (rekomenduję). Alternatywa: „Pokój z tobą; wzmocnij się, wzmocnij się”. Uzasadnienie: אַל־תִּירָא אִישׁ־חֲמֻדוֹת שָׁלוֹם לָךְ חֲזַק וַחֲזָק oraz יְדַבֵּר אֲדֹנִי כִּי חִזַּקְתָּנִי — podwojenie חֲזַק וַחֲזָק zachowano; אֲדֹנִי jako „mój pan” małą literą; w pliku źródłowym przy tym wersecie stoi uwaga redakcyjna o odczytaniu spółgłosek, nie jest to miejsce ketiw/qere. Status: YELLOW.\n\n### YELLOW 18 — czy wiesz, dlaczego przyszedłem; książę Jawanu (werset dwudziesty)\nPropozycja: „Czy wiesz, dlaczego przyszedłem do ciebie?” oraz „a oto książę Jawanu przychodzi” (rekomenduję). Alternatywa: „a oto książę Grecji przychodzi”. Uzasadnienie: הֲיָדַעְתָּ לָמָּה־בָּאתִי אֵלֶיךָ oraz וְהִנֵּה שַׂר־יָוָן בָּא — pytanie z partykułą הֲ zachowano; יָוָן pozostawiono jako „Jawanu”, bez zamiany na nazwę późniejszą. Status: YELLOW.\n\n### YELLOW 19 — księga prawdy; Michał, wasz książę (werset dwudziesty pierwszy)\nPropozycja: „Lecz oznajmię ci to, co zapisane w księdze prawdy; i nie ma nikogo, kto umacniałby się ze mną przeciwko tym, oprócz Michała, waszego księcia” (rekomenduję). Alternatywa: „w piśmie prawdy” oraz „kto stałby ze mną przeciwko nim”. Uzasadnienie: אֲבָל אַגִּיד לְךָ אֶת־הָרָשׁוּם בִּכְתָב אֱמֶת וְאֵין אֶחָד מִתְחַזֵּק עִמִּי עַל־אֵלֶּה כִּי אִם־מִיכָאֵל שַׂרְכֶם — כְּתָב אֱמֶת jako „księga prawdy”; negację וְאֵין zachowano; שַׂרְכֶם jako „wasz książę”. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.DAN.10",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się trzema tygodniami dni żałoby i kończy księgą prawdy oraz Michałem, waszym księciem. Pośrodku stoi człowiek bez siły, podniesiony ręką, i słowo: nie bój się, pokój tobie, bądź mocny, bądź mocny.\n\nPytania: Czy oddaję serce, aby zrozumieć, także gdy odpowiedź zwleka? Czy przyjmuję wzmocnienie, zamiast udawać siłę, której nie mam? Czy słucham do końca, gdy mowa jest trudna?\n\nGest na dziś: nazwij dziś przed Bogiem jedną sprawę, w której nie masz siły, i poproś o pokój oraz wzmocnienie, zamiast uciekać ze strachu.\n\nModlitwa: Boże, moje słowa zostały wysłuchane od pierwszego dnia. Daj mi pokój i wzmocnij mnie, abym słuchał i stał. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
