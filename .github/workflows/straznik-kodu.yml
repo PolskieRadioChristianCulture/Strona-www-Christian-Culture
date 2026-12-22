@@ -33,6 +33,9 @@ jobs:
       - name: Zainstaluj zależności
         run: npm ci
 
+      - name: Zainstaluj przeglądarkę Playwright (Chromium)
+        run: npx playwright install --with-deps chromium
+
       - name: Uruchom kontrole regresji LUMINA
         run: npm test
 
