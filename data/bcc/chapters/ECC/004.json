@@ -1,0 +1,299 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ECC",
+  "slug": "koheleta",
+  "bookName": "Księga Koheleta",
+  "shortRef": "Koh 4",
+  "chapter": 4,
+  "chapterTitle": "Księga Koheleta — Rozdział 4",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.50.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO31-ECC1-ECC9"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/koheleta/4/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Łzy uciśnionych i lepsi zmarli",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Zazdrość, głupiec i garść spokoju",
+      "startVerse": 4,
+      "endVerse": 6
+    },
+    {
+      "title": "Samotny bez drugiego",
+      "startVerse": 7,
+      "endVerse": 8
+    },
+    {
+      "title": "Dwóch lepszych niż jeden",
+      "startVerse": 9,
+      "endVerse": 12
+    },
+    {
+      "title": "Młodzieniec, król i lud bez końca",
+      "startVerse": 13,
+      "endVerse": 16
+    },
+    {
+      "title": "Strzeż nogi w drodze do domu Boga",
+      "startVerse": 17,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "ECC.4.1",
+      "number": 1,
+      "text": "Zwróciłem się znów i zobaczyłem wszystkie uciski, które dzieją się pod słońcem: oto łzy uciśnionych, a nie ma pocieszyciela; w ręku ich ciemiężców jest moc, a nie ma pocieszyciela.",
+      "sourceRefs": [
+        "orig.ECC.4.1"
+      ]
+    },
+    {
+      "id": "ECC.4.2",
+      "number": 2,
+      "text": "Wychwalałem zmarłych, którzy już umarli, bardziej niż żyjących, którzy jeszcze żyją.",
+      "sourceRefs": [
+        "orig.ECC.4.2"
+      ]
+    },
+    {
+      "id": "ECC.4.3",
+      "number": 3,
+      "text": "A lepszy od jednych i drugich jest ten, kto jeszcze nie istniał i nie widział złego dzieła, które dzieje się pod słońcem.",
+      "sourceRefs": [
+        "orig.ECC.4.3"
+      ]
+    },
+    {
+      "id": "ECC.4.4",
+      "number": 4,
+      "text": "Zobaczyłem też wszelki trud i wszelką sprawność dzieła: że jest to zazdrość człowieka wobec bliźniego. Także to marność i pogoń za wiatrem.",
+      "sourceRefs": [
+        "orig.ECC.4.4"
+      ]
+    },
+    {
+      "id": "ECC.4.5",
+      "number": 5,
+      "text": "Głupiec składa ręce i zjada własne ciało.",
+      "sourceRefs": [
+        "orig.ECC.4.5"
+      ]
+    },
+    {
+      "id": "ECC.4.6",
+      "number": 6,
+      "text": "Lepsza garść spokoju niż dwie garście trudu i pogoni za wiatrem.",
+      "sourceRefs": [
+        "orig.ECC.4.6"
+      ]
+    },
+    {
+      "id": "ECC.4.7",
+      "number": 7,
+      "text": "Zwróciłem się znów i zobaczyłem marność pod słońcem:",
+      "sourceRefs": [
+        "orig.ECC.4.7"
+      ]
+    },
+    {
+      "id": "ECC.4.8",
+      "number": 8,
+      "text": "Jest ktoś samotny, bez drugiego; nie ma syna ani brata, a nie ma końca jego trudowi i jego oko nie nasyca się bogactwem. „Dla kogo się trudzę i pozbawiam swoją duszę dobra?”. Także to marność i złe zajęcie.",
+      "sourceRefs": [
+        "orig.ECC.4.8"
+      ]
+    },
+    {
+      "id": "ECC.4.9",
+      "number": 9,
+      "text": "Dwóch jest lepszych niż jeden, bo mają dobrą zapłatę za swój trud.",
+      "sourceRefs": [
+        "orig.ECC.4.9"
+      ]
+    },
+    {
+      "id": "ECC.4.10",
+      "number": 10,
+      "text": "Bo jeśli upadną, jeden podniesie swojego towarzysza. Biada zaś samotnemu, gdy upadnie, a nie ma drugiego, by go podnieść.",
+      "sourceRefs": [
+        "orig.ECC.4.10"
+      ]
+    },
+    {
+      "id": "ECC.4.11",
+      "number": 11,
+      "text": "Także jeśli dwóch leży razem, jest im ciepło; a jednemu jak będzie ciepło?",
+      "sourceRefs": [
+        "orig.ECC.4.11"
+      ]
+    },
+    {
+      "id": "ECC.4.12",
+      "number": 12,
+      "text": "A jeśli ktoś napadnie jednego, dwóch stanie przeciw niemu; a potrójny sznur nie zerwie się szybko.",
+      "sourceRefs": [
+        "orig.ECC.4.12"
+      ]
+    },
+    {
+      "id": "ECC.4.13",
+      "number": 13,
+      "text": "Lepszy ubogi i mądry młodzieniec niż stary i głupi król, który nie umie już przyjmować przestrogi.",
+      "sourceRefs": [
+        "orig.ECC.4.13"
+      ]
+    },
+    {
+      "id": "ECC.4.14",
+      "number": 14,
+      "text": "Bo z więzienia wyszedł, aby królować, choć w swoim królestwie urodził się ubogi.",
+      "sourceRefs": [
+        "orig.ECC.4.14"
+      ]
+    },
+    {
+      "id": "ECC.4.15",
+      "number": 15,
+      "text": "Zobaczyłem wszystkich żyjących, którzy chodzą pod słońcem, przy drugim młodzieńcu, który stanie na jego miejscu.",
+      "sourceRefs": [
+        "orig.ECC.4.15"
+      ]
+    },
+    {
+      "id": "ECC.4.16",
+      "number": 16,
+      "text": "Nie ma końca całemu ludowi, wszystkim, którzy byli przed nimi; a późniejsi nie będą się z niego cieszyć. Także to marność i pogoń za wiatrem.",
+      "sourceRefs": [
+        "orig.ECC.4.16"
+      ]
+    },
+    {
+      "id": "ECC.4.17",
+      "number": 17,
+      "text": "Strzeż swojej nogi, gdy idziesz do domu Boga; zbliż się, aby słuchać, raczej niż dawać ofiarę głupców, bo nie wiedzą, że czynią zło.",
+      "sourceRefs": [
+        "orig.ECC.4.17"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ECC.4.1",
+      "verseNumber": 1,
+      "text": "וְשַׁ֣בְתִּֽי אֲנִ֗י וָאֶרְאֶה֙ אֶת־ כָּל־ הָ֣עֲשֻׁקִ֔ים אֲשֶׁ֥ר נַעֲשִׂ֖ים תַּ֣חַת הַשָּׁ֑מֶשׁ וְהִנֵּ֣ה׀ דִּמְעַ֣ת הָעֲשֻׁקִ֗ים וְאֵ֤ין לָהֶם֙ מְנַחֵ֔ם וּמִיַּ֤ד עֹֽשְׁקֵיהֶם֙ כֹּ֔חַ וְאֵ֥ין לָהֶ֖ם מְנַחֵֽם׃ Lematy: וְשַׁ֣בְתִּֽי (c/7725); אֲנִ֗י (589); וָאֶרְאֶה֙ (c/7200); אֶת (853); כָּל (3605); הָ֣עֲשֻׁקִ֔ים (d/6217); אֲשֶׁ֥ר (834 a); נַעֲשִׂ֖ים (6213 a); תַּ֣חַת (8478); הַשָּׁ֑מֶשׁ (d/8121); וְהִנֵּ֣ה (c/2009); דִּמְעַ֣ת (1832); הָעֲשֻׁקִ֗ים (d/6217); וְאֵ֤ין (c/369); לָהֶם֙ (l); מְנַחֵ֔ם (5162); וּמִיַּ֤ד (c/m/3027); עֹֽשְׁקֵיהֶם֙ (6231); כֹּ֔חַ (3581 b); וְאֵ֥ין (c/369); לָהֶ֖ם (l); מְנַחֵֽם (5162)."
+    },
+    {
+      "id": "orig.ECC.4.2",
+      "verseNumber": 2,
+      "text": "וְשַׁבֵּ֧חַ אֲנִ֛י אֶת־ הַמֵּתִ֖ים שֶׁכְּבָ֣ר מֵ֑תוּ מִן־ הַ֣חַיִּ֔ים אֲשֶׁ֛ר הֵ֥מָּה חַיִּ֖ים עֲדֶֽנָה׃ Lematy: וְשַׁבֵּ֧חַ (c/7623 b); אֲנִ֛י (589); אֶת (853); הַמֵּתִ֖ים (d/4191); שֶׁכְּבָ֣ר (s/3528); מֵ֑תוּ (4191); מִן (4480 a); הַ֣חַיִּ֔ים (d/2416 a); אֲשֶׁ֛ר (834 a); הֵ֥מָּה (1992); חַיִּ֖ים (2416 a); עֲדֶֽנָה (5728)."
+    },
+    {
+      "id": "orig.ECC.4.3",
+      "verseNumber": 3,
+      "text": "וְטוֹב֙ מִשְּׁנֵיהֶ֔ם אֵ֥ת אֲשֶׁר־ עֲדֶ֖ן לֹ֣א הָיָ֑ה אֲשֶׁ֤ר לֹֽא־ רָאָה֙ אֶת־ הַמַּעֲשֶׂ֣ה הָרָ֔ע אֲשֶׁ֥ר נַעֲשָׂ֖ה תַּ֥חַת הַשָּֽׁמֶשׁ׃ Lematy: וְטוֹב֙ (c/2896 a); מִשְּׁנֵיהֶ֔ם (m/8147); אֵ֥ת (853); אֲשֶׁר (834 a); עֲדֶ֖ן (5728); לֹ֣א (3808); הָיָ֑ה (1961); אֲשֶׁ֤ר (834 a); לֹֽא (3808); רָאָה֙ (7200); אֶת (853); הַמַּעֲשֶׂ֣ה (d/4639); הָרָ֔ע (d/7451 a); אֲשֶׁ֥ר (834 a); נַעֲשָׂ֖ה (6213 a); תַּ֥חַת (8478); הַשָּֽׁמֶשׁ (d/8121)."
+    },
+    {
+      "id": "orig.ECC.4.4",
+      "verseNumber": 4,
+      "text": "וְרָאִ֨יתִֽי אֲנִ֜י אֶת־ כָּל־ עָמָ֗ל וְאֵת֙ כָּל־ כִּשְׁר֣וֹן הַֽמַּעֲשֶׂ֔ה כִּ֛י הִ֥יא קִנְאַת־ אִ֖ישׁ מֵרֵעֵ֑הוּ גַּם־ זֶ֥ה הֶ֖בֶל וּרְע֥וּת רֽוּחַ׃ Lematy: וְרָאִ֨יתִֽי (c/7200); אֲנִ֜י (589); אֶת (853); כָּל (3605); עָמָ֗ל (5999); וְאֵת֙ (c/853); כָּל (3605); כִּשְׁר֣וֹן (3788); הַֽמַּעֲשֶׂ֔ה (d/4639); כִּ֛י (3588 a); הִ֥יא (1931); קִנְאַת (7068); אִ֖ישׁ (376); מֵרֵעֵ֑הוּ (m/7453); גַּם (1571); זֶ֥ה (2088); הֶ֖בֶל (1892); וּרְע֥וּת (c/7469); רֽוּחַ (7307)."
+    },
+    {
+      "id": "orig.ECC.4.5",
+      "verseNumber": 5,
+      "text": "הַכְּסִיל֙ חֹבֵ֣ק אֶת־ יָדָ֔יו וְאֹכֵ֖ל אֶת־ בְּשָׂרֽוֹ׃ Lematy: הַכְּסִיל֙ (d/3684); חֹבֵ֣ק (2263); אֶת (853); יָדָ֔יו (3027); וְאֹכֵ֖ל (c/398); אֶת (853); בְּשָׂרֽוֹ (1320)."
+    },
+    {
+      "id": "orig.ECC.4.6",
+      "verseNumber": 6,
+      "text": "ט֕וֹב מְלֹ֥א כַ֖ף נָ֑חַת מִמְּלֹ֥א חָפְנַ֛יִם עָמָ֖ל וּרְע֥וּת רֽוּחַ׃ Lematy: ט֕וֹב (2896 a); מְלֹ֥א (4393); כַ֖ף (3709); נָ֑חַת (5183 a); מִמְּלֹ֥א (m/4393); חָפְנַ֛יִם (2651); עָמָ֖ל (5999); וּרְע֥וּת (c/7469); רֽוּחַ (7307)."
+    },
+    {
+      "id": "orig.ECC.4.7",
+      "verseNumber": 7,
+      "text": "וְשַׁ֧בְתִּי אֲנִ֛י וָאֶרְאֶ֥ה הֶ֖בֶל תַּ֥חַת הַשָּֽׁמֶשׁ׃ Lematy: וְשַׁ֧בְתִּי (c/7725); אֲנִ֛י (589); וָאֶרְאֶ֥ה (c/7200); הֶ֖בֶל (1892); תַּ֥חַת (8478); הַשָּֽׁמֶשׁ (d/8121)."
+    },
+    {
+      "id": "orig.ECC.4.8",
+      "verseNumber": 8,
+      "text": "יֵ֣שׁ אֶחָד֩ וְאֵ֨ין שֵׁנִ֜י גַּ֣ם בֵּ֧ן וָאָ֣ח אֵֽין־ ל֗וֹ וְאֵ֥ין קֵץ֙ לְכָל־ עֲמָל֔וֹ גַּם־ עיניו [qere: עֵינ֖וֹ] לֹא־ תִשְׂבַּ֣ע עֹ֑שֶׁר וּלְמִ֣י׀ אֲנִ֣י עָמֵ֗ל וּמְחַסֵּ֤ר אֶת־ נַפְשִׁי֙ מִטּוֹבָ֔ה גַּם־ זֶ֥ה הֶ֛בֶל וְעִנְיַ֥ן רָ֖ע הֽוּא׃ Lematy: יֵ֣שׁ (3426); אֶחָד֩ (259); וְאֵ֨ין (c/369); שֵׁנִ֜י (8145); גַּ֣ם (1571); בֵּ֧ן (1121 a); וָאָ֣ח (c/251); אֵֽין (369); ל֗וֹ (l); וְאֵ֥ין (c/369); קֵץ֙ (7093); לְכָל (l/3605); עֲמָל֔וֹ (5999); גַּם (1571); עיניו [qere: עֵינ֖וֹ] (5869 a; qere 5869 a); לֹא (3808); תִשְׂבַּ֣ע (7646); עֹ֑שֶׁר (6239); וּלְמִ֣י (c/l/4310); אֲנִ֣י (589); עָמֵ֗ל (6001 b); וּמְחַסֵּ֤ר (c/2637); אֶת (853); נַפְשִׁי֙ (5315); מִטּוֹבָ֔ה (m/2896 c); גַּם (1571); זֶ֥ה (2088); הֶ֛בֶל (1892); וְעִנְיַ֥ן (c/6045); רָ֖ע (7451 a); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.ECC.4.9",
+      "verseNumber": 9,
+      "text": "טוֹבִ֥ים הַשְּׁנַ֖יִם מִן־ הָאֶחָ֑ד אֲשֶׁ֧ר יֵשׁ־ לָהֶ֛ם שָׂכָ֥ר ט֖וֹב בַּעֲמָלָֽם׃ Lematy: טוֹבִ֥ים (2896 a); הַשְּׁנַ֖יִם (d/8147); מִן (4480 a); הָאֶחָ֑ד (d/259); אֲשֶׁ֧ר (834 a); יֵשׁ (3426); לָהֶ֛ם (l); שָׂכָ֥ר (7939); ט֖וֹב (2896 a); בַּעֲמָלָֽם (b/5999)."
+    },
+    {
+      "id": "orig.ECC.4.10",
+      "verseNumber": 10,
+      "text": "כִּ֣י אִם־ יִפֹּ֔לוּ הָאֶחָ֖ד יָקִ֣ים אֶת־ חֲבֵר֑וֹ וְאִ֣יל֗וֹ הָֽאֶחָד֙ שֶׁיִּפּ֔וֹל וְאֵ֥ין שֵׁנִ֖י לַהֲקִימֽוֹ׃ Lematy: כִּ֣י (3588 b); אִם (518 b); יִפֹּ֔לוּ (5307); הָאֶחָ֖ד (d/259); יָקִ֣ים (6965 b); אֶת (853); חֲבֵר֑וֹ (2270); וְאִ֣יל֗וֹ (c/l/337); הָֽאֶחָד֙ (d/259); שֶׁיִּפּ֔וֹל (s/5307); וְאֵ֥ין (c/369); שֵׁנִ֖י (8145); לַהֲקִימֽוֹ (l/6965 b)."
+    },
+    {
+      "id": "orig.ECC.4.11",
+      "verseNumber": 11,
+      "text": "גַּ֛ם אִם־ יִשְׁכְּב֥וּ שְׁנַ֖יִם וְחַ֣ם לָהֶ֑ם וּלְאֶחָ֖ד אֵ֥יךְ יֵחָֽם׃ Lematy: גַּ֛ם (1571); אִם (518 a); יִשְׁכְּב֥וּ (7901); שְׁנַ֖יִם (8147); וְחַ֣ם (c/2552); לָהֶ֑ם (l); וּלְאֶחָ֖ד (c/l/259); אֵ֥יךְ (349 a); יֵחָֽם (3179)."
+    },
+    {
+      "id": "orig.ECC.4.12",
+      "verseNumber": 12,
+      "text": "וְאִֽם־ יִתְקְפוֹ֙ הָאֶחָ֔ד הַשְּׁנַ֖יִם יַעַמְד֣וּ נֶגְדּ֑וֹ וְהַחוּט֙ הַֽמְשֻׁלָּ֔שׁ לֹ֥א בִמְהֵרָ֖ה יִנָּתֵֽק׃ Lematy: וְאִֽם (c/518 a); יִתְקְפוֹ֙ (8630); הָאֶחָ֔ד (d/259); הַשְּׁנַ֖יִם (d/8147); יַעַמְד֣וּ (5975); נֶגְדּ֑וֹ (5048); וְהַחוּט֙ (c/d/2339); הַֽמְשֻׁלָּ֔שׁ (d/8027); לֹ֥א (3808); בִמְהֵרָ֖ה (b/4120); יִנָּתֵֽק (5423)."
+    },
+    {
+      "id": "orig.ECC.4.13",
+      "verseNumber": 13,
+      "text": "ט֛וֹב יֶ֥לֶד מִסְכֵּ֖ן וְחָכָ֑ם מִמֶּ֤לֶךְ זָקֵן֙ וּכְסִ֔יל אֲשֶׁ֛ר לֹא־ יָדַ֥ע לְהִזָּהֵ֖ר עֽוֹד׃ Lematy: ט֛וֹב (2896 a); יֶ֥לֶד (3206); מִסְכֵּ֖ן (4542); וְחָכָ֑ם (c/2450); מִמֶּ֤לֶךְ (m/4428); זָקֵן֙ (2205); וּכְסִ֔יל (c/3684); אֲשֶׁ֛ר (834 a); לֹא (3808); יָדַ֥ע (3045); לְהִזָּהֵ֖ר (l/2094 b); עֽוֹד (5750)."
+    },
+    {
+      "id": "orig.ECC.4.14",
+      "verseNumber": 14,
+      "text": "כִּֽי־ מִבֵּ֥ית הָסוּרִ֖ים יָצָ֣א לִמְלֹ֑ךְ כִּ֛י גַּ֥ם בְּמַלְכוּת֖וֹ נוֹלַ֥ד רָֽשׁ׃ Lematy: כִּֽי (3588 a); מִבֵּ֥ית (m/1004 b); הָסוּרִ֖ים (d/631); יָצָ֣א (3318); לִמְלֹ֑ךְ (l/4427 a); כִּ֛י (3588 a); גַּ֥ם (1571); בְּמַלְכוּת֖וֹ (b/4438); נוֹלַ֥ד (3205); רָֽשׁ (7326)."
+    },
+    {
+      "id": "orig.ECC.4.15",
+      "verseNumber": 15,
+      "text": "רָאִ֨יתִי֙ אֶת־ כָּל־ הַ֣חַיִּ֔ים הַֽמְהַלְּכִ֖ים תַּ֣חַת הַשָּׁ֑מֶשׁ עִ֚ם הַיֶּ֣לֶד הַשֵּׁנִ֔י אֲשֶׁ֥ר יַעֲמֹ֖ד תַּחְתָּֽיו׃ Lematy: רָאִ֨יתִי֙ (7200); אֶת (853); כָּל (3605); הַ֣חַיִּ֔ים (d/2416 a); הַֽמְהַלְּכִ֖ים (d/1980); תַּ֣חַת (8478); הַשָּׁ֑מֶשׁ (d/8121); עִ֚ם (5973 a); הַיֶּ֣לֶד (d/3206); הַשֵּׁנִ֔י (d/8145); אֲשֶׁ֥ר (834 a); יַעֲמֹ֖ד (5975); תַּחְתָּֽיו (8478)."
+    },
+    {
+      "id": "orig.ECC.4.16",
+      "verseNumber": 16,
+      "text": "אֵֽין־ קֵ֣ץ לְכָל־ הָעָ֗ם לְכֹ֤ל אֲשֶׁר־ הָיָה֙ לִפְנֵיהֶ֔ם גַּ֥ם הָאַחֲרוֹנִ֖ים לֹ֣א יִשְׂמְחוּ־ ב֑וֹ כִּֽי־ גַם־ זֶ֥ה הֶ֖בֶל וְרַעְי֥וֹן רֽוּחַ׃ Lematy: אֵֽין (369); קֵ֣ץ (7093); לְכָל (l/3605); הָעָ֗ם (d/5971 a); לְכֹ֤ל (l/3605); אֲשֶׁר (834 a); הָיָה֙ (1961); לִפְנֵיהֶ֔ם (l/6440); גַּ֥ם (1571); הָאַחֲרוֹנִ֖ים (d/314); לֹ֣א (3808); יִשְׂמְחוּ (8055); ב֑וֹ (b); כִּֽי (3588 a); גַם (1571); זֶ֥ה (2088); הֶ֖בֶל (1892); וְרַעְי֥וֹן (c/7475); רֽוּחַ (7307)."
+    },
+    {
+      "id": "orig.ECC.4.17",
+      "verseNumber": 17,
+      "text": "שְׁמֹ֣ר רגליך [qere: רַגְלְךָ֗] כַּאֲשֶׁ֤ר תֵּלֵךְ֙ אֶל־ בֵּ֣ית הָאֱלֹהִ֔ים וְקָר֣וֹב לִשְׁמֹ֔עַ מִתֵּ֥ת הַכְּסִילִ֖ים זָ֑בַח כִּֽי־ אֵינָ֥ם יוֹדְעִ֖ים לַעֲשׂ֥וֹת רָֽע׃ Lematy: שְׁמֹ֣ר (8104); רגליך [qere: רַגְלְךָ֗] (7272; qere 7272); כַּאֲשֶׁ֤ר (k/834 d); תֵּלֵךְ֙ (3212); אֶל (413); בֵּ֣ית (1004 b); הָאֱלֹהִ֔ים (d/430); וְקָר֣וֹב (c/7138); לִשְׁמֹ֔עַ (l/8085); מִתֵּ֥ת (m/5414); הַכְּסִילִ֖ים (d/3684); זָ֑בַח (2077); כִּֽי (3588 a); אֵינָ֥ם (369); יוֹדְעִ֖ים (3045); לַעֲשׂ֥וֹת (l/6213 a); רָֽע (7451 a)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ECC.4",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: uciski pod słońcem i łzy uciśnionych bez pocieszyciela, wychwalanie zmarłych ponad żyjących oraz nienarodzonego ponad jednych i drugich, trud i sprawność dzieła jako zazdrość wobec bliźniego, głupiec składający ręce i zjadający własne ciało, garść spokoju lepsza niż dwie garście trudu, samotny bez drugiego, syna i brata, którego oko nie nasyca się bogactwem, dwóch lepszych niż jeden, podnoszenie upadłego towarzysza, ciepło dwóch leżących razem, dwóch stających przeciw napastnikowi i potrójny sznur, ubogi mądry młodzieniec lepszy niż stary głupi król, wyjście z więzienia do królowania, żyjący przy drugim młodzieńcu, lud bez końca i późniejsi niecieszący się następcą oraz strzeżenie nogi w drodze do domu Boga i słuchanie zamiast ofiary głupców; numeracja hebrajska WLC/OSHB (siedemnaście wersetów), przy czym werset siedemnasty tego rozdziału odpowiada wersetowi pierwszemu rozdziału piątego w polskiej tradycji numeracji; imię JHWH nie występuje.\n- ושבתי אני ואראה את־ כל־ העשקים אשר נעשים תחת השמש והנה׀ דמעת העשקים ואין להם מנחם ומיד עשקיהם כח ואין להם מנחם׃ (werset pierwszy) oddano „Zwróciłem się znów i zobaczyłem wszystkie uciski, które dzieją się pod słońcem: oto łzy uciśnionych, a nie ma pocieszyciela; w ręku ich ciemiężców jest moc, a nie ma pocieszyciela.” — karta decyzji.\n- ושבח אני את־ המתים שכבר מתו מן־ החיים אשר המה חיים עדנה׃ (werset drugi) oddano „Wychwalałem zmarłych, którzy już umarli, bardziej niż żyjących, którzy jeszcze żyją.” — karta decyzji.\n- וטוב משניהם את אשר־ עדן לא היה אשר לא־ ראה את־ המעשה הרע אשר נעשה תחת השמש׃ (werset trzeci) oddano „A lepszy od jednych i drugich jest ten, kto jeszcze nie istniał i nie widział złego dzieła, które dzieje się pod słońcem.” — karta decyzji.\n- וראיתי אני את־ כל־ עמל ואת כל־ כשרון המעשה כי היא קנאת־ איש מרעהו גם־ זה הבל ורעות רוח׃ (werset czwarty) oddano „Zobaczyłem też wszelki trud i wszelką sprawność dzieła: że jest to zazdrość człowieka wobec bliźniego. Także to marność i pogoń za wiatrem.” — karta decyzji.\n- הכסיל חבק את־ ידיו ואכל את־ בשרו׃ (werset piąty) oddano „Głupiec składa ręce i zjada własne ciało.” — karta decyzji.\n- טוב מלא כף נחת ממלא חפנים עמל ורעות רוח׃ (werset szósty) oddano „Lepsza garść spokoju niż dwie garście trudu i pogoni za wiatrem.” — karta decyzji.\n- ושבתי אני ואראה הבל תחת השמש׃ (werset siódmy) oddano „Zwróciłem się znów i zobaczyłem marność pod słońcem:” — karta decyzji.\n- יש אחד ואין שני גם בן ואח אין־ לו ואין קץ לכל־ עמלו גם־ עיניו [qere: עינו] לא־ תשבע עשר ולמי׀ אני עמל ומחסר את־ נפשי מטובה גם־ זה הבל וענין רע הוא׃ (werset ósmy) oddano „Jest ktoś samotny, bez drugiego; nie ma syna ani brata, a nie ma końca jego trudowi i jego oko nie nasyca się bogactwem. „Dla kogo się trudzę i pozbawiam swoją duszę dobra?”. Także to marność i złe zajęcie.” — karta decyzji.\n- טובים השנים מן־ האחד אשר יש־ להם שכר טוב בעמלם׃ (werset dziewiąty) oddano „Dwóch jest lepszych niż jeden, bo mają dobrą zapłatę za swój trud.” — karta decyzji.\n- כי אם־ יפלו האחד יקים את־ חברו ואילו האחד שיפול ואין שני להקימו׃ (werset dziesiąty) oddano „Bo jeśli upadną, jeden podniesie swojego towarzysza. Biada zaś samotnemu, gdy upadnie, a nie ma drugiego, by go podnieść.” — karta decyzji.\n- גם אם־ ישכבו שנים וחם להם ולאחד איך יחם׃ (werset jedenasty) oddano „Także jeśli dwóch leży razem, jest im ciepło; a jednemu jak będzie ciepło?” — karta decyzji.\n- ואם־ יתקפו האחד השנים יעמדו נגדו והחוט המשלש לא במהרה ינתק׃ (werset dwunasty) oddano „A jeśli ktoś napadnie jednego, dwóch stanie przeciw niemu; a potrójny sznur nie zerwie się szybko.” — karta decyzji.\n- טוב ילד מסכן וחכם ממלך זקן וכסיל אשר לא־ ידע להזהר עוד׃ (werset trzynasty) oddano „Lepszy ubogi i mądry młodzieniec niż stary i głupi król, który nie umie już przyjmować przestrogi.” — karta decyzji.\n- כי־ מבית הסורים יצא למלך כי גם במלכותו נולד רש׃ (werset czternasty) oddano „Bo z więzienia wyszedł, aby królować, choć w swoim królestwie urodził się ubogi.” — karta decyzji.\n- ראיתי את־ כל־ החיים המהלכים תחת השמש עם הילד השני אשר יעמד תחתיו׃ (werset piętnasty) oddano „Zobaczyłem wszystkich żyjących, którzy chodzą pod słońcem, przy drugim młodzieńcu, który stanie na jego miejscu.” — karta decyzji.\n- אין־ קץ לכל־ העם לכל אשר־ היה לפניהם גם האחרונים לא ישמחו־ בו כי־ גם־ זה הבל ורעיון רוח׃ (werset szesnasty) oddano „Nie ma końca całemu ludowi, wszystkim, którzy byli przed nimi; a późniejsi nie będą się z niego cieszyć. Także to marność i pogoń za wiatrem.” — karta decyzji.\n- שמר רגליך [qere: רגלך] כאשר תלך אל־ בית האלהים וקרוב לשמע מתת הכסילים זבח כי־ אינם יודעים לעשות רע׃ (werset siedemnasty) oddano „Strzeż swojej nogi, gdy idziesz do domu Boga; zbliż się, aby słuchać, raczej niż dawać ofiarę głupców, bo nie wiedzą, że czynią zło.” — karta decyzji.\n- Rozdział prowadzi od łez uciśnionych bez pocieszyciela przez samotność i siłę dwóch aż po słuchanie w domu Boga. Imię JHWH, חֶסֶד i אַשְׁרֵי nie występują; zapisy ketiw/qere w wersetach ósmym i siedemnastym; numeracja hebrajska, werset siedemnasty odpowiada polskiemu wersetowi pierwszemu rozdziału piątego.\n- Numeracja hebrajska (cały rozdział): werset siedemnasty tego rozdziału odpowiada wersetowi pierwszemu rozdziału piątego w polskiej tradycji numeracji — osobna karta YELLOW.\n- Ketiw/qere עיניו / עֵינ֖וֹ (werset ósmy): Przekład za qere — osobna karta YELLOW.\n- Ketiw/qere רגליך / רַגְלְךָ֗ (werset siedemnasty): Przekład za qere — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Zwróciłem się znów i zobaczyłem wszyst… (werset pierwszy)\nPropozycja: „Zwróciłem się znów i zobaczyłem wszystkie uciski, które dzieją się pod słońcem: oto łzy uciśnionych, a nie ma pocieszyciela; w ręku ich ciemiężców jest moc, a nie ma pocieszyciela.” (rekomenduję). Alternatywa: „Znów się zwróciłem i ujrzałem wszelki ucisk pod słońcem: łzy uciśnionych bez pocieszyciela i moc w ręku ciemiężców.”. Uzasadnienie: ושבתי אני ואראה את־ כל־ העשקים אשר נעשים תחת השמש והנה׀ דמעת העשקים ואין להם מנחם ומיד עשקיהם כח ואין להם מנחם׃. Status: YELLOW.\n\n### YELLOW 2 — Wychwalałem zmarłych, którzy już umarl… (werset drugi)\nPropozycja: „Wychwalałem zmarłych, którzy już umarli, bardziej niż żyjących, którzy jeszcze żyją.” (rekomenduję). Alternatywa: „Umarłych, którzy już pomarli, chwaliłem bardziej niż żyjących jeszcze przy życiu.”. Uzasadnienie: ושבח אני את־ המתים שכבר מתו מן־ החיים אשר המה חיים עדנה׃. Status: YELLOW.\n\n### YELLOW 3 — A lepszy od jednych i drugich jest ten… (werset trzeci)\nPropozycja: „A lepszy od jednych i drugich jest ten, kto jeszcze nie istniał i nie widział złego dzieła, które dzieje się pod słońcem.” (rekomenduję). Alternatywa: „Od obojga lepszy jest ten, który jeszcze nie był i złego dzieła pod słońcem nie widział.”. Uzasadnienie: וטוב משניהם את אשר־ עדן לא היה אשר לא־ ראה את־ המעשה הרע אשר נעשה תחת השמש׃. Status: YELLOW.\n\n### YELLOW 4 — Zobaczyłem też wszelki trud i wszelką … (werset czwarty)\nPropozycja: „Zobaczyłem też wszelki trud i wszelką sprawność dzieła: że jest to zazdrość człowieka wobec bliźniego. Także to marność i pogoń za wiatrem.” (rekomenduję). Alternatywa: „Ujrzałem wszelki trud i powodzenie dzieła, że to zazdrość człowieka do bliźniego; i to marność, pogoń za wiatrem.”. Uzasadnienie: וראיתי אני את־ כל־ עמל ואת כל־ כשרון המעשה כי היא קנאת־ איש מרעהו גם־ זה הבל ורעות רוח׃. Status: YELLOW.\n\n### YELLOW 5 — Głupiec składa ręce i zjada własne cia… (werset piąty)\nPropozycja: „Głupiec składa ręce i zjada własne ciało.” (rekomenduję). Alternatywa: „Głupiec ręce składa i własne ciało pożera.”. Uzasadnienie: הכסיל חבק את־ ידיו ואכל את־ בשרו׃. Status: YELLOW.\n\n### YELLOW 6 — Lepsza garść spokoju niż dwie garście … (werset szósty)\nPropozycja: „Lepsza garść spokoju niż dwie garście trudu i pogoni za wiatrem.” (rekomenduję). Alternatywa: „Lepsza jedna garść wytchnienia niż dwie garście trudu i pogoni za wiatrem.”. Uzasadnienie: טוב מלא כף נחת ממלא חפנים עמל ורעות רוח׃. Status: YELLOW.\n\n### YELLOW 7 — Zwróciłem się znów i zobaczyłem marnoś… (werset siódmy)\nPropozycja: „Zwróciłem się znów i zobaczyłem marność pod słońcem:” (rekomenduję). Alternatywa: „Znów się zwróciłem i marność pod słońcem ujrzałem:”. Uzasadnienie: ושבתי אני ואראה הבל תחת השמש׃. Status: YELLOW.\n\n### YELLOW 8 — Jest ktoś samotny, bez drugiego; nie m… (werset ósmy)\nPropozycja: „Jest ktoś samotny, bez drugiego; nie ma syna ani brata, a nie ma końca jego trudowi i jego oko nie nasyca się bogactwem. „Dla kogo się trudzę i pozbawiam swoją duszę dobra?”. Także to marność i złe zajęcie.” (rekomenduję). Alternatywa: „Jeden jest sam, drugiego nie ma, syna ni brata nie ma, trudowi jego końca nie ma, a oko bogactwa nie syci.”. Uzasadnienie: יש אחד ואין שני גם בן ואח אין־ לו ואין קץ לכל־ עמלו גם־ עיניו [qere: עינו] לא־ תשבע עשר ולמי׀ אני עמל ומחסר את־ נפשי מטובה גם־ זה הבל וענין רע הוא׃. Status: YELLOW.\n\n### YELLOW 9 — Dwóch jest lepszych niż jeden, bo mają… (werset dziewiąty)\nPropozycja: „Dwóch jest lepszych niż jeden, bo mają dobrą zapłatę za swój trud.” (rekomenduję). Alternatywa: „Lepiej dwom niż jednemu, bo dobrą mają zapłatę za trud swój.”. Uzasadnienie: טובים השנים מן־ האחד אשר יש־ להם שכר טוב בעמלם׃. Status: YELLOW.\n\n### YELLOW 10 — Bo jeśli upadną, jeden podniesie swoje… (werset dziesiąty)\nPropozycja: „Bo jeśli upadną, jeden podniesie swojego towarzysza. Biada zaś samotnemu, gdy upadnie, a nie ma drugiego, by go podnieść.” (rekomenduję). Alternatywa: „Gdy upadną, jeden towarzysza podniesie; biada samotnemu upadłemu bez drugiego, który by go podniósł.”. Uzasadnienie: כי אם־ יפלו האחד יקים את־ חברו ואילו האחד שיפול ואין שני להקימו׃. Status: YELLOW.\n\n### YELLOW 11 — Także jeśli dwóch leży razem, jest im … (werset jedenasty)\nPropozycja: „Także jeśli dwóch leży razem, jest im ciepło; a jednemu jak będzie ciepło?” (rekomenduję). Alternatywa: „Gdy dwóch razem leży, ciepło im; jednemu jakże ma być ciepło?”. Uzasadnienie: גם אם־ ישכבו שנים וחם להם ולאחד איך יחם׃. Status: YELLOW.\n\n### YELLOW 12 — A jeśli ktoś napadnie jednego, dwóch s… (werset dwunasty)\nPropozycja: „A jeśli ktoś napadnie jednego, dwóch stanie przeciw niemu; a potrójny sznur nie zerwie się szybko.” (rekomenduję). Alternatywa: „Gdy jednego napadną, dwóch przeciw niemu stanie; sznur potrójny prędko się nie zerwie.”. Uzasadnienie: ואם־ יתקפו האחד השנים יעמדו נגדו והחוט המשלש לא במהרה ינתק׃. Status: YELLOW.\n\n### YELLOW 13 — Lepszy ubogi i mądry młodzieniec niż s… (werset trzynasty)\nPropozycja: „Lepszy ubogi i mądry młodzieniec niż stary i głupi król, który nie umie już przyjmować przestrogi.” (rekomenduję). Alternatywa: „Lepszy młodzieniec ubogi a mądry niż król stary a głupi, który przestrogi już nie przyjmuje.”. Uzasadnienie: טוב ילד מסכן וחכם ממלך זקן וכסיל אשר לא־ ידע להזהר עוד׃. Status: YELLOW.\n\n### YELLOW 14 — Bo z więzienia wyszedł, aby królować, … (werset czternasty)\nPropozycja: „Bo z więzienia wyszedł, aby królować, choć w swoim królestwie urodził się ubogi.” (rekomenduję). Alternatywa: „Z domu więzienia wyszedł królować, choć ubogi w królestwie swoim się urodził.”. Uzasadnienie: כי־ מבית הסורים יצא למלך כי גם במלכותו נולד רש׃. Status: YELLOW.\n\n### YELLOW 15 — Zobaczyłem wszystkich żyjących, którzy… (werset piętnasty)\nPropozycja: „Zobaczyłem wszystkich żyjących, którzy chodzą pod słońcem, przy drugim młodzieńcu, który stanie na jego miejscu.” (rekomenduję). Alternatywa: „Ujrzałem wszystkich żyjących chodzących pod słońcem przy drugim młodzieńcu, który na jego miejscu stanie.”. Uzasadnienie: ראיתי את־ כל־ החיים המהלכים תחת השמש עם הילד השני אשר יעמד תחתיו׃. Status: YELLOW.\n\n### YELLOW 16 — Nie ma końca całemu ludowi, wszystkim,… (werset szesnasty)\nPropozycja: „Nie ma końca całemu ludowi, wszystkim, którzy byli przed nimi; a późniejsi nie będą się z niego cieszyć. Także to marność i pogoń za wiatrem.” (rekomenduję). Alternatywa: „Ludu bez końca, wszystkich przed nimi; późniejsi cieszyć się nim nie będą; i to marność, pogoń za wiatrem.”. Uzasadnienie: אין־ קץ לכל־ העם לכל אשר־ היה לפניהם גם האחרונים לא ישמחו־ בו כי־ גם־ זה הבל ורעיון רוח׃. Status: YELLOW.\n\n### YELLOW 17 — Strzeż swojej nogi, gdy idziesz do dom… (werset siedemnasty)\nPropozycja: „Strzeż swojej nogi, gdy idziesz do domu Boga; zbliż się, aby słuchać, raczej niż dawać ofiarę głupców, bo nie wiedzą, że czynią zło.” (rekomenduję). Alternatywa: „Nogi swojej strzeż, gdy do domu Bożego idziesz; przystąp słuchać raczej niż ofiarę głupców dawać.”. Uzasadnienie: שמר רגליך [qere: רגלך] כאשר תלך אל־ בית האלהים וקרוב לשמע מתת הכסילים זבח כי־ אינם יודעים לעשות רע׃. Status: YELLOW.\n\n### YELLOW 18 — Numeracja hebrajska rozdziału (cały rozdział)\nPropozycja: numeracja hebrajska WLC/OSHB, przy czym werset siedemnasty tego rozdziału odpowiada wersetowi pierwszemu rozdziału piątego w polskiej tradycji numeracji (rekomenduję). Alternatywa: numeracja polska tradycji z przesunięciem o jeden werset. Uzasadnienie: podział rozdziałów w pliku źródłowym WLC/OSHB `Eccl.xml` wraz z notami odpowiedników; zasada BCC: trzymać się numeracji hebrajskiej i wyraźnie ją odnotować. Status: YELLOW.\n\n### YELLOW 19 — Ketiw/qere עיניו / עֵינ֖וֹ (werset ósmy)\nPropozycja: Przekład za qere עֵינ֖וֹ (rekomenduję). Alternatywa: za ketiw עיניו. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 20 — Ketiw/qere רגליך / רַגְלְךָ֗ (werset siedemnasty)\nPropozycja: Przekład za qere רַגְלְךָ֗ (rekomenduję). Alternatywa: za ketiw רגליך. Uzasadnienie: zapis ketiw i qere w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset ósmy ketiw עיניו / qere עֵינ֖וֹ; werset siedemnasty ketiw רגליך / qere רַגְלְךָ֗; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ECC.4",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKohelet widzi łzy bez pocieszyciela i nie udaje, że ich nie ma. A potem pokazuje lekarstwo zwyczajne: drugiego człowieka, który podnosi, ogrzewa i staje obok.\n\nPytania: Czy nie przechodzę obojętnie obok łez uciśnionych? Czy mam drugiego, którego podnoszę, i czy sam pozwalam się podnieść? Czy w domu Boga bardziej słucham, niż mówię?\n\nGest na dziś: zadzwoń do jednej samotnej osoby i bądź dla niej drugim; w modlitwie najpierw posłuchaj w ciszy.\n\nModlitwa: Boże, pociesz uciśnionych, naucz mnie podnosić towarzysza i strzec nogi, gdy idę do Twojego domu, aby słuchać. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
