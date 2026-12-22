@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 11",
+  "chapter": 11,
+  "chapterTitle": "Księga Przysłów — Rozdział 11",
+  "expectedVerseCount": 31,
+  "edition": "bcc-pl",
+  "revision": "0.48.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO11-PRO20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/11/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Wagi, pycha i sprawiedliwość",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Miasto, bliźni i rada",
+      "startVerse": 8,
+      "endVerse": 14
+    },
+    {
+      "title": "Poręczenie, zapłata i upodobanie PANA",
+      "startVerse": 15,
+      "endVerse": 21
+    },
+    {
+      "title": "Pragnienie, hojność i zboże",
+      "startVerse": 22,
+      "endVerse": 26
+    },
+    {
+      "title": "Upodobanie, bogactwo i zapłata",
+      "startVerse": 27,
+      "endVerse": 31
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.11.1",
+      "number": 1,
+      "text": "Fałszywe wagi są obrzydliwością dla PANA, a pełny ciężarek jest Jego upodobaniem.",
+      "sourceRefs": [
+        "orig.PRO.11.1"
+      ]
+    },
+    {
+      "id": "PRO.11.2",
+      "number": 2,
+      "text": "Gdy przychodzi pycha, przychodzi i hańba, a z pokornymi jest mądrość.",
+      "sourceRefs": [
+        "orig.PRO.11.2"
+      ]
+    },
+    {
+      "id": "PRO.11.3",
+      "number": 3,
+      "text": "Uczciwość prawych prowadzi ich, a przewrotność wiarołomnych ich zgubi.",
+      "sourceRefs": [
+        "orig.PRO.11.3"
+      ]
+    },
+    {
+      "id": "PRO.11.4",
+      "number": 4,
+      "text": "Bogactwo nie pomaga w dniu gniewu, a sprawiedliwość ratuje od śmierci.",
+      "sourceRefs": [
+        "orig.PRO.11.4"
+      ]
+    },
+    {
+      "id": "PRO.11.5",
+      "number": 5,
+      "text": "Sprawiedliwość uczciwego prostuje jego drogę, a występny upadnie przez swoją występność.",
+      "sourceRefs": [
+        "orig.PRO.11.5"
+      ]
+    },
+    {
+      "id": "PRO.11.6",
+      "number": 6,
+      "text": "Sprawiedliwość prawych ratuje ich, a wiarołomni zostaną schwytani w swojej żądzy.",
+      "sourceRefs": [
+        "orig.PRO.11.6"
+      ]
+    },
+    {
+      "id": "PRO.11.7",
+      "number": 7,
+      "text": "Gdy umiera występny człowiek, ginie nadzieja, a oczekiwanie niegodziwych przepada.",
+      "sourceRefs": [
+        "orig.PRO.11.7"
+      ]
+    },
+    {
+      "id": "PRO.11.8",
+      "number": 8,
+      "text": "Sprawiedliwy zostaje wybawiony z ucisku, a występny wchodzi na jego miejsce.",
+      "sourceRefs": [
+        "orig.PRO.11.8"
+      ]
+    },
+    {
+      "id": "PRO.11.9",
+      "number": 9,
+      "text": "Obłudnik ustami niszczy swojego bliźniego, a sprawiedliwi zostaną wybawieni przez poznanie.",
+      "sourceRefs": [
+        "orig.PRO.11.9"
+      ]
+    },
+    {
+      "id": "PRO.11.10",
+      "number": 10,
+      "text": "Gdy sprawiedliwym się powodzi, miasto się raduje, a gdy giną występni, rozlega się radosny okrzyk.",
+      "sourceRefs": [
+        "orig.PRO.11.10"
+      ]
+    },
+    {
+      "id": "PRO.11.11",
+      "number": 11,
+      "text": "Dzięki błogosławieństwu prawych miasto się podnosi, a usta występnych je burzą.",
+      "sourceRefs": [
+        "orig.PRO.11.11"
+      ]
+    },
+    {
+      "id": "PRO.11.12",
+      "number": 12,
+      "text": "Kto gardzi swoim bliźnim, jest pozbawiony rozumu, a człowiek rozumny milczy.",
+      "sourceRefs": [
+        "orig.PRO.11.12"
+      ]
+    },
+    {
+      "id": "PRO.11.13",
+      "number": 13,
+      "text": "Plotkarz zdradza tajemnicę, a wierny duchem ukrywa sprawę.",
+      "sourceRefs": [
+        "orig.PRO.11.13"
+      ]
+    },
+    {
+      "id": "PRO.11.14",
+      "number": 14,
+      "text": "Bez rad lud upada, a wybawienie jest w mnóstwie doradców.",
+      "sourceRefs": [
+        "orig.PRO.11.14"
+      ]
+    },
+    {
+      "id": "PRO.11.15",
+      "number": 15,
+      "text": "Bardzo źle się powodzi temu, kto ręczy za obcego, a kto nienawidzi poręczeń, jest bezpieczny.",
+      "sourceRefs": [
+        "orig.PRO.11.15"
+      ]
+    },
+    {
+      "id": "PRO.11.16",
+      "number": 16,
+      "text": "Kobieta pełna wdzięku zdobywa cześć, a gwałtownicy zdobywają bogactwo.",
+      "sourceRefs": [
+        "orig.PRO.11.16"
+      ]
+    },
+    {
+      "id": "PRO.11.17",
+      "number": 17,
+      "text": "Człowiek pełen wiernej miłości czyni dobrze swojej duszy, a okrutny dręczy swoje ciało.",
+      "sourceRefs": [
+        "orig.PRO.11.17"
+      ]
+    },
+    {
+      "id": "PRO.11.18",
+      "number": 18,
+      "text": "Występny zdobywa zapłatę kłamliwą, a kto sieje sprawiedliwość — pewną nagrodę.",
+      "sourceRefs": [
+        "orig.PRO.11.18"
+      ]
+    },
+    {
+      "id": "PRO.11.19",
+      "number": 19,
+      "text": "Tak sprawiedliwość prowadzi do życia, a kto goni za złem, zmierza do własnej śmierci.",
+      "sourceRefs": [
+        "orig.PRO.11.19"
+      ]
+    },
+    {
+      "id": "PRO.11.20",
+      "number": 20,
+      "text": "Obrzydliwością dla PANA są przewrotni sercem, a Jego upodobaniem ci, których droga jest uczciwa.",
+      "sourceRefs": [
+        "orig.PRO.11.20"
+      ]
+    },
+    {
+      "id": "PRO.11.21",
+      "number": 21,
+      "text": "Z pewnością zły nie ujdzie bez kary, a potomstwo sprawiedliwych zostanie wybawione.",
+      "sourceRefs": [
+        "orig.PRO.11.21"
+      ]
+    },
+    {
+      "id": "PRO.11.22",
+      "number": 22,
+      "text": "Jak złoty kolczyk w ryju świni, tak piękna kobieta pozbawiona smaku.",
+      "sourceRefs": [
+        "orig.PRO.11.22"
+      ]
+    },
+    {
+      "id": "PRO.11.23",
+      "number": 23,
+      "text": "Pragnienie sprawiedliwych jest tylko dobrem, a nadzieja występnych — gniewem.",
+      "sourceRefs": [
+        "orig.PRO.11.23"
+      ]
+    },
+    {
+      "id": "PRO.11.24",
+      "number": 24,
+      "text": "Jeden rozdaje hojnie, a ma jeszcze więcej, a inny oszczędza ponad miarę słuszności, lecz tylko do niedostatku.",
+      "sourceRefs": [
+        "orig.PRO.11.24"
+      ]
+    },
+    {
+      "id": "PRO.11.25",
+      "number": 25,
+      "text": "Dusza hojna będzie nasycona, a kto poi innych, sam też będzie napojony.",
+      "sourceRefs": [
+        "orig.PRO.11.25"
+      ]
+    },
+    {
+      "id": "PRO.11.26",
+      "number": 26,
+      "text": "Kto wstrzymuje zboże, tego lud przeklina, a błogosławieństwo spoczywa na głowie tego, kto je sprzedaje.",
+      "sourceRefs": [
+        "orig.PRO.11.26"
+      ]
+    },
+    {
+      "id": "PRO.11.27",
+      "number": 27,
+      "text": "Kto pilnie szuka dobra, szuka upodobania, a kto szuka zła, na tego ono przyjdzie.",
+      "sourceRefs": [
+        "orig.PRO.11.27"
+      ]
+    },
+    {
+      "id": "PRO.11.28",
+      "number": 28,
+      "text": "Kto ufa swojemu bogactwu, upadnie, a sprawiedliwi zakwitną jak liść.",
+      "sourceRefs": [
+        "orig.PRO.11.28"
+      ]
+    },
+    {
+      "id": "PRO.11.29",
+      "number": 29,
+      "text": "Kto burzy swój dom, odziedziczy wiatr, a głupiec będzie sługą mądrego sercem.",
+      "sourceRefs": [
+        "orig.PRO.11.29"
+      ]
+    },
+    {
+      "id": "PRO.11.30",
+      "number": 30,
+      "text": "Owoc sprawiedliwego jest drzewem życia, a mądry zdobywa dusze.",
+      "sourceRefs": [
+        "orig.PRO.11.30"
+      ]
+    },
+    {
+      "id": "PRO.11.31",
+      "number": 31,
+      "text": "Oto sprawiedliwy na ziemi otrzyma zapłatę — o ileż bardziej występny i grzesznik!",
+      "sourceRefs": [
+        "orig.PRO.11.31"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.11.1",
+      "verseNumber": 1,
+      "text": "מֹאזְנֵ֣י מִ֭רְמָה תּוֹעֲבַ֣ת יְהוָ֑ה וְאֶ֖בֶן שְׁלֵמָ֣ה רְצוֹנֽוֹ ׃ Lematy: מֹאזְנֵ֣י (3976); מִ֭רְמָה (4820); תּוֹעֲבַ֣ת (8441); יְהוָ֑ה (3068); וְאֶ֖בֶן (c/68); שְׁלֵמָ֣ה (8003); רְצוֹנֽוֹ (7522)."
+    },
+    {
+      "id": "orig.PRO.11.2",
+      "verseNumber": 2,
+      "text": "בָּֽא־זָ֭דוֹן וַיָּבֹ֣א קָל֑וֹן וְֽאֶת־צְנוּעִ֥ים חָכְמָֽה ׃ Lematy: בָּֽא (935); זָ֭דוֹן (2087); וַיָּבֹ֣א (c/935); קָל֑וֹן (7036); וְֽאֶת (c/854); צְנוּעִ֥ים (6800 b); חָכְמָֽה (2451)."
+    },
+    {
+      "id": "orig.PRO.11.3",
+      "verseNumber": 3,
+      "text": "תֻּמַּ֣ת יְשָׁרִ֣ים תַּנְחֵ֑ם וְסֶ֖לֶף בּוֹגְדִ֣ים יְשָׁדֵּֽם ׃ Lematy: תֻּמַּ֣ת (8538); יְשָׁרִ֣ים (3477); תַּנְחֵ֑ם (5148); וְסֶ֖לֶף (c/5558); בּוֹגְדִ֣ים (898); יְשָׁדֵּֽם (7703; qere, ketiw ושדם)."
+    },
+    {
+      "id": "orig.PRO.11.4",
+      "verseNumber": 4,
+      "text": "לֹא־יוֹעִ֣יל ה֭וֹן בְּי֣וֹם עֶבְרָ֑ה וּ֝צְדָקָ֗ה תַּצִּ֥יל מִמָּֽוֶת ׃ Lematy: לֹא (3808); יוֹעִ֣יל (3276); ה֭וֹן (1952); בְּי֣וֹם (b/3117); עֶבְרָ֑ה (5678); וּ֝צְדָקָ֗ה (c/6666); תַּצִּ֥יל (5337); מִמָּֽוֶת (m/4194)."
+    },
+    {
+      "id": "orig.PRO.11.5",
+      "verseNumber": 5,
+      "text": "צִדְקַ֣ת תָּ֭מִים תְּיַשֵּׁ֣ר דַּרְכּ֑וֹ וּ֝בְרִשְׁעָת֗וֹ יִפֹּ֥ל רָשָֽׁע ׃ Lematy: צִדְקַ֣ת (6666); תָּ֭מִים (8549); תְּיַשֵּׁ֣ר (3474); דַּרְכּ֑וֹ (1870); וּ֝בְרִשְׁעָת֗וֹ (c/b/7564); יִפֹּ֥ל (5307); רָשָֽׁע (7563)."
+    },
+    {
+      "id": "orig.PRO.11.6",
+      "verseNumber": 6,
+      "text": "צִדְקַ֣ת יְ֭שָׁרִים תַּצִּילֵ֑ם וּ֝בְהַוַּ֗ת בֹּגְדִ֥ים יִלָּכֵֽדוּ ׃ Lematy: צִדְקַ֣ת (6666); יְ֭שָׁרִים (3477); תַּצִּילֵ֑ם (5337); וּ֝בְהַוַּ֗ת (c/b/1942); בֹּגְדִ֥ים (898); יִלָּכֵֽדוּ (3920)."
+    },
+    {
+      "id": "orig.PRO.11.7",
+      "verseNumber": 7,
+      "text": "בְּמ֤וֹת אָדָ֣ם רָ֭שָׁע תֹּאבַ֣ד תִּקְוָ֑ה וְתוֹחֶ֖לֶת אוֹנִ֣ים אָבָֽדָה ׃ Lematy: בְּמ֤וֹת (b/4194); אָדָ֣ם (120); רָ֭שָׁע (7563); תֹּאבַ֣ד (6); תִּקְוָ֑ה (8615 b); וְתוֹחֶ֖לֶת (c/8431); אוֹנִ֣ים (205); אָבָֽדָה (6)."
+    },
+    {
+      "id": "orig.PRO.11.8",
+      "verseNumber": 8,
+      "text": "צַ֭דִּיק מִצָּרָ֣ה נֶחֱלָ֑ץ וַיָּבֹ֖א רָשָׁ֣ע תַּחְתָּֽיו ׃ Lematy: צַ֭דִּיק (6662); מִצָּרָ֣ה (m/6869 b); נֶחֱלָ֑ץ (2502 a); וַיָּבֹ֖א (c/935); רָשָׁ֣ע (7563); תַּחְתָּֽיו (8478)."
+    },
+    {
+      "id": "orig.PRO.11.9",
+      "verseNumber": 9,
+      "text": "בְּפֶ֗ה חָ֭נֵף יַשְׁחִ֣ת רֵעֵ֑הוּ וּ֝בְדַ֗עַת צַדִּיקִ֥ים יֵחָלֵֽצוּ ׃ Lematy: בְּפֶ֗ה (b/6310); חָ֭נֵף (2611); יַשְׁחִ֣ת (7843); רֵעֵ֑הוּ (7453); וּ֝בְדַ֗עַת (c/b/1847); צַדִּיקִ֥ים (6662); יֵחָלֵֽצוּ (2502 a)."
+    },
+    {
+      "id": "orig.PRO.11.10",
+      "verseNumber": 10,
+      "text": "בְּט֣וּב צַ֭דִּיקִים תַּעֲלֹ֣ץ קִרְיָ֑ה וּבַאֲבֹ֖ד רְשָׁעִ֣ים רִנָּֽה ׃ Lematy: בְּט֣וּב (b/2898); צַ֭דִּיקִים (6662); תַּעֲלֹ֣ץ (5970); קִרְיָ֑ה (7151); וּבַאֲבֹ֖ד (c/b/6); רְשָׁעִ֣ים (7563); רִנָּֽה (7440)."
+    },
+    {
+      "id": "orig.PRO.11.11",
+      "verseNumber": 11,
+      "text": "בְּבִרְכַּ֣ת יְ֭שָׁרִים תָּר֣וּם קָ֑רֶת וּבְפִ֥י רְ֝שָׁעִ֗ים תֵּהָרֵֽס ׃ Lematy: בְּבִרְכַּ֣ת (b/1293); יְ֭שָׁרִים (3477); תָּר֣וּם (7311 a); קָ֑רֶת (7176); וּבְפִ֥י (c/b/6310); רְ֝שָׁעִ֗ים (7563); תֵּהָרֵֽס (2040)."
+    },
+    {
+      "id": "orig.PRO.11.12",
+      "verseNumber": 12,
+      "text": "בָּז־לְרֵעֵ֥הוּ חֲסַר־לֵ֑ב וְאִ֖ישׁ תְּבוּנ֣וֹת יַחֲרִֽישׁ ׃ Lematy: בָּז (936); לְרֵעֵ֥הוּ (l/7453); חֲסַר (2638); לֵ֑ב (3820 a); וְאִ֖ישׁ (c/376); תְּבוּנ֣וֹת (8394); יַחֲרִֽישׁ (2790 b)."
+    },
+    {
+      "id": "orig.PRO.11.13",
+      "verseNumber": 13,
+      "text": "הוֹלֵ֣ךְ רָ֭כִיל מְגַלֶּה־סּ֑וֹד וְנֶאֱמַן־ר֝֗וּחַ מְכַסֶּ֥ה דָבָֽר ׃ Lematy: הוֹלֵ֣ךְ (1980); רָ֭כִיל (7400); מְגַלֶּה (1540); סּ֑וֹד (5475); וְנֶאֱמַן (c/539); ר֝֗וּחַ (7307); מְכַסֶּ֥ה (3680); דָבָֽר (1697)."
+    },
+    {
+      "id": "orig.PRO.11.14",
+      "verseNumber": 14,
+      "text": "בְּאֵ֣ין תַּ֭חְבֻּלוֹת יִפָּל־עָ֑ם וּ֝תְשׁוּעָ֗ה בְּרֹ֣ב יוֹעֵֽץ ׃ Lematy: בְּאֵ֣ין (b/369); תַּ֭חְבֻּלוֹת (8458); יִפָּל (5307); עָ֑ם (5971 a); וּ֝תְשׁוּעָ֗ה (c/8668); בְּרֹ֣ב (b/7230); יוֹעֵֽץ (3289)."
+    },
+    {
+      "id": "orig.PRO.11.15",
+      "verseNumber": 15,
+      "text": "רַע־יֵ֭רוֹעַ כִּי־עָ֣רַב זָ֑ר וְשֹׂנֵ֖א תֹקְעִ֣ים בּוֹטֵֽחַ ׃ Lematy: רַע (7451 b); יֵ֭רוֹעַ (7489 a); כִּי (3588 a); עָ֣רַב (6148); זָ֑ר (2114 a); וְשֹׂנֵ֖א (c/8130); תֹקְעִ֣ים (8628); בּוֹטֵֽחַ (982)."
+    },
+    {
+      "id": "orig.PRO.11.16",
+      "verseNumber": 16,
+      "text": "אֵֽשֶׁת־חֵ֭ן תִּתְמֹ֣ךְ כָּב֑וֹד וְ֝עָרִיצִ֗ים יִתְמְכוּ־עֹֽשֶׁר ׃ Lematy: אֵֽשֶׁת (802); חֵ֭ן (2580); תִּתְמֹ֣ךְ (8551); כָּב֑וֹד (3519); וְ֝עָרִיצִ֗ים (c/6184); יִתְמְכוּ (8551); עֹֽשֶׁר (6239)."
+    },
+    {
+      "id": "orig.PRO.11.17",
+      "verseNumber": 17,
+      "text": "גֹּמֵ֣ל נַ֭פְשׁוֹ אִ֣ישׁ חָ֑סֶד וְעֹכֵ֥ר שְׁ֝אֵר֗וֹ אַכְזָרִֽי ׃ Lematy: גֹּמֵ֣ל (1580); נַ֭פְשׁוֹ (5315); אִ֣ישׁ (376); חָ֑סֶד (2617 a); וְעֹכֵ֥ר (c/5916); שְׁ֝אֵר֗וֹ (7607); אַכְזָרִֽי (394)."
+    },
+    {
+      "id": "orig.PRO.11.18",
+      "verseNumber": 18,
+      "text": "רָשָׁ֗ע עֹשֶׂ֥ה פְעֻלַּת־שָׁ֑קֶר וְזֹרֵ֥עַ צְ֝דָקָ֗ה שֶׂ֣כֶר אֱמֶֽת ׃ Lematy: רָשָׁ֗ע (7563); עֹשֶׂ֥ה (6213 a); פְעֻלַּת (6468); שָׁ֑קֶר (8267); וְזֹרֵ֥עַ (c/2232); צְ֝דָקָ֗ה (6666); שֶׂ֣כֶר (7938); אֱמֶֽת (571)."
+    },
+    {
+      "id": "orig.PRO.11.19",
+      "verseNumber": 19,
+      "text": "כֵּן־צְדָקָ֥ה לְחַיִּ֑ים וּמְרַדֵּ֖ף רָעָ֣ה לְמוֹתֽוֹ ׃ Lematy: כֵּן (3651 a); צְדָקָ֥ה (6666); לְחַיִּ֑ים (l/2416 e); וּמְרַדֵּ֖ף (c/7291); רָעָ֣ה (7451 c); לְמוֹתֽוֹ (l/4194)."
+    },
+    {
+      "id": "orig.PRO.11.20",
+      "verseNumber": 20,
+      "text": "תּוֹעֲבַ֣ת יְ֭הוָה עִקְּשֵׁי־לֵ֑ב וּ֝רְצוֹנ֗וֹ תְּמִ֣ימֵי דָֽרֶךְ ׃ Lematy: תּוֹעֲבַ֣ת (8441); יְ֭הוָה (3068); עִקְּשֵׁי (6141); לֵ֑ב (3820 a); וּ֝רְצוֹנ֗וֹ (c/7522); תְּמִ֣ימֵי (8549); דָֽרֶךְ (1870)."
+    },
+    {
+      "id": "orig.PRO.11.21",
+      "verseNumber": 21,
+      "text": "יָ֣ד לְ֭יָד לֹא־יִנָּ֣קֶה רָּ֑ע וְזֶ֖רַע צַדִּיקִ֣ים נִמְלָֽט ׃ Lematy: יָ֣ד (3027); לְ֭יָד (l/3027); לֹא (3808); יִנָּ֣קֶה (5352); רָּ֑ע (7451 a); וְזֶ֖רַע (c/2233); צַדִּיקִ֣ים (6662); נִמְלָֽט (4422)."
+    },
+    {
+      "id": "orig.PRO.11.22",
+      "verseNumber": 22,
+      "text": "נֶ֣זֶם זָ֭הָב בְּאַ֣ף חֲזִ֑יר אִשָּׁ֥ה יָ֝פָ֗ה וְסָ֣רַת טָֽעַם ׃ Lematy: נֶ֣זֶם (5141); זָ֭הָב (2091); בְּאַ֣ף (b/639); חֲזִ֑יר (2386); אִשָּׁ֥ה (802); יָ֝פָ֗ה (3303); וְסָ֣רַת (c/5493); טָֽעַם (2940)."
+    },
+    {
+      "id": "orig.PRO.11.23",
+      "verseNumber": 23,
+      "text": "תַּאֲוַ֣ת צַדִּיקִ֣ים אַךְ־ט֑וֹב תִּקְוַ֖ת רְשָׁעִ֣ים עֶבְרָֽה ׃ Lematy: תַּאֲוַ֣ת (8378); צַדִּיקִ֣ים (6662); אַךְ (389); ט֑וֹב (2896 b); תִּקְוַ֖ת (8615 b); רְשָׁעִ֣ים (7563); עֶבְרָֽה (5678)."
+    },
+    {
+      "id": "orig.PRO.11.24",
+      "verseNumber": 24,
+      "text": "יֵ֣שׁ מְ֭פַזֵּר וְנוֹסָ֥ף ע֑וֹד וְחוֹשֵׂ֥ךְ מִ֝יֹּ֗שֶׁר אַךְ־לְמַחְסֽוֹר ׃ Lematy: יֵ֣שׁ (3426); מְ֭פַזֵּר (6340); וְנוֹסָ֥ף (c/3254); ע֑וֹד (5750); וְחוֹשֵׂ֥ךְ (c/2820); מִ֝יֹּ֗שֶׁר (m/3476); אַךְ (389); לְמַחְסֽוֹר (l/4270)."
+    },
+    {
+      "id": "orig.PRO.11.25",
+      "verseNumber": 25,
+      "text": "נֶֽפֶשׁ־בְּרָכָ֥ה תְדֻשָּׁ֑ן וּ֝מַרְוֶ֗ה גַּם־ה֥וּא יוֹרֶֽא ׃ Lematy: נֶֽפֶשׁ (5315); בְּרָכָ֥ה (1293); תְדֻשָּׁ֑ן (1878); וּ֝מַרְוֶ֗ה (c/7301); גַּם (1571); ה֥וּא (1931); יוֹרֶֽא (3384 a)."
+    },
+    {
+      "id": "orig.PRO.11.26",
+      "verseNumber": 26,
+      "text": "מֹ֣נֵֽעַ בָּ֭ר יִקְּבֻ֣הוּ לְא֑וֹם וּ֝בְרָכָ֗ה לְרֹ֣אשׁ מַשְׁבִּֽיר ׃ Lematy: מֹ֣נֵֽעַ (4513); בָּ֭ר (1250 a); יִקְּבֻ֣הוּ (5344 a); לְא֑וֹם (3816); וּ֝בְרָכָ֗ה (c/1293); לְרֹ֣אשׁ (l/7218 a); מַשְׁבִּֽיר (7666)."
+    },
+    {
+      "id": "orig.PRO.11.27",
+      "verseNumber": 27,
+      "text": "שֹׁ֣חֵֽר ט֭וֹב יְבַקֵּ֣שׁ רָצ֑וֹן וְדֹרֵ֖שׁ רָעָ֣ה תְבוֹאֶֽנּוּ ׃ Lematy: שֹׁ֣חֵֽר (7836); ט֭וֹב (2896 b); יְבַקֵּ֣שׁ (1245); רָצ֑וֹן (7522); וְדֹרֵ֖שׁ (c/1875); רָעָ֣ה (7451 c); תְבוֹאֶֽנּוּ (935)."
+    },
+    {
+      "id": "orig.PRO.11.28",
+      "verseNumber": 28,
+      "text": "בּוֹטֵ֣חַ בְּ֭עָשְׁרוֹ ה֣וּא יִפֹּ֑ל וְ֝כֶעָלֶ֗ה צַדִּיקִ֥ים יִפְרָֽחוּ ׃ Lematy: בּוֹטֵ֣חַ (982); בְּ֭עָשְׁרוֹ (b/6239); ה֣וּא (1931); יִפֹּ֑ל (5307); וְ֝כֶעָלֶ֗ה (c/k/5929); צַדִּיקִ֥ים (6662); יִפְרָֽחוּ (6524 a)."
+    },
+    {
+      "id": "orig.PRO.11.29",
+      "verseNumber": 29,
+      "text": "עוֹכֵ֣ר בֵּ֭יתוֹ יִנְחַל־ר֑וּחַ וְעֶ֥בֶד אֱ֝וִ֗יל לַחֲכַם־לֵֽב ׃ Lematy: עוֹכֵ֣ר (5916); בֵּ֭יתוֹ (1004 b); יִנְחַל (5157); ר֑וּחַ (7307); וְעֶ֥בֶד (c/5650); אֱ֝וִ֗יל (191); לַחֲכַם (l/2450); לֵֽב (3820 a)."
+    },
+    {
+      "id": "orig.PRO.11.30",
+      "verseNumber": 30,
+      "text": "פְּֽרִי־צַ֭דִּיק עֵ֣ץ חַיִּ֑ים וְלֹקֵ֖חַ נְפָשׂ֣וֹת חָכָֽם ׃ Lematy: פְּֽרִי (6529); צַ֭דִּיק (6662); עֵ֣ץ (6086); חַיִּ֑ים (2416 e); וְלֹקֵ֖חַ (c/3947); נְפָשׂ֣וֹת (5315); חָכָֽם (2450)."
+    },
+    {
+      "id": "orig.PRO.11.31",
+      "verseNumber": 31,
+      "text": "הֵ֣ן צַ֭דִּיק בָּאָ֣רֶץ יְשֻׁלָּ֑ם אַ֝֗ף כִּֽי־רָשָׁ֥ע וְחוֹטֵֽא ׃ Lematy: הֵ֣ן (2005); צַ֭דִּיק (6662); בָּאָ֣רֶץ (b/776); יְשֻׁלָּ֑ם (7999 a); אַ֝֗ף (637); כִּֽי (3588 a); רָשָׁ֥ע (7563); וְחוֹטֵֽא (c/2398)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.11",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: fałszywe wagi i pełny ciężarek → pycha, hańba, pokorni → uczciwość prawych, przewrotność wiarołomnych → bogactwo w dniu gniewu → sprawiedliwość prostuje drogę → prawi ratowani, wiarołomni schwytani → śmierć występnego, ginąca nadzieja → sprawiedliwy wybawiony z ucisku → obłudnik i bliźni → miasto się raduje → błogosławieństwo prawych podnosi miasto → gardzenie bliźnim, milczenie rozumnego → plotkarz i wierny duchem → rady i doradcy → ręczenie za obcego → kobieta wdzięku, gwałtownicy → wierna miłość i okrucieństwo → zapłata kłamliwa, pewna nagroda → sprawiedliwość do życia → przewrotni sercem, uczciwi w drodze → zły bez ujścia bez kary → kolczyk w ryju świni → pragnienie dobrem, nadzieja gniewem → rozdawanie i oszczędzanie → dusza hojna, pojący → zboże wstrzymane i sprzedane → szukanie dobra i zła → ufność bogactwu, kwitnący liść → burzony dom, wiatr → owoc drzewem życia → zapłata na ziemi.\n- מאזני מרמה תועבת יהוה ואבן שלמה רצונו ׃ (werset pierwszy) oddano „Fałszywe wagi są obrzydliwością dla PANA, a pełny ciężarek jest Jego upodobaniem.” — karta decyzji.\n- בא־זדון ויבא קלון ואת־צנועים חכמה ׃ (werset drugi) oddano „Gdy przychodzi pycha, przychodzi i hańba, a z pokornymi jest mądrość.” — karta decyzji.\n- תמת ישרים תנחם וסלף בוגדים ישדם ׃ (werset trzeci) oddano „Uczciwość prawych prowadzi ich, a przewrotność wiarołomnych ich zgubi.” — karta decyzji.\n- לא־יועיל הון ביום עברה וצדקה תציל ממות ׃ (werset czwarty) oddano „Bogactwo nie pomaga w dniu gniewu, a sprawiedliwość ratuje od śmierci.” — karta decyzji.\n- צדקת תמים תישר דרכו וברשעתו יפל רשע ׃ (werset piąty) oddano „Sprawiedliwość uczciwego prostuje jego drogę, a występny upadnie przez swoją występność.” — karta decyzji.\n- צדקת ישרים תצילם ובהות בגדים ילכדו ׃ (werset szósty) oddano „Sprawiedliwość prawych ratuje ich, a wiarołomni zostaną schwytani w swojej żądzy.” — karta decyzji.\n- במות אדם רשע תאבד תקוה ותוחלת אונים אבדה ׃ (werset siódmy) oddano „Gdy umiera występny człowiek, ginie nadzieja, a oczekiwanie niegodziwych przepada.” — karta decyzji.\n- צדיק מצרה נחלץ ויבא רשע תחתיו ׃ (werset ósmy) oddano „Sprawiedliwy zostaje wybawiony z ucisku, a występny wchodzi na jego miejsce.” — karta decyzji.\n- בפה חנף ישחת רעהו ובדעת צדיקים יחלצו ׃ (werset dziewiąty) oddano „Obłudnik ustami niszczy swojego bliźniego, a sprawiedliwi zostaną wybawieni przez poznanie.” — karta decyzji.\n- בטוב צדיקים תעלץ קריה ובאבד רשעים רנה ׃ (werset dziesiąty) oddano „Gdy sprawiedliwym się powodzi, miasto się raduje, a gdy giną występni, rozlega się radosny okrzyk.” — karta decyzji.\n- בברכת ישרים תרום קרת ובפי רשעים תהרס ׃ (werset jedenasty) oddano „Dzięki błogosławieństwu prawych miasto się podnosi, a usta występnych je burzą.” — karta decyzji.\n- בז־לרעהו חסר־לב ואיש תבונות יחריש ׃ (werset dwunasty) oddano „Kto gardzi swoim bliźnim, jest pozbawiony rozumu, a człowiek rozumny milczy.” — karta decyzji.\n- הולך רכיל מגלה־סוד ונאמן־רוח מכסה דבר ׃ (werset trzynasty) oddano „Plotkarz zdradza tajemnicę, a wierny duchem ukrywa sprawę.” — karta decyzji.\n- באין תחבלות יפל־עם ותשועה ברב יועץ ׃ (werset czternasty) oddano „Bez rad lud upada, a wybawienie jest w mnóstwie doradców.” — karta decyzji.\n- רע־ירוע כי־ערב זר ושנא תקעים בוטח ׃ (werset piętnasty) oddano „Bardzo źle się powodzi temu, kto ręczy za obcego, a kto nienawidzi poręczeń, jest bezpieczny.” — karta decyzji.\n- אשת־חן תתמך כבוד ועריצים יתמכו־עשר ׃ (werset szesnasty) oddano „Kobieta pełna wdzięku zdobywa cześć, a gwałtownicy zdobywają bogactwo.” — karta decyzji.\n- גמל נפשו איש חסד ועכר שארו אכזרי ׃ (werset siedemnasty) oddano „Człowiek pełen wiernej miłości czyni dobrze swojej duszy, a okrutny dręczy swoje ciało.” — karta decyzji.\n- רשע עשה פעלת־שקר וזרע צדקה שכר אמת ׃ (werset osiemnasty) oddano „Występny zdobywa zapłatę kłamliwą, a kto sieje sprawiedliwość — pewną nagrodę.” — karta decyzji.\n- כן־צדקה לחיים ומרדף רעה למותו ׃ (werset dziewiętnasty) oddano „Tak sprawiedliwość prowadzi do życia, a kto goni za złem, zmierza do własnej śmierci.” — karta decyzji.\n- תועבת יהוה עקשי־לב ורצונו תמימי דרך ׃ (werset dwudziesty) oddano „Obrzydliwością dla PANA są przewrotni sercem, a Jego upodobaniem ci, których droga jest uczciwa.” — karta decyzji.\n- יד ליד לא־ינקה רע וזרע צדיקים נמלט ׃ (werset dwudziesty pierwszy) oddano „Z pewnością zły nie ujdzie bez kary, a potomstwo sprawiedliwych zostanie wybawione.” — karta decyzji.\n- נזם זהב באף חזיר אשה יפה וסרת טעם ׃ (werset dwudziesty drugi) oddano „Jak złoty kolczyk w ryju świni, tak piękna kobieta pozbawiona smaku.” — karta decyzji.\n- תאות צדיקים אך־טוב תקות רשעים עברה ׃ (werset dwudziesty trzeci) oddano „Pragnienie sprawiedliwych jest tylko dobrem, a nadzieja występnych — gniewem.” — karta decyzji.\n- יש מפזר ונוסף עוד וחושך מישר אך־למחסור ׃ (werset dwudziesty czwarty) oddano „Jeden rozdaje hojnie, a ma jeszcze więcej, a inny oszczędza ponad miarę słuszności, lecz tylko do niedostatku.” — karta decyzji.\n- נפש־ברכה תדשן ומרוה גם־הוא יורא ׃ (werset dwudziesty piąty) oddano „Dusza hojna będzie nasycona, a kto poi innych, sam też będzie napojony.” — karta decyzji.\n- מנע בר יקבהו לאום וברכה לראש משביר ׃ (werset dwudziesty szósty) oddano „Kto wstrzymuje zboże, tego lud przeklina, a błogosławieństwo spoczywa na głowie tego, kto je sprzedaje.” — karta decyzji.\n- שחר טוב יבקש רצון ודרש רעה תבואנו ׃ (werset dwudziesty siódmy) oddano „Kto pilnie szuka dobra, szuka upodobania, a kto szuka zła, na tego ono przyjdzie.” — karta decyzji.\n- בוטח בעשרו הוא יפל וכעלה צדיקים יפרחו ׃ (werset dwudziesty ósmy) oddano „Kto ufa swojemu bogactwu, upadnie, a sprawiedliwi zakwitną jak liść.” — karta decyzji.\n- עוכר ביתו ינחל־רוח ועבד אויל לחכם־לב ׃ (werset dwudziesty dziewiąty) oddano „Kto burzy swój dom, odziedziczy wiatr, a głupiec będzie sługą mądrego sercem.” — karta decyzji.\n- פרי־צדיק עץ חיים ולקח נפשות חכם ׃ (werset trzydziesty) oddano „Owoc sprawiedliwego jest drzewem życia, a mądry zdobywa dusze.” — karta decyzji.\n- הן צדיק בארץ ישלם אף כי־רשע וחוטא ׃ (werset trzydziesty pierwszy) oddano „Oto sprawiedliwy na ziemi otrzyma zapłatę — o ileż bardziej występny i grzesznik!” — karta decyzji.\n- חֶסֶד (werset siedemnasty, אִישׁ חָ֑סֶד) oddano „człowiek pełen wiernej miłości” — osobna karta YELLOW siedemnasta; alternatywa „człowiek miłosierny” jest krótsza, lecz mniej nazywa wierność wpisaną w חֶסֶד.\n- Ketiw/qere (werset trzeci): ketiw ו/שד/ם, qere יְשָׁדֵּֽם („zgubi ich”, piel od שָׁדַד, Strong 7703) — Przekład za qere; karta YELLOW trzecia.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Fałszywe wagi są obrzydliwością dla P… (werset pierwszy)\nPropozycja: „Fałszywe wagi są obrzydliwością dla PANA, a pełny ciężarek jest Jego upodobaniem.” (rekomenduję). Alternatywa: „Wagi oszustwa są obrzydliwością dla PANA, a kamień pełny Jego upodobaniem.”. Uzasadnienie: מאזני מרמה תועבת יהוה ואבן שלמה רצונו ׃. Status: YELLOW.\n\n### YELLOW 2 — Gdy przychodzi pycha, przychodzi i ha… (werset drugi)\nPropozycja: „Gdy przychodzi pycha, przychodzi i hańba, a z pokornymi jest mądrość.” (rekomenduję). Alternatywa: „Przyszła pycha, przyszła i hańba, a przy pokornych mądrość.”. Uzasadnienie: בא־זדון ויבא קלון ואת־צנועים חכמה ׃. Status: YELLOW.\n\n### YELLOW 3 — Uczciwość prawych prowadzi ich, a prz… (werset trzeci)\nPropozycja: „Uczciwość prawych prowadzi ich, a przewrotność wiarołomnych ich zgubi.” (rekomenduję). Alternatywa: „Prawość prawych ich prowadzi, a przewrotność niewiernych ich zniszczy.”. Uzasadnienie: תמת ישרים תנחם וסלף בוגדים ישדם ׃. Ketiw/qere: ketiw ו/שד/ם, qere יְשָׁדֵּֽם — Przekład za qere. Status: YELLOW.\n\n### YELLOW 4 — Bogactwo nie pomaga w dniu gniewu, a… (werset czwarty)\nPropozycja: „Bogactwo nie pomaga w dniu gniewu, a sprawiedliwość ratuje od śmierci.” (rekomenduję). Alternatywa: „Nie pomaga majątek w dniu gniewu, lecz sprawiedliwość wybawia od śmierci.”. Uzasadnienie: לא־יועיל הון ביום עברה וצדקה תציל ממות ׃. Status: YELLOW.\n\n### YELLOW 5 — Sprawiedliwość uczciwego prostuje jeg… (werset piąty)\nPropozycja: „Sprawiedliwość uczciwego prostuje jego drogę, a występny upadnie przez swoją występność.” (rekomenduję). Alternatywa: „Sprawiedliwość nienagannego wyrównuje drogę jego, a występny przez występność swoją upadnie.”. Uzasadnienie: צדקת תמים תישר דרכו וברשעתו יפל רשע ׃. Status: YELLOW.\n\n### YELLOW 6 — Sprawiedliwość prawych ratuje ich, a… (werset szósty)\nPropozycja: „Sprawiedliwość prawych ratuje ich, a wiarołomni zostaną schwytani w swojej żądzy.” (rekomenduję). Alternatywa: „Sprawiedliwość prawych ich wybawia, a niewierni w żądzy swej będą schwytani.”. Uzasadnienie: צדקת ישרים תצילם ובהות בגדים ילכדו ׃. Status: YELLOW.\n\n### YELLOW 7 — Gdy umiera występny człowiek, ginie n… (werset siódmy)\nPropozycja: „Gdy umiera występny człowiek, ginie nadzieja, a oczekiwanie niegodziwych przepada.” (rekomenduję). Alternatywa: „Przy śmierci człowieka występnego ginie nadzieja, a oczekiwanie nieprawości przepada.”. Uzasadnienie: במות אדם רשע תאבד תקוה ותוחלת אונים אבדה ׃. Status: YELLOW.\n\n### YELLOW 8 — Sprawiedliwy zostaje wybawiony z ucis… (werset ósmy)\nPropozycja: „Sprawiedliwy zostaje wybawiony z ucisku, a występny wchodzi na jego miejsce.” (rekomenduję). Alternatywa: „Sprawiedliwy z ucisku wybawiony, a występny wchodzi zamiast niego.”. Uzasadnienie: צדיק מצרה נחלץ ויבא רשע תחתיו ׃. Status: YELLOW.\n\n### YELLOW 9 — Obłudnik ustami niszczy swojego bliźn… (werset dziewiąty)\nPropozycja: „Obłudnik ustami niszczy swojego bliźniego, a sprawiedliwi zostaną wybawieni przez poznanie.” (rekomenduję). Alternatywa: „Ustami obłudnik gubi bliźniego swego, a sprawiedliwi przez poznanie wybawieni będą.”. Uzasadnienie: בפה חנף ישחת רעהו ובדעת צדיקים יחלצו ׃. Status: YELLOW.\n\n### YELLOW 10 — Gdy sprawiedliwym się powodzi, miasto… (werset dziesiąty)\nPropozycja: „Gdy sprawiedliwym się powodzi, miasto się raduje, a gdy giną występni, rozlega się radosny okrzyk.” (rekomenduję). Alternatywa: „W pomyślności sprawiedliwych miasto się weseli, a w zgubie występnych okrzyk radości.”. Uzasadnienie: בטוב צדיקים תעלץ קריה ובאבד רשעים רנה ׃. Status: YELLOW.\n\n### YELLOW 11 — Dzięki błogosławieństwu prawych miast… (werset jedenasty)\nPropozycja: „Dzięki błogosławieństwu prawych miasto się podnosi, a usta występnych je burzą.” (rekomenduję). Alternatywa: „Błogosławieństwem prawych miasto się wywyższa, a ustami występnych bywa zburzone.”. Uzasadnienie: בברכת ישרים תרום קרת ובפי רשעים תהרס ׃. Status: YELLOW.\n\n### YELLOW 12 — Kto gardzi swoim bliźnim, jest pozbaw… (werset dwunasty)\nPropozycja: „Kto gardzi swoim bliźnim, jest pozbawiony rozumu, a człowiek rozumny milczy.” (rekomenduję). Alternatywa: „Gardzący bliźnim swym jest pozbawiony rozumu, a mąż rozumny milczy.”. Uzasadnienie: בז־לרעהו חסר־לב ואיש תבונות יחריש ׃. Status: YELLOW.\n\n### YELLOW 13 — Plotkarz zdradza tajemnicę, a wierny… (werset trzynasty)\nPropozycja: „Plotkarz zdradza tajemnicę, a wierny duchem ukrywa sprawę.” (rekomenduję). Alternatywa: „Chodzący z plotką wyjawia tajemnicę, a wierny w duchu ukrywa rzecz.”. Uzasadnienie: הולך רכיל מגלה־סוד ונאמן־רוח מכסה דבר ׃. Status: YELLOW.\n\n### YELLOW 14 — Bez rad lud upada, a wybawienie jest… (werset czternasty)\nPropozycja: „Bez rad lud upada, a wybawienie jest w mnóstwie doradców.” (rekomenduję). Alternatywa: „Gdzie nie ma rad, lud upada, a wybawienie w mnóstwie doradców.”. Uzasadnienie: באין תחבלות יפל־עם ותשועה ברב יועץ ׃. Status: YELLOW.\n\n### YELLOW 15 — Bardzo źle się powodzi temu, kto ręcz… (werset piętnasty)\nPropozycja: „Bardzo źle się powodzi temu, kto ręczy za obcego, a kto nienawidzi poręczeń, jest bezpieczny.” (rekomenduję). Alternatywa: „Srodze ucierpi, kto ręczył za obcego, a nienawidzący przybijania dłoni jest bezpieczny.”. Uzasadnienie: רע־ירוע כי־ערב זר ושנא תקעים בוטח ׃. Status: YELLOW.\n\n### YELLOW 16 — Kobieta pełna wdzięku zdobywa cześć,… (werset szesnasty)\nPropozycja: „Kobieta pełna wdzięku zdobywa cześć, a gwałtownicy zdobywają bogactwo.” (rekomenduję). Alternatywa: „Niewiasta wdzięczna trzyma się czci, a gwałtownicy trzymają się bogactwa.”. Uzasadnienie: אשת־חן תתמך כבוד ועריצים יתמכו־עשר ׃. Status: YELLOW.\n\n### YELLOW 17 — Człowiek pełen wiernej miłości czyni… (werset siedemnasty)\nPropozycja: „Człowiek pełen wiernej miłości czyni dobrze swojej duszy, a okrutny dręczy swoje ciało.” (rekomenduję). Alternatywa: „Człowiek miłosierny dobrze czyni duszy swojej, a okrutnik dręczy ciało swoje.”. Uzasadnienie: גמל נפשו איש חסד ועכר שארו אכזרי ׃. Osobna karta dla חֶסֶד: propozycja „człowiek pełen wiernej miłości” nazywa wierność i miłość razem; alternatywa „człowiek miłosierny” jest krótsza. Status: YELLOW.\n\n### YELLOW 18 — Występny zdobywa zapłatę kłamliwą, a… (werset osiemnasty)\nPropozycja: „Występny zdobywa zapłatę kłamliwą, a kto sieje sprawiedliwość — pewną nagrodę.” (rekomenduję). Alternatywa: „Występny czyni dzieło kłamliwe, a siejący sprawiedliwość ma nagrodę pewną.”. Uzasadnienie: רשע עשה פעלת־שקר וזרע צדקה שכר אמת ׃. Status: YELLOW.\n\n### YELLOW 19 — Tak sprawiedliwość prowadzi do życia,… (werset dziewiętnasty)\nPropozycja: „Tak sprawiedliwość prowadzi do życia, a kto goni za złem, zmierza do własnej śmierci.” (rekomenduję). Alternatywa: „Tak sprawiedliwość ku życiu, a goniący za złem ku śmierci swojej.”. Uzasadnienie: כן־צדקה לחיים ומרדף רעה למותו ׃. Status: YELLOW.\n\n### YELLOW 20 — Obrzydliwością dla PANA są przewrotni… (werset dwudziesty)\nPropozycja: „Obrzydliwością dla PANA są przewrotni sercem, a Jego upodobaniem ci, których droga jest uczciwa.” (rekomenduję). Alternatywa: „Obrzydliwością PANA są przewrotni w sercu, a upodobaniem Jego nienaganni w drodze.”. Uzasadnienie: תועבת יהוה עקשי־לב ורצונו תמימי דרך ׃. Status: YELLOW.\n\n### YELLOW 21 — Z pewnością zły nie ujdzie bez kary,… (werset dwudziesty pierwszy)\nPropozycja: „Z pewnością zły nie ujdzie bez kary, a potomstwo sprawiedliwych zostanie wybawione.” (rekomenduję). Alternatywa: „Ręka w rękę: zły nie ujdzie bez kary, a nasienie sprawiedliwych wybawione będzie.”. Uzasadnienie: יד ליד לא־ינקה רע וזרע צדיקים נמלט ׃. Status: YELLOW.\n\n### YELLOW 22 — Jak złoty kolczyk w ryju świni, tak p… (werset dwudziesty drugi)\nPropozycja: „Jak złoty kolczyk w ryju świni, tak piękna kobieta pozbawiona smaku.” (rekomenduję). Alternatywa: „Kolczyk złoty w ryju świni — tak niewiasta piękna, a smaku pozbawiona.”. Uzasadnienie: נזם זהב באף חזיר אשה יפה וסרת טעם ׃. Status: YELLOW.\n\n### YELLOW 23 — Pragnienie sprawiedliwych jest tylko… (werset dwudziesty trzeci)\nPropozycja: „Pragnienie sprawiedliwych jest tylko dobrem, a nadzieja występnych — gniewem.” (rekomenduję). Alternatywa: „Pragnienie sprawiedliwych jedynie ku dobremu, a nadzieja występnych ku gniewowi.”. Uzasadnienie: תאות צדיקים אך־טוב תקות רשעים עברה ׃. Status: YELLOW.\n\n### YELLOW 24 — Jeden rozdaje hojnie, a ma jeszcze wi… (werset dwudziesty czwarty)\nPropozycja: „Jeden rozdaje hojnie, a ma jeszcze więcej, a inny oszczędza ponad miarę słuszności, lecz tylko do niedostatku.” (rekomenduję). Alternatywa: „Jest, kto rozprasza, a jeszcze mu przybywa, i kto wstrzymuje ponad słuszność, tylko ku niedostatkowi.”. Uzasadnienie: יש מפזר ונוסף עוד וחושך מישר אך־למחסור ׃. Status: YELLOW.\n\n### YELLOW 25 — Dusza hojna będzie nasycona, a kto po… (werset dwudziesty piąty)\nPropozycja: „Dusza hojna będzie nasycona, a kto poi innych, sam też będzie napojony.” (rekomenduję). Alternatywa: „Dusza błogosławiąca będzie nasycona, a pojący i sam napojony będzie.”. Uzasadnienie: נפש־ברכה תדשן ומרוה גם־הוא יורא ׃. Status: YELLOW.\n\n### YELLOW 26 — Kto wstrzymuje zboże, tego lud przekl… (werset dwudziesty szósty)\nPropozycja: „Kto wstrzymuje zboże, tego lud przeklina, a błogosławieństwo spoczywa na głowie tego, kto je sprzedaje.” (rekomenduję). Alternatywa: „Wstrzymującego zboże lud przeklina, a błogosławieństwo na głowie sprzedającego.”. Uzasadnienie: מנע בר יקבהו לאום וברכה לראש משביר ׃. Status: YELLOW.\n\n### YELLOW 27 — Kto pilnie szuka dobra, szuka upodoba… (werset dwudziesty siódmy)\nPropozycja: „Kto pilnie szuka dobra, szuka upodobania, a kto szuka zła, na tego ono przyjdzie.” (rekomenduję). Alternatywa: „Pilnie szukający dobra szuka upodobania, a szukający zła — nań ono przyjdzie.”. Uzasadnienie: שחר טוב יבקש רצון ודרש רעה תבואנו ׃. Status: YELLOW.\n\n### YELLOW 28 — Kto ufa swojemu bogactwu, upadnie, a… (werset dwudziesty ósmy)\nPropozycja: „Kto ufa swojemu bogactwu, upadnie, a sprawiedliwi zakwitną jak liść.” (rekomenduję). Alternatywa: „Ufający bogactwu swemu upadnie, a sprawiedliwi jak liść zakwitną.”. Uzasadnienie: בוטח בעשרו הוא יפל וכעלה צדיקים יפרחו ׃. Status: YELLOW.\n\n### YELLOW 29 — Kto burzy swój dom, odziedziczy wiatr… (werset dwudziesty dziewiąty)\nPropozycja: „Kto burzy swój dom, odziedziczy wiatr, a głupiec będzie sługą mądrego sercem.” (rekomenduję). Alternatywa: „Burzyciel domu swego odziedziczy wiatr, a głupiec sługą mądrego w sercu będzie.”. Uzasadnienie: עוכר ביתו ינחל־רוח ועבד אויל לחכם־לב ׃. Status: YELLOW.\n\n### YELLOW 30 — Owoc sprawiedliwego jest drzewem życi… (werset trzydziesty)\nPropozycja: „Owoc sprawiedliwego jest drzewem życia, a mądry zdobywa dusze.” (rekomenduję). Alternatywa: „Owoc sprawiedliwego drzewem życia, a mądry dusze pozyskuje.”. Uzasadnienie: פרי־צדיק עץ חיים ולקח נפשות חכם ׃. Status: YELLOW.\n\n### YELLOW 31 — Oto sprawiedliwy na ziemi otrzyma zap… (werset trzydziesty pierwszy)\nPropozycja: „Oto sprawiedliwy na ziemi otrzyma zapłatę — o ileż bardziej występny i grzesznik!” (rekomenduję). Alternatywa: „Oto sprawiedliwy na ziemi odpłatę odbierze — tym bardziej występny i grzesznik!”. Uzasadnienie: הן צדיק בארץ ישלם אף כי־רשע וחוטא ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapis ketiw/qere jeden (werset trzeci, Przekład za qere); w wersecie trzydziestym nota tekstowa OSHB (oznaczenie U), nie zapis ketiw/qere."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.11",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział waży człowieka nie majątkiem, lecz wagą PANA: pełny ciężarek, uczciwość prawych, hojność duszy i błogosławieństwo miasta. Pycha przynosi hańbę, a człowiek pełen wiernej miłości czyni dobrze własnej duszy.\n\nPytania: Czy moje wagi są pełne, czy fałszywe? Czy rozdaję hojnie, czy oszczędzam ponad miarę słuszności aż do niedostatku?\n\nGest na dziś: Zrób dziś jedną hojną rzecz bez liczenia zwrotu i powiedz dobre słowo miastu, w którym mieszkasz.\n\nModlitwa: PANIE, Twoim upodobaniem jest pełny ciężarek i uczciwa droga; naucz mnie pokory, wiernej miłości i hojnej duszy. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
