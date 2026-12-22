@@ -1,0 +1,437 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 26",
+  "chapter": 26,
+  "chapterTitle": "Księga Przysłów — Rozdział 26",
+  "expectedVerseCount": 28,
+  "edition": "bcc-pl",
+  "revision": "0.49.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO21-PRO30"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/26/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Śnieg latem, przekleństwo i głupiec",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Przysłowie w ustach głupców",
+      "startVerse": 7,
+      "endVerse": 12
+    },
+    {
+      "title": "Leniwy i lew na drodze",
+      "startVerse": 13,
+      "endVerse": 16
+    },
+    {
+      "title": "Uszy psa, żart i plotkarz",
+      "startVerse": 17,
+      "endVerse": 22
+    },
+    {
+      "title": "Palące wargi, nienawiść i dół",
+      "startVerse": 23,
+      "endVerse": 28
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.26.1",
+      "number": 1,
+      "text": "Jak śnieg latem i jak deszcz w żniwa, tak nie przystoi głupcowi chwała.",
+      "sourceRefs": [
+        "orig.PRO.26.1"
+      ]
+    },
+    {
+      "id": "PRO.26.2",
+      "number": 2,
+      "text": "Jak wróbel do wędrówki i jak jaskółka do lotu, tak bezpodstawne przekleństwo przyjdzie na niego.",
+      "sourceRefs": [
+        "orig.PRO.26.2"
+      ]
+    },
+    {
+      "id": "PRO.26.3",
+      "number": 3,
+      "text": "Bicz dla konia, wędzidło dla osła, a rózga dla pleców głupców.",
+      "sourceRefs": [
+        "orig.PRO.26.3"
+      ]
+    },
+    {
+      "id": "PRO.26.4",
+      "number": 4,
+      "text": "Nie odpowiadaj głupcowi według jego głupoty, abyś i ty nie stał się do niego podobny.",
+      "sourceRefs": [
+        "orig.PRO.26.4"
+      ]
+    },
+    {
+      "id": "PRO.26.5",
+      "number": 5,
+      "text": "Odpowiadaj głupcowi według jego głupoty, aby nie był mądry we własnych oczach.",
+      "sourceRefs": [
+        "orig.PRO.26.5"
+      ]
+    },
+    {
+      "id": "PRO.26.6",
+      "number": 6,
+      "text": "Obcina sobie nogi i pije przemoc, kto posyła słowa przez rękę głupca.",
+      "sourceRefs": [
+        "orig.PRO.26.6"
+      ]
+    },
+    {
+      "id": "PRO.26.7",
+      "number": 7,
+      "text": "Bezwładnie zwisają nogi kulawego, tak i przysłowie w ustach głupców.",
+      "sourceRefs": [
+        "orig.PRO.26.7"
+      ]
+    },
+    {
+      "id": "PRO.26.8",
+      "number": 8,
+      "text": "Jak wiązanie kamienia w procy, tak oddawanie chwały głupcowi.",
+      "sourceRefs": [
+        "orig.PRO.26.8"
+      ]
+    },
+    {
+      "id": "PRO.26.9",
+      "number": 9,
+      "text": "Cierń wszedł w rękę pijanego, tak i przysłowie w ustach głupców.",
+      "sourceRefs": [
+        "orig.PRO.26.9"
+      ]
+    },
+    {
+      "id": "PRO.26.10",
+      "number": 10,
+      "text": "Łucznik, który rani wszystkich, tak ten, kto najmuje głupca i najmuje przechodzących.",
+      "sourceRefs": [
+        "orig.PRO.26.10"
+      ]
+    },
+    {
+      "id": "PRO.26.11",
+      "number": 11,
+      "text": "Jak pies wraca do swoich wymiocin, tak głupiec powtarza swoją głupotę.",
+      "sourceRefs": [
+        "orig.PRO.26.11"
+      ]
+    },
+    {
+      "id": "PRO.26.12",
+      "number": 12,
+      "text": "Widziałeś człowieka mądrego we własnych oczach? Więcej nadziei dla głupca niż dla niego.",
+      "sourceRefs": [
+        "orig.PRO.26.12"
+      ]
+    },
+    {
+      "id": "PRO.26.13",
+      "number": 13,
+      "text": "Leniwy mówi: „Młody lew na drodze, lew między placami!”",
+      "sourceRefs": [
+        "orig.PRO.26.13"
+      ]
+    },
+    {
+      "id": "PRO.26.14",
+      "number": 14,
+      "text": "Drzwi obracają się na zawiasie, a leniwy na swoim łóżku.",
+      "sourceRefs": [
+        "orig.PRO.26.14"
+      ]
+    },
+    {
+      "id": "PRO.26.15",
+      "number": 15,
+      "text": "Leniwy zanurzył rękę w misie; zmęczył się, by podnieść ją do ust.",
+      "sourceRefs": [
+        "orig.PRO.26.15"
+      ]
+    },
+    {
+      "id": "PRO.26.16",
+      "number": 16,
+      "text": "Leniwy jest mądrzejszy we własnych oczach niż siedmiu odpowiadających roztropnie.",
+      "sourceRefs": [
+        "orig.PRO.26.16"
+      ]
+    },
+    {
+      "id": "PRO.26.17",
+      "number": 17,
+      "text": "Chwytający za uszy psa — taki przechodzień, który wtrąca się w spór nie swój.",
+      "sourceRefs": [
+        "orig.PRO.26.17"
+      ]
+    },
+    {
+      "id": "PRO.26.18",
+      "number": 18,
+      "text": "Jak szaleniec rzucający iskry, strzały i śmierć,",
+      "sourceRefs": [
+        "orig.PRO.26.18"
+      ]
+    },
+    {
+      "id": "PRO.26.19",
+      "number": 19,
+      "text": "tak człowiek, który oszukał bliźniego i mówi: „Czyż nie żartowałem?”",
+      "sourceRefs": [
+        "orig.PRO.26.19"
+      ]
+    },
+    {
+      "id": "PRO.26.20",
+      "number": 20,
+      "text": "Gdy nie ma drewna, ogień gaśnie, a gdy nie ma plotkarza, spór cichnie.",
+      "sourceRefs": [
+        "orig.PRO.26.20"
+      ]
+    },
+    {
+      "id": "PRO.26.21",
+      "number": 21,
+      "text": "Węgiel dla żaru i drewno dla ognia, a człowiek kłótliwy — by rozniecać spór.",
+      "sourceRefs": [
+        "orig.PRO.26.21"
+      ]
+    },
+    {
+      "id": "PRO.26.22",
+      "number": 22,
+      "text": "Słowa plotkarza są jak smakołyki; schodzą do komór wnętrza.",
+      "sourceRefs": [
+        "orig.PRO.26.22"
+      ]
+    },
+    {
+      "id": "PRO.26.23",
+      "number": 23,
+      "text": "Srebrem żużlowym powleczonym na glinianym naczyniu są palące wargi i złe serce.",
+      "sourceRefs": [
+        "orig.PRO.26.23"
+      ]
+    },
+    {
+      "id": "PRO.26.24",
+      "number": 24,
+      "text": "Nienawidzący daje się poznać po swoich wargach, a w swoim wnętrzu chowa oszustwo.",
+      "sourceRefs": [
+        "orig.PRO.26.24"
+      ]
+    },
+    {
+      "id": "PRO.26.25",
+      "number": 25,
+      "text": "Gdy uprzejmie przemawia swoim głosem, nie wierz mu, bo siedem obrzydliwości jest w jego sercu.",
+      "sourceRefs": [
+        "orig.PRO.26.25"
+      ]
+    },
+    {
+      "id": "PRO.26.26",
+      "number": 26,
+      "text": "Nienawiść okrywa się zwodzeniem, a jego zło odsłoni się w zgromadzeniu.",
+      "sourceRefs": [
+        "orig.PRO.26.26"
+      ]
+    },
+    {
+      "id": "PRO.26.27",
+      "number": 27,
+      "text": "Kto kopie dół, wpadnie w niego, a kamień wróci do tego, kto go toczy.",
+      "sourceRefs": [
+        "orig.PRO.26.27"
+      ]
+    },
+    {
+      "id": "PRO.26.28",
+      "number": 28,
+      "text": "Język kłamliwy nienawidzi tych, których miażdży, a usta gładkie powodują upadek.",
+      "sourceRefs": [
+        "orig.PRO.26.28"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.26.1",
+      "verseNumber": 1,
+      "text": "כַּשֶּׁ֤לֶג ׀ בַּקַּ֗יִץ וְכַמָּטָ֥ר בַּקָּצִ֑יר כֵּ֤ן לֹא־נָאוֶ֖ה לִכְסִ֣יל כָּבֽוֹד ׃ Lematy: כַּשֶּׁ֤לֶג (k/7950); בַּקַּ֗יִץ (b/7019); וְכַמָּטָ֥ר (c/k/4306); בַּקָּצִ֑יר (b/7105 a); כֵּ֤ן (3651 c); לֹא (3808); נָאוֶ֖ה (5000); לִכְסִ֣יל (l/3684); כָּבֽוֹד (3519)."
+    },
+    {
+      "id": "orig.PRO.26.2",
+      "verseNumber": 2,
+      "text": "כַּצִּפּ֣וֹר לָ֭נוּד כַּדְּר֣וֹר לָע֑וּף כֵּ֥ן קִֽלְלַ֥ת חִ֝נָּ֗ם לא [qere: ל֣וֹ] תָבֹֽא ׃ Lematy: כַּצִּפּ֣וֹר (k/6833); לָ֭נוּד (l/5110); כַּדְּר֣וֹר (k/1866); לָע֑וּף (l/5774 a); כֵּ֥ן (3651 c); קִֽלְלַ֥ת (7045); חִ֝נָּ֗ם (2600); לא [qere: ל֣וֹ] (3808; qere l); תָבֹֽא (935)."
+    },
+    {
+      "id": "orig.PRO.26.3",
+      "verseNumber": 3,
+      "text": "שׁ֣וֹט לַ֭סּוּס מֶ֣תֶג לַחֲמ֑וֹר וְ֝שֵׁ֗בֶט לְגֵ֣ו כְּסִילִֽים ׃ Lematy: שׁ֣וֹט (7752); לַ֭סּוּס (l/5483 b); מֶ֣תֶג (4964); לַחֲמ֑וֹר (l/2543); וְ֝שֵׁ֗בֶט (c/7626); לְגֵ֣ו (l/1460 a); כְּסִילִֽים (3684)."
+    },
+    {
+      "id": "orig.PRO.26.4",
+      "verseNumber": 4,
+      "text": "אַל־תַּ֣עַן כְּ֭סִיל כְּאִוַּלְתּ֑וֹ פֶּֽן־תִּשְׁוֶה־לּ֥וֹ גַם־אָֽתָּה ׃ Lematy: אַל (408); תַּ֣עַן (6030 b); כְּ֭סִיל (3684); כְּאִוַּלְתּ֑וֹ (k/200); פֶּֽן (6435); תִּשְׁוֶה (7737 a); לּ֥וֹ (l); גַם (1571); אָֽתָּה (859 a)."
+    },
+    {
+      "id": "orig.PRO.26.5",
+      "verseNumber": 5,
+      "text": "עֲנֵ֣ה כְ֭סִיל כְּאִוַּלְתּ֑וֹ פֶּן־יִהְיֶ֖ה חָכָ֣ם בְּעֵינָֽיו ׃ Lematy: עֲנֵ֣ה (6030 b); כְ֭סִיל (3684); כְּאִוַּלְתּ֑וֹ (k/200); פֶּן (6435); יִהְיֶ֖ה (1961); חָכָ֣ם (2450); בְּעֵינָֽיו (b/5869 a)."
+    },
+    {
+      "id": "orig.PRO.26.6",
+      "verseNumber": 6,
+      "text": "מְקַצֶּ֣ה רַ֭גְלַיִם חָמָ֣ס שֹׁתֶ֑ה שֹׁלֵ֖חַ דְּבָרִ֣ים בְּיַד־כְּסִֽיל ׃ Lematy: מְקַצֶּ֣ה (7096); רַ֭גְלַיִם (7272); חָמָ֣ס (2555); שֹׁתֶ֑ה (8354); שֹׁלֵ֖חַ (7971); דְּבָרִ֣ים (1697); בְּיַד (b/3027); כְּסִֽיל (3684)."
+    },
+    {
+      "id": "orig.PRO.26.7",
+      "verseNumber": 7,
+      "text": "דַּלְי֣וּ שֹׁ֭קַיִם מִפִּסֵּ֑חַ וּ֝מָשָׁ֗ל בְּפִ֣י כְסִילִֽים ׃ Lematy: דַּלְי֣וּ (1809); שֹׁ֭קַיִם (7785); מִפִּסֵּ֑חַ (m/6455); וּ֝מָשָׁ֗ל (c/4912); בְּפִ֣י (b/6310); כְסִילִֽים (3684)."
+    },
+    {
+      "id": "orig.PRO.26.8",
+      "verseNumber": 8,
+      "text": "כִּצְר֣וֹר אֶ֭בֶן בְּמַרְגֵּמָ֑ה כֵּן־נוֹתֵ֖ן לִכְסִ֣יל כָּבֽוֹד ׃ Lematy: כִּצְר֣וֹר (k/6887 b); אֶ֭בֶן (68); בְּמַרְגֵּמָ֑ה (b/4773); כֵּן (3651 c); נוֹתֵ֖ן (5414); לִכְסִ֣יל (l/3684); כָּבֽוֹד (3519)."
+    },
+    {
+      "id": "orig.PRO.26.9",
+      "verseNumber": 9,
+      "text": "ח֭וֹחַ עָלָ֣ה בְיַד־שִׁכּ֑וֹר וּ֝מָשָׁ֗ל בְּפִ֣י כְסִילִֽים ׃ Lematy: ח֭וֹחַ (2336); עָלָ֣ה (5927); בְיַד (b/3027); שִׁכּ֑וֹר (7910); וּ֝מָשָׁ֗ל (c/4912); בְּפִ֣י (b/6310); כְסִילִֽים (3684)."
+    },
+    {
+      "id": "orig.PRO.26.10",
+      "verseNumber": 10,
+      "text": "רַ֥ב מְחֽוֹלֵֽל־כֹּ֑ל וְשֹׂכֵ֥ר כְּ֝סִ֗יל וְשֹׂכֵ֥ר עֹבְרִֽים ׃ Lematy: רַ֥ב (7227 a); מְחֽוֹלֵֽל (2342 a); כֹּ֑ל (3605); וְשֹׂכֵ֥ר (c/7936 b); כְּ֝סִ֗יל (3684); וְשֹׂכֵ֥ר (c/7936 b); עֹבְרִֽים (5674 a)."
+    },
+    {
+      "id": "orig.PRO.26.11",
+      "verseNumber": 11,
+      "text": "כְּ֭כֶלֶב שָׁ֣ב עַל־קֵא֑וֹ כְּ֝סִ֗יל שׁוֹנֶ֥ה בְאִוַּלְתּֽוֹ ׃ Lematy: כְּ֭כֶלֶב (k/3611); שָׁ֣ב (7725); עַל (5921 a); קֵא֑וֹ (6892 a); כְּ֝סִ֗יל (3684); שׁוֹנֶ֥ה (8138 b); בְאִוַּלְתּֽוֹ (b/200)."
+    },
+    {
+      "id": "orig.PRO.26.12",
+      "verseNumber": 12,
+      "text": "רָאִ֗יתָ אִ֭ישׁ חָכָ֣ם בְּעֵינָ֑יו תִּקְוָ֖ה לִכְסִ֣יל מִמֶּֽנּוּ ׃ Lematy: רָאִ֗יתָ (7200); אִ֭ישׁ (376); חָכָ֣ם (2450); בְּעֵינָ֑יו (b/5869 a); תִּקְוָ֖ה (8615 b); לִכְסִ֣יל (l/3684); מִמֶּֽנּוּ (4480 a)."
+    },
+    {
+      "id": "orig.PRO.26.13",
+      "verseNumber": 13,
+      "text": "אָמַ֣ר עָ֭צֵל שַׁ֣חַל בַּדָּ֑רֶךְ אֲ֝רִ֗י בֵּ֣ין הָרְחֹבֽוֹת ׃ Lematy: אָמַ֣ר (559); עָ֭צֵל (6102); שַׁ֣חַל (7826); בַּדָּ֑רֶךְ (b/1870); אֲ֝רִ֗י (738 a); בֵּ֣ין (996); הָרְחֹבֽוֹת (d/7339)."
+    },
+    {
+      "id": "orig.PRO.26.14",
+      "verseNumber": 14,
+      "text": "הַ֭דֶּלֶת תִּסּ֣וֹב עַל־צִירָ֑הּ וְ֝עָצֵ֗ל עַל־מִטָּתֽוֹ ׃ Lematy: הַ֭דֶּלֶת (d/1817 c); תִּסּ֣וֹב (5437); עַל (5921 a); צִירָ֑הּ (6735 b); וְ֝עָצֵ֗ל (c/6102); עַל (5921 a); מִטָּתֽוֹ (4296)."
+    },
+    {
+      "id": "orig.PRO.26.15",
+      "verseNumber": 15,
+      "text": "טָ֘מַ֤ן עָצֵ֣ל יָ֭דוֹ בַּצַּלָּ֑חַת נִ֝לְאָ֗ה לַֽהֲשִׁיבָ֥הּ אֶל־פִּֽיו ׃ Lematy: טָ֘מַ֤ן (2934); עָצֵ֣ל (6102); יָ֭דוֹ (3027); בַּצַּלָּ֑חַת (b/6747); נִ֝לְאָ֗ה (3811); לַֽהֲשִׁיבָ֥הּ (l/7725); אֶל (413); פִּֽיו (6310)."
+    },
+    {
+      "id": "orig.PRO.26.16",
+      "verseNumber": 16,
+      "text": "חָכָ֣ם עָצֵ֣ל בְּעֵינָ֑יו מִ֝שִּׁבְעָ֗ה מְשִׁ֣יבֵי טָֽעַם ׃ Lematy: חָכָ֣ם (2450); עָצֵ֣ל (6102); בְּעֵינָ֑יו (b/5869 a); מִ֝שִּׁבְעָ֗ה (m/7651); מְשִׁ֣יבֵי (7725); טָֽעַם (2940)."
+    },
+    {
+      "id": "orig.PRO.26.17",
+      "verseNumber": 17,
+      "text": "מַחֲזִ֥יק בְּאָזְנֵי־כָ֑לֶב עֹבֵ֥ר מִ֝תְעַבֵּ֗ר עַל־רִ֥יב לֹּֽא־לֽוֹ ׃ Lematy: מַחֲזִ֥יק (2388); בְּאָזְנֵי (b/241); כָ֑לֶב (3611); עֹבֵ֥ר (5674 b); מִ֝תְעַבֵּ֗ר (5674 b); עַל (5921 a); רִ֥יב (7379); לֹּֽא (3808); לֽוֹ (l)."
+    },
+    {
+      "id": "orig.PRO.26.18",
+      "verseNumber": 18,
+      "text": "כְּֽ֭מִתְלַהְלֵהַּ הַיֹּרֶ֥ה זִקִּ֗ים חִצִּ֥ים וָמָֽוֶת ׃ Lematy: כְּֽ֭מִתְלַהְלֵהַּ (k/3856 b); הַיֹּרֶ֥ה (d/3384 b); זִקִּ֗ים (2131 a); חִצִּ֥ים (2671); וָמָֽוֶת (c/4194)."
+    },
+    {
+      "id": "orig.PRO.26.19",
+      "verseNumber": 19,
+      "text": "כֵּֽן־אִ֭ישׁ רִמָּ֣ה אֶת־רֵעֵ֑הוּ וְ֝אָמַ֗ר הֲֽלֹא־מְשַׂחֵ֥ק אָֽנִי ׃ Lematy: כֵּֽן (3651 c); אִ֭ישׁ (376); רִמָּ֣ה (7411 b); אֶת (853); רֵעֵ֑הוּ (7453); וְ֝אָמַ֗ר (c/559); הֲֽלֹא (i/3808); מְשַׂחֵ֥ק (7832); אָֽנִי (589)."
+    },
+    {
+      "id": "orig.PRO.26.20",
+      "verseNumber": 20,
+      "text": "בְּאֶ֣פֶס עֵ֭צִים תִּכְבֶּה־אֵ֑שׁ וּבְאֵ֥ין נִ֝רְגָּ֗ן יִשְׁתֹּ֥ק מָדֽוֹן ׃ Lematy: בְּאֶ֣פֶס (b/657 a); עֵ֭צִים (6086); תִּכְבֶּה (3518); אֵ֑שׁ (784); וּבְאֵ֥ין (c/b/369); נִ֝רְגָּ֗ן (5372); יִשְׁתֹּ֥ק (8367); מָדֽוֹן (4066)."
+    },
+    {
+      "id": "orig.PRO.26.21",
+      "verseNumber": 21,
+      "text": "פֶּחָ֣ם לְ֭גֶחָלִים וְעֵצִ֣ים לְאֵ֑שׁ וְאִ֥ישׁ מדונים [qere: מִ֝דְיָנִ֗ים] לְחַרְחַר־רִֽיב ׃ פ Lematy: פֶּחָ֣ם (6352); לְ֭גֶחָלִים (l/1513); וְעֵצִ֣ים (c/6086); לְאֵ֑שׁ (l/784); וְאִ֥ישׁ (c/376); מדונים [qere: מִ֝דְיָנִ֗ים] (4066; qere 4079); לְחַרְחַר (l/2787); רִֽיב (7379)."
+    },
+    {
+      "id": "orig.PRO.26.22",
+      "verseNumber": 22,
+      "text": "דִּבְרֵ֣י נִ֭רְגָּן כְּמִֽתְלַהֲמִ֑ים וְ֝הֵ֗ם יָרְד֥וּ חַדְרֵי־בָֽטֶן ׃ Lematy: דִּבְרֵ֣י (1697); נִ֭רְגָּן (5372); כְּמִֽתְלַהֲמִ֑ים (k/3859); וְ֝הֵ֗ם (c/1992); יָרְד֥וּ (3381); חַדְרֵי (2315); בָֽטֶן (990)."
+    },
+    {
+      "id": "orig.PRO.26.23",
+      "verseNumber": 23,
+      "text": "כֶּ֣סֶף סִ֭יגִים מְצֻפֶּ֣ה עַל־חָ֑רֶשׂ שְׂפָתַ֖יִם דֹּלְקִ֣ים וְלֶב־רָֽע ׃ Lematy: כֶּ֣סֶף (3701); סִ֭יגִים (5509); מְצֻפֶּ֣ה (6823); עַל (5921 a); חָ֑רֶשׂ (2789); שְׂפָתַ֖יִם (8193); דֹּלְקִ֣ים (1814); וְלֶב (c/3820 a); רָֽע (7451 a)."
+    },
+    {
+      "id": "orig.PRO.26.24",
+      "verseNumber": 24,
+      "text": "בשפתו [qere: בִּ֭שְׂפָתָיו] יִנָּכֵ֣ר שׂוֹנֵ֑א וּ֝בְקִרְבּ֗וֹ יָשִׁ֥ית מִרְמָֽה ׃ Lematy: בשפתו [qere: בִּ֭שְׂפָתָיו] (b/8193; qere b/8193); יִנָּכֵ֣ר (5234 b); שׂוֹנֵ֑א (8130); וּ֝בְקִרְבּ֗וֹ (c/b/7130); יָשִׁ֥ית (7896); מִרְמָֽה (4820)."
+    },
+    {
+      "id": "orig.PRO.26.25",
+      "verseNumber": 25,
+      "text": "כִּֽי־יְחַנֵּ֣ן ק֭וֹלוֹ אַל־תַּֽאֲמֶן־בּ֑וֹ כִּ֤י שֶׁ֖בַע תּוֹעֵב֣וֹת בְּלִבּֽוֹ ׃ Lematy: כִּֽי (3588 a); יְחַנֵּ֣ן (2603 a); ק֭וֹלוֹ (6963 a); אַל (408); תַּֽאֲמֶן (539); בּ֑וֹ (b); כִּ֤י (3588 a); שֶׁ֖בַע (7651); תּוֹעֵב֣וֹת (8441); בְּלִבּֽוֹ (b/3820 a)."
+    },
+    {
+      "id": "orig.PRO.26.26",
+      "verseNumber": 26,
+      "text": "תִּכַּסֶּ֣ה שִׂ֭נְאָה בְּמַשָּׁא֑וֹן תִּגָּלֶ֖ה רָעָת֣וֹ בְקָהָֽל ׃ Lematy: תִּכַּסֶּ֣ה (3680); שִׂ֭נְאָה (8135); בְּמַשָּׁא֑וֹן (b/4860); תִּגָּלֶ֖ה (1540); רָעָת֣וֹ (7451 c); בְקָהָֽל (b/6951)."
+    },
+    {
+      "id": "orig.PRO.26.27",
+      "verseNumber": 27,
+      "text": "כֹּֽרֶה־שַּׁ֭חַת בָּ֣הּ יִפֹּ֑ל וְגֹ֥לֵ֥ל אֶ֝בֶן אֵלָ֥יו תָּשֽׁוּב ׃ Lematy: כֹּֽרֶה (3738 b); שַּׁ֭חַת (7845); בָּ֣הּ (b); יִפֹּ֑ל (5307); וְגֹ֥לֵ֥ל (c/1556); אֶ֝בֶן (68); אֵלָ֥יו (413); תָּשֽׁוּב (7725)."
+    },
+    {
+      "id": "orig.PRO.26.28",
+      "verseNumber": 28,
+      "text": "לְֽשׁוֹן־שֶׁ֭קֶר יִשְׂנָ֣א דַכָּ֑יו וּפֶ֥ה חָ֝לָ֗ק יַעֲשֶׂ֥ה מִדְחֶֽה ׃ Lematy: לְֽשׁוֹן (3956); שֶׁ֭קֶר (8267); יִשְׂנָ֣א (8130); דַכָּ֑יו (1790); וּפֶ֥ה (c/6310); חָ֝לָ֗ק (2509); יַעֲשֶׂ֥ה (6213 a); מִדְחֶֽה (4072)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.26",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: śnieg latem i chwała głupca → wróbel, jaskółka i przekleństwo → bicz, wędzidło i rózga → nieodpowiadanie głupcowi → odpowiadanie głupcowi → słowa przez rękę głupca → nogi kulawego i przysłowie → kamień w procy → cierń w ręce pijanego → łucznik i najmujący głupca → pies i wymiociny → mądry we własnych oczach → leniwy i lew → drzwi i łóżko → ręka w misie → leniwy mądrzejszy od siedmiu → uszy psa i cudzy spór → szaleniec ze strzałami → „czyż nie żartowałem” → drewno, ogień i plotkarz → węgiel i kłótliwy → słowa plotkarza → srebro żużlowe i palące wargi → nienawidzący i oszustwo → uprzejmy głos i siedem obrzydliwości → nienawiść odsłonięta → dół i kamień → język kłamliwy i usta gładkie.\n- כשלג ׀ בקיץ וכמטר בקציר כן לא־נאוה לכסיל כבוד ׃ (werset pierwszy) oddano „Jak śnieg latem i jak deszcz w żniwa, tak nie przystoi głupcowi chwała.” — karta decyzji.\n- כצפור לנוד כדרור לעוף כן קללת חנם לא [qere: לו] תבא ׃ (werset drugi) oddano „Jak wróbel do wędrówki i jak jaskółka do lotu, tak bezpodstawne przekleństwo przyjdzie na niego.” — karta decyzji.\n- שוט לסוס מתג לחמור ושבט לגו כסילים ׃ (werset trzeci) oddano „Bicz dla konia, wędzidło dla osła, a rózga dla pleców głupców.” — karta decyzji.\n- אל־תען כסיל כאולתו פן־תשוה־לו גם־אתה ׃ (werset czwarty) oddano „Nie odpowiadaj głupcowi według jego głupoty, abyś i ty nie stał się do niego podobny.” — karta decyzji.\n- ענה כסיל כאולתו פן־יהיה חכם בעיניו ׃ (werset piąty) oddano „Odpowiadaj głupcowi według jego głupoty, aby nie był mądry we własnych oczach.” — karta decyzji.\n- מקצה רגלים חמס שתה שלח דברים ביד־כסיל ׃ (werset szósty) oddano „Obcina sobie nogi i pije przemoc, kto posyła słowa przez rękę głupca.” — karta decyzji.\n- דליו שקים מפסח ומשל בפי כסילים ׃ (werset siódmy) oddano „Bezwładnie zwisają nogi kulawego, tak i przysłowie w ustach głupców.” — karta decyzji.\n- כצרור אבן במרגמה כן־נותן לכסיל כבוד ׃ (werset ósmy) oddano „Jak wiązanie kamienia w procy, tak oddawanie chwały głupcowi.” — karta decyzji.\n- חוח עלה ביד־שכור ומשל בפי כסילים ׃ (werset dziewiąty) oddano „Cierń wszedł w rękę pijanego, tak i przysłowie w ustach głupców.” — karta decyzji.\n- רב מחולל־כל ושכר כסיל ושכר עברים ׃ (werset dziesiąty) oddano „Łucznik, który rani wszystkich, tak ten, kto najmuje głupca i najmuje przechodzących.” — karta decyzji.\n- ככלב שב על־קאו כסיל שונה באולתו ׃ (werset jedenasty) oddano „Jak pies wraca do swoich wymiocin, tak głupiec powtarza swoją głupotę.” — karta decyzji.\n- ראית איש חכם בעיניו תקוה לכסיל ממנו ׃ (werset dwunasty) oddano „Widziałeś człowieka mądrego we własnych oczach? Więcej nadziei dla głupca niż dla niego.” — karta decyzji.\n- אמר עצל שחל בדרך ארי בין הרחבות ׃ (werset trzynasty) oddano „Leniwy mówi: „Młody lew na drodze, lew między placami!”” — karta decyzji.\n- הדלת תסוב על־צירה ועצל על־מטתו ׃ (werset czternasty) oddano „Drzwi obracają się na zawiasie, a leniwy na swoim łóżku.” — karta decyzji.\n- טמן עצל ידו בצלחת נלאה להשיבה אל־פיו ׃ (werset piętnasty) oddano „Leniwy zanurzył rękę w misie; zmęczył się, by podnieść ją do ust.” — karta decyzji.\n- חכם עצל בעיניו משבעה משיבי טעם ׃ (werset szesnasty) oddano „Leniwy jest mądrzejszy we własnych oczach niż siedmiu odpowiadających roztropnie.” — karta decyzji.\n- מחזיק באזני־כלב עבר מתעבר על־ריב לא־לו ׃ (werset siedemnasty) oddano „Chwytający za uszy psa — taki przechodzień, który wtrąca się w spór nie swój.” — karta decyzji.\n- כמתלהלה הירה זקים חצים ומות ׃ (werset osiemnasty) oddano „Jak szaleniec rzucający iskry, strzały i śmierć,” — karta decyzji.\n- כן־איש רמה את־רעהו ואמר הלא־משחק אני ׃ (werset dziewiętnasty) oddano „tak człowiek, który oszukał bliźniego i mówi: „Czyż nie żartowałem?”” — karta decyzji.\n- באפס עצים תכבה־אש ובאין נרגן ישתק מדון ׃ (werset dwudziesty) oddano „Gdy nie ma drewna, ogień gaśnie, a gdy nie ma plotkarza, spór cichnie.” — karta decyzji.\n- פחם לגחלים ועצים לאש ואיש מדונים [qere: מדינים] לחרחר־ריב ׃ פ (werset dwudziesty pierwszy) oddano „Węgiel dla żaru i drewno dla ognia, a człowiek kłótliwy — by rozniecać spór.” — karta decyzji.\n- דברי נרגן כמתלהמים והם ירדו חדרי־בטן ׃ (werset dwudziesty drugi) oddano „Słowa plotkarza są jak smakołyki; schodzą do komór wnętrza.” — karta decyzji.\n- כסף סיגים מצפה על־חרש שפתים דלקים ולב־רע ׃ (werset dwudziesty trzeci) oddano „Srebrem żużlowym powleczonym na glinianym naczyniu są palące wargi i złe serce.” — karta decyzji.\n- בשפתו [qere: בשפתיו] ינכר שונא ובקרבו ישית מרמה ׃ (werset dwudziesty czwarty) oddano „Nienawidzący daje się poznać po swoich wargach, a w swoim wnętrzu chowa oszustwo.” — karta decyzji.\n- כי־יחנן קולו אל־תאמן־בו כי שבע תועבות בלבו ׃ (werset dwudziesty piąty) oddano „Gdy uprzejmie przemawia swoim głosem, nie wierz mu, bo siedem obrzydliwości jest w jego sercu.” — karta decyzji.\n- תכסה שנאה במשאון תגלה רעתו בקהל ׃ (werset dwudziesty szósty) oddano „Nienawiść okrywa się zwodzeniem, a jego zło odsłoni się w zgromadzeniu.” — karta decyzji.\n- כרה־שחת בה יפל וגלל אבן אליו תשוב ׃ (werset dwudziesty siódmy) oddano „Kto kopie dół, wpadnie w niego, a kamień wróci do tego, kto go toczy.” — karta decyzji.\n- לשון־שקר ישנא דכיו ופה חלק יעשה מדחה ׃ (werset dwudziesty ósmy) oddano „Język kłamliwy nienawidzi tych, których miażdży, a usta gładkie powodują upadek.” — karta decyzji.\n- Ketiw/qere לא / לוֹ (werset drugi): Przekład za qere: „przyjdzie na niego” (za qere לוֹ); alternatywa: za ketiw לא: „nie przyjdzie” — różnica zmienia sens wersetu — osobna karta YELLOW.\n- Ketiw/qere מדונים / מִדְיָנִים (werset dwudziesty pierwszy): Przekład za qere: „człowiek kłótliwy” (za qere מִדְיָנִים); alternatywa: za ketiw מדונים: „człowiek sporów” — osobna karta YELLOW.\n- Ketiw/qere בשפתו / בִּשְׂפָתָיו (werset dwudziesty czwarty): Przekład za qere: „po swoich wargach” (za qere בִּשְׂפָתָיו, liczba podwójna); alternatywa: za ketiw בשפתו: „po swojej wardze” (liczba pojedyncza) — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Jak śnieg latem i jak deszcz w żniwa, … (werset pierwszy)\nPropozycja: „Jak śnieg latem i jak deszcz w żniwa, tak nie przystoi głupcowi chwała.” (rekomenduję). Alternatywa: „Jak śnieg w lecie i deszcz w żniwa, tak głupcowi chwała nie przystoi.”. Uzasadnienie: כשלג ׀ בקיץ וכמטר בקציר כן לא־נאוה לכסיל כבוד ׃. Status: YELLOW.\n\n### YELLOW 2 — Jak wróbel do wędrówki i jak jaskółka … (werset drugi)\nPropozycja: „Jak wróbel do wędrówki i jak jaskółka do lotu, tak bezpodstawne przekleństwo przyjdzie na niego.” (rekomenduję). Alternatywa: „Jak wróbel ulatujący i jaskółka odlatująca, tak przekleństwo bez przyczyny nie przyjdzie.”. Uzasadnienie: כצפור לנוד כדרור לעוף כן קללת חנם לא [qere: לו] תבא ׃. Status: YELLOW.\n\n### YELLOW 3 — Bicz dla konia, wędzidło dla osła, a r… (werset trzeci)\nPropozycja: „Bicz dla konia, wędzidło dla osła, a rózga dla pleców głupców.” (rekomenduję). Alternatywa: „Bicz koniowi, wędzidło osłowi, a kij plecom głupców.”. Uzasadnienie: שוט לסוס מתג לחמור ושבט לגו כסילים ׃. Status: YELLOW.\n\n### YELLOW 4 — Nie odpowiadaj głupcowi według jego gł… (werset czwarty)\nPropozycja: „Nie odpowiadaj głupcowi według jego głupoty, abyś i ty nie stał się do niego podobny.” (rekomenduję). Alternatywa: „Głupcowi według głupoty jego nie odpowiadaj, byś mu podobny nie był.”. Uzasadnienie: אל־תען כסיל כאולתו פן־תשוה־לו גם־אתה ׃. Status: YELLOW.\n\n### YELLOW 5 — Odpowiadaj głupcowi według jego głupot… (werset piąty)\nPropozycja: „Odpowiadaj głupcowi według jego głupoty, aby nie był mądry we własnych oczach.” (rekomenduję). Alternatywa: „Głupcowi według głupoty jego odpowiadaj, by mądry w oczach swoich nie był.”. Uzasadnienie: ענה כסיל כאולתו פן־יהיה חכם בעיניו ׃. Status: YELLOW.\n\n### YELLOW 6 — Obcina sobie nogi i pije przemoc, kto … (werset szósty)\nPropozycja: „Obcina sobie nogi i pije przemoc, kto posyła słowa przez rękę głupca.” (rekomenduję). Alternatywa: „Nogi sobie obcina i przemoc pije, kto słowa przez rękę głupca posyła.”. Uzasadnienie: מקצה רגלים חמס שתה שלח דברים ביד־כסיל ׃. Status: YELLOW.\n\n### YELLOW 7 — Bezwładnie zwisają nogi kulawego, tak … (werset siódmy)\nPropozycja: „Bezwładnie zwisają nogi kulawego, tak i przysłowie w ustach głupców.” (rekomenduję). Alternatywa: „Jak nogi kulawego bezwładne, tak przysłowie w ustach głupców.”. Uzasadnienie: דליו שקים מפסח ומשל בפי כסילים ׃. Status: YELLOW.\n\n### YELLOW 8 — Jak wiązanie kamienia w procy, tak odd… (werset ósmy)\nPropozycja: „Jak wiązanie kamienia w procy, tak oddawanie chwały głupcowi.” (rekomenduję). Alternatywa: „Jak kamień w procy wiązać, tak głupcowi chwałę dawać.”. Uzasadnienie: כצרור אבן במרגמה כן־נותן לכסיל כבוד ׃. Status: YELLOW.\n\n### YELLOW 9 — Cierń wszedł w rękę pijanego, tak i pr… (werset dziewiąty)\nPropozycja: „Cierń wszedł w rękę pijanego, tak i przysłowie w ustach głupców.” (rekomenduję). Alternatywa: „Jak cierń w ręce pijanego, tak przysłowie w ustach głupców.”. Uzasadnienie: חוח עלה ביד־שכור ומשל בפי כסילים ׃. Status: YELLOW.\n\n### YELLOW 10 — Łucznik, który rani wszystkich, tak te… (werset dziesiąty)\nPropozycja: „Łucznik, który rani wszystkich, tak ten, kto najmuje głupca i najmuje przechodzących.” (rekomenduję). Alternatywa: „Wielki, który wszystko rani, tak najmujący głupca i najmujący przechodniów.”. Uzasadnienie: רב מחולל־כל ושכר כסיל ושכר עברים ׃. Status: YELLOW.\n\n### YELLOW 11 — Jak pies wraca do swoich wymiocin, tak… (werset jedenasty)\nPropozycja: „Jak pies wraca do swoich wymiocin, tak głupiec powtarza swoją głupotę.” (rekomenduję). Alternatywa: „Jak pies do wymiocin swoich wraca, tak głupiec głupotę swoją powtarza.”. Uzasadnienie: ככלב שב על־קאו כסיל שונה באולתו ׃. Status: YELLOW.\n\n### YELLOW 12 — Widziałeś człowieka mądrego we własnyc… (werset dwunasty)\nPropozycja: „Widziałeś człowieka mądrego we własnych oczach? Więcej nadziei dla głupca niż dla niego.” (rekomenduję). Alternatywa: „Człowieka mądrego w oczach jego widziałeś? Nadziei więcej głupcowi niż jemu.”. Uzasadnienie: ראית איש חכם בעיניו תקוה לכסיל ממנו ׃. Status: YELLOW.\n\n### YELLOW 13 — Leniwy mówi: „Młody lew na drodze, lew… (werset trzynasty)\nPropozycja: „Leniwy mówi: „Młody lew na drodze, lew między placami!”” (rekomenduję). Alternatywa: „Leniwy rzecze: lew młody na drodze, lew na placach!”. Uzasadnienie: אמר עצל שחל בדרך ארי בין הרחבות ׃. Status: YELLOW.\n\n### YELLOW 14 — Drzwi obracają się na zawiasie, a leni… (werset czternasty)\nPropozycja: „Drzwi obracają się na zawiasie, a leniwy na swoim łóżku.” (rekomenduję). Alternatywa: „Jak drzwi na zawiasie się obracają, tak leniwy na łożu swoim.”. Uzasadnienie: הדלת תסוב על־צירה ועצל על־מטתו ׃. Status: YELLOW.\n\n### YELLOW 15 — Leniwy zanurzył rękę w misie; zmęczył … (werset piętnasty)\nPropozycja: „Leniwy zanurzył rękę w misie; zmęczył się, by podnieść ją do ust.” (rekomenduję). Alternatywa: „Rękę leniwy w misę włożył, a do ust ją podnieść się zmęczył.”. Uzasadnienie: טמן עצל ידו בצלחת נלאה להשיבה אל־פיו ׃. Status: YELLOW.\n\n### YELLOW 16 — Leniwy jest mądrzejszy we własnych ocz… (werset szesnasty)\nPropozycja: „Leniwy jest mądrzejszy we własnych oczach niż siedmiu odpowiadających roztropnie.” (rekomenduję). Alternatywa: „Mądrzejszy leniwy w oczach swoich niż siedmiu roztropnie odpowiadających.”. Uzasadnienie: חכם עצל בעיניו משבעה משיבי טעם ׃. Status: YELLOW.\n\n### YELLOW 17 — Chwytający za uszy psa — taki przechod… (werset siedemnasty)\nPropozycja: „Chwytający za uszy psa — taki przechodzień, który wtrąca się w spór nie swój.” (rekomenduję). Alternatywa: „Za uszy psa chwyta przechodzień w cudzą zwadę się wdający.”. Uzasadnienie: מחזיק באזני־כלב עבר מתעבר על־ריב לא־לו ׃. Status: YELLOW.\n\n### YELLOW 18 — Jak szaleniec rzucający iskry, strzały… (werset osiemnasty)\nPropozycja: „Jak szaleniec rzucający iskry, strzały i śmierć,” (rekomenduję). Alternatywa: „Jak szaleniec iskry, strzały i śmierć miotający,”. Uzasadnienie: כמתלהלה הירה זקים חצים ומות ׃. Status: YELLOW.\n\n### YELLOW 19 — tak człowiek, który oszukał bliźniego … (werset dziewiętnasty)\nPropozycja: „tak człowiek, który oszukał bliźniego i mówi: „Czyż nie żartowałem?”” (rekomenduję). Alternatywa: „tak mąż bliźniego oszukujący i mówiący: czyż nie żartowałem?”. Uzasadnienie: כן־איש רמה את־רעהו ואמר הלא־משחק אני ׃. Status: YELLOW.\n\n### YELLOW 20 — Gdy nie ma drewna, ogień gaśnie, a gdy… (werset dwudziesty)\nPropozycja: „Gdy nie ma drewna, ogień gaśnie, a gdy nie ma plotkarza, spór cichnie.” (rekomenduję). Alternatywa: „Bez drewna ogień gaśnie, a bez plotkarza zwada cichnie.”. Uzasadnienie: באפס עצים תכבה־אש ובאין נרגן ישתק מדון ׃. Status: YELLOW.\n\n### YELLOW 21 — Węgiel dla żaru i drewno dla ognia, a … (werset dwudziesty pierwszy)\nPropozycja: „Węgiel dla żaru i drewno dla ognia, a człowiek kłótliwy — by rozniecać spór.” (rekomenduję). Alternatywa: „Węgiel żarowi i drewno ogniowi, a mąż kłótliwy zwadzie do rozniecenia.”. Uzasadnienie: פחם לגחלים ועצים לאש ואיש מדונים [qere: מדינים] לחרחר־ריב ׃ פ. Status: YELLOW.\n\n### YELLOW 22 — Słowa plotkarza są jak smakołyki; scho… (werset dwudziesty drugi)\nPropozycja: „Słowa plotkarza są jak smakołyki; schodzą do komór wnętrza.” (rekomenduję). Alternatywa: „Słowa plotkarza jak rany; do komór wnętrza schodzą.”. Uzasadnienie: דברי נרגן כמתלהמים והם ירדו חדרי־בטן ׃. Status: YELLOW.\n\n### YELLOW 23 — Srebrem żużlowym powleczonym na glinia… (werset dwudziesty trzeci)\nPropozycja: „Srebrem żużlowym powleczonym na glinianym naczyniu są palące wargi i złe serce.” (rekomenduję). Alternatywa: „Jak srebro żużlowe na naczyniu glinianym, tak wargi palące i serce złe.”. Uzasadnienie: כסף סיגים מצפה על־חרש שפתים דלקים ולב־רע ׃. Status: YELLOW.\n\n### YELLOW 24 — Nienawidzący daje się poznać po swoich… (werset dwudziesty czwarty)\nPropozycja: „Nienawidzący daje się poznać po swoich wargach, a w swoim wnętrzu chowa oszustwo.” (rekomenduję). Alternatywa: „Po wargach poznawany bywa nienawidzący, a wewnątrz oszustwo chowa.”. Uzasadnienie: בשפתו [qere: בשפתיו] ינכר שונא ובקרבו ישית מרמה ׃. Status: YELLOW.\n\n### YELLOW 25 — Gdy uprzejmie przemawia swoim głosem, … (werset dwudziesty piąty)\nPropozycja: „Gdy uprzejmie przemawia swoim głosem, nie wierz mu, bo siedem obrzydliwości jest w jego sercu.” (rekomenduję). Alternatywa: „Gdy głos swój uprzejmym czyni, nie wierz mu, bo siedem obrzydliwości w sercu jego.”. Uzasadnienie: כי־יחנן קולו אל־תאמן־בו כי שבע תועבות בלבו ׃. Status: YELLOW.\n\n### YELLOW 26 — Nienawiść okrywa się zwodzeniem, a jeg… (werset dwudziesty szósty)\nPropozycja: „Nienawiść okrywa się zwodzeniem, a jego zło odsłoni się w zgromadzeniu.” (rekomenduję). Alternatywa: „Nienawiść zwodzeniem się okrywa, a zło jego w zgromadzeniu się odsłoni.”. Uzasadnienie: תכסה שנאה במשאון תגלה רעתו בקהל ׃. Status: YELLOW.\n\n### YELLOW 27 — Kto kopie dół, wpadnie w niego, a kami… (werset dwudziesty siódmy)\nPropozycja: „Kto kopie dół, wpadnie w niego, a kamień wróci do tego, kto go toczy.” (rekomenduję). Alternatywa: „Dół kopiący w niego wpadnie, a kamień do toczącego go wróci.”. Uzasadnienie: כרה־שחת בה יפל וגלל אבן אליו תשוב ׃. Status: YELLOW.\n\n### YELLOW 28 — Język kłamliwy nienawidzi tych, któryc… (werset dwudziesty ósmy)\nPropozycja: „Język kłamliwy nienawidzi tych, których miażdży, a usta gładkie powodują upadek.” (rekomenduję). Alternatywa: „Język kłamstwa nienawidzi zmiażdżonych swoich, a usta gładkie upadek sprawiają.”. Uzasadnienie: לשון־שקר ישנא דכיו ופה חלק יעשה מדחה ׃. Status: YELLOW.\n\n### YELLOW 29 — Ketiw/qere לא / לוֹ (werset drugi)\nPropozycja: Przekład za qere לוֹ: „przyjdzie na niego” (za qere לוֹ, „na niego / do niego”) (rekomenduję). Alternatywa: za ketiw לא: „nie przyjdzie” (przeczenie). Uzasadnienie: zapis ketiw לא i qere לוֹ w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia; różnica zmienia sens wersetu, dlatego karta wymaga decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 30 — Ketiw/qere מדונים / מִדְיָנִים (werset dwudziesty pierwszy)\nPropozycja: Przekład za qere מִדְיָנִים: „człowiek kłótliwy” (za qere, „człowiek kłótni”) (rekomenduję). Alternatywa: za ketiw מדונים: „człowiek sporów” (inna forma liczby mnogiej tego samego pola znaczeniowego). Uzasadnienie: zapis ketiw מדונים i qere מִדְיָנִים w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 31 — Ketiw/qere בשפתו / בִּשְׂפָתָיו (werset dwudziesty czwarty)\nPropozycja: Przekład za qere בִּשְׂפָתָיו: „po swoich wargach” (za qere, liczba podwójna) (rekomenduję). Alternatywa: za ketiw בשפתו: „po swojej wardze” (liczba pojedyncza). Uzasadnienie: zapis ketiw בשפתו i qere בִּשְׂפָתָיו w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset drugi ketiw לא / qere ל֣וֹ; werset dwudziesty pierwszy ketiw מדונים / qere מִ֝דְיָנִ֗ים; werset dwudziesty czwarty ketiw בשפתו / qere בִּ֭שְׂפָתָיו; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.26",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział stawia obok siebie głupca, leniwego i plotkarza: chwała nie przystoi głupcowi, leniwy widzi lwa na drodze, a słowa plotkarza schodzą do komór wnętrza. Dwie sąsiednie rady o odpowiadaniu głupcowi uczą rozeznania chwili, a nie jednej sztywnej reguły.\n\nPytania: Czy nie powtarzam głupoty jak pies wracający do wymiocin? Czy nie wtrącam się w cudzy spór? Czy moje słowa nie są drewnem dla ognia zwady?\n\nGest na dziś: nie dokładaj dziś drewna do żadnego sporu: nie powtarzaj plotki i nie żartuj kosztem bliźniego.\n\nModlitwa: PANIE, daj mi rozeznanie, kiedy milczeć, a kiedy odpowiedzieć; strzeż moich warg przed kłamstwem i mojego serca przed nienawiścią okrytą zwodzeniem. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

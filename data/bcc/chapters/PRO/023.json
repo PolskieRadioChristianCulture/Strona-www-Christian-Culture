@@ -1,0 +1,528 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 23",
+  "chapter": 23,
+  "chapterTitle": "Księga Przysłów — Rozdział 23",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.49.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO21-PRO30"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/23/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Stół władcy i ulotne bogactwo",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Złe oko, głupiec i granica sierot",
+      "startVerse": 6,
+      "endVerse": 11
+    },
+    {
+      "title": "Karcenie, mądre serce i bojaźń PANA",
+      "startVerse": 12,
+      "endVerse": 18
+    },
+    {
+      "title": "Droga serca, wino i prawda",
+      "startVerse": 19,
+      "endVerse": 25
+    },
+    {
+      "title": "Serce dla ojca, obca kobieta i kielich wina",
+      "startVerse": 26,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.23.1",
+      "number": 1,
+      "text": "Gdy zasiądziesz, by jeść z władcą, dobrze rozpoznaj to, co jest przed tobą.",
+      "sourceRefs": [
+        "orig.PRO.23.1"
+      ]
+    },
+    {
+      "id": "PRO.23.2",
+      "number": 2,
+      "text": "I przyłóż nóż do swojego gardła, jeśli jesteś człowiekiem o wielkim apetycie.",
+      "sourceRefs": [
+        "orig.PRO.23.2"
+      ]
+    },
+    {
+      "id": "PRO.23.3",
+      "number": 3,
+      "text": "Nie pragnij jego smakołyków, bo są chlebem kłamstwa.",
+      "sourceRefs": [
+        "orig.PRO.23.3"
+      ]
+    },
+    {
+      "id": "PRO.23.4",
+      "number": 4,
+      "text": "Nie trudź się, by się wzbogacić; powstrzymaj się od własnego rozumowania.",
+      "sourceRefs": [
+        "orig.PRO.23.4"
+      ]
+    },
+    {
+      "id": "PRO.23.5",
+      "number": 5,
+      "text": "Czy zwrócisz na nie swoje oczy, a już go nie ma? Bo z pewnością uczyni sobie skrzydła jak orzeł i odleci ku niebu.",
+      "sourceRefs": [
+        "orig.PRO.23.5"
+      ]
+    },
+    {
+      "id": "PRO.23.6",
+      "number": 6,
+      "text": "Nie jedz chleba człowieka o złym oku i nie pragnij jego smakołyków.",
+      "sourceRefs": [
+        "orig.PRO.23.6"
+      ]
+    },
+    {
+      "id": "PRO.23.7",
+      "number": 7,
+      "text": "Bo jak oblicza w swojej duszy, taki jest; mówi ci: „Jedz i pij”, lecz jego serce nie jest z tobą.",
+      "sourceRefs": [
+        "orig.PRO.23.7"
+      ]
+    },
+    {
+      "id": "PRO.23.8",
+      "number": 8,
+      "text": "Kęs, który zjadłeś, zwymiotujesz i zmarnujesz swoje miłe słowa.",
+      "sourceRefs": [
+        "orig.PRO.23.8"
+      ]
+    },
+    {
+      "id": "PRO.23.9",
+      "number": 9,
+      "text": "Nie mów do uszu głupca, bo wzgardzi roztropnością twoich słów.",
+      "sourceRefs": [
+        "orig.PRO.23.9"
+      ]
+    },
+    {
+      "id": "PRO.23.10",
+      "number": 10,
+      "text": "Nie przesuwaj dawnej granicy i nie wchodź na pola sierot.",
+      "sourceRefs": [
+        "orig.PRO.23.10"
+      ]
+    },
+    {
+      "id": "PRO.23.11",
+      "number": 11,
+      "text": "Bo ich Odkupiciel jest mocny; On poprowadzi ich sprawę przeciw tobie.",
+      "sourceRefs": [
+        "orig.PRO.23.11"
+      ]
+    },
+    {
+      "id": "PRO.23.12",
+      "number": 12,
+      "text": "Skieruj swoje serce ku karceniu, a swoje ucho ku słowom poznania.",
+      "sourceRefs": [
+        "orig.PRO.23.12"
+      ]
+    },
+    {
+      "id": "PRO.23.13",
+      "number": 13,
+      "text": "Nie odmawiaj chłopcu karcenia; gdy uderzysz go rózgą, nie umrze.",
+      "sourceRefs": [
+        "orig.PRO.23.13"
+      ]
+    },
+    {
+      "id": "PRO.23.14",
+      "number": 14,
+      "text": "Ty uderzysz go rózgą i wybawisz jego duszę od Szeolu.",
+      "sourceRefs": [
+        "orig.PRO.23.14"
+      ]
+    },
+    {
+      "id": "PRO.23.15",
+      "number": 15,
+      "text": "Synu mój, jeśli twoje serce będzie mądre, moje serce także się uraduje.",
+      "sourceRefs": [
+        "orig.PRO.23.15"
+      ]
+    },
+    {
+      "id": "PRO.23.16",
+      "number": 16,
+      "text": "Moje nerki będą się radować, gdy twoje wargi będą mówić to, co prawe.",
+      "sourceRefs": [
+        "orig.PRO.23.16"
+      ]
+    },
+    {
+      "id": "PRO.23.17",
+      "number": 17,
+      "text": "Niech twoje serce nie zazdrości grzesznikom, lecz trwaj w bojaźni PANA przez cały dzień.",
+      "sourceRefs": [
+        "orig.PRO.23.17"
+      ]
+    },
+    {
+      "id": "PRO.23.18",
+      "number": 18,
+      "text": "Bo z pewnością jest przyszłość, a twoja nadzieja nie zostanie odcięta.",
+      "sourceRefs": [
+        "orig.PRO.23.18"
+      ]
+    },
+    {
+      "id": "PRO.23.19",
+      "number": 19,
+      "text": "Słuchaj ty, synu mój, i bądź mądry, i prowadź swoje serce drogą.",
+      "sourceRefs": [
+        "orig.PRO.23.19"
+      ]
+    },
+    {
+      "id": "PRO.23.20",
+      "number": 20,
+      "text": "Nie bądź wśród upijających się winem, wśród obżerających się mięsem.",
+      "sourceRefs": [
+        "orig.PRO.23.20"
+      ]
+    },
+    {
+      "id": "PRO.23.21",
+      "number": 21,
+      "text": "Bo pijak i żarłok zubożeją, a ospałość okryje łachmanami.",
+      "sourceRefs": [
+        "orig.PRO.23.21"
+      ]
+    },
+    {
+      "id": "PRO.23.22",
+      "number": 22,
+      "text": "Słuchaj swojego ojca, który cię spłodził, i nie gardź swoją matką, gdy się zestarzeje.",
+      "sourceRefs": [
+        "orig.PRO.23.22"
+      ]
+    },
+    {
+      "id": "PRO.23.23",
+      "number": 23,
+      "text": "Kupuj prawdę i nie sprzedawaj jej: mądrość, karcenie i zrozumienie.",
+      "sourceRefs": [
+        "orig.PRO.23.23"
+      ]
+    },
+    {
+      "id": "PRO.23.24",
+      "number": 24,
+      "text": "Ojciec sprawiedliwego będzie się wielce radował, a kto spłodził mądrego, będzie się nim cieszył.",
+      "sourceRefs": [
+        "orig.PRO.23.24"
+      ]
+    },
+    {
+      "id": "PRO.23.25",
+      "number": 25,
+      "text": "Niech radują się twój ojciec i twoja matka i niech cieszy się ta, która cię urodziła.",
+      "sourceRefs": [
+        "orig.PRO.23.25"
+      ]
+    },
+    {
+      "id": "PRO.23.26",
+      "number": 26,
+      "text": "Synu mój, daj mi swoje serce, a twoje oczy niech strzegą moich dróg.",
+      "sourceRefs": [
+        "orig.PRO.23.26"
+      ]
+    },
+    {
+      "id": "PRO.23.27",
+      "number": 27,
+      "text": "Bo nierządnica jest głębokim dołem, a obca kobieta wąską studnią.",
+      "sourceRefs": [
+        "orig.PRO.23.27"
+      ]
+    },
+    {
+      "id": "PRO.23.28",
+      "number": 28,
+      "text": "Także ona czai się jak zbójca i mnoży niewiernych wśród ludzi.",
+      "sourceRefs": [
+        "orig.PRO.23.28"
+      ]
+    },
+    {
+      "id": "PRO.23.29",
+      "number": 29,
+      "text": "U kogo biada? U kogo lament? U kogo spory? U kogo skarga? U kogo rany bez powodu? U kogo zaczerwienienie oczu?",
+      "sourceRefs": [
+        "orig.PRO.23.29"
+      ]
+    },
+    {
+      "id": "PRO.23.30",
+      "number": 30,
+      "text": "U tych, którzy długo siedzą przy winie, którzy przychodzą szukać mieszanego wina.",
+      "sourceRefs": [
+        "orig.PRO.23.30"
+      ]
+    },
+    {
+      "id": "PRO.23.31",
+      "number": 31,
+      "text": "Nie patrz na wino, gdy się czerwieni, gdy w kielichu daje swój połysk, gdy gładko spływa.",
+      "sourceRefs": [
+        "orig.PRO.23.31"
+      ]
+    },
+    {
+      "id": "PRO.23.32",
+      "number": 32,
+      "text": "W końcu ukąsi jak wąż i wypuści jad jak żmija.",
+      "sourceRefs": [
+        "orig.PRO.23.32"
+      ]
+    },
+    {
+      "id": "PRO.23.33",
+      "number": 33,
+      "text": "Twoje oczy będą widzieć dziwne rzeczy, a twoje serce będzie mówić przewrotności.",
+      "sourceRefs": [
+        "orig.PRO.23.33"
+      ]
+    },
+    {
+      "id": "PRO.23.34",
+      "number": 34,
+      "text": "Będziesz jak ten, kto leży w sercu morza, i jak ten, kto leży na szczycie masztu.",
+      "sourceRefs": [
+        "orig.PRO.23.34"
+      ]
+    },
+    {
+      "id": "PRO.23.35",
+      "number": 35,
+      "text": "Bili mnie, a nie czułem bólu; tłukli mnie, a nie wiedziałem. Kiedy się obudzę? Znów będę go szukał.",
+      "sourceRefs": [
+        "orig.PRO.23.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.23.1",
+      "verseNumber": 1,
+      "text": "כִּֽי־תֵ֭שֵׁב לִלְח֣וֹם אֶת־מוֹשֵׁ֑ל בִּ֥ין תָּ֝בִ֗ין אֶת־אֲשֶׁ֥ר לְפָנֶֽיךָ ׃ Lematy: כִּֽי (3588 a); תֵ֭שֵׁב (3427); לִלְח֣וֹם (l/3898 b); אֶת (854); מוֹשֵׁ֑ל (4910); בִּ֥ין (995); תָּ֝בִ֗ין (995); אֶת (853); אֲשֶׁ֥ר (834 a); לְפָנֶֽיךָ (l/6440)."
+    },
+    {
+      "id": "orig.PRO.23.2",
+      "verseNumber": 2,
+      "text": "וְשַׂמְתָּ֣ שַׂכִּ֣ין בְּלֹעֶ֑ךָ אִם־בַּ֖עַל נֶ֣פֶשׁ אָֽתָּה ׃ Lematy: וְשַׂמְתָּ֣ (c/7760 a); שַׂכִּ֣ין (7915); בְּלֹעֶ֑ךָ (b/3930); אִם (518 a); בַּ֖עַל (1167); נֶ֣פֶשׁ (5315); אָֽתָּה (859 a)."
+    },
+    {
+      "id": "orig.PRO.23.3",
+      "verseNumber": 3,
+      "text": "אַל־תִּ֭תְאָו לְמַטְעַמּוֹתָ֑יו וְ֝ה֗וּא לֶ֣חֶם כְּזָבִֽים ׃ Lematy: אַל (408); תִּ֭תְאָו (183); לְמַטְעַמּוֹתָ֑יו (l/4303); וְ֝ה֗וּא (c/1931); לֶ֣חֶם (3899); כְּזָבִֽים (3577)."
+    },
+    {
+      "id": "orig.PRO.23.4",
+      "verseNumber": 4,
+      "text": "אַל־תִּיגַ֥ע לְֽהַעֲשִׁ֑יר מִֽבִּינָתְךָ֥ חֲדָֽל ׃ Lematy: אַל (408); תִּיגַ֥ע (3021); לְֽהַעֲשִׁ֑יר (l/6238); מִֽבִּינָתְךָ֥ (m/998); חֲדָֽל (2308)."
+    },
+    {
+      "id": "orig.PRO.23.5",
+      "verseNumber": 5,
+      "text": "התעוף [qere: הֲתָ֤עִיף] עֵינֶ֥יךָ בּ֗וֹ וְֽאֵ֫ינֶ֥נּוּ כִּ֤י עָשֹׂ֣ה יַעֲשֶׂה־לּ֣וֹ כְנָפַ֑יִם כְּ֝נֶ֗שֶׁר ועיף [qere: יָע֥וּף] הַשָּׁמָֽיִם ׃ פ Lematy: התעוף [qere: הֲתָ֤עִיף] (i/5774 a; qere i/5774 a); עֵינֶ֥יךָ (5869 a); בּ֗וֹ (b); וְֽאֵ֫ינֶ֥נּוּ (c/369); כִּ֤י (3588 a); עָשֹׂ֣ה (6213 a); יַעֲשֶׂה (6213 a); לּ֣וֹ (l); כְנָפַ֑יִם (3671); כְּ֝נֶ֗שֶׁר (k/5404); ועיף [qere: יָע֥וּף] (c/5774 a; qere 5774 a); הַשָּׁמָֽיִם (d/8064)."
+    },
+    {
+      "id": "orig.PRO.23.6",
+      "verseNumber": 6,
+      "text": "אַל־תִּלְחַ֗ם אֶת־לֶ֭חֶם רַ֣ע עָ֑יִן וְאַל־תתאו [qere: תִּ֝תְאָ֗יו] לְמַטְעַמֹּתָֽיו ׃ Lematy: אַל (408); תִּלְחַ֗ם (3898 b); אֶת (853); לֶ֭חֶם (3899); רַ֣ע (7451 a); עָ֑יִן (5869 a); וְאַל (c/408); תתאו [qere: תִּ֝תְאָ֗יו] (183; qere 183); לְמַטְעַמֹּתָֽיו (l/4303)."
+    },
+    {
+      "id": "orig.PRO.23.7",
+      "verseNumber": 7,
+      "text": "כִּ֤י ׀ כְּמוֹ־שָׁעַ֥ר בְּנַפְשׁ֗וֹ כֶּ֫ן־ה֥וּא אֱכֹ֣ל וּ֭שְׁתֵה יֹ֣אמַר לָ֑ךְ וְ֝לִבּ֗וֹ בַּל־עִמָּֽךְ ׃ Lematy: כִּ֤י (3588 a); כְּמוֹ (3644); שָׁעַ֥ר (8176); בְּנַפְשׁ֗וֹ (b/5315); כֶּ֫ן (3651 c); ה֥וּא (1931); אֱכֹ֣ל (398); וּ֭שְׁתֵה (c/8354); יֹ֣אמַר (559); לָ֑ךְ (l); וְ֝לִבּ֗וֹ (c/3820 a); בַּל (1077); עִמָּֽךְ (5973 a)."
+    },
+    {
+      "id": "orig.PRO.23.8",
+      "verseNumber": 8,
+      "text": "פִּֽתְּךָ־אָכַ֥לְתָּ תְקִיאֶ֑נָּה וְ֝שִׁחַ֗תָּ דְּבָרֶ֥יךָ הַנְּעִימִֽים ׃ Lematy: פִּֽתְּךָ (6595 a); אָכַ֥לְתָּ (398); תְקִיאֶ֑נָּה (6958); וְ֝שִׁחַ֗תָּ (c/7843); דְּבָרֶ֥יךָ (1697); הַנְּעִימִֽים (d/5273 a)."
+    },
+    {
+      "id": "orig.PRO.23.9",
+      "verseNumber": 9,
+      "text": "בְּאָזְנֵ֣י כְ֭סִיל אַל־תְּדַבֵּ֑ר כִּֽי־יָ֝ב֗וּז לְשֵׂ֣כֶל מִלֶּֽיךָ ׃ Lematy: בְּאָזְנֵ֣י (b/241); כְ֭סִיל (3684); אַל (408); תְּדַבֵּ֑ר (1696); כִּֽי (3588 a); יָ֝ב֗וּז (936); לְשֵׂ֣כֶל (l/7922); מִלֶּֽיךָ (4405)."
+    },
+    {
+      "id": "orig.PRO.23.10",
+      "verseNumber": 10,
+      "text": "אַל־תַּ֭סֵּג גְּב֣וּל עוֹלָ֑ם וּבִשְׂדֵ֥י יְ֝תוֹמִ֗ים אַל־תָּבֹֽא ׃ Lematy: אַל (408); תַּ֭סֵּג (5253); גְּב֣וּל (1366); עוֹלָ֑ם (5769); וּבִשְׂדֵ֥י (c/b/7704 b); יְ֝תוֹמִ֗ים (3490); אַל (408); תָּבֹֽא (935)."
+    },
+    {
+      "id": "orig.PRO.23.11",
+      "verseNumber": 11,
+      "text": "כִּֽי־גֹאֲלָ֥ם חָזָ֑ק הֽוּא־יָרִ֖יב אֶת־רִיבָ֣ם אִתָּֽךְ ׃ Lematy: כִּֽי (3588 a); גֹאֲלָ֥ם (1350 a); חָזָ֑ק (2389); הֽוּא (1931); יָרִ֖יב (7378); אֶת (853); רִיבָ֣ם (7379); אִתָּֽךְ (854)."
+    },
+    {
+      "id": "orig.PRO.23.12",
+      "verseNumber": 12,
+      "text": "הָבִ֣יאָה לַמּוּסָ֣ר לִבֶּ֑ךָ וְ֝אָזְנֶ֗ךָ לְאִמְרֵי־דָֽעַת ׃ Lematy: הָבִ֣יאָה (935); לַמּוּסָ֣ר (l/4148); לִבֶּ֑ךָ (3820 a); וְ֝אָזְנֶ֗ךָ (c/241); לְאִמְרֵי (l/561); דָֽעַת (1847)."
+    },
+    {
+      "id": "orig.PRO.23.13",
+      "verseNumber": 13,
+      "text": "אַל־תִּמְנַ֣ע מִנַּ֣עַר מוּסָ֑ר כִּֽי־תַכֶּ֥נּוּ בַ֝שֵּׁ֗בֶט לֹ֣א יָמֽוּת ׃ Lematy: אַל (408); תִּמְנַ֣ע (4513); מִנַּ֣עַר (m/5288); מוּסָ֑ר (4148); כִּֽי (3588 a); תַכֶּ֥נּוּ (5221); בַ֝שֵּׁ֗בֶט (b/7626); לֹ֣א (3808); יָמֽוּת (4191)."
+    },
+    {
+      "id": "orig.PRO.23.14",
+      "verseNumber": 14,
+      "text": "אַ֭תָּה בַּשֵּׁ֣בֶט תַּכֶּ֑נּוּ וְ֝נַפְשׁ֗וֹ מִשְּׁא֥וֹל תַּצִּֽיל ׃ Lematy: אַ֭תָּה (859 a); בַּשֵּׁ֣בֶט (b/7626); תַּכֶּ֑נּוּ (5221); וְ֝נַפְשׁ֗וֹ (c/5315); מִשְּׁא֥וֹל (m/7585); תַּצִּֽיל (5337)."
+    },
+    {
+      "id": "orig.PRO.23.15",
+      "verseNumber": 15,
+      "text": "בְּ֭נִי אִם־חָכַ֣ם לִבֶּ֑ךָ יִשְׂמַ֖ח לִבִּ֣י גַם־אָֽנִי ׃ Lematy: בְּ֭נִי (1121 a); אִם (518 a); חָכַ֣ם (2449); לִבֶּ֑ךָ (3820 a); יִשְׂמַ֖ח (8055); לִבִּ֣י (3820 a); גַם (1571); אָֽנִי (589)."
+    },
+    {
+      "id": "orig.PRO.23.16",
+      "verseNumber": 16,
+      "text": "וְתַעְלֹ֥זְנָה כִלְיוֹתָ֑י בְּדַבֵּ֥ר שְׂ֝פָתֶ֗יךָ מֵישָׁרִֽים ׃ Lematy: וְתַעְלֹ֥זְנָה (c/5937); כִלְיוֹתָ֑י (3629); בְּדַבֵּ֥ר (b/1696); שְׂ֝פָתֶ֗יךָ (8193); מֵישָׁרִֽים (4339)."
+    },
+    {
+      "id": "orig.PRO.23.17",
+      "verseNumber": 17,
+      "text": "אַל־יְקַנֵּ֣א לִ֭בְּךָ בַּֽחַטָּאִ֑ים כִּ֥י אִם־בְּיִרְאַת־יְ֝הוָ֗ה כָּל־הַיּֽוֹם ׃ Lematy: אַל (408); יְקַנֵּ֣א (7065); לִ֭בְּךָ (3820 a); בַּֽחַטָּאִ֑ים (b/2400); כִּ֥י (3588 b); אִם (518 b); בְּיִרְאַת (b/3374); יְ֝הוָ֗ה (3068); כָּל (3605); הַיּֽוֹם (d/3117)."
+    },
+    {
+      "id": "orig.PRO.23.18",
+      "verseNumber": 18,
+      "text": "כִּ֭י אִם־יֵ֣שׁ אַחֲרִ֑ית וְ֝תִקְוָתְךָ֗ לֹ֣א תִכָּרֵֽת ׃ Lematy: כִּ֭י (3588 b); אִם (518 b); יֵ֣שׁ (3426); אַחֲרִ֑ית (319); וְ֝תִקְוָתְךָ֗ (c/8615 b); לֹ֣א (3808); תִכָּרֵֽת (3772)."
+    },
+    {
+      "id": "orig.PRO.23.19",
+      "verseNumber": 19,
+      "text": "שְׁמַע־אַתָּ֣ה בְנִ֣י וַחֲכָ֑ם וְאַשֵּׁ֖ר בַּדֶּ֣רֶךְ לִבֶּֽךָ ׃ Lematy: שְׁמַע (8085); אַתָּ֣ה (859 a); בְנִ֣י (1121 a); וַחֲכָ֑ם (c/2449); וְאַשֵּׁ֖ר (c/833); בַּדֶּ֣רֶךְ (b/1870); לִבֶּֽךָ (3820 a)."
+    },
+    {
+      "id": "orig.PRO.23.20",
+      "verseNumber": 20,
+      "text": "אַל־תְּהִ֥י בְסֹֽבְאֵי־יָ֑יִן בְּזֹלֲלֵ֖י בָשָׂ֣ר לָֽמוֹ ׃ Lematy: אַל (408); תְּהִ֥י (1961); בְסֹֽבְאֵי (b/5433 a); יָ֑יִן (3196); בְּזֹלֲלֵ֖י (b/2151 b); בָשָׂ֣ר (1320); לָֽמוֹ (l)."
+    },
+    {
+      "id": "orig.PRO.23.21",
+      "verseNumber": 21,
+      "text": "כִּי־סֹבֵ֣א וְ֭זוֹלֵל יִוָּרֵ֑שׁ וּ֝קְרָעִ֗ים תַּלְבִּ֥ישׁ נוּמָֽה ׃ Lematy: כִּי (3588 a); סֹבֵ֣א (5433 a); וְ֭זוֹלֵל (c/2151 b); יִוָּרֵ֑שׁ (3423); וּ֝קְרָעִ֗ים (c/7168); תַּלְבִּ֥ישׁ (3847); נוּמָֽה (5124)."
+    },
+    {
+      "id": "orig.PRO.23.22",
+      "verseNumber": 22,
+      "text": "שְׁמַ֣ע לְ֭אָבִיךָ זֶ֣ה יְלָדֶ֑ךָ וְאַל־תָּ֝ב֗וּז כִּֽי־זָקְנָ֥ה אִמֶּֽךָ ׃ Lematy: שְׁמַ֣ע (8085); לְ֭אָבִיךָ (l/1); זֶ֣ה (2088); יְלָדֶ֑ךָ (3205); וְאַל (c/408); תָּ֝ב֗וּז (936); כִּֽי (3588 a); זָקְנָ֥ה (2204); אִמֶּֽךָ (517)."
+    },
+    {
+      "id": "orig.PRO.23.23",
+      "verseNumber": 23,
+      "text": "אֱמֶ֣ת קְ֭נֵה וְאַל־תִּמְכֹּ֑ר חָכְמָ֖ה וּמוּסָ֣ר וּבִינָֽה ׃ Lematy: אֱמֶ֣ת (571); קְ֭נֵה (7069); וְאַל (c/408); תִּמְכֹּ֑ר (4376); חָכְמָ֖ה (2451); וּמוּסָ֣ר (c/4148); וּבִינָֽה (c/998)."
+    },
+    {
+      "id": "orig.PRO.23.24",
+      "verseNumber": 24,
+      "text": "גול [qere: גִּ֣יל] יגול [qere: יָ֭גִיל] אֲבִ֣י צַדִּ֑יק יולד [qere: וְיוֹלֵ֥ד] חָ֝כָ֗ם וישמח [qere: יִשְׂמַח]־בּֽוֹ ׃ Lematy: גול [qere: גִּ֣יל] (1524 a; qere 1524 a); יגול [qere: יָ֭גִיל] (1523; qere 1523); אֲבִ֣י (1); צַדִּ֑יק (6662); יולד [qere: וְיוֹלֵ֥ד] (3205; qere c/3205); חָ֝כָ֗ם (2450); וישמח [qere: יִשְׂמַח] (c/8055; qere 8055); בּֽוֹ (b/8055)."
+    },
+    {
+      "id": "orig.PRO.23.25",
+      "verseNumber": 25,
+      "text": "יִֽשְׂמַח־אָבִ֥יךָ וְאִמֶּ֑ךָ וְ֝תָגֵ֗ל יֽוֹלַדְתֶּֽךָ ׃ Lematy: יִֽשְׂמַח (8055); אָבִ֥יךָ (1); וְאִמֶּ֑ךָ (c/517); וְ֝תָגֵ֗ל (c/1523); יֽוֹלַדְתֶּֽךָ (3205)."
+    },
+    {
+      "id": "orig.PRO.23.26",
+      "verseNumber": 26,
+      "text": "תְּנָֽה־בְנִ֣י לִבְּךָ֣ לִ֑י וְ֝עֵינֶ֗יךָ דְּרָכַ֥י תרצנה [qere: תִּצֹּֽרְנָה] ׃ Lematy: תְּנָֽה (5414); בְנִ֣י (1121 a); לִבְּךָ֣ (3820 a); לִ֑י (l); וְ֝עֵינֶ֗יךָ (c/5869 a); דְּרָכַ֥י (1870); תרצנה [qere: תִּצֹּֽרְנָה] (7521; qere 5341)."
+    },
+    {
+      "id": "orig.PRO.23.27",
+      "verseNumber": 27,
+      "text": "כִּֽי־שׁוּחָ֣ה עֲמֻקָּ֣ה זוֹנָ֑ה וּבְאֵ֥ר צָ֝רָ֗ה נָכְרִיָּֽה ׃ Lematy: כִּֽי (3588 a); שׁוּחָ֣ה (7745); עֲמֻקָּ֣ה (6013); זוֹנָ֑ה (2181); וּבְאֵ֥ר (c/875); צָ֝רָ֗ה (6862 a); נָכְרִיָּֽה (5237)."
+    },
+    {
+      "id": "orig.PRO.23.28",
+      "verseNumber": 28,
+      "text": "אַף־הִ֭יא כְּחֶ֣תֶף תֶּֽאֱרֹ֑ב וּ֝בוֹגְדִ֗ים בְּאָדָ֥ם תּוֹסִֽף ׃ Lematy: אַף (637); הִ֭יא (1931); כְּחֶ֣תֶף (k/2863); תֶּֽאֱרֹ֑ב (693); וּ֝בוֹגְדִ֗ים (c/898); בְּאָדָ֥ם (b/120); תּוֹסִֽף (3254)."
+    },
+    {
+      "id": "orig.PRO.23.29",
+      "verseNumber": 29,
+      "text": "לְמִ֨י א֥וֹי לְמִ֪י אֲב֡וֹי לְמִ֤י מדונים [qere: מִדְיָנִ֨ים] ׀ לְמִ֥י שִׂ֗יחַ לְ֭מִי פְּצָעִ֣ים חִנָּ֑ם לְ֝מִ֗י חַכְלִל֥וּת עֵינָֽיִם ׃ Lematy: לְמִ֨י (l/4310); א֥וֹי (188); לְמִ֪י (l/4310); אֲב֡וֹי (17); לְמִ֤י (l/4310); מדונים [qere: מִדְיָנִ֨ים] (4066; qere 4079); לְמִ֥י (l/4310); שִׂ֗יחַ (7879); לְ֭מִי (l/4310); פְּצָעִ֣ים (6482); חִנָּ֑ם (2600); לְ֝מִ֗י (l/4310); חַכְלִל֥וּת (2448); עֵינָֽיִם (5869 a)."
+    },
+    {
+      "id": "orig.PRO.23.30",
+      "verseNumber": 30,
+      "text": "לַֽמְאַחֲרִ֥ים עַל־הַיָּ֑יִן לַ֝בָּאִ֗ים לַחְקֹ֥ר מִמְסָֽךְ ׃ Lematy: לַֽמְאַחֲרִ֥ים (l/309); עַל (5921 a); הַיָּ֑יִן (d/3196); לַ֝בָּאִ֗ים (l/935); לַחְקֹ֥ר (l/2713); מִמְסָֽךְ (4469)."
+    },
+    {
+      "id": "orig.PRO.23.31",
+      "verseNumber": 31,
+      "text": "אַל־תֵּ֥רֶא יַיִן֮ כִּ֪י יִתְאַ֫דָּ֥ם כִּֽי־יִתֵּ֣ן בכיס [qere: בַּכּ֣וֹס] עֵינ֑וֹ יִ֝תְהַלֵּ֗ךְ בְּמֵישָׁרִֽים ׃ Lematy: אַל (408); תֵּ֥רֶא (7200); יַיִן֮ (3196); כִּ֪י (3588 a); יִתְאַ֫דָּ֥ם (119); כִּֽי (3588 a); יִתֵּ֣ן (5414); בכיס [qere: בַּכּ֣וֹס] (b/3599; qere b/3563 a); עֵינ֑וֹ (5869 a); יִ֝תְהַלֵּ֗ךְ (1980); בְּמֵישָׁרִֽים (b/4339)."
+    },
+    {
+      "id": "orig.PRO.23.32",
+      "verseNumber": 32,
+      "text": "אַ֭חֲרִיתוֹ כְּנָחָ֣שׁ יִשָּׁ֑ךְ וּֽכְצִפְעֹנִ֥י יַפְרִֽשׁ ׃ Lematy: אַ֭חֲרִיתוֹ (319); כְּנָחָ֣שׁ (k/5175); יִשָּׁ֑ךְ (5391 a); וּֽכְצִפְעֹנִ֥י (c/k/6848 b); יַפְרִֽשׁ (6567 b)."
+    },
+    {
+      "id": "orig.PRO.23.33",
+      "verseNumber": 33,
+      "text": "עֵ֭ינֶיךָ יִרְא֣וּ זָר֑וֹת וְ֝לִבְּךָ֗ יְדַבֵּ֥ר תַּהְפֻּכֽוֹת ׃ Lematy: עֵ֭ינֶיךָ (5869 a); יִרְא֣וּ (7200); זָר֑וֹת (2114 a); וְ֝לִבְּךָ֗ (c/3820 a); יְדַבֵּ֥ר (1696); תַּהְפֻּכֽוֹת (8419)."
+    },
+    {
+      "id": "orig.PRO.23.34",
+      "verseNumber": 34,
+      "text": "וְ֭הָיִיתָ כְּשֹׁכֵ֣ב בְּלֶב־יָ֑ם וּ֝כְשֹׁכֵ֗ב בְּרֹ֣אשׁ חִבֵּֽל ׃ Lematy: וְ֭הָיִיתָ (c/1961); כְּשֹׁכֵ֣ב (k/7901); בְּלֶב (b/3820 a); יָ֑ם (3220); וּ֝כְשֹׁכֵ֗ב (c/k/7901); בְּרֹ֣אשׁ (b/7218 a); חִבֵּֽל (2260)."
+    },
+    {
+      "id": "orig.PRO.23.35",
+      "verseNumber": 35,
+      "text": "הִכּ֥וּנִי בַל־חָלִיתִי֮ הֲלָמ֗וּנִי בַּל־יָ֫דָ֥עְתִּי מָתַ֥י אָקִ֑יץ א֝וֹסִ֗יף אֲבַקְשֶׁ֥נּוּ עֽוֹד ׃ Lematy: הִכּ֥וּנִי (5221); בַל (1077); חָלִיתִי֮ (2470 a); הֲלָמ֗וּנִי (1986); בַּל (1077); יָ֫דָ֥עְתִּי (3045); מָתַ֥י (4970); אָקִ֑יץ (6974); א֝וֹסִ֗יף (3254); אֲבַקְשֶׁ֥נּוּ (1245); עֽוֹד (5750)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.23",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: stół władcy → nóż przy gardle → smakołyki chlebem kłamstwa → nietrudzenie się o bogactwo → bogactwo odlatujące jak orzeł → chleb złego oka → serce gospodarza nie z gościem → kęs zwracany → uszy głupca → granica i pola sierot → mocny Odkupiciel → serce ku karceniu → rózga chłopca → dusza wybawiona od Szeolu → mądre serce syna → nerki i prawe wargi → bojaźń PANA cały dzień → przyszłość i nadzieja → słuchanie syna → wino i mięso → pijak, żarłok i łachmany → ojciec i matka → prawda kupowana, niesprzedawana → radość ojca sprawiedliwego → radość ojca i matki → serce dane ojcu → głęboki dół i wąska studnia → czajenie się jak zbójca → biada i rany bez powodu → długie siedzenie przy winie → czerwieniące się wino → wąż i żmija → dziwne rzeczy i przewrotności → serce morza i szczyt masztu → ponowne szukanie wina.\n- כי־תשב ללחום את־מושל בין תבין את־אשר לפניך ׃ (werset pierwszy) oddano „Gdy zasiądziesz, by jeść z władcą, dobrze rozpoznaj to, co jest przed tobą.” — karta decyzji.\n- ושמת שכין בלעך אם־בעל נפש אתה ׃ (werset drugi) oddano „I przyłóż nóż do swojego gardła, jeśli jesteś człowiekiem o wielkim apetycie.” — karta decyzji.\n- אל־תתאו למטעמותיו והוא לחם כזבים ׃ (werset trzeci) oddano „Nie pragnij jego smakołyków, bo są chlebem kłamstwa.” — karta decyzji.\n- אל־תיגע להעשיר מבינתך חדל ׃ (werset czwarty) oddano „Nie trudź się, by się wzbogacić; powstrzymaj się od własnego rozumowania.” — karta decyzji.\n- התעוף [qere: התעיף] עיניך בו ואיננו כי עשה יעשה־לו כנפים כנשר ועיף [qere: יעוף] השמים ׃ פ (werset piąty) oddano „Czy zwrócisz na nie swoje oczy, a już go nie ma? Bo z pewnością uczyni sobie skrzydła jak orzeł i odleci ku niebu.” — karta decyzji.\n- אל־תלחם את־לחם רע עין ואל־תתאו [qere: תתאיו] למטעמתיו ׃ (werset szósty) oddano „Nie jedz chleba człowieka o złym oku i nie pragnij jego smakołyków.” — karta decyzji.\n- כי ׀ כמו־שער בנפשו כן־הוא אכל ושתה יאמר לך ולבו בל־עמך ׃ (werset siódmy) oddano „Bo jak oblicza w swojej duszy, taki jest; mówi ci: „Jedz i pij”, lecz jego serce nie jest z tobą.” — karta decyzji.\n- פתך־אכלת תקיאנה ושחת דבריך הנעימים ׃ (werset ósmy) oddano „Kęs, który zjadłeś, zwymiotujesz i zmarnujesz swoje miłe słowa.” — karta decyzji.\n- באזני כסיל אל־תדבר כי־יבוז לשכל מליך ׃ (werset dziewiąty) oddano „Nie mów do uszu głupca, bo wzgardzi roztropnością twoich słów.” — karta decyzji.\n- אל־תסג גבול עולם ובשדי יתומים אל־תבא ׃ (werset dziesiąty) oddano „Nie przesuwaj dawnej granicy i nie wchodź na pola sierot.” — karta decyzji.\n- כי־גאלם חזק הוא־יריב את־ריבם אתך ׃ (werset jedenasty) oddano „Bo ich Odkupiciel jest mocny; On poprowadzi ich sprawę przeciw tobie.” — karta decyzji.\n- הביאה למוסר לבך ואזנך לאמרי־דעת ׃ (werset dwunasty) oddano „Skieruj swoje serce ku karceniu, a swoje ucho ku słowom poznania.” — karta decyzji.\n- אל־תמנע מנער מוסר כי־תכנו בשבט לא ימות ׃ (werset trzynasty) oddano „Nie odmawiaj chłopcu karcenia; gdy uderzysz go rózgą, nie umrze.” — karta decyzji.\n- אתה בשבט תכנו ונפשו משאול תציל ׃ (werset czternasty) oddano „Ty uderzysz go rózgą i wybawisz jego duszę od Szeolu.” — karta decyzji.\n- בני אם־חכם לבך ישמח לבי גם־אני ׃ (werset piętnasty) oddano „Synu mój, jeśli twoje serce będzie mądre, moje serce także się uraduje.” — karta decyzji.\n- ותעלזנה כליותי בדבר שפתיך מישרים ׃ (werset szesnasty) oddano „Moje nerki będą się radować, gdy twoje wargi będą mówić to, co prawe.” — karta decyzji.\n- אל־יקנא לבך בחטאים כי אם־ביראת־יהוה כל־היום ׃ (werset siedemnasty) oddano „Niech twoje serce nie zazdrości grzesznikom, lecz trwaj w bojaźni PANA przez cały dzień.” — karta decyzji.\n- כי אם־יש אחרית ותקותך לא תכרת ׃ (werset osiemnasty) oddano „Bo z pewnością jest przyszłość, a twoja nadzieja nie zostanie odcięta.” — karta decyzji.\n- שמע־אתה בני וחכם ואשר בדרך לבך ׃ (werset dziewiętnasty) oddano „Słuchaj ty, synu mój, i bądź mądry, i prowadź swoje serce drogą.” — karta decyzji.\n- אל־תהי בסבאי־יין בזללי בשר למו ׃ (werset dwudziesty) oddano „Nie bądź wśród upijających się winem, wśród obżerających się mięsem.” — karta decyzji.\n- כי־סבא וזולל יורש וקרעים תלביש נומה ׃ (werset dwudziesty pierwszy) oddano „Bo pijak i żarłok zubożeją, a ospałość okryje łachmanami.” — karta decyzji.\n- שמע לאביך זה ילדך ואל־תבוז כי־זקנה אמך ׃ (werset dwudziesty drugi) oddano „Słuchaj swojego ojca, który cię spłodził, i nie gardź swoją matką, gdy się zestarzeje.” — karta decyzji.\n- אמת קנה ואל־תמכר חכמה ומוסר ובינה ׃ (werset dwudziesty trzeci) oddano „Kupuj prawdę i nie sprzedawaj jej: mądrość, karcenie i zrozumienie.” — karta decyzji.\n- גול [qere: גיל] יגול [qere: יגיל] אבי צדיק יולד [qere: ויולד] חכם וישמח [qere: ישמח]־בו ׃ (werset dwudziesty czwarty) oddano „Ojciec sprawiedliwego będzie się wielce radował, a kto spłodził mądrego, będzie się nim cieszył.” — karta decyzji.\n- ישמח־אביך ואמך ותגל יולדתך ׃ (werset dwudziesty piąty) oddano „Niech radują się twój ojciec i twoja matka i niech cieszy się ta, która cię urodziła.” — karta decyzji.\n- תנה־בני לבך לי ועיניך דרכי תרצנה [qere: תצרנה] ׃ (werset dwudziesty szósty) oddano „Synu mój, daj mi swoje serce, a twoje oczy niech strzegą moich dróg.” — karta decyzji.\n- כי־שוחה עמקה זונה ובאר צרה נכריה ׃ (werset dwudziesty siódmy) oddano „Bo nierządnica jest głębokim dołem, a obca kobieta wąską studnią.” — karta decyzji.\n- אף־היא כחתף תארב ובוגדים באדם תוסף ׃ (werset dwudziesty ósmy) oddano „Także ona czai się jak zbójca i mnoży niewiernych wśród ludzi.” — karta decyzji.\n- למי אוי למי אבוי למי מדונים [qere: מדינים] ׀ למי שיח למי פצעים חנם למי חכללות עינים ׃ (werset dwudziesty dziewiąty) oddano „U kogo biada? U kogo lament? U kogo spory? U kogo skarga? U kogo rany bez powodu? U kogo zaczerwienienie oczu?” — karta decyzji.\n- למאחרים על־היין לבאים לחקר ממסך ׃ (werset trzydziesty) oddano „U tych, którzy długo siedzą przy winie, którzy przychodzą szukać mieszanego wina.” — karta decyzji.\n- אל־תרא יין כי יתאדם כי־יתן בכיס [qere: בכוס] עינו יתהלך במישרים ׃ (werset trzydziesty pierwszy) oddano „Nie patrz na wino, gdy się czerwieni, gdy w kielichu daje swój połysk, gdy gładko spływa.” — karta decyzji.\n- אחריתו כנחש ישך וכצפעני יפרש ׃ (werset trzydziesty drugi) oddano „W końcu ukąsi jak wąż i wypuści jad jak żmija.” — karta decyzji.\n- עיניך יראו זרות ולבך ידבר תהפכות ׃ (werset trzydziesty trzeci) oddano „Twoje oczy będą widzieć dziwne rzeczy, a twoje serce będzie mówić przewrotności.” — karta decyzji.\n- והיית כשכב בלב־ים וכשכב בראש חבל ׃ (werset trzydziesty czwarty) oddano „Będziesz jak ten, kto leży w sercu morza, i jak ten, kto leży na szczycie masztu.” — karta decyzji.\n- הכוני בל־חליתי הלמוני בל־ידעתי מתי אקיץ אוסיף אבקשנו עוד ׃ (werset trzydziesty piąty) oddano „Bili mnie, a nie czułem bólu; tłukli mnie, a nie wiedziałem. Kiedy się obudzę? Znów będę go szukał.” — karta decyzji.\n- חֶסֶד: w tym rozdziale nie występuje (lemat Strong 2617); brak osobnej karty, zasada „życzliwość” bez zastosowania w tym rozdziale.\n- אַשְׁרֵי: w tym rozdziale nie występuje (lemat Strong 835); brak osobnej karty, zasada „Szczęśliwy/Szczęśliwi” bez zastosowania w tym rozdziale.\n- Ketiw/qere התעוף / התעיף (werset piąty): Przekład za qere: „czy zwrócisz (swoje oczy)” (za qere הֲתָ֤עִיף); alternatywa: za ketiw: „czy polecą twoje oczy” — osobna karta YELLOW.\n- Ketiw/qere ועיף / יעוף (werset piąty): Przekład za qere: „odleci” (za qere יָע֥וּף); alternatywa: za ketiw: „i odleci” ze spójnikiem — osobna karta YELLOW.\n- Ketiw/qere תתאו / תתאיו (werset szósty): Przekład za qere: „nie pragnij” (za qere תִּ֝תְאָ֗יו); alternatywa: za ketiw: „nie pożądaj” — osobna karta YELLOW.\n- Ketiw/qere גול / גיל (werset dwudziesty czwarty): Przekład za qere: „wielce (radując się)” (za qere גִּ֣יל); alternatywa: za ketiw: „radując się” w innej wokalizacji — osobna karta YELLOW.\n- Ketiw/qere יגול / יגיל (werset dwudziesty czwarty): Przekład za qere: „będzie się radował” (za qere יָ֭גִיל); alternatywa: za ketiw: „uraduje się” w innej wokalizacji — osobna karta YELLOW.\n- Ketiw/qere יולד / ויולד (werset dwudziesty czwarty): Przekład za qere: „a kto spłodził” (za qere וְיוֹלֵ֥ד); alternatywa: za ketiw: „kto spłodził” bez spójnika — osobna karta YELLOW.\n- Ketiw/qere וישמח / ישמח (werset dwudziesty czwarty): Przekład za qere: „będzie się cieszył” (za qere יִשְׂמַח); alternatywa: za ketiw: „i będzie się cieszył” ze spójnikiem — osobna karta YELLOW.\n- Ketiw/qere תרצנה / תצרנה (werset dwudziesty szósty): Przekład za qere: „niech strzegą” (za qere תִּצֹּֽרְנָה); alternatywa: za ketiw: „niech mają upodobanie” — osobna karta YELLOW.\n- Ketiw/qere מדונים / מדינים (werset dwudziesty dziewiąty): Przekład za qere: „spory” (za qere מִדְיָנִ֨ים); alternatywa: za ketiw: „kłótnie” — osobna karta YELLOW.\n- Ketiw/qere בכיס / בכוס (werset trzydziesty pierwszy): Przekład za qere: „w kielichu” (za qere בַּכּ֣וֹס); alternatywa: za ketiw: „w sakiewce” — osobna karta YELLOW.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Gdy zasiądziesz, by jeść z władcą, dob… (werset pierwszy)\nPropozycja: „Gdy zasiądziesz, by jeść z władcą, dobrze rozpoznaj to, co jest przed tobą.” (rekomenduję). Alternatywa: „Gdy usiądziesz do stołu z panującym, pilnie zważaj, co masz przed sobą.”. Uzasadnienie: כי־תשב ללחום את־מושל בין תבין את־אשר לפניך ׃. Status: YELLOW.\n\n### YELLOW 2 — I przyłóż nóż do swojego gardła, jeśli… (werset drugi)\nPropozycja: „I przyłóż nóż do swojego gardła, jeśli jesteś człowiekiem o wielkim apetycie.” (rekomenduję). Alternatywa: „I przystaw nóż do gardła swego, jeśli jesteś żarłoczny.”. Uzasadnienie: ושמת שכין בלעך אם־בעל נפש אתה ׃. Status: YELLOW.\n\n### YELLOW 3 — Nie pragnij jego smakołyków, bo są chl… (werset trzeci)\nPropozycja: „Nie pragnij jego smakołyków, bo są chlebem kłamstwa.” (rekomenduję). Alternatywa: „Nie pożądaj jego przysmaków, gdyż jest to chleb zwodniczy.”. Uzasadnienie: אל־תתאו למטעמותיו והוא לחם כזבים ׃. Status: YELLOW.\n\n### YELLOW 4 — Nie trudź się, by się wzbogacić; powst… (werset czwarty)\nPropozycja: „Nie trudź się, by się wzbogacić; powstrzymaj się od własnego rozumowania.” (rekomenduję). Alternatywa: „Nie wysilaj się, aby zdobyć bogactwo; zaniechaj własnej mądrości.”. Uzasadnienie: אל־תיגע להעשיר מבינתך חדל ׃. Status: YELLOW.\n\n### YELLOW 5 — Czy zwrócisz na nie swoje oczy, a już … (werset piąty)\nPropozycja: „Czy zwrócisz na nie swoje oczy, a już go nie ma? Bo z pewnością uczyni sobie skrzydła jak orzeł i odleci ku niebu.” (rekomenduję). Alternatywa: „Ledwie spojrzysz na nie, a już zniknie; bo skrzydła sobie uczyni jak orzeł i ku niebiosom uleci.”. Uzasadnienie: התעוף [qere: התעיף] עיניך בו ואיננו כי עשה יעשה־לו כנפים כנשר ועיף [qere: יעוף] השמים ׃ פ. Status: YELLOW.\n\n### YELLOW 6 — Nie jedz chleba człowieka o złym oku i… (werset szósty)\nPropozycja: „Nie jedz chleba człowieka o złym oku i nie pragnij jego smakołyków.” (rekomenduję). Alternatywa: „Nie spożywaj chleba skąpca i nie pożądaj jego przysmaków.”. Uzasadnienie: אל־תלחם את־לחם רע עין ואל־תתאו [qere: תתאיו] למטעמתיו ׃. Status: YELLOW.\n\n### YELLOW 7 — Bo jak oblicza w swojej duszy, taki je… (werset siódmy)\nPropozycja: „Bo jak oblicza w swojej duszy, taki jest; mówi ci: „Jedz i pij”, lecz jego serce nie jest z tobą.” (rekomenduję). Alternatywa: „Bo jaki jest w zamysłach swojej duszy, taki jest; rzecze ci: „Jedz i pij”, a serce jego nie jest przy tobie.”. Uzasadnienie: כי ׀ כמו־שער בנפשו כן־הוא אכל ושתה יאמר לך ולבו בל־עמך ׃. Status: YELLOW.\n\n### YELLOW 8 — Kęs, który zjadłeś, zwymiotujesz i zma… (werset ósmy)\nPropozycja: „Kęs, który zjadłeś, zwymiotujesz i zmarnujesz swoje miłe słowa.” (rekomenduję). Alternatywa: „Kawałek, który spożyłeś, zwrócisz i utracisz swoje uprzejme słowa.”. Uzasadnienie: פתך־אכלת תקיאנה ושחת דבריך הנעימים ׃. Status: YELLOW.\n\n### YELLOW 9 — Nie mów do uszu głupca, bo wzgardzi ro… (werset dziewiąty)\nPropozycja: „Nie mów do uszu głupca, bo wzgardzi roztropnością twoich słów.” (rekomenduję). Alternatywa: „W uszy głupca nie mów, gdyż roztropnością słów twoich wzgardzi.”. Uzasadnienie: באזני כסיל אל־תדבר כי־יבוז לשכל מליך ׃. Status: YELLOW.\n\n### YELLOW 10 — Nie przesuwaj dawnej granicy i nie wch… (werset dziesiąty)\nPropozycja: „Nie przesuwaj dawnej granicy i nie wchodź na pola sierot.” (rekomenduję). Alternatywa: „Nie przesuwaj granicy odwiecznej ani na pole sierot nie wchodź.”. Uzasadnienie: אל־תסג גבול עולם ובשדי יתומים אל־תבא ׃. Status: YELLOW.\n\n### YELLOW 11 — Bo ich Odkupiciel jest mocny; On popro… (werset jedenasty)\nPropozycja: „Bo ich Odkupiciel jest mocny; On poprowadzi ich sprawę przeciw tobie.” (rekomenduję). Alternatywa: „Gdyż mocny jest ich Wybawca; On ich spór przeciw tobie poprowadzi.”. Uzasadnienie: כי־גאלם חזק הוא־יריב את־ריבם אתך ׃. Status: YELLOW.\n\n### YELLOW 12 — Skieruj swoje serce ku karceniu, a swo… (werset dwunasty)\nPropozycja: „Skieruj swoje serce ku karceniu, a swoje ucho ku słowom poznania.” (rekomenduję). Alternatywa: „Przyłóż serce swoje do karcenia, a ucho swoje do słów umiejętności.”. Uzasadnienie: הביאה למוסר לבך ואזנך לאמרי־דעת ׃. Status: YELLOW.\n\n### YELLOW 13 — Nie odmawiaj chłopcu karcenia; gdy ude… (werset trzynasty)\nPropozycja: „Nie odmawiaj chłopcu karcenia; gdy uderzysz go rózgą, nie umrze.” (rekomenduję). Alternatywa: „Nie wstrzymuj karcenia od chłopca; gdy go rózgą uderzysz, nie umrze.”. Uzasadnienie: אל־תמנע מנער מוסר כי־תכנו בשבט לא ימות ׃. Status: YELLOW.\n\n### YELLOW 14 — Ty uderzysz go rózgą i wybawisz jego d… (werset czternasty)\nPropozycja: „Ty uderzysz go rózgą i wybawisz jego duszę od Szeolu.” (rekomenduję). Alternatywa: „Ty go rózgą uderzysz, a duszę jego z Szeolu wybawisz.”. Uzasadnienie: אתה בשבט תכנו ונפשו משאול תציל ׃. Status: YELLOW.\n\n### YELLOW 15 — Synu mój, jeśli twoje serce będzie mąd… (werset piętnasty)\nPropozycja: „Synu mój, jeśli twoje serce będzie mądre, moje serce także się uraduje.” (rekomenduję). Alternatywa: „Synu mój, jeśli mądre będzie serce twoje, uraduje się też serce moje.”. Uzasadnienie: בני אם־חכם לבך ישמח לבי גם־אני ׃. Status: YELLOW.\n\n### YELLOW 16 — Moje nerki będą się radować, gdy twoje… (werset szesnasty)\nPropozycja: „Moje nerki będą się radować, gdy twoje wargi będą mówić to, co prawe.” (rekomenduję). Alternatywa: „I rozradują się nerki moje, gdy wargi twoje prawe rzeczy mówić będą.”. Uzasadnienie: ותעלזנה כליותי בדבר שפתיך מישרים ׃. Status: YELLOW.\n\n### YELLOW 17 — Niech twoje serce nie zazdrości grzesz… (werset siedemnasty)\nPropozycja: „Niech twoje serce nie zazdrości grzesznikom, lecz trwaj w bojaźni PANA przez cały dzień.” (rekomenduję). Alternatywa: „Niech serce twoje nie zazdrości grzesznikom, ale w bojaźni PANA trwaj cały dzień.”. Uzasadnienie: אל־יקנא לבך בחטאים כי אם־ביראת־יהוה כל־היום ׃. Status: YELLOW.\n\n### YELLOW 18 — Bo z pewnością jest przyszłość, a twoj… (werset osiemnasty)\nPropozycja: „Bo z pewnością jest przyszłość, a twoja nadzieja nie zostanie odcięta.” (rekomenduję). Alternatywa: „Gdyż zaprawdę jest przyszłość, a nadzieja twoja odcięta nie będzie.”. Uzasadnienie: כי אם־יש אחרית ותקותך לא תכרת ׃. Status: YELLOW.\n\n### YELLOW 19 — Słuchaj ty, synu mój, i bądź mądry, i … (werset dziewiętnasty)\nPropozycja: „Słuchaj ty, synu mój, i bądź mądry, i prowadź swoje serce drogą.” (rekomenduję). Alternatywa: „Słuchaj, synu mój, a bądź mądry i serce swoje drogą prowadź.”. Uzasadnienie: שמע־אתה בני וחכם ואשר בדרך לבך ׃. Status: YELLOW.\n\n### YELLOW 20 — Nie bądź wśród upijających się winem, … (werset dwudziesty)\nPropozycja: „Nie bądź wśród upijających się winem, wśród obżerających się mięsem.” (rekomenduję). Alternatywa: „Nie przebywaj między pijącymi wino ani między obżerającymi się mięsem.”. Uzasadnienie: אל־תהי בסבאי־יין בזללי בשר למו ׃. Status: YELLOW.\n\n### YELLOW 21 — Bo pijak i żarłok zubożeją, a ospałość… (werset dwudziesty pierwszy)\nPropozycja: „Bo pijak i żarłok zubożeją, a ospałość okryje łachmanami.” (rekomenduję). Alternatywa: „Gdyż pijak i żarłok do ubóstwa dojdą, a senność w łachmany przyodzieje.”. Uzasadnienie: כי־סבא וזולל יורש וקרעים תלביש נומה ׃. Status: YELLOW.\n\n### YELLOW 22 — Słuchaj swojego ojca, który cię spłodz… (werset dwudziesty drugi)\nPropozycja: „Słuchaj swojego ojca, który cię spłodził, i nie gardź swoją matką, gdy się zestarzeje.” (rekomenduję). Alternatywa: „Słuchaj ojca swego, który cię zrodził, a matką swoją nie gardź, gdy się zestarzeje.”. Uzasadnienie: שמע לאביך זה ילדך ואל־תבוז כי־זקנה אמך ׃. Status: YELLOW.\n\n### YELLOW 23 — Kupuj prawdę i nie sprzedawaj jej: mąd… (werset dwudziesty trzeci)\nPropozycja: „Kupuj prawdę i nie sprzedawaj jej: mądrość, karcenie i zrozumienie.” (rekomenduję). Alternatywa: „Prawdę nabywaj, a nie sprzedawaj jej; mądrość, karcenie i zrozumienie.”. Uzasadnienie: אמת קנה ואל־תמכר חכמה ומוסר ובינה ׃. Status: YELLOW.\n\n### YELLOW 24 — Ojciec sprawiedliwego będzie się wielc… (werset dwudziesty czwarty)\nPropozycja: „Ojciec sprawiedliwego będzie się wielce radował, a kto spłodził mądrego, będzie się nim cieszył.” (rekomenduję). Alternatywa: „Wielce się uraduje ojciec sprawiedliwego, a kto mądrego zrodził, nim się cieszyć będzie.”. Uzasadnienie: גול [qere: גיל] יגול [qere: יגיל] אבי צדיק יולד [qere: ויולד] חכם וישמח [qere: ישמח]־בו ׃. Status: YELLOW.\n\n### YELLOW 25 — Niech radują się twój ojciec i twoja m… (werset dwudziesty piąty)\nPropozycja: „Niech radują się twój ojciec i twoja matka i niech cieszy się ta, która cię urodziła.” (rekomenduję). Alternatywa: „Niech się raduje ojciec twój i matka twoja, niech się cieszy ta, która cię urodziła.”. Uzasadnienie: ישמח־אביך ואמך ותגל יולדתך ׃. Status: YELLOW.\n\n### YELLOW 26 — Synu mój, daj mi swoje serce, a twoje … (werset dwudziesty szósty)\nPropozycja: „Synu mój, daj mi swoje serce, a twoje oczy niech strzegą moich dróg.” (rekomenduję). Alternatywa: „Daj mi, synu mój, serce swoje, a oczy twoje niech dróg moich przestrzegają.”. Uzasadnienie: תנה־בני לבך לי ועיניך דרכי תרצנה [qere: תצרנה] ׃. Status: YELLOW.\n\n### YELLOW 27 — Bo nierządnica jest głębokim dołem, a … (werset dwudziesty siódmy)\nPropozycja: „Bo nierządnica jest głębokim dołem, a obca kobieta wąską studnią.” (rekomenduję). Alternatywa: „Gdyż głębokim dołem jest nierządnica, a wąską studnią obca kobieta.”. Uzasadnienie: כי־שוחה עמקה זונה ובאר צרה נכריה ׃. Status: YELLOW.\n\n### YELLOW 28 — Także ona czai się jak zbójca i mnoży … (werset dwudziesty ósmy)\nPropozycja: „Także ona czai się jak zbójca i mnoży niewiernych wśród ludzi.” (rekomenduję). Alternatywa: „Ona też jak zbójca się czai i niewiernych między ludźmi pomnaża.”. Uzasadnienie: אף־היא כחתף תארב ובוגדים באדם תוסף ׃. Status: YELLOW.\n\n### YELLOW 29 — U kogo biada? U kogo lament? U kogo sp… (werset dwudziesty dziewiąty)\nPropozycja: „U kogo biada? U kogo lament? U kogo spory? U kogo skarga? U kogo rany bez powodu? U kogo zaczerwienienie oczu?” (rekomenduję). Alternatywa: „Komu biada, komu lament, komu spory, komu skarga, komu rany daremne, komu czerwoność oczu?”. Uzasadnienie: למי אוי למי אבוי למי מדונים [qere: מדינים] ׀ למי שיח למי פצעים חנם למי חכללות עינים ׃. Status: YELLOW.\n\n### YELLOW 30 — U tych, którzy długo siedzą przy winie… (werset trzydziesty)\nPropozycja: „U tych, którzy długo siedzą przy winie, którzy przychodzą szukać mieszanego wina.” (rekomenduję). Alternatywa: „Tym, którzy przy winie długo bawią, którzy przychodzą szukać wina mieszanego.”. Uzasadnienie: למאחרים על־היין לבאים לחקר ממסך ׃. Status: YELLOW.\n\n### YELLOW 31 — Nie patrz na wino, gdy się czerwieni, … (werset trzydziesty pierwszy)\nPropozycja: „Nie patrz na wino, gdy się czerwieni, gdy w kielichu daje swój połysk, gdy gładko spływa.” (rekomenduję). Alternatywa: „Nie spoglądaj na wino, jak się rumieni, jak w kielichu błyszczy i jak gładko spływa.”. Uzasadnienie: אל־תרא יין כי יתאדם כי־יתן בכיס [qere: בכוס] עינו יתהלך במישרים ׃. Status: YELLOW.\n\n### YELLOW 32 — W końcu ukąsi jak wąż i wypuści jad ja… (werset trzydziesty drugi)\nPropozycja: „W końcu ukąsi jak wąż i wypuści jad jak żmija.” (rekomenduję). Alternatywa: „Na końcu jak wąż ukąsi i jak żmija jad wypuści.”. Uzasadnienie: אחריתו כנחש ישך וכצפעני יפרש ׃. Status: YELLOW.\n\n### YELLOW 33 — Twoje oczy będą widzieć dziwne rzeczy,… (werset trzydziesty trzeci)\nPropozycja: „Twoje oczy będą widzieć dziwne rzeczy, a twoje serce będzie mówić przewrotności.” (rekomenduję). Alternatywa: „Oczy twoje dziwne rzeczy widzieć będą, a serce twoje przewrotności mówić będzie.”. Uzasadnienie: עיניך יראו זרות ולבך ידבר תהפכות ׃. Status: YELLOW.\n\n### YELLOW 34 — Będziesz jak ten, kto leży w sercu mor… (werset trzydziesty czwarty)\nPropozycja: „Będziesz jak ten, kto leży w sercu morza, i jak ten, kto leży na szczycie masztu.” (rekomenduję). Alternatywa: „I będziesz jak leżący w pośrodku morza, jak leżący na wierzchu masztu.”. Uzasadnienie: והיית כשכב בלב־ים וכשכב בראש חבל ׃. Status: YELLOW.\n\n### YELLOW 35 — Bili mnie, a nie czułem bólu; tłukli m… (werset trzydziesty piąty)\nPropozycja: „Bili mnie, a nie czułem bólu; tłukli mnie, a nie wiedziałem. Kiedy się obudzę? Znów będę go szukał.” (rekomenduję). Alternatywa: „Bili mnie, a nie bolało; tłukli mnie, a nie wiedziałem. Kiedyż się obudzę? Znów go szukać będę.”. Uzasadnienie: הכוני בל־חליתי הלמוני בל־ידעתי מתי אקיץ אוסיף אבקשנו עוד ׃. Status: YELLOW.\n\n### YELLOW 36 — Ketiw/qere התעוף / התעיף (werset piąty)\nPropozycja: Przekład za qere הֲתָ֤עִיף: „czy zwrócisz (swoje oczy)” (rekomenduję). Alternatywa: za ketiw: „czy polecą twoje oczy”. Uzasadnienie: zapis ketiw התעוף i qere הֲתָ֤עִיף w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 37 — Ketiw/qere ועיף / יעוף (werset piąty)\nPropozycja: Przekład za qere יָע֥וּף: „odleci” (rekomenduję). Alternatywa: za ketiw: „i odleci” ze spójnikiem. Uzasadnienie: zapis ketiw ועיף i qere יָע֥וּף w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 38 — Ketiw/qere תתאו / תתאיו (werset szósty)\nPropozycja: Przekład za qere תִּ֝תְאָ֗יו: „nie pragnij” (rekomenduję). Alternatywa: za ketiw: „nie pożądaj”. Uzasadnienie: zapis ketiw תתאו i qere תִּ֝תְאָ֗יו w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 39 — Ketiw/qere גול / גיל (werset dwudziesty czwarty)\nPropozycja: Przekład za qere גִּ֣יל: „wielce (radując się)” (rekomenduję). Alternatywa: za ketiw: „radując się” w innej wokalizacji. Uzasadnienie: zapis ketiw גול i qere גִּ֣יל w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 40 — Ketiw/qere יגול / יגיל (werset dwudziesty czwarty)\nPropozycja: Przekład za qere יָ֭גִיל: „będzie się radował” (rekomenduję). Alternatywa: za ketiw: „uraduje się” w innej wokalizacji. Uzasadnienie: zapis ketiw יגול i qere יָ֭גִיל w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 41 — Ketiw/qere יולד / ויולד (werset dwudziesty czwarty)\nPropozycja: Przekład za qere וְיוֹלֵ֥ד: „a kto spłodził” (rekomenduję). Alternatywa: za ketiw: „kto spłodził” bez spójnika. Uzasadnienie: zapis ketiw יולד i qere וְיוֹלֵ֥ד w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 42 — Ketiw/qere וישמח / ישמח (werset dwudziesty czwarty)\nPropozycja: Przekład za qere יִשְׂמַח: „będzie się cieszył” (rekomenduję). Alternatywa: za ketiw: „i będzie się cieszył” ze spójnikiem. Uzasadnienie: zapis ketiw וישמח i qere יִשְׂמַח w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 43 — Ketiw/qere תרצנה / תצרנה (werset dwudziesty szósty)\nPropozycja: Przekład za qere תִּצֹּֽרְנָה: „niech strzegą” (rekomenduję). Alternatywa: za ketiw: „niech mają upodobanie”. Uzasadnienie: zapis ketiw תרצנה i qere תִּצֹּֽרְנָה w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 44 — Ketiw/qere מדונים / מדינים (werset dwudziesty dziewiąty)\nPropozycja: Przekład za qere מִדְיָנִ֨ים: „spory” (rekomenduję). Alternatywa: za ketiw: „kłótnie”. Uzasadnienie: zapis ketiw מדונים i qere מִדְיָנִ֨ים w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\n### YELLOW 45 — Ketiw/qere בכיס / בכוס (werset trzydziesty pierwszy)\nPropozycja: Przekład za qere בַּכּ֣וֹס: „w kielichu” (rekomenduję). Alternatywa: za ketiw: „w sakiewce”. Uzasadnienie: zapis ketiw בכיס i qere בַּכּ֣וֹס w pliku źródłowym WLC/OSHB; zasada BCC: Przekład za qere, ketiw odnotowany w warstwach Oryginał i Głębia. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere: werset piąty ketiw התעוף / qere הֲתָ֤עִיף, werset piąty ketiw ועיף / qere יָע֥וּף, werset szósty ketiw תתאו / qere תִּ֝תְאָ֗יו, werset dwudziesty czwarty ketiw גול / qere גִּ֣יל, werset dwudziesty czwarty ketiw יגול / qere יָ֭גִיל, werset dwudziesty czwarty ketiw יולד / qere וְיוֹלֵ֥ד, werset dwudziesty czwarty ketiw וישמח / qere יִשְׂמַח, werset dwudziesty szósty ketiw תרצנה / qere תִּצֹּֽרְנָה, werset dwudziesty dziewiąty ketiw מדונים / qere מִדְיָנִ֨ים, werset trzydziesty pierwszy ketiw בכיס / qere בַּכּ֣וֹס; Przekład za qere, każde z osobną kartą YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.23",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział prowadzi od stołu władcy przez granicę sierot i karcenie chłopca aż po kielich wina, który kończy się ukąszeniem węża. Pośrodku stoi bojaźń PANA przez cały dzień, prawda kupowana i niesprzedawana oraz serce syna dane ojcu.\n\nPytania: Czy przy cudzym stole zachowuję miarę? Czy nie przesuwam granicy słabszego? Czy kupuję prawdę, zamiast ją sprzedawać dla wygody?\n\nGest na dziś: zachowaj dziś miarę przy stole i przy ekranie; sprawdź jedną granicę, której nie wolno ci przesunąć kosztem słabszego.\n\nModlitwa: PANIE, naucz mnie bojaźni wobec Ciebie przez cały dzień, miłości prawdy i serca, które słucha karcenia. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
