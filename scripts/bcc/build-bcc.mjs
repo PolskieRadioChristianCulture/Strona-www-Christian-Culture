@@ -115,7 +115,7 @@ function makeBccFaqJsonLd() {
         name: 'Czym jest Biblia Christian Culture (BCC)?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Biblia Christian Culture to osobisty przekład Pisma Świętego na współczesny język polski z języków oryginalnych (hebrajskiego, aramejskiego i greki koine), prowadzony według Konstytucji Translatorskiej BCC v1.0.'
+          text: 'Biblia Christian Culture to praca zbiorowa zespołu Christian Culture: przekład Pisma Świętego na współczesny język polski z języków oryginalnych (hebrajskiego, aramejskiego i greki koine), prowadzony według Konstytucji Translatorskiej BCC v1.0. Redaktorem prowadzącym jest Cezary Rogowski. Status recenzji: pending, bez niezależnej recenzji; karty decyzji YELLOW czekają na rozstrzygnięcia redaktora prowadzącego.'
         }
       },
       {
@@ -683,6 +683,12 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
       <div class="bcc-eyebrow">Biblia Christian Culture</div>
       <h2>List miłości. Słowo prawdy.<br />Wezwanie do życia.</h2>
       <p>Czułość Ojcowskiego serca. Ostrość obosiecznego miecza. Wierność oryginałowi.</p>
+    </section>
+
+    <section class="bcc-manifest" id="autorstwo" aria-labelledby="autorstwo-heading">
+      <div class="bcc-eyebrow">Autorstwo i redakcja</div>
+      <h2 id="autorstwo-heading">Praca zbiorowa</h2>
+      <p>Biblia Christian Culture jest pracą zbiorową zespołu Christian Culture. Redaktorem prowadzącym jest Cezary Rogowski. Przekład obejmuje sześćdziesiąt sześć ksiąg i tysiąc sto osiemdziesiąt dziewięć rozdziałów. Status recenzji: pending — przekład nie przeszedł jeszcze niezależnej recenzji. Karty decyzji YELLOW czekają na rozstrzygnięcia redaktora prowadzącego.</p>
     </section>
 
     <section class="bcc-toc-section" id="spis" aria-labelledby="spis-title">
@@ -1299,6 +1305,9 @@ export function buildBccSite() {
 
   const methBody = `
     <p>Przekład powstaje z hebrajskiego, aramejskiego i greki bez przerabiania istniejących polskich tłumaczeń i bez dopisywania własnych komentarzy w tekst wersetu.</p>
+
+    <h2>Autorstwo i redakcja</h2>
+    <p>Biblia Christian Culture jest pracą zbiorową zespołu Christian Culture. Redaktorem prowadzącym jest Cezary Rogowski. Przekład obejmuje sześćdziesiąt sześć ksiąg i tysiąc sto osiemdziesiąt dziewięć rozdziałów. Status recenzji: pending — przekład nie przeszedł jeszcze niezależnej recenzji. Karty decyzji YELLOW czekają na rozstrzygnięcia redaktora prowadzącego.</p>
     <h2>Kolejność pracy</h2>
     <p>Tekst źródłowy → analiza morfologiczna i składniowa → znaczenie w kontekście i etymologia → warianty → przekład dosłowny → propozycja BCC → kontrola semantyczna i emocjonalna → niezależna recenzja → zatwierdzenie przez Prezesa Christian Culture — Cezarego Rogowskiego → publikacja z wersją i dziennikiem zmian.</p>
     <h2>Przykład metodologiczny — Apokalipsa Jana 3:15–16</h2>
