@@ -1,0 +1,569 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "2CH",
+  "slug": "2-kronik",
+  "bookName": "Druga Księga Kronik",
+  "shortRef": "2 Krn 20",
+  "chapter": 20,
+  "chapterTitle": "Druga Księga Kronik — Rozdział 20",
+  "expectedVerseCount": 37,
+  "edition": "bcc-pl",
+  "revision": "0.37.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-2CH14-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/2-kronik/20/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Najazd na Jozafata i post Judy",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Modlitwa Jozafata w domu PANA",
+      "startVerse": 5,
+      "endVerse": 13
+    },
+    {
+      "title": "Słowo Jachaziela: wojna jest Boża",
+      "startVerse": 14,
+      "endVerse": 17
+    },
+    {
+      "title": "Pokłon, chwała i śpiewacy przed uzbrojonymi",
+      "startVerse": 18,
+      "endVerse": 21
+    },
+    {
+      "title": "Zasadzki PANA, łup i Dolina Błogosławieństwa",
+      "startVerse": 22,
+      "endVerse": 26
+    },
+    {
+      "title": "Powrót do Jerozolimy i spokój królestwa",
+      "startVerse": 27,
+      "endVerse": 30
+    },
+    {
+      "title": "Podsumowanie panowania Jozafata",
+      "startVerse": 31,
+      "endVerse": 34
+    },
+    {
+      "title": "Okręty do Tarszisz i słowo Eliezera",
+      "startVerse": 35,
+      "endVerse": 37
+    }
+  ],
+  "verses": [
+    {
+      "id": "2CH.20.1",
+      "number": 1,
+      "text": "I stało się potem: synowie Moabu i synowie Ammona, a z nimi spośród Ammonitów, przyszli przeciw Jozafatowi na wojnę.",
+      "sourceRefs": [
+        "orig.2CH.20.1"
+      ]
+    },
+    {
+      "id": "2CH.20.2",
+      "number": 2,
+      "text": "Przyszli i donieśli Jozafatowi, mówiąc: Przyszło przeciw tobie wielkie mnóstwo zza morza, z Aramu; a oto są w Chasason-Tamar, to jest En-Gedi.",
+      "sourceRefs": [
+        "orig.2CH.20.2"
+      ]
+    },
+    {
+      "id": "2CH.20.3",
+      "number": 3,
+      "text": "Jozafat uląkł się i zwrócił swoją twarz, aby szukać PANA; i ogłosił post nad całą Judą.",
+      "sourceRefs": [
+        "orig.2CH.20.3"
+      ]
+    },
+    {
+      "id": "2CH.20.4",
+      "number": 4,
+      "text": "I Juda zgromadził się, aby szukać u PANA; także ze wszystkich miast Judy przyszli szukać PANA.",
+      "sourceRefs": [
+        "orig.2CH.20.4"
+      ]
+    },
+    {
+      "id": "2CH.20.5",
+      "number": 5,
+      "text": "Jozafat stanął w zgromadzeniu Judy i Jerozolimy, w domu PANA, przed nowym dziedzińcem,",
+      "sourceRefs": [
+        "orig.2CH.20.5"
+      ]
+    },
+    {
+      "id": "2CH.20.6",
+      "number": 6,
+      "text": "i rzekł: PANIE, Boże naszych ojców, czy nie Ty jesteś Bogiem w niebie? Ty panujesz nad wszystkimi królestwami narodów, a w Twojej ręce jest moc i potęga i nikt nie może ostać się przed Tobą.",
+      "sourceRefs": [
+        "orig.2CH.20.6"
+      ]
+    },
+    {
+      "id": "2CH.20.7",
+      "number": 7,
+      "text": "Czy nie Ty, nasz Boże, wypędziłeś mieszkańców tej ziemi sprzed Twojego ludu Izraela i dałeś ją potomstwu Abrahama, który Cię kochał, na wieki?",
+      "sourceRefs": [
+        "orig.2CH.20.7"
+      ]
+    },
+    {
+      "id": "2CH.20.8",
+      "number": 8,
+      "text": "I zamieszkali w niej i zbudowali w niej Tobie świątynię dla Twojego imienia, mówiąc:",
+      "sourceRefs": [
+        "orig.2CH.20.8"
+      ]
+    },
+    {
+      "id": "2CH.20.9",
+      "number": 9,
+      "text": "Jeśli przyjdzie na nas nieszczęście: miecz, sąd, zaraza i głód, staniemy przed tym domem i przed Tobą, gdyż Twoje imię jest w tym domu, i zawołamy do Ciebie z naszego ucisku, a Ty wysłuchasz i wybawisz.",
+      "sourceRefs": [
+        "orig.2CH.20.9"
+      ]
+    },
+    {
+      "id": "2CH.20.10",
+      "number": 10,
+      "text": "A teraz oto synowie Ammona, Moabu i góry Seir, którym nie pozwoliłeś Izraelowi wejść, gdy szedł z ziemi Egiptu, gdyż ominęli ich i nie wyniszczyli ich —",
+      "sourceRefs": [
+        "orig.2CH.20.10"
+      ]
+    },
+    {
+      "id": "2CH.20.11",
+      "number": 11,
+      "text": "oto oni odpłacają nam, przychodząc, aby wypędzić nas z Twojego dziedzictwa, które dałeś nam w posiadanie.",
+      "sourceRefs": [
+        "orig.2CH.20.11"
+      ]
+    },
+    {
+      "id": "2CH.20.12",
+      "number": 12,
+      "text": "Nasz Boże, czy nie osądzisz ich? Nie mamy bowiem siły przed tym wielkim mnóstwem, które przyszło przeciw nam, a my nie wiemy, co czynić, lecz nasze oczy są zwrócone ku Tobie.",
+      "sourceRefs": [
+        "orig.2CH.20.12"
+      ]
+    },
+    {
+      "id": "2CH.20.13",
+      "number": 13,
+      "text": "A cała Juda stała przed PANEM, także ich małe dzieci, ich żony i ich synowie.",
+      "sourceRefs": [
+        "orig.2CH.20.13"
+      ]
+    },
+    {
+      "id": "2CH.20.14",
+      "number": 14,
+      "text": "A Jachaziel, syn Zachariasza, syna Benajasza, syna Jeiela, syna Mattaniasza, Lewita z synów Asafa — na nim był Duch PANA pośród zgromadzenia.",
+      "sourceRefs": [
+        "orig.2CH.20.14"
+      ]
+    },
+    {
+      "id": "2CH.20.15",
+      "number": 15,
+      "text": "I rzekł: Słuchajcie, cała Judo i mieszkańcy Jerozolimy, i królu Jozafacie! Tak mówi PAN do was: Wy nie bójcie się i nie lękajcie się przed tym wielkim mnóstwem, gdyż wojna nie jest wasza, lecz Boża.",
+      "sourceRefs": [
+        "orig.2CH.20.15"
+      ]
+    },
+    {
+      "id": "2CH.20.16",
+      "number": 16,
+      "text": "Jutro zejdźcie przeciw nim. Oto wchodzą wzniesieniem Cis, a znajdziecie ich na końcu doliny, przed pustynią Jeruel.",
+      "sourceRefs": [
+        "orig.2CH.20.16"
+      ]
+    },
+    {
+      "id": "2CH.20.17",
+      "number": 17,
+      "text": "Nie wam walczyć w tej sprawie. Stańcie, stójcie i zobaczcie wybawienie PANA z wami, Judo i Jerozolimo. Nie bójcie się i nie lękajcie się; jutro wyjdźcie przed nich, a PAN będzie z wami.",
+      "sourceRefs": [
+        "orig.2CH.20.17"
+      ]
+    },
+    {
+      "id": "2CH.20.18",
+      "number": 18,
+      "text": "Jozafat pokłonił się twarzą do ziemi, a cała Juda i mieszkańcy Jerozolimy upadli przed PANEM, aby oddać pokłon PANU.",
+      "sourceRefs": [
+        "orig.2CH.20.18"
+      ]
+    },
+    {
+      "id": "2CH.20.19",
+      "number": 19,
+      "text": "I powstali Lewici z synów Kehatytów i z synów Korachitów, aby chwalić PANA, Boga Izraela, głosem wielkim, ku górze.",
+      "sourceRefs": [
+        "orig.2CH.20.19"
+      ]
+    },
+    {
+      "id": "2CH.20.20",
+      "number": 20,
+      "text": "Wstali wcześnie rano i wyszli na pustynię Tekoa; a gdy wychodzili, Jozafat stanął i rzekł: Słuchajcie mnie, Judo i mieszkańcy Jerozolimy! Wierzcie PANU, waszemu Bogu, a będziecie utwierdzeni; wierzcie Jego prorokom, a powiedzie się wam.",
+      "sourceRefs": [
+        "orig.2CH.20.20"
+      ]
+    },
+    {
+      "id": "2CH.20.21",
+      "number": 21,
+      "text": "I naradził się z ludem, i ustanowił śpiewaków dla PANA i chwalących w ozdobie świętości, gdy wychodzili przed uzbrojonymi, i mówiących: Dziękujcie PANU, gdyż na wieki Jego łaskawość.",
+      "sourceRefs": [
+        "orig.2CH.20.21"
+      ]
+    },
+    {
+      "id": "2CH.20.22",
+      "number": 22,
+      "text": "A w czasie, gdy zaczęli radosny okrzyk i chwałę, PAN zastawił zasadzki na synów Ammona, Moabu i góry Seir, którzy przyszli przeciw Judzie, i zostali pobici.",
+      "sourceRefs": [
+        "orig.2CH.20.22"
+      ]
+    },
+    {
+      "id": "2CH.20.23",
+      "number": 23,
+      "text": "Synowie Ammona i Moabu powstali przeciw mieszkańcom góry Seir, aby ich wytępić i wyniszczyć; a gdy skończyli z mieszkańcami Seiru, pomagali sobie nawzajem w zagładzie.",
+      "sourceRefs": [
+        "orig.2CH.20.23"
+      ]
+    },
+    {
+      "id": "2CH.20.24",
+      "number": 24,
+      "text": "Juda przyszedł na miejsce czatowania ku pustyni i zwrócili się ku mnóstwu, a oto trupy leżały na ziemi i nikt nie ocalał.",
+      "sourceRefs": [
+        "orig.2CH.20.24"
+      ]
+    },
+    {
+      "id": "2CH.20.25",
+      "number": 25,
+      "text": "Jozafat i jego lud przyszli, aby złupić ich łup, i znaleźli u nich w obfitości majętność, trupy i cenne naczynia; i zabrali sobie tyle, że nie mogli unieść. Byli trzy dni łupiąc łup, gdyż był wielki.",
+      "sourceRefs": [
+        "orig.2CH.20.25"
+      ]
+    },
+    {
+      "id": "2CH.20.26",
+      "number": 26,
+      "text": "Czwartego dnia zgromadzili się w Dolinie Błogosławieństwa, gdyż tam błogosławili PANA; dlatego nazwano to miejsce Doliną Błogosławieństwa aż do tego dnia.",
+      "sourceRefs": [
+        "orig.2CH.20.26"
+      ]
+    },
+    {
+      "id": "2CH.20.27",
+      "number": 27,
+      "text": "Wrócili wszyscy mężowie Judy i Jerozolimy, a Jozafat na ich czele, aby wrócić do Jerozolimy z radością, gdyż PAN uradował ich nad ich wrogami.",
+      "sourceRefs": [
+        "orig.2CH.20.27"
+      ]
+    },
+    {
+      "id": "2CH.20.28",
+      "number": 28,
+      "text": "Przyszli do Jerozolimy z harfami, lirami i trąbami, do domu PANA.",
+      "sourceRefs": [
+        "orig.2CH.20.28"
+      ]
+    },
+    {
+      "id": "2CH.20.29",
+      "number": 29,
+      "text": "I strach Boży padł na wszystkie królestwa ziem, gdy usłyszały, że PAN walczył z wrogami Izraela.",
+      "sourceRefs": [
+        "orig.2CH.20.29"
+      ]
+    },
+    {
+      "id": "2CH.20.30",
+      "number": 30,
+      "text": "Królestwo Jozafata było spokojne, a jego Bóg dał mu odpoczynek zewsząd.",
+      "sourceRefs": [
+        "orig.2CH.20.30"
+      ]
+    },
+    {
+      "id": "2CH.20.31",
+      "number": 31,
+      "text": "Jozafat panował nad Judą. Miał trzydzieści pięć lat, gdy zaczął panować, i dwadzieścia pięć lat panował w Jerozolimie, a imię jego matki: Azuba, córka Szilchiego.",
+      "sourceRefs": [
+        "orig.2CH.20.31"
+      ]
+    },
+    {
+      "id": "2CH.20.32",
+      "number": 32,
+      "text": "Chodził drogą swojego ojca Asy i nie zboczył z niej, czyniąc to, co prawe w oczach PANA.",
+      "sourceRefs": [
+        "orig.2CH.20.32"
+      ]
+    },
+    {
+      "id": "2CH.20.33",
+      "number": 33,
+      "text": "Jednak wyżyny nie zostały usunięte, a lud jeszcze nie skierował swojego serca ku Bogu swoich ojców.",
+      "sourceRefs": [
+        "orig.2CH.20.33"
+      ]
+    },
+    {
+      "id": "2CH.20.34",
+      "number": 34,
+      "text": "Pozostałe dzieje Jozafata, pierwsze i ostatnie, oto są zapisane w dziejach Jehu, syna Chananego, które włączono do Księgi Królów Izraela.",
+      "sourceRefs": [
+        "orig.2CH.20.34"
+      ]
+    },
+    {
+      "id": "2CH.20.35",
+      "number": 35,
+      "text": "Potem Jozafat, król Judy, połączył się z Achazjaszem, królem Izraela; on postępował bezbożnie.",
+      "sourceRefs": [
+        "orig.2CH.20.35"
+      ]
+    },
+    {
+      "id": "2CH.20.36",
+      "number": 36,
+      "text": "I połączył się z nim, aby zbudować okręty, by płynęły do Tarszisz, i zbudowali okręty w Esjon-Geber.",
+      "sourceRefs": [
+        "orig.2CH.20.36"
+      ]
+    },
+    {
+      "id": "2CH.20.37",
+      "number": 37,
+      "text": "Eliezer, syn Dodawasza z Mareszy, prorokował przeciw Jozafatowi, mówiąc: Ponieważ połączyłeś się z Achazjaszem, PAN rozbił twoje dzieła. I okręty się rozbiły i nie mogły płynąć do Tarszisz.",
+      "sourceRefs": [
+        "orig.2CH.20.37"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.2CH.20.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֣י אַֽחֲרֵי כֵ֡ן בָּ֣אוּ בְנֵי־ מוֹאָב֩ וּבְנֵ֨י עַמּ֜וֹן וְעִמָּהֶ֧ם ׀ מֵֽהָעַמּוֹנִ֛ים עַל־ יְהוֹשָׁפָ֖ט לַמִּלְחָמָֽה ׃ Lematy: וַיְהִ֣י (1961); אַֽחֲרֵי (310); כֵ֡ן (3651); בָּ֣אוּ (935); בְנֵי־ (1121); מוֹאָב֩ (4124); וּבְנֵ֨י (1121); עַמּ֜וֹן (5983); וְעִמָּהֶ֧ם (5973); מֵֽהָעַמּוֹנִ֛ים (5984); עַל־ (5921); יְהוֹשָׁפָ֖ט (3092); לַמִּלְחָמָֽה (4421)."
+    },
+    {
+      "id": "orig.2CH.20.2",
+      "verseNumber": 2,
+      "text": "וַיָּבֹ֗אוּ וַיַּגִּ֤ידוּ לִֽיהוֹשָׁפָט֙ לֵאמֹ֔ר בָּ֣א עָלֶ֜יךָ הָמ֥וֹן רָ֛ב מֵעֵ֥בֶר לַיָּ֖ם מֵאֲרָ֑ם וְהִנָּם֙ בְּחַֽצְצ֣וֹן תָּמָ֔ר הִ֖יא עֵ֥ין גֶּֽדִי ׃ Lematy: וַיָּבֹ֗אוּ (935); וַיַּגִּ֤ידוּ (5046); לִֽיהוֹשָׁפָט֙ (3092); לֵאמֹ֔ר (559); בָּ֣א (935); עָלֶ֜יךָ (5921); הָמ֥וֹן (1995); רָ֛ב (7227); מֵעֵ֥בֶר (5676); לַיָּ֖ם (3220); מֵאֲרָ֑ם (758); וְהִנָּם֙ (2009); בְּחַֽצְצ֣וֹן (2688); תָּמָ֔ר (2688); הִ֖יא (1931); עֵ֥ין (5872); גֶּֽדִי (5872)."
+    },
+    {
+      "id": "orig.2CH.20.3",
+      "verseNumber": 3,
+      "text": "וַיִּרָ֕א וַיִּתֵּ֧ן יְהוֹשָׁפָ֛ט אֶת־ פָּנָ֖יו לִדְר֣וֹשׁ לַיהוָ֑ה וַיִּקְרָא־ צ֖וֹם עַל־ כָּל־ יְהוּדָֽה ׃ Lematy: וַיִּרָ֕א (3372); וַיִּתֵּ֧ן (5414); יְהוֹשָׁפָ֛ט (3092); אֶת־ (853); פָּנָ֖יו (6440); לִדְר֣וֹשׁ (1875); לַיהוָ֑ה (3068); וַיִּקְרָא־ (7121); צ֖וֹם (6685); עַל־ (5921); כָּל־ (3605); יְהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.2CH.20.4",
+      "verseNumber": 4,
+      "text": "וַיִּקָּבְצ֣וּ יְהוּדָ֔ה לְבַקֵּ֖שׁ מֵֽיְהוָ֑ה גַּ֚ם מִכָּל־ עָרֵ֣י יְהוּדָ֔ה בָּ֖אוּ לְבַקֵּ֥שׁ אֶת־ יְהוָֽה ׃ Lematy: וַיִּקָּבְצ֣וּ (6908); יְהוּדָ֔ה (3063); לְבַקֵּ֖שׁ (1245); מֵֽיְהוָ֑ה (3068); גַּ֚ם (1571); מִכָּל־ (3605); עָרֵ֣י (5892); יְהוּדָ֔ה (3063); בָּ֖אוּ (935); לְבַקֵּ֥שׁ (1245); אֶת־ (853); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.20.5",
+      "verseNumber": 5,
+      "text": "וַיַּעֲמֹ֣ד יְהוֹשָׁפָ֗ט בִּקְהַ֧ל יְהוּדָ֛ה וִירוּשָׁלִַ֖ם בְּבֵ֣ית יְהוָ֑ה לִפְנֵ֖י הֶחָצֵ֥ר הַחֲדָשָֽׁה ׃ Lematy: וַיַּעֲמֹ֣ד (5975); יְהוֹשָׁפָ֗ט (3092); בִּקְהַ֧ל (6951); יְהוּדָ֛ה (3063); וִירוּשָׁלִַ֖ם (3389); בְּבֵ֣ית (1004); יְהוָ֑ה (3068); לִפְנֵ֖י (6440); הֶחָצֵ֥ר (2691); הַחֲדָשָֽׁה (2319)."
+    },
+    {
+      "id": "orig.2CH.20.6",
+      "verseNumber": 6,
+      "text": "וַיֹּאמַ֗ר יְהוָ֞ה אֱלֹהֵ֤י אֲבֹתֵ֨ינוּ֙ הֲלֹ֨א אַתָּֽה־ ה֤וּא אֱלֹהִים֙ בַּשָּׁמַ֔יִם וְאַתָּ֣ה מוֹשֵׁ֔ל בְּכֹ֖ל מַמְלְכ֣וֹת הַגּוֹיִ֑ם וּבְיָדְךָ֙ כֹּ֣חַ וּגְבוּרָ֔ה וְאֵ֥ין עִמְּךָ֖ לְהִתְיַצֵּֽב ׃ Lematy: וַיֹּאמַ֗ר (559); יְהוָ֞ה (3068); אֱלֹהֵ֤י (430); אֲבֹתֵ֨ינוּ֙ (1); הֲלֹ֨א (3808); אַתָּֽה־ (859); ה֤וּא (1931); אֱלֹהִים֙ (430); בַּשָּׁמַ֔יִם (8064); וְאַתָּ֣ה (859); מוֹשֵׁ֔ל (4910); בְּכֹ֖ל (3605); מַמְלְכ֣וֹת (4467); הַגּוֹיִ֑ם (1471); וּבְיָדְךָ֙ (3027); כֹּ֣חַ (3581); וּגְבוּרָ֔ה (1369); וְאֵ֥ין (369); עִמְּךָ֖ (5973); לְהִתְיַצֵּֽב (3320)."
+    },
+    {
+      "id": "orig.2CH.20.7",
+      "verseNumber": 7,
+      "text": "הֲלֹ֣א ׀ אַתָּ֣ה אֱלֹהֵ֗ינוּ הוֹרַ֨שְׁתָּ֙ אֶת־ יֹשְׁבֵי֙ הָאָ֣רֶץ הַזֹּ֔את מִלִּפְנֵ֖י עַמְּךָ֣ יִשְׂרָאֵ֑ל וַֽתִּתְּנָ֗הּ לְזֶ֛רַע אַבְרָהָ֥ם אֹֽהַבְךָ֖ לְעוֹלָֽם ׃ Lematy: הֲלֹ֣א (3808); אַתָּ֣ה (859); אֱלֹהֵ֗ינוּ (430); הוֹרַ֨שְׁתָּ֙ (3423); אֶת־ (853); יֹשְׁבֵי֙ (3427); הָאָ֣רֶץ (776); הַזֹּ֔את (2063); מִלִּפְנֵ֖י (6440); עַמְּךָ֣ (5971); יִשְׂרָאֵ֑ל (3478); וַֽתִּתְּנָ֗הּ (5414); לְזֶ֛רַע (2233); אַבְרָהָ֥ם (85); אֹֽהַבְךָ֖ (157); לְעוֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.2CH.20.8",
+      "verseNumber": 8,
+      "text": "וַיֵּשְׁב֖וּ־ בָ֑הּ וַיִּבְנ֨וּ לְךָ֧ ׀ בָּ֛הּ מִקְדָּ֖שׁ לְשִׁמְךָ֥ לֵאמֹֽר ׃ Lematy: וַיֵּשְׁב֖וּ־ (3427); בָ֑הּ (b); וַיִּבְנ֨וּ (1129); לְךָ֧ (l); בָּ֛הּ (b); מִקְדָּ֖שׁ (4720); לְשִׁמְךָ֥ (8034); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.2CH.20.9",
+      "verseNumber": 9,
+      "text": "אִם־ תָּב֨וֹא עָלֵ֜ינוּ רָעָ֗ה חֶרֶב֮ שְׁפוֹט֮ וְדֶ֣בֶר וְרָעָב֒ נַֽעַמְדָ֞ה לִפְנֵ֨י הַבַּ֤יִת הַזֶּה֙ וּלְפָנֶ֔יךָ כִּ֥י שִׁמְךָ֖ בַּבַּ֣יִת הַזֶּ֑ה וְנִזְעַ֥ק אֵלֶ֛יךָ מִצָּרָתֵ֖נוּ וְתִשְׁמַ֥ע וְתוֹשִֽׁיעַ ׃ Lematy: אִם־ (518); תָּב֨וֹא (935); עָלֵ֜ינוּ (5921); רָעָ֗ה (7451); חֶרֶב֮ (2719); שְׁפוֹט֮ (8196); וְדֶ֣בֶר (1698); וְרָעָב֒ (7458); נַֽעַמְדָ֞ה (5975); לִפְנֵ֨י (6440); הַבַּ֤יִת (1004); הַזֶּה֙ (2088); וּלְפָנֶ֔יךָ (6440); כִּ֥י (3588); שִׁמְךָ֖ (8034); בַּבַּ֣יִת (1004); הַזֶּ֑ה (2088); וְנִזְעַ֥ק (2199); אֵלֶ֛יךָ (413); מִצָּרָתֵ֖נוּ (6869); וְתִשְׁמַ֥ע (8085); וְתוֹשִֽׁיעַ (3467)."
+    },
+    {
+      "id": "orig.2CH.20.10",
+      "verseNumber": 10,
+      "text": "וְעַתָּ֡ה הִנֵּה֩ בְנֵֽי־ עַמּ֨וֹן וּמוֹאָ֜ב וְהַר־ שֵׂעִ֗יר אֲ֠שֶׁר לֹֽא־ נָתַ֤תָּה לְיִשְׂרָאֵל֙ לָב֣וֹא בָהֶ֔ם בְּבֹאָ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם כִּ֛י סָ֥רוּ מֵעֲלֵיהֶ֖ם וְלֹ֥א הִשְׁמִידֽוּם ׃ Lematy: וְעַתָּ֡ה (6258); הִנֵּה֩ (2009); בְנֵֽי־ (1121); עַמּ֨וֹן (5983); וּמוֹאָ֜ב (4124); וְהַר־ (2022); שֵׂעִ֗יר (8165); אֲ֠שֶׁר (834); לֹֽא־ (3808); נָתַ֤תָּה (5414); לְיִשְׂרָאֵל֙ (3478); לָב֣וֹא (935); בָהֶ֔ם (b); בְּבֹאָ֖ם (935); מֵאֶ֣רֶץ (776); מִצְרָ֑יִם (4714); כִּ֛י (3588); סָ֥רוּ (5493); מֵעֲלֵיהֶ֖ם (5921); וְלֹ֥א (3808); הִשְׁמִידֽוּם (8045)."
+    },
+    {
+      "id": "orig.2CH.20.11",
+      "verseNumber": 11,
+      "text": "וְהִ֨נֵּה־ הֵ֔ם גֹּמְלִ֖ים עָלֵ֑ינוּ לָבוֹא֙ לְגָ֣רְשֵׁ֔נוּ מִיְּרֻשָּׁתְךָ֖ אֲשֶׁ֥ר הֽוֹרַשְׁתָּֽנוּ ׃ Lematy: וְהִ֨נֵּה־ (2009); הֵ֔ם (1992); גֹּמְלִ֖ים (1580); עָלֵ֑ינוּ (5921); לָבוֹא֙ (935); לְגָ֣רְשֵׁ֔נוּ (1644); מִיְּרֻשָּׁתְךָ֖ (3425); אֲשֶׁ֥ר (834); הֽוֹרַשְׁתָּֽנוּ (3423)."
+    },
+    {
+      "id": "orig.2CH.20.12",
+      "verseNumber": 12,
+      "text": "אֱלֹהֵ֨ינוּ֙ הֲלֹ֣א תִשְׁפָּט־ בָּ֔ם כִּ֣י אֵ֥ין בָּ֨נוּ֙ כֹּ֔חַ לִ֠פְנֵי הֶהָמ֥וֹן הָרָ֛ב הַזֶּ֖ה הַבָּ֣א עָלֵ֑ינוּ וַאֲנַ֗חְנוּ לֹ֤א נֵדַע֙ מַֽה־ נַּעֲשֶׂ֔ה כִּ֥י עָלֶ֖יךָ עֵינֵֽינוּ ׃ Lematy: אֱלֹהֵ֨ינוּ֙ (430); הֲלֹ֣א (3808); תִשְׁפָּט־ (8199); בָּ֔ם (b); כִּ֣י (3588); אֵ֥ין (369); בָּ֨נוּ֙ (b); כֹּ֔חַ (3581); לִ֠פְנֵי (6440); הֶהָמ֥וֹן (1995); הָרָ֛ב (7227); הַזֶּ֖ה (2088); הַבָּ֣א (935); עָלֵ֑ינוּ (5921); וַאֲנַ֗חְנוּ (587); לֹ֤א (3808); נֵדַע֙ (3045); מַֽה־ (4100); נַּעֲשֶׂ֔ה (6213); כִּ֥י (3588); עָלֶ֖יךָ (5921); עֵינֵֽינוּ (5869)."
+    },
+    {
+      "id": "orig.2CH.20.13",
+      "verseNumber": 13,
+      "text": "וְכָ֨ל־ יְהוּדָ֔ה עֹמְדִ֖ים לִפְנֵ֣י יְהוָ֑ה גַּם־ טַפָּ֖ם נְשֵׁיהֶ֥ם וּבְנֵיהֶֽם ׃ Lematy: וְכָ֨ל־ (3605); יְהוּדָ֔ה (3063); עֹמְדִ֖ים (5975); לִפְנֵ֣י (6440); יְהוָ֑ה (3068); גַּם־ (1571); טַפָּ֖ם (2945); נְשֵׁיהֶ֥ם (802); וּבְנֵיהֶֽם (1121)."
+    },
+    {
+      "id": "orig.2CH.20.14",
+      "verseNumber": 14,
+      "text": "וְיַחֲזִיאֵ֡ל בֶּן־ זְכַרְיָ֡הוּ בֶּן־ בְּ֠נָיָה בֶּן־ יְעִיאֵ֧ל בֶּן־ מַתַּנְיָ֛ה הַלֵּוִ֖י מִן־ בְּנֵ֣י אָסָ֑ף הָיְתָ֤ה עָלָיו֙ ר֣וּחַ יְהוָ֔ה בְּת֖וֹךְ הַקָּהָֽל ׃ Lematy: וְיַחֲזִיאֵ֡ל (3166); בֶּן־ (1121); זְכַרְיָ֡הוּ (2148); בֶּן־ (1121); בְּ֠נָיָה (1141); בֶּן־ (1121); יְעִיאֵ֧ל (3273); בֶּן־ (1121); מַתַּנְיָ֛ה (4983); הַלֵּוִ֖י (3881); מִן־ (4480); בְּנֵ֣י (1121); אָסָ֑ף (623); הָיְתָ֤ה (1961); עָלָיו֙ (5921); ר֣וּחַ (7307); יְהוָ֔ה (3068); בְּת֖וֹךְ (8432); הַקָּהָֽל (6951)."
+    },
+    {
+      "id": "orig.2CH.20.15",
+      "verseNumber": 15,
+      "text": "וַיֹּ֗אמֶר הַקְשִׁ֤יבוּ כָל־ יְהוּדָה֙ וְיֹשְׁבֵ֣י יְרוּשָׁלִַ֔ם וְהַמֶּ֖לֶךְ יְהוֹשָׁפָ֑ט כֹּֽה־ אָמַ֨ר יְהוָ֜ה לָכֶ֗ם אַ֠תֶּם אַל־ תִּֽירְא֤וּ וְאַל־ תֵּחַ֨תּוּ֙ מִפְּנֵ֨י הֶהָמ֤וֹן הָרָב֙ הַזֶּ֔ה כִּ֣י לֹ֥א לָכֶ֛ם הַמִּלְחָמָ֖ה כִּ֥י לֵאלֹהִֽים ׃ Lematy: וַיֹּ֗אמֶר (559); הַקְשִׁ֤יבוּ (7181); כָל־ (3605); יְהוּדָה֙ (3063); וְיֹשְׁבֵ֣י (3427); יְרוּשָׁלִַ֔ם (3389); וְהַמֶּ֖לֶךְ (4428); יְהוֹשָׁפָ֑ט (3092); כֹּֽה־ (3541); אָמַ֨ר (559); יְהוָ֜ה (3068); לָכֶ֗ם (l); אַ֠תֶּם (859); אַל־ (408); תִּֽירְא֤וּ (3372); וְאַל־ (408); תֵּחַ֨תּוּ֙ (2865); מִפְּנֵ֨י (6440); הֶהָמ֤וֹן (1995); הָרָב֙ (7227); הַזֶּ֔ה (2088); כִּ֣י (3588); לֹ֥א (3808); לָכֶ֛ם (l); הַמִּלְחָמָ֖ה (4421); כִּ֥י (3588); לֵאלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.2CH.20.16",
+      "verseNumber": 16,
+      "text": "מָחָר֙ רְד֣וּ עֲלֵיהֶ֔ם הִנָּ֥ם עֹלִ֖ים בְּמַעֲלֵ֣ה הַצִּ֑יץ וּמְצָאתֶ֤ם אֹתָם֙ בְּס֣וֹף הַנַּ֔חַל פְּנֵ֖י מִדְבַּ֥ר יְרוּאֵֽל ׃ Lematy: מָחָר֙ (4279); רְד֣וּ (3381); עֲלֵיהֶ֔ם (5921); הִנָּ֥ם (2005); עֹלִ֖ים (5927); בְּמַעֲלֵ֣ה (4608); הַצִּ֑יץ (6732); וּמְצָאתֶ֤ם (4672); אֹתָם֙ (853); בְּס֣וֹף (5490); הַנַּ֔חַל (5158); פְּנֵ֖י (6440); מִדְבַּ֥ר (4057); יְרוּאֵֽל (3385)."
+    },
+    {
+      "id": "orig.2CH.20.17",
+      "verseNumber": 17,
+      "text": "לֹ֥א לָכֶ֖ם לְהִלָּחֵ֣ם בָּזֹ֑את הִתְיַצְּב֣וּ עִמְד֡וּ וּרְא֣וּ אֶת־ יְשׁוּעַת֩ יְהוָ֨ה עִמָּכֶ֜ם יְהוּדָ֣ה וִֽירוּשָׁלִַ֗ם אַל־ תִּֽירְאוּ֙ וְאַל־ תֵּחַ֔תּוּ מָחָר֙ צְא֣וּ לִפְנֵיהֶ֔ם וַיהוָ֖ה עִמָּכֶֽם ׃ Lematy: לֹ֥א (3808); לָכֶ֖ם (l); לְהִלָּחֵ֣ם (3898); בָּזֹ֑את (2063); הִתְיַצְּב֣וּ (3320); עִמְד֡וּ (5975); וּרְא֣וּ (7200); אֶת־ (853); יְשׁוּעַת֩ (3444); יְהוָ֨ה (3068); עִמָּכֶ֜ם (5973); יְהוּדָ֣ה (3063); וִֽירוּשָׁלִַ֗ם (3389); אַל־ (408); תִּֽירְאוּ֙ (3372); וְאַל־ (408); תֵּחַ֔תּוּ (2865); מָחָר֙ (4279); צְא֣וּ (3318); לִפְנֵיהֶ֔ם (6440); וַיהוָ֖ה (3068); עִמָּכֶֽם (5973)."
+    },
+    {
+      "id": "orig.2CH.20.18",
+      "verseNumber": 18,
+      "text": "וַיִּקֹּ֧ד יְהוֹשָׁפָ֛ט אַפַּ֖יִם אָ֑רְצָה וְכָל־ יְהוּדָ֞ה וְיֹשְׁבֵ֣י יְרוּשָׁלִַ֗ם נָֽפְלוּ֙ לִפְנֵ֣י יְהוָ֔ה לְהִֽשְׁתַּחֲוֺ֖ת לַיהוָֽה ׃ Lematy: וַיִּקֹּ֧ד (6915); יְהוֹשָׁפָ֛ט (3092); אַפַּ֖יִם (639); אָ֑רְצָה (776); וְכָל־ (3605); יְהוּדָ֞ה (3063); וְיֹשְׁבֵ֣י (3427); יְרוּשָׁלִַ֗ם (3389); נָֽפְלוּ֙ (5307); לִפְנֵ֣י (6440); יְהוָ֔ה (3068); לְהִֽשְׁתַּחֲוֺ֖ת (7812); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.20.19",
+      "verseNumber": 19,
+      "text": "וַיָּקֻ֧מוּ הַלְוִיִּ֛ם מִן־ בְּנֵ֥י הַקְּהָתִ֖ים וּמִן־ בְּנֵ֣י הַקָּרְחִ֑ים לְהַלֵּ֗ל לַיהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל בְּק֥וֹל גָּד֖וֹל לְמָֽעְלָה ׃ Lematy: וַיָּקֻ֧מוּ (6965); הַלְוִיִּ֛ם (3881); מִן־ (4480); בְּנֵ֥י (1121); הַקְּהָתִ֖ים (6956); וּמִן־ (4480); בְּנֵ֣י (1121); הַקָּרְחִ֑ים (7145); לְהַלֵּ֗ל (1984); לַיהוָה֙ (3068); אֱלֹהֵ֣י (430); יִשְׂרָאֵ֔ל (3478); בְּק֥וֹל (6963); גָּד֖וֹל (1419); לְמָֽעְלָה (4605)."
+    },
+    {
+      "id": "orig.2CH.20.20",
+      "verseNumber": 20,
+      "text": "וַיַּשְׁכִּ֣ימוּ בַבֹּ֔קֶר וַיֵּצְא֖וּ לְמִדְבַּ֣ר תְּק֑וֹעַ וּבְצֵאתָ֞ם עָמַ֣ד יְהוֹשָׁפָ֗ט וַיֹּ֨אמֶר֙ שְׁמָע֗וּנִי יְהוּדָה֙ וְיֹשְׁבֵ֣י יְרוּשָׁלִַ֔ם הַאֲמִ֜ינוּ בַּיהוָ֤ה אֱלֹהֵיכֶם֙ וְתֵ֣אָמֵ֔נוּ הַאֲמִ֥ינוּ בִנְבִיאָ֖יו וְהַצְלִֽיחוּ ׃ Lematy: וַיַּשְׁכִּ֣ימוּ (7925); בַבֹּ֔קֶר (1242); וַיֵּצְא֖וּ (3318); לְמִדְבַּ֣ר (4057); תְּק֑וֹעַ (8620); וּבְצֵאתָ֞ם (3318); עָמַ֣ד (5975); יְהוֹשָׁפָ֗ט (3092); וַיֹּ֨אמֶר֙ (559); שְׁמָע֗וּנִי (8085); יְהוּדָה֙ (3063); וְיֹשְׁבֵ֣י (3427); יְרוּשָׁלִַ֔ם (3389); הַאֲמִ֜ינוּ (539); בַּיהוָ֤ה (3068); אֱלֹהֵיכֶם֙ (430); וְתֵ֣אָמֵ֔נוּ (539); הַאֲמִ֥ינוּ (539); בִנְבִיאָ֖יו (5030); וְהַצְלִֽיחוּ (6743)."
+    },
+    {
+      "id": "orig.2CH.20.21",
+      "verseNumber": 21,
+      "text": "וַיִּוָּעַץ֙ אֶל־ הָעָ֔ם וַיַּעֲמֵ֤ד מְשֹֽׁרֲרִים֙ לַיהוָ֔ה וּֽמְהַֽלְלִ֖ים לְהַדְרַת־ קֹ֑דֶשׁ בְּצֵאת֙ לִפְנֵ֣י הֶֽחָל֔וּץ וְאֹֽמְרִים֙ הוֹד֣וּ לַיהוָ֔ה כִּ֥י לְעוֹלָ֖ם חַסְדּֽוֹ ׃ Lematy: וַיִּוָּעַץ֙ (3289); אֶל־ (413); הָעָ֔ם (5971); וַיַּעֲמֵ֤ד (5975); מְשֹֽׁרֲרִים֙ (7891); לַיהוָ֔ה (3068); וּֽמְהַֽלְלִ֖ים (1984); לְהַדְרַת־ (1927); קֹ֑דֶשׁ (6944); בְּצֵאת֙ (3318); לִפְנֵ֣י (6440); הֶֽחָל֔וּץ (2502); וְאֹֽמְרִים֙ (559); הוֹד֣וּ (3034); לַיהוָ֔ה (3068); כִּ֥י (3588); לְעוֹלָ֖ם (5769); חַסְדּֽוֹ (2617)."
+    },
+    {
+      "id": "orig.2CH.20.22",
+      "verseNumber": 22,
+      "text": "וּבְעֵת֩ הֵחֵ֨לּוּ בְרִנָּ֜ה וּתְהִלָּ֗ה נָתַ֣ן יְהוָ֣ה ׀ מְ֠אָֽרְבִים עַל־ בְּנֵ֨י עַמּ֜וֹן מוֹאָ֧ב וְהַר־ שֵׂעִ֛יר הַבָּאִ֥ים לִֽיהוּדָ֖ה וַיִּנָּגֵֽפוּ ׃ Lematy: וּבְעֵת֩ (6256); הֵחֵ֨לּוּ (2490); בְרִנָּ֜ה (7440); וּתְהִלָּ֗ה (8416); נָתַ֣ן (5414); יְהוָ֣ה (3068); מְ֠אָֽרְבִים (693); עַל־ (5921); בְּנֵ֨י (1121); עַמּ֜וֹן (5983); מוֹאָ֧ב (4124); וְהַר־ (2022); שֵׂעִ֛יר (8165); הַבָּאִ֥ים (935); לִֽיהוּדָ֖ה (3063); וַיִּנָּגֵֽפוּ (5062)."
+    },
+    {
+      "id": "orig.2CH.20.23",
+      "verseNumber": 23,
+      "text": "וַ֠יַּֽעַמְדוּ בְּנֵ֨י עַמּ֧וֹן וּמוֹאָ֛ב עַל־ יֹשְׁבֵ֥י הַר־ שֵׂעִ֖יר לְהַחֲרִ֣ים וּלְהַשְׁמִ֑יד וּכְכַלּוֹתָם֙ בְּיוֹשְׁבֵ֣י שֵׂעִ֔יר עָזְר֥וּ אִישׁ־ בְּרֵעֵ֖הוּ לְמַשְׁחִֽית ׃ Lematy: וַ֠יַּֽעַמְדוּ (5975); בְּנֵ֨י (1121); עַמּ֧וֹן (5983); וּמוֹאָ֛ב (4124); עַל־ (5921); יֹשְׁבֵ֥י (3427); הַר־ (2022); שֵׂעִ֖יר (8165); לְהַחֲרִ֣ים (2763); וּלְהַשְׁמִ֑יד (8045); וּכְכַלּוֹתָם֙ (3615); בְּיוֹשְׁבֵ֣י (3427); שֵׂעִ֔יר (8165); עָזְר֥וּ (5826); אִישׁ־ (376); בְּרֵעֵ֖הוּ (7453); לְמַשְׁחִֽית (4889)."
+    },
+    {
+      "id": "orig.2CH.20.24",
+      "verseNumber": 24,
+      "text": "וִֽיהוּדָ֛ה בָּ֥א עַל־ הַמִּצְפֶּ֖ה לַמִּדְבָּ֑ר וַיִּפְנוּ֙ אֶל־ הֶ֣הָמ֔וֹן וְהִנָּ֧ם פְּגָרִ֛ים נֹפְלִ֥ים אַ֖רְצָה וְאֵ֥ין פְּלֵיטָֽה ׃ Lematy: וִֽיהוּדָ֛ה (3063); בָּ֥א (935); עַל־ (5921); הַמִּצְפֶּ֖ה (4707); לַמִּדְבָּ֑ר (4057); וַיִּפְנוּ֙ (6437); אֶל־ (413); הֶ֣הָמ֔וֹן (1995); וְהִנָּ֧ם (2005); פְּגָרִ֛ים (6297); נֹפְלִ֥ים (5307); אַ֖רְצָה (776); וְאֵ֥ין (369); פְּלֵיטָֽה (6413)."
+    },
+    {
+      "id": "orig.2CH.20.25",
+      "verseNumber": 25,
+      "text": "וַיָּבֹ֨א יְהוֹשָׁפָ֣ט וְעַמּוֹ֮ לָבֹ֣ז אֶת־ שְׁלָלָם֒ וַיִּמְצְאוּ֩ בָהֶ֨ם לָרֹ֜ב וּרְכ֤וּשׁ וּפְגָרִים֙ וּכְלֵ֣י חֲמֻד֔וֹת וַיְנַצְּל֥וּ לָהֶ֖ם לְאֵ֣ין מַשָּׂ֑א וַיִּֽהְי֞וּ יָמִ֧ים שְׁלוֹשָׁ֛ה בֹּזְזִ֥ים אֶת־ הַשָּׁלָ֖ל כִּ֥י רַב־ הֽוּא ׃ Lematy: וַיָּבֹ֨א (935); יְהוֹשָׁפָ֣ט (3092); וְעַמּוֹ֮ (5971); לָבֹ֣ז (962); אֶת־ (853); שְׁלָלָם֒ (7998); וַיִּמְצְאוּ֩ (4672); בָהֶ֨ם (b); לָרֹ֜ב (7230); וּרְכ֤וּשׁ (7399); וּפְגָרִים֙ (6297); וּכְלֵ֣י (3627); חֲמֻד֔וֹת (2530); וַיְנַצְּל֥וּ (5337); לָהֶ֖ם (l); לְאֵ֣ין (369); מַשָּׂ֑א (4853); וַיִּֽהְי֞וּ (1961); יָמִ֧ים (3117); שְׁלוֹשָׁ֛ה (7969); בֹּזְזִ֥ים (962); אֶת־ (853); הַשָּׁלָ֖ל (7998); כִּ֥י (3588); רַב־ (7227); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.2CH.20.26",
+      "verseNumber": 26,
+      "text": "וּבַיּ֣וֹם הָרְבִעִ֗י נִקְהֲלוּ֙ לְעֵ֣מֶק בְּרָכָ֔ה כִּי־ שָׁ֖ם בֵּרֲכ֣וּ אֶת־ יְהוָ֑ה עַל־ כֵּ֡ן קָֽרְא֞וּ אֶת־ שֵׁ֨ם הַמָּק֥וֹם הַה֛וּא עֵ֥מֶק בְּרָכָ֖ה עַד־ הַיּֽוֹם ׃ Lematy: וּבַיּ֣וֹם (3117); הָרְבִעִ֗י (7243); נִקְהֲלוּ֙ (6950); לְעֵ֣מֶק (6010); בְּרָכָ֔ה (1294); כִּי־ (3588); שָׁ֖ם (8033); בֵּרֲכ֣וּ (1288); אֶת־ (853); יְהוָ֑ה (3068); עַל־ (5921); כֵּ֡ן (3651); קָֽרְא֞וּ (7121); אֶת־ (853); שֵׁ֨ם (8034); הַמָּק֥וֹם (4725); הַה֛וּא (1931); עֵ֥מֶק (6010); בְּרָכָ֖ה (1294); עַד־ (5704); הַיּֽוֹם (3117)."
+    },
+    {
+      "id": "orig.2CH.20.27",
+      "verseNumber": 27,
+      "text": "וַ֠יָּשֻׁבוּ כָּל־ אִ֨ישׁ יְהוּדָ֤ה וִֽירוּשָׁלִַ֨ם֙ וִֽיהוֹשָׁפָ֣ט בְּרֹאשָׁ֔ם לָשׁ֥וּב אֶל־ יְרוּשָׁלִַ֖ם בְּשִׂמְחָ֑ה כִּֽי־ שִׂמְּחָ֥ם יְהוָ֖ה מֵֽאוֹיְבֵיהֶֽם ׃ Lematy: וַ֠יָּשֻׁבוּ (7725); כָּל־ (3605); אִ֨ישׁ (376); יְהוּדָ֤ה (3063); וִֽירוּשָׁלִַ֨ם֙ (3389); וִֽיהוֹשָׁפָ֣ט (3092); בְּרֹאשָׁ֔ם (7218); לָשׁ֥וּב (7725); אֶל־ (413); יְרוּשָׁלִַ֖ם (3389); בְּשִׂמְחָ֑ה (8057); כִּֽי־ (3588); שִׂמְּחָ֥ם (8055); יְהוָ֖ה (3068); מֵֽאוֹיְבֵיהֶֽם (341)."
+    },
+    {
+      "id": "orig.2CH.20.28",
+      "verseNumber": 28,
+      "text": "וַיָּבֹ֨אוּ֙ יְר֣וּשָׁלִַ֔ם בִּנְבָלִ֥ים וּבְכִנֹּר֖וֹת וּבַחֲצֹצְר֑וֹת אֶל־ בֵּ֖ית יְהוָֽה ׃ Lematy: וַיָּבֹ֨אוּ֙ (935); יְר֣וּשָׁלִַ֔ם (3389); בִּנְבָלִ֥ים (5035); וּבְכִנֹּר֖וֹת (3658); וּבַחֲצֹצְר֑וֹת (2689); אֶל־ (413); בֵּ֖ית (1004); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.20.29",
+      "verseNumber": 29,
+      "text": "וַיְהִי֙ פַּ֣חַד אֱלֹהִ֔ים עַ֖ל כָּל־ מַמְלְכ֣וֹת הָאֲרָצ֑וֹת בְּשָׁמְעָ֕ם כִּ֚י נִלְחַ֣ם יְהוָ֔ה עִ֖ם אוֹיְבֵ֥י יִשְׂרָאֵֽל ׃ Lematy: וַיְהִי֙ (1961); פַּ֣חַד (6343); אֱלֹהִ֔ים (430); עַ֖ל (5921); כָּל־ (3605); מַמְלְכ֣וֹת (4467); הָאֲרָצ֑וֹת (776); בְּשָׁמְעָ֕ם (8085); כִּ֚י (3588); נִלְחַ֣ם (3898); יְהוָ֔ה (3068); עִ֖ם (5973); אוֹיְבֵ֥י (341); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.2CH.20.30",
+      "verseNumber": 30,
+      "text": "וַתִּשְׁקֹ֖ט מַלְכ֣וּת יְהוֹשָׁפָ֑ט וַיָּ֧נַֽח ל֦וֹ אֱלֹהָ֖יו מִסָּבִֽיב ׃ Lematy: וַתִּשְׁקֹ֖ט (8252); מַלְכ֣וּת (4438); יְהוֹשָׁפָ֑ט (3092); וַיָּ֧נַֽח (5117); ל֦וֹ (l); אֱלֹהָ֖יו (430); מִסָּבִֽיב (5439)."
+    },
+    {
+      "id": "orig.2CH.20.31",
+      "verseNumber": 31,
+      "text": "וַיִּמְלֹ֥ךְ יְהוֹשָׁפָ֖ט עַל־ יְהוּדָ֑ה בֶּן־ שְׁלֹשִׁים֩ וְחָמֵ֨שׁ שָׁנָ֜ה בְּמָלְכ֗וֹ וְעֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ מָלַ֣ךְ בִּֽירוּשָׁלִַ֔ם וְשֵׁ֣ם אִמּ֔וֹ עֲזוּבָ֖ה בַּת־ שִׁלְחִֽי ׃ Lematy: וַיִּמְלֹ֥ךְ (4427); יְהוֹשָׁפָ֖ט (3092); עַל־ (5921); יְהוּדָ֑ה (3063); בֶּן־ (1121); שְׁלֹשִׁים֩ (7970); וְחָמֵ֨שׁ (2568); שָׁנָ֜ה (8141); בְּמָלְכ֗וֹ (4427); וְעֶשְׂרִ֨ים (6242); וְחָמֵ֤שׁ (2568); שָׁנָה֙ (8141); מָלַ֣ךְ (4427); בִּֽירוּשָׁלִַ֔ם (3389); וְשֵׁ֣ם (8034); אִמּ֔וֹ (517); עֲזוּבָ֖ה (5806); בַּת־ (1323); שִׁלְחִֽי (7977)."
+    },
+    {
+      "id": "orig.2CH.20.32",
+      "verseNumber": 32,
+      "text": "וַיֵּ֗לֶךְ בְּדֶ֛רֶךְ אָבִ֥יו אָסָ֖א וְלֹא־ סָ֣ר מִמֶּ֑נָּה לַעֲשׂ֥וֹת הַיָּשָׁ֖ר בְּעֵינֵ֥י יְהוָֽה ׃ Lematy: וַיֵּ֗לֶךְ (3212); בְּדֶ֛רֶךְ (1870); אָבִ֥יו (1); אָסָ֖א (609); וְלֹא־ (3808); סָ֣ר (5493); מִמֶּ֑נָּה (4480); לַעֲשׂ֥וֹת (6213); הַיָּשָׁ֖ר (3477); בְּעֵינֵ֥י (5869); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2CH.20.33",
+      "verseNumber": 33,
+      "text": "אַ֥ךְ הַבָּמ֖וֹת לֹא־ סָ֑רוּ וְע֤וֹד הָעָם֙ לֹא־ הֵכִ֣ינוּ לְבָבָ֔ם לֵאלֹהֵ֖י אֲבֹתֵיהֶֽם ׃ Lematy: אַ֥ךְ (389); הַבָּמ֖וֹת (1116); לֹא־ (3808); סָ֑רוּ (5493); וְע֤וֹד (5750); הָעָם֙ (5971); לֹא־ (3808); הֵכִ֣ינוּ (3559); לְבָבָ֔ם (3824); לֵאלֹהֵ֖י (430); אֲבֹתֵיהֶֽם (1)."
+    },
+    {
+      "id": "orig.2CH.20.34",
+      "verseNumber": 34,
+      "text": "וְיֶ֨תֶר֙ דִּבְרֵ֣י יְהוֹשָׁפָ֔ט הָרִאשֹׁנִ֖ים וְהָאַחֲרֹנִ֑ים הִנָּ֣ם כְּתוּבִ֗ים בְּדִבְרֵי֙ יֵה֣וּא בֶן־ חֲנָ֔נִי אֲשֶׁ֣ר הֹֽעֲלָ֔ה עַל־ סֵ֖פֶר מַלְכֵ֥י יִשְׂרָאֵֽל ׃ Lematy: וְיֶ֨תֶר֙ (3499); דִּבְרֵ֣י (1697); יְהוֹשָׁפָ֔ט (3092); הָרִאשֹׁנִ֖ים (7223); וְהָאַחֲרֹנִ֑ים (314); הִנָּ֣ם (2005); כְּתוּבִ֗ים (3789); בְּדִבְרֵי֙ (1697); יֵה֣וּא (3058); בֶן־ (1121); חֲנָ֔נִי (2607); אֲשֶׁ֣ר (834); הֹֽעֲלָ֔ה (5927); עַל־ (5921); סֵ֖פֶר (5612); מַלְכֵ֥י (4428); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.2CH.20.35",
+      "verseNumber": 35,
+      "text": "וְאַחֲרֵי כֵ֗ן אֶתְחַבַּר֙ יְהוֹשָׁפָ֣ט מֶֽלֶךְ־ יְהוּדָ֔ה עִ֖ם אֲחַזְיָ֣ה מֶֽלֶךְ־ יִשְׂרָאֵ֑ל ה֖וּא הִרְשִׁ֥יעַ לַעֲשֽׂוֹת ׃ Lematy: וְאַחֲרֵי (310); כֵ֗ן (3651); אֶתְחַבַּר֙ (2266); יְהוֹשָׁפָ֣ט (3092); מֶֽלֶךְ־ (4428); יְהוּדָ֔ה (3063); עִ֖ם (5973); אֲחַזְיָ֣ה (274); מֶֽלֶךְ־ (4428); יִשְׂרָאֵ֑ל (3478); ה֖וּא (1931); הִרְשִׁ֥יעַ (7561); לַעֲשֽׂוֹת (6213)."
+    },
+    {
+      "id": "orig.2CH.20.36",
+      "verseNumber": 36,
+      "text": "וַיְחַבְּרֵ֣הוּ עִמּ֔וֹ לַעֲשׂ֥וֹת אֳנִיּ֖וֹת לָלֶ֣כֶת תַּרְשִׁ֑ישׁ וַיַּעֲשׂ֥וּ אֳנִיּ֖וֹת בְּעֶצְי֥וֹן גָּֽבֶר ׃ Lematy: וַיְחַבְּרֵ֣הוּ (2266); עִמּ֔וֹ (5973); לַעֲשׂ֥וֹת (6213); אֳנִיּ֖וֹת (591); לָלֶ֣כֶת (3212); תַּרְשִׁ֑ישׁ (8659); וַיַּעֲשׂ֥וּ (6213); אֳנִיּ֖וֹת (591); בְּעֶצְי֥וֹן (6100); גָּֽבֶר (6100)."
+    },
+    {
+      "id": "orig.2CH.20.37",
+      "verseNumber": 37,
+      "text": "וַיִּתְנַבֵּ֞א אֱלִיעֶ֤זֶר בֶּן־ דֹּדָוָ֨הוּ֙ מִמָּ֣רֵשָׁ֔ה עַל־ יְהוֹשָׁפָ֖ט לֵאמֹ֑ר כְּהִֽתְחַבֶּרְךָ֣ עִם־ אֲחַזְיָ֗הוּ פָּרַ֤ץ יְהוָה֙ אֶֽת־ מַעֲשֶׂ֔יךָ וַיִּשָּׁבְר֣וּ אֳנִיּ֔וֹת וְלֹ֥א עָצְר֖וּ לָלֶ֥כֶת אֶל־ תַּרְשִֽׁישׁ ׃ Lematy: וַיִּתְנַבֵּ֞א (5012); אֱלִיעֶ֤זֶר (461); בֶּן־ (1121); דֹּדָוָ֨הוּ֙ (1735); מִמָּ֣רֵשָׁ֔ה (4762); עַל־ (5921); יְהוֹשָׁפָ֖ט (3092); לֵאמֹ֑ר (559); כְּהִֽתְחַבֶּרְךָ֣ (2266); עִם־ (5973); אֲחַזְיָ֗הוּ (274); פָּרַ֤ץ (6555); יְהוָה֙ (3068); אֶֽת־ (853); מַעֲשֶׂ֔יךָ (4639); וַיִּשָּׁבְר֣וּ (7665); אֳנִיּ֔וֹת (591); וְלֹ֥א (3808); עָצְר֖וּ (6113); לָלֶ֥כֶת (3212); אֶל־ (413); תַּרְשִֽׁישׁ (8659)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.2CH.20",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: najazd Moabu, Ammona i Ammonitów → doniesienie o mnóstwie w Chasason-Tamar → lęk Jozafata i post → Juda szuka PANA → modlitwa w domu PANA → Bóg w niebie, moc w Jego ręce → ziemia dana potomstwu Abrahama → świątynia i wołanie w ucisku → odpłata Ammona, Moabu i Seiru → oczy zwrócone ku PANU → cała Juda przed PANEM → Duch PANA na Jachazielu → wojna jest Boża → wzniesienie Cis i pustynia Jeruel → stanie i wybawienie PANA → pokłon twarzą do ziemi → chwała Lewitów → pustynia Tekoa i wiara → śpiewacy w ozdobie świętości → dziękczynienie za łaskawość na wieki → zasadzki PANA → wzajemna zagłada wrogów → trupy bez ocalałego → trzy dni łupu → Dolina Błogosławieństwa → powrót z radością → harfy, liry i trąby → strach Boży na królestwach → spokojne królestwo → lata panowania i Azuba → droga Asy → wyżyny nieusunięte → dzieje w dziejach Jehu → połączenie z Achazjaszem → okręty w Esjon-Geber → słowo Eliezera i rozbite okręty.\n- ויהי אחרי כן באו בני־ מואב ובני עמון ועמהם ׀ מהעמונים על־ יהושׁפט למלחמה ׃ (werset pierwszy) oddano „I stało się potem: synowie Moabu i synowie Ammona, a z nimi spośród Ammonitów, przyszli przeciw Jozafatowi na wojnę.” — karta decyzji.\n- ויבאו ויגידו ליהושׁפט לאמר בא עליך המון רב מעבר לים מארם והנם בחצצון תמר היא עין גדי ׃ (werset drugi) oddano „Przyszli i donieśli Jozafatowi, mówiąc: Przyszło przeciw tobie wielkie mnóstwo zza morza, z Aramu; a oto są w Chasason-Tamar, to jest En-Gedi.” — karta decyzji.\n- וירא ויתן יהושׁפט את־ פניו לדרושׁ ליהוה ויקרא־ צום על־ כל־ יהודה ׃ (werset trzeci) oddano „Jozafat uląkł się i zwrócił swoją twarz, aby szukać PANA; i ogłosił post nad całą Judą.” — karta decyzji.\n- ויקבצו יהודה לבקשׁ מיהוה גם מכל־ ערי יהודה באו לבקשׁ את־ יהוה ׃ (werset czwarty) oddano „I Juda zgromadził się, aby szukać u PANA; także ze wszystkich miast Judy przyszli szukać PANA.” — karta decyzji.\n- ויעמד יהושׁפט בקהל יהודה וירושׁלם בבית יהוה לפני החצר החדשׁה ׃ (werset piąty) oddano „Jozafat stanął w zgromadzeniu Judy i Jerozolimy, w domu PANA, przed nowym dziedzińcem,” — karta decyzji.\n- ויאמר יהוה אלהי אבתינו הלא אתה־ הוא אלהים בשׁמים ואתה מושׁל בכל ממלכות הגוים ובידך כח וגבורה ואין עמך להתיצב ׃ (werset szósty) oddano „i rzekł: PANIE, Boże naszych ojców, czy nie Ty jesteś Bogiem w niebie? Ty panujesz nad wszystkimi królestwami narodów, a w Twojej ręce jest moc i potęga i nikt nie może ostać się przed Tobą.” — karta decyzji.\n- הלא ׀ אתה אלהינו הורשׁת את־ ישׁבי הארץ הזאת מלפני עמך ישׂראל ותתנה לזרע אברהם אהבך לעולם ׃ (werset siódmy) oddano „Czy nie Ty, nasz Boże, wypędziłeś mieszkańców tej ziemi sprzed Twojego ludu Izraela i dałeś ją potomstwu Abrahama, który Cię kochał, na wieki?” — karta decyzji.\n- וישׁבו־ בה ויבנו לך ׀ בה מקדשׁ לשׁמך לאמר ׃ (werset ósmy) oddano „I zamieszkali w niej i zbudowali w niej Tobie świątynię dla Twojego imienia, mówiąc:” — karta decyzji.\n- אם־ תבוא עלינו רעה חרב שׁפוט ודבר ורעב נעמדה לפני הבית הזה ולפניך כי שׁמך בבית הזה ונזעק אליך מצרתנו ותשׁמע ותושׁיע ׃ (werset dziewiąty) oddano „Jeśli przyjdzie na nas nieszczęście: miecz, sąd, zaraza i głód, staniemy przed tym domem i przed Tobą, gdyż Twoje imię jest w tym domu, i zawołamy do Ciebie z naszego ucisku, a Ty wysłuchasz i wybawisz.” — karta decyzji.\n- ועתה הנה בני־ עמון ומואב והר־ שׂעיר אשׁר לא־ נתתה לישׂראל לבוא בהם בבאם מארץ מצרים כי סרו מעליהם ולא השׁמידום ׃ (werset dziesiąty) oddano „A teraz oto synowie Ammona, Moabu i góry Seir, którym nie pozwoliłeś Izraelowi wejść, gdy szedł z ziemi Egiptu, gdyż ominęli ich i nie wyniszczyli ich —” — karta decyzji.\n- והנה־ הם גמלים עלינו לבוא לגרשׁנו מירשׁתך אשׁר הורשׁתנו ׃ (werset jedenasty) oddano „oto oni odpłacają nam, przychodząc, aby wypędzić nas z Twojego dziedzictwa, które dałeś nam w posiadanie.” — karta decyzji.\n- אלהינו הלא תשׁפט־ בם כי אין בנו כח לפני ההמון הרב הזה הבא עלינו ואנחנו לא נדע מה־ נעשׂה כי עליך עינינו ׃ (werset dwunasty) oddano „Nasz Boże, czy nie osądzisz ich? Nie mamy bowiem siły przed tym wielkim mnóstwem, które przyszło przeciw nam, a my nie wiemy, co czynić, lecz nasze oczy są zwrócone ku Tobie.” — karta decyzji.\n- וכל־ יהודה עמדים לפני יהוה גם־ טפם נשׁיהם ובניהם ׃ (werset trzynasty) oddano „A cała Juda stała przed PANEM, także ich małe dzieci, ich żony i ich synowie.” — karta decyzji.\n- ויחזיאל בן־ זכריהו בן־ בניה בן־ יעיאל בן־ מתניה הלוי מן־ בני אסף היתה עליו רוח יהוה בתוך הקהל ׃ (werset czternasty) oddano „A Jachaziel, syn Zachariasza, syna Benajasza, syna Jeiela, syna Mattaniasza, Lewita z synów Asafa — na nim był Duch PANA pośród zgromadzenia.” — karta decyzji.\n- ויאמר הקשׁיבו כל־ יהודה וישׁבי ירושׁלם והמלך יהושׁפט כה־ אמר יהוה לכם אתם אל־ תיראו ואל־ תחתו מפני ההמון הרב הזה כי לא לכם המלחמה כי לאלהים ׃ (werset piętnasty) oddano „I rzekł: Słuchajcie, cała Judo i mieszkańcy Jerozolimy, i królu Jozafacie! Tak mówi PAN do was: Wy nie bójcie się i nie lękajcie się przed tym wielkim mnóstwem, gdyż wojna nie jest wasza, lecz Boża.” — karta decyzji.\n- מחר רדו עליהם הנם עלים במעלה הציץ ומצאתם אתם בסוף הנחל פני מדבר ירואל ׃ (werset szesnasty) oddano „Jutro zejdźcie przeciw nim. Oto wchodzą wzniesieniem Cis, a znajdziecie ich na końcu doliny, przed pustynią Jeruel.” — karta decyzji.\n- לא לכם להלחם בזאת התיצבו עמדו וראו את־ ישׁועת יהוה עמכם יהודה וירושׁלם אל־ תיראו ואל־ תחתו מחר צאו לפניהם ויהוה עמכם ׃ (werset siedemnasty) oddano „Nie wam walczyć w tej sprawie. Stańcie, stójcie i zobaczcie wybawienie PANA z wami, Judo i Jerozolimo. Nie bójcie się i nie lękajcie się; jutro wyjdźcie przed nich, a PAN będzie z wami.” — karta decyzji.\n- ויקד יהושׁפט אפים ארצה וכל־ יהודה וישׁבי ירושׁלם נפלו לפני יהוה להשׁתחות ליהוה ׃ (werset osiemnasty) oddano „Jozafat pokłonił się twarzą do ziemi, a cała Juda i mieszkańcy Jerozolimy upadli przed PANEM, aby oddać pokłon PANU.” — karta decyzji.\n- ויקמו הלוים מן־ בני הקהתים ומן־ בני הקרחים להלל ליהוה אלהי ישׂראל בקול גדול למעלה ׃ (werset dziewiętnasty) oddano „I powstali Lewici z synów Kehatytów i z synów Korachitów, aby chwalić PANA, Boga Izraela, głosem wielkim, ku górze.” — karta decyzji.\n- וישׁכימו בבקר ויצאו למדבר תקוע ובצאתם עמד יהושׁפט ויאמר שׁמעוני יהודה וישׁבי ירושׁלם האמינו ביהוה אלהיכם ותאמנו האמינו בנביאיו והצליחו ׃ (werset dwudziesty) oddano „Wstali wcześnie rano i wyszli na pustynię Tekoa; a gdy wychodzili, Jozafat stanął i rzekł: Słuchajcie mnie, Judo i mieszkańcy Jerozolimy! Wierzcie PANU, waszemu Bogu, a będziecie utwierdzeni; wierzcie Jego prorokom, a powiedzie się wam.” — karta decyzji.\n- חֶסֶד w wersecie dwudziesty pierwszy: חַסְדּוֹ (lemat Strong 2617) oddano „Jego łaskawość”, odpowiednik nieujednolicony — osobna karta decyzji.\n- ויועץ אל־ העם ויעמד משׁררים ליהוה ומהללים להדרת־ קדשׁ בצאת לפני החלוץ ואמרים הודו ליהוה כי לעולם חסדו ׃ (werset dwudziesty pierwszy) oddano „I naradził się z ludem, i ustanowił śpiewaków dla PANA i chwalących w ozdobie świętości, gdy wychodzili przed uzbrojonymi, i mówiących: Dziękujcie PANU, gdyż na wieki Jego łaskawość.” — karta decyzji.\n- ובעת החלו ברנה ותהלה נתן יהוה ׀ מארבים על־ בני עמון מואב והר־ שׂעיר הבאים ליהודה וינגפו ׃ (werset dwudziesty drugi) oddano „A w czasie, gdy zaczęli radosny okrzyk i chwałę, PAN zastawił zasadzki na synów Ammona, Moabu i góry Seir, którzy przyszli przeciw Judzie, i zostali pobici.” — karta decyzji.\n- ויעמדו בני עמון ומואב על־ ישׁבי הר־ שׂעיר להחרים ולהשׁמיד וככלותם ביושׁבי שׂעיר עזרו אישׁ־ ברעהו למשׁחית ׃ (werset dwudziesty trzeci) oddano „Synowie Ammona i Moabu powstali przeciw mieszkańcom góry Seir, aby ich wytępić i wyniszczyć; a gdy skończyli z mieszkańcami Seiru, pomagali sobie nawzajem w zagładzie.” — karta decyzji.\n- ויהודה בא על־ המצפה למדבר ויפנו אל־ ההמון והנם פגרים נפלים ארצה ואין פליטה ׃ (werset dwudziesty czwarty) oddano „Juda przyszedł na miejsce czatowania ku pustyni i zwrócili się ku mnóstwu, a oto trupy leżały na ziemi i nikt nie ocalał.” — karta decyzji.\n- ויבא יהושׁפט ועמו לבז את־ שׁללם וימצאו בהם לרב ורכושׁ ופגרים וכלי חמדות וינצלו להם לאין משׂא ויהיו ימים שׁלושׁה בזזים את־ השׁלל כי רב־ הוא ׃ (werset dwudziesty piąty) oddano „Jozafat i jego lud przyszli, aby złupić ich łup, i znaleźli u nich w obfitości majętność, trupy i cenne naczynia; i zabrali sobie tyle, że nie mogli unieść. Byli trzy dni łupiąc łup, gdyż był wielki.” — karta decyzji.\n- וביום הרבעי נקהלו לעמק ברכה כי־ שׁם ברכו את־ יהוה על־ כן קראו את־ שׁם המקום ההוא עמק ברכה עד־ היום ׃ (werset dwudziesty szósty) oddano „Czwartego dnia zgromadzili się w Dolinie Błogosławieństwa, gdyż tam błogosławili PANA; dlatego nazwano to miejsce Doliną Błogosławieństwa aż do tego dnia.” — karta decyzji.\n- וישׁבו כל־ אישׁ יהודה וירושׁלם ויהושׁפט בראשׁם לשׁוב אל־ ירושׁלם בשׂמחה כי־ שׂמחם יהוה מאויביהם ׃ (werset dwudziesty siódmy) oddano „Wrócili wszyscy mężowie Judy i Jerozolimy, a Jozafat na ich czele, aby wrócić do Jerozolimy z radością, gdyż PAN uradował ich nad ich wrogami.” — karta decyzji.\n- ויבאו ירושׁלם בנבלים ובכנרות ובחצצרות אל־ בית יהוה ׃ (werset dwudziesty ósmy) oddano „Przyszli do Jerozolimy z harfami, lirami i trąbami, do domu PANA.” — karta decyzji.\n- ויהי פחד אלהים על כל־ ממלכות הארצות בשׁמעם כי נלחם יהוה עם אויבי ישׂראל ׃ (werset dwudziesty dziewiąty) oddano „I strach Boży padł na wszystkie królestwa ziem, gdy usłyszały, że PAN walczył z wrogami Izraela.” — karta decyzji.\n- ותשׁקט מלכות יהושׁפט וינח לו אלהיו מסביב ׃ (werset trzydziesty) oddano „Królestwo Jozafata było spokojne, a jego Bóg dał mu odpoczynek zewsząd.” — karta decyzji.\n- וימלך יהושׁפט על־ יהודה בן־ שׁלשׁים וחמשׁ שׁנה במלכו ועשׂרים וחמשׁ שׁנה מלך בירושׁלם ושׁם אמו עזובה בת־ שׁלחי ׃ (werset trzydziesty pierwszy) oddano „Jozafat panował nad Judą. Miał trzydzieści pięć lat, gdy zaczął panować, i dwadzieścia pięć lat panował w Jerozolimie, a imię jego matki: Azuba, córka Szilchiego.” — karta decyzji.\n- וילך בדרך אביו אסא ולא־ סר ממנה לעשׂות הישׁר בעיני יהוה ׃ (werset trzydziesty drugi) oddano „Chodził drogą swojego ojca Asy i nie zboczył z niej, czyniąc to, co prawe w oczach PANA.” — karta decyzji.\n- אך הבמות לא־ סרו ועוד העם לא־ הכינו לבבם לאלהי אבתיהם ׃ (werset trzydziesty trzeci) oddano „Jednak wyżyny nie zostały usunięte, a lud jeszcze nie skierował swojego serca ku Bogu swoich ojców.” — karta decyzji.\n- ויתר דברי יהושׁפט הראשׁנים והאחרנים הנם כתובים בדברי יהוא בן־ חנני אשׁר העלה על־ ספר מלכי ישׂראל ׃ (werset trzydziesty czwarty) oddano „Pozostałe dzieje Jozafata, pierwsze i ostatnie, oto są zapisane w dziejach Jehu, syna Chananego, które włączono do Księgi Królów Izraela.” — karta decyzji.\n- ואחרי כן אתחבר יהושׁפט מלך־ יהודה עם אחזיה מלך־ ישׂראל הוא הרשׁיע לעשׂות ׃ (werset trzydziesty piąty) oddano „Potem Jozafat, król Judy, połączył się z Achazjaszem, królem Izraela; on postępował bezbożnie.” — karta decyzji.\n- ויחברהו עמו לעשׂות אניות ללכת תרשׁישׁ ויעשׂו אניות בעציון גבר ׃ (werset trzydziesty szósty) oddano „I połączył się z nim, aby zbudować okręty, by płynęły do Tarszisz, i zbudowali okręty w Esjon-Geber.” — karta decyzji.\n- ויתנבא אליעזר בן־ דדוהו ממרשׁה על־ יהושׁפט לאמר כהתחברך עם־ אחזיהו פרץ יהוה את־ מעשׂיך וישׁברו אניות ולא עצרו ללכת אל־ תרשׁישׁ ׃ (werset trzydziesty siódmy) oddano „Eliezer, syn Dodawasza z Mareszy, prorokował przeciw Jozafatowi, mówiąc: Ponieważ połączyłeś się z Achazjaszem, PAN rozbił twoje dzieła. I okręty się rozbiły i nie mogły płynąć do Tarszisz.” — karta decyzji.\n- חֶסֶד występuje raz: werset dwudziesty pierwszy (חַסְדּוֹ, lemat Strong 2617) — osobna karta YELLOW, odpowiednik nieujednolicony. אַשְׁרֵי nie występuje w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I stało się potem: synowie Moabu… (werset pierwszy)\nPropozycja: „I stało się potem: synowie Moabu i synowie Ammona, a z nimi spośród Ammonitów, przyszli przeciw Jozafatowi na wojnę.” (rekomenduję). Alternatywa: „I stało się potem: synowie Moabu i synowie Ammona, a z nimi Ammonici, przyszli przeciw Jozafatowi na wojnę.”. Uzasadnienie: ויהי אחרי כן באו בני־ מואב ובני עמון ועמהם ׀ מהעמונים על־ יהושׁפט למלחמה ׃. Status: YELLOW.\n\n### YELLOW 2 — Przyszli i donieśli Jozafatowi, mówiąc: Przyszło… (werset drugi)\nPropozycja: „Przyszli i donieśli Jozafatowi, mówiąc: Przyszło przeciw tobie wielkie mnóstwo zza morza, z Aramu; a oto są w Chasason-Tamar, to jest En-Gedi.” (rekomenduję). Alternatywa: „Przyszli i donieśli Jozafatowi, mówiąc: Przyszło przeciw tobie wielkie mnóstwo zza morza, z Syrii; a oto są w Chasason-Tamar, to jest En-Gedi.”. Uzasadnienie: ויבאו ויגידו ליהושׁפט לאמר בא עליך המון רב מעבר לים מארם והנם בחצצון תמר היא עין גדי ׃. Status: YELLOW.\n\n### YELLOW 3 — Jozafat uląkł się i zwrócił swoją… (werset trzeci)\nPropozycja: „Jozafat uląkł się i zwrócił swoją twarz, aby szukać PANA; i ogłosił post nad całą Judą.” (rekomenduję). Alternatywa: „Jozafat uląkł się i postanowił szukać PANA; i ogłosił post w całej Judzie.”. Uzasadnienie: וירא ויתן יהושׁפט את־ פניו לדרושׁ ליהוה ויקרא־ צום על־ כל־ יהודה ׃. Status: YELLOW.\n\n### YELLOW 4 — I Juda zgromadził się, aby szukać… (werset czwarty)\nPropozycja: „I Juda zgromadził się, aby szukać u PANA; także ze wszystkich miast Judy przyszli szukać PANA.” (rekomenduję). Alternatywa: „I Juda zgromadził się, aby szukać pomocy od PANA; także ze wszystkich miast Judy przyszli szukać PANA.”. Uzasadnienie: ויקבצו יהודה לבקשׁ מיהוה גם מכל־ ערי יהודה באו לבקשׁ את־ יהוה ׃. Status: YELLOW.\n\n### YELLOW 5 — Jozafat stanął w zgromadzeniu Judy i… (werset piąty)\nPropozycja: „Jozafat stanął w zgromadzeniu Judy i Jerozolimy, w domu PANA, przed nowym dziedzińcem,” (rekomenduję). Alternatywa: „Jozafat stanął pośród zgromadzenia Judy i Jerozolimy, w domu PANA, przed nowym dziedzińcem,”. Uzasadnienie: ויעמד יהושׁפט בקהל יהודה וירושׁלם בבית יהוה לפני החצר החדשׁה ׃. Status: YELLOW.\n\n### YELLOW 6 — i rzekł: PANIE, Boże naszych ojców,… (werset szósty)\nPropozycja: „i rzekł: PANIE, Boże naszych ojców, czy nie Ty jesteś Bogiem w niebie? Ty panujesz nad wszystkimi królestwami narodów, a w Twojej ręce jest moc i potęga i nikt nie może ostać się przed Tobą.” (rekomenduję). Alternatywa: „i rzekł: PANIE, Boże naszych ojców, czy nie Ty jesteś Bogiem w niebie? Ty panujesz nad wszystkimi królestwami narodów, a w Twojej ręce jest moc i potęga i nie ma nikogo, kto mógłby stanąć przeciw Tobie.”. Uzasadnienie: ויאמר יהוה אלהי אבתינו הלא אתה־ הוא אלהים בשׁמים ואתה מושׁל בכל ממלכות הגוים ובידך כח וגבורה ואין עמך להתיצב ׃. Status: YELLOW.\n\n### YELLOW 7 — Czy nie Ty, nasz Boże, wypędziłeś… (werset siódmy)\nPropozycja: „Czy nie Ty, nasz Boże, wypędziłeś mieszkańców tej ziemi sprzed Twojego ludu Izraela i dałeś ją potomstwu Abrahama, który Cię kochał, na wieki?” (rekomenduję). Alternatywa: „Czy nie Ty, nasz Boże, wydziedziczyłeś mieszkańców tej ziemi przed Twoim ludem Izraelem i dałeś ją potomstwu Abrahama, Twojego przyjaciela, na wieki?”. Uzasadnienie: הלא ׀ אתה אלהינו הורשׁת את־ ישׁבי הארץ הזאת מלפני עמך ישׂראל ותתנה לזרע אברהם אהבך לעולם ׃. Status: YELLOW.\n\n### YELLOW 8 — I zamieszkali w niej i zbudowali… (werset ósmy)\nPropozycja: „I zamieszkali w niej i zbudowali w niej Tobie świątynię dla Twojego imienia, mówiąc:” (rekomenduję). Alternatywa: „I osiedlili się w niej i zbudowali w niej Tobie sanktuarium dla Twojego imienia, mówiąc:”. Uzasadnienie: וישׁבו־ בה ויבנו לך ׀ בה מקדשׁ לשׁמך לאמר ׃. Status: YELLOW.\n\n### YELLOW 9 — Jeśli przyjdzie na nas nieszczęście: miecz,… (werset dziewiąty)\nPropozycja: „Jeśli przyjdzie na nas nieszczęście: miecz, sąd, zaraza i głód, staniemy przed tym domem i przed Tobą, gdyż Twoje imię jest w tym domu, i zawołamy do Ciebie z naszego ucisku, a Ty wysłuchasz i wybawisz.” (rekomenduję). Alternatywa: „Jeśli przyjdzie na nas nieszczęście: miecz, kara, zaraza i głód, staniemy przed tym domem i przed Twoim obliczem, gdyż Twoje imię jest w tym domu, i zawołamy do Ciebie z naszego ucisku, a Ty wysłuchasz i ocalisz.”. Uzasadnienie: אם־ תבוא עלינו רעה חרב שׁפוט ודבר ורעב נעמדה לפני הבית הזה ולפניך כי שׁמך בבית הזה ונזעק אליך מצרתנו ותשׁמע ותושׁיע ׃. Status: YELLOW.\n\n### YELLOW 10 — A teraz oto synowie Ammona, Moabu… (werset dziesiąty)\nPropozycja: „A teraz oto synowie Ammona, Moabu i góry Seir, którym nie pozwoliłeś Izraelowi wejść, gdy szedł z ziemi Egiptu, gdyż ominęli ich i nie wyniszczyli ich —” (rekomenduję). Alternatywa: „A teraz oto synowie Ammona, Moabu i góry Seir, do których nie pozwoliłeś Izraelowi wejść, gdy szedł z ziemi Egiptu, gdyż Izrael ominął ich i ich nie wyniszczył —”. Uzasadnienie: ועתה הנה בני־ עמון ומואב והר־ שׂעיר אשׁר לא־ נתתה לישׂראל לבוא בהם בבאם מארץ מצרים כי סרו מעליהם ולא השׁמידום ׃. Status: YELLOW.\n\n### YELLOW 11 — oto oni odpłacają nam, przychodząc, aby… (werset jedenasty)\nPropozycja: „oto oni odpłacają nam, przychodząc, aby wypędzić nas z Twojego dziedzictwa, które dałeś nam w posiadanie.” (rekomenduję). Alternatywa: „oto oni odpłacają nam, przychodząc, aby nas wygnać z Twojego dziedzictwa, które dałeś nam na własność.”. Uzasadnienie: והנה־ הם גמלים עלינו לבוא לגרשׁנו מירשׁתך אשׁר הורשׁתנו ׃. Status: YELLOW.\n\n### YELLOW 12 — Nasz Boże, czy nie osądzisz ich?… (werset dwunasty)\nPropozycja: „Nasz Boże, czy nie osądzisz ich? Nie mamy bowiem siły przed tym wielkim mnóstwem, które przyszło przeciw nam, a my nie wiemy, co czynić, lecz nasze oczy są zwrócone ku Tobie.” (rekomenduję). Alternatywa: „Nasz Boże, czy nie wydasz na nich wyroku? Nie mamy bowiem siły wobec tego wielkiego mnóstwa, które przyszło przeciw nam, a my nie wiemy, co czynić, lecz na Tobie spoczywają nasze oczy.”. Uzasadnienie: אלהינו הלא תשׁפט־ בם כי אין בנו כח לפני ההמון הרב הזה הבא עלינו ואנחנו לא נדע מה־ נעשׂה כי עליך עינינו ׃. Status: YELLOW.\n\n### YELLOW 13 — A cała Juda stała przed PANEM,… (werset trzynasty)\nPropozycja: „A cała Juda stała przed PANEM, także ich małe dzieci, ich żony i ich synowie.” (rekomenduję). Alternatywa: „A cała Juda stała przed PANEM, także ich rodziny, ich żony i ich synowie.”. Uzasadnienie: וכל־ יהודה עמדים לפני יהוה גם־ טפם נשׁיהם ובניהם ׃. Status: YELLOW.\n\n### YELLOW 14 — A Jachaziel, syn Zachariasza, syna Benajasza,… (werset czternasty)\nPropozycja: „A Jachaziel, syn Zachariasza, syna Benajasza, syna Jeiela, syna Mattaniasza, Lewita z synów Asafa — na nim był Duch PANA pośród zgromadzenia.” (rekomenduję). Alternatywa: „A Jachaziel, syn Zachariasza, syna Benajasza, syna Jeiela, syna Mattaniasza, Lewita z synów Asafa — spoczął na nim Duch PANA pośród zgromadzenia.”. Uzasadnienie: ויחזיאל בן־ זכריהו בן־ בניה בן־ יעיאל בן־ מתניה הלוי מן־ בני אסף היתה עליו רוח יהוה בתוך הקהל ׃. Status: YELLOW.\n\n### YELLOW 15 — I rzekł: Słuchajcie, cała Judo i… (werset piętnasty)\nPropozycja: „I rzekł: Słuchajcie, cała Judo i mieszkańcy Jerozolimy, i królu Jozafacie! Tak mówi PAN do was: Wy nie bójcie się i nie lękajcie się przed tym wielkim mnóstwem, gdyż wojna nie jest wasza, lecz Boża.” (rekomenduję). Alternatywa: „I rzekł: Słuchajcie, cała Judo i mieszkańcy Jerozolimy, i królu Jozafacie! Tak mówi PAN do was: Wy nie bójcie się i nie trwóżcie się przed tym wielkim mnóstwem, gdyż nie wasza jest ta wojna, lecz Boża.”. Uzasadnienie: ויאמר הקשׁיבו כל־ יהודה וישׁבי ירושׁלם והמלך יהושׁפט כה־ אמר יהוה לכם אתם אל־ תיראו ואל־ תחתו מפני ההמון הרב הזה כי לא לכם המלחמה כי לאלהים ׃. Status: YELLOW.\n\n### YELLOW 16 — Jutro zejdźcie przeciw nim. Oto wchodzą… (werset szesnasty)\nPropozycja: „Jutro zejdźcie przeciw nim. Oto wchodzą wzniesieniem Cis, a znajdziecie ich na końcu doliny, przed pustynią Jeruel.” (rekomenduję). Alternatywa: „Jutro zejdźcie przeciw nim. Oto wchodzą przełęczą Cis, a znajdziecie ich u końca doliny, naprzeciw pustyni Jeruel.”. Uzasadnienie: מחר רדו עליהם הנם עלים במעלה הציץ ומצאתם אתם בסוף הנחל פני מדבר ירואל ׃. Status: YELLOW.\n\n### YELLOW 17 — Nie wam walczyć w tej sprawie.… (werset siedemnasty)\nPropozycja: „Nie wam walczyć w tej sprawie. Stańcie, stójcie i zobaczcie wybawienie PANA z wami, Judo i Jerozolimo. Nie bójcie się i nie lękajcie się; jutro wyjdźcie przed nich, a PAN będzie z wami.” (rekomenduję). Alternatywa: „Nie wy macie walczyć w tej sprawie. Stańcie, stójcie i zobaczcie wybawienie PANA dla was, Judo i Jerozolimo. Nie bójcie się i nie trwóżcie się; jutro wyjdźcie naprzeciw nich, a PAN będzie z wami.”. Uzasadnienie: לא לכם להלחם בזאת התיצבו עמדו וראו את־ ישׁועת יהוה עמכם יהודה וירושׁלם אל־ תיראו ואל־ תחתו מחר צאו לפניהם ויהוה עמכם ׃. Status: YELLOW.\n\n### YELLOW 18 — Jozafat pokłonił się twarzą do ziemi,… (werset osiemnasty)\nPropozycja: „Jozafat pokłonił się twarzą do ziemi, a cała Juda i mieszkańcy Jerozolimy upadli przed PANEM, aby oddać pokłon PANU.” (rekomenduję). Alternatywa: „Jozafat pokłonił się z twarzą ku ziemi, a cała Juda i mieszkańcy Jerozolimy upadli przed PANEM, aby pokłonić się PANU.”. Uzasadnienie: ויקד יהושׁפט אפים ארצה וכל־ יהודה וישׁבי ירושׁלם נפלו לפני יהוה להשׁתחות ליהוה ׃. Status: YELLOW.\n\n### YELLOW 19 — I powstali Lewici z synów Kehatytów… (werset dziewiętnasty)\nPropozycja: „I powstali Lewici z synów Kehatytów i z synów Korachitów, aby chwalić PANA, Boga Izraela, głosem wielkim, ku górze.” (rekomenduję). Alternatywa: „I powstali Lewici z synów Kehatytów i z synów Korachitów, aby chwalić PANA, Boga Izraela, bardzo donośnym głosem.”. Uzasadnienie: ויקמו הלוים מן־ בני הקהתים ומן־ בני הקרחים להלל ליהוה אלהי ישׂראל בקול גדול למעלה ׃. Status: YELLOW.\n\n### YELLOW 20 — Wstali wcześnie rano i wyszli na… (werset dwudziesty)\nPropozycja: „Wstali wcześnie rano i wyszli na pustynię Tekoa; a gdy wychodzili, Jozafat stanął i rzekł: Słuchajcie mnie, Judo i mieszkańcy Jerozolimy! Wierzcie PANU, waszemu Bogu, a będziecie utwierdzeni; wierzcie Jego prorokom, a powiedzie się wam.” (rekomenduję). Alternatywa: „Wstali wcześnie rano i wyszli na pustynię Tekoa; a gdy wychodzili, Jozafat stanął i rzekł: Słuchajcie mnie, Judo i mieszkańcy Jerozolimy! Ufajcie PANU, waszemu Bogu, a ostaniecie się; ufajcie Jego prorokom, a będzie się wam wiodło.”. Uzasadnienie: וישׁכימו בבקר ויצאו למדבר תקוע ובצאתם עמד יהושׁפט ויאמר שׁמעוני יהודה וישׁבי ירושׁלם האמינו ביהוה אלהיכם ותאמנו האמינו בנביאיו והצליחו ׃. Status: YELLOW.\n\n### YELLOW 21 — חֶסֶד: חַסְדּוֹ jako „Jego łaskawość” (werset dwudziesty pierwszy)\nPropozycja: „Dziękujcie PANU, gdyż na wieki Jego łaskawość” (rekomenduję). Alternatywa: „Dziękujcie PANU, gdyż Jego wierna miłość trwa na wieki” albo „Dziękujcie PANU, gdyż na wieki Jego miłosierdzie”. Uzasadnienie: כִּ֥י לְעוֹלָ֖ם חַסְדּֽוֹ — חֶסֶד (lemat Strong 2617) z sufiksem „Jego”, odpowiednik nieujednolicony, każde wystąpienie z własną kartą. Status: YELLOW.\n\n### YELLOW 22 — I naradził się z ludem, i… (werset dwudziesty pierwszy)\nPropozycja: „I naradził się z ludem, i ustanowił śpiewaków dla PANA i chwalących w ozdobie świętości, gdy wychodzili przed uzbrojonymi, i mówiących: Dziękujcie PANU, gdyż na wieki Jego łaskawość.” (rekomenduję). Alternatywa: „I naradził się z ludem, i ustanowił śpiewaków dla PANA, którzy mieli chwalić w świętej ozdobie, idąc przed strażą przednią i mówiąc: Dziękujcie PANU, gdyż Jego łaskawość trwa na wieki.”. Uzasadnienie: ויועץ אל־ העם ויעמד משׁררים ליהוה ומהללים להדרת־ קדשׁ בצאת לפני החלוץ ואמרים הודו ליהוה כי לעולם חסדו ׃. Status: YELLOW.\n\n### YELLOW 23 — A w czasie, gdy zaczęli radosny… (werset dwudziesty drugi)\nPropozycja: „A w czasie, gdy zaczęli radosny okrzyk i chwałę, PAN zastawił zasadzki na synów Ammona, Moabu i góry Seir, którzy przyszli przeciw Judzie, i zostali pobici.” (rekomenduję). Alternatywa: „A gdy tylko zaczęli radosny śpiew i chwałę, PAN postawił czyhających przeciw synom Ammona, Moabu i góry Seir, którzy przyszli przeciw Judzie, i zostali pobici.”. Uzasadnienie: ובעת החלו ברנה ותהלה נתן יהוה ׀ מארבים על־ בני עמון מואב והר־ שׂעיר הבאים ליהודה וינגפו ׃. Status: YELLOW.\n\n### YELLOW 24 — Synowie Ammona i Moabu powstali przeciw… (werset dwudziesty trzeci)\nPropozycja: „Synowie Ammona i Moabu powstali przeciw mieszkańcom góry Seir, aby ich wytępić i wyniszczyć; a gdy skończyli z mieszkańcami Seiru, pomagali sobie nawzajem w zagładzie.” (rekomenduję). Alternatywa: „Synowie Ammona i Moabu powstali przeciw mieszkańcom góry Seir, aby ich obłożyć klątwą i wyniszczyć; a gdy skończyli z mieszkańcami Seiru, pomagali jeden drugiemu ku zniszczeniu.”. Uzasadnienie: ויעמדו בני עמון ומואב על־ ישׁבי הר־ שׂעיר להחרים ולהשׁמיד וככלותם ביושׁבי שׂעיר עזרו אישׁ־ ברעהו למשׁחית ׃. Status: YELLOW.\n\n### YELLOW 25 — Juda przyszedł na miejsce czatowania ku… (werset dwudziesty czwarty)\nPropozycja: „Juda przyszedł na miejsce czatowania ku pustyni i zwrócili się ku mnóstwu, a oto trupy leżały na ziemi i nikt nie ocalał.” (rekomenduję). Alternatywa: „Juda przyszedł na wieżę strażniczą ku pustyni i zwrócili się ku mnóstwu, a oto trupy leżały na ziemi i nie było ocalałego.”. Uzasadnienie: ויהודה בא על־ המצפה למדבר ויפנו אל־ ההמון והנם פגרים נפלים ארצה ואין פליטה ׃. Status: YELLOW.\n\n### YELLOW 26 — Jozafat i jego lud przyszli, aby… (werset dwudziesty piąty)\nPropozycja: „Jozafat i jego lud przyszli, aby złupić ich łup, i znaleźli u nich w obfitości majętność, trupy i cenne naczynia; i zabrali sobie tyle, że nie mogli unieść. Byli trzy dni łupiąc łup, gdyż był wielki.” (rekomenduję). Alternatywa: „Jozafat i jego lud przyszli, aby zabrać ich łup, i znaleźli u nich mnóstwo majętności, trupów i cennych przedmiotów; i zdjęli je dla siebie ponad miarę obciążenia. Byli trzy dni zbierając łup, gdyż był wielki.”. Uzasadnienie: ויבא יהושׁפט ועמו לבז את־ שׁללם וימצאו בהם לרב ורכושׁ ופגרים וכלי חמדות וינצלו להם לאין משׂא ויהיו ימים שׁלושׁה בזזים את־ השׁלל כי רב־ הוא ׃. Status: YELLOW.\n\n### YELLOW 27 — Czwartego dnia zgromadzili się w Dolinie… (werset dwudziesty szósty)\nPropozycja: „Czwartego dnia zgromadzili się w Dolinie Błogosławieństwa, gdyż tam błogosławili PANA; dlatego nazwano to miejsce Doliną Błogosławieństwa aż do tego dnia.” (rekomenduję). Alternatywa: „Czwartego dnia zebrali się w Dolinie Błogosławieństwa, gdyż tam błogosławili PANA; dlatego nazwano to miejsce Doliną Błogosławieństwa aż do dziś.”. Uzasadnienie: וביום הרבעי נקהלו לעמק ברכה כי־ שׁם ברכו את־ יהוה על־ כן קראו את־ שׁם המקום ההוא עמק ברכה עד־ היום ׃. Status: YELLOW.\n\n### YELLOW 28 — Wrócili wszyscy mężowie Judy i Jerozolimy,… (werset dwudziesty siódmy)\nPropozycja: „Wrócili wszyscy mężowie Judy i Jerozolimy, a Jozafat na ich czele, aby wrócić do Jerozolimy z radością, gdyż PAN uradował ich nad ich wrogami.” (rekomenduję). Alternatywa: „Wrócili wszyscy mężowie Judy i Jerozolimy, a Jozafat na ich czele, do Jerozolimy z radością, gdyż PAN dał im radość z powodu ich wrogów.”. Uzasadnienie: וישׁבו כל־ אישׁ יהודה וירושׁלם ויהושׁפט בראשׁם לשׁוב אל־ ירושׁלם בשׂמחה כי־ שׂמחם יהוה מאויביהם ׃. Status: YELLOW.\n\n### YELLOW 29 — Przyszli do Jerozolimy z harfami, lirami… (werset dwudziesty ósmy)\nPropozycja: „Przyszli do Jerozolimy z harfami, lirami i trąbami, do domu PANA.” (rekomenduję). Alternatywa: „Przyszli do Jerozolimy z harfami, cytrami i trąbami, do domu PANA.”. Uzasadnienie: ויבאו ירושׁלם בנבלים ובכנרות ובחצצרות אל־ בית יהוה ׃. Status: YELLOW.\n\n### YELLOW 30 — I strach Boży padł na wszystkie… (werset dwudziesty dziewiąty)\nPropozycja: „I strach Boży padł na wszystkie królestwa ziem, gdy usłyszały, że PAN walczył z wrogami Izraela.” (rekomenduję). Alternatywa: „I strach przed Bogiem padł na wszystkie królestwa ziem, gdy usłyszały, że PAN walczył przeciw wrogom Izraela.”. Uzasadnienie: ויהי פחד אלהים על כל־ ממלכות הארצות בשׁמעם כי נלחם יהוה עם אויבי ישׂראל ׃. Status: YELLOW.\n\n### YELLOW 31 — Królestwo Jozafata było spokojne, a jego… (werset trzydziesty)\nPropozycja: „Królestwo Jozafata było spokojne, a jego Bóg dał mu odpoczynek zewsząd.” (rekomenduję). Alternatywa: „Królestwo Jozafata miało spokój, a jego Bóg dał mu wytchnienie ze wszystkich stron.”. Uzasadnienie: ותשׁקט מלכות יהושׁפט וינח לו אלהיו מסביב ׃. Status: YELLOW.\n\n### YELLOW 32 — Jozafat panował nad Judą. Miał trzydzieści… (werset trzydziesty pierwszy)\nPropozycja: „Jozafat panował nad Judą. Miał trzydzieści pięć lat, gdy zaczął panować, i dwadzieścia pięć lat panował w Jerozolimie, a imię jego matki: Azuba, córka Szilchiego.” (rekomenduję). Alternatywa: „Jozafat panował nad Judą. W wieku trzydziestu pięciu lat zaczął panować, a dwadzieścia pięć lat panował w Jerozolimie, a imię jego matki: Azuba, córka Szilchiego.”. Uzasadnienie: וימלך יהושׁפט על־ יהודה בן־ שׁלשׁים וחמשׁ שׁנה במלכו ועשׂרים וחמשׁ שׁנה מלך בירושׁלם ושׁם אמו עזובה בת־ שׁלחי ׃. Status: YELLOW.\n\n### YELLOW 33 — Chodził drogą swojego ojca Asy i… (werset trzydziesty drugi)\nPropozycja: „Chodził drogą swojego ojca Asy i nie zboczył z niej, czyniąc to, co prawe w oczach PANA.” (rekomenduję). Alternatywa: „Chodził drogą swojego ojca Asy i nie odstąpił od niej, czyniąc to, co prawe w oczach PANA.”. Uzasadnienie: וילך בדרך אביו אסא ולא־ סר ממנה לעשׂות הישׁר בעיני יהוה ׃. Status: YELLOW.\n\n### YELLOW 34 — Jednak wyżyny nie zostały usunięte, a… (werset trzydziesty trzeci)\nPropozycja: „Jednak wyżyny nie zostały usunięte, a lud jeszcze nie skierował swojego serca ku Bogu swoich ojców.” (rekomenduję). Alternatywa: „Jednak wyżyny nie zostały usunięte, a lud jeszcze nie przygotował swojego serca dla Boga swoich ojców.”. Uzasadnienie: אך הבמות לא־ סרו ועוד העם לא־ הכינו לבבם לאלהי אבתיהם ׃. Status: YELLOW.\n\n### YELLOW 35 — Pozostałe dzieje Jozafata, pierwsze i ostatnie,… (werset trzydziesty czwarty)\nPropozycja: „Pozostałe dzieje Jozafata, pierwsze i ostatnie, oto są zapisane w dziejach Jehu, syna Chananego, które włączono do Księgi Królów Izraela.” (rekomenduję). Alternatywa: „Pozostałe dzieje Jozafata, pierwsze i ostatnie, oto są zapisane w dziejach Jehu, syna Chananego, które weszły do Księgi Królów Izraela.”. Uzasadnienie: ויתר דברי יהושׁפט הראשׁנים והאחרנים הנם כתובים בדברי יהוא בן־ חנני אשׁר העלה על־ ספר מלכי ישׂראל ׃. Status: YELLOW.\n\n### YELLOW 36 — Potem Jozafat, król Judy, połączył się… (werset trzydziesty piąty)\nPropozycja: „Potem Jozafat, król Judy, połączył się z Achazjaszem, królem Izraela; on postępował bezbożnie.” (rekomenduję). Alternatywa: „Potem Jozafat, król Judy, sprzymierzył się z Achazjaszem, królem Izraela; on czynił bezbożnie.”. Uzasadnienie: ואחרי כן אתחבר יהושׁפט מלך־ יהודה עם אחזיה מלך־ ישׂראל הוא הרשׁיע לעשׂות ׃. Status: YELLOW.\n\n### YELLOW 37 — I połączył się z nim, aby… (werset trzydziesty szósty)\nPropozycja: „I połączył się z nim, aby zbudować okręty, by płynęły do Tarszisz, i zbudowali okręty w Esjon-Geber.” (rekomenduję). Alternatywa: „I sprzymierzył się z nim, aby zbudować statki, by płynęły do Tarszisz, i zbudowali statki w Esjon-Geber.”. Uzasadnienie: ויחברהו עמו לעשׂות אניות ללכת תרשׁישׁ ויעשׂו אניות בעציון גבר ׃. Status: YELLOW.\n\n### YELLOW 38 — Eliezer, syn Dodawasza z Mareszy, prorokował… (werset trzydziesty siódmy)\nPropozycja: „Eliezer, syn Dodawasza z Mareszy, prorokował przeciw Jozafatowi, mówiąc: Ponieważ połączyłeś się z Achazjaszem, PAN rozbił twoje dzieła. I okręty się rozbiły i nie mogły płynąć do Tarszisz.” (rekomenduję). Alternatywa: „Eliezer, syn Dodawasza z Mareszy, prorokował przeciw Jozafatowi, mówiąc: Ponieważ sprzymierzyłeś się z Achazjaszem, PAN zniszczył twoje dzieła. I statki się rozbiły i nie miały siły płynąć do Tarszisz.”. Uzasadnienie: ויתנבא אליעזר בן־ דדוהו ממרשׁה על־ יהושׁפט לאמר כהתחברך עם־ אחזיהו פרץ יהוה את־ מעשׂיך וישׁברו אניות ולא עצרו ללכת אל־ תרשׁישׁ ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, brak zapisów ketiw/qere w tym rozdziale."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.2CH.20",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nJuda nie wie, co czynić, lecz jego oczy są zwrócone ku PANU; śpiewacy idą przed uzbrojonymi z dziękczynieniem, zanim zobaczą wynik. Rozdział uczy stania przed PANEM z całą rodziną i ufności, że wojna należy do Boga.\n\nPytania: Czy moje oczy są zwrócone ku PANU, gdy nie wiem, co czynić? Czy dziękuję Mu przed zobaczeniem wybawienia?\n\nGest na dziś: nazwij przed PANEM jedną sprawę, w której nie masz siły, i podziękuj Mu za Jego łaskawość na wieki.\n\nModlitwa: PANIE, Boże naszych ojców, moje oczy są zwrócone ku Tobie; naucz mnie stać i oglądać Twoje wybawienie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
