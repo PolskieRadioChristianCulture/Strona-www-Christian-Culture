@@ -1,0 +1,528 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PRO",
+  "slug": "przypowiesci",
+  "bookName": "Księga Przysłów",
+  "shortRef": "Prz 14",
+  "chapter": 14,
+  "chapterTitle": "Księga Przysłów — Rozdział 14",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.48.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-PRO11-PRO20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/przypowiesci/14/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Dom, bojaźń PANA, świadek i szyderca",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Droga, serce, dom występnych i smutek",
+      "startVerse": 8,
+      "endVerse": 14
+    },
+    {
+      "title": "Prosty, mądry, porywczy i ubogi",
+      "startVerse": 15,
+      "endVerse": 20
+    },
+    {
+      "title": "Bliźni, trud, korona i bojaźń PANA",
+      "startVerse": 21,
+      "endVerse": 27
+    },
+    {
+      "title": "Król, gniew, serce i sprawiedliwość narodu",
+      "startVerse": 28,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "PRO.14.1",
+      "number": 1,
+      "text": "Mądrość kobiet buduje swój dom, a głupota burzy go własnymi rękami.",
+      "sourceRefs": [
+        "orig.PRO.14.1"
+      ]
+    },
+    {
+      "id": "PRO.14.2",
+      "number": 2,
+      "text": "Kto chodzi w swojej prawości, boi się PANA, a kto jest przewrotny na swoich drogach, gardzi Nim.",
+      "sourceRefs": [
+        "orig.PRO.14.2"
+      ]
+    },
+    {
+      "id": "PRO.14.3",
+      "number": 3,
+      "text": "W ustach głupca jest rózga pychy, a wargi mądrych strzegą ich.",
+      "sourceRefs": [
+        "orig.PRO.14.3"
+      ]
+    },
+    {
+      "id": "PRO.14.4",
+      "number": 4,
+      "text": "Gdzie nie ma bydła, żłób jest czysty, a obfity plon jest w sile wołu.",
+      "sourceRefs": [
+        "orig.PRO.14.4"
+      ]
+    },
+    {
+      "id": "PRO.14.5",
+      "number": 5,
+      "text": "Wierny świadek nie kłamie, a świadek kłamstwa wypowiada kłamstwa.",
+      "sourceRefs": [
+        "orig.PRO.14.5"
+      ]
+    },
+    {
+      "id": "PRO.14.6",
+      "number": 6,
+      "text": "Szyderca szuka mądrości, a jej nie ma; poznanie jest łatwe dla roztropnego.",
+      "sourceRefs": [
+        "orig.PRO.14.6"
+      ]
+    },
+    {
+      "id": "PRO.14.7",
+      "number": 7,
+      "text": "Odejdź sprzed oblicza głupca, bo nie poznasz warg poznania.",
+      "sourceRefs": [
+        "orig.PRO.14.7"
+      ]
+    },
+    {
+      "id": "PRO.14.8",
+      "number": 8,
+      "text": "Mądrością roztropnego jest rozumienie swojej drogi, a głupotą głupców jest zwodzenie.",
+      "sourceRefs": [
+        "orig.PRO.14.8"
+      ]
+    },
+    {
+      "id": "PRO.14.9",
+      "number": 9,
+      "text": "Głupcy szydzą z winy, a między prawymi jest upodobanie.",
+      "sourceRefs": [
+        "orig.PRO.14.9"
+      ]
+    },
+    {
+      "id": "PRO.14.10",
+      "number": 10,
+      "text": "Serce zna gorycz swojej duszy, a obcy nie wmiesza się w jego radość.",
+      "sourceRefs": [
+        "orig.PRO.14.10"
+      ]
+    },
+    {
+      "id": "PRO.14.11",
+      "number": 11,
+      "text": "Dom występnych będzie zniszczony, a namiot prawych zakwitnie.",
+      "sourceRefs": [
+        "orig.PRO.14.11"
+      ]
+    },
+    {
+      "id": "PRO.14.12",
+      "number": 12,
+      "text": "Jest droga prosta przed człowiekiem, lecz jej koniec to drogi śmierci.",
+      "sourceRefs": [
+        "orig.PRO.14.12"
+      ]
+    },
+    {
+      "id": "PRO.14.13",
+      "number": 13,
+      "text": "Nawet w śmiechu serce boli, a końcem radości jest smutek.",
+      "sourceRefs": [
+        "orig.PRO.14.13"
+      ]
+    },
+    {
+      "id": "PRO.14.14",
+      "number": 14,
+      "text": "Odstępca w sercu nasyci się swoimi drogami, a dobry człowiek — tym, co jest nad nim.",
+      "sourceRefs": [
+        "orig.PRO.14.14"
+      ]
+    },
+    {
+      "id": "PRO.14.15",
+      "number": 15,
+      "text": "Prosty wierzy każdemu słowu, a roztropny zważa na swoje kroki.",
+      "sourceRefs": [
+        "orig.PRO.14.15"
+      ]
+    },
+    {
+      "id": "PRO.14.16",
+      "number": 16,
+      "text": "Mądry boi się i odwraca od zła, a głupiec unosi się gniewem i jest pewny siebie.",
+      "sourceRefs": [
+        "orig.PRO.14.16"
+      ]
+    },
+    {
+      "id": "PRO.14.17",
+      "number": 17,
+      "text": "Człowiek porywczy czyni głupotę, a człowiek podstępnych zamysłów będzie nienawidzony.",
+      "sourceRefs": [
+        "orig.PRO.14.17"
+      ]
+    },
+    {
+      "id": "PRO.14.18",
+      "number": 18,
+      "text": "Prości dziedziczą głupotę, a roztropni wieńczą się poznaniem.",
+      "sourceRefs": [
+        "orig.PRO.14.18"
+      ]
+    },
+    {
+      "id": "PRO.14.19",
+      "number": 19,
+      "text": "Źli kłaniają się przed dobrymi, a występni u bram sprawiedliwego.",
+      "sourceRefs": [
+        "orig.PRO.14.19"
+      ]
+    },
+    {
+      "id": "PRO.14.20",
+      "number": 20,
+      "text": "Ubogi jest nienawidzony nawet przez swojego bliźniego, a miłośnicy bogatego są liczni.",
+      "sourceRefs": [
+        "orig.PRO.14.20"
+      ]
+    },
+    {
+      "id": "PRO.14.21",
+      "number": 21,
+      "text": "Kto gardzi swoim bliźnim, grzeszy, a szczęśliwy, kto lituje się nad pokornymi.",
+      "sourceRefs": [
+        "orig.PRO.14.21"
+      ]
+    },
+    {
+      "id": "PRO.14.22",
+      "number": 22,
+      "text": "Czyż nie błądzą ci, którzy knują zło? A łaskawość i wierność są dla tych, którzy knują dobro.",
+      "sourceRefs": [
+        "orig.PRO.14.22"
+      ]
+    },
+    {
+      "id": "PRO.14.23",
+      "number": 23,
+      "text": "W każdym trudzie jest zysk, a słowo warg prowadzi tylko do niedostatku.",
+      "sourceRefs": [
+        "orig.PRO.14.23"
+      ]
+    },
+    {
+      "id": "PRO.14.24",
+      "number": 24,
+      "text": "Koroną mądrych jest ich bogactwo, a głupota głupców jest głupotą.",
+      "sourceRefs": [
+        "orig.PRO.14.24"
+      ]
+    },
+    {
+      "id": "PRO.14.25",
+      "number": 25,
+      "text": "Świadek prawdy ratuje życie, a kto wypowiada kłamstwa, jest oszustem.",
+      "sourceRefs": [
+        "orig.PRO.14.25"
+      ]
+    },
+    {
+      "id": "PRO.14.26",
+      "number": 26,
+      "text": "W bojaźni PANA jest mocna ufność, a jego dzieci będą miały schronienie.",
+      "sourceRefs": [
+        "orig.PRO.14.26"
+      ]
+    },
+    {
+      "id": "PRO.14.27",
+      "number": 27,
+      "text": "Bojaźń PANA jest źródłem życia, by odwracać od sideł śmierci.",
+      "sourceRefs": [
+        "orig.PRO.14.27"
+      ]
+    },
+    {
+      "id": "PRO.14.28",
+      "number": 28,
+      "text": "W mnóstwie ludu jest chwała króla, a w braku ludu zguba władcy.",
+      "sourceRefs": [
+        "orig.PRO.14.28"
+      ]
+    },
+    {
+      "id": "PRO.14.29",
+      "number": 29,
+      "text": "Człowiek nieskory do gniewu ma wielkie zrozumienie, a porywczy duchem wywyższa głupotę.",
+      "sourceRefs": [
+        "orig.PRO.14.29"
+      ]
+    },
+    {
+      "id": "PRO.14.30",
+      "number": 30,
+      "text": "Spokojne serce jest życiem ciała, a zazdrość jest zgnilizną kości.",
+      "sourceRefs": [
+        "orig.PRO.14.30"
+      ]
+    },
+    {
+      "id": "PRO.14.31",
+      "number": 31,
+      "text": "Kto uciska ubogiego, znieważa jego Stwórcę, a kto czci Go, lituje się nad potrzebującym.",
+      "sourceRefs": [
+        "orig.PRO.14.31"
+      ]
+    },
+    {
+      "id": "PRO.14.32",
+      "number": 32,
+      "text": "Występny przez swoje zło będzie strącony, a sprawiedliwy w swojej śmierci ma schronienie.",
+      "sourceRefs": [
+        "orig.PRO.14.32"
+      ]
+    },
+    {
+      "id": "PRO.14.33",
+      "number": 33,
+      "text": "W sercu roztropnego spoczywa mądrość, a pośród głupców daje się poznać.",
+      "sourceRefs": [
+        "orig.PRO.14.33"
+      ]
+    },
+    {
+      "id": "PRO.14.34",
+      "number": 34,
+      "text": "Sprawiedliwość wywyższa naród, a grzech jest hańbą ludów.",
+      "sourceRefs": [
+        "orig.PRO.14.34"
+      ]
+    },
+    {
+      "id": "PRO.14.35",
+      "number": 35,
+      "text": "Upodobanie króla jest dla roztropnego sługi, a jego gniew będzie dla przynoszącego wstyd.",
+      "sourceRefs": [
+        "orig.PRO.14.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PRO.14.1",
+      "verseNumber": 1,
+      "text": "חַכְמ֣וֹת נָ֭שִׁים בָּנְתָ֣ה בֵיתָ֑הּ וְ֝אִוֶּ֗לֶת בְּיָדֶ֥יהָ תֶהֶרְסֶֽנּוּ ׃ Lematy: חַכְמ֣וֹת (2454); נָ֭שִׁים (802); בָּנְתָ֣ה (1129); בֵיתָ֑הּ (1004 b); וְ֝אִוֶּ֗לֶת (c/200); בְּיָדֶ֥יהָ (b/3027); תֶהֶרְסֶֽנּוּ (2040)."
+    },
+    {
+      "id": "orig.PRO.14.2",
+      "verseNumber": 2,
+      "text": "הוֹלֵ֣ךְ בְּ֭יָשְׁרוֹ יְרֵ֣א יְהוָ֑ה וּנְל֖וֹז דְּרָכָ֣יו בּוֹזֵֽהוּ ׃ Lematy: הוֹלֵ֣ךְ (1980); בְּ֭יָשְׁרוֹ (b/3476); יְרֵ֣א (3373); יְהוָ֑ה (3068); וּנְל֖וֹז (c/3868); דְּרָכָ֣יו (1870); בּוֹזֵֽהוּ (959)."
+    },
+    {
+      "id": "orig.PRO.14.3",
+      "verseNumber": 3,
+      "text": "בְּֽפִי־אֱ֭וִיל חֹ֣טֶר גַּאֲוָ֑ה וְשִׂפְתֵ֥י חֲ֝כָמִ֗ים תִּשְׁמוּרֵֽם ׃ Lematy: בְּֽפִי (b/6310); אֱ֭וִיל (191); חֹ֣טֶר (2415); גַּאֲוָ֑ה (1346); וְשִׂפְתֵ֥י (c/8193); חֲ֝כָמִ֗ים (2450); תִּשְׁמוּרֵֽם (8104)."
+    },
+    {
+      "id": "orig.PRO.14.4",
+      "verseNumber": 4,
+      "text": "בְּאֵ֣ין אֲ֭לָפִים אֵב֣וּס בָּ֑ר וְרָב־תְּ֝בוּא֗וֹת בְּכֹ֣חַ שֽׁוֹר ׃ Lematy: בְּאֵ֣ין (b/369); אֲ֭לָפִים (504); אֵב֣וּס (18); בָּ֑ר (1249); וְרָב (c/7230); תְּ֝בוּא֗וֹת (8393); בְּכֹ֣חַ (b/3581 b); שֽׁוֹר (7794)."
+    },
+    {
+      "id": "orig.PRO.14.5",
+      "verseNumber": 5,
+      "text": "עֵ֣ד אֱ֭מוּנִים לֹ֣א יְכַזֵּ֑ב וְיָפִ֥יחַ כְּ֝זָבִ֗ים עֵ֣ד שָֽׁקֶר ׃ Lematy: עֵ֣ד (5707); אֱ֭מוּנִים (529); לֹ֣א (3808); יְכַזֵּ֑ב (3576); וְיָפִ֥יחַ (c/6315); כְּ֝זָבִ֗ים (3577); עֵ֣ד (5707); שָֽׁקֶר (8267)."
+    },
+    {
+      "id": "orig.PRO.14.6",
+      "verseNumber": 6,
+      "text": "בִּקֶּשׁ־לֵ֣ץ חָכְמָ֣ה וָאָ֑יִן וְדַ֖עַת לְנָב֣וֹן נָקָֽל ׃ Lematy: בִּקֶּשׁ (1245); לֵ֣ץ (3887); חָכְמָ֣ה (2451); וָאָ֑יִן (c/369); וְדַ֖עַת (c/1847); לְנָב֣וֹן (l/995); נָקָֽל (7043)."
+    },
+    {
+      "id": "orig.PRO.14.7",
+      "verseNumber": 7,
+      "text": "לֵ֣ךְ מִ֭נֶּגֶד לְאִ֣ישׁ כְּסִ֑יל וּבַל־יָ֝דַ֗עְתָּ שִׂפְתֵי־דָֽעַת ׃ Lematy: לֵ֣ךְ (3212); מִ֭נֶּגֶד (m/5048); לְאִ֣ישׁ (l/376); כְּסִ֑יל (3684); וּבַל (c/1077); יָ֝דַ֗עְתָּ (3045); שִׂפְתֵי (8193); דָֽעַת (1847)."
+    },
+    {
+      "id": "orig.PRO.14.8",
+      "verseNumber": 8,
+      "text": "חָכְמַ֣ת עָ֭רוּם הָבִ֣ין דַּרְכּ֑וֹ וְאִוֶּ֖לֶת כְּסִילִ֣ים מִרְמָֽה ׃ Lematy: חָכְמַ֣ת (2451); עָ֭רוּם (6175); הָבִ֣ין (995); דַּרְכּ֑וֹ (1870); וְאִוֶּ֖לֶת (c/200); כְּסִילִ֣ים (3684); מִרְמָֽה (4820)."
+    },
+    {
+      "id": "orig.PRO.14.9",
+      "verseNumber": 9,
+      "text": "אֱ֭וִלִים יָלִ֣יץ אָשָׁ֑ם וּבֵ֖ין יְשָׁרִ֣ים רָצֽוֹן ׃ Lematy: אֱ֭וִלִים (191); יָלִ֣יץ (3887); אָשָׁ֑ם (817); וּבֵ֖ין (c/996); יְשָׁרִ֣ים (3477); רָצֽוֹן (7522)."
+    },
+    {
+      "id": "orig.PRO.14.10",
+      "verseNumber": 10,
+      "text": "לֵ֗ב י֭וֹדֵעַ מָרַּ֣ת נַפְשׁ֑וֹ וּ֝בְשִׂמְחָת֗וֹ לֹא־יִתְעָ֥רַב זָֽר ׃ Lematy: לֵ֗ב (3820 a); י֭וֹדֵעַ (3045); מָרַּ֣ת (4787); נַפְשׁ֑וֹ (5315); וּ֝בְשִׂמְחָת֗וֹ (c/b/8057); לֹא (3808); יִתְעָ֥רַב (6148); זָֽר (2114 a)."
+    },
+    {
+      "id": "orig.PRO.14.11",
+      "verseNumber": 11,
+      "text": "בֵּ֣ית רְ֭שָׁעִים יִשָּׁמֵ֑ד וְאֹ֖הֶל יְשָׁרִ֣ים יַפְרִֽיחַ ׃ Lematy: בֵּ֣ית (1004 b); רְ֭שָׁעִים (7563); יִשָּׁמֵ֑ד (8045); וְאֹ֖הֶל (c/168); יְשָׁרִ֣ים (3477); יַפְרִֽיחַ (6524 a)."
+    },
+    {
+      "id": "orig.PRO.14.12",
+      "verseNumber": 12,
+      "text": "יֵ֤שׁ דֶּ֣רֶךְ יָ֭שָׁר לִפְנֵי־אִ֑ישׁ וְ֝אַחֲרִיתָ֗הּ דַּרְכֵי־מָֽוֶת ׃ Lematy: יֵ֤שׁ (3426); דֶּ֣רֶךְ (1870); יָ֭שָׁר (3477); לִפְנֵי (l/6440); אִ֑ישׁ (376); וְ֝אַחֲרִיתָ֗הּ (c/319); דַּרְכֵי (1870); מָֽוֶת (4194)."
+    },
+    {
+      "id": "orig.PRO.14.13",
+      "verseNumber": 13,
+      "text": "גַּם־בִּשְׂח֥וֹק יִכְאַב־לֵ֑ב וְאַחֲרִיתָ֖הּ שִׂמְחָ֣ה תוּגָֽה ׃ Lematy: גַּם (1571); בִּשְׂח֥וֹק (b/7814); יִכְאַב (3510); לֵ֑ב (3820 a); וְאַחֲרִיתָ֖הּ (c/319); שִׂמְחָ֣ה (8057); תוּגָֽה (8424)."
+    },
+    {
+      "id": "orig.PRO.14.14",
+      "verseNumber": 14,
+      "text": "מִדְּרָכָ֣יו יִ֭שְׂבַּע ס֣וּג לֵ֑ב וּ֝מֵעָלָ֗יו אִ֣ישׁ טֽוֹב ׃ Lematy: מִדְּרָכָ֣יו (m/1870); יִ֭שְׂבַּע (7646); ס֣וּג (5472); לֵ֑ב (3820 a); וּ֝מֵעָלָ֗יו (c/m/5921 a); אִ֣ישׁ (376); טֽוֹב (2896 a)."
+    },
+    {
+      "id": "orig.PRO.14.15",
+      "verseNumber": 15,
+      "text": "פֶּ֭תִי יַאֲמִ֣ין לְכָל־דָּבָ֑ר וְ֝עָר֗וּם יָבִ֥ין לַאֲשֻׁרֽוֹ ׃ Lematy: פֶּ֭תִי (6612 a); יַאֲמִ֣ין (539); לְכָל (l/3605); דָּבָ֑ר (1697); וְ֝עָר֗וּם (c/6175); יָבִ֥ין (995); לַאֲשֻׁרֽוֹ (l/838 a)."
+    },
+    {
+      "id": "orig.PRO.14.16",
+      "verseNumber": 16,
+      "text": "חָכָ֣ם יָ֭רֵא וְסָ֣ר מֵרָ֑ע וּ֝כְסִ֗יל מִתְעַבֵּ֥ר וּבוֹטֵֽחַ ׃ Lematy: חָכָ֣ם (2450); יָ֭רֵא (3373); וְסָ֣ר (c/5493); מֵרָ֑ע (m/7451 a); וּ֝כְסִ֗יל (c/3684); מִתְעַבֵּ֥ר (5674 b); וּבוֹטֵֽחַ (c/982)."
+    },
+    {
+      "id": "orig.PRO.14.17",
+      "verseNumber": 17,
+      "text": "קְֽצַר־אַ֭פַּיִם יַעֲשֶׂ֣ה אִוֶּ֑לֶת וְאִ֥ישׁ מְ֝זִמּ֗וֹת יִשָּׂנֵֽא ׃ Lematy: קְֽצַר (7116); אַ֭פַּיִם (639); יַעֲשֶׂ֣ה (6213 a); אִוֶּ֑לֶת (200); וְאִ֥ישׁ (c/376); מְ֝זִמּ֗וֹת (4209); יִשָּׂנֵֽא (8130)."
+    },
+    {
+      "id": "orig.PRO.14.18",
+      "verseNumber": 18,
+      "text": "נָחֲל֣וּ פְתָאיִ֣ם אִוֶּ֑לֶת וַֽ֝עֲרוּמִ֗ים יַכְתִּ֥רוּ דָֽעַת ׃ Lematy: נָחֲל֣וּ (5157); פְתָאיִ֣ם (6612 a); אִוֶּ֑לֶת (200); וַֽ֝עֲרוּמִ֗ים (c/6175); יַכְתִּ֥רוּ (3803); דָֽעַת (1847)."
+    },
+    {
+      "id": "orig.PRO.14.19",
+      "verseNumber": 19,
+      "text": "שַׁח֣וּ רָ֭עִים לִפְנֵ֣י טוֹבִ֑ים וּ֝רְשָׁעִ֗ים עַֽל־שַׁעֲרֵ֥י צַדִּֽיק ׃ Lematy: שַׁח֣וּ (7817); רָ֭עִים (7451 a); לִפְנֵ֣י (l/6440); טוֹבִ֑ים (2896 a); וּ֝רְשָׁעִ֗ים (c/7563); עַֽל (5921 a); שַׁעֲרֵ֥י (8179); צַדִּֽיק (6662)."
+    },
+    {
+      "id": "orig.PRO.14.20",
+      "verseNumber": 20,
+      "text": "גַּם־לְ֭רֵעֵהוּ יִשָּׂ֣נֵא רָ֑שׁ וְאֹהֲבֵ֖י עָשִׁ֣יר רַבִּֽים ׃ Lematy: גַּם (1571); לְ֭רֵעֵהוּ (l/7453); יִשָּׂ֣נֵא (8130); רָ֑שׁ (7326); וְאֹהֲבֵ֖י (c/157); עָשִׁ֣יר (6223); רַבִּֽים (7227 a)."
+    },
+    {
+      "id": "orig.PRO.14.21",
+      "verseNumber": 21,
+      "text": "בָּז־לְרֵעֵ֥הוּ חוֹטֵ֑א וּמְחוֹנֵ֖ן עניים אַשְׁרָֽיו ׃ Lematy: בָּז (936); לְרֵעֵ֥הוּ (l/7453); חוֹטֵ֑א (2398); וּמְחוֹנֵ֖ן (c/2603 a); עניים (6041); אַשְׁרָֽיו (835). Zapis ketiw/qere: ketiw עניים; qere עֲנָוִ֣ים (lemat 6035); przekład idzie za qere."
+    },
+    {
+      "id": "orig.PRO.14.22",
+      "verseNumber": 22,
+      "text": "הֲֽלוֹא־יִ֭תְעוּ חֹ֣רְשֵׁי רָ֑ע וְחֶ֥סֶד וֶ֝אֱמֶ֗ת חֹ֣רְשֵׁי טֽוֹב ׃ Lematy: הֲֽלוֹא (i/3808); יִ֭תְעוּ (8582); חֹ֣רְשֵׁי (2790 a); רָ֑ע (7451 b); וְחֶ֥סֶד (c/2617 a); וֶ֝אֱמֶ֗ת (c/571); חֹ֣רְשֵׁי (2790 a); טֽוֹב (2896 b)."
+    },
+    {
+      "id": "orig.PRO.14.23",
+      "verseNumber": 23,
+      "text": "בְּכָל־עֶ֭צֶב יִהְיֶ֣ה מוֹתָ֑ר וּדְבַר־שְׂ֝פָתַ֗יִם אַךְ־לְמַחְסֽוֹר ׃ Lematy: בְּכָל (b/3605); עֶ֭צֶב (6089 a); יִהְיֶ֣ה (1961); מוֹתָ֑ר (4195); וּדְבַר (c/1697); שְׂ֝פָתַ֗יִם (8193); אַךְ (389); לְמַחְסֽוֹר (l/4270)."
+    },
+    {
+      "id": "orig.PRO.14.24",
+      "verseNumber": 24,
+      "text": "עֲטֶ֣רֶת חֲכָמִ֣ים עָשְׁרָ֑ם אִוֶּ֖לֶת כְּסִילִ֣ים אִוֶּֽלֶת ׃ Lematy: עֲטֶ֣רֶת (5850); חֲכָמִ֣ים (2450); עָשְׁרָ֑ם (6239); אִוֶּ֖לֶת (200); כְּסִילִ֣ים (3684); אִוֶּֽלֶת (200)."
+    },
+    {
+      "id": "orig.PRO.14.25",
+      "verseNumber": 25,
+      "text": "מַצִּ֣יל נְ֭פָשׁוֹת עֵ֣ד אֱמֶ֑ת וְיָפִ֖חַ כְּזָבִ֣ים מִרְמָֽה ׃ Lematy: מַצִּ֣יל (5337); נְ֭פָשׁוֹת (5315); עֵ֣ד (5707); אֱמֶ֑ת (571); וְיָפִ֖חַ (c/6315); כְּזָבִ֣ים (3577); מִרְמָֽה (4820)."
+    },
+    {
+      "id": "orig.PRO.14.26",
+      "verseNumber": 26,
+      "text": "בְּיִרְאַ֣ת יְ֭הוָה מִבְטַח־עֹ֑ז וּ֝לְבָנָ֗יו יִהְיֶ֥ה מַחְסֶֽה ׃ Lematy: בְּיִרְאַ֣ת (b/3374); יְ֭הוָה (3068); מִבְטַח (4009); עֹ֑ז (5797); וּ֝לְבָנָ֗יו (c/l/1121 a); יִהְיֶ֥ה (1961); מַחְסֶֽה (4268)."
+    },
+    {
+      "id": "orig.PRO.14.27",
+      "verseNumber": 27,
+      "text": "יִרְאַ֣ת יְ֭הוָה מְק֣וֹר חַיִּ֑ים לָ֝ס֗וּר מִמֹּ֥קְשֵׁי מָֽוֶת ׃ Lematy: יִרְאַ֣ת (3374); יְ֭הוָה (3068); מְק֣וֹר (4726); חַיִּ֑ים (2416 e); לָ֝ס֗וּר (l/5493); מִמֹּ֥קְשֵׁי (m/4170); מָֽוֶת (4194)."
+    },
+    {
+      "id": "orig.PRO.14.28",
+      "verseNumber": 28,
+      "text": "בְּרָב־עָ֥ם הַדְרַת־מֶ֑לֶךְ וּבְאֶ֥פֶס לְ֝אֹ֗ם מְחִתַּ֥ת רָזֽוֹן ׃ Lematy: בְּרָב (b/7230); עָ֥ם (5971 a); הַדְרַת (1927); מֶ֑לֶךְ (4428); וּבְאֶ֥פֶס (c/b/657 a); לְ֝אֹ֗ם (3816); מְחִתַּ֥ת (4288); רָזֽוֹן (7333)."
+    },
+    {
+      "id": "orig.PRO.14.29",
+      "verseNumber": 29,
+      "text": "אֶ֣רֶךְ אַ֭פַּיִם רַב־תְּבוּנָ֑ה וּקְצַר־ר֝֗וּחַ מֵרִ֥ים אִוֶּֽלֶת ׃ Lematy: אֶ֣רֶךְ (750); אַ֭פַּיִם (639); רַב (7227 a); תְּבוּנָ֑ה (8394); וּקְצַר (c/7116); ר֝֗וּחַ (7307); מֵרִ֥ים (7311 a); אִוֶּֽלֶת (200)."
+    },
+    {
+      "id": "orig.PRO.14.30",
+      "verseNumber": 30,
+      "text": "חַיֵּ֣י בְ֭שָׂרִים לֵ֣ב מַרְפֵּ֑א וּרְקַ֖ב עֲצָמ֣וֹת קִנְאָֽה ׃ Lematy: חַיֵּ֣י (2416 e); בְ֭שָׂרִים (1320); לֵ֣ב (3820 a); מַרְפֵּ֑א (4832); וּרְקַ֖ב (c/7538); עֲצָמ֣וֹת (6106); קִנְאָֽה (7068)."
+    },
+    {
+      "id": "orig.PRO.14.31",
+      "verseNumber": 31,
+      "text": "עֹ֣שֵֽׁק דָּ֭ל חֵרֵ֣ף עֹשֵׂ֑הוּ וּ֝מְכַבְּד֗וֹ חֹנֵ֥ן אֶבְיֽוֹן ׃ Lematy: עֹ֣שֵֽׁק (6231); דָּ֭ל (1800); חֵרֵ֣ף (2778 a); עֹשֵׂ֑הוּ (6213 a); וּ֝מְכַבְּד֗וֹ (c/3513); חֹנֵ֥ן (2603 a); אֶבְיֽוֹן (34)."
+    },
+    {
+      "id": "orig.PRO.14.32",
+      "verseNumber": 32,
+      "text": "בְּֽ֭רָעָתוֹ יִדָּחֶ֣ה רָשָׁ֑ע וְחֹסֶ֖ה בְמוֹת֣וֹ צַדִּֽיק ׃ Lematy: בְּֽ֭רָעָתוֹ (b/7451 c); יִדָּחֶ֣ה (1760 a); רָשָׁ֑ע (7563); וְחֹסֶ֖ה (c/2620); בְמוֹת֣וֹ (b/4194); צַדִּֽיק (6662)."
+    },
+    {
+      "id": "orig.PRO.14.33",
+      "verseNumber": 33,
+      "text": "בְּלֵ֣ב נָ֭בוֹן תָּנ֣וּחַ חָכְמָ֑ה וּבְקֶ֥רֶב כְּ֝סִילִ֗ים תִּוָּדֵֽעַ ׃ Lematy: בְּלֵ֣ב (b/3820 a); נָ֭בוֹן (995); תָּנ֣וּחַ (5117); חָכְמָ֑ה (2451); וּבְקֶ֥רֶב (c/b/7130); כְּ֝סִילִ֗ים (3684); תִּוָּדֵֽעַ (3045)."
+    },
+    {
+      "id": "orig.PRO.14.34",
+      "verseNumber": 34,
+      "text": "צְדָקָ֥ה תְרֽוֹמֵֽם־גּ֑וֹי וְחֶ֖סֶד לְאֻמִּ֣ים חַטָּֽאת ׃ Lematy: צְדָקָ֥ה (6666); תְרֽוֹמֵֽם (7311 a); גּ֑וֹי (1471 a); וְחֶ֖סֶד (c/2617 b); לְאֻמִּ֣ים (3816); חַטָּֽאת (2403 b)."
+    },
+    {
+      "id": "orig.PRO.14.35",
+      "verseNumber": 35,
+      "text": "רְֽצוֹן־מֶ֭לֶךְ לְעֶ֣בֶד מַשְׂכִּ֑יל וְ֝עֶבְרָת֗וֹ תִּהְיֶ֥ה מֵבִֽישׁ ׃ Lematy: רְֽצוֹן (7522); מֶ֭לֶךְ (4428); לְעֶ֣בֶד (l/5650); מַשְׂכִּ֑יל (7919 a); וְ֝עֶבְרָת֗וֹ (c/5678); תִּהְיֶ֥ה (1961); מֵבִֽישׁ (954)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PRO.14",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: mądrość kobiet i dom → bojaźń PANA → rózga pychy → żłób i wół → świadek wierny → szyderca i mądrość → odejście od głupca → droga roztropnego → głupcy i wina → serce i gorycz → dom występnych → droga do śmierci → śmiech i smutek → odstępca i dobry człowiek → prosty i roztropny → mądry i głupiec → porywczy → prości i roztropni → źli przed dobrymi → ubogi i bogaty → bliźni i pokorni → knujący zło i dobro → trud i słowo warg → korona mądrych → świadek prawdy → bojaźń PANA ufnością → bojaźń PANA źródłem życia → król i lud → nieskory do gniewu → serce spokojne → ucisk ubogiego → występny i sprawiedliwy w śmierci → mądrość w sercu → sprawiedliwość narodu → sługa roztropny.\n- חכמות נשים בנתה ביתה ואולת בידיה תהרסנו ׃ (werset pierwszy) oddano „Mądrość kobiet buduje swój dom, a głupota burzy go własnymi rękami.” — karta decyzji.\n- הולך בישרו ירא יהוה ונלוז דרכיו בוזהו ׃ (werset drugi) oddano „Kto chodzi w swojej prawości, boi się PANA, a kto jest przewrotny na swoich drogach, gardzi Nim.” — karta decyzji.\n- בפי־אויל חטר גאוה ושפתי חכמים תשמורם ׃ (werset trzeci) oddano „W ustach głupca jest rózga pychy, a wargi mądrych strzegą ich.” — karta decyzji.\n- באין אלפים אבוס בר ורב־תבואות בכח שור ׃ (werset czwarty) oddano „Gdzie nie ma bydła, żłób jest czysty, a obfity plon jest w sile wołu.” — karta decyzji.\n- עד אמונים לא יכזב ויפיח כזבים עד שקר ׃ (werset piąty) oddano „Wierny świadek nie kłamie, a świadek kłamstwa wypowiada kłamstwa.” — karta decyzji.\n- בקש־לץ חכמה ואין ודעת לנבון נקל ׃ (werset szósty) oddano „Szyderca szuka mądrości, a jej nie ma; poznanie jest łatwe dla roztropnego.” — karta decyzji.\n- לך מנגד לאיש כסיל ובל־ידעת שפתי־דעת ׃ (werset siódmy) oddano „Odejdź sprzed oblicza głupca, bo nie poznasz warg poznania.” — karta decyzji.\n- חכמת ערום הבין דרכו ואולת כסילים מרמה ׃ (werset ósmy) oddano „Mądrością roztropnego jest rozumienie swojej drogi, a głupotą głupców jest zwodzenie.” — karta decyzji.\n- אולים יליץ אשם ובין ישרים רצון ׃ (werset dziewiąty) oddano „Głupcy szydzą z winy, a między prawymi jest upodobanie.” — karta decyzji.\n- לב יודע מרת נפשו ובשמחתו לא־יתערב זר ׃ (werset dziesiąty) oddano „Serce zna gorycz swojej duszy, a obcy nie wmiesza się w jego radość.” — karta decyzji.\n- בית רשעים ישמד ואהל ישרים יפריח ׃ (werset jedenasty) oddano „Dom występnych będzie zniszczony, a namiot prawych zakwitnie.” — karta decyzji.\n- יש דרך ישר לפני־איש ואחריתה דרכי־מות ׃ (werset dwunasty) oddano „Jest droga prosta przed człowiekiem, lecz jej koniec to drogi śmierci.” — karta decyzji.\n- גם־בשחוק יכאב־לב ואחריתה שמחה תוגה ׃ (werset trzynasty) oddano „Nawet w śmiechu serce boli, a końcem radości jest smutek.” — karta decyzji. Plik źródłowy zawiera w tym wersecie dwie noty tekstowe OSHB (oznaczenia Q i c) dotyczące odczytania akcentów, nie są to zapisy ketiw/qere.\n- מדרכיו ישבע סוג לב ומעליו איש טוב ׃ (werset czternasty) oddano „Odstępca w sercu nasyci się swoimi drogami, a dobry człowiek — tym, co jest nad nim.” — karta decyzji.\n- פתי יאמין לכל־דבר וערום יבין לאשרו ׃ (werset piętnasty) oddano „Prosty wierzy każdemu słowu, a roztropny zważa na swoje kroki.” — karta decyzji.\n- חכם ירא וסר מרע וכסיל מתעבר ובוטח ׃ (werset szesnasty) oddano „Mądry boi się i odwraca od zła, a głupiec unosi się gniewem i jest pewny siebie.” — karta decyzji.\n- קצר־אפים יעשה אולת ואיש מזמות ישנא ׃ (werset siedemnasty) oddano „Człowiek porywczy czyni głupotę, a człowiek podstępnych zamysłów będzie nienawidzony.” — karta decyzji.\n- נחלו פתאים אולת וערומים יכתרו דעת ׃ (werset osiemnasty) oddano „Prości dziedziczą głupotę, a roztropni wieńczą się poznaniem.” — karta decyzji.\n- שחו רעים לפני טובים ורשעים על־שערי צדיק ׃ (werset dziewiętnasty) oddano „Źli kłaniają się przed dobrymi, a występni u bram sprawiedliwego.” — karta decyzji.\n- גם־לרעהו ישנא רש ואהבי עשיר רבים ׃ (werset dwudziesty) oddano „Ubogi jest nienawidzony nawet przez swojego bliźniego, a miłośnicy bogatego są liczni.” — karta decyzji.\n- בז־לרעהו חוטא ומחונן עניים אשריו ׃ (werset dwudziesty pierwszy) oddano „Kto gardzi swoim bliźnim, grzeszy, a szczęśliwy, kto lituje się nad pokornymi.” — karta decyzji. אַשְׁרָֽיו (lemat Strong 835) oddano „szczęśliwy” — karta אַשְׁרֵי tego wersetu. Zapis ketiw/qere: ketiw עניים, qere עֲנָוִ֣ים (lemat 6035); przekład idzie za qere („pokornymi”), ketiw znaczyłby „ubogimi”.\n- הלוא־יתעו חרשי רע וחסד ואמת חרשי טוב ׃ (werset dwudziesty drugi) oddano „Czyż nie błądzą ci, którzy knują zło? A łaskawość i wierność są dla tych, którzy knują dobro.” — karta decyzji. חֶסֶד (lemat Strong 2617 a) oddano „łaskawość” — osobna karta YELLOW tego wystąpienia חֶסֶד; alternatywa „miłosierdzie” / „łaska”.\n- בכל־עצב יהיה מותר ודבר־שפתים אך־למחסור ׃ (werset dwudziesty trzeci) oddano „W każdym trudzie jest zysk, a słowo warg prowadzi tylko do niedostatku.” — karta decyzji.\n- עטרת חכמים עשרם אולת כסילים אולת ׃ (werset dwudziesty czwarty) oddano „Koroną mądrych jest ich bogactwo, a głupota głupców jest głupotą.” — karta decyzji.\n- מציל נפשות עד אמת ויפח כזבים מרמה ׃ (werset dwudziesty piąty) oddano „Świadek prawdy ratuje życie, a kto wypowiada kłamstwa, jest oszustem.” — karta decyzji.\n- ביראת יהוה מבטח־עז ולבניו יהיה מחסה ׃ (werset dwudziesty szósty) oddano „W bojaźni PANA jest mocna ufność, a jego dzieci będą miały schronienie.” — karta decyzji.\n- יראת יהוה מקור חיים לסור ממקשי מות ׃ (werset dwudziesty siódmy) oddano „Bojaźń PANA jest źródłem życia, by odwracać od sideł śmierci.” — karta decyzji.\n- ברב־עם הדרת־מלך ובאפס לאם מחתת רזון ׃ (werset dwudziesty ósmy) oddano „W mnóstwie ludu jest chwała króla, a w braku ludu zguba władcy.” — karta decyzji.\n- ארך אפים רב־תבונה וקצר־רוח מרים אולת ׃ (werset dwudziesty dziewiąty) oddano „Człowiek nieskory do gniewu ma wielkie zrozumienie, a porywczy duchem wywyższa głupotę.” — karta decyzji.\n- חיי בשרים לב מרפא ורקב עצמות קנאה ׃ (werset trzydziesty) oddano „Spokojne serce jest życiem ciała, a zazdrość jest zgnilizną kości.” — karta decyzji.\n- עשק דל חרף עשהו ומכבדו חנן אביון ׃ (werset trzydziesty pierwszy) oddano „Kto uciska ubogiego, znieważa jego Stwórcę, a kto czci Go, lituje się nad potrzebującym.” — karta decyzji. Plik źródłowy zawiera w tym wersecie dwie noty tekstowe OSHB (oznaczenia P i p) dotyczące odczytania punktacji, nie są to zapisy ketiw/qere.\n- ברעתו ידחה רשע וחסה במותו צדיק ׃ (werset trzydziesty drugi) oddano „Występny przez swoje zło będzie strącony, a sprawiedliwy w swojej śmierci ma schronienie.” — karta decyzji.\n- בלב נבון תנוח חכמה ובקרב כסילים תודע ׃ (werset trzydziesty trzeci) oddano „W sercu roztropnego spoczywa mądrość, a pośród głupców daje się poznać.” — karta decyzji.\n- צדקה תרומם־גוי וחסד לאמים חטאת ׃ (werset trzydziesty czwarty) oddano „Sprawiedliwość wywyższa naród, a grzech jest hańbą ludów.” — karta decyzji. חֶסֶד (lemat Strong 2617 b) oddano „hańba” — osobna karta YELLOW tego wystąpienia חֶסֶד; lemat z oznaczeniem b różni się od חֶסֶד (2617 a) „łaskawość” z wersetu dwudziestego drugiego, dlatego nie oddano go jako „łaskawość”.\n- רצון־מלך לעבד משכיל ועברתו תהיה מביש ׃ (werset trzydziesty piąty) oddano „Upodobanie króla jest dla roztropnego sługi, a jego gniew będzie dla przynoszącego wstyd.” — karta decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Mądrość kobiet buduje swój dom, a głup… (werset pierwszy)\nPropozycja: „Mądrość kobiet buduje swój dom, a głupota burzy go własnymi rękami.” (rekomenduję). Alternatywa: „Mądre kobiety budują dom, a głupota własnymi rękami go burzy.”. Uzasadnienie: חכמות נשים בנתה ביתה ואולת בידיה תהרסנו ׃. Status: YELLOW.\n\n### YELLOW 2 — Kto chodzi w swojej prawości, boi się… (werset drugi)\nPropozycja: „Kto chodzi w swojej prawości, boi się PANA, a kto jest przewrotny na swoich drogach, gardzi Nim.” (rekomenduję). Alternatywa: „Chodzący w prawości swojej boi się PANA, a przewrotny w drogach swoich Nim gardzi.”. Uzasadnienie: הולך בישרו ירא יהוה ונלוז דרכיו בוזהו ׃. Status: YELLOW.\n\n### YELLOW 3 — W ustach głupca jest rózga pychy, a wa… (werset trzeci)\nPropozycja: „W ustach głupca jest rózga pychy, a wargi mądrych strzegą ich.” (rekomenduję). Alternatywa: „W ustach głupca rózga wyniosłości, a wargi mądrych ich zachowują.”. Uzasadnienie: בפי־אויל חטר גאוה ושפתי חכמים תשמורם ׃. Status: YELLOW.\n\n### YELLOW 4 — Gdzie nie ma bydła, żłób jest czysty,… (werset czwarty)\nPropozycja: „Gdzie nie ma bydła, żłób jest czysty, a obfity plon jest w sile wołu.” (rekomenduję). Alternatywa: „Bez wołów żłób jest pusty, a wiele plonu jest mocą wołu.”. Uzasadnienie: באין אלפים אבוס בר ורב־תבואות בכח שור ׃. Status: YELLOW.\n\n### YELLOW 5 — Wierny świadek nie kłamie, a świadek k… (werset piąty)\nPropozycja: „Wierny świadek nie kłamie, a świadek kłamstwa wypowiada kłamstwa.” (rekomenduję). Alternatywa: „Świadek wierny nie kłamie, a świadek fałszywy kłamstwa mówi.”. Uzasadnienie: עד אמונים לא יכזב ויפיח כזבים עד שקר ׃. Status: YELLOW.\n\n### YELLOW 6 — Szyderca szuka mądrości, a jej nie ma;… (werset szósty)\nPropozycja: „Szyderca szuka mądrości, a jej nie ma; poznanie jest łatwe dla roztropnego.” (rekomenduję). Alternatywa: „Szyderca mądrości szuka, a nie znajduje; wiedza dla rozumnego jest łatwa.”. Uzasadnienie: בקש־לץ חכמה ואין ודעת לנבון נקל ׃. Status: YELLOW.\n\n### YELLOW 7 — Odejdź sprzed oblicza głupca, bo nie p… (werset siódmy)\nPropozycja: „Odejdź sprzed oblicza głupca, bo nie poznasz warg poznania.” (rekomenduję). Alternatywa: „Idź precz od człowieka głupiego, gdyż nie usłyszysz warg wiedzy.”. Uzasadnienie: לך מנגד לאיש כסיל ובל־ידעת שפתי־דעת ׃. Status: YELLOW.\n\n### YELLOW 8 — Mądrością roztropnego jest rozumienie… (werset ósmy)\nPropozycja: „Mądrością roztropnego jest rozumienie swojej drogi, a głupotą głupców jest zwodzenie.” (rekomenduję). Alternatywa: „Mądrość przezornego jest w rozeznaniu drogi swojej, a głupota głupców jest oszustwem.”. Uzasadnienie: חכמת ערום הבין דרכו ואולת כסילים מרמה ׃. Status: YELLOW.\n\n### YELLOW 9 — Głupcy szydzą z winy, a między prawymi… (werset dziewiąty)\nPropozycja: „Głupcy szydzą z winy, a między prawymi jest upodobanie.” (rekomenduję). Alternatywa: „Głupcy z ofiary za winę szydzą, a między prawymi jest łaska.”. Uzasadnienie: אולים יליץ אשם ובין ישרים רצון ׃. Status: YELLOW.\n\n### YELLOW 10 — Serce zna gorycz swojej duszy, a obcy… (werset dziesiąty)\nPropozycja: „Serce zna gorycz swojej duszy, a obcy nie wmiesza się w jego radość.” (rekomenduję). Alternatywa: „Serce zna własną gorycz, a w radość jego obcy się nie miesza.”. Uzasadnienie: לב יודע מרת נפשו ובשמחתו לא־יתערב זר ׃. Status: YELLOW.\n\n### YELLOW 11 — Dom występnych będzie zniszczony, a na… (werset jedenasty)\nPropozycja: „Dom występnych będzie zniszczony, a namiot prawych zakwitnie.” (rekomenduję). Alternatywa: „Dom występnych zburzony będzie, a namiot prawych rozkwitnie.”. Uzasadnienie: בית רשעים ישמד ואהל ישרים יפריח ׃. Status: YELLOW.\n\n### YELLOW 12 — Jest droga prosta przed człowiekiem, l… (werset dwunasty)\nPropozycja: „Jest droga prosta przed człowiekiem, lecz jej koniec to drogi śmierci.” (rekomenduję). Alternatywa: „Niejedna droga wydaje się człowiekowi prosta, a końcem jej drogi śmierci.”. Uzasadnienie: יש דרך ישר לפני־איש ואחריתה דרכי־מות ׃. Status: YELLOW.\n\n### YELLOW 13 — Nawet w śmiechu serce boli, a końcem r… (werset trzynasty)\nPropozycja: „Nawet w śmiechu serce boli, a końcem radości jest smutek.” (rekomenduję). Alternatywa: „I w śmiechu serce boleje, a koniec wesela jest smutkiem.”. Uzasadnienie: גם־בשחוק יכאב־לב ואחריתה שמחה תוגה ׃. Plik źródłowy zawiera w tym wersecie dwie noty tekstowe OSHB (oznaczenia Q i c) dotyczące odczytania akcentów, nie są to zapisy ketiw/qere. Status: YELLOW.\n\n### YELLOW 14 — Odstępca w sercu nasyci się swoimi dro… (werset czternasty)\nPropozycja: „Odstępca w sercu nasyci się swoimi drogami, a dobry człowiek — tym, co jest nad nim.” (rekomenduję). Alternatywa: „Przewrotny w sercu nasyci się drogami swymi, a człowiek dobry czynami swymi.”. Uzasadnienie: מדרכיו ישבע סוג לב ומעליו איש טוב ׃. Status: YELLOW.\n\n### YELLOW 15 — Prosty wierzy każdemu słowu, a roztrop… (werset piętnasty)\nPropozycja: „Prosty wierzy każdemu słowu, a roztropny zważa na swoje kroki.” (rekomenduję). Alternatywa: „Prostak wierzy każdemu słowu, a przezorny uważa na kroki swoje.”. Uzasadnienie: פתי יאמין לכל־דבר וערום יבין לאשרו ׃. Status: YELLOW.\n\n### YELLOW 16 — Mądry boi się i odwraca od zła, a głup… (werset szesnasty)\nPropozycja: „Mądry boi się i odwraca od zła, a głupiec unosi się gniewem i jest pewny siebie.” (rekomenduję). Alternatywa: „Mądry boi się i stroni od zła, a głupiec zuchwale się unosi i jest bezpieczny.”. Uzasadnienie: חכם ירא וסר מרע וכסיל מתעבר ובוטח ׃. Status: YELLOW.\n\n### YELLOW 17 — Człowiek porywczy czyni głupotę, a czł… (werset siedemnasty)\nPropozycja: „Człowiek porywczy czyni głupotę, a człowiek podstępnych zamysłów będzie nienawidzony.” (rekomenduję). Alternatywa: „Porywczy postępuje głupio, a człowiek chytrych zamysłów będzie znienawidzony.”. Uzasadnienie: קצר־אפים יעשה אולת ואיש מזמות ישנא ׃. Status: YELLOW.\n\n### YELLOW 18 — Prości dziedziczą głupotę, a roztropni… (werset osiemnasty)\nPropozycja: „Prości dziedziczą głupotę, a roztropni wieńczą się poznaniem.” (rekomenduję). Alternatywa: „Prostacy biorą w dziedzictwo głupotę, a przezorni wieńczą się wiedzą.”. Uzasadnienie: נחלו פתאים אולת וערומים יכתרו דעת ׃. Status: YELLOW.\n\n### YELLOW 19 — Źli kłaniają się przed dobrymi, a wyst… (werset dziewiętnasty)\nPropozycja: „Źli kłaniają się przed dobrymi, a występni u bram sprawiedliwego.” (rekomenduję). Alternatywa: „Źli schylają się przed dobrymi, a występni przed bramami sprawiedliwego.”. Uzasadnienie: שחו רעים לפני טובים ורשעים על־שערי צדיק ׃. Status: YELLOW.\n\n### YELLOW 20 — Ubogi jest nienawidzony nawet przez sw… (werset dwudziesty)\nPropozycja: „Ubogi jest nienawidzony nawet przez swojego bliźniego, a miłośnicy bogatego są liczni.” (rekomenduję). Alternatywa: „Ubogiego nienawidzi nawet bliźni jego, a bogatego wielu miłuje.”. Uzasadnienie: גם־לרעהו ישנא רש ואהבי עשיר רבים ׃. Status: YELLOW.\n\n### YELLOW 21 — Kto gardzi swoim bliźnim, grzeszy, a s… (werset dwudziesty pierwszy)\nPropozycja: „Kto gardzi swoim bliźnim, grzeszy, a szczęśliwy, kto lituje się nad pokornymi.” (rekomenduję). Alternatywa: „Kto bliźnim swoim gardzi, grzeszy, a szczęśliwy, kto nad ubogimi się lituje.”. Uzasadnienie: בז־לרעהו חוטא ומחונן עניים אשריו ׃. אַשְׁרָֽיו (lemat Strong 835) oddano „szczęśliwy” — karta אַשְׁרֵי tego wersetu. Zapis ketiw/qere: ketiw עניים, qere עֲנָוִ֣ים (lemat 6035); przekład idzie za qere („pokornymi”), ketiw znaczyłby „ubogimi”. Status: YELLOW.\n\n### YELLOW 22 — Czyż nie błądzą ci, którzy knują zło?… (werset dwudziesty drugi)\nPropozycja: „Czyż nie błądzą ci, którzy knują zło? A łaskawość i wierność są dla tych, którzy knują dobro.” (rekomenduję). Alternatywa: „Czyż nie błądzą zamyślający zło? Lecz łaska i prawda są z zamyślającymi dobro.”. Uzasadnienie: הלוא־יתעו חרשי רע וחסד ואמת חרשי טוב ׃. חֶסֶד (lemat Strong 2617 a) oddano „łaskawość” — osobna karta YELLOW tego wystąpienia חֶסֶד; alternatywa „miłosierdzie” / „łaska”. Status: YELLOW.\n\n### YELLOW 23 — W każdym trudzie jest zysk, a słowo wa… (werset dwudziesty trzeci)\nPropozycja: „W każdym trudzie jest zysk, a słowo warg prowadzi tylko do niedostatku.” (rekomenduję). Alternatywa: „W każdej pracy jest korzyść, a gadanie warg tylko do biedy prowadzi.”. Uzasadnienie: בכל־עצב יהיה מותר ודבר־שפתים אך־למחסור ׃. Status: YELLOW.\n\n### YELLOW 24 — Koroną mądrych jest ich bogactwo, a gł… (werset dwudziesty czwarty)\nPropozycja: „Koroną mądrych jest ich bogactwo, a głupota głupców jest głupotą.” (rekomenduję). Alternatywa: „Koroną mądrych jest bogactwo ich, a głupota głupców głupotą pozostaje.”. Uzasadnienie: עטרת חכמים עשרם אולת כסילים אולת ׃. Status: YELLOW.\n\n### YELLOW 25 — Świadek prawdy ratuje życie, a kto wyp… (werset dwudziesty piąty)\nPropozycja: „Świadek prawdy ratuje życie, a kto wypowiada kłamstwa, jest oszustem.” (rekomenduję). Alternatywa: „Świadek prawdziwy dusze ratuje, a kto kłamstwa mówi, jest zwodzicielem.”. Uzasadnienie: מציל נפשות עד אמת ויפח כזבים מרמה ׃. Status: YELLOW.\n\n### YELLOW 26 — W bojaźni PANA jest mocna ufność, a je… (werset dwudziesty szósty)\nPropozycja: „W bojaźni PANA jest mocna ufność, a jego dzieci będą miały schronienie.” (rekomenduję). Alternatywa: „W bojaźni PANA jest ufność mocna, a synowie jego będą mieli ucieczkę.”. Uzasadnienie: ביראת יהוה מבטח־עז ולבניו יהיה מחסה ׃. Status: YELLOW.\n\n### YELLOW 27 — Bojaźń PANA jest źródłem życia, by odw… (werset dwudziesty siódmy)\nPropozycja: „Bojaźń PANA jest źródłem życia, by odwracać od sideł śmierci.” (rekomenduję). Alternatywa: „Bojaźń PANA jest źródłem życia, aby ujść sideł śmierci.”. Uzasadnienie: יראת יהוה מקור חיים לסור ממקשי מות ׃. Status: YELLOW.\n\n### YELLOW 28 — W mnóstwie ludu jest chwała króla, a w… (werset dwudziesty ósmy)\nPropozycja: „W mnóstwie ludu jest chwała króla, a w braku ludu zguba władcy.” (rekomenduję). Alternatywa: „W wielkości ludu jest ozdoba króla, a w braku ludu upadek księcia.”. Uzasadnienie: ברב־עם הדרת־מלך ובאפס לאם מחתת רזון ׃. Status: YELLOW.\n\n### YELLOW 29 — Człowiek nieskory do gniewu ma wielkie… (werset dwudziesty dziewiąty)\nPropozycja: „Człowiek nieskory do gniewu ma wielkie zrozumienie, a porywczy duchem wywyższa głupotę.” (rekomenduję). Alternatywa: „Nieskory do gniewu jest wielce rozumny, a porywczy duchem głupotę wynosi.”. Uzasadnienie: ארך אפים רב־תבונה וקצר־רוח מרים אולת ׃. Status: YELLOW.\n\n### YELLOW 30 — Spokojne serce jest życiem ciała, a za… (werset trzydziesty)\nPropozycja: „Spokojne serce jest życiem ciała, a zazdrość jest zgnilizną kości.” (rekomenduję). Alternatywa: „Serce spokojne jest zdrowiem ciała, a zazdrość spróchnieniem kości.”. Uzasadnienie: חיי בשרים לב מרפא ורקב עצמות קנאה ׃. Status: YELLOW.\n\n### YELLOW 31 — Kto uciska ubogiego, znieważa jego Stw… (werset trzydziesty pierwszy)\nPropozycja: „Kto uciska ubogiego, znieważa jego Stwórcę, a kto czci Go, lituje się nad potrzebującym.” (rekomenduję). Alternatywa: „Kto ubogiego uciska, Stwórcę jego znieważa, a kto się nad nędznym lituje, czci Go.”. Uzasadnienie: עשק דל חרף עשהו ומכבדו חנן אביון ׃. Plik źródłowy zawiera w tym wersecie dwie noty tekstowe OSHB (oznaczenia P i p) dotyczące odczytania punktacji, nie są to zapisy ketiw/qere. Status: YELLOW.\n\n### YELLOW 32 — Występny przez swoje zło będzie strąco… (werset trzydziesty drugi)\nPropozycja: „Występny przez swoje zło będzie strącony, a sprawiedliwy w swojej śmierci ma schronienie.” (rekomenduję). Alternatywa: „Występny przez złość swoją upadnie, a sprawiedliwy i w śmierci ufność ma.”. Uzasadnienie: ברעתו ידחה רשע וחסה במותו צדיק ׃. Status: YELLOW.\n\n### YELLOW 33 — W sercu roztropnego spoczywa mądrość,… (werset trzydziesty trzeci)\nPropozycja: „W sercu roztropnego spoczywa mądrość, a pośród głupców daje się poznać.” (rekomenduję). Alternatywa: „W sercu rozumnego mądrość spoczywa, a wpośród głupców się objawia.”. Uzasadnienie: בלב נבון תנוח חכמה ובקרב כסילים תודע ׃. Status: YELLOW.\n\n### YELLOW 34 — Sprawiedliwość wywyższa naród, a grzec… (werset trzydziesty czwarty)\nPropozycja: „Sprawiedliwość wywyższa naród, a grzech jest hańbą ludów.” (rekomenduję). Alternatywa: „Sprawiedliwość naród wywyższa, a grzech jest sromotą ludów.”. Uzasadnienie: צדקה תרומם־גוי וחסד לאמים חטאת ׃. חֶסֶד (lemat Strong 2617 b) oddano „hańba” — osobna karta YELLOW tego wystąpienia חֶסֶד; lemat z oznaczeniem b różni się od חֶסֶד (2617 a) „łaskawość” z wersetu dwudziestego drugiego, dlatego nie oddano go jako „łaskawość”. Status: YELLOW.\n\n### YELLOW 35 — Upodobanie króla jest dla roztropnego… (werset trzydziesty piąty)\nPropozycja: „Upodobanie króla jest dla roztropnego sługi, a jego gniew będzie dla przynoszącego wstyd.” (rekomenduję). Alternatywa: „Łaska królewska jest dla sługi roztropnego, a gniew jego dla sromotnego.”. Uzasadnienie: רצון־מלך לעבד משכיל ועברתו תהיה מביש ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; Zapis ketiw/qere: werset dwudziesty pierwszy: ketiw עניים, qere עֲנָוִ֣ים (lemat 6035); przekład idzie za qere, ketiw odnotowany w warstwie Oryginału i w Głębi. Plik źródłowy zawiera też noty tekstowe OSHB: w wersecie trzynastym dwie (oznaczenia Q i c) dotyczące odczytania akcentów oraz w wersecie trzydziestym pierwszym dwie (oznaczenia P i p) dotyczące odczytania punktacji; nie są to zapisy ketiw/qere."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PRO.14",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział prowadzi od domu budowanego mądrością do sprawiedliwości wywyższającej naród. Bojaźń PANA jest mocną ufnością i źródłem życia, a szczęśliwy jest ten, kto lituje się nad pokornymi.\n\nPytania: Czy buduję swój dom mądrością, czy burzę go własnymi rękami? Czy droga, która wydaje mi się prosta, nie kończy się śmiercią?\n\nGest na dziś: okaż dziś łaskawość jednej pokornej osobie, bez rozgłosu.\n\nModlitwa: PANIE, Twoja bojaźń jest źródłem życia; naucz mnie prawości, spokojnego serca i łaskawości wobec pokornych. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
