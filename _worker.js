@@ -2098,6 +2098,20 @@ export default {
       ccTarget.pathname = ccCanonical301[url.pathname];
       return Response.redirect(ccTarget.toString(), 301);
     }
+    // Błogosławieństwo z imieniem: alias z polskimi znakami -> kanoniczny adres bez polskich znaków.
+    // Parametry osobiste (?dla=Imię&od=Imię) i UTM zostają zachowane, bo zmieniamy tylko pathname.
+    let decodedBlogoslawienstwo = url.pathname.replace(/\/$/, '').toLowerCase();
+    try {
+      decodedBlogoslawienstwo = decodeURIComponent(url.pathname).replace(/\/$/, '').toLowerCase();
+    } catch (e) {}
+    if (
+      decodedBlogoslawienstwo === '/błogosławieństwo' ||
+      (decodedBlogoslawienstwo === '/blogoslawienstwo' && url.pathname !== '/blogoslawienstwo')
+    ) {
+      const blogoslawienstwoTarget = new URL(request.url);
+      blogoslawienstwoTarget.pathname = '/blogoslawienstwo';
+      return Response.redirect(blogoslawienstwoTarget.toString(), 301);
+    }
     // Owner-approved THE JOURNAL landing and campaign aliases. /nastolatki remains reserved.
     // Advanced-mode Functions must handle redirects themselves rather than relying on _redirects.
     const journalPath = url.pathname.toLowerCase().replace(/\/$/, '');
