@@ -1109,8 +1109,8 @@
             transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
         }
         .btn-toggle-reflection:hover {
-            background: rgba(250, 204, 21, 0.22) !important;
-            border-color: #facc15 !important;
+            background: rgba(196, 163, 90, 0.24) !important;
+            border-color: #C4A35A !important;
             color: #ffffff !important;
             transform: translateY(-1px);
         }
@@ -6263,7 +6263,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
     <!-- ══════════ MODAL BRAMKI LOGOWANIA GOOGLE DLA PUBLIKACJI POSTA ══════════ -->
     <div class="modal-overlay" id="luminaGoogleAuthGateModal" style="z-index: 999999;">
         <div class="modal-card" style="max-width: 480px; width: 92%; background: linear-gradient(180deg, #0d1326 0%, #060914 100%); border: 1.5px solid rgba(212, 175, 55, 0.55); border-radius: 24px; box-shadow: 0 25px 60px rgba(0,0,0,0.9), 0 0 30px rgba(212, 175, 55, 0.25); padding: 28px 24px; text-align: center; position: relative;">
-            <button class="modal-close-btn" onclick="closeModal('luminaGoogleAuthGateModal')" title="Zamknij okno" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; border-radius:50%; width:36px; height:36px; cursor:pointer; display:flex; align-items:center; justify-content:center;"><i class="fa-solid fa-xmark"></i></button>
+            <button class="modal-close-btn" onclick="closeModal('luminaGoogleAuthGateModal')" title="Zamknij okno" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; border-radius:50%; width:44px; height:44px; min-width:44px; min-height:44px; cursor:pointer; display:flex; align-items:center; justify-content:center;"><i class="fa-solid fa-xmark"></i></button>
 
             <!-- Ikona & Aureola -->
             <div style="width:72px; height:72px; margin:0 auto 16px; border-radius:50%; background:linear-gradient(135deg, rgba(212,175,55,0.25), rgba(66,133,244,0.2)); border:2px solid #d4af37; display:flex; align-items:center; justify-content:center; box-shadow:0 0 25px rgba(212,175,55,0.4);">
@@ -9871,7 +9871,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                                     <div class="daily-reflection-fulltext" id="dailyReflectionFullText_${item.id}" style="${sessionStorage.getItem('lumina_refl_expanded_' + item.id) === '1' ? 'display:block;' : 'display:none;'} font-size:0.93rem; color:#e2e8f0; line-height:1.8; font-family:'Plus Jakarta Sans',sans-serif;">
                                         ${item.fullTextHtml || '<p style="color:var(--text-secondary);">Trwa ładowanie rozważania...</p>'}
                                     </div>
-                                    <button type="button" class="btn-toggle-reflection" onclick="toggleDailyReflectionExpand(this, '${item.id}')" style="display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 18px; width:100%; border-radius:14px; background:rgba(250,204,21,0.12); border:1px solid rgba(250,204,21,0.35); color:#fef08a; font-weight:800; font-family:inherit; font-size:0.86rem; cursor:pointer; margin-top:6px;">
+                                    <button type="button" class="btn-toggle-reflection" onclick="toggleDailyReflectionExpand(this, '${item.id}')" style="display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 18px; width:100%; border-radius:14px; background:rgba(196,163,90,0.14); border:1px solid rgba(196,163,90,0.45); color:#E2CC9A; font-weight:800; font-family:inherit; font-size:0.86rem; cursor:pointer; margin-top:6px;">
                                         <i class="fa-solid fa-book-open"></i>
                                         <span class="btn-toggle-reflection-text">${sessionStorage.getItem('lumina_refl_expanded_' + item.id) === '1' ? 'Zwiń rozważanie' : 'Czytaj całe rozważanie 📖'}</span>
                                         <i class="fa-solid ${sessionStorage.getItem('lumina_refl_expanded_' + item.id) === '1' ? 'fa-chevron-up' : 'fa-chevron-down'} btn-toggle-reflection-icon" style="font-size:0.75rem;"></i>
@@ -15739,18 +15739,18 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="lumina-notifications.js?v=20261013_notifsafe1" defer></script>
     <script type="module" src="lumina-badges-engine.js?v=4.1.1_20260909"></script>
 <!-- ══════════ DARMOWY BANER COOKIES & CONSENT MODE V2 (LUMINA) ══════════ -->
-<div id="lumina-cookie-banner" style="position: fixed; bottom: 20px; right: 20px; max-width: 460px; background: rgba(15, 23, 42, 0.96); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: #fff; padding: 14px 18px; z-index: 9999998; display: flex; flex-direction: column; gap: 10px; border: 1px solid rgba(245,158,11,0.4); border-radius: 16px; font-family: inherit; font-size: 12.5px; box-shadow: 0 10px 30px rgba(0,0,0,0.7); animation: fadeInCookie 0.3s ease;">
+<div id="lumina-cookie-banner" style="position: fixed; bottom: 20px; right: 20px; max-width: min(460px, calc(100vw - 40px)); background: rgba(15, 23, 42, 0.96); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: #fff; padding: 14px 18px; z-index: 9999998; display: flex; flex-direction: column; gap: 10px; border: 1px solid rgba(196,163,90,0.45); border-radius: 16px; font-family: inherit; font-size: 12.5px; box-shadow: 0 10px 30px rgba(0,0,0,0.7); animation: fadeInCookie 0.3s ease;">
     <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
         <div style="line-height: 1.45; color: #e2e8f0;">
             ✨ Portal <strong>LUMINA</strong> używa plików cookies w celach analitycznych oraz prawidłowego działania społeczności.
         </div>
-        <button type="button" onclick="acceptCookies()" style="background: transparent; border: none; color: #94a3b8; font-size: 16px; cursor: pointer; padding: 2px 6px; line-height: 1;" title="Zamknij">✝️</button>
+        <button type="button" onclick="rejectCookies()" style="background: transparent; border: none; color: #94a3b8; font-size: 22px; cursor: pointer; padding: 0; line-height: 1; min-width: 44px; min-height: 44px; margin: -12px -14px 0 0; display: inline-flex; align-items: center; justify-content: center;" title="Zamknij bez zgody na analitykę" aria-label="Zamknij bez zgody na analitykę">×</button>
     </div>
     <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 2px;">
-        <a href="lumina" style="color: #f59e0b; text-decoration: underline; font-size: 11.5px;">Polityka Prywatności</a>
+        <a href="/privacy" style="color: #E2CC9A; text-decoration: underline; font-size: 12.5px; display: inline-flex; align-items: center; min-height: 44px;">Polityka Prywatności</a>
         <div style="display: flex; gap: 8px;">
-            <button type="button" onclick="rejectCookies()" style="background: rgba(255,255,255,0.08); color: #cbd5e1; border: 1px solid rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 12px; font-weight: 600; font-family: inherit;">Odrzuć</button>
-            <button type="button" onclick="acceptCookies()" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; border: none; padding: 6px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 12px; font-family: inherit; box-shadow: 0 2px 8px rgba(245,158,11,0.4);">Akceptuję</button>
+            <button type="button" onclick="rejectCookies()" style="background: rgba(255,255,255,0.08); color: #cbd5e1; border: 1px solid rgba(255,255,255,0.2); padding: 0 16px; min-width: 44px; min-height: 44px; border-radius: 10px; cursor: pointer; font-size: 13px; font-weight: 600; font-family: inherit;">Odrzuć</button>
+            <button type="button" onclick="acceptCookies()" style="background: #FF7A00; color: #fff; border: none; padding: 0 18px; min-width: 44px; min-height: 44px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 13px; font-family: inherit; box-shadow: 0 2px 8px rgba(255,122,0,0.4);">Akceptuję</button>
         </div>
     </div>
 </div>
@@ -15806,7 +15806,7 @@ window.addEventListener('lumina-auth-state', () => {
     <!-- ══════════ MODAL: WSPARCIE DZIEŁA (DONORBOX) ══════════ -->
     <div class="modal-overlay" id="supportLuminaModal" onclick="if(event.target===this) closeSupportModal()">
         <div class="modal-card" style="max-width: 480px; width: 92%; max-height: 90vh; overflow-y:auto; background: linear-gradient(135deg, #0f172a, #1e1b4b); border: 1.5px solid rgba(245, 158, 11, 0.5); box-shadow: 0 25px 60px rgba(0,0,0,0.85), 0 0 35px rgba(245, 158, 11, 0.2); border-radius: 24px; padding: 24px; position: relative;">
-            <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+            <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:44px; height:44px; min-width:44px; min-height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
             <div style="text-align:center; margin-bottom:16px;">
                 <div style="width:56px; height:56px; border-radius:50%; background:linear-gradient(135deg, #f59e0b, #d97706); display:flex; align-items:center; justify-content:center; color:#000; font-size:1.6rem; box-shadow:0 6px 20px rgba(245,158,11,0.4); margin: 0 auto 14px auto;">
                     <i class="fa-solid fa-hand-holding-heart"></i>
