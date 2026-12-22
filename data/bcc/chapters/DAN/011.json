@@ -1,0 +1,678 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "DAN",
+  "slug": "daniela",
+  "bookName": "Księga Daniela",
+  "shortRef": "Dn 11",
+  "chapter": 11,
+  "chapterTitle": "Księga Daniela — Rozdział 11",
+  "expectedVerseCount": 45,
+  "edition": "bcc-pl",
+  "revision": "0.76.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-23",
+    "decisionId": "BCC-2026-12-23-DAN1-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-23",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/daniela/11/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Persja, Jawan i król mocarny",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Król południa i król północy",
+      "startVerse": 5,
+      "endVerse": 9
+    },
+    {
+      "title": "Wojny synów i tłumy",
+      "startVerse": 10,
+      "endVerse": 13
+    },
+    {
+      "title": "Wielu przeciw południu; ziemia ozdoby",
+      "startVerse": 14,
+      "endVerse": 19
+    },
+    {
+      "title": "Poborca i wzgardzony",
+      "startVerse": 20,
+      "endVerse": 24
+    },
+    {
+      "title": "Stół kłamstwa i święte przymierze",
+      "startVerse": 25,
+      "endVerse": 30
+    },
+    {
+      "title": "Świątynia zbezczeszczona; rozumni",
+      "startVerse": 31,
+      "endVerse": 35
+    },
+    {
+      "title": "Król wynoszący się ponad każdego boga",
+      "startVerse": 36,
+      "endVerse": 39
+    },
+    {
+      "title": "Czas końca; namioty między morzami",
+      "startVerse": 40,
+      "endVerse": 45
+    }
+  ],
+  "verses": [
+    {
+      "id": "DAN.11.1",
+      "number": 1,
+      "text": "A ja w pierwszym roku Dariusza Meda stanąłem, aby go umacniać i być mu twierdzą.",
+      "sourceRefs": [
+        "orig.DAN.11.1"
+      ]
+    },
+    {
+      "id": "DAN.11.2",
+      "number": 2,
+      "text": "A teraz prawdę ci oznajmię: Oto jeszcze trzech królów powstanie dla Persji, a czwarty będzie bogatszy od wszystkich wielkim bogactwem; a gdy stanie się silny przez swoje bogactwo, pobudzi wszystko przeciw królestwu Jawanu.",
+      "sourceRefs": [
+        "orig.DAN.11.2"
+      ]
+    },
+    {
+      "id": "DAN.11.3",
+      "number": 3,
+      "text": "I powstanie król mocarny, i będzie panował wielkim panowaniem, i czynił według swojej woli.",
+      "sourceRefs": [
+        "orig.DAN.11.3"
+      ]
+    },
+    {
+      "id": "DAN.11.4",
+      "number": 4,
+      "text": "A gdy powstanie, jego królestwo zostanie złamane i podzielone na cztery wiatry nieba, lecz nie dla jego potomstwa i nie według panowania, którym panował; bo jego królestwo zostanie wyrwane i dane innym oprócz tych.",
+      "sourceRefs": [
+        "orig.DAN.11.4"
+      ]
+    },
+    {
+      "id": "DAN.11.5",
+      "number": 5,
+      "text": "I wzmocni się król południa, a jeden z jego książąt; i ten wzmocni się nad niego i będzie panował; jego panowanie będzie wielkim panowaniem.",
+      "sourceRefs": [
+        "orig.DAN.11.5"
+      ]
+    },
+    {
+      "id": "DAN.11.6",
+      "number": 6,
+      "text": "A po upływie lat połączą się, i córka króla południa przyjdzie do króla północy, aby uczynić ugodę; lecz nie utrzyma siły ramienia, a on i jego ramię nie ostoją się; i zostanie wydana ona i ci, którzy ją przyprowadzili, i ten, który ją zrodził, i ten, który ją umacniał w tamtych czasach.",
+      "sourceRefs": [
+        "orig.DAN.11.6"
+      ]
+    },
+    {
+      "id": "DAN.11.7",
+      "number": 7,
+      "text": "I powstanie na jego miejscu pęd z jej korzeni; i przyjdzie do wojska, i wejdzie do twierdzy króla północy, i postąpi przeciw nim i okaże się silny.",
+      "sourceRefs": [
+        "orig.DAN.11.7"
+      ]
+    },
+    {
+      "id": "DAN.11.8",
+      "number": 8,
+      "text": "Także ich bogów wraz z ich odlewanymi posągami, wraz z kosztownymi naczyniami ze srebra i złota, zabierze w niewolę do Egiptu; i przez lata powstrzyma się od króla północy.",
+      "sourceRefs": [
+        "orig.DAN.11.8"
+      ]
+    },
+    {
+      "id": "DAN.11.9",
+      "number": 9,
+      "text": "I przyjdzie do królestwa króla południa, lecz wróci do swojej ziemi.",
+      "sourceRefs": [
+        "orig.DAN.11.9"
+      ]
+    },
+    {
+      "id": "DAN.11.10",
+      "number": 10,
+      "text": "A jego synowie będą walczyć i zgromadzą tłum licznych wojsk; i jeden przyjdzie, nadchodząc, zalewając i przechodząc; i wróci i będzie walczył aż do jego twierdzy.",
+      "sourceRefs": [
+        "orig.DAN.11.10"
+      ]
+    },
+    {
+      "id": "DAN.11.11",
+      "number": 11,
+      "text": "I rozgoryczy się król południa, i wyjdzie i będzie walczył z nim, z królem północy; i wystawi wielki tłum, a tłum zostanie wydany w jego rękę.",
+      "sourceRefs": [
+        "orig.DAN.11.11"
+      ]
+    },
+    {
+      "id": "DAN.11.12",
+      "number": 12,
+      "text": "Gdy tłum zostanie uniesiony, jego serce się wywyższy; i powali dziesiątki tysięcy, lecz nie okaże się silny.",
+      "sourceRefs": [
+        "orig.DAN.11.12"
+      ]
+    },
+    {
+      "id": "DAN.11.13",
+      "number": 13,
+      "text": "I wróci król północy i wystawi tłum większy niż pierwszy; a po upływie czasów, lat, przyjdzie, nadchodząc, z wielkim wojskiem i wielkim dobytkiem.",
+      "sourceRefs": [
+        "orig.DAN.11.13"
+      ]
+    },
+    {
+      "id": "DAN.11.14",
+      "number": 14,
+      "text": "A w tamtych czasach wielu powstanie przeciw królowi południa; a synowie gwałtowników twojego ludu wywyższą się, aby ustanowić widzenie, lecz upadną.",
+      "sourceRefs": [
+        "orig.DAN.11.14"
+      ]
+    },
+    {
+      "id": "DAN.11.15",
+      "number": 15,
+      "text": "I przyjdzie król północy, usypie wał oblężniczy i zdobędzie miasto warowne; a ramiona południa nie ostoją się, ani jego wybrany lud, i nie będzie siły, by się ostać.",
+      "sourceRefs": [
+        "orig.DAN.11.15"
+      ]
+    },
+    {
+      "id": "DAN.11.16",
+      "number": 16,
+      "text": "A ten, który przeciw niemu przyjdzie, uczyni według swojej woli i nikt nie ostoi się przed nim; i stanie w ziemi ozdoby, a zniszczenie będzie w jego ręce.",
+      "sourceRefs": [
+        "orig.DAN.11.16"
+      ]
+    },
+    {
+      "id": "DAN.11.17",
+      "number": 17,
+      "text": "I zwróci swoje oblicze, aby przyjść z siłą całego swojego królestwa, a prostolinijni będą z nim, i uczyni; i da mu córkę kobiet, aby ją zgubić, lecz ona nie ostoi się i nie będzie dla niego.",
+      "sourceRefs": [
+        "orig.DAN.11.17"
+      ]
+    },
+    {
+      "id": "DAN.11.18",
+      "number": 18,
+      "text": "I zwróci swoje oblicze ku wyspom i zdobędzie wiele; lecz wódz położy kres jego hańbie, tak, zwróci jego hańbę na niego.",
+      "sourceRefs": [
+        "orig.DAN.11.18"
+      ]
+    },
+    {
+      "id": "DAN.11.19",
+      "number": 19,
+      "text": "I zwróci swoje oblicze ku twierdzom swojej ziemi, lecz potknie się i upadnie, i nie zostanie znaleziony.",
+      "sourceRefs": [
+        "orig.DAN.11.19"
+      ]
+    },
+    {
+      "id": "DAN.11.20",
+      "number": 20,
+      "text": "I powstanie na jego miejscu ten, który pośle poborcę przez ozdobę królestwa; lecz w ciągu niewielu dni zostanie złamany, nie w gniewie i nie w wojnie.",
+      "sourceRefs": [
+        "orig.DAN.11.20"
+      ]
+    },
+    {
+      "id": "DAN.11.21",
+      "number": 21,
+      "text": "I powstanie na jego miejscu wzgardzony, któremu nie dano chwały królewskiej; przyjdzie w pokoju i zdobędzie królestwo pochlebstwami.",
+      "sourceRefs": [
+        "orig.DAN.11.21"
+      ]
+    },
+    {
+      "id": "DAN.11.22",
+      "number": 22,
+      "text": "A ramiona powodzi zostaną zalane przed nim i złamane, także książę przymierza.",
+      "sourceRefs": [
+        "orig.DAN.11.22"
+      ]
+    },
+    {
+      "id": "DAN.11.23",
+      "number": 23,
+      "text": "A od czasu połączenia się z nim będzie czynił podstęp; i powstanie i stanie się potężny przy małej liczbie ludzi.",
+      "sourceRefs": [
+        "orig.DAN.11.23"
+      ]
+    },
+    {
+      "id": "DAN.11.24",
+      "number": 24,
+      "text": "W pokoju wejdzie do najżyźniejszych miejsc prowincji i uczyni to, czego nie uczynili jego ojcowie ani ojcowie jego ojców; łup, zdobycz i majątek rozdzieli między nich; i przeciw twierdzom będzie knuł swoje zamysły, aż do czasu.",
+      "sourceRefs": [
+        "orig.DAN.11.24"
+      ]
+    },
+    {
+      "id": "DAN.11.25",
+      "number": 25,
+      "text": "I pobudzi swoją siłę i swoje serce przeciw królowi południa z wielkim wojskiem; a król południa będzie walczył w wojnie z wojskiem wielkim i bardzo potężnym, lecz nie ostoi się, bo będą knuć przeciw niemu zamysły.",
+      "sourceRefs": [
+        "orig.DAN.11.25"
+      ]
+    },
+    {
+      "id": "DAN.11.26",
+      "number": 26,
+      "text": "A ci, którzy jedzą jego wykwintne potrawy, złamią go; jego wojsko zostanie zalane i wielu poległych upadnie.",
+      "sourceRefs": [
+        "orig.DAN.11.26"
+      ]
+    },
+    {
+      "id": "DAN.11.27",
+      "number": 27,
+      "text": "A obaj królowie, ich serca będą ku złu, i przy jednym stole będą mówić kłamstwo; lecz nie powiedzie się, bo koniec jest jeszcze na wyznaczony czas.",
+      "sourceRefs": [
+        "orig.DAN.11.27"
+      ]
+    },
+    {
+      "id": "DAN.11.28",
+      "number": 28,
+      "text": "I wróci do swojej ziemi z wielkim majątkiem, a jego serce będzie przeciw świętemu przymierzu; i uczyni, i wróci do swojej ziemi.",
+      "sourceRefs": [
+        "orig.DAN.11.28"
+      ]
+    },
+    {
+      "id": "DAN.11.29",
+      "number": 29,
+      "text": "W wyznaczonym czasie wróci i przyjdzie na południe, lecz nie będzie jak za pierwszym razem ani jak za ostatnim.",
+      "sourceRefs": [
+        "orig.DAN.11.29"
+      ]
+    },
+    {
+      "id": "DAN.11.30",
+      "number": 30,
+      "text": "I przyjdą przeciw niemu okręty Kittim, i upadnie na duchu, i wróci, i rozgniewa się na święte przymierze, i uczyni; i wróci, i zwróci uwagę na tych, którzy porzucają święte przymierze.",
+      "sourceRefs": [
+        "orig.DAN.11.30"
+      ]
+    },
+    {
+      "id": "DAN.11.31",
+      "number": 31,
+      "text": "I ramiona od niego powstaną i zbezczeszczą świątynię, twierdzę, i usuną to, co stałe, i postawią obrzydliwość pustoszącą.",
+      "sourceRefs": [
+        "orig.DAN.11.31"
+      ]
+    },
+    {
+      "id": "DAN.11.32",
+      "number": 32,
+      "text": "A tych, którzy bezbożnie postępują przeciw przymierzu, zwiedzie pochlebstwami; lecz lud znający swojego Boga umocni się i będzie działał.",
+      "sourceRefs": [
+        "orig.DAN.11.32"
+      ]
+    },
+    {
+      "id": "DAN.11.33",
+      "number": 33,
+      "text": "A rozumni spośród ludu pouczą wielu; lecz będą upadać od miecza i płomienia, w niewoli i łupieniu, przez dni.",
+      "sourceRefs": [
+        "orig.DAN.11.33"
+      ]
+    },
+    {
+      "id": "DAN.11.34",
+      "number": 34,
+      "text": "A gdy będą upadać, otrzymają małą pomoc; i wielu przyłączy się do nich pochlebstwami.",
+      "sourceRefs": [
+        "orig.DAN.11.34"
+      ]
+    },
+    {
+      "id": "DAN.11.35",
+      "number": 35,
+      "text": "A niektórzy z rozumnych upadną, aby ich przetopić, oczyścić i wybielić aż do czasu końca, bo jeszcze jest wyznaczony czas.",
+      "sourceRefs": [
+        "orig.DAN.11.35"
+      ]
+    },
+    {
+      "id": "DAN.11.36",
+      "number": 36,
+      "text": "I król uczyni według swojej woli, i wywyższy się i wyniesie ponad każdego boga; i przeciw Bogu bogów będzie mówił rzeczy zdumiewające, i będzie mu się powodziło, aż dopełni się gniew; bo to, co postanowiono, zostanie uczynione.",
+      "sourceRefs": [
+        "orig.DAN.11.36"
+      ]
+    },
+    {
+      "id": "DAN.11.37",
+      "number": 37,
+      "text": "Na bogów swoich ojców nie zwróci uwagi, ani na pragnienie kobiet, ani na żadnego boga nie zwróci uwagi, bo wyniesie się ponad wszystko.",
+      "sourceRefs": [
+        "orig.DAN.11.37"
+      ]
+    },
+    {
+      "id": "DAN.11.38",
+      "number": 38,
+      "text": "Lecz boga twierdz uczci na jego miejscu; boga, którego nie znali jego ojcowie, uczci złotem, srebrem, drogim kamieniem i kosztownościami.",
+      "sourceRefs": [
+        "orig.DAN.11.38"
+      ]
+    },
+    {
+      "id": "DAN.11.39",
+      "number": 39,
+      "text": "I postąpi wobec twierdz warownych z obcym bogiem: tych, którzy go uznają, obsypie chwałą, ustanowi ich panami nad wieloma i rozdzieli ziemię za zapłatę.",
+      "sourceRefs": [
+        "orig.DAN.11.39"
+      ]
+    },
+    {
+      "id": "DAN.11.40",
+      "number": 40,
+      "text": "A w czasie końca będzie się z nim ścierał król południa; a król północy runie na niego z rydwanami, jeźdźcami i licznymi okrętami; i wejdzie do ziem, zaleje i przejdzie.",
+      "sourceRefs": [
+        "orig.DAN.11.40"
+      ]
+    },
+    {
+      "id": "DAN.11.41",
+      "number": 41,
+      "text": "I wejdzie do ziemi ozdoby, a wielu upadnie; lecz ci ujdą z jego ręki: Edom, Moab i główna część synów Ammona.",
+      "sourceRefs": [
+        "orig.DAN.11.41"
+      ]
+    },
+    {
+      "id": "DAN.11.42",
+      "number": 42,
+      "text": "I wyciągnie swoją rękę przeciw ziemiom, a ziemia Egiptu nie ujdzie.",
+      "sourceRefs": [
+        "orig.DAN.11.42"
+      ]
+    },
+    {
+      "id": "DAN.11.43",
+      "number": 43,
+      "text": "I opanuje skarby złota i srebra oraz wszystkie kosztowności Egiptu; a Libijczycy i Kuszyci będą przy jego krokach.",
+      "sourceRefs": [
+        "orig.DAN.11.43"
+      ]
+    },
+    {
+      "id": "DAN.11.44",
+      "number": 44,
+      "text": "Lecz wieści ze wschodu i z północy go przerazi; i wyjdzie z wielką zapalczywością, aby zniszczyć i wytępić wielu.",
+      "sourceRefs": [
+        "orig.DAN.11.44"
+      ]
+    },
+    {
+      "id": "DAN.11.45",
+      "number": 45,
+      "text": "I rozbije namioty swojego pałacu między morzami a górą świętej ozdoby; i dojdzie do swojego końca, a nikt mu nie pomoże.",
+      "sourceRefs": [
+        "orig.DAN.11.45"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.DAN.11.1",
+      "verseNumber": 1,
+      "text": "וַאֲנִי֙ בִּשְׁנַ֣ת אַחַ֔ת לְדָרְיָ֖וֶשׁ הַמָּדִ֑י עָמְדִ֛י לְמַחֲזִ֥יק וּלְמָע֖וֹז לֽוֹ ׃ Lematy: וַאֲנִי֙ (c/589; HC/Pp1cs); בִּשְׁנַ֣ת (b/8141; HR/Ncfsc); אַחַ֔ת (259; HAcfsa); לְדָרְיָ֖וֶשׁ (l/1867; HR/Np); הַמָּדִ֑י (d/4075; HTd/Ngmsa); עָמְדִ֛י (5975; HNcmsc/Sp1cs); לְמַחֲזִ֥יק (l/2388; HR/Vhrmsa); וּלְמָע֖וֹז (c/l/4581; HC/R/Ncmsa); לֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.2",
+      "verseNumber": 2,
+      "text": "וְעַתָּ֕ה אֱמֶ֖ת אַגִּ֣יד לָ֑ךְ הִנֵּה־עוֹד֩ שְׁלֹשָׁ֨ה מְלָכִ֜ים עֹמְדִ֣ים לְפָרַ֗ס וְהָֽרְבִיעִי֙ יַעֲשִׁ֤יר עֹֽשֶׁר־גָּדוֹל֙ מִכֹּ֔ל וּכְחֶזְקָת֣וֹ בְעָשְׁר֔וֹ יָעִ֣יר הַכֹּ֔ל אֵ֖ת מַלְכ֥וּת יָוָֽן ׃ Lematy: וְעַתָּ֕ה (c/6258; HC/D); אֱמֶ֖ת (571; HNcfsa); אַגִּ֣יד (5046; HVhi1cs); לָ֑ךְ (l; HR/Sp2fs); הִנֵּה (2009; HTm); עוֹד֩ (5750; HD); שְׁלֹשָׁ֨ה (7969; HAcmsa); מְלָכִ֜ים (4428; HNcmpa); עֹמְדִ֣ים (5975; HVqrmpa); לְפָרַ֗ס (l/6539; HR/Np); וְהָֽרְבִיעִי֙ (c/d/7243; HC/Td/Aomsa); יַעֲשִׁ֤יר (6238; HVhi3ms); עֹֽשֶׁר (6239; HNcmsa); גָּדוֹל֙ (1419 a; HAamsa); מִכֹּ֔ל (m/3605; HR/Ncmsa); וּכְחֶזְקָת֣וֹ (c/k/2393; HC/R/Ncfsc/Sp3ms); בְעָשְׁר֔וֹ (b/6239; HR/Ncmsc/Sp3ms); יָעִ֣יר (5782; HVhi3ms); הַכֹּ֔ל (d/3605; HTd/Ncmsa); אֵ֖ת (853; HTo); מַלְכ֥וּת (4438; HNcfsc); יָוָֽן (3120; HNp)."
+    },
+    {
+      "id": "orig.DAN.11.3",
+      "verseNumber": 3,
+      "text": "וְעָמַ֖ד מֶ֣לֶךְ גִּבּ֑וֹר וּמָשַׁל֙ מִמְשָׁ֣ל רַ֔ב וְעָשָׂ֖ה כִּרְצוֹנֽוֹ ׃ Lematy: וְעָמַ֖ד (c/5975; HC/Vqq3ms); מֶ֣לֶךְ (4428; HNcmsc); גִּבּ֑וֹר (1368; HAamsa); וּמָשַׁל֙ (c/4910; HC/Vqq3ms); מִמְשָׁ֣ל (4474; HNcbsa); רַ֔ב (7227 a; HAamsa); וְעָשָׂ֖ה (c/6213 a; HC/Vqq3ms); כִּרְצוֹנֽוֹ (k/7522; HR/Ncmsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.4",
+      "verseNumber": 4,
+      "text": "וּכְעָמְדוֹ֙ תִּשָּׁבֵ֣ר מַלְכוּת֔וֹ וְתֵחָ֕ץ לְאַרְבַּ֖ע רוּח֣וֹת הַשָּׁמָ֑יִם וְלֹ֣א לְאַחֲרִית֗וֹ וְלֹ֤א כְמָשְׁלוֹ֙ אֲשֶׁ֣ר מָשָׁ֔ל כִּ֤י תִנָּתֵשׁ֙ מַלְכוּת֔וֹ וְלַאֲחֵרִ֖ים מִלְּבַד־אֵֽלֶּה ׃ Lematy: וּכְעָמְדוֹ֙ (c/k/5975; HC/R/Vqc/Sp3ms); תִּשָּׁבֵ֣ר (7665; HVNi3fs); מַלְכוּת֔וֹ (4438; HNcfsc/Sp3ms); וְתֵחָ֕ץ (c/2673; HC/VNj3fs); לְאַרְבַּ֖ע (l/702; HR/Acfsa); רוּח֣וֹת (7307; HNcbpc); הַשָּׁמָ֑יִם (d/8064; HTd/Ncmpa); וְלֹ֣א (c/3808; HC/Tn); לְאַחֲרִית֗וֹ (l/319; HR/Ncfsc/Sp3ms); וְלֹ֤א (c/3808; HC/Tn); כְמָשְׁלוֹ֙ (k/4915 b; HR/Ncmsc/Sp3ms); אֲשֶׁ֣ר (834 a; HTr); מָשָׁ֔ל (4910; HVqp3ms); כִּ֤י (3588 a; HC); תִנָּתֵשׁ֙ (5428; HVNi3fs); מַלְכוּת֔וֹ (4438; HNcfsc/Sp3ms); וְלַאֲחֵרִ֖ים (c/l/312; HC/R/Aampa); מִלְּבַד (m/l/905; HR/R/Ncmsc); אֵֽלֶּה (428; HPdxcp)."
+    },
+    {
+      "id": "orig.DAN.11.5",
+      "verseNumber": 5,
+      "text": "וְיֶחֱזַ֥ק מֶֽלֶךְ־הַנֶּ֖גֶב וּמִן־שָׂרָ֑יו וְיֶחֱזַ֤ק עָלָיו֙ וּמָשָׁ֔ל מִמְשָׁ֥ל רַ֖ב מֶמְשַׁלְתּֽוֹ ׃ Lematy: וְיֶחֱזַ֥ק (c/2388; HC/Vqi3ms); מֶֽלֶךְ (4428; HNcmsc); הַנֶּ֖גֶב (d/5045; HTd/Ncmsa); וּמִן (c/4480 a; HC/R); שָׂרָ֑יו (8269; HNcmpc/Sp3ms); וְיֶחֱזַ֤ק (c/2388; HC/Vqi3ms); עָלָיו֙ (5921 a; HR/Sp3ms); וּמָשָׁ֔ל (c/4910; HC/Vqq3ms); מִמְשָׁ֥ל (4474; HNcbsa); רַ֖ב (7227 a; HAamsa); מֶמְשַׁלְתּֽוֹ (4475; HNcbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.6",
+      "verseNumber": 6,
+      "text": "וּלְקֵ֤ץ שָׁנִים֙ יִתְחַבָּ֔רוּ וּבַ֣ת מֶֽלֶךְ־הַנֶּ֗גֶב תָּבוֹא֙ אֶל־מֶ֣לֶךְ הַצָּפ֔וֹן לַעֲשׂ֖וֹת מֵישָׁרִ֑ים וְלֹֽא־תַעְצֹ֞ר כּ֣וֹחַ הַזְּר֗וֹעַ וְלֹ֤א יַעֲמֹד֙ וּזְרֹע֔וֹ וְתִנָּתֵ֨ן הִ֤יא וּמְבִיאֶ֨יהָ֙ וְהַיֹּ֣לְדָ֔הּ וּמַחֲזִקָ֖הּ בָּעִתִּֽים ׃ Lematy: וּלְקֵ֤ץ (c/l/7093; HC/R/Ncmsc); שָׁנִים֙ (8141; HNcfpa); יִתְחַבָּ֔רוּ (2266; HVti3mp); וּבַ֣ת (c/1323; HC/Ncfsc); מֶֽלֶךְ (4428; HNcmsc); הַנֶּ֗גֶב (d/5045; HTd/Ncmsa); תָּבוֹא֙ (935; HVqi3fs); אֶל (413; HR); מֶ֣לֶךְ (4428; HNcmsc); הַצָּפ֔וֹן (d/6828; HTd/Ncfsa); לַעֲשׂ֖וֹת (l/6213 a; HR/Vqc); מֵישָׁרִ֑ים (4339; HNcmpa); וְלֹֽא (c/3808; HC/Tn); תַעְצֹ֞ר (6113; HVqi3fs); כּ֣וֹחַ (3581 b; HNcmsc); הַזְּר֗וֹעַ (d/2220; HTd/Ncbsa); וְלֹ֤א (c/3808; HC/Tn); יַעֲמֹד֙ (5975; HVqi3ms); וּזְרֹע֔וֹ (c/2220; HC/Ncbsc/Sp3ms); וְתִנָּתֵ֨ן (c/5414; HC/VNi3fs); הִ֤יא (1931; HPp3fs); וּמְבִיאֶ֨יהָ֙ (c/935; HC/Vhrmpc/Sp3fs); וְהַיֹּ֣לְדָ֔הּ (c/d/3205; HC/Td/Vqrmsc/Sp3fs); וּמַחֲזִקָ֖הּ (c/2388; HC/Vhrmsc/Sp3fs); בָּעִתִּֽים (b/6256; HRd/Ncbpa)."
+    },
+    {
+      "id": "orig.DAN.11.7",
+      "verseNumber": 7,
+      "text": "וְעָמַ֛ד מִנֵּ֥צֶר שָׁרָשֶׁ֖יהָ כַּנּ֑וֹ וְיָבֹ֣א אֶל־הַחַ֗יִל וְיָבֹא֙ בְּמָעוֹז֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְעָשָׂ֥ה בָהֶ֖ם וְהֶחֱזִֽיק ׃ Lematy: וְעָמַ֛ד (c/5975; HC/Vqq3ms); מִנֵּ֥צֶר (m/5342; HR/Ncmsc); שָׁרָשֶׁ֖יהָ (8328; HNcmpc/Sp3fs); כַּנּ֑וֹ (3653; HNcmsc/Sp3ms); וְיָבֹ֣א (c/935; HC/Vqi3ms); אֶל (413; HR); הַחַ֗יִל (d/2428; HTd/Ncmsa); וְיָבֹא֙ (c/935; HC/Vqi3ms); בְּמָעוֹז֙ (b/4581; HR/Ncmsc); מֶ֣לֶךְ (4428; HNcmsc); הַצָּפ֔וֹן (d/6828; HTd/Ncfsa); וְעָשָׂ֥ה (c/6213 a; HC/Vqq3ms); בָהֶ֖ם (b; HR/Sp3mp); וְהֶחֱזִֽיק (c/2388; HC/Vhq3ms)."
+    },
+    {
+      "id": "orig.DAN.11.8",
+      "verseNumber": 8,
+      "text": "וְגַ֣ם אֱֽלֹהֵיהֶ֡ם עִם־נְסִֽכֵיהֶם֩ עִם־כְּלֵ֨י חֶמְדָּתָ֜ם כֶּ֧סֶף וְזָהָ֛ב בַּשְּׁבִ֖י יָבִ֣א מִצְרָ֑יִם וְהוּא֙ שָׁנִ֣ים יַעֲמֹ֔ד מִמֶּ֖לֶךְ הַצָּפֽוֹן ׃ Lematy: וְגַ֣ם (c/1571; HC/Ta); אֱֽלֹהֵיהֶ֡ם (430; HNcmpc/Sp3mp); עִם (5973 a; HR); נְסִֽכֵיהֶם֩ (5257 a; HNcmpc/Sp3mp); עִם (5973 a; HR); כְּלֵ֨י (3627; HNcmpc); חֶמְדָּתָ֜ם (2532 a; HNcfsc/Sp3mp); כֶּ֧סֶף (3701; HNcmsa); וְזָהָ֛ב (c/2091; HC/Ncmsa); בַּשְּׁבִ֖י (b/7628 a; HRd/Ncbsa); יָבִ֣א (935; HVhi3ms); מִצְרָ֑יִם (4714; HNp); וְהוּא֙ (c/1931; HC/Pp3ms); שָׁנִ֣ים (8141; HNcfpa); יַעֲמֹ֔ד (5975; HVqi3ms); מִמֶּ֖לֶךְ (m/4428; HR/Ncmsc); הַצָּפֽוֹן (d/6828; HTd/Ncfsa)."
+    },
+    {
+      "id": "orig.DAN.11.9",
+      "verseNumber": 9,
+      "text": "וּבָ֗א בְּמַלְכוּת֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְשָׁ֖ב אֶל־אַדְמָתֽוֹ ׃ Lematy: וּבָ֗א (c/935; HC/Vqq3ms); בְּמַלְכוּת֙ (b/4438; HR/Ncfsa); מֶ֣לֶךְ (4428; HNcmsc); הַנֶּ֔גֶב (d/5045; HTd/Ncmsa); וְשָׁ֖ב (c/7725; HC/Vqq3ms); אֶל (413; HR); אַדְמָתֽוֹ (127; HNcfsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.10",
+      "verseNumber": 10,
+      "text": "[ketiw: ובנו] יִתְגָּר֗וּ וְאָסְפוּ֙ הֲמוֹן֙ חֲיָלִ֣ים רַבִּ֔ים וּבָ֥א ב֖וֹא וְשָׁטַ֣ף וְעָבָ֑ר וְיָשֹׁ֥ב [ketiw: ויתגרו] עַד־[ketiw: מעזה] ׃ Lematy: [ketiw: ובנו] (c/1121 a; HC/Ncmsc/Sp3ms); יִתְגָּר֗וּ (1624; HVti3mp); וְאָסְפוּ֙ (c/622; HC/Vqq3cp); הֲמוֹן֙ (1995 a; HNcmsc); חֲיָלִ֣ים (2428; HNcmpa); רַבִּ֔ים (7227 a; HAampa); וּבָ֥א (c/935; HC/Vqq3ms); ב֖וֹא (935; HVqa); וְשָׁטַ֣ף (c/7857; HC/Vqq3ms); וְעָבָ֑ר (c/5674 a; HC/Vqp3ms); וְיָשֹׁ֥ב (c/7725; HC/Vqj3ms); [ketiw: ויתגרו] (c/1624; HC/Vti3mp); עַד (5704; HR); [ketiw: מעזה] (4581; HNcmsc/Sp3fs)."
+    },
+    {
+      "id": "orig.DAN.11.11",
+      "verseNumber": 11,
+      "text": "וְיִתְמַרְמַר֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיָצָ֕א וְנִלְחַ֥ם עִמּ֖וֹ עִם־מֶ֣לֶךְ הַצָּפ֑וֹן וְהֶעֱמִיד֙ הָמ֣וֹן רָ֔ב וְנִתַּ֥ן הֶהָמ֖וֹן בְּיָדֽוֹ ׃ Lematy: וְיִתְמַרְמַר֙ (c/4843; HC/Vfi3ms); מֶ֣לֶךְ (4428; HNcmsc); הַנֶּ֔גֶב (d/5045; HTd/Ncmsa); וְיָצָ֕א (c/3318; HC/Vqq3ms); וְנִלְחַ֥ם (c/3898 a; HC/VNq3ms); עִמּ֖וֹ (5973 a; HR/Sp3ms); עִם (5973 a; HR); מֶ֣לֶךְ (4428; HNcmsc); הַצָּפ֑וֹן (d/6828; HTd/Ncfsa); וְהֶעֱמִיד֙ (c/5975; HC/Vhq3ms); הָמ֣וֹן (1995 a; HNcmsa); רָ֔ב (7227 a; HAamsa); וְנִתַּ֥ן (c/5414; HC/VNq3ms); הֶהָמ֖וֹן (d/1995 a; HTd/Ncmsa); בְּיָדֽוֹ (b/3027; HR/Ncbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.12",
+      "verseNumber": 12,
+      "text": "וְנִשָּׂ֥א הֶהָמ֖וֹן [ketiw: ירום] לְבָב֑וֹ וְהִפִּ֛יל רִבֹּא֖וֹת וְלֹ֥א יָעֽוֹז ׃ Lematy: וְנִשָּׂ֥א (c/5375; HC/VNq3ms); הֶהָמ֖וֹן (d/1995 a; HTd/Ncmsa); [ketiw: ירום] (7311 a; HVqi3ms); לְבָב֑וֹ (3824; HNcmsc/Sp3ms); וְהִפִּ֛יל (c/5307; HC/Vhp3ms); רִבֹּא֖וֹת (7239; HNcbpa); וְלֹ֥א (c/3808; HC/Tn); יָעֽוֹז (5810; HVqi3ms)."
+    },
+    {
+      "id": "orig.DAN.11.13",
+      "verseNumber": 13,
+      "text": "וְשָׁב֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְהֶעֱמִ֣יד הָמ֔וֹן רַ֖ב מִן־הָרִאשׁ֑וֹן וּלְקֵ֨ץ הָֽעִתִּ֤ים שָׁנִים֙ יָ֣בוֹא ב֔וֹא בְּחַ֥יִל גָּד֖וֹל וּבִרְכ֥וּשׁ רָֽב ׃ Lematy: וְשָׁב֙ (c/7725; HC/Vqq3ms); מֶ֣לֶךְ (4428; HNcmsc); הַצָּפ֔וֹן (d/6828; HTd/Ncfsa); וְהֶעֱמִ֣יד (c/5975; HC/Vhq3ms); הָמ֔וֹן (1995 a; HNcmsa); רַ֖ב (7227 a; HAamsa); מִן (4480 a; HR); הָרִאשׁ֑וֹן (d/7223; HTd/Aomsa); וּלְקֵ֨ץ (c/l/7093; HC/R/Ncmsc); הָֽעִתִּ֤ים (d/6256; HTd/Ncbpa); שָׁנִים֙ (8141; HNcfpa); יָ֣בוֹא (935; HVqi3ms); ב֔וֹא (935; HVqa); בְּחַ֥יִל (b/2428; HR/Ncmsa); גָּד֖וֹל (1419 a; HAamsa); וּבִרְכ֥וּשׁ (c/b/7399; HC/R/Ncmsa); רָֽב (7227 a; HAamsa)."
+    },
+    {
+      "id": "orig.DAN.11.14",
+      "verseNumber": 14,
+      "text": "וּבָעִתִּ֣ים הָהֵ֔ם רַבִּ֥ים יַֽעַמְד֖וּ עַל־מֶ֣לֶךְ הַנֶּ֑גֶב וּבְנֵ֣י ׀ פָּרִיצֵ֣י עַמְּךָ֗ יִֽנַּשְּׂא֛וּ לְהַעֲמִ֥יד חָז֖וֹן וְנִכְשָֽׁלוּ ׃ Lematy: וּבָעִתִּ֣ים (c/b/6256; HC/Rd/Ncbpa); הָהֵ֔ם (d/1992; HTd/Pp3mp); רַבִּ֥ים (7227 a; HAampa); יַֽעַמְד֖וּ (5975; HVqi3mp); עַל (5921 a; HR); מֶ֣לֶךְ (4428; HNcmsc); הַנֶּ֑גֶב (d/5045; HTd/Ncmsa); וּבְנֵ֣י (c/1121 a; HC/Ncmpc); פָּרִיצֵ֣י (6530; HNcmpc); עַמְּךָ֗ (5971 a; HNcmsc/Sp2ms); יִֽנַּשְּׂא֛וּ (5375; HVti3mp); לְהַעֲמִ֥יד (l/5975; HR/Vhc); חָז֖וֹן (2377; HNcmsa); וְנִכְשָֽׁלוּ (c/3782; HC/VNq3cp)."
+    },
+    {
+      "id": "orig.DAN.11.15",
+      "verseNumber": 15,
+      "text": "וְיָבֹא֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְיִשְׁפֹּךְ֙ סֽוֹלֲלָ֔ה וְלָכַ֖ד עִ֣יר מִבְצָר֑וֹת וּזְרֹע֤וֹת הַנֶּ֨גֶב֙ לֹ֣א יַעֲמֹ֔דוּ וְעַם֙ מִבְחָרָ֔יו וְאֵ֥ין כֹּ֖חַ לַעֲמֹֽד ׃ Lematy: וְיָבֹא֙ (c/935; HC/Vqi3ms); מֶ֣לֶךְ (4428; HNcmsc); הַצָּפ֔וֹן (d/6828; HTd/Ncfsa); וְיִשְׁפֹּךְ֙ (c/8210; HC/Vqi3ms); סֽוֹלֲלָ֔ה (5550; HNcfsa); וְלָכַ֖ד (c/3920; HC/Vqq3ms); עִ֣יר (5892 b; HNcfsc); מִבְצָר֑וֹת (4013; HNcmpa); וּזְרֹע֤וֹת (c/2220; HC/Ncbpc); הַנֶּ֨גֶב֙ (d/5045; HTd/Ncmsa); לֹ֣א (3808; HTn); יַעֲמֹ֔דוּ (5975; HVqi3mp); וְעַם֙ (c/5971 a; HC/Ncmsc); מִבְחָרָ֔יו (4005; HNcmpc/Sp3ms); וְאֵ֥ין (c/369; HC/Tn); כֹּ֖חַ (3581 b; HNcmsa); לַעֲמֹֽד (l/5975; HR/Vqc)."
+    },
+    {
+      "id": "orig.DAN.11.16",
+      "verseNumber": 16,
+      "text": "וְיַ֨עַשׂ הַבָּ֤א אֵלָיו֙ כִּרְצוֹנ֔וֹ וְאֵ֥ין עוֹמֵ֖ד לְפָנָ֑יו וְיַעֲמֹ֥ד בְּאֶֽרֶץ־הַצְּבִ֖י וְכָלָ֥ה בְיָדֽוֹ ׃ Lematy: וְיַ֨עַשׂ (c/6213 a; HC/Vqj3ms); הַבָּ֤א (d/935; HTd/Vqrmsa); אֵלָיו֙ (413; HR/Sp3ms); כִּרְצוֹנ֔וֹ (k/7522; HR/Ncmsc/Sp3ms); וְאֵ֥ין (c/369; HC/Tn); עוֹמֵ֖ד (5975; HVqrmsa); לְפָנָ֑יו (l/6440; HR/Ncbpc/Sp3ms); וְיַעֲמֹ֥ד (c/5975; HC/Vqi3ms); בְּאֶֽרֶץ (b/776; HR/Ncbsc); הַצְּבִ֖י (d/6643 a; HTd/Ncmsa); וְכָלָ֥ה (c/3615; HC/Ncfsa); בְיָדֽוֹ (b/3027; HR/Ncbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.17",
+      "verseNumber": 17,
+      "text": "וְיָשֵׂ֣ם ׀ פָּ֠נָיו לָב֞וֹא בְּתֹ֧קֶף כָּל־מַלְכוּת֛וֹ וִישָׁרִ֥ים עִמּ֖וֹ וְעָשָׂ֑ה וּבַ֤ת הַנָּשִׁים֙ יִתֶּן־ל֣וֹ לְהַשְׁחִיתָ֔הּ וְלֹ֥א תַעֲמֹ֖ד וְלֹא־ל֥וֹ תִהְיֶֽה ׃ Lematy: וְיָשֵׂ֣ם (c/7760 a; HC/Vqj3ms); פָּ֠נָיו (6440; HNcbpc/Sp3ms); לָב֞וֹא (l/935; HR/Vqc); בְּתֹ֧קֶף (b/8633; HR/Ncmsc); כָּל (3605; HNcmsc); מַלְכוּת֛וֹ (4438; HNcfsc/Sp3ms); וִישָׁרִ֥ים (c/3477; HC/Aampa); עִמּ֖וֹ (5973 a; HR/Sp3ms); וְעָשָׂ֑ה (c/6213 a; HC/Vqq3ms); וּבַ֤ת (c/1323; HC/Ncfsc); הַנָּשִׁים֙ (d/802; HTd/Ncfpa); יִתֶּן (5414; HVqi3ms); ל֣וֹ (l; HR/Sp3ms); לְהַשְׁחִיתָ֔הּ (l/7843; HR/Vhc/Sp3fs); וְלֹ֥א (c/3808; HC/Tn); תַעֲמֹ֖ד (5975; HVqi3fs); וְלֹא (c/3808; HC/Tn); ל֥וֹ (l; HR/Sp3ms); תִהְיֶֽה (1961; HVqi3fs)."
+    },
+    {
+      "id": "orig.DAN.11.18",
+      "verseNumber": 18,
+      "text": "[ketiw: וישב] ׀ פָּנָ֛יו לְאִיִּ֖ים וְלָכַ֣ד רַבִּ֑ים וְהִשְׁבִּ֨ית קָצִ֤ין חֶרְפָּתוֹ֙ ל֔וֹ בִּלְתִּ֥י חֶרְפָּת֖וֹ יָשִׁ֥יב לֽוֹ ׃ Lematy: [ketiw: וישב] (c/7725; HC/Vhi3ms); פָּנָ֛יו (6440; HNcbpc/Sp3ms); לְאִיִּ֖ים (l/339; HR/Ncmpa); וְלָכַ֣ד (c/3920; HC/Vqq3ms); רַבִּ֑ים (7227 a; HAampa); וְהִשְׁבִּ֨ית (c/7673 a; HC/Vhq3ms); קָצִ֤ין (7101; HNcmsa); חֶרְפָּתוֹ֙ (2781; HNcfsc/Sp3ms); ל֔וֹ (l; HR/Sp3ms); בִּלְתִּ֥י (1115; HC); חֶרְפָּת֖וֹ (2781; HNcfsc/Sp3ms); יָשִׁ֥יב (7725; HVhi3ms); לֽוֹ (l; HR/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.19",
+      "verseNumber": 19,
+      "text": "וְיָשֵׁ֣ב פָּנָ֔יו לְמָעוּזֵּ֖י אַרְצ֑וֹ וְנִכְשַׁ֥ל וְנָפַ֖ל וְלֹ֥א יִמָּצֵֽא ׃ Lematy: וְיָשֵׁ֣ב (c/7725; HC/Vhj3ms); פָּנָ֔יו (6440; HNcbpc/Sp3ms); לְמָעוּזֵּ֖י (l/4581; HR/Ncmpc); אַרְצ֑וֹ (776; HNcbsc/Sp3ms); וְנִכְשַׁ֥ל (c/3782; HC/VNq3ms); וְנָפַ֖ל (c/5307; HC/Vqq3ms); וְלֹ֥א (c/3808; HC/Tn); יִמָּצֵֽא (4672; HVNi3ms)."
+    },
+    {
+      "id": "orig.DAN.11.20",
+      "verseNumber": 20,
+      "text": "וְעָמַ֧ד עַל־כַּנּ֛וֹ מַעֲבִ֥יר נוֹגֵ֖שׂ הֶ֣דֶר מַלְכ֑וּת וּבְיָמִ֤ים אֲחָדִים֙ יִשָּׁבֵ֔ר וְלֹ֥א בְאַפַּ֖יִם וְלֹ֥א בְמִלְחָמָֽה ׃ Lematy: וְעָמַ֧ד (c/5975; HC/Vqq3ms); עַל (5921 a; HR); כַּנּ֛וֹ (3653; HNcmsc/Sp3ms); מַעֲבִ֥יר (5674 a; HVhrmsa); נוֹגֵ֖שׂ (5065; HVqrmsa); הֶ֣דֶר (1925; HNcmsc); מַלְכ֑וּת (4438; HNcfsa); וּבְיָמִ֤ים (c/b/3117; HC/R/Ncmpa); אֲחָדִים֙ (259; HAcmpa); יִשָּׁבֵ֔ר (7665; HVNi3ms); וְלֹ֥א (c/3808; HC/Tn); בְאַפַּ֖יִם (b/639; HR/Ncmda); וְלֹ֥א (c/3808; HC/Tn); בְמִלְחָמָֽה (b/4421; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.DAN.11.21",
+      "verseNumber": 21,
+      "text": "וְעָמַ֤ד עַל־כַּנּוֹ֙ נִבְזֶ֔ה וְלֹא־נָתְנ֥וּ עָלָ֖יו ה֣וֹד מַלְכ֑וּת וּבָ֣א בְשַׁלְוָ֔ה וְהֶחֱזִ֥יק מַלְכ֖וּת בַּחֲלַקְלַקּֽוֹת ׃ Lematy: וְעָמַ֤ד (c/5975; HC/Vqq3ms); עַל (5921 a; HR); כַּנּוֹ֙ (3653; HNcmsc/Sp3ms); נִבְזֶ֔ה (959; HVNrmsa); וְלֹא (c/3808; HC/Tn); נָתְנ֥וּ (5414; HVqp3cp); עָלָ֖יו (5921 a; HR/Sp3ms); ה֣וֹד (1935; HNcmsc); מַלְכ֑וּת (4438; HNcfsa); וּבָ֣א (c/935; HC/Vqq3ms); בְשַׁלְוָ֔ה (b/7962; HR/Ncfsa); וְהֶחֱזִ֥יק (c/2388; HC/Vhq3ms); מַלְכ֖וּת (4438; HNcfsa); בַּחֲלַקְלַקּֽוֹת (b/2519; HR/Ncfpa)."
+    },
+    {
+      "id": "orig.DAN.11.22",
+      "verseNumber": 22,
+      "text": "וּזְרֹע֥וֹת הַשֶּׁ֛טֶף יִשָּׁטְפ֥וּ מִלְּפָנָ֖יו וְיִשָּׁבֵ֑רוּ וְגַ֖ם נְגִ֥יד בְּרִֽית ׃ Lematy: וּזְרֹע֥וֹת (c/2220; HC/Ncbpc); הַשֶּׁ֛טֶף (d/7858; HTd/Ncmsa); יִשָּׁטְפ֥וּ (7857; HVNi3mp); מִלְּפָנָ֖יו (m/l/6440; HR/R/Ncbpc/Sp3ms); וְיִשָּׁבֵ֑רוּ (c/7665; HC/VNi3mp); וְגַ֖ם (c/1571; HC/Ta); נְגִ֥יד (5057; HNcmsc); בְּרִֽית (1285; HNcfsa)."
+    },
+    {
+      "id": "orig.DAN.11.23",
+      "verseNumber": 23,
+      "text": "וּמִן־הִֽתְחַבְּר֥וּת אֵלָ֖יו יַעֲשֶׂ֣ה מִרְמָ֑ה וְעָלָ֥ה וְעָצַ֖ם בִּמְעַט־גּֽוֹי ׃ Lematy: וּמִן (c/4480 a; HC/R); הִֽתְחַבְּר֥וּת (2266; HVtc); אֵלָ֖יו (413; HR/Sp3ms); יַעֲשֶׂ֣ה (6213 a; HVqi3ms); מִרְמָ֑ה (4820; HNcfsa); וְעָלָ֥ה (c/5927; HC/Vqq3ms); וְעָצַ֖ם (c/6105 a; HC/Vqq3ms); בִּמְעַט (b/4592; HR/Ncmsc); גּֽוֹי (1471 a; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.11.24",
+      "verseNumber": 24,
+      "text": "בְּשַׁלְוָ֞ה וּבְמִשְׁמַנֵּ֣י מְדִינָה֮ יָבוֹא֒ וְעָשָׂ֗ה אֲשֶׁ֨ר לֹא־עָשׂ֤וּ אֲבֹתָיו֙ וַאֲב֣וֹת אֲבֹתָ֔יו בִּזָּ֧ה וְשָׁלָ֛ל וּרְכ֖וּשׁ לָהֶ֣ם יִבְז֑וֹר וְעַ֧ל מִבְצָרִ֛ים יְחַשֵּׁ֥ב מַחְשְׁבֹתָ֖יו וְעַד־עֵֽת ׃ Lematy: בְּשַׁלְוָ֞ה (b/7962; HR/Ncfsa); וּבְמִשְׁמַנֵּ֣י (c/b/4924 b; HC/R/Ncmpc); מְדִינָה֮ (4082; HNcfsa); יָבוֹא֒ (935; HVqi3ms); וְעָשָׂ֗ה (c/6213 a; HC/Vqq3ms); אֲשֶׁ֨ר (834 a; HTr); לֹא (3808; HTn); עָשׂ֤וּ (6213 a; HVqp3cp); אֲבֹתָיו֙ (1; HNcmpc/Sp3ms); וַאֲב֣וֹת (c/1; HC/Ncmpc); אֲבֹתָ֔יו (1; HNcmpc/Sp3ms); בִּזָּ֧ה (961; HNcfsa); וְשָׁלָ֛ל (c/7998; HC/Ncmsa); וּרְכ֖וּשׁ (c/7399; HC/Ncmsa); לָהֶ֣ם (l; HR/Sp3mp); יִבְז֑וֹר (967; HVqi3ms); וְעַ֧ל (c/5921 a; HC/R); מִבְצָרִ֛ים (4013; HNcmpa); יְחַשֵּׁ֥ב (2803; HVpi3ms); מַחְשְׁבֹתָ֖יו (4284; HNcfpc/Sp3ms); וְעַד (c/5704; HC/R); עֵֽת (6256; HNcbsa)."
+    },
+    {
+      "id": "orig.DAN.11.25",
+      "verseNumber": 25,
+      "text": "וְיָעֵר֩ כֹּח֨וֹ וּלְבָב֜וֹ עַל־מֶ֣לֶךְ הַנֶּגֶב֮ בְּחַ֣יִל גָּדוֹל֒ וּמֶ֣לֶךְ הַנֶּ֗גֶב יִתְגָּרֶה֙ לַמִּלְחָמָ֔ה בְּחַֽיִל־גָּד֥וֹל וְעָצ֖וּם עַד־מְאֹ֑ד וְלֹ֣א יַעֲמֹ֔ד כִּֽי־יַחְשְׁב֥וּ עָלָ֖יו מַחֲשָׁבֽוֹת ׃ Lematy: וְיָעֵר֩ (c/5782; HC/Vhj3ms); כֹּח֨וֹ (3581 b; HNcmsc/Sp3ms); וּלְבָב֜וֹ (c/3824; HC/Ncmsc/Sp3ms); עַל (5921 a; HR); מֶ֣לֶךְ (4428; HNcmsc); הַנֶּגֶב֮ (d/5045; HTd/Ncmsa); בְּחַ֣יִל (b/2428; HR/Ncmsa); גָּדוֹל֒ (1419 a; HAamsa); וּמֶ֣לֶךְ (c/4428; HC/Ncmsc); הַנֶּ֗גֶב (d/5045; HTd/Ncmsa); יִתְגָּרֶה֙ (1624; HVti3ms); לַמִּלְחָמָ֔ה (l/4421; HRd/Ncfsa); בְּחַֽיִל (b/2428; HR/Ncmsa); גָּד֥וֹל (1419 a; HAamsa); וְעָצ֖וּם (c/6099; HC/Aamsa); עַד (5704; HR); מְאֹ֑ד (3966; HD); וְלֹ֣א (c/3808; HC/Tn); יַעֲמֹ֔ד (5975; HVqi3ms); כִּֽי (3588 a; HC); יַחְשְׁב֥וּ (2803; HVqi3mp); עָלָ֖יו (5921 a; HR/Sp3ms); מַחֲשָׁבֽוֹת (4284; HNcfpa)."
+    },
+    {
+      "id": "orig.DAN.11.26",
+      "verseNumber": 26,
+      "text": "וְאֹכְלֵ֧י פַת־בָּג֛וֹ יִשְׁבְּר֖וּהוּ וְחֵיל֣וֹ יִשְׁט֑וֹף וְנָפְל֖וּ חֲלָלִ֥ים רַבִּֽים ׃ Lematy: וְאֹכְלֵ֧י (c/398; HC/Vqrmpc); פַת (6598+; HNcmsc); בָּג֛וֹ (6598; HNcmsc/Sp3ms); יִשְׁבְּר֖וּהוּ (7665; HVqi3mp/Sp3ms); וְחֵיל֣וֹ (c/2428; HC/Ncmsc/Sp3ms); יִשְׁט֑וֹף (7857; HVqi3ms); וְנָפְל֖וּ (c/5307; HC/Vqq3cp); חֲלָלִ֥ים (2491 a; HAampa); רַבִּֽים (7227 a; HAampa)."
+    },
+    {
+      "id": "orig.DAN.11.27",
+      "verseNumber": 27,
+      "text": "וּשְׁנֵיהֶ֤ם הַמְּלָכִים֙ לְבָבָ֣ם לְמֵרָ֔ע וְעַל־שֻׁלְחָ֥ן אֶחָ֖ד כָּזָ֣ב יְדַבֵּ֑רוּ וְלֹ֣א תִצְלָ֔ח כִּי־ע֥וֹד קֵ֖ץ לַמּוֹעֵֽד ׃ Lematy: וּשְׁנֵיהֶ֤ם (c/8147; HC/Acmdc/Sp3mp); הַמְּלָכִים֙ (d/4428; HTd/Ncmpa); לְבָבָ֣ם (3824; HNcmsc/Sp3mp); לְמֵרָ֔ע (l/4827; HR/Ncmsa); וְעַל (c/5921 a; HC/R); שֻׁלְחָ֥ן (7979; HNcmsa); אֶחָ֖ד (259; HAcmsa); כָּזָ֣ב (3577; HNcmsa); יְדַבֵּ֑רוּ (1696; HVpi3mp); וְלֹ֣א (c/3808; HC/Tn); תִצְלָ֔ח (6743 b; HVqi3fs); כִּי (3588 a; HC); ע֥וֹד (5750; HD); קֵ֖ץ (7093; HNcmsa); לַמּוֹעֵֽד (l/4150; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.11.28",
+      "verseNumber": 28,
+      "text": "וְיָשֹׁ֤ב אַרְצוֹ֙ בִּרְכ֣וּשׁ גָּד֔וֹל וּלְבָב֖וֹ עַל־בְּרִ֣ית קֹ֑דֶשׁ וְעָשָׂ֖ה וְשָׁ֥ב לְאַרְצֽוֹ ׃ Lematy: וְיָשֹׁ֤ב (c/7725; HC/Vqj3ms); אַרְצוֹ֙ (776; HNcbsc/Sp3ms); בִּרְכ֣וּשׁ (b/7399; HR/Ncmsa); גָּד֔וֹל (1419 a; HAamsa); וּלְבָב֖וֹ (c/3824; HC/Ncmsc/Sp3ms); עַל (5921 a; HR); בְּרִ֣ית (1285; HNcfsc); קֹ֑דֶשׁ (6944; HNcmsa); וְעָשָׂ֖ה (c/6213 a; HC/Vqq3ms); וְשָׁ֥ב (c/7725; HC/Vqq3ms); לְאַרְצֽוֹ (l/776; HR/Ncbsc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.29",
+      "verseNumber": 29,
+      "text": "לַמּוֹעֵ֥ד יָשׁ֖וּב וּבָ֣א בַנֶּ֑גֶב וְלֹֽא־תִהְיֶ֥ה כָרִאשֹׁנָ֖ה וְכָאַחֲרֹנָֽה ׃ Lematy: לַמּוֹעֵ֥ד (l/4150; HRd/Ncmsa); יָשׁ֖וּב (7725; HVqi3ms); וּבָ֣א (c/935; HC/Vqq3ms); בַנֶּ֑גֶב (b/5045; HRd/Ncmsa); וְלֹֽא (c/3808; HC/Tn); תִהְיֶ֥ה (1961; HVqi3fs); כָרִאשֹׁנָ֖ה (k/7223; HRd/Aofsa); וְכָאַחֲרֹנָֽה (c/k/314; HC/Rd/Aafsa)."
+    },
+    {
+      "id": "orig.DAN.11.30",
+      "verseNumber": 30,
+      "text": "וּבָ֨אוּ ב֜וֹ צִיִּ֤ים כִּתִּים֙ וְנִכְאָ֔ה וְשָׁ֛ב וְזָעַ֥ם עַל־בְּרִֽית־ק֖וֹדֶשׁ וְעָשָׂ֑ה וְשָׁ֣ב וְיָבֵ֔ן עַל־עֹזְבֵ֖י בְּרִ֥ית קֹֽדֶשׁ ׃ Lematy: וּבָ֨אוּ (c/935; HC/Vqq3cp); ב֜וֹ (b; HR/Sp3ms); צִיִּ֤ים (6716; HNcmpa); כִּתִּים֙ (3794; HNp); וְנִכְאָ֔ה (c/3512 a; HC/VNq3ms); וְשָׁ֛ב (c/7725; HC/Vqq3ms); וְזָעַ֥ם (c/2194; HC/Vqq3ms); עַל (5921 a; HR); בְּרִֽית (1285; HNcfsc); ק֖וֹדֶשׁ (6944; HNcmsa); וְעָשָׂ֑ה (c/6213 a; HC/Vqq3ms); וְשָׁ֣ב (c/7725; HC/Vqq3ms); וְיָבֵ֔ן (c/995; HC/Vqj3ms); עַל (5921 a; HR); עֹזְבֵ֖י (5800 a; HVqrmpc); בְּרִ֥ית (1285; HNcfsc); קֹֽדֶשׁ (6944; HNcmsa)."
+    },
+    {
+      "id": "orig.DAN.11.31",
+      "verseNumber": 31,
+      "text": "וּזְרֹעִ֖ים מִמֶּ֣נּוּ יַעֲמֹ֑דוּ וְחִלְּל֞וּ הַמִּקְדָּ֤שׁ הַמָּעוֹז֙ וְהֵסִ֣ירוּ הַתָּמִ֔יד וְנָתְנ֖וּ הַשִּׁקּ֥וּץ מְשׁוֹמֵֽם ׃ Lematy: וּזְרֹעִ֖ים (c/2220; HC/Ncbpa); מִמֶּ֣נּוּ (4480 a; HR/Sp1cp); יַעֲמֹ֑דוּ (5975; HVqi3mp); וְחִלְּל֞וּ (c/2490 c; HC/Vpq3cp); הַמִּקְדָּ֤שׁ (d/4720; HTd/Ncmsa); הַמָּעוֹז֙ (d/4581; HTd/Ncmsa); וְהֵסִ֣ירוּ (c/5493; HC/Vhq3cp); הַתָּמִ֔יד (d/8548; HTd/Ncmsa); וְנָתְנ֖וּ (c/5414; HC/Vqq3cp); הַשִּׁקּ֥וּץ (d/8251; HTd/Ncmsa); מְשׁוֹמֵֽם (8074; HVmrmsa)."
+    },
+    {
+      "id": "orig.DAN.11.32",
+      "verseNumber": 32,
+      "text": "וּמַרְשִׁיעֵ֣י בְרִ֔ית יַחֲנִ֖יף בַּחֲלַקּ֑וֹת וְעַ֛ם יֹדְעֵ֥י אֱלֹהָ֖יו יַחֲזִ֥קוּ וְעָשֽׂוּ ׃ Lematy: וּמַרְשִׁיעֵ֣י (c/7561; HC/Vhrmpc); בְרִ֔ית (1285; HNcfsa); יַחֲנִ֖יף (2610; HVhi3ms); בַּחֲלַקּ֑וֹת (b/2514; HR/Aafpa); וְעַ֛ם (c/5971 a; HC/Ncmsc); יֹדְעֵ֥י (3045; HVqrmpc); אֱלֹהָ֖יו (430; HNcmpc/Sp3ms); יַחֲזִ֥קוּ (2388; HVhi3mp); וְעָשֽׂוּ (c/6213 a; HC/Vqq3cp)."
+    },
+    {
+      "id": "orig.DAN.11.33",
+      "verseNumber": 33,
+      "text": "וּמַשְׂכִּ֣ילֵי עָ֔ם יָבִ֖ינוּ לָֽרַבִּ֑ים וְנִכְשְׁל֞וּ בְּחֶ֧רֶב וּבְלֶהָבָ֛ה בִּשְׁבִ֥י וּבְבִזָּ֖ה יָמִֽים ׃ Lematy: וּמַשְׂכִּ֣ילֵי (c/7919 a; HC/Vhrmpc); עָ֔ם (5971 a; HNcmsa); יָבִ֖ינוּ (995; HVhi3mp); לָֽרַבִּ֑ים (l/7227 a; HRd/Aampa); וְנִכְשְׁל֞וּ (c/3782; HC/VNq3cp); בְּחֶ֧רֶב (b/2719; HR/Ncfsa); וּבְלֶהָבָ֛ה (c/b/3852; HC/R/Ncfsa); בִּשְׁבִ֥י (b/7628 a; HR/Ncbsa); וּבְבִזָּ֖ה (c/b/961; HC/R/Ncfsa); יָמִֽים (3117; HNcmpa)."
+    },
+    {
+      "id": "orig.DAN.11.34",
+      "verseNumber": 34,
+      "text": "וּבְהִכָּ֣שְׁלָ֔ם יֵעָזְר֖וּ עֵ֣זֶר מְעָ֑ט וְנִלְו֧וּ עֲלֵיהֶ֛ם רַבִּ֖ים בַּחֲלַקְלַקּֽוֹת ׃ Lematy: וּבְהִכָּ֣שְׁלָ֔ם (c/b/3782; HC/R/VNc/Sp3mp); יֵעָזְר֖וּ (5826; HVNi3mp); עֵ֣זֶר (5828; HNcmsa); מְעָ֑ט (4592; HNcmsa); וְנִלְו֧וּ (c/3867 a; HC/VNq3cp); עֲלֵיהֶ֛ם (5921 a; HR/Sp3mp); רַבִּ֖ים (7227 a; HAampa); בַּחֲלַקְלַקּֽוֹת (b/2519; HR/Ncfpa)."
+    },
+    {
+      "id": "orig.DAN.11.35",
+      "verseNumber": 35,
+      "text": "וּמִן־הַמַּשְׂכִּילִ֣ים יִכָּֽשְׁל֗וּ לִצְר֥וֹף בָּהֶ֛ם וּלְבָרֵ֥ר וְלַלְבֵּ֖ן עַד־עֵ֣ת קֵ֑ץ כִּי־ע֖וֹד לַמּוֹעֵֽד ׃ Lematy: וּמִן (c/4480 a; HC/R); הַמַּשְׂכִּילִ֣ים (d/7919 a; HTd/Vhrmpa); יִכָּֽשְׁל֗וּ (3782; HVNi3mp); לִצְר֥וֹף (l/6884; HR/Vqc); בָּהֶ֛ם (b; HR/Sp3mp); וּלְבָרֵ֥ר (c/l/1305; HC/R/Vpc); וְלַלְבֵּ֖ן (c/l/3835 a; HC/R/Vhc); עַד (5704; HR); עֵ֣ת (6256; HNcbsc); קֵ֑ץ (7093; HNcmsa); כִּי (3588 a; HC); ע֖וֹד (5750; HD); לַמּוֹעֵֽד (l/4150; HRd/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.11.36",
+      "verseNumber": 36,
+      "text": "וְעָשָׂ֨ה כִרְצוֹנ֜וֹ הַמֶּ֗לֶךְ וְיִתְרוֹמֵ֤ם וְיִתְגַּדֵּל֙ עַל־כָּל־אֵ֔ל וְעַל֙ אֵ֣ל אֵלִ֔ים יְדַבֵּ֖ר נִפְלָא֑וֹת וְהִצְלִ֨יחַ֙ עַד־כָּ֣לָה זַ֔עַם כִּ֥י נֶחֱרָצָ֖ה נֶעֱשָֽׂתָה ׃ Lematy: וְעָשָׂ֨ה (c/6213 a; HC/Vqq3ms); כִרְצוֹנ֜וֹ (k/7522; HR/Ncmsc/Sp3ms); הַמֶּ֗לֶךְ (d/4428; HTd/Ncmsa); וְיִתְרוֹמֵ֤ם (c/7311 a; HC/Vri3ms); וְיִתְגַּדֵּל֙ (c/1431; HC/Vti3ms); עַל (5921 a; HR); כָּל (3605; HNcmsc); אֵ֔ל (410; HNcmsa); וְעַל֙ (c/5921 a; HC/R); אֵ֣ל (410; HNcmsc); אֵלִ֔ים (410; HNcmpa); יְדַבֵּ֖ר (1696; HVpi3ms); נִפְלָא֑וֹת (6381; HVNrfpa); וְהִצְלִ֨יחַ֙ (c/6743 b; HC/Vhq3ms); עַד (5704; HR); כָּ֣לָה (3615; HVqp3ms); זַ֔עַם (2195; HNcmsa); כִּ֥י (3588 a; HC); נֶחֱרָצָ֖ה (2782; HVNsfsa); נֶעֱשָֽׂתָה (6213 a; HVNp3fs)."
+    },
+    {
+      "id": "orig.DAN.11.37",
+      "verseNumber": 37,
+      "text": "וְעַל־אֱלֹהֵ֤י אֲבֹתָיו֙ לֹ֣א יָבִ֔ין וְעַל־חֶמְדַּ֥ת נָשִׁ֛ים וְעַֽל־כָּל־אֱל֖וֹהַּ לֹ֣א יָבִ֑ין כִּ֥י עַל־כֹּ֖ל יִתְגַּדָּֽל ׃ Lematy: וְעַל (c/5921 a; HC/R); אֱלֹהֵ֤י (430; HNcmpc); אֲבֹתָיו֙ (1; HNcmpc/Sp3ms); לֹ֣א (3808; HTn); יָבִ֔ין (995; HVqi3ms); וְעַל (c/5921 a; HC/R); חֶמְדַּ֥ת (2532 a; HNcfsc); נָשִׁ֛ים (802; HNcfpa); וְעַֽל (c/5921 a; HC/R); כָּל (3605; HNcmsc); אֱל֖וֹהַּ (433; HNcmsa); לֹ֣א (3808; HTn); יָבִ֑ין (995; HVqi3ms); כִּ֥י (3588 a; HC); עַל (5921 a; HR); כֹּ֖ל (3605; HNcmsa); יִתְגַּדָּֽל (1431; HVti3ms)."
+    },
+    {
+      "id": "orig.DAN.11.38",
+      "verseNumber": 38,
+      "text": "וְלֶאֱלֹ֨הַּ֙ מָֽעֻזִּ֔ים עַל־כַּנּ֖וֹ יְכַבֵּ֑ד וְלֶאֱל֜וֹהַּ אֲשֶׁ֧ר לֹא־יְדָעֻ֣הוּ אֲבֹתָ֗יו יְכַבֵּ֛ד בְּזָהָ֥ב וּבְכֶ֛סֶף וּבְאֶ֥בֶן יְקָרָ֖ה וּבַחֲמֻדֽוֹת ׃ Lematy: וְלֶאֱלֹ֨הַּ֙ (c/l/433; HC/R/Ncmsc); מָֽעֻזִּ֔ים (4581; HNcmpa); עַל (5921 a; HR); כַּנּ֖וֹ (3653; HNcmsc/Sp3ms); יְכַבֵּ֑ד (3513; HVpi3ms); וְלֶאֱל֜וֹהַּ (c/l/433; HC/R/Ncmsa); אֲשֶׁ֧ר (834 a; HTr); לֹא (3808; HTn); יְדָעֻ֣הוּ (3045; HVqp3cp/Sp3ms); אֲבֹתָ֗יו (1; HNcmpc/Sp3ms); יְכַבֵּ֛ד (3513; HVpi3ms); בְּזָהָ֥ב (b/2091; HR/Ncmsa); וּבְכֶ֛סֶף (c/b/3701; HC/R/Ncmsa); וּבְאֶ֥בֶן (c/b/68; HC/R/Ncfsa); יְקָרָ֖ה (3368; HAafsa); וּבַחֲמֻדֽוֹת (c/b/2530 b; HC/R/Ncfpa)."
+    },
+    {
+      "id": "orig.DAN.11.39",
+      "verseNumber": 39,
+      "text": "וְעָשָׂ֞ה לְמִבְצְרֵ֤י מָֽעֻזִּים֙ עִם־אֱל֣וֹהַּ נֵכָ֔ר אֲשֶׁ֥ר [ketiw: הכיר] יַרְבֶּ֣ה כָב֑וֹד וְהִמְשִׁילָם֙ בָּֽרַבִּ֔ים וַאֲדָמָ֖ה יְחַלֵּ֥ק בִּמְחִֽיר ׃ Lematy: וְעָשָׂ֞ה (c/6213 a; HC/Vqq3ms); לְמִבְצְרֵ֤י (l/4013; HR/Ncmpc); מָֽעֻזִּים֙ (4581; HNcmpa); עִם (5973 a; HR); אֱל֣וֹהַּ (433; HNcmsc); נֵכָ֔ר (5236; HNcmsa); אֲשֶׁ֥ר (834 a; HTr); [ketiw: הכיר] (5234 a; HVhp3ms); יַרְבֶּ֣ה (7235 a; HVhi3ms); כָב֑וֹד (3519; HNcbsa); וְהִמְשִׁילָם֙ (c/4910; HC/Vhq3ms/Sp3mp); בָּֽרַבִּ֔ים (b/7227 a; HRd/Aampa); וַאֲדָמָ֖ה (c/127; HC/Ncfsa); יְחַלֵּ֥ק (2505 a; HVpi3ms); בִּמְחִֽיר (b/4242; HR/Ncmsa)."
+    },
+    {
+      "id": "orig.DAN.11.40",
+      "verseNumber": 40,
+      "text": "וּבְעֵ֣ת קֵ֗ץ יִתְנַגַּ֤ח עִמּוֹ֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיִשְׂתָּעֵ֨ר עָלָ֜יו מֶ֣לֶךְ הַצָּפ֗וֹן בְּרֶ֨כֶב֙ וּבְפָ֣רָשִׁ֔ים וּבָאֳנִיּ֖וֹת רַבּ֑וֹת וּבָ֥א בַאֲרָצ֖וֹת וְשָׁטַ֥ף וְעָבָֽר ׃ Lematy: וּבְעֵ֣ת (c/b/6256; HC/R/Ncbsc); קֵ֗ץ (7093; HNcmsa); יִתְנַגַּ֤ח (5055; HVti3ms); עִמּוֹ֙ (5973 a; HR/Sp3ms); מֶ֣לֶךְ (4428; HNcmsc); הַנֶּ֔גֶב (d/5045; HTd/Ncmsa); וְיִשְׂתָּעֵ֨ר (c/8175 b; HC/Vti3ms); עָלָ֜יו (5921 a; HR/Sp3ms); מֶ֣לֶךְ (4428; HNcmsc); הַצָּפ֗וֹן (d/6828; HTd/Ncfsa); בְּרֶ֨כֶב֙ (b/7393; HR/Ncmsa); וּבְפָ֣רָשִׁ֔ים (c/b/6571 b; HC/R/Ncmpa); וּבָאֳנִיּ֖וֹת (c/b/591; HC/R/Ncfpa); רַבּ֑וֹת (7227 a; HAafpa); וּבָ֥א (c/935; HC/Vqq3ms); בַאֲרָצ֖וֹת (b/776; HR/Ncbpa); וְשָׁטַ֥ף (c/7857; HC/Vqq3ms); וְעָבָֽר (c/5674 a; HC/Vqq3ms)."
+    },
+    {
+      "id": "orig.DAN.11.41",
+      "verseNumber": 41,
+      "text": "וּבָא֙ בְּאֶ֣רֶץ הַצְּבִ֔י וְרַבּ֖וֹת יִכָּשֵׁ֑לוּ וְאֵ֨לֶּה֙ יִמָּלְט֣וּ מִיָּד֔וֹ אֱד֣וֹם וּמוֹאָ֔ב וְרֵאשִׁ֖ית בְּנֵ֥י עַמּֽוֹן ׃ Lematy: וּבָא֙ (c/935; HC/Vqq3ms); בְּאֶ֣רֶץ (b/776; HR/Ncbsc); הַצְּבִ֔י (d/6643 a; HTd/Ncmsa); וְרַבּ֖וֹת (c/7227 a; HC/Aafpa); יִכָּשֵׁ֑לוּ (3782; HVNi3mp); וְאֵ֨לֶּה֙ (c/428; HC/Pdxcp); יִמָּלְט֣וּ (4422; HVNi3mp); מִיָּד֔וֹ (m/3027; HR/Ncbsc/Sp3ms); אֱד֣וֹם (123; HNp); וּמוֹאָ֔ב (c/4124; HC/Np); וְרֵאשִׁ֖ית (c/7225; HC/Ncfsc); בְּנֵ֥י (1121 a; HNcmpc); עַמּֽוֹן (5983; HNp)."
+    },
+    {
+      "id": "orig.DAN.11.42",
+      "verseNumber": 42,
+      "text": "וְיִשְׁלַ֥ח יָד֖וֹ בַּאֲרָצ֑וֹת וְאֶ֣רֶץ מִצְרַ֔יִם לֹ֥א תִהְיֶ֖ה לִפְלֵיטָֽה ׃ Lematy: וְיִשְׁלַ֥ח (c/7971; HC/Vqi3ms); יָד֖וֹ (3027; HNcbsc/Sp3ms); בַּאֲרָצ֑וֹת (b/776; HR/Ncbpa); וְאֶ֣רֶץ (c/776; HC/Ncbsc); מִצְרַ֔יִם (4714; HNp); לֹ֥א (3808; HTn); תִהְיֶ֖ה (1961; HVqi3fs); לִפְלֵיטָֽה (l/6413; HR/Ncfsa)."
+    },
+    {
+      "id": "orig.DAN.11.43",
+      "verseNumber": 43,
+      "text": "וּמָשַׁ֗ל בְּמִכְמַנֵּי֙ הַזָּהָ֣ב וְהַכֶּ֔סֶף וּבְכֹ֖ל חֲמֻד֣וֹת מִצְרָ֑יִם וְלֻבִ֥ים וְכֻשִׁ֖ים בְּמִצְעָדָֽיו ׃ Lematy: וּמָשַׁ֗ל (c/4910; HC/Vqq3ms); בְּמִכְמַנֵּי֙ (b/4362; HR/Ncmpc); הַזָּהָ֣ב (d/2091; HTd/Ncmsa); וְהַכֶּ֔סֶף (c/d/3701; HC/Td/Ncmsa); וּבְכֹ֖ל (c/b/3605; HC/R/Ncmsc); חֲמֻד֣וֹת (2530 b; HNcfpc); מִצְרָ֑יִם (4714; HNp); וְלֻבִ֥ים (c/3864; HC/Ngmpa); וְכֻשִׁ֖ים (c/3569; HC/Ngmpa); בְּמִצְעָדָֽיו (b/4703; HR/Ncmpc/Sp3ms)."
+    },
+    {
+      "id": "orig.DAN.11.44",
+      "verseNumber": 44,
+      "text": "וּשְׁמֻע֣וֹת יְבַהֲלֻ֔הוּ מִמִּזְרָ֖ח וּמִצָּפ֑וֹן וְיָצָא֙ בְּחֵמָ֣א גְדֹלָ֔ה לְהַשְׁמִ֥יד וּֽלְהַחֲרִ֖ים רַבִּֽים ׃ Lematy: וּשְׁמֻע֣וֹת (c/8052; HC/Ncfpa); יְבַהֲלֻ֔הוּ (926; HVpi3mp/Sp3ms); מִמִּזְרָ֖ח (m/4217; HR/Ncmsa); וּמִצָּפ֑וֹן (c/m/6828; HC/R/Ncfsa); וְיָצָא֙ (c/3318; HC/Vqq3ms); בְּחֵמָ֣א (b/2534; HR/Ncfsa); גְדֹלָ֔ה (1419 a; HAafsa); לְהַשְׁמִ֥יד (l/8045; HR/Vhc); וּֽלְהַחֲרִ֖ים (c/l/2763 a; HC/R/Vhc); רַבִּֽים (7227 a; HAampa)."
+    },
+    {
+      "id": "orig.DAN.11.45",
+      "verseNumber": 45,
+      "text": "וְיִטַּע֙ אָהֳלֶ֣י אַפַּדְנ֔וֹ בֵּ֥ין יַמִּ֖ים לְהַר־צְבִי־קֹ֑דֶשׁ וּבָא֙ עַד־קִצּ֔וֹ וְאֵ֥ין עוֹזֵ֖ר לֽוֹ ׃ Lematy: וְיִטַּע֙ (c/5193; HC/Vqi3ms); אָהֳלֶ֣י (168; HNcmpc); אַפַּדְנ֔וֹ (643; HNcmsc/Sp3ms); בֵּ֥ין (996; HR); יַמִּ֖ים (3220; HNcmpa); לְהַר (l/2022; HR/Ncmsc); צְבִי (6643 a; HNcmsc); קֹ֑דֶשׁ (6944; HNcmsa); וּבָא֙ (c/935; HC/Vqq3ms); עַד (5704; HR); קִצּ֔וֹ (7093; HNcmsc/Sp3ms); וְאֵ֥ין (c/369; HC/Tn); עוֹזֵ֖ר (5826; HVqrmsa); לֽוֹ (l; HR/Sp3ms)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.DAN.11",
+      "title": "Warstwa Głębia",
+      "text": "- וַאֲנִי֙ בִּשְׁנַ֣ת אַחַ֔ת לְדָרְיָ֖וֶשׁ הַמָּדִ֑י עָמְדִ֛י לְמַחֲזִ֥יק וּלְמָע֖וֹז לֽוֹ ׃ (werset pierwszy) oddano „A ja w pierwszym roku Dariusza Meda stanąłem, aby go umacniać i być mu twierdzą.” — karta decyzji YELLOW poniżej.\n- וְעַתָּ֕ה אֱמֶ֖ת אַגִּ֣יד לָ֑ךְ הִנֵּה־עוֹד֩ שְׁלֹשָׁ֨ה מְלָכִ֜ים עֹמְדִ֣ים לְפָרַ֗ס וְהָֽרְבִיעִי֙ יַעֲשִׁ֤יר עֹֽשֶׁר־גָּדוֹל֙ מִכֹּ֔ל וּכְחֶזְקָת֣וֹ בְעָשְׁר֔וֹ יָעִ֣יר הַכֹּ֔ל אֵ֖ת מַלְכ֥וּת יָוָֽן ׃ (werset drugi) oddano „A teraz prawdę ci oznajmię: Oto jeszcze trzech królów powstanie dla Persji, a czwarty będzie bogatszy od wszystkich wielkim bogactwem; a gdy stanie się silny przez swoje bogactwo, pobudzi wszystko przeciw królestwu Jawanu.” — karta decyzji YELLOW poniżej.\n- וְעָמַ֖ד מֶ֣לֶךְ גִּבּ֑וֹר וּמָשַׁל֙ מִמְשָׁ֣ל רַ֔ב וְעָשָׂ֖ה כִּרְצוֹנֽוֹ ׃ (werset trzeci) oddano „I powstanie król mocarny, i będzie panował wielkim panowaniem, i czynił według swojej woli.” — karta decyzji YELLOW poniżej.\n- וּכְעָמְדוֹ֙ תִּשָּׁבֵ֣ר מַלְכוּת֔וֹ וְתֵחָ֕ץ לְאַרְבַּ֖ע רוּח֣וֹת הַשָּׁמָ֑יִם וְלֹ֣א לְאַחֲרִית֗וֹ וְלֹ֤א כְמָשְׁלוֹ֙ אֲשֶׁ֣ר מָשָׁ֔ל כִּ֤י תִנָּתֵשׁ֙ מַלְכוּת֔וֹ וְלַאֲחֵרִ֖ים מִלְּבַד־אֵֽלֶּה ׃ (werset czwarty) oddano „A gdy powstanie, jego królestwo zostanie złamane i podzielone na cztery wiatry nieba, lecz nie dla jego potomstwa i nie według panowania, którym panował; bo jego królestwo zostanie wyrwane i dane innym oprócz tych.” — karta decyzji YELLOW poniżej.\n- וְיֶחֱזַ֥ק מֶֽלֶךְ־הַנֶּ֖גֶב וּמִן־שָׂרָ֑יו וְיֶחֱזַ֤ק עָלָיו֙ וּמָשָׁ֔ל מִמְשָׁ֥ל רַ֖ב מֶמְשַׁלְתּֽוֹ ׃ (werset piąty) oddano „I wzmocni się król południa, a jeden z jego książąt; i ten wzmocni się nad niego i będzie panował; jego panowanie będzie wielkim panowaniem.” — karta decyzji YELLOW poniżej.\n- וּלְקֵ֤ץ שָׁנִים֙ יִתְחַבָּ֔רוּ וּבַ֣ת מֶֽלֶךְ־הַנֶּ֗גֶב תָּבוֹא֙ אֶל־מֶ֣לֶךְ הַצָּפ֔וֹן לַעֲשׂ֖וֹת מֵישָׁרִ֑ים וְלֹֽא־תַעְצֹ֞ר כּ֣וֹחַ הַזְּר֗וֹעַ וְלֹ֤א יַעֲמֹד֙ וּזְרֹע֔וֹ וְתִנָּתֵ֨ן הִ֤יא וּמְבִיאֶ֨יהָ֙ וְהַיֹּ֣לְדָ֔הּ וּמַחֲזִקָ֖הּ בָּעִתִּֽים ׃ (werset szósty) oddano „A po upływie lat połączą się, i córka króla południa przyjdzie do króla północy, aby uczynić ugodę; lecz nie utrzyma siły ramienia, a on i jego ramię nie ostoją się; i zostanie wydana ona i ci, którzy ją przyprowadzili, i ten, który ją zrodził, i ten, który ją umacniał w tamtych czasach.” — karta decyzji YELLOW poniżej.\n- וְעָמַ֛ד מִנֵּ֥צֶר שָׁרָשֶׁ֖יהָ כַּנּ֑וֹ וְיָבֹ֣א אֶל־הַחַ֗יִל וְיָבֹא֙ בְּמָעוֹז֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְעָשָׂ֥ה בָהֶ֖ם וְהֶחֱזִֽיק ׃ (werset siódmy) oddano „I powstanie na jego miejscu pęd z jej korzeni; i przyjdzie do wojska, i wejdzie do twierdzy króla północy, i postąpi przeciw nim i okaże się silny.” — karta decyzji YELLOW poniżej.\n- וְגַ֣ם אֱֽלֹהֵיהֶ֡ם עִם־נְסִֽכֵיהֶם֩ עִם־כְּלֵ֨י חֶמְדָּתָ֜ם כֶּ֧סֶף וְזָהָ֛ב בַּשְּׁבִ֖י יָבִ֣א מִצְרָ֑יִם וְהוּא֙ שָׁנִ֣ים יַעֲמֹ֔ד מִמֶּ֖לֶךְ הַצָּפֽוֹן ׃ (werset ósmy) oddano „Także ich bogów wraz z ich odlewanymi posągami, wraz z kosztownymi naczyniami ze srebra i złota, zabierze w niewolę do Egiptu; i przez lata powstrzyma się od króla północy.” — karta decyzji YELLOW poniżej.\n- וּבָ֗א בְּמַלְכוּת֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְשָׁ֖ב אֶל־אַדְמָתֽוֹ ׃ (werset dziewiąty) oddano „I przyjdzie do królestwa króla południa, lecz wróci do swojej ziemi.” — karta decyzji YELLOW poniżej.\n- [ketiw: ובנו] יִתְגָּר֗וּ וְאָסְפוּ֙ הֲמוֹן֙ חֲיָלִ֣ים רַבִּ֔ים וּבָ֥א ב֖וֹא וְשָׁטַ֣ף וְעָבָ֑ר וְיָשֹׁ֥ב [ketiw: ויתגרו] עַד־[ketiw: מעזה] ׃ (werset dziesiąty) oddano „A jego synowie będą walczyć i zgromadzą tłum licznych wojsk; i jeden przyjdzie, nadchodząc, zalewając i przechodząc; i wróci i będzie walczył aż do jego twierdzy.” — karta decyzji YELLOW poniżej.\n- וְיִתְמַרְמַר֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיָצָ֕א וְנִלְחַ֥ם עִמּ֖וֹ עִם־מֶ֣לֶךְ הַצָּפ֑וֹן וְהֶעֱמִיד֙ הָמ֣וֹן רָ֔ב וְנִתַּ֥ן הֶהָמ֖וֹן בְּיָדֽוֹ ׃ (werset jedenasty) oddano „I rozgoryczy się król południa, i wyjdzie i będzie walczył z nim, z królem północy; i wystawi wielki tłum, a tłum zostanie wydany w jego rękę.” — karta decyzji YELLOW poniżej.\n- וְנִשָּׂ֥א הֶהָמ֖וֹן [ketiw: ירום] לְבָב֑וֹ וְהִפִּ֛יל רִבֹּא֖וֹת וְלֹ֥א יָעֽוֹז ׃ (werset dwunasty) oddano „Gdy tłum zostanie uniesiony, jego serce się wywyższy; i powali dziesiątki tysięcy, lecz nie okaże się silny.” — karta decyzji YELLOW poniżej.\n- וְשָׁב֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְהֶעֱמִ֣יד הָמ֔וֹן רַ֖ב מִן־הָרִאשׁ֑וֹן וּלְקֵ֨ץ הָֽעִתִּ֤ים שָׁנִים֙ יָ֣בוֹא ב֔וֹא בְּחַ֥יִל גָּד֖וֹל וּבִרְכ֥וּשׁ רָֽב ׃ (werset trzynasty) oddano „I wróci król północy i wystawi tłum większy niż pierwszy; a po upływie czasów, lat, przyjdzie, nadchodząc, z wielkim wojskiem i wielkim dobytkiem.” — karta decyzji YELLOW poniżej.\n- וּבָעִתִּ֣ים הָהֵ֔ם רַבִּ֥ים יַֽעַמְד֖וּ עַל־מֶ֣לֶךְ הַנֶּ֑גֶב וּבְנֵ֣י ׀ פָּרִיצֵ֣י עַמְּךָ֗ יִֽנַּשְּׂא֛וּ לְהַעֲמִ֥יד חָז֖וֹן וְנִכְשָֽׁלוּ ׃ (werset czternasty) oddano „A w tamtych czasach wielu powstanie przeciw królowi południa; a synowie gwałtowników twojego ludu wywyższą się, aby ustanowić widzenie, lecz upadną.” — karta decyzji YELLOW poniżej.\n- וְיָבֹא֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְיִשְׁפֹּךְ֙ סֽוֹלֲלָ֔ה וְלָכַ֖ד עִ֣יר מִבְצָר֑וֹת וּזְרֹע֤וֹת הַנֶּ֨גֶב֙ לֹ֣א יַעֲמֹ֔דוּ וְעַם֙ מִבְחָרָ֔יו וְאֵ֥ין כֹּ֖חַ לַעֲמֹֽד ׃ (werset piętnasty) oddano „I przyjdzie król północy, usypie wał oblężniczy i zdobędzie miasto warowne; a ramiona południa nie ostoją się, ani jego wybrany lud, i nie będzie siły, by się ostać.” — karta decyzji YELLOW poniżej.\n- וְיַ֨עַשׂ הַבָּ֤א אֵלָיו֙ כִּרְצוֹנ֔וֹ וְאֵ֥ין עוֹמֵ֖ד לְפָנָ֑יו וְיַעֲמֹ֥ד בְּאֶֽרֶץ־הַצְּבִ֖י וְכָלָ֥ה בְיָדֽוֹ ׃ (werset szesnasty) oddano „A ten, który przeciw niemu przyjdzie, uczyni według swojej woli i nikt nie ostoi się przed nim; i stanie w ziemi ozdoby, a zniszczenie będzie w jego ręce.” — karta decyzji YELLOW poniżej.\n- וְיָשֵׂ֣ם ׀ פָּ֠נָיו לָב֞וֹא בְּתֹ֧קֶף כָּל־מַלְכוּת֛וֹ וִישָׁרִ֥ים עִמּ֖וֹ וְעָשָׂ֑ה וּבַ֤ת הַנָּשִׁים֙ יִתֶּן־ל֣וֹ לְהַשְׁחִיתָ֔הּ וְלֹ֥א תַעֲמֹ֖ד וְלֹא־ל֥וֹ תִהְיֶֽה ׃ (werset siedemnasty) oddano „I zwróci swoje oblicze, aby przyjść z siłą całego swojego królestwa, a prostolinijni będą z nim, i uczyni; i da mu córkę kobiet, aby ją zgubić, lecz ona nie ostoi się i nie będzie dla niego.” — karta decyzji YELLOW poniżej.\n- [ketiw: וישב] ׀ פָּנָ֛יו לְאִיִּ֖ים וְלָכַ֣ד רַבִּ֑ים וְהִשְׁבִּ֨ית קָצִ֤ין חֶרְפָּתוֹ֙ ל֔וֹ בִּלְתִּ֥י חֶרְפָּת֖וֹ יָשִׁ֥יב לֽוֹ ׃ (werset osiemnasty) oddano „I zwróci swoje oblicze ku wyspom i zdobędzie wiele; lecz wódz położy kres jego hańbie, tak, zwróci jego hańbę na niego.” — karta decyzji YELLOW poniżej.\n- וְיָשֵׁ֣ב פָּנָ֔יו לְמָעוּזֵּ֖י אַרְצ֑וֹ וְנִכְשַׁ֥ל וְנָפַ֖ל וְלֹ֥א יִמָּצֵֽא ׃ (werset dziewiętnasty) oddano „I zwróci swoje oblicze ku twierdzom swojej ziemi, lecz potknie się i upadnie, i nie zostanie znaleziony.” — karta decyzji YELLOW poniżej.\n- וְעָמַ֧ד עַל־כַּנּ֛וֹ מַעֲבִ֥יר נוֹגֵ֖שׂ הֶ֣דֶר מַלְכ֑וּת וּבְיָמִ֤ים אֲחָדִים֙ יִשָּׁבֵ֔ר וְלֹ֥א בְאַפַּ֖יִם וְלֹ֥א בְמִלְחָמָֽה ׃ (werset dwudziesty) oddano „I powstanie na jego miejscu ten, który pośle poborcę przez ozdobę królestwa; lecz w ciągu niewielu dni zostanie złamany, nie w gniewie i nie w wojnie.” — karta decyzji YELLOW poniżej.\n- וְעָמַ֤ד עַל־כַּנּוֹ֙ נִבְזֶ֔ה וְלֹא־נָתְנ֥וּ עָלָ֖יו ה֣וֹד מַלְכ֑וּת וּבָ֣א בְשַׁלְוָ֔ה וְהֶחֱזִ֥יק מַלְכ֖וּת בַּחֲלַקְלַקּֽוֹת ׃ (werset dwudziesty pierwszy) oddano „I powstanie na jego miejscu wzgardzony, któremu nie dano chwały królewskiej; przyjdzie w pokoju i zdobędzie królestwo pochlebstwami.” — karta decyzji YELLOW poniżej.\n- וּזְרֹע֥וֹת הַשֶּׁ֛טֶף יִשָּׁטְפ֥וּ מִלְּפָנָ֖יו וְיִשָּׁבֵ֑רוּ וְגַ֖ם נְגִ֥יד בְּרִֽית ׃ (werset dwudziesty drugi) oddano „A ramiona powodzi zostaną zalane przed nim i złamane, także książę przymierza.” — karta decyzji YELLOW poniżej.\n- וּמִן־הִֽתְחַבְּר֥וּת אֵלָ֖יו יַעֲשֶׂ֣ה מִרְמָ֑ה וְעָלָ֥ה וְעָצַ֖ם בִּמְעַט־גּֽוֹי ׃ (werset dwudziesty trzeci) oddano „A od czasu połączenia się z nim będzie czynił podstęp; i powstanie i stanie się potężny przy małej liczbie ludzi.” — karta decyzji YELLOW poniżej.\n- בְּשַׁלְוָ֞ה וּבְמִשְׁמַנֵּ֣י מְדִינָה֮ יָבוֹא֒ וְעָשָׂ֗ה אֲשֶׁ֨ר לֹא־עָשׂ֤וּ אֲבֹתָיו֙ וַאֲב֣וֹת אֲבֹתָ֔יו בִּזָּ֧ה וְשָׁלָ֛ל וּרְכ֖וּשׁ לָהֶ֣ם יִבְז֑וֹר וְעַ֧ל מִבְצָרִ֛ים יְחַשֵּׁ֥ב מַחְשְׁבֹתָ֖יו וְעַד־עֵֽת ׃ (werset dwudziesty czwarty) oddano „W pokoju wejdzie do najżyźniejszych miejsc prowincji i uczyni to, czego nie uczynili jego ojcowie ani ojcowie jego ojców; łup, zdobycz i majątek rozdzieli między nich; i przeciw twierdzom będzie knuł swoje zamysły, aż do czasu.” — karta decyzji YELLOW poniżej.\n- וְיָעֵר֩ כֹּח֨וֹ וּלְבָב֜וֹ עַל־מֶ֣לֶךְ הַנֶּגֶב֮ בְּחַ֣יִל גָּדוֹל֒ וּמֶ֣לֶךְ הַנֶּ֗גֶב יִתְגָּרֶה֙ לַמִּלְחָמָ֔ה בְּחַֽיִל־גָּד֥וֹל וְעָצ֖וּם עַד־מְאֹ֑ד וְלֹ֣א יַעֲמֹ֔ד כִּֽי־יַחְשְׁב֥וּ עָלָ֖יו מַחֲשָׁבֽוֹת ׃ (werset dwudziesty piąty) oddano „I pobudzi swoją siłę i swoje serce przeciw królowi południa z wielkim wojskiem; a król południa będzie walczył w wojnie z wojskiem wielkim i bardzo potężnym, lecz nie ostoi się, bo będą knuć przeciw niemu zamysły.” — karta decyzji YELLOW poniżej.\n- וְאֹכְלֵ֧י פַת־בָּג֛וֹ יִשְׁבְּר֖וּהוּ וְחֵיל֣וֹ יִשְׁט֑וֹף וְנָפְל֖וּ חֲלָלִ֥ים רַבִּֽים ׃ (werset dwudziesty szósty) oddano „A ci, którzy jedzą jego wykwintne potrawy, złamią go; jego wojsko zostanie zalane i wielu poległych upadnie.” — karta decyzji YELLOW poniżej.\n- וּשְׁנֵיהֶ֤ם הַמְּלָכִים֙ לְבָבָ֣ם לְמֵרָ֔ע וְעַל־שֻׁלְחָ֥ן אֶחָ֖ד כָּזָ֣ב יְדַבֵּ֑רוּ וְלֹ֣א תִצְלָ֔ח כִּי־ע֥וֹד קֵ֖ץ לַמּוֹעֵֽד ׃ (werset dwudziesty siódmy) oddano „A obaj królowie, ich serca będą ku złu, i przy jednym stole będą mówić kłamstwo; lecz nie powiedzie się, bo koniec jest jeszcze na wyznaczony czas.” — karta decyzji YELLOW poniżej.\n- וְיָשֹׁ֤ב אַרְצוֹ֙ בִּרְכ֣וּשׁ גָּד֔וֹל וּלְבָב֖וֹ עַל־בְּרִ֣ית קֹ֑דֶשׁ וְעָשָׂ֖ה וְשָׁ֥ב לְאַרְצֽוֹ ׃ (werset dwudziesty ósmy) oddano „I wróci do swojej ziemi z wielkim majątkiem, a jego serce będzie przeciw świętemu przymierzu; i uczyni, i wróci do swojej ziemi.” — karta decyzji YELLOW poniżej.\n- לַמּוֹעֵ֥ד יָשׁ֖וּב וּבָ֣א בַנֶּ֑גֶב וְלֹֽא־תִהְיֶ֥ה כָרִאשֹׁנָ֖ה וְכָאַחֲרֹנָֽה ׃ (werset dwudziesty dziewiąty) oddano „W wyznaczonym czasie wróci i przyjdzie na południe, lecz nie będzie jak za pierwszym razem ani jak za ostatnim.” — karta decyzji YELLOW poniżej.\n- וּבָ֨אוּ ב֜וֹ צִיִּ֤ים כִּתִּים֙ וְנִכְאָ֔ה וְשָׁ֛ב וְזָעַ֥ם עַל־בְּרִֽית־ק֖וֹדֶשׁ וְעָשָׂ֑ה וְשָׁ֣ב וְיָבֵ֔ן עַל־עֹזְבֵ֖י בְּרִ֥ית קֹֽדֶשׁ ׃ (werset trzydziesty) oddano „I przyjdą przeciw niemu okręty Kittim, i upadnie na duchu, i wróci, i rozgniewa się na święte przymierze, i uczyni; i wróci, i zwróci uwagę na tych, którzy porzucają święte przymierze.” — karta decyzji YELLOW poniżej.\n- וּזְרֹעִ֖ים מִמֶּ֣נּוּ יַעֲמֹ֑דוּ וְחִלְּל֞וּ הַמִּקְדָּ֤שׁ הַמָּעוֹז֙ וְהֵסִ֣ירוּ הַתָּמִ֔יד וְנָתְנ֖וּ הַשִּׁקּ֥וּץ מְשׁוֹמֵֽם ׃ (werset trzydziesty pierwszy) oddano „I ramiona od niego powstaną i zbezczeszczą świątynię, twierdzę, i usuną to, co stałe, i postawią obrzydliwość pustoszącą.” — karta decyzji YELLOW poniżej.\n- וּמַרְשִׁיעֵ֣י בְרִ֔ית יַחֲנִ֖יף בַּחֲלַקּ֑וֹת וְעַ֛ם יֹדְעֵ֥י אֱלֹהָ֖יו יַחֲזִ֥קוּ וְעָשֽׂוּ ׃ (werset trzydziesty drugi) oddano „A tych, którzy bezbożnie postępują przeciw przymierzu, zwiedzie pochlebstwami; lecz lud znający swojego Boga umocni się i będzie działał.” — karta decyzji YELLOW poniżej.\n- וּמַשְׂכִּ֣ילֵי עָ֔ם יָבִ֖ינוּ לָֽרַבִּ֑ים וְנִכְשְׁל֞וּ בְּחֶ֧רֶב וּבְלֶהָבָ֛ה בִּשְׁבִ֥י וּבְבִזָּ֖ה יָמִֽים ׃ (werset trzydziesty trzeci) oddano „A rozumni spośród ludu pouczą wielu; lecz będą upadać od miecza i płomienia, w niewoli i łupieniu, przez dni.” — karta decyzji YELLOW poniżej.\n- וּבְהִכָּ֣שְׁלָ֔ם יֵעָזְר֖וּ עֵ֣זֶר מְעָ֑ט וְנִלְו֧וּ עֲלֵיהֶ֛ם רַבִּ֖ים בַּחֲלַקְלַקּֽוֹת ׃ (werset trzydziesty czwarty) oddano „A gdy będą upadać, otrzymają małą pomoc; i wielu przyłączy się do nich pochlebstwami.” — karta decyzji YELLOW poniżej.\n- וּמִן־הַמַּשְׂכִּילִ֣ים יִכָּֽשְׁל֗וּ לִצְר֥וֹף בָּהֶ֛ם וּלְבָרֵ֥ר וְלַלְבֵּ֖ן עַד־עֵ֣ת קֵ֑ץ כִּי־ע֖וֹד לַמּוֹעֵֽד ׃ (werset trzydziesty piąty) oddano „A niektórzy z rozumnych upadną, aby ich przetopić, oczyścić i wybielić aż do czasu końca, bo jeszcze jest wyznaczony czas.” — karta decyzji YELLOW poniżej.\n- וְעָשָׂ֨ה כִרְצוֹנ֜וֹ הַמֶּ֗לֶךְ וְיִתְרוֹמֵ֤ם וְיִתְגַּדֵּל֙ עַל־כָּל־אֵ֔ל וְעַל֙ אֵ֣ל אֵלִ֔ים יְדַבֵּ֖ר נִפְלָא֑וֹת וְהִצְלִ֨יחַ֙ עַד־כָּ֣לָה זַ֔עַם כִּ֥י נֶחֱרָצָ֖ה נֶעֱשָֽׂתָה ׃ (werset trzydziesty szósty) oddano „I król uczyni według swojej woli, i wywyższy się i wyniesie ponad każdego boga; i przeciw Bogu bogów będzie mówił rzeczy zdumiewające, i będzie mu się powodziło, aż dopełni się gniew; bo to, co postanowiono, zostanie uczynione.” — karta decyzji YELLOW poniżej.\n- וְעַל־אֱלֹהֵ֤י אֲבֹתָיו֙ לֹ֣א יָבִ֔ין וְעַל־חֶמְדַּ֥ת נָשִׁ֛ים וְעַֽל־כָּל־אֱל֖וֹהַּ לֹ֣א יָבִ֑ין כִּ֥י עַל־כֹּ֖ל יִתְגַּדָּֽל ׃ (werset trzydziesty siódmy) oddano „Na bogów swoich ojców nie zwróci uwagi, ani na pragnienie kobiet, ani na żadnego boga nie zwróci uwagi, bo wyniesie się ponad wszystko.” — karta decyzji YELLOW poniżej.\n- וְלֶאֱלֹ֨הַּ֙ מָֽעֻזִּ֔ים עַל־כַּנּ֖וֹ יְכַבֵּ֑ד וְלֶאֱל֜וֹהַּ אֲשֶׁ֧ר לֹא־יְדָעֻ֣הוּ אֲבֹתָ֗יו יְכַבֵּ֛ד בְּזָהָ֥ב וּבְכֶ֛סֶף וּבְאֶ֥בֶן יְקָרָ֖ה וּבַחֲמֻדֽוֹת ׃ (werset trzydziesty ósmy) oddano „Lecz boga twierdz uczci na jego miejscu; boga, którego nie znali jego ojcowie, uczci złotem, srebrem, drogim kamieniem i kosztownościami.” — karta decyzji YELLOW poniżej.\n- וְעָשָׂ֞ה לְמִבְצְרֵ֤י מָֽעֻזִּים֙ עִם־אֱל֣וֹהַּ נֵכָ֔ר אֲשֶׁ֥ר [ketiw: הכיר] יַרְבֶּ֣ה כָב֑וֹד וְהִמְשִׁילָם֙ בָּֽרַבִּ֔ים וַאֲדָמָ֖ה יְחַלֵּ֥ק בִּמְחִֽיר ׃ (werset trzydziesty dziewiąty) oddano „I postąpi wobec twierdz warownych z obcym bogiem: tych, którzy go uznają, obsypie chwałą, ustanowi ich panami nad wieloma i rozdzieli ziemię za zapłatę.” — karta decyzji YELLOW poniżej.\n- וּבְעֵ֣ת קֵ֗ץ יִתְנַגַּ֤ח עִמּוֹ֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיִשְׂתָּעֵ֨ר עָלָ֜יו מֶ֣לֶךְ הַצָּפ֗וֹן בְּרֶ֨כֶב֙ וּבְפָ֣רָשִׁ֔ים וּבָאֳנִיּ֖וֹת רַבּ֑וֹת וּבָ֥א בַאֲרָצ֖וֹת וְשָׁטַ֥ף וְעָבָֽר ׃ (werset czterdziesty) oddano „A w czasie końca będzie się z nim ścierał król południa; a król północy runie na niego z rydwanami, jeźdźcami i licznymi okrętami; i wejdzie do ziem, zaleje i przejdzie.” — karta decyzji YELLOW poniżej.\n- וּבָא֙ בְּאֶ֣רֶץ הַצְּבִ֔י וְרַבּ֖וֹת יִכָּשֵׁ֑לוּ וְאֵ֨לֶּה֙ יִמָּלְט֣וּ מִיָּד֔וֹ אֱד֣וֹם וּמוֹאָ֔ב וְרֵאשִׁ֖ית בְּנֵ֥י עַמּֽוֹן ׃ (werset czterdziesty pierwszy) oddano „I wejdzie do ziemi ozdoby, a wielu upadnie; lecz ci ujdą z jego ręki: Edom, Moab i główna część synów Ammona.” — karta decyzji YELLOW poniżej.\n- וְיִשְׁלַ֥ח יָד֖וֹ בַּאֲרָצ֑וֹת וְאֶ֣רֶץ מִצְרַ֔יִם לֹ֥א תִהְיֶ֖ה לִפְלֵיטָֽה ׃ (werset czterdziesty drugi) oddano „I wyciągnie swoją rękę przeciw ziemiom, a ziemia Egiptu nie ujdzie.” — karta decyzji YELLOW poniżej.\n- וּמָשַׁ֗ל בְּמִכְמַנֵּי֙ הַזָּהָ֣ב וְהַכֶּ֔סֶף וּבְכֹ֖ל חֲמֻד֣וֹת מִצְרָ֑יִם וְלֻבִ֥ים וְכֻשִׁ֖ים בְּמִצְעָדָֽיו ׃ (werset czterdziesty trzeci) oddano „I opanuje skarby złota i srebra oraz wszystkie kosztowności Egiptu; a Libijczycy i Kuszyci będą przy jego krokach.” — karta decyzji YELLOW poniżej.\n- וּשְׁמֻע֣וֹת יְבַהֲלֻ֔הוּ מִמִּזְרָ֖ח וּמִצָּפ֑וֹן וְיָצָא֙ בְּחֵמָ֣א גְדֹלָ֔ה לְהַשְׁמִ֥יד וּֽלְהַחֲרִ֖ים רַבִּֽים ׃ (werset czterdziesty czwarty) oddano „Lecz wieści ze wschodu i z północy go przerazi; i wyjdzie z wielką zapalczywością, aby zniszczyć i wytępić wielu.” — karta decyzji YELLOW poniżej.\n- וְיִטַּע֙ אָהֳלֶ֣י אַפַּדְנ֔וֹ בֵּ֥ין יַמִּ֖ים לְהַר־צְבִי־קֹ֑דֶשׁ וּבָא֙ עַד־קִצּ֔וֹ וְאֵ֥ין עוֹזֵ֖ר לֽוֹ ׃ (werset czterdziesty piąty) oddano „I rozbije namioty swojego pałacu między morzami a górą świętej ozdoby; i dojdzie do swojego końca, a nikt mu nie pomoże.” — karta decyzji YELLOW poniżej.\n- Imię JHWH nie występuje w tym rozdziale, więc zapisu PAN nie zastosowano. חֶסֶד nie występuje. אַשְׁרֵי występuje 0 raz(y). Miejsca ketiw/qere: 6 (werset dziesiąty (ketiw ובנו, qere וּבָנָ֣יו); werset dziesiąty (ketiw ויתגרו, qere וְיִתְגָּרֶ֖ה); werset dziesiąty (ketiw מעזה, qere מָעֻזּֽוֹ); werset dwunasty (ketiw ירום, qere וְרָ֣ם); werset osiemnasty (ketiw וישב, qere וְיָשֵׂ֧ם); werset trzydziesty dziewiąty (ketiw הכיר, qere יַכִּ֖יר)).\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — pierwszy rok Dariusza Meda; umacniać i twierdza (werset pierwszy)\nPropozycja: „A ja w pierwszym roku Dariusza Meda stanąłem, aby go umacniać i być mu twierdzą” (rekomenduję). Alternatywa: „stanąłem jako jego umocnienie i twierdza”. Uzasadnienie: לְמַחֲזִיק וּלְמָעוֹז לוֹ — bezokolicznik i rzeczownik מָעוֹז oddano relacyjnie; nie dopisano, kim jest mówiący. Status: YELLOW.\n\n### YELLOW 2 — trzech królów Persji; czwarty i Jawan (wersety drugi–czwarty)\nPropozycja: „jeszcze trzech królów powstanie dla Persji, a czwarty… pobudzi wszystko przeciw królestwu Jawanu; król mocarny… królestwo podzielone na cztery wiatry nieba” (rekomenduję). Alternatywa: „król bohater; podzielone na cztery strony świata”. Uzasadnienie: liczby zapisano słownie; יָוָן jako „Jawan”, bez utożsamiania z późniejszą nazwą; אַרְבַּע רוּחוֹת jako „cztery wiatry”, jak w Księdze Ezechiela. Królów nie nazwano imionami. Status: YELLOW.\n\n### YELLOW 3 — król południa i jeden z jego książąt (werset piąty)\nPropozycja: „I wzmocni się król południa, a jeden z jego książąt; i ten wzmocni się nad niego” (rekomenduję). Alternatywa: „a jeden z jego dowódców wzmocni się bardziej od niego”. Uzasadnienie: zdanie וּמִן־שָׂרָיו jest eliptyczne; שָׂרִים jako „książęta”, jak Michał „wielki książę” w rozdziale dwunastym. Południa i północy nie utożsamiono z nazwami państw. Status: YELLOW.\n\n### YELLOW 4 — córka południa; ugoda; wydana (werset szósty)\nPropozycja: „córka króla południa przyjdzie do króla północy, aby uczynić ugodę… zostanie wydana ona i ci, którzy ją przyprowadzili, i ten, który ją zrodził” (rekomenduję). Alternatywa: „aby zawrzeć przymierze; i jej ojciec”. Uzasadnienie: מֵישָׁרִים jako „ugoda”, nie בְּרִית „przymierze”; הַיֹּלְדָהּ dosłownie „ten, który ją zrodził”, bez zamiany na „ojciec”. Status: YELLOW.\n\n### YELLOW 5 — pęd z jej korzeni; bogowie w niewolę (wersety siódmy–dziewiąty)\nPropozycja: „pęd z jej korzeni… ich bogów wraz z ich odlewanymi posągami… zabierze w niewolę do Egiptu” (rekomenduję). Alternatywa: „latorośl z jej korzeni; ich bożki”. Uzasadnienie: נֵצֶר jako „pęd”; אֱלֹהֵיהֶם jako „ich bogowie”, bez oceny; יַעֲמֹד מִמֶּלֶךְ הַצָּפוֹן oddano „powstrzyma się od króla północy”. Status: YELLOW.\n\n### YELLOW 6 — synowie walczą; ketiw/qere (werset dziesiąty)\nPropozycja: „A jego synowie będą walczyć… i wróci i będzie walczył aż do jego twierdzy” (rekomenduję). Alternatywa: „a jego syn będzie walczył (ketiw)”. Uzasadnienie: Przekład idzie za qere וּבָנָיו „jego synowie”, וְיִתְגָּרֶה „będzie walczył”, מָעֻזּוֹ „jego twierdzy”; ketiw ma odpowiednio formy liczby pojedynczej i zapis bez przyrostka. Trzy miejsca ketiw/qere w tym wersecie. Status: YELLOW.\n\n### YELLOW 7 — rozgoryczony król południa; dziesiątki tysięcy; ketiw/qere (wersety jedenasty–trzynasty)\nPropozycja: „rozgoryczy się król południa… powali dziesiątki tysięcy, lecz nie okaże się silny” (rekomenduję). Alternatywa: „rozgniewa się; powali dziesięć tysięcy”. Uzasadnienie: יִתְמַרְמַר jako „rozgoryczy się”; רִבֹּאוֹת jako „dziesiątki tysięcy”, bez liczby dokładnej. W wersecie dwunastym Przekład idzie za qere וְרָם „i wywyższy się”, ketiw ירום. Status: YELLOW.\n\n### YELLOW 8 — synowie gwałtowników; widzenie (werset czternasty)\nPropozycja: „synowie gwałtowników twojego ludu wywyższą się, aby ustanowić widzenie, lecz upadną” (rekomenduję). Alternatywa: „synowie rozbójników… aby spełnić widzenie”. Uzasadnienie: פָּרִיצֵי jako „gwałtowników”; לְהַעֲמִיד חָזוֹן jako „ustanowić widzenie”, bez rozstrzygania, o jakie widzenie chodzi. Status: YELLOW.\n\n### YELLOW 9 — wał oblężniczy; ziemia ozdoby (wersety piętnasty–szesnasty)\nPropozycja: „usypie wał oblężniczy i zdobędzie miasto warowne… stanie w ziemi ozdoby, a zniszczenie będzie w jego ręce” (rekomenduję). Alternatywa: „w ziemi wspaniałej, a zagłada w jego ręce”. Uzasadnienie: סוֹלְלָה jako „wał oblężniczy”; אֶרֶץ־הַצְּבִי jako „ziemia ozdoby” we wszystkich wystąpieniach rozdziału, bez nazwy własnej; וְכָלָה jako „zniszczenie”. Status: YELLOW.\n\n### YELLOW 10 — prostolinijni z nim; córka kobiet (werset siedemnasty)\nPropozycja: „a prostolinijni będą z nim, i uczyni; i da mu córkę kobiet, aby ją zgubić” (rekomenduję). Alternatywa: „a ugody będą z nim; córkę niewiast”. Uzasadnienie: וִישָׁרִים עִמּוֹ וְעָשָׂה jest niejasne składniowo; oddano dosłownie „prostolinijni”, karta oznacza niepewność; בַּת הַנָּשִׁים dosłownie „córkę kobiet”. Status: YELLOW.\n\n### YELLOW 11 — wyspy; hańba zwrócona; ketiw/qere (wersety osiemnasty–dziewiętnasty)\nPropozycja: „zwróci swoje oblicze ku wyspom… zwróci jego hańbę na niego… potknie się i upadnie, i nie zostanie znaleziony” (rekomenduję). Alternatywa: „ku wybrzeżom; nie znajdą go”. Uzasadnienie: אִיִּים jako „wyspy”. W wersecie osiemnastym Przekład idzie za qere וְיָשֵׂם „i zwróci (oblicze)”, ketiw וישב. Status: YELLOW.\n\n### YELLOW 12 — poborca przez ozdobę królestwa (werset dwudziesty)\nPropozycja: „ten, który pośle poborcę przez ozdobę królestwa… zostanie złamany, nie w gniewie i nie w wojnie” (rekomenduję). Alternatywa: „ciemiężyciela przez chwałę królestwa”. Uzasadnienie: נוֹגֵשׂ jako „poborca”; הֶדֶר מַלְכוּת jako „ozdoba królestwa”, spójnie z „ziemią ozdoby”. Status: YELLOW.\n\n### YELLOW 13 — wzgardzony; w pokoju; pochlebstwa (wersety dwudziesty pierwszy–dwudziesty czwarty)\nPropozycja: „przyjdzie w pokoju i zdobędzie królestwo pochlebstwami… W pokoju wejdzie do najżyźniejszych miejsc prowincji” (rekomenduję). Alternatywa: „przyjdzie nieoczekiwanie; gładkimi słowami”. Uzasadnienie: בְּשַׁלְוָה w obu miejscach jako „w pokoju”, bez dodawania „nieoczekiwanie”; חֲלַקְלַקּוֹת jako „pochlebstwa”. Książę przymierza z wersetu dwudziestego drugiego nie został utożsamiony z żadną osobą. Status: YELLOW.\n\n### YELLOW 14 — jeden stół i kłamstwo; święte przymierze (wersety dwudziesty piąty–trzydziesty)\nPropozycja: „przy jednym stole będą mówić kłamstwo… jego serce będzie przeciw świętemu przymierzu… okręty Kittim” (rekomenduję). Alternatywa: „przy jednym stole będą kłamać”. Uzasadnienie: liczby zapisano słownie; כִּתִּים jako „Kittim”, bez utożsamiania; בְּרִית קֹדֶשׁ jako „święte przymierze” we wszystkich wystąpieniach. Status: YELLOW.\n\n### YELLOW 15 — to, co stałe; obrzydliwość pustoszącą (werset trzydziesty pierwszy)\nPropozycja: „usuną to, co stałe, i postawią obrzydliwość pustoszącą” (rekomenduję). Alternatywa: „usuną stałą ofiarę i postawią obrzydliwość spustoszenia”. Uzasadnienie: הַתָּמִיד dosłownie „to, co stałe” — rzeczownika „ofiara” w tekście nie ma, więc go nie dopisano; הַשִּׁקּוּץ מְשׁוֹמֵם jako „obrzydliwość pustoszącą”. Status: YELLOW.\n\n### YELLOW 16 — rozumni pouczają; mała pomoc; przetopić (wersety trzydziesty drugi–trzydziesty piąty)\nPropozycja: „rozumni spośród ludu pouczą wielu… otrzymają małą pomoc… aby ich przetopić, oczyścić i wybielić” (rekomenduję). Alternatywa: „mędrcy ludu nauczą wielu”. Uzasadnienie: מַשְׂכִּילִים jako „rozumni” w całym rozdziale i w rozdziale dwunastym; יָמִים w wersecie trzydziestym trzecim jako „przez dni”, bez liczby. Status: YELLOW.\n\n### YELLOW 17 — ponad każdego boga; Bogu bogów (wersety trzydziesty szósty–trzydziesty siódmy)\nPropozycja: „wywyższy się i wyniesie ponad każdego boga; i przeciw Bogu bogów będzie mówił rzeczy zdumiewające… ani na pragnienie kobiet” (rekomenduję). Alternatywa: „przeciw Bogu nad bogami; ani na ukochaną kobiet”. Uzasadnienie: אֵל אֵלִים jako „Bóg bogów”; חֶמְדַּת נָשִׁים dosłownie „pragnienie kobiet”, bez rozstrzygania odniesienia; neutralność zachowana, króla nie nazwano. Status: YELLOW.\n\n### YELLOW 18 — bóg twierdz; obcy bóg; ketiw/qere (wersety trzydziesty ósmy–trzydziesty dziewiąty)\nPropozycja: „boga twierdz uczci na jego miejscu… tych, którzy go uznają, obsypie chwałą” (rekomenduję). Alternatywa: „boga warowni; którzy go poznają”. Uzasadnienie: אֱלוֹהַּ מָעֻזִּים jako „bóg twierdz”; w wersecie trzydziestym dziewiątym Przekład idzie za qere יַכִּיר „uznają”, ketiw הכיר. Status: YELLOW.\n\n### YELLOW 19 — czas końca; główna część synów Ammona (wersety czterdziesty–czterdziesty trzeci)\nPropozycja: „w czasie końca będzie się z nim ścierał król południa… Edom, Moab i główna część synów Ammona… Libijczycy i Kuszyci będą przy jego krokach” (rekomenduję). Alternatywa: „pierwociny synów Ammona; będą w jego orszaku”. Uzasadnienie: רֵאשִׁית בְּנֵי עַמּוֹן jako „główna część synów Ammona”; בְּמִצְעָדָיו dosłownie „przy jego krokach”; nazwy własne w polskiej transliteracji. Status: YELLOW.\n\n### YELLOW 20 — wieści ze wschodu i północy; góra świętej ozdoby (wersety czterdziesty czwarty–czterdziesty piąty)\nPropozycja: „wieści ze wschodu i z północy go przerazi… rozbije namioty swojego pałacu między morzami a górą świętej ozdoby; i dojdzie do swojego końca, a nikt mu nie pomoże” (rekomenduję). Alternatywa: „między morzem a świętą górą ozdoby”. Uzasadnienie: יַמִּים jako „morza” w liczbie mnogiej; הַר־צְבִי־קֹדֶשׁ jako „góra świętej ozdoby”, bez nazwy własnej; negację „nikt mu nie pomoże” zachowano. Status: YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.DAN.11",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział prowadzi przez królów południa i północy, córkę wydaną, tłumy, stół, przy którym mówi się kłamstwo, i świątynię zbezczeszczoną — a pośród tego stoją rozumni, którzy pouczają wielu i upadają, by zostać przetopieni, oczyszczeni i wybieleni. Królowie nie mają tu imion; ma je tylko wierność tych, którzy znają swojego Boga.\n\nPytania: Czy przy moim stole mówi się prawdę? Czy pochlebstwo nie kupuje mojej zgody? Czy umiem przyjąć małą pomoc, gdy upadam, zamiast udawać siłę?\n\nGest na dziś: nazwij dziś jedno miejsce, w którym milczysz dla wygody, i powiedz tam prawdę spokojnie i wprost.\n\nModlitwa: Boże, którego znają rozumni, umocnij mnie, abym działał wiernie, i oczyść mnie jak w przetopieniu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
