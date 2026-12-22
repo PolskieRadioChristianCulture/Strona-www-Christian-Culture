@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 46",
   "expectedVerseCount": 13,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.56.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA40-ISA49"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/46/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/46/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Ja was poniosę",
+      "title": "Bel i Nebo uginają się",
       "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Ja was poniosę do starości",
+      "startVerse": 3,
+      "endVerse": 4
+    },
+    {
+      "title": "Do kogo Mnie przyrównacie?",
+      "startVerse": 5,
+      "endVerse": 7
+    },
+    {
+      "title": "Pamiętajcie dawne rzeczy",
+      "startVerse": 8,
       "endVerse": 13
     }
   ],
@@ -140,81 +155,81 @@
     {
       "id": "orig.ISA.46.1",
       "verseNumber": 1,
-      "text": "כָּרַע בֵּל קֹרֵס נְבוֹ הָיוּ עֲצַבֵּיהֶם לַחַיָּה וְלַבְּהֵמָה נְשֻׂאֹתֵיכֶם עֲמוּסוֹת מַשָּׂא לַעֲיֵפָה ׃"
+      "text": "כָּרַ֥ע בֵּל֙ קֹרֵ֣ס נְב֔וֹ הָיוּ֙ עֲצַבֵּיהֶ֔ם לַחַיָּ֖ה וְלַבְּהֵמָ֑ה נְשֻׂאֹתֵיכֶ֣ם עֲמוּס֔וֹת מַשָּׂ֖א לַעֲיֵפָֽה ׃ Lematy: כָּרַ֥ע (3766; HVqp3ms); בֵּל֙ (1078; HNp); קֹרֵ֣ס (7164; HVqrmsa); נְב֔וֹ (5015 b; HNp); הָיוּ֙ (1961; HVqp3cp); עֲצַבֵּיהֶ֔ם (6091; HNcmpc/Sp3mp); לַחַיָּ֖ה (l/2416 c; HRd/Ncfsa); וְלַבְּהֵמָ֑ה (c/l/929; HC/Rd/Ncfsa); נְשֻׂאֹתֵיכֶ֣ם (5385; HVqsfpc/Sp2mp); עֲמוּס֔וֹת (6006; HVqsfpa); מַשָּׂ֖א (4853 a; HNcmsa); לַעֲיֵפָֽה (l/5889; HR/Aafsa)."
     },
     {
       "id": "orig.ISA.46.2",
       "verseNumber": 2,
-      "text": "קָרְסוּ כָרְעוּ יַחְדָּו לֹא יָכְלוּ מַלֵּט מַשָּׂא וְנַפְשָׁם בַּשְּׁבִי הָלָכָה ׃"
+      "text": "קָרְס֤וּ כָֽרְעוּ֙ יַחְדָּ֔ו לֹ֥א יָכְל֖וּ מַלֵּ֣ט מַשָּׂ֑א וְנַפְשָׁ֖ם בַּשְּׁבִ֥י הָלָֽכָה ׃ ס Lematy: קָרְס֤וּ (7164; HVqp3cp); כָֽרְעוּ֙ (3766; HVqp3cp); יַחְדָּ֔ו (3162 b; HD); לֹ֥א (3808; HTn); יָכְל֖וּ (3201; HVqp3cp); מַלֵּ֣ט (4422; HVpc); מַשָּׂ֑א (4853 a; HNcmsa); וְנַפְשָׁ֖ם (c/5315; HC/Ncbsc/Sp3mp); בַּשְּׁבִ֥י (b/7628 a; HRd/Ncbsa); הָלָֽכָה (1980; HVqp3fs)."
     },
     {
       "id": "orig.ISA.46.3",
       "verseNumber": 3,
-      "text": "שִׁמְעוּ אֵלַי בֵּית יַעֲקֹב וְכָל שְׁאֵרִית בֵּית יִשְׂרָאֵל הַעֲמֻסִים מִנִּי בֶטֶן הַנְּשֻׂאִים מִנִּי רָחַם ׃"
+      "text": "שִׁמְע֤וּ אֵלַי֙ בֵּ֣ית יַעֲקֹ֔ב וְכָל־שְׁאֵרִ֖ית בֵּ֣ית יִשְׂרָאֵ֑ל הַֽעֲמֻסִים֙ מִנִּי־בֶ֔טֶן הַנְּשֻׂאִ֖ים מִנִּי־רָֽחַם ׃ Lematy: שִׁמְע֤וּ (8085; HVqv2mp); אֵלַי֙ (413; HR/Sp1cs); בֵּ֣ית (1004 b; HNcmsc); יַעֲקֹ֔ב (3290; HNp); וְכָל (c/3605; HC/Ncmsc); שְׁאֵרִ֖ית (7611; HNcfsc); בֵּ֣ית (1004 b; HNcmsc); יִשְׂרָאֵ֑ל (3478; HNp); הַֽעֲמֻסִים֙ (d/6006; HTd/Vqsmpa); מִנִּי (4480 a; HR); בֶ֔טֶן (990; HNcfsa); הַנְּשֻׂאִ֖ים (d/5375; HTd/Vqsmpa); מִנִּי (4480 a; HR); רָֽחַם (7356 a; HNcbsa)."
     },
     {
       "id": "orig.ISA.46.4",
       "verseNumber": 4,
-      "text": "וְעַד זִקְנָה אֲנִי הוּא וְעַד שֵיבָה אֲנִי אֶסְבֹּל אֲנִי עָשִׂיתִי וַאֲנִי אֶשָּׂא וַאֲנִי אֶסְבֹּל וַאֲמַלֵּט ׃"
+      "text": "וְעַד־זִקְנָה֙ אֲנִ֣י ה֔וּא וְעַד־שֵיבָ֖ה אֲנִ֣י אֶסְבֹּ֑ל אֲנִ֤י עָשִׂ֨יתִי֙ וַאֲנִ֣י אֶשָּׂ֔א וַאֲנִ֥י אֶסְבֹּ֖ל וַאֲמַלֵּֽט ׃ ס Lematy: וְעַד (c/5704; HC/R); זִקְנָה֙ (2209; HNcfsa); אֲנִ֣י (589; HPp1cs); ה֔וּא (1931; HPp3ms); וְעַד (c/5704; HC/R); שֵיבָ֖ה (7872; HNcfsa); אֲנִ֣י (589; HPp1cs); אֶסְבֹּ֑ל (5445; HVqi1cs); אֲנִ֤י (589; HPp1cs); עָשִׂ֨יתִי֙ (6213 a; HVqp1cs); וַאֲנִ֣י (c/589; HC/Pp1cs); אֶשָּׂ֔א (5375; HVqi1cs); וַאֲנִ֥י (c/589; HC/Pp1cs); אֶסְבֹּ֖ל (5445; HVqi1cs); וַאֲמַלֵּֽט (c/4422; HC/Vpi1cs)."
     },
     {
       "id": "orig.ISA.46.5",
       "verseNumber": 5,
-      "text": "לְמִי תְדַמְיוּנִי וְתַשְׁווּ וְתַמְשִׁלוּנִי וְנִדְמֶה ׃"
+      "text": "לְמִ֥י תְדַמְי֖וּנִי וְתַשְׁו֑וּ וְתַמְשִׁל֖וּנִי וְנִדְמֶֽה ׃ Lematy: לְמִ֥י (l/4310; HR/Ti); תְדַמְי֖וּנִי (1819; HVpi2mp/Sp1cs); וְתַשְׁו֑וּ (c/7737 a; HC/Vhi2mp); וְתַמְשִׁל֖וּנִי (c/4911 a; HC/Vhi2mp/Sp1cs); וְנִדְמֶֽה (c/1819; HC/Vqi1cp)."
     },
     {
       "id": "orig.ISA.46.6",
       "verseNumber": 6,
-      "text": "הַזָּלִים זָהָב מִכִּיס וְכֶסֶף בַּקָּנֶה יִשְׁקֹלוּ יִשְׂכְּרוּ צוֹרֵף וְיַעֲשֵׂהוּ אֵל יִסְגְּדוּ אַף יִשְׁתַּחֲוּוּ ׃"
+      "text": "הַזָּלִ֤ים זָהָב֙ מִכִּ֔יס וְכֶ֖סֶף בַּקָּנֶ֣ה יִשְׁקֹ֑לוּ יִשְׂכְּר֤וּ צוֹרֵף֙ וְיַעֲשֵׂ֣הוּ אֵ֔ל יִסְגְּד֖וּ אַף־יִֽשְׁתַּחֲוּֽוּ ׃ Lematy: הַזָּלִ֤ים (d/2107; HTd/Vqrmpa); זָהָב֙ (2091; HNcmsa); מִכִּ֔יס (m/3599; HR/Ncmsa); וְכֶ֖סֶף (c/3701; HC/Ncmsa); בַּקָּנֶ֣ה (b/7070; HRd/Ncmsa); יִשְׁקֹ֑לוּ (8254; HVqi3mp); יִשְׂכְּר֤וּ (7936 b; HVqi3mp); צוֹרֵף֙ (6884; HVqrmsa); וְיַעֲשֵׂ֣הוּ (c/6213 a; HC/Vqi3ms/Sp3ms); אֵ֔ל (410; HNcmsa); יִסְגְּד֖וּ (5456; HVqi3mp); אַף (637; HTa); יִֽשְׁתַּחֲוּֽוּ (7812; HVvi3mp)."
     },
     {
       "id": "orig.ISA.46.7",
       "verseNumber": 7,
-      "text": "יִשָּׂאֻהוּ עַל כָּתֵף יִסְבְּלֻהוּ וְיַנִּיחֻהוּ תַחְתָּיו וְיַעֲמֹד מִמְּקוֹמוֹ לֹא יָמִישׁ אַף יִצְעַק אֵלָיו וְלֹא יַעֲנֶה מִצָּרָתוֹ לֹא יוֹשִׁיעֶנּוּ ׃"
+      "text": "יִ֠שָּׂאֻהוּ עַל־כָּתֵ֨ף יִסְבְּלֻ֜הוּ וְיַנִּיחֻ֤הוּ תַחְתָּיו֙ וְיַֽעֲמֹ֔ד מִמְּקוֹמ֖וֹ לֹ֣א יָמִ֑ישׁ אַף־יִצְעַ֤ק אֵלָיו֙ וְלֹ֣א יַעֲנֶ֔ה מִצָּרָת֖וֹ לֹ֥א יוֹשִׁיעֶֽנּוּ ׃ ס Lematy: יִ֠שָּׂאֻהוּ (5375; HVqi3mp/Sp3ms); עַל (5921 a; HR); כָּתֵ֨ף (3802; HNcfsa); יִסְבְּלֻ֜הוּ (5445; HVqi3mp/Sp3ms); וְיַנִּיחֻ֤הוּ (c/3240; HC/Vhi3mp/Sp3ms); תַחְתָּיו֙ (8478; HR/Sp3ms); וְיַֽעֲמֹ֔ד (c/5975; HC/Vqi3ms); מִמְּקוֹמ֖וֹ (m/4725; HR/Ncmsc/Sp3ms); לֹ֣א (3808; HTn); יָמִ֑ישׁ (4185; HVqi3ms); אַף (637; HTa); יִצְעַ֤ק (6817; HVqi3ms); אֵלָיו֙ (413; HR/Sp3ms); וְלֹ֣א (c/3808; HC/Tn); יַעֲנֶ֔ה (6030 b; HVqi3ms); מִצָּרָת֖וֹ (m/6869 b; HR/Ncfsc/Sp3ms); לֹ֥א (3808; HTn); יוֹשִׁיעֶֽנּוּ (3467; HVhi3ms/Sp3ms)."
     },
     {
       "id": "orig.ISA.46.8",
       "verseNumber": 8,
-      "text": "זִכְרוּ זֹאת וְהִתְאֹשָׁשׁוּ הָשִׁיבוּ פוֹשְׁעִים עַל לֵב ׃"
+      "text": "זִכְרוּ־זֹ֖את וְהִתְאֹשָׁ֑שׁוּ הָשִׁ֥יבוּ פוֹשְׁעִ֖ים עַל־לֵֽב ׃ Lematy: זִכְרוּ (2142; HVqv2mp); זֹ֖את (2063; HPdxfs); וְהִתְאֹשָׁ֑שׁוּ (c/377; HC/Vrv2mp); הָשִׁ֥יבוּ (7725; HVhv2mp); פוֹשְׁעִ֖ים (6586; HVqrmpa); עַל (5921 a; HR); לֵֽב (3820 a; HNcmsa)."
     },
     {
       "id": "orig.ISA.46.9",
       "verseNumber": 9,
-      "text": "זִכְרוּ רִאשֹׁנוֹת מֵעוֹלָם כִּי אָנֹכִי אֵל וְאֵין עוֹד אֱלֹהִים וְאֶפֶס כָּמוֹנִי ׃"
+      "text": "זִכְר֥וּ רִאשֹׁנ֖וֹת מֵעוֹלָ֑ם כִּ֣י אָנֹכִ֥י אֵל֙ וְאֵ֣ין ע֔וֹד אֱלֹהִ֖ים וְאֶ֥פֶס כָּמֽוֹנִי ׃ Lematy: זִכְר֥וּ (2142; HVqv2mp); רִאשֹׁנ֖וֹת (7223; HAafpa); מֵעוֹלָ֑ם (m/5769; HR/Ncmsa); כִּ֣י (3588 a; HC); אָנֹכִ֥י (595; HPp1cs); אֵל֙ (410; HNcmsa); וְאֵ֣ין (c/369; HC/Tn); ע֔וֹד (5750; HD); אֱלֹהִ֖ים (430; HNcmpa); וְאֶ֥פֶס (c/657 a; HC/Ncmsa); כָּמֽוֹנִי (3644; HR/Sp1cs)."
     },
     {
       "id": "orig.ISA.46.10",
       "verseNumber": 10,
-      "text": "מַגִּיד מֵרֵאשִׁית אַחֲרִית וּמִקֶּדֶם אֲשֶׁר לֹא נַעֲשׂוּ אֹמֵר עֲצָתִי תָקוּם וְכָל חֶפְצִי אֶעֱשֶׂה ׃"
+      "text": "מַגִּ֤יד מֵֽרֵאשִׁית֙ אַחֲרִ֔ית וּמִקֶּ֖דֶם אֲשֶׁ֣ר לֹא־נַעֲשׂ֑וּ אֹמֵר֙ עֲצָתִ֣י תָק֔וּם וְכָל־חֶפְצִ֖י אֶעֱשֶֽׂה ׃ Lematy: מַגִּ֤יד (5046; HVhrmsa); מֵֽרֵאשִׁית֙ (m/7225; HR/Ncfsa); אַחֲרִ֔ית (319; HNcfsa); וּמִקֶּ֖דֶם (c/m/6924 a; HC/R/Ncmsa); אֲשֶׁ֣ר (834 a; HTr); לֹא (3808; HTn); נַעֲשׂ֑וּ (6213 a; HVNp3cp); אֹמֵר֙ (559; HVqrmsa); עֲצָתִ֣י (6098; HNcfsc/Sp1cs); תָק֔וּם (6965 b; HVqi3fs); וְכָל (c/3605; HC/Ncmsc); חֶפְצִ֖י (2656; HNcmsc/Sp1cs); אֶעֱשֶֽׂה (6213 a; HVqi1cs)."
     },
     {
       "id": "orig.ISA.46.11",
       "verseNumber": 11,
-      "text": "קֹרֵא מִמִּזְרָח עַיִט מֵאֶרֶץ מֶרְחָק אִישׁ עצתו עֲצָתִי אַף דִּבַּרְתִּי אַף אֲבִיאֶנָּה יָצַרְתִּי אַף אֶעֱשֶׂנָּה ׃"
+      "text": "קֹרֵ֤א מִמִּזְרָח֙ עַ֔יִט מֵאֶ֥רֶץ מֶרְחָ֖ק אִ֣ישׁ [ketiw: עצתו] עֲצָתִ֑י אַף־דִּבַּ֨רְתִּי֙ אַף־אֲבִיאֶ֔נָּה יָצַ֖רְתִּי אַף־אֶעֱשֶֽׂנָּה ׃ ס Lematy: קֹרֵ֤א (7121; HVqrmsa); מִמִּזְרָח֙ (m/4217; HR/Ncmsa); עַ֔יִט (5861; HNcmsa); מֵאֶ֥רֶץ (m/776; HR/Ncbsc); מֶרְחָ֖ק (4801; HNcmsa); אִ֣ישׁ (376; HNcmsc); עֲצָתִ֑י (6098; HNcfsc/Sp1cs); אַף (637; HTa); דִּבַּ֨רְתִּי֙ (1696; HVpp1cs); אַף (637; HTa); אֲבִיאֶ֔נָּה (935; HVhi1cs/Sp3fs); יָצַ֖רְתִּי (3335; HVqp1cs); אַף (637; HTa); אֶעֱשֶֽׂנָּה (6213 a; HVqi1cs/Sp3fs)."
     },
     {
       "id": "orig.ISA.46.12",
       "verseNumber": 12,
-      "text": "שִׁמְעוּ אֵלַי אַבִּירֵי לֵב הָרְחוֹקִים מִצְּדָקָה ׃"
+      "text": "שִׁמְע֥וּ אֵלַ֖י אַבִּ֣ירֵי לֵ֑ב הָרְחוֹקִ֖ים מִצְּדָקָֽה ׃ Lematy: שִׁמְע֥וּ (8085; HVqv2mp); אֵלַ֖י (413; HR/Sp1cs); אַבִּ֣ירֵי (47; HAampc); לֵ֑ב (3820 a; HNcmsa); הָרְחוֹקִ֖ים (d/7350; HTd/Aampa); מִצְּדָקָֽה (m/6666; HR/Ncfsa)."
     },
     {
       "id": "orig.ISA.46.13",
       "verseNumber": 13,
-      "text": "קֵרַבְתִּי צִדְקָתִי לֹא תִרְחָק וּתְשׁוּעָתִי לֹא תְאַחֵר וְנָתַתִּי בְצִיּוֹן תְּשׁוּעָה לְיִשְׂרָאֵל תִּפְאַרְתִּי ׃"
+      "text": "קֵרַ֤בְתִּי צִדְקָתִי֙ לֹ֣א תִרְחָ֔ק וּתְשׁוּעָתִ֖י לֹ֣א תְאַחֵ֑ר וְנָתַתִּ֤י בְצִיּוֹן֙ תְּשׁוּעָ֔ה לְיִשְׂרָאֵ֖ל תִּפְאַרְתִּֽי ׃ ס Lematy: קֵרַ֤בְתִּי (7126; HVpp1cs); צִדְקָתִי֙ (6666; HNcfsc/Sp1cs); לֹ֣א (3808; HTn); תִרְחָ֔ק (7368; HVqi3fs); וּתְשׁוּעָתִ֖י (c/8668; HC/Ncfsc/Sp1cs); לֹ֣א (3808; HTn); תְאַחֵ֑ר (309; HVpi3fs); וְנָתַתִּ֤י (c/5414; HC/Vqq1cs); בְצִיּוֹן֙ (b/6726; HR/Np); תְּשׁוּעָ֔ה (8668; HNcfsa); לְיִשְׂרָאֵ֖ל (l/3478; HR/Np); תִּפְאַרְתִּֽי (8597; HNcfsc/Sp1cs)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.46.1",
+      "id": "study.ISA.46",
       "title": "Warstwa Głębia",
-      "text": "Bożki trzeba nosić i one stają się ciężarem; PAN nosi lud od łona do siwizny. Kontrast dźwigania jest osią rozdziału, a oznajmianie końca od początku odróżnia Boga od złotnika i jego dzieła. חֶסֶד: nie występuje w tym rozdziale (weryfikacja lematu w pliku źródłowym). Wierność relacyjna: podmiot, adresat, negacje, pytania i powtórzenia zachowane; nie dopisuję tożsamości ani wyjaśnień doktrynalnych do tekstu Przekładu. Karty decyzji בֵּל / נְבוֹ (werset pierwszy). A) „Bel / Nebo” jako imiona własne (rekomenduję) czy B) z dopowiedzeniem „bożkowie Babilonu” w tekście (wyjaśniająco, lecz dopisuje)? Status: YELLOW. עַיִט (werset jedenasty). A) „ptaka drapieżnego” (rekomenduję; obrazowo) czy B) „orła” (konkretniej, mniej pewnie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 13; wersety Przekładu: 13; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: Bel i Nebo uginają się pod ciężarem, a PAN nosi swój lud od łona do starości; nie ma boga jak On, który oznajmia koniec od początku.\n- כרע בל קרס נבו היו עצביהם לחיה ולבהמה נשאתיכם עמוסות משא לעיפה ׃ (werset pierwszym) oddano „Ugiął się Bel, schylił się Nebo; ich bożki stały się ciężarem dla zwierząt i bydła; wasze noszone rzeczy są obciążone, ciężarem dla zmęczonego zwierzęcia.” — karta decyzji YELLOW poniżej.\n- קרסו כרעו יחדו לא יכלו מלט משא ונפשם בשבי הלכה ׃ ס (werset drugim) oddano „Schyliły się, ugięły razem; nie mogły uratować ciężaru, a ich dusza poszła w niewolę.” — karta decyzji YELLOW poniżej.\n- שמעו אלי בית יעקב וכל־שארית בית ישראל העמסים מני־בטן הנשאים מני־רחם ׃ (werset trzecim) oddano „Słuchajcie Mnie, domu Jakuba i cała reszto domu Izraela, noszeni przeze Mnie od łona, dźwigani od wnętrza matki:”.\n- ועד־זקנה אני הוא ועד־שיבה אני אסבל אני עשיתי ואני אשא ואני אסבל ואמלט ׃ ס (werset czwartym) oddano „aż do starości Ja jestem, aż do siwizny Ja będę nosił; Ja uczyniłem i Ja poniosę, Ja będę dźwigał i wybawiał.” — karta decyzji YELLOW poniżej.\n- למי תדמיוני ותשוו ותמשלוני ונדמה ׃ (werset piątym) oddano „Do kogo Mnie przyrównacie i zestawicie, i porównacie, abyśmy byli podobni?”.\n- הזלים זהב מכיס וכסף בקנה ישקלו ישכרו צורף ויעשהו אל יסגדו אף־ישתחוו ׃ (werset szóstym) oddano „Ci, którzy wysypują złoto z worka i ważą srebro na wadze, najmują złotnika, aby uczynił boga; padają, tak, oddają pokłon.”.\n- ישאהו על־כתף יסבלהו ויניחהו תחתיו ויעמד ממקומו לא ימיש אף־יצעק אליו ולא יענה מצרתו לא יושיענו ׃ ס (werset siódmym) oddano „Podnoszą go na ramię, niosą go i stawiają na jego miejscu, a on stoi; ze swojego miejsca się nie ruszy; tak, woła do niego, a on nie odpowiada, nie zbawia go z jego utrapienia.”.\n- זכרו־זאת והתאששו השיבו פושעים על־לב ׃ (werset ósmym) oddano „Pamiętajcie o tym i bądźcie mężni; weźcie to do serca, przestępcy.” — karta decyzji YELLOW poniżej.\n- זכרו ראשנות מעולם כי אנכי אל ואין עוד אלהים ואפס כמוני ׃ (werset dziewiątym) oddano „Pamiętajcie dawne rzeczy od wieków, bo Ja jestem Bogiem i nie ma innego; Ja jestem Bogiem i nie ma nikogo jak Ja,”.\n- מגיד מראשית אחרית ומקדם אשר לא־נעשו אמר עצתי תקום וכל־חפצי אעשה ׃ (werset dziesiątym) oddano „oznajmiający od początku koniec i od dawna to, co jeszcze się nie stało, mówiący: Moja rada się ostoi i uczynię całe Moje upodobanie,”.\n- קרא ממזרח עיט מארץ מרחק איש [ketiw: עצתו] עצתי אף־דברתי אף־אביאנה יצרתי אף־אעשנה ׃ ס (werset jedenastym) oddano „wzywający ze wschodu ptaka drapieżnego, z dalekiej ziemi męża Mojej rady; tak, powiedziałem i tak, sprowadzę to; ukształtowałem i tak, uczynię to.” — karta decyzji YELLOW poniżej.\n- שמעו אלי אבירי לב הרחוקים מצדקה ׃ (werset dwunastym) oddano „Słuchajcie Mnie, twardzi sercem, dalecy od sprawiedliwości:” — karta decyzji YELLOW poniżej.\n- קרבתי צדקתי לא תרחק ותשועתי לא תאחר ונתתי בציון תשועה לישראל תפארתי ׃ ס (werset trzynastym) oddano „Zbliżyłem Moją sprawiedliwość, nie jest daleko, a Moje zbawienie się nie opóźni; dam w Syjonie zbawienie, Izraelowi Moją chwałę.” — karta decyzji YELLOW poniżej.\n- Imię JHWH występuje w rozdziale zero razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisy ketiw/qere w wersetach: jedenastym, przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — ich bożki stały się ciężarem dla zwierząt (werset pierwszym)\nPropozycja: „ich bożki stały się ciężarem dla zwierząt i bydła” (rekomenduję). Alternatywa: „ich posągi stały się brzemieniem”. Uzasadnienie: הָיוּ עֲצַבֵּיהֶם לַחַיָּה וְלַבְּהֵמָה — bożki niesione na zwierzętach. Status: YELLOW.\n\n### YELLOW 2 — ich dusza poszła w niewolę (werset drugim)\nPropozycja: „a ich dusza poszła w niewolę” (rekomenduję). Alternatywa: „a oni sami poszli w niewolę”. Uzasadnienie: וְנַפְשָׁם בַּשְּׁבִי הָלָכָה — נֶפֶשׁ jako dusza, życie. Status: YELLOW.\n\n### YELLOW 3 — aż do starości Ja jestem, aż do siwizny Ja będę nosił (werset czwartym)\nPropozycja: „aż do starości Ja jestem, aż do siwizny Ja będę nosił” (rekomenduję). Alternatywa: „aż do starości Ja ten sam”. Uzasadnienie: וְעַד־זִקְנָה אֲנִי הוּא וְעַד־שֵׂיבָה אֲנִי אֶסְבֹּל — noszenie do siwizny. Status: YELLOW.\n\n### YELLOW 4 — bądźcie mężni (werset ósmym)\nPropozycja: „Pamiętajcie o tym i bądźcie mężni” (rekomenduję). Alternatywa: „Pamiętajcie o tym i zawstydźcie się”. Uzasadnienie: וְהִתְאֹשָׁשׁוּ — forma sporna: bądźcie mężni albo wstydźcie się. Status: YELLOW.\n\n### YELLOW 5 — ptaka drapieżnego (werset jedenastym)\nPropozycja: „wzywający ze wschodu ptaka drapieżnego” (rekomenduję). Alternatywa: „wzywający ze wschodu orła”. Uzasadnienie: קֹרֵא מִמִּזְרָח עַיִט — עַיִט jako ptak drapieżny. Status: YELLOW.\n\n### YELLOW 6 — ketiw/qere w wersecie jedenastym (werset jedenastym)\nPropozycja: „tak, powiedziałem i tak, sprowadzę to” (za qere) (rekomenduję). Alternatywa: forma ketiw w Oryginale. Uzasadnienie: Zapis ketiw/qere odnotowany w warstwie Oryginału; Przekład za qere. Status: YELLOW.\n\n### YELLOW 7 — twardzi sercem, dalecy od sprawiedliwości (werset dwunastym)\nPropozycja: „Słuchajcie Mnie, twardzi sercem, dalecy od sprawiedliwości” (rekomenduję). Alternatywa: „Słuchajcie Mnie, mocni sercem”. Uzasadnienie: אַבִּירֵי לֵב הָרְחוֹקִים מִצְּדָקָה — twardość serca. Status: YELLOW.\n\n### YELLOW 8 — dam w Syjonie zbawienie, Izraelowi Moją chwałę (werset trzynastym)\nPropozycja: „dam w Syjonie zbawienie, Izraelowi Moją chwałę” (rekomenduję). Alternatywa: „dam Syjonowi zbawienie”. Uzasadnienie: וְנָתַתִּי בְצִיּוֹן תְּשׁוּעָה לְיִשְׂרָאֵל תִּפְאַרְתִּי — zbawienie w Syjonie, chwała Izraelowi. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.46.1",
+      "id": "refl.ISA.46",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. „Aż do siwizny Ja będę nosił.” Pytanie: Co noszę sam, zamiast pozwolić, by Bóg mnie niósł? Gest na dziś: Oddaj dziś Bogu jeden ciężar w modlitwie. Modlitwa: PANIE, nieś mnie od dziś aż do siwizny. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nBel i Nebo uginają się i sami idą w niewolę, bo trzeba ich nosić. A PAN nosi swój lud od łona aż do siwizny: Ja uczyniłem i Ja poniosę. Bożek z worka złota nie odpowiada i nie zbawia z utrapienia, a rada PANA się ostoi.\n\nPytania: Kto mnie nosi — ja mojego boga, czy PAN mnie? Czy pamiętam dawne rzeczy od wieków? Czy jestem twardy sercem i daleki od sprawiedliwości?\n\nGest na dziś: Oddaj dziś PANU jeden ciężar, który dźwigasz sam do starości.\n\nModlitwa: PANIE, nosiłeś mnie od łona; ponieś mnie i dziś, i wybaw. Amen.\n\n---"
     }
   ],
   "variants": [],

@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 45",
   "expectedVerseCount": 25,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.56.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA40-ISA49"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/45/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/45/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Ja jestem PAN i nie ma innego",
+      "title": "PAN do swojego Mesjasza, do Cyrusa",
       "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Niebiosa, zraszajcie sprawiedliwość",
+      "startVerse": 8,
+      "endVerse": 8
+    },
+    {
+      "title": "Biada spierającemu się ze Stwórcą",
+      "startVerse": 9,
+      "endVerse": 13
+    },
+    {
+      "title": "Tylko w tobie jest Bóg",
+      "startVerse": 14,
+      "endVerse": 19
+    },
+    {
+      "title": "Zwróćcie się do Mnie, krańce ziemi",
+      "startVerse": 20,
       "endVerse": 25
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.45.1",
       "number": 1,
-      "text": "Tak mówi PAN do swojego pomazańca, do Cyrusa, którego prawicę ująłem, aby podporządkować przed nim narody i rozluźnić biodra królów, aby otworzyć przed nim drzwi i aby bramy nie były zamknięte:",
+      "text": "Tak mówi PAN do swojego Mesjasza, do Cyrusa, którego prawicę ująłem, aby podporządkować przed nim narody i rozluźnić biodra królów, aby otworzyć przed nim drzwi i aby bramy nie były zamknięte:",
       "sourceRefs": [
         "orig.ISA.45.1"
       ]
@@ -236,141 +256,141 @@
     {
       "id": "orig.ISA.45.1",
       "verseNumber": 1,
-      "text": "כֹּה אָמַר יְהוָה לִמְשִׁיחוֹ לְכוֹרֶשׁ אֲשֶׁר הֶחֱזַקְתִּי בִימִינוֹ לְרַד לְפָנָיו גּוֹיִם וּמָתְנֵי מְלָכִים אֲפַתֵּחַ לִפְתֹּחַ לְפָנָיו דְּלָתַיִם וּשְׁעָרִים לֹא יִסָּגֵרוּ ׃"
+      "text": "כֹּה־אָמַ֣ר יְהוָה֮ לִמְשִׁיחוֹ֮ לְכ֣וֹרֶשׁ אֲשֶׁר־הֶחֱזַ֣קְתִּי בִֽימִינ֗וֹ לְרַד־לְפָנָיו֙ גּוֹיִ֔ם וּמָתְנֵ֥י מְלָכִ֖ים אֲפַתֵּ֑חַ לִפְתֹּ֤חַ לְפָנָיו֙ דְּלָתַ֔יִם וּשְׁעָרִ֖ים לֹ֥א יִסָּגֵֽרוּ ׃ Lematy: כֹּה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָה֮ (3068; HNp); לִמְשִׁיחוֹ֮ (l/4899; HR/Ncmsc/Sp3ms); לְכ֣וֹרֶשׁ (l/3566; HR/Np); אֲשֶׁר (834 a; HTr); הֶחֱזַ֣קְתִּי (2388; HVhp1cs); בִֽימִינ֗וֹ (b/3225; HR/Ncfsc/Sp3ms); לְרַד (l/7286; HR/Vqc); לְפָנָיו֙ (l/6440; HR/Ncbpc/Sp3ms); גּוֹיִ֔ם (1471 a; HNcmpa); וּמָתְנֵ֥י (c/4975; HC/Ncmdc); מְלָכִ֖ים (4428; HNcmpa); אֲפַתֵּ֑חַ (6605 a; HVpi1cs); לִפְתֹּ֤חַ (l/6605 a; HR/Vqc); לְפָנָיו֙ (l/6440; HR/Ncbpc/Sp3ms); דְּלָתַ֔יִם (1817 c; HNcfda); וּשְׁעָרִ֖ים (c/8179; HC/Ncmpa); לֹ֥א (3808; HTn); יִסָּגֵֽרוּ (5462; HVNi3mp)."
     },
     {
       "id": "orig.ISA.45.2",
       "verseNumber": 2,
-      "text": "אֲנִי לְפָנֶיךָ אֵלֵךְ וַהֲדוּרִים אושר אֲיַשֵּׁר דַּלְתוֹת נְחוּשָׁה אֲשַׁבֵּר וּבְרִיחֵי בַרְזֶל אֲגַדֵּעַ ׃"
+      "text": "אֲנִי֙ לְפָנֶ֣יךָ אֵלֵ֔ךְ וַהֲדוּרִ֖ים [ketiw: אושר] אֲיַשֵּׁ֑ר דַּלְת֤וֹת נְחוּשָׁה֙ אֲשַׁבֵּ֔ר וּבְרִיחֵ֥י בַרְזֶ֖ל אֲגַדֵּֽעַ ׃ Lematy: אֲנִי֙ (589; HPp1cs); לְפָנֶ֣יךָ (l/6440; HR/Ncbpc/Sp2ms); אֵלֵ֔ךְ (3212; HVqi1cs); וַהֲדוּרִ֖ים (c/1921; HC/Ncmpa); אֲיַשֵּׁ֑ר (3474; HVpi1cs); דַּלְת֤וֹת (1817 c; HNcfpc); נְחוּשָׁה֙ (5154; HNcfsa); אֲשַׁבֵּ֔ר (7665; HVpi1cs); וּבְרִיחֵ֥י (c/1280; HC/Ncmpc); בַרְזֶ֖ל (1270; HNcmsa); אֲגַדֵּֽעַ (1438; HVpi1cs)."
     },
     {
       "id": "orig.ISA.45.3",
       "verseNumber": 3,
-      "text": "וְנָתַתִּי לְךָ אוֹצְרוֹת חֹשֶׁךְ וּמַטְמֻנֵי מִסְתָּרִים לְמַעַן תֵּדַע כִּי אֲנִי יְהוָה הַקּוֹרֵא בְשִׁמְךָ אֱלֹהֵי יִשְׂרָאֵל ׃"
+      "text": "וְנָתַתִּ֤י לְךָ֙ אוֹצְר֣וֹת חֹ֔שֶׁךְ וּמַטְמֻנֵ֖י מִסְתָּרִ֑ים לְמַ֣עַן תֵּדַ֗ע כִּֽי־אֲנִ֧י יְהוָ֛ה הַקּוֹרֵ֥א בְשִׁמְךָ֖ אֱלֹהֵ֥י יִשְׂרָאֵֽל ׃ Lematy: וְנָתַתִּ֤י (c/5414; HC/Vqq1cs); לְךָ֙ (l; HR/Sp2ms); אוֹצְר֣וֹת (214; HNcmpc); חֹ֔שֶׁךְ (2822; HNcmsa); וּמַטְמֻנֵ֖י (c/4301; HC/Ncmpc); מִסְתָּרִ֑ים (4565; HNcmpa); לְמַ֣עַן (4616; HR); תֵּדַ֗ע (3045; HVqi2ms); כִּֽי (3588 a; HC); אֲנִ֧י (589; HPp1cs); יְהוָ֛ה (3068; HNp); הַקּוֹרֵ֥א (d/7121; HTd/Vqrmsa); בְשִׁמְךָ֖ (b/8034; HR/Ncmsc/Sp2ms); אֱלֹהֵ֥י (430; HNcmpc); יִשְׂרָאֵֽל (3478; HNp)."
     },
     {
       "id": "orig.ISA.45.4",
       "verseNumber": 4,
-      "text": "לְמַעַן עַבְדִּי יַעֲקֹב וְיִשְׂרָאֵל בְּחִירִי וָאֶקְרָא לְךָ בִּשְׁמֶךָ אֲכַנְּךָ וְלֹא יְדַעְתָּנִי ׃"
+      "text": "לְמַ֨עַן֙ עַבְדִּ֣י יַעֲקֹ֔ב וְיִשְׂרָאֵ֖ל בְּחִירִ֑י וָאֶקְרָ֤א לְךָ֙ בִּשְׁמֶ֔ךָ אֲכַנְּךָ֖ וְלֹ֥א יְדַעְתָּֽנִי ׃ Lematy: לְמַ֨עַן֙ (4616; HR); עַבְדִּ֣י (5650; HNcmsc/Sp1cs); יַעֲקֹ֔ב (3290; HNp); וְיִשְׂרָאֵ֖ל (c/3478; HC/Np); בְּחִירִ֑י (972; HAamsc/Sp1cs); וָאֶקְרָ֤א (c/7121; HC/Vqw1cs); לְךָ֙ (l; HR/Sp2ms); בִּשְׁמֶ֔ךָ (b/8034; HR/Ncmsc/Sp2ms); אֲכַנְּךָ֖ (3655; HVpi1cs/Sp2ms); וְלֹ֥א (c/3808; HC/Tn); יְדַעְתָּֽנִי (3045; HVqp2ms/Sp1cs)."
     },
     {
       "id": "orig.ISA.45.5",
       "verseNumber": 5,
-      "text": "אֲנִי יְהוָה וְאֵין עוֹד זוּלָתִי אֵין אֱלֹהִים אֲאַזֶּרְךָ וְלֹא יְדַעְתָּנִי ׃"
+      "text": "אֲנִ֤י יְהוָה֙ וְאֵ֣ין ע֔וֹד זוּלָתִ֖י אֵ֣ין אֱלֹהִ֑ים אֲאַזֶּרְךָ֖ וְלֹ֥א יְדַעְתָּֽנִי ׃ Lematy: אֲנִ֤י (589; HPp1cs); יְהוָה֙ (3068; HNp); וְאֵ֣ין (c/369; HC/Tn); ע֔וֹד (5750; HD); זוּלָתִ֖י (2108; HR/Sp1cs); אֵ֣ין (369; HTn); אֱלֹהִ֑ים (430; HNcmpa); אֲאַזֶּרְךָ֖ (247; HVpi1cs/Sp2ms); וְלֹ֥א (c/3808; HC/Tn); יְדַעְתָּֽנִי (3045; HVqp2ms/Sp1cs)."
     },
     {
       "id": "orig.ISA.45.6",
       "verseNumber": 6,
-      "text": "לְמַעַן יֵדְעוּ מִמִּזְרַח שֶׁמֶשׁ וּמִמַּעֲרָבָהּ כִּי אֶפֶס בִּלְעָדָי אֲנִי יְהוָה וְאֵין עוֹד ׃"
+      "text": "לְמַ֣עַן יֵדְע֗וּ מִמִּזְרַח־שֶׁ֨מֶשׁ֙ וּמִמַּ֣עֲרָבָ֔הּ כִּי־אֶ֖פֶס בִּלְעָדָ֑י אֲנִ֥י יְהוָ֖ה וְאֵ֥ין עֽוֹד ׃ Lematy: לְמַ֣עַן (4616; HR); יֵדְע֗וּ (3045; HVqi3mp); מִמִּזְרַח (m/4217; HR/Ncmsc); שֶׁ֨מֶשׁ֙ (8121; HNcbsa); וּמִמַּ֣עֲרָבָ֔הּ (c/m/4628; HC/R/Ncmsc/Sp3fs); כִּי (3588 a; HC); אֶ֖פֶס (657 a; HNcmsa); בִּלְעָדָ֑י (1107; HR/Sp1cs); אֲנִ֥י (589; HPp1cs); יְהוָ֖ה (3068; HNp); וְאֵ֥ין (c/369; HC/Tn); עֽוֹד (5750; HD)."
     },
     {
       "id": "orig.ISA.45.7",
       "verseNumber": 7,
-      "text": "יוֹצֵר אוֹר וּבוֹרֵא חֹשֶׁךְ עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע אֲנִי יְהוָה עֹשֶׂה כָל אֵלֶּה ׃"
+      "text": "יוֹצֵ֥ר אוֹר֙ וּבוֹרֵ֣א חֹ֔שֶׁךְ עֹשֶׂ֥ה שָׁל֖וֹם וּב֣וֹרֵא רָ֑ע אֲנִ֥י יְהוָ֖ה עֹשֶׂ֥ה כָל־אֵֽלֶּה ׃ ס Lematy: יוֹצֵ֥ר (3335; HVqrmsa); אוֹר֙ (216; HNcbsa); וּבוֹרֵ֣א (c/1254 a; HC/Vqrmsa); חֹ֔שֶׁךְ (2822; HNcmsa); עֹשֶׂ֥ה (6213 a; HVqrmsa); שָׁל֖וֹם (7965; HNcmsa); וּב֣וֹרֵא (c/1254 a; HC/Vqrmsa); רָ֑ע (7451 b; HAamsa); אֲנִ֥י (589; HPp1cs); יְהוָ֖ה (3068; HNp); עֹשֶׂ֥ה (6213 a; HVqrmsa); כָל (3605; HNcmsc); אֵֽלֶּה (428; HPdxcp)."
     },
     {
       "id": "orig.ISA.45.8",
       "verseNumber": 8,
-      "text": "הַרְעִיפוּ שָׁמַיִם מִמַּעַל וּשְׁחָקִים יִזְּלוּ צֶדֶק תִּפְתַּח אֶרֶץ וְיִפְרוּ יֶשַׁע וּצְדָקָה תַצְמִיחַ יַחַד אֲנִי יְהוָה בְּרָאתִיו ׃"
+      "text": "הַרְעִ֤יפוּ שָׁמַ֨יִם֙ מִמַּ֔עַל וּשְׁחָקִ֖ים יִזְּלוּ־צֶ֑דֶק תִּפְתַּח־אֶ֣רֶץ וְיִפְרוּ־יֶ֗שַׁע וּצְדָקָ֤ה תַצְמִ֨יחַ֙ יַ֔חַד אֲנִ֥י יְהוָ֖ה בְּרָאתִֽיו ׃ ס Lematy: הַרְעִ֤יפוּ (7491; HVhv2mp); שָׁמַ֨יִם֙ (8064; HNcmpa); מִמַּ֔עַל (m/4605; HR/D); וּשְׁחָקִ֖ים (c/7834; HC/Ncmpa); יִזְּלוּ (5140; HVqi3mp); צֶ֑דֶק (6664; HNcmsa); תִּפְתַּח (6605 a; HVqi3fs); אֶ֣רֶץ (776; HNcbsa); וְיִפְרוּ (c/6509; HC/Vqi3mp); יֶ֗שַׁע (3468; HNcmsa); וּצְדָקָ֤ה (c/6666; HC/Ncfsa); תַצְמִ֨יחַ֙ (6779; HVhi3fs); יַ֔חַד (3162 a; HD); אֲנִ֥י (589; HPp1cs); יְהוָ֖ה (3068; HNp); בְּרָאתִֽיו (1254 a; HVqp1cs/Sp3ms)."
     },
     {
       "id": "orig.ISA.45.9",
       "verseNumber": 9,
-      "text": "הוֹי רָב אֶת יֹצְרוֹ חֶרֶשׂ אֶת חַרְשֵׂי אֲדָמָה הֲיֹאמַר חֹמֶר לְיֹצְרוֹ מַה תַּעֲשֶׂה וּפָעָלְךָ אֵין יָדַיִם לוֹ ׃"
+      "text": "ה֗וֹי רָ֚ב אֶת־יֹ֣צְר֔וֹ חֶ֖רֶשׂ אֶת־חַרְשֵׂ֣י אֲדָמָ֑ה הֲיֹאמַ֨ר חֹ֤מֶר לְיֹֽצְרוֹ֙ מַֽה־תַּעֲשֶׂ֔ה וּפָעָלְךָ֖ אֵין־יָדַ֥יִם לֽוֹ ׃ ס Lematy: ה֗וֹי (1945; HTj); רָ֚ב (7378; HVqrmsa); אֶת (854; HR); יֹ֣צְר֔וֹ (3335; HVqrmsc/Sp3ms); חֶ֖רֶשׂ (2789; HNcmsa); אֶת (854; HR); חַרְשֵׂ֣י (2789; HNcmpc); אֲדָמָ֑ה (127; HNcfsa); הֲיֹאמַ֨ר (i/559; HTi/Vqi3ms); חֹ֤מֶר (2563 a; HNcmsa); לְיֹֽצְרוֹ֙ (l/3335; HR/Vqrmsc/Sp3ms); מַֽה (4100; HTi); תַּעֲשֶׂ֔ה (6213 a; HVqi2ms); וּפָעָלְךָ֖ (c/6467; HC/Ncmsc/Sp2ms); אֵין (369; HTn); יָדַ֥יִם (3027; HNcbda); לֽוֹ (l; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.45.10",
       "verseNumber": 10,
-      "text": "הוֹי אֹמֵר לְאָב מַה תּוֹלִיד וּלְאִשָּׁה מַה תְּחִילִין ׃"
+      "text": "ה֛וֹי אֹמֵ֥ר לְאָ֖ב מַה־תּוֹלִ֑יד וּלְאִשָּׁ֖ה מַה־תְּחִילִֽין ׃ ס Lematy: ה֛וֹי (1945; HTj); אֹמֵ֥ר (559; HVqrmsa); לְאָ֖ב (l/1; HR/Ncmsa); מַה (4100; HTi); תּוֹלִ֑יד (3205; HVhi2ms); וּלְאִשָּׁ֖ה (c/l/802; HC/R/Ncfsa); מַה (4100; HTi); תְּחִילִֽין (2342 a; HVqi2fs/Sn)."
     },
     {
       "id": "orig.ISA.45.11",
       "verseNumber": 11,
-      "text": "כֹּה אָמַר יְהוָה קְדוֹשׁ יִשְׂרָאֵל וְיֹצְרוֹ הָאֹתִיּוֹת שְׁאָלוּנִי עַל בָּנַי וְעַל פֹּעַל יָדַי תְּצַוֻּנִי ׃"
+      "text": "כֹּֽה־אָמַ֧ר יְהוָ֛ה קְד֥וֹשׁ יִשְׂרָאֵ֖ל וְיֹצְר֑וֹ הָאֹתִיּ֣וֹת שְׁאָל֔וּנִי עַל־בָּנַ֛י וְעַל־פֹּ֥עַל יָדַ֖י תְּצַוֻּֽנִי ׃ Lematy: כֹּֽה (3541; HD); אָמַ֧ר (559; HVqp3ms); יְהוָ֛ה (3068; HNp); קְד֥וֹשׁ (6918; HAamsc); יִשְׂרָאֵ֖ל (3478; HNp); וְיֹצְר֑וֹ (c/3335; HC/Vqrmsc/Sp3ms); הָאֹתִיּ֣וֹת (d/857; HTd/Vqrfpa); שְׁאָל֔וּנִי (7592; HVqv2mp/Sp1cs); עַל (5921 a; HR); בָּנַ֛י (1121 a; HNcmpc/Sp1cs); וְעַל (c/5921 a; HC/R); פֹּ֥עַל (6467; HNcmsc); יָדַ֖י (3027; HNcbdc/Sp1cs); תְּצַוֻּֽנִי (6680; HVpi2mp/Sp1cs)."
     },
     {
       "id": "orig.ISA.45.12",
       "verseNumber": 12,
-      "text": "אָנֹכִי עָשִׂיתִי אֶרֶץ וְאָדָם עָלֶיהָ בָרָאתִי אֲנִי יָדַי נָטוּ שָׁמַיִם וְכָל צְבָאָם צִוֵּיתִי ׃"
+      "text": "אָֽנֹכִי֙ עָשִׂ֣יתִי אֶ֔רֶץ וְאָדָ֖ם עָלֶ֣יהָ בָרָ֑אתִי אֲנִ֗י יָדַי֙ נָט֣וּ שָׁמַ֔יִם וְכָל־צְבָאָ֖ם צִוֵּֽיתִי ׃ Lematy: אָֽנֹכִי֙ (595; HPp1cs); עָשִׂ֣יתִי (6213 a; HVqp1cs); אֶ֔רֶץ (776; HNcbsa); וְאָדָ֖ם (c/120; HC/Ncmsa); עָלֶ֣יהָ (5921 a; HR/Sp3fs); בָרָ֑אתִי (1254 a; HVqp1cs); אֲנִ֗י (589; HPp1cs); יָדַי֙ (3027; HNcbdc/Sp1cs); נָט֣וּ (5186; HVqp3cp); שָׁמַ֔יִם (8064; HNcmpa); וְכָל (c/3605; HC/Ncmsc); צְבָאָ֖ם (6635 a; HNcbsc/Sp3mp); צִוֵּֽיתִי (6680; HVpp1cs)."
     },
     {
       "id": "orig.ISA.45.13",
       "verseNumber": 13,
-      "text": "אָנֹכִי הַעִירֹתִהוּ בְצֶדֶק וְכָל דְּרָכָיו אֲיַשֵּׁר הוּא יִבְנֶה עִירִי וְגָלוּתִי יְשַׁלֵּחַ לֹא בִמְחִיר וְלֹא בְשֹׁחַד אָמַר יְהוָה צְבָאוֹת ׃"
+      "text": "אָנֹכִי֙ הַעִירֹתִ֣הֽוּ בְצֶ֔דֶק וְכָל־דְּרָכָ֖יו אֲיַשֵּׁ֑ר הֽוּא־יִבְנֶ֤ה עִירִי֙ וְגָלוּתִ֣י יְשַׁלֵּ֔חַ לֹ֤א בִמְחִיר֙ וְלֹ֣א בְשֹׁ֔חַד אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת ׃ פ Lematy: אָנֹכִי֙ (595; HPp1cs); הַעִירֹתִ֣הֽוּ (5782; HVhp1cs/Sp3ms); בְצֶ֔דֶק (b/6664; HR/Ncmsa); וְכָל (c/3605; HC/Ncmsc); דְּרָכָ֖יו (1870; HNcbpc/Sp3ms); אֲיַשֵּׁ֑ר (3474; HVpi1cs); הֽוּא (1931; HPp3ms); יִבְנֶ֤ה (1129; HVqi3ms); עִירִי֙ (5892 b; HNcfsc/Sp1cs); וְגָלוּתִ֣י (c/1546; HC/Ncfsc/Sp1cs); יְשַׁלֵּ֔חַ (7971; HVpi3ms); לֹ֤א (3808; HTn); בִמְחִיר֙ (b/4242; HR/Ncmsa); וְלֹ֣א (c/3808; HC/Tn); בְשֹׁ֔חַד (b/7810; HR/Ncmsa); אָמַ֖ר (559; HVqp3ms); יְהוָ֥ה (3068; HNp); צְבָאֽוֹת (6635 b; HNcbpa)."
     },
     {
       "id": "orig.ISA.45.14",
       "verseNumber": 14,
-      "text": "כֹּה אָמַר יְהוָה יְגִיעַ מִצְרַיִם וּסְחַר כּוּשׁ וּסְבָאִים אַנְשֵׁי מִדָּה עָלַיִךְ יַעֲבֹרוּ וְלָךְ יִהְיוּ אַחֲרַיִךְ יֵלֵכוּ בַּזִּקִּים יַעֲבֹרוּ וְאֵלַיִךְ יִשְׁתַּחֲוּוּ אֵלַיִךְ יִתְפַּלָּלוּ אַךְ בָּךְ אֵל וְאֵין עוֹד אֶפֶס אֱלֹהִים ׃"
+      "text": "כֹּ֣ה ׀ אָמַ֣ר יְהוָ֗ה יְגִ֨יעַ מִצְרַ֥יִם וּֽסְחַר־כּוּשׁ֮ וּסְבָאִים֮ אַנְשֵׁ֣י מִדָּה֒ עָלַ֤יִךְ יַעֲבֹ֨רוּ֙ וְלָ֣ךְ יִֽהְי֔וּ אַחֲרַ֣יִךְ יֵלֵ֔כוּ בַּזִּקִּ֖ים יַעֲבֹ֑רוּ וְאֵלַ֤יִךְ יִֽשְׁתַּחֲוּוּ֙ אֵלַ֣יִךְ יִתְפַּלָּ֔לוּ אַ֣ךְ בָּ֥ךְ אֵ֛ל וְאֵ֥ין ע֖וֹד אֶ֥פֶס אֱלֹהִֽים ׃ Lematy: כֹּ֣ה (3541; HD); אָמַ֣ר (559; HVqp3ms); יְהוָ֗ה (3068; HNp); יְגִ֨יעַ (3018; HNcmsc); מִצְרַ֥יִם (4714; HNp); וּֽסְחַר (c/5505; HC/Ncmsc); כּוּשׁ֮ (3568 a; HNp); וּסְבָאִים֮ (c/5436; HC/Np); אַנְשֵׁ֣י (376; HNcmpc); מִדָּה֒ (4060 a; HNcfsa); עָלַ֤יִךְ (5921 a; HR/Sp2fs); יַעֲבֹ֨רוּ֙ (5674 a; HVqi3mp); וְלָ֣ךְ (c/l; HC/R/Sp2fs); יִֽהְי֔וּ (1961; HVqi3mp); אַחֲרַ֣יִךְ (310 a; HR/Sp2fs); יֵלֵ֔כוּ (3212; HVqi3mp); בַּזִּקִּ֖ים (b/2131 b; HRd/Ncmpa); יַעֲבֹ֑רוּ (5674 a; HVqi3mp); וְאֵלַ֤יִךְ (c/413; HC/R/Sp2fs); יִֽשְׁתַּחֲוּוּ֙ (7812; HVvi3mp); אֵלַ֣יִךְ (413; HR/Sp2fs); יִתְפַּלָּ֔לוּ (6419; HVti3mp); אַ֣ךְ (389; HTa); בָּ֥ךְ (b; HR/Sp2fs); אֵ֛ל (410; HNcmsa); וְאֵ֥ין (c/369; HC/Tn); ע֖וֹד (5750; HD); אֶ֥פֶס (657 a; HNcmsc); אֱלֹהִֽים (430; HNcmpa)."
     },
     {
       "id": "orig.ISA.45.15",
       "verseNumber": 15,
-      "text": "אָכֵן אַתָּה אֵל מִסְתַּתֵּר אֱלֹהֵי יִשְׂרָאֵל מוֹשִׁיעַ ׃"
+      "text": "אָכֵ֕ן אַתָּ֖ה אֵ֣ל מִסְתַּתֵּ֑ר אֱלֹהֵ֥י יִשְׂרָאֵ֖ל מוֹשִֽׁיעַ ׃ Lematy: אָכֵ֕ן (403; HD); אַתָּ֖ה (859 a; HPp2ms); אֵ֣ל (410; HNcmsa); מִסְתַּתֵּ֑ר (5641; HVtrmsa); אֱלֹהֵ֥י (430; HNcmpc); יִשְׂרָאֵ֖ל (3478; HNp); מוֹשִֽׁיעַ (3467; HVhrmsa)."
     },
     {
       "id": "orig.ISA.45.16",
       "verseNumber": 16,
-      "text": "בּוֹשׁוּ וְגַם נִכְלְמוּ כֻּלָּם יַחְדָּו הָלְכוּ בַכְּלִמָּה חָרָשֵׁי צִירִים ׃"
+      "text": "בּ֥וֹשׁוּ וְגַֽם־נִכְלְמ֖וּ כֻּלָּ֑ם יַחְדָּו֙ הָלְכ֣וּ בַכְּלִמָּ֔ה חָרָשֵׁ֖י צִירִֽים ׃ Lematy: בּ֥וֹשׁוּ (954; HVqp3cp); וְגַֽם (c/1571; HC/Ta); נִכְלְמ֖וּ (3637; HVNp3cp); כֻּלָּ֑ם (3605; HNcmsc/Sp3mp); יַחְדָּו֙ (3162 b; HD); הָלְכ֣וּ (1980; HVqp3cp); בַכְּלִמָּ֔ה (b/3639; HRd/Ncfsa); חָרָשֵׁ֖י (2796; HNcmpc); צִירִֽים (6736; HNcmpa)."
     },
     {
       "id": "orig.ISA.45.17",
       "verseNumber": 17,
-      "text": "יִשְׂרָאֵל נוֹשַׁע בַּיהוָה תְּשׁוּעַת עוֹלָמִים לֹא תֵבֹשׁוּ וְלֹא תִכָּלְמוּ עַד עוֹלְמֵי עַד ׃"
+      "text": "יִשְׂרָאֵל֙ נוֹשַׁ֣ע בַּיהוָ֔ה תְּשׁוּעַ֖ת עוֹלָמִ֑ים לֹא־תֵבֹ֥שׁוּ וְלֹא־תִכָּלְמ֖וּ עַד־ע֥וֹלְמֵי עַֽד ׃ פ Lematy: יִשְׂרָאֵל֙ (3478; HNp); נוֹשַׁ֣ע (3467; HVNp3ms); בַּיהוָ֔ה (b/3068; HR/Np); תְּשׁוּעַ֖ת (8668; HNcfsc); עוֹלָמִ֑ים (5769; HNcmpa); לֹא (3808; HTn); תֵבֹ֥שׁוּ (954; HVqi2mp); וְלֹא (c/3808; HC/Tn); תִכָּלְמ֖וּ (3637; HVNi2mp); עַד (5704; HR); ע֥וֹלְמֵי (5769; HNcmpc); עַֽד (5703; HNcmsa)."
     },
     {
       "id": "orig.ISA.45.18",
       "verseNumber": 18,
-      "text": "כִּי כֹה אָמַר יְהוָה בּוֹרֵא הַשָּׁמַיִם הוּא הָאֱלֹהִים יֹצֵר הָאָרֶץ וְעֹשָׂהּ הוּא כוֹנְנָהּ לֹא תֹהוּ בְרָאָהּ לָשֶׁבֶת יְצָרָהּ אֲנִי יְהוָה וְאֵין עוֹד ׃"
+      "text": "כִּ֣י כֹ֣ה אָֽמַר־יְ֠הוָה בּוֹרֵ֨א הַשָּׁמַ֜יִם ה֣וּא הָאֱלֹהִ֗ים יֹצֵ֨ר הָאָ֤רֶץ וְעֹשָׂהּ֙ ה֣וּא כֽוֹנְנָ֔הּ לֹא־תֹ֥הוּ בְרָאָ֖הּ לָשֶׁ֣בֶת יְצָרָ֑הּ אֲנִ֥י יְהוָ֖ה וְאֵ֥ין עֽוֹד ׃ Lematy: כִּ֣י (3588 a; HC); כֹ֣ה (3541; HD); אָֽמַר (559; HVqp3ms); יְ֠הוָה (3068; HNp); בּוֹרֵ֨א (1254 a; HVqrmsa); הַשָּׁמַ֜יִם (d/8064; HTd/Ncmpa); ה֣וּא (1931; HPp3ms); הָאֱלֹהִ֗ים (d/430; HTd/Ncmpa); יֹצֵ֨ר (3335; HVqrmsa); הָאָ֤רֶץ (d/776; HTd/Ncbsa); וְעֹשָׂהּ֙ (c/6213 a; HC/Vqrmsc/Sp3fs); ה֣וּא (1931; HPp3ms); כֽוֹנְנָ֔הּ (3559 a; HVop3ms/Sp3fs); לֹא (3808; HTn); תֹ֥הוּ (8414; HNcmsa); בְרָאָ֖הּ (1254 a; HVqp3ms/Sp3fs); לָשֶׁ֣בֶת (l/3427; HR/Vqc); יְצָרָ֑הּ (3335; HVqp3ms/Sp3fs); אֲנִ֥י (589; HPp1cs); יְהוָ֖ה (3068; HNp); וְאֵ֥ין (c/369; HC/Tn); עֽוֹד (5750; HD)."
     },
     {
       "id": "orig.ISA.45.19",
       "verseNumber": 19,
-      "text": "לֹא בַסֵּתֶר דִּבַּרְתִּי בִּמְקוֹם אֶרֶץ חֹשֶׁךְ לֹא אָמַרְתִּי לְזֶרַע יַעֲקֹב תֹּהוּ בַקְּשׁוּנִי אֲנִי יְהוָה דֹּבֵר צֶדֶק מַגִּיד מֵישָׁרִים ׃"
+      "text": "לֹ֧א בַסֵּ֣תֶר דִּבַּ֗רְתִּי בִּמְקוֹם֙ אֶ֣רֶץ חֹ֔שֶׁךְ לֹ֥א אָמַ֛רְתִּי לְזֶ֥רַע יַעֲקֹ֖ב תֹּ֣הוּ בַקְּשׁ֑וּנִי אֲנִ֤י יְהוָה֙ דֹּבֵ֣ר צֶ֔דֶק מַגִּ֖יד מֵישָׁרִֽים ׃ Lematy: לֹ֧א (3808; HTn); בַסֵּ֣תֶר (b/5643 a; HRd/Ncmsa); דִּבַּ֗רְתִּי (1696; HVpp1cs); בִּמְקוֹם֙ (b/4725; HR/Ncmsc); אֶ֣רֶץ (776; HNcbsc); חֹ֔שֶׁךְ (2822; HNcmsa); לֹ֥א (3808; HTn); אָמַ֛רְתִּי (559; HVqp1cs); לְזֶ֥רַע (l/2233; HR/Ncmsc); יַעֲקֹ֖ב (3290; HNp); תֹּ֣הוּ (8414; HNcmsa); בַקְּשׁ֑וּנִי (1245; HVpv2mp/Sp1cs); אֲנִ֤י (589; HPp1cs); יְהוָה֙ (3068; HNp); דֹּבֵ֣ר (1696; HVqrmsa); צֶ֔דֶק (6664; HNcmsa); מַגִּ֖יד (5046; HVhrmsa); מֵישָׁרִֽים (4339; HNcmpa)."
     },
     {
       "id": "orig.ISA.45.20",
       "verseNumber": 20,
-      "text": "הִקָּבְצוּ וָבֹאוּ הִתְנַגְּשׁוּ יַחְדָּו פְּלִיטֵי הַגּוֹיִם לֹא יָדְעוּ הַנֹּשְׂאִים אֶת עֵץ פִּסְלָם וּמִתְפַּלְלִים אֶל אֵל לֹא יוֹשִׁיעַ ׃"
+      "text": "הִקָּבְצ֥וּ וָבֹ֛אוּ הִֽתְנַגְּשׁ֥וּ יַחְדָּ֖ו פְּלִיטֵ֣י הַגּוֹיִ֑ם לֹ֣א יָדְע֗וּ הַנֹּֽשְׂאִים֙ אֶת־עֵ֣ץ פִּסְלָ֔ם וּמִתְפַּלְלִ֔ים אֶל־אֵ֖ל לֹ֥א יוֹשִֽׁיעַ ׃ Lematy: הִקָּבְצ֥וּ (6908; HVNv2mp); וָבֹ֛אוּ (c/935; HC/Vqv2mp); הִֽתְנַגְּשׁ֥וּ (5066; HVtv2mp); יַחְדָּ֖ו (3162 b; HD); פְּלִיטֵ֣י (6412 a; HNcmpc); הַגּוֹיִ֑ם (d/1471 a; HTd/Ncmpa); לֹ֣א (3808; HTn); יָדְע֗וּ (3045; HVqp3cp); הַנֹּֽשְׂאִים֙ (d/5375; HTd/Vqrmpa); אֶת (853; HTo); עֵ֣ץ (6086; HNcmsc); פִּסְלָ֔ם (6459; HNcmsc/Sp3mp); וּמִתְפַּלְלִ֔ים (c/6419; HC/Vtrmpa); אֶל (413; HR); אֵ֖ל (410; HNcmsa); לֹ֥א (3808; HTn); יוֹשִֽׁיעַ (3467; HVhi3ms)."
     },
     {
       "id": "orig.ISA.45.21",
       "verseNumber": 21,
-      "text": "הַגִּידוּ וְהַגִּישׁוּ אַף יִוָּעֲצוּ יַחְדָּו מִי הִשְׁמִיעַ זֹאת מִקֶּדֶם מֵאָז הִגִּידָהּ הֲלוֹא אֲנִי יְהוָה וְאֵין עוֹד אֱלֹהִים מִבַּלְעָדַי אֵל צַדִּיק וּמוֹשִׁיעַ אַיִן זוּלָתִי ׃"
+      "text": "הַגִּ֣ידוּ וְהַגִּ֔ישׁוּ אַ֥ף יִֽוָּעֲצ֖וּ יַחְדָּ֑ו מִ֣י הִשְׁמִיעַ֩ זֹ֨את מִקֶּ֜דֶם מֵאָ֣ז הִגִּידָ֗הּ הֲל֨וֹא אֲנִ֤י יְהוָה֙ וְאֵֽין־ע֤וֹד אֱלֹהִים֙ מִבַּלְעָדַ֔י אֵֽל־צַדִּ֣יק וּמוֹשִׁ֔יעַ אַ֖יִן זוּלָתִֽי ׃ Lematy: הַגִּ֣ידוּ (5046; HVhv2mp); וְהַגִּ֔ישׁוּ (c/5066; HC/Vhv2mp); אַ֥ף (637; HTa); יִֽוָּעֲצ֖וּ (3289; HVNi3mp); יַחְדָּ֑ו (3162 b; HD); מִ֣י (4310; HTi); הִשְׁמִיעַ֩ (8085; HVhp3ms); זֹ֨את (2063; HPdxfs); מִקֶּ֜דֶם (m/6924 a; HR/Ncmsa); מֵאָ֣ז (m/227 b; HR/D); הִגִּידָ֗הּ (5046; HVhp3ms/Sp3fs); הֲל֨וֹא (i/3808; HTi/Tn); אֲנִ֤י (589; HPp1cs); יְהוָה֙ (3068; HNp); וְאֵֽין (c/369; HC/Tn); ע֤וֹד (5750; HD); אֱלֹהִים֙ (430; HNcmpa); מִבַּלְעָדַ֔י (m/1107; HR/R/Sp1cs); אֵֽל (410; HNcmsa); צַדִּ֣יק (6662; HAamsa); וּמוֹשִׁ֔יעַ (c/3467; HC/Vhrmsa); אַ֖יִן (369; HTn); זוּלָתִֽי (2108; HR/Sp1cs)."
     },
     {
       "id": "orig.ISA.45.22",
       "verseNumber": 22,
-      "text": "פְּנוּ אֵלַי וְהִוָּשְׁעוּ כָּל אַפְסֵי אָרֶץ כִּי אֲנִי אֵל וְאֵין עוֹד ׃"
+      "text": "פְּנוּ־אֵלַ֥י וְהִוָּשְׁע֖וּ כָּל־אַפְסֵי־אָ֑רֶץ כִּ֥י אֲנִי־אֵ֖ל וְאֵ֥ין עֽוֹד ׃ Lematy: פְּנוּ (6437; HVqv2mp); אֵלַ֥י (413; HR/Sp1cs); וְהִוָּשְׁע֖וּ (c/3467; HC/VNv2mp); כָּל (3605; HNcmsc); אַפְסֵי (657 a; HNcmpc); אָ֑רֶץ (776; HNcbsa); כִּ֥י (3588 a; HC); אֲנִי (589; HPp1cs); אֵ֖ל (410; HNcmsa); וְאֵ֥ין (c/369; HC/Tn); עֽוֹד (5750; HD)."
     },
     {
       "id": "orig.ISA.45.23",
       "verseNumber": 23,
-      "text": "בִּי נִשְׁבַּעְתִּי יָצָא מִפִּי צְדָקָה דָּבָר וְלֹא יָשׁוּב כִּי לִי תִּכְרַע כָּל בֶּרֶךְ תִּשָּׁבַע כָּל לָשׁוֹן ׃"
+      "text": "בִּ֣י נִשְׁבַּ֔עְתִּי יָצָ֨א מִפִּ֧י צְדָקָ֛ה דָּבָ֖ר וְלֹ֣א יָשׁ֑וּב כִּי־לִי֙ תִּכְרַ֣ע כָּל־בֶּ֔רֶךְ תִּשָּׁבַ֖ע כָּל־לָשֽׁוֹן ׃ Lematy: בִּ֣י (b; HR/Sp1cs); נִשְׁבַּ֔עְתִּי (7650; HVNp1cs); יָצָ֨א (3318; HVqp3ms); מִפִּ֧י (m/6310; HR/Ncmsc/Sp1cs); צְדָקָ֛ה (6666; HNcfsa); דָּבָ֖ר (1697; HNcmsa); וְלֹ֣א (c/3808; HC/Tn); יָשׁ֑וּב (7725; HVqi3ms); כִּי (3588 a; HC); לִי֙ (l; HR/Sp1cs); תִּכְרַ֣ע (3766; HVqi3fs); כָּל (3605; HNcmsc); בֶּ֔רֶךְ (1290; HNcfsa); תִּשָּׁבַ֖ע (7650; HVNi3fs); כָּל (3605; HNcmsc); לָשֽׁוֹן (3956; HNcbsa)."
     },
     {
       "id": "orig.ISA.45.24",
       "verseNumber": 24,
-      "text": "אַךְ בַּיהוָה לִי אָמַר צְדָקוֹת וָעֹז עָדָיו יָבוֹא וְיֵבֹשׁוּ כֹּל הַנֶּחֱרִים בּוֹ ׃"
+      "text": "אַ֧ךְ בַּיהוָ֛ה לִ֥י אָמַ֖ר צְדָק֣וֹת וָעֹ֑ז עָדָיו֙ יָב֣וֹא וְיֵבֹ֔שׁוּ כֹּ֖ל הַנֶּחֱרִ֥ים בּֽוֹ ׃ Lematy: אַ֧ךְ (389; HTa); בַּיהוָ֛ה (b/3068; HR/Np); לִ֥י (l; HR/Sp1cs); אָמַ֖ר (559; HVqp3ms); צְדָק֣וֹת (6666; HNcfpa); וָעֹ֑ז (c/5797; HC/Ncmsa); עָדָיו֙ (5704; HR/Sp3ms); יָב֣וֹא (935; HVqi3ms); וְיֵבֹ֔שׁוּ (c/954; HC/Vqi3mp); כֹּ֖ל (3605; HNcmsc); הַנֶּחֱרִ֥ים (d/2734; HTd/VNrmpa); בּֽוֹ (b; HR/Sp3ms)."
     },
     {
       "id": "orig.ISA.45.25",
       "verseNumber": 25,
-      "text": "בַּיהוָה יִצְדְּקוּ וְיִתְהַלְלוּ כָּל זֶרַע יִשְׂרָאֵל ׃"
+      "text": "בַּיהוָ֛ה יִצְדְּק֥וּ וְיִֽתְהַלְל֖וּ כָּל־זֶ֥רַע יִשְׂרָאֵֽל ׃ Lematy: בַּיהוָ֛ה (b/3068; HR/Np); יִצְדְּק֥וּ (6663; HVqi3mp); וְיִֽתְהַלְל֖וּ (c/1984 b; HC/Vti3mp); כָּל (3605; HNcmsc); זֶ֥רַע (2233; HNcmsc); יִשְׂרָאֵֽל (3478; HNp)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.45.1",
+      "id": "study.ISA.45",
       "title": "Warstwa Głębia",
-      "text": "Cyrus pomazańcem, choć nie zna PANA. Jedyność Boga jest powtarzana jak refren: „Ja jestem PAN i nie ma innego”, aż po wezwanie krańców ziemi i każde kolano oraz każdy język. חֶסֶד: nie występuje w tym rozdziale (weryfikacja lematu w pliku źródłowym). Wierność relacyjna: podmiot, adresat, negacje, pytania i powtórzenia zachowane; nie dopisuję tożsamości ani wyjaśnień doktrynalnych do tekstu Przekładu. Karty decyzji מְשִׁיחוֹ (werset pierwszy). A) „swojego pomazańca” (rekomenduję; dosłownie, bez dopisywania) czy B) „swojego Mesjasza” (silniejsze skojarzenie, ryzyko dopowiedzenia)? Status: YELLOW. בּוֹרֵא רָע (werset siódmy). A) „stwarzam zło” (rekomenduję; wierność słowu, neutralność) czy B) „stwarzam nieszczęście” (łagodniej, interpretacyjnie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 25; wersety Przekładu: 25; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: Cyrus jako pomazaniec PANA, jedyność Boga stwarzającego światło i ciemność, wezwanie krańców ziemi: zwróćcie się do Mnie.\n- כה־אמר יהוה למשיחו לכורש אשר־החזקתי בימינו לרד־לפניו גוים ומתני מלכים אפתח לפתח לפניו דלתים ושערים לא יסגרו ׃ (werset pierwszym) oddano „Tak mówi PAN do swojego Mesjasza, do Cyrusa, którego prawicę ująłem, aby podporządkować przed nim narody i rozluźnić biodra królów, aby otworzyć przed nim drzwi i aby bramy nie były zamknięte:” — karta decyzji YELLOW poniżej.\n- אני לפניך אלך והדורים [ketiw: אושר] אישר דלתות נחושה אשבר ובריחי ברזל אגדע ׃ (werset drugim) oddano „Ja pójdę przed tobą i wyrównam pagórki; rozbiję drzwi z brązu i przetnę żelazne zasuwy.” — karta decyzji YELLOW poniżej.\n- ונתתי לך אוצרות חשך ומטמני מסתרים למען תדע כי־אני יהוה הקורא בשמך אלהי ישראל ׃ (werset trzecim) oddano „Dam ci skarby ciemności i ukryte bogactwa tajemnych miejsc, abyś poznał, że Ja jestem PAN, który wzywa cię po imieniu, Bóg Izraela.”.\n- למען עבדי יעקב וישראל בחירי ואקרא לך בשמך אכנך ולא ידעתני ׃ (werset czwartym) oddano „Ze względu na Mojego sługę Jakuba i Izraela, Mojego wybranego, wezwałem cię po imieniu; nadałem ci tytuł, choć Mnie nie znałeś.” — karta decyzji YELLOW poniżej.\n- אני יהוה ואין עוד זולתי אין אלהים אאזרך ולא ידעתני ׃ (werset piątym) oddano „Ja jestem PAN i nie ma innego; oprócz Mnie nie ma Boga; przepasałem cię, choć Mnie nie znałeś,”.\n- למען ידעו ממזרח־שמש וממערבה כי־אפס בלעדי אני יהוה ואין עוד ׃ (werset szóstym) oddano „aby poznali od wschodu słońca i od zachodu, że nie ma nikogo oprócz Mnie; Ja jestem PAN i nie ma innego.”.\n- יוצר אור ובורא חשך עשה שלום ובורא רע אני יהוה עשה כל־אלה ׃ ס (werset siódmym) oddano „Kształtuję światłość i stwarzam ciemność, czynię pokój i stwarzam zło; Ja, PAN, czynię to wszystko.” — karta decyzji YELLOW poniżej.\n- הרעיפו שמים ממעל ושחקים יזלו־צדק תפתח־ארץ ויפרו־ישע וצדקה תצמיח יחד אני יהוה בראתיו ׃ ס (werset ósmym) oddano „Zraszajcie, niebiosa, z góry, a obłoki niech wyleją sprawiedliwość; niech otworzy się ziemia, aby wydała zbawienie i sprawiedliwość razem wyrosła; Ja, PAN, to stworzyłem.” — karta decyzji YELLOW poniżej.\n- הוי רב את־יצרו חרש את־חרשי אדמה היאמר חמר ליצרו מה־תעשה ופעלך אין־ידים לו ׃ ס (werset dziewiątym) oddano „Biada temu, kto spiera się ze swoim Stwórcą — skorupa wśród skorup ziemi! Czy glina powie do garncarza: Co czynisz? albo twoje dzieło: Nie ma rąk?” — karta decyzji YELLOW poniżej.\n- הוי אמר לאב מה־תוליד ולאשה מה־תחילין ׃ ס (werset dziesiątym) oddano „Biada temu, kto mówi do ojca: Co spłodzisz? a do kobiety: Co rodzisz?”.\n- כה־אמר יהוה קדוש ישראל ויצרו האתיות שאלוני על־בני ועל־פעל ידי תצוני ׃ (werset jedenastym) oddano „Tak mówi PAN, Święty Izraela i jego Stwórca: Pytajcie Mnie o rzeczy przyszłe; co do Moich synów i dzieła Moich rąk, rozkazujcie Mi!” — karta decyzji YELLOW poniżej.\n- אנכי עשיתי ארץ ואדם עליה בראתי אני ידי נטו שמים וכל־צבאם צויתי ׃ (werset dwunastym) oddano „Ja uczyniłem ziemię i stworzyłem na niej człowieka; Ja, Moje ręce rozpięły niebiosa i całemu ich zastępowi rozkazałem.”.\n- אנכי העירתהו בצדק וכל־דרכיו אישר הוא־יבנה עירי וגלותי ישלח לא במחיר ולא בשחד אמר יהוה צבאות ׃ פ (werset trzynastym) oddano „Ja wzbudziłem go w sprawiedliwości i wyrównam wszystkie jego drogi; on odbuduje Moje miasto i uwolni Moich wygnańców, nie za cenę ani za łapówkę — mówi PAN Zastępów.”.\n- כה ׀ אמר יהוה יגיע מצרים וסחר־כוש וסבאים אנשי מדה עליך יעברו ולך יהיו אחריך ילכו בזקים יעברו ואליך ישתחוו אליך יתפללו אך בך אל ואין עוד אפס אלהים ׃ (werset czternastym) oddano „Tak mówi PAN: Dorobek Egiptu i handel Kusz oraz Sabejczycy, ludzie rosłego wzrostu, przejdą do ciebie i będą twoi; pójdą za tobą, przejdą w kajdanach i pokłonią się tobie, będą cię błagać: Tylko w tobie jest Bóg i nie ma innego, nie ma żadnego boga.” — karta decyzji YELLOW poniżej.\n- אכן אתה אל מסתתר אלהי ישראל מושיע ׃ (werset piętnastym) oddano „Zaprawdę jesteś Bogiem ukrywającym się, Boże Izraela, Zbawco!” — karta decyzji YELLOW poniżej.\n- בושו וגם־נכלמו כלם יחדו הלכו בכלמה חרשי צירים ׃ (werset szesnastym) oddano „Zawstydzą się i okryją hańbą wszyscy; razem pójdą w hańbę wytwórcy bożków.”.\n- ישראל נושע ביהוה תשועת עולמים לא־תבשו ולא־תכלמו עד־עולמי עד ׃ פ (werset siedemnastym) oddano „Izrael będzie zbawiony przez PANA zbawieniem wiecznym; nie zawstydzicie się ani nie okryjecie hańbą na wieki wieków.”.\n- כי כה אמר־יהוה בורא השמים הוא האלהים יצר הארץ ועשה הוא כוננה לא־תהו בראה לשבת יצרה אני יהוה ואין עוד ׃ (werset osiemnastym) oddano „Bo tak mówi PAN, który stworzył niebiosa — On jest Bogiem — który ukształtował ziemię i ją uczynił, On ją utwierdził; nie stworzył jej jako pustki, ukształtował ją, aby była zamieszkana: Ja jestem PAN i nie ma innego.”.\n- לא בסתר דברתי במקום ארץ חשך לא אמרתי לזרע יעקב תהו בקשוני אני יהוה דבר צדק מגיד מישרים ׃ (werset dziewiętnastym) oddano „Nie mówiłem w ukryciu, w ciemnym miejscu ziemi; nie powiedziałem potomstwu Jakuba: Szukajcie Mnie w pustce. Ja, PAN, mówię sprawiedliwość, oznajmiam prawość.” — karta decyzji YELLOW poniżej.\n- הקבצו ובאו התנגשו יחדו פליטי הגוים לא ידעו הנשאים את־עץ פסלם ומתפללים אל־אל לא יושיע ׃ (werset dwudziestym) oddano „Zgromadźcie się i przyjdźcie, zbliżcie się razem, ocaleni z narodów! Nie mają wiedzy ci, którzy noszą drewnianego bożka i modlą się do boga, który nie zbawia.”.\n- הגידו והגישו אף יועצו יחדו מי השמיע זאת מקדם מאז הגידה הלוא אני יהוה ואין־עוד אלהים מבלעדי אל־צדיק ומושיע אין זולתי ׃ (werset dwudziestym pierwszym) oddano „Oznajmijcie i przedstawcie; tak, niech się razem naradzą. Kto dał to słyszeć od dawna? Kto oznajmił to od dawna? Czyż nie Ja, PAN? A oprócz Mnie nie ma Boga; Bóg sprawiedliwy i Zbawca, nie ma nikogo oprócz Mnie.”.\n- פנו־אלי והושעו כל־אפסי־ארץ כי אני־אל ואין עוד ׃ (werset dwudziestym drugim) oddano „Zwróćcie się do Mnie i bądźcie zbawieni, wszystkie krańce ziemi, bo Ja jestem Bogiem i nie ma innego.”.\n- בי נשבעתי יצא מפי צדקה דבר ולא ישוב כי־לי תכרע כל־ברך תשבע כל־לשון ׃ (werset dwudziestym trzecim) oddano „Przysięgłem na siebie, z Moich ust wyszło słowo w sprawiedliwości i nie wróci: Przede Mną ugnie się każde kolano, przysięgnie każdy język.” — karta decyzji YELLOW poniżej.\n- אך ביהוה לי אמר צדקות ועז עדיו יבוא ויבשו כל הנחרים בו ׃ (werset dwudziestym czwartym) oddano „Tylko w PANU — powie o Mnie — jest sprawiedliwość i siła; do Niego przyjdą i zawstydzą się wszyscy rozpaleni przeciw Niemu.”.\n- ביהוה יצדקו ויתהללו כל־זרע ישראל ׃ (werset dwudziestym piątym) oddano „W PANU będzie usprawiedliwione i będzie się chlubiło całe potomstwo Izraela.”.\n- Imię JHWH występuje w rozdziale szesnaście razy i oddano je jako PAN; אֲדֹנָי oddano jako Pan. חֶסֶד nie występuje; אַשְׁרֵי nie występuje (lemat Strong 835). Zapisy ketiw/qere w wersetach: drugim, przekład za qere.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — do swojego Mesjasza, do Cyrusa (werset pierwszym)\nPropozycja: „Tak mówi PAN do swojego Mesjasza, do Cyrusa” (rekomenduję). Alternatywa: „do swojego pomazańca, do Cyrusa”. Uzasadnienie: לִמְשִׁיחוֹ לְכוֹרֶשׁ — מָשִׁיחַ oddany jako Mesjasz według ujednolicenia warstwy Przekładu; tu o Cyrusie, karta do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 2 — ketiw/qere w wersecie drugim (werset drugim)\nPropozycja: „Ja pójdę przed tobą i wyrównam pagórki” (za qere) (rekomenduję). Alternatywa: „wyrównam drogi” (za ketiw). Uzasadnienie: Zapis ketiw/qere: qere הֲדוּרִים pagórki, ketiw odnotowany w Oryginale. Status: YELLOW.\n\n### YELLOW 3 — nadałem ci tytuł, choć Mnie nie znałeś (werset czwartym)\nPropozycja: „nadałem ci tytuł, choć Mnie nie znałeś” (rekomenduję). Alternatywa: „nazwałem cię zaszczytnie”. Uzasadnienie: אֲכַנְּךָ — nadanie tytułu, przydomka. Status: YELLOW.\n\n### YELLOW 4 — czynię pokój i stwarzam zło (werset siódmym)\nPropozycja: „czynię pokój i stwarzam zło” (rekomenduję). Alternatywa: „czynię pokój i stwarzam nieszczęście”. Uzasadnienie: עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע — רָע jako zło i nieszczęście; bez łagodzenia, do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 5 — obłoki niech wyleją sprawiedliwość (werset ósmym)\nPropozycja: „obłoki niech wyleją sprawiedliwość” (rekomenduję). Alternatywa: „obłoki niech spłyną sprawiedliwością”. Uzasadnienie: וּשְׁחָקִים יִזְּלוּ־צֶדֶק — obraz deszczu sprawiedliwości. Status: YELLOW.\n\n### YELLOW 6 — skorupa wśród skorup ziemi (werset dziewiątym)\nPropozycja: „skorupa wśród skorup ziemi!” (rekomenduję). Alternatywa: „czerep wśród czerepów ziemi!”. Uzasadnienie: חֶרֶשׂ אֶת־חַרְשֵׂי אֲדָמָה — gliniana skorupa spierająca się z garncarzem. Status: YELLOW.\n\n### YELLOW 7 — rozkazujcie Mi (werset jedenastym)\nPropozycja: „co do Moich synów i dzieła Moich rąk, rozkazujcie Mi!” (rekomenduję). Alternatywa: „pytajcie Mnie o Moich synów”. Uzasadnienie: תְּצַוֻּנִי — tryb rozkazujący zachowany dosłownie, sens sporny. Status: YELLOW.\n\n### YELLOW 8 — Sabejczycy, ludzie rosłego wzrostu (werset czternastym)\nPropozycja: „Sabejczycy, ludzie rosłego wzrostu” (rekomenduję). Alternatywa: „Sabejczycy, ludzie wysokiej miary”. Uzasadnienie: וּסְבָאִים אַנְשֵׁי מִדָּה — ludzie miary, rośli. Status: YELLOW.\n\n### YELLOW 9 — Bogiem ukrywającym się (werset piętnastym)\nPropozycja: „Zaprawdę jesteś Bogiem ukrywającym się” (rekomenduję). Alternatywa: „Zaprawdę jesteś Bogiem ukrytym”. Uzasadnienie: אָכֵן אַתָּה אֵל מִסְתַּתֵּר — imiesłów: ukrywający się. Status: YELLOW.\n\n### YELLOW 10 — nie powiedziałem potomstwu Jakuba: Szukajcie Mnie w pustce (werset dziewiętnastym)\nPropozycja: „Szukajcie Mnie w pustce” (rekomenduję). Alternatywa: „Szukajcie Mnie na próżno”. Uzasadnienie: לֹא אָמַרְתִּי לְזֶרַע יַעֲקֹב תֹּהוּ בַּקְּשׁוּנִי — תֹּהוּ jako pustka, bezład. Status: YELLOW.\n\n### YELLOW 11 — Przede Mną ugnie się każde kolano (werset dwudziestym trzecim)\nPropozycja: „Przede Mną ugnie się każde kolano, przysięgnie każdy język” (rekomenduję). Alternatywa: „Mnie ugnie się każde kolano”. Uzasadnienie: כִּי־לִי תִּכְרַע כָּל־בֶּרֶךְ תִּשָּׁבַע כָּל־לָשׁוֹן — przysięga języka. Status: YELLOW."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.45.1",
+      "id": "refl.ISA.45",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. „Zwróćcie się do Mnie i bądźcie zbawieni.” Pytanie: Czy zwracam się do Boga, czy do bożka, który nie zbawia? Gest na dziś: Zwróć się dziś do PANA w jednej konkretnej sprawie. Modlitwa: Ja jestem PAN — ufam Tobie, nie ma innego. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nPAN nazywa Cyrusa swoim Mesjaszem i otwiera przed nim bramy, choć Cyrus Go nie znał. Ja jestem PAN i nie ma innego — kształtuję światłość i stwarzam ciemność, czynię pokój i stwarzam zło. Krańce ziemi słyszą: zwróćcie się do Mnie i bądźcie zbawieni.\n\nPytania: Czy spieram się ze Stwórcą jak glina z garncarzem? Czy zwracam się do Niego, czy tylko o Nim mówię? Czy wierzę, że Jego słowo nie wróci puste?\n\nGest na dziś: Powiedz dziś jednej osobie z krańca twojego świata: zwróć się do PANA.\n\nModlitwa: PANIE, nie ma innego oprócz Ciebie. Ugnij moje kolano przed Tobą w sprawiedliwości i sile. Amen.\n\n---"
     }
   ],
   "variants": [],
