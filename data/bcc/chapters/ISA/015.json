@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 15",
   "expectedVerseCount": 9,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.53.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA10-ISA19"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/15/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/15/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Płacz nad Moabem",
+      "title": "Brzemię Moabu: Ar i Kir spustoszone w nocy",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Płacz na wyżynach, ulicach, dachach i placach",
+      "startVerse": 2,
+      "endVerse": 3
+    },
+    {
+      "title": "Krzyk Cheszbonu, Eleale i serce nad Moabem",
+      "startVerse": 4,
+      "endVerse": 5
+    },
+    {
+      "title": "Wody Nimrim, potok Wierzb i krzyk na granicy",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Wody Dimonu pełne krwi",
+      "startVerse": 9,
       "endVerse": 9
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.15.1",
       "number": 1,
-      "text": "Wyrocznia o Moabie: W nocy spustoszono Ar-Moab i uciszono; w nocy spustoszono Kir-Moab i uciszono.",
+      "text": "Brzemię Moabu. Bo w nocy spustoszone Ar Moabu, zgładzone; bo w nocy spustoszone Kir Moabu, zgładzone.",
       "sourceRefs": [
         "orig.ISA.15.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.15.2",
       "number": 2,
-      "text": "Wstąpiono do domu i Dibonu na wyżyny, aby płakać; Moab zawyje nad Nebo i Medebą; na każdej głowie łysina, każda broda obcięta.",
+      "text": "Wszedł do świątyni i Dibon na wyżyny płakać; nad Nebo i nad Medebą Moab zawodzi; na wszystkich jego głowach łysina, każda broda obcięta.",
       "sourceRefs": [
         "orig.ISA.15.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.15.3",
       "number": 3,
-      "text": "Na ulicach przepasali się worem; na dachach i placach wszyscy zawodzą, rozpływając się we łzach.",
+      "text": "Na jego ulicach przepasali się worem; na jego dachach i placach wszystko zawodzi, schodzi z płaczem.",
       "sourceRefs": [
         "orig.ISA.15.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.15.4",
       "number": 4,
-      "text": "Cheszbon i Eleale wołają, ich głos słychać aż do Jahas; dlatego zbrojni Moabu krzyczą, jego dusza drży.",
+      "text": "I krzyczy Cheszbon i Eleale, aż do Jahas słychać ich głos; dlatego zbrojni Moabu krzyczą, jego dusza drży w nim.",
       "sourceRefs": [
         "orig.ISA.15.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.15.5",
       "number": 5,
-      "text": "Moje serce woła nad Moabem; jego uciekinierzy aż do Soar, do Eglat-Szeliszija. Bo drogą pod górę do Luchit wchodzą z płaczem; drogą do Choronaim podnoszą krzyk zniszczenia.",
+      "text": "Moje serce krzyczy nad Moabem; jego uciekinierzy aż do Soar, Eglat-Szeliszija; bo wstępem Luchit z płaczem wstępują, bo drogą Choronaim podnoszą krzyk zagłady.",
       "sourceRefs": [
         "orig.ISA.15.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.15.6",
       "number": 6,
-      "text": "Wody Nimrim staną się pustkowiem; trawa uschnie, zieleń zniknie, nie będzie zieloności.",
+      "text": "Bo wody Nimrim staną się pustkowiami, bo uschła trawa, znikła zieleń, nie ma zieleni.",
       "sourceRefs": [
         "orig.ISA.15.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.15.7",
       "number": 7,
-      "text": "Dlatego resztę dorobku i ich zapasy przeniosą za potok Wierzb.",
+      "text": "Dlatego dostatek, który zdobyli, i ich zapas poniosą nad potok Wierzb.",
       "sourceRefs": [
         "orig.ISA.15.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.15.8",
       "number": 8,
-      "text": "Krzyk obiegł granice Moabu; jego zawodzenie aż do Eglaim, jego zawodzenie aż do Beer-Elim.",
+      "text": "Bo krzyk okrążył granicę Moabu; aż do Eglaim jego zawodzenie, i do Beer-Elim jego zawodzenie.",
       "sourceRefs": [
         "orig.ISA.15.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.15.9",
       "number": 9,
-      "text": "Wody Dimonu pełne są krwi; sprowadzę na Dimon jeszcze więcej: lwa na uciekinierów Moabu i na resztę ziemi.",
+      "text": "Bo wody Dimonu pełne krwi, bo dodam Dimonowi jeszcze: lwa na uciekinierów Moabu i na resztkę ziemi.",
       "sourceRefs": [
         "orig.ISA.15.9"
       ]
@@ -108,61 +128,61 @@
     {
       "id": "orig.ISA.15.1",
       "verseNumber": 1,
-      "text": "מַשָּׂא מוֹאָב כִּי בְּלֵיל שֻׁדַּד עָר מוֹאָב נִדְמָה כִּי בְּלֵיל שֻׁדַּד קִיר מוֹאָב נִדְמָֽה ׃ Lematy: מַשָּׂא (4853); מוֹאָב (4124); כִּי (3588); בְּלֵיל (3915); שֻׁדַּד (7703); עָר (6144); מוֹאָב (4124); נִדְמָה (1820); כִּי (3588); בְּלֵיל (3915); שֻׁדַּד (7703); קִיר (7024); מוֹאָב (4124); נִדְמָֽה (1820)."
+      "text": "מַשָּׂ֖א מוֹאָ֑ב כִּ֠י בְּלֵ֞יל שֻׁדַּ֨ד עָ֤ר מוֹאָב֙ נִדְמָ֔ה כִּ֗י בְּלֵ֛יל שֻׁדַּ֥ד קִיר־מוֹאָ֖ב נִדְמָֽה ׃ Lematy: מַשָּׂ֖א (4853 b); מוֹאָ֑ב (4124); כִּ֠י (3588 a); בְּלֵ֞יל (b/3915); שֻׁדַּ֨ד (7703); עָ֤ר (6144); מוֹאָב֙ (4124); נִדְמָ֔ה (1820); כִּ֗י (3588 a); בְּלֵ֛יל (b/3915); שֻׁדַּ֥ד (7703); קִיר (7024 a); מוֹאָ֖ב (4124); נִדְמָֽה (1820)."
     },
     {
       "id": "orig.ISA.15.2",
       "verseNumber": 2,
-      "text": "עָלָה הַבַּיִת וְדִיבֹן הַבָּמוֹת לְבֶכִי עַל נְבוֹ וְעַל מֵֽידְבָא מוֹאָב יְיֵלִיל בְּכָל רֹאשָׁיו קָרְחָה כָּל זָקָן גְּרוּעָֽה ׃ Lematy: עָלָה (5927); הַבַּיִת (1006); וְדִיבֹן (1769); הַבָּמוֹת (1116); לְבֶכִי (1065); עַל (5921); נְבוֹ (5015); וְעַל (5921); מֵֽידְבָא (4311); מוֹאָב (4124); יְיֵלִיל (3213); בְּכָל (3605); רֹאשָׁיו (7218); קָרְחָה (7144); כָּל (3605); זָקָן (2206); גְּרוּעָֽה (1639)."
+      "text": "עָלָ֨ה הַבַּ֧יִת וְדִיבֹ֛ן הַבָּמ֖וֹת לְבֶ֑כִי עַל־נְב֞וֹ וְעַ֤ל מֵֽידְבָא֙ מוֹאָ֣ב יְיֵלִ֔יל בְּכָל־רֹאשָׁ֣יו קָרְחָ֔ה כָּל־זָקָ֖ן גְּרוּעָֽה ׃ Lematy: עָלָ֨ה (5927); הַבַּ֧יִת (d/1006); וְדִיבֹ֛ן (c/1769); הַבָּמ֖וֹת (d/1116); לְבֶ֑כִי (l/1065); עַל (5921 a); נְב֞וֹ (5015 a); וְעַ֤ל (c/5921 a); מֵֽידְבָא֙ (4311); מוֹאָ֣ב (4124); יְיֵלִ֔יל (3213); בְּכָל (b/3605); רֹאשָׁ֣יו (7218 a); קָרְחָ֔ה (7144); כָּל (3605); זָקָ֖ן (2206); גְּרוּעָֽה (1639)."
     },
     {
       "id": "orig.ISA.15.3",
       "verseNumber": 3,
-      "text": "בְּחוּצֹתָיו חָגְרוּ שָׂק עַל גַּגּוֹתֶיהָ וּבִרְחֹבֹתֶיהָ כֻּלֹּה יְיֵלִיל יֹרֵד בַּבֶּֽכִי ׃ Lematy: בְּחוּצֹתָיו (2351); חָגְרוּ (2296); שָׂק (8242); עַל (5921); גַּגּוֹתֶיהָ (1406); וּבִרְחֹבֹתֶיהָ (7339); כֻּלֹּה (3605); יְיֵלִיל (3213); יֹרֵד (3381); בַּבֶּֽכִי (1065)."
+      "text": "בְּחוּצֹתָ֖יו חָ֣גְרוּ שָׂ֑ק עַ֣ל גַּגּוֹתֶ֧יהָ וּבִרְחֹבֹתֶ֛יהָ כֻּלֹּ֥ה יְיֵלִ֖יל יֹרֵ֥ד בַּבֶּֽכִי ׃ Lematy: בְּחוּצֹתָ֖יו (b/2351); חָ֣גְרוּ (2296); שָׂ֑ק (8242); עַ֣ל (5921 a); גַּגּוֹתֶ֧יהָ (1406); וּבִרְחֹבֹתֶ֛יהָ (c/b/7339); כֻּלֹּ֥ה (3605); יְיֵלִ֖יל (3213); יֹרֵ֥ד (3381); בַּבֶּֽכִי (b/1065)."
     },
     {
       "id": "orig.ISA.15.4",
       "verseNumber": 4,
-      "text": "וַתִּזְעַק חֶשְׁבּוֹן וְאֶלְעָלֵה עַד יַהַץ נִשְׁמַע קוֹלָם עַל כֵּן חֲלֻצֵי מוֹאָב יָרִיעוּ נַפְשׁוֹ יָרְעָה לּֽוֹ ׃ Lematy: וַתִּזְעַק (2199); חֶשְׁבּוֹן (2809); וְאֶלְעָלֵה (500); עַד (5704); יַהַץ (3096); נִשְׁמַע (8085); קוֹלָם (6963); עַל (5921); כֵּן (3651); חֲלֻצֵי (2502); מוֹאָב (4124); יָרִיעוּ (7321); נַפְשׁוֹ (5315); יָרְעָה (3415)."
+      "text": "וַתִּזְעַ֤ק חֶשְׁבּוֹן֙ וְאֶלְעָלֵ֔ה עַד־יַ֖הַץ נִשְׁמַ֣ע קוֹלָ֑ם עַל־כֵּ֗ן חֲלֻצֵ֤י מוֹאָב֙ יָרִ֔יעוּ נַפְשׁ֖וֹ יָ֥רְעָה לּֽוֹ ׃ Lematy: וַתִּזְעַ֤ק (c/2199); חֶשְׁבּוֹן֙ (2809); וְאֶלְעָלֵ֔ה (c/500); עַד (5704); יַ֖הַץ (3096); נִשְׁמַ֣ע (8085); קוֹלָ֑ם (6963 a); עַל (5921 a); כֵּ֗ן (3651 c); חֲלֻצֵ֤י (2502 b); מוֹאָב֙ (4124); יָרִ֔יעוּ (7321); נַפְשׁ֖וֹ (5315); יָ֥רְעָה (3415); לּֽוֹ (l)."
     },
     {
       "id": "orig.ISA.15.5",
       "verseNumber": 5,
-      "text": "לִבִּי לְמוֹאָב יִזְעָק בְּרִיחֶהָ עַד צֹעַר עֶגְלַת שְׁלִשִׁיָּה כִּי מַעֲלֵה הַלּוּחִית בִּבְכִי יַֽעֲלֶה בּוֹ כִּי דֶּרֶךְ חוֹרֹנַיִם זַעֲקַת שֶׁבֶר יְעֹעֵֽרוּ ׃ Lematy: לִבִּי (3820); לְמוֹאָב (4124); יִזְעָק (2199); בְּרִיחֶהָ (1280); עַד (5704); צֹעַר (6820); עֶגְלַת (5697); שְׁלִשִׁיָּה (7992); כִּי (3588); מַעֲלֵה (4608); הַלּוּחִית (3872); בִּבְכִי (1065); יַֽעֲלֶה (5927); כִּי (3588); דֶּרֶךְ (1870); חוֹרֹנַיִם (2773); זַעֲקַת (2201); שֶׁבֶר (7667); יְעֹעֵֽרוּ (5782)."
+      "text": "לִבִּי֙ לְמוֹאָ֣ב יִזְעָ֔ק בְּרִיחֶ֕הָ עַד־צֹ֖עַר עֶגְלַ֣ת שְׁלִשִׁיָּ֑ה כִּ֣י ׀ מַעֲלֵ֣ה הַלּוּחִ֗ית בִּבְכִי֙ יַֽעֲלֶה־בּ֔וֹ כִּ֚י דֶּ֣רֶךְ חוֹרֹנַ֔יִם זַעֲקַת־שֶׁ֖בֶר יְעֹעֵֽרוּ ׃ Lematy: לִבִּי֙ (3820 a); לְמוֹאָ֣ב (l/4124); יִזְעָ֔ק (2199); בְּרִיחֶ֕הָ (1280); עַד (5704); צֹ֖עַר (6820); עֶגְלַ֣ת (5697 b); שְׁלִשִׁיָּ֑ה (7992); כִּ֣י (3588 a); מַעֲלֵ֣ה (4608); הַלּוּחִ֗ית (d/3872); בִּבְכִי֙ (b/1065); יַֽעֲלֶה (5927); בּ֔וֹ (b); כִּ֚י (3588 a); דֶּ֣רֶךְ (1870); חוֹרֹנַ֔יִם (2773); זַעֲקַת (2201); שֶׁ֖בֶר (7667); יְעֹעֵֽרוּ (5782)."
     },
     {
       "id": "orig.ISA.15.6",
       "verseNumber": 6,
-      "text": "כִּֽי מֵי נִמְרִים מְשַׁמּוֹת יִֽהְיוּ כִּֽי יָבֵשׁ חָצִיר כָּלָה דֶשֶׁא יֶרֶק לֹא הָיָֽה ׃ Lematy: כִּֽי (3588); מֵי (4325); נִמְרִים (5249); מְשַׁמּוֹת (4923); יִֽהְיוּ (1961); כִּֽי (3588); יָבֵשׁ (3001); חָצִיר (2682); כָּלָה (3615); דֶשֶׁא (1877); יֶרֶק (3418); לֹא (3808); הָיָֽה (1961)."
+      "text": "כִּֽי־מֵ֥י נִמְרִ֖ים מְשַׁמּ֣וֹת יִֽהְי֑וּ כִּֽי־יָבֵ֤שׁ חָצִיר֙ כָּ֣לָה דֶ֔שֶׁא יֶ֖רֶק לֹ֥א הָיָֽה ׃ Lematy: כִּֽי (3588 a); מֵ֥י (4325); נִמְרִ֖ים (5249); מְשַׁמּ֣וֹת (4923); יִֽהְי֑וּ (1961); כִּֽי (3588 a); יָבֵ֤שׁ (3001); חָצִיר֙ (2682 b); כָּ֣לָה (3615); דֶ֔שֶׁא (1877); יֶ֖רֶק (3418); לֹ֥א (3808); הָיָֽה (1961)."
     },
     {
       "id": "orig.ISA.15.7",
       "verseNumber": 7,
-      "text": "עַל כֵּן יִתְרָה עָשָׂה וּפְקֻדָּתָם עַל נַחַל הָעֲרָבִים יִשָּׂאֽוּם ׃ Lematy: עַל (5921); כֵּן (3651); יִתְרָה (3502); עָשָׂה (6213); וּפְקֻדָּתָם (6486); עַל (5921); נַחַל (5158); הָעֲרָבִים (6155); יִשָּׂאֽוּם (5375)."
+      "text": "עַל־כֵּ֖ן יִתְרָ֣ה עָשָׂ֑ה וּפְקֻדָּתָ֔ם עַ֛ל נַ֥חַל הָעֲרָבִ֖ים יִשָּׂאֽוּם ׃ Lematy: עַל (5921 a); כֵּ֖ן (3651 c); יִתְרָ֣ה (3502); עָשָׂ֑ה (6213 a); וּפְקֻדָּתָ֔ם (c/6486); עַ֛ל (5921 a); נַ֥חַל (5158 a); הָעֲרָבִ֖ים (d/6155); יִשָּׂאֽוּם (5375)."
     },
     {
       "id": "orig.ISA.15.8",
       "verseNumber": 8,
-      "text": "כִּֽי הִקִּיפָה הַזְּעָקָה אֶת גְּבוּל מוֹאָב עַד אֶגְלַיִם יִלְלָתָהּ וּבְאֵר אֵילִים יִלְלָתָֽהּ ׃ Lematy: כִּֽי (3588); הִקִּיפָה (5362); הַזְּעָקָה (2201); אֶת (853); גְּבוּל (1366); מוֹאָב (4124); עַד (5704); אֶגְלַיִם (97); יִלְלָתָהּ (3215); וּבְאֵר (879); אֵילִים (879); יִלְלָתָֽהּ (3215)."
+      "text": "כִּֽי־הִקִּ֥יפָה הַזְּעָקָ֖ה אֶת־גְּב֣וּל מוֹאָ֑ב עַד־אֶגְלַ֨יִם֙ יִלְלָתָ֔הּ וּבְאֵ֥ר אֵילִ֖ים יִלְלָתָֽהּ ׃ Lematy: כִּֽי (3588 a); הִקִּ֥יפָה (5362 b); הַזְּעָקָ֖ה (d/2201); אֶת (853); גְּב֣וּל (1366); מוֹאָ֑ב (4124); עַד (5704); אֶגְלַ֨יִם֙ (97); יִלְלָתָ֔הּ (3215); וּבְאֵ֥ר (c/879+); אֵילִ֖ים (879); יִלְלָתָֽהּ (3215)."
     },
     {
       "id": "orig.ISA.15.9",
       "verseNumber": 9,
-      "text": "כִּי מֵי דִימוֹן מָלְאוּ דָם כִּֽי אָשִׁית עַל דִּימוֹן נוֹסָפוֹת לִפְלֵיטַת מוֹאָב אַרְיֵה וְלִשְׁאֵרִית אֲדָמָֽה ׃ Lematy: כִּי (3588); מֵי (4325); דִימוֹן (1775); מָלְאוּ (4390); דָם (1818); כִּֽי (3588); אָשִׁית (7896); עַל (5921); דִּימוֹן (1775); נוֹסָפוֹת (3254); לִפְלֵיטַת (6413); מוֹאָב (4124); אַרְיֵה (738); וְלִשְׁאֵרִית (7611); אֲדָמָֽה (127)."
+      "text": "כִּ֣י מֵ֤י דִימוֹן֙ מָ֣לְאוּ דָ֔ם כִּֽי־אָשִׁ֥ית עַל־דִּימ֖וֹן נוֹסָפ֑וֹת לִפְלֵיטַ֤ת מוֹאָב֙ אַרְיֵ֔ה וְלִשְׁאֵרִ֖ית אֲדָמָֽה ׃ Lematy: כִּ֣י (3588 a); מֵ֤י (4325); דִימוֹן֙ (1775); מָ֣לְאוּ (4390); דָ֔ם (1818); כִּֽי (3588 a); אָשִׁ֥ית (7896); עַל (5921 a); דִּימ֖וֹן (1775); נוֹסָפ֑וֹת (3254); לִפְלֵיטַ֤ת (l/6413); מוֹאָב֙ (4124); אַרְיֵ֔ה (738 b); וְלִשְׁאֵרִ֖ית (c/l/7611); אֲדָמָֽה (127)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.15.1",
+      "id": "study.ISA.15",
       "title": "Warstwa Głębia",
-      "text": "Wyrocznia jest lamentem: „moje serce woła nad Moabem”. Noc, łysina, wór i łzy — żałoba całego kraju. Woda znika w Nimrim, a w Dimonie jest pełna krwi. Karty decyzji מַשָּׂא מוֹאָב (werset pierwszy). A) „Wyrocznia o Moabie” (rekomenduję) czy B) „Brzemię Moabu”? Status: YELLOW. עֶגְלַת שְׁלִשִׁיָּה (werset piąty). A) nazwa własna „Eglat-Szeliszija” (rekomenduję) czy B) „trzyletnia jałówka”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: brzemię Moabu, Ar i Kir Moabu spustoszone i zgładzone w nocy, wejście do świątyni i Dibon na wyżyny płakać, zawodzenie nad Nebo i Medebą, łysina na głowach i obcięte brody, wór na ulicach oraz zawodzenie na dachach i placach schodzące z płaczem, krzyk Cheszbonu i Eleale słyszany aż do Jahas, zbrojni Moabu i drżąca dusza, serce krzyczące nad Moabem, uciekinierzy aż do Soar i Eglat-Szeliszija, wstęp Luchit z płaczem i krzyk zagłady drogą Choronaim, wody Nimrim pustkowiami, uschła trawa i znikła zieleń, dostatek i zapas niesione nad potok Wierzb, krzyk okrążający granicę Moabu aż do Eglaim i Beer-Elim oraz wody Dimonu pełne krwi i lew na uciekinierów Moabu i resztkę ziemi.\n- משא מואב כי בליל שדד ער מואב נדמה כי בליל שדד קיר־מואב נדמה ׃ (werset pierwszy) oddano „Brzemię Moabu. Bo w nocy spustoszone Ar Moabu, zgładzone; bo w nocy spustoszone Kir Moabu, zgładzone.” — karta decyzji.\n- עלה הבית ודיבן הבמות לבכי על־נבו ועל מידבא מואב ייליל בכל־ראשיו קרחה כל־זקן גרועה ׃ (werset drugi) oddano „Wszedł do świątyni i Dibon na wyżyny płakać; nad Nebo i nad Medebą Moab zawodzi; na wszystkich jego głowach łysina, każda broda obcięta.” — karta decyzji.\n- בחוצתיו חגרו שק על גגותיה וברחבתיה כלה ייליל ירד בבכי ׃ (werset trzeci) oddano „Na jego ulicach przepasali się worem; na jego dachach i placach wszystko zawodzi, schodzi z płaczem.” — karta decyzji.\n- ותזעק חשבון ואלעלה עד־יהץ נשמע קולם על־כן חלצי מואב יריעו נפשו ירעה לו ׃ (werset czwarty) oddano „I krzyczy Cheszbon i Eleale, aż do Jahas słychać ich głos; dlatego zbrojni Moabu krzyczą, jego dusza drży w nim.” — karta decyzji.\n- לבי למואב יזעק בריחה עד־צער עגלת שלשיה כי ׀ מעלה הלוחית בבכי יעלה־בו כי דרך חורנים זעקת־שבר יעערו ׃ (werset piąty) oddano „Moje serce krzyczy nad Moabem; jego uciekinierzy aż do Soar, Eglat-Szeliszija; bo wstępem Luchit z płaczem wstępują, bo drogą Choronaim podnoszą krzyk zagłady.” — karta decyzji.\n- כי־מי נמרים משמות יהיו כי־יבש חציר כלה דשא ירק לא היה ׃ (werset szósty) oddano „Bo wody Nimrim staną się pustkowiami, bo uschła trawa, znikła zieleń, nie ma zieleni.” — karta decyzji.\n- על־כן יתרה עשה ופקדתם על נחל הערבים ישאום ׃ (werset siódmy) oddano „Dlatego dostatek, który zdobyli, i ich zapas poniosą nad potok Wierzb.” — karta decyzji.\n- כי־הקיפה הזעקה את־גבול מואב עד־אגלים יללתה ובאר אילים יללתה ׃ (werset ósmy) oddano „Bo krzyk okrążył granicę Moabu; aż do Eglaim jego zawodzenie, i do Beer-Elim jego zawodzenie.” — karta decyzji.\n- כי מי דימון מלאו דם כי־אשית על־דימון נוספות לפליטת מואב אריה ולשארית אדמה ׃ (werset dziewiąty) oddano „Bo wody Dimonu pełne krwi, bo dodam Dimonowi jeszcze: lwa na uciekinierów Moabu i na resztkę ziemi.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Moab, Ar, Kir, Dibon, Nebo, Medeba, Cheszbon, Eleale, Jahas, Soar, Eglat-Szeliszija, Luchit, Choronaim, Nimrim, Eglaim, Beer-Elim i Dimon.\n- Imię JHWH (lemat Strong 3068) nie występuje w tym rozdziale; אֲדֹנָי (lemat Strong 136) i הָאָדוֹן także nie występują. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere nie ma.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Brzemię Moabu. Bo w nocy spustoszone A… (werset pierwszy)\nPropozycja: „Brzemię Moabu. Bo w nocy spustoszone Ar Moabu, zgładzone; bo w nocy spustoszone Kir Moabu, zgładzone.” (rekomenduję). Alternatywa: „Wyrocznia o Moabie. Bo nocą spustoszone jest Ar w Moabie i zgładzone; bo nocą spustoszone jest Kir w Moabie i zgładzone.” Uzasadnienie: משא מואב כי בליל שדד ער מואב נדמה כי בליל שדד קיר־מואב נדמה ׃. Status: YELLOW.\n\n### YELLOW 2 — Wszedł do świątyni i Dibon na wyżyny p… (werset drugi)\nPropozycja: „Wszedł do świątyni i Dibon na wyżyny płakać; nad Nebo i nad Medebą Moab zawodzi; na wszystkich jego głowach łysina, każda broda obcięta.” (rekomenduję). Alternatywa: „Wstępuje się do domu i do Dibonu, na wyżyny, aby płakać; nad Nebo i nad Medebą Moab lamentuje; wszystkie głowy ogolone, każda broda ścięta.” Uzasadnienie: עלה הבית ודיבן הבמות לבכי על־נבו ועל מידבא מואב ייליל בכל־ראשיו קרחה כל־זקן גרועה ׃. Status: YELLOW.\n\n### YELLOW 3 — Na jego ulicach przepasali się worem;… (werset trzeci)\nPropozycja: „Na jego ulicach przepasali się worem; na jego dachach i placach wszystko zawodzi, schodzi z płaczem.” (rekomenduję). Alternatywa: „Na ulicach jego wór przywdziano; na dachach jego i na placach jego wszyscy lamentują, we łzach się rozpływają.” Uzasadnienie: בחוצתיו חגרו שק על גגותיה וברחבתיה כלה ייליל ירד בבכי ׃. Status: YELLOW.\n\n### YELLOW 4 — I krzyczy Cheszbon i Eleale, aż do Jah… (werset czwarty)\nPropozycja: „I krzyczy Cheszbon i Eleale, aż do Jahas słychać ich głos; dlatego zbrojni Moabu krzyczą, jego dusza drży w nim.” (rekomenduję). Alternatywa: „Woła Cheszbon i Eleale, aż do Jahas głos ich słychać; dlatego wojownicy Moabu krzyczą, dusza jego w nim drży.” Uzasadnienie: ותזעק חשבון ואלעלה עד־יהץ נשמע קולם על־כן חלצי מואב יריעו נפשו ירעה לו ׃. Status: YELLOW.\n\n### YELLOW 5 — Moje serce krzyczy nad Moabem; jego uc… (werset piąty)\nPropozycja: „Moje serce krzyczy nad Moabem; jego uciekinierzy aż do Soar, Eglat-Szeliszija; bo wstępem Luchit z płaczem wstępują, bo drogą Choronaim podnoszą krzyk zagłady.” (rekomenduję). Alternatywa: „Serce moje woła nad Moabem; zbiegowie jego aż do Soar, do Eglat-Szeliszija; bo drogą pod górę do Luchit z płaczem idą, bo drogą do Choronaim podnoszą okrzyk zniszczenia.” Uzasadnienie: לבי למואב יזעק בריחה עד־צער עגלת שלשיה כי ׀ מעלה הלוחית בבכי יעלה־בו כי דרך חורנים זעקת־שבר יעערו ׃. Status: YELLOW.\n\n### YELLOW 6 — Bo wody Nimrim staną się pustkowiami,… (werset szósty)\nPropozycja: „Bo wody Nimrim staną się pustkowiami, bo uschła trawa, znikła zieleń, nie ma zieleni.” (rekomenduję). Alternatywa: „Bo wody Nimrim pustkowiem się staną, bo uschła trawa, zwiędła zieleń, nie ma roślinności.” Uzasadnienie: כי־מי נמרים משמות יהיו כי־יבש חציר כלה דשא ירק לא היה ׃. Status: YELLOW.\n\n### YELLOW 7 — Dlatego dostatek, który zdobyli, i ich… (werset siódmy)\nPropozycja: „Dlatego dostatek, który zdobyli, i ich zapas poniosą nad potok Wierzb.” (rekomenduję). Alternatywa: „Dlatego mienie, które nabyli, i zapasy ich przeniosą za potok Wierzb.” Uzasadnienie: על־כן יתרה עשה ופקדתם על נחל הערבים ישאום ׃. Status: YELLOW.\n\n### YELLOW 8 — Bo krzyk okrążył granicę Moabu; aż do… (werset ósmy)\nPropozycja: „Bo krzyk okrążył granicę Moabu; aż do Eglaim jego zawodzenie, i do Beer-Elim jego zawodzenie.” (rekomenduję). Alternatywa: „Bo okrzyk obiegł granice Moabu, aż do Eglaim lament jego, i do Beer-Elim lament jego.” Uzasadnienie: כי־הקיפה הזעקה את־גבול מואב עד־אגלים יללתה ובאר אילים יללתה ׃. Status: YELLOW.\n\n### YELLOW 9 — Bo wody Dimonu pełne krwi, bo dodam Di… (werset dziewiąty)\nPropozycja: „Bo wody Dimonu pełne krwi, bo dodam Dimonowi jeszcze: lwa na uciekinierów Moabu i na resztkę ziemi.” (rekomenduję). Alternatywa: „Bo wody Dimonu pełne są krwi, bo sprowadzę na Dimon jeszcze więcej: lwa na zbiegów Moabu i na ostatki ziemi.” Uzasadnienie: כי מי דימון מלאו דם כי־אשית על־דימון נוספות לפליטת מואב אריה ולשארית אדמה ׃. Status: YELLOW.\n\n### YELLOW 10 — מַשָּׂא מוֹאָב (werset pierwszy)\nPropozycja: „Brzemię Moabu” (rekomenduję). Alternatywa: „Wyrocznia o Moabie”. Uzasadnienie: מַשָּׂא (lemat Strong 4853 b) znaczy ciężar, brzemię, a w nagłówkach prorockich wyrocznię. Przekład trzyma „brzemię” konsekwentnie w nagłówkach, jak w rozdziale czternastym. Status: YELLOW.\n\n### YELLOW 11 — נִדְמָה (werset pierwszy)\nPropozycja: „zgładzone” (rekomenduję). Alternatywa: „uciszone” albo „zniszczone”. Uzasadnienie: נִדְמָה (lemat Strong 1820) znaczy zostać uciszonym, zgładzonym. Przekład wybiera „zgładzone” przy spustoszeniu Ar i Kir w nocy. Status: YELLOW.\n\n### YELLOW 12 — הַבַּיִת i składnia wersetu drugiego\nPropozycja: „Wszedł do świątyni i Dibon na wyżyny płakać” (rekomenduję). Alternatywa: „Wstępuje się do domu i do Dibonu, na wyżyny, aby płakać”. Uzasadnienie: הַבַּיִת (lemat Strong 1006) to „dom”, tu miejsce kultu; podmiotem עָלָה jest Moab, a Dibon stoi obok jako miejsce wejścia na wyżyny. Składnia jest zwarta i zostaje decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 13 — חֲלֻצֵי מוֹאָב (werset czwarty)\nPropozycja: „zbrojni Moabu” (rekomenduję). Alternatywa: „wojownicy Moabu”. Uzasadnienie: חֲלֻצִים (lemat Strong 2502 b) to przygotowani, zbrojni do walki. Przekład trzyma określenie zbrojnych. Status: YELLOW.\n\n### YELLOW 14 — בְּרִיחֶיהָ (werset piąty)\nPropozycja: „jego uciekinierzy” (rekomenduję). Alternatywa: „zbiegowie jego” albo „rygle jej”. Uzasadnienie: בְּרִיחִים (lemat Strong 1280) może znaczyć uciekinierów albo rygle; kontekst drogi do Soar i wstępu Luchit wspiera uciekinierów. Zaimek jest rodzaju żeńskiego i odnosi się do Moabu jako ziemi lub miasta. Status: YELLOW.\n\n### YELLOW 15 — עֶגְלַת שְׁלִשִׁיָּה (werset piąty)\nPropozycja: „Eglat-Szeliszija” jako nazwa własna (rekomenduję). Alternatywa: „jałówka trzyletnia” jako określenie Soar. Uzasadnienie: עֶגְלָה (lemat Strong 5697 b) to jałówka, a שְׁלִשִׁיָּה (lemat Strong 7992) trzecia, trzyletnia; plik źródłowy oznacza oba człony jako nazwy własne, więc Przekład trzyma nazwę miejsca. Status: YELLOW.\n\n### YELLOW 16 — מְשַׁמּוֹת (werset szósty)\nPropozycja: „pustkowiami” (rekomenduję). Alternatywa: „pustkowiem, spustoszeniem”. Uzasadnienie: מְשַׁמָּה (lemat Strong 4923) to spustoszenie, pustkowie. Wody Nimrim stają się pustkowiami przy uschłej trawie i znikłej zieleni. Status: YELLOW.\n\n### YELLOW 17 — יִתְרָה עָשָׂה i פְקֻדָּתָם (werset siódmy)\nPropozycja: „dostatek, który zdobyli, i ich zapas” (rekomenduję). Alternatywa: „mienie, które nabyli, i zapasy ich”. Uzasadnienie: יִתְרָה (lemat Strong 3502) to nadmiar, dostatek, a פְקֻדָּה (lemat Strong 6486) zapas, to, co powierzono. Przekład zachowuje obraz przenoszenia mienia nad potok Wierzb. Status: YELLOW.\n\n### YELLOW 18 — נוֹסָפוֹת i אַרְיֵה (werset dziewiąty)\nPropozycja: „dodam Dimonowi jeszcze: lwa na uciekinierów Moabu i na resztkę ziemi” (rekomenduję). Alternatywa: „sprowadzę na Dimon jeszcze więcej: lwa na zbiegów Moabu i na ostatki ziemi”. Uzasadnienie: נוֹסָפוֹת (lemat Strong 3254) to dodatki, to, co dodane; lwem kończy się rozdział bez dopowiadania, kto lub co lwem jest. Przekład obrazu nie wyjaśnia ponad tekst. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere w tym rozdziale nie ma."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.15.1",
+      "id": "refl.ISA.15",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy potrafię płakać nad cudzym upadkiem zamiast się nim cieszyć? Modlitwa: PANIE, daj mi serce, które woła o miłosierdzie, a nie cieszy się z cudzego płaczu. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nKrótki rozdział jest jednym zawodzeniem: Ar i Kir spustoszone w nocy, łysina na głowach i obcięte brody, wór na ulicach, płacz na dachach i placach, krzyk słyszany aż do Jahas. Pośród sądu nad Moabem stoi zdanie proroka: „Moje serce krzyczy nad Moabem”. Sąd nie jest tu zimny; serce krzyczy, a wody Dimonu są pełne krwi.\n\nPytania: Czy umiem płakać nad cudzym nieszczęściem, zamiast się z niego cieszyć? Czy moje serce krzyczy nad tymi, których spotyka zagłada?\n\nGest na dziś: Pomódl się dziś za jedną osobę lub miejsce dotknięte zniszczeniem, bez radości z cudzego upadku.\n\nModlitwa: PANIE, naucz mnie serca, które krzyczy nad nieszczęściem innych, a nie cieszy się z ich upadku. Zachowaj mnie od obojętności. Amen.\n\n---"
     }
   ],
   "variants": [],

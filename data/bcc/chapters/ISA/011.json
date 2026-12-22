@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 11",
   "expectedVerseCount": 16,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.53.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,31 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA10-ISA19"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/11/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/11/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Pęd z pnia Jessego i pokój stworzenia",
+      "title": "Różdżka z pnia Jessego",
       "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Wilk zamieszka z jagnięciem",
+      "startVerse": 6,
+      "endVerse": 9
+    },
+    {
+      "title": "Korzeń Jessego znakiem dla ludów",
+      "startVerse": 10,
+      "endVerse": 10
+    },
+    {
+      "title": "Reszta z czterech krańców ziemi",
+      "startVerse": 11,
       "endVerse": 16
     }
   ],
@@ -34,7 +49,7 @@
     {
       "id": "ISA.11.1",
       "number": 1,
-      "text": "I wyjdzie pęd z pnia Jessego, a latorośl z jego korzeni wyda owoc.",
+      "text": "I wyjdzie różdżka z pnia Jessego, a latorośl z jego korzeni wyda owoc.",
       "sourceRefs": [
         "orig.ISA.11.1"
       ]
@@ -42,7 +57,7 @@
     {
       "id": "ISA.11.2",
       "number": 2,
-      "text": "Spocznie na nim Duch PANA: duch mądrości i zrozumienia, duch rady i mocy, duch poznania i bojaźni PANA.",
+      "text": "I spocznie na nim Duch PANA, duch mądrości i zrozumienia, duch rady i mocy, duch poznania i bojaźni PANA.",
       "sourceRefs": [
         "orig.ISA.11.2"
       ]
@@ -50,7 +65,7 @@
     {
       "id": "ISA.11.3",
       "number": 3,
-      "text": "I będzie się rozkoszował bojaźnią PANA. Nie będzie sądził według tego, co widzą jego oczy, ani rozstrzygał według tego, co słyszą jego uszy.",
+      "text": "I jego upodobanie w bojaźni PANA; nie według widzenia swoich oczu będzie sądził i nie według słyszenia swoich uszu rozstrzygał.",
       "sourceRefs": [
         "orig.ISA.11.3"
       ]
@@ -58,7 +73,7 @@
     {
       "id": "ISA.11.4",
       "number": 4,
-      "text": "Lecz sprawiedliwie będzie sądził ubogich i słusznie rozstrzygał sprawy pokornych ziemi; uderzy ziemię rózgą swoich ust, a tchnieniem swoich warg zabije bezbożnika.",
+      "text": "Lecz w sprawiedliwości będzie sądził ubogich i w prawości rozstrzygał na rzecz pokornych ziemi; uderzy ziemię laską swoich ust, a tchnieniem swoich warg zabije bezbożnego.",
       "sourceRefs": [
         "orig.ISA.11.4"
       ]
@@ -66,7 +81,7 @@
     {
       "id": "ISA.11.5",
       "number": 5,
-      "text": "Sprawiedliwość będzie pasem jego bioder, a wierność pasem jego lędźwi.",
+      "text": "I sprawiedliwość będzie pasem jego bioder, a wierność pasem jego lędźwi.",
       "sourceRefs": [
         "orig.ISA.11.5"
       ]
@@ -74,7 +89,7 @@
     {
       "id": "ISA.11.6",
       "number": 6,
-      "text": "Wilk zamieszka z jagnięciem, lampart położy się z koźlęciem; cielę, młody lew i tuczne bydło będą razem, a małe dziecko je poprowadzi.",
+      "text": "I wilk zamieszka z jagnięciem, a pantera położy się z koźlęciem; cielec, młody lew i tuczne zwierzę razem, a małe dziecko je poprowadzi.",
       "sourceRefs": [
         "orig.ISA.11.6"
       ]
@@ -82,7 +97,7 @@
     {
       "id": "ISA.11.7",
       "number": 7,
-      "text": "Krowa i niedźwiedzica będą się paść, ich młode razem się położą; lew jak wół będzie jadł słomę.",
+      "text": "Krowa i niedźwiedzica będą się pasły, razem położą się ich młode, a lew jak bydło będzie jadł słomę.",
       "sourceRefs": [
         "orig.ISA.11.7"
       ]
@@ -90,7 +105,7 @@
     {
       "id": "ISA.11.8",
       "number": 8,
-      "text": "Niemowlę będzie się bawić nad norą żmii, a odstawione od piersi dziecko włoży rękę do kryjówki żmii.",
+      "text": "I niemowlę będzie się bawić nad norą żmii, a odstawione dziecko wyciągnie rękę ku kryjówce bazyliszka.",
       "sourceRefs": [
         "orig.ISA.11.8"
       ]
@@ -98,7 +113,7 @@
     {
       "id": "ISA.11.9",
       "number": 9,
-      "text": "Nie będą szkodzić ani niszczyć na całej mojej świętej górze, bo ziemia będzie pełna poznania PANA, jak wody pokrywają morze.",
+      "text": "Nie będą czynić zła ani niszczyć na całej mojej świętej górze, bo ziemia napełni się poznaniem PANA, jak wody pokrywają morze.",
       "sourceRefs": [
         "orig.ISA.11.9"
       ]
@@ -106,7 +121,7 @@
     {
       "id": "ISA.11.10",
       "number": 10,
-      "text": "W owym dniu korzeń Jessego stanie jako sztandar dla ludów; narody będą go szukać, a jego miejsce odpoczynku będzie chwalebne.",
+      "text": "I stanie się w tym dniu: korzeń Jessego, który stoi jako znak dla ludów — do niego narody będą się zwracać, a jego miejsce odpoczynku będzie chwałą.",
       "sourceRefs": [
         "orig.ISA.11.10"
       ]
@@ -114,7 +129,7 @@
     {
       "id": "ISA.11.11",
       "number": 11,
-      "text": "W owym dniu Pan po raz drugi wyciągnie rękę, aby odzyskać resztę swego ludu, która pozostanie z Asyrii, Egiptu, Patros, Kusz, Elamu, Szinearu, Chamatu i wysp morza.",
+      "text": "I stanie się w tym dniu: Pan po raz drugi wyciągnie swoją rękę, aby nabyć resztę swojego ludu, która pozostanie z Asyrii, z Egiptu, z Patros, z Kusz, z Elamu, z Szinearu, z Chamatu i z wysp morza.",
       "sourceRefs": [
         "orig.ISA.11.11"
       ]
@@ -122,7 +137,7 @@
     {
       "id": "ISA.11.12",
       "number": 12,
-      "text": "Podniesie sztandar narodom, zgromadzi wygnańców Izraela i zbierze rozproszonych z Judy z czterech krańców ziemi.",
+      "text": "I podniesie znak dla narodów, zgromadzi wygnańców Izraela i zbierze rozproszonych Judy z czterech krańców ziemi.",
       "sourceRefs": [
         "orig.ISA.11.12"
       ]
@@ -130,7 +145,7 @@
     {
       "id": "ISA.11.13",
       "number": 13,
-      "text": "Zazdrość Efraima ustanie, a nieprzyjaciele Judy zostaną wytępieni; Efraim nie będzie zazdrościł Judzie, a Juda nie będzie uciskał Efraima.",
+      "text": "I ustanie zazdrość Efraima, a przeciwnicy Judy będą wycięci; Efraim nie będzie zazdrościł Judzie, a Juda nie będzie uciskał Efraima.",
       "sourceRefs": [
         "orig.ISA.11.13"
       ]
@@ -138,7 +153,7 @@
     {
       "id": "ISA.11.14",
       "number": 14,
-      "text": "Polecą na zbocze Filistynów ku zachodowi, razem złupią synów wschodu; Edom i Moab będą pod ich ręką, a synowie Ammona będą im posłuszni.",
+      "text": "I polecą na zbocze Filistynów ku morzu, razem złupią synów wschodu; Edom i Moab będą w zasięgu ich ręki, a synowie Ammona będą im posłuszni.",
       "sourceRefs": [
         "orig.ISA.11.14"
       ]
@@ -146,7 +161,7 @@
     {
       "id": "ISA.11.15",
       "number": 15,
-      "text": "PAN zniszczy język Morza Egipskiego; machnie ręką nad Rzeką w żarze swego tchnienia, rozbije ją na siedem strumieni i sprawi, że przejdą w sandałach.",
+      "text": "I PAN zniszczy zatokę morza Egiptu i potrząśnie ręką nad rzeką w gwałtowności swojego wiatru; uderzy ją na siedem strumieni i sprawi, że przejdą w sandałach.",
       "sourceRefs": [
         "orig.ISA.11.15"
       ]
@@ -154,7 +169,7 @@
     {
       "id": "ISA.11.16",
       "number": 16,
-      "text": "Będzie droga dla reszty jego ludu, która pozostanie z Asyrii, jak była dla Izraela w dniu, gdy wyszedł z ziemi egipskiej.",
+      "text": "I będzie droga dla reszty jego ludu, która pozostanie z Asyrii, jak była dla Izraela w dniu, gdy wyszedł z ziemi Egiptu.",
       "sourceRefs": [
         "orig.ISA.11.16"
       ]
@@ -164,96 +179,96 @@
     {
       "id": "orig.ISA.11.1",
       "verseNumber": 1,
-      "text": "וְיָצָא חֹטֶר מִגֵּזַע יִשָׁי וְנֵצֶר מִשָּׁרָשָׁיו יִפְרֶֽה ׃ Lematy: וְיָצָא (3318); חֹטֶר (2415); מִגֵּזַע (1503); יִשָׁי (3448); וְנֵצֶר (5342); מִשָּׁרָשָׁיו (8328); יִפְרֶֽה (6509)."
+      "text": "וְיָצָ֥א חֹ֖טֶר מִגֵּ֣זַע יִשָׁ֑י וְנֵ֖צֶר מִשָּׁרָשָׁ֥יו יִפְרֶֽה ׃ Lematy: וְיָצָ֥א (c/3318); חֹ֖טֶר (2415); מִגֵּ֣זַע (m/1503); יִשָׁ֑י (3448); וְנֵ֖צֶר (c/5342); מִשָּׁרָשָׁ֥יו (m/8328); יִפְרֶֽה (6509)."
     },
     {
       "id": "orig.ISA.11.2",
       "verseNumber": 2,
-      "text": "וְנָחָה עָלָיו רוּחַ יְהוָה רוּחַ חָכְמָה וּבִינָה רוּחַ עֵצָה וּגְבוּרָה רוּחַ דַּעַת וְיִרְאַת יְהוָֽה ׃ Lematy: וְנָחָה (5117); עָלָיו (5921); רוּחַ (7307); יְהוָה (3068); רוּחַ (7307); חָכְמָה (2451); וּבִינָה (998); רוּחַ (7307); עֵצָה (6098); וּגְבוּרָה (1369); רוּחַ (7307); דַּעַת (1847); וְיִרְאַת (3374); יְהוָֽה (3068)."
+      "text": "וְנָחָ֥ה עָלָ֖יו ר֣וּחַ יְהוָ֑ה ר֧וּחַ חָכְמָ֣ה וּבִינָ֗ה ר֤וּחַ עֵצָה֙ וּגְבוּרָ֔ה ר֥וּחַ דַּ֖עַת וְיִרְאַ֥ת יְהוָֽה ׃ Lematy: וְנָחָ֥ה (c/5117); עָלָ֖יו (5921 a); ר֣וּחַ (7307); יְהוָ֑ה (3068); ר֧וּחַ (7307); חָכְמָ֣ה (2451); וּבִינָ֗ה (c/998); ר֤וּחַ (7307); עֵצָה֙ (6098); וּגְבוּרָ֔ה (c/1369); ר֥וּחַ (7307); דַּ֖עַת (1847); וְיִרְאַ֥ת (c/3374); יְהוָֽה (3068)."
     },
     {
       "id": "orig.ISA.11.3",
       "verseNumber": 3,
-      "text": "וַהֲרִיחוֹ בְּיִרְאַת יְהוָה וְלֹֽא לְמַרְאֵה עֵינָיו יִשְׁפּוֹט וְלֹֽא לְמִשְׁמַע אָזְנָיו יוֹכִֽיחַ ׃ Lematy: וַהֲרִיחוֹ (7306); בְּיִרְאַת (3374); יְהוָה (3068); וְלֹֽא (3808); לְמַרְאֵה (4758); עֵינָיו (5869); יִשְׁפּוֹט (8199); וְלֹֽא (3808); לְמִשְׁמַע (4926); אָזְנָיו (241); יוֹכִֽיחַ (3198)."
+      "text": "וַהֲרִיח֖וֹ בְּיִרְאַ֣ת יְהוָ֑ה וְלֹֽא־לְמַרְאֵ֤ה עֵינָיו֙ יִשְׁפּ֔וֹט וְלֹֽא־לְמִשְׁמַ֥ע אָזְנָ֖יו יוֹכִֽיחַ ׃ Lematy: וַהֲרִיח֖וֹ (c/7306); בְּיִרְאַ֣ת (b/3374); יְהוָ֑ה (3068); וְלֹֽא (c/3808); לְמַרְאֵ֤ה (l/4758); עֵינָיו֙ (5869 a); יִשְׁפּ֔וֹט (8199); וְלֹֽא (c/3808); לְמִשְׁמַ֥ע (l/4926); אָזְנָ֖יו (241); יוֹכִֽיחַ (3198)."
     },
     {
       "id": "orig.ISA.11.4",
       "verseNumber": 4,
-      "text": "וְשָׁפַט בְּצֶדֶק דַּלִּים וְהוֹכִיחַ בְּמִישׁוֹר לְעַנְוֵי אָרֶץ וְהִֽכָּה אֶרֶץ בְּשֵׁבֶט פִּיו וּבְרוּחַ שְׂפָתָיו יָמִית רָשָֽׁע ׃ Lematy: וְשָׁפַט (8199); בְּצֶדֶק (6664); דַּלִּים (1800); וְהוֹכִיחַ (3198); בְּמִישׁוֹר (4334); לְעַנְוֵי (6035); אָרֶץ (776); וְהִֽכָּה (5221); אֶרֶץ (776); בְּשֵׁבֶט (7626); פִּיו (6310); וּבְרוּחַ (7307); שְׂפָתָיו (8193); יָמִית (4191); רָשָֽׁע (7563)."
+      "text": "וְשָׁפַ֤ט בְּצֶ֨דֶק֙ דַּלִּ֔ים וְהוֹכִ֥יחַ בְּמִישׁ֖וֹר לְעַנְוֵי־אָ֑רֶץ וְהִֽכָּה־אֶ֨רֶץ֙ בְּשֵׁ֣בֶט פִּ֔יו וּבְר֥וּחַ שְׂפָתָ֖יו יָמִ֥ית רָשָֽׁע ׃ Lematy: וְשָׁפַ֤ט (c/8199); בְּצֶ֨דֶק֙ (b/6664); דַּלִּ֔ים (1800); וְהוֹכִ֥יחַ (c/3198); בְּמִישׁ֖וֹר (b/4334); לְעַנְוֵי (l/6035); אָ֑רֶץ (776); וְהִֽכָּה (c/5221); אֶ֨רֶץ֙ (776); בְּשֵׁ֣בֶט (b/7626); פִּ֔יו (6310); וּבְר֥וּחַ (c/b/7307); שְׂפָתָ֖יו (8193); יָמִ֥ית (4191); רָשָֽׁע (7563)."
     },
     {
       "id": "orig.ISA.11.5",
       "verseNumber": 5,
-      "text": "וְהָיָה צֶדֶק אֵזוֹר מָתְנָיו וְהָאֱמוּנָה אֵזוֹר חֲלָצָֽיו ׃ Lematy: וְהָיָה (1961); צֶדֶק (6664); אֵזוֹר (232); מָתְנָיו (4975); וְהָאֱמוּנָה (530); אֵזוֹר (232); חֲלָצָֽיו (2504)."
+      "text": "וְהָ֥יָה צֶ֖דֶק אֵז֣וֹר מָתְנָ֑יו וְהָאֱמוּנָ֖ה אֵז֥וֹר חֲלָצָֽיו ׃ Lematy: וְהָ֥יָה (c/1961); צֶ֖דֶק (6664); אֵז֣וֹר (232); מָתְנָ֑יו (4975); וְהָאֱמוּנָ֖ה (c/d/530); אֵז֥וֹר (232); חֲלָצָֽיו (2504)."
     },
     {
       "id": "orig.ISA.11.6",
       "verseNumber": 6,
-      "text": "וְגָר זְאֵב עִם כֶּבֶשׂ וְנָמֵר עִם גְּדִי יִרְבָּץ וְעֵגֶל וּכְפִיר וּמְרִיא יַחְדָּו וְנַעַר קָטֹן נֹהֵג בָּֽם ׃ Lematy: וְגָר (1481); זְאֵב (2061); עִם (5973); כֶּבֶשׂ (3532); וְנָמֵר (5246); עִם (5973); גְּדִי (1423); יִרְבָּץ (7257); וְעֵגֶל (5695); וּכְפִיר (3715); וּמְרִיא (4806); יַחְדָּו (3162); וְנַעַר (5288); קָטֹן (6996); נֹהֵג (5090)."
+      "text": "וְגָ֤ר זְאֵב֙ עִם־כֶּ֔בֶשׂ וְנָמֵ֖ר עִם־גְּדִ֣י יִרְבָּ֑ץ וְעֵ֨גֶל וּכְפִ֤יר וּמְרִיא֙ יַחְדָּ֔ו וְנַ֥עַר קָטֹ֖ן נֹהֵ֥ג בָּֽם ׃ Lematy: וְגָ֤ר (c/1481 a); זְאֵב֙ (2061); עִם (5973 a); כֶּ֔בֶשׂ (3532); וְנָמֵ֖ר (c/5246); עִם (5973 a); גְּדִ֣י (1423); יִרְבָּ֑ץ (7257); וְעֵ֨גֶל (c/5695); וּכְפִ֤יר (c/3715 a); וּמְרִיא֙ (c/4806); יַחְדָּ֔ו (3162 b); וְנַ֥עַר (c/5288); קָטֹ֖ן (6996 b); נֹהֵ֥ג (5090 a); בָּֽם (b)."
     },
     {
       "id": "orig.ISA.11.7",
       "verseNumber": 7,
-      "text": "וּפָרָה וָדֹב תִּרְעֶינָה יַחְדָּו יִרְבְּצוּ יַלְדֵיהֶן וְאַרְיֵה כַּבָּקָר יֹֽאכַל תֶּֽבֶן ׃ Lematy: וּפָרָה (6510); וָדֹב (1677); תִּרְעֶינָה (7462); יַחְדָּו (3162); יִרְבְּצוּ (7257); יַלְדֵיהֶן (3206); וְאַרְיֵה (738); כַּבָּקָר (1241); יֹֽאכַל (398); תֶּֽבֶן (8401)."
+      "text": "וּפָרָ֤ה וָדֹב֙ תִּרְעֶ֔ינָה יַחְדָּ֖ו יִרְבְּצ֣וּ יַלְדֵיהֶ֑ן וְאַרְיֵ֖ה כַּבָּקָ֥ר יֹֽאכַל־תֶּֽבֶן ׃ Lematy: וּפָרָ֤ה (c/6510); וָדֹב֙ (c/1677); תִּרְעֶ֔ינָה (7462 c); יַחְדָּ֖ו (3162 b); יִרְבְּצ֣וּ (7257); יַלְדֵיהֶ֑ן (3206); וְאַרְיֵ֖ה (c/738 b); כַּבָּקָ֥ר (k/1241); יֹֽאכַל (398); תֶּֽבֶן (8401)."
     },
     {
       "id": "orig.ISA.11.8",
       "verseNumber": 8,
-      "text": "וְשִֽׁעֲשַׁע יוֹנֵק עַל חֻר פָּתֶן וְעַל מְאוּרַת צִפְעוֹנִי גָּמוּל יָדוֹ הָדָֽה ׃ Lematy: וְשִֽׁעֲשַׁע (8173); יוֹנֵק (3243); עַל (5921); חֻר (2352); פָּתֶן (6620); וְעַל (5921); מְאוּרַת (3975); צִפְעוֹנִי (6848); גָּמוּל (1580); יָדוֹ (3027); הָדָֽה (1911)."
+      "text": "וְשִֽׁעֲשַׁ֥ע יוֹנֵ֖ק עַל־חֻ֣ר פָּ֑תֶן וְעַל֙ מְאוּרַ֣ת צִפְעוֹנִ֔י גָּמ֖וּל יָד֥וֹ הָדָֽה ׃ Lematy: וְשִֽׁעֲשַׁ֥ע (c/8173 b); יוֹנֵ֖ק (3243); עַל (5921 a); חֻ֣ר (2352); פָּ֑תֶן (6620); וְעַל֙ (c/5921 a); מְאוּרַ֣ת (3975); צִפְעוֹנִ֔י (6848 b); גָּמ֖וּל (1580); יָד֥וֹ (3027); הָדָֽה (1911)."
     },
     {
       "id": "orig.ISA.11.9",
       "verseNumber": 9,
-      "text": "לֹֽא יָרֵעוּ וְלֹֽא יַשְׁחִיתוּ בְּכָל הַר קָדְשִׁי כִּֽי מָלְאָה הָאָרֶץ דֵּעָה אֶת יְהוָה כַּמַּיִם לַיָּם מְכַסִּֽים ׃ Lematy: לֹֽא (3808); יָרֵעוּ (7489); וְלֹֽא (3808); יַשְׁחִיתוּ (7843); בְּכָל (3605); הַר (2022); קָדְשִׁי (6944); כִּֽי (3588); מָלְאָה (4390); הָאָרֶץ (776); דֵּעָה (1844); אֶת (853); יְהוָה (3068); כַּמַּיִם (4325); לַיָּם (3220); מְכַסִּֽים (3680)."
+      "text": "לֹֽא־יָרֵ֥עוּ וְלֹֽא־יַשְׁחִ֖יתוּ בְּכָל־הַ֣ר קָדְשִׁ֑י כִּֽי־מָלְאָ֣ה הָאָ֗רֶץ דֵּעָה֙ אֶת־יְהוָ֔ה כַּמַּ֖יִם לַיָּ֥ם מְכַסִּֽים ׃ פ Lematy: לֹֽא (3808); יָרֵ֥עוּ (7489 a); וְלֹֽא (c/3808); יַשְׁחִ֖יתוּ (7843); בְּכָל (b/3605); הַ֣ר (2022); קָדְשִׁ֑י (6944); כִּֽי (3588 a); מָלְאָ֣ה (4390); הָאָ֗רֶץ (d/776); דֵּעָה֙ (1844); אֶת (853); יְהוָ֔ה (3068); כַּמַּ֖יִם (k/4325); לַיָּ֥ם (l/3220); מְכַסִּֽים (3680)."
     },
     {
       "id": "orig.ISA.11.10",
       "verseNumber": 10,
-      "text": "וְהָיָה בַּיּוֹם הַהוּא שֹׁרֶשׁ יִשַׁי אֲשֶׁר עֹמֵד לְנֵס עַמִּים אֵלָיו גּוֹיִם יִדְרֹשׁוּ וְהָיְתָה מְנֻחָתוֹ כָּבֽוֹד ׃ Lematy: וְהָיָה (1961); בַּיּוֹם (3117); הַהוּא (1931); שֹׁרֶשׁ (8328); יִשַׁי (3448); אֲשֶׁר (834); עֹמֵד (5975); לְנֵס (5251); עַמִּים (5971); אֵלָיו (413); גּוֹיִם (1471); יִדְרֹשׁוּ (1875); וְהָיְתָה (1961); מְנֻחָתוֹ (4496); כָּבֽוֹד (3519)."
+      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא שֹׁ֣רֶשׁ יִשַׁ֗י אֲשֶׁ֤ר עֹמֵד֙ לְנֵ֣ס עַמִּ֔ים אֵלָ֖יו גּוֹיִ֣ם יִדְרֹ֑שׁוּ וְהָיְתָ֥ה מְנֻחָת֖וֹ כָּבֽוֹד ׃ פ Lematy: וְהָיָה֙ (c/1961); בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); שֹׁ֣רֶשׁ (8328); יִשַׁ֗י (3448); אֲשֶׁ֤ר (834 a); עֹמֵד֙ (5975); לְנֵ֣ס (l/5251); עַמִּ֔ים (5971 a); אֵלָ֖יו (413); גּוֹיִ֣ם (1471 a); יִדְרֹ֑שׁוּ (1875); וְהָיְתָ֥ה (c/1961); מְנֻחָת֖וֹ (4496); כָּבֽוֹד (3519)."
     },
     {
       "id": "orig.ISA.11.11",
       "verseNumber": 11,
-      "text": "וְהָיָה בַּיּוֹם הַהוּא יוֹסִיף אֲדֹנָי שֵׁנִית יָדוֹ לִקְנוֹת אֶת שְׁאָר עַמּוֹ אֲשֶׁר יִשָּׁאֵר מֵאַשּׁוּר וּמִמִּצְרַיִם וּמִפַּתְרוֹס וּמִכּוּשׁ וּמֵעֵילָם וּמִשִּׁנְעָר וּמֵחֲמָת וּמֵאִיֵּי הַיָּֽם ׃ Lematy: וְהָיָה (1961); בַּיּוֹם (3117); הַהוּא (1931); יוֹסִיף (3254); אֲדֹנָי (136); שֵׁנִית (8145); יָדוֹ (3027); לִקְנוֹת (7069); אֶת (853); שְׁאָר (7605); עַמּוֹ (5971); אֲשֶׁר (834); יִשָּׁאֵר (7604); מֵאַשּׁוּר (804); וּמִמִּצְרַיִם (4714); וּמִפַּתְרוֹס (6624); וּמִכּוּשׁ (3568); וּמֵעֵילָם (5867); וּמִשִּׁנְעָר (8152); וּמֵחֲמָת (2574); וּמֵאִיֵּי (339); הַיָּֽם (3220)."
+      "text": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא יוֹסִ֨יף אֲדֹנָ֤י ׀ שֵׁנִית֙ יָד֔וֹ לִקְנ֖וֹת אֶת־שְׁאָ֣ר עַמּ֑וֹ אֲשֶׁ֣ר יִשָּׁאֵר֩ מֵאַשּׁ֨וּר וּמִמִּצְרַ֜יִם וּמִפַּתְר֣וֹס וּמִכּ֗וּשׁ וּמֵעֵילָ֤ם וּמִשִּׁנְעָר֙ וּמֵ֣חֲמָ֔ת וּמֵאִיֵּ֖י הַיָּֽם ׃ Lematy: וְהָיָ֣ה (c/1961); בַּיּ֣וֹם (b/3117); הַה֗וּא (d/1931); יוֹסִ֨יף (3254); אֲדֹנָ֤י (136); שֵׁנִית֙ (8145); יָד֔וֹ (3027); לִקְנ֖וֹת (l/7069); אֶת (853); שְׁאָ֣ר (7605); עַמּ֑וֹ (5971 a); אֲשֶׁ֣ר (834 a); יִשָּׁאֵר֩ (7604); מֵאַשּׁ֨וּר (m/804); וּמִמִּצְרַ֜יִם (c/m/4714); וּמִפַּתְר֣וֹס (c/m/6624); וּמִכּ֗וּשׁ (c/m/3568 a); וּמֵעֵילָ֤ם (c/m/5867 a); וּמִשִּׁנְעָר֙ (c/m/8152); וּמֵ֣חֲמָ֔ת (c/m/2574); וּמֵאִיֵּ֖י (c/m/339); הַיָּֽם (d/3220)."
     },
     {
       "id": "orig.ISA.11.12",
       "verseNumber": 12,
-      "text": "וְנָשָׂא נֵס לַגּוֹיִם וְאָסַף נִדְחֵי יִשְׂרָאֵל וּנְפֻצוֹת יְהוּדָה יְקַבֵּץ מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ ׃ Lematy: וְנָשָׂא (5375); נֵס (5251); לַגּוֹיִם (1471); וְאָסַף (622); נִדְחֵי (1760); יִשְׂרָאֵל (3478); וּנְפֻצוֹת (5310); יְהוּדָה (3063); יְקַבֵּץ (6908); מֵאַרְבַּע (702); כַּנְפוֹת (3671); הָאָֽרֶץ (776)."
+      "text": "וְנָשָׂ֥א נֵס֙ לַגּוֹיִ֔ם וְאָסַ֖ף נִדְחֵ֣י יִשְׂרָאֵ֑ל וּנְפֻצ֤וֹת יְהוּדָה֙ יְקַבֵּ֔ץ מֵאַרְבַּ֖ע כַּנְפ֥וֹת הָאָֽרֶץ ׃ Lematy: וְנָשָׂ֥א (c/5375); נֵס֙ (5251); לַגּוֹיִ֔ם (l/1471 a); וְאָסַ֖ף (c/622); נִדְחֵ֣י (1760 a); יִשְׂרָאֵ֑ל (3478); וּנְפֻצ֤וֹת (c/5310 b); יְהוּדָה֙ (3063); יְקַבֵּ֔ץ (6908); מֵאַרְבַּ֖ע (m/702); כַּנְפ֥וֹת (3671); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.11.13",
       "verseNumber": 13,
-      "text": "וְסָרָה קִנְאַת אֶפְרַיִם וְצֹרְרֵי יְהוּדָה יִכָּרֵתוּ אֶפְרַיִם לֹֽא יְקַנֵּא אֶת יְהוּדָה וִֽיהוּדָה לֹֽא יָצֹר אֶת אֶפְרָֽיִם ׃ Lematy: וְסָרָה (5493); קִנְאַת (7068); אֶפְרַיִם (669); וְצֹרְרֵי (6862); יְהוּדָה (3063); יִכָּרֵתוּ (3772); אֶפְרַיִם (669); לֹֽא (3808); יְקַנֵּא (7065); אֶת (853); יְהוּדָה (3063); וִֽיהוּדָה (3063); לֹֽא (3808); יָצֹר (6887); אֶת (853); אֶפְרָֽיִם (669)."
+      "text": "וְסָ֨רָה֙ קִנְאַ֣ת אֶפְרַ֔יִם וְצֹרְרֵ֥י יְהוּדָ֖ה יִכָּרֵ֑תוּ אֶפְרַ֨יִם֙ לֹֽא־יְקַנֵּ֣א אֶת־יְהוּדָ֔ה וִֽיהוּדָ֖ה לֹֽא־יָצֹ֥ר אֶת־אֶפְרָֽיִם ׃ Lematy: וְסָ֨רָה֙ (c/5493); קִנְאַ֣ת (7068); אֶפְרַ֔יִם (669); וְצֹרְרֵ֥י (c/6862 c); יְהוּדָ֖ה (3063); יִכָּרֵ֑תוּ (3772); אֶפְרַ֨יִם֙ (669); לֹֽא (3808); יְקַנֵּ֣א (7065); אֶת (853); יְהוּדָ֔ה (3063); וִֽיהוּדָ֖ה (c/3063); לֹֽא (3808); יָצֹ֥ר (6887 d); אֶת (853); אֶפְרָֽיִם (669)."
     },
     {
       "id": "orig.ISA.11.14",
       "verseNumber": 14,
-      "text": "וְעָפוּ בְכָתֵף פְּלִשְׁתִּים יָמָּה יַחְדָּו יָבֹזּוּ אֶת בְּנֵי קֶדֶם אֱדוֹם וּמוֹאָב מִשְׁלוֹח יָדָם וּבְנֵי עַמּוֹן מִשְׁמַעְתָּֽם ׃ Lematy: וְעָפוּ (5774); בְכָתֵף (3802); פְּלִשְׁתִּים (6430); יָמָּה (3220); יַחְדָּו (3162); יָבֹזּוּ (962); אֶת (853); בְּנֵי (1121); קֶדֶם (6924); אֱדוֹם (123); וּמוֹאָב (4124); מִשְׁלוֹח (4916); יָדָם (3027); וּבְנֵי (1121); עַמּוֹן (5983); מִשְׁמַעְתָּֽם (4928)."
+      "text": "וְעָפ֨וּ בְכָתֵ֤ף פְּלִשְׁתִּים֙ יָ֔מָּה יַחְדָּ֖ו יָבֹ֣זּוּ אֶת־בְּנֵי־קֶ֑דֶם אֱד֤וֹם וּמוֹאָב֙ מִשְׁל֣וֹח יָדָ֔ם וּבְנֵ֥י עַמּ֖וֹן מִשְׁמַעְתָּֽם ׃ Lematy: וְעָפ֨וּ (c/5774 a); בְכָתֵ֤ף (b/3802); פְּלִשְׁתִּים֙ (6430); יָ֔מָּה (3220); יַחְדָּ֖ו (3162 b); יָבֹ֣זּוּ (962); אֶת (853); בְּנֵי (1121 a); קֶ֑דֶם (6924 a); אֱד֤וֹם (123); וּמוֹאָב֙ (c/4124); מִשְׁל֣וֹח (4916 b); יָדָ֔ם (3027); וּבְנֵ֥י (c/1121 a); עַמּ֖וֹן (5983); מִשְׁמַעְתָּֽם (4928)."
     },
     {
       "id": "orig.ISA.11.15",
       "verseNumber": 15,
-      "text": "וְהֶחֱרִים יְהוָה אֵת לְשׁוֹן יָם מִצְרַיִם וְהֵנִיף יָדוֹ עַל הַנָּהָר בַּעְיָם רוּחוֹ וְהִכָּהוּ לְשִׁבְעָה נְחָלִים וְהִדְרִיךְ בַּנְּעָלִֽים ׃ Lematy: וְהֶחֱרִים (2763); יְהוָה (3068); אֵת (853); לְשׁוֹן (3956); יָם (3220); מִצְרַיִם (4714); וְהֵנִיף (5130); יָדוֹ (3027); עַל (5921); הַנָּהָר (5104); בַּעְיָם (5868); רוּחוֹ (7307); וְהִכָּהוּ (5221); לְשִׁבְעָה (7651); נְחָלִים (5158); וְהִדְרִיךְ (1869); בַּנְּעָלִֽים (5275)."
+      "text": "וְהֶחֱרִ֣ים יְהוָ֗ה אֵ֚ת לְשׁ֣וֹן יָם־מִצְרַ֔יִם וְהֵנִ֥יף יָד֛וֹ עַל־הַנָּהָ֖ר בַּעְיָ֣ם רוּח֑וֹ וְהִכָּ֨הוּ֙ לְשִׁבְעָ֣ה נְחָלִ֔ים וְהִדְרִ֖יךְ בַּנְּעָלִֽים ׃ Lematy: וְהֶחֱרִ֣ים (c/2763 a); יְהוָ֗ה (3068); אֵ֚ת (853); לְשׁ֣וֹן (3956); יָם (3220); מִצְרַ֔יִם (4714); וְהֵנִ֥יף (c/5130 b); יָד֛וֹ (3027); עַל (5921 a); הַנָּהָ֖ר (d/5104); בַּעְיָ֣ם (b/5868 b); רוּח֑וֹ (7307); וְהִכָּ֨הוּ֙ (c/5221); לְשִׁבְעָ֣ה (l/7651); נְחָלִ֔ים (5158 a); וְהִדְרִ֖יךְ (c/1869); בַּנְּעָלִֽים (b/5275)."
     },
     {
       "id": "orig.ISA.11.16",
       "verseNumber": 16,
-      "text": "וְהָיְתָה מְסִלָּה לִשְׁאָר עַמּוֹ אֲשֶׁר יִשָּׁאֵר מֵֽאַשּׁוּר כַּאֲשֶׁר הָֽיְתָה לְיִשְׂרָאֵל בְּיוֹם עֲלֹתוֹ מֵאֶרֶץ מִצְרָֽיִם ׃ Lematy: וְהָיְתָה (1961); מְסִלָּה (4546); לִשְׁאָר (7605); עַמּוֹ (5971); אֲשֶׁר (834); יִשָּׁאֵר (7604); מֵֽאַשּׁוּר (804); כַּאֲשֶׁר (834); הָֽיְתָה (1961); לְיִשְׂרָאֵל (3478); בְּיוֹם (3117); עֲלֹתוֹ (5927); מֵאֶרֶץ (776); מִצְרָֽיִם (4714)."
+      "text": "וְהָיְתָ֣ה מְסִלָּ֔ה לִשְׁאָ֣ר עַמּ֔וֹ אֲשֶׁ֥ר יִשָּׁאֵ֖ר מֵֽאַשּׁ֑וּר כַּאֲשֶׁ֤ר הָֽיְתָה֙ לְיִשְׂרָאֵ֔ל בְּי֥וֹם עֲלֹת֖וֹ מֵאֶ֥רֶץ מִצְרָֽיִם ׃ Lematy: וְהָיְתָ֣ה (c/1961); מְסִלָּ֔ה (4546); לִשְׁאָ֣ר (l/7605); עַמּ֔וֹ (5971 a); אֲשֶׁ֥ר (834 a); יִשָּׁאֵ֖ר (7604); מֵֽאַשּׁ֑וּר (m/804); כַּאֲשֶׁ֤ר (k/834 d); הָֽיְתָה֙ (1961); לְיִשְׂרָאֵ֔ל (l/3478); בְּי֥וֹם (b/3117); עֲלֹת֖וֹ (5927); מֵאֶ֥רֶץ (m/776); מִצְרָֽיִם (4714)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.11.1",
+      "id": "study.ISA.11",
       "title": "Warstwa Głębia",
-      "text": "Łuk: ścięty pień Jessego → pęd i latorośl → Duch PANA w trzech parach → sąd nie według oczu i uszu → pas sprawiedliwości i wierności → pokój zwierząt i dziecka → ziemia pełna poznania PANA → korzeń sztandarem → zgromadzenie rozproszonych → koniec zazdrości Efraima i Judy → droga powrotu jak wyjście z Egiptu. Sprawiedliwość i wierność są pasem władcy, nie ozdobą: sąd nad ubogimi i pokój stworzenia należą do tego samego obrazu. „Poznanie PANA” napełnia ziemię jak wody morze — relacyjne poznanie, po którym nikt nie szkodzi na świętej górze. Reszta wraca z wielu stron, a Efraim i Juda przestają się wzajemnie uciskać. Karty decyzji וַהֲרִיחוֹ בְּיִרְאַת יְהוָה (werset trzeci). A) „będzie się rozkoszował bojaźnią PANA” (rekomenduję) czy B) „jego upodobaniem będzie bojaźń PANA”? Status: YELLOW. מְנֻחָתוֹ כָּבוֹד (werset dziesiąty). A) „jego miejsce odpoczynku będzie chwalebne” (rekomenduję) czy B) „jego odpoczynek będzie chwałą”? Status: YELLOW. וְהֶחֱרִים (werset piętnasty). A) „zniszczy język Morza Egipskiego” (rekomenduję) czy B) „obłoży klątwą język Morza Egipskiego”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 16; wersety Przekładu: 16; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: różdżka z pnia Jessego i latorośl z jego korzeni, Duch PANA z mądrością, zrozumieniem, radą, mocą, poznaniem i bojaźnią PANA, sąd w sprawiedliwości dla ubogich i pokornych, sprawiedliwość i wierność jako pas, wilk z jagnięciem i pantera z koźlęciem, krowa i niedźwiedzica razem, niemowlę nad norą żmii, ziemia napełniona poznaniem PANA jak wody pokrywające morze, korzeń Jessego znakiem dla ludów, Pan po raz drugi wyciągający rękę po resztę ludu, zgromadzenie z czterech krańców ziemi, ustanie zazdrości Efraima, lot przeciw Filistynom i synom wschodu, zniszczona zatoka morza Egiptu i rzeka na siedem strumieni oraz droga dla reszty jak w dniu wyjścia z Egiptu.\n- ויצא חטר מגזע ישי ונצר משרשיו יפרה ׃ (werset pierwszym) oddano „I wyjdzie różdżka z pnia Jessego, a latorośl z jego korzeni wyda owoc.” — karta decyzji.\n- ונחה עליו רוח יהוה רוח חכמה ובינה רוח עצה וגבורה רוח דעת ויראת יהוה ׃ (werset drugim) oddano „I spocznie na nim Duch PANA, duch mądrości i zrozumienia, duch rady i mocy, duch poznania i bojaźni PANA.” — karta decyzji.\n- והריחו ביראת יהוה ולא־למראה עיניו ישפוט ולא־למשמע אזניו יוכיח ׃ (werset trzecim) oddano „I jego upodobanie w bojaźni PANA; nie według widzenia swoich oczu będzie sądził i nie według słyszenia swoich uszu rozstrzygał.” — karta decyzji.\n- ושפט בצדק דלים והוכיח במישור לענוי־ארץ והכה־ארץ בשבט פיו וברוח שפתיו ימית רשע ׃ (werset czwartym) oddano „Lecz w sprawiedliwości będzie sądził ubogich i w prawości rozstrzygał na rzecz pokornych ziemi; uderzy ziemię laską swoich ust, a tchnieniem swoich warg zabije bezbożnego.” — karta decyzji.\n- והיה צדק אזור מתניו והאמונה אזור חלציו ׃ (werset piątym) oddano „I sprawiedliwość będzie pasem jego bioder, a wierność pasem jego lędźwi.” — karta decyzji.\n- וגר זאב עם־כבש ונמר עם־גדי ירבץ ועגל וכפיר ומריא יחדו ונער קטן נהג בם ׃ (werset szóstym) oddano „I wilk zamieszka z jagnięciem, a pantera położy się z koźlęciem; cielec, młody lew i tuczne zwierzę razem, a małe dziecko je poprowadzi.” — karta decyzji.\n- ופרה ודב תרעינה יחדו ירבצו ילדיהן ואריה כבקר יאכל־תבן ׃ (werset siódmym) oddano „Krowa i niedźwiedzica będą się pasły, razem położą się ich młode, a lew jak bydło będzie jadł słomę.” — karta decyzji.\n- ושעשע יונק על־חר פתן ועל מאורת צפעוני גמול ידו הדה ׃ (werset ósmym) oddano „I niemowlę będzie się bawić nad norą żmii, a odstawione dziecko wyciągnie rękę ku kryjówce bazyliszka.” — karta decyzji.\n- לא־ירעו ולא־ישחיתו בכל־הר קדשי כי־מלאה הארץ דעה את־יהוה כמים לים מכסים ׃ פ (werset dziewiątym) oddano „Nie będą czynić zła ani niszczyć na całej mojej świętej górze, bo ziemia napełni się poznaniem PANA, jak wody pokrywają morze.” — karta decyzji.\n- והיה ביום ההוא שרש ישי אשר עמד לנס עמים אליו גוים ידרשו והיתה מנחתו כבוד ׃ פ (werset dziesiątym) oddano „I stanie się w tym dniu: korzeń Jessego, który stoi jako znak dla ludów — do niego narody będą się zwracać, a jego miejsce odpoczynku będzie chwałą.” — karta decyzji.\n- והיה ׀ ביום ההוא יוסיף אדני ׀ שנית ידו לקנות את־שאר עמו אשר ישאר מאשור וממצרים ומפתרוס ומכוש ומעילם ומשנער ומחמת ומאיי הים ׃ (werset jedenastym) oddano „I stanie się w tym dniu: Pan po raz drugi wyciągnie swoją rękę, aby nabyć resztę swojego ludu, która pozostanie z Asyrii, z Egiptu, z Patros, z Kusz, z Elamu, z Szinearu, z Chamatu i z wysp morza.” — karta decyzji.\n- ונשא נס לגוים ואסף נדחי ישראל ונפצות יהודה יקבץ מארבע כנפות הארץ ׃ (werset dwunastym) oddano „I podniesie znak dla narodów, zgromadzi wygnańców Izraela i zbierze rozproszonych Judy z czterech krańców ziemi.” — karta decyzji.\n- וסרה קנאת אפרים וצררי יהודה יכרתו אפרים לא־יקנא את־יהודה ויהודה לא־יצר את־אפרים ׃ (werset trzynastym) oddano „I ustanie zazdrość Efraima, a przeciwnicy Judy będą wycięci; Efraim nie będzie zazdrościł Judzie, a Juda nie będzie uciskał Efraima.” — karta decyzji.\n- ועפו בכתף פלשתים ימה יחדו יבזו את־בני־קדם אדום ומואב משלוח ידם ובני עמון משמעתם ׃ (werset czternastym) oddano „I polecą na zbocze Filistynów ku morzu, razem złupią synów wschodu; Edom i Moab będą w zasięgu ich ręki, a synowie Ammona będą im posłuszni.” — karta decyzji.\n- והחרים יהוה את לשון ים־מצרים והניף ידו על־הנהר בעים רוחו והכהו לשבעה נחלים והדריך בנעלים ׃ (werset piętnastym) oddano „I PAN zniszczy zatokę morza Egiptu i potrząśnie ręką nad rzeką w gwałtowności swojego wiatru; uderzy ją na siedem strumieni i sprawi, że przejdą w sandałach.” — karta decyzji.\n- והיתה מסלה לשאר עמו אשר ישאר מאשור כאשר היתה לישראל ביום עלתו מארץ מצרים ׃ (werset szesnastym) oddano „I będzie droga dla reszty jego ludu, która pozostanie z Asyrii, jak była dla Izraela w dniu, gdy wyszedł z ziemi Egiptu.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Jesse, Izrael, Juda, Efraim, Filistyni, Edom, Moab, Ammon, Asyria, Egipt, Patros, Kusz, Elam, Szinear i Chamat.\n- Imię JHWH (lemat Strong 3068) występuje pięć razy: dwukrotnie w wersecie drugim oraz w wersetach trzecim, dziewiątym i piętnastym — wszędzie oddano je jako PAN. אֲדֹנָי (lemat Strong 136) w wersecie jedenastym oddano jako Pan. הָאָדוֹן (lemat Strong 113) nie występuje. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapisów ketiw/qere brak.\n- W wersecie czternastym plik źródłowy zawiera notę o formie מִשְׁלוֹחַ zachowanej za Kodeksem Leningradzkim; nie jest to zapis ketiw/qere i Przekład czyta formę z tekstu.\n- Wyraz רוּחַ wraca w wersecie drugim czterokrotnie i w wersecie czwartym jako tchnienie warg oraz w wersecie piętnastym jako wiatr PANA; Przekład oddaje go zależnie od kontekstu jako Duch, duch, tchnienie i wiatr, a pisownia wielką literą zostaje karcie decyzji.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — I wyjdzie różdżka z pnia Jessego, a la… (werset pierwszym)\nPropozycja: „I wyjdzie różdżka z pnia Jessego, a latorośl z jego korzeni wyda owoc.” (rekomenduję). Alternatywa: „I wyrośnie pęd z pnia Jessego, a odrośl z korzeni jego wyda owoc.” Uzasadnienie: ויצא חטר מגזע ישי ונצר משרשיו יפרה ׃. Status: YELLOW.\n\n### YELLOW 2 — I spocznie na nim Duch PANA, duch mądr… (werset drugim)\nPropozycja: „I spocznie na nim Duch PANA, duch mądrości i zrozumienia, duch rady i mocy, duch poznania i bojaźni PANA.” (rekomenduję). Alternatywa: „Spocznie na nim duch PANA, duch mądrości i rozumu, duch rady i męstwa, duch wiedzy i bojaźni PANA.” Uzasadnienie: ונחה עליו רוח יהוה רוח חכמה ובינה רוח עצה וגבורה רוח דעת ויראת יהוה ׃. Status: YELLOW.\n\n### YELLOW 3 — I jego upodobanie w bojaźni PANA; nie… (werset trzecim)\nPropozycja: „I jego upodobanie w bojaźni PANA; nie według widzenia swoich oczu będzie sądził i nie według słyszenia swoich uszu rozstrzygał.” (rekomenduję). Alternatywa: „Upodoba sobie bojaźń PANA; nie będzie sądził według tego, co widzą jego oczy, ani rozstrzygał według tego, co słyszą jego uszy.” Uzasadnienie: והריחו ביראת יהוה ולא־למראה עיניו ישפוט ולא־למשמע אזניו יוכיח ׃. Status: YELLOW.\n\n### YELLOW 4 — Lecz w sprawiedliwości będzie sądził u… (werset czwartym)\nPropozycja: „Lecz w sprawiedliwości będzie sądził ubogich i w prawości rozstrzygał na rzecz pokornych ziemi; uderzy ziemię laską swoich ust, a tchnieniem swoich warg zabije bezbożnego.” (rekomenduję). Alternatywa: „Będzie sądził biednych sprawiedliwie i rozstrzygał słusznie sprawy pokornych ziemi; rózgą ust swoich uderzy ziemię, a oddechem warg swoich zabije bezbożnego.” Uzasadnienie: ושפט בצדק דלים והוכיח במישור לענוי־ארץ והכה־ארץ בשבט פיו וברוח שפתיו ימית רשע ׃. Status: YELLOW.\n\n### YELLOW 5 — I sprawiedliwość będzie pasem jego bio… (werset piątym)\nPropozycja: „I sprawiedliwość będzie pasem jego bioder, a wierność pasem jego lędźwi.” (rekomenduję). Alternatywa: „Sprawiedliwość będzie przepasaniem jego bioder, a wierność przepasaniem jego lędźwi.” Uzasadnienie: והיה צדק אזור מתניו והאמונה אזור חלציו ׃. Status: YELLOW.\n\n### YELLOW 6 — I wilk zamieszka z jagnięciem, a pante… (werset szóstym)\nPropozycja: „I wilk zamieszka z jagnięciem, a pantera położy się z koźlęciem; cielec, młody lew i tuczne zwierzę razem, a małe dziecko je poprowadzi.” (rekomenduję). Alternatywa: „Wilk zamieszka z barankiem, a lampart położy się przy koźlęciu; cielę, lwiątko i tuczne bydło razem, a małe dziecko je poprowadzi.” Uzasadnienie: וגר זאב עם־כבש ונמר עם־גדי ירבץ ועגל וכפיר ומריא יחדו ונער קטן נהג בם ׃. Status: YELLOW.\n\n### YELLOW 7 — Krowa i niedźwiedzica będą się pasły,… (werset siódmym)\nPropozycja: „Krowa i niedźwiedzica będą się pasły, razem położą się ich młode, a lew jak bydło będzie jadł słomę.” (rekomenduję). Alternatywa: „Krowa i niedźwiedzica paść się będą razem, ich młode razem się położą, a lew jak wół będzie jadł słomę.” Uzasadnienie: ופרה ודב תרעינה יחדו ירבצו ילדיהן ואריה כבקר יאכל־תבן ׃. Status: YELLOW.\n\n### YELLOW 8 — I niemowlę będzie się bawić nad norą ż… (werset ósmym)\nPropozycja: „I niemowlę będzie się bawić nad norą żmii, a odstawione dziecko wyciągnie rękę ku kryjówce bazyliszka.” (rekomenduję). Alternatywa: „Niemowlę igrać będzie nad jamą żmii, a dziecko odstawione od piersi włoży rękę do kryjówki jadowitego węża.” Uzasadnienie: ושעשע יונק על־חר פתן ועל מאורת צפעוני גמול ידו הדה ׃. Status: YELLOW.\n\n### YELLOW 9 — Nie będą czynić zła ani niszczyć na ca… (werset dziewiątym)\nPropozycja: „Nie będą czynić zła ani niszczyć na całej mojej świętej górze, bo ziemia napełni się poznaniem PANA, jak wody pokrywają morze.” (rekomenduję). Alternatywa: „Nie będą szkodzić ani niszczyć na całej świętej górze mojej, bo ziemia pełna będzie poznania PANA, jak wody okrywają morze.” Uzasadnienie: לא־ירעו ולא־ישחיתו בכל־הר קדשי כי־מלאה הארץ דעה את־יהוה כמים לים מכסים ׃ פ. Status: YELLOW.\n\n### YELLOW 10 — I stanie się w tym dniu: korzeń Jesseg… (werset dziesiątym)\nPropozycja: „I stanie się w tym dniu: korzeń Jessego, który stoi jako znak dla ludów — do niego narody będą się zwracać, a jego miejsce odpoczynku będzie chwałą.” (rekomenduję). Alternatywa: „W tym dniu korzeń Jessego, stojący jako chorągiew dla ludów, do niego narody szukać będą, a odpoczynek jego będzie sławą.” Uzasadnienie: והיה ביום ההוא שרש ישי אשר עמד לנס עמים אליו גוים ידרשו והיתה מנחתו כבוד ׃ פ. Status: YELLOW.\n\n### YELLOW 11 — I stanie się w tym dniu: Pan po raz dr… (werset jedenastym)\nPropozycja: „I stanie się w tym dniu: Pan po raz drugi wyciągnie swoją rękę, aby nabyć resztę swojego ludu, która pozostanie z Asyrii, z Egiptu, z Patros, z Kusz, z Elamu, z Szinearu, z Chamatu i z wysp morza.” (rekomenduję). Alternatywa: „W tym dniu Pan drugi raz wyciągnie rękę, aby wykupić resztę ludu swego, która zostanie w Asyrii, Egipcie, Patros, Kusz, Elamie, Szinearze, Chamacie i na wyspach morza.” Uzasadnienie: והיה ׀ ביום ההוא יוסיף אדני ׀ שנית ידו לקנות את־שאר עמו אשר ישאר מאשור וממצרים ומפתרוס ומכוש ומעילם ומשנער ומחמת ומאיי הים ׃. Status: YELLOW.\n\n### YELLOW 12 — I podniesie znak dla narodów, zgromadz… (werset dwunastym)\nPropozycja: „I podniesie znak dla narodów, zgromadzi wygnańców Izraela i zbierze rozproszonych Judy z czterech krańców ziemi.” (rekomenduję). Alternatywa: „Podniesie chorągiew dla narodów, zbierze wygnańców Izraela i zgromadzi rozproszonych Judy z czterech końców ziemi.” Uzasadnienie: ונשא נס לגוים ואסף נדחי ישראל ונפצות יהודה יקבץ מארבע כנפות הארץ ׃. Status: YELLOW.\n\n### YELLOW 13 — I ustanie zazdrość Efraima, a przeciwn… (werset trzynastym)\nPropozycja: „I ustanie zazdrość Efraima, a przeciwnicy Judy będą wycięci; Efraim nie będzie zazdrościł Judzie, a Juda nie będzie uciskał Efraima.” (rekomenduję). Alternatywa: „Zazdrość Efraima zniknie, a ciemięzcy Judy zostaną wytępieni; Efraim nie będzie zazdrościł Judzie, a Juda nie będzie gnębił Efraima.” Uzasadnienie: וסרה קנאת אפרים וצררי יהודה יכרתו אפרים לא־יקנא את־יהודה ויהודה לא־יצר את־אפרים ׃. Status: YELLOW.\n\n### YELLOW 14 — I polecą na zbocze Filistynów ku morzu… (werset czternastym)\nPropozycja: „I polecą na zbocze Filistynów ku morzu, razem złupią synów wschodu; Edom i Moab będą w zasięgu ich ręki, a synowie Ammona będą im posłuszni.” (rekomenduję). Alternatywa: „Polecą na ramię Filistynów ku zachodowi, razem złupią synów Wschodu; na Edom i Moab położą rękę, a synowie Ammona będą im poddani.” Uzasadnienie: ועפו בכתף פלשתים ימה יחדו יבזו את־בני־קדם אדום ומואב משלוח ידם ובני עמון משמעתם ׃. Status: YELLOW.\n\n### YELLOW 15 — I PAN zniszczy zatokę morza Egiptu i p… (werset piętnastym)\nPropozycja: „I PAN zniszczy zatokę morza Egiptu i potrząśnie ręką nad rzeką w gwałtowności swojego wiatru; uderzy ją na siedem strumieni i sprawi, że przejdą w sandałach.” (rekomenduję). Alternatywa: „PAN osuszy zatokę morza egipskiego i machnie ręką nad rzeką gwałtownym wiatrem swoim; rozbije ją na siedem potoków i sprawi, że przejdą suchą nogą.” Uzasadnienie: והחרים יהוה את לשון ים־מצרים והניף ידו על־הנהר בעים רוחו והכהו לשבעה נחלים והדריך בנעלים ׃. Status: YELLOW.\n\n### YELLOW 16 — I będzie droga dla reszty jego ludu, k… (werset szesnastym)\nPropozycja: „I będzie droga dla reszty jego ludu, która pozostanie z Asyrii, jak była dla Izraela w dniu, gdy wyszedł z ziemi Egiptu.” (rekomenduję). Alternatywa: „I będzie gościniec dla reszty ludu jego, która zostanie z Asyrii, jak był dla Izraela w dzień wyjścia z ziemi egipskiej.” Uzasadnienie: והיתה מסלה לשאר עמו אשר ישאר מאשור כאשר היתה לישראל ביום עלתו מארץ מצרים ׃. Status: YELLOW.\n\n### YELLOW 17 — רוּחַ יְהוָה (werset drugi)\nPropozycja: „Duch PANA, duch mądrości i zrozumienia, duch rady i mocy, duch poznania i bojaźni PANA” (rekomenduję). Alternatywa: „duch PANA” małą literą we wszystkich czterech wystąpieniach albo „Duch” wielką we wszystkich. Uzasadnienie: hebrajski nie rozróżnia wielkich liter; רוּחַ (lemat Strong 7307) znaczy „duch, wiatr, tchnienie”. Propozycja pisze wielką literą tylko pierwsze, związane bezpośrednio z imieniem PANA, bez dopisywania doktryny. Status: YELLOW.\n\n### YELLOW 18 — וַהֲרִיחוֹ בְּיִרְאַת יְהוָה (werset trzeci)\nPropozycja: „I jego upodobanie w bojaźni PANA” (rekomenduję). Alternatywa: „I będzie miał upodobanie w bojaźni PANA” albo dosłownie „i jego wąchanie w bojaźni PANA”. Uzasadnienie: וַהֲרִיחוֹ (lemat Strong 7306) dosłownie znaczy „i jego wąchanie”, w przenośni upodobanie i rozeznanie; propozycja oddaje sens przenośny, alternatywa dosłowna zostaje karcie. Status: YELLOW.\n\n### YELLOW 19 — חֹטֶר i נֵצֶר (werset pierwszy)\nPropozycja: „różdżka z pnia Jessego, a latorośl z jego korzeni” (rekomenduję). Alternatywa: „pęd z pnia Jessego, a odrośl z korzeni jego”. Uzasadnienie: חֹטֶר (lemat Strong 2415) występuje tylko tu i znaczy różdżkę, pęd, a נֵצֶר (lemat Strong 5342) latorośl, odrośl; גֵּזַע (lemat Strong 1503) to pień ściętego drzewa. Status: YELLOW.\n\n### YELLOW 20 — חֻר פָּתֶן i מְאוּרַת צִפְעוֹנִי (werset ósmy)\nPropozycja: „nad norą żmii… ku kryjówce bazyliszka” (rekomenduję). Alternatywa: „nad jamą żmii… do kryjówki jadowitego węża”. Uzasadnienie: פָּתֶן (lemat Strong 6620) i צִפְעוֹנִי (lemat Strong 6848 b) to jadowite węże; propozycja rozróżnia je jako żmiję i bazyliszka, alternatywa opisuje drugi ogólnie. Status: YELLOW.\n\n### YELLOW 21 — מְנֻחָתוֹ כָּבוֹד (werset dziesiąty)\nPropozycja: „a jego miejsce odpoczynku będzie chwałą” (rekomenduję). Alternatywa: „a odpoczynek jego będzie sławą” albo „i będzie jego spoczynek chwalebny”. Uzasadnienie: מְנֻחָה (lemat Strong 4496) to „miejsce odpoczynku, odpoczynek”, a כָּבוֹד (lemat Strong 3519) „chwała”; zdanie hebrajskie nie ma czasownika, propozycja dopowiada „będzie”. Status: YELLOW.\n\n### YELLOW 22 — לִקְנוֹת אֶת־שְׁאָר עַמּוֹ (werset jedenasty)\nPropozycja: „aby nabyć resztę swojego ludu” (rekomenduję). Alternatywa: „aby wykupić resztę ludu swego” albo „aby odzyskać resztę swojego ludu”. Uzasadnienie: קָנָה (lemat Strong 7069) znaczy „nabyć, kupić, pozyskać”; propozycja trzyma dosłowność nabycia, alternatywa dopowiada wykup. Status: YELLOW.\n\n### YELLOW 23 — מִשְׁלוֹחַ יָדָם (werset czternasty)\nPropozycja: „Edom i Moab będą w zasięgu ich ręki” (rekomenduję). Alternatywa: „na Edom i Moab położą rękę”. Uzasadnienie: מִשְׁלוֹחַ יָדָם (lematy Strong 4916 b i 3027) dosłownie „wyciągnięcie ich ręki”; plik źródłowy odnotowuje formę zachowaną za Kodeksem Leningradzkim. Propozycja oddaje idiom zasięgu ręki. Status: YELLOW.\n\n### YELLOW 24 — וְהֶחֱרִים יְהוָה אֵת לְשׁוֹן יָם־מִצְרַיִם (werset piętnasty)\nPropozycja: „I PAN zniszczy zatokę morza Egiptu” (rekomenduję). Alternatywa: „PAN osuszy zatokę morza egipskiego” albo „PAN obłoży klątwą zatokę morza Egiptu”. Uzasadnienie: הֶחֱרִים (lemat Strong 2763 a) znaczy „poświęcić na zagładę, zniszczyć”, a לְשׁוֹן יָם dosłownie „język morza”, czyli zatoka; propozycja łączy zagładę z obrazem zatoki. Status: YELLOW.\n\n### YELLOW 25 — בַּעְיָם רוּחוֹ i וְהִדְרִיךְ בַּנְּעָלִים (werset piętnasty)\nPropozycja: „w gwałtowności swojego wiatru… i sprawi, że przejdą w sandałach” (rekomenduję). Alternatywa: „gwałtownym wiatrem swoim… i sprawi, że przejdą suchą nogą”. Uzasadnienie: עְיָם (lemat Strong 5868 b) występuje tylko tu i znaczy gwałtowność, żar wiatru, a בַּנְּעָלִים dosłownie „w sandałach”; propozycja trzyma dosłowność obu obrazów. Status: YELLOW.\n\n### YELLOW 26 — בְּכָתֵף פְּלִשְׁתִּים יָמָּה (werset czternasty)\nPropozycja: „polecą na zbocze Filistynów ku morzu” (rekomenduję). Alternatywa: „polecą na ramię Filistynów ku zachodowi”. Uzasadnienie: כָּתֵף (lemat Strong 3802) to „ramię, zbocze”, a יָמָּה (lemat Strong 3220 z końcówką kierunku) „ku morzu”, czyli ku zachodowi; propozycja zachowuje morze, alternatywa stronę świata. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.11.1",
+      "id": "refl.ISA.11",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy sądzę według pozoru oczu i uszu, czy według sprawiedliwości? Gdzie w moim życiu wilk i jagnię mogłyby zamieszkać razem? Modlitwa: PANIE, niech Twój Duch mądrości, rady i poznania spocznie na mnie; naucz mnie sądzić sprawiedliwie i nie szkodzić na Twojej świętej górze. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się od różdżki z pnia Jessego i Ducha PANA: mądrości, zrozumienia, rady, mocy, poznania i bojaźni PANA. Sąd nie idzie za widzeniem oczu ani słyszeniem uszu, lecz w sprawiedliwości staje po stronie ubogich i pokornych. Potem wilk mieszka z jagnięciem, niemowlę bawi się nad norą żmii, a ziemia napełnia się poznaniem PANA jak wody pokrywają morze. Na końcu Pan po raz drugi wyciąga rękę po resztę ludu i stawia drogę jak w dniu wyjścia z Egiptu.\n\nPytania: Czy sądzę według tego, co widzę i słyszę, czy w sprawiedliwości i bojaźni PANA? Czy w moim domu jest miejsce, gdzie wilk może zamieszkać z jagnięciem? Czy wierzę, że Pan jeszcze raz wyciągnie rękę po tych, którzy zostali daleko?\n\nGest na dziś: Zrób dziś jeden krok pokoju wobec kogoś, z kim zwykle stajesz po przeciwnych stronach, i powierz PANU resztę.\n\nModlitwa: PANIE, niech Twój Duch mądrości i bojaźni spocznie także na mnie. Naucz mnie sądzić sprawiedliwie i żyć w pokoju, który Ty dajesz. Amen.\n\n---"
     }
   ],
   "variants": [],

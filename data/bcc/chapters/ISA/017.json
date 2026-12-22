@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 17",
   "expectedVerseCount": 14,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.53.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,36 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA10-ISA19"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/17/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/17/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Damaszek, pokłosia i Stwórca",
+      "title": "Damaszek kupą ruin, reszta Aramu",
       "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Chwała Jakuba maleje, pokłosie oliwki",
+      "startVerse": 4,
+      "endVerse": 6
+    },
+    {
+      "title": "Człowiek patrzy ku Stwórcy",
+      "startVerse": 7,
+      "endVerse": 9
+    },
+    {
+      "title": "Zapomniany Bóg zbawienia i obce sadzonki",
+      "startVerse": 10,
+      "endVerse": 11
+    },
+    {
+      "title": "Huk narodów i przerażenie pod wieczór",
+      "startVerse": 12,
       "endVerse": 14
     }
   ],
@@ -34,7 +54,7 @@
     {
       "id": "ISA.17.1",
       "number": 1,
-      "text": "Wyrocznia o Damaszku: Oto Damaszek przestanie być miastem i stanie się kupą ruin.",
+      "text": "Wyrocznia o Damaszku: Oto Damaszek zostanie usunięty, by nie był miastem, i stanie się kupą ruin.",
       "sourceRefs": [
         "orig.ISA.17.1"
       ]
@@ -42,7 +62,7 @@
     {
       "id": "ISA.17.2",
       "number": 2,
-      "text": "Miasta Aroeru opuszczone, będą dla stad; położą się i nikt ich nie przestraszy.",
+      "text": "Miasta Aroeru będą opuszczone, będą dla trzód; będą się kładły i nikt nie będzie straszył.",
       "sourceRefs": [
         "orig.ISA.17.2"
       ]
@@ -50,7 +70,7 @@
     {
       "id": "ISA.17.3",
       "number": 3,
-      "text": "Zniknie warownia z Efraima i królestwo z Damaszku, a reszta Aramu będzie jak chwała synów Izraela — wyrocznia PANA Zastępów.",
+      "text": "I zniknie twierdza z Efraima i królestwo z Damaszku, a reszta Aramu będzie jak chwała synów Izraela — wyrocznia PANA Zastępów.",
       "sourceRefs": [
         "orig.ISA.17.3"
       ]
@@ -58,7 +78,7 @@
     {
       "id": "ISA.17.4",
       "number": 4,
-      "text": "W owym dniu chwała Jakuba osłabnie, a tłuszcz jego ciała wychudnie.",
+      "text": "I będzie w tym dniu: chwała Jakuba zmaleje, a tłustość jego ciała schudnie.",
       "sourceRefs": [
         "orig.ISA.17.4"
       ]
@@ -66,7 +86,7 @@
     {
       "id": "ISA.17.5",
       "number": 5,
-      "text": "Będzie jak przy zbiorze zboża przez żniwiarza, gdy jego ramię żnie kłosy; będzie jak zbieranie kłosów w dolinie Refaim.",
+      "text": "I będzie jak żniwiarz zbierający zboże na pniu, gdy jego ramię żnie kłosy; i będzie jak zbierający kłosy w dolinie Refaim.",
       "sourceRefs": [
         "orig.ISA.17.5"
       ]
@@ -74,7 +94,7 @@
     {
       "id": "ISA.17.6",
       "number": 6,
-      "text": "Pozostaną w nim pokłosia jak przy otrząsaniu oliwki: dwie, trzy jagody na czubku, cztery, pięć na gałęziach owocującego drzewa — wyrocznia PANA, Boga Izraela.",
+      "text": "I pozostanie w nim pokłosie, jak przy otrząsaniu oliwki: dwie, trzy jagody na szczycie wierzchołka, cztery, pięć na jej owocujących gałęziach — wyrocznia PANA, Boga Izraela.",
       "sourceRefs": [
         "orig.ISA.17.6"
       ]
@@ -82,7 +102,7 @@
     {
       "id": "ISA.17.7",
       "number": 7,
-      "text": "W owym dniu człowiek spojrzy na swego Stwórcę, a jego oczy patrzeć będą na Świętego Izraela.",
+      "text": "W tym dniu człowiek spojrzy ku swojemu Stwórcy i jego oczy będą patrzeć ku Świętemu Izraela.",
       "sourceRefs": [
         "orig.ISA.17.7"
       ]
@@ -90,7 +110,7 @@
     {
       "id": "ISA.17.8",
       "number": 8,
-      "text": "Nie spojrzy na ołtarze, dzieło swoich rąk, ani nie zobaczy tego, co uczyniły jego palce: aszer i ołtarzy kadzielnych.",
+      "text": "I nie spojrzy ku ołtarzom, dziełu swoich rąk, i nie będzie patrzył na to, co uczyniły jego palce, ani na aszery i słupy słoneczne.",
       "sourceRefs": [
         "orig.ISA.17.8"
       ]
@@ -98,7 +118,7 @@
     {
       "id": "ISA.17.9",
       "number": 9,
-      "text": "W owym dniu jego warowne miasta będą jak opuszczone zarośla i szczyty, które opuszczono przed synami Izraela; będzie pustkowie.",
+      "text": "W tym dniu miasta jego twierdzy będą jak opuszczone miejsce lasu i wierzchołka, które opuszczono przed synami Izraela, i będzie spustoszenie.",
       "sourceRefs": [
         "orig.ISA.17.9"
       ]
@@ -106,7 +126,7 @@
     {
       "id": "ISA.17.10",
       "number": 10,
-      "text": "Bo zapomniałaś Boga swego zbawienia i nie pamiętałaś Skały swej mocy; dlatego sadzisz rozkoszne sadzonki i zasiewasz obcą latorośl.",
+      "text": "Bo zapomniałaś Boga twojego zbawienia i Skały twojej twierdzy nie pamiętałaś; dlatego sadzisz sadzonki rozkoszne i szczepem obcym je zasiewasz.",
       "sourceRefs": [
         "orig.ISA.17.10"
       ]
@@ -114,7 +134,7 @@
     {
       "id": "ISA.17.11",
       "number": 11,
-      "text": "W dniu sadzenia sprawiasz, że rośnie, rano sprawiasz, że zakwita twoje nasienie; żniwo ucieknie w dniu choroby i nieuleczalnego bólu.",
+      "text": "W dniu twojego sadzenia sprawiasz wzrost, a rano doprowadzasz twój zasiew do kwitnienia; lecz stos żniwa w dniu choroby i bólu nieuleczalnego.",
       "sourceRefs": [
         "orig.ISA.17.11"
       ]
@@ -122,7 +142,7 @@
     {
       "id": "ISA.17.12",
       "number": 12,
-      "text": "Biada! Wrzawa licznych ludów, szumią jak szum mórz; zgiełk narodów, huczą jak huk potężnych wód.",
+      "text": "Biada! Huk wielu ludów — jak huk mórz huczą, i szum narodów — jak szum potężnych wód szumią.",
       "sourceRefs": [
         "orig.ISA.17.12"
       ]
@@ -130,7 +150,7 @@
     {
       "id": "ISA.17.13",
       "number": 13,
-      "text": "Narody huczą jak huk licznych wód, lecz On je zgromi i uciekną daleko, pędzone jak plewa na górach przed wiatrem i jak wir przed burzą.",
+      "text": "Narody szumią jak szum wielu wód, lecz On zgromi je, i ucieknie daleko, i będzie goniony jak plewa gór przed wiatrem i jak wir przed burzą.",
       "sourceRefs": [
         "orig.ISA.17.13"
       ]
@@ -138,7 +158,7 @@
     {
       "id": "ISA.17.14",
       "number": 14,
-      "text": "Wieczorem — oto groza; zanim nastanie poranek, już ich nie ma. Taki jest los naszych łupieżców i dział naszych grabieżców.",
+      "text": "Pod wieczór — a oto przerażenie; przed porankiem już go nie ma. To jest dział tych, którzy nas łupią, i los tych, którzy nas plądrują.",
       "sourceRefs": [
         "orig.ISA.17.14"
       ]
@@ -148,86 +168,86 @@
     {
       "id": "orig.ISA.17.1",
       "verseNumber": 1,
-      "text": "מַשָּׂא דַּמָּשֶׂק הִנֵּה דַמֶּשֶׂק מוּסָר מֵעִיר וְהָיְתָה מְעִי מַפָּלָֽה ׃ Lematy: מַשָּׂא (4853); דַּמָּשֶׂק (1834); הִנֵּה (2009); דַמֶּשֶׂק (1834); מוּסָר (5493); מֵעִיר (5892); וְהָיְתָה (1961); מְעִי (4596); מַפָּלָֽה (4654)."
+      "text": "מַשָּׂ֖א דַּמָּ֑שֶׂק הִנֵּ֤ה דַמֶּ֨שֶׂק֙ מוּסָ֣ר מֵעִ֔יר וְהָיְתָ֖ה מְעִ֥י מַפָּלָֽה ׃ Lematy: מַשָּׂ֖א (4853 b); דַּמָּ֑שֶׂק (1834); הִנֵּ֤ה (2009); דַמֶּ֨שֶׂק֙ (1834); מוּסָ֣ר (5493); מֵעִ֔יר (m/5892 b); וְהָיְתָ֖ה (c/1961); מְעִ֥י (4596); מַפָּלָֽה (4654 a)."
     },
     {
       "id": "orig.ISA.17.2",
       "verseNumber": 2,
-      "text": "עֲזֻבוֹת עָרֵי עֲרֹעֵר לַעֲדָרִים תִּֽהְיֶינָה וְרָבְצוּ וְאֵין מַחֲרִֽיד ׃ Lematy: עֲזֻבוֹת (5800); עָרֵי (5892); עֲרֹעֵר (6177); לַעֲדָרִים (5739); תִּֽהְיֶינָה (1961); וְרָבְצוּ (7257); וְאֵין (369); מַחֲרִֽיד (2729)."
+      "text": "עֲזֻב֖וֹת עָרֵ֣י עֲרֹעֵ֑ר לַעֲדָרִ֣ים תִּֽהְיֶ֔ינָה וְרָבְצ֖וּ וְאֵ֥ין מַחֲרִֽיד ׃ Lematy: עֲזֻב֖וֹת (5800 a); עָרֵ֣י (5892 b); עֲרֹעֵ֑ר (6177); לַעֲדָרִ֣ים (l/5739); תִּֽהְיֶ֔ינָה (1961); וְרָבְצ֖וּ (c/7257); וְאֵ֥ין (c/369); מַחֲרִֽיד (2729)."
     },
     {
       "id": "orig.ISA.17.3",
       "verseNumber": 3,
-      "text": "וְנִשְׁבַּת מִבְצָר מֵֽאֶפְרַיִם וּמַמְלָכָה מִדַּמֶּשֶׂק וּשְׁאָר אֲרָם כִּכְבוֹד בְּנֵֽי יִשְׂרָאֵל יִֽהְיוּ נְאֻם יְהוָה צְבָאֽוֹת ׃ Lematy: וְנִשְׁבַּת (7673); מִבְצָר (4013); מֵֽאֶפְרַיִם (669); וּמַמְלָכָה (4467); מִדַּמֶּשֶׂק (1834); וּשְׁאָר (7605); אֲרָם (758); כִּכְבוֹד (3519); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); יִֽהְיוּ (1961); נְאֻם (5002); יְהוָה (3068); צְבָאֽוֹת (6635)."
+      "text": "וְנִשְׁבַּ֤ת מִבְצָר֙ מֵֽאֶפְרַ֔יִם וּמַמְלָכָ֥ה מִדַּמֶּ֖שֶׂק וּשְׁאָ֣ר אֲרָ֑ם כִּכְב֤וֹד בְּנֵֽי־יִשְׂרָאֵל֙ יִֽהְי֔וּ נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת ׃ ס Lematy: וְנִשְׁבַּ֤ת (c/7673 a); מִבְצָר֙ (4013); מֵֽאֶפְרַ֔יִם (m/669); וּמַמְלָכָ֥ה (c/4467); מִדַּמֶּ֖שֶׂק (m/1834); וּשְׁאָ֣ר (c/7605); אֲרָ֑ם (758); כִּכְב֤וֹד (k/3519); בְּנֵֽי (1121 a); יִשְׂרָאֵל֙ (3478); יִֽהְי֔וּ (1961); נְאֻ֖ם (5002); יְהוָ֥ה (3068); צְבָאֽוֹת (6635 b)."
     },
     {
       "id": "orig.ISA.17.4",
       "verseNumber": 4,
-      "text": "וְהָיָה בַּיּוֹם הַהוּא יִדַּל כְּבוֹד יַעֲקֹב וּמִשְׁמַן בְּשָׂרוֹ יֵרָזֶֽה ׃ Lematy: וְהָיָה (1961); בַּיּוֹם (3117); הַהוּא (1931); יִדַּל (1809); כְּבוֹד (3519); יַעֲקֹב (3290); וּמִשְׁמַן (4924); בְּשָׂרוֹ (1320); יֵרָזֶֽה (7329)."
+      "text": "וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יִדַּ֖ל כְּב֣וֹד יַעֲקֹ֑ב וּמִשְׁמַ֥ן בְּשָׂר֖וֹ יֵרָזֶֽה ׃ Lematy: וְהָיָה֙ (c/1961); בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); יִדַּ֖ל (1809); כְּב֣וֹד (3519); יַעֲקֹ֑ב (3290); וּמִשְׁמַ֥ן (c/4924 b); בְּשָׂר֖וֹ (1320); יֵרָזֶֽה (7329)."
     },
     {
       "id": "orig.ISA.17.5",
       "verseNumber": 5,
-      "text": "וְהָיָה כֶּֽאֱסֹף קָצִיר קָמָה וּזְרֹעוֹ שִׁבֳּלִים יִקְצוֹר וְהָיָה כִּמְלַקֵּט שִׁבֳּלִים בְּעֵמֶק רְפָאִֽים ׃ Lematy: וְהָיָה (1961); כֶּֽאֱסֹף (622); קָצִיר (7105); קָמָה (7054); וּזְרֹעוֹ (2220); שִׁבֳּלִים (7641); יִקְצוֹר (7114); וְהָיָה (1961); כִּמְלַקֵּט (3950); שִׁבֳּלִים (7641); בְּעֵמֶק (6010); רְפָאִֽים (7497)."
+      "text": "וְהָיָ֗ה כֶּֽאֱסֹף֙ קָצִ֣יר קָמָ֔ה וּזְרֹע֖וֹ שִׁבֳּלִ֣ים יִקְצ֑וֹר וְהָיָ֛ה כִּמְלַקֵּ֥ט שִׁבֳּלִ֖ים בְּעֵ֥מֶק רְפָאִֽים ׃ Lematy: וְהָיָ֗ה (c/1961); כֶּֽאֱסֹף֙ (k/622); קָצִ֣יר (7105 a); קָמָ֔ה (7054); וּזְרֹע֖וֹ (c/2220); שִׁבֳּלִ֣ים (7641 b); יִקְצ֑וֹר (7114 b); וְהָיָ֛ה (c/1961); כִּמְלַקֵּ֥ט (k/3950); שִׁבֳּלִ֖ים (7641 b); בְּעֵ֥מֶק (b/6010); רְפָאִֽים (7497 b)."
     },
     {
       "id": "orig.ISA.17.6",
       "verseNumber": 6,
-      "text": "וְנִשְׁאַר בּוֹ עֽוֹלֵלֹת כְּנֹקֶף זַיִת שְׁנַיִם שְׁלֹשָׁה גַּרְגְּרִים בְּרֹאשׁ אָמִיר אַרְבָּעָה חֲמִשָּׁה בִּסְעִפֶיהָ פֹּֽרִיָּה נְאֻם יְהוָה אֱלֹהֵי יִשְׂרָאֵֽל ׃ Lematy: וְנִשְׁאַר (7604); עֽוֹלֵלֹת (5955); כְּנֹקֶף (5363); זַיִת (2132); שְׁנַיִם (8147); שְׁלֹשָׁה (7969); גַּרְגְּרִים (1620); בְּרֹאשׁ (7218); אָמִיר (534); אַרְבָּעָה (702); חֲמִשָּׁה (2568); בִּסְעִפֶיהָ (5585); פֹּֽרִיָּה (6509); נְאֻם (5002); יְהוָה (3068); אֱלֹהֵי (430); יִשְׂרָאֵֽל (3478)."
+      "text": "וְנִשְׁאַר־בּ֤וֹ עֽוֹלֵלֹת֙ כְּנֹ֣קֶף זַ֔יִת שְׁנַ֧יִם שְׁלֹשָׁ֛ה גַּרְגְּרִ֖ים בְּרֹ֣אשׁ אָמִ֑יר אַרְבָּעָ֣ה חֲמִשָּׁ֗ה בִּסְעִפֶ֨יהָ֙ פֹּֽרִיָּ֔ה נְאֻם־יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל ׃ ס Lematy: וְנִשְׁאַר (c/7604); בּ֤וֹ (b); עֽוֹלֵלֹת֙ (5955); כְּנֹ֣קֶף (k/5363); זַ֔יִת (2132); שְׁנַ֧יִם (8147); שְׁלֹשָׁ֛ה (7969); גַּרְגְּרִ֖ים (1620); בְּרֹ֣אשׁ (b/7218 a); אָמִ֑יר (534); אַרְבָּעָ֣ה (702); חֲמִשָּׁ֗ה (2568); בִּסְעִפֶ֨יהָ֙ (b/5585); פֹּֽרִיָּ֔ה (6509); נְאֻם (5002); יְהוָ֖ה (3068); אֱלֹהֵ֥י (430); יִשְׂרָאֵֽל (3478)."
     },
     {
       "id": "orig.ISA.17.7",
       "verseNumber": 7,
-      "text": "בַּיּוֹם הַהוּא יִשְׁעֶה הָאָדָם עַל עֹשֵׂהוּ וְעֵינָיו אֶל קְדוֹשׁ יִשְׂרָאֵל תִּרְאֶֽינָה ׃ Lematy: בַּיּוֹם (3117); הַהוּא (1931); יִשְׁעֶה (8159); הָאָדָם (120); עַל (5921); עֹשֵׂהוּ (6213); וְעֵינָיו (5869); אֶל (413); קְדוֹשׁ (6918); יִשְׂרָאֵל (3478); תִּרְאֶֽינָה (7200)."
+      "text": "בַּיּ֣וֹם הַה֔וּא יִשְׁעֶ֥ה הָאָדָ֖ם עַל־עֹשֵׂ֑הוּ וְעֵינָ֕יו אֶל־קְד֥וֹשׁ יִשְׂרָאֵ֖ל תִּרְאֶֽינָה ׃ Lematy: בַּיּ֣וֹם (b/3117); הַה֔וּא (d/1931); יִשְׁעֶ֥ה (8159); הָאָדָ֖ם (d/120); עַל (5921 a); עֹשֵׂ֑הוּ (6213 a); וְעֵינָ֕יו (c/5869 a); אֶל (413); קְד֥וֹשׁ (6918); יִשְׂרָאֵ֖ל (3478); תִּרְאֶֽינָה (7200)."
     },
     {
       "id": "orig.ISA.17.8",
       "verseNumber": 8,
-      "text": "וְלֹא יִשְׁעֶה אֶל הַֽמִּזְבְּחוֹת מַעֲשֵׂה יָדָיו וַאֲשֶׁר עָשׂוּ אֶצְבְּעֹתָיו לֹא יִרְאֶה וְהָאֲשֵׁרִים וְהָחַמָּנִֽים ׃ Lematy: וְלֹא (3808); יִשְׁעֶה (8159); אֶל (413); הַֽמִּזְבְּחוֹת (4196); מַעֲשֵׂה (4639); יָדָיו (3027); וַאֲשֶׁר (834); עָשׂוּ (6213); אֶצְבְּעֹתָיו (676); לֹא (3808); יִרְאֶה (7200); וְהָאֲשֵׁרִים (842); וְהָחַמָּנִֽים (2553)."
+      "text": "וְלֹ֣א יִשְׁעֶ֔ה אֶל־הַֽמִּזְבְּח֖וֹת מַעֲשֵׂ֣ה יָדָ֑יו וַאֲשֶׁ֨ר עָשׂ֤וּ אֶצְבְּעֹתָיו֙ לֹ֣א יִרְאֶ֔ה וְהָאֲשֵׁרִ֖ים וְהָחַמָּנִֽים ׃ Lematy: וְלֹ֣א (c/3808); יִשְׁעֶ֔ה (8159); אֶל (413); הַֽמִּזְבְּח֖וֹת (d/4196); מַעֲשֵׂ֣ה (4639); יָדָ֑יו (3027); וַאֲשֶׁ֨ר (c/834 a); עָשׂ֤וּ (6213 a); אֶצְבְּעֹתָיו֙ (676); לֹ֣א (3808); יִרְאֶ֔ה (7200); וְהָאֲשֵׁרִ֖ים (c/d/842); וְהָחַמָּנִֽים (c/d/2553)."
     },
     {
       "id": "orig.ISA.17.9",
       "verseNumber": 9,
-      "text": "בַּיּוֹם הַהוּא יִהְיוּ עָרֵי מָעֻזּוֹ כַּעֲזוּבַת הַחֹרֶשׁ וְהָאָמִיר אֲשֶׁר עָזְבוּ מִפְּנֵי בְּנֵי יִשְׂרָאֵל וְהָיְתָה שְׁמָמָֽה ׃ Lematy: בַּיּוֹם (3117); הַהוּא (1931); יִהְיוּ (1961); עָרֵי (5892); מָעֻזּוֹ (4581); כַּעֲזוּבַת (5800); הַחֹרֶשׁ (2793); וְהָאָמִיר (534); אֲשֶׁר (834); עָזְבוּ (5800); מִפְּנֵי (6440); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְהָיְתָה (1961); שְׁמָמָֽה (8077)."
+      "text": "בַּיּ֨וֹם הַה֜וּא יִהְי֣וּ ׀ עָרֵ֣י מָעֻזּ֗וֹ כַּעֲזוּבַ֤ת הַחֹ֨רֶשׁ֙ וְהָ֣אָמִ֔יר אֲשֶׁ֣ר עָזְב֔וּ מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָיְתָ֖ה שְׁמָמָֽה ׃ Lematy: בַּיּ֨וֹם (b/3117); הַה֜וּא (d/1931); יִהְי֣וּ (1961); עָרֵ֣י (5892 b); מָעֻזּ֗וֹ (4581); כַּעֲזוּבַ֤ת (k/5800 a); הַחֹ֨רֶשׁ֙ (d/2793); וְהָ֣אָמִ֔יר (c/d/534); אֲשֶׁ֣ר (834 a); עָזְב֔וּ (5800 a); מִפְּנֵ֖י (m/6440); בְּנֵ֣י (1121 a); יִשְׂרָאֵ֑ל (3478); וְהָיְתָ֖ה (c/1961); שְׁמָמָֽה (8077 a)."
     },
     {
       "id": "orig.ISA.17.10",
       "verseNumber": 10,
-      "text": "כִּי שָׁכַחַתְּ אֱלֹהֵי יִשְׁעֵךְ וְצוּר מָעֻזֵּךְ לֹא זָכָרְתְּ עַל כֵּן תִּטְּעִי נִטְעֵי נַעֲמָנִים וּזְמֹרַת זָר תִּזְרָעֶֽנּוּ ׃ Lematy: כִּי (3588); שָׁכַחַתְּ (7911); אֱלֹהֵי (430); יִשְׁעֵךְ (3468); וְצוּר (6697); מָעֻזֵּךְ (4581); לֹא (3808); זָכָרְתְּ (2142); עַל (5921); כֵּן (3651); תִּטְּעִי (5193); נִטְעֵי (5194); נַעֲמָנִים (5282); וּזְמֹרַת (2156); זָר (2114); תִּזְרָעֶֽנּוּ (2232)."
+      "text": "כִּ֤י שָׁכַ֨חַתְּ֙ אֱלֹהֵ֣י יִשְׁעֵ֔ךְ וְצ֥וּר מָעֻזֵּ֖ךְ לֹ֣א זָכָ֑רְתְּ עַל־כֵּ֗ן תִּטְּעִי֙ נִטְעֵ֣י נַעֲמָנִ֔ים וּזְמֹ֥רַת זָ֖ר תִּזְרָעֶֽנּוּ ׃ Lematy: כִּ֤י (3588 a); שָׁכַ֨חַתְּ֙ (7911); אֱלֹהֵ֣י (430); יִשְׁעֵ֔ךְ (3468); וְצ֥וּר (c/6697); מָעֻזֵּ֖ךְ (4581); לֹ֣א (3808); זָכָ֑רְתְּ (2142); עַל (5921 a); כֵּ֗ן (3651 c); תִּטְּעִי֙ (5193); נִטְעֵ֣י (5194); נַעֲמָנִ֔ים (5282); וּזְמֹ֥רַת (c/2156); זָ֖ר (2114 a); תִּזְרָעֶֽנּוּ (2232)."
     },
     {
       "id": "orig.ISA.17.11",
       "verseNumber": 11,
-      "text": "בְּיוֹם נִטְעֵךְ תְּשַׂגְשֵׂגִי וּבַבֹּקֶר זַרְעֵךְ תַּפְרִיחִי נֵד קָצִיר בְּיוֹם נַחֲלָה וּכְאֵב אָנֽוּשׁ ׃ Lematy: בְּיוֹם (3117); נִטְעֵךְ (5194); תְּשַׂגְשֵׂגִי (7735); וּבַבֹּקֶר (1242); זַרְעֵךְ (2233); תַּפְרִיחִי (6524); נֵד (5067); קָצִיר (7105); בְּיוֹם (3117); נַחֲלָה (2470); וּכְאֵב (3511); אָנֽוּשׁ (605)."
+      "text": "בְּי֤וֹם נִטְעֵךְ֙ תְּשַׂגְשֵׂ֔גִי וּבַבֹּ֖קֶר זַרְעֵ֣ךְ תַּפְרִ֑יחִי נֵ֥ד קָצִ֛יר בְּי֥וֹם נַחֲלָ֖ה וּכְאֵ֥ב אָנֽוּשׁ ׃ ס Lematy: בְּי֤וֹם (b/3117); נִטְעֵךְ֙ (5194); תְּשַׂגְשֵׂ֔גִי (7735); וּבַבֹּ֖קֶר (c/b/1242); זַרְעֵ֣ךְ (2233); תַּפְרִ֑יחִי (6524 a); נֵ֥ד (5067); קָצִ֛יר (7105 a); בְּי֥וֹם (b/3117); נַחֲלָ֖ה (2470 a); וּכְאֵ֥ב (c/3511); אָנֽוּשׁ (605)."
     },
     {
       "id": "orig.ISA.17.12",
       "verseNumber": 12,
-      "text": "הוֹי הֲמוֹן עַמִּים רַבִּים כַּהֲמוֹת יַמִּים יֶהֱמָיוּן וּשְׁאוֹן לְאֻמִּים כִּשְׁאוֹן מַיִם כַּבִּירִים יִשָּׁאֽוּן ׃ Lematy: הוֹי (1945); הֲמוֹן (1995); עַמִּים (5971); רַבִּים (7227); כַּהֲמוֹת (1993); יַמִּים (3220); יֶהֱמָיוּן (1993); וּשְׁאוֹן (7588); לְאֻמִּים (3816); כִּשְׁאוֹן (7588); מַיִם (4325); כַּבִּירִים (3524); יִשָּׁאֽוּן (7582)."
+      "text": "ה֗וֹי הֲמוֹן֙ עַמִּ֣ים רַבִּ֔ים כַּהֲמ֥וֹת יַמִּ֖ים יֶהֱמָי֑וּן וּשְׁא֣וֹן לְאֻמִּ֔ים כִּשְׁא֛וֹן מַ֥יִם כַּבִּירִ֖ים יִשָּׁאֽוּן ׃ Lematy: ה֗וֹי (1945); הֲמוֹן֙ (1995 a); עַמִּ֣ים (5971 a); רַבִּ֔ים (7227 a); כַּהֲמ֥וֹת (k/1993); יַמִּ֖ים (3220); יֶהֱמָי֑וּן (1993); וּשְׁא֣וֹן (c/7588); לְאֻמִּ֔ים (3816); כִּשְׁא֛וֹן (k/7588); מַ֥יִם (4325); כַּבִּירִ֖ים (3524); יִשָּׁאֽוּן (7582)."
     },
     {
       "id": "orig.ISA.17.13",
       "verseNumber": 13,
-      "text": "לְאֻמִּים כִּשְׁאוֹן מַיִם רַבִּים יִשָּׁאוּן וְגָעַר בּוֹ וְנָס מִמֶּרְחָק וְרֻדַּף כְּמֹץ הָרִים לִפְנֵי רוּחַ וּכְגַלְגַּל לִפְנֵי סוּפָֽה ׃ Lematy: לְאֻמִּים (3816); כִּשְׁאוֹן (7588); מַיִם (4325); רַבִּים (7227); יִשָּׁאוּן (7582); וְגָעַר (1605); וְנָס (5127); מִמֶּרְחָק (4801); וְרֻדַּף (7291); כְּמֹץ (4671); הָרִים (2022); לִפְנֵי (6440); רוּחַ (7307); וּכְגַלְגַּל (1534); לִפְנֵי (6440); סוּפָֽה (5492)."
+      "text": "לְאֻמִּ֗ים כִּשְׁא֞וֹן מַ֤יִם רַבִּים֙ יִשָּׁא֔וּן וְגָ֥עַר בּ֖וֹ וְנָ֣ס מִמֶּרְחָ֑ק וְרֻדַּ֗ף כְּמֹ֤ץ הָרִים֙ לִפְנֵי־ר֔וּחַ וּכְגַלְגַּ֖ל לִפְנֵ֥י סוּפָֽה ׃ Lematy: לְאֻמִּ֗ים (3816); כִּשְׁא֞וֹן (k/7588); מַ֤יִם (4325); רַבִּים֙ (7227 a); יִשָּׁא֔וּן (7582); וְגָ֥עַר (c/1605); בּ֖וֹ (b); וְנָ֣ס (c/5127); מִמֶּרְחָ֑ק (m/4801); וְרֻדַּ֗ף (c/7291); כְּמֹ֤ץ (k/4671); הָרִים֙ (2022); לִפְנֵי (l/6440); ר֔וּחַ (7307); וּכְגַלְגַּ֖ל (c/k/1534); לִפְנֵ֥י (l/6440); סוּפָֽה (5492 a)."
     },
     {
       "id": "orig.ISA.17.14",
       "verseNumber": 14,
-      "text": "לְעֵת עֶרֶב וְהִנֵּה בַלָּהָה בְּטֶרֶם בֹּקֶר אֵינֶנּוּ זֶה חֵלֶק שׁוֹסֵינוּ וְגוֹרָל לְבֹזְזֵֽינוּ ׃ Lematy: לְעֵת (6256); עֶרֶב (6153); וְהִנֵּה (2009); בַלָּהָה (1091); בְּטֶרֶם (2962); בֹּקֶר (1242); אֵינֶנּוּ (369); זֶה (2088); חֵלֶק (2506); שׁוֹסֵינוּ (8154); וְגוֹרָל (1486); לְבֹזְזֵֽינוּ (962)."
+      "text": "לְעֵ֥ת עֶ֨רֶב֙ וְהִנֵּ֣ה בַלָּהָ֔ה בְּטֶ֥רֶם בֹּ֖קֶר אֵינֶ֑נּוּ זֶ֚ה חֵ֣לֶק שׁוֹסֵ֔ינוּ וְגוֹרָ֖ל לְבֹזְזֵֽינוּ ׃ ס Lematy: לְעֵ֥ת (l/6256); עֶ֨רֶב֙ (6153); וְהִנֵּ֣ה (c/2009); בַלָּהָ֔ה (1091); בְּטֶ֥רֶם (b/2962); בֹּ֖קֶר (1242); אֵינֶ֑נּוּ (369); זֶ֚ה (2088); חֵ֣לֶק (2506 a); שׁוֹסֵ֔ינוּ (8154); וְגוֹרָ֖ל (c/1486); לְבֹזְזֵֽינוּ (l/962)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.17.1",
+      "id": "study.ISA.17",
       "title": "Warstwa Głębia",
-      "text": "Damaszek i Efraim znikają razem. Pokłosia: reszta jest mała — dwie, trzy jagody — lecz jest. Człowiek patrzy na Stwórcę zamiast na ołtarze własnych rąk. Narody huczą jak wody, a groza znika przed porankiem. Karty decyzji מַשָּׂא דַּמָּשֶׂק (werset pierwszy). A) „Wyrocznia o Damaszku” (rekomenduję) czy B) „Brzemię Damaszku”? Status: YELLOW. תְּשַׂגְשֵׂגִי (werset jedenasty). A) „sprawiasz, że rośnie” (rekomenduję) czy B) „otaczasz płotem”? Status: YELLOW. הָאֲשֵׁרִים וְהַחַמָּנִים (werset ósmy). A) „aszer i ołtarzy kadzielnych” (rekomenduję) czy B) „świętych pali i ołtarzy słonecznych”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 14; wersety Przekładu: 14; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: wyrocznia o Damaszku kupą ruin, miasta Aroeru dla trzód, znikająca twierdza Efraima i królestwo Damaszku, reszta Aramu jak chwała synów Izraela, chwała Jakuba malejąca, żniwiarz i zbierający kłosy w dolinie Refaim, pokłosie oliwki, człowiek patrzący ku Stwórcy i Świętemu Izraela zamiast ku ołtarzom dzieła rąk, miasta twierdzy spustoszone, zapomniany Bóg zbawienia i obce sadzonki, żniwo w dniu choroby i bólu, huk narodów jak szum wód, zgromienie, plewa przed wiatrem i przerażenie pod wieczór, którego przed porankiem już nie ma.\n- משא דמשק הנה דמשק מוסר מעיר והיתה מעי מפלה ׃ (werset pierwszy) oddano „Wyrocznia o Damaszku: Oto Damaszek zostanie usunięty, by nie był miastem, i stanie się kupą ruin.” — karta decyzji.\n- עזבות ערי ערער לעדרים תהיינה ורבצו ואין מחריד ׃ (werset drugi) oddano „Miasta Aroeru będą opuszczone, będą dla trzód; będą się kładły i nikt nie będzie straszył.” — karta decyzji.\n- ונשבת מבצר מאפרים וממלכה מדמשק ושאר ארם ככבוד בני־ישראל יהיו נאם יהוה צבאות ׃ ס (werset trzeci) oddano „I zniknie twierdza z Efraima i królestwo z Damaszku, a reszta Aramu będzie jak chwała synów Izraela — wyrocznia PANA Zastępów.” — karta decyzji.\n- והיה ביום ההוא ידל כבוד יעקב ומשמן בשרו ירזה ׃ (werset czwarty) oddano „I będzie w tym dniu: chwała Jakuba zmaleje, a tłustość jego ciała schudnie.” — karta decyzji.\n- והיה כאסף קציר קמה וזרעו שבלים יקצור והיה כמלקט שבלים בעמק רפאים ׃ (werset piąty) oddano „I będzie jak żniwiarz zbierający zboże na pniu, gdy jego ramię żnie kłosy; i będzie jak zbierający kłosy w dolinie Refaim.” — karta decyzji.\n- ונשאר־בו עוללת כנקף זית שנים שלשה גרגרים בראש אמיר ארבעה חמשה בסעפיה פריה נאם־יהוה אלהי ישראל ׃ ס (werset szósty) oddano „I pozostanie w nim pokłosie, jak przy otrząsaniu oliwki: dwie, trzy jagody na szczycie wierzchołka, cztery, pięć na jej owocujących gałęziach — wyrocznia PANA, Boga Izraela.” — karta decyzji.\n- ביום ההוא ישעה האדם על־עשהו ועיניו אל־קדוש ישראל תראינה ׃ (werset siódmy) oddano „W tym dniu człowiek spojrzy ku swojemu Stwórcy i jego oczy będą patrzeć ku Świętemu Izraela.” — karta decyzji.\n- ולא ישעה אל־המזבחות מעשה ידיו ואשר עשו אצבעתיו לא יראה והאשרים והחמנים ׃ (werset ósmy) oddano „I nie spojrzy ku ołtarzom, dziełu swoich rąk, i nie będzie patrzył na to, co uczyniły jego palce, ani na aszery i słupy słoneczne.” — karta decyzji.\n- ביום ההוא יהיו ׀ ערי מעזו כעזובת החרש והאמיר אשר עזבו מפני בני ישראל והיתה שממה ׃ (werset dziewiąty) oddano „W tym dniu miasta jego twierdzy będą jak opuszczone miejsce lasu i wierzchołka, które opuszczono przed synami Izraela, i będzie spustoszenie.” — karta decyzji.\n- כי שכחת אלהי ישעך וצור מעזך לא זכרת על־כן תטעי נטעי נעמנים וזמרת זר תזרענו ׃ (werset dziesiąty) oddano „Bo zapomniałaś Boga twojego zbawienia i Skały twojej twierdzy nie pamiętałaś; dlatego sadzisz sadzonki rozkoszne i szczepem obcym je zasiewasz.” — karta decyzji.\n- ביום נטעך תשגשגי ובבקר זרעך תפריחי נד קציר ביום נחלה וכאב אנוש ׃ ס (werset jedenasty) oddano „W dniu twojego sadzenia sprawiasz wzrost, a rano doprowadzasz twój zasiew do kwitnienia; lecz stos żniwa w dniu choroby i bólu nieuleczalnego.” — karta decyzji.\n- הוי המון עמים רבים כהמות ימים יהמיון ושאון לאמים כשאון מים כבירים ישאון ׃ (werset dwunasty) oddano „Biada! Huk wielu ludów — jak huk mórz huczą, i szum narodów — jak szum potężnych wód szumią.” — karta decyzji.\n- לאמים כשאון מים רבים ישאון וגער בו ונס ממרחק ורדף כמץ הרים לפני־רוח וכגלגל לפני סופה ׃ (werset trzynasty) oddano „Narody szumią jak szum wielu wód, lecz On zgromi je, i ucieknie daleko, i będzie goniony jak plewa gór przed wiatrem i jak wir przed burzą.” — karta decyzji.\n- לעת ערב והנה בלהה בטרם בקר איננו זה חלק שוסינו וגורל לבזזינו ׃ ס (werset czternasty) oddano „Pod wieczór — a oto przerażenie; przed porankiem już go nie ma. To jest dział tych, którzy nas łupią, i los tych, którzy nas plądrują.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Damaszek, Aroer, Efraim, Aram, Izrael, Jakub, Refaim.\n- Imię JHWH (lemat Strong 3068) występuje dwa razy: w wersetach trzecim i szóstym — wszędzie oddano je jako PAN, w złożeniach PAN Zastępów i PAN, Bóg Izraela. אֲדֹנָי (lemat Strong 136) ani הָאָדוֹן nie występują. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje — הָאֲשֵׁרִים w wersecie ósmym pochodzi od lematu Strong 842, nie od אַשְׁרֵי. Zapisów ketiw/qere brak.\n- Formuła נְאֻם יְהוָה w wersetach trzecim i szóstym oddana jako „wyrocznia PANA”, bez dopisywania czasownika mówienia.\n- Adresatka wersetów dziesiątego i jedenastego jest w tekście formą żeńską drugiej osoby liczby pojedynczej i nie jest nazwana; Przekład nazwy nie dopisuje. W wersecie trzynastym podmiot zgromienia nie jest nazwany — zaimek „On” oddaje formę וְגָעַר z dopełnieniem בוֹ, a liczba pojedyncza ucieczki trzyma zbiorowy obraz narodów.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Wyrocznia o Damaszku: Oto Damaszek zos… (werset pierwszy)\nPropozycja: „Wyrocznia o Damaszku: Oto Damaszek zostanie usunięty, by nie był miastem, i stanie się kupą ruin.” (rekomenduję). Alternatywa: „Brzemię Damaszku: Oto Damaszek przestanie być miastem i będzie kupą gruzów.” Uzasadnienie: משא דמשק הנה דמשק מוסר מעיר והיתה מעי מפלה ׃. Status: YELLOW.\n\n### YELLOW 2 — Miasta Aroeru będą opuszczone, będą dl… (werset drugi)\nPropozycja: „Miasta Aroeru będą opuszczone, będą dla trzód; będą się kładły i nikt nie będzie straszył.” (rekomenduję). Alternatywa: „Opuszczone będą miasta Aroeru, dla stad będą; i będą leżeć, a nikt ich nie spłoszy.” Uzasadnienie: עזבות ערי ערער לעדרים תהיינה ורבצו ואין מחריד ׃. Status: YELLOW.\n\n### YELLOW 3 — I zniknie twierdza z Efraima i królest… (werset trzeci)\nPropozycja: „I zniknie twierdza z Efraima i królestwo z Damaszku, a reszta Aramu będzie jak chwała synów Izraela — wyrocznia PANA Zastępów.” (rekomenduję). Alternatywa: „I ustanie warownia z Efraima i królestwo z Damaszku, a ostatek Syrii będzie jak chwała synów Izraela — mówi PAN Zastępów.” Uzasadnienie: ונשבת מבצר מאפרים וממלכה מדמשק ושאר ארם ככבוד בני־ישראל יהיו נאם יהוה צבאות ׃ ס. Status: YELLOW.\n\n### YELLOW 4 — I będzie w tym dniu: chwała Jakuba zma… (werset czwarty)\nPropozycja: „I będzie w tym dniu: chwała Jakuba zmaleje, a tłustość jego ciała schudnie.” (rekomenduję). Alternatywa: „I stanie się w ów dzień, że zmaleje chwała Jakuba, a tłustość ciała jego wychudnie.” Uzasadnienie: והיה ביום ההוא ידל כבוד יעקב ומשמן בשרו ירזה ׃. Status: YELLOW.\n\n### YELLOW 5 — I będzie jak żniwiarz zbierający zboże… (werset piąty)\nPropozycja: „I będzie jak żniwiarz zbierający zboże na pniu, gdy jego ramię żnie kłosy; i będzie jak zbierający kłosy w dolinie Refaim.” (rekomenduję). Alternatywa: „I będzie, jak gdy żniwiarz zgarnia zboże, a ramię jego kłosy żnie; i będzie, jak kto zbiera kłosy w dolinie Refaim.” Uzasadnienie: והיה כאסף קציר קמה וזרעו שבלים יקצור והיה כמלקט שבלים בעמק רפאים ׃. Status: YELLOW.\n\n### YELLOW 6 — I pozostanie w nim pokłosie, jak przy… (werset szósty)\nPropozycja: „I pozostanie w nim pokłosie, jak przy otrząsaniu oliwki: dwie, trzy jagody na szczycie wierzchołka, cztery, pięć na jej owocujących gałęziach — wyrocznia PANA, Boga Izraela.” (rekomenduję). Alternatywa: „A zostanie w nim pokłosie, jak przy trzęsieniu oliwki: dwie albo trzy jagody na czubku gałęzi, cztery albo pięć na gałęziach owocującej — mówi PAN, Bóg Izraela.” Uzasadnienie: ונשאר־בו עוללת כנקף זית שנים שלשה גרגרים בראש אמיר ארבעה חמשה בסעפיה פריה נאם־יהוה אלהי ישראל ׃ ס. Status: YELLOW.\n\n### YELLOW 7 — W tym dniu człowiek spojrzy ku swojemu… (werset siódmy)\nPropozycja: „W tym dniu człowiek spojrzy ku swojemu Stwórcy i jego oczy będą patrzeć ku Świętemu Izraela.” (rekomenduję). Alternatywa: „W ów dzień człowiek zwróci się do Stwórcy swego, a oczy jego na Świętego Izraela patrzeć będą.” Uzasadnienie: ביום ההוא ישעה האדם על־עשהו ועיניו אל־קדוש ישראל תראינה ׃. Status: YELLOW.\n\n### YELLOW 8 — I nie spojrzy ku ołtarzom, dziełu swoi… (werset ósmy)\nPropozycja: „I nie spojrzy ku ołtarzom, dziełu swoich rąk, i nie będzie patrzył na to, co uczyniły jego palce, ani na aszery i słupy słoneczne.” (rekomenduję). Alternatywa: „I nie zwróci się do ołtarzy, dzieła rąk swoich, i na to, co palce jego uczyniły, patrzeć nie będzie, ani na gaje i bałwany słoneczne.” Uzasadnienie: ולא ישעה אל־המזבחות מעשה ידיו ואשר עשו אצבעתיו לא יראה והאשרים והחמנים ׃. Status: YELLOW.\n\n### YELLOW 9 — W tym dniu miasta jego twierdzy będą j… (werset dziewiąty)\nPropozycja: „W tym dniu miasta jego twierdzy będą jak opuszczone miejsce lasu i wierzchołka, które opuszczono przed synami Izraela, i będzie spustoszenie.” (rekomenduję). Alternatywa: „W ów dzień miasta warowni jego będą jak opuszczone gaje i wierzchołki, które opuszczono przed synami Izraela, i będzie spustoszenie.” Uzasadnienie: ביום ההוא יהיו ׀ ערי מעזו כעזובת החרש והאמיר אשר עזבו מפני בני ישראל והיתה שממה ׃. Status: YELLOW.\n\n### YELLOW 10 — Bo zapomniałaś Boga twojego zbawienia… (werset dziesiąty)\nPropozycja: „Bo zapomniałaś Boga twojego zbawienia i Skały twojej twierdzy nie pamiętałaś; dlatego sadzisz sadzonki rozkoszne i szczepem obcym je zasiewasz.” (rekomenduję). Alternatywa: „Bo zapomniałaś Boga zbawienia twego i Skały mocy twojej nie pamiętałaś; przeto sadzisz rośliny rozkoszne i obcą latoroślą je obsiewasz.” Uzasadnienie: כי שכחת אלהי ישעך וצור מעזך לא זכרת על־כן תטעי נטעי נעמנים וזמרת זר תזרענו ׃. Status: YELLOW.\n\n### YELLOW 11 — W dniu twojego sadzenia sprawiasz wzro… (werset jedenasty)\nPropozycja: „W dniu twojego sadzenia sprawiasz wzrost, a rano doprowadzasz twój zasiew do kwitnienia; lecz stos żniwa w dniu choroby i bólu nieuleczalnego.” (rekomenduję). Alternatywa: „W dzień sadzenia twego otaczasz je płotem, a rano nasienie twoje do kwitnienia przywodzisz; lecz żniwo ucieknie w dzień choroby i bólu nieuleczalnego.” Uzasadnienie: ביום נטעך תשגשגי ובבקר זרעך תפריחי נד קציר ביום נחלה וכאב אנוש ׃ ס. Status: YELLOW.\n\n### YELLOW 12 — Biada! Huk wielu ludów — jak huk mórz… (werset dwunasty)\nPropozycja: „Biada! Huk wielu ludów — jak huk mórz huczą, i szum narodów — jak szum potężnych wód szumią.” (rekomenduję). Alternatywa: „Ach, wrzawa ludów wielu, jak wrzawa mórz wrzeszczą, i szum narodów, jak szum wód gwałtownych szumią.” Uzasadnienie: הוי המון עמים רבים כהמות ימים יהמיון ושאון לאמים כשאון מים כבירים ישאון ׃. Status: YELLOW.\n\n### YELLOW 13 — Narody szumią jak szum wielu wód, lecz… (werset trzynasty)\nPropozycja: „Narody szumią jak szum wielu wód, lecz On zgromi je, i ucieknie daleko, i będzie goniony jak plewa gór przed wiatrem i jak wir przed burzą.” (rekomenduję). Alternatywa: „Narody jak szum wód wielkich szumią, lecz zgromi go i ucieknie daleko, i goniony będzie jak plewa na górach przed wiatrem i jak koło przed wichrem.” Uzasadnienie: לאמים כשאון מים רבים ישאון וגער בו ונס ממרחק ורדף כמץ הרים לפני־רוח וכגלגל לפני סופה ׃. Status: YELLOW.\n\n### YELLOW 14 — Pod wieczór — a oto przerażenie; przed… (werset czternasty)\nPropozycja: „Pod wieczór — a oto przerażenie; przed porankiem już go nie ma. To jest dział tych, którzy nas łupią, i los tych, którzy nas plądrują.” (rekomenduję). Alternatywa: „Wieczorem — a oto trwoga; zanim ranek nastanie, już go nie ma. To dział łupiących nas i los plądrujących nas.” Uzasadnienie: לעת ערב והנה בלהה בטרם בקר איננו זה חלק שוסינו וגורל לבזזינו ׃ ס. Status: YELLOW.\n\n### YELLOW 15 — מַשָּׂא דַמָּשֶׂק (werset pierwszy)\nPropozycja: „Wyrocznia o Damaszku” (rekomenduję). Alternatywa: „Brzemię Damaszku”. Uzasadnienie: מַשָּׂא (lemat Strong 4853 b) znaczy brzemię, ciężar, a w nagłówkach proroctw wyrocznię; propozycja wybiera „wyrocznia o”, alternatywa trzyma dosłowne „brzemię” z dopełniaczem. Tekst nie ma przyimka „o” i Przekład odnotowuje to na karcie. Status: YELLOW.\n\n### YELLOW 16 — הָאֲשֵׁרִים וְהָחַמָּנִים (werset ósmy)\nPropozycja: „aszery i słupy słoneczne” (rekomenduję). Alternatywa: „gaje i bałwany słoneczne” albo transliteracja „aszerim i chammanim”. Uzasadnienie: הָאֲשֵׁרִים (lemat Strong 842) to aszery, święte pale lub drzewa, a הָחַמָּנִים (lemat Strong 2553) słupy słoneczne, kadzielnice; propozycja nazywa przedmioty opisowo, bez dopisywania doktryny. Nie jest to אַשְׁרֵי (lemat Strong 835, „Szczęśliwy”). Status: YELLOW.\n\n### YELLOW 17 — כַּעֲזוּבַת הַחֹרֶשׁ וְהָאָמִיר (werset dziewiąty)\nPropozycja: „jak opuszczone miejsce lasu i wierzchołka” (rekomenduję). Alternatywa: „jak opuszczone gaje i wierzchołki” albo nazwy własne „jak opuszczenie Choresz i Amir”. Uzasadnienie: הַחֹרֶשׁ (lemat Strong 2793) znaczy las, gęstwinę, a הָאָמִיר (lemat Strong 534) wierzchołek gałęzi, jak w wersecie szóstym; propozycja trzyma obraz przyrody, odczytanie nazw własnych zostaje karcie decyzji. Status: YELLOW.\n\n### YELLOW 18 — נִטְעֵי נַעֲמָנִים וּזְמֹרַת זָר (werset dziesiąty)\nPropozycja: „sadzonki rozkoszne i szczepem obcym je zasiewasz” (rekomenduję). Alternatywa: „rośliny rozkoszne i obcą latoroślą je obsiewasz”. Uzasadnienie: נַעֲמָנִים (lemat Strong 5282) znaczy przyjemne, rozkoszne, a זְמֹרַת זָר (lematy Strong 2156 i 2114 a) latorośl, szczep obcy; תִּזְרָעֶנּוּ ma w pliku źródłowym formę drugiej osoby rodzaju męskiego z sufiksem, wobec żeńskich form sąsiednich. Przekład trzyma adresatkę wersetu i odnotowuje zmianę formy. Status: YELLOW.\n\n### YELLOW 19 — נֵד קָצִיר בְּיוֹם נַחֲלָה (werset jedenasty)\nPropozycja: „lecz stos żniwa w dniu choroby i bólu nieuleczalnego” (rekomenduję). Alternatywa: „lecz żniwo ucieknie w dzień choroby i bólu nieuleczalnego”. Uzasadnienie: נֵד (lemat Strong 5067) znaczy stos, kopiec; zdanie jest eliptyczne i nie ma czasownika przy stosie żniwa. Propozycja nie dopisuje czasownika, alternatywa dopowiada ucieczkę żniwa z obrazu wersetów poprzednich. נַחֲלָה (lemat Strong 2470 a) to choroba, słabość. Status: YELLOW.\n\n### YELLOW 20 — וּכְגַלְגַּל לִפְנֵי סוּפָה (werset trzynasty)\nPropozycja: „jak wir przed burzą” (rekomenduję). Alternatywa: „jak koło przed wichrem” albo „jak toczący się krzew przed burzą”. Uzasadnienie: גַּלְגַּל (lemat Strong 1534) znaczy koło, wir, toczącą się rzecz; propozycja wybiera „wir” obok plewy gór przed wiatrem, alternatywy trzymają dosłowne koło i obraz toczącego się krzewu. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisów ketiw/qere brak."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.17.1",
+      "id": "refl.ISA.17",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Na co patrzę: na Stwórcę czy na ołtarze własnych rąk? Modlitwa: Święty Izraela, odwróć moje oczy od dzieł moich rąk ku Tobie. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział zaczyna się Damaszkiem stającym się kupą ruin i miastami dla trzód, a chwała Jakuba maleje jak ciało, które chudnie. Po żniwie zostaje tylko pokłosie: dwie, trzy jagody na szczycie oliwki. W tym dniu człowiek patrzy ku swojemu Stwórcy i ku Świętemu Izraela, a nie ku dziełu własnych rąk. Huk narodów jak szum wód kończy się ciszą przed porankiem: pod wieczór przerażenie, a rano już go nie ma.\n\nPytania: Ku czemu patrzą moje oczy — ku Stwórcy czy ku dziełu moich rąk? Czy pamiętam Boga mojego zbawienia i Skałę mojej twierdzy, czy sadzę obce sadzonki? Czy pokłosie, które zostaje, przyjmuję jako dar, czy jako stratę?\n\nGest na dziś: Nazwij dziś jedną „sadzonkę”, która zastępuje pamięć o Bogu zbawienia, i jeden krok powrotu wzroku ku Świętemu Izraela.\n\nModlitwa: PANIE, Boże Izraela, Święty Izraela, naucz mnie patrzeć ku Tobie, mojemu Stwórcy, i pamiętać Ciebie, Boga mojego zbawienia. Amen.\n\n---"
     }
   ],
   "variants": [],

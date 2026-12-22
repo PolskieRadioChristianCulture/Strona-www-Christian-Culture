@@ -8,7 +8,7 @@
   "chapterTitle": "Księga Izajasza — Rozdział 13",
   "expectedVerseCount": 22,
   "edition": "bcc-pl",
-  "revision": "0.9.0",
+  "revision": "0.53.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
@@ -17,16 +17,51 @@
   "allowUnreviewedPublication": true,
   "approval": {
     "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
-    "approvedAt": "2026-12-20",
-    "decisionId": "BCC-BACKFILL-2026-12-20"
+    "approvedAt": "2026-12-22",
+    "decisionId": "BCC-2026-12-22-ISA10-ISA19"
   },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-20",
-  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/13/). Status recenzji: pending.",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/izajasza/13/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
   "pericopes": [
     {
-      "title": "Brzemię Babilonu i dzień PANA",
+      "title": "Wyrocznia o Babilonie",
       "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Sztandar na gołej górze",
+      "startVerse": 2,
+      "endVerse": 5
+    },
+    {
+      "title": "Bliski dzień PANA",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Dzień PANA nadchodzi",
+      "startVerse": 9,
+      "endVerse": 10
+    },
+    {
+      "title": "Nawiedzę świat za zło",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Jak spłoszona gazela",
+      "startVerse": 14,
+      "endVerse": 16
+    },
+    {
+      "title": "Medowie przeciw nim",
+      "startVerse": 17,
+      "endVerse": 18
+    },
+    {
+      "title": "Babilon jak Sodoma i Gomora",
+      "startVerse": 19,
       "endVerse": 22
     }
   ],
@@ -34,7 +69,7 @@
     {
       "id": "ISA.13.1",
       "number": 1,
-      "text": "Brzemię Babilonu, które widział Izajasz, syn Amosa.",
+      "text": "Wyrocznia o Babilonie, którą widział Izajasz, syn Amoca.",
       "sourceRefs": [
         "orig.ISA.13.1"
       ]
@@ -42,7 +77,7 @@
     {
       "id": "ISA.13.2",
       "number": 2,
-      "text": "Na gołej górze podnieście sztandar, wołajcie do nich, machajcie ręką, aby weszli w bramy książąt.",
+      "text": "Na gołej górze wznieście sztandar, podnieście głos do nich, machajcie ręką, aby weszli w bramy dostojników.",
       "sourceRefs": [
         "orig.ISA.13.2"
       ]
@@ -50,7 +85,7 @@
     {
       "id": "ISA.13.3",
       "number": 3,
-      "text": "Ja rozkazałem moim poświęconym, wezwałem też moich bohaterów do wykonania mojego gniewu, radujących się moją wielkością.",
+      "text": "Ja rozkazałem moim poświęconym, wezwałem też moich mocarzy dla mojego gniewu, radujących się moją wzniosłością.",
       "sourceRefs": [
         "orig.ISA.13.3"
       ]
@@ -58,7 +93,7 @@
     {
       "id": "ISA.13.4",
       "number": 4,
-      "text": "Głos wrzawy na górach, jakby licznego ludu; głos zgiełku królestw narodów zgromadzonych. PAN Zastępów robi przegląd wojska do bitwy.",
+      "text": "Głos zgiełku na górach, jakby licznego ludu; głos wrzawy królestw narodów zgromadzonych: PAN Zastępów przegląda zastęp wojenny.",
       "sourceRefs": [
         "orig.ISA.13.4"
       ]
@@ -66,7 +101,7 @@
     {
       "id": "ISA.13.5",
       "number": 5,
-      "text": "Przychodzą z dalekiej ziemi, z krańca nieba, PAN i narzędzia Jego gniewu, aby zniszczyć całą ziemię.",
+      "text": "Przychodzą z dalekiej ziemi, z krańca nieba: PAN i narzędzia Jego oburzenia, aby zniszczyć całą ziemię.",
       "sourceRefs": [
         "orig.ISA.13.5"
       ]
@@ -74,7 +109,7 @@
     {
       "id": "ISA.13.6",
       "number": 6,
-      "text": "Zawyjcie, bo bliski jest dzień PANA; przyjdzie jak zniszczenie od Wszechmogącego.",
+      "text": "Zawódźcie, bo bliski jest dzień PANA; jak spustoszenie od Wszechmocnego przyjdzie.",
       "sourceRefs": [
         "orig.ISA.13.6"
       ]
@@ -82,7 +117,7 @@
     {
       "id": "ISA.13.7",
       "number": 7,
-      "text": "Dlatego wszystkie ręce opadną, a każde ludzkie serce stopnieje.",
+      "text": "Dlatego wszystkie ręce opadną, a każde serce ludzkie stopnieje.",
       "sourceRefs": [
         "orig.ISA.13.7"
       ]
@@ -90,7 +125,7 @@
     {
       "id": "ISA.13.8",
       "number": 8,
-      "text": "Przerażą się; ogarną ich bóle i cierpienia, będą się wić jak rodząca; będą patrzeć na siebie ze zdumieniem, ich twarze będą jak płomienie.",
+      "text": "I będą przerażeni; bóle i skurcze ich chwycą, jak rodząca będą się wić; każdy zdumieje się nad swoim bliźnim, ich twarze — twarze płomieni.",
       "sourceRefs": [
         "orig.ISA.13.8"
       ]
@@ -98,7 +133,7 @@
     {
       "id": "ISA.13.9",
       "number": 9,
-      "text": "Oto nadchodzi dzień PANA, okrutny, z gniewem i żarem złości, aby ziemię uczynić pustkowiem i wytępić z niej grzeszników.",
+      "text": "Oto dzień PANA nadchodzi, okrutny, z gniewem i żarem gniewu, aby ziemię uczynić pustkowiem, a jej grzeszników wytracić z niej.",
       "sourceRefs": [
         "orig.ISA.13.9"
       ]
@@ -106,7 +141,7 @@
     {
       "id": "ISA.13.10",
       "number": 10,
-      "text": "Gwiazdy nieba i ich konstelacje nie dadzą światła; słońce zaćmi się przy wschodzie, a księżyc nie zaświeci.",
+      "text": "Bo gwiazdy nieba i ich konstelacje nie będą świecić swoim światłem; słońce zaćmi się przy swoim wschodzie, a księżyc nie rozjaśni swojego światła.",
       "sourceRefs": [
         "orig.ISA.13.10"
       ]
@@ -114,7 +149,7 @@
     {
       "id": "ISA.13.11",
       "number": 11,
-      "text": "Ukarzę świat za zło i bezbożnych za ich winę; położę kres pysze zuchwałych i poniżę dumę okrutników.",
+      "text": "I nawiedzę świat za zło, a bezbożnych za ich winę; i ukrócę pychę zuchwałych, a wyniosłość okrutników poniżę.",
       "sourceRefs": [
         "orig.ISA.13.11"
       ]
@@ -122,7 +157,7 @@
     {
       "id": "ISA.13.12",
       "number": 12,
-      "text": "Uczynię człowieka rzadszym niż czyste złoto, a ludzi niż złoto z Ofiru.",
+      "text": "Uczynię człowieka rzadszym niż szczere złoto, a ludzi niż złoto Ofiru.",
       "sourceRefs": [
         "orig.ISA.13.12"
       ]
@@ -130,7 +165,7 @@
     {
       "id": "ISA.13.13",
       "number": 13,
-      "text": "Dlatego poruszę niebo, a ziemia wstrząśnie się ze swego miejsca od gniewu PANA Zastępów w dniu żaru Jego złości.",
+      "text": "Dlatego wstrząsnę niebem, a ziemia poruszy się ze swojego miejsca przez gniew PANA Zastępów i w dniu żaru Jego gniewu.",
       "sourceRefs": [
         "orig.ISA.13.13"
       ]
@@ -138,7 +173,7 @@
     {
       "id": "ISA.13.14",
       "number": 14,
-      "text": "Będzie jak spłoszona gazela i jak owce, których nikt nie zbiera; każdy zwróci się do swego ludu i każdy ucieknie do swojej ziemi.",
+      "text": "I będzie jak spłoszona gazela i jak owce, których nikt nie zbiera; każdy zwróci się do swojego ludu i każdy ucieknie do swojej ziemi.",
       "sourceRefs": [
         "orig.ISA.13.14"
       ]
@@ -146,7 +181,7 @@
     {
       "id": "ISA.13.15",
       "number": 15,
-      "text": "Ktokolwiek zostanie znaleziony, będzie przebity, a ktokolwiek zostanie schwytany, padnie od miecza.",
+      "text": "Każdy, kto się znajdzie, zostanie przebity, a każdy schwytany padnie od miecza.",
       "sourceRefs": [
         "orig.ISA.13.15"
       ]
@@ -154,7 +189,7 @@
     {
       "id": "ISA.13.16",
       "number": 16,
-      "text": "Ich niemowlęta będą roztrzaskane na ich oczach, ich domy splądrowane, a ich żony zgwałcone.",
+      "text": "A ich niemowlęta zostaną roztrzaskane na ich oczach, ich domy splądrowane, a ich żony zgwałcone.",
       "sourceRefs": [
         "orig.ISA.13.16"
       ]
@@ -162,7 +197,7 @@
     {
       "id": "ISA.13.17",
       "number": 17,
-      "text": "Oto pobudzę przeciw nim Medów, którzy nie cenią srebra i nie pożądają złota.",
+      "text": "Oto pobudzę przeciw nim Medów, którzy nie cenią srebra i w złocie nie mają upodobania.",
       "sourceRefs": [
         "orig.ISA.13.17"
       ]
@@ -170,7 +205,7 @@
     {
       "id": "ISA.13.18",
       "number": 18,
-      "text": "Ich łuki roztrzaskają młodzieńców, nie zlitują się nad owocem łona, ich oko nie oszczędzi dzieci.",
+      "text": "A łuki roztrzaskają młodzieńców, i nie zlitują się nad owocem łona; nad dziećmi nie ulituje się ich oko.",
       "sourceRefs": [
         "orig.ISA.13.18"
       ]
@@ -178,7 +213,7 @@
     {
       "id": "ISA.13.19",
       "number": 19,
-      "text": "Babilon, ozdoba królestw, chwała dumy Chaldejczyków, stanie się jak Sodoma i Gomora, gdy Bóg je obalił.",
+      "text": "I Babilon, ozdoba królestw, chwała pychy Chaldejczyków, stanie się jak Sodoma i Gomora, które Bóg wywrócił.",
       "sourceRefs": [
         "orig.ISA.13.19"
       ]
@@ -186,7 +221,7 @@
     {
       "id": "ISA.13.20",
       "number": 20,
-      "text": "Nigdy nie będzie zamieszkany, nie będzie zaludniony z pokolenia na pokolenie; Arab nie rozbije tam namiotu, pasterze nie będą tam kłaść stad.",
+      "text": "Nie będzie zamieszkany na zawsze i nie będzie zaludniony z pokolenia na pokolenie; i Arab nie rozbije tam namiotu, a pasterze nie położą tam swoich stad.",
       "sourceRefs": [
         "orig.ISA.13.20"
       ]
@@ -194,7 +229,7 @@
     {
       "id": "ISA.13.21",
       "number": 21,
-      "text": "Będą tam leżeć zwierzęta pustyni, domy napełnią się wyjącymi stworzeniami; zamieszkają tam strusie, a kozły będą tam skakać.",
+      "text": "Lecz będą tam leżeć dzikie zwierzęta pustyni, a ich domy napełnią się puchaczami; i zamieszkają tam strusie, a kozły będą tam skakać.",
       "sourceRefs": [
         "orig.ISA.13.21"
       ]
@@ -202,7 +237,7 @@
     {
       "id": "ISA.13.22",
       "number": 22,
-      "text": "Szakale będą wyć w jego pałacach, a hieny w pałacach rozkoszy. Jego czas jest bliski, a jego dni nie będą przedłużone.",
+      "text": "A szakale będą wyć w jego pałacach, a hieny w pałacach rozkoszy; i bliski jest czas jej nadejścia, a jej dni nie będą przedłużone.",
       "sourceRefs": [
         "orig.ISA.13.22"
       ]
@@ -212,126 +247,126 @@
     {
       "id": "orig.ISA.13.1",
       "verseNumber": 1,
-      "text": "מַשָּׂא בָּבֶל אֲשֶׁר חָזָה יְשַׁעְיָהוּ בֶּן אָמֽוֹץ ׃ Lematy: מַשָּׂא (4853); בָּבֶל (894); אֲשֶׁר (834); חָזָה (2372); יְשַׁעְיָהוּ (3470); בֶּן (1121); אָמֽוֹץ (531)."
+      "text": "מַשָּׂ֖א בָּבֶ֑ל אֲשֶׁ֣ר חָזָ֔ה יְשַׁעְיָ֖הוּ בֶּן־אָמֽוֹץ ׃ Lematy: מַשָּׂ֖א (4853 b); בָּבֶ֑ל (894); אֲשֶׁ֣ר (834 a); חָזָ֔ה (2372); יְשַׁעְיָ֖הוּ (3470 a); בֶּן (1121 a); אָמֽוֹץ (531)."
     },
     {
       "id": "orig.ISA.13.2",
       "verseNumber": 2,
-      "text": "עַל הַר נִשְׁפֶּה שְֽׂאוּ נֵס הָרִימוּ קוֹל לָהֶם הָנִיפוּ יָד וְיָבֹאוּ פִּתְחֵי נְדִיבִֽים ׃ Lematy: עַל (5921); הַר (2022); נִשְׁפֶּה (8192); שְֽׂאוּ (5375); נֵס (5251); הָרִימוּ (7311); קוֹל (6963); הָנִיפוּ (5130); יָד (3027); וְיָבֹאוּ (935); פִּתְחֵי (6607); נְדִיבִֽים (5081)."
+      "text": "עַ֤ל הַר־נִשְׁפֶּה֙ שְֽׂאוּ־נֵ֔ס הָרִ֥ימוּ ק֖וֹל לָהֶ֑ם הָנִ֣יפוּ יָ֔ד וְיָבֹ֖אוּ פִּתְחֵ֥י נְדִיבִֽים ׃ Lematy: עַ֤ל (5921 a); הַר (2022); נִשְׁפֶּה֙ (8192); שְֽׂאוּ (5375); נֵ֔ס (5251); הָרִ֥ימוּ (7311 a); ק֖וֹל (6963 a); לָהֶ֑ם (l); הָנִ֣יפוּ (5130 b); יָ֔ד (3027); וְיָבֹ֖אוּ (c/935); פִּתְחֵ֥י (6607); נְדִיבִֽים (5081)."
     },
     {
       "id": "orig.ISA.13.3",
       "verseNumber": 3,
-      "text": "אֲנִי צִוֵּיתִי לִמְקֻדָּשָׁי גַּם קָרָאתִי גִבּוֹרַי לְאַפִּי עַלִּיזֵי גַּאֲוָתִֽי ׃ Lematy: אֲנִי (589); צִוֵּיתִי (6680); לִמְקֻדָּשָׁי (6942); גַּם (1571); קָרָאתִי (7121); גִבּוֹרַי (1368); לְאַפִּי (639); עַלִּיזֵי (5947); גַּאֲוָתִֽי (1346)."
+      "text": "אֲנִ֥י צִוֵּ֖יתִי לִמְקֻדָּשָׁ֑י גַּ֣ם קָרָ֤אתִי גִבּוֹרַי֙ לְאַפִּ֔י עַלִּיזֵ֖י גַּאֲוָתִֽי ׃ Lematy: אֲנִ֥י (589); צִוֵּ֖יתִי (6680); לִמְקֻדָּשָׁ֑י (l/6942); גַּ֣ם (1571); קָרָ֤אתִי (7121); גִבּוֹרַי֙ (1368); לְאַפִּ֔י (l/639); עַלִּיזֵ֖י (5947); גַּאֲוָתִֽי (1346)."
     },
     {
       "id": "orig.ISA.13.4",
       "verseNumber": 4,
-      "text": "קוֹל הָמוֹן בֶּֽהָרִים דְּמוּת עַם רָב קוֹל שְׁאוֹן מַמְלְכוֹת גּוֹיִם נֶֽאֱסָפִים יְהוָה צְבָאוֹת מְפַקֵּד צְבָא מִלְחָמָֽה ׃ Lematy: קוֹל (6963); הָמוֹן (1995); בֶּֽהָרִים (2022); דְּמוּת (1823); עַם (5971); רָב (7227); קוֹל (6963); שְׁאוֹן (7588); מַמְלְכוֹת (4467); גּוֹיִם (1471); נֶֽאֱסָפִים (622); יְהוָה (3068); צְבָאוֹת (6635); מְפַקֵּד (6485); צְבָא (6635); מִלְחָמָֽה (4421)."
+      "text": "ק֥וֹל הָמ֛וֹן בֶּֽהָרִ֖ים דְּמ֣וּת עַם־רָ֑ב ק֠וֹל שְׁא֞וֹן מַמְלְכ֤וֹת גּוֹיִם֙ נֶֽאֱסָפִ֔ים יְהוָ֣ה צְבָא֔וֹת מְפַקֵּ֖ד צְבָ֥א מִלְחָמָֽה ׃ Lematy: ק֥וֹל (6963 a); הָמ֛וֹן (1995 a); בֶּֽהָרִ֖ים (b/2022); דְּמ֣וּת (1823); עַם (5971 a); רָ֑ב (7227 a); ק֠וֹל (6963 a); שְׁא֞וֹן (7588); מַמְלְכ֤וֹת (4467); גּוֹיִם֙ (1471 a); נֶֽאֱסָפִ֔ים (622); יְהוָ֣ה (3068); צְבָא֔וֹת (6635 b); מְפַקֵּ֖ד (6485 a); צְבָ֥א (6635 a); מִלְחָמָֽה (4421)."
     },
     {
       "id": "orig.ISA.13.5",
       "verseNumber": 5,
-      "text": "בָּאִים מֵאֶרֶץ מֶרְחָק מִקְצֵה הַשָּׁמָיִם יְהוָה וּכְלֵי זַעְמוֹ לְחַבֵּל כָּל הָאָֽרֶץ ׃ Lematy: בָּאִים (935); מֵאֶרֶץ (776); מֶרְחָק (4801); מִקְצֵה (7097); הַשָּׁמָיִם (8064); יְהוָה (3068); וּכְלֵי (3627); זַעְמוֹ (2195); לְחַבֵּל (2254); כָּל (3605); הָאָֽרֶץ (776)."
+      "text": "בָּאִ֛ים מֵאֶ֥רֶץ מֶרְחָ֖ק מִקְצֵ֣ה הַשָּׁמָ֑יִם יְהוָה֙ וּכְלֵ֣י זַעְמ֔וֹ לְחַבֵּ֖ל כָּל־הָאָֽרֶץ ׃ Lematy: בָּאִ֛ים (935); מֵאֶ֥רֶץ (m/776); מֶרְחָ֖ק (4801); מִקְצֵ֣ה (m/7097 a); הַשָּׁמָ֑יִם (d/8064); יְהוָה֙ (3068); וּכְלֵ֣י (c/3627); זַעְמ֔וֹ (2195); לְחַבֵּ֖ל (l/2254 b); כָּל (3605); הָאָֽרֶץ (d/776)."
     },
     {
       "id": "orig.ISA.13.6",
       "verseNumber": 6,
-      "text": "הֵילִילוּ כִּי קָרוֹב יוֹם יְהוָה כְּשֹׁד מִשַּׁדַּי יָבֽוֹא ׃ Lematy: הֵילִילוּ (3213); כִּי (3588); קָרוֹב (7138); יוֹם (3117); יְהוָה (3068); כְּשֹׁד (7701); מִשַּׁדַּי (7706); יָבֽוֹא (935)."
+      "text": "הֵילִ֕ילוּ כִּ֥י קָר֖וֹב י֣וֹם יְהוָ֑ה כְּשֹׁ֖ד מִשַּׁדַּ֥י יָבֽוֹא ׃ Lematy: הֵילִ֕ילוּ (3213); כִּ֥י (3588 a); קָר֖וֹב (7138); י֣וֹם (3117); יְהוָ֑ה (3068); כְּשֹׁ֖ד (k/7701); מִשַּׁדַּ֥י (m/7706); יָבֽוֹא (935)."
     },
     {
       "id": "orig.ISA.13.7",
       "verseNumber": 7,
-      "text": "עַל כֵּן כָּל יָדַיִם תִּרְפֶּינָה וְכָל לְבַב אֱנוֹשׁ יִמָּס ׃ Lematy: עַל (5921); כֵּן (3651); כָּל (3605); יָדַיִם (3027); תִּרְפֶּינָה (7503); וְכָל (3605); לְבַב (3824); אֱנוֹשׁ (582); יִמָּס (4549)."
+      "text": "עַל־כֵּ֖ן כָּל־יָדַ֣יִם תִּרְפֶּ֑ינָה וְכָל־לְבַ֥ב אֱנ֖וֹשׁ יִמָּס ׃ Lematy: עַל (5921 a); כֵּ֖ן (3651 c); כָּל (3605); יָדַ֣יִם (3027); תִּרְפֶּ֑ינָה (7503); וְכָל (c/3605); לְבַ֥ב (3824); אֱנ֖וֹשׁ (582); יִמָּס (4549)."
     },
     {
       "id": "orig.ISA.13.8",
       "verseNumber": 8,
-      "text": "וְֽנִבְהָלוּ צִירִים וַֽחֲבָלִים יֹֽאחֵזוּן כַּיּוֹלֵדָה יְחִילוּן אִישׁ אֶל רֵעֵהוּ יִתְמָהוּ פְּנֵי לְהָבִים פְּנֵיהֶֽם ׃ Lematy: וְֽנִבְהָלוּ (926); צִירִים (6735); וַֽחֲבָלִים (2256); יֹֽאחֵזוּן (270); כַּיּוֹלֵדָה (3205); יְחִילוּן (2342); אִישׁ (376); אֶל (413); רֵעֵהוּ (7453); יִתְמָהוּ (8539); פְּנֵי (6440); לְהָבִים (3851); פְּנֵיהֶֽם (6440)."
+      "text": "וְֽנִבְהָ֓לוּ ׀ צִירִ֤ים וַֽחֲבָלִים֙ יֹֽאחֵז֔וּן כַּיּוֹלֵדָ֖ה יְחִיל֑וּן אִ֤ישׁ אֶל־רֵעֵ֨הוּ֙ יִתְמָ֔הוּ פְּנֵ֥י לְהָבִ֖ים פְּנֵיהֶֽם ׃ Lematy: וְֽנִבְהָ֓לוּ (c/926); צִירִ֤ים (6735 c); וַֽחֲבָלִים֙ (c/2256 b); יֹֽאחֵז֔וּן (270); כַּיּוֹלֵדָ֖ה (k/3205); יְחִיל֑וּן (2342 a); אִ֤ישׁ (376); אֶל (413); רֵעֵ֨הוּ֙ (7453); יִתְמָ֔הוּ (8539); פְּנֵ֥י (6440); לְהָבִ֖ים (3851); פְּנֵיהֶֽם (6440)."
     },
     {
       "id": "orig.ISA.13.9",
       "verseNumber": 9,
-      "text": "הִנֵּה יוֹם יְהוָה בָּא אַכְזָרִי וְעֶבְרָה וַחֲרוֹן אָף לָשׂוּם הָאָרֶץ לְשַׁמָּה וְחַטָּאֶיהָ יַשְׁמִיד מִמֶּֽנָּה ׃ Lematy: הִנֵּה (2009); יוֹם (3117); יְהוָה (3068); בָּא (935); אַכְזָרִי (394); וְעֶבְרָה (5678); וַחֲרוֹן (2740); אָף (639); לָשׂוּם (7760); הָאָרֶץ (776); לְשַׁמָּה (8047); וְחַטָּאֶיהָ (2400); יַשְׁמִיד (8045); מִמֶּֽנָּה (4480)."
+      "text": "הִנֵּ֤ה יוֹם־יְהוָה֙ בָּ֔א אַכְזָרִ֥י וְעֶבְרָ֖ה וַחֲר֣וֹן אָ֑ף לָשׂ֤וּם הָאָ֨רֶץ֙ לְשַׁמָּ֔ה וְחַטָּאֶ֖יהָ יַשְׁמִ֥יד מִמֶּֽנָּה ׃ Lematy: הִנֵּ֤ה (2009); יוֹם (3117); יְהוָה֙ (3068); בָּ֔א (935); אַכְזָרִ֥י (394); וְעֶבְרָ֖ה (c/5678); וַחֲר֣וֹן (c/2740); אָ֑ף (639); לָשׂ֤וּם (l/7760 a); הָאָ֨רֶץ֙ (d/776); לְשַׁמָּ֔ה (l/8047); וְחַטָּאֶ֖יהָ (c/2400); יַשְׁמִ֥יד (8045); מִמֶּֽנָּה (4480 a)."
     },
     {
       "id": "orig.ISA.13.10",
       "verseNumber": 10,
-      "text": "כִּֽי כוֹכְבֵי הַשָּׁמַיִם וּכְסִילֵיהֶם לֹא יָהֵלּוּ אוֹרָם חָשַׁךְ הַשֶּׁמֶשׁ בְּצֵאתוֹ וְיָרֵחַ לֹֽא יַגִּיהַ אוֹרֽוֹ ׃ Lematy: כִּֽי (3588); כוֹכְבֵי (3556); הַשָּׁמַיִם (8064); וּכְסִילֵיהֶם (3685); לֹא (3808); יָהֵלּוּ (1984); אוֹרָם (216); חָשַׁךְ (2821); הַשֶּׁמֶשׁ (8121); בְּצֵאתוֹ (3318); וְיָרֵחַ (3394); לֹֽא (3808); יַגִּיהַ (5050); אוֹרֽוֹ (216)."
+      "text": "כִּֽי־כוֹכְבֵ֤י הַשָּׁמַ֨יִם֙ וּכְסִ֣ילֵיהֶ֔ם לֹ֥א יָהֵ֖לּוּ אוֹרָ֑ם חָשַׁ֤ךְ הַשֶּׁ֨מֶשׁ֙ בְּצֵאת֔וֹ וְיָרֵ֖חַ לֹֽא־יַגִּ֥יהַ אוֹרֽוֹ ׃ Lematy: כִּֽי (3588 a); כוֹכְבֵ֤י (3556); הַשָּׁמַ֨יִם֙ (d/8064); וּכְסִ֣ילֵיהֶ֔ם (c/3685); לֹ֥א (3808); יָהֵ֖לּוּ (1984 a); אוֹרָ֑ם (216); חָשַׁ֤ךְ (2821); הַשֶּׁ֨מֶשׁ֙ (d/8121); בְּצֵאת֔וֹ (b/3318); וְיָרֵ֖חַ (c/3394); לֹֽא (3808); יַגִּ֥יהַ (5050); אוֹרֽוֹ (216)."
     },
     {
       "id": "orig.ISA.13.11",
       "verseNumber": 11,
-      "text": "וּפָקַדְתִּי עַל תֵּבֵל רָעָה וְעַל רְשָׁעִים עֲוֺנָם וְהִשְׁבַּתִּי גְּאוֹן זֵדִים וְגַאֲוַת עָרִיצִים אַשְׁפִּֽיל ׃ Lematy: וּפָקַדְתִּי (6485); עַל (5921); תֵּבֵל (8398); רָעָה (7451); וְעַל (5921); רְשָׁעִים (7563); עֲוֺנָם (5771); וְהִשְׁבַּתִּי (7673); גְּאוֹן (1347); זֵדִים (2086); וְגַאֲוַת (1346); עָרִיצִים (6184); אַשְׁפִּֽיל (8213)."
+      "text": "וּפָקַדְתִּ֤י עַל־תֵּבֵל֙ רָעָ֔ה וְעַל־רְשָׁעִ֖ים עֲוֺנָ֑ם וְהִשְׁבַּתִּי֙ גְּא֣וֹן זֵדִ֔ים וְגַאֲוַ֥ת עָרִיצִ֖ים אַשְׁפִּֽיל ׃ Lematy: וּפָקַדְתִּ֤י (c/6485 a); עַל (5921 a); תֵּבֵל֙ (8398); רָעָ֔ה (7451 c); וְעַל (c/5921 a); רְשָׁעִ֖ים (7563); עֲוֺנָ֑ם (5771); וְהִשְׁבַּתִּי֙ (c/7673 a); גְּא֣וֹן (1347); זֵדִ֔ים (2086); וְגַאֲוַ֥ת (c/1346); עָרִיצִ֖ים (6184); אַשְׁפִּֽיל (8213)."
     },
     {
       "id": "orig.ISA.13.12",
       "verseNumber": 12,
-      "text": "אוֹקִיר אֱנוֹשׁ מִפָּז וְאָדָם מִכֶּתֶם אוֹפִֽיר ׃ Lematy: אוֹקִיר (3365); אֱנוֹשׁ (582); מִפָּז (6337); וְאָדָם (120); מִכֶּתֶם (3800); אוֹפִֽיר (211)."
+      "text": "אוֹקִ֥יר אֱנ֖וֹשׁ מִפָּ֑ז וְאָדָ֖ם מִכֶּ֥תֶם אוֹפִֽיר ׃ Lematy: אוֹקִ֥יר (3365); אֱנ֖וֹשׁ (582); מִפָּ֑ז (m/6337); וְאָדָ֖ם (c/120); מִכֶּ֥תֶם (m/3800); אוֹפִֽיר (211)."
     },
     {
       "id": "orig.ISA.13.13",
       "verseNumber": 13,
-      "text": "עַל כֵּן שָׁמַיִם אַרְגִּיז וְתִרְעַשׁ הָאָרֶץ מִמְּקוֹמָהּ בְּעֶבְרַת יְהוָה צְבָאוֹת וּבְיוֹם חֲרוֹן אַפּֽוֹ ׃ Lematy: עַל (5921); כֵּן (3651); שָׁמַיִם (8064); אַרְגִּיז (7264); וְתִרְעַשׁ (7493); הָאָרֶץ (776); מִמְּקוֹמָהּ (4725); בְּעֶבְרַת (5678); יְהוָה (3068); צְבָאוֹת (6635); וּבְיוֹם (3117); חֲרוֹן (2740); אַפּֽוֹ (639)."
+      "text": "עַל־כֵּן֙ שָׁמַ֣יִם אַרְגִּ֔יז וְתִרְעַ֥שׁ הָאָ֖רֶץ מִמְּקוֹמָ֑הּ בְּעֶבְרַת֙ יְהוָ֣ה צְבָא֔וֹת וּבְי֖וֹם חֲר֥וֹן אַפּֽוֹ ׃ Lematy: עַל (5921 a); כֵּן֙ (3651 c); שָׁמַ֣יִם (8064); אַרְגִּ֔יז (7264); וְתִרְעַ֥שׁ (c/7493); הָאָ֖רֶץ (d/776); מִמְּקוֹמָ֑הּ (m/4725); בְּעֶבְרַת֙ (b/5678); יְהוָ֣ה (3068); צְבָא֔וֹת (6635 b); וּבְי֖וֹם (c/b/3117); חֲר֥וֹן (2740); אַפּֽוֹ (639)."
     },
     {
       "id": "orig.ISA.13.14",
       "verseNumber": 14,
-      "text": "וְהָיָה כִּצְבִי מֻדָּח וּכְצֹאן וְאֵין מְקַבֵּץ אִישׁ אֶל עַמּוֹ יִפְנוּ וְאִישׁ אֶל אַרְצוֹ יָנֽוּסוּ ׃ Lematy: וְהָיָה (1961); כִּצְבִי (6643); מֻדָּח (5080); וּכְצֹאן (6629); וְאֵין (369); מְקַבֵּץ (6908); אִישׁ (376); אֶל (413); עַמּוֹ (5971); יִפְנוּ (6437); וְאִישׁ (376); אֶל (413); אַרְצוֹ (776); יָנֽוּסוּ (5127)."
+      "text": "וְהָיָה֙ כִּצְבִ֣י מֻדָּ֔ח וּכְצֹ֖אן וְאֵ֣ין מְקַבֵּ֑ץ אִ֤ישׁ אֶל־עַמּוֹ֙ יִפְנ֔וּ וְאִ֥ישׁ אֶל־אַרְצ֖וֹ יָנֽוּסוּ ׃ Lematy: וְהָיָה֙ (c/1961); כִּצְבִ֣י (k/6643 b); מֻדָּ֔ח (5080); וּכְצֹ֖אן (c/k/6629); וְאֵ֣ין (c/369); מְקַבֵּ֑ץ (6908); אִ֤ישׁ (376); אֶל (413); עַמּוֹ֙ (5971 a); יִפְנ֔וּ (6437); וְאִ֥ישׁ (c/376); אֶל (413); אַרְצ֖וֹ (776); יָנֽוּסוּ (5127)."
     },
     {
       "id": "orig.ISA.13.15",
       "verseNumber": 15,
-      "text": "כָּל הַנִּמְצָא יִדָּקֵר וְכָל הַנִּסְפֶּה יִפּוֹל בֶּחָֽרֶב ׃ Lematy: כָּל (3605); הַנִּמְצָא (4672); יִדָּקֵר (1856); וְכָל (3605); הַנִּסְפֶּה (5595); יִפּוֹל (5307); בֶּחָֽרֶב (2719)."
+      "text": "כָּל־הַנִּמְצָ֖א יִדָּקֵ֑ר וְכָל־הַנִּסְפֶּ֖ה יִפּ֥וֹל בֶּחָֽרֶב ׃ Lematy: כָּל (3605); הַנִּמְצָ֖א (d/4672); יִדָּקֵ֑ר (1856); וְכָל (c/3605); הַנִּסְפֶּ֖ה (d/5595); יִפּ֥וֹל (5307); בֶּחָֽרֶב (b/2719)."
     },
     {
       "id": "orig.ISA.13.16",
       "verseNumber": 16,
-      "text": "וְעֹלְלֵיהֶם יְרֻטְּשׁוּ לְעֵֽינֵיהֶם יִשַּׁסּוּ בָּֽתֵּיהֶם וּנְשֵׁיהֶם תשגלנה תִּשָּׁכַֽבְנָה ׃ Lematy: וְעֹלְלֵיהֶם (5768); יְרֻטְּשׁוּ (7376); לְעֵֽינֵיהֶם (5869); יִשַּׁסּוּ (8155); בָּֽתֵּיהֶם (1004); וּנְשֵׁיהֶם (802); תשגלנה (7693); תִּשָּׁכַֽבְנָה (7901)."
+      "text": "וְעֹלְלֵיהֶ֥ם יְרֻטְּשׁ֖וּ לְעֵֽינֵיהֶ֑ם יִשַּׁ֨סּוּ֙ בָּֽתֵּיהֶ֔ם וּנְשֵׁיהֶ֖ם [ketiw: תשגלנה] תִּשָּׁכַֽבְנָה ׃ Lematy: וְעֹלְלֵיהֶ֥ם (c/5768); יְרֻטְּשׁ֖וּ (7376); לְעֵֽינֵיהֶ֑ם (l/5869 a); יִשַּׁ֨סּוּ֙ (8155); בָּֽתֵּיהֶ֔ם (1004 b); וּנְשֵׁיהֶ֖ם (c/802); תִּשָּׁכַֽבְנָה (7901; ketiw תשגלנה 7693)."
     },
     {
       "id": "orig.ISA.13.17",
       "verseNumber": 17,
-      "text": "הִנְנִי מֵעִיר עֲלֵיהֶם אֶת מָדָי אֲשֶׁר כֶּסֶף לֹא יַחְשֹׁבוּ וְזָהָב לֹא יַחְפְּצוּ בֽוֹ ׃ Lematy: הִנְנִי (2005); מֵעִיר (5782); עֲלֵיהֶם (5921); אֶת (853); מָדָי (4074); אֲשֶׁר (834); כֶּסֶף (3701); לֹא (3808); יַחְשֹׁבוּ (2803); וְזָהָב (2091); לֹא (3808); יַחְפְּצוּ (2654)."
+      "text": "הִנְנִ֛י מֵעִ֥יר עֲלֵיהֶ֖ם אֶת־מָדָ֑י אֲשֶׁר־כֶּ֨סֶף֙ לֹ֣א יַחְשֹׁ֔בוּ וְזָהָ֖ב לֹ֥א יַחְפְּצוּ־בֽוֹ ׃ Lematy: הִנְנִ֛י (2005); מֵעִ֥יר (5782); עֲלֵיהֶ֖ם (5921 a); אֶת (853); מָדָ֑י (4074); אֲשֶׁר (834 a); כֶּ֨סֶף֙ (3701); לֹ֣א (3808); יַחְשֹׁ֔בוּ (2803); וְזָהָ֖ב (c/2091); לֹ֥א (3808); יַחְפְּצוּ (2654 a); בֽוֹ (b)."
     },
     {
       "id": "orig.ISA.13.18",
       "verseNumber": 18,
-      "text": "וּקְשָׁתוֹת נְעָרִים תְּרַטַּשְׁנָה וּפְרִי בֶטֶן לֹא יְרַחֵמוּ עַל בָּנִים לֹֽא תָחוּס עֵינָֽם ׃ Lematy: וּקְשָׁתוֹת (7198); נְעָרִים (5288); תְּרַטַּשְׁנָה (7376); וּפְרִי (6529); בֶטֶן (990); לֹא (3808); יְרַחֵמוּ (7355); עַל (5921); בָּנִים (1121); לֹֽא (3808); תָחוּס (2347); עֵינָֽם (5869)."
+      "text": "וּקְשָׁת֖וֹת נְעָרִ֣ים תְּרַטַּ֑שְׁנָה וּפְרִי־בֶ֨טֶן֙ לֹ֣א יְרַחֵ֔מוּ עַל־בָּנִ֖ים לֹֽא־תָח֥וּס עֵינָֽם ׃ Lematy: וּקְשָׁת֖וֹת (c/7198); נְעָרִ֣ים (5288); תְּרַטַּ֑שְׁנָה (7376); וּפְרִי (c/6529); בֶ֨טֶן֙ (990); לֹ֣א (3808); יְרַחֵ֔מוּ (7355); עַל (5921 a); בָּנִ֖ים (1121 a); לֹֽא (3808); תָח֥וּס (2347); עֵינָֽם (5869 a)."
     },
     {
       "id": "orig.ISA.13.19",
       "verseNumber": 19,
-      "text": "וְהָיְתָה בָבֶל צְבִי מַמְלָכוֹת תִּפְאֶרֶת גְּאוֹן כַּשְׂדִּים כְּמַהְפֵּכַת אֱלֹהִים אֶת סְדֹם וְאֶת עֲמֹרָֽה ׃ Lematy: וְהָיְתָה (1961); בָבֶל (894); צְבִי (6643); מַמְלָכוֹת (4467); תִּפְאֶרֶת (8597); גְּאוֹן (1347); כַּשְׂדִּים (3778); כְּמַהְפֵּכַת (4114); אֱלֹהִים (430); אֶת (853); סְדֹם (5467); וְאֶת (853); עֲמֹרָֽה (6017)."
+      "text": "וְהָיְתָ֤ה בָבֶל֙ צְבִ֣י מַמְלָכ֔וֹת תִּפְאֶ֖רֶת גְּא֣וֹן כַּשְׂדִּ֑ים כְּמַהְפֵּכַ֣ת אֱלֹהִ֔ים אֶת־סְדֹ֖ם וְאֶת־עֲמֹרָֽה ׃ Lematy: וְהָיְתָ֤ה (c/1961); בָבֶל֙ (894); צְבִ֣י (6643 a); מַמְלָכ֔וֹת (4467); תִּפְאֶ֖רֶת (8597); גְּא֣וֹן (1347); כַּשְׂדִּ֑ים (3778); כְּמַהְפֵּכַ֣ת (k/4114); אֱלֹהִ֔ים (430); אֶת (853); סְדֹ֖ם (5467); וְאֶת (c/853); עֲמֹרָֽה (6017)."
     },
     {
       "id": "orig.ISA.13.20",
       "verseNumber": 20,
-      "text": "לֹֽא תֵשֵׁב לָנֶצַח וְלֹא תִשְׁכֹּן עַד דּוֹר וָדוֹר וְלֹֽא יַהֵל שָׁם עֲרָבִי וְרֹעִים לֹא יַרְבִּצוּ שָֽׁם ׃ Lematy: לֹֽא (3808); תֵשֵׁב (3427); לָנֶצַח (5331); וְלֹא (3808); תִשְׁכֹּן (7931); עַד (5704); דּוֹר (1755); וָדוֹר (1755); וְלֹֽא (3808); יַהֵל (167); שָׁם (8033); עֲרָבִי (6163); וְרֹעִים (7462); לֹא (3808); יַרְבִּצוּ (7257); שָֽׁם (8033)."
+      "text": "לֹֽא־תֵשֵׁ֣ב לָנֶ֔צַח וְלֹ֥א תִשְׁכֹּ֖ן עַד־דּ֣וֹר וָד֑וֹר וְלֹֽא־יַהֵ֥ל שָׁם֙ עֲרָבִ֔י וְרֹעִ֖ים לֹא־יַרְבִּ֥צוּ שָֽׁם ׃ Lematy: לֹֽא (3808); תֵשֵׁ֣ב (3427); לָנֶ֔צַח (l/5331); וְלֹ֥א (c/3808); תִשְׁכֹּ֖ן (7931); עַד (5704); דּ֣וֹר (1755); וָד֑וֹר (c/1755); וְלֹֽא (c/3808); יַהֵ֥ל (167); שָׁם֙ (8033); עֲרָבִ֔י (6163 a); וְרֹעִ֖ים (c/7462 b); לֹא (3808); יַרְבִּ֥צוּ (7257); שָֽׁם (8033)."
     },
     {
       "id": "orig.ISA.13.21",
       "verseNumber": 21,
-      "text": "וְרָבְצוּ שָׁם צִיִּים וּמָלְאוּ בָתֵּיהֶם אֹחִים וְשָׁכְנוּ שָׁם בְּנוֹת יַֽעֲנָה וּשְׂעִירִים יְרַקְּדוּ שָֽׁם ׃ Lematy: וְרָבְצוּ (7257); שָׁם (8033); צִיִּים (6728); וּמָלְאוּ (4390); בָתֵּיהֶם (1004); אֹחִים (255); וְשָׁכְנוּ (7931); שָׁם (8033); בְּנוֹת (1323); יַֽעֲנָה (3284); וּשְׂעִירִים (8163); יְרַקְּדוּ (7540); שָֽׁם (8033)."
+      "text": "וְרָבְצוּ־שָׁ֣ם צִיִּ֔ים וּמָלְא֥וּ בָתֵּיהֶ֖ם אֹחִ֑ים וְשָׁ֤כְנוּ שָׁם֙ בְּנ֣וֹת יַֽעֲנָ֔ה וּשְׂעִירִ֖ים יְרַקְּדוּ־שָֽׁם ׃ Lematy: וְרָבְצוּ (c/7257); שָׁ֣ם (8033); צִיִּ֔ים (6728); וּמָלְא֥וּ (c/4390); בָתֵּיהֶ֖ם (1004 b); אֹחִ֑ים (255); וְשָׁ֤כְנוּ (c/7931); שָׁם֙ (8033); בְּנ֣וֹת (1323); יַֽעֲנָ֔ה (3284); וּשְׂעִירִ֖ים (c/8163 c); יְרַקְּדוּ (7540); שָֽׁם (8033)."
     },
     {
       "id": "orig.ISA.13.22",
       "verseNumber": 22,
-      "text": "וְעָנָה אִיִּים בְּאַלְמנוֹתָיו וְתַנִּים בְּהֵיכְלֵי עֹנֶג וְקָרוֹב לָבוֹא עִתָּהּ וְיָמֶיהָ לֹא יִמָּשֵֽׁכוּ ׃ Lematy: וְעָנָה (6030); אִיִּים (338); בְּאַלְמנוֹתָיו (490); וְתַנִּים (8577); בְּהֵיכְלֵי (1964); עֹנֶג (6027); וְקָרוֹב (7138); לָבוֹא (935); עִתָּהּ (6256); וְיָמֶיהָ (3117); לֹא (3808); יִמָּשֵֽׁכוּ (4900)."
+      "text": "וְעָנָ֤ה אִיִּים֙ בְּאַלְמנוֹתָ֔יו וְתַנִּ֖ים בְּהֵ֣יכְלֵי עֹ֑נֶג וְקָר֤וֹב לָבוֹא֙ עִתָּ֔הּ וְיָמֶ֖יהָ לֹ֥א יִמָּשֵֽׁכוּ ׃ Lematy: וְעָנָ֤ה (c/6030 a); אִיִּים֙ (338); בְּאַלְמנוֹתָ֔יו (b/490); וְתַנִּ֖ים (c/8577 a); בְּהֵ֣יכְלֵי (b/1964); עֹ֑נֶג (6027); וְקָר֤וֹב (c/7138); לָבוֹא֙ (l/935); עִתָּ֔הּ (6256); וְיָמֶ֖יהָ (c/3117); לֹ֥א (3808); יִמָּשֵֽׁכוּ (4900)."
     }
   ],
   "studyNotes": [
     {
-      "id": "study.ISA.13.1",
+      "id": "study.ISA.13",
       "title": "Warstwa Głębia",
-      "text": "מַשָּׂא to brzemię/wyrocznia: słowo ciąży nad Babilonem. Dzień PANA dotyka nieba i ziemi: gwiazdy gasną, serce topnieje. Pycha jest celem sądu, a ozdoba królestw kończy jak Sodoma i Gomora. Ostatni obraz to pustkowie: strusie, kozły i szakale w pałacach rozkoszy. Karty decyzji מַשָּׂא (werset pierwszy). A) „brzemię Babilonu” (rekomenduję) czy B) „wyrocznia o Babilonie”? Status: YELLOW. שַׁדַּי (werset szósty). A) „Wszechmogący” (rekomenduję) czy B) „Szaddaj” z objaśnieniem? Status: YELLOW. אֹחִים i אִיִּים (wersety dwudziesty pierwszy i dwudziesty drugi). A) opisowo „wyjące stworzenia” i „szakale” (rekomenduję) czy B) „sowy” i „hieny”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+      "text": "- Porządek rozdziału: wyrocznia o Babilonie widziana przez Izajasza, syna Amoca, sztandar na gołej górze, głos do nich i ręka machająca ku bramom dostojników, poświęceni i mocarze wezwani dla gniewu, zgiełk na górach i wrzawa zgromadzonych królestw narodów przy PANU Zastępów przeglądającym zastęp wojenny, przychodzący z dalekiej ziemi PAN z narzędziami oburzenia, zawodzenie przed bliskim dniem PANA jak spustoszenie od Wszechmocnego, opadłe ręce, stopniałe serce, przerażenie, bóle jak rodzącej i twarze płomieni, dzień PANA okrutny z gniewem i żarem gniewu, ziemia pustkowiem, gwiazdy, słońce i księżyc bez światła, nawiedzenie świata za zło, ukrócona pycha zuchwałych, człowiek rzadszy niż złoto, wstrząśnięte niebo i poruszona ziemia, spłoszona gazela, przebity znaleziony i schwytany padły od miecza, roztrzaskane niemowlęta, splądrowane domy i zgwałcone żony, Medowie nieceniący srebra i złota, łuki bez litości nad owocem łona i dziećmi, Babilon jak Sodoma i Gomora wywrócone przez Boga, niezamieszkany na zawsze, bez Araba i pasterzy, z dzikimi zwierzętami pustyni, puchaczami, strusiami, kozłami, szakalami i hienami w pałacach rozkoszy przy bliskim czasie.\n- משא בבל אשר חזה ישעיהו בן־אמוץ ׃ (werset pierwszy) oddano „Wyrocznia o Babilonie, którą widział Izajasz, syn Amoca.” — karta decyzji.\n- על הר־נשפה שאו־נס הרימו קול להם הניפו יד ויבאו פתחי נדיבים ׃ (werset drugi) oddano „Na gołej górze wznieście sztandar, podnieście głos do nich, machajcie ręką, aby weszli w bramy dostojników.” — karta decyzji.\n- אני צויתי למקדשי גם קראתי גבורי לאפי עליזי גאותי ׃ (werset trzeci) oddano „Ja rozkazałem moim poświęconym, wezwałem też moich mocarzy dla mojego gniewu, radujących się moją wzniosłością.” — karta decyzji.\n- קול המון בהרים דמות עם־רב קול שאון ממלכות גוים נאספים יהוה צבאות מפקד צבא מלחמה ׃ (werset czwarty) oddano „Głos zgiełku na górach, jakby licznego ludu; głos wrzawy królestw narodów zgromadzonych: PAN Zastępów przegląda zastęp wojenny.” — karta decyzji.\n- באים מארץ מרחק מקצה השמים יהוה וכלי זעמו לחבל כל־הארץ ׃ (werset piąty) oddano „Przychodzą z dalekiej ziemi, z krańca nieba: PAN i narzędzia Jego oburzenia, aby zniszczyć całą ziemię.” — karta decyzji.\n- הילילו כי קרוב יום יהוה כשד משדי יבוא ׃ (werset szósty) oddano „Zawódźcie, bo bliski jest dzień PANA; jak spustoszenie od Wszechmocnego przyjdzie.” — karta decyzji.\n- על־כן כל־ידים תרפינה וכל־לבב אנוש ימס ׃ (werset siódmy) oddano „Dlatego wszystkie ręce opadną, a każde serce ludzkie stopnieje.” — karta decyzji.\n- ונבהלו ׀ צירים וחבלים יאחזון כיולדה יחילון איש אל־רעהו יתמהו פני להבים פניהם ׃ (werset ósmy) oddano „I będą przerażeni; bóle i skurcze ich chwycą, jak rodząca będą się wić; każdy zdumieje się nad swoim bliźnim, ich twarze — twarze płomieni.” — karta decyzji.\n- הנה יום־יהוה בא אכזרי ועברה וחרון אף לשום הארץ לשמה וחטאיה ישמיד ממנה ׃ (werset dziewiąty) oddano „Oto dzień PANA nadchodzi, okrutny, z gniewem i żarem gniewu, aby ziemię uczynić pustkowiem, a jej grzeszników wytracić z niej.” — karta decyzji.\n- כי־כוכבי השמים וכסיליהם לא יהלו אורם חשך השמש בצאתו וירח לא־יגיה אורו ׃ (werset dziesiąty) oddano „Bo gwiazdy nieba i ich konstelacje nie będą świecić swoim światłem; słońce zaćmi się przy swoim wschodzie, a księżyc nie rozjaśni swojego światła.” — karta decyzji.\n- ופקדתי על־תבל רעה ועל־רשעים עונם והשבתי גאון זדים וגאות עריצים אשפיל ׃ (werset jedenasty) oddano „I nawiedzę świat za zło, a bezbożnych za ich winę; i ukrócę pychę zuchwałych, a wyniosłość okrutników poniżę.” — karta decyzji.\n- אוקיר אנוש מפז ואדם מכתם אופיר ׃ (werset dwunasty) oddano „Uczynię człowieka rzadszym niż szczere złoto, a ludzi niż złoto Ofiru.” — karta decyzji.\n- על־כן שמים ארגיז ותרעש הארץ ממקומה בעברת יהוה צבאות וביום חרון אפו ׃ (werset trzynasty) oddano „Dlatego wstrząsnę niebem, a ziemia poruszy się ze swojego miejsca przez gniew PANA Zastępów i w dniu żaru Jego gniewu.” — karta decyzji.\n- והיה כצבי מדח וכצאן ואין מקבץ איש אל־עמו יפנו ואיש אל־ארצו ינוסו ׃ (werset czternasty) oddano „I będzie jak spłoszona gazela i jak owce, których nikt nie zbiera; każdy zwróci się do swojego ludu i każdy ucieknie do swojej ziemi.” — karta decyzji.\n- כל־הנמצא ידקר וכל־הנספה יפול בחרב ׃ (werset piętnasty) oddano „Każdy, kto się znajdzie, zostanie przebity, a każdy schwytany padnie od miecza.” — karta decyzji.\n- ועלליהם ירטשו לעיניהם ישסו בתיהם ונשיהם תשכבנה ׃ (werset szesnasty) oddano „A ich niemowlęta zostaną roztrzaskane na ich oczach, ich domy splądrowane, a ich żony zgwałcone.” — karta decyzji.\n- הנני מעיר עליהם את־מדי אשר־כסף לא יחשבו וזהב לא יחפצו־בו ׃ (werset siedemnasty) oddano „Oto pobudzę przeciw nim Medów, którzy nie cenią srebra i w złocie nie mają upodobania.” — karta decyzji.\n- וקשתות נערים תרטשנה ופרי־בטן לא ירחמו על־בנים לא־תחוס עינם ׃ (werset osiemnasty) oddano „A łuki roztrzaskają młodzieńców, i nie zlitują się nad owocem łona; nad dziećmi nie ulituje się ich oko.” — karta decyzji.\n- והיתה בבל צבי ממלכות תפארת גאון כשדים כמהפכת אלהים את־סדם ואת־עמרה ׃ (werset dziewiętnasty) oddano „I Babilon, ozdoba królestw, chwała pychy Chaldejczyków, stanie się jak Sodoma i Gomora, które Bóg wywrócił.” — karta decyzji.\n- לא־תשב לנצח ולא תשכן עד־דור ודור ולא־יהל שם ערבי ורעים לא־ירבצו שם ׃ (werset dwudziesty) oddano „Nie będzie zamieszkany na zawsze i nie będzie zaludniony z pokolenia na pokolenie; i Arab nie rozbije tam namiotu, a pasterze nie położą tam swoich stad.” — karta decyzji.\n- ורבצו־שם ציים ומלאו בתיהם אחים ושכנו שם בנות יענה ושעירים ירקדו־שם ׃ (werset dwudziesty pierwszy) oddano „Lecz będą tam leżeć dzikie zwierzęta pustyni, a ich domy napełnią się puchaczami; i zamieszkają tam strusie, a kozły będą tam skakać.” — karta decyzji.\n- וענה איים באלמנותיו ותנים בהיכלי ענג וקרוב לבוא עתה וימיה לא ימשכו ׃ (werset dwudziesty drugi) oddano „A szakale będą wyć w jego pałacach, a hieny w pałacach rozkoszy; i bliski jest czas jej nadejścia, a jej dni nie będą przedłużone.” — karta decyzji.\n- Imiona własne w polskiej transliteracji: Babilon, Izajasz, Amoc, Ofir, Medowie, Chaldejczycy, Sodoma i Gomora. אָמוֹץ oddano „Amoc”, odrębnie od עָמוֹס („Amos”) — karta decyzji.\n- Imię JHWH (lemat Strong 3068) występuje pięć razy: w wersetach czwartym, piątym, szóstym, dziewiątym i trzynastym — wszędzie oddano je jako PAN, także w złożeniu PAN Zastępów i w zwrocie „dzień PANA”. אֲדֹנָי (lemat Strong 136) nie występuje; הָאָדוֹן nie występuje. שַׁדַּי (lemat Strong 7706) w wersecie szóstym oddano „Wszechmocny” — karta decyzji. אֱלֹהִים (lemat Strong 430) w wersecie dziewiętnastym oddano „Bóg”. חֶסֶד (lemat Strong 2617) nie występuje; אַשְׁרֵי (lemat Strong 835) nie występuje. Zapis ketiw/qere jest jeden: w wersecie szesnastym; Przekład idzie za qere.\n- Zwrot „dzień PANA” wraca w wersetach szóstym i dziewiątym, a „żar gniewu” (חֲרוֹן אָף) w wersetach dziewiątym i trzynastym — w Przekładzie zachowano te same odpowiedniki. Rdzeń פקד stoi w wersecie czwartym („przegląda zastęp wojenny”) i jedenastym („nawiedzę świat za zło”) — karty decyzji.\n- W wersecie szesnastym ketiw תשגלנה (lemat Strong 7693) stoi wobec qere תִּשָּׁכַבְנָה (lemat Strong 7901, „będą położone”); Przekład idzie za qere i oddaje sens wprost jako „zgwałcone”, bez wygładzania przemocy i bez dopisywania treści — karta decyzji.\n- Obrazy zwierząt w wersetach dwudziestym pierwszym i dwudziestym drugim (צִיִּים, אֹחִים, בְּנוֹת יַעֲנָה, שְׂעִירִים, אִיִּים, תַנִּים) są częściowo niejednoznaczne; Przekład wybiera odpowiedniki zwierzęce i zostawia alternatywy kartom decyzji, bez dopisywania doktryny.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Wyrocznia o Babilonie, którą widział I… (werset pierwszy)\nPropozycja: „Wyrocznia o Babilonie, którą widział Izajasz, syn Amoca.” (rekomenduję). Alternatywa: „Brzemię Babilonu, które widział Izajasz, syn Amosa.” Uzasadnienie: משא בבל אשר חזה ישעיהו בן־אמוץ ׃. Status: YELLOW.\n\n### YELLOW 2 — Na gołej górze wznieście sztandar, pod… (werset drugi)\nPropozycja: „Na gołej górze wznieście sztandar, podnieście głos do nich, machajcie ręką, aby weszli w bramy dostojników.” (rekomenduję). Alternatywa: „Na łysej górze podnieście znak, wołajcie do nich głośno, dajcie znak ręką, niech wejdą do bram możnych.” Uzasadnienie: על הר־נשפה שאו־נס הרימו קול להם הניפו יד ויבאו פתחי נדיבים ׃. Status: YELLOW.\n\n### YELLOW 3 — Ja rozkazałem moim poświęconym, wezwał… (werset trzeci)\nPropozycja: „Ja rozkazałem moim poświęconym, wezwałem też moich mocarzy dla mojego gniewu, radujących się moją wzniosłością.” (rekomenduję). Alternatywa: „Ja wydałem rozkaz moim uświęconym, powołałem też moich bohaterów do wykonania mojego gniewu, tych, którzy się radują moją chwałą.” Uzasadnienie: אני צויתי למקדשי גם קראתי גבורי לאפי עליזי גאותי ׃. Status: YELLOW.\n\n### YELLOW 4 — Głos zgiełku na górach, jakby licznego… (werset czwarty)\nPropozycja: „Głos zgiełku na górach, jakby licznego ludu; głos wrzawy królestw narodów zgromadzonych: PAN Zastępów przegląda zastęp wojenny.” (rekomenduję). Alternatywa: „Odgłos tłumu na górach, jakby wielkiego ludu; odgłos wrzawy królestw zgromadzonych narodów: PAN Zastępów powołuje pod broń wojsko do wojny.” Uzasadnienie: קול המון בהרים דמות עם־רב קול שאון ממלכות גוים נאספים יהוה צבאות מפקד צבא מלחמה ׃. Status: YELLOW.\n\n### YELLOW 5 — Przychodzą z dalekiej ziemi, z krańca… (werset piąty)\nPropozycja: „Przychodzą z dalekiej ziemi, z krańca nieba: PAN i narzędzia Jego oburzenia, aby zniszczyć całą ziemię.” (rekomenduję). Alternatywa: „Idą z ziemi dalekiej, od krańców nieba, PAN i narzędzia Jego gniewu, aby spustoszyć całą ziemię.” Uzasadnienie: באים מארץ מרחק מקצה השמים יהוה וכלי זעמו לחבל כל־הארץ ׃. Status: YELLOW.\n\n### YELLOW 6 — Zawódźcie, bo bliski jest dzień PANA;… (werset szósty)\nPropozycja: „Zawódźcie, bo bliski jest dzień PANA; jak spustoszenie od Wszechmocnego przyjdzie.” (rekomenduję). Alternatywa: „Płaczcie, bo bliski jest dzień PANA; przyjdzie jak zniszczenie od Szaddaja.” Uzasadnienie: הילילו כי קרוב יום יהוה כשד משדי יבוא ׃. Status: YELLOW.\n\n### YELLOW 7 — Dlatego wszystkie ręce opadną, a każde… (werset siódmy)\nPropozycja: „Dlatego wszystkie ręce opadną, a każde serce ludzkie stopnieje.” (rekomenduję). Alternatywa: „Dlatego wszystkie ręce osłabną, a każde serce człowiecze rozpłynie się.” Uzasadnienie: על־כן כל־ידים תרפינה וכל־לבב אנוש ימס ׃. Status: YELLOW.\n\n### YELLOW 8 — I będą przerażeni; bóle i skurcze ich… (werset ósmy)\nPropozycja: „I będą przerażeni; bóle i skurcze ich chwycą, jak rodząca będą się wić; każdy zdumieje się nad swoim bliźnim, ich twarze — twarze płomieni.” (rekomenduję). Alternatywa: „I ogarnie ich lęk; bóle porodowe i skurcze ich pochwycą, będą się wić jak rodząca; jeden na drugiego patrzeć będzie zdumiony, twarze ich rozpalone jak płomień.” Uzasadnienie: ונבהלו ׀ צירים וחבלים יאחזון כיולדה יחילון איש אל־רעהו יתמהו פני להבים פניהם ׃. Status: YELLOW.\n\n### YELLOW 9 — Oto dzień PANA nadchodzi, okrutny, z g… (werset dziewiąty)\nPropozycja: „Oto dzień PANA nadchodzi, okrutny, z gniewem i żarem gniewu, aby ziemię uczynić pustkowiem, a jej grzeszników wytracić z niej.” (rekomenduję). Alternatywa: „Oto przychodzi dzień PANA, srogi, z zapalczywością i żarem gniewu, aby ziemię obrócić w pustkowie i wytracić z niej grzeszników.” Uzasadnienie: הנה יום־יהוה בא אכזרי ועברה וחרון אף לשום הארץ לשמה וחטאיה ישמיד ממנה ׃. Status: YELLOW.\n\n### YELLOW 10 — Bo gwiazdy nieba i ich konstelacje nie… (werset dziesiąty)\nPropozycja: „Bo gwiazdy nieba i ich konstelacje nie będą świecić swoim światłem; słońce zaćmi się przy swoim wschodzie, a księżyc nie rozjaśni swojego światła.” (rekomenduję). Alternatywa: „Bo gwiazdy nieba i ich gwiazdozbiory nie dadzą swojego światła; słońce pociemnieje przy wschodzie, a księżyc nie zaświeci swoim blaskiem.” Uzasadnienie: כי־כוכבי השמים וכסיליהם לא יהלו אורם חשך השמש בצאתו וירח לא־יגיה אורו ׃. Status: YELLOW.\n\n### YELLOW 11 — I nawiedzę świat za zło, a bezbożnych… (werset jedenasty)\nPropozycja: „I nawiedzę świat za zło, a bezbożnych za ich winę; i ukrócę pychę zuchwałych, a wyniosłość okrutników poniżę.” (rekomenduję). Alternatywa: „I ukarzę świat za zło, a występnych za ich nieprawość; i położę kres pysze butnych, a hardość tyranów uniżę.” Uzasadnienie: ופקדתי על־תבל רעה ועל־רשעים עונם והשבתי גאון זדים וגאות עריצים אשפיל ׃. Status: YELLOW.\n\n### YELLOW 12 — Uczynię człowieka rzadszym niż szczere… (werset dwunasty)\nPropozycja: „Uczynię człowieka rzadszym niż szczere złoto, a ludzi niż złoto Ofiru.” (rekomenduję). Alternatywa: „Sprawię, że człowiek będzie cenniejszy niż szczere złoto, a ludzie niż złoto z Ofiru.” Uzasadnienie: אוקיר אנוש מפז ואדם מכתם אופיר ׃. Status: YELLOW.\n\n### YELLOW 13 — Dlatego wstrząsnę niebem, a ziemia por… (werset trzynasty)\nPropozycja: „Dlatego wstrząsnę niebem, a ziemia poruszy się ze swojego miejsca przez gniew PANA Zastępów i w dniu żaru Jego gniewu.” (rekomenduję). Alternatywa: „Dlatego poruszę niebo, a ziemia zatrzęsie się w swoich posadach od gniewu PANA Zastępów i w dniu żaru Jego gniewu.” Uzasadnienie: על־כן שמים ארגיז ותרעש הארץ ממקומה בעברת יהוה צבאות וביום חרון אפו ׃. Status: YELLOW.\n\n### YELLOW 14 — I będzie jak spłoszona gazela i jak ow… (werset czternasty)\nPropozycja: „I będzie jak spłoszona gazela i jak owce, których nikt nie zbiera; każdy zwróci się do swojego ludu i każdy ucieknie do swojej ziemi.” (rekomenduję). Alternatywa: „I stanie się jak gazela ścigana i jak trzoda, której nikt nie zgromadza; każdy zwróci się do swojego narodu i każdy ucieknie do swojego kraju.” Uzasadnienie: והיה כצבי מדח וכצאן ואין מקבץ איש אל־עמו יפנו ואיש אל־ארצו ינוסו ׃. Status: YELLOW.\n\n### YELLOW 15 — Każdy, kto się znajdzie, zostanie prze… (werset piętnasty)\nPropozycja: „Każdy, kto się znajdzie, zostanie przebity, a każdy schwytany padnie od miecza.” (rekomenduję). Alternatywa: „Każdy znaleziony będzie przebity, a każdy przyłączony padnie od miecza.” Uzasadnienie: כל־הנמצא ידקר וכל־הנספה יפול בחרב ׃. Status: YELLOW.\n\n### YELLOW 16 — A ich niemowlęta zostaną roztrzaskane… (werset szesnasty)\nPropozycja: „A ich niemowlęta zostaną roztrzaskane na ich oczach, ich domy splądrowane, a ich żony zgwałcone.” (rekomenduję). Alternatywa: „Ich dzieci będą rozbijane na ich oczach, domy ich będą plądrowane, a żony ich będą położone.” Uzasadnienie: ועלליהם ירטשו לעיניהם ישסו בתיהם ונשיהם תשכבנה ׃. Status: YELLOW.\n\n### YELLOW 17 — Oto pobudzę przeciw nim Medów, którzy… (werset siedemnasty)\nPropozycja: „Oto pobudzę przeciw nim Medów, którzy nie cenią srebra i w złocie nie mają upodobania.” (rekomenduję). Alternatywa: „Oto wzbudzę przeciw nim Medów, którzy srebra nie liczą i złota nie pragną.” Uzasadnienie: הנני מעיר עליהם את־מדי אשר־כסף לא יחשבו וזהב לא יחפצו־בו ׃. Status: YELLOW.\n\n### YELLOW 18 — A łuki roztrzaskają młodzieńców, i nie… (werset osiemnasty)\nPropozycja: „A łuki roztrzaskają młodzieńców, i nie zlitują się nad owocem łona; nad dziećmi nie ulituje się ich oko.” (rekomenduję). Alternatywa: „Ich łuki powalą młodzieńców, nie zlitują się nad płodem łona, nad dziećmi oko ich nie ulituje się.” Uzasadnienie: וקשתות נערים תרטשנה ופרי־בטן לא ירחמו על־בנים לא־תחוס עינם ׃. Status: YELLOW.\n\n### YELLOW 19 — I Babilon, ozdoba królestw, chwała pyc… (werset dziewiętnasty)\nPropozycja: „I Babilon, ozdoba królestw, chwała pychy Chaldejczyków, stanie się jak Sodoma i Gomora, które Bóg wywrócił.” (rekomenduję). Alternatywa: „I Babilon, klejnot królestw, ozdoba dumy Chaldejczyków, będzie jak Sodoma i Gomora w wywróceniu ich przez Boga.” Uzasadnienie: והיתה בבל צבי ממלכות תפארת גאון כשדים כמהפכת אלהים את־סדם ואת־עמרה ׃. Status: YELLOW.\n\n### YELLOW 20 — Nie będzie zamieszkany na zawsze i nie… (werset dwudziesty)\nPropozycja: „Nie będzie zamieszkany na zawsze i nie będzie zaludniony z pokolenia na pokolenie; i Arab nie rozbije tam namiotu, a pasterze nie położą tam swoich stad.” (rekomenduję). Alternatywa: „Nie będzie zamieszkiwany wiecznie ani zaludniony przez pokolenia; Arab nie rozbije tam namiotu, a pasterze nie będą tam kłaść stad.” Uzasadnienie: לא־תשב לנצח ולא תשכן עד־דור ודור ולא־יהל שם ערבי ורעים לא־ירבצו שם ׃. Status: YELLOW.\n\n### YELLOW 21 — Lecz będą tam leżeć dzikie zwierzęta p… (werset dwudziesty pierwszy)\nPropozycja: „Lecz będą tam leżeć dzikie zwierzęta pustyni, a ich domy napełnią się puchaczami; i zamieszkają tam strusie, a kozły będą tam skakać.” (rekomenduję). Alternatywa: „Będą tam przebywać zwierzęta pustynne, a domy ich napełnią się sowami; strusie tam zamieszkają, a demony pustyni będą tam tańczyć.” Uzasadnienie: ורבצו־שם ציים ומלאו בתיהם אחים ושכנו שם בנות יענה ושעירים ירקדו־שם ׃. Status: YELLOW.\n\n### YELLOW 22 — A szakale będą wyć w jego pałacach, a… (werset dwudziesty drugi)\nPropozycja: „A szakale będą wyć w jego pałacach, a hieny w pałacach rozkoszy; i bliski jest czas jej nadejścia, a jej dni nie będą przedłużone.” (rekomenduję). Alternatywa: „Szakale będą odpowiadać w jego opuszczonych pałacach, a hieny w pałacach rozkoszy; bliski jest jego czas, a dni jego nie przedłużą się.” Uzasadnienie: וענה איים באלמנותיו ותנים בהיכלי ענג וקרוב לבוא עתה וימיה לא ימשכו ׃. Status: YELLOW.\n\n### YELLOW 23 — מַשָּׂא בָּבֶל i אָמוֹץ (werset pierwszy)\nPropozycja: „Wyrocznia o Babilonie, którą widział Izajasz, syn Amoca” (rekomenduję). Alternatywa: „Brzemię Babilonu, które widział Izajasz, syn Amosa”. Uzasadnienie: מַשָּׂא (lemat Strong 4853 b) znaczy „brzemię, ciężar” i w nagłówkach proroctw „wyrocznia”; propozycja wybiera „wyrocznia o Babilonie”, alternatywa dosłowne „brzemię”. אָמוֹץ (lemat Strong 531) oddano „Amoc”, odrębnie od imienia proroka עָמוֹס („Amos”); alternatywa „Amosa” jest formą utrwaloną, lecz zaciera różnicę zapisu. Status: YELLOW.\n\n### YELLOW 24 — לִמְקֻדָּשָׁי i עַלִּיזֵי גַּאֲוָתִי (werset trzeci)\nPropozycja: „moim poświęconym… radujących się moją wzniosłością” (rekomenduję). Alternatywa: „moim uświęconym… tych, którzy się radują moją chwałą”. Uzasadnienie: מְקֻדָּשָׁי (lemat Strong 6942) to „moi poświęceni, uświęceni” — oddzieleni do zadania, bez dopisywania doktryny; עַלִּיזֵי (lemat Strong 5947) „radujący się, wykrzykujący z radości”, a גַּאֲוָתִי (lemat Strong 1346) „moja wzniosłość, duma, chwała”. Status: YELLOW.\n\n### YELLOW 25 — מְפַקֵּד צְבָא מִלְחָמָה (werset czwarty)\nPropozycja: „PAN Zastępów przegląda zastęp wojenny” (rekomenduję). Alternatywa: „PAN Zastępów powołuje pod broń wojsko do wojny” albo „liczy zastęp wojenny”. Uzasadnienie: מְפַקֵּד (lemat Strong 6485 a) od rdzenia פקד znaczy „przeglądający, liczący, powołujący”; propozycja trzyma obraz przeglądu wojska, alternatywa powołania pod broń. Ten sam rdzeń wraca w wersecie jedenastym. Status: YELLOW.\n\n### YELLOW 26 — כְּלֵי זַעְמוֹ (werset piąty)\nPropozycja: „PAN i narzędzia Jego oburzenia” (rekomenduję). Alternatywa: „PAN i broń Jego gniewu” albo „naczynia Jego oburzenia”. Uzasadnienie: כְּלֵי (lemat Strong 3627) to „narzędzia, naczynia, sprzęty”, a זַעְמוֹ (lemat Strong 2195) „Jego oburzenie, gniew”; propozycja zachowuje szerokie „narzędzia”, alternatywa zawęża do broni z kontekstu wojny. Status: YELLOW.\n\n### YELLOW 27 — כְּשֹׁד מִשַּׁדַּי (werset szósty)\nPropozycja: „jak spustoszenie od Wszechmocnego przyjdzie” (rekomenduję). Alternatywa: „przyjdzie jak zniszczenie od Szaddaja”. Uzasadnienie: שַׁדַּי (lemat Strong 7706) oddano „Wszechmocny”, a שֹׁד (lemat Strong 7701) „spustoszenie, zniszczenie”; w oryginale stoi gra dźwięków שֹׁד / שַׁדַּי, której polski przekład nie oddaje — alternatywa z transliteracją „Szaddaj” zachowuje imię, lecz traci znaczenie. Decyzja zostaje Prezesowi. Status: YELLOW.\n\n### YELLOW 28 — צִירִים וַחֲבָלִים i פְּנֵי לְהָבִים (werset ósmy)\nPropozycja: „bóle i skurcze ich chwycą… ich twarze — twarze płomieni” (rekomenduję). Alternatywa: „bóle porodowe i skurcze ich pochwycą… twarze ich rozpalone jak płomień”. Uzasadnienie: צִירִים (lemat Strong 6735 c) i חֲבָלִים (lemat Strong 2256 b) to bóle i skurcze, w kontekście rodzącej bóle porodowe; פְּנֵי לְהָבִים (lemat Strong 3851) dosłownie „twarze płomieni” — propozycja zachowuje obraz bez wygładzania, alternatywa go objaśnia. Status: YELLOW.\n\n### YELLOW 29 — וּכְסִילֵיהֶם (werset dziesiąty)\nPropozycja: „gwiazdy nieba i ich konstelacje” (rekomenduję). Alternatywa: „gwiazdy nieba i ich gwiazdozbiory” albo „i ich Orionowie”. Uzasadnienie: כְּסִיל (lemat Strong 3685) w liczbie pojedynczej bywa nazwą Oriona, tu w liczbie mnogiej z zaimkiem „ich” znaczy konstelacje/gwiazdozbiory; propozycja wybiera „konstelacje”, alternatywa zachowuje nazwę własną kosztem liczby mnogiej. Status: YELLOW.\n\n### YELLOW 30 — וּפָקַדְתִּי עַל־תֵּבֵל רָעָה (werset jedenasty)\nPropozycja: „I nawiedzę świat za zło” (rekomenduję). Alternatywa: „I ukarzę świat za zło” albo „I odwiedzę świat z powodu zła”. Uzasadnienie: וּפָקַדְתִּי (lemat Strong 6485 a) od rdzenia פקד znaczy „nawiedzę, odwiedzę, rozliczę”; w kontekście zła i winy nawiedzenie ma charakter sądu, lecz propozycja nie zamienia go wprost na „ukarzę”, zostawiając to alternatywie. תֵּבֵל (lemat Strong 8398) to świat zamieszkany. Status: YELLOW.\n\n### YELLOW 31 — אוֹקִיר אֱנוֹשׁ מִפָּז (werset dwunasty)\nPropozycja: „Uczynię człowieka rzadszym niż szczere złoto” (rekomenduję). Alternatywa: „Sprawię, że człowiek będzie cenniejszy niż szczere złoto”. Uzasadnienie: אוֹקִיר (lemat Strong 3365) znaczy „uczynię rzadkim, cennym, drogim”; kontekst sądu i wyludnienia wspiera „rzadszym”, alternatywa „cenniejszym” trzyma drugie znaczenie rdzenia. פָּז (lemat Strong 6337) to szczere złoto, כֶּתֶם אוֹפִיר złoto Ofiru. Status: YELLOW.\n\n### YELLOW 32 — הַנִּסְפֶּה (werset piętnasty)\nPropozycja: „każdy schwytany padnie od miecza” (rekomenduję). Alternatywa: „każdy przyłączony padnie od miecza” albo „każdy zgromadzony padnie od miecza”. Uzasadnienie: הַנִּסְפֶּה (lemat Strong 5595) znaczy „przyłączony, dołączony, zgromadzony”; w kontekście ucieczki i miecza propozycja oddaje sens jako „schwytany”, alternatywa trzyma dosłowne „przyłączony” bez dopowiadania, do kogo. Status: YELLOW.\n\n### YELLOW 33 — ketiw תשגלנה / qere תִּשָּׁכַבְנָה (werset szesnasty)\nPropozycja: za qere: „a ich żony zgwałcone” (rekomenduję). Alternatywa: „a żony ich będą położone” (dosłownie za qere) albo za ketiw wprost brutalniejsze brzmienie tego samego czynu. Uzasadnienie: plik źródłowy zapisuje ketiw תשגלנה (lemat Strong 7693) i qere תִּשָּׁכַבְנָה (lemat Strong 7901, „będą położone”, eufemizm); tradycja czytania idzie za qere. Propozycja oddaje sens qere wprost jako „zgwałcone”, bez wygładzania przemocy i bez dopisywania treści; dosłowne „położone” zostaje alternatywie. Decyzja zostaje Prezesowi. Status: YELLOW.\n\n### YELLOW 34 — צְבִי מַמְלָכוֹת i כְּמַהְפֵּכַת אֱלֹהִים (werset dziewiętnasty)\nPropozycja: „Babilon, ozdoba królestw… stanie się jak Sodoma i Gomora, które Bóg wywrócił” (rekomenduję). Alternatywa: „Babilon, klejnot królestw… będzie jak Sodoma i Gomora w wywróceniu ich przez Boga”. Uzasadnienie: צְבִי (lemat Strong 6643 a) tu znaczy „ozdoba, klejnot”, inaczej niż צְבִי „gazela” (lemat Strong 6643 b) w wersecie czternastym; כְּמַהְפֵּכַת אֱלֹהִים (lemat Strong 4114) dosłownie „jak wywrócenie Boga / przez Boga” z dopełnieniem Sodomy i Gomory — propozycja porządkuje składnię po polsku, alternatywa trzyma ją dosłownie. Status: YELLOW.\n\n### YELLOW 35 — וְלֹא־יַהֵל i לֹא־יַרְבִּצוּ (werset dwudziesty)\nPropozycja: „Arab nie rozbije tam namiotu, a pasterze nie położą tam swoich stad” (rekomenduję). Alternatywa: „Arab nie rozbije tam namiotu, a pasterze nie będą tam kłaść stad” albo bez dopełnienia: „a pasterze nie położą tam”. Uzasadnienie: יַהֵל (lemat Strong 167) znaczy „rozbije namiot”, a יַרְבִּצוּ (lemat Strong 7257) „położą, sprawią, że legną” — dopełnienie (stada) nie jest w oryginale nazwane; propozycja dopowiada „swoich stad” z obrazu pasterzy i zaznacza to na karcie, alternatywa zostawia zdanie bez dopełnienia. Status: YELLOW.\n\n### YELLOW 36 — צִיִּים, אֹחִים, בְּנוֹת יַעֲנָה i שְׂעִירִים (werset dwudziesty pierwszy)\nPropozycja: „dzikie zwierzęta pustyni… puchacze… strusie… kozły” (rekomenduję). Alternatywa: „zwierzęta pustynne… sowy… strusie… demony pustyni”. Uzasadnienie: צִיִּים (lemat Strong 6728) to dzikie zwierzęta pustyni, אֹחִים (lemat Strong 255) puchacze/sowy (znaczenie niepewne), בְּנוֹת יַעֲנָה (lemat Strong 3284) strusie, a שְׂעִירִים (lemat Strong 8163 c) kozły, bywa też oddawane jako włochate istoty/demony pustyni; propozycja trzyma odpowiedniki zwierzęce i neutralność doktrynalną, alternatywa zostaje karcie decyzji. Status: YELLOW.\n\n### YELLOW 37 — אִיִּים, בְּאַלְמְנוֹתָיו i תַנִּים (werset dwudziesty drugi)\nPropozycja: „szakale będą wyć w jego pałacach, a hieny w pałacach rozkoszy” (rekomenduję). Alternatywa: „szakale będą odpowiadać w jego opuszczonych pałacach, a hieny w pałacach rozkoszy”. Uzasadnienie: אִיִּים (lemat Strong 338) i תַנִּים (lemat Strong 8577 a) to dzikie zwierzęta pustyni, oddawane jako szakale/hieny; וְעָנָה (lemat Strong 6030 a) znaczy „będzie odpowiadać, wyć”; בְּאַלְמְנוֹתָיו (lemat Strong 490) bywa rozumiane jako „w jego pałacach” albo „w jego wdowich/opuszczonych domach” — propozycja wybiera „pałacach” równolegle do „pałaców rozkoszy”, alternatywa zaznacza opuszczenie. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości; zapisy ketiw/qere odnotowano w Oryginale, Głębi i na kartach decyzji."
     }
   ],
   "reflections": [
     {
-      "id": "refl.ISA.13.1",
+      "id": "refl.ISA.13",
       "title": "Osobiście",
-      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy moja pewność stoi na pysze? Czy słyszę dzień PANA jako ostrzeżenie dla siebie? Modlitwa: PANIE Zastępów, połóż kres pysze w moim sercu i naucz mnie pokory przed Twoim dniem. Amen."
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział jest wyrocznią o Babilonie: sztandar na górze, zgromadzone królestwa, dzień PANA okrutny, ziemia pustkowiem, a ozdoba królestw staje się jak Sodoma i Gomora, aż w pałacach rozkoszy wyją szakale. Pycha zuchwałych i wyniosłość okrutników zostają ukrócone i poniżone, a człowiek staje się rzadszy niż złoto.\n\nPytania: Czy buduję na pysze, która zostanie ukrócona? Czy słyszę ostrzeżenie o bliskim dniu, zanim ręce opadną? Czy moje pałace rozkoszy nie staną się pustkowiem?\n\nGest na dziś: Nazwij dziś jedną pychę, którą trzeba poniżyć, i jeden krok pokory wobec PANA Zastępów.\n\nModlitwa: PANIE Zastępów, strzeż mnie przed pychą zuchwałych i wyniosłością okrutników. Naucz mnie pokory i czujności, zanim nadejdzie Twój dzień. Amen.\n\n---"
     }
   ],
   "variants": [],
