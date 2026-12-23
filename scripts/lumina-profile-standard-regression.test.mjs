@@ -134,7 +134,7 @@ test('12. Legacy profile navigation, titles and cards have explicit light styles
   assert.match(css, /\.nav-brand-title\s*\{[^}]*-webkit-text-fill-color: #292524 !important/);
 });
 
-test('13. Mobile header standard: avatar centred on the cover edge, details centred, tabs in a grid', async () => {
+test('13. Mobile header standard: avatar centred on the cover edge, details centred, tabs in one scrollable row', async () => {
   const css = await readFile('css/lumina-profile-standard.css', 'utf8');
   const block = css.slice(css.indexOf('9. MOBILE PROFILE HEADER'));
   assert.match(css, /\.profile-head-top,\s*\r?\nbody\.lumina-profile-standard\s+\.profile-head-main\s*\{[^}]*overflow:\s*visible\s*!important/);
@@ -145,8 +145,11 @@ test('13. Mobile header standard: avatar centred on the cover edge, details cent
   assert.ok(block.length > 100, 'mobile header block present');
   assert.match(block, /\.profile-head-main \{[^}]*margin-top: 0 !important/);
   assert.match(block, /align-self: center !important;\s*margin: -48px auto 0 !important/);
-  assert.match(block, /grid-template-columns: repeat\(2, minmax\(0, 1fr\)\) !important/);
-  assert.match(block, /\.cover-hint-badge \{[^}]*bottom: auto !important/);
+  assert.match(css, /PROFIL JAK NA FACEBOOKU/);
+  assert.match(css, /\.profile-nav-tabs \{[\s\S]*?flex-wrap: nowrap !important;[\s\S]*?overflow-x: auto !important/);
+  assert.match(css, /\.faith-badge-pill\.worship[\s\S]*?color: #713f12 !important/);
+  assert.match(css, /\.cover-hint-badge \{[\s\S]*?bottom: 10px !important/);
+  assert.match(block, /\.cover-hint-badge \{[^}]*bottom: auto !important/); // sekcja 10 nadpisuje na bottom: 10px (jak Facebook)
   for (const file of profileFiles) {
     const html = await readFile(file, 'utf8');
     assert.match(html, /lumina-profile-standard\.css\?v=20261114_profile_avatar_v8/, `${file} must load the current profile standard`);

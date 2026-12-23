@@ -84,8 +84,19 @@
         bar.classList.add('profile-actions-compact');
     }
 
+    // Facebook nie pokazuje ujemnych zer przy imieniu: „Dopasowanie: 0%”
+    // w nagłówku profilu ukrywamy (wyjaśnienie dopasowania zostaje w szczegółach).
+    function hideZeroMatch() {
+        document.querySelectorAll('#userMatchEl, .head-user-tagline > span, .profile-meta-row > span').forEach(el => {
+            if (/Dopasowanie:\s*0%/.test(el.textContent || '')) {
+                el.style.display = 'none';
+                el.setAttribute('aria-hidden', 'true');
+            }
+        });
+    }
     function refresh() {
         pending = false;
+        hideZeroMatch();
         document.querySelectorAll('body.lumina-profile-standard .head-actions, body.lumina-profile-standard .hero-actions').forEach(update);
     }
     function schedule() {

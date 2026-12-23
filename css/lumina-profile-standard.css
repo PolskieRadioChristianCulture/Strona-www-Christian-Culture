@@ -933,3 +933,112 @@ body.lumina-profile-standard :is(button, a.btn, a[role="button"], a.btn-clean, a
     min-width: 44px !important;
     touch-action: manipulation;
 }
+
+/* ══════════ 10. PROFIL JAK NA FACEBOOKU — CZYTELNOŚĆ (Prezes, 2026-12-23) ══════════
+ * Bez rewolucji: ten sam układ i szata. Wzorzec Facebooka w szczegółach:
+ * oznaczone przyciski akcji zamiast samych ikon, zakładki w jednym przewijanym
+ * rzędzie, przycisk edycji tła w dolnym rogu okładki, czytelne chipy wartości
+ * w jasnym motywie (pastelowy tekst na pastelowym tle był nieczytelny). */
+body.lumina-profile-standard .faith-badges-container {
+    display: flex !important; flex-wrap: wrap !important;
+    justify-content: center !important; align-items: center !important;
+    gap: 8px !important; margin-top: 12px !important;
+}
+body.lumina-profile-standard .faith-badge-pill {
+    display: inline-flex !important; align-items: center !important; gap: 7px !important;
+    min-height: 36px !important; padding: 8px 13px !important; border-radius: 999px !important;
+    font-size: 0.82rem !important; font-weight: 700 !important; line-height: 1.25 !important;
+    white-space: normal !important; text-align: left !important;
+}
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .faith-badge-pill.prayer,
+body.lumina-profile-standard.theme-lumina-light .faith-badge-pill.prayer {
+    background: #f3e8ff !important; border: 1px solid #a855f7 !important; color: #581c87 !important;
+}
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .faith-badge-pill.worship,
+body.lumina-profile-standard.theme-lumina-light .faith-badge-pill.worship {
+    background: #fef9c3 !important; border: 1px solid #ca8a04 !important; color: #713f12 !important;
+}
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .faith-badge-pill.bible,
+body.lumina-profile-standard.theme-lumina-light .faith-badge-pill.bible {
+    background: #e0f2fe !important; border: 1px solid #0284c7 !important; color: #075985 !important;
+}
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .faith-badge-pill.marriage,
+body.lumina-profile-standard.theme-lumina-light .faith-badge-pill.marriage {
+    background: #fce7f3 !important; border: 1px solid #db2777 !important; color: #831843 !important;
+}
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .faith-badge-pill.passion,
+body.lumina-profile-standard.theme-lumina-light .faith-badge-pill.passion {
+    background: #ffedd5 !important; border: 1px solid #ea580c !important; color: #7c2d12 !important;
+}
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .faith-badge-pill i,
+body.lumina-profile-standard.theme-lumina-light .faith-badge-pill i { color: inherit !important; }
+
+/* Przycisk edycji tła jak na Facebooku: mały, w dolnym prawym rogu okładki,
+ * nie zasłania twarzy na zdjęciu w tle. */
+body.lumina-profile-standard .cover-wrapper .cover-hint-badge {
+    top: auto !important; bottom: 10px !important; right: 10px !important; left: auto !important;
+    transform: none !important; max-width: calc(100% - 20px) !important;
+    padding: 7px 11px !important; border-radius: 8px !important;
+    background: rgba(0, 0, 0, 0.68) !important; color: #ffffff !important;
+    font-size: 0.75rem !important; font-weight: 700 !important; line-height: 1.2 !important;
+    white-space: nowrap !important;
+}
+/* Awatar z białym pierścieniem jak na Facebooku; ołówek edycji przy imieniu mały. */
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard :is(.avatar-img, .hero-avatar-img, .profile-avatar-img, .lumina-profile-avatar),
+body.lumina-profile-standard.theme-lumina-light :is(.avatar-img, .hero-avatar-img, .profile-avatar-img, .lumina-profile-avatar) {
+    box-shadow: 0 0 0 4px #ffffff, 0 8px 24px rgba(0, 0, 0, 0.22) !important;
+}
+body.lumina-profile-standard .head-user-name .card-edit-btn {
+    width: 36px !important; height: 36px !important; min-width: 36px !important; min-height: 36px !important;
+    padding: 0 !important; border-radius: 50% !important; vertical-align: middle !important;
+}
+body.lumina-profile-standard :is(.head-user-tagline, .profile-meta-row) {
+    display: flex !important; flex-wrap: wrap !important; justify-content: center !important;
+    align-items: center !important; gap: 6px 12px !important; text-align: center !important;
+}
+
+@media (max-width: 768px) {
+    /* Akcje z napisami jak na Facebooku (Wiadomość / Obserwuj / Udostępnij),
+     * zamiast czterech samych ikon, których znaczenia trzeba się domyślać. */
+    body.lumina-profile-standard :is(.head-actions, .hero-actions).profile-actions-compact {
+        justify-content: stretch !important; gap: 8px !important;
+    }
+    body.lumina-profile-standard :is(.head-actions, .hero-actions).profile-actions-compact > :is(button, a) {
+        flex: 1 1 calc(50% - 4px) !important; width: auto !important; min-width: 0 !important;
+        height: 48px !important; min-height: 48px !important; max-height: 48px !important;
+        padding: 0 12px !important; border-radius: 12px !important;
+        display: inline-flex !important; align-items: center !important; justify-content: center !important;
+        gap: 8px !important; font-size: 0.9rem !important; font-weight: 800 !important;
+        white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important;
+    }
+    body.lumina-profile-standard :is(.head-actions, .hero-actions).profile-actions-compact > :is(button, a) :is(.btn-text, #followBtnText, #heartBtnText, .profile-action-label) {
+        display: inline !important; font-size: 0.9rem !important; color: inherit !important;
+        overflow: hidden !important; text-overflow: ellipsis !important;
+    }
+    body.lumina-profile-standard :is(.head-actions, .hero-actions).profile-actions-compact > :is(button, a) :is(#followCountBadge, #heartCountBadge) {
+        display: inline !important; font-size: 0.78rem !important; opacity: 0.85 !important;
+    }
+    body.lumina-profile-standard :is(.head-actions, .hero-actions).profile-actions-compact > :is(button, a) .btn-divider { display: none !important; }
+    body.lumina-profile-standard .profile-actions-more > summary {
+        width: 48px !important; height: 48px !important; min-width: 48px !important;
+        flex: 0 0 48px !important; border-radius: 12px !important;
+    }
+    /* Zakładki jak na Facebooku: jeden rząd, przewijany w bok, aktywna podkreślona;
+     * zamiast siatki, w której kolejne zakładki uciekały pod ekran. */
+    body.lumina-profile-standard :is(.profile-head-card, .hero-info-bar, .lumina-profile-head-card) .profile-nav-tabs {
+        display: flex !important; flex-wrap: nowrap !important; justify-content: flex-start !important;
+        gap: 4px !important; overflow-x: auto !important; overflow-y: hidden !important;
+        scrollbar-width: none !important; -webkit-overflow-scrolling: touch !important;
+        border-top: 1px solid rgba(148, 163, 184, 0.35) !important;
+    }
+    body.lumina-profile-standard :is(.profile-head-card, .hero-info-bar, .lumina-profile-head-card) .profile-nav-tabs::-webkit-scrollbar { display: none !important; }
+    body.lumina-profile-standard :is(.profile-head-card, .hero-info-bar, .lumina-profile-head-card) .profile-nav-tabs .tab-btn {
+        flex: 0 0 auto !important; width: auto !important; min-width: max-content !important;
+        min-height: 48px !important; padding: 0 14px !important; border-radius: 10px !important;
+        font-size: 0.85rem !important; white-space: nowrap !important;
+    }
+    body.lumina-profile-standard :is(.profile-head-card, .hero-info-bar, .lumina-profile-head-card) .profile-nav-tabs .tab-btn.active {
+        box-shadow: inset 0 -3px 0 #b88e3e !important;
+    }
+    body.lumina-profile-standard .faith-badges-container { justify-content: center !important; }
+}
