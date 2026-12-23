@@ -54,3 +54,6 @@ body.cc-locked main,body.cc-locked footer{filter:blur(6px);pointer-events:none;u
 #ccScanText{min-height:170px}
 .cc-paper-ad{margin-top:16px;padding:14px;border:1px dashed #f57c00;border-radius:12px;display:flex;flex-direction:column;gap:5px;background:#241a10}
 .cc-paper-ad span{color:#ddd;line-height:1.5}
+.cc-scan{margin:14px 0 22px}
+.cc-scan-main{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:16px 18px;font-size:18px;line-height:1.25;text-align:center;border-radius:16px;box-shadow:0 6px 24px #000a}
+.cc-scan-main:active{transform:scale(.99)}

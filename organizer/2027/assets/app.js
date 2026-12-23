@@ -114,7 +114,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 
 /* ===== Interaktywny skan kartki papierowej -> OCR PL -> notatki strony ===== */
 (function(){
-  if(!pn) return;
+  if(!pn||window.__ccScanInit) return; window.__ccScanInit=true;
   const notes=document.getElementById('notes');
   if(!notes) return;
   const scanKey='organizer2027-skan-'+pn;
@@ -123,10 +123,10 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   box.className='cc-scan';
   box.setAttribute('aria-label','Skan kartki papierowej');
   box.innerHTML=`
-    <h2>📷 Skan kartki papierowej → wersja cyfrowa</h2>
-    <p class="small">Zrób zdjęcie lub wgraj skan wypełnionej kartki tej strony. Tekst zostanie odczytany po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisany do notatek tej strony na tym urządzeniu.</p>
+    <h2>📷 Zeskanuj stronę Organizera papierowego</h2>
+    <p class="small">Dotknij przycisku — na telefonie automatycznie otworzy się aparat/skaner. Zeskanuj aktualną stronę papierową (strona ${pn}), a jej treść zostanie automatycznie odczytana po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisana do notatek tej strony na tym urządzeniu.</p>
     <div class="cc-scan-actions">
-      <label class="cc-scan-btn">📷 Zrób zdjęcie kartki<input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden></label>
+      <label class="cc-scan-btn cc-scan-main">📷 Zeskanuj stronę Organizera papierowego<input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden></label>
       <label class="cc-scan-btn ghost">🖼 Wgraj skan / zdjęcie<input type="file" id="ccScanFile" accept="image/*" hidden></label>
     </div>
     <img id="ccScanPreview" alt="Podgląd skanu kartki" hidden>
@@ -148,8 +148,11 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <b>📖 Organizer Bliżej Boga 2027 — wersja papierowa dostępna niebawem</b>
       <span>Kod QR z każdej kartki otworzy dokładnie tę stronę cyfrową, a skan kartki wczyta Twoje zapiski tutaj.</span>
     </div>`;
-  const savedEl=document.getElementById('saved');
-  (savedEl||notes).insertAdjacentElement('afterend',box);
+  const mainEl=document.querySelector('main');
+  const actionsEl=mainEl?mainEl.querySelector('.cc-actions'):null;
+  if(actionsEl) actionsEl.insertAdjacentElement('afterend',box);
+  else if(mainEl) mainEl.insertAdjacentElement('afterbegin',box);
+  else notes.insertAdjacentElement('beforebegin',box);
   const $=id=>box.querySelector('#'+id);
   const preview=$('ccScanPreview'),status=$('ccScanStatus'),tools=$('ccScanTools'),
         textEl=$('ccScanText'),textLabel=$('ccScanTextLabel'),saveTools=$('ccScanSaveTools');
@@ -176,9 +179,11 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     try{localStorage.setItem(scanKey,dataUrl);status.textContent='Skan zapisany na tym urządzeniu ✓ Teraz odczytaj tekst (OCR PL).';}
     catch(e){status.textContent='Skan wczytany (za duży, by zapisać na urządzeniu) — odczytaj tekst teraz.';}
     textEl.hidden=true;textLabel.hidden=true;saveTools.hidden=true;
+    box.scrollIntoView({behavior:'smooth',block:'start'});
+    runOcr();
   }
-  $('ccScanCam').addEventListener('change',e=>processFile(e.target.files[0]));
-  $('ccScanFile').addEventListener('change',e=>processFile(e.target.files[0]));
+  $('ccScanCam').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';processFile(f);});
+  $('ccScanFile').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';processFile(f);});
 
   $('ccScanRotate').addEventListener('click',async()=>{
     if(!currentDataUrl)return;
@@ -222,7 +227,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       document.head.appendChild(s);
     });
   }
-  $('ccScanOcr').addEventListener('click',async()=>{
+  async function runOcr(){
     if(!currentDataUrl){status.textContent='Najpierw zrób zdjęcie lub wgraj skan kartki.';return;}
     const btn=$('ccScanOcr');btn.disabled=true;
     try{
@@ -240,7 +245,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     }catch(e){
       status.textContent='OCR nie powiódł się: '+(e&&e.message?e.message:e)+' Możesz wpisać treść ręcznie w notatkach.';
     }finally{btn.disabled=false;}
-  });
+  }
+  $('ccScanOcr').addEventListener('click',runOcr);
 
   function saveNotes(value,msg){
     notes.value=value;
