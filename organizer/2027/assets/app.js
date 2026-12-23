@@ -94,8 +94,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <h2>Organizer Bliżej Boga 2027</h2>
       <p>1010 stron 1:1 na telefon, urządzenia mobilne i komputer (Windows i Mac).<br>
       <b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
-      <a class="cc-scan-main cc-gate-scan" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">📷 Zeskanuj stronę Organizera papierowego</a>
-      <p class="small">Przycisk skanowania jest na górze każdej strony po zalogowaniu — dotknij go, a w telefonie otworzy się aparat/skaner.</p>
       <a class="cc-login" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">Zaloguj Google / Lumina →</a>
       <p class="small">Nie masz konta? Zalogowanie Google utworzy je bezpłatnie w LUMINA.<br>
       Po zalogowaniu wrócisz dokładnie na tę stronę Organizera.</p>
@@ -303,10 +301,10 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     guide.className='cc-guide';
     guide.innerHTML=`
       <h3>Jak korzystać z Organizera</h3>
-      <p><b>1. Wybierz okładkę</b> — dla kobiet albo dla mężczyzn. Kliknięcie otwiera pierwszą stronę.</p>
+      <p><b>1. Wybierz okładkę</b> — Organizer kobiecy albo Organizer męski. Kliknięcie otwiera pierwszą stronę.</p>
       <p><b>2. Kalendarz</b> jest na stronie głównej Organizera — dotknij dnia, a otworzy się jego rozkładówka.</p>
       <p><b>3. Kod QR</b> z kartki papierowej otwiera dokładnie tę samą stronę cyfrową.</p>
-      <p><b>4. Skan kartki:</b> powiadomienie „Zeskanuj” otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
+      <p><b>4. Skan kartki:</b> propozycja zeskanowania pojawi się dopiero przy pierwszym dniu Organizera (1 stycznia 2027, strona 22) — nie wcześniej. Otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
       <p><b>5. Notatki</b> pod każdą stroną zapisują się automatycznie na tym urządzeniu.</p>
       <p><b>6. Rozkładówka:</b> na komputerze dzień widać obok siebie, na telefonie strony układają się jedna pod drugą.</p>
       <div class="cc-paper-ad"><b>📖 Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego 1:1, gdy tylko ruszy druk.</span></div>
@@ -319,11 +317,13 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   const base=isIndex?'':'../';
   const nav=document.createElement('nav');
   nav.className='cc-appnav'; nav.setAttribute('aria-label','Nawigacja Organizera');
+  const FIRST_DAY_PAGE=22; /* Piątek 1 stycznia 2027 — początek pierwszego dnia */
   nav.innerHTML=`
     <a href="${base}"><span>📕</span>Okładki</a>
     <a href="${base}#kalendarz"><span>📅</span>Kalendarz</a>
-    <button type="button" id="ccNavScan"><span>📷</span>Skan</button>
+    ${pn>=FIRST_DAY_PAGE?'<button type="button" id="ccNavScan"><span>📷</span>Skan</button>':''}
     <button type="button" id="ccNavPanel"><span>☰</span>Panel</button>`;
+  nav.style.gridTemplateColumns=`repeat(${nav.children.length},1fr)`;
   document.body.appendChild(nav);
   const edge=document.getElementById('ccEdge');
   document.getElementById('ccNavPanel').addEventListener('click',()=>{if(edge)edge.click();});
@@ -342,12 +342,13 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     }
     modal.classList.add('open');
   }
-  document.getElementById('ccNavScan').addEventListener('click',openScan);
+  const navScan=document.getElementById('ccNavScan'); if(navScan)navScan.addEventListener('click',openScan);
   if(scanBox){
     scanBox.remove(); /* z głównego widoku — żyje tylko w modalu */
-    if(new URLSearchParams(location.search).get('skan')==='1') setTimeout(openScan,400);
+    if(pn>=FIRST_DAY_PAGE && new URLSearchParams(location.search).get('skan')==='1') setTimeout(openScan,400);
     let shown=false; try{shown=sessionStorage.getItem('cc-scan-pop')==='1';}catch(e){}
-    if(!shown && !document.body.classList.contains('cc-locked')){
+    /* Propozycja zeskanowania dopiero przy pierwszym dniu (strona 22) — nie wcześniej (Prezes 2026-12-23 13:39) */
+    if(pn===FIRST_DAY_PAGE && !shown && !document.body.classList.contains('cc-locked')){
       setTimeout(()=>{
         const pop=document.createElement('div'); pop.className='cc-pop'; pop.setAttribute('role','dialog');
         pop.innerHTML=`<div><b>📷 Masz kartkę papierową?</b><span>Zeskanuj ją — treść trafi do notatek tej strony.</span></div>
@@ -375,25 +376,25 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     const intro=main.querySelectorAll(':scope > h1, :scope > p.small, :scope > nav');
     intro.forEach(el=>el.classList.add('cc-hide'));
     const covers=[
-      ['biblijny-kobiety','BIBLIJNY','ORGANIZER','DLA KOBIET','„Twoje słowo jest lampą dla moich stóp…”','Ps 119,105','cover-women'],
-      ['biblijny-mezczyzni','BIBLIJNY','ORGANIZER','DLA MĘŻCZYZN','„Słowo Twoje, Panie, trwa na wieki…”','Ps 119,89','cover-men'],
-      ['chrzescijanski-kobiety','CHRZEŚCIJAŃSKI','ORGANIZER','DLA KOBIET','Siła i godność są jej strojem','Prz 31,25','cover-women2'],
-      ['chrzescijanski-mezczyzni','CHRZEŚCIJAŃSKI','ORGANIZER','DLA MĘŻCZYZN','Bądź mocny i odważny','Joz 1,9','cover-men2']
+      ['kobiecy','ORGANIZER','KOBIECY','Bliżej Boga 2027','„Twoje słowo jest lampą dla moich stóp…”','Ps 119,105','cover-women'],
+      ['meski','ORGANIZER','MĘSKI','Bliżej Boga 2027','„Słowo Twoje, Panie, trwa na wieki…”','Ps 119,89','cover-men']
     ];
     const hero=document.createElement('section'); hero.className='cc-hero';
     hero.innerHTML=`
       <img class="cc-hero-logo" src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="76" height="76">
       <p class="cc-eyebrow">ORGANIZER BLIŻEJ BOGA • 2027</p>
       <h1>Bliżej Boga.<br>Bliżej ludzi.<br><em>Dzień po dniu.</em></h1>
-      <p class="cc-hero-sub">1010 stron 1:1 na telefon i komputer. Wybierz swoją okładkę — kliknięcie otwiera pierwszą stronę.</p>
-      <div class="cc-covers" role="list" aria-label="Wybierz Organizer dla kobiet albo dla mężczyzn">
-      ${covers.map(c=>`<a class="cc-cover ${c[6]}" role="listitem" data-edition="${c[0]}" href="strona-0001/?edycja=${c[0]}" aria-label="Wybierz Organizer ${c[3].toLowerCase()} — otwórz pierwszą stronę">
+      <p class="cc-hero-sub">1010 stron 1:1 na telefon i komputer.</p>
+      <h2 class="cc-choose">Wybierz swój Organizer</h2>
+      <p class="cc-choose-sub">Organizer kobiecy czy Organizer męski? Kliknięcie okładki otwiera pierwszą stronę.</p>
+      <div class="cc-covers" role="list" aria-label="Wybierz Organizer kobiecy albo Organizer męski">
+      ${covers.map(c=>`<a class="cc-cover ${c[6]}" role="listitem" data-edition="${c[0]}" href="strona-0001/?edycja=${c[0]}" aria-label="Wybierz Organizer ${c[2].toLowerCase()} — otwórz pierwszą stronę">
         <span class="cc-cover-frame"><span class="cc-cover-orn">❦</span>
         <b>${c[1]}</b><strong>${c[2]}</strong><i>${c[3]}</i>
         <span class="cc-cover-book">📖</span>
         <small>${c[4]}<br>— ${c[5]}</small>
         <span class="cc-cover-author">CEZARY ROGOWSKI</span></span>
-        <span class="cc-cover-cta">Wybieram ${c[3]==='DLA KOBIET'?'dla kobiet':'dla mężczyzn'} →</span></a>`).join('')}
+        <span class="cc-cover-cta">Wybieram Organizer ${c[2].toLowerCase()} →</span></a>`).join('')}
       </div>
       <p class="cc-hero-note">Pełny dostęp po bezpłatnym zalogowaniu Google / Lumina. Wersja papierowa dostępna niebawem.</p>`;
     main.prepend(hero);
