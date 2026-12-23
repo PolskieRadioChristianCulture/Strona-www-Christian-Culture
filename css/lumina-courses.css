@@ -2395,3 +2395,123 @@ html[data-lumina-theme="light"] .back-to-top:hover {
 
 
 
+
+/* ══════════════════════════════════════════════════════════════════
+ * 13. KONTRAST MOTYWU JASNEGO — Kurs Codzienny (23.12.2026)
+ * Diagnoza ze zrzutów Prezesa: jasny motyw zmieniał kolor tekstu na
+ * ciemny, ale karty/belka z ciemnym tłem Tailwinda (brand-panel,
+ * brand-navy, gradienty from-[#...], via-black/40, bg-zinc-900)
+ * zostawały ciemne — ciemny tekst na ciemnym tle był nieczytelny.
+ * Ta sekcja domyka jasny motyw dla wszystkich lekcji Kursu.
+ * ══════════════════════════════════════════════════════════════════ */
+
+/* Ciemne tła kart i paneli → jasne, ciepłe tło */
+html[data-lumina-theme="light"] .bg-brand-panel\/60,
+html[data-lumina-theme="light"] .bg-brand-navy\/60,
+html[data-lumina-theme="light"] .bg-brand-navy,
+html[data-lumina-theme="light"] .bg-brand-dark,
+html[data-lumina-theme="light"] .bg-zinc-900,
+html[data-lumina-theme="light"] .bg-zinc-900\/50,
+html[data-lumina-theme="light"] .bg-zinc-900\/80,
+html[data-lumina-theme="light"] .bg-black\/30,
+html[data-lumina-theme="light"] .bg-black\/40,
+html[data-lumina-theme="light"] .bg-black\/50,
+html[data-lumina-theme="light"] .bg-white\/5,
+html[data-lumina-theme="light"] .bg-white\/10 {
+  background-color: #FBF8F1 !important;
+  background-image: none !important;
+  color: #27221E !important;
+  border-color: rgba(184, 142, 62, 0.30) !important;
+}
+
+/* Gradienty z ciemnymi przystankami (Moja decyzja, kontakt, jutro) */
+html[data-lumina-theme="light"] [class*="from-[#"],
+html[data-lumina-theme="light"] [class*="via-black"],
+html[data-lumina-theme="light"] [class*="to-[#"] {
+  background-color: #FBF8F1 !important;
+  background-image: linear-gradient(135deg, #FDFAF3 0%, #F7EFE0 100%) !important;
+  color: #27221E !important;
+  border-color: rgba(184, 142, 62, 0.35) !important;
+}
+
+/* Tekst: jasne odcienie zinc/biel → ciemne, czytelne na jasnym tle */
+html[data-lumina-theme="light"] .text-zinc-100,
+html[data-lumina-theme="light"] .text-zinc-200,
+html[data-lumina-theme="light"] .text-zinc-300 {
+  color: #27221E !important;
+}
+html[data-lumina-theme="light"] .text-zinc-400,
+html[data-lumina-theme="light"] .text-zinc-500,
+html[data-lumina-theme="light"] .text-zinc-600,
+html[data-lumina-theme="light"] .text-zinc-700 {
+  color: #574F47 !important;
+}
+html[data-lumina-theme="light"] :not(a):not(button).text-white,
+html[data-lumina-theme="light"] .kc-card .text-white,
+html[data-lumina-theme="light"] .kc-prose-reading {
+  color: #27221E !important;
+}
+html[data-lumina-theme="light"] .kc-card strong.text-white,
+html[data-lumina-theme="light"] .kc-card .font-semibold.text-white {
+  color: #110E0C !important;
+}
+
+/* Złote etykiety: ciemniejsze złoto, czytelne na bieli */
+html[data-lumina-theme="light"] .text-amber-300,
+html[data-lumina-theme="light"] .text-amber-400,
+html[data-lumina-theme="light"] .text-brand-gold {
+  color: #8C6D23 !important;
+}
+html[data-lumina-theme="light"] .border-brand-line,
+html[data-lumina-theme="light"] .border-zinc-700,
+html[data-lumina-theme="light"] .border-zinc-800 {
+  border-color: rgba(28, 25, 23, 0.14) !important;
+}
+html[data-lumina-theme="light"] textarea::placeholder {
+  color: #8E8780 !important;
+}
+
+/* Górna belka nawigacji lekcji (breadcrumb + Dzień 83/85):
+   jasne tło, ciemny tekst, na telefonie dwa rzędy bez ucinania */
+html[data-lumina-theme="light"] header.ak-header + nav {
+  background: #F3EFE8 !important;
+  border-bottom: 1px solid rgba(184, 142, 62, 0.25) !important;
+  color: #574F47 !important;
+}
+html[data-lumina-theme="light"] header.ak-header + nav a {
+  color: #574F47 !important;
+}
+html[data-lumina-theme="light"] header.ak-header + nav a:hover {
+  color: #8C6D23 !important;
+}
+html[data-lumina-theme="light"] header.ak-header + nav .text-amber-400 {
+  color: #8C6D23 !important;
+}
+html[data-lumina-theme="light"] header.ak-header + nav a[class*="bg-white"],
+html[data-lumina-theme="light"] header.ak-header + nav span[class*="bg-zinc"] {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(184, 142, 62, 0.35) !important;
+  color: #574F47 !important;
+}
+@media (max-width: 640px) {
+  header.ak-header + nav > div {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+  }
+  header.ak-header + nav > div > div:first-child {
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+    white-space: normal !important;
+    row-gap: 2px !important;
+  }
+  header.ak-header + nav > div > div:last-child {
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+  header.ak-header + nav > div > div:last-child a,
+  header.ak-header + nav > div > div:last-child span {
+    white-space: nowrap !important;
+    text-align: center !important;
+  }
+}
