@@ -172,3 +172,15 @@ header{background:rgba(13,13,15,.82);backdrop-filter:blur(14px);border-bottom:1p
 #ccMess{bottom:150px!important;right:16px!important;z-index:76!important}
 #ccTop{bottom:88px!important;right:22px!important;z-index:76!important}
 @media(max-width:560px){#ccMess{bottom:146px!important}#ccTop{bottom:86px!important}}
+
+
+/* Plus pod belką (Prezes 2026-12-23 16:37): belka nawigacyjna podniesiona,
+   biały przycisk „+” (#ccEdgePlusBtn) zostaje pod nią po lewej, bez nachodzenia na „Okładki”.
+   Czat wyżej, jeden przycisk „w górę” niżej — oba nad belką. */
+body.cc-premium{padding-bottom:164px}
+.cc-appnav{bottom:76px!important}
+#ccEdgePlusBtn{left:max(16px,env(safe-area-inset-left))!important;bottom:max(16px,env(safe-area-inset-bottom))!important;z-index:70!important}
+#ccMess{bottom:214px!important}
+#ccTop{bottom:152px!important}
+.cc-pop{bottom:156px}
+@media(max-width:560px){#ccMess{bottom:210px!important}#ccTop{bottom:150px!important}.cc-pop{bottom:276px}}
