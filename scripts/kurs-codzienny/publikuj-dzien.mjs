@@ -15,7 +15,7 @@ import { CHECKS } from '../check-kc-lesson-standard.mjs'; // 21 elementów wzoru
 import { jutro } from '../align-kc-lessons-day1.mjs';
 import {
   dataPolska, dataDnia, slugDnia, daneLekcji, dodajKarte, zaktualizujHero, zaktualizujLicznik, sprawdzSpis,
-  linkNastepny, podmienJutro, pytaniaQuizu, pozostalosci, zaktualizujWyszukiwarke, dodajDoMapy, dopiszRozwazanie,
+  linkNastepny, podmienJutro, ujednolicCzytelnosc, pytaniaQuizu, pozostalosci, zaktualizujWyszukiwarke, dodajDoMapy, dopiszRozwazanie,
 } from './lib.mjs';
 import { sprawdzLekcje } from './straznik-lekcji.mjs';
 
@@ -70,8 +70,9 @@ export async function publikujDzien({ root = process.cwd(), data, zapisz = false
   // ── 2. Lekcja z paczki ──
   // @007 2026-11-08: paczki kopiowane ze starszych lekcji niosą stary ?v= skryptu udostępniania,
   // a Cloudflare trzyma go do 7 dni — ujednolicamy do bieżącej wersji (przycisk kanału WhatsApp).
-  const lekcja = czytaj(root, `${katalog}/lekcja.html`).tekst
+  let lekcja = czytaj(root, `${katalog}/lekcja.html`).tekst
     .replace(/cc-daily-course-share\.js\?v=[\w.-]+/g, `cc-daily-course-share.js?v=${WERSJA_UDOSTEPNIANIA}`);
+  lekcja = ujednolicCzytelnosc(lekcja); // czytelny standard: bieżący arkusz i skrypt motywu w każdej nowej lekcji
   const d = daneLekcji(lekcja, n);
   d.tytul = meta.karta?.tytul || d.tytul;
   d.opisKarty = meta.karta?.opis || d.opis;
@@ -126,7 +127,7 @@ export async function publikujDzien({ root = process.cwd(), data, zapisz = false
   const poprzednie = SCIEZKI_LEKCJI(n - 1).map((p) => ({ p, ...czytaj(root, p) }));
   if (poprzednie.some((x) => x.tekst !== poprzednie[0].tekst)) throw new Error(`4 kopie Dnia ${n - 1} różnią się — popraw je przed publikacją`);
   let pop = linkNastepny(poprzednie[0].tekst, n).html;
-  pop = przebudujJutro(root, pop, n, lekcja);
+  pop = ujednolicCzytelnosc(przebudujJutro(root, pop, n, lekcja)); // poprzednia lekcja też przechodzi na czytelny standard
   for (const x of poprzednie) nowe.set(x.p, { tekst: pop, styl: x.styl });
 
   // 8 plików spisu.

@@ -242,3 +242,8 @@ Każda jednostka studium w bazie (`data/kurscodzienny/lessons/` lub Firestore) p
 3. **Czy prowadzi do Chrystusa w sposób biblijnie uzasadniony?** (Prawdziwa typologia, proroctwo lub antyteza łaski — bez sztucznej alegoryzacji).
 4. **Czy rozróżnia Ewangelię od uczynków?** (Zbawienie wyłącznie z łaski przez wiarę w Chrystusa; uświęcenie i posłuszeństwo jako owoc).
 5. **Czy prowadzi do osobistej odpowiedzi?** (Konkretna decyzja, modlitwa i zadanie wiary na dany dzień).
+
+
+## Czytelny standard lekcji (23.12.2026)
+
+Każda lekcja Kursu Codziennego — poprzednia, bieżąca i przyszła — musi być czytelna w motywie jasnym i ciemnym, na telefonie i komputerze. Wspólny arkusz `/css/lumina-courses.css?v=20261223_czytelny1` i skrypt `/js/cc-course-theme.js?v=20261223_czytelny1` są jedynym źródłem kontrastu kart, paneli, gradientów, pól zapisu i górnej belki nawigacji. Generator publikacji (`scripts/kurs-codzienny/publikuj-dzien.mjs`) ujednolica te odwołania w nowej i poprzedniej lekcji, a budowanie wydania (`scripts/cc-page-standard.mjs`) ujednolica je we wszystkich lekcjach przy każdym wdrożeniu. Nie wolno zostawiać ciemnego tekstu na ciemnym tle ani ucinanych napisów belki na telefonie; podpis na grafice pozostaje ciemny z białym tekstem.
