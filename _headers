@@ -517,6 +517,20 @@
 /organizer/*.css
   Cache-Control: no-cache, must-revalidate
 
+# Organizer 2027: HTML i assety zawsze rewalidowane (poprawka cache 2026-12-23 13:57)
+/organizer/2027
+  Cache-Control: no-cache, must-revalidate
+/organizer/2027/
+  Cache-Control: no-cache, must-revalidate
+/organizer/2027/index.html
+  Cache-Control: no-cache, must-revalidate
+/organizer/2027/assets/app.js*
+  Cache-Control: no-cache, must-revalidate
+/organizer/2027/assets/style.css*
+  Cache-Control: no-cache, must-revalidate
+/organizer/2027/strona-*
+  Cache-Control: no-cache, must-revalidate
+
 /organizer/private-assets/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow, noarchive

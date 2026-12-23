@@ -1,3 +1,11 @@
+/* Bez przycisku „w górę” (Prezes 2026-12-23 17:14): ani globalny złoty #backToTopBtn
+   z js/cc-back-to-top.js, ani #ccTop NIE montują się w Organizerze. */
+(function(){window.CCBackToTop=true;
+ function kill(){document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(function(el){el.remove();});}
+ kill();
+ try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ns=ms[i].addedNodes;for(var j=0;j<ns.length;j++){var n=ns[j];if(n&&n.nodeType===1&&(n.id==='ccTop'||n.id==='backToTopBtn'||n.id==='luminaScrollTop'||(n.classList&&(n.classList.contains('lumina-scroll-top')||n.classList.contains('lumina-scroll-top-btn')))))n.remove();else if(n&&n.querySelectorAll)n.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
+ document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,500);setTimeout(kill,2000);setTimeout(kill,5000);
+})();
 /* Stopka usunięta na polecenie Prezesa 2026-12-23 */
 (function ccRemoveFooter(){var f=document.querySelector('footer');if(f)f.remove();})();
 const pn=parseInt(document.body.dataset.page||'0');
@@ -29,9 +37,9 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     return null;
   }
   const user=loggedUser();
-  const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027 — 1010 stron 1:1 na telefon i komputer. Dzień na rozkładówce, sobota SZABAT. Zobacz:',url:ORG};
+  const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027. Dzień na rozkładówce, sobota SZABAT. Zobacz:',url:ORG};
   async function share(toFriend){
-    const data=toFriend?{title:shareData.title,text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027 — 1010 stron 1:1 na telefon i komputer:',url:ORG}:shareData;
+    const data=toFriend?{title:shareData.title,text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027:',url:ORG}:shareData;
     try{ if(navigator.share){await navigator.share(data); return;} }catch(e){ if(e&&e.name==='AbortError') return; }
     if(toFriend){ location.href='mailto:?subject='+encodeURIComponent(data.title)+'&body='+encodeURIComponent(data.text+' '+data.url); return; }
     try{ await navigator.clipboard.writeText(data.text+' '+data.url); toast('Link skopiowany — udostępniamTO ✓'); }
@@ -65,10 +73,9 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   <aside id="ccPanel" aria-label="Zasoby ekosystemu Christian Culture">
     <div class="cc-panel-head"><b>Ekosystem Christian Culture</b><button type="button" id="ccClose" aria-label="Zamknij panel">✕</button></div>
     ${links.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join('')}
-    <p class="small">Organizer Bliżej Boga 2027 • 1010 stron 1:1 • polskieradio.cc/organizer</p>
+    <p class="small">Organizer Bliżej Boga 2027 • polskieradio.cc/organizer</p>
   </aside>
   <div id="ccScrim"></div>
-  <button type="button" id="ccTop" aria-label="Przewiń w górę">↑</button>
   <a id="ccMess" href="https://polskieradio.cc/mess" aria-label="Czat LumiMess">💬<span>LumiMess</span></a>`;
   document.body.appendChild(ui);
   const main=document.querySelector('main');
@@ -81,9 +88,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   edge.addEventListener('click',()=>togglePanel(!panel.classList.contains('open')));
   document.getElementById('ccClose').addEventListener('click',()=>togglePanel(false));
   scrim.addEventListener('click',()=>togglePanel(false));
-  const topBtn=document.getElementById('ccTop');
-  addEventListener('scroll',()=>{topBtn.classList.toggle('show',scrollY>400);},{passive:true});
-  topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 
   if(!user){
     document.body.classList.add('cc-locked');
@@ -92,8 +96,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     gate.innerHTML=`<div class="cc-gate-card">
       <img src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="72" height="72">
       <h2>Organizer Bliżej Boga 2027</h2>
-      <p>1010 stron 1:1 na telefon, urządzenia mobilne i komputer (Windows i Mac).<br>
-      <b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
+      <p><b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
       <a class="cc-login" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">Zaloguj Google / Lumina →</a>
       <p class="small">Nie masz konta? Zalogowanie Google utworzy je bezpłatnie w LUMINA.<br>
       Po zalogowaniu wrócisz dokładnie na tę stronę Organizera.</p>
@@ -277,20 +280,21 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 
 /* ===== PREMIUM 2026-12-23 12:50 — najwyższy światowy standard klasy premium =====
    Uwagi Prezesa: okładki do wyboru, kalendarz na wierzchu, wytyczne w panelu bocznym,
-   jeden przycisk „w górę” pod czatem, skan jako wyskakujące powiadomienie/modal,
+   bez przycisku „w górę”, skan jako wyskakujące powiadomienie/modal,
    nowoczesna aplikacja z efektem wow. Treść stron 1:1 bez zmian. */
 (function(){
   const isIndex=!pn;
   const main=document.querySelector('main');
   document.body.classList.add('cc-premium');
-  /* --- jeden przycisk w górę: usuń duplikaty spoza Organizera --- */
+  /* --- bez przycisku w górę: usuń strzałki spoza Organizera --- */
   function dedupeUp(){
     document.querySelectorAll('button,a').forEach(el=>{
-      if(el.id==='ccTop'||el.id==='ccMess')return;
+      if(el.id==='ccMess')return;
       const t=(el.textContent||'').trim();
       if(t==='↑'||t==='⬆'||/^w górę$/i.test(t)) el.remove();
     });
-    const tops=document.querySelectorAll('#ccTop'); tops.forEach((el,i)=>{if(i>0)el.remove();});
+    const mess=document.querySelectorAll('#ccMess'); mess.forEach((el,i)=>{if(i>0)el.remove();});
+    document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(el=>el.remove());
   }
   dedupeUp(); setTimeout(dedupeUp,800); setTimeout(dedupeUp,2500);
   /* --- panel boczny: wszystkie wytyczne tutaj, nie na stronie --- */
@@ -384,7 +388,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <img class="cc-hero-logo" src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="76" height="76">
       <p class="cc-eyebrow">ORGANIZER BLIŻEJ BOGA • 2027</p>
       <h1>Bliżej Boga.<br>Bliżej ludzi.<br><em>Dzień po dniu.</em></h1>
-      <p class="cc-hero-sub">1010 stron 1:1 na telefon i komputer.</p>
       <h2 class="cc-choose">Wybierz swój Organizer</h2>
       <p class="cc-choose-sub">Organizer kobiecy czy Organizer męski? Kliknięcie okładki otwiera pierwszą stronę.</p>
       <div class="cc-covers" role="list" aria-label="Wybierz Organizer kobiecy albo Organizer męski">
