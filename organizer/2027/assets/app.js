@@ -1,3 +1,5 @@
+/* Stopka usunięta na polecenie Prezesa 2026-12-23 */
+(function ccRemoveFooter(){var f=document.querySelector('footer');if(f)f.remove();})();
 const pn=parseInt(document.body.dataset.page||'0');
 function setImg(el,n){const go=()=>{el.src=window.PAGE_IMGS[n]};if(window.PAGE_IMGS&&window.PAGE_IMGS[n])go();else{const s=document.createElement('script');s.src='../assets/data/strona-'+String(n).padStart(4,'0')+'.js';s.onload=go;document.head.appendChild(s);}}
 const mainImg=document.getElementById('pageimg');if(mainImg&&pn)setImg(mainImg,pn);
@@ -92,6 +94,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <h2>Organizer Bliżej Boga 2027</h2>
       <p>1010 stron 1:1 na telefon, urządzenia mobilne i komputer (Windows i Mac).<br>
       <b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
+      <a class="cc-scan-main cc-gate-scan" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">📷 Zeskanuj stronę Organizera papierowego</a>
+      <p class="small">Przycisk skanowania jest na górze każdej strony po zalogowaniu — dotknij go, a w telefonie otworzy się aparat/skaner.</p>
       <a class="cc-login" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">Zaloguj Google / Lumina →</a>
       <p class="small">Nie masz konta? Zalogowanie Google utworzy je bezpłatnie w LUMINA.<br>
       Po zalogowaniu wrócisz dokładnie na tę stronę Organizera.</p>
@@ -126,7 +130,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     <h2>📷 Zeskanuj stronę Organizera papierowego</h2>
     <p class="small">Dotknij przycisku — na telefonie automatycznie otworzy się aparat/skaner. Zeskanuj aktualną stronę papierową (strona ${pn}), a jej treść zostanie automatycznie odczytana po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisana do notatek tej strony na tym urządzeniu.</p>
     <div class="cc-scan-actions">
-      <label class="cc-scan-btn cc-scan-main">📷 Zeskanuj stronę Organizera papierowego<input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden></label>
+      <button type="button" class="cc-scan-btn cc-scan-main" id="ccScanMainBtn">📷 Zeskanuj stronę Organizera papierowego</button><input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden>
       <label class="cc-scan-btn ghost">🖼 Wgraj skan / zdjęcie<input type="file" id="ccScanFile" accept="image/*" hidden></label>
     </div>
     <img id="ccScanPreview" alt="Podgląd skanu kartki" hidden>
@@ -150,8 +154,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     </div>`;
   const mainEl=document.querySelector('main');
   const actionsEl=mainEl?mainEl.querySelector('.cc-actions'):null;
-  if(actionsEl) actionsEl.insertAdjacentElement('afterend',box);
-  else if(mainEl) mainEl.insertAdjacentElement('afterbegin',box);
+  if(mainEl) mainEl.insertAdjacentElement('afterbegin',box);
+  else if(actionsEl) actionsEl.insertAdjacentElement('afterend',box);
   else notes.insertAdjacentElement('beforebegin',box);
   const $=id=>box.querySelector('#'+id);
   const preview=$('ccScanPreview'),status=$('ccScanStatus'),tools=$('ccScanTools'),
@@ -182,6 +186,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     box.scrollIntoView({behavior:'smooth',block:'start'});
     runOcr();
   }
+  $('ccScanMainBtn').addEventListener('click',()=>$('ccScanCam').click());
   $('ccScanCam').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';processFile(f);});
   $('ccScanFile').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';processFile(f);});
 

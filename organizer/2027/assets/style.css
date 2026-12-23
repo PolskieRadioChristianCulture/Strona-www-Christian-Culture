@@ -57,3 +57,7 @@ body.cc-locked main,body.cc-locked footer{filter:blur(6px);pointer-events:none;u
 .cc-scan{margin:14px 0 22px}
 .cc-scan-main{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:16px 18px;font-size:18px;line-height:1.25;text-align:center;border-radius:16px;box-shadow:0 6px 24px #000a}
 .cc-scan-main:active{transform:scale(.99)}
+
+footer{display:none!important}
+.cc-gate-scan{display:flex;margin:16px 0 8px;text-decoration:none;background:#f57c00;color:#111;font-weight:900}
+.cc-scan{display:block!important;visibility:visible!important;opacity:1!important}
