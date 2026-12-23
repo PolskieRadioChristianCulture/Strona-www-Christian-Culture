@@ -21,7 +21,7 @@
         if (!document.getElementById('ccCourseThemeScript') && !window.CCCourseTheme && !window.CCCourseThemeLoaded && !document.querySelector('script[src*="cc-course-theme"]')) {
             const themeScript = document.createElement('script');
             themeScript.id = 'ccCourseThemeScript';
-            themeScript.src = '/js/cc-course-theme.js?v=20261223_czytelny1';
+            themeScript.src = '/js/cc-course-theme.js?v=20261223_czytelny2';
             document.head.appendChild(themeScript);
         }
     }

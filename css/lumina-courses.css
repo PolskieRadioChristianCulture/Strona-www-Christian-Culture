@@ -2568,7 +2568,7 @@ html[data-lumina-theme="light"] .absolute.bottom-0[class*="from-black"] .text-br
 
 
 /* ══════════════════════════════════════════════════════════════════
- * 15. CZYTELNY STANDARD KURSU CODZIENNEGO (23.12.2026, 20261223_czytelny1)
+ * 15. CZYTELNY STANDARD KURSU CODZIENNEGO (23.12.2026, 20261223_czytelny2)
  * Obowiązuje każdą lekcję: poprzednią, bieżącą i przyszłą. W motywie
  * jasnym żaden panel nie może łączyć ciemnego tła z ciemnym tekstem;
  * belka nawigacji na telefonie zawija się bez ucinania napisów.
@@ -2621,4 +2621,57 @@ html[data-lumina-theme="light"] .absolute.bottom-0[class*="from-black"] * {
 @media (max-width:640px) {
   header.ak-header + nav, header.ak-header + nav > div { max-width:100% !important; box-sizing:border-box !important; }
   header.ak-header + nav a, header.ak-header + nav span { overflow-wrap:anywhere !important; }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+ * 16. TERMINY HEBRAJSKIE I KARTA „JUTRO" (23.12.2026 23:17, czytelny2)
+ * Zrzuty Prezesa: chipy .strong-chip miały jasnobeżowy tekst #E2CC9A
+ * (styl w nagłówku każdej lekcji) na jasnym tle, a karta #jutro miała
+ * ciemne tło bg-[#0E121A] przy ciemnym tekście motywu jasnego.
+ * Globalne nadpisanie obejmuje poprzednie i przyszłe lekcje.
+ * ══════════════════════════════════════════════════════════════════ */
+html[data-lumina-theme="light"] .strong-chip {
+  background: #FBF3DF !important;
+  border: 1px solid rgba(140, 109, 35, 0.45) !important;
+  color: #38312B !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.5 !important;
+}
+html[data-lumina-theme="light"] .strong-chip .strong-id {
+  color: #8C5A00 !important;
+  font-weight: 800 !important;
+}
+html[data-lumina-theme="light"] .strong-chip .strong-orig {
+  color: #574F47 !important;
+  font-weight: 600 !important;
+}
+html[data-lumina-theme="light"] #jutro {
+  background: linear-gradient(135deg, #FDFAF3 0%, #F7EFE0 100%) !important;
+  background-color: #FBF8F1 !important;
+  border-color: rgba(140, 109, 35, 0.35) !important;
+  color: #27221E !important;
+}
+html[data-lumina-theme="light"] #jutro * {
+  color: #38312B !important;
+}
+html[data-lumina-theme="light"] #jutro h1,
+html[data-lumina-theme="light"] #jutro h2,
+html[data-lumina-theme="light"] #jutro h3,
+html[data-lumina-theme="light"] #jutro strong {
+  color: #171310 !important;
+}
+html[data-lumina-theme="light"] #jutro .text-amber-300,
+html[data-lumina-theme="light"] #jutro .text-amber-400,
+html[data-lumina-theme="light"] #jutro .text-brand-gold {
+  color: #7A5C14 !important;
+}
+html[data-lumina-theme="light"] #jutro a,
+html[data-lumina-theme="light"] #jutro span[class*="bg-zinc"] {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(140, 109, 35, 0.40) !important;
+  color: #463E36 !important;
+}
+html[data-lumina-theme="light"] #jutro a {
+  color: #7A5C14 !important;
+  font-weight: 700 !important;
 }

@@ -10,8 +10,8 @@ export const MOBILE_EDGE_SCRIPT = '/js/cc-mobile-edge.js?v=20261218_perf1';
 export const EDGE_PLUS_SCRIPT = '/js/cc-edge-plus.js?v=20261110_edgep2';
 export const INFOLINIA_NADZIEJA_SCRIPT = '/components/cc-infolinia-nadzieja-modal.js?v=20261125_in3';
 export const FUNDACJA_RIBBON_SCRIPT = '/components/cc-fundacja-ribbon.js?v=20261213_to1';
-export const KURS_CZYTELNY_CSS = '/css/lumina-courses.css?v=20261223_czytelny1';
-export const KURS_CZYTELNY_JS = '/js/cc-course-theme.js?v=20261223_czytelny1';
+export const KURS_CZYTELNY_CSS = '/css/lumina-courses.css?v=20261223_czytelny2';
+export const KURS_CZYTELNY_JS = '/js/cc-course-theme.js?v=20261223_czytelny2';
 export const TYPOGRAPHY_ORPHANS_SCRIPT = '/js/cc-typography-orphans.js?v=20261204_1';
 // #TOPTEN na muzycznych stronach EkoCC (spec. naturalnej rywalizacji §25): jeden komponent, zmiana w jednym miejscu.
 // Transmisje na żywo, OBS, embedy i LUMI KIDS są wykluczone wyżej w applyPageStandard.
