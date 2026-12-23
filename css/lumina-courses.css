@@ -2515,3 +2515,54 @@ html[data-lumina-theme="light"] header.ak-header + nav span[class*="bg-zinc"] {
     text-align: center !important;
   }
 }
+/* 14. KONTRAST I BELKA — domkniecie po zrzutach 23.12.2026 23:05 */
+html[data-lumina-theme="light"] header.ak-header {
+  background: rgba(255,255,255,.97) !important;
+  color: #27221E !important;
+  border-bottom: 1px solid rgba(140,109,35,.28) !important;
+}
+html[data-lumina-theme="light"] header.ak-header .text-zinc-400,
+html[data-lumina-theme="light"] header.ak-header .text-zinc-700,
+html[data-lumina-theme="light"] header.ak-header .ak-header-brand-sub { color:#574F47 !important; }
+html[data-lumina-theme="light"] header.ak-header .text-amber-200\/90,
+html[data-lumina-theme="light"] header.ak-header .text-amber-300,
+html[data-lumina-theme="light"] header.ak-header .text-amber-400,
+html[data-lumina-theme="light"] header.ak-header .text-brand-gold { color:#8C6D23 !important; }
+html[data-lumina-theme="light"] header.ak-header + nav,
+html[data-lumina-theme="light"] header.ak-header + nav * { color:#463E36 !important; }
+html[data-lumina-theme="light"] header.ak-header + nav {
+  background:#F3EFE8 !important;
+  border-bottom:1px solid rgba(140,109,35,.30) !important;
+}
+html[data-lumina-theme="light"] header.ak-header + nav .text-amber-400 { color:#7A5C14 !important; font-weight:700 !important; }
+html[data-lumina-theme="light"] header.ak-header + nav a,
+html[data-lumina-theme="light"] header.ak-header + nav span { background-color:transparent !important; }
+html[data-lumina-theme="light"] header.ak-header + nav > div > div:last-child a,
+html[data-lumina-theme="light"] header.ak-header + nav > div > div:last-child span {
+  background:#FFFFFF !important;
+  border:1px solid rgba(140,109,35,.38) !important;
+  border-radius:10px !important;
+}
+@media (max-width:640px) {
+  header.ak-header + nav > div { flex-direction:column !important; align-items:stretch !important; gap:6px !important; }
+  header.ak-header + nav > div > div:first-child { flex-wrap:wrap !important; overflow:visible !important; white-space:normal !important; line-height:1.45 !important; }
+  header.ak-header + nav > div > div:last-child { display:flex !important; width:100% !important; gap:6px !important; }
+  header.ak-header + nav > div > div:last-child > * { flex:1 1 0 !important; justify-content:center !important; text-align:center !important; white-space:normal !important; min-height:44px !important; }
+  header.ak-header + nav > div > div:last-child > span:nth-child(2) { display:none !important; }
+}
+/* Karty: kazdy potomek czytelny, nie tylko klasy zinc */
+html[data-lumina-theme="light"] .bg-brand-panel\/60 *,
+html[data-lumina-theme="light"] [class*="via-black"] *,
+html[data-lumina-theme="light"] .bg-black\/40 * { color:#27221E !important; }
+html[data-lumina-theme="light"] .bg-brand-panel\/60 strong,
+html[data-lumina-theme="light"] [class*="via-black"] h4,
+html[data-lumina-theme="light"] .text-amber-300,
+html[data-lumina-theme="light"] .text-amber-400 { color:#7A5C14 !important; }
+/* Podpis na grafice zostaje ciemny z bialym tekstem */
+html[data-lumina-theme="light"] .absolute.bottom-0[class*="from-black"] {
+  background-image:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55),transparent) !important;
+  background-color:transparent !important;
+}
+html[data-lumina-theme="light"] .absolute.bottom-0[class*="from-black"] * { color:#FFFFFF !important; }
+html[data-lumina-theme="light"] .absolute.bottom-0[class*="from-black"] .text-brand-gold { color:#F2D492 !important; }
+

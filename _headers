@@ -591,3 +591,15 @@
 
 /og/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+# Akademia / Kurs Codzienny: kontrast i belka musza docierac od razu (23.12.2026 23:05)
+/css/lumina-courses.css*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/js/cc-course-theme.js*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/akademia/kurscodzienny*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/kursy/kurscodzienny*
+  Cache-Control: no-cache, no-store, must-revalidate
