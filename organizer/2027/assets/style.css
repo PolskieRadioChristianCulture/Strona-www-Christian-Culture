@@ -29,8 +29,6 @@ footer{padding:22px 14px;text-align:center;color:#999;font-size:14px}
 .cc-panel-head button{background:#2a2a2a;color:#fff;border:0;border-radius:999px;width:38px;height:38px;cursor:pointer}
 #ccScrim{position:fixed;inset:0;background:#0009;z-index:65;opacity:0;pointer-events:none;transition:opacity .25s}
 #ccScrim.show{opacity:1;pointer-events:auto}
-#ccTop{position:fixed;right:16px;bottom:92px;z-index:60;width:48px;height:48px;border-radius:50%;border:0;background:#2a2a2a;color:#ffb26b;font-size:22px;font-weight:900;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;box-shadow:0 4px 18px #000a}
-#ccTop.show{opacity:1;pointer-events:auto}
 #ccMess{position:fixed;right:16px;bottom:16px;z-index:60;background:#f57c00;color:#111;border-radius:999px;padding:13px 18px;font-weight:900;text-decoration:none;box-shadow:0 6px 24px #000a;display:flex;gap:8px;align-items:center}
 .cc-toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:#222;color:#fff;border:1px solid #f57c00;border-radius:999px;padding:11px 18px;z-index:90;opacity:0;pointer-events:none;transition:.25s;font-weight:700}
 .cc-toast.show{opacity:1;transform:translate(-50%,0)}
@@ -41,7 +39,7 @@ body.cc-locked main,body.cc-locked footer{filter:blur(6px);pointer-events:none;u
 .cc-gate-card p{line-height:1.55;color:#e8e0d4}
 .cc-login{display:block;background:#fff;color:#111;font-weight:900;text-decoration:none;border-radius:999px;padding:15px 20px;margin:18px 0 10px;font-size:17px}
 .cc-gate-actions{justify-content:center}
-@media(max-width:560px){#ccMess span{display:none}#ccMess{padding:14px 16px}#ccTop{bottom:84px}.cc-actions button,.cc-actions a{padding:10px 13px;font-size:14px}}
+@media(max-width:560px){#ccMess span{display:none}#ccMess{padding:14px 16px}.cc-actions button,.cc-actions a{padding:10px 13px;font-size:14px}}
 
 /* Skan kartki + OCR */
 .cc-scan{margin:22px 0;padding:18px;border:2px solid #f57c00;border-radius:16px;background:#1b1b1b}
@@ -72,10 +70,9 @@ header{background:rgba(13,13,15,.82);backdrop-filter:blur(14px);border-bottom:1p
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .cc-progress{position:fixed;top:0;left:0;right:0;height:4px;background:#ffffff14;z-index:95}
 .cc-progress span{display:block;height:100%;background:linear-gradient(90deg,var(--cc-orange),var(--cc-gold));border-radius:0 4px 4px 0}
-/* czat WYŻEJ, przycisk w górę NIŻEJ — jeden, pod czatem */
-#ccMess{bottom:150px;right:16px}
-#ccTop{bottom:88px;right:22px}
-@media(max-width:560px){#ccMess{bottom:146px}#ccTop{bottom:86px}}
+/* czat nad belką nawigacyjną, bez przycisku w górę */
+#ccMess{bottom:152px;right:16px}
+@media(max-width:560px){#ccMess{bottom:150px}}
 /* dolna nawigacja aplikacji */
 .cc-appnav{position:fixed;left:12px;right:12px;bottom:12px;z-index:75;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;
  background:rgba(22,22,26,.86);backdrop-filter:blur(18px);border:1px solid #ffffff1f;border-radius:22px;padding:8px;box-shadow:0 18px 44px #000c}
@@ -167,20 +164,18 @@ header{background:rgba(13,13,15,.82);backdrop-filter:blur(14px);border-bottom:1p
 @media(max-width:700px){#ccEdge{display:none}}
 @media(max-width:560px){.cc-pop{bottom:214px}}
 
-/* Jeden przycisk „w górę” pod czatem (Prezes 2026-12-23 16:06) */
-#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
-#ccMess{bottom:150px!important;right:16px!important;z-index:76!important}
-#ccTop{bottom:88px!important;right:22px!important;z-index:76!important}
-@media(max-width:560px){#ccMess{bottom:146px!important}#ccTop{bottom:86px!important}}
+/* Bez przycisku „w górę” (Prezes 2026-12-23 17:14) */
+#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+#ccMess{bottom:152px!important;right:16px!important;z-index:76!important}
+@media(max-width:560px){#ccMess{bottom:150px!important}}
 
 
 /* Plus pod belką (Prezes 2026-12-23 16:37): belka nawigacyjna podniesiona,
    biały przycisk „+” (#ccEdgePlusBtn) zostaje pod nią po lewej, bez nachodzenia na „Okładki”.
-   Czat wyżej, jeden przycisk „w górę” niżej — oba nad belką. */
+   Bez przycisku „w górę” (17:14): czat tuż nad belką. */
 body.cc-premium{padding-bottom:164px}
 .cc-appnav{bottom:76px!important}
 #ccEdgePlusBtn{left:max(16px,env(safe-area-inset-left))!important;bottom:max(16px,env(safe-area-inset-bottom))!important;z-index:70!important}
-#ccMess{bottom:214px!important}
-#ccTop{bottom:152px!important}
+#ccMess{bottom:152px!important}
 .cc-pop{bottom:156px}
-@media(max-width:560px){#ccMess{bottom:210px!important}#ccTop{bottom:150px!important}.cc-pop{bottom:276px}}
+@media(max-width:560px){#ccMess{bottom:150px!important}.cc-pop{bottom:214px}}
