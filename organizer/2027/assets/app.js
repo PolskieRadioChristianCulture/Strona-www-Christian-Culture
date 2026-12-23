@@ -1,9 +1,9 @@
-/* Jeden przycisk „w górę” (Prezes 2026-12-23 16:06): globalny złoty #backToTopBtn
-   z js/cc-back-to-top.js NIE montuje się w Organizerze — zostaje tylko #ccTop pod czatem. */
+/* Bez przycisku „w górę” (Prezes 2026-12-23 17:14): ani globalny złoty #backToTopBtn
+   z js/cc-back-to-top.js, ani #ccTop NIE montują się w Organizerze. */
 (function(){window.CCBackToTop=true;
- function kill(){document.querySelectorAll('#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(function(el){el.remove();});}
+ function kill(){document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(function(el){el.remove();});}
  kill();
- try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ns=ms[i].addedNodes;for(var j=0;j<ns.length;j++){var n=ns[j];if(n&&n.nodeType===1&&(n.id==='backToTopBtn'||n.id==='luminaScrollTop'||(n.classList&&(n.classList.contains('lumina-scroll-top')||n.classList.contains('lumina-scroll-top-btn')))))n.remove();else if(n&&n.querySelectorAll)n.querySelectorAll('#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
+ try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ns=ms[i].addedNodes;for(var j=0;j<ns.length;j++){var n=ns[j];if(n&&n.nodeType===1&&(n.id==='ccTop'||n.id==='backToTopBtn'||n.id==='luminaScrollTop'||(n.classList&&(n.classList.contains('lumina-scroll-top')||n.classList.contains('lumina-scroll-top-btn')))))n.remove();else if(n&&n.querySelectorAll)n.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
  document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,500);setTimeout(kill,2000);setTimeout(kill,5000);
 })();
 /* Stopka usunięta na polecenie Prezesa 2026-12-23 */
@@ -76,7 +76,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     <p class="small">Organizer Bliżej Boga 2027 • polskieradio.cc/organizer</p>
   </aside>
   <div id="ccScrim"></div>
-  <button type="button" id="ccTop" aria-label="Przewiń w górę">↑</button>
   <a id="ccMess" href="https://polskieradio.cc/mess" aria-label="Czat LumiMess">💬<span>LumiMess</span></a>`;
   document.body.appendChild(ui);
   const main=document.querySelector('main');
@@ -89,9 +88,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   edge.addEventListener('click',()=>togglePanel(!panel.classList.contains('open')));
   document.getElementById('ccClose').addEventListener('click',()=>togglePanel(false));
   scrim.addEventListener('click',()=>togglePanel(false));
-  const topBtn=document.getElementById('ccTop');
-  addEventListener('scroll',()=>{topBtn.classList.toggle('show',scrollY>400);},{passive:true});
-  topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 
   if(!user){
     document.body.classList.add('cc-locked');
@@ -284,22 +280,21 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 
 /* ===== PREMIUM 2026-12-23 12:50 — najwyższy światowy standard klasy premium =====
    Uwagi Prezesa: okładki do wyboru, kalendarz na wierzchu, wytyczne w panelu bocznym,
-   jeden przycisk „w górę” pod czatem, skan jako wyskakujące powiadomienie/modal,
+   bez przycisku „w górę”, skan jako wyskakujące powiadomienie/modal,
    nowoczesna aplikacja z efektem wow. Treść stron 1:1 bez zmian. */
 (function(){
   const isIndex=!pn;
   const main=document.querySelector('main');
   document.body.classList.add('cc-premium');
-  /* --- jeden przycisk w górę: usuń duplikaty spoza Organizera --- */
+  /* --- bez przycisku w górę: usuń strzałki spoza Organizera --- */
   function dedupeUp(){
     document.querySelectorAll('button,a').forEach(el=>{
-      if(el.id==='ccTop'||el.id==='ccMess')return;
+      if(el.id==='ccMess')return;
       const t=(el.textContent||'').trim();
       if(t==='↑'||t==='⬆'||/^w górę$/i.test(t)) el.remove();
     });
-    const tops=document.querySelectorAll('#ccTop'); tops.forEach((el,i)=>{if(i>0)el.remove();});
     const mess=document.querySelectorAll('#ccMess'); mess.forEach((el,i)=>{if(i>0)el.remove();});
-    document.querySelectorAll('#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(el=>el.remove());
+    document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(el=>el.remove());
   }
   dedupeUp(); setTimeout(dedupeUp,800); setTimeout(dedupeUp,2500);
   /* --- panel boczny: wszystkie wytyczne tutaj, nie na stronie --- */

@@ -2,17 +2,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Organizer Bliżej Boga 2027</title>
 <meta name="description" content="Organizer Bliżej Boga 2027: wybierz jedną z czterech oryginalnych okładek — Biblijny i Chrześcijański, dla kobiet i dla mężczyzn. Kalendarz 2027, dzień na rozkładówce, kod QR z kartki papierowej otwiera tę samą stronę.">
-<script>/* Jeden przycisk „w górę” (Prezes 2026-12-23 16:06): globalny złoty #backToTopBtn
-   z js/cc-back-to-top.js NIE montuje się w Organizerze — zostaje tylko #ccTop pod czatem. */
+<script>/* Bez przycisku „w górę” (Prezes 2026-12-23 17:14): ani globalny złoty #backToTopBtn
+   z js/cc-back-to-top.js, ani #ccTop NIE montują się w Organizerze. */
 (function(){window.CCBackToTop=true;
- function kill(){document.querySelectorAll('#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(function(el){el.remove();});}
+ function kill(){document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(function(el){el.remove();});}
  kill();
- try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ns=ms[i].addedNodes;for(var j=0;j<ns.length;j++){var n=ns[j];if(n&&n.nodeType===1&&(n.id==='backToTopBtn'||n.id==='luminaScrollTop'||(n.classList&&(n.classList.contains('lumina-scroll-top')||n.classList.contains('lumina-scroll-top-btn')))))n.remove();else if(n&&n.querySelectorAll)n.querySelectorAll('#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
+ try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ns=ms[i].addedNodes;for(var j=0;j<ns.length;j++){var n=ns[j];if(n&&n.nodeType===1&&(n.id==='ccTop'||n.id==='backToTopBtn'||n.id==='luminaScrollTop'||(n.classList&&(n.classList.contains('lumina-scroll-top')||n.classList.contains('lumina-scroll-top-btn')))))n.remove();else if(n&&n.querySelectorAll)n.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
  document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,500);setTimeout(kill,2000);setTimeout(kill,5000);
 })();
 </script>
 <link rel="canonical" href="https://polskieradio.cc/organizer/2027/">
-<link rel="stylesheet" href="assets/style.css?v=20261223-1637">
+<link rel="stylesheet" href="assets/style.css?v=20261223-1714">
 <style>
 :root{--cc-orange:#f57c00;--cc-gold:#e8b45a}
 body{background:#111;color:#f5f0e8;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding-bottom:164px}
@@ -72,12 +72,11 @@ details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
 .cc-appnav{position:fixed;left:12px;right:12px;bottom:76px;z-index:75;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:rgba(24,24,28,.94);border:1px solid #ffffff22;border-radius:20px;padding:8px;backdrop-filter:blur(14px)}
 .cc-appnav a,.cc-appnav button{background:none;border:0;color:#f5f0e8;text-decoration:none;font:inherit;font-weight:700;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px;cursor:pointer}
 .cc-appnav span{font-size:20px}
-#ccMess{position:fixed;right:16px;bottom:214px;z-index:60;background:var(--cc-orange);color:#111;border-radius:999px;padding:13px 18px;font-weight:900;text-decoration:none;box-shadow:0 6px 24px #000a}
-#ccTop{position:fixed;right:22px;bottom:152px;z-index:60;width:48px;height:48px;border-radius:50%;border:0;background:#2a2a2a;color:#ffb26b;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 4px 18px #000a}
-@media(max-width:560px){#ccMess span{display:none}#ccMess{bottom:210px;padding:14px 16px}#ccTop{bottom:150px}}
+#ccMess{position:fixed;right:16px;bottom:152px;z-index:60;background:var(--cc-orange);color:#111;border-radius:999px;padding:13px 18px;font-weight:900;text-decoration:none;box-shadow:0 6px 24px #000a}
+@media(max-width:560px){#ccMess span{display:none}#ccMess{bottom:150px;padding:14px 16px}}
 /* Plus pod belką (Prezes 2026-12-23 16:37): belka podniesiona, biały + zostaje pod nią po lewej */
 #ccEdgePlusBtn{left:max(16px,env(safe-area-inset-left))!important;bottom:max(16px,env(safe-area-inset-bottom))!important;z-index:70!important}
-#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+#ccTop,#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header><b>Organizer Bliżej Boga 2027</b></header><main>
@@ -1148,7 +1147,6 @@ details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
 <button type="button" id="ccNavPanel"><span>☰</span>Panel</button>
 </nav>
 <a id="ccMess" href="https://polskieradio.cc/mess" aria-label="Czat LumiMess">💬<span> LumiMess</span></a>
-<button type="button" id="ccTop" aria-label="Przewiń w górę">↑</button>
 <script>
 (function(){
 var months=['Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec', 'Lipiec', 'Sierpień', 'Wrzesień', 'Październik', 'Listopad', 'Grudzień'];
@@ -1162,8 +1160,7 @@ function toggle(o){panel.classList.toggle('open',o);scrim.classList.toggle('show
 document.getElementById('ccNavPanel').addEventListener('click',function(){toggle(!panel.classList.contains('open'));});
 document.getElementById('ccClose').addEventListener('click',function(){toggle(false);});
 scrim.addEventListener('click',function(){toggle(false);});
-document.querySelectorAll('#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});document.querySelectorAll('#ccTop').forEach(function(el,i){if(i>0)el.remove();});document.querySelectorAll('#ccMess').forEach(function(el,i){if(i>0)el.remove();});
-document.getElementById('ccTop').addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});document.querySelectorAll('#ccMess').forEach(function(el,i){if(i>0)el.remove();});
 var q=document.getElementById('q'),det=document.getElementById('spis');
 q.addEventListener('input',function(){var v=q.value.toLowerCase();det.open=v.trim().length>0;
 document.querySelectorAll('#list li').forEach(function(li){li.style.display=li.dataset.t.includes(v)||li.textContent.toLowerCase().includes(v)?'':'none';});});
