@@ -94,8 +94,29 @@
             }
         });
     }
+    // Strażnik przewijania (Prezes, 2026-12-24: profil „wcale się nie przewija”).
+    // Moduły (menu boczne, czat, kreator profilu) zakładają inline overflow:hidden
+    // na html/body przy otwarciu okna; po zamknięciu blokada potrafiła zostać.
+    // Gdy żadne okno nie jest faktycznie otwarte i widoczne, zdejmujemy blokadę.
+    function hasOpenOverlay() {
+        if (document.querySelector('dialog[open], .lob-backdrop, .cc-lumi-mess-open')) return true;
+        return [...document.querySelectorAll('.modal-overlay.open, .lumina-modal-overlay:not([hidden])')]
+            .some(el => {
+                const style = getComputedStyle(el);
+                return style.display !== 'none' && style.visibility !== 'hidden' &&
+                    style.opacity !== '0' && el.getClientRects().length > 0;
+            });
+    }
+    function releaseScrollLock() {
+        if (hasOpenOverlay()) return;
+        for (const el of [document.documentElement, document.body]) {
+            if (el && el.style && el.style.overflow === 'hidden') el.style.overflow = '';
+        }
+        document.body.classList.remove('modal-open', 'lightbox-open');
+    }
     function refresh() {
         pending = false;
+        releaseScrollLock();
         hideZeroMatch();
         document.querySelectorAll('body.lumina-profile-standard .head-actions, body.lumina-profile-standard .hero-actions').forEach(update);
     }
@@ -110,6 +131,10 @@
                 (node.matches('button, a, .head-actions, .hero-actions') || node.querySelector(utilitySelector + ', .head-actions, .hero-actions'))))) schedule();
         }).observe(document.body, { childList: true, subtree: true });
         mobile.addEventListener('change', schedule);
+        // Blokada mogła zostać założona po starcie strony — sprawdzaj okresowo
+        // i tuż przed pierwszym dotykiem, żeby profil zawsze dał się przewijać.
+        if (typeof setInterval === 'function') setInterval(releaseScrollLock, 1000);
+        document.addEventListener('touchstart', releaseScrollLock, { passive: true, capture: true });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
     else init();

@@ -95,3 +95,12 @@ test('zero match is hidden in the profile header, like Facebook hides negative z
   assert.match(js, /hideZeroMatch/);
   assert.match(js, /Dopasowanie:/);
 });
+
+test('scroll lock guard releases stuck overflow hidden when no overlay is open', async () => {
+  const js = await readFile('js/lumina-profile-actions.js', 'utf8');
+  assert.match(js, /function releaseScrollLock\(\)/);
+  assert.match(js, /hasOpenOverlay\(\)/);
+  assert.match(js, /el\.style\.overflow === 'hidden'\) el\.style\.overflow = ''/);
+  assert.match(js, /setInterval\(releaseScrollLock, 1000\)/);
+  assert.match(js, /addEventListener\('touchstart', releaseScrollLock/);
+});
