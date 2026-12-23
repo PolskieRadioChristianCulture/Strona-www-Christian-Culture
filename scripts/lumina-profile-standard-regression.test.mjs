@@ -160,3 +160,14 @@ test('13. Mobile header standard: avatar centred on the cover edge, details cent
     );
   }
 });
+
+test('14. Profile page always scrolls vertically (Prezes 2026-12-24)', async () => {
+  const css = await readFile('css/lumina-profile-standard.css', 'utf8');
+  const block = css.slice(css.indexOf('11. PRZEWIJANIE PROFILU'));
+  assert.ok(block.length > 100, 'scroll section present');
+  assert.match(block, /html:has\(> body\.lumina-profile-standard\) \{[^}]*overflow-y: auto !important/);
+  assert.match(block, /html body\.lumina-profile-standard \{[^}]*overflow-y: visible !important/);
+  assert.match(block, /overflow-x: clip !important/);
+  assert.match(block, /touch-action: pan-y pinch-zoom/);
+  assert.match(block, /\.modal-overlay:not\(\.open\)[^}]*pointer-events: none !important/);
+});

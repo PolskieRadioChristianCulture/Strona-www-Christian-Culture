@@ -1042,3 +1042,41 @@ body.lumina-profile-standard :is(.head-user-tagline, .profile-meta-row) {
     }
     body.lumina-profile-standard .faith-badges-container { justify-content: center !important; }
 }
+
+/* ══════════ 11. PRZEWIJANIE PROFILU — ZAWSZE DZIAŁA (Prezes, 2026-12-24) ══════════
+ * Zgłoszenie: profil /lumina.cezaryrogowski „wcale się nie przewija”.
+ * Przyczyna: nakładka reguł — html { overflow-x: hidden } z resetu responsywnego
+ * oraz blokady inline overflow:hidden zakładane przez moduły (menu boczne, czat,
+ * kreator profilu), które po zamknięciu okna potrafiły zostać na html/body.
+ * Standard profilu wygrywa: pionowy scroll strony zawsze dostępny, poziomy
+ * przycięty przez clip (nie tworzy własnego kontenera przewijania), dotyk
+ * w pionie należy do strony. Okna modalne przewijają własną treść. */
+html:has(> body.lumina-profile-standard) {
+    overflow-x: clip !important;
+    overflow-y: auto !important;
+    height: auto !important;
+    min-height: 100% !important;
+    touch-action: pan-y pinch-zoom;
+}
+html body.lumina-profile-standard {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    max-height: none !important;
+    position: relative !important;
+    touch-action: pan-y pinch-zoom;
+}
+body.lumina-profile-standard .profile-container,
+body.lumina-profile-standard #profilePublicView {
+    overflow-y: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    touch-action: pan-y pinch-zoom;
+}
+/* Zamknięte nakładki nigdy nie przechwytują dotyku nad profilem. */
+body.lumina-profile-standard .modal-overlay:not(.open),
+body.lumina-profile-standard .lumina-modal-overlay[hidden],
+body.lumina-profile-standard .lumina-modal-overlay[aria-hidden="true"] {
+    pointer-events: none !important;
+}
