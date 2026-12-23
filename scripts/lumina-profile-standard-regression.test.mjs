@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
+import { applyPageStandard } from './cc-page-standard.mjs';
 
 const profileFiles = [
   'lumina.mariusz.html', // Reference profile
@@ -170,4 +171,32 @@ test('14. Profile page always scrolls vertically (Prezes 2026-12-24)', async () 
   assert.match(block, /overflow-x: clip !important/);
   assert.match(block, /touch-action: pan-y pinch-zoom/);
   assert.match(block, /\.modal-overlay:not\(\.open\)[^}]*pointer-events: none !important/);
+});
+
+
+test('15. Global module locks cannot freeze profile scrolling (Prezes 2026-12-24 00:28)', async () => {
+  const css = await readFile('css/lumina-profile-standard.css', 'utf8');
+  const block = css.slice(css.indexOf('12. PRZEWIJANIE PROFILU'));
+  assert.ok(block.length > 100, 'global lock section present');
+  assert.match(block, /html:has\(> body\.lumina-profile-standard\):not\(\.cc-chat-scroll-lock\)/);
+  assert.match(block, /body\.lumina-profile-standard:not\(\.lumina-support-modal-open\)/);
+  assert.match(block, /touch-action: pan-y pinch-zoom !important/);
+  assert.match(block, /#ccOmniOverlay:not\(\.cc-open\)[^}]*pointer-events: none !important/);
+  assert.match(block, /#ccGlobalChatOverlay:not\(\.is-open\)/);
+  assert.match(block, /\.lumina-replacer-overlay:not\(\.active\)/);
+});
+
+test('16. Built profile release always loads current scroll standard assets', () => {
+  const legacy = '<html><head><link rel="stylesheet" href="css/lumina-profile-standard.css?v=20261114_profile_avatar_v8"></head>' +
+    '<body class="lumina-profile-standard"><main class="profile-container"></main>' +
+    '<script defer src="/js/lumina-profile-actions.js?v=20261008_compact_v1"></script></body></html>';
+  const built = applyPageStandard('lumina.cezaryrgowski.html', legacy);
+  assert.match(built, /\/css\/lumina-profile-standard\.css\?v=20261224_scroll2/);
+  assert.match(built, /\/js\/lumina-profile-actions\.js\?v=20261224_scroll2/);
+  assert.doesNotMatch(built, /20261114_profile_avatar_v8|20261008_compact_v1/);
+
+  const missing = '<html><head></head><body class="lumina-profile-standard"><main class="profile-container"></main></body></html>';
+  const completed = applyPageStandard('lumina-profile.html', missing);
+  assert.match(completed, /lumina-profile-standard\.css\?v=20261224_scroll2/);
+  assert.match(completed, /lumina-profile-actions\.js\?v=20261224_scroll2/);
 });

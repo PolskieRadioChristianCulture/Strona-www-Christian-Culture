@@ -1080,3 +1080,47 @@ body.lumina-profile-standard .lumina-modal-overlay[hidden],
 body.lumina-profile-standard .lumina-modal-overlay[aria-hidden="true"] {
     pointer-events: none !important;
 }
+
+/* ══════════ 12. PRZEWIJANIE PROFILU — BLOKADY MODUŁÓW GLOBALNYCH ══════════
+ * Po pierwszej naprawie Prezes potwierdził 24.12.2026 o 00:28, że profil
+ * nadal się nie przewija. Moduły globalne wstrzykują własne arkusze po
+ * standardzie profilu: czat dodaje html.cc-chat-scroll-lock (reguła dla body
+ * remisowała specyficznością i wygrywała kolejnością), przeciąganie ikony
+ * czatu dodaje html.cc-fab-touch-dragging z touch-action:none, a modal
+ * wsparcia dodaje body.lumina-support-modal-open z overflow:hidden.
+ * Gdy okno jest faktycznie zamknięte, strażnik w lumina-profile-actions.js
+ * zdejmuje te klasy; poniższe reguły o wyższej specyficzności gwarantują,
+ * że samo pozostawienie klasy nie zablokuje dotyku ani pionowego scrolla. */
+html:has(> body.lumina-profile-standard):not(.cc-chat-scroll-lock):not(.cc-lumi-mess-open) {
+    overflow-x: clip !important;
+    overflow-y: auto !important;
+    overscroll-behavior-y: auto !important;
+    touch-action: pan-y pinch-zoom !important;
+    backface-visibility: visible !important;
+}
+html:has(> body.lumina-profile-standard) body.lumina-profile-standard:not(.lumina-support-modal-open):not(.modal-open):not(.lightbox-open) {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+    overscroll-behavior-y: auto !important;
+    touch-action: pan-y pinch-zoom !important;
+    backface-visibility: visible !important;
+}
+body.lumina-profile-standard .profile-container,
+body.lumina-profile-standard #profilePublicView,
+body.lumina-profile-standard .profile-body-grid,
+body.lumina-profile-standard .timeline-area {
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+    touch-action: pan-y pinch-zoom !important;
+}
+/* Zamknięte nakładki globalne nigdy nie przechwytują dotyku nad profilem. */
+body.lumina-profile-standard #ccOmniOverlay:not(.cc-open),
+body.lumina-profile-standard #ccGlobalChatOverlay:not(.is-open),
+body.lumina-profile-standard .cc-chat-drawer-overlay:not(.is-open),
+body.lumina-profile-standard #ccUnifiedChatHost[hidden],
+body.lumina-profile-standard .lumina-support-modal[hidden],
+body.lumina-profile-standard .lumina-replacer-overlay:not(.active) {
+    pointer-events: none !important;
+}
+

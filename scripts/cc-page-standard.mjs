@@ -13,6 +13,11 @@ export const FUNDACJA_RIBBON_SCRIPT = '/components/cc-fundacja-ribbon.js?v=20261
 export const KURS_CZYTELNY_CSS = '/css/lumina-courses.css?v=20261223_czytelny2';
 export const KURS_CZYTELNY_JS = '/js/cc-course-theme.js?v=20261223_czytelny2';
 export const TYPOGRAPHY_ORPHANS_SCRIPT = '/js/cc-typography-orphans.js?v=20261204_1';
+// Profile LUMINA: wspólny arkusz i strażnik przewijania zawsze w bieżącej wersji.
+// Historyczne pliki profili wskazują stare adresy ?v=, a telefon potrafi trzymać
+// je w pamięci podręcznej mimo rewalidacji — wydanie ujednolica adresy (24.12.2026).
+export const PROFILE_STANDARD_CSS = '/css/lumina-profile-standard.css?v=20261224_scroll2';
+export const PROFILE_ACTIONS_SCRIPT = '/js/lumina-profile-actions.js?v=20261224_scroll2';
 // #TOPTEN na muzycznych stronach EkoCC (spec. naturalnej rywalizacji §25): jeden komponent, zmiana w jednym miejscu.
 // Transmisje na żywo, OBS, embedy i LUMI KIDS są wykluczone wyżej w applyPageStandard.
 // /player celowo pominięty: aplikacja na pełny ekran — karta zasłoniłaby odtwarzacz (komponent i tak to wykrywa).
@@ -60,6 +65,22 @@ export function applyPageStandard(file, html) {
     }
     if (!html.includes('cc-course-theme.js')) {
       html = html.replace(/<\/body\s*>/i, `<script defer src="${KURS_CZYTELNY_JS}"></script>\n</body>`);
+    }
+  }
+  // Profile LUMINA (kanoniczny i historyczne pliki lumina.<slug>.html):
+  // jeden wspólny standard, bieżąca wersja arkusza i strażnika przewijania.
+  const isLuminaProfile = name === 'lumina-profile.html' ||
+    /^lumina\.[^/]+\.html$/.test(name) ||
+    /<body[^>]*class=["'][^"']*\blumina-profile-standard\b/i.test(html);
+  if (isLuminaProfile) {
+    html = html
+      .replace(/((?:href|src)=["'])(?:\/|(?:\.\.\/)+)?css\/lumina-profile-standard\.css(?:\?[^"']*)?(["'])/g, `$1${PROFILE_STANDARD_CSS}$2`)
+      .replace(/((?:href|src)=["'])(?:\/|(?:\.\.\/)+)?js\/lumina-profile-actions\.js(?:\?[^"']*)?(["'])/g, `$1${PROFILE_ACTIONS_SCRIPT}$2`);
+    if (!html.includes('lumina-profile-standard.css') && html.includes('</head>')) {
+      html = html.replace(/<\/head\s*>/i, `<link rel="stylesheet" href="${PROFILE_STANDARD_CSS}">\n</head>`);
+    }
+    if (!html.includes('lumina-profile-actions.js')) {
+      html = html.replace(/<\/body\s*>/i, `<script defer src="${PROFILE_ACTIONS_SCRIPT}"></script>\n</body>`);
     }
   }
   html = applyChannelNumbering(file, html);

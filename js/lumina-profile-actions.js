@@ -98,21 +98,52 @@
     // Moduły (menu boczne, czat, kreator profilu) zakładają inline overflow:hidden
     // na html/body przy otwarciu okna; po zamknięciu blokada potrafiła zostać.
     // Gdy żadne okno nie jest faktycznie otwarte i widoczne, zdejmujemy blokadę.
+    function isVisible(el) {
+        if (!el || el.hidden) return false;
+        const style = getComputedStyle(el);
+        return style.display !== 'none' && style.visibility !== 'hidden' &&
+            style.opacity !== '0' && el.getClientRects().length > 0;
+    }
     function hasOpenOverlay() {
-        if (document.querySelector('dialog[open], .lob-backdrop, .cc-lumi-mess-open')) return true;
-        return [...document.querySelectorAll('.modal-overlay.open, .lumina-modal-overlay:not([hidden])')]
-            .some(el => {
-                const style = getComputedStyle(el);
-                return style.display !== 'none' && style.visibility !== 'hidden' &&
-                    style.opacity !== '0' && el.getClientRects().length > 0;
-            });
+        // Sama klasa blokady (np. cc-lumi-mess-open) nie dowodzi otwartego okna:
+        // po zamknięciu czatu potrafiła zostać i blokować profil na stałe.
+        // Liczymy wyłącznie faktycznie otwarte i widoczne nakładki.
+        const openSelectors = [
+            'dialog[open]', '.lob-backdrop', '#ccOmniOverlay.cc-open',
+            '#ccGlobalChatOverlay.is-open', '.cc-chat-drawer-overlay.is-open',
+            '#ccUnifiedChatHost:not([hidden])', '.lumina-support-modal:not([hidden])',
+            '.lumina-replacer-overlay.active', '.modal-overlay.open',
+            '.lumina-modal-overlay:not([hidden])'
+        ].join(', ');
+        return [...document.querySelectorAll(openSelectors)].some(isVisible);
     }
     function releaseScrollLock() {
-        if (hasOpenOverlay()) return;
+        if (!document.body || hasOpenOverlay()) return;
+        const lockClasses = [
+            'cc-chat-scroll-lock', 'cc-fab-touch-dragging', 'cc-lumi-mess-open',
+            'modal-open', 'lightbox-open', 'lumina-support-modal-open'
+        ];
         for (const el of [document.documentElement, document.body]) {
-            if (el && el.style && el.style.overflow === 'hidden') el.style.overflow = '';
+            if (!el) continue;
+            el.classList.remove(...lockClasses);
+            if (!el.style) continue;
+            if (el.style.overflow === 'hidden') el.style.overflow = '';
+            for (const prop of ['overflow-x', 'overflow-y']) {
+                if (el.style.getPropertyValue(prop) === 'hidden') el.style.removeProperty(prop);
+            }
+            // Klasyczna blokada modalna: body position:fixed + top/width.
+            if (el.style.position === 'fixed') {
+                for (const prop of ['position', 'top', 'left', 'right', 'width']) {
+                    el.style.removeProperty(prop);
+                }
+            }
+            for (const prop of ['height', 'max-height']) {
+                const value = el.style.getPropertyValue(prop);
+                if (value === '100%' || value === '100vh' || value === '100dvh') {
+                    el.style.removeProperty(prop);
+                }
+            }
         }
-        document.body.classList.remove('modal-open', 'lightbox-open');
     }
     function refresh() {
         pending = false;
@@ -124,17 +155,34 @@
         if (!pending) { pending = true; requestAnimationFrame(refresh); }
     }
     function init() {
-        if (!document.body.classList.contains('lumina-profile-standard')) return;
+        if (!document.body) return;
+        if (!document.body.classList.contains('lumina-profile-standard')) {
+            // Historyczne pliki profili mają ten sam kontener; brak klasy nie
+            // może wyłączać wspólnego standardu ani strażnika przewijania.
+            if (!document.querySelector('.profile-container, #profilePublicView')) return;
+            document.body.classList.add('lumina-profile-standard');
+        }
         refresh();
         new MutationObserver(changes => {
             if (changes.some(change => [...change.addedNodes].some(node => node.nodeType === 1 &&
                 (node.matches('button, a, .head-actions, .hero-actions') || node.querySelector(utilitySelector + ', .head-actions, .hero-actions'))))) schedule();
         }).observe(document.body, { childList: true, subtree: true });
+        // Moduł globalny może założyć blokadę w dowolnej chwili po starcie:
+        // obserwujemy klasy i style html/body, nie tylko nowe przyciski.
+        const lockObserver = new MutationObserver(() => releaseScrollLock());
+        lockObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'style'] });
+        lockObserver.observe(document.body, { attributes: true, attributeFilter: ['class', 'style'] });
         mobile.addEventListener('change', schedule);
-        // Blokada mogła zostać założona po starcie strony — sprawdzaj okresowo
-        // i tuż przed pierwszym dotykiem, żeby profil zawsze dał się przewijać.
+        // Blokada mogła zostać założona po starcie strony albo wrócić z kartą
+        // z pamięci podręcznej przeglądarki (bfcache) — sprawdzaj okresowo,
+        // przy powrocie na stronę i tuż przed dotykiem.
         if (typeof setInterval === 'function') setInterval(releaseScrollLock, 1000);
         document.addEventListener('touchstart', releaseScrollLock, { passive: true, capture: true });
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) releaseScrollLock();
+        });
+        window.addEventListener('pageshow', releaseScrollLock);
+        window.addEventListener('focus', releaseScrollLock);
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
     else init();
