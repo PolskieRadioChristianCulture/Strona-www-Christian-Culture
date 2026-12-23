@@ -78,13 +78,20 @@ test('all standard profiles load the same root module and versioned CSS', async 
   assert.match(css, /min-height: 44px !important/);
   assert.match(css, /summary:focus-visible/);
   assert.match(css, /summary > \[aria-hidden\][^}]*display: inline !important/);
-  assert.match(css, /font-size: 0 !important;\s*color: #ffffff !important/);
+  assert.match(css, /PROFIL JAK NA FACEBOOKU/);
+  assert.match(css, /profile-actions-compact > :is\(button, a\)[\s\S]*?font-size: 0\.9rem !important/);
   assert.match(css, /profile-actions-more \{ display: contents !important/);
-  assert.match(css, /#followBtnText, #followCountBadge[^}]*display: none !important/);
+  assert.match(css, /#followBtnText, #heartBtnText, \.profile-action-label\) \{[\s\S]*?display: inline !important/);
   assert.match(css, /\[style\*="display:none"\][^}]*display: none !important/);
   assert.match(css, /\.cover-badge-banner:not\(:focus-within\)[^}]*600ms ease 5s forwards/);
   assert.match(css, /@keyframes lumina-cover-caption-fade[^]*?opacity: 0; visibility: hidden/);
   assert.match(css, /prefers-reduced-motion: reduce/);
   const video=await readFile('lumina-premium-video-avatar.js','utf8');
   assert.match(video, /wrap\._profileVideoBadge \|\| wrap\.querySelector/);
+});
+
+test('zero match is hidden in the profile header, like Facebook hides negative zeros', async () => {
+  const js = await readFile('js/lumina-profile-actions.js', 'utf8');
+  assert.match(js, /hideZeroMatch/);
+  assert.match(js, /Dopasowanie:/);
 });
