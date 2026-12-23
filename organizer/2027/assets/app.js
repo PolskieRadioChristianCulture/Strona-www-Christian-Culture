@@ -1,3 +1,11 @@
+/* Jeden przycisk „w górę” (Prezes 2026-12-23 16:06): globalny złoty #backToTopBtn
+   z js/cc-back-to-top.js NIE montuje się w Organizerze — zostaje tylko #ccTop pod czatem. */
+(function(){window.CCBackToTop=true;
+ function kill(){document.querySelectorAll('#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(function(el){el.remove();});}
+ kill();
+ try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var ns=ms[i].addedNodes;for(var j=0;j<ns.length;j++){var n=ns[j];if(n&&n.nodeType===1&&(n.id==='backToTopBtn'||n.id==='luminaScrollTop'||(n.classList&&(n.classList.contains('lumina-scroll-top')||n.classList.contains('lumina-scroll-top-btn')))))n.remove();else if(n&&n.querySelectorAll)n.querySelectorAll('#backToTopBtn,#luminaScrollTop').forEach(function(el){el.remove();});}}}).observe(document.documentElement,{childList:true,subtree:true});}catch(e){}
+ document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,500);setTimeout(kill,2000);setTimeout(kill,5000);
+})();
 /* Stopka usunięta na polecenie Prezesa 2026-12-23 */
 (function ccRemoveFooter(){var f=document.querySelector('footer');if(f)f.remove();})();
 const pn=parseInt(document.body.dataset.page||'0');
@@ -291,6 +299,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       if(t==='↑'||t==='⬆'||/^w górę$/i.test(t)) el.remove();
     });
     const tops=document.querySelectorAll('#ccTop'); tops.forEach((el,i)=>{if(i>0)el.remove();});
+    const mess=document.querySelectorAll('#ccMess'); mess.forEach((el,i)=>{if(i>0)el.remove();});
+    document.querySelectorAll('#backToTopBtn,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn').forEach(el=>el.remove());
   }
   dedupeUp(); setTimeout(dedupeUp,800); setTimeout(dedupeUp,2500);
   /* --- panel boczny: wszystkie wytyczne tutaj, nie na stronie --- */
