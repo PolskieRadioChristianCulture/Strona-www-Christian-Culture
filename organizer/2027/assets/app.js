@@ -37,9 +37,9 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     return null;
   }
   const user=loggedUser();
-  const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027 — 1010 stron 1:1 na telefon i komputer. Dzień na rozkładówce, sobota SZABAT. Zobacz:',url:ORG};
+  const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027. Dzień na rozkładówce, sobota SZABAT. Zobacz:',url:ORG};
   async function share(toFriend){
-    const data=toFriend?{title:shareData.title,text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027 — 1010 stron 1:1 na telefon i komputer:',url:ORG}:shareData;
+    const data=toFriend?{title:shareData.title,text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027:',url:ORG}:shareData;
     try{ if(navigator.share){await navigator.share(data); return;} }catch(e){ if(e&&e.name==='AbortError') return; }
     if(toFriend){ location.href='mailto:?subject='+encodeURIComponent(data.title)+'&body='+encodeURIComponent(data.text+' '+data.url); return; }
     try{ await navigator.clipboard.writeText(data.text+' '+data.url); toast('Link skopiowany — udostępniamTO ✓'); }
@@ -73,7 +73,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   <aside id="ccPanel" aria-label="Zasoby ekosystemu Christian Culture">
     <div class="cc-panel-head"><b>Ekosystem Christian Culture</b><button type="button" id="ccClose" aria-label="Zamknij panel">✕</button></div>
     ${links.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join('')}
-    <p class="small">Organizer Bliżej Boga 2027 • 1010 stron 1:1 • polskieradio.cc/organizer</p>
+    <p class="small">Organizer Bliżej Boga 2027 • polskieradio.cc/organizer</p>
   </aside>
   <div id="ccScrim"></div>
   <button type="button" id="ccTop" aria-label="Przewiń w górę">↑</button>
@@ -100,8 +100,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     gate.innerHTML=`<div class="cc-gate-card">
       <img src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="72" height="72">
       <h2>Organizer Bliżej Boga 2027</h2>
-      <p>1010 stron 1:1 na telefon, urządzenia mobilne i komputer (Windows i Mac).<br>
-      <b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
+      <p><b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
       <a class="cc-login" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">Zaloguj Google / Lumina →</a>
       <p class="small">Nie masz konta? Zalogowanie Google utworzy je bezpłatnie w LUMINA.<br>
       Po zalogowaniu wrócisz dokładnie na tę stronę Organizera.</p>
@@ -394,7 +393,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <img class="cc-hero-logo" src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="76" height="76">
       <p class="cc-eyebrow">ORGANIZER BLIŻEJ BOGA • 2027</p>
       <h1>Bliżej Boga.<br>Bliżej ludzi.<br><em>Dzień po dniu.</em></h1>
-      <p class="cc-hero-sub">1010 stron 1:1 na telefon i komputer.</p>
       <h2 class="cc-choose">Wybierz swój Organizer</h2>
       <p class="cc-choose-sub">Organizer kobiecy czy Organizer męski? Kliknięcie okładki otwiera pierwszą stronę.</p>
       <div class="cc-covers" role="list" aria-label="Wybierz Organizer kobiecy albo Organizer męski">
