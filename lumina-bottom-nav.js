@@ -2274,16 +2274,16 @@
 
         // Positioned directly ABOVE the detailed cookie banner (jedno pod drugim)
         const bannerHtml = `
-            <div id="luminaCookieConsentBanner" style="position:fixed; bottom:145px; right:20px; max-width:min(460px, calc(100vw - 40px)); background:rgba(9,14,30,0.96); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border:1px solid rgba(250,204,21,0.45); border-radius:16px; padding:12px 16px; box-shadow:0 12px 35px rgba(0,0,0,0.8); z-index:9999999; display:flex; align-items:center; justify-content:space-between; gap:12px; font-family:'Plus Jakarta Sans',sans-serif; color:#e2e8f0; transition:all 0.3s ease;">
+            <div id="luminaCookieConsentBanner" style="position:fixed; bottom:145px; right:20px; max-width:min(460px, calc(100vw - 40px)); background:rgba(9,14,30,0.96); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border:1px solid rgba(196,163,90,0.45); border-radius:16px; padding:12px 16px; box-shadow:0 12px 35px rgba(0,0,0,0.8); z-index:9999999; display:flex; align-items:center; justify-content:space-between; gap:12px; font-family:'Plus Jakarta Sans',sans-serif; color:#e2e8f0; transition:all 0.3s ease;">
                 <div style="font-size:0.8rem; line-height:1.4; flex:1;">
-                    <i class="fa-solid fa-shield-halved" style="color:#facc15; margin-right:4px;"></i>
+                    <i class="fa-solid fa-shield-halved" style="color:#E2CC9A; margin-right:4px;"></i>
                     Portal <b>LUMINA</b> szanuje Twoją prywatność. Używamy plików cookies i analityki do prawidłowego działania serwisu.
                 </div>
                 <div style="display:flex; align-items:center; gap:8px;">
-                    <button type="button" onclick="window.rejectLuminaCookies()" style="background:transparent; border:1px solid currentColor; color:inherit; font-weight:700; font-size:0.78rem; min-height:44px; padding:8px 14px; border-radius:10px; cursor:pointer; font-family:inherit; white-space:nowrap;">
+                    <button type="button" onclick="window.rejectLuminaCookies()" style="background:transparent; border:1px solid currentColor; color:inherit; font-weight:700; font-size:0.78rem; min-width:44px; min-height:44px; padding:8px 14px; border-radius:10px; cursor:pointer; font-family:inherit; white-space:nowrap;">
                         Odrzuć
                     </button>
-                    <button type="button" onclick="window.acceptLuminaCookies()" style="background:linear-gradient(135deg, #f59e0b, #d97706); border:none; color:#fff; font-weight:800; font-size:0.78rem; min-height:44px; padding:8px 14px; border-radius:10px; cursor:pointer; font-family:inherit; box-shadow:0 4px 12px rgba(245,158,11,0.35); white-space:nowrap;">
+                    <button type="button" onclick="window.acceptLuminaCookies()" style="background:#FF7A00; border:none; color:#fff; font-weight:800; font-size:0.78rem; min-width:44px; min-height:44px; padding:8px 14px; border-radius:10px; cursor:pointer; font-family:inherit; box-shadow:0 4px 12px rgba(255,122,0,0.35); white-space:nowrap;">
                         Zgadzam się ➔
                     </button>
                 </div>

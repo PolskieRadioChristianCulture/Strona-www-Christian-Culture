@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:35:53.136Z",
+  "generatedAt": "2026-12-23T08:10:00.220Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-13",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-13",
-      "idempotencyKey": "wzn:2026-12-13:day:347",
-      "verse": {
-        "day": 347,
-        "reference": "Księga Jeremiasza 33:3",
-        "referencePl": "Księga Jeremiasza 33,3",
-        "text": "Wołaj do mnie, a odpowiem ci i oznajmię ci rzeczy wielkie i ukryte, których nie znasz.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "c172a33561dcd62cfbae3afc6ad26e39ac039fd1f8a7d83d687cab06e0a36d38"
-      },
-      "themeId": "relacje",
-      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
-      "sections": {
-        "hook": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.",
-        "verseBlock": "📖 „Wołaj do mnie, a odpowiem ci i oznajmię ci rzeczy wielkie i ukryte, których nie znasz.”\nKsięga Jeremiasza 33,3 — przekład UBG-2025.",
-        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.\n\n📖 „Wołaj do mnie, a odpowiem ci i oznajmię ci rzeczy wielkie i ukryte, których nie znasz.”\nKsięga Jeremiasza 33,3 — przekład UBG-2025.\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-347-ksiega-jeremiasza-33-3.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Jeremiasza 33,3"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 268 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-14",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-14",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-15",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-15",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-16",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-16",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-17",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-17",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-18",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-18",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-19",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-19",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-20",
@@ -827,34 +729,34 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-21",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-21",
       "idempotencyKey": "wzn:2026-12-21:day:355",
       "verse": {
         "day": 355,
-        "reference": "List do Rzymian 15,13",
-        "referencePl": "List do Rzymian 15,13",
-        "text": "Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.",
-        "translation": "BCC",
-        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "reference": "Księga Habakuka 3:17-18",
+        "referencePl": "Księga Habakuka 3,17-18",
+        "text": "Choćby drzewo figowe nie zakwitło i nie było plonu w winnicach, choćby i owoc oliwy zawiódł, i pola nie przyniosły żywności, trzoda zniknęła z owczarni, i nie było bydła w oborach; Ja jednak będę się radował w PANU, rozraduję się w Bogu mojego zbawienia.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
         "canonicalVerified": true,
-        "sha256": "001aefa112e2c665a1762a0a9ced467f81a714ecc6346c2810335d6023320bf1"
+        "sha256": "ed33ee79876a24cf9f6bbad8ca96b6bca0447fdb33a6d5429b9eb8b3ec6efa9d"
       },
-      "themeId": "brak_nadziei",
-      "themeLabel": "Brak nadziei — nowy początek",
+      "themeId": "zbawienie",
+      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
       "sections": {
-        "hook": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.",
-        "verseBlock": "📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Nadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.",
+        "hook": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.",
+        "verseBlock": "📖 „Choćby drzewo figowe nie zakwitło i nie było plonu w winnicach, choćby i owoc oliwy zawiódł, i pola nie przyniosły żywności, trzoda zniknęła z owczarni, i nie było bydła w oborach; Ja jednak będę się radował w PANU, rozraduję się w Bogu mojego zbawienia.”\nKsięga Habakuka 3,17-18 — przekład UBG-2025.",
+        "reflection": "Każdy człowiek szuka sensu, akceptacji i pewności, że jego życie ma trwałą wartość. Ewangelia odpowiada na to poszukiwanie, wskazując na Chrystusa jako jedynego Zbawiciela, który oddał życie z miłości do świata. Zatrzymaj się dziś nad tą prawdą i otwórz serce na Jej światło.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
         "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
         "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.\n\n📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).\n\nNadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-21.jpg",
+      "bodyText": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.\n\n📖 „Choćby drzewo figowe nie zakwitło i nie było plonu w winnicach, choćby i owoc oliwy zawiódł, i pola nie przyniosły żywności, trzoda zniknęła z owczarni, i nie było bydła w oborach; Ja jednak będę się radował w PANU, rozraduję się w Bogu mojego zbawienia.”\nKsięga Habakuka 3,17-18 — przekład UBG-2025.\n\nKażdy człowiek szuka sensu, akceptacji i pewności, że jego życie ma trwałą wartość. Ewangelia odpowiada na to poszukiwanie, wskazując na Chrystusa jako jedynego Zbawiciela, który oddał życie z miłości do świata. Zatrzymaj się dziś nad tą prawdą i otwórz serce na Jej światło.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-355-ksiega-habakuka-3-17-18.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -865,19 +767,117 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "List do Rzymian 15,13"
+            "detail": "Księga Habakuka 3,17-18"
           },
           {
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 305 zn."
+            "detail": "zdania refleksji: 3, długość: 275 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 9,
+      "runDate": "2026-12-22",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-22",
+      "idempotencyKey": "wzn:2026-12-22:day:356",
+      "verse": {
+        "day": 356,
+        "reference": "Księga Sofoniasza 3:17",
+        "referencePl": "Księga Sofoniasza 3,17",
+        "text": "PAN, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "d3690dffbbb5f07958c8d0f4c7280435ef9faf1456add3f2593f80a590e7d6c8"
+      },
+      "themeId": "wdziecznosc",
+      "themeLabel": "Wdzięczność — dostrzeganie dobra",
+      "sections": {
+        "hook": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.",
+        "verseBlock": "📖 „PAN, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:”\nKsięga Sofoniasza 3,17 — przekład UBG-2025.",
+        "reflection": "W codziennym biegu łatwo skupiać się wyłącznie na tym, czego jeszcze brakuje lub co wymaga naprawy. Tymczasem Pismo Święte uczy dostrzegać Bożą dobroć w zwykłych darach życia, relacjach i sile na kolejny poranek. Spróbuj dziś nazwać choć jedną rzecz, za którą możesz szczerze podziękować Bogu.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.\n\n📖 „PAN, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:”\nKsięga Sofoniasza 3,17 — przekład UBG-2025.\n\nW codziennym biegu łatwo skupiać się wyłącznie na tym, czego jeszcze brakuje lub co wymaga naprawy. Tymczasem Pismo Święte uczy dostrzegać Bożą dobroć w zwykłych darach życia, relacjach i sile na kolejny poranek. Spróbuj dziś nazwać choć jedną rzecz, za którą możesz szczerze podziękować Bogu.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-356-ksiega-sofoniasza-3-17.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Sofoniasza 3,17"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 293 zn."
           },
           {
             "id": "publisher_disclosed",
@@ -926,33 +926,33 @@
     },
     {
       "dayIndex": 10,
-      "runDate": "2026-12-22",
+      "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-22",
-      "idempotencyKey": "wzn:2026-12-22:day:356",
+      "postId": "wzn_post_2026-12-23",
+      "idempotencyKey": "wzn:2026-12-23:day:357",
       "verse": {
-        "day": 356,
-        "reference": "Księga Izajasza 9,5",
-        "referencePl": "Księga Izajasza 9,5",
-        "text": "Bo dziecię nam się narodziło, syn nam jest dany, a władza na Jego ramieniu spocznie; i nazwą Go: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.",
-        "translation": "BCC",
-        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "day": 357,
+        "reference": "Księga Zachariasza 4:6",
+        "referencePl": "Księga Zachariasza 4,6",
+        "text": "Wtedy odpowiedział mi: Oto słowo PANA do Zorobabela: Nie wojskiem ani siłą, ale moim Duchem, mówi PAN zastępów.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
         "canonicalVerified": true,
-        "sha256": "932121ce9258472387c57d00e30c15b6768cef49748fa944f18e29a757b9743c"
+        "sha256": "58d01da9996e4620c8cfadce56e720b1e5ef16e174c2d4ae1cddb38f92947af5"
       },
-      "themeId": "niepokoj",
-      "themeLabel": "Niepokój — zaufanie i Boży pokój",
+      "themeId": "relacje",
+      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
       "sections": {
-        "hook": "🕊️ Zanim pobiegniesz dalej, przeczytaj jedno zdanie o pokoju.",
-        "verseBlock": "📖 „Bo dziecię nam się narodziło, syn nam jest dany, a władza na Jego ramieniu spocznie; i nazwą Go: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.”\nKsięga Izajasza 9,5 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Kiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.",
+        "hook": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.",
+        "verseBlock": "📖 „Wtedy odpowiedział mi: Oto słowo PANA do Zorobabela: Nie wojskiem ani siłą, ale moim Duchem, mówi PAN zastępów.”\nKsięga Zachariasza 4,6 — przekład UBG-2025.",
+        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "🕊️ Zanim pobiegniesz dalej, przeczytaj jedno zdanie o pokoju.\n\n📖 „Bo dziecię nam się narodziło, syn nam jest dany, a władza na Jego ramieniu spocznie; i nazwą Go: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.”\nKsięga Izajasza 9,5 — przekład Biblia Christian Culture (BCC).\n\nKiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-22.jpg",
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.\n\n📖 „Wtedy odpowiedział mi: Oto słowo PANA do Zorobabela: Nie wojskiem ani siłą, ale moim Duchem, mówi PAN zastępów.”\nKsięga Zachariasza 4,6 — przekład UBG-2025.\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-357-ksiega-zachariasza-4-6.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -963,19 +963,19 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "Księga Izajasza 9,5"
+            "detail": "Księga Zachariasza 4,6"
           },
           {
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 275 zn."
+            "detail": "zdania refleksji: 3, długość: 268 zn."
           },
           {
             "id": "publisher_disclosed",

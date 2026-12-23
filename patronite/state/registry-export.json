@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-14T06:00:01.428Z",
+  "exportedAt": "2026-12-23T15:00:00.449Z",
   "flags": [
     {
       "key": "kill_switch",
@@ -14,8 +14,8 @@
       "updated_by": "owner_l0_2026-11-20"
     }
   ],
-  "jobsCount": 8,
-  "zrzutkaJobsCount": 8,
+  "jobsCount": 11,
+  "zrzutkaJobsCount": 11,
   "jobs": [
     {
       "job_id": "PAT-20261123-mission-report",
@@ -1104,6 +1104,414 @@
           "created_at": "2026-12-14T06:00:01.100Z"
         }
       ]
+    },
+    {
+      "job_id": "PAT-20261216-behind-the-scenes",
+      "created_at": "2026-12-16T15:00:00.921Z",
+      "scheduled_for": "2026-12-16T18:00:00+01:00",
+      "prep_at": "2026-12-16T16:00:00+01:00",
+      "series_type": "behind-the-scenes",
+      "title": "Za kulisami CC: budujemy czystą społeczność LUMINA bez manipulacji",
+      "topic_key": "src-behind-scenes-lumina-spolecznosc",
+      "content_hash": "9d3c0ea17a2c16574aa0ad705e3af942136c2de48dceb8e0faf6093c1e9f5f44",
+      "sources_json": "[{\"sourceName\":\"polskieradio.cc/lumina\",\"sourceRef\":\"lumina.html + lumina-tablica.html\",\"verifiedDate\":\"2026-12-16\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/lumina\",\"claim\":\"Rozwijamy portal społecznościowy LUMINA — bezpieczną przestrzeń rozmowy, modlitwy i świadectw bez reklam\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 66, zajawka 143, treść 1245).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 804 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-tworcy-wolontariat.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261216-behind-the-scenes\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261216-behind-the-scenes\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261216-behind-the-scenes",
+      "remote_post_id": "PAT-20261216-behind-the-scenes",
+      "verified_at": "2026-12-16T15:00:00.918Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "polskieradio.cc/lumina",
+          "sourceRef": "lumina.html + lumina-tablica.html",
+          "verifiedDate": "2026-12-16",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/lumina",
+          "claim": "Rozwijamy portal społecznościowy LUMINA — bezpieczną przestrzeń rozmowy, modlitwy i świadectw bez reklam"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 66, zajawka 143, treść 1245)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 804 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-tworcy-wolontariat.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261216-behind-the-scenes-EV-1",
+          "job_id": "PAT-20261216-behind-the-scenes",
+          "claim": "Rozwijamy portal społecznościowy LUMINA — bezpieczną przestrzeń rozmowy, modlitwy i świadectw bez reklam",
+          "status": "ZREALIZOWANE",
+          "source_name": "polskieradio.cc/lumina",
+          "source_ref": "lumina.html + lumina-tablica.html",
+          "verified_date": "2026-12-16",
+          "created_at": "2026-12-16T15:00:00.922Z"
+        }
+      ]
+    },
+    {
+      "job_id": "PAT-20261218-thank-you",
+      "created_at": "2026-12-18T07:00:00.843Z",
+      "scheduled_for": "2026-12-18T10:00:00+01:00",
+      "prep_at": "2026-12-18T08:00:00+01:00",
+      "series_type": "thank-you",
+      "title": "Dzięki, że jesteś: wierność Boga niesie nas w dzień Pańskiego odpoczynku",
+      "topic_key": "src-thankyou-bible-ROM-8-28",
+      "content_hash": "e8f072128f949260a2df916639f171f57d0890d7abfd60c4142c71c6c0da1e2e",
+      "sources_json": "[{\"sourceName\":\"Uwspółcześniona Biblia Gdańska (polskieradio.cc/mojabiblia)\",\"sourceRef\":\"data/bible/szukaj-ubg.json#ROM:8:28\",\"verifiedDate\":\"2026-12-18\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/mojabiblia\",\"claim\":\"Wdzięczność za wspólne niesienie Słowa Bożego przed nadchodzącym szabatem (List do Rzymian 8:28)\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 72, zajawka 144, treść 1491).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano werset List do Rzymian 8:28 w UBG-2025.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 772 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261218-thank-you\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261218-thank-you\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261218-thank-you",
+      "remote_post_id": "PAT-20261218-thank-you",
+      "verified_at": "2026-12-18T07:00:00.841Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "Uwspółcześniona Biblia Gdańska (polskieradio.cc/mojabiblia)",
+          "sourceRef": "data/bible/szukaj-ubg.json#ROM:8:28",
+          "verifiedDate": "2026-12-18",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/mojabiblia",
+          "claim": "Wdzięczność za wspólne niesienie Słowa Bożego przed nadchodzącym szabatem (List do Rzymian 8:28)"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 72, zajawka 144, treść 1491)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano werset List do Rzymian 8:28 w UBG-2025."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 772 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261218-thank-you-EV-1",
+          "job_id": "PAT-20261218-thank-you",
+          "claim": "Wdzięczność za wspólne niesienie Słowa Bożego przed nadchodzącym szabatem (List do Rzymian 8:28)",
+          "status": "ZREALIZOWANE",
+          "source_name": "Uwspółcześniona Biblia Gdańska (polskieradio.cc/mojabiblia)",
+          "source_ref": "data/bible/szukaj-ubg.json#ROM:8:28",
+          "verified_date": "2026-12-18",
+          "created_at": "2026-12-18T07:00:00.844Z"
+        }
+      ]
+    },
+    {
+      "job_id": "PAT-20261221-mission-report",
+      "created_at": "2026-12-21T06:00:00.919Z",
+      "scheduled_for": "2026-12-21T09:00:00+01:00",
+      "prep_at": "2026-12-21T07:00:00+01:00",
+      "series_type": "mission-report",
+      "title": "Dziennik Misji: MojaBiblia Interlinearna z kodami Stronga i trybem Czytnika",
+      "topic_key": "src-mojabiblia-interlinearna",
+      "content_hash": "b699c6d05712479191e7814655af98ce894ce0da3e8d97918fa79bf0a1058409",
+      "sources_json": "[{\"sourceName\":\"polskieradio.cc/mojabiblia\",\"sourceRef\":\"mojabiblia.html + data/bible/szukaj-ubg.json\",\"verifiedDate\":\"2026-12-21\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/mojabiblia\",\"claim\":\"MojaBiblia Interlinearna udostępnia 4 polskie przekłady Pisma Świętego, kody Stronga oraz nowy tryb Czytnika\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 75, zajawka 148, treść 1388).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 811 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261221-mission-report\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261221-mission-report\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261221-mission-report",
+      "remote_post_id": "PAT-20261221-mission-report",
+      "verified_at": "2026-12-21T06:00:00.917Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "polskieradio.cc/mojabiblia",
+          "sourceRef": "mojabiblia.html + data/bible/szukaj-ubg.json",
+          "verifiedDate": "2026-12-21",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/mojabiblia",
+          "claim": "MojaBiblia Interlinearna udostępnia 4 polskie przekłady Pisma Świętego, kody Stronga oraz nowy tryb Czytnika"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 75, zajawka 148, treść 1388)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 811 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261221-mission-report-EV-1",
+          "job_id": "PAT-20261221-mission-report",
+          "claim": "MojaBiblia Interlinearna udostępnia 4 polskie przekłady Pisma Świętego, kody Stronga oraz nowy tryb Czytnika",
+          "status": "ZREALIZOWANE",
+          "source_name": "polskieradio.cc/mojabiblia",
+          "source_ref": "mojabiblia.html + data/bible/szukaj-ubg.json",
+          "verified_date": "2026-12-21",
+          "created_at": "2026-12-21T06:00:00.920Z"
+        }
+      ]
     }
   ],
   "zrzutkaJobs": [
@@ -1994,6 +2402,348 @@
             "passed": true,
             "status": "PASS",
             "message": "Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261216-behind-the-scenes",
+      "patronite_job_id": "PAT-20261216-behind-the-scenes",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-16T15:00:01.240Z",
+      "scheduled_for": "2026-12-16T18:00:00+01:00",
+      "prep_at": "2026-12-16T16:00:00+01:00",
+      "series_type": "behind-the-scenes",
+      "title": "Za kulisami CC: budujemy czystą społeczność LUMINA bez manipulacji",
+      "topic_key": "src-behind-scenes-lumina-spolecznosc",
+      "content_hash": "9d3c0ea17a2c16574aa0ad705e3af942136c2de48dceb8e0faf6093c1e9f5f44",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 66, zajawka 143, treść 1245).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 802 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-tworcy-wolontariat.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261216-behind-the-scenes\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261216-behind-the-scenes\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261216-behind-the-scenes",
+      "remote_update_id": "ZRZ-20261216-behind-the-scenes",
+      "verified_at": "2026-12-16T15:00:01.239Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 66, zajawka 143, treść 1245)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 802 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-tworcy-wolontariat.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261218-thank-you",
+      "patronite_job_id": "PAT-20261218-thank-you",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-18T07:00:01.134Z",
+      "scheduled_for": "2026-12-18T10:00:00+01:00",
+      "prep_at": "2026-12-18T08:00:00+01:00",
+      "series_type": "thank-you",
+      "title": "Dzięki, że jesteś: wierność Boga niesie nas w dzień Pańskiego odpoczynku",
+      "topic_key": "src-thankyou-bible-ROM-8-28",
+      "content_hash": "3ac105f4442dc82a7f82c98b0ca8c264296a349344b5d140fabb205e8a6cae22",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 72, zajawka 146, treść 1494).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano werset List do Rzymian 8:28 w UBG-2025.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 769 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261218-thank-you\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261218-thank-you\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261218-thank-you",
+      "remote_update_id": "ZRZ-20261218-thank-you",
+      "verified_at": "2026-12-18T07:00:01.133Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 72, zajawka 146, treść 1494)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano werset List do Rzymian 8:28 w UBG-2025."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 769 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261221-mission-report",
+      "patronite_job_id": "PAT-20261221-mission-report",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-21T06:00:01.215Z",
+      "scheduled_for": "2026-12-21T09:00:00+01:00",
+      "prep_at": "2026-12-21T07:00:00+01:00",
+      "series_type": "mission-report",
+      "title": "Dziennik Misji: MojaBiblia Interlinearna z kodami Stronga i trybem Czytnika",
+      "topic_key": "src-mojabiblia-interlinearna",
+      "content_hash": "499eeb02ee49afbe86e62de03aa21ad11147946afcebd384151fb227475739cf",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 75, zajawka 148, treść 1391).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 809 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261221-mission-report\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261221-mission-report\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261221-mission-report",
+      "remote_update_id": "ZRZ-20261221-mission-report",
+      "verified_at": "2026-12-21T06:00:01.214Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 75, zajawka 148, treść 1391)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 809 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg"
           },
           {
             "id": "links_valid",

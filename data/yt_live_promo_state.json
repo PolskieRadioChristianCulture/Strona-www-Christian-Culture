@@ -1,7 +1,79 @@
 {
-  "lastPromotedIndex": 0,
-  "lastPromotedDate": "2026-12-17",
+  "lastPromotedIndex": 3,
+  "lastPromotedDate": "2026-12-23",
   "history": [
+    {
+      "date": "2026-12-23",
+      "channelName": "Biblia Audio CC",
+      "handle": "@bibliaaudiocc",
+      "url": "https://www.youtube.com/@bibliaaudiocc/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "ONybrX2MDNGfUDngkNQK"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "channelName": "Christian Culture TV",
+      "handle": "@ChristianCultureTV",
+      "url": "https://www.youtube.com/@ChristianCultureTV/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "ZlRzHvoEAv7mjraYLO9N"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "channelName": "Osobowość +",
+      "handle": "@osobowoscPLUS",
+      "url": "https://www.youtube.com/@osobowoscPLUS/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "75BCvsnnsZoP5made7hn"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
     {
       "date": "2026-12-17",
       "channelName": "Polskie Radio CC",

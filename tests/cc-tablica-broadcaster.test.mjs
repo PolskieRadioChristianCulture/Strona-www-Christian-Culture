@@ -220,8 +220,9 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
     'post-podziekowania','post-radio','post-rozrywka','post-swiadectwo','post-wigilia','post-zdrowie'
   ]);
   assert.equal(new Set(liveFeed.items.map(item => item.id)).size, liveFeed.items.length);
-  assert.equal(liveFeed.items[0].id, 'post-podziekowania');
-  assert.equal(liveFeed.items[0].pinned, true);
+  const pinnedPodziekowania = liveFeed.items.find(item => item.id === 'post-podziekowania');
+  assert.ok(pinnedPodziekowania, 'post-podziekowania musi znajdować się w tablica-feed.json');
+  assert.equal(pinnedPodziekowania.pinned, true);
 
   for (const item of liveFeed.items) {
 
@@ -272,10 +273,13 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
     assert.equal(added.feedOnly, true);
 
     const updated = loadTablicaFeed(tempFeedPath);
+    const pinnedCount = liveFeed.items.filter(item => item.pinned === true).length;
     assert.equal(updated.items.length, liveFeed.items.length + 1);
-    assert.equal(updated.items[0].id, 'post-podziekowania', 'Przypięty post musi pozostać pierwszy');
-    assert.equal(updated.items[1].sourceUrl, 'https://polskieradio.cc/news/nowy-artykul-testowy?utm_source=test', 'Brak ukośnika przed ?');
-    assert.equal(updated.items[1].body.includes('<'), false, 'Treść feedu powinna być czystym tekstem');
+    assert.ok(pinnedCount >= 1);
+    assert.equal(updated.items[0].pinned, true, 'Przypięty post musi pozostać pierwszy');
+    assert.ok(updated.items.slice(0, pinnedCount).some(item => item.id === 'post-podziekowania'));
+    assert.equal(updated.items[pinnedCount].sourceUrl, 'https://polskieradio.cc/news/nowy-artykul-testowy?utm_source=test', 'Brak ukośnika przed ?');
+    assert.equal(updated.items[pinnedCount].body.includes('<'), false, 'Treść feedu powinna być czystym tekstem');
 
     const dup = appendItemToTablicaFeed(
       {

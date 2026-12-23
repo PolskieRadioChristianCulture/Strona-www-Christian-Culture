@@ -51,17 +51,39 @@ test('wiadomosc_z_nieba_2026-12-13.jpg zawiera wyrenderowany werset i przechodzi
   assert.equal(check.width, 1080);
   assert.equal(check.height, 1080);
 
-  const bank = await buildPromoBank('2026-12-13', { allowRemoteFetch: false });
-  const wznPromo = bank.find((p) => p.id === 'promo_wiadomosc_z_nieba_2026-12-13');
-  assert.ok(wznPromo);
-  assert.equal(path.resolve(wznPromo.image), path.resolve(card20261213));
-  assert.match(wznPromo.text, /Jeremiasza/);
-  await validateCommunityPayload(wznPromo);
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'wzn-guard-data-'));
+  try {
+    const fixtureDataPath = path.join(tmpDir, 'data.json');
+    fs.writeFileSync(
+      fixtureDataPath,
+      JSON.stringify({
+        tenDays: [
+          {
+            runDate: '2026-12-13',
+            verse: {
+              referencePl: 'Księga Jeremiasza 33,3',
+              text: 'Wołaj do mnie, a odpowiem ci i oznajmię ci rzeczy wielkie i ukryte, których nie znasz.'
+            }
+          }
+        ]
+      }),
+      'utf8'
+    );
 
-  const akPromo = bank.find((p) => p.id === 'promo_mojabiblia_akademia');
-  assert.ok(akPromo);
-  assert.equal(path.basename(akPromo.image), 'akademia_biblijna_logo_gold.jpg');
-  assert.equal(fs.existsSync(akPromo.image), true);
+    const bank = await buildPromoBank('2026-12-13', { allowRemoteFetch: false, dataPath: fixtureDataPath });
+    const wznPromo = bank.find((p) => p.id === 'promo_wiadomosc_z_nieba_2026-12-13');
+    assert.ok(wznPromo);
+    assert.equal(path.resolve(wznPromo.image), path.resolve(card20261213));
+    assert.match(wznPromo.text, /Jeremiasza/);
+    await validateCommunityPayload(wznPromo);
+
+    const akPromo = bank.find((p) => p.id === 'promo_mojabiblia_akademia');
+    assert.ok(akPromo);
+    assert.equal(path.basename(akPromo.image), 'akademia_biblijna_logo_gold.jpg');
+    assert.equal(fs.existsSync(akPromo.image), true);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 });
 
 test('brak wpisu dla przyszłej daty nie cofa się do [0] i blokuje pusty post Wiadomość z Nieba', async () => {
