@@ -276,3 +276,172 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     catch(e){textEl.select();document.execCommand('copy');status.textContent='Tekst skopiowany ✓';}
   });
 })();
+
+/* ===== PREMIUM 2026-12-23 12:50 — najwyższy światowy standard klasy premium =====
+   Uwagi Prezesa: okładki do wyboru, kalendarz na wierzchu, wytyczne w panelu bocznym,
+   jeden przycisk „w górę” pod czatem, skan jako wyskakujące powiadomienie/modal,
+   nowoczesna aplikacja z efektem wow. Treść stron 1:1 bez zmian. */
+(function(){
+  const isIndex=!pn;
+  const main=document.querySelector('main');
+  document.body.classList.add('cc-premium');
+  /* --- jeden przycisk w górę: usuń duplikaty spoza Organizera --- */
+  function dedupeUp(){
+    document.querySelectorAll('button,a').forEach(el=>{
+      if(el.id==='ccTop'||el.id==='ccMess')return;
+      const t=(el.textContent||'').trim();
+      if(t==='↑'||t==='⬆'||/^w górę$/i.test(t)) el.remove();
+    });
+    const tops=document.querySelectorAll('#ccTop'); tops.forEach((el,i)=>{if(i>0)el.remove();});
+  }
+  dedupeUp(); setTimeout(dedupeUp,800); setTimeout(dedupeUp,2500);
+  /* --- panel boczny: wszystkie wytyczne tutaj, nie na stronie --- */
+  const panel=document.getElementById('ccPanel');
+  const actions=main?main.querySelector('.cc-actions'):null;
+  if(panel){
+    const guide=document.createElement('div');
+    guide.className='cc-guide';
+    guide.innerHTML=`
+      <h3>Jak korzystać z Organizera</h3>
+      <p><b>1. Wybierz okładkę</b> — dla kobiet albo dla mężczyzn. Kliknięcie otwiera pierwszą stronę.</p>
+      <p><b>2. Kalendarz</b> jest na stronie głównej Organizera — dotknij dnia, a otworzy się jego rozkładówka.</p>
+      <p><b>3. Kod QR</b> z kartki papierowej otwiera dokładnie tę samą stronę cyfrową.</p>
+      <p><b>4. Skan kartki:</b> powiadomienie „Zeskanuj” otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
+      <p><b>5. Notatki</b> pod każdą stroną zapisują się automatycznie na tym urządzeniu.</p>
+      <p><b>6. Rozkładówka:</b> na komputerze dzień widać obok siebie, na telefonie strony układają się jedna pod drugą.</p>
+      <div class="cc-paper-ad"><b>📖 Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego 1:1, gdy tylko ruszy druk.</span></div>
+      <h3>Udostępnij i wesprzyj</h3>`;
+    const head=panel.querySelector('.cc-panel-head');
+    if(head) head.insertAdjacentElement('afterend',guide); else panel.prepend(guide);
+    if(actions) guide.appendChild(actions);
+  }
+  /* --- dolna nawigacja aplikacji --- */
+  const base=isIndex?'':'../';
+  const nav=document.createElement('nav');
+  nav.className='cc-appnav'; nav.setAttribute('aria-label','Nawigacja Organizera');
+  nav.innerHTML=`
+    <a href="${base}"><span>📕</span>Okładki</a>
+    <a href="${base}#kalendarz"><span>📅</span>Kalendarz</a>
+    <button type="button" id="ccNavScan"><span>📷</span>Skan</button>
+    <button type="button" id="ccNavPanel"><span>☰</span>Panel</button>`;
+  document.body.appendChild(nav);
+  const edge=document.getElementById('ccEdge');
+  document.getElementById('ccNavPanel').addEventListener('click',()=>{if(edge)edge.click();});
+  /* --- skan: modal + wyskakujące powiadomienie (nie blok na stronie) --- */
+  const scanBox=document.querySelector('.cc-scan');
+  let modal=null;
+  function openScan(){
+    if(!scanBox){ location.href=base+'strona-0001/?skan=1'; return; }
+    if(!modal){
+      modal=document.createElement('div'); modal.className='cc-modal'; modal.id='ccScanModal';
+      modal.innerHTML='<div class="cc-modal-card"><button type="button" class="cc-modal-x" aria-label="Zamknij">✕</button></div>';
+      modal.querySelector('.cc-modal-card').appendChild(scanBox);
+      document.body.appendChild(modal);
+      modal.querySelector('.cc-modal-x').addEventListener('click',()=>modal.classList.remove('open'));
+      modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open');});
+    }
+    modal.classList.add('open');
+  }
+  document.getElementById('ccNavScan').addEventListener('click',openScan);
+  if(scanBox){
+    scanBox.remove(); /* z głównego widoku — żyje tylko w modalu */
+    if(new URLSearchParams(location.search).get('skan')==='1') setTimeout(openScan,400);
+    let shown=false; try{shown=sessionStorage.getItem('cc-scan-pop')==='1';}catch(e){}
+    if(!shown && !document.body.classList.contains('cc-locked')){
+      setTimeout(()=>{
+        const pop=document.createElement('div'); pop.className='cc-pop'; pop.setAttribute('role','dialog');
+        pop.innerHTML=`<div><b>📷 Masz kartkę papierową?</b><span>Zeskanuj ją — treść trafi do notatek tej strony.</span></div>
+          <button type="button" id="ccPopScan">Zeskanuj</button><button type="button" id="ccPopLater" class="ghost">Później</button>`;
+        document.body.appendChild(pop);
+        requestAnimationFrame(()=>pop.classList.add('show'));
+        const done=()=>{pop.classList.remove('show');setTimeout(()=>pop.remove(),350);try{sessionStorage.setItem('cc-scan-pop','1');}catch(e){}};
+        pop.querySelector('#ccPopScan').addEventListener('click',()=>{done();openScan();});
+        pop.querySelector('#ccPopLater').addEventListener('click',done);
+        setTimeout(()=>{if(pop.isConnected)done();},14000);
+      },1400);
+    }
+  }
+  /* --- strona dnia: pasek postępu, czysty widok strony --- */
+  if(pn&&main){
+    const bar=document.createElement('div'); bar.className='cc-progress';
+    bar.innerHTML=`<span style="width:${Math.max(1,Math.round(pn/1010*100))}%"></span>`;
+    document.body.appendChild(bar);
+    const userbar=main.querySelector('.cc-userbar'); if(userbar)userbar.remove();
+  }
+  /* --- strona główna: okładki + kalendarz na wierzchu (efekt wow) --- */
+  if(isIndex&&main){
+    document.body.classList.remove('cc-locked');
+    const gate=document.getElementById('ccGate'); if(gate)gate.remove();
+    const intro=main.querySelectorAll(':scope > h1, :scope > p.small, :scope > nav');
+    intro.forEach(el=>el.classList.add('cc-hide'));
+    const covers=[
+      ['biblijny-kobiety','BIBLIJNY','ORGANIZER','DLA KOBIET','„Twoje słowo jest lampą dla moich stóp…”','Ps 119,105','cover-women'],
+      ['biblijny-mezczyzni','BIBLIJNY','ORGANIZER','DLA MĘŻCZYZN','„Słowo Twoje, Panie, trwa na wieki…”','Ps 119,89','cover-men'],
+      ['chrzescijanski-kobiety','CHRZEŚCIJAŃSKI','ORGANIZER','DLA KOBIET','Siła i godność są jej strojem','Prz 31,25','cover-women2'],
+      ['chrzescijanski-mezczyzni','CHRZEŚCIJAŃSKI','ORGANIZER','DLA MĘŻCZYZN','Bądź mocny i odważny','Joz 1,9','cover-men2']
+    ];
+    const hero=document.createElement('section'); hero.className='cc-hero';
+    hero.innerHTML=`
+      <img class="cc-hero-logo" src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="76" height="76">
+      <p class="cc-eyebrow">ORGANIZER BLIŻEJ BOGA • 2027</p>
+      <h1>Bliżej Boga.<br>Bliżej ludzi.<br><em>Dzień po dniu.</em></h1>
+      <p class="cc-hero-sub">1010 stron 1:1 na telefon i komputer. Wybierz swoją okładkę — kliknięcie otwiera pierwszą stronę.</p>
+      <div class="cc-covers" role="list" aria-label="Wybierz Organizer dla kobiet albo dla mężczyzn">
+      ${covers.map(c=>`<a class="cc-cover ${c[6]}" role="listitem" data-edition="${c[0]}" href="strona-0001/?edycja=${c[0]}" aria-label="Wybierz Organizer ${c[3].toLowerCase()} — otwórz pierwszą stronę">
+        <span class="cc-cover-frame"><span class="cc-cover-orn">❦</span>
+        <b>${c[1]}</b><strong>${c[2]}</strong><i>${c[3]}</i>
+        <span class="cc-cover-book">📖</span>
+        <small>${c[4]}<br>— ${c[5]}</small>
+        <span class="cc-cover-author">CEZARY ROGOWSKI</span></span>
+        <span class="cc-cover-cta">Wybieram ${c[3]==='DLA KOBIET'?'dla kobiet':'dla mężczyzn'} →</span></a>`).join('')}
+      </div>
+      <p class="cc-hero-note">Pełny dostęp po bezpłatnym zalogowaniu Google / Lumina. Wersja papierowa dostępna niebawem.</p>`;
+    main.prepend(hero);
+    hero.querySelectorAll('.cc-cover').forEach(a=>a.addEventListener('click',()=>{
+      try{localStorage.setItem('organizer2027-edycja',a.dataset.edition);}catch(e){}
+    }));
+    /* kalendarz 2027 zbudowany ze spisu stron */
+    const monthsGen=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+    const monthsNom=['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
+    const dayLink={};
+    document.querySelectorAll('#list li a').forEach(a=>{
+      const m=a.textContent.match(/(\d{1,2})\s+(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\s+2027[^—]*—\s+początek/);
+      if(m) dayLink[monthsGen.indexOf(m[2])+'-'+parseInt(m[1])]=a.getAttribute('href');
+    });
+    const cal=document.createElement('section'); cal.className='cc-cal'; cal.id='kalendarz';
+    cal.innerHTML=`<div class="cc-cal-head"><button type="button" id="ccCalPrev" aria-label="Poprzedni miesiąc">‹</button>
+      <h2 id="ccCalTitle"></h2><button type="button" id="ccCalNext" aria-label="Następny miesiąc">›</button></div>
+      <div class="cc-cal-week"><span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span class="sat">Sb</span><span>Nd</span></div>
+      <div class="cc-cal-grid" id="ccCalGrid"></div>
+      <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Soboty oznaczone złotą kropką.</p>`;
+    hero.insertAdjacentElement('afterend',cal);
+    let cur=new Date().getFullYear()===2027?new Date().getMonth():0;
+    function renderCal(){
+      cal.querySelector('#ccCalTitle').textContent=monthsNom[cur]+' 2027';
+      const first=new Date(2027,cur,1), days=new Date(2027,cur+1,0).getDate();
+      const offset=(first.getDay()+6)%7; let html='';
+      for(let i=0;i<offset;i++)html+='<span class="cc-cal-empty"></span>';
+      const today=new Date();
+      for(let d=1;d<=days;d++){
+        const dow=new Date(2027,cur,d).getDay(), href=dayLink[cur+'-'+d];
+        const isToday=today.getFullYear()===2027&&today.getMonth()===cur&&today.getDate()===d;
+        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${isToday?' today':''}" href="${href}?widok=rozkladowka" aria-label="${d} ${monthsGen[cur]} 2027">${d}${dow===6?'<i></i>':''}</a>`
+                   :`<span class="cc-cal-day off">${d}</span>`;
+      }
+      cal.querySelector('#ccCalGrid').innerHTML=html;
+    }
+    cal.querySelector('#ccCalPrev').addEventListener('click',()=>{cur=(cur+11)%12;renderCal();});
+    cal.querySelector('#ccCalNext').addEventListener('click',()=>{cur=(cur+1)%12;renderCal();});
+    renderCal();
+    if(location.hash==='#kalendarz') setTimeout(()=>cal.scrollIntoView({behavior:'smooth'}),300);
+    /* spis stron: zwinięty, wyszukiwarka zostaje */
+    const list=document.getElementById('list');
+    if(list){
+      const det=document.createElement('details'); det.className='cc-allpages';
+      det.innerHTML='<summary>Wszystkie strony (1010) — rozwiń spis</summary>';
+      list.parentNode.insertBefore(det,list); det.appendChild(list);
+      const q=document.getElementById('q');
+      if(q)q.addEventListener('input',()=>{det.open=q.value.trim().length>0;});
+    }
+  }
+})();
