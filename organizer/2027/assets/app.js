@@ -111,3 +111,157 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     if(main) main.insertAdjacentElement('afterbegin',bar);
   }
 })();
+
+/* ===== Interaktywny skan kartki papierowej -> OCR PL -> notatki strony ===== */
+(function(){
+  if(!pn) return;
+  const notes=document.getElementById('notes');
+  if(!notes) return;
+  const scanKey='organizer2027-skan-'+pn;
+  const notesKey='organizer2027-strona-'+pn;
+  const box=document.createElement('section');
+  box.className='cc-scan';
+  box.setAttribute('aria-label','Skan kartki papierowej');
+  box.innerHTML=`
+    <h2>📷 Skan kartki papierowej → wersja cyfrowa</h2>
+    <p class="small">Zrób zdjęcie lub wgraj skan wypełnionej kartki tej strony. Tekst zostanie odczytany po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisany do notatek tej strony na tym urządzeniu.</p>
+    <div class="cc-scan-actions">
+      <label class="cc-scan-btn">📷 Zrób zdjęcie kartki<input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden></label>
+      <label class="cc-scan-btn ghost">🖼 Wgraj skan / zdjęcie<input type="file" id="ccScanFile" accept="image/*" hidden></label>
+    </div>
+    <img id="ccScanPreview" alt="Podgląd skanu kartki" hidden>
+    <div class="cc-scan-actions" id="ccScanTools" hidden>
+      <button type="button" id="ccScanRotate" class="ghost">↻ Obróć</button>
+      <button type="button" id="ccScanOcr">🔎 Odczytaj tekst (OCR PL)</button>
+      <button type="button" id="ccScanDelete" class="ghost">Usuń skan</button>
+    </div>
+    <p class="small" id="ccScanStatus" role="status"></p>
+    <label for="ccScanText" id="ccScanTextLabel" hidden>Odczytany tekst — sprawdź i popraw przed zapisem</label>
+    <textarea id="ccScanText" hidden placeholder="Tu pojawi się tekst odczytany ze skanu…"></textarea>
+    <div class="cc-scan-actions" id="ccScanSaveTools" hidden>
+      <button type="button" id="ccScanAppend">✓ Dopisz do notatek strony</button>
+      <button type="button" id="ccScanReplace" class="ghost">Zastąp notatki tym tekstem</button>
+      <button type="button" id="ccScanCopy" class="ghost">Kopiuj tekst</button>
+    </div>
+    <p class="small">Wskazówka: najlepiej działa wyraźne, proste zdjęcie w dobrym świetle i tekst drukowany. Pismo odręczne OCR odczytuje słabiej — zawsze sprawdź wynik. Notatki i skan zapisują się na tym urządzeniu; synchronizacja telefon–komputer wymaga konta Lumina (osobny etap).</p>
+    <div class="cc-paper-ad" aria-label="Wersja papierowa">
+      <b>📖 Organizer Bliżej Boga 2027 — wersja papierowa dostępna niebawem</b>
+      <span>Kod QR z każdej kartki otworzy dokładnie tę stronę cyfrową, a skan kartki wczyta Twoje zapiski tutaj.</span>
+    </div>`;
+  const savedEl=document.getElementById('saved');
+  (savedEl||notes).insertAdjacentElement('afterend',box);
+  const $=id=>box.querySelector('#'+id);
+  const preview=$('ccScanPreview'),status=$('ccScanStatus'),tools=$('ccScanTools'),
+        textEl=$('ccScanText'),textLabel=$('ccScanTextLabel'),saveTools=$('ccScanSaveTools');
+  let currentDataUrl=null,rotation=0;
+
+  function showScan(dataUrl){
+    currentDataUrl=dataUrl;preview.src=dataUrl;preview.hidden=false;tools.hidden=false;
+  }
+  try{const old=localStorage.getItem(scanKey);if(old){showScan(old);status.textContent='Wczytano zapisany skan tej strony z tego urządzenia.';}}catch(e){}
+
+  function loadImage(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});}
+  async function processFile(file){
+    if(!file)return;
+    if(!file.type.startsWith('image/')){status.textContent='Wybierz plik graficzny (zdjęcie lub skan).';return;}
+    status.textContent='Wczytuję zdjęcie…';rotation=0;
+    const raw=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file);});
+    const img=await loadImage(raw);
+    const max=1600,scale=Math.min(1,max/Math.max(img.naturalWidth,img.naturalHeight));
+    const c=document.createElement('canvas');
+    c.width=Math.round(img.naturalWidth*scale);c.height=Math.round(img.naturalHeight*scale);
+    c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+    const dataUrl=c.toDataURL('image/jpeg',0.82);
+    showScan(dataUrl);
+    try{localStorage.setItem(scanKey,dataUrl);status.textContent='Skan zapisany na tym urządzeniu ✓ Teraz odczytaj tekst (OCR PL).';}
+    catch(e){status.textContent='Skan wczytany (za duży, by zapisać na urządzeniu) — odczytaj tekst teraz.';}
+    textEl.hidden=true;textLabel.hidden=true;saveTools.hidden=true;
+  }
+  $('ccScanCam').addEventListener('change',e=>processFile(e.target.files[0]));
+  $('ccScanFile').addEventListener('change',e=>processFile(e.target.files[0]));
+
+  $('ccScanRotate').addEventListener('click',async()=>{
+    if(!currentDataUrl)return;
+    const img=await loadImage(currentDataUrl);
+    const c=document.createElement('canvas');c.width=img.naturalHeight;c.height=img.naturalWidth;
+    const x=c.getContext('2d');x.translate(c.width/2,c.height/2);x.rotate(Math.PI/2);
+    x.drawImage(img,-img.naturalWidth/2,-img.naturalHeight/2);
+    const dataUrl=c.toDataURL('image/jpeg',0.82);showScan(dataUrl);
+    try{localStorage.setItem(scanKey,dataUrl);}catch(e){}
+    status.textContent='Obrócono skan ✓';
+  });
+  $('ccScanDelete').addEventListener('click',()=>{
+    currentDataUrl=null;preview.hidden=true;tools.hidden=true;
+    textEl.hidden=true;textLabel.hidden=true;saveTools.hidden=true;
+    try{localStorage.removeItem(scanKey);}catch(e){}
+    status.textContent='Skan usunięty z tego urządzenia.';
+  });
+
+  async function preprocess(dataUrl){
+    const img=await loadImage(dataUrl);
+    const targetW=Math.min(2200,Math.max(img.naturalWidth,1400));
+    const scale=targetW/img.naturalWidth;
+    const c=document.createElement('canvas');
+    c.width=Math.round(img.naturalWidth*scale);c.height=Math.round(img.naturalHeight*scale);
+    const x=c.getContext('2d');x.drawImage(img,0,0,c.width,c.height);
+    const d=x.getImageData(0,0,c.width,c.height),p=d.data;
+    for(let i=0;i<p.length;i+=4){
+      let g=0.299*p[i]+0.587*p[i+1]+0.114*p[i+2];
+      g=Math.max(0,Math.min(255,(g-128)*1.35+128));
+      p[i]=p[i+1]=p[i+2]=g;
+    }
+    x.putImageData(d,0,0);
+    return c.toDataURL('image/png');
+  }
+  function loadTesseract(){
+    if(window.Tesseract)return Promise.resolve();
+    return new Promise((res,rej)=>{
+      const s=document.createElement('script');
+      s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';
+      s.onload=res;s.onerror=()=>rej(new Error('Nie udało się pobrać silnika OCR. Sprawdź połączenie z internetem.'));
+      document.head.appendChild(s);
+    });
+  }
+  $('ccScanOcr').addEventListener('click',async()=>{
+    if(!currentDataUrl){status.textContent='Najpierw zrób zdjęcie lub wgraj skan kartki.';return;}
+    const btn=$('ccScanOcr');btn.disabled=true;
+    try{
+      status.textContent='Przygotowuję obraz i pobieram silnik OCR (tylko pierwszy raz)…';
+      await loadTesseract();
+      const prepared=await preprocess(currentDataUrl);
+      status.textContent='Odczytuję tekst po polsku… to może potrwać kilkanaście sekund.';
+      const result=await Tesseract.recognize(prepared,'pol',{
+        logger:m=>{if(m.status==='recognizing text')status.textContent='Odczytuję tekst po polsku… '+Math.round((m.progress||0)*100)+'%';}
+      });
+      const text=(result.data.text||'').trim();
+      textEl.value=text;textEl.hidden=false;textLabel.hidden=false;saveTools.hidden=false;
+      status.textContent=text?'Gotowe ✓ Sprawdź tekst, popraw błędy i zapisz do notatek strony.':'Nie odczytano tekstu. Spróbuj wyraźniejszego, prostego zdjęcia w lepszym świetle.';
+      textEl.focus();
+    }catch(e){
+      status.textContent='OCR nie powiódł się: '+(e&&e.message?e.message:e)+' Możesz wpisać treść ręcznie w notatkach.';
+    }finally{btn.disabled=false;}
+  });
+
+  function saveNotes(value,msg){
+    notes.value=value;
+    try{localStorage.setItem(notesKey,value);}catch(e){}
+    const s=document.getElementById('saved');if(s)s.textContent='Zapisano na tym urządzeniu ✓';
+    status.textContent=msg;
+    notes.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+  $('ccScanAppend').addEventListener('click',()=>{
+    const t=textEl.value.trim();if(!t){status.textContent='Brak tekstu do zapisania.';return;}
+    const stamp=new Date().toLocaleString('pl-PL');
+    const block='[Skan kartki '+stamp+']\n'+t;
+    saveNotes(notes.value.trim()?notes.value.trim()+'\n\n'+block:block,'Dopisałem odczytany tekst do notatek tej strony ✓');
+  });
+  $('ccScanReplace').addEventListener('click',()=>{
+    const t=textEl.value.trim();if(!t){status.textContent='Brak tekstu do zapisania.';return;}
+    if(notes.value.trim()&&!confirm('Zastąpić obecne notatki tej strony tekstem ze skanu?'))return;
+    saveNotes(t,'Notatki strony zastąpione tekstem ze skanu ✓');
+  });
+  $('ccScanCopy').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(textEl.value);status.textContent='Tekst skopiowany ✓';}
+    catch(e){textEl.select();document.execCommand('copy');status.textContent='Tekst skopiowany ✓';}
+  });
+})();
