@@ -103,4 +103,37 @@ test('scroll lock guard releases stuck overflow hidden when no overlay is open',
   assert.match(js, /el\.style\.overflow === 'hidden'\) el\.style\.overflow = ''/);
   assert.match(js, /setInterval\(releaseScrollLock, 1000\)/);
   assert.match(js, /addEventListener\('touchstart', releaseScrollLock/);
+  assert.match(js, /'cc-chat-scroll-lock', 'cc-fab-touch-dragging', 'cc-lumi-mess-open'/);
+  assert.match(js, /addEventListener\('pageshow', releaseScrollLock\)/);
+  assert.doesNotMatch(js, /querySelector\('dialog\[open\], \.lob-backdrop, \.cc-lumi-mess-open'\)/);
+});
+
+test('stuck global lock classes are released, truly open chat keeps its lock', async () => {
+  const {win} = await setup();
+  const doc = win.document;
+  doc.documentElement.classList.add('cc-chat-scroll-lock', 'cc-fab-touch-dragging', 'cc-lumi-mess-open');
+  doc.body.classList.add('cc-lumi-mess-open', 'lumina-support-modal-open', 'modal-open');
+  doc.body.style.overflow = 'hidden';
+  doc.body.style.position = 'fixed';
+  doc.dispatchEvent(new win.Event('touchstart'));
+  assert.equal(doc.documentElement.className.includes('cc-chat-scroll-lock'), false);
+  assert.equal(doc.documentElement.className.includes('cc-fab-touch-dragging'), false);
+  assert.equal(doc.body.className.includes('lumina-support-modal-open'), false);
+  assert.equal(doc.body.style.overflow, '');
+  assert.equal(doc.body.style.position, '');
+
+  const overlay = doc.createElement('div');
+  overlay.id = 'ccGlobalChatOverlay';
+  overlay.className = 'is-open';
+  doc.body.append(overlay);
+  doc.documentElement.classList.add('cc-chat-scroll-lock');
+  doc.body.style.overflow = 'hidden';
+  doc.dispatchEvent(new win.Event('touchstart'));
+  assert.equal(doc.documentElement.className.includes('cc-chat-scroll-lock'), true);
+  assert.equal(doc.body.style.overflow, 'hidden');
+
+  overlay.classList.remove('is-open');
+  doc.dispatchEvent(new win.Event('touchstart'));
+  assert.equal(doc.documentElement.className.includes('cc-chat-scroll-lock'), false);
+  assert.equal(doc.body.style.overflow, '');
 });
