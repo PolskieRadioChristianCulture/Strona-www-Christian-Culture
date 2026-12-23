@@ -78,8 +78,8 @@ const I18N = {
     bookLabel: 'Księga:',
     searchLabel: 'Szukaj:',
     searchPlaceholder: 'Wpisz numer (np. 3) lub temat...',
-    bookOptions: { genesis: 'Księga Rodzaju (Genesis)', exodus: 'Księga Wyjścia (Exodus)' },
-    bookNames: { genesis: 'Księga Rodzaju', exodus: 'Księga Wyjścia' },
+    bookOptions: { genesis: 'Księga Rodzaju (Genesis)', exodus: 'Księga Wyjścia (Exodus)', leviticus: 'Księga Kapłańska (Leviticus)' },
+    bookNames: { genesis: 'Księga Rodzaju', exodus: 'Księga Wyjścia', leviticus: 'Księga Kapłańska' },
     chapterWord: 'Rozdział',
     badgeReady: '▶ Gotowy',
     badgeSoon: 'W produkcji',
@@ -140,8 +140,8 @@ const I18N = {
     bookLabel: 'Book:',
     searchLabel: 'Search:',
     searchPlaceholder: 'Chapter number (e.g. 1) or title...',
-    bookOptions: { genesis: 'Genesis (KJV)', exodus: 'Exodus (KJV)' },
-    bookNames: { genesis: 'Genesis', exodus: 'Exodus' },
+    bookOptions: { genesis: 'Genesis (KJV)', exodus: 'Exodus (KJV)', leviticus: 'Leviticus (KJV)' },
+    bookNames: { genesis: 'Genesis', exodus: 'Exodus', leviticus: 'Leviticus' },
     chapterWord: 'Chapter',
     badgeReady: '▶ Available',
     badgeSoon: 'Coming Soon',
@@ -186,7 +186,8 @@ function formatTime(sec) {
 
 const BOOK_CODES = {
   genesis: 'GEN',
-  exodus: 'EXO'
+  exodus: 'EXO',
+  leviticus: 'LEV'
 };
 
 function getBookName(bookKey) {

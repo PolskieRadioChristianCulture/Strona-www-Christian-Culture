@@ -47,6 +47,7 @@ const DRIVE_READY_AUDIO_DIR = path.join(DRIVE_MASTER_DIR, 'gotowe_do_emisji');
 const DRIVE_PRODUKCJA_DIR = path.join(DRIVE_MASTER_DIR, 'produkcja');
 const DRIVE_EMISJA_GENESIS_DIR = 'H:\\Mój dysk\\OA - orkiestracja Agentowa\\Biblia Audio CC — Gotowe do Emisji\\01_Stary_Testament\\01_Ksiega_Rodzaju';
 const DRIVE_EMISJA_EXODUS_DIR = 'H:\\Mój dysk\\OA - orkiestracja Agentowa\\Biblia Audio CC — Gotowe do Emisji\\01_Stary_Testament\\02_Ksiega_Wyjscia';
+const DRIVE_EMISJA_LEVITICUS_DIR = 'H:\\Mój dysk\\OA - orkiestracja Agentowa\\Biblia Audio CC — Gotowe do Emisji\\01_Stary_Testament\\03_Ksiega_Kaplanska';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -140,19 +141,19 @@ export function buildV7EpisodesInventory() {
 
   const catalogByKey = new Map();
   for (const entry of catalog) {
-    if (entry.book === 'genesis' || entry.book === 'exodus') {
+    if (entry.book === 'genesis' || entry.book === 'exodus' || entry.book === 'leviticus') {
       catalogByKey.set(`${entry.book}-${Number(entry.chapter)}`, entry);
     }
   }
 
-  // Zbierz wszystkie pliki MP3 Księgi Rodzaju i Księgi Wyjścia z biblia-audio/audio oraz Drive
+  // Zbierz wszystkie pliki MP3 Księgi Rodzaju, Wyjścia i Kapłańskiej z biblia-audio/audio oraz Drive
   const mp3Map = new Map();
-  const scanDirs = [WEB_AUDIO_DIR, DRIVE_READY_AUDIO_DIR, DRIVE_EMISJA_GENESIS_DIR, DRIVE_EMISJA_EXODUS_DIR];
+  const scanDirs = [WEB_AUDIO_DIR, DRIVE_READY_AUDIO_DIR, DRIVE_EMISJA_GENESIS_DIR, DRIVE_EMISJA_EXODUS_DIR, DRIVE_EMISJA_LEVITICUS_DIR];
 
   for (const dir of scanDirs) {
     if (!fs.existsSync(dir)) continue;
     for (const file of fs.readdirSync(dir)) {
-      if ((file.startsWith('Ksiega_Rodzaju_') || file.startsWith('Ksiega_Wyjscia_')) && file.endsWith('_Biblia_Audio_CC.mp3')) {
+      if ((file.startsWith('Ksiega_Rodzaju_') || file.startsWith('Ksiega_Wyjscia_') || file.startsWith('Ksiega_Kaplanska_')) && file.endsWith('_Biblia_Audio_CC.mp3')) {
         if (!mp3Map.has(file)) {
           mp3Map.set(file, path.join(dir, file));
         }
@@ -160,13 +161,13 @@ export function buildV7EpisodesInventory() {
     }
   }
 
-  // Sprawdź również podkatalogi produkcja/GEN-XXX oraz EXO-XXX
+  // Sprawdź również podkatalogi produkcja/GEN-XXX, EXO-XXX oraz LEV-XXX
   if (fs.existsSync(DRIVE_PRODUKCJA_DIR)) {
     for (const sub of fs.readdirSync(DRIVE_PRODUKCJA_DIR)) {
       const subDir = path.join(DRIVE_PRODUKCJA_DIR, sub);
       if (!fs.statSync(subDir).isDirectory()) continue;
       for (const file of fs.readdirSync(subDir)) {
-        if ((file.startsWith('Ksiega_Rodzaju_') || file.startsWith('Ksiega_Wyjscia_')) && file.endsWith('_Biblia_Audio_CC.mp3')) {
+        if ((file.startsWith('Ksiega_Rodzaju_') || file.startsWith('Ksiega_Wyjscia_') || file.startsWith('Ksiega_Kaplanska_')) && file.endsWith('_Biblia_Audio_CC.mp3')) {
           if (!mp3Map.has(file)) {
             mp3Map.set(file, path.join(subDir, file));
           }
@@ -262,26 +263,35 @@ export function buildV7EpisodesInventory() {
     '34_1-35': 'Nowe Kamienne Tablice Przymierza, Objawienie Imienia PANA i Promienne Oblicze Mojżesza',
     '35_1-35': 'Święty Szabat, Dobrowolne Dary na Przybytek i Powołanie Besalela oraz Oholiaba',
     '36_1-38': 'Hojność Ludu Ponad Potrzeby, Zasłony z Cherubinami i Konstrukcja Przybytku',
-    '37_1-29': 'Arka Przymierza, Przebłagalnia z Cherubinami, Stół, Złoty Świecznik i Ołtarz Kadzenia'
+    '37_1-29': 'Arka Przymierza, Przebłagalnia z Cherubinami, Stół, Złoty Świecznik i Ołtarz Kadzenia',
+    '38_1-31': 'Ołtarz Całopalenia, Kadź Miedziana, Dziedziniec Przybytku i Wykaz Kruszców',
+    '39_1-43': 'Święte Szaty Kapłańskie, Efod, Pektorał i Błogosławieństwo Mojżesza',
+    '40_1-38': 'Ustawienie Przybytku, Chwała PANA Napełniająca Namiot i Obłok na Drodze'
+  };
+
+  const LEVITICUS_FALLBACK_THEMES = {
+    '1_1-17': 'Powołanie z Namiotu Zgromadzenia i Prawo Ofiary Całopalnej',
+    '2_1-16': 'Ofiara Pokarmowa, Sól Przymierza i Pierwociny'
   };
 
   const items = [];
   for (const [mp3File, mp3Path] of mp3Map.entries()) {
     const isExodus = mp3File.startsWith('Ksiega_Wyjscia_');
-    const bookKey = isExodus ? 'exodus' : 'genesis';
-    const bookDisplay = isExodus ? 'Księga Wyjścia' : 'Księga Rodzaju';
-    const bookShort = isExodus ? 'Wj' : 'Rdz';
-    const bookPrefix = isExodus ? 'Ksiega_Wyjscia_' : 'Ksiega_Rodzaju_';
-    const emissionDir = isExodus ? DRIVE_EMISJA_EXODUS_DIR : DRIVE_EMISJA_GENESIS_DIR;
+    const isLeviticus = mp3File.startsWith('Ksiega_Kaplanska_');
+    const bookKey = isLeviticus ? 'leviticus' : (isExodus ? 'exodus' : 'genesis');
+    const bookDisplay = isLeviticus ? 'Księga Kapłańska' : (isExodus ? 'Księga Wyjścia' : 'Księga Rodzaju');
+    const bookShort = isLeviticus ? 'Kpł' : (isExodus ? 'Wj' : 'Rdz');
+    const bookPrefix = isLeviticus ? 'Ksiega_Kaplanska_' : (isExodus ? 'Ksiega_Wyjscia_' : 'Ksiega_Rodzaju_');
+    const emissionDir = isLeviticus ? DRIVE_EMISJA_LEVITICUS_DIR : (isExodus ? DRIVE_EMISJA_EXODUS_DIR : DRIVE_EMISJA_GENESIS_DIR);
 
     const core = mp3File.replace(new RegExp(`^${bookPrefix}`), '').replace(/_Biblia_Audio_CC\.mp3$/, '');
     const parts = core.split('_');
     const chapterNum = Number(parts[0]);
     const versesSlug = parts.slice(1).join('_');
 
-    let code = `${isExodus ? 'EXO' : 'GEN'}-${String(chapterNum).padStart(3, '0')}`;
-    if (!isExodus && core === '1_1-19') code = 'GEN-001-A';
-    if (!isExodus && core === '1_20-31_2_1-3') code = 'GEN-001-B';
+    let code = `${isLeviticus ? 'LEV' : (isExodus ? 'EXO' : 'GEN')}-${String(chapterNum).padStart(3, '0')}`;
+    if (!isExodus && !isLeviticus && core === '1_1-19') code = 'GEN-001-A';
+    if (!isExodus && !isLeviticus && core === '1_20-31_2_1-3') code = 'GEN-001-B';
 
     const metaFileName = `${bookPrefix}${core}_metadata.json`;
     const metaPath = path.join(emissionDir, metaFileName);
@@ -293,7 +303,7 @@ export function buildV7EpisodesInventory() {
     }
 
     const catEntry = catalogByKey.get(`${bookKey}-${chapterNum}`);
-    const theme = (isExodus ? EXODUS_FALLBACK_THEMES[core] : FALLBACK_THEMES[core]) || meta?.theme || catEntry?.description || `${bookDisplay} ${chapterNum}`;
+    const theme = (isLeviticus ? LEVITICUS_FALLBACK_THEMES[core] : (isExodus ? EXODUS_FALLBACK_THEMES[core] : FALLBACK_THEMES[core])) || meta?.theme || catEntry?.description || `${bookDisplay} ${chapterNum}`;
     const verseLabel = (!isExodus && core === '1_20-31_2_1-3')
       ? '1:20–31; 2:1–3'
       : `${chapterNum}:${versesSlug.replace(/-/g, '–')}`;
@@ -347,9 +357,9 @@ export function buildV7EpisodesInventory() {
     });
   }
 
-  // Sortowanie chronologiczne (najpierw Księga Rodzaju, potem Księga Wyjścia)
+  // Sortowanie chronologiczne (najpierw Księga Rodzaju, potem Księga Wyjścia, potem Księga Kapłańska)
   items.sort((a, b) => {
-    const order = (x) => (x.book === 'exodus' ? 1 : 0);
+    const order = (x) => (x.book === 'leviticus' ? 2 : (x.book === 'exodus' ? 1 : 0));
     if (order(a) !== order(b)) return order(a) - order(b);
     if (a.chapter !== b.chapter) return a.chapter - b.chapter;
     return a.code.localeCompare(b.code);
@@ -363,9 +373,12 @@ export function buildV7EpisodesInventory() {
  */
 export function isEpisodeOnSpotify(v7Item, liveEpisodes, localPublished = []) {
   const isExodus = v7Item.book === 'exodus' || String(v7Item.code || '').startsWith('EXO-');
-  const chapterRegex = isExodus
-    ? new RegExp(`(Księga\\s+Wyjścia|Wyjścia)\\s+${v7Item.chapter}\\b`, 'i')
-    : new RegExp(`(Księga\\s+Rodzaju|Rodzaju)\\s+${v7Item.chapter}\\b`, 'i');
+  const isLeviticus = v7Item.book === 'leviticus' || String(v7Item.code || '').startsWith('LEV-');
+  const chapterRegex = isLeviticus
+    ? new RegExp(`(Księga\\s+Kapłańska|Kapłańska)\\s+${v7Item.chapter}\\b`, 'i')
+    : isExodus
+      ? new RegExp(`(Księga\\s+Wyjścia|Wyjścia)\\s+${v7Item.chapter}\\b`, 'i')
+      : new RegExp(`(Księga\\s+Rodzaju|Rodzaju)\\s+${v7Item.chapter}\\b`, 'i');
   for (const ep of liveEpisodes) {
     if (chapterRegex.test(ep.name || '')) {
       if (!isExodus && v7Item.chapter === 1) {
