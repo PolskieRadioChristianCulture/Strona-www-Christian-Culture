@@ -44,16 +44,22 @@
     <loc>https://polskieradio.cc/sitemaps/en.xml</loc>
     <lastmod>2026-12-08</lastmod>
   </sitemap>
-  <sitemap><loc>https://polskieradio.cc/sitemaps/cc-pomoc.xml</loc></sitemap>
+  <sitemap>
+    <loc>https://polskieradio.cc/sitemaps/cc-pomoc.xml</loc>
+  </sitemap>
   <sitemap>
     <loc>https://polskieradio.cc/sitemaps/topten.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://polskieradio.cc/whitenet/sitemap.xml</loc>
-    <lastmod>2026-12-04</lastmod>
-  </sitemap>
-  <sitemap>
     <loc>https://polskieradio.cc/sitemaps/sklep.xml</loc>
     <lastmod>2026-12-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://polskieradio.cc/sitemaps/organizer.xml</loc>
+    <lastmod>2026-12-23</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://polskieradio.cc/whitenet/sitemap.xml</loc>
+    <lastmod>2026-12-04</lastmod>
   </sitemap>
 </sitemapindex>
