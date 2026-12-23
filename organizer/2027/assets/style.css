@@ -42,3 +42,15 @@ body.cc-locked main,body.cc-locked footer{filter:blur(6px);pointer-events:none;u
 .cc-login{display:block;background:#fff;color:#111;font-weight:900;text-decoration:none;border-radius:999px;padding:15px 20px;margin:18px 0 10px;font-size:17px}
 .cc-gate-actions{justify-content:center}
 @media(max-width:560px){#ccMess span{display:none}#ccMess{padding:14px 16px}#ccTop{bottom:84px}.cc-actions button,.cc-actions a{padding:10px 13px;font-size:14px}}
+
+/* Skan kartki + OCR */
+.cc-scan{margin:22px 0;padding:18px;border:2px solid #f57c00;border-radius:16px;background:#1b1b1b}
+.cc-scan h2{margin:0 0 8px;font-size:21px}
+.cc-scan-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.cc-scan-btn,.cc-scan-actions button{background:#f57c00;color:#111;border:0;border-radius:999px;padding:12px 17px;font-weight:800;cursor:pointer;font-size:15px;display:inline-block}
+.cc-scan-btn.ghost,.cc-scan-actions button.ghost{background:#2a2a2a;color:#f5f0e8}
+.cc-scan-actions button:disabled{opacity:.55;cursor:wait}
+#ccScanPreview{width:100%;height:auto;border-radius:10px;background:#fff;box-shadow:0 8px 32px #000a}
+#ccScanText{min-height:170px}
+.cc-paper-ad{margin-top:16px;padding:14px;border:1px dashed #f57c00;border-radius:12px;display:flex;flex-direction:column;gap:5px;background:#241a10}
+.cc-paper-ad span{color:#ddd;line-height:1.5}
