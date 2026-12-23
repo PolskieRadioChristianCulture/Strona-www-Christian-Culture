@@ -289,8 +289,8 @@ export async function syncEditorialProfileToFirestore({
     pageUrl: p.publicUrl || 'https://polskieradio.cc/wiadomosc-z-nieba/',
     profileUrl: 'lumina-profile.html?u=wiadomosci_z_nieba',
     verse: '„Nie porzucę cię ani cię nie opuszczę.”',
-    verseRef: '— List do Hebrajczyków 13, 5 (UBG-2025)',
-    tags: ['Wiadomość z Nieba', 'Werset Dnia', 'Słowo Boże', 'Biblia UBG', 'Christian Culture'],
+    verseRef: '— List do Hebrajczyków 13, 5 (BCC)',
+    tags: ['Wiadomość z Nieba', 'Werset Dnia', 'Słowo Boże', 'Biblia Christian Culture', 'Christian Culture'],
     photos: [p.avatarPng || '/images/lumina/wiadomosci-z-nieba-avatar.png', p.coverUrl || '/images/wiadomosc-z-nieba/hero-16x9-og.jpg'],
   };
 

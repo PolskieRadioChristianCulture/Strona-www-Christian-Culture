@@ -321,6 +321,82 @@ export function fetchVerifiedDailyVerse({
     };
   }
 
+  // 66/66 ksiąg BCC gotowe (v0.78.0): domyślnie pobieraj dosłowny tekst z kanonicznego BCC (data/bcc/chapters/)
+  // Wyjątek: testy jednostkowe wstrzykujące własny verseSourcePath/bibleChaptersDir bez BCC używają weryfikacji UBG.
+  const bccChFile = path.join(rootDir, 'data', 'bcc', 'chapters', String(entry.bookCode), `${String(entry.chapter).padStart(3, '0')}.json`);
+  const useBcc = !verseSourcePath && !bibleChaptersDir && fs.existsSync(bccChFile);
+  if (useBcc) {
+    let bccData;
+    try {
+      bccData = JSON.parse(fs.readFileSync(bccChFile, 'utf8'));
+    } catch (err) {
+      return {
+        ok: false,
+        code: 'CANONICAL_CHAPTER_CORRUPT',
+        reason: `Uszkodzony plik rozdziału BCC (${bccChFile}): ${err.message}`,
+        runDate,
+        day,
+        alertSupervision: true,
+      };
+    }
+    const bccVerses = Array.isArray(bccData.verses) ? bccData.verses : [];
+    const verseNums = Array.isArray(entry.verses) ? entry.verses.map(Number) : [];
+    const extracted = [];
+    for (const num of verseNums) {
+      const found = bccVerses.find(item => Number(item.number) === Number(num));
+      if (!found || typeof found.text !== 'string' || !found.text.trim()) {
+        return {
+          ok: false,
+          code: 'VERSE_NOT_FOUND_IN_CANONICAL_BCC',
+          reason: `Brak wersetu ${entry.bookCode} ${entry.chapter}:${num} w kanonicznym BCC`,
+          runDate,
+          day,
+          alertSupervision: true,
+        };
+      }
+      extracted.push(found.text.trim());
+    }
+    const verseText = extracted.join(' ').replace(/\s+/g, ' ').trim();
+    const firstNum = Math.min(...verseNums);
+    const lastNum = Math.max(...verseNums);
+    const prev = bccVerses.find(item => Number(item.number) === firstNum - 1);
+    const next = bccVerses.find(item => Number(item.number) === lastNum + 1);
+    const bccTranslation = 'BCC';
+    const bccLicense = 'CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)';
+    const referencePl = formatPolishReference(entry.reference);
+    const sha256 = crypto
+      .createHash('sha256')
+      .update(`${entry.bookCode}|${entry.chapter}|${verseNums.join(',')}|${verseText}|${bccTranslation}`)
+      .digest('hex');
+
+    return {
+      ok: true,
+      runDate,
+      verse: {
+        day: Number(entry.day),
+        book: entry.book,
+        bookCode: entry.bookCode,
+        chapter: Number(entry.chapter),
+        verses: verseNums,
+        reference: entry.reference,
+        referencePl,
+        text: verseText,
+        sourceTheme: entry.theme || '',
+        translation: bccTranslation,
+        license: bccLicense,
+        canonicalVerified: true,
+        bccVerified: true,
+        sourceFile: resolvedSource,
+        canonicalChapterFile: bccChFile,
+        localContext: {
+          previousVerse: prev ? { verse: prev.number, text: prev.text || '' } : null,
+          nextVerse: next ? { verse: next.number, text: next.text || '' } : null,
+        },
+        sha256,
+      },
+    };
+  }
+
   const canonicalCheck = verifyAgainstCanonicalChapter({
     verseEntry: entry,
     bibleChaptersDir: resolvedBibleDir,

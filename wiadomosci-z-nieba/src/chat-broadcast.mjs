@@ -49,7 +49,7 @@ export function buildChatMessage({ verse, postText, runDate, slot, config }) {
     wzn: {
       verseText: verse.text,
       reference: verse.referencePl,
-      translation: 'UBG-2025',
+      translation: verse.translation || 'BCC',
       runDate,
       slot,
       pageUrl,
