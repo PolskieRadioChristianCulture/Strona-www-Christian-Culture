@@ -6,6 +6,18 @@ export const TZ = 'Europe/Warsaw';
 const MIESIACE = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 const DNI_TYG = ['Niedziela', 'Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota'];
 
+export const WERSJA_CZYTELNOSCI = '20261223_czytelny1';
+
+/** Czytelny standard lekcji (23.12.2026): każda lekcja ładuje bieżący wspólny arkusz i skrypt motywu. */
+export function ujednolicCzytelnosc(html) {
+  let out = String(html)
+    .replace(/((?:href|src)=["'])(?:\/|(?:\.\.\/)+)?css\/lumina-courses\.css(?:\?[^"']*)?(["'])/g, `$1/css/lumina-courses.css?v=${WERSJA_CZYTELNOSCI}$2`)
+    .replace(/((?:href|src)=["'])(?:\/|(?:\.\.\/)+)?js\/cc-course-theme\.js(?:\?[^"']*)?(["'])/g, `$1/js/cc-course-theme.js?v=${WERSJA_CZYTELNOSCI}$2`);
+  if (!out.includes('lumina-courses.css')) out = out.replace(/<\/head\s*>/i, `<link rel="stylesheet" href="/css/lumina-courses.css?v=${WERSJA_CZYTELNOSCI}">\n</head>`);
+  if (!out.includes('cc-course-theme.js')) out = out.replace(/<\/body\s*>/i, `<script src="/js/cc-course-theme.js?v=${WERSJA_CZYTELNOSCI}" defer></script>\n</body>`);
+  return out;
+}
+
 export const pad2 = (n) => String(n).padStart(2, '0');
 export const slugDnia = (n) => `dzien-${pad2(n)}`;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

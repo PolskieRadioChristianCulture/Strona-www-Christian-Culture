@@ -10,6 +10,8 @@ export const MOBILE_EDGE_SCRIPT = '/js/cc-mobile-edge.js?v=20261218_perf1';
 export const EDGE_PLUS_SCRIPT = '/js/cc-edge-plus.js?v=20261110_edgep2';
 export const INFOLINIA_NADZIEJA_SCRIPT = '/components/cc-infolinia-nadzieja-modal.js?v=20261125_in3';
 export const FUNDACJA_RIBBON_SCRIPT = '/components/cc-fundacja-ribbon.js?v=20261213_to1';
+export const KURS_CZYTELNY_CSS = '/css/lumina-courses.css?v=20261223_czytelny1';
+export const KURS_CZYTELNY_JS = '/js/cc-course-theme.js?v=20261223_czytelny1';
 export const TYPOGRAPHY_ORPHANS_SCRIPT = '/js/cc-typography-orphans.js?v=20261204_1';
 // #TOPTEN na muzycznych stronach EkoCC (spec. naturalnej rywalizacji §25): jeden komponent, zmiana w jednym miejscu.
 // Transmisje na żywo, OBS, embedy i LUMI KIDS są wykluczone wyżej w applyPageStandard.
@@ -46,6 +48,20 @@ export function applyPageStandard(file, html) {
   if (!name.endsWith('.html') || /(?:live|stream|obs|embed|admin|mission.control|pilot|cctv24|bcm24|lumi-kids\/app|ccmc|^test\/wspieraj\/|^test\/analityka\/)/.test(name)) return html;
   if (!/<body\b/i.test(html) || !/<\/body\s*>/i.test(html)) return html;
   if (/http-equiv\s*=\s*["']refresh["']/i.test(html)) return html;
+  // Kurs Codzienny — czytelny standard każdej lekcji (23.12.2026): wydanie ujednolica
+  // poprzednie i przyszłe lekcje do bieżącego wspólnego arkusza i skryptu motywu,
+  // niezależnie od wersji ?v= zapisanej w paczce lekcji.
+  if (/^(?:akademia|kursy)\/kurscodzienny(?:\/|\.html$)/.test(name)) {
+    html = html
+      .replace(/((?:href|src)=["'])(?:\/|(?:\.\.\/)+)?css\/lumina-courses\.css(?:\?[^"']*)?(["'])/g, `$1${KURS_CZYTELNY_CSS}$2`)
+      .replace(/((?:href|src)=["'])(?:\/|(?:\.\.\/)+)?js\/cc-course-theme\.js(?:\?[^"']*)?(["'])/g, `$1${KURS_CZYTELNY_JS}$2`);
+    if (!html.includes('lumina-courses.css') && html.includes('</head>')) {
+      html = html.replace(/<\/head\s*>/i, `<link rel="stylesheet" href="${KURS_CZYTELNY_CSS}">\n</head>`);
+    }
+    if (!html.includes('cc-course-theme.js')) {
+      html = html.replace(/<\/body\s*>/i, `<script defer src="${KURS_CZYTELNY_JS}"></script>\n</body>`);
+    }
+  }
   html = applyChannelNumbering(file, html);
   html = styleBrandToHtml(html).html;
   // Refresh the shared chat loader even when back-to-top is already installed.
