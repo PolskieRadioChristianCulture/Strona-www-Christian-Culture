@@ -185,7 +185,7 @@ h2 em{font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:no
 .fund p{color:var(--muted);line-height:1.65;font-size:15px}
 .fund p b{color:var(--white)}
 .bar{height:16px;border-radius:999px;background:rgba(255,255,255,.09);overflow:hidden;margin:20px 0 10px}
-.bar i{display:block;height:100%;width:11.8%;border-radius:999px;background:linear-gradient(90deg,#ff5f0a,var(--orange2));
+.bar i{display:block;height:100%;width:42.4%;border-radius:999px;background:linear-gradient(90deg,#ff5f0a,var(--orange2));
   box-shadow:0 0 22px rgba(255,122,26,.7);transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
 .bar-lab{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 .bar-lab b{color:var(--amber);font-size:15px}
@@ -407,8 +407,8 @@ footer b{color:var(--muted)}
             <h2>Pomóż założyć <em style="font-family:'Cormorant Garamond',serif;font-style:italic;text-transform:none;color:var(--orange2)">Fundację</em><br>Christian Culture</h2>
             <p>Ewangelia nie jest na sprzedaż — treści biblijne zostają <b>bezpłatne dla każdego</b>.
                Wsparcie finansuje infrastrukturę misji: radio 24/7, Biblię Audio i strony takie jak ta.</p>
-            <div class="bar" role="img" aria-label="Zebrano 310 z 2550 złotych"><i id="fundBar"></i></div>
-            <div class="bar-lab"><span><b>1 000 zł</b> zebrane · 9 wpłat</span><span>cel <b>2 550 zł</b> · brakuje <b>1 550 zł</b></span></div>
+            <div class="bar" role="img" aria-label="Zebrano 1080 z 2550 złotych, 42 procent celu"><i id="fundBar"></i></div>
+            <div class="bar-lab"><span><b id="fundRaised">1 080 zł</b> zebrane · <span id="fundDonations">11 wpłat</span></span><span>cel <b>2 550 zł</b> · brakuje <b id="fundRemaining">1 470 zł</b></span></div>
             <div class="cta-row">
               <a class="btn btn-primary" href="https://polskieradio.cc/fundacja/" target="_blank" rel="noopener">wspieramTO ❤️</a>
               <a class="btn btn-ghost" href="https://polskieradio.cc/fundacja/" target="_blank" rel="noopener">Poznaj fundację</a>
@@ -515,7 +515,7 @@ var io=new IntersectionObserver(function(entries){
     if(!en.isIntersecting)return;
     en.target.classList.add("in");
     en.target.querySelectorAll("[data-count]").forEach(countUp);
-    if(en.target.querySelector("#fundBar"))document.getElementById("fundBar").style.width=(300/2550*100).toFixed(1)+"%";
+    if(en.target.querySelector("#fundBar"))document.getElementById("fundBar").style.width=(1080/2550*100).toFixed(1)+"%";
     io.unobserve(en.target);
   });
 },{threshold:.18});
@@ -660,6 +660,23 @@ function draw(){
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);
+})();
+</script>
+<script>
+(function(){
+  function fmt(n){return Math.round(n).toLocaleString('pl-PL')+' zł';}
+  function apply(d){
+    if(!d||typeof d.raisedPln!=='number'||typeof d.goalPln!=='number'||d.goalPln<=0)return;
+    var rem=Math.max(0,d.goalPln-d.raisedPln),pct=Math.floor(d.raisedPln/d.goalPln*100);
+    var r=document.getElementById('fundRaised'),m=document.getElementById('fundRemaining'),c=document.getElementById('fundDonations'),b=document.getElementById('fundBar');
+    if(r)r.textContent=fmt(d.raisedPln);
+    if(m)m.textContent=fmt(rem);
+    if(c&&typeof d.donationsCount==='number')c.textContent=d.donationsCount+' wpłat';
+    if(b){b.style.width=Math.min(100,d.raisedPln/d.goalPln*100)+'%';var bar=b.parentElement;if(bar)bar.setAttribute('aria-label','Zebrano '+Math.round(d.raisedPln)+' z '+Math.round(d.goalPln)+' złotych, '+pct+' procent celu');}
+  }
+  fetch('https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka',{cache:'no-store'})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(apply)
+    .catch(function(){fetch('/fundacja/data/zbiorka.json',{cache:'no-store'}).then(function(r){return r.json();}).then(apply).catch(function(){});});
 })();
 </script>
 </body>
