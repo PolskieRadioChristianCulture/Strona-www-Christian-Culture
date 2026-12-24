@@ -117,32 +117,48 @@
         ].join(', ');
         return [...document.querySelectorAll(openSelectors)].some(isVisible);
     }
+    let releasingLock = false;
+    let lockObserver = null;
+    function observeLocks() {
+        if (!lockObserver) return;
+        lockObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'style'] });
+        if (document.body) lockObserver.observe(document.body, { attributes: true, attributeFilter: ['class', 'style'] });
+    }
     function releaseScrollLock() {
-        if (!document.body || hasOpenOverlay()) return;
-        const lockClasses = [
-            'cc-chat-scroll-lock', 'cc-fab-touch-dragging', 'cc-lumi-mess-open',
-            'modal-open', 'lightbox-open', 'lumina-support-modal-open'
-        ];
-        for (const el of [document.documentElement, document.body]) {
-            if (!el) continue;
-            el.classList.remove(...lockClasses);
-            if (!el.style) continue;
-            if (el.style.overflow === 'hidden') el.style.overflow = '';
-            for (const prop of ['overflow-x', 'overflow-y']) {
-                if (el.style.getPropertyValue(prop) === 'hidden') el.style.removeProperty(prop);
-            }
-            // Klasyczna blokada modalna: body position:fixed + top/width.
-            if (el.style.position === 'fixed') {
-                for (const prop of ['position', 'top', 'left', 'right', 'width']) {
-                    el.style.removeProperty(prop);
+        if (releasingLock || !document.body || hasOpenOverlay()) return;
+        releasingLock = true;
+        if (lockObserver) lockObserver.disconnect();
+        try {
+            const lockClasses = [
+                'cc-chat-scroll-lock', 'cc-fab-touch-dragging', 'cc-lumi-mess-open',
+                'modal-open', 'lightbox-open', 'lumina-support-modal-open'
+            ];
+            for (const el of [document.documentElement, document.body]) {
+                if (!el) continue;
+                for (const cls of lockClasses) {
+                    if (el.classList.contains(cls)) el.classList.remove(cls);
+                }
+                if (!el.style) continue;
+                if (el.style.overflow === 'hidden') el.style.overflow = '';
+                for (const prop of ['overflow-x', 'overflow-y']) {
+                    if (el.style.getPropertyValue(prop) === 'hidden') el.style.removeProperty(prop);
+                }
+                // Klasyczna blokada modalna: body position:fixed + top/width.
+                if (el.style.position === 'fixed') {
+                    for (const prop of ['position', 'top', 'left', 'right', 'width']) {
+                        el.style.removeProperty(prop);
+                    }
+                }
+                for (const prop of ['height', 'max-height']) {
+                    const value = el.style.getPropertyValue(prop);
+                    if (value === '100%' || value === '100vh' || value === '100dvh') {
+                        el.style.removeProperty(prop);
+                    }
                 }
             }
-            for (const prop of ['height', 'max-height']) {
-                const value = el.style.getPropertyValue(prop);
-                if (value === '100%' || value === '100vh' || value === '100dvh') {
-                    el.style.removeProperty(prop);
-                }
-            }
+        } finally {
+            observeLocks();
+            releasingLock = false;
         }
     }
     function refresh() {
@@ -168,10 +184,9 @@
                 (node.matches('button, a, .head-actions, .hero-actions') || node.querySelector(utilitySelector + ', .head-actions, .hero-actions'))))) schedule();
         }).observe(document.body, { childList: true, subtree: true });
         // Moduł globalny może założyć blokadę w dowolnej chwili po starcie:
-        // obserwujemy klasy i style html/body, nie tylko nowe przyciski.
-        const lockObserver = new MutationObserver(() => releaseScrollLock());
-        lockObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['class', 'style'] });
-        lockObserver.observe(document.body, { attributes: true, attributeFilter: ['class', 'style'] });
+        // obserwujemy klasy i style html/body (bez pętli zwrotnej dzięki disconnect/observe).
+        lockObserver = new MutationObserver(() => releaseScrollLock());
+        observeLocks();
         mobile.addEventListener('change', schedule);
         // Blokada mogła zostać założona po starcie strony albo wrócić z kartą
         // z pamięci podręcznej przeglądarki (bfcache) — sprawdzaj okresowo,

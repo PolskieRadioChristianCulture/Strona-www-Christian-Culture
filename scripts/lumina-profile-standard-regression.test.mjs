@@ -191,12 +191,12 @@ test('16. Built profile release always loads current scroll standard assets', ()
     '<body class="lumina-profile-standard"><main class="profile-container"></main>' +
     '<script defer src="/js/lumina-profile-actions.js?v=20261008_compact_v1"></script></body></html>';
   const built = applyPageStandard('lumina.cezaryrgowski.html', legacy);
-  assert.match(built, /\/css\/lumina-profile-standard\.css\?v=20261224_scroll3_visible/);
-  assert.match(built, /\/js\/lumina-profile-actions\.js\?v=20261224_scroll3_visible/);
+  assert.match(built, /\/css\/lumina-profile-standard\.css\?v=20261224_fix_loop_v4/);
+  assert.match(built, /\/js\/lumina-profile-actions\.js\?v=20261224_fix_loop_v4/);
   assert.doesNotMatch(built, /20261114_profile_avatar_v8|20261008_compact_v1/);
 
   const missing = '<html><head></head><body class="lumina-profile-standard"><main class="profile-container"></main></body></html>';
   const completed = applyPageStandard('lumina-profile.html', missing);
-  assert.match(completed, /lumina-profile-standard\.css\?v=20261224_scroll3_visible/);
-  assert.match(completed, /lumina-profile-actions\.js\?v=20261224_scroll3_visible/);
+  assert.match(completed, /lumina-profile-standard\.css\?v=20261224_fix_loop_v4/);
+  assert.match(completed, /lumina-profile-actions\.js\?v=20261224_fix_loop_v4/);
 });

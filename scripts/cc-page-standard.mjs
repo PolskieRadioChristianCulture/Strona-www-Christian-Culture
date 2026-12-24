@@ -16,8 +16,8 @@ export const TYPOGRAPHY_ORPHANS_SCRIPT = '/js/cc-typography-orphans.js?v=2026120
 // Profile LUMINA: wspólny arkusz i strażnik przewijania zawsze w bieżącej wersji.
 // Historyczne pliki profili wskazują stare adresy ?v=, a telefon potrafi trzymać
 // je w pamięci podręcznej mimo rewalidacji — wydanie ujednolica adresy (24.12.2026).
-export const PROFILE_STANDARD_CSS = '/css/lumina-profile-standard.css?v=20261224_scroll3_visible';
-export const PROFILE_ACTIONS_SCRIPT = '/js/lumina-profile-actions.js?v=20261224_scroll3_visible';
+export const PROFILE_STANDARD_CSS = '/css/lumina-profile-standard.css?v=20261224_fix_loop_v4';
+export const PROFILE_ACTIONS_SCRIPT = '/js/lumina-profile-actions.js?v=20261224_fix_loop_v4';
 // #TOPTEN na muzycznych stronach EkoCC (spec. naturalnej rywalizacji §25): jeden komponent, zmiana w jednym miejscu.
 // Transmisje na żywo, OBS, embedy i LUMI KIDS są wykluczone wyżej w applyPageStandard.
 // /player celowo pominięty: aplikacja na pełny ekran — karta zasłoniłaby odtwarzacz (komponent i tak to wykrywa).
