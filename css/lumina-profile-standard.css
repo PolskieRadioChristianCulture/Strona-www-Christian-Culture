@@ -1124,3 +1124,90 @@ body.lumina-profile-standard .lumina-replacer-overlay:not(.active) {
     pointer-events: none !important;
 }
 
+/* ══════════ 13. GLOBALNA POPRAWKA KONTRASTU, OVERLAYU BANERA, BADGE ONLINE I PRZEŁĄCZNIKA MOTYWU (2026-12-24) ══════════
+ * Naprawia błąd zgłoszony na /pawelmurawski (wspólny dla wszystkich profili: mariusz, pawelmurawski, zofiadudek itp.):
+ * - jasny tekst/ciemna karta w trybie jasnym (brak kontrastu na .hero-name i .hero-bio-quote),
+ * - ostra pozioma linia ciemnego overlayu na zdjęciu w tle (sztywne height:240px zamiast inset:0 / 100%),
+ * - kolizja zielonej kropki online z pigułką roli pod awatarem,
+ * - przycisk trybu jasny/ciemny osadzony na górnej belce zamiast wiszącego koła z prawej strony. */
+body.lumina-profile-standard .hero-cover-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    background: linear-gradient(to bottom, rgba(7, 14, 36, 0.08) 0%, rgba(7, 14, 36, 0.22) 55%, rgba(7, 14, 36, 0.68) 100%) !important;
+}
+
+body.lumina-profile-standard .hero-online-badge {
+    bottom: 20px !important;
+    right: 2px !important;
+    z-index: 3 !important;
+}
+
+body.lumina-profile-standard .hero-cc-badge {
+    z-index: 4 !important;
+}
+
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .profile-hero,
+body.lumina-profile-standard.theme-lumina-light .profile-hero {
+    background: #FFFFFF !important;
+    border: 1px solid #DDD5C8 !important;
+    box-shadow: 0 12px 32px rgba(28, 25, 23, 0.08) !important;
+    color: #1C1917 !important;
+}
+
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .hero-avatar-img,
+body.lumina-profile-standard.theme-lumina-light .hero-avatar-img {
+    border-color: #FFFFFF !important;
+    background: #FFFFFF !important;
+}
+
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .hero-name,
+body.lumina-profile-standard.theme-lumina-light .hero-name {
+    color: #1C1917 !important;
+    text-shadow: none !important;
+}
+
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard :is(.hero-role, .hero-location),
+body.lumina-profile-standard.theme-lumina-light :is(.hero-role, .hero-location) {
+    color: #44403C !important;
+}
+
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .hero-bio-quote,
+body.lumina-profile-standard.theme-lumina-light .hero-bio-quote {
+    background: #FAF8F4 !important;
+    color: #292524 !important;
+    border: 1px solid #E7E0D4 !important;
+    border-left: 3px solid #B88E3E !important;
+}
+
+:is(html[data-lumina-theme="light"], html[data-theme="light"]) body.lumina-profile-standard .profile-hero .badge-community,
+body.lumina-profile-standard.theme-lumina-light .profile-hero .badge-community {
+    background: #F5F2EB !important;
+    border-color: #B5A48B !important;
+    color: #514137 !important;
+}
+
+/* Przełącznik motywu na górnej belce profilu (zamiast pływającego koła po prawej) */
+body.lumina-profile-standard .nav-right-actions .lumina-theme-switch-pill,
+body.lumina-profile-standard .lumina-nav-actions .lumina-theme-switch-pill {
+    position: static !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    flex: 0 0 44px !important;
+    z-index: auto !important;
+    box-shadow: none !important;
+}
+
+

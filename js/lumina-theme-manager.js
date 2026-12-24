@@ -117,7 +117,14 @@
             toggleLuminaTheme();
         });
 
-        document.body.appendChild(btn);
+        var headerSlot = document.body.classList.contains('lumina-profile-standard')
+            ? document.querySelector('.nav-right-actions, .lumina-nav-actions')
+            : null;
+        if (headerSlot) {
+            headerSlot.appendChild(btn);
+        } else {
+            document.body.appendChild(btn);
+        }
 
         var currentIsLight = document.documentElement.getAttribute('data-lumina-theme') === 'light' || 
                              (document.body && document.body.classList.contains('theme-lumina-light'));
