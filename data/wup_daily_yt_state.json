@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-23T14:29:35.383Z",
+  "lastRunAt": "2026-12-24T08:36:22.006Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -2267,6 +2267,39 @@
       },
       "scheduledYmd": "2026-12-25",
       "scheduledTime": "15:00"
+    },
+    "32": {
+      "seq": 32,
+      "epCode": "032",
+      "completed": false,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/kGrD7uUhLgs",
+          "title": "032. \"Doomsday\" Clock, Amy C. Barrett, 2020 UN Speeches | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-24T08:26:35.397Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/hcG-tfrbM4M",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-24T08:33:27.133Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/qCfhmeaYV1k",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-24T08:36:22.006Z"
+        }
+      },
+      "scheduledYmd": "2026-12-26",
+      "scheduledTime": "09:15"
     }
   }
 }
