@@ -13,7 +13,7 @@ const SLOTY_ROZDZIALU = [
   ['podtytuł pod nagłówkiem', (k) => new RegExp(`</h1>\\s*<p[^>]*>[^<]*\\(${k} (\\d+):`)],
   ['opis obrazu (alt)', (k) => new RegExp(`alt="Dzień \\d+:[^"]*\\(${k} (\\d+):`)],
   ['podpis „Czytanie:”', (k) => new RegExp(`Czytanie: ${k} (\\d+)`)],
-  ['nagłówek tekstu Biblii', (k) => new RegExp(`\\(UBG\\) • ${k} (\\d+)`)],
+  ['nagłówek tekstu Biblii', (k) => new RegExp(`\\((?:UBG|BCC|Biblia Christian Culture)\\) • ${k} (\\d+)`)],
   ['nagłówek Stronga', (k) => new RegExp(`Kody Stronga \\(${k} (\\d+)`)],
   ['opis Stronga', () => /osnowę teologiczną (\d+)\. rozdziału/],
   ['zadanie „Przeczytaj cały fragment”', () => /Przeczytaj cały fragment <a href="\/mojabiblia\?book=[A-Z0-9]+&chapter=(\d+)"/],
@@ -44,7 +44,11 @@ export function sprawdzLekcje(html, n) {
   const ubgCode = ksiega === 'Wj' ? 'EXO' : ksiega === 'Kpł' ? 'LEV' : null;
   if (n >= 39 && werset && wCzytaniu(werset[1]) && ubgCode) {
     const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-    const bibleFile = path.join(repoRoot, `data/bible/ubg-2025/${ubgCode}-${String(+werset[1]).padStart(3, '0')}.json`);
+    const useBcc = n >= 85;
+    const bibleFile = useBcc
+      ? path.join(repoRoot, `data/bcc/chapters/${ubgCode}/${String(+werset[1]).padStart(3, '0')}.json`)
+      : path.join(repoRoot, `data/bible/ubg-2025/${ubgCode}-${String(+werset[1]).padStart(3, '0')}.json`);
+    const label = useBcc ? 'BCC' : 'UBG-2025';
     if (fs.existsSync(bibleFile)) {
       const chData = JSON.parse(fs.readFileSync(bibleFile, 'utf8'));
       const targetVerse = (chData.verses || []).find((v) => v.number === +werset[2]);
@@ -52,7 +56,7 @@ export function sprawdzLekcje(html, n) {
         const norm = (t) => (t || '').replace(/<[^>]+>/g, ' ').replace(/[„”"'«».,:;!?–—]/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
         const probe = norm(targetVerse.text).slice(0, 32);
         if (probe && !norm(wersetTekst).includes(probe)) {
-          bledy.push(`wyświetlany werset do zapamiętania nie odpowiada UBG-2025 (${ksiega} ${werset[1]}:${werset[2]})`);
+          bledy.push(`wyświetlany werset do zapamiętania nie odpowiada ${label} (${ksiega} ${werset[1]}:${werset[2]})`);
         }
         const ttsFn = html.match(/function toggleAudioLesson\(\)[\s\S]{0,1200}/)?.[0] || '';
         const ttsSpeech = ttsFn.match(/new SpeechSynthesisUtterance\(([\s\S]{0,600}?)\)/)?.[1] || '';
