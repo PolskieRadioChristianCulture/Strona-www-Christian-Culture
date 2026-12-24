@@ -1053,7 +1053,7 @@ body.lumina-profile-standard :is(.head-user-tagline, .profile-meta-row) {
  * w pionie należy do strony. Okna modalne przewijają własną treść. */
 html:has(> body.lumina-profile-standard) {
     overflow-x: clip !important;
-    overflow-y: auto !important;
+    overflow-y: visible !important;
     height: auto !important;
     min-height: 100% !important;
     touch-action: pan-y pinch-zoom;
@@ -1093,7 +1093,7 @@ body.lumina-profile-standard .lumina-modal-overlay[aria-hidden="true"] {
  * że samo pozostawienie klasy nie zablokuje dotyku ani pionowego scrolla. */
 html:has(> body.lumina-profile-standard):not(.cc-chat-scroll-lock):not(.cc-lumi-mess-open) {
     overflow-x: clip !important;
-    overflow-y: auto !important;
+    overflow-y: visible !important;
     overscroll-behavior-y: auto !important;
     touch-action: pan-y pinch-zoom !important;
     backface-visibility: visible !important;
