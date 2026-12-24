@@ -117,7 +117,7 @@ test('11. Nested OSOBOWOSC alias resolves logo, cover and entry scripts from roo
     const base = new URL('/', 'https://polskieradio.cc/lumina/osobowoscplus');
     assert.equal(new URL(path, base).pathname, '/' + path);
   }
-  assert.match(html, /20261114_profile_avatar_v8/);
+  assert.match(html, /lumina-profile-standard\.css\?v=20261224_profile_std_v10/);
 
   const wiolettaHtml = await readFile('lumina.wiolettarogowska.html', 'utf8');
   assert.match(wiolettaHtml, /<base href="\/">/);
@@ -153,7 +153,7 @@ test('13. Mobile header standard: avatar centred on the cover edge, details cent
   assert.match(block, /\.cover-hint-badge \{[^}]*bottom: auto !important/); // sekcja 10 nadpisuje na bottom: 10px (jak Facebook)
   for (const file of profileFiles) {
     const html = await readFile(file, 'utf8');
-    assert.match(html, /lumina-profile-standard\.css\?v=20261114_profile_avatar_v8/, `${file} must load the current profile standard`);
+    assert.match(html, /lumina-profile-standard\.css\?v=20261224_profile_std_v10/, `${file} must load the current profile standard`);
     assert.doesNotMatch(
       html,
       /\.profile-head-(?:card|top|main)[^{}]*\{[^}]*overflow\s*:\s*hidden\s*!important/i,
@@ -166,7 +166,7 @@ test('14. Profile page always scrolls vertically (Prezes 2026-12-24)', async () 
   const css = await readFile('css/lumina-profile-standard.css', 'utf8');
   const block = css.slice(css.indexOf('11. PRZEWIJANIE PROFILU'));
   assert.ok(block.length > 100, 'scroll section present');
-  assert.match(block, /html:has\(> body\.lumina-profile-standard\) \{[^}]*overflow-y: auto !important/);
+  assert.match(block, /html:has\(> body\.lumina-profile-standard\) \{[^}]*overflow-y: visible !important/);
   assert.match(block, /html body\.lumina-profile-standard \{[^}]*overflow-y: visible !important/);
   assert.match(block, /overflow-x: clip !important/);
   assert.match(block, /touch-action: pan-y pinch-zoom/);
@@ -191,12 +191,12 @@ test('16. Built profile release always loads current scroll standard assets', ()
     '<body class="lumina-profile-standard"><main class="profile-container"></main>' +
     '<script defer src="/js/lumina-profile-actions.js?v=20261008_compact_v1"></script></body></html>';
   const built = applyPageStandard('lumina.cezaryrgowski.html', legacy);
-  assert.match(built, /\/css\/lumina-profile-standard\.css\?v=20261224_scroll2/);
-  assert.match(built, /\/js\/lumina-profile-actions\.js\?v=20261224_scroll2/);
+  assert.match(built, /\/css\/lumina-profile-standard\.css\?v=20261224_scroll3_visible/);
+  assert.match(built, /\/js\/lumina-profile-actions\.js\?v=20261224_scroll3_visible/);
   assert.doesNotMatch(built, /20261114_profile_avatar_v8|20261008_compact_v1/);
 
   const missing = '<html><head></head><body class="lumina-profile-standard"><main class="profile-container"></main></body></html>';
   const completed = applyPageStandard('lumina-profile.html', missing);
-  assert.match(completed, /lumina-profile-standard\.css\?v=20261224_scroll2/);
-  assert.match(completed, /lumina-profile-actions\.js\?v=20261224_scroll2/);
+  assert.match(completed, /lumina-profile-standard\.css\?v=20261224_scroll3_visible/);
+  assert.match(completed, /lumina-profile-actions\.js\?v=20261224_scroll3_visible/);
 });
