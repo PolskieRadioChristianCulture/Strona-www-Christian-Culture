@@ -486,14 +486,15 @@ html[data-theme="dark"] .mark-light{display:none!important}
   tick();
   setInterval(tick, 1000);
 
-  fetch('/fundacja/data/zbiorka.json', { cache: 'no-store' })
-    .then(function (r) { return r.ok ? r.json() : null; })
+  fetch('https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .catch(function () { return fetch('/fundacja/data/zbiorka.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }); })
     .then(function (d) {
       if (!d || typeof d.raisedPln !== 'number' || typeof d.goalPln !== 'number') return;
       var raised = Math.max(0, Math.round(d.raisedPln));
       var goal = Math.max(1, Math.round(d.goalPln));
       var rem = Math.max(0, goal - raised);
-      var pct = Math.min(100, Math.round((raised / goal) * 100));
+      var pct = Math.min(100, Math.floor((raised / goal) * 100));
       var fmt = function (n) { return 'PLN ' + n.toLocaleString('en-US'); };
       var elRaised = document.getElementById('fund-raised');
       var elGoal = document.getElementById('fund-goal');
@@ -510,7 +511,7 @@ html[data-theme="dark"] .mark-light{display:none!important}
       if (elFill) elFill.style.width = Math.min(100, (raised / goal) * 100).toFixed(1) + '%';
       if (elDon && typeof d.donationsCount === 'number') elDon.textContent = String(d.donationsCount);
       if (elRem) elRem.textContent = fmt(rem);
-      if (elUpd && d.verifiedAt) elUpd.textContent = 'Updated ' + d.verifiedAt.replace('T', ' ').slice(0, 16) + ' CET · ' + fmt(raised) + ' of ' + fmt(goal);
+      var updTs = d.fetchedAt || d.verifiedAt; if (elUpd && updTs) elUpd.textContent = 'Updated ' + updTs.replace('T', ' ').slice(0, 16) + ' · ' + fmt(raised) + ' of ' + fmt(goal);
     })
     .catch(function () {});
 })();
