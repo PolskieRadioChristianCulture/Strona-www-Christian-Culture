@@ -162,7 +162,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "cc_find_scripture",
-    description: "Wyszukuje literalny, autoryzowany fragment Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) z poszanowaniem zasad Sola Scriptura.",
+    description: "Wyszukuje literalny, autoryzowany fragment Pisma Świętego w przekładzie Biblii Christian Culture z poszanowaniem zasad Sola Scriptura.",
     inputSchema: {
       type: "object",
       properties: {
@@ -172,8 +172,8 @@ export const MCP_TOOLS = [
         },
         translation: {
           type: "string",
-          description: "Przekład biblijny (kanonicznie 'UBG')",
-          default: "UBG"
+          description: "Przekład biblijny (kanonicznie 'BCC')",
+          default: "BCC"
         }
       },
       required: ["reference"]
@@ -203,27 +203,27 @@ export const MCP_TOOLS = [
   },
   {
     name: "cc_bible_get_verse",
-    description: "Pobiera dosłowny werset z autoryzowanego przekładu Uwspółcześnionej Biblii Gdańskiej (UBG-2025) wraz z linkiem do Scrolluj Biblię i Głębokiego Studium.",
+    description: "Pobiera dosłowny werset z autoryzowanego przekładu Biblii Christian Culture wraz z linkiem do Scrolluj Biblię i Głębokiego Studium.",
     inputSchema: {
       type: "object",
       properties: {
         book: { type: "string", description: "Nazwa lub kod księgi (np. 'PSA', 'Psalm', 'JHN', 'Jan')" },
         chapter: { type: "integer", description: "Numer rozdziału (np. 119)" },
         verse: { type: "integer", description: "Numer wersetu (np. 18)" },
-        translation: { type: "string", description: "Przekład (domyślnie 'UBG')", default: "UBG" }
+        translation: { type: "string", description: "Przekład (domyślnie 'BCC')", default: "BCC" }
       },
       required: ["book", "chapter", "verse"]
     }
   },
   {
     name: "cc_bible_get_chapter",
-    description: "Pobiera pełny rozdział Pisma Świętego UBG z nagłówkami i wersetami.",
+    description: "Pobiera pełny rozdział Pisma Świętego (Biblia Christian Culture) z nagłówkami i wersetami.",
     inputSchema: {
       type: "object",
       properties: {
         book: { type: "string", description: "Nazwa lub kod księgi (np. 'PSA', 'GEN')" },
         chapter: { type: "integer", description: "Numer rozdziału (np. 23)" },
-        translation: { type: "string", description: "Przekład (domyślnie 'UBG')", default: "UBG" }
+        translation: { type: "string", description: "Przekład (domyślnie 'BCC')", default: "BCC" }
       },
       required: ["book", "chapter"]
     }
@@ -251,7 +251,7 @@ export const MCP_TOOLS = [
         book: { type: "string", description: "Kod lub nazwa księgi (np. 'PSA')" },
         chapter: { type: "integer", description: "Numer rozdziału (np. 119)" },
         verse: { type: "integer", description: "Numer wersetu (np. 18)" },
-        translation: { type: "string", description: "Przekład (domyślnie 'UBG')", default: "UBG" }
+        translation: { type: "string", description: "Przekład (domyślnie 'BCC')", default: "BCC" }
       },
       required: ["book", "chapter", "verse"]
     }
@@ -321,11 +321,11 @@ export const MCP_TOOLS = [
   },
   {
     name: "cc_bible_concordance",
-    description: "Stronicowana konkordancja polska Uwspółcześnionej Biblii Gdańskiej (UBG, 31 212 wersetów) z dokładną liczbą wystąpień.",
+    description: "Stronicowana konkordancja polska Biblii Christian Culture z dokładną liczbą wystąpień.",
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string", description: "Szukane słowo lub fraza w UBG (min. 2 znaki)" },
+        query: { type: "string", description: "Szukane słowo lub fraza w Biblii Christian Culture (min. 2 znaki)" },
         book: { type: "string", description: "Opcjonalny kod księgi (np. 'PSA', 'JHN')" },
         testament: { type: "string", enum: ["ot", "nt"], description: "Opcjonalny filtr Testamentu" },
         limit: { type: "integer", default: 15 },
@@ -336,7 +336,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "cc_bible_search",
-    description: "Alias konkordancji UBG do wyszukiwania wersetów w całym Piśmie Świętym.",
+    description: "Alias konkordancji BCC do wyszukiwania wersetów w całym Piśmie Świętym.",
     inputSchema: {
       type: "object",
       properties: {
@@ -351,12 +351,12 @@ export const MCP_TOOLS = [
   },
   {
     name: "cc_bible_compare_editions",
-    description: "Porównuje zweryfikowane wydanie UBG z tekstem oryginalnym (Greka/Hebrajski/Aramejski); niezweryfikowane przekłady blokowane są przez bramkę licencyjną.",
+    description: "Porównuje zweryfikowane wydanie Biblii Christian Culture z tekstem oryginalnym (Greka/Hebrajski/Aramejski); niezweryfikowane przekłady blokowane są przez bramkę licencyjną.",
     inputSchema: {
       type: "object",
       properties: {
         reference: { type: "string", description: "Odniesienie (np. 'Ps 23:1')" },
-        editions: { type: "array", items: { type: "string" }, default: ["UBG", "ORIGINAL"] }
+        editions: { type: "array", items: { type: "string" }, default: ["BCC", "ORIGINAL"] }
       },
       required: ["reference"]
     }
@@ -847,11 +847,11 @@ async function executeTool(name, args, env = {}, deps = {}) {
 
     case 'cc_find_scripture': {
       const ref = String(args.reference || '').trim().slice(0, 120);
-      const scripture = await findScriptureWithBridge(ref, args.translation || 'UBG', env, deps);
+      const scripture = await findScriptureWithBridge(ref, 'BCC', env, deps);
       if (!scripture) {
         return {
           found: false,
-          message: `Nie odnaleziono dosłownego fragmentu dla '${ref}' w autoryzowanym rejestrze UBG. Sprawdź zapis lub skorzystaj z MojaBiblia CC.`
+          message: `Nie odnaleziono dosłownego fragmentu dla '${ref}' w Biblii Christian Culture. Sprawdź zapis lub skorzystaj z MojaBiblia CC.`
         };
       }
       return {

@@ -119,6 +119,18 @@ export function extractAllScriptureRefs(text = '') {
   return out;
 }
 
+async function fetchBccChapterJson(bookId, chapter, env = {}, deps = {}) {
+  const relPath = `data/bcc/chapters/${bookId}/${String(chapter).padStart(3, '0')}.json`;
+  try {
+    if (typeof deps?.fetchAsset === 'function') return await deps.fetchAsset(relPath);
+    if (env?.ASSETS && typeof env.ASSETS.fetch === 'function') {
+      const res = await env.ASSETS.fetch(new Request(`https://polskieradio.cc/${relPath}`));
+      if (res && res.ok) return await res.json();
+    }
+  } catch { return null; }
+  return null;
+}
+
 async function fetchChapterJson(fileKey, env = {}, deps = {}) {
   if (chapterCache.has(fileKey)) {
     return chapterCache.get(fileKey);
@@ -183,7 +195,10 @@ export async function resolveMojaBibliaVerses(refs = [], env = {}, deps = {}) {
     const verseObj = versesList.find((v) => Number(v?.verse) === ref.verse);
     if (!verseObj) continue;
 
-    const ubgText = String(verseObj?.text?.UBG || verseObj?.text?.BW || verseObj?.text?.BG || '').trim();
+    const bccChapter = await fetchBccChapterJson(ref.bookId, ref.chapter, env, deps);
+    const bccVerse = (Array.isArray(bccChapter?.verses) ? bccChapter.verses : []).find((v) => Number(v?.number) === ref.verse);
+    const bccText = String(bccVerse?.text || '').trim();
+    if (!bccText) continue; // Brak fragmentu BCC = sam odnośnik, nigdy inny przekład jako cytat. 
     const rawWords = Array.isArray(verseObj?.interlinear) ? verseObj.interlinear : [];
     const allWords = rawWords.map(normalizeInterlinearWord).filter(Boolean);
     const seenStrongs = new Set();
@@ -208,7 +223,8 @@ export async function resolveMojaBibliaVerses(refs = [], env = {}, deps = {}) {
       chapter: ref.chapter,
       verse: ref.verse,
       originalLang: chapterData?.originalLang || (getBookMeta(ref.bookId)?.originalLang) || '',
-      ubg: ubgText,
+      bcc: bccText,
+      translation: 'Biblia Christian Culture',
       allWords,
       keyWords,
       readerUrl: buildMojaBibliaUrl(ref.bookId, ref.chapter, ref.verse, 'reader'),
