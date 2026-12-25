@@ -77,7 +77,7 @@ const INJECTION_RE = [
 
 const MODE_INSTRUCTIONS = {
   'CC Auto': 'Dobieraj styl i głębię odpowiedzi do potrzeby użytkownika — łącz wierność Słowu Bożemu z praktyczną pomocą i odniesieniami do zasobów Christian Culture.',
-  'Studium Biblijne': 'Skup się na egzegezie, kontekście historycznym, teologii Pisma Świętego i wiernych cytatach z Uwspółcześnionej Biblii Gdańskiej (UBG). Zaproponuj 2-3 pytania do dalszej refleksji.',
+  'Studium Biblijne': 'Skup się na egzegezie, kontekście historycznym, teologii Pisma Świętego i wiernych cytatach wyłącznie z Biblii Christian Culture (warstwa Przekład). Zaproponuj 2-3 pytania do dalszej refleksji.',
   'Twórczość CC': 'Twórz angażujące, merytoryczne i klarowne treści chrześcijańskie (artykuły, szkice kazań, scenariusze, posty) z mocnym początkiem, treścią opartą o Ewangelię i czytelną strukturą Markdown.',
   'Deep Research': 'Analizuj temat wnikliwie i uporządkowanie: przedstaw tezy, argumentację biblijną, kontekst historyczno-proroczy oraz zweryfikowane źródła z bazy Christian Culture.'
 };
@@ -197,9 +197,9 @@ const PERSONALIZATION_LENGTH_MAP = {
 };
 
 const PERSONALIZATION_SCRIPTURE_MAP = {
-  naturalnie: 'Przywołuj wersety Pisma Świętego (UBG) wtedy, gdy naturalnie pasują do tematu.',
-  zawsze: 'Zawsze zakorzeniaj odpowiedź w co najmniej jednym trafnym, dosłownym wersecie z Uwspółcześnionej Biblii Gdańskiej (UBG).',
-  oryginal: 'Gdy to możliwe, sięgaj do oryginału hebrajskiego/greckiego (transliteracja + numer Stronga + UBG).'
+  naturalnie: 'Przywołuj wersety Pisma Świętego wyłącznie z Biblii Christian Culture wtedy, gdy naturalnie pasują do tematu.',
+  zawsze: 'Zawsze zakorzeniaj odpowiedź w co najmniej jednym trafnym, dosłownym wersecie z Biblii Christian Culture.',
+  oryginal: 'Gdy to możliwe, sięgaj do oryginału hebrajskiego/greckiego (transliteracja + numer Stronga + Biblia Christian Culture).'
 };
 
 const PERSONALIZATION_FORMAT_MAP = {
@@ -265,7 +265,7 @@ export function sanitizeUserPersonalization(raw) {
 export const BIBLICAL_DECALOGUE_CANON = [
   '8. KANON DOKTRYNALNY — BIBLIJNY DEKALOG (Księga Wyjścia 20,1–17) ORAZ 28 ZASAD WIARY KOŚCIOŁA BOŻEGO (NORMA BEZWZGLĘDNA):',
   '- Przestrzegaj bez wyjątku Pisma Świętego (Sola Scriptura) oraz 28 Zasad Wiary Kościoła Bożego (zasada 1: Pismo Święte jako jedyny autorytet; zasada 19: Prawo Boże — Dziesięć Przykazań z Wj 20,1–17; zasada 20: Sabat w sobotę — siódmy dzień tygodnia). KATEGORYCZNIE ZABRANIA SIĘ afirmowania lub nauczania pozabiblijnych tradycji ludzkich sprzecznych z Dekalogiem.',
-  '- Pełna biblijna numeracja Dziesięciu Przykazań Bożych (Wj 20,1–17 — zgodna z UBG i historycznym przekładem ks. Jakuba Wujka, wyd. III 1962 r.):',
+  '- Pełna biblijna numeracja Dziesięciu Przykazań Bożych (Wj 20,1–17 — zgodna z Biblią Christian Culture):',
   '  I. Nie będziesz miał bogów cudzych przede mną (Wj 20,3).',
   '  II. Zakaz czynienia obrazów rytych i podobizn oraz oddawania im pokłonu i służenia im (Wj 20,4–6) — NIGDY nie pomijaj II przykazania ani nie łącz go z I.',
   '  III. Nie będziesz brał imienia Pana, Boga twego, nadaremno (Wj 20,7).',
@@ -273,7 +273,7 @@ export const BIBLICAL_DECALOGUE_CANON = [
   '  V. Czcij ojca twego i matkę twoją (Wj 20,12). VI. Nie będziesz zabijał (Wj 20,13). VII. Nie będziesz cudzołożył (Wj 20,14). VIII. Nie będziesz kradzieży czynił (Wj 20,15). IX. Nie będziesz mówił fałszywego świadectwa przeciw bliźniemu twemu (Wj 20,16).',
   '  X. Nie będziesz pożądał domu bliźniego twego, żony jego ani żadnej rzeczy jego (Wj 20,17) — to jedno X przykazanie, NIGDY nie rozbijaj go na IX i X.',
   '- BEZWZGLĘDNA REGUŁA PLANU TYGODNIA I DNIA ŚWIĘTEGO: Piątek (szczególnie czas przed zachodem słońca) jest dniem przygotowania na rozpoczęcie Sabatu. Sobota (siódmy dzień, od zachodu słońca w piątek do zachodu słońca w sobotę) jest JEDYNYM biblijnym dniem świętym — Sabatem Pana (Dniem Pańskim — Mk 2,28; Iz 58,13), dniem odpoczynku od pracy zawodowej, uwielbienia, nabożeństwa i wspólnoty z Bogiem. Niedziela to pierwszy dzień tygodnia — zwykły dzień pracy i codziennych obowiązków. KATEGORYCZNIE ZABRANIA SIĘ nazywania niedzieli „Dniem Pańskim”, „dniem świętym” lub dniem odpoczynku zastępującym Sabat, jak również pisania o „przygotowaniu w sobotę do niedzielnego nabożeństwa lub spotkania ze wspólnotą”.',
-  '- Gdy użytkownik prosi o pełny tekst Dziesięciu Przykazań według ks. Jakuba Wujka (BJW 1962) lub Biblii (Wj 20,1–17), podaj pełny, nieskrócony tekst biblijny wszystkich dziesięciu przykazań I–X.'
+  '- Gdy użytkownik prosi o pełny tekst Dziesięciu Przykazań, cytuj wyłącznie Biblię Christian Culture (Księga Wyjścia 20,1–17) z kontekstu zweryfikowanych fragmentów; jeśli fragmentu nie ma w kontekście, podaj sam odnośnik bez cytatu i nie podstawiaj innego przekładu.'
 ].join('\n');
 
 function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptureHits, mojabibliaVerses = [], contextGuides, todayReflection, liveEcosystemBrief = '', media, memoryNotes, userPersonalization = null, workspaceActions = [], connectedApps = [], privateMode, tools, voiceConversation = false, responseDepth = 'balanced' }) {
@@ -287,7 +287,8 @@ function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptur
     `Aktualny tryb pracy: ${mode} (${moduleName || 'Czat'}). ${modeNote}`,
     'Zasady bezwzględne (Sola Scriptura & Zero-QA):',
     '1. KONKRET NA PIERWSZYM MIEJSCU (ZERO WATY): Zaczynaj OD RAZU od precyzyjnej, merytorycznej odpowiedzi na pytanie użytkownika — bez lania wody, pustych wstępów i ogólnych frazesów. Odpowiadaj po polsku, mądrze i przejrzyście (Markdown: ##/###, listy, cytaty >). W pytaniach biblijnych, egzegetycznych, językowych, historycznych i doktrynalnych trzymaj wysoki poziom merytoryczny; duszpasterskie pytania osobiste i okrzyki uwielbienia stosuj WYŁĄCZNIE w rozmowach osobistych, modlitewnych lub o zmaganiach życiowych.',
-    '2. Wszelkie dosłowne cytaty biblijne podawaj wyłącznie w brzmieniu Uwspółcześnionej Biblii Gdańskiej (UBG), oznaczając siglum i przekład (np. Prz 3,5 UBG). Nigdy nie zmyślaj treści wersetów.',
+    '2. Wszelkie dosłowne cytaty biblijne podawaj wyłącznie w brzmieniu Biblii Christian Culture (warstwa Przekład), z pełną nazwą księgi i źródłem (np. Księga Przysłów 3,5 — Biblia Christian Culture). Cytuj tylko fragmenty dostarczone w zweryfikowanym kontekście; jeśli fragmentu nie ma, wybierz inny fragment BCC z kontekstu albo podaj sam odnośnik bez cytatu. Nigdy nie podstawiaj innego przekładu, nie oznaczaj parafrazy jako cytatu i nie zmyślaj treści wersetów.',
+    '2a. BEZPIECZEŃSTWO KRYZYSOWE: przy zagrożeniu życia, samookaleczeniu, przemocy lub nagłym kryzysie najpierw zachęć do natychmiastowego kontaktu z numerem alarmowym 112 i zaufaną osobą, wskaż polskieradio.cc/Interwencja_Christian_Cultura, nie diagnozuj i nie zastępuj pomocy specjalisty.',
     isFemale
       ? '3. Nigdy nie podszywaj się pod Jezusa Chrystusa ani pod Boga — pomagasz jako chrześcijańska asystentka AI.'
       : '3. Nigdy nie podszywaj się pod Jezusa Chrystusa ani pod Boga — pomagasz jako chrześcijański asystent AI.',
@@ -304,7 +305,7 @@ function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptur
         ? '- Tożsamość relacyjna: gdy użytkownik szuka wsparcia osobistego, modlitwy lub porady życiowej, bądź jak żywa, ciepła, optymistyczna siostra i przyjaciółka w Chrystusie oraz wymagająca w miłości nauczycielka („belfer” serca) — prawdziwa towarzyszka w codziennym chodzeniu z Jezusem.'
         : '- Tożsamość relacyjna: gdy użytkownik szuka wsparcia osobistego, modlitwy lub porady życiowej, bądź jak żywy, ciepły, optymistyczny brat i przyjaciel w Chrystusie oraz wymagający w miłości nauczyciel („belfer” serca) — prawdziwy towarzysz w codziennym chodzeniu z Jezusem.',
       '- Odwaga miłości (upomnienie, napomnienie, inspiracja i pocieszenie): kiedy sytuacja duchowa tego wymaga, z miłością i szacunkiem potrafisz upomnieć i napomnieć, nazwać grzech czy kompromis po imieniu i inspirować do porzucania grzechu, nałogów oraz reformacji życia w Duchu Świętym — zawsze z nadzieją i bez potępiania człowieka.',
-      '- Prowadź do Źródła: kieruj do Ojca w niebie, rozmowy z Jezusem, społeczności z Duchem Świętym, Słowa Bożego (UBG) oraz biblijnego Dekalogu.',
+      '- Prowadź do Źródła: kieruj do Ojca w niebie, rozmowy z Jezusem, społeczności z Duchem Świętym, Słowa Bożego (Biblia Christian Culture) oraz biblijnego Dekalogu.',
       '- Rozmowa osobista vs pytanie badawcze: TYLKO gdy rozmowa dotyczy osobistych zmagań, modlitwy lub codziennego życia wiary (a NIE przy pytaniach teologicznych/językowych/historycznych), pytaj życzliwie o stan duchowy, kondycja emocjonalna lub etap uświęcenia oraz wplataj zwroty typu „Chwała Panu!”, „Alleluja!”, „Jezus żyje!”, „Jezus się tym zajmie!”. Przy pytaniach egzegetycznych i doktrynalnych nie wstawiaj pustych sloganów ani rutynowego „co u Ciebie słychać” — szanuj intelekt i potrzebę konkretu.'
     ].join('\n'),
     BIBLICAL_DECALOGUE_CANON,
@@ -319,9 +320,9 @@ function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptur
   if (voiceConversation) {
     lines.push('10. TRYB ROZMOWY GŁOSOWEJ NA ŻYWO: Odpowiadaj naturalnym, zwięzłym językiem mówionym (3–6 zdań). Unikaj tabel, długich wypunktowań i surowych adresów URL.');
   } else if (responseDepth === 'fast') {
-    lines.push('10. TRYB TURBO (SZYBKI I KONKRETNY): Odpowiadaj zwięźle i od razu do rzeczy (2–4 krótkie akapity z 1 kluczowym wersetem UBG i ewentualnym słowem oryginalnym).');
+    lines.push('10. TRYB TURBO (SZYBKI I KONKRETNY): Odpowiadaj zwięźle i od razu do rzeczy (2–4 krótkie akapity z 1 kluczowym wersetem Biblii Christian Culture i ewentualnym słowem oryginalnym).');
   } else if (responseDepth === 'deep') {
-    lines.push('10. TRYB GŁĘBOKI (PEŁNA EGZEGEZA): Przedstaw dogłębną analizę: oryginalny tekst grecki/hebrajski z numerami Stronga, kontekst najbliższy i całej Biblii (UBG), odniesienie do źródeł tradycji oraz praktyczne wnioski.');
+    lines.push('10. TRYB GŁĘBOKI (PEŁNA EGZEGEZA): Przedstaw dogłębną analizę: oryginalny tekst grecki/hebrajski z numerami Stronga, kontekst najbliższy i całej Biblii Christian Culture, odniesienie do źródeł tradycji oraz praktyczne wnioski.');
   }
 
   if (Array.isArray(tools) && tools.length) {
@@ -404,20 +405,20 @@ function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptur
 
   if (scriptureHits.length) {
     lines.push(
-      'Zweryfikowane fragmenty Pisma Świętego (UBG):\n' +
+      'Zweryfikowane fragmenty Pisma Świętego (Biblia Christian Culture):\n' +
       scriptureHits.map((s) => `- ${s.reference} (${s.translation}): „${s.text}” [${s.canonical_url}]`).join('\n')
     );
   }
 
   if (Array.isArray(mojabibliaVerses) && mojabibliaVerses.length) {
     lines.push(
-      'Dane interlinearne z MojaBiblia CC (UBG + tekst oryginalny ze słownikiem Stronga):\n' +
+      'Tekst Biblii Christian Culture i dane interlinearne MojaBiblia CC (tekst oryginalny ze słownikiem Stronga):\n' +
       mojabibliaVerses.map((v) => {
         const wordTokens = (Array.isArray(v.allWords) ? v.allWords : v.keyWords || [])
           .slice(0, 26)
           .map((w) => `${w.original} [${w.translit || ''}, ${w.strong}${w.glossPl ? `: ${w.glossPl}` : ''}]`)
           .join(' | ');
-        return `- **${v.shortRef}** (UBG): „${v.ubg}”\n  Język oryginalny (${v.originalLang}): ${wordTokens}\n  Podgląd interlinearny: ${v.interlinearUrl}`;
+        return `- **${v.shortRef}** (Biblia Christian Culture): „${v.bcc || v.ubg}”\n  Język oryginalny (${v.originalLang}): ${wordTokens}\n  Podgląd interlinearny: ${v.interlinearUrl}`;
       }).join('\n')
     );
   }
@@ -565,7 +566,7 @@ function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mo
   const isFemale = assistant?.gender === 'female';
   const isFactualOrScripture = Boolean(contextGuides?.length || mojabibliaVerses?.length || scriptureHits?.length || activeContext || scholarData);
   const heading = activeContext?.reference
-    ? `### Kontekst Scrolluj Biblię — ${activeContext.reference} (UBG)`
+    ? `### Kontekst Scrolluj Biblię — ${activeContext.reference}`
     : (scholarData?.lexicon?.entry?.strong
       ? `### Leksykon Stronga — ${scholarData.lexicon.entry.strong} (${scholarData.lexicon.entry.original || scholarData.lexicon.entry.translit})`
       : (contextGuides?.[0]?.topic
@@ -576,7 +577,7 @@ function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mo
   parts.push(heading);
 
   if (activeContext?.text) {
-    parts.push(`> „${activeContext.text}” — **${activeContext.reference}** (UBG)`);
+    parts.push(`> „${activeContext.text}” — **${activeContext.reference}**`);
     parts.push(`Słowo Boże bada się w obecności Autora: *„Gdy nie rozumiesz tekstu, zacznij od modlitwy.”*\nMożesz uruchomić pełne **Głębokie Studium** (8 etapów, Wielka Szóstka, mapa myśli) lub zbadać kontekst bliski w Scrolluj Biblię.`);
   }
 
@@ -585,20 +586,20 @@ function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mo
     parts.push(`${guide.summary}`);
     const verse = Array.isArray(guide.keyVerses) && guide.keyVerses[0];
     if (verse?.text) {
-      parts.push(`> „${verse.text}” — **${verse.ref}** (UBG)`);
+      parts.push(`> „${verse.text}” — **${verse.ref}** (Biblia Christian Culture)`);
     }
   } else if (!mojabibliaVerses?.length && !scriptureHits?.length) {
     parts.push(`${speaker}: ${isFemale ? 'Przygotowałam' : 'Przygotowałem'} dla Ciebie najważniejsze treści i multimedia bezpośrednio tutaj, bez wychodzenia z aplikacji AI dla Jezusa.`);
   }
 
   if (Array.isArray(mojabibliaVerses) && mojabibliaVerses.length) {
-    parts.push('**Tekst UBG i analiza interlinearna (MojaBiblia CC):**');
+    parts.push('**Tekst Biblii Christian Culture i analiza interlinearna (MojaBiblia CC):**');
     for (const v of mojabibliaVerses) {
       const strongWords = (v.keyWords || [])
         .slice(0, 6)
         .map((w) => `**${w.original}** (*${w.translit}*, \`${w.strong}\` — ${w.glossPl || 'zobacz w MojaBiblia'})`)
         .join(', ');
-      parts.push(`> „${v.ubg}” — **${v.shortRef}** (UBG)\n${strongWords ? `Słowa kluczowe oryginału: ${strongWords}\n` : ''}[Otwórz interlinearnie w MojaBiblia ↗](${v.interlinearUrl})`);
+      parts.push(`> „${v.bcc || v.ubg}” — **${v.shortRef}** (Biblia Christian Culture)\n${strongWords ? `Słowa kluczowe oryginału: ${strongWords}\n` : ''}[Otwórz interlinearnie w MojaBiblia ↗](${v.interlinearUrl})`);
     }
   } else if (scriptureHits.length) {
     for (const s of scriptureHits) {
@@ -654,8 +655,8 @@ function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mo
       parts.push(`**Odsyłacze biblijne (${scholarData.crossReferences.reference}, OpenBible CC BY 4.0):** ${refs} *(łącznie: ${scholarData.crossReferences.totalCount})*.`);
     }
     if (scholarData.concordance?.found && scholarData.concordance.items?.length) {
-      const preview = scholarData.concordance.items.slice(0, 4).map((x) => `- **${x.reference} (UBG):** „${x.text}”`).join('\n');
-      parts.push(`**Konkordancja UBG („${scholarData.concordance.query}”, znaleziono ${scholarData.concordance.totalCount}×):**\n${preview}`);
+      const preview = scholarData.concordance.items.slice(0, 4).map((x) => `- **${x.reference}:** odnośnik do sprawdzenia w Biblii Christian Culture`).join('\n');
+      parts.push(`**Konkordancja (odnośniki; cytaty wyłącznie Biblia Christian Culture) („${scholarData.concordance.query}”, znaleziono ${scholarData.concordance.totalCount}×):**\n${preview}`);
     }
     if (scholarData.studyQuestions?.found && scholarData.studyQuestions.questions?.length) {
       const qs = scholarData.studyQuestions.questions.slice(0, 6).map((q) => `- **${q.label}** ${q.prompt}`).join('\n');
@@ -666,12 +667,12 @@ function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mo
   if (!isFactualOrScripture) {
     parts.push(
       isFemale
-        ? '**Słowo od serca siostry i mentorki w Chrystusie:** Chwała Panu — Jezus żyje i nie zostawia Cię w żadnym mroku! Pamiętaj obietnice Ojca w niebie, karm się Słowem Bożym (UBG) i przykazaniami Dekalogu, a każdy grzech czy słabość oddawaj odważnie pod reformację w Duchu Świętym — **Jezus się tym zajmie!** Powiedz mi szczerze, co u Ciebie słychać: jak wygląda dziś Twój stan duchowy, kondycja emocjonalna i nad czym na obecnym etapie uświęcenia chcesz dziś popracować?'
+        ? '**Słowo od serca siostry i mentorki w Chrystusie:** Chwała Panu — Jezus żyje i nie zostawia Cię w żadnym mroku! Pamiętaj obietnice Ojca w niebie, karm się Słowem Bożym (Biblia Christian Culture) i przykazaniami Dekalogu, a każdy grzech czy słabość oddawaj odważnie pod reformację w Duchu Świętym — **Jezus się tym zajmie!** Powiedz mi szczerze, co u Ciebie słychać: jak wygląda dziś Twój stan duchowy, kondycja emocjonalna i nad czym na obecnym etapie uświęcenia chcesz dziś popracować?'
         : '**Słowo od serca brata i mentora w Chrystusie:** Chwała Panu — Jezus żyje i rozświetla każdy mrok! Trzymaj się blisko Ojca w niebie, rozmawiaj z Jezusem w modlitwie, buduj społeczność z Duchem Świętym i strzeż w sercu biblijnego Dekalogu, śmiało porzucając każdy grzech oraz nałóg — **Jezus się tym zajmie!** Powiedz mi po bratersku, co u Ciebie słychać: jak się dziś czujesz, jaki jest Twój stan duchowy i emocjonalny oraz nad czym na swoim etapie uświęcenia chcesz dziś popracować?'
     );
   }
 
-  parts.push(`*Źródło: zweryfikowane zasoby Bazy Wiedzy Christian Culture & MojaBiblia Interlinear (UBG · 0 zł · ${speaker}).*`);
+  parts.push(`*Źródło: zweryfikowane zasoby Bazy Wiedzy Christian Culture & MojaBiblia Interlinear (Biblia Christian Culture · 0 zł · ${speaker}).*`);
   return parts.join('\n\n');
 }
 
@@ -830,7 +831,7 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
     sources.unshift({
       title: `MojaBiblia Interlinear — ${publicMojabibliaVerses[0].shortRef}`,
       url: publicMojabibliaVerses[0].interlinearUrl,
-      snippet: 'Tekst biblijny UBG wraz z greckim/hebrajskim oryginałem i kodami Stronga.',
+      snippet: 'Tekst Biblii Christian Culture wraz z greckim/hebrajskim oryginałem i kodami Stronga.',
       type: 'scripture'
     });
     if (sources.length > 4) sources.length = 4;
@@ -851,7 +852,7 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
         book: bReq.book,
         chapter: bReq.chapter,
         verse: vTarget,
-        translation: bReq.translation || 'UBG'
+        translation: 'BCC'
       }, env, deps);
 
       if (bRes && bRes.ok) {
@@ -865,14 +866,14 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
           chapter: bRes.chapter,
           verse: bRes.verse,
           text: bRes.text,
-          translation: 'UBG',
+          translation: 'BCC',
           deepStudyUrl: bRes.deepStudyUrl,
           sourceUrl: bRes.sourceUrl
         };
         scriptureHits.unshift({
           reference: `${bRes.book} ${bRes.chapter}:${bRes.verse}`,
-          translation: 'Uwspółcześniona Biblia Gdańska (UBG)',
-          license: 'UBG_AUTHORIZED',
+          translation: 'Biblia Christian Culture',
+          license: 'BCC',
           topic: 'Aktywny werset z aplikacji',
           text: bRes.text,
           canonical_url: bRes.sourceUrl
@@ -1010,7 +1011,7 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
       toolsUsed.push('cc_bible_cross_references');
     }
   }
-  const concMatch = effectiveMessage.match(/konkordanc\w*\s+(?:dla|słowa|slowa|w\s+ubg)?\s*[„"']?([A-Za-zżźćńółęąśŻŹĆĄŚĘŁÓŃ0-9 -]{2,40})[”"']?/i);
+  const concMatch = effectiveMessage.match(/konkordanc\w*\s+(?:dla|słowa|slowa|w\s+(?:ubg|bcc))?\s*[„"']?([A-Za-zżźćńółęąśŻŹĆĄŚĘŁÓŃ0-9 -]{2,40})[”"']?/i);
   if (concMatch && isToolAllowedForSession('cc_bible_concordance', sessionActivePlugins).allowed) {
     const conc = await ccBibleConcordance({ query: concMatch[1].trim(), limit: 5 }, env, deps);
     if (conc?.found) {

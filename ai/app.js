@@ -12,7 +12,7 @@ const ALLOWED_DEPTHS = new Set(['fast', 'balanced', 'deep']);
 const ALLOWED_SPEECH_RATES = [0.8, 1, 1.15, 1.3];
 const DEPTH_META = {
   fast: { label: 'Turbo', note: 'Szybka, konkretna odpowiedź' },
-  balanced: { label: 'Standard', note: 'Zbalansowana z wersetami UBG' },
+  balanced: { label: 'Standard', note: 'Zbalansowana z wersetami BCC' },
   deep: { label: 'Głęboki', note: 'Pogłębiona analiza i kroki' }
 };
 const AI_PERSONAS = {
@@ -74,7 +74,7 @@ const DEFAULT_PUBLIC_FREE_MODELS = [
   { id: 'gemini-3.1-flash-lite', provider: 'gemini', label: 'Gemini 3.1 Flash Lite', shortLabel: 'Gemini 3.1 Lite', note: 'Stabilny darmowy · wysoka jakość' },
   { id: 'gemini-3-flash-preview', provider: 'gemini', label: 'Gemini 3 Flash', shortLabel: 'Gemini 3 Flash', note: 'Głębsza analiza · darmowa pula CC' },
   { id: 'gemini-flash-lite-latest', provider: 'gemini', label: 'Gemini Flash Lite Latest', shortLabel: 'Gemini Latest', note: 'Najnowszy lekki · darmowa pula CC' },
-  { id: 'cc-knowledge-hub', provider: 'cc-knowledge-hub', label: 'Baza Wiedzy CC (offline)', shortLabel: 'Baza Wiedzy CC', note: 'Natychmiastowy · 0 zł · cytaty UBG' }
+  { id: 'cc-knowledge-hub', provider: 'cc-knowledge-hub', label: 'Baza Wiedzy CC (offline)', shortLabel: 'Baza Wiedzy CC', note: 'Natychmiastowy · 0 zł · cytaty BCC' }
 ];
 let availableFreeModels = DEFAULT_PUBLIC_FREE_MODELS.map((m) => ({ ...m }));
 
@@ -184,7 +184,7 @@ function populateDynamicModelOptions(menuEl, triggerBtn, { includeStaticModes = 
   if (includeStaticModes) {
     const modePresets = [
       ['CC Auto', 'Inteligentny dobór'],
-      ['Studium Biblijne', 'Kontekst UBG'],
+      ['Studium Biblijne', 'Kontekst BCC'],
       ['Twórczość CC', 'Redakcja i media'],
       ['Deep Research', 'Analiza źródeł']
     ];
@@ -322,7 +322,7 @@ const STARTER_CHATS = [
   {
     id: 'starter-rzymian',
     title: 'Studium Listu do Rzymian',
-    starterPrompt: 'Przygotuj uporządkowane wprowadzenie do Listu do Rzymian (kontekst, główne tematy, kluczowe wersety UBG).'
+    starterPrompt: 'Przygotuj uporządkowane wprowadzenie do Listu do Rzymian (kontekst, główne tematy, kluczowe wersety BCC).'
   },
   {
     id: 'starter-plan',
@@ -339,17 +339,17 @@ const STARTER_CHATS = [
 const CC_AGENTS = [
   {
     id: 'biblista',
-    name: 'Biblista UBG',
+    name: 'Biblista Biblii Christian Culture',
     mode: 'Studium Biblijne',
-    desc: 'Egzegeza werset po wersecie, tło historyczne i wierne cytaty z Uwspółcześnionej Biblii Gdańskiej.',
-    prompt: 'Wciel się w Biblistę UBG: pomóż mi przestudiować wybrany fragment Pisma Świętego krok po kroku.'
+    desc: 'Egzegeza werset po wersecie, tło historyczne i wierne cytaty wyłącznie z Biblii Christian Culture.',
+    prompt: 'Wciel się w Biblistę Biblii Christian Culture: pomóż mi przestudiować wybrany fragment Pisma Świętego krok po kroku.'
   },
   {
     id: 'redaktor',
     name: 'Redaktor CCN News',
     mode: 'Twórczość CC',
     desc: 'Artykuły światopoglądowe, analizy kulturowe i komentarze biblijne w standardzie Christian Culture.',
-    prompt: 'Pomóż mi przygotować rzetelny artykuł redakcyjny CCN News z biblijnym punktem odniesienia (UBG).'
+    prompt: 'Pomóż mi przygotować rzetelny artykuł redakcyjny CCN News z biblijnym punktem odniesienia (Biblia Christian Culture).'
   },
   {
     id: 'shorts',
@@ -369,7 +369,7 @@ const CC_AGENTS = [
 
 const MODULE_TEMPLATES = {
   Pracownia: [
-    { title: 'Szkic kazania / rozważania', mode: 'Twórczość CC', prompt: 'Przygotuj konspekt 15-minutowego rozważania biblijnego o zaufaniu Bogu w chwilach niepewności (Prz 3,5 UBG).' },
+    { title: 'Szkic kazania / rozważania', mode: 'Twórczość CC', prompt: 'Przygotuj konspekt 15-minutowego rozważania biblijnego o zaufaniu Bogu w chwilach niepewności (Prz 3,5 BCC).' },
     { title: 'Scenariusz rolki 9:16', mode: 'Twórczość CC', prompt: 'Napisz scenariusz krótkiego filmu pionowego (45 sekund) zachęcającego do codziennego czytania Biblii.' },
     { title: 'Post do społeczności LUMINA', mode: 'Twórczość CC', prompt: 'Napisz serdeczny, autentyczny post o wdzięczności Bogu za codzienną łaskę.' },
     { title: 'Korekta i redakcja tekstu', mode: 'Twórczość CC', prompt: 'Sprawdź i popraw styl, klarowność oraz strukturę tekstu, który zaraz wkleję poniżej:' }
@@ -379,7 +379,7 @@ const MODULE_TEMPLATES = {
     { title: 'Integracja MCP / REST API', mode: 'Deep Research', prompt: 'Wyjaśnij, jak podłączyć serwer MCP Christian Culture (/api/ai-dla-jezusa/v1/mcp) do aplikacji klienckiej.' }
   ],
   Umiejętności: [
-    { title: 'Kontrola cytatu UBG', mode: 'Studium Biblijne', prompt: 'Zweryfikuj dokładne brzmienie oraz kontekst wersetu: Jan 3,16 (UBG).' },
+    { title: 'Kontrola cytatu BCC', mode: 'Studium Biblijne', prompt: 'Zweryfikuj dokładne brzmienie oraz kontekst wersetu: Jan 3,16 (Biblia Christian Culture).' },
     { title: 'Tłumaczenie misyjne PL → EN', mode: 'Twórczość CC', prompt: 'Przetłumacz poniższy tekst ewangelizacyjny na naturalny, współczesny język angielski:' }
   ],
   Automatyzacje: [
@@ -438,9 +438,9 @@ const ABOUT_YOU_LENGTH_OPTIONS = [
 ];
 
 const ABOUT_YOU_SCRIPTURE_OPTIONS = [
-  { id: 'naturalnie', label: 'Gdy pasuje do tematu', desc: 'Naturalne cytaty UBG' },
-  { id: 'zawsze', label: 'Zawsze z wersetem UBG', desc: 'Każda odpowiedź zakorzeniona w Słowie' },
-  { id: 'oryginal', label: 'Z oryginałem (gr./hebr.)', desc: 'Transliteracja + kody Stronga + UBG' }
+  { id: 'naturalnie', label: 'Gdy pasuje do tematu', desc: 'Naturalne cytaty BCC' },
+  { id: 'zawsze', label: 'Zawsze z wersetem BCC', desc: 'Każda odpowiedź zakorzeniona w Słowie' },
+  { id: 'oryginal', label: 'Z oryginałem (gr./hebr.)', desc: 'Transliteracja + kody Stronga + BCC' }
 ];
 
 const ABOUT_YOU_FORMAT_OPTIONS = [
@@ -450,7 +450,7 @@ const ABOUT_YOU_FORMAT_OPTIONS = [
 ];
 
 const CC_CLIENT_ECOSYSTEM_APPS = [
-  { id: 'mojabiblia', name: 'MojaBiblia Interlinear', shortName: 'MojaBiblia', url: '/mojabiblia', tagline: 'Oryginał hebrajski/grecki + Strong + UBG' },
+  { id: 'mojabiblia', name: 'MojaBiblia Interlinear', shortName: 'MojaBiblia', url: '/mojabiblia', tagline: 'Oryginał hebrajski/grecki + Strong + Biblia Christian Culture' },
   { id: 'holos', name: 'HOLOS 2027', shortName: 'HOLOS', url: '/holos', tagline: 'Plan uświęcenia, cele i Tarcza Szabatu' },
   { id: 'biblia-audio', name: 'Biblia Audio CC', shortName: 'Biblia Audio', url: '/biblia-audio/', tagline: 'Słuchowiska biblijne MP3' },
   { id: 'akademia', name: 'Akademia & Kurs Codzienny', shortName: 'Akademia CC', url: '/akademia#kurscodzienny', tagline: 'Codzienne lekcje Z Biblią za Pan Brat' },
@@ -863,7 +863,7 @@ function openProModal() {
     ? 'Każdy nowy użytkownik otrzymuje 7 dni pełnej wersji PRO na start bez zobowiązań. Po tym czasie wspierający Patroni i Mecenasi misji Christian Culture zachowują status PRO na stałe.'
     : st.active
       ? 'Dziękujemy za współtworzenie i wsparcie misji Christian Culture. Twoje przywileje wersji PRO są aktywne.'
-      : 'Podstawowy czat z Biblią UBG i mediami CC pozostaje bezpłatny. Zostań Patronem lub Mecenasem Christian Culture, aby zachować pełną wersję PRO i współtworzyć ewangelizację.';
+      : 'Podstawowy czat z Biblią BCC i mediami CC pozostaje bezpłatny. Zostań Patronem lub Mecenasem Christian Culture, aby zachować pełną wersję PRO i współtworzyć ewangelizację.';
 
   const list = document.createElement('ul');
   list.className = 'pro-feature-list';
@@ -1026,7 +1026,7 @@ function getPersonalizedHeroCopy() {
     'ai-dla-jezusa': 'Technologia w służbie dobra. Jezus w centrum.',
     rut: 'Tu Rut — Twoja siostra w Chrystusie i gospodyni CC. Co u Ciebie słychać duchowo? Włączymy radio 24/7, VOD lub Słowo Boże!',
     lea: 'Tu Lea — Twoja siostra i mentorka uświęcenia. Jak Twój etap drogi z Jezusem? Ułóżmy plan Słowa, Dekalogu i Kursu Codziennego.',
-    noemi: 'Tu Noemi — Twoja siostra i Doradczyni Biblijna. Jak się dziś czujesz w sercu? Chodź do Ojca i Słowa (UBG) — Jezus się tym zajmie!',
+    noemi: 'Tu Noemi — Twoja siostra i Doradczyni Biblijna. Jak się dziś czujesz w sercu? Chodź do Ojca i Słowa (Biblia Christian Culture) — Jezus się tym zajmie!',
     miriam: 'Tu Miriam — Alleluja! Chwała Panu! Jak Twój stan ducha? Rozświetlmy dzień Psalmami, Biblią Śpiewaną i modlitwą w Duchu Świętym!'
   };
 
@@ -1732,7 +1732,7 @@ function addGoalsToHolos2027(goalSpecs = []) {
       frequency: spec.frequency === 'weekly' ? 'weekly' : 'daily',
       targetPerWeek: Math.max(1, Math.min(7, Number(spec.targetPerWeek) || 6)),
       minutes: [5, 10, 15, 30].includes(Number(spec.minutes)) ? Number(spec.minutes) : 15,
-      verseRef: String(spec.verseRef || 'Prz 3,5–6 (UBG)').slice(0, 48),
+      verseRef: String(spec.verseRef || 'Prz 3,5–6 (Biblia Christian Culture)').slice(0, 48),
       checkins: [],
       milestones,
       createdAt: Date.now()
@@ -2275,7 +2275,7 @@ const CC_SUGGESTED_INTEGRATIONS = Object.freeze([
   { id: 'claude', name: 'Claude', kind: 'export', glyph: '✳', color: '#D97757', beta: false,
     hint: 'Dodaj AI dla Jezusa jako konektor w Claude',
     openUrl: 'https://claude.ai/settings/connectors',
-    steps: ['1. Adres serwera MCP AI dla Jezusa jest już skopiowany.', '2. W Claude otwórz Ustawienia → Konektory → „Dodaj własny konektor”.', '3. Nazwa: AI dla Jezusa. Adres: wklej skopiowany adres i zapisz.', '4. W rozmowie z Claude włącz konektor — Claude będzie cytował Biblię UBG i materiały Christian Culture.'] },
+    steps: ['1. Adres serwera MCP AI dla Jezusa jest już skopiowany.', '2. W Claude otwórz Ustawienia → Konektory → „Dodaj własny konektor”.', '3. Nazwa: AI dla Jezusa. Adres: wklej skopiowany adres i zapisz.', '4. W rozmowie z Claude włącz konektor — Claude będzie cytował Biblię BCC i materiały Christian Culture.'] },
   { id: 'chatgpt', name: 'ChatGPT', kind: 'export', glyph: '◎', color: '#10A37F', beta: true,
     hint: 'Dodaj AI dla Jezusa jako aplikację w ChatGPT',
     openUrl: 'https://chatgpt.com/#settings/Connectors',
@@ -5235,7 +5235,7 @@ function renderConversation(animateMsgId = '') {
           const mbHead = document.createElement('div');
           mbHead.className = 'mojabiblia-head';
           const mbTitle = document.createElement('strong');
-          mbTitle.textContent = `📖 MojaBiblia · ${v.shortRef} (UBG)`;
+          mbTitle.textContent = `📖 MojaBiblia · ${v.shortRef} (Biblia Christian Culture)`;
           mbHead.appendChild(mbTitle);
           if (v.originalLang) {
             const langTag = document.createElement('span');
@@ -5732,7 +5732,7 @@ function renderConversation(animateMsgId = '') {
     const statusText = document.createElement('span');
     const phases = [
       `${activeP.name} przeszukuje indeks Christian Culture…`,
-      'Dobiera wersety Biblii (UBG) i multimedia…',
+      'Dobiera wersety Biblii (Biblia Christian Culture) i multimedia…',
       'Przygotowuje odpowiedź w czasie rzeczywistym…'
     ];
     let phaseIdx = 0;
@@ -6035,7 +6035,7 @@ function renderModule(name) {
 
   if (name === 'Biblia' || name === 'Deep Research') {
     sub.textContent = name === 'Biblia'
-      ? 'Bezpośrednie połączenie z MojaBiblia Interlinear (hebrajski/greka + Strong) i wyszukiwarką Słowa (UBG).'
+      ? 'Bezpośrednie połączenie z MojaBiblia Interlinear (hebrajski/greka + Strong) i wyszukiwarką Słowa (Biblia Christian Culture).'
       : 'Przeszukuj ponad 700 dokumentów Christian Culture i zamieniaj wyniki w analizę Deep Research.';
 
     let resultsBox;
@@ -6095,7 +6095,7 @@ function renderModule(name) {
         const bkRaw = m[1].replace(/\s+/g, ' ').trim();
         const ch = Number(m[2]);
         const vs = Number(m[3]);
-        mbOut.textContent = 'Ładuję tekst UBG i warstwę interlinearną z MojaBiblia...';
+        mbOut.textContent = 'Ładuję tekst BCC i warstwę interlinearną z MojaBiblia...';
         try {
           if (!mbMetaCache) {
             const [mRes, gRes] = await Promise.all([
@@ -6117,10 +6117,10 @@ function renderModule(name) {
           if (!vObj) throw new Error('Brak wersetu');
 
           mbOut.replaceChildren();
-          const ubgText = vObj.text?.UBG || vObj.text?.BW || '';
+          const ubgText = vObj.text?.BCC || vObj.text?.BW || '';
           const p = document.createElement('p');
           p.className = 'mojabiblia-ubg';
-          p.textContent = `${chJson.shortPl || bookId} ${ch},${vs} (UBG): „${ubgText}”`;
+          p.textContent = `${chJson.shortPl || bookId} ${ch},${vs} (Biblia Christian Culture): „${ubgText}”`;
           mbOut.appendChild(p);
 
           const wordsWrap = document.createElement('div');
@@ -6143,7 +6143,7 @@ function renderModule(name) {
           askEx.className = 'connect-btn';
           askEx.textContent = 'Analizuj egzegetycznie z AI →';
           askEx.onclick = () => startPromptDirectly(
-            `Przeprowadź dokładną analizę egzegetyczną wersetu ${chJson.shortPl || bookId} ${ch},${vs} (UBG) na podstawie języka oryginalnego i kodów Stronga.`,
+            `Przeprowadź dokładną analizę egzegetyczną wersetu ${chJson.shortPl || bookId} ${ch},${vs} (Biblia Christian Culture) na podstawie języka oryginalnego i kodów Stronga.`,
             `Egzegeza ${chJson.shortPl || bookId} ${ch},${vs}`,
             'Studium Biblijne'
           );
@@ -6214,7 +6214,7 @@ function renderModule(name) {
           ask.className = 'connect-btn';
           ask.textContent = 'Omów z AI →';
           ask.onclick = () => startPromptDirectly(
-            `Omów temat „${doc.title}” na podstawie Pisma Świętego (UBG) i materiałów Christian Culture (${doc.url}).`,
+            `Omów temat „${doc.title}” na podstawie Pisma Świętego (Biblia Christian Culture) i materiałów Christian Culture (${doc.url}).`,
             doc.title,
             name === 'Biblia' ? 'Studium Biblijne' : 'Deep Research'
           );
@@ -6275,7 +6275,7 @@ function renderModule(name) {
         openBtn.type = 'button';
         openBtn.className = 'connect-btn';
         openBtn.textContent = 'Rozpocznij rozmowę →';
-        openBtn.onclick = () => startPromptDirectly(`Pracujemy nad projektem „${proj}”. Pomóż mi wyznaczyć kolejne kroki, kluczowe wersety UBG i plan działania.`, proj);
+        openBtn.onclick = () => startPromptDirectly(`Pracujemy nad projektem „${proj}”. Pomóż mi wyznaczyć kolejne kroki, kluczowe wersety BCC i plan działania.`, proj);
         foot.appendChild(openBtn);
         card.append(strong, foot);
         grid.appendChild(card);
@@ -6484,7 +6484,7 @@ function renderModule(name) {
     form.className = 'module-search-row';
     const input = document.createElement('input');
     input.type = 'text';
-    input.placeholder = 'Np. Przygotowuję treści dla młodych dorosłych w przekładzie UBG...';
+    input.placeholder = 'Np. Przygotowuję treści dla młodych dorosłych w przekładzie BCC...';
     const addBtn = document.createElement('button');
     addBtn.type = 'submit';
     addBtn.className = 'send-gold-btn module-go-btn';
@@ -6540,7 +6540,7 @@ function renderModule(name) {
     const isAboutMe = name === 'O mnie';
     sub.textContent = isAboutMe
       ? 'Powiedz AI dla Jezusa, jak ma się do Ciebie zwracać, jaka powinna być Wasza relacja i co warto o Tobie wiedzieć. Dane są zapisywane lokalnie (RODO).'
-      : 'Określ, jak agent AI dla Jezusa ma się zachowywać: ton, długość wypowiedzi, sposób cytowania Biblii (UBG) oraz Twoje osobiste preferencje.';
+      : 'Określ, jak agent AI dla Jezusa ma się zachowywać: ton, długość wypowiedzi, sposób cytowania Biblii (Biblia Christian Culture) oraz Twoje osobiste preferencje.';
 
     // Pasek szybkiego przełączania między „O mnie” i „O tobie”
     const tabBar = document.createElement('div');
@@ -6711,7 +6711,7 @@ function renderModule(name) {
       spArea.className = 'pers-textarea';
       spArea.rows = 3;
       spArea.maxLength = 600;
-      spArea.placeholder = 'Np. Chcę rozwijać codzienny nawyk modlitwy i studium Pisma Świętego (UBG), przygotowuję treści misyjne, buduję plan uświęcenia w HOLOS…';
+      spArea.placeholder = 'Np. Chcę rozwijać codzienny nawyk modlitwy i studium Pisma Świętego (Biblia Christian Culture), przygotowuję treści misyjne, buduję plan uświęcenia w HOLOS…';
       spArea.value = draft.spiritualContext;
       spArea.addEventListener('input', () => {
         spCount.textContent = `${spArea.value.length}/600`;
@@ -6823,7 +6823,7 @@ function renderModule(name) {
       );
 
       const scripSec = buildChipSection(
-        'Jak korzystać z Pisma Świętego (UBG)',
+        'Jak korzystać z Pisma Świętego (Biblia Christian Culture)',
         'Określ głębokość odniesień biblijnych w codziennych rozmowach.',
         ABOUT_YOU_SCRIPTURE_OPTIONS,
         draft.scriptureStyle,
@@ -7010,7 +7010,7 @@ function renderModule(name) {
       pkgTitle.textContent = `📖 Pakiet CC Bible Scholar (${stats.readyCount} / ${stats.total} gotowych modułów)`;
       const pkgDesc = document.createElement('p');
       pkgDesc.className = 'scholar-pkg-desc';
-      pkgDesc.textContent = `Gotowe w P1: ${stats.readyCount} zweryfikowanych modułów (Strong, Morfologia, Greka/Hebrajski RTL, OpenBible CC BY Odsyłacze, Konkordancja UBG, 6/12 Pytań, Hermeneutyka, Zastosowanie, Most Studium). Pozostałe ${stats.plannedCount} wtyczek oczekuje na import danych i audyt licencji (Etap 4).`;
+      pkgDesc.textContent = `Gotowe w P1: ${stats.readyCount} zweryfikowanych modułów (Strong, Morfologia, Greka/Hebrajski RTL, OpenBible CC BY Odsyłacze, Konkordancja BCC, 6/12 Pytań, Hermeneutyka, Zastosowanie, Most Studium). Pozostałe ${stats.plannedCount} wtyczek oczekuje na import danych i audyt licencji (Etap 4).`;
 
       const pkgActions = document.createElement('div');
       pkgActions.className = 'scholar-pkg-actions';
@@ -7909,7 +7909,7 @@ function renderRightProjects() {
     span.textContent = proj;
     btn.append(svg, span);
     btn.addEventListener('click', () => {
-      startPromptDirectly(`Pracujemy nad projektem „${proj}”. Pomóż mi zaplanować treść i oprzeć ją o Pismo Święte (UBG).`, proj);
+      startPromptDirectly(`Pracujemy nad projektem „${proj}”. Pomóż mi zaplanować treść i oprzeć ją o Pismo Święte (Biblia Christian Culture).`, proj);
       closeDrawers();
     });
     li.appendChild(btn);
@@ -8398,9 +8398,9 @@ function openSettingsModal() {
   helpTitle.textContent = 'Informacje o aplikacji i pomoc';
   help.appendChild(helpTitle);
   const helpLines = [
-    'Asystent AI połączony z Bazą Wiedzy Christian Culture (700+ zweryfikowanych dokumentów, Kurs Codzienny, MojaBiblia UBG).',
+    'Asystent AI połączony z Bazą Wiedzy Christian Culture (700+ zweryfikowanych dokumentów, Kurs Codzienny, MojaBiblia Christian Culture).',
     'Tryb prywatny blokuje zapis historii w przeglądarce oraz odczyt zapisanych wskazówek pamięci.',
-    'Odpowiedzi biblijne weryfikuj bezpośrednio w Piśmie Świętym (Uwspółcześniona Biblia Gdańska).'
+    'Odpowiedzi biblijne weryfikuj bezpośrednio w Piśmie Świętym (Biblia Christian Culture).'
   ];
   for (const line of helpLines) {
     const paragraph = document.createElement('p');
@@ -9924,7 +9924,7 @@ voiceStopBtn?.addEventListener('click', () => {
 });
 
 const AT_MENTIONS = [
-  { id: 'Biblia', label: '@Biblia', hint: 'Pismo Święte UBG i egzegeza', insert: '@Biblia ' },
+  { id: 'Biblia', label: '@Biblia', hint: 'Pismo Święte BCC i egzegeza', insert: '@Biblia ' },
   { id: 'MojaBiblia', label: '@MojaBiblia', hint: 'Interlinearny tekst grecki/hebrajski + Strong', insert: '@MojaBiblia ' },
   { id: 'HOLOS', label: '@HOLOS', hint: 'Połączenie z HOLOS 2027, cele i plan uświęcenia', insert: '@HOLOS ' },
   { id: 'Kurs', label: '@Kurs', hint: 'Kurs Codzienny „Z Biblią za Pan Brat”', insert: '@Kurs ' },
@@ -9946,11 +9946,11 @@ const SLASH_COMMANDS = [
   { id: '/ekosystem', label: '/ekosystem', hint: 'Spersonalizuj własny ekosystem Christian Culture', mode: 'CC Auto', autoSend: 'Pomóż mi spersonalizować mój własny ekosystem Christian Culture i ułożyć codzienną ścieżkę duchowego rozwoju.' },
   { id: '/omnie', label: '/omnie', hint: 'Otwórz zakładkę „O mnie” (zwrot i relacja)', action: 'about_me' },
   { id: '/otobie', label: '/otobie', hint: 'Otwórz zakładkę „O tobie” (preferencje agenta)', action: 'about_you' },
-  { id: '/studium', label: '/studium', hint: 'Studium fragmentu w przekładzie UBG', mode: 'Studium Biblijne', text: 'Przygotuj głębokie studium biblijne (UBG) na temat: ' },
+  { id: '/studium', label: '/studium', hint: 'Studium fragmentu w przekładzie BCC', mode: 'Studium Biblijne', text: 'Przygotuj głębokie studium biblijne (Biblia Christian Culture) na temat: ' },
   { id: '/plan', label: '/plan', hint: 'Krok po kroku: plan działania z Jezusem', mode: 'CC Auto', text: 'Ułóż konkretny plan krok po kroku w duchu Słowa Bożego dla: ' },
-  { id: '/poranek', label: '/poranek', hint: 'Dzisiejsze słowo i modlitwa poranna', mode: 'Studium Biblijne', autoSend: 'Poprowadź mój dzisiejszy poranek z Jezusem w oparciu o dzisiejsze rozważanie i werset UBG.' },
-  { id: '/modlitwa', label: '/modlitwa', hint: 'Szczera modlitwa oparta o obietnice Boże', mode: 'CC Auto', text: 'Napisz modlitwę płynącą z serca i Słowa Bożego (UBG) w sprawie: ' },
-  { id: '/sprawdz', label: '/sprawdz', hint: 'Weryfikacja biblijna w świetle UBG i Dekalogu', mode: 'Deep Research', text: 'Sprawdź dokładnie w świetle Pisma Świętego (UBG) i Dekalogu: ' },
+  { id: '/poranek', label: '/poranek', hint: 'Dzisiejsze słowo i modlitwa poranna', mode: 'Studium Biblijne', autoSend: 'Poprowadź mój dzisiejszy poranek z Jezusem w oparciu o dzisiejsze rozważanie i werset BCC.' },
+  { id: '/modlitwa', label: '/modlitwa', hint: 'Szczera modlitwa oparta o obietnice Boże', mode: 'CC Auto', text: 'Napisz modlitwę płynącą z serca i Słowa Bożego (Biblia Christian Culture) w sprawie: ' },
+  { id: '/sprawdz', label: '/sprawdz', hint: 'Weryfikacja biblijna w świetle BCC i Dekalogu', mode: 'Deep Research', text: 'Sprawdź dokładnie w świetle Pisma Świętego (Biblia Christian Culture) i Dekalogu: ' },
   { id: '/streszczenie', label: '/streszczenie', hint: 'Zwięzłe podsumowanie i 3 główne wnioski', mode: 'CC Auto', text: 'Streść przejrzyście w punktach i wskaż 3 praktyczne wnioski: ' },
   { id: '/przypomnij', label: '/przypomnij', hint: 'Ustaw przypomnienie w aplikacji', action: 'reminder' },
   { id: '/notatka', label: '/notatka', hint: 'Otwórz Notatniki i zapisz myśl', action: 'notes' },
@@ -10441,12 +10441,12 @@ function initRailHoverFlyout() {
     }
 
     if (railNav === 'Biblia') {
-      railFlyout.append(...makeHeader('Biblia (UBG)', 'Wyszukuj wersety i otwórz MojaBiblia Interlinear.', button));
+      railFlyout.append(...makeHeader('Biblia (Biblia Christian Culture)', 'Wyszukuj wersety i otwórz MojaBiblia Interlinear.', button));
       list.append(
-        makeActionBtn('Otwórz moduł Biblia', 'UBG', () => showModuleView('Biblia'), true),
+        makeActionBtn('Otwórz moduł Biblia', 'BCC', () => showModuleView('Biblia'), true),
         makeActionBtn('MojaBiblia Interlinear', 'Strong', () => $('.connect-btn[data-app="MojaBiblia"]')?.click()),
-        makeActionBtn('Rozważ Rzymian 8:28', 'Pytanie', () => startPromptDirectly('Wyjaśnij znaczenie Rzymian 8:28 według tekstu UBG.', 'Rzymian 8:28', 'Studium Biblijne')),
-        makeActionBtn('Rozważ Jana 3:16', 'Pytanie', () => startPromptDirectly('Wyjaśnij kontekst i przesłanie Ewangelii Jana 3:16 (UBG).', 'Jana 3:16', 'Studium Biblijne'))
+        makeActionBtn('Rozważ Rzymian 8:28', 'Pytanie', () => startPromptDirectly('Wyjaśnij znaczenie Rzymian 8:28 według tekstu BCC.', 'Rzymian 8:28', 'Studium Biblijne')),
+        makeActionBtn('Rozważ Jana 3:16', 'Pytanie', () => startPromptDirectly('Wyjaśnij kontekst i przesłanie Ewangelii Jana 3:16 (Biblia Christian Culture).', 'Jana 3:16', 'Studium Biblijne'))
       );
       railFlyout.appendChild(list);
       return;
