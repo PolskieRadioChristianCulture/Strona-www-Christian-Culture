@@ -81,7 +81,9 @@
   const PLACEHOLDERS_BY_LANG = {
     pl: [
       'Zapytaj Christian Culture…',
+      "Sprawdź nowości na Tablicy CC…",
       "Szukaj: 'Apokalipsa 14'",
+      "Szukaj: 'Tablica CC'",
       "Szukaj: 'Jak pokonać lęk'",
       "Szukaj: 'Lekcja 27'",
       "Szukaj: 'Radio na żywo'",
@@ -9073,6 +9075,9 @@
             </a>
             <a class="cc-omni-toplink" href="/news" aria-label="Nowości CCN" title="Nowości CCN">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h13v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8h3"/><path d="M7 4v14M11 8h5M11 12h5M11 16h5"/></svg>
+            </a>
+            <a class="cc-omni-toplink" href="https://polskieradio.cc/Tablica?utm_source=wyszukiwarka&utm_medium=topnav" aria-label="Tablica Christian Culture" title="Tablica Christian Culture" style="color:#FF7A00;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
             </a>
             <div class="cc-omni-apps-wrap">
               <button type="button" id="ccOmniApps" class="cc-omni-toplink cc-omni-apps-btn" aria-label="Wszystko: aplikacje Christian Culture" title="Wszystko — aplikacje Christian Culture" aria-expanded="false" aria-controls="ccOmniAppsMenu">

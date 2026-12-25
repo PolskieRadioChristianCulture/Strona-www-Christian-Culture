@@ -402,7 +402,50 @@
 
 
   let ecoPublicCatalog = [];
+  let tablicaLiveItems = [];
   let nowosciTimer = null;
+
+  function buildTablicaLiveItems(feedData) {
+    const pinned = [{
+      url: 'https://polskieradio.cc/Tablica?utm_source=wyszukiwarka&utm_medium=nowosci_pinned',
+      title: 'Tablica Christian Culture',
+      desc: 'Wszystko z ekosystemu w jednym miejscu — bez chaosu mediów społecznościowych.',
+      tag: 'TABLICA CC · NA ŻYWO',
+      icon: '🧡',
+      pinnedTablica: true
+    }];
+    const rawItems = Array.isArray(feedData && feedData.items) ? feedData.items : [];
+    const seen = new Set();
+    for (const item of rawItems) {
+      if (pinned.length >= 4) break;
+      const id = String(item && item.id || '').trim();
+      const title = String((item && item.media && item.media.title) || (item && item.title) || '').trim();
+      if (!id || !title || seen.has(id)) continue;
+      seen.add(id);
+      const descRaw = String((item && item.media && item.media.sub) || (item && item.body) || '').replace(/\s+/g, ' ').trim();
+      const desc = descRaw.length > 96 ? descRaw.slice(0, 93).trim() + '…' : (descRaw || 'Najnowszy wpis na Tablicy Christian Culture.');
+      const cat = String((item && item.cat) || 'NOWOŚĆ').toUpperCase();
+      pinned.push({
+        url: 'https://polskieradio.cc/Tablica#' + encodeURIComponent(id),
+        title,
+        desc,
+        tag: 'TABLICA CC · ' + cat,
+        icon: '✨',
+        pinnedTablica: true
+      });
+    }
+    return pinned;
+  }
+
+  function mergeNowosciCatalog() {
+    if (!tablicaLiveItems.length) return ecoPublicCatalog;
+    const seenUrls = new Set(tablicaLiveItems.map((x) => String(x.url || '').split('#')[0].split('?')[0].toLowerCase()));
+    const rest = ecoPublicCatalog.filter((x) => {
+      const k = String(x.url || '').split('#')[0].split('?')[0].toLowerCase();
+      return !seenUrls.has(k);
+    });
+    return [...tablicaLiveItems, ...rest];
+  }
 
   function isPublicEcoUrl(rawUrl, name) {
     if (!rawUrl) return false;
@@ -456,6 +499,16 @@
     if (label) label.textContent = '☆ NOWOŚCI';
 
     const head = sec.querySelector('.cc-omni-featured-head');
+    let tablicaLink = sec.querySelector('.cc-nowosci-tablica-link');
+    if (head && !tablicaLink) {
+      tablicaLink = el('a', {
+        className: 'cc-nowosci-tablica-link',
+        href: 'https://polskieradio.cc/Tablica?utm_source=wyszukiwarka&utm_medium=nowosci_head',
+        title: 'Otwórz Tablicę Christian Culture',
+        style: 'margin-left:auto;margin-right:10px;display:inline-flex;align-items:center;gap:4px;min-height:30px;padding:0 11px;border-radius:999px;background:rgba(255,122,0,0.16);border:1px solid rgba(255,122,0,0.5);color:#FFB266;font-size:0.75rem;font-weight:700;text-decoration:none;white-space:nowrap;'
+      }, 'Tablica CC →');
+      head.appendChild(tablicaLink);
+    }
     let nextBtn = sec.querySelector('.cc-nowosci-next');
     if (head && !nextBtn) {
       nextBtn = el('button', {
@@ -470,20 +523,23 @@
     const grid = sec.querySelector('.cc-omni-featured-grid');
     if (!grid) return;
 
-    const total = ecoPublicCatalog.length;
+    const catalog = mergeNowosciCatalog();
+    const total = catalog.length;
     const pageSize = 4;
     let offset = 0;
-    try {
-      const prev = parseInt(sessionStorage.getItem('cc_nowosci_offset') || '0', 10);
-      if (!Number.isNaN(prev) && prev >= 0) offset = prev % total;
-    } catch (_) {}
+    if (!tablicaLiveItems.length) {
+      try {
+        const prev = parseInt(sessionStorage.getItem('cc_nowosci_offset') || '0', 10);
+        if (!Number.isNaN(prev) && prev >= 0) offset = prev % total;
+      } catch (_) {}
+    }
 
     let paused = false;
 
     const renderPage = () => {
       grid.textContent = '';
       for (let i = 0; i < Math.min(pageSize, total); i++) {
-        const item = ecoPublicCatalog[(offset + i) % total];
+        const item = catalog[(offset + i) % total];
         const a = el('a', { className: 'cc-omni-feat-card', href: item.url, 'data-slot-index': String(i) });
         const ico = el('span', { className: 'cc-omni-feat-icon', 'aria-hidden': 'true' }, item.icon);
         const info = el('span', { className: 'cc-omni-feat-info' });
@@ -541,24 +597,30 @@
     }, 100);
 
     try {
-      const [res, webRes, mapRes] = await Promise.all([
+      const [res, webRes, mapRes, tablicaRes] = await Promise.all([
         fetch('/data/cc-search-media-index.json?v=20261125'),
         fetch('/data/cc-search-index.json?v=20261125').catch(() => null),
-        fetch('/data/ecosystem-map.json', { cache: 'no-cache' }).catch(() => null)
+        fetch('/data/ecosystem-map.json', { cache: 'no-cache' }).catch(() => null),
+        fetch('/data/tablica-feed.json', { cache: 'no-cache' }).catch(() => null)
       ]);
       if (res && res.ok) mediaIndex = await res.json();
       if (webRes && webRes.ok) {
         const w = await webRes.json();
         webCatalog = Array.isArray(w) ? w : (w.items || []);
       }
+      if (tablicaRes && tablicaRes.ok) {
+        tablicaLiveItems = buildTablicaLiveItems(await tablicaRes.json());
+      }
       if (mapRes && mapRes.ok) {
         ecoPublicCatalog = buildEcoPublicCatalog(await mapRes.json());
+      }
+      if (tablicaLiveItems.length || ecoPublicCatalog.length) {
         enhanceNowosciRotator();
       }
     } catch (_) {}
   }
 
-  const nowosciObs = new MutationObserver(() => { if (ecoPublicCatalog.length) enhanceNowosciRotator(); });
+  const nowosciObs = new MutationObserver(() => { if (ecoPublicCatalog.length || tablicaLiveItems.length) enhanceNowosciRotator(); });
   if (document.body) nowosciObs.observe(document.body, { childList: true, subtree: true });
   else document.addEventListener('DOMContentLoaded', () => nowosciObs.observe(document.body, { childList: true, subtree: true }), { once: true });
 
