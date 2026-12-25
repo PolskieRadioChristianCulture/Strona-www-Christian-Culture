@@ -10,8 +10,8 @@ export const MOBILE_EDGE_SCRIPT = '/js/cc-mobile-edge.js?v=20261218_perf1';
 export const EDGE_PLUS_SCRIPT = '/js/cc-edge-plus.js?v=20261110_edgep2';
 export const INFOLINIA_NADZIEJA_SCRIPT = '/components/cc-infolinia-nadzieja-modal.js?v=20261125_in3';
 export const FUNDACJA_RIBBON_SCRIPT = '/components/cc-fundacja-ribbon.js?v=20261213_to1';
-export const KURS_CZYTELNY_CSS = '/css/lumina-courses.css?v=20261225_orange2';
-export const KURS_CZYTELNY_JS = '/js/cc-course-theme.js?v=20261225_orange2';
+export const KURS_CZYTELNY_CSS = '/css/lumina-courses.css?v=20261225_orange3';
+export const KURS_CZYTELNY_JS = '/js/cc-course-theme.js?v=20261225_orange3';
 export const TYPOGRAPHY_ORPHANS_SCRIPT = '/js/cc-typography-orphans.js?v=20261204_1';
 // Profile LUMINA: wspólny arkusz i strażnik przewijania zawsze w bieżącej wersji.
 // Historyczne pliki profili wskazują stare adresy ?v=, a telefon potrafi trzymać
