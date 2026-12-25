@@ -271,7 +271,11 @@ export function buildV7EpisodesInventory() {
 
   const LEVITICUS_FALLBACK_THEMES = {
     '1_1-17': 'Powołanie z Namiotu Zgromadzenia i Prawo Ofiary Całopalnej',
-    '2_1-16': 'Ofiara Pokarmowa, Sól Przymierza i Pierwociny'
+    '2_1-16': 'Ofiara Pokarmowa, Sól Przymierza i Pierwociny',
+    '3_1-17': 'Ofiara Pojednania z Bydła i Trzody dla PANA',
+    '4_1-35': 'Ofiara za Grzech Nieświadomy Kapłana, Zgromadzenia, Przełożonego i Ludu',
+    '5_1-19': 'Ofiara za Przewinienie, Wyznanie Grzechów i Zadośćuczynienie',
+    '6_1-30': 'Prawo Całopalenia, Nieustanny Ogień na Ołtarzu i Ofiara Pokarmowa'
   };
 
   const items = [];
