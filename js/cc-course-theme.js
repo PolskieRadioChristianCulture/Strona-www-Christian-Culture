@@ -96,14 +96,14 @@
 
   function ensureStylesAttached() {
     var existingCss = document.querySelector('link[href*="lumina-courses.css"]');
-    if (existingCss && existingCss.href.indexOf('20261223_czytelny2') === -1) {
-      existingCss.href = '/css/lumina-courses.css?v=20261223_czytelny2';
+    if (existingCss && existingCss.href.indexOf('20261225_orange2') === -1) {
+      existingCss.href = '/css/lumina-courses.css?v=20261225_orange2';
     }
     if (!existingCss) {
       var link = document.createElement('link');
       link.rel = 'stylesheet';
       link.id = 'ccLuminaCoursesCss';
-      link.href = '/css/lumina-courses.css?v=20261223_czytelny2';
+      link.href = '/css/lumina-courses.css?v=20261225_orange2';
       document.head.appendChild(link);
     }
   }
