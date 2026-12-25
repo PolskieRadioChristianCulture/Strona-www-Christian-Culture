@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:10:00.220Z",
+  "generatedAt": "2026-12-25T08:12:19.351Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,202 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-14",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-14",
-      "idempotencyKey": "wzn:2026-12-14:day:348",
-      "verse": {
-        "day": 348,
-        "reference": "Księga Ezechiela 36:26",
-        "referencePl": "Księga Ezechiela 36,26",
-        "text": "I dam wam nowe serce, i włożę nowego ducha do waszego wnętrza. Wyjmę serce kamienne z waszego ciała, a dam wam serce mięsiste.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "47ad66e16381e740ab8c47c272d49b65a078434a7a3586287528df90a3e4d967"
-      },
-      "themeId": "niepokoj",
-      "themeLabel": "Niepokój — zaufanie i Boży pokój",
-      "sections": {
-        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
-        "verseBlock": "📖 „I dam wam nowe serce, i włożę nowego ducha do waszego wnętrza. Wyjmę serce kamienne z waszego ciała, a dam wam serce mięsiste.”\nKsięga Ezechiela 36,26 — przekład UBG-2025.",
-        "reflection": "Kiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „I dam wam nowe serce, i włożę nowego ducha do waszego wnętrza. Wyjmę serce kamienne z waszego ciała, a dam wam serce mięsiste.”\nKsięga Ezechiela 36,26 — przekład UBG-2025.\n\nKiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-348-ksiega-ezechiela-36-26.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Ezechiela 36,26"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 275 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
-      "runDate": "2026-12-15",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-15",
-      "idempotencyKey": "wzn:2026-12-15:day:349",
-      "verse": {
-        "day": 349,
-        "reference": "Księga Daniela 2:21",
-        "referencePl": "Księga Daniela 2,21",
-        "text": "On zmienia czasy i okresy, usuwa królów i ustanawia królów. Daje mądrość mądrym, a wiedzę rozumnym;",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "e6e73cb412d8c2779bcc160c89b8382fe2a3120f7d30e65e8cd9f07544e84d73"
-      },
-      "themeId": "trudne_decyzje",
-      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
-      "sections": {
-        "hook": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.",
-        "verseBlock": "📖 „On zmienia czasy i okresy, usuwa królów i ustanawia królów. Daje mądrość mądrym, a wiedzę rozumnym;”\nKsięga Daniela 2,21 — przekład UBG-2025.",
-        "reflection": "Często mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.\n\n📖 „On zmienia czasy i okresy, usuwa królów i ustanawia królów. Daje mądrość mądrym, a wiedzę rozumnym;”\nKsięga Daniela 2,21 — przekład UBG-2025.\n\nCzęsto mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-349-ksiega-daniela-2-21.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Daniela 2,21"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 301 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 3,
       "runDate": "2026-12-16",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-16",
@@ -248,24 +52,24 @@
         "day": 350,
         "reference": "Księga Daniela 12:3",
         "referencePl": "Księga Daniela 12,3",
-        "text": "Ci, którzy są mądrzy, będą świecić jak blask firmamentu, a ci, którzy przyprowadzili wielu do sprawiedliwości – jak gwiazdy na wieki wieków.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "text": "A rozumni będą świecić jak blask sklepienia, a ci, którzy wielu prowadzą do sprawiedliwości, jak gwiazdy, na wieki wieków.",
+        "translation": "BCC",
+        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
         "canonicalVerified": true,
-        "sha256": "b4e7a28e6bbc63d33347a2324cde28a5856f5f19692fa1e75c35488512a098b9"
+        "sha256": "c7485c3cf80dfe00222d28ab85cf87e00ffb00a362aaa70c3de7c81fb05e2c7e"
       },
       "themeId": "trudne_decyzje",
       "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
       "sections": {
         "hook": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.",
-        "verseBlock": "📖 „Ci, którzy są mądrzy, będą świecić jak blask firmamentu, a ci, którzy przyprowadzili wielu do sprawiedliwości – jak gwiazdy na wieki wieków.”\nKsięga Daniela 12,3 — przekład UBG-2025.",
+        "verseBlock": "📖 „A rozumni będą świecić jak blask sklepienia, a ci, którzy wielu prowadzą do sprawiedliwości, jak gwiazdy, na wieki wieków.”\nKsięga Daniela 12,3 — przekład Biblia Christian Culture (BCC).",
         "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
         "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
         "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.\n\n📖 „Ci, którzy są mądrzy, będą świecić jak blask firmamentu, a ci, którzy przyprowadzili wielu do sprawiedliwości – jak gwiazdy na wieki wieków.”\nKsięga Daniela 12,3 — przekład UBG-2025.\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "bodyText": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.\n\n📖 „A rozumni będą świecić jak blask sklepienia, a ci, którzy wielu prowadzą do sprawiedliwości, jak gwiazdy, na wieki wieków.”\nKsięga Daniela 12,3 — przekład Biblia Christian Culture (BCC).\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
       "dedicatedImage": "/images/werset-dnia/generated/werset-day-350-ksiega-daniela-12-3.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
@@ -277,7 +81,7 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
           },
           {
             "id": "verbatim_quote_preserved",
@@ -337,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 2,
       "runDate": "2026-12-17",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-17",
@@ -346,24 +150,24 @@
         "day": 351,
         "reference": "Księga Ozeasza 6:6",
         "referencePl": "Księga Ozeasza 6,6",
-        "text": "Pragnę bowiem miłosierdzia, a nie ofiary, i poznania Boga bardziej niż całopalenia.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "text": "Bo wiernej miłości pragnę, a nie ofiary, i poznania Boga bardziej niż ofiar całopalnych.",
+        "translation": "BCC",
+        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
         "canonicalVerified": true,
-        "sha256": "16c162d4de47913ca460c5a2082c40feb8d256dc6d88f0adadf414b948485c54"
+        "sha256": "65e3cdc19d4ceeb657befa705c852917c5ec11af64f8e236ffd3f81eb56165a1"
       },
-      "themeId": "poczucie_winy",
-      "themeLabel": "Poczucie winy — przebaczenie i łaska",
+      "themeId": "relacje",
+      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
       "sections": {
-        "hook": "🌅 Dzisiaj możesz zacząć od nowa.",
-        "verseBlock": "📖 „Pragnę bowiem miłosierdzia, a nie ofiary, i poznania Boga bardziej niż całopalenia.”\nKsięga Ozeasza 6,6 — przekład UBG-2025.",
-        "reflection": "Często potrafimy surowo oceniać samych siebie za przeszłość, której nie da się cofnąć. Biblia pokazuje jednak drogę szczerego wyznania i przemiany serca, na końcu której czeka miłosierdzie, a nie odrzucenie. Nie pozwól, by dawne potknięcia zatrzymały Cię przed dzisiejszym dobrem.",
+        "hook": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.",
+        "verseBlock": "📖 „Bo wiernej miłości pragnę, a nie ofiary, i poznania Boga bardziej niż ofiar całopalnych.”\nKsięga Ozeasza 6,6 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
         "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
         "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "🌅 Dzisiaj możesz zacząć od nowa.\n\n📖 „Pragnę bowiem miłosierdzia, a nie ofiary, i poznania Boga bardziej niż całopalenia.”\nKsięga Ozeasza 6,6 — przekład UBG-2025.\n\nCzęsto potrafimy surowo oceniać samych siebie za przeszłość, której nie da się cofnąć. Biblia pokazuje jednak drogę szczerego wyznania i przemiany serca, na końcu której czeka miłosierdzie, a nie odrzucenie. Nie pozwól, by dawne potknięcia zatrzymały Cię przed dzisiejszym dobrem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.\n\n📖 „Bo wiernej miłości pragnę, a nie ofiary, i poznania Boga bardziej niż ofiar całopalnych.”\nKsięga Ozeasza 6,6 — przekład Biblia Christian Culture (BCC).\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
       "dedicatedImage": "/images/werset-dnia/generated/werset-day-351-ksiega-ozeasza-6-6.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
@@ -375,7 +179,7 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
           },
           {
             "id": "verbatim_quote_preserved",
@@ -387,7 +191,203 @@
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 280 zn."
+            "detail": "zdania refleksji: 3, długość: 268 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 3,
+      "runDate": "2026-12-18",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-18",
+      "idempotencyKey": "wzn:2026-12-18:day:352",
+      "verse": {
+        "day": 352,
+        "reference": "Księga Joela 3,1 (2,28)",
+        "referencePl": "Księga Joela 3,1 (2,28)",
+        "text": "I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "2cd3a5e539db9d77c3cac6b70149ce4e44ff8b8180dc4746252c21b00be58bc5"
+      },
+      "themeId": "samotnosc",
+      "themeLabel": "Samotność — Bóg pamięta o człowieku",
+      "sections": {
+        "hook": "❤️ Nie jesteś zapomniany.",
+        "verseBlock": "📖 „I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.”\nKsięga Joela 3,1 (2,28) — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Nawet jeśli dziś telefon milczy i czujesz, że wszystko musisz udźwignąć w pojedynkę, ten fragment przypomina, że Bóg o Tobie nie zapomniał. Jego obecność w Chrystusie nie zależy od tego, jak głośny jest Twój dzień, ale od Jego wierności. Spróbuj dzisiaj choć na chwilę zaufać, że nie idziesz przez ten dzień sam.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "❤️ Nie jesteś zapomniany.\n\n📖 „I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.”\nKsięga Joela 3,1 (2,28) — przekład Biblia Christian Culture (BCC).\n\nNawet jeśli dziś telefon milczy i czujesz, że wszystko musisz udźwignąć w pojedynkę, ten fragment przypomina, że Bóg o Tobie nie zapomniał. Jego obecność w Chrystusie nie zależy od tego, jak głośny jest Twój dzień, ale od Jego wierności. Spróbuj dzisiaj choć na chwilę zaufać, że nie idziesz przez ten dzień sam.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-352-ksiega-joela-2-28.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Joela 3,1 (2,28)"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 312 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 4,
+      "runDate": "2026-12-19",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-19",
+      "idempotencyKey": "wzn:2026-12-19:day:353",
+      "verse": {
+        "day": 353,
+        "reference": "Księga Micheasza 6:8",
+        "referencePl": "Księga Micheasza 6,8",
+        "text": "Oznajmiono ci, człowieku, co jest dobre. I czego PAN żąda od ciebie, jeśli nie czynić sprawiedliwości, kochać wierną miłość i pokornie chodzić z twoim Bogiem?",
+        "translation": "BCC",
+        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
+        "canonicalVerified": true,
+        "sha256": "e49d567af9bde55987bf2b8a578d84cd4715a43165bf7d46b2f1fea4c75fadc2"
+      },
+      "themeId": "relacje",
+      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
+      "sections": {
+        "hook": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.",
+        "verseBlock": "📖 „Oznajmiono ci, człowieku, co jest dobre. I czego PAN żąda od ciebie, jeśli nie czynić sprawiedliwości, kochać wierną miłość i pokornie chodzić z twoim Bogiem?”\nKsięga Micheasza 6,8 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.\n\n📖 „Oznajmiono ci, człowieku, co jest dobre. I czego PAN żąda od ciebie, jeśli nie czynić sprawiedliwości, kochać wierną miłość i pokornie chodzić z twoim Bogiem?”\nKsięga Micheasza 6,8 — przekład Biblia Christian Culture (BCC).\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-353-ksiega-micheasza-6-8.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Micheasza 6,8"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 268 zn."
           },
           {
             "id": "publisher_disclosed",
@@ -436,33 +436,33 @@
     },
     {
       "dayIndex": 5,
-      "runDate": "2026-12-18",
+      "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-18",
-      "idempotencyKey": "wzn:2026-12-18:day:352",
+      "postId": "wzn_post_2026-12-20",
+      "idempotencyKey": "wzn:2026-12-20:day:354",
       "verse": {
-        "day": 352,
-        "reference": "Księga Joela 2:28",
-        "referencePl": "Księga Joela 2,28",
-        "text": "I stanie się potem, że wyleję swojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki, wasi starcy będą mieć sny, a wasi młodzieńcy – widzenia.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "day": 354,
+        "reference": "Księga Habakuka 2:4",
+        "referencePl": "Księga Habakuka 2,4",
+        "text": "Oto jest nadęta i jego dusza nie jest w nim prosta, a sprawiedliwy będzie żył w swojej wierności.",
+        "translation": "BCC",
+        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
         "canonicalVerified": true,
-        "sha256": "cdb0c6fb502d5d9f3866563aa77e2a52bdf086835926f1a36eb7fb1a3e3f9eb8"
+        "sha256": "8d181c42656b404a1d11f9c8d705f164bb84af64d7a58c2d578ee659405f6dd8"
       },
-      "themeId": "zbawienie",
-      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
+      "themeId": "trudne_decyzje",
+      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
       "sections": {
-        "hook": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.",
-        "verseBlock": "📖 „I stanie się potem, że wyleję swojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki, wasi starcy będą mieć sny, a wasi młodzieńcy – widzenia.”\nKsięga Joela 2,28 — przekład UBG-2025.",
-        "reflection": "W centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.",
+        "hook": "🧭 Zanim podejmiesz ważną decyzję, zatrzymaj się na chwilę.",
+        "verseBlock": "📖 „Oto jest nadęta i jego dusza nie jest w nim prosta, a sprawiedliwy będzie żył w swojej wierności.”\nKsięga Habakuka 2,4 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.\n\n📖 „I stanie się potem, że wyleję swojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki, wasi starcy będą mieć sny, a wasi młodzieńcy – widzenia.”\nKsięga Joela 2,28 — przekład UBG-2025.\n\nW centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-352-ksiega-joela-2-28.jpg",
+      "bodyText": "🧭 Zanim podejmiesz ważną decyzję, zatrzymaj się na chwilę.\n\n📖 „Oto jest nadęta i jego dusza nie jest w nim prosta, a sprawiedliwy będzie żył w swojej wierności.”\nKsięga Habakuka 2,4 — przekład Biblia Christian Culture (BCC).\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-354-ksiega-habakuka-2-4.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -473,19 +473,19 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "Księga Joela 2,28"
+            "detail": "Księga Habakuka 2,4"
           },
           {
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 359 zn."
+            "detail": "zdania refleksji: 3, długość: 328 zn."
           },
           {
             "id": "publisher_disclosed",
@@ -534,33 +534,33 @@
     },
     {
       "dayIndex": 6,
-      "runDate": "2026-12-19",
+      "runDate": "2026-12-21",
       "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-19",
-      "idempotencyKey": "wzn:2026-12-19:day:353",
+      "postId": "wzn_post_2026-12-21",
+      "idempotencyKey": "wzn:2026-12-21:day:355",
       "verse": {
-        "day": 353,
-        "reference": "Księga Micheasza 6:8",
-        "referencePl": "Księga Micheasza 6,8",
-        "text": "On ci oznajmił, człowieku, co jest dobre i czego PAN żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "day": 355,
+        "reference": "List do Rzymian 15,13",
+        "referencePl": "List do Rzymian 15,13",
+        "text": "Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
         "canonicalVerified": true,
-        "sha256": "594e34e10b28bfb9cc2ebc51b562fc08915b1ccb903b288893a99de942fae4f0"
+        "sha256": "001aefa112e2c665a1762a0a9ced467f81a714ecc6346c2810335d6023320bf1"
       },
-      "themeId": "wdziecznosc",
-      "themeLabel": "Wdzięczność — dostrzeganie dobra",
+      "themeId": "brak_nadziei",
+      "themeLabel": "Brak nadziei — nowy początek",
       "sections": {
-        "hook": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.",
-        "verseBlock": "📖 „On ci oznajmił, człowieku, co jest dobre i czego PAN żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem.”\nKsięga Micheasza 6,8 — przekład UBG-2025.",
-        "reflection": "Wdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.",
+        "hook": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.",
+        "verseBlock": "📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Nadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.\n\n📖 „On ci oznajmił, człowieku, co jest dobre i czego PAN żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem.”\nKsięga Micheasza 6,8 — przekład UBG-2025.\n\nWdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-353-ksiega-micheasza-6-8.jpg",
+      "bodyText": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.\n\n📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).\n\nNadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-21.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -571,19 +571,19 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "Księga Micheasza 6,8"
+            "detail": "List do Rzymian 15,13"
           },
           {
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 269 zn."
+            "detail": "zdania refleksji: 3, długość: 305 zn."
           },
           {
             "id": "publisher_disclosed",
@@ -632,33 +632,33 @@
     },
     {
       "dayIndex": 7,
-      "runDate": "2026-12-20",
+      "runDate": "2026-12-22",
       "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-20",
-      "idempotencyKey": "wzn:2026-12-20:day:354",
+      "postId": "wzn_post_2026-12-22",
+      "idempotencyKey": "wzn:2026-12-22:day:356",
       "verse": {
-        "day": 354,
-        "reference": "Księga Habakuka 2:4",
-        "referencePl": "Księga Habakuka 2,4",
-        "text": "Oto dusza tego, który się wywyższa, nie jest w nim prawa. Ale sprawiedliwy będzie żył ze swojej wiary.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "day": 356,
+        "reference": "Księga Izajasza 9,5",
+        "referencePl": "Księga Izajasza 9,5",
+        "text": "Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
         "canonicalVerified": true,
-        "sha256": "a515f7d1a44abba270d43db353e01e66671a8b5defbdf0281d20647280a2378e"
+        "sha256": "99851ef077c44170b58f6ae9b051cea00f1686d85feffe70c3007470671ad733"
       },
-      "themeId": "strach",
-      "themeLabel": "Strach — odwaga i Boża obecność",
+      "themeId": "niepokoj",
+      "themeLabel": "Niepokój — zaufanie i Boży pokój",
       "sections": {
-        "hook": "💬 Może właśnie tych słów potrzebujesz przed trudną rozmową lub decyzją.",
-        "verseBlock": "📖 „Oto dusza tego, który się wywyższa, nie jest w nim prawa. Ale sprawiedliwy będzie żył ze swojej wiary.”\nKsięga Habakuka 2,4 — przekład UBG-2025.",
-        "reflection": "Strach często podpowiada najczarniejsze scenariusze, zanim jeszcze zrobimy pierwszy krok. Ten werset przypomina, że źródłem wewnętrznego spokoju jest zaufanie Bogu, który pozostaje wierny niezależnie od okoliczności. Kiedy dziś pojawi się obawa, wróć do tej obietnicy i przypomnij sobie, komu ufasz.",
+        "hook": "🕊️ Zanim pobiegniesz dalej, przeczytaj jedno zdanie o pokoju.",
+        "verseBlock": "📖 „Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.”\nKsięga Izajasza 9,5 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Kiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed trudną rozmową lub decyzją.\n\n📖 „Oto dusza tego, który się wywyższa, nie jest w nim prawa. Ale sprawiedliwy będzie żył ze swojej wiary.”\nKsięga Habakuka 2,4 — przekład UBG-2025.\n\nStrach często podpowiada najczarniejsze scenariusze, zanim jeszcze zrobimy pierwszy krok. Ten werset przypomina, że źródłem wewnętrznego spokoju jest zaufanie Bogu, który pozostaje wierny niezależnie od okoliczności. Kiedy dziś pojawi się obawa, wróć do tej obietnicy i przypomnij sobie, komu ufasz.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-354-ksiega-habakuka-2-4.jpg",
+      "bodyText": "🕊️ Zanim pobiegniesz dalej, przeczytaj jedno zdanie o pokoju.\n\n📖 „Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.”\nKsięga Izajasza 9,5 — przekład Biblia Christian Culture (BCC).\n\nKiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-22.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -669,111 +669,13 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "Księga Habakuka 2,4"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 299 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 8,
-      "runDate": "2026-12-21",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-21",
-      "idempotencyKey": "wzn:2026-12-21:day:355",
-      "verse": {
-        "day": 355,
-        "reference": "Księga Habakuka 3:17-18",
-        "referencePl": "Księga Habakuka 3,17-18",
-        "text": "Choćby drzewo figowe nie zakwitło i nie było plonu w winnicach, choćby i owoc oliwy zawiódł, i pola nie przyniosły żywności, trzoda zniknęła z owczarni, i nie było bydła w oborach; Ja jednak będę się radował w PANU, rozraduję się w Bogu mojego zbawienia.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "ed33ee79876a24cf9f6bbad8ca96b6bca0447fdb33a6d5429b9eb8b3ec6efa9d"
-      },
-      "themeId": "zbawienie",
-      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
-      "sections": {
-        "hook": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.",
-        "verseBlock": "📖 „Choćby drzewo figowe nie zakwitło i nie było plonu w winnicach, choćby i owoc oliwy zawiódł, i pola nie przyniosły żywności, trzoda zniknęła z owczarni, i nie było bydła w oborach; Ja jednak będę się radował w PANU, rozraduję się w Bogu mojego zbawienia.”\nKsięga Habakuka 3,17-18 — przekład UBG-2025.",
-        "reflection": "Każdy człowiek szuka sensu, akceptacji i pewności, że jego życie ma trwałą wartość. Ewangelia odpowiada na to poszukiwanie, wskazując na Chrystusa jako jedynego Zbawiciela, który oddał życie z miłości do świata. Zatrzymaj się dziś nad tą prawdą i otwórz serce na Jej światło.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.\n\n📖 „Choćby drzewo figowe nie zakwitło i nie było plonu w winnicach, choćby i owoc oliwy zawiódł, i pola nie przyniosły żywności, trzoda zniknęła z owczarni, i nie było bydła w oborach; Ja jednak będę się radował w PANU, rozraduję się w Bogu mojego zbawienia.”\nKsięga Habakuka 3,17-18 — przekład UBG-2025.\n\nKażdy człowiek szuka sensu, akceptacji i pewności, że jego życie ma trwałą wartość. Ewangelia odpowiada na to poszukiwanie, wskazując na Chrystusa jako jedynego Zbawiciela, który oddał życie z miłości do świata. Zatrzymaj się dziś nad tą prawdą i otwórz serce na Jej światło.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-355-ksiega-habakuka-3-17-18.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Habakuka 3,17-18"
+            "detail": "Księga Izajasza 9,5"
           },
           {
             "id": "five_elements_present",
@@ -827,34 +729,34 @@
       }
     },
     {
-      "dayIndex": 9,
-      "runDate": "2026-12-22",
+      "dayIndex": 8,
+      "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-22",
-      "idempotencyKey": "wzn:2026-12-22:day:356",
+      "postId": "wzn_post_2026-12-23",
+      "idempotencyKey": "wzn:2026-12-23:day:357",
       "verse": {
-        "day": 356,
-        "reference": "Księga Sofoniasza 3:17",
-        "referencePl": "Księga Sofoniasza 3,17",
-        "text": "PAN, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "day": 357,
+        "reference": "Psalm 23,1–3",
+        "referencePl": "Psalm 23,1–3",
+        "text": "PAN jest moim Pasterzem — niczego mi nie zabraknie. Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi. Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
         "canonicalVerified": true,
-        "sha256": "d3690dffbbb5f07958c8d0f4c7280435ef9faf1456add3f2593f80a590e7d6c8"
+        "sha256": "70aeb407ec8077913e57ced60b5cdb1d43e496a320f67ad4c8292a237a9b7b7f"
       },
-      "themeId": "wdziecznosc",
-      "themeLabel": "Wdzięczność — dostrzeganie dobra",
+      "themeId": "zmeczenie",
+      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
       "sections": {
-        "hook": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.",
-        "verseBlock": "📖 „PAN, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:”\nKsięga Sofoniasza 3,17 — przekład UBG-2025.",
-        "reflection": "W codziennym biegu łatwo skupiać się wyłącznie na tym, czego jeszcze brakuje lub co wymaga naprawy. Tymczasem Pismo Święte uczy dostrzegać Bożą dobroć w zwykłych darach życia, relacjach i sile na kolejny poranek. Spróbuj dziś nazwać choć jedną rzecz, za którą możesz szczerze podziękować Bogu.",
+        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
+        "verseBlock": "📖 „PAN jest moim Pasterzem — niczego mi nie zabraknie. Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi. Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.”\nPsalm 23,1–3 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.\n\n📖 „PAN, twój Bóg, pośród ciebie jest potężny; on cię zbawi i rozraduje się wielce nad tobą; będzie się cieszyć ze swojej miłości wobec ciebie i rozweseli się nad tobą ze śpiewaniem, mówiąc:”\nKsięga Sofoniasza 3,17 — przekład UBG-2025.\n\nW codziennym biegu łatwo skupiać się wyłącznie na tym, czego jeszcze brakuje lub co wymaga naprawy. Tymczasem Pismo Święte uczy dostrzegać Bożą dobroć w zwykłych darach życia, relacjach i sile na kolejny poranek. Spróbuj dziś nazwać choć jedną rzecz, za którą możesz szczerze podziękować Bogu.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-356-ksiega-sofoniasza-3-17.jpg",
+      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „PAN jest moim Pasterzem — niczego mi nie zabraknie. Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi. Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.”\nPsalm 23,1–3 — przekład Biblia Christian Culture (BCC).\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-23.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -865,19 +767,117 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "Księga Sofoniasza 3,17"
+            "detail": "Psalm 23,1–3"
           },
           {
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 293 zn."
+            "detail": "zdania refleksji: 3, długość: 284 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 9,
+      "runDate": "2026-12-24",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-24",
+      "idempotencyKey": "wzn:2026-12-24:day:358",
+      "verse": {
+        "day": 358,
+        "reference": "Ewangelia Łukasza 2,10–11",
+        "referencePl": "Ewangelia Łukasza 2,10–11",
+        "text": "anioł zaś powiedział do nich: Nie bójcie się, oto bowiem zwiastuję wam wielką radość, która będzie dla całego ludu, bo dziś urodził się wam Zbawiciel, którym jest Mesjasz Pan, w mieście Dawida;",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "74cbb3d021a2bc5e8f4f226f6e86b4c3ebddc4e9710026e83b1561507b31bd6d"
+      },
+      "themeId": "zbawienie",
+      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
+      "sections": {
+        "hook": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.",
+        "verseBlock": "📖 „anioł zaś powiedział do nich: Nie bójcie się, oto bowiem zwiastuję wam wielką radość, która będzie dla całego ludu, bo dziś urodził się wam Zbawiciel, którym jest Mesjasz Pan, w mieście Dawida;”\nEwangelia Łukasza 2,10–11 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.\n\n📖 „anioł zaś powiedział do nich: Nie bójcie się, oto bowiem zwiastuję wam wielką radość, która będzie dla całego ludu, bo dziś urodził się wam Zbawiciel, którym jest Mesjasz Pan, w mieście Dawida;”\nEwangelia Łukasza 2,10–11 — przekład Biblia Christian Culture (BCC).\n\nW centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-24.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Ewangelia Łukasza 2,10–11"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 359 zn."
           },
           {
             "id": "publisher_disclosed",
@@ -926,33 +926,33 @@
     },
     {
       "dayIndex": 10,
-      "runDate": "2026-12-23",
+      "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-23",
-      "idempotencyKey": "wzn:2026-12-23:day:357",
+      "postId": "wzn_post_2026-12-25",
+      "idempotencyKey": "wzn:2026-12-25:day:359",
       "verse": {
-        "day": 357,
-        "reference": "Księga Zachariasza 4:6",
-        "referencePl": "Księga Zachariasza 4,6",
-        "text": "Wtedy odpowiedział mi: Oto słowo PANA do Zorobabela: Nie wojskiem ani siłą, ale moim Duchem, mówi PAN zastępów.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "day": 359,
+        "reference": "Ewangelia Jana 1,14",
+        "referencePl": "Ewangelia Jana 1,14",
+        "text": "I Słowo stało się ciałem. I zamieszkało pośród nas. Oglądaliśmy Jego chwałę — chwałę Jedynego od Ojca, pełnego łaski i prawdy.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
         "canonicalVerified": true,
-        "sha256": "58d01da9996e4620c8cfadce56e720b1e5ef16e174c2d4ae1cddb38f92947af5"
+        "sha256": "16e00567898ff1825d11b21e728acb49d60fd54d2590ea619ac5bd07b65f8e9a"
       },
-      "themeId": "relacje",
-      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
+      "themeId": "poczucie_winy",
+      "themeLabel": "Poczucie winy — przebaczenie i łaska",
       "sections": {
-        "hook": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.",
-        "verseBlock": "📖 „Wtedy odpowiedział mi: Oto słowo PANA do Zorobabela: Nie wojskiem ani siłą, ale moim Duchem, mówi PAN zastępów.”\nKsięga Zachariasza 4,6 — przekład UBG-2025.",
-        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
+        "hook": "❤️ Łaska jest większa niż wczorajszy błąd.",
+        "verseBlock": "📖 „I Słowo stało się ciałem. I zamieszkało pośród nas. Oglądaliśmy Jego chwałę — chwałę Jedynego od Ojca, pełnego łaski i prawdy.”\nEwangelia Jana 1,14 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Często potrafimy surowo oceniać samych siebie za przeszłość, której nie da się cofnąć. Biblia pokazuje jednak drogę szczerego wyznania i przemiany serca, na końcu której czeka miłosierdzie, a nie odrzucenie. Nie pozwól, by dawne potknięcia zatrzymały Cię przed dzisiejszym dobrem.",
         "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
         "signature": "❤️ Wiadomości z nieba | Christian Culture"
       },
-      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.\n\n📖 „Wtedy odpowiedział mi: Oto słowo PANA do Zorobabela: Nie wojskiem ani siłą, ale moim Duchem, mówi PAN zastępów.”\nKsięga Zachariasza 4,6 — przekład UBG-2025.\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-357-ksiega-zachariasza-4-6.jpg",
+      "bodyText": "❤️ Łaska jest większa niż wczorajszy błąd.\n\n📖 „I Słowo stało się ciałem. I zamieszkało pośród nas. Oglądaliśmy Jego chwałę — chwałę Jedynego od Ojca, pełnego łaski i prawdy.”\nEwangelia Jana 1,14 — przekład Biblia Christian Culture (BCC).\n\nCzęsto potrafimy surowo oceniać samych siebie za przeszłość, której nie da się cofnąć. Biblia pokazuje jednak drogę szczerego wyznania i przemiany serca, na końcu której czeka miłosierdzie, a nie odrzucenie. Nie pozwól, by dawne potknięcia zatrzymały Cię przed dzisiejszym dobrem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-25.jpg",
       "actionUrl": "https://polskieradio.cc/werset-dnia",
       "theology": {
         "ok": true,
@@ -963,19 +963,19 @@
             "id": "source_verified",
             "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
             "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
           },
           {
             "id": "verbatim_quote_preserved",
             "label": "Dosłowny cytat biblijny zachowany w 100%",
             "passed": true,
-            "detail": "Księga Zachariasza 4,6"
+            "detail": "Ewangelia Jana 1,14"
           },
           {
             "id": "five_elements_present",
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
-            "detail": "zdania refleksji: 3, długość: 268 zn."
+            "detail": "zdania refleksji: 3, długość: 280 zn."
           },
           {
             "id": "publisher_disclosed",
