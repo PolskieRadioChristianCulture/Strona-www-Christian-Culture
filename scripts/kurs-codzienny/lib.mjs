@@ -6,7 +6,7 @@ export const TZ = 'Europe/Warsaw';
 const MIESIACE = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 const DNI_TYG = ['Niedziela', 'Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota'];
 
-export const WERSJA_CZYTELNOSCI = '20261225_orange2';
+export const WERSJA_CZYTELNOSCI = '20261225_orange3';
 
 /** Czytelny standard lekcji (23.12.2026): każda lekcja ładuje bieżący wspólny arkusz i skrypt motywu. */
 export function ujednolicCzytelnosc(html) {
