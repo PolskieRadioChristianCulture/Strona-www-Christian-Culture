@@ -2746,3 +2746,58 @@ html[data-lumina-theme="light"] #btn-complete-day *,
 html.dark #btn-complete-day * {
   color: #FFFFFF !important;
 }
+
+
+/* ══════════════════════════════════════════════════════════════════
+ * 18. PELNE USUNIECIE SZAROSCI W LEKCJACH KURSU (25.12.2026, orange2)
+ * Obejmuje: 6 kart "Jezus w centrum" (div.bg-zinc-900/70),
+ * 20 kart pytan quizu (div.bg-zinc-900/40), 80 przyciskow odpowiedzi
+ * quizu (#quiz-container button), stopke i pasek nawigacji w trybie jasnym.
+ * ══════════════════════════════════════════════════════════════════ */
+html[data-lumina-theme="light"] .bg-zinc-900\/40,
+html[data-lumina-theme="light"] .bg-zinc-900\/50,
+html[data-lumina-theme="light"] .bg-zinc-900\/60,
+html[data-lumina-theme="light"] .bg-zinc-900\/70,
+html[data-lumina-theme="light"] .bg-zinc-900\/80,
+html[data-lumina-theme="light"] .bg-zinc-800 {
+  background-color: #FFFBF5 !important;
+  border-color: rgba(140, 109, 35, 0.28) !important;
+  color: #171310 !important;
+}
+html[data-lumina-theme="light"] .bg-zinc-900\/40 p,
+html[data-lumina-theme="light"] .bg-zinc-900\/70 p,
+html[data-lumina-theme="light"] .bg-zinc-900\/40 .text-white,
+html[data-lumina-theme="light"] .bg-zinc-900\/70 .text-white {
+  color: #171310 !important;
+}
+html[data-lumina-theme="light"] #quiz-container button.bg-zinc-900\/70,
+html[data-lumina-theme="light"] #quiz-container button.bg-zinc-900\/50,
+html.dark #quiz-container button.bg-zinc-900\/70 {
+  background: #FF7A00 !important;
+  background-color: #FF7A00 !important;
+  border-color: #FF7A00 !important;
+  color: #FFFFFF !important;
+  font-weight: 500 !important;
+}
+html[data-lumina-theme="light"] #quiz-container button.bg-zinc-900\/70:hover,
+html[data-lumina-theme="light"] #quiz-container button.bg-zinc-900\/50:hover,
+html.dark #quiz-container button.bg-zinc-900\/70:hover {
+  background: #FF8C33 !important;
+  background-color: #FF8C33 !important;
+  border-color: #FF8C33 !important;
+}
+html[data-lumina-theme="light"] footer.bg-\[\#07090E\],
+html[data-lumina-theme="light"] footer[class*="bg-[#07090E]"] {
+  background: #FAF6EE !important;
+  background-color: #FAF6EE !important;
+  border-color: rgba(140, 109, 35, 0.25) !important;
+  color: #463E36 !important;
+}
+html[data-lumina-theme="light"] footer[class*="bg-[#07090E]"] a {
+  color: #7A5C14 !important;
+}
+html[data-lumina-theme="light"] header.ak-header + nav span.bg-zinc-900\/50 {
+  background-color: #F5EFE2 !important;
+  color: #6E6254 !important;
+  border: 1px solid rgba(140, 109, 35, 0.25) !important;
+}
