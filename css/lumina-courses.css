@@ -2627,7 +2627,7 @@ html[data-lumina-theme="light"] .absolute.bottom-0[class*="from-black"] * {
  * 16. TERMINY HEBRAJSKIE I KARTA „JUTRO" (23.12.2026 23:17, czytelny2)
  * Zrzuty Prezesa: chipy .strong-chip miały jasnobeżowy tekst #E2CC9A
  * (styl w nagłówku każdej lekcji) na jasnym tle, a karta #jutro miała
- * ciemne tło bg-[#0E121A] przy ciemnym tekście motywu jasnego.
+ * ciemne tło motywu ciemnego przy ciemnym tekście motywu jasnego.
  * Globalne nadpisanie obejmuje poprzednie i przyszłe lekcje.
  * ══════════════════════════════════════════════════════════════════ */
 html[data-lumina-theme="light"] .strong-chip {
@@ -2786,14 +2786,14 @@ html.dark #quiz-container button.bg-zinc-900\/70:hover {
   background-color: #FF8C33 !important;
   border-color: #FF8C33 !important;
 }
-html[data-lumina-theme="light"] footer.bg-\[\#07090E\],
-html[data-lumina-theme="light"] footer[class*="bg-[#07090E]"] {
+html[data-lumina-theme="light"] footer.mt-auto.border-t,
+html[data-lumina-theme="light"] footer[class*="07090E"] {
   background: #FAF6EE !important;
   background-color: #FAF6EE !important;
   border-color: rgba(140, 109, 35, 0.25) !important;
   color: #463E36 !important;
 }
-html[data-lumina-theme="light"] footer[class*="bg-[#07090E]"] a {
+html[data-lumina-theme="light"] footer[class*="07090E"] a {
   color: #7A5C14 !important;
 }
 html[data-lumina-theme="light"] header.ak-header + nav span.bg-zinc-900\/50 {

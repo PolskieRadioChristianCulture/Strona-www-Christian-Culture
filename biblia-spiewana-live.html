@@ -3561,7 +3561,8 @@ function getWeatherPreset(city) {
     <script type="module">
         import { db } from "./firebase-config.js";
         import { mcDb } from "./js/cc-live-mission-feed.js?v=20261008_kanaly3&autostart=1";
-        import { collection, doc, query, where, limit, onSnapshot } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+        import { doc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+        import { collection as fsCollection, query as fsQuery, where as fsWhere, limit as fsLimit, onSnapshot as fsOnSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
         // --- MISSION CONTROL: GLOBAL CONFIG LISTENER ---
         onSnapshot(doc(mcDb, "mission_control_live", "global_config"), (docSnap) => {
@@ -3584,9 +3585,9 @@ function getWeatherPreset(city) {
         let prayerQueue = [];
         let isShowingPrayer = false;
 
-        const q = query(collection(db, "prayer_intentions"), where("approved", "==", true), limit(50));
+        const q = fsQuery(fsCollection(db, "prayer_intentions"), fsWhere("approved", "==", true), fsLimit(50));
 
-        onSnapshot(q, (snapshot) => {
+        fsOnSnapshot(q, (snapshot) => {
             const approvedIntentions = [];
             snapshot.forEach((doc) => {
                 const data = doc.data();
