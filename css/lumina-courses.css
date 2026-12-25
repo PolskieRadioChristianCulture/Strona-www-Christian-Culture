@@ -2675,3 +2675,74 @@ html[data-lumina-theme="light"] #jutro a {
   color: #7A5C14 !important;
   font-weight: 700 !important;
 }
+
+
+/* ══════════════════════════════════════════════════════════════════
+ * 17. PASKI ZADAŃ POMARAŃCZOWE (#FF7A00) + BIAŁA CZCIONKA (25.12.2026)
+ * Dyrektywa Prezesa Christian Culture — Cezarego Rogowskiego:
+ * "zmień na stałe kolor szary na pomarańczowy, a czcionkę na białą".
+ * Obejmuje wszystkie obecne i przyszłe lekcje Kursu Codziennego
+ * w trybie jasnym i ciemnym oraz przycisk #btn-complete-day.
+ * ══════════════════════════════════════════════════════════════════ */
+html[data-lumina-theme="light"] .bg-zinc-900\/70 {
+  background-color: #FFFFFF !important;
+  border-color: rgba(140, 109, 35, 0.28) !important;
+}
+.kc-card label:has(input[type="checkbox"]),
+html[data-lumina-theme="light"] .kc-card label:has(input[type="checkbox"]),
+html.dark .kc-card label:has(input[type="checkbox"]),
+.kc-card label.bg-zinc-900\/70,
+html[data-lumina-theme="light"] .kc-card label.bg-zinc-900\/70 {
+  background: #FF7A00 !important;
+  background-color: #FF7A00 !important;
+  border: 1px solid #FF7A00 !important;
+  color: #FFFFFF !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease !important;
+}
+.kc-card label:has(input[type="checkbox"]):hover,
+html[data-lumina-theme="light"] .kc-card label:has(input[type="checkbox"]):hover,
+.kc-card label.bg-zinc-900\/70:hover,
+html[data-lumina-theme="light"] .kc-card label.bg-zinc-900\/70:hover {
+  background: #FF8C33 !important;
+  background-color: #FF8C33 !important;
+  border-color: #FF8C33 !important;
+}
+.kc-card label:has(input[type="checkbox"]) *,
+html[data-lumina-theme="light"] .kc-card label:has(input[type="checkbox"]) *,
+html.dark .kc-card label:has(input[type="checkbox"]) *,
+.kc-card label.bg-zinc-900\/70 *,
+html[data-lumina-theme="light"] .kc-card label.bg-zinc-900\/70 * {
+  color: #FFFFFF !important;
+}
+.kc-card label:has(input[type="checkbox"]) a,
+html[data-lumina-theme="light"] .kc-card label:has(input[type="checkbox"]) a {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+}
+.kc-card label:has(input[type="checkbox"]) input[type="checkbox"],
+html[data-lumina-theme="light"] .kc-card label:has(input[type="checkbox"]) input[type="checkbox"] {
+  accent-color: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+}
+#btn-complete-day,
+html[data-lumina-theme="light"] #btn-complete-day,
+html.dark #btn-complete-day {
+  background: #FF7A00 !important;
+  background-color: #FF7A00 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #FF7A00 !important;
+}
+#btn-complete-day:hover,
+html[data-lumina-theme="light"] #btn-complete-day:hover,
+html.dark #btn-complete-day:hover {
+  background: #FF8C33 !important;
+  background-color: #FF8C33 !important;
+  border-color: #FF8C33 !important;
+}
+#btn-complete-day *,
+html[data-lumina-theme="light"] #btn-complete-day *,
+html.dark #btn-complete-day * {
+  color: #FFFFFF !important;
+}
