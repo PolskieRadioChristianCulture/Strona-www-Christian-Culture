@@ -911,7 +911,7 @@ test('AI dla Jezusa integrates live MojaBiblia interlinear, zero-fluff biblical 
   const localFetchAsset = async (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
   const resolved = await resolveMojaBibliaVerses(['Mt 13,55', 'Kol 4,10', 'Łk 2,44'], {}, { fetchAsset: localFetchAsset });
   assert.equal(resolved.length, 3);
-  assert.match(resolved[0].ubg, /bracia to Jakub/i);
+  assert.match(resolved[0].bcc, /braciom:\s*Jakub/i);
   assert.ok(resolved[0].allWords.some((w) => w.strong === 'G0080'), 'Mt 13,55 interlinear must expose G0080 adelphos');
   assert.ok(resolved[1].allWords.some((w) => w.strong === 'G0431'), 'Kol 4,10 interlinear must expose G0431 anepsios');
   assert.ok(resolved[2].allWords.some((w) => w.strong === 'G4773'), 'Łk 2,44 interlinear must expose G4773 syngenes');
@@ -1262,6 +1262,9 @@ test('P0/P1 pilot: /test/ai/ parity, CC MCP visibility + Rzymian + cc_get_source
       fetchAsset: async (assetPath) => {
         if (assetPath.includes('ROM_08.json')) {
           return { verses: [{ verse: 28, text: { UBG: 'A wiemy, że tym, którzy miłują Boga, wszystko współdziała ku dobremu...' }, interlinear: [] }] };
+        }
+        if (assetPath.includes('ROM/008.json')) {
+          return { verses: [{ number: 28, text: 'Wiemy zaś, że tym, którzy miłują Boga, wszystko współdziała ku dobremu...' }] };
         }
         return null;
       }

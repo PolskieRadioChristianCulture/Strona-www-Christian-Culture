@@ -360,14 +360,15 @@ export async function findScriptureWithBridge(reference = '', translation = 'UBG
   if (!cleanRef) return null;
   const resolved = await resolveMojaBibliaVerses([cleanRef], env, deps);
   const first = resolved?.[0];
-  if (!first || !first.ubg) return null;
+  const verseText = first?.bcc || first?.ubg;
+  if (!first || !verseText) return null;
   return {
     reference: first.reference,
     short_ref: first.shortRef,
-    translation: 'Uwspółcześniona Biblia Gdańska (UBG)',
-    license: 'UBG_AUTHORIZED',
+    translation: first.bcc ? 'Biblia Christian Culture (BCC)' : 'Uwspółcześniona Biblia Gdańska (UBG)',
+    license: first.bcc ? 'BCC_AUTHORIZED' : 'UBG_AUTHORIZED',
     topic: 'Pismo Święte',
-    text: first.ubg,
+    text: verseText,
     canonical_url: first.interlinearUrl || first.readerUrl || 'https://polskieradio.cc/mojabiblia',
     biblia_audio_url: 'https://polskieradio.cc/biblia-audio'
   };
