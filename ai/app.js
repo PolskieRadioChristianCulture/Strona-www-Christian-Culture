@@ -341,7 +341,7 @@ const CC_AGENTS = [
     id: 'biblista',
     name: 'Biblista Biblii Christian Culture',
     mode: 'Studium Biblijne',
-    desc: 'Egzegeza werset po wersecie, tło historyczne i wierne cytaty z Uwspółcześnionej Biblii Gdańskiej.',
+    desc: 'Egzegeza werset po wersecie, tło historyczne i wierne cytaty wyłącznie z Biblii Christian Culture.',
     prompt: 'Wciel się w Biblistę Biblii Christian Culture: pomóż mi przestudiować wybrany fragment Pisma Świętego krok po kroku.'
   },
   {
