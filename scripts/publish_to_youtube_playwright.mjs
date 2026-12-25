@@ -74,11 +74,75 @@ async function checkLoginState(page) {
 
 const KNOWN_CHANNELS = {
   'Biblia Audio Christian Culture': 'UCCqHRCEuSDhlRcvcQ6qM1Kw',
+  'Bible Audio EN': 'UCDwxp128D0b5GdH1qD0P2Zw',
   'Christian Culture TV': 'UCG5Y4dwJi5436Gu6QH3nNUQ',
   'Osobowość +': 'UCHmPxDM2zzlUAf5ZvlotPLw',
   'Polskie Radio CHRISTIAN CULTURE': 'UCNnCdsJ-K6FXulZzXZHWkjQ',
   'CC Women': 'UC-LPFt-vmJCeap746DOWMgw'
 };
+
+// Domyślne playlisty dla automatycznego przypisywania pełnych odcinków (bez #Shorts / 9x16)
+const DEFAULT_CHANNEL_PLAYLISTS = {
+  'Bible Audio EN': {
+    id: 'PLPxUYOBu38Mg',
+    title: 'Bible Audio (KJV) — Dramatic Audio Bible | Christian Culture',
+    skipShorts: true
+  },
+  'UCDwxp128D0b5GdH1qD0P2Zw': {
+    id: 'PLPxUYOBu38Mg',
+    title: 'Bible Audio (KJV) — Dramatic Audio Bible | Christian Culture',
+    skipShorts: true
+  }
+};
+
+function resolveTargetPlaylist({ channel, title, videoPath, explicitPlaylist }) {
+  if (explicitPlaylist) return explicitPlaylist;
+  const cfg = DEFAULT_CHANNEL_PLAYLISTS[channel];
+  if (!cfg) return null;
+  if (cfg.skipShorts && (/#shorts\b/i.test(title || '') || /9x16|shorts/i.test(path.basename(videoPath || '')))) {
+    return null;
+  }
+  return cfg.title;
+}
+
+async function assignPlaylistInUploadDialog(page, playlistName) {
+  if (!playlistName) return false;
+  try {
+    console.log(`  -> Przypisywanie do playlisty: "${playlistName}"...`);
+    const picker = page.locator('ytcp-video-metadata-playlists ytcp-text-dropdown-trigger, ytcp-video-metadata-playlists [test-id="playlists-picker"], ytcp-video-metadata-playlists').first();
+    await picker.scrollIntoViewIfNeeded().catch(() => {});
+    await picker.waitFor({ state: 'visible', timeout: 10000 });
+    await picker.click();
+    await page.waitForTimeout(1200);
+
+    const dialog = page.locator('ytcp-playlist-dialog, tp-yt-paper-dialog:has(ytcp-checkbox-group)').first();
+    const row = dialog.locator('ytcp-checkbox-group ytcp-ve, ytcp-checkbox-group li, ytcp-checkbox-group .row, tp-yt-paper-checkbox').filter({ hasText: playlistName }).first();
+    if (!(await row.count())) {
+      console.warn(`  [Ostrzeżenie] Nie znaleziono playlisty "${playlistName}" w oknie wyboru.`);
+      const cancelBtn = dialog.locator('ytcp-button:has-text("Gotowe"), ytcp-button:has-text("Done"), ytcp-button:has-text("Anuluj"), ytcp-button:has-text("Cancel")').first();
+      if (await cancelBtn.isVisible().catch(() => false)) await cancelBtn.click().catch(() => {});
+      return false;
+    }
+
+    const checkbox = row.locator('ytcp-checkbox-lit, tp-yt-paper-checkbox, [role="checkbox"]').first();
+    const isChecked = await (await checkbox.count() ? checkbox : row).getAttribute('aria-checked').catch(() => null);
+    if (isChecked !== 'true') {
+      await (await checkbox.count() ? checkbox : row).click();
+      await page.waitForTimeout(700);
+    }
+
+    const doneBtn = dialog.locator('ytcp-button.done-button, ytcp-button:has-text("Gotowe"), ytcp-button:has-text("Done"), button:has-text("Gotowe")').first();
+    if (await doneBtn.isVisible().catch(() => false)) {
+      await doneBtn.click();
+      await page.waitForTimeout(1000);
+    }
+    console.log(`  -> Dodano do playlisty "${playlistName}".`);
+    return true;
+  } catch (err) {
+    console.warn(`  [Ostrzeżenie] Automatyczne przypisanie playlisty nie powiodło się:`, err.message);
+    return false;
+  }
+}
 
 // Przełączanie kanału w ramach sesji YouTube Studio
 async function switchChannelInStudio(page, targetChannel) {
@@ -212,7 +276,7 @@ async function runLogin() {
 }
 
 // Główna funkcja publikująca wideo
-async function uploadToYouTube({ videoPath, metaPath, visibility = 'public', headed = false, channel = null }) {
+async function uploadToYouTube({ videoPath, metaPath, visibility = 'public', headed = false, channel = null, playlist = null }) {
   console.log('\n========================================================');
   console.log('🚀 YOUTUBE STUDIO AUTO-PUBLISHER (PLAYWRIGHT)');
   console.log('========================================================\n');
@@ -334,6 +398,17 @@ async function uploadToYouTube({ videoPath, metaPath, visibility = 'public', hea
       } catch (err) {
         console.warn('  [Ostrzeżenie] Nie udało się wgrać miniatury:', err.message);
       }
+    }
+
+    // 4c. Automatyczne przypisanie do playlisty (np. Bible Audio EN -> PLPxUYOBu38Mg, z pominięciem #Shorts)
+    const targetPlaylist = resolveTargetPlaylist({
+      channel,
+      title,
+      videoPath,
+      explicitPlaylist: playlist || meta.playlist || null
+    });
+    if (targetPlaylist) {
+      await assignPlaylistInUploadDialog(page, targetPlaylist);
     }
 
     // 5. Oznaczenie: "Nie, ten film nie jest przeznaczony dla dzieci" (wymóg prawny COPPA)
@@ -533,6 +608,7 @@ async function main() {
   let metaPath = null;
   let visibility = 'public';
   let channel = null;
+  let playlist = null;
   let headed = args.includes('--headed');
 
   for (let i = 0; i < args.length; i++) {
@@ -544,20 +620,22 @@ async function main() {
       visibility = args[i + 1];
     } else if (args[i] === '--channel' && args[i + 1]) {
       channel = args[i + 1];
+    } else if (args[i] === '--playlist' && args[i + 1]) {
+      playlist = args[i + 1];
     }
   }
 
   if (!videoPath) {
     console.log('Użycie:');
     console.log('  node scripts/publish_to_youtube_playwright.mjs --login');
-    console.log('  node scripts/publish_to_youtube_playwright.mjs --video <plik.mp4> [--meta <meta.json>] [--channel "<Nazwa kanału>"] [--visibility public|unlisted|private] [--headed]');
+    console.log('  node scripts/publish_to_youtube_playwright.mjs --video <plik.mp4> [--meta <meta.json>] [--channel "<Nazwa kanału>"] [--playlist "<Nazwa playlisty>"] [--visibility public|unlisted|private] [--headed]');
     process.exit(1);
   }
 
-  await uploadToYouTube({ videoPath, metaPath, visibility, headed, channel });
+  await uploadToYouTube({ videoPath, metaPath, visibility, headed, channel, playlist });
 }
 
-export { uploadToYouTube, runLogin, getBrowserContext, checkLoginState };
+export { uploadToYouTube, runLogin, getBrowserContext, checkLoginState, resolveTargetPlaylist, DEFAULT_CHANNEL_PLAYLISTS };
 
 if (process.argv[1] && process.argv[1].endsWith('publish_to_youtube_playwright.mjs')) {
   main().catch((err) => {
