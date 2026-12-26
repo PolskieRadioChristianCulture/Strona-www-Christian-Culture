@@ -341,6 +341,22 @@
             background: var(--gold-primary);
             color: #000;
         }
+
+        /* ── PLANSZA ZASTĘPCZA (Strażnik 2026-10-07): nigdy czarny ekran na antenie ── */
+        .cc-slate {
+            position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column;
+            align-items: center; justify-content: center; gap: 2.2vh; text-align: center;
+            background: radial-gradient(ellipse at center, #141a2b 0%, #07090e 70%);
+            opacity: 0; pointer-events: none; transition: opacity 0.6s ease;
+        }
+        .cc-slate.visible { opacity: 1; }
+        .cc-slate-title { font-family: 'Cinzel', serif; font-weight: 800; font-size: 5.2vh; letter-spacing: 0.06em; color: var(--gold-primary); text-shadow: 0 0 30px var(--gold-glow); }
+        .cc-slate-sub { font-size: 2.6vh; font-weight: 600; color: rgba(255,255,255,0.85); letter-spacing: 0.04em; }
+        .cc-slate-dots { display: flex; gap: 1.2vh; margin-top: 1vh; }
+        .cc-slate-dots span { width: 1.2vh; height: 1.2vh; border-radius: 50%; background: var(--gold-primary); animation: ccSlatePulse 1.4s infinite ease-in-out; }
+        .cc-slate-dots span:nth-child(2) { animation-delay: 0.2s; }
+        .cc-slate-dots span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes ccSlatePulse { 0%, 80%, 100% { opacity: 0.25; transform: scale(0.8); } 40% { opacity: 1; transform: scale(1); } }
     </style>
 </head>
 <body>
@@ -348,6 +364,13 @@
     <!-- 100% CLEAN STAGE FOR OBS CAPTURE (NO OVERLAYS DURING LIVE) -->
     <div class="clean-stage">
         <div id="yt-player"></div>
+    </div>
+
+    <!-- PLANSZA ZASTĘPCZA: pokazywana automatycznie, gdy obraz stoi dłużej niż kilka sekund -->
+    <div id="ccSlate" class="cc-slate" aria-hidden="true">
+        <div class="cc-slate-title">APOKALIPSA: KSIĘGA NADZIEI</div>
+        <div class="cc-slate-sub">Za chwilę dalszy ciąg programu</div>
+        <div class="cc-slate-dots"><span></span><span></span><span></span></div>
     </div>
 
     <!-- DISCRETE OPERATOR RE-OPEN BAR (ACCESSIBLE VIA ESC) -->
@@ -410,7 +433,7 @@
                 </div>
                 <div class="hint-item">
                     <i class="fa-solid fa-infinity"></i>
-                    <span><strong>Pętla 24/7:</strong> Odcinki 1 → 25 odtwarzają się kolejno w nieskończonej pętli bez przerw.</span>
+                    <span><strong>Pętla 24/7:</strong> Odcinki 1 → 37 (kompletna seria z finałem) odtwarzają się kolejno w nieskończonej pętli bez przerw.</span>
                 </div>
                 <div class="hint-item">
                     <i class="fa-regular fa-keyboard"></i>
@@ -431,33 +454,45 @@
 
         const PLAYLIST_ID = 'PLDA6geI28g8T0x5fNBe-WkTdZDgz5IYlR';
 
-        // ── Complete 25 Lessons Database ──
+        // ── Complete 37 Lessons Database (synced with YouTube playlist 2026-12-26) ──
         const LESSONS_25 = [
-            { ep: 1,  id: '-d4bMk7wseU', title: 'Objawienie Jezusa Chrystusa — Księga, która odsłania' },
-            { ep: 2,  id: 'OhHcJoc-Cf0', title: 'Jezus pośród swojego Kościoła — Siedem Świeczników' },
-            { ep: 3,  id: 'YhEH-MyPGWE', title: 'Listy do Siedmiu Kościołów — Poselstwo na Dziś' },
-            { ep: 4,  id: '8wtK9oTZCd8', title: 'Tron Boży i Baranek — Centrum Wszechświata' },
-            { ep: 5,  id: 'mtZkw3vrqq4', title: 'Siedem Pieczęci — Przegląd Historii Świata' },
-            { ep: 6,  id: '1YLgnm-q4w4', title: 'Sto Czterdzieści Cztery Tysiące — Kim Są?' },
-            { ep: 7,  id: '6HInNVNK7qE', title: 'Wielki Tłum — Zbawieni Przez Krew Baranka' },
-            { ep: 8,  id: '5lKiIYGELOo', title: 'Siedem Trąb — Ostrzeżenia dla Świata' },
-            { ep: 9,  id: 'sP4KOpQc5Y8', title: 'Mała Książeczka — Słodko-Gorzka Ewangelia' },
-            { ep: 10, id: 'nCLU_guoStw', title: 'Dwóch Świadków — Słowo Boże i Duch Święty' },
-            { ep: 11, id: 'xPy-qmpt48g', title: 'Niewiasta i Smok — Wielki Konflikt Wieków' },
-            { ep: 12, id: '3fd2UCOQ-hA', title: 'Bestia z Morza — Potęga Religijna w Proroctwie' },
-            { ep: 13, id: 'UPITGh2oioc', title: 'Bestia z Ziemi — Fałszywy Prorok Ostatnich Dni' },
-            { ep: 14, id: 'THX1Ukgu67s', title: 'Znamię Bestii — Znak Lojalności w Czasach Końca' },
-            { ep: 15, id: 'lCSGO5bz1bE', title: 'Trzy Poselstwa Anielskie — Globalna Misja Kościoła' },
-            { ep: 16, id: 'RSAU-o3c3Xs', title: 'Babilon — System Fałszywej Religii' },
-            { ep: 17, id: '7idKgBkmFEU', title: 'Siedem Plag — Sąd Boży nad Babilonem' },
-            { ep: 18, id: 'D-sjkIkXeWk', title: 'Upadek Babilonu — Wyjdź z Niego, Ludu Mój!' },
-            { ep: 19, id: 'hHug_C6XDPU', title: 'Powrót Jezusa — Majestatyczne Przyjście Króla' },
-            { ep: 20, id: 'DPcH9KA3y9o', title: 'Tysiąc Lat — Milenium i Sąd Ostateczny' },
-            { ep: 21, id: 'EZni4JPyR30', title: 'Nowe Jeruzalem — Niebo na Ziemi' },
-            { ep: 22, id: '3-czDmZBfI4', title: 'Nowe Stworzenie — Wieczność z Bogiem' },
-            { ep: 23, id: 'ljQkyXw7zUA', title: 'Sabat w Apokalipsie — Znak Stwórcy' },
-            { ep: 24, id: 'XrkR6XdmXTM', title: 'Modlitwa i Stan Umarłych — Biblijna Nadzieja' },
-            { ep: 25, id: 'qocOjx5xfBs', title: 'Bądź Gotowy — Żyć w Blasku Chwały Bożej' }
+            { ep: 1,  id: '-d4bMk7wseU', title: 'Apokalipsa: Odsłonięcie. Czy masz oczy, przez widok? | Pastor Wincenty Sieja' },
+            { ep: 2,  id: 'OhHcJoc-Cf0', title: 'APOKALIPSA: KSIĘGA NADZIEI | Jezus pośród Kościoła | Studio Dobrego Słowa' },
+            { ep: 3,  id: 'YhEH-MyPGWE', title: 'APOKALIPSA: KSIĘGA NADZIEI | Efez i Smyrna – Trwałość w Ogniu' },
+            { ep: 4,  id: '8wtK9oTZCd8', title: 'TRON SZATANA I TAJEMNICA IZEBEL 📜 Apokalipsa: Czego nie powiedziano Ci w kościele?' },
+            { ep: 5,  id: 'mtZkw3vrqq4', title: 'SARDES I FILADELFIA: Kościół, który UMARŁ vs. Kościół OTWARTYCH DRZWI!' },
+            { ep: 6,  id: '1YLgnm-q4w4', title: 'LAODYCEA. Globalny Problem, O Którym Nikt Nie Mówi!' },
+            { ep: 7,  id: '6HInNVNK7qE', title: 'Apokaliptyczna Wizja Nieba. Zobacz, Co Dzieje Się Za Rozdartą Zasłoną!' },
+            { ep: 8,  id: '5lKiIYGELOo', title: 'DIABELSKI LOMBARD. Kto naprawdę rządzi tym światem? | Apokalipsa 5' },
+            { ep: 9,  id: 'sP4KOpQc5Y8', title: 'Czterech Jeźdźców Apokalipsy. Kto naprawdę uruchomił Ten Proces? (Objawienie 6)' },
+            { ep: 10, id: 'nCLU_guoStw', title: 'Głos Spod Ołtarza. Piąta Pieczęć' },
+            { ep: 11, id: 'xPy-qmpt48g', title: 'Szósta Pieczęć Apokalipsy. Znaki na niebie i ziemi' },
+            { ep: 12, id: '3fd2UCOQ-hA', title: 'Tajemnica 144 tysięcy. Kto zostanie zapieczętowany?' },
+            { ep: 13, id: 'UPITGh2oioc', title: 'Siedem trąb Apokalipsy (cz. 1): Ogień, krew i piołun' },
+            { ep: 14, id: 'THX1Ukgu67s', title: 'Siedem Trąb Apokalipsy (cz. 2) – Ostateczny Sąd i Przejęcie Panowania' },
+            { ep: 15, id: 'lCSGO5bz1bE', title: 'Apokalipsa Rozdział 11: Dwaj Świadkowie i Upadek Wielkiego Miasta' },
+            { ep: 16, id: 'RSAU-o3c3Xs', title: 'Apokalipsa Rozdział 10: Anioł z Książeczką i Słodko-Gorzki Czas' },
+            { ep: 17, id: '7idKgBkmFEU', title: 'Tajemnica Niebiańskiej Świątyni: Kto zostanie zmierzony? (Apokalipsa 11:1-2)' },
+            { ep: 18, id: 'D-sjkIkXeWk', title: 'Gwiezdne Wojny | Apokalipsa Rozdział 12: Niewiasta, Smok i Kosmiczny Konflikt' },
+            { ep: 19, id: 'hHug_C6XDPU', title: 'Apokalipsa Rozdział 12 (Część 2): Kosmiczny Konflikt' },
+            { ep: 20, id: 'DPcH9KA3y9o', title: 'Apokalipsa Rozdział 13: Bestia z Morza – Tajemnica Władzy Ujawniona' },
+            { ep: 21, id: 'EZni4JPyR30', title: 'Apokalipsa 13: Bestia z Morza (Cz. 2)' },
+            { ep: 22, id: '3-czDmZBfI4', title: 'Tajemnicze Zwierzę z Ziemi, USA w Proroctwie i Głos Smoka | Apokalipsa 13 (Cz. 3)' },
+            { ep: 23, id: 'ljQkyXw7zUA', title: 'Czy oddać Pokłon Bestii? | Objawienie 13 & Daniel 3 (Cz. 4)' },
+            { ep: 24, id: 'XrkR6XdmXTM', title: 'Pieczęć na Czole i Ręce – czego naprawdę dotyczy wybór w Apokalipsie 13?' },
+            { ep: 25, id: 'qocOjx5xfBs', title: 'Tajemnicza liczba 666 – Oficjalne Rozkodowanie z Dokumentów Historycznych' },
+            { ep: 26, id: 'ZQfzarxSDkU', title: 'Dlaczego SĄD jest dobrą nowiną?' },
+            { ep: 27, id: 'WCswnJ9taFQ', title: 'TAJEMNICA JOM KIPPUR | Dzień sądu i pojednania' },
+            { ep: 28, id: '2JjWOb3bWiA', title: 'Zapomniany Dzień Boga | Apokalipsa 14,7' },
+            { ep: 29, id: 'gIKzt5aW9-k', title: 'Przesłanie z kosmosu cz.2 i cz.3 (drugi i trzeci anioł)' },
+            { ep: 30, id: 'd5T1RFHm99s', title: 'Upadł Wielki Babilon – Tajemnica Szkarłatnej Kobiety (Apo 17 cz. 1) | Wincenty Sieja (SDS)' },
+            { ep: 31, id: 'lVMH5oal_04', title: 'Ósmy Król – Przepowiednia dla naszych czasów (Apo 17 cz. 2) | Wincenty Sieja (SDS)' },
+            { ep: 32, id: 'W6zAAXAs9HQ', title: 'Upadek Globalnego Systemu' },
+            { ep: 33, id: 'uoK5As-yp-M', title: 'Apokalipsa 15 – WSTĘP DO PLAG | Wincenty Sieja i Mariusz Adamczyk (SDS)' },
+            { ep: 34, id: 'SncWMl76XlM', title: 'Apokalipsa 16 – PLAGI OSTATECZNE (1–6) | Wincenty Sieja' },
+            { ep: 35, id: 'NnC1KlCELlc', title: 'Apokalipsa 16 – ARMAGEDON I SIÓDMA PLAGA: Ostateczny Bój Wiary | Wincenty Sieja' },
+            { ep: 36, id: 'FPNn9OvZn0E', title: 'Apokalipsa 19 i 20 – WESELE BARANKA, Jeździec na Białym Koniu i Tysiąc Lat' },
+            { ep: 37, id: 'rPdZnhbmdeA', title: 'FINAŁ • Apokalipsa 20–22 – DWA ZMARTWYCHWSTANIA, TYSIĄCLECIE I NOWA ZIEMIA | Wincenty Sieja' }
         ];
 
         // ── Populate Lesson Selector ──
@@ -478,7 +513,7 @@
             const start = new Date(now.getFullYear(), 0, 0);
             const diff = (now - start) + ((start.getTimezoneOffset() - now.getTimezoneOffset()) * 60 * 1000);
             const dayOfYear = Math.floor(diff / (1000 * 60 * 60 * 24));
-            const defaultIndex = (dayOfYear - 1) % 25;
+            const defaultIndex = (dayOfYear - 1) % LESSONS_25.length;
             select.value = defaultIndex;
         }
 
@@ -530,7 +565,8 @@
                 },
                 events: {
                     'onReady': onPlayerReady,
-                    'onStateChange': onPlayerStateChange
+                    'onStateChange': onPlayerStateChange,
+                    'onError': onPlayerError
                 }
             });
         }
@@ -552,7 +588,7 @@
             if (event.data === YT.PlayerState.ENDED) {
                 if (player && typeof player.getPlaylistIndex === 'function') {
                     const currentIdx = player.getPlaylistIndex();
-                    const nextIdx = (currentIdx + 1) % 25;
+                    const nextIdx = (currentIdx + 1) % playlistLength();
                     console.log(`OBS Clean Feed: Zakończono lekcję ${currentIdx + 1}. Automatyczne przejście do lekcji ${nextIdx + 1} (24/7 Loop).`);
                     player.playVideoAt(nextIdx);
                     updateStatusLabel(nextIdx);
@@ -593,6 +629,8 @@
         }
 
         function executeStart(index) {
+            setSlate(true);
+            lastPlayingAt = Date.now();
             console.log(`OBS Clean Feed: Start emisji na kanale Studio Dees od lekcji: ${index + 1}`);
             
             try {
@@ -640,9 +678,11 @@
 
         function updateStatusLabel(idx) {
             const label = document.getElementById('currentStatusLabel');
-            if (label && LESSONS_25[idx]) {
-                label.textContent = `EMISJA 24/7 • LEKCJA ${LESSONS_25[idx].ep} / 25`;
-            }
+            if (!label) return;
+            let title = '';
+            try { title = (player && typeof player.getVideoData === 'function' && player.getVideoData().title) || ''; } catch (e) {}
+            if (!title && LESSONS_25[idx]) title = LESSONS_25[idx].title;
+            label.textContent = `EMISJA 24/7 • ${idx + 1} / ${playlistLength()}${title ? ' • ' + title : ''}`;
         }
 
         function showCueOverlay() {
@@ -658,11 +698,126 @@
         function jumpNextLesson() {
             if (!player || typeof player.getPlaylistIndex !== 'function') return;
             const currentIdx = player.getPlaylistIndex();
-            const nextIdx = (currentIdx + 1) % 25;
+            const nextIdx = (currentIdx + 1) % playlistLength();
             player.playVideoAt(nextIdx);
             disableCaptions();
             updateStatusLabel(nextIdx);
         }
+
+        // ═════════════════════════════════════════════════════════════════
+        // 🛡️ STANDARD NADAWCZY (Strażnik 2026-10-07): emisja 24/7 bez ręcznej obsługi
+        //  • w OBS startuje sama (po odświeżeniu źródła nie wisi ekran ustawień na antenie),
+        //  • wznawia od miejsca, w którym przerwała (do 6 godzin wstecz),
+        //  • niedostępny film = automatyczne przejście do następnego (zamiast czarnego ekranu),
+        //  • strażnik obrazu: gdy wideo stoi > 30 s — wznowienie, > 60 s — następna lekcja,
+        //  • w przerwie zamiast czerni — plansza „Za chwilę dalszy ciąg programu”.
+        // ═════════════════════════════════════════════════════════════════
+        const RESUME_KEY = 'cc_apokalipsa_obs_resume_v1';
+        let lastPlayingAt = Date.now();
+        let resumeSeekDone = false;
+        let pendingResumeSeconds = 0;
+
+        function playlistLength() {
+            try {
+                const list = player && typeof player.getPlaylist === 'function' ? player.getPlaylist() : null;
+                if (Array.isArray(list) && list.length) return list.length;
+            } catch (e) {}
+            return LESSONS_25.length;
+        }
+
+        function setSlate(visible) {
+            const el = document.getElementById('ccSlate');
+            if (el) el.classList.toggle('visible', !!visible);
+        }
+
+        function onPlayerError(event) {
+            console.warn('OBS Clean Feed: błąd odtwarzania (kod ' + (event && event.data) + ') — przechodzę do następnej lekcji.');
+            setSlate(true);
+            setTimeout(() => {
+                try {
+                    const cur = player.getPlaylistIndex();
+                    const next = ((cur >= 0 ? cur : 0) + 1) % playlistLength();
+                    player.playVideoAt(next);
+                    updateStatusLabel(next);
+                } catch (e) {}
+            }, 2500);
+        }
+
+        function saveResumePoint() {
+            try {
+                if (!player || typeof player.getPlaylistIndex !== 'function') return;
+                const idx = player.getPlaylistIndex();
+                const t = typeof player.getCurrentTime === 'function' ? Math.floor(player.getCurrentTime() || 0) : 0;
+                if (idx >= 0) localStorage.setItem(RESUME_KEY, JSON.stringify({ idx, t, at: Date.now() }));
+            } catch (e) {}
+        }
+
+        function readResumePoint() {
+            try {
+                const r = JSON.parse(localStorage.getItem(RESUME_KEY) || 'null');
+                if (r && Number.isInteger(r.idx) && Date.now() - r.at < 6 * 3600 * 1000) return r;
+            } catch (e) {}
+            return null;
+        }
+
+        // Śledzenie stanu dla strażnika obrazu i planszy
+        (function hookStateForWatchdog() {
+            const original = onPlayerStateChange;
+            onPlayerStateChange = function (event) {
+                if (event.data === YT.PlayerState.PLAYING) {
+                    lastPlayingAt = Date.now();
+                    setSlate(false);
+                    if (!resumeSeekDone && pendingResumeSeconds > 5) {
+                        resumeSeekDone = true;
+                        try { player.seekTo(pendingResumeSeconds, true); } catch (e) {}
+                    }
+                }
+                return original(event);
+            };
+        })();
+
+        setInterval(() => {
+            if (!isBroadcasting || !player || typeof player.getPlayerState !== 'function') return;
+            let state = -1;
+            try { state = player.getPlayerState(); } catch (e) {}
+            if (state === YT.PlayerState.PLAYING) {
+                lastPlayingAt = Date.now();
+                setSlate(false);
+                saveResumePoint();
+                return;
+            }
+            const stalledFor = Date.now() - lastPlayingAt;
+            if (stalledFor > 6000) setSlate(true);
+            if (stalledFor > 60000) {
+                console.warn('OBS Clean Feed: obraz stoi ponad 60 s — przechodzę do następnej lekcji.');
+                lastPlayingAt = Date.now();
+                jumpNextLesson();
+            } else if (stalledFor > 30000) {
+                try { unmuteAudioFully(); } catch (e) {}
+            }
+        }, 5000);
+
+        // Autostart: w OBS (window.obsstudio) albo z parametrem ?autostart=1
+        (function autoStartInObs() {
+            const params = new URLSearchParams(location.search);
+            const wantsAuto = !!window.obsstudio || params.get('autostart') === '1' || params.get('obs') === '1';
+            if (!wantsAuto || params.get('autostart') === '0') return;
+            const go = () => {
+                if (isBroadcasting) return;
+                const resume = readResumePoint();
+                const select = document.getElementById('lessonSelector');
+                if (resume && select) {
+                    select.value = String(resume.idx % LESSONS_25.length);
+                    pendingResumeSeconds = resume.t || 0;
+                }
+                console.log('OBS Clean Feed: autostart emisji' + (resume ? ` (wznowienie: lekcja ${resume.idx + 1}, ${resume.t} s)` : ''));
+                startCleanBroadcast();
+            };
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(go, 300));
+            else setTimeout(go, 300);
+        })();
+
+        window.addEventListener('beforeunload', saveResumePoint);
 
         // ── Keyboard shortcuts ──
         window.addEventListener('keydown', (e) => {
