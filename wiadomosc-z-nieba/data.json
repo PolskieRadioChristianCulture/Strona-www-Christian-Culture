@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:50:37.125Z",
+  "generatedAt": "2026-12-26T06:00:01.330Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-16",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-16",
-      "idempotencyKey": "wzn:2026-12-16:day:350",
-      "verse": {
-        "day": 350,
-        "reference": "Księga Daniela 12:3",
-        "referencePl": "Księga Daniela 12,3",
-        "text": "A rozumni będą świecić jak blask sklepienia, a ci, którzy wielu prowadzą do sprawiedliwości, jak gwiazdy, na wieki wieków.",
-        "translation": "BCC",
-        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
-        "canonicalVerified": true,
-        "sha256": "c7485c3cf80dfe00222d28ab85cf87e00ffb00a362aaa70c3de7c81fb05e2c7e"
-      },
-      "themeId": "trudne_decyzje",
-      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
-      "sections": {
-        "hook": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.",
-        "verseBlock": "📖 „A rozumni będą świecić jak blask sklepienia, a ci, którzy wielu prowadzą do sprawiedliwości, jak gwiazdy, na wieki wieków.”\nKsięga Daniela 12,3 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.\n\n📖 „A rozumni będą świecić jak blask sklepienia, a ci, którzy wielu prowadzą do sprawiedliwości, jak gwiazdy, na wieki wieków.”\nKsięga Daniela 12,3 — przekład Biblia Christian Culture (BCC).\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-350-ksiega-daniela-12-3.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Daniela 12,3"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 328 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-17",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-17",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-18",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-18",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-19",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-19",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-20",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-21",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-21",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-22",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-22",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-23",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 280 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-26",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-26",
+      "idempotencyKey": "wzn:2026-12-26:day:360",
+      "verse": {
+        "day": 360,
+        "reference": "1 List Jana 4,9–10",
+        "referencePl": "1 List Jana 4,9–10",
+        "text": "W tym objawiła się miłość Boga pośród nas: Bóg posłał na świat swojego Jedynego Syna, abyśmy przez Niego żyli. W tym jest miłość: nie my umiłowaliśmy Boga, lecz On umiłował nas i posłał swojego Syna jako przebłaganie za nasze grzechy.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "e361f3aa9bd892f736408fda535abd0ddde776a7c544ae640b90d921837da57f"
+      },
+      "themeId": "zbawienie",
+      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
+      "sections": {
+        "hook": "❤️ Masz dziś ważną wiadomość o miłości Boga.",
+        "verseBlock": "📖 „W tym objawiła się miłość Boga pośród nas: Bóg posłał na świat swojego Jedynego Syna, abyśmy przez Niego żyli. W tym jest miłość: nie my umiłowaliśmy Boga, lecz On umiłował nas i posłał swojego Syna jako przebłaganie za nasze grzechy.”\n1 List Jana 4,9–10 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "❤️ Masz dziś ważną wiadomość o miłości Boga.\n\n📖 „W tym objawiła się miłość Boga pośród nas: Bóg posłał na świat swojego Jedynego Syna, abyśmy przez Niego żyli. W tym jest miłość: nie my umiłowaliśmy Boga, lecz On umiłował nas i posłał swojego Syna jako przebłaganie za nasze grzechy.”\n1 List Jana 4,9–10 — przekład Biblia Christian Culture (BCC).\n\nW centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-26.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "1 List Jana 4,9–10"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 359 zn."
           },
           {
             "id": "publisher_disclosed",
