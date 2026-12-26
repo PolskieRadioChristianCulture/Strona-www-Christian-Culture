@@ -2085,6 +2085,38 @@ export default {
         : (rest.includes('.') ? `/biblia-christian-culture/psalmy/${rest}` : `/biblia-christian-culture/psalmy/${rest}/`);
       return Response.redirect(bccPsTarget.toString(), 301);
     }
+    if (decodedBccAlias.startsWith('/biblia-christian-culture/')) {
+      const bccBookAliases = {
+        'rodzaju': '1-mojzeszowa',
+        'wyjscia': '2-mojzeszowa',
+        'kaplanska': '3-mojzeszowa',
+        'liczb': '4-mojzeszowa',
+        'powtorzonego-prawa': '5-mojzeszowa',
+        'kaznodziei': 'koheleta',
+        'dzieje': 'dzieje-apostolskie',
+        'galacjan': 'galatow',
+        'apokalipsa': 'objawienie',
+      };
+      const bccSub = decodedBccAlias.slice('/biblia-christian-culture/'.length);
+      const slashIdx = bccSub.indexOf('/');
+      const aliasSlug = slashIdx === -1 ? bccSub : bccSub.slice(0, slashIdx);
+      const aliasTarget = bccBookAliases[aliasSlug];
+      if (aliasTarget) {
+        const rest = slashIdx === -1 ? '' : bccSub.slice(slashIdx + 1).replace(/^\/+/, '');
+        const bccAliasTarget = new URL(request.url);
+        bccAliasTarget.pathname = !rest
+          ? `/biblia-christian-culture/${aliasTarget}/`
+          : (rest.includes('.') ? `/biblia-christian-culture/${aliasTarget}/${rest}` : `/biblia-christian-culture/${aliasTarget}/${rest}/`);
+        return Response.redirect(bccAliasTarget.toString(), 301);
+      }
+      if (bccSub === 'malachiasza/4' || bccSub === 'malachiasza/4/tekst') {
+        const bccMalTarget = new URL(request.url);
+        bccMalTarget.pathname = bccSub === 'malachiasza/4/tekst'
+          ? '/biblia-christian-culture/malachiasza/3/tekst/'
+          : '/biblia-christian-culture/malachiasza/3/';
+        return Response.redirect(bccMalTarget.toString(), 301);
+      }
+    }
     // Optymalizacja GA4 etap 1c 2026-12-21: kanonizacja znanych ścieżek (301, query zachowany).
     const ccCanonical301 = {
       '/Fundacja': '/fundacja/', '/Fundacja/': '/fundacja/', '/fundacja.html': '/fundacja/',
