@@ -217,160 +217,132 @@
     }
   ],
   "missionStats": [
-    { "value": "2023", "label": "Założenie Radia CC" },
-    { "value": "3+ lata", "label": "Ciągłej misji ewangelizacyjnej" },
-    { "value": "38 / 66", "label": "Ksiąg Biblii Christian Culture" },
-    { "value": "2030", "label": "Długofalowa wizja rozwoju" }
+    { "value": "66 / 66", "label": "Ksiąg Biblii Christian Culture", "sub": "1 189 / 1 189 rozdziałów • v0.78.0 • 100%", "featured": true, "progress": 100 },
+    { "value": "2023", "label": "Założenie Radia CC", "sub": "Początek misji 24/7 bez reklam" },
+    { "value": "3+ lata", "label": "Ciągłej służby", "sub": "Ekosystem Słowa, muzyki i edukacji" },
+    { "value": "2030", "label": "Horyzont wizji", "sub": "Rozwój PL / EN dla świata" }
   ],
   "missionTimeline": [
     {
       "id": "yr-2023",
       "period": "2023",
+      "watermark": "2023",
       "phase": "completed",
       "phaseLabel": "Zrealizowane",
       "title": "Założenie Radia Christian Culture",
-      "summary": "Początek niezależnej misji medialnej i ewangelizacyjnej — narodziny idei radia chrześcijańskiego bez reklam, z dobrą muzyką i Słowem Bożym dostępnym każdego dnia.",
-      "highlights": [
-        "Uruchomienie pierwszych emisji Radia Christian Culture jako przestrzeni pokoju i nadziei.",
-        "Wyznaczenie fundamentów misji: wierność Biblii, brak reklam i dostępność bez barier.",
-        "Pierwsze materiały inspiracyjne dla słuchaczy w Polsce i za granicą."
-      ],
+      "summary": "Narodziny niezależnej misji medialnej — chrześcijańskiego radia bez reklam, z dobrą muzyką i Słowem Bożym dostępnym każdego dnia.",
+      "tags": ["Radio 24/7", "Bez reklam", "Fundament misji"],
       "url": "https://polskieradio.cc/o-nas",
       "urlLabel": "O misji CC"
     },
     {
       "id": "yr-2024",
       "period": "2024",
+      "watermark": "2024",
       "phase": "completed",
       "phaseLabel": "Zrealizowane",
-      "title": "Rozwój nadawania 24/7 i pierwszych audycji",
-      "summary": "Utrwalenie ciągłości emisji radiowej przez całą dobę oraz budowa stałych pasm muzycznych, modlitewnych i rozważań opartych na Piśmie Świętym.",
-      "highlights": [
-        "Stabilizacja całodobowego strumienia muzyki uwielbieniowej i chrześcijańskiej.",
-        "Rozszerzenie regularnych publikacji wideo, audio i podcastów dla odbiorców.",
-        "Formowanie bezpiecznej społeczności skupionej wokół wzajemnego wsparcia."
-      ],
+      "title": "Rozwój nadawania 24/7 i społeczności",
+      "summary": "Utrwalenie całodobowej emisji muzyki uwielbieniowej, audycji biblijnych, podcastów i bezpiecznej przestrzeni wzajemnego wsparcia.",
+      "tags": ["Emisja 24/7", "Podcasty", "Rozważania"],
       "url": "https://polskieradio.cc/",
-      "urlLabel": "Słuchaj Radio 24/7"
+      "urlLabel": "Słuchaj radia"
     },
     {
       "id": "yr-2025",
       "period": "2025",
+      "watermark": "2025",
       "phase": "completed",
       "phaseLabel": "Zrealizowane",
       "title": "Ekosystem treści, Biblii Audio i aplikacji",
-      "summary": "Rozwój wielokanałowej dystrybucji Słowa Bożego — słuchowiska, literatura, poranne rozważania oraz przygotowanie nowoczesnych narzędzi webowych i mobilnych.",
-      "highlights": [
-        "Rozbudowa biblioteki treści edukacyjnych, kursów i porannych inspiracji.",
-        "Przygotowanie lekkiej architektury stron WWW dostępnych na telefonach i komputerach.",
-        "Rozwój projektów audio umożliwiających słuchanie Biblii i rozważań w drodze."
-      ],
+      "summary": "Rozbudowa słuchowisk biblijnych, kursów, literatury oraz przygotowanie lekkiej architektury webowej i mobilnej dla codziennego korzystania.",
+      "tags": ["Biblia Audio", "Literatura", "Aplikacje"],
       "url": "https://polskieradio.cc/biblia-audio/",
       "urlLabel": "Biblia Audio"
     },
     {
-      "id": "yr-2026-h1",
-      "period": "Maj–Sierpień 2026",
+      "id": "yr-2026-bcc",
+      "period": "Grudzień 2026 • Kamień Milowy",
+      "watermark": "66/66",
       "phase": "completed",
-      "phaseLabel": "Zrealizowane",
-      "title": "Integracja polskieradio.cc i standardy bezpieczeństwa",
-      "summary": "Przełomowy etap połączenia serwisów w jeden spójny ekosystem Christian Culture z naciskiem na ochronę użytkowników, dzieci i rodzin.",
-      "highlights": [
-        "Uruchomienie zintegrowanej platformy polskieradio.cc oraz polityki prywatności.",
-        "Wdrożenie standardów bezpieczeństwa i ochrony dzieci w nawigacji i aplikacjach.",
-        "Publikacja aplikacji „Dobrze, że jesteś”, cyklu „Lato ku Bożej chwale” i misji „Boże Wakacje”."
-      ],
-      "url": "https://polskieradio.cc/privacy",
-      "urlLabel": "Polityka prywatności"
+      "featured": true,
+      "phaseLabel": "Ukończone • 100%",
+      "title": "Pełna Biblia Christian Culture — 66 ksiąg, 1 189 rozdziałów",
+      "summary": "Historyczne ukończenie pełnego kanonu Biblii Christian Culture (v0.78.0): 39 ksiąg Starego Testamentu i 27 ksiąg Nowego Testamentu, wraz z pełnym wydaniem TXT oraz EPUB 3 (EPUBCheck 0/0/0 PASS).",
+      "tags": ["66 / 66 ksiąg", "1 189 rozdziałów", "Wydanie TXT", "EPUB 3 • PASS"],
+      "url": "https://polskieradio.cc/biblia-christian-culture/",
+      "urlLabel": "Czytaj Biblię CC"
     },
     {
-      "id": "yr-2026-h2",
-      "period": "Wrzesień–Październik 2026",
+      "id": "yr-2026-h1",
+      "period": "Maj–Październik 2026",
+      "watermark": "2026",
       "phase": "completed",
+      "span": 2,
       "phaseLabel": "Zrealizowane",
-      "title": "Akademia Biblijna, Kurs Codzienny, VOD i Wyszukiwarka",
-      "summary": "Otwarcie kluczowych modułów edukacyjnych, informacyjnych i multimedialnych dla codziennego wzrastania w wierze.",
-      "highlights": [
-        "Start Kursu Codziennego „Z Biblią za Pan Brat” (1 października 2026) w Akademii Biblijnej.",
-        "Uruchomienie Kina Chrześcijańskiego VOD bez reklam i opłat oraz portali tematycznych CCN.",
-        "Udostępnienie Uniwersalnej Wyszukiwarki CC oraz publicznej Mapy Ekosystemu."
-      ],
+      "title": "Integracja polskieradio.cc, Akademia i VOD",
+      "summary": "Połączenie serwisów w jeden ekosystem z ochroną dzieci i rodzin: start aplikacji „Dobrze, że jesteś”, Akademii Biblijnej z Kursem Codziennym (od 1 października 2026), Kina VOD i Uniwersalnej Wyszukiwarki CC.",
+      "tags": ["polskieradio.cc", "Akademia Biblijna", "Kino VOD", "Ochrona dzieci"],
       "url": "https://polskieradio.cc/akademia#kurscodzienny",
       "urlLabel": "Akademia Biblijna"
     },
     {
       "id": "yr-2026-q4",
       "period": "Listopad–Grudzień 2026",
+      "watermark": "NOWE",
       "phase": "completed",
       "phaseLabel": "Zrealizowane",
-      "title": "Biblia CC (38 ksiąg), Tablica CC, LUMI MESS i Kalendarz",
-      "summary": "Intensywny rozwój autorskich narzędzi biblijnych, komunikacyjnych i wydawniczych dostępnych bezpłatnie dla każdego.",
-      "highlights": [
-        "Biblia Christian Culture (BCC): zweryfikowane 38 ksiąg (716 rozdziałów) w kanonicznym formacie.",
-        "Rozwój Biblii Audio PL & EN, Tablicy CC, nowego standardu Wersetu Dnia i Błogosławieństwa z imieniem.",
-        "Uruchomienie komunikatora LUMI MESS, Sklepu CC, Kreatora PDF 2027 i Kalendarza Misji."
-      ],
-      "url": "https://polskieradio.cc/biblia-christian-culture/",
-      "urlLabel": "Biblia Christian Culture"
+      "title": "Tablica CC, LUMI MESS, Sklep i Kalendarz Misji",
+      "summary": "Premiera Tablicy CC, komunikatora LUMI MESS, Biblii Audio PL & EN, nowego standardu Wersetu Dnia 1080×1080, Błogosławieństwa z imieniem, Kreatora PDF 2027 i Kalendarza Misji.",
+      "tags": ["Tablica CC", "LUMI MESS", "Biblia Audio PL/EN", "Kalendarz PDF 2027"],
+      "url": "https://polskieradio.cc/Tablica",
+      "urlLabel": "Otwórz Tablicę CC"
     },
     {
       "id": "plan-current",
       "period": "Grudzień 2026 – Q1 2027",
+      "watermark": "TERAZ",
       "phase": "current",
+      "featured": true,
       "phaseLabel": "W realizacji",
-      "title": "Obecny plan: codzienna wierność i przekład całej Biblii",
-      "summary": "Utrzymanie stabilnego rytmu codziennych publikacji, troska o jakość i bezpieczeństwo oraz systematyczne uzupełnianie kanonu Biblii Christian Culture.",
-      "highlights": [
-        "Codzienna publikacja lekcji Kursu „Z Biblią za Pan Brat” (Dzień 87+) i porannych rozważań.",
-        "Kontynuacja prac nad przekładem Biblii Christian Culture z 38 do pełnych 66 ksiąg (1 189 rozdziałów).",
-        "Rozbudowa kolejnych rozdziałów Biblii Audio PL & EN, filmów VOD i transmisji na żywo.",
-        "Ciągła dbałość o prywatność, bezpieczeństwo danych oraz ochronę rodzin i dzieci."
-      ],
-      "url": "https://polskieradio.cc/Tablica",
-      "urlLabel": "Śledź na Tablicy CC"
+      "title": "Codzienna wierność, jakość i dopracowanie ekosystemu",
+      "summary": "Stały rytm codziennych publikacji, stopniowe wdrażanie ukończonej Biblii Christian Culture w całym ekosystemie oraz ciągła troska o prywatność i bezpieczeństwo rodzin.",
+      "tags": ["Kurs Codzienny • Dzień 87+", "Wdrożenie pełnej BCC", "Biblia Audio PL & EN", "Kino VOD & Live", "Bezpieczeństwo rodzin"],
+      "url": "https://polskieradio.cc/wieczor-ze-slowem-bozym-live",
+      "urlLabel": "Transmisje LIVE"
     },
     {
       "id": "plan-2027",
       "period": "2027",
+      "watermark": "2027",
       "phase": "future",
-      "phaseLabel": "Plan przyszły",
-      "title": "Pełna Biblia CC (66/66 ksiąg) i rozwój aplikacji",
-      "summary": "Przełomowe ukończenie pełnego przekładu Biblii Christian Culture i udostępnienie go we wszystkich narzędziach ekosystemu.",
-      "highlights": [
-        "Przełączenie domyślnych cytatów w ekosystemie na BCC dopiero po ukończeniu wszystkich 66 ksiąg.",
-        "Dalsze udoskonalenie aplikacji mobilnych, Akademii Biblijnej, Kina VOD i katalogu muzycznego.",
-        "Poszerzenie bazy darmowych materiałów edukacyjnych i rodzinnych do druku (PDF)."
-      ],
+      "phaseLabel": "Plan 2027",
+      "title": "Rozwój aplikacji mobilnych i wydań BCC",
+      "summary": "Udoskonalenie aplikacji mobilnych, pełne wykorzystanie 66 ksiąg Biblii Christian Culture w narzędziach edukacyjnych oraz nowe materiały rodzinne i drukowane.",
+      "tags": ["Aplikacje mobilne", "Akademia 2027", "Wydania BCC"],
       "url": "https://polskieradio.cc/kalendarz",
       "urlLabel": "Kreator PDF 2027"
     },
     {
       "id": "plan-2028-2029",
       "period": "2028–2029",
+      "watermark": "PL/EN",
       "phase": "future",
-      "phaseLabel": "Plan przyszły",
-      "title": "Rozwój wielojęzyczny i międzynarodowy",
-      "summary": "Stopniowe otwieranie zasobów Christian Culture na odbiorców anglojęzycznych i kolejne społeczności chrześcijańskie na świecie.",
-      "highlights": [
-        "Rozszerzenie transmisji i słuchowisk dwujęzycznych (PL / EN oraz kolejne języki).",
-        "Wzmocnienie globalnej społeczności opartej na pokoju, wzajemnym szacunku i prawdzie Ewangelii.",
-        "Nowe serie wykładów, filmów dokumentalnych i narzędzi do codziennego studium Pisma Świętego."
-      ],
+      "phaseLabel": "Plan 2028–2029",
+      "title": "Ekspansja wielojęzyczna i międzynarodowa",
+      "summary": "Otwieranie zasobów Christian Culture na odbiorców anglojęzycznych i kolejne społeczności chrześcijańskie — nowe serie wykładów, dokumentów i słuchowisk.",
+      "tags": ["Transmisje PL/EN", "Globalna społeczność", "Wykłady i filmy"],
       "url": "https://polskieradio.cc/mapa",
       "urlLabel": "Mapa Ekosystemu"
     },
     {
       "id": "plan-2030",
       "period": "2030",
+      "watermark": "2030",
       "phase": "future",
       "phaseLabel": "Wizja 2030",
-      "title": "Trwały, niezależny ekosystem dla dobra człowieka",
-      "summary": "Długofalowa wizja dojrzałej, bezpiecznej platformy medialnej i edukacyjnej służącej ludziom na całym świecie bez reklam i manipulacji.",
-      "highlights": [
-        "Spójny i niezawodny dostęp do Słowa Bożego, radia, edukacji i społeczności 24/7.",
-        "Niezmienna zasada: wartość dla człowieka i wierność Biblii zawsze ważniejsze niż zasięg.",
-        "Bezpieczna przystań cyfrowa dla kolejnych pokoleń rodzin i osób szukających nadziei."
-      ],
+      "title": "Trwała przystań cyfrowa dla pokoleń",
+      "summary": "Dojrzały, niezależny ekosystem służący ludziom w Polsce i na świecie bez reklam i manipulacji — wartość dla człowieka zawsze ponad zasięg.",
+      "tags": ["Bez reklam", "Bez manipulacji", "Wierność Biblii"],
       "url": "https://polskieradio.cc/wyszukiwarka",
       "urlLabel": "Odkrywaj ekosystem"
     }

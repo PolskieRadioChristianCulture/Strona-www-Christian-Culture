@@ -1076,124 +1076,215 @@
       color: var(--text-muted);
     }
 
-    /* Mission Timeline (2023–2030) */
+    /* Premium Mission Bento Showcase (2023–2030) */
     .history-section {
-      margin: 44px 0 38px;
+      margin: 54px 0 42px;
+      position: relative;
+    }
+
+    .history-hero-bar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
     }
 
     .stats-row {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: 1.55fr repeat(3, minmax(0, 1fr));
       gap: 14px;
-      margin: 18px 0 22px;
+      margin: 0 0 26px;
     }
 
     .stat-card {
-      background: linear-gradient(155deg, rgba(20, 27, 45, 0.9), rgba(11, 15, 26, 0.9));
-      border: 1px solid var(--border-gold);
-      border-radius: var(--radius-lg);
-      padding: 18px 20px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(155deg, rgba(22, 29, 48, 0.88), rgba(10, 14, 24, 0.94));
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-top-color: rgba(255, 255, 255, 0.16);
+      border-radius: 22px;
+      padding: 22px 24px;
+      backdrop-filter: blur(16px);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-gold);
+    }
+
+    .stat-card.featured {
+      background:
+        radial-gradient(280px 180px at 90% 10%, rgba(196, 163, 90, 0.22), transparent 65%),
+        linear-gradient(145deg, rgba(30, 27, 22, 0.96), rgba(12, 16, 28, 0.96));
+      border-color: rgba(196, 163, 90, 0.45);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(226, 204, 154, 0.25);
     }
 
     .stat-card strong {
       display: block;
       font-family: 'Outfit', sans-serif;
-      font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+      font-size: clamp(1.75rem, 2.8vw, 2.5rem);
       font-weight: 800;
-      color: var(--gold-light);
-      line-height: 1.1;
-      margin-bottom: 4px;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin-bottom: 6px;
+      background: linear-gradient(120deg, #FFFFFF 0%, #E2CC9A 70%, #C4A35A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
     .stat-card span {
+      display: block;
+      font-size: 13px;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .stat-card small {
+      display: block;
+      margin-top: 4px;
       font-size: 12px;
       color: var(--text-muted);
-      font-weight: 600;
+    }
+
+    .stat-progress {
+      margin-top: 12px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .stat-progress-fill {
+      height: 100%;
+      width: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #C4A35A, #FF7A00, #E2CC9A);
+      box-shadow: 0 0 14px rgba(196, 163, 90, 0.55);
     }
 
     .timeline-filters {
-      display: flex;
+      display: inline-flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
+      gap: 6px;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(14, 19, 32, 0.78);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
     }
 
-    .timeline-list {
+    .timeline-filters .filter-pill {
+      min-height: 40px;
+      padding: 0 16px;
+      border: none;
+      background: transparent;
+    }
+
+    .timeline-filters .filter-pill.active {
+      background: linear-gradient(135deg, rgba(196, 163, 90, 0.28), rgba(255, 122, 0, 0.16));
+      box-shadow: inset 0 0 0 1px var(--border-gold);
+    }
+
+    .bento-showcase {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .bento-card {
       position: relative;
+      overflow: hidden;
+      background: linear-gradient(160deg, rgba(18, 24, 40, 0.86), rgba(9, 13, 22, 0.95));
+      border: 1px solid rgba(255, 255, 255, 0.085);
+      border-top-color: rgba(255, 255, 255, 0.15);
+      border-radius: 24px;
+      padding: 26px;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 16px;
-      padding-left: 28px;
+      min-height: 240px;
+      backdrop-filter: blur(16px);
+      transition: transform 0.28s cubic-bezier(.22,1,.36,1), border-color 0.28s ease, box-shadow 0.28s ease;
     }
 
-    .timeline-list::before {
-      content: '';
+    .bento-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(196, 163, 90, 0.42);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .bento-card.span-2 {
+      grid-column: span 2;
+    }
+
+    .bento-card.span-3 {
+      grid-column: span 3;
+    }
+
+    .bento-card.phase-completed.is-featured {
+      background:
+        radial-gradient(460px 260px at 88% 15%, rgba(196, 163, 90, 0.26), transparent 65%),
+        radial-gradient(320px 220px at 10% 90%, rgba(255, 122, 0, 0.12), transparent 65%),
+        linear-gradient(145deg, rgba(28, 24, 19, 0.96), rgba(11, 15, 26, 0.98));
+      border-color: rgba(196, 163, 90, 0.5);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(226, 204, 154, 0.3);
+    }
+
+    .bento-card.phase-current {
+      background:
+        radial-gradient(440px 260px at 92% 20%, rgba(255, 122, 0, 0.2), transparent 62%),
+        linear-gradient(145deg, rgba(26, 20, 18, 0.95), rgba(11, 15, 26, 0.98));
+      border-color: rgba(255, 122, 0, 0.45);
+      box-shadow: 0 22px 58px rgba(0, 0, 0, 0.44);
+    }
+
+    .bento-card.phase-future {
+      background:
+        radial-gradient(280px 180px at 90% 0%, rgba(93, 169, 233, 0.14), transparent 65%),
+        linear-gradient(160deg, rgba(14, 21, 36, 0.9), rgba(9, 13, 22, 0.96));
+      border-color: rgba(93, 169, 233, 0.22);
+    }
+
+    .bento-watermark {
       position: absolute;
-      left: 9px;
-      top: 10px;
-      bottom: 10px;
-      width: 2px;
-      background: linear-gradient(180deg, var(--green) 0%, var(--gold) 52%, var(--orange) 72%, var(--blue) 100%);
-      opacity: 0.48;
-      border-radius: 2px;
+      right: 18px;
+      top: -6px;
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(3.6rem, 6vw, 5.4rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: rgba(255, 255, 255, 0.042);
+      pointer-events: none;
+      user-select: none;
     }
 
-    .timeline-item {
+    .bento-card.is-featured .bento-watermark {
+      color: rgba(226, 204, 154, 0.085);
+      font-size: clamp(4.2rem, 7vw, 6.2rem);
+    }
+
+    .bento-head {
       position: relative;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px 22px;
-      backdrop-filter: blur(12px);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .timeline-item:hover {
-      border-color: var(--border-gold);
-    }
-
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -25px;
-      top: 24px;
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 0 0 4px rgba(122, 199, 155, 0.2);
-      border: 2px solid var(--bg);
-    }
-
-    .timeline-item.phase-current {
-      border-color: rgba(255, 122, 0, 0.42);
-      background: linear-gradient(145deg, rgba(255, 122, 0, 0.08), rgba(14, 19, 32, 0.92));
-    }
-
-    .timeline-item.phase-current::before {
-      background: var(--orange);
-      box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.28);
-    }
-
-    .timeline-item.phase-future::before {
-      background: var(--blue);
-      box-shadow: 0 0 0 4px rgba(93, 169, 233, 0.22);
-    }
-
-    .timeline-top {
+      z-index: 1;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 8px;
     }
 
     .timeline-period {
       font-family: 'Outfit', sans-serif;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: var(--gold-light);
     }
@@ -1203,81 +1294,127 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.07em;
-      padding: 4px 11px;
+      padding: 4px 12px;
       border-radius: 999px;
+      backdrop-filter: blur(8px);
     }
 
     .phase-badge.completed {
-      color: #BDEBD0;
-      background: rgba(122, 199, 155, 0.14);
-      border: 1px solid rgba(122, 199, 155, 0.34);
+      color: #D2F6E1;
+      background: rgba(122, 199, 155, 0.16);
+      border: 1px solid rgba(122, 199, 155, 0.38);
     }
 
     .phase-badge.current {
-      color: #FFD4AD;
-      background: rgba(255, 122, 0, 0.16);
-      border: 1px solid rgba(255, 122, 0, 0.4);
+      color: #FFE0C2;
+      background: rgba(255, 122, 0, 0.2);
+      border: 1px solid rgba(255, 122, 0, 0.48);
     }
 
     .phase-badge.future {
-      color: #CBE4FA;
-      background: rgba(93, 169, 233, 0.14);
-      border: 1px solid rgba(93, 169, 233, 0.34);
+      color: #D3E9FC;
+      background: rgba(93, 169, 233, 0.16);
+      border: 1px solid rgba(93, 169, 233, 0.38);
     }
 
-    .timeline-item h3 {
-      margin: 0 0 6px;
+    .bento-body {
+      position: relative;
+      z-index: 1;
+    }
+
+    .bento-card h3 {
+      margin: 0 0 8px;
       font-family: 'Outfit', sans-serif;
-      font-size: 19px;
+      font-size: clamp(1.18rem, 1.7vw, 1.48rem);
       font-weight: 700;
-      line-height: 1.25;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
     }
 
-    .timeline-item p {
-      margin: 0 0 12px;
+    .bento-card.is-featured h3 {
+      font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    }
+
+    .bento-card p {
+      margin: 0;
       font-size: 14px;
       color: var(--text-muted);
+      max-width: 66ch;
     }
 
-    .timeline-bullets {
-      margin: 0 0 14px;
-      padding-left: 18px;
-      display: grid;
+    .bento-footer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .bento-tags {
+      display: flex;
+      flex-wrap: wrap;
       gap: 6px;
-      font-size: 13.5px;
-      color: #DCE1EB;
+    }
+
+    .bento-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #E7EBF4;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 5px 11px;
+      border-radius: 999px;
     }
 
     .safety-note {
-      margin-top: 22px;
-      padding: 18px 20px;
-      border-radius: var(--radius-lg);
-      background: rgba(122, 199, 155, 0.07);
+      margin-top: 20px;
+      padding: 18px 22px;
+      border-radius: 18px;
+      background: linear-gradient(90deg, rgba(122, 199, 155, 0.09), rgba(14, 19, 32, 0.78));
       border: 1px solid rgba(122, 199, 155, 0.28);
       font-size: 13px;
       color: var(--text-muted);
       line-height: 1.55;
+      display: flex;
+      align-items: center;
+      gap: 14px;
     }
 
     .safety-note strong {
       color: #D2F3DF;
     }
 
-    @media (max-width: 1024px) {
+    @media (max-width: 1080px) {
       .stats-row {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+      .bento-showcase {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .bento-card.span-3 {
+        grid-column: span 2;
+      }
     }
 
-    @media (max-width: 480px) {
-      .stats-row {
+    @media (max-width: 680px) {
+      .stats-row,
+      .bento-showcase {
         grid-template-columns: 1fr;
       }
-      .timeline-list {
-        padding-left: 22px;
+      .bento-card.span-2,
+      .bento-card.span-3 {
+        grid-column: span 1;
       }
-      .timeline-item::before {
-        left: -19px;
+      .timeline-filters {
+        border-radius: 18px;
+        width: 100%;
+      }
+      .bento-card {
+        padding: 20px;
+        min-height: 0;
       }
     }
 
@@ -1608,28 +1745,35 @@
     </section>
 
     <section class="history-section" id="historia-misji" aria-labelledby="history-heading">
-      <h2 class="section-title" id="history-heading">Historia, Plan Obecny i Wizja Misji (2023–2030)</h2>
-      <p class="section-sub">Retrospekcja trzech lat od założenia Radia Christian Culture, obecnie realizowane priorytety oraz bezpieczny plan rozwoju na kolejne lata.</p>
+      <div class="history-hero-bar">
+        <div>
+          <h2 class="section-title" id="history-heading">Od 2023 do <span class="gradient-gold">Wizji 2030</span></h2>
+          <p class="section-sub" style="margin-bottom:0;">Trzy lata budowania niezależnej misji Christian Culture — zrealizowane etapy, obecny kierunek i bezpieczny plan na przyszłość.</p>
+        </div>
+
+        <div class="timeline-filters" id="timelineFilters" aria-label="Filtr etapów misji">
+          <button type="button" class="filter-pill active" data-phase="all" aria-pressed="true">Wszystkie</button>
+          <button type="button" class="filter-pill" data-phase="completed" aria-pressed="false">
+            <span class="cat-dot" style="background:var(--green)"></span>Zrealizowane
+          </button>
+          <button type="button" class="filter-pill" data-phase="current" aria-pressed="false">
+            <span class="cat-dot" style="background:var(--orange)"></span>Teraz
+          </button>
+          <button type="button" class="filter-pill" data-phase="future" aria-pressed="false">
+            <span class="cat-dot" style="background:var(--blue)"></span>2027–2030
+          </button>
+        </div>
+      </div>
 
       <div class="stats-row" id="missionStatsRow"></div>
 
-      <div class="timeline-filters" id="timelineFilters" aria-label="Filtr etapów misji">
-        <button type="button" class="filter-pill active" data-phase="all" aria-pressed="true">Wszystkie etapy</button>
-        <button type="button" class="filter-pill" data-phase="completed" aria-pressed="false">
-          <span class="cat-dot" style="background:var(--green)"></span>Zrealizowane (2023–2026)
-        </button>
-        <button type="button" class="filter-pill" data-phase="current" aria-pressed="false">
-          <span class="cat-dot" style="background:var(--orange)"></span>W realizacji
-        </button>
-        <button type="button" class="filter-pill" data-phase="future" aria-pressed="false">
-          <span class="cat-dot" style="background:var(--blue)"></span>Plan przyszły (2027–2030)
-        </button>
-      </div>
-
-      <div class="timeline-list" id="missionTimelineList"></div>
+      <div class="bento-showcase" id="missionTimelineList"></div>
 
       <div class="safety-note" role="note">
-        <strong>🛡️ Bezpieczeństwo i prywatność:</strong> Ta publiczna oś czasu przedstawia wyłącznie zweryfikowane, ogólne kamienie milowe misji Christian Culture — bez danych prywatnych, kontaktów rodzinnych i wewnętrznych szczegółów operacyjnych. Ekosystem działa bez reklam, manipulacji i z poszanowaniem bezpieczeństwa dzieci oraz rodzin.
+        <div style="font-size:22px;flex-shrink:0;" aria-hidden="true">🛡️</div>
+        <div>
+          <strong>Publiczna wersja bezpieczna dla rodzin i ekosystemu:</strong> prezentujemy wyłącznie zweryfikowane kamienie milowe misji — bez danych prywatnych, kontaktów rodzinnych i spraw wewnętrznych. Bez reklam i manipulacji.
+        </div>
       </div>
     </section>
 
@@ -2191,9 +2335,11 @@
         if (!host) return;
         const stats = (calendarData && calendarData.missionStats) || [];
         host.innerHTML = stats.map(s => `
-          <div class="stat-card">
+          <div class="stat-card ${s.featured ? 'featured' : ''}">
             <strong>${escapeHtml(s.value)}</strong>
             <span>${escapeHtml(s.label)}</span>
+            ${s.sub ? `<small>${escapeHtml(s.sub)}</small>` : ''}
+            ${s.progress ? `<div class="stat-progress" aria-label="Postęp ${escapeHtml(s.progress)}%"><div class="stat-progress-fill" style="width:${Number(s.progress)}%"></div></div>` : ''}
           </div>
         `).join('');
       }
@@ -2209,22 +2355,34 @@
           return;
         }
 
-        host.innerHTML = items.map(it => `
-          <article class="timeline-item phase-${escapeHtml(it.phase)}">
-            <div class="timeline-top">
-              <span class="timeline-period">${escapeHtml(it.period)}</span>
-              <span class="phase-badge ${escapeHtml(it.phase)}">${escapeHtml(it.phaseLabel)}</span>
-            </div>
-            <h3>${escapeHtml(it.title)}</h3>
-            <p>${escapeHtml(it.summary)}</p>
-            ${Array.isArray(it.highlights) && it.highlights.length ? `
-              <ul class="timeline-bullets">
-                ${it.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join('')}
-              </ul>
-            ` : ''}
-            ${it.url ? `<a class="action-btn" href="${escapeHtml(it.url)}">${escapeHtml(it.urlLabel || 'Zobacz')} →</a>` : ''}
-          </article>
-        `).join('');
+        host.innerHTML = items.map(it => {
+          const spanClass = it.span === 3
+            ? 'span-3'
+            : (it.span === 2 ? 'span-2' : (it.featured ? 'span-3' : ''));
+          const featuredClass = it.featured ? 'is-featured' : '';
+          const btnClass = it.featured ? 'action-btn primary' : 'action-btn';
+          return `
+            <article class="bento-card timeline-item phase-${escapeHtml(it.phase)} ${featuredClass} ${spanClass}">
+              ${it.watermark ? `<div class="bento-watermark" aria-hidden="true">${escapeHtml(it.watermark)}</div>` : ''}
+              <div>
+                <div class="bento-head">
+                  <span class="timeline-period">${escapeHtml(it.period)}</span>
+                  <span class="phase-badge ${escapeHtml(it.phase)}">${escapeHtml(it.phaseLabel)}</span>
+                </div>
+                <div class="bento-body" style="margin-top:14px;">
+                  <h3>${escapeHtml(it.title)}</h3>
+                  <p>${escapeHtml(it.summary)}</p>
+                </div>
+              </div>
+              <div class="bento-footer">
+                <div class="bento-tags">
+                  ${(it.tags || []).map(t => `<span class="bento-tag">${escapeHtml(t)}</span>`).join('')}
+                </div>
+                ${it.url ? `<a class="${btnClass}" href="${escapeHtml(it.url)}">${escapeHtml(it.urlLabel || 'Otwórz')} →</a>` : ''}
+              </div>
+            </article>
+          `;
+        }).join('');
       }
 
       function renderMissionHistory() {
