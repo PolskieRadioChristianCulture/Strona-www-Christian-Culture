@@ -169,6 +169,7 @@
   };
   const commonItems = [
     ['home','Strona główna','/'], ['users','LUMINA — społeczność','/lumina'],
+    ['chat','Kluby dyskusyjne','/kluby/'],
     ['chat','LUMI Messenger','/mess'], ['news','CCN News','/news'],
     ['book','Moja Biblia','/mojabiblia'], ['book','Scrolluj Biblię','/sba'], ['study','Akademia Biblijna','/akademia'],
     ['calendar','HOLOS — planer','/holos'], ['play','Kino VOD','/vod'],
