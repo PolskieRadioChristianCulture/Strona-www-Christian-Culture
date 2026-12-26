@@ -335,8 +335,9 @@
       color: var(--text);
     }
 
-    /* PURE FULL-BLEED 16:9 HERO — ZERO OVERLAYS */
+    /* PURE FULL-BLEED 16:9 HERO — ONLY SINGLE "Dołącz do dyskusji" CTA */
     .hero-stage {
+      position: relative;
       width: 100%;
       background: #000;
       display: flex;
@@ -353,6 +354,37 @@
       aspect-ratio: 16 / 9;
       object-fit: cover;
       max-height: calc(100vh - 66px);
+    }
+
+    .hero-discuss-btn {
+      position: absolute;
+      left: 50%;
+      bottom: clamp(14px, 3vw, 30px);
+      transform: translateX(-50%);
+      z-index: 5;
+      min-height: 46px;
+      padding: 0 24px;
+      border-radius: 999px;
+      background: var(--orange);
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(13.5px, 1.2vw, 15.5px);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), 0 6px 22px rgba(255, 122, 0, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      white-space: nowrap;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .hero-discuss-btn:hover,
+    .hero-discuss-btn:focus-visible {
+      background: var(--orange-hover);
+      transform: translateX(-50%) translateY(-2px);
+      outline: 2px solid rgba(255, 255, 255, 0.65);
+      outline-offset: 2px;
     }
 
     /* Content Sections (below the fold) */
@@ -795,9 +827,10 @@
     </div>
   </div>
 
-  <!-- PURE 16:9 FULL-BLEED HERO: ZERO TEXT, ZERO OVERLAYS -->
+  <!-- PURE 16:9 FULL-BLEED HERO: ONLY STANDARD "Dołącz do dyskusji" BUTTON -->
   <section class="hero-stage" aria-label="Bohaterowie Wiary — Hiob: Kiedy tracisz wszystko. Prowadzi Wincenty Sieja. Premiera 2027, Studio Dobrego Słowa.">
     <img src="/images/wincenty-sieja/bohaterowie-wiary-hiob-2027-hero.jpg" alt="Bohaterowie Wiary — Hiob: Kiedy tracisz wszystko. Prowadzi Wincenty Sieja. Premiera 2027, Studio Dobrego Słowa" width="1920" height="1080" fetchpriority="high">
+    <a class="hero-discuss-btn" href="/Tablica" aria-label="Dołącz do dyskusji na Tablicy Christian Culture">💬 Dołącz do dyskusji</a>
   </section>
 
   <main class="container">
