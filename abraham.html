@@ -76,10 +76,10 @@ footer{max-width:1180px;margin:auto;padding:34px 20px 110px;border-top:1px solid
 .media-card{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
 .media-card h3{font-family:Cinzel,serif;font-size:1.35rem;margin:0 0 6px}
 .media-card p{color:var(--muted);margin:0 0 18px}
-.media-video{display:block;width:100%;max-width:430px;margin:auto;aspect-ratio:9/16;max-height:min(76vh,760px);object-fit:contain;background:#000;border-radius:20px;border:1px solid rgba(243,210,122,.35)}
+.media-video{display:block;width:100%;max-width:430px;margin:auto;aspect-ratio:9/16;max-height:min(76vh,760px);background:#000;border:0;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .media-audio-cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;border:1px solid rgba(243,210,122,.35);display:block;margin-bottom:18px}
-.media-audio{display:block;width:100%;height:54px}
-@media(max-width:760px){.media-card{padding:18px;border-radius:24px}.media-video{max-height:72vh}}
+.media-audio{display:block;width:100%;height:240px;border:0;border-radius:20px;background:#111;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+@media(max-width:760px){.media-card{padding:18px;border-radius:24px}.media-video{max-height:72vh}.media-audio{height:230px}}
 </style>
 </head>
 <body>
@@ -113,8 +113,8 @@ footer{max-width:1180px;margin:auto;padding:34px 20px 110px;border-top:1px solid
 <section id="posluchaj">
 <div class="kicker">Posłuchaj i zobacz</div><h2>Zostawił imperium dla jednego głosu</h2>
 <div class="media-grid">
-<article class="media-card"><h3>Zwiastun</h3><p>Jedna decyzja. Jedna droga. Jedno błogosławieństwo.</p><video class="media-video" controls playsinline preload="metadata" poster="/images/books/abraham-makieta-3d-2026-12-26.jpg" aria-label="Abraham — zwiastun: Zostawił imperium dla jednego głosu"><source src="https://drive.google.com/uc?export=download&amp;id=1YRAzbpK7KOtxz_wgQWYZ990Waagp-vjJ" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzania wideo.</video></article>
-<article class="media-card"><h3>Posłuchaj historii</h3><p>Abraham — Wbrew nadziei. Włącz i idź drogą wiary.</p><img class="media-audio-cover" src="/images/books/abraham-makieta-3d-2026-12-26.jpg" alt="ABRAHAM — Wbrew nadziei" loading="lazy"><audio class="media-audio" controls preload="metadata" aria-label="Abraham — Wbrew nadziei, nagranie audio"><source src="https://drive.google.com/uc?export=download&amp;id=1Td_s8Hf7a34kWyTevC6pX-WU2ufET__A" type="audio/mp4">Twoja przeglądarka nie obsługuje odtwarzania audio.</audio></article>
+<article class="media-card"><h3>Zwiastun</h3><p>Jedna decyzja. Jedna droga. Jedno błogosławieństwo.</p><iframe class="media-video" src="https://drive.google.com/file/d/1YRAzbpK7KOtxz_wgQWYZ990Waagp-vjJ/preview" title="Abraham — zwiastun: Zostawił imperium dla jednego głosu" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></article>
+<article class="media-card"><h3>Posłuchaj historii</h3><p>Abraham — Wbrew nadziei. Włącz i idź drogą wiary.</p><img class="media-audio-cover" src="/images/books/abraham-makieta-3d-2026-12-26.jpg" alt="ABRAHAM — Wbrew nadziei" loading="lazy"><iframe class="media-audio" src="https://drive.google.com/file/d/1Td_s8Hf7a34kWyTevC6pX-WU2ufET__A/preview" title="Abraham — Wbrew nadziei, nagranie audio" loading="lazy" allow="autoplay"></iframe></article>
 </div>
 </section>
 <section id="historia">
