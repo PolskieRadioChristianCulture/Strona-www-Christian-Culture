@@ -335,46 +335,51 @@
       color: var(--text);
     }
 
-    /* PURE FULL-BLEED 16:9 HERO — ONLY SINGLE "Dołącz do dyskusji" CTA */
+    /* 100% UNCROPPED 16:9 HERO + CLEAN "Dołącz do dyskusji" BAR BELOW */
     .hero-stage {
-      position: relative;
       width: 100%;
       background: #000;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
       border-bottom: 1px solid rgba(196, 163, 90, 0.25);
     }
 
     .hero-stage img {
       display: block;
-      width: 100%;
+      width: auto;
+      max-width: 100%;
       height: auto;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      max-height: calc(100vh - 66px);
+      max-height: calc(100vh - 180px);
+      object-fit: contain;
+      margin-inline: auto;
+    }
+
+    .hero-action-bar {
+      width: 100%;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(180deg, #000 0%, #07080D 100%);
+      border-top: 1px solid rgba(196, 163, 90, 0.14);
     }
 
     .hero-discuss-btn {
-      position: absolute;
-      left: 50%;
-      bottom: clamp(14px, 3vw, 30px);
-      transform: translateX(-50%);
-      z-index: 5;
       min-height: 46px;
-      padding: 0 24px;
+      padding: 0 26px;
       border-radius: 999px;
       background: var(--orange);
       color: #fff;
       font-family: 'Outfit', sans-serif;
-      font-size: clamp(13.5px, 1.2vw, 15.5px);
+      font-size: clamp(14px, 1.15vw, 15.5px);
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), 0 6px 22px rgba(255, 122, 0, 0.42);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 8px 26px rgba(255, 122, 0, 0.36);
+      border: 1px solid rgba(255, 255, 255, 0.18);
       white-space: nowrap;
       transition: background 0.2s ease, transform 0.2s ease;
     }
@@ -382,7 +387,7 @@
     .hero-discuss-btn:hover,
     .hero-discuss-btn:focus-visible {
       background: var(--orange-hover);
-      transform: translateX(-50%) translateY(-2px);
+      transform: translateY(-1px);
       outline: 2px solid rgba(255, 255, 255, 0.65);
       outline-offset: 2px;
     }
@@ -771,6 +776,13 @@
       .topbar-inner .btn-orange span.label-desktop {
         display: none;
       }
+      .brand-text span {
+        display: none;
+      }
+      .hero-stage img {
+        width: 100%;
+        max-height: none;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -827,10 +839,12 @@
     </div>
   </div>
 
-  <!-- PURE 16:9 FULL-BLEED HERO: ONLY STANDARD "Dołącz do dyskusji" BUTTON -->
+  <!-- 100% UNCROPPED 16:9 HERO + STANDARD "Dołącz do dyskusji" BUTTON BELOW -->
   <section class="hero-stage" aria-label="Bohaterowie Wiary — Hiob: Kiedy tracisz wszystko. Prowadzi Wincenty Sieja. Premiera 2027, Studio Dobrego Słowa.">
     <img src="/images/wincenty-sieja/bohaterowie-wiary-hiob-2027-hero.jpg" alt="Bohaterowie Wiary — Hiob: Kiedy tracisz wszystko. Prowadzi Wincenty Sieja. Premiera 2027, Studio Dobrego Słowa" width="1920" height="1080" fetchpriority="high">
-    <a class="hero-discuss-btn" href="/Tablica" aria-label="Dołącz do dyskusji na Tablicy Christian Culture">💬 Dołącz do dyskusji</a>
+    <div class="hero-action-bar">
+      <a class="hero-discuss-btn" href="/Tablica" aria-label="Dołącz do dyskusji na Tablicy Christian Culture">💬 Dołącz do dyskusji</a>
+    </div>
   </section>
 
   <main class="container">
