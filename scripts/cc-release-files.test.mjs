@@ -59,12 +59,14 @@ test('real release builder excludes private fixtures and keeps public and frozen
     fs.mkdirSync(path.dirname(destination), { recursive: true });
     fs.writeFileSync(destination, content);
   };
-  for (const file of ['build-pages-release.mjs', 'cc-release-files.mjs', 'cc-release-secret-scan.mjs',
+  for (const file of ['build-pages-release.mjs', 'km-feed.mjs', 'cc-release-files.mjs', 'cc-release-secret-scan.mjs',
     'daily-course-manifest.mjs', 'cc-page-standard.mjs', 'cc-brand-to-style.mjs', 'cc-channel-numbering.mjs', 'lumi-page.mjs', 'lumi-dashboard.mjs',
     'kurs-codzienny/straznik-lekcji.mjs', 'kurs-codzienny/lib.mjs', 'cc-release-branch-guard.mjs', 'cc-protected-pages.mjs', 'cc-image-freshness-guard.mjs', 'cc-wrangler-json-compat.mjs']) {
     put('scripts/' + file, fs.readFileSync(new URL(file, import.meta.url)));
   }
   put('data/cc-channels.json', fs.readFileSync(new URL('../data/cc-channels.json', import.meta.url)));
+  put('data/mission-calendar.json', fs.readFileSync(new URL('../data/mission-calendar.json', import.meta.url)));
+  put('kalendarz-misji/index.html', '<html><body>Kalendarz</body></html>');
   put('package.json', '{"type":"module"}');
   const html = '<html><head><title>Fixture</title><link rel="manifest" href="manifest-lumina.json"></head><body class="user-is-guest"><div id="directMessagesModal"></div></body></html>';
   for (const file of ['index.html', 'semantic-index.html', 'lumina.html', 'lumina-tablica.html']) put(file, html);
@@ -89,6 +91,11 @@ test('real release builder excludes private fixtures and keeps public and frozen
   for (const file of privatePaths) assert.equal(fs.existsSync(path.join(output, file)), false, file);
   for (const file of ['index.html', '_worker.js', 'lib/bu-voting-worker.js', 'data/cc-channels.json', 'mess.html', 'data/daily-course-push.json',
     'assets/og/milion-og-template.bin', 'services/og/milion-og-service.js', 'services/dzj/today-reflection-service.js']) assert.equal(fs.existsSync(path.join(output, file)), true, file);
+  const feed = fs.readFileSync(path.join(output, 'kalendarz-misji/plan.ics'), 'utf8');
+  assert.match(feed, /^BEGIN:VCALENDAR\r\n/);
+  assert.match(feed, /UID:szabat-poczatek-/);
+  assert.ok(feed.split('\r\n').every(line => Buffer.byteLength(line) <= 75));
+  assert.doesNotMatch(feed, /ccmc\/|PRIVATE_TEST/i);
   for (const file of frozen) assert.equal(fs.readFileSync(path.join(output, file), 'utf8'), html, file);
 });
 

@@ -3710,7 +3710,11 @@ export default {
       }
     }
 
-    const finalResp = await maybeRewriteMilionOgResponse(request, assetResp, url, decodedP, env, ctx);
+    let finalResp = await maybeRewriteMilionOgResponse(request, assetResp, url, decodedP, env, ctx);
+    if (lowerPath === '/kalendarz-misji' && finalResp.status === 200 && finalResp.headers.get('Content-Type')?.includes('text/html')) {
+      finalResp = new Response(finalResp.body, finalResp);
+      finalResp.headers.set('Permissions-Policy', 'camera=(), microphone=(self), geolocation=(self)');
+    }
     if (url.searchParams.has('q') || url.searchParams.has('query') || url.searchParams.has('in_mcr')) {
       const respWithHeader = new Response(finalResp.body, finalResp);
       respWithHeader.headers.set('X-Robots-Tag', 'noindex, follow, noarchive');

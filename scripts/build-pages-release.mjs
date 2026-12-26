@@ -142,6 +142,9 @@ for (const portal of CCN_PORTALS) {
 const courseManifest = dailyCourseManifest(tracked,file=>fs.readFileSync(path.join(ROOT,file),'utf8'));
 fs.mkdirSync(path.join(resolvedOutput,'data'),{recursive:true});
 fs.writeFileSync(path.join(resolvedOutput,'data','daily-course-push.json'),JSON.stringify(courseManifest));
+const { publicCalendar } = await import('./km-feed.mjs');
+const publicPlan = JSON.parse(fs.readFileSync(path.join(resolvedOutput, 'data/mission-calendar.json'), 'utf8'));
+fs.writeFileSync(path.join(resolvedOutput, 'kalendarz-misji/plan.ics'), publicCalendar(publicPlan));
 scanReleaseForSecrets(resolvedOutput);
 // Chronione strony (@007, L0 17.11.2026): wydanie nie może cofnąć zatwierdzonej wersji.
 enforceProtectedPages({ root: ROOT, releaseDir: resolvedOutput });
