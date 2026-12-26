@@ -275,7 +275,9 @@ export function buildV7EpisodesInventory() {
     '3_1-17': 'Ofiara Pojednania z Bydła i Trzody dla PANA',
     '4_1-35': 'Ofiara za Grzech Nieświadomy Kapłana, Zgromadzenia, Przełożonego i Ludu',
     '5_1-19': 'Ofiara za Przewinienie, Wyznanie Grzechów i Zadośćuczynienie',
-    '6_1-30': 'Prawo Całopalenia, Nieustanny Ogień na Ołtarzu i Ofiara Pokarmowa'
+    '6_1-30': 'Prawo Całopalenia, Nieustanny Ogień na Ołtarzu i Ofiara Pokarmowa',
+    '7_1-38': 'Prawo Ofiary za Przewinienie, Ofiary Pojednawczej i Zakaz Tłuszczu oraz Krwi',
+    '8_1-36': 'Poświęcenie Aarona i Jego Synów na Kapłanów PANA'
   };
 
   const items = [];
