@@ -280,8 +280,9 @@
     style.id = 'ccDiscussStyles';
     style.textContent = [
       '.cc-discuss-inline{display:flex;justify-content:flex-start;margin:18px auto;max-width:860px;padding:0 12px;font-family:Inter,system-ui,-apple-system,sans-serif;}',
-      '.cc-discuss-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid rgba(196,163,90,0.55);background:rgba(20,20,20,0.88);color:#E2CC9A;cursor:pointer;transition:background-color .15s ease,border-color .15s ease;}',
-      '.cc-discuss-trigger:hover,.cc-discuss-trigger:focus-visible{background:rgba(196,163,90,0.18);border-color:#E2CC9A;outline:2px solid #FF7A00;outline-offset:2px;}',
+      '.cc-discuss-overlay{position:absolute;right:12px;bottom:12px;z-index:20;margin:0;padding:0;font-family:Inter,system-ui,-apple-system,sans-serif;}',
+      '.cc-discuss-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:0 14px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.01em;border:1px solid rgba(196,163,90,0.7);background:rgba(12,12,12,0.82);color:#F3E7C9;cursor:pointer;backdrop-filter:blur(8px);box-shadow:0 6px 20px rgba(0,0,0,0.45);transition:background-color .15s ease,border-color .15s ease;}',
+      '.cc-discuss-trigger:hover,.cc-discuss-trigger:focus-visible{background:rgba(20,20,20,0.95);border-color:#FF7A00;color:#fff;outline:2px solid #FF7A00;outline-offset:2px;}',
       '.cc-discuss-backdrop{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.72);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px);}',
       '.cc-discuss-dialog{width:100%;max-width:520px;padding:22px;border-radius:18px;background:#161616;border:1px solid rgba(196,163,90,0.55);color:#f5f2ea;font-family:Inter,system-ui,-apple-system,sans-serif;box-shadow:0 24px 60px rgba(0,0,0,0.65);position:relative;}',
       '.cc-discuss-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:999px;border:none;background:transparent;color:#d8d1c2;font-size:22px;cursor:pointer;}',
@@ -305,8 +306,9 @@
 
   function renderTriggerHtml(opts) {
     const label = opts.label || 'Dołącz do dyskusji';
+    const cls = opts.placement === 'overlay' ? 'cc-discuss-overlay' : 'cc-discuss-inline';
     return (
-      `<div class="cc-discuss-inline">` +
+      `<div class="${cls}">` +
         `<button type="button" class="cc-discuss-trigger" aria-haspopup="dialog" data-cc-discuss-open="1">` +
           `<span aria-hidden="true">💬</span>` +
           `<span>${escapeHtml(label)}</span>` +
@@ -416,8 +418,16 @@
       club: el.getAttribute('data-cc-club') || '',
       prompt: el.getAttribute('data-cc-prompt') || '',
       quote: el.getAttribute('data-cc-quote') || '',
-      label: el.getAttribute('data-cc-label') || 'Dołącz do dyskusji'
+      label: el.getAttribute('data-cc-label') || 'Dołącz do dyskusji',
+      placement: el.getAttribute('data-cc-placement') || 'inline'
     };
+
+    if (opts.placement === 'overlay' && el.parentElement && typeof getComputedStyle === 'function') {
+      const parentPos = getComputedStyle(el.parentElement).position;
+      if (parentPos === 'static') {
+        el.parentElement.style.position = 'relative';
+      }
+    }
 
     el.innerHTML = renderTriggerHtml(opts);
     const btn = el.querySelector('[data-cc-discuss-open]');
