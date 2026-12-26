@@ -1158,7 +1158,42 @@
     }
   },
   "items": [
-    {"title":"Kalendarz Misji Premium","category":"Narzędzia i misja","url":"https://polskieradio.cc/kalendarz-misji/","description":"Harmonogram audycji, szabat według zachodu słońca, przypomnienia i historia Christian Culture 2023–2030.","tags":["kalendarz","szabat","zachód słońca","Google Calendar","przypomnienia","agenda","LIVE"],"featured":true},
+    {
+      "id": "book-izaak-2026",
+      "title": "IZAAK — Syn obietnicy (Bohaterowie wiary, Tom II — Cezary Rogowski)",
+      "description": "Drugi tom serii „Bohaterowie wiary” Cezarego Rogowskiego (93 117 słów, Prolog + 30 rozdziałów + Epilog + Posłowie A/B/C, EPUB 3.0, odnośniki BCC, audiobook wkrótce w ElevenReader — $4.99).",
+      "url": "/izaak",
+      "category": "Książki i Audiobooki",
+      "tags": [
+        "izaak",
+        "syn obietnicy",
+        "bohaterowie wiary",
+        "tom 2",
+        "tom ii",
+        "cezary rogowski",
+        "powieść",
+        "książka",
+        "elevenreader",
+        "epub",
+        "bcc"
+      ]
+    },
+    {
+      "title": "Kalendarz Misji Premium",
+      "category": "Narzędzia i misja",
+      "url": "https://polskieradio.cc/kalendarz-misji/",
+      "description": "Harmonogram audycji, szabat według zachodu słońca, przypomnienia i historia Christian Culture 2023–2030.",
+      "tags": [
+        "kalendarz",
+        "szabat",
+        "zachód słońca",
+        "Google Calendar",
+        "przypomnienia",
+        "agenda",
+        "LIVE"
+      ],
+      "featured": true
+    },
     {
       "id": "book-abraham-2026",
       "title": "ABRAHAM — Wbrew nadziei (Bohaterowie wiary, Tom I — Cezary Rogowski)",
