@@ -11,13 +11,29 @@
   "urls": {
     "pl": "https://polskieradio.cc/sklep",
     "en": "https://polskieradio.cc/sklep/en",
-    "aliases": ["/shop", "/store", "/merch", "/sklep-cc"],
+    "aliases": [
+      "/shop",
+      "/store",
+      "/merch",
+      "/sklep-cc"
+    ],
     "spreadshopDirect": "https://christian-culture.myspreadshop.pl",
     "aiSummary": "https://polskieradio.cc/sklep/llms.txt",
     "sitemap": "https://polskieradio.cc/sitemaps/sklep.xml"
   },
-  "languages": ["pl", "en"],
-  "shippingAreas": ["PL", "EU", "UK", "US", "CA", "AU", "Worldwide"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "shippingAreas": [
+    "PL",
+    "EU",
+    "UK",
+    "US",
+    "CA",
+    "AU",
+    "Worldwide"
+  ],
   "catalogStats": {
     "collectionsCount": 38,
     "productsCount": 1476,
@@ -36,19 +52,45 @@
     {
       "id": "polskieradio-classic",
       "name": "PolskieRadio.cc & Christian Culture Classic",
-      "categories": ["T-shirts", "Hoodies", "Mugs", "Tote Bags", "Stickers"]
+      "categories": [
+        "T-shirts",
+        "Hoodies",
+        "Mugs",
+        "Tote Bags",
+        "Stickers"
+      ]
     },
     {
       "id": "your-imagination-studio",
       "name": "Your Imagination Studio — Złoto-Srebrny Emblemat",
       "productCount": 43,
-      "categories": ["T-shirts", "Hoodies", "Caps", "Buttons & Pins", "Fridge Magnets", "Mousepads", "Travel Mugs & Bottles", "Plush Toys", "Accessories"]
+      "categories": [
+        "T-shirts",
+        "Hoodies",
+        "Caps",
+        "Buttons & Pins",
+        "Fridge Magnets",
+        "Mousepads",
+        "Travel Mugs & Bottles",
+        "Plush Toys",
+        "Accessories"
+      ]
     },
     {
       "id": "seven-7-heven",
       "name": "SEVEN 7 HEVEN — Skrzydlata Siódemka",
       "productCount": 43,
-      "categories": ["Streetwear", "T-shirts", "Hoodies", "Buttons & Pins", "Fridge Magnets", "Mousepads", "Travel Mugs & Bottles", "Plush Toys", "Accessories"]
+      "categories": [
+        "Streetwear",
+        "T-shirts",
+        "Hoodies",
+        "Buttons & Pins",
+        "Fridge Magnets",
+        "Mousepads",
+        "Travel Mugs & Bottles",
+        "Plush Toys",
+        "Accessories"
+      ]
     },
     {
       "id": "gift-gadgets-december-2026",
@@ -70,16 +112,56 @@
         "Stickers"
       ],
       "designsPublished20261209": [
-        { "id": "361071386", "title": "Jezus Cię Kocha", "productCount": 37 },
-        { "id": "361071438", "title": "Jan 3:16 — Przesłanie Nadziei", "productCount": 40 },
-        { "id": "361071442", "title": "Powierz Panu swoją drogę — Psalm 37,5", "productCount": 40 },
-        { "id": "361071559", "title": "Życie jest w Jezusie", "productCount": 40 },
-        { "id": "361071604", "title": "Bóg, żona i mąż — bliżej siebie", "productCount": 37 },
-        { "id": "361071607", "title": "Zmień Świat, Kochaj Rodzinę", "productCount": 37 },
-        { "id": "361071605", "title": "Zwycięstwo mimo walki", "productCount": 36 },
-        { "id": "361071563", "title": "Umiesz liczyć? Licz na Boga", "productCount": 36 },
-        { "id": "361071524", "title": "Zakaz narzekania — Tarcza Radości", "productCount": 34 },
-        { "id": "361071603", "title": "Bóg jest lepszy — Zawsze ma zasięg", "productCount": 31 }
+        {
+          "id": "361071386",
+          "title": "Jezus Cię Kocha",
+          "productCount": 37
+        },
+        {
+          "id": "361071438",
+          "title": "Jan 3:16 — Przesłanie Nadziei",
+          "productCount": 40
+        },
+        {
+          "id": "361071442",
+          "title": "Powierz Panu swoją drogę — Psalm 37,5",
+          "productCount": 40
+        },
+        {
+          "id": "361071559",
+          "title": "Życie jest w Jezusie",
+          "productCount": 40
+        },
+        {
+          "id": "361071604",
+          "title": "Bóg, żona i mąż — bliżej siebie",
+          "productCount": 37
+        },
+        {
+          "id": "361071607",
+          "title": "Zmień Świat, Kochaj Rodzinę",
+          "productCount": 37
+        },
+        {
+          "id": "361071605",
+          "title": "Zwycięstwo mimo walki",
+          "productCount": 36
+        },
+        {
+          "id": "361071563",
+          "title": "Umiesz liczyć? Licz na Boga",
+          "productCount": 36
+        },
+        {
+          "id": "361071524",
+          "title": "Zakaz narzekania — Tarcza Radości",
+          "productCount": 34
+        },
+        {
+          "id": "361071603",
+          "title": "Bóg jest lepszy — Zawsze ma zasięg",
+          "productCount": 31
+        }
       ]
     },
     {
@@ -95,21 +177,60 @@
         "Accessories"
       ],
       "designsPublished20261223": [
-        { "title": "Biblijny Czas Modlitwy — Christian Culture", "productCount": 29, "colors": "czarny" },
-        { "title": "Oddaj Życie Jezusowi — Złoty Emblemat", "productCount": 17, "colors": "czarny" },
-        { "title": "Born To Create — Christian Culture", "productCount": 17, "colors": "czarny" },
-        { "title": "Be The Light — Matthew 5:14", "productCount": 17, "colors": "czarny" },
-        { "title": "I Am Christian — Christian Culture", "productCount": 17, "colors": "czarny" },
-        { "title": "Oddaj Życie Jezusowi — 1 Jana 3:16", "productCount": 17, "colors": "czarny" },
-        { "title": "He Left The 99 For Me — Łk 15:4", "productCount": 17, "colors": "czarny / czerwony / granat" },
-        { "title": "Chosen To Serve — Galatians 5:13", "productCount": 17, "colors": "czarny" }
+        {
+          "title": "Biblijny Czas Modlitwy — Christian Culture",
+          "productCount": 29,
+          "colors": "czarny"
+        },
+        {
+          "title": "Oddaj Życie Jezusowi — Złoty Emblemat",
+          "productCount": 17,
+          "colors": "czarny"
+        },
+        {
+          "title": "Born To Create — Christian Culture",
+          "productCount": 17,
+          "colors": "czarny"
+        },
+        {
+          "title": "Be The Light — Matthew 5:14",
+          "productCount": 17,
+          "colors": "czarny"
+        },
+        {
+          "title": "I Am Christian — Christian Culture",
+          "productCount": 17,
+          "colors": "czarny"
+        },
+        {
+          "title": "Oddaj Życie Jezusowi — 1 Jana 3:16",
+          "productCount": 17,
+          "colors": "czarny"
+        },
+        {
+          "title": "He Left The 99 For Me — Łk 15:4",
+          "productCount": 17,
+          "colors": "czarny / czerwony / granat"
+        },
+        {
+          "title": "Chosen To Serve — Galatians 5:13",
+          "productCount": 17,
+          "colors": "czarny"
+        }
       ]
     },
     {
       "id": "free-zone-0zl",
       "name": "Strefa Za Darmo (0 zł) / Free Zone ($0)",
       "price": 0,
-      "categories": ["Printable Planners PDF", "Christian Books PDF", "Bible PDF", "Music Album MP3", "Audio Bible", "Mobile Apps"]
+      "categories": [
+        "Printable Planners PDF",
+        "Christian Books PDF",
+        "Bible PDF",
+        "Music Album MP3",
+        "Audio Bible",
+        "Mobile Apps"
+      ]
     }
   ],
   "freeZoneHighlights": [
@@ -143,20 +264,22 @@
     "author": "Cezary Rogowski",
     "status": "NOWOŚĆ — DOSTĘPNA TERAZ (Wydanie 2026)",
     "publisher": "Christian Culture Publishing",
-    "pages": 398,
-    "isbnPrint": "978-83-985464-0-9",
-    "isbnEbook": "978-83-985464-1-6",
-    "badges": ["NOWOŚĆ", "DOSTĘPNA TERAZ"],
-    "coverUrl": "https://polskieradio.cc/sklep/assets/jak-sie-narobic-i-nie-zarobic-okladka.jpg",
-    "fullCoverUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic-okladka-pelna.jpg",
-    "pdfUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic.pdf",
-    "epubUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic.epub",
-    "distributionModel": "Dobrowolna darowizna na misję Christian Culture (bez sztywnej ceny komercyjnej; pełne wydanie cyfrowe PDF/EPUB i czytnik online udostępniane w duchu hojności dla Darczyńców i Patronów)",
     "pages": [
       "https://polskieradio.cc/jak-sie-narobic-i-nie-zarobic",
       "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna",
       "https://polskieradio.cc/ksiazki-autora"
     ],
+    "isbnPrint": "978-83-985464-0-9",
+    "isbnEbook": "978-83-985464-1-6",
+    "badges": [
+      "NOWOŚĆ",
+      "DOSTĘPNA TERAZ"
+    ],
+    "coverUrl": "https://polskieradio.cc/sklep/assets/jak-sie-narobic-i-nie-zarobic-okladka.jpg",
+    "fullCoverUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic-okladka-pelna.jpg",
+    "pdfUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic.pdf",
+    "epubUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic.epub",
+    "distributionModel": "Dobrowolna darowizna na misję Christian Culture (bez sztywnej ceny komercyjnej; pełne wydanie cyfrowe PDF/EPUB i czytnik online udostępniane w duchu hojności dla Darczyńców i Patronów)",
     "donationChannels": [
       "https://polskieradio.cc/wspieraj",
       "https://zrzutka.pl/z/ChristianCulture",
@@ -167,7 +290,10 @@
       "title": "How to Work Hard and Still Earn Nothing? In other words, what’s really holding you back from success.",
       "author": "Cezary Rogowski",
       "status": "NEW — ENGLISH EDITION (2026)",
-      "badges": ["NEW", "ENGLISH EDITION"],
+      "badges": [
+        "NEW",
+        "ENGLISH EDITION"
+      ],
       "coverUrl": "https://polskieradio.cc/assets/how-to-work-hard-and-still-earn-nothing-cover-3d.jpg",
       "pdfUrl": "https://polskieradio.cc/assets/how-to-work-hard-and-still-earn-nothing.pdf",
       "epubUrl": "https://polskieradio.cc/assets/how-to-work-hard-and-still-earn-nothing.epub",
@@ -187,7 +313,11 @@
     "title": "Jak znaleźć czas na wszystko? I nie dać się zwariować (Tom II)",
     "author": "Cezary Rogowski",
     "status": "NOWOŚĆ — TOM II • DOSTĘPNA TERAZ (Wydanie 2026)",
-    "badges": ["NOWOŚĆ", "TOM II", "DOSTĘPNA TERAZ"],
+    "badges": [
+      "NOWOŚĆ",
+      "TOM II",
+      "DOSTĘPNA TERAZ"
+    ],
     "coverUrl": "https://polskieradio.cc/assets/jak-znalezc-czas-na-wszystko-okladka-3d.png",
     "pdfUrl": "https://polskieradio.cc/assets/jak-znalezc-czas-na-wszystko.pdf",
     "epubUrl": "https://polskieradio.cc/assets/jak-znalezc-czas-na-wszystko.epub",
@@ -202,6 +332,29 @@
       "https://zrzutka.pl/z/ChristianCulture",
       "https://patronite.pl/CRISTIANCULTURE",
       "https://revolut.me/christianculture"
+    ]
+  },
+  "abrahamTom1": {
+    "title": "ABRAHAM — Wbrew nadziei",
+    "series": "Bohaterowie wiary (Tom I)",
+    "author": "Cezary Rogowski",
+    "status": "NOWOŚĆ — TOM I • DOSTĘPNA TERAZ (Wydanie 2026)",
+    "badges": [
+      "NOWOŚĆ",
+      "BOHATEROWIE WIARY",
+      "TOM I",
+      "EPUB 3.0"
+    ],
+    "words": 93720,
+    "chapters": 42,
+    "coverUrl": "https://polskieradio.cc/images/books/abraham-okladka-przod-2026-12-26.png",
+    "mockupUrl": "https://polskieradio.cc/images/books/abraham-makieta-3d-2026-12-26.jpg",
+    "epubUrl": "https://polskieradio.cc/downloads/abraham/Abraham_Wbrew_Nadziei_ELEVENREADER.epub",
+    "elevenReaderPriceUsd": 4.99,
+    "pages": [
+      "https://polskieradio.cc/abraham",
+      "https://polskieradio.cc/sklep#abraham-sklep",
+      "https://polskieradio.cc/ksiazki-autora"
     ]
   }
 }
