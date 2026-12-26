@@ -9,6 +9,21 @@ const OUT_ROOT = path.join(ROOT, 'biblia-christian-culture');
 const ORIGIN = 'https://polskieradio.cc';
 const CANON_BASE = `${ORIGIN}/biblia-christian-culture`;
 
+const PUBLIC_SLUG_BY_BOOK_ID = {
+  GEN: '1-mojzeszowa',
+  EXO: '2-mojzeszowa',
+  LEV: '3-mojzeszowa',
+  NUM: '4-mojzeszowa',
+  DEU: '5-mojzeszowa',
+  ACT: 'dzieje-apostolskie',
+  GAL: 'galatow',
+  REV: 'objawienie',
+};
+
+function getPublicSlug(book) {
+  return (book && PUBLIC_SLUG_BY_BOOK_ID[book.bookId]) || (book && book.slug) || '';
+}
+
 function getChapterStatusLabel(ch) {
   if (ch && ch.status === 'published' && ch.reviewStatus === 'verified') {
     return 'Wydanie po niezależnej recenzji';
@@ -219,9 +234,10 @@ function renderPlannedCatalogDisclosure(booksCatalog, publishedBookIds = new Set
 function renderBookDrawer({ booksCatalog, publishedBooks = [] }) {
   const publishedBookIds = new Set(publishedBooks.map((pb) => pb.book.bookId));
   const booksHtml = publishedBooks.map(({ book, chapters: bookChapters, firstChapter }) => {
+    const pubSlug = getPublicSlug(book);
     const fullName = getBookFullName(book, firstChapter);
     const maxReady = bookChapters.length ? Math.max(...bookChapters.map((c) => c.chapter)) : 0;
-    const rows = bookChapters.map((c) => `      <a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
+    const rows = bookChapters.map((c) => `      <a class="bcc-toc-row" href="/biblia-christian-culture/${esc(pubSlug)}/${c.chapter}/">
         <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
         <span class="bcc-toc-meta">1–${c.verses.length} →</span>
       </a>`).join('\n');
@@ -232,7 +248,7 @@ function renderBookDrawer({ booksCatalog, publishedBooks = [] }) {
     for (let i = maxReady + 1; i <= book.chapterCount; i++) {
       upcomingCh.push(`<span>${unitSingle} ${i}</span>`);
     }
-    return `      <p class="bcc-status-note" style="margin:14px 0 8px;"><strong><a href="/biblia-christian-culture/${esc(book.slug)}/">${esc(fullName)}</a></strong> (${bookChapters.length}/${book.chapterCount} ${unitPlural})</p>
+    return `      <p class="bcc-status-note" style="margin:14px 0 8px;"><strong><a href="/biblia-christian-culture/${esc(pubSlug)}/">${esc(fullName)}</a></strong> (${bookChapters.length}/${book.chapterCount} ${unitPlural})</p>
 ${rows}${upcomingCh.length ? `
       <details class="bcc-toc-disclosure">
         <summary>Pozostałe ${isPsalms ? 'psalmy' : 'rozdziały'} (${maxReady + 1}–${book.chapterCount}) w przygotowaniu</summary>
@@ -586,10 +602,11 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
     chapters.map((c) => ({ book, c, fullName: getBookFullName(book, firstChapter) }))
   );
   const tocRowsHtml = publishedBooks.map(({ book, chapters, firstChapter }) => {
+    const pubSlug = getPublicSlug(book);
     const fullName = getBookFullName(book, firstChapter);
     const isPsalms = book.bookId === 'PSA';
     const unitMeta = isPsalms ? 'psalmów' : 'rozdz.';
-    const introRow = `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/">
+    const introRow = `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(pubSlug)}/">
         <strong>${esc(fullName)} — Spis księgi</strong>
         <span class="bcc-toc-meta">${chapters.length}/${book.chapterCount} ${unitMeta} →</span>
       </a>`;
@@ -597,11 +614,11 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
       const highlightNums = [1, 23, 51, chapters[chapters.length - 1].chapter].filter((n, idx, arr) => arr.indexOf(n) === idx && chapters.some((c) => c.chapter === n));
       const highlightRows = highlightNums
         .map((n) => chapters.find((c) => c.chapter === n))
-        .map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
+        .map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(pubSlug)}/${c.chapter}/">
         <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Psalm ${c.chapter}`)}</strong>
         <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
       </a>`).join('\n      ');
-      const allLinks = chapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
+      const allLinks = chapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(pubSlug)}/${c.chapter}/">
         <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Psalm ${c.chapter}`)}</strong>
         <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
       </a>`).join('\n        ');
@@ -612,7 +629,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
         </div>
       </details>`;
     }
-    const chRows = chapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
+    const chRows = chapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(pubSlug)}/${c.chapter}/">
         <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
         <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
       </a>`).join('\n      ');
@@ -628,7 +645,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
         '@type': 'CreativeWork',
         name: 'Biblia Christian Culture (BCC)',
         alternateName: 'List miłości. Słowo prawdy. Wezwanie do życia.',
-        description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych (WLC / OSHB oraz SBLGNT / STEPBible) — Księga Psalmów 1–${psaMax}, Ewangelia według Jana 1–21 i Pierwszy List Jana 1–5.`,
+        description: `${heroSentence} Kompletny przekład wszystkich 66 ksiąg Pisma Świętego (1 189 rozdziałów) z języków oryginalnych (WLC / OSHB oraz SBLGNT / STEPBible) — Stary i Nowy Testament.`,
         inLanguage: 'pl',
         isAccessibleForFree: true,
         url: `${CANON_BASE}/`,
@@ -637,7 +654,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
           '@type': 'Chapter',
           name: `${fullName} — ${c.chapterTitle || `Rozdział ${c.chapter}`}`,
           position: c.chapter,
-          url: `${CANON_BASE}/${book.slug}/${c.chapter}/`
+          url: `${CANON_BASE}/${getPublicSlug(book)}/${c.chapter}/`
         }))
       },
       makeBccFaqJsonLd()
