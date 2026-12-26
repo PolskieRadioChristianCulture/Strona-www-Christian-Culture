@@ -37,26 +37,34 @@ test('CCDiscuss routes each content type to the right club', () => {
   assert.equal(CCDiscuss.getClubForType('news', 'cc-women').slug, 'cc-women');
 });
 
-test('CCDiscuss escapes HTML and rejects unsafe URLs', () => {
-  assert.equal(CCDiscuss.safeUrl('javascript:alert(1)'), '');
-  assert.equal(CCDiscuss.safeUrl('https://polskieradio.cc/news/test'), 'https://polskieradio.cc/news/test');
-  const html = CCDiscuss.renderCardHtml({
-    key: 'news:test',
+test('CCDiscuss renders a single small button and gates dialog behind login', () => {
+  const trigger = CCDiscuss.renderTriggerHtml({ key: 'news:test' });
+  assert.ok(trigger.includes('Dołącz do dyskusji'));
+  assert.ok(!trigger.includes('cc-discuss-dialog'));
+
+  const guestDialog = CCDiscuss.renderDialogHtml({ key: 'news:test', title: '<script>alert(1)</script>' }, false);
+  assert.ok(guestDialog.includes('Zaloguj się, aby kontynuować'));
+  assert.ok(guestDialog.includes('Zaloguj się (CC ID)'));
+  assert.ok(!guestDialog.includes('/Tablica?'));
+
+  const memberDialog = CCDiscuss.renderDialogHtml({
+    key: 'book:u-boku-diabla',
     title: '<script>alert(1)</script>',
     quote: 'A "quote" & <tag>',
     url: 'javascript:alert(1)'
-  });
-  assert.ok(!html.includes('<script>'));
-  assert.ok(!html.includes('javascript:alert'));
-  assert.ok(html.includes('&lt;script&gt;'));
-  assert.ok(html.includes('data-cc-discuss') === false);
-  assert.ok(html.includes('/kluby/?club=tablica'));
+  }, true);
+  assert.ok(memberDialog.includes('Przejdź do klubu'));
+  assert.ok(memberDialog.includes('/kluby/?club=klub-ksiazki'));
+  assert.ok(!memberDialog.includes('<script>'));
+  assert.ok(!memberDialog.includes('javascript:alert'));
+  assert.ok(memberDialog.includes('&lt;script&gt;'));
 });
 
-test('/kluby hub page exists with GA4, canonical, and zero fake member counts', () => {
+test('/kluby hub page enforces login gate with GA4, canonical, and zero fake member counts', () => {
   const html = fs.readFileSync(path.resolve('kluby/index.html'), 'utf8');
   assert.ok(html.includes('G-Y4EFTVBPE3'));
   assert.ok(html.includes('https://polskieradio.cc/kluby/'));
+  assert.ok(html.includes('Zaloguj się, aby kontynuować'));
   assert.ok(html.includes('/components/cc-discuss.js'));
   assert.ok(!/membersCount\s*[:=]/.test(html));
   assert.ok(html.includes('#FF7A00'));

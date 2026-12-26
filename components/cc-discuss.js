@@ -1,18 +1,16 @@
 /**
  * Christian Culture — Uniwersalny moduł dyskusji kontekstowych (@kluby / cc-discuss.js)
  *
- * Użycie na dowolnej stronie (artykuł /news, książka, werset, piosenka, film VOD, lekcja):
- *   <div data-cc-discuss="news:kolejka-po-raka-i-cukrzyce"
- *        data-cc-title="Kolejka po raka i cukrzycę"
- *        data-cc-prompt="Jak według Ciebie mądrze łączyć profilaktykę, medycynę i pokój serca?"
- *        data-cc-quote=""></div>
- *   <script src="/components/cc-discuss.js" defer></script>
+ * Wzorzec zatwierdzony przez Prezesa Christian Culture (2026-12-26):
+ *  - Pod produktem/artykułem/książką/wersetem/piosenką pojawia się WYŁĄCZNIE jeden mały przycisk „Dołącz do dyskusji”.
+ *  - Kluby dyskusyjne są dostępne TYLKO dla zalogowanych użytkowników (CC ID).
+ *  - Dopiero po kliknięciu otwiera się panel:
+ *      • niezalogowany → „Zaloguj się, aby kontynuować”
+ *      • zalogowany    → karta tematu z wejściem do odpowiedniego klubu (/kluby) i na Tablicę (/Tablica).
  *
- * Zasady:
- *  - ZERO fikcyjnych komentarzy i ZERO sztucznych liczników.
- *  - Jedno kanoniczne ID tematu (<typ>:<slug>) łączy stronę z klubem na /kluby i Tablicą (/Tablica).
- *  - Dostępność: min. 44px dotyk, ARIA, prefers-reduced-motion, pełne escapowanie HTML (brak XSS).
- *  - Paleta EkoCC: akcent Champagne Gold (#C4A35A), główny przycisk akcji #FF7A00.
+ * Użycie:
+ *   <div data-cc-discuss="news:slug" data-cc-title="Tytuł" data-cc-url="/news/slug" data-cc-prompt="..."></div>
+ *   <script src="/components/cc-discuss.js" defer></script>
  */
 (function (root, factory) {
   const api = factory();
@@ -241,59 +239,169 @@
     return '/Tablica?' + params.toString();
   }
 
+  function buildLoginUrl(nextUrl) {
+    const target = safeUrl(nextUrl) || '/kluby/';
+    return '/lumina?next=' + encodeURIComponent(target);
+  }
+
+  function isUserLoggedIn(win) {
+    const w = win || (typeof window !== 'undefined' ? window : null);
+    if (!w) return false;
+    try {
+      if (w.ccGlobalAuth && typeof w.ccGlobalAuth.isLoggedIn === 'function') {
+        return !!w.ccGlobalAuth.isLoggedIn();
+      }
+      if (w.ccGlobalAuth && w.ccGlobalAuth.currentUser) {
+        return true;
+      }
+      if (w.firebase && typeof w.firebase.auth === 'function') {
+        const auth = w.firebase.auth();
+        if (auth && auth.currentUser) return true;
+      }
+      if (w.luminaUser && w.luminaUser.uid) {
+        return true;
+      }
+      if (w.localStorage) {
+        const raw = w.localStorage.getItem('cc_auth_user') || w.localStorage.getItem('lumina_current_user');
+        if (raw && raw !== 'null' && raw !== 'false') {
+          const parsed = JSON.parse(raw);
+          if (parsed && (parsed.uid || parsed.email || parsed.id)) return true;
+        }
+      }
+    } catch (_) {
+      return false;
+    }
+    return false;
+  }
+
   function injectStyles() {
     if (typeof document === 'undefined' || document.getElementById('ccDiscussStyles')) return;
     const style = document.createElement('style');
     style.id = 'ccDiscussStyles';
     style.textContent = [
-      '.cc-discuss-card{margin:28px auto;max-width:860px;padding:20px 22px;border-radius:16px;background:rgba(20,20,20,0.92);border:1px solid rgba(196,163,90,0.42);color:#f5f2ea;font-family:Inter,system-ui,-apple-system,sans-serif;box-sizing:border-box;}',
-      '.cc-discuss-card *{box-sizing:border-box;}',
-      '.cc-discuss-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:#e2cc9a;}',
+      '.cc-discuss-inline{display:flex;justify-content:flex-start;margin:18px auto;max-width:860px;padding:0 12px;font-family:Inter,system-ui,-apple-system,sans-serif;}',
+      '.cc-discuss-trigger{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:700;border:1px solid rgba(196,163,90,0.55);background:rgba(20,20,20,0.88);color:#E2CC9A;cursor:pointer;transition:background-color .15s ease,border-color .15s ease;}',
+      '.cc-discuss-trigger:hover,.cc-discuss-trigger:focus-visible{background:rgba(196,163,90,0.18);border-color:#E2CC9A;outline:2px solid #FF7A00;outline-offset:2px;}',
+      '.cc-discuss-backdrop{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.72);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px);}',
+      '.cc-discuss-dialog{width:100%;max-width:520px;padding:22px;border-radius:18px;background:#161616;border:1px solid rgba(196,163,90,0.55);color:#f5f2ea;font-family:Inter,system-ui,-apple-system,sans-serif;box-shadow:0 24px 60px rgba(0,0,0,0.65);position:relative;}',
+      '.cc-discuss-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:999px;border:none;background:transparent;color:#d8d1c2;font-size:22px;cursor:pointer;}',
+      '.cc-discuss-close:hover,.cc-discuss-close:focus-visible{background:rgba(255,255,255,0.08);color:#fff;}',
+      '.cc-discuss-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 40px 10px 0;font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:#e2cc9a;}',
       '.cc-discuss-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid rgba(196,163,90,0.45);background:rgba(196,163,90,0.12);font-weight:600;}',
-      '.cc-discuss-title{margin:0 0 8px;font-size:19px;line-height:1.3;font-weight:700;color:#ffffff;}',
-      '.cc-discuss-prompt{margin:0 0 14px;font-size:15px;line-height:1.55;color:#dfd9cb;}',
+      '.cc-discuss-title{margin:0 0 8px;font-size:20px;line-height:1.25;font-weight:700;color:#ffffff;}',
+      '.cc-discuss-prompt{margin:0 0 16px;font-size:15px;line-height:1.55;color:#dfd9cb;}',
       '.cc-discuss-quote{margin:0 0 14px;padding:10px 14px;border-left:3px solid #C4A35A;background:rgba(255,255,255,0.04);font-style:italic;color:#f3ebd8;font-size:14px;line-height:1.5;}',
       '.cc-discuss-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}',
-      '.cc-discuss-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .16s ease,background-color .16s ease;}',
+      '.cc-discuss-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background-color .15s ease;}',
       '.cc-discuss-btn-primary{background:#FF7A00;color:#111111;}',
-      '.cc-discuss-btn-primary:hover,.cc-discuss-btn-primary:focus-visible{background:#FF8C33;outline:2px solid #E2CC9A;outline-offset:2px;}',
+      '.cc-discuss-btn-primary:hover,.cc-discuss-btn-primary:focus-visible{background:#FF8C33;}',
       '.cc-discuss-btn-secondary{background:transparent;color:#E2CC9A;border-color:rgba(196,163,90,0.6);}',
-      '.cc-discuss-btn-secondary:hover,.cc-discuss-btn-secondary:focus-visible{background:rgba(196,163,90,0.14);outline:2px solid #E2CC9A;outline-offset:2px;}',
-      '.cc-discuss-note{margin:12px 0 0;font-size:12px;color:#b8b1a3;}',
-      '@media (prefers-reduced-motion: reduce){.cc-discuss-btn{transition:none;}}',
-      '@media (max-width:600px){.cc-discuss-card{padding:16px;margin:20px 12px;}.cc-discuss-btn{width:100%;}}'
+      '.cc-discuss-btn-secondary:hover,.cc-discuss-btn-secondary:focus-visible{background:rgba(196,163,90,0.14);}',
+      '@media (prefers-reduced-motion: reduce){.cc-discuss-trigger,.cc-discuss-btn{transition:none;}}',
+      '@media (max-width:520px){.cc-discuss-btn{width:100%;}}'
     ].join('');
     document.head.appendChild(style);
   }
 
-  function renderCardHtml(opts) {
+  function renderTriggerHtml(opts) {
+    const label = opts.label || 'Dołącz do dyskusji';
+    return (
+      `<div class="cc-discuss-inline">` +
+        `<button type="button" class="cc-discuss-trigger" aria-haspopup="dialog" data-cc-discuss-open="1">` +
+          `<span aria-hidden="true">💬</span>` +
+          `<span>${escapeHtml(label)}</span>` +
+        `</button>` +
+      `</div>`
+    );
+  }
+
+  function renderDialogHtml(opts, loggedIn) {
     const parsed = parseKey(opts.key);
     const club = getClubForType(parsed.type, opts.club);
-    const title = opts.title || 'Porozmawiaj o tym w społeczności';
-    const prompt = opts.prompt || club.defaultPrompt;
+    const title = opts.title || 'Dyskusja';
     const typeLabel = getTypeLabel(parsed.type);
     const clubHref = buildClubUrl(opts);
+
+    if (!loggedIn) {
+      const loginHref = buildLoginUrl(clubHref);
+      return (
+        `<div class="cc-discuss-dialog" role="dialog" aria-modal="true" aria-labelledby="ccDiscussDialogTitle">` +
+          `<button type="button" class="cc-discuss-close" aria-label="Zamknij" data-cc-discuss-close="1">×</button>` +
+          `<div class="cc-discuss-meta">` +
+            `<span class="cc-discuss-badge">${escapeHtml(club.icon)} ${escapeHtml(club.name)}</span>` +
+            `<span>• ${escapeHtml(typeLabel)}</span>` +
+          `</div>` +
+          `<h3 id="ccDiscussDialogTitle" class="cc-discuss-title">Zaloguj się, aby kontynuować</h3>` +
+          `<p class="cc-discuss-prompt">Kluby dyskusyjne Christian Culture są dostępne wyłącznie dla zalogowanych użytkowników z kontem CC ID.</p>` +
+          `<div class="cc-discuss-actions">` +
+            `<a class="cc-discuss-btn cc-discuss-btn-primary" href="${escapeHtml(loginHref)}" data-cc-discuss-login="1">Zaloguj się (CC ID)</a>` +
+            `<button type="button" class="cc-discuss-btn cc-discuss-btn-secondary" data-cc-discuss-close="1">Zamknij</button>` +
+          `</div>` +
+        `</div>`
+      );
+    }
+
+    const prompt = opts.prompt || club.defaultPrompt;
     const tablicaHref = buildTablicaUrl(opts);
     const quoteHtml = opts.quote
       ? `<blockquote class="cc-discuss-quote">„${escapeHtml(opts.quote)}”</blockquote>`
       : '';
 
     return (
-      `<section class="cc-discuss-card" aria-label="Dyskusja: ${escapeHtml(title)}">` +
+      `<div class="cc-discuss-dialog" role="dialog" aria-modal="true" aria-labelledby="ccDiscussDialogTitle">` +
+        `<button type="button" class="cc-discuss-close" aria-label="Zamknij" data-cc-discuss-close="1">×</button>` +
         `<div class="cc-discuss-meta">` +
           `<span class="cc-discuss-badge">${escapeHtml(club.icon)} ${escapeHtml(club.name)}</span>` +
           `<span>• ${escapeHtml(typeLabel)}</span>` +
         `</div>` +
-        `<h3 class="cc-discuss-title">Porozmawiaj o tym</h3>` +
+        `<h3 id="ccDiscussDialogTitle" class="cc-discuss-title">${escapeHtml(title)}</h3>` +
         quoteHtml +
         `<p class="cc-discuss-prompt">${escapeHtml(prompt)}</p>` +
         `<div class="cc-discuss-actions">` +
-          `<a class="cc-discuss-btn cc-discuss-btn-primary" href="${escapeHtml(clubHref)}">💬 Dołącz do dyskusji</a>` +
+          `<a class="cc-discuss-btn cc-discuss-btn-primary" href="${escapeHtml(clubHref)}">💬 Przejdź do klubu</a>` +
           `<a class="cc-discuss-btn cc-discuss-btn-secondary" href="${escapeHtml(tablicaHref)}">Otwórz na Tablicy →</a>` +
         `</div>` +
-        `<p class="cc-discuss-note">Czytanie jest otwarte dla każdego. Dodawanie wpisów w klubach i na Tablicy odbywa się z kontem CC ID w moderowanej społeczności Christian Culture.</p>` +
-      `</section>`
+      `</div>`
     );
+  }
+
+  function closeModal() {
+    if (typeof document === 'undefined') return;
+    const existing = document.getElementById('ccDiscussBackdrop');
+    if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
+  }
+
+  function openModal(opts) {
+    if (typeof document === 'undefined') return null;
+    injectStyles();
+    closeModal();
+    const loggedIn = typeof opts.loggedIn === 'boolean' ? opts.loggedIn : isUserLoggedIn();
+    const backdrop = document.createElement('div');
+    backdrop.id = 'ccDiscussBackdrop';
+    backdrop.className = 'cc-discuss-backdrop';
+    backdrop.innerHTML = renderDialogHtml(opts, loggedIn);
+
+    backdrop.addEventListener('click', (ev) => {
+      if (ev.target === backdrop || ev.target.closest('[data-cc-discuss-close]')) {
+        closeModal();
+        return;
+      }
+      if (ev.target.closest('[data-cc-discuss-login]') && typeof window !== 'undefined' && window.ccGlobalAuth && typeof window.ccGlobalAuth.openLoginModal === 'function') {
+        ev.preventDefault();
+        closeModal();
+        window.ccGlobalAuth.openLoginModal();
+      }
+    });
+
+    const onKey = (ev) => {
+      if (ev.key === 'Escape') {
+        closeModal();
+        document.removeEventListener('keydown', onKey);
+      }
+    };
+    document.addEventListener('keydown', onKey);
+    document.body.appendChild(backdrop);
+    return backdrop;
   }
 
   function mountElement(el) {
@@ -301,13 +409,21 @@
     const key = el.getAttribute('data-cc-discuss');
     if (!key) return false;
     injectStyles();
-    const title = el.getAttribute('data-cc-title') || (typeof document !== 'undefined' ? document.title : '');
-    const url = el.getAttribute('data-cc-url') || (typeof location !== 'undefined' ? location.href : '');
-    const club = el.getAttribute('data-cc-club') || '';
-    const prompt = el.getAttribute('data-cc-prompt') || '';
-    const quote = el.getAttribute('data-cc-quote') || '';
+    const opts = {
+      key,
+      title: el.getAttribute('data-cc-title') || (typeof document !== 'undefined' ? document.title : ''),
+      url: el.getAttribute('data-cc-url') || (typeof location !== 'undefined' ? location.href : ''),
+      club: el.getAttribute('data-cc-club') || '',
+      prompt: el.getAttribute('data-cc-prompt') || '',
+      quote: el.getAttribute('data-cc-quote') || '',
+      label: el.getAttribute('data-cc-label') || 'Dołącz do dyskusji'
+    };
 
-    el.innerHTML = renderCardHtml({ key, title, url, club, prompt, quote });
+    el.innerHTML = renderTriggerHtml(opts);
+    const btn = el.querySelector('[data-cc-discuss-open]');
+    if (btn) {
+      btn.addEventListener('click', () => openModal(opts));
+    }
     el.dataset.ccDiscussMounted = '1';
     return true;
   }
@@ -333,7 +449,12 @@
     getTypeLabel,
     buildClubUrl,
     buildTablicaUrl,
-    renderCardHtml,
+    buildLoginUrl,
+    isUserLoggedIn,
+    renderTriggerHtml,
+    renderDialogHtml,
+    openModal,
+    closeModal,
     mountElement,
     mountAll
   };

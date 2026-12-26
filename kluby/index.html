@@ -229,6 +229,16 @@
       </div>
     </section>
 
+    <section id="authGate" class="topic-spotlight" aria-live="polite" style="display:none;">
+      <span class="eyebrow">🔒 Tylko dla zalogowanych użytkowników</span>
+      <h2 style="margin:12px 0 6px;font-size:24px;">Zaloguj się, aby kontynuować</h2>
+      <p style="margin:0 0 16px;color:#dfd9cb;">Kluby dyskusyjne Christian Culture są dostępne wyłącznie dla zalogowanych członków społeczności (CC ID).</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/lumina?next=%2Fkluby%2F" id="authGateLoginBtn">Zaloguj się (CC ID)</a>
+        <a class="btn btn-outline" href="/">← Wróć na stronę główną</a>
+      </div>
+    </section>
+
     <section id="topicSpotlight" class="topic-spotlight" aria-live="polite"></section>
 
     <section id="lista-klubow">
@@ -271,6 +281,16 @@
       var api = window.CCDiscuss;
       if (!api) return;
 
+      var loggedIn = api.isUserLoggedIn(window);
+      var authGate = document.getElementById('authGate');
+      var authLoginBtn = document.getElementById('authGateLoginBtn');
+      if (authGate && !loggedIn) {
+        if (authLoginBtn) {
+          authLoginBtn.setAttribute('href', api.buildLoginUrl(window.location.pathname + window.location.search));
+        }
+        authGate.style.display = 'block';
+      }
+
       var params = new URLSearchParams(window.location.search);
       var requestedClub = params.get('club') || '';
       var requestedTopic = params.get('topic') || '';
@@ -279,7 +299,7 @@
       var requestedQuote = params.get('quote') || '';
 
       var spotlight = document.getElementById('topicSpotlight');
-      if (requestedTopic && spotlight) {
+      if (loggedIn && requestedTopic && spotlight) {
         var parsed = api.parseKey(requestedTopic);
         var club = api.getClubForType(parsed.type, requestedClub);
         var typeLabel = api.getTypeLabel(parsed.type);
@@ -313,9 +333,11 @@
       if (grid) {
         grid.innerHTML = api.CLUBS.map(function (c) {
           var isHighlight = requestedClub && c.slug === requestedClub;
-          var href = c.slug === 'tablica'
+          var targetHref = c.slug === 'tablica'
             ? '/Tablica'
             : '/lumina?group=' + encodeURIComponent(c.groupId);
+          var href = loggedIn ? targetHref : api.buildLoginUrl(targetHref);
+          var btnLabel = loggedIn ? 'Wejdź →' : 'Zaloguj się';
           return (
             '<article class="club-card' + (isHighlight ? ' highlight' : '') + '" role="listitem">' +
               '<div class="club-top">' +
@@ -327,8 +349,8 @@
               '</div>' +
               '<p class="club-desc">' + api.escapeHtml(c.desc) + '</p>' +
               '<div class="club-foot">' +
-                '<span class="club-meta">Otwarty klub • moderowany</span>' +
-                '<a class="btn btn-primary" href="' + api.escapeHtml(href) + '">Wejdź →</a>' +
+                '<span class="club-meta">Tylko dla zalogowanych • moderowany</span>' +
+                '<a class="btn btn-primary" href="' + api.escapeHtml(href) + '">' + api.escapeHtml(btnLabel) + '</a>' +
               '</div>' +
             '</article>'
           );
