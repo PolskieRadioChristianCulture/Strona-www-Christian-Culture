@@ -1076,6 +1076,211 @@
       color: var(--text-muted);
     }
 
+    /* Mission Timeline (2023–2030) */
+    .history-section {
+      margin: 44px 0 38px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 18px 0 22px;
+    }
+
+    .stat-card {
+      background: linear-gradient(155deg, rgba(20, 27, 45, 0.9), rgba(11, 15, 26, 0.9));
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+    }
+
+    .stat-card strong {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .stat-card span {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .timeline-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .timeline-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding-left: 28px;
+    }
+
+    .timeline-list::before {
+      content: '';
+      position: absolute;
+      left: 9px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--green) 0%, var(--gold) 52%, var(--orange) 72%, var(--blue) 100%);
+      opacity: 0.48;
+      border-radius: 2px;
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      backdrop-filter: blur(12px);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .timeline-item:hover {
+      border-color: var(--border-gold);
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -25px;
+      top: 24px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px rgba(122, 199, 155, 0.2);
+      border: 2px solid var(--bg);
+    }
+
+    .timeline-item.phase-current {
+      border-color: rgba(255, 122, 0, 0.42);
+      background: linear-gradient(145deg, rgba(255, 122, 0, 0.08), rgba(14, 19, 32, 0.92));
+    }
+
+    .timeline-item.phase-current::before {
+      background: var(--orange);
+      box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.28);
+    }
+
+    .timeline-item.phase-future::before {
+      background: var(--blue);
+      box-shadow: 0 0 0 4px rgba(93, 169, 233, 0.22);
+    }
+
+    .timeline-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .timeline-period {
+      font-family: 'Outfit', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .phase-badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .phase-badge.completed {
+      color: #BDEBD0;
+      background: rgba(122, 199, 155, 0.14);
+      border: 1px solid rgba(122, 199, 155, 0.34);
+    }
+
+    .phase-badge.current {
+      color: #FFD4AD;
+      background: rgba(255, 122, 0, 0.16);
+      border: 1px solid rgba(255, 122, 0, 0.4);
+    }
+
+    .phase-badge.future {
+      color: #CBE4FA;
+      background: rgba(93, 169, 233, 0.14);
+      border: 1px solid rgba(93, 169, 233, 0.34);
+    }
+
+    .timeline-item h3 {
+      margin: 0 0 6px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .timeline-item p {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .timeline-bullets {
+      margin: 0 0 14px;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+      color: #DCE1EB;
+    }
+
+    .safety-note {
+      margin-top: 22px;
+      padding: 18px 20px;
+      border-radius: var(--radius-lg);
+      background: rgba(122, 199, 155, 0.07);
+      border: 1px solid rgba(122, 199, 155, 0.28);
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .safety-note strong {
+      color: #D2F3DF;
+    }
+
+    @media (max-width: 1024px) {
+      .stats-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .stats-row {
+        grid-template-columns: 1fr;
+      }
+      .timeline-list {
+        padding-left: 22px;
+      }
+      .timeline-item::before {
+        left: -19px;
+      }
+    }
+
     /* PDF Cross-link Banner */
     .pdf-banner {
       background: linear-gradient(135deg, rgba(196, 163, 90, 0.14), rgba(14, 19, 32, 0.92));
@@ -1239,7 +1444,7 @@
         <a class="nav-link" href="/">Start</a>
         <a class="nav-link" href="/Tablica">Tablica CC</a>
         <a class="nav-link" href="/akademia#kurscodzienny">Akademia</a>
-        <a class="nav-link" href="/wieczor-ze-slowem-bozym-live">Live</a>
+        <a class="nav-link" href="#historia-misji">Historia i Plan</a>
         <a class="nav-link" href="/wyszukiwarka">Wyszukiwarka</a>
       </nav>
 
@@ -1267,6 +1472,7 @@
       <a href="/biblia-audio/">🎧 Biblia Audio</a>
       <a href="/vod">🎬 Kino VOD</a>
       <a href="/wyszukiwarka">🔍 Wyszukiwarka</a>
+      <a href="#historia-misji">🕰️ Historia i Plan 2023–2030</a>
       <a href="/kalendarz">🖨️ Kreator Kalendarza PDF</a>
     </div>
   </div>
@@ -1401,6 +1607,32 @@
       </div>
     </section>
 
+    <section class="history-section" id="historia-misji" aria-labelledby="history-heading">
+      <h2 class="section-title" id="history-heading">Historia, Plan Obecny i Wizja Misji (2023–2030)</h2>
+      <p class="section-sub">Retrospekcja trzech lat od założenia Radia Christian Culture, obecnie realizowane priorytety oraz bezpieczny plan rozwoju na kolejne lata.</p>
+
+      <div class="stats-row" id="missionStatsRow"></div>
+
+      <div class="timeline-filters" id="timelineFilters" aria-label="Filtr etapów misji">
+        <button type="button" class="filter-pill active" data-phase="all" aria-pressed="true">Wszystkie etapy</button>
+        <button type="button" class="filter-pill" data-phase="completed" aria-pressed="false">
+          <span class="cat-dot" style="background:var(--green)"></span>Zrealizowane (2023–2026)
+        </button>
+        <button type="button" class="filter-pill" data-phase="current" aria-pressed="false">
+          <span class="cat-dot" style="background:var(--orange)"></span>W realizacji
+        </button>
+        <button type="button" class="filter-pill" data-phase="future" aria-pressed="false">
+          <span class="cat-dot" style="background:var(--blue)"></span>Plan przyszły (2027–2030)
+        </button>
+      </div>
+
+      <div class="timeline-list" id="missionTimelineList"></div>
+
+      <div class="safety-note" role="note">
+        <strong>🛡️ Bezpieczeństwo i prywatność:</strong> Ta publiczna oś czasu przedstawia wyłącznie zweryfikowane, ogólne kamienie milowe misji Christian Culture — bez danych prywatnych, kontaktów rodzinnych i wewnętrznych szczegółów operacyjnych. Ekosystem działa bez reklam, manipulacji i z poszanowaniem bezpieczeństwa dzieci oraz rodzin.
+      </div>
+    </section>
+
     <section class="pdf-banner" aria-label="Kreator kalendarza ściennego PDF">
       <div>
         <h2>Potrzebujesz kalendarza ściennego PDF 2027 do wydruku?</h2>
@@ -1436,6 +1668,7 @@
 
       let calendarData = null;
       let activeCategory = 'all';
+      let activePhase = 'all';
       let viewMode = 'grid';
       let todayParts = getWarsawParts(new Date());
       let currentYear = todayParts.year;
@@ -1950,6 +2183,66 @@
         setInterval(updateCountdown, 1000);
         renderFilters();
         renderCalendar();
+        renderMissionHistory();
+      }
+
+      function renderMissionStats() {
+        const host = document.getElementById('missionStatsRow');
+        if (!host) return;
+        const stats = (calendarData && calendarData.missionStats) || [];
+        host.innerHTML = stats.map(s => `
+          <div class="stat-card">
+            <strong>${escapeHtml(s.value)}</strong>
+            <span>${escapeHtml(s.label)}</span>
+          </div>
+        `).join('');
+      }
+
+      function renderMissionTimeline() {
+        const host = document.getElementById('missionTimelineList');
+        if (!host) return;
+        const items = ((calendarData && calendarData.missionTimeline) || [])
+          .filter(it => activePhase === 'all' || it.phase === activePhase);
+
+        if (!items.length) {
+          host.innerHTML = `<div class="empty-state">Brak wpisów w wybranym filtrze.</div>`;
+          return;
+        }
+
+        host.innerHTML = items.map(it => `
+          <article class="timeline-item phase-${escapeHtml(it.phase)}">
+            <div class="timeline-top">
+              <span class="timeline-period">${escapeHtml(it.period)}</span>
+              <span class="phase-badge ${escapeHtml(it.phase)}">${escapeHtml(it.phaseLabel)}</span>
+            </div>
+            <h3>${escapeHtml(it.title)}</h3>
+            <p>${escapeHtml(it.summary)}</p>
+            ${Array.isArray(it.highlights) && it.highlights.length ? `
+              <ul class="timeline-bullets">
+                ${it.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join('')}
+              </ul>
+            ` : ''}
+            ${it.url ? `<a class="action-btn" href="${escapeHtml(it.url)}">${escapeHtml(it.urlLabel || 'Zobacz')} →</a>` : ''}
+          </article>
+        `).join('');
+      }
+
+      function renderMissionHistory() {
+        renderMissionStats();
+        renderMissionTimeline();
+        const filters = document.getElementById('timelineFilters');
+        if (!filters) return;
+        filters.querySelectorAll('.filter-pill').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activePhase = btn.dataset.phase;
+            filters.querySelectorAll('.filter-pill').forEach(b => {
+              const on = b === btn;
+              b.classList.toggle('active', on);
+              b.setAttribute('aria-pressed', String(on));
+            });
+            renderMissionTimeline();
+          });
+        });
       }
 
       init();
