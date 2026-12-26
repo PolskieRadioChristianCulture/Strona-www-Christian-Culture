@@ -13,6 +13,15 @@
 <meta property="og:image" content="https://polskieradio.cc/images/books/abraham-makieta-3d-2026-12-26.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/ccn-logo-square.png">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y4EFTVBPE3', { anonymize_ip: true });
+</script>
+<script defer src="/js/cc-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"ABRAHAM — Wbrew nadziei","author":{"@type":"Person","name":"Cezary Rogowski"},"publisher":{"@type":"Organization","name":"Christian Culture"},"inLanguage":"pl","url":"https://polskieradio.cc/abraham","image":"https://polskieradio.cc/images/books/abraham-makieta-3d-2026-12-26.jpg","isPartOf":{"@type":"BookSeries","name":"Bohaterowie wiary"}}</script>
@@ -22,9 +31,10 @@
 #stars{position:fixed;inset:0;width:100%;height:100%;z-index:-3;background:radial-gradient(circle at 72% 8%,#263d63 0,#0a1628 34%,#05080d 72%)}
 .glow{position:fixed;inset:auto -20vw -35vh auto;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,rgba(255,122,0,.22),transparent 65%);z-index:-2;pointer-events:none}
 a{color:inherit}header{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);background:rgba(5,8,13,.72);border-bottom:1px solid rgba(255,255,255,.08)}
-.bar{max-width:1180px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-family:Cinzel,serif;font-weight:900;letter-spacing:.12em;color:var(--gold2);text-decoration:none}nav{display:flex;gap:4px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-weight:700;font-size:.86rem;padding:10px}nav a:hover{color:#fff}
-main{max-width:1180px;margin:auto;padding:28px 20px 110px}.hero{min-height:calc(100svh - 76px);display:grid;grid-template-columns:1fr;gap:36px;align-items:center;padding:28px 0 54px}
-@media(min-width:920px){.hero{grid-template-columns:460px 1fr;gap:64px}}
+.bar{max-width:1180px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-family:Cinzel,serif;font-weight:900;letter-spacing:.1em;color:var(--gold2);text-decoration:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}nav{display:flex;gap:4px;align-items:center}nav a{text-decoration:none;color:var(--muted);font-weight:700;font-size:.86rem;padding:0 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap}nav a:hover{color:#fff;background:rgba(255,255,255,.06)}.mob-read-btn{display:none;min-height:44px;padding:0 16px;border-radius:999px;background:var(--orange);color:#fff;font-weight:800;font-size:.85rem;text-decoration:none;align-items:center;white-space:nowrap}
+@media(max-width:760px){.brand{font-size:.84rem;letter-spacing:.08em}header nav{display:none}.mob-read-btn{display:inline-flex}}
+main{max-width:1180px;margin:auto;padding:20px 20px 110px}.hero{min-height:auto;display:grid;grid-template-columns:1fr;gap:32px;align-items:center;padding:18px 0 42px}
+@media(min-width:920px){.hero{grid-template-columns:430px 1fr;gap:56px;padding:22px 0 44px}}
 .scene{perspective:1400px;display:grid;place-items:center;min-height:560px}.book3d{position:relative;width:min(340px,78vw);aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(-24deg) rotateX(4deg);transition:transform .25s ease;filter:drop-shadow(0 45px 55px rgba(0,0,0,.65))}
 .book3d:before{content:"";position:absolute;inset:1.5% auto 1.5% -34px;width:34px;background:linear-gradient(90deg,#07101f,#17345c 55%,#07101f);transform:rotateY(-90deg);transform-origin:right;border-left:2px solid var(--gold);display:grid;place-items:center}
 .book3d:after{content:"BOHATEROWIE WIARY • ABRAHAM";position:absolute;left:-31px;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:Cinzel,serif;font-size:.62rem;letter-spacing:.18em;color:var(--gold2);z-index:2}
@@ -35,7 +45,7 @@ main{max-width:1180px;margin:auto;padding:28px 20px 110px}.hero{min-height:calc(
 .eyebrow{display:inline-flex;padding:7px 14px;border:1px solid rgba(255,122,0,.45);background:rgba(255,122,0,.13);color:#ffb366;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 h1{font-family:Cinzel,serif;font-size:clamp(3.2rem,9vw,6.8rem);line-height:.95;margin:18px 0 8px;text-shadow:0 12px 45px rgba(0,0,0,.7)}h2{font-family:Cinzel,serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;margin:0 0 14px}h3{margin:0 0 10px}.subtitle{font-family:Lora,serif;font-style:italic;color:var(--gold2);font-size:clamp(1.2rem,2.6vw,1.65rem);margin:0 0 20px}.lead{font-family:Lora,serif;font-size:1.12rem;color:#e5edf7;max-width:720px}
 .meta{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.meta span{padding:7px 12px;border-radius:999px;background:var(--panel2);border:1px solid rgba(255,255,255,.12);color:var(--muted);font-size:.84rem}
-.actions{display:flex;flex-wrap:wrap;gap:12px}.btn,button{font:inherit}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.06);cursor:pointer;color:#fff}.btn.primary{background:linear-gradient(135deg,var(--orange),#ff9d2e);border:0;box-shadow:0 14px 35px rgba(255,122,0,.28)}.btn.gold{background:linear-gradient(135deg,#9a741f,var(--gold));color:#111}.btn:hover{transform:translateY(-2px)}
+.actions{display:flex;flex-wrap:wrap;gap:10px}@media(min-width:920px){.hero .actions{flex-wrap:nowrap}}.btn,button{font:inherit}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:800;font-size:.93rem;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.06);cursor:pointer;color:#fff;white-space:nowrap;transition:transform .18s ease,background .18s ease,border-color .18s ease}.btn.primary{background:linear-gradient(135deg,var(--orange),#ff8c33);border:0;box-shadow:0 12px 30px rgba(255,122,0,.32)}.btn.gold{background:rgba(196,163,90,.12);border:1px solid rgba(212,175,55,.55);color:var(--gold2)}.btn.gold:hover{background:rgba(196,163,90,.22)}.btn:hover{transform:translateY(-2px)}
 section{scroll-margin-top:92px;margin:76px 0}.kicker{color:var(--orange);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}.intro{color:var(--muted);max-width:780px}
 .grid{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}}
 .card{background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:24px;padding:24px;backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.28)}.card p{color:var(--muted)}.icon{font-size:2rem}.card a{color:var(--gold2);font-weight:800}
@@ -49,7 +59,10 @@ section{scroll-margin-top:92px;margin:76px 0}.kicker{color:var(--orange);font-we
 details{background:var(--panel2);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;margin:10px 0}summary{cursor:pointer;font-weight:800}details p{color:var(--muted)}
 .mock{display:grid;gap:24px;align-items:center}@media(min-width:860px){.mock{grid-template-columns:1fr 420px}}.mock img{width:100%;border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5)}
 footer{max-width:1180px;margin:auto;padding:34px 20px 110px;border-top:1px solid rgba(255,255,255,.09);color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.bottomnav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(5,10,18,.88);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;padding:7px}.bottomnav a{text-align:center;text-decoration:none;color:var(--muted);font-size:.72rem;font-weight:800;padding:9px 2px}.bottomnav a:hover{color:var(--gold2)}@media(min-width:920px){.bottomnav{display:none}main{padding-bottom:70px}footer{padding-bottom:44px}}
+.bottomnav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(5,10,18,.88);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;padding:7px}.bottomnav a{text-align:center;text-decoration:none;color:var(--muted);font-size:.74rem;font-weight:800;min-height:44px;display:flex;align-items:center;justify-content:center;padding:6px 2px}.bottomnav a:hover{color:var(--gold2)}
+/* Keep hero book cover & copy unobstructed by floating promo/chat popups */
+.cc-rut-bubble,.cc-chat-callout,.cc-floating-tooltip,[id*="rut-bubble"],[id*="lumi-bubble"],[class*="cc-rut-teaser"],[class*="lumi-proactive"]{display:none!important}
+@media(max-width:760px){#cc-gift-float,.cc-gift-float,.cc-present-badge{bottom:86px!important;transform:scale(.82)!important;transform-origin:left bottom!important}}@media(min-width:920px){.bottomnav{display:none}main{padding-bottom:70px}footer{padding-bottom:44px}}
 .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;background:#fff;color:#111;padding:12px 18px;border-radius:999px;font-weight:800;z-index:120;transition:.3s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit,.floaty{animation:none}.book3d{transition:none}}
 
@@ -62,7 +75,7 @@ footer{max-width:1180px;margin:auto;padding:34px 20px 110px;border-top:1px solid
 </head>
 <body>
 <canvas id="stars" aria-hidden="true"></canvas><div class="glow"></div>
-<header><div class="bar"><a class="brand" href="/">CHRISTIAN CULTURE</a><nav aria-label="Nawigacja strony powieści"><a href="#droga">Droga</a><a href="#historia">Historia</a><a href="#quiz">Quiz</a><a href="/sklep#abraham-sklep">Sklep CC</a></nav></div></header>
+<header><div class="bar"><a class="brand" href="/">CHRISTIAN CULTURE</a><nav aria-label="Nawigacja strony powieści"><a href="#droga">Droga</a><a href="#historia">Historia</a><a href="#quiz">Quiz</a><a href="/sklep#abraham-sklep">Sklep CC</a></nav><a class="mob-read-btn" href="/downloads/abraham/Abraham_Wbrew_Nadziei_ELEVENREADER.epub" download>Czytaj</a></div></header>
 <main>
 <section class="hero" id="start">
 <div class="scene" id="scene"><div class="orbit"></div><figure class="hero-mockup floaty" id="book3d"><img src="/images/books/abraham-makieta-3d-2026-12-26.jpg" alt="ABRAHAM — Wbrew nadziei, powieść Cezarego Rogowskiego" fetchpriority="high"></figure></div>
@@ -121,7 +134,7 @@ footer{max-width:1180px;margin:auto;padding:34px 20px 110px;border-top:1px solid
 </section>
 
 <section class="mock">
-<div><div class="kicker">Bohaterowie wiary</div><h2>Tom I otwiera serię</h2><p class="intro">„Niech czytelnik przyjdzie dla historii, pozostanie dla bohaterów, a odejdzie z pragnieniem poznania Boga.”</p><p class="intro">Następny tom: <em>IZAAK — Syn obietnicy</em>.</p><div class="actions"><a class="btn primary" href="/downloads/abraham/Abraham_Wbrew_Nadziei_ELEVENREADER.epub" download>Czytaj bezpłatnie</a><a class="btn" href="/sklep#abraham-sklep">Sklep CC</a></div></div>
+<div><div class="kicker">Bohaterowie wiary</div><h2>Tom I otwiera serię</h2><p class="intro">„Niech czytelnik przyjdzie dla historii, pozostanie dla bohaterów, a odejdzie z pragnieniem poznania Boga.”</p><p class="intro">Następny tom: <em>IZAAK — Syn obietnicy</em>.</p><div class="actions"><a class="btn primary" href="/downloads/abraham/Abraham_Wbrew_Nadziei_ELEVENREADER.epub" download>Czytaj bezpłatnie</a><a class="btn gold" href="/wincenty-sieja">Hiob 2027 (Wincenty Sieja) →</a><a class="btn" href="/sklep#abraham-sklep">Sklep CC</a></div></div>
 <img src="/images/books/abraham-makieta-3d-2026-12-26.jpg" alt="ABRAHAM — Wbrew nadziei" loading="lazy">
 </section>
 </main>
