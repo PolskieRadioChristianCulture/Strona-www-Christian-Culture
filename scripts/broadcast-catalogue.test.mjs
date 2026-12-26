@@ -46,38 +46,38 @@ test('Apocalypse lesson count matches the actual registry and runtime uses its l
   const registry = scene.match(/const LESSONS_25\s*=\s*(\[[\s\S]*?\n        \]);/);
   assert.ok(registry);
   const lessons = vm.runInNewContext(registry[1]);
-  assert.equal(lessons.length, 28);
-  assert.equal(new Set(lessons.map(l => l.id)).size, 28);
-  assert.equal(lessons[27].id, '2JjWOb3bWiA');
+  assert.equal(lessons.length, 37);
+  assert.equal(new Set(lessons.map(l => l.id)).size, 37);
+  assert.equal(lessons[36].id, 'rPdZnhbmdeA');
   const canonical = JSON.parse(readFileSync('data/kurs-apokalipsa-odcinki.json', 'utf8')).episodesChronological;
-  assert.deepEqual(Array.from(lessons.slice(0,25), l => l.id), canonical.map(l => l.videoId));
-  // Total series count confirmed directly by owner on 2026-10-17;
+  assert.deepEqual(Array.from(lessons, l => l.id), canonical.map(l => l.videoId));
+  // Total series count confirmed directly by owner (expanded to 37/37 full series);
   // selectable player count must still come from actually registered recordings.
-  assert.match(html, /28 lekcji cyklu/);
+  assert.match(html, /37 lekcji cyklu/);
   assert.match(scene, /lesson.ep \+ ' \/ ' \+ LESSONS_25.length/);
   assert.doesNotMatch(scene, /% 25\b|z 25'|LEKCJA 1 \/ 25/);
 });
 
-test('player loads all registered videos, starts at lesson 28 and wraps to lesson 1', () => {
+test('player loads all registered videos, starts at lesson 37 and wraps to lesson 1', () => {
   const scene = readFileSync('apokalipsa-ksiega-nadziei-live.html', 'utf8');
   const registry = scene.match(/const LESSONS_25\s*=\s*(\[[\s\S]*?\n        \]);/)[1];
   const init = scene.slice(scene.indexOf('        function onYouTubeIframeAPIReady()'), scene.indexOf("        window.addEventListener('message'"));
   const state = scene.slice(scene.indexOf('        function onPlayerStateChange(event)'), scene.indexOf('        function enableAudio()'));
   let config, loaded, playedIndex;
-  const player = {loadPlaylist: options => {loaded = options;}, playVideo(){}, mute(){}, getPlaylistIndex:()=>27, playVideoAt: index=>{playedIndex=index;}};
+  const player = {loadPlaylist: options => {loaded = options;}, playVideo(){}, mute(){}, getPlaylistIndex:()=>36, playVideoAt: index=>{playedIndex=index;}};
   const win = {location:{origin:'https://polskieradio.cc',search:'?muted=1'}};
   win.self=win; win.top=win;
-  const ctx = vm.createContext({window:win, document:{}, console, URLSearchParams, getDayOfYear:()=>28,
+  const ctx = vm.createContext({window:win, document:{}, console, URLSearchParams, getDayOfYear:()=>37,
     updateEpisodeUI(){}, disableCaptions(){}, resetAutoFadeTimer(){}, setTimeout(){},
     YT:{Player:function(id, options){config=options;return player;},PlayerState:{ENDED:0,PLAYING:1,BUFFERING:3}},
     player, initialJumpDone:false});
   vm.runInContext('const LESSONS_25 = '+registry+';\n'+init+'\n'+state, ctx);
   ctx.onYouTubeIframeAPIReady();
-  assert.equal(config.videoId, '2JjWOb3bWiA');
+  assert.equal(config.videoId, 'rPdZnhbmdeA');
   ctx.onPlayerReady({target:player});
-  assert.equal(loaded.playlist.length,28);
-  assert.equal(loaded.playlist[27],'2JjWOb3bWiA');
-  assert.equal(loaded.index,27);
+  assert.equal(loaded.playlist.length,37);
+  assert.equal(loaded.playlist[36],'rPdZnhbmdeA');
+  assert.equal(loaded.index,36);
   ctx.onPlayerStateChange({data:0});
   assert.equal(playedIndex,0);
 });
