@@ -1,3 +1,30 @@
+/* Ikony konturowe Christian Culture (Czarek 2026-12-27): outline SVG, bez emoji i wypełnień. */
+window.CCIcon=function(name){
+  var p={
+    radio:'<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M7 9l9-5"/><circle cx="8" cy="14.5" r="2.2"/><path d="M14 13h4M14 17h4"/>',
+    board:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+    book:'<path d="M12 6c-2-1.5-4.5-2-8-2v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V4c-3.5 0-6 .5-8 2z"/><path d="M12 6v14"/>',
+    sparkles:'<path d="M12 3l1.7 4.6L18 9l-4.3 1.4L12 15l-1.7-4.6L6 9l4.3-1.4z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
+    chat:'<path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/>',
+    heart:'<path d="M12 20.5S4 15.5 4 9.8A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/>',
+    cake:'<path d="M4 21h16M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><path d="M5 17c2 1.5 4-1.5 6 0s4-1.5 6 0 2 .8 2 .8M12 13V9"/><path d="M12 6.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6z"/>',
+    dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/>',
+    help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.2A2.6 2.6 0 1 1 12 12.4V14"/><path d="M12 17.5h.01"/>',
+    mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/>',
+    menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',
+    close:'<path d="M6 6l12 12M18 6L6 18"/>',
+    search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/>',
+    camera:'<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="14" r="3.5"/>',
+    calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+    arrow:'<path d="M4 12h15M13 6l6 6-6 6"/>',
+    check:'<path d="M4.5 12.5l5 5L19.5 7"/>',
+    chevL:'<path d="M14.5 5.5L8 12l6.5 6.5"/>',
+    chevR:'<path d="M9.5 5.5L16 12l-6.5 6.5"/>',
+    image:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-9 8"/>'
+  };
+  return '<svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+(p[name]||p.book)+'</svg>';
+};
+(function(){var st=document.createElement('style');st.textContent='.cc-ico{width:1.15em;height:1.15em;vertical-align:-.22em;flex:none}button .cc-ico,a .cc-ico{margin-right:.35em}#ccEdge .cc-ico,#ccClose .cc-ico,.cc-modal-x .cc-ico,#ccCalPrev .cc-ico,#ccCalNext .cc-ico{margin-right:0}.cc-appnav .cc-ico{width:22px;height:22px;display:block;margin:0 auto 2px}.cc-cover-book .cc-ico{width:44px;height:44px;margin:0}';document.head.appendChild(st);})();
 /* Bez przycisku „w górę” (Prezes 2026-12-23 17:14): ani globalny złoty #backToTopBtn
    z js/cc-back-to-top.js, ani #ccTop NIE montują się w Organizerze. */
 (function(){window.CCBackToTop=true;
@@ -49,34 +76,34 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   function toast(msg){ if(!toastEl){toastEl=document.createElement('div');toastEl.className='cc-toast';document.body.appendChild(toastEl);} toastEl.textContent=msg; toastEl.classList.add('show'); setTimeout(()=>toastEl.classList.remove('show'),2600); }
 
   const links=[
-    ['📻 Radio Christian Culture','https://polskieradio.cc'],
-    ['📌 Tablica','https://polskieradio.cc/Tablica'],
-    ['📖 Biblia Christian Culture','https://polskieradio.cc/biblia-christian-culture'],
-    ['✨ LUMINA','https://polskieradio.cc/lumina'],
-    ['💬 LumiMess — czat','https://polskieradio.cc/mess'],
-    ['🙏 Błogosławieństwo z imieniem','https://polskieradio.cc/blogoslawienstwo'],
-    ['🎂 Kartki urodzinowe','https://polskieradio.cc/kartki'],
-    ['🎲 Rozrywka i Biblionerzy','https://polskieradio.cc/rozrywka'],
-    ['❤️ Fundacja','https://polskieradio.cc/fundacja'],
-    ['🤝 Centrum Pomocy','https://polskieradio.cc/centrum-pomocy'],
-    ['🧡 wspieramTO','https://polskieradio.cc/wspieramto']
+    [CCIcon('radio')+' Radio Christian Culture','https://polskieradio.cc'],
+    [CCIcon('board')+' Tablica','https://polskieradio.cc/Tablica'],
+    [CCIcon('book')+' Biblia Christian Culture','https://polskieradio.cc/biblia-christian-culture'],
+    [CCIcon('sparkles')+' LUMINA','https://polskieradio.cc/lumina'],
+    [CCIcon('chat')+' LumiMess — czat','https://polskieradio.cc/mess'],
+    [CCIcon('heart')+' Błogosławieństwo z imieniem','https://polskieradio.cc/blogoslawienstwo'],
+    [CCIcon('cake')+' Kartki urodzinowe','https://polskieradio.cc/kartki'],
+    [CCIcon('dice')+' Rozrywka i Biblionerzy','https://polskieradio.cc/rozrywka'],
+    [CCIcon('heart')+' Fundacja','https://polskieradio.cc/fundacja'],
+    [CCIcon('help')+' Centrum Pomocy','https://polskieradio.cc/centrum-pomocy'],
+    [CCIcon('heart')+' wspieramTO','https://polskieradio.cc/wspieramto']
   ];
   const ui=document.createElement('div');
   ui.innerHTML=`
   <div class="cc-actions" role="navigation" aria-label="Akcje Organizera">
     <button type="button" id="ccShare">udostępniamTO</button>
     <a id="ccSupport" href="https://polskieradio.cc/wspieramto">wspieramTO</a>
-    <button type="button" id="ccFriend" class="ghost">✉ Wyślij Organizer znajomemu</button>
+    <button type="button" id="ccFriend" class="ghost">${CCIcon('mail')} Wyślij Organizer znajomemu</button>
     <button type="button" id="ccCopy" class="ghost">Kopiuj link</button>
   </div>
-  <button type="button" id="ccEdge" aria-label="Panel zasobów ekosystemu Christian Culture" aria-expanded="false">☰<span>CC</span></button>
+  <button type="button" id="ccEdge" aria-label="Panel zasobów ekosystemu Christian Culture" aria-expanded="false">${CCIcon('menu')}<span>CC</span></button>
   <aside id="ccPanel" aria-label="Zasoby ekosystemu Christian Culture">
-    <div class="cc-panel-head"><b>Ekosystem Christian Culture</b><button type="button" id="ccClose" aria-label="Zamknij panel">✕</button></div>
+    <div class="cc-panel-head"><b>Ekosystem Christian Culture</b><button type="button" id="ccClose" aria-label="Zamknij panel">${CCIcon('close')}</button></div>
     ${links.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join('')}
     <p class="small">Organizer Bliżej Boga 2027 • polskieradio.cc/organizer</p>
   </aside>
   <div id="ccScrim"></div>
-  <a id="ccMess" href="https://polskieradio.cc/mess" aria-label="Czat LumiMess">💬<span>LumiMess</span></a>`;
+  <a id="ccMess" href="https://polskieradio.cc/mess" aria-label="Czat LumiMess">${CCIcon('chat')}<span>LumiMess</span></a>`;
   document.body.appendChild(ui);
   const main=document.querySelector('main');
   if(main) main.insertAdjacentElement('afterbegin',ui.querySelector('.cc-actions'));
@@ -97,13 +124,13 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <img src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Christian Culture" width="72" height="72">
       <h2>Organizer Bliżej Boga 2027</h2>
       <p><b>Pełny dostęp po zalogowaniu Google / Lumina</b> — bezpłatnie.</p>
-      <a class="cc-login" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">Zaloguj Google / Lumina →</a>
+      <a class="cc-login" href="/lumina-login.html?redirect=${encodeURIComponent(here)}">Zaloguj Google / Lumina ${CCIcon('arrow')}</a>
       <p class="small">Nie masz konta? Zalogowanie Google utworzy je bezpłatnie w LUMINA.<br>
       Po zalogowaniu wrócisz dokładnie na tę stronę Organizera.</p>
       <div class="cc-actions cc-gate-actions">
         <button type="button" id="ccGateShare">udostępniamTO</button>
         <a href="https://polskieradio.cc/wspieramto">wspieramTO</a>
-        <button type="button" id="ccGateFriend" class="ghost">✉ Wyślij znajomemu</button>
+        <button type="button" id="ccGateFriend" class="ghost">${CCIcon('mail')} Wyślij znajomemu</button>
       </div>
     </div>`;
     document.body.appendChild(gate);
@@ -128,29 +155,29 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   box.className='cc-scan';
   box.setAttribute('aria-label','Skan kartki papierowej');
   box.innerHTML=`
-    <h2>📷 Zeskanuj stronę Organizera papierowego</h2>
+    <h2>${CCIcon('camera')} Zeskanuj stronę Organizera papierowego</h2>
     <p class="small">Dotknij przycisku — na telefonie automatycznie otworzy się aparat/skaner. Zeskanuj aktualną stronę papierową, a jej treść zostanie automatycznie odczytana po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisana do notatek tej strony na tym urządzeniu.</p>
     <div class="cc-scan-actions">
-      <button type="button" class="cc-scan-btn cc-scan-main" id="ccScanMainBtn">📷 Zeskanuj stronę Organizera papierowego</button><input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden>
-      <label class="cc-scan-btn ghost">🖼 Wgraj skan / zdjęcie<input type="file" id="ccScanFile" accept="image/*" hidden></label>
+      <button type="button" class="cc-scan-btn cc-scan-main" id="ccScanMainBtn">${CCIcon('camera')} Zeskanuj stronę Organizera papierowego</button><input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden>
+      <label class="cc-scan-btn ghost">${CCIcon('image')} Wgraj skan / zdjęcie<input type="file" id="ccScanFile" accept="image/*" hidden></label>
     </div>
     <img id="ccScanPreview" alt="Podgląd skanu kartki" hidden>
     <div class="cc-scan-actions" id="ccScanTools" hidden>
       <button type="button" id="ccScanRotate" class="ghost">↻ Obróć</button>
-      <button type="button" id="ccScanOcr">🔎 Odczytaj tekst (OCR PL)</button>
+      <button type="button" id="ccScanOcr">${CCIcon('search')} Odczytaj tekst (OCR PL)</button>
       <button type="button" id="ccScanDelete" class="ghost">Usuń skan</button>
     </div>
     <p class="small" id="ccScanStatus" role="status"></p>
     <label for="ccScanText" id="ccScanTextLabel" hidden>Odczytany tekst — sprawdź i popraw przed zapisem</label>
     <textarea id="ccScanText" hidden placeholder="Tu pojawi się tekst odczytany ze skanu…"></textarea>
     <div class="cc-scan-actions" id="ccScanSaveTools" hidden>
-      <button type="button" id="ccScanAppend">✓ Dopisz do notatek strony</button>
+      <button type="button" id="ccScanAppend">${CCIcon('check')} Dopisz do notatek strony</button>
       <button type="button" id="ccScanReplace" class="ghost">Zastąp notatki tym tekstem</button>
       <button type="button" id="ccScanCopy" class="ghost">Kopiuj tekst</button>
     </div>
     <p class="small">Wskazówka: najlepiej działa wyraźne, proste zdjęcie w dobrym świetle i tekst drukowany. Pismo odręczne OCR odczytuje słabiej — zawsze sprawdź wynik. Notatki i skan zapisują się na tym urządzeniu; synchronizacja telefon–komputer wymaga konta Lumina (osobny etap).</p>
     <div class="cc-paper-ad" aria-label="Wersja papierowa">
-      <b>📖 Organizer Bliżej Boga 2027 — wersja papierowa dostępna niebawem</b>
+      <b>${CCIcon('book')} Organizer Bliżej Boga 2027 — wersja papierowa dostępna niebawem</b>
       <span>Kod QR z każdej kartki otworzy dokładnie tę stronę cyfrową, a skan kartki wczyta Twoje zapiski tutaj.</span>
     </div>`;
   const mainEl=document.querySelector('main');
@@ -311,7 +338,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <p><b>4. Skan kartki:</b> propozycja zeskanowania pojawi się dopiero przy pierwszym dniu Organizera (1 stycznia 2027, strona 22) — nie wcześniej. Otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
       <p><b>5. Notatki</b> pod każdą stroną zapisują się automatycznie na tym urządzeniu.</p>
       <p><b>6. Rozkładówka:</b> na komputerze dzień widać obok siebie, na telefonie strony układają się jedna pod drugą.</p>
-      <div class="cc-paper-ad"><b>📖 Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego, gdy tylko ruszy druk.</span></div>
+      <div class="cc-paper-ad"><b>${CCIcon('book')} Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego, gdy tylko ruszy druk.</span></div>
       <h3>Udostępnij i wesprzyj</h3>`;
     const head=panel.querySelector('.cc-panel-head');
     if(head) head.insertAdjacentElement('afterend',guide); else panel.prepend(guide);
@@ -328,7 +355,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     <a href="${base}#kalendarz" aria-label="Kalendarz" title="Kalendarz"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></a>
     ${pn>=FIRST_DAY_PAGE?'<button type="button" id="ccNavScan" aria-label="Skan" title="Skan"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg></button>':''}
     <button type="button" id="ccNavPanel" aria-label="Panel" title="Panel"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>`;
-  nav.style.gridTemplateColumns=`repeat(${nav.children.length},1fr)`;
+    nav.style.gridTemplateColumns=`repeat(${nav.children.length},1fr)`;
   document.body.appendChild(nav);
   const edge=document.getElementById('ccEdge');
   document.getElementById('ccNavPanel').addEventListener('click',()=>{if(edge)edge.click();});
@@ -339,7 +366,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     if(!scanBox){ location.href=base+'strona-0001/?skan=1'; return; }
     if(!modal){
       modal=document.createElement('div'); modal.className='cc-modal'; modal.id='ccScanModal';
-      modal.innerHTML='<div class="cc-modal-card"><button type="button" class="cc-modal-x" aria-label="Zamknij">✕</button></div>';
+      modal.innerHTML='<div class="cc-modal-card"><button type="button" class="cc-modal-x" aria-label="Zamknij">'+CCIcon('close')+'</button></div>';
       modal.querySelector('.cc-modal-card').appendChild(scanBox);
       document.body.appendChild(modal);
       modal.querySelector('.cc-modal-x').addEventListener('click',()=>modal.classList.remove('open'));
@@ -356,7 +383,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     if(pn===FIRST_DAY_PAGE && !shown && !document.body.classList.contains('cc-locked')){
       setTimeout(()=>{
         const pop=document.createElement('div'); pop.className='cc-pop'; pop.setAttribute('role','dialog');
-        pop.innerHTML=`<div><b>📷 Masz kartkę papierową?</b><span>Zeskanuj ją — treść trafi do notatek tej strony.</span></div>
+        pop.innerHTML=`<div><b>${CCIcon('camera')} Masz kartkę papierową?</b><span>Zeskanuj ją — treść trafi do notatek tej strony.</span></div>
           <button type="button" id="ccPopScan">Zeskanuj</button><button type="button" id="ccPopLater" class="ghost">Później</button>`;
         document.body.appendChild(pop);
         requestAnimationFrame(()=>pop.classList.add('show'));
@@ -393,12 +420,12 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <p class="cc-choose-sub">Organizer kobiecy czy Organizer męski? Kliknięcie okładki otwiera pierwszą stronę.</p>
       <div class="cc-covers" role="list" aria-label="Wybierz Organizer kobiecy albo Organizer męski">
       ${covers.map(c=>`<a class="cc-cover ${c[6]}" role="listitem" data-edition="${c[0]}" href="strona-0001/?edycja=${c[0]}" aria-label="Wybierz Organizer ${c[2].toLowerCase()} — otwórz pierwszą stronę">
-        <span class="cc-cover-frame"><span class="cc-cover-orn">❦</span>
+        <span class="cc-cover-frame"><span class="cc-cover-orn">${CCIcon('sparkles')}</span>
         <b>${c[1]}</b><strong>${c[2]}</strong><i>${c[3]}</i>
-        <span class="cc-cover-book">📖</span>
+        <span class="cc-cover-book">${CCIcon('book')}</span>
         <small>${c[4]}<br>— ${c[5]}</small>
         <span class="cc-cover-author">CEZARY ROGOWSKI</span></span>
-        <span class="cc-cover-cta">Wybieram Organizer ${c[2].toLowerCase()} →</span></a>`).join('')}
+        <span class="cc-cover-cta">Wybieram Organizer ${c[2].toLowerCase()} ${CCIcon('arrow')}</span></a>`).join('')}
       </div>
       <p class="cc-hero-note">Pełny dostęp po bezpłatnym zalogowaniu Google / Lumina. Wersja papierowa dostępna niebawem.</p>`;
     main.prepend(hero);
@@ -414,8 +441,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       if(m) dayLink[monthsGen.indexOf(m[2])+'-'+parseInt(m[1])]=a.getAttribute('href');
     });
     const cal=document.createElement('section'); cal.className='cc-cal'; cal.id='kalendarz';
-    cal.innerHTML=`<div class="cc-cal-head"><button type="button" id="ccCalPrev" aria-label="Poprzedni miesiąc">‹</button>
-      <h2 id="ccCalTitle"></h2><button type="button" id="ccCalNext" aria-label="Następny miesiąc">›</button></div>
+    cal.innerHTML=`<div class="cc-cal-head"><button type="button" id="ccCalPrev" aria-label="Poprzedni miesiąc">${CCIcon('chevL')}</button>
+      <h2 id="ccCalTitle"></h2><button type="button" id="ccCalNext" aria-label="Następny miesiąc">${CCIcon('chevR')}</button></div>
       <div class="cc-cal-week"><span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span class="sat">Sb</span><span>Nd</span></div>
       <div class="cc-cal-grid" id="ccCalGrid"></div>
       <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Soboty oznaczone złotą kropką.</p>`;
