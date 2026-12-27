@@ -19,7 +19,7 @@
     var y=window.scrollY||doc.scrollTop||0;
     var nearBottom=(y+window.innerHeight>=height-140);
     var fits=height<=window.innerHeight+8; /* krótka strona: belka widoczna */
-    var show=nearBottom||fits;
+    var show=true; /* belka aplikacji zawsze dostępna (test 2026-12-27) */
     /* Pomarańczowe przyciski („Pełny ekran • Notatki”, LumiMess) zawsze
        nad belką z odstępem — mierzymy belkę, nie zgadujemy wysokości. */
     var navBottom=parseFloat(window.getComputedStyle(nav).bottom)||76;
