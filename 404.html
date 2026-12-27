@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex,follow">
   <meta name="theme-color" content="#050505">
-  <title>Strona nie została znaleziona (404) | Christian Culture</title>
+  <title>Strona nie została znaleziona | Christian Culture</title>
   <link rel="icon" href="/favicon.ico">
 
   <!-- Google tag (gtag.js) -->
@@ -46,105 +46,28 @@
       overflow-x: hidden;
     }
 
-    /* Full-viewport living cinematic 3D stage */
-    .bg-stage {
+    /* Full-screen real-time 3D canvas stage */
+    canvas#cc3dStage {
       position: fixed;
       inset: 0;
+      width: 100vw;
+      height: 100vh;
       z-index: 0;
-      overflow: hidden;
-      background: #050505;
-    }
-
-    /* Living aurora light waves */
-    .aurora {
-      position: absolute;
-      width: 68vw;
-      height: 68vw;
-      min-width: 520px;
-      min-height: 520px;
-      border-radius: 50%;
-      filter: blur(85px);
-      opacity: 0.42;
-      pointer-events: none;
-      will-change: transform;
-    }
-
-    .aurora-gold {
-      top: -22%;
-      left: 50%;
-      margin-left: -34vw;
-      background: radial-gradient(circle, rgba(226, 204, 154, 0.55) 0%, rgba(196, 163, 90, 0.16) 45%, transparent 72%);
-      animation: auroraFloat1 11s ease-in-out infinite alternate;
-    }
-
-    .aurora-orange {
-      bottom: -26%;
-      right: -14%;
-      background: radial-gradient(circle, rgba(255, 122, 0, 0.48) 0%, rgba(255, 122, 0, 0.12) 48%, transparent 72%);
-      animation: auroraFloat2 13s ease-in-out infinite alternate;
-    }
-
-    .aurora-warm {
-      bottom: -20%;
-      left: -16%;
-      background: radial-gradient(circle, rgba(196, 163, 90, 0.38) 0%, rgba(160, 128, 64, 0.10) 50%, transparent 74%);
-      animation: auroraFloat3 15s ease-in-out infinite alternate;
-    }
-
-    @keyframes auroraFloat1 {
-      0%   { transform: translate3d(-6%, 0%, 0) scale(1); }
-      100% { transform: translate3d(6%, 10%, 0) scale(1.16); }
-    }
-    @keyframes auroraFloat2 {
-      0%   { transform: translate3d(0%, 0%, 0) scale(1); }
-      100% { transform: translate3d(-10%, -12%, 0) scale(1.22); }
-    }
-    @keyframes auroraFloat3 {
-      0%   { transform: translate3d(0%, 0%, 0) scale(1.05); }
-      100% { transform: translate3d(12%, -8%, 0) scale(0.95); }
-    }
-
-    /* Moving 3D perspective horizon grid */
-    .grid-wrap {
-      position: absolute;
-      left: -30%;
-      right: -30%;
-      bottom: -10%;
-      height: 62vh;
-      perspective: 520px;
-      overflow: hidden;
+      display: block;
       pointer-events: none;
     }
 
-    .bg-grid {
-      position: absolute;
-      inset: -120% 0 0 0;
-      background-image:
-        linear-gradient(rgba(226, 204, 154, 0.22) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(226, 204, 154, 0.16) 1px, transparent 1px);
-      background-size: 72px 72px;
-      transform: rotateX(70deg);
-      transform-origin: center bottom;
-      mask-image: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.5) 45%, transparent 88%);
-      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.5) 45%, transparent 88%);
-      animation: gridFlow 3.2s linear infinite;
-      will-change: transform, background-position;
-    }
-
-    @keyframes gridFlow {
-      from { background-position: 0 0; }
-      to   { background-position: 0 72px; }
-    }
-
-    canvas#ambientParticles {
-      position: absolute;
+    .vignette {
+      position: fixed;
       inset: 0;
-      width: 100%;
-      height: 100%;
+      z-index: 1;
       pointer-events: none;
+      background:
+        radial-gradient(58% 46% at 50% 24%, rgba(196, 163, 90, 0.14) 0%, rgba(5, 5, 5, 0) 68%),
+        radial-gradient(circle at 50% 50%, rgba(5, 5, 5, 0) 35%, rgba(0, 0, 0, 0.62) 100%);
     }
 
-    /* Frameless full-bleed layout */
+    /* Frameless open-stage content */
     main.scene {
       position: relative;
       z-index: 2;
@@ -153,177 +76,99 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 40px 20px 36px;
+      padding: 28px 20px 26px;
       text-align: center;
-      perspective: 1200px;
     }
 
     .stage-content {
       width: 100%;
       max-width: 920px;
       margin: 0 auto;
-      transform-style: preserve-3d;
-      transition: transform 0.2s ease-out;
     }
 
-    /* Sculptural floating 3D 404 Orbital Emblem */
-    .emblem-wrap {
+    /* 3D Floating Logo Centerpiece */
+    .logo-stage {
       position: relative;
-      width: 310px;
-      height: 170px;
-      margin: 0 auto 10px;
+      width: 220px;
+      height: 220px;
+      margin: 0 auto 6px;
       display: flex;
       align-items: center;
       justify-content: center;
-      transform-style: preserve-3d;
-      animation: levitate 4.6s ease-in-out infinite;
+      perspective: 900px;
+    }
+
+    .logo-halo {
+      position: absolute;
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(226, 204, 154, 0.38) 0%, rgba(255, 122, 0, 0.18) 45%, transparent 72%);
+      filter: blur(18px);
+      animation: haloPulse 3.6s ease-in-out infinite;
+    }
+
+    @keyframes haloPulse {
+      0%, 100% { transform: scale(0.92); opacity: 0.72; }
+      50%      { transform: scale(1.16); opacity: 1; }
+    }
+
+    .logo-globe {
+      position: relative;
+      z-index: 2;
+      width: 152px;
+      height: 152px;
+      object-fit: contain;
+      filter: drop-shadow(0 18px 36px rgba(196, 163, 90, 0.55));
       will-change: transform;
-    }
-
-    @keyframes levitate {
-      0%, 100% { transform: translate3d(0, 0, 40px) rotateY(-4deg) rotateX(2deg); }
-      50%      { transform: translate3d(0, -14px, 55px) rotateY(4deg) rotateX(-2deg); }
-    }
-
-    .orbit {
-      position: absolute;
-      border-radius: 50%;
-      pointer-events: none;
-      transform-style: preserve-3d;
-    }
-
-    .orbit-1 {
-      width: 290px;
-      height: 108px;
-      border: 1.5px solid rgba(226, 204, 154, 0.58);
-      box-shadow: 0 0 28px rgba(196, 163, 90, 0.28), inset 0 0 22px rgba(196, 163, 90, 0.14);
-      animation: orbitSpin1 7.5s linear infinite;
-    }
-
-    .orbit-2 {
-      width: 250px;
-      height: 146px;
-      border: 1.5px solid rgba(255, 122, 0, 0.55);
-      box-shadow: 0 0 26px rgba(255, 122, 0, 0.24);
-      animation: orbitSpin2 10.5s linear infinite reverse;
-    }
-
-    .orbit-3 {
-      width: 318px;
-      height: 66px;
-      border: 1px dashed rgba(226, 204, 154, 0.35);
-      animation: orbitSpin3 16s linear infinite;
-    }
-
-    .orbit-dot {
-      position: absolute;
-      top: -5px;
-      left: 50%;
-      width: 10px;
-      height: 10px;
-      margin-left: -5px;
-      border-radius: 50%;
-      background: #FFF3D4;
-      box-shadow: 0 0 12px var(--orange), 0 0 26px var(--orange), 0 0 42px rgba(255, 122, 0, 0.8);
-    }
-
-    .orbit-dot-gold {
-      background: #FFF6DC;
-      box-shadow: 0 0 14px var(--gold-light), 0 0 32px rgba(226, 204, 154, 0.85);
-    }
-
-    @keyframes orbitSpin1 {
-      from { transform: rotateX(68deg) rotateZ(0deg); }
-      to   { transform: rotateX(68deg) rotateZ(360deg); }
-    }
-    @keyframes orbitSpin2 {
-      from { transform: rotateX(62deg) rotateY(16deg) rotateZ(0deg); }
-      to   { transform: rotateX(62deg) rotateY(16deg) rotateZ(360deg); }
-    }
-    @keyframes orbitSpin3 {
-      from { transform: rotateX(74deg) rotateZ(360deg); }
-      to   { transform: rotateX(74deg) rotateZ(0deg); }
-    }
-
-    .error-code {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(5rem, 14vw, 7.6rem);
-      font-weight: 900;
-      line-height: 0.92;
-      letter-spacing: 0.05em;
-      background: linear-gradient(180deg, #FFF8E6 0%, #E2CC9A 38%, #C4A35A 72%, #8F6E2F 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      filter: drop-shadow(0 16px 38px rgba(196, 163, 90, 0.42));
       user-select: none;
+      -webkit-user-drag: none;
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 14px;
-      margin-bottom: 14px;
-      border-radius: 999px;
-      border: 1px solid rgba(196, 163, 90, 0.35);
-      background: rgba(196, 163, 90, 0.10);
-      color: var(--gold-light);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--orange);
-      box-shadow: 0 0 12px var(--orange);
-      animation: dotPulse 1.8s ease-in-out infinite;
-    }
-
-    @keyframes dotPulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50%      { transform: scale(1.45); opacity: 0.6; }
+    .brand-wordmark {
+      display: block;
+      width: min(260px, 72vw);
+      height: auto;
+      margin: -26px auto 14px;
+      filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.85));
+      user-select: none;
     }
 
     h1 {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(1.65rem, 4.2vw, 2.55rem);
+      font-size: clamp(1.65rem, 4.1vw, 2.45rem);
       font-weight: 800;
       letter-spacing: 0.015em;
       color: #FFFFFF;
       margin-bottom: 10px;
-      line-height: 1.15;
-      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.65);
+      line-height: 1.16;
+      text-shadow: 0 6px 26px rgba(0, 0, 0, 0.85);
     }
 
     .subtitle {
-      max-width: 600px;
+      max-width: 590px;
       margin: 0 auto 18px;
       font-size: 16px;
-      line-height: 1.58;
+      line-height: 1.56;
       color: var(--muted);
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
     }
 
     .missing-pill {
       display: inline-block;
       max-width: 100%;
-      margin: 0 0 20px;
+      margin: 0 0 18px;
       padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(14, 14, 14, 0.65);
+      border: 1px solid rgba(196, 163, 90, 0.25);
       color: #E5DEC9;
       font-size: 13px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       word-break: break-all;
     }
 
-    /* Search @w bar floating directly on open stage */
+    /* Search @w bar */
     .search-box {
       max-width: 600px;
       margin: 0 auto 10px;
@@ -335,16 +180,16 @@
       align-items: center;
       padding: 6px;
       border-radius: 999px;
-      background: rgba(12, 12, 12, 0.72);
-      border: 1px solid rgba(226, 204, 154, 0.5);
+      background: rgba(10, 10, 10, 0.78);
+      border: 1px solid rgba(226, 204, 154, 0.52);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
     }
 
     .search-form:focus-within {
       border-color: var(--orange);
-      box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.28), 0 16px 40px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.28), 0 16px 40px rgba(0, 0, 0, 0.65);
     }
 
     .search-input {
@@ -386,7 +231,7 @@
     /* Live smart suggestions */
     .suggestions {
       max-width: 600px;
-      margin: 0 auto 20px;
+      margin: 0 auto 18px;
       text-align: left;
       display: none;
     }
@@ -415,7 +260,7 @@
       min-height: 46px;
       padding: 10px 16px;
       border-radius: 14px;
-      background: rgba(16, 16, 16, 0.65);
+      background: rgba(16, 16, 16, 0.72);
       border: 1px solid rgba(196, 163, 90, 0.28);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
@@ -427,7 +272,7 @@
     .suggestion-item:visited { color: var(--text); }
 
     .suggestion-item:hover, .suggestion-item:focus-visible {
-      background: rgba(196, 163, 90, 0.16);
+      background: rgba(196, 163, 90, 0.18);
       border-color: var(--gold-light);
       transform: translateX(4px);
       outline: none;
@@ -442,7 +287,7 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 12px;
-      margin: 22px 0 34px;
+      margin: 22px 0 32px;
     }
 
     .btn {
@@ -464,38 +309,27 @@
     .btn-primary {
       background: var(--orange);
       color: #111111;
-      animation: ctaGlow 2.8s ease-in-out infinite;
+      animation: ctaGlow 2.6s ease-in-out infinite;
     }
 
     @keyframes ctaGlow {
-      0%, 100% { box-shadow: 0 8px 28px rgba(255, 122, 0, 0.35), 0 0 0 0 rgba(255, 122, 0, 0.35); }
-      50%      { box-shadow: 0 12px 38px rgba(255, 122, 0, 0.58), 0 0 0 10px rgba(255, 122, 0, 0); }
+      0%, 100% { box-shadow: 0 8px 28px rgba(255, 122, 0, 0.36), 0 0 0 0 rgba(255, 122, 0, 0.35); }
+      50%      { box-shadow: 0 12px 38px rgba(255, 122, 0, 0.62), 0 0 0 10px rgba(255, 122, 0, 0); }
     }
 
     .btn-primary:visited { color: #111111; }
-
-    .btn-primary:hover, .btn-primary:focus-visible {
-      background: var(--orange-hover);
-      transform: translateY(-2px);
-      outline: none;
-    }
+    .btn-primary:hover, .btn-primary:focus-visible { background: var(--orange-hover); transform: translateY(-2px); outline: none; }
 
     .btn-secondary {
-      background: rgba(16, 16, 16, 0.55);
+      background: rgba(16, 16, 16, 0.58);
       color: var(--gold-light);
-      border-color: rgba(226, 204, 154, 0.45);
+      border-color: rgba(226, 204, 154, 0.48);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
     }
 
     .btn-secondary:visited { color: var(--gold-light); }
-
-    .btn-secondary:hover, .btn-secondary:focus-visible {
-      background: rgba(196, 163, 90, 0.18);
-      border-color: var(--gold-light);
-      transform: translateY(-2px);
-      outline: none;
-    }
+    .btn-secondary:hover, .btn-secondary:focus-visible { background: rgba(196, 163, 90, 0.18); border-color: var(--gold-light); transform: translateY(-2px); outline: none; }
 
     /* Animated equalizer bars */
     .eq-bars {
@@ -514,7 +348,7 @@
       height: 5px;
     }
 
-    .is-playing .eq-bars span:nth-child(1) { animation: eq 0.75s ease-in-out infinite; }
+    .is-playing .eq-bars span:nth-child(1) { animation: eq 0.72s ease-in-out infinite; }
     .is-playing .eq-bars span:nth-child(2) { animation: eq 0.55s ease-in-out 0.15s infinite; }
     .is-playing .eq-bars span:nth-child(3) { animation: eq 0.85s ease-in-out 0.25s infinite; }
 
@@ -523,13 +357,13 @@
       50%      { height: 15px; }
     }
 
-    /* Open-stage 3D destination tiles */
+    /* 6 open-stage destination tiles */
     .section-label {
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: rgba(226, 204, 154, 0.78);
+      color: rgba(226, 204, 154, 0.82);
       margin-bottom: 14px;
     }
 
@@ -537,7 +371,7 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
-      margin-bottom: 26px;
+      margin-bottom: 28px;
     }
 
     .tile {
@@ -550,27 +384,42 @@
       border-radius: 18px;
       text-decoration: none;
       text-align: left;
-      background: rgba(14, 14, 14, 0.56);
-      border: 1px solid rgba(196, 163, 90, 0.26);
+      background: rgba(14, 14, 14, 0.62);
+      border: 1px solid rgba(196, 163, 90, 0.28);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       color: var(--text);
-      transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .tile:visited { color: var(--text); }
 
     .tile:hover, .tile:focus-visible {
-      transform: translateY(-6px) rotateX(6deg) scale(1.02);
+      transform: translateY(-5px) scale(1.02);
       border-color: var(--gold-light);
-      background: rgba(196, 163, 90, 0.16);
-      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.55);
+      background: rgba(196, 163, 90, 0.18);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.58);
       outline: none;
     }
 
     .tile-icon { font-size: 22px; line-height: 1; }
     .tile-title { font-size: 14.5px; font-weight: 700; color: #FFFFFF; }
     .tile-sub { font-size: 12.5px; color: var(--muted); }
+
+    /* Subtle Błąd 404 right above footer */
+    .error-code-subtle {
+      display: inline-block;
+      margin: 4px auto 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      color: #C4BCAE;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
 
     .foot-meta {
       display: flex;
@@ -580,33 +429,30 @@
       gap: 8px 18px;
       font-size: 13px;
       color: #B0A99B;
-      padding-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .foot-meta a {
+    .foot-meta a, .motion-toggle {
       color: var(--gold-light);
       text-decoration: none;
+      background: none;
+      border: none;
+      font: inherit;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
       min-height: 40px;
     }
 
     .foot-meta a:visited { color: var(--gold-light); }
-    .foot-meta a:hover, .foot-meta a:focus-visible { text-decoration: underline; color: #FFFFFF; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .aurora, .bg-grid, .emblem-wrap, .orbit-1, .orbit-2, .orbit-3, .eyebrow-dot, .btn-primary, .eq-bars span {
-        animation: none !important;
-      }
-      .stage-content, .btn, .tile, .suggestion-item { transition: none !important; transform: none !important; }
-    }
+    .foot-meta a:hover, .foot-meta a:focus-visible,
+    .motion-toggle:hover, .motion-toggle:focus-visible { text-decoration: underline; color: #FFFFFF; outline: none; }
 
     @media (max-width: 720px) {
-      main.scene { padding: 28px 14px 28px; }
-      .emblem-wrap { width: 250px; height: 140px; }
-      .orbit-1 { width: 230px; height: 86px; }
-      .orbit-2 { width: 198px; height: 118px; }
-      .orbit-3 { width: 252px; height: 54px; }
+      main.scene { padding: 20px 14px 24px; }
+      .logo-stage { width: 184px; height: 184px; }
+      .logo-globe { width: 128px; height: 128px; }
       .tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .cta-row .btn { width: 100%; }
       .search-submit { padding: 0 16px; }
@@ -618,24 +464,30 @@
   </style>
 </head>
 <body>
-  <div class="bg-stage" aria-hidden="true">
-    <div class="aurora aurora-gold"></div>
-    <div class="aurora aurora-orange"></div>
-    <div class="aurora aurora-warm"></div>
-    <div class="grid-wrap"><div class="bg-grid"></div></div>
-    <canvas id="ambientParticles"></canvas>
-  </div>
+  <canvas id="cc3dStage" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
 
   <main class="scene">
-    <section class="stage-content" id="stage3d" aria-labelledby="errorHeading">
-      <div class="emblem-wrap" aria-hidden="true">
-        <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
-        <div class="orbit orbit-2"><span class="orbit-dot orbit-dot-gold"></span></div>
-        <div class="orbit orbit-3"></div>
-        <div class="error-code">404</div>
+    <section class="stage-content" aria-labelledby="errorHeading">
+      <div class="logo-stage" aria-hidden="true">
+        <div class="logo-halo"></div>
+        <img
+          id="logoGlobe"
+          class="logo-globe"
+          src="/images/brand/cc-globe-flame-logo.png"
+          alt="Christian Culture"
+          width="152"
+          height="152"
+        >
       </div>
+      <img
+        class="brand-wordmark"
+        src="/images/brand/polskieradio-cc-logo-white.png"
+        alt="polskieradio.cc — Christian Culture"
+        width="260"
+        height="130"
+      >
 
-      <span class="eyebrow"><span class="eyebrow-dot"></span>Christian Culture</span>
       <h1 id="errorHeading">Dobra treść jest o jeden klik stąd</h1>
       <p class="subtitle">
         Nie znaleźliśmy dokładnie tego adresu, ale nasz cały ekosystem — radio, Biblia, filmy, kursy i kluby — jest otwarty i czeka na Ciebie.
@@ -708,12 +560,15 @@
         </a>
       </nav>
 
-      <div class="foot-meta">
+      <div class="error-code-subtle">Błąd 404 • Strona niedostępna</div>
+
+      <footer class="foot-meta">
         <span id="audioStatus" aria-live="polite">Radio Christian Culture 24/7</span>
         <a href="/player">Otwórz Player →</a>
         <a href="/fundacja/">Fundacja</a>
         <a href="/o-nas">Zgłoś niedziałający link</a>
-      </div>
+        <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false">Wstrzymaj ruch 3D</button>
+      </footer>
     </section>
   </main>
 
@@ -745,27 +600,33 @@
         pathBox.hidden = false;
       }
 
-      // 2. Interactive pointer parallax for frameless 3D scene
-      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var stage = document.getElementById('stage3d');
+      // 2. Real-time 3D Projection Canvas Engine (rotating golden globe wireframe + 3 orbital rings + 3D starfield)
+      var canvas = document.getElementById('cc3dStage');
+      var logoEl = document.getElementById('logoGlobe');
+      var motionBtn = document.getElementById('motionToggle');
+      var motionPaused = false;
       var mouseX = 0, mouseY = 0;
-      if (!prefersReduced) {
-        window.addEventListener('pointermove', function (ev) {
-          if (ev.pointerType !== 'mouse') return;
-          mouseX = (ev.clientX / Math.max(window.innerWidth, 1) - 0.5);
-          mouseY = (ev.clientY / Math.max(window.innerHeight, 1) - 0.5);
-          if (stage) {
-            stage.style.transform = 'rotateY(' + (mouseX * 4).toFixed(2) + 'deg) rotateX(' + (-mouseY * 3).toFixed(2) + 'deg)';
-          }
-        }, { passive: true });
+
+      window.addEventListener('pointermove', function (ev) {
+        if (ev.pointerType !== 'mouse') return;
+        mouseX = (ev.clientX / Math.max(window.innerWidth, 1) - 0.5) * 2;
+        mouseY = (ev.clientY / Math.max(window.innerHeight, 1) - 0.5) * 2;
+      }, { passive: true });
+
+      if (motionBtn) {
+        motionBtn.addEventListener('click', function () {
+          motionPaused = !motionPaused;
+          motionBtn.setAttribute('aria-pressed', motionPaused ? 'true' : 'false');
+          motionBtn.textContent = motionPaused ? 'Wznów ruch 3D' : 'Wstrzymaj ruch 3D';
+        });
       }
 
-      // 3. Vivid floating golden/orange embers & bokeh orbs canvas
-      var canvas = document.getElementById('ambientParticles');
-      if (canvas && !prefersReduced && canvas.getContext) {
+      if (canvas && canvas.getContext) {
         var ctx = canvas.getContext('2d');
         var w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
-        var particles = [];
+        var stars = [];
+        var globePoints = [];
+
         var resize = function () {
           w = window.innerWidth;
           h = window.innerHeight;
@@ -775,55 +636,204 @@
         };
         resize();
         window.addEventListener('resize', resize, { passive: true });
-        for (var i = 0; i < 65; i++) {
-          var isBokeh = i % 9 === 0;
-          particles.push({
-            x: Math.random() * w,
-            y: Math.random() * h,
-            r: isBokeh ? (Math.random() * 14 + 6) : (Math.random() * 2.8 + 0.9),
-            vx: (Math.random() - 0.5) * (isBokeh ? 0.45 : 0.65),
-            vy: -(Math.random() * (isBokeh ? 0.55 : 1.15) + 0.35),
-            a: isBokeh ? (Math.random() * 0.14 + 0.06) : (Math.random() * 0.65 + 0.25),
-            orange: i % 5 === 0,
-            bokeh: isBokeh,
-            depth: Math.random() * 0.9 + 0.3
+
+        // 3D Starfield flying toward viewer
+        for (var i = 0; i < 140; i++) {
+          stars.push({
+            x: (Math.random() - 0.5) * 1800,
+            y: (Math.random() - 0.5) * 1200,
+            z: Math.random() * 1400 + 80,
+            r: Math.random() * 2.1 + 0.7,
+            orange: i % 5 === 0
           });
         }
-        var draw = function () {
-          if (!document.hidden) {
-            ctx.clearRect(0, 0, w, h);
-            for (var j = 0; j < particles.length; j++) {
-              var p = particles[j];
-              p.x += p.vx - mouseX * p.depth * 1.4;
-              p.y += p.vy - mouseY * p.depth * 0.8;
-              if (p.y < -24) { p.y = h + 24; p.x = Math.random() * w; }
-              if (p.x < -24) p.x = w + 24;
-              if (p.x > w + 24) p.x = -24;
 
+        // Fibonacci sphere points for golden 3D constellation shell
+        var totalPts = 96;
+        var golden = Math.PI * (3 - Math.sqrt(5));
+        for (var k = 0; k < totalPts; k++) {
+          var y = 1 - (k / (totalPts - 1)) * 2;
+          var rad = Math.sqrt(1 - y * y);
+          var theta = golden * k;
+          globePoints.push({ x: Math.cos(theta) * rad, y: y, z: Math.sin(theta) * rad });
+        }
+
+        function rotate3D(px, py, pz, ax, ay) {
+          // Rotate Y
+          var cy = Math.cos(ay), sy = Math.sin(ay);
+          var x1 = px * cy - pz * sy;
+          var z1 = px * sy + pz * cy;
+          // Rotate X
+          var cx = Math.cos(ax), sx = Math.sin(ax);
+          var y2 = py * cx - z1 * sx;
+          var z2 = py * sx + z1 * cx;
+          return { x: x1, y: y2, z: z2 };
+        }
+
+        function drawRing(cx, cy, radius, tiltX, tiltZ, angleOffset, color, dotColor, dotSize) {
+          var segs = 90;
+          var prev = null;
+          ctx.lineWidth = 1.4;
+          for (var s = 0; s <= segs; s++) {
+            var a = (s / segs) * Math.PI * 2 + angleOffset;
+            var rx = Math.cos(a) * radius;
+            var ry = Math.sin(a) * radius;
+            var rz = 0;
+            // Tilt X then Z
+            var p1y = ry * Math.cos(tiltX) - rz * Math.sin(tiltX);
+            var p1z = ry * Math.sin(tiltX) + rz * Math.cos(tiltX);
+            var p2x = rx * Math.cos(tiltZ) - p1y * Math.sin(tiltZ);
+            var p2y = rx * Math.sin(tiltZ) + p1y * Math.cos(tiltZ);
+            var scale = 650 / (650 + p1z);
+            var sx = cx + p2x * scale;
+            var sy = cy + p2y * scale;
+            if (prev) {
+              var alpha = p1z < 0 ? 0.58 : 0.16;
               ctx.beginPath();
-              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-              if (p.bokeh) {
-                var grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r);
-                if (p.orange) {
-                  grad.addColorStop(0, 'rgba(255,122,0,' + p.a + ')');
-                  grad.addColorStop(1, 'rgba(255,122,0,0)');
-                } else {
-                  grad.addColorStop(0, 'rgba(226,204,154,' + p.a + ')');
-                  grad.addColorStop(1, 'rgba(226,204,154,0)');
-                }
-                ctx.fillStyle = grad;
-              } else {
-                ctx.fillStyle = p.orange ? 'rgba(255,140,51,' + p.a + ')' : 'rgba(245,228,184,' + p.a + ')';
+              ctx.moveTo(prev.x, prev.y);
+              ctx.lineTo(sx, sy);
+              ctx.strokeStyle = color.replace('ALPHA', alpha.toFixed(2));
+              ctx.stroke();
+            }
+            prev = { x: sx, y: sy };
+          }
+          // Orbiting comet satellite
+          var satA = angleOffset * 2.2;
+          var ox = Math.cos(satA) * radius;
+          var oy = Math.sin(satA) * radius;
+          var oz = 0;
+          var sy1 = oy * Math.cos(tiltX) - oz * Math.sin(tiltX);
+          var sz1 = oy * Math.sin(tiltX) + oz * Math.cos(tiltX);
+          var sx2 = ox * Math.cos(tiltZ) - sy1 * Math.sin(tiltZ);
+          var sy2 = ox * Math.sin(tiltZ) + sy1 * Math.cos(tiltZ);
+          var sc = 650 / (650 + sz1);
+          var fx = cx + sx2 * sc;
+          var fy = cy + sy2 * sc;
+          var g = ctx.createRadialGradient(fx, fy, 0, fx, fy, dotSize * 3.4);
+          g.addColorStop(0, dotColor);
+          g.addColorStop(1, 'rgba(255,122,0,0)');
+          ctx.beginPath();
+          ctx.arc(fx, fy, dotSize * 3.4, 0, Math.PI * 2);
+          ctx.fillStyle = g;
+          ctx.fill();
+        }
+
+        var t = 0;
+        function render() {
+          if (!motionPaused && !document.hidden) {
+            t += 0.014;
+            ctx.clearRect(0, 0, w, h);
+
+            var centerX = w / 2;
+            var logoCenterY = logoEl ? (logoEl.getBoundingClientRect().top + logoEl.getBoundingClientRect().height / 2) : h * 0.22;
+
+            // Animate 3D floating logo itself
+            if (logoEl) {
+              var floatY = Math.sin(t * 1.45) * 9;
+              var rotY = Math.sin(t * 0.85) * 18 + mouseX * 14;
+              var rotX = Math.cos(t * 0.7) * 7 - mouseY * 10;
+              logoEl.style.transform =
+                'translateY(' + floatY.toFixed(1) + 'px) rotateY(' + rotY.toFixed(1) + 'deg) rotateX(' + rotX.toFixed(1) + 'deg)';
+            }
+
+            // A) 3D Depth Starfield flying forward
+            for (var i = 0; i < stars.length; i++) {
+              var st = stars[i];
+              st.z -= 2.6;
+              if (st.z <= 40) {
+                st.z = 1400;
+                st.x = (Math.random() - 0.5) * 1800;
+                st.y = (Math.random() - 0.5) * 1200;
               }
+              var persp = 420 / st.z;
+              var px = centerX + (st.x + mouseX * 80) * persp;
+              var py = h * 0.45 + (st.y + mouseY * 60) * persp;
+              var size = Math.max(0.5, st.r * persp * 1.35);
+              var alpha = Math.min(0.9, (1 - st.z / 1450) * 1.15);
+              if (px > -20 && px < w + 20 && py > -20 && py < h + 20) {
+                ctx.beginPath();
+                ctx.arc(px, py, size, 0, Math.PI * 2);
+                ctx.fillStyle = st.orange
+                  ? 'rgba(255,140,51,' + (alpha * 0.9).toFixed(2) + ')'
+                  : 'rgba(232,212,162,' + alpha.toFixed(2) + ')';
+                ctx.fill();
+              }
+            }
+
+            // B) Subtle 3D perspective horizon grid at bottom
+            var horizonY = h * 0.62;
+            ctx.strokeStyle = 'rgba(196,163,90,0.16)';
+            ctx.lineWidth = 1;
+            var gridOffset = (t * 48) % 60;
+            for (var gy = 0; gy < 12; gy++) {
+              var depth = ((gy * 60 + gridOffset) / 720);
+              var yLine = horizonY + Math.pow(depth, 2.15) * (h - horizonY + 80);
+              ctx.globalAlpha = Math.min(0.55, depth * 0.65);
+              ctx.beginPath();
+              ctx.moveTo(0, yLine);
+              ctx.lineTo(w, yLine);
+              ctx.stroke();
+            }
+            for (var gx = -8; gx <= 8; gx++) {
+              ctx.globalAlpha = 0.22;
+              ctx.beginPath();
+              ctx.moveTo(centerX + gx * 42, horizonY);
+              ctx.lineTo(centerX + gx * 240, h + 60);
+              ctx.stroke();
+            }
+            ctx.globalAlpha = 1;
+
+            // C) Rotating 3D Golden Geodesic Sphere behind logo
+            var sphereR = Math.min(w * 0.34, 210);
+            var ay = t * 0.52 + mouseX * 0.35;
+            var ax = t * 0.22 - mouseY * 0.25;
+            var projected = [];
+            for (var gp = 0; gp < globePoints.length; gp++) {
+              var pt = rotate3D(globePoints[gp].x, globePoints[gp].y, globePoints[gp].z, ax, ay);
+              var pScale = 600 / (600 + pt.z * sphereR);
+              projected.push({
+                x: centerX + pt.x * sphereR * pScale,
+                y: logoCenterY + pt.y * sphereR * pScale,
+                z: pt.z
+              });
+            }
+            // Constellation lines
+            for (var a = 0; a < projected.length; a++) {
+              for (var b = a + 1; b < projected.length; b++) {
+                var dx = projected[a].x - projected[b].x;
+                var dy = projected[a].y - projected[b].y;
+                var dist = Math.sqrt(dx * dx + dy * dy);
+                if (dist < sphereR * 0.42) {
+                  var depthA = (projected[a].z + projected[b].z) < 0 ? 0.26 : 0.08;
+                  ctx.strokeStyle = 'rgba(226,204,154,' + (depthA * (1 - dist / (sphereR * 0.42))).toFixed(3) + ')';
+                  ctx.lineWidth = 0.9;
+                  ctx.beginPath();
+                  ctx.moveTo(projected[a].x, projected[a].y);
+                  ctx.lineTo(projected[b].x, projected[b].y);
+                  ctx.stroke();
+                }
+              }
+            }
+            for (var d = 0; d < projected.length; d++) {
+              var pr = projected[d];
+              ctx.beginPath();
+              ctx.arc(pr.x, pr.y, pr.z < 0 ? 2.1 : 1.1, 0, Math.PI * 2);
+              ctx.fillStyle = pr.z < 0 ? 'rgba(255,224,156,0.75)' : 'rgba(196,163,90,0.22)';
               ctx.fill();
             }
+
+            // D) 3 Luminous 3D Orbital Rings around CC Logo
+            var ringBase = Math.min(w * 0.36, 152);
+            drawRing(centerX, logoCenterY, ringBase * 1.15, 1.18, -0.22, t * 0.9, 'rgba(226,204,154,ALPHA)', 'rgba(255,214,138,0.95)', 4.5);
+            drawRing(centerX, logoCenterY, ringBase * 0.96, 1.05, 0.48, -t * 1.15, 'rgba(255,122,0,ALPHA)', 'rgba(255,140,51,0.98)', 4.2);
+            drawRing(centerX, logoCenterY, ringBase * 1.32, 1.28, 0.08, t * 0.55, 'rgba(196,163,90,ALPHA)', 'rgba(255,235,190,0.85)', 3.6);
           }
-          requestAnimationFrame(draw);
-        };
-        draw();
+          requestAnimationFrame(render);
+        }
+        render();
       }
 
-      // 4. Inline Live Radio toggle
+      // 3. Inline Live Radio toggle
       var audio = document.getElementById('cc404Audio');
       var radioBtn = document.getElementById('radioPlayBtn');
       var radioLabel = document.getElementById('radioPlayLabel');
@@ -852,7 +862,7 @@
         });
       }
 
-      // 5. Smart slug extraction + @w index suggestions
+      // 4. Smart slug extraction + @w index suggestions
       function norm(str) {
         return String(str || '').toLowerCase()
           .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
