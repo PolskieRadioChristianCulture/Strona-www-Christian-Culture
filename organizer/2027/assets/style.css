@@ -77,8 +77,8 @@ header{background:rgba(13,13,15,.82);backdrop-filter:blur(14px);border-bottom:1p
 .cc-appnav{position:fixed;left:12px;right:12px;bottom:12px;z-index:75;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;
  background:rgba(22,22,26,.86);backdrop-filter:blur(18px);border:1px solid #ffffff1f;border-radius:22px;padding:8px;box-shadow:0 18px 44px #000c}
 .cc-appnav a,.cc-appnav button{background:none;border:0;color:#f5f0e8;text-decoration:none;font:inherit;font-weight:700;font-size:13px;
- display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px;border-radius:16px;cursor:pointer}
-.cc-appnav span{font-size:20px;line-height:1}
+ display:flex;align-items:center;justify-content:center;padding:10px 2px;border-radius:16px;cursor:pointer;min-height:52px}
+.cc-appnav .cc-nav-icon{width:27px;height:27px;display:block}
 .cc-appnav a:active,.cc-appnav button:active{background:#f57c0033}
 /* panel boczny z wytycznymi */
 #ccPanel{width:min(360px,90vw);background:rgba(20,20,24,.97);backdrop-filter:blur(18px)}
