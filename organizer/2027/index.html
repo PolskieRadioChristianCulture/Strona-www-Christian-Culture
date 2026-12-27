@@ -1199,7 +1199,15 @@ var spisClose=document.getElementById('ccSpisClose');
 if(spisClose)spisClose.addEventListener('click',function(){det.open=false;q.value='';document.querySelectorAll('#list li').forEach(function(li){li.style.display='';});det.scrollIntoView({behavior:'smooth',block:'start'});});
 })();
 </script>
-<script src="assets/fullscreen.js?v=20261227-1150" defer></script>
-<script src="assets/dots.js?v=20261227-1130" defer></script>
+<script>
+/* Pełny ekran z dolnej belki: otwiera ostatnią stronę jako natywną HTML
+   w pełnym ekranie (bez obrazkowej nakładki). Czat jest ikoną obok. */
+(function(){var b=document.getElementById('ccNavFull');if(!b)return;
+b.addEventListener('click',function(){
+  var last=1;try{last=parseInt(localStorage.getItem('organizer2027-ostatnia-strona')||'1',10)||1;}catch(e){}
+  if(last<1||last>1010)last=1;
+  location.href='strona-'+String(last).padStart(4,'0')+'/?pelny=1';
+});})();
+</script>
 <script src="assets/bottombar.js?v=20261227-1140" defer></script>
 </body></html>

@@ -83,3 +83,8 @@
 @media(prefers-reduced-motion:reduce){.np{animation:none}}
 @media print{header,.np-nav,.cc-actions,.cc-scan,.cc-appnav,#ccEdge,#ccMess,#npSaved{display:none!important}
  body{background:#fff}.np{box-shadow:none;border-radius:0}}
+
+/* Pełny ekran i czat w dolnej belce (Czarek 2026-12-27) */
+#npFs{display:none!important}
+body.np-is-full .cc-appnav{transform:none!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;z-index:98}
+.np.np-full{height:100dvh;padding-bottom:120px}
