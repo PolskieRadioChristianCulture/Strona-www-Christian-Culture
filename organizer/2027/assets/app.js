@@ -477,7 +477,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
         const dow=new Date(2027,cur,d).getDay(), href=dayLink[cur+'-'+d];
         const isToday=today.getFullYear()===2027&&today.getMonth()===cur&&today.getDate()===d;
         const feast=FEAST_SHORT[d+'-'+(cur+1)];
-        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${feast?' feast':''}${isToday?' today':''}" href="${href}?widok=rozkladowka" aria-label="${d} ${monthsGen[cur]} 2027${feast?' — święto biblijne: '+feast:''}"${feast?' title="Święto biblijne: '+feast+'"':''}>${d}${dow===6?'<i></i>':''}</a>`
+        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${isToday?' today':''}" href="${href}?widok=rozkladowka" aria-label="${d} ${monthsGen[cur]} 2027${feast?' — święto biblijne: '+feast:''}"${feast?' title="Święto biblijne: '+feast+'"':''}>${d}${dow===6?'<i></i>':''}</a>`
                    :`<span class="cc-cal-day off">${d}</span>`;
       }
       cal.querySelector('#ccCalGrid').innerHTML=html;
@@ -518,19 +518,24 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   window.__ccFeasts2027=F;
   var M={'stycznia':1,'lutego':2,'marca':3,'kwietnia':4,'maja':5,'czerwca':6,'lipca':7,'sierpnia':8,'września':9,'października':10,'listopada':11,'grudnia':12};
   function run(){
-    var h=document.querySelector('h1'); if(!h||document.querySelector('.cc-feast'))return;
+    var h=document.querySelector('h1');
     var m=h.textContent.match(/(\d+)\s+(\S+)\s+2027/);
-    if(m&&M[m[2]]&&F[m[1]+'-'+M[m[2]]]){
+    if(h&&m&&M[m[2]]&&F[m[1]+'-'+M[m[2]]]&&!document.querySelector('.cc-feast')){
       var p=document.createElement('p');p.className='cc-feast';
       p.style.cssText='background:#ff7a00;color:#111;font-weight:700;padding:.7rem 1rem;border-radius:.6rem;text-align:center';
       p.innerHTML='ŚWIĘTO BIBLIJNE: '+F[m[1]+'-'+M[m[2]]]+'<br><small>Święta rozpoczynają się o zachodzie słońca dnia poprzedniego.</small>';
       h.after(p); document.title=h.textContent.trim()+' • '+F[m[1]+'-'+M[m[2]]].split(' • ')[0];
-      return;
     }
-    if(!document.body.dataset.page&&!document.querySelector('.cc-feasts-home')){ /* spis: sekcja świąt */
-      var s=document.createElement('section');s.className='cc-feasts-home';var rows=Object.keys(F).map(function(k){var a=k.split('-');return '<li>'+a[0]+'.'+('0'+a[1]).slice(-2)+'.2027 — '+F[k]+'</li>';}).join('');
-      s.innerHTML='<h2>Święta biblijne 2027 (poza Szabatem)</h2><p class="small">Tydzień niedziela–sobota, siódmy dzień SZABAT. Święta z Trzeciej Księgi Mojżeszowej 23 rozpoczynają się o zachodzie słońca dnia poprzedniego.</p><ul>'+rows+'</ul>';
-      var q=document.querySelector('label[for="q"]'); if(q)q.before(s);
+    /* Święta jako dodatek w panelu Organizera (Czarek 2026-12-27):
+       nie są domyślnie widoczne na stronie — rozwijają się po kliknięciu w panelu. */
+    var panel=document.getElementById('ccPanel');
+    if(panel&&!panel.querySelector('.cc-feasts-panel')){
+      var d=document.createElement('details');d.className='cc-feasts-panel';
+      d.setAttribute('aria-label','Święta biblijne 2027 — dodatek');
+      var rows=Object.keys(F).map(function(k){var a=k.split('-');return '<li>'+a[0]+'.'+('0'+a[1]).slice(-2)+'.2027 — '+F[k]+'</li>';}).join('');
+      d.innerHTML='<summary>Święta biblijne 2027 — dodatek</summary><p class="small">Poza cotygodniowym Szabatem — z Trzeciej Księgi Mojżeszowej 23. Święta rozpoczynają się o zachodzie słońca dnia poprzedniego.</p><ul>'+rows+'</ul>';
+      var head=panel.querySelector('.cc-panel-head');
+      if(head)head.after(d);else panel.prepend(d);
     }
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
