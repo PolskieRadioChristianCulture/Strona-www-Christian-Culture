@@ -1,150 +1,867 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta name="robots" content="noindex,follow">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#050505">
+  <title>Strona nie została znaleziona (404) | Christian Culture</title>
+  <link rel="icon" href="/favicon.ico">
 
-      gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
-    </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
+  </script>
+  <script src="/js/cc-analytics.js?v=20261026_1" defer></script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Strona nie została znaleziona (404) | Christian Culture</title>
-    <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Fonts & Icons -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg: #050505;
+      --surface: rgba(18, 18, 18, 0.78);
+      --surface-solid: #141414;
+      --border: rgba(196, 163, 90, 0.28);
+      --border-strong: rgba(226, 204, 154, 0.52);
+      --gold: #C4A35A;
+      --gold-light: #E2CC9A;
+      --gold-dark: #A08040;
+      --orange: #FF7A00;
+      --orange-hover: #FF8C33;
+      --orange-active: #E56C00;
+      --text: #F5F2EA;
+      --muted: #B8B1A3;
+    }
 
-    <style>
-        :root {
-            --gold-primary: #d4af37;
-            --gold-light: #f3e5ab;
-            --dark-bg: #05070b;
-            --glass-bg: rgba(10, 14, 23, 0.88);
-            --glass-border: rgba(212, 175, 55, 0.35);
-        }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    html, body {
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
 
-        body, html {
-            width: 100%;
-            height: 100%;
-            background-color: var(--dark-bg);
-            background-image: radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.12) 0%, rgba(5, 7, 11, 0.98) 70%);
-            font-family: 'Outfit', sans-serif;
-            color: #ffffff;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 20px;
-        }
+    /* Ambient cinematic backdrop */
+    .bg-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(60% 45% at 50% 18%, rgba(196, 163, 90, 0.16) 0%, rgba(5, 5, 5, 0) 70%),
+        radial-gradient(40% 35% at 85% 85%, rgba(255, 122, 0, 0.10) 0%, rgba(5, 5, 5, 0) 75%),
+        radial-gradient(45% 40% at 12% 78%, rgba(196, 163, 90, 0.08) 0%, rgba(5, 5, 5, 0) 70%),
+        #050505;
+    }
 
-        .error-card {
-            background: var(--glass-bg);
-            border: 1.5px solid var(--glass-border);
-            border-radius: 24px;
-            padding: 45px 35px;
-            max-width: 550px;
-            width: 100%;
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            box-shadow: 0 15px 45px rgba(0,0,0,0.8), 0 0 35px rgba(212, 175, 55, 0.15);
-            animation: fadeIn 0.8s ease-out;
-        }
+    .bg-grid {
+      position: absolute;
+      inset: -40% -20% -20%;
+      background-image:
+        linear-gradient(rgba(196, 163, 90, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(196, 163, 90, 0.05) 1px, transparent 1px);
+      background-size: 64px 64px;
+      transform: perspective(650px) rotateX(62deg) translateY(14%);
+      transform-origin: center top;
+      mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.75) 35%, transparent 92%);
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.75) 35%, transparent 92%);
+      animation: gridDrift 18s linear infinite;
+    }
 
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+    @keyframes gridDrift {
+      from { background-position: 0 0; }
+      to { background-position: 0 64px; }
+    }
 
-        .error-code {
-            font-family: 'Cinzel', serif;
-            font-size: 5rem;
-            font-weight: 900;
-            color: var(--gold-primary);
-            line-height: 1;
-            margin-bottom: 10px;
-            text-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
-        }
+    canvas#ambientParticles {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
 
-        .error-title {
-            font-family: 'Cinzel', serif;
-            font-size: 1.6rem;
-            font-weight: 800;
-            color: #fff;
-            margin-bottom: 15px;
-        }
+    /* Main centered viewport */
+    main.scene {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px 40px;
+      perspective: 1400px;
+    }
 
-        .error-desc {
-            font-size: 1rem;
-            color: #a1a1aa;
-            line-height: 1.6;
-            margin-bottom: 30px;
-        }
+    .card-3d {
+      position: relative;
+      width: 100%;
+      max-width: 780px;
+      padding: 40px 32px 32px;
+      border-radius: 28px;
+      background: linear-gradient(155deg, rgba(26, 24, 20, 0.86) 0%, rgba(12, 12, 12, 0.92) 60%, rgba(18, 15, 11, 0.88) 100%);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      box-shadow:
+        0 32px 90px rgba(0, 0, 0, 0.85),
+        0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+        0 1px 0 rgba(226, 204, 154, 0.25) inset;
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out, box-shadow 0.25s ease;
+      text-align: center;
+      overflow: hidden;
+    }
 
-        .btn-home {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--gold-primary);
-            color: #000;
-            font-weight: 800;
-            font-size: 1rem;
-            padding: 14px 32px;
-            border-radius: 50px;
-            text-decoration: none;
-            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
-            transition: all 0.3s ease;
-        }
+    .card-3d::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 20%), rgba(226, 204, 154, 0.14), transparent 55%);
+      transition: opacity 0.25s ease;
+    }
 
-        .btn-home:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 35px rgba(212, 175, 55, 0.7);
-        }
+    .card-inner {
+      position: relative;
+      z-index: 2;
+      transform-style: preserve-3d;
+    }
 
-        .countdown-text {
-            margin-top: 20px;
-            font-size: 0.85rem;
-            color: #71717a;
-        }
-    </style>
+    /* Sculptural 3D 404 Orbital Emblem */
+    .emblem-wrap {
+      position: relative;
+      width: 240px;
+      height: 132px;
+      margin: 0 auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-style: preserve-3d;
+      transform: translateZ(34px);
+    }
+
+    .orbit {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid rgba(196, 163, 90, 0.36);
+      pointer-events: none;
+    }
+
+    .orbit-1 {
+      width: 228px;
+      height: 92px;
+      transform: rotateX(68deg) rotateZ(-14deg);
+      animation: orbitSpin1 14s linear infinite;
+      box-shadow: 0 0 24px rgba(196, 163, 90, 0.16);
+    }
+
+    .orbit-2 {
+      width: 196px;
+      height: 118px;
+      border-color: rgba(255, 122, 0, 0.32);
+      transform: rotateX(66deg) rotateZ(22deg);
+      animation: orbitSpin2 19s linear infinite reverse;
+    }
+
+    .orbit-dot {
+      position: absolute;
+      top: -4px;
+      left: 50%;
+      width: 8px;
+      height: 8px;
+      margin-left: -4px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 14px var(--orange), 0 0 28px rgba(255, 122, 0, 0.65);
+    }
+
+    @keyframes orbitSpin1 {
+      from { transform: rotateX(68deg) rotateZ(-14deg); }
+      to { transform: rotateX(68deg) rotateZ(346deg); }
+    }
+
+    @keyframes orbitSpin2 {
+      from { transform: rotateX(66deg) rotateZ(22deg); }
+      to { transform: rotateX(66deg) rotateZ(382deg); }
+    }
+
+    .error-code {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(4.2rem, 11vw, 5.8rem);
+      font-weight: 900;
+      line-height: 0.95;
+      letter-spacing: 0.04em;
+      background: linear-gradient(180deg, #FFF3D4 0%, #E2CC9A 38%, #C4A35A 72%, #8F6E2F 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 12px 26px rgba(196, 163, 90, 0.28));
+      user-select: none;
+      transform: translateZ(48px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 14px;
+      margin-bottom: 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(196, 163, 90, 0.1);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 10px var(--orange);
+    }
+
+    h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(1.35rem, 3.2vw, 1.9rem);
+      font-weight: 800;
+      letter-spacing: 0.015em;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      max-width: 560px;
+      margin: 0 auto 22px;
+      font-size: 15.5px;
+      line-height: 1.58;
+      color: var(--muted);
+    }
+
+    .missing-pill {
+      display: inline-block;
+      max-width: 100%;
+      margin: 0 0 20px;
+      padding: 6px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      color: #D7D0C2;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      word-break: break-all;
+    }
+
+    /* Search @w bar */
+    .search-box {
+      position: relative;
+      max-width: 560px;
+      margin: 0 auto 12px;
+    }
+
+    .search-form {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(8, 8, 8, 0.85);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .search-form:focus-within {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.22), 0 12px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      padding: 0 16px;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #FFFFFF;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    .search-input::placeholder { color: #8F897D; }
+
+    .search-submit {
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      border: none;
+      background: var(--orange);
+      color: #111111;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .search-submit:hover, .search-submit:focus-visible {
+      background: var(--orange-hover);
+      transform: translateY(-1px);
+    }
+
+    .search-submit:active { background: var(--orange-active); }
+
+    /* Live smart suggestions */
+    .suggestions {
+      max-width: 560px;
+      margin: 0 auto 22px;
+      text-align: left;
+      display: none;
+    }
+
+    .suggestions.visible { display: block; }
+
+    .suggestions-label {
+      font-size: 12px;
+      color: var(--gold-light);
+      margin: 10px 0 8px 6px;
+      font-weight: 600;
+    }
+
+    .suggestion-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .suggestion-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(196, 163, 90, 0.2);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .suggestion-item:visited { color: var(--text); }
+
+    .suggestion-item:hover, .suggestion-item:focus-visible {
+      background: rgba(196, 163, 90, 0.12);
+      border-color: var(--gold);
+      transform: translateX(3px);
+      outline: none;
+    }
+
+    .suggestion-title { font-size: 14px; font-weight: 600; color: #FFFFFF; }
+    .suggestion-arrow { color: var(--gold-light); font-size: 14px; flex-shrink: 0; }
+
+    /* Action CTA row */
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 18px 0 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: #111111;
+      box-shadow: 0 10px 28px rgba(255, 122, 0, 0.34);
+    }
+
+    .btn-primary:visited { color: #111111; }
+
+    .btn-primary:hover, .btn-primary:focus-visible {
+      background: var(--orange-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(255, 122, 0, 0.45);
+      outline: none;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--gold-light);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:visited { color: var(--gold-light); }
+
+    .btn-secondary:hover, .btn-secondary:focus-visible {
+      background: rgba(196, 163, 90, 0.14);
+      border-color: var(--gold-light);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    /* Animated equalizer inside radio button when playing */
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 14px;
+      width: 14px;
+    }
+
+    .eq-bars span {
+      display: block;
+      width: 3px;
+      background: currentColor;
+      border-radius: 2px;
+      height: 4px;
+    }
+
+    .is-playing .eq-bars span:nth-child(1) { animation: eq 0.8s ease-in-out infinite; }
+    .is-playing .eq-bars span:nth-child(2) { animation: eq 0.65s ease-in-out 0.15s infinite; }
+    .is-playing .eq-bars span:nth-child(3) { animation: eq 0.9s ease-in-out 0.3s infinite; }
+
+    @keyframes eq {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    /* 6 Destination 3D tiles */
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9E9789;
+      margin-bottom: 12px;
+    }
+
+    .tiles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .tile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      min-height: 76px;
+      padding: 14px;
+      border-radius: 16px;
+      text-decoration: none;
+      text-align: left;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid rgba(196, 163, 90, 0.22);
+      color: var(--text);
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tile:visited { color: var(--text); }
+
+    .tile:hover, .tile:focus-visible {
+      transform: translateY(-4px) scale(1.015);
+      border-color: var(--gold);
+      background: linear-gradient(160deg, rgba(196, 163, 90, 0.16) 0%, rgba(255, 255, 255, 0.03) 100%);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+      outline: none;
+    }
+
+    .tile-icon { font-size: 20px; line-height: 1; }
+    .tile-title { font-size: 14px; font-weight: 700; color: #FFFFFF; }
+    .tile-sub { font-size: 12px; color: var(--muted); }
+
+    .foot-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 16px;
+      font-size: 12.5px;
+      color: #9C9586;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .foot-meta a {
+      color: var(--gold-light);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+    }
+
+    .foot-meta a:visited { color: var(--gold-light); }
+    .foot-meta a:hover, .foot-meta a:focus-visible { text-decoration: underline; color: #FFFFFF; }
+
+    /* Accessibility & Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .bg-grid, .orbit-1, .orbit-2, .eq-bars span { animation: none !important; }
+      .card-3d, .btn, .tile, .suggestion-item { transition: none !important; transform: none !important; }
+    }
+
+    @media (max-width: 680px) {
+      .card-3d { padding: 28px 18px 22px; border-radius: 22px; }
+      .tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cta-row .btn { width: 100%; }
+      .search-submit { padding: 0 16px; }
+    }
+
+    @media (max-width: 390px) {
+      .tiles-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <canvas id="ambientParticles"></canvas>
+  </div>
 
-    <div class="error-card">
-        <div class="error-code">404</div>
-        <h1 class="error-title">STRONA NIE ZOSTAŁA ODNALEZIONA</h1>
-        <p class="error-desc">
-            Adres, którego szukasz, nie istnieje lub został przeniesiony pod nową lokalizację w ekosystemie Christian Culture.
+  <main class="scene">
+    <section class="card-3d" id="card3d" aria-labelledby="errorHeading">
+      <div class="card-inner">
+        <div class="emblem-wrap" aria-hidden="true">
+          <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
+          <div class="orbit orbit-2"></div>
+          <div class="error-code">404</div>
+        </div>
+
+        <span class="eyebrow"><span class="eyebrow-dot"></span>Christian Culture</span>
+        <h1 id="errorHeading">Dobra treść jest o jeden klik stąd</h1>
+        <p class="subtitle">
+          Nie znaleźliśmy dokładnie tego adresu, ale nasz cały ekosystem — radio, Biblia, filmy, kursy i kluby — jest otwarty i czeka na Ciebie.
         </p>
-        <a href="/" class="btn-home">
-            <i class="fa-solid fa-house"></i> POWRÓT DO STRONY GŁÓWNEJ
-        </a>
-        <p class="countdown-text">Szukasz czegoś konkretnego? <a href="/wyszukiwarka">Wyszukiwarka</a> · <a href="/Tablica">Tablica</a> · <a href="/player">Radio</a> · <a href="/biblia-audio">Biblia Audio</a> · <a href="/fundacja/">Fundacja</a></p>
-    </div>
 
-    <script>
+        <div id="missingPathBox" class="missing-pill" hidden></div>
+
+        <!-- Inteligentna wyszukiwarka @w -->
+        <div class="search-box">
+          <form class="search-form" id="searchForm" action="/szukaj" method="get" role="search">
+            <input
+              type="search"
+              id="searchInput"
+              name="q"
+              class="search-input"
+              placeholder="Szukaj w Christian Culture (np. Biblia, film, książka)..."
+              aria-label="Szukaj w ekosystemie Christian Culture"
+              autocomplete="off"
+            >
+            <button type="submit" class="search-submit">Szukaj</button>
+          </form>
+        </div>
+
+        <div id="suggestions" class="suggestions" aria-live="polite">
+          <div class="suggestions-label" id="suggestionsLabel">Może szukałeś właśnie tego:</div>
+          <div class="suggestion-list" id="suggestionList"></div>
+        </div>
+
+        <!-- Główne akcje -->
+        <div class="cta-row">
+          <button type="button" class="btn btn-primary" id="radioPlayBtn" aria-pressed="false">
+            <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span id="radioPlayLabel">Słuchaj radia na żywo</span>
+          </button>
+          <a href="/" class="btn btn-secondary">Strona główna</a>
+          <a href="/wyszukiwarka" class="btn btn-secondary">Pełna wyszukiwarka</a>
+        </div>
+
+        <div class="section-label">Dokąd pójść dalej?</div>
+        <nav class="tiles-grid" aria-label="Popularne działy Christian Culture">
+          <a class="tile" href="/vod">
+            <span class="tile-icon" aria-hidden="true">🎬</span>
+            <span class="tile-title">Kino VOD</span>
+            <span class="tile-sub">Filmy z lektorem za darmo</span>
+          </a>
+          <a class="tile" href="/biblia-audio">
+            <span class="tile-icon" aria-hidden="true">🎧</span>
+            <span class="tile-title">Biblia Audio</span>
+            <span class="tile-sub">Słowo Boże do słuchania</span>
+          </a>
+          <a class="tile" href="/mojabiblia">
+            <span class="tile-icon" aria-hidden="true">📖</span>
+            <span class="tile-title">MojaBiblia</span>
+            <span class="tile-sub">Czytaj i porównuj przekłady</span>
+          </a>
+          <a class="tile" href="/akademia">
+            <span class="tile-icon" aria-hidden="true">🎓</span>
+            <span class="tile-title">Akademia</span>
+            <span class="tile-sub">Kursy i rozważania dnia</span>
+          </a>
+          <a class="tile" href="/Tablica">
+            <span class="tile-icon" aria-hidden="true">💬</span>
+            <span class="tile-title">Tablica</span>
+            <span class="tile-sub">Aktualności i świadectwa</span>
+          </a>
+          <a class="tile" href="/kluby/">
+            <span class="tile-icon" aria-hidden="true">🤝</span>
+            <span class="tile-title">Kluby dyskusyjne</span>
+            <span class="tile-sub">Rozmowy w społeczności</span>
+          </a>
+        </nav>
+
+        <div class="foot-meta">
+          <span id="audioStatus" aria-live="polite">Radio Christian Culture 24/7</span>
+          <a href="/player">Otwórz Player →</a>
+          <a href="/fundacja/">Fundacja</a>
+          <a href="/o-nas">Zgłoś niedziałający link</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="cc404Audio" preload="none" src="https://stream.zeno.fm/s3j4gvzv93vvv"></audio>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // 1. GA4 page_not_found beacon
+      var rawPath = '/';
+      try {
+        rawPath = decodeURIComponent(location.pathname || '/');
+      } catch (e) {
+        rawPath = String(location.pathname || '/');
+      }
+      var missingPath = rawPath.slice(0, 120);
+      try {
+        var refHost = 'direct';
+        try { refHost = document.referrer ? new URL(document.referrer).hostname.slice(0, 80) : 'direct'; } catch (e) { refHost = 'invalid'; }
+        if (typeof gtag === 'function') {
+          gtag('event', 'page_not_found', { missing_path: missingPath, ref_host: refHost, transport_type: 'beacon' });
+        }
+      } catch (e) {}
+
+      // Show attempted path cleanly
+      var pathBox = document.getElementById('missingPathBox');
+      if (pathBox && missingPath && missingPath !== '/' && missingPath !== '/404' && missingPath !== '/404.html') {
+        pathBox.textContent = 'Szukany adres: ' + missingPath;
+        pathBox.hidden = false;
+      }
+
+      // 2. Interactive 3D parallax tilt + spotlight
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var card = document.getElementById('card3d');
+      if (card && !prefersReduced) {
+        card.addEventListener('pointermove', function (ev) {
+          if (ev.pointerType !== 'mouse') return;
+          var r = card.getBoundingClientRect();
+          var x = (ev.clientX - r.left) / r.width;
+          var y = (ev.clientY - r.top) / r.height;
+          var ry = (x - 0.5) * 9;
+          var rx = (0.5 - y) * 7;
+          card.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+          card.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+          card.style.transform = 'rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+        });
+        card.addEventListener('pointerleave', function () {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+        });
+      }
+
+      // 3. Lightweight golden particle field
+      var canvas = document.getElementById('ambientParticles');
+      if (canvas && !prefersReduced && canvas.getContext) {
+        var ctx = canvas.getContext('2d');
+        var w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var particles = [];
+        var resize = function () {
+          w = window.innerWidth;
+          h = window.innerHeight;
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        resize();
+        window.addEventListener('resize', resize, { passive: true });
+        for (var i = 0; i < 38; i++) {
+          particles.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.9 + 0.6,
+            vx: (Math.random() - 0.5) * 0.22,
+            vy: -(Math.random() * 0.28 + 0.08),
+            a: Math.random() * 0.55 + 0.15,
+            orange: i % 7 === 0
+          });
+        }
+        var rafId = null;
+        var draw = function () {
+          if (document.hidden) { rafId = requestAnimationFrame(draw); return; }
+          ctx.clearRect(0, 0, w, h);
+          for (var j = 0; j < particles.length; j++) {
+            var p = particles[j];
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+            if (p.x < -10) p.x = w + 10;
+            if (p.x > w + 10) p.x = -10;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = p.orange ? 'rgba(255,122,0,' + p.a + ')' : 'rgba(226,204,154,' + p.a + ')';
+            ctx.fill();
+          }
+          rafId = requestAnimationFrame(draw);
+        };
+        draw();
+      }
+
+      // 4. Inline Live Radio toggle
+      var audio = document.getElementById('cc404Audio');
+      var radioBtn = document.getElementById('radioPlayBtn');
+      var radioLabel = document.getElementById('radioPlayLabel');
+      var audioStatus = document.getElementById('audioStatus');
+      if (audio && radioBtn) {
+        radioBtn.addEventListener('click', function () {
+          if (audio.paused) {
+            radioLabel.textContent = 'Łączenie z radiem…';
+            audio.play().then(function () {
+              radioBtn.classList.add('is-playing');
+              radioBtn.setAttribute('aria-pressed', 'true');
+              radioLabel.textContent = 'Zatrzymaj radio';
+              if (audioStatus) audioStatus.textContent = 'Gra na żywo: Radio Christian Culture';
+              if (typeof gtag === 'function') gtag('event', 'cc_404_radio_play');
+            }).catch(function () {
+              radioLabel.textContent = 'Otwórz Player';
+              location.href = '/player';
+            });
+          } else {
+            audio.pause();
+            radioBtn.classList.remove('is-playing');
+            radioBtn.setAttribute('aria-pressed', 'false');
+            radioLabel.textContent = 'Słuchaj radia na żywo';
+            if (audioStatus) audioStatus.textContent = 'Radio Christian Culture 24/7';
+          }
+        });
+      }
+
+      // 5. Smart slug extraction + @w index suggestions
+      function norm(str) {
+        return String(str || '').toLowerCase()
+          .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+          .replace(/ł/g, 'l')
+          .replace(/[^a-z0-9]+/g, ' ').trim();
+      }
+
+      function slugToQuery(p) {
+        var clean = String(p || '')
+          .replace(/\.(html?|php|aspx?|pdf)$/i, '')
+          .replace(/([a-złąćęńóśźż])([A-ZŁĄĆĘŃÓŚŹŻ])/g, '$1 $2')
+          .replace(/[\/_\-+]+/g, ' ')
+          .replace(/\b(404|index|html)\b/gi, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+        return clean.slice(0, 60);
+      }
+
+      var inferredQuery = slugToQuery(missingPath);
+      var searchInput = document.getElementById('searchInput');
+      var sugBox = document.getElementById('suggestions');
+      var sugLabel = document.getElementById('suggestionsLabel');
+      var sugList = document.getElementById('suggestionList');
+      var searchIndex = [];
+
+      function esc(s) {
+        return String(s || '').replace(/[&<>"']/g, function (c) {
+          return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+        });
+      }
+
+      function safeHref(u) {
+        if (!u) return '/';
+        if (String(u).startsWith('/') && !String(u).startsWith('//')) return u;
         try {
-            var missingPath = String(location.pathname || '/').slice(0, 120);
-            var refHost = '';
-            try { refHost = document.referrer ? new URL(document.referrer).hostname.slice(0, 80) : 'direct'; } catch (e) { refHost = 'invalid'; }
-            if (typeof gtag === 'function') {
-                gtag('event', 'page_not_found', { missing_path: missingPath, ref_host: refHost, transport_type: 'beacon' });
-            }
+          var parsed = new URL(u);
+          if (parsed.protocol === 'https:' || parsed.protocol === 'http:') return parsed.href;
         } catch (e) {}
-    </script>
+        return '/';
+      }
+
+      function renderMatches(q, isAuto) {
+        if (!sugBox || !sugList) return;
+        var nq = norm(q);
+        if (!nq || !searchIndex.length) { sugBox.classList.remove('visible'); return; }
+        var words = nq.split(' ').filter(function (x) { return x.length >= 2; });
+        var scored = [];
+        for (var i = 0; i < searchIndex.length; i++) {
+          var it = searchIndex[i];
+          var hay = norm((it.title || '') + ' ' + (it.description || '') + ' ' + (Array.isArray(it.keywords) ? it.keywords.join(' ') : ''));
+          var score = 0;
+          if (hay.indexOf(nq) !== -1) score += 10;
+          for (var k = 0; k < words.length; k++) {
+            if (hay.indexOf(words[k]) !== -1) score += 3;
+            if (words[k].length >= 4 && hay.indexOf(words[k].slice(0, 4)) !== -1) score += 1;
+          }
+          if (score > 0) scored.push({ it: it, score: score });
+        }
+        scored.sort(function (a, b) { return b.score - a.score; });
+        var top = scored.slice(0, 4);
+        if (!top.length) { sugBox.classList.remove('visible'); return; }
+        if (sugLabel) sugLabel.textContent = isAuto ? 'Na podstawie adresu, może szukałeś:' : 'Podpowiedzi z wyszukiwarki:';
+        sugList.innerHTML = top.map(function (entry) {
+          var item = entry.it;
+          var icon = item.icon ? esc(item.icon) + ' ' : '';
+          return '<a class="suggestion-item" href="' + esc(safeHref(item.url)) + '">' +
+            '<span class="suggestion-title">' + icon + esc(item.title) + '</span>' +
+            '<span class="suggestion-arrow" aria-hidden="true">→</span>' +
+          '</a>';
+        }).join('');
+        sugBox.classList.add('visible');
+      }
+
+      if (inferredQuery && searchInput) {
+        searchInput.value = inferredQuery;
+      }
+
+      fetch('/data/cc-search-index.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (data && Array.isArray(data.items)) {
+            searchIndex = data.items;
+            if (inferredQuery) renderMatches(inferredQuery, true);
+          }
+        })
+        .catch(function () {});
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          renderMatches(searchInput.value, false);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
