@@ -28,7 +28,7 @@
 }catch(e){}})();
 </script>
 <link rel="canonical" href="https://polskieradio.cc/organizer/2027/">
-<link rel="stylesheet" href="assets/style.css?v=20261227-1315">
+<link rel="stylesheet" href="assets/style.css?v=20261227-1330">
 <style>
 :root{--cc-orange:#f57c00;--cc-gold:#e8b45a}
 body{background:#111;color:#f5f0e8;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding-bottom:228px}
@@ -116,6 +116,24 @@ header #ccTopBarFavBtn,header .cc-organizer-fav-btn{position:static!important;to
 header #ccTopBarFavBtn svg,header .cc-organizer-fav-btn svg{width:24px!important;height:24px!important;display:block!important;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 header #ccTopBarFavBtn.is-active svg{fill:#e8b45a;stroke:#e8b45a}
 .cc-appnav a[href*="/mess"] .cc-nav-icon{width:26px;height:26px}
+/* Profesjonalizm w każdym szczególe — panel Organizera (Czarek 2026-12-27):
+   jeden rytm odstępów, ikony konturowe 22 px, X bez okręgu, czytelny fokus. */
+#ccPanel{width:min(380px,92vw);padding:0 20px 28px;border-left:1px solid rgba(255,255,255,.14);box-shadow:-24px 0 64px rgba(0,0,0,.42);scrollbar-width:thin}
+.cc-panel-head{top:0;min-height:72px;gap:16px;padding:14px 0;margin:0 0 8px;border-bottom:1px solid rgba(255,255,255,.12);background:rgba(20,20,24,.98)}
+.cc-panel-head b{font-size:17px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#f5f0e8}
+.cc-panel-head button{width:44px;height:44px;min-width:44px;padding:0;border:0!important;border-radius:12px;background:transparent;color:#f5f0e8;box-shadow:none;transition:background .18s ease,color .18s ease,transform .18s ease}
+.cc-panel-head button svg{width:22px;height:22px;display:block}
+.cc-panel-head button:hover{background:rgba(255,255,255,.08);color:#ffb26b}
+.cc-panel-head button:active{transform:scale(.96)}
+.cc-panel-head button:focus-visible,#ccPanel a:focus-visible,#ccPanel summary:focus-visible{outline:2px solid #f57c00;outline-offset:2px}
+#ccPanel a{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;line-height:1.35;font-weight:600}
+#ccPanel a:hover{color:#ffb26b}
+#ccPanel .cc-ico-inline{width:22px;height:22px;flex:0 0 22px;margin:0;vertical-align:0;color:#ff8a1e}
+#ccPanel summary{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 4px;font-size:15px;line-height:1.35;font-weight:600;cursor:pointer;list-style:none}
+#ccPanel summary::-webkit-details-marker{display:none}
+#ccPanel h3{margin:24px 0 10px;font-size:15px;line-height:1.35;letter-spacing:.01em}
+#ccPanel p{line-height:1.6}
+@media(prefers-reduced-motion:reduce){.cc-panel-head button{transition:none}}
 </style></head><body>
 <header><b>Organizer Bliżej Boga 2027</b><button type="button" id="ccTopBarFavBtn" class="cc-topbar-fav-btn cc-fav-btn cc-organizer-fav-btn" data-cc-favorite-toggle="true" aria-label="Dodaj tę stronę do Ulubionych" title="Dodaj tę stronę do Ulubionych"><svg class="cc-fav-star-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></button></header><main>
 <section class="cc-hero" id="okladki">

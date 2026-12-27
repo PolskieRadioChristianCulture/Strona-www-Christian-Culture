@@ -210,3 +210,22 @@ header #ccTopBarFavBtn.is-active svg{fill:#c4a35a;stroke:#c4a35a}
 header #ccTopBarFavBtn svg,header .cc-organizer-fav-btn svg{width:24px;height:24px}
 header #ccTopBarFavBtn:hover{color:#ffb26b!important}
 .cc-appnav a[href*="/mess"] .cc-nav-icon{width:26px;height:26px}
+
+/* Profesjonalizm w każdym szczególe — panel Organizera (Czarek 2026-12-27):
+   jeden rytm odstępów, ikony konturowe 22 px, X bez okręgu, czytelny fokus. */
+#ccPanel{width:min(380px,92vw);padding:0 20px 28px;border-left:1px solid rgba(255,255,255,.14);box-shadow:-24px 0 64px rgba(0,0,0,.42);scrollbar-width:thin}
+.cc-panel-head{top:0;min-height:72px;gap:16px;padding:14px 0;margin:0 0 8px;border-bottom:1px solid rgba(255,255,255,.12);background:rgba(20,20,24,.98)}
+.cc-panel-head b{font-size:17px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:#f5f0e8}
+.cc-panel-head button{width:44px;height:44px;min-width:44px;padding:0;border:0!important;border-radius:12px;background:transparent;color:#f5f0e8;box-shadow:none;transition:background .18s ease,color .18s ease,transform .18s ease}
+.cc-panel-head button svg{width:22px;height:22px;display:block}
+.cc-panel-head button:hover{background:rgba(255,255,255,.08);color:#ffb26b}
+.cc-panel-head button:active{transform:scale(.96)}
+.cc-panel-head button:focus-visible,#ccPanel a:focus-visible,#ccPanel summary:focus-visible{outline:2px solid #f57c00;outline-offset:2px}
+#ccPanel a{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;line-height:1.35;font-weight:600}
+#ccPanel a:hover{color:#ffb26b}
+#ccPanel .cc-ico-inline{width:22px;height:22px;flex:0 0 22px;margin:0;vertical-align:0;color:#ff8a1e}
+#ccPanel summary{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 4px;font-size:15px;line-height:1.35;font-weight:600;cursor:pointer;list-style:none}
+#ccPanel summary::-webkit-details-marker{display:none}
+#ccPanel h3{margin:24px 0 10px;font-size:15px;line-height:1.35;letter-spacing:.01em}
+#ccPanel p{line-height:1.6}
+@media(prefers-reduced-motion:reduce){.cc-panel-head button{transition:none}}
