@@ -11,8 +11,24 @@
  document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,500);setTimeout(kill,2000);setTimeout(kill,5000);
 })();
 </script>
+<script>/* Jednorazowe czyszczenie starego cache service workera Organizera (Czarek 2026-12-27):
+   stara wersja SW serwowala assety stale-while-revalidate, wiec gwiazdka i ikona
+   czatu wygladaly jak sprzed poprawek mimo nowego kodu na produkcji. */
+(function(){try{
+  var KEY='cc-org-cache-v',VER='20261227-1315';
+  if(localStorage.getItem(KEY)===VER)return;
+  localStorage.setItem(KEY,VER);
+  var jobs=[];
+  if(window.caches&&caches.keys)jobs.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('cc-organizer')===0;}).map(function(k){return caches.delete(k);}));}));
+  if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations)jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.update?r.update().catch(function(){}):null;}));}));
+  if(jobs.length&&navigator.serviceWorker&&navigator.serviceWorker.controller&&!sessionStorage.getItem('cc-org-cache-reloaded')){
+    sessionStorage.setItem('cc-org-cache-reloaded','1');
+    Promise.all(jobs).then(function(){location.reload();}).catch(function(){});
+  }
+}catch(e){}})();
+</script>
 <link rel="canonical" href="https://polskieradio.cc/organizer/2027/">
-<link rel="stylesheet" href="assets/style.css?v=20261227-1240">
+<link rel="stylesheet" href="assets/style.css?v=20261227-1315">
 <style>
 :root{--cc-orange:#f57c00;--cc-gold:#e8b45a}
 body{background:#111;color:#f5f0e8;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding-bottom:228px}
@@ -1224,9 +1240,9 @@ b.addEventListener('click',function(){
   location.href='strona-'+String(last).padStart(4,'0')+'/?pelny=1';
 });})();
 </script>
-<script src="assets/bottombar.js?v=20261227-1240" defer></script>
+<script src="assets/bottombar.js?v=20261227-1315" defer></script>
 <script src="assets/google-calendar.js?v=20261227-gcal1" defer></script>
-<script src="/js/cc-favorites.js?v=20261227-organizer5" defer></script>
+<script src="/js/cc-favorites.js?v=20261227-organizer6" defer></script>
 <script>
 (function(){
 var ORG='https://polskieradio.cc/organizer/2027';

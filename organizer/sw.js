@@ -1,5 +1,5 @@
 /* Service Worker — Bliżej Boga (PWA Offline Shell & Plan Reminders) */
-const CACHE_NAME = 'cc-organizer-2027-v20261207_29';
+const CACHE_NAME = 'cc-organizer-2027-v20261227_30';
 const SHELL_ASSETS = [
   '/organizer/',
   '/organizer/index.html',
@@ -59,6 +59,24 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() => caches.match('/organizer/').then((r) => r || caches.match('/organizer/index.html')))
+    );
+    return;
+  }
+
+  // Organizer 2027 (Czarek 2026-12-27): zawsze najpierw siec, cache tylko
+  // jako offline fallback. Stale-while-revalidate pokazywalo poprzednia
+  // wersje gwiazdki i ikony czatu mimo nowego kodu na produkcji.
+  if (url.pathname.startsWith('/organizer/2027/')) {
+    event.respondWith(
+      fetch(req.url, { cache: 'no-store', credentials: 'same-origin' })
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
     );
     return;
   }
