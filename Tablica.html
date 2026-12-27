@@ -459,6 +459,7 @@ html[data-theme="light"] .cc-compose-ta,html[data-theme="light"] .cc-compose-inp
 .audio-strip{display:flex;align-items:center;gap:14px;padding:14px 17px 4px}
 .audio-strip .wave{flex:1;height:38px}
 .audio-strip .play{width:48px;height:48px;flex-basis:48px}
+.episode-audio audio{width:100%;height:44px}
 
 /* rolki mode */
 .posts.rolki{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -1021,9 +1022,13 @@ function postHTML(p, idx){
     media = '<div class="graphic '+gCls+'">'
       + '<span class="g-kicker">'+escapeHtml(p.graphic.kicker || '')+'</span><h3>'+gTitle+'</h3><p>'+escapeHtml(p.graphic.text || '')+'</p></div>';
   }
-  var audio = p.audio
-    ? '<div class="audio-strip"><button type="button" class="play" data-play-radio aria-label="Słuchaj radia i Biblii Audio">'+ICONS.play+'</button><div class="wave">'+waveHTML(30)+'</div></div>'
-    : '';
+  var epBase = (p.media && typeof p.media.audioB64Base === 'string' && /^\/audio\/[A-Za-z0-9._\/-]+$/.test(p.media.audioB64Base)) ? p.media.audioB64Base : '';
+  var epParts = epBase ? Math.min(40, Math.max(1, parseInt(p.media.audioB64Parts, 10) || 1)) : 0;
+  var audio = epBase
+    ? '<div class="audio-strip episode-audio"><audio controls preload="none" playsinline data-audio-base="'+escapeHtml(epBase)+'" data-audio-parts="'+epParts+'" aria-label="'+escapeHtml(p.media.audioLabel || 'Odtwarzacz wydania')+'"></audio></div>'
+    : (p.audio
+      ? '<div class="audio-strip"><button type="button" class="play" data-play-radio aria-label="Słuchaj radia i Biblii Audio">'+ICONS.play+'</button><div class="wave">'+waveHTML(30)+'</div></div>'
+      : '');
   var cta = '';
   if(p.cta && p.cta.label){
     var orangeCls = p.cta.orange ? ' orange' : '';
@@ -2162,5 +2167,36 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
 })();
 </script>
 <script src="/js/cc-social-icons.js?v=20261221c" defer></script>
+<script>
+/* Odtwarzacz wydania w poście Tablicy: audio hostowane w częściach base64 (jak na polskieradio.cc/wiadomości) */
+(function(){
+  var cache = {};
+  document.addEventListener('play', function(ev){
+    var el = ev.target;
+    if(!el || el.tagName !== 'AUDIO' || !el.dataset || !el.dataset.audioBase || el.dataset.loaded) return;
+    el.pause();
+    var base = el.dataset.audioBase;
+    var parts = Math.min(40, Math.max(1, parseInt(el.dataset.audioParts, 10) || 1));
+    if(!cache[base]){
+      cache[base] = Promise.all(Array.from({length: parts}, function(_, i){
+        return fetch(base + String(i + 1).padStart(2, '0'), {cache: 'force-cache'}).then(function(res){
+          if(!res.ok) throw new Error('audio ' + res.status);
+          return res.text();
+        });
+      })).then(function(chunks){
+        var bin = atob(chunks.join('').replace(/\s+/g, ''));
+        var bytes = new Uint8Array(bin.length);
+        for(var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return URL.createObjectURL(new Blob([bytes], {type: 'audio/mpeg'}));
+      }).catch(function(err){ delete cache[base]; throw err; });
+    }
+    cache[base].then(function(url){
+      el.dataset.loaded = '1';
+      if(el.src !== url){ el.src = url; el.load(); }
+      return el.play();
+    }).catch(function(){});
+  }, true);
+})();
+</script>
 </body>
 </html>
