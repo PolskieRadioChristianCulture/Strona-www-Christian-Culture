@@ -474,3 +474,61 @@ test('T21-T25: CSS ergonomics (min 44px touch targets, Classic Orange #FF7A00 CT
   const assistantCard = win.document.querySelector('[data-assistant-card="true"]');
   assert.ok(assistantCard, 'Dashboard must render pinned Asystent Christian Culture card when CCAssistant is active');
 });
+
+test('2026-12-27 LumiMess: Organizer answers, guest history persists, plus opens options, light theme contrast', () => {
+  const { win, api } = createAssistantFixture();
+
+  // 1) Pytania o Organizer nie trafiają już w Świadectwa/Akademię/Werset Dnia
+  for (const q of [
+    'Co to jest Organizer Bliżej Boga 2027?',
+    'Jak korzystać z Organizera?',
+    'Gdzie znajdę Organizer na 2027 rok?',
+  ]) {
+    const res = api.IntentRouter.route(q);
+    assert.equal(res.intent, 'organizer_2027', q);
+    assert.equal(res.actions[0].url, '/organizer/2027', q);
+    assert.match(res.replyText, /Organizer/);
+  }
+  const paper = api.IntentRouter.route('Czy Organizer jest też w wersji papierowej i ile kosztuje?');
+  assert.equal(paper.intent, 'organizer_2027');
+  assert.match(paper.replyText, /papierowa/);
+  assert.doesNotMatch(paper.replyText, /\d+\s*zł/, 'Nie zgadujemy ceny wersji papierowej');
+
+  // 5) Historia gościa zapisuje się w localStorage (przetrwa odświeżenie)
+  api.open();
+  api.UIController.sendUserQuery('Jak korzystać z Organizera?');
+  const stored = win.localStorage.getItem('cc_assistant_thread_v1_guest');
+  assert.ok(stored, 'Guest thread must be persisted in localStorage');
+  assert.match(stored, /Jak korzystać z Organizera/);
+
+  // 5b) Po przywróceniu logowania rozmowa gościa przechodzi na konto, a nie znika
+  api.ConversationAdapter.setCurrentUserId('user-after-login');
+  assert.ok(
+    api.ConversationAdapter.getMessages().some((m) => m.text.includes('Jak korzystać z Organizera')),
+    'Guest conversation must migrate to the account thread'
+  );
+  assert.equal(win.localStorage.getItem('cc_assistant_thread_v1_guest'), null);
+
+  // 4) „+” otwiera arkusz opcji zamiast przewijać rozmowę na górę
+  const scrollBody = win.document.getElementById('ccAsstScrollBody');
+  scrollBody.scrollTop = 321;
+  win.document.getElementById('ccAsstPlusBtn').click();
+  const backdrop = win.document.getElementById('ccAsstSheetBackdrop');
+  assert.equal(backdrop.classList.contains('open'), true);
+  assert.match(backdrop.textContent, /Więcej opcji/);
+  assert.match(backdrop.textContent, /Organizer Bliżej Boga 2027/);
+  assert.match(backdrop.textContent, /Wyczyść tę rozmowę/);
+  assert.notEqual(scrollBody.scrollTop, 0, 'Plus must not scroll the conversation to top');
+  assert.equal(win.document.getElementById('ccAsstPlusBtn').getAttribute('aria-expanded'), 'true');
+
+  // 2+3) Jasny motyw /mess (data-lumina-theme) ma czytelne dymki i przyciski wtórne
+  assert.match(assistantCss, /html\[data-lumina-theme="light"\][\s\S]*?--cc-asst-text-main:\s*#172033/);
+  assert.match(assistantCss, /html\[data-lumina-theme="light"\] \.cc-asst-msg-user \.cc-asst-bubble \{[\s\S]*?color:\s*#ffffff/);
+  assert.match(assistantCss, /html\[data-lumina-theme="light"\] \.cc-asst-action-secondary \{[\s\S]*?color:\s*#243048 !important/);
+  assert.match(assistantCss, /html\[data-lumina-theme="light"\] \.cc-asst-input \{[\s\S]*?color:\s*#0f172a/);
+
+  // 3b) Żaden przycisk akcji w odpowiedziach nie jest pusty
+  for (const btn of win.document.querySelectorAll('.cc-asst-action-btn')) {
+    assert.ok(btn.textContent.trim().length > 0, 'Action button label must not be empty');
+  }
+});
