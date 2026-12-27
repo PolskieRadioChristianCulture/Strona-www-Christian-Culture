@@ -27,6 +27,10 @@
         const active = idx === activeIdx;
         s.classList.toggle('is-active', active);
         s.setAttribute('aria-hidden', active ? 'false' : 'true');
+        if (active) {
+          const img = s.querySelector('img');
+          if (img) img.loading = 'eager';
+        }
       });
       if ($('spsCounter')) $('spsCounter').textContent = `${pos + 1} / ${order.length}`;
     };
@@ -71,6 +75,11 @@
         if (!card.hidden) count++;
       }
       $('empty').hidden = count > 0;
+      const sectionTitle = document.querySelector('.sps-section-title');
+      if (sectionTitle) {
+        const anyCompactVisible = [...document.querySelectorAll('.cover-compact')].some(c => !c.hidden);
+        sectionTitle.hidden = !anyCompactVisible;
+      }
     }
     $('filters').oninput = filter;
     $('filters').onsubmit = e => e.preventDefault();

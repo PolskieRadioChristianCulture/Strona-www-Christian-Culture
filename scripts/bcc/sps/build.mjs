@@ -30,8 +30,10 @@ const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').rep
 const root = path.resolve(import.meta.dirname,'../../..');
 const read = f => JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
 
+const generated = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'all-books-generated.json'), 'utf8'));
+
 export function loadStudies(chapters, preview) {
-  return entries.filter(e => e.status === 'published' || (preview && e.status === 'draft')).map(e => {
+  const handcrafted = entries.filter(e => e.status === 'published' || (preview && e.status === 'draft')).map(e => {
     const [book,c,v] = e.verseId.split('.');
     const chapter = chapters.find(ch => ch.bookId === book && ch.chapter === Number(c));
     const verse = chapter?.verses.find(x => x.id === e.verseId);
@@ -40,9 +42,18 @@ export function loadStudies(chapters, preview) {
     if (!verse || chapter.sourceEditionId !== e.source ||
         !(original?.greekFocus || original?.text || '').normalize().includes(phrase.normalize()) ||
         !e.tokens.some(t=>t[0]===e.form)) throw Error('Sprawdź źródło ' + e.verseId);
-    return {...e, quote:verse.text, ref:e.book+' '+c+','+v, shortRef:e.short+' '+c+','+v,
+    return {...e, featured: true, quote:verse.text, ref:e.book+' '+c+','+v, shortRef:e.short+' '+c+','+v,
       url:base+e.slug+'/', back:'/biblia-christian-culture/'+chapter.slug+'/'+c+'/#w'+v};
   });
+  const bookStudies = generated.filter(e => e.status === 'published' || (preview && e.status === 'draft')).map(e => ({
+    ...e,
+    featured: false,
+    form: e.word,
+    lemma: e.word,
+    meaning: e.strongLabel ? `Strong ${e.strongLabel}` : e.langLabel,
+    download: e.image
+  }));
+  return [...handcrafted, ...bookStudies];
 }
 
 function page(e, content, preview) {
@@ -64,19 +75,33 @@ ${preview ? '<meta name="robots" content="noindex,nofollow">' : '<script defer s
 <main>${content}<footer>Christian Culture • Słowo po Słowie</footer></main></body></html>`;
 }
 
-function cover(e, heading) {
-  return `<img src="${base+e.image}" width="1600" height="900" alt="${e.alt}">
-<strong>${e.ref}</strong><${heading}>${e.title}</${heading}>
-<span><bdi lang="${e.language}">${e.form}</bdi> <i>(${e.transliteration})</i> · ${e.meaning}</span>`;
+function cover(e, heading, lazy = false) {
+  const metaLine = e.featured
+    ? `<bdi lang="${e.language}">${e.form}</bdi> <i>(${e.transliteration})</i> · ${e.meaning}`
+    : `<bdi lang="${e.language}">${e.form}</bdi> · ${languages[e.language] || e.language}${e.strongLabel ? ' · ' + e.strongLabel : ''}`;
+  return `<img src="${base+e.image}" width="1600" height="900" alt="${escape(e.alt)}" loading="${lazy ? 'lazy' : 'eager'}" decoding="async">
+<strong>${escape(e.ref)}</strong><${heading}>${escape(e.featured ? e.title : e.form)}</${heading}>
+<span>${metaLine}</span>`;
 }
 
 function catalog(list) {
-  const options = key => [...new Set(list.map(e=>e[key]))].map(v=>`<option value="${v}">${languages[v] || v}</option>`).join('');
+  const options = key => [...new Set(list.map(e=>e[key]))].map(v=>`<option value="${escape(v)}">${escape(languages[v] || v)}</option>`).join('');
+  const uniqueBooks = new Set(list.map(e => e.book)).size;
+  const uniqueLangs = [...new Set(list.map(e => languages[e.language] || e.language))];
+  const featured = list.filter(e => e.featured);
+  const rest = list.filter(e => !e.featured);
   const slides = gallery.map((item, idx) => `<figure class="sps-slide${idx===0?' is-active':''}" data-slide="${idx}" aria-hidden="${idx===0?'false':'true'}">
-    <img src="${base+item.file}" width="1600" height="900" alt="${escape(item.alt)}" loading="${idx===0?'eager':'lazy'}" decoding="async">
+    <img src="${base+item.file}" width="1600" height="900" alt="${escape(item.alt)}" loading="eager" decoding="async">
     <figcaption><strong>${escape(item.note)}</strong><span>${escape(item.title)}</span></figcaption>
   </figure>`).join('\n  ');
+  const cardHtml = (e, compact) => `<a class="cover${compact ? ' cover-compact' : ''}" href="${e.url}" data-book="${escape(e.book)}" data-language="${e.language}"
+data-terms="${escape(keywords(e).join(' '))}">${cover(e, compact ? 'h3' : 'h2', compact)}<b>Poznaj słowo →</b></a>`;
   return `<h1>Słowo po Słowie</h1><p class="intro">${intro}</p>
+<div class="sps-stats" aria-label="Zakres opracowań">
+  <span><strong>${uniqueBooks}</strong> ksiąg Biblii</span>
+  <span><strong>${uniqueLangs.length}</strong> języki: ${escape(uniqueLangs.join(' · ').toLowerCase())}</span>
+  <span><strong>${list.length}</strong> opracowań</span>
+</div>
 <section class="sps-carousel" id="spsCarousel" aria-roledescription="carousel" aria-label="Biblijne obrazy serii Słowo po Słowie">
   <div class="sps-track">
   ${slides}
@@ -89,20 +114,37 @@ function catalog(list) {
   </div>
 </section>
 <form id="filters" role="search">
-<input id="query" type="search" aria-label="Szukaj słowa lub wersetu" placeholder="Szukaj słowa lub wersetu, np. J 8,12">
-<select id="book" aria-label="Księga"><option value="">Wszystkie księgi</option>${options('book')}</select>
+<input id="query" type="search" aria-label="Szukaj słowa, księgi lub wersetu" placeholder="Szukaj słowa, księgi lub wersetu, np. Rdz 1,1 lub J 8,12">
+<select id="book" aria-label="Księga"><option value="">Wszystkie księgi (${uniqueBooks})</option>${options('book')}</select>
 <select id="language" aria-label="Język"><option value="">Wszystkie języki</option>${options('language')}</select>
 <div id="empty" role="status" hidden>Brak wyników. <button type="reset">Wyczyść filtry</button></div></form>
-${list.map(e=>`<a class="cover" href="${e.url}" data-book="${e.book}" data-language="${e.language}"
-data-terms="${escape(keywords(e).join(' '))}">${cover(e,'h2')}<b>Poznaj słowo →</b></a>`).join('\n')}`;
+${featured.map(e => cardHtml(e, false)).join('\n')}
+<h2 class="sps-section-title">Wszystkie księgi Biblii</h2>
+<div class="sps-grid">
+${rest.map(e => cardHtml(e, true)).join('\n')}
+</div>`;
 }
-const keywords = e => [e.title,e.form,e.lemma,e.transliteration,e.meaning,e.ref,e.shortRef,e.verseId,e.quote,...e.tokens.flat()];
+const keywords = e => [
+  e.title, e.book, e.form, e.lemma, e.transliteration || '', e.meaning,
+  e.ref, e.shortRef, e.verseId, e.quote, e.strongLabel || '', languages[e.language] || '',
+  ...(e.tokens ? e.tokens.flat() : (e.lemmas || []))
+];
 
 function study(e) {
-  return `<div class="cover">${cover(e,'h1')}</div>
-<article><blockquote>${escape(e.quote)}</blockquote><cite>${e.ref} · Biblia Christian Culture</cite>
+  const isRtl = ['he','arc'].includes(e.language);
+  const strongUrl = e.strong
+    ? (e.language === 'grc'
+      ? `https://biblehub.com/greek/${e.strong}.htm`
+      : `https://biblehub.com/hebrew/${e.strong}.htm`)
+    : null;
+  const sourceFooter = e.language === 'grc'
+    ? `Tekst grecki według <a href="https://sblgnt.com/">The Greek New Testament: SBL Edition</a>, red. Michael W. Holmes, © 2010 Society of Biblical Literature i Logos Bible Software.${strongUrl ? ` Słownik <a href="${strongUrl}">Strong G${e.strong} · ${escape(e.lemma)}</a>.` : ''}`
+    : `Tekst ${e.language === 'arc' ? 'aramejski' : 'hebrajski'} według <a href="https://hb.openscriptures.org/">Westminster Leningrad Codex (OSHB)</a>.${strongUrl ? ` Słownik <a href="${strongUrl}">Strong H${e.strong} · ${escape(e.form)}</a>.` : ''}`;
+  if (e.featured) {
+    return `<div class="cover">${cover(e,'h1')}</div>
+<article><blockquote>${escape(e.quote)}</blockquote><cite>${escape(e.ref)} · Biblia Christian Culture</cite>
 <h2>Fragment w oryginale</h2>
-<div class="interlinear" dir="${['he','arc'].includes(e.language)?'rtl':'ltr'}">
+<div class="interlinear" dir="${isRtl?'rtl':'ltr'}">
 ${e.tokens.map(([word,latin,pl])=>`<span class="${word===e.form?'focus':''}"><b lang="${e.language}">${word}</b><i dir="ltr">${latin}</i><span dir="ltr" style="display:inline;padding:0;background:inherit">${pl}</span></span>`).join('')}
 </div><h2>Znaczenie słowa</h2>
 <p>Forma w wersecie <b lang="${e.language}">${e.form}</b> · Hasło słownikowe <b lang="${e.language}">${e.lemma}</b></p>
@@ -111,8 +153,23 @@ ${e.tokens.map(([word,latin,pl])=>`<span class="${word===e.form?'focus':''}"><b 
 <div class="actions"><a id="back" href="${e.back}">Czytaj w Biblii</a>
 <button id="share">Udostępnij</button><a download href="${base+e.download}">Pobierz grafikę</a></div>
 <p id="message" role="status"></p><input hidden readonly id="copy" aria-label="Link do opracowania">
-<footer>Tekst grecki według <a href="https://sblgnt.com/">The Greek New Testament: SBL Edition</a>, red. Michael W. Holmes, © 2010 Society of Biblical Literature i Logos Bible Software. Transliteracja i objaśnienia własne. Słownik <a href="https://biblehub.com/greek/${e.strong}.htm">Strong G${e.strong} · ${e.lemma}</a>.</footer>
+<footer>${sourceFooter}</footer>
 <a href="${base}">← Wszystkie słowa</a></article>`;
+  }
+  const lemmaChips = (e.lemmas || []).map(l => `<span class="sps-chip${l===e.form?' is-focus':''}" lang="${e.language}">${escape(l)}</span>`).join('');
+  return `<div class="cover">${cover(e,'h1')}</div>
+<article><blockquote>${escape(e.quote)}</blockquote><cite>${escape(e.ref)} · Biblia Christian Culture · ${languages[e.language] || e.language}</cite>
+<h2>Fragment w oryginale</h2>
+<p class="sps-original-line" dir="${isRtl?'rtl':'ltr'}" lang="${e.language}">${escape(e.originalText)}</p>
+${e.transliteration ? `<p class="sps-translit" dir="ltr"><i>${escape(e.transliteration)}</i></p>` : ''}
+${lemmaChips ? `<h2>Słowa i formy podstawowe</h2><div class="sps-chips" dir="${isRtl?'rtl':'ltr'}">${lemmaChips}</div>` : ''}
+<h2>Do refleksji</h2>
+<p>Przeczytaj ten werset w pełnym rozdziale Biblii Christian Culture i zwróć uwagę, jak wybrane słowo <b lang="${e.language}">${escape(e.form)}</b> porządkuje sens całego zdania.</p>
+<div class="actions"><a id="back" href="${e.back}">Czytaj w Biblii</a>
+<button id="share">Udostępnij</button><a download href="${base+e.image}">Pobierz grafikę</a></div>
+<p id="message" role="status"></p><input hidden readonly id="copy" aria-label="Link do opracowania">
+<footer>${sourceFooter}</footer>
+<a href="${base}">← Wszystkie księgi i słowa</a></article>`;
 }
 
 export function buildSeries(out, list, preview) {

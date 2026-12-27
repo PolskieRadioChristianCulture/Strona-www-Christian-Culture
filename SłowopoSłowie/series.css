@@ -13,6 +13,20 @@ form{margin:32px 0 24px}
 h1,h2,p{margin:0}
 h1{font:600 clamp(44px,6vw,80px)/1 var(--display);margin:40px 0 12px}
 .intro{max-width:680px;color:var(--muted);font-size:18px}
+.sps-stats{display:flex;flex-wrap:wrap;gap:10px 20px;margin:16px 0 0;color:var(--muted);font:500 15px/1.4 var(--sans)}
+.sps-stats strong{color:#ff8c33;font-weight:700}
+.sps-section-title{font:600 clamp(28px,3.2vw,40px)/1.1 var(--display);margin:42px 0 18px}
+.sps-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:44px}
+.cover-compact{min-height:250px;margin:0;padding:24px 28px;border-radius:8px;gap:8px}
+.cover-compact h3{font:600 clamp(30px,3vw,42px)/1.15 'Palatino Linotype','Noto Serif','SBL Hebrew','Ezra SIL','Gentium Plus','Times New Roman',serif;margin:0}
+.cover-compact span{font-size:16px}
+.sps-original-line{font:clamp(22px,2.8vw,30px)/1.7 'Palatino Linotype','Noto Serif','SBL Hebrew','Ezra SIL','Gentium Plus','Times New Roman',serif;padding:20px 24px;background:var(--surface);border-radius:8px;margin:16px 0;border:1px solid var(--line)}
+.sps-translit{color:var(--muted);font:italic 17px/1.6 var(--serif);margin:0 0 16px}
+.sps-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}
+.sps-chip{display:inline-flex;align-items:center;padding:8px 14px;border-radius:6px;background:var(--surface);border:1px solid var(--line);font:20px/1.2 'Palatino Linotype','Noto Serif','SBL Hebrew','Ezra SIL','Gentium Plus','Times New Roman',serif}
+.sps-chip.is-focus{background:#ff7a00;color:#17120c;border-color:#ff7a00;font-weight:700}
+[lang="he"],[lang="arc"]{font-family:'SBL Hebrew','Ezra SIL','Palatino Linotype','Noto Serif Hebrew','Times New Roman',serif}
+@media(max-width:850px){.sps-grid{grid-template-columns:1fr}}
 .sps-carousel{position:relative;margin:28px 0 12px;background:#000;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
 .sps-track{position:relative;aspect-ratio:16/9;max-height:460px;width:100%;background:#000}
 .sps-slide{position:absolute;inset:0;margin:0;opacity:0;pointer-events:none;transition:opacity .7s ease;background:#000}
