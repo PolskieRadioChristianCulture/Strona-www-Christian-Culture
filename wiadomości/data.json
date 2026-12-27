@@ -1,5 +1,40 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "audio": {
+        "hostedB64Parts": 9,
+        "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-27-poranne.mp3.b64.01",
+        "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)"
+      },
+      "date": "2026-12-27",
+      "durationSeconds": 183,
+      "edition": "rano",
+      "id": "wiadomosci-2026-12-27-poranne",
+      "title": "Wiadomości Christian Culture — wydanie poranne"
+    },
+    {
+      "audio": {
+        "hostedB64Parts": 9,
+        "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-25.mp3.b64.01",
+        "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)"
+      },
+      "date": "2026-12-25",
+      "durationSeconds": 180,
+      "id": "wiadomosci-2026-12-25",
+      "title": "Wiadomości Christian Culture — wydanie drugie"
+    },
+    {
+      "audio": {
+        "hostedB64Parts": 9,
+        "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-24.mp3.b64.01",
+        "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)"
+      },
+      "date": "2026-12-24",
+      "durationSeconds": 179,
+      "id": "wiadomosci-2026-12-24",
+      "title": "Wiadomości Christian Culture — wydanie pierwsze"
+    }
+  ],
   "latest": {
     "aiRecommendation": {
       "enabled": true,
@@ -10,10 +45,10 @@
       "driveFileId": "1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk",
       "driveViewUrl": "https://drive.google.com/file/d/1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk/view?usp=sharing",
       "fallbackUrl": "https://drive.google.com/uc?export=open&id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk",
-      "streamUrl": "https://drive.usercontent.google.com/download?id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk&export=download&confirm=t",
+      "hostedB64Parts": 9,
       "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-27-wieczor.mp3.b64.01",
       "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)",
-      "hostedB64Parts": 9
+      "streamUrl": "https://drive.usercontent.google.com/download?id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk&export=download&confirm=t"
     },
     "date": "2026-12-27",
     "durationSeconds": 181,

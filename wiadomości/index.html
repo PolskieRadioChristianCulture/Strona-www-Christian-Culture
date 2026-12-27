@@ -74,11 +74,11 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted)}
 </div>
 
 <section id="najnowsze"><div class="wrap">
-<div class="sectionhead"><div><p class="eyebrow">Najnowsze wydanie</p><h2>Fundacja i Patronite</h2></div><p class="muted">27 grudnia 2026 r. • wieczór</p></div>
+<div class="sectionhead"><div><p class="eyebrow">Najnowsze wydanie</p><h2>Fundacja i Patronite</h2></div><p class="muted" id="playerDate">27 grudnia 2026 r. • wieczór</p></div>
 <article class="player" id="latest">
-<div class="meta"><span>Wiadomości Christian Culture</span><span>3:01</span><span>Audio</span></div>
-<h3>1 180 zł już świeci — 46% fundamentu Fundacji</h3>
-<p class="muted">Budujemy Fundację Christian Culture, aby treści biblijne i duchowe pozostały bezpłatne. W wydaniu także zaproszenie do zostania Patronem, werset z Listu do Galatów oraz zapowiedź cyklu „HIOB — Kiedy tracisz wszystko”.</p>
+<div class="meta"><span>Wiadomości Christian Culture</span><span id="playerDuration">3:01</span><span>Audio</span></div>
+<h3 id="playerTitle">1 180 zł już świeci — 46% fundamentu Fundacji</h3>
+<p class="muted" id="playerDesc">Budujemy Fundację Christian Culture, aby treści biblijne i duchowe pozostały bezpłatne. W wydaniu także zaproszenie do zostania Patronem, werset z Listu do Galatów oraz zapowiedź cyklu „HIOB — Kiedy tracisz wszystko”.</p>
 <div class="topics"><span class="chip">Fundacja</span><span class="chip">Patronite</span><span class="chip">List do Galatów 6,9–10</span><span class="chip">Hiob</span><span class="chip">Modlitwa</span></div>
 <audio id="mainAudio" controls preload="none" playsinline data-audio-base="/audio/wiadomosci/wydanie-2026-12-27-wieczor.mp3.b64." data-audio-parts="9"></audio>
 <p class="muted" id="audioStatus" role="status" aria-live="polite">Naciśnij ▶ — wydanie ładuje się bezpośrednio z serwera polskieradio.cc.</p>
@@ -116,48 +116,65 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted)}
 <nav class="bottomnav" aria-label="Nawigacja mobilna" style="bottom:calc(96px + env(safe-area-inset-bottom))"><a href="#najnowsze">Wiadomości</a><a href="#archiwum">Archiwum</a><a href="https://polskieradio.cc/Tablica">Tablica</a><a href="https://polskieradio.cc/fundacja">wspieramTO</a></nav>
 
 <script>
+const latestEp={date:"27 grudnia 2026 r. • wieczór",title:"1 180 zł już świeci — 46% fundamentu Fundacji",desc:"Budujemy Fundację Christian Culture, aby treści biblijne i duchowe pozostały bezpłatne. W wydaniu także zaproszenie do zostania Patronem, werset z Listu do Galatów oraz zapowiedź cyklu „HIOB — Kiedy tracisz wszystko”.",dur:"3:01",base:"/audio/wiadomosci/wydanie-2026-12-27-wieczor.mp3.b64.",parts:9};
 const episodes=[
- {date:"27 grudnia 2026 r.",title:"Wiadomości Christian Culture — wydanie poranne",desc:"Najważniejsze informacje dnia, werset i modlitwa.",audio:""},
- {date:"25 grudnia 2026 r.",title:"Wiadomości Christian Culture — wydanie drugie",desc:"Serwis informacyjny misji z dobrym słowem i modlitwą.",audio:""},
- {date:"24 grudnia 2026 r.",title:"Wiadomości Christian Culture — wydanie pierwsze",desc:"Pierwsze wydanie codziennego serwisu Christian Culture.",audio:""}
+ {date:"27 grudnia 2026 r. • rano",title:"Wiadomości Christian Culture — wydanie poranne",desc:"Najważniejsze informacje dnia, werset i modlitwa.",dur:"3:03",base:"/audio/wiadomosci/wydanie-2026-12-27-poranne.mp3.b64.",parts:9},
+ {date:"25 grudnia 2026 r.",title:"Wiadomości Christian Culture — wydanie drugie",desc:"Serwis informacyjny misji z dobrym słowem i modlitwą.",dur:"3:00",base:"/audio/wiadomosci/wydanie-2026-12-25.mp3.b64.",parts:9},
+ {date:"24 grudnia 2026 r.",title:"Wiadomości Christian Culture — wydanie pierwsze",desc:"Pierwsze wydanie codziennego serwisu Christian Culture.",dur:"2:59",base:"/audio/wiadomosci/wydanie-2026-12-24.mp3.b64.",parts:9}
 ];
 const list=document.getElementById('archiveList');
 episodes.forEach(ep=>{
  const el=document.createElement('article');el.className='episode';
  el.innerHTML=`<img src="https://drive.google.com/thumbnail?id=1Ja3zPjQrItHGdCFMp-3PM5_l2cXD75uF&sz=w1200" alt=""><div><p class="eyebrow">${ep.date}</p><h3>${ep.title}</h3><p>${ep.desc}</p></div><button class="play" type="button" aria-label="Odtwórz: ${ep.title}"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>`;
- el.querySelector('button').addEventListener('click',()=>{document.getElementById('najnowsze').scrollIntoView({behavior:'smooth'});});
+ el.querySelector('button').addEventListener('click',()=>{playEpisode(ep);});
  list.appendChild(el);
 });
 const audio=document.getElementById('mainAudio');
 const audioStatus=document.getElementById('audioStatus');
-let audioLoadPromise=null;
-function audioFail(){audioStatus.innerHTML='Jeśli odtwarzacz nie rusza, <a href="https://drive.google.com/file/d/1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk/view?usp=sharing" target="_blank" rel="noopener">otwórz audio bezpośrednio</a>.';}
-async function loadAudio(){
- if(audio.src&&audio.src.startsWith('blob:'))return;
- if(!audioLoadPromise){
+let currentEp=latestEp;
+const blobCache=new Map();
+const loadPromises=new Map();
+function audioFail(){audioStatus.textContent='Nie udało się załadować tego wydania. Spróbuj ponownie za chwilę.';}
+async function loadAudio(ep){
+ ep=ep||currentEp;
+ if(blobCache.has(ep.base))return blobCache.get(ep.base);
+ if(!loadPromises.has(ep.base)){
   audioStatus.textContent='Ładuję wydanie z serwera polskieradio.cc…';
-  audioLoadPromise=(async()=>{
-   const total=Number(audio.dataset.audioParts);
-   const chunks=await Promise.all(Array.from({length:total},async(_,i)=>{
-    const res=await fetch(audio.dataset.audioBase+String(i+1).padStart(2,'0'),{cache:'force-cache'});
+  loadPromises.set(ep.base,(async()=>{
+   const chunks=await Promise.all(Array.from({length:ep.parts},async(_,i)=>{
+    const res=await fetch(ep.base+String(i+1).padStart(2,'0'),{cache:'force-cache'});
     if(!res.ok)throw new Error('audio '+res.status);
     return (await res.text()).replace(/\s+/g,'');
    }));
-   const text=chunks.join('');
-   const bin=atob(text);
+   const bin=atob(chunks.join(''));
    const bytes=new Uint8Array(bin.length);
    for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-   audio.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
-   audio.load();
-   audioStatus.textContent='Gotowe — odtwarzam z serwera polskieradio.cc.';
-  })().catch(e=>{audioLoadPromise=null;audioFail();throw e;});
+   const url=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+   blobCache.set(ep.base,url);
+   return url;
+  })().catch(e=>{loadPromises.delete(ep.base);audioFail();throw e;}));
  }
- await audioLoadPromise;
+ return loadPromises.get(ep.base);
 }
-async function playAudio(){await loadAudio();await audio.play();}
-audio.addEventListener('play',async()=>{if(!(audio.src&&audio.src.startsWith('blob:'))){audio.pause();try{await playAudio()}catch(e){}}});
-audio.addEventListener('error',()=>{if(audio.src&&audio.src.startsWith('blob:'))audioFail();},true);
-document.getElementById('heroPlay').addEventListener('click',async()=>{document.getElementById('najnowsze').scrollIntoView({behavior:'smooth'});try{await playAudio()}catch(e){}});
+async function playEpisode(ep){
+ currentEp=ep;
+ document.getElementById('playerDate').textContent=ep.date;
+ document.getElementById('playerTitle').textContent=ep.title;
+ document.getElementById('playerDesc').textContent=ep.desc;
+ document.getElementById('playerDuration').textContent=ep.dur;
+ document.getElementById('najnowsze').scrollIntoView({behavior:'smooth'});
+ try{
+  const url=await loadAudio(ep);
+  if(currentEp!==ep)return;
+  if(audio.src!==url){audio.src=url;audio.load();}
+  await audio.play();
+  audioStatus.textContent='Odtwarzam: '+ep.title+' ('+ep.date+').';
+ }catch(e){}
+}
+audio.addEventListener('play',async()=>{
+ if(!blobCache.has(currentEp.base)||audio.src!==blobCache.get(currentEp.base)){audio.pause();playEpisode(currentEp);}
+});
+document.getElementById('heroPlay').addEventListener('click',()=>{playEpisode(latestEp);});
 const status=document.getElementById('shareStatus');
 document.getElementById('copyLink').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('https://polskieradio.cc/wiadomości');status.textContent='Link skopiowany.'}catch(e){status.textContent='https://polskieradio.cc/wiadomości'}});
 document.getElementById('shareBtn').addEventListener('click',async()=>{const data={title:'Wiadomości Christian Culture',text:'Jezus Chrystus w centrum, dobre słowo i najważniejsze informacje dnia.',url:'https://polskieradio.cc/wiadomości'};try{if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(data.url);status.textContent='Link skopiowany — podaj go dalej.'}}catch(e){}});
