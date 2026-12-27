@@ -562,6 +562,38 @@
         100% { transform: scale(1.12); }
       }
 
+      /* Organizer Bliżej Boga 2027 (Czarek 2026-12-27): gwiazdka siedzi
+         W belce nagłówka, wyśrodkowana w jej wysokości — bez okręgu
+         i bez pływania na granicy belki. Cel dotyku 44px, sama konturowa
+         gwiazdka, tło przezroczyste. */
+      .cc-topbar-fav-btn.cc-organizer-fav-btn {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+        margin: 0;
+        border: 0;
+        border-radius: 12px;
+        background: transparent;
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        align-self: center;
+      }
+      .cc-topbar-fav-btn.cc-organizer-fav-btn:hover,
+      .cc-topbar-fav-btn.cc-organizer-fav-btn.is-active {
+        background: rgba(212, 169, 74, 0.14) !important;
+        border-color: transparent !important;
+        box-shadow: none !important;
+        transform: none;
+      }
+      .cc-topbar-fav-btn.cc-organizer-fav-btn svg {
+        width: 22px;
+        height: 22px;
+        min-width: 22px;
+        min-height: 22px;
+      }
+
       /* Pływająca belka dla stron bez dedykowanego kontenera nawigacji */
       .cc-floating-topbar-wrap {
         position: fixed;
@@ -847,6 +879,17 @@
     `;
 
     let mounted = false;
+
+    // 0. Organizer Bliżej Boga 2027: gwiazdka W belce nagłówka (header jest
+    // flex z align-items:center), nigdy jako pływający okrąg na jej granicy.
+    if (/^\/organizer\/2027(?:\/|$)/.test(path)) {
+      const organizerHeader = document.querySelector('header');
+      if (organizerHeader) {
+        favBtn.classList.add('cc-organizer-fav-btn');
+        organizerHeader.appendChild(favBtn);
+        mounted = true;
+      }
+    }
 
     // 1. Standard dla wszystkich lekcji i rozważań Akademii Biblijnej LUMINA (.ak-header, .cin-header, .cin-topbar)
     const academySupportAnchor = document.querySelector(
