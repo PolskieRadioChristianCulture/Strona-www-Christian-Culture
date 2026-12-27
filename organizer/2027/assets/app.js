@@ -5,7 +5,7 @@ window.CCIcon=function(name){
     board:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
     book:'<path d="M12 6c-2-1.5-4.5-2-8-2v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2V4c-3.5 0-6 .5-8 2z"/><path d="M12 6v14"/>',
     sparkles:'<path d="M12 3l1.7 4.6L18 9l-4.3 1.4L12 15l-1.7-4.6L6 9l4.3-1.4z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
-    chat:'<path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4c-1.3 0-2.6-.3-3.7-.9L3 21l2-5.9a8.4 8.4 0 1 1 16-3.6z"/><circle cx="8" cy="11.5" r="0.8"/><circle cx="12" cy="11.5" r="0.8"/><circle cx="16" cy="11.5" r="0.8"/>',
+    chat:'<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/>',
     heart:'<path d="M12 20.5S4 15.5 4 9.8A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/>',
     cake:'<path d="M4 21h16M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6"/><path d="M5 17c2 1.5 4-1.5 6 0s4-1.5 6 0 2 .8 2 .8M12 13V9"/><path d="M12 6.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6z"/>',
     dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/>',
@@ -25,6 +25,9 @@ window.CCIcon=function(name){
   return '<svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+(p[name]||p.book)+'</svg>';
 };
 (function(){var st=document.createElement('style');st.textContent='.cc-ico{width:1.15em;height:1.15em;vertical-align:-.22em;flex:none}button .cc-ico,a .cc-ico{margin-right:.35em}#ccEdge .cc-ico,#ccClose .cc-ico,.cc-modal-x .cc-ico,#ccCalPrev .cc-ico,#ccCalNext .cc-ico{margin-right:0}.cc-appnav .cc-ico{width:22px;height:22px;display:block;margin:0 auto 2px}.cc-cover-book .cc-ico{width:44px;height:44px;margin:0}';document.head.appendChild(st);})();
+/* Gwiazdka W górnej belce także na stronach dni (Czarek 2026-12-27):
+   krytyczny styl wprost z app.js, niezależny od cache style.css. */
+(function(){var st=document.createElement('style');st.textContent='header{min-height:64px!important;align-items:center!important}header #ccTopBarFavBtn,header .cc-organizer-fav-btn{position:static!important;top:auto!important;right:auto!important;transform:none!important;margin:0 0 0 auto!important;align-self:center!important;flex:0 0 auto!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;color:#e8b45a!important;cursor:pointer;display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:0!important}header #ccTopBarFavBtn svg,header .cc-organizer-fav-btn svg{width:24px!important;height:24px!important;display:block!important;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}header #ccTopBarFavBtn.is-active svg{fill:#e8b45a;stroke:#e8b45a}.cc-appnav a[href*="/mess"] .cc-nav-icon{width:26px;height:26px}';document.head.appendChild(st);})();
 /* Bez przycisku „w górę” (Prezes 2026-12-23 17:14): ani globalny złoty #backToTopBtn
    z js/cc-back-to-top.js, ani #ccTop NIE montują się w Organizerze. */
 (function(){window.CCBackToTop=true;
@@ -366,7 +369,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     <a href="${base}#kalendarz" aria-label="Kalendarz" title="Kalendarz"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></a>
     ${pn>=FIRST_DAY_PAGE?'<button type="button" id="ccNavScan" aria-label="Skan" title="Skan"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg></button>':''}
     <button type="button" id="ccNavFull" aria-label="Pełny ekran i notatki" title="Pełny ekran"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-    <a href="https://polskieradio.cc/mess" aria-label="Czat LumiMess" title="Czat"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4c-1.3 0-2.6-.3-3.7-.9L3 21l2-5.9a8.4 8.4 0 1 1 16-3.6z"/><circle cx="8" cy="11.5" r="0.8"/><circle cx="12" cy="11.5" r="0.8"/><circle cx="16" cy="11.5" r="0.8"/></svg></a>
+    <a href="https://polskieradio.cc/mess" aria-label="Czat LumiMess" title="Czat"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/></svg></a>
     <button type="button" id="ccNavPanel" aria-label="Panel" title="Panel"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>`;
     nav.style.gridTemplateColumns=`repeat(${nav.children.length},1fr)`;
   document.body.appendChild(nav);
@@ -556,7 +559,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 /* Natywne strony HTML (Czarek 2026-12-27): pełny ekran i kropki obsługuje
    native.js na prawdziwej stronie — bez obrazkowych nakładek fullscreen.js/dots.js.
    Pełny ekran i czat są ikonami w dolnej belce, bez pływających przycisków. */
-(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer4';s.defer=true;document.head.appendChild(s);})();
+(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer5';s.defer=true;document.head.appendChild(s);})();
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1300';document.head.appendChild(s);})();
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
