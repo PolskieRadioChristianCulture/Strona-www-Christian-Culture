@@ -57,7 +57,7 @@ function ccOutlineIcon(name){
   +'#ccFullSaved{flex:1;color:#ffd9b3;font-size:13px}'
   +'#ccFullNotesRow button{background:#f57c00;color:#141414;border:0;border-radius:999px;padding:11px 18px;font-weight:900;cursor:pointer}'
   +'#ccFullNotesRow button.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}'
-  +'#ccFullLaunch{position:fixed;left:16px;bottom:150px;z-index:9998;background:#f57c00;color:#141414;border:0;border-radius:999px;padding:13px 18px;font:900 15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.55);cursor:pointer}'
+  +'#ccFullLaunch{position:fixed;left:16px;bottom:var(--cc-fab-bottom,168px);z-index:9998;background:#f57c00;color:#141414;border:0;border-radius:999px;padding:13px 18px;font:900 15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.55);cursor:pointer}'
   +'@media (prefers-reduced-motion:reduce){#ccFullImg,#ccFullBar,#ccFullNav,#ccFullHint{transition:none!important}}';
   document.head.appendChild(style);
 
