@@ -19,7 +19,15 @@
     var y=window.scrollY||doc.scrollTop||0;
     var nearBottom=(y+window.innerHeight>=height-140);
     var fits=height<=window.innerHeight+8; /* krótka strona: belka widoczna */
-    var show=true; /* belka aplikacji zawsze dostępna (test 2026-12-27) */
+    /* Zwykły widok: belka zawsze dostępna. Pełny ekran (Czarek
+       2026-12-27 13:45): belka przeszkadza, więc pokazuje się tylko
+       na dole kartki — kartka przewija się sama (.np-full), nie okno. */
+    var show=true;
+    if(document.body&&document.body.classList.contains('np-is-full')){
+      var art=document.getElementById('npArticle');
+      show=!!art&&(art.scrollHeight<=art.clientHeight+8||
+        art.scrollTop+art.clientHeight>=art.scrollHeight-140);
+    }
     /* Pomarańczowe przyciski („Pełny ekran • Notatki”, LumiMess) zawsze
        nad belką z odstępem — mierzymy belkę, nie zgadujemy wysokości. */
     var navBottom=parseFloat(window.getComputedStyle(nav).bottom)||76;
@@ -30,6 +38,8 @@
   }
   function schedule(){ if(!ticking){ ticking=true; requestAnimationFrame(update); } }
   window.addEventListener('scroll',schedule,{passive:true});
+  /* przewijanie kartki w pełnym ekranie nie bąbelkuje do okna — capture */
+  document.addEventListener('scroll',schedule,{passive:true,capture:true});
   window.addEventListener('resize',schedule,{passive:true});
   window.addEventListener('orientationchange',schedule);
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',update);
@@ -38,6 +48,11 @@
     var mo=new MutationObserver(function(){ if(document.querySelector('.cc-appnav')){ update(); } });
     mo.observe(document.documentElement,{childList:true,subtree:true});
     setTimeout(function(){ mo.disconnect(); },10000);
+  }
+  window.__ccBottomBarUpdate=update;
+  /* wejście/wyjście z pełnego ekranu zmienia klasę body — reaguj od razu */
+  if(window.MutationObserver&&document.body){
+    new MutationObserver(schedule).observe(document.body,{attributes:true,attributeFilter:['class']});
   }
   update(); setTimeout(update,300); setTimeout(update,1200);
 })();

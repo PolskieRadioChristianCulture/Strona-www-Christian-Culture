@@ -83,9 +83,14 @@
 @media print{header,.np-nav,.cc-actions,.cc-scan,.cc-appnav,#ccEdge,#ccMess,#npSaved{display:none!important}
  body{background:#fff}.np{box-shadow:none;border-radius:0}}
 
-/* Pełny ekran i czat w dolnej belce (Czarek 2026-12-27) */
+/* Pełny ekran i czat w dolnej belce (Czarek 2026-12-27).
+   W pełnym ekranie belka NIE wisi cały czas nad kartką: pokazuje się
+   tylko na dole strony (klasa cc-bar-hidden z bottombar.js/native.js),
+   u góry i w środku jest schowana i nie zasłania treści. */
 #npFs{display:none!important}
-body.np-is-full .cc-appnav{transform:none!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;z-index:98}
+body.np-is-full .cc-appnav{z-index:98;transition:transform .35s ease,opacity .35s ease,visibility .35s}
+body.np-is-full .cc-appnav.cc-bar-hidden{transform:translateY(calc(100% + 96px))!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+@media(prefers-reduced-motion:reduce){body.np-is-full .cc-appnav{transition:none}}
 .np.np-full{height:100dvh;padding-bottom:120px}
 
 .np{transform-origin:left center;transition:transform .26s ease,opacity .26s ease}.np-flip-next{transform:perspective(1400px) rotateY(-18deg);opacity:.35}.np-flip-prev{transform-origin:right center;transform:perspective(1400px) rotateY(18deg);opacity:.35}.np #notes{margin-top:28px}.np.np-full #notes{display:block}@media(prefers-reduced-motion:reduce){.np{transition:none}}

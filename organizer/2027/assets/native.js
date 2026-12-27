@@ -126,6 +126,29 @@
      Widok np-full zamiast requestFullscreen, żeby dolna belka z czatem
      i pisaniem zostały dostępne także w pełnym ekranie. */
   try{localStorage.setItem('organizer2027-ostatnia-strona',String(pn));}catch(e){}
+  /* Belka w pełnym ekranie tylko na dole kartki (Czarek 2026-12-27
+     13:45): u góry i w środku schowana, wraca po przewinięciu na sam
+     dół (próg 140 px, jak wcześniej). Krótka kartka mieszcząca się
+     w całości = dół od razu, belka widoczna. Po wyjściu z pełnego
+     ekranu belka wraca na stałe, jak w zwykłym widoku. */
+  function updateBar(){
+    var nav=document.querySelector('.cc-appnav');
+    if(!nav||!article) return;
+    var full=article.classList.contains('np-full');
+    var show=!full||article.scrollHeight<=article.clientHeight+8||
+      article.scrollTop+article.clientHeight>=article.scrollHeight-140;
+    nav.classList.toggle('cc-bar-hidden',!show);
+    nav.setAttribute('aria-hidden',show?'false':'true');
+    try{nav.inert=!show;}catch(e){}
+  }
+  var barTick=false;
+  function scheduleBar(){
+    if(barTick) return; barTick=true;
+    requestAnimationFrame(function(){barTick=false;updateBar();});
+  }
+  if(article) article.addEventListener('scroll',scheduleBar,{passive:true});
+  window.addEventListener('resize',scheduleBar,{passive:true});
+  window.addEventListener('orientationchange',scheduleBar);
   function setFull(on){
     if(!article) return;
     article.classList.toggle('np-full',on);
@@ -134,6 +157,8 @@
     var b=document.getElementById('ccNavFull');
     if(b){b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?'Zamknij pełny ekran':'Pełny ekran i notatki');}
     if(on) article.scrollTop=0;
+    updateBar(); scheduleBar();
+    if(window.__ccBottomBarUpdate) window.__ccBottomBarUpdate();
   }
   function toggleFull(){ setFull(!(article&&article.classList.contains('np-full'))); }
   var fsBtn=document.getElementById('npFs');
