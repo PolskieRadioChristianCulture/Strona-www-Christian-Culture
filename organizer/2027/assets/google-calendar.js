@@ -1,4 +1,9 @@
-/* Organizer Bliżej Boga 2027 — Kalendarz Google w bezpiecznym trybie.
+/* Organizer Bliżej Boga 2027 — Kalendarz Google TYLKO na stronach dni.
+   Strona główna NIE pokazuje listy wydarzeń ani formularza (Czarek
+   2026-12-27: wielka długa lista na głównej w niczym nie pomaga) —
+   tam jest wyłącznie pozycja w panelu prowadząca do wyboru dnia.
+   Wydarzenia wpisują się na stronie konkretnego dnia Organizera.
+   Bezpieczny tryb:
    Zakres calendar.events jest zakresem wrażliwym Google. Dopóki aplikacja
    OAuth nie przejdzie weryfikacji Google, nie uruchamiamy przepływu zgody,
    bo użytkownik widzi czerwony ekran „niebezpieczne”. Zamiast tego:
@@ -32,17 +37,39 @@
     return new Date(2027,MONTHS[m[2].toLowerCase()],parseInt(m[1],10));
   }
   var pageDate=pn?parsePageDate():null;
-  var rangeStart,rangeEnd,rangeLabel;
-  if(pageDate){
-    rangeStart=new Date(pageDate);rangeStart.setHours(0,0,0,0);
-    rangeEnd=new Date(pageDate);rangeEnd.setHours(23,59,59,999);
-    rangeLabel='Wydarzenia tego dnia';
-  }else{
-    var now=new Date();var start2027=new Date(2027,0,1);
-    rangeStart=now>start2027?new Date(now.getFullYear(),now.getMonth(),now.getDate()):start2027;
-    rangeEnd=new Date(rangeStart);rangeEnd.setDate(rangeEnd.getDate()+14);rangeEnd.setHours(23,59,59,999);
-    rangeLabel='Najbliższe 14 dni';
+  if(!pageDate){
+    /* Strona główna i strony bez daty: ŻADNEJ listy wydarzeń, formularza
+       ani pobierania kalendarza. Tylko pozycja w panelu Organizera,
+       która prowadzi do kalendarza wyboru dnia. */
+    var addDayPickerShortcut=function(){
+      var panel=document.getElementById('ccPanel');
+      if(!panel||panel.querySelector('[data-cc-gcal-link]'))return;
+      var onMain=!pn;
+      var a=document.createElement('a');
+      a.href=onMain?'#kalendarz':'../#kalendarz';
+      a.dataset.ccGcalLink='1';
+      a.title='Wybierz dzień Organizera — Kalendarz Google jest na stronie dnia';
+      a.setAttribute('aria-label','Kalendarz Google — wybierz dzień Organizera');
+      a.innerHTML='<svg class="cc-gcal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="width:22px;height:22px;flex:none"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Kalendarz Google';
+      a.addEventListener('click',function(){
+        panel.classList.remove('open');
+        var scrim=document.getElementById('ccScrim');if(scrim)scrim.classList.remove('show');
+        if(onMain){
+          var cal=document.getElementById('kalendarz');
+          if(cal)setTimeout(function(){cal.scrollIntoView({behavior:'smooth',block:'start'});},60);
+        }
+      });
+      var head=panel.querySelector('.cc-panel-head');
+      if(head)head.insertAdjacentElement('afterend',a);else panel.prepend(a);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addDayPickerShortcut);
+    else addDayPickerShortcut();
+    setTimeout(addDayPickerShortcut,800);setTimeout(addDayPickerShortcut,2500);
+    return;
   }
+  var rangeStart=new Date(pageDate);rangeStart.setHours(0,0,0,0);
+  var rangeEnd=new Date(pageDate);rangeEnd.setHours(23,59,59,999);
+  var rangeLabel='Wydarzenia tego dnia';
 
   var style=document.createElement('style');
   style.textContent=[
@@ -88,11 +115,9 @@
 
   function mount(){
     if(section.isConnected)return;
-    var cal=document.getElementById('kalendarz');
     var article=document.getElementById('npArticle');
     var main=document.querySelector('main');
-    if(cal)cal.insertAdjacentElement('afterend',section);
-    else if(article)article.insertAdjacentElement('afterend',section);
+    if(article)article.insertAdjacentElement('afterend',section);
     else if(main)main.appendChild(section);
     else document.body.appendChild(section);
     addPanelShortcut();
@@ -206,9 +231,7 @@
       renderEvents();return;
     }
     var st=engine?engine.status:'UNKNOWN';
-    intro.textContent=pageDate?
-      'Twoje wydarzenia Google dla tego dnia Organizera. Możesz dodać, zmienić albo usunąć wydarzenie oraz przenieść je do planu dnia.':
-      'Twoje najbliższe wydarzenia Google obok kalendarza Organizera. Możesz dodać wydarzenie bez wychodzenia z Organizera.';
+    intro.textContent='Twoje wydarzenia Google dla tego dnia Organizera. Możesz dodać, zmienić albo usunąć wydarzenie oraz przenieść je do planu dnia.';
     if(st==='CONNECTED'||st==='SYNCING'){
       setBadge(st==='SYNCING'?'Synchronizacja…':'Połączony','on');
       form.hidden=false;
@@ -386,7 +409,7 @@
     }
   }
   function setDefaultForm(){
-    var d=pageDate||rangeStart;
+    var d=pageDate;
     section.querySelector('#ccGcalDate').value=isoDate(d);
     section.querySelector('#ccGcalStart').value='09:00';
     section.querySelector('#ccGcalEnd').value='10:00';
