@@ -282,9 +282,13 @@
     var overlay = null, currentPage = 0, raf = 0;
 
     function fullPage() {
-      var m = title && title.textContent.match(/(\d{1,4})/);
-      if (m) return parseInt(m[1], 10);
-      m = location.hash.match(/strona-(\d{1,4})/);
+      /* Numer strony wyłącznie z danych widoku (data-page / data-n / hash),
+         nigdy z tytułu — tytuł zawiera rok 2027. */
+      var n = parseInt(box.dataset.page || '0', 10);
+      if (n) return n;
+      n = parseInt((img.dataset && img.dataset.n) || '0', 10);
+      if (n) return n;
+      var m = location.hash.match(/strona-(\d{1,4})/);
       return m ? parseInt(m[1], 10) : 0;
     }
     function rebuild(page) {
@@ -322,6 +326,11 @@
       align();
       raf = requestAnimationFrame(loop);
     }
+    document.addEventListener('cc-organizer-page', function (e) {
+      var p = e && e.detail && e.detail.page;
+      if (p && box.classList.contains('open') && p !== currentPage) rebuild(p);
+      align();
+    });
     new MutationObserver(function () {
       if (box.classList.contains('open') && !raf) raf = requestAnimationFrame(loop);
     }).observe(box, { attributes: true, attributeFilter: ['class'] });

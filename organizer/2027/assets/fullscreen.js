@@ -65,7 +65,7 @@ function ccOutlineIcon(name){
   function ccCleanLabels(){
     document.querySelectorAll('header a').forEach(function(a){if(/Spis\s+1010/i.test(a.textContent))a.remove();});
     document.querySelectorAll('#list a, summary').forEach(function(el){
-      el.textContent=el.textContent.replace(/^Strona \d+\s*—\s*/,'').replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*\(1010\)/g,'').replace(/\s*—\s*rozwiń spis/i,'');
+      el.textContent=el.textContent.replace(/^Strona \d+\s*—\s*/,'').replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*—\s*(lewa|prawa)\s*$/i,'').replace(/\s*\(1010\)/g,'').replace(/\s*—\s*rozwiń spis/i,'');
     });
   }
   ccCleanLabels();document.addEventListener('DOMContentLoaded',ccCleanLabels);setTimeout(ccCleanLabels,300);
@@ -198,9 +198,10 @@ function ccOutlineIcon(name){
   }
   function finishFlip(commit){
     if(!flip) return;
-    var target=flip.target, fromSrc=flip.fromSrc;
+    var target=flip.target, fromSrc=flip.fromSrc, dir=flip.dir;
+    var readySrc=(dir>0&&underImg.getAttribute('src'))?underImg.getAttribute('src'):'';
     clearFlip();
-    if(commit) show(target);
+    if(commit){ if(readySrc) img.src=readySrc; show(target); }
     else if(fromSrc) img.src=fromSrc;
     layoutPage();
   }
@@ -233,6 +234,8 @@ function ccOutlineIcon(name){
     if(flip) clearFlip();
     if(cur&&notesDirty) saveNotes();
     cur=Math.max(1,Math.min(TOTAL,n)); zoom=false; panX=0; panY=0;
+    box.dataset.page=String(cur); img.dataset.n=String(cur);
+    try{document.dispatchEvent(new CustomEvent('cc-organizer-page',{detail:{page:cur}}));}catch(e){}
     var target=cur;
     title.textContent='Organizer Bliżej Boga 2027';
     img.alt='Organizer Bliżej Boga 2027';
@@ -289,6 +292,7 @@ function ccOutlineIcon(name){
   });
   var startX=0,startY=0,dx=0,dy=0,dragging=false,lastTap=0,lastMoveX=0,lastMoveT=0,velX=0,dragStartT=0;
   stage.addEventListener('pointerdown',function(e){
+    if(e.target.closest&&e.target.closest('button,a,.cc-dot,#ccFullNav')) return;
     if(flip&&flip.animating) return;
     dragging=true; startX=e.clientX; startY=e.clientY; dx=0; dy=0;
     lastMoveX=e.clientX; lastMoveT=performance.now(); dragStartT=lastMoveT; velX=0;
@@ -379,6 +383,11 @@ function ccOutlineIcon(name){
     return false;
   }
   [0,300,1000,2500,5000].forEach(function(ms){setTimeout(function(){autoOpen();refreshLaunch();},ms);});
-  window.addEventListener('storage',function(){autoOpen();refreshLaunch();});
+  window.addEventListener('storage',function(e){
+    if(e&&e.key&&cur&&e.key===notesKey(cur)&&!notesDirty&&document.activeElement!==notesText){
+      notesText.value=e.newValue||'';
+    }
+    autoOpen();refreshLaunch();
+  });
   window.ccOrganizerFull=function(n){return openFull(n,true);};
 })();
