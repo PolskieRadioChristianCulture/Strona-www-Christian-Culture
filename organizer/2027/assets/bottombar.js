@@ -183,3 +183,9 @@
   window.addEventListener('storage',render);
   window.addEventListener('lumina-auth-state',function(){ setTimeout(render,300); });
 })();
+
+/* Organizer — synchronizacja telefon–komputer dla zalogowanego użytkownika
+   Google/Lumina (assets/sync.js, istniejący backend Lumina/Firebase). */
+(function(){if(window.__ccOrganizerSyncLoader)return;window.__ccOrganizerSyncLoader=true;
+var pn=parseInt((document.body&&document.body.dataset.page)||'0',10)||0;
+var s=document.createElement('script');s.src=(pn?'../':'')+'assets/sync.js?v=20261227-sync1';s.defer=true;document.head.appendChild(s);})();
