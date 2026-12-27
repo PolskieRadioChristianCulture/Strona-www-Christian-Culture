@@ -52,7 +52,8 @@
     strongShards: {},
     spsVerses: null,
     glosyPl: null,
-    booksIntro: null
+    booksIntro: null,
+    commentaries: null
   };
 
   function esc(str) {
@@ -178,8 +179,51 @@
       '<button type="button" class="bcc-btn" id="bccCompareUbgToggle" aria-pressed="false">Porównaj (UBG-2025)</button>' +
       '<button type="button" class="bcc-btn" id="bccChapterXrefsBtn" aria-expanded="false">Odsyłacze rozdziału</button>' +
       '<button type="button" class="bcc-btn" id="bccBookIntroBtn" aria-expanded="false">Wprowadzenie do księgi</button>' +
+      '<button type="button" class="bcc-btn" id="bccChapterCommBtn" aria-expanded="false">Komentarz 3-poziomowy</button>' +
       '<a class="bcc-btn" href="/biblia-christian-culture/studium/#porownywarka&amp;book=' + encodeURIComponent(ctx.bookId) + '&amp;ch=' + encodeURIComponent(ctx.chapter) + '">Centrum Studiowania →</a>';
     panelPrzeklad.insertBefore(strip, versesWrap);
+
+    var chapterCommBox = document.createElement('div');
+    chapterCommBox.id = 'bccChapterCommBox';
+    chapterCommBox.className = 'bcc-study-inline-box';
+    chapterCommBox.hidden = true;
+    panelPrzeklad.insertBefore(chapterCommBox, versesWrap);
+
+    var chapterCommBtn = document.getElementById('bccChapterCommBtn');
+    chapterCommBtn.addEventListener('click', async function () {
+      var willOpen = chapterCommBox.hidden;
+      chapterCommBox.hidden = !willOpen;
+      chapterCommBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (!willOpen) return;
+      chapterCommBox.innerHTML = '<p class="bcc-status-msg" style="margin:0;">Wczytywanie Komentarza 3-Poziomowego...</p>';
+      try {
+        if (!cache.commentaries) {
+          cache.commentaries = await fetchJson('/data/bcc-study/context/commentaries.json');
+        }
+        var chKey = ctx.bookId + '.' + ctx.chapter;
+        var entry = (cache.commentaries.entries || []).find(function (e) { return e.key === chKey; });
+        if (!entry) {
+          chapterCommBox.innerHTML =
+            '<div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold);font-weight:700;margin-bottom:6px;">Poziom 4 · Komentarze redakcyjne CC (NIE-PISMO)</div>' +
+            '<p style="margin:0 0 8px;font-size:14px;">Ten rozdział nie ma jeszcze osobnego komentarza 3-poziomowego. Możesz otworzyć <strong>Wprowadzenie do księgi</strong> powyżej albo przeglądać 21 gotowych komentarzy do kluczowych rozdziałów Pisma.</p>' +
+            '<p style="margin:0;font-size:13.5px;"><a href="/biblia-christian-culture/studium/#praktyka&amp;sub=commentaries" style="color:var(--gold);font-weight:600;">Zobacz wszystkie 21 Komentarzy 3-Poziomowych →</a></p>';
+          return;
+        }
+        var strongsHtml = (entry.strongs || []).map(function (sc) {
+          return '<a href="/biblia-christian-culture/studium/#konkordancja&amp;strong=' + encodeURIComponent(sc) + '" style="display:inline-block;padding:2px 8px;border:1px solid var(--border);border-radius:999px;font-size:12px;text-decoration:none;margin-right:4px;">' + esc(sc) + '</a>';
+        }).join('');
+        var pracHtml = (entry.practical || []).map(function (q) { return '<li style="margin-bottom:4px;">' + esc(q) + '</li>'; }).join('');
+        chapterCommBox.innerHTML =
+          '<div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold);font-weight:700;margin-bottom:6px;">Poziom 4 · Komentarz 3-Poziomowy CC (NIE-PISMO) — ' + esc(entry.title) + '</div>' +
+          '<p style="margin:0 0 8px;font-size:14px;"><strong>1. Szybki:</strong> ' + esc(entry.quick) + '</p>' +
+          '<p style="margin:0 0 8px;font-size:14px;"><strong>2. Egzegetyczny:</strong> ' + esc(entry.exegetical) + '</p>' +
+          (strongsHtml ? '<div style="margin:0 0 8px;font-size:12.5px;"><strong>Hasła Stronga:</strong> ' + strongsHtml + '</div>' : '') +
+          '<div style="margin:0 0 8px;font-size:14px;"><strong>3. Praktyczny (pytania do refleksji):</strong><ol style="margin:4px 0 0;padding-left:20px;">' + pracHtml + '</ol></div>' +
+          '<p style="margin:0;font-size:13.5px;"><a href="/biblia-christian-culture/studium/#praktyka&amp;sub=commentaries&amp;comm=' + encodeURIComponent(entry.key) + '" style="color:var(--gold);font-weight:600;">Otwórz w Centrum Studiowania (Komentarze &amp; Plany) →</a></p>';
+      } catch (_) {
+        chapterCommBox.innerHTML = '<p style="margin:0;font-size:13.5px;">Nie udało się wczytać komentarza.</p>';
+      }
+    });
 
     var bookIntroBox = document.createElement('div');
     bookIntroBox.id = 'bccBookIntroBox';

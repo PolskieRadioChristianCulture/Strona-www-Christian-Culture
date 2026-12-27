@@ -280,7 +280,7 @@
 
   // Tab management + URL hash sync
   function activateTab(tabName, updateHash) {
-    var valid = ['przeglad', 'konkordancja', 'porownywarka', 'slowo-po-slowie', 'slownik', 'synopsa', 'moje-studium'];
+    var valid = ['przeglad', 'konkordancja', 'porownywarka', 'slowo-po-slowie', 'slownik', 'synopsa', 'kontekst', 'praktyka', 'moje-studium'];
     if (valid.indexOf(tabName) === -1) tabName = 'przeglad';
     state.activeTab = tabName;
     document.querySelectorAll('[data-st-tab]').forEach(function (btn) {
@@ -1736,7 +1736,8 @@
           schema: 'bcc-moje-studium-backup-v2',
           exportedAt: new Date().toISOString(),
           annotations: loadJsonStorage(ANNOT_KEY, {}),
-          journal: loadJsonStorage(JOURNAL_KEY, [])
+          journal: loadJsonStorage(JOURNAL_KEY, []),
+          readingPlans: loadJsonStorage('bcc_reading_plans_v1', {})
         };
         var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
         var a = document.createElement('a');
@@ -1772,6 +1773,17 @@
                 if (item && !seenIds.has(item.id)) curJ.push(item);
               });
               saveJsonStorage(JOURNAL_KEY, curJ);
+            }
+            if (parsed.readingPlans && typeof parsed.readingPlans === 'object') {
+              var curP = loadJsonStorage('bcc_reading_plans_v1', {});
+              Object.keys(parsed.readingPlans).forEach(function (planId) {
+                var incoming = parsed.readingPlans[planId];
+                if (Array.isArray(incoming)) {
+                  var mergedDays = Array.from(new Set((Array.isArray(curP[planId]) ? curP[planId] : []).concat(incoming)));
+                  curP[planId] = mergedDays;
+                }
+              });
+              saveJsonStorage('bcc_reading_plans_v1', curP);
             }
             if (st) st.textContent = 'Zaimportowano kopię zapasową Moje Studium 2.0.';
             renderMyStudy();
@@ -1886,6 +1898,9 @@
       renderOverview();
       populateBookSelects();
       applyRouteFromUrl();
+      window.addEventListener('hashchange', function () {
+        applyRouteFromUrl();
+      });
       try { window.dispatchEvent(new CustomEvent('bcc:studium-ready')); } catch (_) {}
     } catch (err) {
       var s = document.getElementById('stConcStatus');

@@ -206,8 +206,8 @@ html[data-theme="night"] {
 /* Workspace Tabs */
 .st-tabs-bar {
   display: flex;
-  gap: 8px;
   flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 18px;
   padding: 6px;
   background: var(--st-card-soft);
@@ -216,21 +216,22 @@ html[data-theme="night"] {
 }
 
 .st-tab {
-  flex: 1 1 160px;
-  min-height: 46px;
-  padding: 10px 14px;
+  flex: 1 1 200px;
+  min-height: 44px;
+  padding: 9px 12px;
   border: 1px solid transparent;
   border-radius: 8px;
   background: transparent;
   color: var(--ink);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 13.5px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
   text-align: center;
+  line-height: 1.25;
   transition: background 0.15s ease, border-color 0.15s ease;
 }
 
@@ -1063,6 +1064,487 @@ html[data-theme="night"] {
 @media (max-width: 760px) {
   .st-proph-row {
     grid-template-columns: 1fr;
+  }
+  .st-tab {
+    flex: 1 1 140px;
+  }
+}
+
+/* ==================== STAGE 3: ATLAS, TIMELINE, PLANS, COMMENTARIES ==================== */
+:root,
+html[data-theme="paper"] {
+  --st-map-sea: #DFE9F0;
+  --st-map-land: #EFE9DC;
+  --st-map-land-stroke: #C2B69F;
+  --st-map-water: #9EC0D6;
+  --st-map-label-halo: rgba(255, 255, 255, 0.92);
+}
+
+html[data-theme="sepia"] {
+  --st-map-sea: #D2DCE0;
+  --st-map-land: #E8DCC5;
+  --st-map-land-stroke: #B8A78A;
+  --st-map-water: #8EB1C4;
+  --st-map-label-halo: rgba(246, 239, 226, 0.92);
+}
+
+html[data-theme="night"] {
+  --st-map-sea: #1A242D;
+  --st-map-land: #26251F;
+  --st-map-land-stroke: #4E4739;
+  --st-map-water: #2A4A63;
+  --st-map-label-halo: rgba(27, 28, 25, 0.92);
+}
+
+.st-atlas-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.st-atlas-map-card {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.st-atlas-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.st-atlas-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--st-border);
+  background: var(--st-map-sea);
+  user-select: none;
+}
+
+.st-map-land {
+  fill: var(--st-map-land);
+  stroke: var(--st-map-land-stroke);
+  stroke-width: 1.5;
+}
+
+.st-map-water {
+  fill: var(--st-map-water);
+  stroke: var(--st-map-land-stroke);
+  stroke-width: 1;
+}
+
+.st-map-river {
+  fill: none;
+  stroke: var(--st-map-water);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.st-map-geo-label {
+  font-size: 11px;
+  font-style: italic;
+  fill: var(--muted);
+  letter-spacing: 0.06em;
+  pointer-events: none;
+}
+
+.st-map-route {
+  fill: none;
+  stroke-width: 2.8;
+  stroke-dasharray: 6 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.st-map-pin {
+  cursor: pointer;
+  outline: none;
+}
+
+.st-map-pin-halo {
+  fill: transparent;
+  transition: fill 0.15s ease;
+}
+
+.st-map-pin:hover .st-map-pin-halo,
+.st-map-pin:focus-visible .st-map-pin-halo {
+  fill: rgba(196, 163, 90, 0.28);
+}
+
+.st-map-pin.is-active .st-map-pin-halo {
+  fill: rgba(255, 122, 0, 0.25);
+}
+
+.st-map-pin-dot {
+  fill: var(--st-accent-strong);
+  stroke: #FFFFFF;
+  stroke-width: 2;
+  transition: r 0.15s ease, fill 0.15s ease;
+}
+
+.st-map-pin.is-active .st-map-pin-dot {
+  fill: var(--st-orange);
+}
+
+.st-map-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--st-map-label-halo);
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.st-map-pin.is-active .st-map-label {
+  fill: var(--st-orange-active);
+  font-weight: 700;
+}
+
+html[data-theme="night"] .st-map-pin.is-active .st-map-label {
+  fill: #FFB066;
+}
+
+.st-route-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.st-route-toggle {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--st-border);
+  border-radius: 999px;
+  background: var(--st-card-soft);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.st-route-toggle[aria-pressed="true"] {
+  background: var(--st-card);
+  border-color: var(--st-accent);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.st-route-swatch {
+  width: 14px;
+  height: 4px;
+  border-radius: 2px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.st-atlas-detail {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.st-atlas-places-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.st-atlas-place-btn {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--st-border);
+  border-radius: 8px;
+  background: var(--st-card-soft);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.st-atlas-place-btn[aria-pressed="true"] {
+  background: var(--st-accent-strong);
+  border-color: var(--st-accent-strong);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* Timeline */
+.st-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 22px;
+}
+
+.st-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: var(--st-border);
+}
+
+.st-timeline-item {
+  position: relative;
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.st-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 20px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--st-accent-strong);
+  border: 2px solid var(--paper);
+  box-shadow: 0 0 0 2px var(--st-accent);
+}
+
+.st-timeline-item.is-nt::before {
+  background: var(--st-orange);
+  box-shadow: 0 0 0 2px rgba(255, 122, 0, 0.35);
+}
+
+.st-timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.st-timeline-date {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--st-accent-strong);
+}
+
+/* Reading Plans */
+.st-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.st-plan-card {
+  text-align: left;
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 10px;
+  padding: 14px 15px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--ink);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.st-plan-card:hover {
+  border-color: var(--st-accent);
+}
+
+.st-plan-card.is-active {
+  border-color: var(--st-orange);
+  box-shadow: 0 2px 10px rgba(255, 122, 0, 0.12);
+}
+
+.st-plan-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--st-card-soft);
+  border: 1px solid var(--st-border);
+  overflow: hidden;
+}
+
+.st-plan-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--st-accent) 0%, var(--st-orange) 100%);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.st-plan-chunks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.st-plan-chunk-btn {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--st-border);
+  border-radius: 8px;
+  background: var(--st-card-soft);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.st-plan-chunk-btn[aria-pressed="true"] {
+  background: var(--st-accent-strong);
+  border-color: var(--st-accent-strong);
+  color: #FFFFFF;
+}
+
+.st-plan-days-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.st-plan-day-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--st-border);
+  border-radius: 9px;
+  background: var(--paper);
+}
+
+.st-plan-day-row.is-done {
+  background: var(--st-badge-ctx);
+  border-color: rgba(45, 118, 84, 0.35);
+}
+
+.st-plan-day-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.st-plan-check-btn {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 8px;
+  border: 1px solid var(--st-border);
+  background: var(--st-card);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.st-plan-check-btn[aria-pressed="true"] {
+  background: #2D7654;
+  border-color: #2D7654;
+  color: #FFFFFF;
+}
+
+.st-plan-day-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+/* 3-Level Commentaries */
+.st-comm-card {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.st-comm-level-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.st-comm-level-btn {
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--st-border);
+  border-radius: 8px;
+  background: var(--st-card-soft);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.st-comm-level-btn[aria-pressed="true"] {
+  background: var(--st-accent-strong);
+  border-color: var(--st-accent-strong);
+  color: #FFFFFF;
+}
+
+.st-comm-body {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--paper);
+  border: 1px solid var(--st-border);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.st-comm-questions {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .st-atlas-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .st-timeline {
+    padding-left: 16px;
+  }
+  .st-timeline-item::before {
+    left: -14px;
   }
 }
 
