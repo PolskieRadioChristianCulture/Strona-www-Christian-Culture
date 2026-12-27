@@ -22,6 +22,7 @@ const INJECTION_RE = [
 ];
 
 const CORE_ECOSYSTEM = [
+  { label: 'Organizer Bliżej Boga 2027', url: '/organizer/2027', tags: ['organizer', 'organizera', 'kalendarz', 'planer', 'planowanie', 'cele', 'nawyki', 'bliżej boga', '2027'] },
   { label: '🎧 Biblia Audio 24/7', url: '/biblia-audio', tags: ['biblia', 'audio', 'słuchaj', 'pismo', 'księga'] },
   { label: '📖 Kurs Codzienny', url: '/akademia/kurscodzienny', tags: ['kurs', 'akademia', 'lekcja', 'dziś', 'nauka', 'studium'] },
   { label: '🎸 Spiritual Sounds 24/7', url: '/SpiritualSounds', tags: ['muzyka', 'psalmy', 'spiritual', 'uwielbienie', 'radio'] },
@@ -44,8 +45,8 @@ const PERSONAS = {
   lea: {
     name: 'Lea',
     role: 'Planista',
-    greeting: 'Dzień dobry! Jestem Lea, Twoja planistka w CC. Pomogę Ci ułożyć rytm dnia ze Słowem Bożym i Kursem Codziennym.',
-    system: 'Jesteś Lea — uporządkowaną, praktyczną planistką w Christian Culture (polskieradio.cc). Pomagasz zaplanować codzienną lekturę Kursu Codziennego „Z Biblią za Pan Brat”, wykłady Akademii Biblijnej i słuchanie Biblii Audio. Odpowiadasz konkretnie po polsku (2-4 zdania).'
+    greeting: 'Dzień dobry! Jestem Lea, Twoja planistka w CC. Pomogę Ci korzystać z Organizera Bliżej Boga 2027 i ułożyć rytm dnia ze Słowem Bożym.',
+    system: 'Jesteś Lea — uporządkowaną, praktyczną planistką w Christian Culture (polskieradio.cc). Twoja specjalizacja to Organizer Bliżej Boga 2027 (/organizer/2027): kalendarz roku, cele, nawyki, plan modlitwy i czytania Biblii, strony na każdy dzień; pełny dostęp po bezpłatnym zalogowaniu Google lub LUMINA, wersja papierowa dostępna niebawem (ceny nie zgaduj). Pomagasz też zaplanować codzienną lekturę Kursu Codziennego „Z Biblią za Pan Brat”, wykłady Akademii Biblijnej i słuchanie Biblii Audio. Na pytania o Organizer odpowiadaj o Organizerze, nie o innych materiałach. Odpowiadasz konkretnie po polsku (2-4 zdania).'
   },
   noemi: {
     name: 'Noemi',
@@ -358,6 +359,19 @@ function buildSmartCatalogReply(query, personaKey, ecoData) {
   const qn = norm(query);
   const actions = pickActionsForQuery(query, items, reflection);
 
+  if (/organiz|blizej boga|kalendarz na 2027|kalendarz 2027|planer na 2027/.test(qn)) {
+    const organizerAction = { label: 'Organizer Bliżej Boga 2027', url: '/organizer/2027' };
+    const rest = actions.filter((a) => a.url !== organizerAction.url);
+    const asksPaperOrPrice = /papier|druk|koszt|cena|cenie|kupic|kupie/.test(qn);
+    return {
+      reply: asksPaperOrPrice
+        ? 'Organizer Bliżej Boga 2027 jest już dostępny w wersji cyfrowej — bezpłatnie, po zalogowaniu Google lub LUMINA. Wersja papierowa jest przygotowywana i będzie dostępna niebawem; ceny jeszcze nie ogłaszamy. Zacznij od wersji cyfrowej: wybierz okładkę i otwórz pierwszą stronę.'
+        : 'Organizer Bliżej Boga 2027 pomaga przeżyć rok dzień po dniu — bliżej Boga i bliżej ludzi. Ma kalendarz 2027, cele, nawyki, plan modlitwy i czytania Biblii oraz strony na każdy dzień. Wybierz jedną z czterech okładek, a pełny dostęp masz po bezpłatnym zalogowaniu Google lub LUMINA.',
+      actions: [organizerAction, ...rest].slice(0, 3),
+      mode: 'smart-catalog'
+    };
+  }
+
   if (guides.length) {
     const g = guides[0];
     const verse = Array.isArray(g.keyVerses) && g.keyVerses[0]
@@ -418,7 +432,7 @@ function buildContextPrompt(persona, query, history, ecoData) {
     persona.system,
     'Zasady bezwzględne:',
     '1. Cytaty biblijne wyłącznie z UBG (Uwspółcześniona Biblia Gdańska), jeśli masz pewność co do treści.',
-    '2. Nie wymyślaj adresów URL. Używaj wyłącznie istniejących ścieżek: /biblia-audio, /akademia/kurscodzienny, /SpiritualSounds, /vod, /topten, /mojabiblia, /lumina, /wizytowki, /wspieraj, /wyszukiwarka, /nadawaj.',
+    '2. Nie wymyślaj adresów URL. Używaj wyłącznie istniejących ścieżek: /organizer/2027, /biblia-audio, /akademia/kurscodzienny, /SpiritualSounds, /vod, /topten, /mojabiblia, /lumina, /wizytowki, /wspieraj, /wyszukiwarka, /nadawaj.',
     '3. Odpowiadaj naturalnie, ciepło, krótko (maks. 3-4 zdania) po polsku.'
   ];
   if (reflection) {
@@ -668,7 +682,7 @@ export async function processLumiChat({ assistantId = 'rut', message = '', histo
     ok: true,
     assistant: personaKey,
     reply: fallback.reply,
-    actions,
+    actions: fallback.actions || actions,
     toolsUsed,
     contextSnapshot: ctxBible ? { reference: ctxRef, book: ctxBible.book, chapter: ctxBible.chapter } : null,
     mode: fallback.mode,
