@@ -858,8 +858,16 @@
 
   // 8. Wstrzykiwanie Gwiazdki w Górnej Belce (Top Bar Integration)
   function injectTopBarFavoriteButton() {
-    if (document.getElementById('ccTopBarFavBtn')) return;
     const path = window.location.pathname.toLowerCase();
+    const existingBtn = document.getElementById('ccTopBarFavBtn');
+    if (existingBtn) {
+      if (/^\/organizer\/2027(?:\/|$)/.test(path)) {
+        const organizerHeader = document.querySelector('header');
+        if (organizerHeader && existingBtn.parentElement !== organizerHeader) organizerHeader.appendChild(existingBtn);
+        existingBtn.classList.add('cc-organizer-fav-btn');
+      }
+      return;
+    }
     // Bezpieczeństwo kanałów transmisyjnych LIVE i narzędzi operatorskich
     if (/(?:live|stream|obs|embed|admin|cctv24)/i.test(path)) return;
 
@@ -895,7 +903,7 @@
     }
 
     // 1. Standard dla wszystkich lekcji i rozważań Akademii Biblijnej LUMINA (.ak-header, .cin-header, .cin-topbar)
-    const academySupportAnchor = document.querySelector(
+    const academySupportAnchor = mounted ? null : document.querySelector(
       '.ak-header a[href*="patronite"], .cin-header .cin-btn-support, .cin-topbar .cin-btn-support'
     );
     if (academySupportAnchor && academySupportAnchor.parentElement) {
