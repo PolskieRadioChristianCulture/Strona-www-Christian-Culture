@@ -581,4 +581,4 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();
 
 /* Integracja z Kalendarzem Google dla zalogowanego użytkownika */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/google-calendar.js?v=20261227-gcal1';s.defer=true;document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/google-calendar.js?v=20261227-gcal-safe1';s.defer=true;document.head.appendChild(s);})();

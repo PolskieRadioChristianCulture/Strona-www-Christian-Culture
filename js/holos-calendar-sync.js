@@ -25,6 +25,12 @@ import {
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
 
 const CALENDAR_SCOPE = 'https://www.googleapis.com/auth/calendar.events';
+// Bezpiecznik produkcyjny: zakres calendar.events jest zakresem wrażliwym Google.
+// Dopóki aplikacja OAuth nie przejdzie weryfikacji Google, NIE uruchamiamy
+// przepływu zgody, bo użytkownik widzi czerwony ekran „niebezpieczne”.
+// Zmienić na true dopiero po pisemnym zatwierdzeniu weryfikacji w Google Cloud.
+export const GOOGLE_CALENDAR_OAUTH_VERIFIED = false;
+export const GOOGLE_CALENDAR_SAFE_MODE_MESSAGE = 'Pełna synchronizacja Kalendarza Google zostanie włączona po weryfikacji aplikacji przez Google. Do tego czasu dodawaj wydarzenia bezpiecznym linkiem Google albo plikiem .ics — bez czerwonego ostrzeżenia.';
 const CALENDAR_API_BASE = 'https://www.googleapis.com/calendar/v3';
 
 class HolosCalendarSyncEngine {
@@ -149,6 +155,12 @@ class HolosCalendarSyncEngine {
      * Główna procedura autoryzacji: świadomy opt-in użytkownika z minimalnym zakresem
      */
     async connect() {
+        if (!GOOGLE_CALENDAR_OAUTH_VERIFIED) {
+            this.status = 'DISCONNECTED';
+            this.lastError = GOOGLE_CALENDAR_SAFE_MODE_MESSAGE;
+            this._notify();
+            throw new Error(GOOGLE_CALENDAR_SAFE_MODE_MESSAGE);
+        }
         this.status = 'CONNECTING';
         this.lastError = null;
         this._notify();
