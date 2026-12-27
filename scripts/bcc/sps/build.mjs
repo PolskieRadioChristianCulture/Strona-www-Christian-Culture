@@ -1,6 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import entries from './entries.mjs';
+
+const assetVer = file => crypto.createHash('sha256').update(fs.readFileSync(path.join(import.meta.dirname, file))).digest('hex').slice(0, 8);
 
 const base = '/SłowopoSłowie/';
 const site = 'https://polskieradio.cc';
@@ -52,9 +55,9 @@ function page(e, content, preview) {
 <meta property="og:url" content="${url}"><meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}"><meta property="og:type" content="${e?'article':'website'}">
 <meta property="og:image" content="${site+base+(e?.download || 'cover.webp')}">
-<link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css"><link rel="stylesheet" href="${base}series.css">
+<link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261227_sps"><link rel="stylesheet" href="${base}series.css?v=${assetVer('series.css')}">
 ${preview ? '<meta name="robots" content="noindex,nofollow">' : '<script defer src="/js/cc-analytics.js"></script>'}
-<script defer src="${base}series.js"></script></head><body data-slug="${e?.slug || ''}">
+<script defer src="${base}series.js?v=${assetVer('series.js')}"></script></head><body data-slug="${e?.slug || ''}">
 <header><nav aria-label="Ścieżka"><a href="/biblia-christian-culture/">Biblia Christian Culture</a>
 <span aria-hidden="true">›</span><a href="${base}" aria-current="${e?'location':'page'}">Słowo po Słowie</a></nav>
 <select id="theme" aria-label="Motyw"><option value="paper">Jasny</option><option value="sepia">Sepia</option><option value="night">Ciemny</option></select></header>
