@@ -59,6 +59,49 @@
     });
   });
 
+  /* Zapis: autozapis przy każdym wpisaniu + widoczny przycisk „Zapisz”.
+     Edycja zawsze otwarta — pola nigdy się nie blokują po zapisie
+     (Czarek 2026-12-27: notatki i dane zapisują się automatycznie,
+     a przycisk Zapisz daje pewność i potwierdzenie z godziną). */
+  function saveAll(){
+    fields.forEach(function(el){
+      var f=el.getAttribute('data-field');
+      if(el.classList.contains('np-dots')) store(f,el.getAttribute('data-value')||'0');
+      else if(el.type==='checkbox') store(f,el.checked?'1':'');
+      else store(f,el.value);
+    });
+    var ta=document.getElementById('notes');
+    if(ta){try{localStorage.setItem('organizer2027-strona-'+pn,ta.value);}catch(e){}}
+    markSaved();
+    var st=document.getElementById('npSaveStatus');
+    if(st) st.textContent='Zapisano \u2713 '+new Date().toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'});
+  }
+  (function saveBar(){
+    if(document.getElementById('npSaveBar')) return;
+    var bar=document.createElement('div'); bar.id='npSaveBar';
+    bar.setAttribute('style','display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0;padding:12px 14px;border:1px solid rgba(255,140,0,.45);border-radius:14px;background:rgba(255,140,0,.08)');
+    bar.innerHTML='<button type="button" id="npSaveBtn" style="min-height:44px;padding:10px 22px;border-radius:999px;border:1.8px solid #ff8c00;background:transparent;color:#ff8c00;font:inherit;font-weight:700;cursor:pointer">Zapisz</button>'
+      +'<span id="npSaveStatus" role="status" style="font-size:.95em;opacity:.9">Zapisywanie automatyczne włączone — pisz i edytuj swobodnie, wszystko zapisuje się samo.</span>';
+    var ta=document.getElementById('notes');
+    if(ta&&ta.parentNode) ta.parentNode.insertBefore(bar,ta.nextSibling);
+    else if(article) article.appendChild(bar);
+    else return;
+    document.getElementById('npSaveBtn').addEventListener('click',saveAll);
+    /* status przy pisaniu: najpierw „zapisuję…”, po chwili potwierdzenie */
+    var timer=null;
+    document.addEventListener('input',function(e){
+      var t=e.target;
+      if(!t||!(t.id==='notes'||(t.getAttribute&&t.getAttribute('data-field')))) return;
+      var st=document.getElementById('npSaveStatus');
+      if(st) st.textContent='Zapisuję automatycznie\u2026';
+      clearTimeout(timer);
+      timer=setTimeout(function(){
+        var st2=document.getElementById('npSaveStatus');
+        if(st2) st2.textContent='Zapisano \u2713 '+new Date().toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'})+' — możesz dalej edytować.';
+      },600);
+    });
+  })();
+
   /* porządek na stronie: skan i akcje udostępniania pod treścią, nie nad nią */
   var main=document.querySelector('main');
   var notes=document.getElementById('notes');
