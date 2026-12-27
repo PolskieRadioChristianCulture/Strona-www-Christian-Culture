@@ -114,8 +114,8 @@ test('Stage 3 Playwright E2E: SVG Atlas (2 maps + 3 routes), Timeline, 6 Reading
     await page.goto(`${baseUrl}/biblia-christian-culture/studium/`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
 
-    // 0. Overview shows 9 tabs & Aktywne · Etap 3
-    assert.equal(await page.locator('.st-tab').count(), 9);
+    // 0. Overview shows 11 tabs & Aktywne · Etap 3
+    assert.equal(await page.locator('.st-tab').count(), 11);
     assert.match(await page.textContent('#panel-przeglad'), /Aktywne · Etap 3/);
 
     // 1. Tab 8: Mapa Ziemi Biblijnej (Holy Land + Mediterranean)

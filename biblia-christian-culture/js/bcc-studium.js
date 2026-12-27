@@ -280,7 +280,7 @@
 
   // Tab management + URL hash sync
   function activateTab(tabName, updateHash) {
-    var valid = ['przeglad', 'konkordancja', 'porownywarka', 'slowo-po-slowie', 'slownik', 'synopsa', 'kontekst', 'praktyka', 'moje-studium'];
+    var valid = ['przeglad', 'konkordancja', 'porownywarka', 'slowo-po-slowie', 'slownik', 'synopsa', 'kontekst', 'praktyka', 'asystent', 'nauczyciel', 'moje-studium'];
     if (valid.indexOf(tabName) === -1) tabName = 'przeglad';
     state.activeTab = tabName;
     document.querySelectorAll('[data-st-tab]').forEach(function (btn) {
@@ -420,6 +420,18 @@
     topic: {
       placeholder: 'Szukaj tematu biblijnego (np. zbawienie, modlitwa, szabat, małżeństwo, cierpienie, powrót)...',
       chips: ['Zbawienie', 'Modlitwa', 'Szabat', 'Miłość', 'Cierpienie', 'Powrót Chrystusa', 'Przebaczenie', 'Duch Święty']
+    },
+    quote: {
+      placeholder: 'Szukaj cytatu ST → NT (np. Emmanuel, Betlejem, Izajasz, Psalm 22, Nowe Przymierze)...',
+      chips: ['Emmanuel', 'Betlejem', 'Szema', 'Psalm 22', 'Joel', 'Nowe Przymierze', 'Kamień']
+    },
+    synonym: {
+      placeholder: 'Szukaj rodziny znaczeniowej (np. miłość, słowo, pokój, grzech, łaska, wiara, duch)...',
+      chips: ['Miłość', 'Słowo', 'Pokój', 'Grzech', 'Łaska', 'Wiara', 'Duch', 'Czas']
+    },
+    intertext: {
+      placeholder: 'Szukaj powiązania międzytekstowego (np. Baranek, Manna, Babel, Pasterz, Drabina)...',
+      chips: ['Na początku', 'Baranek', 'Manna', 'Drabina', 'Babel', 'Pasterz', 'Bestie']
     }
   };
 
@@ -464,7 +476,7 @@
     if (!skipAutoRun) {
       if (mode === 'alpha') {
         renderAlphaLetter('s');
-      } else if (mode === 'entity' || mode === 'topic') {
+      } else if (mode === 'entity' || mode === 'topic' || mode === 'quote' || mode === 'synonym' || mode === 'intertext') {
         runConcordanceSearch();
       } else if (qInput && qInput.value.trim()) {
         runConcordanceSearch();
@@ -845,6 +857,10 @@
 
     if (mode === 'topic' && window.__bccStudiumStage2 && typeof window.__bccStudiumStage2.runTopicConcordance === 'function') {
       return window.__bccStudiumStage2.runTopicConcordance(qRaw);
+    }
+
+    if ((mode === 'quote' || mode === 'synonym' || mode === 'intertext') && window.__bccStudiumStage4 && typeof window.__bccStudiumStage4.runAdvancedConcordance === 'function') {
+      return window.__bccStudiumStage4.runAdvancedConcordance(mode, qRaw);
     }
 
     if (mode === 'entity') {

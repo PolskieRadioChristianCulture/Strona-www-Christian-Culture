@@ -1548,6 +1548,74 @@ html[data-theme="night"] .st-map-pin.is-active .st-map-label {
   }
 }
 
+/* ==================== STAGE 4: ASSISTANT, MANUSCRIPTS, HERMENEUTICS, TEACHER ==================== */
+.st-asst-layer {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 12px;
+  padding: 15px 16px;
+  margin-bottom: 12px;
+}
+
+.st-asst-layer.is-source { border-left: 4px solid var(--st-accent-strong); }
+.st-asst-layer.is-context { border-left: 4px solid #2D6284; }
+.st-asst-layer.is-interp { border-left: 4px solid #844A2D; }
+
+.st-asst-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--paper);
+  border: 1px solid var(--st-border);
+  margin-top: 8px;
+}
+
+.st-cert-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  border: 1px solid var(--st-border);
+}
+
+.st-cert-high { background: rgba(45, 118, 84, 0.16); color: #1F5B3F; }
+.st-cert-mid { background: rgba(196, 163, 90, 0.22); color: #6E521C; }
+.st-cert-ctx { background: rgba(45, 98, 132, 0.15); color: #244F6B; }
+
+html[data-theme="night"] .st-cert-high { color: #8DE0B4; }
+html[data-theme="night"] .st-cert-mid { color: #F0D696; }
+html[data-theme="night"] .st-cert-ctx { color: #9ED0F0; }
+
+.st-teach-card {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.st-teach-box {
+  background: var(--paper);
+  border: 1px solid var(--st-border);
+  border-radius: 8px;
+  padding: 11px 13px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.st-herm-list {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
 @media print {
   .st-header,
   .st-tabs-bar,
