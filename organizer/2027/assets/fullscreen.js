@@ -26,8 +26,18 @@ function ccOutlineIcon(name){
   style.textContent=
    '#ccFull{position:fixed;inset:0;z-index:99999;background:#fdfcf9;display:none;width:100dvw;height:100dvh;height:100svh;overflow:hidden}'
   +'#ccFull.open{display:block}'
-  +'#ccFullStage{position:absolute;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:#fdfcf9}'
-  +'#ccFullImg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;will-change:transform;pointer-events:none}'
+  +'#ccFullStage{position:absolute;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:#fdfcf9;perspective:1800px;perspective-origin:50% 50%}'
+  +'#ccFullStage::before{content:"";position:absolute;left:0;top:0;bottom:0;width:18px;z-index:2;pointer-events:none;background:linear-gradient(to right,rgba(70,45,15,.20),rgba(70,45,15,0))}'
+  +'#ccFullUnder,#ccFullLeaf{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}'
+  +'#ccFullUnder{z-index:0}'
+  +'#ccFullLeaf{z-index:1;transform-origin:0% 50%;transform-style:preserve-3d;backface-visibility:hidden;-webkit-backface-visibility:hidden;will-change:transform}'
+  +'#ccFull.cc-flipping #ccFullLeaf{overflow:hidden;border-radius:2px 12px 12px 2px;box-shadow:0 18px 50px rgba(40,25,5,.35)}'
+  +'#ccFullUnder img,#ccFullImg{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;object-position:center;pointer-events:none}'
+  +'#ccFullImg{will-change:transform}'
+  +'#ccFullShade{position:absolute;inset:0;opacity:0;pointer-events:none;background:linear-gradient(to right,rgba(70,45,15,.42),rgba(255,255,255,.14) 24%,rgba(255,255,255,0) 55%,rgba(70,45,15,.34))}'
+  +'#ccFullUnderShade{position:absolute;top:0;bottom:0;width:24%;opacity:0;pointer-events:none;background:linear-gradient(to right,rgba(45,28,5,.55),rgba(45,28,5,0))}'
+  +'#ccFull.cc-flipping .cc-dots-overlay{opacity:0!important;pointer-events:none!important}'
+  +'#ccFull.cc-flipping #ccFullNav{opacity:0!important;pointer-events:none!important}'
   +'#ccFullBar{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 22px;color:#fff;background:linear-gradient(to bottom,rgba(10,10,10,.55),rgba(10,10,10,0));font:600 14px system-ui,sans-serif;pointer-events:none;transition:opacity .35s ease,transform .35s ease}'
   +'#ccFullBar button{pointer-events:auto}'
   +'.cc-ico{width:22px;height:22px;flex:none}button .cc-ico{margin-right:.35em}#ccFullClose .cc-ico,#ccFullPrev .cc-ico,#ccFullNext .cc-ico,#ccFullZoom .cc-ico{margin-right:0}'
@@ -65,7 +75,8 @@ function ccOutlineIcon(name){
     +'<div class="t" id="ccFullTitle">Organizer Bliżej Boga 2027</div>'
     +'<button type="button" id="ccFullNotesBtn" aria-expanded="false">'+ccOutlineIcon('pencil')+' Notatki</button>'
     +'<button type="button" id="ccFullZoom" aria-label="Powiększ lub pomniejsz">'+ccOutlineIcon('zoom')+'</button></div>'
-    +'<div id="ccFullStage"><img id="ccFullImg" alt="Strona Organizera">'
+    +'<div id="ccFullStage"><div id="ccFullUnder"><img id="ccFullUnderImg" alt="" aria-hidden="true"><div id="ccFullUnderShade"></div></div>'
+    +'<div id="ccFullLeaf"><img id="ccFullImg" alt="Strona Organizera"><div id="ccFullShade"></div></div>'
     +'<div id="ccFullNav"><button type="button" id="ccFullPrev" aria-label="Poprzednia strona">'+ccOutlineIcon('chevL')+'</button>'
     +'<button type="button" id="ccFullNext" aria-label="Następna strona">'+ccOutlineIcon('chevR')+'</button></div></div>'
     +'<section id="ccFullNotes" aria-label="Moje sprawy do tej strony">'
@@ -74,9 +85,14 @@ function ccOutlineIcon(name){
     +'<div id="ccFullNotesRow"><span id="ccFullSaved" role="status">Notatki zapisują się automatycznie na tym urządzeniu.</span>'
     +'<button type="button" id="ccFullNotesSave">Zapisz</button>'
     +'<button type="button" id="ccFullNotesHide" class="ghost">Schowaj</button></div></section>'
-    +'<div id="ccFullHint">Przesuń palcem w lewo / w prawo, aby zmieniać stronę • Notatki — pisz i zapisuj swoje sprawy</div>';
+    +'<div id="ccFullHint">Przesuń palcem jak kartkę książki • Notatki — pisz i zapisuj swoje sprawy</div>';
   document.body.appendChild(box);
   var img=box.querySelector('#ccFullImg'), title=box.querySelector('#ccFullTitle'), stage=box.querySelector('#ccFullStage');
+  var leaf=box.querySelector('#ccFullLeaf'), under=box.querySelector('#ccFullUnder'),
+      underImg=box.querySelector('#ccFullUnderImg'), shade=box.querySelector('#ccFullShade'),
+      underShade=box.querySelector('#ccFullUnderShade');
+  var flip=null, flipRaf=0;
+  var reducedMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var notesPanel=box.querySelector('#ccFullNotes'), notesText=box.querySelector('#ccFullNotesText'),
       notesLabel=box.querySelector('#ccFullNotesLabel'), savedEl=box.querySelector('#ccFullSaved'),
       notesBtn=box.querySelector('#ccFullNotesBtn');
@@ -121,10 +137,100 @@ function ccOutlineIcon(name){
     s.onerror=function(){cb(null);};
     document.head.appendChild(s);
   }
+  /* --- Przewracanie kartki jak w książce (Czarek 2026-12-27) ---
+     Kartka obraca się w 3D wokół grzbietu (lewa krawędź), palec prowadzi
+     wolną krawędź, pod spodem odsłania się następna strona, a ruchomy cień
+     i podświetlenie papieru idą za zagięciem. Przycisk/strzałka robią tę
+     samą animację; przeciągnięcie można cofnąć, kartka wraca na miejsce. */
+  function layoutPage(){
+    var sw=stage.clientWidth||window.innerWidth, sh=stage.clientHeight||window.innerHeight;
+    var ar=(img.naturalWidth&&img.naturalHeight)?img.naturalHeight/img.naturalWidth:1.4142;
+    var w=sw, h=w*ar;
+    if(h>sh){h=sh; w=h/ar;}
+    [leaf,under].forEach(function(el){
+      el.style.width=w+'px'; el.style.height=h+'px';
+      el.style.left=((sw-w)/2)+'px'; el.style.top=((sh-h)/2)+'px';
+    });
+    return {w:w,h:h,left:(sw-w)/2,top:(sh-h)/2};
+  }
+  img.addEventListener('load',layoutPage);
+  window.addEventListener('resize',layoutPage);
+  window.addEventListener('orientationchange',function(){setTimeout(layoutPage,120);});
+  function clamp01(v){return Math.max(0,Math.min(1,v));}
+  function renderFlip(p,tilt){
+    if(!flip) return;
+    flip.p=p;
+    var rect=layoutPage();
+    var ang=(flip.dir>0?-Math.acos(clamp01(1-p)):-Math.acos(clamp01(p)))*180/Math.PI;
+    var bend=Math.sin(p*Math.PI);
+    leaf.style.transform='rotateY('+ang.toFixed(2)+'deg) rotateX('+((tilt||0)*bend).toFixed(2)+'deg) skewY('+(bend*(flip.dir>0?-0.7:0.7)).toFixed(2)+'deg)';
+    shade.style.opacity=(bend*0.9).toFixed(3);
+    var foldX=rect.left+rect.w*Math.cos(Math.abs(ang)*Math.PI/180);
+    underShade.style.left=foldX+'px';
+    underShade.style.opacity=(bend*0.6).toFixed(3);
+    underImg.style.filter='brightness('+(0.88+0.12*p).toFixed(3)+')';
+    under.style.transform='scale('+(0.994+0.006*p).toFixed(4)+')';
+  }
+  function clearFlip(){
+    if(flipRaf) cancelAnimationFrame(flipRaf);
+    flipRaf=0; flip=null;
+    box.classList.remove('cc-flipping');
+    leaf.style.transform=''; leaf.style.filter='';
+    shade.style.opacity='0'; underShade.style.opacity='0';
+    under.style.transform=''; underImg.style.filter=''; underImg.removeAttribute('src');
+  }
+  function startFlip(dir){
+    if(flip||zoom) return false;
+    var target=cur+dir;
+    if(target<1||target>TOTAL) return false;
+    flip={dir:dir,target:target,p:0,fromSrc:img.getAttribute('src')||'',animating:false};
+    box.classList.add('cc-flipping');
+    leaf.style.filter='drop-shadow('+(dir>0?-16:16)+'px 6px 22px rgba(45,28,5,.38))';
+    if(dir>0){
+      underImg.removeAttribute('src');
+      loadImg(target,function(src){ if(flip&&flip.target===target&&src) underImg.src=src; });
+    }else{
+      underImg.src=flip.fromSrc;
+      loadImg(target,function(src){ if(flip&&flip.target===target&&src) img.src=src; });
+    }
+    renderFlip(0,0);
+    return true;
+  }
+  function finishFlip(commit){
+    if(!flip) return;
+    var target=flip.target, fromSrc=flip.fromSrc;
+    clearFlip();
+    if(commit) show(target);
+    else if(fromSrc) img.src=fromSrc;
+    layoutPage();
+  }
+  function animateFlip(toP,commit,dur){
+    if(!flip) return;
+    flip.animating=true;
+    var fromP=flip.p, t0=performance.now();
+    dur=dur||520;
+    function step(t){
+      if(!flip) return;
+      var k=clamp01((t-t0)/dur);
+      var e=1-Math.pow(1-k,3); /* papier: szybki start, miękkie lądowanie */
+      renderFlip(fromP+(toP-fromP)*e,0);
+      if(k<1) flipRaf=requestAnimationFrame(step);
+      else finishFlip(commit);
+    }
+    flipRaf=requestAnimationFrame(step);
+  }
+  function go(dir){
+    var target=cur+dir;
+    if(target<1||target>TOTAL) return;
+    showChrome();
+    if(reducedMotion||zoom||!startFlip(dir)){ show(target); return; }
+    animateFlip(1,true,560);
+  }
   function applyTransform(dx){
     img.style.transform='translate('+(panX+(dx||0))+'px,'+panY+'px) scale('+(zoom?2:1)+')';
   }
   function show(n){
+    if(flip) clearFlip();
     if(cur&&notesDirty) saveNotes();
     cur=Math.max(1,Math.min(TOTAL,n)); zoom=false; panX=0; panY=0;
     var target=cur;
@@ -132,7 +238,7 @@ function ccOutlineIcon(name){
     img.alt='Organizer Bliżej Boga 2027';
     img.style.transition='none'; applyTransform(0);
     loadNotes(cur);
-    loadImg(cur,function(src){ if(src&&cur===target) img.src=src; });
+    layoutPage(); loadImg(cur,function(src){ if(src&&cur===target){img.src=src; layoutPage();} });
     [cur-1,cur+1].forEach(function(m){ if(m>=1&&m<=TOTAL) loadImg(m,function(){}); });
     try{localStorage.setItem('organizer2027-ostatnia-strona',String(cur));}catch(e){}
     try{sessionStorage.setItem('organizer2027-pelny-otwarty','1');
@@ -167,8 +273,8 @@ function ccOutlineIcon(name){
     try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){}
   }
   box.querySelector('#ccFullClose').addEventListener('click',closeFull);
-  box.querySelector('#ccFullPrev').addEventListener('click',function(){show(cur-1);});
-  box.querySelector('#ccFullNext').addEventListener('click',function(){show(cur+1);});
+  box.querySelector('#ccFullPrev').addEventListener('click',function(){go(-1);});
+  box.querySelector('#ccFullNext').addEventListener('click',function(){go(1);});
   box.querySelector('#ccFullZoom').addEventListener('click',function(){zoom=!zoom;panX=0;panY=0;img.style.transition='transform .25s';applyTransform(0);});
   document.addEventListener('keydown',function(e){
     if(!box.classList.contains('open')) return;
@@ -178,20 +284,33 @@ function ccOutlineIcon(name){
       return;
     }
     if(e.key==='Escape') closeFull();
-    else if(e.key==='ArrowRight') show(cur+1);
-    else if(e.key==='ArrowLeft') show(cur-1);
+    else if(e.key==='ArrowRight') go(1);
+    else if(e.key==='ArrowLeft') go(-1);
   });
-  var startX=0,startY=0,dx=0,dy=0,dragging=false,lastTap=0;
+  var startX=0,startY=0,dx=0,dy=0,dragging=false,lastTap=0,lastMoveX=0,lastMoveT=0,velX=0,dragStartT=0;
   stage.addEventListener('pointerdown',function(e){
+    if(flip&&flip.animating) return;
     dragging=true; startX=e.clientX; startY=e.clientY; dx=0; dy=0;
+    lastMoveX=e.clientX; lastMoveT=performance.now(); dragStartT=lastMoveT; velX=0;
     img.style.transition='none';
     try{stage.setPointerCapture(e.pointerId);}catch(err){}
   });
   stage.addEventListener('pointermove',function(e){
     if(!dragging) return;
     dx=e.clientX-startX; dy=e.clientY-startY;
+    var nowM=performance.now();
+    if(nowM-lastMoveT>=8) velX=0.6*velX+0.4*((e.clientX-lastMoveX)/(nowM-lastMoveT));
+    lastMoveX=e.clientX; lastMoveT=nowM;
     if(zoom){ img.style.transform='translate('+(panX+dx)+'px,'+(panY+dy)+'px) scale(2)'; }
-    else if(Math.abs(dx)>Math.abs(dy)) applyTransform(dx);
+    else if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>8){
+      var dir=dx<0?1:-1;
+      if(!flip) startFlip(dir);
+      if(flip&&flip.dir===dir){
+        var w=stage.clientWidth||window.innerWidth;
+        var tilt=Math.max(-5,Math.min(5,dy/(stage.clientHeight||window.innerHeight)*10));
+        renderFlip(clamp01(Math.abs(dx)/(w*0.85)),tilt);
+      }
+    }
   });
   function endDrag(){
     if(!dragging) return; dragging=false;
@@ -201,10 +320,14 @@ function ccOutlineIcon(name){
       lastTap=now; return;
     }
     if(zoom){ panX+=dx; panY+=dy; return; }
-    img.style.transition='transform .25s';
-    if(dx<=-50) show(cur+1);
-    else if(dx>=50) show(cur-1);
-    else applyTransform(0);
+    if(flip){
+      var flick=performance.now()-dragStartT>70&&(flip.dir>0?velX<-0.45:velX>0.45);
+      var commit=flip.p>0.22||flick;
+      var dist=commit?1-flip.p:flip.p;
+      animateFlip(commit?1:0,commit,180+420*dist);
+      return;
+    }
+    applyTransform(0);
   }
   stage.addEventListener('pointerup',endDrag);
   stage.addEventListener('pointercancel',endDrag);
