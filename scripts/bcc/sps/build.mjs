@@ -35,7 +35,10 @@ const gallery = [
   { file: 'tla/klucze.jpg', title: 'Pęk kluczy', note: 'Zrozumienie i odpowiedzialność', alt: 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.' },
   { file: 'tla/tablice-przymierza.jpg', title: 'Tablice Przymierza', note: 'Prawo i przymierze', alt: 'Dwie ciosane kamienne tablice bez napisów oświetlone ciepłym światłem.' },
   { file: 'tla/alabastrowy-flakonik.jpg', title: 'Alabastrowy flakonik', note: 'Cenna ofiara i wdzięczność', alt: 'Półprzezroczysty alabastrowy flakonik z korkiem i kroplą olejku na kamieniu.' },
-  { file: 'tla/galazka-migdalowca.jpg', title: 'Gałązka migdałowca', note: 'Nowe życie i obietnica', alt: 'Kwitnąca gałązka migdałowca z białymi płatkami na ciemnym kamieniu.' }
+  { file: 'tla/galazka-migdalowca.jpg', title: 'Gałązka migdałowca', note: 'Nowe życie i obietnica', alt: 'Kwitnąca gałązka migdałowca z białymi płatkami na ciemnym kamieniu.' },
+  { file: 'tla/pioro-golebicy.jpg', title: 'Pióro gołębicy', note: 'Pokój i obecność Ducha', alt: 'Białe pióro gołębicy i mały liść oliwny na ciemnym kamieniu.' },
+  { file: 'tla/misa-garncarza.jpg', title: 'Naczynie garncarza', note: 'Kształtowanie i zaufanie', alt: 'Surowa gliniana misa i kawałek wilgotnej gliny na ciemnym kamieniu.' },
+  { file: 'tla/kielnia-i-kamien.jpg', title: 'Kielnia i kamień', note: 'Odbudowa i wytrwałość', alt: 'Żelazna kielnia murarska i ociosany blok wapienia na ciemnym kamieniu.' }
 ];
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const root = path.resolve(import.meta.dirname,'../../..');
