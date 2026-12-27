@@ -109,7 +109,7 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261227_sps" />
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261227_wrap" />
   <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261227_sps"></script>
 </head>`;
 }

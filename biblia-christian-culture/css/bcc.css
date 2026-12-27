@@ -448,15 +448,12 @@ summary:focus-visible,
 
 .bcc-manifest p {
   color: var(--muted);
-  max-width: 960px;
+  max-width: 760px;
   margin: 18px auto 0;
   line-height: 1.75;
-}
-
-@media (min-width: 769px) {
-  .bcc-manifest p {
-    white-space: nowrap;
-  }
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
 .bcc-toc-section {
