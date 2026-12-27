@@ -3735,6 +3735,21 @@ export default {
     }
 
     let finalResp = await maybeRewriteMilionOgResponse(request, assetResp, url, decodedP, env, ctx);
+    if (
+      lowerPath.startsWith('/biblia-christian-culture/') &&
+      finalResp.status === 200 &&
+      finalResp.headers.get('Content-Type')?.includes('text/html') &&
+      typeof HTMLRewriter !== 'undefined'
+    ) {
+      finalResp = new HTMLRewriter()
+        .on('link[href*="/biblia-christian-culture/css/bcc.css"]', {
+          element(el) { el.setAttribute('href', '/biblia-christian-culture/css/bcc.css?v=20261227_s1'); }
+        })
+        .on('script[src*="/biblia-christian-culture/js/bcc-reader.js"]', {
+          element(el) { el.setAttribute('src', '/biblia-christian-culture/js/bcc-reader.js?v=20261227_s1'); }
+        })
+        .transform(finalResp);
+    }
     if (lowerPath === '/kalendarz-misji' && finalResp.status === 200 && finalResp.headers.get('Content-Type')?.includes('text/html')) {
       finalResp = new Response(finalResp.body, finalResp);
       finalResp.headers.set('Permissions-Policy', 'camera=(), microphone=(self), geolocation=(self)');
