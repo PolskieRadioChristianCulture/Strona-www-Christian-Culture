@@ -74,7 +74,7 @@
       circleAvatar: '/images/chat/assistants/asystentka-2.webp',
       greeting: 'Zadaj pytanie lub zgłoś pomysł. Jestem tu dla Ciebie!',
       welcomeText:
-        'Witaj serdecznie! 🌟 Nazywam się Lea — jestem Asystentem Christian Culture, organizerem i planistą. Z radością pomogę Ci odkryć nasze audycje radiowe, interlinearną Biblię, Akademię czy społeczność LUMINA. W czym mogę Ci dziś pomóc?'
+        'Witaj serdecznie! 🌟 Nazywam się Lea — jestem Asystentem Christian Culture, organizerem i planistą. Pomogę Ci korzystać z Organizera Bliżej Boga 2027, a także odkryć nasze audycje radiowe, Biblię, Akademię czy społeczność LUMINA. W czym mogę Ci dziś pomóc?'
     }),
     'asystentka-3': Object.freeze({
       id: 'asystentka-3',
@@ -121,12 +121,13 @@
       }
     } catch (_) {}
     try {
-      if (root && root.sessionStorage) {
-        const fromSession = resolveAssistantKey(root.sessionStorage.getItem('cc_active_assistant_id'));
-        if (fromSession && ROTATING_ASSISTANTS[fromSession]) {
-          _currentAssistantId = fromSession;
-          return ROTATING_ASSISTANTS[fromSession];
-        }
+      const stored =
+        (root && root.localStorage && root.localStorage.getItem('cc_active_assistant_id')) ||
+        (root && root.sessionStorage && root.sessionStorage.getItem('cc_active_assistant_id'));
+      const fromStorage = resolveAssistantKey(stored);
+      if (fromStorage && ROTATING_ASSISTANTS[fromStorage]) {
+        _currentAssistantId = fromStorage;
+        return ROTATING_ASSISTANTS[fromStorage];
       }
     } catch (_) {}
     return ROTATING_ASSISTANTS['asystentka-1'];
@@ -137,9 +138,8 @@
     if (key && ROTATING_ASSISTANTS[key]) {
       _currentAssistantId = key;
       try {
-        if (root && root.sessionStorage) {
-          root.sessionStorage.setItem('cc_active_assistant_id', key);
-        }
+        if (root && root.localStorage) root.localStorage.setItem('cc_active_assistant_id', key);
+        if (root && root.sessionStorage) root.sessionStorage.setItem('cc_active_assistant_id', key);
       } catch (_) {}
       return ROTATING_ASSISTANTS[key];
     }
@@ -200,6 +200,8 @@
     '/go',
     '/lumina',
     '/mess',
+    '/organizer',
+    '/organizer/2027',
     '/ai', // AI dla Jezusa — cel przycisku po wywołaniu „@AI dla Jezusa” (@007, 29.11.2026)
     '/wyszukiwarka',
     '/biblia-audio',
@@ -537,6 +539,19 @@
       keywords: ['szukaj', 'wyszukiwarka', 'znajdź', 'temat', 'pytanie', 'katalog', 'indeks'],
       ctaLabel: 'Szukaj w Christian Culture',
       shareText: 'Wyszukaj interesujący Cię temat w Christian Culture.',
+      public: true,
+      reviewStatus: 'approved',
+    },
+    {
+      id: 'organizer-blizej-boga-2027',
+      title: 'Organizer Bliżej Boga 2027',
+      url: '/organizer/2027',
+      category: 'planowanie',
+      audience: ['nowy', 'powracajacy', 'rodzina'],
+      summary: 'Cyfrowy Organizer Bliżej Boga 2027: kalendarz roku, cele, nawyki, plan modlitwy i czytania Biblii oraz strony na każdy dzień. Wybierasz jedną z czterech okładek (dla kobiet i dla mężczyzn), a pełny dostęp masz po bezpłatnym zalogowaniu Google lub LUMINA. Wersja papierowa dostępna niebawem.',
+      keywords: ['organizer', 'organizera', 'organizerze', 'bliżej boga', 'kalendarz 2027', 'planer', 'planowanie roku', 'cele 2027', 'nawyki', 'plan modlitwy'],
+      ctaLabel: 'Otwórz Organizer Bliżej Boga 2027',
+      shareText: 'Zobacz Organizer Bliżej Boga 2027 — dzień po dniu bliżej Boga i bliżej ludzi.',
       public: true,
       reviewStatus: 'approved',
     },
@@ -1064,6 +1079,39 @@
           replyText: 'Otwórz LUMI MESS i wybierz „Czat ogólny” w sekcji „Rozmowy i społeczność”. Tam rozmawiasz z osobami z LUMINA. Aby napisać wiadomość, zaloguj się do swojego konta.',
           knowledgeIds: ['lumi-mess', 'lumina'],
           actions: [{ type: 'open_url', label: 'Otwórz czat ogólny', url: '/mess?room=public', primary: true }],
+        });
+      }
+
+      // 2b. Organizer Bliżej Boga 2027 (Lea — organizer i planista).
+      // Musi stać przed ogólnym dopasowaniem wiedzy: bez tego pytania o Organizer
+      // trafiały w przypadkowe wpisy (np. Świadectwa przez słowo „Boga”).
+      if (
+        /\borganiz\w*/.test(norm) ||
+        norm.includes('blizej boga') ||
+        norm.includes('kalendarz na 2027') ||
+        norm.includes('kalendarz 2027') ||
+        norm.includes('planer na 2027')
+      ) {
+        const asksPaperOrPrice =
+          norm.includes('papier') || norm.includes('druk') || norm.includes('koszt') ||
+          norm.includes('cena') || norm.includes('cenie') || norm.includes('kupic') || norm.includes('kupie');
+        const asksHowTo =
+          norm.includes('jak korzystac') || norm.includes('jak uzywac') || norm.includes('jak zaczac') ||
+          norm.includes('jak otworzyc') || norm.includes('jak wejsc') || norm.includes('gdzie');
+        return buildResponse({
+          intent: 'organizer_2027',
+          confidence: 0.97,
+          replyText: asksPaperOrPrice
+            ? 'Organizer Bliżej Boga 2027 jest już dostępny w wersji cyfrowej — bezpłatnie, po zalogowaniu Google lub LUMINA. Wersja papierowa jest przygotowywana i będzie dostępna niebawem; ceny jeszcze nie ogłaszamy, więc nie chcę zgadywać. Zacznij od wersji cyfrowej: wybierz okładkę dla kobiet albo dla mężczyzn i otwórz pierwszą stronę.'
+            : asksHowTo
+              ? 'Otwórz Organizer Bliżej Boga 2027, wybierz jedną z czterech okładek (dla kobiet albo dla mężczyzn) i kliknij ją — otworzy się pierwsza strona. Pełny dostęp masz po bezpłatnym zalogowaniu Google lub LUMINA. W środku znajdziesz kalendarz roku, cele, nawyki, plan modlitwy i czytania Biblii oraz strony na każdy dzień 2027 roku.'
+              : 'Organizer Bliżej Boga 2027 pomaga przeżyć rok dzień po dniu — bliżej Boga i bliżej ludzi. Ma kalendarz 2027, cele roczne i kwartalne, nawyki, plan modlitwy i czytania Biblii oraz strony na początek i koniec każdego dnia. Wybierasz jedną z czterech okładek, a pełny dostęp masz po bezpłatnym zalogowaniu Google lub LUMINA.',
+          knowledgeIds: ['organizer-blizej-boga-2027'],
+          actions: [
+            { type: 'open_url', label: 'Otwórz Organizer 2027', url: '/organizer/2027', primary: true },
+            { type: 'share', label: 'Poleć Organizer bliskim', url: '/organizer/2027', title: 'Organizer Bliżej Boga 2027', primary: false },
+            { type: 'open_contact', label: 'Kontakt z zespołem', primary: false },
+          ],
         });
       }
 
@@ -1700,11 +1748,29 @@
       const nextUid = uid ? String(uid).trim() : 'guest';
       const prevUid = this._currentUserId;
       this._currentUserId = nextUid;
-      if (prevUid && prevUid !== nextUid) {
-        // Ensure guest thread is never carried over across account switches
-        this._memoryThreads.delete('guest');
+      if (prevUid === 'guest' && nextUid !== 'guest') {
+        // Ta sama przeglądarka, ta sama osoba: rozmowa zaczęta przed przywróceniem
+        // logowania (Firebase) przechodzi na konto, zamiast znikać po odświeżeniu.
+        // Po przeniesieniu wątek gościa jest czyszczony. Konta A/B nigdy się nie mieszają.
+        const guestMessages = this.getMessages('guest').filter((m) => m && !m.isWelcome);
+        if (guestMessages.length) {
+          const own = this.getMessages(nextUid);
+          const knownIds = new Set(own.map((m) => m && m.id));
+          const merged = [...own, ...guestMessages.filter((m) => !knownIds.has(m.id))];
+          this._saveMessages(merged, nextUid);
+        }
+        this._clearStoredThread('guest');
       }
       return this.ensureInitialized();
+    }
+
+    _clearStoredThread(uid) {
+      const key = this._storageKey(uid);
+      this._memoryThreads.delete(key);
+      try {
+        if (root && root.localStorage) root.localStorage.removeItem(key);
+        if (root && root.sessionStorage) root.sessionStorage.removeItem(key);
+      } catch (_) {}
     }
 
     _storageKey(uid) {
@@ -1715,12 +1781,16 @@
     getMessages(uidOverride) {
       const uid = uidOverride || this.getCurrentUserId();
       const key = this._storageKey(uid);
+      // Historia ma przetrwać odświeżenie i ponowne otwarcie przeglądarki —
+      // także dla gościa. sessionStorage czytamy tylko jako migrację starszych zapisów.
       try {
-        if (uid !== 'guest' && root && root.sessionStorage) {
-          const raw = root.sessionStorage.getItem(key);
+        const stores = [root && root.localStorage, root && root.sessionStorage];
+        for (const store of stores) {
+          if (!store) continue;
+          const raw = store.getItem(key);
           if (raw) {
             const parsed = JSON.parse(raw);
-            if (Array.isArray(parsed)) return parsed;
+            if (Array.isArray(parsed) && parsed.length) return parsed;
           }
         }
       } catch (_) {}
@@ -1733,7 +1803,9 @@
       const bounded = messages.slice(-50);
       this._memoryThreads.set(key, bounded);
       try {
-        if (uid !== 'guest' && root && root.sessionStorage) {
+        if (root && root.localStorage) {
+          root.localStorage.setItem(key, JSON.stringify(bounded));
+        } else if (root && root.sessionStorage) {
           root.sessionStorage.setItem(key, JSON.stringify(bounded));
         }
       } catch (_) {}
@@ -1877,13 +1949,7 @@
 
     clearCurrentThread() {
       const uid = this.getCurrentUserId();
-      const key = this._storageKey(uid);
-      this._memoryThreads.delete(key);
-      try {
-        if (root && root.sessionStorage) {
-          root.sessionStorage.removeItem(key);
-        }
-      } catch (_) {}
+      this._clearStoredThread(uid);
       return this.ensureInitialized(uid);
     }
   }
@@ -2078,7 +2144,7 @@
         <!-- COMPOSER 1:1 -->
         <div class="cc-asst-composer-premium-dm">
           <form class="cc-asst-composer" id="ccAsstComposerForm" novalidate>
-            <button type="button" class="cc-asst-plus-btn" aria-label="Więcej opcji">+</button>
+            <button type="button" class="cc-asst-plus-btn" id="ccAsstPlusBtn" aria-label="Więcej opcji" aria-haspopup="dialog" aria-expanded="false" title="Więcej opcji"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button>
             <div class="cc-asst-input-wrap">
               <input
                 type="text"
@@ -2089,7 +2155,7 @@
                 maxlength="500"
                 autocomplete="off"
               />
-              <button type="button" class="cc-asst-mic-btn" id="ccAsstMicBtn" aria-label="Nagraj wiadomość głosową">🎙</button>
+              <button type="button" class="cc-asst-mic-btn" id="ccAsstMicBtn" aria-label="Dyktuj wiadomość głosem" title="Dyktuj głosem"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
             </div>
             <button type="submit" id="ccAsstSendBtn" class="cc-asst-send-btn" aria-label="Wyślij wiadomość"><span aria-hidden="true">➤</span> <span class="cc-asst-send-label">Wyślij</span></button>
           </form>
@@ -2122,16 +2188,16 @@
         });
       });
 
-      // Bind plus button to toggle showcase / scroll to quick chips
+      // „+” otwiera arkusz opcji (szybkie pytania, pomysł, kontakt, czyszczenie).
+      // Nigdy nie przewija rozmowy na górę ani nie chowa banera bez pytania.
       const plusBtn = view.querySelector('.cc-asst-plus-btn');
       if (plusBtn) {
         plusBtn.addEventListener('click', () => {
-          const showcase = view.querySelector('#ccAsstShowcase');
-          if (showcase) showcase.classList.toggle('is-collapsed');
-          const scrollBody = view.querySelector('#ccAsstScrollBody');
-          if (scrollBody) scrollBody.scrollTop = 0;
+          if (this._activeSheet === 'plus') this.closeSheet();
+          else this.openPlusSheet();
         });
       }
+      this._bindMicButton(view);
 
       // Bind composer
       const form = view.querySelector('#ccAsstComposerForm');
@@ -2425,6 +2491,7 @@
           const actionsWrap = root.document.createElement('div');
           actionsWrap.className = 'cc-asst-actions';
           for (const action of msg.assistantPayload.actions) {
+            if (!action || !String(action.label || '').trim()) continue;
             if (action.type === 'open_url' && SafetyPolicy.isAllowedPublicUrl(action.url)) {
               const link = root.document.createElement('a');
               link.href = action.url;
@@ -2453,7 +2520,7 @@
               actionsWrap.appendChild(btn);
             }
           }
-          item.appendChild(actionsWrap);
+          if (actionsWrap.childElementCount > 0) item.appendChild(actionsWrap);
         }
 
         list.appendChild(item);
@@ -2581,6 +2648,110 @@
         conversationAdapter.appendTopicCard(action.topicId);
         this.renderMessages();
       }
+    },
+
+    openPlusSheet() {
+      if (!root || !root.document) return;
+      const backdrop = root.document.getElementById('ccAsstSheetBackdrop');
+      if (!backdrop) return;
+      const icon = (paths) =>
+        `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths}</svg>`;
+      const options = [
+        { id: 'organizer', label: 'Organizer Bliżej Boga 2027', desc: 'Jak korzystać i od czego zacząć', query: 'Jak korzystać z Organizera Bliżej Boga 2027?', paths: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>' },
+        { id: 'radio', label: 'Posłuchaj radia', desc: 'Radio Christian Culture przez całą dobę', query: 'Jak posłuchać radia?', paths: '<circle cx="12" cy="12" r="2"/><path d="M7.5 16.5a6.4 6.4 0 0 1 0-9M16.5 7.5a6.4 6.4 0 0 1 0 9M5 19a10 10 0 0 1 0-14M19 5a10 10 0 0 1 0 14"/>' },
+        { id: 'bible', label: 'Poznaj Biblię', desc: 'Czytanie, słuchanie i rozważania', query: 'Gdzie znajdę Biblię i rozważania?', paths: '<path d="M5 4h13a1 1 0 0 1 1 1v15H6a1 1 0 0 1-1-1z"/><path d="M5 16a1 1 0 0 1 1-1h13M12 7v5M9.5 9.5h5"/>' },
+        { id: 'academy', label: 'Akademia Biblijna', desc: 'Kursy i Kurs Codzienny', query: 'Chcę uczyć się Biblii', paths: '<path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5M21 9v6"/>' },
+        { id: 'idea', label: 'Zgłoś pomysł', desc: 'Czego Ci brakuje w Christian Culture?', action: 'idea', paths: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1 2.1h-5c0-.9-.3-1.6-1-2.1A6 6 0 0 1 12 3z"/>' },
+        { id: 'contact', label: 'Kontakt z zespołem', desc: 'E-mail, telefon i współpraca', action: 'contact', paths: '<path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/>' },
+        { id: 'share', label: 'Udostępnij bliskiej osobie', desc: 'Przekaż zaproszenie do Christian Culture', action: 'share', paths: '<circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="5.5" r="2.5"/><circle cx="17" cy="18.5" r="2.5"/><path d="m8.2 10.8 6.6-4M8.2 13.2l6.6 4"/>' },
+        { id: 'clear', label: 'Wyczyść tę rozmowę', desc: 'Usuwa historię zapisaną na tym urządzeniu', action: 'clear', paths: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/>' },
+      ];
+      backdrop.innerHTML = `
+        <div class="cc-asst-sheet" role="document">
+          <div class="cc-asst-sheet-header">
+            <h4 class="cc-asst-sheet-title">Więcej opcji</h4>
+            <button type="button" class="cc-asst-sheet-close" id="ccAsstSheetCloseBtn" aria-label="Zamknij opcje">✕</button>
+          </div>
+          <div class="cc-asst-plus-options">
+            ${options.map((o) => `
+              <button type="button" class="cc-asst-plus-option" data-plus-id="${o.id}">
+                <span class="cc-asst-plus-option-icon">${icon(o.paths)}</span>
+                <span class="cc-asst-plus-option-meta">
+                  <span class="cc-asst-plus-option-label">${SafetyPolicy.escapeHtml(o.label)}</span>
+                  <span class="cc-asst-plus-option-desc">${SafetyPolicy.escapeHtml(o.desc)}</span>
+                </span>
+              </button>`).join('')}
+          </div>
+        </div>
+      `;
+      backdrop.classList.add('open');
+      backdrop.setAttribute('aria-hidden', 'false');
+      this._activeSheet = 'plus';
+      root.document.getElementById('ccAsstPlusBtn')?.setAttribute('aria-expanded', 'true');
+      backdrop.querySelector('#ccAsstSheetCloseBtn')?.addEventListener('click', () => this.closeSheet());
+      backdrop.querySelectorAll('[data-plus-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const option = options.find((o) => o.id === btn.getAttribute('data-plus-id'));
+          if (!option) return;
+          this.closeSheet();
+          if (option.query) this.sendUserQuery(option.query);
+          else if (option.action === 'idea') this.openIdeaSheet();
+          else if (option.action === 'contact') this.openContactSheet();
+          else if (option.action === 'share') {
+            this.handleAction({ type: 'share', title: 'Christian Culture — Radio, Biblia i Społeczność 24/7', url: '/' }, true);
+          } else if (option.action === 'clear') {
+            conversationAdapter.clearCurrentThread();
+            this.renderMessages();
+          }
+        });
+      });
+    },
+
+    _bindMicButton(view) {
+      const micBtn = view.querySelector('#ccAsstMicBtn');
+      const input = view.querySelector('#ccAsstInput');
+      if (!micBtn || !input) return;
+      const Recognition = root && (root.SpeechRecognition || root.webkitSpeechRecognition);
+      if (typeof Recognition !== 'function') {
+        // Bez rozpoznawania mowy przycisk byłby martwy — nie pokazujemy go.
+        micBtn.style.display = 'none';
+        return;
+      }
+      let recognition = null;
+      micBtn.addEventListener('click', () => {
+        if (recognition) {
+          try { recognition.stop(); } catch (_) {}
+          return;
+        }
+        try {
+          recognition = new Recognition();
+          recognition.lang = 'pl-PL';
+          recognition.interimResults = false;
+          recognition.maxAlternatives = 1;
+          micBtn.classList.add('is-listening');
+          micBtn.setAttribute('aria-label', 'Słucham… kliknij, aby zakończyć dyktowanie');
+          recognition.onresult = (event) => {
+            const transcript = event && event.results && event.results[0] && event.results[0][0]
+              ? String(event.results[0][0].transcript || '').trim()
+              : '';
+            if (transcript) {
+              input.value = input.value ? `${input.value.trim()} ${transcript}` : transcript;
+              input.focus();
+            }
+          };
+          const finish = () => {
+            recognition = null;
+            micBtn.classList.remove('is-listening');
+            micBtn.setAttribute('aria-label', 'Dyktuj wiadomość głosem');
+          };
+          recognition.onend = finish;
+          recognition.onerror = finish;
+          recognition.start();
+        } catch (_) {
+          recognition = null;
+          micBtn.classList.remove('is-listening');
+        }
+      });
     },
 
     openShareSheet(action = {}, shareResult = null) {
@@ -2767,6 +2938,7 @@
       backdrop.setAttribute('aria-hidden', 'true');
       backdrop.innerHTML = '';
       this._activeSheet = null;
+      root.document.getElementById('ccAsstPlusBtn')?.setAttribute('aria-expanded', 'false');
     },
 
     getActiveAssistant: (idOverride) => getActiveAssistant(idOverride),

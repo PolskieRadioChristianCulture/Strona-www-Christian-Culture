@@ -156,6 +156,13 @@
       "targetIds": []
     },
     {
+      "id": "organizer_2027",
+      "patterns": ["organizer", "organizera", "organizerze", "bliżej boga", "blizej boga", "kalendarz 2027", "kalendarz na 2027", "planer na 2027"],
+      "responseType": "knowledge",
+      "answer": "Organizer Bliżej Boga 2027 pomaga przeżyć rok dzień po dniu — bliżej Boga i bliżej ludzi. Wybierz jedną z czterech okładek, a pełny dostęp masz po bezpłatnym zalogowaniu Google lub LUMINA. Wersja papierowa dostępna niebawem.",
+      "targetIds": ["organizer-blizej-boga-2027"]
+    },
+    {
       "id": "unknown",
       "patterns": [],
       "responseType": "no_dead_end",

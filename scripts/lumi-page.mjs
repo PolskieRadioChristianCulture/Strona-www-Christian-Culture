@@ -57,8 +57,8 @@ html.lumi-booting #lumiBoot.is-done{opacity:0;pointer-events:none}
 html.lumi-booting #lumiIntroOverlay{display:none!important}</style>
 <link rel="stylesheet" href="/css/lumi-standalone.css?v=20261203_zindex6">
 <link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261218_2">
-<link rel="stylesheet" href="/css/cc-assistant.css?v=20261127_mobile_layout">
-${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}
+<link rel="stylesheet" href="/css/cc-assistant.css?v=20261227_lumimess_fix">
+${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261227_lumimess_fix')}
 <script defer src="/js/lumi-standalone.js?v=20261203_public_shortcut"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
 <script defer src="/js/lumi-public-hub.js?v=20261218_2"></script>
