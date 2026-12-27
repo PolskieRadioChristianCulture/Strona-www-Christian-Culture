@@ -18,7 +18,7 @@ if(new URLSearchParams(location.search).get('widok')==='rozkladowka'&&pn){
  const left=pn%2===0?pn:pn-1; if(left>=2&&left<1010){
   document.querySelector('main').classList.add('wide');
   document.getElementById('spread').innerHTML=[left,left+1].map(n=>
-   `<figure style="margin:0"><img class="pageimg" data-n="${n}" alt="Strona ${n}"><figcaption class="small">Strona ${n} \u2022 ${n%2===0?'lewa \u2014 pocz\u0105tek':'prawa \u2014 koniec'}</figcaption></figure>`).join('');
+   `<figure style="margin:0"><img class="pageimg" data-n="${n}" alt="${n%2===0?'Początek dnia':'Koniec dnia'}"><figcaption class="small">${n%2===0?'Początek dnia':'Koniec dnia'}</figcaption></figure>`).join('');
   document.querySelectorAll('#spread img').forEach(el=>setImg(el,parseInt(el.dataset.n)));
   document.getElementById('single').style.display='none';}}
 const q=document.getElementById('q');
@@ -112,7 +112,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   } else {
     const bar=document.createElement('p');
     bar.className='small cc-userbar';
-    bar.textContent='✓ Zalogowano Google / Lumina — pełny dostęp do Organizera (1010 stron).';
+    bar.textContent='✓ Zalogowano Google / Lumina — pełny dostęp do Organizera.';
     if(main) main.insertAdjacentElement('afterbegin',bar);
   }
 })();
@@ -129,7 +129,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   box.setAttribute('aria-label','Skan kartki papierowej');
   box.innerHTML=`
     <h2>📷 Zeskanuj stronę Organizera papierowego</h2>
-    <p class="small">Dotknij przycisku — na telefonie automatycznie otworzy się aparat/skaner. Zeskanuj aktualną stronę papierową (strona ${pn}), a jej treść zostanie automatycznie odczytana po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisana do notatek tej strony na tym urządzeniu.</p>
+    <p class="small">Dotknij przycisku — na telefonie automatycznie otworzy się aparat/skaner. Zeskanuj aktualną stronę papierową, a jej treść zostanie automatycznie odczytana po polsku <b>w Twojej przeglądarce</b> (OCR, bezpłatnie, zdjęcie nie jest wysyłane na serwer) i po sprawdzeniu zapisana do notatek tej strony na tym urządzeniu.</p>
     <div class="cc-scan-actions">
       <button type="button" class="cc-scan-btn cc-scan-main" id="ccScanMainBtn">📷 Zeskanuj stronę Organizera papierowego</button><input type="file" id="ccScanCam" accept="image/*" capture="environment" hidden>
       <label class="cc-scan-btn ghost">🖼 Wgraj skan / zdjęcie<input type="file" id="ccScanFile" accept="image/*" hidden></label>
@@ -311,7 +311,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <p><b>4. Skan kartki:</b> propozycja zeskanowania pojawi się dopiero przy pierwszym dniu Organizera (1 stycznia 2027, strona 22) — nie wcześniej. Otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
       <p><b>5. Notatki</b> pod każdą stroną zapisują się automatycznie na tym urządzeniu.</p>
       <p><b>6. Rozkładówka:</b> na komputerze dzień widać obok siebie, na telefonie strony układają się jedna pod drugą.</p>
-      <div class="cc-paper-ad"><b>📖 Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego 1:1, gdy tylko ruszy druk.</span></div>
+      <div class="cc-paper-ad"><b>📖 Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego, gdy tylko ruszy druk.</span></div>
       <h3>Udostępnij i wesprzyj</h3>`;
     const head=panel.querySelector('.cc-panel-head');
     if(head) head.insertAdjacentElement('afterend',guide); else panel.prepend(guide);
@@ -442,7 +442,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     const list=document.getElementById('list');
     if(list){
       const det=document.createElement('details'); det.className='cc-allpages';
-      det.innerHTML='<summary>Wszystkie strony (1010) — rozwiń spis</summary>';
+      det.innerHTML='<summary>Wszystkie strony</summary>';
       list.parentNode.insertBefore(det,list); det.appendChild(list);
       const q=document.getElementById('q');
       if(q)q.addEventListener('input',()=>{det.open=q.value.trim().length>0;});
@@ -488,8 +488,26 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 })();
 
 
+
+/* Czyszczenie technicznych napisów (Czarek 2026-12-27): bez Lewa/Prawa,
+   bez „Strona X z 1010”, bez „1:1 strony papierowej” i podobnych. */
+(function ccCleanLabels(){
+  function clean(){
+    document.title=document.title.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*•\s*Strona \d+/gi,'');
+    document.querySelectorAll('header a').forEach(function(a){if(/Spis\s+1010/i.test(a.textContent))a.remove();});
+    document.querySelectorAll('main p.small, main p').forEach(function(p){
+      if(/^\s*Strona \d+ z 1010\b/i.test(p.textContent)||/odpowiednik 1:1 strony papierowej/i.test(p.textContent)||/^Kod QR ze strony papierowej prowadzi/i.test(p.textContent.trim()))p.remove();
+    });
+    document.querySelectorAll('h1,h2,label,summary,figcaption').forEach(function(el){
+      if(el.children.length===0)el.textContent=el.textContent.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*\(1010\)/g,'').replace(/do strony \d+/i,'');
+    });
+    document.querySelectorAll('img[alt]').forEach(function(im){im.alt=im.alt.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*—\s*strona \d+/gi,'');});
+  }
+  clean();document.addEventListener('DOMContentLoaded',clean);setTimeout(clean,300);setTimeout(clean,1200);
+})();
+
 /* Pełnoekranowy podgląd + gesty: osobny plik, cache-bust */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1055';document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1100';document.head.appendChild(s);})();
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1050';document.head.appendChild(s);})();
 /* Aktywne kropki 1–10: osobny plik, cache-bust */
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/dots.js?v=20261227-1100';document.head.appendChild(s);})();

@@ -31,6 +31,15 @@
   +'#ccFullLaunch{position:fixed;left:16px;bottom:150px;z-index:9998;background:#f57c00;color:#141414;border:0;border-radius:999px;padding:13px 18px;font:900 15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.55);cursor:pointer}'
   +'@media (prefers-reduced-motion:reduce){#ccFullImg{transition:none!important}}';
   document.head.appendChild(style);
+
+  /* Czyszczenie technicznych napisów na stronie głównej (Czarek 2026-12-27) */
+  function ccCleanLabels(){
+    document.querySelectorAll('header a').forEach(function(a){if(/Spis\s+1010/i.test(a.textContent))a.remove();});
+    document.querySelectorAll('#list a, summary').forEach(function(el){
+      el.textContent=el.textContent.replace(/^Strona \d+\s*—\s*/,'').replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*\(1010\)/g,'').replace(/\s*—\s*rozwiń spis/i,'');
+    });
+  }
+  ccCleanLabels();document.addEventListener('DOMContentLoaded',ccCleanLabels);setTimeout(ccCleanLabels,300);
   var box=document.createElement('div');
   box.id='ccFull'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Organizer — widok pełnoekranowy');
   box.innerHTML='<div id="ccFullBar"><button type="button" id="ccFullClose" aria-label="Zamknij pełny ekran">✕</button>'
@@ -65,7 +74,7 @@
     }catch(e){ savedEl.textContent='Nie udało się zapisać na tym urządzeniu — skopiuj tekst w bezpieczne miejsce.'; }
   }
   function loadNotes(n){
-    notesLabel.textContent='Moje sprawy — strona '+n;
+    notesLabel.textContent='Moje sprawy';
     try{notesText.value=localStorage.getItem(notesKey(n))||'';}catch(e){notesText.value='';}
     notesDirty=false;
     savedEl.textContent=notesText.value?'Wczytano zapisane notatki tej strony. Zapis automatyczny włączony.':'Notatki zapisują się automatycznie na tym urządzeniu.';
@@ -96,8 +105,8 @@
     if(cur&&notesDirty) saveNotes();
     cur=Math.max(1,Math.min(TOTAL,n)); zoom=false; panX=0; panY=0;
     var target=cur;
-    title.textContent='Strona '+cur+' z '+TOTAL;
-    img.alt='Strona '+cur+' Organizera Bliżej Boga 2027';
+    title.textContent='Organizer Bliżej Boga 2027';
+    img.alt='Organizer Bliżej Boga 2027';
     img.style.transition='none'; applyTransform(0);
     loadNotes(cur);
     loadImg(cur,function(src){ if(src&&cur===target) img.src=src; });
