@@ -443,15 +443,15 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     const cal=document.createElement('section'); cal.className='cc-cal'; cal.id='kalendarz';
     cal.innerHTML=`<div class="cc-cal-head"><button type="button" id="ccCalPrev" aria-label="Poprzedni miesiąc">${CCIcon('chevL')}</button>
       <h2 id="ccCalTitle"></h2><button type="button" id="ccCalNext" aria-label="Następny miesiąc">${CCIcon('chevR')}</button></div>
-      <div class="cc-cal-week"><span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span class="sat">Sb</span><span>Nd</span></div>
+      <div class="cc-cal-week"><span>Nd</span><span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span class="sat">Sb</span></div>
       <div class="cc-cal-grid" id="ccCalGrid"></div>
-      <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Soboty oznaczone złotą kropką.</p>`;
+      <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Tydzień od niedzieli do Szabatu; soboty oznaczone złotą kropką.</p>`;
     hero.insertAdjacentElement('afterend',cal);
     let cur=new Date().getFullYear()===2027?new Date().getMonth():0;
     function renderCal(){
       cal.querySelector('#ccCalTitle').textContent=monthsNom[cur]+' 2027';
       const first=new Date(2027,cur,1), days=new Date(2027,cur+1,0).getDate();
-      const offset=(first.getDay()+6)%7; let html='';
+      const offset=first.getDay(); let html=''; /* tydzień biblijny: niedziela pierwsza, sobota (Szabat) siódma */
       for(let i=0;i<offset;i++)html+='<span class="cc-cal-empty"></span>';
       const today=new Date();
       for(let d=1;d<=days;d++){
