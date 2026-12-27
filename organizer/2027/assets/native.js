@@ -69,18 +69,31 @@
   setTimeout(function(){moveBelow('.cc-scan');moveBelow('.cc-actions');},60);
   setTimeout(function(){moveBelow('.cc-scan');moveBelow('.cc-actions');},700);
 
-  /* pełny ekran prawdziwej strony HTML */
-  var fsBtn=document.getElementById('npFs');
-  if(fsBtn&&article){
-    fsBtn.addEventListener('click',function(){
-      if(document.fullscreenElement){document.exitFullscreen();}
-      else if(article.classList.contains('np-full')){article.classList.remove('np-full');}
-      else if(article.requestFullscreen){
-        var p=article.requestFullscreen();
-        if(p&&p.catch) p.catch(function(){article.classList.add('np-full');});
-      }else article.classList.add('np-full');
-    });
+  /* pełny ekran prawdziwej strony HTML — przycisk w dolnej belce
+     (Czarek 2026-12-27: bez pływających przycisków zasłaniających stronę).
+     Widok np-full zamiast requestFullscreen, żeby dolna belka z czatem
+     i pisaniem zostały dostępne także w pełnym ekranie. */
+  try{localStorage.setItem('organizer2027-ostatnia-strona',String(pn));}catch(e){}
+  function setFull(on){
+    if(!article) return;
+    article.classList.toggle('np-full',on);
+    document.body.classList.toggle('np-is-full',on);
+    if(on) article.scrollTop=0;
   }
+  function toggleFull(){ setFull(!(article&&article.classList.contains('np-full'))); }
+  var fsBtn=document.getElementById('npFs');
+  if(fsBtn) fsBtn.addEventListener('click',toggleFull);
+  function bindNavFull(){
+    var b=document.getElementById('ccNavFull');
+    if(b&&!b.dataset.npBound){b.dataset.npBound='1';b.addEventListener('click',toggleFull);}
+    return !!b;
+  }
+  if(!bindNavFull()){
+    var mo=new MutationObserver(function(){if(bindNavFull())mo.disconnect();});
+    mo.observe(document.body,{childList:true,subtree:true});
+    setTimeout(function(){mo.disconnect();},5000);
+  }
+  if(new URLSearchParams(location.search).get('pelny')==='1') setFull(true);
   /* strzałki klawiatury na komputerze (nie podczas pisania) */
   var prev=document.querySelector('.np-prev'), next=document.querySelector('.np-next');
   document.addEventListener('keydown',function(e){
@@ -88,7 +101,7 @@
     if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||(t&&t.isContentEditable)) return;
     if(e.key==='ArrowLeft'&&prev) location.href=prev.href;
     if(e.key==='ArrowRight'&&next) location.href=next.href;
-    if(e.key==='Escape'&&article) article.classList.remove('np-full');
+    if(e.key==='Escape') setFull(false);
   });
   /* gest palcem w lewo/prawo = następna/poprzednia strona (nie na polach) */
   if(article){
