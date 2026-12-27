@@ -649,10 +649,52 @@
     }
 
     .thought-ref {
-      font-size: 13px;
+      font-size: 13.5px;
       color: var(--gold-light);
       font-weight: 600;
-      line-height: 1.45;
+      line-height: 1.55;
+    }
+
+    .bcc-link {
+      color: var(--gold-light);
+      text-decoration: underline;
+      text-decoration-color: rgba(235, 220, 184, 0.55);
+      text-underline-offset: 3px;
+      transition: color 0.18s ease, text-decoration-color 0.18s ease;
+    }
+
+    .bcc-link:hover,
+    .bcc-link:focus-visible {
+      color: #FFFFFF;
+      text-decoration-color: var(--orange);
+      outline: 2px solid var(--gold-light);
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
+
+    .bcc-cta-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 14px;
+      margin-top: 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: rgba(196, 163, 90, 0.12);
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 700;
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .bcc-cta-inline:hover,
+    .bcc-cta-inline:focus-visible {
+      background: rgba(212, 181, 120, 0.22);
+      border-color: var(--gold-hover);
+      color: #FFFFFF;
+      outline: 2px solid var(--gold-light);
+      outline-offset: 2px;
     }
 
     .reader-body {
@@ -1357,8 +1399,20 @@
 
         document.getElementById('readerTitle').textContent = entry.title;
         document.getElementById('readerQuote').textContent = entry.guidingThought;
-        document.getElementById('readerRef').textContent =
-          `${entry.guidingNote ? entry.guidingNote + ' • ' : ''}Fragment do przeczytania: ${entry.readingRef}.`;
+        const bccUrl = entry.bccUrl || '/biblia-christian-culture/';
+        const safeRef = escapeHtml(entry.readingRef);
+        const safeUrl = escapeHtml(bccUrl);
+        let noteHtml = '';
+        if (entry.guidingNote) {
+          const safeNote = escapeHtml(entry.guidingNote);
+          noteHtml = safeNote.includes(safeRef)
+            ? safeNote.replace(safeRef, `<a class="bcc-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">${safeRef}</a>`)
+            : `<a class="bcc-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">${safeNote}</a>`;
+          noteHtml += ' • ';
+        }
+        document.getElementById('readerRef').innerHTML =
+          `<div>${noteHtml}Fragment do przeczytania: <a class="bcc-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">${safeRef}</a>.</div>` +
+          `<a class="bcc-cta-inline" href="${safeUrl}" target="_blank" rel="noopener noreferrer">📖 Otwórz „${safeRef}” w Biblii Christian Culture ↗</a>`;
 
         document.getElementById('readerBody').innerHTML = entry.paragraphs
           .map(p => `<p>${escapeHtml(p)}</p>`)
@@ -1451,10 +1505,14 @@
                 <span>${escapeHtml(entry.date.slice(8, 10))}.${escapeHtml(entry.date.slice(5, 7))}</span>
               </div>
               <h3>${escapeHtml(entry.title)}</h3>
-              <div class="day-tile-foot">${escapeHtml(entry.topic)} • ${escapeHtml(entry.readingRef)}</div>
+              <div class="day-tile-foot">${escapeHtml(entry.topic)} • ${entry.bccUrl ? `<a class="bcc-link js-tile-bcc" href="${escapeHtml(entry.bccUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entry.readingRef)} ↗</a>` : escapeHtml(entry.readingRef)}</div>
             </button>
           `;
         }).join('');
+
+        host.querySelectorAll('.js-tile-bcc').forEach(link => {
+          link.addEventListener('click', (e) => e.stopPropagation());
+        });
 
         host.querySelectorAll('.day-tile').forEach(tile => {
           tile.addEventListener('click', () => {
