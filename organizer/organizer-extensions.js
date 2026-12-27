@@ -606,6 +606,11 @@ export function initOrganizerExtensions(ctx) {
   }
 
   async function syncWithGoogleCalendar() {
+    // Bezpieczny tryb do czasu weryfikacji OAuth przez Google: nie uruchamiamy
+    // zgody calendar.events (czerwony ekran „niebezpieczne” dla użytkownika).
+    openQuickAddGoogleCalendar();
+    setGcalStatusMessage('Otwarto bezpieczne dodawanie w Kalendarzu Google. Pełna synchronizacja ruszy po weryfikacji aplikacji przez Google.');
+    return;
     setGcalStatusMessage(ot('gcalConnecting'));
     try {
       const engine = await ensureGcalEngine();

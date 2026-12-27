@@ -1,8 +1,9 @@
-/* Organizer Bliżej Boga 2027 — integracja z Kalendarzem Google.
-   Dla zalogowanego użytkownika Google/Lumina. Połączenie z Kalendarzem
-   wymaga osobnej, świadomej zgody OAuth (zakres calendar.events, kalendarz
-   główny) i korzysta z tego samego silnika co HOLOS/AI dla Jezusa:
-   /js/holos-calendar-sync.js. Token żyje ok. godziny tylko w tej przeglądarce. */
+/* Organizer Bliżej Boga 2027 — Kalendarz Google w bezpiecznym trybie.
+   Zakres calendar.events jest zakresem wrażliwym Google. Dopóki aplikacja
+   OAuth nie przejdzie weryfikacji Google, nie uruchamiamy przepływu zgody,
+   bo użytkownik widzi czerwony ekran „niebezpieczne”. Zamiast tego:
+   dodawanie wydarzenia oficjalnym linkiem Google i eksport planu dnia .ics.
+   Po weryfikacji ustaw GOOGLE_OAUTH_VERIFIED=true i przywróć silnik HOLOS. */
 (function(){
   'use strict';
   if(window.__ccOrganizerGcal) return; window.__ccOrganizerGcal=true;
@@ -10,6 +11,7 @@
   var ENGINE_URL='/js/holos-calendar-sync.js?v=20261227_gcal_organizer1';
   var LUMINA_DB_URL='/lumina-db.js?v=20261013_notifsafe1';
   var PENDING_KEY='organizer2027-gcal-redirect-pending';
+  var GOOGLE_OAUTH_VERIFIED=false;
   var pn=parseInt((document.body&&document.body.dataset.page)||'0',10)||0;
   var MONTHS={stycznia:0,lutego:1,marca:2,kwietnia:3,maja:4,czerwca:5,lipca:6,sierpnia:7,'września':8,'października':9,listopada:10,grudnia:11};
 
@@ -82,7 +84,7 @@
       '<div class="cc-gcal-actions wide"><button type="submit" id="ccGcalSave">Dodaj do Kalendarza Google</button>'+
       '<button type="button" class="ghost" id="ccGcalCancelEdit" hidden>Anuluj edycję</button></div>'+
     '</form>'+
-    '<p class="small">Prywatność: wydarzenia pobieramy tylko z Twojego głównego Kalendarza Google po kliknięciu „Połącz”. Nic z Organizera nie wysyłamy do Google bez Twojego kliknięcia. Dostęp wygasa po ok. godzinie; odłączenie tutaj odłącza też wspólny silnik HOLOS/AI dla Jezusa na tym urządzeniu.</p>';
+    '<p class="small" id="ccGcalPrivacy">Prywatność: w bezpiecznym trybie nie łączymy konta i nie pobieramy Twoich wydarzeń. Wydarzenie trafia do Google dopiero, gdy sam potwierdzisz je w Kalendarzu Google albo zaimportujesz plik .ics.</p>';
 
   function mount(){
     if(section.isConnected)return;
@@ -139,7 +141,7 @@
     list.replaceChildren();
     if(!events.length){
       var li=document.createElement('li');li.className='cc-gcal-event';
-      li.textContent=engine&&engine.status==='CONNECTED'?'Brak wydarzeń w tym zakresie.':'Połącz Kalendarz Google, aby zobaczyć wydarzenia.';
+      li.textContent=!GOOGLE_OAUTH_VERIFIED?'Pełna synchronizacja pojawi się po weryfikacji aplikacji przez Google. Już teraz możesz dodać wydarzenie poniżej.':(engine&&engine.status==='CONNECTED'?'Brak wydarzeń w tym zakresie.':'Połącz Kalendarz Google, aby zobaczyć wydarzenia.');
       list.appendChild(li);return;
     }
     events.forEach(function(e){
@@ -162,16 +164,46 @@
   function hourlyFields(){
     return Array.prototype.slice.call(document.querySelectorAll('[data-field^="godzina-"]'));
   }
+
+  function googleDate(d){return d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');}
+  function downloadPlanIcs(){
+    if(!pageDate)return;
+    var lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Christian Culture//Organizer Bliżej Boga 2027//PL','CALSCALE:GREGORIAN'];
+    var count=0;
+    hourlyFields().forEach(function(el){
+      var title=el.value.trim();if(!title)return;
+      var hour=parseInt(el.dataset.field.split('-')[1],10);
+      var start=new Date(pageDate);start.setHours(hour,0,0,0);
+      var end=new Date(start);end.setHours(hour+1,0,0,0);
+      lines.push('BEGIN:VEVENT','UID:organizer-'+isoDate(pageDate)+'-'+hour+'@polskieradio.cc','DTSTAMP:'+googleDate(new Date()),'DTSTART:'+googleDate(start),'DTEND:'+googleDate(end),'SUMMARY:'+title.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,'),'DESCRIPTION:Plan dnia z Organizera Bliżej Boga 2027.','END:VEVENT');
+      count++;
+    });
+    if(!count){setStatus('Plan dnia jest pusty — wpisz najpierw godziny, potem pobierz plik .ics.','err');return;}
+    lines.push('END:VCALENDAR');
+    var blob=new Blob([lines.join('\r\n')],{type:'text/calendar;charset=utf-8'});
+    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='organizer-plan-dnia-'+isoDate(pageDate)+'.ics';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},800);
+    setStatus('Pobrano plan dnia (.ics) — zaimportuj go w Kalendarzu Google ✓','ok');
+  }
   function render(){
     actions.replaceChildren();
     var logged=!!loggedUser();
     if(!logged){
       setBadge('Wymaga logowania','warn');
-      intro.textContent='Zaloguj się Google / Lumina, a potem połącz swój Kalendarz Google. Wydarzenia zobaczysz tutaj i na stronach dni Organizera.';
+      intro.textContent='Zaloguj się Google / Lumina, aby korzystać z Organizera. Dodawanie do Kalendarza Google działa bezpiecznie bez łączenia konta.';
       var a=document.createElement('a');a.className='cc-gcal-login';
       a.href='/lumina-login.html?redirect='+encodeURIComponent(location.pathname+location.search+'#kalendarz-google');
       a.textContent='Zaloguj Google / Lumina';actions.appendChild(a);
       form.hidden=true;renderEvents();return;
+    }
+    if(!GOOGLE_OAUTH_VERIFIED){
+      setBadge('Bezpieczny tryb','on');
+      intro.textContent='Dodaj wydarzenie do swojego Kalendarza Google jednym kliknięciem — bez łączenia konta i bez ostrzeżeń. Pełną synchronizację włączymy dopiero po weryfikacji aplikacji przez Google.';
+      form.hidden=false;
+      section.querySelector('#ccGcalSave').textContent='Dodaj w Kalendarzu Google';
+      var open=document.createElement('a');open.className='cc-gcal-login';open.href='https://calendar.google.com/calendar/u/0/r';open.target='_blank';open.rel='noopener noreferrer';open.textContent='Otwórz Kalendarz Google';actions.appendChild(open);
+      if(pageDate&&hourlyFields().length)button('Pobierz plan dnia (.ics)','ghost',downloadPlanIcs);
+      renderEvents();return;
     }
     var st=engine?engine.status:'UNKNOWN';
     intro.textContent=pageDate?
@@ -360,7 +392,19 @@
     section.querySelector('#ccGcalEnd').value='10:00';
   }
   form.addEventListener('submit',async function(ev){
-    ev.preventDefault();if(busy||!engine)return;
+    ev.preventDefault();if(busy)return;
+    if(!GOOGLE_OAUTH_VERIFIED){
+      var t=section.querySelector('#ccGcalTitle').value.trim();
+      var d=section.querySelector('#ccGcalDate').value;
+      var st2=localDateTime(d,section.querySelector('#ccGcalStart').value);
+      var en2=localDateTime(d,section.querySelector('#ccGcalEnd').value);
+      if(!t||isNaN(st2)||isNaN(en2)||en2<=st2){setStatus('Sprawdź tytuł oraz godziny — koniec musi być po początku.','err');return;}
+      var q=new URLSearchParams({action:'TEMPLATE',text:t,dates:googleDate(st2)+'/'+googleDate(en2),details:(section.querySelector('#ccGcalDesc').value.trim()+'\n\nDodano z Organizera Bliżej Boga 2027: https://polskieradio.cc/organizer/2027').trim(),location:section.querySelector('#ccGcalLocation').value.trim()});
+      window.open('https://calendar.google.com/calendar/render?'+q.toString(),'_blank','noopener,noreferrer');
+      setStatus('Otwarto Kalendarz Google — potwierdź zapis wydarzenia ✓','ok');
+      return;
+    }
+    if(!engine)return;
     var title=section.querySelector('#ccGcalTitle').value.trim();
     var date=section.querySelector('#ccGcalDate').value;
     var start=localDateTime(date,section.querySelector('#ccGcalStart').value);
@@ -390,7 +434,8 @@
 
   function init(){
     mount();setDefaultForm();render();
-    if(loggedUser()){
+    try{sessionStorage.removeItem(PENDING_KEY);}catch(e){}
+    if(GOOGLE_OAUTH_VERIFIED&&loggedUser()){
       loadEngine().catch(function(err){
         setBadge('Błąd silnika','err');
         setStatus(err&&err.message?err.message:'Nie udało się wczytać integracji Kalendarza Google.','err');
