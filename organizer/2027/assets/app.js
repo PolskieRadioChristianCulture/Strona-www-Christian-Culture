@@ -69,10 +69,9 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027. Dzień na rozkładówce, sobota SZABAT. Zobacz:',url:ORG};
   async function share(toFriend){
     const data=toFriend?{title:shareData.title,text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027:',url:ORG}:shareData;
-    try{ if(navigator.share){await navigator.share(data); return;} }catch(e){ if(e&&e.name==='AbortError') return; }
-    if(toFriend){ location.href='mailto:?subject='+encodeURIComponent(data.title)+'&body='+encodeURIComponent(data.text+' '+data.url); return; }
-    try{ await navigator.clipboard.writeText(data.text+' '+data.url); toast('Link skopiowany — udostępniamTO ✓'); }
-    catch(e){ prompt('Skopiuj link:',data.url); }
+    try{ if(navigator.share){await navigator.share(data); toast('Udostępniono ✓'); return;} }catch(e){ if(e&&e.name==='AbortError'){toast('Anulowano udostępnianie'); return;} }
+    try{ await navigator.clipboard.writeText(data.text+' '+data.url); toast(toFriend?'Link dla znajomego skopiowany ✓ — wklej go w wiadomości':'Link skopiowany — udostępniamTO ✓'); }
+    catch(e){ prompt('Skopiuj link:',data.text+' '+data.url); }
   }
   let toastEl;
   function toast(msg){ if(!toastEl){toastEl=document.createElement('div');toastEl.className='cc-toast';document.body.appendChild(toastEl);} toastEl.textContent=msg; toastEl.classList.add('show'); setTimeout(()=>toastEl.classList.remove('show'),2600); }
@@ -363,6 +362,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   }
   /* --- dolna nawigacja aplikacji --- */
   const base=isIndex?'':'../';
+  document.querySelectorAll('.cc-appnav').forEach(el=>el.remove());
   const nav=document.createElement('nav');
   nav.className='cc-appnav'; nav.setAttribute('aria-label','Nawigacja Organizera');
   const FIRST_DAY_PAGE=22; /* Piątek 1 stycznia 2027 — początek pierwszego dnia */
@@ -565,7 +565,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
    native.js na prawdziwej stronie — bez obrazkowych nakładek fullscreen.js/dots.js.
    Pełny ekran i czat są ikonami w dolnej belce, bez pływających przycisków. */
 (function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer2';s.defer=true;document.head.appendChild(s);})();
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1210';document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1220';document.head.appendChild(s);})();
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();

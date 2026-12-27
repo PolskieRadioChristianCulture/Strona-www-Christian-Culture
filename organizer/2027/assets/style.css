@@ -206,3 +206,5 @@ body[data-page] main>p.small:first-of-type{display:none!important}
 body.cc-premium{padding-bottom:228px}
 
 .cc-panel-head{position:sticky;top:-16px;z-index:2;background:rgba(20,20,24,.98);padding:16px 0 12px;margin:-16px 0 8px}.cc-panel-head button{width:48px;height:48px;min-width:48px;display:grid;place-items:center;border:1px solid #ffffff33}.cc-panel-head button svg{width:24px;height:24px}header .cc-organizer-fav-btn{margin-left:auto!important}
+
+.cc-toast{z-index:9999!important;bottom:110px!important;max-width:92vw;text-align:center}.cc-appnav{bottom:12px!important}
