@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:14:48.522Z",
+  "generatedAt": "2026-12-27T11:39:38.719Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-17",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-17",
-      "idempotencyKey": "wzn:2026-12-17:day:351",
-      "verse": {
-        "day": 351,
-        "reference": "Księga Ozeasza 6:6",
-        "referencePl": "Księga Ozeasza 6,6",
-        "text": "Bo wiernej miłości pragnę, a nie ofiary, i poznania Boga bardziej niż ofiar całopalnych.",
-        "translation": "BCC",
-        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
-        "canonicalVerified": true,
-        "sha256": "65e3cdc19d4ceeb657befa705c852917c5ec11af64f8e236ffd3f81eb56165a1"
-      },
-      "themeId": "relacje",
-      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
-      "sections": {
-        "hook": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.",
-        "verseBlock": "📖 „Bo wiernej miłości pragnę, a nie ofiary, i poznania Boga bardziej niż ofiar całopalnych.”\nKsięga Ozeasza 6,6 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed rozmową z bliską osobą.\n\n📖 „Bo wiernej miłości pragnę, a nie ofiary, i poznania Boga bardziej niż ofiar całopalnych.”\nKsięga Ozeasza 6,6 — przekład Biblia Christian Culture (BCC).\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-351-ksiega-ozeasza-6-6.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Ozeasza 6,6"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 268 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-18",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-18",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-19",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-19",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-20",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-21",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-21",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-22",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-22",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-23",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-26",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 359 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-27",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-27",
+      "idempotencyKey": "wzn:2026-12-27:day:361",
+      "verse": {
+        "day": 361,
+        "reference": "List do Filipian 4,6–7",
+        "referencePl": "List do Filipian 4,6–7",
+        "text": "O nic się nie troszczcie, lecz we wszystkim w modlitwie i prośbie z dziękczynieniem wasze żądania niech będą oznajmiane Bogu; a pokój Boga, przewyższający wszelki umysł, będzie strzegł waszych serc i waszych myśli w Mesjaszu Jezusie.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "19df5a036de8dbea962b1e949a13924f9626e94c0ba6377fbf147e9c636c994a"
+      },
+      "themeId": "niepokoj",
+      "themeLabel": "Niepokój — zaufanie i Boży pokój",
+      "sections": {
+        "hook": "💬 Może właśnie tych słów potrzebujesz w natłoku spraw.",
+        "verseBlock": "📖 „O nic się nie troszczcie, lecz we wszystkim w modlitwie i prośbie z dziękczynieniem wasze żądania niech będą oznajmiane Bogu; a pokój Boga, przewyższający wszelki umysł, będzie strzegł waszych serc i waszych myśli w Mesjaszu Jezusie.”\nList do Filipian 4,6–7 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Współczesny pośpiech często podpowiada nam, że wszystko zależy wyłącznie od naszego wysiłku. Biblia kieruje nasze spojrzenie ku Bogu, który prowadzi historie swoich dzieci mądrzej niż nasze własne plany. Pozwól sobie dziś odłożyć nadmiar napięcia i powierzyć ten dzień Chrystusowi.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz w natłoku spraw.\n\n📖 „O nic się nie troszczcie, lecz we wszystkim w modlitwie i prośbie z dziękczynieniem wasze żądania niech będą oznajmiane Bogu; a pokój Boga, przewyższający wszelki umysł, będzie strzegł waszych serc i waszych myśli w Mesjaszu Jezusie.”\nList do Filipian 4,6–7 — przekład Biblia Christian Culture (BCC).\n\nWspółczesny pośpiech często podpowiada nam, że wszystko zależy wyłącznie od naszego wysiłku. Biblia kieruje nasze spojrzenie ku Bogu, który prowadzi historie swoich dzieci mądrzej niż nasze własne plany. Pozwól sobie dziś odłożyć nadmiar napięcia i powierzyć ten dzień Chrystusowi.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-27.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "List do Filipian 4,6–7"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 281 zn."
           },
           {
             "id": "publisher_disclosed",
