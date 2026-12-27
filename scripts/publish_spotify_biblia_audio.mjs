@@ -277,7 +277,11 @@ export function buildV7EpisodesInventory() {
     '5_1-19': 'Ofiara za Przewinienie, Wyznanie Grzechów i Zadośćuczynienie',
     '6_1-30': 'Prawo Całopalenia, Nieustanny Ogień na Ołtarzu i Ofiara Pokarmowa',
     '7_1-38': 'Prawo Ofiary za Przewinienie, Ofiary Pojednawczej i Zakaz Tłuszczu oraz Krwi',
-    '8_1-36': 'Poświęcenie Aarona i Jego Synów na Kapłanów PANA'
+    '8_1-36': 'Poświęcenie Aarona i Jego Synów na Kapłanów PANA',
+    '9_1-24': 'Pierwsza Służba Aarona i Ogień Chwały PANA',
+    '10_1-20': 'Obcy Ogień Nadaba i Abihu oraz Świętość Służby',
+    '11_1-47': 'Czyste i Nieczyste oraz Wezwanie do Świętości PANA',
+    '12_1-8': 'Prawo Oczyszczenia po Narodzinach, Obrzezanie Ósmego Dnia i Ofiara Pojednania'
   };
 
   const items = [];
