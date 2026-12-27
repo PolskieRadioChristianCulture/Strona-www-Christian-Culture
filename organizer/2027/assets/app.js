@@ -2,7 +2,7 @@
    stara wersja SW serwowala assety stale-while-revalidate, wiec gwiazdka i ikona
    czatu wygladaly jak sprzed poprawek mimo nowego kodu na produkcji. */
 (function(){try{
-  var KEY='cc-org-cache-v',VER='20261227-1315';
+  var KEY='cc-org-cache-v',VER='20261227-1330';
   if(localStorage.getItem(KEY)===VER)return;
   localStorage.setItem(KEY,VER);
   var jobs=[];
