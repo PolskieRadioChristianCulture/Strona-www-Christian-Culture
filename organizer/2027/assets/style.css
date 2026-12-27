@@ -179,3 +179,6 @@ body.cc-premium{padding-bottom:164px}
 #ccMess{bottom:152px!important}
 .cc-pop{bottom:156px}
 @media(max-width:560px){#ccMess{bottom:150px!important}.cc-pop{bottom:214px}}
+
+/* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
+header a{display:none!important}
