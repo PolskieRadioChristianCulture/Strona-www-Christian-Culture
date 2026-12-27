@@ -57,7 +57,7 @@ function ccOutlineIcon(name){
   +'#ccFullSaved{flex:1;color:#ffd9b3;font-size:13px}'
   +'#ccFullNotesRow button{background:#f57c00;color:#141414;border:0;border-radius:999px;padding:11px 18px;font-weight:900;cursor:pointer}'
   +'#ccFullNotesRow button.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}'
-  +'#ccFullLaunch{position:fixed;left:16px;bottom:var(--cc-fab-bottom,168px);z-index:9998;background:#f57c00;color:#141414;border:0;border-radius:999px;padding:13px 18px;font:900 15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.55);cursor:pointer}'
+  +'#ccNavFull{color:#ffb25e}#ccNavFull .cc-nav-icon{width:27px;height:27px;display:block}'
   +'@media (hover:hover) and (pointer:fine){#ccFullNav{padding:0 22px}#ccFullNav button{width:56px;height:56px;min-width:56px;min-height:56px}#ccFullNav button:hover,#ccFullClose:hover,#ccFullZoom:hover{background:rgba(245,124,0,.92);color:#141414;border-color:rgba(255,255,255,.8)}#ccFullNav button:active{transform:scale(.96)}}'
   +'@media (prefers-reduced-motion:reduce){#ccFullImg,#ccFullBar,#ccFullNav,#ccFullHint{transition:none!important}}';
   document.head.appendChild(style);
@@ -360,16 +360,21 @@ function ccOutlineIcon(name){
       if(n&&openFull(n,true)) e.preventDefault();
     }
   });
-  var launch=document.createElement('button');
-  launch.type='button'; launch.id='ccFullLaunch';
-  launch.innerHTML=ccOutlineIcon('expand')+' Pełny ekran • Notatki';
-  launch.setAttribute('aria-label','Otwórz Organizer na pełny ekran z notatkami');
-  launch.style.display='none';
-  document.body.appendChild(launch);
-  function refreshLaunch(){ launch.style.display=(loggedIn()&&!box.classList.contains('open'))?'':'none'; }
+  /* Pełny ekran jako ikona w dolnej belce (Czarek 2026-12-27) — bez pływającej pastylki */
+  var launch=document.getElementById('ccNavFull');
+  if(!launch){
+    launch=document.createElement('button'); launch.type='button'; launch.id='ccNavFull';
+    launch.innerHTML='<svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+    var nav0=document.querySelector('.cc-appnav');
+    if(nav0){ var pb=nav0.querySelector('#ccNavPanel'); if(pb)nav0.insertBefore(launch,pb); else nav0.appendChild(launch);
+      nav0.style.gridTemplateColumns='repeat('+nav0.children.length+',1fr)'; }
+  }
+  launch.setAttribute('aria-label','Pełny ekran i notatki'); launch.title='Pełny ekran';
+  function refreshLaunch(){}
   launch.addEventListener('click',function(){
+    if(!loggedIn()){ location.href='/lumina-login.html?redirect='+encodeURIComponent(location.pathname+location.search); return; }
     var last=0; try{last=parseInt(localStorage.getItem('organizer2027-ostatnia-strona')||'0',10);}catch(e){}
-    openFull(pageNum||last||1,true); refreshLaunch();
+    openFull(pageNum||last||1,true);
   });
   new MutationObserver(refreshLaunch).observe(box,{attributes:true,attributeFilter:['class']});
   refreshLaunch();
