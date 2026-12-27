@@ -486,3 +486,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
+
+
+/* Pełnoekranowy podgląd + gesty: osobny plik, cache-bust */
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1040';document.head.appendChild(s);})();
