@@ -1170,6 +1170,13 @@ details.cc-allpages[open] summary .cc-spis-chev{transform:rotate(180deg)}
 <a href="https://polskieradio.cc/fundacja"><svg class="cc-ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20.5S4 15.5 4 9.8A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/></svg>Fundacja</a>
 <a href="https://polskieradio.cc/centrum-pomocy"><svg class="cc-ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2A2.6 2.6 0 1 1 12 12.4V14"/><path d="M12 17.5h.01"/></svg>Centrum Pomocy</a>
 <p>Organizer Bliżej Boga 2027 • polskieradio.cc/organizer</p>
+<div class="cc-actions" role="navigation" aria-label="Akcje Organizera">
+<button type="button" id="ccShare">udostępniamTO</button>
+<a href="https://polskieradio.cc/wspieramto">wspieramTO</a>
+<button type="button" id="ccFriend" class="ghost">Wyślij Organizer znajomemu</button>
+<button type="button" id="ccCopy" class="ghost">Kopiuj link</button>
+</div>
+<p class="small" id="ccShareStatus" role="status"></p>
 </aside>
 <div id="ccScrim"></div>
 <nav class="cc-appnav" aria-label="Nawigacja Organizera">
@@ -1214,4 +1221,22 @@ b.addEventListener('click',function(){
 <script src="assets/bottombar.js?v=20261227-1300" defer></script>
 <script src="assets/google-calendar.js?v=20261227-gcal1" defer></script>
 <script src="/js/cc-favorites.js?v=20261227-organizer3" defer></script>
+<script>
+(function(){
+var ORG='https://polskieradio.cc/organizer/2027';
+function status(m){var s=document.getElementById('ccShareStatus');if(s)s.textContent=m;}
+async function share(toFriend){
+ var data=toFriend?{title:'Organizer Bliżej Boga 2027',text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027:',url:ORG}
+                  :{title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027. Dzień po dniu, sobota SZABAT. Zobacz:',url:ORG};
+ try{if(navigator.share){await navigator.share(data);status('Udostępniono \u2713');return;}}catch(e){if(e&&e.name==='AbortError'){status('Anulowano udostępnianie');return;}}
+ try{await navigator.clipboard.writeText(data.text+' '+data.url);status(toFriend?'Link dla znajomego skopiowany \u2713 — wklej go w wiadomości':'Link skopiowany — udostępniamTO \u2713');}
+ catch(e){prompt('Skopiuj link:',data.text+' '+data.url);}
+}
+document.getElementById('ccShare').addEventListener('click',function(){share(false);});
+document.getElementById('ccFriend').addEventListener('click',function(){share(true);});
+document.getElementById('ccCopy').addEventListener('click',async function(){
+ try{await navigator.clipboard.writeText(ORG);status('Link skopiowany \u2713');}catch(e){prompt('Skopiuj link:',ORG);}
+});
+})();
+</script>
 </body></html>
