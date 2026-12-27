@@ -80,7 +80,8 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted)}
 <h3>1 180 zł już świeci — 46% fundamentu Fundacji</h3>
 <p class="muted">Budujemy Fundację Christian Culture, aby treści biblijne i duchowe pozostały bezpłatne. W wydaniu także zaproszenie do zostania Patronem, werset z Listu do Galatów oraz zapowiedź cyklu „HIOB — Kiedy tracisz wszystko”.</p>
 <div class="topics"><span class="chip">Fundacja</span><span class="chip">Patronite</span><span class="chip">List do Galatów 6,9–10</span><span class="chip">Hiob</span><span class="chip">Modlitwa</span></div>
-<audio id="mainAudio" controls preload="metadata" src="https://drive.google.com/uc?export=download&id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk"></audio>
+<audio id="mainAudio" controls preload="metadata" playsinline src="https://drive.usercontent.google.com/download?id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk&export=download&confirm=t" data-fallback="https://drive.google.com/uc?export=open&id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk"></audio>
+<p class="muted" id="audioStatus" role="status" aria-live="polite"></p>
 <div class="share">
 <button type="button" id="copyLink">Kopiuj link</button>
 <button type="button" id="shareBtn">udostępniamTO</button>
@@ -128,7 +129,11 @@ episodes.forEach(ep=>{
  list.appendChild(el);
 });
 const audio=document.getElementById('mainAudio');
-document.getElementById('heroPlay').addEventListener('click',async()=>{document.getElementById('najnowsze').scrollIntoView({behavior:'smooth'});try{await audio.play()}catch(e){}});
+const audioStatus=document.getElementById('audioStatus');
+let audioFallbackTried=false;
+function audioFail(){if(!audioFallbackTried&&audio.dataset.fallback){audioFallbackTried=true;audio.src=audio.dataset.fallback;audio.load();audio.play().catch(()=>{audioStatus.innerHTML='Naciśnij ▶ w odtwarzaczu albo <a href="https://drive.google.com/file/d/1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk/view?usp=sharing" target="_blank" rel="noopener">otwórz audio bezpośrednio</a>.';});}else{audioStatus.innerHTML='Jeśli odtwarzacz nie rusza, <a href="https://drive.google.com/file/d/1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk/view?usp=sharing" target="_blank" rel="noopener">otwórz audio bezpośrednio</a>.';}}
+audio.addEventListener('error',audioFail,true);
+document.getElementById('heroPlay').addEventListener('click',async()=>{document.getElementById('najnowsze').scrollIntoView({behavior:'smooth'});try{await audio.play()}catch(e){audioFail()}});
 const status=document.getElementById('shareStatus');
 document.getElementById('copyLink').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('https://polskieradio.cc/wiadomości');status.textContent='Link skopiowany.'}catch(e){status.textContent='https://polskieradio.cc/wiadomości'}});
 document.getElementById('shareBtn').addEventListener('click',async()=>{const data={title:'Wiadomości Christian Culture',text:'Jezus Chrystus w centrum, dobre słowo i najważniejsze informacje dnia.',url:'https://polskieradio.cc/wiadomości'};try{if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(data.url);status.textContent='Link skopiowany — podaj go dalej.'}}catch(e){}});
