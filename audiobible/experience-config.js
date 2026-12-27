@@ -3661,6 +3661,181 @@ const audioBibleConfig = {
         12,
         8
       ]
+    },
+    "Genesis:27": {
+      "src": "/biblia-audio/audio-en/Book_Of_Genesis_27_1-46_Bible_Audio_CC_EN.mp3",
+      "cues": [
+        {
+          "start": 4,
+          "end": 36.04,
+          "reference": "Genesis 27:1–4",
+          "text": "And it came to pass, that when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his eldest son, and said unto him, My son: and he said unto him, Behold, here am I. And he said, Behold now, I am old, I know not the day of my death: Now therefore take, I pray thee, thy weapons, thy quiver and thy bow, and go out to the field, and take me some venison; And make me savoury meat, such as I love, and bring it to me, that I may eat; that my soul may bless thee before I die."
+        },
+        {
+          "start": 36.04,
+          "end": 61.32,
+          "reference": "Genesis 27:5–8",
+          "text": "And Rebekah heard when Isaac spake to Esau his son. And Esau went to the field to hunt for venison, and to bring it. And Rebekah spake unto Jacob her son, saying, Behold, I heard thy father speak unto Esau thy brother, saying, Bring me venison, and make me savoury meat, that I may eat, and bless thee before the LORD before my death. Now therefore, my son, obey my voice according to that which I command thee."
+        },
+        {
+          "start": 61.32,
+          "end": 90.8,
+          "reference": "Genesis 27:9–12",
+          "text": "Go now to the flock, and fetch me from thence two good kids of the goats; and I will make them savoury meat for thy father, such as he loveth: And thou shalt bring it to thy father, that he may eat, and that he may bless thee before his death. And Jacob said to Rebekah his mother, Behold, Esau my brother is a hairy man, and I am a smooth man: My father peradventure will feel me, and I shall seem to him as a deceiver; and I shall bring a curse upon me, and not a blessing."
+        },
+        {
+          "start": 90.8,
+          "end": 118.28,
+          "reference": "Genesis 27:13–16",
+          "text": "And his mother said unto him, Upon me be thy curse, my son: only obey my voice, and go fetch me them. And he went, and fetched, and brought them to his mother: and his mother made savoury meat, such as his father loved. And Rebekah took goodly raiment of her eldest son Esau, which were with her in the house, and put them upon Jacob her younger son: And she put the skins of the kids of the goats upon his hands, and upon the smooth of his neck:"
+        },
+        {
+          "start": 118.28,
+          "end": 151.48,
+          "reference": "Genesis 27:17–20",
+          "text": "And she gave the savoury meat and the bread, which she had prepared, into the hand of her son Jacob. And he came unto his father, and said, My father: and he said, Here am I; who art thou, my son? And Jacob said unto his father, I am Esau thy firstborn; I have done according as thou badest me: arise, I pray thee, sit and eat of my venison, that thy soul may bless me. And Isaac said unto his son, How is it that thou hast found it so quickly, my son? And he said, Because the LORD thy God brought it to me."
+        },
+        {
+          "start": 151.48,
+          "end": 178.36,
+          "reference": "Genesis 27:21–23",
+          "text": "And Isaac said unto Jacob, Come near, I pray thee, that I may feel thee, my son, whether thou be my very son Esau or not. And Jacob went near unto Isaac his father; and he felt him, and said, The voice is Jacob’s voice, but the hands are the hands of Esau. And he discerned him not, because his hands were hairy, as his brother Esau’s hands: so he blessed him."
+        },
+        {
+          "start": 178.36,
+          "end": 215.64,
+          "reference": "Genesis 27:24–27",
+          "text": "And he said, Art thou my very son Esau? And he said, I am. And he said, Bring it near to me, and I will eat of my son’s venison, that my soul may bless thee. And he brought it near to him, and he did eat: and he brought him wine, and he drank. And his father Isaac said unto him, Come near now, and kiss me, my son. And he came near, and kissed him: and he smelled the smell of his raiment, and blessed him, and said, See, the smell of my son is as the smell of a field which the LORD hath blessed:"
+        },
+        {
+          "start": 215.64,
+          "end": 236.72,
+          "reference": "Genesis 27:28–29",
+          "text": "Therefore God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine: Let people serve thee, and nations bow down to thee: be lord over thy brethren, and let thy mother’s sons bow down to thee: cursed be every one that curseth thee, and blessed be he that blesseth thee."
+        },
+        {
+          "start": 236.72,
+          "end": 267.68,
+          "reference": "Genesis 27:30–32",
+          "text": "And it came to pass, as soon as Isaac had made an end of blessing Jacob, and Jacob was yet scarce gone out from the presence of Isaac his father, that Esau his brother came in from his hunting. And he also had made savoury meat, and brought it unto his father, and said unto his father, Let my father arise, and eat of his son’s venison, that thy soul may bless me. And Isaac his father said unto him, Who art thou? And he said, I am thy son, thy firstborn Esau."
+        },
+        {
+          "start": 267.68,
+          "end": 314.16,
+          "reference": "Genesis 27:33–36",
+          "text": "And Isaac trembled very exceedingly, and said, Who? where is he that hath taken venison, and brought it me, and I have eaten of all before thou camest, and have blessed him? yea, and he shall be blessed. And when Esau heard the words of his father, he cried with a great and exceeding bitter cry, and said unto his father, Bless me, even me also, O my father. And he said, Thy brother came with subtilty, and hath taken away thy blessing. And he said, Is not he rightly named Jacob? for he hath supplanted me these two times: he took away my birthright; and, behold, now he hath taken away my blessing. And he said, Hast thou not reserved a blessing for me?"
+        },
+        {
+          "start": 314.16,
+          "end": 351.16,
+          "reference": "Genesis 27:37–39",
+          "text": "And Isaac answered and said unto Esau, Behold, I have made him thy lord, and all his brethren have I given to him for servants; and with corn and wine have I sustained him: and what shall I do now unto thee, my son? And Esau said unto his father, Hast thou but one blessing, my father? bless me, even me also, O my father. And Esau lifted up his voice, and wept. And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;"
+        },
+        {
+          "start": 351.16,
+          "end": 377.28,
+          "reference": "Genesis 27:40–41",
+          "text": "And by thy sword shalt thou live, and shalt serve thy brother; and it shall come to pass when thou shalt have the dominion, that thou shalt break his yoke from off thy neck. And Esau hated Jacob because of the blessing wherewith his father blessed him: and Esau said in his heart, The days of mourning for my father are at hand; then will I slay my brother Jacob."
+        },
+        {
+          "start": 377.28,
+          "end": 411.69,
+          "reference": "Genesis 27:42–45",
+          "text": "And these words of Esau her elder son were told to Rebekah: and she sent and called Jacob her younger son, and said unto him, Behold, thy brother Esau, as touching thee, doth comfort himself, purposing to kill thee. Now therefore, my son, obey my voice; and arise, flee thou to Laban my brother to Haran; And tarry with him a few days, until thy brother’s fury turn away; Until thy brother’s anger turn away from thee, and he forget that which thou hast done to him: then I will send, and fetch thee from thence: why should I be deprived also of you both in one day?"
+        },
+        {
+          "start": 411.69,
+          "end": 426.15,
+          "reference": "Genesis 27:46–46",
+          "text": "And Rebekah said to Isaac, I am weary of my life because of the daughters of Heth: if Jacob take a wife of the daughters of Heth, such as these which are of the daughters of the land, what good shall my life do me?"
+        }
+      ],
+      "wave": [
+        48,
+        89,
+        73,
+        79,
+        69,
+        70,
+        52,
+        60,
+        53,
+        64,
+        65,
+        63,
+        86,
+        70,
+        67,
+        67,
+        61,
+        65,
+        65,
+        53,
+        59,
+        65,
+        59,
+        75,
+        62,
+        67,
+        78,
+        68,
+        65,
+        63,
+        65,
+        46,
+        47,
+        41,
+        45,
+        56,
+        45,
+        52,
+        52,
+        41,
+        44,
+        69,
+        76,
+        82,
+        58,
+        75,
+        79,
+        69,
+        75,
+        60,
+        63,
+        58,
+        68,
+        54,
+        52,
+        68,
+        46,
+        69,
+        64,
+        55,
+        79,
+        89,
+        52,
+        69,
+        74,
+        53,
+        58,
+        61,
+        58,
+        45,
+        51,
+        47,
+        100,
+        84,
+        73,
+        87,
+        96,
+        73,
+        86,
+        92,
+        79,
+        50,
+        9,
+        8
+      ]
     }
   },
   "regions": []
