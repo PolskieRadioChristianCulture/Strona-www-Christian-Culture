@@ -630,3 +630,21 @@
 /kursy/kurscodzienny*
   Cache-Control: no-cache, no-store, must-revalidate
 
+# Wiadomości Christian Culture — strona i belka zawsze świeże, bez cache telefonu/CDN (27.12.2026)
+/wiadomości
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/wiadomości/
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/wiadomości/*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/wiadomosci
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/wiadomosci/
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/wiadomosci/*
+  Cache-Control: no-cache, no-store, must-revalidate
