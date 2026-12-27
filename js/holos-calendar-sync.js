@@ -405,14 +405,70 @@ class HolosCalendarSyncEngine {
     }
 
     /**
+     * Pobranie wydarzeń dla dowolnego zakresu dat (np. dzień lub miesiąc
+     * Organizera 2027) bez zmiany głównego okna synchronizacji -30/+90 dni.
+     * Zwraca zmapowane wydarzenia i scala je z lokalną listą bez duplikatów.
+     */
+    async fetchEventsRange(start, end) {
+        if (this.status !== 'CONNECTED' && this.status !== 'SYNCING') {
+            const ok = await this.verifyConnection();
+            if (!ok) return [];
+        }
+        const token = this._getValidAccessToken();
+        const timeMin = new Date(start).toISOString();
+        const timeMax = new Date(end).toISOString();
+        let pageToken = '';
+        const items = [];
+        do {
+            const params = new URLSearchParams({
+                singleEvents: 'true',
+                orderBy: 'startTime',
+                timeMin,
+                timeMax,
+                maxResults: '250'
+            });
+            if (pageToken) params.set('pageToken', pageToken);
+            const res = await fetch(`${CALENDAR_API_BASE}/calendars/primary/events?${params}`, {
+                headers: { 'Authorization': `Bearer ${token}`, 'Accept': 'application/json' }
+            });
+            if (res.status === 401) {
+                this.status = 'AUTH_REQUIRED';
+                this.lastError = 'Sesja Kalendarza Google wygasła. Wymagane ponowne połączenie.';
+                this._notify();
+                throw new Error(this.lastError);
+            }
+            if (!res.ok) throw new Error(`Błąd pobrania wydarzeń (${res.status}): ${res.statusText}`);
+            const data = await res.json();
+            items.push(...(data.items || []));
+            pageToken = data.nextPageToken || '';
+        } while (pageToken);
+
+        const ranged = items
+            .filter(i => i.status !== 'cancelled')
+            .map(i => this._mapGoogleItemToHolos(i))
+            .sort((a, b) => new Date(a.startTime).getTime() - new Date(b.startTime).getTime());
+        const byId = new Map(this.events.map(e => [e.googleEventId, e]));
+        ranged.forEach(e => byId.set(e.googleEventId, e));
+        this.events = Array.from(byId.values())
+            .sort((a, b) => new Date(a.startTime).getTime() - new Date(b.startTime).getTime());
+        this.lastSync = new Date().toISOString();
+        this.status = 'CONNECTED';
+        this.lastError = null;
+        this._persistState();
+        this._notify();
+        return ranged;
+    }
+
+    /**
      * Tworzenie nowego wydarzenia w Google Calendar
      */
-    async createEvent({ summary, description = '', startTime, endTime, category = 'Praca' }) {
+    async createEvent({ summary, description = '', startTime, endTime, category = 'Praca', location = '', sourceLabel = 'HOLOS Life OS · PolskieRadio.cc/holos' }) {
         const token = this._getValidAccessToken();
 
         const body = {
             summary,
-            description: `${description ? description + '\n\n' : ''}[Utworzono w HOLOS Life OS · PolskieRadio.cc/holos]`,
+            description: `${description ? description + '\n\n' : ''}[Utworzono w ${sourceLabel}]`,
+            location: location || undefined,
             start: { dateTime: new Date(startTime).toISOString() },
             end: { dateTime: new Date(endTime).toISOString() }
         };
@@ -447,12 +503,13 @@ class HolosCalendarSyncEngine {
     /**
      * Modyfikacja wydarzenia w Google Calendar
      */
-    async updateEvent(googleEventId, { summary, description, startTime, endTime }) {
+    async updateEvent(googleEventId, { summary, description, startTime, endTime, location }) {
         const token = this._getValidAccessToken();
 
         const patchBody = {};
         if (summary !== undefined) patchBody.summary = summary;
         if (description !== undefined) patchBody.description = description;
+        if (location !== undefined) patchBody.location = location;
         if (startTime !== undefined) patchBody.start = { dateTime: new Date(startTime).toISOString() };
         if (endTime !== undefined) patchBody.end = { dateTime: new Date(endTime).toISOString() };
 

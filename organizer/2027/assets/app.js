@@ -353,6 +353,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <p><b>4. Skan kartki:</b> propozycja zeskanowania pojawi się dopiero przy pierwszym dniu Organizera (1 stycznia 2027, strona 22) — nie wcześniej. Otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
       <p><b>5. Notatki</b> pod każdą stroną zapisują się automatycznie na tym urządzeniu.</p>
       <p><b>6. Rozkładówka:</b> na komputerze dzień widać obok siebie, na telefonie strony układają się jedna pod drugą.</p>
+      <p><b>7. Kalendarz Google:</b> po zalogowaniu Google/Lumina połącz kalendarz w sekcji „Kalendarz Google” — zobaczysz wydarzenia dnia, dodasz nowe i przeniesiesz je do planu dnia.</p>
       <div class="cc-paper-ad"><b>${CCIcon('book')} Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego, gdy tylko ruszy druk.</span></div>
       <h3>Udostępnij i wesprzyj</h3>`;
     const head=panel.querySelector('.cc-panel-head');
@@ -561,3 +562,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();
+
+/* Integracja z Kalendarzem Google dla zalogowanego użytkownika */
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/google-calendar.js?v=20261227-gcal1';s.defer=true;document.head.appendChild(s);})();
