@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "series": "Poranki z Jezusem",
   "subtitle": "365 dni Bożych inspiracji",
   "author": "Cezary Rogowski",
@@ -8,7 +8,7 @@
   "asciiUrl": "https://polskieradio.cc/bozeporanki",
   "footerLine": "CHRISTIAN CULTURE • PORANKI Z JEZUSEM • polskieradio.cc/BożePoranki",
   "totalDays": 365,
-  "availableDays": 31,
+  "availableDays": 365,
   "defaultDate": "2027-01-01",
   "updatedAt": "2026-12-27",
   "months": [
@@ -28,133 +28,133 @@
       "monthKey": "2027-02",
       "label": "Luty 2027",
       "partNumber": 2,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         32,
         59
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 28,
+      "file": "/data/boze-poranki/2027-02.json"
     },
     {
       "monthKey": "2027-03",
       "label": "Marzec 2027",
       "partNumber": 3,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         60,
         90
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 31,
+      "file": "/data/boze-poranki/2027-03.json"
     },
     {
       "monthKey": "2027-04",
       "label": "Kwiecień 2027",
       "partNumber": 4,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         91,
         120
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 30,
+      "file": "/data/boze-poranki/2027-04.json"
     },
     {
       "monthKey": "2027-05",
       "label": "Maj 2027",
       "partNumber": 5,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         121,
         151
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 31,
+      "file": "/data/boze-poranki/2027-05.json"
     },
     {
       "monthKey": "2027-06",
       "label": "Czerwiec 2027",
       "partNumber": 6,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         152,
         181
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 30,
+      "file": "/data/boze-poranki/2027-06.json"
     },
     {
       "monthKey": "2027-07",
       "label": "Lipiec 2027",
       "partNumber": 7,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         182,
         212
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 31,
+      "file": "/data/boze-poranki/2027-07.json"
     },
     {
       "monthKey": "2027-08",
       "label": "Sierpień 2027",
       "partNumber": 8,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         213,
         243
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 31,
+      "file": "/data/boze-poranki/2027-08.json"
     },
     {
       "monthKey": "2027-09",
       "label": "Wrzesień 2027",
       "partNumber": 9,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         244,
         273
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 30,
+      "file": "/data/boze-poranki/2027-09.json"
     },
     {
       "monthKey": "2027-10",
       "label": "Październik 2027",
       "partNumber": 10,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         274,
         304
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 31,
+      "file": "/data/boze-poranki/2027-10.json"
     },
     {
       "monthKey": "2027-11",
       "label": "Listopad 2027",
       "partNumber": 11,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         305,
         334
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 30,
+      "file": "/data/boze-poranki/2027-11.json"
     },
     {
       "monthKey": "2027-12",
       "label": "Grudzień 2027",
       "partNumber": 12,
-      "status": "upcoming",
+      "status": "available",
       "daysRange": [
         335,
         365
       ],
-      "entriesCount": 0,
-      "file": null
+      "entriesCount": 31,
+      "file": "/data/boze-poranki/2027-12.json"
     }
   ]
 }
