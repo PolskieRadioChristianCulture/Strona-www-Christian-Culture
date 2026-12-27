@@ -489,5 +489,5 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 
 
 /* Pełnoekranowy podgląd + gesty: osobny plik, cache-bust */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1040';document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1055';document.head.appendChild(s);})();
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1050';document.head.appendChild(s);})();
