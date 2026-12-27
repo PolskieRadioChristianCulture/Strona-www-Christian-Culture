@@ -1,0 +1,85 @@
+/* Organizer Bliżej Boga 2027 — natywne strony HTML (Czarek 2026-12-27).
+   Każda strona to prawdziwy formularz: pisanie, zaznaczanie, kropki 1–10.
+   Ikony wyłącznie konturowe; wypełnienie tylko jako stan zaznaczenia. */
+.np-nav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:10px 0}
+.np-nav a,.np-nav button{background:#2a2a2a;color:#f5f0e8;border:1px solid #ffffff22;border-radius:999px;
+ padding:11px 16px;font-weight:700;text-decoration:none;cursor:pointer;font-size:15px;min-height:48px;
+ display:inline-flex;align-items:center;gap:6px}
+.np-nav a.np-next{background:#f57c00;color:#111;border-color:transparent}
+.np-nav .np-ico{width:20px;height:20px;flex:none}
+.np{background:#fdfcf9;color:#191919;border-radius:18px;border-top:8px solid #f57c00;
+ padding:clamp(18px,4.5vw,38px);box-shadow:0 24px 60px #000c;animation:ccRise .5s ease both}
+.np:fullscreen{overflow:auto;border-radius:0}
+.np.np-full{position:fixed;inset:0;z-index:96;overflow:auto;border-radius:0}
+.np h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(26px,6vw,40px);margin:0 0 6px;line-height:1.15}
+.np h2{font-family:Georgia,serif;font-size:clamp(20px,4.5vw,27px);margin:26px 0 10px}
+.np .np-sub{color:#6e6e6e;font-size:16px;margin:0 0 8px;line-height:1.5}
+.np .np-rule{width:120px;height:5px;background:#f57c00;border-radius:3px;margin:12px 0 18px}
+.np .np-verse{font-family:Georgia,serif;font-style:italic;font-size:clamp(18px,4.5vw,23px);line-height:1.5;margin:14px 0 4px}
+.np .np-ref{color:#6e6e6e;font-size:14px;margin:0 0 18px}
+.np .np-feast{display:inline-block;background:#fff3e6;color:#b35a00;border:1px solid #f57c0055;
+ border-radius:999px;padding:7px 14px;font-weight:800;margin:6px 0 12px}
+.np label.np-lab{display:block;font-weight:800;color:#e06c00;margin:0 0 6px;font-size:16px}
+.np-box{border:2px solid #e3ddd2;background:#fcfaf7;border-radius:14px;padding:16px;margin:14px 0}
+.np-grid2{display:grid;grid-template-columns:1fr;gap:0 14px}
+@media(min-width:700px){.np-grid2{grid-template-columns:1fr 1fr}}
+.np textarea,.np input[type=text],.np input[type=tel],.np input[type=email]{
+ width:100%;border:0;border-bottom:2px solid #ddd6ca;background:transparent;color:#191919;
+ font:inherit;font-size:17px;line-height:1.55;padding:8px 2px;border-radius:0;resize:vertical}
+.np textarea{background-image:repeating-linear-gradient(transparent,transparent 31px,#e8e2d6 32px);
+ line-height:32px;min-height:64px}
+.np textarea:focus,.np input:focus{outline:none;border-bottom-color:#f57c00;background-color:#fff8f0}
+.np .np-line{margin:14px 0}
+.np .np-line label{display:block;color:#6e6e6e;font-weight:700;font-size:14px;margin:0 0 2px}
+.np-check{display:flex;gap:12px;align-items:flex-start;margin:12px 0;font-size:17px;line-height:1.45}
+.np-check input[type=checkbox]{width:26px;height:26px;flex:none;accent-color:#f57c00;margin-top:1px;cursor:pointer}
+.np-check input[type=text]{flex:1}
+.np-check .np-num{font-weight:900;color:#e06c00;min-width:26px}
+.np-dots{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0}
+.np-dots .np-dots-lab{font-weight:800;font-size:17px;margin-right:4px}
+.np-dots button{width:40px;height:40px;border-radius:50%;border:2px solid #cfc7b8;background:#fff;
+ color:#8a8172;font-weight:800;font-size:15px;cursor:pointer;padding:0}
+.np-dots button.on{background:#f57c00;border-color:#f57c00;color:#111}
+.np-table{margin:10px 0}
+.np-row{display:grid;grid-template-columns:minmax(120px,1fr) 1.4fr;gap:14px;align-items:end;margin:8px 0}
+.np-row span{font-size:16px;padding-bottom:9px}
+.np-hours{margin:8px 0}
+.np-hour{display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:end}
+.np-hour b{color:#8a8172;font-size:14px;padding-bottom:9px}
+.np-hour input{padding:5px 2px;font-size:16px}
+.np-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:16px 0}
+.np-cal .np-dow{text-align:center;font-weight:900;color:#8a8172;font-size:13px;padding:4px 0}
+.np-cal .np-dow.sat{color:#e06c00}
+.np-cal a.np-day{display:flex;flex-direction:column;gap:2px;min-height:64px;border:1.5px solid #e3ddd2;
+ border-radius:10px;background:#fcfaf7;color:#191919;text-decoration:none;padding:7px 8px;font-weight:800}
+.np-cal a.np-day.sat{background:#fff3e6}
+.np-cal a.np-day.feast{border-color:#f57c00;box-shadow:inset 0 0 0 1px #f57c00}
+.np-cal a.np-day small{font-weight:700;color:#b35a00;font-size:10.5px;line-height:1.25}
+.np-cal .np-empty{min-height:64px}
+@media(max-width:560px){.np-cal a.np-day{min-height:52px;padding:5px}.np-cal a.np-day small{display:none}}
+.np-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:14px 0}
+.np-books label{display:flex;gap:9px;align-items:center;border:1.5px solid #e3ddd2;background:#fcfaf7;
+ border-radius:10px;padding:10px;font-size:15px;cursor:pointer;margin:0;font-weight:600;color:#191919}
+.np-books input{width:22px;height:22px;accent-color:#f57c00;flex:none;cursor:pointer}
+.np-title{text-align:center;padding:clamp(24px,8vw,70px) 8px}
+.np-title .np-org{letter-spacing:.18em;font-weight:900;font-size:clamp(20px,5vw,32px);margin:0}
+.np-title h1{font-size:clamp(38px,10vw,68px);margin:10px 0 0}
+.np-title .np-year{color:#f57c00;font-weight:900;font-size:clamp(38px,10vw,64px);margin:6px 0}
+.np-title .np-prem{letter-spacing:.14em;color:#6e6e6e;font-weight:800;font-size:13px}
+.np-title .np-desc{font-family:Georgia,serif;font-style:italic;color:#555;line-height:1.7;font-size:18px;margin:28px auto;max-width:440px}
+.np-title .np-author{color:#e06c00;font-weight:900;letter-spacing:.1em;font-size:20px;margin-top:36px}
+.np-title .np-cc{color:#6e6e6e;font-weight:800;letter-spacing:.22em;font-size:13px;margin-top:6px}
+.np-date{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.np-date .np-daynum{font-family:Georgia,serif;font-weight:900;font-size:clamp(54px,14vw,88px);line-height:1}
+.np-date.sat .np-daynum{color:#f57c00}
+.np-date .np-month{font-family:Georgia,serif;font-weight:700;font-size:clamp(24px,6vw,38px)}
+.np-date .np-wd{font-weight:900;letter-spacing:.08em;color:#6e6e6e}
+.np-date.sat .np-wd{color:#e06c00}
+.np-side{color:#8a8172;font-weight:800;letter-spacing:.06em;font-size:13px;margin:10px 0 4px}
+.np-warn{background:#fff3e6;border:1.5px solid #f57c00;border-radius:12px;padding:14px 16px;line-height:1.55;margin:14px 0}
+.np-list{margin:12px 0;padding-left:22px;line-height:1.65;font-size:17px}
+.np-list li{border:0;margin:8px 0}
+#npSaved{color:#9be29b;font-size:14px;min-height:20px;margin:8px 0 0}
+@media(prefers-reduced-motion:reduce){.np{animation:none}}
+@media print{header,.np-nav,.cc-actions,.cc-scan,.cc-appnav,#ccEdge,#ccMess,#npSaved{display:none!important}
+ body{background:#fff}.np{box-shadow:none;border-radius:0}}
