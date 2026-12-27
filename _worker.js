@@ -2144,6 +2144,20 @@ export default {
       blogoslawienstwoTarget.pathname = '/blogoslawienstwo';
       return Response.redirect(blogoslawienstwoTarget.toString(), 301);
     }
+    // Poranki z Jezusem — 365 dni Bożych inspiracji: aliasy UTF-8 i ASCII -> kanoniczny /bozeporanki.
+    // Parametry (?dzien=YYYY-MM-DD, ?d=NNN, UTM) zostają zachowane.
+    let decodedBozePoranki = url.pathname.replace(/\/$/, '').toLowerCase();
+    try {
+      decodedBozePoranki = decodeURIComponent(url.pathname).replace(/\/$/, '').toLowerCase();
+    } catch (e) {}
+    if (
+      decodedBozePoranki === '/bożeporanki' ||
+      (decodedBozePoranki === '/bozeporanki' && url.pathname !== '/bozeporanki')
+    ) {
+      const bozePorankiTarget = new URL(request.url);
+      bozePorankiTarget.pathname = '/bozeporanki';
+      return Response.redirect(bozePorankiTarget.toString(), 301);
+    }
     // Owner-approved THE JOURNAL landing and campaign aliases. /nastolatki remains reserved.
     // Advanced-mode Functions must handle redirects themselves rather than relying on _redirects.
     const journalPath = url.pathname.toLowerCase().replace(/\/$/, '');
