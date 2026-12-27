@@ -322,11 +322,12 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   const nav=document.createElement('nav');
   nav.className='cc-appnav'; nav.setAttribute('aria-label','Nawigacja Organizera');
   const FIRST_DAY_PAGE=22; /* Piątek 1 stycznia 2027 — początek pierwszego dnia */
+  /* Ikony wyłącznie konturowe, bez widocznych opisów (Czarek 2026-12-27) */
   nav.innerHTML=`
-    <a href="${base}"><span>📕</span>Okładki</a>
-    <a href="${base}#kalendarz"><span>📅</span>Kalendarz</a>
-    ${pn>=FIRST_DAY_PAGE?'<button type="button" id="ccNavScan"><span>📷</span>Skan</button>':''}
-    <button type="button" id="ccNavPanel"><span>☰</span>Panel</button>`;
+    <a href="${base}" aria-label="Okładki" title="Okładki"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></a>
+    <a href="${base}#kalendarz" aria-label="Kalendarz" title="Kalendarz"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></a>
+    ${pn>=FIRST_DAY_PAGE?'<button type="button" id="ccNavScan" aria-label="Skan" title="Skan"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></svg></button>':''}
+    <button type="button" id="ccNavPanel" aria-label="Panel" title="Panel"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>`;
   nav.style.gridTemplateColumns=`repeat(${nav.children.length},1fr)`;
   document.body.appendChild(nav);
   const edge=document.getElementById('ccEdge');

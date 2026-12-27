@@ -12,7 +12,7 @@
 })();
 </script>
 <link rel="canonical" href="https://polskieradio.cc/organizer/2027/">
-<link rel="stylesheet" href="assets/style.css?v=20261223-1714">
+<link rel="stylesheet" href="assets/style.css?v=20261227-1105">
 <style>
 :root{--cc-orange:#f57c00;--cc-gold:#e8b45a}
 body{background:#111;color:#f5f0e8;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding-bottom:164px}
@@ -70,8 +70,8 @@ details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
 #ccScrim{position:fixed;inset:0;background:#000a;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s}
 #ccScrim.show{opacity:1;pointer-events:auto}
 .cc-appnav{position:fixed;left:12px;right:12px;bottom:76px;z-index:75;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:rgba(24,24,28,.94);border:1px solid #ffffff22;border-radius:20px;padding:8px;backdrop-filter:blur(14px)}
-.cc-appnav a,.cc-appnav button{background:none;border:0;color:#f5f0e8;text-decoration:none;font:inherit;font-weight:700;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px;cursor:pointer}
-.cc-appnav span{font-size:20px}
+.cc-appnav a,.cc-appnav button{background:none;border:0;color:#f5f0e8;text-decoration:none;display:flex;align-items:center;justify-content:center;padding:10px 6px;cursor:pointer;min-height:52px;border-radius:16px}
+.cc-appnav .cc-nav-icon{width:27px;height:27px;display:block}
 #ccMess{position:fixed;right:16px;bottom:152px;z-index:60;background:var(--cc-orange);color:#111;border-radius:999px;padding:13px 18px;font-weight:900;text-decoration:none;box-shadow:0 6px 24px #000a}
 @media(max-width:560px){#ccMess span{display:none}#ccMess{bottom:150px;padding:14px 16px}}
 /* Plus pod belką (Prezes 2026-12-23 16:37): belka podniesiona, biały + zostaje pod nią po lewej */
@@ -1142,9 +1142,9 @@ details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
 </aside>
 <div id="ccScrim"></div>
 <nav class="cc-appnav" aria-label="Nawigacja Organizera">
-<a href="#okladki"><span>📕</span>Okładki</a>
-<a href="#kalendarz"><span>📅</span>Kalendarz</a>
-<button type="button" id="ccNavPanel"><span>☰</span>Panel</button>
+<a href="#okladki" aria-label="Okładki" title="Okładki"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></a>
+<a href="#kalendarz" aria-label="Kalendarz" title="Kalendarz"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></a>
+<button type="button" id="ccNavPanel" aria-label="Panel" title="Panel"><svg class="cc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </nav>
 <a id="ccMess" href="https://polskieradio.cc/mess" aria-label="Czat LumiMess">💬<span> LumiMess</span></a>
 <script>
