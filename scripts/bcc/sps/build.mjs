@@ -6,6 +6,23 @@ const base = '/SłowopoSłowie/';
 const site = 'https://polskieradio.cc';
 const languages = {grc:'Greka', he:'Hebrajski', arc:'Aramejski'};
 const intro = 'Poznaj słowa Biblii w językach, w których ją spisano. Zobacz, jak ich znaczenie pomaga zrozumieć cały werset.';
+const gallery = [
+  { file: 'lampa.webp', title: 'Lampa olejna', note: 'Światło na drodze', alt: 'Płomień glinianej lampy oświetla kamienną płytę.' },
+  { file: 'piasek.webp', title: 'Dłoń i piasek', note: 'Uwolnienie z długu', alt: 'Z otwartej dłoni wysypuje się złoty piasek.' },
+  { file: 'tla/korona-cierniowa.jpg', title: 'Korona cierniowa', note: 'Cena odkupienia', alt: 'Korona cierniowa oświetlona ciepłym światłem na ciemnym kamieniu.' },
+  { file: 'tla/winogrono-kielich.jpg', title: 'Winorośl i kielich', note: 'Nowe przymierze', alt: 'Kiść ciemnych winogron i gliniany kielich na kamieniu.' },
+  { file: 'tla/plotno-lniane.jpg', title: 'Lniane płótno', note: 'Pusty grób i nadzieja', alt: 'Złożone jasne płótno lniane w promieniu światła.' },
+  { file: 'tla/oliwa-dzban.jpg', title: 'Oliwa', note: 'Namaszczenie i pokój', alt: 'Oliwa wylewana z glinianego dzbana obok gałązki oliwnej.' },
+  { file: 'tla/woda-dzban.jpg', title: 'Woda żywa', note: 'Ukojenie pragnienia', alt: 'Strumień czystej wody wlewany z glinianego dzbana do misy.' },
+  { file: 'tla/sol-ziemi.jpg', title: 'Sól ziemi', note: 'Smak i trwałość przymierza', alt: 'Gliniana miseczka wypełniona kryształkami soli.' },
+  { file: 'tla/ziarno-pszenicy.jpg', title: 'Ziarno i kiełek', note: 'Życie, które wzrasta', alt: 'Ziarna pszenicy w glinianym naczyniu i zielony kiełek.' },
+  { file: 'tla/chleb-klosy.jpg', title: 'Chleb i kłosy', note: 'Pokarm powszedni', alt: 'Przełamany bochen chleba i kłosy zboża na kamieniu.' },
+  { file: 'tla/kamien-wegielny.jpg', title: 'Kamień węgielny', note: 'Pełnia miary i fundament', alt: 'Ciosany kamień z pionem murarskim i gałązką oliwną.' },
+  { file: 'tla/zwoj-pisma.jpg', title: 'Zwój Pisma', note: 'Słowo spisane', alt: 'Otwarty zwój z hebrajskim tekstem i gliniany kałamarz z trzciną.' },
+  { file: 'tla/siec-rybacka.jpg', title: 'Sieć rybacka', note: 'Powołanie uczniów', alt: 'Zwinięta sieć rybacka z glinianymi obciążnikami i drewnianą iglicą.' },
+  { file: 'tla/otwarte-drzwi.jpg', title: 'Otwarte drzwi', note: 'Zaproszenie do światła', alt: 'Uchylone drewniane drzwi w kamiennym łuku z promieniem światła.' },
+  { file: 'tla/laska-pasterska.jpg', title: 'Laska pasterska', note: 'Prowadzenie i opieka', alt: 'Drewniana laska pasterska, złożona torba i bukłak przy kamiennej ścianie.' }
+];
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const root = path.resolve(import.meta.dirname,'../../..');
 const read = f => JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
@@ -52,7 +69,22 @@ function cover(e, heading) {
 
 function catalog(list) {
   const options = key => [...new Set(list.map(e=>e[key]))].map(v=>`<option value="${v}">${languages[v] || v}</option>`).join('');
+  const slides = gallery.map((item, idx) => `<figure class="sps-slide${idx===0?' is-active':''}" data-slide="${idx}" aria-hidden="${idx===0?'false':'true'}">
+    <img src="${base+item.file}" width="1600" height="900" alt="${escape(item.alt)}" loading="${idx===0?'eager':'lazy'}" decoding="async">
+    <figcaption><strong>${escape(item.note)}</strong><span>${escape(item.title)}</span></figcaption>
+  </figure>`).join('\n  ');
   return `<h1>Słowo po Słowie</h1><p class="intro">${intro}</p>
+<section class="sps-carousel" id="spsCarousel" aria-roledescription="carousel" aria-label="Biblijne obrazy serii Słowo po Słowie">
+  <div class="sps-track">
+  ${slides}
+  </div>
+  <div class="sps-controls">
+    <button type="button" id="spsPrev" aria-label="Poprzedni obraz">←</button>
+    <button type="button" id="spsToggle" aria-label="Wstrzymaj przewijanie" aria-pressed="false">❚❚</button>
+    <button type="button" id="spsNext" aria-label="Następny obraz">→</button>
+    <span class="sps-counter" id="spsCounter" aria-live="polite">1 / ${gallery.length}</span>
+  </div>
+</section>
 <form id="filters" role="search">
 <input id="query" type="search" aria-label="Szukaj słowa lub wersetu" placeholder="Szukaj słowa lub wersetu, np. J 8,12">
 <select id="book" aria-label="Księga"><option value="">Wszystkie księgi</option>${options('book')}</select>
@@ -89,6 +121,9 @@ export function buildSeries(out, list, preview) {
   if (!list.length) return;
   const asset = (file,name=file) => write(base+name,fs.readFileSync(path.join(import.meta.dirname,file)));
   asset('series.css'); asset('series.js'); asset(list[0].image,'cover.webp');
+  for (const item of gallery) {
+    if (item.file.startsWith('tla/')) asset(item.file);
+  }
   const links = {};
   for (const e of list) {
     asset(e.image); asset(e.download);

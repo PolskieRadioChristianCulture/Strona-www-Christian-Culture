@@ -10,6 +10,54 @@
     document.documentElement.dataset.theme = theme.value;
     try { localStorage.setItem('bcc_theme_v1', theme.value); } catch {}
   };
+  if ($('spsCarousel')) {
+    const carousel = $('spsCarousel');
+    const slides = [...carousel.querySelectorAll('.sps-slide')];
+    const order = slides.map((_, i) => i);
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    let pos = 0;
+    let paused = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let timer = null;
+    const render = () => {
+      const activeIdx = order[pos];
+      slides.forEach((s, idx) => {
+        const active = idx === activeIdx;
+        s.classList.toggle('is-active', active);
+        s.setAttribute('aria-hidden', active ? 'false' : 'true');
+      });
+      if ($('spsCounter')) $('spsCounter').textContent = `${pos + 1} / ${order.length}`;
+    };
+    const step = delta => {
+      pos = (pos + delta + order.length) % order.length;
+      render();
+    };
+    const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+    const start = () => {
+      stop();
+      if (!paused && slides.length > 1) timer = setInterval(() => step(1), 5500);
+    };
+    const toggleBtn = $('spsToggle');
+    const syncToggle = () => {
+      if (!toggleBtn) return;
+      toggleBtn.textContent = paused ? '▶' : '❚❚';
+      toggleBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      toggleBtn.setAttribute('aria-label', paused ? 'Wznów przewijanie' : 'Wstrzymaj przewijanie');
+    };
+    if ($('spsPrev')) $('spsPrev').onclick = () => { step(-1); start(); };
+    if ($('spsNext')) $('spsNext').onclick = () => { step(1); start(); };
+    if (toggleBtn) toggleBtn.onclick = () => { paused = !paused; syncToggle(); start(); };
+    carousel.addEventListener('mouseenter', stop);
+    carousel.addEventListener('mouseleave', start);
+    carousel.addEventListener('focusin', stop);
+    carousel.addEventListener('focusout', start);
+    document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+    render();
+    syncToggle();
+    start();
+  }
   if ($('filters')) {
     const normalize = s => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ł','l').replaceAll('ς','σ').replace(/[^\p{L}\p{N}]/gu,'');
     const cards = [...document.querySelectorAll('[data-book]')];
