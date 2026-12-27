@@ -1,38 +1,86 @@
-/* Organizer pełny ekran + gesty (Czarek 2026-12-27) */
-var pn=(typeof pn!=='undefined')?pn:parseInt((document.body&&document.body.dataset.page)||'0',10);
-/* ===== Pełnoekranowy podgląd strony + gesty prawo/lewo (Czarek 2026-12-27) =====
-   Klik w dzień / dowolną stronę Organizera otwiera ją na pełny ekran.
-   Przesunięcie palcem w lewo = następna strona, w prawo = poprzednia.
-   Strzałki klawiatury, przyciski ‹ ›, dwuklik = powiększenie, Esc = zamknij. */
+/* Organizer pełny ekran + gesty + notatki (Czarek 2026-12-27)
+   UWAGA: nie deklarować tu `var pn` — app.js ma globalne `const pn`,
+   a ponowna deklaracja zabijała cały skrypt na stronach dnia (SyntaxError),
+   przez co po odświeżeniu tryb pełnoekranowy się nie uruchamiał. */
 (function(){
   if(window.__ccFullInit) return; window.__ccFullInit=true;
-  var TOTAL=1010, cur=0, zoom=false, panX=0, panY=0;
-  var basePrefix = pn ? '../' : '';
+  var pageNum=parseInt((document.body&&document.body.dataset.page)||'0',10)||0;
+  var TOTAL=1010, cur=0, zoom=false, panX=0, panY=0, notesDirty=false;
+  var basePrefix = pageNum ? '../' : '';
   var style=document.createElement('style');
   style.textContent=
    '#ccFull{position:fixed;inset:0;z-index:99999;background:#000;display:none;flex-direction:column;height:100dvh}'
   +'#ccFull.open{display:flex}'
   +'#ccFullBar{display:flex;align-items:center;gap:10px;padding:10px 14px;color:#fff;background:rgba(0,0,0,.85);font:600 15px system-ui,sans-serif}'
   +'#ccFullBar .t{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
-  +'#ccFullBar button,#ccFullNav button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;min-width:44px;height:44px;font-size:20px;cursor:pointer}'
-  +'#ccFullStage{flex:1;position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}'
+  +'#ccFullBar button,#ccFullNav button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;min-width:44px;height:44px;font-size:20px;cursor:pointer;padding:0 14px}'
+  +'#ccFullBar #ccFullNotesBtn{font-size:15px;font-weight:800;background:#f57c00;color:#141414;border-color:#f57c00;white-space:nowrap}'
+  +'#ccFullStage{flex:1;position:relative;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;min-height:0}'
   +'#ccFullImg{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%;object-fit:contain;will-change:transform;pointer-events:none}'
   +'#ccFullNav{position:absolute;top:50%;transform:translateY(-50%);left:0;right:0;display:flex;justify-content:space-between;padding:0 8px;pointer-events:none}'
-  +'#ccFullNav button{pointer-events:auto;width:52px;height:52px;font-size:28px;opacity:.85}'
+  +'#ccFullNav button{pointer-events:auto;width:52px;height:52px;font-size:28px;opacity:.85;padding:0}'
   +'#ccFullHint{color:#ffd9b3;text-align:center;padding:8px;font:500 13px system-ui,sans-serif;background:rgba(0,0,0,.85)}'
+  +'#ccFullNotes{display:none;background:#171717;color:#f5f0e8;padding:12px 14px calc(12px + env(safe-area-inset-bottom));border-top:2px solid #f57c00;font-family:system-ui,sans-serif}'
+  +'#ccFullNotes.open{display:block}'
+  +'#ccFullNotes label{display:block;font-weight:900;margin-bottom:8px}'
+  +'#ccFullNotes textarea{width:100%;box-sizing:border-box;height:26dvh;min-height:120px;border-radius:14px;border:1px solid #555;background:#fff;color:#141414;padding:12px;font:16px/1.5 system-ui,sans-serif;resize:vertical}'
+  +'#ccFullNotesRow{display:flex;align-items:center;gap:10px;margin-top:8px}'
+  +'#ccFullSaved{flex:1;color:#ffd9b3;font-size:13px}'
+  +'#ccFullNotesRow button{background:#f57c00;color:#141414;border:0;border-radius:999px;padding:11px 18px;font-weight:900;cursor:pointer}'
+  +'#ccFullNotesRow button.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}'
+  +'#ccFullLaunch{position:fixed;left:16px;bottom:150px;z-index:9998;background:#f57c00;color:#141414;border:0;border-radius:999px;padding:13px 18px;font:900 15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.55);cursor:pointer}'
   +'@media (prefers-reduced-motion:reduce){#ccFullImg{transition:none!important}}';
   document.head.appendChild(style);
   var box=document.createElement('div');
   box.id='ccFull'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Organizer — widok pełnoekranowy');
   box.innerHTML='<div id="ccFullBar"><button type="button" id="ccFullClose" aria-label="Zamknij pełny ekran">✕</button>'
     +'<div class="t" id="ccFullTitle">Organizer Bliżej Boga 2027</div>'
+    +'<button type="button" id="ccFullNotesBtn" aria-expanded="false">✎ Notatki</button>'
     +'<button type="button" id="ccFullZoom" aria-label="Powiększ lub pomniejsz">＋</button></div>'
     +'<div id="ccFullStage"><img id="ccFullImg" alt="Strona Organizera">'
     +'<div id="ccFullNav"><button type="button" id="ccFullPrev" aria-label="Poprzednia strona">‹</button>'
     +'<button type="button" id="ccFullNext" aria-label="Następna strona">›</button></div></div>'
-    +'<div id="ccFullHint">Przesuń palcem w lewo / w prawo, aby zmieniać stronę • dwuklik powiększa</div>';
+    +'<section id="ccFullNotes" aria-label="Moje sprawy do tej strony">'
+    +'<label for="ccFullNotesText" id="ccFullNotesLabel">Moje sprawy</label>'
+    +'<textarea id="ccFullNotesText" placeholder="Wpisz swoje sprawy do tej strony — zapisują się automatycznie na tym urządzeniu."></textarea>'
+    +'<div id="ccFullNotesRow"><span id="ccFullSaved" role="status">Notatki zapisują się automatycznie na tym urządzeniu.</span>'
+    +'<button type="button" id="ccFullNotesSave">Zapisz</button>'
+    +'<button type="button" id="ccFullNotesHide" class="ghost">Schowaj</button></div></section>'
+    +'<div id="ccFullHint">Przesuń palcem w lewo / w prawo, aby zmieniać stronę • ✎ Notatki — pisz i zapisuj swoje sprawy</div>';
   document.body.appendChild(box);
   var img=box.querySelector('#ccFullImg'), title=box.querySelector('#ccFullTitle'), stage=box.querySelector('#ccFullStage');
+  var notesPanel=box.querySelector('#ccFullNotes'), notesText=box.querySelector('#ccFullNotesText'),
+      notesLabel=box.querySelector('#ccFullNotesLabel'), savedEl=box.querySelector('#ccFullSaved'),
+      notesBtn=box.querySelector('#ccFullNotesBtn');
+  function notesKey(n){return 'organizer2027-strona-'+n;}
+  function saveNotes(){
+    if(!cur) return;
+    try{
+      localStorage.setItem(notesKey(cur),notesText.value);
+      notesDirty=false;
+      savedEl.textContent='Zapisano na tym urządzeniu ✓ '+new Date().toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'});
+      var under=document.getElementById('notes');
+      if(under&&cur===pageNum){under.value=notesText.value;
+        var s=document.getElementById('saved'); if(s)s.textContent='Zapisano na tym urządzeniu ✓';}
+    }catch(e){ savedEl.textContent='Nie udało się zapisać na tym urządzeniu — skopiuj tekst w bezpieczne miejsce.'; }
+  }
+  function loadNotes(n){
+    notesLabel.textContent='Moje sprawy — strona '+n;
+    try{notesText.value=localStorage.getItem(notesKey(n))||'';}catch(e){notesText.value='';}
+    notesDirty=false;
+    savedEl.textContent=notesText.value?'Wczytano zapisane notatki tej strony. Zapis automatyczny włączony.':'Notatki zapisują się automatycznie na tym urządzeniu.';
+  }
+  notesText.addEventListener('input',function(){notesDirty=true;saveNotes();});
+  box.querySelector('#ccFullNotesSave').addEventListener('click',saveNotes);
+  function toggleNotes(open,focus){
+    notesPanel.classList.toggle('open',open);
+    notesBtn.setAttribute('aria-expanded',open?'true':'false');
+    if(open&&focus) setTimeout(function(){notesText.focus();},60);
+  }
+  notesBtn.addEventListener('click',function(){toggleNotes(!notesPanel.classList.contains('open'),true);});
+  box.querySelector('#ccFullNotesHide').addEventListener('click',function(){saveNotes();toggleNotes(false,false);});
+  window.addEventListener('beforeunload',function(){if(notesDirty)saveNotes();});
+  document.addEventListener('visibilitychange',function(){if(document.hidden&&notesDirty)saveNotes();});
   function loadImg(n,cb){
     if(window.PAGE_IMGS&&window.PAGE_IMGS[n]){cb(window.PAGE_IMGS[n]);return;}
     var s=document.createElement('script');
@@ -45,30 +93,44 @@ var pn=(typeof pn!=='undefined')?pn:parseInt((document.body&&document.body.datas
     img.style.transform='translate('+(panX+(dx||0))+'px,'+panY+'px) scale('+(zoom?2:1)+')';
   }
   function show(n){
+    if(cur&&notesDirty) saveNotes();
     cur=Math.max(1,Math.min(TOTAL,n)); zoom=false; panX=0; panY=0;
+    var target=cur;
     title.textContent='Strona '+cur+' z '+TOTAL;
     img.alt='Strona '+cur+' Organizera Bliżej Boga 2027';
     img.style.transition='none'; applyTransform(0);
-    loadImg(cur,function(src){ if(src&&cur===n) img.src=src; });
+    loadNotes(cur);
+    loadImg(cur,function(src){ if(src&&cur===target) img.src=src; });
     [cur-1,cur+1].forEach(function(m){ if(m>=1&&m<=TOTAL) loadImg(m,function(){}); });
+    try{localStorage.setItem('organizer2027-ostatnia-strona',String(cur));}catch(e){}
+    try{sessionStorage.setItem('organizer2027-pelny-otwarty','1');
+        sessionStorage.setItem('organizer2027-pelny-strona',String(cur));}catch(e){}
     try{ history.replaceState(null,'','#strona-'+cur); }catch(e){}
   }
   function loggedIn(){
-    try{var keys=['lumina_current_user','lumina_current_user_profile','lumina_my_profile','lumina_user_session'];
-      for(var i=0;i<keys.length;i++){var v=localStorage.getItem(keys[i]); if(v&&v.length>2&&v!=='null'&&v!=='undefined') return true;}
-      return !!(localStorage.getItem('lumina_current_user_slug')||localStorage.getItem('lumina_user_email'));
-    }catch(e){return false;}
+    try{
+      var keys=['lumina_current_user','lumina_current_user_profile','lumina_my_profile',
+        'lumina_main_user_profile','lumina_current_user_data','lumina_user_profile','lumina_user_session'];
+      for(var i=0;i<keys.length;i++){var v=localStorage.getItem(keys[i]);
+        if(v&&v.length>2&&v!=='null'&&v!=='undefined') return true;}
+      if(localStorage.getItem('lumina_current_user_slug')||localStorage.getItem('lumina_user_email')) return true;
+      for(var j=0;j<localStorage.length;j++){var k=localStorage.key(j);
+        if(k&&k.indexOf('firebase:authUser:')===0) return true;}
+    }catch(e){}
+    return false;
   }
-  function openFull(n){
-    if(document.body.classList.contains('cc-locked')||!loggedIn()) return false;
+  function openFull(n,native){
+    if(!loggedIn()) return false;
+    document.body.classList.remove('cc-locked');
     box.classList.add('open'); document.body.style.overflow='hidden';
     show(n);
-    var el=box;
-    try{ if(el.requestFullscreen) el.requestFullscreen().catch(function(){}); }catch(e){}
+    if(native){ try{ if(box.requestFullscreen) box.requestFullscreen().catch(function(){}); }catch(e){} }
     return true;
   }
   function closeFull(){
+    if(notesDirty) saveNotes();
     box.classList.remove('open'); document.body.style.overflow='';
+    try{sessionStorage.removeItem('organizer2027-pelny-otwarty');}catch(e){}
     try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){}
     try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){}
   }
@@ -78,11 +140,15 @@ var pn=(typeof pn!=='undefined')?pn:parseInt((document.body&&document.body.datas
   box.querySelector('#ccFullZoom').addEventListener('click',function(){zoom=!zoom;panX=0;panY=0;img.style.transition='transform .25s';applyTransform(0);});
   document.addEventListener('keydown',function(e){
     if(!box.classList.contains('open')) return;
+    var t=e.target;
+    if(t&&(t.tagName==='TEXTAREA'||t.tagName==='INPUT'||t.isContentEditable)){
+      if(e.key==='Escape'){saveNotes();toggleNotes(false,false);t.blur();}
+      return;
+    }
     if(e.key==='Escape') closeFull();
     else if(e.key==='ArrowRight') show(cur+1);
     else if(e.key==='ArrowLeft') show(cur-1);
   });
-  /* Gesty: przeciąganie za palcem, próg 50 px */
   var startX=0,startY=0,dx=0,dy=0,dragging=false,lastTap=0;
   stage.addEventListener('pointerdown',function(e){
     dragging=true; startX=e.clientX; startY=e.clientY; dx=0; dy=0;
@@ -92,7 +158,7 @@ var pn=(typeof pn!=='undefined')?pn:parseInt((document.body&&document.body.datas
   stage.addEventListener('pointermove',function(e){
     if(!dragging) return;
     dx=e.clientX-startX; dy=e.clientY-startY;
-    if(zoom){ applyTransform(0); img.style.transform='translate('+(panX+dx)+'px,'+(panY+dy)+'px) scale(2)'; }
+    if(zoom){ img.style.transform='translate('+(panX+dx)+'px,'+(panY+dy)+'px) scale(2)'; }
     else if(Math.abs(dx)>Math.abs(dy)) applyTransform(dx);
   });
   function endDrag(){
@@ -110,7 +176,6 @@ var pn=(typeof pn!=='undefined')?pn:parseInt((document.body&&document.body.datas
   }
   stage.addEventListener('pointerup',endDrag);
   stage.addEventListener('pointercancel',endDrag);
-  /* Klik w dzień / dowolną stronę (kalendarz, spis, okładki, nawigacja) */
   document.addEventListener('click',function(e){
     if(box.classList.contains('open')) return;
     var a=e.target.closest?e.target.closest('a[href]'):null;
@@ -118,18 +183,47 @@ var pn=(typeof pn!=='undefined')?pn:parseInt((document.body&&document.body.datas
       var href=a.getAttribute('href')||'';
       var m=href.match(/strona-(\d{1,4})/);
       if(m && !/lumina-login/.test(href)){
-        if(openFull(parseInt(m[1],10))) e.preventDefault(); return;
+        if(openFull(parseInt(m[1],10),true)) e.preventDefault(); return;
       }
     }
     var im=e.target.closest?e.target.closest('#pageimg,#spread img,.pageimg'):null;
     if(im){
-      var n=parseInt(im.dataset&&im.dataset.n||pn||'0',10);
-      if(n&&openFull(n)) e.preventDefault();
+      var n=parseInt((im.dataset&&im.dataset.n)||pageNum||'0',10);
+      if(n&&openFull(n,true)) e.preventDefault();
     }
   });
-  /* Wejście z linku #strona-N lub ?pelny=1 */
-  var hm=location.hash.match(/strona-(\d{1,4})/);
-  if(hm) openFull(parseInt(hm[1],10));
-  else if(pn && new URLSearchParams(location.search).get('pelny')==='1') openFull(pn);
-  window.ccOrganizerFull=openFull;
+  var launch=document.createElement('button');
+  launch.type='button'; launch.id='ccFullLaunch';
+  launch.textContent='⛶ Pełny ekran • Notatki';
+  launch.setAttribute('aria-label','Otwórz Organizer na pełny ekran z notatkami');
+  launch.style.display='none';
+  document.body.appendChild(launch);
+  function refreshLaunch(){ launch.style.display=(loggedIn()&&!box.classList.contains('open'))?'':'none'; }
+  launch.addEventListener('click',function(){
+    var last=0; try{last=parseInt(localStorage.getItem('organizer2027-ostatnia-strona')||'0',10);}catch(e){}
+    openFull(pageNum||last||1,true); refreshLaunch();
+  });
+  new MutationObserver(refreshLaunch).observe(box,{attributes:true,attributeFilter:['class']});
+  refreshLaunch();
+  var launchTimer=setInterval(refreshLaunch,1000);
+  setTimeout(function(){clearInterval(launchTimer);refreshLaunch();},15000);
+  /* Po odświeżeniu: wróć do otwartego pełnego ekranu (nakładka 100dvh;
+     natywny fullscreen wymaga gestu, więc ponowne wejście robi przycisk).
+     Kilka prób, bo logowanie Lumina może przywracać sesję z opóźnieniem. */
+  function autoOpen(){
+    if(box.classList.contains('open')) return true;
+    var hm=location.hash.match(/strona-(\d{1,4})/);
+    var want=0;
+    try{
+      if(hm) want=parseInt(hm[1],10);
+      else if(new URLSearchParams(location.search).get('pelny')==='1') want=pageNum;
+      else if(sessionStorage.getItem('organizer2027-pelny-otwarty')==='1')
+        want=parseInt(sessionStorage.getItem('organizer2027-pelny-strona')||'0',10)||pageNum;
+    }catch(e){}
+    if(want) return openFull(want,false);
+    return false;
+  }
+  [0,300,1000,2500,5000].forEach(function(ms){setTimeout(function(){autoOpen();refreshLaunch();},ms);});
+  window.addEventListener('storage',function(){autoOpen();refreshLaunch();});
+  window.ccOrganizerFull=function(n){return openFull(n,true);};
 })();

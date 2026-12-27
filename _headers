@@ -532,6 +532,8 @@
   Cache-Control: no-cache, must-revalidate
 /organizer/2027/assets/app.js*
   Cache-Control: no-cache, must-revalidate
+/organizer/2027/assets/fullscreen.js*
+  Cache-Control: no-cache, must-revalidate
 /organizer/2027/assets/style.css*
   Cache-Control: no-cache, must-revalidate
 /organizer/2027/strona-*
@@ -609,3 +611,4 @@
 
 /kursy/kurscodzienny*
   Cache-Control: no-cache, no-store, must-revalidate
+
