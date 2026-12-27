@@ -56,7 +56,14 @@ main{max-width:860px;margin:0 auto;padding:0 16px}
 .cc-search label{font-weight:800;display:block;margin-bottom:8px}
 .cc-search input{width:100%;box-sizing:border-box;padding:15px;border-radius:14px;border:1px solid #444;background:#1b1b1b;color:#fff;font-size:16px}
 details.cc-allpages{max-width:760px;margin:0 auto 30px;background:#1a1a1a;border-radius:18px;padding:6px 16px}
-details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
+details.cc-allpages summary{cursor:pointer;font-weight:900;padding:16px 2px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:28px}
+details.cc-allpages summary::-webkit-details-marker{display:none}
+details.cc-allpages summary .cc-spis-chev{width:24px;height:24px;flex:0 0 auto;color:var(--cc-orange);transition:transform .25s ease}
+details.cc-allpages[open] summary{position:sticky;top:0;z-index:40;background:rgba(26,26,26,.96);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff22;margin:0 -16px;padding-left:18px;padding-right:18px;border-radius:18px 18px 0 0}
+details.cc-allpages[open] summary .cc-spis-chev{transform:rotate(180deg)}
+.cc-spis-close{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;margin:14px 0 10px;border:1px solid #f57c0066;border-radius:999px;background:rgba(245,124,0,.12);color:#ffb26b;font:inherit;font-weight:900;cursor:pointer}
+.cc-spis-close svg{width:22px;height:22px}
+.cc-spis-close:active{background:rgba(245,124,0,.24)}
 #list{list-style:none;margin:0;padding:0}
 #list li{border-top:1px solid #333}
 #list a{display:block;padding:12px 2px;color:#f5f0e8;text-decoration:none}
@@ -126,7 +133,7 @@ details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
 </section>
 <div class="cc-search"><label for="q">Szukaj strony (data, tytuł, przegląd…)</label>
 <input type="search" id="q" placeholder="np. 2 stycznia, przegląd miesiąca, modlitwy"></div>
-<details class="cc-allpages" id="spis"><summary>Wszystkie strony</summary>
+<details class="cc-allpages" id="spis"><summary aria-label="Wszystkie strony — dotknij, aby rozwinąć lub zwinąć spis"><span>Wszystkie strony</span><svg class="cc-spis-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7"/></svg></summary>
 <ul id="list">
 <li data-t="organizer bliżej boga 2027 — strona tytułowa"><a href="strona-0001/">Organizer Bliżej Boga 2027 — strona tytułowa</a></li>
 <li data-t="właściciel organizera"><a href="strona-0002/">Właściciel organizera</a></li>
@@ -1138,7 +1145,8 @@ details.cc-allpages summary{cursor:pointer;font-weight:900;padding:14px 0}
 <li data-t="notatki 11/12"><a href="strona-1008/">Notatki 11/12</a></li>
 <li data-t="notatki 12/12"><a href="strona-1009/">Notatki 12/12</a></li>
 <li data-t="bliżej boga — strona końcowa"><a href="strona-1010/">Bliżej Boga — strona końcowa</a></li>
-</ul></details>
+</ul>
+<button type="button" class="cc-spis-close" id="ccSpisClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7"/></svg>Zamknij spis</button></details>
 </main>
 <aside id="ccPanel" aria-label="Panel Organizera i zasobów ekosystemu Christian Culture">
 <div class="cc-panel-head"><b>Panel Organizera</b><button type="button" id="ccClose" aria-label="Zamknij panel"><svg class="cc-ico-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -1189,6 +1197,8 @@ document.querySelectorAll('#ccTop,#backToTopBtn,#luminaScrollTop').forEach(funct
 var q=document.getElementById('q'),det=document.getElementById('spis');
 q.addEventListener('input',function(){var v=q.value.toLowerCase();det.open=v.trim().length>0;
 document.querySelectorAll('#list li').forEach(function(li){li.style.display=li.dataset.t.includes(v)||li.textContent.toLowerCase().includes(v)?'':'none';});});
+var spisClose=document.getElementById('ccSpisClose');
+if(spisClose)spisClose.addEventListener('click',function(){det.open=false;q.value='';document.querySelectorAll('#list li').forEach(function(li){li.style.display='';});det.scrollIntoView({behavior:'smooth',block:'start'});});
 })();
 </script>
 <script src="assets/fullscreen.js?v=20261227-1145" defer></script>
