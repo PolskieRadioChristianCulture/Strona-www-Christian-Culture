@@ -1,3 +1,18 @@
+/* Jednorazowe czyszczenie starego cache service workera Organizera (Czarek 2026-12-27):
+   stara wersja SW serwowala assety stale-while-revalidate, wiec gwiazdka i ikona
+   czatu wygladaly jak sprzed poprawek mimo nowego kodu na produkcji. */
+(function(){try{
+  var KEY='cc-org-cache-v',VER='20261227-1315';
+  if(localStorage.getItem(KEY)===VER)return;
+  localStorage.setItem(KEY,VER);
+  var jobs=[];
+  if(window.caches&&caches.keys)jobs.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('cc-organizer')===0;}).map(function(k){return caches.delete(k);}));}));
+  if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations)jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.update?r.update().catch(function(){}):null;}));}));
+  if(jobs.length&&navigator.serviceWorker&&navigator.serviceWorker.controller&&!sessionStorage.getItem('cc-org-cache-reloaded')){
+    sessionStorage.setItem('cc-org-cache-reloaded','1');
+    Promise.all(jobs).then(function(){location.reload();}).catch(function(){});
+  }
+}catch(e){}})();
 /* Ikony konturowe Christian Culture (Czarek 2026-12-27): outline SVG, bez emoji i wypełnień. */
 window.CCIcon=function(name){
   var p={
@@ -559,8 +574,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 /* Natywne strony HTML (Czarek 2026-12-27): pełny ekran i kropki obsługuje
    native.js na prawdziwej stronie — bez obrazkowych nakładek fullscreen.js/dots.js.
    Pełny ekran i czat są ikonami w dolnej belce, bez pływających przycisków. */
-(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer5';s.defer=true;document.head.appendChild(s);})();
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1300';document.head.appendChild(s);})();
+(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer6';s.defer=true;document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1315';document.head.appendChild(s);})();
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();

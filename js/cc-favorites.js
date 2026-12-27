@@ -865,6 +865,10 @@
         const organizerHeader = document.querySelector('header');
         if (organizerHeader && existingBtn.parentElement !== organizerHeader) organizerHeader.appendChild(existingBtn);
         existingBtn.classList.add('cc-organizer-fav-btn');
+        // Organizer: zadna plywajaca gwiazdka w okregu ani duplikat poza belka
+        // (Czarek 2026-12-27) — usuwamy stare wrapy i dodatkowe przyciski.
+        document.querySelectorAll('.cc-floating-topbar-wrap').forEach(w => w.remove());
+        document.querySelectorAll('#ccTopBarFavBtn').forEach(b => { if (b !== existingBtn) b.remove(); });
       }
       return;
     }
