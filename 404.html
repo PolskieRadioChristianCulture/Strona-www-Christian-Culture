@@ -912,6 +912,8 @@
         var scored = [];
         for (var i = 0; i < searchIndex.length; i++) {
           var it = searchIndex[i];
+          var urlStr = String(it.url || '');
+          if (/\/(studio|projektant|nadawaj)\/?$/i.test(urlStr)) continue;
           var hay = norm((it.title || '') + ' ' + (it.description || '') + ' ' + (Array.isArray(it.keywords) ? it.keywords.join(' ') : ''));
           var score = 0;
           if (hay.indexOf(nq) !== -1) score += 10;
