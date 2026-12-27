@@ -449,3 +449,40 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     }
   }
 })();
+
+/* Święta biblijne 2027 poza Szabatem (Trzecia Księga Mojżeszowa 23) — naprawa 2026-12-27.
+   Daty wg kalendarza hebrajskiego (liczenie izraelskie); święto zaczyna się o zachodzie dnia poprzedniego. */
+(function ccFeasts2027(){
+  var F={'21-4':'PASCHA (Pesach) — wieczór 14 Nisan • Trzecia Księga Mojżeszowa 23,5',
+  '22-4':'ŚWIĘTO PRZAŚNIKÓW — 1. dzień, święte zgromadzenie • Trzecia Księga Mojżeszowa 23,6–7',
+  '23-4':'ŚWIĘTO PRZAŚNIKÓW — 2. dzień','24-4':'ŚWIĘTO PRZAŚNIKÓW — 3. dzień',
+  '25-4':'ŚWIĘTO PRZAŚNIKÓW — 4. dzień','26-4':'ŚWIĘTO PRZAŚNIKÓW — 5. dzień',
+  '27-4':'ŚWIĘTO PRZAŚNIKÓW — 6. dzień',
+  '28-4':'ŚWIĘTO PRZAŚNIKÓW — 7. dzień, święte zgromadzenie • Trzecia Księga Mojżeszowa 23,8',
+  '11-6':'ŚWIĘTO TYGODNI (Pięćdziesiątnica, Szawuot) • Trzecia Księga Mojżeszowa 23,15–21',
+  '2-10':'ŚWIĘTO TRĄBEK (1 Tiszri) • Trzecia Księga Mojżeszowa 23,23–25',
+  '11-10':'DZIEŃ POJEDNANIA (Jom Kippur, 10 Tiszri) • Trzecia Księga Mojżeszowa 23,26–32',
+  '16-10':'ŚWIĘTO NAMIOTÓW (Sukkot) — 1. dzień, święte zgromadzenie • Trzecia Księga Mojżeszowa 23,33–35',
+  '17-10':'ŚWIĘTO NAMIOTÓW — 2. dzień','18-10':'ŚWIĘTO NAMIOTÓW — 3. dzień',
+  '19-10':'ŚWIĘTO NAMIOTÓW — 4. dzień','20-10':'ŚWIĘTO NAMIOTÓW — 5. dzień',
+  '21-10':'ŚWIĘTO NAMIOTÓW — 6. dzień','22-10':'ŚWIĘTO NAMIOTÓW — 7. dzień',
+  '23-10':'ÓSMY DZIEŃ — święte zgromadzenie • Trzecia Księga Mojżeszowa 23,36'};
+  var M={'stycznia':1,'lutego':2,'marca':3,'kwietnia':4,'maja':5,'czerwca':6,'lipca':7,'sierpnia':8,'września':9,'października':10,'listopada':11,'grudnia':12};
+  function run(){
+    var h=document.querySelector('h1'); if(!h||document.querySelector('.cc-feast'))return;
+    var m=h.textContent.match(/(\d+)\s+(\S+)\s+2027/);
+    if(m&&M[m[2]]&&F[m[1]+'-'+M[m[2]]]){
+      var p=document.createElement('p');p.className='cc-feast';
+      p.style.cssText='background:#ff7a00;color:#111;font-weight:700;padding:.7rem 1rem;border-radius:.6rem;text-align:center';
+      p.innerHTML='ŚWIĘTO BIBLIJNE: '+F[m[1]+'-'+M[m[2]]]+'<br><small>Święta rozpoczynają się o zachodzie słońca dnia poprzedniego.</small>';
+      h.after(p); document.title=h.textContent.trim()+' • '+F[m[1]+'-'+M[m[2]]].split(' • ')[0];
+      return;
+    }
+    if(!document.body.dataset.page){ /* spis: sekcja świąt */
+      var s=document.createElement('section');var rows=Object.keys(F).map(function(k){var a=k.split('-');return '<li>'+a[0]+'.'+('0'+a[1]).slice(-2)+'.2027 — '+F[k]+'</li>';}).join('');
+      s.innerHTML='<h2>Święta biblijne 2027 (poza Szabatem)</h2><p class="small">Tydzień niedziela–sobota, siódmy dzień SZABAT. Święta z Trzeciej Księgi Mojżeszowej 23 rozpoczynają się o zachodzie słońca dnia poprzedniego.</p><ul>'+rows+'</ul>';
+      var q=document.querySelector('label[for="q"]'); if(q)q.before(s);
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
