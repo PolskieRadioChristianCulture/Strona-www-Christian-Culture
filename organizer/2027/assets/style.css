@@ -205,3 +205,8 @@ header{min-height:64px;box-sizing:border-box;align-items:center}
 header #ccTopBarFavBtn,header .cc-organizer-fav-btn{position:static!important;transform:none!important;margin:0 0 0 auto!important;align-self:center;flex:0 0 auto;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:#D4A94A;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
 header #ccTopBarFavBtn svg,header .cc-organizer-fav-btn svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 header #ccTopBarFavBtn.is-active svg{fill:#c4a35a;stroke:#c4a35a}
+
+/* Gwiazdka w belce i ikona czatu — dopracowanie wyglądu (Czarek 2026-12-27) */
+header #ccTopBarFavBtn svg,header .cc-organizer-fav-btn svg{width:24px;height:24px}
+header #ccTopBarFavBtn:hover{color:#ffb26b!important}
+.cc-appnav a[href*="/mess"] .cc-nav-icon{width:26px;height:26px}
