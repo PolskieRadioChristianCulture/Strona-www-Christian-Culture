@@ -407,8 +407,8 @@ footer b{color:var(--muted)}
             <h2>Pomóż założyć <em style="font-family:'Cormorant Garamond',serif;font-style:italic;text-transform:none;color:var(--orange2)">Fundację</em><br>Christian Culture</h2>
             <p>Ewangelia nie jest na sprzedaż — treści biblijne zostają <b>bezpłatne dla każdego</b>.
                Wsparcie finansuje infrastrukturę misji: radio 24/7, Biblię Audio i strony takie jak ta.</p>
-            <div class="bar" role="img" aria-label="Zebrano 1080 z 2550 złotych, 42 procent celu"><i id="fundBar"></i></div>
-            <div class="bar-lab"><span><b id="fundRaised">1 080 zł</b> zebrane · <span id="fundDonations">11 wpłat</span></span><span>cel <b>2 550 zł</b> · brakuje <b id="fundRemaining">1 470 zł</b></span></div>
+            <div class="bar" role="img" aria-label="Zebrano 1180 z 2550 złotych, 46 procent celu"><i id="fundBar"></i></div>
+            <div class="bar-lab"><span><b id="fundRaised">1 180 zł</b> zebrane · <span id="fundDonations">14 wpłat</span></span><span>cel <b>2 550 zł</b> · brakuje <b id="fundRemaining">1 370 zł</b></span></div>
             <div class="cta-row">
               <a class="btn btn-primary" href="https://polskieradio.cc/fundacja/" target="_blank" rel="noopener">wspieramTO ❤️</a>
               <a class="btn btn-ghost" href="https://polskieradio.cc/fundacja/" target="_blank" rel="noopener">Poznaj fundację</a>
@@ -515,7 +515,7 @@ var io=new IntersectionObserver(function(entries){
     if(!en.isIntersecting)return;
     en.target.classList.add("in");
     en.target.querySelectorAll("[data-count]").forEach(countUp);
-    if(en.target.querySelector("#fundBar"))document.getElementById("fundBar").style.width=(1080/2550*100).toFixed(1)+"%";
+    if(en.target.querySelector("#fundBar"))document.getElementById("fundBar").style.width=(1180/2550*100).toFixed(1)+"%";
     io.unobserve(en.target);
   });
 },{threshold:.18});
