@@ -42,13 +42,7 @@ const ta=document.getElementById('notes');
 if(ta&&pn){const k='organizer2027-strona-'+pn;ta.value=localStorage.getItem(k)||'';
 ta.addEventListener('input',()=>{localStorage.setItem(k,ta.value);document.getElementById('saved').textContent='Zapisano na tym urządzeniu \u2713';});
 window.addEventListener('storage',e=>{if(e.key===k&&document.activeElement!==ta)ta.value=e.newValue||'';});}
-if(new URLSearchParams(location.search).get('widok')==='rozkladowka'&&pn&&document.getElementById('spread')&&document.getElementById('single')){
- const left=pn%2===0?pn:pn-1; if(left>=2&&left<1010){
-  document.querySelector('main').classList.add('wide');
-  document.getElementById('spread').innerHTML=[left,left+1].map(n=>
-   `<figure style="margin:0"><img class="pageimg" data-n="${n}" alt="${n%2===0?'Początek dnia':'Koniec dnia'}"><figcaption class="small">${n%2===0?'Początek dnia':'Koniec dnia'}</figcaption></figure>`).join('');
-  document.querySelectorAll('#spread img').forEach(el=>setImg(el,parseInt(el.dataset.n)));
-  document.getElementById('single').style.display='none';}}
+/* Stare linki ?widok=rozkladowka otwiera native.js jako pełny ekran natywnej strony HTML (bez obrazkowej nakładki). */
 const q=document.getElementById('q');
 if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('#list li').forEach(li=>{li.style.display=li.dataset.t.includes(v)||li.textContent.toLowerCase().includes(v)?'':'none';});});}
 
@@ -66,7 +60,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     return null;
   }
   const user=loggedUser();
-  const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027. Dzień na rozkładówce, sobota SZABAT. Zobacz:',url:ORG};
+  const shareData={title:'Organizer Bliżej Boga 2027 — Christian Culture',text:'Organizer Bliżej Boga 2027. Dzień po dniu, sobota SZABAT. Zobacz:',url:ORG};
   async function share(toFriend){
     const data=toFriend?{title:shareData.title,text:'Cześć! Wysyłam Ci Organizer Bliżej Boga 2027:',url:ORG}:shareData;
     try{ if(navigator.share){await navigator.share(data); toast('Udostępniono ✓'); return;} }catch(e){ if(e&&e.name==='AbortError'){toast('Anulowano udostępnianie'); return;} }
@@ -348,11 +342,11 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     guide.innerHTML=`
       <h3>Jak korzystać z Organizera</h3>
       <p><b>1. Wybierz okładkę</b> — Organizer kobiecy albo Organizer męski. Kliknięcie otwiera pierwszą stronę.</p>
-      <p><b>2. Kalendarz</b> jest na stronie głównej Organizera — dotknij dnia, a otworzy się jego rozkładówka.</p>
+      <p><b>2. Kalendarz</b> jest na stronie głównej Organizera — dotknij dnia, a otworzy się na pełnym ekranie.</p>
       <p><b>3. Kod QR</b> z kartki papierowej otwiera dokładnie tę samą stronę cyfrową.</p>
       <p><b>4. Skan kartki:</b> propozycja zeskanowania pojawi się dopiero przy pierwszym dniu Organizera (1 stycznia 2027, strona 22) — nie wcześniej. Otwiera aparat telefonu; treść kartki odczytuje się po polsku w Twojej przeglądarce i po sprawdzeniu zapisuje do notatek tej strony.</p>
       <p><b>5. Notatki</b> pod każdą stroną zapisują się automatycznie na tym urządzeniu.</p>
-      <p><b>6. Rozkładówka:</b> na komputerze dzień widać obok siebie, na telefonie strony układają się jedna pod drugą.</p>
+      <p><b>6. Pełny ekran:</b> dzień otwiera się na pełnym ekranie; strzałki i gest palcem przewracają kartki, dolna belka zostaje pod ręką.</p>
       <p><b>7. Kalendarz Google:</b> po zalogowaniu Google/Lumina połącz kalendarz w sekcji „Kalendarz Google” — zobaczysz wydarzenia dnia, dodasz nowe i przeniesiesz je do planu dnia.</p>
       <div class="cc-paper-ad"><b>${CCIcon('book')} Wersja papierowa dostępna niebawem</b><span>Tu pojawi się reklama wydania papierowego, gdy tylko ruszy druk.</span></div>
       <h3>Udostępnij i wesprzyj</h3>`;
@@ -464,9 +458,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <h2 id="ccCalTitle"></h2><button type="button" id="ccCalNext" aria-label="Następny miesiąc">${CCIcon('chevR')}</button></div>
       <div class="cc-cal-week"><span>Nd</span><span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span class="sat">Sb</span></div>
       <div class="cc-cal-grid" id="ccCalGrid"></div>
-      <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Tydzień od niedzieli do Szabatu; soboty oznaczone złotą kropką, święta biblijne pomarańczową obwódką.</p>`;
+      <p class="cc-cal-note">Dotknij dnia, aby otworzyć go na pełnym ekranie. Tydzień od niedzieli do Szabatu; soboty oznaczone złotą kropką.</p>`;
     hero.insertAdjacentElement('afterend',cal);
-    const FEAST_SHORT={'21-4':'Pascha','22-4':'Święto Przaśników — 1. dzień','23-4':'Święto Przaśników — 2. dzień','24-4':'Święto Przaśników — 3. dzień','25-4':'Święto Przaśników — 4. dzień','26-4':'Święto Przaśników — 5. dzień','27-4':'Święto Przaśników — 6. dzień','28-4':'Święto Przaśników — 7. dzień','11-6':'Święto Tygodni (Pięćdziesiątnica)','2-10':'Święto Trąbek','11-10':'Dzień Pojednania','16-10':'Święto Namiotów — 1. dzień','17-10':'Święto Namiotów — 2. dzień','18-10':'Święto Namiotów — 3. dzień','19-10':'Święto Namiotów — 4. dzień','20-10':'Święto Namiotów — 5. dzień','21-10':'Święto Namiotów — 6. dzień','22-10':'Święto Namiotów — 7. dzień','23-10':'Ósmy Dzień'};
     let cur=new Date().getFullYear()===2027?new Date().getMonth():0;
     function renderCal(){
       cal.querySelector('#ccCalTitle').textContent=monthsNom[cur]+' 2027';
@@ -477,8 +470,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       for(let d=1;d<=days;d++){
         const dow=new Date(2027,cur,d).getDay(), href=dayLink[cur+'-'+d];
         const isToday=today.getFullYear()===2027&&today.getMonth()===cur&&today.getDate()===d;
-        const feast=FEAST_SHORT[d+'-'+(cur+1)];
-        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${isToday?' today':''}" href="${href}?widok=rozkladowka" aria-label="${d} ${monthsGen[cur]} 2027${feast?' — święto biblijne: '+feast:''}"${feast?' title="Święto biblijne: '+feast+'"':''}>${d}${dow===6?'<i></i>':''}</a>`
+        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${isToday?' today':''}" href="${href}?pelny=1" aria-label="${d} ${monthsGen[cur]} 2027">${d}${dow===6?'<i></i>':''}</a>`
                    :`<span class="cc-cal-day off">${d}</span>`;
       }
       cal.querySelector('#ccCalGrid').innerHTML=html;
@@ -564,8 +556,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 /* Natywne strony HTML (Czarek 2026-12-27): pełny ekran i kropki obsługuje
    native.js na prawdziwej stronie — bez obrazkowych nakładek fullscreen.js/dots.js.
    Pełny ekran i czat są ikonami w dolnej belce, bez pływających przycisków. */
-(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer2';s.defer=true;document.head.appendChild(s);})();
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1220';document.head.appendChild(s);})();
+(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer3';s.defer=true;document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1300';document.head.appendChild(s);})();
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();
