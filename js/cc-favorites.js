@@ -581,6 +581,8 @@
         backdrop-filter: none;
         -webkit-backdrop-filter: none;
         align-self: center;
+        flex: 0 0 auto;
+        line-height: 0;
       }
       .cc-topbar-fav-btn.cc-organizer-fav-btn:hover,
       .cc-topbar-fav-btn.cc-organizer-fav-btn.is-active {
@@ -858,8 +860,21 @@
 
   // 8. Wstrzykiwanie Gwiazdki w Górnej Belce (Top Bar Integration)
   function injectTopBarFavoriteButton() {
-    if (document.getElementById('ccTopBarFavBtn')) return;
     const path = window.location.pathname.toLowerCase();
+    const existingBtn = document.getElementById('ccTopBarFavBtn');
+    if (existingBtn) {
+      // Organizer: gwiazdka ma siedzieć W górnej belce — jeśli wcześniejsza
+      // wersja skryptu umieściła ją poza belką (pomiędzy belką a treścią),
+      // przenieś ją do nagłówka i wyśrodkuj w jego wysokości.
+      if (/^\/organizer\/2027(?:\/|$)/.test(path)) {
+        const organizerHeader = document.querySelector('header');
+        if (organizerHeader && existingBtn.parentElement !== organizerHeader) {
+          organizerHeader.appendChild(existingBtn);
+        }
+        existingBtn.classList.add('cc-organizer-fav-btn');
+      }
+      return;
+    }
     // Bezpieczeństwo kanałów transmisyjnych LIVE i narzędzi operatorskich
     if (/(?:live|stream|obs|embed|admin|cctv24)/i.test(path)) return;
 
@@ -895,7 +910,7 @@
     }
 
     // 1. Standard dla wszystkich lekcji i rozważań Akademii Biblijnej LUMINA (.ak-header, .cin-header, .cin-topbar)
-    const academySupportAnchor = document.querySelector(
+    const academySupportAnchor = mounted ? null : document.querySelector(
       '.ak-header a[href*="patronite"], .cin-header .cin-btn-support, .cin-topbar .cin-btn-support'
     );
     if (academySupportAnchor && academySupportAnchor.parentElement) {

@@ -564,7 +564,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 /* Natywne strony HTML (Czarek 2026-12-27): pełny ekran i kropki obsługuje
    native.js na prawdziwej stronie — bez obrazkowych nakładek fullscreen.js/dots.js.
    Pełny ekran i czat są ikonami w dolnej belce, bez pływających przycisków. */
-(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer2';s.defer=true;document.head.appendChild(s);})();
+(function(){if(document.querySelector('script[src*="cc-favorites.js"]'))return;var s=document.createElement('script');s.src='/js/cc-favorites.js?v=20261227-organizer3';s.defer=true;document.head.appendChild(s);})();
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1220';document.head.appendChild(s);})();
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
