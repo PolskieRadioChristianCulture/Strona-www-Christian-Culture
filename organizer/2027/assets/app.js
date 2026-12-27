@@ -40,7 +40,8 @@ function setImg(el,n){const go=()=>{el.src=window.PAGE_IMGS[n]};if(window.PAGE_I
 const mainImg=document.getElementById('pageimg');if(mainImg&&pn)setImg(mainImg,pn);
 const ta=document.getElementById('notes');
 if(ta&&pn){const k='organizer2027-strona-'+pn;ta.value=localStorage.getItem(k)||'';
-ta.addEventListener('input',()=>{localStorage.setItem(k,ta.value);document.getElementById('saved').textContent='Zapisano na tym urządzeniu \u2713';});}
+ta.addEventListener('input',()=>{localStorage.setItem(k,ta.value);document.getElementById('saved').textContent='Zapisano na tym urządzeniu \u2713';});
+window.addEventListener('storage',e=>{if(e.key===k&&document.activeElement!==ta)ta.value=e.newValue||'';});}
 if(new URLSearchParams(location.search).get('widok')==='rozkladowka'&&pn){
  const left=pn%2===0?pn:pn-1; if(left>=2&&left<1010){
   document.querySelector('main').classList.add('wide');
@@ -57,9 +58,10 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   const here=location.pathname+location.search;
   function loggedUser(){
     try{
-      const keys=['lumina_current_user','lumina_current_user_profile','lumina_my_profile','lumina_user_session'];
+      const keys=['lumina_current_user','lumina_current_user_profile','lumina_my_profile','lumina_main_user_profile','lumina_current_user_data','lumina_user_profile','lumina_user_session'];
       for(const k of keys){const v=localStorage.getItem(k); if(v&&v.length>2&&v!=='null'&&v!=='undefined') return v;}
       if(localStorage.getItem('lumina_current_user_slug')||localStorage.getItem('lumina_user_email')) return 'lumina';
+      for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i); if(k&&k.indexOf('firebase:authUser:')===0) return 'lumina';}
     }catch(e){}
     return null;
   }
@@ -136,6 +138,22 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
     document.body.appendChild(gate);
     document.getElementById('ccGateShare').addEventListener('click',()=>share(false));
     document.getElementById('ccGateFriend').addEventListener('click',()=>share(true));
+    /* Sesja Lumina może przywrócić się z opóźnieniem — bramka sama znika,
+       bez odświeżania strony. */
+    let gateTries=0;
+    const gateTimer=setInterval(()=>{
+      if(loggedUser()){
+        clearInterval(gateTimer);
+        document.body.classList.remove('cc-locked');
+        gate.remove();
+        const bar=document.createElement('p');
+        bar.className='small cc-userbar';
+        bar.textContent='✓ Zalogowano Google / Lumina — pełny dostęp do Organizera.';
+        if(main&&!pn) main.insertAdjacentElement('afterbegin',bar);
+        try{document.dispatchEvent(new CustomEvent('cc-organizer-login'));}catch(e){}
+      }else if(++gateTries>40) clearInterval(gateTimer);
+    },500);
+    window.addEventListener('storage',()=>{ if(loggedUser()&&document.getElementById('ccGate')) gateTries=0; });
   } else {
     const bar=document.createElement('p');
     bar.className='small cc-userbar';
@@ -445,8 +463,9 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       <h2 id="ccCalTitle"></h2><button type="button" id="ccCalNext" aria-label="Następny miesiąc">${CCIcon('chevR')}</button></div>
       <div class="cc-cal-week"><span>Nd</span><span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span class="sat">Sb</span></div>
       <div class="cc-cal-grid" id="ccCalGrid"></div>
-      <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Tydzień od niedzieli do Szabatu; soboty oznaczone złotą kropką.</p>`;
+      <p class="cc-cal-note">Dotknij dnia, aby otworzyć jego rozkładówkę. Tydzień od niedzieli do Szabatu; soboty oznaczone złotą kropką, święta biblijne pomarańczową obwódką.</p>`;
     hero.insertAdjacentElement('afterend',cal);
+    const FEAST_SHORT={'21-4':'Pascha','22-4':'Święto Przaśników — 1. dzień','23-4':'Święto Przaśników — 2. dzień','24-4':'Święto Przaśników — 3. dzień','25-4':'Święto Przaśników — 4. dzień','26-4':'Święto Przaśników — 5. dzień','27-4':'Święto Przaśników — 6. dzień','28-4':'Święto Przaśników — 7. dzień','11-6':'Święto Tygodni (Pięćdziesiątnica)','2-10':'Święto Trąbek','11-10':'Dzień Pojednania','16-10':'Święto Namiotów — 1. dzień','17-10':'Święto Namiotów — 2. dzień','18-10':'Święto Namiotów — 3. dzień','19-10':'Święto Namiotów — 4. dzień','20-10':'Święto Namiotów — 5. dzień','21-10':'Święto Namiotów — 6. dzień','22-10':'Święto Namiotów — 7. dzień','23-10':'Ósmy Dzień'};
     let cur=new Date().getFullYear()===2027?new Date().getMonth():0;
     function renderCal(){
       cal.querySelector('#ccCalTitle').textContent=monthsNom[cur]+' 2027';
@@ -457,7 +476,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       for(let d=1;d<=days;d++){
         const dow=new Date(2027,cur,d).getDay(), href=dayLink[cur+'-'+d];
         const isToday=today.getFullYear()===2027&&today.getMonth()===cur&&today.getDate()===d;
-        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${isToday?' today':''}" href="${href}?widok=rozkladowka" aria-label="${d} ${monthsGen[cur]} 2027">${d}${dow===6?'<i></i>':''}</a>`
+        const feast=FEAST_SHORT[d+'-'+(cur+1)];
+        html+=href?`<a class="cc-cal-day${dow===6?' sat':''}${feast?' feast':''}${isToday?' today':''}" href="${href}?widok=rozkladowka" aria-label="${d} ${monthsGen[cur]} 2027${feast?' — święto biblijne: '+feast:''}"${feast?' title="Święto biblijne: '+feast+'"':''}>${d}${dow===6?'<i></i>':''}</a>`
                    :`<span class="cc-cal-day off">${d}</span>`;
       }
       cal.querySelector('#ccCalGrid').innerHTML=html;
@@ -495,6 +515,7 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
   '19-10':'ŚWIĘTO NAMIOTÓW — 4. dzień','20-10':'ŚWIĘTO NAMIOTÓW — 5. dzień',
   '21-10':'ŚWIĘTO NAMIOTÓW — 6. dzień','22-10':'ŚWIĘTO NAMIOTÓW — 7. dzień',
   '23-10':'ÓSMY DZIEŃ — święte zgromadzenie • Trzecia Księga Mojżeszowa 23,36'};
+  window.__ccFeasts2027=F;
   var M={'stycznia':1,'lutego':2,'marca':3,'kwietnia':4,'maja':5,'czerwca':6,'lipca':7,'sierpnia':8,'września':9,'października':10,'listopada':11,'grudnia':12};
   function run(){
     var h=document.querySelector('h1'); if(!h||document.querySelector('.cc-feast'))return;
@@ -506,8 +527,8 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
       h.after(p); document.title=h.textContent.trim()+' • '+F[m[1]+'-'+M[m[2]]].split(' • ')[0];
       return;
     }
-    if(!document.body.dataset.page){ /* spis: sekcja świąt */
-      var s=document.createElement('section');var rows=Object.keys(F).map(function(k){var a=k.split('-');return '<li>'+a[0]+'.'+('0'+a[1]).slice(-2)+'.2027 — '+F[k]+'</li>';}).join('');
+    if(!document.body.dataset.page&&!document.querySelector('.cc-feasts-home')){ /* spis: sekcja świąt */
+      var s=document.createElement('section');s.className='cc-feasts-home';var rows=Object.keys(F).map(function(k){var a=k.split('-');return '<li>'+a[0]+'.'+('0'+a[1]).slice(-2)+'.2027 — '+F[k]+'</li>';}).join('');
       s.innerHTML='<h2>Święta biblijne 2027 (poza Szabatem)</h2><p class="small">Tydzień niedziela–sobota, siódmy dzień SZABAT. Święta z Trzeciej Księgi Mojżeszowej 23 rozpoczynają się o zachodzie słońca dnia poprzedniego.</p><ul>'+rows+'</ul>';
       var q=document.querySelector('label[for="q"]'); if(q)q.before(s);
     }
@@ -521,13 +542,13 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
    bez „Strona X z 1010”, bez „1:1 strony papierowej” i podobnych. */
 (function ccCleanLabels(){
   function clean(){
-    document.title=document.title.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*•\s*Strona \d+/gi,'');
+    document.title=document.title.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*—\s*(lewa|prawa)(?=\s*•|\s*$)/gi,'').replace(/\s*•\s*Strona \d+/gi,'');
     document.querySelectorAll('header a').forEach(function(a){if(/Spis\s+1010/i.test(a.textContent))a.remove();});
     document.querySelectorAll('main p.small, main p').forEach(function(p){
       if(/^\s*Strona \d+ z 1010\b/i.test(p.textContent)||/odpowiednik 1:1 strony papierowej/i.test(p.textContent)||/^Kod QR ze strony papierowej prowadzi/i.test(p.textContent.trim()))p.remove();
     });
-    document.querySelectorAll('h1,h2,label,summary,figcaption').forEach(function(el){
-      if(el.children.length===0)el.textContent=el.textContent.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*\(1010\)/g,'').replace(/do strony \d+/i,'');
+    document.querySelectorAll('h1,h2,label,summary,figcaption,#list a').forEach(function(el){
+      if(el.children.length===0)el.textContent=el.textContent.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*—\s*(lewa|prawa)\s*$/i,'').replace(/\s*\(1010\)/g,'').replace(/do strony \d+/i,'');
     });
     document.querySelectorAll('img[alt]').forEach(function(im){im.alt=im.alt.replace(/\s*\((lewa|prawa)\)/gi,'').replace(/\s*—\s*strona \d+/gi,'');});
   }
@@ -535,10 +556,10 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 })();
 
 /* Pełnoekranowy podgląd + gesty: osobny plik, cache-bust */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1115';document.head.appendChild(s);})();
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1050';document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1130';document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1130';document.head.appendChild(s);})();
 /* Aktywne kropki 1–10: osobny plik, cache-bust */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/dots.js?v=20261227-1100';document.head.appendChild(s);})();
+(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/dots.js?v=20261227-1130';document.head.appendChild(s);})();
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();
