@@ -1269,6 +1269,9 @@
       var num = el.getAttribute('data-verse-num');
       var txt = el.getAttribute('data-verse-text') || '';
       var rec = getAnnotations()[id] || {};
+      menuEl.querySelectorAll('[data-study-verse]').forEach(function (link) {
+        link.hidden = link.dataset.studyVerse !== id;
+      });
       if (menuTitle) menuTitle.textContent = ctx.shortRef + ',' + num + ' · Biblia Christian Culture';
       if (quotePreviewEl) {
         quotePreviewEl.textContent = '„' + (txt.length > 180 ? txt.slice(0, 177).trim() + '…' : txt) + '”';
@@ -1317,6 +1320,15 @@
       });
     });
 
+    function focusLinkedVerse() {
+      if (!/^#w\d+$/.test(location.hash)) return;
+      var verse = document.getElementById(location.hash.slice(1));
+      if (!verse || !verse.matches('.bcc-v')) return;
+      verse.focus({preventScroll:true});
+      verse.scrollIntoView({block:'center'});
+    }
+    window.addEventListener('pageshow', focusLinkedVerse);
+    window.addEventListener('hashchange', focusLinkedVerse);
     var closeMenu = document.getElementById('bccVerseMenuClose');
     if (closeMenu) {
       closeMenu.addEventListener('click', function () {

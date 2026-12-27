@@ -1728,3 +1728,8 @@ html[data-theme="sepia"] .bcc-canon-tab[aria-pressed="true"] {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
 }
+
+[data-study-verse][hidden] { display: none; }
+@media (max-width: 820px) {
+  .bcc-hero-nav:has(a[href="/SłowopoSłowie/"]), .bcc-navlinks:has(a[href="/SłowopoSłowie/"]) { flex-wrap: wrap; }
+}

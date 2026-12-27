@@ -5,7 +5,12 @@ import { loadBccData, runBccValidation } from './validate-bcc.mjs';
 import { isEligibleForPublicIndex } from './schema.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const OUT_ROOT = path.join(ROOT, 'biblia-christian-culture');
+import os from 'node:os';
+import { buildSeries, loadStudies } from './sps/build.mjs';
+const preview = process.argv.includes('--preview-sps');
+const output = preview ? fs.mkdtempSync(path.join(process.env.SPS_PREVIEW_DIR || os.tmpdir(), 'bcc-preview-')) : ROOT;
+const OUT_ROOT = path.join(output, 'biblia-christian-culture');
+let studies = [];
 const ORIGIN = 'https://polskieradio.cc';
 const CANON_BASE = `${ORIGIN}/biblia-christian-culture`;
 
@@ -47,7 +52,7 @@ function writeOut(relPath, content) {
 }
 
 function loadExportManifest() {
-  const mp = path.join(OUT_ROOT, 'exports', 'manifest.json');
+  const mp = path.join(ROOT, 'biblia-christian-culture', 'exports', 'manifest.json');
   if (!fs.existsSync(mp)) return { files: [] };
   try {
     return JSON.parse(fs.readFileSync(mp, 'utf8'));
@@ -104,8 +109,8 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_8" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261213_1"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261227_sps" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261227_sps"></script>
 </head>`;
 }
 
@@ -287,6 +292,7 @@ function renderMenuDrawer(psaCount = 72) {
       </div>
       <nav aria-label="Nawigacja projektu" style="display:grid;gap:8px;margin-bottom:20px;">
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/">Strona główna BCC</a>
+        ${studies.length ? '<a class="bcc-btn" href="/SłowopoSłowie/">Słowo po Słowie</a>' : ''}
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/psalmy/">Księga Psalmów (1–${psaCount})</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/">Ewangelia według Jana (1–21)</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/1-jana/">Pierwszy List Jana (1–5)</a>
@@ -678,6 +684,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
       </a>
       <div class="bcc-navlinks">
         <a href="/biblia-christian-culture/jana/1/">Czytaj</a>
+        ${studies.length ? '<a href="/SłowopoSłowie/">Słowo po Słowie</a>' : ''}
         <a href="#manifest">O przekładzie</a>
         <button type="button" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer">Menu</button>
       </div>
@@ -938,11 +945,11 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
         .map(
           (s) => `<article class="bcc-entry-block">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-        <strong lang="${studyLang}" style="font-family:var(--serif);font-size:18px;">${esc(s.term)}</strong>
+        <strong lang="${studyLang}" style="font-family:var(--serif);font-size:18px;">${esc(s.term ?? s.title)}</strong>
         <span class="bcc-tag">${esc(s.status)}</span>
       </div>
-      <p style="margin:0 0 6px;">${esc(s.summary)}</p>
-      <p style="margin:0;font-size:13px;color:var(--muted);">Odniesienia: ${esc(s.verseRefs.join(', '))}</p>
+      <p style="margin:0 0 6px;">${esc(s.summary ?? s.text)}</p>
+      ${s.verseRefs?.length ? `<p style="margin:0;font-size:13px;color:var(--muted);">Odniesienia: ${esc(s.verseRefs.join(', '))}</p>` : ''}
     </article>`
         )
         .join('\n    ')
@@ -1066,6 +1073,8 @@ ${renderQuietTopbar({ bookLabel: `${shortBookLabel} / ${ch.chapter}`, isReader: 
             <strong id="bccVerseMenuTitle">${esc(chShortRef)},1 · Biblia Christian Culture</strong>
             <button type="button" class="bcc-btn" id="bccVerseMenuClose">Zamknij</button>
           </div>
+          ${studies.filter(e => ch.verses.some(v => v.id === e.verseId)).map(e =>
+            '<a class="bcc-btn" hidden data-study-verse="' + esc(e.verseId) + '" href="' + esc(e.url) + '">Słowo po Słowie · ' + esc(e.title) + '</a>').join('')}
           <p class="bcc-verse-quote-preview" id="bccVerseQuotePreview"></p>
           <div class="bcc-verse-actions">
             <button type="button" class="bcc-btn bcc-btn-primary" id="bccVerseHighlightBtn" aria-pressed="false">Podkreśl</button>
@@ -1303,6 +1312,8 @@ export function buildBccSite() {
   const jhn1 = jhnEntry && jhnEntry.firstChapter;
   if (!jhnEntry || !jhn1) throw new Error('Missing JHN book or JHN 1 chapter');
 
+  studies = loadStudies(publishedBooks.flatMap(b => b.chapters), preview);
+  buildSeries(output, studies, preview);
   const anyPublished = chapters.some(isEligibleForPublicIndex);
   const robots = anyPublished ? 'index, follow' : 'noindex, nofollow';
 
@@ -1487,6 +1498,9 @@ export function buildBccSite() {
   if (anyPublished) {
     const modDate = String(pubChapters.map((c) => c.updatedAt || '2026-12-10').sort().pop()).slice(0, 10);
     const sitemapUrls = [
+      ...(studies.length ? ['/SłowopoSłowie/', ...studies.map(e => e.url)].map(url => ({
+        loc: ORIGIN + encodeURI(url), priority: '0.7', changefreq: 'weekly'
+      })) : []),
       { loc: `${CANON_BASE}/`, priority: '1.0', changefreq: 'daily' },
       ...publishedBooks.flatMap(({ book, chapters: bc }) => [
         { loc: `${CANON_BASE}/${book.slug}/`, priority: '0.95', changefreq: 'daily' },
@@ -1504,7 +1518,7 @@ export function buildBccSite() {
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls
       .map((u) => `  <url>\n    <loc>${esc(u.loc)}</loc>\n    <lastmod>${esc(modDate)}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`)
       .join('\n')}\n</urlset>\n`;
-    const bccSitemapPath = path.join(ROOT, 'sitemaps', 'bcc.xml');
+    const bccSitemapPath = path.join(output, 'sitemaps', 'bcc.xml');
     fs.mkdirSync(path.dirname(bccSitemapPath), { recursive: true });
     fs.writeFileSync(bccSitemapPath, xml, 'utf8');
   }
@@ -1513,5 +1527,6 @@ export function buildBccSite() {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  if (preview) console.log(output);
   console.log(JSON.stringify(buildBccSite(), null, 2));
 }

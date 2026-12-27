@@ -2072,6 +2072,11 @@ export default {
     try {
       decodedBccAlias = decodeURIComponent(url.pathname).replace(/\/$/, '').toLowerCase();
     } catch (e) {}
+    if (['/slowoposlowie', '/slowo-po-slowie', '/słowoposłowie'].includes(decodedBccAlias)) {
+      const series = new URL(request.url);
+      series.pathname = '/SłowopoSłowie/';
+      if (series.pathname !== url.pathname) return Response.redirect(series.href, 301);
+    }
     if (['/czytambiblię', '/czytambiblie', '/czytam-biblię', '/czytam-biblie'].includes(decodedBccAlias)) {
       const bccTarget = new URL(request.url);
       bccTarget.pathname = '/biblia-christian-culture/';
