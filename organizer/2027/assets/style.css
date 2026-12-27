@@ -200,3 +200,8 @@ body.cc-premium{padding-bottom:228px}
 .cc-panel-head{position:sticky;top:-16px;z-index:2;background:rgba(20,20,24,.98);padding:16px 0 12px;margin:-16px 0 8px}.cc-panel-head button{width:48px;height:48px;min-width:48px;display:grid;place-items:center;border:1px solid #ffffff33}.cc-panel-head button svg{width:24px;height:24px}header .cc-organizer-fav-btn{margin-left:auto!important}
 
 .cc-toast{z-index:9999!important;bottom:110px!important;max-width:92vw;text-align:center}.cc-appnav{bottom:12px!important}
+
+header{min-height:64px;box-sizing:border-box;align-items:center}
+header #ccTopBarFavBtn,header .cc-organizer-fav-btn{position:static!important;transform:none!important;margin:0 0 0 auto!important;align-self:center;flex:0 0 auto;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:#D4A94A;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+header #ccTopBarFavBtn svg,header .cc-organizer-fav-btn svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+header #ccTopBarFavBtn.is-active svg{fill:#c4a35a;stroke:#c4a35a}
