@@ -34,19 +34,8 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-Y4EFTVBPE3', (function(){
-      try {
-        var s = location.search, k = 'cc_team';
-        if (/[?&]cc_team=1/.test(s)) localStorage.setItem(k, '1');
-        if (/[?&]cc_team=0/.test(s)) localStorage.removeItem(k);
-        if (localStorage.getItem(k) === '1' || /[?&]in_mcr=1/.test(s) || window.obsstudio) {
-          return { traffic_type: 'internal', anonymize_ip: true };
-        }
-      } catch (e) {}
-      return { anonymize_ip: true };
-    })());
-  </script>
-  <script defer src="/js/cc-analytics.js"></script>
+    gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
+  </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
 
   <!-- Schema.org -->
   <script type="application/ld+json">
@@ -1291,7 +1280,7 @@
       </article>
       <article class="info-card">
         <h3>Rytm całego roku (365/365)</h3>
-        <p>Kompletny cykl 365 codziennych rozważań od stycznia do grudnia — możesz wracać do Słowa każdego poranka, w swoim tempie.</p>
+        <p>Architektura strony jest gotowa na kolejne miesiące (luty–grudzień 2027) — bez zmiany szablonu, przez dopisanie kolejnych plików JSON.</p>
       </article>
     </section>
   </main>
