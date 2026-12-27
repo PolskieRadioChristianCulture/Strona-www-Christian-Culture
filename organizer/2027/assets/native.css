@@ -53,7 +53,6 @@
 .np-cal a.np-day{display:flex;flex-direction:column;gap:2px;min-height:64px;border:1.5px solid #e3ddd2;
  border-radius:10px;background:#fcfaf7;color:#191919;text-decoration:none;padding:7px 8px;font-weight:800}
 .np-cal a.np-day.sat{background:#fff3e6}
-.np-cal a.np-day.feast{border-color:#f57c00;box-shadow:inset 0 0 0 1px #f57c00}
 .np-cal a.np-day small{font-weight:700;color:#b35a00;font-size:10.5px;line-height:1.25}
 .np-cal .np-empty{min-height:64px}
 @media(max-width:560px){.np-cal a.np-day{min-height:52px;padding:5px}.np-cal a.np-day small{display:none}}
@@ -90,3 +89,8 @@ body.np-is-full .cc-appnav{transform:none!important;opacity:1!important;visibili
 .np.np-full{height:100dvh;padding-bottom:120px}
 
 .np{transform-origin:left center;transition:transform .26s ease,opacity .26s ease}.np-flip-next{transform:perspective(1400px) rotateY(-18deg);opacity:.35}.np-flip-prev{transform-origin:right center;transform:perspective(1400px) rotateY(18deg);opacity:.35}.np #notes{margin-top:28px}.np.np-full #notes{display:block}@media(prefers-reduced-motion:reduce){.np{transition:none}}
+
+/* Notatki i Zapisz wewnątrz strony — także w pełnym ekranie */
+.np label[for="notes"]{display:block;font-weight:800;color:#e06c00;margin:28px 0 6px;font-size:16px}
+.np #notes{width:100%;box-sizing:border-box}
+body.np-is-full{overflow:hidden}
