@@ -24,7 +24,15 @@ const gallery = [
   { file: 'tla/zwoj-pisma.jpg', title: 'Zwój Pisma', note: 'Słowo spisane', alt: 'Otwarty zwój z hebrajskim tekstem i gliniany kałamarz z trzciną.' },
   { file: 'tla/siec-rybacka.jpg', title: 'Sieć rybacka', note: 'Powołanie uczniów', alt: 'Zwinięta sieć rybacka z glinianymi obciążnikami i drewnianą iglicą.' },
   { file: 'tla/otwarte-drzwi.jpg', title: 'Otwarte drzwi', note: 'Zaproszenie do światła', alt: 'Uchylone drewniane drzwi w kamiennym łuku z promieniem światła.' },
-  { file: 'tla/laska-pasterska.jpg', title: 'Laska pasterska', note: 'Prowadzenie i opieka', alt: 'Drewniana laska pasterska, złożona torba i bukłak przy kamiennej ścianie.' }
+  { file: 'tla/laska-pasterska.jpg', title: 'Laska pasterska', note: 'Prowadzenie i opieka', alt: 'Drewniana laska pasterska, złożona torba i bukłak przy kamiennej ścianie.' },
+  { file: 'tla/waga-sprawiedliwosci.jpg', title: 'Waga sprawiedliwości', note: 'Miara i sprawiedliwość', alt: 'Mosiężna waga szalkowa i dwa odważniki na ciemnym kamieniu.' },
+  { file: 'tla/tarcza-wiary.jpg', title: 'Tarcza wiary', note: 'Ochrona i wytrwałość', alt: 'Starożytna okrągła tarcza z brązu i drewna oparta o kamień.' },
+  { file: 'tla/kotwica-nadziei.jpg', title: 'Kotwica nadziei', note: 'Pewność i stałość', alt: 'Żelazna kotwica z liną leżąca na ciemnym kamieniu.' },
+  { file: 'tla/snop-i-sierp.jpg', title: 'Snop i sierp', note: 'Żniwo i wierność', alt: 'Związany snop dojrzałych kłosów pszenicy i sierp na kamieniu.' },
+  { file: 'tla/gliniane-naczynie-monety.jpg', title: 'Skarb w naczyniu', note: 'Talent i wierność', alt: 'Pęknięte gliniane naczynie z rozsypanymi monetami na kamieniu.' },
+  { file: 'tla/kadzielnica.jpg', title: 'Kadzielnica', note: 'Modlitwa wznosząca się wzwyż', alt: 'Mosiężna kadzielnica z unoszącą się smugą dymu i grudkami żywicy.' },
+  { file: 'tla/rog-szofar.jpg', title: 'Róg szofar', note: 'Głos wezwania i święta', alt: 'Tradycyjny róg szofar oświetlony ciepłym światłem na kamieniu.' },
+  { file: 'tla/klucze.jpg', title: 'Pęk kluczy', note: 'Zrozumienie i odpowiedzialność', alt: 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.' }
 ];
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const root = path.resolve(import.meta.dirname,'../../..');

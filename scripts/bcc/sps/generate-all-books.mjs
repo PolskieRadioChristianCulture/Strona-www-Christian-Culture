@@ -22,7 +22,15 @@ const ARTWORKS = [
   ['tla/otwarte-drzwi.jpg', 'Uchylone drewniane drzwi w kamiennym łuku z promieniem światła.'],
   ['tla/korona-cierniowa.jpg', 'Korona cierniowa oświetlona ciepłym światłem na ciemnym kamieniu.'],
   ['tla/plotno-lniane.jpg', 'Złożone jasne płótno lniane w promieniu światła.'],
-  ['piasek.webp', 'Z otwartej dłoni wysypuje się złoty piasek.']
+  ['piasek.webp', 'Z otwartej dłoni wysypuje się złoty piasek.'],
+  ['tla/waga-sprawiedliwosci.jpg', 'Mosiężna waga szalkowa i dwa odważniki na ciemnym kamieniu.'],
+  ['tla/tarcza-wiary.jpg', 'Starożytna okrągła tarcza z brązu i drewna oparta o kamień.'],
+  ['tla/kotwica-nadziei.jpg', 'Żelazna kotwica z liną leżąca na ciemnym kamieniu.'],
+  ['tla/snop-i-sierp.jpg', 'Związany snop dojrzałych kłosów pszenicy i sierp na kamieniu.'],
+  ['tla/gliniane-naczynie-monety.jpg', 'Pęknięte gliniane naczynie z rozsypanymi monetami na kamieniu.'],
+  ['tla/kadzielnica.jpg', 'Mosiężna kadzielnica z unoszącą się smugą dymu i grudkami żywicy.'],
+  ['tla/rog-szofar.jpg', 'Tradycyjny róg szofar oświetlony ciepłym światłem na kamieniu.'],
+  ['tla/klucze.jpg', 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.']
 ];
 
 // Iconic canonical verses per book (1 per book, plus 3 genuine Aramaic verses)
