@@ -32,7 +32,10 @@ const gallery = [
   { file: 'tla/gliniane-naczynie-monety.jpg', title: 'Skarb w naczyniu', note: 'Talent i wierność', alt: 'Pęknięte gliniane naczynie z rozsypanymi monetami na kamieniu.' },
   { file: 'tla/kadzielnica.jpg', title: 'Kadzielnica', note: 'Modlitwa wznosząca się wzwyż', alt: 'Mosiężna kadzielnica z unoszącą się smugą dymu i grudkami żywicy.' },
   { file: 'tla/rog-szofar.jpg', title: 'Róg szofar', note: 'Głos wezwania i święta', alt: 'Tradycyjny róg szofar oświetlony ciepłym światłem na kamieniu.' },
-  { file: 'tla/klucze.jpg', title: 'Pęk kluczy', note: 'Zrozumienie i odpowiedzialność', alt: 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.' }
+  { file: 'tla/klucze.jpg', title: 'Pęk kluczy', note: 'Zrozumienie i odpowiedzialność', alt: 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.' },
+  { file: 'tla/tablice-przymierza.jpg', title: 'Tablice Przymierza', note: 'Prawo i przymierze', alt: 'Dwie ciosane kamienne tablice bez napisów oświetlone ciepłym światłem.' },
+  { file: 'tla/alabastrowy-flakonik.jpg', title: 'Alabastrowy flakonik', note: 'Cenna ofiara i wdzięczność', alt: 'Półprzezroczysty alabastrowy flakonik z korkiem i kroplą olejku na kamieniu.' },
+  { file: 'tla/galazka-migdalowca.jpg', title: 'Gałązka migdałowca', note: 'Nowe życie i obietnica', alt: 'Kwitnąca gałązka migdałowca z białymi płatkami na ciemnym kamieniu.' }
 ];
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const root = path.resolve(import.meta.dirname,'../../..');

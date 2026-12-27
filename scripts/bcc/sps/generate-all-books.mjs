@@ -30,7 +30,10 @@ const ARTWORKS = [
   ['tla/gliniane-naczynie-monety.jpg', 'Pęknięte gliniane naczynie z rozsypanymi monetami na kamieniu.'],
   ['tla/kadzielnica.jpg', 'Mosiężna kadzielnica z unoszącą się smugą dymu i grudkami żywicy.'],
   ['tla/rog-szofar.jpg', 'Tradycyjny róg szofar oświetlony ciepłym światłem na kamieniu.'],
-  ['tla/klucze.jpg', 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.']
+  ['tla/klucze.jpg', 'Cztery stare metalowe klucze na obręczy ze sznurkiem na kamieniu.'],
+  ['tla/tablice-przymierza.jpg', 'Dwie ciosane kamienne tablice bez napisów oświetlone ciepłym światłem.'],
+  ['tla/alabastrowy-flakonik.jpg', 'Półprzezroczysty alabastrowy flakonik z korkiem i kroplą olejku na kamieniu.'],
+  ['tla/galazka-migdalowca.jpg', 'Kwitnąca gałązka migdałowca z białymi płatkami na ciemnym kamieniu.']
 ];
 
 // Iconic canonical verses per book (1 per book, plus 3 genuine Aramaic verses)
