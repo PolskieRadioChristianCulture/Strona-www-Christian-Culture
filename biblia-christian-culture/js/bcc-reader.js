@@ -1290,6 +1290,11 @@
       renderVerseProposals(id);
       if (fbMsg) fbMsg.textContent = '';
       menuEl.hidden = false;
+      try {
+        window.dispatchEvent(new CustomEvent('bcc:verse-selected', {
+          detail: { el: el, verseId: id, verseNum: Number(num), verseText: txt, ctx: ctx }
+        }));
+      } catch (_) {}
       trackBcc('bcc_verse_action', { action: 'open', book: ctx.bookId, chapter: ctx.chapter });
     }
 
@@ -1719,6 +1724,24 @@
       clearInterval(listenTimer);
       stopSpeech();
     });
+    window.__bccReaderBridge = {
+      ctx: ctx,
+      getActiveVerseEl: function () { return activeVerseEl; },
+      getAnnotations: getAnnotations,
+      saveAnnotations: function (all) {
+        saveJson(ANNOT_KEY, all);
+        refreshVerseBadges();
+        if (activeVerseEl) syncVerseActionStates(all[activeVerseEl.getAttribute('data-verse-id')] || {});
+      },
+      refreshVerseBadges: refreshVerseBadges
+    };
+    if (!document.getElementById('bccStudiumBridgeScript')) {
+      var bridgeScript = document.createElement('script');
+      bridgeScript.id = 'bccStudiumBridgeScript';
+      bridgeScript.src = '/biblia-christian-culture/js/bcc-studium-bridge.js?v=20261227_s1';
+      bridgeScript.defer = true;
+      document.head.appendChild(bridgeScript);
+    }
     return Object.assign(ctx, {
       onShareActiveVerse: function (missionTools) {
         var shareBtn = document.getElementById('bccVerseShareBtn');

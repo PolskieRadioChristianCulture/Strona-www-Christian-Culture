@@ -292,6 +292,7 @@ function renderMenuDrawer(psaCount = 72) {
       </div>
       <nav aria-label="Nawigacja projektu" style="display:grid;gap:8px;margin-bottom:20px;">
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/">Strona główna BCC</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/studium/">Centrum Studiowania (Konkordancja · Studium)</a>
         ${studies.length ? '<a class="bcc-btn" href="/SłowopoSłowie/">Słowo po Słowie</a>' : ''}
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/psalmy/">Księga Psalmów (1–${psaCount})</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/">Ewangelia według Jana (1–21)</a>
@@ -684,6 +685,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
       </a>
       <div class="bcc-navlinks">
         <a href="/biblia-christian-culture/jana/1/">Czytaj</a>
+        <a href="/biblia-christian-culture/studium/">Studium</a>
         ${studies.length ? '<a href="/SłowopoSłowie/">Słowo po Słowie</a>' : ''}
         <a href="#manifest">O przekładzie</a>
         <button type="button" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer">Menu</button>

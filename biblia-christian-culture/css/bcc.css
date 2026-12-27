@@ -1730,3 +1730,173 @@ html[data-theme="sepia"] .bcc-canon-tab[aria-pressed="true"] {
 @media (max-width: 820px) {
   .bcc-hero-nav:has(a[href="/SłowopoSłowie/"]), .bcc-navlinks:has(a[href="/SłowopoSłowie/"]) { flex-wrap: wrap; }
 }
+
+/* Centrum Studiowania — lekka integracja na żądanie w czytniku BCC (Etap 1) */
+.bcc-study-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.bcc-study-strip .bcc-btn {
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 13.5px;
+  padding: 8px 14px;
+}
+body.bcc-focus .bcc-study-strip,
+body.bcc-fullscreen .bcc-study-strip {
+  display: none !important;
+}
+.bcc-study-inline-box {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.bcc-ubg-inline {
+  display: block;
+  margin: 6px 0 10px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--gold);
+  background: var(--surface);
+  border-radius: 0 6px 6px 0;
+  font-family: var(--serif);
+  font-size: 0.88em;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.bcc-ubg-tag {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-right: 6px;
+}
+.bcc-color-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.bcc-color-swatch {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.bcc-color-swatch[aria-pressed="true"] {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px var(--gold-soft);
+}
+.bcc-swatch-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: block;
+  border: 1px solid rgba(0, 0, 0, 0.22);
+}
+.bcc-swatch-gold .bcc-swatch-dot { background: #D4A843; }
+.bcc-swatch-sage .bcc-swatch-dot { background: #569868; }
+.bcc-swatch-sky .bcc-swatch-dot { background: #4A8AC4; }
+.bcc-swatch-rose .bcc-swatch-dot { background: #C4687A; }
+.bcc-swatch-amber .bcc-swatch-dot { background: #DA842E; }
+.bcc-v.is-highlighted.bcc-hl-gold { background: rgba(212, 168, 67, 0.26); }
+.bcc-v.is-highlighted.bcc-hl-sage { background: rgba(86, 152, 104, 0.24); }
+.bcc-v.is-highlighted.bcc-hl-sky { background: rgba(74, 138, 196, 0.22); }
+.bcc-v.is-highlighted.bcc-hl-rose { background: rgba(196, 104, 122, 0.22); }
+.bcc-v.is-highlighted.bcc-hl-amber { background: rgba(218, 132, 46, 0.25); }
+.bcc-study-subpanel {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.bcc-xref-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.bcc-xref-preview {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.bcc-xref-chapter-grid {
+  display: grid;
+  gap: 6px;
+  font-size: 13.5px;
+}
+.bcc-xref-chapter-row a {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+}
+.bcc-xref-chapter-row a:hover {
+  text-decoration: underline;
+}
+.bcc-il-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.bcc-il-flow.is-rtl {
+  direction: rtl;
+}
+.bcc-il-card {
+  direction: ltr;
+  min-width: 88px;
+  min-height: 68px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+}
+.bcc-il-card:hover {
+  border-color: var(--gold);
+}
+.bcc-il-orig {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.bcc-il-orig.is-hebrew {
+  font-family: var(--hebrew);
+}
+.bcc-il-gloss {
+  font-size: 12px;
+  color: var(--ink);
+}
+.bcc-il-code {
+  font-size: 11px;
+  color: var(--gold);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}

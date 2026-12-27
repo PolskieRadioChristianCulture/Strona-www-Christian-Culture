@@ -2082,6 +2082,11 @@ export default {
       bccTarget.pathname = '/biblia-christian-culture/';
       return Response.redirect(bccTarget.toString(), 301);
     }
+    if (decodedBccAlias === '/studium' || url.pathname === '/biblia-christian-culture/studium') {
+      const studiumTarget = new URL(request.url);
+      studiumTarget.pathname = '/biblia-christian-culture/studium/';
+      return Response.redirect(studiumTarget.toString(), 301);
+    }
     if (decodedBccAlias === '/biblia-christian-culture/psalmow' || decodedBccAlias.startsWith('/biblia-christian-culture/psalmow/')) {
       const bccPsTarget = new URL(request.url);
       const rest = decodedBccAlias.slice('/biblia-christian-culture/psalmow'.length).replace(/^\/+/, '');
