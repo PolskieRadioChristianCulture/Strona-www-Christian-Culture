@@ -293,7 +293,7 @@
       holder.innerHTML = '';
       views = views.filter(function (v) { return !v.fullscreen; });
       if (!page || !rowsForPage(page).length) {
-        if (hint) hint.textContent = 'Przesuń palcem w lewo / w prawo, aby zmieniać stronę • ✎ Notatki — pisz i zapisuj swoje sprawy';
+        if (hint) hint.textContent = 'Przesuń palcem w lewo / w prawo, aby zmieniać stronę • Notatki — pisz i zapisuj swoje sprawy';
         return;
       }
       overlay = buildOverlay(page);
@@ -302,7 +302,7 @@
       var panel = buildPanel(page, 'Zaznacz na tej stronie');
       if (panel) holder.appendChild(panel);
       views.slice(-2).forEach(function (v) { v.fullscreen = true; });
-      if (hint) hint.textContent = 'Dotknij kropki 1–10 na stronie, aby zaznaczyć • przesuń palcem, aby zmienić stronę • ✎ Notatki — duże kropki i Twoje sprawy';
+      if (hint) hint.textContent = 'Dotknij kropki 1–10 na stronie, aby zaznaczyć • przesuń palcem, aby zmienić stronę • Notatki — duże kropki i Twoje sprawy';
       align();
     }
     function align() {

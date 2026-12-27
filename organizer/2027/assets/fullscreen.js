@@ -1,3 +1,15 @@
+/* Ikony konturowe Christian Culture (Czarek 2026-12-27): outline SVG, bez emoji i wypełnień. */
+function ccOutlineIcon(name){
+  var p={
+    close:'<path d="M6 6l12 12M18 6L6 18"/>',
+    pencil:'<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="M14.5 6.5l3 3"/>',
+    chevL:'<path d="M14.5 5.5L8 12l6.5 6.5"/>',
+    chevR:'<path d="M9.5 5.5L16 12l-6.5 6.5"/>',
+    expand:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+    zoom:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8M11 8v6M8 11h6"/>'
+  };
+  return '<svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+(p[name]||p.pencil)+'</svg>';
+}
 /* Organizer pełny ekran + gesty + notatki (Czarek 2026-12-27)
    UWAGA: nie deklarować tu `var pn` — app.js ma globalne `const pn`,
    a ponowna deklaracja zabijała cały skrypt na stronach dnia (SyntaxError),
@@ -12,6 +24,7 @@
    '#ccFull{position:fixed;inset:0;z-index:99999;background:#000;display:none;flex-direction:column;height:100dvh}'
   +'#ccFull.open{display:flex}'
   +'#ccFullBar{display:flex;align-items:center;gap:10px;padding:10px 14px;color:#fff;background:rgba(0,0,0,.85);font:600 15px system-ui,sans-serif}'
+  +'.cc-ico{width:1.15em;height:1.15em;vertical-align:-.22em;flex:none}button .cc-ico{margin-right:.35em}#ccFullClose .cc-ico,#ccFullPrev .cc-ico,#ccFullNext .cc-ico,#ccFullZoom .cc-ico{margin-right:0}'
   +'#ccFullBar .t{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
   +'#ccFullBar button,#ccFullNav button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;min-width:44px;height:44px;font-size:20px;cursor:pointer;padding:0 14px}'
   +'#ccFullBar #ccFullNotesBtn{font-size:15px;font-weight:800;background:#f57c00;color:#141414;border-color:#f57c00;white-space:nowrap}'
@@ -42,20 +55,20 @@
   ccCleanLabels();document.addEventListener('DOMContentLoaded',ccCleanLabels);setTimeout(ccCleanLabels,300);
   var box=document.createElement('div');
   box.id='ccFull'; box.setAttribute('role','dialog'); box.setAttribute('aria-label','Organizer — widok pełnoekranowy');
-  box.innerHTML='<div id="ccFullBar"><button type="button" id="ccFullClose" aria-label="Zamknij pełny ekran">✕</button>'
+  box.innerHTML='<div id="ccFullBar"><button type="button" id="ccFullClose" aria-label="Zamknij pełny ekran">'+ccOutlineIcon('close')+'</button>'
     +'<div class="t" id="ccFullTitle">Organizer Bliżej Boga 2027</div>'
-    +'<button type="button" id="ccFullNotesBtn" aria-expanded="false">✎ Notatki</button>'
-    +'<button type="button" id="ccFullZoom" aria-label="Powiększ lub pomniejsz">＋</button></div>'
+    +'<button type="button" id="ccFullNotesBtn" aria-expanded="false">'+ccOutlineIcon('pencil')+' Notatki</button>'
+    +'<button type="button" id="ccFullZoom" aria-label="Powiększ lub pomniejsz">'+ccOutlineIcon('zoom')+'</button></div>'
     +'<div id="ccFullStage"><img id="ccFullImg" alt="Strona Organizera">'
-    +'<div id="ccFullNav"><button type="button" id="ccFullPrev" aria-label="Poprzednia strona">‹</button>'
-    +'<button type="button" id="ccFullNext" aria-label="Następna strona">›</button></div></div>'
+    +'<div id="ccFullNav"><button type="button" id="ccFullPrev" aria-label="Poprzednia strona">'+ccOutlineIcon('chevL')+'</button>'
+    +'<button type="button" id="ccFullNext" aria-label="Następna strona">'+ccOutlineIcon('chevR')+'</button></div></div>'
     +'<section id="ccFullNotes" aria-label="Moje sprawy do tej strony">'
     +'<label for="ccFullNotesText" id="ccFullNotesLabel">Moje sprawy</label>'
     +'<textarea id="ccFullNotesText" placeholder="Wpisz swoje sprawy do tej strony — zapisują się automatycznie na tym urządzeniu."></textarea>'
     +'<div id="ccFullNotesRow"><span id="ccFullSaved" role="status">Notatki zapisują się automatycznie na tym urządzeniu.</span>'
     +'<button type="button" id="ccFullNotesSave">Zapisz</button>'
     +'<button type="button" id="ccFullNotesHide" class="ghost">Schowaj</button></div></section>'
-    +'<div id="ccFullHint">Przesuń palcem w lewo / w prawo, aby zmieniać stronę • ✎ Notatki — pisz i zapisuj swoje sprawy</div>';
+    +'<div id="ccFullHint">Przesuń palcem w lewo / w prawo, aby zmieniać stronę • Notatki — pisz i zapisuj swoje sprawy</div>';
   document.body.appendChild(box);
   var img=box.querySelector('#ccFullImg'), title=box.querySelector('#ccFullTitle'), stage=box.querySelector('#ccFullStage');
   var notesPanel=box.querySelector('#ccFullNotes'), notesText=box.querySelector('#ccFullNotesText'),
@@ -203,7 +216,7 @@
   });
   var launch=document.createElement('button');
   launch.type='button'; launch.id='ccFullLaunch';
-  launch.textContent='⛶ Pełny ekran • Notatki';
+  launch.innerHTML=ccOutlineIcon('expand')+' Pełny ekran • Notatki';
   launch.setAttribute('aria-label','Otwórz Organizer na pełny ekran z notatkami');
   launch.style.display='none';
   document.body.appendChild(launch);
