@@ -511,3 +511,6 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1050';document.head.appendChild(s);})();
 /* Aktywne kropki 1–10: osobny plik, cache-bust */
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/dots.js?v=20261227-1100';document.head.appendChild(s);})();
+
+/* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
+(function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();
