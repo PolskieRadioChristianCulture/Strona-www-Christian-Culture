@@ -51,7 +51,8 @@
     textPacks: {},
     strongShards: {},
     spsVerses: null,
-    glosyPl: null
+    glosyPl: null,
+    booksIntro: null
   };
 
   function esc(str) {
@@ -176,8 +177,42 @@
     strip.innerHTML =
       '<button type="button" class="bcc-btn" id="bccCompareUbgToggle" aria-pressed="false">Porównaj (UBG-2025)</button>' +
       '<button type="button" class="bcc-btn" id="bccChapterXrefsBtn" aria-expanded="false">Odsyłacze rozdziału</button>' +
+      '<button type="button" class="bcc-btn" id="bccBookIntroBtn" aria-expanded="false">Wprowadzenie do księgi</button>' +
       '<a class="bcc-btn" href="/biblia-christian-culture/studium/#porownywarka&amp;book=' + encodeURIComponent(ctx.bookId) + '&amp;ch=' + encodeURIComponent(ctx.chapter) + '">Centrum Studiowania →</a>';
     panelPrzeklad.insertBefore(strip, versesWrap);
+
+    var bookIntroBox = document.createElement('div');
+    bookIntroBox.id = 'bccBookIntroBox';
+    bookIntroBox.className = 'bcc-study-inline-box';
+    bookIntroBox.hidden = true;
+    panelPrzeklad.insertBefore(bookIntroBox, versesWrap);
+
+    var bookIntroBtn = document.getElementById('bccBookIntroBtn');
+    bookIntroBtn.addEventListener('click', async function () {
+      var willOpen = bookIntroBox.hidden;
+      bookIntroBox.hidden = !willOpen;
+      bookIntroBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (!willOpen) return;
+      bookIntroBox.innerHTML = '<p class="bcc-status-msg" style="margin:0;">Wczytywanie wprowadzenia do księgi...</p>';
+      try {
+        if (!cache.booksIntro) {
+          cache.booksIntro = await fetchJson('/data/bcc-study/ref/books-intro.json');
+        }
+        var info = (cache.booksIntro.books || []).find(function (b) { return b.id === ctx.bookId; });
+        if (!info) {
+          bookIntroBox.innerHTML = '<p style="margin:0;font-size:13.5px;">Brak wprowadzenia dla tej księgi.</p>';
+          return;
+        }
+        bookIntroBox.innerHTML =
+          '<div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold);font-weight:700;margin-bottom:6px;">Poziom 3 · Wprowadzenie do księgi (' + esc(info.section) + ')</div>' +
+          '<p style="margin:0 0 6px;font-size:14px;"><strong>Autor:</strong> ' + esc(info.author) + ' · <strong>Czas:</strong> ' + esc(info.period) + ' · <strong>Gatunek:</strong> ' + esc(info.genre) + '</p>' +
+          '<p style="margin:0 0 6px;font-size:14px;"><strong>Główny temat:</strong> ' + esc(info.theme) + '</p>' +
+          '<p style="margin:0 0 8px;font-size:13.5px;color:var(--muted);"><strong>Struktura:</strong> ' + esc(info.outline) + '</p>' +
+          '<p style="margin:0;font-size:13.5px;"><a href="/biblia-christian-culture/studium/#slownik" style="color:var(--gold);font-weight:600;">Pełna Encyklopedia 66 Ksiąg i Słownik Biblijny →</a></p>';
+      } catch (_) {
+        bookIntroBox.innerHTML = '<p style="margin:0;font-size:13.5px;">Nie udało się wczytać wprowadzenia do księgi.</p>';
+      }
+    });
 
     var chXrefsBox = document.createElement('div');
     chXrefsBox.id = 'bccChapterXrefsBox';

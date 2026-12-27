@@ -280,7 +280,7 @@
 
   // Tab management + URL hash sync
   function activateTab(tabName, updateHash) {
-    var valid = ['przeglad', 'konkordancja', 'porownywarka', 'slowo-po-slowie', 'moje-studium'];
+    var valid = ['przeglad', 'konkordancja', 'porownywarka', 'slowo-po-slowie', 'slownik', 'synopsa', 'moje-studium'];
     if (valid.indexOf(tabName) === -1) tabName = 'przeglad';
     state.activeTab = tabName;
     document.querySelectorAll('[data-st-tab]').forEach(function (btn) {
@@ -295,6 +295,9 @@
     if (tabName === 'porownywarka') renderComparison();
     if (tabName === 'slowo-po-slowie') renderInterlinear();
     if (tabName === 'moje-studium') renderMyStudy();
+    try {
+      window.dispatchEvent(new CustomEvent('bcc:studium-tab', { detail: { tab: tabName } }));
+    } catch (_) {}
   }
 
   function renderOverview() {
@@ -413,6 +416,10 @@
     entity: {
       placeholder: 'Szukaj postaci lub miejsca (np. Dawid, Mojżesz, Abraham, Jerozolima, Betlejem, Galilea)...',
       chips: ['Dawid', 'Mojżesz', 'Abraham', 'Jerozolima', 'Betlejem', 'Galilea', 'Paweł', 'Synaj']
+    },
+    topic: {
+      placeholder: 'Szukaj tematu biblijnego (np. zbawienie, modlitwa, szabat, małżeństwo, cierpienie, powrót)...',
+      chips: ['Zbawienie', 'Modlitwa', 'Szabat', 'Miłość', 'Cierpienie', 'Powrót Chrystusa', 'Przebaczenie', 'Duch Święty']
     }
   };
 
@@ -457,7 +464,7 @@
     if (!skipAutoRun) {
       if (mode === 'alpha') {
         renderAlphaLetter('s');
-      } else if (mode === 'entity') {
+      } else if (mode === 'entity' || mode === 'topic') {
         runConcordanceSearch();
       } else if (qInput && qInput.value.trim()) {
         runConcordanceSearch();
@@ -834,6 +841,10 @@
       var activeLtrBtn = document.querySelector('[data-alpha-letter][aria-pressed="true"]');
       var ltr = activeLtrBtn ? activeLtrBtn.getAttribute('data-alpha-letter') : (qRaw ? getPlShardKey(qRaw) : 's');
       return renderAlphaLetter(ltr);
+    }
+
+    if (mode === 'topic' && window.__bccStudiumStage2 && typeof window.__bccStudiumStage2.runTopicConcordance === 'function') {
+      return window.__bccStudiumStage2.runTopicConcordance(qRaw);
     }
 
     if (mode === 'entity') {
@@ -1822,9 +1833,60 @@
     try {
       state.meta = await fetchJson('/data/bcc-study/meta.json');
       (state.meta.books || []).forEach(function (b) { state.booksById[b.id] = b; });
+      window.__bccStudiumCore = {
+        state: state,
+        fetchJson: fetchJson,
+        getTextPack: getTextPack,
+        getEntities: getEntities,
+        escapeHtml: escapeHtml,
+        foldPolish: foldPolish,
+        formatNumber: formatNumber,
+        verseUrl: verseUrl,
+        verseLabel: verseLabel,
+        activateTab: activateTab,
+        syncChapterSelect: syncChapterSelect,
+        openStrongInConcordance: function (code) {
+          var qEl = document.getElementById('stConcQuery');
+          if (qEl) qEl.value = code;
+          setConcordanceMode('strong', true);
+          activateTab('konkordancja');
+          runConcordanceSearch();
+        },
+        openBookInCompare: function (bookId) {
+          state.cmpBook = bookId;
+          state.cmpChapter = 1;
+          var sel = document.getElementById('stCmpBook');
+          if (sel) sel.value = bookId;
+          syncChapterSelect('stCmpChapter', bookId, 1);
+          activateTab('porownywarka');
+        },
+        openBookInConcordance: function (bookId) {
+          var bSel = document.getElementById('stConcBook');
+          if (bSel) bSel.value = bookId;
+          setConcordanceMode('word', true);
+          activateTab('konkordancja');
+        },
+        openEntityInConcordance: function (namePl) {
+          var qEl = document.getElementById('stConcQuery');
+          if (qEl) qEl.value = namePl;
+          setConcordanceMode('entity', true);
+          activateTab('konkordancja');
+          runConcordanceSearch();
+        },
+        openVerseInInterlinear: function (bookId, ch, v) {
+          state.ilBook = bookId;
+          state.ilChapter = ch;
+          state.ilVerse = v;
+          var sel = document.getElementById('stIlBook');
+          if (sel) sel.value = bookId;
+          syncChapterSelect('stIlChapter', bookId, ch);
+          activateTab('slowo-po-slowie');
+        }
+      };
       renderOverview();
       populateBookSelects();
       applyRouteFromUrl();
+      try { window.dispatchEvent(new CustomEvent('bcc:studium-ready')); } catch (_) {}
     } catch (err) {
       var s = document.getElementById('stConcStatus');
       if (s) s.textContent = 'Nie udało się zainicjować Centrum Studiowania: ' + err.message;

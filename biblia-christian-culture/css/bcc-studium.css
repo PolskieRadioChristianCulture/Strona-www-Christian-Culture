@@ -940,6 +940,132 @@ html[data-theme="night"] {
 }
 
 /* Clean A4 Print Layout */
+/* Etap 2: Słownik, Encyklopedia 66 Ksiąg, Synopsa 4 Ewangelii i Zestawienia */
+.st-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.st-subtab {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--st-border);
+  background: var(--st-card-soft);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.st-subtab[aria-pressed="true"] {
+  background: var(--st-accent-strong);
+  border-color: var(--st-accent-strong);
+  color: #FFFFFF;
+}
+
+.st-dict-card {
+  background: var(--st-card);
+  border: 1px solid var(--st-border);
+  border-radius: 10px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.st-dict-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.st-dict-term {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.st-ref-preview-box {
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--st-accent);
+  background: var(--paper);
+  border-radius: 0 8px 8px 0;
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.st-synopsis-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.st-gospel-col {
+  background: var(--paper);
+  border: 1px solid var(--st-border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.st-gospel-col-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid var(--st-border);
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--st-accent-strong);
+}
+
+.st-gospel-col-text {
+  font-family: var(--serif);
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.st-proph-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.st-proph-col {
+  background: var(--paper);
+  border: 1px solid var(--st-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.st-book-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 8px;
+  font-size: 13px;
+  background: var(--st-card-soft);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+@media (max-width: 760px) {
+  .st-proph-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media print {
   .st-header,
   .st-tabs-bar,

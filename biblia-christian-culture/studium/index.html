@@ -37,9 +37,10 @@
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261227_s1" />
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc-studium.css?v=20261227_s1" />
-  <script defer src="/biblia-christian-culture/js/bcc-studium.js?v=20261227_s1"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261227_s2" />
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc-studium.css?v=20261227_s2" />
+  <script defer src="/biblia-christian-culture/js/bcc-studium.js?v=20261227_s2"></script>
+  <script defer src="/biblia-christian-culture/js/bcc-studium-stage2.js?v=20261227_s2"></script>
 </head>
 <body class="bcc-studium-page">
   <a class="skip-link" href="#main-content">Przejdź do narzędzi studium</a>
@@ -65,7 +66,7 @@
 
   <main id="main-content" class="st-main">
     <section class="st-hero">
-      <div class="st-eyebrow">Centrum Studiowania Biblii · Etap 1 (Fundament)</div>
+      <div class="st-eyebrow">Centrum Studiowania Biblii · Etap 1 + Etap 2 (Fundament i Wiedza)</div>
       <h1>Narzędzia głębokiej lektury Pisma Świętego</h1>
       <p class="st-hero-lead">
         Kompletny kanon 66 ksiąg z przejrzystym rozdziałem na tekst natchniony, analizę językową, kontekst odsyłaczy oraz Twoje prywatne notatki. Bezpłatnie, szybko i w oparciu o sprawdzone źródła otwarte.
@@ -92,9 +93,11 @@
 
     <nav class="st-tabs-bar" role="tablist" aria-label="Moduły Centrum Studiowania">
       <button type="button" class="st-tab" role="tab" id="stTabPrzeglad" aria-selected="true" aria-controls="panel-przeglad" data-st-tab="przeglad">Przegląd &amp; 5 Poziomów</button>
-      <button type="button" class="st-tab" role="tab" id="stTabKonkordancja" aria-selected="false" aria-controls="panel-konkordancja" data-st-tab="konkordancja">Konkordancja (8 typów)</button>
+      <button type="button" class="st-tab" role="tab" id="stTabKonkordancja" aria-selected="false" aria-controls="panel-konkordancja" data-st-tab="konkordancja">Konkordancja (9 typów)</button>
       <button type="button" class="st-tab" role="tab" id="stTabPorownywarka" aria-selected="false" aria-controls="panel-porownywarka" data-st-tab="porownywarka">Porównywarka BCC ↔ UBG</button>
       <button type="button" class="st-tab" role="tab" id="stTabSlowo" aria-selected="false" aria-controls="panel-slowo-po-slowie" data-st-tab="slowo-po-slowie">Słowo po Słowie</button>
+      <button type="button" class="st-tab" role="tab" id="stTabSlownik" aria-selected="false" aria-controls="panel-slownik" data-st-tab="slownik">Słownik &amp; 66 Ksiąg</button>
+      <button type="button" class="st-tab" role="tab" id="stTabSynopsa" aria-selected="false" aria-controls="panel-synopsa" data-st-tab="synopsa">Synopsa &amp; Zestawienia</button>
       <button type="button" class="st-tab" role="tab" id="stTabMoje" aria-selected="false" aria-controls="panel-moje-studium" data-st-tab="moje-studium">Moje Studium 2.0</button>
     </nav>
 
@@ -147,9 +150,13 @@
         <p style="color:var(--muted);margin-top:0;">W samym czytniku każdego rozdziału BCC (np. <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a> lub <a href="/biblia-christian-culture/1-mojzeszowa/1/">Księga Rodzaju 1</a>) działają już na żądanie przyciski <strong>Porównaj (UBG)</strong>, <strong>Odsyłacze (344 799)</strong>, <strong>Słowo po słowie</strong> oraz <strong>5 kolorów podkreśleń</strong> — bez obciążania zwykłego czytania.</p>
         <div class="st-grid-3">
           <div class="st-feature-card">
-            <span class="st-stage-badge is-next">Planowane · Etap 2</span>
+            <span class="st-stage-badge">Aktywne · Etap 2</span>
             <h3>Aparat referencyjny (Wiedza)</h3>
-            <p>Słownik Biblijny CC, Encyklopedia postaci i miejsc, Konkordancja tematyczna/topiki oraz Synopsa Ewangelii i Harmonogram Proroctw.</p>
+            <p>Słownik Biblijny CC (60 haseł), Wprowadzenia do wszystkich 66 ksiąg kanonu, Konkordancja tematyczna (24 wielkie tematy ST/NT) oraz Synopsa 4 Ewangelii i Zestawienia Proroctw.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="bcc-btn bcc-btn-primary" data-jump-tab="slownik">Słownik &amp; 66 Ksiąg →</button>
+              <button type="button" class="bcc-btn" data-jump-tab="synopsa">Synopsa 4 Ewangelii →</button>
+            </div>
           </div>
           <div class="st-feature-card">
             <span class="st-stage-badge is-next">Planowane · Etap 3</span>
@@ -184,6 +191,7 @@
           <button type="button" class="st-mode-pill" data-conc-mode="lemma" aria-pressed="false">6. Lematyczna</button>
           <button type="button" class="st-mode-pill" data-conc-mode="phrase" aria-pressed="false">7. Frazeologiczna</button>
           <button type="button" class="st-mode-pill" data-conc-mode="entity" aria-pressed="false">8. Imion i miejsc</button>
+          <button type="button" class="st-mode-pill" data-conc-mode="topic" aria-pressed="false">9. Tematyczna (Topiki)</button>
         </div>
 
         <form id="stConcForm" class="st-search-row">
@@ -319,6 +327,55 @@
         <div id="stIlStatus" class="bcc-status-msg" role="status" aria-live="polite" style="margin-bottom:10px;"></div>
         <div id="stIlArticleBanner" hidden></div>
         <div id="stIlWorkspace"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 6: SŁOWNIK BIBLIJNY & ENCYKLOPEDIA 66 KSIĄG (ETAP 2) -->
+    <section class="st-panel" id="panel-slownik" role="tabpanel" aria-labelledby="stTabSlownik" hidden>
+      <div class="bcc-provenance-bar">
+        <span class="bcc-prov-pill is-ctx">Poziom 3 · Aparat referencyjny (Słownik i Encyklopedia 66 ksiąg)</span>
+        <span class="bcc-prov-pill is-source">Wszystkie cytaty zweryfikowane 1:1 w BCC PL</span>
+        <span class="bcc-prov-meta">Etap 2 · Wiedza</span>
+      </div>
+      <div class="st-card">
+        <h2>Słownik Biblijny &amp; Encyklopedia 66 Ksiąg</h2>
+        <div class="st-subtabs" role="group" aria-label="Widok słownika i encyklopedii">
+          <button type="button" class="st-subtab" data-ref-subtab="dict" aria-pressed="true">Słownik Biblijny (60 haseł)</button>
+          <button type="button" class="st-subtab" data-ref-subtab="books" aria-pressed="false">Wprowadzenia do 66 Ksiąg</button>
+          <button type="button" class="st-subtab" data-ref-subtab="people" aria-pressed="false">Encyklopedia Postaci i Miejsc (53)</button>
+        </div>
+        <div class="st-filters-row" id="stRefFilterBar">
+          <label for="stRefSearch" class="bcc-sr-only">Szukaj w słowniku lub encyklopedii</label>
+          <input type="search" id="stRefSearch" class="st-input st-search-input" placeholder="Szukaj pojęcia, księgi, autora lub postaci (np. Przymierze, Szabat, Izajasz)..." autocomplete="off" />
+          <select id="stRefCatSelect" class="st-select" aria-label="Kategoria"></select>
+        </div>
+        <div id="stRefStatus" class="bcc-status-msg" role="status" aria-live="polite" style="margin-bottom:10px;"></div>
+        <div id="stRefContent" class="st-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 7: SYNOPSA 4 EWANGELII & ZESTAWIENIA (ETAP 2) -->
+    <section class="st-panel" id="panel-synopsa" role="tabpanel" aria-labelledby="stTabSynopsa" hidden>
+      <div class="bcc-provenance-bar">
+        <span class="bcc-prov-pill is-ctx">Poziom 3 · Synopsa 4 Ewangelii i Zestawienia</span>
+        <span class="bcc-prov-pill is-source">Równoległe kolumny ładowane wprost z tekstu BCC PL</span>
+        <span class="bcc-prov-meta">Etap 2 · Wiedza</span>
+      </div>
+      <div class="st-card">
+        <h2>Synopsa 4 Ewangelii &amp; Zestawienia Biblijne</h2>
+        <div class="st-subtabs" role="group" aria-label="Wybór zestawienia">
+          <button type="button" class="st-subtab" data-syn-subtab="gospels" aria-pressed="true">Synopsa 4 Ewangelii (23)</button>
+          <button type="button" class="st-subtab" data-syn-subtab="prophecies" aria-pressed="false">Proroctwa Mesjańskie ST → NT (20)</button>
+          <button type="button" class="st-subtab" data-syn-subtab="miracles" aria-pressed="false">Cuda i Przypowieści (18)</button>
+          <button type="button" class="st-subtab" data-syn-subtab="covenants" aria-pressed="false">Przymierza Boże (6)</button>
+        </div>
+        <div class="st-filters-row">
+          <label for="stSynSearch" class="bcc-sr-only">Filtruj zestawienie</label>
+          <input type="search" id="stSynSearch" class="st-input st-search-input" placeholder="Filtruj (np. Chrzest, Betlejem, Burza, Syn Marnotrawny, Nowe Przymierze)..." autocomplete="off" />
+          <select id="stSynFilter" class="st-select" aria-label="Filtr kategorii"></select>
+        </div>
+        <div id="stSynStatus" class="bcc-status-msg" role="status" aria-live="polite" style="margin-bottom:10px;"></div>
+        <div id="stSynContent" class="st-hit-list"></div>
       </div>
     </section>
 
