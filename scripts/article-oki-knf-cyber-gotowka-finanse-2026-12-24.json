@@ -1,0 +1,124 @@
+{
+  "portal": "finanse",
+  "type": "ANALIZA",
+  "title": "Fałszywe reklamy OKI, bufor KNF na cyberbezpieczeństwo i domowa rezerwa gotówki: jak chronić pieniądze przed 1 stycznia 2027 r.?",
+  "slug": "falszywe-reklamy-oki-bufor-knf-cyberbezpieczenstwo-gotowka-2027",
+  "author": "Cezary Rogowski",
+  "date": "2026-12-24",
+  "lead": "Dnia 22 grudnia 2026 roku Ministerstwo Finansów ostrzegło przed fałszywymi reklamami i stronami phishingowymi podszywającymi się pod Osobiste Konta Inwestycyjne (OKI), które ruszają dopiero 1 stycznia 2027 roku. Równolegle 16 grudnia Komisja Nadzoru Finansowego zobowiązała banki do zabezpieczenia co najmniej 10 procent zysku netto za 2026 rok na cyberbezpieczeństwo, a przewodniczący KNF Jacek Jastrzębski zarekomendował w grudniowych wystąpieniach utrzymywanie niewielkiego, trzydniowego zapasu gotówki jako elementu codziennej higieny finansowej. Poniższa analiza ściśle oddziela twarde fakty z dokumentów instytucji publicznych od osobnego komentarza teologicznego w świetle Uwspółcześnionej Biblii Gdańskiej (UBG).",
+  "sections": [
+    {
+      "heading": "1. OSTRZEŻENIE MINISTERSTWA FINANSÓW Z 22 GRUDNIA: NA CZYM POLEGAJĄ FAŁSZYWE OFERTY OKI?",
+      "paragraphs": [
+        "W oficjalnym komunikacie opublikowanym 22 grudnia 2026 roku w serwisie rządowym Ministerstwo Finansów przestrzegło obywateli przed fałszywymi reklamami, stronami internetowymi oraz wiadomościami wykorzystującymi nazwę Osobistych Kont Inwestycyjnych (OKI). Resort jednoznacznie przypomniał, że OKI będą dostępne dopiero od 1 stycznia 2027 roku, dlatego wszelkie przedświąteczne propozycje „wcześniejszego” lub „promocyjnego” uruchomienia takiego rachunku stanowią próbę wyłudzenia danych osobowych albo pieniędzy. Według komunikatu Osobiste Konto Inwestycyjne będzie można otworzyć wyłącznie w uprawnionych instytucjach finansowych podlegających nadzorowi Komisji Nadzoru Finansowego (KNF), czyli w bankach krajowych, domach maklerskich, funduszach inwestycyjnych, zakładach ubezpieczeń oraz dobrowolnych funduszach emerytalnych.",
+        "Jedynym wiarygodnym miejscem publikującym oficjalne zasady działania nowego instrumentu jest rządowa strona oki.gov.pl (prowadząca do serwisu Ministerstwa Finansów pod adresem gov.pl/web/finanse/oki). Z dokumentacji resortu wynika, że korzystanie z OKI jest dobrowolne i elastyczne: środki można wpłacać oraz wypłacać w dowolnym momencie, a zyski z inwestycji, odsetki i dywidendy na tym koncie nie podlegają 19-procentowemu podatkowi od zysków kapitałowych (tzw. podatkowi Belki). W miejsce podatku Belki wprowadzono podatek od wartości aktywów z ustawowymi limitami zwolnienia: dla aktywów oszczędnościowych (takich jak lokaty złotowe czy skarbowe obligacje oszczędnościowe) zwolnienie obejmuje średnią roczną wartość do 25 tys. zł, natomiast łączny limit zwolnienia ze wszystkich posiadanych OKI (oszczędnościowych i inwestycyjnych razem) wynosi 100 tys. zł w roku podatkowym.",
+        "Ministerstwo Finansów w osobnej sekcji dotyczącej ryzyk wyraźnie zastrzega jednak, że OKI nie jest odrębnym produktem bez ryzyka i nie daje gwarancji zysku. Podstawą opodatkowania podatkiem od wartości aktywów jest średnia wartość aktywów zgromadzonych na rachunku, a nie osiągnięty wynik finansowy, co oznacza, że po przekroczeniu limitów zwolnienia obowiązek podatkowy może powstać także w sytuacji, gdy inwestycja przyniosła stratę. Wszystkie podejrzane reklamy, linki SMS i fałszywe witryny inwestycyjne można zgłaszać bezpośrednio zespołowi CERT Polska poprzez formularz incydent.cert.pl lub sprawdzać na Liście Ostrzeżeń (cert.pl/lista-ostrzezen), a zespół CSIRT KNF opisuje schematy działania sprawców w publikacji „Przeciwdziałanie fałszywym inwestycjom. Wyniki działań operacyjnych w latach 2021–2026”."
+      ]
+    },
+    {
+      "heading": "2. STANOWISKO KNF Z 16 GRUDNIA I APEL O GOTÓWKĘ: CO OZNACZA BUFOR CYBERBEZPIECZEŃSTWA?",
+      "paragraphs": [
+        "Drugim filarem grudniowych ostrzeżeń jest przyjęte jednogłośnie 16 grudnia 2026 roku „Stanowisko KNF ws. polityki dywidendowej w 2027 roku”. Komisja Nadzoru Finansowego wskazała w nim wprost, że przyspieszony rozwój zaawansowanych modeli sztucznej inteligencji istotnie zmienia profil ryzyka teleinformatycznego (ICT) na rynku finansowym, zwiększając skalę, szybkość oraz stopień zaawansowania cyberataków. W odpowiedzi na ten trend KNF dopuściła wprawdzie wypłatę przez spełniające kryteria kapitałowe banki komercyjne do 90 procent zysku z 2026 roku (po zastosowaniu wymogów BION, wskaźnika dźwigni powyżej 5 procent, buforów CET1, T1 i TCR oraz korekt walutowych i za kredyty niepracujące NPL powyżej 5 procent), ale postawiła twardy warunek cyfrowy.",
+        "Zarówno banki komercyjne, jak i banki spółdzielcze oraz zrzeszające mają zapewnić bufor na inwestycje w cyberbezpieczeństwo, wzmocnienie odporności cyfrowej i zabezpieczenie środków klientów w wysokości co najmniej 10 procent zysku netto za 2026 rok. Komisja oczekuje przy tym, że instytucje finansowe będą w stanie szczegółowo uzasadnić adekwatność planowanych na 2027 rok nakładów na bezpieczeństwo IT oraz uwzględnić rosnącą liczbę incydentów ICT w swojej strategii obronnej. Analogiczny wymóg uwzględniania ryzyk cybernetycznych i odpowiednich buforów objął także zakłady ubezpieczeń i reasekuracji.",
+        "Zbieżną diagnozę przedstawił Narodowy Bank Polski w grudniowej edycji „Raportu o stabilności systemu finansowego” (10 grudnia 2026 r.): polski system bankowy pozostaje stabilny i odporny, ale ogólna ocena ryzyka systemowego uległa pogorszeniu właśnie przez narastanie zagrożeń ICT i rozwój AI. W tym kontekście przewodniczący KNF Jacek Jastrzębski w grudniowych wypowiedziach dla polskich mediów zwrócił uwagę, że czas od wykrycia podatności do ataku skrócił się z tygodni do minut, dlatego banki mogą częściej stosować krótkotrwałe, prewencyjne wyłączenia wybranych usług cyfrowych, aby chronić dane i pieniądze klientów. Jako praktyczny element „codziennej higieny” przedstawiciele UKNF zasugerowali utrzymywanie w domu niewielkiej rezerwy gotówki wystarczającej na około trzy dni bieżących wydatków (orientacyjnie około 500 zł na osobę w mniejszych nominałach) — podkreślając zarazem, że środki na rachunkach bankowych są bezpieczne."
+      ]
+    },
+    {
+      "heading": "3. GRANICE ANALIZY EKONOMICZNEJ: CZEGO KOMUNIKATY NADZORU NIE MÓWIĄ?",
+      "paragraphs": [
+        "Rzetelna analiza wymaga wyraźnego oddzielenia faktycznych komunikatów nadzorczych od medialnego szumu i panicznych interpretacji. Ani stanowisko KNF z 16 grudnia, ani grudniowy raport NBP nie sygnalizują kryzysu wypłacalności polskich banków ani zagrożenia utratą depozytów. Przeciwnie: możliwość wypłaty do 90 procent zysku przy zachowaniu wysokich wskaźników kapitałowych oraz 10-procentowego bufora na cyberbezpieczeństwo świadczy o silnej bazie kapitałowej sektora, a rekomendacja posiadania trzydniowej gotówki ma charakter wyłącznie technicznego zabezpieczenia na wypadek przejściowej niedostępności kart lub bankowości mobilnej.",
+        "Jednocześnie warto dostrzec dwie granice samych instytucjonalnych zabezpieczeń. Po pierwsze, żaden system nadzorczy ani filtr antyphishingowy nie zastąpi czujności samego obywatela w chwili, gdy w mediach społecznościowych wyświetla mu się reklama obiecująca szybki zysk pod znaną nazwą „OKI” albo pod fałszywym logotypem banku. Po drugie, w świetle Podręcznika Redakcyjnego EkoCC należy stanowczo odrzucić sensacyjne teorie łączące grudniowe zalecenia dotyczące gotówki, płatności cyfrowych czy nowego produktu OKI z bezpośrednim wypełnianiem proroctwa o znamieniu bestii z 13. rozdziału Księgi Objawienia — jest to nadużycie tekstu biblijnego pozbawione podstaw egzegetycznych. W tym miejscu kończymy sprawozdanie z dokumentów finansowych i przechodzimy do odrębnego komentarza biblijno-teologicznego."
+      ]
+    },
+    {
+      "heading": "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: ROZTROPNOŚĆ BEZ PANIKI W ŚWIETLE BIBLII (UBG)",
+      "paragraphs": [
+        "Przechodząc do wyraźnie oddzielonej refleksji teologicznej zakotwiczonej w zasadzie Sola Scriptura (2 Tm 3:16–17) oraz w 28 Zasadach Wiary Kościoła Bożego (Zasada 1 — Pismo Święte, Zasada 10 — zbawienie z łaski przez wiarę, Zasada 21 — szafarstwo, Zasada 22 — chrześcijańskie życie), spójrzmy na grudniowe ostrzeżenia przez pryzmat biblijnej mądrości. Pismo Święte nie zajmuje się konstrukcją podatku od wartości aktywów ani architekturą serwerów bankowych, ale bardzo precyzyjnie opisuje dwa zagrożenia ludzkiego serca, na których żeruje niemal każde oszustwo finansowe: bezkrytczną łatwowierność i gorączkowy pośpiech.",
+        "Księga Przysłów 14:15 w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) stawia krótką, trafną diagnozę epoki klikalnych reklam: „Prosty wierzy każdemu słowu, a roztropny zważa na swoje kroki”. Chrześcijanin nie jest powołany do naiwności ani do ulegania presji czasu typu „załóż konto dzisiaj przed innymi”. Kilka rozdziałów dalej czytamy zasadę odpowiedzialnego przewidywania: „Roztropny dostrzega zło i ukrywa się, ale prości idą dalej i ponoszą karę” (Prz 22:3 UBG). Hebrajskie słowo עָרוּם (arum, Strong H6175) oznacza osobę rozważną i przewidującą, która rozpoznaje pułapkę, zanim postawi krok.",
+        "Biblia równie mocno przestrzega przed pokusą szybkiego, bezwysiłkowego wzbogacenia się, na której budowane są kampanie fałszywych platform inwestycyjnych. W Księdze Przysłów 21:5 (UBG) zapisano: „Myśli pracowitego przynoszą pewny dostatek, a każdego spieszącego się – niedostatek”, a w Księdze Przysłów 13:11 (UBG) dodano: „Łatwo zdobyte bogactwo zmniejsza się, a kto je gromadzi swą ręką, pomnaża je”. Z biblijnego punktu widzenia spokojne sprawdzanie oficjalnych źródeł, powściągliwość wobec obietnic ponadprzeciętnego zysku oraz przygotowanie rozsądnej rezerwy na kilkudniową awarię nie są brakiem wiary — są wypełnieniem mądrego szafarstwa."
+      ]
+    },
+    {
+      "heading": "5. OBLICZYĆ KOSZTY I NIE POKŁADAĆ NADZIEI W NIEPEWNYM BOGACTWIE (ŁK 14:28; 1 TM 6:17; EF 2:8–10 UBG)",
+      "paragraphs": [
+        "Pan Jezus Chrystus w przypowieści zapisanej w Ewangelii Łukasza 14:28 (UBG) odwołał się wprost do elementarnej kalkulacji ekonomicznej jako obrazu życiowej odpowiedzialności: „Bo któż z was, chcąc zbudować wieżę, najpierw nie usiądzie i nie obliczy wydatków, czy mu wystarczy na ukończenie?”. Grecki rzeczownik δαπάνη (dapanē, Strong G1160) oznacza konkretny koszt, nakład i cenę przedsięwzięcia. Zanim ktoś przeniesie oszczędności do nowego instrumentu inwestycyjnego — także legalnego OKI po 1 stycznia 2027 roku — ma obowiązek policzyć koszty, zrozumieć zasady opodatkowania nawet przy ewentualnej stracie oraz ocenić własną odporność psychiczną na wahania rynku. Tę samą trzeźwość umysłu Jezus połączył z moralną czystością w Ewangelii Mateusza 10:16 (UBG): „Oto ja was posyłam jak owce między wilki. Bądźcie więc roztropni jak węże i niewinni jak gołębice” (gr. φρόνιμος phronimos, Strong G5429).",
+        "Jednocześnie Nowy Testament uwalnia serce od gorączki chciwości i od lęku o przyszłość, kierując uwagę na właściwe źródło bezpieczeństwa. Apostoł Paweł w Pierwszym Liście do Tymoteusza 6:9–10 (UBG) ostrzega przed sidłem pogoni za szybkim zyskiem, nazywając miłość do pieniędzy (gr. φιλαργυρία philarguria, Strong G5365) korzeniem wszelkiego zła, a w wersecie 17 dodaje fundamentalną perspektywę: „Bogaczom tego świata nakazuj, aby się nie wynosili i nie pokładali nadziei w niepewnym bogactwie, lecz w Bogu żywym, który nam wszystkiego obficie udziela, abyśmy z tego korzystali” (1 Tm 6:17 UBG).",
+        "Ważne jest też zachowanie ewangelicznej równowagi między łaską a odpowiedzialnością. Dobre zarządzanie domowym budżetem, czujność wobec phishingu i posiadanie kilkuset złotych gotówki na trzy dni nie czynią nikogo sprawiedliwym przed Bogiem i nie są warunkiem Jego przychylności.",
+        "Zbawienie pozostaje darmowym darem Chrystusa: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił. Jesteśmy bowiem jego dziełem, stworzeni w Chrystusie Jezusie do dobrych uczynków, które Bóg wcześniej przygotował, abyśmy w nich postępowali” (Ef 2:8–10 UBG; gr. χάρις charis, Strong G5485; πίστις pistis, Strong G4102). Z pokoju płynącego z łaski rodzi się spokojne, uporządkowane gospodarowanie tym, co Bóg nam powierzył."
+      ]
+    },
+    {
+      "heading": "6. SIEDEM KROKÓW BEZPIECZEŃSTWA FINANSOWEGO PRZED 1 STYCZNIA 2027 ROKU",
+      "paragraphs": [
+        "Jak przełożyć grudniowe komunikaty Ministerstwa Finansów, KNF i NBP oraz biblijną zasadę roztropności na konkretne działania w polskich domach między świętami a Nowym Rokiem? Poniższa lista siedmiu prostych kroków pomaga uniknąć oszustw i spokojnie przygotować domowy budżet na pierwsze dni 2027 roku:",
+        "1. Ignoruj wszelkie reklamy obiecujące „wcześniejszy dostęp” do OKI przed 1 stycznia 2027 roku i nie podawaj swoich danych w formularzach z mediów społecznościowych. Zasady programu sprawdzaj wyłącznie na rządowej stronie oki.gov.pl (gov.pl/web/finanse/oki).",
+        "2. Przed założeniem jakiegokolwiek konta inwestycyjnego w nowym roku zweryfikuj instytucję na liście podmiotów nadzorowanych przez KNF (knf.gov.pl) oraz upewnij się, że nie widnieje na Liście Ostrzeżeń Publicznych KNF ani na Liście Ostrzeżeń CERT Polska (cert.pl/lista-ostrzezen).",
+        "3. Włącz w swojej bankowości i poczcie dwuetapowe uwierzytelnianie (2FA), nie instaluj żadnych programów do zdalnego pulpitu na prośbę telefonicznych „doradców” i podejrzane linki zgłaszaj na incydent.cert.pl.",
+        "4. Zabezpiecz w domu spokojną, techniczną rezerwę gotówki wystarczającą na około trzy dni podstawowych zakupów i leków (orientacyjnie równowartość ok. 500 zł na dorosłego domownika w mniejszych nominałach, zgodnie z grudniową sugestią nadzoru) — bez wycofywania oszczędności z kont i bez siania paniki.",
+        "5. Jeśli rozważasz legalne OKI po 1 stycznia 2027 roku, najpierw policz koszty i zapoznaj się z zasadami podatku od wartości aktywów na gov.pl, pamiętając, że zwolnienie obejmuje średnią roczną wartość do 100 tys. zł (w tym do 25 tys. zł w części oszczędnościowej), a inwestycje zawsze wiążą się z ryzykiem rynkowym.",
+        "6. Wykorzystaj świąteczne spotkania rodzinne, aby spokojnie uprzedzić starszych rodziców i dziadków przed telefonami rzekomych pracowników banków oraz przed reklamami „rządowych inwestycji” z wykorzystaniem wizerunków znanych osób (deepfake). Krótka rozmowa i wspólne zapisanie oficjalnego numeru infolinii banku chronią seniorów skuteczniej niż późniejsze ostrzeżenia.",
+        "7. Zapisz w domowym notesie awaryjną procedurę zastrzegania kart i dokumentów (w Polsce m.in. numer Zastrzegam.pl oraz infolinia własnego banku), oddzielając fakty od emocji. Niniejszy artykuł ma charakter wyłącznie informacyjno-edukacyjny i nie stanowi porady inwestycyjnej, podatkowej ani prawnej; w razie wątpliwości lub incydentu skontaktuj się ze swoim bankiem, doradcą finansowym lub Policją."
+      ]
+    }
+  ],
+  "conclusion": "Jak więc chronić pieniądze przed 1 stycznia 2027 roku w świetle ostrzeżeń o fałszywych reklamach OKI, bufora KNF na cyberbezpieczeństwo i zalecenia domowej rezerwy gotówki? Fakty z komunikatów Ministerstwa Finansów (22 grudnia 2026 r.), stanowiska KNF (16 grudnia 2026 r.) i raportu NBP (10 grudnia 2026 r.) pokazują spójny obraz: polski sektor bankowy jest stabilny i wzmacnia obronę cyfrową obowiązkowym 10-procentowym buforem z zysku na cyberbezpieczeństwo, ale gwałtowny rozwój zagrożeń wspieranych przez AI wymaga czujności po stronie każdego obywatela — weryfikacji instytucji w KNF, korzystania wyłącznie z oficjalnego źródła oki.gov.pl po starcie programu 1 stycznia oraz utrzymywania spokojnej, trzydniowej rezerwy gotówki na wypadek prewencyjnych przerw technicznych. W świetle Pisma Świętego w przekładzie UBG ta praktyczna przezorność jest wyrazem roztropności bez lęku (Prz 14:15; Prz 22:3; Łk 14:28), zakotwiczonej nie w kulcie pieniądza, lecz w pokoju i zaufaniu żywemu Bogu przez łaskę Jezusa Chrystusa (1 Tm 6:17; Ef 2:8–10).",
+  "cta": "Otwórz bezpłatny moduł MojaBiblia CC na PolskieRadio.cc (https://polskieradio.cc/mojabiblia) i przeczytaj w przekładzie UBG 22. rozdział Księgi Przysłów, 14. rozdział Ewangelii Łukasza oraz 6. rozdział Pierwszego Listu do Tymoteusza. Sprawdź także pozostałe analizy w dziale CCN Finanse (https://polskieradio.cc/finanse) i podziel się tym ostrzeżeniem z bliskimi na Tablicy LUMINA (https://polskieradio.cc/tablica), szczególnie przed startem OKI 1 stycznia 2027 roku. Możesz zakończyć lekturę krótką modlitwą:\n\n„Panie Boże, Ty jesteś dawcą wszelkiej mądrości i pokoju, który przewyższa ludzki lęk. Daj nam trzeźwy umysł i roztropność wobec pokus szybkiego zysku oraz fałszywych obietnic, naucz nas uczciwie i odpowiedzialnie gospodarować powierzonymi środkami i strzeż naszych domów przed oszustwem. Niech nasza nadzieja nigdy nie opiera się na niepewnym bogactwie, lecz na Twojej wierności i łasce w Jezusie Chrystusie. Amen.”\n\n[Status redakcyjny: DO AUTORYZACJI AUTORA I AKCEPTACJI WYDAWCY — Prezes Christian Culture — Cezary Rogowski (Bramka bezpieczeństwa T4). Dział: CCN Finanse. Kanoniczny URL do potwierdzenia: https://polskieradio.cc/finanse/falszywe-reklamy-oki-bufor-knf-cyberbezpieczenstwo-gotowka-2027]",
+  "tags": [
+    "@CezaryRogowski",
+    "@ChristianCulture",
+    "@MojaBiblia",
+    "@Lumina",
+    "@CCNNews",
+    "#CCNFinanse",
+    "#OKI2027",
+    "#KNF",
+    "#Cyberbezpieczenstwo",
+    "#RezerwaGotowki",
+    "#BibliaUBG",
+    "#FinansePoBozemu"
+  ],
+  "sources": [
+    {
+      "name": "Ministerstwo Finansów (gov.pl, 22.12.2026) — „Uwaga na fałszywe reklamy wykorzystujące nazwę Osobistych Kont Inwestycyjnych (OKI)” oraz zasady, limity podatkowe i ryzyka OKI (oki.gov.pl)",
+      "url": "https://www.gov.pl/web/finanse/uwaga-na-falszywe-reklamy-wykorzystujace-nazwe-osobistych-kont-inwestycyjnych-oki"
+    },
+    {
+      "name": "Ministerstwo Finansów (gov.pl, 2026) — „Zwolnienie z podatku na OKI” oraz „Ryzyka związane z inwestowaniem w aktywa gromadzone w ramach OKI”",
+      "url": "https://www.gov.pl/web/finanse/zwolnienie-z-podatku-na-oki"
+    },
+    {
+      "name": "Komisja Nadzoru Finansowego (KNF, 16.12.2026) — „Stanowisko KNF ws. polityki dywidendowej w 2027 roku” (komunikat + dokument PDF 10 str.: bufor min. 10% zysku netto za 2026 r. na cyberbezpieczeństwo, limit wypłaty do 90%, ryzyko ICT i AI)",
+      "url": "https://www.knf.gov.pl/komunikacja/komunikaty?articleId=101234&p_id=18"
+    },
+    {
+      "name": "Komisja Nadzoru Finansowego (KNF, PDF 16.12.2026) — Pełny tekst „Stanowiska KNF dot. polityki dywidendowej w 2027 r.” oraz publikacja CSIRT KNF „Przeciwdziałanie fałszywym inwestycjom 2021–2026”",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Stanowisko_KNF_dot_polityki_dywidendowej_w_2027_101233.pdf"
+    },
+    {
+      "name": "CERT Polska / NASK — Zgłaszanie incydentów i fałszywych domen inwestycyjnych (incydent.cert.pl) oraz Lista Ostrzeżeń (cert.pl/lista-ostrzezen); Narodowy Bank Polski — „Raport o stabilności systemu finansowego” (10.12.2026)",
+      "url": "https://incydent.cert.pl/"
+    },
+    {
+      "name": "Uwspółcześniona Biblia Gdańska (UBG-2025) & Leksykon Stronga (MojaBiblia CC) — Prz 13:11; Prz 14:15; Prz 21:5; Prz 22:3 (H6175 arum); Łk 14:28 (G1160 dapanē); Mt 10:16 (G5429 phronimos); 1 Tm 6:9–10, 17 (G5365 philarguria); Ef 2:8–10 (G5485 charis, G4102 pistis)",
+      "url": "https://polskieradio.cc/mojabiblia"
+    }
+  ],
+  "scripture": "Przekład UBG (Uwspółcześniona Biblia Gdańska): Prz 13:11; Prz 14:15; Prz 21:5; Prz 22:3 (H6175 arum); Łk 14:28 (G1160 dapanē); Mt 10:16 (G5429 phronimos); 1 Tm 6:9–10, 17 (G5365 philarguria); Ef 2:8–10 (G5485 charis, G4102 pistis). Zgodność z 28 Zasadami Wiary Kościoła Bożego (Zasady 1, 10, 21, 22).",
+  "imagePath": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\images\\finanse\\art-oki-knf-cyberbezpieczenstwo-gotowka-2027.jpg",
+  "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia konkretnego wydarzenia dokumentalnego): Dębowy stół w ciepłym zimowym świetle z otwartym papierowym notesem budżetowym, piórem wiecznym, banknotami złotowymi obok skórzanego portfela, smartfonem z ikoną kłódki na wygaszonym ekranie oraz skórzaną Biblią w tle.",
+  "seo": {
+    "title": "Fałszywe reklamy OKI, bufor KNF i gotówka przed 2027 | CCN",
+    "description": "Ostrzeżenie MF ws. fałszywych reklam OKI (22.12.2026), bufor KNF 10% na cyberbezpieczeństwo i rezerwa gotówki. Fakty i analiza biblijna w przekładzie UBG.",
+    "keywords": [
+      "fałszywe reklamy OKI ostrzeżenie MF",
+      "Osobiste Konta Inwestycyjne 1 stycznia 2027",
+      "KNF bufor cyberbezpieczeństwo 10 procent",
+      "Jacek Jastrzębski gotówka 500 zł 3 dni",
+      "finanse chrześcijańskie Biblia UBG",
+      "bezpieczeństwo pieniędzy przed Nowym Rokiem",
+      "CERT Polska oszustwa inwestycyjne",
+      "Cezary Rogowski",
+      "CCN Finanse"
+    ]
+  }
+}

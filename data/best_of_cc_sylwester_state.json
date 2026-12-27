@@ -2,11 +2,11 @@
   "campaignId": "best-of-cc-sylwester-2026",
   "youtubeUrl": "https://youtu.be/vuLnz8S8ABU",
   "spotifyUrl": "https://distrokid.com/hyperfollow/christianculture/the-best-of-christian-culture",
-  "lastXPostAt": "2026-12-23T10:15:02.895Z",
-  "xCount": 7,
-  "xVariantIdx": 7,
-  "lastTablicaPostAt": "2026-12-21T10:15:02.625Z",
-  "tablicaCount": 6,
+  "lastXPostAt": "2026-12-26T10:15:02.961Z",
+  "xCount": 8,
+  "xVariantIdx": 8,
+  "lastTablicaPostAt": "2026-12-26T10:15:02.961Z",
+  "tablicaCount": 7,
   "waSentGroups": {
     "120363368533590919@g.us": {
       "lastSentIso": "2026-12-13T10:15:03.481Z",
@@ -29,8 +29,8 @@
       "groupName": "Cuda Każdego Dnia"
     },
     "120363233828426051@g.us": {
-      "lastSentIso": "2026-11-25T16:15:03.917Z",
-      "waveId": "wave-1-premiera",
+      "lastSentIso": "2026-12-26T10:15:02.961Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Pościliście więc... Ezch 8:23"
     },
     "120363398783435848@g.us": {
@@ -49,8 +49,8 @@
       "groupName": "W poszukiwaniu Jezusa"
     },
     "120363333834952828@g.us": {
-      "lastSentIso": "2026-11-26T16:15:05.076Z",
-      "waveId": "wave-1-premiera",
+      "lastSentIso": "2026-12-26T10:15:02.961Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Radio CC Christian Culture TV"
     },
     "120363217285508754@g.us": {
@@ -217,7 +217,7 @@
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "lastGift": "organizer",
   "organizerXCount": 2,
-  "organizerVariantIdx": 12,
+  "organizerVariantIdx": 13,
   "organizerTablicaCount": 1,
   "organizerWaSentGroups": {
     "120363217285508754@g.us": {
@@ -251,8 +251,8 @@
       "groupName": "Pościliście więc... Ezch 8:23"
     },
     "120363342346951058@g.us": {
-      "lastSentIso": "2026-12-09T10:15:02.785Z",
-      "waveId": "wave-3-duch-odwaga",
+      "lastSentIso": "2026-12-26T16:15:03.006Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "W poszukiwaniu Jezusa"
     },
     "120363333834952828@g.us": {
@@ -261,8 +261,8 @@
       "groupName": "Radio CC Christian Culture TV"
     },
     "120363398783435848@g.us": {
-      "lastSentIso": "2026-12-09T16:15:02.852Z",
-      "waveId": "wave-3-duch-odwaga",
+      "lastSentIso": "2026-12-26T16:15:03.006Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Śniadanie z Mistrzem"
     },
     "120363213998808959@g.us": {
@@ -388,6 +388,95 @@
   },
   "organizerWaNazirLastSentAt": null,
   "history": [
+    {
+      "timestamp": "2026-12-26T16:15:03.006Z",
+      "waveId": "wave-5-milosc-boza",
+      "ymd": "2026-12-26",
+      "gift": "organizer",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363342346951058@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798301703042_g738r",
+            "status": "pending"
+          },
+          "name": "W poszukiwaniu Jezusa"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363398783435848@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798301703307_1ia6t",
+            "status": "pending"
+          },
+          "name": "Śniadanie z Mistrzem"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T10:15:02.961Z",
+      "waveId": "wave-5-milosc-boza",
+      "ymd": "2026-12-26",
+      "gift": "album",
+      "waGift": "album",
+      "x": {
+        "ok": true,
+        "screenshotPath": null
+      },
+      "tablica": {
+        "ok": true,
+        "docId": "oqHH90hC4bESAdf5cppX",
+        "voice": "wiolettarogowska",
+        "author": "Wioletta Rogowska",
+        "title": "✨ Zimowy prezent dla każdego: „Miłość Boża (Rzymian 8,38–39)” i cały album CC za darmo",
+        "sourceUrl": "https://polskieradio.cc/?show_video_banner=1#wave-5-milosc-boza-2026-12-26",
+        "imageUrl": "https://polskieradio.cc/images/promo/the-best-of-christian-culture-2026.jpg",
+        "feed": {
+          "ok": true,
+          "skipped": false,
+          "dryRun": false,
+          "id": "post-1798280116113",
+          "feedCount": 92,
+          "feedPath": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\data\\tablica-feed.json"
+        }
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363233828426051@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798280116123_cvrh1",
+            "status": "pending"
+          },
+          "name": "Pościliście więc... Ezch 8:23"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363333834952828@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798280116366_q0a8l",
+            "status": "pending"
+          },
+          "name": "Radio CC Christian Culture TV"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-23T16:15:03.225Z",
       "waveId": "wave-5-milosc-boza",

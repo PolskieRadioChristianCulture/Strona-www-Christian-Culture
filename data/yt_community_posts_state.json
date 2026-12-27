@@ -977,8 +977,61 @@
           "failedAt": "2026-12-17T11:03:39.257Z"
         }
       }
+    },
+    "2026-12-26": {
+      "type": "image",
+      "id": "promo_apokalipsa_dpd",
+      "channels": {
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCHmPxDM2zzlUAf5ZvlotPLw/posts",
+          "publishedAt": "2026-12-26T11:00:52.237Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCG5Y4dwJi5436Gu6QH3nNUQ/posts",
+          "publishedAt": "2026-12-26T11:02:00.414Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCNnCdsJ-K6FXulZzXZHWkjQ/posts",
+          "publishedAt": "2026-12-26T11:02:35.072Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UC-LPFt-vmJCeap746DOWMgw/posts",
+          "publishedAt": "2026-12-26T11:03:10.320Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCUpuq9JS7jitIcm9iBn0jnA/posts",
+          "publishedAt": "2026-12-26T11:03:43.784Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-26T11:04:03.444Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-26T11:04:23.628Z"
+        }
+      }
     }
   },
-  "promoIndex": 2,
+  "promoIndex": 3,
   "pollIndex": 4
 }

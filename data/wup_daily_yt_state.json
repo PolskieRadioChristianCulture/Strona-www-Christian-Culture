@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-24T08:36:22.006Z",
+  "lastRunAt": "2026-12-26T16:08:19.117Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -2271,7 +2271,7 @@
     "32": {
       "seq": 32,
       "epCode": "032",
-      "completed": false,
+      "completed": true,
       "channels": {
         "Personality Plus": {
           "status": "ok",
@@ -2296,10 +2296,269 @@
           "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
           "skipped": false,
           "publishedAt": "2026-12-24T08:36:22.006Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/Wn-KMEjFpK8",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": true,
+          "publishedAt": "2026-12-26T15:38:59.429Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/ptbhkEyemhs",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": true,
+          "publishedAt": "2026-12-26T15:39:01.672Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/rHjueC3CKj8",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": true,
+          "publishedAt": "2026-12-26T15:39:03.858Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/NkyKf3l92OM",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": true,
+          "publishedAt": "2026-12-26T15:39:05.987Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/5Bo6Em91wYY",
+          "title": "032. Zegar zagłady, Amy C. Barrett i przemówienia w ONZ | Walter Veith",
+          "skipped": true,
+          "publishedAt": "2026-12-26T15:39:08.177Z"
         }
       },
       "scheduledYmd": "2026-12-26",
       "scheduledTime": "09:15"
+    },
+    "33": {
+      "seq": 33,
+      "epCode": "033",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/Sl_aIPV3KLM",
+          "title": "033. The Return & Prayer March At Washington Mall | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T03:57:42.441Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/wQA0mkNIEMo",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:00:31.193Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/eQ1bxHgC9Vg",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:03:26.377Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/WGI9Ep0SySs",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:07:18.281Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/7P6XJjDwNFU",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:10:11.977Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/It4sR4lYH2w",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:12:57.069Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/4ugkmv2AKrM",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:17:43.586Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/b4uteZtrnkA",
+          "title": "033. The Return i marsz modlitewny w Waszyngtonie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T04:20:46.750Z"
+        }
+      },
+      "scheduledYmd": "2026-12-26",
+      "scheduledTime": "15:00"
+    },
+    "34": {
+      "seq": 34,
+      "epCode": "034",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/kMmy4OwEAvE",
+          "title": "034. Donald Trump vs Joe Biden, Does It Matter Who Wins? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:05:00.000Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/SWT3ilWraRM",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:08:00.000Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/RJ2DCzHBWHw",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:11:00.000Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/CyKzhq4PGGU",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:14:00.000Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/64aNYN9ghU8",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:17:00.000Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/JHLQj1ei2G4",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:20:00.000Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/lfCG8UZ-3Ws",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:24:00.000Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/Vh-oiUwFyYg",
+          "title": "034. Trump kontra Biden — czy ma znaczenie, kto wygra? | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-25T14:28:00.000Z"
+        }
+      },
+      "scheduledYmd": "2026-12-27",
+      "scheduledTime": "15:00"
+    },
+    "35": {
+      "seq": 35,
+      "epCode": "035",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/whkkeTz-lBA",
+          "title": "035. Fratelli Tutti, Pope Francis Encyclical 2020 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T15:46:36.861Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/vqIZkKzOQ5g",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T15:49:36.103Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/FU0WZSMynE0",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T15:52:51.488Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/ZLIbPNWJ9jk",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T15:55:39.391Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/TYHxHBzURus",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T15:58:51.925Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/Kiiad2hlAK0",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T16:01:59.064Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/e6jjv4fET34",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T16:04:53.852Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/RWMkjz9fWY4",
+          "title": "035. Fratelli Tutti — encyklika papieża Franciszka (2020) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-26T16:08:19.117Z"
+        }
+      },
+      "scheduledYmd": "2026-12-28",
+      "scheduledTime": "16:45"
     }
   }
 }
