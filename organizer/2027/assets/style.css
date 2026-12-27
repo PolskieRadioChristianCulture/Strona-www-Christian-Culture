@@ -196,3 +196,11 @@ body[data-page] main>p.small:first-of-type{display:none!important}
 .cc-ico-inline{width:20px;height:20px;vertical-align:-4px;margin-right:8px;color:#ffb26b}
 #ccMess .cc-ico-inline{color:#141414;margin-right:0}
 #ccPanel a .cc-ico-inline{flex:none}
+
+/* Pomarańczowe przyciski nad dolną belką — bez nakładania (Czarek 2026-12-27).
+   bottombar.js mierzy rzeczywistą wysokość belki i ustawia --cc-fab-bottom
+   (dół belki + jej wysokość + 14 px odstępu); 168 px to bezpieczny zapas. */
+#ccMess,#ccFullLaunch{bottom:var(--cc-fab-bottom,168px)!important;transition:bottom .35s ease}
+@media(max-width:560px){#ccMess,#ccFullLaunch{bottom:var(--cc-fab-bottom,168px)!important}}
+@media(prefers-reduced-motion:reduce){#ccMess,#ccFullLaunch{transition:none}}
+body.cc-premium{padding-bottom:228px}
