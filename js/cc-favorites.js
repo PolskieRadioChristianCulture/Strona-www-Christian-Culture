@@ -572,18 +572,21 @@
         min-width: 44px;
         min-height: 44px;
         margin: 0;
-        border: 0;
-        border-radius: 12px;
-        background: transparent;
-        box-shadow: none;
+        border: 0 !important;
+        border-radius: 0 !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        position: static !important;
+        transform: none !important;
         backdrop-filter: none;
         -webkit-backdrop-filter: none;
         align-self: center;
       }
       .cc-topbar-fav-btn.cc-organizer-fav-btn:hover,
       .cc-topbar-fav-btn.cc-organizer-fav-btn.is-active {
-        background: rgba(212, 169, 74, 0.14) !important;
-        border-color: transparent !important;
+        background: transparent !important;
+        border: 0 !important;
+        border-radius: 0 !important;
         box-shadow: none !important;
         transform: none;
       }
