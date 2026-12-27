@@ -88,3 +88,5 @@
 #npFs{display:none!important}
 body.np-is-full .cc-appnav{transform:none!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;z-index:98}
 .np.np-full{height:100dvh;padding-bottom:120px}
+
+.np{transform-origin:left center;transition:transform .26s ease,opacity .26s ease}.np-flip-next{transform:perspective(1400px) rotateY(-18deg);opacity:.35}.np-flip-prev{transform-origin:right center;transform:perspective(1400px) rotateY(18deg);opacity:.35}.np #notes{margin-top:28px}.np.np-full #notes{display:block}@media(prefers-reduced-motion:reduce){.np{transition:none}}
