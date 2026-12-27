@@ -42,7 +42,7 @@ const ta=document.getElementById('notes');
 if(ta&&pn){const k='organizer2027-strona-'+pn;ta.value=localStorage.getItem(k)||'';
 ta.addEventListener('input',()=>{localStorage.setItem(k,ta.value);document.getElementById('saved').textContent='Zapisano na tym urządzeniu \u2713';});
 window.addEventListener('storage',e=>{if(e.key===k&&document.activeElement!==ta)ta.value=e.newValue||'';});}
-if(new URLSearchParams(location.search).get('widok')==='rozkladowka'&&pn){
+if(new URLSearchParams(location.search).get('widok')==='rozkladowka'&&pn&&document.getElementById('spread')&&document.getElementById('single')){
  const left=pn%2===0?pn:pn-1; if(left>=2&&left<1010){
   document.querySelector('main').classList.add('wide');
   document.getElementById('spread').innerHTML=[left,left+1].map(n=>
@@ -556,10 +556,11 @@ if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.que
 })();
 
 /* Pełnoekranowy podgląd + gesty: osobny plik, cache-bust */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1145';document.head.appendChild(s);})();
+/* Natywne strony HTML mają własny pełny ekran i kropki (native.js) — bez nakładek na obraz. */
+if(!window.CC_NATIVE){(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/fullscreen.js?v=20261227-1145';document.head.appendChild(s);})();}
 (function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/bottombar.js?v=20261227-1140';document.head.appendChild(s);})();
 /* Aktywne kropki 1–10: osobny plik, cache-bust */
-(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/dots.js?v=20261227-1130';document.head.appendChild(s);})();
+if(!window.CC_NATIVE){(function(){var s=document.createElement('script');s.src=(pn?'../':'')+'assets/dots.js?v=20261227-1130';document.head.appendChild(s);})();}
 
 /* Napis „Spis 1010 stron” usunięty z górnej belki (Czarek 2026-12-27) */
 (function(){document.querySelectorAll('header a').forEach(function(a){if(a.textContent.trim()==='Spis 1010 stron')a.remove();});})();

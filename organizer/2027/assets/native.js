@@ -1,0 +1,110 @@
+/* Organizer Bliżej Boga 2027 — natywne strony HTML: zapis pól, kropki,
+   pełny ekran, gesty i strzałki. Zapis na tym urządzeniu (localStorage),
+   osobno dla każdej strony i każdego pola. */
+(function(){
+  var pn=parseInt(document.body.dataset.page||'0',10);
+  if(!pn) return;
+  var article=document.getElementById('npArticle');
+  var saved=document.getElementById('npSaved');
+  function key(f){return 'organizer2027-native-'+pn+'-'+f;}
+  function markSaved(){
+    if(!saved) return;
+    var t=new Date();
+    saved.textContent='Zapisano na tym urządzeniu ✓ '+String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0');
+  }
+  function store(f,v){try{localStorage.setItem(key(f),v);}catch(e){} markSaved();}
+  function read(f){try{return localStorage.getItem(key(f));}catch(e){return null;}}
+
+  /* pola tekstowe i checkboxy */
+  var fields=article?article.querySelectorAll('[data-field]'):[];
+  fields.forEach(function(el){
+    var f=el.getAttribute('data-field'), v=read(f);
+    if(el.classList.contains('np-dots')){
+      paintDots(el,parseInt(v||'0',10)||0);
+      el.querySelectorAll('button').forEach(function(b){
+        b.addEventListener('click',function(){
+          var cur=parseInt(el.getAttribute('data-value')||'0',10)||0;
+          var val=parseInt(b.getAttribute('data-v'),10);
+          var next=(cur===val)?0:val;
+          paintDots(el,next); store(f,String(next));
+        });
+      });
+      return;
+    }
+    if(el.type==='checkbox'){
+      el.checked=(v==='1');
+      el.addEventListener('change',function(){store(f,el.checked?'1':'');});
+    }else{
+      if(v!==null) el.value=v;
+      el.addEventListener('input',function(){store(f,el.value);});
+    }
+  });
+  function paintDots(el,val){
+    el.setAttribute('data-value',String(val));
+    el.querySelectorAll('button').forEach(function(b){
+      var on=parseInt(b.getAttribute('data-v'),10)<=val;
+      b.classList.toggle('on',on);
+      b.setAttribute('aria-pressed',on?'true':'false');
+    });
+  }
+  /* synchronizacja między kartami tej samej przeglądarki */
+  window.addEventListener('storage',function(e){
+    if(!e.key||e.key.indexOf('organizer2027-native-'+pn+'-')!==0) return;
+    var f=e.key.slice(('organizer2027-native-'+pn+'-').length);
+    fields.forEach(function(el){
+      if(el.getAttribute('data-field')!==f||document.activeElement===el) return;
+      if(el.classList.contains('np-dots')) paintDots(el,parseInt(e.newValue||'0',10)||0);
+      else if(el.type==='checkbox') el.checked=(e.newValue==='1');
+      else el.value=e.newValue||'';
+    });
+  });
+
+  /* porządek na stronie: skan i akcje udostępniania pod treścią, nie nad nią */
+  var main=document.querySelector('main');
+  var notes=document.getElementById('notes');
+  function moveBelow(sel){
+    var el=main?main.querySelector(sel):null;
+    if(el&&notes) notes.insertAdjacentElement('afterend',el);
+  }
+  setTimeout(function(){moveBelow('.cc-scan');moveBelow('.cc-actions');},60);
+  setTimeout(function(){moveBelow('.cc-scan');moveBelow('.cc-actions');},700);
+
+  /* pełny ekran prawdziwej strony HTML */
+  var fsBtn=document.getElementById('npFs');
+  if(fsBtn&&article){
+    fsBtn.addEventListener('click',function(){
+      if(document.fullscreenElement){document.exitFullscreen();}
+      else if(article.classList.contains('np-full')){article.classList.remove('np-full');}
+      else if(article.requestFullscreen){
+        var p=article.requestFullscreen();
+        if(p&&p.catch) p.catch(function(){article.classList.add('np-full');});
+      }else article.classList.add('np-full');
+    });
+  }
+  /* strzałki klawiatury na komputerze (nie podczas pisania) */
+  var prev=document.querySelector('.np-prev'), next=document.querySelector('.np-next');
+  document.addEventListener('keydown',function(e){
+    var t=e.target, tag=t&&t.tagName;
+    if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||(t&&t.isContentEditable)) return;
+    if(e.key==='ArrowLeft'&&prev) location.href=prev.href;
+    if(e.key==='ArrowRight'&&next) location.href=next.href;
+    if(e.key==='Escape'&&article) article.classList.remove('np-full');
+  });
+  /* gest palcem w lewo/prawo = następna/poprzednia strona (nie na polach) */
+  if(article){
+    var sx=0,sy=0,ok=false;
+    article.addEventListener('touchstart',function(e){
+      var t=e.target, tag=t&&t.tagName;
+      ok=!(tag==='INPUT'||tag==='TEXTAREA'||tag==='BUTTON'||tag==='A'||tag==='LABEL'||tag==='SELECT');
+      if(e.touches.length===1){sx=e.touches[0].clientX;sy=e.touches[0].clientY;}
+    },{passive:true});
+    article.addEventListener('touchend',function(e){
+      if(!ok||!e.changedTouches.length) return;
+      var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
+      if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.6){
+        if(dx<0&&next) location.href=next.href;
+        if(dx>0&&prev) location.href=prev.href;
+      }
+    },{passive:true});
+  }
+})();
