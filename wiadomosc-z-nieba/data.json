@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:41:52.165Z",
+  "generatedAt": "2026-12-28T13:58:52.200Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-18",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-18",
-      "idempotencyKey": "wzn:2026-12-18:day:352",
-      "verse": {
-        "day": 352,
-        "reference": "Księga Joela 3,1 (2,28)",
-        "referencePl": "Księga Joela 3,1 (2,28)",
-        "text": "I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.",
-        "translation": "BCC",
-        "license": "Biblia Christian Culture (BCC) © Christian Culture",
-        "canonicalVerified": true,
-        "sha256": "2cd3a5e539db9d77c3cac6b70149ce4e44ff8b8180dc4746252c21b00be58bc5"
-      },
-      "themeId": "samotnosc",
-      "themeLabel": "Samotność — Bóg pamięta o człowieku",
-      "sections": {
-        "hook": "❤️ Nie jesteś zapomniany.",
-        "verseBlock": "📖 „I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.”\nKsięga Joela 3,1 (2,28) — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Nawet jeśli dziś telefon milczy i czujesz, że wszystko musisz udźwignąć w pojedynkę, ten fragment przypomina, że Bóg o Tobie nie zapomniał. Jego obecność w Chrystusie nie zależy od tego, jak głośny jest Twój dzień, ale od Jego wierności. Spróbuj dzisiaj choć na chwilę zaufać, że nie idziesz przez ten dzień sam.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "❤️ Nie jesteś zapomniany.\n\n📖 „I będzie po tym: wyleję mojego Ducha na wszelkie ciało, i będą prorokować wasi synowie i wasze córki; wasi starcy będą śnić sny, wasi młodzieńcy będą widzieć widzenia.”\nKsięga Joela 3,1 (2,28) — przekład Biblia Christian Culture (BCC).\n\nNawet jeśli dziś telefon milczy i czujesz, że wszystko musisz udźwignąć w pojedynkę, ten fragment przypomina, że Bóg o Tobie nie zapomniał. Jego obecność w Chrystusie nie zależy od tego, jak głośny jest Twój dzień, ale od Jego wierności. Spróbuj dzisiaj choć na chwilę zaufać, że nie idziesz przez ten dzień sam.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-352-ksiega-joela-2-28.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Joela 3,1 (2,28)"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 312 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-19",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-19",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-20",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-21",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-21",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-22",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-22",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-23",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-26",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-27",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 281 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-28",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-28",
+      "idempotencyKey": "wzn:2026-12-28:day:362",
+      "verse": {
+        "day": 362,
+        "reference": "List do Rzymian 8,38–39",
+        "referencePl": "List do Rzymian 8,38–39",
+        "text": "Jestem bowiem przekonany, że ani śmierć, ani życie, ani aniołowie, ani zwierzchności, ani rzeczy obecne, ani przyszłe, ani moce, ani wysokość, ani głębokość, ani żadne inne stworzenie nie zdoła nas odłączyć od miłości Boga, która jest w Mesjaszu Jezusie, naszym Panu.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "95be66396ca974fc65ec394ee1a93bccd9cf680ce8670e57779a17fe2c6579b1"
+      },
+      "themeId": "zbawienie",
+      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
+      "sections": {
+        "hook": "📖 Jedno zdanie, które nadaje sens całemu życiu.",
+        "verseBlock": "📖 „Jestem bowiem przekonany, że ani śmierć, ani życie, ani aniołowie, ani zwierzchności, ani rzeczy obecne, ani przyszłe, ani moce, ani wysokość, ani głębokość, ani żadne inne stworzenie nie zdoła nas odłączyć od miłości Boga, która jest w Mesjaszu Jezusie, naszym Panu.”\nList do Rzymian 8,38–39 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📖 Jedno zdanie, które nadaje sens całemu życiu.\n\n📖 „Jestem bowiem przekonany, że ani śmierć, ani życie, ani aniołowie, ani zwierzchności, ani rzeczy obecne, ani przyszłe, ani moce, ani wysokość, ani głębokość, ani żadne inne stworzenie nie zdoła nas odłączyć od miłości Boga, która jest w Mesjaszu Jezusie, naszym Panu.”\nList do Rzymian 8,38–39 — przekład Biblia Christian Culture (BCC).\n\nW centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-28.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "List do Rzymian 8,38–39"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 359 zn."
           },
           {
             "id": "publisher_disclosed",
