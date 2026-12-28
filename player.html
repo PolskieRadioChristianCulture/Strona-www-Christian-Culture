@@ -525,6 +525,42 @@
             white-space: nowrap;
             border: 0;
         }
+
+        /* ── Karty stacji: tekst i przycisk Play NA GÓRZE, czysta grafika NA DOLE ── */
+        #channels-section .channel-card {
+            justify-content: flex-start !important;
+            gap: 8px;
+            padding: 12px 12px 0 12px !important;
+        }
+        #channels-section .channel-card > div:nth-child(2) {
+            order: 1;
+            flex-shrink: 0;
+        }
+        #channels-section .channel-card > div:nth-child(3) {
+            order: 2;
+            flex-shrink: 0;
+        }
+        #channels-section .channel-card > div:nth-child(1) {
+            position: relative !important;
+            inset: auto !important;
+            order: 3;
+            flex: 1 1 0;
+            width: calc(100% + 24px);
+            height: auto !important;
+            min-height: 108px;
+            margin: 2px -12px 0 -12px;
+            opacity: 1 !important;
+            border-top: 1px solid rgba(196, 163, 90, 0.2);
+        }
+        #channels-section .channel-card > div:nth-child(1) > div {
+            display: none !important;
+        }
+        #channels-section .channel-card > div:nth-child(1) img {
+            object-position: center;
+        }
+        #channels-section .channel-card .mt-2\.5 {
+            margin-top: 6px !important;
+        }
         html:not(.dark) .cc-station-pill {
             background-color: #FFFFFF !important;
             border-color: rgba(196, 163, 90, 0.4) !important;
