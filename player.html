@@ -387,30 +387,70 @@
         }
         html:not(.dark) aside.player-side-panel {
             background-color: #FFFFFF !important;
-            border-color: rgba(196, 163, 90, 0.3) !important;
+            border-color: rgba(196, 163, 90, 0.35) !important;
             color: #1A1815 !important;
         }
         html:not(.dark) aside.player-side-panel .text-gray-200,
         html:not(.dark) aside.player-side-panel .text-gray-300,
         html:not(.dark) aside.player-side-panel .text-gray-400 {
-            color: #4A453B !important;
+            color: #3D3830 !important;
         }
         html:not(.dark) aside.player-side-panel .text-white {
             color: #141414 !important;
         }
+        html:not(.dark) aside.player-side-panel .text-\[\#E8C97A\],
+        html:not(.dark) aside.player-side-panel .text-\[\#D4A94A\],
+        html:not(.dark) aside.player-side-panel .text-amber-300,
+        html:not(.dark) aside.player-side-panel .text-amber-300\/90,
+        html:not(.dark) aside.player-side-panel .text-amber-400,
+        html:not(.dark) aside.player-side-panel .text-amber-400\/90 {
+            color: #7A5610 !important;
+        }
+        html:not(.dark) aside.player-side-panel .text-emerald-400,
+        html:not(.dark) aside.player-side-panel .text-emerald-300 {
+            color: #065F46 !important;
+        }
+        html:not(.dark) aside.player-side-panel .text-teal-400 {
+            color: #0F5E57 !important;
+        }
         html:not(.dark) aside.player-side-panel .bg-white\/5 {
             background-color: #F4F1EA !important;
         }
+        html:not(.dark) aside.player-side-panel .bg-black\/40 {
+            background-color: #EFECE4 !important;
+            border-color: rgba(196, 163, 90, 0.35) !important;
+        }
+        html:not(.dark) aside.player-side-panel .bg-amber-500\/20 {
+            background-color: rgba(196, 163, 90, 0.25) !important;
+            color: #5C3F0A !important;
+        }
+        html:not(.dark) aside.player-side-panel .bg-gradient-to-r {
+            background: rgba(196, 163, 90, 0.16) !important;
+        }
         html:not(.dark) aside.player-side-panel .border-white\/5,
         html:not(.dark) aside.player-side-panel .border-white\/10 {
-            border-color: rgba(196, 163, 90, 0.25) !important;
+            border-color: rgba(196, 163, 90, 0.35) !important;
+        }
+        html:not(.dark) aside.player-side-panel .border-amber-500\/20,
+        html:not(.dark) aside.player-side-panel .border-amber-500\/30 {
+            border-color: rgba(184, 141, 52, 0.5) !important;
+        }
+        html:not(.dark) #side-waveform .eq-bar {
+            background: #9E741E !important;
         }
         html:not(.dark) #player-cover-art ~ div .text-white,
         html:not(.dark) #player-cover-art ~ div .text-gray-300 {
             color: #FFFFFF !important;
         }
-        html:not(.dark) #sidebar-verse-widget .text-gray-100 {
-            color: #FFFFFF !important;
+        html:not(.dark) #player-cover-art ~ div #player-live-badge {
+            color: #6EE7B7 !important;
+            background-color: rgba(6, 95, 70, 0.85) !important;
+        }
+        html:not(.dark) #sidebar-verse-widget .text-gray-100,
+        html:not(.dark) #sidebar-verse-widget .text-amber-400,
+        html:not(.dark) #sidebar-verse-widget .text-amber-300\/90,
+        html:not(.dark) #sidebar-verse-widget .text-gray-400 {
+            color: #F7F2E7 !important;
         }
         html:not(.dark) #mobile-player-controls {
             background-color: #FFFFFF !important;
@@ -707,11 +747,7 @@
                 <i id="toggle-left-panel-icon" class="fa-solid fa-bars text-sm" aria-hidden="true"></i>
             </button>
             <a href="/" class="flex items-center gap-2 min-w-0 group transition-transform duration-200 hover:scale-[1.02]">
-                <div class="w-9 h-9 sm:w-10 sm:h-10 flex-shrink-0 rounded-xl bg-gradient-to-br from-[#E8C97A] via-[#D4A94A] to-[#B88D34] p-[1px] shadow-lg shadow-[rgba(212,169,74,0.25)]">
-                    <div class="w-full h-full bg-[#0A0A0A] rounded-[11px] flex items-center justify-center">
-                        <span class="font-cinzel font-black text-base sm:text-lg gold-gradient-text tracking-tighter">CC</span>
-                    </div>
-                </div>
+                <img src="/images/brand/cc-globe-flame-logo.png" alt="Logo Christian Culture" width="40" height="40" class="w-9 h-9 sm:w-10 sm:h-10 flex-shrink-0 object-contain" />
                 <div class="flex flex-col min-w-0">
                     <span class="font-cinzel font-black text-sm sm:text-base md:text-lg tracking-tight text-white flex items-center gap-1 truncate">
                         PolskieRadio<span class="text-[#D4A94A] font-sans">.cc</span>
@@ -2319,7 +2355,7 @@
                 activeSide.classList.remove('border-transparent');
             }
             document.querySelectorAll('[data-station-pill]').forEach(pill => {
-                const active = pill.getAttribute('data-station-pill') === id;
+                const active = pill.getAttribute('data-station-pill') === stationKey;
                 pill.classList.toggle('is-active', active);
                 pill.setAttribute('aria-pressed', active ? 'true' : 'false');
             });
