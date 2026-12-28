@@ -3969,6 +3969,157 @@ const audioBibleConfig = {
         8,
         8
       ]
+    },
+    "Genesis:29": {
+      "src": "/biblia-audio/audio-en/Book_Of_Genesis_29_1-35_Bible_Audio_CC_EN.mp3",
+      "cues": [
+        {
+          "start": 4,
+          "end": 33.6,
+          "reference": "Genesis 29:1–4",
+          "text": "Then Jacob went on his journey, and came into the land of the people of the east. And he looked, and behold a well in the field, and, lo, there were three flocks of sheep lying by it; for out of that well they watered the flocks: and a great stone was upon the well’s mouth. And thither were all the flocks gathered: and they rolled the stone from the well’s mouth, and watered the sheep, and put the stone again upon the well’s mouth in his place. And Jacob said unto them, My brethren, whence be ye? And they said, Of Haran are we."
+        },
+        {
+          "start": 33.6,
+          "end": 64.4,
+          "reference": "Genesis 29:5–8",
+          "text": "And he said unto them, Know ye Laban the son of Nahor? And they said, We know him. And he said unto them, Is he well? And they said, He is well: and, behold, Rachel his daughter cometh with the sheep. And he said, Lo, it is yet high day, neither is it time that the cattle should be gathered together: water ye the sheep, and go and feed them. And they said, We cannot, until all the flocks be gathered together, and till they roll the stone from the well’s mouth; then we water the sheep."
+        },
+        {
+          "start": 64.4,
+          "end": 85.32,
+          "reference": "Genesis 29:9–10",
+          "text": "And while he yet spake with them, Rachel came with her father’s sheep: for she kept them. And it came to pass, when Jacob saw Rachel the daughter of Laban his mother’s brother, and the sheep of Laban his mother’s brother, that Jacob went near, and rolled the stone from the well’s mouth, and watered the flock of Laban his mother’s brother."
+        },
+        {
+          "start": 85.32,
+          "end": 108.12,
+          "reference": "Genesis 29:11–13",
+          "text": "And Jacob kissed Rachel, and lifted up his voice, and wept. And Jacob told Rachel that he was her father’s brother, and that he was Rebekah’s son: and she ran and told her father. And it came to pass, when Laban heard the tidings of Jacob his sister’s son, that he ran to meet him, and embraced him, and kissed him, and brought him to his house. And he told Laban all these things."
+        },
+        {
+          "start": 108.12,
+          "end": 136.24,
+          "reference": "Genesis 29:14–17",
+          "text": "And Laban said to him, Surely thou art my bone and my flesh. And he abode with him the space of a month. And Laban said unto Jacob, Because thou art my brother, shouldest thou therefore serve me for nought? tell me, what shall thy wages be? And Laban had two daughters: the name of the elder was Leah, and the name of the younger was Rachel. Leah was tender eyed; but Rachel was beautiful and well favoured."
+        },
+        {
+          "start": 136.24,
+          "end": 162.88,
+          "reference": "Genesis 29:18–21",
+          "text": "And Jacob loved Rachel; and said, I will serve thee seven years for Rachel thy younger daughter. And Laban said, It is better that I give her to thee, than that I should give her to another man: abide with me. And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her. And Jacob said unto Laban, Give me my wife, for my days are fulfilled, that I may go in unto her."
+        },
+        {
+          "start": 162.88,
+          "end": 192.8,
+          "reference": "Genesis 29:22–25",
+          "text": "And Laban gathered together all the men of the place, and made a feast. And it came to pass in the evening, that he took Leah his daughter, and brought her to him; and he went in unto her. And Laban gave unto his daughter Leah Zilpah his maid for an handmaid. And it came to pass, that in the morning, behold, it was Leah: and he said to Laban, What is this thou hast done unto me? did not I serve with thee for Rachel? wherefore then hast thou beguiled me?"
+        },
+        {
+          "start": 192.8,
+          "end": 217.72,
+          "reference": "Genesis 29:26–29",
+          "text": "And Laban said, It must not be so done in our country, to give the younger before the firstborn. Fulfil her week, and we will give thee this also for the service which thou shalt serve with me yet seven other years. And Jacob did so, and fulfilled her week: and he gave him Rachel his daughter to wife also. And Laban gave to Rachel his daughter Bilhah his handmaid to be her maid."
+        },
+        {
+          "start": 217.72,
+          "end": 244.6,
+          "reference": "Genesis 29:30–32",
+          "text": "And he went in also unto Rachel, and he loved also Rachel more than Leah, and served with him yet seven other years. And when the LORD saw that Leah was hated, he opened her womb: but Rachel was barren. And Leah conceived, and bare a son, and she called his name Reuben: for she said, Surely the LORD hath looked upon my affliction; now therefore my husband will love me."
+        },
+        {
+          "start": 244.6,
+          "end": 279,
+          "reference": "Genesis 29:33–35",
+          "text": "And she conceived again, and bare a son; and said, Because the LORD hath heard that I was hated, he hath therefore given me this son also: and she called his name Simeon. And she conceived again, and bare a son; and said, Now this time will my husband be joined unto me, because I have born him three sons: therefore was his name called Levi. And she conceived again, and bare a son: and she said, Now will I praise the LORD: therefore she called his name Judah; and left bearing."
+        }
+      ],
+      "wave": [
+        8,
+        100,
+        71,
+        62,
+        59,
+        64,
+        67,
+        58,
+        54,
+        52,
+        65,
+        58,
+        51,
+        56,
+        60,
+        51,
+        58,
+        70,
+        53,
+        45,
+        48,
+        59,
+        51,
+        63,
+        48,
+        76,
+        72,
+        60,
+        74,
+        75,
+        48,
+        65,
+        60,
+        59,
+        50,
+        52,
+        58,
+        62,
+        44,
+        61,
+        46,
+        47,
+        44,
+        48,
+        37,
+        63,
+        50,
+        80,
+        62,
+        54,
+        74,
+        67,
+        60,
+        60,
+        71,
+        71,
+        76,
+        81,
+        69,
+        60,
+        50,
+        70,
+        74,
+        92,
+        91,
+        83,
+        64,
+        85,
+        70,
+        62,
+        56,
+        59,
+        62,
+        51,
+        65,
+        64,
+        51,
+        60,
+        40,
+        50,
+        22,
+        15,
+        12,
+        8
+      ]
     }
   },
   "regions": []
