@@ -38,7 +38,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="/images/player/hero-pure-art-opt.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/images/player/hero-cc-player-20261228.webp" fetchpriority="high">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
     <link rel="stylesheet" href="css/christian-culture-design-system.css">
@@ -418,7 +418,7 @@
             box-shadow: 0 12px 32px rgba(20, 20, 20, 0.08) !important;
         }
         html:not(.dark) #top-hero .bg-gradient-to-r {
-            background: linear-gradient(to right, #FFFFFF 0%, rgba(255, 255, 255, 0.92) 48%, rgba(255, 255, 255, 0.25) 100%) !important;
+            background: linear-gradient(to right, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 44%, rgba(255, 255, 255, 0.14) 72%, rgba(255, 255, 255, 0) 100%) !important;
         }
         html:not(.dark) #top-hero .bg-gradient-to-t {
             background: linear-gradient(to top, rgba(255, 255, 255, 0.9) 0%, transparent 100%) !important;
@@ -793,11 +793,11 @@
 
             <!-- 1. HERO FEATURED PLAYER CARD (GŁÓWNY BANER Z ODTWARZACZEM) -->
             <section id="top-hero" class="relative rounded-3xl overflow-hidden border border-amber-500/30 shadow-2xl bg-[#0A0A0A] min-h-[220px] md:min-h-[260px] flex flex-col justify-end p-6 md:p-8">
-                <!-- Czysty obraz po prawej stronie -->
-                <div class="absolute right-0 top-0 bottom-0 w-full md:w-1/2 overflow-hidden pointer-events-none">
-                    <img id="hero-banner-img" src="/images/player/hero-pure-art-opt.webp" alt="Hero Art" class="w-full h-full object-cover object-center md:object-right brightness-95 transition-opacity duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0A] via-[#0A0A0A]/60 to-transparent"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent"></div>
+                <!-- Pełna grafika Hero (2000x857, sprzęt audio + VU po prawej) -->
+                <div class="absolute inset-0 w-full overflow-hidden pointer-events-none">
+                    <img id="hero-banner-img" src="/images/player/hero-cc-player-20261228.webp" alt="Polskie Radio Christian Culture — studio audio" class="w-full h-full object-cover object-right brightness-95 transition-opacity duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0A] via-[#0A0A0A]/65 to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A]/80 via-transparent to-transparent"></div>
                 </div>
 
                 <!-- Treść banera -->
@@ -1433,7 +1433,7 @@
                 badge: 'LIVE',
                 heroBadge: 'POLSKIE RADIO CC',
                 cover: '/images/player/art-chan-cc-opt.webp',
-                heroImg: '/images/player/hero-pure-art-opt.webp',
+                heroImg: '/images/player/hero-cc-player-20261228.webp',
                 headline: 'Polskie Radio <span class="gold-gradient-text">Christian Culture</span> 24/7.',
                 desc: 'Transmisja radiowa na żywo łącząca muzykę, rozważania Słowa Bożego i programy autorskie.',
                 ticker: 'Polskie Radio Christian Culture — Sygnał na żywo 24/7',
