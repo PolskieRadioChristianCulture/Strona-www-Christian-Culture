@@ -67,7 +67,7 @@ test('/player uses lazy YouTube API, 25 KB ccw-icon-opt.webp, hero preload, and 
   const html = read('player.html');
   assert.doesNotMatch(html, /<script[^>]*src="https:\/\/www\.youtube\.com\/iframe_api"/i, 'player.html must not eagerly load YT iframe_api');
   assert.match(html, /function ensureYouTubeApiLoaded\(\)/, 'player.html must lazily load YT iframe_api');
-  assert.match(html, /rel="preload" as="image" href="\/images\/player\/hero-pure-art-opt\.webp"/);
+  assert.match(html, /rel="preload" as="image" href="\/images\/player\/hero-cc-player-20261228\.webp"/);
   assert.doesNotMatch(html, /\/assets\/ccw-icon\.png/, 'player.html must use /assets/ccw-icon-opt.webp');
   assert.match(html, /\.backdrop-blur-md[\s\S]*backdrop-filter:\s*none\s*!important/, 'player.html must disable GPU-heavy backdrop-blur');
 
@@ -75,7 +75,7 @@ test('/player uses lazy YouTube API, 25 KB ccw-icon-opt.webp, hero preload, and 
   assert.ok(ccwStat.size < 35_000, `assets/ccw-icon-opt.webp exceeds 35 KB budget: ${ccwStat.size} B`);
 
   const playerAssets = [
-    'images/player/hero-pure-art-opt.webp',
+    'images/player/hero-cc-player-20261228.webp',
     'images/player/sidebar-verse-bg-opt.webp',
     'images/player/art-chan-biblia-opt.webp',
     'images/player/art-chan-cc-opt.webp',

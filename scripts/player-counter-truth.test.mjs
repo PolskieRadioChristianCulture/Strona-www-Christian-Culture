@@ -63,6 +63,8 @@ test('YouTube readiness and playback are confirmed by callbacks, queue uses real
 test('local library really persists, and storage failure never announces success',async()=>{
   const {win,run,context}=await fixture('player.html','const LIVE_STATIONS');
   run('addToPlaylist()');
+  assert.equal(JSON.parse(win.localStorage.getItem('cc-player-library-v1'))[0].id,'cc');
+  run('currentItem = LIVE_STATIONS.biblia; addToPlaylist()');
   assert.equal(JSON.parse(win.localStorage.getItem('cc-player-library-v1'))[0].id,'biblia');
   context.localStorage={getItem(){return '[]';},setItem(){throw new Error('quota');}};
   run('addToPlaylist()');

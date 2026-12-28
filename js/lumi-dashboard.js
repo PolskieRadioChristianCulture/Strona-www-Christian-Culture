@@ -69,7 +69,7 @@
     const img = document.createElement('img');
     img.src = '/images/chat/cc-chat-button-128.webp';
     img.alt = 'Sztab Dowództwa';
-    img.loading = 'lazy'; img.width = 72; img.height = 72;
+    img.decoding = 'async'; img.width = 72; img.height = 72;
     img.style.borderColor = '#d4af37';
     const body = document.createElement('span'); body.className = 'lumi-card-body';
     const title = document.createElement('span'); title.className = 'lumi-card-title';
@@ -123,7 +123,7 @@
     const img = document.createElement('img');
     img.src = '/images/chat/cc-chat-button-128.webp';
     img.alt = 'Pokój rodzinny';
-    img.loading = 'lazy'; img.width = 72; img.height = 72;
+    img.decoding = 'async'; img.width = 72; img.height = 72;
     img.style.borderColor = '#10b981';
     const body = document.createElement('span'); body.className = 'lumi-card-body';
     const title = document.createElement('span'); title.className = 'lumi-card-title';
@@ -162,7 +162,7 @@
     const img = document.createElement('img');
     img.src = '/images/chat/cc-chat-button-128.webp';
     img.alt = 'Asystent Christian Culture';
-    img.loading = 'lazy'; img.width = 72; img.height = 72;
+    img.decoding = 'async'; img.width = 72; img.height = 72;
     img.style.borderColor = '#C4A35A';
     const body = document.createElement('span'); body.className = 'lumi-card-body';
     const title = document.createElement('span'); title.className = 'lumi-card-title';
@@ -234,7 +234,7 @@
   }
   function card(entry) {
     const button = document.createElement('button'); button.type = 'button'; button.className = 'lumi-conversation-card';
-    const img = document.createElement('img'); img.src = safeImage(entry.avatar); img.alt = ''; img.loading = 'lazy'; img.width = 72; img.height = 72;
+    const img = document.createElement('img'); img.src = safeImage(entry.avatar); img.alt = ''; img.decoding = 'async'; img.width = 72; img.height = 72;
     img.addEventListener('error', () => { img.src = '/images/chat/cc-chat-button-128.webp'; }, { once: true });
     const body = document.createElement('span'); body.className = 'lumi-card-body';
     const title = document.createElement('span'); title.className = 'lumi-card-title'; title.textContent = entry.name;

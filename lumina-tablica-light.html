@@ -5758,7 +5758,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                             <i class="fa-solid fa-satellite-dish" style="color:#ef4444;"></i> OFICJALNA TRANSMISJA NA ŻYWO • TELEWIZJA CHRISTIAN CULTURE TV 24/7
                         </div>
                     </div>
-                    <a href="master-live.html" target="_blank" rel="noopener noreferrer" style="background:rgba(239,68,68,0.15); border:1px solid rgba(239,68,68,0.4); color:#fca5a5; padding:6px 12px; border-radius:10px; font-size:0.78rem; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:6px; transition:all 0.2s;">
+                    <a href="master-live.html" target="_blank" rel="noopener noreferrer" style="min-height:44px; background:rgba(239,68,68,0.15); border:1px solid rgba(239,68,68,0.4); color:#fca5a5; padding:8px 14px; border-radius:10px; font-size:0.78rem; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:6px; transition:all 0.2s;">
                         <i class="fa-solid fa-tv" style="color:#ef4444;"></i> <span>Pełny Ekran TV</span>
                     </a>
                 </div>
@@ -6633,17 +6633,18 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                             <button type="button"
                                     onclick="clearDmUserSearch()"
                                     id="btnClearDmSearch"
-                                    style="display:none; position:absolute; right:12px; top:50%; transform:translateY(-50%); background:none; border:none; color:#cbd5e1; cursor:pointer; padding:2px 6px;">
+                                    aria-label="Wyczyść wyszukiwanie"
+                                    style="display:none; position:absolute; right:4px; top:50%; transform:translateY(-50%); background:none; border:none; color:#cbd5e1; cursor:pointer; min-width:44px; min-height:44px; align-items:center; justify-content:center; padding:0;">
                                 <i class="fa-solid fa-xmark"></i>
                             </button>
                         </div>
 
                         <!-- Quick Filter Chips -->
                         <div style="display:flex; gap:6px; margin-bottom:10px; overflow-x:auto; padding-bottom:4px; -webkit-overflow-scrolling:touch;">
-                            <button type="button" class="dm-filter-chip" id="chipDmAll" onclick="setDmFilter('all', this)" style="padding:4px 11px; border-radius:14px; border:none; background:linear-gradient(135deg,#ec4899,#8b5cf6); color:#fff; font-size:0.72rem; font-weight:800; cursor:pointer; white-space:nowrap; box-shadow:0 2px 6px rgba(236,72,153,0.35);">Wszyscy</button>
-                            <button type="button" class="dm-filter-chip" id="chipDmRecent" onclick="setDmFilter('recent', this)" style="padding:4px 11px; border-radius:14px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#94a3b8; font-size:0.72rem; font-weight:700; cursor:pointer; white-space:nowrap;">Rozmowy</button>
-                            <button type="button" class="dm-filter-chip" id="chipDmMission" onclick="setDmFilter('mission', this)" style="padding:4px 11px; border-radius:14px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#94a3b8; font-size:0.72rem; font-weight:700; cursor:pointer; white-space:nowrap;">Liderzy & Misja</button>
-                            <button type="button" class="dm-filter-chip" id="chipDmCommunity" onclick="setDmFilter('community', this)" style="padding:4px 11px; border-radius:14px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#94a3b8; font-size:0.72rem; font-weight:700; cursor:pointer; white-space:nowrap;">Społeczność</button>
+                            <button type="button" class="dm-filter-chip" id="chipDmAll" onclick="setDmFilter('all', this)" style="min-height:44px; display:inline-flex; align-items:center; padding:4px 12px; border-radius:14px; border:none; background:linear-gradient(135deg,#ec4899,#8b5cf6); color:#fff; font-size:0.72rem; font-weight:800; cursor:pointer; white-space:nowrap; box-shadow:0 2px 6px rgba(236,72,153,0.35);">Wszyscy</button>
+                            <button type="button" class="dm-filter-chip" id="chipDmRecent" onclick="setDmFilter('recent', this)" style="min-height:44px; display:inline-flex; align-items:center; padding:4px 12px; border-radius:14px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#94a3b8; font-size:0.72rem; font-weight:700; cursor:pointer; white-space:nowrap;">Rozmowy</button>
+                            <button type="button" class="dm-filter-chip" id="chipDmMission" onclick="setDmFilter('mission', this)" style="min-height:44px; display:inline-flex; align-items:center; padding:4px 12px; border-radius:14px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#94a3b8; font-size:0.72rem; font-weight:700; cursor:pointer; white-space:nowrap;">Liderzy & Misja</button>
+                            <button type="button" class="dm-filter-chip" id="chipDmCommunity" onclick="setDmFilter('community', this)" style="min-height:44px; display:inline-flex; align-items:center; padding:4px 12px; border-radius:14px; border:1px solid rgba(255,255,255,0.15); background:rgba(255,255,255,0.05); color:#94a3b8; font-size:0.72rem; font-weight:700; cursor:pointer; white-space:nowrap;">Społeczność</button>
                         </div>
 
                         <!-- Dynamic Users & Conversations Stream -->
@@ -6671,7 +6672,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                         <p style="font-size: 0.82rem; color: #94a3b8; max-width: 340px; margin: 0 auto 18px auto; line-height: 1.55;">
                             Wybierz osobę z listy po lewej stronie, aby rozpocząć bezpieczną, budującą rozmowę 1:1 w chrześcijańskiej społeczności LUMINA.
                         </p>
-                        <button type="button" onclick="switchMessengerMainTab('public')" style="background: rgba(168,85,247,0.18); border: 1.5px solid rgba(168,85,247,0.45); color: #facc15; font-weight: 800; font-size: 0.80rem; padding: 8px 18px; border-radius: 20px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 12px rgba(168,85,247,0.25);">
+                        <button type="button" onclick="switchMessengerMainTab('public')" style="min-height: 44px; background: rgba(168,85,247,0.18); border: 1.5px solid rgba(168,85,247,0.45); color: #E2CC9A; font-weight: 800; font-size: 0.80rem; padding: 8px 18px; border-radius: 20px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 12px rgba(168,85,247,0.25);">
                             <i class="fa-solid fa-earth-europe"></i> Przejdź do Czatu Ogólnego
                         </button>
                     </div>
@@ -6681,7 +6682,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                         <!-- Chat Room Header (Meta Messenger Style) -->
                         <div class="chat-header-bar" style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: rgba(255,255,255,0.03); border-bottom: 1px solid rgba(255,255,255,0.08); min-height: 58px; gap: 8px;">
                             <div style="display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1;">
-                                <button type="button" class="messenger-back-btn" onclick="returnToConversationsList()" style="background: none; border: none; color: #F59E0B; font-size: 1.15rem; cursor: pointer; padding: 4px 6px; flex-shrink: 0;" title="Powrót do listy rozmów" aria-label="Powrót do listy rozmów"><i class="fa-solid fa-arrow-left"></i></button>
+                                <button type="button" class="messenger-back-btn" onclick="returnToConversationsList()" style="background: none; border: none; color: #F59E0B; font-size: 1.15rem; cursor: pointer; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0; flex-shrink: 0;" title="Powrót do listy rozmów" aria-label="Powrót do listy rozmów"><i class="fa-solid fa-arrow-left"></i></button>
                                 <div class="lumi-room-avatar-wrap" style="position: relative; width: 44px; height: 44px; min-width: 44px; min-height: 44px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;">
                                     <img loading="lazy" decoding="async" id="activeChatAvatar" src="lumina_icon.jpg" alt="Rozmówca" style="width: 44px; height: 44px; min-width: 44px; min-height: 44px; max-width: 44px; max-height: 44px; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 2px solid #c084fc; display: block; cursor: pointer; transition: transform 0.2s;" title="Zobacz profil użytkownika" onclick="if(activeChatSession&&activeChatSession.targetId){closeModal('directMessagesModal'); window.location.href='lumina-profile.html?u='+encodeURIComponent(activeChatSession.targetId);}" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
                                     <span id="activeChatPresenceDot" class="lumi-room-online-dot" data-lumina-presence-id="" data-lumina-presence-slug=""></span>
@@ -6702,7 +6703,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                                 <button type="button" class="lumi-room-action-btn" onclick="switchMessengerMainTab('livetv')" title="Pokoje i transmisje wideo LIVE TV" aria-label="Wideo LIVE TV">
                                     <i class="fa-solid fa-video"></i>
                                 </button>
-                                <button type="button" onclick="openChatSettingsModal()" title="Ustawienia czatu i wylogowanie" class="chat-settings-btn" style="align-items:center; justify-content:center; width:36px; height:36px; min-width:36px; max-width:36px; min-height:36px; max-height:36px; border-radius:10px; border:1px solid rgba(250,204,21,0.4); background:rgba(250,204,21,0.12); color:#facc15; font-size:0.95rem; cursor:pointer; transition:all 0.2s; flex:0 0 36px; flex-shrink:0; padding:0; margin:0; box-sizing:border-box;"><i class="fa-solid fa-gear"></i></button>
+                                <button type="button" onclick="openChatSettingsModal()" title="Ustawienia czatu i wylogowanie" aria-label="Ustawienia czatu" class="chat-settings-btn" style="display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; min-width:44px; max-width:44px; min-height:44px; max-height:44px; border-radius:10px; border:1px solid rgba(196,163,90,0.45); background:rgba(196,163,90,0.14); color:#E2CC9A; font-size:0.95rem; cursor:pointer; transition:all 0.2s; flex:0 0 44px; flex-shrink:0; padding:0; margin:0; box-sizing:border-box;"><i class="fa-solid fa-gear"></i></button>
                                 <button type="button" class="chat-close-btn modal-close-btn" onclick="closeModal('directMessagesModal')" aria-label="Zamknij czat" title="Zamknij czat" style="flex-shrink: 0;"><i class="fa-solid fa-xmark"></i></button>
                             </div>
                         </div>
@@ -10014,7 +10015,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                     const isAiArt = String(targetCtaLink).includes('ai-antychryst') || String(targetCtaLink).includes('/si');
                     ctaHtml = `
                         <div style="margin: 14px 0 6px;">
-                            <a href="${escapeHtml(targetCtaLink)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; background:${isAiArt ? 'linear-gradient(135deg,#bb142e,#991b1b)' : 'linear-gradient(135deg,#f59e0b,#d97706)'}; border:1px solid ${isAiArt ? '#f87171' : '#facc15'}; color:${isAiArt ? '#fff' : '#000'}; font-weight:800; font-size:0.9rem; padding:10px 20px; border-radius:12px; text-decoration:none; box-shadow:0 4px 15px rgba(0,0,0,0.35); transition:all 0.2s ease;">
+                            <a href="${escapeHtml(targetCtaLink)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; min-height:44px; background:${isAiArt ? 'linear-gradient(135deg,#bb142e,#991b1b)' : '#FF7A00'}; border:1px solid ${isAiArt ? '#f87171' : '#FF8C33'}; color:#FFFFFF; font-weight:800; font-size:0.9rem; padding:10px 20px; border-radius:12px; text-decoration:none; box-shadow:0 4px 15px rgba(0,0,0,0.35); transition:all 0.2s ease;">
                                 <i class="fa-solid fa-newspaper"></i> ${escapeHtml(ctaLabel)}
                             </a>
                         </div>
