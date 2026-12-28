@@ -316,6 +316,7 @@ const PROMO_TILES = [
   { title: 'Dobrze, że jesteś — codzienne rozważania', href: '/dobrze-ze-jestes', img: '/images/news/promo/dobrze-ze-jestes.jpg' },
   { title: 'Kino Chrześcijańskie VOD — filmy bez opłat', href: '/vod', img: '/images/news/promo/kino-vod.jpg' },
   { title: 'Sklep Christian Culture — dobre książki i upominki z przesłaniem', href: '/sklep', img: '/images/news/promo/sklep-cc.jpg' },
+  { title: 'ogłośTO — darmowy portal ogłoszeniowy: sprzedam, kupię, oddam za darmo', href: '/ogloszenia', img: '/images/news/promo/oglos-to.jpg' },
   { title: 'Fundacja & wspieramTO — wesprzyj misję Christian Culture', href: '/wspieraj', img: '/images/news/promo/fundacja-wspieramto.jpg' }
 ];
 
