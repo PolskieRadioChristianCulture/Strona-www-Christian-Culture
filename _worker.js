@@ -2077,6 +2077,23 @@ export default {
       series.pathname = '/SłowopoSłowie/';
       if (series.pathname !== url.pathname) return Response.redirect(series.href, 301);
     }
+    if (decodedBccAlias.startsWith('/news/')) {
+      const rawCity = decodedBccAlias.slice('/news/'.length);
+      const normCity = rawCity
+        .replace(/_/g, '-')
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/ł/g, 'l');
+      const citySlugs = new Set([
+        'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin',
+        'bialystok','katowice','gdynia','czestochowa','radom','torun','kielce','rzeszow','olsztyn',
+        'opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola'
+      ]);
+      if (citySlugs.has(normCity) && rawCity !== normCity) {
+        const cityTarget = new URL(request.url);
+        cityTarget.pathname = `/news/${normCity}/`;
+        return Response.redirect(cityTarget.href, 301);
+      }
+    }
     if (['/czytambiblię', '/czytambiblie', '/czytam-biblię', '/czytam-biblie'].includes(decodedBccAlias)) {
       const bccTarget = new URL(request.url);
       bccTarget.pathname = '/biblia-christian-culture/';
