@@ -173,8 +173,22 @@
             transform: scaleY(0.12);
             transform-origin: bottom;
         }
-        /* The radio spectrum uses actual audio samples; YouTube stays flat. */
-        .playing .eq-bar { opacity: 1; }
+        /* The radio spectrum animates smoothly when playing (respects reduced motion) */
+        @keyframes ccEqPulse {
+            0%, 100% { transform: scaleY(0.18); }
+            50% { transform: scaleY(0.95); }
+        }
+        .playing .eq-bar {
+            opacity: 1;
+            animation: ccEqPulse 0.9s ease-in-out infinite;
+        }
+        .playing .eq-bar:nth-child(2n) { animation-duration: 0.72s; animation-delay: 0.12s; }
+        .playing .eq-bar:nth-child(3n) { animation-duration: 1.08s; animation-delay: 0.24s; }
+        .playing .eq-bar:nth-child(4n) { animation-duration: 0.64s; animation-delay: 0.36s; }
+        .playing .eq-bar:nth-child(5n) { animation-duration: 0.86s; animation-delay: 0.18s; }
+        @media (prefers-reduced-motion: reduce) {
+            .playing .eq-bar { animation: none; transform: scaleY(0.5); }
+        }
         button[disabled] { opacity: .45; cursor: not-allowed; }
         header { gap: 12px; }
         header > nav { min-width: 0; flex: 1 1 0; overflow-x: auto; scrollbar-width: thin; }
@@ -1443,7 +1457,7 @@
 
                 <!-- Okładka Albumu -->
                 <div class="w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[rgba(212,169,74,0.3)] shadow-xl relative group">
-                    <img id="player-cover-art" src="/images/player/hero-pure-art-opt.webp" alt="Okładka utworu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <img id="player-cover-art" src="/images/player/hero-cc-player-20261228.webp" alt="Okładka utworu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
                     <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
                         <div class="min-w-0 pr-2">
@@ -1591,7 +1605,7 @@
     <!-- ═══════════════════════════════════════════════════════════════
          4. SILNIK AUDIO (HTML5 DLA TRANSMISJI LIVE + YOUTUBE AUDIO WORKER)
          ═══════════════════════════════════════════════════════════════ -->
-    <audio id="native-audio" crossorigin="anonymous" preload="none"></audio>
+    <audio id="native-audio" preload="none"></audio>
     <script src="/js/cc-player-spectrum.js?v=20261024_1"></script>
     <div id="yt-audio-worker"></div>
 
@@ -1612,7 +1626,7 @@
                 badge: 'LIVE',
                 heroBadge: 'RADIO BIBLIA',
                 cover: '/images/player/art-chan-biblia-opt.webp',
-                heroImg: '/images/player/hero-pure-art-opt.webp',
+                heroImg: '/images/player/hero-cc-player-20261228.webp',
                 headline: 'Biblia czytana <span class="gold-gradient-text">24 godziny</span> na dobę, 7 dni w tygodniu.',
                 desc: 'Doświadczaj żywego Słowa Bożego bez przerw, w doskonałej jakości studyjnej lektora.',
                 ticker: 'Radio Biblia — strumień na żywo',
@@ -1723,7 +1737,7 @@
                 badge: '24/7 LOOP',
                 heroBadge: 'POZYTYWNE AUDIO',
                 cover: '/Logo Globalna Biblia Audio.jpg',
-                heroImg: '/images/player/hero-pure-art-opt.webp',
+                heroImg: '/images/player/hero-cc-player-20261228.webp',
                 headline: 'Audiobooki chrześcijańskie: <span class="gold-gradient-text">Pozytywne Audio</span> 24/7.',
                 desc: '26 inspirujących audiobooków (505 rozdziałów) odtwarzanych w ciągłej pętli jeden po drugim bez przerw.',
                 ticker: 'Pozytywne Audio — 26 audiobooków w pętli 24/7',
@@ -2178,7 +2192,7 @@
             const jsEscapedTitle = rawTitle.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
             const displayTitle = rawTitle.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
             const attrTitle = displayTitle.replace(/'/g, '&#39;');
-            const thumb = p.thumbnail || '/images/player/hero-pure-art-opt.webp';
+            const thumb = p.thumbnail || '/images/player/hero-cc-player-20261228.webp';
             let fallbackImg = '/images/player/art-chan-clashofminds-opt.webp';
             if (channelName.includes('Osobowość')) fallbackImg = '/images/player/art-chan-wyklady-opt.webp';
             else if (channelName.includes('Christian Culture TV')) fallbackImg = 'images/player/art-worship.jpg';
@@ -2312,8 +2326,7 @@
 
             if (st.type === 'live') {
                 switchEngine('native');
-                nativeAudio.setAttribute('crossorigin', 'anonymous');
-                spectrum?.prepare();
+                nativeAudio.removeAttribute('crossorigin');
                 if (!st.streamUrl) {
                     nativeAudio.pause();
                     nativeAudio.removeAttribute('src');
@@ -2467,9 +2480,8 @@
 
         function resumeCurrent() {
             if (activeEngine === 'native') {
-                spectrum?.prepare();
                 if (!nativeAudio.getAttribute('src')) {
-                    playStation('biblia');
+                    playStation((currentItem && currentItem.id) || 'cc');
                 } else {
                     playbackStatus('Ładowanie radia…');
                     nativeAudio.play().catch(e => { if (e.name !== 'AbortError' && activeEngine === 'native') { setPlaybackState(false); playbackStatus('Nie udało się uruchomić radia. Spróbuj ponownie.'); } });
