@@ -1,12 +1,26 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T04:47:05.556Z",
+  "generatedAt": "2026-12-28T05:16:01.494Z",
   "edition": "bcc-pl",
   "revision": "0.8.0",
   "status": "published",
   "reviewStatus": "pending",
-  "filesCount": 50,
+  "filesCount": 51,
   "files": [
+    {
+      "filename": "bcc-cala-biblia-66-ksiag-pl-audio-ready-v0.78.0.epub",
+      "url": "/biblia-christian-culture/exports/bcc-cala-biblia-66-ksiag-pl-audio-ready-v0.78.0.epub",
+      "format": "EPUB 3",
+      "profile": "audio-ready",
+      "scope": "cala-biblia-66-ksiag",
+      "scopeLabel": "Cała Biblia (66 ksiąg) — wydanie Audio-Ready (ElevenReader PL)",
+      "revision": "0.78.0",
+      "bytes": 1457233,
+      "sha256": "f5a8541ff7b7aed3a8cfb480bd61cfd649c92f256dca195690dc76129fcfe988",
+      "books": 66,
+      "chapters": 1189,
+      "verses": 31076
+    },
     {
       "bookId": "ALL",
       "bookName": "Biblia Christian Culture — Pełny kanon (66 ksiąg)",
