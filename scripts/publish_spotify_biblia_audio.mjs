@@ -281,7 +281,13 @@ export function buildV7EpisodesInventory() {
     '9_1-24': 'Pierwsza Służba Aarona i Ogień Chwały PANA',
     '10_1-20': 'Obcy Ogień Nadaba i Abihu oraz Świętość Służby',
     '11_1-47': 'Czyste i Nieczyste oraz Wezwanie do Świętości PANA',
-    '12_1-8': 'Prawo Oczyszczenia po Narodzinach, Obrzezanie Ósmego Dnia i Ofiara Pojednania'
+    '12_1-8': 'Prawo Oczyszczenia po Narodzinach, Obrzezanie Ósmego Dnia i Ofiara Pojednania',
+    '13_1-59': 'Prawo Dotyczące Trądu, Rozeznawania Kapłana i Czystości Obozu',
+    '14_1-57': 'Obrzęd Oczyszczenia Trędowatego i Odnowienie Domu',
+    '15_1-33': 'Prawo Czystości Ciała i Troska o Świętość Przybytku',
+    '16_1-34': 'Dzień Przebłagania, Miejsce Najświętsze i Kozioł dla Azazela',
+    '17_1-16': 'Świętość Krwi, Ofiary Przed Namiotem i Przebłaganie za Duszę',
+    '18_1-30': 'Świętość Życia, Czystość Rodziny i Przestroga Przed Obyczajami Narodów'
   };
 
   const items = [];
