@@ -1,6 +1,17 @@
 ﻿<!DOCTYPE html>
-<html lang="pl" class="dark">
+<html lang="pl">
 <head>
+    <script>
+      (function(){
+        try {
+          if (localStorage.getItem('cc-player-theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch(e) {}
+      })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
     <script>
@@ -15,7 +26,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PolskieRadio.cc - Biblijna Platforma Medialna | Odtwarzacz Audio</title>
     <meta name="description" content="Nowoczesny odtwarzacz audio w stylu Spotify dla PolskieRadio.cc. Słuchaj na żywo Radia Biblia, audycji, muzyki worship oraz playlist i podcastów Osobowość PLUS, Christian Culture TV i Polskie Radio CC jako czyste strumienie audio.">
-    <meta name="theme-color" content="#050505">
+    <meta name="theme-color" id="cc-theme-color-meta" content="#FFFFFF">
     <link rel="manifest" href="/manifest-player.json">
     <link rel="icon" type="image/png" sizes="192x192" href="/aplikacje/player/icon-192.png">
     <link rel="apple-touch-icon" href="/aplikacje/player/icon-192.png">
@@ -274,6 +285,214 @@
             border-color: rgba(212, 169, 74, 0.55);
             color: #E8C97A;
         }
+
+        /* Quick Station Switcher Bar (always visible at top, independent of closed sidebars) */
+        #hero-station-switcher {
+            scrollbar-width: thin;
+        }
+        .cc-station-pill {
+            min-height: 44px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0 14px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 700;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.06);
+            color: #EDE6D6;
+            transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms ease;
+            cursor: pointer;
+        }
+        .cc-station-pill:hover {
+            border-color: rgba(196, 163, 90, 0.6);
+            color: #E8C97A;
+        }
+        .cc-station-pill.is-active,
+        .cc-station-pill[aria-pressed="true"] {
+            background: #FF7A00 !important;
+            border-color: rgba(255, 190, 110, 0.7) !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 16px rgba(255, 122, 0, 0.3);
+        }
+
+        /* ══════════════════════════════════════════════════════════════
+           TRYB JASNY (DOMYŚLNY) — html:not(.dark)
+           Paleta: Biel #FFFFFF / Ciepły papier #F7F4ED / Czerń #141414
+           Akcenty: Champagne Gold #C4A35A + Pomarańczowy #FF7A00
+           ══════════════════════════════════════════════════════════════ */
+        html:not(.dark) body {
+            background-color: #F7F4ED !important;
+            color: #1A1815 !important;
+        }
+        html:not(.dark) header {
+            background-color: rgba(255, 255, 255, 0.96) !important;
+            border-bottom-color: rgba(196, 163, 90, 0.32) !important;
+        }
+        html:not(.dark) header a span.text-white,
+        html:not(.dark) header .text-white {
+            color: #141414 !important;
+        }
+        html:not(.dark) header .text-\[\#8A8578\],
+        html:not(.dark) header .nav-tab {
+            color: #4A453B !important;
+        }
+        html:not(.dark) header .nav-tab:hover,
+        html:not(.dark) header .nav-tab.active {
+            color: #141414 !important;
+        }
+        html:not(.dark) header a[data-cc-wspieramto="true"] {
+            color: #FFFFFF !important;
+        }
+        html:not(.dark) #searchInput {
+            background-color: #F2EFE7 !important;
+            border-color: rgba(196, 163, 90, 0.35) !important;
+            color: #141414 !important;
+        }
+        html:not(.dark) #searchInput::placeholder {
+            color: #6B6559 !important;
+        }
+        html:not(.dark) .cc-panel-toggle-btn,
+        html:not(.dark) button[onclick="toggleTheme()"] {
+            background-color: #F2EFE7 !important;
+            border-color: rgba(196, 163, 90, 0.35) !important;
+            color: #1A1815 !important;
+        }
+        html:not(.dark) .cc-panel-toggle-btn:hover,
+        html:not(.dark) button[onclick="toggleTheme()"]:hover {
+            background-color: rgba(196, 163, 90, 0.18) !important;
+            color: #141414 !important;
+        }
+        html:not(.dark) .cc-panel-toggle-btn[aria-expanded="true"] {
+            background-color: rgba(255, 122, 0, 0.14) !important;
+            border-color: #FF7A00 !important;
+            color: #C45C00 !important;
+        }
+        html:not(.dark) aside.player-side-panel {
+            background-color: #FFFFFF !important;
+            border-color: rgba(196, 163, 90, 0.3) !important;
+            color: #1A1815 !important;
+        }
+        html:not(.dark) aside.player-side-panel .text-gray-200,
+        html:not(.dark) aside.player-side-panel .text-gray-300,
+        html:not(.dark) aside.player-side-panel .text-gray-400 {
+            color: #4A453B !important;
+        }
+        html:not(.dark) aside.player-side-panel .text-white {
+            color: #141414 !important;
+        }
+        html:not(.dark) aside.player-side-panel .bg-white\/5 {
+            background-color: #F4F1EA !important;
+        }
+        html:not(.dark) aside.player-side-panel .border-white\/5,
+        html:not(.dark) aside.player-side-panel .border-white\/10 {
+            border-color: rgba(196, 163, 90, 0.25) !important;
+        }
+        html:not(.dark) #player-cover-art ~ div .text-white,
+        html:not(.dark) #player-cover-art ~ div .text-gray-300 {
+            color: #FFFFFF !important;
+        }
+        html:not(.dark) #sidebar-verse-widget .text-gray-100 {
+            color: #FFFFFF !important;
+        }
+        html:not(.dark) #mobile-player-controls {
+            background-color: #FFFFFF !important;
+            border-top-color: rgba(196, 163, 90, 0.35) !important;
+        }
+        html:not(.dark) #mobile-player-controls .text-white {
+            color: #141414 !important;
+        }
+        html:not(.dark) #mobile-player-controls .text-gray-400 {
+            color: #5C564B !important;
+        }
+        html:not(.dark) #mobile-player-controls .bg-white\/5 {
+            background-color: #F2EFE7 !important;
+            color: #141414 !important;
+        }
+        html:not(.dark) #top-hero {
+            background-color: #FFFFFF !important;
+            border-color: rgba(196, 163, 90, 0.4) !important;
+            box-shadow: 0 12px 32px rgba(20, 20, 20, 0.08) !important;
+        }
+        html:not(.dark) #top-hero .bg-gradient-to-r {
+            background: linear-gradient(to right, #FFFFFF 0%, rgba(255, 255, 255, 0.92) 48%, rgba(255, 255, 255, 0.25) 100%) !important;
+        }
+        html:not(.dark) #top-hero .bg-gradient-to-t {
+            background: linear-gradient(to top, rgba(255, 255, 255, 0.9) 0%, transparent 100%) !important;
+        }
+        html:not(.dark) #hero-title {
+            color: #141414 !important;
+        }
+        html:not(.dark) #hero-subtitle {
+            color: #3F3B34 !important;
+        }
+        html:not(.dark) #playback-status,
+        html:not(.dark) #spectrum-toggle,
+        html:not(.dark) #top-hero a[href="/milion"] {
+            color: #8A651C !important;
+        }
+        html:not(.dark) #top-hero .bg-black\/60,
+        html:not(.dark) #top-hero .bg-black\/50,
+        html:not(.dark) #top-hero .bg-black\/40 {
+            background-color: rgba(255, 255, 255, 0.88) !important;
+            border-color: rgba(196, 163, 90, 0.45) !important;
+            color: #1A1815 !important;
+        }
+        html:not(.dark) #hero-badge-channel {
+            color: #8A651C !important;
+        }
+        html:not(.dark) #hero-badge-status {
+            color: #0F7A52 !important;
+        }
+        html:not(.dark) #hero-track-ticker {
+            color: #1A1815 !important;
+        }
+        html:not(.dark) #hero-time-ticker {
+            color: #6B6559 !important;
+        }
+        html:not(.dark) .gold-gradient-text {
+            background: linear-gradient(135deg, #B88D34 0%, #8F6719 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        html:not(.dark) .cc-station-pill {
+            background-color: #FFFFFF !important;
+            border-color: rgba(196, 163, 90, 0.4) !important;
+            color: #1A1815 !important;
+        }
+        html:not(.dark) .cc-station-pill:hover {
+            border-color: #FF7A00 !important;
+            color: #C45C00 !important;
+        }
+        html:not(.dark) .filter-pill:not(.active):not(.bg-amber-500) {
+            background-color: #FFFFFF !important;
+            border-color: rgba(196, 163, 90, 0.32) !important;
+            color: #3F3B34 !important;
+        }
+        html:not(.dark) main h2,
+        html:not(.dark) main section h2 {
+            color: #141414 !important;
+        }
+        html:not(.dark) main > section > div > span.text-gray-400 {
+            color: #5C564B !important;
+        }
+        html:not(.dark) main .glass-panel.channel-card,
+        html:not(.dark) main .glass-panel.playlist-card {
+            border-color: rgba(196, 163, 90, 0.32) !important;
+            box-shadow: 0 6px 20px rgba(20, 20, 20, 0.08) !important;
+        }
+        html:not(.dark) ::-webkit-scrollbar-track {
+            background: rgba(240, 236, 228, 0.8);
+        }
+        html:not(.dark) ::-webkit-scrollbar-thumb {
+            background: rgba(196, 163, 90, 0.45);
+        }
+        html:not(.dark) input[type="range"] {
+            background: rgba(20, 20, 20, 0.16);
+        }
     </style>
     <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261030_edge10">
     <link rel="stylesheet" href="/css/cc-edge-cue.css?v=20261021_1">
@@ -354,8 +573,8 @@
                 <span class="hidden sm:inline">wspieramTO</span>
                 <span class="sm:hidden">Wesprzyj</span>
             </a>
-            <button onclick="toggleTheme()" class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 text-[#8A8578] hover:text-[#E8C97A] flex items-center justify-center transition text-sm" title="Przełącz motyw" aria-label="Przełącz motyw">
-                <i class="fa-solid fa-moon"></i>
+            <button type="button" id="toggle-theme-btn" onclick="toggleTheme()" class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[#8A8578] hover:text-[#E8C97A] flex items-center justify-center transition text-sm" title="Przełącz tryb jasny / ciemny" aria-label="Przełącz na tryb ciemny">
+                <i id="toggle-theme-icon" class="fa-solid fa-moon" aria-hidden="true"></i>
             </button>
             <button type="button" id="toggle-right-panel-btn" onclick="toggleSidePanel('right')" aria-expanded="false" aria-controls="player-right-sidebar" aria-label="Otwórz panel boczny odtwarzacza i kolejki" title="Panel odtwarzacza i kolejki" class="cc-panel-toggle-btn hidden md:inline-flex items-center justify-center w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[#EDE6D6] hover:text-[#E8C97A] transition flex-shrink-0 cursor-pointer">
                 <i id="toggle-right-panel-icon" class="fa-solid fa-sliders text-sm" aria-hidden="true"></i>
@@ -433,13 +652,13 @@
                     </div>
                     <div class="space-y-1">
                         <!-- Radio Biblia -->
-                        <div onclick="playStation('biblia')" id="side-item-biblia" class="channel-side-item group flex items-center gap-3 p-2 rounded-xl cursor-pointer transition bg-white/5 border border-[rgba(212,169,74,0.3)]">
+                        <div onclick="playStation('biblia')" id="side-item-biblia" class="channel-side-item group flex items-center gap-3 p-2 rounded-xl cursor-pointer transition hover:bg-white/5 border border-transparent hover:border-white/10">
                             <div class="w-9 h-9 rounded-lg bg-[rgba(212,169,74,0.15)] border border-[rgba(212,169,74,0.35)] flex items-center justify-center text-[#D4A94A] flex-shrink-0 group-hover:scale-105 transition">
                                 <i class="fa-solid fa-bible text-sm"></i>
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-center justify-between">
-                                    <span class="text-xs font-bold text-white truncate">Radio Biblia</span>
+                                    <span class="text-xs font-bold text-gray-200 group-hover:text-white truncate">Radio Biblia</span>
                                     <span class="text-[9px] font-bold text-emerald-400 flex items-center gap-1">• LIVE</span>
                                 </div>
                                 <p class="text-[10px] text-gray-400 truncate">Biblia czytana 24/7</p>
@@ -447,13 +666,13 @@
                         </div>
 
                         <!-- Radio Christian Culture -->
-                        <div onclick="playStation('cc')" id="side-item-cc" class="channel-side-item group flex items-center gap-3 p-2 rounded-xl cursor-pointer transition hover:bg-white/5 border border-transparent hover:border-white/10">
+                        <div onclick="playStation('cc')" id="side-item-cc" class="channel-side-item group flex items-center gap-3 p-2 rounded-xl cursor-pointer transition bg-white/5 border border-[rgba(212,169,74,0.3)]">
                             <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 flex-shrink-0 group-hover:scale-105 transition">
                                 <i class="fa-solid fa-cross text-sm"></i>
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-center justify-between">
-                                    <span class="text-xs font-bold text-gray-200 group-hover:text-white truncate">Radio CC</span>
+                                    <span class="text-xs font-bold text-white truncate">Polskie Radio CC</span>
                                     <span class="text-[9px] font-bold text-emerald-400">• LIVE</span>
                                 </div>
                                 <p class="text-[10px] text-gray-400 truncate">Kultura · Edukacja · Inspiracja</p>
@@ -585,18 +804,18 @@
                 <div class="relative z-10 max-w-xl">
                     <div class="flex items-center justify-between mb-3 flex-wrap gap-2">
                         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-amber-400/40 text-[11px] font-bold text-amber-300 shadow-md">
-                            <span id="hero-badge-channel">RADIO BIBLIA</span>
+                            <span id="hero-badge-channel">POLSKIE RADIO CC</span>
                             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                             <span id="hero-badge-status" class="text-emerald-400">LIVE</span>
                         </div>
                     </div>
 
                     <h1 id="hero-title" class="text-2xl md:text-4xl font-extrabold text-white tracking-tight leading-tight mb-2">
-                        Biblia czytana <span class="gold-gradient-text">24 godziny</span> na dobę, 7 dni w tygodniu.
+                        Polskie Radio <span class="gold-gradient-text">Christian Culture</span> 24/7.
                     </h1>
 
                     <p id="hero-subtitle" class="text-xs md:text-sm text-gray-300 font-medium mb-6 line-clamp-2">
-                        Doświadczaj żywego Słowa Bożego bez przerw, w doskonałej jakości studyjnej lektora.
+                        Transmisja radiowa na żywo łącząca muzykę, rozważania Słowa Bożego i programy autorskie.
                     </p>
 
                     <p id="playback-status" role="status" aria-live="polite" class="text-xs text-amber-200 mb-3">Gotowy do odtwarzania</p>
@@ -627,12 +846,48 @@
 
                         <!-- Ticker bieżącego wersetu / utworu -->
                         <div class="flex items-center gap-2 text-xs font-semibold text-amber-200/90 bg-black/40 px-3 py-1.5 rounded-lg border border-amber-500/20">
-                            <span id="hero-track-ticker" class="truncate max-w-[200px] md:max-w-[280px]">Radio Biblia — strumień na żywo</span>
-                            <span id="hero-time-ticker" class="text-gray-400 font-mono text-[11px]">- 23:17</span>
+                            <span id="hero-track-ticker" class="truncate max-w-[200px] md:max-w-[280px]">Polskie Radio Christian Culture — Sygnał na żywo 24/7</span>
+                            <span id="hero-time-ticker" class="text-gray-400 font-mono text-[11px]">LIVE STREAM</span>
                         </div>
                     </div>
                 </div>
             </section>
+
+            <!-- 1B. SZYBKI WYBÓR STACJI RADIOWEJ (WIDOCZNY OD RAZU PRZY ZAMKNIĘTYCH PANELACH) -->
+            <div id="hero-station-switcher" role="group" aria-label="Wybór stacji radiowej" class="flex items-center gap-2 overflow-x-auto pb-1 max-w-full">
+                <button type="button" data-station-pill="cc" onclick="playStation('cc')" aria-pressed="true" class="cc-station-pill is-active">
+                    <i class="fa-solid fa-globe text-[11px]" aria-hidden="true"></i>
+                    <span>Polskie Radio CC</span>
+                </button>
+                <button type="button" data-station-pill="biblia" onclick="playStation('biblia')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-bible text-[11px]" aria-hidden="true"></i>
+                    <span>Radio Biblia</span>
+                </button>
+                <button type="button" data-station-pill="muzyka" onclick="playStation('muzyka')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-music text-[11px]" aria-hidden="true"></i>
+                    <span>Radio Muzyka</span>
+                </button>
+                <button type="button" data-station-pill="slowo" onclick="playStation('slowo')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-comment-dots text-[11px]" aria-hidden="true"></i>
+                    <span>Radio Słowo</span>
+                </button>
+                <button type="button" data-station-pill="wyklady" onclick="playStation('wyklady')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-graduation-cap text-[11px]" aria-hidden="true"></i>
+                    <span>Radio Wykłady</span>
+                </button>
+                <button type="button" data-station-pill="clashofminds" onclick="playStation('clashofminds')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-scroll text-[11px]" aria-hidden="true"></i>
+                    <span>Clash of Minds</span>
+                </button>
+                <button type="button" data-station-pill="ccwomen" onclick="playStation('ccwomen')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-heart text-[11px]" aria-hidden="true"></i>
+                    <span>Radio CC Women</span>
+                </button>
+                <button type="button" data-station-pill="pozytywne_audio" onclick="playStation('pozytywne_audio')" aria-pressed="false" class="cc-station-pill">
+                    <i class="fa-solid fa-headphones text-[11px]" aria-hidden="true"></i>
+                    <span>Pozytywne Audio</span>
+                </button>
+            </div>
 
             <!-- 2. PIGUŁKI FILTRÓW TREŚCI -->
             <div class="flex items-center gap-2 overflow-x-auto pb-1 max-w-full text-xs">
@@ -1119,10 +1374,10 @@
          ═══════════════════════════════════════════════════════════════ -->
     <div id="mobile-player-controls" class="md:hidden flex-shrink-0 bg-[#121212] border-t border-[rgba(212,169,74,0.18)] p-3 flex items-center justify-between z-40">
         <div class="flex items-center gap-3 min-w-0 flex-1 mr-2">
-            <img loading="lazy" decoding="async" id="mobile-thumb" src="/images/player/art-chan-biblia-opt.webp" class="w-10 h-10 rounded-lg object-cover flex-shrink-0 border border-[rgba(212,169,74,0.3)]">
+            <img loading="lazy" decoding="async" id="mobile-thumb" src="/images/player/art-chan-cc-opt.webp" class="w-10 h-10 rounded-lg object-cover flex-shrink-0 border border-[rgba(212,169,74,0.3)]">
             <div class="min-w-0">
-                <span id="mobile-title" class="text-xs font-bold text-white truncate block">Radio Biblia</span>
-                <p id="mobile-desc" class="text-[10px] text-gray-400 truncate">Biblia czytana 24/7</p>
+                <span id="mobile-title" class="text-xs font-bold text-white truncate block">Polskie Radio CC</span>
+                <p id="mobile-desc" class="text-[10px] text-gray-400 truncate">Kultura · Edukacja · Inspiracja</p>
             </div>
         </div>
 
@@ -1171,17 +1426,17 @@
             },
             cc: {
                 id: 'cc',
-                title: 'Radio Christian Culture',
+                title: 'Polskie Radio Christian Culture',
                 subtitle: 'Kultura · Edukacja · Inspiracja',
                 type: 'live',
                 streamUrl: 'https://stream.zeno.fm/vz96pvl3pnktv',
                 badge: 'LIVE',
-                heroBadge: 'CHRISTIAN CULTURE',
+                heroBadge: 'POLSKIE RADIO CC',
                 cover: '/images/player/art-chan-cc-opt.webp',
                 heroImg: '/images/player/hero-pure-art-opt.webp',
-                headline: 'Główny nurt: <span class="gold-gradient-text">Christian Culture Network</span>.',
+                headline: 'Polskie Radio <span class="gold-gradient-text">Christian Culture</span> 24/7.',
                 desc: 'Transmisja radiowa na żywo łącząca muzykę, rozważania Słowa Bożego i programy autorskie.',
-                ticker: 'Radio Christian Culture - Sygnał Ogólnopolski 24/7',
+                ticker: 'Polskie Radio Christian Culture — Sygnał na żywo 24/7',
                 timeText: 'LIVE STREAM'
             },
             wyklady: {
@@ -1592,7 +1847,7 @@
         let currentQueue = [];
 
         // Stan odtwarzacza
-        let currentItem = LIVE_STATIONS.biblia;
+        let currentItem = LIVE_STATIONS.cc;
         let isPlaying = false;
         let isMuted = false;
         let currentVolume = 0.8;
@@ -1855,6 +2110,11 @@
                 activeSide.classList.add('bg-white/5', 'border-amber-500/30');
                 activeSide.classList.remove('border-transparent');
             }
+            document.querySelectorAll('[data-station-pill]').forEach(pill => {
+                const active = pill.getAttribute('data-station-pill') === id;
+                pill.classList.toggle('is-active', active);
+                pill.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
 
             if (st.type === 'live') {
                 switchEngine('native');
@@ -2295,8 +2555,20 @@
             }
         }
 
+        function applyThemeUI() {
+            const isDark = document.documentElement.classList.contains('dark');
+            const icon = document.getElementById('toggle-theme-icon');
+            const btn = document.getElementById('toggle-theme-btn');
+            const meta = document.getElementById('cc-theme-color-meta');
+            if (icon) icon.className = isDark ? 'fa-solid fa-sun text-sm' : 'fa-solid fa-moon text-sm';
+            if (btn) btn.setAttribute('aria-label', isDark ? 'Przełącz na tryb jasny' : 'Przełącz na tryb ciemny');
+            if (meta) meta.setAttribute('content', isDark ? '#050505' : '#FFFFFF');
+        }
+
         function toggleTheme() {
-            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('cc-player-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+            applyThemeUI();
         }
 
         function toggleSidePanel(side, forceOpen) {
@@ -2361,17 +2633,18 @@
             document.getElementById('volume-bar').setAttribute('aria-label', 'Głośność');
             document.querySelector('button[onclick="toggleMute()"]').setAttribute('aria-label', 'Wycisz lub włącz dźwięk');
             updateHeroAndPlayerUI(
-                LIVE_STATIONS.biblia.title,
-                LIVE_STATIONS.biblia.subtitle,
-                LIVE_STATIONS.biblia.badge,
-                LIVE_STATIONS.biblia.heroBadge,
-                LIVE_STATIONS.biblia.cover,
-                LIVE_STATIONS.biblia.heroImg,
-                LIVE_STATIONS.biblia.headline,
-                LIVE_STATIONS.biblia.desc,
-                LIVE_STATIONS.biblia.ticker,
-                LIVE_STATIONS.biblia.timeText
+                LIVE_STATIONS.cc.title,
+                LIVE_STATIONS.cc.subtitle,
+                LIVE_STATIONS.cc.badge,
+                LIVE_STATIONS.cc.heroBadge,
+                LIVE_STATIONS.cc.cover,
+                LIVE_STATIONS.cc.heroImg,
+                LIVE_STATIONS.cc.headline,
+                LIVE_STATIONS.cc.desc,
+                LIVE_STATIONS.cc.ticker,
+                LIVE_STATIONS.cc.timeText
             );
+            applyThemeUI();
             onVolumeChange(80);
             setPlaybackState(false);
         });
