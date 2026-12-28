@@ -134,9 +134,25 @@ const SHARED_CSS = `
   .section-block{margin-top:34px}
   .section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;flex-wrap:wrap}
   .section-title h2{margin:0;font:700 24px/1.2 'Merriweather',Georgia,serif;color:var(--ink)}
-  .cc-two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:start}
-  .audio-left-col{position:sticky;top:84px;display:grid;gap:18px;order:2}
-  .content-right-col{display:grid;gap:24px;min-width:0;order:1}
+  .cc-two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:start;min-width:0;max-width:100%}
+  .cc-two-col>*{min-width:0;max-width:100%}
+  .audio-left-col{display:grid;gap:18px;order:2;min-width:0;max-width:100%}
+  .content-right-col{display:grid;gap:24px;min-width:0;max-width:100%;order:1}
+  .hero-media.is-custom{aspect-ratio:auto;background:#0a0b0e}
+  .hero-media.is-custom img{width:100%;height:auto;max-width:100%;object-fit:contain;opacity:1;display:block}
+  .promo-3d-wrap{display:grid;gap:14px}
+  .promo-3d-head{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--crimson)}
+  .promo-3d-head::before{content:'';width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .promo-3d-grid{display:grid;gap:14px;perspective:900px}
+  .promo-3d-card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 8px 22px rgba(10,11,14,.08);transform-style:preserve-3d;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;text-decoration:none}
+  .promo-3d-card:hover{box-shadow:0 16px 34px rgba(10,11,14,.16);border-color:var(--gold)}
+  .promo-3d-media{position:relative;aspect-ratio:16/9;background:#0a0b0e;overflow:hidden}
+  .promo-3d-media img{width:100%;height:100%;object-fit:cover;display:block}
+  .promo-3d-badge{position:absolute;top:10px;left:10px;background:rgba(10,11,14,.86);color:#E2CC9A;border:1px solid rgba(196,163,90,.55);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+  .promo-3d-body{padding:12px 14px 14px;display:grid;gap:4px}
+  .promo-3d-body strong{font-size:15px;line-height:1.3;color:var(--ink)}
+  .promo-3d-body span{font-size:13px;line-height:1.45;color:var(--muted)}
+  @media(prefers-reduced-motion:reduce){.promo-3d-card{transition:none;transform:none!important}}
   .right-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
   .audio-left-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:14px}
   .audio-left-eyebrow{display:inline-flex;align-items:center;gap:6px;color:var(--crimson);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
@@ -177,15 +193,18 @@ const SHARED_CSS = `
   .city-chip{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#374151;font-size:14px;font-weight:600}
   .city-chip:hover{border-color:var(--crimson);color:var(--crimson)}
   .city-chip.is-active{background:var(--crimson);border-color:var(--crimson);color:#fff}
-  footer.site-foot{background:var(--black);color:#d1d5db;padding:28px 0 40px;font-size:13px;margin-top:44px}
+  footer.site-foot{background:var(--black);color:#d1d5db;padding:28px 0 92px;font-size:13px;margin-top:44px}
   .foot-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
   .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
   .foot-brand img{width:28px;height:28px;object-fit:contain;background:transparent}
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
   @media(max-width:960px){
+    .wrap{width:100%;padding-inline:12px}
     .cc-two-col{grid-template-columns:1fr}
-    .audio-left-col{position:static;order:0}
-    .content-right-col{order:0}
+    .content-right-col{order:1}
+    .audio-left-col{position:static;order:2}
+    .ny-article{padding:20px 18px}
+    .hero-body{padding:18px}
     .right-subgrid{grid-template-columns:1fr}
     .editorial-grid{grid-template-columns:1fr}
     .cards-3{grid-template-columns:1fr}
@@ -282,6 +301,37 @@ const LATEST_PARTS = LATEST_EP.audio.hostedB64Parts || 9;
 const LATEST_DUR = `${Math.floor((LATEST_EP.durationSeconds || 181) / 60)}:${String((LATEST_EP.durationSeconds || 181) % 60).padStart(2, '0')}`;
 const LATEST_DATE_LABEL = `${LATEST_EP.date} • ${LATEST_EP.edition || 'wydanie dnia'}`;
 const LATEST_VERSE_URL = (LATEST_EP.verse && LATEST_EP.verse.url) || '/biblia-christian-culture/jeremiasza/29/#w7';
+
+const PROMO_TILES = [
+  { badge: 'AI • 24/7', title: 'Wyszukiwarka AI Christian Culture', desc: 'Szukaj w całym ekosystemie od pierwszej litery.', href: '/wyszukiwarka', img: '/images/homepage/art-gpt.jpg' },
+  { badge: 'Najpopularniejsze', title: 'Biblia Christian Culture', desc: 'Czytaj i scrolluj Pismo Święte bez reklam — także Słowo po Słowie.', href: '/biblia-christian-culture/', img: '/images/homepage/art-biblia.jpg' },
+  { badge: '365 DNI', title: 'Poranki z Jezusem', desc: 'Codzienna inspiracja i modlitwa na każdy dzień roku.', href: '/bozeporanki', img: '/images/boze-poranki/hero-panorama-2027.jpg' },
+  { badge: 'Nowość', title: 'Polskie Radio Christian Culture', desc: 'Strona główna, audycje na żywo i muzyka uwielbienia 24/7.', href: '/', img: '/images/homepage/art-lumina.jpg' },
+  { badge: 'Akademia', title: 'Akademia Biblijna & Kurs Codzienny', desc: 'Codzienne lekcje wiary i rozwój duchowy za darmo.', href: '/akademia', img: '/images/academy/academy_hero_main-opt.webp' },
+  { badge: 'Rozważania', title: 'Dobrze, że jesteś', desc: 'Ciepłe, codzienne słowa nadziei i otuchy dla Ciebie.', href: '/dobrze-ze-jestes', img: '/images/homepage/art-dzj.jpg' },
+  { badge: 'Kino VOD', title: 'Kino Chrześcijańskie VOD', desc: 'Wartościowe filmy fabularne i dokumenty bez opłat.', href: '/vod', img: '/images/podcasts/hero-podcasts.jpg' },
+  { badge: 'Misja CC', title: 'Fundacja & wspieramTO', desc: 'Pomóż utrzymać wszystkie treści biblijne bezpłatnymi.', href: '/wspieraj', img: '/images/banners/banner-global-support.jpg' }
+];
+
+function renderPromo3DCards() {
+  return `<section class="promo-3d-wrap" aria-label="Polecane w Christian Culture">
+          <h3 class="promo-3d-head">Polecane w Christian Culture</h3>
+          <div class="promo-3d-grid">
+            ${PROMO_TILES.map(t => `<a class="promo-3d-card" href="${t.href}">
+              <div class="promo-3d-media">
+                <img src="${t.img}" alt="${esc(t.title)}" width="640" height="360" loading="lazy" decoding="async">
+                <span class="promo-3d-badge">${esc(t.badge)}</span>
+              </div>
+              <div class="promo-3d-body">
+                <strong>${esc(t.title)}</strong>
+                <span>${esc(t.desc)}</span>
+              </div>
+            </a>`).join('\n            ')}
+          </div>
+        </section>`;
+}
+
+const TILT_JS = `(()=>{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('.promo-3d-card').forEach(c=>{c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+(x*9).toFixed(2)+'deg) rotateX('+(-y*7).toFixed(2)+'deg) translateY(-3px)';});c.addEventListener('pointerleave',()=>{c.style.transform='';});});})();`;
 
 const NEWYEAR_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'news-newyear-2027.json'), 'utf8'));
 
@@ -399,11 +449,12 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
           </div>
           <a class="pill-btn" href="/wiadomo%C5%9Bci/" style="width:100%"><span>Pełne archiwum wydań</span>${ICON.arrow}</a>
         </section>
+${renderPromo3DCards()}
       </aside>
       <div class="content-right-col">
         <article class="hero-card">
-          <div class="hero-media">
-            <img src="${hero.src}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager"${hero.isCustom ? ' style="object-fit:contain;opacity:1;background:#0a0b0e"' : ''}>
+          <div class="hero-media${hero.isCustom ? ' is-custom' : ''}">
+            <img src="${hero.src}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager">
             ${hero.isCustom ? '' : `<div class="hero-media-scrim"></div>
             <div class="hero-media-badges">
               <span class="tag-red">${ICON.pin}<span>${esc(city.region)}</span></span>
@@ -426,7 +477,7 @@ ${ny ? `        <article class="ny-article" id="blogoslawienstwo-2027" aria-labe
           <blockquote class="ny-quote">„${esc(ny.verseText)}”<cite>— ${esc(ny.verseRef)}</cite></blockquote>
           <div class="ny-foot">
             <span>Redakcja CCN News • Christian Culture • 28 grudnia 2026</span>
-            <button type="button" class="pill-btn" onclick="var d={title:${JSON.stringify(ny.title)},text:${JSON.stringify(ny.blessing)},url:${JSON.stringify(canonical + '#blogoslawienstwo-2027')}};if(navigator.share){navigator.share(d).catch(()=>{});}else if(navigator.clipboard){navigator.clipboard.writeText(d.url).then(()=>{this.querySelector('span').textContent='Link skopiowany';}).catch(()=>{});}if(typeof gtag==='function'){gtag('event','share_click',{event_category:'ccn_newyear',page_path:location.pathname});}">${ICON.share}<span>udostępniamTO</span></button>
+            <button type="button" class="pill-btn" id="nyShareBtn" data-title="${esc(ny.title)}" data-text="${esc(ny.blessing)}" data-url="${esc(canonical + '#blogoslawienstwo-2027')}">${ICON.share}<span>udostępniamTO</span></button>
           </div>
         </article>` : ''}
         <div class="right-subgrid">
@@ -547,6 +598,16 @@ ${renderFooter(`CCN News • ${city.name}`, `polskieradio.cc/news/${city.slug}`)
     seeking = false;
     try { await ensureAudio(); if (isFinite(audio.duration) && audio.duration > 0) audio.currentTime = Number(seek.value) / 1000 * audio.duration; } catch {}
   });
+  const nyBtn = document.getElementById('nyShareBtn');
+  if (nyBtn) {
+    nyBtn.addEventListener('click', () => {
+      const d = { title: nyBtn.dataset.title || '', text: nyBtn.dataset.text || '', url: nyBtn.dataset.url || location.href };
+      if (navigator.share) navigator.share(d).catch(() => {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(d.url).then(() => { const sp = nyBtn.querySelector('span'); if (sp) sp.textContent = 'Link skopiowany'; }).catch(() => {});
+      if (typeof gtag === 'function') gtag('event', 'share_click', { event_category: 'ccn_newyear', page_path: location.pathname });
+    });
+  }
+  ${TILT_JS}
 })();
 </script>
 </body>
@@ -843,6 +904,16 @@ ${renderFooter('Wiadomości Christian Culture • Media Bliżej Boga', 'polskier
       if (typeof gtag === 'function') gtag('event', 'share_click', { event_category: 'ccn_wiadomosci', page_path: location.pathname });
     } catch {}
   });
+  const nyBtn = document.getElementById('nyShareBtn');
+  if (nyBtn) {
+    nyBtn.addEventListener('click', () => {
+      const d = { title: nyBtn.dataset.title || '', text: nyBtn.dataset.text || '', url: nyBtn.dataset.url || location.href };
+      if (navigator.share) navigator.share(d).catch(() => {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(d.url).then(() => { const sp = nyBtn.querySelector('span'); if (sp) sp.textContent = 'Link skopiowany'; }).catch(() => {});
+      if (typeof gtag === 'function') gtag('event', 'share_click', { event_category: 'ccn_newyear', page_path: location.pathname });
+    });
+  }
+  ${TILT_JS}
 })();
 </script>
 </body>
