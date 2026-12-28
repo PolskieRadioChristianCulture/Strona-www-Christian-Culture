@@ -233,26 +233,58 @@ function renderReportCityBanner() {
     </section>`;
 }
 
+const GA4_SNIPPET = `<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
+  document.addEventListener('click',function(e){var b=e.target&&e.target.closest&&e.target.closest('#cc-report-city-banner a');if(b&&typeof gtag==='function'){gtag('event','city_report_click',{event_category:'ccn_news',page_path:location.pathname});}});
+</script>`;
+
 function resolveCityHero(slug) {
   const localPath = path.join(ROOT, 'images', 'news', 'miasta', `${slug}.jpg`);
-  if (fs.existsSync(localPath)) return `/images/news/miasta/${slug}.jpg`;
-  return '/images/podcasts/hero-podcasts.jpg';
+  if (fs.existsSync(localPath)) return { src: `/images/news/miasta/${slug}.jpg`, isCustom: true };
+  return { src: '/images/podcasts/hero-podcasts.jpg', isCustom: false };
 }
 
 function renderCityPage(city, idx) {
   const verse = readyVerses[idx % readyVerses.length];
-  const heroImg = resolveCityHero(city.slug);
+  const hero = resolveCityHero(city.slug);
+  const ogImg = hero.isCustom
+    ? `https://polskieradio.cc${hero.src}`
+    : 'https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg';
   const canonical = `https://polskieradio.cc/news/${city.slug}`;
   const lead = `Najważniejsze wydarzenia z ${city.gen} i okolic w świetle Słowa Bożego — spokojnie, rzetelnie i z nadzieją na każdy dzień.`;
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: `CCN News ${city.name} — Wiadomości lokalne`,
-    description: lead,
-    url: canonical,
-    inLanguage: 'pl-PL',
-    isPartOf: { '@type': 'WebSite', name: 'CCN News', url: 'https://polskieradio.cc/news' },
-    about: { '@type': 'City', name: city.name }
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: `CCN News ${city.name} — Wiadomości lokalne`,
+        description: lead,
+        url: canonical,
+        inLanguage: 'pl-PL',
+        isPartOf: { '@type': 'WebSite', name: 'CCN News — Christian Culture', url: 'https://polskieradio.cc/news' },
+        about: { '@type': 'City', name: city.name }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Christian Culture', item: 'https://polskieradio.cc/' },
+          { '@type': 'ListItem', position: 2, name: 'CCN News', item: 'https://polskieradio.cc/news' },
+          { '@type': 'ListItem', position: 3, name: city.name, item: canonical }
+        ]
+      },
+      {
+        '@type': 'NewsMediaOrganization',
+        name: 'CCN News — Christian Culture',
+        url: 'https://polskieradio.cc/news',
+        logo: 'https://polskieradio.cc/images/logo-christian-culture-zloty-glob.png',
+        email: 'kontakt@polskieradio.cc'
+      }
+    ]
   };
 
   return `<!doctype html>
@@ -260,14 +292,24 @@ function renderCityPage(city, idx) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  ${GA4_SNIPPET}
   <title>CCN News ${esc(city.name)} — Wiadomości lokalne | Christian Culture</title>
   <meta name="description" content="${esc(lead)}">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Christian Culture">
+  <meta name="theme-color" content="#b91c1c">
   <link rel="canonical" href="${canonical}">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="CCN News — Christian Culture">
   <meta property="og:title" content="CCN News ${esc(city.name)} — Wiadomości lokalne">
   <meta property="og:description" content="${esc(lead)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="https://polskieradio.cc/images/stopka-christian-culture.jpg">
+  <meta property="og:image" content="${ogImg}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CCN News ${esc(city.name)} — Wiadomości lokalne">
+  <meta name="twitter:description" content="${esc(lead)}">
+  <meta name="twitter:image" content="${ogImg}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
@@ -289,11 +331,11 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
     <div class="editorial-grid">
       <article class="hero-card">
         <div class="hero-media">
-          <img src="${heroImg}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager">
-          <div class="hero-media-scrim"></div>
+          <img src="${hero.src}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager"${hero.isCustom ? ' style="object-fit:contain;opacity:1;background:#0a0b0e"' : ''}>
+          ${hero.isCustom ? '' : `<div class="hero-media-scrim"></div>
           <div class="hero-media-badges">
             <span class="tag-red">${ICON.pin}<span>${esc(city.region)}</span></span>
-          </div>
+          </div>`}
         </div>
         <div class="hero-body">
           <h1>Wiadomości ${esc(city.name)}</h1>
@@ -381,22 +423,63 @@ function renderWiadomosciPage() {
     }))
   });
 
+  const wiadJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: 'Wiadomości Christian Culture — wydanie audio',
+        description: 'Codzienny, około trzyminutowy serwis informacyjny Christian Culture z wersetem z Biblii Christian Culture i wspólną modlitwą.',
+        url: 'https://polskieradio.cc/wiadomo%C5%9Bci/',
+        inLanguage: 'pl-PL'
+      },
+      {
+        '@type': 'PodcastSeries',
+        name: 'Wiadomości Christian Culture',
+        description: 'Codzienne wiadomości w świetle nadziei z wersetem Biblii Christian Culture i wspólną modlitwą.',
+        url: 'https://polskieradio.cc/wiadomo%C5%9Bci/',
+        inLanguage: 'pl-PL',
+        image: 'https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg',
+        publisher: { '@type': 'Organization', name: 'Christian Culture', url: 'https://polskieradio.cc/' }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Christian Culture', item: 'https://polskieradio.cc/' },
+          { '@type': 'ListItem', position: 2, name: 'CCN News', item: 'https://polskieradio.cc/news' },
+          { '@type': 'ListItem', position: 3, name: 'Wiadomości Audio', item: 'https://polskieradio.cc/wiadomo%C5%9Bci/' }
+        ]
+      }
+    ]
+  };
+
   return `<!doctype html>
 <html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  ${GA4_SNIPPET}
   <title>Wiadomości Christian Culture | polskieradio.cc/wiadomości</title>
   <meta name="description" content="Codzienny, około trzyminutowy serwis informacyjny Christian Culture: najważniejsze informacje dnia, werset z Biblii Christian Culture i wspólna modlitwa.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Christian Culture">
+  <meta name="theme-color" content="#b91c1c">
   <link rel="canonical" href="https://polskieradio.cc/wiadomo%C5%9Bci/">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="CCN News — Christian Culture">
   <meta property="og:title" content="Wiadomości Christian Culture">
   <meta property="og:description" content="Jezus Chrystus w centrum, dobre słowo i najważniejsze informacje dnia — z wersetem Biblii Christian Culture oraz wspólną modlitwą.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://polskieradio.cc/wiadomo%C5%9Bci/">
-  <meta property="og:image" content="https://polskieradio.cc/images/stopka-christian-culture.jpg">
+  <meta property="og:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wiadomości Christian Culture">
+  <meta name="twitter:description" content="Codzienny serwis informacyjny Christian Culture z wersetem dnia i wspólną modlitwą.">
+  <meta name="twitter:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;1,400&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <script type="application/ld+json">${JSON.stringify(wiadJsonLd)}</script>
   <style>${SHARED_CSS}</style>
 </head>
 <body>
@@ -558,6 +641,7 @@ ${renderFooter('Wiadomości Christian Culture • Media Bliżej Boga', 'polskier
       if (audio.src !== url) { audio.src = url; audio.load(); }
       await audio.play();
       statusEl.textContent = 'Odtwarzam: ' + ep.title;
+      if (typeof gtag === 'function') gtag('event', 'audio_play', { event_category: 'ccn_wiadomosci', episode_title: ep.title });
     } catch {}
   }
 
@@ -603,6 +687,7 @@ ${renderFooter('Wiadomości Christian Culture • Media Bliżej Boga', 'polskier
     try {
       if (navigator.share) await navigator.share(shareData);
       else { await navigator.clipboard.writeText(shareData.url); shareStatus.textContent = 'Link skopiowany — podaj dalej.'; }
+      if (typeof gtag === 'function') gtag('event', 'share_click', { event_category: 'ccn_wiadomosci', page_path: location.pathname });
     } catch {}
   });
 })();
