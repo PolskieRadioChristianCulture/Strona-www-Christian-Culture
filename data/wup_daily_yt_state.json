@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-26T16:08:19.117Z",
+  "lastRunAt": "2026-12-27T14:22:06.370Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -2559,6 +2559,79 @@
       },
       "scheduledYmd": "2026-12-28",
       "scheduledTime": "16:45"
+    },
+    "36": {
+      "seq": 36,
+      "epCode": "036",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/TihTwsfVQoU",
+          "title": "036. What If Adam And Eve Never Sinned? (FAQ) | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:07:23.152Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/cbsniCSlAK0",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:09:20.720Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/idWzoEiTH9k",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:11:28.336Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/ZBK598Y6ptM",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:13:32.406Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/zh4k5ewh5i0",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:15:53.121Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/VHsWF-iJ0Ng",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:17:52.236Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/bHx58oCc4gE",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:20:04.821Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/74sHciDswzQ",
+          "title": "036. Co gdyby Adam i Ewa nigdy nie zgrzeszyli? (FAQ) | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-27T14:22:06.370Z"
+        }
+      },
+      "scheduledYmd": "2026-12-29",
+      "scheduledTime": "15:00"
     }
   }
 }

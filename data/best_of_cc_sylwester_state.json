@@ -64,8 +64,8 @@
       "groupName": "Jeśli chcesz, pomodlę się o Ciebie"
     },
     "120363428844551891@g.us": {
-      "lastSentIso": "2026-11-29T16:15:02.549Z",
-      "waveId": "wave-1-premiera",
+      "lastSentIso": "2026-12-27T10:15:02.793Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Inspiracje CC | cclite.pl"
     },
     "120363227786528130@g.us": {
@@ -84,8 +84,8 @@
       "groupName": "Werset Dnia - CC Network"
     },
     "120363298372182865@g.us": {
-      "lastSentIso": "2026-11-30T16:15:03.087Z",
-      "waveId": "wave-1-premiera",
+      "lastSentIso": "2026-12-27T10:15:02.793Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Muzyka Miłości"
     },
     "120363427337703435@g.us": {
@@ -217,7 +217,7 @@
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "lastGift": "organizer",
   "organizerXCount": 2,
-  "organizerVariantIdx": 13,
+  "organizerVariantIdx": 14,
   "organizerTablicaCount": 1,
   "organizerWaSentGroups": {
     "120363217285508754@g.us": {
@@ -266,8 +266,8 @@
       "groupName": "Śniadanie z Mistrzem"
     },
     "120363213998808959@g.us": {
-      "lastSentIso": "2026-12-09T16:15:02.852Z",
-      "waveId": "wave-3-duch-odwaga",
+      "lastSentIso": "2026-12-27T16:15:02.723Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Inspiruj*Motywuj*Wspieraj*Pocieszaj"
     },
     "120363428844551891@g.us": {
@@ -281,8 +281,8 @@
       "groupName": "Muzyka Miłości"
     },
     "120363401750409289@g.us": {
-      "lastSentIso": "2026-12-10T16:15:03.073Z",
-      "waveId": "wave-3-duch-odwaga",
+      "lastSentIso": "2026-12-27T16:15:02.723Z",
+      "waveId": "wave-5-milosc-boza",
       "groupName": "Jestem Stróżem Brata Mego"
     },
     "120363238048922102@g.us": {
@@ -388,6 +388,84 @@
   },
   "organizerWaNazirLastSentAt": null,
   "history": [
+    {
+      "timestamp": "2026-12-27T16:15:02.723Z",
+      "waveId": "wave-5-milosc-boza",
+      "ymd": "2026-12-27",
+      "gift": "organizer",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363213998808959@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798388102741_byay0",
+            "status": "pending"
+          },
+          "name": "Inspiruj*Motywuj*Wspieraj*Pocieszaj"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363401750409289@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798388103113_3ke42",
+            "status": "pending"
+          },
+          "name": "Jestem Stróżem Brata Mego"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-27T10:15:02.793Z",
+      "waveId": "wave-5-milosc-boza",
+      "ymd": "2026-12-27",
+      "gift": "album",
+      "waGift": "album",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363428844551891@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798366502814_lfva5",
+            "status": "pending"
+          },
+          "name": "Inspiracje CC | cclite.pl"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363298372182865@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798366503097_gkeyz",
+            "status": "pending"
+          },
+          "name": "Muzyka Miłości"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-26T16:15:03.006Z",
       "waveId": "wave-5-milosc-boza",

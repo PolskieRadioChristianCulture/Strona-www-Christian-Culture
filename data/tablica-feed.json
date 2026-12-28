@@ -1,183 +1,793 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:48:43Z",
+  "updatedAt": "2026-12-28T04:32:01.832Z",
   "source": "Christian Culture Ecosystem Feed",
   "canonicalUrl": "https://polskieradio.cc/Tablica",
   "items": [
     {
-      "id": "post-wiadomosci-strona-2026-12-27",
-      "cat": "misja",
-      "sourceCategory": "news",
+      "id": "post-tablica-promo-2026-12-22",
+      "cat": "spolecznosc",
+      "sourceCategory": "spolecznosc",
       "badge": "NOWOŚĆ",
       "badgeVariant": "orange",
-      "pinned": false,
+      "pinned": true,
       "preserved": false,
-      "meta": "Christian Culture · Wiadomości Christian Culture · 27 grudnia 2026",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica#post-wiadomosci-strona-2026-12-27",
-      "sourceUrl": "https://polskieradio.cc/wiadomości?utm_source=tablica&utm_medium=social&utm_campaign=wiadomosci-start",
-      "publishedAt": "2026-12-27T20:48:43Z",
-      "newUntil": "2026-12-28T20:48:43Z",
+      "meta": "Cezary Rogowski · Zaproszenie na Tablicę CC · 22 grudnia 2026",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/Tablica#post-tablica-promo-2026-12-22",
+      "sourceUrl": "https://polskieradio.cc/Tablica",
+      "publishedAt": "2026-12-22T08:51:32.733Z",
+      "newUntil": "2026-12-23T08:51:32.734Z",
       "media": {
-        "img": "/images/tablica/wiadomosci-strona-2026-12-27.svg",
-        "alt": "Codzienne Wiadomości Christian Culture — wiarygodne informacje prosto ze studia, polskieradio.cc/wiadomości",
-        "title": "Codzienne Wiadomości Christian Culture",
-        "sub": "Wiarygodne informacje prosto ze studia · polskieradio.cc/wiadomości",
-        "audioB64Base": "/audio/wiadomosci/wydanie-2026-12-27-wieczor.mp3.b64.",
-        "audioB64Parts": 9,
-        "audioLabel": "Najnowsze wydanie wieczorne — 27 grudnia 2026 r. (3:01)"
+        "img": "/images/tablica/tablica-cc-promo-2026-12-22.jpg",
+        "alt": "Zapraszam na Tablicę Christian Culture — krótkie inspiracje, Słowo Boże i dobre treści w jednym miejscu, bez chaosu mediów społecznościowych. Dołącz za darmo na polskieradio.cc/tablica.",
+        "title": "Zapraszam na Tablicę Christian Culture",
+        "sub": "Krótkie inspiracje, Słowo Boże i dobre treści w jednym miejscu — bez chaosu mediów społecznościowych."
       },
-      "body": "🎙️ Codzienne Wiadomości Christian Culture\n\nWiarygodne informacje prosto ze studia: najważniejsze wiadomości misji, werset z Biblii Christian Culture i modlitwa. Posłuchaj najnowszego wydania w odtwarzaczu poniżej albo wejdź na stronę serwisu:\n\nhttps://polskieradio.cc/wiadomości?utm_source=tablica&utm_medium=social&utm_campaign=wiadomosci-start\n\nZareaguj, skomentuj i udostępniamTO. 🙏",
+      "body": "ZAPRASZAM NA TABLICĘ CHRISTIAN CULTURE! 🧡\n\nKrótkie inspiracje, Słowo Boże, Werset Dnia, audycje radiowe, artykuły i dobre treści z całego ekosystemu w jednym miejscu — bez chaosu mediów społecznościowych i całkowicie za darmo.\n\n🎬 Obejrzyj krótkie zaproszenie wideo (9:16): https://polskieradio.cc/video/tablica-cc-promo-2026-12-22.mp4\n\nDołącz i udostępniaj dalej: udostępniamTO • wspieramTO",
       "tags": [
-        "#WiadomościChristianCulture",
         "#ChristianCulture",
-        "#BibliaChristianCulture",
+        "#TablicaCC",
+        "#SłowoBoże",
+        "#WersetDnia",
+        "#Społeczność",
         "#udostępniamTO"
       ],
       "cta": {
-        "label": "Słuchaj Wiadomości Christian Culture",
-        "href": "https://polskieradio.cc/wiadomości?utm_source=tablica&utm_medium=social&utm_campaign=wiadomosci-start",
+        "label": "Obejrzyj wideo (9:16)",
+        "href": "https://polskieradio.cc/video/tablica-cc-promo-2026-12-22.mp4",
         "orange": true
       }
     },
     {
-      "id": "post-fundacja-wieczor-2026-12-27",
-      "cat": "wszystko",
-      "sourceCategory": "fundacja",
-      "badge": "NOWOŚĆ",
+      "id": "post-podziekowania",
+      "cat": "swiadectwa",
+      "sourceCategory": "swiadectwa",
+      "badge": "PRZYPIĘTY POST",
+      "badgeVariant": "orange",
+      "pinned": true,
+      "preserved": true,
+      "meta": "Podziękowania · błogosławieństwo",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/Tablica",
+      "sourceUrl": "https://polskieradio.cc/Tablica",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "media": {
+        "img": "/images/cc-globe-flame-logo.png",
+        "alt": "Oficjalne logo Christian Culture — złoty glob z płomieniem",
+        "title": "Dziękujemy za każde wsparcie misji",
+        "sub": "Błogosławieństwo Boże dla wszystkich darczyńców Christian Culture"
+      },
+      "body": "Z całego serca dziękujemy wszystkim darczyńcom i przyjaciołom, którzy w każdej formie wspierają misję Christian Culture — modlitwą, czasem, talentem, udostępnieniem i ofiarą. Niech PAN błogosławi Wam i strzeże Was, niech rozjaśni nad Wami swoje oblicze i obdarzy Was pokojem. Dzięki Wam Ewangelia dociera dalej — bez barier, do ludzi, którzy jej potrzebują.",
+      "tags": [
+        "#wspieramTO",
+        "#udostępniamTO"
+      ],
+      "cta": {
+        "label": "WspieramTO — dołącz do misji",
+        "href": "https://polskieradio.cc/fundacja",
+        "orange": true
+      }
+    },
+    {
+      "id": "post-news-jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu",
+      "cat": "akademia",
+      "sourceCategory": "news",
+      "badge": "CCN NEWS",
       "badgeVariant": "orange",
       "pinned": false,
       "preserved": false,
-      "meta": "Christian Culture · Fundacja · 27 grudnia 2026",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica#post-fundacja-wieczor-2026-12-27",
-      "sourceUrl": "https://polskieradio.cc/fundacja?utm_source=tablica&utm_medium=social&utm_campaign=fundacja-wieczor-2026-12-27",
-      "publishedAt": "2026-12-27T18:24:36Z",
-      "newUntil": "2026-12-28T18:24:36Z",
-      "media": {
-        "img": "/images/tablica/fundacja-wieczor-2026-12-27.svg",
-        "alt": "Fundacja Christian Culture: 1 180 zł już świeci, 46% fundamentu, kamień węgielny i cegiełki o świcie, adres polskieradio.cc/fundacja",
-        "title": "1 180 zł już świeci — 46% fundamentu",
-        "sub": "Fundacja Christian Culture · polskieradio.cc/fundacja"
-      },
-      "body": "✨ 1 180 zł już świeci — 46% fundamentu Fundacji Christian Culture!\n\nBudujemy fundację, aby Ewangelia docierała do ludzi bezpłatnie — przez radio, Biblię Audio, edukację i technologię. Do celu 2 550 zł brakuje 1 370 zł, a zbiórka trwa tylko do 31 grudnia 2026 r. To około 28 cegiełek po 50 zł.\n\nwspieramTO: https://polskieradio.cc/fundacja?utm_source=tablica&utm_medium=social&utm_campaign=fundacja-wieczor-2026-12-27\nPatronite (0% prowizji): https://patronite.pl/z/fundacja-christian-culture\n\nZareaguj, skomentuj i udostępniamTO — każda modlitwa i każde udostępnienie przybliża fundament. 🙏",
+      "meta": "CCN NEWS · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/news/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu",
+      "sourceUrl": "https://polskieradio.cc/news/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu",
+      "publishedAt": "2026-12-28T04:32:01.832Z",
+      "newUntil": "2026-12-29T04:32:01.832Z",
+      "body": "Koniec roku to dla milionów rodzin presja wystawnych świąt i ryzykownych pożyczek. Sprawdź, jak zaplanować grudniowy budżet metodą kopertową, poznać twarde fakty prawne o RRSO i BNPL oraz odnaleźć wolność w biblijnym szafarstwie.",
       "tags": [
-        "#FundacjaChristianCulture",
-        "#wspieramTO",
-        "#udostępniamTO",
+        "#ChristianCulture",
+        "#CCNNews"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/news/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu",
+        "orange": true
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/finanse/art-jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu.jpg",
+        "alt": "Jak przygotować domowy budżet na grudzień bez kredytu?",
+        "title": "Jak przygotować domowy budżet na grudzień bez kredytu?",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-specjalisci",
+      "cat": "akademia",
+      "sourceCategory": "help",
+      "badge": "CC POMOC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "CC POMOC · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/specjalisci",
+      "sourceUrl": "https://polskieradio.cc/specjalisci",
+      "publishedAt": "2026-12-27T23:01:44.430Z",
+      "newUntil": "2026-12-28T23:01:44.430Z",
+      "body": "Znajdź kierunek wsparcia albo zgłoś gotowość współpracy. Budujemy sieć pomocy opartą na kompetencjach, jasnych zasadach i trosce o człowieka.",
+      "tags": [
+        "#CCPomoc",
+        "#Wsparcie",
         "#ChristianCulture"
       ],
       "cta": {
-        "label": "wspieramTO — Fundacja Christian Culture",
-        "href": "https://polskieradio.cc/fundacja?utm_source=tablica&utm_medium=social&utm_campaign=fundacja-wieczor-2026-12-27",
-        "orange": true
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/specjalisci",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-specjalisci-eb52e667.jpg",
+        "alt": "CC Pomoc: Specjaliści Christian Culture – centrum pomocy",
+        "title": "CC Pomoc: Specjaliści Christian Culture – centrum pomocy",
+        "sub": "Współzałożycielka & Redakcja"
       }
     },
     {
-      "id": "post-sklep-produkt-dnia-2026-12-27",
+      "id": "post-biblioteka-opowiesci-z-doliny-dobrej-nadziei-dla-dzieci",
+      "cat": "akademia",
+      "sourceCategory": "book",
+      "badge": "BIBLIOTEKA",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "BIBLIOTEKA · Christian Culture",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/biblioteka/opowiesci-z-doliny-dobrej-nadziei-dla-dzieci",
+      "sourceUrl": "https://polskieradio.cc/biblioteka/opowiesci-z-doliny-dobrej-nadziei-dla-dzieci",
+      "publishedAt": "2026-12-27T21:31:34.884Z",
+      "newUntil": "2026-12-28T21:31:34.884Z",
+      "body": "Ciepłe, budujące wiarę i prawe serce opowieści dla najmłodszych. Wierność Dawida, mądrość Salomona, odwaga Estery i bezwarunkowa miłość Pana Jezusa w przystępnej formie.",
+      "tags": [
+        "#KsiążkiCC",
+        "#CzytamzCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/biblioteka/opowiesci-z-doliny-dobrej-nadziei-dla-dzieci",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-opowiesci-z-doliny-dobrej-nadziei-dla-dzieci-3818274f.jpg",
+        "alt": "„Opowieści z Doliny Dobrej Nadziei”: Ilustrowany Zbiór Opowiadań Biblijnych dla Dzieci – CCN News",
+        "title": "„Opowieści z Doliny Dobrej Nadziei”: Ilustrowany Zbiór Opowiadań Biblijnych dla Dzieci – CCN News",
+        "sub": "Oficjalny Portal Misji"
+      }
+    },
+    {
+      "id": "post-kursy-18-dar-proroctwa-html",
+      "cat": "akademia",
+      "sourceCategory": "course",
+      "badge": "AKADEMIA CC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "AKADEMIA CC · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/kursy/18-dar-proroctwa.html",
+      "sourceUrl": "https://polskieradio.cc/kursy/18-dar-proroctwa.html",
+      "publishedAt": "2026-12-27T21:02:07.170Z",
+      "newUntil": "2026-12-28T21:02:07.170Z",
+      "body": "Fundamentalne studium biblijne Akademii Christian Culture — Lekcja 18: Dar Proroctwa — Świadectwo Jezusa w Historii Kościoła. Analiza wersetów, kody Stronga, pytania sprawdzające i zastosowanie w życiu wiary.",
+      "tags": [
+        "#AkademiaBiblijna",
+        "#ZBibliąZaPanBrat",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/kursy/18-dar-proroctwa.html",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/lessons/18.png",
+        "alt": "Kurs 28 Kroków — Lekcja 18: Dar Proroctwa — Świadectwo Jezusa w Historii Kościoła",
+        "title": "Kurs 28 Kroków — Lekcja 18: Dar Proroctwa — Świadectwo Jezusa w Historii Kościoła",
+        "sub": "Współzałożycielka & Redakcja"
+      }
+    },
+    {
+      "id": "post-arkoffire",
+      "cat": "live",
+      "sourceCategory": "music",
+      "badge": "AUDIO CC",
+      "badgeVariant": "live",
+      "pinned": false,
+      "preserved": false,
+      "meta": "AUDIO CC · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/ArkOfFire",
+      "sourceUrl": "https://polskieradio.cc/ArkOfFire",
+      "publishedAt": "2026-12-27T20:51:11.968Z",
+      "newUntil": "2026-12-28T20:51:11.968Z",
+      "body": "Ark of Fire: Christian rock and metal from the Netherlands, faith testimony, AI-assisted music and Layla Farzal.",
+      "tags": [
+        "#BibliaAudio",
+        "#RadioCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Słuchaj / Oglądaj",
+        "href": "https://polskieradio.cc/ArkOfFire",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/ArkOfFire/assets/ark-of-fire-hero.webp",
+        "alt": "Ark of Fire — Artist Showcase",
+        "title": "Ark of Fire — Artist Showcase",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-estera",
       "cat": "wszystko",
-      "sourceCategory": "sklep",
-      "badge": "NOWOŚĆ",
-      "badgeVariant": "orange",
+      "sourceCategory": "module",
+      "badge": "NOWOŚĆ CC",
+      "badgeVariant": "default",
       "pinned": false,
       "preserved": false,
-      "meta": "Christian Culture · Sklep · Produkt dnia · 27 grudnia 2026",
+      "meta": "NOWOŚĆ CC · Christian Culture",
       "author": "Christian Culture",
       "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica#post-sklep-produkt-dnia-2026-12-27",
-      "sourceUrl": "https://polskieradio.cc/sklep?utm_source=tablica&utm_medium=social&utm_campaign=sklep_produkt_dnia&utm_content=2026-12-27",
-      "publishedAt": "2026-12-27T13:41:58Z",
-      "newUntil": "2026-12-28T13:41:58Z",
-      "media": {
-        "img": "/images/tablica/sklep-bog-zawsze-wygrywa-2026-12-27.svg",
-        "alt": "Sklep Christian Culture, produkt dnia: czapka z daszkiem „Bóg Zawsze Wygrywa — Edycja Minimalistyczna”, wschód słońca nad górami, adres polskieradio.cc/sklep. Prawdziwe zdjęcie produktu pod linkiem w poście.",
-        "title": "Produkt dnia — „Bóg Zawsze Wygrywa”",
-        "sub": "Czapka z daszkiem · polskieradio.cc/sklep"
-      },
-      "body": "🛍️ Produkt dnia ze Sklepu Christian Culture\n\nCzapka z daszkiem „Bóg Zawsze Wygrywa — Edycja Minimalistyczna” — 82,00 zł.\nCzarna czapka z dużym białym napisem „BÓG ZAWSZE WYGRYWA” — krótkie wyznanie, które niesiesz ze sobą każdego dnia.\nPrawdziwe zdjęcie produktu zobaczysz pod linkiem — grafika jest tematyczna i nie udaje zdjęcia produktu:\n👉 https://christian-culture.myspreadshop.pl/bog+zawsze+wygrywa+edycja+minimalistyczna-A6b20fcbdeedd245e01282ed4?sellable=mNO5eRZG4vuONaxn3qRd-15-34&appearance=14&utm_source=tablica&utm_medium=social&utm_campaign=sklep_produkt_dnia&utm_content=2026-12-27\n\nKażdy zakup wspiera misję i infrastrukturę Christian Culture. Ewangelia nie jest na sprzedaż — treści biblijne pozostają bezpłatne.\nCały sklep: https://polskieradio.cc/sklep?utm_source=tablica&utm_medium=social&utm_campaign=sklep_produkt_dnia&utm_content=2026-12-27\n\nwspieramTO ❤️ udostępniamTO",
+      "share": "https://polskieradio.cc/estera",
+      "sourceUrl": "https://polskieradio.cc/estera",
+      "publishedAt": "2026-12-27T20:01:50.959Z",
+      "newUntil": "2026-12-28T20:01:50.959Z",
+      "body": "Jedenasty tom serii „Bohaterowie wiary” — thriller polityczny i opowieść o odwadze i poświęceniu w realiach XXI wieku. 76 145 słów, EPUB 3.0 bezpłatnie, audiobook wkrótce w ElevenReader ($4.99).",
       "tags": [
         "#ChristianCulture",
-        "#SklepChristianCulture",
-        "#ProduktDnia",
-        "#wspieramTO",
-        "#udostępniamTO"
+        "#LUMINA"
       ],
       "cta": {
-        "label": "Zobacz produkt w Sklepie Christian Culture",
-        "href": "https://christian-culture.myspreadshop.pl/bog+zawsze+wygrywa+edycja+minimalistyczna-A6b20fcbdeedd245e01282ed4?sellable=mNO5eRZG4vuONaxn3qRd-15-34&appearance=14&utm_source=tablica&utm_medium=social&utm_campaign=sklep_produkt_dnia&utm_content=2026-12-27",
-        "orange": true
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/estera",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-estera-8b69f2e1.jpg",
+        "alt": "ESTERA — Cena milczenia (Tom XI)",
+        "title": "ESTERA — Cena milczenia (Tom XI)",
+        "sub": "Oficjalny Portal Misji"
       }
     },
     {
-      "id": "post-biblionerzy-poziom9-2026-12-27",
-      "cat": "rozrywka",
-      "sourceCategory": "rozrywka",
-      "badge": "NOWOŚĆ",
-      "badgeVariant": "orange",
-      "pinned": false,
-      "preserved": false,
-      "meta": "Christian Culture · Rozrywka · Biblionerzy · 27 grudnia 2026",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica#post-biblionerzy-poziom9-2026-12-27",
-      "sourceUrl": "https://polskieradio.cc/rozrywka/biblionerzy?poziom=9&utm_source=tablica&utm_medium=social&utm_campaign=biblionerzy-poziom-9-2026-12-27",
-      "publishedAt": "2026-12-27T11:28:12Z",
-      "newUntil": "2026-12-28T11:28:12Z",
-      "media": {
-        "img": "/images/tablica/biblionerzy-poziom9-2026-12-27.svg",
-        "alt": "Biblionerzy poziom 9 — Listy i wiara. Pergamin, pióro i świeca, adres polskieradio.cc/rozrywka/biblionerzy",
-        "title": "Biblionerzy — poziom 9: „Listy i wiara”",
-        "sub": "Quiz biblijny · polskieradio.cc/rozrywka"
-      },
-      "body": "Biblionerzy — poziom 9: „Listy i wiara” 📜✨\n\nNiedzielne popołudnie z Biblią? Nowy poziom gry już czeka: listy apostolskie, wiara, nadzieja i miłość — sprawdź, ile pamiętasz i czego nauczysz się po drodze.\n\n🎮 Zagraj teraz: https://polskieradio.cc/rozrywka/biblionerzy?poziom=9&utm_source=tablica&utm_medium=social&utm_campaign=biblionerzy-poziom-9-2026-12-27\n\nPodziel się wynikiem w komentarzu i zaproś znajomych — udostępniamTO! 🙌\n\n#Biblionerzy #Rozrywka #BibliaChristianCulture #ListyIWiara #ChristianCulture #udostępniamTO",
-      "tags": [
-        "#Biblionerzy",
-        "#Rozrywka",
-        "#BibliaChristianCulture",
-        "#ListyIWiara",
-        "#ChristianCulture",
-        "#udostępniamTO"
-      ],
-      "cta": {
-        "label": "Zagraj w Biblionerów — poziom 9",
-        "href": "https://polskieradio.cc/rozrywka/biblionerzy?poziom=9&utm_source=tablica&utm_medium=social&utm_campaign=biblionerzy-poziom-9-2026-12-27",
-        "orange": true
-      }
-    },
-    {
-      "id": "post-wiadomosci-christian-culture-2026-12-27",
-      "cat": "misja",
+      "id": "post-news-gdy-religia-staje-sie-konkursem-na-nienaganny-wizerunek",
+      "cat": "akademia",
       "sourceCategory": "news",
-      "badge": "NOWOŚĆ",
+      "badge": "CCN NEWS",
       "badgeVariant": "orange",
       "pinned": false,
       "preserved": false,
-      "meta": "Christian Culture · Wiadomości Christian Culture · 27 grudnia 2026",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica#post-wiadomosci-christian-culture-2026-12-27",
-      "sourceUrl": "https://facebook.com/reel/2282962773101887/",
-      "publishedAt": "2026-12-27T08:27:32Z",
-      "newUntil": "2026-12-28T08:27:32Z",
-      "media": {
-        "img": "/images/tablica/wiadomosci-christian-culture-2026-12-27.svg",
-        "alt": "Wiadomości Christian Culture — niedzielne wydanie, Media Bliżej Boga, polskieradio.cc",
-        "title": "Wiadomości Christian Culture — niedzielne wydanie",
-        "sub": "Apokalipsa finał · Bohaterowie wiary · Fundacja 46% · Biblionerzy poziom 9"
-      },
-      "body": "🎙️ Wiadomości Christian Culture — niedzielne wydanie już jest!\n\nJezus Chrystus w centrum, dobre słowo i najważniejsze informacje dnia. Zostań z nami do końca — na zakończenie wspólna modlitwa i błogosławieństwo dla Ciebie i Twojej rodziny. 🙏\n\nW tym wydaniu:\n• Finał cyklu „Apokalipsa — Księga Nadziei”: 37 z 37 odcinków czeka w jednym miejscu.\n• Seria powieści „Bohaterowie wiary” kompletna: 21 tomów rękopisów z odnośnikami do Biblii Christian Culture.\n• Fundacja Christian Culture: 1 180 zł z 2 550 zł, czyli 46% celu. Dziękujemy za każdą cegiełkę: polskieradio.cc/fundacja\n• Werset Dnia: „Nie bój się, bo Ja jestem z tobą; nie lękaj się, bo Ja jestem twoim Bogiem; umocniłem cię i pomogłem ci, i podtrzymałem cię prawicą Mojej sprawiedliwości.” — Księga Izajasza 41,10, Biblia Christian Culture.\n• Biblionerzy poziom 9 dziś o 12:09: polskieradio.cc/rozrywka/biblionerzy\n• Zapowiedź cyklu „HIOB — Kiedy tracisz wszystko” na początek 2027 roku.\n\nObejrzyj i posłuchaj: https://facebook.com/reel/2282962773101887/\n\nudostępniamTO ❤️ wspieramTO",
+      "meta": "CCN NEWS · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/news/gdy-religia-staje-sie-konkursem-na-nienaganny-wizerunek",
+      "sourceUrl": "https://polskieradio.cc/news/gdy-religia-staje-sie-konkursem-na-nienaganny-wizerunek",
+      "publishedAt": "2026-12-27T19:32:01.058Z",
+      "newUntil": "2026-12-28T19:32:01.058Z",
+      "body": "Dla wielu ludzi niedzielne przekroczenie progu wspólnoty wiary wiąże się z podświadomym przymusem założenia nieskazitelnej maski: wygładzonego uśmiechu, nienagannego wyglądu i deklaracji nieustannego sukcesu duchowego. Za tą starannie wyreżyserowaną fasadą kryje się jednak nierzadko głęboki lęk przed odrzuceniem, chro…",
       "tags": [
-        "#WiadomościChristianCulture",
         "#ChristianCulture",
-        "#BibliaChristianCulture",
-        "#udostępniamTO"
+        "#CCNNews"
       ],
       "cta": {
-        "label": "Czytaj Biblię Christian Culture",
-        "href": "https://polskieradio.cc/biblia-christian-culture?utm_source=tablica&utm_medium=social&utm_campaign=werset-2026-12-27",
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/news/gdy-religia-staje-sie-konkursem-na-nienaganny-wizerunek",
         "orange": true
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/news/art-gdy-religia-staje-sie-konkursem-na-nienaganny-wizerunek.jpg",
+        "alt": "Gdy religia staje się konkursem na nienaganny wizerunek",
+        "title": "Gdy religia staje się konkursem na nienaganny wizerunek",
+        "sub": "Współzałożycielka & Redakcja"
+      }
+    },
+    {
+      "id": "post-en-bible-study",
+      "cat": "akademia",
+      "sourceCategory": "help",
+      "badge": "CC POMOC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "CC POMOC · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/en/bible-study",
+      "sourceUrl": "https://polskieradio.cc/en/bible-study",
+      "publishedAt": "2026-12-27T19:01:57.596Z",
+      "newUntil": "2026-12-28T19:01:57.596Z",
+      "body": "Read the passage in context and check the basis of your conclusion.",
+      "tags": [
+        "#CCPomoc",
+        "#Wsparcie",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/en/bible-study",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-bible-study-83420692.jpg",
+        "alt": "CC Help: Studying the Bible",
+        "title": "CC Help: Studying the Bible",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-biblioteka-o-nasladowaniu-chrystusa-tomasz-a-kempis",
+      "cat": "akademia",
+      "sourceCategory": "book",
+      "badge": "BIBLIOTEKA",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "BIBLIOTEKA · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/biblioteka/o-nasladowaniu-chrystusa-tomasz-a-kempis",
+      "sourceUrl": "https://polskieradio.cc/biblioteka/o-nasladowaniu-chrystusa-tomasz-a-kempis",
+      "publishedAt": "2026-12-27T17:31:40.090Z",
+      "newUntil": "2026-12-28T17:31:40.090Z",
+      "body": "Klasyczny podręcznik wewnętrznego życia chrześcijańskiego. Jak w hałaśliwym świecie zachować czystość sumienia, pokorę i niewzruszony pokój w obecności Boga.",
+      "tags": [
+        "#KsiążkiCC",
+        "#CzytamzCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/biblioteka/o-nasladowaniu-chrystusa-tomasz-a-kempis",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-o-nasladowaniu-chrystusa-tomasz-a-kempis-08fc9c25.jpg",
+        "alt": "„O naśladowaniu Chrystusa” Tomasza à Kempis: O Pokoju Serca i Pogardzie Pychy Świata – CCN News",
+        "title": "„O naśladowaniu Chrystusa” Tomasza à Kempis: O Pokoju Serca i Pogardzie Pychy Świata – CCN News",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-kursy-17-dary-i-poslugi-duchowe-html",
+      "cat": "akademia",
+      "sourceCategory": "course",
+      "badge": "AKADEMIA CC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "AKADEMIA CC · Christian Culture",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/kursy/17-dary-i-poslugi-duchowe.html",
+      "sourceUrl": "https://polskieradio.cc/kursy/17-dary-i-poslugi-duchowe.html",
+      "publishedAt": "2026-12-27T16:31:45.643Z",
+      "newUntil": "2026-12-28T16:31:45.643Z",
+      "body": "Fundamentalne studium biblijne Akademii Christian Culture — Lekcja 17: Dary i Posługi Duchowe — Wyposażenie do Służby Bliźnim. Analiza wersetów, kody Stronga, pytania sprawdzające i zastosowanie w życiu wiary.",
+      "tags": [
+        "#AkademiaBiblijna",
+        "#ZBibliąZaPanBrat",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/kursy/17-dary-i-poslugi-duchowe.html",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/lessons/17.png",
+        "alt": "Kurs 28 Kroków — Lekcja 17: Dary i Posługi Duchowe — Wyposażenie do Służby Bliźnim",
+        "title": "Kurs 28 Kroków — Lekcja 17: Dary i Posługi Duchowe — Wyposażenie do Służby Bliźnim",
+        "sub": "Oficjalny Portal Misji"
+      }
+    },
+    {
+      "id": "post-topten",
+      "cat": "live",
+      "sourceCategory": "music",
+      "badge": "AUDIO CC",
+      "badgeVariant": "live",
+      "pinned": false,
+      "preserved": false,
+      "meta": "AUDIO CC · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/topTEN",
+      "sourceUrl": "https://polskieradio.cc/topTEN",
+      "publishedAt": "2026-12-27T16:01:41.720Z",
+      "newUntil": "2026-12-28T16:01:41.720Z",
+      "body": "Oficjalne notowania muzyki chrześcijańskiej Polskiego Radia CC. Cotygodniowe zestawienie, głosowanie na utwory i wsparcie artystów w programie wspieramTO.",
+      "tags": [
+        "#BibliaAudio",
+        "#RadioCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Słuchaj / Oglądaj",
+        "href": "https://polskieradio.cc/topTEN",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/topTEN/assets/wspieramto-banner.png",
+        "alt": "topTEN — Oficjalna Lista Przebojów i Notowania Muzyki Chrześcijańskiej",
+        "title": "topTEN — Oficjalna Lista Przebojów i Notowania Muzyki Chrześcijańskiej",
+        "sub": "Współzałożycielka & Redakcja"
+      }
+    },
+    {
+      "id": "post-rut",
+      "cat": "wszystko",
+      "sourceCategory": "module",
+      "badge": "NOWOŚĆ CC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "NOWOŚĆ CC · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/rut",
+      "sourceUrl": "https://polskieradio.cc/rut",
+      "publishedAt": "2026-12-27T15:31:53.171Z",
+      "newUntil": "2026-12-28T15:31:53.171Z",
+      "body": "Dziesiąty tom serii „Bohaterowie wiary” — powieść obyczajowa i romans o wierności, stracie i nadziei w realiach XXI wieku. 77 844 słów, EPUB 3.0 bezpłatnie, audiobook wkrótce w ElevenReader ($4.99).",
+      "tags": [
+        "#ChristianCulture",
+        "#LUMINA"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/rut",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-rut-20a94253.jpg",
+        "alt": "RUT — Zacząć od nowa (Tom X)",
+        "title": "RUT — Zacząć od nowa (Tom X)",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-news-implanty-mozgowe-bci-neuralink-bioetyka-imago-dei",
+      "cat": "akademia",
+      "sourceCategory": "news",
+      "badge": "CCN NEWS",
+      "badgeVariant": "orange",
+      "pinned": false,
+      "preserved": false,
+      "meta": "CCN NEWS · Christian Culture",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/news/implanty-mozgowe-bci-neuralink-bioetyka-imago-dei",
+      "sourceUrl": "https://polskieradio.cc/news/implanty-mozgowe-bci-neuralink-bioetyka-imago-dei",
+      "publishedAt": "2026-12-27T15:01:36.815Z",
+      "newUntil": "2026-12-28T15:01:36.815Z",
+      "body": "Przełom w technologii interfejsów mózg-komputer (BCI) oraz pierwsze pomyślne procedury wszczepienia elektrod neuronowych pacjentom z paraliżem otwierają bezprecedensowy rozdział w dziejach medycyny regeneracyjnej. Jednocześnie dynamiczny rozwój neuroinżynierii i ideologia transhumanizmu stawiają ludzkość przed fundame…",
+      "tags": [
+        "#ChristianCulture",
+        "#CCNNews"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/news/implanty-mozgowe-bci-neuralink-bioetyka-imago-dei",
+        "orange": true
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/news/art-implanty-mozgowe-bci-neuralink-bioetyka-imago-dei.jpg",
+        "alt": "Implanty mózgowe, interfejs mózg-komputer i granica człowieczeństwa: Przełom Neuralink, badanie PRIME a biblijna prawda o obrazie Boga (Imago Dei)",
+        "title": "Implanty mózgowe, interfejs mózg-komputer i granica człowieczeństwa: Przełom Neuralink, badanie PRIME a biblijna prawda o obrazie Boga (Imago Dei)",
+        "sub": "Oficjalny Portal Misji"
+      }
+    },
+    {
+      "id": "post-fundacje",
+      "cat": "akademia",
+      "sourceCategory": "help",
+      "badge": "CC POMOC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "CC POMOC · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/fundacje",
+      "sourceUrl": "https://polskieradio.cc/fundacje",
+      "publishedAt": "2026-12-27T14:31:43.745Z",
+      "newUntil": "2026-12-28T14:31:43.745Z",
+      "body": "Sprawdź, kto prowadzi inicjatywę i na czym polega proponowana współpraca.",
+      "tags": [
+        "#CCPomoc",
+        "#Wsparcie",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/fundacje",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-fundacje-d74c5114.jpg",
+        "alt": "CC Pomoc: Fundacje i organizacje chrześcijańskie",
+        "title": "CC Pomoc: Fundacje i organizacje chrześcijańskie",
+        "sub": "Współzałożycielka & Redakcja"
+      }
+    },
+    {
+      "id": "post-lumina-tablica",
+      "cat": "swiadectwa",
+      "sourceCategory": "profile",
+      "badge": "SPOŁECZNOŚĆ",
+      "badgeVariant": "orange",
+      "pinned": false,
+      "preserved": false,
+      "meta": "SPOŁECZNOŚĆ · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/lumina-tablica",
+      "sourceUrl": "https://polskieradio.cc/lumina-tablica",
+      "publishedAt": "2026-12-27T14:02:36.653Z",
+      "newUntil": "2026-12-28T14:02:36.653Z",
+      "body": "Dołącz do chrześcijańskiego portalu społecznościowego LUMINA. Dziel się wersetami, modlitwami, świadectwami i twórz wartościowe relacje w czystym środowisku.",
+      "tags": [
+        "#LUMINA",
+        "#SpołecznośćCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/lumina-tablica",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/kultura/card-lumina.jpg",
+        "alt": "LUMINA — Wolna od Algorytmów Przestrzeń Społeczności Chrześcijańskiej",
+        "title": "LUMINA — Wolna od Algorytmów Przestrzeń Społeczności Chrześcijańskiej",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-biblioteka-listy-starego-diabla-do-mlodego-cs-lewis-audiobook",
+      "cat": "akademia",
+      "sourceCategory": "book",
+      "badge": "BIBLIOTEKA",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "BIBLIOTEKA · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/biblioteka/listy-starego-diabla-do-mlodego-cs-lewis-audiobook",
+      "sourceUrl": "https://polskieradio.cc/biblioteka/listy-starego-diabla-do-mlodego-cs-lewis-audiobook",
+      "publishedAt": "2026-12-27T13:01:39.752Z",
+      "newUntil": "2026-12-28T13:01:39.752Z",
+      "body": "Błyskotliwa i głęboka psychologicznie satyra odsłaniająca subtelne mechanizmy kuszenia, zniechęcenia i religijnej obłudy, którymi wróg próbuje zniszczyć wiarę człowieka.",
+      "tags": [
+        "#KsiążkiCC",
+        "#CzytamzCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/biblioteka/listy-starego-diabla-do-mlodego-cs-lewis-audiobook",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-listy-starego-diabla-do-mlodego-cs-lewis-audiobo-a26b40c1.jpg",
+        "alt": "„Listy starego diabła do młodego” C.S. Lewisa: Audiobook z Biblijnym Komentarzem – CCN News",
+        "title": "„Listy starego diabła do młodego” C.S. Lewisa: Audiobook z Biblijnym Komentarzem – CCN News",
+        "sub": "Współzałożycielka & Redakcja"
+      }
+    },
+    {
+      "id": "post-kursy-16-wieczerza-panska-html",
+      "cat": "akademia",
+      "sourceCategory": "course",
+      "badge": "AKADEMIA CC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "AKADEMIA CC · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/kursy/16-wieczerza-panska.html",
+      "sourceUrl": "https://polskieradio.cc/kursy/16-wieczerza-panska.html",
+      "publishedAt": "2026-12-27T12:31:48.269Z",
+      "newUntil": "2026-12-28T12:31:48.269Z",
+      "body": "Fundamentalne studium biblijne Akademii Christian Culture — Lekcja 16: Wieczerza Pańska — Pamiątka Ofiary, Obmycie Nóg i Społeczność. Analiza wersetów, kody Stronga, pytania sprawdzające i zastosowanie w życiu wiary.",
+      "tags": [
+        "#AkademiaBiblijna",
+        "#ZBibliąZaPanBrat",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/kursy/16-wieczerza-panska.html",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/lessons/16.png",
+        "alt": "Kurs 28 Kroków — Lekcja 16: Wieczerza Pańska — Pamiątka Ofiary, Obmycie Nóg i Społeczność",
+        "title": "Kurs 28 Kroków — Lekcja 16: Wieczerza Pańska — Pamiątka Ofiary, Obmycie Nóg i Społeczność",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-skins",
+      "cat": "live",
+      "sourceCategory": "music",
+      "badge": "AUDIO CC",
+      "badgeVariant": "live",
+      "pinned": false,
+      "preserved": false,
+      "meta": "AUDIO CC · Christian Culture",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/skins",
+      "sourceUrl": "https://polskieradio.cc/skins",
+      "publishedAt": "2026-12-27T12:01:53.704Z",
+      "newUntil": "2026-12-28T12:01:53.704Z",
+      "body": "Nowoczesny odtwarzacz Radia Christian Culture z 5 unikalnymi skórkami wizualnymi: Earth, Gold, Cosmic, Studio oraz Word. Animowany equalizer audio, wizualizacje fali dźwiękowej, pełny minimalizm i jakość Retina.",
+      "tags": [
+        "#BibliaAudio",
+        "#RadioCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Słuchaj / Oglądaj",
+        "href": "https://polskieradio.cc/skins",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/assets/skin-earth.png",
+        "alt": "Radio SKINS 2.0 — Interaktywny Odtwarzacz & 5 Skórek Wizualnych",
+        "title": "Radio SKINS 2.0 — Interaktywny Odtwarzacz & 5 Skórek Wizualnych",
+        "sub": "Oficjalny Portal Misji"
+      }
+    },
+    {
+      "id": "post-bo-c5-bceporanki",
+      "cat": "wszystko",
+      "sourceCategory": "module",
+      "badge": "NOWOŚĆ CC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "NOWOŚĆ CC · Wioletta Rogowska",
+      "author": "Wioletta Rogowska",
+      "authorSlug": "wiolettarogowska",
+      "share": "https://polskieradio.cc/Bo%C5%BCePoranki",
+      "sourceUrl": "https://polskieradio.cc/Bo%C5%BCePoranki",
+      "publishedAt": "2026-12-27T11:31:39.988Z",
+      "newUntil": "2026-12-28T11:31:39.988Z",
+      "body": "Codzienne, chrystocentryczne rozważania biblijne Cezarego Rogowskiego oparte na 66 księgach Pisma Świętego: myśl przewodnia, Zatrzymaj się, Mały krok na dziś i modlitwa. Komplet 365 z 365 dni (styczeń–grudzień 2027) — także jako audiobook w ElevenReader.",
+      "tags": [
+        "#ChristianCulture",
+        "#LUMINA"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/Bo%C5%BCePoranki",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-bo-c5-bceporanki-f596b3f2.jpg",
+        "alt": "Poranki z Jezusem — 365 dni Bożych inspiracji",
+        "title": "Poranki z Jezusem — 365 dni Bożych inspiracji",
+        "sub": "Współzałożycielka & Redakcja"
+      }
+    },
+    {
+      "id": "post-news-papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus",
+      "cat": "akademia",
+      "sourceCategory": "news",
+      "badge": "CCN NEWS",
+      "badgeVariant": "orange",
+      "pinned": false,
+      "preserved": false,
+      "meta": "CCN NEWS · Cezary Rogowski",
+      "author": "Cezary Rogowski",
+      "authorSlug": "cezaryrgowski",
+      "share": "https://polskieradio.cc/news/papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus",
+      "sourceUrl": "https://polskieradio.cc/news/papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus",
+      "publishedAt": "2026-12-27T11:01:58.619Z",
+      "newUntil": "2026-12-28T11:01:58.619Z",
+      "body": "Od sensacyjnego nagłówka w Peru do źródła wiary: jednego Ojca w niebie i jedynego Pośrednika, Jezusa Chrystusa. Czy incydent z różańcem w papamobile był zamachem, czy niefortunnym gestem religijnego entuzjazmu? Pismo Święte wzywa nas do bezwzględnej uczciwości wobec faktów oraz stawia fundamentalne pytanie: co dzieje…",
+      "tags": [
+        "#ChristianCulture",
+        "#CCNNews"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/news/papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus",
+        "orange": true
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/news/papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus.png",
+        "alt": "Różaniec trafił papieża. Ale kto naprawdę jest naszym Ojcem?",
+        "title": "Różaniec trafił papieża. Ale kto naprawdę jest naszym Ojcem?",
+        "sub": "Założyciel Christian Culture"
+      }
+    },
+    {
+      "id": "post-pomoc-spoleczna",
+      "cat": "akademia",
+      "sourceCategory": "help",
+      "badge": "CC POMOC",
+      "badgeVariant": "default",
+      "pinned": false,
+      "preserved": false,
+      "meta": "CC POMOC · Christian Culture",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/pomoc-spoleczna",
+      "sourceUrl": "https://polskieradio.cc/pomoc-spoleczna",
+      "publishedAt": "2026-12-27T10:31:46.505Z",
+      "newUntil": "2026-12-28T10:31:46.505Z",
+      "body": "Dowiedz się, gdzie zgłosić potrzebę i jak przygotować pierwszą rozmowę.",
+      "tags": [
+        "#CCPomoc",
+        "#Wsparcie",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/pomoc-spoleczna",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/social/generated/topic-pomoc-spoleczna-d54451ea.jpg",
+        "alt": "CC Pomoc: Pomoc społeczna – gdzie jej szukać?",
+        "title": "CC Pomoc: Pomoc społeczna – gdzie jej szukać?",
+        "sub": "Oficjalny Portal Misji"
+      }
+    },
+    {
+      "id": "post-mess",
+      "cat": "swiadectwa",
+      "sourceCategory": "profile",
+      "badge": "SPOŁECZNOŚĆ",
+      "badgeVariant": "orange",
+      "pinned": false,
+      "preserved": false,
+      "meta": "SPOŁECZNOŚĆ · Christian Culture",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/mess",
+      "sourceUrl": "https://polskieradio.cc/mess",
+      "publishedAt": "2026-12-27T09:31:43.305Z",
+      "newUntil": "2026-12-28T09:31:43.305Z",
+      "body": "Bezpieczny, zintegrowany komunikator ekosystemu Christian Culture. Bezpośredni kontakt z braćmi i siostrami w wierze, duszpasterzami i zespołem misji.",
+      "tags": [
+        "#LUMINA",
+        "#SpołecznośćCC",
+        "#ChristianCulture"
+      ],
+      "cta": {
+        "label": "Zobacz więcej",
+        "href": "https://polskieradio.cc/mess",
+        "orange": false
+      },
+      "media": {
+        "img": "https://polskieradio.cc/images/chat/lumi-mess-bg.webp",
+        "alt": "LumiMess — Chrześcijański Komunikator",
+        "title": "LumiMess — Chrześcijański Komunikator",
+        "sub": "Oficjalny Portal Misji"
       }
     },
     {
@@ -1421,42 +2031,6 @@
       }
     },
     {
-      "id": "post-tablica-promo-2026-12-22",
-      "cat": "spolecznosc",
-      "sourceCategory": "spolecznosc",
-      "badge": "NOWOŚĆ",
-      "badgeVariant": "orange",
-      "pinned": true,
-      "preserved": false,
-      "meta": "Cezary Rogowski · Zaproszenie na Tablicę CC · 22 grudnia 2026",
-      "author": "Cezary Rogowski",
-      "authorSlug": "cezaryrgowski",
-      "share": "https://polskieradio.cc/Tablica#post-tablica-promo-2026-12-22",
-      "sourceUrl": "https://polskieradio.cc/Tablica",
-      "publishedAt": "2026-12-22T08:51:32.733Z",
-      "newUntil": "2026-12-23T08:51:32.734Z",
-      "media": {
-        "img": "/images/tablica/tablica-cc-promo-2026-12-22.jpg",
-        "alt": "Zapraszam na Tablicę Christian Culture — krótkie inspiracje, Słowo Boże i dobre treści w jednym miejscu, bez chaosu mediów społecznościowych. Dołącz za darmo na polskieradio.cc/tablica.",
-        "title": "Zapraszam na Tablicę Christian Culture",
-        "sub": "Krótkie inspiracje, Słowo Boże i dobre treści w jednym miejscu — bez chaosu mediów społecznościowych."
-      },
-      "body": "ZAPRASZAM NA TABLICĘ CHRISTIAN CULTURE! 🧡\n\nKrótkie inspiracje, Słowo Boże, Werset Dnia, audycje radiowe, artykuły i dobre treści z całego ekosystemu w jednym miejscu — bez chaosu mediów społecznościowych i całkowicie za darmo.\n\n🎬 Obejrzyj krótkie zaproszenie wideo (9:16): https://polskieradio.cc/video/tablica-cc-promo-2026-12-22.mp4\n\nDołącz i udostępniaj dalej: udostępniamTO • wspieramTO",
-      "tags": [
-        "#ChristianCulture",
-        "#TablicaCC",
-        "#SłowoBoże",
-        "#WersetDnia",
-        "#Społeczność",
-        "#udostępniamTO"
-      ],
-      "cta": {
-        "label": "Obejrzyj wideo (9:16)",
-        "href": "https://polskieradio.cc/video/tablica-cc-promo-2026-12-22.mp4",
-        "orange": true
-      }
-    },
-    {
       "id": "post-biblionerzy-poziom-6-2026-12-22",
       "cat": "rozrywka",
       "sourceCategory": "rozrywka",
@@ -1629,37 +2203,6 @@
       "cta": {
         "label": "Otwórz organizer (styczeń 2027 bez logowania)",
         "href": "https://polskieradio.cc/organizer/?utm_source=tablica&utm_medium=organic_social&utm_campaign=cc_organizer_styczen_2027&utm_content=trzy_chwile",
-        "orange": true
-      }
-    },
-    {
-      "id": "post-podziekowania",
-      "cat": "swiadectwa",
-      "sourceCategory": "swiadectwa",
-      "badge": "PRZYPIĘTY POST",
-      "badgeVariant": "orange",
-      "pinned": true,
-      "preserved": true,
-      "meta": "Podziękowania · błogosławieństwo",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica",
-      "sourceUrl": "https://polskieradio.cc/Tablica",
-      "publishedAt": "2026-12-19T12:00:00.000Z",
-      "media": {
-        "img": "/images/cc-globe-flame-logo.png",
-        "alt": "Oficjalne logo Christian Culture — złoty glob z płomieniem",
-        "title": "Dziękujemy za każde wsparcie misji",
-        "sub": "Błogosławieństwo Boże dla wszystkich darczyńców Christian Culture"
-      },
-      "body": "Z całego serca dziękujemy wszystkim darczyńcom i przyjaciołom, którzy w każdej formie wspierają misję Christian Culture — modlitwą, czasem, talentem, udostępnieniem i ofiarą. Niech PAN błogosławi Wam i strzeże Was, niech rozjaśni nad Wami swoje oblicze i obdarzy Was pokojem. Dzięki Wam Ewangelia dociera dalej — bez barier, do ludzi, którzy jej potrzebują.",
-      "tags": [
-        "#wspieramTO",
-        "#udostępniamTO"
-      ],
-      "cta": {
-        "label": "WspieramTO — dołącz do misji",
-        "href": "https://polskieradio.cc/fundacja",
         "orange": true
       }
     },
