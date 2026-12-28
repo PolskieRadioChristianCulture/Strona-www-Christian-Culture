@@ -2086,13 +2086,24 @@ export default {
       const citySlugs = new Set([
         'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin',
         'bialystok','katowice','gdynia','czestochowa','radom','torun','kielce','rzeszow','olsztyn',
-        'opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola'
+        'opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola',
+        'londyn','chicago','toronto'
       ]);
+      if (rawCity === 'london') {
+        const londonTarget = new URL(request.url);
+        londonTarget.pathname = '/news/londyn/';
+        return Response.redirect(londonTarget.href, 301);
+      }
       if (citySlugs.has(normCity) && rawCity !== normCity) {
         const cityTarget = new URL(request.url);
         cityTarget.pathname = `/news/${normCity}/`;
         return Response.redirect(cityTarget.href, 301);
       }
+    }
+    if (decodedBccAlias === '/en/news/londyn') {
+      const enLondonTarget = new URL(request.url);
+      enLondonTarget.pathname = '/en/news/london/';
+      return Response.redirect(enLondonTarget.href, 301);
     }
     if (['/czytambiblię', '/czytambiblie', '/czytam-biblię', '/czytam-biblie'].includes(decodedBccAlias)) {
       const bccTarget = new URL(request.url);
