@@ -557,7 +557,7 @@ ${renderFooter(`CCN News • ${city.name}`, `polskieradio.cc/news/${city.slug}`)
         const chunks = await Promise.all(Array.from({ length: parts }, async (_, i) => {
           const res = await fetch(base + String(i + 1).padStart(2, '0'), { cache: 'force-cache' });
           if (!res.ok) throw new Error('audio ' + res.status);
-          return (await res.text()).replace(/\s+/g, '');
+          return (await res.text()).replace(/\\s+/g, '');
         }));
         const bin = atob(chunks.join(''));
         const bytes = new Uint8Array(bin.length);
