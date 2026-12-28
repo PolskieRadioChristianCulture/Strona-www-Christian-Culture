@@ -225,8 +225,23 @@ function renderFooter(label, urlText) {
   </footer>`;
 }
 
+function renderReportCityBanner() {
+  return `    <section class="section-block" id="cc-report-city-banner" aria-label="Zgłoś swoje miasto do CCN News">
+      <a href="mailto:kontakt@polskieradio.cc?subject=Zg%C5%82oszenie%20miasta%20%E2%80%94%20CCN%20News" aria-label="Chcesz wiadomości Christian Culture w swoim mieście? Zgłoś swoje miasto — kontakt@polskieradio.cc" style="display:block;border-radius:16px;overflow:hidden;border:1px solid #e5e7eb;box-shadow:0 12px 32px rgba(10,11,14,.14);background:#0a0b0e;text-decoration:none">
+        <img src="/images/news/zglos-swoje-miasto-ccn.jpg" alt="Chcesz wiadomości Christian Culture w swoim mieście? Zgłoś swoje miasto! kontakt@polskieradio.cc" width="2000" height="1125" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;object-fit:contain">
+      </a>
+    </section>`;
+}
+
+function resolveCityHero(slug) {
+  const localPath = path.join(ROOT, 'images', 'news', 'miasta', `${slug}.jpg`);
+  if (fs.existsSync(localPath)) return `/images/news/miasta/${slug}.jpg`;
+  return '/images/podcasts/hero-podcasts.jpg';
+}
+
 function renderCityPage(city, idx) {
   const verse = readyVerses[idx % readyVerses.length];
+  const heroImg = resolveCityHero(city.slug);
   const canonical = `https://polskieradio.cc/news/${city.slug}`;
   const lead = `Najważniejsze wydarzenia z ${city.gen} i okolic w świetle Słowa Bożego — spokojnie, rzetelnie i z nadzieją na każdy dzień.`;
   const jsonLd = {
@@ -274,7 +289,7 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
     <div class="editorial-grid">
       <article class="hero-card">
         <div class="hero-media">
-          <img src="/images/podcasts/hero-podcasts.jpg" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager">
+          <img src="${heroImg}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager">
           <div class="hero-media-scrim"></div>
           <div class="hero-media-badges">
             <span class="tag-red">${ICON.pin}<span>${esc(city.region)}</span></span>
@@ -334,6 +349,7 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
       <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — inne miasta</h2></div>
       ${renderCitiesBar(city.slug)}
     </section>
+${renderReportCityBanner()}
   </main>
 ${renderFooter(`CCN News • ${city.name}`, `polskieradio.cc/news/${city.slug}`)}
 </body>
@@ -464,6 +480,7 @@ ${renderShellTop('Wiadomości Audio', 'Codziennie • ok. 3 minuty • Noemi i N
       <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — miasta Polski</h2></div>
       ${renderCitiesBar('')}
     </section>
+${renderReportCityBanner()}
   </main>
 ${renderFooter('Wiadomości Christian Culture • Media Bliżej Boga', 'polskieradio.cc/wiadomości')}
 <script>
