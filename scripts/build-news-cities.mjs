@@ -482,10 +482,13 @@ ${ny ? `        <article class="ny-article" id="blogoslawienstwo-2027" aria-labe
           <h2 id="ny-title">${esc(ny.title)}</h2>
           <p class="ny-body">${esc(ny.body)}</p>
           <div class="ny-blessing"><strong>Błogosławieństwo dla ${esc(city.gen)}</strong>${esc(ny.blessing)}</div>
-          <blockquote class="ny-quote">„${esc(ny.verseText)}”<cite>— ${esc(ny.verseRef)}</cite></blockquote>
+          <blockquote class="ny-quote">„${esc(ny.verseText)}”<cite>— ${esc(ny.verseRef)} • Biblia Christian Culture</cite></blockquote>
           <div class="ny-foot">
-            <span>Redakcja CCN News • Christian Culture • 28 grudnia 2026</span>
-            <button type="button" class="pill-btn" id="nyShareBtn" data-title="${esc(ny.title)}" data-text="${esc(ny.blessing)}" data-url="${esc(canonical + '#blogoslawienstwo-2027')}">${ICON.share}<span>udostępniamTO</span></button>
+            <span>Redakcja CCN News • Aktualizacja: 28 grudnia 2026 r., 12:35 CET</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button type="button" class="pill-btn" id="nyCopyBtn" data-url="${esc(canonical + '#blogoslawienstwo-2027')}">${ICON.copy}<span>Kopiuj link</span></button>
+              <button type="button" class="pill-btn" id="nyShareBtn" data-title="${esc(ny.title)}" data-text="${esc(ny.blessing)}" data-url="${esc(canonical + '#blogoslawienstwo-2027')}">${ICON.share}<span>udostępniamTO</span></button>
+            </div>
           </div>
         </article>` : ''}
         <div class="right-subgrid">
@@ -497,15 +500,25 @@ ${ny ? `        <article class="ny-article" id="blogoslawienstwo-2027" aria-labe
             <blockquote>„${esc(verse.text)}”</blockquote>
             <a class="verse-link" href="${esc(verse.url)}"><span>${esc(verse.reference)}</span>${ICON.arrow}</a>
           </section>
-          <section class="list-panel" aria-label="Najważniejsze w mieście">
-            <h2 class="list-head">Co ważne ${city.prep || 'w'} ${esc(city.loc)}</h2>
-            <ol class="rank-list">
-              <li><span class="rank-num">1</span><div><h3>Wiadomości lokalne w świetle nadziei</h3><p>Rzetelny przegląd spraw ważnych dla mieszkańców i rodzin.</p></div></li>
-              <li><span class="rank-num">2</span><div><h3>Codzienne wydanie głosowe</h3><p>Około trzech minut informacji, wersetu i wspólnej modlitwy.</p></div></li>
-              <li><span class="rank-num">3</span><div><h3>Spotkania i modlitwa za region</h3><p>Podziel się intencją lub dobrą wiadomością na Tablicy CC.</p></div></li>
-            </ol>
+          <section class="list-panel" aria-label="Status wydania lokalnego">
+            <h2 class="list-head">Wiadomości lokalne • ${esc(city.name)}</h2>
+            <ul class="rank-list">
+              <li><span class="rank-num" aria-hidden="true">01</span><div><h3>Pierwsze wydanie lokalne w przygotowaniu</h3><p>Zbieramy potwierdzone wiadomości i dobre inicjatywy mieszkańców ${esc(city.gen)} (stan: 28 grudnia 2026 r.).</p></div></li>
+              <li><span class="rank-num" aria-hidden="true">02</span><div><h3><a href="#blogoslawienstwo-2027" style="color:var(--crimson);text-decoration:none">Błogosławieństwo na Nowy Rok 2027</a></h3><p>Osobiste słowo pokoju i nadziei przygotowane specjalnie dla ${esc(city.gen)}.</p></div></li>
+              <li><span class="rank-num" aria-hidden="true">03</span><div><h3><a href="mailto:kontakt@polskieradio.cc?subject=${encodeURIComponent(`Temat lokalny — ${city.name}`)}" style="color:var(--crimson);text-decoration:none">Zgłoś wydarzenie lub temat lokalny</a></h3><p>Napisz na kontakt@polskieradio.cc — opisz sprawę z ${esc(city.gen)}, którą warto przekazać dalej.</p></div></li>
+            </ul>
           </section>
         </div>
+
+        <section class="ny-article" id="modlitwa-za-miasto" aria-labelledby="prayer-title" style="border-top-color:var(--crimson)">
+          <span class="ny-eyebrow">${ICON.heart}<span>Modlitwa za ${esc(city.name)}</span></span>
+          <h2 id="prayer-title" style="font-size:22px">Panie Jezu, błogosław ${esc(city.name)}</h2>
+          <p class="ny-body">Dziękujemy Ci za każdą rodzinę, sąsiada i każdego mieszkańca ${esc(city.gen)}. Prosimy Cię o Twój pokój, mądrość dla podejmujących decyzje, ochronę dla dzieci i seniorów oraz siłę dla tych, którzy przechodzą dziś przez trudny czas. Uczyń nas światłem Twojej miłości ${city.prep || 'w'} ${esc(city.loc)}. Amen.</p>
+          <div class="ny-foot">
+            <span>Archiwum lokalne • aktualizacja: 28.12.2026, 12:35 CET</span>
+            <a class="pill-btn" href="/Tablica">${ICON.chat}<span>Dodaj intencję na Tablicy CC</span></a>
+          </div>
+        </section>
 
         <section aria-labelledby="sec-comm">
           <div class="section-title"><h2 id="sec-comm">Bądź blisko ludzi i Słowa</h2></div>
@@ -606,6 +619,13 @@ ${renderFooter(`CCN News • ${city.name}`, `polskieradio.cc/news/${city.slug}`)
     seeking = false;
     try { await ensureAudio(); if (isFinite(audio.duration) && audio.duration > 0) audio.currentTime = Number(seek.value) / 1000 * audio.duration; } catch {}
   });
+  const nyCopy = document.getElementById('nyCopyBtn');
+  if (nyCopy) {
+    nyCopy.addEventListener('click', () => {
+      const u = nyCopy.dataset.url || location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => { const sp = nyCopy.querySelector('span'); if (sp) sp.textContent = 'Skopiowano!'; }).catch(() => {});
+    });
+  }
   const nyBtn = document.getElementById('nyShareBtn');
   if (nyBtn) {
     nyBtn.addEventListener('click', () => {
@@ -912,6 +932,13 @@ ${renderFooter('Wiadomości Christian Culture • Media Bliżej Boga', 'polskier
       if (typeof gtag === 'function') gtag('event', 'share_click', { event_category: 'ccn_wiadomosci', page_path: location.pathname });
     } catch {}
   });
+  const nyCopy = document.getElementById('nyCopyBtn');
+  if (nyCopy) {
+    nyCopy.addEventListener('click', () => {
+      const u = nyCopy.dataset.url || location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => { const sp = nyCopy.querySelector('span'); if (sp) sp.textContent = 'Skopiowano!'; }).catch(() => {});
+    });
+  }
   const nyBtn = document.getElementById('nyShareBtn');
   if (nyBtn) {
     nyBtn.addEventListener('click', () => {

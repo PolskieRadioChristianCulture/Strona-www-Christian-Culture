@@ -456,6 +456,13 @@
       if (typeof gtag === 'function') gtag('event', 'share_click', { event_category: 'ccn_wiadomosci', page_path: location.pathname });
     } catch {}
   });
+  const nyCopy = document.getElementById('nyCopyBtn');
+  if (nyCopy) {
+    nyCopy.addEventListener('click', () => {
+      const u = nyCopy.dataset.url || location.href;
+      if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => { const sp = nyCopy.querySelector('span'); if (sp) sp.textContent = 'Skopiowano!'; }).catch(() => {});
+    });
+  }
   const nyBtn = document.getElementById('nyShareBtn');
   if (nyBtn) {
     nyBtn.addEventListener('click', () => {
