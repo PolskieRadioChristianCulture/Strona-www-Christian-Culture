@@ -144,14 +144,9 @@ const SHARED_CSS = `
   .promo-3d-head{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--crimson)}
   .promo-3d-head::before{content:'';width:4px;height:16px;background:var(--gold);border-radius:2px}
   .promo-3d-grid{display:grid;gap:14px;perspective:900px}
-  .promo-3d-card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 8px 22px rgba(10,11,14,.08);transform-style:preserve-3d;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;text-decoration:none}
-  .promo-3d-card:hover{box-shadow:0 16px 34px rgba(10,11,14,.16);border-color:var(--gold)}
-  .promo-3d-media{position:relative;aspect-ratio:16/9;background:#0a0b0e;overflow:hidden}
-  .promo-3d-media img{width:100%;height:100%;object-fit:cover;display:block}
-  .promo-3d-badge{position:absolute;top:10px;left:10px;background:rgba(10,11,14,.86);color:#E2CC9A;border:1px solid rgba(196,163,90,.55);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
-  .promo-3d-body{padding:12px 14px 14px;display:grid;gap:4px}
-  .promo-3d-body strong{font-size:15px;line-height:1.3;color:var(--ink)}
-  .promo-3d-body span{font-size:13px;line-height:1.45;color:var(--muted)}
+  .promo-3d-card{display:block;border-radius:14px;overflow:hidden;border:1px solid #1f242d;background:#0a0b0e;box-shadow:0 8px 22px rgba(10,11,14,.14);transform-style:preserve-3d;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;text-decoration:none}
+  .promo-3d-card:hover{box-shadow:0 16px 34px rgba(10,11,14,.26);border-color:var(--gold)}
+  .promo-3d-card img{width:100%;height:auto;display:block;object-fit:contain}
   @media(prefers-reduced-motion:reduce){.promo-3d-card{transition:none;transform:none!important}}
   .right-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
   .audio-left-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:14px}
@@ -303,29 +298,22 @@ const LATEST_DATE_LABEL = `${LATEST_EP.date} • ${LATEST_EP.edition || 'wydanie
 const LATEST_VERSE_URL = (LATEST_EP.verse && LATEST_EP.verse.url) || '/biblia-christian-culture/jeremiasza/29/#w7';
 
 const PROMO_TILES = [
-  { badge: 'AI • 24/7', title: 'Wyszukiwarka AI Christian Culture', desc: 'Szukaj w całym ekosystemie od pierwszej litery.', href: '/wyszukiwarka', img: '/images/homepage/art-gpt.jpg' },
-  { badge: 'Najpopularniejsze', title: 'Biblia Christian Culture', desc: 'Czytaj i scrolluj Pismo Święte bez reklam — także Słowo po Słowie.', href: '/biblia-christian-culture/', img: '/images/homepage/art-biblia.jpg' },
-  { badge: '365 DNI', title: 'Poranki z Jezusem', desc: 'Codzienna inspiracja i modlitwa na każdy dzień roku.', href: '/bozeporanki', img: '/images/boze-poranki/hero-panorama-2027.jpg' },
-  { badge: 'Nowość', title: 'Polskie Radio Christian Culture', desc: 'Strona główna, audycje na żywo i muzyka uwielbienia 24/7.', href: '/', img: '/images/homepage/art-lumina.jpg' },
-  { badge: 'Akademia', title: 'Akademia Biblijna & Kurs Codzienny', desc: 'Codzienne lekcje wiary i rozwój duchowy za darmo.', href: '/akademia', img: '/images/academy/academy_hero_main-opt.webp' },
-  { badge: 'Rozważania', title: 'Dobrze, że jesteś', desc: 'Ciepłe, codzienne słowa nadziei i otuchy dla Ciebie.', href: '/dobrze-ze-jestes', img: '/images/homepage/art-dzj.jpg' },
-  { badge: 'Kino VOD', title: 'Kino Chrześcijańskie VOD', desc: 'Wartościowe filmy fabularne i dokumenty bez opłat.', href: '/vod', img: '/images/podcasts/hero-podcasts.jpg' },
-  { badge: 'Misja CC', title: 'Fundacja & wspieramTO', desc: 'Pomóż utrzymać wszystkie treści biblijne bezpłatnymi.', href: '/wspieraj', img: '/images/banners/banner-global-support.jpg' }
+  { title: 'Wyszukiwarka AI Christian Culture — szukaj w całym ekosystemie od pierwszej litery', href: '/wyszukiwarka', img: '/images/news/promo/wyszukiwarka-ai.jpg' },
+  { title: 'Biblia Christian Culture — czytaj i scrolluj Pismo Święte bez reklam', href: '/biblia-christian-culture/', img: '/images/news/promo/biblia-cc.jpg' },
+  { title: 'Poranki z Jezusem — 365 dni Bożych inspiracji', href: '/bozeporanki', img: '/images/news/promo/poranki-z-jezusem.jpg' },
+  { title: 'Polskie Radio Christian Culture — audycje na żywo 24/7', href: '/', img: '/images/news/promo/polskie-radio-cc.jpg' },
+  { title: 'Akademia Biblijna & Kurs Codzienny za darmo', href: '/akademia', img: '/images/news/promo/akademia-biblijna.jpg' },
+  { title: 'Dobrze, że jesteś — codzienne rozważania', href: '/dobrze-ze-jestes', img: '/images/news/promo/dobrze-ze-jestes.jpg' },
+  { title: 'Kino Chrześcijańskie VOD — filmy bez opłat', href: '/vod', img: '/images/news/promo/kino-vod.jpg' },
+  { title: 'Fundacja & wspieramTO — wesprzyj misję Christian Culture', href: '/wspieraj', img: '/images/news/promo/fundacja-wspieramto.jpg' }
 ];
 
 function renderPromo3DCards() {
   return `<section class="promo-3d-wrap" aria-label="Polecane w Christian Culture">
           <h3 class="promo-3d-head">Polecane w Christian Culture</h3>
           <div class="promo-3d-grid">
-            ${PROMO_TILES.map(t => `<a class="promo-3d-card" href="${t.href}">
-              <div class="promo-3d-media">
-                <img src="${t.img}" alt="${esc(t.title)}" width="640" height="360" loading="lazy" decoding="async">
-                <span class="promo-3d-badge">${esc(t.badge)}</span>
-              </div>
-              <div class="promo-3d-body">
-                <strong>${esc(t.title)}</strong>
-                <span>${esc(t.desc)}</span>
-              </div>
+            ${PROMO_TILES.map(t => `<a class="promo-3d-card" href="${t.href}" aria-label="${esc(t.title)}">
+              <img src="${t.img}" alt="${esc(t.title)}" width="1280" height="720" loading="lazy" decoding="async">
             </a>`).join('\n            ')}
           </div>
         </section>`;

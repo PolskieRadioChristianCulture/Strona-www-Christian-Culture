@@ -129,14 +129,9 @@
   .promo-3d-head{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--crimson)}
   .promo-3d-head::before{content:'';width:4px;height:16px;background:var(--gold);border-radius:2px}
   .promo-3d-grid{display:grid;gap:14px;perspective:900px}
-  .promo-3d-card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 8px 22px rgba(10,11,14,.08);transform-style:preserve-3d;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;text-decoration:none}
-  .promo-3d-card:hover{box-shadow:0 16px 34px rgba(10,11,14,.16);border-color:var(--gold)}
-  .promo-3d-media{position:relative;aspect-ratio:16/9;background:#0a0b0e;overflow:hidden}
-  .promo-3d-media img{width:100%;height:100%;object-fit:cover;display:block}
-  .promo-3d-badge{position:absolute;top:10px;left:10px;background:rgba(10,11,14,.86);color:#E2CC9A;border:1px solid rgba(196,163,90,.55);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
-  .promo-3d-body{padding:12px 14px 14px;display:grid;gap:4px}
-  .promo-3d-body strong{font-size:15px;line-height:1.3;color:var(--ink)}
-  .promo-3d-body span{font-size:13px;line-height:1.45;color:var(--muted)}
+  .promo-3d-card{display:block;border-radius:14px;overflow:hidden;border:1px solid #1f242d;background:#0a0b0e;box-shadow:0 8px 22px rgba(10,11,14,.14);transform-style:preserve-3d;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;text-decoration:none}
+  .promo-3d-card:hover{box-shadow:0 16px 34px rgba(10,11,14,.26);border-color:var(--gold)}
+  .promo-3d-card img{width:100%;height:auto;display:block;object-fit:contain}
   @media(prefers-reduced-motion:reduce){.promo-3d-card{transition:none;transform:none!important}}
   .right-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
   .audio-left-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:14px}
