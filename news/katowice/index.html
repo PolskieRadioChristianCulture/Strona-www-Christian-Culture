@@ -218,16 +218,25 @@
   <main class="wrap">
     <div class="cc-two-col">
       <aside class="audio-left-col" aria-label="Wiadomości Audio Christian Culture">
-        <section class="audio-left-card">
+        <section class="audio-left-card" id="cityAudioCard">
           <span class="audio-left-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span>Wiadomości Audio</span></span>
-          <h2>Codzienne wydanie Christian Culture</h2>
-          <p class="audio-desc">Około 3 minuty najważniejszych wiadomości, werset z Biblii Christian Culture i wspólna modlitwa.</p>
+          <h2>Startują wiadomości lokalne CCN News w 23 miastach Polski</h2>
+          <p class="audio-desc" id="cityAudioStatus" role="status">Każde z 23 miast Polski ma już własną stronę CCN News z wiadomościami lokalnymi i komentarzem biblijnym. W wydaniu także werset z Księgi Jeremiasza 29,7, zaproszenie do zgłaszania kolejnych miast oraz wspólna modlitwa.</p>
           <div class="audio-left-meta">
-            <span>27 grudnia 2026 r. • wieczór</span>
-            <span>3:01</span>
+            <span>2026-12-28 • wydanie specjalne • 23 miasta</span>
+            <span id="cityTime">3:01</span>
           </div>
-          <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/" style="width:100%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Odtwórz wydanie dnia</span></a>
-          <a class="pill-btn" href="/wiadomo%C5%9Bci/#sec-player" style="width:100%"><span>Pełne archiwum wydań</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <audio id="cityAudio" preload="none"></audio>
+          <div class="audio-controls">
+            <button type="button" class="play-round" id="cityPlay" aria-label="Odtwórz wydanie dnia">
+              <svg id="cityPlayIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            </button>
+            <div class="seek-wrap">
+              <input type="range" id="citySeek" min="0" max="1000" value="0" aria-label="Pozycja nagrania">
+              <div class="seek-meta"><span>Wiadomości CC</span><span>3:01</span></div>
+            </div>
+          </div>
+          <a class="pill-btn" href="/wiadomo%C5%9Bci/" style="width:100%"><span>Pełne archiwum wydań</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </section>
       </aside>
       <div class="content-right-col">
@@ -240,7 +249,7 @@
             <h1>Wiadomości Katowice</h1>
             <p>Najważniejsze wydarzenia z Katowic i okolic w świetle Słowa Bożego — spokojnie, rzetelnie i z nadzieją na każdy dzień.</p>
             <div class="hero-actions">
-              <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Posłuchaj wydania dnia</span></a>
+              <button type="button" class="pill-btn pill-btn-orange" onclick="var c=document.getElementById('cityAudioCard'),p=document.getElementById('cityPlay');if(c)c.scrollIntoView({behavior:'smooth',block:'center'});if(p)p.click();"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Posłuchaj wydania dnia</span></button>
               <a class="pill-btn" href="/Tablica"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Dołącz do dyskusji</span></a>
             </div>
           </div>
@@ -307,5 +316,76 @@
       <span>polskieradio.cc/news/katowice</span>
     </div>
   </footer>
+<script>
+(() => {
+  const base = "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-28-lokalne.mp3.b64.";
+  const parts = 9;
+  const durFallback = "3:01";
+  const audio = document.getElementById('cityAudio');
+  const btn = document.getElementById('cityPlay');
+  const icon = document.getElementById('cityPlayIcon');
+  const seek = document.getElementById('citySeek');
+  const timeEl = document.getElementById('cityTime');
+  const statusEl = document.getElementById('cityAudioStatus');
+  if (!audio || !btn) return;
+  let blobUrl = null, loading = null, seeking = false;
+  const fmt = t => (!isFinite(t) || t < 0) ? durFallback : Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  const setIcon = s => {
+    if (s === 'pause') { icon.innerHTML = '<path d="M8 5v14M16 5v14"/>'; btn.setAttribute('aria-label', 'Wstrzymaj wydanie'); }
+    else if (s === 'loading') { icon.innerHTML = '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'; btn.setAttribute('aria-label', 'Ładuję wydanie'); }
+    else { icon.innerHTML = '<polygon points="6 3 20 12 6 21 6 3"/>'; btn.setAttribute('aria-label', 'Odtwórz wydanie dnia'); }
+  };
+  async function ensureAudio() {
+    if (blobUrl) return blobUrl;
+    if (!loading) {
+      statusEl.textContent = 'Ładuję wydanie…';
+      setIcon('loading');
+      loading = (async () => {
+        const chunks = await Promise.all(Array.from({ length: parts }, async (_, i) => {
+          const res = await fetch(base + String(i + 1).padStart(2, '0'), { cache: 'force-cache' });
+          if (!res.ok) throw new Error('audio ' + res.status);
+          return (await res.text()).replace(/s+/g, '');
+        }));
+        const bin = atob(chunks.join(''));
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        blobUrl = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+        audio.src = blobUrl;
+        return blobUrl;
+      })().catch(err => {
+        loading = null;
+        statusEl.textContent = 'Nie udało się odtworzyć — otwórz /wiadomości/.';
+        setIcon('play');
+        throw err;
+      });
+    }
+    return loading;
+  }
+  btn.addEventListener('click', async () => {
+    try {
+      await ensureAudio();
+      if (audio.paused) {
+        await audio.play();
+        statusEl.textContent = 'Odtwarzam: ' + "Startują wiadomości lokalne CCN News w 23 miastach Polski";
+        if (typeof gtag === 'function') gtag('event', 'audio_play', { event_category: 'ccn_city_player', page_path: location.pathname });
+      } else audio.pause();
+    } catch {}
+  });
+  audio.addEventListener('playing', () => setIcon('pause'));
+  audio.addEventListener('pause', () => { if (!audio.ended) setIcon('play'); });
+  audio.addEventListener('ended', () => { setIcon('play'); seek.value = 0; timeEl.textContent = durFallback; statusEl.textContent = 'Dziękujemy za wysłuchanie.'; });
+  audio.addEventListener('timeupdate', () => {
+    if (!seeking && isFinite(audio.duration) && audio.duration > 0) {
+      seek.value = Math.round(audio.currentTime / audio.duration * 1000);
+      timeEl.textContent = fmt(audio.currentTime) + ' / ' + fmt(audio.duration);
+    }
+  });
+  seek.addEventListener('pointerdown', () => { seeking = true; });
+  seek.addEventListener('change', async () => {
+    seeking = false;
+    try { await ensureAudio(); if (isFinite(audio.duration) && audio.duration > 0) audio.currentTime = Number(seek.value) / 1000 * audio.duration; } catch {}
+  });
+})();
+</script>
 </body>
 </html>

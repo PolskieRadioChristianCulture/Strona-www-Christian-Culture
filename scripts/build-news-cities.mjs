@@ -266,6 +266,14 @@ function resolveCityHero(slug) {
   return { src: '/images/podcasts/hero-podcasts.jpg', isCustom: false };
 }
 
+const WIAD_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'wiadomości', 'data.json'), 'utf8'));
+const LATEST_EP = WIAD_DATA.latest;
+const LATEST_BASE = String(LATEST_EP.audio.hostedB64Url || '').replace(/01$/, '');
+const LATEST_PARTS = LATEST_EP.audio.hostedB64Parts || 9;
+const LATEST_DUR = `${Math.floor((LATEST_EP.durationSeconds || 181) / 60)}:${String((LATEST_EP.durationSeconds || 181) % 60).padStart(2, '0')}`;
+const LATEST_DATE_LABEL = `${LATEST_EP.date} • ${LATEST_EP.edition || 'wydanie dnia'}`;
+const LATEST_VERSE_URL = (LATEST_EP.verse && LATEST_EP.verse.url) || '/biblia-christian-culture/jeremiasza/29/#w7';
+
 function renderCityPage(city, idx) {
   const verse = readyVerses[idx % readyVerses.length];
   const hero = resolveCityHero(city.slug);
@@ -347,16 +355,25 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
   <main class="wrap">
     <div class="cc-two-col">
       <aside class="audio-left-col" aria-label="Wiadomości Audio Christian Culture">
-        <section class="audio-left-card">
+        <section class="audio-left-card" id="cityAudioCard">
           <span class="audio-left-eyebrow">${ICON.headphones}<span>Wiadomości Audio</span></span>
-          <h2>Codzienne wydanie Christian Culture</h2>
-          <p class="audio-desc">Około 3 minuty najważniejszych wiadomości, werset z Biblii Christian Culture i wspólna modlitwa.</p>
+          <h2>${esc(LATEST_EP.title)}</h2>
+          <p class="audio-desc" id="cityAudioStatus" role="status">${esc(LATEST_EP.summary)}</p>
           <div class="audio-left-meta">
-            <span>27 grudnia 2026 r. • wieczór</span>
-            <span>3:01</span>
+            <span>${esc(LATEST_DATE_LABEL)}</span>
+            <span id="cityTime">${LATEST_DUR}</span>
           </div>
-          <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/" style="width:100%">${ICON.play}<span>Odtwórz wydanie dnia</span></a>
-          <a class="pill-btn" href="/wiadomo%C5%9Bci/#sec-player" style="width:100%"><span>Pełne archiwum wydań</span>${ICON.arrow}</a>
+          <audio id="cityAudio" preload="none"></audio>
+          <div class="audio-controls">
+            <button type="button" class="play-round" id="cityPlay" aria-label="Odtwórz wydanie dnia">
+              <svg id="cityPlayIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            </button>
+            <div class="seek-wrap">
+              <input type="range" id="citySeek" min="0" max="1000" value="0" aria-label="Pozycja nagrania">
+              <div class="seek-meta"><span>Wiadomości CC</span><span>${LATEST_DUR}</span></div>
+            </div>
+          </div>
+          <a class="pill-btn" href="/wiadomo%C5%9Bci/" style="width:100%"><span>Pełne archiwum wydań</span>${ICON.arrow}</a>
         </section>
       </aside>
       <div class="content-right-col">
@@ -372,7 +389,7 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
             <h1>Wiadomości ${esc(city.name)}</h1>
             <p>${esc(lead)}</p>
             <div class="hero-actions">
-              <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/">${ICON.play}<span>Posłuchaj wydania dnia</span></a>
+              <button type="button" class="pill-btn pill-btn-orange" onclick="var c=document.getElementById('cityAudioCard'),p=document.getElementById('cityPlay');if(c)c.scrollIntoView({behavior:'smooth',block:'center'});if(p)p.click();">${ICON.play}<span>Posłuchaj wydania dnia</span></button>
               <a class="pill-btn" href="/Tablica">${ICON.chat}<span>Dołącz do dyskusji</span></a>
             </div>
           </div>
@@ -426,6 +443,77 @@ ${renderReportCityBanner()}
     </div>
   </main>
 ${renderFooter(`CCN News • ${city.name}`, `polskieradio.cc/news/${city.slug}`)}
+<script>
+(() => {
+  const base = ${JSON.stringify(LATEST_BASE)};
+  const parts = ${LATEST_PARTS};
+  const durFallback = ${JSON.stringify(LATEST_DUR)};
+  const audio = document.getElementById('cityAudio');
+  const btn = document.getElementById('cityPlay');
+  const icon = document.getElementById('cityPlayIcon');
+  const seek = document.getElementById('citySeek');
+  const timeEl = document.getElementById('cityTime');
+  const statusEl = document.getElementById('cityAudioStatus');
+  if (!audio || !btn) return;
+  let blobUrl = null, loading = null, seeking = false;
+  const fmt = t => (!isFinite(t) || t < 0) ? durFallback : Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+  const setIcon = s => {
+    if (s === 'pause') { icon.innerHTML = '<path d="M8 5v14M16 5v14"/>'; btn.setAttribute('aria-label', 'Wstrzymaj wydanie'); }
+    else if (s === 'loading') { icon.innerHTML = '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'; btn.setAttribute('aria-label', 'Ładuję wydanie'); }
+    else { icon.innerHTML = '<polygon points="6 3 20 12 6 21 6 3"/>'; btn.setAttribute('aria-label', 'Odtwórz wydanie dnia'); }
+  };
+  async function ensureAudio() {
+    if (blobUrl) return blobUrl;
+    if (!loading) {
+      statusEl.textContent = 'Ładuję wydanie…';
+      setIcon('loading');
+      loading = (async () => {
+        const chunks = await Promise.all(Array.from({ length: parts }, async (_, i) => {
+          const res = await fetch(base + String(i + 1).padStart(2, '0'), { cache: 'force-cache' });
+          if (!res.ok) throw new Error('audio ' + res.status);
+          return (await res.text()).replace(/\s+/g, '');
+        }));
+        const bin = atob(chunks.join(''));
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        blobUrl = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+        audio.src = blobUrl;
+        return blobUrl;
+      })().catch(err => {
+        loading = null;
+        statusEl.textContent = 'Nie udało się odtworzyć — otwórz /wiadomości/.';
+        setIcon('play');
+        throw err;
+      });
+    }
+    return loading;
+  }
+  btn.addEventListener('click', async () => {
+    try {
+      await ensureAudio();
+      if (audio.paused) {
+        await audio.play();
+        statusEl.textContent = 'Odtwarzam: ' + ${JSON.stringify(LATEST_EP.title)};
+        if (typeof gtag === 'function') gtag('event', 'audio_play', { event_category: 'ccn_city_player', page_path: location.pathname });
+      } else audio.pause();
+    } catch {}
+  });
+  audio.addEventListener('playing', () => setIcon('pause'));
+  audio.addEventListener('pause', () => { if (!audio.ended) setIcon('play'); });
+  audio.addEventListener('ended', () => { setIcon('play'); seek.value = 0; timeEl.textContent = durFallback; statusEl.textContent = 'Dziękujemy za wysłuchanie.'; });
+  audio.addEventListener('timeupdate', () => {
+    if (!seeking && isFinite(audio.duration) && audio.duration > 0) {
+      seek.value = Math.round(audio.currentTime / audio.duration * 1000);
+      timeEl.textContent = fmt(audio.currentTime) + ' / ' + fmt(audio.duration);
+    }
+  });
+  seek.addEventListener('pointerdown', () => { seeking = true; });
+  seek.addEventListener('change', async () => {
+    seeking = false;
+    try { await ensureAudio(); if (isFinite(audio.duration) && audio.duration > 0) audio.currentTime = Number(seek.value) / 1000 * audio.duration; } catch {}
+  });
+})();
+</script>
 </body>
 </html>`;
 }
@@ -438,10 +526,10 @@ function renderWiadomosciPage() {
 
   const epJson = JSON.stringify({
     latest: {
-      date: '27 grudnia 2026 r. • wieczór',
+      date: LATEST_DATE_LABEL,
       title: latest.title,
       desc: latest.summary,
-      dur: '3:01',
+      dur: LATEST_DUR,
       base: baseOf(latest.audio.hostedB64Url),
       parts: latest.audio.hostedB64Parts
     },
@@ -515,7 +603,7 @@ function renderWiadomosciPage() {
   <style>${SHARED_CSS}</style>
 </head>
 <body>
-${renderShellTop('Wiadomości Audio', 'Codziennie • ok. 3 minuty • Noemi i Nazir • List do Galatów 6,9–10 — Biblia Christian Culture')}
+${renderShellTop('Wiadomości Audio', `Codziennie • ok. 3 minuty • Noemi i Nazir • ${latest.verse.reference} — Biblia Christian Culture`)}
   <div class="wrap">
     <nav class="cats-bar" aria-label="Dział">
       <a class="cat-pill" href="/news">Wszystkie</a>
@@ -557,7 +645,7 @@ ${renderShellTop('Wiadomości Audio', 'Codziennie • ok. 3 minuty • Noemi i N
             </div>
           </div>
           <div class="hero-body">
-            <p style="margin:0 0 6px;color:#fca5a5;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em" id="playerDate">27 grudnia 2026 r. • wieczór</p>
+            <p style="margin:0 0 6px;color:#fca5a5;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em" id="playerDate">${esc(LATEST_DATE_LABEL)}</p>
             <h1 id="playerTitle">${esc(latest.title)}</h1>
             <p id="playerDesc">${esc(latest.summary)}</p>
             <div class="hero-actions">
@@ -575,14 +663,14 @@ ${renderShellTop('Wiadomości Audio', 'Codziennie • ok. 3 minuty • Noemi i N
               <span class="verse-chip">Biblia Christian Culture</span>
             </div>
             <blockquote>„${esc(latest.verse.text)}”</blockquote>
-            <a class="verse-link" href="/biblia-christian-culture/galatow/6/#w9"><span>${esc(latest.verse.reference)} — Biblia Christian Culture</span>${ICON.arrow}</a>
+            <a class="verse-link" href="${esc(LATEST_VERSE_URL)}"><span>${esc(latest.verse.reference)} — Biblia Christian Culture</span>${ICON.arrow}</a>
           </section>
           <section class="list-panel" aria-label="W tym wydaniu">
             <h2 class="list-head">W tym wydaniu</h2>
             <ol class="rank-list">
-              <li><span class="rank-num">1</span><div><h3>Fundacja Christian Culture</h3><p>1 180 zł z 2 550 zł (46% celu) — wspólne budowanie bezpłatnej misji.</p></div></li>
-              <li><span class="rank-num">2</span><div><h3>Patronite misji</h3><p>Stałe wsparcie, aby Słowo Boże docierało codziennie bez reklam.</p></div></li>
-              <li><span class="rank-num">3</span><div><h3>Zapowiedź cyklu „HIOB”</h3><p>Nowy cykl wykładów i rozmów na początku 2027 roku.</p></div></li>
+              <li><span class="rank-num">1</span><div><h3>Startują wiadomości lokalne CCN News</h3><p>23 miasta Polski mają już własne strony z komentarzem biblijnym.</p></div></li>
+              <li><span class="rank-num">2</span><div><h3>Werset dnia: Księga Jeremiasza 29,7</h3><p>„Szukajcie pokoju miasta… i módlcie się za nie do PANA.”</p></div></li>
+              <li><span class="rank-num">3</span><div><h3>Zgłoś swoje miasto</h3><p>Napisz na kontakt@polskieradio.cc, aby dodać swoją miejscowość.</p></div></li>
             </ol>
           </section>
         </div>

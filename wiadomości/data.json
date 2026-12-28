@@ -3,6 +3,18 @@
     {
       "audio": {
         "hostedB64Parts": 9,
+        "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-27-wieczor.mp3.b64.01",
+        "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)"
+      },
+      "date": "2026-12-27",
+      "durationSeconds": 181,
+      "edition": "wieczór",
+      "id": "wiadomosci-2026-12-27-wieczor",
+      "title": "Fundacja i Patronite — 1 180 zł już świeci"
+    },
+    {
+      "audio": {
+        "hostedB64Parts": 9,
         "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-27-poranne-v4.mp3.b64.01",
         "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)"
       },
@@ -38,40 +50,38 @@
   "latest": {
     "aiRecommendation": {
       "enabled": true,
-      "text": "Polecam najnowsze Wiadomości Christian Culture: Fundacja i Patronite, werset z Listu do Galatów 6,9–10 oraz modlitwa.",
+      "text": "Polecam najnowsze Wiadomości Christian Culture: start wiadomości lokalnych CCN News w 23 miastach Polski, werset z Księgi Jeremiasza 29,7 oraz wspólna modlitwa.",
       "url": "https://polskieradio.cc/wiadomości"
     },
     "audio": {
-      "driveFileId": "1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk",
-      "driveViewUrl": "https://drive.google.com/file/d/1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk/view?usp=sharing",
-      "fallbackUrl": "https://drive.google.com/uc?export=open&id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk",
       "hostedB64Parts": 9,
-      "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-27-wieczor.mp3.b64.01",
-      "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)",
-      "streamUrl": "https://drive.usercontent.google.com/download?id=1IP5XeXuvITSAlcV-CHzYaWUyPWLNbTNk&export=download&confirm=t"
+      "hostedB64Url": "https://polskieradio.cc/audio/wiadomosci/wydanie-2026-12-28-lokalne.mp3.b64.01",
+      "playerSource": "polskieradio.cc (hosting własny, odtwarzacz na stronie)"
     },
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "durationSeconds": 181,
-    "edition": "wieczór",
-    "id": "wiadomosci-2026-12-27-wieczor",
-    "pageUrl": "https://polskieradio.cc/wiadomości#wiadomosci-2026-12-27-wieczor",
-    "summary": "Budujemy Fundację Christian Culture, aby treści biblijne i duchowe pozostały bezpłatne. W wydaniu także zaproszenie do zostania Patronem, werset z Listu do Galatów oraz zapowiedź cyklu HIOB — Kiedy tracisz wszystko.",
+    "edition": "wydanie specjalne • 23 miasta",
+    "id": "wiadomosci-2026-12-28-lokalne",
+    "pageUrl": "https://polskieradio.cc/wiadomości#wiadomosci-2026-12-28-lokalne",
+    "summary": "Każde z 23 miast Polski ma już własną stronę CCN News z wiadomościami lokalnymi i komentarzem biblijnym. W wydaniu także werset z Księgi Jeremiasza 29,7, zaproszenie do zgłaszania kolejnych miast oraz wspólna modlitwa.",
     "tablica": {
       "nowoscHours": 24,
       "player": true,
-      "postId": "post-wiadomosci-christian-culture-2026-12-27-wieczor"
+      "postId": "post-wiadomosci-christian-culture-2026-12-28-lokalne"
     },
-    "title": "Fundacja i Patronite — 1 180 zł już świeci",
+    "title": "Startują wiadomości lokalne CCN News w 23 miastach Polski",
     "topics": [
-      "Fundacja Christian Culture",
-      "Patronite",
-      "Hiob",
+      "wiadomości lokalne",
+      "23 miasta",
+      "CCN News",
+      "Jeremiasza 29,7",
       "modlitwa"
     ],
     "verse": {
-      "reference": "List do Galatów 6,9–10",
-      "text": "Czyniąc zaś dobro, nie zniechęcajmy się, we własnym bowiem czasie żąć będziemy, jeśli nie osłabniemy. Tak więc, jak mamy czas, czyńmy dobro wszystkim, najbardziej zaś domownikom wiary.",
-      "translation": "Biblia Christian Culture"
+      "reference": "Księga Jeremiasza 29,7",
+      "text": "I szukajcie pokoju miasta, dokąd was uprowadziłem, i módlcie się za nie do PANA, bo w jego pokoju będziecie mieli pokój.",
+      "translation": "Biblia Christian Culture",
+      "url": "/biblia-christian-culture/jeremiasza/29/#w7"
     }
   },
   "series": {
