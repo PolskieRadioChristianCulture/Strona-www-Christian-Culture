@@ -147,6 +147,15 @@ const SHARED_CSS = `
   .audio-left-card .ep-item{padding:12px 14px;flex-direction:column;align-items:stretch;gap:8px}
   .audio-left-card .ep-item h3{font-size:14px;line-height:1.35}
   .audio-left-card .ep-item .pill-btn{width:100%}
+  .ny-article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:16px;padding:28px 30px;display:grid;gap:16px}
+  .ny-eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--crimson);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+  .ny-article h2{margin:0;font:700 clamp(22px,2.6vw,30px)/1.22 'Merriweather',Georgia,serif;color:var(--ink)}
+  .ny-body{margin:0;font-size:16px;line-height:1.72;color:#2c313a}
+  .ny-blessing{background:#fcf9f2;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:18px 20px;color:#1f242d;font-size:16px;line-height:1.68}
+  .ny-blessing strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#8a6d2f;margin-bottom:6px}
+  .ny-quote{margin:0;padding:16px 20px;background:var(--surface);border-radius:12px;font:italic 17px/1.6 'Lora',Georgia,serif;color:var(--ink)}
+  .ny-quote cite{display:block;margin-top:8px;font:700 13px/1.3 'Inter',system-ui,sans-serif;font-style:normal;color:var(--crimson)}
+  .ny-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:4px;border-top:1px solid #f1f5f9;font-size:13px;color:var(--muted)}
   .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .white-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
   .white-card h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px;color:var(--ink)}
@@ -274,8 +283,11 @@ const LATEST_DUR = `${Math.floor((LATEST_EP.durationSeconds || 181) / 60)}:${Str
 const LATEST_DATE_LABEL = `${LATEST_EP.date} • ${LATEST_EP.edition || 'wydanie dnia'}`;
 const LATEST_VERSE_URL = (LATEST_EP.verse && LATEST_EP.verse.url) || '/biblia-christian-culture/jeremiasza/29/#w7';
 
+const NEWYEAR_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'news-newyear-2027.json'), 'utf8'));
+
 function renderCityPage(city, idx) {
   const verse = readyVerses[idx % readyVerses.length];
+  const ny = NEWYEAR_DATA[city.slug];
   const hero = resolveCityHero(city.slug);
   const ogImg = hero.isCustom
     ? `https://polskieradio.cc${hero.src}`
@@ -308,7 +320,19 @@ function renderCityPage(city, idx) {
         url: 'https://polskieradio.cc/news',
         logo: 'https://polskieradio.cc/images/logo-christian-culture-zloty-glob.png',
         email: 'kontakt@polskieradio.cc'
-      }
+      },
+      ...(ny ? [{
+        '@type': 'NewsArticle',
+        headline: ny.title,
+        description: ny.blessing,
+        datePublished: '2026-12-28',
+        dateModified: '2026-12-28',
+        inLanguage: 'pl-PL',
+        image: ogImg,
+        author: { '@type': 'Organization', name: 'Redakcja CCN News — Christian Culture' },
+        publisher: { '@type': 'NewsMediaOrganization', name: 'CCN News — Christian Culture', url: 'https://polskieradio.cc/news' },
+        mainEntityOfPage: canonical
+      }] : [])
     ]
   };
 
@@ -394,6 +418,17 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
             </div>
           </div>
         </article>
+${ny ? `        <article class="ny-article" id="blogoslawienstwo-2027" aria-labelledby="ny-title">
+          <span class="ny-eyebrow">${ICON.book}<span>Błogosławieństwo na Nowy Rok 2027 • ${esc(city.name)}</span></span>
+          <h2 id="ny-title">${esc(ny.title)}</h2>
+          <p class="ny-body">${esc(ny.body)}</p>
+          <div class="ny-blessing"><strong>Błogosławieństwo dla ${esc(city.gen)}</strong>${esc(ny.blessing)}</div>
+          <blockquote class="ny-quote">„${esc(ny.verseText)}”<cite>— ${esc(ny.verseRef)}</cite></blockquote>
+          <div class="ny-foot">
+            <span>Redakcja CCN News • Christian Culture • 28 grudnia 2026</span>
+            <button type="button" class="pill-btn" onclick="var d={title:${JSON.stringify(ny.title)},text:${JSON.stringify(ny.blessing)},url:${JSON.stringify(canonical + '#blogoslawienstwo-2027')}};if(navigator.share){navigator.share(d).catch(()=>{});}else if(navigator.clipboard){navigator.clipboard.writeText(d.url).then(()=>{this.querySelector('span').textContent='Link skopiowany';}).catch(()=>{});}if(typeof gtag==='function'){gtag('event','share_click',{event_category:'ccn_newyear',page_path:location.pathname});}">${ICON.share}<span>udostępniamTO</span></button>
+          </div>
+        </article>` : ''}
         <div class="right-subgrid">
           <section class="verse-panel" aria-label="Werset dnia">
             <div class="verse-top">
