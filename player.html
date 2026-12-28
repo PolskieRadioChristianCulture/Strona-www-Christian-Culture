@@ -239,6 +239,41 @@
             pointer-events: none;
             z-index: -100;
         }
+
+        /* Collapsible Side Panels (default CLOSED on load) */
+        .player-side-panel {
+            display: none;
+        }
+        @media (min-width: 768px) {
+            .player-side-panel[data-open="true"] {
+                display: flex;
+                animation: ccPanelFadeIn 0.2s ease-out;
+            }
+        }
+        @media (min-width: 768px) and (max-width: 1279px) {
+            #player-right-sidebar[data-open="true"] {
+                position: absolute;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 35;
+                box-shadow: -12px 0 36px rgba(0, 0, 0, 0.75);
+            }
+        }
+        @keyframes ccPanelFadeIn {
+            from { opacity: 0; transform: translateY(2px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .player-side-panel[data-open="true"] {
+                animation: none;
+            }
+        }
+        .cc-panel-toggle-btn[aria-expanded="true"] {
+            background: rgba(212, 169, 74, 0.2);
+            border-color: rgba(212, 169, 74, 0.55);
+            color: #E8C97A;
+        }
     </style>
     <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261030_edge10">
     <link rel="stylesheet" href="/css/cc-edge-cue.css?v=20261021_1">
@@ -249,8 +284,11 @@
          1. GÓRNY PASEK NAWIGACYJNY (TOP BAR)
          ═══════════════════════════════════════════════════════════════ -->
     <header class="h-16 w-full max-w-full flex-shrink-0 border-b border-[rgba(212,169,74,0.18)] bg-[#0A0A0A]/95 backdrop-blur-md px-3 sm:px-4 md:px-6 flex items-center justify-between gap-2 md:gap-3 z-30">
-        <!-- Logo -->
+        <!-- Logo + Left Panel Toggle -->
         <div class="flex items-center gap-2 min-w-0 flex-shrink">
+            <button type="button" id="toggle-left-panel-btn" onclick="toggleSidePanel('left')" aria-expanded="false" aria-controls="player-left-sidebar" aria-label="Otwórz panel boczny z menu i stacjami" title="Menu i stacje" class="cc-panel-toggle-btn hidden md:inline-flex items-center justify-center w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[#EDE6D6] hover:text-[#E8C97A] transition flex-shrink-0 cursor-pointer">
+                <i id="toggle-left-panel-icon" class="fa-solid fa-bars text-sm" aria-hidden="true"></i>
+            </button>
             <a href="/" class="flex items-center gap-2 min-w-0 group transition-transform duration-200 hover:scale-[1.02]">
                 <div class="w-9 h-9 sm:w-10 sm:h-10 flex-shrink-0 rounded-xl bg-gradient-to-br from-[#E8C97A] via-[#D4A94A] to-[#B88D34] p-[1px] shadow-lg shadow-[rgba(212,169,74,0.25)]">
                     <div class="w-full h-full bg-[#0A0A0A] rounded-[11px] flex items-center justify-center">
@@ -319,6 +357,9 @@
             <button onclick="toggleTheme()" class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 text-[#8A8578] hover:text-[#E8C97A] flex items-center justify-center transition text-sm" title="Przełącz motyw" aria-label="Przełącz motyw">
                 <i class="fa-solid fa-moon"></i>
             </button>
+            <button type="button" id="toggle-right-panel-btn" onclick="toggleSidePanel('right')" aria-expanded="false" aria-controls="player-right-sidebar" aria-label="Otwórz panel boczny odtwarzacza i kolejki" title="Panel odtwarzacza i kolejki" class="cc-panel-toggle-btn hidden md:inline-flex items-center justify-center w-11 h-11 min-w-[44px] min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-[#EDE6D6] hover:text-[#E8C97A] transition flex-shrink-0 cursor-pointer">
+                <i id="toggle-right-panel-icon" class="fa-solid fa-sliders text-sm" aria-hidden="true"></i>
+            </button>
             <div class="cc-auth-widget-container" data-cc-auth-mount="true"></div>
         </div>
     </header>
@@ -331,8 +372,14 @@
         <!-- ─────────────────────────────────────────────────────────────
              LEWY PANEL BOCZNY (SIDEBAR: MENU & KANAŁY RADIOWE)
              ───────────────────────────────────────────────────────────── -->
-        <aside class="hidden md:flex flex-col w-60 xl:w-64 border-r border-[rgba(212,169,74,0.18)] bg-[#121212] p-4 justify-between flex-shrink-0 overflow-y-auto">
+        <aside id="player-left-sidebar" data-open="false" aria-hidden="true" aria-label="Menu i stacje radiowe" class="player-side-panel flex-col w-60 xl:w-64 border-r border-[rgba(212,169,74,0.18)] bg-[#121212] p-4 justify-between flex-shrink-0 overflow-y-auto">
             <div class="space-y-6">
+                <div class="flex items-center justify-between px-1 pb-2 border-b border-white/5">
+                    <span class="font-cinzel font-black text-xs gold-gradient-text tracking-wider">MENU I STACJE</span>
+                    <button type="button" onclick="toggleSidePanel('left', false)" aria-label="Zamknij lewy panel boczny" title="Zamknij panel" class="w-11 h-11 min-w-[44px] min-h-[44px] -my-2 -mr-2 rounded-full hover:bg-white/10 text-gray-400 hover:text-white flex items-center justify-center transition cursor-pointer">
+                        <i class="fa-solid fa-xmark text-sm" aria-hidden="true"></i>
+                    </button>
+                </div>
                 <!-- Główne menu -->
                 <div class="space-y-1">
                     <button onclick="scrollToSection('top-hero')" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-bold transition bg-gradient-to-r from-[rgba(212,169,74,0.2)] to-transparent text-[#E8C97A] border-l-2 border-[#D4A94A]">
@@ -932,12 +979,17 @@
         <!-- ─────────────────────────────────────────────────────────────
              PRAWY PANEL: NOW PLAYING & QUEUE (ODTWARZACZ SPOTIFY + KOLEJKA)
              ───────────────────────────────────────────────────────────── -->
-        <aside class="hidden xl:flex flex-col w-80 border-l border-[rgba(212,169,74,0.18)] bg-[#121212] p-5 justify-between flex-shrink-0 overflow-y-auto">
+        <aside id="player-right-sidebar" data-open="false" aria-hidden="true" aria-label="Panel odtwarzacza i kolejki" class="player-side-panel flex-col w-80 border-l border-[rgba(212,169,74,0.18)] bg-[#121212] p-5 justify-between flex-shrink-0 overflow-y-auto">
             <div class="space-y-5">
                 <!-- Mini Header -->
-                <div class="flex items-center justify-between text-xs pb-1 border-b border-white/5">
+                <div class="flex items-center justify-between text-xs pb-1 border-b border-white/5 gap-2">
                     <span class="font-cinzel font-black gold-gradient-text tracking-wider">CC ODTWARZACZ</span>
-                    <span id="stream-engine-badge" class="text-[10px] font-bold text-emerald-400 flex items-center gap-1">• STRUMIEŃ AUDIO</span>
+                    <div class="flex items-center gap-1">
+                        <span id="stream-engine-badge" class="text-[10px] font-bold text-emerald-400 flex items-center gap-1">• STRUMIEŃ AUDIO</span>
+                        <button type="button" onclick="toggleSidePanel('right', false)" aria-label="Zamknij prawy panel odtwarzacza" title="Zamknij panel" class="w-11 h-11 min-w-[44px] min-h-[44px] -my-2 -mr-2 rounded-full hover:bg-white/10 text-gray-400 hover:text-white flex items-center justify-center transition cursor-pointer">
+                            <i class="fa-solid fa-xmark text-sm" aria-hidden="true"></i>
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Okładka Albumu -->
@@ -2247,8 +2299,36 @@
             document.documentElement.classList.toggle('dark');
         }
 
-        // Skróty klawiszowe (Space = Play/Pause, M = Mute, Strzałki = Skip)
+        function toggleSidePanel(side, forceOpen) {
+            const isLeft = side === 'left';
+            const panel = document.getElementById(isLeft ? 'player-left-sidebar' : 'player-right-sidebar');
+            const btn = document.getElementById(isLeft ? 'toggle-left-panel-btn' : 'toggle-right-panel-btn');
+            const icon = document.getElementById(isLeft ? 'toggle-left-panel-icon' : 'toggle-right-panel-icon');
+            if (!panel || !btn) return;
+            const currentlyOpen = panel.getAttribute('data-open') === 'true';
+            const nextOpen = typeof forceOpen === 'boolean' ? forceOpen : !currentlyOpen;
+            panel.setAttribute('data-open', nextOpen ? 'true' : 'false');
+            panel.setAttribute('aria-hidden', nextOpen ? 'false' : 'true');
+            btn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+            btn.setAttribute('aria-label', isLeft
+                ? (nextOpen ? 'Zamknij panel boczny z menu i stacjami' : 'Otwórz panel boczny z menu i stacjami')
+                : (nextOpen ? 'Zamknij panel boczny odtwarzacza i kolejki' : 'Otwórz panel boczny odtwarzacza i kolejki'));
+            if (icon) {
+                icon.className = nextOpen
+                    ? 'fa-solid fa-xmark text-sm'
+                    : (isLeft ? 'fa-solid fa-bars text-sm' : 'fa-solid fa-sliders text-sm');
+            }
+        }
+
+        // Skróty klawiszowe (Space = Play/Pause, M = Mute, Strzałki = Skip, Escape = Zamknij panele)
         document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const leftPanel = document.getElementById('player-left-sidebar');
+                const rightPanel = document.getElementById('player-right-sidebar');
+                if (leftPanel && leftPanel.getAttribute('data-open') === 'true') toggleSidePanel('left', false);
+                if (rightPanel && rightPanel.getAttribute('data-open') === 'true') toggleSidePanel('right', false);
+                return;
+            }
             const card = e.target.closest('.channel-card, .channel-side-item, .playlist-card');
             if (card && e.target === card && (e.code === 'Space' || e.code === 'Enter')) {
                 e.preventDefault();
