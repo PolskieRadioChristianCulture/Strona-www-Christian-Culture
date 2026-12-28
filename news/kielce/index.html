@@ -119,6 +119,19 @@
   .section-block{margin-top:34px}
   .section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;flex-wrap:wrap}
   .section-title h2{margin:0;font:700 24px/1.2 'Merriweather',Georgia,serif;color:var(--ink)}
+  .cc-two-col{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);gap:24px;align-items:start}
+  .audio-left-col{position:sticky;top:84px;display:grid;gap:18px}
+  .content-right-col{display:grid;gap:24px;min-width:0}
+  .right-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+  .audio-left-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:14px}
+  .audio-left-eyebrow{display:inline-flex;align-items:center;gap:6px;color:var(--crimson);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  .audio-left-card h2{margin:0;font:700 20px/1.25 'Merriweather',Georgia,serif;color:var(--ink)}
+  .audio-left-card p.audio-desc{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+  .audio-left-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);font-weight:600}
+  .audio-left-card .archive-list{margin-top:4px;gap:10px}
+  .audio-left-card .ep-item{padding:12px 14px;flex-direction:column;align-items:stretch;gap:8px}
+  .audio-left-card .ep-item h3{font-size:14px;line-height:1.35}
+  .audio-left-card .ep-item .pill-btn{width:100%}
   .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .white-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
   .white-card h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px;color:var(--ink)}
@@ -126,10 +139,10 @@
   .white-card a{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--crimson);font-weight:700;font-size:14px}
   .audio-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
   .audio-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .audio-controls{display:flex;align-items:center;gap:12px;margin-top:16px;flex-wrap:wrap}
+  .audio-controls{display:flex;align-items:center;gap:12px;margin-top:4px;flex-wrap:nowrap}
   .play-round{width:52px;height:52px;border-radius:50%;border:0;background:var(--orange);color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
   .play-round:hover{background:var(--orange-hover)}
-  .seek-wrap{flex:1 1 220px;display:grid;gap:6px}
+  .seek-wrap{flex:1 1 auto;min-width:0;display:grid;gap:6px}
   .seek-wrap input[type=range]{width:100%;accent-color:var(--orange);cursor:pointer}
   .seek-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:600}
   .archive-list{display:grid;gap:12px;margin-top:18px}
@@ -145,7 +158,10 @@
   .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
   .foot-brand img{width:28px;height:28px;object-fit:contain;background:transparent}
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-  @media(max-width:920px){
+  @media(max-width:960px){
+    .cc-two-col{grid-template-columns:1fr}
+    .audio-left-col{position:static}
+    .right-subgrid{grid-template-columns:1fr}
     .editorial-grid{grid-template-columns:1fr}
     .cards-3{grid-template-columns:1fr}
     .eco-sdg{display:none}
@@ -199,71 +215,86 @@
     </nav>
   </div>
   <main class="wrap">
-    <div class="editorial-grid">
-      <article class="hero-card">
-        <div class="hero-media">
-          <img src="/images/news/miasta/kielce.jpg" alt="Wiadomości Kielce — Christian Culture News" width="1280" height="720" loading="eager" style="object-fit:contain;opacity:1;background:#0a0b0e">
-          
-        </div>
-        <div class="hero-body">
-          <h1>Wiadomości Kielce</h1>
-          <p>Najważniejsze wydarzenia z Kielc i okolic w świetle Słowa Bożego — spokojnie, rzetelnie i z nadzieją na każdy dzień.</p>
-          <div class="hero-actions">
-            <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Posłuchaj wydania dnia</span></a>
-            <a class="pill-btn" href="/Tablica"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Dołącz do dyskusji</span></a>
+    <div class="cc-two-col">
+      <aside class="audio-left-col" aria-label="Wiadomości Audio Christian Culture">
+        <section class="audio-left-card">
+          <span class="audio-left-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span>Wiadomości Audio</span></span>
+          <h2>Codzienne wydanie Christian Culture</h2>
+          <p class="audio-desc">Około 3 minuty najważniejszych wiadomości, werset z Biblii Christian Culture i wspólna modlitwa.</p>
+          <div class="audio-left-meta">
+            <span>27 grudnia 2026 r. • wieczór</span>
+            <span>3:01</span>
           </div>
-        </div>
-      </article>
-      <aside class="side-stack">
-        <section class="verse-panel" aria-label="Werset dnia">
-          <div class="verse-top">
-            <span class="verse-eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Werset dnia • BCC</span></span>
-            <span class="verse-chip">Biblia Christian Culture</span>
-          </div>
-          <blockquote>„W miłości nie ma lęku, lecz doskonała miłość usuwa lęk, ponieważ lęk wiąże się z karą. A kto się lęka, nie stał się doskonały w miłości.”</blockquote>
-          <a class="verse-link" href="/biblia-christian-culture/1-jana/4/#w18"><span>Pierwszy List Jana 4:18</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </section>
-        <section class="list-panel" aria-label="Najważniejsze w mieście">
-          <h2 class="list-head">Co ważne w Kielcach</h2>
-          <ol class="rank-list">
-            <li><span class="rank-num">1</span><div><h3>Wiadomości lokalne w świetle nadziei</h3><p>Rzetelny przegląd spraw ważnych dla mieszkańców i rodzin.</p></div></li>
-            <li><span class="rank-num">2</span><div><h3>Codzienne wydanie głosowe</h3><p>Około trzech minut informacji, wersetu i wspólnej modlitwy.</p></div></li>
-            <li><span class="rank-num">3</span><div><h3>Spotkania i modlitwa za region</h3><p>Podziel się intencją lub dobrą wiadomością na Tablicy CC.</p></div></li>
-          </ol>
+          <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/" style="width:100%"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Odtwórz wydanie dnia</span></a>
+          <a class="pill-btn" href="/wiadomo%C5%9Bci/#sec-player" style="width:100%"><span>Pełne archiwum wydań</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </section>
       </aside>
-    </div>
+      <div class="content-right-col">
+        <article class="hero-card">
+          <div class="hero-media">
+            <img src="/images/news/miasta/kielce.jpg" alt="Wiadomości Kielce — Christian Culture News" width="1280" height="720" loading="eager" style="object-fit:contain;opacity:1;background:#0a0b0e">
+            
+          </div>
+          <div class="hero-body">
+            <h1>Wiadomości Kielce</h1>
+            <p>Najważniejsze wydarzenia z Kielc i okolic w świetle Słowa Bożego — spokojnie, rzetelnie i z nadzieją na każdy dzień.</p>
+            <div class="hero-actions">
+              <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>Posłuchaj wydania dnia</span></a>
+              <a class="pill-btn" href="/Tablica"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Dołącz do dyskusji</span></a>
+            </div>
+          </div>
+        </article>
+        <div class="right-subgrid">
+          <section class="verse-panel" aria-label="Werset dnia">
+            <div class="verse-top">
+              <span class="verse-eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Werset dnia • BCC</span></span>
+              <span class="verse-chip">Biblia Christian Culture</span>
+            </div>
+            <blockquote>„W miłości nie ma lęku, lecz doskonała miłość usuwa lęk, ponieważ lęk wiąże się z karą. A kto się lęka, nie stał się doskonały w miłości.”</blockquote>
+            <a class="verse-link" href="/biblia-christian-culture/1-jana/4/#w18"><span>Pierwszy List Jana 4:18</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </section>
+          <section class="list-panel" aria-label="Najważniejsze w mieście">
+            <h2 class="list-head">Co ważne w Kielcach</h2>
+            <ol class="rank-list">
+              <li><span class="rank-num">1</span><div><h3>Wiadomości lokalne w świetle nadziei</h3><p>Rzetelny przegląd spraw ważnych dla mieszkańców i rodzin.</p></div></li>
+              <li><span class="rank-num">2</span><div><h3>Codzienne wydanie głosowe</h3><p>Około trzech minut informacji, wersetu i wspólnej modlitwy.</p></div></li>
+              <li><span class="rank-num">3</span><div><h3>Spotkania i modlitwa za region</h3><p>Podziel się intencją lub dobrą wiadomością na Tablicy CC.</p></div></li>
+            </ol>
+          </section>
+        </div>
 
-    <section class="section-block" aria-labelledby="sec-comm">
-      <div class="section-title"><h2 id="sec-comm">Bądź blisko ludzi i Słowa</h2></div>
-      <div class="cards-3">
-        <article class="white-card">
-          <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Tablica Christian Culture</span></h3>
-          <p>Dziel się sprawami z Kielc, intencjami modlitewnymi i dobrymi wiadomościami.</p>
-          <a href="/Tablica"><span>Otwórz Tablicę</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </article>
-        <article class="white-card">
-          <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Biblia Christian Culture</span></h3>
-          <p>Czytaj pełne rozdziały Pisma Świętego bez reklam i opłat — także w serii Słowo po Słowie.</p>
-          <a href="/biblia-christian-culture/"><span>Czytaj Biblię</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </article>
-        <article class="white-card">
-          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span>Poranki z Jezusem</span></h3>
-          <p>Codzienna chwila wyciszenia i inspiracji na każdy dzień roku.</p>
-          <a href="/bozeporanki"><span>Czytaj dzisiejsze rozważanie</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </article>
-      </div>
-    </section>
+        <section aria-labelledby="sec-comm">
+          <div class="section-title"><h2 id="sec-comm">Bądź blisko ludzi i Słowa</h2></div>
+          <div class="cards-3">
+            <article class="white-card">
+              <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Tablica Christian Culture</span></h3>
+              <p>Dziel się sprawami z Kielc, intencjami modlitewnymi i dobrymi wiadomościami.</p>
+              <a href="/Tablica"><span>Otwórz Tablicę</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </article>
+            <article class="white-card">
+              <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Biblia Christian Culture</span></h3>
+              <p>Czytaj pełne rozdziały Pisma Świętego bez reklam i opłat — także w serii Słowo po Słowie.</p>
+              <a href="/biblia-christian-culture/"><span>Czytaj Biblię</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </article>
+            <article class="white-card">
+              <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span>Poranki z Jezusem</span></h3>
+              <p>Codzienna chwila wyciszenia i inspiracji na każdy dzień roku.</p>
+              <a href="/bozeporanki"><span>Czytaj dzisiejsze rozważanie</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </article>
+          </div>
+        </section>
 
-    <section class="section-block" aria-labelledby="sec-cities">
-      <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — inne miasta</h2></div>
-      <div class="cities-grid"><a class="city-chip" href="/news/warszawa">Warszawa</a><a class="city-chip" href="/news/krakow">Kraków</a><a class="city-chip" href="/news/lodz">Łódź</a><a class="city-chip" href="/news/wroclaw">Wrocław</a><a class="city-chip" href="/news/poznan">Poznań</a><a class="city-chip" href="/news/gdansk">Gdańsk</a><a class="city-chip" href="/news/szczecin">Szczecin</a><a class="city-chip" href="/news/bydgoszcz">Bydgoszcz</a><a class="city-chip" href="/news/lublin">Lublin</a><a class="city-chip" href="/news/bialystok">Białystok</a><a class="city-chip" href="/news/katowice">Katowice</a><a class="city-chip" href="/news/gdynia">Gdynia</a><a class="city-chip" href="/news/czestochowa">Częstochowa</a><a class="city-chip" href="/news/radom">Radom</a><a class="city-chip" href="/news/torun">Toruń</a><a class="city-chip is-active" href="/news/kielce" aria-current="page">Kielce</a><a class="city-chip" href="/news/rzeszow">Rzeszów</a><a class="city-chip" href="/news/olsztyn">Olsztyn</a><a class="city-chip" href="/news/opole">Opole</a><a class="city-chip" href="/news/zielona-gora">Zielona Góra</a><a class="city-chip" href="/news/gorzow-wielkopolski">Gorzów Wielkopolski</a><a class="city-chip" href="/news/ostrowiec-swietokrzyski">Ostrowiec Świętokrzyski</a><a class="city-chip" href="/news/stalowa-wola">Stalowa Wola</a></div>
-    </section>
+        <section aria-labelledby="sec-cities">
+          <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — inne miasta</h2></div>
+          <div class="cities-grid"><a class="city-chip" href="/news/warszawa">Warszawa</a><a class="city-chip" href="/news/krakow">Kraków</a><a class="city-chip" href="/news/lodz">Łódź</a><a class="city-chip" href="/news/wroclaw">Wrocław</a><a class="city-chip" href="/news/poznan">Poznań</a><a class="city-chip" href="/news/gdansk">Gdańsk</a><a class="city-chip" href="/news/szczecin">Szczecin</a><a class="city-chip" href="/news/bydgoszcz">Bydgoszcz</a><a class="city-chip" href="/news/lublin">Lublin</a><a class="city-chip" href="/news/bialystok">Białystok</a><a class="city-chip" href="/news/katowice">Katowice</a><a class="city-chip" href="/news/gdynia">Gdynia</a><a class="city-chip" href="/news/czestochowa">Częstochowa</a><a class="city-chip" href="/news/radom">Radom</a><a class="city-chip" href="/news/torun">Toruń</a><a class="city-chip is-active" href="/news/kielce" aria-current="page">Kielce</a><a class="city-chip" href="/news/rzeszow">Rzeszów</a><a class="city-chip" href="/news/olsztyn">Olsztyn</a><a class="city-chip" href="/news/opole">Opole</a><a class="city-chip" href="/news/zielona-gora">Zielona Góra</a><a class="city-chip" href="/news/gorzow-wielkopolski">Gorzów Wielkopolski</a><a class="city-chip" href="/news/ostrowiec-swietokrzyski">Ostrowiec Świętokrzyski</a><a class="city-chip" href="/news/stalowa-wola">Stalowa Wola</a></div>
+        </section>
     <section class="section-block" id="cc-report-city-banner" aria-label="Zgłoś swoje miasto do CCN News">
       <a href="mailto:kontakt@polskieradio.cc?subject=Zg%C5%82oszenie%20miasta%20%E2%80%94%20CCN%20News" aria-label="Chcesz wiadomości Christian Culture w swoim mieście? Zgłoś swoje miasto — kontakt@polskieradio.cc" style="display:block;border-radius:16px;overflow:hidden;border:1px solid #e5e7eb;box-shadow:0 12px 32px rgba(10,11,14,.14);background:#0a0b0e;text-decoration:none">
         <img src="/images/news/zglos-swoje-miasto-ccn.jpg" alt="Chcesz wiadomości Christian Culture w swoim mieście? Zgłoś swoje miasto! kontakt@polskieradio.cc" width="2000" height="1125" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;object-fit:contain">
       </a>
     </section>
+      </div>
+    </div>
   </main>
 
   <footer class="site-foot">

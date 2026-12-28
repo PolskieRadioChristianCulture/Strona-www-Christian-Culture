@@ -134,6 +134,19 @@ const SHARED_CSS = `
   .section-block{margin-top:34px}
   .section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;flex-wrap:wrap}
   .section-title h2{margin:0;font:700 24px/1.2 'Merriweather',Georgia,serif;color:var(--ink)}
+  .cc-two-col{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);gap:24px;align-items:start}
+  .audio-left-col{position:sticky;top:84px;display:grid;gap:18px}
+  .content-right-col{display:grid;gap:24px;min-width:0}
+  .right-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+  .audio-left-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:14px}
+  .audio-left-eyebrow{display:inline-flex;align-items:center;gap:6px;color:var(--crimson);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  .audio-left-card h2{margin:0;font:700 20px/1.25 'Merriweather',Georgia,serif;color:var(--ink)}
+  .audio-left-card p.audio-desc{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+  .audio-left-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);font-weight:600}
+  .audio-left-card .archive-list{margin-top:4px;gap:10px}
+  .audio-left-card .ep-item{padding:12px 14px;flex-direction:column;align-items:stretch;gap:8px}
+  .audio-left-card .ep-item h3{font-size:14px;line-height:1.35}
+  .audio-left-card .ep-item .pill-btn{width:100%}
   .cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .white-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
   .white-card h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px;color:var(--ink)}
@@ -141,10 +154,10 @@ const SHARED_CSS = `
   .white-card a{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--crimson);font-weight:700;font-size:14px}
   .audio-panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
   .audio-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .audio-controls{display:flex;align-items:center;gap:12px;margin-top:16px;flex-wrap:wrap}
+  .audio-controls{display:flex;align-items:center;gap:12px;margin-top:4px;flex-wrap:nowrap}
   .play-round{width:52px;height:52px;border-radius:50%;border:0;background:var(--orange);color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
   .play-round:hover{background:var(--orange-hover)}
-  .seek-wrap{flex:1 1 220px;display:grid;gap:6px}
+  .seek-wrap{flex:1 1 auto;min-width:0;display:grid;gap:6px}
   .seek-wrap input[type=range]{width:100%;accent-color:var(--orange);cursor:pointer}
   .seek-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:600}
   .archive-list{display:grid;gap:12px;margin-top:18px}
@@ -160,7 +173,10 @@ const SHARED_CSS = `
   .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
   .foot-brand img{width:28px;height:28px;object-fit:contain;background:transparent}
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-  @media(max-width:920px){
+  @media(max-width:960px){
+    .cc-two-col{grid-template-columns:1fr}
+    .audio-left-col{position:static}
+    .right-subgrid{grid-template-columns:1fr}
     .editorial-grid{grid-template-columns:1fr}
     .cards-3{grid-template-columns:1fr}
     .eco-sdg{display:none}
@@ -328,70 +344,85 @@ ${renderShellTop(`CCN News • ${city.name}`, `Wiadomości lokalne: ${city.name}
     </nav>
   </div>
   <main class="wrap">
-    <div class="editorial-grid">
-      <article class="hero-card">
-        <div class="hero-media">
-          <img src="${hero.src}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager"${hero.isCustom ? ' style="object-fit:contain;opacity:1;background:#0a0b0e"' : ''}>
-          ${hero.isCustom ? '' : `<div class="hero-media-scrim"></div>
-          <div class="hero-media-badges">
-            <span class="tag-red">${ICON.pin}<span>${esc(city.region)}</span></span>
-          </div>`}
-        </div>
-        <div class="hero-body">
-          <h1>Wiadomości ${esc(city.name)}</h1>
-          <p>${esc(lead)}</p>
-          <div class="hero-actions">
-            <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/">${ICON.play}<span>Posłuchaj wydania dnia</span></a>
-            <a class="pill-btn" href="/Tablica">${ICON.chat}<span>Dołącz do dyskusji</span></a>
+    <div class="cc-two-col">
+      <aside class="audio-left-col" aria-label="Wiadomości Audio Christian Culture">
+        <section class="audio-left-card">
+          <span class="audio-left-eyebrow">${ICON.headphones}<span>Wiadomości Audio</span></span>
+          <h2>Codzienne wydanie Christian Culture</h2>
+          <p class="audio-desc">Około 3 minuty najważniejszych wiadomości, werset z Biblii Christian Culture i wspólna modlitwa.</p>
+          <div class="audio-left-meta">
+            <span>27 grudnia 2026 r. • wieczór</span>
+            <span>3:01</span>
           </div>
-        </div>
-      </article>
-      <aside class="side-stack">
-        <section class="verse-panel" aria-label="Werset dnia">
-          <div class="verse-top">
-            <span class="verse-eyebrow">${ICON.book}<span>Werset dnia • BCC</span></span>
-            <span class="verse-chip">Biblia Christian Culture</span>
-          </div>
-          <blockquote>„${esc(verse.text)}”</blockquote>
-          <a class="verse-link" href="${esc(verse.url)}"><span>${esc(verse.reference)}</span>${ICON.arrow}</a>
-        </section>
-        <section class="list-panel" aria-label="Najważniejsze w mieście">
-          <h2 class="list-head">Co ważne w ${esc(city.loc)}</h2>
-          <ol class="rank-list">
-            <li><span class="rank-num">1</span><div><h3>Wiadomości lokalne w świetle nadziei</h3><p>Rzetelny przegląd spraw ważnych dla mieszkańców i rodzin.</p></div></li>
-            <li><span class="rank-num">2</span><div><h3>Codzienne wydanie głosowe</h3><p>Około trzech minut informacji, wersetu i wspólnej modlitwy.</p></div></li>
-            <li><span class="rank-num">3</span><div><h3>Spotkania i modlitwa za region</h3><p>Podziel się intencją lub dobrą wiadomością na Tablicy CC.</p></div></li>
-          </ol>
+          <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/" style="width:100%">${ICON.play}<span>Odtwórz wydanie dnia</span></a>
+          <a class="pill-btn" href="/wiadomo%C5%9Bci/#sec-player" style="width:100%"><span>Pełne archiwum wydań</span>${ICON.arrow}</a>
         </section>
       </aside>
-    </div>
+      <div class="content-right-col">
+        <article class="hero-card">
+          <div class="hero-media">
+            <img src="${hero.src}" alt="Wiadomości ${esc(city.name)} — Christian Culture News" width="1280" height="720" loading="eager"${hero.isCustom ? ' style="object-fit:contain;opacity:1;background:#0a0b0e"' : ''}>
+            ${hero.isCustom ? '' : `<div class="hero-media-scrim"></div>
+            <div class="hero-media-badges">
+              <span class="tag-red">${ICON.pin}<span>${esc(city.region)}</span></span>
+            </div>`}
+          </div>
+          <div class="hero-body">
+            <h1>Wiadomości ${esc(city.name)}</h1>
+            <p>${esc(lead)}</p>
+            <div class="hero-actions">
+              <a class="pill-btn pill-btn-orange" href="/wiadomo%C5%9Bci/">${ICON.play}<span>Posłuchaj wydania dnia</span></a>
+              <a class="pill-btn" href="/Tablica">${ICON.chat}<span>Dołącz do dyskusji</span></a>
+            </div>
+          </div>
+        </article>
+        <div class="right-subgrid">
+          <section class="verse-panel" aria-label="Werset dnia">
+            <div class="verse-top">
+              <span class="verse-eyebrow">${ICON.book}<span>Werset dnia • BCC</span></span>
+              <span class="verse-chip">Biblia Christian Culture</span>
+            </div>
+            <blockquote>„${esc(verse.text)}”</blockquote>
+            <a class="verse-link" href="${esc(verse.url)}"><span>${esc(verse.reference)}</span>${ICON.arrow}</a>
+          </section>
+          <section class="list-panel" aria-label="Najważniejsze w mieście">
+            <h2 class="list-head">Co ważne w ${esc(city.loc)}</h2>
+            <ol class="rank-list">
+              <li><span class="rank-num">1</span><div><h3>Wiadomości lokalne w świetle nadziei</h3><p>Rzetelny przegląd spraw ważnych dla mieszkańców i rodzin.</p></div></li>
+              <li><span class="rank-num">2</span><div><h3>Codzienne wydanie głosowe</h3><p>Około trzech minut informacji, wersetu i wspólnej modlitwy.</p></div></li>
+              <li><span class="rank-num">3</span><div><h3>Spotkania i modlitwa za region</h3><p>Podziel się intencją lub dobrą wiadomością na Tablicy CC.</p></div></li>
+            </ol>
+          </section>
+        </div>
 
-    <section class="section-block" aria-labelledby="sec-comm">
-      <div class="section-title"><h2 id="sec-comm">Bądź blisko ludzi i Słowa</h2></div>
-      <div class="cards-3">
-        <article class="white-card">
-          <h3>${ICON.chat}<span>Tablica Christian Culture</span></h3>
-          <p>Dziel się sprawami z ${esc(city.gen)}, intencjami modlitewnymi i dobrymi wiadomościami.</p>
-          <a href="/Tablica"><span>Otwórz Tablicę</span>${ICON.arrow}</a>
-        </article>
-        <article class="white-card">
-          <h3>${ICON.book}<span>Biblia Christian Culture</span></h3>
-          <p>Czytaj pełne rozdziały Pisma Świętego bez reklam i opłat — także w serii Słowo po Słowie.</p>
-          <a href="/biblia-christian-culture/"><span>Czytaj Biblię</span>${ICON.arrow}</a>
-        </article>
-        <article class="white-card">
-          <h3>${ICON.headphones}<span>Poranki z Jezusem</span></h3>
-          <p>Codzienna chwila wyciszenia i inspiracji na każdy dzień roku.</p>
-          <a href="/bozeporanki"><span>Czytaj dzisiejsze rozważanie</span>${ICON.arrow}</a>
-        </article>
-      </div>
-    </section>
+        <section aria-labelledby="sec-comm">
+          <div class="section-title"><h2 id="sec-comm">Bądź blisko ludzi i Słowa</h2></div>
+          <div class="cards-3">
+            <article class="white-card">
+              <h3>${ICON.chat}<span>Tablica Christian Culture</span></h3>
+              <p>Dziel się sprawami z ${esc(city.gen)}, intencjami modlitewnymi i dobrymi wiadomościami.</p>
+              <a href="/Tablica"><span>Otwórz Tablicę</span>${ICON.arrow}</a>
+            </article>
+            <article class="white-card">
+              <h3>${ICON.book}<span>Biblia Christian Culture</span></h3>
+              <p>Czytaj pełne rozdziały Pisma Świętego bez reklam i opłat — także w serii Słowo po Słowie.</p>
+              <a href="/biblia-christian-culture/"><span>Czytaj Biblię</span>${ICON.arrow}</a>
+            </article>
+            <article class="white-card">
+              <h3>${ICON.headphones}<span>Poranki z Jezusem</span></h3>
+              <p>Codzienna chwila wyciszenia i inspiracji na każdy dzień roku.</p>
+              <a href="/bozeporanki"><span>Czytaj dzisiejsze rozważanie</span>${ICON.arrow}</a>
+            </article>
+          </div>
+        </section>
 
-    <section class="section-block" aria-labelledby="sec-cities">
-      <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — inne miasta</h2></div>
-      ${renderCitiesBar(city.slug)}
-    </section>
+        <section aria-labelledby="sec-cities">
+          <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — inne miasta</h2></div>
+          ${renderCitiesBar(city.slug)}
+        </section>
 ${renderReportCityBanner()}
+      </div>
+    </div>
   </main>
 ${renderFooter(`CCN News • ${city.name}`, `polskieradio.cc/news/${city.slug}`)}
 </body>
@@ -495,75 +526,73 @@ ${renderShellTop('Wiadomości Audio', 'Codziennie • ok. 3 minuty • Noemi i N
     </nav>
   </div>
   <main class="wrap">
-    <div class="editorial-grid">
-      <article class="hero-card" id="najnowsze">
-        <div class="hero-media">
-          <img src="/images/podcasts/hero-podcasts.jpg" alt="Wiadomości Christian Culture" width="1280" height="720" loading="eager">
-          <div class="hero-media-scrim"></div>
-          <div class="hero-media-badges">
-            <span class="tag-red">Serwis dnia • Audio</span>
-            <span class="verse-chip" id="playerDuration">3:01</span>
+    <div class="cc-two-col">
+      <aside class="audio-left-col" aria-labelledby="sec-player">
+        <section class="audio-left-card">
+          <span class="audio-left-eyebrow">${ICON.headphones}<span>Wiadomości Audio</span></span>
+          <h2 id="sec-player">Odtwarzacz wydania dnia</h2>
+          <p id="audioStatus" role="status" class="audio-desc">Naciśnij przycisk odtwarzania, aby wysłuchać wydania.</p>
+          <audio id="mainAudio" preload="none"></audio>
+          <div class="audio-controls">
+            <button type="button" class="play-round" id="ccPlay" aria-label="Odtwórz wydanie">
+              <svg id="ccPlayIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            </button>
+            <div class="seek-wrap">
+              <input type="range" id="ccSeek" min="0" max="1000" value="0" aria-label="Pozycja nagrania">
+              <div class="seek-meta"><span>Wiadomości CC</span><span id="ccTime">3:01</span></div>
+            </div>
           </div>
-        </div>
-        <div class="hero-body">
-          <p style="margin:0 0 6px;color:#fca5a5;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em" id="playerDate">27 grudnia 2026 r. • wieczór</p>
-          <h1 id="playerTitle">${esc(latest.title)}</h1>
-          <p id="playerDesc">${esc(latest.summary)}</p>
-          <div class="hero-actions">
-            <button type="button" class="pill-btn pill-btn-orange" id="heroPlay">${ICON.play}<span>Odtwórz najnowsze wydanie</span></button>
-            <button type="button" class="pill-btn" id="copyLink">${ICON.copy}<span>Kopiuj link</span></button>
-            <button type="button" class="pill-btn" id="shareBtn">${ICON.share}<span>udostępniamTO</span></button>
-          </div>
-          <p id="shareStatus" role="status" style="margin:10px 0 0;font-size:13px;color:#fca5a5"></p>
-        </div>
-      </article>
-      <aside class="side-stack">
-        <section class="verse-panel" aria-label="Werset wydania">
-          <div class="verse-top">
-            <span class="verse-eyebrow">${ICON.book}<span>Werset wydania</span></span>
-            <span class="verse-chip">Biblia Christian Culture</span>
-          </div>
-          <blockquote>„${esc(latest.verse.text)}”</blockquote>
-          <a class="verse-link" href="/biblia-christian-culture/galatow/6/#w9"><span>${esc(latest.verse.reference)} — Biblia Christian Culture</span>${ICON.arrow}</a>
-        </section>
-        <section class="list-panel" aria-label="W tym wydaniu">
-          <h2 class="list-head">W tym wydaniu</h2>
-          <ol class="rank-list">
-            <li><span class="rank-num">1</span><div><h3>Fundacja Christian Culture</h3><p>1 180 zł z 2 550 zł (46% celu) — wspólne budowanie bezpłatnej misji.</p></div></li>
-            <li><span class="rank-num">2</span><div><h3>Patronite misji</h3><p>Stałe wsparcie, aby Słowo Boże docierało codziennie bez reklam.</p></div></li>
-            <li><span class="rank-num">3</span><div><h3>Zapowiedź cyklu „HIOB”</h3><p>Nowy cykl wykładów i rozmów na początku 2027 roku.</p></div></li>
-          </ol>
+          <div class="archive-list" id="archiveList"></div>
         </section>
       </aside>
-    </div>
-
-    <section class="section-block" aria-labelledby="sec-player">
-      <div class="audio-panel">
-        <div class="audio-row">
-          <div>
-            <h2 id="sec-player" style="margin:0 0 4px;font:700 22px/1.2 'Merriweather',Georgia,serif">Odtwarzacz wydania dnia</h2>
-            <p id="audioStatus" role="status" style="margin:0;color:var(--muted);font-size:14px">Naciśnij przycisk odtwarzania, aby wysłuchać wydania.</p>
+      <div class="content-right-col">
+        <article class="hero-card" id="najnowsze">
+          <div class="hero-media">
+            <img src="/images/podcasts/hero-podcasts.jpg" alt="Wiadomości Christian Culture" width="1280" height="720" loading="eager">
+            <div class="hero-media-scrim"></div>
+            <div class="hero-media-badges">
+              <span class="tag-red">Serwis dnia • Audio</span>
+              <span class="verse-chip" id="playerDuration">3:01</span>
+            </div>
           </div>
-        </div>
-        <audio id="mainAudio" preload="none"></audio>
-        <div class="audio-controls">
-          <button type="button" class="play-round" id="ccPlay" aria-label="Odtwórz wydanie">
-            <svg id="ccPlayIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-          </button>
-          <div class="seek-wrap">
-            <input type="range" id="ccSeek" min="0" max="1000" value="0" aria-label="Pozycja nagrania">
-            <div class="seek-meta"><span>Wiadomości Christian Culture</span><span id="ccTime">3:01</span></div>
+          <div class="hero-body">
+            <p style="margin:0 0 6px;color:#fca5a5;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em" id="playerDate">27 grudnia 2026 r. • wieczór</p>
+            <h1 id="playerTitle">${esc(latest.title)}</h1>
+            <p id="playerDesc">${esc(latest.summary)}</p>
+            <div class="hero-actions">
+              <button type="button" class="pill-btn pill-btn-orange" id="heroPlay">${ICON.play}<span>Odtwórz najnowsze wydanie</span></button>
+              <button type="button" class="pill-btn" id="copyLink">${ICON.copy}<span>Kopiuj link</span></button>
+              <button type="button" class="pill-btn" id="shareBtn">${ICON.share}<span>udostępniamTO</span></button>
+            </div>
+            <p id="shareStatus" role="status" style="margin:10px 0 0;font-size:13px;color:#fca5a5"></p>
           </div>
+        </article>
+        <div class="right-subgrid">
+          <section class="verse-panel" aria-label="Werset wydania">
+            <div class="verse-top">
+              <span class="verse-eyebrow">${ICON.book}<span>Werset wydania</span></span>
+              <span class="verse-chip">Biblia Christian Culture</span>
+            </div>
+            <blockquote>„${esc(latest.verse.text)}”</blockquote>
+            <a class="verse-link" href="/biblia-christian-culture/galatow/6/#w9"><span>${esc(latest.verse.reference)} — Biblia Christian Culture</span>${ICON.arrow}</a>
+          </section>
+          <section class="list-panel" aria-label="W tym wydaniu">
+            <h2 class="list-head">W tym wydaniu</h2>
+            <ol class="rank-list">
+              <li><span class="rank-num">1</span><div><h3>Fundacja Christian Culture</h3><p>1 180 zł z 2 550 zł (46% celu) — wspólne budowanie bezpłatnej misji.</p></div></li>
+              <li><span class="rank-num">2</span><div><h3>Patronite misji</h3><p>Stałe wsparcie, aby Słowo Boże docierało codziennie bez reklam.</p></div></li>
+              <li><span class="rank-num">3</span><div><h3>Zapowiedź cyklu „HIOB”</h3><p>Nowy cykl wykładów i rozmów na początku 2027 roku.</p></div></li>
+            </ol>
+          </section>
         </div>
-        <div class="archive-list" id="archiveList"></div>
-      </div>
-    </section>
 
-    <section class="section-block" aria-labelledby="sec-cities">
-      <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — miasta Polski</h2></div>
-      ${renderCitiesBar('')}
-    </section>
+        <section aria-labelledby="sec-cities">
+          <div class="section-title"><h2 id="sec-cities">Wiadomości lokalne — miasta Polski</h2></div>
+          ${renderCitiesBar('')}
+        </section>
 ${renderReportCityBanner()}
+      </div>
+    </div>
   </main>
 ${renderFooter('Wiadomości Christian Culture • Media Bliżej Boga', 'polskieradio.cc/wiadomości')}
 <script>
