@@ -3743,10 +3743,10 @@ export default {
     ) {
       finalResp = new HTMLRewriter()
         .on('link[href*="/biblia-christian-culture/css/bcc.css"]', {
-          element(el) { el.setAttribute('href', '/biblia-christian-culture/css/bcc.css?v=20261227_s4'); }
+          element(el) { el.setAttribute('href', '/biblia-christian-culture/css/bcc.css?v=20261228_c47'); }
         })
         .on('script[src*="/biblia-christian-culture/js/bcc-reader.js"]', {
-          element(el) { el.setAttribute('src', '/biblia-christian-culture/js/bcc-reader.js?v=20261227_s4'); }
+          element(el) { el.setAttribute('src', '/biblia-christian-culture/js/bcc-reader.js?v=20261228_c47'); }
         })
         .transform(finalResp);
     }

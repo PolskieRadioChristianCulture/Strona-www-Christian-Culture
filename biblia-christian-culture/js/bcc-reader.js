@@ -1738,7 +1738,7 @@
     if (!document.getElementById('bccStudiumBridgeScript')) {
       var bridgeScript = document.createElement('script');
       bridgeScript.id = 'bccStudiumBridgeScript';
-      bridgeScript.src = '/biblia-christian-culture/js/bcc-studium-bridge.js?v=20261227_s4';
+      bridgeScript.src = '/biblia-christian-culture/js/bcc-studium-bridge.js?v=20261228_c47';
       bridgeScript.defer = true;
       document.head.appendChild(bridgeScript);
     }

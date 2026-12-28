@@ -60,7 +60,7 @@ test('Stage 3 Context & Practice Data Integrity: Atlas (24+3), Timeline (21), Re
   assert.equal(atlas.routes.length, 3);
   assert.equal(timeline.events.length, 21);
   assert.equal(plans.plans.length, 6);
-  assert.equal(comm.entries.length, 21);
+  assert.equal(comm.entries.length, 47);
 
   const bible365 = plans.plans.find((p) => p.id === 'biblia-365');
   assert.ok(bible365, 'Missing biblia-365 plan');
@@ -174,10 +174,10 @@ test('Stage 3 Playwright E2E: SVG Atlas (2 maps + 3 routes), Timeline, 6 Reading
     assert.match(await page.textContent('#stActivePlanCard'), /Obj 22/);
     await page.screenshot({ path: path.join(EVIDENCE_DIR, 'stage3_plans_1440.png'), fullPage: false });
 
-    // 4. Tab 9: Komentarze 3-Poziomowe (21 rozdziałów)
+    // 4. Tab 9: Komentarze 3-Poziomowe (47 rozdziałów)
     await page.click('[data-prac-subtab="commentaries"]');
     await page.waitForSelector('.st-comm-card');
-    assert.equal(await page.locator('.st-comm-card').count(), 21);
+    assert.equal(await page.locator('.st-comm-card').count(), 47);
     assert.match(await page.textContent('#panel-praktyka'), /NIE-PISMO/);
 
     // Switch GEN.1 card to Level 2 (Egzegetyczny -> Strong H1254), Level 3 (3 questions), All 3 levels + expand BCC verse

@@ -205,8 +205,8 @@
         if (!entry) {
           chapterCommBox.innerHTML =
             '<div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold);font-weight:700;margin-bottom:6px;">Poziom 4 · Komentarze redakcyjne CC (NIE-PISMO)</div>' +
-            '<p style="margin:0 0 8px;font-size:14px;">Ten rozdział nie ma jeszcze osobnego komentarza 3-poziomowego. Możesz otworzyć <strong>Wprowadzenie do księgi</strong> powyżej albo przeglądać 21 gotowych komentarzy do kluczowych rozdziałów Pisma.</p>' +
-            '<p style="margin:0;font-size:13.5px;"><a href="/biblia-christian-culture/studium/#praktyka&amp;sub=commentaries" style="color:var(--gold);font-weight:600;">Zobacz wszystkie 21 Komentarzy 3-Poziomowych →</a></p>';
+            '<p style="margin:0 0 8px;font-size:14px;">Ten rozdział nie ma jeszcze osobnego komentarza 3-poziomowego. Możesz otworzyć <strong>Wprowadzenie do księgi</strong> powyżej albo przeglądać 47 gotowych komentarzy do kluczowych rozdziałów Pisma.</p>' +
+            '<p style="margin:0;font-size:13.5px;"><a href="/biblia-christian-culture/studium/#praktyka&amp;sub=commentaries" style="color:var(--gold);font-weight:600;">Zobacz wszystkie 47 Komentarzy 3-Poziomowych →</a></p>';
           return;
         }
         var strongsHtml = (entry.strongs || []).map(function (sc) {
