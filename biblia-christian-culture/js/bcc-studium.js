@@ -27,6 +27,7 @@
     cmpBook: 'JHN',
     cmpChapter: 1,
     cmpDiffOn: true,
+    cmpEnOn: false,
     ilBook: 'JHN',
     ilChapter: 1,
     ilVerse: 1,
@@ -34,6 +35,7 @@
     speaking: false,
     cache: {
       textPack: {},
+      enTextPack: {},
       plShard: {},
       strongShard: {},
       strongIndex: null,
@@ -114,6 +116,13 @@
       state.cache.textPack[bookId] = await fetchJson('/data/bcc-study/text-pack/' + bookId + '.json');
     }
     return state.cache.textPack[bookId];
+  }
+
+  async function getEnTextPack(bookId) {
+    if (!state.cache.enTextPack[bookId]) {
+      state.cache.enTextPack[bookId] = await fetchJson('/data/bcc-study/text-pack-en/' + bookId + '.json');
+    }
+    return state.cache.enTextPack[bookId];
   }
 
   async function getPlShard(letter) {
@@ -1207,6 +1216,8 @@
 
     try {
       var pack = await getTextPack(bookId);
+      var enPack = state.cmpEnOn ? await getEnTextPack(bookId) : null;
+      var enVersesObj = (enPack && enPack.ch && enPack.ch[String(ch)]) || {};
       var bccVersesObj = (pack && pack.ch && pack.ch[String(ch)]) || {};
       var ubgCh = null;
       var ubgVersesMap = {};
@@ -1241,22 +1252,31 @@
         .filter(Boolean)
         .sort(function (a, b) { return a - b; });
 
+      if (state.cmpEnOn && noticeEl) {
+        noticeEl.hidden = false;
+        var enNote = '<strong>Kolumna BCC English (szkic do przeglądu / draft):</strong> wyświetlasz równolegle przekład angielski Bible Christian Culture (66 ksiąg / 1 189 rozdziałów, status <em>draft / pending review</em>).';
+        noticeEl.innerHTML = noticeEl.innerHTML ? (noticeEl.innerHTML + '<br/>' + enNote) : enNote;
+      }
+
       if (tableEl) {
         tableEl.innerHTML = '';
         var head = document.createElement('div');
-        head.className = 'st-compare-head';
-        head.innerHTML = '<div>Werset</div><div>Biblia Christian Culture (BCC PL)</div><div>Uwspółcześniona Biblia Gdańska (UBG-2025)</div>';
+        head.className = 'st-compare-head' + (state.cmpEnOn ? ' has-en' : '');
+        head.innerHTML = '<div>Werset</div><div>Biblia Christian Culture (BCC PL)</div><div>Uwspółcześniona Biblia Gdańska (UBG-2025)</div>' +
+          (state.cmpEnOn ? '<div>Bible Christian Culture (EN · szkic)</div>' : '');
         tableEl.appendChild(head);
 
         allNums.forEach(function (vNum) {
           var bccT = bccVersesObj[String(vNum)] || '—';
           var ubgT = ubgVersesMap[String(vNum)] || '—';
+          var enT = enVersesObj[String(vNum)] || '—';
           var row = document.createElement('div');
-          row.className = 'st-compare-row';
+          row.className = 'st-compare-row' + (state.cmpEnOn ? ' has-en' : '');
           row.innerHTML =
             '<a class="st-compare-num" href="' + verseUrl(bookId, ch, vNum) + '" title="Otwórz werset w czytniku BCC">' + escapeHtml(book.short + ' ' + ch + ',' + vNum) + '</a>' +
             '<div class="st-compare-col"><span class="st-compare-col-label">BCC PL</span>' + renderDiffHighlighted(bccT, ubgT) + '</div>' +
-            '<div class="st-compare-col"><span class="st-compare-col-label">UBG-2025</span>' + renderDiffHighlighted(ubgT, bccT) + '</div>';
+            '<div class="st-compare-col"><span class="st-compare-col-label">UBG-2025</span>' + renderDiffHighlighted(ubgT, bccT) + '</div>' +
+            (state.cmpEnOn ? '<div class="st-compare-col"><span class="st-compare-col-label">BCC EN (szkic)</span>' + escapeHtml(enT) + '</div>' : '');
           tableEl.appendChild(row);
         });
       }
@@ -1614,6 +1634,15 @@
         state.cmpDiffOn = !state.cmpDiffOn;
         diffBtn.setAttribute('aria-pressed', state.cmpDiffOn ? 'true' : 'false');
         diffBtn.textContent = 'Podświetl różnice: ' + (state.cmpDiffOn ? 'WŁ' : 'WYŁ');
+        renderComparison();
+      });
+    }
+    var enBtn = document.getElementById('stCmpEnToggle');
+    if (enBtn) {
+      enBtn.addEventListener('click', function () {
+        state.cmpEnOn = !state.cmpEnOn;
+        enBtn.setAttribute('aria-pressed', state.cmpEnOn ? 'true' : 'false');
+        enBtn.textContent = 'Kolumna BCC EN: ' + (state.cmpEnOn ? 'WŁ' : 'WYŁ');
         renderComparison();
       });
     }

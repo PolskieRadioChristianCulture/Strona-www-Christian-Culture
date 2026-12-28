@@ -678,6 +678,10 @@ html[data-theme="night"] {
   font-size: 13px;
 }
 
+.st-compare-head.has-en {
+  grid-template-columns: 64px 1fr 1fr 1fr;
+}
+
 .st-compare-row {
   display: grid;
   grid-template-columns: 56px 1fr 1fr;
@@ -687,6 +691,10 @@ html[data-theme="night"] {
   border: 1px solid var(--st-border);
   border-radius: 8px;
   align-items: start;
+}
+
+.st-compare-row.has-en {
+  grid-template-columns: 64px 1fr 1fr 1fr;
 }
 
 .st-compare-num {

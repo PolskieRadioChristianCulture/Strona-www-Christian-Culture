@@ -86,7 +86,7 @@ test('Stage 1 Static Data Integrity, Slugs, Licenses & Cloudflare 20k File Budge
     }
   }
   walkStudy(STUDY_DATA_DIR);
-  assert.ok(studyFiles >= 100 && studyFiles <= 150, `Unexpected Stage 1 file count: ${studyFiles}`);
+  assert.ok(studyFiles >= 100 && studyFiles <= 220, `Unexpected BCC study file count: ${studyFiles}`);
 
   // Public files ceiling check (< 19,000 vs Cloudflare Pages 20,000 limit)
   let publicCount = 0;
