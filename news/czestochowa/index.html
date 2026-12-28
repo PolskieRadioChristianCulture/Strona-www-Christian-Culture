@@ -119,9 +119,9 @@
   .section-block{margin-top:34px}
   .section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;flex-wrap:wrap}
   .section-title h2{margin:0;font:700 24px/1.2 'Merriweather',Georgia,serif;color:var(--ink)}
-  .cc-two-col{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);gap:24px;align-items:start}
-  .audio-left-col{position:sticky;top:84px;display:grid;gap:18px}
-  .content-right-col{display:grid;gap:24px;min-width:0}
+  .cc-two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:start}
+  .audio-left-col{position:sticky;top:84px;display:grid;gap:18px;order:2}
+  .content-right-col{display:grid;gap:24px;min-width:0;order:1}
   .right-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
   .audio-left-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:14px}
   .audio-left-eyebrow{display:inline-flex;align-items:center;gap:6px;color:var(--crimson);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
@@ -160,7 +160,8 @@
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
   @media(max-width:960px){
     .cc-two-col{grid-template-columns:1fr}
-    .audio-left-col{position:static}
+    .audio-left-col{position:static;order:0}
+    .content-right-col{order:0}
     .right-subgrid{grid-template-columns:1fr}
     .editorial-grid{grid-template-columns:1fr}
     .cards-3{grid-template-columns:1fr}
