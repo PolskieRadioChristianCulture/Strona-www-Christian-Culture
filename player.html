@@ -413,50 +413,63 @@
             color: #141414 !important;
         }
         html:not(.dark) #top-hero {
-            background-color: #FFFFFF !important;
-            border-color: rgba(196, 163, 90, 0.4) !important;
-            box-shadow: 0 12px 32px rgba(20, 20, 20, 0.08) !important;
+            background-color: #0A0A0A !important;
+            border-color: rgba(196, 163, 90, 0.45) !important;
+            box-shadow: 0 18px 42px rgba(20, 20, 20, 0.18) !important;
         }
         html:not(.dark) #top-hero .bg-gradient-to-r {
-            background: linear-gradient(to right, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 44%, rgba(255, 255, 255, 0.14) 72%, rgba(255, 255, 255, 0) 100%) !important;
+            background: linear-gradient(to right, rgba(10, 10, 10, 0.82) 0%, rgba(10, 10, 10, 0.42) 44%, rgba(10, 10, 10, 0.0) 76%) !important;
         }
         html:not(.dark) #top-hero .bg-gradient-to-t {
-            background: linear-gradient(to top, rgba(255, 255, 255, 0.9) 0%, transparent 100%) !important;
+            background: linear-gradient(to top, rgba(10, 10, 10, 0.55) 0%, transparent 65%) !important;
         }
         html:not(.dark) #hero-title {
-            color: #141414 !important;
+            color: #FFFFFF !important;
+            text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
         }
         html:not(.dark) #hero-subtitle {
-            color: #3F3B34 !important;
-        }
-        html:not(.dark) #playback-status,
-        html:not(.dark) #spectrum-toggle,
-        html:not(.dark) #top-hero a[href="/milion"] {
-            color: #8A651C !important;
+            color: #EDE6D6 !important;
+            text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
         }
         html:not(.dark) #top-hero .bg-black\/60,
         html:not(.dark) #top-hero .bg-black\/50,
         html:not(.dark) #top-hero .bg-black\/40 {
-            background-color: rgba(255, 255, 255, 0.88) !important;
-            border-color: rgba(196, 163, 90, 0.45) !important;
-            color: #1A1815 !important;
+            background-color: rgba(10, 10, 10, 0.62) !important;
+            border-color: rgba(212, 169, 74, 0.42) !important;
+            color: #F5DC9A !important;
         }
         html:not(.dark) #hero-badge-channel {
-            color: #8A651C !important;
+            color: #F5DC9A !important;
         }
         html:not(.dark) #hero-badge-status {
-            color: #0F7A52 !important;
+            color: #34D399 !important;
         }
         html:not(.dark) #hero-track-ticker {
-            color: #1A1815 !important;
+            color: #F5DC9A !important;
         }
         html:not(.dark) #hero-time-ticker {
-            color: #6B6559 !important;
+            color: #D6CEBE !important;
+        }
+        html:not(.dark) #top-hero .gold-gradient-text {
+            background: linear-gradient(135deg, #F5DC9A 0%, #D4A94A 50%, #E8C97A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
         html:not(.dark) .gold-gradient-text {
             background: linear-gradient(135deg, #B88D34 0%, #8F6719 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+        }
+        .cc-sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
         }
         html:not(.dark) .cc-station-pill {
             background-color: #FFFFFF !important;
@@ -1001,9 +1014,7 @@
                         Transmisja radiowa na żywo łącząca muzykę, rozważania Słowa Bożego i programy autorskie.
                     </p>
 
-                    <p id="playback-status" role="status" aria-live="polite" class="text-xs text-amber-200 mb-3">Gotowy do odtwarzania</p>
-                    <button id="spectrum-toggle" type="button" aria-pressed="false" class="text-xs text-amber-200 underline min-h-[44px] mr-3">Włącz wskaźniki dźwięku</button>
-                    <a href="/milion" class="inline-flex items-center min-h-[44px] text-xs text-amber-200 underline mb-3">Celujemy w pierwszy milion — licznik aktywności</a>
+                    <p id="playback-status" role="status" aria-live="polite" class="cc-sr-only"></p>
                     <!-- Pasek sterowania w Hero -->
                     <div class="flex flex-wrap items-center gap-4 pt-1">
                         <button onclick="togglePlay()" id="hero-play-btn" class="gold-button-gradient px-6 py-3 min-h-[44px] rounded-full text-xs md:text-sm font-bold text-white flex items-center gap-2.5 transition active:scale-95 cursor-pointer">
@@ -2077,20 +2088,20 @@
 
         const nativeAudio = document.getElementById('native-audio');
         const spectrum = window.createCCPlayerSpectrum?.(nativeAudio, [document.getElementById('hero-waveform'), document.getElementById('side-waveform')]);
+        // Wskaźniki dźwięku domyślnie włączone
+        try { spectrum?.setEnabled(true); } catch (e) {}
         function renderSpectrumToggle() {
             const button = document.getElementById('spectrum-toggle');
+            if (!button) return;
             button.disabled = !spectrum || activeEngine === 'youtube';
             button.setAttribute('aria-pressed', String(Boolean(spectrum?.getEnabled())));
             button.textContent = spectrum?.getEnabled() ? 'Wyłącz wskaźniki dźwięku' : 'Włącz wskaźniki dźwięku';
         }
-        document.getElementById('spectrum-toggle').addEventListener('click', () => {
-            spectrum?.setEnabled(!spectrum.getEnabled());
-            renderSpectrumToggle();
-        });
         matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', renderSpectrumToggle);
         renderSpectrumToggle();
         function playbackStatus(text) {
-            document.getElementById('playback-status').textContent = text;
+            const el = document.getElementById('playback-status');
+            if (el) el.textContent = text;
         }
         nativeAudio.addEventListener('playing', () => {
             if (activeEngine !== 'native') return;
