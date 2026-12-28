@@ -10,7 +10,7 @@ export const CITIES = [
   { slug: 'warszawa', name: 'Warszawa', loc: 'Warszawie', gen: 'Warszawy', region: 'woj. mazowieckie' },
   { slug: 'krakow', name: 'Kraków', loc: 'Krakowie', gen: 'Krakowa', region: 'woj. małopolskie' },
   { slug: 'lodz', name: 'Łódź', loc: 'Łodzi', gen: 'Łodzi', region: 'woj. łódzkie' },
-  { slug: 'wroclaw', name: 'Wrocław', loc: 'Wrocławiu', gen: 'Wrocławia', region: 'woj. dolnośląskie' },
+  { slug: 'wroclaw', name: 'Wrocław', loc: 'Wrocławiu', gen: 'Wrocławia', prep: 'we', region: 'woj. dolnośląskie' },
   { slug: 'poznan', name: 'Poznań', loc: 'Poznaniu', gen: 'Poznania', region: 'woj. wielkopolskie' },
   { slug: 'gdansk', name: 'Gdańsk', loc: 'Gdańsku', gen: 'Gdańska', region: 'woj. pomorskie' },
   { slug: 'szczecin', name: 'Szczecin', loc: 'Szczecinie', gen: 'Szczecina', region: 'woj. zachodniopomorskie' },
@@ -335,7 +335,16 @@ const TILT_JS = `(()=>{if(window.matchMedia&&window.matchMedia('(prefers-reduced
 const NEWYEAR_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'news-newyear-2027.json'), 'utf8'));
 
 function renderCityPage(city, idx) {
-  const verse = readyVerses[idx % readyVerses.length];
+  const verse = (LATEST_EP && LATEST_EP.verse && LATEST_EP.verse.text)
+    ? {
+        text: String(LATEST_EP.verse.text).replace(/\[\d+\]/g, '').replace(/\s{2,}/g, ' ').trim(),
+        reference: LATEST_EP.verse.reference,
+        url: LATEST_VERSE_URL
+      }
+    : {
+        ...readyVerses[Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 86400000) % readyVerses.length],
+        text: String(readyVerses[Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 86400000) % readyVerses.length].text).replace(/\[\d+\]/g, '').replace(/\s{2,}/g, ' ').trim()
+      };
   const ny = NEWYEAR_DATA[city.slug];
   const hero = resolveCityHero(city.slug);
   const ogImg = hero.isCustom
@@ -489,7 +498,7 @@ ${ny ? `        <article class="ny-article" id="blogoslawienstwo-2027" aria-labe
             <a class="verse-link" href="${esc(verse.url)}"><span>${esc(verse.reference)}</span>${ICON.arrow}</a>
           </section>
           <section class="list-panel" aria-label="Najważniejsze w mieście">
-            <h2 class="list-head">Co ważne w ${esc(city.loc)}</h2>
+            <h2 class="list-head">Co ważne ${city.prep || 'w'} ${esc(city.loc)}</h2>
             <ol class="rank-list">
               <li><span class="rank-num">1</span><div><h3>Wiadomości lokalne w świetle nadziei</h3><p>Rzetelny przegląd spraw ważnych dla mieszkańców i rodzin.</p></div></li>
               <li><span class="rank-num">2</span><div><h3>Codzienne wydanie głosowe</h3><p>Około trzech minut informacji, wersetu i wspólnej modlitwy.</p></div></li>
