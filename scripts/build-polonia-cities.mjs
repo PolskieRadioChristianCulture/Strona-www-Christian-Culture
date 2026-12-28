@@ -166,7 +166,6 @@ const CSS = `
   .ticker-item{color:#f3f4f6;white-space:nowrap;padding-right:40px}
   .ticker-dot{color:#C4A35A;margin:0 14px}
   @keyframes ccTickerLoop{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
-  @media(prefers-reduced-motion:reduce){.ticker-viewport{overflow-x:auto}.ticker-track{animation:none}.ticker-item[aria-hidden="true"]{display:none}}
   .local-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0 4px}
   .local-pills{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .local-pill{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:700}
