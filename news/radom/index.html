@@ -78,10 +78,15 @@
   .pill-btn-orange{background:var(--orange);color:#fff;border-color:var(--orange)}
   .pill-btn-orange:hover{background:var(--orange-hover)}
   .ticker{background:#0b0c10;color:#fff;border-bottom:1px solid #1f2937}
-  .ticker-inner{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 0;font-size:13px;overflow-x:auto;scrollbar-width:none}
-  .ticker-inner::-webkit-scrollbar{display:none}
-  .ticker-badge{background:var(--crimson);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:3px;white-space:nowrap}
-  .ticker-text{color:#f3f4f6;white-space:nowrap}
+  .ticker-inner{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 0;font-size:13px;overflow:hidden}
+  .ticker-badge{background:var(--crimson);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:3px;white-space:nowrap;flex-shrink:0;z-index:2}
+  .ticker-viewport{position:relative;flex:1 1 auto;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%)}
+  .ticker-track{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform;animation:ccTickerLoop 34s linear infinite}
+  .ticker-viewport:hover .ticker-track,.ticker-viewport:focus-within .ticker-track{animation-play-state:paused}
+  .ticker-item{color:#f3f4f6;white-space:nowrap;padding-right:40px}
+  .ticker-dot{color:#C4A35A;margin:0 14px}
+  @keyframes ccTickerLoop{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
+  @media(prefers-reduced-motion:reduce){.ticker-viewport{overflow-x:auto;scrollbar-width:none}.ticker-viewport::-webkit-scrollbar{display:none}.ticker-track{animation:none}.ticker-item[aria-hidden="true"]{display:none}}
   .cats-bar{display:flex;align-items:center;gap:8px;padding:16px 0 6px;overflow-x:auto;scrollbar-width:none}
   .cats-bar::-webkit-scrollbar{display:none}
   .cat-pill{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#374151;font-size:13px;font-weight:600;white-space:nowrap}
@@ -226,7 +231,12 @@
   <div class="ticker">
     <div class="wrap ticker-inner">
       <span class="ticker-badge">Aktualności</span>
-      <span class="ticker-text">Wiadomości lokalne: Radom (woj. mazowieckie) • Codzienny werset z Biblii Christian Culture</span>
+      <div class="ticker-viewport" aria-label="Pasek aktualności">
+        <div class="ticker-track">
+          <span class="ticker-item">Wiadomości lokalne: Radom (woj. mazowieckie) • Codzienny werset z Biblii Christian Culture<span class="ticker-dot" aria-hidden="true">•</span>Błogosławieństwo na Nowy Rok 2027<span class="ticker-dot" aria-hidden="true">•</span>Wiadomości Audio Christian Culture — codziennie ok. 3 minuty<span class="ticker-dot" aria-hidden="true">•</span>Zgłoś swoje miasto: kontakt@polskieradio.cc</span>
+          <span class="ticker-item" aria-hidden="true">Wiadomości lokalne: Radom (woj. mazowieckie) • Codzienny werset z Biblii Christian Culture<span class="ticker-dot">•</span>Błogosławieństwo na Nowy Rok 2027<span class="ticker-dot">•</span>Wiadomości Audio Christian Culture — codziennie ok. 3 minuty<span class="ticker-dot">•</span>Zgłoś swoje miasto: kontakt@polskieradio.cc</span>
+        </div>
+      </div>
     </div>
   </div>
   <div class="wrap">
