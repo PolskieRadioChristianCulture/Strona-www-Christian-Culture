@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:54:07.950Z",
+  "generatedAt": "2026-12-29T13:22:15.132Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-19",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-19",
-      "idempotencyKey": "wzn:2026-12-19:day:353",
-      "verse": {
-        "day": 353,
-        "reference": "Księga Micheasza 6:8",
-        "referencePl": "Księga Micheasza 6,8",
-        "text": "Oznajmiono ci, człowieku, co jest dobre. I czego PAN żąda od ciebie, jeśli nie czynić sprawiedliwości, kochać wierną miłość i pokornie chodzić z twoim Bogiem?",
-        "translation": "BCC",
-        "license": "CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)",
-        "canonicalVerified": true,
-        "sha256": "e49d567af9bde55987bf2b8a578d84cd4715a43165bf7d46b2f1fea4c75fadc2"
-      },
-      "themeId": "relacje",
-      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
-      "sections": {
-        "hook": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.",
-        "verseBlock": "📖 „Oznajmiono ci, człowieku, co jest dobre. I czego PAN żąda od ciebie, jeśli nie czynić sprawiedliwości, kochać wierną miłość i pokornie chodzić z twoim Bogiem?”\nKsięga Micheasza 6,8 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.\n\n📖 „Oznajmiono ci, człowieku, co jest dobre. I czego PAN żąda od ciebie, jeśli nie czynić sprawiedliwości, kochać wierną miłość i pokornie chodzić z twoim Bogiem?”\nKsięga Micheasza 6,8 — przekład Biblia Christian Culture (BCC).\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-353-ksiega-micheasza-6-8.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | CC BY 4.0 (WLC/OSHB, SBLGNT/STEPBible)"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Micheasza 6,8"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 268 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-20",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-21",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-21",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-22",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-22",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-23",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-26",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-27",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-28",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 359 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-29",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-29",
+      "idempotencyKey": "wzn:2026-12-29:day:363",
+      "verse": {
+        "day": 363,
+        "reference": "Psalm 121,1–2",
+        "referencePl": "Psalm 121,1–2",
+        "text": "Podnoszę oczy ku górom — skąd przyjdzie mi pomoc? Moja pomoc jest od PANA, Stwórcy nieba i ziemi.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "f51686944bc9fb3f56951577a801d9e519f827f888445e51a6ad7316d0a536a9"
+      },
+      "themeId": "zmeczenie",
+      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
+      "sections": {
+        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
+        "verseBlock": "📖 „Podnoszę oczy ku górom — skąd przyjdzie mi pomoc? Moja pomoc jest od PANA, Stwórcy nieba i ziemi.”\nPsalm 121,1–2 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „Podnoszę oczy ku górom — skąd przyjdzie mi pomoc? Moja pomoc jest od PANA, Stwórcy nieba i ziemi.”\nPsalm 121,1–2 — przekład Biblia Christian Culture (BCC).\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-29.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Psalm 121,1–2"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 284 zn."
           },
           {
             "id": "publisher_disclosed",
