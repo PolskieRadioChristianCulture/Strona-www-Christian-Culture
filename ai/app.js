@@ -6188,16 +6188,28 @@ function renderModule(name) {
         const data = await res.json();
         resultsBox.replaceChildren();
         const items = data.results || [];
+        const fullSearchUrl = `/szukaj?q=${encodeURIComponent(q || '')}`;
+        const addFullSearchLink = () => {
+          const bridge = document.createElement('a');
+          bridge.className = 'gold-card-link';
+          bridge.href = fullSearchUrl;
+          bridge.style.cssText = 'display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;';
+          bridge.textContent = q
+            ? `Szukaj „${q}” w pełnej Wyszukiwarce CC ↗`
+            : 'Otwórz pełną Wyszukiwarkę CC ↗';
+          resultsBox.appendChild(bridge);
+        };
         if (!items.length) {
           const empty = document.createElement('p');
           empty.className = 'module-empty';
-          empty.textContent = `Brak bezpośrednich dopasowań dla „${q}”. Kliknij przycisk obok, aby zapytać asystenta AI bezpośrednio.`;
+          empty.textContent = `Brak bezpośrednich dopasowań dla „${q}”. Kliknij przycisk obok, aby zapytać asystenta AI bezpośrednio lub przeszukaj pełny katalog CC.`;
           const askBtn = document.createElement('button');
           askBtn.type = 'button';
           askBtn.className = 'connect-btn';
           askBtn.textContent = `Zapytaj AI o „${q}”`;
           askBtn.onclick = () => startPromptDirectly(q, q, name === 'Biblia' ? 'Studium Biblijne' : 'Deep Research');
           resultsBox.append(empty, askBtn);
+          addFullSearchLink();
           return;
         }
         for (const doc of items) {
@@ -6228,12 +6240,20 @@ function renderModule(name) {
           card.append(title, snip, foot);
           resultsBox.appendChild(card);
         }
+        addFullSearchLink();
       } catch {
         resultsBox.replaceChildren();
         const err = document.createElement('p');
         err.className = 'module-empty';
         err.textContent = 'Nie udało się połączyć z wyszukiwarką źródeł CC.';
-        resultsBox.appendChild(err);
+        const fallbackLink = document.createElement('a');
+        fallbackLink.className = 'gold-card-link';
+        fallbackLink.href = `/szukaj?q=${encodeURIComponent(q || '')}`;
+        fallbackLink.style.cssText = 'display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;';
+        fallbackLink.textContent = q
+          ? `Przeszukaj „${q}” w Wyszukiwarce CC ↗`
+          : 'Otwórz Wyszukiwarkę CC ↗';
+        resultsBox.append(err, fallbackLink);
       }
     };
 
@@ -10839,6 +10859,7 @@ try {
   const urlParams = new URLSearchParams(window.location.search);
   const incomingPrompt = (urlParams.get('q') || urlParams.get('prompt') || '').trim();
   const incomingMode = (urlParams.get('mode') || '').trim();
+  const incomingSource = (urlParams.get('source') || '').trim();
   if (incomingPrompt && promptInput) {
     if (incomingMode && ALLOWED_MODES.has(incomingMode)) {
       setMode(incomingMode, { persist: false });
@@ -10851,7 +10872,11 @@ try {
       promptInput.setSelectionRange(clipped.length, clipped.length);
       promptInput.scrollIntoView?.({ block: 'nearest' });
     } catch {}
-    showToast('Werset z pytaniem jest już w oknie czatu — naciśnij Wyślij.');
+    showToast(
+      (incomingSource === 'omni-search' || incomingSource === 'szukaj')
+        ? 'Zapytanie z Wyszukiwarki CC jest już w oknie czatu — naciśnij Wyślij.'
+        : 'Werset z pytaniem jest już w oknie czatu — naciśnij Wyślij.'
+    );
     const cleaned = new URL(window.location.href);
     for (const key of ['q', 'prompt', 'mode', 'source', 'ref']) cleaned.searchParams.delete(key);
     window.history.replaceState({}, '', cleaned.pathname + (cleaned.search || '') + (cleaned.hash || ''));

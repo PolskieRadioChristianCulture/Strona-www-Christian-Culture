@@ -1286,6 +1286,15 @@
         </div>
       </div>
 
+      <!-- Most do AI dla Jezusa (aktualizowany dynamicznie dla każdego zapytania) -->
+      <div id="aiBridgeBanner" class="hidden" style="margin:0 0 18px;padding:14px 18px;border-radius:16px;border:1px solid rgba(196,163,90,0.45);background:linear-gradient(135deg,rgba(255,122,0,0.10),rgba(196,163,90,0.08));display:none;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+        <div style="min-width:0;flex:1;">
+          <div style="font-weight:800;font-size:15px;">✨ Chcesz pogłębić temat z <span style="color:#C4A35A;">AI dla Jezusa</span>?</div>
+          <div id="aiBridgeDesc" style="font-size:13px;opacity:0.85;margin-top:2px;">Zadaj pytanie na podstawie Pisma Świętego i źródeł Christian Culture.</div>
+        </div>
+        <a id="aiBridgeLink" href="/ai/aplikacja" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:9999px;background:#FF7A00;color:#FFFFFF;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap;">Zapytaj AI dla Jezusa →</a>
+      </div>
+
       <!-- Baner sugestii bliskoznacznych gdy brak bezpośrednich wyników -->
       <div id="suggestionBanner" class="hidden"></div>
 
@@ -1296,8 +1305,11 @@
       <div class="empty-state hidden" id="emptyState">
         <div class="empty-state-icon" id="emptyIconHolder"></div>
         <h3 id="emptyTitle">Nie znaleziono pasujących materiałów</h3>
-        <p id="emptyDesc">Spróbuj wpisać inną frazę, np. „werset dnia”, „nadzieja”, „apokalipsa” albo wybierz jedną z kategorii.</p>
-        <button type="button" class="btn-reset" id="resetBtn">Pokaż wszystkie projekty</button>
+        <p id="emptyDesc">Spróbuj wpisać inną frazę, np. „werset dnia”, „nadzieja”, „apokalipsa”, zapytaj AI dla Jezusa albo wybierz jedną z kategorii.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+          <a id="emptyAiBtn" href="/ai/aplikacja" class="btn-reset" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#FF7A00;color:#FFFFFF;border-color:#FF7A00;text-decoration:none;">✨ Zapytaj AI dla Jezusa →</a>
+          <button type="button" class="btn-reset" id="resetBtn">Pokaż wszystkie projekty</button>
+        </div>
       </div>
     </section>
   </main>
@@ -1857,6 +1869,28 @@
       }
 
       grid.replaceChildren();
+
+      // Most do AI dla Jezusa (widoczny przy każdym zapytaniu >= 2 znaki)
+      const aiBridgeBanner = $('#aiBridgeBanner');
+      const aiBridgeLink = $('#aiBridgeLink');
+      const aiBridgeDesc = $('#aiBridgeDesc');
+      const emptyAiBtn = $('#emptyAiBtn');
+      const trimmedQ = String(q || '').trim();
+      if (aiBridgeBanner && aiBridgeLink) {
+        if (trimmedQ.length >= 2) {
+          const aiUrl = `/ai/aplikacja?q=${encodeURIComponent(trimmedQ)}&source=szukaj`;
+          aiBridgeLink.href = aiUrl;
+          aiBridgeLink.textContent = `Zapytaj AI o „${trimmedQ.slice(0, 32)}${trimmedQ.length > 32 ? '…' : ''}” →`;
+          if (aiBridgeDesc) aiBridgeDesc.textContent = `Przenieś pytanie „${trimmedQ}” prosto do rozmowy z asystentem AI dla Jezusa.`;
+          aiBridgeBanner.classList.remove('hidden');
+          aiBridgeBanner.style.display = 'flex';
+          if (emptyAiBtn) emptyAiBtn.href = aiUrl;
+        } else {
+          aiBridgeBanner.classList.add('hidden');
+          aiBridgeBanner.style.display = 'none';
+          if (emptyAiBtn) emptyAiBtn.href = '/ai/aplikacja';
+        }
+      }
 
       // Obsługa braku bezpośrednich wyników (propozycje bliskoznaczne)
       if (total === 0 && q) {

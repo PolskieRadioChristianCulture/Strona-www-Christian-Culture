@@ -10533,16 +10533,35 @@ ${isStandalonePage ? '' : `
     }
 
     // 3. Lista wyników
+    const trimmedAiQuery = String(query || '').trim();
+    const aiBridgeHtml = trimmedAiQuery.length >= 2
+      ? `<a href="/ai/aplikacja?q=${encodeURIComponent(trimmedAiQuery)}&amp;source=omni-search" class="cc-omni-item cc-omni-ai-bridge" data-url="/ai/aplikacja" style="border:1px solid rgba(196,163,90,0.45);background:linear-gradient(135deg,rgba(255,122,0,0.1),rgba(196,163,90,0.08));margin-top:10px;">
+          <div class="cc-omni-item-source" style="display:flex;align-items:center;gap:8px;">
+            <span class="cc-omni-item-icon" aria-hidden="true">✨</span>
+            <span class="cc-omni-item-site"><span class="cc-omni-item-sitename">AI dla Jezusa</span><span class="cc-omni-item-crumb">Asystent biblijny i badawczy CC</span></span>
+          </div>
+          <div class="cc-omni-item-title-row">
+            <span class="cc-omni-item-title">Zapytaj AI dla Jezusa o „${escapeHtml(trimmedAiQuery)}” →</span>
+          </div>
+          <p class="cc-omni-item-desc">Przenieś pytanie prosto do rozmowy z asystentem AI dla Jezusa opartym na Piśmie Świętym i źródłach Christian Culture.</p>
+        </a>`
+      : '';
+
     if (!items.length) {
       if (!scriptureCardHtml && !lemmaCardHtml && !bibleTopicCardHtml && !hopeCardHtml && !instantCommandHtml && !multilingualBridgeHtml) {
         leftColHtml += `
           <div class="cc-omni-empty">
             <div style="font-size:2rem;margin-bottom:8px;">🔍</div>
             <div style="font-weight:700;font-size:1.05rem;color:inherit;">Nie znaleziono bezpośrednich wyników dla "${escapeHtml(query)}"</div>
-            <p>Spróbuj wpisać inne słowo, np. <i>nadzieja</i>, <i>werset dnia</i>, <i>modlitwa</i>, <i>apokalipsa</i> lub przejdź do pełnego indeksu.</p>
-            <a href="/szukaj?q=${encodeURIComponent(query)}" class="cc-omni-guide-pill" style="display:inline-flex;">Przeszukaj pełne archiwum /szukaj &rarr;</a>
+            <p>Spróbuj wpisać inne słowo, np. <i>nadzieja</i>, <i>werset dnia</i>, <i>modlitwa</i>, <i>apokalipsa</i>, zapytaj AI dla Jezusa lub przejdź do pełnego indeksu.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+              <a href="/ai/aplikacja?q=${encodeURIComponent(trimmedAiQuery)}&amp;source=omni-search" class="cc-omni-guide-pill" style="display:inline-flex;background:#FF7A00;color:#FFFFFF;border-color:#FF7A00;min-height:44px;align-items:center;">✨ Zapytaj AI dla Jezusa &rarr;</a>
+              <a href="/szukaj?q=${encodeURIComponent(query)}" class="cc-omni-guide-pill" style="display:inline-flex;min-height:44px;align-items:center;">Przeszukaj pełne archiwum /szukaj &rarr;</a>
+            </div>
           </div>
         `;
+      } else if (aiBridgeHtml) {
+        leftColHtml += aiBridgeHtml;
       }
     } else {
       leftColHtml += '<div class="cc-omni-results-list" id="ccOmniResultsList" role="feed">';
@@ -10577,6 +10596,7 @@ ${isStandalonePage ? '' : `
         `;
       }
       leftColHtml += '</div>';
+      if (aiBridgeHtml) leftColHtml += aiBridgeHtml;
     }
 
     // Rozwiązanie #9: Kontener pełnej konkordancji 31 102 wersetów Biblii UBG (dociąganej asynchronicznie)
