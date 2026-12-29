@@ -257,6 +257,20 @@
       text-align: center; color: var(--muted); font-size: 0.82rem;
     }
 
+
+    /* Felieton audio premium */
+    .felieton-player{margin:4px auto 22px;max-width:760px;background:linear-gradient(145deg,#111318,#1d1208);color:#fff;border:1px solid rgba(255,122,0,.45);border-radius:24px;padding:22px 22px 18px;box-shadow:0 18px 44px rgba(17,19,24,.22);text-align:center}
+    .felieton-kicker{margin:0 0 6px;color:#ffb26b;font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    .felieton-player h2{font-family:'Outfit',sans-serif;font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.15;margin:0 0 8px}
+    .felieton-player p{margin:0 auto 16px;max-width:56ch;color:#e8e2da;font-size:.95rem}
+    .felieton-controls{display:flex;align-items:center;gap:14px;max-width:620px;margin:0 auto}
+    .felieton-play{flex:0 0 auto;width:58px;height:58px;border-radius:50%;border:2px solid #ff7a00;background:transparent;color:#ff8c33;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+    .felieton-play:hover,.felieton-play:focus-visible{background:#ff7a00;color:#111318;transform:translateY(-1px);outline:none}
+    .felieton-play svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .felieton-seek{flex:1 1 auto;min-width:0;accent-color:#ff7a00;height:44px;cursor:pointer}
+    .felieton-time{flex:0 0 auto;font-variant-numeric:tabular-nums;font-weight:800;color:#ffb26b;font-size:.9rem;min-width:86px;text-align:right}
+    .felieton-status{min-height:20px;margin:8px 0 0!important;font-size:.84rem!important;color:#cfc7bb!important}
+    @media(max-width:560px){.felieton-player{padding:20px 16px 16px;border-radius:20px}.felieton-controls{gap:10px}.felieton-play{width:52px;height:52px}.felieton-time{min-width:74px;font-size:.82rem}}
     @media (max-width: 720px) {
       .poll-grid { grid-template-columns: 1fr; gap: 14px; }
       .poll-card.card-e { width: 100%; }
@@ -289,6 +303,22 @@
         <p>Kliknij zdjęcie, które najbardziej pasuje do Ciebie — zobacz wynik procentowy od razu i podziel się ze znajomymi!</p>
         <p id="pollTotal" aria-live="polite" style="margin-top:8px;font-weight:800;color:var(--orange)">Oddanych głosów: …</p>
       </div>
+
+
+      <section class="felieton-player" aria-labelledby="felietonTitle">
+        <p class="felieton-kicker">Felieton Christian Culture</p>
+        <h2 id="felietonTitle">Czy Bóg obchodzi Sylwestra?</h2>
+        <p>Posłuchaj felietonu Nazira&nbsp;i&nbsp;Noemi, a&nbsp;potem wybierz swoją literę&nbsp;w&nbsp;ankiecie.</p>
+        <div class="felieton-controls">
+          <button class="felieton-play" id="felietonPlay" type="button" aria-label="Odtwórz felieton Czy Bóg obchodzi Sylwestra">
+            <svg id="felietonPlayIcon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+          </button>
+          <input class="felieton-seek" id="felietonSeek" type="range" min="0" max="192" step="0.1" value="0" aria-label="Pozycja felietonu">
+          <span class="felieton-time" id="felietonTime">0:00 / 3:12</span>
+        </div>
+        <p class="felieton-status" id="felietonStatus" role="status" aria-live="polite">Nazir&nbsp;i&nbsp;Noemi • około trzech minut</p>
+        <audio id="felietonAudio" preload="none"></audio>
+      </section>
 
       <!-- 5 Clickable Photo Cards A–E -->
       <section class="poll-grid" aria-label="Wybierz opcję od A do E">
@@ -632,6 +662,46 @@
       })();
       setInterval(fetchResults, 30000);
     })();
+  </script>
+
+  <script>
+  (() => {
+    const btn=document.getElementById('felietonPlay'),icon=document.getElementById('felietonPlayIcon'),
+      seek=document.getElementById('felietonSeek'),time=document.getElementById('felietonTime'),
+      status=document.getElementById('felietonStatus'),audio=document.getElementById('felietonAudio');
+    if(!btn||!audio)return;
+    const base='/audio/felieton/czy-bog-obchodzi-sylwestra.mp3.b64.',parts=9;
+    let loading=null,seeking=false;
+    const fmt=t=>{if(!isFinite(t)||t<0)t=0;return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')};
+    const setIcon=s=>{icon.innerHTML=s==='pause'?'<path d="M8 5v14M16 5v14"/>':s==='loading'?'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>':'<polygon points="6 3 20 12 6 21 6 3"/>';
+      btn.setAttribute('aria-label',s==='pause'?'Wstrzymaj felieton':s==='loading'?'Ładuję felieton':'Odtwórz felieton Czy Bóg obchodzi Sylwestra')};
+    async function load(){
+      if(audio.src)return;
+      if(loading)return loading;
+      setIcon('loading');status.textContent='Ładuję felieton…';
+      loading=(async()=>{
+        const chunks=await Promise.all(Array.from({length:parts},(_,i)=>fetch(base+String(i+1).padStart(2,'0')).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()})));
+        const bin=atob(chunks.join('').replace(/\s/g,'')),bytes=new Uint8Array(bin.length);
+        for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+        audio.src=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));
+      })();
+      try{await loading;status.textContent='Nazir\u00a0i\u00a0Noemi • około trzech minut'}catch(e){loading=null;setIcon('play');status.textContent='Nie udało się załadować felietonu. Spróbuj ponownie.';throw e}
+    }
+    btn.addEventListener('click',async()=>{
+      try{
+        if(!audio.paused){audio.pause();return}
+        await load();await audio.play();
+        if(window.gtag)gtag('event','ankieta_felieton_play');
+      }catch(e){}
+    });
+    audio.addEventListener('play',()=>setIcon('pause'));
+    audio.addEventListener('pause',()=>setIcon('play'));
+    audio.addEventListener('ended',()=>{setIcon('play');seek.value=0;time.textContent='0:00 / '+fmt(audio.duration||192)});
+    audio.addEventListener('loadedmetadata',()=>{seek.max=audio.duration||192;time.textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration||192)});
+    audio.addEventListener('timeupdate',()=>{if(!seeking)seek.value=audio.currentTime;time.textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration||192)});
+    seek.addEventListener('input',()=>{seeking=true;time.textContent=fmt(+seek.value)+' / '+fmt(audio.duration||192)});
+    seek.addEventListener('change',async()=>{try{await load();audio.currentTime=+seek.value}catch(e){}seeking=false});
+  })();
   </script>
 </body>
 </html>
