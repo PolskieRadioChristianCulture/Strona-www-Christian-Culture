@@ -157,6 +157,13 @@
   .local-art-prayer strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#8a6d2f;margin-bottom:4px}
   .local-art-cta{display:flex;flex-wrap:wrap;gap:10px;padding-top:4px}
   @media(max-width:960px){.local-art{padding:20px 18px}}
+
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 18px}
+.hero-meta>span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta .ccn-live-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:9999px;background:rgba(16,185,129,0.16);border:1px solid rgba(52,211,153,0.45);color:#6EE7B7;font-size:12px;font-weight:700;cursor:pointer;min-height:28px}
+.hero-meta .ccn-live-dot{width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 8px #34D399;animation:ccnLivePulse 1.8s ease-in-out infinite}
+@keyframes ccnLivePulse{0%,100%{opacity:1}50%{opacity:.4}}
+@media(prefers-reduced-motion:reduce){.hero-meta .ccn-live-dot{animation:none}}
 </style>
 </head>
 <body>
@@ -213,7 +220,7 @@
             <div class="hero-meta">
               <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span id="localClockText">Europe/Brussels</span></span>
               <span id="localWeather"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg><span id="localWeatherText">Pogoda chwilowo niedostępna</span></span>
-              <span>Aktualizacja: 29 grudnia 2026 r.</span>
+              <span id="localLiveUpdate" class="ccn-live-pill" role="button" tabindex="0" title="Kliknij, aby odświeżyć pogodę na żywo"><span class="ccn-live-dot" aria-hidden="true"></span><span id="localLiveUpdateText">NA ŻYWO</span></span>
             </div>
             <div class="hero-actions">
               <button type="button" class="pill-btn pill-btn-orange" id="heroListenBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span>Słuchaj radia na żywo</span></button>
@@ -319,14 +326,14 @@
   const clockEl = document.getElementById('localClockText');
   function updateClock() {
     try {
-      const fmt = new Intl.DateTimeFormat("pl", { timeZone: tz, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
+      const fmt = new Intl.DateTimeFormat("pl", { timeZone: tz, day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
       clockEl.textContent = fmt.format(new Date()) + ' (' + tz + ')';
     } catch {}
   }
-  updateClock(); setInterval(updateClock, 30000);
+  updateClock(); setInterval(updateClock, 1000);
 
   const CACHE_KEY = 'ccn_weather_bruksela_v1';
-  const TTL = 30 * 60 * 1000;
+  const TTL = 10 * 60 * 1000;
   const wt = document.getElementById('localWeatherText');
   const fb = "Pogoda chwilowo niedostępna";
   function showW(t, w) {
