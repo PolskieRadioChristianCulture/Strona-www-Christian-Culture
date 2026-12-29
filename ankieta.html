@@ -142,11 +142,6 @@
     .lead-strip p {
       margin: 0 auto; max-width: 60ch; color: var(--muted); font-size: 0.98rem; font-weight: 500;
     }
-    .stats-pill {
-      display: inline-flex; align-items: center; gap: 8px; margin-top: 10px;
-      padding: 6px 14px; border-radius: 999px; background: #FFF4EC;
-      border: 1px solid rgba(255,106,0,0.28); color: #B84700; font-size: 0.82rem; font-weight: 700;
-    }
 
     /* 4 Clickable Photo Cards */
     .poll-grid {
@@ -292,7 +287,6 @@
 
       <div class="lead-strip">
         <p>Kliknij zdjęcie, które najbardziej pasuje do Ciebie — zobacz wynik procentowy od razu i podziel się ze znajomymi!</p>
-        <div class="stats-pill" id="statsSummary">Głosy w tej sesji: 0 • Statystyki na żywo (GA4)</div>
       </div>
 
       <!-- 5 Clickable Photo Cards A–E -->
@@ -482,7 +476,6 @@
 
       let state = loadState();
       const cards = document.querySelectorAll('.poll-card');
-      const summary = document.getElementById('statsSummary');
       const shareSub = document.getElementById('shareSubtitle');
       const copyToast = document.getElementById('copyToast');
       const btnReset = document.getElementById('btnResetVote');
@@ -506,9 +499,6 @@
           card.querySelector('[data-pct]').textContent = pct + '%';
           card.querySelector('[data-bar]').style.width = pct + '%';
         });
-        summary.textContent = state.myVote
-          ? `Twój wybór: ${state.myVote}. ${LABELS[state.myVote]} • Zliczonych głosów na tym urządzeniu: ${total} • Wysłano do GA4`
-          : `Kliknij zdjęcie A–E • Zliczonych głosów na tym urządzeniu: ${total} • Statystyki na żywo (GA4)`;
         shareSub.textContent = state.myVote
           ? `Wybrałeś ${state.myVote}: „${LABELS[state.myVote]}”. Udostępnij swój wybór i sprawdź, co klikną znajomi!`
           : 'Kliknij literę powyżej, a potem wyślij ankietę znajomym i zobacz, jak spędzają Sylwestra!';
