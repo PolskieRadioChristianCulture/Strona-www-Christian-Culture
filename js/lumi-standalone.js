@@ -141,6 +141,7 @@
         setupExclusiveViews();
         setupSettingsTidy();
         setupChatHeaderWhenReady();
+        setupKidsPremiumHeader();
     }
     // @007 (L0 30.11.2026, etap 1): asystentka i „Napisz post” nigdy nie są widoczne naraz
     // (wcześniej pod polem asystentki wyciekał formularz Tablicy).
@@ -232,7 +233,7 @@
             home.className = 'lumi-home-btn';
             home.setAttribute('aria-label', 'Ekran główny LUMI MESS');
             home.title = 'Ekran główny';
-            home.innerHTML = '<i class="fa-solid fa-arrow-left" aria-hidden="true"></i>';
+            home.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>';
             home.addEventListener('click', () => close.click());
             brand.prepend(home);
             close.style.setProperty('display', 'none', 'important');
@@ -262,6 +263,55 @@
             }
         }
         return true;
+    }
+
+    // Lumi Kids premium etap 1 (Czarek, 29.12.2026): konturowe ikony, nieucięta nazwa,
+    // równe przyciski 48x48 i status bezpiecznej rozmowy rodzinnej w nagłówku prywatnym.
+    const KIDS_ICONS = {
+        back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+        phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>',
+        video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>',
+        close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'
+    };
+    function kidsIconKind(btn) {
+        const hint = `${btn.className} ${btn.getAttribute('aria-label') || ''} ${btn.title || ''} ${btn.innerHTML}`.toLowerCase();
+        if (/arrow-left|powrót|wstecz|back/.test(hint)) return 'back';
+        if (/fa-video|video|kamera|wideo/.test(hint)) return 'video';
+        if (/fa-phone|phone|telefon|połącz|dzwoń/.test(hint)) return 'phone';
+        if (/fa-xmark|fa-times|close|zamknij/.test(hint)) return 'close';
+        return '';
+    }
+    function polishKidsHeader() {
+        document.querySelectorAll('#messengerPrivateView .chat-header-bar').forEach(bar => {
+            const name = bar.querySelector('#activeChatName, .chat-header-name, h3, h4');
+            const isKids = /LUMI\s*KIDS/i.test(bar.textContent || '');
+            bar.classList.toggle('lumi-kids-premium-header', isKids);
+            if (!isKids) return;
+            if (name) { name.classList.add('lumi-kids-premium-name'); name.removeAttribute('title'); }
+            bar.querySelectorAll('div, span, p').forEach(el => {
+                if (el.children.length === 0 && /Rozmowa prywatna/i.test(el.textContent || '')) {
+                    el.textContent = 'Bezpieczna rozmowa rodzinna';
+                    el.classList.add('lumi-kids-premium-status');
+                }
+            });
+            bar.querySelectorAll('button').forEach(btn => {
+                const kind = kidsIconKind(btn);
+                if (kind && !btn.querySelector('svg')) btn.innerHTML = KIDS_ICONS[kind];
+                if (kind) btn.classList.add('lumi-kids-premium-btn');
+            });
+        });
+    }
+    function setupKidsPremiumHeader() {
+        polishKidsHeader();
+        const modal = document.getElementById('directMessagesModal');
+        if (!modal || typeof MutationObserver !== 'function') return;
+        let frame = 0;
+        new MutationObserver(() => {
+            if (frame) return;
+            frame = typeof requestAnimationFrame === 'function'
+                ? requestAnimationFrame(() => { frame = 0; polishKidsHeader(); })
+                : (polishKidsHeader(), 0);
+        }).observe(modal, { childList: true, subtree: true, characterData: true });
     }
     function setupChatHeaderWhenReady() {
         let tries = 0;
