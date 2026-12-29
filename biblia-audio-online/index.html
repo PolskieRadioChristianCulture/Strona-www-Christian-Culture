@@ -31,28 +31,27 @@
 <style>
 *{box-sizing:border-box}html,body{margin:0;overflow-x:hidden;background:#050505;color:#f5ead2;font-family:Georgia,'Times New Roman',serif}
 a{color:#e8c87a}
-.stage{min-height:100svh;display:flex;align-items:stretch;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#1a1408 0,#050505 65%)}
-.phone{position:relative;width:min(100vw,calc(100svh*9/16));min-height:100svh;display:flex;flex-direction:column;background:#050505;overflow:hidden}
-.wallpaper{flex:0 0 auto;height:min(60svh,116vw);background-image:var(--ba-tapeta);background-size:100% auto;background-repeat:no-repeat;background-position:center top;background-color:#050505}
-
-.player{position:relative;flex:1 0 auto;text-align:center;background:linear-gradient(180deg,#0a0703,#050505 34%);border-top:1px solid rgba(232,200,122,.28);padding:16px 22px calc(22px + env(safe-area-inset-bottom))}
-.choose{display:inline-block;margin-top:10px;color:#f0d79a;text-decoration:none;letter-spacing:.14em;font-size:14px;border-bottom:1px solid rgba(232,200,122,.55);padding-bottom:5px}
-.now{font-size:clamp(18px,5vw,24px);margin:0 0 2px;color:#f0d79a}
-.sub{margin:0 0 14px;font-style:italic;color:#d8c08a}
-.wave{height:56px;display:flex;align-items:center;gap:3px;justify-content:center}
-.wave i{flex:1;max-width:5px;background:#6b5626;border-radius:3px;display:block}
+.stage{min-height:100dvh;display:flex;align-items:stretch;justify-content:center;background:#050505}
+.phone{position:relative;width:min(100vw,calc(100dvh*9/16));height:100dvh;min-height:100dvh;background:#050505;overflow:hidden}
+.wallpaper{position:absolute;inset:0;background-image:var(--ba-tapeta);background-size:100% auto;background-repeat:no-repeat;background-position:center top;background-color:#050505}
+.player{position:absolute;left:0;right:0;bottom:0;text-align:center;background:transparent;border:0;padding:0 26px calc(18px + env(safe-area-inset-bottom))}
+.choose{display:inline-block;margin-top:12px;color:#f0d79a;text-decoration:none;letter-spacing:.14em;font-size:13px;border-bottom:1px solid rgba(232,200,122,.55);padding-bottom:5px}
+.now{font-size:17px;margin:0 0 10px;color:#e8c87a;letter-spacing:.02em}
+.sub{display:none}
+.wave{height:32px;display:flex;align-items:center;gap:4px;justify-content:center;padding:0 4px}
+.wave i{flex:1;max-width:3px;background:#6b5626;border-radius:2px;display:block}
 .wave i.on{background:#e8c87a}
-input[type=range]{width:100%;accent-color:#e8c87a;height:28px}
-.times{display:flex;justify-content:space-between;color:#d8c08a;font-size:15px}
-.controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:6px}
-.btn{background:none;border:0;color:#e8c87a;width:52px;height:52px;display:grid;place-items:center;cursor:pointer}
-.btn svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.play{width:76px;height:76px;border:2px solid #e8c87a;border-radius:50%;box-shadow:0 0 24px rgba(232,200,122,.35)}
-.play svg{width:34px;height:34px}
+input[type=range]{width:100%;accent-color:#e8c87a;height:22px;margin:2px 0 0}
+.times{display:flex;justify-content:space-between;color:#d8c08a;font-size:14px;margin-top:-2px}
+.controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:4px}
+.btn{background:none;border:0;color:#e8c87a;width:48px;height:48px;display:grid;place-items:center;cursor:pointer}
+.btn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.play{width:60px;height:60px;border:2px solid #e8c87a;border-radius:50%;box-shadow:0 0 24px rgba(232,200,122,.35)}
+.play svg{width:30px;height:30px}
 .play .pauseIcon{display:none}.play.is-playing .pauseIcon{display:block}.play.is-playing .playIcon{display:none}
 .btn[aria-pressed=true]{color:#fff}
 .side{display:none}
-@media(min-width:900px){.stage{align-items:center;gap:56px;padding:32px}.phone{min-height:min(92svh,900px);border-radius:28px;box-shadow:0 30px 90px rgba(0,0,0,.7)}.side{display:block;max-width:520px}.side h1{font-size:52px;line-height:1.08;color:#f0d79a;margin:.2em 0}.side p{font-size:19px;line-height:1.65;color:#e6d9ba}}
+@media(min-width:900px){.stage{align-items:center;gap:56px;padding:32px}.phone{height:min(92dvh,calc((100vw - 640px)*16/9));min-height:0;aspect-ratio:9/16;border-radius:28px;box-shadow:0 30px 90px rgba(0,0,0,.7)}.side{display:block;max-width:520px}.side h1{font-size:52px;line-height:1.08;color:#f0d79a;margin:.2em 0}.side p{font-size:19px;line-height:1.65;color:#e6d9ba}}
 main section{max-width:880px;margin:0 auto;padding:44px 20px;text-align:center}
 main h2{color:#f0d79a;font-size:34px}main p,main li{line-height:1.7;font-size:18px}
 .chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:22px}
@@ -68,18 +67,6 @@ footer{text-align:center;padding:30px 20px 44px;color:#b9a678}
 /* Poprawki Czarka 2026-12-29: cały odtwarzacz na ekranie telefonu, pasek zbiórki pod pierwszym ekranem, karty rozdziałów poza strefą przycisków pływających. */
 #ccFundacjaRibbon,#ccFundacjaRibbonSpacer,.cc-fr-bar,.cc-fr-spacer{display:none!important;visibility:hidden!important}
 @media(max-width:899px){
-.stage{min-height:100dvh}
-.phone{width:100vw;min-height:100dvh}
-.wallpaper{height:min(58dvh,114vw)}
-.player{padding:12px 20px calc(78px + env(safe-area-inset-bottom))}
-.now{font-size:19px;line-height:1.25}
-.sub{font-size:14px;letter-spacing:.08em;text-transform:uppercase}
-.sub{margin-bottom:8px}
-.wave{height:42px}
-input[type=range]{height:24px}
-.controls{gap:10px;margin-top:2px}
-.btn{width:48px;height:48px}
-.play{width:68px;height:68px}
 main section{padding:44px 88px 44px 20px}
 .chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
 .chapters button{padding:12px;font-size:15px;overflow-wrap:anywhere}
@@ -159,7 +146,7 @@ var audio=document.getElementById('audio'),radio=document.getElementById('radio'
 var play=document.getElementById('play'),seek=document.getElementById('seek');
 var cur=document.getElementById('cur'),tot=document.getElementById('tot');
 var now=document.getElementById('nowTitle'),wave=document.getElementById('wave');
-var bars=[];for(var i=0;i<48;i++){var b=document.createElement('i');b.style.height=(14+Math.abs(Math.sin(i*1.7))*38)+'px';wave.appendChild(b);bars.push(b);}
+var bars=[];for(var i=0;i<48;i++){var b=document.createElement('i');b.style.height=(8+Math.abs(Math.sin(i*1.7))*28)+'px';wave.appendChild(b);bars.push(b);}
 var items=[],idx=0;
 var names={genesis:'Księga Rodzaju',exodus:'Księga Wyjścia',leviticus:'Księga Kapłańska'};
 function fmt(s){if(!s||isNaN(s))return'0:00';var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x;}
