@@ -15,6 +15,7 @@
 <meta property="og:image" content="https://polskieradio.cc/biblia-audio/assets/hero-biblia-audio.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico">
+<script>window._ccFundacjaRibbonInit=true;</script>
 <link rel="stylesheet" href="/biblia-audio/tapeta.css?v=20261229_tapeta1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Y4EFTVBPE3');</script>
@@ -31,9 +32,11 @@
 *{box-sizing:border-box}html,body{margin:0;overflow-x:hidden;background:#050505;color:#f5ead2;font-family:Georgia,'Times New Roman',serif}
 a{color:#e8c87a}
 .stage{min-height:100svh;display:flex;align-items:stretch;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#1a1408 0,#050505 65%)}
-.phone{position:relative;width:min(100vw,calc(100svh*9/16));min-height:100svh;background-image:var(--ba-tapeta);background-size:cover;background-position:center top;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px calc(26px + env(safe-area-inset-bottom))}
-.phone::before{content:"";position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(transparent,rgba(0,0,0,.88) 45%)}
-.player{position:relative;text-align:center}
+.phone{position:relative;width:min(100vw,calc(100svh*9/16));min-height:100svh;display:flex;flex-direction:column;background:#050505;overflow:hidden}
+.wallpaper{flex:0 0 auto;height:min(60svh,116vw);background-image:var(--ba-tapeta);background-size:100% auto;background-repeat:no-repeat;background-position:center top;background-color:#050505}
+
+.player{position:relative;flex:1 0 auto;text-align:center;background:linear-gradient(180deg,#0a0703,#050505 34%);border-top:1px solid rgba(232,200,122,.28);padding:16px 22px calc(22px + env(safe-area-inset-bottom))}
+.choose{display:inline-block;margin-top:10px;color:#f0d79a;text-decoration:none;letter-spacing:.14em;font-size:14px;border-bottom:1px solid rgba(232,200,122,.55);padding-bottom:5px}
 .now{font-size:clamp(18px,5vw,24px);margin:0 0 2px;color:#f0d79a}
 .sub{margin:0 0 14px;font-style:italic;color:#d8c08a}
 .wave{height:56px;display:flex;align-items:center;gap:3px;justify-content:center}
@@ -63,12 +66,14 @@ footer{text-align:center;padding:30px 20px 44px;color:#b9a678}
 @media(max-width:899px){.mobileHead{position:relative;text-align:center;padding:18px 20px 0}.mobileHead h1{font-size:26px;color:#f0d79a;margin:0}}
 @media(min-width:900px){.mobileHead{display:none}}
 /* Poprawki Czarka 2026-12-29: cały odtwarzacz na ekranie telefonu, pasek zbiórki pod pierwszym ekranem, karty rozdziałów poza strefą przycisków pływających. */
-#ccFundacjaRibbonSpacer{display:none!important}
-#ccFundacjaRibbon{visibility:hidden}
-#ccFundacjaRibbon.bao-ribbon-below{visibility:visible;position:static!important;top:auto!important}
+#ccFundacjaRibbon,#ccFundacjaRibbonSpacer,.cc-fr-bar,.cc-fr-spacer{display:none!important;visibility:hidden!important}
 @media(max-width:899px){
 .stage{min-height:100dvh}
-.phone{width:min(100vw,calc(100dvh*9/16));height:100dvh;min-height:0;padding:0 20px calc(92px + env(safe-area-inset-bottom))}
+.phone{width:100vw;min-height:100dvh}
+.wallpaper{height:min(58dvh,114vw)}
+.player{padding:12px 20px calc(78px + env(safe-area-inset-bottom))}
+.now{font-size:19px;line-height:1.25}
+.sub{font-size:14px;letter-spacing:.08em;text-transform:uppercase}
 .sub{margin-bottom:8px}
 .wave{height:42px}
 input[type=range]{height:24px}
@@ -90,7 +95,8 @@ footer{padding:30px 88px calc(128px + env(safe-area-inset-bottom)) 20px}
     <p>Słuchaj Pisma Świętego po&nbsp;polsku rozdział po&nbsp;rozdziale, bez opłat i&nbsp;bez logowania. Włącz odtwarzacz albo radio Biblia, które nadaje przez całą dobę.</p>
     <p><a href="#rozdzialy">Wybierz rozdział</a> · <a href="https://polskieradio.cc/biblia-audio">Pełna biblioteka Biblii Audio</a></p>
   </div>
-  <div class="phone" role="img" aria-label="Biblia Christian Culture — osobisty przekład Pisma Świętego z języków oryginalnych">
+  <div class="phone">
+    <div class="wallpaper" role="img" aria-label="Biblia Christian Culture — osobisty przekład Pisma Świętego z języków oryginalnych"></div>
     <div class="player" aria-label="Odtwarzacz Biblia Audio online">
       <p class="now" id="nowTitle">Księga Rodzaju — Rozdział 1</p>
       <p class="sub">Biblia Audio online za&nbsp;darmo</p>
@@ -104,6 +110,7 @@ footer{padding:30px 88px calc(128px + env(safe-area-inset-bottom)) 20px}
         <button class="btn" id="next" type="button" aria-label="Następny rozdział"><svg viewBox="0 0 24 24"><path d="M19 5v14"/><path d="M5 6l6.5 6L5 18z"/><path d="M11 6l6.5 6L11 18"/></svg></button>
         <button class="btn" id="repeat" type="button" aria-label="Powtarzaj rozdział" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M17 3l3 3-3 3"/><path d="M20 6H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-3-3 3-3"/><path d="M4 18h12a4 4 0 0 0 4-4v-1"/></svg></button>
       </div>
+      <a class="choose" href="#rozdzialy">WYBIERZ ROZDZIAŁ</a>
     </div>
   </div>
 </div>
@@ -191,30 +198,7 @@ fetch('/biblia-audio/data/catalog.json').then(function(r){return r.json();}).the
 }).catch(function(){document.getElementById('chapters').textContent='Nie udało się wczytać listy rozdziałów. Odśwież stronę.';});
 sync();
 })();
-/* Pasek zbiórki Fundacji nie zajmuje góry ekranu tej strony: przenosimy go pod pierwszy ekran z tapetą. */
-(function(){
-function moveRibbon(){
- var bar=document.getElementById('ccFundacjaRibbon');
- var stage=document.querySelector('.stage');
- if(!bar||!stage)return false;
- var spacer=document.getElementById('ccFundacjaRibbonSpacer');
- if(spacer)spacer.remove();
- bar.classList.remove('is-fixed','is-sticky');
- bar.style.top='auto';
- if(bar.previousElementSibling!==stage)stage.insertAdjacentElement('afterend',bar);
- bar.classList.add('bao-ribbon-below');
- return true;
-}
-if(!moveRibbon()){
- var tries=0;
- var timer=setInterval(function(){tries++;if(moveRibbon()||tries>40)clearInterval(timer);},250);
- if(window.MutationObserver){
-  var observer=new MutationObserver(function(){if(moveRibbon())observer.disconnect();});
-  observer.observe(document.body,{childList:true});
-  setTimeout(function(){observer.disconnect();},12000);
- }
-}
-})();
+/* Pasek zbiórki Fundacji jest wyłączony na tej stronie w nagłówku dokumentu. */
 </script>
 </body>
 </html>
