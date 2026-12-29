@@ -1753,3 +1753,8 @@ body {
   gap: 16px;
   font-size: 0.8rem;
 }
+
+/* Reserve space on the right for floating #ccFloatingTopBarWrap (#ccTopBarFavBtn star) so PL/EN never overlaps */
+.gw-hero-topbar {
+  padding-right: max(84px, calc(env(safe-area-inset-right, 16px) + 68px)) !important;
+}
