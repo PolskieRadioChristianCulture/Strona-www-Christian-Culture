@@ -1270,3 +1270,31 @@ html[data-lumina-theme="light"] .lumi-relation-card {
   resize: vertical;
   box-sizing: border-box;
 }
+
+
+/* Lumi Kids premium etap 1 (Czarek, 29.12.2026) */
+#messengerPrivateView .chat-header-bar.lumi-kids-premium-header{
+  position:sticky!important;top:0!important;z-index:20!important;
+  padding-top:calc(8px + env(safe-area-inset-top))!important;
+  padding-left:calc(10px + env(safe-area-inset-left))!important;
+  padding-right:calc(10px + env(safe-area-inset-right))!important;
+  max-width:100%!important;overflow-x:hidden!important;box-sizing:border-box!important;
+}
+#messengerPrivateView .lumi-kids-premium-header .lumi-kids-premium-name{
+  white-space:normal!important;overflow:visible!important;text-overflow:clip!important;
+  overflow-wrap:anywhere!important;line-height:1.15!important;
+}
+#messengerPrivateView .lumi-kids-premium-header .lumi-kids-premium-status{white-space:normal!important}
+#messengerPrivateView .lumi-kids-premium-header .lumi-kids-premium-btn,
+#messengerPrivateView .lumi-kids-premium-header .lumi-room-action-btn,
+#messengerPrivateView .lumi-kids-premium-header .chat-settings-btn,
+#messengerPrivateView .lumi-kids-premium-header .chat-close-btn,
+#messengerPrivateView .lumi-kids-premium-header .messenger-back-btn{
+  width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;
+  flex:0 0 48px!important;display:inline-grid!important;place-items:center!important;
+  border-radius:50%!important;box-sizing:border-box!important;
+}
+#messengerPrivateView .lumi-kids-premium-header .lumi-kids-premium-btn svg{
+  width:22px!important;height:22px!important;fill:none!important;stroke:currentColor!important;
+}
+html.lumi-mess-page body #directMessagesModal .lumi-home-btn svg{fill:none;stroke:currentColor}
