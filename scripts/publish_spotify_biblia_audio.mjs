@@ -287,7 +287,9 @@ export function buildV7EpisodesInventory() {
     '15_1-33': 'Prawo Czystości Ciała i Troska o Świętość Przybytku',
     '16_1-34': 'Dzień Przebłagania, Miejsce Najświętsze i Kozioł dla Azazela',
     '17_1-16': 'Świętość Krwi, Ofiary Przed Namiotem i Przebłaganie za Duszę',
-    '18_1-30': 'Świętość Życia, Czystość Rodziny i Przestroga Przed Obyczajami Narodów'
+    '18_1-30': 'Świętość Życia, Czystość Rodziny i Przestroga Przed Obyczajami Narodów',
+    '19_1-37': 'Świętość w Codzienności, Sprawiedliwość Społeczna i Miłość Bliźniego',
+    '20_1-27': 'Świętość Narodu, Sąd nad Bałwochwalstwem i Oddzielenie dla PANA'
   };
 
   const items = [];
