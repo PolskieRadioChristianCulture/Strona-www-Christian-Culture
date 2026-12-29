@@ -2006,6 +2006,15 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
+    // 0. GA4 Etap 1 — blokada oczywistych skanerów podatności na brzegu (ZERO COST, zero ładowania HTML/GA4; nie blokuje PL/Polonii ani Googlebot/Bingbot)
+    const scanPath = url.pathname.toLowerCase();
+    if (/^\/(?:wp-login\.php|xmlrpc\.php|wp-admin(?:\/|$)|wp-content(?:\/|$)|wp-includes(?:\/|$)|phpmyadmin(?:\/|$)|pma(?:\/|$)|adminer(?:\.php)?$|wlwmanifest\.xml$|\.aws(?:\/|$)|\.htaccess$|\.htpasswd$|vendor\/phpunit(?:\/|$)|composer\.(?:json|lock)$)/.test(scanPath)) {
+      return new Response('Not Found', {
+        status: 404,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Robots-Tag': 'noindex' }
+      });
+    }
+
     // One canonical renderer for this existing public profile.
     if (['/lumina.marekjakubowski','/lumina.marekjakubowski.html'].includes(url.pathname.toLowerCase())) {
       return Response.redirect(new URL('/lumina-profile.html?u=marekjakubowski',url).toString(),302);

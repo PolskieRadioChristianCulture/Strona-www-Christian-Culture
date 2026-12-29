@@ -90,9 +90,17 @@
   function measure(el,id){ el.dataset.hubModule=id; return el; }
   const viewed=new WeakSet();
   const observer='IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+    if(navigator.webdriver) return;
     for(const entry of entries){
       if(!entry.isIntersecting || entry.intersectionRatio<0.25 || document.hidden || viewed.has(entry.target)) continue;
       viewed.add(entry.target);
+      observer.unobserve(entry.target);
+      try{
+        const box=entry.target.closest('[data-hub-module]');
+        const key='cc_hv_'+(box && box.dataset.hubModule ? box.dataset.hubModule : 'generic');
+        if(sessionStorage.getItem(key)==='1') continue;
+        sessionStorage.setItem(key,'1');
+      }catch(_){}
       event('cc_hub_view',entry.target);
     }
   },{threshold:[0.25]}) : null;
