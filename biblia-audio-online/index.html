@@ -34,7 +34,7 @@ a{color:#e8c87a}
 .stage{min-height:100dvh;display:flex;align-items:stretch;justify-content:center;background:#050505}
 .phone{position:relative;width:min(100vw,calc(100dvh*9/16));height:100dvh;min-height:100dvh;background:#050505;overflow:hidden}
 .wallpaper{position:absolute;inset:0;background-image:var(--ba-tapeta);background-size:100% auto;background-repeat:no-repeat;background-position:center top;background-color:#050505}
-.player{position:absolute;left:0;right:0;bottom:0;text-align:center;background:transparent;border:0;padding:0 26px calc(18px + env(safe-area-inset-bottom))}
+.player{position:absolute;left:0;right:0;bottom:0;text-align:center;background:transparent;border:0;padding:0 26px calc(64px + env(safe-area-inset-bottom))}
 .choose{display:inline-block;margin-top:12px;color:#f0d79a;text-decoration:none;letter-spacing:.14em;font-size:13px;border-bottom:1px solid rgba(232,200,122,.55);padding-bottom:5px}
 .now{font-size:17px;margin:0 0 10px;color:#e8c87a;letter-spacing:.02em}
 .sub{display:none}
@@ -64,6 +64,7 @@ details{text-align:left;border:1px solid #6b5626;border-radius:16px;padding:16px
 footer{text-align:center;padding:30px 20px 44px;color:#b9a678}
 @media(max-width:899px){.mobileHead{position:relative;text-align:center;padding:18px 20px 0}.mobileHead h1{font-size:26px;color:#f0d79a;margin:0}}
 @media(min-width:900px){.mobileHead{display:none}}
+/* Korekta Czarka 2026-12-29 23:44: odtwarzacz podniesiony o ponad centymetr, bez ucinania przycisków na telefonie. */
 /* Poprawki Czarka 2026-12-29: cały odtwarzacz na ekranie telefonu, pasek zbiórki pod pierwszym ekranem, karty rozdziałów poza strefą przycisków pływających. */
 #ccFundacjaRibbon,#ccFundacjaRibbonSpacer,.cc-fr-bar,.cc-fr-spacer{display:none!important;visibility:hidden!important}
 @media(max-width:899px){
