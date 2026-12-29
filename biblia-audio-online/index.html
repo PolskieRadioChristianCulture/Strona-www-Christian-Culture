@@ -41,7 +41,8 @@ html,body,.stage,main,footer{background:#0C0C0A!important}
 .player{position:absolute;z-index:2;left:0;right:0;bottom:0;text-align:center;background:transparent;border:0;padding:0 26px calc(64px + env(safe-area-inset-bottom))}
 /* Korekta Czarka 2026-12-30 00:17: cały odtwarzacz podniesiony o ok. 75px CSS przy szerokości 390px (140–150px na zrzucie), odstęp między podtytułem a odtwarzaczem z 260px na 110–120px, proporcje i oś symetrii zachowane, tło #0C0C0A przy dolnej krawędzi bez poziomej granicy. Dolny odstęp na telefonie 155px. */
 /* Korekta Czarka 2026-12-30 00:09: odtwarzacz jeszcze wyżej na telefonie, a tapeta wypełnia cały ekran, więc przerwa między „z języków oryginalnych” a „Księga Rodzaju — Rozdział 1” jest taka jak między „Culture” a „Osobisty przekład Pisma Świętego”, bez dużej pustej przestrzeni i bez nachodzenia. */
-@media(max-width:899px){.player{padding-bottom:calc(155px + env(safe-area-inset-bottom))}}
+@media(max-width:899px){.player{padding-bottom:calc(155px + 5dvh + env(safe-area-inset-bottom))}}
+/* Korekta Czarka 2026-12-30 00:28: pusta przestrzeń między podtytułem a „Księga Rodzaju — Rozdział 1” to ok. 10% wysokości ekranu na zrzucie, więc cały odtwarzacz podniesiony o kolejne 5% wysokości ekranu (5dvh, ok. 42px CSS na telefonie 844px; 77px w skali zrzutu), przerwa zmniejszona o połowę, wewnętrzne odstępy i proporcje odtwarzacza bez zmian. */
 .choose{display:inline-flex;align-items:center;gap:8px;min-height:48px;margin-top:6px;background:none;border:0;border-bottom:1px solid rgba(232,200,122,.55);color:#f0d79a;font-family:inherit;letter-spacing:.14em;font-size:13px;padding:6px 4px;cursor:pointer}
 .choose svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s ease}
 .choose[aria-expanded=true] svg{transform:rotate(180deg)}
