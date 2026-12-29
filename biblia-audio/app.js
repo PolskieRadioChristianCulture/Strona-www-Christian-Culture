@@ -38,14 +38,14 @@ let isSeeking = false;
 
 const I18N = {
   pl: {
-    pageTitle: 'Biblia Audio Christian Culture — Słuchaj i czytaj Pismo Święte',
+    pageTitle: 'Biblia Audio online za darmo — słuchaj Pisma Świętego po polsku | Christian Culture',
     skip: 'Przejdź bezpośrednio do biblioteki nagrań',
     navLinks: ['Podcast YouTube', 'Biblioteka', 'Radio na żywo', 'O Księdze Rodzaju', 'MojaBiblia ↗'],
     navSupport: '♡ Wesprzyj Misję',
     shareTop: 'Udostępnij',
     heroBadge: 'OFICJALNA BIBLIA AUDIO CHRISTIAN CULTURE',
     heroH1: 'Nie tylko czytaj.<br><span class="heroGoldGradient">Usłysz Słowo.</span>',
-    heroLead: 'Monumentalna opowieść o najważniejszej Księdze świata rozdział po rozdziale. Studyjna jakość radiowa EBU R128 (-16 LUFS), muzyka filmowa i mistrzowska interpretacja lektorska.',
+    heroLead: 'Biblia Audio online za\u00a0darmo: słuchaj Pisma Świętego po\u00a0polsku, rozdział po\u00a0rozdziale. Studyjna jakość radiowa EBU R128 (-16 LUFS), muzyka filmowa i\u00a0mistrzowska interpretacja lektorska.',
     heroStart: '▶ Rozpocij słuchanie'.replace('Rozpocij', 'Rozpocznij'),
     heroCinema: '🎬 Zobacz filmowe intro (16:9 • Dźwięk)',
     heroPills: ['🎙️ Standard EBU R128 (-16 LUFS)', '📻 Radio LIVE 24/7', '📖 Przekład UBG', '🕊️ 100% Bezpłatnie (ZERO COST)'],
@@ -514,7 +514,7 @@ function pauseRadio() {
 
 function updateCustomPlayerUI(isPlaying, current, total) {
   if (customPlayBtn) {
-    customPlayBtn.textContent = isPlaying ? 'Ⅱ' : '▶';
+    customPlayBtn.classList.toggle('is-playing', !!isPlaying);
     customPlayBtn.setAttribute('aria-label', isPlaying ? (activeLang === 'en' ? 'Pause' : 'Zatrzymaj') : (activeLang === 'en' ? 'Play' : 'Odtwórz'));
   }
   if (!isSeeking && seekSlider) {
