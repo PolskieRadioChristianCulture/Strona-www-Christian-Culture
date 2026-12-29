@@ -287,6 +287,7 @@
 
       <div class="lead-strip">
         <p>Kliknij zdjęcie, które najbardziej pasuje do Ciebie — zobacz wynik procentowy od razu i podziel się ze znajomymi!</p>
+        <p id="pollTotal" aria-live="polite" style="margin-top:8px;font-weight:800;color:var(--orange)">Oddanych głosów: …</p>
       </div>
 
       <!-- 5 Clickable Photo Cards A–E -->
@@ -299,7 +300,7 @@
           <div class="poll-bar-area">
             <div class="poll-bar-head">
               <span class="opt-code">A. W samotności</span>
-              <span class="opt-pct" data-pct="A">0%</span>
+              <span class="opt-pct" data-pct="A">0%</span> <span class="opt-count" data-count="A" style="color:var(--muted);font-size:.82rem;font-weight:700"></span>
             </div>
             <div class="bar-track"><div class="bar-fill" data-bar="A"></div></div>
           </div>
@@ -313,7 +314,7 @@
           <div class="poll-bar-area">
             <div class="poll-bar-head">
               <span class="opt-code">B. Z Bogiem na modlitwie i Słowie</span>
-              <span class="opt-pct" data-pct="B">0%</span>
+              <span class="opt-pct" data-pct="B">0%</span> <span class="opt-count" data-count="B" style="color:var(--muted);font-size:.82rem;font-weight:700"></span>
             </div>
             <div class="bar-track"><div class="bar-fill" data-bar="B"></div></div>
           </div>
@@ -327,7 +328,7 @@
           <div class="poll-bar-area">
             <div class="poll-bar-head">
               <span class="opt-code">C. W kościele i uwielbieniu</span>
-              <span class="opt-pct" data-pct="C">0%</span>
+              <span class="opt-pct" data-pct="C">0%</span> <span class="opt-count" data-count="C" style="color:var(--muted);font-size:.82rem;font-weight:700"></span>
             </div>
             <div class="bar-track"><div class="bar-fill" data-bar="C"></div></div>
           </div>
@@ -341,7 +342,7 @@
           <div class="poll-bar-area">
             <div class="poll-bar-head">
               <span class="opt-code">D. W domowej grupie</span>
-              <span class="opt-pct" data-pct="D">0%</span>
+              <span class="opt-pct" data-pct="D">0%</span> <span class="opt-count" data-count="D" style="color:var(--muted);font-size:.82rem;font-weight:700"></span>
             </div>
             <div class="bar-track"><div class="bar-fill" data-bar="D"></div></div>
           </div>
@@ -355,7 +356,7 @@
           <div class="poll-bar-area">
             <div class="poll-bar-head">
               <span class="opt-code">E. Nie obchodzę sylwestra</span>
-              <span class="opt-pct" data-pct="E">0%</span>
+              <span class="opt-pct" data-pct="E">0%</span> <span class="opt-count" data-count="E" style="color:var(--muted);font-size:.82rem;font-weight:700"></span>
             </div>
             <div class="bar-track"><div class="bar-fill" data-bar="E"></div></div>
           </div>
@@ -453,13 +454,40 @@
       function loadState() {
         try {
           const parsed = JSON.parse(localStorage.getItem(KEY) || '{}');
-          return {
-            counts: Object.assign({ A: 0, B: 0, C: 0, D: 0, E: 0 }, parsed.counts || {}),
-            myVote: parsed.myVote || null
-          };
+          let token = parsed.token;
+          if (!token) {
+            token = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+              : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {
+                  const r = Math.random() * 16 | 0;
+                  return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
+                });
+          }
+          return { counts: { A: 0, B: 0, C: 0, D: 0, E: 0 }, myVote: parsed.myVote || null, token, synced: !!parsed.synced };
         } catch (e) {
-          return { counts: { A: 0, B: 0, C: 0, D: 0, E: 0 }, myVote: null };
+          return { counts: { A: 0, B: 0, C: 0, D: 0, E: 0 }, myVote: null, token: null };
         }
+      }
+      const API = '/api/ankieta-sylwester';
+      async function fetchResults() {
+        try {
+          const res = await fetch(API, { headers: { 'Accept': 'application/json' } });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (data && data.counts) { state.counts = Object.assign({ A:0,B:0,C:0,D:0,E:0 }, data.counts); render(); }
+        } catch (e) {}
+      }
+      async function sendVote(method, option) {
+        try {
+          const res = await fetch(API, {
+            method,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ token: state.token, option })
+          });
+          if (!res.ok) return false;
+          const data = await res.json();
+          if (data && data.counts) state.counts = Object.assign({ A:0,B:0,C:0,D:0,E:0 }, data.counts);
+          return true;
+        } catch (e) { return false; }
       }
       function saveState(st) {
         try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
@@ -497,8 +525,12 @@
           const pct = total > 0 ? Math.round((cnt / total) * 100) : 0;
           card.classList.toggle('selected', state.myVote === opt);
           card.querySelector('[data-pct]').textContent = pct + '%';
+          const cntEl = card.querySelector('[data-count]');
+          if (cntEl) cntEl.textContent = cnt ? '(' + cnt + ')' : '';
           card.querySelector('[data-bar]').style.width = pct + '%';
         });
+        const totalEl = document.getElementById('pollTotal');
+        if (totalEl) totalEl.textContent = 'Oddanych głosów: ' + total;
         shareSub.textContent = state.myVote
           ? `Wybrałeś ${state.myVote}: „${LABELS[state.myVote]}”. Udostępnij swój wybór i sprawdź, co klikną znajomi!`
           : 'Kliknij literę powyżej, a potem wyślij ankietę znajomym i zobacz, jak spędzają Sylwestra!';
@@ -514,27 +546,29 @@
       }
 
       cards.forEach(card => {
-        card.addEventListener('click', () => {
+        card.addEventListener('click', async () => {
           const opt = card.dataset.option;
-          if (state.myVote && state.myVote !== opt) {
-            state.counts[state.myVote] = Math.max(0, (state.counts[state.myVote] || 0) - 1);
-          }
           if (state.myVote !== opt) {
-            state.counts[opt] = (state.counts[opt] || 0) + 1;
+            const prev = state.myVote;
             state.myVote = opt;
             saveState(state);
             track('ankieta_sylwester_vote', { option: opt, label: LABELS[opt] });
+            const ok = await sendVote('POST', opt);
+            if (ok) { state.synced = true; saveState(state); }
+            if (!ok) { state.myVote = prev; saveState(state); copyToast.textContent = 'Nie udało się zapisać głosu. Spróbuj ponownie za chwilę.'; render(); return; }
           }
           render();
           copyToast.textContent = `Dzięki! Zapisano wybór ${opt}. Możesz teraz kliknąć „Udostępniam to!”.`;
         });
       });
 
-      btnReset.addEventListener('click', () => {
+      btnReset.addEventListener('click', async () => {
         if (state.myVote) {
-          state.counts[state.myVote] = Math.max(0, (state.counts[state.myVote] || 0) - 1);
+          const prev = state.myVote;
           state.myVote = null;
           saveState(state);
+          const ok = await sendVote('DELETE', prev);
+          if (!ok) { state.myVote = prev; saveState(state); }
           copyToast.textContent = '';
           render();
         }
@@ -590,6 +624,13 @@
       }
 
       render();
+      (async () => {
+        await fetchResults();
+        if (state.myVote && !state.synced) {
+          if (await sendVote('POST', state.myVote)) { state.synced = true; saveState(state); render(); }
+        }
+      })();
+      setInterval(fetchResults, 30000);
     })();
   </script>
 </body>
