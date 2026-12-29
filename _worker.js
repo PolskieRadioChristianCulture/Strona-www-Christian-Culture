@@ -2087,12 +2087,19 @@ export default {
         'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin',
         'bialystok','katowice','gdynia','czestochowa','radom','torun','kielce','rzeszow','olsztyn',
         'opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola',
-        'londyn','chicago','toronto'
+        'londyn','chicago','toronto','dilbeek','dublin','berlin','oslo','amsterdam','bruksela','nowy-jork'
       ]);
-      if (rawCity === 'london') {
-        const londonTarget = new URL(request.url);
-        londonTarget.pathname = '/news/londyn/';
-        return Response.redirect(londonTarget.href, 301);
+      const aliasMap = {
+        'london': '/news/londyn/',
+        'bruxelles': '/news/bruksela/',
+        'brussels': '/news/bruksela/',
+        'new-york': '/news/nowy-jork/',
+        'new_york': '/news/nowy-jork/'
+      };
+      if (aliasMap[rawCity]) {
+        const aTarget = new URL(request.url);
+        aTarget.pathname = aliasMap[rawCity];
+        return Response.redirect(aTarget.href, 301);
       }
       if (citySlugs.has(normCity) && rawCity !== normCity) {
         const cityTarget = new URL(request.url);
@@ -2100,10 +2107,25 @@ export default {
         return Response.redirect(cityTarget.href, 301);
       }
     }
-    if (decodedBccAlias === '/en/news/londyn') {
-      const enLondonTarget = new URL(request.url);
-      enLondonTarget.pathname = '/en/news/london/';
-      return Response.redirect(enLondonTarget.href, 301);
+    const intlAliases = {
+      '/en/news/londyn': '/en/news/london/',
+      '/en/news/nowy-jork': '/en/news/new-york/',
+      '/fr/news/bruksela': '/fr/news/bruxelles/'
+    };
+    if (intlAliases[decodedBccAlias]) {
+      const iTarget = new URL(request.url);
+      iTarget.pathname = intlAliases[decodedBccAlias];
+      return Response.redirect(iTarget.href, 301);
+    }
+    if (decodedBccAlias === '/news/dilbeek' && url.pathname !== '/news/dilbeek/' && url.pathname !== '/news/dilbeek') {
+      const dbPl = new URL(request.url);
+      dbPl.pathname = '/news/dilbeek/';
+      return Response.redirect(dbPl.href, 301);
+    }
+    if (decodedBccAlias === '/nl/news/dilbeek' && url.pathname !== '/nl/news/dilbeek/' && url.pathname !== '/nl/news/dilbeek') {
+      const dbNl = new URL(request.url);
+      dbNl.pathname = '/nl/news/dilbeek/';
+      return Response.redirect(dbNl.href, 301);
     }
     if (['/czytambiblię', '/czytambiblie', '/czytam-biblię', '/czytam-biblie'].includes(decodedBccAlias)) {
       const bccTarget = new URL(request.url);
