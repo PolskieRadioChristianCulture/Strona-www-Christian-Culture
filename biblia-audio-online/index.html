@@ -44,8 +44,10 @@ html,body,.stage,main,footer{background:#0C0C0A!important}
 .choose{display:inline-flex;align-items:center;gap:8px;min-height:48px;margin-top:6px;background:none;border:0;border-bottom:1px solid rgba(232,200,122,.55);color:#f0d79a;font-family:inherit;letter-spacing:.14em;font-size:13px;padding:6px 4px;cursor:pointer}
 .choose svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s ease}
 .choose[aria-expanded=true] svg{transform:rotate(180deg)}
-.more[hidden]{display:none!important}
-.more{animation:moreIn .45s ease both}
+.more{display:none!important}
+.more.is-open{display:block!important;animation:moreIn .45s ease both}
+body.chapters-closed{overflow:hidden}
+/* Korekta Czarka 2026-12-30 00:24: rozdziały domyślnie zamknięte po otwarciu strony; pierwszy ekran to sama tapeta z odtwarzaczem, treść dopiero po kliknięciu WYBIERZ ROZDZIAŁ. */
 @keyframes moreIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.more{animation:none}.choose svg{transition:none}}
 .now{font-size:17px;margin:0 0 10px;color:#e8c87a;letter-spacing:.02em}
@@ -88,7 +90,7 @@ footer{padding:30px 20px calc(128px + env(safe-area-inset-bottom));text-align:ce
 }
 </style>
 </head>
-<body>
+<body class="chapters-closed">
 <div class="stage">
   <div class="side">
     <p>BIBLIA CHRISTIAN CULTURE</p>
@@ -115,7 +117,7 @@ footer{padding:30px 20px calc(128px + env(safe-area-inset-bottom));text-align:ce
     </div>
   </div>
 </div>
-<div class="more" id="moreContent" hidden>
+<div class="more" id="moreContent" hidden aria-hidden="true" style="display:none">
 <main>
   <section>
     <h2>Słuchaj Biblii online po&nbsp;polsku</h2>
@@ -203,14 +205,25 @@ fetch('/biblia-audio/data/catalog.json').then(function(r){return r.json();}).the
 var more=document.getElementById('moreContent'),chooseBtn=document.getElementById('chooseBtn'),chooseLabel=document.getElementById('chooseLabel');
 function setMore(open,scroll){
  more.hidden=!open;
+ more.classList.toggle('is-open',open);
+ more.style.display=open?'block':'none';
+ more.setAttribute('aria-hidden',open?'false':'true');
+ document.body.classList.toggle('chapters-closed',!open);
  chooseBtn.setAttribute('aria-expanded',open?'true':'false');
  chooseLabel.textContent=open?'UKRYJ ROZDZIAŁY':'WYBIERZ ROZDZIAŁ';
  if(scroll){if(open){more.scrollIntoView({behavior:'smooth',block:'start'});}else{window.scrollTo({top:0,behavior:'smooth'});}}
 }
-chooseBtn.addEventListener('click',function(){setMore(more.hidden,true);});
+chooseBtn.addEventListener('click',function(){setMore(!more.classList.contains('is-open'),true);});
 var sideChoose=document.getElementById('sideChoose');
 if(sideChoose)sideChoose.addEventListener('click',function(e){e.preventDefault();setMore(true,true);});
-if(location.hash==='#rozdzialy')setMore(true,false);
+/* Domyślnie zamknięte przy każdym otwarciu i powrocie do strony, także gdy adres zachował #rozdzialy. */
+function closeByDefault(){
+ setMore(false,false);
+ if(location.hash==='#rozdzialy'&&history.replaceState){history.replaceState(null,'',location.pathname+location.search);}
+ window.scrollTo(0,0);
+}
+closeByDefault();
+window.addEventListener('pageshow',closeByDefault);
 sync();
 })();
 /* Pasek zbiórki Fundacji jest wyłączony na tej stronie w nagłówku dokumentu. */
