@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Ankieta Sylwestrowa: Sylwester po Twojemu — Jak lubisz go spędzać? | Christian Culture</title>
-  <meta name="description" content="Którą literę wybierasz? A: w samotności, B: z Bogiem na modlitwie i Słowie, C: w kościele i uwielbieniu, D: w domowej grupie. Zagłosuj, zobacz procenty na żywo i podziel się ze znajomymi!">
+  <meta name="description" content="Którą literę wybierasz? A: w samotności, B: z Bogiem na modlitwie i Słowie, C: w kościele i uwielbieniu, D: w domowej grupie, E: nie obchodzę sylwestra. Zagłosuj, zobacz procenty i udostępnij!">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://polskieradio.cc/ankieta">
   <meta name="theme-color" content="#FFFFFF">
@@ -14,12 +14,12 @@
   <meta property="og:locale" content="pl_PL">
   <meta property="og:site_name" content="Christian Culture">
   <meta property="og:title" content="Sylwester po Twojemu — Jak lubisz go spędzać? | Ankieta CC">
-  <meta property="og:description" content="A: W samotności • B: Z Bogiem na modlitwie i Słowie • C: W kościele i uwielbieniu • D: W domowej grupie. Którą literę wybierasz?">
+  <meta property="og:description" content="A: W samotności • B: Z Bogiem na modlitwie i Słowie • C: W kościele i uwielbieniu • D: W domowej grupie • E: Nie obchodzę sylwestra. Którą literę wybierasz?">
   <meta property="og:url" content="https://polskieradio.cc/ankieta">
   <meta property="og:image" content="https://polskieradio.cc/images/ankieta-sylwester/baner-gora.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sylwester po Twojemu — Którą literę wybierasz?">
-  <meta name="twitter:description" content="Zagłosuj jednym kliknięciem (A–D), zobacz procenty i udostępnij znajomym!">
+  <meta name="twitter:description" content="Zagłosuj jednym kliknięciem (A–E), zobacz procenty i udostępnij znajomym!">
   <meta name="twitter:image" content="https://polskieradio.cc/images/ankieta-sylwester/baner-gora.jpg">
 
   <!-- Fonts -->
@@ -47,7 +47,7 @@
         "@id": "https://polskieradio.cc/ankieta#page",
         "url": "https://polskieradio.cc/ankieta",
         "name": "Ankieta Sylwestrowa: Sylwester po Twojemu — Jak lubisz go spędzać?",
-        "description": "Interaktywna ankieta Christian Culture badająca, jak chrześcijanie lubią spędzać Sylwestra (opcje A–D).",
+        "description": "Interaktywna ankieta Christian Culture badająca, jak chrześcijanie lubią spędzać Sylwestra (opcje A–E).",
         "inLanguage": "pl-PL",
         "isPartOf": { "@type": "WebSite", "name": "Christian Culture", "url": "https://polskieradio.cc/" },
         "primaryImageOfPage": "https://polskieradio.cc/images/ankieta-sylwester/baner-gora.jpg"
@@ -65,7 +65,7 @@
           {
             "@type": "Question",
             "name": "Jak mogę zagłosować w ankiecie sylwestrowej Christian Culture?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Wystarczy kliknąć jedno z czterech zdjęć: A (w samotności), B (z Bogiem na modlitwie i Słowie), C (w kościele i uwielbieniu) lub D (w domowej grupie). Wynik procentowy pojawia się od razu." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Wystarczy kliknąć jedno z pięciu zdjęć: A (w samotności), B (z Bogiem na modlitwie i Słowie), C (w kościele i uwielbieniu), D (w domowej grupie) lub E (nie obchodzę sylwestra). Wynik procentowy pojawia się od razu." }
           },
           {
             "@type": "Question",
@@ -165,6 +165,11 @@
       box-shadow: 0 14px 34px rgba(255, 106, 0, 0.16);
       outline: none;
     }
+    .poll-card.card-e {
+      grid-column: 1 / -1;
+      width: min(100%, calc(50% - 9px));
+      justify-self: center;
+    }
     .poll-card.selected {
       border-color: var(--orange);
       box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.25), 0 16px 38px rgba(255, 106, 0, 0.18);
@@ -259,6 +264,7 @@
 
     @media (max-width: 720px) {
       .poll-grid { grid-template-columns: 1fr; gap: 14px; }
+      .poll-card.card-e { width: 100%; }
       .reco-grid { grid-template-columns: 1fr; }
       .topbar-inner { padding-inline: 2px; }
       .nav-pill span { display: none; }
@@ -289,8 +295,8 @@
         <div class="stats-pill" id="statsSummary">Głosy w tej sesji: 0 • Statystyki na żywo (GA4)</div>
       </div>
 
-      <!-- 4 Clickable Photo Cards A–D -->
-      <section class="poll-grid" aria-label="Wybierz opcję od A do D">
+      <!-- 5 Clickable Photo Cards A–E -->
+      <section class="poll-grid" aria-label="Wybierz opcję od A do E">
         <button class="poll-card" type="button" data-option="A" data-label="W samotności">
           <div class="poll-photo-wrap">
             <img src="/images/ankieta-sylwester/opcja-a.jpg" alt="A. W samotności" width="1200" height="900">
@@ -344,6 +350,20 @@
               <span class="opt-pct" data-pct="D">0%</span>
             </div>
             <div class="bar-track"><div class="bar-fill" data-bar="D"></div></div>
+          </div>
+        </button>
+
+        <button class="poll-card card-e" type="button" data-option="E" data-label="Nie obchodzę sylwestra">
+          <div class="poll-photo-wrap">
+            <img src="/images/ankieta-sylwester/opcja-e.jpg" alt="E. Nie obchodzę sylwestra" width="1200" height="900">
+            <span class="selected-badge">✓ Twój wybór</span>
+          </div>
+          <div class="poll-bar-area">
+            <div class="poll-bar-head">
+              <span class="opt-code">E. Nie obchodzę sylwestra</span>
+              <span class="opt-pct" data-pct="E">0%</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" data-bar="E"></div></div>
           </div>
         </button>
       </section>
@@ -405,7 +425,8 @@
         A: 'W samotności',
         B: 'Z Bogiem na modlitwie i Słowie',
         C: 'W kościele i uwielbieniu',
-        D: 'W domowej grupie'
+        D: 'W domowej grupie',
+        E: 'Nie obchodzę sylwestra'
       };
       const RECO_BY_OPTION = {
         A: [
@@ -427,6 +448,11 @@
           { tag: 'Hit dla grup', title: 'Gra „Biblionerzy”', desc: 'Sprawdźcie swoją wiedzę biblijną razem!', href: '/biblionerzy/' },
           { tag: 'Nowość 12/12', title: 'Seria „INNE ŚWIATY”', desc: 'Porozmawiajcie o wielkim boju w Nowym Roku.', href: '/inne-swiaty' },
           { tag: 'Lokalnie', title: 'Wiadomości miast CCN', desc: 'Zobacz, co dzieje się w Twoim mieście.', href: '/news/podkowa-lesna/' }
+        ],
+        E: [
+          { tag: 'Zwykły wieczór', title: 'Biblia Christian Culture', desc: 'Codzienne Słowo — bez hałasu i fajerwerków.', href: '/biblia-christian-culture/' },
+          { tag: 'Codziennie rano', title: 'Kurs Codzienny', desc: '„Z Biblią za Pan Brat” — lekcja na każdy dzień.', href: '/akademia' },
+          { tag: 'Spokojne słuchowisko', title: 'Biblia Audio CC', desc: 'Słuchaj Pisma Świętego wtedy, kiedy chcesz.', href: '/audiobible/' }
         ]
       };
 
@@ -434,11 +460,11 @@
         try {
           const parsed = JSON.parse(localStorage.getItem(KEY) || '{}');
           return {
-            counts: Object.assign({ A: 0, B: 0, C: 0, D: 0 }, parsed.counts || {}),
+            counts: Object.assign({ A: 0, B: 0, C: 0, D: 0, E: 0 }, parsed.counts || {}),
             myVote: parsed.myVote || null
           };
         } catch (e) {
-          return { counts: { A: 0, B: 0, C: 0, D: 0 }, myVote: null };
+          return { counts: { A: 0, B: 0, C: 0, D: 0, E: 0 }, myVote: null };
         }
       }
       function saveState(st) {
@@ -451,7 +477,7 @@
         if (opt && LABELS[opt]) {
           return `Ja wybieram ${opt}: „${LABELS[opt]}”! A jak Ty spędzasz Sylwestra? Zagłosuj i zobacz procenty na żywo → ${PAGE_URL}`;
         }
-        return `Sylwester po Twojemu — jak lubisz go spędzać? A, B, C czy D? Zagłosuj jednym kliknięciem → ${PAGE_URL}`;
+        return `Sylwester po Twojemu — jak lubisz go spędzać? A, B, C, D czy E? Zagłosuj jednym kliknięciem → ${PAGE_URL}`;
       }
 
       let state = loadState();
@@ -471,7 +497,7 @@
       }
 
       function render() {
-        const total = state.counts.A + state.counts.B + state.counts.C + state.counts.D;
+        const total = (state.counts.A || 0) + (state.counts.B || 0) + (state.counts.C || 0) + (state.counts.D || 0) + (state.counts.E || 0);
         cards.forEach(card => {
           const opt = card.dataset.option;
           const cnt = state.counts[opt] || 0;
@@ -482,7 +508,7 @@
         });
         summary.textContent = state.myVote
           ? `Twój wybór: ${state.myVote}. ${LABELS[state.myVote]} • Zliczonych głosów na tym urządzeniu: ${total} • Wysłano do GA4`
-          : `Kliknij zdjęcie A–D • Zliczonych głosów na tym urządzeniu: ${total} • Statystyki na żywo (GA4)`;
+          : `Kliknij zdjęcie A–E • Zliczonych głosów na tym urządzeniu: ${total} • Statystyki na żywo (GA4)`;
         shareSub.textContent = state.myVote
           ? `Wybrałeś ${state.myVote}: „${LABELS[state.myVote]}”. Udostępnij swój wybór i sprawdź, co klikną znajomi!`
           : 'Kliknij literę powyżej, a potem wyślij ankietę znajomym i zobacz, jak spędzają Sylwestra!';
