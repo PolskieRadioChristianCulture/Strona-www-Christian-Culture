@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
   <meta charset="utf-8">
@@ -46,8 +46,7 @@
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
 
   <!-- EkoCC Edge Panel & Page Styles -->
-  <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261030_1">
-  <link rel="stylesheet" href="/biblia-audio/styles.css?v=20261203_en1">
+    <link rel="stylesheet" href="/biblia-audio/styles.css?v=20261203_en1">
   <link rel="stylesheet" href="/biblia-audio/tapeta.css?v=20261229_tapeta1">
 
   <!-- JSON-LD Structured Data -->
@@ -104,6 +103,18 @@
   .seoLinks{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px 0 8px}
   .seoLinks a{color:inherit;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:10px 18px;text-decoration:none}
   </style>
+<style>
+/* Poprawki 2026-12-29: bez nakladek, wyszukiwanie w ekranie, przyciski plywajace, odtwarzacz wyzej */
+html,body{overflow-x:hidden}
+.filters{box-sizing:border-box;max-width:100%}
+.filterItem{flex:1 1 260px;min-width:0}
+.filterSelect,.filterInput{box-sizing:border-box;width:100%;min-width:0;max-width:100%}
+.chaptersGrid{position:static}
+.libraryContainer{display:flex;flex-direction:column}
+.libraryContainer .filters{order:4}.libraryContainer #chapters{order:5}.libraryContainer .chapterPanel{order:3;margin:0 0 28px}
+body{padding-bottom:96px}
+@media(max-width:640px){.filters{padding:16px}.filterItem{flex:1 1 100%;flex-direction:column;align-items:stretch}.chaptersGrid{grid-template-columns:1fr 1fr;max-height:420px}}
+</style>
 </head>
 <body>
   <a class="skip" href="#biblioteka">Przejdź bezpośrednio do biblioteki nagrań</a>
@@ -393,11 +404,9 @@
   <div id="ccAudioToast" class="audioToast" role="alert" aria-live="assertive"></div>
 
   <!-- EkoCC Mobile Edge Panel Script -->
-  <script src="/js/cc-mobile-edge.js?v=20261119_gold3" defer></script>
-  <!-- Page Application Logic -->
+    <!-- Page Application Logic -->
   <script type="module" src="/biblia-audio/app.js?v=20261229_tapeta1"></script>
-  <script type="module" src="/components/cc-warm-welcome.js?v=20261031_1"></script>
-  <script src="/components/cc-wspieramto-modal.js?v=20261127_wt4" defer></script>
+    <script src="/components/cc-wspieramto-modal.js?v=20261127_wt4" defer></script>
 <script defer src="/components/cc-suppi-button.js?v=20261229_suppi3"></script>
 <script>
 (function(){
