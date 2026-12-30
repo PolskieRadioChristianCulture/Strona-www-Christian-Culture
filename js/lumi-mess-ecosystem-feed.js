@@ -359,11 +359,36 @@
     if (state.loading) return;
     if (state.loaded && (Date.now() - state.loadedAt < 60000)) return;
     state.loading = true;
-    fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache', credentials: 'omit' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (data) {
+    // Intencje z Biblijnych Wojowników Modlitwy (po filtrze i moderacji, D1)
+    // pojawiają się automatycznie także w panelu Tablica CC w Lumi Mess.
+    var bwmPromise = fetch('/api/biblijni-wojownicy-modlitwy', { cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !Array.isArray(d.intentions)) return [];
+        return d.intentions.filter(function (i) { return i && i.createdAt; }).map(function (i) {
+          return {
+            id: 'bwm-' + i.id,
+            cat: 'wiara',
+            badge: '🙏 Intencja',
+            title: 'Intencja · ' + (i.cat || '') + ' · ' + (i.name || 'Anonimowo'),
+            body: String(i.text || ''),
+            publishedAt: new Date(i.createdAt).toISOString(),
+            sourceUrl: 'https://polskieradio.cc/biblijni-wojownicy-modlitwy',
+            share: 'https://polskieradio.cc/Tablica#bwm-' + i.id,
+            cta: { label: 'Modlę się →', href: 'https://polskieradio.cc/biblijni-wojownicy-modlitwy' }
+          };
+        });
+      })
+      .catch(function () { return []; });
+    Promise.all([
+      fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache', credentials: 'omit' })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+      bwmPromise
+    ])
+      .then(function (both) {
+        var data = both[0], bwmItems = both[1] || [];
         var raw = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : []);
-        state.items = filterItems(raw);
+        state.items = filterItems(bwmItems.concat(raw));
         state.loaded = true;
         state.loadedAt = Date.now();
         state.loading = false;

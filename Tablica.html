@@ -1120,6 +1120,47 @@ window.__ccTablicaFeedMeta = { source: 'fallback', count: POSTS.length };
     });
 })();
 
+
+/* Intencje z Biblijnych Wojowników Modlitwy (po filtrze i moderacji, D1)
+   pojawiają się automatycznie na Tablicy jako wpisy modlitewne, bez danych wrażliwych. */
+(function loadBwmTablicaIntentions(){
+  if(typeof fetch !== 'function') return;
+  function merge(){
+    fetch('/api/biblijni-wojownicy-modlitwy', { cache: 'no-store' })
+      .then(function(res){ return res && res.ok ? res.json() : null; })
+      .then(function(data){
+        if(!data || !Array.isArray(data.intentions)) return;
+        var items = data.intentions.filter(function(i){ return i && i.createdAt; }).map(function(i){
+          return {
+            id: 'bwm-' + i.id,
+            author: 'Biblijni Wojownicy Modlitwy',
+            meta: 'Intencja · ' + (i.cat || '') + ' · ' + (i.name || 'Anonimowo'),
+            cat: 'wiara',
+            body: '🙏 ' + String(i.text || '') + '\n\nModlimy się za tę intencję. Dołącz do wojowników modlitwy albo wpisz własną intencję.',
+            publishedAt: new Date(i.createdAt).toISOString(),
+            share: 'https://polskieradio.cc/Tablica#bwm-' + i.id,
+            sourceUrl: 'https://polskieradio.cc/biblijni-wojownicy-modlitwy',
+            cta: { label: 'Modlę się — Biblijni Wojownicy Modlitwy', href: 'https://polskieradio.cc/biblijni-wojownicy-modlitwy' },
+            amenCount: Number(i.accepted) || 0
+          };
+        });
+        if(!items.length) return;
+        var known = {};
+        POSTS.forEach(function(p){ known[p.id] = true; });
+        var fresh = items.filter(function(p){ return !known[p.id]; });
+        if(!fresh.length) return;
+        POSTS = orderTablicaItems(fresh.concat(POSTS));
+        postsEl.innerHTML = POSTS.map(postHTML).join('');
+        if(window.positionSupport) positionSupport();
+        if(typeof renderStories === 'function') renderStories(POSTS);
+        if(typeof applyFilter === 'function') applyFilter();
+      })
+      .catch(function(){});
+  }
+  merge();
+  setInterval(merge, 60000);
+})();
+
 /* filtry + wyszukiwarka */
 var activeFilter = 'wszystko', query = '', visibleLimit = 10;
 var countEl = document.getElementById('feedCount'), emptyEl = document.getElementById('empty');
