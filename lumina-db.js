@@ -11,7 +11,10 @@ import {
     signInWithPopup, 
     signInWithRedirect,
     getRedirectResult,
-    GoogleAuthProvider, 
+    GoogleAuthProvider,
+    FacebookAuthProvider,
+    linkWithPopup,
+    fetchSignInMethodsForEmail,
     signInWithEmailAndPassword, 
     createUserWithEmailAndPassword, 
     signOut, 
@@ -285,6 +288,73 @@ const googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({
     prompt: 'select_account'
 });
+
+// ── Facebook Login (2026-12-30) ─────────────────────────────────────────────
+// Sekret aplikacji Meta NIE trafia do kodu ani repozytorium: wpisuje go wyłącznie
+// administrator w panelach Meta i Firebase (Authentication → Sign-in method →
+// Facebook). Tutaj prosimy tylko o public_profile i opcjonalny e-mail.
+export function createFacebookProvider() {
+    const provider = new FacebookAuthProvider();
+    provider.addScope('public_profile');
+    provider.addScope('email');
+    provider.setCustomParameters({ display: 'popup' });
+    return provider;
+}
+export function luminaAuthProviderIds(user) {
+    return ((user && user.providerData) || []).map(p => p && p.providerId).filter(Boolean);
+}
+export function isFacebookAuthUser(user) {
+    return luminaAuthProviderIds(user).includes('facebook.com');
+}
+// Nowy profil z Facebooka: imię i zdjęcie są tylko propozycją w kreatorze,
+// profil startuje jako prywatny (patrz syncUserAuthProfile i onAuthStateChanged).
+function isFacebookProposalUser(user) {
+    return isFacebookAuthUser(user) && !detectLuminaOfficialIdentity(user);
+}
+export function facebookAuthErrorMessage(err) {
+    const code = (err && err.code) || '';
+    if (err && err.luminaUserMessage) return err.luminaUserMessage;
+    switch (code) {
+        case 'auth/operation-not-allowed':
+            return 'Logowanie przez Facebooka nie jest jeszcze włączone w LUMINA. Zaloguj się przez Google albo e-mail — Facebook dołączymy po włączeniu go w panelu Firebase.';
+        case 'auth/account-exists-with-different-credential':
+            return 'Konto z tym adresem e-mail już istnieje w LUMINA, ale z inną metodą logowania. Zaloguj się najpierw tak jak dotychczas (Google albo e-mail), a Facebooka połączysz z kontem później.';
+        case 'auth/credential-already-in-use':
+            return 'To konto Facebooka jest już połączone z innym kontem LUMINA. Zaloguj się bezpośrednio przez Facebooka albo użyj innego konta.';
+        case 'auth/provider-already-linked':
+            return 'Facebook jest już połączony z Twoim kontem LUMINA.';
+        case 'auth/popup-closed-by-user':
+        case 'auth/cancelled-popup-request':
+            return 'Okno logowania Facebooka zostało zamknięte. Spróbuj ponownie.';
+        case 'auth/popup-blocked':
+            return 'Przeglądarka zablokowała okno logowania. Zezwól na wyskakujące okienka albo zaloguj się przez Google lub e-mail.';
+        case 'auth/unauthorized-domain':
+            return 'Ta domena nie jest jeszcze dopuszczona do logowania w Firebase. Zaloguj się przez Google albo e-mail.';
+        case 'auth/network-request-failed':
+            return 'Błąd połączenia. Sprawdź internet i spróbuj ponownie.';
+        case 'auth/user-disabled':
+            return 'To konto zostało wyłączone. Skontaktuj się z administracją LUMINA.';
+        case 'auth/too-many-requests':
+            return 'Zbyt wiele prób logowania. Odczekaj chwilę i spróbuj ponownie.';
+        default:
+            return 'Nie udało się zalogować przez Facebooka. Spróbuj ponownie albo zaloguj się przez Google lub e-mail.';
+    }
+}
+async function enrichFacebookConflict(err, activeAuth) {
+    if (err && err.code === 'auth/account-exists-with-different-credential') {
+        const email = err.customData && err.customData.email;
+        if (email && activeAuth) {
+            try {
+                const methods = await fetchSignInMethodsForEmail(activeAuth, email);
+                if (methods && methods.length) {
+                    const names = methods.map(m => m === 'google.com' ? 'Google' : (m === 'password' ? 'e-mail i hasło' : m)).join(', ');
+                    err.luminaUserMessage = 'Konto z tym adresem e-mail już istnieje w LUMINA (metoda: ' + names + '). Zaloguj się najpierw tą metodą, a Facebooka połączysz z kontem później.';
+                }
+            } catch (_) {}
+        }
+    }
+    return err;
+}
 
 try {
     app = !getApps().length ? initializeApp(LUMINA_FIREBASE_CONFIG) : getApp();
@@ -663,8 +733,9 @@ if (auth) {
     try {
         getRedirectResult(auth).then(async (result) => {
             if (result && result.user) {
-                console.log('Lumina Google Redirect Auth Success:', result.user.displayName);
-                if (typeof window !== 'undefined' && window.ccTrack) window.ccTrack('login', { method: 'google_redirect' });
+                const redirectMethod = isFacebookAuthUser(result.user) ? 'facebook_redirect' : 'google_redirect';
+                console.log('Lumina Redirect Auth Success:', redirectMethod);
+                if (typeof window !== 'undefined' && window.ccTrack) window.ccTrack('login', { method: redirectMethod });
                 await syncUserAuthProfile(result.user, db);
                 const redirectTarget = sessionStorage.getItem('cc_auth_redirect_target');
                 if (redirectTarget && redirectTarget !== window.location.href) {
@@ -836,22 +907,24 @@ if (auth) {
                     const isWioletta = detectLuminaOfficialIdentity(user) === 'wioletta';
         const isMarek = detectLuminaOfficialIdentity(user) === 'marek' || (user.email && user.email.toLowerCase() === 'marusjakubowski@gmail.com');
                     
+                    const isFacebookProposal = isFacebookProposalUser(user);
                     let cleanSlug;
                     if (isRadioCC) cleanSlug = 'radiocc';
                     else if (isCezary) cleanSlug = 'cezaryrgowski';
                     else if (isWioletta) cleanSlug = 'wiolettarogowska';
         else if (isMarek) cleanSlug = 'marekjakubowski';
+                    else if (isFacebookProposal) cleanSlug = 'u_user_' + user.uid.substring(0, 6).toLowerCase();
                     else cleanSlug = 'u_' + (user.displayName || 'user').toLowerCase().replace(/[^a-z0-9]/g, '') + '_' + Math.floor(Math.random() * 8999 + 1000);
                     
                     const isLetterAvatar = !user.photoURL || user.photoURL.includes('googleusercontent.com/a/');
-                    const userAvatar = (isCezary ? 'avatar_cezary_official.jpg' : (isWioletta ? 'avatar_wioletta_official.jpg' : (isLetterAvatar ? 'lumina_icon.jpg' : user.photoURL)));
-                    const hasRealFace = (isCezary || isWioletta || isRadioCC) ? true : (!isLetterAvatar);
+                    const userAvatar = isFacebookProposal ? 'lumina_icon.jpg' : (isCezary ? 'avatar_cezary_official.jpg' : (isWioletta ? 'avatar_wioletta_official.jpg' : (isLetterAvatar ? 'lumina_icon.jpg' : user.photoURL)));
+                    const hasRealFace = isFacebookProposal ? false : ((isCezary || isWioletta || isRadioCC) ? true : (!isLetterAvatar));
                     const isProfileDone = Boolean(isCezary || isWioletta || isRadioCC);
                     
                     currentProfileState = {
                         uid: user.uid,
                         slug: cleanSlug,
-                        name: isMarek ? 'Marek Jakubowski' : (user.displayName || (isRadioCC ? 'Christian Culture' : (isCezary ? 'Cezary Rogowski' : (isWioletta ? 'Wioletta Rogowska' : 'Użytkownik LUMINA')))),
+                        name: isFacebookProposal ? 'Użytkownik LUMINA' : (isMarek ? 'Marek Jakubowski' : (user.displayName || (isRadioCC ? 'Christian Culture' : (isCezary ? 'Cezary Rogowski' : (isWioletta ? 'Wioletta Rogowska' : 'Użytkownik LUMINA'))))),
                         // 🛡️ e-mail NIE trafia do publicznego profilu (RODO) — jest w Firebase Auth
                         avatar: userAvatar,
                         age: isRadioCC ? 0 : (isCezary ? 51 : (isWioletta ? 50 : null)),
@@ -861,17 +934,19 @@ if (auth) {
                         needsProfileCompletion: !isProfileDone,
                         city: isRadioCC ? 'Polska' : ((isCezary || isWioletta) ? 'Ostrowiec Świętokrzyski, Polska' : ''),
                         status: isRadioCC ? 'Oficjalne Konto' : (isCezary ? 'Żonaty' : (isWioletta ? 'Mężatka' : '')),
-                        job: isRadioCC ? 'Misja & Radio Christian Culture' : (isCezary ? 'Założyciel Christian Culture' : (isWioletta ? 'Współzałożycielka Christian Culture' : '')),
+                        job: isFacebookProposal ? '' : (isRadioCC ? 'Misja & Radio Christian Culture' : (isCezary ? 'Założyciel Christian Culture' : (isWioletta ? 'Współzałożycielka Christian Culture' : ''))),
                         isMissionAccount: isRadioCC || false,
                         church: isRadioCC ? 'Christian Culture' : '',
                         denom: !(isCezary || isWioletta || isRadioCC) ? '' : 'Rzymskokatolickie',
                         verse: isRadioCC ? '„Idźcie na cały świat i głoście Ewangelię wszelkiemu stworzeniu!”' : (isCezary ? '„Ja i mój dom służyć będziemy Panu.”' : '„Wszystko mogę w Tym, który mnie umacnia”'),
                         verseRef: isRadioCC ? '— Ewangelia wg św. Marka 16, 15' : (isCezary ? '— Księga Jozuego 24, 15' : 'Flp 4, 13'),
-                        bio: isRadioCC ? 'Oficjalny profil Misji i Radia Christian Culture w portalu LUMINA. Budujemy Królestwo Boże poprzez muzykę chwały, Słowo Boże i wartościowe relacje.' : (isCezary ? 'Założyciel Christian Culture. Razem z żoną Wiolettą służymy Panu.' : 'Szczęść Boże! Cieszę się, że dołączam do społeczności LUMINA. Szukam wartościowej relacji opartej na wierze, zaufaniu i wzajemnym szacunku w Chrystusie.'),
+                        bio: isFacebookProposal ? '' : (isRadioCC ? 'Oficjalny profil Misji i Radia Christian Culture w portalu LUMINA. Budujemy Królestwo Boże poprzez muzykę chwały, Słowo Boże i wartościowe relacje.' : (isCezary ? 'Założyciel Christian Culture. Razem z żoną Wiolettą służymy Panu.' : 'Szczęść Boże! Cieszę się, że dołączam do społeczności LUMINA. Szukam wartościowej relacji opartej na wierze, zaufaniu i wzajemnym szacunku w Chrystusie.')),
                         tags: isRadioCC ? ['Christian Culture', 'Radio CC', 'Misja', 'Ewangelizacja', 'Muzyka Chwały'] : [],
-                        photos: (typeof isLuminaRealPersonPhoto === 'function' && isLuminaRealPersonPhoto(userAvatar, cleanSlug)) ? [userAvatar] : [],
+                        photos: (!isFacebookProposal && typeof isLuminaRealPersonPhoto === 'function' && isLuminaRealPersonPhoto(userAvatar, cleanSlug)) ? [userAvatar] : [],
                         posts: [],
-                        visibility: 'public',
+                        visibility: isFacebookProposal ? 'private' : 'public',
+                        profileSource: isFacebookProposal ? 'facebook-login' : 'auth',
+                        authProposalPending: isFacebookProposal,
                         createdAt: serverTimestamp(),
                         updatedAt: serverTimestamp()
                     };
@@ -882,7 +957,7 @@ if (auth) {
                         try {
                             await setDoc(doc(db, 'lumina_profiles', user.uid), currentProfileState, { merge: true });
                             if (!isCurrentAuthEvent()) return;
-                            if (cleanSlug && cleanSlug !== user.uid && !LUMINA_RESERVED_PROFILE_SLUGS.includes(cleanSlug)) {
+                            if (!isFacebookProposal && cleanSlug && cleanSlug !== user.uid && !LUMINA_RESERVED_PROFILE_SLUGS.includes(cleanSlug)) {
                                 await setDoc(doc(db, 'lumina_profiles', cleanSlug), currentProfileState, { merge: true });
                                 if (!isCurrentAuthEvent()) return;
                             }
@@ -1038,6 +1113,8 @@ export async function postWelcomeMessageForNewUser(user, profile, activeDb = db)
         }
     } catch(e) {}
 
+    // Profil prywatny (np. świeży z Facebooka, przed uzupełnieniem) nie dostaje publicznego powitania
+    if (profile.visibility === 'private' || profile.authProposalPending) return;
     // Pomijaj konta administratorskie/misyjne przy automatycznym witaniu
     if (profile.isMissionAccount || profile.slug === 'radiocc' || profile.slug === 'cezaryrgowski' || profile.slug === 'wiolettarogowska') {
         try { if (typeof localStorage !== 'undefined') localStorage.setItem(welcomeFlagKey, '1'); } catch(e) {}
@@ -1165,23 +1242,25 @@ export async function syncUserAuthProfile(user, activeDb = db) {
         const isWioletta = detectLuminaOfficialIdentity(user) === 'wioletta';
         const isMarek = detectLuminaOfficialIdentity(user) === 'marek' || (user.email && user.email.toLowerCase() === 'marusjakubowski@gmail.com');
         
+        const isFacebookProposal = isFacebookProposalUser(user);
         let cleanSlug;
         if (isRadioCC) cleanSlug = 'radiocc';
         else if (isCezary) cleanSlug = 'cezaryrgowski';
         else if (isWioletta) cleanSlug = 'wiolettarogowska';
         else if (isMarek) cleanSlug = 'marekjakubowski';
+        else if (isFacebookProposal) cleanSlug = 'u_user_' + user.uid.substring(0, 6).toLowerCase();
         else cleanSlug = 'u_' + (user.displayName || 'user').toLowerCase().replace(/[^a-z0-9]/g, '') + '_' + user.uid.substring(0, 4).toLowerCase();
         
-        const isMission = isRadioCC || (user.displayName && user.displayName.toLowerCase().includes('lumina')) || (cleanSlug.includes('lumina') && !cleanSlug.startsWith('u_'));
+        const isMission = !isFacebookProposal && (isRadioCC || (user.displayName && user.displayName.toLowerCase().includes('lumina')) || (cleanSlug.includes('lumina') && !cleanSlug.startsWith('u_')));
         const isLetterAvatar = !user.photoURL || user.photoURL.includes('googleusercontent.com/a/');
-        const userAvatar = isMarek ? 'avatar_marek_jakubowski.jpg' : ((isLetterAvatar ? null : user.photoURL) || (isCezary ? 'avatar_cezary_official.jpg' : (isWioletta ? 'avatar_wioletta_official.jpg' : (isRadioCC ? 'logo_radio_cc.jpg' : 'lumina_icon.jpg'))));
-        const hasRealFace = isCezary || isWioletta || isMarek || (!isLetterAvatar && typeof isLuminaRealPhoto === 'function' && isLuminaRealPhoto(userAvatar));
+        const userAvatar = isFacebookProposal ? 'lumina_icon.jpg' : (isMarek ? 'avatar_marek_jakubowski.jpg' : ((isLetterAvatar ? null : user.photoURL) || (isCezary ? 'avatar_cezary_official.jpg' : (isWioletta ? 'avatar_wioletta_official.jpg' : (isRadioCC ? 'logo_radio_cc.jpg' : 'lumina_icon.jpg')))));
+        const hasRealFace = !isFacebookProposal && (isCezary || isWioletta || isMarek || (!isLetterAvatar && typeof isLuminaRealPhoto === 'function' && isLuminaRealPhoto(userAvatar)));
         const isProfileDone = hasRealFace && (isCezary || isWioletta || isMarek);
         
         existingProfile = {
             uid: user.uid,
             slug: cleanSlug,
-            name: isMarek ? 'Marek Jakubowski' : (user.displayName || (isRadioCC ? 'Christian Culture' : (isCezary ? 'Cezary Rogowski' : (isWioletta ? 'Wioletta Rogowska' : 'Użytkownik LUMINA')))),
+            name: isFacebookProposal ? 'Użytkownik LUMINA' : (isMarek ? 'Marek Jakubowski' : (user.displayName || (isRadioCC ? 'Christian Culture' : (isCezary ? 'Cezary Rogowski' : (isWioletta ? 'Wioletta Rogowska' : 'Użytkownik LUMINA'))))),
             // 🛡️ e-mail NIE trafia do publicznego profilu (RODO) — jest w Firebase Auth
             age: (isRadioCC || isMission) ? null : (isCezary ? 51 : (isWioletta ? 50 : null)),
             city: isRadioCC ? 'Polska' : ((isCezary || isWioletta) ? 'Ostrowiec Świętokrzyski, Polska' : ''),
@@ -1189,7 +1268,7 @@ export async function syncUserAuthProfile(user, activeDb = db) {
             lookingFor: isWioletta ? 'mezczyzna' : (isCezary ? 'kobieta' : ''),
             denom: !(isCezary || isWioletta || isRadioCC) ? '' : 'Rzymskokatolickie',
             church: isRadioCC ? 'Christian Culture' : '',
-            job: isRadioCC ? 'Misja & Radio Christian Culture' : (isCezary ? 'Założyciel Christian Culture' : (isWioletta ? 'Współzałożycielka Christian Culture' : 'Społeczność LUMINA ✨')),
+            job: isFacebookProposal ? '' : (isRadioCC ? 'Misja & Radio Christian Culture' : (isCezary ? 'Założyciel Christian Culture' : (isWioletta ? 'Współzałożycielka Christian Culture' : 'Społeczność LUMINA ✨'))),
             status: isRadioCC ? 'Oficjalne Konto' : (isCezary ? 'Żonaty' : (isWioletta ? 'Mężatka' : '')),
             isMissionAccount: isRadioCC || isMission || false,
             hasRealPhoto: hasRealFace,
@@ -1198,13 +1277,15 @@ export async function syncUserAuthProfile(user, activeDb = db) {
             needsProfileCompletion: !isProfileDone && !isRadioCC && !isMission,
             verse: isRadioCC ? '„Idźcie na cały świat i głoście Ewangelię wszelkiemu stworzeniu!”' : (isCezary ? '„Ja i mój dom służyć będziemy Panu.”' : '„Wszystko mogę w Tym, który mnie umacnia”'),
             verseRef: isRadioCC ? '— Ewangelia wg św. Marka 16, 15' : (isCezary ? '— Księga Jozuego 24, 15' : 'Flp 4, 13'),
-            bio: isRadioCC ? 'Oficjalny profil Misji i Radia Christian Culture w portalu LUMINA. Budujemy Królestwo Boże poprzez muzykę chwały, Słowo Boże i wartościowe relacje.' : (isCezary ? 'Moja relacja z Bogiem to fundament każdego dnia. Razem z moją ukochaną żoną Wiolettą tworzymy i rozwijamy misję Christian Culture oraz Radio Christian Culture.' : (isWioletta ? 'Współtworzę z moim mężem Cezarym dzieło Christian Culture i Radio CC. Moje serce bije dla budowania silnej rodziny zakorzenionej w Bogu.' : 'Szczęść Boże! Cieszę się, że dołączam do społeczności LUMINA. Szukam wartościowej relacji opartej na wierze, zaufaniu i wzajemnym szacunku w Chrystusie.')),
+            bio: isFacebookProposal ? '' : (isRadioCC ? 'Oficjalny profil Misji i Radia Christian Culture w portalu LUMINA. Budujemy Królestwo Boże poprzez muzykę chwały, Słowo Boże i wartościowe relacje.' : (isCezary ? 'Moja relacja z Bogiem to fundament każdego dnia. Razem z moją ukochaną żoną Wiolettą tworzymy i rozwijamy misję Christian Culture oraz Radio Christian Culture.' : (isWioletta ? 'Współtworzę z moim mężem Cezarym dzieło Christian Culture i Radio CC. Moje serce bije dla budowania silnej rodziny zakorzenionej w Bogu.' : 'Szczęść Boże! Cieszę się, że dołączam do społeczności LUMINA. Szukam wartościowej relacji opartej na wierze, zaufaniu i wzajemnym szacunku w Chrystusie.'))),
             avatar: userAvatar,
             cover: 'lumina_default_cover.jpg',
             coverPosY: '50%',
-            visibility: 'public',
+            visibility: isFacebookProposal ? 'private' : 'public',
+            profileSource: isFacebookProposal ? 'facebook-login' : 'auth',
+            authProposalPending: isFacebookProposal,
             tags: isRadioCC ? ['Christian Culture', 'Radio CC', 'Misja', 'Ewangelizacja', 'Muzyka Chwały'] : [],
-            photos: (typeof isLuminaRealPersonPhoto === 'function' && isLuminaRealPersonPhoto(userAvatar, cleanSlug)) ? [userAvatar] : [],
+            photos: (!isFacebookProposal && typeof isLuminaRealPersonPhoto === 'function' && isLuminaRealPersonPhoto(userAvatar, cleanSlug)) ? [userAvatar] : [],
             posts: [],
             createdAt: serverTimestamp(),
             updatedAt: serverTimestamp()
@@ -1301,6 +1382,67 @@ export async function loginWithGoogle() {
         console.error('Lumina Google Auth error:', err);
         throw err;
     }
+}
+
+export async function loginWithFacebook() {
+    let activeAuth = auth;
+    let activeDb = db;
+    if (!activeAuth || !activeDb) {
+        const ready = await ensureDbReady();
+        activeAuth = ready.auth;
+        activeDb = ready.db;
+    }
+    if (!activeAuth) {
+        throw new Error('Nie udało się połączyć z usługą Firebase Auth. Odśwież stronę.');
+    }
+    let result = null;
+    try {
+        result = await signInWithPopup(activeAuth, createFacebookProvider());
+    } catch (popupErr) {
+        console.warn('Facebook Auth popup notice:', popupErr.code);
+        if (popupErr.code === 'auth/popup-closed-by-user' || popupErr.code === 'auth/cancelled-popup-request') {
+            return null;
+        }
+        if (popupErr.code === 'auth/popup-blocked') {
+            try {
+                sessionStorage.setItem('cc_auth_redirect_target', window.location.href);
+                await signInWithRedirect(activeAuth, createFacebookProvider());
+                return { isRedirecting: true };
+            } catch (redErr) {
+                throw await enrichFacebookConflict(redErr, activeAuth);
+            }
+        }
+        throw await enrichFacebookConflict(popupErr, activeAuth);
+    }
+    if (!result || !result.user) return null;
+    if (typeof window !== 'undefined' && window.ccTrack) window.ccTrack('login', { method: 'facebook' });
+    return await syncUserAuthProfile(result.user, activeDb);
+}
+
+// Łączenie Facebooka z już zalogowanym kontem (np. Google/e-mail).
+// Nie nadpisuje danych profilu — imię i zdjęcie z Facebooka pozostają propozycją.
+export async function linkFacebookAccount() {
+    let activeAuth = auth;
+    if (!activeAuth) {
+        const ready = await ensureDbReady();
+        activeAuth = ready.auth;
+    }
+    const user = activeAuth && activeAuth.currentUser;
+    if (!user) throw new Error('Zaloguj się najpierw do LUMINA, aby połączyć Facebooka z kontem.');
+    if (isFacebookAuthUser(user)) {
+        return { alreadyLinked: true, providers: luminaAuthProviderIds(user) };
+    }
+    try {
+        const result = await linkWithPopup(user, createFacebookProvider());
+        return { alreadyLinked: false, providers: luminaAuthProviderIds(result.user) };
+    } catch (err) {
+        if (err && err.code === 'auth/popup-closed-by-user') return null;
+        throw await enrichFacebookConflict(err, activeAuth);
+    }
+}
+export function getLinkedAuthProviders() {
+    const user = auth && auth.currentUser;
+    return user ? luminaAuthProviderIds(user) : [];
 }
 
 export async function registerWithEmail(email, password, basicData) {
@@ -1438,6 +1580,9 @@ export async function logoutUser() {
 // Global window exposure for Christian Culture unified Google Auth ecosystem
 window.logoutUser = logoutUser;
 window.loginWithGoogle = loginWithGoogle;
+window.loginWithFacebook = loginWithFacebook;
+window.linkFacebookAccount = linkFacebookAccount;
+window.facebookAuthErrorMessage = facebookAuthErrorMessage;
 window.syncUserAuthProfile = syncUserAuthProfile;
 window.loginWithEmail = loginWithEmail;
 window.registerWithEmail = registerWithEmail;
@@ -1450,6 +1595,11 @@ window.postWelcomeMessageForNewUser = postWelcomeMessageForNewUser;
 
 window.LuminaDB = window.LuminaDB || {};
 window.LuminaDB.loginWithGoogle = loginWithGoogle;
+window.LuminaDB.loginWithFacebook = loginWithFacebook;
+window.LuminaDB.linkFacebookAccount = linkFacebookAccount;
+window.LuminaDB.getLinkedAuthProviders = getLinkedAuthProviders;
+window.LuminaDB.facebookAuthErrorMessage = facebookAuthErrorMessage;
+window.LuminaDB.isFacebookAuthUser = isFacebookAuthUser;
 window.LuminaDB.syncUserAuthProfile = syncUserAuthProfile;
 window.LuminaDB.postWelcomeMessageForNewUser = postWelcomeMessageForNewUser;
 window.LuminaDB.logoutUser = logoutUser;
@@ -5804,6 +5954,11 @@ window.LuminaDB = Object.assign(window.LuminaDB || {}, {
     loadFeedPostsPage,
     ensureDbReady,
     loginWithGoogle,
+    loginWithFacebook,
+    linkFacebookAccount,
+    getLinkedAuthProviders,
+    facebookAuthErrorMessage,
+    isFacebookAuthUser,
     registerWithEmail,
     registerUser,
     postWelcomeMessageForNewUser,
@@ -5892,12 +6047,18 @@ export default window.LuminaDB;
 
 // Global window direct access
 window.loginWithGoogle = loginWithGoogle;
+window.loginWithFacebook = loginWithFacebook;
+window.linkFacebookAccount = linkFacebookAccount;
 window.luminaAuth = auth;
 window.luminaDb = db;
 window.firebaseAuth = auth;
 window.firebaseDb = db;
 window.LuminaDB = window.LuminaDB || {};
 window.LuminaDB.loginWithGoogle = loginWithGoogle;
+window.LuminaDB.loginWithFacebook = loginWithFacebook;
+window.LuminaDB.linkFacebookAccount = linkFacebookAccount;
+window.LuminaDB.getLinkedAuthProviders = getLinkedAuthProviders;
+window.LuminaDB.facebookAuthErrorMessage = facebookAuthErrorMessage;
 window.LuminaDB.isUserAuthenticated = isUserAuthenticated;
 window.LuminaDB.openLoginToFollowModal = openLoginToFollowModal;
 window.LuminaDB.toggleFollow = toggleFollow;
@@ -7813,10 +7974,20 @@ export async function completeOwnLuminaProfile(fields) {
     const state = getLuminaProfileCompletion(merged);
     clean.profileCompleted = state.complete;
     clean.needsProfileCompletion = !state.complete;
+    // Profil z Facebooka startował jako prywatny; ukończenie kreatora = zgoda na pokazanie w społeczności.
+    if (state.complete && currentProfileState && currentProfileState.authProposalPending && currentProfileState.visibility === 'private') {
+        clean.visibility = 'public';
+        clean.authProposalPending = false;
+    }
     clean.uid = user.uid;
     if (!currentProfileState || !currentProfileState.slug) clean.slug = slug;
     clean.updatedAt = serverTimestamp();
     await setDoc(doc(db, 'lumina_profiles', user.uid), clean, { merge: true });
+    // Po upublicznieniu profilu z Facebooka utwórz też dokument pod slugiem (jak przy Google),
+    // żeby adres profilu działał. Błąd tego zapisu nie cofa zapisu głównego.
+    if (clean.visibility === 'public' && slug && slug !== user.uid) {
+        try { await setDoc(doc(db, 'lumina_profiles', slug), Object.assign({}, merged, clean), { merge: true }); } catch(e) {}
+    }
     currentProfileState = Object.assign(currentProfileState || {}, clean, { updatedAt: new Date().toISOString(), avatarUpdatedAt: new Date().toISOString() });
     try {
         const safe = JSON.stringify(currentProfileState);

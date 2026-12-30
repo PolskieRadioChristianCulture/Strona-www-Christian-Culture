@@ -163,6 +163,10 @@
             '</div><p class="sr-only-lob">Krok ' + n + ' z 3</p>';
     }
 
+    function isFacebookUser(user) {
+        return !!user && Array.isArray(user.providerData) && user.providerData.some(function (p) { return p && p.providerId === 'facebook.com'; });
+    }
+
     function render(user, profile) {
         var L = db();
         var miss = L.getLuminaProfileCompletion(profile).missing;
@@ -186,7 +190,8 @@
                 '<h2 class="lob-title" id="lobTitle">Kilka słów o Tobie</h2>' +
                 '<div class="lob-error" role="alert" id="lobErr"></div>' +
                 '<div class="lob-field"><label for="lobName">Imię i nazwisko <span class="req">*</span></label><p class="lob-hint">Gość widzi tylko imię.</p>' +
-                '<input id="lobName" autocomplete="name" maxlength="60" required value="' + esc(name) + '"></div>' +
+                '<input id="lobName" autocomplete="name" maxlength="60" required value="' + esc(name) + '">' +
+                (isFacebookUser(user) ? '<p class="lob-hint">Imię z Facebooka jest tylko propozycją — możesz je zmienić. Nic nie pokażemy społeczności bez Twojego zapisu.</p>' : '') + '</div>' +
                 '<div class="lob-field"><label for="lobCity">Miejscowość <span class="req">*</span></label><p class="lob-hint">Gość widzi tylko region.</p>' +
                 '<input id="lobCity" autocomplete="address-level2" maxlength="80" required placeholder="np. Kraków" value="' + esc(profile.city || '') + '"></div>' +
                 '<div class="lob-row">' +
@@ -218,7 +223,9 @@
                 '<div class="lob-photo-btns">' +
                 '<button type="button" class="lob-btn lob-btn-gold" data-act="camera">📷 Zrób zdjęcie</button>' +
                 '<button type="button" class="lob-btn lob-btn-ghost" data-act="gallery">🖼️ Wybierz z galerii</button>' +
+                ((isFacebookUser(user) && user.photoURL && !state.photo) ? '<button type="button" class="lob-btn lob-btn-ghost" data-act="fbphoto">Użyj zdjęcia z Facebooka (propozycja)</button>' : '') +
                 '</div>' +
+                ((isFacebookUser(user) && user.photoURL && !state.photo) ? '<p class="lob-note">Zdjęcie z Facebooka zapiszemy tylko, jeśli sam je wybierzesz i klikniesz „Zapisz profil”.</p>' : '') +
                 '<input type="file" id="lobCam" accept="image/*" capture="user" hidden>' +
                 '<input type="file" id="lobGal" accept="image/jpeg,image/png,image/webp,image/heic" hidden>' +
                 '</div>' +
@@ -326,6 +333,7 @@
             if (act === 'profile') return goToOwnProfile();
             if (act === 'next') { state.step = 2; return render(user, profile); }
             if (act === 'back') { state.step = Math.max(1, state.step - 1); return render(user, profile); }
+            if (act === 'fbphoto') { if (user.photoURL) { state.photo = user.photoURL; render(user, profile); } return; }
             if (act === 'camera') return $('#lobCam').click();
             if (act === 'gallery') return $('#lobGal').click();
             if (act === 'saveData') {
