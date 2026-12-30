@@ -289,7 +289,9 @@ export function buildV7EpisodesInventory() {
     '17_1-16': 'Świętość Krwi, Ofiary Przed Namiotem i Przebłaganie za Duszę',
     '18_1-30': 'Świętość Życia, Czystość Rodziny i Przestroga Przed Obyczajami Narodów',
     '19_1-37': 'Świętość w Codzienności, Sprawiedliwość Społeczna i Miłość Bliźniego',
-    '20_1-27': 'Świętość Narodu, Sąd nad Bałwochwalstwem i Oddzielenie dla PANA'
+    '20_1-27': 'Świętość Narodu, Sąd nad Bałwochwalstwem i Oddzielenie dla PANA',
+    '21_1-24': 'Świętość Kapłanów PANA, Godność Służby i Czystość Świątyni',
+    '22_1-33': 'Świętość Ofiar, Czystość Rzeczy Poświęconych i Chwała Imienia PANA'
   };
 
   const items = [];
