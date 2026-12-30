@@ -42,6 +42,7 @@ h1{font-size:clamp(2rem,6vw,4.2rem);line-height:1.05;margin:0 auto 14px;max-widt
 .label{font-family:system-ui,sans-serif;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
 button,a.btn{font-family:system-ui,sans-serif;cursor:pointer;border-radius:999px;min-height:54px;padding:14px 24px;font-size:1rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px}
 .primary{background:#f5f2ea;color:#000;border:1px solid #f5f2ea}
+.primary[aria-pressed="true"]{background:rgba(212,175,55,.16);color:var(--gold);border-color:var(--gold)}
 .ghost{background:transparent;color:var(--text);border:1px solid #555}
 .sos{background:var(--red);color:#fff;border:1px solid #ff4059;box-shadow:0 0 0 0 rgba(200,16,46,.55);animation:pulse 2.2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 18px rgba(200,16,46,0)}100%{box-shadow:0 0 0 0 rgba(200,16,46,0)}}
@@ -87,7 +88,7 @@ footer{color:var(--muted);font-family:system-ui,sans-serif;line-height:1.7;borde
   <p class="lead">Dołącz do&nbsp;wojowników, którzy każdego dnia stają w&nbsp;modlitwie za&nbsp;innych. Wpisz intencję, wesprzyj kogoś modlitwą i&nbsp;pamiętaj: Bóg Cię kocha. Nie&nbsp;jesteś sam.</p>
 
   <div class="actions">
-    <button class="primary" id="joinBtn" type="button">Dołączam do&nbsp;wojowników</button>
+    <button class="primary" id="joinBtn" type="button" aria-pressed="false">Dołączam do&nbsp;wojowników</button>
     <button class="sos" id="sosBtn" type="button">SOS MODLITWY</button>
   </div>
 
@@ -139,7 +140,7 @@ footer{color:var(--muted);font-family:system-ui,sans-serif;line-height:1.7;borde
     <h2 id="prayTitle">Wesprzyj kogoś teraz</h2>
     <p class="lead">Jeden przycisk. Jedna modlitwa. Jeden człowiek, który&nbsp;dziś usłyszy w&nbsp;sercu, że&nbsp;nie&nbsp;jest sam.</p>
     <div class="actions">
-      <button class="primary" id="prayBtn" type="button">Modlę się o&nbsp;Ciebie — Bóg Cię kocha — Nie&nbsp;jesteś sam</button>
+      <button class="primary" id="prayBtn" type="button" aria-pressed="false">Modlę się o&nbsp;Ciebie — Bóg Cię kocha — Nie&nbsp;jesteś sam</button>
     </div>
     <p class="ref" id="prayMessage" aria-live="polite"></p>
     <div class="actions"><button class="ghost" id="shareBtn" type="button">udostępniamTO</button><button class="ghost" id="copyBtn" type="button">Kopiuj link</button></div>
@@ -197,10 +198,15 @@ const store={
 // znane liczby i intencje startowe, a akcje ponawia przy następnym wejściu.
 let token=store.get('bwm-token','');
 if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(token)){token=crypto.randomUUID();store.set('bwm-token',token)}
-let warriors=0, prayers=0, joined=false, prayedToday=false, intentionsCount=0;
+let warriors=0, prayers=0, intentionsCount=0;
+const savedState=store.get('bwm-state',{});
+const todayKey=new Date().toISOString().slice(0,10);
+let joined=!!savedState.joined, prayedToday=savedState.prayedDay===todayKey;
+const savedAccepted=new Set(Array.isArray(savedState.accepted)?savedState.accepted:[]);
+function persistState(){store.set('bwm-state',{joined,prayedDay:prayedToday?todayKey:(savedState.prayedDay||''),accepted:[...savedAccepted]})}
 let intentions=[
- {id:'seed-pokoj',name:'Wojownik',cat:'Pokój w sercu',text:'Proszę o pokój dla wszystkich, którzy dziś czują się samotni.',accepted:0,mine:false},
- {id:'seed-rodzina',name:'Anonimowo',cat:'Rodzina',text:'Proszę o zgodę, zdrowie i Boże prowadzenie dla mojej rodziny.',accepted:0,mine:false}
+ {id:'seed-pokoj',name:'Wojownik',cat:'Pokój w sercu',text:'Proszę o pokój dla wszystkich, którzy dziś czują się samotni.',accepted:0,mine:savedAccepted.has('seed-pokoj')},
+ {id:'seed-rodzina',name:'Anonimowo',cat:'Rodzina',text:'Proszę o zgodę, zdrowie i Boże prowadzenie dla mojej rodziny.',accepted:0,mine:savedAccepted.has('seed-rodzina')}
 ];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),3200)}
@@ -209,13 +215,18 @@ function render(){
  $('prayers').textContent=prayers.toLocaleString('pl-PL');
  $('intentionsCount').textContent=intentionsCount.toLocaleString('pl-PL');
  $('joinBtn').textContent=joined?'Jesteś w szyku wojowników':'Dołączam do wojowników';
+ $('joinBtn').setAttribute('aria-pressed',String(joined));
+ $('prayBtn').setAttribute('aria-pressed',String(prayedToday));
+ $('prayBtn').textContent=prayedToday?'Twoja dzisiejsza modlitwa została przyjęta':'Modlę się o Ciebie — Bóg Cię kocha — Nie jesteś sam';
+ if(prayedToday)$('prayMessage').textContent='Dziękujemy. Twoja modlitwa została przyjęta.';
  $('intentions').innerHTML=intentions.map(i=>`<article class="intention"><small>${esc(i.cat)} • ${esc(i.name)}</small><p>${esc(i.text)}</p><button class="accept-btn" type="button" data-accept="${esc(i.id)}" aria-pressed="${!!i.mine}" aria-label="Przyjęta — modlę się w tej intencji">🙏 przyjęta${i.accepted?` • ${i.accepted}`:''}</button></article>`).join('');
 }
 function applyState(d){
  if(!d||d.success!==true)return false;
  warriors=d.warriors||0;prayers=d.prayers||0;intentionsCount=d.intentionsCount||0;
  joined=!!d.joined;prayedToday=!!d.prayedToday;
- if(Array.isArray(d.intentions))intentions=d.intentions;
+ if(Array.isArray(d.intentions)){intentions=d.intentions;savedAccepted.clear();intentions.forEach(i=>{if(i.mine)savedAccepted.add(i.id)})}
+ persistState();
  render();return true;
 }
 async function api(payload){
@@ -225,15 +236,15 @@ async function api(payload){
  return d;
 }
 async function loadState(){
- try{await api(null)}catch{render()}
+ try{await api({action:'state'})}catch{render()}
 }
 $('intentions').addEventListener('click',async e=>{
  const b=e.target.closest('[data-accept]');if(!b)return;
  const i=intentions.find(x=>x.id===b.dataset.accept);if(!i)return;
  const wasMine=!!i.mine;
- i.mine=!wasMine;i.accepted=Math.max(0,(i.accepted||0)+(i.mine?1:-1));render();
+ i.mine=!wasMine;i.accepted=Math.max(0,(i.accepted||0)+(i.mine?1:-1));if(i.mine)savedAccepted.add(i.id);else savedAccepted.delete(i.id);persistState();render();
  try{await api({action:'accept',id:i.id});if(!wasMine)toast('Dziękujemy. Twoja modlitwa została przyjęta.')}
- catch{i.mine=wasMine;i.accepted=Math.max(0,(i.accepted||0)+(wasMine?1:-1));render();toast('Brak połączenia — spróbuj ponownie za chwilę.')}
+ catch{i.mine=wasMine;i.accepted=Math.max(0,(i.accepted||0)+(wasMine?1:-1));if(wasMine)savedAccepted.add(i.id);else savedAccepted.delete(i.id);persistState();render();toast('Brak połączenia — spróbuj ponownie za chwilę.')}
 });
 $('joinBtn').onclick=async()=>{
  if(joined){toast('Jesteś już w szyku wojowników.');return}

@@ -106,6 +106,10 @@ export async function handleBiblijniWojownicyApi(request, db) {
     const action = body?.action;
     const now = Date.now();
 
+    if (action === 'state') {
+      return json(await state(db, token));
+    }
+
     if (action === 'join') {
       await db.prepare('INSERT OR IGNORE INTO bwm_warriors (token, created_at) VALUES (?, ?)').bind(token, now).run();
       return json(await state(db, token));
