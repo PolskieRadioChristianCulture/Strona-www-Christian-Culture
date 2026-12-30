@@ -100,7 +100,7 @@
     <script src="js/lumina-identity-guard.js" defer></script>
     <!-- 🛡️ Strażnik Standardów 2026-10-07: oszczędne wideo, kreator profilu -->
     <script src="js/lumina-media-economy.js?v=20261007_guardian2" defer></script>
-    <script src="js/lumina-onboarding.js?v=20261230_privacy3" defer></script>
+    <script src="js/lumina-onboarding.js?v=20261230_facebook1" defer></script>
 
     <!-- Google Analytics -->
     <!-- Google Consent Mode v2 (Default Denied) -->
@@ -546,7 +546,7 @@
         globalThis.LUMINA_PUSH_WORKER_DIRECT_ENABLED = true;
     </script>
     <!-- Lumina Realtime Firestore Engine -->
-    <script type="module" src="lumina-db.js?v=20261013_notifsafe1"></script>
+    <script type="module" src="lumina-db.js?v=20261230_facebook1"></script>
     <script src="js/lumina-comments-engine.js?v=20261007_guardian2"></script>
 
     <script src="lumina-radio.js?v=4.1.1_20260909"></script>
@@ -571,7 +571,7 @@
     <script src="lumina-pwa-installer.js?v=4.1.6"></script>
     <script defer src="js/lumina-start-preferences.js"></script>
     <script src="js/lumina-rss-suite.js" defer></script>
-    <script src="js/cc-global-auth.js?v=20261013_auth_notifsafe1" defer></script>
+    <script src="js/cc-global-auth.js?v=20261230_facebook1" defer></script>
   <script src="/components/cc-support-footer.js?v=20261119_gold3" defer></script>
     <script>if(window.executeLuminaStartRouting) window.executeLuminaStartRouting();</script>
 
@@ -2594,6 +2594,16 @@
             font-family: inherit; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
         }
         .btn-google:hover { background: #f1f5f9; }
+        .btn-facebook {
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            width: 100%; min-height: 44px; background: #1877F2; color: #fff; border: none;
+            padding: 12px; border-radius: 8px; font-weight: 700; font-size: 0.95rem;
+            cursor: pointer; margin: -6px 0 12px; transition: background 0.2s;
+            font-family: inherit; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .btn-facebook:hover { background: #1667d2; }
+        .btn-facebook:disabled { opacity: 0.75; cursor: not-allowed; }
+        .btn-facebook:focus-visible { outline: 2px solid #FF7A00; outline-offset: 3px; }
         
         /* ──────────────────── MOBILE BOTTOM NAVIGATION BAR ──────────────────── */
         .lumina-mobile-nav {
@@ -6458,6 +6468,10 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 <button type="button" class="btn-google" id="btnGoogleAuth" onclick="handleGoogleAuthAction()">
                     <img loading="lazy" decoding="async" src="google_logo_custom.jpg" alt="Google" style="width: 22px; height: 22px; object-fit: contain; border-radius: 50%;"> Kontynuuj przez Google
                 </button>
+                <button type="button" class="btn-facebook" id="btnFacebookAuth" onclick="handleFacebookAuthAction(this)">
+                    <span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:2px solid currentColor;border-radius:50%;font-weight:800;font-size:0.95rem;line-height:1;">f</span> Kontynuuj z&nbsp;Facebookiem
+                </button>
+                <p style="margin:0 0 14px;font-size:0.78rem;line-height:1.5;color:#cbd5e1;text-align:center;">Z&nbsp;Facebooka pobieramy tylko podstawowy profil i&nbsp;opcjonalnie e-mail. Imię i&nbsp;zdjęcie pokażemy jako propozycję do zatwierdzenia — nowy profil startuje jako prywatny.</p>
                 <div class="auth-divider"><span>LUB E-MAIL I HASŁO</span></div>
 
                 <form id="loginForm" onsubmit="handleEmailLoginSubmit(event)">
@@ -6481,6 +6495,9 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             <div id="authRegisterPanel" style="display:none;">
                 <button type="button" class="btn-google" id="btnGoogleRegister" onclick="handleGoogleAuthAction(this)">
                     <img loading="lazy" decoding="async" src="google_logo_custom.jpg" alt="Google" style="width: 22px; height: 22px; object-fit: contain; border-radius: 50%;"> Zacznij przez Google
+                </button>
+                <button type="button" class="btn-facebook" id="btnFacebookRegister" onclick="handleFacebookAuthAction(this)">
+                    <span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:2px solid currentColor;border-radius:50%;font-weight:800;font-size:0.95rem;line-height:1;">f</span> Zacznij z&nbsp;Facebookiem
                 </button>
                 <div class="auth-divider"><span>LUB UTWÓRZ KONTO E-MAILEM</span></div>
                 <!-- Step Indicator -->
@@ -7243,7 +7260,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 return window.LuminaDB;
             }
             try {
-                const mod = await import('./lumina-db.js?v=20261013_notifsafe1');
+                const mod = await import('./lumina-db.js?v=20261230_facebook1');
                 window.LuminaDB = mod.default || mod || window.LuminaDB;
                 return window.LuminaDB;
             } catch(e) {
@@ -7267,7 +7284,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
                 if (typeof authFn !== 'function') {
                     // Direct dynamic import execution
-                    const mod = await import('./lumina-db.js?v=20261013_notifsafe1');
+                    const mod = await import('./lumina-db.js?v=20261230_facebook1');
                     authFn = mod.loginWithGoogle || window.loginWithGoogle;
                 }
 
@@ -7312,6 +7329,57 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
         };
 
         window.loginWithGoogleDirect = window.handleGoogleAuthAction;
+
+        // ── Facebook Auth (Firebase FacebookAuthProvider; sekret tylko w panelach Meta/Firebase) ──
+        window.handleFacebookAuthAction = async function(triggerButton) {
+            const btn = triggerButton || document.getElementById('btnFacebookAuth');
+            const originalLabel = btn && btn.id === 'btnFacebookRegister' ? 'Zacznij z\u00a0Facebookiem' : 'Kontynuuj z\u00a0Facebookiem';
+            if (btn) { btn.disabled = true; btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Łączenie z Facebookiem...'; }
+            setAuthStatusMsg('Otwieranie bezpiecznego logowania Facebooka...', false);
+            try {
+                let authFn = window.loginWithFacebook;
+                if (typeof authFn !== 'function') {
+                    const dbEngine = await getLuminaDBEngine();
+                    authFn = (dbEngine && dbEngine.loginWithFacebook) || window.loginWithFacebook;
+                }
+                if (typeof authFn !== 'function') {
+                    const mod = await import('./lumina-db.js?v=20261230_facebook1');
+                    authFn = mod.loginWithFacebook || window.loginWithFacebook;
+                }
+                const res = await authFn();
+                if (!res) {
+                    setAuthStatusMsg('Okno logowania Facebooka zostało zamknięte.', false);
+                    return;
+                }
+                if (res.isRedirecting) {
+                    setAuthStatusMsg('Przekierowanie do logowania Facebooka...', false);
+                    return;
+                }
+                const authUser = res.user || res;
+                if (authUser && authUser.uid) {
+                    closeModal('authModal');
+                    showToast('Witaj w LUMINA! Uzupełnij profil, aby pokazać się społeczności.');
+                    const nextUrl = new URLSearchParams(window.location.search).get('next') || new URLSearchParams(window.location.search).get('redirect');
+                    if (nextUrl && (nextUrl.startsWith('/') || nextUrl.startsWith('https://polskieradio.cc'))) {
+                        setTimeout(() => window.location.href = nextUrl, 400);
+                    } else {
+                        setTimeout(() => window.location.reload(), 600);
+                    }
+                }
+            } catch (error) {
+                console.error('Facebook Auth error:', error);
+                const msg = (typeof window.facebookAuthErrorMessage === 'function')
+                    ? window.facebookAuthErrorMessage(error)
+                    : 'Nie udało się zalogować przez Facebooka. Spróbuj przez Google albo e-mail.';
+                setAuthStatusMsg(msg, true);
+                if (typeof showToast === 'function') showToast(msg);
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = '<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:2px solid currentColor;border-radius:50%;font-weight:800;font-size:0.95rem;line-height:1;">f</span> ' + originalLabel;
+                }
+            }
+        };
 
         // ── Email Login ──
         window.handleEmailLoginSubmit = async function(e) {
@@ -9103,7 +9171,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     authFn = (dbEngine && dbEngine.loginWithGoogle) || window.loginWithGoogle;
                 }
                 if (typeof authFn !== 'function') {
-                    const mod = await import('./lumina-db.js?v=20261013_notifsafe1');
+                    const mod = await import('./lumina-db.js?v=20261230_facebook1');
                     authFn = mod.loginWithGoogle || window.loginWithGoogle;
                 }
 

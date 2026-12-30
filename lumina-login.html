@@ -165,6 +165,23 @@
             height: 24px;
             flex-shrink: 0;
         }
+        .facebook-btn {
+            display: flex; align-items: center; justify-content: center; gap: 12px;
+            width: 100%; min-height: 52px; margin-top: 12px;
+            background-color: #1877F2; color: #ffffff; border: none; border-radius: 16px;
+            padding: 16px 22px; font-size: 1.05rem; font-weight: 700; cursor: pointer;
+            font-family: inherit;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+            transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .facebook-btn:hover:not(:disabled) { background-color: #1667d2; transform: translateY(-2px); }
+        .facebook-btn:disabled { opacity: 0.75; cursor: not-allowed; }
+        .facebook-btn:focus-visible { outline: 3px solid #FF7A00; outline-offset: 3px; }
+        .facebook-f {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 24px; height: 24px; border: 2px solid currentColor; border-radius: 50%;
+            font-weight: 800; line-height: 1; flex-shrink: 0;
+        }
 
         .status-msg {
             margin-top: 18px;
@@ -251,16 +268,21 @@
             <span id="btnGoogleText">Zaloguj się z Google</span>
         </button>
 
-        <div class="status-msg" id="statusMsg">Logowanie jednym kliknięciem</div>
+        <button type="button" class="facebook-btn" id="btnFacebookLogin" onclick="handleDirectFacebookLogin()">
+            <span class="facebook-f" aria-hidden="true">f</span>
+            <span id="btnFacebookText">Kontynuuj z&nbsp;Facebookiem</span>
+        </button>
+
+        <div class="status-msg" id="statusMsg">Logowanie jednym kliknięciem. Nowy profil z Facebooka startuje jako prywatny — imię i zdjęcie zatwierdzisz sam.</div>
 
         <div class="footer-note">
-            Bezpieczne logowanie kontem Google do portalu <a href="lumina">LUMINA</a>.
+            Bezpieczne logowanie kontem Google lub Facebooka do portalu <a href="lumina">LUMINA</a>.
         </div>
     </div>
 
     <!-- Integracja silnika Firebase Auth LUMINA -->
     <script type="module">
-        import { loginWithGoogle, ensureDbReady, getCurrentUser, getCurrentProfile, onAuthChange } from './lumina-db.js?v=20261013_notifsafe1';
+        import { loginWithGoogle, loginWithFacebook, facebookAuthErrorMessage, ensureDbReady, getCurrentUser, getCurrentProfile, onAuthChange } from './lumina-db.js?v=20261230_facebook1';
 
         const btn = document.getElementById('btnGoogleLogin');
         const textEl = document.getElementById('btnGoogleText');
@@ -374,6 +396,43 @@
                     } else {
                         statusEl.textContent = err.message || 'Nie udało się zalogować. Spróbuj ponownie.';
                     }
+                }
+            }
+        };
+
+        const fbBtn = document.getElementById('btnFacebookLogin');
+        const fbTextEl = document.getElementById('btnFacebookText');
+        window.handleDirectFacebookLogin = async function() {
+            if (fbBtn) fbBtn.disabled = true;
+            if (fbTextEl) fbTextEl.innerHTML = '<span class="spinner"></span> &nbsp; Logowanie...';
+            if (statusEl) {
+                statusEl.className = 'status-msg';
+                statusEl.textContent = 'Trwa autoryzacja konta Facebooka...';
+            }
+            try {
+                const res = await loginWithFacebook();
+                if (!res) {
+                    if (fbBtn) fbBtn.disabled = false;
+                    if (fbTextEl) fbTextEl.textContent = 'Kontynuuj z\u00a0Facebookiem';
+                    if (statusEl) statusEl.textContent = 'Okno logowania Facebooka zostało zamknięte. Spróbuj ponownie.';
+                    return;
+                }
+                if (res.isRedirecting) {
+                    if (statusEl) statusEl.textContent = 'Przekierowywanie do Facebooka...';
+                    return;
+                }
+                if (statusEl) {
+                    statusEl.className = 'status-msg success';
+                    statusEl.textContent = 'Zalogowano pomyślnie! Witamy w LUMINA.';
+                }
+                setTimeout(() => { window.location.href = getRedirectTarget(); }, 400);
+            } catch (err) {
+                console.error('Facebook Auth Error:', err);
+                if (fbBtn) fbBtn.disabled = false;
+                if (fbTextEl) fbTextEl.textContent = 'Kontynuuj z\u00a0Facebookiem';
+                if (statusEl) {
+                    statusEl.className = 'status-msg error';
+                    statusEl.textContent = facebookAuthErrorMessage(err);
                 }
             }
         };
