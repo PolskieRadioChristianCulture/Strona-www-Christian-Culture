@@ -68,7 +68,9 @@
     window.LuminaPrivacy = { isGuest: isGuest, firstName: firstName, ageRange: ageRange, region: region };
 
     var originals = new WeakMap();
+    var tracked = new Set();
     function remember(el, key, value) {
+        tracked.add(el);
         var rec = originals.get(el) || {};
         if (!(key in rec)) rec[key] = value;
         originals.set(el, rec);
@@ -149,6 +151,65 @@
         document.body.setAttribute('data-lumina-guest-sanitized', '1');
     }
 
+
+    var MISSION_WORDS = ['christian culture','portal lumina','studio dobrego','osobowość','radio cc','cc men','cc women','cc tv','lumina','logo','avatar','awatar','profil','kurs','świadectwo','biblia','player','infolinia','kalendarz','mojabiblia','alleluja','dom modlitwy','patronat','kod źródłowy'];
+    function looksLikePersonName(text) {
+        var t = String(text || '').trim();
+        if (!t || t.length > 60) return false;
+        var low = t.toLowerCase();
+        for (var i = 0; i < MISSION_WORDS.length; i++) if (low.indexOf(MISSION_WORDS[i]) !== -1) return false;
+        var words = t.replace(/[^\p{L}\s-]/gu, ' ').trim().split(/\s+/).filter(Boolean);
+        return words.length >= 2 && words.every(function (w) { return /^\p{Lu}/u.test(w); });
+    }
+    function sanitizeNameEl(el) {
+        if (!el) return;
+        // Zachowaj elementy potomne (np. ikona weryfikacji, tag) — maskuj tylko pierwszy węzeł tekstowy.
+        for (var i = 0; i < el.childNodes.length; i++) {
+            var node = el.childNodes[i];
+            if (node.nodeType === 3 && node.textContent.trim()) {
+                var raw = node.textContent;
+                if (looksLikePersonName(raw) || /,\s*\d{1,3}\s*$/.test(raw.trim())) {
+                    remember(el, 'textnode:' + i, raw);
+                    var ageMatch = raw.match(/,\s*(\d{1,3})\s*$/);
+                    var range = ageMatch ? ageRange(ageMatch[1]) : '';
+                    node.textContent = raw.replace(raw.trim(), firstName(raw) + (range ? ', ' + range : ''));
+                }
+                break;
+            }
+        }
+    }
+    function sanitizeFeedAndSuggestions() {
+        // Feed / Tablica / komentarze: autor tylko imię.
+        document.querySelectorAll('.post-author-name, .author-name, .lmh-post-name, .fb-story-author, .comment-author-name, .comment-author, .chat-author-name').forEach(sanitizeNameEl);
+        // Podpowiedzi znajomych / polecane osoby: imię + region zamiast nazwiska i miasta.
+        document.querySelectorAll('.lmh-card-name, [class*="suggest"] [class*="name"], [class*="friend"] [class*="name"], [class*="people"] [class*="name"], [class*="recommend"] [class*="name"]').forEach(sanitizeNameEl);
+        document.querySelectorAll('.lmh-card-tag, [class*="suggest"] [class*="city"], [class*="suggest"] [class*="location"], [class*="friend"] [class*="city"], [class*="friend"] [class*="location"], [class*="people"] [class*="city"], [class*="recommend"] [class*="city"]').forEach(function (el) {
+            var raw = el.textContent || '';
+            if (raw.trim() && raw.trim().length < 80) sanitizeTextEl(el, region(raw));
+        });
+        // Alty awatarów i tytuły: bez nazwiska gościa.
+        document.querySelectorAll('img[alt]').forEach(function (img) {
+            var alt = img.getAttribute('alt') || '';
+            if (looksLikePersonName(alt)) sanitizeAttr(img, 'alt', firstName(alt));
+        });
+        document.querySelectorAll('[title]').forEach(function (el) {
+            var t = el.getAttribute('title') || '';
+            var m = t.match(/^(Profil:\s*|Przejdź do profilu:\s*)(.+)$/);
+            if (m && looksLikePersonName(m[2].replace(/\s*✨\s*$/, ''))) {
+                sanitizeAttr(el, 'title', m[1] + firstName(m[2]));
+            }
+        });
+        document.querySelectorAll('[aria-label]').forEach(function (el) {
+            var t = el.getAttribute('aria-label') || '';
+            if (looksLikePersonName(t)) sanitizeAttr(el, 'aria-label', firstName(t));
+        });
+        // Dane autora w atrybutach data-* feeda.
+        document.querySelectorAll('[data-author-name]').forEach(function (el) {
+            var t = el.getAttribute('data-author-name') || '';
+            if (looksLikePersonName(t)) sanitizeAttr(el, 'data-author-name', firstName(t));
+        });
+    }
+
     function restoreEl(el) {
         var rec = originals.get(el);
         if (!rec) return;
@@ -156,6 +217,10 @@
         if ('display' in rec) el.style.display = rec.display;
         Object.keys(rec).forEach(function (k) {
             if (k.indexOf('attr:') === 0) el.setAttribute(k.slice(5), rec[k]);
+            if (k.indexOf('textnode:') === 0) {
+                var node = el.childNodes[parseInt(k.slice(9), 10)];
+                if (node && node.nodeType === 3) node.textContent = rec[k];
+            }
         });
         originals.delete(el);
     }
@@ -171,6 +236,8 @@
             if (el) restoreEl(el);
         });
         if (originalTitle !== null && document.title !== originalTitle) document.title = originalTitle;
+        tracked.forEach(restoreEl);
+        tracked.clear();
     }
 
     var applying = false;
@@ -181,11 +248,14 @@
             if (isGuest()) {
                 document.querySelectorAll('.profile-card[data-profile-slug]').forEach(sanitizeCard);
                 sanitizeProfileHeader();
+                sanitizeFeedAndSuggestions();
             } else {
                 restoreAll();
             }
         } finally { applying = false; }
     }
+
+    window.LuminaPrivacy.apply = apply;
 
     // Mostek autoryzacji: klasy na podstawie potwierdzonego użytkownika Firebase.
     // Do czasu potwierdzenia = gość (fail-closed). Nie opieramy się na localStorage.
@@ -200,6 +270,12 @@
                 var wasGuest = isGuest();
                 document.body.classList.toggle('user-is-authenticated', authed);
                 document.body.classList.toggle('user-is-guest', !authed);
+                if (!authed) {
+                    // Wylogowanie: natychmiast usuń widok członka i wymuś przebudowę karuzeli w wersji gościa.
+                    var mh = document.getElementById('luminaMemberHome');
+                    if (mh) mh.remove();
+                    try { window._lastGeneratedBaseSet = null; } catch (e) {}
+                }
                 apply();
                 if (wasGuest !== isGuest()) {
                     // Przebuduj karuzelę i profil w nowym stanie widoczności.

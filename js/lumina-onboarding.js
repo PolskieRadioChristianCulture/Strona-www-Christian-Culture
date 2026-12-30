@@ -174,7 +174,7 @@
                 '<h2 class="lob-title" id="lobTitle">Szczęść Boże' + (name ? ', ' + esc(name.split(' ')[0]) : '') + '! 🕊️</h2>' +
                 '<p class="lob-lead">LUMINA to społeczność prawdziwych ludzi. Żeby inni mogli Cię poznać, uzupełnij profil — zajmie to około minuty.</p>' +
                 '<ul class="lob-list">' +
-                '<li><span class="lob-dot">1</span><span><b>Imię i miasto</b> — tak, jak chcesz być widoczny dla innych.</span></li>' +
+                '<li><span class="lob-dot">1</span><span><b>Imię i miasto</b> — zalogowani widzą profil, gość widzi tylko imię, przedział wieku i region.</span></li>' +
                 '<li><span class="lob-dot">2</span><span><b>Prawdziwe zdjęcie</b> — na którym widać Twoją twarz. Bez logo i grafik.</span></li>' +
                 '<li><span class="lob-dot">3</span><span>Potem pojawisz się w sekcji <b>„Poznajmy się bliżej”</b>.</span></li>' +
                 '</ul>' +

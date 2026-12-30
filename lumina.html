@@ -100,7 +100,7 @@
     <script src="js/lumina-identity-guard.js" defer></script>
     <!-- 🛡️ Strażnik Standardów 2026-10-07: oszczędne wideo, kreator profilu -->
     <script src="js/lumina-media-economy.js?v=20261007_guardian2" defer></script>
-    <script src="js/lumina-onboarding.js?v=20261230_privacy2" defer></script>
+    <script src="js/lumina-onboarding.js?v=20261230_privacy3" defer></script>
 
     <!-- Google Analytics -->
     <!-- Google Consent Mode v2 (Default Denied) -->
@@ -7609,6 +7609,14 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             if (authBtn) authBtn.style.display = 'block';
             if (heroGuestCta) heroGuestCta.style.display = 'flex';
             window.setLuminaAuthView(false);
+            // Prywatność gościa od razu po wylogowaniu: usuń widok członka,
+            // wymuś przebudowę karuzeli i zamaskuj feed/podpowiedzi/alty bez czekania.
+            const _mh = document.getElementById('luminaMemberHome');
+            if (_mh) _mh.remove();
+            window._lastGeneratedBaseSet = null;
+            if (window.LuminaPrivacy && typeof window.LuminaPrivacy.apply === 'function') window.LuminaPrivacy.apply();
+            if (typeof window.syncAllProfilesToCarousel === 'function') window.syncAllProfilesToCarousel();
+            if (window.LuminaPrivacy && typeof window.LuminaPrivacy.apply === 'function') window.LuminaPrivacy.apply();
 
             showToast('Wylogowano pomyślnie z portalu LUMINA ✨');
         };
@@ -15451,7 +15459,7 @@ window.addEventListener('lumina-auth-state', () => {
     <!-- Przełącznik motywu (#luminaThemeSwitchBtn) przeniesiony na górną belkę (.lumina-nav-actions) -->
     <script defer src="/js/cc-owner-push-test.js?v=20261008_sender2"></script>
     <script src="/js/lumina-photo-nudge.js?v=20261011_1" defer></script>
-    <script src="js/lumina-privacy.js?v=20261230_privacy2" defer></script>
+    <script src="js/lumina-privacy.js?v=20261230_privacy3" defer></script>
     <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
     <script src="/js/lumina-member-home.js?v=20261014_zbyszek_off" defer></script>
 <script src="/js/lumina-support-project.js?v=20260921_support_project_v3" defer></script>
