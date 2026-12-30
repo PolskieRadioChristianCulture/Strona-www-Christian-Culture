@@ -538,7 +538,7 @@
   position: fixed;
   left: 18px;
   bottom: 22px;
-  width: 112px;
+  width: 176px;
   z-index: 9990;
   pointer-events: auto;
   user-select: none;
@@ -602,7 +602,7 @@ body:has(#radioPlayerBar) #ccShopGiftSticker {
   #ccShopGiftSticker {
     left: 10px;
     bottom: calc(env(safe-area-inset-bottom, 0px) + 86px);
-    width: 76px;
+    width: 156px;
   }
   body:has(#radioPlayerBar) #ccShopGiftSticker {
     bottom: calc(env(safe-area-inset-bottom, 0px) + 132px);
@@ -809,7 +809,10 @@ html.reduce-motion #ccShopGiftSticker a {
         <span aria-hidden="true">&times;</span>
       </button>
       <a href="${SHOP_STICKER_HREF}" data-cta-placement="floating_gift_sticker" id="ccShopGiftStickerLink" aria-label="Odbierz prezent – wspieraj Misję: przejdź do Sklepu polskieradio.cc/sklep">
-        <img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję — Sklep polskieradio.cc/sklep" width="112" height="112" loading="lazy" decoding="async">
+        <span style="display:flex;align-items:center;gap:10px;background:#FFFFFF;border:2px solid #FF7A00;border-radius:16px;padding:12px 14px;color:#0A0A0A;box-shadow:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FF7A00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
+          <span style="display:block;line-height:1.25;"><strong style="display:block;font-size:16px;font-weight:800;color:#0A0A0A;">Odbierz&nbsp;prezent</strong><span style="display:block;font-size:13px;font-weight:700;color:#0A0A0A;">wspieraj&nbsp;Misję</span></span>
+        </span>
       </a>
     `;
     document.body.appendChild(wrap);
