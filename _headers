@@ -648,3 +648,11 @@
 
 /wiadomosci/*
   Cache-Control: no-cache, no-store, must-revalidate
+
+# Biblia Audio online: HTML bez pamięci podręcznej, żeby poprawki odtwarzacza docierały od razu (2026-12-30).
+/biblia-audio-online
+  Cache-Control: no-cache, no-store, must-revalidate
+/biblia-audio-online/
+  Cache-Control: no-cache, no-store, must-revalidate
+/biblia-audio-online/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
