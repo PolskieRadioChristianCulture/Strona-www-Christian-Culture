@@ -79,7 +79,7 @@ if (fs.existsSync(wpsRoot)) {
   }
 }
 
-const CITY_SLUGS = ['amsterdam','berlin','bruksela','chicago','dilbeek','dublin','londyn','nowy-jork','oslo','podkowa-lesna','toronto',
+const CITY_SLUGS = ['amsterdam','berlin','bruksela','chicago','dilbeek','dublin','londyn','nowy-jork','oslo','podkowa-lesna','toronto','zakopane',
   'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin','bialystok','katowice','gdynia','czestochowa','radom','torun','kielce','rzeszow','olsztyn','opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola'];
 for (const slug of CITY_SLUGS) {
   const rel = `news/${slug}/index.html`;
