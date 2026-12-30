@@ -452,8 +452,12 @@
   margin: 18px 0 6px;
   padding: 14px;
   border-radius: 16px;
-  border: 1px solid rgba(196, 163, 90, 0.34);
-  background: rgba(255, 255, 255, 0.04);
+  border: 2px solid #FF7A00;
+  /* Jasna karta z ciemnym tekstem: czytelna na kremowym tle jasnego motywu
+     i na ciemnej stopce. Biały tekst na kremowym tle miał kontrast 1,02:1. */
+  background: #FFFDF8 !important;
+  color: #0A0A0A !important;
+  box-shadow: none !important;
   display: grid;
   grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
   gap: 16px;
@@ -489,19 +493,19 @@
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #E2CC9A;
+  color: #9A3412 !important;
 }
 .cc-support-shop-card h4 {
   margin: 0 0 6px;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.3;
-  color: #FFFFFF;
+  color: #0A0A0A !important;
 }
 .cc-support-shop-card p {
   margin: 0 0 12px;
-  font-size: 13px;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.55;
+  color: #292524 !important;
 }
 .cc-support-shop-card__cta {
   display: inline-flex;
@@ -511,8 +515,8 @@
   padding: 0 18px;
   border-radius: 999px;
   background: #FF7A00;
-  color: #FFFFFF;
-  font-size: 13.5px;
+  color: #0A0A0A !important;
+  font-size: 14px;
   font-weight: 800;
   text-decoration: none;
   transition: background 0.15s ease;

@@ -42,44 +42,28 @@
     box-sizing: border-box;
 }
 
-/* ── GLOBAL LUMINA SCROLLBAR STANDARD ── */
+/* ── GLOBAL LUMINA: BEZ PASKÓW PRZEWIJANIA (Czarek 30.12.2026) ──
+   Strony i okienka LUMINA projektujemy bez widocznych pasków przewijania.
+   Przewijanie działa normalnie, pasek jest tylko niewidoczny. */
 html, body, * {
-    scrollbar-width: thin;
-    scrollbar-color: rgba(196, 163, 90, 0.48) #0A0A0A;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
 }
 
 ::-webkit-scrollbar {
-    width: 7px !important;
-    height: 7px !important;
+    width: 0 !important;
+    height: 0 !important;
+    display: none !important;
 }
 
-::-webkit-scrollbar-track {
-    background: #0A0A0A !important;
-}
-
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, rgba(196, 163, 90, 0.55), rgba(160, 128, 64, 0.55)) !important;
-    border-radius: 9999px !important;
-    border: 1.5px solid #0A0A0A !important;
-    transition: background 0.2s ease !important;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, #D4B578, #C4A35A) !important;
-}
-
-::-webkit-scrollbar-thumb:active {
-    background: linear-gradient(180deg, #E2CC9A, #D4B578) !important;
-}
-
-::-webkit-scrollbar-button {
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-button,
+::-webkit-scrollbar-corner {
     display: none !important;
     width: 0 !important;
     height: 0 !important;
-}
-
-::-webkit-scrollbar-corner {
-    background: #0A0A0A !important;
+    background: transparent !important;
 }
 
 body {
@@ -173,7 +157,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
     .lumina-scroll-top-btn,
     .toast,
-    ::-webkit-scrollbar-thumb {
+    ::-webkit-scrollbar {
         transition: none !important;
         animation: none !important;
     }
