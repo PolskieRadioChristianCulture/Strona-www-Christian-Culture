@@ -28,7 +28,7 @@ function normalizeText(t) {
 }
 
 // Ten sam filtr co w przeglądarce. Wynik: 'ok' | 'reject' | 'moderation'.
-function checkIntention(name, text) {
+export function checkIntention(name, text) {
   const raw = (name + ' ' + text), n = normalizeText(raw), compact = n.replace(/[^a-z]/g, '');
   const profanity = ['kurw', 'chuj', 'pierdol', 'spierdal', 'skurw', 'jebac', 'jebany', 'jebana', 'jebane', 'pojeb', 'wyjeb', 'zajeb', 'kutas', 'cipa', 'pizd', 'gowno', 'zasran', 'dziwk', 'fuck', 'shit', 'bitch', 'asshole'];
   if (profanity.some(w => compact.includes(w))) return { status: 'reject', reason: 'Intencja nie została przyjęta: zawiera przekleństwa albo wulgaryzmy. Napisz ją spokojnie i biblijnie, do Ojca w imieniu Jezusa Chrystusa.' };
@@ -41,13 +41,23 @@ function checkIntention(name, text) {
   return { status: 'ok' };
 }
 
+// Rozpoznawanie modlitwy / intencji na czacie ogólnym Lumi Mess (bez zwykłych rozmów).
+export function isPrayerMessage(text) {
+  const n = normalizeText(text);
+  if (n.length < 8) return false;
+  return /(modlitw|modl(?:e|my|cie)?\s+sie|prosze\s+o\s+|intencj|panie\s+jezu|boze\s+ojcze|ojcze\s+nasz|w\s+imieniu\s+jezusa|amen\b|dziekuje\s+bogu|dziekujemy\s+panu|blogoslaw|uzdrow|pokoj\s+dla)/.test(n);
+}
+
 async function ensureTables(db) {
   await db.batch([
     db.prepare('CREATE TABLE IF NOT EXISTS bwm_warriors (token TEXT PRIMARY KEY, created_at INTEGER NOT NULL)'),
     db.prepare('CREATE TABLE IF NOT EXISTS bwm_prayers (token TEXT NOT NULL, day TEXT NOT NULL, created_at INTEGER NOT NULL, PRIMARY KEY (token, day))'),
-    db.prepare('CREATE TABLE IF NOT EXISTS bwm_intentions (id TEXT PRIMARY KEY, token TEXT NOT NULL, name TEXT NOT NULL, cat TEXT NOT NULL, text TEXT NOT NULL, status TEXT NOT NULL, created_at INTEGER NOT NULL)'),
+    db.prepare('CREATE TABLE IF NOT EXISTS bwm_intentions (id TEXT PRIMARY KEY, token TEXT NOT NULL, name TEXT NOT NULL, cat TEXT NOT NULL, text TEXT NOT NULL, status TEXT NOT NULL, created_at INTEGER NOT NULL, source_ref TEXT)'),
     db.prepare('CREATE TABLE IF NOT EXISTS bwm_accepted (intention_id TEXT NOT NULL, token TEXT NOT NULL, created_at INTEGER NOT NULL, PRIMARY KEY (intention_id, token))')
   ]);
+  // Bezpieczna migracja istniejącej tabeli w D1 — kolumna source_ref + unikalny indeks (zero dubli).
+  try { await db.prepare('ALTER TABLE bwm_intentions ADD COLUMN source_ref TEXT').run(); } catch {}
+  try { await db.prepare('CREATE UNIQUE INDEX IF NOT EXISTS idx_bwm_source_ref ON bwm_intentions (source_ref) WHERE source_ref IS NOT NULL').run(); } catch {}
   for (const [id, name, cat, text] of SEEDS) {
     await db.prepare(
       "INSERT OR IGNORE INTO bwm_intentions (id, token, name, cat, text, status, created_at) VALUES (?, 'seed', ?, ?, ?, 'ok', 0)"
@@ -64,7 +74,7 @@ async function state(db, token) {
             (SELECT COUNT(*) FROM bwm_intentions WHERE status = 'ok') AS intentions`
   ).first();
   const rows = await db.prepare(
-    `SELECT i.id, i.name, i.cat, i.text, i.created_at,
+    `SELECT i.id, i.name, i.cat, i.text, i.created_at, i.source_ref,
             (SELECT COUNT(*) FROM bwm_accepted a WHERE a.intention_id = i.id) AS accepted,
             EXISTS (SELECT 1 FROM bwm_accepted a WHERE a.intention_id = i.id AND a.token = ?) AS mine
      FROM bwm_intentions i WHERE i.status = 'ok'
@@ -82,7 +92,9 @@ async function state(db, token) {
     intentionsCount: Number(counts?.intentions) || 0,
     intentions: (rows.results || []).map(r => ({
       id: r.id, name: r.name, cat: r.cat, text: r.text,
-      accepted: Number(r.accepted) || 0, mine: !!r.mine, createdAt: Number(r.created_at) || 0
+      accepted: Number(r.accepted) || 0, mine: !!r.mine, createdAt: Number(r.created_at) || 0,
+      source: r.source_ref ? (String(r.source_ref).startsWith('lumi_mess:') ? 'lumi_mess' : 'external') : 'bwm',
+      sourceRef: r.source_ref || null
     })),
     joined, prayedToday
   };
@@ -153,6 +165,43 @@ export async function handleBiblijniWojownicyApi(request, db) {
         'INSERT INTO bwm_intentions (id, token, name, cat, text, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)'
       ).bind(id, token, name, cat, text, verdict.status, now).run();
       return json({ ...(await state(db, token)), verdict: verdict.status, reason: verdict.reason || null, intentionId: id });
+    }
+    if (action === 'sync_prayer') {
+      // Kierunek odwrotny: modlitwa z czatu ogólnego Lumi Mess -> Biblijni Wojownicy Modlitwy.
+      // Zabezpieczenia: tylko same-origin, ten sam filtr biblijny, deduplikacja po source_ref, limit 5/dobę/token.
+      const source = body?.source === 'lumi_mess' ? 'lumi_mess' : '';
+      const rawSourceId = typeof body?.sourceId === 'string' ? body.sourceId.trim() : '';
+      const safeSourceId = rawSourceId.replace(/[^a-zA-Z0-9_:-]/g, '').slice(0, 100);
+      if (!source || !safeSourceId) return json({ error: 'invalid_source' }, 400);
+      const name = (typeof body?.name === 'string' ? body.name.trim() : '').slice(0, 40) || 'Brat / Siostra (Lumi Mess)';
+      const text = (typeof body?.text === 'string' ? body.text.trim() : '').slice(0, 500);
+      const explicitCat = CATEGORIES.includes(body?.cat) ? body.cat : null;
+      if (!text) return json({ error: 'invalid_intention' }, 400);
+      if (!explicitCat && !isPrayerMessage(text)) {
+        return json({ success: true, ignored: true, reason: 'not_a_prayer' });
+      }
+      const sourceRef = `${source}:${safeSourceId}`;
+      const existing = await db.prepare('SELECT id, status FROM bwm_intentions WHERE source_ref = ?').bind(sourceRef).first();
+      if (existing) {
+        return json({ success: true, duplicate: true, verdict: existing.status, intentionId: existing.id, sourceRef });
+      }
+      const dayStart = Date.parse(today() + 'T00:00:00Z');
+      const recent = await db.prepare(
+        'SELECT COUNT(*) AS n FROM bwm_intentions WHERE token = ? AND created_at >= ?'
+      ).bind(token, dayStart).first();
+      if ((Number(recent?.n) || 0) >= 5) {
+        return json({ success: true, verdict: 'moderation', reason: 'Dzisiejszy limit synchronizacji z tego urządzenia został wykorzystany.' });
+      }
+      const verdict = checkIntention(name, text);
+      if (verdict.status === 'reject') {
+        return json({ success: true, verdict: 'reject', reason: verdict.reason, sourceRef });
+      }
+      const id = crypto.randomUUID();
+      const cat = explicitCat || 'Inna intencja';
+      await db.prepare(
+        'INSERT OR IGNORE INTO bwm_intentions (id, token, name, cat, text, status, created_at, source_ref) VALUES (?, ?, ?, ?, ?, ?, ?, ?)'
+      ).bind(id, token, name, cat, text, verdict.status, now, sourceRef).run();
+      return json({ success: true, verdict: verdict.status, reason: verdict.reason || null, intentionId: id, sourceRef });
     }
     return json({ error: 'invalid_action' }, 400);
   } catch {
