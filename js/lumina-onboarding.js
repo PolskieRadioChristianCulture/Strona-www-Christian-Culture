@@ -185,12 +185,12 @@
                 '<p class="lob-eyebrow">Krok 2 z 3</p>' +
                 '<h2 class="lob-title" id="lobTitle">Kilka słów o Tobie</h2>' +
                 '<div class="lob-error" role="alert" id="lobErr"></div>' +
-                '<div class="lob-field"><label for="lobName">Imię i nazwisko <span class="req">*</span></label>' +
+                '<div class="lob-field"><label for="lobName">Imię i nazwisko <span class="req">*</span></label><p class="lob-hint">Gość widzi tylko imię.</p>' +
                 '<input id="lobName" autocomplete="name" maxlength="60" required value="' + esc(name) + '"></div>' +
-                '<div class="lob-field"><label for="lobCity">Miejscowość <span class="req">*</span></label>' +
+                '<div class="lob-field"><label for="lobCity">Miejscowość <span class="req">*</span></label><p class="lob-hint">Gość widzi tylko region.</p>' +
                 '<input id="lobCity" autocomplete="address-level2" maxlength="80" required placeholder="np. Kraków" value="' + esc(profile.city || '') + '"></div>' +
                 '<div class="lob-row">' +
-                '<div class="lob-field"><label for="lobAge">Wiek</label><input id="lobAge" type="number" inputmode="numeric" min="16" max="110" value="' + esc(profile.age || '') + '"></div>' +
+                '<div class="lob-field"><label for="lobAge">Wiek</label><p class="lob-hint">Gość widzi tylko przedział.</p><input id="lobAge" type="number" inputmode="numeric" min="16" max="110" value="' + esc(profile.age || '') + '"></div>' +
                 '<div class="lob-field"><label for="lobGender">Płeć</label><select id="lobGender">' +
                 '<option value="">— wybierz —</option>' +
                 '<option value="kobieta"' + (profile.gender === 'kobieta' ? ' selected' : '') + '>Kobieta</option>' +
@@ -201,7 +201,7 @@
                     .map(function (d) { return '<option value="' + esc(d) + '"' + (profile.denom === d ? ' selected' : '') + '>' + (d || '— wybierz —') + '</option>'; }).join('') +
                 '</select></div>' +
                 '<div class="lob-field"><label for="lobBio">O mnie</label><textarea id="lobBio" maxlength="400" placeholder="Kilka zdań o sobie i swojej wierze">' + esc(profile.bio || '') + '</textarea>' +
-                '<p class="lob-hint">Widoczne publicznie. Nie podawaj adresu ani numeru telefonu.</p></div>' +
+                '<p class="lob-hint">Widoczne dla zalogowanych. Gość widzi tylko imię, przedział wieku i region. Nie podawaj adresu ani numeru telefonu.</p></div>' +
                 '<div class="lob-actions"><button type="button" class="lob-btn lob-btn-ghost" data-act="back">Wstecz</button>' +
                 '<button type="button" class="lob-btn lob-btn-primary" data-act="saveData">Dalej</button></div>';
         } else if (state.step === 3) {

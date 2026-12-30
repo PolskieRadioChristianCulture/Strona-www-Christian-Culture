@@ -100,7 +100,7 @@
     <script src="js/lumina-identity-guard.js" defer></script>
     <!-- 🛡️ Strażnik Standardów 2026-10-07: oszczędne wideo, kreator profilu -->
     <script src="js/lumina-media-economy.js?v=20261007_guardian2" defer></script>
-    <script src="js/lumina-onboarding.js?v=20261124_photo1" defer></script>
+    <script src="js/lumina-onboarding.js?v=20261230_privacy2" defer></script>
 
     <!-- Google Analytics -->
     <!-- Google Consent Mode v2 (Default Denied) -->
@@ -4534,6 +4534,9 @@
             pointer-events: none !important;
         }
 
+        /* Prywatność gościa: tekst karty pojawia się dopiero zamaskowany (bez mignięcia) */
+        body.user-is-guest .profile-card[data-profile-slug]:not([data-lumina-guest-sanitized="1"]) .card-body { visibility: hidden; }
+
         body.user-is-guest .bottom-layout {
             grid-template-columns: 1fr !important;
             max-width: 860px !important;
@@ -7550,7 +7553,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 if (typeof window.LuminaDB?.onAuthChange === 'function') {
                     window.removeEventListener('lumina-auth-state', checkAuth);
                     window.LuminaDB.onAuthChange((user, profile) => {
-                        window.setLuminaAuthView(Boolean(user));
+                        window.setLuminaAuthView(Boolean(user && !user.isAnonymous));
                         const profilePill = document.getElementById('userNavProfile');
                         const authBtn = document.getElementById('authCtaBtn');
                         const navName = document.getElementById('userNavName');
@@ -8568,13 +8571,17 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     }
 
                     let userAvatar = isLuminaRealPhoto(rawAvatar) ? rawAvatar : (isLuminaRealPhoto(mediaUrl) ? mediaUrl : 'lumina_icon.jpg');
-                    const userName = p.name;
+                    const _guestCard = !document.body.classList.contains('user-is-authenticated');
+                    const _privCard = window.LuminaPrivacy;
+                    const _missionCard = p.isMissionAccount || p.isMission || (p.slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(p.slug.toLowerCase()));
+                    const _maskCard = _guestCard && !_missionCard;
+                    const userName = _maskCard ? (_privCard ? _privCard.firstName(p.name) : String(p.name || '').split(/\s+/)[0]) : p.name;
                     const isMission = p.isMissionAccount || p.isMission || (p.slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(p.slug.toLowerCase())) || (p.name && (p.name.toLowerCase().includes('christian culture') || p.name.toLowerCase().includes('portal lumina') || p.name.toLowerCase().includes('studio dobrego słowa') || p.name.toLowerCase().includes('osobowość +')));
                     const resolvedAge = p.age || (pKey.includes('zytagrzesik') ? 48 : (pKey.includes('davidleoniuk') ? 36 : null));
                     const hasValidAge = !isMission && resolvedAge && Number(resolvedAge) > 0 && p.profileCompleted !== false && !p.needsProfileCompletion && (p.hasRealPhoto !== false);
-                    const userAge = hasValidAge ? ', ' + resolvedAge : '';
-                    const userCity = p.city ? p.city.split(',')[0] : 'Polska';
-                    const userBio = p.bio ? (p.bio.length > 85 ? p.bio.substring(0, 85) + '...' : p.bio) : 'Szukam wartościowej relacji opartej na fundamencie Chrystusa ✨';
+                    const userAge = hasValidAge ? (_maskCard ? ((_privCard && _privCard.ageRange(resolvedAge)) ? ', ' + _privCard.ageRange(resolvedAge) : '') : ', ' + resolvedAge) : '';
+                    const userCity = _maskCard ? (_privCard ? _privCard.region(p.city) : 'Polska') : (p.city ? p.city.split(',')[0] : 'Polska');
+                    const userBio = _maskCard ? 'Zaloguj się, aby zobaczyć pełny profil.' : (p.bio ? (p.bio.length > 85 ? p.bio.substring(0, 85) + '...' : p.bio) : 'Szukam wartościowej relacji opartej na fundamencie Chrystusa ✨');
                     const liveScore = isLocalUser ? 'Twój profil' : (window.calculateProfileMatchScore ? window.calculateProfileMatchScore(p) : null);
                     const isNew = typeof isProfileNew === 'function' ? isProfileNew(p) : true;
                     const postCount = (typeof window.getProfilePostCount === 'function') ? window.getProfilePostCount(pKey, userName) : 0;
@@ -8624,7 +8631,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
                             <div class="card-body">
                                 <div class="card-name">${userName}${userAge}</div>
-                                <div class="card-city">📍 ${userCity} • <span style="color:#10b981;font-weight:800;">${isLocalUser ? 'Mój Profil' : (isNew ? '✨ NOWY PROFIL' : (p.status || 'Społeczność'))}</span></div>
+                                <div class="card-city">📍 ${userCity} • <span style="color:#10b981;font-weight:800;">${_maskCard ? 'SPOŁECZNOŚĆ' : (isLocalUser ? 'Mój Profil' : (isNew ? '✨ NOWY PROFIL' : (p.status || 'Społeczność')))}</span></div>
                                 <div class="card-desc">"${userBio}"</div>
                             </div>
                         </div>
@@ -8732,7 +8739,11 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 if (img && targetMedia) {
                     const finalMedia = isLuminaRealPhoto(targetMedia) ? targetMedia : (isLuminaRealPhoto(p.avatar) ? p.avatar : 'lumina_icon.jpg');
                     img.src = finalMedia;
-                    img.alt = p.name || slug;
+                    const _guestSync = !document.body.classList.contains('user-is-authenticated');
+                    const _privSync = window.LuminaPrivacy;
+                    const _missionSync = p.isMissionAccount || p.isMission || (slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(slug.toLowerCase()));
+                    const _maskSync = _guestSync && !_missionSync;
+                    img.alt = _maskSync ? (_privSync ? _privSync.firstName(p.name) : String(p.name || slug).split(/\s+/)[0]) : (p.name || slug);
                 }
 
 
@@ -8764,7 +8775,12 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                         nameEl.innerHTML = `${p.name}${ytIcon}`;
                     } else {
                         const hasValidAge = p.age && Number(p.age) > 0 && p.profileCompleted !== false && !p.needsProfileCompletion && (p.hasRealPhoto !== false);
-                        nameEl.textContent = `${p.name}${hasValidAge ? ', ' + p.age : ''}`;
+                        if (_maskSync) {
+                            const _range = hasValidAge && _privSync ? _privSync.ageRange(p.age) : '';
+                            nameEl.textContent = `${_privSync ? _privSync.firstName(p.name) : String(p.name || '').split(/\s+/)[0]}${_range ? ', ' + _range : ''}`;
+                        } else {
+                            nameEl.textContent = `${p.name}${hasValidAge ? ', ' + p.age : ''}`;
+                        }
                     }
                 }
 
@@ -8772,7 +8788,9 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 if (cityEl) {
                     const cityStr = p.city ? p.city.split(',')[0] : 'Polska';
                     const isDemoProfile = ['noemi', 'dawid', 'weronika', 'tomek', 'anna', 'piotr', 'julia', 'magdalena'].includes(slug.toLowerCase());
-                    if (p.isFounder) {
+                    if (_maskSync) {
+                        cityEl.textContent = '📍 ' + (_privSync ? _privSync.region(p.city) : 'Polska');
+                    } else if (p.isFounder) {
                         cityEl.innerHTML = `📍 ${cityStr} • <b>${p.status || (slug === 'cezaryrgowski' ? 'Żonaty' : 'Mężatka')}</b>`;
                     } else if (p.isMissionAccount) {
                         cityEl.innerHTML = `📍 ${cityStr} • <b style="color:#a855f7;">${p.job || 'Misja Christian Culture'}</b>`;
@@ -8786,9 +8804,13 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
                 const descEl = card.querySelector('.card-desc');
                 if (descEl) {
-                    const bioText = p.bio || p.quote || p.job || p.verse || '';
-                    const shortBio = bioText.length > 90 ? bioText.substring(0, 90) + '...' : bioText;
-                    descEl.textContent = `"${shortBio}"`;
+                    if (_maskSync) {
+                        descEl.textContent = 'Zaloguj się, aby zobaczyć pełny profil.';
+                    } else {
+                        const bioText = p.bio || p.quote || p.job || p.verse || '';
+                        const shortBio = bioText.length > 90 ? bioText.substring(0, 90) + '...' : bioText;
+                        descEl.textContent = `"${shortBio}"`;
+                    }
                 }
             });
 
@@ -9472,17 +9494,25 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
             window._currentModalProfileSlug = p.slug || slug;
 
+            const _guestModal = !document.body.classList.contains('user-is-authenticated');
+            const _privModal = window.LuminaPrivacy;
+            const _missionModal = p.isMissionAccount || p.isMission || (slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(slug.toLowerCase()));
+            const _maskModal = _guestModal && !_missionModal;
+            const dispName = _maskModal ? (_privModal ? _privModal.firstName(p.name) : String(p.name || '').split(/\s+/)[0]) : p.name;
+            const dispLoc = _maskModal ? (_privModal ? _privModal.region(p.city) : 'Polska') : (p.city || 'Polska');
+
             const mImg = document.getElementById('mImg');
             if (mImg) {
                 const finalAv = isLuminaRealPhoto(p.avatar) ? p.avatar : 'lumina_icon.jpg';
-                mImg.innerHTML = `<img loading="lazy" decoding="async" src="${finalAv}" alt="${p.name}" style="width:90px;height:90px;border-radius:50%;object-fit:cover;border:3px solid #a855f7;box-shadow:0 0 18px rgba(168,85,247,0.5);margin:0 auto;display:block;">`;
+                mImg.innerHTML = `<img loading="lazy" decoding="async" src="${finalAv}" alt="${dispName}" style="width:90px;height:90px;border-radius:50%;object-fit:cover;border:3px solid #a855f7;box-shadow:0 0 18px rgba(168,85,247,0.5);margin:0 auto;display:block;">`;
             }
 
             const mName = document.getElementById('mName');
             const isMission = p.isMissionAccount || p.isMission || (slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(slug.toLowerCase())) || (p.name && (p.name.toLowerCase().includes('christian culture') || p.name.toLowerCase().includes('portal lumina') || p.name.toLowerCase().includes('studio dobrego słowa') || p.name.toLowerCase().includes('osobowość +')));
             if (mName) {
                 const hasValidAge = !isMission && p.age && Number(p.age) > 0 && p.profileCompleted !== false && !p.needsProfileCompletion && (p.hasRealPhoto !== false);
-                mName.textContent = `${p.name}${hasValidAge ? ', ' + p.age : ''}`;
+                const dispAge = hasValidAge ? (_maskModal ? ((_privModal && _privModal.ageRange(p.age)) ? ', ' + _privModal.ageRange(p.age) : '') : ', ' + p.age) : '';
+                mName.textContent = `${dispName}${dispAge}`;
             }
 
             const isFounderOrMission = p.isFounder || p.isMissionAccount;
@@ -9493,22 +9523,23 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
             const mLoc = document.getElementById('mLoc');
             if (mLoc) {
-                const matchPart = (scoreLabel && scoreLabel !== 'Wymaga profilu') 
+                const matchPart = (!_maskModal && scoreLabel && scoreLabel !== 'Wymaga profilu') 
                     ? (scoreLabel === '0%' 
                         ? `  •  <span style="color:#9ca3af;font-weight:700;"><i class="fa-solid fa-heart-crack"></i> Dopasowanie: 0%</span>` 
                         : `  •  <span style="color:#ec4899;font-weight:700;"><i class="fa-solid fa-heart-pulse"></i> Dopasowanie: ${scoreLabel}</span>`) 
                     : '';
-                mLoc.innerHTML = `📍 ${p.city || 'Polska'}${matchPart}  •  <span style="color:#c084fc;font-weight:700;">${badgeLabel}</span>`;
+                mLoc.innerHTML = `📍 ${dispLoc}${matchPart}  •  <span style="color:#c084fc;font-weight:700;">${_maskModal ? 'Profil Społeczności' : badgeLabel}</span>`;
             }
 
             const mDesc = document.getElementById('mDesc');
             if (mDesc) {
-                mDesc.textContent = `"${p.bio || p.job || 'Chrześcijanin szukający Bożej relacji i wspólnoty.'}"`;
+                mDesc.textContent = _maskModal ? 'Zaloguj się, aby zobaczyć pełny profil.' : `"${p.bio || p.job || 'Chrześcijanin szukający Bożej relacji i wspólnoty.'}"`;
             }
 
             // Fill Faith & Life Badges (Makieta 6 & 1)
             const mBadgesBox = document.getElementById('mFaithBadgesBox');
-            if (mBadgesBox) {
+            if (mBadgesBox) mBadgesBox.style.display = _maskModal ? 'none' : '';
+            if (mBadgesBox && !_maskModal) {
                 const defaultBadges = [
                     { type: 'prayer', icon: 'fa-hands-praying', text: p.prayerHabit || 'Codzienna modlitwa' },
                     { type: 'worship', icon: 'fa-church', text: p.worshipDay || (p.denom === 'Rzymskokatolickie' ? 'Msza Święta' : 'Niedzielne nabożeństwo') },
@@ -9537,7 +9568,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             if (mToggleText) mToggleText.textContent = 'Szczegóły ▾';
 
             // Ukryj cały boks dopasowania dla profili misyjnych, własnego profilu lub 0%
-            if (isMission || scoreLabel === 'Twój profil' || scoreLabel === '0%') {
+            if (_maskModal || isMission || scoreLabel === 'Twój profil' || scoreLabel === '0%') {
                 if (mMatchBox) mMatchBox.style.display = 'none';
             } else {
                 if (mMatchBox) mMatchBox.style.display = 'block';
@@ -9629,6 +9660,10 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
         window.navigateToFullProfile = function(e) {
             if (e && e.preventDefault) e.preventDefault();
+            if (!document.body.classList.contains('user-is-authenticated')) {
+                window.location.href = '/lumina?action=login';
+                return;
+            }
 
             const slug = window._currentModalProfileSlug || '';
             if (slug === 'cezaryrgowski') window.location.href = 'lumina.cezaryrogowski.html';
@@ -15416,6 +15451,7 @@ window.addEventListener('lumina-auth-state', () => {
     <!-- Przełącznik motywu (#luminaThemeSwitchBtn) przeniesiony na górną belkę (.lumina-nav-actions) -->
     <script defer src="/js/cc-owner-push-test.js?v=20261008_sender2"></script>
     <script src="/js/lumina-photo-nudge.js?v=20261011_1" defer></script>
+    <script src="js/lumina-privacy.js?v=20261230_privacy2" defer></script>
     <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
     <script src="/js/lumina-member-home.js?v=20261014_zbyszek_off" defer></script>
 <script src="/js/lumina-support-project.js?v=20260921_support_project_v3" defer></script>
