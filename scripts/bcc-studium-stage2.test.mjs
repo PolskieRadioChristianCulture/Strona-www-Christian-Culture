@@ -56,7 +56,7 @@ test('Stage 2 Reference Data Integrity: Dictionary (60), Topics (24), Synopsis &
   const syn = JSON.parse(fs.readFileSync(path.join(REF_DIR, 'synopsis.json'), 'utf8'));
   const books = JSON.parse(fs.readFileSync(path.join(REF_DIR, 'books-intro.json'), 'utf8'));
 
-  assert.equal(dict.count, 60);
+  assert.equal(dict.count, 160);
   assert.equal(topics.count, 24);
   assert.equal(syn.counts.pericopes, 23);
   assert.equal(syn.counts.prophecies, 20);
@@ -107,7 +107,7 @@ test('Stage 2 Playwright E2E: Topic Concordance, Słownik & 66 Ksiąg, 4-Column 
     // 2. Tab 6: Słownik & 66 Ksiąg
     await page.click('#stTabSlownik');
     await page.waitForSelector('#stRefContent .st-dict-card');
-    assert.equal(await page.locator('#stRefContent .st-dict-card').count(), 60);
+    assert.equal(await page.locator('#stRefContent .st-dict-card').count(), 160);
     await page.fill('#stRefSearch', 'Szabat');
     await page.waitForFunction(() => document.querySelectorAll('#stRefContent .st-dict-card').length <= 3);
     // Click a verse reference chip inside the dictionary card to expand live BCC PL preview

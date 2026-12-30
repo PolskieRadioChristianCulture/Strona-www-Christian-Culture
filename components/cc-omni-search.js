@@ -5595,7 +5595,7 @@
         justify-content: center;
       }
       @media (min-width: 641px) {
-        .cc-omni-shortcuts { grid-template-columns: repeat(8, 84px); }
+        .cc-omni-shortcuts { grid-template-columns: repeat(9, 78px); }
       }
       .cc-omni-shortcut {
         display: flex;
@@ -10771,6 +10771,7 @@ ${isStandalonePage ? '' : `
     { label: 'YouTube', url: 'https://www.youtube.com/@ChristianCultureTV', icon: 'play', external: true },
     { label: 'Kanały', url: '/kanaly', icon: 'tv' },
     { label: 'Akademia', url: '/akademia', icon: 'book' },
+    { label: 'Słownik', url: '/biblia-christian-culture/studium/#slownik', icon: 'scroll' },
     { label: 'Podcasty', url: '/podcasty', icon: 'mic' },
     { label: 'Portal CCN', url: '/news', icon: 'news' },
     { label: 'LUMINA', url: '/lumina', icon: 'people' },
