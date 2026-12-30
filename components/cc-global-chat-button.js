@@ -7579,7 +7579,7 @@
 
   // @007 (L0 23.11.2026): Lumi Messenger działa na każdej stronie — bez lumina-db.js czat nie odbierał nowych
   // wiadomości na żywo, a wysłana wiadomość przepadała. Ten sam adres modułu co cc-global-auth.js (jedna instancja Firebase).
-  const CC_LUMINA_DB_URL = '/lumina-db.js?v=20261013_notifsafe1';
+  const CC_LUMINA_DB_URL = '/lumina-db.js?v=20261230_facebook1';
   let ccDbPromise = null;
   function ccHasDb() { return !!(window.LuminaDB && typeof window.LuminaDB.subscribeToPublicChat === 'function' && typeof window.LuminaDB.sendPublicChatMessage === 'function'); }
   window.ccEnsureLuminaDb = function () {

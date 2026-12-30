@@ -39,7 +39,7 @@
   window.__ccOrganizerSync = true;
 
   var PROJECT = 'lumina-cc';
-  var LUMINA_DB_URL = '/lumina-db.js?v=20261013_notifsafe1';
+  var LUMINA_DB_URL = '/lumina-db.js?v=20261230_facebook1';
   var TS_KEY = 'organizer2027-sync-ts-v1';
   var DIRTY_KEY = 'organizer2027-sync-dirty-v1';
   var META_KEYS = ['organizer2027-edycja', 'organizer2027-ostatnia-strona'];

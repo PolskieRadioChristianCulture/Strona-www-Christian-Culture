@@ -14,7 +14,7 @@ function setup(read,write=async()=>{}){
  authSubscribers:[(user,profile)=>updates.push({user,profile})],
  onAuthStateChanged:(_auth,callback)=>{observer=callback;},getDoc:read,
  doc:(_db,collection,id)=>({collection,id}),setDoc:async(ref,data,options)=>{writes.push({ref,data});await write(ref,data,options);},
- detectLuminaOfficialIdentity:()=>null,LUMINA_RESERVED_PROFILE_SLUGS:[],isLuminaRealPersonPhoto:()=>true,
+ detectLuminaOfficialIdentity:()=>null,isFacebookProposalUser:()=>false,LUMINA_RESERVED_PROFILE_SLUGS:[],isLuminaRealPersonPhoto:()=>true,
  serverTimestamp:()=>0,
  localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},
  sessionStorage:{setItem:()=>{}},document:{getElementById:()=>null},
@@ -67,9 +67,9 @@ test('a failed stale write cannot continue into cache or another alias write',as
 test('primary entrypoints request fresh, consistent auth modules',()=>{
  for(const path of ['lumina.html','lumina-tablica.html','lumina-tablica-light.html','lumina-profile.html']){
   const html=readFileSync(path,'utf8');
-  assert.ok(html.includes('lumina-db.js?v=20261013_notifsafe1'));
+  assert.ok(html.includes('lumina-db.js?v=20261230_facebook1'));
   assert.ok(!html.includes('lumina-db.js?v=20261011_odznaki1'));
-  if(html.includes('cc-global-auth.js?v='))assert.ok(html.includes('cc-global-auth.js?v=20261013_auth_notifsafe1'));
+  if(html.includes('cc-global-auth.js?v='))assert.ok(html.includes('cc-global-auth.js?v=20261230_facebook1'));
  }
 });
 test('session regression is included in mandatory CC release gate',()=>{
@@ -80,7 +80,7 @@ test('session regression is included in mandatory CC release gate',()=>{
 test('navigation entrypoints bypass the broken cached bundle',()=>{
  for(const path of ["lumina.html","lumina-profile.html","lumina-tablica.html","lumina-tablica-light.html","lumina.ccwomen.html","lumina.mariusz.html","lumina.osobowoscplus.html","lumina.pawelmurawski.html","lumina.cezaryrgowski.html","lumina.zofiadudek.html","lumina.wiolettarogowska.html"]){
   const html=readFileSync(path,'utf8');
-  assert.ok(html.includes('/lumina-bottom-nav.js?v=20261014_luminav1'),path);
+  assert.ok(html.includes('/lumina-bottom-nav.js?v=20261230_naprawa1'),path);
   assert.ok(!html.includes('lumina-bottom-nav.js?v=20261011_nav_mockup1'),path);
  }
  // Compile without executing DOM code; catches a lost callback closing brace.

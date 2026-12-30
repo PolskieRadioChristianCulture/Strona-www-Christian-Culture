@@ -713,7 +713,7 @@
 
   async function initAuthBridge() {
     try {
-      var mod = await import('/lumina-db.js?v=20261013_notifsafe1');
+      var mod = await import('/lumina-db.js?v=20261230_facebook1');
       if (mod && typeof mod.ensureDbReady === 'function') {
         var ready = await mod.ensureDbReady();
         luminaAuthRef = ready && ready.auth ? ready.auth : null;

@@ -563,8 +563,8 @@
         #directMessagesModal input:focus-visible,
         #directMessagesModal textarea:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     </style>
-    <script type="module" src="lumina-core.js?v=20261013_notifsafe1"></script>
-    <script type="module" src="lumina-security.js?v=20261013_notifsafe1"></script>
+    <script type="module" src="lumina-core.js?v=20261230_facebook1"></script>
+    <script type="module" src="lumina-security.js?v=20261230_facebook1"></script>
     <script type="module" src="lumina-i18n.js?v=20261008_read_cta"></script>
     <script defer src="lumina-terms-modal.js?v=4.1.1_20260909"></script>
     <script src="lumina-sharing-suite.js?v=20261010_light_btn_v2"></script>
@@ -8874,7 +8874,9 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     carousel.scrollLeft = prevScrollLeft;
                 } else {
                     setTimeout(() => {
-                        window.centerMiddleSetPromo(false);
+                        if (typeof window.centerMiddleSetPromo === 'function') {
+                            window.centerMiddleSetPromo(false);
+                        }
                     }, 60);
                 }
                 
@@ -8929,14 +8931,14 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                         img.setAttribute('src', 'avatar_david_leoniuk.jpg');
                     }
                 }
+                const _guestSync = !document.body.classList.contains('user-is-authenticated');
+                const _privSync = window.LuminaPrivacy;
+                const _missionSync = p.isMissionAccount || p.isMission || (slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(slug.toLowerCase()));
+                const _maskSync = _guestSync && !_missionSync;
                 const targetMedia = p.carouselMediaUrl || localStorage.getItem('lumina_carousel_' + slug) || localStorage.getItem('lumina_carousel_' + slug.replace(/^u_/, '')) || p.avatar;
                 if (img && targetMedia) {
                     const finalMedia = isLuminaRealPhoto(targetMedia) ? targetMedia : (isLuminaRealPhoto(p.avatar) ? p.avatar : 'lumina_icon.jpg');
                     img.src = finalMedia;
-                    const _guestSync = !document.body.classList.contains('user-is-authenticated');
-                    const _privSync = window.LuminaPrivacy;
-                    const _missionSync = p.isMissionAccount || p.isMission || (slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(slug.toLowerCase()));
-                    const _maskSync = _guestSync && !_missionSync;
                     img.alt = _maskSync ? (_privSync ? _privSync.firstName(p.name) : String(p.name || slug).split(/\s+/)[0]) : (p.name || slug);
                 }
 
@@ -11255,7 +11257,9 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window.syncAllProfilesToCarousel();
             }
             setTimeout(() => {
-                window.centerMiddleSetPromo(false);
+                if (typeof window.centerMiddleSetPromo === 'function') {
+                    window.centerMiddleSetPromo(false);
+                }
             }, 60);
             setTimeout(() => {
                 window.startCarouselAutoplay();
@@ -11339,14 +11343,18 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
             window.addEventListener('load', () => {
                 setTimeout(() => {
-                    window.centerMiddleSetPromo(false);
+                    if (typeof window.centerMiddleSetPromo === 'function') {
+                        window.centerMiddleSetPromo(false);
+                    }
                     if (typeof window.centerMiddleSetMissionPromo === 'function') {
                         window.centerMiddleSetMissionPromo(false);
                     }
                 }, 80);
             });
             window.addEventListener('resize', () => {
-                window.centerMiddleSetPromo(false);
+                if (typeof window.centerMiddleSetPromo === 'function') {
+                    window.centerMiddleSetPromo(false);
+                }
                 if (typeof window.centerMiddleSetMissionPromo === 'function') {
                     window.centerMiddleSetMissionPromo(false);
                 }

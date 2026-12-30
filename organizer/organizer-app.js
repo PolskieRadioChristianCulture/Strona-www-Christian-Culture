@@ -479,7 +479,7 @@ async function resolveFirebaseIdToken() {
   if (!hasLocalLuminaSessionHint()) return '';
   try {
     const timeoutPromise = new Promise((resolve) => setTimeout(() => resolve(''), 1800));
-    const loadPromise = import('/lumina-db.js?v=20261013_notifsafe1').then(async (mod) => {
+    const loadPromise = import('/lumina-db.js?v=20261230_facebook1').then(async (mod) => {
       if (typeof mod?.waitForAuthReady === 'function') {
         await Promise.race([mod.waitForAuthReady(), new Promise((r) => setTimeout(r, 1200))]);
       }

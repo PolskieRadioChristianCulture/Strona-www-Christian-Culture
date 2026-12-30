@@ -11,7 +11,7 @@ if (location.origin === 'https://polskieradio.cc') {
   document.getElementById('room-slot').append(frame);
 
   try {
-    const auth = await import('/lumina-db.js?v=20261013_notifsafe1');
+    const auth = await import('/lumina-db.js?v=20261230_facebook1');
     await auth.ensureDbReady();
     auth.onAuthChange(user => {
       const active = !!user && !user.isAnonymous;

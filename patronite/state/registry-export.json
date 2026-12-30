@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23T15:00:00.449Z",
+  "exportedAt": "2026-12-30T15:00:01.437Z",
   "flags": [
     {
       "key": "kill_switch",
@@ -14,8 +14,8 @@
       "updated_by": "owner_l0_2026-11-20"
     }
   ],
-  "jobsCount": 11,
-  "zrzutkaJobsCount": 11,
+  "jobsCount": 14,
+  "zrzutkaJobsCount": 14,
   "jobs": [
     {
       "job_id": "PAT-20261123-mission-report",
@@ -1512,6 +1512,414 @@
           "created_at": "2026-12-21T06:00:00.920Z"
         }
       ]
+    },
+    {
+      "job_id": "PAT-20261225-thank-you",
+      "created_at": "2026-12-25T07:00:00.808Z",
+      "scheduled_for": "2026-12-25T10:00:00+01:00",
+      "prep_at": "2026-12-25T08:00:00+01:00",
+      "series_type": "thank-you",
+      "title": "Dzięki, że jesteś: światło Ewangelii rozjaśnia dom przed szabatem",
+      "topic_key": "src-thankyou-bible-JHN-3-16",
+      "content_hash": "e64e99f7c5ae03e78d53d3d694d0714446b6e24872f8e471c7202df2cc4e021c",
+      "sources_json": "[{\"sourceName\":\"Uwspółcześniona Biblia Gdańska (polskieradio.cc/werset-dnia)\",\"sourceRef\":\"data/bible/szukaj-ubg.json#JHN:3:16\",\"verifiedDate\":\"2026-12-25\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/werset-dnia\",\"claim\":\"Nadzieja w Chrystusie i spokojne wejście w dzień Pańskiego odpoczynku (Ewangelia Jana 3:16)\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 65, zajawka 143, treść 1493).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano werset Ewangelia Jana 3:16 w UBG-2025.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 814 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261225-thank-you\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261225-thank-you\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261225-thank-you",
+      "remote_post_id": "PAT-20261225-thank-you",
+      "verified_at": "2026-12-25T07:00:00.806Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "Uwspółcześniona Biblia Gdańska (polskieradio.cc/werset-dnia)",
+          "sourceRef": "data/bible/szukaj-ubg.json#JHN:3:16",
+          "verifiedDate": "2026-12-25",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/werset-dnia",
+          "claim": "Nadzieja w Chrystusie i spokojne wejście w dzień Pańskiego odpoczynku (Ewangelia Jana 3:16)"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 65, zajawka 143, treść 1493)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano werset Ewangelia Jana 3:16 w UBG-2025."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 814 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261225-thank-you-EV-1",
+          "job_id": "PAT-20261225-thank-you",
+          "claim": "Nadzieja w Chrystusie i spokojne wejście w dzień Pańskiego odpoczynku (Ewangelia Jana 3:16)",
+          "status": "ZREALIZOWANE",
+          "source_name": "Uwspółcześniona Biblia Gdańska (polskieradio.cc/werset-dnia)",
+          "source_ref": "data/bible/szukaj-ubg.json#JHN:3:16",
+          "verified_date": "2026-12-25",
+          "created_at": "2026-12-25T07:00:00.809Z"
+        }
+      ]
+    },
+    {
+      "job_id": "PAT-20261228-mission-report",
+      "created_at": "2026-12-28T06:00:00.973Z",
+      "scheduled_for": "2026-12-28T09:00:00+01:00",
+      "prep_at": "2026-12-28T07:00:00+01:00",
+      "series_type": "mission-report",
+      "title": "Dziennik Misji: 104 rozdziałów Księgi Rodzaju już w Biblii Audio CC",
+      "topic_key": "src-biblia-audio-progress",
+      "content_hash": "fbffe8dd67dcf1dabbea59ef2d3508704def2020ae90d63dc3531aaa13b06979",
+      "sources_json": "[{\"sourceName\":\"polskieradio.cc/biblia-audio\",\"sourceRef\":\"biblia-audio/data/catalog.json\",\"verifiedDate\":\"2026-12-28\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/biblia-audio\",\"claim\":\"Udostępniliśmy już 104 z 104 rozdziałów Księgi Rodzaju w serii Biblia Audio CC\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 67, zajawka 144, treść 1314).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 712 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=350 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261228-mission-report\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261228-mission-report\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261228-mission-report",
+      "remote_post_id": "PAT-20261228-mission-report",
+      "verified_at": "2026-12-28T06:00:00.969Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "polskieradio.cc/biblia-audio",
+          "sourceRef": "biblia-audio/data/catalog.json",
+          "verifiedDate": "2026-12-28",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/biblia-audio",
+          "claim": "Udostępniliśmy już 104 z 104 rozdziałów Księgi Rodzaju w serii Biblia Audio CC"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 67, zajawka 144, treść 1314)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 712 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=350 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261228-mission-report-EV-1",
+          "job_id": "PAT-20261228-mission-report",
+          "claim": "Udostępniliśmy już 104 z 104 rozdziałów Księgi Rodzaju w serii Biblia Audio CC",
+          "status": "ZREALIZOWANE",
+          "source_name": "polskieradio.cc/biblia-audio",
+          "source_ref": "biblia-audio/data/catalog.json",
+          "verified_date": "2026-12-28",
+          "created_at": "2026-12-28T06:00:00.974Z"
+        }
+      ]
+    },
+    {
+      "job_id": "PAT-20261230-behind-the-scenes",
+      "created_at": "2026-12-30T15:00:01.154Z",
+      "scheduled_for": "2026-12-30T18:00:00+01:00",
+      "prep_at": "2026-12-30T16:00:00+01:00",
+      "series_type": "behind-the-scenes",
+      "title": "Za kulisami CC: jak powstają nagrania Studia Dobrego Słowa i Biblii Audio",
+      "topic_key": "src-behind-scenes-audio-vod-ccn",
+      "content_hash": "1be516707667d91ae7e1cb21d457725e8fa1a7e4eaf9988f6e86b17ca98ee644",
+      "sources_json": "[{\"sourceName\":\"polskieradio.cc/vod & /news\",\"sourceRef\":\"data/ecosystem-map.json + vod.html + news.html\",\"verifiedDate\":\"2026-12-30\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/vod\",\"claim\":\"Jak powstają słuchowiska Biblia Audio, wykłady Studio Dobrego Słowa i artykuły CCN News\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 73, zajawka 151, treść 1292).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 714 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261230-behind-the-scenes\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261230-behind-the-scenes\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261230-behind-the-scenes",
+      "remote_post_id": "PAT-20261230-behind-the-scenes",
+      "verified_at": "2026-12-30T15:00:01.151Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "polskieradio.cc/vod & /news",
+          "sourceRef": "data/ecosystem-map.json + vod.html + news.html",
+          "verifiedDate": "2026-12-30",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/vod",
+          "claim": "Jak powstają słuchowiska Biblia Audio, wykłady Studio Dobrego Słowa i artykuły CCN News"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 73, zajawka 151, treść 1292)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 714 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261230-behind-the-scenes-EV-1",
+          "job_id": "PAT-20261230-behind-the-scenes",
+          "claim": "Jak powstają słuchowiska Biblia Audio, wykłady Studio Dobrego Słowa i artykuły CCN News",
+          "status": "ZREALIZOWANE",
+          "source_name": "polskieradio.cc/vod & /news",
+          "source_ref": "data/ecosystem-map.json + vod.html + news.html",
+          "verified_date": "2026-12-30",
+          "created_at": "2026-12-30T15:00:01.155Z"
+        }
+      ]
     }
   ],
   "zrzutkaJobs": [
@@ -2744,6 +3152,348 @@
             "passed": true,
             "status": "PASS",
             "message": "Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261225-thank-you",
+      "patronite_job_id": "PAT-20261225-thank-you",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-25T07:00:01.106Z",
+      "scheduled_for": "2026-12-25T10:00:00+01:00",
+      "prep_at": "2026-12-25T08:00:00+01:00",
+      "series_type": "thank-you",
+      "title": "Dzięki, że jesteś: światło Ewangelii rozjaśnia dom przed szabatem",
+      "topic_key": "src-thankyou-bible-JHN-3-16",
+      "content_hash": "bbf526097fbe2ffd0450c69372e662cb77df9015a6daad0fcf0bae02854b4310",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 65, zajawka 145, treść 1496).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano werset Ewangelia Jana 3:16 w UBG-2025.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 812 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261225-thank-you\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261225-thank-you\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261225-thank-you",
+      "remote_update_id": "ZRZ-20261225-thank-you",
+      "verified_at": "2026-12-25T07:00:01.105Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 65, zajawka 145, treść 1496)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano werset Ewangelia Jana 3:16 w UBG-2025."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 812 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-biblia-gdanska.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261228-mission-report",
+      "patronite_job_id": "PAT-20261228-mission-report",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-28T06:00:01.333Z",
+      "scheduled_for": "2026-12-28T09:00:00+01:00",
+      "prep_at": "2026-12-28T07:00:00+01:00",
+      "series_type": "mission-report",
+      "title": "Dziennik Misji: 104 rozdziałów Księgi Rodzaju już w Biblii Audio CC",
+      "topic_key": "src-biblia-audio-progress",
+      "content_hash": "1d59c209b7fa92653007c1179c11b5f2e207b6f942e939eed99ee9afe4d6e125",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 67, zajawka 144, treść 1316).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 710 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=350 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261228-mission-report\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261228-mission-report\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261228-mission-report",
+      "remote_update_id": "ZRZ-20261228-mission-report",
+      "verified_at": "2026-12-28T06:00:01.331Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 67, zajawka 144, treść 1316)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 710 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=350 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261230-behind-the-scenes",
+      "patronite_job_id": "PAT-20261230-behind-the-scenes",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-30T15:00:01.433Z",
+      "scheduled_for": "2026-12-30T18:00:00+01:00",
+      "prep_at": "2026-12-30T16:00:00+01:00",
+      "series_type": "behind-the-scenes",
+      "title": "Za kulisami CC: jak powstają nagrania Studia Dobrego Słowa i Biblii Audio",
+      "topic_key": "src-behind-scenes-audio-vod-ccn",
+      "content_hash": "1be516707667d91ae7e1cb21d457725e8fa1a7e4eaf9988f6e86b17ca98ee644",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 73, zajawka 151, treść 1292).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 712 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261230-behind-the-scenes\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261230-behind-the-scenes\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261230-behind-the-scenes",
+      "remote_update_id": "ZRZ-20261230-behind-the-scenes",
+      "verified_at": "2026-12-30T15:00:01.432Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 73, zajawka 151, treść 1292)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 712 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-sprzet-studio.jpg"
           },
           {
             "id": "links_valid",

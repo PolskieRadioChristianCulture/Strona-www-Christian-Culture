@@ -15,7 +15,7 @@ function extract(name) {
 }
 
 test('chat loads the LUMINA database on pages that do not include it (live chat everywhere)', () => {
-  assert.match(chat, /const CC_LUMINA_DB_URL = '\/lumina-db\.js\?v=20261013_notifsafe1'/);
+  assert.match(chat, /const CC_LUMINA_DB_URL = '\/lumina-db\.js\?v=20261230_facebook1'/);
   assert.match(chat, /window\.ccEnsureLuminaDb = function/);
   assert.match(chat, /throw new Error\('lumina-db-unavailable'\)/);
 });

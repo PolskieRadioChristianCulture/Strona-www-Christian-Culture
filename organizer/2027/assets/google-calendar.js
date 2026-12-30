@@ -14,7 +14,7 @@
   if(window.__ccOrganizerGcal) return; window.__ccOrganizerGcal=true;
 
   var ENGINE_URL='/js/holos-calendar-sync.js?v=20261227_gcal_organizer1';
-  var LUMINA_DB_URL='/lumina-db.js?v=20261013_notifsafe1';
+  var LUMINA_DB_URL='/lumina-db.js?v=20261230_facebook1';
   var PENDING_KEY='organizer2027-gcal-redirect-pending';
   var GOOGLE_OAUTH_VERIFIED=false;
   var pn=parseInt((document.body&&document.body.dataset.page)||'0',10)||0;

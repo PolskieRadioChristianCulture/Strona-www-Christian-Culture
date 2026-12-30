@@ -1,7 +1,79 @@
 {
-  "lastPromotedIndex": 4,
-  "lastPromotedDate": "2026-12-26",
+  "lastPromotedIndex": 7,
+  "lastPromotedDate": "2026-12-30",
   "history": [
+    {
+      "date": "2026-12-30",
+      "channelName": "Top Seven",
+      "handle": "@TopSeven_CC",
+      "url": "https://www.youtube.com/@TopSeven_CC/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "MXCqqVRq50M7Ycd6bjGk"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "channelName": "CC Men",
+      "handle": "@CCMen7",
+      "url": "https://www.youtube.com/@CCMen7/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "aDkvksuPPYScq1CHYVz3"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "channelName": "CC Women",
+      "handle": "@CCWomen7",
+      "url": "https://www.youtube.com/@CCWomen7/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "7BrQQyiyUkUTuXqsUiMF"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "channelName": "Werset Dnia",

@@ -1,5 +1,5 @@
 // Page adapter for the existing LUMINA Google session. No separate auth client.
-export function mountAccount(root = document, loadSession = () => import('/lumina-db.js?v=20261013_notifsafe1')) {
+export function mountAccount(root = document, loadSession = () => import('/lumina-db.js?v=20261230_facebook1')) {
   const login = root.getElementById('accountLogin');
   const menu = root.getElementById('accountMenu');
   const avatar = root.getElementById('accountAvatar');

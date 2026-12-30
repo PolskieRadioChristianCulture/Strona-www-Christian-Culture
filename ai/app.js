@@ -8290,7 +8290,7 @@ async function ensureLuminaDb() {
     return luminaDb;
   }
   try {
-    const mod = await import('/lumina-db.js?v=20261013_notifsafe1');
+    const mod = await import('/lumina-db.js?v=20261230_facebook1');
     luminaDb = mod;
     return luminaDb;
   } catch {

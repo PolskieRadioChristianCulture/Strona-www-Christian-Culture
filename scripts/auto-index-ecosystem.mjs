@@ -55,7 +55,7 @@ const existingUrls = new Set(catalog.items.map(i => normUrl(i.url)));
 
 const scanTargets = [
   { rel: 'wiara-poza-scena/index.html', url: `${BASE}/wiara-poza-scena/`, category: 'Wiara poza sceną', type: 'section', tags: ['wiara poza sceną', 'świadectwa', 'wywiady', 'artykuły', 'gwiazdy'] },
-  { rel: 'wiara-poza-scena/agnieszka-chylinska/index.html', url: `${BASE}/wiara-poza-scena/agnieszka-chylinska/`, category: 'Wiara poza sceną', type: 'article', tags: ['wiara poza sceną', 'agnieszka chylińska', 'artykuł', 'ewangelia'] },
+  { rel: 'wiara-poza-scena/agnieszka-chylinska/index.html', url: `${BASE}/wiara-poza-scena/agnieszka-chylinska/`, category: 'Wiara poza sceną', type: 'page', tags: ['wiara poza sceną', 'agnieszka chylińska', 'artykuł', 'ewangelia'] },
   { rel: 'sylwestrowa-samotnosc/index.html', url: `${BASE}/sylwestrowa-samotnosc/`, category: 'Książki', type: 'book', tags: ['książka', 'sylwestrowa samotność', 'wioletta rogowska', 'ebook'] },
   { rel: 'news/podkowa-lesna/index.html', url: `${BASE}/news/podkowa-lesna/`, category: 'CCN News', type: 'page', tags: ['ccn news', 'wiadomości lokalne', 'podkowa leśna', 'mazowsze', 'miasto-ogród'] },
   { rel: 'news/dilbeek/index.html', url: `${BASE}/news/dilbeek/`, category: 'CCN News', type: 'page', tags: ['ccn news', 'wiadomości lokalne', 'dilbeek', 'belgia', 'polonia'] },
@@ -72,7 +72,7 @@ if (fs.existsSync(wpsRoot)) {
         rel,
         url: `${BASE}/wiara-poza-scena/${ent.name}/`,
         category: 'Wiara poza sceną',
-        type: 'article',
+        type: 'page',
         tags: ['wiara poza sceną', ent.name.replace(/-/g, ' '), 'świadectwo', 'artykuł']
       });
     }

@@ -92,7 +92,7 @@ test('LUMINA discovery cards provide native keyboard links to real destinations 
       assert.equal(card.hasAttribute('onclick'), false, 'navigation must work without a toast or JavaScript controller');
       assert.equal(card.tabIndex, 0);
       assert.ok(card.textContent.trim());
-      assert.equal(card.querySelector('i').getAttribute('aria-hidden'), 'true');
+      assert.equal(card.querySelector('i, svg').getAttribute('aria-hidden'), 'true');
     }
     const target = win.document.getElementById('odkrywaj');
     assert.ok(target);

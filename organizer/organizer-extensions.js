@@ -483,7 +483,7 @@ export function initOrganizerExtensions(ctx) {
   async function ensureGcalEngine() {
     if (!window.luminaAuth && !window.firebaseAuth) {
       try {
-        const dbMod = await import('/lumina-db.js?v=20261013_notifsafe1');
+        const dbMod = await import('/lumina-db.js?v=20261230_facebook1');
         if (typeof dbMod?.ensureDbReady === 'function') {
           await Promise.race([dbMod.ensureDbReady(), new Promise((r) => setTimeout(r, 2500))]);
         }
@@ -1133,7 +1133,7 @@ export function initOrganizerExtensions(ctx) {
     }
     if (!ldb) {
       try {
-        const mod = await import('/lumina-db.js?v=20261013_notifsafe1');
+        const mod = await import('/lumina-db.js?v=20261230_facebook1');
         ldb = mod || window.LuminaDB || null;
       } catch {}
     }

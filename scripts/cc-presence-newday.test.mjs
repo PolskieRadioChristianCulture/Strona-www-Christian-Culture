@@ -128,7 +128,7 @@ test('profile wizard: decides only on the server profile, a cached copy with the
   assert.match(onb, /state\.redirectTimer = setTimeout\(goToOwnProfile, 2500\);/);
   assert.match(onb, /lumina-profile\.html\?u=/);
   for (const f of ['lumina.html', 'lumina-profile.html', 'lumina-tablica.html', 'lumina-tablica-light.html']) {
-    assert.match(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'), /js\/lumina-onboarding\.js\?v=20261124_photo1/, f);
+    assert.match(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'), /js\/lumina-onboarding\.js\?v=20261230_facebook1/, f);
   }
 });
 

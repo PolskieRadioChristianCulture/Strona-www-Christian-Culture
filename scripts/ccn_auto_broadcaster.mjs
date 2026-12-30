@@ -48,7 +48,7 @@ const BROADCASTER_STATE_PATH = path.join(ROOT, 'data', 'ccn_broadcaster_state.js
 const BROADCASTER_LOG_PATH = path.join(ROOT, 'data', 'ccn_broadcaster_log.json');
 const CATALOG_PATH = path.join(ROOT, 'szukaj', 'catalog.json');
 const ARTICLES_TS_PATH = path.join(ROOT, 'portals', 'ccn-news', 'src', 'data', 'articles.ts');
-const VERSES_365_PATH = path.join(ROOT, 'data', 'werset_dnia_365_ubg.json');
+const VERSES_365_PATH = path.join(ROOT, 'data', 'werset_dnia_365_bcc.json');
 
 // Załaduj zmienne środowiskowe
 function loadEnv() {
@@ -652,36 +652,44 @@ function getAllEcosystemCandidates() {
   ];
   for (const b of books) addCandidate(b);
 
-  // 2. WERSET DNIA — 365 UNIKALNYCH WERSETÓW UBG (ZERO POWTÓRZEŃ)
-  // Wczytujemy pełną bazę 365 wersetów z werset_dnia_365_ubg.json z priorytetem bieżącego dnia roku
+  // 2. WERSET DNIA — WYŁĄCZNIE ZWERYFIKOWANE WERSETY BIBLIA CHRISTIAN CULTURE (ZERO UBG)
+  // Zasada Prezesa CC z 20.12.2026: w CCN News cytujemy wyłącznie BCC (warstwa Przekład).
+  // Wpisy pending/niezweryfikowane są pomijane — nigdy nie podstawiamy UBG ani innego przekładu.
   if (fs.existsSync(VERSES_365_PATH)) {
     try {
       const versesData = JSON.parse(fs.readFileSync(VERSES_365_PATH, 'utf8'));
       if (Array.isArray(versesData.verses)) {
-        // Oblicz bieżący dzień roku (1-365)
         const now = new Date();
         const startOfYear = new Date(now.getFullYear(), 0, 0);
         const dayOfYear = Math.max(1, Math.min(365, Math.floor((now - startOfYear) / (1000 * 60 * 60 * 24))));
 
-        // Sortowanie rotacyjne: dzisiejszy dzień roku na czele, a po nim kolejne
-        const sortedVerses = [...versesData.verses].sort((a, b) => {
+        const bccVerses = versesData.verses
+          .map((v, idx) => ({ ...v, day: v.day || idx + 1 }))
+          .filter(v => !v.pending && v.text && v.reference);
+
+        const sortedVerses = bccVerses.sort((a, b) => {
           const distA = (a.day - dayOfYear + 365) % 365;
           const distB = (b.day - dayOfYear + 365) % 365;
           return distA - distB;
         });
 
         for (const v of sortedVerses) {
-          const cleanHook = (v.hook || '').replace(/[\.\?!]+$/, '').trim();
+          const cleanText = String(v.text).trim();
+          const cleanRef = String(v.reference).trim();
+          const bccUrl = v.url && String(v.url).startsWith('/')
+            ? `https://polskieradio.cc${v.url}`
+            : `https://polskieradio.cc/werset-dnia?day=${v.day}`;
           addCandidate({
             day: v.day,
-            reference: v.reference,
-            text: v.text,
+            reference: cleanRef,
+            text: cleanText,
             theme: v.theme || '',
-            hook: v.hook || '',
-            title: `Werset Dnia: „${cleanHook}” (${v.reference}, UBG)`,
-            lead: `„${v.text}” (${v.reference}, UBG)`,
-            url: `https://polskieradio.cc/werset-dnia?day=${v.day}`,
-            image: getVerseGraphicRelativePath(v, ROOT), // dedykowana wygenerowana grafika tematyczna dla każdego wersetu
+            hook: v.hook || cleanText.slice(0, 68),
+            source: 'Biblia Christian Culture',
+            title: `Werset Dnia: ${cleanRef} (Biblia Christian Culture)`,
+            lead: `„${cleanText}” (${cleanRef}, Biblia Christian Culture)`,
+            url: bccUrl,
+            image: getVerseGraphicRelativePath(v, ROOT),
             category: 'Werset Dnia',
             type: 'verse',
             tag: '#WersetDnia'
@@ -689,59 +697,11 @@ function getAllEcosystemCandidates() {
         }
       }
     } catch (e) {
-      console.warn('[WARN] Błąd wczytywania bazy 365 wersetów:', e.message);
+      console.warn('[WARN] Błąd wczytywania bazy wersetów BCC:', e.message);
     }
   }
 
-  // Dodatkowe historyczne wersety z dedykowanymi grafikami
-  const legacyVerses = [
-    {
-      title: 'Werset Dnia: „Ty jesteś Bogiem, który mnie widzi” (Rdz 16:13, UBG)',
-      lead: '„I nazwała PANA, który mówił do niej: Ty jesteś Bogiem, który mnie widzi. Powiedziała bowiem: Czyż tu nie spoglądałam na tego, który widzi mnie?” (Rdz 16:13)',
-      url: 'https://polskieradio.cc/mojabiblia?ref=GEN.16.13',
-      image: 'images/news/art-rdz16-17-hagar-el-roi.jpg',
-      category: 'Werset Dnia',
-      type: 'verse',
-      tag: '#WersetDnia'
-    },
-    {
-      title: 'Werset Dnia: „Spójrz teraz na niebo i policz gwiazdy...” (Rdz 15:5, UBG)',
-      lead: '„Spójrz teraz na niebo i policz gwiazdy, jeśli będziesz mógł je policzyć; i powiedział mu: Takie będzie twoje potomstwo.” (Rdz 15:5, UBG)',
-      url: 'https://polskieradio.cc/mojabiblia?ref=GEN.15.5',
-      image: 'images/news/art-rdz15-abram-gwiazdy.jpg',
-      category: 'Werset Dnia',
-      type: 'verse',
-      tag: '#WersetDnia'
-    },
-    {
-      title: 'Werset Dnia: „Czy Sędzia całej ziemi nie postąpi sprawiedliwie?” (Rdz 18:25, UBG)',
-      lead: '„Niech to będzie dalekie od ciebie, by zabić sprawiedliwego z niegodziwym (...) Czy Sędzia całej ziemi nie postąpi sprawiedliwie?” (Rdz 18:25, UBG)',
-      url: 'https://polskieradio.cc/mojabiblia?ref=GEN.18.25',
-      image: 'images/news/art-rdz18-mamre-wstawiennictwo.jpg',
-      category: 'Werset Dnia',
-      type: 'verse',
-      tag: '#WersetDnia'
-    },
-    {
-      title: 'Werset Dnia: „Pamiętaj o dniu szabatu, aby go święcić” (Wj 20:8, UBG)',
-      lead: '„Pamiętaj o dniu szabatu, aby go święcić. Sześć dni będziesz pracował, ale siódmy dzień jest szabatem PANA.” (Wj 20:8-10, UBG)',
-      url: 'https://polskieradio.cc/prawo/dziesiec-przykazan-bozych-biblia-jakub-wujek-bjw-dekalog',
-      image: 'images/news/art-dekalog-dziesiec-przykazan-wujek.jpg',
-      category: 'Werset Dnia',
-      type: 'verse',
-      tag: '#Dekalog'
-    },
-    {
-      title: 'Werset Dnia: „Wy myśleliście o złu przeciwko mnie, ale Bóg obrócił to w dobro” (Rdz 50:20, UBG)',
-      lead: '„Wy wprawdzie myśleliście o złu przeciwko mnie, ale Bóg obrócił to w dobro, by zachować przy życiu liczny lud.” (Rdz 50:20, UBG)',
-      url: 'https://polskieradio.cc/akademia/kurscodzienny/dzien-31',
-      image: 'images/news/art-z-biblia-za-pan-brat-dzien-31-bog-obrocil-to-w-dobro.jpg',
-      category: 'Werset Dnia',
-      type: 'verse',
-      tag: '#WersetDnia'
-    }
-  ];
-  for (const v of legacyVerses) addCandidate(v);
+  // Historyczne wpisy legacyVerses (UBG) zostały trwale wstrzymane zgodnie z zasadą BCC (20.12.2026).
 
   // 3. MUZYKA, PORTALE MUZYCZNE & YOUTUBE
   const musicItems = [
@@ -1153,13 +1113,15 @@ function formatBroadcasterTweet(item) {
       addTags(item.tag || '#KsiazkiCC', '#CezaryRogowski', '#ChristianCulture');
     }
   } else if (item.type === 'verse') {
-    subHeader = '📖 WERSET DNIA (UBG)';
-    if ((item.url || '').includes('akademia')) {
+    subHeader = '📖 WERSET DNIA • Biblia Christian Culture';
+    if ((item.url || '').includes('biblia-christian-culture')) {
+      callToAction = '👉 Biblia Christian Culture:\n';
+    } else if ((item.url || '').includes('akademia')) {
       callToAction = '👉 Akademia Biblijna:\n';
     } else if ((item.url || '').includes('prawo')) {
       callToAction = '👉 Czytaj w serwisie:\n';
     } else {
-      callToAction = '👉 MojaBiblia:\n';
+      callToAction = '👉 Czytaj w Biblii Christian Culture:\n';
     }
     addTags(item.tag || '#WersetDnia', '#SlowoBoze');
   } else if (item.type === 'vod' || (item.url || '').includes('/vod') || item.category === 'Kino VOD') {
@@ -1523,7 +1485,7 @@ function formatBroadcasterTweet(item) {
 
   if (item.type === 'verse') {
     if (item.text) {
-      bodyText = item.reference ? `„${item.text}” (${item.reference}, UBG)` : `„${item.text}”`;
+      bodyText = item.reference ? `„${item.text}” (${item.reference}, Biblia Christian Culture)` : `„${item.text}”`;
       const testTweet = `${header}${subLine}${bodyText}\n\n${callToAction}${url}\n\n${hashtags}`;
       if (estimateXLength(testTweet) > 276 && item.reference) {
         bodyText = `„${item.text}” (${item.reference})`;
@@ -1846,10 +1808,17 @@ async function publishToX(tweetText, imagePath, dryRun = false) {
         const hasComposer = await dlg.locator('[data-testid="tweetTextarea_0"], [data-testid="tweetButton"], div[role="textbox"][contenteditable="true"]').count().catch(() => 0);
         if (hasComposer > 0) continue;
         const closeBtn = dlg.locator('[data-testid="app-bar-close"], button[aria-label="Close"], button[aria-label="Zamknij"], [role="button"][aria-label="Close"], [role="button"][aria-label="Zamknij"]').first();
+        const acceptBtn = dlg.getByRole('button', {
+          name: /^(Got it|Rozumiem|OK|Accept|Agree|Continue|Dismiss|Skip|Not now|Nie teraz|Akceptuję|Zgadzam się|Zamknij|Close)$/i
+        }).first();
         if (await closeBtn.isVisible({ timeout: 500 }).catch(() => false)) {
           console.log('🧹 [CCN Broadcaster] Zamykam wyskakujący baner/modal na X...');
           await closeBtn.click({ force: true }).catch(() => {});
           await page.waitForTimeout(600);
+        } else if (await acceptBtn.isVisible({ timeout: 500 }).catch(() => false)) {
+          console.log('🧹 [CCN Broadcaster] Akceptuję/zamykam komunikat modalny na X (np. Terms of Service)...');
+          await acceptBtn.click({ force: true }).catch(() => {});
+          await page.waitForTimeout(800);
         } else {
           await page.keyboard.press('Escape').catch(() => {});
           await page.waitForTimeout(400);

@@ -274,7 +274,10 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
 
     const updated = loadTablicaFeed(tempFeedPath);
     const pinnedCount = liveFeed.items.filter(item => item.pinned === true).length;
-    assert.equal(updated.items.length, liveFeed.items.length + 1);
+    const staticCount = liveFeed.items.filter(item => item.pinned === true || item.preserved === true).length;
+    const dynamicCount = liveFeed.items.filter(item => !item.pinned && !item.preserved).length;
+    const expectedAfterAdd = staticCount + Math.min(200, dynamicCount + 1);
+    assert.equal(updated.items.length, expectedAfterAdd);
     assert.ok(pinnedCount >= 1);
     assert.equal(updated.items[0].pinned, true, 'Przypięty post musi pozostać pierwszy');
     assert.ok(updated.items.slice(0, pinnedCount).some(item => item.id === 'post-podziekowania'));
@@ -291,7 +294,7 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
     );
     assert.equal(dup.skipped, true);
     assert.equal(dup.reason, 'duplicate_feed_item');
-    assert.equal(loadTablicaFeed(tempFeedPath).items.length, liveFeed.items.length + 1);
+    assert.equal(loadTablicaFeed(tempFeedPath).items.length, expectedAfterAdd);
   } finally {
     if (fs.existsSync(tempFeedPath)) fs.unlinkSync(tempFeedPath);
     if (fs.existsSync(tempStatePath)) fs.unlinkSync(tempStatePath);

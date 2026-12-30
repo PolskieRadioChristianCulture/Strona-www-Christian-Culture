@@ -213,7 +213,7 @@
 
   function ensureLuminaDb() {
     if (!luminaDbModPromise) {
-      luminaDbModPromise = import('/lumina-db.js?v=20261013_notifsafe1')
+      luminaDbModPromise = import('/lumina-db.js?v=20261230_facebook1')
         .then(async function (mod) {
           if (mod && typeof mod.ensureDbReady === 'function') {
             await mod.ensureDbReady();
