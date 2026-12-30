@@ -51,6 +51,8 @@ textarea{min-height:130px;resize:vertical}
 .intentions{display:grid;gap:12px;margin-top:20px;text-align:left}
 .intention{border:1px solid var(--line);border-radius:16px;padding:18px;background:#070707}
 .intention small{color:var(--muted);font-family:system-ui,sans-serif}
+.accept-btn{min-height:48px;padding:10px 18px;background:transparent;color:var(--text);border:1px solid #555;font-size:.95rem}
+.accept-btn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);background:rgba(212,175,55,.12)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:20;padding:18px}
 .modal.open{display:grid}
 .modal-box{max-width:560px;width:100%;background:#0a0a0a;border:1px solid #444;border-radius:24px;padding:32px 24px;text-align:center}
@@ -182,10 +184,11 @@ function render(){
  $('prayers').textContent=prayers.toLocaleString('pl-PL');
  $('intentionsCount').textContent=intentions.length.toLocaleString('pl-PL');
  $('joinBtn').textContent=joined?'Jesteś w\u00a0szyku wojowników':'Dołączam do\u00a0wojowników';
- $('intentions').innerHTML=intentions.map(i=>`<article class="intention"><small>${i.cat} • ${i.name}</small><p>${i.text}</p></article>`).join('');
+ $('intentions').innerHTML=intentions.map((i,idx)=>`<article class="intention"><small>${i.cat} • ${i.name}</small><p>${i.text}</p><button class="accept-btn" type="button" data-accept="${idx}" aria-pressed="${!!i.mine}" aria-label="Przyjęta — modlę się w tej intencji">🙏 przyjęta${i.accepted?` • ${i.accepted}`:''}</button></article>`).join('');
 }
+$('intentions').addEventListener('click',e=>{const b=e.target.closest('[data-accept]');if(!b)return;const i=intentions[+b.dataset.accept];if(!i)return;i.mine=!i.mine;i.accepted=Math.max(0,(i.accepted||0)+(i.mine?1:-1));store.set('bwm-intentions',intentions);if(i.mine)toast('Dziękujemy. Twoja modlitwa została przyjęta.');render()});
 $('joinBtn').onclick=()=>{if(!joined){joined=true;warriors++;store.set('bwm-joined',true);store.set('bwm-warriors',warriors);toast('Witaj w\u00a0szyku, wojowniku modlitwy.')}render()};
-$('prayBtn').onclick=()=>{prayers++;store.set('bwm-prayers',prayers);$('prayMessage').textContent='Dziękujemy. Twoja modlitwa została doliczona.';toast('Modlę się o\u00a0Ciebie — Bóg Cię kocha — Nie\u00a0jesteś sam');render()};
+$('prayBtn').onclick=()=>{prayers++;store.set('bwm-prayers',prayers);$('prayMessage').textContent='Dziękujemy. Twoja modlitwa została przyjęta.';toast('Modlę się o\u00a0Ciebie — Bóg Cię kocha — Nie\u00a0jesteś sam');render()};
 $('intentionForm').onsubmit=e=>{e.preventDefault();
  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  intentions.unshift({name:esc($('name').value.trim()||'Anonimowo'),cat:esc($('category').value),text:esc($('intention').value.trim())});
