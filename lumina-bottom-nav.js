@@ -1286,7 +1286,7 @@
                             <div class="lumina-qna-chevron"><i class="fa-solid fa-chevron-down"></i></div>
                         </summary>
                         <div class="lumina-qna-answer">
-                            <p><strong>Tak, w 100% bezpłatne!</strong> Przeglądanie profili, publikowanie postów na Tablicy, wiadomości czatu, słuchanie 6 stacji radiowych oraz oglądanie filmów w kinie VOD są całkowicie darmowe i wolne od nachalnych reklam komercyjnych.</p>
+                            <p><strong>Tak, w 100% bezpłatne!</strong> Przeglądanie profili, publikowanie postów na Tablicy, wiadomości czatu, słuchanie ośmiu stacji radiowych oraz oglądanie filmów w kinie VOD są całkowicie darmowe i wolne od nachalnych reklam komercyjnych.</p>
                         </div>
                     </details>
 
@@ -1335,8 +1335,8 @@
                         <div class="lumina-qna-answer">
                             <p>Bezpośrednio w portalu możesz korzystać z:</p>
                             <ul>
-                                <li>📻 <strong>6 Stacji Radia CC:</strong> Radio PL, Instrumental Worship, Radio Biblia Audio, Radio Global, Global Bible, Biblia Śpiewana.</li>
-                                <li>📺 <strong>Telewizja CCTV24 Live:</strong> Całodobowy kanał uwielbienia i programów formacyjnych.</li>
+                                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="M7 9l9-6"/><circle cx="8" cy="14.5" r="2.5"/><path d="M14 12h4M14 16h4"/></svg> <strong>Osiem stacji Radia Christian Culture</strong> z muzyką, Biblią Audio i Biblią Śpiewaną.</li>
+                                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 2l4 4 4-4"/></svg> <strong>Telewizja internetowa Christian Culture 24:</strong> całodobowy kanał uwielbienia i programów formacyjnych.</li>
                                 <li>🍿 <strong>Kino VOD:</strong> Pełnometrażowe filmy fabularne z polskim lektorem.</li>
                             </ul>
                         </div>

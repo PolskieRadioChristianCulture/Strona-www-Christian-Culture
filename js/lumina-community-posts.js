@@ -1252,7 +1252,7 @@ W piętnastym dniu wrześniowego cyklu formacyjnego „Słowa Mają Moc” mierz
 Apostoł Jakub daje nam prostą, rewolucyjną radę: bądź skory do słuchania, nieskory do mówienia i nieskory do gniewu. Chrześcijański lider nie pozwala sobie na wybuchy gniewu i raniące komentarze pod wpływem emocji. Jego mowa jest opanowana i pełna łaski. Wybieraj dzisiaj świadomie: panuj nad swoim językiem, odrzucając gniew i stając w królewskiej klasie opanowania.
 
 **Jezus mówi dziś do Ciebie:**
-„...niech każdy człowiek będzie skory do słuchania, nieskory do mówienia, nieskory do gniewu.” *(Jakuba 1,19, UBG)*
+„...każdy człowiek niech będzie szybki do słuchania, powolny do mówienia, powolny do gniewu” *(List Jakuba 1,19 · Biblia Christian Culture)*
 
 **Zadanie Taktyczne (Czytaj | Wierz | Działaj):**
 **CZYTAJ:** Otwórz dzisiaj Pismo Święte i przeczytaj pierwszy rozdział Listu świętego Jakuba, wersety 19–27.
