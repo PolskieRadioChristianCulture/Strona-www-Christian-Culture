@@ -214,6 +214,7 @@
 
         containerEl = document.createElement('div');
         containerEl.id = 'luminaMiniPlayerContainer';
+        containerEl.setAttribute('aria-label', 'Odtwarzacz Radia LUMINA — kliknij, aby rozwinąć pasek odtwarzacza');
         if (isMinimized) containerEl.classList.add('minimized');
 
         containerEl.innerHTML = `
@@ -428,6 +429,7 @@
 
         onLeftClick: function (e) {
             if (e && e.stopPropagation) e.stopPropagation();
+            if (isMinimized) { this.expand(); return; }
             this.toggle(e);
         },
 
