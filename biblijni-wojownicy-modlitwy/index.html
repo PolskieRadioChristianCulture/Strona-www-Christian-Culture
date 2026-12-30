@@ -51,6 +51,13 @@ textarea{min-height:130px;resize:vertical}
 .intentions{display:grid;gap:12px;margin-top:20px;text-align:left}
 .intention{border:1px solid var(--line);border-radius:16px;padding:18px;background:#070707}
 .intention small{color:var(--muted);font-family:system-ui,sans-serif}
+.rules{border:1px solid var(--gold);border-radius:16px;padding:18px 20px;background:rgba(216,179,106,.07);text-align:center;line-height:1.65;margin:0 auto 18px;max-width:760px}
+.rules strong{color:var(--gold)}
+.confirm{display:flex;gap:12px;align-items:flex-start;text-align:left;font-family:system-ui,sans-serif;line-height:1.55;color:var(--muted)}
+.confirm input{width:24px;height:24px;flex:0 0 24px;margin-top:2px;accent-color:var(--gold)}
+.filter-msg{display:none;border:1px solid var(--red);border-radius:14px;padding:14px 16px;background:rgba(200,16,46,.12);color:#fff;font-family:system-ui,sans-serif;line-height:1.55;text-align:center}
+.filter-msg.show{display:block}
+.filter-msg.ok{border-color:var(--gold);background:rgba(216,179,106,.1)}
 .accept-btn{min-height:48px;padding:10px 18px;background:transparent;color:var(--text);border:1px solid #555;font-size:.95rem}
 .accept-btn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);background:rgba(212,175,55,.12)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:20;padding:18px}
@@ -106,13 +113,18 @@ footer{color:var(--muted);font-family:system-ui,sans-serif;line-height:1.7;borde
     <p class="eyebrow">Ściana intencji</p>
     <h2 id="intentionTitle">Wpisz swoją intencję</h2>
     <p class="lead">Napisz krótko, o&nbsp;co&nbsp;prosisz. Intencja pojawi się na&nbsp;ścianie, aby&nbsp;inni mogli wesprzeć Cię modlitwą.</p>
+    <div class="rules" role="note" aria-label="Zasady intencji">
+      <strong>Zasady ściany intencji.</strong> Akceptujemy wyłącznie intencje biblijne. Modlimy się do&nbsp;Ojca w&nbsp;imieniu Jezusa Chrystusa, za&nbsp;pośrednictwem Ducha Świętego i&nbsp;Jezusa Chrystusa — bez&nbsp;żadnych innych pośredników. Intencje z&nbsp;przekleństwami, wulgaryzmami albo zwracające się do&nbsp;innych pośredników nie&nbsp;zostaną przyjęte. Każda intencja przechodzi filtr i&nbsp;moderację.
+    </div>
     <form id="intentionForm">
       <input id="name" maxlength="40" placeholder="Twoje imię (może być anonimowo)" autocomplete="name">
       <select id="category" aria-label="Kategoria intencji">
         <option>Zdrowie</option><option>Rodzina</option><option>Praca i&nbsp;finanse</option>
         <option>Pokój w&nbsp;sercu</option><option>Uwolnienie</option><option>Podziękowanie</option><option>Nawrócenie</option><option>Zbawienie</option><option>Inna intencja</option>
       </select>
-      <textarea id="intention" maxlength="500" required placeholder="Panie Jezu, proszę o…"></textarea>
+      <textarea id="intention" maxlength="500" required placeholder="Ojcze, w&nbsp;imieniu Jezusa proszę o…" aria-describedby="filterMsg"></textarea>
+      <label class="confirm"><input type="checkbox" id="biblicalConfirm" required><span>Potwierdzam: moja intencja jest biblijna, kieruję ją do&nbsp;Ojca w&nbsp;imieniu Jezusa Chrystusa, za&nbsp;pośrednictwem Ducha Świętego i&nbsp;Jezusa Chrystusa, bez&nbsp;innych pośredników i&nbsp;bez&nbsp;wulgaryzmów.</span></label>
+      <p class="filter-msg" id="filterMsg" role="alert" aria-live="assertive"></p>
       <button class="primary" type="submit">Dodaj intencję</button>
     </form>
     <div class="intentions" id="intentions"></div>
@@ -189,10 +201,39 @@ function render(){
 $('intentions').addEventListener('click',e=>{const b=e.target.closest('[data-accept]');if(!b)return;const i=intentions[+b.dataset.accept];if(!i)return;i.mine=!i.mine;i.accepted=Math.max(0,(i.accepted||0)+(i.mine?1:-1));store.set('bwm-intentions',intentions);if(i.mine)toast('Dziękujemy. Twoja modlitwa została przyjęta.');render()});
 $('joinBtn').onclick=()=>{if(!joined){joined=true;warriors++;store.set('bwm-joined',true);store.set('bwm-warriors',warriors);toast('Witaj w\u00a0szyku, wojowniku modlitwy.')}render()};
 $('prayBtn').onclick=()=>{prayers++;store.set('bwm-prayers',prayers);$('prayMessage').textContent='Dziękujemy. Twoja modlitwa została przyjęta.';toast('Modlę się o\u00a0Ciebie — Bóg Cię kocha — Nie\u00a0jesteś sam');render()};
+// Filtr intencji: wyłącznie biblijne, do Ojca w imieniu Jezusa Chrystusa,
+// za pośrednictwem Ducha Świętego i Jezusa Chrystusa, bez innych pośredników,
+// bez przekleństw i wulgaryzmów. Wynik: 'ok' | 'reject' | 'moderation'.
+function normalizeText(t){
+ return (t||'').toLowerCase()
+  .replace(/[ąćęłńóśźż]/g,c=>({'ą':'a','ć':'c','ę':'e','ł':'l','ń':'n','ó':'o','ś':'s','ź':'z','ż':'z'}[c]))
+  .replace(/[@4]/g,'a').replace(/0/g,'o').replace(/[1!|]/g,'i').replace(/3/g,'e').replace(/\$/g,'s')
+  .replace(/(.)\1{2,}/g,'$1$1');
+}
+function checkIntention(name,text){
+ const raw=(name+' '+text), n=normalizeText(raw), compact=n.replace(/[^a-z]/g,'');
+ const profanity=['kurw','chuj','pierdol','spierdal','skurw','jebac','jebany','jebana','jebane','pojeb','wyjeb','zajeb','kutas','cipa','pizd','gowno','zasran','dziwk','fuck','shit','bitch','asshole'];
+ if(profanity.some(w=>compact.includes(w)))return{status:'reject',reason:'Intencja nie została przyjęta: zawiera przekleństwa albo wulgaryzmy. Napisz ją spokojnie i biblijnie, do Ojca w imieniu Jezusa Chrystusa.'};
+ const otherMediators=[/maryj/,/matk[ao] boz/,/bogurodzic/,/krolow[ao] (nieba|polska|rozanca)/,/rozaniec|rozanca/,/nowenn/,/litani[ae]/,/wstawiennictw/,/posrednictw(o|a|em|ie)?\b(?!\s+(ducha|jezusa|chrystusa))/,/papiez/,/czyscc|czyscow/,/odpust/,/aniol(e|owi|a)? stroz/,/swiet(y|a|ego|ej|emu) (antoni|judo|tadeusz|franciszek|janie|jozefie|mikolaju|pio|faustyno|teres)/,/do swiet/,/przez swiet/,/swieci,? (modlcie|wstawcie|pomozcie)/];
+ if(otherMediators.some(r=>r.test(n)))return{status:'reject',reason:'Intencja nie została przyjęta: akceptujemy wyłącznie intencje biblijne, kierowane do Ojca w imieniu Jezusa Chrystusa, za pośrednictwem Ducha Świętego i Jezusa Chrystusa, bez żadnych innych pośredników. Przepisz intencję w tej formie.'};
+ const nonBiblical=[/horoskop/,/wrozb/,/tarot/,/astrolog/,/reiki/,/karma|karmy/,/budd/,/allah/,/mahomet/,/krishn|kryszn/,/wszechswiat(a|owi)? (prosze|dziekuje|pomoz)/,/energia (kosmiczna|wszechswiata)/];
+ if(nonBiblical.some(r=>r.test(n)))return{status:'reject',reason:'Intencja nie została przyjęta: na tej ścianie akceptujemy wyłącznie intencje biblijne, w imieniu Jezusa Chrystusa. Przepisz intencję biblijnie.'};
+ if(/https?:|www\.|@\w+\.\w+|\b\d{3}[ -]?\d{3}[ -]?\d{3}\b/.test(raw))return{status:'moderation',reason:'Dziękujemy. Intencja trafiła do moderacji i pojawi się na ścianie po sprawdzeniu. Nie wpisuj linków ani danych kontaktowych.'};
+ if(/(.)\1{5,}/.test(text)||text.trim().length<8)return{status:'moderation',reason:'Dziękujemy. Intencja trafiła do moderacji i pojawi się na ścianie po sprawdzeniu. Napisz proszę pełnym, biblijnym zdaniem.'};
+ return{status:'ok'};
+}
+function filterMessage(msg,ok){const el=$('filterMsg');el.textContent=msg;el.className='filter-msg show'+(ok?' ok':'');el.scrollIntoView({behavior:'smooth',block:'center'})}
+// Moderacja także przy wczytaniu: wcześniej zapisane intencje niezgodne z zasadami nie są pokazywane.
+intentions=intentions.filter(i=>checkIntention(i.name||'',(i.text||'').replace(/&nbsp;/g,' ')).status==='ok');
+store.set('bwm-intentions',intentions);
 $('intentionForm').onsubmit=e=>{e.preventDefault();
+ const nameRaw=$('name').value.trim()||'Anonimowo', textRaw=$('intention').value.trim();
+ const verdict=checkIntention(nameRaw,textRaw);
+ if(verdict.status==='reject'){filterMessage(verdict.reason,false);toast('Intencja nie została przyjęta. Zobacz zasady ściany intencji.');return}
+ if(verdict.status==='moderation'){const q=store.get('bwm-moderation',[]);q.push({name:nameRaw,cat:$('category').value,text:textRaw,at:new Date().toISOString()});store.set('bwm-moderation',q);e.target.reset();filterMessage(verdict.reason,true);toast('Intencja trafiła do moderacji.');return}
  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- intentions.unshift({name:esc($('name').value.trim()||'Anonimowo'),cat:esc($('category').value),text:esc($('intention').value.trim())});
- store.set('bwm-intentions',intentions);e.target.reset();toast('Intencja dodana na\u00a0ścianę modlitwy.');render()};
+ intentions.unshift({name:esc(nameRaw),cat:esc($('category').value),text:esc(textRaw)});
+ store.set('bwm-intentions',intentions);e.target.reset();filterMessage('Dziękujemy. Intencja przeszła filtr biblijny i została przyjęta na ścianę modlitwy.',true);toast('Intencja dodana na\u00a0ścianę modlitwy.');render()};
 $('sosBtn').onclick=()=>$('sosModal').classList.add('open');
 $('closeSos').onclick=()=>$('sosModal').classList.remove('open');
 $('sosModal').addEventListener('click',e=>{if(e.target.id==='sosModal')e.target.classList.remove('open')});
