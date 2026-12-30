@@ -190,22 +190,63 @@ const store={
  get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},
  set(k,v){localStorage.setItem(k,JSON.stringify(v))}
 };
-let warriors=store.get('bwm-warriors',0), prayers=store.get('bwm-prayers',0), joined=store.get('bwm-joined',false);
-let intentions=store.get('bwm-intentions',[
- {name:'Wojownik',cat:'Pokój w&nbsp;sercu',text:'Proszę o&nbsp;pokój dla&nbsp;wszystkich, którzy dziś czują się samotni.'},
- {name:'Anonimowo',cat:'Rodzina',text:'Proszę o&nbsp;zgodę, zdrowie i&nbsp;Boże prowadzenie dla&nbsp;mojej rodziny.'}
-]);
+// Wspólny licznik serwerowy (Cloudflare D1): wojownicy, modlitwy, intencje
+// i akcja 🙏 „przyjęta” są wspólne dla wszystkich urządzeń. Token urządzenia
+// chroni przed wielokrotnym doliczaniem (dołączenie raz, modlitwa raz dziennie,
+// 🙏 raz na intencję). Gdy serwer jest niedostępny, strona pokazuje ostatnie
+// znane liczby i intencje startowe, a akcje ponawia przy następnym wejściu.
+let token=store.get('bwm-token','');
+if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(token)){token=crypto.randomUUID();store.set('bwm-token',token)}
+let warriors=0, prayers=0, joined=false, prayedToday=false, intentionsCount=0;
+let intentions=[
+ {id:'seed-pokoj',name:'Wojownik',cat:'Pokój w sercu',text:'Proszę o pokój dla wszystkich, którzy dziś czują się samotni.',accepted:0,mine:false},
+ {id:'seed-rodzina',name:'Anonimowo',cat:'Rodzina',text:'Proszę o zgodę, zdrowie i Boże prowadzenie dla mojej rodziny.',accepted:0,mine:false}
+];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),3200)}
 function render(){
  $('warriors').textContent=warriors.toLocaleString('pl-PL');
  $('prayers').textContent=prayers.toLocaleString('pl-PL');
- $('intentionsCount').textContent=intentions.length.toLocaleString('pl-PL');
- $('joinBtn').textContent=joined?'Jesteś w\u00a0szyku wojowników':'Dołączam do\u00a0wojowników';
- $('intentions').innerHTML=intentions.map((i,idx)=>`<article class="intention"><small>${i.cat} • ${i.name}</small><p>${i.text}</p><button class="accept-btn" type="button" data-accept="${idx}" aria-pressed="${!!i.mine}" aria-label="Przyjęta — modlę się w tej intencji">🙏 przyjęta${i.accepted?` • ${i.accepted}`:''}</button></article>`).join('');
+ $('intentionsCount').textContent=intentionsCount.toLocaleString('pl-PL');
+ $('joinBtn').textContent=joined?'Jesteś w szyku wojowników':'Dołączam do wojowników';
+ $('intentions').innerHTML=intentions.map(i=>`<article class="intention"><small>${esc(i.cat)} • ${esc(i.name)}</small><p>${esc(i.text)}</p><button class="accept-btn" type="button" data-accept="${esc(i.id)}" aria-pressed="${!!i.mine}" aria-label="Przyjęta — modlę się w tej intencji">🙏 przyjęta${i.accepted?` • ${i.accepted}`:''}</button></article>`).join('');
 }
-$('intentions').addEventListener('click',e=>{const b=e.target.closest('[data-accept]');if(!b)return;const i=intentions[+b.dataset.accept];if(!i)return;i.mine=!i.mine;i.accepted=Math.max(0,(i.accepted||0)+(i.mine?1:-1));store.set('bwm-intentions',intentions);if(i.mine)toast('Dziękujemy. Twoja modlitwa została przyjęta.');render()});
-$('joinBtn').onclick=()=>{if(!joined){joined=true;warriors++;store.set('bwm-joined',true);store.set('bwm-warriors',warriors);toast('Witaj w\u00a0szyku, wojowniku modlitwy.')}render()};
-$('prayBtn').onclick=()=>{prayers++;store.set('bwm-prayers',prayers);$('prayMessage').textContent='Dziękujemy. Twoja modlitwa została przyjęta.';toast('Modlę się o\u00a0Ciebie — Bóg Cię kocha — Nie\u00a0jesteś sam');render()};
+function applyState(d){
+ if(!d||d.success!==true)return false;
+ warriors=d.warriors||0;prayers=d.prayers||0;intentionsCount=d.intentionsCount||0;
+ joined=!!d.joined;prayedToday=!!d.prayedToday;
+ if(Array.isArray(d.intentions))intentions=d.intentions;
+ render();return true;
+}
+async function api(payload){
+ const r=await fetch('/api/biblijni-wojownicy-modlitwy',payload?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,...payload})}:{cache:'no-store'});
+ const d=await r.json().catch(()=>null);
+ if(!r.ok||!applyState(d))throw new Error('api');
+ return d;
+}
+async function loadState(){
+ try{await api(null)}catch{render()}
+}
+$('intentions').addEventListener('click',async e=>{
+ const b=e.target.closest('[data-accept]');if(!b)return;
+ const i=intentions.find(x=>x.id===b.dataset.accept);if(!i)return;
+ const wasMine=!!i.mine;
+ i.mine=!wasMine;i.accepted=Math.max(0,(i.accepted||0)+(i.mine?1:-1));render();
+ try{await api({action:'accept',id:i.id});if(!wasMine)toast('Dziękujemy. Twoja modlitwa została przyjęta.')}
+ catch{i.mine=wasMine;i.accepted=Math.max(0,(i.accepted||0)+(wasMine?1:-1));render();toast('Brak połączenia — spróbuj ponownie za chwilę.')}
+});
+$('joinBtn').onclick=async()=>{
+ if(joined){toast('Jesteś już w szyku wojowników.');return}
+ try{await api({action:'join'});toast('Witaj w szyku, wojowniku modlitwy.')}
+ catch{toast('Brak połączenia — spróbuj ponownie za chwilę.')}
+};
+$('prayBtn').onclick=async()=>{
+ try{
+  const d=await api({action:'pray'});
+  $('prayMessage').textContent='Dziękujemy. Twoja modlitwa została przyjęta.';
+  toast(d.alreadyPrayed?'Twoja dzisiejsza modlitwa jest już przyjęta. Bóg Cię kocha — Nie jesteś sam':'Modlę się o Ciebie — Bóg Cię kocha — Nie jesteś sam');
+ }catch{toast('Brak połączenia — spróbuj ponownie za chwilę.')}
+};
 // Filtr intencji: wyłącznie biblijne, do Ojca w imieniu Jezusa Chrystusa,
 // za pośrednictwem Ducha Świętego i Jezusa Chrystusa, bez innych pośredników,
 // bez przekleństw i wulgaryzmów. Wynik: 'ok' | 'reject' | 'moderation'.
@@ -228,23 +269,26 @@ function checkIntention(name,text){
  return{status:'ok'};
 }
 function filterMessage(msg,ok){const el=$('filterMsg');el.textContent=msg;el.className='filter-msg show'+(ok?' ok':'');el.scrollIntoView({behavior:'smooth',block:'center'})}
-// Moderacja także przy wczytaniu: wcześniej zapisane intencje niezgodne z zasadami nie są pokazywane.
-intentions=intentions.filter(i=>checkIntention(i.name||'',(i.text||'').replace(/&nbsp;/g,' ')).status==='ok');
-store.set('bwm-intentions',intentions);
-$('intentionForm').onsubmit=e=>{e.preventDefault();
+$('intentionForm').onsubmit=async e=>{
+ e.preventDefault();
  const nameRaw=$('name').value.trim()||'Anonimowo', textRaw=$('intention').value.trim();
  const verdict=checkIntention(nameRaw,textRaw);
  if(verdict.status==='reject'){filterMessage(verdict.reason,false);toast('Intencja nie została przyjęta. Zobacz zasady ściany intencji.');return}
- if(verdict.status==='moderation'){const q=store.get('bwm-moderation',[]);q.push({name:nameRaw,cat:$('category').value,text:textRaw,at:new Date().toISOString()});store.set('bwm-moderation',q);e.target.reset();filterMessage(verdict.reason,true);toast('Intencja trafiła do moderacji.');return}
- const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- intentions.unshift({name:esc(nameRaw),cat:esc($('category').value),text:esc(textRaw)});
- store.set('bwm-intentions',intentions);e.target.reset();filterMessage('Dziękujemy. Intencja przeszła filtr biblijny i została przyjęta na ścianę modlitwy.',true);toast('Intencja dodana na\u00a0ścianę modlitwy.');render()};
+ try{
+  const d=await api({action:'intention',name:nameRaw,cat:$('category').value,text:textRaw});
+  if(d.verdict==='reject'){filterMessage(d.reason,false);toast('Intencja nie została przyjęta. Zobacz zasady ściany intencji.');return}
+  e.target.reset();
+  if(d.verdict==='moderation'){filterMessage(d.reason||verdict.reason,true);toast('Intencja trafiła do moderacji.');return}
+  filterMessage('Dziękujemy. Intencja przeszła filtr biblijny i została przyjęta na ścianę modlitwy.',true);
+  toast('Intencja dodana na ścianę modlitwy.');
+ }catch{toast('Brak połączenia — intencja nie została wysłana. Spróbuj ponownie za chwilę.')}
+};
 $('sosBtn').onclick=()=>$('sosModal').classList.add('open');
 $('closeSos').onclick=()=>$('sosModal').classList.remove('open');
 $('sosModal').addEventListener('click',e=>{if(e.target.id==='sosModal')e.target.classList.remove('open')});
 $('shareBtn').onclick=async()=>{const data={title:'Biblijni Wojownicy Modlitwy',text:'Nie walczymy sami. Stoimy w\u00a0modlitwie.',url:'https://polskieradio.cc/biblijni-wojownicy-modlitwy'};if(navigator.share){try{await navigator.share(data)}catch{}}else{await navigator.clipboard.writeText(data.url);toast('Link skopiowany.')}};
 $('copyBtn').onclick=async()=>{await navigator.clipboard.writeText('https://polskieradio.cc/biblijni-wojownicy-modlitwy');toast('Link skopiowany.')};
-render();
+render();loadState();
 
 const card=$('heroCard');
 if(matchMedia('(prefers-reduced-motion: no-preference)').matches){

@@ -13,6 +13,7 @@ import { handleSpiritualSoundsFeed, handleSpiritualSoundsPlaylist } from './serv
 import { handleLumiChatApi } from './services/lumi-chat/lumi-chat-service.js';
 import { handlePrayerCounter } from './services/prayer-40dm/counter-service.js';
 import { handleAnkietaSylwesterApi } from './services/ankieta-sylwester/poll-service.js';
+import { handleBiblijniWojownicyApi } from './services/biblijni-wojownicy-modlitwy/bwm-service.js';
 import { handleAnalyticsMissionControlApi } from './services/cc-analytics-mc/analytics-mc-service.js';
 import { handleKazaniaApi } from './services/kazania/kazania-service.js';
 import { handleMojKosciolApi } from './services/moj-kosciol/moj-kosciol-service.js';
@@ -3269,6 +3270,7 @@ export default {
     // ──────────────────────────────────────────────────────────────────────────
     if (url.pathname === '/api/40dm/counter') return handlePrayerCounter(request, env.milion_db);
     if (url.pathname === '/api/ankieta-sylwester') return handleAnkietaSylwesterApi(request, env.milion_db);
+    if (url.pathname === '/api/biblijni-wojownicy-modlitwy') return handleBiblijniWojownicyApi(request, env.milion_db);
 
     if (url.pathname === '/api/milion/count') {
       const headers = {
