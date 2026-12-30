@@ -1,0 +1,37 @@
+﻿name: Auto-sync Search & AI Index
+on:
+  schedule:
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'wiara-poza-scena/**'
+      - 'news/**'
+      - 'sylwestrowa-samotnosc/**'
+      - 'szukaj/catalog.json'
+permissions:
+  contents: write
+jobs:
+  sync-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Auto-index new public ecosystem pages & sync AI mirror
+        run: node scripts/auto-index-ecosystem.mjs
+      - name: Commit updated indexes if changed
+        run: |
+          if [ -n "$(git status --porcelain szukaj/catalog.json data/cc-search-index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add szukaj/catalog.json data/cc-search-index.json
+            git commit -m "chore(search): auto-index new ecosystem pages for @w & AI dla Jezusa"
+            git push origin main
+          else
+            echo "No index changes to commit."
+          fi
