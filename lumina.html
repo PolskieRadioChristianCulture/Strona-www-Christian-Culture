@@ -2921,17 +2921,65 @@
         }
         .btn-modal-submit:hover { transform: scale(1.02); }
 
-        /* ── Modal profilu: maksymalnie 3 kolory premium (czerń, biel, pomarańcz Christian Culture),
-              ikony wyłącznie konturowe SVG. Zakres tylko #profileModal — reszta LUMINA bez zmian. ── */
+        /* ── Modal profilu: maksymalnie 3 kolory premium (biel, czerń, pomarańcz Christian Culture),
+              domyślny biały LUMINA (Czarek 30.12.2026: odwrócić czarny modal, imię czytelne),
+              ikony wyłącznie konturowe SVG. Zakres tylko #profileModal — reszta LUMINA bez zmian.
+              Pomarańcz tylko jako akcent, obramowanie, ikona i tło przycisku z czarnym tekstem;
+              drobny tekst zawsze czarny na białym (kontrast), nigdy pomarańczowy ani biały na białym. ── */
         #profileModal .modal-card {
-            background: #0A0A0A !important;
-            color: #FFFFFF !important;
-            border: 1px solid rgba(255, 122, 0, 0.45);
+            background: #FFFFFF !important;
+            color: #0A0A0A !important;
+            border: 1px solid rgba(255, 122, 0, 0.55);
+            box-shadow: 0 24px 60px rgba(10, 10, 10, 0.28);
         }
+        #profileModal #mName {
+            color: #0A0A0A !important;
+            font-size: 1.4rem !important;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+            overflow-wrap: break-word;
+        }
+        #profileModal #mLoc { color: #0A0A0A !important; }
+        #profileModal #mLoc svg { color: #FF7A00; vertical-align: -2px; }
+        #profileModal #mLoc span { color: rgba(10, 10, 10, 0.72) !important; }
+        #profileModal .faith-badge-pill {
+            background: rgba(255, 122, 0, 0.10) !important;
+            border: 1px solid rgba(255, 122, 0, 0.55) !important;
+            color: #0A0A0A !important;
+        }
+        #profileModal #mDesc {
+            color: rgba(10, 10, 10, 0.86) !important;
+            background: rgba(10, 10, 10, 0.04) !important;
+            border: 1px solid rgba(10, 10, 10, 0.14) !important;
+        }
+        #profileModal #mMatchBreakdownBox {
+            background: #FFFFFF !important;
+            border: 1px solid rgba(255, 122, 0, 0.55) !important;
+            color: #0A0A0A !important;
+        }
+        #profileModal #mMatchBreakdownBox div,
+        #profileModal #mMatchBreakdownBox span { color: #0A0A0A !important; }
+        #profileModal #mMatchBreakdownBox svg { color: #FF7A00; }
+        #profileModal #mMatchScoreValue { background: #FF7A00 !important; color: #0A0A0A !important; }
+        #profileModal #mMatchDetailsContent { border-top: 1px solid rgba(10, 10, 10, 0.12) !important; }
+        #profileModal #mMatchBarsContainer > div > div:last-child { background: rgba(10, 10, 10, 0.12) !important; }
+        #profileModal #mMatchCommonNote {
+            background: rgba(255, 122, 0, 0.10) !important;
+            border: 1px dashed rgba(255, 122, 0, 0.65) !important;
+            color: #0A0A0A !important;
+        }
+        #profileModal .pm-action {
+            background: #FFFFFF !important;
+            border: 1px solid rgba(10, 10, 10, 0.20) !important;
+            color: #0A0A0A !important;
+        }
+        #profileModal .pm-action:hover { border-color: #FF7A00 !important; background: rgba(255, 122, 0, 0.08) !important; }
+        #profileModal #mFullProfileLink { background: #0A0A0A !important; color: #FFFFFF !important; }
         #profileModal .modal-close-btn {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            color: #FFFFFF;
+            background: rgba(10, 10, 10, 0.06);
+            border: 1px solid rgba(10, 10, 10, 0.18);
+            color: #0A0A0A;
         }
         #profileModal .modal-close-btn:hover { background: #FF7A00; color: #0A0A0A; }
         #profileModal svg.cc-ico { width: 18px; height: 18px; flex: none; }
@@ -2939,9 +2987,37 @@
         #profileModal svg.cc-ico-lg { width: 22px; height: 22px; }
         #profileModal .faith-badge-pill svg { color: #FF7A00; }
         #profileModal .pm-action svg { color: #FF7A00; }
-        #profileModal .pm-action:hover { border-color: #FF7A00 !important; }
         #profileModal button:focus-visible,
         #profileModal a:focus-visible { outline: 2px solid #FF7A00; outline-offset: 3px; }
+        @media (max-width: 768px) {
+            #profileModal .modal-card { box-shadow: 0 -12px 40px rgba(10, 10, 10, 0.30) !important; }
+            #profileModal #mName { font-size: 1.3rem !important; }
+        }
+        /* Bez pasków przewijania i bez przewijania strony pod okienkiem (Czarek 30.12.2026).
+           Przewijanie zostaje tylko wewnątrz karty, gdy treść nie mieści się na ekranie,
+           ale pasek jest ukryty, a ruch nie przechodzi na stronę pod spodem. */
+        /* Strona główna LUMINA bez widocznego paska przewijania (Czarek 30.12.2026:
+           wcześniej nie było). Przewijanie działa normalnie, pasek tylko niewidoczny. */
+        html, body { scrollbar-width: none; -ms-overflow-style: none; }
+        html::-webkit-scrollbar, body::-webkit-scrollbar { width: 0; height: 0; display: none; }
+        body:has(#profileModal.open) { overflow: hidden !important; }
+        #profileModal { overscroll-behavior: contain; }
+        #profileModal .modal-card {
+            max-height: 92dvh;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        #profileModal .modal-card::-webkit-scrollbar { width: 0; height: 0; display: none; }
+        @media (max-height: 820px) {
+            #profileModal .modal-card { padding: 18px !important; }
+            #profileModal #mImg img { width: 72px !important; height: 72px !important; }
+            #profileModal #mName { font-size: 1.25rem !important; margin: 8px 0 2px !important; }
+            #profileModal #mLoc { margin-bottom: 8px !important; }
+            #profileModal #mDesc { padding: 9px 12px !important; margin-bottom: 10px !important; }
+            #profileModal #mMatchBreakdownBox { padding: 11px !important; margin-bottom: 12px !important; }
+        }
         /* ──────────────────── DEVOTIONAL REFLECTION PREMIUM STYLES ──────────────────── */
         .reflection-smart-link {
             display: inline-flex !important;
@@ -6259,8 +6335,8 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
             <button type="button" class="modal-close-btn" aria-label="Zamknij profil" onclick="closeModal('profileModal')"><svg class="cc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
             <div style="text-align:center;margin-bottom:14px;">
                 <div id="mImg"></div>
-                <h3 id="mName" style="font-size:1.25rem;font-weight:800;margin:10px 0 4px; color:#fff;"></h3>
-                <div id="mLoc" style="font-size:0.82rem;color:#FF7A00;font-weight:700;margin-bottom:10px;"></div>
+                <h3 id="mName" style="font-size:1.4rem;font-weight:800;line-height:1.2;margin:12px 0 4px; color:#0A0A0A;"></h3>
+                <div id="mLoc" style="font-size:0.84rem;color:#0A0A0A;font-weight:700;margin-bottom:10px;"></div>
                 
                 <!-- ══════════ FAITH & LIFE BADGES (MAKIETA 6 & 1) ══════════ -->
                 <div class="faith-badges-container" id="mFaithBadgesBox" style="display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:0 auto 12px; max-width:420px;">
@@ -6354,12 +6430,12 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
             </a>
 
             <!-- Bezpieczeństwo przy profilu: ostrzeżenie antyoszustwowe + blokuj/zgłoś/ukryj -->
-            <div style="margin-top:14px;padding:12px;border:1px solid #FF7A00;border-radius:14px;background:#111111;color:#ffffff;text-align:left;">
-                <p style="margin:0 0 10px;font-size:0.8rem;line-height:1.55;"><strong style="color:#FF7A00;">Bezpieczeństwo:</strong> nigdy nie wysyłaj pieniędzy, kodów BLIK, danych karty ani kodów z SMS osobie poznanej w internecie — także gdy prosi o pomoc w nagłej sprawie. Nie klikaj podejrzanych linków do „weryfikacji” konta.</p>
+            <div style="margin-top:14px;padding:12px;border:1px solid rgba(255,122,0,0.65);border-radius:14px;background:rgba(255,122,0,0.08);color:#0A0A0A;text-align:left;">
+                <p style="margin:0 0 10px;font-size:0.8rem;line-height:1.55;"><strong style="color:#0A0A0A;">Bezpieczeństwo:</strong> nigdy nie wysyłaj pieniędzy, kodów BLIK, danych karty ani kodów z SMS osobie poznanej w internecie — także gdy prosi o pomoc w nagłej sprawie. Nie klikaj podejrzanych linków do „weryfikacji” konta.</p>
                 <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
-                    <button type="button" onclick="luminaProfileSafety('block')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #ffffff;background:#000000;color:#ffffff;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Blokuj</button>
-                    <button type="button" onclick="luminaProfileSafety('report')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #FF7A00;background:#FF7A00;color:#111111;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Zgłoś</button>
-                    <button type="button" onclick="luminaProfileSafety('hide')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #ffffff;background:#ffffff;color:#111111;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Ukryj profil</button>
+                    <button type="button" onclick="luminaProfileSafety('block')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid rgba(10,10,10,0.35);background:#FFFFFF;color:#0A0A0A;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Blokuj</button>
+                    <button type="button" onclick="luminaProfileSafety('report')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #FF7A00;background:#FF7A00;color:#0A0A0A;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Zgłoś</button>
+                    <button type="button" onclick="luminaProfileSafety('hide')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #0A0A0A;background:#0A0A0A;color:#FFFFFF;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Ukryj profil</button>
                 </div>
                 <div id="profileSafetyStatus" aria-live="polite" style="margin-top:10px;font-size:0.8rem;line-height:1.55;"></div>
             </div>
@@ -7781,6 +7857,10 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 el.setAttribute('hidden', '');
                 el.classList.remove('open');
                 el.style.display = 'none';
+                if (id === 'profileModal' && !document.querySelector('.modal-overlay.open')) {
+                    document.documentElement.style.overflow = '';
+                    document.body.style.overflow = '';
+                }
                 if (id === 'directMessagesModal') {
                     el.classList.remove('is-fullscreen');
                     const card = el.querySelector('.lumina-messenger-modal-card') || el.querySelector('.modal-card');
@@ -9710,7 +9790,15 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             }
 
             const profileModal = document.getElementById('profileModal');
-            if (profileModal) profileModal.classList.add('open');
+            if (profileModal) {
+                profileModal.removeAttribute('hidden');
+                profileModal.removeAttribute('inert');
+                profileModal.setAttribute('aria-hidden', 'false');
+                profileModal.style.display = '';
+                profileModal.classList.add('open');
+                document.documentElement.style.overflow = 'hidden';
+                document.body.style.overflow = 'hidden';
+            }
         };
 
         window.toggleMatchBreakdownDetails = function() {
@@ -10000,6 +10088,10 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 el.setAttribute('hidden', '');
                 el.classList.remove('open');
                 el.style.display = 'none';
+                if (id === 'profileModal' && !document.querySelector('.modal-overlay.open')) {
+                    document.documentElement.style.overflow = '';
+                    document.body.style.overflow = '';
+                }
                 if (id === 'directMessagesModal') {
                     el.classList.remove('is-fullscreen');
                     const card = el.querySelector('.lumina-messenger-modal-card') || el.querySelector('.modal-card');
