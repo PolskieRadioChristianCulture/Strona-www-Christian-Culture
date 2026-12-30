@@ -86,9 +86,9 @@ input[type=range]{width:100%;accent-color:#e8c87a;height:22px;margin:2px 0 0}
 /* Korekta Czarka 2026-12-30 10:51: widmo dźwiękowe lekko oddzielone od linii paska. Tylko komputer: dolny margines widma unosi widmo i tytuł rozdziału, a pasek, czasy, przyciski i wybór rozdziału zostają zakotwiczone na dole, więc odtwarzacz nie opada. Telefon bez zmian. */
 /* Druga kontrola na żywo 2026-12-30: widmo nadal stykało się z paskiem, bo słupki o stałej wysokości w pikselach wystawały poza kontener widma. Tylko komputer: słupki ograniczone do wysokości kontenera, a przerwa pod widmem wyraźnie zwiększona, więc tytuł i widmo unoszą się w górę, a pasek i przyciski zostają na dole. Telefon bez zmian. */
 .now{font-size:4.5cqw;line-height:1.25;margin-bottom:5cqw}
-/* Kontrola na żywo 2026-12-30: widmo nadal dochodziło do paska bez czarnego odstępu. Naprawa u źródła, tylko komputer: widmo nie może się ścisnąć w układzie flex, słupki są przycięte do kontenera z zapasem powietrza, a przerwa pod widmem jest wymuszona, więc między widmem a linią paska zawsze jest wyraźny czarny odstęp, a tytuł unosi się razem z widmem. Telefon bez zmian. */
-.wave{flex:0 0 auto;height:8.2cqw;gap:1cqw;padding:0 1cqw;margin-bottom:7cqw!important;overflow:hidden}
-.wave i{max-height:82%}
+/* Druga kontrola na żywo po powiększeniu 2026-12-30: najdłuższe słupki widma nadal dochodziły do paska. Tylko komputer: kontener widma jest niższy, słupki są wyraźnie skrócone do 62% jego wysokości (z powietrzem nad i pod słupkami), a wymuszona przerwa pod widmem jest większa, więc między dolnymi końcami najdłuższych słupków a linią paska zawsze jest wyraźny czarny odstęp. Łączna wysokość widma z przerwą rośnie tylko nieznacznie, więc tytuł nie podchodzi pod podtytuł okładki, a pasek i przyciski zostają zakotwiczone na dole. Telefon bez zmian. */
+.wave{flex:0 0 auto;height:6.4cqw;gap:1cqw;padding:0 1cqw;margin-bottom:9.5cqw!important;overflow:hidden}
+.wave i{max-height:62%!important}
 input[type=range]{height:5.6cqw}
 .times{font-size:3.6cqw}
 .controls{gap:3.4cqw;margin-top:1cqw}
