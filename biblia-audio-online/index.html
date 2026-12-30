@@ -85,9 +85,10 @@ input[type=range]{width:100%;accent-color:#e8c87a;height:22px;margin:2px 0 0}
 /* Korekta Czarka 2026-12-30 10:22: tytuł rozdziału prawie dotykał fali, a przyciski boczne były popsute jako owal i koło. Tylko komputer: wyraźny odstęp tytułu od fali oraz przyciski jako szerokie pastylki z tekstem w jednej linii, odporne na style zewnętrzne ekosystemu. Telefon bez zmian. */
 /* Korekta Czarka 2026-12-30 10:51: widmo dźwiękowe lekko oddzielone od linii paska. Tylko komputer: dolny margines widma unosi widmo i tytuł rozdziału, a pasek, czasy, przyciski i wybór rozdziału zostają zakotwiczone na dole, więc odtwarzacz nie opada. Telefon bez zmian. */
 /* Druga kontrola na żywo 2026-12-30: widmo nadal stykało się z paskiem, bo słupki o stałej wysokości w pikselach wystawały poza kontener widma. Tylko komputer: słupki ograniczone do wysokości kontenera, a przerwa pod widmem wyraźnie zwiększona, więc tytuł i widmo unoszą się w górę, a pasek i przyciski zostają na dole. Telefon bez zmian. */
-.now{font-size:4.5cqw;line-height:1.25;margin-bottom:5cqw}
+/* Doprecyzowanie Czarka 2026-12-30 11:21-11:22: przestrzeń między tytułem rozdziału a widmem ma być taka sama jak przestrzeń pod widmem do paska. Tylko komputer: tytuł 6.5cqw + powietrze nad najdłuższym słupkiem 1.7cqw = 8.2cqw; pod widmem powietrze 1.7cqw + margines widma 2.2cqw + margines paska 1.5cqw + połowa wysokości paska 2.8cqw = 8.2cqw. Równe, wyraźne czarne przerwy po obu stronach widma. Telefon bez zmian. */
+.now{font-size:4.5cqw;line-height:1.25;margin-bottom:6.5cqw}
 /* Kontrola na żywo po powiększeniu 2026-12-30: kilka najdłuższych słupków widma nadal dochodziło do paska. Naprawa ostateczna, tylko komputer: wysokość słupków ograniczona wprost w jednostkach szerokości ramki (nie procentowo), widmo ma wymuszoną wysokość i wyśrodkowanie, a czarna przerwa jest wymuszona z obu stron — marginesem pod widmem i marginesem nad paskiem — więc żaden słupek nie może dotknąć linii paska przy żadnym rozmiarze okna. Tytuł unosi się razem z widmem, pasek i przyciski zostają zakotwiczone na dole. Telefon bez zmian. */
-.wave{flex:0 0 auto!important;height:7cqw!important;align-items:center!important;gap:1cqw;padding:0 1cqw;margin-bottom:8.5cqw!important;overflow:hidden!important}
+.wave{flex:0 0 auto!important;height:7cqw!important;align-items:center!important;gap:1cqw;padding:0 1cqw;margin-bottom:2.2cqw!important;overflow:hidden!important}
 .wave i{max-height:3.6cqw!important}
 input[type=range]{height:5.6cqw;margin-top:1.5cqw!important}
 .times{font-size:3.6cqw}
