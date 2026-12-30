@@ -31,7 +31,7 @@
 
     <script src="js/lumina-identity-guard.js?v=20260924_tijani_real_avatar" defer></script>
     <!-- 🛡️ Strażnik Standardów 2026-10-07: kreator profilu -->
-    <script src="js/lumina-onboarding.js?v=20261124_photo1" defer></script>
+    <script src="js/lumina-onboarding.js?v=20261230_privacy2" defer></script>
     <script>
 
     // ── PANCERNY MENEDŻER PERSYSTENCJI WŁASNYCH ZDJĘĆ PROFILI I ELEMENTÓW ──
@@ -6287,11 +6287,20 @@
             const isCCWomen = (slug.includes('ccwomen') || slug.includes('women') || slug.includes('9055'));
             const isMission = data.isMissionAccount || data.isMission || isCCWomen || (slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(slug.toLowerCase())) || (slug && (slug.startsWith('u_lumina') || slug.startsWith('u_bibliaaudio'))) || (data.name && (data.name.toLowerCase().includes('christian culture') || data.name.toLowerCase().includes('portal lumina') || data.name.toLowerCase().includes('studio dobrego słowa') || data.name.toLowerCase().includes('osobowość +')));
 
-            document.getElementById('pageTitle').textContent = `${data.name} – Profil LUMINA | Christian Culture`;
-            document.getElementById('userNameEl').textContent = data.name;
+            const _guestProfile = !document.body.classList.contains('user-is-authenticated');
+            const _privProfile = window.LuminaPrivacy;
+            const _maskProfile = _guestProfile && !isMission;
+            const _dispNameProfile = _maskProfile ? (_privProfile ? _privProfile.firstName(data.name) : String(data.name || '').split(/\s+/)[0]) : data.name;
+            window.renderProfile = renderProfile;
+            document.getElementById('pageTitle').textContent = `${_dispNameProfile} – Profil LUMINA | Christian Culture`;
+            document.title = `${_dispNameProfile} – Profil LUMINA | Christian Culture`;
+            document.getElementById('userNameEl').textContent = _dispNameProfile;
             if(isMarek) document.querySelector('.verified-badge').style.display=data.verified===true?'':'none';
             
-            if (isCCWomen) {
+            if (_maskProfile) {
+                const _rangeProfile = (_privProfile && data.age) ? _privProfile.ageRange(data.age) : '';
+                document.getElementById('userAgeCityEl').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${_privProfile ? _privProfile.region(data.city) : 'Polska'}${_rangeProfile ? ' (' + _rangeProfile + ')' : ''}`;
+            } else if (isCCWomen) {
                 document.getElementById('userAgeCityEl').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${data.city || 'Polska'} • <b style="color:#ec4899;">🌸 Kanał YouTube CC Women</b>`;
             } else if (isMission) {
                 document.getElementById('userAgeCityEl').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${data.city || 'Polska'} • <b style="color:#a855f7;">✨ Misja Christian Culture</b>`;
@@ -6302,18 +6311,18 @@
                 document.getElementById('userAgeCityEl').innerHTML = `<i class="fa-solid fa-location-dot"></i> ${data.city || 'Polska'}`;
             }
             
-            if (document.getElementById('userDenomEl')) document.getElementById('userDenomEl').innerHTML = `<i class="fa-solid fa-cross"></i> ${data.denom || 'Chrześcijanin'}`;
-            if (document.getElementById('userJobEl')) document.getElementById('userJobEl').textContent = data.job || data.role || 'Społeczność LUMINA ✨';
-            if (document.getElementById('userChurchEl')) document.getElementById('userChurchEl').textContent = data.church || 'Wspólnota Chrześcijańska';
-            if (document.getElementById('userStatusEl')) document.getElementById('userStatusEl').textContent = data.status || (isMarek ? 'Nie podano' : 'Panna / Kawaler');
-            if (document.getElementById('userGoalEl')) document.getElementById('userGoalEl').textContent = data.goal || (isMarek ? 'Nie podano' : isCCWomen ? 'Ewangelizacja i wzrost duchowy kobiet 🌸' : 'Budowanie trwałej relacji opartej na Chrystusie');
+            if (document.getElementById('userDenomEl')) document.getElementById('userDenomEl').innerHTML = `<i class="fa-solid fa-cross"></i> ${_maskProfile ? 'Chrześcijanin' : (data.denom || 'Chrześcijanin')}`;
+            if (document.getElementById('userJobEl')) document.getElementById('userJobEl').textContent = _maskProfile ? 'Społeczność LUMINA' : (data.job || data.role || 'Społeczność LUMINA ✨');
+            if (document.getElementById('userChurchEl')) document.getElementById('userChurchEl').textContent = _maskProfile ? 'Wspólnota Chrześcijańska' : (data.church || 'Wspólnota Chrześcijańska');
+            if (document.getElementById('userStatusEl')) document.getElementById('userStatusEl').textContent = _maskProfile ? 'Społeczność LUMINA' : (data.status || (isMarek ? 'Nie podano' : 'Panna / Kawaler'));
+            if (document.getElementById('userGoalEl')) document.getElementById('userGoalEl').textContent = _maskProfile ? 'Zaloguj się, aby zobaczyć pełny profil.' : (data.goal || (isMarek ? 'Nie podano' : isCCWomen ? 'Ewangelizacja i wzrost duchowy kobiet 🌸' : 'Budowanie trwałej relacji opartej na Chrystusie'));
             if (document.getElementById('userVerseText')) document.getElementById('userVerseText').textContent = data.verse || '„Wszystko mogę w Tym, który mnie umacnia”';
             if (document.getElementById('userVerseRef')) document.getElementById('userVerseRef').textContent = data.verseRef || '— Flp 4, 13';
             if (document.getElementById('userMatchEl')) {
                 const computedMatch = (typeof window.calculateProfileMatchScore === 'function') 
                     ? window.calculateProfileMatchScore(data) 
                     : (window.LuminaDB?.calculateProfileMatchScore ? window.LuminaDB.calculateProfileMatchScore(data) : null);
-                if (computedMatch && computedMatch !== 'Wymaga profilu') {
+                if (!_maskProfile && computedMatch && computedMatch !== 'Wymaga profilu') {
                     document.getElementById('userMatchEl').style.display = 'inline-flex';
                     if (computedMatch === '0%') {
                         document.getElementById('userMatchEl').innerHTML = `<i class="fa-solid fa-heart-crack"></i> Dopasowanie: 0%`;
@@ -6329,7 +6338,7 @@
                     document.getElementById('userMatchEl').style.display = 'none';
                 }
             }
-            document.getElementById('userBioFull').textContent = data.bio || 'Witaj na profilu w społeczności LUMINA!';
+            document.getElementById('userBioFull').textContent = _maskProfile ? 'Zaloguj się, aby zobaczyć pełny profil.' : (data.bio || 'Witaj na profilu w społeczności LUMINA!');
             document.getElementById('modalMsgRecipient').textContent = data.name.split(' ')[0] || data.name;
 
             // ══════════ DYNAMIC FOLLOWERS & LIKES STATS (ZERO-FAKES ENFORCEMENT) ══════════
@@ -6374,7 +6383,8 @@
 
             // ══════════ DYNAMIC FAITH & LIFE BADGES RENDERING (MAKIETA 6 & 1) ══════════
             const badgesBar = document.getElementById('faithBadgesBar');
-            if (badgesBar) {
+            if (badgesBar) badgesBar.style.display = _maskProfile ? 'none' : '';
+            if (badgesBar && !_maskProfile) {
                 const defaultBadges = [
                     { type: 'prayer', icon: 'fa-hands-praying', text: data.prayerHabit || 'Codzienna modlitwa' },
                     { type: 'worship', icon: 'fa-church', text: data.worshipDay || 'Niedzielne nabożeństwo' },
@@ -11889,5 +11899,6 @@ window.addEventListener('lumina-auth-state', (e) => {
 <!-- CC ONE CORE -->
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script defer src="/js/lumi-public-hub.js?v=20261203_10"></script>
+<script src="js/lumina-privacy.js?v=20261230_privacy2" defer></script>
 </body>
 </html>
