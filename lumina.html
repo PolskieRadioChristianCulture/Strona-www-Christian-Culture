@@ -4616,7 +4616,7 @@
     <link rel="stylesheet" href="/css/lumina-shared-shell.css?v=20261130_akapity1">
     <link rel="stylesheet" href="/css/lumina-mobile-premium.css?v=20260928_single_v3">
     <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261013_fab_col_v1">
-    <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261029_fab_v2">
+    <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261230_naprawa1">
     <script src="/js/lumina-theme-manager.js?v=20261007_guardian2"></script>
     <script src="js/lumina-stable-render.js?v=20261007_guardian2"></script>
 <style id="lumina-member-welcome-fix">
@@ -5447,15 +5447,15 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
             <div class="why-title-line">DLACZEGO LUMINA?</div>
             <div class="why-grid">
                 <a class="why-item" href="#odkrywaj">
-                    <div class="why-icon-wrap"><i class="fa-solid fa-user-group" aria-hidden="true"></i></div>
+                    <div class="why-icon-wrap"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M18.5 14.9c1.7.8 2.5 2.4 2.5 5.1"/></svg></div>
                     <div class="why-label">Poznawaj<br>społeczność</div>
                 </a>
                 <a class="why-item" href="/lumina-safety.html">
-                    <div class="why-icon-wrap"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+                    <div class="why-icon-wrap"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.5V11c0 4.8-3 8.2-7 10-4-1.8-7-5.2-7-10V5.5L12 3z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
                     <div class="why-label">Zasady<br>bezpieczeństwa</div>
                 </a>
                 <a class="why-item" href="/mess">
-                    <div class="why-icon-wrap"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+                    <div class="why-icon-wrap"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.2-2.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></div>
                     <div class="why-label">Rozmowy<br>i modlitwa</div>
                 </a>
             </div>
@@ -6417,7 +6417,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             
             <div style="display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:14px;">
                 <img loading="lazy" decoding="async" src="lumina_icon.jpg" alt="LUMINA" style="width:34px; height:34px; border-radius:50%; object-fit:cover; border:1.5px solid #c084fc;">
-                <h3 style="font-size:1.35rem; font-weight:800; margin:0; background:linear-gradient(135deg,#fff,#f3e8ff); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">LUMINA</h3>
+                <h3 class="auth-brand-title" style="font-size:1.35rem; font-weight:800; margin:0; background:linear-gradient(135deg,#fff,#f3e8ff); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">LUMINA</h3>
             </div>
 
             <!-- Tab Switcher -->
@@ -14307,9 +14307,9 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="js/lumina-events-engine.js?v=20261120_startup" defer></script>
     <script src="js/lumina-discovery-filters.js?v=20260912_values_filter_v3"></script>
     <script src="js/lumina-background-mission-service.js" defer></script>
-    <script src="/lumina-bottom-nav.js?v=20261014_luminav1" defer></script>
+    <script src="/lumina-bottom-nav.js?v=20261230_naprawa1" defer></script>
     <script src="/js/lumina-a11y-shell.js?v=20261114_p2" defer></script>
-    <script id="luminaMiniPlayerScript" src="/js/lumina-mini-player.js?v=20261122_lazy1" defer></script>
+    <script id="luminaMiniPlayerScript" src="/js/lumina-mini-player.js?v=20261230_naprawa1" defer></script>
     <script src="lumina-notifications.js?v=20261122_lazy1" defer></script>
     <script type="module" src="lumina-badges-engine.js?v=4.1.1_20260909"></script>
 <!-- ══════════ DARMOWY BANER COOKIES & CONSENT MODE V2 (LUMINA) ══════════ -->
@@ -15545,6 +15545,22 @@ window.addEventListener('lumina-auth-state', () => {
     });
 })();
 </script>
+
+<style id="lumina-naprawa-20261230">
+/* Naprawa usterek z podwójnej kontroli etapu 1 (2026-12-30) — tylko LUMINA, odwracalne. */
+#ccEdgePlusBtn { z-index: 100020 !important; bottom: calc(var(--cc-floating-bottom, 82px) + 60px) !important; }
+.cc-edge-plus-tooltip { z-index: 100021 !important; bottom: calc(var(--cc-floating-bottom, 82px) + 70px) !important; }
+#qna-section { scroll-margin-top: 120px; }
+html[data-lumina-theme="light"] .qna-title, body.theme-lumina-light .qna-title {
+  background: none !important; -webkit-text-fill-color: #1C1917 !important; color: #1C1917 !important;
+}
+html[data-lumina-theme="light"] p.lumina-guest-only, body.theme-lumina-light p.lumina-guest-only { color: #334155 !important; }
+html[data-lumina-theme="light"] .auth-brand-title, body.theme-lumina-light .auth-brand-title {
+  background: none !important; -webkit-text-fill-color: #1C1917 !important; color: #1C1917 !important;
+}
+.scripture-strip { padding-right: 84px; padding-left: 84px; }
+@media (max-width: 900px) { .scripture-strip { padding-right: 72px; padding-left: 16px; } }
+</style>
 </body>
 </html>
 

@@ -594,7 +594,8 @@
 
         /* ── Dolny pasek z podpisami i środkowym „+” (makieta 2026-10-11) ── */
         .lumina-bottom-nav--labels .lumina-nav-tab { gap: 3px !important; padding: 4px 2px !important; }
-        .lumina-bottom-nav--labels .lumina-nav-label { display: block !important; font-size: 0.68rem !important; font-weight: 600 !important; line-height: 1 !important; letter-spacing: 0 !important; white-space: nowrap !important; }
+        .lumina-bottom-nav--labels .lumina-nav-label { display: block !important; font-size: 0.64rem !important; font-weight: 600 !important; line-height: 1.1 !important; letter-spacing: 0 !important; white-space: normal !important; text-align: center !important; max-width: 100% !important; overflow-wrap: anywhere !important; }
+        .lumina-bottom-nav--labels .lumina-nav-tab { min-width: 0 !important; flex: 1 1 0 !important; }
         .lumina-bottom-nav--labels .lumina-nav-tab i { font-size: 1.2rem !important; }
         .lumina-bottom-nav--labels .lumina-nav-compose { flex: 0 0 72px !important; overflow: visible !important; background: none !important; }
         .lumina-bottom-nav--labels .lumina-nav-compose:hover { transform: none !important; background: none !important; }
@@ -1965,13 +1966,13 @@
             const lmpCss = document.createElement('link');
             lmpCss.id = 'luminaMiniPlayerCSS';
             lmpCss.rel = 'stylesheet';
-            lmpCss.href = '/css/lumina-mini-player.css?v=20261029_fab_v2';
+            lmpCss.href = '/css/lumina-mini-player.css?v=20261230_naprawa1';
             document.head.appendChild(lmpCss);
         }
         if (!window.LuminaMiniPlayer && !document.querySelector('script[src*="lumina-mini-player.js"]')) {
             const lmpScript = document.createElement('script');
             lmpScript.id = 'luminaMiniPlayerScript';
-            lmpScript.src = '/js/lumina-mini-player.js?v=20261013_fab_col_v1';
+            lmpScript.src = '/js/lumina-mini-player.js?v=20261230_naprawa1';
             lmpScript.defer = true;
             document.body.appendChild(lmpScript);
         }
