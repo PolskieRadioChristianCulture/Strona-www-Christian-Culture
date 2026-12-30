@@ -88,3 +88,35 @@ img.avatar{object-fit:cover;object-position:center;padding:0}
 .composer{padding-bottom:max(10px,env(safe-area-inset-bottom))}
 input,textarea,select{font-size:max(16px,1em)}
 html{-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+.icon-btn,.msg-actions,.latest,.acts button{display:inline-flex;align-items:center;justify-content:center}
+body:has(.chat){overflow:hidden}
+body:has(.chat) .foot{display:none}
+.card.chat{height:calc(var(--visible-height,100dvh) - 108px);min-height:0;margin:0;animation:none}
+.chat-head,.composer{flex:none}
+.chat-head .title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.network{color:#953727;font-size:.8rem;font-weight:600}
+.timeline{flex:1;min-height:0;position:relative}
+.list{height:100%;overscroll-behavior:contain;overflow-anchor:none}
+.latest{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);white-space:nowrap;border:0;border-radius:30px;background:#173c6d;color:white;min-height:44px;gap:6px;padding:0 16px;box-shadow:var(--shadow);cursor:pointer}
+.b{flex:none;align-self:flex-start;max-width:90%;min-width:100px;padding:12px 48px 10px 14px;overflow-wrap:anywhere;box-shadow:0 1px 3px #183b5b16;border-bottom-left-radius:5px}
+.b.me{border-radius:18px 18px 5px 18px;background:#d9ecff}
+.b .meta{font-size:.74rem;line-height:1.35;color:#465b77}
+.msg-actions{position:absolute;top:2px;right:2px;width:44px;height:44px;background:transparent;color:#365273;border:0;border-radius:50%;cursor:pointer}
+.msg-actions:hover,.msg-actions[aria-expanded=true]{background:#17304f0d}
+.b .acts{margin-right:-36px;gap:2px}
+.b .acts button{min-height:44px;min-width:44px;padding:0;color:var(--ink)}
+.composer textarea{min-width:0;flex:1;line-height:1.35;margin:0;padding:12px 14px}
+.composer .btn{width:52px;padding:0;flex:none;border-radius:50%;background:#165bcc}
+.composer .btn:disabled{background:#657a95;opacity:1}
+.send-state{font-size:.84rem;line-height:1.3}
+.send-state:empty{display:none}
+.replying{padding:0 4px 0 10px}
+.replying span{min-width:0}
+@media(max-width:760px),(max-height:600px){
+  body:has(.chat) .bar{display:none}
+  .card.chat{position:fixed;inset:var(--visible-top,0px) 0 auto;margin:auto;height:var(--visible-height,100dvh);max-width:760px;border-radius:0;padding-top:env(safe-area-inset-top);width:100%;z-index:5}
+  .chat-head{padding:6px 12px;gap:8px}
+  .list{padding:10px}
+  .composer{padding:8px 10px max(8px,env(safe-area-inset-bottom))}
+}

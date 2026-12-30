@@ -65,7 +65,32 @@ function h(tag, attrs = {}, ...kids) {
   for (const kid of kids.flat()) if (kid !== null && kid !== undefined && kid !== false) el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
   return el;
 }
-function clearSubs() { unsubs.forEach(u => { try { u(); } catch (e) {} }); unsubs = []; }
+let generation = 0;
+function clearSubs() {
+  generation++;
+  document.getElementById('lumiKidsMsgPopup')?.remove();
+  document.title = 'LUMI KIDS';
+  unsubs.forEach(u => { try { u(); } catch (e) {} });
+  unsubs = [];
+}
+function icon(name) {
+  const paths = {
+    send: 'M21 3 3 10l7 3 3 8 8-18ZM10 13 21 3',
+    back: 'M20 12H4m7-7-7 7 7 7',
+    reply: 'M10 5 3 11l7 6v-4c6 0 9 2 11 6 0-7-3-10-11-10Z',
+    close: 'M6 6l12 12M6 18 18 6',
+    more: 'M5 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z',
+    down: 'M12 4v16m-7-7 7 7 7-7',
+    pause: 'M8 5v14M16 5v14', play: 'M6 4v16l13-8Z',
+    exit: 'M10 4H4v16h6m-1-8h12m-5-5 5 5-5 5'
+  };
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  for (const [k,v] of Object.entries({viewBox:'0 0 24 24',width:22,height:22,fill:'none',stroke:'currentColor','stroke-width':1.9,'stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true'})) svg.setAttribute(k,v);
+  const path = document.createElementNS(svg.namespaceURI, 'path');
+  path.setAttribute('d', paths[name]);
+  svg.append(path);
+  return svg;
+}
 function render(...nodes) { main.replaceChildren(...nodes); main.focus({ preventScroll: true }); }
 function note(text, kind = 'info') { return h('p', { class: 'msg ' + kind, role: kind === 'err' ? 'alert' : 'status', text }); }
 function toast(text) {
@@ -109,8 +134,9 @@ function fmtTime(ts) {
 (function motion() {
   let off = false;
   try { off = localStorage.getItem('lumikids.noMotion') === '1'; } catch (e) {}
-  const apply = () => { document.body.classList.toggle('no-motion', off); motionBtn.setAttribute('aria-pressed', String(off)); motionBtn.textContent = off ? '⏸' : '✨'; motionBtn.title = off ? 'Włącz animacje' : 'Wyłącz animacje'; motionBtn.setAttribute('aria-label', motionBtn.title); };
+  const apply = () => { document.body.classList.toggle('no-motion', off); motionBtn.setAttribute('aria-pressed', String(off)); motionBtn.replaceChildren(icon(off ? 'play' : 'pause')); motionBtn.title = off ? 'Włącz animacje' : 'Wyłącz animacje'; motionBtn.setAttribute('aria-label', motionBtn.title); };
   motionBtn.addEventListener('click', () => { off = !off; try { localStorage.setItem('lumikids.noMotion', off ? '1' : '0'); } catch (e) {} apply(); });
+  logoutBtn.replaceChildren(icon("exit"));
   apply();
 })();
 logoutBtn.addEventListener('click', async () => { clearSubs(); try { await caches.delete('lumi-kids-device'); } catch (e) {} await signOut(auth); });
@@ -252,14 +278,18 @@ function watchMessages(chatId, onList, onError) {
   let stop = () => {};
   const handle = (snap) => {
     const list = [];
-    snap.forEach(d => { if (!d.metadata.hasPendingWrites) list.push({ id: d.id, ref: d.ref, ...d.data() }); });
+    snap.forEach(d => {
+      const data = d.data();
+      if (!d.metadata.hasPendingWrites || data.timestamp) list.push({ ...data, id: d.id, ref: d.ref });
+    });
     list.sort((a, b) => msgMillis(a) - msgMillis(b));
     onList(list.slice(-300));
   };
-  stop = onSnapshot(query(collection(db, 'lumina_direct_messages'), ...base, orderBy('timestamp', 'desc'), limit(300)), handle, (err) => {
+  const options = { includeMetadataChanges: true };
+  stop = onSnapshot(query(collection(db, 'lumina_direct_messages'), ...base, orderBy('timestamp', 'desc'), limit(300)), options, handle, (err) => {
     if (err && err.code === 'failed-precondition') {
       // Brak indeksu złożonego — ten sam wątek bez sortowania po stronie serwera.
-      stop = onSnapshot(query(collection(db, 'lumina_direct_messages'), ...base, limit(300)), handle, onError);
+      stop = onSnapshot(query(collection(db, 'lumina_direct_messages'), ...base, limit(300)), options, handle, onError);
     } else onError(err);
   });
   return () => stop();
@@ -298,7 +328,10 @@ async function start(user) {
   clearSubs(); me = user; logoutBtn.hidden = false;
   if (!LUMI_KIDS_PILOT_ENABLED) { render(h('section', { class: 'card' }, note('Pilotaż jest wyłączony.', 'info'))); return; }
   if (isGuardian(user)) return screenParent();
-  cfg = await loadConfig();
+  const current = generation;
+  const loaded = await loadConfig();
+  if (current !== generation || me !== user) return;
+  cfg = loaded;
   if (cfg && cfg.childUid === user.uid) {
     if (cfg.enabled && !cfg.revoked) return screenChild();
     return noAccess(user, 'Dostęp jest wstrzymany', 'Rodzic wstrzymał teraz dostęp do LUMI KIDS. Porozmawiaj z rodzicem.');
@@ -328,9 +361,11 @@ async function start(user) {
 }
 
 async function loadNames(uids) {
+  const session = generation;
   await Promise.all(uids.filter(u => u && (!(u in names) || !(u in avatars))).map(async (u) => {
     try {
       const s = await getDoc(doc(db, 'kids_profiles', u));
+      if (session !== generation) return;
       if (s.exists()) {
         const d = s.data();
         names[u] = d.displayName || '';
@@ -340,6 +375,7 @@ async function loadNames(uids) {
         avatars[u] = '';
       }
     } catch (e) {
+      if (session !== generation) return;
       names[u] = '';
       avatars[u] = '';
     }
@@ -508,14 +544,17 @@ function pushCard() {
 }
 
 async function screenChild() {
+  const session = generation;
   const contacts = (cfg.contacts || []).filter(u => u !== me.uid && cfg.familyChats && cfg.familyChats[u]);
   await loadNames([me.uid, ...contacts]);
+  if (session !== generation) return;
   const list = h('ul', { class: 'contacts', 'aria-label': 'Moje zatwierdzone kontakty' });
+  const counts = new Map();
   for (const c of contacts) {
     const cnt = h('span', { class: 'count', hidden: true, 'aria-label': 'nowe wiadomości' });
     list.append(h('li', {}, h('button', { class: 'contact', type: 'button', onclick: () => openChat(cfg.familyChats[c], c, nameOf(c, 'Rodzic'), screenChild) },
       avatarOf(c, 'Rodzic', true), h('span', { class: 'name', text: nameOf(c, 'Rodzic') }), h('span', { class: 'badge', text: '✓ Zatwierdzony' }), cnt)));
-    watchUnread(cfg.familyChats[c], cnt, c);
+    watchUnread(cfg.familyChats[c], cnt, c, counts);
   }
   render(
     h('section', { class: 'card pop' },
@@ -554,12 +593,22 @@ function helpScreen(contactUid) {
     h('button', { class: 'btn ghost block', type: 'button', text: '← Wróć', onclick: () => screenChild() })));
 }
 
-function watchUnread(chatId, el, contactUid) {
+function watchUnread(chatId, el, contactUid, counts) {
+  const session = generation;
+  function badge(n) {
+    if (session !== generation) return;
+    counts.set(chatId, n);
+    const total = [...counts.values()].reduce((a,b) => a+b, 0);
+    document.title = (total ? '(' + total + ') ' : '') + 'LUMI KIDS';
+    el.hidden = !n;
+    el.textContent = n > 9 ? '9+' : String(n);
+  }
   let first = true, prev = 0;
   unsubs.push(watchMessages(chatId, (list) => {
-    const unreadMsgs = list.filter(m => m.receiverAuthUid === me.uid && !(m.isRead && m.status === 'read'));
+    if (session !== generation) return;
+    const unreadMsgs = list.filter(m => m.receiverAuthUid === me.uid && !m.isRead && m.status !== 'read');
     const n = unreadMsgs.length;
-    if (el) { el.hidden = n === 0; el.textContent = n > 9 ? '9+' : String(n); }
+    badge(n);
     if (!first && n > prev && activeConv !== chatId) {
       const latest = unreadMsgs[unreadMsgs.length - 1];
       const senderUid = (latest && latest.senderAuthUid) || contactUid;
@@ -571,22 +620,43 @@ function watchUnread(chatId, el, contactUid) {
       });
     }
     first = false; prev = n;
-    document.title = (n > 0 ? '(' + n + ') ' : '') + 'LUMI KIDS';
-  }, () => { if (el) el.hidden = true; }));
+  }, () => badge(0)));
 }
 
 // Cofnięcie zgody zamyka widoki natychmiast (reguły i tak odrzucą odczyt i zapis).
-function watchConfig() {
+function watchConfig(otherUid) {
+  const session = generation;
+  function lock() {
+    if (session !== generation) return;
+    clearSubs();
+    activeConv = null;
+    names = {}; avatars = {}; cfg = null;
+    render(h('section', { class: 'card center' },
+      note('Ustawienia dostępu zmieniły się lub nie można ich sprawdzić.'),
+      h('button', { type:'button', class:'btn primary', text:'Sprawdź dostęp', onclick:()=>start(me) })));
+  }
   unsubs.push(onSnapshot(doc(db, 'kids_pilot/config'), (s) => {
+    if (session !== generation) return;
     const c = s.exists() ? s.data() : null;
-    const ok = c && c.enabled && !c.revoked && (c.childUid === me.uid || (c.contacts || []).includes(me.uid));
-    if (!ok) { clearSubs(); activeConv = null; start(me); }
-  }, () => { clearSubs(); activeConv = null; start(me); }));
+    if (!c?.enabled || c.revoked || c.childUid !== cfg?.childUid) return lock();
+    const child = c.childUid === me.uid;
+    const contacts = Array.isArray(c.contacts) ? c.contacts : [];
+    if (!child && !contacts.includes(me.uid)) return lock();
+    if (otherUid) {
+      const adult = child ? otherUid : me.uid;
+      if (!contacts.includes(adult) || c.familyChats?.[adult] !== activeConv) return lock();
+    } else if (JSON.stringify(contacts) !== JSON.stringify(cfg.contacts || []) ||
+               JSON.stringify(c.familyChats || {}) !== JSON.stringify(cfg.familyChats || {})) {
+      lock();
+    }
+  }, lock));
 }
 
 // ── Zatwierdzony kontakt (dorosły) — korzysta ze zwykłego LUMI Messenger ────
 async function screenContact() {
+  const session = generation;
   await loadNames([cfg.childUid]);
+  if (session !== generation) return;
   const chatId = cfg.familyChats && cfg.familyChats[me.uid];
   render(h('section', { class: 'card pop' },
     h('h1', { text: 'Rozmowa rodzinna' }),
@@ -601,14 +671,18 @@ let myKeyCache = null;
 async function myKey() {
   if (myKeyCache) return myKeyCache;
   if (cfg && cfg.childUid === me.uid) return (myKeyCache = normId(me.uid));
-  const p = await lookupLuminaProfile(me.uid);
-  return (myKeyCache = normId(p.slug || me.uid));
+  const user = me;
+  const p = await lookupLuminaProfile(user.uid);
+  if (me !== user) return null;
+  return (myKeyCache = normId(p.slug || user.uid));
 }
 const sending = new Set();
 async function sendDm(chatId, otherUid, text, replyTo) {
   const t = String(text || '').trim().slice(0, 1000);
   if (!t || !chatId) return false;
+  const user = me;
   const key = await myKey();
+  if (!key || user !== me) return false;
   const otherKey = chatId.split('_').length === 2 ? chatId.split('_').find(p => p !== key) || normId(otherUid) : normId(otherUid);
   const id = newId();
   if (sending.has(t + chatId)) return false; // podwójne kliknięcie
@@ -646,48 +720,115 @@ async function openChat(chatId, otherUid, title, back) {
   clearSubs();
   activeConv = chatId;
   let replyTo = null;
+  const session = generation;
   const myK = await myKey();
+  if (!myK || generation !== session) return;
   const listEl = h('div', { class: 'list', role: 'log', 'aria-label': 'Wiadomości', 'aria-live': 'polite' });
   const text = h('textarea', { id: 'msg', rows: '1', maxlength: '1000', placeholder: 'Napisz wiadomość…', 'aria-label': 'Treść wiadomości' });
   const replyBox = h('div', { class: 'replying', hidden: true });
-  const sendBtn = h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Wyślij', text: '➤' });
-  const err = h('div');
+  const sendBtn = h('button', { class: 'btn primary', type: 'submit', 'aria-label': 'Wyślij' }, icon('send'));
+  const err = h('div', { class: 'send-state', role: 'status' });
+  const network = h('span', { class: 'network', role: 'status' });
+  let pending = false;
+  function refresh() {
+    network.textContent = navigator.onLine ? '' : 'Brak internetu';
+    sendBtn.disabled = pending || !text.value.trim() || !navigator.onLine;
+    err.textContent = pending ? (navigator.onLine ? 'Wysyłanie…' : 'Czekam na połączenie…') : '';
+    text.style.height = 'auto';
+    text.style.height = Math.min(text.scrollHeight + 4, 116) + 'px';
+  }
   const form = h('form', { class: 'composer', onsubmit: async (e) => {
     e.preventDefault();
-    const t = text.value.trim(); if (!t || sendBtn.disabled) return;
-    busy(sendBtn, true); err.replaceChildren();
-    const ok = await sendDm(chatId, otherUid, t, replyTo);
-    busy(sendBtn, false);
-    if (ok) { text.value = ''; setReply(null); }
-    else err.replaceChildren(note('Wiadomość NIE została wysłana. Sprawdź internet i spróbuj ponownie.', 'err'));
-    text.focus();
+    const raw = text.value, quoted = replyTo;
+    if (!raw.trim() || pending || !navigator.onLine) return;
+    pending = true;
+    refresh();
+    let ok = false;
+    try { ok = await sendDm(chatId, otherUid, raw, quoted); } catch {}
+    if (session !== generation) return;
+    pending = false;
+    if (ok) {
+      if (text.value === raw) text.value = '';
+      if (replyTo === quoted) setReply(null);
+      jump();
+    }
+    refresh();
+    if (!ok) err.textContent = 'Nie wysłano. Sprawdź połączenie i spróbuj ponownie.';
   } }, replyBox, h('div', { class: 'row' }, text, sendBtn), err);
-  text.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+  text.addEventListener('input', refresh);
+  text.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && !matchMedia('(pointer: coarse)').matches) {
+      e.preventDefault(); form.requestSubmit();
+    }
+  });
 
   function setReply(r) {
     replyTo = r;
     replyBox.hidden = !r;
     replyBox.replaceChildren();
-    if (r) replyBox.append(h('strong', { text: '↩︎' }), h('span', { text: r.text }), h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Anuluj odpowiedź', text: '✕', onclick: () => setReply(null) }));
+    if (r) replyBox.append(icon('reply'), h('span', { text: r.text }), h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Anuluj odpowiedź', onclick: () => setReply(null) }, icon('close')));
   }
 
-  render(h('section', { class: 'card chat pop' },
+  const latest = h('button', { class: 'latest', type: 'button', hidden: true, onclick: jump }, icon('down'), 'Nowe wiadomości');
+  function jump() { listEl.scrollTop = listEl.scrollHeight; latest.hidden = true; }
+  const room = h('section', { class: 'card chat pop' },
     h('div', { class: 'chat-head' },
-      h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Wróć', text: '←', onclick: () => { activeConv = null; clearSubs(); back(); } }),
-      avatarOf(otherUid, title, true), h('span', { class: 'title', text: title })),
-    listEl, form));
-
-  let marking = false;
+      h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Wróć', onclick: () => { activeConv = null; clearSubs(); main.replaceChildren(); back(); } }, icon('back')),
+      avatarOf(otherUid, title, true), h('span', { class: 'title', text: title }), network),
+    h('div', { class: 'timeline' }, listEl, latest), form);
+  render(room);
+  const viewport = window.visualViewport;
+  const controller = new AbortController();
+  const options = { signal: controller.signal };
+  function fit() {
+    const follow = nearBottom();
+    room.style.setProperty('--visible-height', (viewport?.height || innerHeight) + 'px');
+    room.style.setProperty('--visible-top', (viewport?.offsetTop || 0) + 'px');
+    if (follow) jump();
+  }
+  function nearBottom() { return listEl.scrollHeight - listEl.scrollTop - listEl.clientHeight < 60; }
+  viewport?.addEventListener('resize', fit, options);
+  viewport?.addEventListener('scroll', fit, options);
+  window.addEventListener('resize', fit, options);
+  window.addEventListener('online', refresh, options);
+  window.addEventListener('offline', refresh, options);
+  fit(); refresh();
+  let first = true, lastId, frame;
+  const marking = new Set();
+  let unseen = [];
+  function markVisible() {
+    if (document.hidden || !document.hasFocus() || session !== generation) return;
+    const rect = listEl.getBoundingClientRect();
+    for (const [m, node] of unseen) {
+      const box = node.getBoundingClientRect();
+      if (marking.has(m.id) || Math.min(box.bottom, rect.bottom) - Math.max(box.top, rect.top) < Math.min(42, box.height)) continue;
+      marking.add(m.id);
+      updateDoc(m.ref, { isRead: true, status: 'read', readAt: Date.now(), readByName: nameOf(me.uid, ''), readBy: Array.from(new Set([...(Array.isArray(m.readBy) ? m.readBy : []), myK])) })
+        .catch(() => marking.delete(m.id));
+    }
+  }
+  function scheduleRead() { cancelAnimationFrame(frame); frame = requestAnimationFrame(markVisible); }
+  listEl.addEventListener('scroll', () => { if (nearBottom()) latest.hidden = true; scheduleRead(); }, options);
+  document.addEventListener('visibilitychange', scheduleRead, options);
+  window.addEventListener('focus', scheduleRead, options);
+  const observer = new ResizeObserver(scheduleRead);
+  observer.observe(listEl);
+  unsubs.push(() => { controller.abort(); observer.disconnect(); cancelAnimationFrame(frame); });
   unsubs.push(watchMessages(chatId, (list) => {
-    const atBottom = listEl.scrollHeight - listEl.scrollTop - listEl.clientHeight < 80;
+    if (session !== generation) return;
+    const follow = first || nearBottom(), oldTop = listEl.scrollTop;
+    const tail = list.at(-1), incoming = !first && tail && tail.id !== lastId && tail.receiverAuthUid === me.uid && !tail.isRead;
+    first = false; lastId = tail?.id;
+    const expanded = listEl.querySelector('.acts:not([hidden])')?.closest('.b')?.dataset.id;
+    unseen = [];
     listEl.replaceChildren();
     for (const m of list) {
       const mine = m.senderAuthUid === me.uid;
       const reactions = m.reactions && typeof m.reactions === 'object' ? m.reactions : {};
       const mineR = (emoji) => Array.isArray(reactions[emoji]) && reactions[emoji].some(u => (typeof u === 'string' ? u : u && u.id) === myK);
       const shown = Object.entries(reactions).filter(([, v]) => Array.isArray(v) && v.length).map(([e, v]) => e + (v.length > 1 ? v.length : ''));
-      const acts = h('div', { class: 'acts' },
-        h('button', { type: 'button', 'aria-label': 'Odpowiedz z cytatem', title: 'Odpowiedz', text: '↩︎', onclick: () => { setReply({ id: m.id, text: String(m.text || '').slice(0, 300), name: m.senderName || '', senderId: m.senderId || '' }); text.focus(); } }),
+      const acts = h('div', { class: 'acts', hidden: expanded !== m.id },
+        h('button', { type: 'button', 'aria-label': 'Odpowiedz z cytatem', title: 'Odpowiedz', onclick: () => { setReply({ id: m.id, text: String(m.text || '').slice(0, 300), name: m.senderName || '', senderId: m.senderId || '' }); text.focus(); } }, icon('reply')),
         ...EMOJI.slice(0, 5).map(e => h('button', { type: 'button', 'aria-pressed': String(mineR(e)), 'aria-label': 'Reakcja ' + e, text: e, onclick: async () => {
           const next = {};
           for (const [k, v] of Object.entries(reactions)) next[k] = (Array.isArray(v) ? v : []).filter(u => (typeof u === 'string' ? u : u && u.id) !== myK || k !== e);
@@ -696,30 +837,36 @@ async function openChat(chatId, otherUid, title, back) {
           try { await updateDoc(m.ref, { reactions: next }); } catch (e3) { toast(friendly(e3)); }
         } })));
       const status = mine ? (m.isRead || m.status === 'read' ? ' · ✓✓ przeczytane' : ' · ✓ wysłane') : '';
-      listEl.append(h('div', { class: 'b' + (mine ? ' me' : '') },
+      const menu = h('button', { type: 'button', class: 'msg-actions', 'aria-label': 'Odpowiedz lub zareaguj', 'aria-expanded': String(!acts.hidden), onclick: () => {
+        acts.hidden = !acts.hidden;
+        menu.setAttribute('aria-expanded', String(!acts.hidden));
+        if (!acts.hidden) acts.scrollIntoView({block:'nearest'});
+      } }, icon('more'));
+      const bubble = h('div', { class: 'b' + (mine ? ' me' : ''), 'data-id': m.id },
         m.replyToText ? h('div', { class: 'quote', text: (m.replyToSenderName ? m.replyToSenderName + ': ' : '') + m.replyToText }) : null,
         h('div', { text: m.text || '' }),
         h('div', { class: 'meta' }, h('span', { text: (mine ? 'Ja' : (m.senderName || title)) + ' · ' + fmtTime(m.timestamp) + status }), shown.length ? h('span', { class: 'reacts', 'aria-label': 'Reakcje', text: shown.join(' ') }) : null),
-        acts));
+        menu, acts);
+      listEl.append(bubble);
+      if (m.receiverAuthUid === me.uid && !m.isRead && m.status !== 'read') unseen.push([m, bubble]);
     }
-    if (!list.length) listEl.append(h('p', { class: 'muted center', text: 'Napisz pierwszą wiadomość 👋' }));
-    if (atBottom || list.length) listEl.scrollTop = listEl.scrollHeight;
-    // Potwierdzenie przeczytania wiadomości, które naprawdę są na ekranie.
-    const unread = list.filter(m => m.receiverAuthUid === me.uid && !(m.isRead && m.status === 'read'));
-    if (unread.length) playChime();
-    if (unread.length && !marking && document.visibilityState === 'visible') {
-      marking = true;
-      Promise.all(unread.map(m => updateDoc(m.ref, { isRead: true, status: 'read', readAt: Date.now(), readByName: nameOf(me.uid, ''), readBy: Array.from(new Set([...(Array.isArray(m.readBy) ? m.readBy : []), myK])) }).catch(() => {})))
-        .finally(() => { marking = false; });
+    if (!list.length) listEl.append(h('p', { class: 'muted center', text: 'Napisz pierwszą wiadomość' }));
+    if (follow) jump();
+    else {
+      listEl.scrollTop = oldTop;
+      if (incoming) latest.hidden = false;
     }
+    if (incoming) playChime();
+    scheduleRead();
   }, () => {
+    if (session !== generation) return;
     clearSubs(); activeConv = null;
     render(h('section', { class: 'card center' }, h('div', { style: 'font-size:3rem', 'aria-hidden': 'true', text: '🔒' }),
       h('h1', { text: 'Rozmowa jest niedostępna' }), h('p', { class: 'muted', text: 'Rodzic zmienił ustawienia dostępu albo nie ma połączenia.' }),
       h('button', { class: 'btn primary', type: 'button', text: 'Odśwież', onclick: () => start(me) })));
   }));
-  if (!isGuardian(me)) watchConfig();
-  text.focus();
+  if (!isGuardian(me)) watchConfig(otherUid);
+  if (!matchMedia('(pointer: coarse)').matches) text.focus({ preventScroll: true });
 }
 
 // ── Panel rodzica ────────────────────────────────────────────────────────────
@@ -787,11 +934,9 @@ async function screenParent() {
     for (const u of contacts) fc[u] = await createFamilyDM(childUid, u);
     await save({ familyChats: fc });
   };
-  // Mama zawsze ma rozmowę rodzinną z dzieckiem — panel rodzica uzupełnia to sam, bez ręcznego dodawania.
-  if (c.childUid && c.enabled && !c.revoked && (!c.contacts.includes(MAMA_UID) || !c.familyChats[MAMA_UID])) {
+  // Odtwarzaj jedynie brakujący wątek nadal zatwierdzonego kontaktu.
+  if (c.childUid && c.enabled && !c.revoked && c.contacts.includes(MAMA_UID) && !c.familyChats[MAMA_UID]) {
     try {
-      await save({ contacts: Array.from(new Set([...c.contacts, MAMA_UID])) });
-      c.contacts = cfg.contacts;
       await ensureChats(c.childUid, [MAMA_UID]);
       c.familyChats = cfg.familyChats;
     } catch (e) { /* komunikat pokazany przez save() */ }
@@ -843,7 +988,8 @@ async function screenParent() {
         emoji: '⛵',
         updatedAt: serverTimestamp()
       }, { merge: true });
-      const contacts = Array.from(new Set([...(c.contacts || []), me.uid, MAMA_UID]));
+      const contacts = Array.from(new Set([...(c.childUid === DAWID_UID ? c.contacts : []), me.uid]));
+      if (!c.childUid && !contacts.includes(MAMA_UID) && confirm('Czy dodać mamę do zatwierdzonych kontaktów dziecka?')) contacts.push(MAMA_UID);
       await save({ childUid: DAWID_UID, enabled: true, revoked: false, contacts, familyChats: {} });
       await ensureChats(DAWID_UID, contacts);
       toast('✅ Profil Dawidka aktywowany! Rozmowa rodzinna jest gotowa.');
@@ -964,7 +1110,8 @@ async function screenParent() {
 }
 
 onAuthStateChanged(auth, (user) => {
-  clearSubs(); names = {}; activeConv = null; myKeyCache = null;
+  clearSubs(); names = {}; avatars = {}; cfg = null; activeConv = null; myKeyCache = null;
+  main.replaceChildren();
   if (!user) { me = null; logoutBtn.hidden = true; screenLogin(); return; }
   start(user).catch(() => render(h('section', { class: 'card' }, note('Nie udało się wczytać LUMI KIDS. Odśwież stronę.', 'err'))));
 });

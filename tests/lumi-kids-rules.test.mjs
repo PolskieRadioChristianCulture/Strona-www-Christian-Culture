@@ -301,3 +301,21 @@ test('LIVE TV: członek pisze w pokoju, wszyscy czytają, dziecko i gość nie p
   await assertFails(deleteDoc(doc(ub(), 'lumina_live_rooms/tv_zapolske/messages/p1')));
   await assertSucceeds(deleteDoc(doc(admin(), 'lumina_live_rooms/tv_zapolske/messages/p1')));
 });
+test('Family round trip and device enrollment for two independent sessions', async () => {
+  await seed();
+  const a = mom(), b = child();
+  for (const [sender,recipient,from,to] of [[a,b,MOM,CHILD],[b,a,CHILD,MOM]]) {
+    const key = 'qa-'+from;
+    await setDoc(doc(sender,'LuminaDeviceTokens',key), {
+      uid:from,token:key.repeat(12),slug:from.toLowerCase(),userSlug:from.toLowerCase(),
+      userName:'Test',platform:'web',userAgent:'test',enabled:true,
+      lastSeenAt:serverTimestamp(),updatedAt:serverTimestamp()
+    },{merge:true});
+    const path = 'lumina_direct_messages/'+key;
+    await setDoc(doc(sender,path),dm(from,to,MOMCHAT,key));
+    const rows = await myDms(recipient,to,MOMCHAT);
+    assert.equal(rows.docs.find(d=>d.id===key)?.data().text,key);
+    await updateDoc(doc(recipient,path),{isRead:true,status:'read',readAt:Date.now(),readBy:[to.toLowerCase()]});
+    assert.equal((await getDoc(doc(sender,path))).data().isRead,true);
+  }
+});

@@ -52,7 +52,10 @@ test('getScheduleState: o każdej pełnej godzinie zwraca istniejący kanał, ok
 
 test('branding i dostęp: logo TVW, /TVW w _redirects, GA4, wersja osadzona bez pasków', () => {
     for (const f of ['images/tvw/tvw-logo.webp', 'images/tvw/tvw-logo-360.webp', 'images/tvw/tvw-og.jpg']) assert.ok(fs.existsSync(path.join(root, f)), f);
-    assert.match(read('_redirects'), /^\/TVW \/tvw 200$/m);
+    const routes = read('_redirects').split(/\r?\n/);
+    for (const alias of ['/TVW','/TVW/','/tvw/']) {
+        assert.deepEqual(routes.filter(line => line.split(/\s+/)[0] === alias), [alias + ' /tvw 301']);
+    }
     for (const f of ['tvw.html', 'tvw-women-live.html']) {
         const s = read(f);
         assert.match(s, /G-Y4EFTVBPE3/);
