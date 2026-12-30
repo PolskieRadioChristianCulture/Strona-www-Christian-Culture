@@ -700,6 +700,41 @@ body{font:400 16px/1.5 'DM Sans',Arial,sans-serif;color:var(--cream)}
   }
   renderWall();
   startRoom();
+  /* ── Intencje z Biblijnych Wojowników Modlitwy (po filtrze i moderacji, D1) ──
+     Trafiają na tę samą ścianę modlitwy co intencje z LUMINA MESS, bez danych wrażliwych. */
+  var bwmSeen = {};
+  function loadBwmIntentions() {
+    fetch('/api/biblijni-wojownicy-modlitwy', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !Array.isArray(d.intentions)) return;
+        var now = Date.now(), changed = false;
+        d.intentions.forEach(function (i) {
+          var at = Number(i.createdAt) || 0;
+          if (!at || now - at > WINDOW_MS) return;
+          var m = { id: 'bwm-' + i.id, at: at, kind: 'prayer', cat: 'Intencja', icon: '🙏',
+            body: String(i.text || '').trim(), name: String(i.name || 'Wojownik modlitwy').slice(0, 60), avatar: '' };
+          if (!ok(m) || removed[m.id]) return;
+          if (!bwmSeen[m.id]) {
+            bwmSeen[m.id] = true; changed = true;
+            if (at >= bootAt - 120000) {
+              freshIds[m.id] = true;
+              setTimeout(function () { delete freshIds[m.id]; renderWall(); }, 90000);
+              queue.push(m); nextFeature();
+            }
+          }
+          if (!wall.some(function (x) { return x.id === m.id; })) { wall.push(m); changed = true; }
+        });
+        if (changed) {
+          wall.sort(function (a, b) { return b.at - a.at; });
+          renderWall(); tkDirty = true;
+        }
+      })
+      .catch(function () {});
+  }
+  loadBwmIntentions();
+  setInterval(loadBwmIntentions, 30000);
+
   // Okno 72 h i licznik „dzisiaj” przesuwają się także bez nowych wiadomości.
   setInterval(function () { var now = Date.now(); wall = wall.filter(function (m) { return now - m.at <= WINDOW_MS; }); renderWall(); }, 60000);
 })();

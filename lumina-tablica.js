@@ -62,13 +62,44 @@ class LuminaTablicaEngine {
 
     // ── 2. REAL-TIME FEED LISTENER ──
     subscribeToLiveFeed() {
+        // Intencje z Biblijnych Wojowników Modlitwy (po filtrze i moderacji, D1)
+        // pojawiają się automatycznie także na Tablicy Lumina, bez danych wrażliwych.
+        const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        const loadBwmPosts = async () => {
+            try {
+                const r = await fetch('/api/biblijni-wojownicy-modlitwy', { cache: 'no-store' });
+                const d = r.ok ? await r.json() : null;
+                if (!d || !Array.isArray(d.intentions)) return [];
+                return d.intentions.filter(i => i && i.createdAt).map(i => ({
+                    id: 'bwm-' + i.id,
+                    author: 'Biblijni Wojownicy Modlitwy',
+                    authorSlug: 'biblijni-wojownicy-modlitwy',
+                    authorRole: '🙏 Intencja · ' + esc(i.cat || ''),
+                    time: new Date(i.createdAt).toLocaleString('pl-PL', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }),
+                    text: '🙏 ' + esc(i.text || '') + '\n\n— ' + esc(i.name || 'Anonimowo') + '\nModlimy się za tę intencję: polskieradio.cc/biblijni-wojownicy-modlitwy',
+                    likes: 0,
+                    amen: Number(i.accepted) || 0
+                }));
+            } catch (_) { return []; }
+        };
+        let cloudPosts = [];
+        const renderMerged = async () => {
+            const bwmPosts = await loadBwmPosts();
+            const known = new Set(cloudPosts.map(p => p && p.id));
+            this.currentPosts = [...bwmPosts.filter(p => !known.has(p.id)), ...cloudPosts];
+            this.renderFeed(this.currentPosts);
+        };
         if (this.db.subscribeToFeedPosts) {
-            this.db.subscribeToFeedPosts((cloudPosts) => {
+            this.db.subscribeToFeedPosts((posts) => {
                 this.isFirstLoad = false;
-                this.currentPosts = cloudPosts || [];
-                this.renderFeed(this.currentPosts);
+                cloudPosts = posts || [];
+                renderMerged();
             });
+        } else {
+            this.isFirstLoad = false;
+            renderMerged();
         }
+        setInterval(renderMerged, 60000);
     }
 
     // ── 3. RENDEROWANIE TABLICY Z ROTACJĄ MISYJNĄ ──

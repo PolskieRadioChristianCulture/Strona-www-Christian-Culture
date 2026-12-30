@@ -64,7 +64,7 @@ async function state(db, token) {
             (SELECT COUNT(*) FROM bwm_intentions WHERE status = 'ok') AS intentions`
   ).first();
   const rows = await db.prepare(
-    `SELECT i.id, i.name, i.cat, i.text,
+    `SELECT i.id, i.name, i.cat, i.text, i.created_at,
             (SELECT COUNT(*) FROM bwm_accepted a WHERE a.intention_id = i.id) AS accepted,
             EXISTS (SELECT 1 FROM bwm_accepted a WHERE a.intention_id = i.id AND a.token = ?) AS mine
      FROM bwm_intentions i WHERE i.status = 'ok'
@@ -82,7 +82,7 @@ async function state(db, token) {
     intentionsCount: Number(counts?.intentions) || 0,
     intentions: (rows.results || []).map(r => ({
       id: r.id, name: r.name, cat: r.cat, text: r.text,
-      accepted: Number(r.accepted) || 0, mine: !!r.mine
+      accepted: Number(r.accepted) || 0, mine: !!r.mine, createdAt: Number(r.created_at) || 0
     })),
     joined, prayedToday
   };
