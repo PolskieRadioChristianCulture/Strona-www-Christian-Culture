@@ -157,12 +157,12 @@
       w Polsce i na świecie.
     </p>
 
-    <div style="margin: 22px auto 0; max-width: 760px; padding: 18px 18px 12px; border: 1px solid rgba(255, 176, 102, 0.45); border-radius: 16px; background: rgba(255, 255, 255, 0.06); font-size: 14px; line-height: 1.65; color: #FFFFFF; text-align: center;">
+    <div style="margin: 22px auto 0; max-width: 760px; padding: 18px 18px 12px; border: 2px solid #FF7A00; border-radius: 16px; background: #FFFDF8; font-size: 15px; line-height: 1.65; color: #0A0A0A; box-shadow: none; text-align: center;">
       <p style="margin: 0 0 8px 0;">
-        <strong style="color: #FFB066;">Nota Prawna & Misja:</strong> Christian Culture (polskieradio.cc) to niezależna, prywatna chrześcijańska inicjatywa misyjna i ewangelizacyjna, finansowana z dobrowolnych darowizn i prowadzona w duchu chrześcijańskiego wolontariatu.
+        <strong style="color: #9A3412;">Nota Prawna & Misja:</strong> Christian Culture (polskieradio.cc) to niezależna, prywatna chrześcijańska inicjatywa misyjna i ewangelizacyjna, finansowana z dobrowolnych darowizn i prowadzona w duchu chrześcijańskiego wolontariatu.
       </p>
       <p style="margin: 0;">
-        Projekt nie jest powiązany ani stowarzyszony z publicznym nadawcą <em>Polskie Radio S.A.</em> (polskieradio.pl). | <a href="https://polskieradio.cc/Tablica" style="color: #FFB066; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">Tablica Christian Culture</a> | <a href="/privacy" style="color: #FFB066; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">Polityka Prywatności</a> | <button type="button" onclick="if (window.CCGlobalChat) { window.CCGlobalChat.showFab && window.CCGlobalChat.showFab(); window.CCGlobalChat.open('live'); } else { window.location.href='/mess'; }" style="background:none;border:none;padding:6px 2px;min-height:44px;color:#FFB066;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;">Otwórz / przywróć czat LUMI</button>
+        Projekt nie jest powiązany ani stowarzyszony z publicznym nadawcą <em>Polskie Radio S.A.</em> (polskieradio.pl). | <a href="https://polskieradio.cc/Tablica" style="color: #9A3412; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">Tablica Christian Culture</a> | <a href="/privacy" style="color: #9A3412; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">Polityka Prywatności</a> | <button type="button" onclick="if (window.CCGlobalChat) { window.CCGlobalChat.showFab && window.CCGlobalChat.showFab(); window.CCGlobalChat.open('live'); } else { window.location.href='/mess'; }" style="background:none;border:none;padding:6px 2px;min-height:44px;color:#9A3412;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;">Otwórz / przywróć czat LUMI</button>
       </p>
     </div>
 
