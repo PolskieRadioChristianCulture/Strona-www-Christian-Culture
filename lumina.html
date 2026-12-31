@@ -15817,6 +15817,138 @@ html[data-lumina-theme="light"] .auth-brand-title, body.theme-lumina-light .auth
 .scripture-strip { padding-right: 84px; padding-left: 84px; }
 @media (max-width: 900px) { .scripture-strip { padding-right: 72px; padding-left: 16px; } }
 </style>
+<!-- LUMINA prawy panel TEST 31.12.2026. Domyślnie WYŁĄCZONY.
+Włączenie testu: ?prawy-panel=1  Wyłączenie: ?prawy-panel=0
+Rollback: usunąć ten jeden blok albo revert jednego PR. Bez flagi zero zmian wizualnych.
+Bramka czatu czerwona: brak obietnic dostępności, moderacji, szyfrowania i liczby użytkowników. -->
+<style id="lumina-right-panel-test-style">
+:root{--cc-black:#0a0a0a;--cc-white:#ffffff;--cc-orange:#ff7a00;--cc-panel-w:min(320px,86vw)}
+body.cc-panel-open{overflow:hidden}
+body.cc-right-panel-test #ccEdgePlusBtn,body.cc-right-panel-test .cc-edge-plus-tooltip,
+body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test .cc-rp-hidden-old{display:none!important}
+.cc-tongue{position:fixed;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--cc-tongue-bottom,104px));z-index:100030;width:44px;height:76px;min-width:44px;min-height:44px;border:0;border-radius:20px 0 0 20px;cursor:pointer;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0;box-shadow:-6px 10px 28px rgba(10,10,10,.28);transition:width .22s ease}
+.cc-tongue:hover,.cc-tongue:focus-visible{width:52px}.cc-tongue:focus-visible{outline:3px solid var(--cc-black);outline-offset:2px}
+.cc-tongue svg{width:26px;height:26px}.cc-scrim{position:fixed;inset:0;z-index:100031;background:rgba(10,10,10,.45);opacity:0;pointer-events:none;transition:opacity .26s ease}
+.cc-scrim[data-open="true"]{opacity:1;pointer-events:auto}
+.cc-panel{position:fixed;right:0;top:0;z-index:100032;height:100dvh;width:var(--cc-panel-w);background:var(--cc-black);color:var(--cc-white);border-left:1px solid rgba(255,122,0,.55);border-radius:24px 0 0 24px;transform:translateX(105%);transition:transform .28s cubic-bezier(.32,.72,.24,1);display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none;box-shadow:-18px 0 44px rgba(10,10,10,.35)}
+.cc-panel::-webkit-scrollbar{display:none;width:0;height:0}.cc-panel[data-open="true"]{transform:translateX(0)}
+.cc-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 2px 14px}
+.cc-panel-title{font-size:17px;font-weight:700;margin:0}.cc-panel-sub{font-size:13px;color:rgba(255,255,255,.66);margin:3px 0 0;line-height:1.45}
+.cc-close{width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;cursor:pointer;border:1px solid rgba(255,255,255,.28);background:transparent;color:var(--cc-white);display:grid;place-items:center;padding:0;flex:none}
+.cc-close:hover{border-color:var(--cc-orange);color:var(--cc-orange)}
+.cc-close:focus-visible,.cc-action:focus-visible,.cc-play:focus-visible{outline:3px solid var(--cc-orange);outline-offset:2px}
+.cc-close svg{width:22px;height:22px}.cc-actions{display:flex;flex-direction:column;gap:8px}
+.cc-action{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:10px 12px;border-radius:18px;cursor:pointer;text-align:left;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--cc-white);font:inherit}
+.cc-action:hover{border-color:rgba(255,122,0,.75);background:rgba(255,122,0,.10)}
+.cc-action .cc-ico{width:44px;height:44px;min-width:44px;border-radius:50%;display:grid;place-items:center;flex:none;border:1px solid rgba(255,255,255,.30);color:var(--cc-white)}
+.cc-action:hover .cc-ico{color:var(--cc-orange);border-color:var(--cc-orange)}
+.cc-action .cc-ico svg{width:24px;height:24px}.cc-label{font-size:16px;font-weight:650;line-height:1.25;display:block}
+.cc-desc{font-size:13px;color:rgba(255,255,255,.66);line-height:1.4;display:block;margin-top:2px}
+.cc-player{margin-top:14px;border:1px solid rgba(255,122,0,.55);border-radius:20px;padding:14px;background:rgba(255,122,0,.08)}
+.cc-player-row{display:flex;align-items:center;gap:14px}
+.cc-play{width:52px;height:52px;min-width:52px;min-height:52px;border-radius:50%;border:0;cursor:pointer;flex:none;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0}
+.cc-play svg{width:26px;height:26px}.cc-panel-foot{margin-top:auto;padding-top:16px}
+.cc-toast{min-height:24px;font-size:14px;color:var(--cc-orange);font-weight:650;text-align:center;padding:8px 4px 0}
+.cc-panel svg,.cc-tongue svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (max-height:520px){.cc-tongue{--cc-tongue-bottom:72px}}
+@media (prefers-reduced-motion:reduce){.cc-tongue,.cc-panel,.cc-scrim{transition:none}}
+</style>
+<script id="lumina-right-panel-test-script">
+(function(){"use strict";
+var params=new URLSearchParams(location.search),flag=params.get("prawy-panel");
+try{
+ if(flag==="1")localStorage.setItem("ccRightPanelTest","1");
+ if(flag==="0")localStorage.removeItem("ccRightPanelTest");
+ if(localStorage.getItem("ccRightPanelTest")!=="1")return;
+}catch(e){if(flag!=="1")return;}
+document.body.classList.add("cc-right-panel-test");
+var wrap=document.createElement("div");wrap.id="ccRightPanelTestRoot";
+wrap.innerHTML=`
+<button class="cc-tongue" id="ccTongue" type="button" aria-label="Otwórz szybkie akcje LUMINA" aria-expanded="false" aria-controls="ccPanel">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M15.5 4.5v15"/><path d="M18.2 9.2h.01M18.2 12h.01M18.2 14.8h.01" stroke-width="2.6"/></svg></button>
+<div class="cc-scrim" id="ccScrim" data-open="false"></div>
+<aside class="cc-panel" id="ccPanel" data-open="false" role="dialog" aria-modal="true" aria-labelledby="ccPanelTitle" aria-hidden="true">
+<div class="cc-panel-head"><div><h2 class="cc-panel-title" id="ccPanelTitle">Szybkie akcje</h2>
+<p class="cc-panel-sub">Wszystko z&nbsp;prawej strony w&nbsp;jednym miejscu.</p></div>
+<button class="cc-close" id="ccClose" type="button" aria-label="Zamknij panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="cc-actions">
+<button class="cc-action" type="button" id="ccChat"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 20 12Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="2.6"/></svg></span>
+<span><span class="cc-label">Czat LUMINA</span><span class="cc-desc">Wczesny dostęp do&nbsp;istniejącego czatu.</span></span></button>
+<button class="cc-action" type="button" id="ccSuppi"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg></span>
+<span><span class="cc-label">Suppi — wspieramTO</span><span class="cc-desc">Wesprzyj misję i&nbsp;pomóż nam działać.</span></span></button>
+<button class="cc-action" type="button" id="ccShare"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="m8.3 10.8 6.9-4M8.3 13.2l6.9 4"/></svg></span>
+<span><span class="cc-label">udostępniamTO</span><span class="cc-desc">Prześlij tę stronę bliskiej osobie.</span></span></button>
+<button class="cc-action" type="button" id="ccCopy"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 1 0-5.7-5.7l-1.5 1.6"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 1 0 5.7 5.7l1.5-1.6"/></svg></span>
+<span><span class="cc-label">Kopiuj link</span><span class="cc-desc">Adres tej strony do&nbsp;schowka.</span></span></button>
+</div>
+<section class="cc-player" aria-label="Odtwarzacz radia"><div class="cc-player-row">
+<button class="cc-play" id="ccPlay" type="button" aria-label="Odtwarzaj albo zatrzymaj Radio Christian Culture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z"/></svg></button>
+<span><span class="cc-label">Radio Christian Culture</span><span class="cc-desc">Ten sam odtwarzacz LUMINA, bez drugiego dźwięku.</span></span>
+</div></section>
+<div class="cc-panel-foot">
+<button class="cc-action" type="button" id="ccTop"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span>
+<span><span class="cc-label">Do&nbsp;góry</span><span class="cc-desc">Wróć na&nbsp;początek strony.</span></span></button>
+<p class="cc-toast" id="ccToast" role="status" aria-live="polite"></p></div>
+</aside>`;
+document.body.appendChild(wrap);
+var tongue=wrap.querySelector("#ccTongue"),panel=wrap.querySelector("#ccPanel"),scrim=wrap.querySelector("#ccScrim"),
+closeBtn=wrap.querySelector("#ccClose"),toast=wrap.querySelector("#ccToast"),lastFocus=null;
+function say(m){toast.textContent=m;}
+function open(){lastFocus=document.activeElement;panel.dataset.open="true";scrim.dataset.open="true";
+panel.setAttribute("aria-hidden","false");tongue.setAttribute("aria-expanded","true");
+document.body.classList.add("cc-panel-open");closeBtn.focus();}
+function close(){panel.dataset.open="false";scrim.dataset.open="false";panel.setAttribute("aria-hidden","true");
+tongue.setAttribute("aria-expanded","false");document.body.classList.remove("cc-panel-open");
+if(lastFocus&&lastFocus.focus)lastFocus.focus();else tongue.focus();}
+function isOpen(){return panel.dataset.open==="true";}
+tongue.addEventListener("click",open);closeBtn.addEventListener("click",close);scrim.addEventListener("click",close);
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"&&isOpen()){e.preventDefault();close();}
+ if(e.key==="Tab"&&isOpen()){var f=panel.querySelectorAll("button:not([disabled])");if(!f.length)return;
+ var first=f[0],last=f[f.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
+/* Tylko w teście ukrywamy stare pływające elementy prawej strony.
+   Nie usuwamy ich z DOM i nie ruszamy funkcji. */
+function hideOld(){
+ document.querySelectorAll('a[href*="suppi.pl"],[id*="suppi" i],[class*="suppi" i]').forEach(function(el){
+  if(wrap.contains(el))return;var s=getComputedStyle(el);
+  if(s.position==="fixed")el.classList.add("cc-rp-hidden-old");});
+}
+hideOld();new MutationObserver(hideOld).observe(document.body,{childList:true,subtree:true});
+wrap.querySelector("#ccChat").addEventListener("click",function(){
+ close();
+ if(typeof window.openDirectMessagesModal==="function"){window.openDirectMessagesModal();return;}
+ if(typeof window.openMessageModal==="function"){window.openMessageModal();return;}
+ if(typeof window.openLuminaChatModal==="function"){window.openLuminaChatModal();return;}
+ var trigger=document.querySelector('[data-open-chat],#ccChatFab,#luminaChatFab,.cc-chat-fab,.lumina-chat-fab');
+ if(trigger){trigger.click();return;}
+ if(typeof window.openModal==="function"){window.openModal("directMessagesModal");return;}
+ var modal=document.getElementById("directMessagesModal");
+ if(modal){modal.hidden=false;modal.removeAttribute("inert");modal.setAttribute("aria-hidden","false");modal.classList.add("open");}
+});
+wrap.querySelector("#ccSuppi").addEventListener("click",function(){window.open("https://suppi.pl/cc","_blank","noopener");});
+function copyLink(){var clean=new URL(location.href);clean.searchParams.delete("prawy-panel");
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(clean.href).then(function(){say("Skopiowano link.");},function(){say("Nie udało się skopiować linku.");});
+ }else say("Kopiowanie niedostępne w tej przeglądarce.");}
+wrap.querySelector("#ccCopy").addEventListener("click",copyLink);
+wrap.querySelector("#ccShare").addEventListener("click",function(){
+ var clean=new URL(location.href);clean.searchParams.delete("prawy-panel");
+ if(navigator.share)navigator.share({title:document.title,url:clean.href}).catch(function(){});
+ else copyLink();});
+wrap.querySelector("#ccTop").addEventListener("click",function(){close();
+ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});});
+wrap.querySelector("#ccPlay").addEventListener("click",function(){
+ if(window.LuminaMiniPlayer&&typeof window.LuminaMiniPlayer.toggle==="function"){
+  window.LuminaMiniPlayer.toggle();say("Odtwarzacz LUMINA przełączony.");
+ }else{var b=document.getElementById("lmpBtnPlay");if(b)b.click();else say("Odtwarzacz ładuje się na dole strony.");}});
+window.ccRightPanelTest={open:open,close:close,disable:function(){
+ try{localStorage.removeItem("ccRightPanelTest");}catch(e){}
+ location.href=location.pathname+"?prawy-panel=0";}};
+})();
+</script>
 </body>
 </html>
 
