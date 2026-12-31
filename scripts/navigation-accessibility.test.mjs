@@ -13,7 +13,7 @@ test('More menu has a named region, explicit close label and rooted Shorts link'
   win.document.body.innerHTML = source.slice(menuStart, menuEnd);
   const popup = win.document.getElementById('luminaBottomMenuPopup');
   assert.equal(popup.getAttribute('role'), 'region');
-  assert.equal(win.document.getElementById(popup.getAttribute('aria-labelledby')).textContent, 'Centrum Mediów & Opcji');
+  assert.match(win.document.getElementById(popup.getAttribute('aria-labelledby')).textContent, /^Centrum Mediów &[\s\u00a0]Opcji$/);
   assert.equal(popup.querySelector('.lumina-bottom-menu-close').getAttribute('aria-label'), 'Zamknij menu Więcej');
   assert.equal(popup.querySelector('a[title^="Rolki Wiary"]').href, 'https://polskieradio.cc/rolki');
   const closeStyle = source.match(/\.lumina-bottom-menu-close \{([^}]+)\}/)[1];

@@ -123,16 +123,29 @@ test('primary LUMINA HTML files load lumina-a11y-shell.js, expose drawer/modal A
       /<script\s+src="\/js\/lumina-a11y-shell\.js(?:\?[^"]*)?"\s+defer><\/script>/,
       `${relPath} missing deferred /js/lumina-a11y-shell.js`,
     );
-    assert.match(
-      html,
-      /id="topNavMenuBtn"[\s\S]{0,300}aria-haspopup="true"[\s\S]{0,300}aria-controls="topNavDrawer"[\s\S]{0,300}aria-expanded="false"/,
-      `${relPath} #topNavMenuBtn missing required ARIA attributes`,
-    );
-    assert.match(
-      html,
-      /id="topNavDrawer"[\s\S]{0,160}role="region"[\s\S]{0,160}aria-label="Menu nawigacji LUMINA"/,
-      `${relPath} #topNavDrawer missing landmark ARIA attributes`,
-    );
+    if (relPath === 'lumina.html') {
+      assert.match(
+        html,
+        /class="cc-auth-user-pill"[\s\S]{0,200}aria-haspopup="true"[\s\S]{0,200}aria-controls="topNavDrawer"[\s\S]{0,200}aria-expanded="false"/,
+        `${relPath} .cc-auth-user-pill missing required ARIA attributes`,
+      );
+      assert.match(
+        html,
+        /id="topNavDrawer"[\s\S]{0,160}role="region"[\s\S]{0,160}aria-label="Panel użytkownika LUMINA"/,
+        `${relPath} #topNavDrawer missing landmark ARIA attributes`,
+      );
+    } else {
+      assert.match(
+        html,
+        /id="topNavMenuBtn"[\s\S]{0,300}aria-haspopup="true"[\s\S]{0,300}aria-controls="topNavDrawer"[\s\S]{0,300}aria-expanded="false"/,
+        `${relPath} #topNavMenuBtn missing required ARIA attributes`,
+      );
+      assert.match(
+        html,
+        /id="topNavDrawer"[\s\S]{0,160}role="region"[\s\S]{0,160}aria-label="Menu nawigacji LUMINA"/,
+        `${relPath} #topNavDrawer missing landmark ARIA attributes`,
+      );
+    }
     assert.match(
       html,
       /id="drawerAuthCtaBtn"[\s\S]{0,220}background:#FF7A00;/i,

@@ -304,15 +304,18 @@ test('mobile phone moves the same link to the header and restores its desktop po
  media.matches=false;changed();assert.equal(link.parentElement.id,'player');
  media.matches=true;changed();assert.equal(link.parentElement.id,'quickActionsMenu');
  assert.equal(win.document.querySelectorAll('#helplineFloat').length,1);
- const index=await readFile('index.html','utf8');assert.match(index,/cc-mobile-helpline\.js\?v=20261013_mobile1/);
- assert.match(index,/#mainHeader #helplineFloat \{ min-width: 44px; min-height: 44px;/);
+ const index=await readFile('index.html','utf8');const headCss=await readFile('css/cc-home-head.css','utf8');const homeStyles=index+'\n'+headCss;assert.match(index,/cc-mobile-helpline\.js\?v=20261013_mobile1/);assert.match(index,/\/css\/cc-home-head\.css/);
+ assert.match(homeStyles,/#mainHeader #helplineFloat \{ min-width: 44px; min-height: 44px;/);
 });
 
 test('mobile home hides its brand and reserves clear space for chat beside audio controls',async()=>{
  const html=await readFile('index.html','utf8');
- assert.match(html,/#mainHeader \.brand-logo \{ display: none !important; \}/);
- assert.match(html,/#radioPlayerBar \.player-right \{[^}]*padding-right: 88px !important/);
- assert.match(html,/#radioPlayerBar \.volume-slider \{[^}]*min-width: 0;[^}]*width: auto !important;[^}]*flex: 1 1 auto;/);
+ const headCss=await readFile('css/cc-home-head.css','utf8');
+ const homeStyles=html+'\n'+headCss;
+ assert.match(html,/\/css\/cc-home-head\.css/);
+ assert.match(homeStyles,/#mainHeader \.brand-logo \{ display: none !important; \}/);
+ assert.match(homeStyles,/#radioPlayerBar \.player-right \{[^}]*padding-right: 88px !important/);
+ assert.match(homeStyles,/#radioPlayerBar \.volume-slider \{[^}]*min-width: 0;[^}]*width: auto !important;[^}]*flex: 1 1 auto;/);
 });
 test('LUMINA shared chat remains visible for signed-in members in both themes',()=>{
  for(const theme of ['dark','light']){
