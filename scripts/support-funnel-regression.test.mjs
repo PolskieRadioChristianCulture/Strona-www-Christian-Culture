@@ -35,12 +35,15 @@ test('strony /wspieramto osadzają zmasterowany spot wideo 9:16 i nowy adres zrz
 
 test('strona główna ładuje baner wideo wsparcia 1× dziennie z autostartem, dźwiękiem i nowym linkiem zrzutka.pl/z/ChristianCulture', () => {
   const home = read('index.html');
+  const headCss = read('css/cc-home-head.css');
+  const homeStyles = `${home}\n${headCss}`;
+  assert.equal(home.includes('/css/cc-home-head.css'), true);
   assert.equal(home.includes('/components/cc-home-video-banner.js'), true);
   assert.equal(home.includes('cc-top-support-label'), true);
   assert.doesNotMatch(home, /class="cc-top-support-btn"[^>]*padding:0 14px/);
-  assert.match(home, /@media\s*\(max-width:\s*768px\)[\s\S]*?#mainHeader\s+\.cc-top-support-btn[\s\S]*?border-radius:\s*50%/);
-  assert.match(home, /#mainHeader\s+\.cc-top-support-btn\s+\.cc-top-support-label\s*\{\s*display:\s*none;/);
-  assert.match(home, /@media\s*\(max-width:\s*420px\)[\s\S]*?#mainHeader\s+\.header-container[\s\S]*?padding:\s*0\s+4px\s*!important;/);
+  assert.match(homeStyles, /@media\s*\(max-width:\s*768px\)[\s\S]*?#mainHeader\s+\.cc-top-support-btn[\s\S]*?border-radius:\s*50%/);
+  assert.match(homeStyles, /#mainHeader\s+\.cc-top-support-btn\s+\.cc-top-support-label\s*\{\s*display:\s*none;/);
+  assert.match(homeStyles, /@media\s*\(max-width:\s*420px\)[\s\S]*?#mainHeader\s+\.header-container[\s\S]*?padding:\s*0\s+4px\s*!important;/);
   const banner = read('components/cc-home-video-banner.js');
   assert.equal(banner.includes('cc_home_video_banner_day'), true);
   assert.equal(banner.includes('/wspieramto/assets/wsparcie-zrzutka-web.mp4'), true);

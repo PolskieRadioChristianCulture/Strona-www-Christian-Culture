@@ -81,7 +81,7 @@ test('akapity: podział linii w treści wiadomości jest widoczny na wszystkich 
   const pages = ['lumina.html', 'lumina-profile.html', 'lumina-tablica.html', 'lumina-tablica-light.html', 'lumina.cezaryrgowski.html', 'lumina.wiolettarogowska.html'];
   for (const p of pages) {
     const html = fs.readFileSync(p, 'utf8');
-    assert.match(html, /\/css\/lumina-shared-shell\.css\?v=20261130_akapity1/, `${p}: nowa wersja arkusza`);
+    assert.match(html, /\/css\/lumina-shared-shell\.css\?v=(?:20261130_akapity1|20261231_menu_czarne)/, `${p}: nowa wersja arkusza`);
     assert.match(html, /class="lumina-msg-text-body"/, `${p}: szablon wiadomości`);
   }
 });

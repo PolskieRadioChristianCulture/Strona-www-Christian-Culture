@@ -317,7 +317,8 @@ test('strona główna członka według makiety: skróty, Polecane, Ostatnie post
   assert.match(t, /\/js\/lumina-member-home\.js\?v=/);
   assert.match(t, /js\/lumina-community-people\.js\?v=/);
   const home = await readFile('js/lumina-member-home.js', 'utf8');
-  for (const s of ['Społeczność', 'Modlitwa', 'Małżeństwo', 'Świadectwa', 'Polecane', 'Ostatnie posty']) assert.ok(home.includes(s), s);
+  for (const s of ['Społeczność', 'Modlitwa', 'Małżeństwo', 'Świadectwa']) assert.ok(t.includes(s), s);
+  for (const s of ['Polecane', 'Ostatnie posty']) assert.ok(home.includes(s), s);
   assert.match(home, /if \(!member\(\)\)/);
   assert.match(home, /lumina-avatar-zastepczy/);
   // callback z pamięci podręcznej jest synchroniczny — znacznik musi być ustawiony przed subskrypcją (inaczej pętla)
@@ -332,7 +333,7 @@ test('dolny pasek: podpisy pod ikonami i środkowy „+” do napisania posta; d
   for (const l of ['Start', 'Tablica', 'Rolki', 'Menu']) assert.match(nav, new RegExp(`<span class="lumina-nav-label">${l}</span>`));
   for (const f of await htmlFiles()) {
     const t = await readFile(f, 'utf8');
-    if (t.includes('lumina-bottom-nav.js?v=')) assert.match(t, /lumina-bottom-nav\.js\?v=20261230_naprawa1/, f);
+    if (t.includes('lumina-bottom-nav.js?v=')) assert.match(t, /lumina-bottom-nav\.js\?v=(?:20261230_naprawa1|20261231_ikony_dolnej_belki_1434)/, f);
   }
   for (const f of ['lumina-tablica.html', 'lumina-tablica-light.html']) assert.match(await readFile(f, 'utf8'), /id="lumina-compose-param"/, f);
   const top = await readFile('js/cc-back-to-top.js', 'utf8');

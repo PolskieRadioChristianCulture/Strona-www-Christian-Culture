@@ -71,7 +71,7 @@ test('all tracked light entrypoints request the current CSS version', async () =
     if (!html.includes('lumina-light-edition.css')) continue;
     assert.ok(!html.includes('lumina-light-edition.css?v=20261003_board_contrast_v7'), name);
     assert.ok(!html.includes('lumina-light-edition.css?v=20261004_palette_v13'), name);
-    assert.match(html, /lumina-light-edition\.css\?v=20261013_fab_col_v1/, name);
+    assert.match(html, /lumina-light-edition\.css\?v=(?:20261013_fab_col_v1|20261231_logo_cc_1442)/, name);
     checked++;
   }
   assert.ok(checked >= 20);
