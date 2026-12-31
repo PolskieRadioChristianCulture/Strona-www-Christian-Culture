@@ -599,7 +599,7 @@
         .lumina-bottom-nav--labels .lumina-nav-tab i { font-size: 1.2rem !important; }
         .lumina-bottom-nav--labels .lumina-nav-compose { flex: 0 0 72px !important; overflow: visible !important; background: none !important; }
         .lumina-bottom-nav--labels .lumina-nav-compose:hover { transform: none !important; background: none !important; }
-        .lumina-nav-compose-circle { width: 56px !important; height: 56px !important; border-radius: 50% !important; display: flex !important; align-items: center !important; justify-content: center !important; background: linear-gradient(135deg, #d4a94a, #b8862f) !important; color: #fff !important; box-shadow: 0 6px 18px rgba(184, 134, 47, 0.45) !important; transform: translateY(-14px) !important; border: 3px solid #fff !important; }
+        .lumina-nav-compose-circle { width: 56px !important; height: 56px !important; border-radius: 50% !important; display: flex !important; align-items: center !important; justify-content: center !important; background: #FF7A00 !important; color: #fff !important; box-shadow: 0 6px 18px rgba(255, 122, 0, 0.45) !important; transform: translateY(-14px) !important; border: 3px solid #fff !important; }
         .lumina-nav-compose-circle i { color: #fff !important; font-size: 1.5rem !important; text-shadow: none !important; }
         .lumina-nav-compose:focus-visible .lumina-nav-compose-circle { outline: 3px solid #2563eb !important; outline-offset: 3px !important; }
 
