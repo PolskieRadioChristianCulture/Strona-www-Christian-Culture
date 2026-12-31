@@ -240,9 +240,9 @@
     }
     if (donationsEl && data.donationsCount != null) donationsEl.textContent = String(data.donationsCount);
     if (daysEl) {
-      // Automatyczne odliczanie do terminu zbiórki (31 grudnia 2026) — licznik
+      // Automatyczne odliczanie do terminu dogrywki zbiórki (31 stycznia 2027) — licznik
       // sam maleje każdego dnia i nie starzeje się jak statyczny tekst z danych.
-      const endsAt = data.endsAt || '2026-12-31';
+      const endsAt = (!data.endsAt || data.endsAt === '2026-12-31') ? '2027-01-31' : data.endsAt;
       const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
       const todayUtc = Date.parse(parts + 'T00:00:00Z');
       const endUtc = Date.parse(endsAt + 'T00:00:00Z');
@@ -430,8 +430,8 @@
   (function initCountdown() {
     const daysEl2 = $('#cd-days'), hoursEl = $('#cd-hours'), minEl = $('#cd-minutes'), secEl = $('#cd-seconds');
     if (!daysEl2 || !hoursEl || !minEl || !secEl) return;
-    // Termin: koniec dnia 31 grudnia 2026 w strefie Europe/Warsaw (CET, UTC+1).
-    const END_MS = Date.parse('2026-12-31T23:59:59+01:00');
+    // Termin dogrywki: koniec dnia 31 stycznia 2027 w strefie Europe/Warsaw (CET, UTC+1).
+    const END_MS = Date.parse('2027-01-31T23:59:59+01:00');
     const gridEl = $('#cd-grid'), endEl = $('#cd-end'), srEl = $('#cd-sr');
     const pad = n => String(n).padStart(2, '0');
     let lastSec = null, lastSrMinute = null;
@@ -474,15 +474,13 @@
   })();
 
   // Licznik dni od razu przy wczytaniu, niezależnie od odpowiedzi źródła:
-  // termin 31 grudnia 2026 r., dziś liczony w strefie Europe/Warsaw tak jak
-  // na Patronite (17 grudnia 2026 r. = 14 dni). Statyczny tekst w HTML jest
-  // tylko wartością początkową i nie może zostać jako nieaktualny.
+  // termin dogrywki: 31 stycznia 2027 r., dziś liczony w strefie Europe/Warsaw.
   (function initDaysLeft() {
     const daysEl = $('#fund-days');
     if (!daysEl) return;
     const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
     const todayUtc = Date.parse(parts + 'T00:00:00Z');
-    const endUtc = Date.parse('2026-12-31T00:00:00Z');
+    const endUtc = Date.parse('2027-01-31T00:00:00Z');
     if (Number.isNaN(todayUtc) || Number.isNaN(endUtc)) return;
     const days = Math.round((endUtc - todayUtc) / 86400000);
     daysEl.textContent = days > 1 ? days + ' dni' : (days === 1 ? '1 dzień' : (days === 0 ? 'ostatni dzień' : 'zakończona'));

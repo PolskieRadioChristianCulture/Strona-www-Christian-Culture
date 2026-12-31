@@ -1,6 +1,6 @@
 /**
  * Christian Culture — Czerwony pasek informacyjny Fundacji CC z pływającym przyciskiem wspieramTO
- * Aktywny automatycznie do 2026-12-31 (Europe/Warsaw) pod górną belką stron publicznych.
+ * Aktywny automatycznie do 2027-01-31 (dogrywka, Europe/Warsaw) pod górną belką stron publicznych.
  * Podgląd po wygaśnięciu / zamknięciu: ?show_fundacja_ribbon=1
  */
 (function () {
@@ -9,7 +9,7 @@
   if (window._ccFundacjaRibbonInit) return;
   window._ccFundacjaRibbonInit = true;
 
-  var END_DATE = '2026-12-31';
+  var END_DATE = '2027-01-31';
   var WORKER_URL = 'https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka';
   var CACHE_KEY = 'cc_fundacja_live_cache_v1';
   var CLOSE_KEY = 'cc_fundacja_ribbon_closed_v1';
