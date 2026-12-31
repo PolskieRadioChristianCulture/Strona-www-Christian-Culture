@@ -924,6 +924,8 @@ html[data-lumina-theme="light"] .nav-search-bar-wrap .search-input-wrapper,
 body.theme-lumina-light .search-input-wrapper,
 body.theme-lumina-light .nav-search-bar-wrap .search-input-wrapper {
     background: #FFFFFF !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
     border: 1px solid rgba(196, 163, 90, 0.35) !important;
     box-shadow: 0 4px 16px rgba(28, 25, 23, 0.05) !important;
 }
@@ -950,13 +952,17 @@ html[data-lumina-theme="light"] .nav-search-bar-wrap .omni-search-input,
 body.theme-lumina-light .omni-search-input,
 body.theme-lumina-light .nav-search-bar-wrap .omni-search-input {
     color: #1C1917 !important;
+    text-shadow: none !important;
+    -webkit-font-smoothing: antialiased;
 }
 
 html[data-lumina-theme="light"] .omni-search-input::placeholder,
 html[data-lumina-theme="light"] .nav-search-bar-wrap .omni-search-input::placeholder,
 body.theme-lumina-light .omni-search-input::placeholder,
 body.theme-lumina-light .nav-search-bar-wrap .omni-search-input::placeholder {
-    color: #78716C !important;
+    color: #57534E !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
 }
 
 html[data-lumina-theme="light"] .search-icon,
@@ -964,6 +970,7 @@ html[data-lumina-theme="light"] .nav-search-bar-wrap .search-icon,
 body.theme-lumina-light .search-icon,
 body.theme-lumina-light .nav-search-bar-wrap .search-icon {
     color: #B88E3E !important;
+    text-shadow: none !important;
 }
 
 html[data-lumina-theme="light"] .btn-omni-action,
