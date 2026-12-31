@@ -93,28 +93,30 @@ body.theme-lumina-light .nav-menu-btn:hover {
 /* Panel Nawigacji Drawer (Menu) */
 html[data-lumina-theme="light"] .top-nav-drawer,
 body.theme-lumina-light .top-nav-drawer {
-    background: rgba(255, 255, 255, 0.97) !important;
-    border: 1px solid rgba(0, 0, 0, 0.08) !important;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
+    /* Menu górnej belki po otwarciu zawsze czarne (Czarek 31.12.2026) */
+    background: #0A0A0A !important;
+    border: 1.5px solid rgba(196, 163, 90, 0.42) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85) !important;
+    color: #EDEDED !important;
     backdrop-filter: blur(24px) !important;
     -webkit-backdrop-filter: blur(24px) !important;
 }
 
 html[data-lumina-theme="light"] .drawer-nav-item,
 body.theme-lumina-light .drawer-nav-item {
-    color: var(--lumina-l-text-title) !important;
+    color: #EDEDED !important;
 }
 
 html[data-lumina-theme="light"] .drawer-nav-item:hover,
 body.theme-lumina-light .drawer-nav-item:hover {
-    background: #F5F5F5 !important;
-    color: var(--lumina-l-gold) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #FFFFFF !important;
 }
 
 html[data-lumina-theme="light"] .drawer-lang-selector,
 body.theme-lumina-light .drawer-lang-selector {
-    background: #FAFAFA !important;
-    border: 1px solid rgba(0, 0, 0, 0.06) !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(196, 163, 90, 0.34) !important;
 }
 
 /* Pigułka Zalogowanego Użytkownika w Navbarze */

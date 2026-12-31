@@ -676,11 +676,23 @@
     outline-offset: 2px !important;
 }
 
-/* Szacunek dla jasnego motywu LUMINA */
+/* Menu górnej belki po otwarciu zawsze czarne, także w jasnym motywie (Czarek 31.12.2026) */
 :is(html[data-lumina-theme="light"], body.theme-lumina-light) .top-nav-drawer {
-    background: rgba(255, 255, 255, 0.98) !important;
-    border-color: rgba(160, 128, 64, 0.38) !important;
-    box-shadow: 0 18px 42px rgba(28, 25, 23, 0.18) !important;
+    background: #0A0A0A !important;
+    border-color: rgba(196, 163, 90, 0.42) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 24px rgba(196, 163, 90, 0.14) !important;
+    color: #EDEDED !important;
+}
+:is(html[data-lumina-theme="light"], body.theme-lumina-light) .top-nav-drawer .drawer-nav-item {
+    color: #EDEDED !important;
+}
+:is(html[data-lumina-theme="light"], body.theme-lumina-light) .top-nav-drawer .drawer-nav-item:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #FFFFFF !important;
+}
+:is(html[data-lumina-theme="light"], body.theme-lumina-light) .top-nav-drawer .drawer-lang-selector {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border-color: rgba(196, 163, 90, 0.34) !important;
 }
 
 :is(html[data-lumina-theme="light"], body.theme-lumina-light) .quick-actions-sheet {
