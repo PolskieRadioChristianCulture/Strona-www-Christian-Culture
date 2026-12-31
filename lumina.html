@@ -5315,10 +5315,10 @@ html[data-lumina-theme="dark"] body .cc-hero-tile{background:#0a0a0a;color:#fff;
     <script defer src="/js/lumina-member-welcome.js?v=20261009_welcome1"></script>
 
     <nav class="cc-hero-tiles" aria-label="Główne obszary LUMINA">
-        <a class="cc-hero-tile" href="#odkrywaj"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.7-3 2.7-4.5 5.5-4.5S13.8 16 14.5 19"/><circle cx="17" cy="9" r="2.6"/><path d="M16.2 14.7c2.3.2 3.8 1.6 4.3 4.3"/></svg><span>Społeczność</span></a>
-        <a class="cc-hero-tile" href="/modlitwa.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13"/><path d="M12 16c-3.8-.4-6.5-3-7-7.2C8.2 9.6 10.6 12 12 16Z"/><path d="M12 16c3.8-.4 6.5-3 7-7.2C15.8 9.6 13.4 12 12 16Z"/><path d="M5 20.5h14"/></svg><span>Modlitwa</span></a>
-        <a class="cc-hero-tile" href="/kursy/23-malzenstwo-i-rodzina/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.3-9-9c-1.2-2.9.5-6 3.6-6C9 5 10.8 6.4 12 8c1.2-1.6 3-3 5.4-3C20.5 5 22.2 8.1 21 11c-2 4.7-9 9-9 9Z"/></svg><span>Małżeństwo</span></a>
-        <a class="cc-hero-tile" href="/swiadectwa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v13H6.5A2.5 2.5 0 0 0 4 18.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20v5H6.5A2.5 2.5 0 0 1 4 18.5Z"/><path d="M8 8h8M8 11.5h5"/></svg><span>Świadectwa</span></a>
+        <a class="cc-hero-tile" href="#odkrywaj" data-cc-tile-icon="spolecznosc-ludzie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.2" r="3"/><circle cx="5.2" cy="9.2" r="2.3"/><circle cx="18.8" cy="9.2" r="2.3"/><path d="M6.8 19c.5-3.2 2.5-4.8 5.2-4.8s4.7 1.6 5.2 4.8"/><path d="M2.8 18.2c.3-2.4 1.6-3.7 3.6-3.9M21.2 18.2c-.3-2.4-1.6-3.7-3.6-3.9"/></svg><span>Społeczność</span></a>
+        <a class="cc-hero-tile" href="/modlitwa.html" data-cc-tile-icon="modlitwa-dlonie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3.5c-1.5 2.5-2.8 6.5-3.4 12.3H5.8"/><path d="M13 3.5c1.5 2.5 2.8 6.5 3.4 12.3h1.8"/><path d="M11 3.5c-.6 3-1 6.5-.9 10M13 3.5c.6 3 1 6.5.9 10"/><path d="M12 6.4v10.8"/><path d="m10.1 10.5 1.9 1.9 1.9-1.9"/><path d="M7.2 20.6 12 17.2l4.8 3.4"/></svg><span>Modlitwa</span></a>
+        <a class="cc-hero-tile" href="/kursy/23-malzenstwo-i-rodzina/" data-cc-tile-icon="malzenstwo-serce"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2S4.7 15.7 3.4 10.8C2.5 7.8 4.4 5 7.3 5c1.9 0 3.5 1 4.7 2.7C13.2 6 14.8 5 16.7 5c2.9 0 4.8 2.8 3.9 5.8C19.3 15.7 12 20.2 12 20.2Z"/></svg><span>Małżeństwo</span></a>
+        <a class="cc-hero-tile" href="/swiadectwa" data-cc-tile-icon="swiadectwa-dymek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-4.2 3.6v-3.6H4.5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><path d="M9.2 8.2c-1 .2-1.7 1-1.7 2.1M14.8 8.2c-1 .2-1.7 1-1.7 2.1"/><circle class="cc-quote-dot" cx="7.6" cy="11.6" r=".45"/><circle class="cc-quote-dot" cx="13.2" cy="11.6" r=".45"/></svg><span>Świadectwa</span></a>
     </nav>
     <section class="cards-section" id="odkrywaj" tabindex="-1" aria-label="Odkrywaj społeczność LUMINA">
         <div class="carousel-container">
@@ -16616,6 +16616,19 @@ html body .hero-content #luminaMemberWelcome .lumina-member-welcome-close{width:
   setTimeout(place,300);setTimeout(place,1200);
 })();
 </script>
+<style id="cc-kafelki-ikony-1833">
+/* LUMINA 31.12.2026 18:33 — Czarek: ikony kafelków dokładnie jak wzór:
+   Społeczność ludzie, Modlitwa dłonie, Małżeństwo serce, Świadectwa dymek;
+   wszystkie konturowe pomarańczowe na białych kafelkach, podpisy czarne
+   wycentrowane, tak samo w jasnym i ciemnym motywie. */
+html body .cc-hero-tile,
+html[data-lumina-theme="dark"] body .cc-hero-tile{box-sizing:border-box!important;min-height:92px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:14px 10px!important;background:#ffffff!important;color:#0a0a0a!important;border:1px solid rgba(10,10,10,.14)!important;border-radius:14px!important;box-shadow:0 2px 10px rgba(10,10,10,.06)!important;text-align:center!important;text-decoration:none!important;text-shadow:none!important}
+html body .cc-hero-tile svg{width:34px!important;height:34px!important;flex:0 0 auto!important;color:#ff7a00!important;fill:none!important;stroke:currentColor!important;stroke-width:1.7!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+html body .cc-hero-tile svg .cc-quote-dot{fill:currentColor!important;stroke:none!important}
+html body .cc-hero-tile span{display:block!important;color:#0a0a0a!important;text-align:center!important;line-height:1.2!important;text-shadow:none!important}
+html body .cc-hero-tile:hover{border-color:#ff7a00!important}
+@media(max-width:700px){html body .cc-hero-tile{min-height:88px!important}}
+</style>
 </body>
 </html>
 
