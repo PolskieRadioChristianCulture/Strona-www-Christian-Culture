@@ -4887,3 +4887,24 @@ body.theme-lumina-light .page-footer .footer-links-row a:hover,
 body.theme-lumina-light .page-footer .footer-social a:hover {
     color: #ff7a00 !important;
 }
+
+/* ── 31.12.2026 14:34: dolna belka czarna także w jasnym motywie, ikony bez ucinania ── */
+html[data-lumina-theme="light"] #luminaBottomNav.lumina-bottom-nav,
+body.theme-lumina-light #luminaBottomNav.lumina-bottom-nav {
+    background: #0a0a0a !important; color: #ffffff !important; overflow: visible !important;
+    border-color: rgba(255,255,255,0.16) !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-tab,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-tab { color: #ffffff !important; background: transparent !important; overflow: visible !important; }
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-icon,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-icon {
+    display: block !important; width: 24px !important; height: 24px !important; overflow: visible !important;
+    fill: none !important; stroke: currentColor !important; stroke-width: 1.8 !important; stroke-linecap: round !important; stroke-linejoin: round !important;
+}
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-tab.active,
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-tab:hover,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-tab.active,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-tab:hover { color: #ff7a00 !important; background: rgba(255,255,255,0.08) !important; }
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-compose-circle,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-compose-circle { background: #ff7a00 !important; color: #ffffff !important; border-color: #ffffff !important; }
+

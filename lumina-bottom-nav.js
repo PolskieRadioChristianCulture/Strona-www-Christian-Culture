@@ -1346,6 +1346,57 @@
         .lumina-bottom-nav .lumina-nav-compose-circle { background: #ff7a00 !important; color: #ffffff !important; border-color: #ffffff !important; }
         .lumina-bottom-nav .lumina-nav-compose-circle i { color: #ffffff !important; }
 
+        /* ── 31.12.2026 14:34: ikony dolnej belki bez ucinania, czarna belka, białe ikony ── */
+        #luminaBottomNav.lumina-bottom-nav {
+            box-sizing: border-box !important; overflow: visible !important;
+            width: min(520px, calc(100vw - 24px)) !important; min-width: 0 !important; max-width: 520px !important;
+            height: 72px !important; min-height: 72px !important; padding: 6px 10px !important; gap: 2px !important;
+            bottom: max(12px, env(safe-area-inset-bottom, 0px)) !important;
+            background: #0a0a0a !important; color: #ffffff !important;
+            border: 1px solid rgba(255,255,255,0.16) !important; border-radius: 24px !important;
+            backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+            box-shadow: 0 14px 36px rgba(0,0,0,0.38) !important; align-items: stretch !important;
+        }
+        #luminaBottomNav .lumina-nav-tab {
+            box-sizing: border-box !important; flex: 1 1 0 !important; min-width: 0 !important;
+            height: auto !important; min-height: 56px !important; padding: 4px 2px !important; gap: 3px !important;
+            overflow: visible !important; transform: none !important; color: #ffffff !important; background: transparent !important;
+        }
+        #luminaBottomNav .lumina-nav-icon {
+            display: block !important; width: 24px !important; height: 24px !important; flex: 0 0 24px !important;
+            overflow: visible !important; fill: none !important; stroke: currentColor !important;
+            stroke-width: 1.8 !important; stroke-linecap: round !important; stroke-linejoin: round !important;
+        }
+        #luminaBottomNav .lumina-nav-label {
+            display: block !important; max-width: 100% !important; overflow: visible !important;
+            color: inherit !important; font-size: 11px !important; line-height: 1.15 !important; white-space: nowrap !important;
+        }
+        #luminaBottomNav .lumina-nav-tab.active, #luminaBottomNav .lumina-nav-tab:hover,
+        #luminaBottomNav .lumina-nav-tab:focus-visible { color: #ff7a00 !important; background: rgba(255,255,255,0.08) !important; transform: none !important; }
+        #luminaBottomNav .lumina-nav-tab:focus-visible { outline: 3px solid #ff7a00 !important; outline-offset: -3px !important; }
+        #luminaBottomNav .lumina-nav-compose { flex: 0 0 64px !important; }
+        #luminaBottomNav .lumina-nav-compose-circle {
+            box-sizing: border-box !important; width: 52px !important; height: 52px !important; flex: 0 0 52px !important;
+            overflow: visible !important; transform: translateY(-12px) !important;
+            background: #ff7a00 !important; color: #ffffff !important; border: 3px solid #ffffff !important;
+            box-shadow: 0 8px 22px rgba(255,122,0,0.42) !important;
+        }
+        #luminaBottomNav .lumina-nav-icon--plus { width: 26px !important; height: 26px !important; flex-basis: 26px !important; stroke-width: 2.2 !important; }
+        @media (max-width: 900px) {
+            #luminaBottomNav.lumina-bottom-nav {
+                left: 0 !important; right: 0 !important; transform: none !important;
+                width: 100% !important; max-width: none !important;
+                height: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+                min-height: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+                bottom: 0 !important; padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px)) !important;
+                border-left: none !important; border-right: none !important; border-bottom: none !important; border-radius: 0 !important;
+            }
+            #luminaBottomNav .lumina-nav-tab { min-height: 54px !important; }
+            #luminaBottomNav .lumina-nav-compose { flex-basis: 60px !important; }
+            #luminaBottomNav .lumina-nav-compose-circle { transform: translateY(-14px) !important; }
+            body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)) !important; }
+        }
+
 
     `;
 
@@ -1653,27 +1704,27 @@
         <nav class="lumina-bottom-nav lumina-bottom-nav--labels" id="luminaBottomNav" role="navigation" aria-label="Nawigacja dolna LUMINA">
             <!-- 1. Start -->
             <a href="/lumina" class="lumina-nav-tab ${isDiscover ? 'active' : ''}" id="navTabDiscover" onmouseenter="if(window.luminaPrefetchPage) window.luminaPrefetchPage('/lumina')" ontouchstart="if(window.luminaPrefetchPage) window.luminaPrefetchPage('/lumina')" title="Start">
-                <i class="fa-solid fa-house"></i><span class="lumina-nav-label">Start</span>
+                <svg class="lumina-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h13V9"/><path d="M9.5 20v-5.5h5V20"/></svg><span class="lumina-nav-label">Start</span>
             </a>
 
             <!-- 2. Tablica Społeczności -->
             <a href="/tablica" class="lumina-nav-tab ${isTablica ? 'active' : ''}" id="navTabFeed" onmouseenter="if(window.luminaPrefetchPage) window.luminaPrefetchPage('/tablica')" ontouchstart="if(window.luminaPrefetchPage) window.luminaPrefetchPage('/tablica')" title="Główna Tablica Społeczności">
-                <i class="fa-solid fa-users"></i><span class="lumina-nav-label">Tablica</span>
+                <svg class="lumina-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M3.5 20c.6-3.2 2.7-5 5.5-5s4.9 1.8 5.5 5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.1"/><path d="M17.5 15.3c1.7.7 2.7 2.3 3 4.7"/></svg><span class="lumina-nav-label">Tablica</span>
             </a>
 
             <!-- 3. Napisz post (środkowy przycisk) -->
             <button type="button" class="lumina-nav-tab lumina-nav-compose" id="navTabCompose" aria-label="Napisz post" title="Napisz post" onclick="if (typeof window.openQuickPostComposer === 'function') { window.openQuickPostComposer('post'); } else { window.location.href = '/tablica?compose=first-post'; }">
-                <span class="lumina-nav-compose-circle"><i class="fa-solid fa-plus"></i></span>
+                <span class="lumina-nav-compose-circle"><svg class="lumina-nav-icon lumina-nav-icon--plus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span>
             </button>
 
             <!-- 4. Rolki Wiary (Shorts 9:16) -->
             <a href="/rolki" class="lumina-nav-tab ${isShorts ? 'active' : ''}" id="navTabShorts" onmouseenter="if(window.luminaPrefetchPage) window.luminaPrefetchPage('/rolki')" ontouchstart="if(window.luminaPrefetchPage) window.luminaPrefetchPage('/rolki')" title="Rolki Wiary • LUMINA Shorts 9:16">
-                <i class="fa-solid fa-clapperboard"></i><span class="lumina-nav-label">Rolki</span>
+                <svg class="lumina-nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="m10.5 9 5 3-5 3z"/></svg><span class="lumina-nav-label">Rolki</span>
             </a>
 
             <!-- 5. Menu Więcej (Radio, TV, VOD, Profil, Q&A, Master Admin) -->
             <button type="button" class="lumina-nav-tab" id="navTabMoreMenu" aria-haspopup="true" aria-expanded="false" aria-controls="luminaBottomMenuPopup" onclick="window.toggleCcBottomNavMenu(event)" title="Więcej opcji (Radio, TV, Profil, Q&A, Master Admin)">
-                <i class="fa-solid fa-bars" id="bottomNavBarsIcon"></i><span class="lumina-nav-label">Menu</span>
+                <svg class="lumina-nav-icon" id="bottomNavBarsIcon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="lumina-nav-label">Menu</span>
             </button>
         </nav>
 
