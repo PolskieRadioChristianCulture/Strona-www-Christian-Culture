@@ -16629,6 +16629,70 @@ html body .cc-hero-tile span{display:block!important;color:#0a0a0a!important;tex
 html body .cc-hero-tile:hover{border-color:#ff7a00!important}
 @media(max-width:700px){html body .cc-hero-tile{min-height:88px!important}}
 </style>
+<style id="cc-hero-1843">
+/* LUMINA 31.12.2026 18:43 — diagnoza Czarka: Witaj na hero TAK, ale hero
+   nadal panoramiczny pas, kobieta ucięta, rotacja nie działa mimo kodu.
+   Przyczyny: (1) proporcje 16:9 miała tylko ramka obrazka, sekcja hero miała
+   stałą wysokość clamp(380px,38vw,500px), więc grafika była ściskana w pas;
+   (2) ciemny gradient .hero-bg::after przykrywał dolną część twarzy;
+   (3) rotacja v1 czekała na sondę Image.onload i pauzowała przy ukrytej
+   karcie oraz reduced-motion, więc w zalogowanym widoku nie ruszała.
+   Naprawa: sekcja hero prawdziwe 16:9, grafika na cały kadr bez przycinania,
+   rotacja v2 rusza od razu co 6 s. */
+@media(min-width:1024px){
+ html body .hero-section{width:min(1240px,100%)!important;margin:0 auto!important;aspect-ratio:16/9!important;min-height:0!important;max-height:none!important;padding:36px clamp(20px,5vw,72px)!important;align-items:center!important}
+}
+@media(min-width:701px) and (max-width:1023px){
+ html body .hero-section{min-height:560px!important}
+}
+html body .hero-bg{position:absolute!important;inset:0!important;height:100%!important;overflow:hidden!important}
+html body .hero-bg::after{display:none!important;content:none!important}
+html body .hero-bg img#heroBgImg,
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:right center!important;opacity:0!important;transition:opacity 1.6s ease-in-out!important;pointer-events:none!important;z-index:1!important}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1!important;z-index:2!important}
+@media(max-width:700px){
+ html body .hero-section{width:100%!important;aspect-ratio:auto!important;min-height:640px!important}
+ html body .hero-bg img#heroBgImg,
+ html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right bottom!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html body .hero-bg img.cc-hero-rot-img{transition:none!important}
+}
+</style>
+<script id="cc-hero-rotacja-1843-js">
+(function(){
+  var SRC=[
+    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
+    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
+  ];
+  var base=document.getElementById('heroBgImg');
+  if(!base)return;
+  base.dataset.ccHeroRotacja='1';
+  var bg=base.parentNode,section=document.getElementById('heroHeader');
+  base.classList.add('cc-hero-rot-img','cc-hero-rot-on');
+  var layers=[base],idx=0;
+  SRC.slice(1).forEach(function(src){
+    var img=document.createElement('img');
+    img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+    img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
+    img.src=src;
+    bg.appendChild(img);layers.push(img);
+  });
+  if(section)section.dataset.ccHeroIdx='0';
+  setInterval(function(){
+    var next=(idx+1)%SRC.length;
+    layers[idx].classList.remove('cc-hero-rot-on');
+    layers[next].classList.add('cc-hero-rot-on');
+    idx=next;
+    if(section)section.dataset.ccHeroIdx=String(idx);
+  },6000);
+})();
+</script>
 </body>
 </html>
 
