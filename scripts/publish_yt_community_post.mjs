@@ -81,6 +81,7 @@ export async function loadTodayWiadomoscZNieba(
     return {
       ref: String(entry.verse.referencePl || entry.verse.reference).trim(),
       text: String(entry.verse.text).trim(),
+      translation: String(entry.verse.translation || 'BCC').trim(),
       image: fs.existsSync(datedCard) ? datedCard : null,
       expectedCard: datedCard
     };
@@ -172,8 +173,9 @@ export async function validateCommunityPayload(payload, opts = {}) {
     throw new Error(`Post obrazkowy (${payload.id || 'unknown'}) nie zawiera treści tekstowej.`);
   }
   if (String(payload.id || '').startsWith('promo_wiadomosc_z_nieba_')) {
-    if (!String(payload.text).includes('„') || !String(payload.text).includes('UBG')) {
-      throw new Error(`Post Wiadomość z Nieba (${payload.id}) nie zawiera pełnego wersetu dnia — publikacja zablokowana!`);
+    const txt = String(payload.text);
+    if (!txt.includes('„') || (!txt.includes('Biblia Christian Culture') && !txt.includes('BCC') && !txt.includes('UBG'))) {
+      throw new Error(`Post Wiadomość z Nieba (${payload.id}) nie zawiera pełnego wersetu dnia ze źródłem — publikacja zablokowana!`);
     }
   }
   await assertValidCommunityImage(imgPath, {
@@ -185,12 +187,13 @@ export async function validateCommunityPayload(payload, opts = {}) {
 
 export async function buildPromoBank(ymd, opts = {}) {
   const wzn = await loadTodayWiadomoscZNieba(ymd, opts);
+  const wznSourceLabel = wzn && wzn.translation === 'BCC' ? 'Biblia Christian Culture' : 'Biblia Christian Culture (BCC)';
   const wznText = wzn
     ? [
         `📩 Masz dziś nową Wiadomość z Nieba:`,
         '',
         `„${wzn.text}”`,
-        `— ${wzn.ref} (Biblia UBG-2025)`,
+        `— ${wzn.ref} (${wznSourceLabel})`,
         '',
         `Każdego dnia o 07:00 czeka na Ciebie świeży werset ze Słowa Bożego i chwila refleksji na dobry dzień.`,
         '',

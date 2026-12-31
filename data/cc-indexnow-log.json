@@ -1,6 +1,93 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-31T19:10:12.227Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 3,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-31T19:10:11.514Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-grudzien-2026",
+        "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+        "https://polskieradio.cc/news/do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T19:06:38.409Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 4125
+    },
+    {
+      "timestamp": "2026-12-31T19:06:37.650Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 4125
+    },
+    {
+      "timestamp": "2026-12-31T19:06:32.668Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-grudzien-2026",
+        "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+        "https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T19:05:51.205Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 4125
+    },
+    {
+      "timestamp": "2026-12-31T19:05:50.454Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 4125
+    },
+    {
+      "timestamp": "2026-12-31T19:05:45.720Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 2,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-31T19:05:44.818Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-grudzien-2026",
+        "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+        "https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia"
+      ]
+    },
+    {
       "timestamp": "2026-12-30T23:03:08.108Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",

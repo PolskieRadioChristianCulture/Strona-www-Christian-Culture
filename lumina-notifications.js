@@ -86,7 +86,7 @@
             const html = `
             <div id="lumina-notification-center" class="notif-wrapper">
                 <button type="button" id="lumina-notif-btn" class="notif-bell-btn" title="Centrum powiadomień LUMINA" onclick="window.LuminaNotifications.toggleDropdown(event)">
-                    <i class="fa-solid fa-bell"></i>
+                    <svg class="cc-bell-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;color:#ff7a00"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>
                     <span id="notif-badge" class="notif-badge" style="display:none;"></span>
                 </button>
                 
@@ -122,9 +122,9 @@
                     margin: 0 4px;
                 }
                 .notif-bell-btn {
-                    background: rgba(15, 23, 42, 0.85) !important;
-                    border: 1.5px solid rgba(168, 85, 247, 0.45) !important;
-                    color: #c084fc !important;
+                    background: #0a0a0a !important;
+                    border: 1.5px solid rgba(255, 122, 0, 0.55) !important;
+                    color: #ff7a00 !important;
                     width: 38px !important;
                     height: 38px !important;
                     border-radius: 50% !important;
@@ -138,22 +138,22 @@
                     -webkit-tap-highlight-color: transparent !important;
                     outline: none !important;
                 }
-                .notif-bell-btn i {
+                .notif-bell-btn i, .notif-bell-btn svg {
                     font-size: 1.05rem !important;
-                    color: #c084fc !important;
-                    filter: drop-shadow(0 0 4px rgba(168, 85, 247, 0.4)) !important;
+                    color: #ff7a00 !important;
+                    filter: none !important;
                     transition: color 0.2s, transform 0.2s !important;
                 }
                 .notif-bell-btn:hover {
-                    background: rgba(168, 85, 247, 0.25) !important;
-                    border-color: rgba(192, 132, 252, 0.8) !important;
-                    color: #ffffff !important;
+                    background: #ff7a00 !important;
+                    border-color: #ff7a00 !important;
+                    color: #0a0a0a !important;
                     transform: scale(1.08) !important;
                     box-shadow: 0 0 16px rgba(168, 85, 247, 0.5) !important;
                 }
-                .notif-bell-btn:hover i {
-                    color: #ffffff !important;
-                    filter: drop-shadow(0 0 6px rgba(168, 85, 247, 0.6)) !important;
+                .notif-bell-btn:hover i, .notif-bell-btn:hover svg {
+                    color: #0a0a0a !important;
+                    filter: none !important;
                 }
                 .notif-badge {
                     position: absolute !important;

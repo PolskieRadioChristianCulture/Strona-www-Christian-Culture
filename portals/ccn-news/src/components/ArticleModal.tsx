@@ -770,6 +770,28 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
             </div>
           </div>
 
+          <section
+            aria-label="Patronat misji Christian Culture"
+            className="rounded-xl border border-[#FF7A00]/30 bg-zinc-950 text-white p-5 sm:p-6 my-5 shadow-md text-center"
+          >
+            <span className="inline-block text-[10px] font-extrabold uppercase tracking-widest text-[#FF8C33] mb-1">
+              Misja Christian Culture • Bezpłatna Ewangelia 24/7
+            </span>
+            <h3 className="font-bold text-base sm:text-lg text-white">
+              Zostań Patronem bezpłatnego Słowa Bożego i Radia CC
+            </h3>
+            <p className="mt-2 text-xs sm:text-sm text-zinc-300 max-w-xl mx-auto leading-relaxed">
+              Wszystkie audycje, Biblia Audio i artykuły powstają bez reklam i barier dostępu dzięki wsparciu naszych Przyjaciół i Patronów.
+            </p>
+            <a
+              href="https://polskieradio.cc/wspieraj"
+              className="mt-4 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#FF7A00] hover:bg-[#FF8C33] active:bg-[#E66A00] px-6 py-3 text-sm font-extrabold text-white shadow-md transition"
+              aria-label="Wspieram to — przejdź do strony wsparcia Christian Culture"
+            >
+              <span>Wspieram to</span>
+            </a>
+          </section>
+
           <PortalPatron />
 
           {/* Related Articles */}

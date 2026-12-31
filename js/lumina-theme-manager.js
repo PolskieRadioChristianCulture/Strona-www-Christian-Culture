@@ -46,7 +46,10 @@
 
         try {
             var heroImg = document.getElementById('heroBgImg') || document.querySelector('.hero-bg img');
-            if (heroImg) {
+            if (heroImg && heroImg.getAttribute('data-cc-hero-fixed') && !heroImg.getAttribute('data-cc-hero-rotacja')) {
+                var fixedSrc = 'assets/lumina-hero-czarka-1632.svg?v=20261231_1632';
+                if (!heroImg.src.endsWith(fixedSrc)) heroImg.src = fixedSrc;
+            } else if (heroImg) {
                 var targetSrc = isLight ? 'assets/lumina-hero-light-20261003.webp' : 'assets/lumina-hero-20261003.webp';
                 if (!heroImg.src.endsWith(targetSrc)) {
                     heroImg.src = targetSrc;

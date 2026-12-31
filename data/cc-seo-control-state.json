@@ -1,13 +1,13 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-30T23:03:05.586Z",
+  "generatedAt": "2026-12-31T19:10:12.232Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 134,
-    "validUrls": 134,
+    "totalValidatedUrls": 139,
+    "validUrls": 139,
     "invalidUrls": 0,
-    "newsArticlesCount": 128,
-    "googleNews48hCount": 82,
+    "newsArticlesCount": 133,
+    "googleNews48hCount": 87,
     "akademiaUrlsCount": 123,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
@@ -31,25 +31,25 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 30857,
+      "sizeBytes": 28838,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 38738,
+      "sizeBytes": 39540,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 60712,
+      "sizeBytes": 63072,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 64538,
+      "sizeBytes": 68333,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 89,
+    "totalQueued": 94,
     "pendingCount": 0,
-    "submittedCount": 89,
+    "submittedCount": 94,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-30T23:03:05.575Z",
+        "queuedAt": "2026-12-31T19:10:11.512Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-30T23:03:05.575Z",
+        "queuedAt": "2026-12-31T19:10:11.512Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-30T23:03:05.576Z",
+        "queuedAt": "2026-12-31T19:10:11.512Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-30T23:03:05.576Z",
+        "queuedAt": "2026-12-31T19:10:11.512Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-30T23:03:05.576Z",
+        "queuedAt": "2026-12-31T19:10:11.512Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,11 +382,7 @@
         },
         "status": "SUBMITTED"
       }
-    ],
-    "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 4123,
-    "lastSubmittedCount": 4123,
-    "lastSubmittedAt": "2026-12-30T23:03:08.114Z"
+    ]
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +398,46 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/sprawozdanie-misyjne-grudzien-2026.html",
+      "canonicalUrl": "https://polskieradio.cc/news/sprawozdanie-misyjne-grudzien-2026",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027.html",
+      "canonicalUrl": "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan.html",
+      "canonicalUrl": "https://polskieradio.cc/news/do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/karta-duzej-rodziny-komu-przysluguje-jak-pomaga-budzetowi.html",
+      "canonicalUrl": "https://polskieradio.cc/news/karta-duzej-rodziny-komu-przysluguje-jak-pomaga-budzetowi",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/nowy-rok-nowy-poczatek-z-bogiem-2027.html",
+      "canonicalUrl": "https://polskieradio.cc/news/nowy-rok-nowy-poczatek-z-bogiem-2027",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia.html",
       "canonicalUrl": "https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
@@ -561,47 +597,6 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/sprawozdanie-misyjne-listopad-2026.html",
-      "canonicalUrl": "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz.html",
-      "canonicalUrl": "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu.html",
-      "canonicalUrl": "https://polskieradio.cc/news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci.html",
-      "canonicalUrl": "https://polskieradio.cc/news/kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska.html",
-      "canonicalUrl": "https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
-  ],
-  "lastInstantIndexingAt": "2026-12-30T23:03:08.114Z"
+  ]
 }
