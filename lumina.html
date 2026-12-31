@@ -8928,6 +8928,14 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     'andrzejhamera', 'u_andrzejhamera', 'u_andrzejhamera_jdc2', 'hamera'
                 ]);
                 const renderedKeys = new Set(exactSystemSlugs);
+                // Dedupe generyczny: każda statyczna karta blokuje swój slug i nazwę
+                // w kartach z chmury (np. David Leoniuk nie występuje dwa razy).
+                try {
+                    carousel.querySelectorAll('.profile-card[data-profile-slug]').forEach(c => {
+                        const sl = (c.getAttribute('data-profile-slug') || '').toLowerCase().trim();
+                        if (sl) { renderedKeys.add(sl); renderedKeys.add(sl.replace(/^u_/, '')); }
+                    });
+                } catch(e) {}
                 const renderedNames = new Set([
                     'cezary rogowski', 'wioletta rogowska', 'andrzej thiel', 'christian culture', 'polskie radio cc', 
                     'telewizja cctv', 'christian culture tv', 'cc men', 'cc women', 'studio dobrego słowa', 'osobowość plus', 
@@ -8938,6 +8946,13 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     'urszula', 'ula', 'urszula k.', 'zbyszek gieroń', 'zofia dudek', 'paweł murawski', 'pawel murawski',
                     'robert łukasz pio', 'robert lukasz pio', 'zyta grzesik', 'marian kampa', 'andrzej hamera'
                 ]);
+
+                try {
+                    carousel.querySelectorAll('.profile-card .card-name').forEach(n => {
+                        const nm = (n.textContent || '').split(',')[0].toLowerCase().trim().replace(/\s+/g, ' ');
+                        if (nm) { renderedNames.add(nm); renderedNames.add(nm.replace(/[^a-z0-9]/g, '')); }
+                    });
+                } catch(e) {}
 
                 // Helper to build a single community card
                 function buildCommunityCard(p, isLocalUser = false) {
@@ -9133,7 +9148,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window._lastGeneratedBaseSet = baseSet;
                 const prevScrollLeft = carousel.scrollLeft;
                 // Renderuj 3 kolejne zestawy: [Zestaw 1 (Klon)] [Zestaw 2 (Środkowy)] [Zestaw 3 (Klon)]
-                carousel.innerHTML = baseSet + baseSet + baseSet;
+                carousel.innerHTML = baseSet; /* jeden zestaw — bez widocznych dubli profili */
                 if (prevScrollLeft > 0) {
                     carousel.scrollLeft = prevScrollLeft;
                 } else {
@@ -10849,7 +10864,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window.pauseCarouselAutoplayTemporarily(6000);
             }
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount >= 1) {
                 const firstCard = visibleCards[0];
                 const midCard = visibleCards[singleSetCount];
@@ -10996,7 +11011,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window.pauseMissionCarouselAutoplayTemporarily(6000);
             }
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount >= 1) {
                 const firstCard = visibleCards[0];
                 const midCard = visibleCards[singleSetCount];
@@ -11091,7 +11106,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount < 1) return;
 
             const firstCard = visibleCards[0];
@@ -11189,7 +11204,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.max(1, Math.floor(visibleCards.length / 3));
+            const singleSetCount = 0; /* jeden zestaw */
 
             let targetCard = visibleCards[singleSetCount];
             for (let i = singleSetCount; i < singleSetCount * 2; i++) {
@@ -11226,7 +11241,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             }
 
             if (originalMissionCardsHtml) {
-                carousel.innerHTML = originalMissionCardsHtml + originalMissionCardsHtml + originalMissionCardsHtml;
+                carousel.innerHTML = originalMissionCardsHtml; /* jeden zestaw — bez dubli */
                 if (typeof window._registerVisibleVideos === 'function') {
                     window._registerVisibleVideos();
                 }
@@ -11396,7 +11411,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount < 1) return;
 
             const firstCard = visibleCards[0];
@@ -11492,7 +11507,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.max(1, Math.floor(visibleCards.length / 3));
+            const singleSetCount = 0; /* jeden zestaw */
 
             let targetCard = visibleCards[singleSetCount + 1] || visibleCards[singleSetCount];
             for (let i = singleSetCount; i < singleSetCount * 2; i++) {
@@ -11572,7 +11587,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
             window.centerMiddleSetPromo(true);
             const filterName = btn ? (btn.getAttribute('title') || btn.querySelector('.filter-chip-text')?.textContent || btn.textContent).trim() : filterType;
-            showToast(`Filtrowanie: ${filterName} (${Math.round(visibleCount / 3)} profili) ✨`);
+            showToast(`Filtrowanie: ${filterName} (${visibleCount} profili) ✨`);
         };
 
         window.centerPromoVideoOnStart = function(smooth = false) {
@@ -16507,8 +16522,7 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
       probe.src=layers[i].dataset.ccHeroSrc;
     }
     function preloadAll(){for(var i=1;i<SRC.length;i++)preload(i);}
-    if('requestIdleCallback' in window)requestIdleCallback(preloadAll,{timeout:3000});
-    else setTimeout(preloadAll,1200);
+    preloadAll(); /* od razu, żeby rotacja była widoczna po 6 s */
     function step(){
       if(document.hidden||mq.matches)return;
       var next=(idx+1)%SRC.length,guard=0;
@@ -16525,6 +16539,46 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
     start();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+
+<style id="cc-lumina-naprawa-1727">
+/* LUMINA naprawa 31.12.2026 17:27 — Czarek: hero para w całości po prawej,
+   karta Witaj pod hero, dolna belka nie zasłania treści, bez dubli kafelków,
+   nazwisko nie zasłania miejscowości, karty nieucięte. */
+html{scroll-padding-bottom:120px!important}
+html body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+html body .hero-section{overflow:hidden!important}
+html body .hero-bg{position:absolute!important;inset:0!important;height:100%!important;overflow:hidden!important}
+html body .hero-bg img,
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;top:0!important;right:0!important;bottom:auto!important;left:auto!important;height:100%!important;width:auto!important;max-width:none!important;aspect-ratio:16/9;object-fit:cover!important;object-position:82% 18%!important}
+html body #luminaMemberWelcome.lumina-member-welcome{clear:both!important;position:relative!important;transform:none!important;margin-top:20px!important}
+html body .cc-hero-tiles{margin-bottom:28px!important}
+html body .profiles-grid{padding-left:18px!important;padding-right:18px!important;scroll-padding-left:18px;scroll-padding-right:18px}
+html body .profile-card{transform:none!important}
+html body .profile-card.active-center-card,
+html body .profile-card.featured{transform:translateY(-6px) scale(1)!important}
+html body .profile-card:not(.video-card) .card-photo{position:relative!important;inset:auto!important;height:auto!important;flex:1 1 auto!important;min-height:0!important}
+html body .profile-card:not(.video-card) .card-body{position:static!important;inset:auto!important;flex:0 0 auto!important}
+html body .profile-card .card-name{display:block!important}
+html body .profile-card .card-city{display:block!important;margin-top:4px!important}
+html body .profile-card .card-desc{display:-webkit-box!important}
+@media(max-width:700px){
+ html body .hero-bg img,
+ html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;height:62%!important;object-position:88% 12%!important}
+ html body .profiles-grid{padding-left:16px!important;padding-right:16px!important}
+}
+</style>
+<script id="cc-lumina-naprawa-1727-js">
+(function(){
+  function dedupe(){
+    var tiles=document.querySelectorAll('.cc-hero-tiles');
+    for(var i=1;i<tiles.length;i++)tiles[i].remove();
+    var welcomes=document.querySelectorAll('#luminaMemberWelcome .lumina-member-welcome-card');
+    for(var j=1;j<welcomes.length;j++)welcomes[j].remove();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',dedupe);else dedupe();
+  setTimeout(dedupe,800);setTimeout(dedupe,2500);
 })();
 </script>
 </body>
