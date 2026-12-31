@@ -46,7 +46,9 @@
 
         try {
             var heroImg = document.getElementById('heroBgImg') || document.querySelector('.hero-bg img');
-            if (heroImg && heroImg.getAttribute('data-cc-hero-fixed') && !heroImg.getAttribute('data-cc-hero-rotacja')) {
+            if (heroImg && heroImg.getAttribute('data-cc-hero-rotacja')) {
+                /* Rotacja hero v5 sama zarządza zdjęciami — motyw nie rusza src. */
+            } else if (heroImg && heroImg.getAttribute('data-cc-hero-fixed')) {
                 var fixedSrc = 'assets/lumina-hero-czarka-1632.svg?v=20261231_1632';
                 if (!heroImg.src.endsWith(fixedSrc)) heroImg.src = fixedSrc;
             } else if (heroImg) {
