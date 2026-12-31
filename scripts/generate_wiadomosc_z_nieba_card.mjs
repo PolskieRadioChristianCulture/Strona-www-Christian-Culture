@@ -75,11 +75,11 @@ export async function findWiadomoscZNiebaEntry(ymd, { allowRemoteFetch = true, d
   return null;
 }
 
-export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath = null, allowRemoteFetch = true, dataPath = DATA_PATH } = {}) {
+export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath = null, allowRemoteFetch = true, dataPath = DATA_PATH, overrideDay = null } = {}) {
   const ymd = targetDate || todayWarsaw();
   if (!fs.existsSync(TEMPLATE_PATH)) throw new Error(`Brak szablonu 1:1: ${TEMPLATE_PATH}`);
 
-  const day = await findWiadomoscZNiebaEntry(ymd, { allowRemoteFetch, dataPath, syncLocal: true });
+  const day = overrideDay || await findWiadomoscZNiebaEntry(ymd, { allowRemoteFetch, dataPath, syncLocal: true });
   if (!day || !day.verse?.text || !(day.verse?.referencePl || day.verse?.reference)) {
     throw new Error(`Nie znaleziono wpisu Wiadomość z Nieba z pełnym wersetem dla daty ${ymd} (lokalnie ani LIVE)`);
   }
@@ -125,8 +125,25 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
         i.src = 'data:image/jpeg;base64,' + tplBase64;
       });
 
+      const ORPHAN_RE = /^(?:[aiowuz]|do|na|od|po|ze|za|że|by|to|co|ku|we|ni|aż|bo|no|tu|te|ta|ma|mi|ci|się|nie|ale|czy|lub|dla|nad|pod|bez|jak|gdy|kto|ani|już|tak|też|gdyż|lecz|oraz|przy|przed|przez|wobec)$/i;
+
+      function bindPolishOrphans(text) {
+        const raw = String(text || '').replace(/\s+([—–])/g, '\u00A0$1');
+        const tokens = raw.split(/ +/);
+        if (tokens.length < 2) return raw;
+        let out = tokens[0];
+        for (let i = 1; i < tokens.length; i++) {
+          const prevPlain = tokens[i - 1].replace(/^[„"'(]+|[.,;:!?…"')]+$/g, '');
+          const prevEndsClause = /[.,;:!?…]$/.test(tokens[i - 1]);
+          const isOrphan = !prevEndsClause && (prevPlain.length === 1 || ORPHAN_RE.test(prevPlain));
+          out += (isOrphan ? '\u00A0' : ' ') + tokens[i];
+        }
+        return out;
+      }
+
       function wrapLines(ctx, text, maxWidth) {
-        const words = text.split(/\s+/);
+        // Łamiemy WYŁĄCZNIE po zwykłej spacji (nigdy po spacji niełamliwej \u00A0)
+        const words = bindPolishOrphans(text).split(' ');
         const lines = [];
         let line = '';
         for (const w of words) {
@@ -140,6 +157,19 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
         }
         if (line) lines.push(line);
         return lines;
+      }
+
+      function findOrphans(lines) {
+        const found = [];
+        for (let i = 0; i < lines.length - 1; i++) {
+          const lastTok = lines[i].trim().split(/[\s\u00A0]+/).pop() || '';
+          if (/[.,;:!?…]$/.test(lastTok)) continue;
+          const plain = lastTok.replace(/^[„"'(]+|[.,;:!?…"')]+$/g, '');
+          if (plain && (plain.length === 1 || ORPHAN_RE.test(plain))) {
+            found.push({ line: i + 1, word: plain });
+          }
+        }
+        return found;
       }
 
       const S = 1080;
@@ -216,10 +246,14 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
       }
 
       const dataUrl = canvas.toDataURL('image/jpeg', 0.94);
+      const orphans = findOrphans(lines);
       return {
         jpgBase64: dataUrl.split(',')[1],
         changedPixels,
-        lineCount: lines.length
+        lineCount: lines.length,
+        lines: lines.map((l) => l.replace(/\u00A0/g, ' ')),
+        orphans,
+        fontSize: size
       };
     }, {
       tplBase64,
@@ -240,13 +274,21 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
       throw new Error(`Wygenerowana karta (${ymd}) jest identyczna z pustym szablonem szablon-1x1.jpg!`);
     }
 
+    if (renderResult.orphans && renderResult.orphans.length > 0) {
+      throw new Error(
+        `Wykryto sierotki typograficzne na końcu linii (${ymd}): ${JSON.stringify(renderResult.orphans)}`
+      );
+    }
+
     fs.writeFileSync(finalOut, outBuf);
-    console.log(`✅ Wygenerowano kartę 1:1 Wiadomość z Nieba (${ymd}): ${finalOut} (changedPixels=${renderResult.changedPixels})`);
+    console.log(`✅ Wygenerowano kartę 1:1 Wiadomość z Nieba (${ymd}): ${finalOut} (changedPixels=${renderResult.changedPixels}, font=${renderResult.fontSize}px, orphans=0)`);
     return {
       ok: true,
       date: ymd,
       path: finalOut,
       changedPixels: renderResult.changedPixels,
+      lines: renderResult.lines,
+      orphans: renderResult.orphans,
       reference: day.verse.referencePl || day.verse.reference,
       text: day.verse.text
     };
