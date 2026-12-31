@@ -15827,6 +15827,7 @@ body.cc-panel-open{overflow:hidden}
 body.cc-right-panel-test #ccEdgePlusBtn,body.cc-right-panel-test .cc-edge-plus-tooltip,
 body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #luminaThemeSwitchBtn,body.cc-right-panel-test .cc-rp-hidden-old{display:none!important}
 .cc-tongue{position:fixed;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--cc-tongue-bottom,104px));z-index:100030;width:44px;height:76px;min-width:44px;min-height:44px;border:0;border-radius:20px 0 0 20px;cursor:pointer;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0;box-shadow:-6px 10px 28px rgba(10,10,10,.28);transition:width .22s ease}
+.cc-tongue-left{left:0;right:auto;border-radius:0 20px 20px 0;box-shadow:6px 10px 28px rgba(10,10,10,.28)}
 .cc-tongue:hover,.cc-tongue:focus-visible{width:52px}.cc-tongue:focus-visible{outline:3px solid var(--cc-black);outline-offset:2px}
 .cc-tongue svg{width:26px;height:26px}.cc-scrim{position:fixed;inset:0;z-index:100031;background:rgba(10,10,10,.45);opacity:0;pointer-events:none;transition:opacity .26s ease}
 .cc-scrim[data-open="true"]{opacity:1;pointer-events:auto}
@@ -15864,6 +15865,8 @@ try{
 document.body.classList.add("cc-right-panel-test");
 var wrap=document.createElement("div");wrap.id="ccRightPanelTestRoot";
 wrap.innerHTML=`
+<button class="cc-tongue cc-tongue-left" id="ccLeftTongue" type="button" aria-label="Otwórz panel Christian Culture" aria-expanded="false" aria-haspopup="dialog" aria-controls="cc-mobile-edge-dialog">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M8.5 4.5v15"/><path d="M5.8 9.2h.01M5.8 12h.01M5.8 14.8h.01" stroke-width="2.6"/></svg></button>
 <button class="cc-tongue" id="ccTongue" type="button" aria-label="Otwórz szybkie akcje LUMINA" aria-expanded="false" aria-controls="ccPanel">
 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M15.5 4.5v15"/><path d="M18.2 9.2h.01M18.2 12h.01M18.2 14.8h.01" stroke-width="2.6"/></svg></button>
 <div class="cc-scrim" id="ccScrim" data-open="false"></div>
@@ -15904,6 +15907,25 @@ tongue.setAttribute("aria-expanded","false");document.body.classList.remove("cc-
 if(lastFocus&&lastFocus.focus)lastFocus.focus();else tongue.focus();}
 function isOpen(){return panel.dataset.open==="true";}
 tongue.addEventListener("click",open);closeBtn.addEventListener("click",close);scrim.addEventListener("click",close);
+/* Lewy języczek zastępuje przycisk Plus tylko w teście: ten sam rozmiar,
+   wysokość i kolor co prawy, lustrzana ikona panelu. Kliknięcie przekazuje
+   do istniejącego przycisku Plus, więc panel nawigacji działa bez zmian. */
+var leftTongue=wrap.querySelector("#ccLeftTongue");
+function syncLeftTongue(){var d=document.getElementById("cc-mobile-edge-dialog");
+ leftTongue.setAttribute("aria-expanded",d&&d.open?"true":"false");
+ if(d&&!d.dataset.ccLeftTongueBound){d.dataset.ccLeftTongueBound="1";
+  d.addEventListener("close",syncLeftTongue);}}
+leftTongue.addEventListener("click",function(){
+ var plus=document.getElementById("ccEdgePlusBtn");
+ if(plus){plus.click();}
+ else{var d=document.getElementById("cc-mobile-edge-dialog");
+  if(d&&typeof d._ccOpen==="function")d._ccOpen();
+  else if(window.CCMobileEdge&&typeof window.CCMobileEdge.mount==="function"){
+   window.CCMobileEdge.mount({legacy:document.body,placement:document.body,hideLegacy:false,profile:"lumina"});
+   d=document.getElementById("cc-mobile-edge-dialog");
+   if(d&&typeof d._ccOpen==="function")d._ccOpen();}}
+ setTimeout(syncLeftTongue,60);});
+new MutationObserver(syncLeftTongue).observe(document.body,{childList:true,subtree:true});
 document.addEventListener("keydown",function(e){
  if(e.key==="Escape"&&isOpen()){e.preventDefault();close();}
  if(e.key==="Tab"&&isOpen()){var f=panel.querySelectorAll("button:not([disabled])");if(!f.length)return;
