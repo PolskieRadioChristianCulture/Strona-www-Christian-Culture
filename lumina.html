@@ -702,10 +702,10 @@
         }
 
         .btn-nav-support {
-            background: linear-gradient(135deg, #f59e0b, #d97706) !important;
-            border: none !important;
-            color: #000 !important;
-            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4) !important;
+            background: #ff7a00 !important;
+            border: 1px solid #ff7a00 !important;
+            color: #0a0a0a !important;
+            box-shadow: 0 4px 15px rgba(255, 122, 0, 0.35) !important;
             padding: 8px 16px;
             border-radius: 40px;
             cursor: pointer;
@@ -714,19 +714,23 @@
             justify-content: center;
             gap: 8px;
             flex-shrink: 0 !important;
-            height: 38px;
+            min-height: 44px;
+            height: 44px;
             transition: all 0.2s ease;
             text-decoration: none;
             z-index: 20;
         }
-        .btn-nav-support i {
-            color: #000 !important;
-            font-size: 1rem !important;
+        .btn-nav-support svg {
+            width: 20px;
+            height: 20px;
+            flex: none;
+            color: #0a0a0a !important;
         }
         .btn-nav-support:hover {
             transform: scale(1.04);
-            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.6) !important;
+            box-shadow: 0 6px 20px rgba(255, 122, 0, 0.45) !important;
         }
+        .btn-nav-support:focus-visible { outline: 3px solid #0a0a0a !important; outline-offset: 2px; }
 
         @media (max-width: 1100px) {
             .nav-links { gap: 16px; }
@@ -4784,7 +4788,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
 @media (max-width: 900px) {
   body .lumina-nav .btn-nav-support { display: inline-flex !important; align-items: center !important; justify-content: center !important; width: 44px !important; height: 44px !important; min-width: 44px !important; padding: 0 !important; border-radius: 50% !important; flex: 0 0 44px !important; margin: 0 !important; }
   body .lumina-nav .btn-nav-support .btn-nav-cta-text { display: none !important; }
-  body .lumina-nav .btn-nav-support i { margin: 0 !important; font-size: 1.05rem !important; }
+  body .lumina-nav .btn-nav-support svg { margin: 0 !important; width: 20px !important; height: 20px !important; }
 }
 @media (max-width: 400px) {
   body .lumina-nav :is(.nav-circle-btn, .notif-bell-btn, .nav-menu-btn) { width: 44px !important; height: 44px !important; min-width: 44px !important; flex-basis: 44px !important; }
@@ -4945,7 +4949,7 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
 
             <!-- 3. Wsparcie Dzieła (DONORBOX CTA) -->
             <button type="button" class="btn-nav-support" onclick="openSupportModal()" data-i18n-title="nav.supportTitle" title="Wspieraj Dzieło LUMINA">
-                <i class="fa-solid fa-hand-holding-heart"></i>
+                <svg class="cc-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.2c-1.8-2-4.6-.6-4.6 1.3 0 1.7 2 3.2 4.6 4.7 2.6-1.5 4.6-3 4.6-4.7 0-1.9-2.8-3.3-4.6-1.3Z"/><path d="M3 15.5c2.5.2 4.5 1 6 2.5l1.8 1.8a2.2 2.2 0 0 0 3.1 0l.4-.4M21 15.5c-1.8.1-3.4.6-4.7 1.5"/></svg>
                 <span class="btn-nav-cta-text" data-i18n="nav.support">Wspieraj</span>
             </button>
 
@@ -14617,14 +14621,14 @@ window.addEventListener('lumina-auth-state', () => {
     
     <!-- ══════════ MODAL: WSPARCIE DZIEŁA (DONORBOX) ══════════ -->
     <div class="modal-overlay" id="supportLuminaModal" onclick="if(event.target===this) closeSupportModal()" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
-        <div class="modal-card" style="max-width: 480px; width: 92%; max-height: 90vh; overflow-y:auto; background: linear-gradient(135deg, #0f172a, #1e1b4b); border: 1.5px solid rgba(245, 158, 11, 0.5); box-shadow: 0 25px 60px rgba(0,0,0,0.85), 0 0 35px rgba(245, 158, 11, 0.2); border-radius: 24px; padding: 24px; position: relative;">
-            <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:44px; height:44px; min-width:44px; min-height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-card" style="max-width: 480px; width: 92%; max-height: calc(100dvh - 36px); overflow-y:auto; scrollbar-width:none; background:#0a0a0a; border: 1px solid rgba(255,122,0,.55); box-shadow: 0 25px 60px rgba(10,10,10,.62); border-radius: 24px; padding: 24px; position: relative; color:#ffffff;">
+            <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij okno wsparcia" style="position:absolute; top:12px; right:12px; background:transparent; border:1px solid rgba(255,255,255,.28); color:#ffffff; width:44px; height:44px; min-width:44px; min-height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0;"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
             <div style="text-align:center; margin-bottom:16px;">
-                <div style="width:56px; height:56px; border-radius:50%; background:linear-gradient(135deg, #f59e0b, #d97706); display:flex; align-items:center; justify-content:center; color:#000; font-size:1.6rem; box-shadow:0 6px 20px rgba(245,158,11,0.4); margin: 0 auto 14px auto;">
-                    <i class="fa-solid fa-hand-holding-heart"></i>
+                <div style="width:58px; height:58px; border-radius:50%; background:rgba(255,122,0,.10); border:1px solid rgba(255,122,0,.65); display:flex; align-items:center; justify-content:center; color:#ff7a00; margin: 0 auto 14px auto;">
+                    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg>
                 </div>
-                <h3 style="font-family:'Outfit', sans-serif; font-size:1.4rem; font-weight:800; color:#fff; margin:0 0 6px 0;">Wsparcie Dzieła LUMINA</h3>
-                <p style="font-size:0.85rem; color:#94a3b8; margin:0 0 16px 0; line-height: 1.5;">Dzięki Twojemu wsparciu portal, radio i telewizja mogą działać bez reklam i kompromisów. Bóg zapłać za każdy dar serca! ✨</p>
+                <h3 style="font-family:'Outfit', sans-serif; font-size:1.4rem; font-weight:800; color:#ffffff; margin:0 0 6px 0;">Wsparcie Dzieła LUMINA</h3>
+                <p style="font-size:0.9rem; color:rgba(255,255,255,.78); margin:0 0 16px 0; line-height: 1.55;">Dzięki Twojemu wsparciu portal, radio i&nbsp;telewizja mogą działać bez&nbsp;reklam i&nbsp;kompromisów. Bóg zapłać za&nbsp;każdy dar serca!</p>
             </div>
             
             <div style="width:100%; border-radius:14px; overflow:hidden; background:transparent; display:flex; justify-content:center;">
@@ -14633,7 +14637,7 @@ window.addEventListener('lumina-auth-state', () => {
                     <dbox-widget campaign="christian-culture-radio" type="donation_form" interval="1 M" amount="50" enable-auto-scroll="true"></dbox-widget>
                 </template>
             </div>
-            <p id="luminaSupportLoadStatus" role="status" aria-live="polite" hidden></p>
+            <p id="luminaSupportLoadStatus" role="status" aria-live="polite" hidden style="color:rgba(255,255,255,.78);font-size:.88rem;line-height:1.5;text-align:center;margin:14px 0 0;"></p>
         </div>
     </div>
     
@@ -15659,7 +15663,7 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="js/lumina-privacy.js?v=20261230_privacy3" defer></script>
     <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
     <script src="/js/lumina-member-home.js?v=20261014_zbyszek_off" defer></script>
-<script src="/js/lumina-support-project.js?v=20260921_support_project_v3" defer></script>
+<script src="/js/lumina-support-project.js?v=20261231_wspieraj_premium1" defer></script>
 <script>
 /* Strażnik 2026-10-11: przycisk „Wspieraj” na górnej belce otwiera pełne okno wsparcia (BLIK, Revolut, Patronite, przelew) */
 (function () {
