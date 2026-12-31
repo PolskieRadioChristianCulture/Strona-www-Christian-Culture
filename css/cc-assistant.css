@@ -1462,3 +1462,65 @@ html[data-lumina-theme="light"] .cc-qc-arrow {
   color: #ffffff;
   background: var(--cc-asst-orange);
 }
+
+/* LumiMess premium 2026-12-31: czarny / biały / pomarańcz, ostry tekst, bez widocznych pasków przewijania */
+:root {
+  --cc-asst-gold: #FF7A00;
+  --cc-asst-gold-hover: #FF8C33;
+  --cc-asst-gold-soft: rgba(255, 122, 0, 0.14);
+  --cc-asst-gold-border: rgba(255, 122, 0, 0.42);
+  --cc-asst-bg-user: rgba(255, 122, 0, 0.18);
+}
+html.cc-light-theme,
+body.cc-light-theme,
+body.light-theme,
+html[data-theme="light"] {
+  --cc-asst-bg-user: rgba(255, 122, 0, 0.16);
+}
+[class*="cc-asst-"],
+[class*="cc-asst-"] *,
+[class*="cc-asst-"] *::before,
+[class*="cc-asst-"] *::after {
+  text-shadow: none !important;
+}
+.cc-asst-messages,
+.cc-asst-scroll-body,
+.cc-asst-quick-bar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.cc-asst-messages::-webkit-scrollbar,
+.cc-asst-scroll-body::-webkit-scrollbar,
+.cc-asst-quick-bar::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+.cc-asst-avatar,
+.cc-asst-avatar-wrap {
+  background: #0A0A0A;
+  color: #FF7A00;
+  box-shadow: none;
+}
+.cc-asst-avatar img,
+.cc-asst-avatar-wrap img,
+.cc-asst-header-avatar {
+  border-color: #FF7A00;
+  box-shadow: none;
+}
+.cc-asst-sheet-close {
+  min-width: 44px;
+  min-height: 44px;
+  color: #FF7A00;
+}
+.cc-asst-sheet-close svg,
+.cc-asst-plus-option-icon svg {
+  fill: none;
+  stroke: currentColor;
+}
+@media (max-width: 640px) {
+  .cc-asst-sheet-close {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

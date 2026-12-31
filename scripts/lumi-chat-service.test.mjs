@@ -71,7 +71,7 @@ test('GET /api/lumi-chat?daily=1 zwraca 8-częściowy dialog 4 asystentek z sesj
   for (const s of ['Rut', 'Lea', 'Noemi', 'Miriam']) assert.ok(speakers.has(s));
 });
 
-test('Dopasowuje kontekstowy temat i werset UBG z katalogu CC', async () => {
+test('Dopasowuje kontekstowy temat i odnośnik Biblii Christian Culture z katalogu CC, bez cytatu UBG', async () => {
   resetLumiChatState();
   const res = await processLumiChat(
     { assistantId: 'noemi', message: 'Brakuje mi dziś nadziei' },
@@ -81,6 +81,25 @@ test('Dopasowuje kontekstowy temat i werset UBG z katalogu CC', async () => {
   assert.equal(res.ok, true);
   assert.match(res.reply, /kotwicą duszy/i);
   assert.match(res.reply, /Rz 15:13/);
+  assert.match(res.reply, /Biblia Christian Culture/);
+  assert.doesNotMatch(res.reply, /UBG|Gdańsk/);
+  assert.doesNotMatch(res.reply, /A Bóg nadziei niech was napełni/);
+});
+
+test('Odpowiedź AI z UBG jest zastępowana bezpiecznym fallbackiem Biblii Christian Culture', async () => {
+  resetLumiChatState();
+  const res = await processLumiChat(
+    { assistantId: 'lea', message: 'Jaki jest plan na dziś?' },
+    { GEMINI_API_KEY: 'test-key' },
+    {
+      data: MOCK_DATA,
+      fetch: async () => new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '„Cytat” (Ps 119:105, UBG)' }] } }]
+      }), { status: 200 })
+    }
+  );
+  assert.equal(res.mode, 'smart-catalog-bcc-guard');
+  assert.doesNotMatch(res.reply, /UBG|Gdańsk/);
 });
 
 test('Kaskada AI: używa Gemini, a przy błędzie przełącza na Groq i dalej na smart-catalog', async () => {
