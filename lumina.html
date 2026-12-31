@@ -4778,7 +4778,7 @@
     </style>
     <link rel="stylesheet" href="/css/lumina-shared-shell.css?v=20261231_menu_czarne">
     <link rel="stylesheet" href="/css/lumina-mobile-premium.css?v=20260928_single_v3">
-    <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_gorna_belka_1440">
+    <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_logo_cc_1442">
     <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261230_naprawa1">
     <script src="/js/lumina-theme-manager.js?v=20261007_guardian2"></script>
     <script src="js/lumina-stable-render.js?v=20261007_guardian2"></script>
@@ -4977,6 +4977,32 @@ html body .lumina-mobile-auth-bar{
 html body .lumina-mobile-auth-bar :is(a,button,span){color:#ffffff!important}
 html body .lumina-mobile-auth-bar .mobile-auth-btn-login{color:#ff7a00!important}
 </style>
+<style id="cc-gorna-belka-logo-1442">
+/* 31.12.2026 14:42 — Czarek: czarna górna belka, oficjalne logo Christian Culture zamiast „L” LUMINA, napis LUMINA, ikony konturowe pomarańczowe */
+html body nav.lumina-nav .nav-logo-text img.cc-official-logo{
+  width:40px!important;height:40px!important;object-fit:contain!important;
+  background:transparent!important;background-image:none!important;
+  border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .cc-top-ico{
+  width:20px;height:20px;flex:0 0 auto;color:#ff7a00;
+  fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+html body nav.lumina-nav .cc-top-ico *{fill:none;stroke:currentColor}
+html body nav.lumina-nav .nav-search-bar-wrap .search-icon{width:18px;height:18px;margin-right:8px;color:#ff7a00!important}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-action .cc-top-ico{color:#0a0a0a}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-close .cc-top-ico,
+html body nav.lumina-nav .nav-search-bar-wrap .btn-mobile-search-dismiss .cc-top-ico{color:#0a0a0a}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) :is(i,svg){color:#ff7a00!important}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) svg{fill:none!important;stroke:currentColor!important}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) svg *{fill:none!important;stroke:currentColor!important}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover :is(i,svg){color:#0a0a0a!important}
+html body nav.lumina-nav #registerCtaBtn :is(i,svg){color:#0a0a0a!important}
+html body nav.lumina-nav .cc-auth-user-chevron{width:16px;height:16px;color:#ff7a00!important}
+@media(max-width:640px){
+  html body nav.lumina-nav .nav-logo-text img.cc-official-logo{width:36px!important;height:36px!important}
+}
+</style>
 </head>
 <body class="user-is-guest">
     <a class="lumina-skip-link" href="#odkrywaj">Przejdź do społeczności</a>
@@ -5009,29 +5035,29 @@ html body .lumina-mobile-auth-bar .mobile-auth-btn-login{color:#ff7a00!important
     <nav class="lumina-nav">
         <div class="nav-brand-group">
         <a href="index.html" class="nav-logo-text" style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
-            <img loading="lazy" decoding="async" src="/images/lumina/lumina-icon-transparent.png" alt="LUMINA Logo" onerror="this.onerror=null; this.src='/lumina_icon.jpg';" style="width: 34px; height: 34px; border-radius: 50%; object-fit: contain; background: rgba(15,23,42,0.8); border: 2px solid rgba(196,163,90,0.8); box-shadow: 0 0 12px rgba(196,163,90,0.4);">
+            <img class="cc-official-logo" loading="eager" decoding="async" src="/images/logo-christian-culture-zloty-glob.png" alt="Logo Christian Culture" width="40" height="40" style="width:40px;height:40px;object-fit:contain;background:transparent;border:0;box-shadow:none;">
             <span style="font-weight: 800; letter-spacing: 1.5px;">LUMINA</span>
         </a>
 
         <!-- Mobile Search Icon Button (Widoczna TYLKO na urządzeniach mobilnych) -->
         <button type="button" class="nav-circle-btn mobile-nav-search-btn" id="mobileNavSearchBtn" onclick="toggleMobileNavbarSearch()" data-i18n-title="nav.searchTitle" title="Szukaj na portalu LUMINA" aria-label="Szukaj">
-            <i class="fa-solid fa-magnifying-glass"></i>
+            <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
         </button>
 
         <!-- Belka Wyszukiwarki w Nawigacji Głównej LUMINA -->
         <div class="nav-search-bar-wrap" id="navSearchWrapper">
             <div class="universal-search-container" id="universalSearchBox" onclick="event.stopPropagation()">
                 <div class="search-input-wrapper">
-                    <i class="fa-solid fa-magnifying-glass search-icon" style="color: #c084fc; font-size: 0.9rem; margin-right: 8px;"></i>
+                    <svg class="cc-top-ico search-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
                     <input type="text" id="omniSearchInput" class="omni-search-input" data-i18n-placeholder="search_placeholder" placeholder="Szukaj osób, miast, powołań..." oninput="handleOmniSearchInput(this.value)" onkeydown="if(event.key==='Enter') executeOmniSearch()" autocomplete="off">
                     <button type="button" class="btn-omni-close" id="omniClearBtn" onclick="clearOmniSearch(event)" title="Wyczyść" style="background:transparent; border:none; color:#94a3b8; font-size:0.95rem; cursor:pointer; padding:4px 6px; display:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#94a3b8'">
-                        <i class="fa-solid fa-xmark"></i>
+                        <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
                     </button>
                     <button type="button" class="btn-omni-action" onclick="executeOmniSearch()" title="Szukaj">
-                        <i class="fa-solid fa-arrow-right"></i>
+                        <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
                     </button>
                     <button type="button" class="btn-mobile-search-dismiss" onclick="closeMobileNavbarSearch()" title="Zamknij wyszukiwarkę" aria-label="Zamknij">
-                        <i class="fa-solid fa-xmark"></i>
+                        <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
                     </button>
                 </div>
                 <!-- Dynamic Live Results Dropdown -->
@@ -5045,15 +5071,15 @@ html body .lumina-mobile-auth-bar .mobile-auth-btn-login{color:#ff7a00!important
             <!-- Public navigation must remain usable before auth restores or when signed out. -->
             <div class="lumina-guest-only" id="luminaGuestNav" style="align-items:center; gap:8px;">
                 <a class="nav-menu-btn" href="/tablica" aria-label="Otwórz Tablicę LUMINA" title="Tablica LUMINA" style="min-height:44px;">
-                    <i class="fa-solid fa-table-cells" aria-hidden="true"></i>
+                    <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg>
                     <span class="nav-btn-text">Tablica</span>
                 </a>
                 <a class="nav-menu-btn" id="authCtaBtn" href="/lumina-login" aria-label="Zaloguj się do LUMINA" title="Zaloguj się do LUMINA" style="min-height:44px;">
-                    <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
+                    <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg>
                     <span class="nav-btn-text">Zaloguj</span>
                 </a>
                 <a class="nav-menu-btn" id="registerCtaBtn" href="/lumina-login" onclick="if(window.openAuth){event.preventDefault();openAuth('register');}" aria-label="Załóż profil w LUMINA" title="Załóż profil w LUMINA" style="min-height:44px;background:#FF7A00;color:#111111;font-weight:800;border-radius:999px;">
-                    <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+                    <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M18 8v6M15 11h6"/></svg>
                     <span class="nav-btn-text">Załóż profil</span>
                 </a>
             </div>
@@ -5088,7 +5114,7 @@ html body .lumina-mobile-auth-bar .mobile-auth-btn-login{color:#ff7a00!important
                         <span class="cc-auth-online-dot"></span>
                     </div>
                     <span class="user-nav-name cc-auth-user-name" id="userNavName"></span>
-                    <i class="fa-solid fa-chevron-down cc-auth-user-chevron"></i>
+                    <svg class="cc-top-ico cc-auth-user-chevron" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
                 </div>
             </div>
         </div>
