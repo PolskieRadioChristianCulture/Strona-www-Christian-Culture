@@ -16693,6 +16693,117 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1!important;z-inde
   },6000);
 })();
 </script>
+<style id="cc-hero-crossfade-1928">
+/* LUMINA 31.12.2026 19:28 — Czarek: karta Witaj na bannerze mniejsza;
+   rotacja zdjęć ma się przenikać płynnie, bez przerywania i białej ściany.
+   Przyczyna białej ściany: v2 jednocześnie gasiła starą warstwę (1->0)
+   i rozjaśniała nową (0->1), więc w połowie przejścia łączne krycie
+   spadało do ok. 75% i prześwitywało białe tło hero; nowa grafika
+   mogła też nie być jeszcze zdekodowana. Naprawa v3: stara grafika
+   zostaje w pełni kryjąca pod spodem, tylko nowa rozjaśnia się na wierzchu
+   i dopiero po zakończeniu przejścia stara znika bez animacji. */
+html body .hero-content #luminaMemberWelcome.lumina-member-welcome{max-width:430px!important;margin:14px 0 0!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{width:100%!important;max-width:430px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;gap:10px!important;padding:10px 48px 10px 14px!important;border-radius:14px!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-copy{min-width:0!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-copy strong{display:block!important;font-size:.95rem!important;line-height:1.25!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-copy p{margin:2px 0 0!important;font-size:.82rem!important;line-height:1.35!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-action{min-height:40px!important;padding:0 14px!important;font-size:.85rem!important;white-space:nowrap!important;border-radius:10px!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-close{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;right:2px!important;top:50%!important;transform:translateY(-50%)!important}
+@media(max-width:700px){
+ html body .hero-content #luminaMemberWelcome.lumina-member-welcome{max-width:min(320px,92vw)!important;margin-top:12px!important}
+ html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{max-width:min(320px,92vw)!important;padding:9px 46px 9px 12px!important}
+}
+/* Rotacja v3 — neutralizuje klasy v2 (cc-hero-rot-on), własne warstwy: */
+html body .hero-bg img.cc-hero-rot-img,
+html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:0!important;z-index:1!important;transition:none!important;will-change:opacity;transform:translateZ(0)}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-base{opacity:1!important;z-index:1!important;transition:none!important}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade{opacity:0!important;z-index:2!important;transition:opacity 1.6s ease-in-out!important}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade.cc-hero-v3-in{opacity:1!important;z-index:2!important}
+@media(prefers-reduced-motion:reduce){
+ html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade{transition:none!important}
+}
+</style>
+<script id="cc-hero-crossfade-1928-js">
+(function(){
+  var SRC=[
+    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
+    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
+  ];
+  var base=document.getElementById('heroBgImg');
+  if(!base||base.dataset.ccHeroV3==='1')return;
+  base.dataset.ccHeroV3='1';
+  var bg=base.parentNode,section=document.getElementById('heroHeader');
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  /* Użyj warstw utworzonych przez v2; brakujące dołóż, duble usuń. */
+  var bySrc={},layers=[];
+  Array.prototype.forEach.call(bg.querySelectorAll('img.cc-hero-rot-img'),function(img){
+    var key=(img.getAttribute('src')||'').split('?')[0];
+    if(bySrc[key]&&img!==base){img.remove();return;}
+    bySrc[key]=img;
+  });
+  SRC.forEach(function(src,i){
+    var key=src.split('?')[0],img=bySrc[key];
+    if(!img){
+      img=document.createElement('img');
+      img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+      img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
+      img.src=src;bg.appendChild(img);
+    }
+    img.classList.remove('cc-hero-rot-on','cc-hero-v3-fade','cc-hero-v3-in','cc-hero-v3-base');
+    layers[i]=img;
+  });
+  var idx=0,decoded=[],busy=false;
+  layers[0].classList.add('cc-hero-v3-base');
+  if(section)section.dataset.ccHeroIdx='0';
+  /* Wczytaj i zdekoduj wszystkie grafiki z wyprzedzeniem. */
+  layers.forEach(function(img,i){
+    decoded[i]=false;
+    function ok(){decoded[i]=true;}
+    if(img.complete&&img.naturalWidth>0){
+      if(img.decode)img.decode().then(ok).catch(ok);else ok();
+    }else{
+      img.addEventListener('load',function(){
+        if(img.decode)img.decode().then(ok).catch(ok);else ok();
+      },{once:true});
+      img.addEventListener('error',function(){decoded[i]=false;},{once:true});
+    }
+  });
+  function schedule(ms){setTimeout(step,ms);}
+  function step(){
+    if(busy){schedule(700);return;}
+    var next=(idx+1)%SRC.length;
+    /* Następna grafika musi być wczytana i zdekodowana PRZED przejściem;
+       inaczej czekamy, obecna zostaje w pełni widoczna — bez białej ściany. */
+    if(!decoded[next]){schedule(700);return;}
+    busy=true;
+    var cur=layers[idx],nxt=layers[next];
+    if(mq.matches){
+      nxt.classList.add('cc-hero-v3-base');
+      cur.classList.remove('cc-hero-v3-base');
+      idx=next;busy=false;
+      if(section)section.dataset.ccHeroIdx=String(idx);
+      schedule(6000);return;
+    }
+    nxt.classList.add('cc-hero-v3-fade');
+    void nxt.offsetWidth; /* reflow: start przejścia od opacity 0 */
+    nxt.classList.add('cc-hero-v3-in');
+    setTimeout(function(){
+      nxt.classList.remove('cc-hero-v3-fade','cc-hero-v3-in');
+      nxt.classList.add('cc-hero-v3-base');
+      cur.classList.remove('cc-hero-v3-base');
+      idx=next;busy=false;
+      if(section)section.dataset.ccHeroIdx=String(idx);
+      schedule(6000);
+    },1650);
+  }
+  schedule(6000);
+})();
+</script>
 </body>
 </html>
 
