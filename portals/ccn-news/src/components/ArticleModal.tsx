@@ -458,12 +458,56 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
                 return <h2 key={index} className="font-serif font-bold text-xl pt-4">{paragraph}</h2>;
               }
               const isInterviewSpeaker = article.isInterview === true && paragraph.startsWith('CCN News:');
+              const urlRegex = /(https?:\/\/[^\s)>,;]+)/g;
+              const labelForUrl = (rawUrl: string): string => {
+                if (rawUrl.includes('5GTb5i3x-PI')) return 'Oglądaj życzenia 4K';
+                if (/youtu\.be|youtube\.com/i.test(rawUrl)) return 'Oglądaj teraz';
+                if (/\/ankieta\b/i.test(rawUrl)) return 'Zagłosuj w ankiecie';
+                if (/\/biblia-christian-culture/i.test(rawUrl)) return 'Czytaj Biblię CC';
+                if (/\/biblia-audio/i.test(rawUrl)) return 'Posłuchaj Biblii Audio';
+                if (/\/mojabiblia/i.test(rawUrl)) return 'Otwórz MojaBiblia';
+                if (/\/akademia/i.test(rawUrl)) return 'Przejdź do Akademii';
+                if (/\/organizer/i.test(rawUrl)) return 'Pobierz organizer';
+                if (/\/inne-swiaty/i.test(rawUrl)) return 'Zobacz serię';
+                if (/\/wincenty-sieja/i.test(rawUrl)) return 'Zobacz zapowiedź';
+                if (/\/(wspieramto|wspieraj|fundacja)\b|patronite\.pl|zrzutka\.pl/i.test(rawUrl)) return 'Wspieraj misję';
+                if (/\/wspolpraca/i.test(rawUrl)) return 'Dołącz do misji';
+                if (/\/sklep|myspreadshop\.pl/i.test(rawUrl)) return 'Zobacz w sklepie';
+                if (/^https?:\/\/polskieradio\.cc\/?$/i.test(rawUrl)) return 'Posłuchaj radia';
+                if (/\/news\//i.test(rawUrl)) return 'Czytaj więcej';
+                return 'Zobacz teraz';
+              };
+              const normalizedParagraph = paragraph.replace(/\s*\(\s*(https?:\/\/[^\s)]+)\s*\)/g, ' $1');
+              const parts = normalizedParagraph.split(urlRegex);
+              const hasUrls = parts.length > 1;
               return (
-                <p 
-                  key={index} 
+                <p
+                  key={index}
                   className={`leading-relaxed ${isInterviewSpeaker ? 'font-medium bg-zinc-50 p-3 rounded-lg border-l-2 border-[#bb142e]' : ''}`}
                 >
-                  {paragraph}
+                  {hasUrls
+                    ? parts.map((part, i) => {
+                        if (/^https?:\/\//.test(part)) {
+                          const cleanUrl = part.replace(/[.,;:!?]+$/, '');
+                          const trailing = part.slice(cleanUrl.length);
+                          return (
+                            <React.Fragment key={i}>
+                              <a
+                                href={cleanUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-1.5 my-1 mx-0.5 rounded-full bg-[#FF7A00] hover:bg-[#FF8C33] active:bg-[#E06B00] text-white font-bold text-sm no-underline shadow-xs transition align-middle"
+                              >
+                                <span>{labelForUrl(cleanUrl)}</span>
+                                <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                              </a>
+                              {trailing}
+                            </React.Fragment>
+                          );
+                        }
+                        return <React.Fragment key={i}>{part}</React.Fragment>;
+                      })
+                    : paragraph}
                 </p>
               );
             })}
