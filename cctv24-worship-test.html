@@ -1975,144 +1975,286 @@ body.za-polske-wallpaper #livePrayerOverlay { position: fixed !important; bottom
 <meta name="twitter:image" content="https://polskieradio.cc/images/stopka-christian-culture.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BroadcastService","name":"INSTRUMENTAL WORSHIP - Radio Christian Culture","description":"INSTRUMENTAL WORSHIP - Radio Christian Culture — całodobowy kanał nadawczy Christian Culture.","url":"https://polskieradio.cc/cctv24-worship","inLanguage":"pl","broadcastDisplayName":"INSTRUMENTAL WORSHIP - Radio Christian Culture","broadcaster":{"@type":"Organization","name":"Christian Culture","url":"https://polskieradio.cc/"},"image":"https://polskieradio.cc/images/stopka-christian-culture.jpg"},{"@type":"WebPage","name":"INSTRUMENTAL WORSHIP - Radio Christian Culture","description":"INSTRUMENTAL WORSHIP - Radio Christian Culture — całodobowy kanał nadawczy Christian Culture.","url":"https://polskieradio.cc/cctv24-worship","inLanguage":"pl","isPartOf":{"@type":"WebSite","name":"Christian Culture — PolskieRadio.cc","url":"https://polskieradio.cc/"}}]}</script>
 
-<style id="cc-ultra-premium-2027-layer">
+<style id="cc-ultra-2027-tv">
   :root {
-    --cc-gold: #C4A35A;
-    --cc-gold-soft: rgba(196, 163, 90, 0.34);
-    --cc-gold-glow: rgba(196, 163, 90, 0.16);
-    --cc-orange: #FF7A00;
-    --cc-orange-hover: #FF8C33;
-    --cc-glass: rgba(10, 12, 16, 0.72);
-    --cc-glass-strong: rgba(8, 10, 14, 0.86);
+    --cc27-gold: #C4A35A;
+    --cc27-gold-line: rgba(196, 163, 90, 0.42);
+    --cc27-gold-soft: rgba(196, 163, 90, 0.16);
+    --cc27-orange: #FF7A00;
+    --cc27-orange-hover: #FF8C33;
+    --cc27-glass: rgba(6, 8, 13, 0.78);
+    --cc27-glass-deep: rgba(5, 7, 11, 0.90);
+    --cc27-text: #F7F5F0;
+    --cc27-muted: #CBD2DC;
+    --cc27-red: #E11D48;
   }
 
-  /* Preview Switcher Pill (only on /test pages) */
+  /* ===== 1. CINEMA SPLASH (#startOverlay) — Apple TV+ / Netflix Live Premiere ===== */
+  html.cc-ultra-2027 #startOverlay {
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 45%, rgba(196, 163, 90, 0.16) 0%, rgba(10, 12, 18, 0.82) 55%, rgba(3, 4, 7, 0.96) 100%) !important;
+    backdrop-filter: blur(10px) saturate(125%) !important;
+    -webkit-backdrop-filter: blur(10px) saturate(125%) !important;
+  }
+  html.cc-ultra-2027 #startOverlay button {
+    background: linear-gradient(135deg, #FF7A00 0%, #E06300 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 190, 120, 0.55) !important;
+    box-shadow: 0 14px 40px rgba(255, 122, 0, 0.42), inset 0 1px 0 rgba(255,255,255,0.28) !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.10em !important;
+    border-radius: 999px !important;
+    padding: 16px 34px !important;
+    transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease !important;
+  }
+  html.cc-ultra-2027 #startOverlay button:hover {
+    background: linear-gradient(135deg, #FF8C33 0%, #FF7A00 100%) !important;
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: 0 20px 52px rgba(255, 122, 0, 0.52) !important;
+  }
+
+  /* ===== 2. SLEEK UNIFIED BROADCAST TOP BAR ===== */
+  html.cc-ultra-2027 .emission-grid {
+    background: linear-gradient(180deg, rgba(4, 6, 10, 0.88) 0%, rgba(4, 6, 10, 0.45) 70%, rgba(4, 6, 10, 0) 100%) !important;
+    padding: 14px 24px 22px !important;
+    border-bottom: none !important;
+  }
+  html.cc-ultra-2027 .header-brand {
+    color: var(--cc27-text) !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.85) !important;
+  }
+  html.cc-ultra-2027 .tv-station-id {
+    color: rgba(247, 245, 240, 0.90) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.14em !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85) !important;
+  }
+  html.cc-ultra-2027 .live-badge {
+    background: linear-gradient(135deg, #E11D48 0%, #BE123C 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius: 6px !important;
+    padding: 6px 12px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.10em !important;
+    box-shadow: 0 0 22px rgba(225, 29, 72, 0.50) !important;
+  }
+
+  /* ===== 3. CRISP OBSIDIAN-GOLD GLASS CARDS (NO MUDDY BROWN!) ===== */
+  html.cc-ultra-2027 .live-window-card,
+  html.cc-ultra-2027 .schedule-widget,
+  html.cc-ultra-2027 .left-panel-standard-widget,
+  html.cc-ultra-2027 .card-clock-widget,
+  html.cc-ultra-2027 .weather-widget,
+  html.cc-ultra-2027 .sms-widget,
+  html.cc-ultra-2027 .cta-widget,
+  html.cc-ultra-2027 [class*="reflection-card"],
+  html.cc-ultra-2027 [class*="devotional-card"],
+  html.cc-ultra-2027 [class*="daily-card"],
+  html.cc-ultra-2027 [class*="inspiration-card"] {
+    background: linear-gradient(155deg, rgba(10, 13, 20, 0.84) 0%, rgba(5, 7, 12, 0.90) 100%) !important;
+    backdrop-filter: blur(22px) saturate(145%) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(145%) !important;
+    border: 1px solid var(--cc27-gold-line) !important;
+    border-radius: 14px !important;
+    box-shadow:
+      0 20px 50px rgba(0, 0, 0, 0.55),
+      inset 0 1px 0 rgba(255, 255, 255, 0.10) !important;
+    color: var(--cc27-text) !important;
+  }
+  html.cc-ultra-2027 .widget-title,
+  html.cc-ultra-2027 .schedule-widget .widget-title {
+    color: #E2C57E !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.12em !important;
+    border-bottom: 1px solid rgba(196, 163, 90, 0.22) !important;
+    padding-bottom: 6px !important;
+    margin-bottom: 8px !important;
+  }
+  html.cc-ultra-2027 .schedule-time {
+    background: var(--cc27-orange) !important;
+    color: #ffffff !important;
+    border-radius: 6px !important;
+    padding: 3px 9px !important;
+    font-weight: 800 !important;
+    box-shadow: 0 4px 14px rgba(255, 122, 0, 0.35) !important;
+  }
+  html.cc-ultra-2027 .schedule-name {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+  }
+
+  /* ===== 4. CLOCK CAPSULE — NEVER OVERFLOW, SHARP TABULAR DIGITS ===== */
+  html.cc-ultra-2027 #cardClockWidget,
+  html.cc-ultra-2027 .card-clock-widget {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 14px !important;
+    padding: 10px 18px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+  html.cc-ultra-2027 .card-clock-time {
+    font-variant-numeric: tabular-nums !important;
+    color: #FFFFFF !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65) !important;
+  }
+  html.cc-ultra-2027 .card-clock-time .sec {
+    color: #FF8C33 !important;
+    font-size: 16px !important;
+    font-weight: 800 !important;
+  }
+  html.cc-ultra-2027 .card-clock-date {
+    color: #E2C57E !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    line-height: 1.25 !important;
+  }
+
+  /* ===== 5. HELPLINE PILL — 100% READABLE ON ANY BRIGHT BACKGROUND ===== */
+  html.cc-ultra-2027 .helpline-header-widget,
+  html.cc-ultra-2027 [class*="helpline"] {
+    background: rgba(6, 8, 13, 0.86) !important;
+    backdrop-filter: blur(18px) !important;
+    -webkit-backdrop-filter: blur(18px) !important;
+    border: 1px solid rgba(196, 163, 90, 0.48) !important;
+    border-radius: 12px !important;
+    padding: 8px 14px !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55) !important;
+    color: #ffffff !important;
+  }
+  html.cc-ultra-2027 .helpline-header-title {
+    color: #E2C57E !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.06em !important;
+  }
+  html.cc-ultra-2027 .helpline-header-number {
+    color: #FFFFFF !important;
+    font-weight: 800 !important;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7) !important;
+  }
+
+  /* ===== 6. LOWER-THIRD RDS TICKER — RAZOR-SHARP 2027 BROADCAST CONTRAST ===== */
+  html.cc-ultra-2027 .rds-bar,
+  html.cc-ultra-2027 #rdsWrap,
+  html.cc-ultra-2027 .news-marquee-bar,
+  html.cc-ultra-2027 .marquee-wrapper,
+  html.cc-ultra-2027 [class*="rds-bar"],
+  html.cc-ultra-2027 [class*="news-ticker"],
+  html.cc-ultra-2027 footer.broadcast-ticker {
+    background: linear-gradient(90deg, rgba(6, 8, 13, 0.94) 0%, rgba(12, 16, 24, 0.92) 50%, rgba(6, 8, 13, 0.94) 100%) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-top: 1px solid var(--cc27-gold-line) !important;
+    color: #FFFFFF !important;
+  }
+  html.cc-ultra-2027 #rdsWrap {
+    max-width: none !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+    border-top: 1px solid rgba(196, 163, 90, 0.35) !important;
+    border-bottom: 1px solid rgba(196, 163, 90, 0.35) !important;
+  }
+  html.cc-ultra-2027 [class*="rds"] a,
+  html.cc-ultra-2027 [class*="rds"] span,
+  html.cc-ultra-2027 #newsMarqueeText,
+  html.cc-ultra-2027 .news-marquee-text {
+    color: #F7F5F0 !important;
+    text-shadow: none !important;
+  }
+
+  /* ===== 7. CLEAN CINEMA FRAME & LESS CLUTTER ===== */
+  html.cc-ultra-2027 .vignette-overlay {
+    background: radial-gradient(ellipse 90% 85% at 50% 48%, rgba(0,0,0,0) 48%, rgba(2,4,8,0.68) 100%) !important;
+  }
+
+  /* ===== 8. STABLE FLOATING PREVIEW SWITCHER (bottom-right? no, sleek tiny top-center!) ===== */
   #ccTest2027Bar {
     position: fixed;
-    top: 12px;
-    left: 12px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
     z-index: 2147483000;
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    padding: 5px 6px 5px 12px;
+    gap: 6px;
+    padding: 4px 5px 4px 12px;
     border-radius: 999px;
-    background: rgba(8, 10, 14, 0.88);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(196, 163, 90, 0.55);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
-    color: #f8f5ec;
-    font: 700 11px/1 'Inter', system-ui, -apple-system, sans-serif;
-    letter-spacing: 0.08em;
+    background: rgba(5, 7, 11, 0.90);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(196, 163, 90, 0.58);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    color: #F7F5F0;
+    font: 700 10px/1 'Inter', system-ui, sans-serif;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
   }
   #ccTest2027Bar .cc-test-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #FF7A00;
-    box-shadow: 0 0 10px rgba(255, 122, 0, 0.9);
-    flex-shrink: 0;
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #FF7A00; box-shadow: 0 0 10px rgba(255,122,0,0.9);
   }
   #ccTest2027Bar button {
-    min-height: 32px;
-    padding: 0 12px;
+    min-height: 28px;
+    padding: 0 11px;
     border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    background: rgba(255, 255, 255, 0.08);
-    color: #f8f5ec;
-    font: 700 11px/1 'Inter', system-ui, sans-serif;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(255,255,255,0.08);
+    color: #F7F5F0;
+    font: 700 10px/1 'Inter', system-ui, sans-serif;
     cursor: pointer;
-    transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
   }
   #ccTest2027Bar button[aria-pressed="true"] {
-    background: #FF7A00;
-    border-color: #FF7A00;
-    color: #fff;
-  }
-  #ccTest2027Bar button:hover {
-    background: #FF8C33;
-    border-color: #FF8C33;
-    color: #fff;
+    background: #FF7A00; border-color: #FF7A00; color: #fff;
   }
   #ccTest2027Bar .cc-test-close {
-    width: 32px;
-    padding: 0;
-    font-size: 16px;
+    width: 28px; padding: 0; font-size: 14px;
   }
 
-  /* ULTRA PREMIUM 2027 VISUAL ENHANCEMENT (toggled via html.cc-ultra-2027) */
-  html.cc-ultra-2027 body {
-    background-image:
-      radial-gradient(ellipse 80% 55% at 50% -10%, rgba(196, 163, 90, 0.14), transparent 60%),
-      radial-gradient(ellipse 65% 45% at 15% 100%, rgba(255, 122, 0, 0.08), transparent 60%);
-  }
-  html.cc-ultra-2027 header,
-  html.cc-ultra-2027 .topbar,
-  html.cc-ultra-2027 .glass-panel,
-  html.cc-ultra-2027 .ticker-bar,
-  html.cc-ultra-2027 .rds-bar,
-  html.cc-ultra-2027 .marquee-container,
-  html.cc-ultra-2027 .news-ticker,
-  html.cc-ultra-2027 .control-bar,
-  html.cc-ultra-2027 .player-controls,
-  html.cc-ultra-2027 .chat-panel,
-  html.cc-ultra-2027 .side-panel {
-    backdrop-filter: blur(18px) saturate(135%) !important;
-    -webkit-backdrop-filter: blur(18px) saturate(135%) !important;
-    border-color: rgba(196, 163, 90, 0.36) !important;
-    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
-  }
-  html.cc-ultra-2027 .video-wrap,
-  html.cc-ultra-2027 .video-frame,
-  html.cc-ultra-2027 .stage-wrap,
-  html.cc-ultra-2027 .player-shell {
-    border-color: rgba(196, 163, 90, 0.42) !important;
-    box-shadow:
-      0 24px 68px rgba(0, 0, 0, 0.62),
-      0 0 0 1px rgba(196, 163, 90, 0.22),
-      0 0 56px rgba(196, 163, 90, 0.09) !important;
-  }
-  html.cc-ultra-2027 a.cta,
-  html.cc-ultra-2027 button.cta,
-  html.cc-ultra-2027 .btn-primary,
-  html.cc-ultra-2027 .btn-play,
-  html.cc-ultra-2027 .play-btn {
-    background: linear-gradient(135deg, #FF7A00 0%, #E86800 100%) !important;
-    border-color: rgba(255, 164, 80, 0.55) !important;
-    color: #fff !important;
-    box-shadow: 0 8px 24px rgba(255, 122, 0, 0.32) !important;
-  }
-  html.cc-ultra-2027 a.cta:hover,
-  html.cc-ultra-2027 button.cta:hover,
-  html.cc-ultra-2027 .btn-primary:hover,
-  html.cc-ultra-2027 .btn-play:hover,
-  html.cc-ultra-2027 .play-btn:hover {
-    background: linear-gradient(135deg, #FF8C33 0%, #FF7A00 100%) !important;
-    transform: translateY(-1px);
-  }
-  html.cc-ultra-2027 button,
-  html.cc-ultra-2027 [role="button"] {
-    min-height: 40px;
-  }
-  html.cc-ultra-2027 h1,
-  html.cc-ultra-2027 h2,
-  html.cc-ultra-2027 .channel-title,
-  html.cc-ultra-2027 .station-title {
-    letter-spacing: 0.015em;
-    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
-  }
-  html.cc-ultra-2027 ::selection {
-    background: rgba(196, 163, 90, 0.42);
-    color: #fff;
+  /* ===== 9. CHANNEL-SPECIFIC LAYOUT POLISH ===== */
+  /* Fix left panel slightly more compact on CCTV24 so presenter's face is unobstructed */
+  html.cc-ultra-2027 .left-panel {
+    transform: scale(0.92);
+    transform-origin: top left;
   }
   @media (prefers-reduced-motion: reduce) {
-    html.cc-ultra-2027 *,
-    #ccTest2027Bar * {
-      transition: none !important;
-      animation: none !important;
+    html.cc-ultra-2027 *, #ccTest2027Bar * {
+      transition: none !important; animation: none !important;
     }
+  }
+</style>
+
+<style id="cc-ultra-2027-worship-fix">
+  html.cc-ultra-2027 #cardClockWidget {
+    margin-top: 8px !important;
+  }
+  html.cc-ultra-2027 #rdsWrap {
+    position: fixed !important;
+    top: 48px !important;
+    left: 20px !important;
+    right: 20px !important;
+    bottom: auto !important;
+    width: auto !important;
+    padding: 6px 16px !important;
+    border-radius: 999px !important;
+    border: 1px solid rgba(196, 163, 90, 0.42) !important;
+    text-align: center !important;
+  }
+  html.cc-ultra-2027 .right-panel .live-window-card,
+  html.cc-ultra-2027 [id*="daily"] .live-window-card,
+  html.cc-ultra-2027 .reflection-widget {
+    min-height: 0 !important;
+    height: auto !important;
+    padding-bottom: 18px !important;
   }
 </style>
 
@@ -4368,10 +4510,10 @@ if(typeof initStream === 'function') initStream();
 
 <div id="ccTest2027Bar" role="region" aria-label="Podgląd testowy Ultra Premium 2027">
   <span class="cc-test-dot" aria-hidden="true"></span>
-  <span>Podgląd testowy</span>
+  <span>Podgląd</span>
   <button type="button" id="ccBtnUltraOn" aria-pressed="true">2027</button>
   <button type="button" id="ccBtnUltraOff" aria-pressed="false">Klasyk</button>
-  <button type="button" class="cc-test-close" id="ccBtnUltraClose" aria-label="Ukryj pasek testowy">×</button>
+  <button type="button" class="cc-test-close" id="ccBtnUltraClose" aria-label="Ukryj pasek">×</button>
 </div>
 <script>
 (() => {
@@ -4389,6 +4531,19 @@ if(typeof initStream === 'function') initStream();
   if (bOn) bOn.addEventListener('click', () => setMode(true));
   if (bOff) bOff.addEventListener('click', () => setMode(false));
   if (bClose && bar) bClose.addEventListener('click', () => { bar.style.display = 'none'; });
+
+  // Clean stale "DZIEŃ 1 | MISJA BOŻE WAKACJE" / duplicate "DZIEŃ 1 |" pills when in 2027 mode
+  function hideStaleBadges() {
+    document.querySelectorAll('span, div, button').forEach((el) => {
+      if (el.children.length > 0) return;
+      const txt = (el.textContent || '').trim();
+      if (/^DZIEŃ 1s*|s*(MISJA BOŻE WAKACJE|Z BIBLIĄ ZA PAN BRAT)/i.test(txt)) {
+        el.style.display = 'none';
+      }
+    });
+  }
+  setTimeout(hideStaleBadges, 600);
+  setTimeout(hideStaleBadges, 2000);
 })();
 </script>
 
