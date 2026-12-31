@@ -16592,6 +16592,30 @@ html body .hero-bg img.cc-hero-rot-img{position:absolute!important;top:0!importa
  html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;right:0!important;left:auto!important;width:100%!important;height:auto!important;max-width:100%!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right bottom!important}
 }
 </style>
+<style id="cc-witaj-na-hero-1821">
+/* LUMINA 31.12.2026 18:21 — Czarek: karta Witaj NA grafice hero,
+   po lewej, zaraz pod linią Głębokie rozmowy / Świadectwa / Modlitwa / Małżeństwo,
+   nie pod hero. Twarze po prawej nieucięte i niezasłonięte. */
+html body .hero-content #luminaMemberWelcome.lumina-member-welcome{position:relative!important;z-index:9!important;clear:none!important;width:100%!important;max-width:560px!important;margin:18px 0 0!important;padding:0!important;transform:none!important;text-align:left!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{width:100%!important;max-width:560px!important;margin:0!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-close{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}
+@media(max-width:700px){
+ html body .hero-content #luminaMemberWelcome.lumina-member-welcome{max-width:min(340px,92vw)!important;margin-top:16px!important}
+ html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{max-width:min(340px,92vw)!important}
+}
+</style>
+<script id="cc-witaj-na-hero-1821-js">
+(function(){
+  function place(){
+    var welcome=document.getElementById('luminaMemberWelcome');
+    var subtitle=document.querySelector('.hero-content .hero-subtitle');
+    if(!welcome||!subtitle)return;
+    if(welcome.previousElementSibling!==subtitle)subtitle.after(welcome);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',place);else place();
+  setTimeout(place,300);setTimeout(place,1200);
+})();
+</script>
 </body>
 </html>
 
