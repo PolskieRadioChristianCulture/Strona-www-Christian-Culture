@@ -16096,9 +16096,11 @@ html[data-lumina-theme="light"] .auth-brand-title, body.theme-lumina-light .auth
 .scripture-strip { padding-right: 84px; padding-left: 84px; }
 @media (max-width: 900px) { .scripture-strip { padding-right: 72px; padding-left: 16px; } }
 </style>
-<!-- LUMINA prawy panel TEST 31.12.2026. Domyślnie WYŁĄCZONY.
-Włączenie testu: ?prawy-panel=1  Wyłączenie: ?prawy-panel=0
-Rollback: usunąć ten jeden blok albo revert jednego PR. Bez flagi zero zmian wizualnych.
+<!-- LUMINA panele krawędziowe 31.12.2026 23:49 CET. Domyślnie WŁĄCZONE
+na zwykłym adresie (decyzja Czarka). Wyłączenie/rollback: ?prawy-panel=0
+(zapisuje się w przeglądarce), ponowne włączenie: ?prawy-panel=1.
+Rollback kodu: revert jednego PR. Motyw i „Do góry” tylko w prawym panelu,
+bez dubli funkcji między panelami.
 Bramka czatu czerwona: brak obietnic dostępności, moderacji, szyfrowania i liczby użytkowników. -->
 <style id="lumina-right-panel-test-style">
 :root{--cc-black:#0a0a0a;--cc-white:#ffffff;--cc-orange:#ff7a00;--cc-panel-w:min(340px,88vw)}
@@ -16156,9 +16158,9 @@ body.cc-right-panel-test #cc-mobile-edge-dialog [data-cc-edge-action="theme"]{di
 var params=new URLSearchParams(location.search),flag=params.get("prawy-panel");
 try{
  if(flag==="1")localStorage.setItem("ccRightPanelTest","1");
- if(flag==="0")localStorage.removeItem("ccRightPanelTest");
- if(localStorage.getItem("ccRightPanelTest")!=="1")return;
-}catch(e){if(flag!=="1")return;}
+ if(flag==="0")localStorage.setItem("ccRightPanelTest","0");
+ if(localStorage.getItem("ccRightPanelTest")==="0")return;
+}catch(e){if(flag==="0")return;}
 document.body.classList.add("cc-right-panel-test");
 var wrap=document.createElement("div");wrap.id="ccRightPanelTestRoot";
 wrap.innerHTML=`
@@ -16278,7 +16280,7 @@ wrap.querySelector("#ccPlay").addEventListener("click",function(){
   window.LuminaMiniPlayer.toggle();say("Odtwarzacz LUMINA przełączony.");
  }else{var b=document.getElementById("lmpBtnPlay");if(b)b.click();else say("Odtwarzacz ładuje się na dole strony.");}});
 window.ccRightPanelTest={open:open,close:close,disable:function(){
- try{localStorage.removeItem("ccRightPanelTest");}catch(e){}
+ try{localStorage.setItem("ccRightPanelTest","0");}catch(e){}
  location.href=location.pathname+"?prawy-panel=0";}};
 })();
 </script>
