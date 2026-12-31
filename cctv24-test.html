@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#06070A">
+  <title>Dobrze, że jesteś TV — CCTV24 (Wersja 2027)</title>
+  <meta name="description" content="Dobrze, że jesteś TV — całodobowa telewizja Christian Culture 24. Muzyka uwielbienia, Słowo Boże z Biblii Christian Culture, program dnia i pogoda na żywo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #06070A;
+      --surface: rgba(8, 10, 15, 0.78);
+      --surface-strong: rgba(6, 8, 12, 0.90);
+      --line: rgba(255, 255, 255, 0.12);
+      --gold: #C4A35A;
+      --gold-line: rgba(196, 163, 90, 0.36);
+      --ink: #F8F7F4;
+      --muted: #B9C0CC;
+      --orange: #FF7A00;
+      --orange-hover: #FF8C33;
+      --live: #E11D48;
+      --safe-x: clamp(16px, 2.4vw, 36px);
+      --radius: 14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    /* ===== FULL-VIEWPORT TV / DESKTOP STAGE ===== */
+    .tv-shell {
+      position: relative;
+      width: 100%;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto auto;
+      background: #06070A;
+    }
+
+    .tv-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: #06070A;
+    }
+    .tv-backdrop img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+      filter: contrast(1.04) saturate(1.06);
+    }
+    /* Crisp cinema gradients protecting top & bottom text while keeping presenters 100% CLEAR */
+    .tv-backdrop::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg,
+          rgba(5, 7, 11, 0.86) 0%,
+          rgba(5, 7, 11, 0.12) 18%,
+          rgba(5, 7, 11, 0.00) 48%,
+          rgba(5, 7, 11, 0.56) 72%,
+          rgba(5, 7, 11, 0.94) 100%);
+      pointer-events: none;
+    }
+
+    /* ===== TOP BROADCAST BAR ===== */
+    .tv-top {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px var(--safe-x) 14px;
+    }
+    .tv-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      min-width: 0;
+    }
+    .tv-brand img {
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .tv-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .tv-brand-text strong {
+      font-size: clamp(14px, 1.3vw, 18px);
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .tv-brand-text span {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 3px;
+    }
+
+    .tv-top-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: nowrap;
+      flex-shrink: 0;
+    }
+    .tv-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .tv-pill svg { width: 15px; height: 15px; color: var(--gold); flex-shrink: 0; }
+    .tv-live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--live);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      box-shadow: 0 6px 24px rgba(225, 29, 72, 0.45);
+      white-space: nowrap;
+    }
+    .tv-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #fff;
+      animation: pulseLive 1.8s ease-in-out infinite;
+    }
+    @keyframes pulseLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .tv-clock {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--gold-line);
+      white-space: nowrap;
+      align-content: center;
+    }
+    .tv-clock-time { font-size: 16px; font-weight: 800; letter-spacing: 0.02em; line-height: 40px; }
+    .tv-clock-sec { font-size: 12px; font-weight: 700; color: var(--orange); }
+    .tv-clock-date { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; margin-left: 4px; }
+
+    /* ===== OPEN CENTER STAGE (PRESENTERS 100% UNOBSTRUCTED) ===== */
+    .tv-stage-spacer {
+      position: relative;
+      z-index: 5;
+      min-height: 18vh;
+    }
+
+    /* ===== CLEAN LOWER-THIRD BROADCAST DOCK ===== */
+    .tv-dock {
+      position: relative;
+      z-index: 10;
+      display: grid;
+      grid-template-columns: minmax(250px, 1.05fr) minmax(240px, 1fr) minmax(280px, 1.55fr) auto;
+      gap: 14px;
+      padding: 0 var(--safe-x) 14px;
+      align-items: stretch;
+    }
+    .dock-card {
+      background: var(--surface);
+      backdrop-filter: blur(22px) saturate(145%);
+      -webkit-backdrop-filter: blur(22px) saturate(145%);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      min-width: 0;
+      overflow: hidden;
+    }
+    .dock-card.accent-gold { border-color: var(--gold-line); }
+    .dock-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .dock-eyebrow svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+    /* Player Controls Card */
+    .player-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .play-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--orange);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(255, 122, 0, 0.38);
+      transition: background 160ms ease, transform 160ms ease;
+    }
+    .play-btn:hover { background: var(--orange-hover); transform: scale(1.04); }
+    .play-btn:focus-visible, .icon-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+    .play-btn svg { width: 20px; height: 20px; }
+    .player-meta { min-width: 0; flex: 1; }
+    .player-status {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+    }
+    .player-track {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
+    }
+    .volume-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .icon-btn:hover { border-color: var(--gold-line); background: rgba(255, 255, 255, 0.10); }
+    .icon-btn svg { width: 17px; height: 17px; }
+    .vol-slider {
+      flex: 1;
+      accent-color: var(--orange);
+      cursor: pointer;
+      min-width: 60px;
+    }
+
+    /* Program + Weather Card */
+    .prog-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .prog-time {
+      background: var(--orange);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+    .prog-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .weather-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      font-size: 13px;
+    }
+    .weather-left { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+    .weather-left svg { width: 18px; height: 18px; color: var(--gold); flex-shrink: 0; }
+    .weather-temp { font-weight: 800; font-size: 15px; font-variant-numeric: tabular-nums; }
+    .weather-desc { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .weather-city { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; flex-shrink: 0; }
+
+    /* BCC Verse Card */
+    .verse-quote {
+      margin: 0;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(14px, 1.15vw, 17px);
+      line-height: 1.42;
+      color: var(--ink);
+    }
+    .verse-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 11.5px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .verse-meta strong { color: var(--gold); font-weight: 700; }
+
+    /* Compact QR Support Card */
+    .qr-card {
+      flex-direction: row;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+    }
+    .qr-box {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      background: #fff;
+      padding: 4px;
+      flex-shrink: 0;
+    }
+    .qr-box img { width: 100%; height: 100%; display: block; }
+    .qr-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      max-width: 150px;
+    }
+    .qr-info strong { font-size: 11.5px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); }
+    .qr-info a { font-size: 11px; color: var(--ink); text-decoration: none; word-break: break-all; }
+    .qr-info a:hover { color: var(--orange); }
+
+    /* ===== SLIM BOTTOM NEWS TICKER ===== */
+    .tv-ticker {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 40px;
+      padding: 0 var(--safe-x);
+      background: var(--surface-strong);
+      border-top: 1px solid var(--gold-line);
+      overflow: hidden;
+    }
+    .ticker-tag {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #fff;
+      background: var(--orange);
+      padding: 4px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ticker-viewport {
+      position: relative;
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 18px), transparent 100%);
+    }
+    .ticker-track {
+      display: inline-flex;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      animation: tickerScroll 42s linear infinite;
+    }
+    .ticker-track span { padding-right: 64px; }
+    .ticker-viewport:hover .ticker-track { animation-play-state: paused; }
+    @keyframes tickerScroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ===== RESPONSIVE: TABLET & MOBILE ===== */
+    @media (max-width: 1180px) {
+      .tv-dock { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tv-pill-helpline { display: none; }
+    }
+    @media (max-width: 720px) {
+      .tv-backdrop { display: none; }
+      .tv-shell {
+        grid-template-rows: auto auto auto auto;
+        background: #06070A;
+      }
+      .tv-top { flex-wrap: wrap; padding: 12px 14px; }
+      .tv-top-right { width: 100%; justify-content: space-between; }
+      .tv-clock-date { display: none; }
+      .tv-stage-spacer {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        width: 100%;
+        background: url('/CCTV_NOCA.jpg') center 22% / cover no-repeat;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--gold-line);
+      }
+      .tv-dock {
+        grid-template-columns: 1fr;
+        padding: 14px;
+        gap: 12px;
+      }
+      .qr-card { justify-content: flex-start; }
+      .qr-info { max-width: none; }
+      .tv-ticker { padding: 0 14px; }
+      .play-btn { width: 48px; height: 48px; }
+      .icon-btn { width: 44px; height: 44px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tv-live-dot, .ticker-track { animation: none !important; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="tv-shell" id="tvShell">
+    <div class="tv-backdrop" aria-hidden="true">
+      <img src="/CCTV_NOCA.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+    </div>
+
+    <!-- TOP BAR -->
+    <header class="tv-top">
+      <a class="tv-brand" href="https://polskieradio.cc/" aria-label="Christian Culture — Strona główna">
+        <img src="/images/brand/cc-globe-flame-logo.png" alt="Logo Christian Culture" width="38" height="38">
+        <span class="tv-brand-text">
+          <strong>Dobrze, że jesteś TV</strong>
+          <span>Telewizja Christian Culture 24</span>
+        </span>
+      </a>
+      <div class="tv-top-right">
+        <a class="tv-pill tv-pill-helpline" href="tel:+48730958583" aria-label="Infolinia Nadzieja +48 730 958 583" style="text-decoration:none">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Infolinia: +48 730 958 583</span>
+        </a>
+        <div class="tv-clock" aria-live="off">
+          <span class="tv-clock-time" id="clockTime">--:--</span><span class="tv-clock-sec" id="clockSec">--</span>
+          <span class="tv-clock-date" id="clockDate"></span>
+        </div>
+        <span class="tv-live-badge" role="status"><span class="tv-live-dot" aria-hidden="true"></span>Na żywo</span>
+      </div>
+    </header>
+
+    <!-- OPEN CENTER FRAME — PRESENTERS 100% CLEAR -->
+    <div class="tv-stage-spacer" aria-hidden="true"></div>
+
+    <!-- CLEAN BOTTOM BROADCAST DOCK -->
+    <section class="tv-dock" aria-label="Sterowanie i informacje na żywo">
+      <!-- 1. LIVE PLAYER -->
+      <div class="dock-card accent-gold">
+        <span class="dock-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49"/><path d="M7.76 16.24a6 6 0 0 1 0-8.49"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 19.07a10 10 0 0 1 0-14.14"/></svg>
+          <span>Transmisja audio na żywo</span>
+        </span>
+        <div class="player-row">
+          <button type="button" class="play-btn" id="playBtn" aria-label="Odtwarzaj transmisję na żywo">
+            <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          </button>
+          <div class="player-meta">
+            <div class="player-status" id="playerStatus" role="status">Gotowe do odtwarzania</div>
+            <div class="player-track" id="playerTrack">Polskie Radio Christian Culture</div>
+          </div>
+        </div>
+        <div class="volume-row">
+          <button type="button" class="icon-btn" id="muteBtn" aria-label="Wycisz lub włącz dźwięk">
+            <svg id="muteIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          </button>
+          <input type="range" class="vol-slider" id="volSlider" min="0" max="100" value="85" aria-label="Głośność">
+          <button type="button" class="icon-btn" id="fsBtn" aria-label="Pełny ekran">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. PROGRAM DNIA + WEATHER -->
+      <div class="dock-card">
+        <span class="dock-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Program dnia</span>
+        </span>
+        <div class="prog-row">
+          <span class="prog-time" id="progTime">--:--</span>
+          <span class="prog-title" id="progTitle">Audycja na żywo</span>
+        </div>
+        <div class="weather-row">
+          <span class="weather-left">
+            <span id="weatherIcon" aria-hidden="true"></span>
+            <span class="weather-temp" id="weatherTemp">--°C</span>
+            <span class="weather-desc" id="weatherDesc">Ładowanie pogody…</span>
+          </span>
+          <span class="weather-city">Warszawa</span>
+        </div>
+      </div>
+
+      <!-- 3. DAILY VERSE (BIBLIA CHRISTIAN CULTURE) -->
+      <div class="dock-card accent-gold">
+        <span class="dock-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Słowo na dziś</span>
+        </span>
+        <p class="verse-quote" id="verseQuote">„I powiedział siedzący na&nbsp;tronie: Oto czynię wszystko nowe. I&nbsp;mówi: Napisz, ponieważ te słowa są wierne i&nbsp;prawdziwe.”</p>
+        <div class="verse-meta">
+          <strong id="verseRef">Księga Apokalipsy 21,5</strong>
+          <span>Biblia Christian Culture (BCC)</span>
+        </div>
+      </div>
+
+      <!-- 4. COMPACT SUPPORT QR -->
+      <div class="dock-card qr-card">
+        <div class="qr-box">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https://patronite.pl/osobowoscplus" alt="Kod QR — Wesprzyj misję na Patronite" width="68" height="68" loading="lazy">
+        </div>
+        <div class="qr-info">
+          <strong>Wesprzyj misję</strong>
+          <a href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener">patronite.pl/osobowoscplus</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM NEWS TICKER -->
+    <div class="tv-ticker" role="region" aria-label="Pasek informacyjny">
+      <span class="ticker-tag">Na antenie</span>
+      <div class="ticker-viewport">
+        <div class="ticker-track">
+          <span>Dobrze, że jesteś TV — całodobowa telewizja Christian Culture 24 &bull; Codziennie świeże Słowo z Biblii Christian Culture &bull; Infolinia Nadzieja: +48 730 958 583 &bull; Napisz: kontakt@polskieradio.cc &bull; Wesprzyj misję: patronite.pl/osobowoscplus</span>
+          <span aria-hidden="true">Dobrze, że jesteś TV — całodobowa telewizja Christian Culture 24 &bull; Codziennie świeże Słowo z Biblii Christian Culture &bull; Infolinia Nadzieja: +48 730 958 583 &bull; Napisz: kontakt@polskieradio.cc &bull; Wesprzyj misję: patronite.pl/osobowoscplus</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="liveAudio" preload="none" src="https://stream.zeno.fm/vz96pvl3pnktv"></audio>
+
+  <script>
+  (() => {
+    const STREAM_URL = 'https://stream.zeno.fm/vz96pvl3pnktv';
+    const ORPHAN_RE = /^(?:[aiowuz]|do|na|od|po|ze|za|że|by|to|co|ku|we|ni|aż|bo|no|tu|te|ta|ma|mi|ci|się|nie|ale|czy|lub|dla|nad|pod|bez|jak|gdy|kto|ani)$/i;
+    function bindOrphans(s) {
+      const t = String(s || '').split(/ +/);
+      if (t.length < 2) return s;
+      let o = t[0];
+      for (let i = 1; i < t.length; i++) {
+        const p = t[i - 1].replace(/^[„"'(]+|[.,;:!?…"')]+$/g, '');
+        const end = /[.,;:!?…]$/.test(t[i - 1]);
+        o += ((!end && (p.length === 1 || ORPHAN_RE.test(p))) ? '\u00A0' : ' ') + t[i];
+      }
+      return o;
+    }
+
+    // 1. LIVE CLOCK (Europe/Warsaw)
+    const cTime = document.getElementById('clockTime');
+    const cSec = document.getElementById('clockSec');
+    const cDate = document.getElementById('clockDate');
+    function tick() {
+      const now = new Date();
+      try {
+        const parts = new Intl.DateTimeFormat('pl-PL', {
+          timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+        }).formatToParts(now);
+        const h = parts.find(p => p.type === 'hour')?.value || '--';
+        const m = parts.find(p => p.type === 'minute')?.value || '--';
+        const s = parts.find(p => p.type === 'second')?.value || '--';
+        cTime.textContent = `${h}:${m}`;
+        cSec.textContent = s;
+        cDate.textContent = new Intl.DateTimeFormat('pl-PL', {
+          timeZone: 'Europe/Warsaw', weekday: 'short', day: 'numeric', month: 'short'
+        }).format(now).replace('.', '');
+      } catch {}
+    }
+    tick(); setInterval(tick, 1000);
+
+    // 2. REAL SCHEDULE (never empty!)
+    const SCHEDULE = [
+      [0, '00:00', 'Nocne czuwanie z muzyką i Słowem'],
+      [6, '06:00', 'Poranki z Jezusem — start dnia'],
+      [8, '08:00', 'Dobrze, że jesteś — pasmo poranne'],
+      [12, '12:00', 'Słowo na południe i modlitwa'],
+      [15, '15:00', 'Popołudnie z Biblią i muzyką'],
+      [18, '18:00', 'Wieczorne rozważanie i uwielbienie'],
+      [21, '21:00', 'Cisza wieczorna — Biblia Audio'],
+    ];
+    function updateSchedule() {
+      try {
+        const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Warsaw', hour: '2-digit', hour12: false }).format(new Date()));
+        let active = SCHEDULE[0];
+        for (const item of SCHEDULE) if (h >= item[0]) active = item;
+        document.getElementById('progTime').textContent = active[1];
+        document.getElementById('progTitle').textContent = active[2];
+      } catch {}
+    }
+    updateSchedule(); setInterval(updateSchedule, 60000);
+
+    // 3. LIVE WEATHER (is_day-aware SVG outline icons — NEVER moon + "Słonecznie"!)
+    const ICONS = {
+      sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>',
+      moon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>',
+      cloud: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>',
+      rain: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 13V17M8 13V17M12 15V19M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/></svg>',
+      snow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/><path d="M8 16h.01M8 20h.01M12 18h.01M12 22h.01M16 16h.01M16 20h.01"/></svg>',
+    };
+    function weatherInfo(code, isDay) {
+      if (code === 0) return { label: isDay ? 'Bezchmurnie' : 'Pogodna noc', icon: isDay ? ICONS.sun : ICONS.moon };
+      if (code >= 1 && code <= 2) return { label: isDay ? 'Lekkie zachmurzenie' : 'Częściowe zachmurzenie', icon: isDay ? ICONS.sun : ICONS.cloud };
+      if (code === 3 || code === 45 || code === 48) return { label: 'Zachmurzenie', icon: ICONS.cloud };
+      if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82) || code >= 95) return { label: 'Opady deszczu', icon: ICONS.rain };
+      if ((code >= 71 && code <= 77) || code === 85 || code === 86) return { label: 'Opady śniegu', icon: ICONS.snow };
+      return { label: 'Zachmurzenie', icon: ICONS.cloud };
+    }
+    async function loadWeather() {
+      try {
+        const r = await fetch('https://api.open-meteo.com/v1/forecast?latitude=52.2297&longitude=21.0122&current=temperature_2m,weather_code,is_day&timezone=Europe%2FWarsaw', { cache: 'no-store' });
+        if (!r.ok) return;
+        const d = await r.json();
+        const t = Math.round(Number(d.current.temperature_2m));
+        const info = weatherInfo(Number(d.current.weather_code), Number(d.current.is_day) === 1);
+        document.getElementById('weatherTemp').textContent = `${t}°C`;
+        document.getElementById('weatherDesc').textContent = info.label;
+        document.getElementById('weatherIcon').innerHTML = info.icon;
+      } catch {
+        document.getElementById('weatherDesc').textContent = 'Pogoda niedostępna';
+      }
+    }
+    loadWeather(); setInterval(loadWeather, 10 * 60 * 1000);
+
+    // 4. LIVE BCC VERSE OF THE DAY
+    async function loadVerse() {
+      try {
+        const r = await fetch('/wiadomosc-z-nieba/data.json?cb=' + Date.now());
+        if (!r.ok) return;
+        const d = await r.json();
+        const list = d.tenDays || [];
+        if (!list.length) return;
+        const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
+        const item = list.find(x => x.runDate === today) || list[list.length - 1];
+        if (item?.verse?.text) {
+          document.getElementById('verseQuote').textContent = bindOrphans(`„${item.verse.text}”`);
+          document.getElementById('verseRef').textContent = item.verse.referencePl || item.verse.reference || '';
+        }
+      } catch {}
+    }
+    loadVerse();
+
+    // 5. REAL AUDIO PLAYER (play/pause/volume/mute/fullscreen + Polish status)
+    const audio = document.getElementById('liveAudio');
+    const playBtn = document.getElementById('playBtn');
+    const playIcon = document.getElementById('playIcon');
+    const statusEl = document.getElementById('playerStatus');
+    const vol = document.getElementById('volSlider');
+    const muteBtn = document.getElementById('muteBtn');
+    const muteIcon = document.getElementById('muteIcon');
+    const fsBtn = document.getElementById('fsBtn');
+    audio.volume = 0.85;
+
+    playBtn.addEventListener('click', async () => {
+      try {
+        if (audio.paused) {
+          if (audio.src !== STREAM_URL) audio.src = STREAM_URL;
+          statusEl.textContent = 'Łączenie ze strumieniem…';
+          await audio.play();
+        } else {
+          audio.pause();
+          statusEl.textContent = 'Wstrzymano';
+        }
+      } catch {
+        statusEl.textContent = 'Nie udało się uruchomić — spróbuj ponownie';
+      }
+    });
+    audio.addEventListener('waiting', () => { statusEl.textContent = 'Buforowanie…'; });
+    audio.addEventListener('playing', () => {
+      statusEl.textContent = 'Gra na żywo';
+      playIcon.innerHTML = '<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>';
+      playBtn.setAttribute('aria-label', 'Wstrzymaj transmisję');
+    });
+    audio.addEventListener('pause', () => {
+      playIcon.innerHTML = '<polygon points="6 4 20 12 6 20 6 4"/>';
+      playBtn.setAttribute('aria-label', 'Odtwarzaj transmisję na żywo');
+    });
+    audio.addEventListener('error', () => {
+      statusEl.textContent = 'Błąd połączenia ze strumieniem';
+    });
+    vol.addEventListener('input', () => {
+      audio.volume = Number(vol.value) / 100;
+      audio.muted = audio.volume === 0;
+    });
+    muteBtn.addEventListener('click', () => {
+      audio.muted = !audio.muted;
+      muteIcon.innerHTML = audio.muted
+        ? '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>'
+        : '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';
+    });
+    fsBtn.addEventListener('click', () => {
+      const el = document.getElementById('tvShell');
+      if (!document.fullscreenElement) el.requestFullscreen && el.requestFullscreen().catch(() => {});
+      else document.exitFullscreen && document.exitFullscreen().catch(() => {});
+    });
+
+    // Live track title via Zeno SSE metadata (graceful fallback)
+    try {
+      const sse = new EventSource('https://api.zeno.fm/mounts/metadata/subscribe/vz96pvl3pnktv');
+      sse.onmessage = (ev) => {
+        try {
+          const data = JSON.parse(ev.data);
+          if (data?.streamTitle) document.getElementById('playerTrack').textContent = data.streamTitle;
+        } catch {}
+      };
+    } catch {}
+  })();
+  </script>
+</body>
+</html>

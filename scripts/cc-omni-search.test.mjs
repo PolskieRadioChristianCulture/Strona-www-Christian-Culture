@@ -1063,4 +1063,48 @@ test('cc-omni-search.js: searches by URL/address and finds /stacje/', async () =
   assert.equal(r4.items[0].url, 'https://polskieradio.cc/mojabiblia');
 });
 
+test('search catalogs: szukaj/catalog.json and data/cc-search-index.json match and totalItems equals items.length', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const mirrorPath = path.join(ROOT, 'data/cc-search-index.json');
+  const mirrorData = JSON.parse(fs.readFileSync(mirrorPath, 'utf8'));
+
+  assert.ok(Array.isArray(catalogData.items), 'canonical catalog has items array');
+  assert.ok(Array.isArray(mirrorData.items), 'mirror catalog has items array');
+  assert.equal(catalogData.totalItems, catalogData.items.length, 'canonical totalItems matches items.length');
+  assert.equal(mirrorData.totalItems, mirrorData.items.length, 'mirror totalItems matches items.length');
+  assert.equal(catalogData.items.length, mirrorData.items.length, 'canonical and mirror have same item count');
+
+  const out = execFileSync(process.execPath, [path.join(ROOT, 'scripts/sync-search-index.mjs'), '--check'], { encoding: 'utf8' });
+  const parsed = JSON.parse(out);
+  assert.equal(parsed.ok, true);
+  assert.equal(parsed.synced, true);
+  assert.equal(parsed.totalItems, catalogData.items.length);
+});
+
+test('sync-search-index.mjs --check fails cleanly when totalItems !== items.length', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const os = await import('node:os');
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cc-sync-check-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'szukaj'), { recursive: true });
+    fs.mkdirSync(path.join(tmpDir, 'data'), { recursive: true });
+    const bad = JSON.stringify({ version: '2.0.0', totalItems: 1, items: [{ title: 'A' }, { title: 'B' }] }, null, 2);
+    fs.writeFileSync(path.join(tmpDir, 'szukaj/catalog.json'), bad);
+    fs.writeFileSync(path.join(tmpDir, 'data/cc-search-index.json'), bad);
+
+    const res = spawnSync(process.execPath, [path.join(ROOT, 'scripts/sync-search-index.mjs'), '--check'], {
+      cwd: tmpDir,
+      encoding: 'utf8',
+    });
+    assert.equal(res.status, 1, 'exits with 1 on totalItems mismatch');
+    const report = JSON.parse(res.stderr);
+    assert.equal(report.ok, false);
+    assert.equal(report.canonicalCountValid, false);
+    assert.equal(report.canonicalTotalItems, 1);
+    assert.equal(report.canonicalItemsLength, 2);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
 

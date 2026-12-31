@@ -1,0 +1,236 @@
+/* CC v2 Premium: przy reduced-motion zwalniamy ruch zamiast go zatrzymywać */
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto !important; }
+            .hero-section .mandala-svg { animation-duration: 140s !important; animation-iteration-count: infinite !important; }
+        }
+        /* Mobile Full-Screen Side Drawer Navigation (<= 768px) */
+        @media (max-width: 768px) {
+            .side-drawer {
+                left: -100% !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                height: 100% !important;
+                height: 100dvh !important;
+                border-right: none !important;
+                padding: 1.5rem 1.25rem 3rem 1.25rem !important;
+                box-shadow: none !important;
+                -webkit-overflow-scrolling: touch !important;
+            }
+            .side-drawer.active {
+                left: 0 !important;
+            }
+            .drawer-close {
+                top: 1rem !important;
+                right: 1rem !important;
+                width: 44px !important;
+                height: 44px !important;
+                min-width: 44px !important;
+                min-height: 44px !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                font-size: 1.5rem !important;
+                background: rgba(255, 255, 255, 0.08) !important;
+                border: 1px solid rgba(212, 169, 74, 0.3) !important;
+                border-radius: 50% !important;
+                cursor: pointer !important;
+            }
+            .drawer-brand {
+                margin-top: 0.5rem !important;
+                margin-bottom: 1.5rem !important;
+                font-size: 1.25rem !important;
+            }
+        }
+
+        /* Aggressive Google Translate Banner and Offsets Hider */
+        .goog-te-banner-frame,
+        .goog-te-banner-frame.skiptranslate,
+        iframe.goog-te-banner-frame {
+            display: none !important;
+            visibility: hidden !important;
+            height: 0 !important;
+            width: 0 !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
+        body {
+            top: 0px !important;
+            position: static !important;
+        }
+        .skiptranslate {
+            font-size: 0 !important;
+        }
+        .skiptranslate * {
+            font-size: initial;
+        }
+        
+        @keyframes helpline-float-pulse {
+            0% { box-shadow: 0 0 0 0 rgba(245, 197, 24, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(245, 197, 24, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(245, 197, 24, 0); }
+        }
+        @keyframes helpline-ring {
+            0%, 100% { transform: rotate(0deg); }
+            10%, 30%, 50% { transform: rotate(-12deg); }
+            20%, 40% { transform: rotate(12deg); }
+            60% { transform: rotate(0deg); }
+        }
+        @keyframes helpline-label-slide {
+            0% { opacity: 0; transform: translateX(10px); }
+            100% { opacity: 1; transform: translateX(0px); }
+        }
+
+        /* Helpline Widget inside player-right */
+        #helplineFloat {
+            position: relative;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            align-self: center !important;
+            gap: 0;
+            cursor: pointer;
+            text-decoration: none;
+            flex-shrink: 0;
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1 !important;
+        }
+        /* Etykieta infolinii ukryta permanentnie na polecenie Dowódcy (usunięcie kolizji i przesuwania przycisku play radia) */
+        #helplineFloat .hf-label {
+            display: none !important;
+        }
+        #helplineFloat:hover .hf-label {
+            display: none !important;
+        }
+        #helplineFloat .hf-label-top {
+            font-size: 0.6rem;
+            font-weight: 700;
+            color: rgba(255,255,255,0.55);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            white-space: nowrap;
+            font-family: 'Montserrat', sans-serif;
+        }
+        #helplineFloat .hf-label-number {
+            font-size: 1.05rem;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: 0.5px;
+            font-family: 'Montserrat', sans-serif;
+            white-space: nowrap;
+        }
+        #helplineFloat .hf-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #FF7A00;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            align-self: center !important;
+            font-size: 1.15rem;
+            color: #FFFFFF;
+            box-shadow: 0 4px 15px rgba(255, 122, 0, 0.4);
+            flex-shrink: 0;
+            margin: 0 !important;
+            transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+        }
+        #helplineFloat:hover .hf-btn,
+        #helplineFloat:focus-visible .hf-btn {
+            transform: scale(1.08);
+            background: #FF8C33;
+            box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.28), 0 6px 18px rgba(255, 122, 0, 0.5);
+        }
+        #helplineFloat:active .hf-btn {
+            background: #E66A00;
+        }
+        .cc-top-support-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            min-height: 44px;
+            min-width: 44px;
+            padding: 0 14px;
+            box-sizing: border-box;
+            border-radius: 999px;
+            background: #FF7A00;
+            color: #FFFFFF;
+            font-weight: 800;
+            font-size: 13px;
+            text-decoration: none;
+            white-space: nowrap;
+            flex-shrink: 0;
+            box-shadow: 0 4px 14px rgba(255, 122, 0, 0.32);
+            transition: background 0.2s ease, transform 0.15s ease;
+        }
+        .cc-top-support-btn:hover { background: #FF8C33; color: #FFFFFF; }
+        .cc-top-support-btn:active { background: #E66A00; transform: scale(0.97); }
+        .cc-top-support-btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
+        .cc-top-support-btn i { font-size: 0.95rem; line-height: 1; }
+        /* Wyrównanie ikony czatu do ikony telefonu w dolnym pasku odtwarzacza na komputerze */
+        @media (min-width: 769px) {
+            #ccGlobalChatFab.cc-chat-fab-wrap {
+                bottom: max(25px, env(safe-area-inset-bottom)) !important;
+            }
+            #radioPlayerBar .player-right {
+                padding-right: 76px !important;
+            }
+        }
+        @media (max-width: 768px) {
+            #mainHeader .brand-logo { display: none !important; }
+            #mainHeader .cc-top-support-btn {
+                width: 44px;
+                height: 44px;
+                min-width: 44px;
+                min-height: 44px;
+                padding: 0;
+                gap: 0;
+                border-radius: 50%;
+            }
+            #mainHeader .cc-top-support-btn .cc-top-support-label {
+                display: none;
+            }
+            #mainHeader .cc-top-support-btn i {
+                font-size: 1.05rem;
+                margin: 0;
+            }
+            #radioPlayerBar .player-right { min-width: 0 !important; width: 100% !important; box-sizing: border-box; padding-right: 88px !important; justify-content: flex-start !important; gap: 8px !important; }
+            #radioPlayerBar .player-status { font-size: 0.55rem !important; padding: 2px 4px !important; }
+            #radioPlayerBar .volume-slider { min-width: 0; width: auto !important; flex: 1 1 auto; }
+            #mainHeader #helplineFloat { min-width: 44px; min-height: 44px; }
+            #mainHeader #helplineFloat .hf-btn {
+                width: 44px !important; height: 44px !important;
+                animation: none; font-size: 1.1rem !important;
+            }
+            #mainHeader #helplineFloat:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 50%; }
+            #helplineFloat .hf-btn {
+                width: 44px !important;
+                height: 44px !important;
+                min-width: 44px !important;
+                min-height: 44px !important;
+                font-size: 1rem !important;
+            }
+            #helplineFloat .hf-label {
+                display: none !important;
+            }
+        }
+        @media (max-width: 420px) {
+            #mainHeader .header-container {
+                padding: 0 4px !important;
+                gap: 4px !important;
+            }
+            #mainHeader .header-left {
+                gap: 0 !important;
+            }
+            #mainHeader #hamburgerBtn {
+                margin-right: 0 !important;
+            }
+            #mainHeader .header-right,
+            #mainHeader #quickActionsMenu {
+                gap: 3px !important;
+            }
+            #mainHeader .cc-header-lang-switcher {
+                margin: 0 !important;
+            }
+        }

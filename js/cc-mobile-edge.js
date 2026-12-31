@@ -197,7 +197,7 @@
       s.id = 'cc-mobile-edge-2col-style';
       s.textContent = `
         dialog.cc-mobile-edge, .cc-mobile-edge, .cc-mobile-edge[data-profile="search"] {
-          width: 122px !important; max-width: 90vw !important;
+          width: 168px !important; max-width: 90vw !important;
           overflow-y: auto !important; overflow-x: hidden !important;
           scrollbar-width: none !important; -ms-overflow-style: none !important;
         }
@@ -213,7 +213,7 @@
         .cc-mobile-edge nav button[data-edge-key="close"] { grid-column: 1 / -1 !important; justify-self: center !important; margin-bottom: 2px !important; }
         .cc-mobile-edge nav :is(a,button)[data-edge-key="heart"] { color: #FF7A00 !important; }
         .cc-mobile-edge .cc-edge-lang-divider { grid-column: 1 / -1 !important; width: 100% !important; height: 1px !important; background: rgba(196, 163, 90, 0.25) !important; margin: 6px 0 2px 0 !important; }
-        .cc-mobile-edge .cc-edge-lang-group { grid-column: 1 / -1 !important; display: flex !important; flex-direction: row !important; justify-content: center !important; flex-wrap: wrap !important; gap: 6px 8px !important; width: 100% !important; }
+        .cc-mobile-edge .cc-edge-lang-group { grid-column: 1 / -1 !important; display: flex !important; flex-direction: row !important; justify-content: center !important; flex-wrap: nowrap !important; gap: 6px 8px !important; width: 100% !important; }
         .cc-mobile-edge nav .cc-edge-lang-btn,
         .cc-mobile-edge .cc-edge-lang-btn {
           width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important;

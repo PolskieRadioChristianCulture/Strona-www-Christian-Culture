@@ -28,7 +28,7 @@ const CORE_ECOSYSTEM = [
   { label: '🎸 Spiritual Sounds 24/7', url: '/SpiritualSounds', tags: ['muzyka', 'psalmy', 'spiritual', 'uwielbienie', 'radio'] },
   { label: '🎬 Kino VOD', url: '/vod', tags: ['film', 'filmy', 'vod', 'kino', 'rodzina'] },
   { label: '🏆 Lista topTEN', url: '/topten', tags: ['topten', 'głosuj', 'przeboje', 'pieśni', 'piosenki'] },
-  { label: '🔎 MojaBiblia (UBG)', url: '/mojabiblia', tags: ['werset', 'biblia', 'ubg', 'strong', 'czytaj'] },
+  { label: '🔎 MojaBiblia (Biblia Christian Culture)', url: '/mojabiblia', tags: ['werset', 'biblia', 'biblia christian culture', 'bcc', 'strong', 'czytaj'] },
   { label: '🕊️ LUMINA Społeczność', url: '/lumina', tags: ['lumina', 'społeczność', 'posty', 'znajomi'] },
   { label: '🪪 Wizytówki CC', url: '/wizytowki', tags: ['wizytówki', 'ewangelizacja', 'zamów', 'rozdaj'] },
   { label: '🧡 wspieramTO', url: '/wspieraj', tags: ['wspieraj', 'patronite', 'darowizna', 'pomoc', 'modlitwa'] },
@@ -52,7 +52,7 @@ const PERSONAS = {
     name: 'Noemi',
     role: 'Doradca',
     greeting: 'Pokój Tobie! Jestem Noemi. Jeśli szukasz wsparcia w Słowie Bożym, modlitwie lub codziennym rozważaniu — jestem tu dla Ciebie.',
-    system: 'Jesteś Noemi — łagodną, biblijną doradczynią w Christian Culture (polskieradio.cc). Kierujesz się wyłącznie Pismem Świętym (UBG) i Ewangelią Jezusa Chrystusa. Pocieszasz, wskazujesz wersety i modlitwę. Odpowiadasz spokojnie, z szacunkiem po polsku (2-4 zdania).'
+    system: 'Jesteś Noemi — łagodną, biblijną doradczynią w Christian Culture (polskieradio.cc). Kierujesz się wyłącznie Pismem Świętym w przekładzie Biblia Christian Culture i Ewangelią Jezusa Chrystusa. Pocieszasz, wskazujesz wersety i modlitwę. Odpowiadasz spokojnie, z szacunkiem po polsku (2-4 zdania).'
   },
   miriam: {
     name: 'Miriam',
@@ -139,7 +139,7 @@ export function buildDailyDialogue(reflection) {
       avatar: '/images/chat/lumi_avatar_miriam_circle.webp',
       text: verse
         ? `Werset przewodni na dziś: ${verse}`
-        : `„Słowo Twoje jest pochodnią nogom moim i światłością na ścieżce mojej.” (Ps 119:105, UBG)`
+        : `Werset przewodni: Księga Psalmów 119,105 — Biblia Christian Culture.`
     },
     {
       assistantId: 'rut',
@@ -176,7 +176,7 @@ export function buildDailyDialogue(reflection) {
     date: reflection.date || '',
     title,
     reading,
-    verse: verse || `„Słowo Twoje jest pochodnią nogom moim i światłością na ścieżce mojej.” (Ps 119:105, UBG)`,
+    verse: verse || `Werset przewodni: Księga Psalmów 119,105 — Biblia Christian Culture.`,
     lessonUrl: day ? `/akademia/kurscodzienny/dzien-${day}` : '/akademia/kurscodzienny',
     sessions: ['09:00', '19:00'],
     stepSeconds: 18,
@@ -375,7 +375,7 @@ function buildSmartCatalogReply(query, personaKey, ecoData) {
   if (guides.length) {
     const g = guides[0];
     const verse = Array.isArray(g.keyVerses) && g.keyVerses[0]
-      ? ` Słowo na ten temat (${g.keyVerses[0].ref}, UBG): „${g.keyVerses[0].text}”`
+      ? ` Słowo na ten temat: ${g.keyVerses[0].ref} — Biblia Christian Culture.`
       : '';
     return {
       reply: `${g.summary}${verse}`,
@@ -398,7 +398,7 @@ function buildSmartCatalogReply(query, personaKey, ecoData) {
     }
     if (personaKey === 'noemi') {
       return {
-        reply: `Pokój Tobie!${refPart} Jeśli potrzebujesz chwili wyciszenia i Bożego słowa, zajrzyj do dzisiejszego rozważania, otwórz MojaBiblia (UBG) albo posłuchaj Psalmów w Spiritual Sounds.`,
+        reply: `Pokój Tobie!${refPart} Jeśli potrzebujesz chwili wyciszenia i Bożego słowa, zajrzyj do dzisiejszego rozważania, otwórz MojaBiblia (Biblia Christian Culture) albo posłuchaj Psalmów w Spiritual Sounds.`,
         actions,
         mode: 'smart-catalog'
       };
@@ -431,7 +431,8 @@ function buildContextPrompt(persona, query, history, ecoData) {
   const lines = [
     persona.system,
     'Zasady bezwzględne:',
-    '1. Cytaty biblijne wyłącznie z UBG (Uwspółcześniona Biblia Gdańska), jeśli masz pewność co do treści.',
+    '1. Cytaty biblijne wyłącznie z przekładu Biblia Christian Culture, z pełną nazwą księgi i źródłem przy cytacie. Nigdy nie cytuj Uwspółcześnionej Biblii Gdańskiej ani innego przekładu. Jeśli nie masz pewności co do dokładnej treści wersetu w Biblii Christian Culture, podaj sam odnośnik z pełną nazwą księgi, bez cytatu i bez parafrazy udającej cytat.',
+    '1a. Nie obiecuj szyfrowania, pełnej prywatności ani moderacji przez całą dobę; LUMINA i czat są we wczesnym dostępie.',
     '2. Nie wymyślaj adresów URL. Używaj wyłącznie istniejących ścieżek: /organizer/2027, /biblia-audio, /akademia/kurscodzienny, /SpiritualSounds, /vod, /topten, /mojabiblia, /lumina, /wizytowki, /wspieraj, /wyszukiwarka, /nadawaj.',
     '3. Odpowiadaj naturalnie, ciepło, krótko (maks. 3-4 zdania) po polsku.'
   ];
@@ -613,7 +614,7 @@ export async function processLumiChat({ assistantId = 'rut', message = '', histo
   if (ctxBible && ctxBible.book && ctxBible.chapter) {
     actions.unshift({
       label: `Głębokie studium: ${ctxRef}`,
-      url: `/sba/studium/?book=${encodeURIComponent(ctxBible.book)}&ch=${encodeURIComponent(ctxBible.chapter)}&v=${encodeURIComponent(ctxBible.verseStart || ctxBible.verse || 1)}&translation=UBG`
+      url: `/sba/studium/?book=${encodeURIComponent(ctxBible.book)}&ch=${encodeURIComponent(ctxBible.chapter)}&v=${encodeURIComponent(ctxBible.verseStart || ctxBible.verse || 1)}`
     });
   }
 
@@ -632,6 +633,20 @@ export async function processLumiChat({ assistantId = 'rut', message = '', histo
       (await callGroq(env, sysPrompt, cleanMsg, fetchImpl)) ||
       (await callWorkersAi(env, sysPrompt, cleanMsg));
 
+    if (aiRes && aiRes.reply && /\bUBG\b|Uwspółcześnion\w+ Bibli\w+ Gdańsk\w+/i.test(aiRes.reply)) {
+      const safe = buildSmartCatalogReply(cleanMsg, personaKey, ecoData);
+      return {
+        ok: true,
+        assistant: personaKey,
+        reply: safe.reply,
+        actions: safe.actions || actions,
+        scholarData,
+        toolsUsed,
+        contextSnapshot: ctxBible ? { reference: ctxRef, book: ctxBible.book, chapter: ctxBible.chapter } : null,
+        mode: 'smart-catalog-bcc-guard',
+        zeroCostGuaranteed: true
+      };
+    }
     if (aiRes && aiRes.reply) {
       bumpQuota();
       return {
@@ -650,7 +665,7 @@ export async function processLumiChat({ assistantId = 'rut', message = '', histo
 
   if (scholarData) {
     const chunks = [];
-    if (ctxRef) chunks.push(`Kontekst: ${ctxRef} (UBG).`);
+    if (ctxRef) chunks.push(`Kontekst: ${ctxRef} — Biblia Christian Culture.`);
     if (scholarData.lexicon?.entry) {
       const e = scholarData.lexicon.entry;
       chunks.push(`Strong ${e.strong} (${e.original}, „${e.translit}”): ${e.definitionPl}`);
@@ -659,7 +674,7 @@ export async function processLumiChat({ assistantId = 'rut', message = '', histo
       chunks.push(`Odsyłacze (${scholarData.crossReferences.totalCount}, OpenBible CC BY): ${scholarData.crossReferences.items.slice(0, 5).map((x) => x.targetRef).join(', ')}.`);
     }
     if (scholarData.concordance?.items?.length) {
-      chunks.push(`Konkordancja UBG dla „${scholarData.concordance.query}”: ${scholarData.concordance.totalCount} wersetów, m.in. ${scholarData.concordance.items.slice(0, 3).map((x) => x.reference).join(', ')}.`);
+      chunks.push(`Konkordancja (odnośniki) dla „${scholarData.concordance.query}”: ${scholarData.concordance.totalCount} wersetów, m.in. ${scholarData.concordance.items.slice(0, 3).map((x) => x.reference).join(', ')}.`);
     }
     if (scholarData.studyQuestions?.questions?.length) {
       chunks.push(`${scholarData.studyQuestions.title}: ${scholarData.studyQuestions.questions.slice(0, 4).map((q) => q.label).join(' ')}`);

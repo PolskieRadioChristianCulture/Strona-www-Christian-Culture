@@ -1,3 +1,7 @@
+/cctv24/test /cctv24-test.html 200
+/cctv24/test/ /cctv24-test.html 200
+/cctv24-worship/test /cctv24-worship-test.html 200
+/cctv24-worship/test/ /cctv24-worship-test.html 200
 
 # === OPTYMALIZACJA GA4 & GSC 404 (2026-12-25) — najczęstsze błędne ścieżki (991 odsłon / 922 użytkowników) ===
 /lumina/codzienne-uwielbienie-live.html /codzienne-uwielbienie-live 301
@@ -1278,3 +1282,6 @@
 /sylwestrowa-samotnosc/ /sylwestrowa-samotnosc 301
 /ksiazki/sylwestrowa-samotnosc /sylwestrowa-samotnosc 301
 /ksiazki/sylwestrowa-samotnosc/ /sylwestrowa-samotnosc 301
+
+# CCN News React SPA fallback (statyczne strony miast /news/<miasto>/ mają priorytet)
+/news/* /news/index.html 200

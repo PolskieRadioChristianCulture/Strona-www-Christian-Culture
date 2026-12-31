@@ -454,16 +454,93 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
                   );
                 }
               }
-              if (/^(\d+\. |PODSUMOWANIE REDAKCYJNE|Wprowadzenie:|Pytanie, którego nie wolno|Zakończenie:|Literatura i źródła|Podsumowanie$|Źródła i teksty biblijne$|Kluczowe informacje$|Kontekst i analiza$|Refleksja biblijna$|Źródła$)/.test(paragraph)) {
+              const isNumberedHeading =
+                /^\d+\.\s+/.test(paragraph) &&
+                !/https?:\/\//.test(paragraph) &&
+                !/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/.test(paragraph) &&
+                !/\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3}/.test(paragraph) &&
+                paragraph.length <= 120 &&
+                !paragraph.trim().endsWith('.');
+              if (isNumberedHeading || /^(PODSUMOWANIE REDAKCYJNE|Wprowadzenie:|Pytanie, którego nie wolno|Zakończenie:|Literatura i źródła|Podsumowanie$|Źródła i teksty biblijne$|Kluczowe informacje$|Kontekst i analiza$|Refleksja biblijna$|Źródła$)/.test(paragraph)) {
                 return <h2 key={index} className="font-serif font-bold text-xl pt-4">{paragraph}</h2>;
               }
               const isInterviewSpeaker = article.isInterview === true && paragraph.startsWith('CCN News:');
+              const tokenRegex = /(https?:\/\/[^\s)>,;]+|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3})/g;
+              const labelForUrl = (rawUrl: string): string => {
+                if (rawUrl.includes('5GTb5i3x-PI')) return 'Oglądaj życzenia 4K';
+                if (/youtu\.be|youtube\.com/i.test(rawUrl)) return 'Oglądaj teraz';
+                if (/\/ankieta\b/i.test(rawUrl)) return 'Zagłosuj w ankiecie';
+                if (/\/biblia-christian-culture/i.test(rawUrl)) return 'Czytaj Biblię CC';
+                if (/\/biblia-audio/i.test(rawUrl)) return 'Posłuchaj Biblii Audio';
+                if (/\/mojabiblia/i.test(rawUrl)) return 'Otwórz MojaBiblia';
+                if (/\/akademia/i.test(rawUrl)) return 'Przejdź do Akademii';
+                if (/\/organizer/i.test(rawUrl)) return 'Pobierz organizer';
+                if (/\/inne-swiaty/i.test(rawUrl)) return 'Zobacz serię';
+                if (/\/wincenty-sieja/i.test(rawUrl)) return 'Zobacz zapowiedź';
+                if (/\/(wspieramto|wspieraj|fundacja)\b|patronite\.pl|zrzutka\.pl/i.test(rawUrl)) return 'Wspieraj misję';
+                if (/\/wspolpraca/i.test(rawUrl)) return 'Dołącz do misji';
+                if (/\/sklep|myspreadshop\.pl/i.test(rawUrl)) return 'Zobacz w sklepie';
+                if (/^https?:\/\/polskieradio\.cc\/?$/i.test(rawUrl)) return 'Posłuchaj radia';
+                if (/\/news\//i.test(rawUrl)) return 'Czytaj więcej';
+                return 'Zobacz teraz';
+              };
+              const normalizedParagraph = paragraph
+                .replace(/\s*\(\s*(https?:\/\/[^\s)]+)\s*\)/g, ' $1')
+                .replace(/\s*\(\s*(\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3})\s*\)/g, ' $1')
+                .replace(/\s*\(\s*([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})\s*\)/g, ' $1');
+              const parts = normalizedParagraph.split(tokenRegex);
+              const hasTokens = parts.length > 1;
               return (
-                <p 
-                  key={index} 
+                <p
+                  key={index}
                   className={`leading-relaxed ${isInterviewSpeaker ? 'font-medium bg-zinc-50 p-3 rounded-lg border-l-2 border-[#bb142e]' : ''}`}
                 >
-                  {paragraph}
+                  {hasTokens
+                    ? parts.map((part, i) => {
+                        if (/^https?:\/\//.test(part)) {
+                          const cleanUrl = part.replace(/[.,;:!?]+$/, '');
+                          const trailing = part.slice(cleanUrl.length);
+                          return (
+                            <React.Fragment key={i}>
+                              <a
+                                href={cleanUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-1.5 my-1 mx-0.5 rounded-full bg-[#FF7A00] hover:bg-[#FF8C33] active:bg-[#E06B00] text-white font-bold text-sm no-underline shadow-xs transition align-middle"
+                              >
+                                <span>{labelForUrl(cleanUrl)}</span>
+                                <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                              </a>
+                              {trailing}
+                            </React.Fragment>
+                          );
+                        }
+                        if (/^\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3}$/.test(part)) {
+                          const telHref = 'tel:' + part.replace(/[\s-]/g, '');
+                          return (
+                            <a
+                              key={i}
+                              href={telHref}
+                              className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-1.5 my-1 mx-0.5 rounded-full bg-[#0F766E] hover:bg-[#0D9488] text-white font-bold text-sm no-underline shadow-xs transition align-middle"
+                            >
+                              <span>Zadzwoń: {part}</span>
+                            </a>
+                          );
+                        }
+                        if (/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(part)) {
+                          return (
+                            <a
+                              key={i}
+                              href={`mailto:${part}`}
+                              className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-1.5 my-1 mx-0.5 rounded-full bg-zinc-900 hover:bg-zinc-800 text-white font-bold text-sm no-underline shadow-xs transition align-middle"
+                            >
+                              <span>Napisz: {part}</span>
+                            </a>
+                          );
+                        }
+                        return <React.Fragment key={i}>{part}</React.Fragment>;
+                      })
+                    : paragraph}
                 </p>
               );
             })}

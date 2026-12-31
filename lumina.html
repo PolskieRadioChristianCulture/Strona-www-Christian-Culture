@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-no-theme-switch>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -629,7 +629,7 @@
         .nav-logo-text span {
             color: var(--cc-text-parchment, #EDE6D6);
         }
-        .nav-logo-text i { color: var(--cc-gold, #D4A94A); text-shadow: 0 0 10px rgba(212,169,74,0.5); }
+        .nav-logo-text i { color: var(--cc-gold, #D4A94A); text-shadow: none; }
 
         /* Flexible Centered Nav Links (No overlap with right widgets) */
         .nav-links {
@@ -702,10 +702,10 @@
         }
 
         .btn-nav-support {
-            background: linear-gradient(135deg, #f59e0b, #d97706) !important;
-            border: none !important;
-            color: #000 !important;
-            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4) !important;
+            background: #ff7a00 !important;
+            border: 1px solid #ff7a00 !important;
+            color: #0a0a0a !important;
+            box-shadow: 0 4px 15px rgba(255, 122, 0, 0.35) !important;
             padding: 8px 16px;
             border-radius: 40px;
             cursor: pointer;
@@ -714,19 +714,23 @@
             justify-content: center;
             gap: 8px;
             flex-shrink: 0 !important;
-            height: 38px;
+            min-height: 44px;
+            height: 44px;
             transition: all 0.2s ease;
             text-decoration: none;
             z-index: 20;
         }
-        .btn-nav-support i {
-            color: #000 !important;
-            font-size: 1rem !important;
+        .btn-nav-support svg {
+            width: 20px;
+            height: 20px;
+            flex: none;
+            color: #0a0a0a !important;
         }
         .btn-nav-support:hover {
             transform: scale(1.04);
-            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.6) !important;
+            box-shadow: 0 6px 20px rgba(255, 122, 0, 0.45) !important;
         }
+        .btn-nav-support:focus-visible { outline: 3px solid #0a0a0a !important; outline-offset: 2px; }
 
         @media (max-width: 1100px) {
             .nav-links { gap: 16px; }
@@ -1173,7 +1177,7 @@
             font-weight: 700;
             line-height: 1.22;
             color: var(--cc-text-parchment, #EDE6D6);
-            text-shadow: 0 4px 24px rgba(0,0,0,0.85);
+            text-shadow: none;
             margin: 0 auto 14px;
             letter-spacing: -0.01em;
             font-family: var(--cc-font-serif, 'Fraunces', serif);
@@ -1193,7 +1197,7 @@
             line-height: 1.55;
             max-width: 680px;
             margin: 0 auto 20px;
-            text-shadow: 0 2px 14px rgba(0,0,0,0.85);
+            text-shadow: none;
             font-family: var(--cc-font-sans, 'Manrope', 'Plus Jakarta Sans', sans-serif);
             text-wrap: balance;
         }
@@ -1319,7 +1323,7 @@
             font-weight: 800;
             letter-spacing: 0.03em;
             color: #ffffff;
-            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+            text-shadow: none;
             background: linear-gradient(180deg, #ec4899 0%, #db2777 55%, #be185d 100%);
             border: 1px solid rgba(255, 255, 255, 0.4);
             border-bottom: 3px solid #831843;
@@ -1733,7 +1737,7 @@
             color: #fbcfe8;
             font-size: 1.15rem;
             margin-right: 12px;
-            text-shadow: 0 0 10px rgba(244, 114, 182, 0.7);
+            text-shadow: none;
         }
         .omni-search-input {
             flex: 1;
@@ -1747,12 +1751,12 @@
             font-weight: 600 !important;
             padding-right: 8px !important;
             text-overflow: ellipsis !important;
-            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8) !important;
+            text-shadow: none;
         }
         .omni-search-input::placeholder {
             color: rgba(255, 255, 255, 0.82) !important;
             font-weight: 500 !important;
-            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7) !important;
+            text-shadow: none;
         }
         .btn-omni-action {
             width: 42px !important;
@@ -2248,7 +2252,7 @@
         .card-name {
             font-size: 1.15rem; font-weight: 700; color: var(--cc-text-parchment, #EDE6D6);
             font-family: var(--cc-font-serif, 'Fraunces', serif);
-            text-shadow: 0 2px 8px rgba(0,0,0,0.85);
+            text-shadow: none;
             display: flex; align-items: center; gap: 6px;
             letter-spacing: 0.2px; line-height: 1.25;
             margin: 0;
@@ -2293,7 +2297,7 @@
             text-transform: uppercase;
             color: #fff;
             margin-bottom: 35px;
-            text-shadow: 0 2px 14px rgba(0,0,0,0.5);
+            text-shadow: none;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -2379,7 +2383,7 @@
             border-color: rgba(254, 240, 138, 0.7);
             background: radial-gradient(circle, rgba(251, 191, 36, 0.35) 0%, rgba(251, 191, 36, 0.1) 70%, transparent 100%);
             box-shadow: 0 0 35px rgba(251, 191, 36, 0.6), inset 0 0 15px rgba(254, 240, 138, 0.4);
-            text-shadow: 0 0 16px rgba(254, 240, 138, 0.8);
+            text-shadow: none;
         }
 
         .why-label {
@@ -2388,14 +2392,14 @@
             color: #f1f5f9;
             line-height: 1.35;
             transform: translateZ(10px);
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+            text-shadow: none;
             transition: color 0.3s, transform 0.3s;
         }
 
         .why-item:hover .why-label {
             color: #ffffff;
             transform: translateZ(20px);
-            text-shadow: 0 2px 14px rgba(234, 179, 8, 0.5);
+            text-shadow: none;
         }
 
         @media (max-width: 600px) {
@@ -2551,8 +2555,8 @@
 
         /* ──────────────────── FOOTER ──────────────────── */
         .page-footer {
-            background: transparent;
-            border-top: 1px solid rgba(255,255,255,0.1);
+            background: #0a0a0a;
+            border-top: 1px solid rgba(255,255,255,0.14);
             padding: 22px 48px;
             display: flex;
             align-items: center;
@@ -2560,19 +2564,19 @@
             flex-wrap: wrap;
             gap: 14px;
             font-size: 0.8rem;
-            color: #A3A3A3;
-            max-width: 1100px;
+            color: #ffffff;
+            max-width: none;
             margin: 0 auto;
             width: 100%;
         }
         .footer-links-row { display: flex; gap: 18px; flex-wrap: wrap; }
-        .footer-links-row a { color: #A3A3A3; text-decoration: none; transition: color 0.2s; }
-        .footer-links-row a:hover { color: #fff; }
+        .footer-links-row a { color: #ffffff; text-decoration: none; transition: color 0.2s; }
+        .footer-links-row a:hover { color: #ff7a00; }
         .footer-links-row a#footerQnaLink:hover,
-        .footer-links-row a#footerQnaLink.active { color: #facc15; font-weight: 700; }
+        .footer-links-row a#footerQnaLink.active { color: #ff7a00; font-weight: 700; }
         .footer-social { display: flex; gap: 14px; font-size: 1.1rem; }
-        .footer-social a { color: #A3A3A3; transition: color 0.2s; }
-        .footer-social a:hover { color: #fff; }
+        .footer-social a { color: #ffffff; display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; transition: color 0.2s; }
+        .footer-social a:hover { color: #ff7a00; }
 
         @media (max-width: 768px) {
             .page-footer {
@@ -2646,7 +2650,7 @@
         .m-nav-item.active i {
             transform: scale(1.15);
             color: #facc15;
-            text-shadow: 0 0 10px rgba(250, 204, 21, 0.5);
+            text-shadow: none;
         }
         .m-nav-msg-icon, .m-nav-radio-icon {
             width: 32px;
@@ -3037,6 +3041,35 @@
             #profileModal #mDesc { padding: 9px 12px !important; margin-bottom: 10px !important; }
             #profileModal #mMatchBreakdownBox { padding: 11px !important; margin-bottom: 12px !important; }
         }
+
+        /* ── SZABLON PROFILU ULTRA PREMIUM LUMINA (Czarek 31.12.2026 14:04) ──
+           Jeden wzór dla wszystkich profili w portalu, na podobieństwo Facebooka:
+           okładka, duży awatar, czytelne imię, meta, opis i akcje.
+           Maks. 3 kolory: czerń #0A0A0A, biel #FFFFFF, pomarańcz #FF7A00.
+           Ikony konturowe, cele min. 44 px, bez pasków przewijania. */
+        .profile-card{background:#FFFFFF!important;color:#0A0A0A!important;border:1px solid rgba(10,10,10,.14)!important;border-radius:20px!important;overflow:hidden;box-shadow:none!important;text-shadow:none!important}
+        .profile-card .card-photo{position:relative;background:#0A0A0A}
+        .profile-card .card-photo img{object-fit:cover;object-position:center top}
+        .profile-card .card-body{background:#FFFFFF!important;color:#0A0A0A!important;padding:14px 16px 16px!important;text-align:left}
+        .profile-card .card-name{color:#0A0A0A!important;font-size:1.05rem!important;font-weight:800!important;line-height:1.25!important;overflow-wrap:break-word}
+        .profile-card .card-name i{color:#FF7A00!important}
+        .profile-card .card-city{color:rgba(10,10,10,.72)!important;font-size:.84rem!important;font-weight:600;line-height:1.4;margin-top:3px}
+        .profile-card .card-city b{color:#0A0A0A!important}
+        .profile-card .card-desc{color:rgba(10,10,10,.86)!important;font-size:.88rem!important;line-height:1.5!important;margin-top:8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+        .profile-card .card-new-badge{background:#FF7A00!important;color:#0A0A0A!important;border:1px solid #FF7A00!important;font-weight:800!important;letter-spacing:.04em}
+        .profile-card .card-new-badge i{color:#0A0A0A!important}
+        .profile-card .card-preview-tag{background:rgba(255,122,0,.10)!important;border:1px solid rgba(255,122,0,.55)!important;color:#0A0A0A!important}
+        .profile-card .card-heart{width:44px!important;height:44px!important;min-width:44px;min-height:44px;background:#FFFFFF!important;color:#FF7A00!important;border:1px solid rgba(10,10,10,.18)!important;border-radius:50%!important;box-shadow:none!important}
+        .profile-card .card-heart:focus-visible,.profile-card:focus-visible{outline:2px solid #FF7A00;outline-offset:3px}
+        #profileModal .modal-card{border-radius:24px!important;padding:0 24px 24px!important}
+        #profileModal #mImg{margin:0 -24px;padding:28px 24px 0;background:linear-gradient(135deg,#0A0A0A 55%,#FF7A00 160%);border-radius:24px 24px 0 0}
+        #profileModal #mImg img{width:112px!important;height:112px!important;border-radius:50%!important;object-fit:cover;border:4px solid #FFFFFF!important;background:#FFFFFF;box-shadow:none!important}
+        #profileModal #mName{font-size:1.55rem!important;text-align:center;margin-top:14px!important}
+        #profileModal #mLoc{text-align:center;font-size:.9rem!important}
+        #profileModal .faith-badge-pill{border-radius:999px!important;padding:6px 12px!important;font-size:.78rem!important;font-weight:700}
+        #profileModal #mDesc{border-radius:16px!important;font-size:.92rem!important;line-height:1.6!important}
+        #profileModal .pm-action{min-height:56px!important;border-radius:16px!important;font-size:.82rem!important}
+        @media (max-width:480px){#profileModal .modal-card{padding:0 16px 18px!important}#profileModal #mImg{margin:0 -16px}#profileModal #mImg img{width:96px!important;height:96px!important}#profileModal #mName{font-size:1.35rem!important}}
         /* ──────────────────── DEVOTIONAL REFLECTION PREMIUM STYLES ──────────────────── */
         .reflection-smart-link {
             display: inline-flex !important;
@@ -3384,7 +3417,7 @@
             font-style: italic;
             margin-bottom: 10px;
             font-family: 'Plus Jakarta Sans', sans-serif;
-            text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+            text-shadow: none;
             position: relative;
             z-index: 3;
         }
@@ -3901,7 +3934,7 @@
     <script type="module" src="js/lumina-actions.js?v=20260913_c"></script>
     <script type="module" src="js/lumina-editor.js?v=20261219_privacy1"></script>
     <script type="module" src="js/lumina-feed.js?v=1786937908032"></script>
-    <script type="module" src="js/lumina-search.js?v=20261219_privacy1"></script>
+    <script type="module" src="js/lumina-search.js?v=20261231_spolecznosc_premium"></script>
 
 <style id="lumina-devotional-light-theme">
         /* Pozycja plakietki NOWY na karcie Odkrywaj (nie zasłania serduszka) */
@@ -4743,11 +4776,11 @@
         #missionShowcaseToggle[aria-expanded="true"] .fa-chevron-down { transform: rotate(180deg); }
         #missionShowcasePanel[hidden] { display: none !important; }
     </style>
-    <link rel="stylesheet" href="/css/lumina-shared-shell.css?v=20261130_akapity1">
+    <link rel="stylesheet" href="/css/lumina-shared-shell.css?v=20261231_menu_czarne">
     <link rel="stylesheet" href="/css/lumina-mobile-premium.css?v=20260928_single_v3">
-    <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261013_fab_col_v1">
+    <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_logo_cc_1442">
     <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261230_naprawa1">
-    <script src="/js/lumina-theme-manager.js?v=20261007_guardian2"></script>
+    <script src="/js/lumina-theme-manager.js?v=20261231_hero_czarka_1707"></script>
     <script src="js/lumina-stable-render.js?v=20261007_guardian2"></script>
 <style id="lumina-member-welcome-fix">
 /* Strażnik 2026-10-11: powitanie członka było schowane pod tłem nagłówka (pusta przestrzeń nad karuzelą).
@@ -4784,7 +4817,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
 @media (max-width: 900px) {
   body .lumina-nav .btn-nav-support { display: inline-flex !important; align-items: center !important; justify-content: center !important; width: 44px !important; height: 44px !important; min-width: 44px !important; padding: 0 !important; border-radius: 50% !important; flex: 0 0 44px !important; margin: 0 !important; }
   body .lumina-nav .btn-nav-support .btn-nav-cta-text { display: none !important; }
-  body .lumina-nav .btn-nav-support i { margin: 0 !important; font-size: 1.05rem !important; }
+  body .lumina-nav .btn-nav-support svg { margin: 0 !important; width: 20px !important; height: 20px !important; }
 }
 @media (max-width: 400px) {
   body .lumina-nav :is(.nav-circle-btn, .notif-bell-btn, .nav-menu-btn) { width: 44px !important; height: 44px !important; min-width: 44px !important; flex-basis: 44px !important; }
@@ -4830,6 +4863,279 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
 <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge11">
 <link rel="stylesheet" href="/css/cc-edge-cue.css?v=20261021_1">
 <script defer src="/js/cc-mobile-edge.js?v=20261119_gold3" data-cc-edge-profile="lumina"></script>
+<style id="cc-unified-user-panel-1236">
+#topNavDrawer{width:min(760px,calc(100vw - 24px))!important;background:#0a0a0a!important;color:#fff!important;border:1px solid rgba(255,122,0,.35)!important;border-radius:24px!important;padding:18px!important;max-height:calc(100dvh - 90px);overflow-y:auto;scrollbar-width:none}
+#topNavDrawer::-webkit-scrollbar{display:none}
+.cc-up-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px}
+.cc-up-col{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cc-up-col+.cc-up-col{border-left:1px solid rgba(255,255,255,.12);padding-left:28px}
+#topNavDrawer .drawer-nav-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 10px;border-radius:12px;color:#fff!important;text-decoration:none;background:transparent;border:0;width:100%;text-align:left;font:inherit;font-weight:600;cursor:pointer;box-sizing:border-box}
+#topNavDrawer .drawer-nav-item:hover{background:rgba(255,122,0,.14)}
+#topNavDrawer .cc-up-ico{width:22px;height:22px;flex:0 0 22px;color:#ff7a00}
+#topNavDrawer .cc-up-ico *{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cc-up-footer{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;border-top:1px solid rgba(255,255,255,.12);margin-top:12px;padding-top:10px}
+.cc-up-logout{color:#ff5a5a!important}.cc-up-logout .cc-up-ico{color:#ff5a5a}
+.cc-auth-dropdown{display:none!important}
+/* 31.12.2026 13:04 — bez przycisku Menu w górnej belce: ten sam panel otwiera przycisk użytkownika */
+.nav-menu-wrapper{display:contents}
+#topNavDrawer{position:fixed!important;top:76px!important;right:12px!important;left:auto!important}
+.cc-auth-user-pill{cursor:pointer}
+.cc-auth-user-pill:focus-visible{outline:2px solid #ff7a00;outline-offset:3px}
+@media(max-width:768px){#topNavDrawer{top:72px!important}}
+@media(max-width:640px){.cc-up-grid{grid-template-columns:1fr 1fr;gap:4px 12px}.cc-up-col+.cc-up-col{padding-left:12px}#topNavDrawer{padding:12px!important}#topNavDrawer .drawer-nav-item{font-size:.82rem;gap:8px;padding:8px 4px}.cc-up-footer{gap:4px 12px}}
+</style>
+<style id="cc-ostry-tekst-bez-cieni-1437">
+/* 31.12.2026 14:37 — Czarek: żadnych cieni pod literami na całej platformie LUMINA, ostry tekst premium */
+:root:root:root:root:root body *,
+:root:root:root:root:root body *::before,
+:root:root:root:root:root body *::after,
+:root:root:root:root:root body *::placeholder {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+}
+</style>
+<style id="cc-gorna-belka-1440">
+/* 31.12.2026 14:40 — Czarek: górna belka LUMINA tylko czerń, pomarańcz i biel, premium */
+html body nav.lumina-nav{
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border-bottom:1px solid rgba(255,122,0,.55)!important;box-shadow:0 6px 24px rgba(0,0,0,.28)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body nav.lumina-nav .nav-logo-text,
+html body nav.lumina-nav .nav-logo-text span{color:#ffffff!important;text-shadow:none!important}
+html body nav.lumina-nav .nav-logo-text img{
+  background:#0a0a0a!important;border:2px solid #ff7a00!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .search-input-wrapper{
+  background:#ffffff!important;background-image:none!important;border:1px solid #ff7a00!important;
+  box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .search-input-wrapper:hover,
+html body nav.lumina-nav .nav-search-bar-wrap .search-input-wrapper:focus-within{
+  background:#ffffff!important;border-color:#ff7a00!important;box-shadow:0 0 0 2px rgba(255,122,0,.35)!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .search-icon{color:#ff7a00!important;text-shadow:none!important}
+html body nav.lumina-nav .nav-search-bar-wrap .omni-search-input{
+  color:#0a0a0a!important;background:transparent!important;text-shadow:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .omni-search-input::placeholder{
+  color:rgba(10,10,10,.68)!important;text-shadow:none!important;opacity:1!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-close{color:#0a0a0a!important;background:transparent!important}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-action{
+  background:#ff7a00!important;background-image:none!important;color:#0a0a0a!important;
+  border:1px solid #ff7a00!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .omni-dropdown{
+  background:#0a0a0a!important;border:1px solid rgba(255,122,0,.55)!important;color:#ffffff!important;
+  box-shadow:0 20px 50px rgba(0,0,0,.45)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn){
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;text-shadow:none!important;
+}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover{
+  background:#ff7a00!important;color:#0a0a0a!important;border-color:#ff7a00!important;
+}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) :is(i,svg,span){color:inherit!important}
+html body nav.lumina-nav .lumina-nav-actions > button:not(.btn-nav-support),
+html body nav.lumina-nav .lumina-nav-actions > a:not(#registerCtaBtn),
+html body nav.lumina-nav .lumina-nav-actions [class*="fav"],
+html body nav.lumina-nav .lumina-nav-actions [class*="star"]{
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .lumina-nav-actions > button:not(.btn-nav-support):hover,
+html body nav.lumina-nav .lumina-nav-actions > a:not(#registerCtaBtn):hover{
+  background:#ff7a00!important;color:#0a0a0a!important;border-color:#ff7a00!important;
+}
+html body nav.lumina-nav #registerCtaBtn{
+  background:#ff7a00!important;color:#0a0a0a!important;border-color:#ff7a00!important;
+}
+html body nav.lumina-nav .btn-nav-support{
+  background:#ff7a00!important;background-image:none!important;color:#0a0a0a!important;
+  border:1px solid #ff7a00!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .btn-nav-support :is(span,svg,i){color:#0a0a0a!important}
+html body nav.lumina-nav .btn-nav-support:hover{background:#ffffff!important;color:#0a0a0a!important;border-color:#ffffff!important}
+html body nav.lumina-nav .cc-auth-user-pill{
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .cc-auth-user-pill:hover{border-color:#ff7a00!important}
+html body nav.lumina-nav :is(.cc-auth-user-name,.user-nav-name){color:#ffffff!important;text-shadow:none!important}
+html body nav.lumina-nav .cc-auth-user-chevron{color:#ff7a00!important}
+html body nav.lumina-nav .cc-auth-avatar-img{border:2px solid #ff7a00!important;box-shadow:none!important}
+html body nav.lumina-nav .cc-auth-online-dot{background:#ff7a00!important;border-color:#ffffff!important;box-shadow:none!important}
+html body nav.lumina-nav :is(a,button,.cc-auth-user-pill):focus-visible{
+  outline:3px solid #ff7a00!important;outline-offset:2px!important;
+}
+html body .lumina-mobile-auth-bar{
+  background:#0a0a0a!important;color:#ffffff!important;border-bottom:1px solid rgba(255,122,0,.55)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body .lumina-mobile-auth-bar :is(a,button,span){color:#ffffff!important}
+html body .lumina-mobile-auth-bar .mobile-auth-btn-login{color:#ff7a00!important}
+</style>
+<style id="cc-gorna-belka-logo-1442">
+/* 31.12.2026 14:42 — Czarek: czarna górna belka, oficjalne logo Christian Culture zamiast „L” LUMINA, napis LUMINA, ikony konturowe pomarańczowe */
+html body nav.lumina-nav .nav-logo-text img.cc-official-logo{
+  width:40px!important;height:40px!important;object-fit:contain!important;
+  background:transparent!important;background-image:none!important;
+  border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .cc-top-ico{
+  width:20px;height:20px;flex:0 0 auto;color:#ff7a00;
+  fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+html body nav.lumina-nav .cc-top-ico *{fill:none;stroke:currentColor}
+html body nav.lumina-nav .nav-search-bar-wrap .search-icon{width:18px;height:18px;margin-right:8px;color:#ff7a00!important}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-action .cc-top-ico{color:#0a0a0a}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-close .cc-top-ico,
+html body nav.lumina-nav .nav-search-bar-wrap .btn-mobile-search-dismiss .cc-top-ico{color:#0a0a0a}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) :is(i,svg){color:#ff7a00!important}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) svg{fill:none!important;stroke:currentColor!important}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) svg *{fill:none!important;stroke:currentColor!important}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover :is(i,svg){color:#0a0a0a!important}
+html body nav.lumina-nav #registerCtaBtn :is(i,svg){color:#0a0a0a!important}
+html body nav.lumina-nav .cc-auth-user-chevron{width:16px;height:16px;color:#ff7a00!important}
+@media(max-width:640px){
+  html body nav.lumina-nav .nav-logo-text img.cc-official-logo{width:36px!important;height:36px!important}
+}
+</style>
+<style id="cc-logo-gwiazdka-1526">
+/* 31.12.2026 15:26 — Czarek: oficjalne logo z jego grafiki zamiast „L”, naprawiona gwiazdka; gwiazdka i dzwonek konturowe pomarańczowe */
+html body nav.lumina-nav .nav-logo-text img.cc-official-logo{
+  width:40px!important;height:40px!important;object-fit:contain!important;
+  background:transparent!important;background-image:none!important;
+  border:0!important;border-radius:50%!important;box-shadow:none!important;flex:0 0 auto!important;
+}
+html body nav.lumina-nav .cc-topbar-fav-btn{
+  width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;
+  padding:0!important;margin:0!important;border-radius:50%!important;
+  background:#0a0a0a!important;background-image:none!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  color:#ff7a00!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  transform:none!important;overflow:visible!important;
+}
+html body nav.lumina-nav .cc-topbar-fav-btn svg.cc-fav-star-icon{
+  width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;
+  display:block!important;fill:none!important;stroke:#ff7a00!important;stroke-width:1.8!important;
+  stroke-linecap:round!important;stroke-linejoin:round!important;transform:none!important;animation:none!important;
+}
+html body nav.lumina-nav .cc-topbar-fav-btn svg.cc-fav-star-icon polygon{fill:none!important;stroke:#ff7a00!important}
+html body nav.lumina-nav .cc-topbar-fav-btn:hover{background:#ff7a00!important;border-color:#ff7a00!important;transform:none!important}
+html body nav.lumina-nav .cc-topbar-fav-btn:hover svg.cc-fav-star-icon{stroke:#0a0a0a!important;transform:none!important}
+html body nav.lumina-nav .cc-topbar-fav-btn:hover svg.cc-fav-star-icon polygon{fill:none!important;stroke:#0a0a0a!important}
+html body nav.lumina-nav .cc-topbar-fav-btn.is-active{background:#0a0a0a!important;border-color:#ff7a00!important;box-shadow:none!important}
+html body nav.lumina-nav .cc-topbar-fav-btn.is-active svg.cc-fav-star-icon{fill:#ff7a00!important;stroke:#ff7a00!important;transform:none!important;animation:none!important}
+html body nav.lumina-nav .cc-topbar-fav-btn.is-active svg.cc-fav-star-icon polygon{fill:#ff7a00!important;stroke:#ff7a00!important}
+html body nav.lumina-nav .cc-topbar-fav-btn.is-active:hover{background:#ff7a00!important}
+html body nav.lumina-nav .cc-topbar-fav-btn.is-active:hover svg.cc-fav-star-icon{fill:#0a0a0a!important;stroke:#0a0a0a!important}
+html body nav.lumina-nav .cc-topbar-fav-btn.is-active:hover svg.cc-fav-star-icon polygon{fill:#0a0a0a!important;stroke:#0a0a0a!important}
+html body nav.lumina-nav .notif-bell-btn{
+  width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;
+  background:#0a0a0a!important;border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+}
+html body nav.lumina-nav .notif-bell-btn svg.cc-bell-ico{
+  width:20px!important;height:20px!important;display:block!important;
+  fill:none!important;stroke:#ff7a00!important;stroke-width:1.8!important;
+  stroke-linecap:round!important;stroke-linejoin:round!important;
+}
+html body nav.lumina-nav .notif-bell-btn svg.cc-bell-ico path{fill:none!important;stroke:#ff7a00!important}
+html body nav.lumina-nav .notif-bell-btn:hover{background:#ff7a00!important;border-color:#ff7a00!important}
+html body nav.lumina-nav .notif-bell-btn:hover svg.cc-bell-ico{stroke:#0a0a0a!important}
+html body nav.lumina-nav .notif-bell-btn:hover svg.cc-bell-ico path{fill:none!important;stroke:#0a0a0a!important}
+html body nav.lumina-nav :is(.cc-topbar-fav-btn,.notif-bell-btn):focus-visible{outline:3px solid #ff7a00!important;outline-offset:2px!important}
+@media(max-width:640px){
+  html body nav.lumina-nav .nav-logo-text img.cc-official-logo{width:36px!important;height:36px!important}
+}
+</style>
+<style id="cc-premium-audyt-1559">
+/* 31.12.2026 15:59 — Czarek: dalej portal LUMINA premium, maks. 3 kolory czarny/biały/pomarańcz, ikony konturowe */
+:root{
+  --cc-gold:#ff7a00!important;--cc-gold-glow:#ff7a00!important;--cc-ember:#ff7a00!important;
+  --accent-purple:#ff7a00!important;--accent-cyan:#ff7a00!important;--accent-magenta:#ff7a00!important;
+}
+html body :is(i.fa-solid.fa-heart,i.fa-solid.fa-bell,i.fa-solid.fa-star,i.fa-solid.fa-paper-plane,i.fa-solid.fa-comment,i.fa-solid.fa-message,i.fa-solid.fa-user,i.fa-solid.fa-circle-check,i.fa-solid.fa-bookmark,i.fa-solid.fa-eye,i.fa-solid.fa-calendar,i.fa-solid.fa-clock,i.fa-solid.fa-image,i.fa-solid.fa-thumbs-up){font-weight:400!important}
+html body :is(.active,.is-active,.liked,.selected) :is(i.fa-solid.fa-heart,i.fa-solid.fa-star,i.fa-solid.fa-bookmark,i.fa-solid.fa-thumbs-up){font-weight:900!important}
+html body :is(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #ff7a00!important;outline-offset:2px!important}
+::selection{background:#ff7a00!important;color:#0a0a0a!important}
+@media (prefers-reduced-motion:reduce){
+  html body *,html body *::before,html body *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+<style id="cc-gwiazdka-bez-kwadratu-1604">
+/* 31.12.2026 16:04 — Czarek: usunąć kwadracik wokół gwiazdki; sama pomarańczowa konturowa gwiazdka wycentrowana w czarnym okrągłym przycisku. Przyczyna: reguła [class*="star"]/[class*="fav"] dawała ramkę samemu SVG ikony. Dzwonek sprawdzony tak samo. */
+html body nav.lumina-nav .lumina-nav-actions :is(.cc-topbar-fav-btn,.notif-bell-btn,.nav-circle-btn,.nav-action-btn,.nav-menu-btn) :is(svg,i,img){
+  border:0!important;outline:none!important;box-shadow:none!important;
+  background:transparent!important;background-image:none!important;border-radius:0!important;
+}
+html body nav.lumina-nav :is(.cc-topbar-fav-btn,.notif-bell-btn){
+  border-radius:50%!important;overflow:visible!important;
+}
+html body nav.lumina-nav .cc-topbar-fav-btn svg.cc-fav-star-icon,
+html body nav.lumina-nav .notif-bell-btn svg.cc-bell-ico{
+  margin:0 auto!important;flex:0 0 auto!important;
+}
+</style>
+
+<style id="cc-hero-czarka-1632">
+/* LUMINA hero 31.12.2026 16:32 — grafika Czarka, para po prawej, tekst po lewej.
+   Poza zdjęciem tylko czerń, biel i pomarańcz. Bez cieni pod literami. */
+html body .hero-section{min-height:clamp(380px,38vw,500px)!important;justify-content:flex-start!important;align-items:center!important;text-align:left!important;padding:36px clamp(20px,5vw,72px) 88px!important;overflow:hidden!important;cursor:default!important;background:#fff!important}
+html body .hero-bg{height:100%!important;background:#fff!important}
+html body .hero-bg img{height:100%!important;object-fit:cover!important;object-position:76% 12%!important;-webkit-mask-image:none!important;mask-image:none!important}
+html body .hero-overlay{display:block!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 34%,rgba(255,255,255,.42) 55%,rgba(255,255,255,0) 72%)!important}
+html body .hero-content{width:min(560px,52vw)!important;max-width:560px!important;flex:0 1 auto!important;margin:0 auto 0 0!important;padding:0!important;text-align:left!important}
+html body .hero-intro-wrapper{text-align:left!important;margin:0!important;max-width:100%!important}
+html body .hero-intro-wrapper>div:first-child,html body .hero-pill-badge{display:none!important}
+html body .hero-title{color:#0a0a0a!important;-webkit-text-fill-color:#0a0a0a!important;font-size:clamp(2.5rem,4.2vw,3.7rem)!important;line-height:1.04!important;margin:0 0 14px!important;text-align:left!important;text-shadow:none!important;text-wrap:balance;max-width:100%!important}
+html body .hero-title .cc-hero-title-sub{display:block;font-size:.62em;line-height:1.12;margin-top:6px}
+html body .hero-subtitle{color:#0a0a0a!important;max-width:540px!important;margin:0!important;font-size:1rem!important;line-height:1.55!important;text-align:left!important;text-shadow:none!important}
+html body .hero-cta-actions{justify-content:flex-start!important}
+html body .btn-hero-join-prominent{background:#ff7a00!important;color:#0a0a0a!important;box-shadow:none!important}
+html body .btn-hero-join-prominent i{color:#0a0a0a!important}
+html body .btn-hero-login-subtle{background:#fff!important;color:#0a0a0a!important;border:1px solid #0a0a0a!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html body .btn-hero-login-subtle i{color:#ff7a00!important}
+html body .hero-intro-wrapper>p.lumina-guest-only{color:#0a0a0a!important;text-align:left!important;margin-left:0!important}
+html body .hero-section.faces-revealed .hero-content{opacity:1!important;pointer-events:auto!important;transform:none!important}
+html body #luminaMemberWelcome.lumina-member-welcome{position:relative!important;z-index:8!important;box-sizing:border-box!important;width:100%!important;max-width:1240px!important;margin:16px auto 0!important;padding:0 clamp(16px,5vw,72px)!important;text-align:left!important}
+html body #luminaMemberWelcome .lumina-member-welcome-card{box-sizing:border-box!important;width:min(560px,100%)!important;max-width:560px!important;margin:0 auto 0 0!important;background:#fff!important;color:#0a0a0a!important;border:1px solid #ff7a00!important;border-radius:18px!important;box-shadow:none!important;text-shadow:none!important}
+html body #luminaMemberWelcome .lumina-member-welcome-action{background:#ff7a00!important;color:#0a0a0a!important;font-weight:800!important}
+html body #luminaMemberWelcome .lumina-member-welcome-close{width:44px!important;height:44px!important;right:6px!important;top:6px!important;color:#0a0a0a!important}
+html body .cc-hero-tiles{box-sizing:border-box;max-width:1240px;margin:18px auto 10px;padding:0 clamp(16px,5vw,72px);display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;z-index:7}
+html body .cc-hero-tile{box-sizing:border-box;min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:16px 10px;background:#fff;color:#0a0a0a;border:1px solid #0a0a0a;border-radius:16px;text-decoration:none;font-weight:800;font-size:1rem;text-align:center;text-shadow:none;transition:border-color .2s ease,transform .2s ease}
+html body .cc-hero-tile svg{width:32px;height:32px;fill:none;stroke:#ff7a00;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html body .cc-hero-tile:hover{border-color:#ff7a00;transform:translateY(-2px)}
+html body .cc-hero-tile:focus-visible,html body #luminaMemberWelcome :is(a,button):focus-visible{outline:3px solid #ff7a00!important;outline-offset:3px!important}
+html[data-lumina-theme="dark"] body .hero-section,html[data-lumina-theme="dark"] body .hero-bg{background:#0a0a0a!important}
+html[data-lumina-theme="dark"] body .hero-overlay{background:linear-gradient(90deg,rgba(10,10,10,.97) 0%,rgba(10,10,10,.9) 34%,rgba(10,10,10,.42) 55%,rgba(10,10,10,0) 72%)!important}
+html[data-lumina-theme="dark"] body .hero-title{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-lumina-theme="dark"] body .hero-subtitle,html[data-lumina-theme="dark"] body .hero-intro-wrapper>p.lumina-guest-only{color:#fff!important}
+html[data-lumina-theme="dark"] body .btn-hero-login-subtle{background:#0a0a0a!important;color:#fff!important;border-color:#fff!important}
+html[data-lumina-theme="dark"] body #luminaMemberWelcome .lumina-member-welcome-card{background:#0a0a0a!important;color:#fff!important}
+html[data-lumina-theme="dark"] body #luminaMemberWelcome .lumina-member-welcome-close{color:#fff!important}
+html[data-lumina-theme="dark"] body .cc-hero-tile{background:#0a0a0a;color:#fff;border-color:#fff}
+@media(max-width:1100px){html body .hero-content{width:min(500px,46vw)!important}html body .hero-title{font-size:clamp(2.2rem,4vw,3rem)!important}}
+@media(max-width:700px){
+ html body .hero-section{min-height:640px!important;align-items:flex-start!important;padding:28px 20px 84px!important}
+ html body .hero-bg img{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:68%!important;object-position:100% 8%!important}
+ html body .hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.94) 30%,rgba(255,255,255,.25) 48%,rgba(255,255,255,0) 80%)!important}
+ html[data-lumina-theme="dark"] body .hero-overlay{background:linear-gradient(180deg,rgba(10,10,10,.97) 0%,rgba(10,10,10,.94) 30%,rgba(10,10,10,.25) 48%,rgba(10,10,10,0) 80%)!important}
+ html body .hero-content{width:min(330px,92vw)!important;max-width:330px!important}
+ html body .hero-title{font-size:2.35rem!important}
+ html body .hero-subtitle{font-size:.94rem!important;max-width:320px!important}
+ html body .hero-cta-actions{align-items:flex-start!important}
+ html body #luminaMemberWelcome.lumina-member-welcome{margin-top:16px!important;padding:0 16px!important}
+ html body #luminaMemberWelcome .lumina-member-welcome-close{top:50%!important;transform:translateY(-50%)!important}
+ html body .cc-hero-tiles{grid-template-columns:repeat(2,1fr);gap:12px;padding:0 16px}
+ html body .cc-hero-tile{min-height:88px}
+}
+@media(prefers-reduced-motion:reduce){html body .cc-hero-tile{transition:none!important}html body .cc-hero-tile:hover{transform:none!important}}
+</style>
 </head>
 <body class="user-is-guest">
     <a class="lumina-skip-link" href="#odkrywaj">Przejdź do społeczności</a>
@@ -4862,29 +5168,29 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
     <nav class="lumina-nav">
         <div class="nav-brand-group">
         <a href="index.html" class="nav-logo-text" style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
-            <img loading="lazy" decoding="async" src="/images/lumina/lumina-icon-transparent.png" alt="LUMINA Logo" onerror="this.onerror=null; this.src='/lumina_icon.jpg';" style="width: 34px; height: 34px; border-radius: 50%; object-fit: contain; background: rgba(15,23,42,0.8); border: 2px solid rgba(196,163,90,0.8); box-shadow: 0 0 12px rgba(196,163,90,0.4);">
-            <span style="font-weight: 800; letter-spacing: 1.5px;">LUMINA</span>
+            <img class="cc-official-logo" loading="eager" decoding="async" src="/images/logo-christian-culture-czarka.svg?v=20261231_logo_czarka_1526" alt="Logo Christian Culture" width="40" height="40" style="width:40px;height:40px;object-fit:contain;background:transparent;border:0;border-radius:50%;box-shadow:none;">
+            <span style="font-weight: 800; letter-spacing: 1.5px; color:#ffffff;">LUMINA</span>
         </a>
 
         <!-- Mobile Search Icon Button (Widoczna TYLKO na urządzeniach mobilnych) -->
         <button type="button" class="nav-circle-btn mobile-nav-search-btn" id="mobileNavSearchBtn" onclick="toggleMobileNavbarSearch()" data-i18n-title="nav.searchTitle" title="Szukaj na portalu LUMINA" aria-label="Szukaj">
-            <i class="fa-solid fa-magnifying-glass"></i>
+            <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
         </button>
 
         <!-- Belka Wyszukiwarki w Nawigacji Głównej LUMINA -->
         <div class="nav-search-bar-wrap" id="navSearchWrapper">
             <div class="universal-search-container" id="universalSearchBox" onclick="event.stopPropagation()">
                 <div class="search-input-wrapper">
-                    <i class="fa-solid fa-magnifying-glass search-icon" style="color: #c084fc; font-size: 0.9rem; margin-right: 8px;"></i>
+                    <svg class="cc-top-ico search-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
                     <input type="text" id="omniSearchInput" class="omni-search-input" data-i18n-placeholder="search_placeholder" placeholder="Szukaj osób, miast, powołań..." oninput="handleOmniSearchInput(this.value)" onkeydown="if(event.key==='Enter') executeOmniSearch()" autocomplete="off">
                     <button type="button" class="btn-omni-close" id="omniClearBtn" onclick="clearOmniSearch(event)" title="Wyczyść" style="background:transparent; border:none; color:#94a3b8; font-size:0.95rem; cursor:pointer; padding:4px 6px; display:none; transition:color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#94a3b8'">
-                        <i class="fa-solid fa-xmark"></i>
+                        <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
                     </button>
                     <button type="button" class="btn-omni-action" onclick="executeOmniSearch()" title="Szukaj">
-                        <i class="fa-solid fa-arrow-right"></i>
+                        <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
                     </button>
                     <button type="button" class="btn-mobile-search-dismiss" onclick="closeMobileNavbarSearch()" title="Zamknij wyszukiwarkę" aria-label="Zamknij">
-                        <i class="fa-solid fa-xmark"></i>
+                        <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
                     </button>
                 </div>
                 <!-- Dynamic Live Results Dropdown -->
@@ -4898,99 +5204,50 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
             <!-- Public navigation must remain usable before auth restores or when signed out. -->
             <div class="lumina-guest-only" id="luminaGuestNav" style="align-items:center; gap:8px;">
                 <a class="nav-menu-btn" href="/tablica" aria-label="Otwórz Tablicę LUMINA" title="Tablica LUMINA" style="min-height:44px;">
-                    <i class="fa-solid fa-table-cells" aria-hidden="true"></i>
+                    <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg>
                     <span class="nav-btn-text">Tablica</span>
                 </a>
                 <a class="nav-menu-btn" id="authCtaBtn" href="/lumina-login" aria-label="Zaloguj się do LUMINA" title="Zaloguj się do LUMINA" style="min-height:44px;">
-                    <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
+                    <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg>
                     <span class="nav-btn-text">Zaloguj</span>
                 </a>
                 <a class="nav-menu-btn" id="registerCtaBtn" href="/lumina-login" onclick="if(window.openAuth){event.preventDefault();openAuth('register');}" aria-label="Załóż profil w LUMINA" title="Załóż profil w LUMINA" style="min-height:44px;background:#FF7A00;color:#111111;font-weight:800;border-radius:999px;">
-                    <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+                    <svg class="cc-top-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M18 8v6M15 11h6"/></svg>
                     <span class="nav-btn-text">Załóż profil</span>
                 </a>
             </div>
-            <!-- Menu Nawigacji LUMINA (Wysuwany Drawer) -->
-            <div class="nav-menu-wrapper" style="position:relative; display:inline-flex; align-items:center; flex-shrink:0;">
-                <button type="button" 
-                        class="nav-menu-btn" 
-                        id="topNavMenuBtn"
-                        aria-haspopup="true"
-                        aria-controls="topNavDrawer"
-                        aria-expanded="false"
-                        onclick="toggleTopNavDrawer(event)" 
-                        data-i18n-title="nav.menuTitle"
-                        title="Menu Nawigacji LUMINA">
-                    <i class="fa-solid fa-compass" style="color:#D4B578; font-size:1.05rem;" aria-hidden="true"></i>
-                    <span class="nav-btn-text" data-i18n="nav.menu">Menu</span>
-                    <i class="fa-solid fa-chevron-down nav-btn-chevron" id="topNavMenuChevron" style="font-size:0.7rem; color:#cbd5e1; transition:transform 0.25s ease;"></i>
-                </button>
-
-                <!-- Wysuwany panel nawigacji (Glassmorphism Drawer) -->
-                <div class="top-nav-drawer" id="topNavDrawer" role="region" aria-label="Menu nawigacji LUMINA" aria-hidden="true" style="display:none; position:absolute; top:calc(100% + 10px); right:0; width:260px; background:rgba(14,14,18,0.97); border:1.5px solid rgba(196,163,90,0.42); border-radius:20px; box-shadow:0 20px 50px rgba(0,0,0,0.85); backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); padding:10px; z-index:10002; flex-direction:column; gap:4px;">
-                    <!-- 🌐 Wybór Języka w Menu LUMINA (Standard @SMCC 44x44px) -->
-                    <div class="drawer-lang-selector" id="drawerLangSelector" style="display:flex; flex-direction:column; gap:8px; padding:10px 12px; margin-bottom:8px; background:rgba(255,255,255,0.04); border:1px solid rgba(196,163,90,0.34); border-radius:14px;">
-                        <div class="drawer-lang-header" style="display:flex; align-items:center; justify-content:space-between; font-size:0.82rem; font-weight:700; color:#f8fafc;">
-                            <div style="display:flex; align-items:center; gap:8px;">
-                                <i class="fa-solid fa-globe" style="color:#D4B578; font-size:1.05rem;"></i>
-                                <span data-i18n="nav.languageSelect">Język</span>
-                            </div>
-                            <button type="button" 
-                                    class="nav-lang-badge" 
-                                    id="luminaGlobalLangBtn" 
-                                    onclick="toggleLanguage()"
-                                    data-i18n-title="nav_lang_toggle" 
-                                    title="Zmień język (PL / EN / ES / FR)"
-                                    style="font-size:0.75rem; font-weight:800; color:#D4B578; background:rgba(196,163,90,0.15); padding:3px 8px; border-radius:8px; border:1px solid rgba(196,163,90,0.38); cursor:pointer; touch-action:manipulation;">
-                                <span id="navLangBadgeText">PL</span> ↻
-                            </button>
-                        </div>
-                        <div class="drawer-lang-pills" style="display:flex; gap:5px;">
-                            <button type="button" class="drawer-lang-pill" data-lang="pl" title="Polski">PL</button>
-                            <button type="button" class="drawer-lang-pill" data-lang="en" title="English">EN</button>
-                            <button type="button" class="drawer-lang-pill" data-lang="es" title="Español">ES</button>
-                            <button type="button" class="drawer-lang-pill" data-lang="fr" title="Français">FR</button>
-                        </div>
-                    </div>
-                    <a href="index.html" class="drawer-nav-item" onclick="closeTopNavDrawer()"><i class="fa-solid fa-house" style="color:#38bdf8;"></i> <span data-i18n="nav.radioHome">Strona Główna Radia</span></a>
-                    <a href="lumina" class="drawer-nav-item" onclick="closeTopNavDrawer()"><i class="fa-solid fa-wand-magic-sparkles" style="color:#D4B578;"></i> <span data-i18n="nav.luminaPortal">Portal LUMINA</span></a>
-                    <a href="tablica" class="drawer-nav-item" onclick="closeTopNavDrawer()"><i class="fa-solid fa-rectangle-list" style="color:#E2CC9A;"></i> <span data-i18n="nav.communityFeed">Tablica Społeczności</span></a>
-                    <a href="rolki" class="drawer-nav-item" onclick="closeTopNavDrawer()"><i class="fa-solid fa-clapperboard" style="color:#FF7A00;"></i> <span data-i18n="nav.shortsFeed">Rolki Wiary 9:16</span></a>
-                    <a href="lumina.html#odkrywaj" class="drawer-nav-item" onclick="closeTopNavDrawer(); if(typeof scrollToSection==='function') scrollToSection('odkrywaj');"><i class="fa-solid fa-compass" style="color:#C4A35A;"></i> <span data-i18n="nav.discoverProfiles">Odkrywaj Profile</span></a>
-                    <button type="button" class="drawer-nav-item" onclick="closeTopNavDrawer(); if(typeof openDirectMessagesModal==='function') openDirectMessagesModal(); else if(typeof openMessageModal==='function') openMessageModal(); else if(typeof openLuminaChatModal==='function') openLuminaChatModal();"><i class="fa-solid fa-comments" style="color:#34d399;"></i> <span data-i18n="nav.messagesChat">Wiadomości & Czat</span></button>
-                    <button type="button" class="drawer-nav-item" onclick="closeTopNavDrawer(); if(typeof openShareLuminaModal==='function') openShareLuminaModal();"><i class="fa-solid fa-share-nodes" style="color:#D4B578;"></i> <span data-i18n="nav.recommendPortal">Polecaj Portal</span></button>
-                    <a href="javascript:void(0)" onclick="closeTopNavDrawer(); if(typeof handleMyProfileNavigation==='function') handleMyProfileNavigation(event);" class="drawer-nav-item" id="drawerMyProfileLink"><i class="fa-solid fa-user" style="color:#E2CC9A;"></i> <span data-i18n="nav.myProfile">Mój Profil</span></a>
-                    <button type="button" class="drawer-nav-item" onclick="closeTopNavDrawer(); if(typeof openPersonalSettingsModal==='function') openPersonalSettingsModal();"><i class="fa-solid fa-sliders" style="color:#C4A35A;"></i> <span>Ustawienia aplikacji</span></button>
-                    <button type="button" class="drawer-nav-item" onclick="closeTopNavDrawer(); if(typeof openRssSubscriptionModal==='function') openRssSubscriptionModal();"><i class="fa-solid fa-square-rss" style="color:#FF8C33;"></i> <span>Podcast &amp; RSS Hub</span></button>
-                    
-                    <div style="height:1px; background:rgba(255,255,255,0.08); margin:6px 0;"></div>
-                    
-                    <button type="button" class="drawer-nav-item" id="drawerAuthCtaBtn" onclick="closeTopNavDrawer(); if(typeof openAuth==='function') openAuth(); else if(typeof openAuthModal==='function') openAuthModal();" style="background:#FF7A00; color:#fff; font-weight:800; border-radius:12px; justify-content:center;">
-                        <i class="fa-solid fa-arrow-right-to-bracket"></i> <span data-i18n="nav.authLogin">Zaloguj</span>
-                    </button>
-                </div>
+            <!-- Panel użytkownika LUMINA (otwierany przyciskiem użytkownika / awatarem, bez osobnego Menu) -->
+            <div class="nav-menu-wrapper">
+                <!-- Jeden panel użytkownika w dwóch kolumnach -->
+                <div class="top-nav-drawer" id="topNavDrawer" role="region" aria-label="Panel użytkownika LUMINA" aria-hidden="true" style="display:none;position:absolute;top:calc(100% + 10px);right:0;z-index:10002;flex-direction:column">
+<div class="cc-up-grid"><div class="cc-up-col"><div class="drawer-lang-selector" id="drawerLangSelector" style="display:flex;flex-direction:column;gap:8px;padding:10px 12px;margin-bottom:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,122,0,.35);border-radius:14px">
+<div style="display:flex;align-items:center;justify-content:space-between;font-size:.82rem;font-weight:700;color:#fff"><div style="display:flex;align-items:center;gap:8px"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span data-i18n="nav.languageSelect">Język</span></div>
+<button type="button" class="nav-lang-badge" id="luminaGlobalLangBtn" onclick="toggleLanguage()" title="Zmień język (PL / EN / ES / FR)" style="min-height:44px;font-size:.75rem;font-weight:800;color:#ff7a00;background:rgba(255,122,0,.15);padding:3px 8px;border-radius:8px;border:1px solid rgba(255,122,0,.4);cursor:pointer"><span id="navLangBadgeText">PL</span> ↻</button></div>
+<div class="drawer-lang-pills" style="display:flex;gap:5px">
+<button type="button" class="drawer-lang-pill" data-lang="pl" title="Polski">PL</button><button type="button" class="drawer-lang-pill" data-lang="en" title="English">EN</button><button type="button" class="drawer-lang-pill" data-lang="es" title="Español">ES</button><button type="button" class="drawer-lang-pill" data-lang="fr" title="Français">FR</button></div></div><a href="index.html" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M9 20v-6h6v6"/></svg><span data-i18n="nav.radioHome">Strona Główna Radia</span></a><a href="lumina" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span data-i18n="nav.luminaPortal">Portal LUMINA</span></a><a href="tablica" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span data-i18n="nav.communityFeed">Tablica Społeczności</span></a><a href="rolki" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Shorts Feed</span></a><a href="lumina.html#odkrywaj" class="drawer-nav-item " onclick="closeTopNavDrawer(); if(typeof scrollToSection==='function') scrollToSection('odkrywaj');"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4-2 2-4z"/></svg><span data-i18n="nav.discoverProfiles">Odkrywaj Profile</span></a><button type="button" class="drawer-nav-item " onclick="closeTopNavDrawer(); if(typeof openShareLuminaModal==='function') openShareLuminaModal();"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.5 10.5l7-3M8.5 13.5l7 3"/></svg><span data-i18n="nav.recommendPortal">Polecaj Portal</span></button><a href="javascript:void(0)" class="drawer-nav-item " onclick="closeTopNavDrawer(); if(typeof handleMyProfileNavigation==='function') handleMyProfileNavigation(event);"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span data-i18n="nav.myProfile">Mój Profil</span></a><button type="button" class="drawer-nav-item " onclick="closeTopNavDrawer(); if(typeof openRssSubscriptionModal==='function') openRssSubscriptionModal();"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.6"/></svg><span>Podcast &amp; RSS Hub</span></button></div><div class="cc-up-col"><button type="button" class="drawer-nav-item " onclick="closeTopNavDrawer(); if(typeof openDirectMessagesModal==='function') openDirectMessagesModal(); else if(typeof openMessageModal==='function') openMessageModal(); else if(typeof openLuminaChatModal==='function') openLuminaChatModal();"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg><span data-i18n="nav.messagesChat">Wiadomości &amp; Czat</span></button><a href="/lumina" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/></svg><span>Odkrywaj Portal</span></a><a href="/wizytowka" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 17c.7-1.6 1.7-2.4 3-2.4s2.3.8 3 2.4M14 9h5M14 13h5"/></svg><span>Załóż wizytówkę</span></a><a href="/news" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="15" height="14" rx="2"/><path d="M18 9h2a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2M7 9h7M7 13h7M7 17h5"/></svg><span>Portal CCN</span></a><a href="/Ewangelia" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l18-7-5 7 5 7z"/><path d="M16 12H8"/></svg><span>Dobra Nowina</span></a><a href="/topTEN/" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8M12 18v3"/></svg><span>Top 10</span></a><a href="/wyszukiwarka" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Wyszukiwarka</span></a><a href="/ai/aplikacja" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span>AI dla Jezusa</span></a><a href="/biznes" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/></svg><span>Biznes Hub CC</span></a><a href="/kultura" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M3 10l9-6 9 6z"/></svg><span>Centrum Kultury</span></a><a href="/akademia" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg><span>Akademia Biblijna</span></a><a href="/vod" class="drawer-nav-item " onclick="closeTopNavDrawer()"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Kino VOD</span></a></div></div>
+<div class="cc-up-footer"><button type="button" class="drawer-nav-item " onclick="closeTopNavDrawer(); if(typeof openPersonalSettingsModal==='function') openPersonalSettingsModal();"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg><span>Ustawienia aplikacji</span></button><button type="button" class="drawer-nav-item cc-up-logout" onclick="closeTopNavDrawer(); if(window.handleLogout) handleLogout(); else if(window.ccLogout) ccLogout();"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg><span>Wyloguj się</span></button></div><button type="button" class="drawer-nav-item" id="drawerAuthCtaBtn" onclick="closeTopNavDrawer(); if(typeof openAuth==='function') openAuth(); else if(typeof openAuthModal==='function') openAuthModal();" style="background:#ff7a00;color:#fff;font-weight:800;border-radius:12px;justify-content:center;margin-top:10px"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H5v14h5M14 8l4 4-4 4M18 12H9"/></svg><span data-i18n="nav.authLogin">Zaloguj</span></button></div>
             </div>
 
             <!-- 3. Wsparcie Dzieła (DONORBOX CTA) -->
             <button type="button" class="btn-nav-support" onclick="openSupportModal()" data-i18n-title="nav.supportTitle" title="Wspieraj Dzieło LUMINA">
-                <i class="fa-solid fa-hand-holding-heart"></i>
+                <svg class="cc-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.2c-1.8-2-4.6-.6-4.6 1.3 0 1.7 2 3.2 4.6 4.7 2.6-1.5 4.6-3 4.6-4.7 0-1.9-2.8-3.3-4.6-1.3Z"/><path d="M3 15.5c2.5.2 4.5 1 6 2.5l1.8 1.8a2.2 2.2 0 0 0 3.1 0l.4-.4M21 15.5c-1.8.1-3.4.6-4.7 1.5"/></svg>
                 <span class="btn-nav-cta-text" data-i18n="nav.support">Wspieraj</span>
             </button>
 
-            <!-- 3b. Przełącznik motywu (Jasny / Ciemny) na górnej belce -->
-            <button type="button" class="lumina-theme-switch-pill nav-theme-switch-btn" id="luminaThemeSwitchBtn" onclick="toggleLuminaTheme()" title="Przełącz motyw (Jasny / Ciemny)" aria-label="Przełącz motyw (Jasny / Ciemny)">
-                <i class="fa-solid fa-moon theme-icon" id="luminaThemeIcon"></i>
-            </button>
+            <!-- Czarek 31.12.2026 13:06 CET: bez przycisku motywu na górnej belce.
+                 Motyw jasny / ciemny tylko w prawym panelu (#ccTheme);
+                 data-no-theme-switch na <html> blokuje ponowne wstrzyknięcie
+                 przycisku przez lumina-theme-manager.js. -->
 
             <!-- 4. User Avatar Profile (when logged in) -->
             <div class="user-nav-profile cc-auth-widget-container" id="userNavProfile" data-cc-auth-mount="true" style="display:none; align-items:center; gap:6px; flex-shrink:0;">
-                <div class="cc-auth-user-pill" onclick="window.toggleCcUserDropdown ? window.toggleCcUserDropdown(event) : handleMyProfileNavigation(event)" title="Twoje Konto LUMINA">
+                <div class="cc-auth-user-pill" role="button" tabindex="0" aria-haspopup="true" aria-controls="topNavDrawer" aria-expanded="false" aria-label="Panel użytkownika LUMINA" title="Panel użytkownika LUMINA">
                     <div class="cc-auth-avatar-wrap">
                         <img loading="lazy" decoding="async" src="icon.png" alt="Avatar" class="user-nav-avatar cc-auth-avatar-img" id="userNavAvatar">
                         <span class="cc-auth-online-dot"></span>
                     </div>
                     <span class="user-nav-name cc-auth-user-name" id="userNavName"></span>
-                    <i class="fa-solid fa-chevron-down cc-auth-user-chevron"></i>
+                    <svg class="cc-top-ico cc-auth-user-chevron" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
                 </div>
             </div>
         </div>
@@ -5008,7 +5265,7 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
     <!-- ══════════ HERO SECTION ══════════ -->
     <header class="hero-section" id="heroHeader">
         <div class="hero-bg" id="heroBg">
-            <img id="heroBgImg" src="assets/lumina-hero-light-20261003.webp" width="1300" height="500" alt="LUMINA Hero Wallpaper" fetchpriority="high" loading="eager" decoding="async" onerror="this.onerror=null; this.src='assets/lumina-hero-light-20261003.webp';">
+            <img id="heroBgImg" data-cc-hero-fixed="czarka-1632" src="assets/lumina-hero-czarka-1632.svg?v=20261231_1632" width="1920" height="1080" alt="Uśmiechnięta para w świetle — LUMINA, Chrześcijańska Sieć Relacji" fetchpriority="high" loading="eager" decoding="async" onerror="this.onerror=null; this.src='assets/lumina-hero-czarka-1632.svg?v=20261231_1632';">
             <script>
             (function() {
                 try {
@@ -5017,7 +5274,7 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
                             (new URLSearchParams(window.location.search).get('theme'));
                     if (t === 'dark') {
                         var el = document.getElementById('heroBgImg');
-                        if (el) el.src = 'assets/lumina-hero-20261003.webp';
+                        if (el) el.src = 'assets/lumina-hero-czarka-1632.svg?v=20261231_1632';
                     }
                 } catch(e) {}
             })();
@@ -5056,6 +5313,13 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
     <!-- ══════════ CARDS ══════════ -->
     <div id="luminaMemberWelcome" class="lumina-member-welcome"></div>
     <script defer src="/js/lumina-member-welcome.js?v=20261009_welcome1"></script>
+
+    <nav class="cc-hero-tiles" aria-label="Główne obszary LUMINA">
+        <a class="cc-hero-tile" href="#odkrywaj" data-cc-tile-icon="spolecznosc-ludzie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.2" r="3"/><circle cx="5.2" cy="9.2" r="2.3"/><circle cx="18.8" cy="9.2" r="2.3"/><path d="M6.8 19c.5-3.2 2.5-4.8 5.2-4.8s4.7 1.6 5.2 4.8"/><path d="M2.8 18.2c.3-2.4 1.6-3.7 3.6-3.9M21.2 18.2c-.3-2.4-1.6-3.7-3.6-3.9"/></svg><span>Społeczność</span></a>
+        <a class="cc-hero-tile" href="/modlitwa.html" data-cc-tile-icon="modlitwa-dlonie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3.5c-1.5 2.5-2.8 6.5-3.4 12.3H5.8"/><path d="M13 3.5c1.5 2.5 2.8 6.5 3.4 12.3h1.8"/><path d="M11 3.5c-.6 3-1 6.5-.9 10M13 3.5c.6 3 1 6.5.9 10"/><path d="M12 6.4v10.8"/><path d="m10.1 10.5 1.9 1.9 1.9-1.9"/><path d="M7.2 20.6 12 17.2l4.8 3.4"/></svg><span>Modlitwa</span></a>
+        <a class="cc-hero-tile" href="/kursy/23-malzenstwo-i-rodzina/" data-cc-tile-icon="malzenstwo-serce"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2S4.7 15.7 3.4 10.8C2.5 7.8 4.4 5 7.3 5c1.9 0 3.5 1 4.7 2.7C13.2 6 14.8 5 16.7 5c2.9 0 4.8 2.8 3.9 5.8C19.3 15.7 12 20.2 12 20.2Z"/></svg><span>Małżeństwo</span></a>
+        <a class="cc-hero-tile" href="/swiadectwa" data-cc-tile-icon="swiadectwa-dymek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-4.2 3.6v-3.6H4.5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><path d="M9.2 8.2c-1 .2-1.7 1-1.7 2.1M14.8 8.2c-1 .2-1.7 1-1.7 2.1"/><circle class="cc-quote-dot" cx="7.6" cy="11.6" r=".45"/><circle class="cc-quote-dot" cx="13.2" cy="11.6" r=".45"/></svg><span>Świadectwa</span></a>
+    </nav>
     <section class="cards-section" id="odkrywaj" tabindex="-1" aria-label="Odkrywaj społeczność LUMINA">
         <div class="carousel-container">
             <button class="carousel-btn left" onclick="scrollCarousel(-1)" aria-label="Poprzednie profile"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
@@ -5814,7 +6078,7 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
 
     <!-- ══════════ FOOTER ══════════ -->
     <footer class="page-footer">
-        <div>&copy; 2026 LUMINA. Wszelkie prawa zastrzeżone.</div>
+        <div>&copy; 2026–2027 LUMINA. Wszelkie prawa zastrzeżone.</div>
         <div class="footer-links-row">
             <a href="/Tablica">Tablica Christian Culture</a>
             <a href="/lumina-safety.html">Regulamin</a>
@@ -8664,6 +8928,14 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     'andrzejhamera', 'u_andrzejhamera', 'u_andrzejhamera_jdc2', 'hamera'
                 ]);
                 const renderedKeys = new Set(exactSystemSlugs);
+                // Dedupe generyczny: każda statyczna karta blokuje swój slug i nazwę
+                // w kartach z chmury (np. David Leoniuk nie występuje dwa razy).
+                try {
+                    carousel.querySelectorAll('.profile-card[data-profile-slug]').forEach(c => {
+                        const sl = (c.getAttribute('data-profile-slug') || '').toLowerCase().trim();
+                        if (sl) { renderedKeys.add(sl); renderedKeys.add(sl.replace(/^u_/, '')); }
+                    });
+                } catch(e) {}
                 const renderedNames = new Set([
                     'cezary rogowski', 'wioletta rogowska', 'andrzej thiel', 'christian culture', 'polskie radio cc', 
                     'telewizja cctv', 'christian culture tv', 'cc men', 'cc women', 'studio dobrego słowa', 'osobowość plus', 
@@ -8674,6 +8946,13 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     'urszula', 'ula', 'urszula k.', 'zbyszek gieroń', 'zofia dudek', 'paweł murawski', 'pawel murawski',
                     'robert łukasz pio', 'robert lukasz pio', 'zyta grzesik', 'marian kampa', 'andrzej hamera'
                 ]);
+
+                try {
+                    carousel.querySelectorAll('.profile-card .card-name').forEach(n => {
+                        const nm = (n.textContent || '').split(',')[0].toLowerCase().trim().replace(/\s+/g, ' ');
+                        if (nm) { renderedNames.add(nm); renderedNames.add(nm.replace(/[^a-z0-9]/g, '')); }
+                    });
+                } catch(e) {}
 
                 // Helper to build a single community card
                 function buildCommunityCard(p, isLocalUser = false) {
@@ -8869,7 +9148,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window._lastGeneratedBaseSet = baseSet;
                 const prevScrollLeft = carousel.scrollLeft;
                 // Renderuj 3 kolejne zestawy: [Zestaw 1 (Klon)] [Zestaw 2 (Środkowy)] [Zestaw 3 (Klon)]
-                carousel.innerHTML = baseSet + baseSet + baseSet;
+                carousel.innerHTML = baseSet; /* jeden zestaw — bez widocznych dubli profili */
                 if (prevScrollLeft > 0) {
                     carousel.scrollLeft = prevScrollLeft;
                 } else {
@@ -10585,7 +10864,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window.pauseCarouselAutoplayTemporarily(6000);
             }
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount >= 1) {
                 const firstCard = visibleCards[0];
                 const midCard = visibleCards[singleSetCount];
@@ -10732,7 +11011,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 window.pauseMissionCarouselAutoplayTemporarily(6000);
             }
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount >= 1) {
                 const firstCard = visibleCards[0];
                 const midCard = visibleCards[singleSetCount];
@@ -10827,7 +11106,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount < 1) return;
 
             const firstCard = visibleCards[0];
@@ -10925,7 +11204,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.max(1, Math.floor(visibleCards.length / 3));
+            const singleSetCount = 0; /* jeden zestaw */
 
             let targetCard = visibleCards[singleSetCount];
             for (let i = singleSetCount; i < singleSetCount * 2; i++) {
@@ -10962,7 +11241,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             }
 
             if (originalMissionCardsHtml) {
-                carousel.innerHTML = originalMissionCardsHtml + originalMissionCardsHtml + originalMissionCardsHtml;
+                carousel.innerHTML = originalMissionCardsHtml; /* jeden zestaw — bez dubli */
                 if (typeof window._registerVisibleVideos === 'function') {
                     window._registerVisibleVideos();
                 }
@@ -11132,7 +11411,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.floor(visibleCards.length / 3);
+            const singleSetCount = 0; /* jeden zestaw, bez skoków pętli x3 */
             if (singleSetCount < 1) return;
 
             const firstCard = visibleCards[0];
@@ -11228,7 +11507,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const visibleCards = Array.from(carousel.querySelectorAll('.profile-card')).filter(c => c.style.display !== 'none');
             if (!visibleCards.length) return;
 
-            const singleSetCount = Math.max(1, Math.floor(visibleCards.length / 3));
+            const singleSetCount = 0; /* jeden zestaw */
 
             let targetCard = visibleCards[singleSetCount + 1] || visibleCards[singleSetCount];
             for (let i = singleSetCount; i < singleSetCount * 2; i++) {
@@ -11308,7 +11587,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
             window.centerMiddleSetPromo(true);
             const filterName = btn ? (btn.getAttribute('title') || btn.querySelector('.filter-chip-text')?.textContent || btn.textContent).trim() : filterType;
-            showToast(`Filtrowanie: ${filterName} (${Math.round(visibleCount / 3)} profili) ✨`);
+            showToast(`Filtrowanie: ${filterName} (${visibleCount} profili) ✨`);
         };
 
         window.centerPromoVideoOnStart = function(smooth = false) {
@@ -14562,10 +14841,10 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="js/lumina-events-engine.js?v=20261120_startup" defer></script>
     <script src="js/lumina-discovery-filters.js?v=20260912_values_filter_v3"></script>
     <script src="js/lumina-background-mission-service.js" defer></script>
-    <script src="/lumina-bottom-nav.js?v=20261230_naprawa1" defer></script>
+    <script src="/lumina-bottom-nav.js?v=20261231_ikony_dolnej_belki_1434" defer></script>
     <script src="/js/lumina-a11y-shell.js?v=20261114_p2" defer></script>
     <script id="luminaMiniPlayerScript" src="/js/lumina-mini-player.js?v=20261230_naprawa1" defer></script>
-    <script src="lumina-notifications.js?v=20261122_lazy1" defer></script>
+    <script src="lumina-notifications.js?v=20261231_dzwonek_kontur_1515" defer></script>
     <script type="module" src="lumina-badges-engine.js?v=4.1.1_20260909"></script>
 <!-- ══════════ DARMOWY BANER COOKIES & CONSENT MODE V2 (LUMINA) ══════════ -->
 <div id="lumina-cookie-banner" style="position: fixed; bottom: 20px; right: 20px; max-width: min(460px, calc(100vw - 40px)); background: rgba(15, 23, 42, 0.96); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: #fff; padding: 14px 18px; z-index: 9999998; display: none; flex-direction: column; gap: 10px; border: 1px solid rgba(196,163,90,0.45); border-radius: 16px; font-family: inherit; font-size: 12.5px; box-shadow: 0 10px 30px rgba(0,0,0,0.7); animation: fadeInCookie 0.3s ease;">
@@ -14645,14 +14924,14 @@ window.addEventListener('lumina-auth-state', () => {
     
     <!-- ══════════ MODAL: WSPARCIE DZIEŁA (DONORBOX) ══════════ -->
     <div class="modal-overlay" id="supportLuminaModal" onclick="if(event.target===this) closeSupportModal()" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
-        <div class="modal-card" style="max-width: 480px; width: 92%; max-height: 90vh; overflow-y:auto; background: linear-gradient(135deg, #0f172a, #1e1b4b); border: 1.5px solid rgba(245, 158, 11, 0.5); box-shadow: 0 25px 60px rgba(0,0,0,0.85), 0 0 35px rgba(245, 158, 11, 0.2); border-radius: 24px; padding: 24px; position: relative;">
-            <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:44px; height:44px; min-width:44px; min-height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-card" style="max-width: 480px; width: 92%; max-height: calc(100dvh - 36px); overflow-y:auto; scrollbar-width:none; background:#0a0a0a; border: 1px solid rgba(255,122,0,.55); box-shadow: 0 25px 60px rgba(10,10,10,.62); border-radius: 24px; padding: 24px; position: relative; color:#ffffff;">
+            <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij okno wsparcia" style="position:absolute; top:12px; right:12px; background:transparent; border:1px solid rgba(255,255,255,.28); color:#ffffff; width:44px; height:44px; min-width:44px; min-height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0;"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
             <div style="text-align:center; margin-bottom:16px;">
-                <div style="width:56px; height:56px; border-radius:50%; background:linear-gradient(135deg, #f59e0b, #d97706); display:flex; align-items:center; justify-content:center; color:#000; font-size:1.6rem; box-shadow:0 6px 20px rgba(245,158,11,0.4); margin: 0 auto 14px auto;">
-                    <i class="fa-solid fa-hand-holding-heart"></i>
+                <div style="width:58px; height:58px; border-radius:50%; background:rgba(255,122,0,.10); border:1px solid rgba(255,122,0,.65); display:flex; align-items:center; justify-content:center; color:#ff7a00; margin: 0 auto 14px auto;">
+                    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg>
                 </div>
-                <h3 style="font-family:'Outfit', sans-serif; font-size:1.4rem; font-weight:800; color:#fff; margin:0 0 6px 0;">Wsparcie Dzieła LUMINA</h3>
-                <p style="font-size:0.85rem; color:#94a3b8; margin:0 0 16px 0; line-height: 1.5;">Dzięki Twojemu wsparciu portal, radio i telewizja mogą działać bez reklam i kompromisów. Bóg zapłać za każdy dar serca! ✨</p>
+                <h3 style="font-family:'Outfit', sans-serif; font-size:1.4rem; font-weight:800; color:#ffffff; margin:0 0 6px 0;">Wsparcie Dzieła LUMINA</h3>
+                <p style="font-size:0.9rem; color:rgba(255,255,255,.78); margin:0 0 16px 0; line-height: 1.55;">Dzięki Twojemu wsparciu portal, radio i&nbsp;telewizja mogą działać bez&nbsp;reklam i&nbsp;kompromisów. Bóg zapłać za&nbsp;każdy dar serca!</p>
             </div>
             
             <div style="width:100%; border-radius:14px; overflow:hidden; background:transparent; display:flex; justify-content:center;">
@@ -14661,7 +14940,7 @@ window.addEventListener('lumina-auth-state', () => {
                     <dbox-widget campaign="christian-culture-radio" type="donation_form" interval="1 M" amount="50" enable-auto-scroll="true"></dbox-widget>
                 </template>
             </div>
-            <p id="luminaSupportLoadStatus" role="status" aria-live="polite" hidden></p>
+            <p id="luminaSupportLoadStatus" role="status" aria-live="polite" hidden style="color:rgba(255,255,255,.78);font-size:.88rem;line-height:1.5;text-align:center;margin:14px 0 0;"></p>
         </div>
     </div>
     
@@ -15246,29 +15525,42 @@ window.addEventListener('lumina-auth-state', () => {
                 e.preventDefault();
             }
             const drawer = document.getElementById('topNavDrawer');
-            const chevron = document.getElementById('topNavMenuChevron');
             if (!drawer) return;
-
-            const isOpen = (drawer.style.display === 'flex');
-            if (isOpen) {
+            if (drawer.style.display === 'flex') {
                 closeTopNavDrawer();
             } else {
                 drawer.style.display = 'flex';
-                if (chevron) chevron.style.transform = 'rotate(180deg)';
+                drawer.setAttribute('aria-hidden', 'false');
+                const pill = document.querySelector('.cc-auth-user-pill');
+                if (pill) pill.setAttribute('aria-expanded', 'true');
             }
         }
 
         function closeTopNavDrawer() {
             const drawer = document.getElementById('topNavDrawer');
-            const chevron = document.getElementById('topNavMenuChevron');
-            if (drawer) drawer.style.display = 'none';
-            if (chevron) chevron.style.transform = 'rotate(0deg)';
+            if (drawer) {
+                drawer.style.display = 'none';
+                drawer.setAttribute('aria-hidden', 'true');
+            }
+            const pill = document.querySelector('.cc-auth-user-pill');
+            if (pill) pill.setAttribute('aria-expanded', 'false');
         }
 
         document.addEventListener('click', function(e) {
-            const wrapper = document.querySelector('.nav-menu-wrapper');
-            if (wrapper && !wrapper.contains(e.target)) {
+            const drawer = document.getElementById('topNavDrawer');
+            if (!drawer || drawer.style.display !== 'flex') return;
+            if (drawer.contains(e.target)) return;
+            if (e.target.closest && e.target.closest('.cc-auth-user-pill')) return;
+            closeTopNavDrawer();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key !== 'Escape') return;
+            const drawer = document.getElementById('topNavDrawer');
+            if (drawer && drawer.style.display === 'flex') {
                 closeTopNavDrawer();
+                const pill = document.querySelector('.cc-auth-user-pill');
+                if (pill) pill.focus();
             }
         });
 
@@ -15674,7 +15966,7 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="js/lumina-privacy.js?v=20261230_privacy3" defer></script>
     <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
     <script src="/js/lumina-member-home.js?v=20261014_zbyszek_off" defer></script>
-<script src="/js/lumina-support-project.js?v=20260921_support_project_v3" defer></script>
+<script src="/js/lumina-support-project.js?v=20261231_wspieraj_premium2" defer></script>
 <script>
 /* Strażnik 2026-10-11: przycisk „Wspieraj” na górnej belce otwiera pełne okno wsparcia (BLIK, Revolut, Patronite, przelew) */
 (function () {
@@ -15817,6 +16109,740 @@ html[data-lumina-theme="light"] .auth-brand-title, body.theme-lumina-light .auth
 .scripture-strip { padding-right: 84px; padding-left: 84px; }
 @media (max-width: 900px) { .scripture-strip { padding-right: 72px; padding-left: 16px; } }
 </style>
+<!-- LUMINA prawy panel TEST 31.12.2026. Domyślnie WYŁĄCZONY.
+Włączenie testu: ?prawy-panel=1  Wyłączenie: ?prawy-panel=0
+Rollback: usunąć ten jeden blok albo revert jednego PR. Bez flagi zero zmian wizualnych.
+Bramka czatu czerwona: brak obietnic dostępności, moderacji, szyfrowania i liczby użytkowników. -->
+<style id="lumina-right-panel-test-style">
+:root{--cc-black:#0a0a0a;--cc-white:#ffffff;--cc-orange:#ff7a00;--cc-panel-w:min(340px,88vw)}
+body.cc-panel-open{overflow:hidden}
+body.cc-right-panel-test #ccEdgePlusBtn,body.cc-right-panel-test .cc-edge-plus-tooltip,
+body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #luminaThemeSwitchBtn,body.cc-right-panel-test .cc-rp-hidden-old{display:none!important}
+/* Czarek 31.12.2026 12:25 CET: radio i czat są w prawym panelu, więc ich
+   pływające przyciski znikają z prawej strony. Tylko test, odwracalne flagą 0.
+   Mini-odtwarzacz w pełnej formie zostaje; ukrywamy jego pływający przycisk
+   zminimalizowany oraz stary pasek radia i przycisk czatu. */
+html body.cc-right-panel-test :is(#ccGlobalChatFab,#ccChatFabBtn,#luminaFloatingChatBtn,#luminaFloatingRadioBar,#luminaMiniPlayerContainer.minimized,#backToTopBtn[data-cc-back-to-top]){display:none!important;visibility:hidden!important;pointer-events:none!important}
+/* Czarek 31.12.2026 12:26 CET: okrągły przycisk przewijania w górę
+   znika z prawej strony, bo „Do góry” jest w prawym panelu. Tylko test,
+   odwracalne flagą 0. Samo CSS nie wystarcza: kanoniczny przycisk CC
+   ustawia display:flex inline z !important, dlatego skrypt testu usuwa
+   element z DOM i pilnuje późniejszego wstawienia obserwatorem. */
+body.cc-right-panel-test :is(#backToTopBtn[data-cc-back-to-top],#btnScrollToTop,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn,.back-to-top){display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+.cc-tongue{position:fixed;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--cc-tongue-bottom,104px));z-index:100030;width:44px;height:76px;min-width:44px;min-height:44px;border:0;border-radius:20px 0 0 20px;cursor:pointer;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0;box-shadow:-6px 10px 28px rgba(10,10,10,.28);transition:width .22s ease}
+.cc-tongue-left{left:0;right:auto;border-radius:0 20px 20px 0;box-shadow:6px 10px 28px rgba(10,10,10,.28)}
+.cc-tongue:hover,.cc-tongue:focus-visible{width:52px}.cc-tongue:focus-visible{outline:3px solid var(--cc-black);outline-offset:2px}
+.cc-tongue svg{width:26px;height:26px}.cc-scrim{position:fixed;inset:0;z-index:100031;background:rgba(10,10,10,.45);opacity:0;pointer-events:none;transition:opacity .26s ease}
+.cc-scrim[data-open="true"]{opacity:1;pointer-events:auto}
+.cc-panel{position:fixed;right:0;top:0;z-index:100032;height:100dvh;width:var(--cc-panel-w);background:var(--cc-black);color:var(--cc-white);border-left:1px solid rgba(255,122,0,.55);border-radius:24px 0 0 24px;transform:translateX(105%);transition:transform .28s cubic-bezier(.32,.72,.24,1);display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none;box-shadow:-18px 0 44px rgba(10,10,10,.35)}
+.cc-panel::-webkit-scrollbar{display:none;width:0;height:0}.cc-panel[data-open="true"]{transform:translateX(0)}
+.cc-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 2px 14px}
+.cc-panel-title{font-size:17px;font-weight:700;margin:0}.cc-panel-sub{font-size:13px;color:rgba(255,255,255,.66);margin:3px 0 0;line-height:1.45}
+.cc-close{width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;cursor:pointer;border:1px solid rgba(255,255,255,.28);background:transparent;color:var(--cc-white);display:grid;place-items:center;padding:0;flex:none}
+.cc-close:hover{border-color:var(--cc-orange);color:var(--cc-orange)}
+.cc-close:focus-visible,.cc-action:focus-visible,.cc-play:focus-visible{outline:3px solid var(--cc-orange);outline-offset:2px}
+.cc-close svg{width:22px;height:22px}.cc-actions{display:flex;flex-direction:column;gap:8px}
+.cc-action{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 12px;border-radius:18px;cursor:pointer;text-align:left;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--cc-white);font:inherit}
+.cc-action:hover{border-color:rgba(255,122,0,.75);background:rgba(255,122,0,.10)}
+.cc-action .cc-ico{width:44px;height:44px;min-width:44px;border-radius:50%;display:grid;place-items:center;flex:none;border:1px solid rgba(255,255,255,.30);color:var(--cc-white)}
+.cc-action:hover .cc-ico{color:var(--cc-orange);border-color:var(--cc-orange)}
+.cc-action .cc-ico svg{width:24px;height:24px}.cc-label{font-size:16px;font-weight:650;line-height:1.25;display:block}
+.cc-desc{font-size:13px;color:rgba(255,255,255,.66);line-height:1.4;display:block;margin-top:2px}
+.cc-player{margin-top:14px;border:1px solid rgba(255,122,0,.55);border-radius:20px;padding:14px;background:rgba(255,122,0,.08)}
+.cc-player-row{display:flex;align-items:center;gap:14px}
+.cc-play{width:52px;height:52px;min-width:52px;min-height:52px;border-radius:50%;border:0;cursor:pointer;flex:none;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0}
+.cc-play svg{width:26px;height:26px}.cc-panel-foot{margin-top:auto;padding-top:16px}
+.cc-toast{min-height:24px;font-size:14px;color:var(--cc-orange);font-weight:650;text-align:center;padding:8px 4px 0}
+.cc-panel svg,.cc-tongue svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* Czarek 31.12.2026 11:24 CET: otwarty panel ma mieć czarne tło także w motywie jasnym. Tylko test, odwracalne flagą 0. */
+body.cc-right-panel-test .cc-panel{background:#0a0a0a!important;background-color:#0a0a0a!important;color:#ffffff!important}
+body.cc-right-panel-test #cc-mobile-edge-dialog,body.cc-right-panel-test .cc-mobile-edge[data-profile="lumina"]{--edge-bg:#0a0a0a!important;--edge-text:#ffffff!important;--edge-accent:#ff7a00!important;--edge-accent-hover:#ff7a00!important;background:#0a0a0a!important;background-color:#0a0a0a!important;color:#ffffff!important;border-right-color:rgba(255,122,0,.55)!important}
+body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.34)!important;color:#ffffff!important}
+body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn.is-active,body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn[aria-pressed="true"]{background:#ff7a00!important;border-color:#ff7a00!important;color:#0a0a0a!important}
+/* Czarek 31.12.2026 12:23 CET: zasada ekosystemu CC — nie dublujemy tych samych funkcji na obu panelach krawędziowych. Motyw jasny/ciemny tylko w prawym panelu; dubel z lewego panelu ukryty tylko w teście. */
+body.cc-right-panel-test #cc-mobile-edge-dialog [data-cc-edge-action="theme"]{display:none!important}
+@media (max-height:520px){.cc-tongue{--cc-tongue-bottom:72px}}
+@media (prefers-reduced-motion:reduce){.cc-tongue,.cc-panel,.cc-scrim{transition:none}}
+</style>
+<script id="lumina-right-panel-test-script">
+(function(){"use strict";
+var params=new URLSearchParams(location.search),flag=params.get("prawy-panel");
+try{
+ if(flag==="1")localStorage.setItem("ccRightPanelTest","1");
+ if(flag==="0")localStorage.removeItem("ccRightPanelTest");
+ if(localStorage.getItem("ccRightPanelTest")!=="1")return;
+}catch(e){if(flag!=="1")return;}
+document.body.classList.add("cc-right-panel-test");
+var wrap=document.createElement("div");wrap.id="ccRightPanelTestRoot";
+wrap.innerHTML=`
+<button class="cc-tongue cc-tongue-left" id="ccLeftTongue" type="button" aria-label="Otwórz panel Christian Culture" aria-expanded="false" aria-haspopup="dialog" aria-controls="cc-mobile-edge-dialog">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M8.5 4.5v15"/><path d="M5.8 9.2h.01M5.8 12h.01M5.8 14.8h.01" stroke-width="2.6"/></svg></button>
+<button class="cc-tongue" id="ccTongue" type="button" aria-label="Otwórz szybkie akcje LUMINA" aria-expanded="false" aria-controls="ccPanel">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M15.5 4.5v15"/><path d="M18.2 9.2h.01M18.2 12h.01M18.2 14.8h.01" stroke-width="2.6"/></svg></button>
+<div class="cc-scrim" id="ccScrim" data-open="false"></div>
+<aside class="cc-panel" id="ccPanel" data-open="false" role="dialog" aria-modal="true" aria-labelledby="ccPanelTitle" aria-hidden="true">
+<div class="cc-panel-head"><div><h2 class="cc-panel-title" id="ccPanelTitle">Szybkie akcje</h2>
+<p class="cc-panel-sub">Wszystko z&nbsp;prawej strony w&nbsp;jednym miejscu.</p></div>
+<button class="cc-close" id="ccClose" type="button" aria-label="Zamknij panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="cc-actions">
+<button class="cc-action" type="button" id="ccChat"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 20 12Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="2.6"/></svg></span>
+<span><span class="cc-label">Czat LUMINA</span><span class="cc-desc">Wczesny dostęp do&nbsp;istniejącego czatu.</span></span></button>
+<button class="cc-action" type="button" id="ccSuppi"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg></span>
+<span><span class="cc-label">Suppi — wspieramTO</span><span class="cc-desc">Wesprzyj misję i&nbsp;pomóż nam działać.</span></span></button>
+<button class="cc-action" type="button" id="ccTheme" aria-pressed="false"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19"/></svg></span>
+<span><span class="cc-label">Motyw jasny&nbsp;/ ciemny</span><span class="cc-desc" id="ccThemeDesc">Przełącz wygląd strony.</span></span></button>
+<button class="cc-action" type="button" id="ccShare"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="m8.3 10.8 6.9-4M8.3 13.2l6.9 4"/></svg></span>
+<span><span class="cc-label">udostępniamTO</span><span class="cc-desc">Prześlij tę stronę bliskiej osobie.</span></span></button>
+<button class="cc-action" type="button" id="ccCopy"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 1 0-5.7-5.7l-1.5 1.6"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 1 0 5.7 5.7l1.5-1.6"/></svg></span>
+<span><span class="cc-label">Kopiuj link</span><span class="cc-desc">Adres tej strony do&nbsp;schowka.</span></span></button>
+</div>
+<section class="cc-player" aria-label="Odtwarzacz radia"><div class="cc-player-row">
+<button class="cc-play" id="ccPlay" type="button" aria-label="Odtwarzaj albo zatrzymaj Radio Christian Culture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z"/></svg></button>
+<span><span class="cc-label">Radio Christian Culture</span><span class="cc-desc">Ten sam odtwarzacz LUMINA, bez drugiego dźwięku.</span></span>
+</div></section>
+<div class="cc-panel-foot">
+<button class="cc-action" type="button" id="ccTop"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span>
+<span><span class="cc-label">Do&nbsp;góry</span><span class="cc-desc">Wróć na&nbsp;początek strony.</span></span></button>
+<p class="cc-toast" id="ccToast" role="status" aria-live="polite"></p></div>
+</aside>`;
+document.body.appendChild(wrap);
+var tongue=wrap.querySelector("#ccTongue"),panel=wrap.querySelector("#ccPanel"),scrim=wrap.querySelector("#ccScrim"),
+closeBtn=wrap.querySelector("#ccClose"),toast=wrap.querySelector("#ccToast"),lastFocus=null;
+function say(m){toast.textContent=m;}
+function open(){lastFocus=document.activeElement;panel.dataset.open="true";scrim.dataset.open="true";
+panel.setAttribute("aria-hidden","false");tongue.setAttribute("aria-expanded","true");
+document.body.classList.add("cc-panel-open");closeBtn.focus();}
+function close(){panel.dataset.open="false";scrim.dataset.open="false";panel.setAttribute("aria-hidden","true");
+tongue.setAttribute("aria-expanded","false");document.body.classList.remove("cc-panel-open");
+if(lastFocus&&lastFocus.focus)lastFocus.focus();else tongue.focus();}
+function isOpen(){return panel.dataset.open==="true";}
+tongue.addEventListener("click",open);closeBtn.addEventListener("click",close);scrim.addEventListener("click",close);
+/* Lewy języczek zastępuje przycisk Plus tylko w teście: ten sam rozmiar,
+   wysokość i kolor co prawy, lustrzana ikona panelu. Kliknięcie przekazuje
+   do istniejącego przycisku Plus, więc panel nawigacji działa bez zmian. */
+var leftTongue=wrap.querySelector("#ccLeftTongue");
+function syncLeftTongue(){var d=document.getElementById("cc-mobile-edge-dialog");
+ leftTongue.setAttribute("aria-expanded",d&&d.open?"true":"false");
+ if(d&&!d.dataset.ccLeftTongueBound){d.dataset.ccLeftTongueBound="1";
+  d.addEventListener("close",syncLeftTongue);}}
+leftTongue.addEventListener("click",function(){
+ var plus=document.getElementById("ccEdgePlusBtn");
+ if(plus){plus.click();}
+ else{var d=document.getElementById("cc-mobile-edge-dialog");
+  if(d&&typeof d._ccOpen==="function")d._ccOpen();
+  else if(window.CCMobileEdge&&typeof window.CCMobileEdge.mount==="function"){
+   window.CCMobileEdge.mount({legacy:document.body,placement:document.body,hideLegacy:false,profile:"lumina"});
+   d=document.getElementById("cc-mobile-edge-dialog");
+   if(d&&typeof d._ccOpen==="function")d._ccOpen();}}
+ setTimeout(syncLeftTongue,60);});
+new MutationObserver(syncLeftTongue).observe(document.body,{childList:true,subtree:true});
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"&&isOpen()){e.preventDefault();close();}
+ if(e.key==="Tab"&&isOpen()){var f=panel.querySelectorAll("button:not([disabled])");if(!f.length)return;
+ var first=f[0],last=f[f.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
+/* Tylko w teście ukrywamy stare pływające elementy prawej strony.
+   Wyjątek 12:26 CET: okrągły przycisk przewijania usuwamy z DOM, bo jego
+   funkcja jest w panelu; pozostałych elementów nie usuwamy ani nie ruszamy. */
+function hideOld(){
+ document.querySelectorAll('#backToTopBtn[data-cc-back-to-top],#btnScrollToTop,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn,.back-to-top').forEach(function(el){
+  if(!wrap.contains(el))el.remove();});
+ document.querySelectorAll('a[href*="suppi.pl"],[id*="suppi" i],[class*="suppi" i]').forEach(function(el){
+  if(wrap.contains(el))return;var s=getComputedStyle(el);
+  if(s.position==="fixed")el.classList.add("cc-rp-hidden-old");});
+}
+hideOld();new MutationObserver(hideOld).observe(document.body,{childList:true,subtree:true});
+wrap.querySelector("#ccChat").addEventListener("click",function(){
+ close();
+ if(typeof window.openDirectMessagesModal==="function"){window.openDirectMessagesModal();return;}
+ if(typeof window.openMessageModal==="function"){window.openMessageModal();return;}
+ if(typeof window.openLuminaChatModal==="function"){window.openLuminaChatModal();return;}
+ var trigger=document.querySelector('[data-open-chat],#ccChatFab,#luminaChatFab,.cc-chat-fab,.lumina-chat-fab');
+ if(trigger){trigger.click();return;}
+ if(typeof window.openModal==="function"){window.openModal("directMessagesModal");return;}
+ var modal=document.getElementById("directMessagesModal");
+ if(modal){modal.hidden=false;modal.removeAttribute("inert");modal.setAttribute("aria-hidden","false");modal.classList.add("open");}
+});
+function themeIsDark(){var t=document.documentElement.getAttribute("data-lumina-theme")||document.documentElement.getAttribute("data-theme");if(t)return t==="dark";try{return localStorage.getItem("lumina_theme")==="dark";}catch(e){return false;}}
+function syncTheme(){var dark=themeIsDark(),btn=wrap.querySelector("#ccTheme"),desc=wrap.querySelector("#ccThemeDesc");btn.setAttribute("aria-pressed",dark?"true":"false");desc.textContent=dark?"Teraz ciemny. Kliknij, aby włączyć jasny.":"Teraz jasny. Kliknij, aby włączyć ciemny.";}
+syncTheme();new MutationObserver(syncTheme).observe(document.documentElement,{attributes:true,attributeFilter:["data-lumina-theme","data-theme","class"]});
+wrap.querySelector("#ccTheme").addEventListener("click",function(){
+ var old=document.getElementById("luminaThemeSwitchBtn");
+ if(old){old.click();}
+ else if(typeof window.toggleLuminaTheme==="function"){window.toggleLuminaTheme();}
+ else{var next=themeIsDark()?"light":"dark";document.documentElement.setAttribute("data-lumina-theme",next);document.documentElement.setAttribute("data-theme",next);try{localStorage.setItem("lumina_theme",next);}catch(e){}}
+ setTimeout(syncTheme,60);say("Motyw przełączony.");});
+wrap.querySelector("#ccSuppi").addEventListener("click",function(){window.open("https://suppi.pl/cc","_blank","noopener");});
+function copyLink(){var clean=new URL(location.href);clean.searchParams.delete("prawy-panel");
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(clean.href).then(function(){say("Skopiowano link.");},function(){say("Nie udało się skopiować linku.");});
+ }else say("Kopiowanie niedostępne w tej przeglądarce.");}
+wrap.querySelector("#ccCopy").addEventListener("click",copyLink);
+wrap.querySelector("#ccShare").addEventListener("click",function(){
+ var clean=new URL(location.href);clean.searchParams.delete("prawy-panel");
+ if(navigator.share)navigator.share({title:document.title,url:clean.href}).catch(function(){});
+ else copyLink();});
+wrap.querySelector("#ccTop").addEventListener("click",function(){close();
+ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});});
+wrap.querySelector("#ccPlay").addEventListener("click",function(){
+ if(window.LuminaMiniPlayer&&typeof window.LuminaMiniPlayer.toggle==="function"){
+  window.LuminaMiniPlayer.toggle();say("Odtwarzacz LUMINA przełączony.");
+ }else{var b=document.getElementById("lmpBtnPlay");if(b)b.click();else say("Odtwarzacz ładuje się na dole strony.");}});
+window.ccRightPanelTest={open:open,close:close,disable:function(){
+ try{localStorage.removeItem("ccRightPanelTest");}catch(e){}
+ location.href=location.pathname+"?prawy-panel=0";}};
+})();
+</script>
+
+<!-- LUMINA 31.12.2026 10:06 CET — mała paczka naprawy czatu LUMI.
+     Wstawić w lumina.html przed końcowym znacznikiem body, PO bloku nocnym 23:50
+     (NOC-2350-LUMINA-BLOK.html), jeśli tamten jest wdrożony; bez niego
+     blok działa samodzielnie. Cofnięcie: usunąć ten jeden blok.
+     Zakres: tylko czat #directMessagesModal i stos pływających przycisków.
+     Zero zmian w logice wysyłki, kontach, Firebase i regułach.
+     Kolory: biel, czerń i złoto (maks. 3), ikony konturowe. -->
+<style id="lumina-czat-1006-20261231">
+/* 1. Komputer: czat otwiera się jako okno, nie na cały ekran.
+   Pełny ekran zostaje wyłącznie po świadomym kliknięciu przycisku
+   pełnego ekranu (klasa is-fullscreen) — tej reguły nie ruszamy. */
+@media (min-width: 901px) {
+  #directMessagesModal.open:not(.is-fullscreen) {
+    padding: 24px !important;
+    box-sizing: border-box !important;
+  }
+  #directMessagesModal.open:not(.is-fullscreen) .lumina-messenger-modal-card:not(.is-fullscreen) {
+    width: min(1040px, calc(100vw - 48px)) !important;
+    max-width: min(1040px, calc(100vw - 48px)) !important;
+    height: min(760px, calc(100dvh - 48px)) !important;
+    max-height: calc(100dvh - 48px) !important;
+    border-radius: 24px !important;
+    margin: auto !important;
+  }
+}
+/* 2. Prawdziwe cele dotyku min. 44 px w nagłówku czatu.
+   Dotąd przyciski miały 36 px i tylko niewidzialne poszerzenie ::after,
+   które nachodziło na sąsiadów. Teraz 44 px jest widoczne i uczciwe. */
+#directMessagesModal .chat-settings-btn,
+#directMessagesModal button#btnChatSettingsModal,
+#directMessagesModal .chat-fullscreen-btn,
+#directMessagesModal button#btnChatFullscreen,
+#directMessagesModal .modal-close-btn,
+#directMessagesModal .chat-close-btn,
+#directMessagesModal .chat-header-profile-btn,
+#directMessagesModal .lumi-room-back-btn,
+#directMessagesModal .lumi-room-action-btn {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  max-width: 44px !important;
+  max-height: 44px !important;
+  flex: 0 0 44px !important;
+  box-sizing: border-box !important;
+  touch-action: manipulation;
+}
+#directMessagesModal .chat-settings-btn::after,
+#directMessagesModal .chat-fullscreen-btn::after,
+#directMessagesModal .modal-close-btn::after,
+#directMessagesModal .chat-close-btn::after { content: none !important; }
+/* 3. Ikony czatu wyłącznie konturowe (po paczce ikon PR 372 reguła
+   obejmuje też ikony SVG wstawione w miejsce fontowych). */
+#directMessagesModal svg {
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+/* 4. Bez widocznych pasków przewijania w czacie; przewijanie zostaje. */
+#directMessagesModal #publicChatMessagesBox,
+#directMessagesModal #activeChatMessagesBox,
+#directMessagesModal #commanderChatMessagesBox,
+#directMessagesModal #dmConversationsList,
+#directMessagesModal .messenger-quick-emojis-bar,
+#directMessagesModal .chat-quick-bar {
+  scrollbar-width: none !important;
+  overscroll-behavior: contain;
+}
+#directMessagesModal #publicChatMessagesBox::-webkit-scrollbar,
+#directMessagesModal #activeChatMessagesBox::-webkit-scrollbar,
+#directMessagesModal #commanderChatMessagesBox::-webkit-scrollbar,
+#directMessagesModal #dmConversationsList::-webkit-scrollbar,
+#directMessagesModal .messenger-quick-emojis-bar::-webkit-scrollbar,
+#directMessagesModal .chat-quick-bar::-webkit-scrollbar { display: none !important; }
+/* 5. Tytuły czatu: krótkie słowa nie zostają na końcu linijki,
+   wyrazy nie zlewają się (obronny normalny odstęp). */
+#directMessagesModal .chat-header-bar h3,
+#directMessagesModal .chat-header-sub,
+#directMessagesModal .tab-label,
+#directMessagesModal .lumi-room-subheader {
+  word-spacing: normal !important;
+  letter-spacing: normal !important;
+}
+/* 6. Stos pływający: odtwarzacz radia jest na dole pośrodku
+   (bottom 96 px, wysokość 58 px). Strzałka „w górę” i przycisk panelu
+   stają nad odtwarzaczem, nie na nim, i nie wychodzą poza krawędź. */
+body:has(#luminaMiniPlayerContainer) .lumina-scroll-top-btn {
+  bottom: calc(96px + 58px + 12px) !important;
+  right: max(16px, env(safe-area-inset-right, 16px)) !important;
+}
+body:has(#luminaMiniPlayerContainer) #ccEdgePlusBtn {
+  bottom: calc(96px + 58px + 12px) !important;
+  left: max(16px, env(safe-area-inset-left, 16px)) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #directMessagesModal .lumina-messenger-modal-card { transition: none !important; }
+}
+</style>
+<script id="lumina-czat-1006-escape">
+/* Czat LUMI: Escape zamyka czat (gdy nie jest w pełnym ekranie —
+   tam Escape najpierw wychodzi z pełnego ekranu, jak dotąd)
+   i nie rusza pickera reakcji. Krótkie słowa w statycznych
+   nagłówkach czatu łączymy twardą spacją z następnym wyrazem. */
+(function () {
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var modal = document.getElementById('directMessagesModal');
+    if (!modal || !modal.classList.contains('open')) return;
+    if (modal.classList.contains('is-fullscreen')) return;
+    if (document.querySelector('.lumina-reaction-picker')) return;
+    if (typeof window.closeModal === 'function') window.closeModal('directMessagesModal');
+  });
+  var SHORT = /^(a|i|o|u|w|z|na|do|po|za|od|ku|że|by|nie)$/i;
+  function bindShortWords(el) {
+    if (!el || el.dataset.ccNbsp === '1') return;
+    el.dataset.ccNbsp = '1';
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      node.nodeValue = node.nodeValue.split(' ').reduce(function (acc, word, idx, arr) {
+        if (idx === 0) return word;
+        var prev = arr[idx - 1].replace(/[^\p{L}]/gu, '');
+        return acc + (SHORT.test(prev) ? '\u00A0' : ' ') + word;
+      }, '');
+    });
+  }
+  function run() {
+    document.querySelectorAll(
+      '#directMessagesModal .chat-header-sub, #directMessagesModal .tab-label'
+    ).forEach(bindShortWords);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else { run(); }
+})();
+</script>
+<script id="cc-unified-panel-avatar-1236">
+document.addEventListener('click',function(e){var pill=e.target.closest&&e.target.closest('.cc-auth-user-pill');if(!pill)return;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();if(typeof toggleTopNavDrawer==='function')toggleTopNavDrawer(e);},true);
+document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')return;var pill=e.target.closest&&e.target.closest('.cc-auth-user-pill');if(!pill)return;e.preventDefault();e.stopPropagation();if(typeof toggleTopNavDrawer==='function')toggleTopNavDrawer(e);},true);
+</script>
+
+<script id="cc-hero-czarka-1632-js">
+(function(){
+  var SHORT=/^(a|i|o|u|w|z|na|do|po|za|od|ku|że|by|nie|się)$/i;
+  function bind(el){
+    if(!el)return;
+    var walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),nodes=[];
+    while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      node.nodeValue=node.nodeValue.split(' ').reduce(function(acc,word,idx,arr){
+        if(idx===0)return word;
+        var prev=arr[idx-1].replace(/[^\p{L}]/gu,'');
+        return acc+(SHORT.test(prev)?'\u00A0':' ')+word;
+      },'');
+    });
+  }
+  function format(){
+    var title=document.querySelector('.hero-title');
+    if(title&&title.dataset.ccHero1632!=='1'){
+      var parts=title.textContent.split('•').map(function(s){return s.trim();}).filter(Boolean);
+      if(parts.length>1){
+        title.dataset.ccHero1632='1';
+        title.textContent='';
+        title.appendChild(document.createTextNode(parts[0]));
+        var sub=document.createElement('span');sub.className='cc-hero-title-sub';sub.textContent=parts.slice(1).join(' • ');
+        title.appendChild(sub);
+      }
+    }
+    bind(document.querySelector('.hero-subtitle'));
+    bind(document.querySelector('#luminaMemberWelcome .lumina-member-welcome-copy'));
+  }
+  function run(){
+    format();
+    var title=document.querySelector('.hero-title');
+    if(title)new MutationObserver(function(){if(title.textContent.indexOf('•')>-1){title.dataset.ccHero1632='';format();}}).observe(title,{childList:true,characterData:true,subtree:true});
+    var welcome=document.getElementById('luminaMemberWelcome');
+    if(welcome)new MutationObserver(format).observe(welcome,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+<style id="cc-hero-rotacja-1715">
+/* LUMINA hero rotacja 31.12.2026 17:15/17:17 — siedem unikalnych grafik Czarka
+   przenika się w pętli; istniejąca grafika zostaje jako pierwsza, bez dubli. */
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:76% 12%!important;opacity:0;transition:opacity 1.6s ease-in-out;pointer-events:none}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
+@media(max-width:700px){html body .hero-bg img.cc-hero-rot-img{top:auto!important;height:68%!important;object-position:100% 8%!important}}
+@media(prefers-reduced-motion:reduce){html body .hero-bg img.cc-hero-rot-img{transition:none!important}}
+</style>
+<script id="cc-hero-rotacja-1715-js">
+(function(){
+  var SRC=[
+    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
+    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
+  ];
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  function run(){
+    var base=document.getElementById('heroBgImg');
+    if(!base||base.dataset.ccHeroRotacja==='1')return;
+    base.dataset.ccHeroRotacja='1';
+    var bg=base.parentNode;
+    base.classList.add('cc-hero-rot-img','cc-hero-rot-on');
+    var layers=[base],loaded=[true],idx=0,timer=null;
+    SRC.slice(1).forEach(function(src,i){
+      var img=document.createElement('img');
+      img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+      img.width=1920;img.height=1080;img.decoding='async';img.loading='lazy';
+      img.dataset.ccHeroSrc=src;
+      bg.appendChild(img);layers.push(img);loaded.push(false);
+    });
+    function preload(i){
+      if(loaded[i]||!layers[i].dataset.ccHeroSrc)return;
+      var probe=new Image();
+      probe.onload=function(){layers[i].src=layers[i].dataset.ccHeroSrc;loaded[i]=true;};
+      probe.src=layers[i].dataset.ccHeroSrc;
+    }
+    function preloadAll(){for(var i=1;i<SRC.length;i++)preload(i);}
+    preloadAll(); /* od razu, żeby rotacja była widoczna po 6 s */
+    function step(){
+      if(document.hidden||mq.matches)return;
+      var next=(idx+1)%SRC.length,guard=0;
+      while(!loaded[next]&&guard<SRC.length){preload(next);next=(next+1)%SRC.length;guard++;}
+      if(next===idx)return;
+      layers[idx].classList.remove('cc-hero-rot-on');
+      layers[next].classList.add('cc-hero-rot-on');
+      idx=next;
+    }
+    function start(){if(!timer&&!mq.matches)timer=setInterval(step,6000);}
+    function stop(){if(timer){clearInterval(timer);timer=null;}}
+    document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
+    if(mq.addEventListener)mq.addEventListener('change',function(){if(mq.matches)stop();else start();});
+    start();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+
+<style id="cc-lumina-naprawa-1727">
+/* LUMINA naprawa 31.12.2026 17:27 — Czarek: hero para w całości po prawej,
+   karta Witaj pod hero, dolna belka nie zasłania treści, bez dubli kafelków,
+   nazwisko nie zasłania miejscowości, karty nieucięte. */
+html{scroll-padding-bottom:120px!important}
+html body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+html body .hero-section{overflow:hidden!important}
+html body .hero-bg{position:absolute!important;inset:0!important;height:100%!important;overflow:hidden!important}
+html body .hero-bg img,
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;top:0!important;right:0!important;bottom:auto!important;left:auto!important;height:100%!important;width:auto!important;max-width:none!important;aspect-ratio:16/9;object-fit:cover!important;object-position:82% 18%!important}
+html body #luminaMemberWelcome.lumina-member-welcome{clear:both!important;position:relative!important;transform:none!important;margin-top:20px!important}
+html body .cc-hero-tiles{margin-bottom:28px!important}
+html body .profiles-grid{padding-left:18px!important;padding-right:18px!important;scroll-padding-left:18px;scroll-padding-right:18px}
+html body .profile-card{transform:none!important}
+html body .profile-card.active-center-card,
+html body .profile-card.featured{transform:translateY(-6px) scale(1)!important}
+html body .profile-card:not(.video-card) .card-photo{position:relative!important;inset:auto!important;height:auto!important;flex:1 1 auto!important;min-height:0!important}
+html body .profile-card:not(.video-card) .card-body{position:static!important;inset:auto!important;flex:0 0 auto!important}
+html body .profile-card .card-name{display:block!important}
+html body .profile-card .card-city{display:block!important;margin-top:4px!important}
+html body .profile-card .card-desc{display:-webkit-box!important}
+@media(max-width:700px){
+ html body .hero-bg img,
+ html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;height:62%!important;object-position:88% 12%!important}
+ html body .profiles-grid{padding-left:16px!important;padding-right:16px!important}
+}
+</style>
+<script id="cc-lumina-naprawa-1727-js">
+(function(){
+  function dedupe(){
+    var tiles=document.querySelectorAll('.cc-hero-tiles');
+    for(var i=1;i<tiles.length;i++)tiles[i].remove();
+    var welcomes=document.querySelectorAll('#luminaMemberWelcome .lumina-member-welcome-card');
+    for(var j=1;j<welcomes.length;j++)welcomes[j].remove();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',dedupe);else dedupe();
+  setTimeout(dedupe,800);setTimeout(dedupe,2500);
+})();
+</script>
+<style id="cc-hero-16-9-1803">
+/* LUMINA hero 31.12.2026 18:03 — korekta Czarka: grafika hero 16:9, nie 13:9.
+   Cała grafika widoczna w ramce 16:9 (contain, bez przycinania twarzy),
+   para po prawej, tekst po lewej, karta Witaj pod hero. */
+html body .hero-bg img,
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;top:0!important;right:0!important;bottom:auto!important;left:auto!important;height:100%!important;width:auto!important;max-width:100%!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right center!important}
+@media(max-width:700px){
+ html body .hero-bg img,
+ html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;right:0!important;left:auto!important;width:100%!important;height:auto!important;max-width:100%!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right bottom!important}
+}
+</style>
+<style id="cc-witaj-na-hero-1821">
+/* LUMINA 31.12.2026 18:21 — Czarek: karta Witaj NA grafice hero,
+   po lewej, zaraz pod linią Głębokie rozmowy / Świadectwa / Modlitwa / Małżeństwo,
+   nie pod hero. Twarze po prawej nieucięte i niezasłonięte. */
+html body .hero-content #luminaMemberWelcome.lumina-member-welcome{position:relative!important;z-index:9!important;clear:none!important;width:100%!important;max-width:560px!important;margin:18px 0 0!important;padding:0!important;transform:none!important;text-align:left!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{width:100%!important;max-width:560px!important;margin:0!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-close{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}
+@media(max-width:700px){
+ html body .hero-content #luminaMemberWelcome.lumina-member-welcome{max-width:min(340px,92vw)!important;margin-top:16px!important}
+ html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{max-width:min(340px,92vw)!important}
+}
+</style>
+<script id="cc-witaj-na-hero-1821-js">
+(function(){
+  function place(){
+    var welcome=document.getElementById('luminaMemberWelcome');
+    var subtitle=document.querySelector('.hero-content .hero-subtitle');
+    if(!welcome||!subtitle)return;
+    if(welcome.previousElementSibling!==subtitle)subtitle.after(welcome);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',place);else place();
+  setTimeout(place,300);setTimeout(place,1200);
+})();
+</script>
+<style id="cc-kafelki-ikony-1833">
+/* LUMINA 31.12.2026 18:33 — Czarek: ikony kafelków dokładnie jak wzór:
+   Społeczność ludzie, Modlitwa dłonie, Małżeństwo serce, Świadectwa dymek;
+   wszystkie konturowe pomarańczowe na białych kafelkach, podpisy czarne
+   wycentrowane, tak samo w jasnym i ciemnym motywie. */
+html body .cc-hero-tile,
+html[data-lumina-theme="dark"] body .cc-hero-tile{box-sizing:border-box!important;min-height:92px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:14px 10px!important;background:#ffffff!important;color:#0a0a0a!important;border:1px solid rgba(10,10,10,.14)!important;border-radius:14px!important;box-shadow:0 2px 10px rgba(10,10,10,.06)!important;text-align:center!important;text-decoration:none!important;text-shadow:none!important}
+html body .cc-hero-tile svg{width:34px!important;height:34px!important;flex:0 0 auto!important;color:#ff7a00!important;fill:none!important;stroke:currentColor!important;stroke-width:1.7!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+html body .cc-hero-tile svg .cc-quote-dot{fill:currentColor!important;stroke:none!important}
+html body .cc-hero-tile span{display:block!important;color:#0a0a0a!important;text-align:center!important;line-height:1.2!important;text-shadow:none!important}
+html body .cc-hero-tile:hover{border-color:#ff7a00!important}
+@media(max-width:700px){html body .cc-hero-tile{min-height:88px!important}}
+</style>
+<style id="cc-hero-1843">
+/* LUMINA 31.12.2026 18:43 — diagnoza Czarka: Witaj na hero TAK, ale hero
+   nadal panoramiczny pas, kobieta ucięta, rotacja nie działa mimo kodu.
+   Przyczyny: (1) proporcje 16:9 miała tylko ramka obrazka, sekcja hero miała
+   stałą wysokość clamp(380px,38vw,500px), więc grafika była ściskana w pas;
+   (2) ciemny gradient .hero-bg::after przykrywał dolną część twarzy;
+   (3) rotacja v1 czekała na sondę Image.onload i pauzowała przy ukrytej
+   karcie oraz reduced-motion, więc w zalogowanym widoku nie ruszała.
+   Naprawa: sekcja hero prawdziwe 16:9, grafika na cały kadr bez przycinania,
+   rotacja v2 rusza od razu co 6 s. */
+@media(min-width:1024px){
+ html body .hero-section{width:min(1240px,100%)!important;margin:0 auto!important;aspect-ratio:16/9!important;min-height:0!important;max-height:none!important;padding:36px clamp(20px,5vw,72px)!important;align-items:center!important}
+}
+@media(min-width:701px) and (max-width:1023px){
+ html body .hero-section{min-height:560px!important}
+}
+html body .hero-bg{position:absolute!important;inset:0!important;height:100%!important;overflow:hidden!important}
+html body .hero-bg::after{display:none!important;content:none!important}
+html body .hero-bg img#heroBgImg,
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:right center!important;opacity:0!important;transition:opacity 1.6s ease-in-out!important;pointer-events:none!important;z-index:1!important}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1!important;z-index:2!important}
+@media(max-width:700px){
+ html body .hero-section{width:100%!important;aspect-ratio:auto!important;min-height:640px!important}
+ html body .hero-bg img#heroBgImg,
+ html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right bottom!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html body .hero-bg img.cc-hero-rot-img{transition:none!important}
+}
+</style>
+<script id="cc-hero-rotacja-1843-js">
+(function(){
+  var SRC=[
+    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
+    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
+  ];
+  var base=document.getElementById('heroBgImg');
+  if(!base)return;
+  base.dataset.ccHeroRotacja='1';
+  var bg=base.parentNode,section=document.getElementById('heroHeader');
+  base.classList.add('cc-hero-rot-img','cc-hero-rot-on');
+  var layers=[base],idx=0;
+  SRC.slice(1).forEach(function(src){
+    var img=document.createElement('img');
+    img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+    img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
+    img.src=src;
+    bg.appendChild(img);layers.push(img);
+  });
+  if(section)section.dataset.ccHeroIdx='0';
+  setInterval(function(){
+    var next=(idx+1)%SRC.length;
+    layers[idx].classList.remove('cc-hero-rot-on');
+    layers[next].classList.add('cc-hero-rot-on');
+    idx=next;
+    if(section)section.dataset.ccHeroIdx=String(idx);
+  },6000);
+})();
+</script>
+<style id="cc-hero-crossfade-1928">
+/* LUMINA 31.12.2026 19:28 — Czarek: karta Witaj na bannerze mniejsza;
+   rotacja zdjęć ma się przenikać płynnie, bez przerywania i białej ściany.
+   Przyczyna białej ściany: v2 jednocześnie gasiła starą warstwę (1->0)
+   i rozjaśniała nową (0->1), więc w połowie przejścia łączne krycie
+   spadało do ok. 75% i prześwitywało białe tło hero; nowa grafika
+   mogła też nie być jeszcze zdekodowana. Naprawa v3: stara grafika
+   zostaje w pełni kryjąca pod spodem, tylko nowa rozjaśnia się na wierzchu
+   i dopiero po zakończeniu przejścia stara znika bez animacji. */
+html body .hero-content #luminaMemberWelcome.lumina-member-welcome{max-width:430px!important;margin:14px 0 0!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{width:100%!important;max-width:430px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;gap:10px!important;padding:10px 48px 10px 14px!important;border-radius:14px!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-copy{min-width:0!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-copy strong{display:block!important;font-size:.95rem!important;line-height:1.25!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-copy p{margin:2px 0 0!important;font-size:.82rem!important;line-height:1.35!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-action{min-height:40px!important;padding:0 14px!important;font-size:.85rem!important;white-space:nowrap!important;border-radius:10px!important}
+html body .hero-content #luminaMemberWelcome .lumina-member-welcome-close{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;right:2px!important;top:50%!important;transform:translateY(-50%)!important}
+@media(max-width:700px){
+ html body .hero-content #luminaMemberWelcome.lumina-member-welcome{max-width:min(320px,92vw)!important;margin-top:12px!important}
+ html body .hero-content #luminaMemberWelcome .lumina-member-welcome-card{max-width:min(320px,92vw)!important;padding:9px 46px 9px 12px!important}
+}
+/* Rotacja v3 — neutralizuje klasy v2 (cc-hero-rot-on), własne warstwy: */
+html body .hero-bg img.cc-hero-rot-img,
+html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:0!important;z-index:1!important;transition:none!important;will-change:opacity;transform:translateZ(0)}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-base{opacity:1!important;z-index:1!important;transition:none!important}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade{opacity:0!important;z-index:2!important;transition:opacity 1.6s ease-in-out!important}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade.cc-hero-v3-in{opacity:1!important;z-index:2!important}
+@media(prefers-reduced-motion:reduce){
+ html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade{transition:none!important}
+}
+</style>
+<script id="cc-hero-crossfade-1928-js">
+(function(){
+  var SRC=[
+    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
+    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
+    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
+  ];
+  var base=document.getElementById('heroBgImg');
+  if(!base||base.dataset.ccHeroV3==='1')return;
+  base.dataset.ccHeroV3='1';
+  var bg=base.parentNode,section=document.getElementById('heroHeader');
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  /* Użyj warstw utworzonych przez v2; brakujące dołóż, duble usuń. */
+  var bySrc={},layers=[];
+  Array.prototype.forEach.call(bg.querySelectorAll('img.cc-hero-rot-img'),function(img){
+    var key=(img.getAttribute('src')||'').split('?')[0];
+    if(bySrc[key]&&img!==base){img.remove();return;}
+    bySrc[key]=img;
+  });
+  SRC.forEach(function(src,i){
+    var key=src.split('?')[0],img=bySrc[key];
+    if(!img){
+      img=document.createElement('img');
+      img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+      img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
+      img.src=src;bg.appendChild(img);
+    }
+    img.classList.remove('cc-hero-rot-on','cc-hero-v3-fade','cc-hero-v3-in','cc-hero-v3-base');
+    layers[i]=img;
+  });
+  var idx=0,decoded=[],busy=false;
+  layers[0].classList.add('cc-hero-v3-base');
+  if(section)section.dataset.ccHeroIdx='0';
+  /* Wczytaj i zdekoduj wszystkie grafiki z wyprzedzeniem. */
+  layers.forEach(function(img,i){
+    decoded[i]=false;
+    function ok(){decoded[i]=true;}
+    if(img.complete&&img.naturalWidth>0){
+      if(img.decode)img.decode().then(ok).catch(ok);else ok();
+    }else{
+      img.addEventListener('load',function(){
+        if(img.decode)img.decode().then(ok).catch(ok);else ok();
+      },{once:true});
+      img.addEventListener('error',function(){decoded[i]=false;},{once:true});
+    }
+  });
+  function schedule(ms){setTimeout(step,ms);}
+  function step(){
+    if(busy){schedule(700);return;}
+    var next=(idx+1)%SRC.length;
+    /* Następna grafika musi być wczytana i zdekodowana PRZED przejściem;
+       inaczej czekamy, obecna zostaje w pełni widoczna — bez białej ściany. */
+    if(!decoded[next]){schedule(700);return;}
+    busy=true;
+    var cur=layers[idx],nxt=layers[next];
+    if(mq.matches){
+      nxt.classList.add('cc-hero-v3-base');
+      cur.classList.remove('cc-hero-v3-base');
+      idx=next;busy=false;
+      if(section)section.dataset.ccHeroIdx=String(idx);
+      schedule(6000);return;
+    }
+    nxt.classList.add('cc-hero-v3-fade');
+    void nxt.offsetWidth; /* reflow: start przejścia od opacity 0 */
+    nxt.classList.add('cc-hero-v3-in');
+    setTimeout(function(){
+      nxt.classList.remove('cc-hero-v3-fade','cc-hero-v3-in');
+      nxt.classList.add('cc-hero-v3-base');
+      cur.classList.remove('cc-hero-v3-base');
+      idx=next;busy=false;
+      if(section)section.dataset.ccHeroIdx=String(idx);
+      schedule(6000);
+    },1650);
+  }
+  schedule(6000);
+})();
+</script>
+<style id="cc-dolna-belka-po-hero-1930">
+/* LUMINA 31.12.2026 19:30 — Czarek: dolna belka nie wyświetla się
+   na zdjęciach hero; pojawia się dopiero po przewinięciu strony w dół,
+   poniżej hero, bez zasłaniania kafelków. */
+html body .lumina-bottom-nav{transform:translateY(calc(100% + 24px))!important;opacity:0!important;pointer-events:none!important;transition:transform .35s ease,opacity .35s ease!important}
+html body.cc-dolna-belka-widoczna .lumina-bottom-nav{transform:translateY(0)!important;opacity:1!important;pointer-events:auto!important}
+@media(prefers-reduced-motion:reduce){
+ html body .lumina-bottom-nav{transition:none!important}
+}
+</style>
+<script id="cc-dolna-belka-po-hero-1930-js">
+(function(){
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var hero=document.getElementById('heroHeader')||document.querySelector('.hero-section');
+    var show;
+    if(hero){
+      /* Pokaż dopiero, gdy hero prawie całe zjechało z ekranu. */
+      show=hero.getBoundingClientRect().bottom<120;
+    }else{
+      show=window.scrollY>window.innerHeight*0.8;
+    }
+    document.body.classList.toggle('cc-dolna-belka-widoczna',!!show);
+  }
+  function onScroll(){
+    if(!ticking){ticking=true;requestAnimationFrame(update);}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll,{passive:true});
+  document.addEventListener('focusin',function(e){
+    if(e.target&&e.target.closest&&e.target.closest('.lumina-bottom-nav')){
+      document.body.classList.add('cc-dolna-belka-widoczna');
+    }
+  });
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',update);else update();
+  setTimeout(update,400);
+})();
+</script>
 </body>
 </html>
 

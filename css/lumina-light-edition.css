@@ -93,28 +93,30 @@ body.theme-lumina-light .nav-menu-btn:hover {
 /* Panel Nawigacji Drawer (Menu) */
 html[data-lumina-theme="light"] .top-nav-drawer,
 body.theme-lumina-light .top-nav-drawer {
-    background: rgba(255, 255, 255, 0.97) !important;
-    border: 1px solid rgba(0, 0, 0, 0.08) !important;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
+    /* Menu górnej belki po otwarciu zawsze czarne (Czarek 31.12.2026) */
+    background: #0A0A0A !important;
+    border: 1.5px solid rgba(196, 163, 90, 0.42) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85) !important;
+    color: #EDEDED !important;
     backdrop-filter: blur(24px) !important;
     -webkit-backdrop-filter: blur(24px) !important;
 }
 
 html[data-lumina-theme="light"] .drawer-nav-item,
 body.theme-lumina-light .drawer-nav-item {
-    color: var(--lumina-l-text-title) !important;
+    color: #EDEDED !important;
 }
 
 html[data-lumina-theme="light"] .drawer-nav-item:hover,
 body.theme-lumina-light .drawer-nav-item:hover {
-    background: #F5F5F5 !important;
-    color: var(--lumina-l-gold) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #FFFFFF !important;
 }
 
 html[data-lumina-theme="light"] .drawer-lang-selector,
 body.theme-lumina-light .drawer-lang-selector {
-    background: #FAFAFA !important;
-    border: 1px solid rgba(0, 0, 0, 0.06) !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(196, 163, 90, 0.34) !important;
 }
 
 /* Pigułka Zalogowanego Użytkownika w Navbarze */
@@ -922,6 +924,8 @@ html[data-lumina-theme="light"] .nav-search-bar-wrap .search-input-wrapper,
 body.theme-lumina-light .search-input-wrapper,
 body.theme-lumina-light .nav-search-bar-wrap .search-input-wrapper {
     background: #FFFFFF !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
     border: 1px solid rgba(196, 163, 90, 0.35) !important;
     box-shadow: 0 4px 16px rgba(28, 25, 23, 0.05) !important;
 }
@@ -948,13 +952,17 @@ html[data-lumina-theme="light"] .nav-search-bar-wrap .omni-search-input,
 body.theme-lumina-light .omni-search-input,
 body.theme-lumina-light .nav-search-bar-wrap .omni-search-input {
     color: #1C1917 !important;
+    text-shadow: none !important;
+    -webkit-font-smoothing: antialiased;
 }
 
 html[data-lumina-theme="light"] .omni-search-input::placeholder,
 html[data-lumina-theme="light"] .nav-search-bar-wrap .omni-search-input::placeholder,
 body.theme-lumina-light .omni-search-input::placeholder,
 body.theme-lumina-light .nav-search-bar-wrap .omni-search-input::placeholder {
-    color: #78716C !important;
+    color: #57534E !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
 }
 
 html[data-lumina-theme="light"] .search-icon,
@@ -962,6 +970,7 @@ html[data-lumina-theme="light"] .nav-search-bar-wrap .search-icon,
 body.theme-lumina-light .search-icon,
 body.theme-lumina-light .nav-search-bar-wrap .search-icon {
     color: #B88E3E !important;
+    text-shadow: none !important;
 }
 
 html[data-lumina-theme="light"] .btn-omni-action,
@@ -2933,7 +2942,7 @@ html[data-lumina-theme="light"] .lumina-nav-tab.active,
 body.theme-lumina-light .lumina-nav-tab.active i,
 html[data-lumina-theme="light"] .lumina-nav-tab.active i {
     color: #B88E3E !important;
-    text-shadow: 0 0 10px rgba(184, 142, 62, 0.3) !important;
+    text-shadow: none;
 }
 
 body.theme-lumina-light .lumina-nav-tab:hover,
@@ -4664,19 +4673,19 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card > div > span:first-child {
     color: #ff4d4d !important;
     -webkit-text-fill-color: #ff4d4d !important;
-    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85) !important;
+    text-shadow: none;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card .cc-wzn-verse,
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card p {
     color: #ffffff !important;
     -webkit-text-fill-color: #ffffff !important;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.92) !important;
+    text-shadow: none;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card .cc-wzn-ref,
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card > div > span:last-child {
     color: #e5e7eb !important;
     -webkit-text-fill-color: #e5e7eb !important;
-    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85) !important;
+    text-shadow: none;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card .cc-wzn-version,
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card small {
@@ -4830,3 +4839,131 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
     color: #1F1F1F !important;
     -webkit-text-fill-color: #1F1F1F !important;
 }
+
+
+/* ── 31.12.2026: dolna belka i stopka czarne, białe napisy i ikony także w jasnym motywie ── */
+html[data-lumina-theme="light"] .lumina-bottom-nav,
+body.theme-lumina-light .lumina-bottom-nav {
+    background: #0a0a0a !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: rgba(255,255,255,0.14) !important;
+    box-shadow: 0 -6px 24px rgba(0,0,0,0.35) !important;
+    color: #ffffff !important;
+}
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab i,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-label,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab i,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-label {
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab.active,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab.active i,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab:hover,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab.active,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab.active i,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab:hover {
+    color: #ff7a00 !important;
+    background: rgba(255,255,255,0.08) !important;
+}
+html[data-lumina-theme="light"] footer.page-footer,
+body.theme-lumina-light footer.page-footer {
+    background: #0a0a0a !important;
+    border-top: 1px solid rgba(255,255,255,0.14) !important;
+    color: #ffffff !important;
+}
+html[data-lumina-theme="light"] .page-footer .footer-links-row a,
+html[data-lumina-theme="light"] .page-footer .footer-social a,
+body.theme-lumina-light .page-footer .footer-links-row a,
+body.theme-lumina-light .page-footer .footer-social a {
+    color: #ffffff !important;
+}
+html[data-lumina-theme="light"] .page-footer .footer-links-row a:hover,
+html[data-lumina-theme="light"] .page-footer .footer-social a:hover,
+body.theme-lumina-light .page-footer .footer-links-row a:hover,
+body.theme-lumina-light .page-footer .footer-social a:hover {
+    color: #ff7a00 !important;
+}
+
+/* ── 31.12.2026 14:34: dolna belka czarna także w jasnym motywie, ikony bez ucinania ── */
+html[data-lumina-theme="light"] #luminaBottomNav.lumina-bottom-nav,
+body.theme-lumina-light #luminaBottomNav.lumina-bottom-nav {
+    background: #0a0a0a !important; color: #ffffff !important; overflow: visible !important;
+    border-color: rgba(255,255,255,0.16) !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-tab,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-tab { color: #ffffff !important; background: transparent !important; overflow: visible !important; }
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-icon,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-icon {
+    display: block !important; width: 24px !important; height: 24px !important; overflow: visible !important;
+    fill: none !important; stroke: currentColor !important; stroke-width: 1.8 !important; stroke-linecap: round !important; stroke-linejoin: round !important;
+}
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-tab.active,
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-tab:hover,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-tab.active,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-tab:hover { color: #ff7a00 !important; background: rgba(255,255,255,0.08) !important; }
+html[data-lumina-theme="light"] #luminaBottomNav .lumina-nav-compose-circle,
+body.theme-lumina-light #luminaBottomNav .lumina-nav-compose-circle { background: #ff7a00 !important; color: #ffffff !important; border-color: #ffffff !important; }
+
+/* 31.12.2026 14:37 — Czarek: żadnych cieni pod literami na całej platformie LUMINA, ostry tekst premium */
+:root:root:root:root:root body *,
+:root:root:root:root:root body *::before,
+:root:root:root:root:root body *::after,
+:root:root:root:root:root body *::placeholder {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+}
+
+/* 31.12.2026 14:40 — Czarek: górna belka czarna także w jasnym motywie, tylko czerń, pomarańcz i biel */
+html[data-lumina-theme="light"] body nav.lumina-nav,
+body.theme-lumina-light nav.lumina-nav{
+    background:#0a0a0a !important; background-image:none !important; color:#ffffff !important;
+    border-bottom:1px solid rgba(255,122,0,.55) !important;
+    backdrop-filter:none !important; -webkit-backdrop-filter:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav .nav-logo-text span,
+body.theme-lumina-light nav.lumina-nav .nav-logo-text span{color:#ffffff !important}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn),
+body.theme-lumina-light nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn){
+    background:#0a0a0a !important; color:#ffffff !important;
+    border:1px solid rgba(255,122,0,.65) !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover,
+body.theme-lumina-light nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover{
+    background:#ff7a00 !important; color:#0a0a0a !important; border-color:#ff7a00 !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav .btn-nav-support,
+body.theme-lumina-light nav.lumina-nav .btn-nav-support{
+    background:#ff7a00 !important; color:#0a0a0a !important;
+    border:1px solid #ff7a00 !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav .btn-nav-support :is(span,svg,i),
+body.theme-lumina-light nav.lumina-nav .btn-nav-support :is(span,svg,i){color:#0a0a0a !important}
+html[data-lumina-theme="light"] body nav.lumina-nav .cc-auth-user-pill,
+body.theme-lumina-light nav.lumina-nav .cc-auth-user-pill{
+    background:#0a0a0a !important; color:#ffffff !important;
+    border:1px solid rgba(255,122,0,.65) !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.cc-auth-user-name,.user-nav-name),
+body.theme-lumina-light nav.lumina-nav :is(.cc-auth-user-name,.user-nav-name){color:#ffffff !important}
+html[data-lumina-theme="light"] body .lumina-mobile-auth-bar,
+body.theme-lumina-light .lumina-mobile-auth-bar{
+    background:#0a0a0a !important; color:#ffffff !important;
+    border-bottom:1px solid rgba(255,122,0,.55) !important;
+    backdrop-filter:none !important; -webkit-backdrop-filter:none !important;
+}
+
+/* 31.12.2026 14:42 — Czarek: oficjalne logo Christian Culture i pomarańczowe ikony konturowe także w jasnym motywie */
+html[data-lumina-theme="light"] body nav.lumina-nav .nav-logo-text img.cc-official-logo,
+body.theme-lumina-light nav.lumina-nav .nav-logo-text img.cc-official-logo{
+    background:transparent !important; border:0 !important; border-radius:0 !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) :is(i,svg),
+body.theme-lumina-light nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) :is(i,svg){color:#ff7a00 !important}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover :is(i,svg),
+body.theme-lumina-light nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover :is(i,svg){color:#0a0a0a !important}
+html[data-lumina-theme="light"] body nav.lumina-nav #registerCtaBtn :is(i,svg),
+body.theme-lumina-light nav.lumina-nav #registerCtaBtn :is(i,svg){color:#0a0a0a !important}

@@ -4,6 +4,46 @@
  * ══════════════════════════════════════════════════════════════════════════
  */
 
+
+// Standard wizualny Christian Culture 31.12.2026: maks. 3 kolory
+// (czerń #0a0a0a, biel #ffffff, pomarańcz #ff7a00), ikony konturowe.
+function ensureOmniListStyles() {
+    if (document.getElementById('cc-omni-list-styles')) return;
+    const st = document.createElement('style');
+    st.id = 'cc-omni-list-styles';
+    st.textContent = `
+        #omniDropdown{background:#0a0a0a !important;border:1px solid rgba(255,255,255,.16) !important;box-shadow:0 24px 60px rgba(0,0,0,.55) !important;scrollbar-width:none}
+        #omniDropdown::-webkit-scrollbar{display:none}
+        html[data-lumina-theme="light"] #omniDropdown,body.theme-lumina-light #omniDropdown{background:#ffffff !important;border:1px solid rgba(10,10,10,.14) !important;box-shadow:0 24px 60px rgba(10,10,10,.18) !important}
+        .cc-omni-item{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 14px;border-radius:16px;cursor:pointer;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);margin-bottom:6px;transition:border-color .18s ease,background .18s ease}
+        .cc-omni-item:hover,.cc-omni-item:focus-visible{border-color:#ff7a00;background:rgba(255,122,0,.10);outline:none}
+        html[data-lumina-theme="light"] .cc-omni-item,body.theme-lumina-light .cc-omni-item{background:#ffffff;border-color:rgba(10,10,10,.10)}
+        html[data-lumina-theme="light"] .cc-omni-item:hover,body.theme-lumina-light .cc-omni-item:hover{border-color:#ff7a00;background:rgba(255,122,0,.08)}
+        .cc-omni-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #ff7a00;flex-shrink:0}
+        .cc-omni-main{flex:1;min-width:0}
+        .cc-omni-name-row{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;min-width:0}
+        .cc-omni-name{font-weight:800;font-size:.92rem;color:#ffffff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+        html[data-lumina-theme="light"] .cc-omni-name,body.theme-lumina-light .cc-omni-name{color:#0a0a0a}
+        .cc-omni-badge{font-size:.70rem;font-weight:800;color:#0a0a0a;background:#ff7a00;border:1px solid #ff7a00;padding:3px 9px;border-radius:999px;white-space:nowrap;flex-shrink:0}
+        .cc-omni-meta{font-size:.78rem;color:rgba(255,255,255,.72);margin-top:3px;display:flex;align-items:center;gap:6px;flex-wrap:nowrap;min-width:0}
+        html[data-lumina-theme="light"] .cc-omni-meta,body.theme-lumina-light .cc-omni-meta{color:rgba(10,10,10,.68)}
+        .cc-omni-city{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex-shrink:1;min-width:0}
+        .cc-omni-bio{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+        .cc-omni-ico{width:16px;height:16px;flex-shrink:0;fill:none;stroke:#ff7a00;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+        .cc-omni-chevron{width:20px;height:20px;flex-shrink:0;fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+        html[data-lumina-theme="light"] .cc-omni-chevron,body.theme-lumina-light .cc-omni-chevron{stroke:#0a0a0a}
+        .cc-omni-empty{padding:14px 16px;font-size:.88rem;color:#ffffff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+        html[data-lumina-theme="light"] .cc-omni-empty,body.theme-lumina-light .cc-omni-empty{color:#0a0a0a}
+        .cc-omni-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid #ff7a00;color:#ffffff;background:transparent;font-weight:700;font-size:.80rem;text-decoration:none}
+        html[data-lumina-theme="light"] .cc-omni-link,body.theme-lumina-light .cc-omni-link{color:#0a0a0a}
+        .cc-omni-link:hover{background:#ff7a00;color:#0a0a0a}
+        .cc-omni-footer{padding:10px 14px;margin-top:4px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+        html[data-lumina-theme="light"] .cc-omni-footer,body.theme-lumina-light .cc-omni-footer{border-top-color:rgba(10,10,10,.12)}
+        @media (prefers-reduced-motion:reduce){.cc-omni-item{transition:none}}
+    `;
+    document.head.appendChild(st);
+}
+
 // Helper to remove Polish diacritics and normalize search tokens
 export function normalizeSearchString(str) {
     if (!str) return '';
@@ -430,6 +470,7 @@ export function getAllSearchableProfiles() {
  */
 export function handleOmniSearchInput(val) {
     const dropdown = document.getElementById('omniDropdown');
+    ensureOmniListStyles();
     if (!dropdown) return;
 
     const queryRaw = (val || '').trim();
@@ -491,10 +532,10 @@ export function handleOmniSearchInput(val) {
 
     if (matches.length === 0) {
         dropdown.innerHTML = `
-            <div style="padding:14px 16px; font-size:0.86rem; color:#cbd5e1; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div class="cc-omni-empty">
                 <span>Brak profilu o frazie "<b>${escapeHtml(queryRaw)}</b>"</span>
-                <a href="lumina-tablica.html?q=${encodeURIComponent(queryRaw)}" class="btn-omni-shortcut" style="text-decoration:none; color:#facc15; font-weight:700; background:rgba(250,204,21,0.15); border:1px solid rgba(250,204,21,0.35); padding:6px 14px; border-radius:20px; font-size:0.8rem; display:inline-flex; align-items:center; gap:6px;">
-                    <i class="fa-solid fa-rectangle-list"></i> Szukaj wpisów na Tablicy ➔
+                <a href="lumina-tablica.html?q=${encodeURIComponent(queryRaw)}" class="cc-omni-link">
+                    <svg class="cc-omni-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg> Szukaj wpisów na Tablicy
                 </a>
             </div>
         `;
@@ -510,7 +551,7 @@ export function handleOmniSearchInput(val) {
             const cityStr = guestSearch && priv ? priv.region(item.city) : (item.city ? item.city.split(',')[0] : 'Polska');
             const jobOrBio = guestSearch ? 'Zaloguj się, aby zobaczyć pełny profil.' : (item.job || item.bio || item.status || 'Profil społeczności');
             const shortJob = jobOrBio.length > 70 ? jobOrBio.substring(0, 70) + '...' : jobOrBio;
-            const badgeLabel = guestSearch ? 'Społeczność' : (item.badge || (item.isFounder ? 'Założyciel' : (item.isMissionAccount ? 'Media CC' : 'Społeczność')));
+            const badgeLabel = (guestSearch ? 'Społeczność' : (item.badge || (item.isFounder ? 'Założyciel' : (item.isMissionAccount ? 'Media CC' : 'Społeczność')))).replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/gu, '').trim();
 
             // Click destination: modal or direct page
             const targetUrl = item.url || (item.slug ? `lumina-profile.html?u=${encodeURIComponent(item.slug)}` : 'lumina.html');
@@ -526,31 +567,31 @@ export function handleOmniSearchInput(val) {
             }
 
             return `
-                <div class="omni-item" onclick="${clickAction}" style="display:flex; align-items:center; gap:12px; padding:10px 14px; border-radius:14px; cursor:pointer; transition:all 0.2s cubic-bezier(0.16,1,0.3,1); background:rgba(255,255,255,0.04); margin-bottom:4px; border:1px solid rgba(255,255,255,0.06);">
-                    <img src="${avatar}" alt="${escapeHtml(name)}" onerror="this.src='lumina_icon.jpg'" style="width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid rgba(168,85,247,0.6); box-shadow:0 2px 10px rgba(0,0,0,0.3); flex-shrink:0;">
-                    <div style="flex:1; min-width:0;">
-                        <div style="font-weight:800; font-size:0.90rem; color:#fff; display:flex; align-items:center; gap:8px; flex-wrap:nowrap;">
-                            <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHtml(name)}${ageStr}</span>
-                            <span style="font-size:0.70rem; color:#c084fc; background:rgba(168,85,247,0.18); border:1px solid rgba(168,85,247,0.35); padding:2px 7px; border-radius:10px; font-weight:700; white-space:nowrap;">${badgeLabel}</span>
+                <div class="omni-item cc-omni-item" role="button" tabindex="0" onclick="${clickAction}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${clickAction}}">
+                    <img class="cc-omni-avatar" src="${avatar}" alt="${escapeHtml(name)}" onerror="this.src='lumina_icon.jpg'">
+                    <div class="cc-omni-main">
+                        <div class="cc-omni-name-row">
+                            <span class="cc-omni-name">${escapeHtml(name)}${ageStr}</span>
+                            <span class="cc-omni-badge">${escapeHtml(badgeLabel)}</span>
                         </div>
-                        <div style="font-size:0.77rem; color:#94a3b8; margin-top:2px; display:flex; align-items:center; gap:6px;">
-                            <span>📍 ${escapeHtml(cityStr)}</span>
-                            <span>•</span>
-                            <span style="color:#cbd5e1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHtml(shortJob)}</span>
+                        <div class="cc-omni-meta">
+                            <span class="cc-omni-city"><svg class="cc-omni-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="3"/></svg>${escapeHtml(cityStr)}</span>
+                            <span aria-hidden="true">•</span>
+                            <span class="cc-omni-bio">${escapeHtml(shortJob)}</span>
                         </div>
                     </div>
-                    <i class="fa-solid fa-chevron-right" style="color:#a855f7; font-size:0.85rem; margin-left:4px; opacity:0.8;"></i>
+                    <svg class="cc-omni-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
                 </div>
             `;
         }).join('');
 
         const tablicaQuickLink = `
-            <div style="padding:10px 14px; margin-top:4px; border-top:1px solid rgba(255,255,255,0.08); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; font-size:0.80rem;">
-                <a href="/wyszukiwarka?q=${encodeURIComponent(queryRaw)}" onclick="if(window.CCSearchCore){event.preventDefault();window.CCSearchCore.open('${escapeHtml(queryRaw).replace(/'/g, '')}');}" style="color:#C4A35A; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:5px;">
-                    <i class="fa-solid fa-globe"></i> Szukaj w całym CC (@w) ➔
+            <div class="cc-omni-footer">
+                <a class="cc-omni-link" href="/wyszukiwarka?q=${encodeURIComponent(queryRaw)}" onclick="if(window.CCSearchCore){event.preventDefault();window.CCSearchCore.open('${escapeHtml(queryRaw).replace(/'/g, '')}');}">
+                    <svg class="cc-omni-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg> Szukaj w całym CC (@w)
                 </a>
-                <a href="lumina-tablica.html?q=${encodeURIComponent(queryRaw)}" style="color:#facc15; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:5px;">
-                    <i class="fa-solid fa-magnifying-glass"></i> Otwórz Tablicę (${matches.length} trafień) ➔
+                <a class="cc-omni-link" href="lumina-tablica.html?q=${encodeURIComponent(queryRaw)}">
+                    <svg class="cc-omni-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg> Otwórz Tablicę (${matches.length} trafień)
                 </a>
             </div>
         `;

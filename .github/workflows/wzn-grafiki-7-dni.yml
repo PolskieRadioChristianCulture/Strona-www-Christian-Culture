@@ -1,0 +1,66 @@
+name: WZN Grafiki 7 dni do przodu (BCC)
+
+# Codziennie utrzymuje bufor 7 gotowych grafik 1:1 (1080×1080 JPG) Wiadomości z Nieba
+# wyłącznie z wersetów Biblii Christian Culture (BCC) i bez sierotek na końcu linijki.
+# ZERO COST: ubuntu-latest, bez komputera Dowódcy.
+
+on:
+  schedule:
+    - cron: '10 5 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Przerenderuj istniejące grafiki (+1..+7)'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: wzn-grafiki-7-dni
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generuj_grafiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Zależności i Chromium
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+
+      - name: Generuj brakujące grafiki BCC na kolejne 7 dni (0 sierotek)
+        env:
+          WZN_ALLOW_MISSING: '1'
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            node scripts/generate_wzn_7days_ahead.mjs --force
+          else
+            node scripts/generate_wzn_7days_ahead.mjs
+          fi
+
+      - name: Zapisz nowe grafiki do repozytorium
+        run: |
+          if git status --porcelain images/social/yt-community/ | grep -q .; then
+            git config user.name "CC WZN Grafiki 7 Dni (GitHub Actions)"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add images/social/yt-community/wiadomosc_z_nieba_*.jpg
+            git commit -m "chore(wzn): auto-generate 7-day-ahead BCC graphics (no orphans)"
+            git push origin HEAD:main
+          else
+            echo "Bufor 7 dni już aktualny — brak nowych plików do zapisu."
+          fi

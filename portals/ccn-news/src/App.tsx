@@ -24,6 +24,53 @@ import { Filter, Sparkles, BookOpen, GraduationCap, Music2, ArrowLeft, ChevronDo
 
 export default function App() {
   const [articles] = useState<Article[]>(INITIAL_ARTICLES);
+  const [liveDevotional, setLiveDevotional] = useState<Article | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    const todayWarsaw = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
+    fetch(`/rozwazania_baza.json?v=${todayWarsaw}`, { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (cancelled || !Array.isArray(data)) return;
+        const eligible = data
+          .filter((item) => item && typeof item.date === 'string' && item.date <= todayWarsaw && (item.fullText || item.theme))
+          .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (Number(b.day) || 0) - (Number(a.day) || 0)));
+        const latest = eligible[0];
+        if (!latest) return;
+        const fallback = articles.find((a) => a.id.startsWith('art-z-biblia-za-pan-brat')) || articles[0];
+        const dayNum = Number(latest.day) || 0;
+        const daySlug = dayNum > 0 ? String(dayNum).padStart(2, '0') : '';
+        const cleanTitle = String(latest.title || '').replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, '').trim();
+        const rawVerse = String(latest.memoryVerse || '').trim();
+        const dashIdx = rawVerse.lastIndexOf('—');
+        const verseText = dashIdx > 0 ? rawVerse.slice(0, dashIdx).replace(/^[„"]+|[”"]+$/g, '').trim() : rawVerse;
+        const verseRef = dashIdx > 0 ? rawVerse.slice(dashIdx + 1).trim() : (latest.reading || '');
+        const bodyText = String(latest.fullText || latest.contentWeb || latest.theme || '');
+        const paragraphs = bodyText.split(/\n{2,}/).map((s) => s.trim()).filter(Boolean);
+        setLiveDevotional({
+          ...fallback,
+          id: `art-z-biblia-za-pan-brat-${latest.id || latest.date}`,
+          title: cleanTitle || fallback.title,
+          publishedAt: `${latest.date}T06:00:00+01:00`,
+          dateFormatted: String(latest.dateFormatted || latest.date).toLowerCase(),
+          imageUrl: latest.imageUrl || fallback.imageUrl,
+          excerpt: String(latest.theme || paragraphs[0] || fallback.excerpt),
+          content: paragraphs.length > 0 ? paragraphs : fallback.content,
+          scriptureReference: verseText ? { verse: verseRef || String(latest.reading || ''), text: verseText } : fallback.scriptureReference,
+          relatedCourse: {
+            title: 'Z Biblią za Pan Brat',
+            url: daySlug ? `/akademia/kurscodzienny/dzien-${daySlug}` : '/akademia/kurscodzienny',
+          },
+          author: {
+            ...fallback.author,
+            name: latest.authorName || fallback.author.name,
+          },
+        });
+      })
+      .catch(() => {});
+    return () => { cancelled = true; };
+  }, [articles]);
   const [currentCategory, setCurrentCategory] = useState<Category>('home');
   const [selectedArticle, setSelectedArticle] = useState<Article | null>(null);
   const [visibleCount, setVisibleCount] = useState<number>(4);
@@ -213,8 +260,9 @@ export default function App() {
     .filter((a) => a.isPopular)
     .sort((a, b) => (a.popularRank || 99) - (b.popularRank || 99));
 
-  // Daily Devotional (Z Biblią za Pan Brat - Cezary Rogowski)
+  // Daily Devotional (Z Biblią za Pan Brat - dynamicznie z /rozwazania_baza.json wg daty Europe/Warsaw)
   const dailyDevotional =
+    liveDevotional ||
     articles.find((a) => a.id.startsWith('art-z-biblia-za-pan-brat')) ||
     articles.find((a) => a.id === 'art-cuda-kazdego-dnia-andrzej-thiel') ||
     articles[articles.length - 1];
