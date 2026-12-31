@@ -2122,6 +2122,7 @@ body.za-polske-wallpaper #livePrayerOverlay { position: fixed !important; bottom
         });
     </script>
     <link rel="stylesheet" href="live-window-manager.css">
+<style id="cc-ultra-2027-a11y">@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}</style>
 </head>
 <body>
 
@@ -2706,7 +2707,7 @@ function getWeatherPreset(city) {
             }
 
             // Load and build news marquee text dynamically from news.json
-            window.loadNewsMarquee = loadNewsMarquee; // 🛡️ STRAŻNIK: Mission Control odświeża pasek od razu po zmianie komunikatu
+            window.loadNewsMarquee = loadNewsMarquee; // 🛡️ STRAŻNIK: panel redakcyjny odświeża pasek od razu po zmianie komunikatu
             async function loadNewsMarquee() {
                 const marqueeTextEl = document.getElementById("marqueeText");
                 if (!marqueeTextEl) return;
@@ -3564,7 +3565,7 @@ function getWeatherPreset(city) {
         import { doc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
         import { collection as fsCollection, query as fsQuery, where as fsWhere, limit as fsLimit, onSnapshot as fsOnSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-        // --- MISSION CONTROL: GLOBAL CONFIG LISTENER ---
+        // --- panel redakcyjny: GLOBAL CONFIG LISTENER ---
         onSnapshot(doc(mcDb, "mission_control_live", "global_config"), (docSnap) => {
             if (docSnap.exists()) {
                 const data = docSnap.data();

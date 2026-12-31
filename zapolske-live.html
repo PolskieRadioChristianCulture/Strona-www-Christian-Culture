@@ -1890,6 +1890,8 @@
         }
     </script>
     <script src="/js/cc-tv-dialogue.js?v=20261019_tv7_a007chat1117"></script>
+<style id="cc-ultra-2027-a11y">@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BroadcastService","name":"Zjednoczeni za Polskę — Transmisja na Żywo | Telewizja CC 24","description":"Zjednoczeni za Polskę — Transmisja na Żywo | Telewizja CC 24 — całodobowy kanał nadawczy Christian Culture.","url":"https://polskieradio.cc/zapolske-live","inLanguage":"pl","broadcastDisplayName":"Zjednoczeni za Polskę — Transmisja na Żywo | Telewizja CC 24","broadcaster":{"@type":"Organization","name":"Christian Culture","url":"https://polskieradio.cc/"},"image":"https://polskieradio.cc/tv24_cc.png"},{"@type":"WebPage","name":"Zjednoczeni za Polskę — Transmisja na Żywo | Telewizja CC 24","description":"Zjednoczeni za Polskę — Transmisja na Żywo | Telewizja CC 24 — całodobowy kanał nadawczy Christian Culture.","url":"https://polskieradio.cc/zapolske-live","inLanguage":"pl","isPartOf":{"@type":"WebSite","name":"Christian Culture — PolskieRadio.cc","url":"https://polskieradio.cc/"}}]}</script>
 </head>
 <body>
 
@@ -3999,7 +4001,7 @@ function getWeatherPreset(city) {
                     initCtaRotation();
                     initTickerFlipper();
                     
-                    // Komunikat RDS ustawia wyłącznie js/cc-live-mission-feed.js (Mission Control) — tu go nie nadpisujemy.
+                    // Komunikat RDS ustawia wyłącznie js/cc-live-mission-feed.js (panel redakcyjny) — tu go nie nadpisujemy.
                     fetchRealWeather();
                     setInterval(fetchRealWeather, 900000); // Refresh weather from API every 15 minutes
                     loadNewsMarquee();
@@ -4490,7 +4492,7 @@ if(typeof initStream === 'function') initStream();
         }
     </script>
 
-    <!-- Strażnik 2026-10-07: komunikaty i stan LIVE z Mission Control (projekt cc-mission-control) -->
+    <!-- Strażnik 2026-10-07: komunikaty i stan LIVE z panelu redakcyjnego (projekt cc-mission-control) -->
     <script type="module" src="js/cc-live-mission-feed.js?v=20261008_kanaly3&autostart=1"></script>
     <!-- Czat widzów LUMI MESS ze wszystkich pokoi LIVE TV (Claude @A007, 19.10) — położenie w kadrze 1920×1080 -->
     <script src="/js/cc-live-viewer-chat.js?v=20261020_a002b" data-left="96" data-bottom="189" data-width="640" data-height="179" data-hide="#livePrayerOverlay"></script>
