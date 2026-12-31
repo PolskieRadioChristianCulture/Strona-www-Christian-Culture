@@ -16467,8 +16467,8 @@ document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')
 })();
 </script>
 <style id="cc-hero-rotacja-1715">
-/* LUMINA hero rotacja 31.12.2026 17:15 — grafiki Czarka przenikają się w pętli.
-   Istniejąca grafika zostaje jako pierwsza; do sześciu brakuje jednej nowej od Czarka. */
+/* LUMINA hero rotacja 31.12.2026 17:15/17:17 — siedem unikalnych grafik Czarka
+   przenika się w pętli; istniejąca grafika zostaje jako pierwsza, bez dubli. */
 html body .hero-bg img.cc-hero-rot-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:76% 12%!important;opacity:0;transition:opacity 1.6s ease-in-out;pointer-events:none}
 html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
 @media(max-width:700px){html body .hero-bg img.cc-hero-rot-img{top:auto!important;height:68%!important;object-position:100% 8%!important}}
@@ -16479,10 +16479,11 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
   var SRC=[
     'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
     'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
     'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
     'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
     'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
-    /* szósta grafika: dopisać tu adres nowej grafiki Czarka */
   ];
   var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
   function run(){
