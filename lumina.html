@@ -5067,6 +5067,20 @@ html body :is(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3
   html body *,html body *::before,html body *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 </style>
+<style id="cc-gwiazdka-bez-kwadratu-1604">
+/* 31.12.2026 16:04 — Czarek: usunąć kwadracik wokół gwiazdki; sama pomarańczowa konturowa gwiazdka wycentrowana w czarnym okrągłym przycisku. Przyczyna: reguła [class*="star"]/[class*="fav"] dawała ramkę samemu SVG ikony. Dzwonek sprawdzony tak samo. */
+html body nav.lumina-nav .lumina-nav-actions :is(.cc-topbar-fav-btn,.notif-bell-btn,.nav-circle-btn,.nav-action-btn,.nav-menu-btn) :is(svg,i,img){
+  border:0!important;outline:none!important;box-shadow:none!important;
+  background:transparent!important;background-image:none!important;border-radius:0!important;
+}
+html body nav.lumina-nav :is(.cc-topbar-fav-btn,.notif-bell-btn){
+  border-radius:50%!important;overflow:visible!important;
+}
+html body nav.lumina-nav .cc-topbar-fav-btn svg.cc-fav-star-icon,
+html body nav.lumina-nav .notif-bell-btn svg.cc-bell-ico{
+  margin:0 auto!important;flex:0 0 auto!important;
+}
+</style>
 </head>
 <body class="user-is-guest">
     <a class="lumina-skip-link" href="#odkrywaj">Przejdź do społeczności</a>
