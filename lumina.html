@@ -4780,7 +4780,7 @@
     <link rel="stylesheet" href="/css/lumina-mobile-premium.css?v=20260928_single_v3">
     <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_logo_cc_1442">
     <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261230_naprawa1">
-    <script src="/js/lumina-theme-manager.js?v=20261007_guardian2"></script>
+    <script src="/js/lumina-theme-manager.js?v=20261231_hero_czarka_1707"></script>
     <script src="js/lumina-stable-render.js?v=20261007_guardian2"></script>
 <style id="lumina-member-welcome-fix">
 /* Strażnik 2026-10-11: powitanie członka było schowane pod tłem nagłówka (pusta przestrzeń nad karuzelą).
@@ -5089,9 +5089,10 @@ html body .hero-section{min-height:clamp(380px,38vw,500px)!important;justify-con
 html body .hero-bg{height:100%!important;background:#fff!important}
 html body .hero-bg img{height:100%!important;object-fit:cover!important;object-position:76% 12%!important;-webkit-mask-image:none!important;mask-image:none!important}
 html body .hero-overlay{display:block!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 34%,rgba(255,255,255,.42) 55%,rgba(255,255,255,0) 72%)!important}
-html body .hero-content{max-width:620px!important;margin:0!important;padding:0!important;text-align:left!important}
+html body .hero-content{width:min(560px,52vw)!important;max-width:560px!important;flex:0 1 auto!important;margin:0 auto 0 0!important;padding:0!important;text-align:left!important}
+html body .hero-intro-wrapper{text-align:left!important;margin:0!important;max-width:100%!important}
 html body .hero-intro-wrapper>div:first-child,html body .hero-pill-badge{display:none!important}
-html body .hero-title{color:#0a0a0a!important;-webkit-text-fill-color:#0a0a0a!important;font-size:clamp(2.5rem,5vw,4.1rem)!important;line-height:1.04!important;margin:0 0 14px!important;text-align:left!important;text-shadow:none!important;text-wrap:balance}
+html body .hero-title{color:#0a0a0a!important;-webkit-text-fill-color:#0a0a0a!important;font-size:clamp(2.5rem,4.2vw,3.7rem)!important;line-height:1.04!important;margin:0 0 14px!important;text-align:left!important;text-shadow:none!important;text-wrap:balance;max-width:100%!important}
 html body .hero-title .cc-hero-title-sub{display:block;font-size:.62em;line-height:1.12;margin-top:6px}
 html body .hero-subtitle{color:#0a0a0a!important;max-width:540px!important;margin:0!important;font-size:1rem!important;line-height:1.55!important;text-align:left!important;text-shadow:none!important}
 html body .hero-cta-actions{justify-content:flex-start!important}
@@ -5101,8 +5102,8 @@ html body .btn-hero-login-subtle{background:#fff!important;color:#0a0a0a!importa
 html body .btn-hero-login-subtle i{color:#ff7a00!important}
 html body .hero-intro-wrapper>p.lumina-guest-only{color:#0a0a0a!important;text-align:left!important;margin-left:0!important}
 html body .hero-section.faces-revealed .hero-content{opacity:1!important;pointer-events:auto!important;transform:none!important}
-html body #luminaMemberWelcome.lumina-member-welcome{position:relative!important;z-index:8!important;max-width:1240px!important;margin:-64px auto 0!important;padding:0 clamp(16px,5vw,72px)!important}
-html body #luminaMemberWelcome .lumina-member-welcome-card{max-width:660px!important;background:#fff!important;color:#0a0a0a!important;border:1px solid #ff7a00!important;border-radius:18px!important;box-shadow:none!important;text-shadow:none!important}
+html body #luminaMemberWelcome.lumina-member-welcome{position:relative!important;z-index:8!important;box-sizing:border-box!important;width:100%!important;max-width:1240px!important;margin:16px auto 0!important;padding:0 clamp(16px,5vw,72px)!important;text-align:left!important}
+html body #luminaMemberWelcome .lumina-member-welcome-card{box-sizing:border-box!important;width:min(560px,100%)!important;max-width:560px!important;margin:0 auto 0 0!important;background:#fff!important;color:#0a0a0a!important;border:1px solid #ff7a00!important;border-radius:18px!important;box-shadow:none!important;text-shadow:none!important}
 html body #luminaMemberWelcome .lumina-member-welcome-action{background:#ff7a00!important;color:#0a0a0a!important;font-weight:800!important}
 html body #luminaMemberWelcome .lumina-member-welcome-close{width:44px!important;height:44px!important;right:6px!important;top:6px!important;color:#0a0a0a!important}
 html body .cc-hero-tiles{box-sizing:border-box;max-width:1240px;margin:18px auto 10px;padding:0 clamp(16px,5vw,72px);display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;z-index:7}
@@ -5118,16 +5119,17 @@ html[data-lumina-theme="dark"] body .btn-hero-login-subtle{background:#0a0a0a!im
 html[data-lumina-theme="dark"] body #luminaMemberWelcome .lumina-member-welcome-card{background:#0a0a0a!important;color:#fff!important}
 html[data-lumina-theme="dark"] body #luminaMemberWelcome .lumina-member-welcome-close{color:#fff!important}
 html[data-lumina-theme="dark"] body .cc-hero-tile{background:#0a0a0a;color:#fff;border-color:#fff}
+@media(max-width:1100px){html body .hero-content{width:min(500px,46vw)!important}html body .hero-title{font-size:clamp(2.2rem,4vw,3rem)!important}}
 @media(max-width:700px){
  html body .hero-section{min-height:640px!important;align-items:flex-start!important;padding:28px 20px 84px!important}
  html body .hero-bg img{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:68%!important;object-position:100% 8%!important}
  html body .hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.94) 30%,rgba(255,255,255,.25) 48%,rgba(255,255,255,0) 80%)!important}
  html[data-lumina-theme="dark"] body .hero-overlay{background:linear-gradient(180deg,rgba(10,10,10,.97) 0%,rgba(10,10,10,.94) 30%,rgba(10,10,10,.25) 48%,rgba(10,10,10,0) 80%)!important}
- html body .hero-content{max-width:330px!important}
+ html body .hero-content{width:min(330px,92vw)!important;max-width:330px!important}
  html body .hero-title{font-size:2.35rem!important}
  html body .hero-subtitle{font-size:.94rem!important;max-width:320px!important}
  html body .hero-cta-actions{align-items:flex-start!important}
- html body #luminaMemberWelcome.lumina-member-welcome{margin-top:-56px!important;padding:0 16px!important}
+ html body #luminaMemberWelcome.lumina-member-welcome{margin-top:16px!important;padding:0 16px!important}
  html body #luminaMemberWelcome .lumina-member-welcome-close{top:50%!important;transform:translateY(-50%)!important}
  html body .cc-hero-tiles{grid-template-columns:repeat(2,1fr);gap:12px;padding:0 16px}
  html body .cc-hero-tile{min-height:88px}
@@ -5263,7 +5265,7 @@ html[data-lumina-theme="dark"] body .cc-hero-tile{background:#0a0a0a;color:#fff;
     <!-- ══════════ HERO SECTION ══════════ -->
     <header class="hero-section" id="heroHeader">
         <div class="hero-bg" id="heroBg">
-            <img id="heroBgImg" src="assets/lumina-hero-czarka-1632.svg?v=20261231_1632" width="1920" height="1080" alt="Uśmiechnięta para w świetle — LUMINA, Chrześcijańska Sieć Relacji" fetchpriority="high" loading="eager" decoding="async" onerror="this.onerror=null; this.src='assets/lumina-hero-czarka-1632.svg?v=20261231_1632';">
+            <img id="heroBgImg" data-cc-hero-fixed="czarka-1632" src="assets/lumina-hero-czarka-1632.svg?v=20261231_1632" width="1920" height="1080" alt="Uśmiechnięta para w świetle — LUMINA, Chrześcijańska Sieć Relacji" fetchpriority="high" loading="eager" decoding="async" onerror="this.onerror=null; this.src='assets/lumina-hero-czarka-1632.svg?v=20261231_1632';">
             <script>
             (function() {
                 try {
