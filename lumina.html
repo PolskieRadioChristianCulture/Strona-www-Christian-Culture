@@ -15826,6 +15826,11 @@ Bramka czatu czerwona: brak obietnic dostępności, moderacji, szyfrowania i lic
 body.cc-panel-open{overflow:hidden}
 body.cc-right-panel-test #ccEdgePlusBtn,body.cc-right-panel-test .cc-edge-plus-tooltip,
 body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #luminaThemeSwitchBtn,body.cc-right-panel-test .cc-rp-hidden-old{display:none!important}
+/* Czarek 31.12.2026 12:25 CET: radio i czat są w prawym panelu, więc ich
+   pływające przyciski znikają z prawej strony. Tylko test, odwracalne flagą 0.
+   Mini-odtwarzacz w pełnej formie zostaje; ukrywamy jego pływający przycisk
+   zminimalizowany oraz stary pasek radia i przycisk czatu. */
+html body.cc-right-panel-test:has(#luminaThemeSwitchBtn) :is(#ccGlobalChatFab,#ccChatFabBtn,#luminaFloatingChatBtn,#luminaFloatingRadioBar,#luminaMiniPlayerContainer.minimized,#backToTopBtn[data-cc-back-to-top]){display:none!important;visibility:hidden!important;pointer-events:none!important}
 .cc-tongue{position:fixed;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--cc-tongue-bottom,104px));z-index:100030;width:44px;height:76px;min-width:44px;min-height:44px;border:0;border-radius:20px 0 0 20px;cursor:pointer;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0;box-shadow:-6px 10px 28px rgba(10,10,10,.28);transition:width .22s ease}
 .cc-tongue-left{left:0;right:auto;border-radius:0 20px 20px 0;box-shadow:6px 10px 28px rgba(10,10,10,.28)}
 .cc-tongue:hover,.cc-tongue:focus-visible{width:52px}.cc-tongue:focus-visible{outline:3px solid var(--cc-black);outline-offset:2px}
