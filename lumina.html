@@ -16804,6 +16804,45 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade.cc-hero-v3-in{opacity:1!i
   schedule(6000);
 })();
 </script>
+<style id="cc-dolna-belka-po-hero-1930">
+/* LUMINA 31.12.2026 19:30 — Czarek: dolna belka nie wyświetla się
+   na zdjęciach hero; pojawia się dopiero po przewinięciu strony w dół,
+   poniżej hero, bez zasłaniania kafelków. */
+html body .lumina-bottom-nav{transform:translateY(calc(100% + 24px))!important;opacity:0!important;pointer-events:none!important;transition:transform .35s ease,opacity .35s ease!important}
+html body.cc-dolna-belka-widoczna .lumina-bottom-nav{transform:translateY(0)!important;opacity:1!important;pointer-events:auto!important}
+@media(prefers-reduced-motion:reduce){
+ html body .lumina-bottom-nav{transition:none!important}
+}
+</style>
+<script id="cc-dolna-belka-po-hero-1930-js">
+(function(){
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var hero=document.getElementById('heroHeader')||document.querySelector('.hero-section');
+    var show;
+    if(hero){
+      /* Pokaż dopiero, gdy hero prawie całe zjechało z ekranu. */
+      show=hero.getBoundingClientRect().bottom<120;
+    }else{
+      show=window.scrollY>window.innerHeight*0.8;
+    }
+    document.body.classList.toggle('cc-dolna-belka-widoczna',!!show);
+  }
+  function onScroll(){
+    if(!ticking){ticking=true;requestAnimationFrame(update);}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll,{passive:true});
+  document.addEventListener('focusin',function(e){
+    if(e.target&&e.target.closest&&e.target.closest('.lumina-bottom-nav')){
+      document.body.classList.add('cc-dolna-belka-widoczna');
+    }
+  });
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',update);else update();
+  setTimeout(update,400);
+})();
+</script>
 </body>
 </html>
 
