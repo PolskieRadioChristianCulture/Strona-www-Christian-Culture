@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ CCN NEWS: Misyjne Sprawozdanie Roczne 2026 — modlitwa, błogosławieństwo i wezwanie do działania w 2027 r. (Cezary Rogowski: https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027)",
   "PORADNIK CCN: Do której są otwarte sklepy w Sylwestra 2026? Spokojny plan bez pośpiechu.",
   "NOWY ARTYKUŁ eM (@MCC): Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia Zweryfikowane badania (Gross i John 2003, Mauss 2012, Holt-Lunstad 2015, Schneider 2023) i egzegeza UBG (Ps 34:18, Ps 68:6, Hbr 4:15–16) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia)",
   "NOWY ARTYKUŁ eM (@MCC): Drogie święta, tanie relacje: dlaczego łatwiej kupić prezent niż przeprosić? Zweryfikowane badania (Schumann 2014/2018, Lewicki 2016, Witvliet 2020, Kasser 2002) i egzegeza UBG (Mt 5:23–24, Ps 51:16–17, Ef 2:8–10) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic)",
@@ -130,6 +131,72 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+    "title": "Misyjne Sprawozdanie Roczne 2026 — Christian Culture: co Bóg zbudował razem z nami i po co idziemy w 2027",
+    "slug": "misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+    "seoTitle": "Misyjne Sprawozdanie Roczne 2026 | Christian Culture — modlitwa, owoce i wizja 2027",
+    "metaDescription": "Oficjalne Misyjne Sprawozdanie Roczne 2026 Christian Culture (Cezary Rogowski): Biblia Christian Culture, Biblia Audio Online, 50 opublikowanych tytułów w ElevenReader, strony miast, Kurs Codzienny, modlitwa, błogosławieństwo i wezwanie na 2027 rok.",
+    "excerpt": "Kiedy zamykamy ostatni dzień 2026 roku, przedstawiamy nasze oficjalne Misyjne Sprawozdanie Roczne Christian Culture. Nie chcemy jednak liczyć wyłącznie stron, nagrań i projektów. Najważniejsze jest jedno pytanie: czy dzięki naszej pracy więcej ludzi usłyszało Dobrą Nowinę o Jezusie Chrystusie, odnalazło nadzieję w Słowie Bożym i poczuło, że nie jest samo? To sprawozdanie zbiera wyłącznie sprawdzone owoce roku 2026, kończy się modlitwą i błogosławieństwem dla każdego domu oraz prostym wezwaniem do wspólnego działania w 2027 roku.",
+    "content": [
+      "Kiedy zamykamy ostatni dzień 2026 roku, przedstawiamy nasze oficjalne Misyjne Sprawozdanie Roczne Christian Culture. Nie chcemy jednak liczyć wyłącznie stron, nagrań i projektów. Najważniejsze jest jedno pytanie: czy dzięki naszej pracy więcej ludzi usłyszało Dobrą Nowinę o Jezusie Chrystusie, odnalazło nadzieję w Słowie Bożym i poczuło, że nie jest samo? To sprawozdanie zbiera wyłącznie sprawdzone owoce roku 2026, kończy się modlitwą i błogosławieństwem dla każdego domu oraz prostym wezwaniem do wspólnego działania w 2027 roku.",
+      "1. SŁOWO BOŻE W CENTRUM: BIBLIA CHRISTIAN CULTURE I KURS CODZIENNY",
+      "Największym fundamentem 2026 roku była praca nad Pismem Świętym. Biblia Christian Culture — osobisty przekład z języków oryginalnych udostępniany bezpłatnie i bez reklam pod adresem https://polskieradio.cc/biblia-christian-culture/ — rozwinęła się do pełnych 66 ksiąg i 1 189 rozdziałów w przejrzystych warstwach przekładu, oryginału, głębi egzegetycznej i osobistej refleksji. Obok niej powstały bezpłatne wydania dla młodzieży i dzieci oraz Centrum Studiowania Biblii z komentarzami, mapą, osią czasu i planami czytania.",
+      "Każdego dnia towarzyszyło czytelnikom także bezpłatne studium „Z Biblią za Pan Brat” w Akademii Biblijnej Christian Culture (https://polskieradio.cc/akademia). Do końca grudnia 2026 roku przekroczyliśmy 90 codziennych lekcji, prowadząc krok po kroku od czytania tekstu biblijnego do konkretnego zastosowania w rodzinie, pracy i relacjach.",
+      "2. BIBLIA AUDIO, RADIO 24/7 I NOWE KANAŁY DOCIERANIA",
+      "Nie każdy ma dziś czas i siłę, by wieczorem sięgnąć po grubą książkę. Dlatego w 2026 roku konsekwentnie rozwijaliśmy Biblię Audio Christian Culture — ponad sto rozdziałów po polsku oraz dziewięćdziesiąt po angielsku, publikowanych bezpłatnie w internecie, na Spotify, Zeno.fm oraz na kanałach YouTube w jakości 4K i w krótkich formach.",
+      "Przez cały rok grało całodobowe Polskie Radio Christian Culture (https://polskieradio.cc) oraz międzynarodowy strumień Kultura Chrześcijańska Globalna, otworzyliśmy nowy szybki odtwarzacz Biblia Audio Online (https://polskieradio.cc/biblia-audio-online/), rozwijało się Kino VOD, portal społecznościowy LUMINA, komunikator LUMI MESS, strony lokalne polskich miast (m.in. https://polskieradio.cc/news/podkowa-lesna/), codzienna „Wiadomość z Nieba” oraz bezpłatne wsparcie tematyczne CC Pomoc i Infolinia NADZIEJA (+48 730 958 583). Zapowiedzieliśmy także nowy cykl podcastowy pastora Wincentego Siei na 2027 rok — „Ewangelia według Świętego Hioba” (https://polskieradio.cc/wincenty-sieja/). Wszystkie treści biblijne i pomocowe pozostały w stu procentach wolne od opłat i uciążliwych reklam.",
+      "3. LITERATURA I AUDIOBOOKI: 50 TYTUŁÓW W ELEVENREADER",
+      "Przełomem końcówki 2026 roku stała się działalność wydawnicza Christian Culture Publishing. Na platformie ElevenReader opublikowano już 50 pozycji (48 autorstwa Cezarego Rogowskiego i 2 autorstwa Wioletty Rogowskiej): pełny 21-tomowy cykl powieści biblijnych „Bohaterowie Wiary”, dwunastotomową serię „INNE ŚWIATY. Kroniki Nieba i Ziemi” (zebraną z publicznymi linkami na https://polskieradio.cc/inne-swiaty), książki z serii „Jak…”, codzienne rozważania „Poranki z Jezusem” oraz bezpłatne wydania Biblii Christian Culture dla młodzieży i dzieci. Do przeglądu trafiły również kolejne tytuły, w tym poradnik „Przestań krzyczeć, zacznij przyciągać” oraz Tom VI serii „Jak…”.",
+      "W każdej powieści konsekwentnie oddzielamy trzy warstwy: niepodważalny fundament Pisma Świętego (z odnośnikami wyłącznie do Biblii Christian Culture), interpretację teologiczną oraz wyobraźnię literacką. Chcemy, by czytelnik przyszedł dla dobrej historii, a odszedł z pragnieniem poznania żywego Boga.",
+      "4. CZEGO SIĘ NAUCZYLIŚMY W 2026 ROKU",
+      "Rok 2026 był dla nas także szkołą pokory i dyscypliny. Uczył nas, że nie liczy się pośpiech ani wielkie deklaracje, lecz wierność w małych rzeczach: rzetelna kontrola jakości, uczciwe oddzielanie faktów od komentarza, ochrona działających kanałów i gotowość, by każdą usterkę naprawić zamiast ją przykrywać.",
+      "Przede wszystkim jednak przypomniał nam, że technologia jest tylko sługą. Radio, aplikacje, portale, książki i nowoczesne narzędzia cyfrowe mają sens tylko wtedy, gdy pomagają konkretnemu człowiekowi zatrzymać się w hałasie świata i usłyszeć głos Jezusa Chrystusa.",
+      "5. MODLITWA NA PRZEŁOM ROKU 2026/2027",
+      "Panie Jezu Chryste, Ty jesteś Panem czasu, historii i każdego ludzkiego serca. Dziękujemy Ci za każdy dzień 2026 roku — za chwile pokoju, za ludzi, których postawiłeś na naszej drodze, ale także za próby, które nauczyły nas ufać Tobie bardziej niż własnym planom. Przebacz nam wszystko, w czym zawiedliśmy, gdzie zabrakło cierpliwości, odwagi lub miłości.",
+      "Oddajemy w Twoje ręce cały rok 2027. Prowadź naszą misję Christian Culture, strzeż czystości przekazu Słowa Bożego i błogosław każdego, kto słucha radia, czyta Biblię, sięga po książki albo po cichu modli się za to dzieło. Daj nam mądrość, pokorę i radość służby — dla Twojej chwały. Amen.",
+      "6. BŁOGOSŁAWIEŃSTWO NA NOWY ROK 2027",
+      "Na progu 2027 roku błogosławimy Ciebie, Twój dom i Twoich bliskich. Niech Bóg — o którym świadczy Księga Liczb w rozdziale szóstym oraz List do Rzymian w rozdziale ósmym (Biblia Christian Culture) — błogosławi Ci i strzeże Cię. Niech rozjaśni nad Tobą swoje oblicze i obdarzy Cię głębokim pokojem, którego nie zabierze żaden kryzys ani niepewność jutra.",
+      "Życzymy Ci zdrowia, siły do codziennych decyzji, prawdziwych relacji i niezłomnej pewności, że nawet w najciemniejszej nocy nie idziesz sam.",
+      "7. WEZWANIE DO DZIAŁANIA W 2027 ROKU",
+      "Nie prosimy Cię o rzeczy niemożliwe. Na początek 2027 roku zrób jeden konkretny krok razem z nami:",
+      "1. Otwórz Słowo Boże każdego dnia — zacznij w Biblii Christian Culture (https://polskieradio.cc/biblia-christian-culture/) albo dołącz do Akademii i Kursu Codziennego (https://polskieradio.cc/akademia). Możesz też pobrać bezpłatny organizer „Bliżej Boga 2027” (https://polskieradio.cc/organizer).",
+      "2. Podaj dobro dalej — wyślij jedną lekcję, jeden film, jedną książkę lub jeden werset osobie, która właśnie przechodzi trudny czas. Jedna wiadomość może uratować komuś dzień.",
+      "3. Módl się i współtwórz — pamiętaj w modlitwie o ludziach szukających nadziei. Jeśli chcesz dołączyć jako wolontariusz, twórca, lektor albo wesprzeć utrzymanie bezpłatnych mediów, zajrzyj na https://polskieradio.cc/wspolpraca oraz https://polskieradio.cc/fundacja. Ewangelia pozostaje bezpłatna dla każdego.",
+      "Rok 2026 pokazał, że nawet niewielki zespół z Bożą pomocą może budować żywy, otwarty i bezpłatny dom wiary, słowa i wsparcia w internecie. W 2027 rok wchodzimy bez strachu — z Biblią w ręku, z sercem otwartym na człowieka i z oczami skierowanymi na Jezusa Chrystusa.",
+      "Udostępnij to Misyjne Sprawozdanie Roczne bliskim na progu Nowego Roku 2027, zagłosuj w ankiecie sylwestrowej (https://polskieradio.cc/ankieta), posłuchaj naszych życzeń 4K (https://youtu.be/5GTb5i3x-PI) i rozpocznij 2027 rok razem z Christian Culture: https://polskieradio.cc"
+    ],
+    "category": "news",
+    "categoryLabel": "CCN NEWS • MISJA",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-31T10:12:03.492Z",
+    "dateFormatted": "31 grudnia 2026",
+    "imageUrl": "/images/news/podsumowanie-roku-misyjnego-2026.jpg",
+    "imageAlt": "Złoty świt nad otwartą Biblią i mikrofonem radiowym w studiu Christian Culture",
+    "imageCaption": "Nowy świt nad otwartą Biblią i studiem radiowym — Christian Culture wkracza w 2027 rok z wdzięcznością i nadzieją.",
+    "readTimeMinutes": 7,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Sprawozdanie Misyjne CC",
+    "tags": [
+      "ChristianCulture",
+      "MisyjneSprawozdanieRoczne",
+      "Podsumowanie2026",
+      "NowyRok2027",
+      "Modlitwa",
+      "Błogosławieństwo",
+      "BibliaChristianCulture",
+      "Misja",
+      "Cezary Rogowski"
+    ],
+    "scriptureReference": {
+      "verse": "Księga Liczb, rozdział szósty; List do Rzymian, rozdział ósmy; Ewangelia według Jana, rozdział pierwszy (Biblia Christian Culture)",
+      "text": "Odnośniki do Biblii Christian Culture (polskieradio.cc/biblia-christian-culture/) — bez dosłownych cytatów niezweryfikowanych."
+    },
+    "primaryPortalUrl": "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+    "primaryPortalLabel": "CCN News"
+  },
   {
     "id": "art-do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan",
     "title": "Do której są otwarte sklepy w Sylwestra? Spokojny plan na ostatni dzień roku",
