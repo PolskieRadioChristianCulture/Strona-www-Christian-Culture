@@ -4916,3 +4916,42 @@ body.theme-lumina-light #luminaBottomNav .lumina-nav-compose-circle { background
     text-shadow: none !important;
     -webkit-text-stroke: 0 !important;
 }
+
+/* 31.12.2026 14:40 — Czarek: górna belka czarna także w jasnym motywie, tylko czerń, pomarańcz i biel */
+html[data-lumina-theme="light"] body nav.lumina-nav,
+body.theme-lumina-light nav.lumina-nav{
+    background:#0a0a0a !important; background-image:none !important; color:#ffffff !important;
+    border-bottom:1px solid rgba(255,122,0,.55) !important;
+    backdrop-filter:none !important; -webkit-backdrop-filter:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav .nav-logo-text span,
+body.theme-lumina-light nav.lumina-nav .nav-logo-text span{color:#ffffff !important}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn),
+body.theme-lumina-light nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn){
+    background:#0a0a0a !important; color:#ffffff !important;
+    border:1px solid rgba(255,122,0,.65) !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover,
+body.theme-lumina-light nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover{
+    background:#ff7a00 !important; color:#0a0a0a !important; border-color:#ff7a00 !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav .btn-nav-support,
+body.theme-lumina-light nav.lumina-nav .btn-nav-support{
+    background:#ff7a00 !important; color:#0a0a0a !important;
+    border:1px solid #ff7a00 !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav .btn-nav-support :is(span,svg,i),
+body.theme-lumina-light nav.lumina-nav .btn-nav-support :is(span,svg,i){color:#0a0a0a !important}
+html[data-lumina-theme="light"] body nav.lumina-nav .cc-auth-user-pill,
+body.theme-lumina-light nav.lumina-nav .cc-auth-user-pill{
+    background:#0a0a0a !important; color:#ffffff !important;
+    border:1px solid rgba(255,122,0,.65) !important; box-shadow:none !important;
+}
+html[data-lumina-theme="light"] body nav.lumina-nav :is(.cc-auth-user-name,.user-nav-name),
+body.theme-lumina-light nav.lumina-nav :is(.cc-auth-user-name,.user-nav-name){color:#ffffff !important}
+html[data-lumina-theme="light"] body .lumina-mobile-auth-bar,
+body.theme-lumina-light .lumina-mobile-auth-bar{
+    background:#0a0a0a !important; color:#ffffff !important;
+    border-bottom:1px solid rgba(255,122,0,.55) !important;
+    backdrop-filter:none !important; -webkit-backdrop-filter:none !important;
+}
