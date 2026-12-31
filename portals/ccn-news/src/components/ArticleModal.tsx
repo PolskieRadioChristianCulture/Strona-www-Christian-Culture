@@ -454,7 +454,14 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
                   );
                 }
               }
-              if (/^(\d+\. |PODSUMOWANIE REDAKCYJNE|Wprowadzenie:|Pytanie, którego nie wolno|Zakończenie:|Literatura i źródła|Podsumowanie$|Źródła i teksty biblijne$|Kluczowe informacje$|Kontekst i analiza$|Refleksja biblijna$|Źródła$)/.test(paragraph)) {
+              const isNumberedHeading =
+                /^\d+\.\s+/.test(paragraph) &&
+                !/https?:\/\//.test(paragraph) &&
+                !/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/.test(paragraph) &&
+                !/\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3}/.test(paragraph) &&
+                paragraph.length <= 120 &&
+                !paragraph.trim().endsWith('.');
+              if (isNumberedHeading || /^(PODSUMOWANIE REDAKCYJNE|Wprowadzenie:|Pytanie, którego nie wolno|Zakończenie:|Literatura i źródła|Podsumowanie$|Źródła i teksty biblijne$|Kluczowe informacje$|Kontekst i analiza$|Refleksja biblijna$|Źródła$)/.test(paragraph)) {
                 return <h2 key={index} className="font-serif font-bold text-xl pt-4">{paragraph}</h2>;
               }
               const isInterviewSpeaker = article.isInterview === true && paragraph.startsWith('CCN News:');
