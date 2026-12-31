@@ -44,6 +44,21 @@ function themeShort(label) {
   return String(label || '').split('—')[0].trim();
 }
 
+const WZN_ORPHAN_RE = /^(?:[aiowuz]|do|na|od|po|ze|za|że|by|to|co|ku|we|ni|aż|bo|no|tu|te|ta|ma|mi|ci|się|nie|ale|czy|lub|dla|nad|pod|bez|jak|gdy|kto|ani|już|tak|też|gdyż|lecz|oraz|przy|przed|przez|wobec)$/i;
+function bindPolishOrphans(text) {
+  const raw = String(text || '').replace(/\s+([—–])/g, '\u00A0$1');
+  const tokens = raw.split(/ +/);
+  if (tokens.length < 2) return raw;
+  let out = tokens[0];
+  for (let i = 1; i < tokens.length; i++) {
+    const prevPlain = tokens[i - 1].replace(/^[„"'(]+|[.,;:!?…"')]+$/g, '');
+    const prevEndsClause = /[.,;:!?…]$/.test(tokens[i - 1]);
+    const isOrphan = !prevEndsClause && (prevPlain.length === 1 || WZN_ORPHAN_RE.test(prevPlain));
+    out += (isOrphan ? '\u00A0' : ' ') + tokens[i];
+  }
+  return out;
+}
+
 function cardMarkup(day) {
   const card = document.createElement('div');
   card.className = 'wzn-card-text';
@@ -52,7 +67,7 @@ function cardMarkup(day) {
   label.textContent = 'Masz nową wiadomość';
   const verse = document.createElement('p');
   verse.className = 'wzn-card-verse';
-  verse.textContent = `„${day.verse.text}”`;
+  verse.textContent = bindPolishOrphans(`„${day.verse.text}”`);
   const ref = document.createElement('span');
   ref.className = 'wzn-card-ref';
   ref.textContent = day.verse.referencePl;

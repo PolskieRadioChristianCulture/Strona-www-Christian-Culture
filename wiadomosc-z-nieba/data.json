@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:10:02.467Z",
+  "generatedAt": "2026-12-31T08:44:24.980Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-21",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-21",
-      "idempotencyKey": "wzn:2026-12-21:day:355",
-      "verse": {
-        "day": 355,
-        "reference": "List do Rzymian 15,13",
-        "referencePl": "List do Rzymian 15,13",
-        "text": "Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.",
-        "translation": "BCC",
-        "license": "Biblia Christian Culture (BCC) © Christian Culture",
-        "canonicalVerified": true,
-        "sha256": "001aefa112e2c665a1762a0a9ced467f81a714ecc6346c2810335d6023320bf1"
-      },
-      "themeId": "brak_nadziei",
-      "themeLabel": "Brak nadziei — nowy początek",
-      "sections": {
-        "hook": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.",
-        "verseBlock": "📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Nadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.\n\n📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).\n\nNadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-21.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "List do Rzymian 15,13"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 305 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-22",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-22",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-23",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-26",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-27",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-28",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-29",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-30",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 299 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-31",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-31",
+      "idempotencyKey": "wzn:2026-12-31:day:365",
+      "verse": {
+        "day": 365,
+        "reference": "Księga Apokalipsy 21,5",
+        "referencePl": "Księga Apokalipsy 21,5",
+        "text": "I powiedział siedzący na tronie: Oto czynię wszystko nowe. I mówi: Napisz, ponieważ te słowa są wierne i prawdziwe.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "8011177fbf57583b1dc948d2d45405b96aa4f85c23e4d222f4db6036d0970131"
+      },
+      "themeId": "relacje",
+      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
+      "sections": {
+        "hook": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.",
+        "verseBlock": "📖 „I powiedział siedzący na tronie: Oto czynię wszystko nowe. I mówi: Napisz, ponieważ te słowa są wierne i prawdziwe.”\nKsięga Apokalipsy 21,5 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.\n\n📖 „I powiedział siedzący na tronie: Oto czynię wszystko nowe. I mówi: Napisz, ponieważ te słowa są wierne i prawdziwe.”\nKsięga Apokalipsy 21,5 — przekład Biblia Christian Culture (BCC).\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-31.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Apokalipsy 21,5"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 268 zn."
           },
           {
             "id": "publisher_disclosed",

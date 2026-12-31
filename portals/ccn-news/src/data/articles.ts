@@ -41,6 +41,8 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "SPRAWOZDANIE MISYJNE GRUDZIEŃ 2026: 1 873 sesje, 640,08 godz. słuchania Radia CC i Biblii Audio w 39 krajach świata — oficjalny raport Cezarego Rogowskiego (https://polskieradio.cc/news/sprawozdanie-misyjne-grudzien-2026)",
+  "NOWY ARTYKUŁ CCN NEWS: Misyjne Sprawozdanie Roczne 2026 — modlitwa, błogosławieństwo i wezwanie do działania w 2027 r. (Cezary Rogowski: https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027)",
   "NOWY ARTYKUŁ eM (@MCC): Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia Zweryfikowane badania (Gross i John 2003, Mauss 2012, Holt-Lunstad 2015, Schneider 2023) i egzegeza UBG (Ps 34:18, Ps 68:6, Hbr 4:15–16) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia)",
   "NOWY ARTYKUŁ eM (@MCC): Drogie święta, tanie relacje: dlaczego łatwiej kupić prezent niż przeprosić? Zweryfikowane badania (Schumann 2014/2018, Lewicki 2016, Witvliet 2020, Kasser 2002) i egzegeza UBG (Mt 5:23–24, Ps 51:16–17, Ef 2:8–10) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic)",
   "NOWY ARTYKUŁ CCN FINANSE: Ile kosztuje grudniowa perfekcja? Budżet emocjonalny rodziny — raport ZBP 2026, dane BIK, badania (APA 2023, Lin i Szczygieł 2021, Kasser 2002) i egzegeza UBG (Łk 14:28, Prz 17:1, Łk 10:41–42) Cezarego Rogowskiego (https://polskieradio.cc/finanse/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny)",
@@ -129,6 +131,168 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-sprawozdanie-misyjne-grudzien-2026",
+    "title": "Sprawozdanie misyjne Christian Culture za grudzień 2026: 1 873 sesje, 640 godzin słuchania Słowa Bożego i 39 krajów świata",
+    "slug": "sprawozdanie-misyjne-grudzien-2026",
+    "seoTitle": "Sprawozdanie misyjne CC — Grudzień 2026 (Radio i Audio)",
+    "metaDescription": "Oficjalne sprawozdanie misyjne Christian Culture za grudzień 2026: 1 873 sesje, 640 godzin słuchania Radia CC i Biblii Audio w 39 krajach świata.",
+    "excerpt": "Na zakończenie ostatniego dnia roku prezentujemy oficjalne, w pełni zweryfikowane sprawozdanie misyjne Christian Culture za grudzień 2026 roku. Na podstawie bezpośredniej telemetrii naszych serwerów strumieniowych Polskie Radio Christian Culture, Biblia Audio oraz Kultura Chrześcijańska Globalna odnotowały 1 873 sesje słuchania, 640,08 godziny łącznego czasu odsłuchu (TLH) i 34,17 GiB przesłanego strumienia audio w 39 krajach świata.",
+    "content": [
+      "1. Wiara ze słuchania na zakończenie 2026 roku (Rz 10:17; Iz 55:11 BCC)",
+      "Kiedy 31 grudnia 2026 roku o godzinie 20:00 zamykamy grudniowy rozdział służby Christian Culture, robimy to z głęboką wdzięcznością wobec Boga oraz każdego słuchacza, czytelnika i Patrona. Cała nasza praca — całodobowe radio internetowe, Biblia Audio, Biblia Christian Culture oraz codzienne rozważania — stoi na jasnej obietnicy Pisma Świętego: „Tak więc wiara jest ze słuchania, słuchanie zaś przez słowo Mesjasza” (Rz 10:17 BCC).",
+      "U proroka Izajasza czytamy słowo otuchy, które towarzyszy każdemu nadawanemu dźwiękowi: „tak będzie Moje słowo, które wychodzi z Moich ust: nie wróci do Mnie puste, lecz uczyni to, czego pragnę, i powiedzie się w tym, do czego je posłałem” (Iz 55:11 BCC). Poniżej przedstawiamy dokładne, niezaokrąglone dane telemetryczne z serwerów strumieniowych za grudzień 2026 roku.",
+      "2. Telemetria serwerów strumieniowych (1–31 grudnia 2026): 1 873 sesje i 640,08 godziny słuchania",
+      "Bezpośredni odczyt z serwerów strumieniowych obejmujący 30 pełnych dób pomiarowych (1–30 grudnia 2026: 1 789 sesji, 604,50 godz. TLH, 32,27 GiB przesłanych danych) oraz bieżące godziny 31 grudnia 2026 (do godz. 16:59 UTC / 17:59 czasu polskiego: +84 sesje, +35,60 godz. TLH, +1,91 GiB) daje łączny bilans grudnia na godzinę 20:00:",
+      "• Łączny wynik wszystkich strumieni: 1 873 sesje słuchania, 640,08 godziny łącznego czasu odsłuchu (Total Listening Hours — TLH) oraz 34,17 GiB przekazanego strumienia audio w najwyższej jakości.",
+      "• Radio Christian Culture (Radio Kultura Chrześcijańska — strumień główny i przekaźnik): 1 192 sesje, 407,90 godziny słuchania (TLH) oraz 21,93 GiB przesłanego audio (w tym 1 127 sesji i 385,79 godz. od 1 do 30 grudnia oraz 65 sesji i 22,12 godz. w ciągu dnia 31 grudnia).",
+      "• Biblia Audio Christian Culture (strumień główny i przekaźnik): 616 sesji bezpośredniego zasłuchania w Pismo Święte, 226,67 godziny słuchania (TLH) oraz 11,94 GiB strumienia audio (597 sesji i 213,20 godz. od 1 do 30 grudnia oraz 19 sesji i 13,48 godz. w Sylwestra).",
+      "• Kultura Chrześcijańska Globalna (strumień międzynarodowy): 65 sesji, 5,51 godziny słuchania (TLH) oraz 0,30 GiB audio.",
+      "3. Geografia słuchaczy: Słowo Boże dotarło do 39 krajów świata",
+      "W pełnym miesięcznym oknie geograficznym (1–30 grudnia 2026) sygnał Radia Christian Culture, Biblii Audio oraz strumienia globalnego odbierany był w 39 krajach na sześciu kontynentach:",
+      "• Polska pozostaje sercem społeczności słuchaczy: 1 319 połączeń (757 unikalnych słuchaczy w ujęciu dobowym) i 489,45 godziny łącznego odsłuchu — m.in. w Warszawie, Krakowie, Gdańsku, Gdyni, Poznaniu, Katowicach, Wrocławiu, Łodzi, Rzeszowie, Ostrowcu Świętokrzyskim, Kielcach i Zielonej Górze.",
+      "• Silna Polonia i słuchacze w Europie: Niemcy (186 połączeń, 45,06 godz. — m.in. Essen, Dortmund, Frankfurt nad Menem, Monachium, Berlin, Hamburg, Offenbach), Wielka Brytania (43 połączenia, 27,61 godz. — Londyn, Hove, Coventry, Edynburg, Cardiff), Szwecja (70 połączeń, 15,92 godz. — Göteborg, Sztokholm, Malmö), Holandia (13 połączeń, 4,90 godz.), Dania (4,82 godz.), Serbia (13 połączeń, 4,49 godz.), Włochy (1,19 godz.), Irlandia (0,41 godz.), Austria (0,26 godz.), Szwajcaria (0,14 godz.) oraz Ukraina (0,10 godz.).",
+      "• Zasięg transatlantycki i światowy: Kanada (26 połączeń, 5,45 godz. — Calgary, Kolumbia Brytyjska, Guelph), Stany Zjednoczone (23 połączenia, 2,22 godz. — Filadelfia, Whitefish, Denver, Nowy Jork, Houston), Rosja (33 połączenia, 1,43 godz.), Brazylia (15 połączeń, 0,51 godz.), a także pojedyncze i grupowe odbiory z 23 kolejnych państw: Algierii, Argentyny, Australii, Białorusi, Belgii, Kolumbii, Czech, Francji, Grecji, Węgier, Islandii, Indii, Kazachstanu, Mauritiusa, Norwegii, Portugalii, Rwandy, Singapuru, Słowacji, Republiki Południowej Afryki, Korei Południowej, Hiszpanii i Tunezji.",
+      "4. Urządzenia i aplikacje: jak słuchacie Christian Culture?",
+      "Pełna telemetria urządzeń z okresu 1–31 grudnia 2026 (1 867 sklasyfikowanych sesji o łącznym czasie 638,14 godziny) pokazuje, że Słowo Boże towarzyszy słuchaczom zarówno w podróży, jak i podczas długiego domowego studium:",
+      "• Smartfony i tablety Android: 1 124 sesje (60,2% wszystkich uruchomień), 395,38 godziny słuchania (średnio 21,1 minuty na sesję; w tym 1 110 sesji na telefonach Android i 4 na tabletach).",
+      "• Komputery stacjonarne i laptopy (Desktop): 294 sesje (15,7%), 67,40 godziny odsłuchu (średnio 13,8 minuty).",
+      "• Urządzenia Apple (iPhone i iPad): 177 sesji (9,5%) i aż 113,54 godziny odsłuchu (średnio 38,5 minuty na sesję!). W tym gronie iPad wyróżnia się rekordową głębokością uwagi — 74 sesje wygenerowały 85,96 godziny słuchania (prawie 70 minut średnio na jedną sesję), a iPhone dodał 103 sesje i 27,58 godziny.",
+      "• Pozostałe odbiorniki sieciowe (Others): 171 sesji (9,2%) i 46,11 godziny słuchania.",
+      "• Inteligentne głośniki domowe (Smart Speaker / Alexa / Echo): 95 sesji (5,1%) i 15,01 godziny odsłuchu (w rozszerzonej klasyfikacji urządzeń aż 105 sesji i 17,74 godziny).",
+      "• Telewizory Smart TV: 6 sesji (0,3%) i 0,76 godziny słuchania.",
+      "• Źródła połączeń: przeglądarki internetowe odpowiadały za 750 sesji (Chrome 499, Safari 152, Edge 33, Chrome Webview 30, Firefox 24), natywne aplikacje mobilne za 477 sesji (m.in. aplikacje radiowe Crystal Missions łącznie 351 sesji), pozostałe strumienie za 606 sesji, inteligentne głośniki za 24 sesje, katalog OnlineRadioBox za 5 sesji, odtwarzacze VLC i iTunes za 4 sesje oraz aplikacja ZenoFM za 1 sesję.",
+      "5. Owoce grudnia 2026 w całym ekosystemie Christian Culture",
+      "Równolegle z nieprzerwaną emisją radiową grudzień przyniósł historyczne kamienie milowe na naszych stronach i w publikacjach (potwierdzone także w równoległych statystykach serwisu WWW: 29 107 aktywnych użytkowników z 51 krajów na polskieradio.cc oraz 62,8% zaangażowania przy średnim czasie 6 minut 30 sekund na portalu społecznościowym LUMINA):",
+      "• Pełna Biblia Christian Culture (66 ksiąg / 1 189 rozdziałów): ukończyliśmy i udostępniliśmy bezpłatnie cały przekład Starego i Nowego Testamentu z języków oryginalnych pod adresem https://polskieradio.cc/biblia-christian-culture/.",
+      "• Akademia Biblijna i Kurs Codzienny „Z Biblią za Pan Brat”: bez ani jednego dnia przerwy przekroczyliśmy próg 92 codziennych lekcji, prowadząc czytelników przez Księgę Rodzaju, Księgę Wyjścia i Księgę Kapłańską.",
+      "• Literatura i audio: na platformie ElevenReader ukazało się już 50 tytułów Christian Culture Publishing, a kolejne rozdziały Biblii Audio po polsku i po angielsku trafiały systematycznie na stronę, Spotify, Zeno.fm oraz kanały YouTube.",
+      "6. Wezwanie do objęcia patronatu: wspieraj bezpłatną Ewangelię („Wspieram to”)",
+      "Polskie Radio Christian Culture, Biblia Audio, Biblia Christian Culture, Akademia Biblijna oraz wszystkie portale CCN News działają bez reklam komercyjnych, bez paywalli i bez opłat za dostęp do Słowa Bożego. Utrzymanie serwerów strumieniowych, łączy nadawczych, baz danych i codziennej pracy redakcyjnej jest możliwe dzięki łasce Boga oraz dobrowolnej hojności Przyjaciół i Patronów misji.",
+      "Apelujemy dziś z pokorą i wdzięcznością słowami Drugiego Listu do Koryntian: „Każdy tak, jak postanowił w sercu, nie ze smutku ani z przymusu; radosnego bowiem dawcę miłuje Bóg. Bóg zaś może sprawić, by wszelka łaska zaobfitowała ku wam, abyście we wszystkim zawsze, mając wszelką wystarczalność, obfitowali we wszelkie dobre dzieło;” (2 Kor 9:7–8 BCC).",
+      "Jeśli przez te 640 godzin grudniowego nadawania Bóg dotknął Twojego serca, umocnił wiarę lub wniósł pokój do Twojego domu, obejmij naszą misję stałym lub jednorazowym patronatem. Kliknij pomarańczowy przycisk „Wspieram to” poniżej lub wejdź bezpośrednio na https://polskieradio.cc/wspieraj, aby współtworzyć wolne media chrześcijańskie w 2027 roku.",
+      "MODLITWA I PODZIĘKOWANIE NA KONIEC ROKU",
+      "Dziękujemy Panu Jezusowi Chrystusowi za każdą z 1 873 grudniowych sesji i za słuchaczy w 39 państwach. Niech Bóg błogosławi każdy dom, który otwiera się na Jego Słowo na progu 2027 roku."
+    ],
+    "category": "Misje i Społeczeństwo",
+    "categoryLabel": "CCN MISJE & RAPORT MIESIĘCZNY • GRUDZIEŃ 2026",
+    "publishedAt": "2026-12-31T20:05:00+01:00",
+    "dateFormatted": "31 grudnia 2026",
+    "author": AUTHORS.cezary,
+    "imageUrl": "/images/news/art-sprawozdanie-misyjne-grudzien-2026.jpg",
+    "imageAlt": "Cezary i Wioletta Rogowscy — Założyciele Misji Christian Culture, PolskieRadio.cc oraz portalu Lumina",
+    "imageCaption": "Cezary i Wioletta Rogowscy — Założyciele Misji Christian Culture, PolskieRadio.cc oraz portalu społecznościowego Lumina.",
+    "readTimeMinutes": 7,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Sprawozdanie Misyjne CC",
+    "tags": [
+      "CezaryRogowski",
+      "WiolettaRogowska",
+      "ChristianCulture",
+      "PolskieRadioCC",
+      "BibliaAudio",
+      "SprawozdanieMisyjne",
+      "Grudzien2026",
+      "Telemetria",
+      "WspieramTo",
+      "Patronat",
+      "BCC"
+    ],
+    "scriptureReference": {
+      "verse": "Rz 10:17; Iz 55:11; 2 Kor 9:7–8 (BCC)",
+      "text": "Tak więc wiara jest ze słuchania, słuchanie zaś przez słowo Mesjasza. Tak będzie Moje słowo, które wychodzi z Moich ust: nie wróci do Mnie puste, lecz uczyni to, czego pragnę, i powiedzie się w tym, do czego je posłałem.",
+      "strongCode": "G4102"
+    },
+    "sources": [
+      {
+        "label": "Telemetria serwerów strumieniowych Christian Culture (Radio CC, Biblia Audio CC, CC Global — 1–31.12.2026)",
+        "url": "https://polskieradio.cc/o-nas"
+      },
+      {
+        "label": "Biblia Christian Culture (BCC) — Rz 10:17; Iz 55:11; 2 Kor 9:7–8",
+        "url": "https://polskieradio.cc/biblia-christian-culture/"
+      },
+      {
+        "label": "Wsparcie Misji Christian Culture (Wspieram to)",
+        "url": "https://polskieradio.cc/wspieraj"
+      }
+    ],
+    "sourceCitation": {
+      "sourceName": "Statystyki serwerów strumieniowych Christian Culture (1–31 grudnia 2026) & Biblia Christian Culture (BCC)",
+      "sourceUrl": "https://polskieradio.cc/o-nas",
+      "quotationDate": "2026-12-31"
+    },
+    "primaryPortalUrl": "https://polskieradio.cc/news/sprawozdanie-misyjne-grudzien-2026",
+    "primaryPortalLabel": "CCN News"
+  },
+  {
+    "id": "art-misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+    "title": "Misyjne Sprawozdanie Roczne 2026 — Christian Culture: co Bóg zbudował razem z nami i po co idziemy w 2027",
+    "slug": "misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+    "seoTitle": "Misyjne Sprawozdanie Roczne 2026 | Christian Culture — modlitwa, owoce i wizja 2027",
+    "metaDescription": "Oficjalne Misyjne Sprawozdanie Roczne 2026 Christian Culture (Cezary Rogowski): Biblia Christian Culture, Biblia Audio Online, 50 opublikowanych tytułów w ElevenReader, strony miast, Kurs Codzienny, modlitwa, błogosławieństwo i wezwanie na 2027 rok.",
+    "excerpt": "Kiedy zamykamy ostatni dzień 2026 roku, przedstawiamy nasze oficjalne Misyjne Sprawozdanie Roczne Christian Culture. Nie chcemy jednak liczyć wyłącznie stron, nagrań i projektów. Najważniejsze jest jedno pytanie: czy dzięki naszej pracy więcej ludzi usłyszało Dobrą Nowinę o Jezusie Chrystusie, odnalazło nadzieję w Słowie Bożym i poczuło, że nie jest samo? To sprawozdanie zbiera wyłącznie sprawdzone owoce roku 2026, kończy się modlitwą i błogosławieństwem dla każdego domu oraz prostym wezwaniem do wspólnego działania w 2027 roku.",
+    "content": [
+      "Kiedy zamykamy ostatni dzień 2026 roku, przedstawiamy nasze oficjalne Misyjne Sprawozdanie Roczne Christian Culture. Nie chcemy jednak liczyć wyłącznie stron, nagrań i projektów. Najważniejsze jest jedno pytanie: czy dzięki naszej pracy więcej ludzi usłyszało Dobrą Nowinę o Jezusie Chrystusie, odnalazło nadzieję w Słowie Bożym i poczuło, że nie jest samo? To sprawozdanie zbiera wyłącznie sprawdzone owoce roku 2026, kończy się modlitwą i błogosławieństwem dla każdego domu oraz prostym wezwaniem do wspólnego działania w 2027 roku.",
+      "1. SŁOWO BOŻE W CENTRUM: BIBLIA CHRISTIAN CULTURE I KURS CODZIENNY",
+      "Największym fundamentem 2026 roku była praca nad Pismem Świętym. Biblia Christian Culture — osobisty przekład z języków oryginalnych udostępniany bezpłatnie i bez reklam pod adresem https://polskieradio.cc/biblia-christian-culture/ — rozwinęła się do pełnych 66 ksiąg i 1 189 rozdziałów w przejrzystych warstwach przekładu, oryginału, głębi egzegetycznej i osobistej refleksji. Obok niej powstały bezpłatne wydania dla młodzieży i dzieci oraz Centrum Studiowania Biblii z komentarzami, mapą, osią czasu i planami czytania.",
+      "Każdego dnia towarzyszyło czytelnikom także bezpłatne studium „Z Biblią za Pan Brat” w Akademii Biblijnej Christian Culture (https://polskieradio.cc/akademia). Do końca grudnia 2026 roku przekroczyliśmy 90 codziennych lekcji, prowadząc krok po kroku od czytania tekstu biblijnego do konkretnego zastosowania w rodzinie, pracy i relacjach.",
+      "2. BIBLIA AUDIO, RADIO 24/7 I NOWE KANAŁY DOCIERANIA",
+      "Nie każdy ma dziś czas i siłę, by wieczorem sięgnąć po grubą książkę. Dlatego w 2026 roku konsekwentnie rozwijaliśmy Biblię Audio Christian Culture — ponad sto rozdziałów po polsku oraz dziewięćdziesiąt po angielsku, publikowanych bezpłatnie w internecie, na Spotify, Zeno.fm oraz na kanałach YouTube w jakości 4K i w krótkich formach.",
+      "Przez cały rok grało całodobowe Polskie Radio Christian Culture (https://polskieradio.cc) oraz międzynarodowy strumień Kultura Chrześcijańska Globalna, otworzyliśmy nowy szybki odtwarzacz Biblia Audio Online (https://polskieradio.cc/biblia-audio-online/), rozwijało się Kino VOD, portal społecznościowy LUMINA, komunikator LUMI MESS, strony lokalne polskich miast (m.in. https://polskieradio.cc/news/podkowa-lesna/), codzienna „Wiadomość z Nieba” oraz bezpłatne wsparcie tematyczne CC Pomoc i Infolinia NADZIEJA (+48 730 958 583). Zapowiedzieliśmy także nowy cykl podcastowy pastora Wincentego Siei na 2027 rok — „Ewangelia według Świętego Hioba” (https://polskieradio.cc/wincenty-sieja/). Wszystkie treści biblijne i pomocowe pozostały w stu procentach wolne od opłat i uciążliwych reklam.",
+      "3. LITERATURA I AUDIOBOOKI: 50 TYTUŁÓW W ELEVENREADER",
+      "Przełomem końcówki 2026 roku stała się działalność wydawnicza Christian Culture Publishing. Na platformie ElevenReader opublikowano już 50 pozycji (48 autorstwa Cezarego Rogowskiego i 2 autorstwa Wioletty Rogowskiej): pełny 21-tomowy cykl powieści biblijnych „Bohaterowie Wiary”, dwunastotomową serię „INNE ŚWIATY. Kroniki Nieba i Ziemi” (zebraną z publicznymi linkami na https://polskieradio.cc/inne-swiaty), książki z serii „Jak…”, codzienne rozważania „Poranki z Jezusem” oraz bezpłatne wydania Biblii Christian Culture dla młodzieży i dzieci. Do przeglądu trafiły również kolejne tytuły, w tym poradnik „Przestań krzyczeć, zacznij przyciągać” oraz Tom VI serii „Jak…”.",
+      "W każdej powieści konsekwentnie oddzielamy trzy warstwy: niepodważalny fundament Pisma Świętego (z odnośnikami wyłącznie do Biblii Christian Culture), interpretację teologiczną oraz wyobraźnię literacką. Chcemy, by czytelnik przyszedł dla dobrej historii, a odszedł z pragnieniem poznania żywego Boga.",
+      "4. CZEGO SIĘ NAUCZYLIŚMY W 2026 ROKU",
+      "Rok 2026 był dla nas także szkołą pokory i dyscypliny. Uczył nas, że nie liczy się pośpiech ani wielkie deklaracje, lecz wierność w małych rzeczach: rzetelna kontrola jakości, uczciwe oddzielanie faktów od komentarza, ochrona działających kanałów i gotowość, by każdą usterkę naprawić zamiast ją przykrywać.",
+      "Przede wszystkim jednak przypomniał nam, że technologia jest tylko sługą. Radio, aplikacje, portale, książki i nowoczesne narzędzia cyfrowe mają sens tylko wtedy, gdy pomagają konkretnemu człowiekowi zatrzymać się w hałasie świata i usłyszeć głos Jezusa Chrystusa.",
+      "5. MODLITWA NA PRZEŁOM ROKU 2026/2027",
+      "Panie Jezu Chryste, Ty jesteś Panem czasu, historii i każdego ludzkiego serca. Dziękujemy Ci za każdy dzień 2026 roku — za chwile pokoju, za ludzi, których postawiłeś na naszej drodze, ale także za próby, które nauczyły nas ufać Tobie bardziej niż własnym planom. Przebacz nam wszystko, w czym zawiedliśmy, gdzie zabrakło cierpliwości, odwagi lub miłości.",
+      "Oddajemy w Twoje ręce cały rok 2027. Prowadź naszą misję Christian Culture, strzeż czystości przekazu Słowa Bożego i błogosław każdego, kto słucha radia, czyta Biblię, sięga po książki albo po cichu modli się za to dzieło. Daj nam mądrość, pokorę i radość służby — dla Twojej chwały. Amen.",
+      "6. BŁOGOSŁAWIEŃSTWO NA NOWY ROK 2027",
+      "Na progu 2027 roku błogosławimy Ciebie, Twój dom i Twoich bliskich. Niech Bóg — o którym świadczy Księga Liczb w rozdziale szóstym oraz List do Rzymian w rozdziale ósmym (Biblia Christian Culture) — błogosławi Ci i strzeże Cię. Niech rozjaśni nad Tobą swoje oblicze i obdarzy Cię głębokim pokojem, którego nie zabierze żaden kryzys ani niepewność jutra.",
+      "Życzymy Ci zdrowia, siły do codziennych decyzji, prawdziwych relacji i niezłomnej pewności, że nawet w najciemniejszej nocy nie idziesz sam.",
+      "7. WEZWANIE DO DZIAŁANIA W 2027 ROKU",
+      "Nie prosimy Cię o rzeczy niemożliwe. Na początek 2027 roku zrób jeden konkretny krok razem z nami:",
+      "1. Otwórz Słowo Boże każdego dnia — zacznij w Biblii Christian Culture (https://polskieradio.cc/biblia-christian-culture/) albo dołącz do Akademii i Kursu Codziennego (https://polskieradio.cc/akademia). Możesz też pobrać bezpłatny organizer „Bliżej Boga 2027” (https://polskieradio.cc/organizer).",
+      "2. Podaj dobro dalej — wyślij jedną lekcję, jeden film, jedną książkę lub jeden werset osobie, która właśnie przechodzi trudny czas. Jedna wiadomość może uratować komuś dzień.",
+      "3. Módl się i współtwórz — pamiętaj w modlitwie o ludziach szukających nadziei. Jeśli chcesz dołączyć jako wolontariusz, twórca, lektor albo wesprzeć utrzymanie bezpłatnych mediów, zajrzyj na https://polskieradio.cc/wspolpraca oraz https://polskieradio.cc/fundacja. Ewangelia pozostaje bezpłatna dla każdego.",
+      "Rok 2026 pokazał, że nawet niewielki zespół z Bożą pomocą może budować żywy, otwarty i bezpłatny dom wiary, słowa i wsparcia w internecie. W 2027 rok wchodzimy bez strachu — z Biblią w ręku, z sercem otwartym na człowieka i z oczami skierowanymi na Jezusa Chrystusa.",
+      "Udostępnij to Misyjne Sprawozdanie Roczne bliskim na progu Nowego Roku 2027, zagłosuj w ankiecie sylwestrowej (https://polskieradio.cc/ankieta), posłuchaj naszych życzeń 4K (https://youtu.be/5GTb5i3x-PI) i rozpocznij 2027 rok razem z Christian Culture: https://polskieradio.cc"
+    ],
+    "category": "news",
+    "categoryLabel": "CCN NEWS • MISJA",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-31T08:47:31.773Z",
+    "dateFormatted": "31 grudnia 2026",
+    "imageUrl": "/images/news/podsumowanie-roku-misyjnego-2026.jpg",
+    "imageAlt": "Złoty świt nad otwartą Biblią i mikrofonem radiowym w studiu Christian Culture",
+    "imageCaption": "Nowy świt nad otwartą Biblią i studiem radiowym — Christian Culture wkracza w 2027 rok z wdzięcznością i nadzieją.",
+    "readTimeMinutes": 7,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Sprawozdanie Misyjne CC",
+    "tags": [
+      "ChristianCulture",
+      "MisyjneSprawozdanieRoczne",
+      "Podsumowanie2026",
+      "NowyRok2027",
+      "Modlitwa",
+      "Błogosławieństwo",
+      "BibliaChristianCulture",
+      "Misja",
+      "Cezary Rogowski"
+    ],
+    "scriptureReference": {
+      "verse": "Księga Liczb, rozdział szósty; List do Rzymian, rozdział ósmy; Ewangelia według Jana, rozdział pierwszy (Biblia Christian Culture)",
+      "text": "Odnośniki do Biblii Christian Culture (polskieradio.cc/biblia-christian-culture/) — bez dosłownych cytatów niezweryfikowanych."
+    },
+    "primaryPortalUrl": "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
+    "primaryPortalLabel": "CCN News"
+  },
   {
     "id": "art-dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
     "title": "Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia",

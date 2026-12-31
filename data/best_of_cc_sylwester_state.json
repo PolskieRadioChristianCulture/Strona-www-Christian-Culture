@@ -94,8 +94,8 @@
       "groupName": "Aplikacja Christian Culture"
     },
     "120363206799448450@g.us": {
-      "lastSentIso": "2026-12-01T10:15:02.823Z",
-      "waveId": "wave-2-wojownik-tuwim",
+      "lastSentIso": "2026-12-31T10:15:02.850Z",
+      "waveId": "wave-6-sylwester-final",
       "groupName": "Doświadczenia Mocy Bożej"
     },
     "120363404255791506@g.us": {
@@ -149,8 +149,8 @@
       "groupName": "Worship Christian Culture"
     },
     "120363253593703122@g.us": {
-      "lastSentIso": "2026-12-03T16:15:02.944Z",
-      "waveId": "wave-2-wojownik-tuwim",
+      "lastSentIso": "2026-12-31T10:15:02.850Z",
+      "waveId": "wave-6-sylwester-final",
       "groupName": "Kobieta w Bożym Stylu"
     },
     "120363418684194571@g.us": {
@@ -217,7 +217,7 @@
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "lastGift": "organizer",
   "organizerXCount": 3,
-  "organizerVariantIdx": 17,
+  "organizerVariantIdx": 18,
   "organizerTablicaCount": 2,
   "organizerWaSentGroups": {
     "120363217285508754@g.us": {
@@ -246,8 +246,8 @@
       "groupName": "Cuda Każdego Dnia"
     },
     "120363233828426051@g.us": {
-      "lastSentIso": "2026-12-08T16:15:02.571Z",
-      "waveId": "wave-3-duch-odwaga",
+      "lastSentIso": "2026-12-31T16:15:02.991Z",
+      "waveId": "wave-6-sylwester-final",
       "groupName": "Pościliście więc... Ezch 8:23"
     },
     "120363342346951058@g.us": {
@@ -331,8 +331,8 @@
       "groupName": "Klub Christian Culture"
     },
     "120363401034852001@g.us": {
-      "lastSentIso": "2026-12-13T16:15:03.574Z",
-      "waveId": "wave-3-duch-odwaga",
+      "lastSentIso": "2026-12-31T16:15:02.991Z",
+      "waveId": "wave-6-sylwester-final",
       "groupName": "Worship Christian Culture"
     },
     "120363253593703122@g.us": {
@@ -393,6 +393,84 @@
   },
   "organizerWaNazirLastSentAt": null,
   "history": [
+    {
+      "timestamp": "2026-12-31T16:15:02.991Z",
+      "waveId": "wave-6-sylwester-final",
+      "ymd": "2026-12-31",
+      "gift": "organizer",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363233828426051@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798733703016_vbjp4",
+            "status": "pending"
+          },
+          "name": "Pościliście więc... Ezch 8:23"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363401034852001@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798733703263_qexej",
+            "status": "pending"
+          },
+          "name": "Worship Christian Culture"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T10:15:02.850Z",
+      "waveId": "wave-6-sylwester-final",
+      "ymd": "2026-12-31",
+      "gift": "album",
+      "waGift": "album",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363253593703122@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798712102872_b9oq2",
+            "status": "pending"
+          },
+          "name": "Kobieta w Bożym Stylu"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363206799448450@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1798712103043_r92h7",
+            "status": "pending"
+          },
+          "name": "Doświadczenia Mocy Bożej"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-30T16:15:03.585Z",
       "waveId": "wave-6-sylwester-final",
