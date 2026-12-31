@@ -15851,6 +15851,11 @@ body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #lumina
 .cc-play svg{width:26px;height:26px}.cc-panel-foot{margin-top:auto;padding-top:16px}
 .cc-toast{min-height:24px;font-size:14px;color:var(--cc-orange);font-weight:650;text-align:center;padding:8px 4px 0}
 .cc-panel svg,.cc-tongue svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* Czarek 31.12.2026 11:24 CET: otwarty panel ma mieć czarne tło także w motywie jasnym. Tylko test, odwracalne flagą 0. */
+body.cc-right-panel-test .cc-panel{background:#0a0a0a!important;background-color:#0a0a0a!important;color:#ffffff!important}
+body.cc-right-panel-test #cc-mobile-edge-dialog,body.cc-right-panel-test .cc-mobile-edge[data-profile="lumina"]{--edge-bg:#0a0a0a!important;--edge-text:#ffffff!important;--edge-accent:#ff7a00!important;--edge-accent-hover:#ff7a00!important;background:#0a0a0a!important;background-color:#0a0a0a!important;color:#ffffff!important;border-right-color:rgba(255,122,0,.55)!important}
+body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.34)!important;color:#ffffff!important}
+body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn.is-active,body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn[aria-pressed="true"]{background:#ff7a00!important;border-color:#ff7a00!important;color:#0a0a0a!important}
 @media (max-height:520px){.cc-tongue{--cc-tongue-bottom:72px}}
 @media (prefers-reduced-motion:reduce){.cc-tongue,.cc-panel,.cc-scrim{transition:none}}
 </style>
