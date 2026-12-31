@@ -15861,6 +15861,8 @@ body.cc-right-panel-test .cc-panel{background:#0a0a0a!important;background-color
 body.cc-right-panel-test #cc-mobile-edge-dialog,body.cc-right-panel-test .cc-mobile-edge[data-profile="lumina"]{--edge-bg:#0a0a0a!important;--edge-text:#ffffff!important;--edge-accent:#ff7a00!important;--edge-accent-hover:#ff7a00!important;background:#0a0a0a!important;background-color:#0a0a0a!important;color:#ffffff!important;border-right-color:rgba(255,122,0,.55)!important}
 body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.34)!important;color:#ffffff!important}
 body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn.is-active,body.cc-right-panel-test #cc-mobile-edge-dialog nav .cc-edge-lang-btn[aria-pressed="true"]{background:#ff7a00!important;border-color:#ff7a00!important;color:#0a0a0a!important}
+/* Czarek 31.12.2026 12:23 CET: zasada ekosystemu CC — nie dublujemy tych samych funkcji na obu panelach krawędziowych. Motyw jasny/ciemny tylko w prawym panelu; dubel z lewego panelu ukryty tylko w teście. */
+body.cc-right-panel-test #cc-mobile-edge-dialog [data-cc-edge-action="theme"]{display:none!important}
 @media (max-height:520px){.cc-tongue{--cc-tongue-bottom:72px}}
 @media (prefers-reduced-motion:reduce){.cc-tongue,.cc-panel,.cc-scrim{transition:none}}
 </style>
