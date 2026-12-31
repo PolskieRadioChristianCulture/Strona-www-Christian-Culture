@@ -23,6 +23,10 @@ export const Sidebar: React.FC<SidebarProps> = ({
   const [newsletterEmail, setNewsletterEmail] = useState('');
   const [newsletterSubmitted, setNewsletterSubmitted] = useState(false);
   const [newsletterError, setNewsletterError] = useState('');
+  const [showAllPopular, setShowAllPopular] = useState(false);
+  const INITIAL_POPULAR_COUNT = 16;
+  const visiblePopular = showAllPopular ? popularArticles : popularArticles.slice(0, INITIAL_POPULAR_COUNT);
+  const hasMorePopular = popularArticles.length > INITIAL_POPULAR_COUNT;
 
   // Featured Word from the Lexicon (e.g., Paruzja or Szalom)
   const featuredLexicon = LEXICON_ENTRIES[0]; // Paruzja
@@ -87,8 +91,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <span className="w-1.5 h-5 bg-[#bb142e] rounded"></span>
           Najpopularniejsze Wiadomości
         </h3>
-        <ol className="space-y-4">
-          {popularArticles.map((article, index) => (
+        <ol id="najpopularniejsze-list" className="space-y-4">
+          {visiblePopular.map((article, index) => (
             <li key={article.id} className="flex items-start gap-3 group">
               <span className="text-2xl font-bold text-zinc-300 group-hover:text-[#bb142e] transition leading-none select-none font-mono">
                 {index + 1}
@@ -107,6 +111,19 @@ export const Sidebar: React.FC<SidebarProps> = ({
             </li>
           ))}
         </ol>
+        {hasMorePopular && (
+          <div className="mt-5 pt-4 border-t border-gray-100">
+            <button
+              type="button"
+              aria-expanded={showAllPopular}
+              aria-controls="najpopularniejsze-list"
+              onClick={() => setShowAllPopular((prev) => !prev)}
+              className="w-full min-h-[44px] px-4 py-2.5 rounded-lg font-bold text-sm text-white bg-[#FF7A00] hover:bg-[#FF8C33] active:bg-[#E06B00] transition cursor-pointer shadow-xs"
+            >
+              {showAllPopular ? 'Zamknij' : `Czytaj więcej (${popularArticles.length - INITIAL_POPULAR_COUNT})`}
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Akademia Biblijna CC Banner */}
