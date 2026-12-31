@@ -15822,10 +15822,10 @@ Włączenie testu: ?prawy-panel=1  Wyłączenie: ?prawy-panel=0
 Rollback: usunąć ten jeden blok albo revert jednego PR. Bez flagi zero zmian wizualnych.
 Bramka czatu czerwona: brak obietnic dostępności, moderacji, szyfrowania i liczby użytkowników. -->
 <style id="lumina-right-panel-test-style">
-:root{--cc-black:#0a0a0a;--cc-white:#ffffff;--cc-orange:#ff7a00;--cc-panel-w:min(320px,86vw)}
+:root{--cc-black:#0a0a0a;--cc-white:#ffffff;--cc-orange:#ff7a00;--cc-panel-w:min(340px,88vw)}
 body.cc-panel-open{overflow:hidden}
 body.cc-right-panel-test #ccEdgePlusBtn,body.cc-right-panel-test .cc-edge-plus-tooltip,
-body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test .cc-rp-hidden-old{display:none!important}
+body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #luminaThemeSwitchBtn,body.cc-right-panel-test .cc-rp-hidden-old{display:none!important}
 .cc-tongue{position:fixed;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--cc-tongue-bottom,104px));z-index:100030;width:44px;height:76px;min-width:44px;min-height:44px;border:0;border-radius:20px 0 0 20px;cursor:pointer;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0;box-shadow:-6px 10px 28px rgba(10,10,10,.28);transition:width .22s ease}
 .cc-tongue:hover,.cc-tongue:focus-visible{width:52px}.cc-tongue:focus-visible{outline:3px solid var(--cc-black);outline-offset:2px}
 .cc-tongue svg{width:26px;height:26px}.cc-scrim{position:fixed;inset:0;z-index:100031;background:rgba(10,10,10,.45);opacity:0;pointer-events:none;transition:opacity .26s ease}
@@ -15838,7 +15838,7 @@ body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test .cc-rp-
 .cc-close:hover{border-color:var(--cc-orange);color:var(--cc-orange)}
 .cc-close:focus-visible,.cc-action:focus-visible,.cc-play:focus-visible{outline:3px solid var(--cc-orange);outline-offset:2px}
 .cc-close svg{width:22px;height:22px}.cc-actions{display:flex;flex-direction:column;gap:8px}
-.cc-action{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:10px 12px;border-radius:18px;cursor:pointer;text-align:left;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--cc-white);font:inherit}
+.cc-action{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 12px;border-radius:18px;cursor:pointer;text-align:left;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--cc-white);font:inherit}
 .cc-action:hover{border-color:rgba(255,122,0,.75);background:rgba(255,122,0,.10)}
 .cc-action .cc-ico{width:44px;height:44px;min-width:44px;border-radius:50%;display:grid;place-items:center;flex:none;border:1px solid rgba(255,255,255,.30);color:var(--cc-white)}
 .cc-action:hover .cc-ico{color:var(--cc-orange);border-color:var(--cc-orange)}
@@ -15876,6 +15876,8 @@ wrap.innerHTML=`
 <span><span class="cc-label">Czat LUMINA</span><span class="cc-desc">Wczesny dostęp do&nbsp;istniejącego czatu.</span></span></button>
 <button class="cc-action" type="button" id="ccSuppi"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg></span>
 <span><span class="cc-label">Suppi — wspieramTO</span><span class="cc-desc">Wesprzyj misję i&nbsp;pomóż nam działać.</span></span></button>
+<button class="cc-action" type="button" id="ccTheme" aria-pressed="false"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19"/></svg></span>
+<span><span class="cc-label">Motyw jasny&nbsp;/ ciemny</span><span class="cc-desc" id="ccThemeDesc">Przełącz wygląd strony.</span></span></button>
 <button class="cc-action" type="button" id="ccShare"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="m8.3 10.8 6.9-4M8.3 13.2l6.9 4"/></svg></span>
 <span><span class="cc-label">udostępniamTO</span><span class="cc-desc">Prześlij tę stronę bliskiej osobie.</span></span></button>
 <button class="cc-action" type="button" id="ccCopy"><span class="cc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 1 0-5.7-5.7l-1.5 1.6"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 1 0 5.7 5.7l1.5-1.6"/></svg></span>
@@ -15927,6 +15929,15 @@ wrap.querySelector("#ccChat").addEventListener("click",function(){
  var modal=document.getElementById("directMessagesModal");
  if(modal){modal.hidden=false;modal.removeAttribute("inert");modal.setAttribute("aria-hidden","false");modal.classList.add("open");}
 });
+function themeIsDark(){var t=document.documentElement.getAttribute("data-lumina-theme")||document.documentElement.getAttribute("data-theme");if(t)return t==="dark";try{return localStorage.getItem("lumina_theme")==="dark";}catch(e){return false;}}
+function syncTheme(){var dark=themeIsDark(),btn=wrap.querySelector("#ccTheme"),desc=wrap.querySelector("#ccThemeDesc");btn.setAttribute("aria-pressed",dark?"true":"false");desc.textContent=dark?"Teraz ciemny. Kliknij, aby włączyć jasny.":"Teraz jasny. Kliknij, aby włączyć ciemny.";}
+syncTheme();new MutationObserver(syncTheme).observe(document.documentElement,{attributes:true,attributeFilter:["data-lumina-theme","data-theme","class"]});
+wrap.querySelector("#ccTheme").addEventListener("click",function(){
+ var old=document.getElementById("luminaThemeSwitchBtn");
+ if(old){old.click();}
+ else if(typeof window.toggleLuminaTheme==="function"){window.toggleLuminaTheme();}
+ else{var next=themeIsDark()?"light":"dark";document.documentElement.setAttribute("data-lumina-theme",next);document.documentElement.setAttribute("data-theme",next);try{localStorage.setItem("lumina_theme",next);}catch(e){}}
+ setTimeout(syncTheme,60);say("Motyw przełączony.");});
 wrap.querySelector("#ccSuppi").addEventListener("click",function(){window.open("https://suppi.pl/cc","_blank","noopener");});
 function copyLink(){var clean=new URL(location.href);clean.searchParams.delete("prawy-panel");
  if(navigator.clipboard&&navigator.clipboard.writeText){
