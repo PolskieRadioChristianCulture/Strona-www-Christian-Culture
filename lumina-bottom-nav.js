@@ -774,6 +774,147 @@
             color: #946E24 !important;
         }
 
+
+        /* ── MENU DOLNEJ BELKI PREMIUM 2026-12-31: X zawsze dostępny, maks. 3 kolory ── */
+        #luminaBottomMenuPopup {
+            bottom: calc(76px + env(safe-area-inset-bottom, 10px)) !important;
+            width: min(390px, calc(100vw - 24px)) !important;
+            max-width: calc(100vw - 24px) !important;
+            max-height: calc(100dvh - 92px - env(safe-area-inset-bottom, 10px) - env(safe-area-inset-top, 0px)) !important;
+            z-index: 100050 !important;
+            box-sizing: border-box !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-card {
+            background: #0a0a0a !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+            border: 1px solid rgba(255, 122, 0, 0.55) !important;
+            border-radius: 24px !important;
+            padding: 0 !important;
+            gap: 0 !important;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55) !important;
+            max-height: inherit !important;
+            overflow: hidden !important;
+            scrollbar-width: none !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-header {
+            position: relative !important;
+            top: auto !important;
+            z-index: 2 !important;
+            flex: 0 0 auto !important;
+            margin: 0 !important;
+            padding: 12px 12px 10px 18px !important;
+            background: #0a0a0a !important;
+            border-bottom: 1px solid rgba(255, 122, 0, 0.35) !important;
+            border-radius: 24px 24px 0 0 !important;
+            gap: 12px !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-title {
+            color: #ffffff !important;
+            font-size: 0.95rem !important;
+            line-height: 1.25 !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-close {
+            width: 44px !important;
+            height: 44px !important;
+            min-width: 44px !important;
+            min-height: 44px !important;
+            flex: 0 0 44px !important;
+            background: #ff7a00 !important;
+            color: #0a0a0a !important;
+            border: none !important;
+            border-radius: 50% !important;
+            position: relative !important;
+            z-index: 3 !important;
+            touch-action: manipulation !important;
+            -webkit-tap-highlight-color: transparent !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-close:hover,
+        #luminaBottomMenuPopup .lumina-bottom-menu-close:active {
+            background: #ffffff !important;
+            color: #0a0a0a !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-close:focus-visible {
+            outline: 3px solid #ffffff !important;
+            outline-offset: 2px !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-close svg,
+        #luminaBottomMenuPopup .lumina-menu-btn-icon svg,
+        #luminaBottomMenuPopup .lumina-menu-footer-security svg {
+            fill: none !important;
+            stroke: currentColor !important;
+            stroke-width: 1.8 !important;
+            stroke-linecap: round !important;
+            stroke-linejoin: round !important;
+            flex-shrink: 0 !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-close svg { width: 20px !important; height: 20px !important; }
+        #luminaBottomMenuPopup .lumina-bottom-menu-grid {
+            flex: 1 1 auto !important;
+            min-height: 0 !important;
+            overflow-y: auto !important;
+            overscroll-behavior: contain !important;
+            -webkit-overflow-scrolling: touch !important;
+            scrollbar-width: none !important;
+            margin: 0 !important;
+            padding: 12px 14px !important;
+            gap: 8px !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-grid::-webkit-scrollbar { display: none !important; width: 0 !important; }
+        #luminaBottomMenuPopup .lumina-menu-btn {
+            min-height: 64px !important;
+            background: #0a0a0a !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            border-radius: 16px !important;
+            color: #ffffff !important;
+            box-shadow: none !important;
+            padding: 10px 12px !important;
+        }
+        #luminaBottomMenuPopup .lumina-menu-btn:hover,
+        #luminaBottomMenuPopup .lumina-menu-btn:focus-visible {
+            background: #0a0a0a !important;
+            border-color: #ff7a00 !important;
+            transform: none !important;
+            outline: none !important;
+        }
+        #luminaBottomMenuPopup .lumina-menu-btn-icon {
+            width: 44px !important;
+            height: 44px !important;
+            background: transparent !important;
+            border: 1px solid #ff7a00 !important;
+            color: #ff7a00 !important;
+            border-radius: 12px !important;
+        }
+        #luminaBottomMenuPopup .lumina-menu-btn-icon svg { width: 22px !important; height: 22px !important; }
+        #luminaBottomMenuPopup .lumina-menu-btn-title { color: #ffffff !important; }
+        #luminaBottomMenuPopup .lumina-menu-btn-sub { color: rgba(255, 255, 255, 0.74) !important; }
+        #luminaBottomMenuPopup .lumina-menu-new-badge {
+            font-size: 0.65rem !important;
+            background: #ff7a00 !important;
+            color: #0a0a0a !important;
+            padding: 2px 7px !important;
+            border-radius: 8px !important;
+            font-weight: 800 !important;
+            letter-spacing: 0.3px !important;
+        }
+        #luminaBottomMenuPopup .lumina-bottom-menu-footer {
+            flex: 0 0 auto !important;
+            margin: 0 !important;
+            padding: 10px 14px 14px !important;
+            border-top: 1px solid rgba(255, 122, 0, 0.35) !important;
+            background: #0a0a0a !important;
+        }
+        #luminaBottomMenuPopup .lumina-menu-footer-security { color: rgba(255, 255, 255, 0.74) !important; }
+        #luminaBottomMenuPopup .lumina-menu-footer-security svg { width: 16px !important; height: 16px !important; color: #ff7a00 !important; }
+        #luminaBottomMenuPopup .lumina-menu-footer-badge {
+            color: #ff7a00 !important;
+            background: transparent !important;
+            border: 1px solid rgba(255, 122, 0, 0.55) !important;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #luminaBottomMenuPopup, #luminaBottomMenuPopup .lumina-menu-btn, #luminaBottomMenuPopup .lumina-bottom-menu-close { transition: none !important; }
+        }
+
         /* ── PŁYWAJĄCY PRZEŁĄCZNIK MOTYWU (MIĘDZY PRZYCISKIEM CZATU A PRZEWIJANIEM STRONY) ── */
         .lumina-theme-switch-pill {
             position: fixed !important;
@@ -1382,94 +1523,94 @@
         <div id="luminaBottomMenuPopup" class="lumina-bottom-menu-popup" role="region" aria-labelledby="luminaBottomMenuTitle">
             <div class="lumina-bottom-menu-card">
                 <div class="lumina-bottom-menu-header">
-                    <span id="luminaBottomMenuTitle" class="lumina-bottom-menu-title">Centrum Mediów & Opcji</span>
-                    <button type="button" onclick="window.toggleCcBottomNavMenu(event)" class="lumina-bottom-menu-close" title="Zamknij" aria-label="Zamknij menu Więcej">&times;</button>
+                    <span id="luminaBottomMenuTitle" class="lumina-bottom-menu-title">Centrum Mediów &amp;&nbsp;Opcji</span>
+                    <button type="button" onclick="window.toggleCcBottomNavMenu(event)" class="lumina-bottom-menu-close" title="Zamknij" aria-label="Zamknij menu Więcej"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
                 </div>
                 <div class="lumina-bottom-menu-grid">
                     <!-- 1. Radio CC 24/7 -->
                     <button type="button" class="lumina-menu-btn" onclick="window.toggleRadio(); window.toggleCcBottomNavMenu(event);" title="Włącz / Wyłącz Radio Christian Culture 24/7">
                         <div class="lumina-menu-btn-icon radio-icon-bg">
-                            <i class="fa-solid fa-radio" id="menuRadioNavIcon"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="M6 9l9-6"/><circle cx="8" cy="14.5" r="2.2"/><path d="M14.5 12.5h4M14.5 16.5h4"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
                             <div class="lumina-menu-btn-title">Radio CC 24/7</div>
-                            <div class="lumina-menu-btn-sub" id="menuRadioStatusText">Muzyka Uwielbienia & Słowo</div>
+                            <div class="lumina-menu-btn-sub" id="menuRadioStatusText">Muzyka Uwielbienia &amp;&nbsp;Słowo</div>
                         </div>
                     </button>
 
                     <!-- 2. TV & Kanały CC -->
                     <button type="button" class="lumina-menu-btn" onclick="window.openCcNetworkModal(); window.toggleCcBottomNavMenu(event);" title="Kanały Nadawcze & YouTube Christian Culture NETWORK">
                         <div class="lumina-menu-btn-icon tv-icon-bg">
-                            <i class="fa-solid fa-tv"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M9 21h6M12 19v2"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
-                            <div class="lumina-menu-btn-title">Telewizja & Sieć TV</div>
-                            <div class="lumina-menu-btn-sub">CCTV24, Pasma & YouTube</div>
+                            <div class="lumina-menu-btn-title">Telewizja &amp;&nbsp;Sieć TV</div>
+                            <div class="lumina-menu-btn-sub">CCTV24, Pasma &amp;&nbsp;YouTube</div>
                         </div>
                     </button>
 
                     <!-- 3. VOD Christian Culture -->
                     <a href="https://polskieradio.cc/vod" target="_blank" rel="noopener noreferrer" class="lumina-menu-btn" onclick="if(window.toggleCcBottomNavMenu) window.toggleCcBottomNavMenu(event);" title="VOD Christian Culture – Mega Hity Kina 24/7">
                         <div class="lumina-menu-btn-icon vod-icon-bg">
-                            <i class="fa-solid fa-film"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
-                            <div class="lumina-menu-btn-title">VOD Christian Culture 🍿</div>
-                            <div class="lumina-menu-btn-sub">Filmy Chrześcijańskie & Kino 24/7</div>
+                            <div class="lumina-menu-btn-title">VOD Christian Culture</div>
+                            <div class="lumina-menu-btn-sub">Filmy Chrześcijańskie &amp;&nbsp;Kino 24/7</div>
                         </div>
                     </a>
 
                     <!-- 4. Rolki Wiary (LUMINA Shorts 9:16) -->
                     <a href="/rolki" class="lumina-menu-btn" onclick="if(window.toggleCcBottomNavMenu) window.toggleCcBottomNavMenu(event);" title="Rolki Wiary • LUMINA Shorts 9:16">
                         <div class="lumina-menu-btn-icon rolki-icon-bg">
-                            <i class="fa-solid fa-clapperboard"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10h16v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 10l1.2-4.2A1 1 0 0 1 6.4 5l12.4 2.6a1 1 0 0 1 .8 1.2L19 12"/><path d="M8.5 5.8L7.4 10M13.5 6.8L12.4 10M18 7.8L17 10"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
                             <div class="lumina-menu-btn-title" style="display:flex; align-items:center; gap:6px;">
                                 <span>Rolki Wiary 9:16</span>
-                                <span style="font-size:0.65rem; background:#ef4444; color:#fff; padding:1px 6px; border-radius:8px; font-weight:800;">NOWOŚĆ</span>
+                                <span class="lumina-menu-new-badge">NOWOŚĆ</span>
                             </div>
-                            <div class="lumina-menu-btn-sub">Świadectwa & Krótkie Wideo</div>
+                            <div class="lumina-menu-btn-sub">Świadectwa &amp;&nbsp;Krótkie Wideo</div>
                         </div>
                     </a>
 
                     <!-- 5. Mój Profil / Ustawienia -->
                     <button type="button" class="lumina-menu-btn" onclick="window.handleBottomNavProfileClick(event); window.toggleCcBottomNavMenu(event);" title="Mój Profil / Panel Właściciela">
                         <div class="lumina-menu-btn-icon profile-icon-bg">
-                            <i class="fa-solid fa-user-gear"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="8" r="3.5"/><path d="M4.5 20c.6-3.2 2.7-5 5.5-5 1.4 0 2.7.5 3.7 1.4"/><circle cx="17.5" cy="17.5" r="2.2"/><path d="M17.5 13.8v1.5M17.5 19.7v1.5M13.8 17.5h1.5M19.7 17.5h1.5"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
-                            <div class="lumina-menu-btn-title">Mój Profil & Ustawienia</div>
-                            <div class="lumina-menu-btn-sub">Edycja, Wiara & Konto</div>
+                            <div class="lumina-menu-btn-title">Mój Profil &amp;&nbsp;Ustawienia</div>
+                            <div class="lumina-menu-btn-sub">Edycja, Wiara &amp;&nbsp;Konto</div>
                         </div>
                     </button>
 
                     <!-- 6. Q&A (Pytania i Odpowiedzi) -->
-                    <button type="button" class="lumina-menu-btn" onclick="window.toggleLuminaQnaDrawer(event); window.toggleCcBottomNavMenu(event);" title="Pytania i Odpowiedzi (Q&A) • Baza Wiedzy LUMINA">
+                    <button type="button" class="lumina-menu-btn" onclick="window.toggleLuminaQnaDrawer(event); window.toggleCcBottomNavMenu(event);" title="Pytania i&nbsp;Odpowiedzi (Q&amp;A) • Baza Wiedzy LUMINA">
                         <div class="lumina-menu-btn-icon qna-icon-bg">
-                            <i class="fa-solid fa-circle-question"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 1 1 12 12.5V14"/><path d="M12 17.2h.01"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
-                            <div class="lumina-menu-btn-title">Pytania i Odpowiedzi (Q&A)</div>
-                            <div class="lumina-menu-btn-sub">Baza Wiedzy & Bezpieczeństwo</div>
+                            <div class="lumina-menu-btn-title">Pytania i&nbsp;Odpowiedzi (Q&amp;A)</div>
+                            <div class="lumina-menu-btn-sub">Baza Wiedzy &amp;&nbsp;Bezpieczeństwo</div>
                         </div>
                     </button>
 
                     <!-- 7. Master Admin (dla Dowódcy / Master Admin) -->
                     <button type="button" class="lumina-menu-btn admin-menu-btn" onclick="window.triggerSecretAdminPrompt(event); window.toggleCcBottomNavMenu(event);" title="Panel Master Admin">
                         <div class="lumina-menu-btn-icon admin-icon-bg">
-                            <i class="fa-solid fa-shield-halved"></i>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 2.5v5.2c0 4.6-3 8-7 9.8-4-1.8-7-5.2-7-9.8V5.5z"/><path d="M9 11.8l2.1 2.1L15.4 9.6"/></svg>
                         </div>
                         <div class="lumina-menu-btn-content">
-                            <div class="lumina-menu-btn-title">Master Admin 👑</div>
-                            <div class="lumina-menu-btn-sub">Narzędzia & Telemetria</div>
+                            <div class="lumina-menu-btn-title">Master Admin</div>
+                            <div class="lumina-menu-btn-sub">Narzędzia &amp;&nbsp;Telemetria</div>
                         </div>
                     </button>
                 </div>
                 <!-- Dolny pasek statusu z wersją i tarczą -->
                 <div class="lumina-bottom-menu-footer">
                     <span class="lumina-menu-footer-security">
-                        <i class="fa-solid fa-shield-halved"></i> LUMINA • Bezpieczeństwo
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 2.5v5.2c0 4.6-3 8-7 9.8-4-1.8-7-5.2-7-9.8V5.5z"/><path d="M9 11.8l2.1 2.1L15.4 9.6"/></svg> LUMINA • Bezpieczeństwo
                     </span>
                     <span class="lumina-menu-footer-badge">
                         Wydanie v4.1.1
@@ -1500,7 +1641,7 @@
             </a>
 
             <!-- 5. Menu Więcej (Radio, TV, VOD, Profil, Q&A, Master Admin) -->
-            <button type="button" class="lumina-nav-tab" id="navTabMoreMenu" onclick="window.toggleCcBottomNavMenu(event)" title="Więcej opcji (Radio, TV, Profil, Q&A, Master Admin)">
+            <button type="button" class="lumina-nav-tab" id="navTabMoreMenu" aria-haspopup="true" aria-expanded="false" aria-controls="luminaBottomMenuPopup" onclick="window.toggleCcBottomNavMenu(event)" title="Więcej opcji (Radio, TV, Profil, Q&A, Master Admin)">
                 <i class="fa-solid fa-bars" id="bottomNavBarsIcon"></i><span class="lumina-nav-label">Menu</span>
             </button>
         </nav>
@@ -1777,12 +1918,24 @@
         const isCurrentlyOpen = popup.classList.contains('open');
         if (isCurrentlyOpen) {
             popup.classList.remove('open');
-            if (menuBtn) menuBtn.classList.remove('active');
+            if (menuBtn) { menuBtn.classList.remove('active'); menuBtn.setAttribute('aria-expanded', 'false'); }
         } else {
             popup.classList.add('open');
-            if (menuBtn) menuBtn.classList.add('active');
+            if (menuBtn) { menuBtn.classList.add('active'); menuBtn.setAttribute('aria-expanded', 'true'); }
+            const closeBtn = popup.querySelector('.lumina-bottom-menu-close');
+            if (closeBtn) closeBtn.focus({ preventScroll: true });
         }
     };
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        const popup = document.getElementById('luminaBottomMenuPopup');
+        const menuBtn = document.getElementById('navTabMoreMenu');
+        if (popup && popup.classList.contains('open')) {
+            popup.classList.remove('open');
+            if (menuBtn) { menuBtn.classList.remove('active'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.focus({ preventScroll: true }); }
+        }
+    });
 
     document.addEventListener('click', (e) => {
         const popup = document.getElementById('luminaBottomMenuPopup');
@@ -1790,7 +1943,7 @@
         if (popup && popup.classList.contains('open')) {
             if (!popup.contains(e.target) && (!menuBtn || !menuBtn.contains(e.target))) {
                 popup.classList.remove('open');
-                if (menuBtn) menuBtn.classList.remove('active');
+                if (menuBtn) { menuBtn.classList.remove('active'); menuBtn.setAttribute('aria-expanded', 'false'); }
             }
         }
     });
