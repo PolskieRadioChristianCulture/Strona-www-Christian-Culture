@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-no-theme-switch>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -4949,10 +4949,10 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
                 <span class="btn-nav-cta-text" data-i18n="nav.support">Wspieraj</span>
             </button>
 
-            <!-- 3b. Przełącznik motywu (Jasny / Ciemny) na górnej belce -->
-            <button type="button" class="lumina-theme-switch-pill nav-theme-switch-btn" id="luminaThemeSwitchBtn" onclick="toggleLuminaTheme()" title="Przełącz motyw (Jasny / Ciemny)" aria-label="Przełącz motyw (Jasny / Ciemny)">
-                <i class="fa-solid fa-moon theme-icon" id="luminaThemeIcon"></i>
-            </button>
+            <!-- Czarek 31.12.2026 13:06 CET: bez przycisku motywu na górnej belce.
+                 Motyw jasny / ciemny tylko w prawym panelu (#ccTheme);
+                 data-no-theme-switch na <html> blokuje ponowne wstrzyknięcie
+                 przycisku przez lumina-theme-manager.js. -->
 
             <!-- 4. User Avatar Profile (when logged in) -->
             <div class="user-nav-profile cc-auth-widget-container" id="userNavProfile" data-cc-auth-mount="true" style="display:none; align-items:center; gap:6px; flex-shrink:0;">
@@ -15815,7 +15815,7 @@ body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #lumina
    pływające przyciski znikają z prawej strony. Tylko test, odwracalne flagą 0.
    Mini-odtwarzacz w pełnej formie zostaje; ukrywamy jego pływający przycisk
    zminimalizowany oraz stary pasek radia i przycisk czatu. */
-html body.cc-right-panel-test:has(#luminaThemeSwitchBtn) :is(#ccGlobalChatFab,#ccChatFabBtn,#luminaFloatingChatBtn,#luminaFloatingRadioBar,#luminaMiniPlayerContainer.minimized,#backToTopBtn[data-cc-back-to-top]){display:none!important;visibility:hidden!important;pointer-events:none!important}
+html body.cc-right-panel-test :is(#ccGlobalChatFab,#ccChatFabBtn,#luminaFloatingChatBtn,#luminaFloatingRadioBar,#luminaMiniPlayerContainer.minimized,#backToTopBtn[data-cc-back-to-top]){display:none!important;visibility:hidden!important;pointer-events:none!important}
 /* Czarek 31.12.2026 12:26 CET: okrągły przycisk przewijania w górę
    znika z prawej strony, bo „Do góry” jest w prawym panelu. Tylko test,
    odwracalne flagą 0. Samo CSS nie wystarcza: kanoniczny przycisk CC
