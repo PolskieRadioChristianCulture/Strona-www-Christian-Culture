@@ -1316,6 +1316,37 @@
             }
         }
 
+        /* ── 31.12.2026: cała dolna belka czarna, białe napisy i ikony (oba motywy) ── */
+        .lumina-bottom-nav,
+        html[data-lumina-theme="light"] .lumina-bottom-nav,
+        body.theme-lumina-light .lumina-bottom-nav {
+            background: #0a0a0a !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+            border-color: rgba(255,255,255,0.14) !important;
+            box-shadow: 0 -6px 24px rgba(0,0,0,0.35) !important;
+            color: #ffffff !important;
+        }
+        .lumina-bottom-nav .lumina-nav-tab,
+        .lumina-bottom-nav .lumina-nav-tab i,
+        .lumina-bottom-nav .lumina-nav-label,
+        html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab,
+        body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab {
+            color: #ffffff !important;
+            text-shadow: none !important;
+        }
+        .lumina-bottom-nav .lumina-nav-tab.active,
+        .lumina-bottom-nav .lumina-nav-tab.active i,
+        .lumina-bottom-nav .lumina-nav-tab.active .lumina-nav-label,
+        .lumina-bottom-nav .lumina-nav-tab:hover,
+        .lumina-bottom-nav .lumina-nav-tab:hover i {
+            color: #ff7a00 !important;
+            background: rgba(255,255,255,0.08) !important;
+        }
+        .lumina-bottom-nav .lumina-nav-compose-circle { background: #ff7a00 !important; color: #ffffff !important; border-color: #ffffff !important; }
+        .lumina-bottom-nav .lumina-nav-compose-circle i { color: #ffffff !important; }
+
+
     `;
 
     const styleEl = document.createElement('style');

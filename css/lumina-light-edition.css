@@ -4839,3 +4839,51 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
     color: #1F1F1F !important;
     -webkit-text-fill-color: #1F1F1F !important;
 }
+
+
+/* ── 31.12.2026: dolna belka i stopka czarne, białe napisy i ikony także w jasnym motywie ── */
+html[data-lumina-theme="light"] .lumina-bottom-nav,
+body.theme-lumina-light .lumina-bottom-nav {
+    background: #0a0a0a !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: rgba(255,255,255,0.14) !important;
+    box-shadow: 0 -6px 24px rgba(0,0,0,0.35) !important;
+    color: #ffffff !important;
+}
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab i,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-label,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab i,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-label {
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab.active,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab.active i,
+html[data-lumina-theme="light"] .lumina-bottom-nav .lumina-nav-tab:hover,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab.active,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab.active i,
+body.theme-lumina-light .lumina-bottom-nav .lumina-nav-tab:hover {
+    color: #ff7a00 !important;
+    background: rgba(255,255,255,0.08) !important;
+}
+html[data-lumina-theme="light"] footer.page-footer,
+body.theme-lumina-light footer.page-footer {
+    background: #0a0a0a !important;
+    border-top: 1px solid rgba(255,255,255,0.14) !important;
+    color: #ffffff !important;
+}
+html[data-lumina-theme="light"] .page-footer .footer-links-row a,
+html[data-lumina-theme="light"] .page-footer .footer-social a,
+body.theme-lumina-light .page-footer .footer-links-row a,
+body.theme-lumina-light .page-footer .footer-social a {
+    color: #ffffff !important;
+}
+html[data-lumina-theme="light"] .page-footer .footer-links-row a:hover,
+html[data-lumina-theme="light"] .page-footer .footer-social a:hover,
+body.theme-lumina-light .page-footer .footer-links-row a:hover,
+body.theme-lumina-light .page-footer .footer-social a:hover {
+    color: #ff7a00 !important;
+}
