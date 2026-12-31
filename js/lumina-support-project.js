@@ -221,6 +221,23 @@
             .lumina-support-method>.lumina-support-ico{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;padding:10px;box-sizing:border-box;border:1px solid rgba(255,255,255,.24);border-radius:50%;color:#ff7a00}
             .lumina-support-method span{display:grid;gap:3px}.lumina-support-method strong{font-size:.95rem;color:#ffffff}.lumina-support-method small{color:rgba(255,255,255,.72);font-size:.78rem;line-height:1.4}
             body.lumina-support-modal-open{overflow:hidden!important}
+            /* Czarek 31.12.2026 13:44 CET: nagłówek okna był nieczytelny w jasnym
+               motywie — arkusz jasnego motywu przyciemnia h2 i p w każdym
+               div[id*="Modal"] regułą !important, a karta okna zostaje czarna.
+               Reguły z identyfikatorem okna wygrywają w obu motywach:
+               tytuł biel na czerni 19,8:1, podtytuł ponad 12:1. */
+            #luminaSupportProjectModal .lumina-support-modal-backdrop{background:rgba(10,10,10,.76)!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+            #luminaSupportProjectModal .lumina-support-modal-card{background:#0a0a0a!important;color:#ffffff!important}
+            #luminaSupportProjectModal .lumina-support-modal-card h2{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+            #luminaSupportProjectModal .lumina-support-modal-card>p{color:rgba(255,255,255,.85)!important}
+            #luminaSupportProjectModal .lumina-support-method{color:#ffffff!important}
+            #luminaSupportProjectModal .lumina-support-method strong{color:#ffffff!important}
+            #luminaSupportProjectModal .lumina-support-method small{color:rgba(255,255,255,.78)!important}
+            #luminaSupportProjectModal .lumina-support-modal-close{color:#ffffff!important;background:transparent!important}
+            #supportLuminaModal .modal-card{background:#0a0a0a!important;color:#ffffff!important;border:1px solid rgba(255,122,0,.55)!important}
+            #supportLuminaModal .modal-card h3{color:#ffffff!important;-webkit-text-fill-color:#ffffff!important}
+            #supportLuminaModal .modal-card p{color:rgba(255,255,255,.85)!important}
+            #supportLuminaModal .modal-close-btn{color:#ffffff!important;background:transparent!important;border:1px solid rgba(255,255,255,.28)!important}
             @media(max-width:768px){.${SUPPORT_BUTTON_CLASS}{bottom:10px;left:10px;min-height:44px;padding:8px 14px;font-size:.78rem}.lumina-support-modal{padding:10px}.lumina-support-modal-card{max-height:calc(100dvh - 20px);padding:26px 14px 16px;border-radius:20px}.lumina-support-method{min-height:58px}}
             @media(prefers-reduced-motion:reduce){.${SUPPORT_BUTTON_CLASS},.lumina-support-method{transition:none}}
         `;
