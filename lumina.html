@@ -15949,6 +15949,147 @@ window.ccRightPanelTest={open:open,close:close,disable:function(){
  location.href=location.pathname+"?prawy-panel=0";}};
 })();
 </script>
+
+<!-- LUMINA 31.12.2026 10:06 CET — mała paczka naprawy czatu LUMI.
+     Wstawić w lumina.html przed końcowym znacznikiem body, PO bloku nocnym 23:50
+     (NOC-2350-LUMINA-BLOK.html), jeśli tamten jest wdrożony; bez niego
+     blok działa samodzielnie. Cofnięcie: usunąć ten jeden blok.
+     Zakres: tylko czat #directMessagesModal i stos pływających przycisków.
+     Zero zmian w logice wysyłki, kontach, Firebase i regułach.
+     Kolory: biel, czerń i złoto (maks. 3), ikony konturowe. -->
+<style id="lumina-czat-1006-20261231">
+/* 1. Komputer: czat otwiera się jako okno, nie na cały ekran.
+   Pełny ekran zostaje wyłącznie po świadomym kliknięciu przycisku
+   pełnego ekranu (klasa is-fullscreen) — tej reguły nie ruszamy. */
+@media (min-width: 901px) {
+  #directMessagesModal.open:not(.is-fullscreen) {
+    padding: 24px !important;
+    box-sizing: border-box !important;
+  }
+  #directMessagesModal.open:not(.is-fullscreen) .lumina-messenger-modal-card:not(.is-fullscreen) {
+    width: min(1040px, calc(100vw - 48px)) !important;
+    max-width: min(1040px, calc(100vw - 48px)) !important;
+    height: min(760px, calc(100dvh - 48px)) !important;
+    max-height: calc(100dvh - 48px) !important;
+    border-radius: 24px !important;
+    margin: auto !important;
+  }
+}
+/* 2. Prawdziwe cele dotyku min. 44 px w nagłówku czatu.
+   Dotąd przyciski miały 36 px i tylko niewidzialne poszerzenie ::after,
+   które nachodziło na sąsiadów. Teraz 44 px jest widoczne i uczciwe. */
+#directMessagesModal .chat-settings-btn,
+#directMessagesModal button#btnChatSettingsModal,
+#directMessagesModal .chat-fullscreen-btn,
+#directMessagesModal button#btnChatFullscreen,
+#directMessagesModal .modal-close-btn,
+#directMessagesModal .chat-close-btn,
+#directMessagesModal .chat-header-profile-btn,
+#directMessagesModal .lumi-room-back-btn,
+#directMessagesModal .lumi-room-action-btn {
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  max-width: 44px !important;
+  max-height: 44px !important;
+  flex: 0 0 44px !important;
+  box-sizing: border-box !important;
+  touch-action: manipulation;
+}
+#directMessagesModal .chat-settings-btn::after,
+#directMessagesModal .chat-fullscreen-btn::after,
+#directMessagesModal .modal-close-btn::after,
+#directMessagesModal .chat-close-btn::after { content: none !important; }
+/* 3. Ikony czatu wyłącznie konturowe (po paczce ikon PR 372 reguła
+   obejmuje też ikony SVG wstawione w miejsce fontowych). */
+#directMessagesModal svg {
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+/* 4. Bez widocznych pasków przewijania w czacie; przewijanie zostaje. */
+#directMessagesModal #publicChatMessagesBox,
+#directMessagesModal #activeChatMessagesBox,
+#directMessagesModal #commanderChatMessagesBox,
+#directMessagesModal #dmConversationsList,
+#directMessagesModal .messenger-quick-emojis-bar,
+#directMessagesModal .chat-quick-bar {
+  scrollbar-width: none !important;
+  overscroll-behavior: contain;
+}
+#directMessagesModal #publicChatMessagesBox::-webkit-scrollbar,
+#directMessagesModal #activeChatMessagesBox::-webkit-scrollbar,
+#directMessagesModal #commanderChatMessagesBox::-webkit-scrollbar,
+#directMessagesModal #dmConversationsList::-webkit-scrollbar,
+#directMessagesModal .messenger-quick-emojis-bar::-webkit-scrollbar,
+#directMessagesModal .chat-quick-bar::-webkit-scrollbar { display: none !important; }
+/* 5. Tytuły czatu: krótkie słowa nie zostają na końcu linijki,
+   wyrazy nie zlewają się (obronny normalny odstęp). */
+#directMessagesModal .chat-header-bar h3,
+#directMessagesModal .chat-header-sub,
+#directMessagesModal .tab-label,
+#directMessagesModal .lumi-room-subheader {
+  word-spacing: normal !important;
+  letter-spacing: normal !important;
+}
+/* 6. Stos pływający: odtwarzacz radia jest na dole pośrodku
+   (bottom 96 px, wysokość 58 px). Strzałka „w górę” i przycisk panelu
+   stają nad odtwarzaczem, nie na nim, i nie wychodzą poza krawędź. */
+body:has(#luminaMiniPlayerContainer) .lumina-scroll-top-btn {
+  bottom: calc(96px + 58px + 12px) !important;
+  right: max(16px, env(safe-area-inset-right, 16px)) !important;
+}
+body:has(#luminaMiniPlayerContainer) #ccEdgePlusBtn {
+  bottom: calc(96px + 58px + 12px) !important;
+  left: max(16px, env(safe-area-inset-left, 16px)) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #directMessagesModal .lumina-messenger-modal-card { transition: none !important; }
+}
+</style>
+<script id="lumina-czat-1006-escape">
+/* Czat LUMI: Escape zamyka czat (gdy nie jest w pełnym ekranie —
+   tam Escape najpierw wychodzi z pełnego ekranu, jak dotąd)
+   i nie rusza pickera reakcji. Krótkie słowa w statycznych
+   nagłówkach czatu łączymy twardą spacją z następnym wyrazem. */
+(function () {
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var modal = document.getElementById('directMessagesModal');
+    if (!modal || !modal.classList.contains('open')) return;
+    if (modal.classList.contains('is-fullscreen')) return;
+    if (document.querySelector('.lumina-reaction-picker')) return;
+    if (typeof window.closeModal === 'function') window.closeModal('directMessagesModal');
+  });
+  var SHORT = /^(a|i|o|u|w|z|na|do|po|za|od|ku|że|by|nie)$/i;
+  function bindShortWords(el) {
+    if (!el || el.dataset.ccNbsp === '1') return;
+    el.dataset.ccNbsp = '1';
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      node.nodeValue = node.nodeValue.split(' ').reduce(function (acc, word, idx, arr) {
+        if (idx === 0) return word;
+        var prev = arr[idx - 1].replace(/[^\p{L}]/gu, '');
+        return acc + (SHORT.test(prev) ? '\u00A0' : ' ') + word;
+      }, '');
+    });
+  }
+  function run() {
+    document.querySelectorAll(
+      '#directMessagesModal .chat-header-sub, #directMessagesModal .tab-label'
+    ).forEach(bindShortWords);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else { run(); }
+})();
+</script>
 </body>
 </html>
 

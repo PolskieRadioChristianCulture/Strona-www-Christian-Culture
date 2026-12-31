@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "PORADNIK CCN: Do której są otwarte sklepy w Sylwestra 2026? Spokojny plan bez pośpiechu.",
   "NOWY ARTYKUŁ eM (@MCC): Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia Zweryfikowane badania (Gross i John 2003, Mauss 2012, Holt-Lunstad 2015, Schneider 2023) i egzegeza UBG (Ps 34:18, Ps 68:6, Hbr 4:15–16) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia)",
   "NOWY ARTYKUŁ eM (@MCC): Drogie święta, tanie relacje: dlaczego łatwiej kupić prezent niż przeprosić? Zweryfikowane badania (Schumann 2014/2018, Lewicki 2016, Witvliet 2020, Kasser 2002) i egzegeza UBG (Mt 5:23–24, Ps 51:16–17, Ef 2:8–10) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic)",
   "NOWY ARTYKUŁ CCN FINANSE: Ile kosztuje grudniowa perfekcja? Budżet emocjonalny rodziny — raport ZBP 2026, dane BIK, badania (APA 2023, Lin i Szczygieł 2021, Kasser 2002) i egzegeza UBG (Łk 14:28, Prz 17:1, Łk 10:41–42) Cezarego Rogowskiego (https://polskieradio.cc/finanse/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny)",
@@ -129,6 +130,145 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan",
+    "title": "Do której są otwarte sklepy w Sylwestra? Spokojny plan na ostatni dzień roku",
+    "slug": "do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan",
+    "seoTitle": "Do której otwarte sklepy w Sylwestra 2026? Spokojny plan | CCN News",
+    "metaDescription": "Do której są otwarte sklepy w Sylwestra 31 grudnia 2026 roku? Godziny zamknięcia sieci, spokojny plan zakupów i wdzięczność dla ludzi pracujących dziś w handlu.",
+    "excerpt": "Ostatni dzień roku potrafi zamienić zwykłe zakupy w wyścig z zegarem. Tymczasem przy spokojnym planie zdążysz bez pośpiechu i podziękujesz ludziom, którzy dziś pracują, gdy inni już świętują.",
+    "content": [
+      "Ostatni dzień roku potrafi zamienić zwykłe zakupy w wyścig z zegarem. Tymczasem Sylwester nie jest w Polsce dniem ustawowo wolnym od pracy, a przepisy nie skracają tego dnia godzin handlu — to same sieci decydują, kiedy zamkną drzwi, i większość z nich robi to wcześniej niż zwykle. Dobra wiadomość jest prosta: przy spokojnym planie zdążysz bez pośpiechu i bez nerwów, a przy okazji zdążysz podziękować ludziom, którzy dziś pracują, gdy inni już świętują.",
+      "Do której sklepy są otwarte 31 grudnia 2026 roku?",
+      "Według zestawień opublikowanych w ostatnich dniach grudnia większość sklepów Biedronka ma być dziś czynna do godziny 21:00, Dino do godziny 20:30, a Lidl, Aldi i Auchan do godziny 20:00. Netto ma zamykać się najczęściej o godzinie 19:00, natomiast Kaufland i większość placówek Carrefour już o godzinie 18:00. Małe sklepy franczyzowe, na przykład wybrane Żabki, mogą działać dłużej, ale ich godziny ustala właściciel konkretnego punktu.",
+      "Te godziny różnią się między sieciami, a pojedyncze sklepy — zwłaszcza w galeriach handlowych — mogą pracować według innego harmonogramu niż cała sieć. Dlatego przed wyjściem z domu sprawdź godziny swojego lokalnego sklepu w aplikacji sieci albo na jej stronie. To jedna minuta, która oszczędza rozczarowania pod zamkniętymi drzwiami.",
+      "Spokojny plan zamiast wyścigu",
+      "Po pierwsze, spisz krótką listę i kup tylko to, czego naprawdę potrzebujesz na dziś i na jutrzejszy poranek. Po drugie, wybierz jeden sklep i jedną godzinę wyjścia, z zapasem co najmniej godziny przed zamknięciem. Po trzecie, jeśli czegoś zabraknie, przyjmij to ze spokojem — wieczór z bliskimi nie zależy od jednego produktu na półce.",
+      "Taki plan chroni też domowy budżet. Zakupy robione w pośpiechu i pod presją czasu kończą się zwykle pełniejszym koszykiem, niż planowaliśmy, a spokojna lista pomaga wydać tylko tyle, ile naprawdę trzeba.",
+      "Komentarz biblijny: najpierw Królestwo, potem lista zakupów",
+      "Pan Jezus uczy nas porządku, który uwalnia od lęku o jutro: najpierw szukać Jego Królestwa i Jego sprawiedliwości, a nie martwić się na zapas o kolejny dzień (odnośnik: Ewangelia Mateusza 6,33–34, Biblia Christian Culture). Ten porządek działa także dziś, między półkami sklepu. Najpierw Bóg i ludzie, potem rzeczy. Gdy serce ma właściwą kolejność, lista zakupów przestaje być źródłem stresu, a staje się zwykłym, spokojnym zadaniem do wykonania.",
+      "Warto dziś zauważyć także tych, którzy stoją po drugiej stronie kasy. Kasjerki, kasjerzy, pracownicy magazynów i ochrony kończą rok w pracy, często do późnego wieczora. Krótkie „dziękuję” i życzliwe życzenia na nowy rok kosztują nas kilka sekund, a dla nich mogą być najmilszym momentem całego dnia. Wdzięczność to także świadectwo.",
+      "Życzymy Ci spokojnego zakończenia roku: zakupów bez pośpiechu, wieczoru z bliskimi i serca wolnego od lęku o jutro. Jeśli ten tekst pomógł Ci zaplanować dzień, prześlij go komuś, kto jeszcze zastanawia się, do której zdąży do sklepu. Dziękujemy, że jesteś z nami — https://polskieradio.cc/wspieramto."
+    ],
+    "category": "news",
+    "categoryLabel": "CCN NEWS • PORADNIK",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-31T09:40:00.000Z",
+    "dateFormatted": "31 grudnia 2026",
+    "imageUrl": "/images/news/sylwester-sklepy-2026.jpg",
+    "imageAlt": "Spokojny wieczór sylwestrowy — plan zakupów i wdzięczność",
+    "readTimeMinutes": 4,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 2,
+    "series": "CCN News",
+    "tags": [
+      "Sylwester",
+      "Sklepy",
+      "Poradnik",
+      "ChristianCulture",
+      "Ewangelia",
+      "Wdzięczność"
+    ],
+    "scriptureReference": {
+      "verse": "Ewangelia Mateusza 6,33–34 (Biblia Christian Culture)",
+      "text": "Odnośnik do Biblii Christian Culture (polskieradio.cc/biblia-christian-culture/)."
+    },
+    "primaryPortalUrl": "https://polskieradio.cc/news/do-ktorej-sa-otwarte-sklepy-w-sylwestra-spokojny-plan",
+    "primaryPortalLabel": "CCN News"
+  },
+  {
+    "id": "art-karta-duzej-rodziny-komu-przysluguje-jak-pomaga-budzetowi",
+    "title": "Karta Dużej Rodziny: komu przysługuje i jak pomaga domowemu budżetowi",
+    "slug": "karta-duzej-rodziny-komu-przysluguje-jak-pomaga-budzetowi",
+    "seoTitle": "Karta Dużej Rodziny — komu przysługuje i jak pomaga? | CCN News",
+    "metaDescription": "Karta Dużej Rodziny: komu przysługuje, na jak długo jest wydawana i jak pomaga bezpieczeństwu domowego budżetu rodziny z co najmniej trojgiem dzieci.",
+    "excerpt": "Dzieci są darem, ale wychowanie trojga i więcej dzieci to także codzienne liczenie. Zebraliśmy najważniejsze zasady Karty Dużej Rodziny z oficjalnego portalu gov.pl.",
+    "content": [
+      "Dzieci są darem, ale wychowanie trojga i więcej dzieci to także codzienne liczenie: jedzenie, ubrania, szkoła, dojazdy, wakacje. Dlatego tak wiele rodzin pyta dziś o Kartę Dużej Rodziny — ogólnopolski system zniżek dla rodzin wielodzietnych. Zebraliśmy najważniejsze zasady z oficjalnego portalu gov.pl, żeby każda duża rodzina mogła spokojnie sprawdzić, czy karta jej przysługuje.",
+      "Komu przysługuje Karta Dużej Rodziny?",
+      "Prawo do Karty Dużej Rodziny mają wszyscy rodzice oraz małżonkowie rodziców, którzy mają lub mieli na utrzymaniu łącznie co najmniej troje dzieci. Przez rodzica rozumie się także rodzica zastępczego i osobę prowadzącą rodzinny dom dziecka. Dochód rodziny nie jest kryterium przyznania karty.",
+      "Dzieci otrzymują kartę do ukończenia 18. roku życia, a dzieci uczące się w szkole lub w szkole wyższej — do ukończenia 25. roku życia. Dzieci legitymujące się orzeczeniem o umiarkowanym albo znacznym stopniu niepełnosprawności otrzymują kartę bez ograniczeń wiekowych. Warunek jest taki, że w chwili składania wniosku w rodzinie jest co najmniej troje dzieci spełniających te warunki. Rodzice mogą korzystać z karty dożywotnio, a karta jest wydawana każdemu członkowi rodziny, także w formie elektronicznej na urządzenia mobilne.",
+      "Wniosek o kartę składa się w gminie właściwej dla miejsca zamieszkania, a wnioski można składać także drogą elektroniczną przez Portal Informacyjno-Usługowy Emp@tia. Szczegółowe zasady, w tym sytuacje rodzin zastępczych i cudzoziemców mieszkających w Polsce, opisuje oficjalna strona Ministerstwa Rodziny, Pracy i Polityki Społecznej na portalu gov.pl.",
+      "Bezpieczeństwo domowego budżetu",
+      "Karta Dużej Rodziny nie rozwiąże wszystkich problemów finansowych dużej rodziny i nie zastąpi mądrego planowania wydatków. Może jednak realnie odciążyć budżet, bo zniżki oferują nie tylko instytucje publiczne, ale także przedsiębiorcy prywatni biorący udział w programie. Celowo nie podajemy konkretnych kwot ani procentów ulg, ponieważ oferta partnerów programu zmienia się w czasie — aktualny wykaz zniżek należy sprawdzić na oficjalnych stronach programu.",
+      "Praktyczna rada na nowy rok jest prosta: jeśli wychowujesz co najmniej troje dzieci i nie masz jeszcze karty, sprawdź w styczniu swoją gminę i złóż wniosek. A jeśli kartę już masz, przejrzyj z rodziną, gdzie naprawdę z niej korzystacie, i wpisz te oszczędności do domowego budżetu jako osobną pozycję.",
+      "Komentarz biblijny: dzieci jako dar, nie ciężar",
+      "Pismo Święte mówi o dzieciach jako o dziedzictwie i nagrodzie od PANA (odnośnik: Księga Psalmów 127,3, Biblia Christian Culture). Ta prawda zmienia spojrzenie na domowy budżet: dzieci nie są pozycją kosztową, którą trzeba „udźwignąć”, lecz darem, który Bóg powierzył rodzicom. Zabezpieczenia takie jak Karta Dużej Rodziny warto przyjmować z wdzięcznością i mądrością, pamiętając jednocześnie, że prawdziwe bezpieczeństwo domu buduje się w świetle miłości Chrystusa — na zaufaniu Bogu i codziennej wierności rodziców.",
+      "Jeśli znasz rodzinę z co najmniej trojgiem dzieci, która jeszcze nie korzysta z Karty Dużej Rodziny, prześlij jej ten artykuł. A jeśli chcesz wspierać darmowe treści Christian Culture dla rodzin, odwiedź https://polskieradio.cc/wspieramto."
+    ],
+    "category": "news",
+    "categoryLabel": "CCN NEWS • RODZINA",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-31T09:42:00.000Z",
+    "dateFormatted": "31 grudnia 2026",
+    "imageUrl": "/images/news/karta-duzej-rodziny-2026.jpg",
+    "imageAlt": "Rodzina przy wspólnym stole — dzieci jako dar Boży",
+    "readTimeMinutes": 4,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 3,
+    "series": "CCN News",
+    "tags": [
+      "KartaDużejRodziny",
+      "Rodzina",
+      "Budżet",
+      "ChristianCulture",
+      "Dzieci",
+      "Pomoc"
+    ],
+    "scriptureReference": {
+      "verse": "Księga Psalmów 127,3 (Biblia Christian Culture)",
+      "text": "Odnośnik do Biblii Christian Culture (polskieradio.cc/biblia-christian-culture/)."
+    },
+    "primaryPortalUrl": "https://polskieradio.cc/news/karta-duzej-rodziny-komu-przysluguje-jak-pomaga-budzetowi",
+    "primaryPortalLabel": "CCN News"
+  },
+  {
+    "id": "art-nowy-rok-nowy-poczatek-z-bogiem-2027",
+    "title": "Nowy rok, nowy początek z Bogiem: jak wejść w 2027 rok z pokojem",
+    "slug": "nowy-rok-nowy-poczatek-z-bogiem-2027",
+    "seoTitle": "Nowy rok 2027 — nowy początek z Bogiem i pokojem | CCN News",
+    "metaDescription": "Nowy rok 2027 jako nowy początek z Bogiem: zostawić to, co za nami, i biec ku celowi z pokojem. Komentarz biblijny i praktyczne kroki na pierwszy tydzień stycznia.",
+    "excerpt": "O północy zmieni się tylko data w kalendarzu, a jednak miliony ludzi czują, że może zacząć się coś nowego. Nowy początek nie zależy od fajerwerków, tylko od decyzji serca.",
+    "content": [
+      "O północy zmieni się tylko data w kalendarzu, a jednak miliony ludzi czują, że wraz z nowym rokiem może zacząć się coś nowego. Za rosnącymi wyszukiwaniami „nowy rok” kryje się proste pragnienie: zacząć jeszcze raz, lepiej, spokojniej, bliżej Boga i bliskich. Dobra wiadomość brzmi: nowy początek nie zależy od fajerwerków, tylko od decyzji serca.",
+      "Co zostawić w starym roku?",
+      "Warto dziś, jeszcze przed północą, nazwać po imieniu to, co chcemy zostawić za sobą: urazę, której nie chcemy nosić dalej, dług, który trzeba uczciwie spłacać krok po kroku, nawyk, który zabiera czas rodzinie i Bogu. Zostawienie przeszłości nie oznacza udawania, że jej nie było. Oznacza decyzję, że przeszłość nie będzie już wyznaczała kierunku.",
+      "Pomaga w tym krótki, szczery rachunek sumienia przed Bogiem: podziękować za dobro minionego roku, wyznać to, co było złe, i przebaczyć tym, którzy nas zranili. Taki wieczór — nawet cichy, w domu, przy herbacie i otwartej Biblii — może być najlepszym Sylwestrem.",
+      "Komentarz biblijny: biegnę ku celowi",
+      "Apostoł Paweł opisuje życie wiary jako bieg: zapominać o tym, co za nami, wyciągać się ku temu, co przed nami, i biec ku celowi, ku nagrodzie powołania od Boga w Mesjaszu Jezusie (odnośnik: List do Filipian 3,13–14, Biblia Christian Culture). Paweł nie mówi, że już wszystko osiągnął. Nowy początek nie wymaga doskonałości. Wymaga kierunku. Kto patrzy na Jezusa i robi dziś jeden wierny krok, już jest w biegu.",
+      "Praktyczne kroki na pierwszy tydzień stycznia",
+      "Po pierwsze, wybierz jedną decyzję duchową: codzienny czas z Biblią i modlitwą, choćby kwadrans rano, zanim telefon zdąży przejąć dzień. Po drugie, wybierz jedną decyzję rodzinną: wspólny posiłek bez ekranów albo rozmowę, którą odkładasz od dawna. Po trzecie, wybierz jedną decyzję porządkującą budżet: spisanie wydatków stycznia i rezygnację z jednej zbędnej rzeczy.",
+      "Życzymy Ci roku 2027 przeżytego z Bogiem: pokoju w sercu, zdrowia w rodzinie i odwagi do dobrych decyzji. Jeśli znasz kogoś, kto wchodzi w nowy rok ze smutkiem albo lękiem, prześlij mu ten tekst jako życzenia. Błogosławionego nowego roku! — https://polskieradio.cc/wspieramto."
+    ],
+    "category": "news",
+    "categoryLabel": "CCN NEWS • WIARA",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-31T09:44:00.000Z",
+    "dateFormatted": "31 grudnia 2026",
+    "imageUrl": "/images/news/nowy-rok-poczatek-z-bogiem-2027.jpg",
+    "imageAlt": "Nowy rok 2027 — otwarta Biblia i ciepłe światło poranka",
+    "readTimeMinutes": 4,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 4,
+    "series": "CCN News",
+    "tags": [
+      "NowyRok2027",
+      "Wiara",
+      "Pokój",
+      "Jezus",
+      "ChristianCulture",
+      "NowyPoczątek"
+    ],
+    "scriptureReference": {
+      "verse": "List do Filipian 3,13–14 (Biblia Christian Culture)",
+      "text": "Odnośnik do Biblii Christian Culture (polskieradio.cc/biblia-christian-culture/)."
+    },
+    "primaryPortalUrl": "https://polskieradio.cc/news/nowy-rok-nowy-poczatek-z-bogiem-2027",
+    "primaryPortalLabel": "CCN News"
+  },
   {
     "id": "art-dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
     "title": "Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia",
