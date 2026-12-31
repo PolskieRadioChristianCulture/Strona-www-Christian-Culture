@@ -72,7 +72,7 @@
         button.className = SUPPORT_BUTTON_CLASS;
         button.setAttribute('aria-haspopup', 'dialog');
         button.setAttribute('aria-controls', MODAL_ID);
-        button.innerHTML = '<i class="fa-solid fa-heart" aria-hidden="true"></i><span>Wspieraj projekt</span>';
+        button.innerHTML = '<svg class="lumina-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg><span>Wspieraj projekt</span>';
         button.addEventListener('click', function (e) {
             e.stopPropagation();
             e.preventDefault();
@@ -170,22 +170,22 @@
             <div class="lumina-support-modal-backdrop" data-support-close></div>
             <section class="lumina-support-modal-card">
                 <button type="button" class="lumina-support-modal-close" data-support-close aria-label="Zamknij okno wsparcia">
-                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    <svg class="lumina-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
                 </button>
-                <div class="lumina-support-modal-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+                <div class="lumina-support-modal-icon"><svg class="lumina-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3 4.7 13a4.9 4.9 0 0 1 0-6.9 5 5 0 0 1 7 0l.3.4.3-.4a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 6.9Z"/></svg></div>
                 <h2 id="luminaSupportProjectTitle">Wspieraj projekt</h2>
-                <p>Wspieraj misję Christian Culture — wybierz najprostszy dla Ciebie sposób.</p>
+                <p>Wspieraj misję Christian Culture — wybierz najprostszy dla&nbsp;Ciebie sposób.</p>
                 <div class="lumina-support-methods">
                     <button type="button" class="lumina-support-method lumina-support-blik">
-                        <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
-                        <span><strong>BLIK</strong><small>${BLIK_LABEL} · dotknij, aby skopiować</small></span>
+                        <svg class="lumina-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+                        <span><strong>BLIK</strong><small>${BLIK_LABEL} · dotknij, aby&nbsp;skopiować</small></span>
                     </button>
                     <a class="lumina-support-method lumina-support-revolut" href="https://revolut.me/christianculture" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        <svg class="lumina-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5Z"/></svg>
                         <span><strong>Revolut</strong><small>Szybkie wsparcie online</small></span>
                     </a>
                     <a class="lumina-support-method lumina-support-patronite" href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+                        <svg class="lumina-support-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.2c-1.8-2-4.6-.6-4.6 1.3 0 1.7 2 3.2 4.6 4.7 2.6-1.5 4.6-3 4.6-4.7 0-1.9-2.8-3.3-4.6-1.3Z"/><path d="M3 15.5c2.5.2 4.5 1 6 2.5l1.8 1.8a2.2 2.2 0 0 0 3.1 0l.4-.4M21 15.5c-1.8.1-3.4.6-4.7 1.5"/></svg>
                         <span><strong>Patronite</strong><small>Regularne wsparcie misji</small></span>
                     </a>
                 </div>
@@ -201,14 +201,28 @@
         const style = document.createElement('style');
         style.id = 'luminaSupportProjectStyles';
         style.textContent = `
-            .${SUPPORT_BUTTON_CLASS}{position:absolute;bottom:12px;left:12px;z-index:15;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 16px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(15,23,42,.65);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#f8fafc;font:700 .78rem/1.1 inherit;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.5);transition:background .2s ease,transform .2s ease,border-color .2s ease,box-shadow .2s ease;pointer-events:auto}
-            .${SUPPORT_BUTTON_CLASS}:hover{background:rgba(190,24,93,.85);border-color:rgba(251,113,133,.8);transform:translateY(-2px);box-shadow:0 6px 22px rgba(225,29,72,.45)}
-            .${SUPPORT_BUTTON_CLASS} i{color:#fb7185;font-size:.85rem;filter:drop-shadow(0 0 5px rgba(251,113,133,.6))}
+            /* Czarek 31.12.2026 13:14 CET: okno Wspieraj w standardzie CC —
+               maks. 3 kolory (czerń #0a0a0a, biel #ffffff, pomarańcz #ff7a00),
+               ikony wyłącznie konturowe, premium, bez widocznych pasków. */
+            .${SUPPORT_BUTTON_CLASS}{position:absolute;bottom:12px;left:12px;z-index:15;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid rgba(255,122,0,.65);border-radius:999px;background:rgba(10,10,10,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#ffffff;font:700 .78rem/1.1 inherit;cursor:pointer;box-shadow:0 6px 22px rgba(10,10,10,.45);transition:background .2s ease,color .2s ease,transform .2s ease,border-color .2s ease;pointer-events:auto}
+            .${SUPPORT_BUTTON_CLASS}:hover{background:#ff7a00;border-color:#ff7a00;color:#0a0a0a;transform:translateY(-2px)}
+            .${SUPPORT_BUTTON_CLASS}:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+            .lumina-support-ico{width:22px;height:22px;flex:none}
+            .${SUPPORT_BUTTON_CLASS} .lumina-support-ico{width:18px;height:18px;color:#ff7a00}
+            .${SUPPORT_BUTTON_CLASS}:hover .lumina-support-ico{color:#0a0a0a}
             .post-actions .${SUPPORT_BUTTON_CLASS},.post-action-row .${SUPPORT_BUTTON_CLASS},.post-footer .${SUPPORT_BUTTON_CLASS},.post-footer-actions .${SUPPORT_BUTTON_CLASS}{position:static;margin-left:auto}
-            .lumina-support-modal[hidden]{display:none!important}.lumina-support-modal{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;padding:18px}.lumina-support-modal-backdrop{position:absolute;inset:0;background:rgba(2,6,23,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-            .lumina-support-modal-card{box-sizing:border-box;position:relative;width:min(100%,460px);padding:28px 22px 22px;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:linear-gradient(145deg,#111c37,#080e1f);box-shadow:0 28px 70px rgba(0,0,0,.62);color:#fff;text-align:center}.lumina-support-modal-close{position:absolute;top:12px;right:12px;width:40px;height:40px;border:1px solid rgba(255,255,255,.14);border-radius:50%;background:rgba(255,255,255,.07);color:#fff;cursor:pointer}.lumina-support-modal-icon{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border-radius:18px;background:linear-gradient(135deg,#ec4899,#be123c);font-size:1.4rem}.lumina-support-modal-card h2{margin:0 0 8px;font:800 1.5rem/1.2 'Outfit',sans-serif}.lumina-support-modal-card>p{margin:0 auto 18px;color:#cbd5e1;font-size:.88rem;line-height:1.5}.lumina-support-methods{display:grid;gap:10px}.lumina-support-method{box-sizing:border-box;display:flex;align-items:center;gap:13px;width:100%;min-height:62px;padding:11px 14px;border:1px solid rgba(255,255,255,.13);border-radius:16px;color:#fff;text-align:left;text-decoration:none;cursor:pointer}.lumina-support-method>i{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border-radius:12px;background:rgba(255,255,255,.13)}.lumina-support-method span{display:grid;gap:3px}.lumina-support-method strong{font-size:.92rem}.lumina-support-method small{color:#e2e8f0;font-size:.73rem}.lumina-support-blik{background:linear-gradient(135deg,#7c3aed,#5b21b6)}.lumina-support-revolut{background:linear-gradient(135deg,#087bea,#0754c7)}.lumina-support-patronite{background:linear-gradient(135deg,#e11d48,#be123c)}body.lumina-support-modal-open{overflow:hidden!important}
-            @media(max-width:768px){.${SUPPORT_BUTTON_CLASS}{bottom:10px;left:10px;min-height:44px;padding:8px 14px;font-size:.78rem}.lumina-support-modal{padding:10px}.lumina-support-modal-card{padding:26px 14px 16px;border-radius:20px}.lumina-support-method{min-height:58px}}
-            @media(prefers-reduced-motion:reduce){.${SUPPORT_BUTTON_CLASS}{transition:none}}
+            .lumina-support-modal[hidden]{display:none!important}.lumina-support-modal{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;padding:18px}.lumina-support-modal-backdrop{position:absolute;inset:0;background:rgba(10,10,10,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+            .lumina-support-modal-card{box-sizing:border-box;position:relative;width:min(100%,460px);max-height:calc(100dvh - 36px);overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none;padding:28px 22px 22px;border:1px solid rgba(255,122,0,.55);border-radius:24px;background:#0a0a0a;box-shadow:0 28px 70px rgba(10,10,10,.62);color:#ffffff;text-align:center}.lumina-support-modal-card::-webkit-scrollbar{display:none;width:0;height:0}
+            .lumina-support-modal-close{position:absolute;top:12px;right:12px;width:44px;height:44px;min-width:44px;min-height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:transparent;color:#ffffff;cursor:pointer;padding:0}.lumina-support-modal-close:hover{border-color:#ff7a00;color:#ff7a00}.lumina-support-modal-close:focus-visible,.lumina-support-method:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+            .lumina-support-modal-icon{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 12px;border:1px solid rgba(255,122,0,.65);border-radius:50%;background:rgba(255,122,0,.10);color:#ff7a00}.lumina-support-modal-icon .lumina-support-ico{width:28px;height:28px}
+            .lumina-support-modal-card h2{margin:0 0 8px;font:800 1.5rem/1.2 'Outfit',sans-serif;color:#ffffff}.lumina-support-modal-card>p{margin:0 auto 18px;color:rgba(255,255,255,.78);font-size:.9rem;line-height:1.55}
+            .lumina-support-methods{display:grid;gap:10px}.lumina-support-method{box-sizing:border-box;display:flex;align-items:center;gap:13px;width:100%;min-height:62px;padding:11px 14px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:rgba(255,255,255,.04);color:#ffffff;text-align:left;text-decoration:none;cursor:pointer;font:inherit;transition:border-color .2s ease,background .2s ease}
+            .lumina-support-method:hover{border-color:rgba(255,122,0,.8);background:rgba(255,122,0,.10)}
+            .lumina-support-method>.lumina-support-ico{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;padding:10px;box-sizing:border-box;border:1px solid rgba(255,255,255,.24);border-radius:50%;color:#ff7a00}
+            .lumina-support-method span{display:grid;gap:3px}.lumina-support-method strong{font-size:.95rem;color:#ffffff}.lumina-support-method small{color:rgba(255,255,255,.72);font-size:.78rem;line-height:1.4}
+            body.lumina-support-modal-open{overflow:hidden!important}
+            @media(max-width:768px){.${SUPPORT_BUTTON_CLASS}{bottom:10px;left:10px;min-height:44px;padding:8px 14px;font-size:.78rem}.lumina-support-modal{padding:10px}.lumina-support-modal-card{max-height:calc(100dvh - 20px);padding:26px 14px 16px;border-radius:20px}.lumina-support-method{min-height:58px}}
+            @media(prefers-reduced-motion:reduce){.${SUPPORT_BUTTON_CLASS},.lumina-support-method{transition:none}}
         `;
         document.head.appendChild(style);
     }
