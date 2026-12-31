@@ -15831,6 +15831,12 @@ body.cc-right-panel-test .lumina-scroll-top-btn,body.cc-right-panel-test #lumina
    Mini-odtwarzacz w pełnej formie zostaje; ukrywamy jego pływający przycisk
    zminimalizowany oraz stary pasek radia i przycisk czatu. */
 html body.cc-right-panel-test:has(#luminaThemeSwitchBtn) :is(#ccGlobalChatFab,#ccChatFabBtn,#luminaFloatingChatBtn,#luminaFloatingRadioBar,#luminaMiniPlayerContainer.minimized,#backToTopBtn[data-cc-back-to-top]){display:none!important;visibility:hidden!important;pointer-events:none!important}
+/* Czarek 31.12.2026 12:26 CET: okrągły przycisk przewijania w górę
+   znika z prawej strony, bo „Do góry” jest w prawym panelu. Tylko test,
+   odwracalne flagą 0. Samo CSS nie wystarcza: kanoniczny przycisk CC
+   ustawia display:flex inline z !important, dlatego skrypt testu usuwa
+   element z DOM i pilnuje późniejszego wstawienia obserwatorem. */
+body.cc-right-panel-test :is(#backToTopBtn[data-cc-back-to-top],#btnScrollToTop,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn,.back-to-top){display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
 .cc-tongue{position:fixed;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + var(--cc-tongue-bottom,104px));z-index:100030;width:44px;height:76px;min-width:44px;min-height:44px;border:0;border-radius:20px 0 0 20px;cursor:pointer;background:var(--cc-orange);color:var(--cc-black);display:grid;place-items:center;padding:0;box-shadow:-6px 10px 28px rgba(10,10,10,.28);transition:width .22s ease}
 .cc-tongue-left{left:0;right:auto;border-radius:0 20px 20px 0;box-shadow:6px 10px 28px rgba(10,10,10,.28)}
 .cc-tongue:hover,.cc-tongue:focus-visible{width:52px}.cc-tongue:focus-visible{outline:3px solid var(--cc-black);outline-offset:2px}
@@ -15945,8 +15951,11 @@ document.addEventListener("keydown",function(e){
  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
 /* Tylko w teście ukrywamy stare pływające elementy prawej strony.
-   Nie usuwamy ich z DOM i nie ruszamy funkcji. */
+   Wyjątek 12:26 CET: okrągły przycisk przewijania usuwamy z DOM, bo jego
+   funkcja jest w panelu; pozostałych elementów nie usuwamy ani nie ruszamy. */
 function hideOld(){
+ document.querySelectorAll('#backToTopBtn[data-cc-back-to-top],#btnScrollToTop,#luminaScrollTop,.lumina-scroll-top,.lumina-scroll-top-btn,.back-to-top').forEach(function(el){
+  if(!wrap.contains(el))el.remove();});
  document.querySelectorAll('a[href*="suppi.pl"],[id*="suppi" i],[class*="suppi" i]').forEach(function(el){
   if(wrap.contains(el))return;var s=getComputedStyle(el);
   if(s.position==="fixed")el.classList.add("cc-rp-hidden-old");});
