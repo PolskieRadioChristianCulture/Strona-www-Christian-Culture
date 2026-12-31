@@ -16466,6 +16466,66 @@ document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
 </script>
+<style id="cc-hero-rotacja-1715">
+/* LUMINA hero rotacja 31.12.2026 17:15 — grafiki Czarka przenikają się w pętli.
+   Istniejąca grafika zostaje jako pierwsza; do sześciu brakuje jednej nowej od Czarka. */
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:76% 12%!important;opacity:0;transition:opacity 1.6s ease-in-out;pointer-events:none}
+html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
+@media(max-width:700px){html body .hero-bg img.cc-hero-rot-img{top:auto!important;height:68%!important;object-position:100% 8%!important}}
+@media(prefers-reduced-motion:reduce){html body .hero-bg img.cc-hero-rot-img{transition:none!important}}
+</style>
+<script id="cc-hero-rotacja-1715-js">
+(function(){
+  var SRC=[
+    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
+    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
+    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
+    /* szósta grafika: dopisać tu adres nowej grafiki Czarka */
+  ];
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  function run(){
+    var base=document.getElementById('heroBgImg');
+    if(!base||base.dataset.ccHeroRotacja==='1')return;
+    base.dataset.ccHeroRotacja='1';
+    var bg=base.parentNode;
+    base.classList.add('cc-hero-rot-img','cc-hero-rot-on');
+    var layers=[base],loaded=[true],idx=0,timer=null;
+    SRC.slice(1).forEach(function(src,i){
+      var img=document.createElement('img');
+      img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+      img.width=1920;img.height=1080;img.decoding='async';img.loading='lazy';
+      img.dataset.ccHeroSrc=src;
+      bg.appendChild(img);layers.push(img);loaded.push(false);
+    });
+    function preload(i){
+      if(loaded[i]||!layers[i].dataset.ccHeroSrc)return;
+      var probe=new Image();
+      probe.onload=function(){layers[i].src=layers[i].dataset.ccHeroSrc;loaded[i]=true;};
+      probe.src=layers[i].dataset.ccHeroSrc;
+    }
+    function preloadAll(){for(var i=1;i<SRC.length;i++)preload(i);}
+    if('requestIdleCallback' in window)requestIdleCallback(preloadAll,{timeout:3000});
+    else setTimeout(preloadAll,1200);
+    function step(){
+      if(document.hidden||mq.matches)return;
+      var next=(idx+1)%SRC.length,guard=0;
+      while(!loaded[next]&&guard<SRC.length){preload(next);next=(next+1)%SRC.length;guard++;}
+      if(next===idx)return;
+      layers[idx].classList.remove('cc-hero-rot-on');
+      layers[next].classList.add('cc-hero-rot-on');
+      idx=next;
+    }
+    function start(){if(!timer&&!mq.matches)timer=setInterval(step,6000);}
+    function stop(){if(timer){clearInterval(timer);timer=null;}}
+    document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
+    if(mq.addEventListener)mq.addEventListener('change',function(){if(mq.matches)stop();else start();});
+    start();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
 </body>
 </html>
 
