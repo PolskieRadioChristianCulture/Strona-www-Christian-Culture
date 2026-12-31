@@ -1278,3 +1278,6 @@
 /sylwestrowa-samotnosc/ /sylwestrowa-samotnosc 301
 /ksiazki/sylwestrowa-samotnosc /sylwestrowa-samotnosc 301
 /ksiazki/sylwestrowa-samotnosc/ /sylwestrowa-samotnosc 301
+
+# CCN News React SPA fallback (statyczne strony miast /news/<miasto>/ mają priorytet)
+/news/* /news/index.html 200
