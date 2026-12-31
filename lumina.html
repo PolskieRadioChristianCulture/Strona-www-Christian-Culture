@@ -4778,7 +4778,7 @@
     </style>
     <link rel="stylesheet" href="/css/lumina-shared-shell.css?v=20261231_menu_czarne">
     <link rel="stylesheet" href="/css/lumina-mobile-premium.css?v=20260928_single_v3">
-    <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_ostry_tekst_1437">
+    <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_gorna_belka_1440">
     <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261230_naprawa1">
     <script src="/js/lumina-theme-manager.js?v=20261007_guardian2"></script>
     <script src="js/lumina-stable-render.js?v=20261007_guardian2"></script>
@@ -4893,6 +4893,89 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
     text-shadow: none !important;
     -webkit-text-stroke: 0 !important;
 }
+</style>
+<style id="cc-gorna-belka-1440">
+/* 31.12.2026 14:40 — Czarek: górna belka LUMINA tylko czerń, pomarańcz i biel, premium */
+html body nav.lumina-nav{
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border-bottom:1px solid rgba(255,122,0,.55)!important;box-shadow:0 6px 24px rgba(0,0,0,.28)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body nav.lumina-nav .nav-logo-text,
+html body nav.lumina-nav .nav-logo-text span{color:#ffffff!important;text-shadow:none!important}
+html body nav.lumina-nav .nav-logo-text img{
+  background:#0a0a0a!important;border:2px solid #ff7a00!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .search-input-wrapper{
+  background:#ffffff!important;background-image:none!important;border:1px solid #ff7a00!important;
+  box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .search-input-wrapper:hover,
+html body nav.lumina-nav .nav-search-bar-wrap .search-input-wrapper:focus-within{
+  background:#ffffff!important;border-color:#ff7a00!important;box-shadow:0 0 0 2px rgba(255,122,0,.35)!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .search-icon{color:#ff7a00!important;text-shadow:none!important}
+html body nav.lumina-nav .nav-search-bar-wrap .omni-search-input{
+  color:#0a0a0a!important;background:transparent!important;text-shadow:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .omni-search-input::placeholder{
+  color:rgba(10,10,10,.68)!important;text-shadow:none!important;opacity:1!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-close{color:#0a0a0a!important;background:transparent!important}
+html body nav.lumina-nav .nav-search-bar-wrap .btn-omni-action{
+  background:#ff7a00!important;background-image:none!important;color:#0a0a0a!important;
+  border:1px solid #ff7a00!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .nav-search-bar-wrap .omni-dropdown{
+  background:#0a0a0a!important;border:1px solid rgba(255,122,0,.55)!important;color:#ffffff!important;
+  box-shadow:0 20px 50px rgba(0,0,0,.45)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn){
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;text-shadow:none!important;
+}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn):hover{
+  background:#ff7a00!important;color:#0a0a0a!important;border-color:#ff7a00!important;
+}
+html body nav.lumina-nav :is(.nav-circle-btn,.notif-bell-btn,.nav-action-btn,.nav-menu-btn) :is(i,svg,span){color:inherit!important}
+html body nav.lumina-nav .lumina-nav-actions > button:not(.btn-nav-support),
+html body nav.lumina-nav .lumina-nav-actions > a:not(#registerCtaBtn),
+html body nav.lumina-nav .lumina-nav-actions [class*="fav"],
+html body nav.lumina-nav .lumina-nav-actions [class*="star"]{
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .lumina-nav-actions > button:not(.btn-nav-support):hover,
+html body nav.lumina-nav .lumina-nav-actions > a:not(#registerCtaBtn):hover{
+  background:#ff7a00!important;color:#0a0a0a!important;border-color:#ff7a00!important;
+}
+html body nav.lumina-nav #registerCtaBtn{
+  background:#ff7a00!important;color:#0a0a0a!important;border-color:#ff7a00!important;
+}
+html body nav.lumina-nav .btn-nav-support{
+  background:#ff7a00!important;background-image:none!important;color:#0a0a0a!important;
+  border:1px solid #ff7a00!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .btn-nav-support :is(span,svg,i){color:#0a0a0a!important}
+html body nav.lumina-nav .btn-nav-support:hover{background:#ffffff!important;color:#0a0a0a!important;border-color:#ffffff!important}
+html body nav.lumina-nav .cc-auth-user-pill{
+  background:#0a0a0a!important;background-image:none!important;color:#ffffff!important;
+  border:1px solid rgba(255,122,0,.65)!important;box-shadow:none!important;
+}
+html body nav.lumina-nav .cc-auth-user-pill:hover{border-color:#ff7a00!important}
+html body nav.lumina-nav :is(.cc-auth-user-name,.user-nav-name){color:#ffffff!important;text-shadow:none!important}
+html body nav.lumina-nav .cc-auth-user-chevron{color:#ff7a00!important}
+html body nav.lumina-nav .cc-auth-avatar-img{border:2px solid #ff7a00!important;box-shadow:none!important}
+html body nav.lumina-nav .cc-auth-online-dot{background:#ff7a00!important;border-color:#ffffff!important;box-shadow:none!important}
+html body nav.lumina-nav :is(a,button,.cc-auth-user-pill):focus-visible{
+  outline:3px solid #ff7a00!important;outline-offset:2px!important;
+}
+html body .lumina-mobile-auth-bar{
+  background:#0a0a0a!important;color:#ffffff!important;border-bottom:1px solid rgba(255,122,0,.55)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+}
+html body .lumina-mobile-auth-bar :is(a,button,span){color:#ffffff!important}
+html body .lumina-mobile-auth-bar .mobile-auth-btn-login{color:#ff7a00!important}
 </style>
 </head>
 <body class="user-is-guest">
