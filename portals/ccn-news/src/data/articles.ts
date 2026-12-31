@@ -192,7 +192,7 @@ export const INITIAL_ARTICLES: Article[] = [
     ],
     "scriptureReference": {
       "verse": "Księga Liczb, rozdział szósty; List do Rzymian, rozdział ósmy; Ewangelia według Jana, rozdział pierwszy (Biblia Christian Culture)",
-      "text": "Odnośniki do Biblii Christian Culture (polskieradio.cc/biblia-christian-culture/) — bez dosłownych cytatów niezweryfikowanych."
+      "text": "Biblia Christian Culture — czytaj cały tekst online na polskieradio.cc/biblia-christian-culture/"
     },
     "primaryPortalUrl": "https://polskieradio.cc/news/misyjne-sprawozdanie-roczne-2026-christian-culture-modlitwa-2027",
     "primaryPortalLabel": "CCN News"
