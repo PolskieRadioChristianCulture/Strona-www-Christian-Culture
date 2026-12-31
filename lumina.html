@@ -4843,6 +4843,12 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
 .cc-up-footer{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;border-top:1px solid rgba(255,255,255,.12);margin-top:12px;padding-top:10px}
 .cc-up-logout{color:#ff5a5a!important}.cc-up-logout .cc-up-ico{color:#ff5a5a}
 .cc-auth-dropdown{display:none!important}
+/* 31.12.2026 13:04 — bez przycisku Menu w górnej belce: ten sam panel otwiera przycisk użytkownika */
+.nav-menu-wrapper{display:contents}
+#topNavDrawer{position:fixed!important;top:76px!important;right:12px!important;left:auto!important}
+.cc-auth-user-pill{cursor:pointer}
+.cc-auth-user-pill:focus-visible{outline:2px solid #ff7a00;outline-offset:3px}
+@media(max-width:768px){#topNavDrawer{top:72px!important}}
 @media(max-width:640px){.cc-up-grid{grid-template-columns:1fr 1fr;gap:4px 12px}.cc-up-col+.cc-up-col{padding-left:12px}#topNavDrawer{padding:12px!important}#topNavDrawer .drawer-nav-item{font-size:.82rem;gap:8px;padding:8px 4px}.cc-up-footer{gap:4px 12px}}
 </style>
 </head>
@@ -4925,23 +4931,9 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
                     <span class="nav-btn-text">Załóż profil</span>
                 </a>
             </div>
-            <!-- Menu Nawigacji LUMINA (Wysuwany Drawer) -->
-            <div class="nav-menu-wrapper" style="position:relative; display:inline-flex; align-items:center; flex-shrink:0;">
-                <button type="button" 
-                        class="nav-menu-btn" 
-                        id="topNavMenuBtn"
-                        aria-haspopup="true"
-                        aria-controls="topNavDrawer"
-                        aria-expanded="false"
-                        onclick="toggleTopNavDrawer(event)" 
-                        data-i18n-title="nav.menuTitle"
-                        title="Menu Nawigacji LUMINA">
-                    <i class="fa-solid fa-compass" style="color:#D4B578; font-size:1.05rem;" aria-hidden="true"></i>
-                    <span class="nav-btn-text" data-i18n="nav.menu">Menu</span>
-                    <i class="fa-solid fa-chevron-down nav-btn-chevron" id="topNavMenuChevron" style="font-size:0.7rem; color:#cbd5e1; transition:transform 0.25s ease;"></i>
-                </button>
-
-                <!-- Wysuwany panel nawigacji (Glassmorphism Drawer) -->
+            <!-- Panel użytkownika LUMINA (otwierany przyciskiem użytkownika / awatarem, bez osobnego Menu) -->
+            <div class="nav-menu-wrapper">
+                <!-- Jeden panel użytkownika w dwóch kolumnach -->
                 <div class="top-nav-drawer" id="topNavDrawer" role="region" aria-label="Panel użytkownika LUMINA" aria-hidden="true" style="display:none;position:absolute;top:calc(100% + 10px);right:0;z-index:10002;flex-direction:column">
 <div class="cc-up-grid"><div class="cc-up-col"><div class="drawer-lang-selector" id="drawerLangSelector" style="display:flex;flex-direction:column;gap:8px;padding:10px 12px;margin-bottom:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,122,0,.35);border-radius:14px">
 <div style="display:flex;align-items:center;justify-content:space-between;font-size:.82rem;font-weight:700;color:#fff"><div style="display:flex;align-items:center;gap:8px"><svg class="cc-up-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span data-i18n="nav.languageSelect">Język</span></div>
@@ -4964,7 +4956,7 @@ html body .lumina-nav .lumina-nav-actions #luminaThemeSwitchBtn.nav-theme-switch
 
             <!-- 4. User Avatar Profile (when logged in) -->
             <div class="user-nav-profile cc-auth-widget-container" id="userNavProfile" data-cc-auth-mount="true" style="display:none; align-items:center; gap:6px; flex-shrink:0;">
-                <div class="cc-auth-user-pill" onclick="window.toggleCcUserDropdown ? window.toggleCcUserDropdown(event) : handleMyProfileNavigation(event)" title="Twoje Konto LUMINA">
+                <div class="cc-auth-user-pill" role="button" tabindex="0" aria-haspopup="true" aria-controls="topNavDrawer" aria-expanded="false" aria-label="Panel użytkownika LUMINA" title="Panel użytkownika LUMINA">
                     <div class="cc-auth-avatar-wrap">
                         <img loading="lazy" decoding="async" src="icon.png" alt="Avatar" class="user-nav-avatar cc-auth-avatar-img" id="userNavAvatar">
                         <span class="cc-auth-online-dot"></span>
@@ -15226,29 +15218,42 @@ window.addEventListener('lumina-auth-state', () => {
                 e.preventDefault();
             }
             const drawer = document.getElementById('topNavDrawer');
-            const chevron = document.getElementById('topNavMenuChevron');
             if (!drawer) return;
-
-            const isOpen = (drawer.style.display === 'flex');
-            if (isOpen) {
+            if (drawer.style.display === 'flex') {
                 closeTopNavDrawer();
             } else {
                 drawer.style.display = 'flex';
-                if (chevron) chevron.style.transform = 'rotate(180deg)';
+                drawer.setAttribute('aria-hidden', 'false');
+                const pill = document.querySelector('.cc-auth-user-pill');
+                if (pill) pill.setAttribute('aria-expanded', 'true');
             }
         }
 
         function closeTopNavDrawer() {
             const drawer = document.getElementById('topNavDrawer');
-            const chevron = document.getElementById('topNavMenuChevron');
-            if (drawer) drawer.style.display = 'none';
-            if (chevron) chevron.style.transform = 'rotate(0deg)';
+            if (drawer) {
+                drawer.style.display = 'none';
+                drawer.setAttribute('aria-hidden', 'true');
+            }
+            const pill = document.querySelector('.cc-auth-user-pill');
+            if (pill) pill.setAttribute('aria-expanded', 'false');
         }
 
         document.addEventListener('click', function(e) {
-            const wrapper = document.querySelector('.nav-menu-wrapper');
-            if (wrapper && !wrapper.contains(e.target)) {
+            const drawer = document.getElementById('topNavDrawer');
+            if (!drawer || drawer.style.display !== 'flex') return;
+            if (drawer.contains(e.target)) return;
+            if (e.target.closest && e.target.closest('.cc-auth-user-pill')) return;
+            closeTopNavDrawer();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key !== 'Escape') return;
+            const drawer = document.getElementById('topNavDrawer');
+            if (drawer && drawer.style.display === 'flex') {
                 closeTopNavDrawer();
+                const pill = document.querySelector('.cc-auth-user-pill');
+                if (pill) pill.focus();
             }
         });
 
@@ -16126,6 +16131,7 @@ body:has(#luminaMiniPlayerContainer) #ccEdgePlusBtn {
 </script>
 <script id="cc-unified-panel-avatar-1236">
 document.addEventListener('click',function(e){var pill=e.target.closest&&e.target.closest('.cc-auth-user-pill');if(!pill)return;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();if(typeof toggleTopNavDrawer==='function')toggleTopNavDrawer(e);},true);
+document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')return;var pill=e.target.closest&&e.target.closest('.cc-auth-user-pill');if(!pill)return;e.preventDefault();e.stopPropagation();if(typeof toggleTopNavDrawer==='function')toggleTopNavDrawer(e);},true);
 </script>
 </body>
 </html>
