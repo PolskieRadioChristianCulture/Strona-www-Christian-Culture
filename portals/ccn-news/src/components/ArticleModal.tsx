@@ -458,7 +458,7 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
                 return <h2 key={index} className="font-serif font-bold text-xl pt-4">{paragraph}</h2>;
               }
               const isInterviewSpeaker = article.isInterview === true && paragraph.startsWith('CCN News:');
-              const urlRegex = /(https?:\/\/[^\s)>,;]+)/g;
+              const tokenRegex = /(https?:\/\/[^\s)>,;]+|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3})/g;
               const labelForUrl = (rawUrl: string): string => {
                 if (rawUrl.includes('5GTb5i3x-PI')) return 'Oglądaj życzenia 4K';
                 if (/youtu\.be|youtube\.com/i.test(rawUrl)) return 'Oglądaj teraz';
@@ -477,15 +477,18 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
                 if (/\/news\//i.test(rawUrl)) return 'Czytaj więcej';
                 return 'Zobacz teraz';
               };
-              const normalizedParagraph = paragraph.replace(/\s*\(\s*(https?:\/\/[^\s)]+)\s*\)/g, ' $1');
-              const parts = normalizedParagraph.split(urlRegex);
-              const hasUrls = parts.length > 1;
+              const normalizedParagraph = paragraph
+                .replace(/\s*\(\s*(https?:\/\/[^\s)]+)\s*\)/g, ' $1')
+                .replace(/\s*\(\s*(\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3})\s*\)/g, ' $1')
+                .replace(/\s*\(\s*([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})\s*\)/g, ' $1');
+              const parts = normalizedParagraph.split(tokenRegex);
+              const hasTokens = parts.length > 1;
               return (
                 <p
                   key={index}
                   className={`leading-relaxed ${isInterviewSpeaker ? 'font-medium bg-zinc-50 p-3 rounded-lg border-l-2 border-[#bb142e]' : ''}`}
                 >
-                  {hasUrls
+                  {hasTokens
                     ? parts.map((part, i) => {
                         if (/^https?:\/\//.test(part)) {
                           const cleanUrl = part.replace(/[.,;:!?]+$/, '');
@@ -503,6 +506,29 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({
                               </a>
                               {trailing}
                             </React.Fragment>
+                          );
+                        }
+                        if (/^\+48[\s-]?\d{3}[\s-]?\d{3}[\s-]?\d{3}$/.test(part)) {
+                          const telHref = 'tel:' + part.replace(/[\s-]/g, '');
+                          return (
+                            <a
+                              key={i}
+                              href={telHref}
+                              className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-1.5 my-1 mx-0.5 rounded-full bg-[#0F766E] hover:bg-[#0D9488] text-white font-bold text-sm no-underline shadow-xs transition align-middle"
+                            >
+                              <span>Zadzwoń: {part}</span>
+                            </a>
+                          );
+                        }
+                        if (/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(part)) {
+                          return (
+                            <a
+                              key={i}
+                              href={`mailto:${part}`}
+                              className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-1.5 my-1 mx-0.5 rounded-full bg-zinc-900 hover:bg-zinc-800 text-white font-bold text-sm no-underline shadow-xs transition align-middle"
+                            >
+                              <span>Napisz: {part}</span>
+                            </a>
                           );
                         }
                         return <React.Fragment key={i}>{part}</React.Fragment>;
