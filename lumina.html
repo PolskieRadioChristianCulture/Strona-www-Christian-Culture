@@ -16616,25 +16616,30 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade.cc-hero-v3-in{opacity:1!i
  html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade{transition:none!important}
 }
 </style>
-<style id="cc-hero-rotacja-v5">
-/* LUMINA 31.12.2026 22:29 — rotacja v5 ostateczna. Przyczyny białej ściany
-   po v4: (1) reguła z #heroBgImg (opacity:0) wygrywała specyficznością
-   z klasą bazy, więc dolna warstwa była przezroczysta; (2) theme-manager
-   przy data-cc-hero-rotacja wpadał w gałąź else i nadpisywał src hero.
-   v5: DWIE trwałe warstwy. Dolna #heroBgImg ZAWSZE opacity:1 (pierwsze
-   zdjęcie od razu z HTML). Górna tylko rozjaśnia następne zdjęcie po
-   wczytaniu i zdekodowaniu. Po przejściu dolna dostaje to samo zdjęcie
-   (z cache, pod kryjącą górną), dopiero potem górna znika bez animacji.
-   Nigdy nie czyścimy src ani opacity dolnej — pusty kadr niemożliwy. */
-html body .hero-bg img#heroBgImg{opacity:1!important;z-index:1!important;transition:none!important}
-html body .hero-bg img#ccHeroTopImg{opacity:0!important;z-index:2!important;transition:opacity 1.6s ease-in-out!important;will-change:opacity;transform:translateZ(0)}
-html body .hero-bg img#ccHeroTopImg.cc-hero-v5-in{opacity:1!important}
-html body .hero-bg img#ccHeroTopImg.cc-hero-v5-reset{transition:none!important;opacity:0!important}
+<style id="cc-hero-rotacja-v6">
+/* LUMINA 31.12.2026 23:11 — rotacja v6 ping-pong.
+   Diagnoza v5: wszystkie 7 grafik odpowiada 200 i dekoduje się
+   (1920x1080), ale v5 po przenikaniu przypisywała NOWE src do
+   widocznej dolnej warstwy i gasiła górną; przypisanie src potrafi
+   wyczyścić namalowany kadr dolnej, zanim przeglądarka namaluje
+   nową grafikę (SVG z osadzonym WebP), a błędy decode() były
+   połykane (.catch(done)) — stąd niespójna biała ściana raz na
+   kilka cykli. v6: widocznej warstwy NIGDY nie ruszamy. Dwie
+   warstwy na zmianę: bieżąca opacity:1, następna ładuje się
+   i dekoduje przy opacity:0, dopiero potem przenika na wierzchu.
+   Błąd/timeout/decode: próba porzucona, stara grafika zostaje. */
+html body .hero-bg img#heroBgImg,
+html body .hero-bg img#ccHeroTopImg{opacity:0!important;transition:opacity 1.6s ease-in-out!important;will-change:opacity;transform:translateZ(0)}
+html body .hero-bg img#heroBgImg.cc-hero-v6-on,
+html body .hero-bg img#ccHeroTopImg.cc-hero-v6-on{opacity:1!important}
+html body .hero-bg img#heroBgImg.cc-hero-v6-reset,
+html body .hero-bg img#ccHeroTopImg.cc-hero-v6-reset{transition:none!important;opacity:0!important}
 @media(prefers-reduced-motion:reduce){
+ html body .hero-bg img#heroBgImg,
  html body .hero-bg img#ccHeroTopImg{transition:none!important}
 }
 </style>
-<script id="cc-hero-rotacja-v5-js">
+<script id="cc-hero-rotacja-v6-js">
 (function(){
   var SRC=[
     'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
@@ -16645,68 +16650,87 @@ html body .hero-bg img#ccHeroTopImg.cc-hero-v5-reset{transition:none!important;o
     'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
     'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
   ];
-  var bottom=document.getElementById('heroBgImg');
-  if(!bottom||bottom.dataset.ccHeroV5==='1')return;
-  bottom.dataset.ccHeroV5='1';bottom.dataset.ccHeroRotacja='1';
-  var bg=bottom.parentNode,section=document.getElementById('heroHeader');
-  /* Usuń warstwy po v1-v4, zostają dokładnie dwie trwałe. */
+  var first=document.getElementById('heroBgImg');
+  if(!first||first.dataset.ccHeroV6==='1')return;
+  first.dataset.ccHeroV6='1';first.dataset.ccHeroRotacja='1';
+  var bg=first.parentNode,section=document.getElementById('heroHeader');
   Array.prototype.forEach.call(bg.querySelectorAll('img.cc-hero-rot-img,img#ccHeroTopImg'),function(img){
-    if(img!==bottom)img.remove();
+    if(img!==first)img.remove();
   });
-  bottom.className='cc-hero-rot-img';
-  var top=document.createElement('img');
-  top.id='ccHeroTopImg';top.className='cc-hero-rot-img';top.alt='';
-  top.setAttribute('aria-hidden','true');top.width=1920;top.height=1080;
-  top.decoding='async';top.loading='eager';top.src=SRC[0];
-  bg.appendChild(top);
+  first.className='cc-hero-rot-img cc-hero-v6-on';
+  first.style.zIndex='2';
+  var second=document.createElement('img');
+  second.id='ccHeroTopImg';second.className='cc-hero-rot-img cc-hero-v6-reset';second.alt='';
+  second.setAttribute('aria-hidden','true');second.width=1920;second.height=1080;
+  second.decoding='async';second.loading='eager';second.style.zIndex='1';
+  bg.appendChild(second);
   var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
-  var idx=0,busy=false,timer=null;
+  var idx=0,attempt=0,busy=false,timer=null;
+  var current=first,standby=second;
   if(section)section.dataset.ccHeroIdx='0';
-  function preload(src){
+  function loadAndDecode(img,src){
     return new Promise(function(resolve,reject){
-      var probe=new Image();
-      probe.onload=function(){
-        if(probe.decode)probe.decode().then(function(){resolve(src);}).catch(function(){resolve(src);});
-        else resolve(src);
-      };
-      probe.onerror=reject;probe.src=src;
+      var settled=false;
+      var to=setTimeout(function(){if(!settled){settled=true;reject(new Error('timeout '+src));}},8000);
+      function ok(){
+        if(settled)return;
+        if(!img.naturalWidth){settled=true;clearTimeout(to);reject(new Error('pusta grafika '+src));return;}
+        var d=img.decode?img.decode():Promise.resolve();
+        d.then(function(){
+          if(settled)return;settled=true;clearTimeout(to);
+          if(img.naturalWidth)resolve(src);else reject(new Error('pusta po decode '+src));
+        }).catch(function(e){if(!settled){settled=true;clearTimeout(to);reject(e);}});
+      }
+      img.onload=ok;
+      img.onerror=function(){if(!settled){settled=true;clearTimeout(to);reject(new Error('blad '+src));}};
+      img.src=src;
+      if(img.complete&&img.naturalWidth)ok();
     });
   }
-  /* Wstępne wczytanie wszystkich grafik w tle (cache), bez ruszania warstw. */
-  SRC.slice(1).forEach(function(src){preload(src).catch(function(){});});
+  /* Cache wszystkich grafik sondą; warstw nie ruszamy. */
+  SRC.slice(1).forEach(function(src){
+    var probe=new Image();probe.src=src;
+    if(probe.decode)probe.decode().catch(function(){});
+  });
   function schedule(ms){clearTimeout(timer);timer=setTimeout(step,ms);}
   function step(){
     if(busy)return;
     if(document.hidden){schedule(700);return;}
     busy=true;
-    var next=(idx+1)%SRC.length,src=SRC[next];
-    preload(src).then(function(){
-      top.classList.add('cc-hero-v5-reset');
-      top.classList.remove('cc-hero-v5-in');
-      top.src=src;
-      var ready=top.decode?top.decode().catch(function(){}):Promise.resolve();
-      return ready.then(function(){
-        /* Górna zdekodowana, dolna nadal kryje w 100%: start przenikania. */
-        top.classList.remove('cc-hero-v5-reset');
-        void top.offsetWidth;
-        requestAnimationFrame(function(){requestAnimationFrame(function(){
-          top.classList.add('cc-hero-v5-in');
-          setTimeout(function(){
-            /* Górna kryje w 100%. Dolna dostaje TO SAMO zdjęcie z cache
-               i dopiero po jej zdekodowaniu górna znika bez animacji. */
-            bottom.src=src;
-            var done=function(){
-              top.classList.add('cc-hero-v5-reset');
-              top.classList.remove('cc-hero-v5-in');
-              idx=next;busy=false;
-              if(section)section.dataset.ccHeroIdx=String(idx);
-              schedule(6000);
-            };
-            if(bottom.decode)bottom.decode().then(done).catch(done);else done();
-          },mq.matches?60:1700);
-        });});
+    attempt=(attempt+1)%SRC.length;
+    if(attempt===idx)attempt=(attempt+1)%SRC.length;
+    var next=attempt,src=SRC[next],incoming=standby,outgoing=current;
+    /* Następna grafika tylko na ukrytej warstwie zapasowej. */
+    incoming.classList.add('cc-hero-v6-reset');
+    incoming.classList.remove('cc-hero-v6-on');
+    incoming.style.zIndex='3';
+    loadAndDecode(incoming,src).then(function(){
+      return new Promise(function(resolve){
+        incoming.classList.remove('cc-hero-v6-reset');
+        void incoming.offsetWidth;
+        requestAnimationFrame(function(){requestAnimationFrame(resolve);});
       });
-    }).catch(function(){busy=false;schedule(6000);});
+    }).then(function(){
+      /* Bieżąca nadal opacity:1 pod spodem: prawdziwe przenikanie. */
+      incoming.classList.add('cc-hero-v6-on');
+      setTimeout(function(){
+        /* Dopiero teraz zamiana ról. Stara warstwa zostaje namalowana
+           pod spodem (opacity:1, niższy z-index) do następnego cyklu;
+           jej src zmienimy dopiero, gdy będzie ukryta pod bieżącą. */
+        outgoing.style.zIndex='1';
+        incoming.style.zIndex='2';
+        current=incoming;standby=outgoing;idx=next;attempt=next;busy=false;
+        if(section)section.dataset.ccHeroIdx=String(idx);
+        schedule(6000);
+      },mq.matches?60:1750);
+    }).catch(function(){
+      /* Błąd/timeout/decode: stara grafika zostaje, nic nie gaśnie. */
+      incoming.classList.add('cc-hero-v6-reset');
+      incoming.classList.remove('cc-hero-v6-on');
+      incoming.style.zIndex='1';
+      busy=false;
+      schedule(6000);
+    });
   }
   schedule(6000);
 })();
