@@ -16581,6 +16581,17 @@ html body .profile-card .card-desc{display:-webkit-box!important}
   setTimeout(dedupe,800);setTimeout(dedupe,2500);
 })();
 </script>
+<style id="cc-hero-16-9-1803">
+/* LUMINA hero 31.12.2026 18:03 — korekta Czarka: grafika hero 16:9, nie 13:9.
+   Cała grafika widoczna w ramce 16:9 (contain, bez przycinania twarzy),
+   para po prawej, tekst po lewej, karta Witaj pod hero. */
+html body .hero-bg img,
+html body .hero-bg img.cc-hero-rot-img{position:absolute!important;top:0!important;right:0!important;bottom:auto!important;left:auto!important;height:100%!important;width:auto!important;max-width:100%!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right center!important}
+@media(max-width:700px){
+ html body .hero-bg img,
+ html body .hero-bg img.cc-hero-rot-img{top:auto!important;bottom:0!important;right:0!important;left:auto!important;width:100%!important;height:auto!important;max-width:100%!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:right bottom!important}
+}
+</style>
 </body>
 </html>
 
