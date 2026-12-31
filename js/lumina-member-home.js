@@ -1,6 +1,7 @@
 /**
  * LUMINA — strona główna dla zalogowanych członków (Strażnik, 2026-10-11)
- * Układ według makiety: zwarty nagłówek • powitanie • skróty (Społeczność, Modlitwa, Małżeństwo, Świadectwa)
+ * Kafelki obszarów są TYLKO raz w lumina.html (.cc-hero-tiles, konturowe pomarańczowe
+ * wg wzoru Czarka 31.12.2026) — ten skrypt ich NIE dokłada (dubel usunięty 31.12.2026 21:54).
  * • „Polecane” (prawdziwi członkowie) • „Ostatnie posty”. Goście widzą dotychczasową stronę bez zmian.
  */
 (function () {
@@ -45,11 +46,6 @@
             'body.user-is-authenticated .hero-section { padding-top: 14px !important; }',
             '@media (max-width: 768px) { body.user-is-authenticated #heroIntroText .hero-subtitle { display: none !important; } body.user-is-authenticated #heroIntroText .hero-title { margin-bottom: 0 !important; } }',
             '.lmh { box-sizing: border-box; max-width: 960px; margin: 14px auto 0; padding: 0 16px; position: relative; z-index: 6; color: #292524; }',
-            '.lmh-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }',
-            '.lmh-tile { display: flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; color: #292524; font-size: .82rem; font-weight: 600; text-align: center; }',
-            '.lmh-tile-ico { width: 100%; aspect-ratio: 1 / 1; max-width: 76px; border-radius: 20px; background: #fff; border: 1px solid #eadfca; box-shadow: 0 4px 14px rgba(118,84,20,.08); display: flex; align-items: center; justify-content: center; }',
-            '.lmh-tile-ico span { width: 70%; height: 70%; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; }',
-            '.lmh-tile:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; border-radius: 16px; }',
             '.lmh-sec { margin-top: 22px; }',
             '.lmh-sec-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }',
             '.lmh-sec-head h2 { margin: 0; font-size: 1.05rem; font-weight: 800; color: #1c1917; font-family: inherit; }',
@@ -66,24 +62,11 @@
             '.lmh-post-name { font-weight: 800; font-size: .95rem; color: #1c1917; }',
             '.lmh-post-time { font-size: .78rem; color: #78716c; margin-top: 1px; }',
             '.lmh-post-text { font-size: .9rem; line-height: 1.45; margin-top: 6px; color: #44403c; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }',
-            '[data-lumina-theme="dark"] .lmh, [data-lumina-theme="dark"] .lmh-tile, [data-lumina-theme="dark"] .lmh-sec-head h2 { color: #f5f5f4; }',
-            '[data-lumina-theme="dark"] .lmh-tile-ico, [data-lumina-theme="dark"] .lmh-post { background: #151b2e; border-color: #3b3424; }',
             '[data-lumina-theme="dark"] .lmh-post-name { color: #fff; } [data-lumina-theme="dark"] .lmh-post-text { color: #d6d3d1; } [data-lumina-theme="dark"] .lmh-more { color: #d6d3d1; }'
         ].join('\n');
         document.head.appendChild(css);
     }
 
-    function tilesHtml() {
-        var t = [
-            ['/tablica', 'Społeczność', 'fa-users', '#ede9fe', '#7c3aed'],
-            ['/modlitwa', 'Modlitwa', 'fa-hands-praying', '#fef3c7', '#b45309'],
-            ['/malzenstwo', 'Małżeństwo', 'fa-heart', '#ffe4e6', '#e11d48'],
-            ['/swiadectwa-live', 'Świadectwa', 'fa-comment-dots', '#dbeafe', '#2563eb']
-        ];
-        return '<nav class="lmh-tiles" aria-label="Skróty LUMINA">' + t.map(function (x) {
-            return '<a class="lmh-tile" href="' + x[0] + '"><span class="lmh-tile-ico"><span style="background:' + x[3] + ';color:' + x[4] + '"><i class="fa-solid ' + x[2] + '" aria-hidden="true"></i></span></span>' + x[1] + '</a>';
-        }).join('') + '</nav>';
-    }
 
     function peopleHtml() {
         var people = typeof window.getLuminaCarouselPeople === 'function' ? window.getLuminaCarouselPeople() : [];
@@ -129,11 +112,11 @@
             root = document.createElement('div');
             root.className = 'lmh';
             root.id = 'luminaMemberHome';
-            var anchor = document.getElementById('luminaMemberWelcome') || document.getElementById('heroHeader');
+            var anchor = document.querySelector('.cc-hero-tiles') || document.getElementById('heroHeader');
             if (!anchor || !anchor.parentNode) return;
             anchor.insertAdjacentElement('afterend', root);
         }
-        var html = tilesHtml() + peopleHtml() + postsHtml(lastPosts);
+        var html = peopleHtml() + postsHtml(lastPosts);
         if (root.__html !== html) { root.__html = html; root.innerHTML = html; }
         if (!feedUnsub && window.LuminaDB && typeof window.LuminaDB.subscribeToFeedPosts === 'function') {
             // Znacznik PRZED subskrypcją: pamięć podręczna wywołuje callback synchronicznie —

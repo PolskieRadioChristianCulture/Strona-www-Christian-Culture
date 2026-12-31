@@ -539,8 +539,7 @@
     </style>
     <link rel="stylesheet" href="/css/christian-culture-design-system.css?v=20260919_lounge_v4_perfect">
     <!-- Lumina Auto-Repair & Error Guardian Engine -->
-    <script src="lumina-auto-repair.js?v=20260919_jola_fix"></script>
-    <script>
+        <script>
         // Publiczny adres Worker'a; autoryzacja odbywa się przez token Firebase.
         globalThis.LUMINA_PUSH_WORKER_URL = 'https://lumina-push.nazirczarkes.workers.dev';
         globalThis.LUMINA_PUSH_WORKER_DIRECT_ENABLED = true;
@@ -4780,7 +4779,7 @@
     <link rel="stylesheet" href="/css/lumina-mobile-premium.css?v=20260928_single_v3">
     <link rel="stylesheet" href="/css/lumina-light-edition.css?v=20261231_logo_cc_1442">
     <link id="luminaMiniPlayerCSS" rel="stylesheet" href="/css/lumina-mini-player.css?v=20261230_naprawa1">
-    <script src="/js/lumina-theme-manager.js?v=20261231_hero_czarka_1707"></script>
+    <script src="/js/lumina-theme-manager.js?v=20261231_rotacja_2154"></script>
     <script src="js/lumina-stable-render.js?v=20261007_guardian2"></script>
 <style id="lumina-member-welcome-fix">
 /* Strażnik 2026-10-11: powitanie członka było schowane pod tłem nagłówka (pusta przestrzeń nad karuzelą).
@@ -15965,7 +15964,7 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="/js/lumina-photo-nudge.js?v=20261011_1" defer></script>
     <script src="js/lumina-privacy.js?v=20261230_privacy3" defer></script>
     <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
-    <script src="/js/lumina-member-home.js?v=20261014_zbyszek_off" defer></script>
+    <script src="/js/lumina-member-home.js?v=20261231_bez_dubla_kafelkow_2154" defer></script>
 <script src="/js/lumina-support-project.js?v=20261231_wspieraj_premium2" defer></script>
 <script>
 /* Strażnik 2026-10-11: przycisk „Wspieraj” na górnej belce otwiera pełne okno wsparcia (BLIK, Revolut, Patronite, przelew) */
@@ -16481,66 +16480,6 @@ document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
 </script>
-<style id="cc-hero-rotacja-1715">
-/* LUMINA hero rotacja 31.12.2026 17:15/17:17 — siedem unikalnych grafik Czarka
-   przenika się w pętli; istniejąca grafika zostaje jako pierwsza, bez dubli. */
-html body .hero-bg img.cc-hero-rot-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:76% 12%!important;opacity:0;transition:opacity 1.6s ease-in-out;pointer-events:none}
-html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1}
-@media(max-width:700px){html body .hero-bg img.cc-hero-rot-img{top:auto!important;height:68%!important;object-position:100% 8%!important}}
-@media(prefers-reduced-motion:reduce){html body .hero-bg img.cc-hero-rot-img{transition:none!important}}
-</style>
-<script id="cc-hero-rotacja-1715-js">
-(function(){
-  var SRC=[
-    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
-    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
-    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
-    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
-    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
-    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
-    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
-  ];
-  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
-  function run(){
-    var base=document.getElementById('heroBgImg');
-    if(!base||base.dataset.ccHeroRotacja==='1')return;
-    base.dataset.ccHeroRotacja='1';
-    var bg=base.parentNode;
-    base.classList.add('cc-hero-rot-img','cc-hero-rot-on');
-    var layers=[base],loaded=[true],idx=0,timer=null;
-    SRC.slice(1).forEach(function(src,i){
-      var img=document.createElement('img');
-      img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
-      img.width=1920;img.height=1080;img.decoding='async';img.loading='lazy';
-      img.dataset.ccHeroSrc=src;
-      bg.appendChild(img);layers.push(img);loaded.push(false);
-    });
-    function preload(i){
-      if(loaded[i]||!layers[i].dataset.ccHeroSrc)return;
-      var probe=new Image();
-      probe.onload=function(){layers[i].src=layers[i].dataset.ccHeroSrc;loaded[i]=true;};
-      probe.src=layers[i].dataset.ccHeroSrc;
-    }
-    function preloadAll(){for(var i=1;i<SRC.length;i++)preload(i);}
-    preloadAll(); /* od razu, żeby rotacja była widoczna po 6 s */
-    function step(){
-      if(document.hidden||mq.matches)return;
-      var next=(idx+1)%SRC.length,guard=0;
-      while(!loaded[next]&&guard<SRC.length){preload(next);next=(next+1)%SRC.length;guard++;}
-      if(next===idx)return;
-      layers[idx].classList.remove('cc-hero-rot-on');
-      layers[next].classList.add('cc-hero-rot-on');
-      idx=next;
-    }
-    function start(){if(!timer&&!mq.matches)timer=setInterval(step,6000);}
-    function stop(){if(timer){clearInterval(timer);timer=null;}}
-    document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
-    if(mq.addEventListener)mq.addEventListener('change',function(){if(mq.matches)stop();else start();});
-    start();
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
-})();
-</script>
 
 <style id="cc-lumina-naprawa-1727">
 /* LUMINA naprawa 31.12.2026 17:27 — Czarek: hero para w całości po prawej,
@@ -16659,40 +16598,6 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-rot-on{opacity:1!important;z-inde
  html body .hero-bg img.cc-hero-rot-img{transition:none!important}
 }
 </style>
-<script id="cc-hero-rotacja-1843-js">
-(function(){
-  var SRC=[
-    'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
-    'assets/lumina-hero-rotacja-mloda-blond-1715.svg?v=20261231_1715',
-    'assets/lumina-hero-rotacja-mloda-szara-1717.svg?v=20261231_1717',
-    'assets/lumina-hero-rotacja-sredni-braz-1715.svg?v=20261231_1715',
-    'assets/lumina-hero-rotacja-sredni-blond-1717.svg?v=20261231_1717',
-    'assets/lumina-hero-rotacja-sredni-siwy-1715.svg?v=20261231_1715',
-    'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
-  ];
-  var base=document.getElementById('heroBgImg');
-  if(!base)return;
-  base.dataset.ccHeroRotacja='1';
-  var bg=base.parentNode,section=document.getElementById('heroHeader');
-  base.classList.add('cc-hero-rot-img','cc-hero-rot-on');
-  var layers=[base],idx=0;
-  SRC.slice(1).forEach(function(src){
-    var img=document.createElement('img');
-    img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
-    img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
-    img.src=src;
-    bg.appendChild(img);layers.push(img);
-  });
-  if(section)section.dataset.ccHeroIdx='0';
-  setInterval(function(){
-    var next=(idx+1)%SRC.length;
-    layers[idx].classList.remove('cc-hero-rot-on');
-    layers[next].classList.add('cc-hero-rot-on');
-    idx=next;
-    if(section)section.dataset.ccHeroIdx=String(idx);
-  },6000);
-})();
-</script>
 <style id="cc-hero-crossfade-1928">
 /* LUMINA 31.12.2026 19:28 — Czarek: karta Witaj na bannerze mniejsza;
    rotacja zdjęć ma się przenikać płynnie, bez przerywania i białej ściany.
@@ -16723,7 +16628,13 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade.cc-hero-v3-in{opacity:1!i
  html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade{transition:none!important}
 }
 </style>
-<script id="cc-hero-crossfade-1928-js">
+<script id="cc-hero-crossfade-2154-js">
+/* LUMINA 31.12.2026 21:54 — JEDNA rotacja hero (v4). Przyczyna białej ściany
+   i przeskoków: jednocześnie działały TRZY skrypty rotacji (v1 17:15, v2 18:43,
+   v3 19:28) walczące o te same warstwy i klasy, a lumina-auto-repair podmieniał
+   obrazy warstw. v1/v2 i auto-repair usunięte z tego pliku. Zasada v4: stara
+   grafika kryje w 100% pod spodem do końca przejścia, nowa (wczytana i
+   zdekodowana PRZED przejściem) rozjaśnia się na wierzchu 1,6 s co 6 s. */
 (function(){
   var SRC=[
     'assets/lumina-hero-czarka-1632.svg?v=20261231_1632',
@@ -16735,71 +16646,48 @@ html body .hero-bg img.cc-hero-rot-img.cc-hero-v3-fade.cc-hero-v3-in{opacity:1!i
     'assets/lumina-hero-rotacja-seniorzy-1715.svg?v=20261231_1715'
   ];
   var base=document.getElementById('heroBgImg');
-  if(!base||base.dataset.ccHeroV3==='1')return;
-  base.dataset.ccHeroV3='1';
+  if(!base||base.dataset.ccHeroV4==='1')return;
+  base.dataset.ccHeroV4='1';base.dataset.ccHeroRotacja='1';
   var bg=base.parentNode,section=document.getElementById('heroHeader');
   var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
-  /* Użyj warstw utworzonych przez v2; brakujące dołóż, duble usuń. */
-  var bySrc={},layers=[];
   Array.prototype.forEach.call(bg.querySelectorAll('img.cc-hero-rot-img'),function(img){
-    var key=(img.getAttribute('src')||'').split('?')[0];
-    if(bySrc[key]&&img!==base){img.remove();return;}
-    bySrc[key]=img;
+    if(img!==base)img.remove();
   });
-  SRC.forEach(function(src,i){
-    var key=src.split('?')[0],img=bySrc[key];
-    if(!img){
-      img=document.createElement('img');
-      img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
-      img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
-      img.src=src;bg.appendChild(img);
-    }
-    img.classList.remove('cc-hero-rot-on','cc-hero-v3-fade','cc-hero-v3-in','cc-hero-v3-base');
-    layers[i]=img;
+  base.className='cc-hero-rot-img cc-hero-v3-base';
+  var layers=[base],decoded=[true],idx=0,busy=false;
+  SRC.slice(1).forEach(function(src,i){
+    var img=document.createElement('img');
+    img.className='cc-hero-rot-img';img.alt='';img.setAttribute('aria-hidden','true');
+    img.width=1920;img.height=1080;img.decoding='async';img.loading='eager';
+    img.src=src;bg.appendChild(img);layers.push(img);decoded.push(false);
+    var done=function(){decoded[i+1]=true;};
+    var probe=new Image();
+    probe.onload=function(){ if(img.decode)img.decode().then(done).catch(done); else done(); };
+    probe.onerror=function(){decoded[i+1]=false;};
+    probe.src=src;
   });
-  var idx=0,decoded=[],busy=false;
-  layers[0].classList.add('cc-hero-v3-base');
   if(section)section.dataset.ccHeroIdx='0';
-  /* Wczytaj i zdekoduj wszystkie grafiki z wyprzedzeniem. */
-  layers.forEach(function(img,i){
-    decoded[i]=false;
-    function ok(){decoded[i]=true;}
-    if(img.complete&&img.naturalWidth>0){
-      if(img.decode)img.decode().then(ok).catch(ok);else ok();
-    }else{
-      img.addEventListener('load',function(){
-        if(img.decode)img.decode().then(ok).catch(ok);else ok();
-      },{once:true});
-      img.addEventListener('error',function(){decoded[i]=false;},{once:true});
-    }
-  });
   function schedule(ms){setTimeout(step,ms);}
   function step(){
-    if(busy){schedule(700);return;}
+    if(busy||document.hidden){schedule(700);return;}
     var next=(idx+1)%SRC.length;
-    /* Następna grafika musi być wczytana i zdekodowana PRZED przejściem;
-       inaczej czekamy, obecna zostaje w pełni widoczna — bez białej ściany. */
     if(!decoded[next]){schedule(700);return;}
     busy=true;
     var cur=layers[idx],nxt=layers[next];
-    if(mq.matches){
-      nxt.classList.add('cc-hero-v3-base');
-      cur.classList.remove('cc-hero-v3-base');
-      idx=next;busy=false;
-      if(section)section.dataset.ccHeroIdx=String(idx);
-      schedule(6000);return;
-    }
-    nxt.classList.add('cc-hero-v3-fade');
-    void nxt.offsetWidth; /* reflow: start przejścia od opacity 0 */
-    nxt.classList.add('cc-hero-v3-in');
-    setTimeout(function(){
+    function finish(){
       nxt.classList.remove('cc-hero-v3-fade','cc-hero-v3-in');
       nxt.classList.add('cc-hero-v3-base');
       cur.classList.remove('cc-hero-v3-base');
       idx=next;busy=false;
       if(section)section.dataset.ccHeroIdx=String(idx);
       schedule(6000);
-    },1650);
+    }
+    if(mq.matches){finish();return;}
+    nxt.classList.add('cc-hero-v3-fade');
+    requestAnimationFrame(function(){requestAnimationFrame(function(){
+      nxt.classList.add('cc-hero-v3-in');
+      setTimeout(finish,1700);
+    });});
   }
   schedule(6000);
 })();
