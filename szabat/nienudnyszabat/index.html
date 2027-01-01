@@ -12,8 +12,8 @@
 <meta property="og:title" content="#nieNUDNYszabat — 52 inspiracje i generator | Christian Culture">
 <meta property="og:description" content="6 dni dla obowiązków. 1 dzień dla wieczności. Wybierz odbiorcę, miejsce i czas, a generator dobierze konkretny pomysł z fragmentem Biblii.">
 <meta property="og:url" content="https://polskieradio.cc/szabat/nienudnyszabat/">
-<meta property="og:image" content="https://polskieradio.cc/images/logo-christian-culture-czarka.svg">
-<link rel="icon" href="/images/logo-christian-culture-czarka.svg" type="image/svg+xml">
+<meta property="og:image" content="https://polskieradio.cc/szabat/nienudnyszabat/assets/nienudnyszabat-hero-16x9.webp">
+<link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
 <script>
 try{if(localStorage.getItem("cc-szabat-motyw")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}
 </script>
@@ -48,7 +48,17 @@ main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
 .subnav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linia);text-decoration:none;font-weight:750;font-size:.9rem;transition:all .15s ease}
 .subnav a:hover{border-color:var(--pomarancz);color:var(--pomarancz)}
 .subnav a[aria-current="page"]{background:var(--pomarancz);border-color:var(--pomarancz);color:var(--czern)}
-.hero{text-align:center;padding:34px 8px 34px;border-bottom:1px solid var(--linia)}
+.hero{text-align:center;padding:30px 8px 34px;border-bottom:1px solid var(--linia)}
+.hero-banner{width:100%;background:#ffffff;border-bottom:2px solid var(--pomarancz);display:flex;justify-content:center;align-items:center;overflow:hidden}
+.hero-banner img{width:100%;max-width:1920px;height:auto;aspect-ratio:16/9;object-fit:contain;display:block;max-height:78vh}
+.brand-pair{display:flex;align-items:center;gap:8px}
+.brand-pair img.nn-logo{width:42px;height:42px;border-radius:50%;object-fit:contain;display:block}
+.share-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:stretch}
+.share-card{background:var(--karta);border:1.5px solid var(--linia);border-radius:24px;padding:24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.share-img-wrap{background:#ffffff;border-radius:20px;padding:16px;border:1px solid rgba(10,10,10,.08);display:inline-flex;align-items:center;justify-content:center}
+.share-img-wrap img{width:220px;height:220px;object-fit:contain;display:block}
+.share-img-wrap.round{border-radius:50%;padding:8px}
+.share-img-wrap.round img{border-radius:50%}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--pomarancz);color:var(--pomarancz);border-radius:999px;padding:7px 16px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
 h1{font-size:clamp(2.2rem,7.2vw,4.6rem);line-height:1.04;letter-spacing:-.03em;margin:18px 0 12px}
 h1 span{color:var(--pomarancz)}
@@ -102,7 +112,10 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
 <header>
   <div class="bar">
     <a class="brand" href="/szabat">
-      <img src="/images/logo-christian-culture-czarka.svg" alt="Logo Christian Culture" width="42" height="42">
+      <span class="brand-pair">
+        <img src="/images/logo-christian-culture-czarka.svg" alt="Logo Christian Culture" width="42" height="42">
+        <img class="nn-logo" src="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" alt="Logo #nieNUDNYszabat" width="42" height="42">
+      </span>
       <span>SZABAT<small>#nieNUDNYszabat · Christian Culture</small></span>
     </a>
     <div class="top-actions">
@@ -110,6 +123,13 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     </div>
   </div>
 </header>
+
+<div class="hero-banner" role="img" aria-label="Christian Culture przedstawia: #nieNUDNY SZABAT!">
+  <picture>
+    <source srcset="/szabat/nienudnyszabat/assets/nienudnyszabat-hero-16x9.webp" type="image/webp">
+    <img src="/szabat/nienudnyszabat/assets/nienudnyszabat-hero-16x9.png" alt="Christian Culture przedstawia: #nieNUDNY SZABAT!" width="2000" height="1125" fetchpriority="high">
+  </picture>
+</div>
 
 <main id="tresc">
   <nav class="subnav" aria-label="Wersje portalu szabatowego">
@@ -122,12 +142,13 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
 
   <section class="hero" style="border-top:none">
     <p class="eyebrow">6 dni dla obowiązków · 1 dzień dla wieczności</p>
-    <h1><span>#nieNUDNY</span>szabat</h1>
-    <p class="lead">Nie dzień zakazów. Dzień wyjątkowych możliwości. 24 godziny bliżej Boga i&nbsp;drugiego człowieka.</p>
+    <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">#nieNUDNYszabat — 52 inspiracje i generator szabatowy</h1>
+    <p class="lead" style="margin-top:14px">Nie dzień zakazów. Dzień wyjątkowych możliwości. 24 godziny bliżej Boga i&nbsp;drugiego człowieka.</p>
     <p class="tagline">Odkrywaj. <span>Odpoczywaj.</span> Twórz. <span>Kochaj.</span> Spędzaj czas z&nbsp;Bogiem.</p>
     <div class="actions" style="justify-content:center;margin-top:20px">
       <a class="btn btn-fill" href="#generator">Co robić w ten szabat?</a>
       <a class="btn btn-out" href="#lista52">52 inspiracje na cały rok</a>
+      <a class="btn btn-out" href="#udostepnij">Kod QR i logo</a>
     </div>
   </section>
 
@@ -217,6 +238,29 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       <div class="quote-card">Bóg nie stworzył szabatu, żebyś się nudził.</div>
       <div class="quote-card">Zamiast kolejnego weekendu — spotkanie z&nbsp;Wiecznością.</div>
       <div class="quote-card">Szabat. Najpiękniejsza przerwa tygodnia.</div>
+    </div>
+  </section>
+
+  <section id="udostepnij">
+    <h2>Udostępnij i&nbsp;zeskanuj: <span>kod QR i&nbsp;logo</span></h2>
+    <p class="sec-lead">Zabierz <strong>#nieNUDNYszabat</strong> do zboru, rodziny, szkoły albo na plakat. Pliki do pobrania w&nbsp;pełnej jakości PNG:</p>
+    <div class="share-grid">
+      <article class="share-card">
+        <div class="share-img-wrap">
+          <img src="/szabat/nienudnyszabat/assets/nienudnyszabat-qr.webp" alt="Kod QR kampanii #nieNUDNYszabat" width="220" height="220" loading="lazy">
+        </div>
+        <h3>Kod QR #nieNUDNYszabat</h3>
+        <p>Zeskanuj telefonem lub wydrukuj na zaproszeniu i&nbsp;ogłoszeniach.</p>
+        <a class="btn btn-fill" href="/szabat/nienudnyszabat/assets/nienudnyszabat-qr.png" download="nieNUDNYszabat-QR.png">Pobierz kod QR (PNG)</a>
+      </article>
+      <article class="share-card">
+        <div class="share-img-wrap round">
+          <img src="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" alt="Okrągłe logo #nieNUDNYszabat" width="220" height="220" loading="lazy">
+        </div>
+        <h3>Logo #nieNUDNYszabat</h3>
+        <p>Oficjalny znak kampanii w&nbsp;pełnej rozdzielczości 2000×2000 px.</p>
+        <a class="btn btn-out" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.png" download="nieNUDNYszabat-logo.png">Pobierz logo (PNG)</a>
+      </article>
     </div>
   </section>
 </main>
