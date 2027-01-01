@@ -64,6 +64,7 @@ main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
 .poster-preview-wrap{background:#0a0a0a;border:2px solid var(--pomarancz);border-radius:22px;padding:12px;display:flex;justify-content:center;align-items:center}
 .poster-stage{position:relative;width:100%;max-width:420px;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#0a0a0a}
 #posterCanvas{width:100%;height:100%;display:block;border-radius:12px;background:#0a0a0a;touch-action:none;cursor:grab}
+#posterUserPreview{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:1;display:none;transform-origin:center center}
 #posterTplFallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;z-index:2;transition:opacity .15s ease}
 #posterTplFallback.hidden{opacity:0}
 #posterCanvas.dragging{cursor:grabbing}
@@ -120,6 +121,7 @@ h2 span{color:var(--pomarancz)}
 .verse-banner{background:var(--czern);color:var(--biel);border-radius:24px;padding:24px;margin-top:16px}
 .verse-banner blockquote{font-size:clamp(1.06rem,2.3vw,1.32rem);font-weight:650;line-height:1.5}
 .verse-banner cite{display:block;margin-top:8px;font-style:normal;color:var(--pomarancz);font-weight:800;font-size:.92rem}
+body>script{display:none!important}
 footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--tekst-slaby);font-size:.9rem;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -271,6 +273,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       <div class="poster-preview-wrap">
         <div class="poster-stage">
           <canvas id="posterCanvas" width="1500" height="2000" aria-label="Podgląd plakatu #nieNUDNYszabat"></canvas>
+          <img id="posterUserPreview" alt="" aria-hidden="true">
           <img id="posterTplFallback" src="/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp" alt="Szablon plakatu #nieNUDNYszabat" width="1500" height="2000">
         </div>
       </div>
@@ -476,6 +479,8 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
 
   const W = 1500, H = 2000;
   const tplFallbackEl = document.getElementById('posterTplFallback');
+  const userPreviewEl = document.getElementById('posterUserPreview');
+  let userPreviewUrl = '';
   let tplImg = new Image();
   let tplReady = false;
   let userImg = null;
@@ -497,9 +502,19 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     }
     if (tplReady) {
       ctx.drawImage(tplImg, 0, 0, W, H);
-      if (tplFallbackEl) tplFallbackEl.classList.add('hidden');
     }
     ctx.restore();
+    // Podgląd w czasie rzeczywistym: osobna warstwa zdjęcia pod przezroczystym
+    // szablonem, synchronizowana z suwakami i przeciąganiem przy każdym rysowaniu.
+    if (userPreviewEl) {
+      if (userImg && userPreviewUrl) {
+        userPreviewEl.style.display = 'block';
+        userPreviewEl.style.transform =
+          `translate(${Number(xEl.value) / W * 100}%, ${Number(yEl.value) / H * 100}%) scale(${Number(zoomEl.value) / 100})`;
+      } else {
+        userPreviewEl.style.display = 'none';
+      }
+    }
   }
 
   tplImg.onload = () => { tplReady = true; drawPoster(); };
@@ -514,24 +529,56 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   if (tplImg.complete && tplImg.naturalWidth > 0) { tplReady = true; }
   drawPoster();
 
-  fileEl.addEventListener('change', (e) => {
-    const file = e.target.files && e.target.files[0];
+  let posterLoadSeq = 0;
+  async function loadPosterFile(file) {
     if (!file) return;
-    const reader = new FileReader();
-    reader.onload = (ev) => {
-      const img = new Image();
-      img.onload = () => {
-        userImg = img;
-        zoomEl.value = '100'; zoomValEl.textContent = '100%';
-        xEl.value = '0'; yEl.value = '0';
-        drawPoster();
-        statusEl.textContent = `Dodano zdjęcie (${img.width}×${img.height} px). Przeciągnij na podglądzie lub użyj suwaków, aby idealnie wykadrować.`;
-      };
-      img.onerror = () => { statusEl.textContent = 'Nie udało się odczytać wybranego pliku obrazu.'; };
-      img.src = ev.target.result;
-    };
-    reader.readAsDataURL(file);
-  });
+    const seq = ++posterLoadSeq;
+    statusEl.textContent = 'Wczytuję zdjęcie do podglądu…';
+    const url = URL.createObjectURL(file);
+    try {
+      // Najpierw warstwa podglądu — zdjęcie widać od razu pod szablonem.
+      if (userPreviewEl) {
+        await new Promise((resolve, reject) => {
+          userPreviewEl.onload = resolve;
+          userPreviewEl.onerror = reject;
+          userPreviewEl.src = url;
+        });
+        if (userPreviewEl.decode) { try { await userPreviewEl.decode(); } catch (e) {} }
+      }
+      if (seq !== posterLoadSeq) { URL.revokeObjectURL(url); return; }
+      // Potem kopia do canvasu (eksport), pomniejszona, by duże zdjęcia
+      // z telefonu nie blokowały rysowania podglądu ani eksportu.
+      let bmp = null;
+      if (window.createImageBitmap) {
+        try { bmp = await createImageBitmap(file, { resizeWidth: 2000, resizeQuality: 'high' }); }
+        catch (e) { try { bmp = await createImageBitmap(file); } catch (e2) {} }
+      }
+      if (seq !== posterLoadSeq) { URL.revokeObjectURL(url); return; }
+      if (bmp) {
+        userImg = bmp;
+      } else {
+        userImg = await new Promise((resolve, reject) => {
+          const img = new Image();
+          img.onload = () => resolve(img);
+          img.onerror = reject;
+          img.src = url;
+        });
+      }
+      if (seq !== posterLoadSeq) { URL.revokeObjectURL(url); return; }
+      if (userPreviewUrl) URL.revokeObjectURL(userPreviewUrl);
+      userPreviewUrl = url;
+      zoomEl.value = '100'; zoomValEl.textContent = '100%';
+      xEl.value = '0'; yEl.value = '0';
+      drawPoster();
+      requestAnimationFrame(drawPoster);
+      statusEl.textContent = `Dodano zdjęcie (${userImg.width}×${userImg.height} px) — widać je na podglądzie pod szablonem. Przeciągnij na podglądzie lub użyj suwaków, aby idealnie wykadrować.`;
+    } catch (err) {
+      URL.revokeObjectURL(url);
+      statusEl.textContent = 'Nie udało się odczytać wybranego pliku obrazu. Wybierz zdjęcie JPG, PNG albo WEBP.';
+    }
+  }
+  fileEl.addEventListener('change', (e) => loadPosterFile(e.target.files && e.target.files[0]));
+  fileEl.addEventListener('input', (e) => loadPosterFile(e.target.files && e.target.files[0]));
 
   zoomEl.addEventListener('input', () => { zoomValEl.textContent = zoomEl.value + '%'; drawPoster(); });
   xEl.addEventListener('input', drawPoster);
@@ -547,6 +594,9 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
 
   document.getElementById('resetPosterBtn').addEventListener('click', () => {
     userImg = null; fileEl.value = '';
+    posterLoadSeq++;
+    if (userPreviewUrl) { URL.revokeObjectURL(userPreviewUrl); userPreviewUrl = ''; }
+    if (userPreviewEl) { userPreviewEl.removeAttribute('src'); userPreviewEl.style.display = 'none'; }
     zoomEl.value = '100'; zoomValEl.textContent = '100%';
     xEl.value = '0'; yEl.value = '0';
     drawPoster();
@@ -643,6 +693,24 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     win.document.write(`<!DOCTYPE html><html lang="pl"><head><title>Druk — #nieNUDNYszabat</title><style>@page{size:A4 portrait;margin:0}body{margin:0;display:flex;justify-content:center;align-items:center;min-height:100vh;background:#fff}img{width:100vw;height:auto;max-height:100vh;object-fit:contain;display:block}</style></head><body><img src="${dataUrl}" alt="Plakat #nieNUDNYszabat" onload="window.print()"></body></html>`);
     win.document.close();
   });
+})();
+</script>
+<script>
+// Strażnik stopki: usuwa obce węzły tekstowe dokładane pod stopką przez warstwy zewnętrzne.
+(function(){
+  function clean(){
+    var f=document.querySelector('footer'); if(!f) return;
+    var n=f.nextSibling;
+    while(n){ var next=n.nextSibling;
+      if(n.nodeType===3 && n.textContent.trim()) n.remove();
+      n=next;
+    }
+    Array.prototype.forEach.call(document.body.childNodes,function(node){
+      if(node.nodeType===3 && node.textContent.trim()) node.remove();
+    });
+  }
+  clean();
+  if(window.MutationObserver){ new MutationObserver(clean).observe(document.body,{childList:true}); }
 })();
 </script>
 </body>
