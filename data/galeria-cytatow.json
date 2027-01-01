@@ -1,0 +1,1385 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "stage": "Etap 1",
+    "updatedAt": "2027-01-01",
+    "url": "https://polskieradio.cc/galeria-cytatow",
+    "tagline": "Jedno Słowo. Tysiące form. Niezliczone możliwości dotarcia do serca.",
+    "licenseDefault": "Bezpłatne wykorzystanie osobiste i ewangelizacyjne z podaniem źródła: Christian Culture (polskieradio.cc/galeria-cytatow).",
+    "potentialCombinations": {
+      "quotesTarget": 1000,
+      "styles": 150,
+      "formats": 7,
+      "note": "Potencjał docelowy — produkcja etapami (ZERO COST)."
+    }
+  },
+  "categories": [
+    {
+      "id": "fotograficzne",
+      "name": "Fotograficzne",
+      "count": 10
+    },
+    {
+      "id": "uliczne-mlodziezowe",
+      "name": "Uliczne i młodzieżowe",
+      "count": 10
+    },
+    {
+      "id": "kreskowkowe-komiksowe",
+      "name": "Kreskówkowe i komiksowe",
+      "count": 10
+    },
+    {
+      "id": "malarskie",
+      "name": "Malarskie",
+      "count": 10
+    },
+    {
+      "id": "rysunkowe",
+      "name": "Rysunkowe",
+      "count": 10
+    },
+    {
+      "id": "typograficzne",
+      "name": "Typograficzne",
+      "count": 10
+    },
+    {
+      "id": "historyczne-retro",
+      "name": "Historyczne i retro",
+      "count": 10
+    },
+    {
+      "id": "nowoczesne-designerskie",
+      "name": "Nowoczesne i designerskie",
+      "count": 10
+    },
+    {
+      "id": "futurystyczne-technologiczne",
+      "name": "Futurystyczne i technologiczne",
+      "count": 10
+    },
+    {
+      "id": "filmowe",
+      "name": "Filmowe",
+      "count": 10
+    },
+    {
+      "id": "dzieciece-rodzinne",
+      "name": "Dziecięce i rodzinne",
+      "count": 10
+    },
+    {
+      "id": "naturalne-organiczne",
+      "name": "Naturalne i organiczne",
+      "count": 10
+    },
+    {
+      "id": "eleganckie-premium",
+      "name": "Eleganckie i premium",
+      "count": 10
+    },
+    {
+      "id": "artystyczne-eksperymentalne",
+      "name": "Artystyczne i eksperymentalne",
+      "count": 10
+    },
+    {
+      "id": "przestrzenne-materialowe",
+      "name": "Przestrzenne i materiałowe",
+      "count": 10
+    }
+  ],
+  "styles": [
+    {
+      "id": 1,
+      "code": "S001",
+      "name": "Fotografia czarno-biała",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 2,
+      "code": "S002",
+      "name": "Fotografia portretowa",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 3,
+      "code": "S003",
+      "name": "Fotografia reportażowa",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 4,
+      "code": "S004",
+      "name": "Fotografia uliczna",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 5,
+      "code": "S005",
+      "name": "Fotografia analogowa",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 6,
+      "code": "S006",
+      "name": "Fotografia filmowa",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 7,
+      "code": "S007",
+      "name": "Fotografia makro",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 8,
+      "code": "S008",
+      "name": "Fotografia krajobrazowa",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 9,
+      "code": "S009",
+      "name": "Fotografia lotnicza",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 10,
+      "code": "S010",
+      "name": "Fotografia minimalistyczna",
+      "categoryId": "fotograficzne",
+      "categoryName": "Fotograficzne"
+    },
+    {
+      "id": 11,
+      "code": "S011",
+      "name": "Graffiti klasyczne",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 12,
+      "code": "S012",
+      "name": "Graffiti 3D",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 13,
+      "code": "S013",
+      "name": "Street Art",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 14,
+      "code": "S014",
+      "name": "Banksy – estetyka szablonowa",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 15,
+      "code": "S015",
+      "name": "Hip-hop",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 16,
+      "code": "S016",
+      "name": "Skate Art",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 17,
+      "code": "S017",
+      "name": "Sticker Art – naklejki",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 18,
+      "code": "S018",
+      "name": "Murale miejskie",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 19,
+      "code": "S019",
+      "name": "Urban Grunge",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 20,
+      "code": "S020",
+      "name": "Typografia uliczna",
+      "categoryId": "uliczne-mlodziezowe",
+      "categoryName": "Uliczne i młodzieżowe"
+    },
+    {
+      "id": 21,
+      "code": "S021",
+      "name": "Klasyczna kreskówka",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 22,
+      "code": "S022",
+      "name": "Kreskówka 3D",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 23,
+      "code": "S023",
+      "name": "Komiks amerykański",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 24,
+      "code": "S024",
+      "name": "Komiks europejski",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 25,
+      "code": "S025",
+      "name": "Manga",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 26,
+      "code": "S026",
+      "name": "Anime",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 27,
+      "code": "S027",
+      "name": "Chibi",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 28,
+      "code": "S028",
+      "name": "Kawaii",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 29,
+      "code": "S029",
+      "name": "Powieść graficzna",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 30,
+      "code": "S030",
+      "name": "Komiks humorystyczny",
+      "categoryId": "kreskowkowe-komiksowe",
+      "categoryName": "Kreskówkowe i komiksowe"
+    },
+    {
+      "id": 31,
+      "code": "S031",
+      "name": "Malarstwo olejne",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 32,
+      "code": "S032",
+      "name": "Akwarela",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 33,
+      "code": "S033",
+      "name": "Malarstwo akrylowe",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 34,
+      "code": "S034",
+      "name": "Gwasz",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 35,
+      "code": "S035",
+      "name": "Impresjonizm",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 36,
+      "code": "S036",
+      "name": "Ekspresjonizm",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 37,
+      "code": "S037",
+      "name": "Surrealizm",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 38,
+      "code": "S038",
+      "name": "Kubizm",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 39,
+      "code": "S039",
+      "name": "Realizm",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 40,
+      "code": "S040",
+      "name": "Hiperrealizm",
+      "categoryId": "malarskie",
+      "categoryName": "Malarskie"
+    },
+    {
+      "id": 41,
+      "code": "S041",
+      "name": "Szkic ołówkiem",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 42,
+      "code": "S042",
+      "name": "Rysunek węglem",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 43,
+      "code": "S043",
+      "name": "Rysunek tuszem",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 44,
+      "code": "S044",
+      "name": "Rysunek kredą",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 45,
+      "code": "S045",
+      "name": "Rysunek kredkami",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 46,
+      "code": "S046",
+      "name": "Rysunek pastelami",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 47,
+      "code": "S047",
+      "name": "Rysunek długopisem",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 48,
+      "code": "S048",
+      "name": "Line Art – sztuka jednej linii",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 49,
+      "code": "S049",
+      "name": "Doodle Art",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 50,
+      "code": "S050",
+      "name": "Rysunek techniczny",
+      "categoryId": "rysunkowe",
+      "categoryName": "Rysunkowe"
+    },
+    {
+      "id": 51,
+      "code": "S051",
+      "name": "Elegancka kaligrafia",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 52,
+      "code": "S052",
+      "name": "Nowoczesny lettering",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 53,
+      "code": "S053",
+      "name": "Typografia minimalistyczna",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 54,
+      "code": "S054",
+      "name": "Typografia przestrzenna 3D",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 55,
+      "code": "S055",
+      "name": "Typografia neonowa",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 56,
+      "code": "S056",
+      "name": "Typografia kinetyczna",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 57,
+      "code": "S057",
+      "name": "Typografia gotycka",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 58,
+      "code": "S058",
+      "name": "Pismo odręczne",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 59,
+      "code": "S059",
+      "name": "Typografia gazetowa",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 60,
+      "code": "S060",
+      "name": "Typografia monumentalna",
+      "categoryId": "typograficzne",
+      "categoryName": "Typograficzne"
+    },
+    {
+      "id": 61,
+      "code": "S061",
+      "name": "Starożytny pergamin",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 62,
+      "code": "S062",
+      "name": "Papirus",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 63,
+      "code": "S063",
+      "name": "Średniowieczna iluminacja",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 64,
+      "code": "S064",
+      "name": "Renesans",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 65,
+      "code": "S065",
+      "name": "Barok",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 66,
+      "code": "S066",
+      "name": "Art Nouveau – secesja",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 67,
+      "code": "S067",
+      "name": "Art Deco",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 68,
+      "code": "S068",
+      "name": "Plakat lat pięćdziesiątych",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 69,
+      "code": "S069",
+      "name": "Retro lat osiemdziesiątych",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 70,
+      "code": "S070",
+      "name": "Nostalgia lat dziewięćdziesiątych",
+      "categoryId": "historyczne-retro",
+      "categoryName": "Historyczne i retro"
+    },
+    {
+      "id": 71,
+      "code": "S071",
+      "name": "Minimalizm",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 72,
+      "code": "S072",
+      "name": "Maksymalizm",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 73,
+      "code": "S073",
+      "name": "Flat Design",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 74,
+      "code": "S074",
+      "name": "Material Design",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 75,
+      "code": "S075",
+      "name": "Glassmorphism – efekt szkła",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 76,
+      "code": "S076",
+      "name": "Neumorphism – miękka przestrzenność",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 77,
+      "code": "S077",
+      "name": "Brutalizm graficzny",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 78,
+      "code": "S078",
+      "name": "Bauhaus",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 79,
+      "code": "S079",
+      "name": "Styl szwajcarski",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 80,
+      "code": "S080",
+      "name": "Abstrakcja geometryczna",
+      "categoryId": "nowoczesne-designerskie",
+      "categoryName": "Nowoczesne i designerskie"
+    },
+    {
+      "id": 81,
+      "code": "S081",
+      "name": "Cyberpunk",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 82,
+      "code": "S082",
+      "name": "Solarpunk",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 83,
+      "code": "S083",
+      "name": "Steampunk",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 84,
+      "code": "S084",
+      "name": "Retrofuturyzm",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 85,
+      "code": "S085",
+      "name": "Science fiction",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 86,
+      "code": "S086",
+      "name": "Hologram",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 87,
+      "code": "S087",
+      "name": "Glitch Art",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 88,
+      "code": "S088",
+      "name": "Pixel Art",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 89,
+      "code": "S089",
+      "name": "Low Poly",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 90,
+      "code": "S090",
+      "name": "Cyfrowa rzeczywistość",
+      "categoryId": "futurystyczne-technologiczne",
+      "categoryName": "Futurystyczne i technologiczne"
+    },
+    {
+      "id": 91,
+      "code": "S091",
+      "name": "Plakat kinowy",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 92,
+      "code": "S092",
+      "name": "Film noir",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 93,
+      "code": "S093",
+      "name": "Hollywoodzki styl epicki",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 94,
+      "code": "S094",
+      "name": "Film przygodowy",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 95,
+      "code": "S095",
+      "name": "Film historyczny",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 96,
+      "code": "S096",
+      "name": "Western",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 97,
+      "code": "S097",
+      "name": "Film romantyczny",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 98,
+      "code": "S098",
+      "name": "Film dokumentalny",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 99,
+      "code": "S099",
+      "name": "Film fantasy",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 100,
+      "code": "S100",
+      "name": "Film psychologiczny",
+      "categoryId": "filmowe",
+      "categoryName": "Filmowe"
+    },
+    {
+      "id": 101,
+      "code": "S101",
+      "name": "Ilustracja książeczki dziecięcej",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 102,
+      "code": "S102",
+      "name": "Plastelinowa animacja",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 103,
+      "code": "S103",
+      "name": "Papierowe wycinanki",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 104,
+      "code": "S104",
+      "name": "Origami",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 105,
+      "code": "S105",
+      "name": "Pluszowe postacie",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 106,
+      "code": "S106",
+      "name": "Teatrzyk kukiełkowy",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 107,
+      "code": "S107",
+      "name": "Świat klocków",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 108,
+      "code": "S108",
+      "name": "Dziecięcy rysunek kredkami",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 109,
+      "code": "S109",
+      "name": "Bajkowa kraina",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 110,
+      "code": "S110",
+      "name": "Kolorowanka biblijna",
+      "categoryId": "dzieciece-rodzinne",
+      "categoryName": "Dziecięce i rodzinne"
+    },
+    {
+      "id": 111,
+      "code": "S111",
+      "name": "Botaniczny",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 112,
+      "code": "S112",
+      "name": "Kwiatowy",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 113,
+      "code": "S113",
+      "name": "Leśny",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 114,
+      "code": "S114",
+      "name": "Górski",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 115,
+      "code": "S115",
+      "name": "Oceaniczny",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 116,
+      "code": "S116",
+      "name": "Pustynny",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 117,
+      "code": "S117",
+      "name": "Kosmiczny",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 118,
+      "code": "S118",
+      "name": "Rustykalny",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 119,
+      "code": "S119",
+      "name": "Skandynawski",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 120,
+      "code": "S120",
+      "name": "Wabi-sabi – piękno niedoskonałości",
+      "categoryId": "naturalne-organiczne",
+      "categoryName": "Naturalne i organiczne"
+    },
+    {
+      "id": 121,
+      "code": "S121",
+      "name": "Czerń i złoto",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 122,
+      "code": "S122",
+      "name": "Biel i złoto",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 123,
+      "code": "S123",
+      "name": "Marmur",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 124,
+      "code": "S124",
+      "name": "Złote tłoczenia",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 125,
+      "code": "S125",
+      "name": "Grawerunek",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 126,
+      "code": "S126",
+      "name": "Jubilerski",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 127,
+      "code": "S127",
+      "name": "Aksamitny",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 128,
+      "code": "S128",
+      "name": "Elegancki styl magazynowy",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 129,
+      "code": "S129",
+      "name": "Monochromatyczny",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 130,
+      "code": "S130",
+      "name": "Luksusowy styl editorial",
+      "categoryId": "eleganckie-premium",
+      "categoryName": "Eleganckie i premium"
+    },
+    {
+      "id": 131,
+      "code": "S131",
+      "name": "Kolaż",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 132,
+      "code": "S132",
+      "name": "Pop Art",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 133,
+      "code": "S133",
+      "name": "Mozaika",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 134,
+      "code": "S134",
+      "name": "Witraż",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 135,
+      "code": "S135",
+      "name": "Drzeworyt",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 136,
+      "code": "S136",
+      "name": "Linoryt",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 137,
+      "code": "S137",
+      "name": "Sitodruk",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 138,
+      "code": "S138",
+      "name": "Podwójna ekspozycja",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 139,
+      "code": "S139",
+      "name": "Sztuka fraktalna",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 140,
+      "code": "S140",
+      "name": "Mixed Media – techniki mieszane",
+      "categoryId": "artystyczne-eksperymentalne",
+      "categoryName": "Artystyczne i eksperymentalne"
+    },
+    {
+      "id": 141,
+      "code": "S141",
+      "name": "Rzeźba 3D",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 142,
+      "code": "S142",
+      "name": "Płaskorzeźba",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 143,
+      "code": "S143",
+      "name": "Kamienne inskrypcje",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 144,
+      "code": "S144",
+      "name": "Wypalanie w drewnie",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 145,
+      "code": "S145",
+      "name": "Haft artystyczny",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 146,
+      "code": "S146",
+      "name": "Grafika na płótnie",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 147,
+      "code": "S147",
+      "name": "Ceramiczna mozaika",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 148,
+      "code": "S148",
+      "name": "Metaloplastyka",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 149,
+      "code": "S149",
+      "name": "Sztuka piaskowa",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    },
+    {
+      "id": 150,
+      "code": "S150",
+      "name": "Warstwowa sztuka papierowa",
+      "categoryId": "przestrzenne-materialowe",
+      "categoryName": "Przestrzenne i materiałowe"
+    }
+  ],
+  "topics": [
+    "Jezus Chrystus",
+    "miłość",
+    "wiara",
+    "nadzieja",
+    "modlitwa",
+    "zaufanie Bogu",
+    "małżeństwo",
+    "rodzina",
+    "przyjaźń",
+    "przebaczenie",
+    "samotność",
+    "cierpienie",
+    "odwaga",
+    "wdzięczność",
+    "mądrość",
+    "zbawienie",
+    "życie wieczne",
+    "rozwój osobisty",
+    "motywacja",
+    "pokój",
+    "radość"
+  ],
+  "audiences": [
+    "najmłodsze dzieci",
+    "dzieci szkolne",
+    "nastolatkowie",
+    "młodzi dorośli",
+    "dorośli",
+    "seniorzy",
+    "kobiety",
+    "mężczyźni",
+    "małżeństwa",
+    "rodziny",
+    "single",
+    "osoby samotne"
+  ],
+  "sources": [
+    "Pismo Święte",
+    "myśli chrześcijańskie",
+    "cytaty znanych osób",
+    "autorskie cytaty Christian Culture"
+  ],
+  "formats": [
+    {
+      "id": "1:1",
+      "label": "1:1 (uniwersalny)"
+    },
+    {
+      "id": "9:16",
+      "label": "9:16 (Stories, Shorts, Reels)"
+    },
+    {
+      "id": "16:9",
+      "label": "16:9 (YouTube, TV)"
+    },
+    {
+      "id": "4:5",
+      "label": "4:5 (Instagram)"
+    },
+    {
+      "id": "A4",
+      "label": "A4 (druk)"
+    },
+    {
+      "id": "A3",
+      "label": "A3 (druk)"
+    },
+    {
+      "id": "A2",
+      "label": "A2 (druk)"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q-heb-10-24",
+      "text": "I uważajmy jedni na drugich, aby pobudzać do miłości i dobrych uczynków,",
+      "artworkTextNote": "Tekst na zatwierdzonej grafice wzorcowej (1:1): „Myślmy o sobie nawzajem, jak pobudzać się do miłości i dobrych uczynków.”",
+      "reference": "List do Hebrajczyków 10,24",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "miłość",
+        "przyjaźń",
+        "rodzina",
+        "motywacja",
+        "wiara"
+      ],
+      "audiences": [
+        "dorośli",
+        "młodzi dorośli",
+        "seniorzy",
+        "kobiety",
+        "mężczyźni",
+        "małżeństwa",
+        "rodziny"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "q-jos-1-9",
+      "text": "Czy nie nakazałem ci: Bądź silny i mężny; nie lękaj się i nie trwóż się, gdyż PAN, twój Bóg, jest z tobą wszędzie, dokąd pójdziesz.",
+      "reference": "Księga Jozuego 1,9",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "odwaga",
+        "zaufanie Bogu",
+        "wiara",
+        "nadzieja",
+        "motywacja"
+      ],
+      "audiences": [
+        "nastolatkowie",
+        "młodzi dorośli",
+        "dorośli",
+        "mężczyźni",
+        "kobiety",
+        "rodziny"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "q-php-4-6-7",
+      "text": "O nic się nie troszczcie, lecz we wszystkim w modlitwie i prośbie z dziękczynieniem wasze żądania niech będą oznajmiane Bogu; a pokój Boga, przewyższający wszelki umysł, będzie strzegł waszych serc i waszych myśli w Mesjaszu Jezusie.",
+      "reference": "List do Filipian 4,6–7",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "modlitwa",
+        "pokój",
+        "wdzięczność",
+        "zaufanie Bogu",
+        "Jezus Chrystus",
+        "cierpienie"
+      ],
+      "audiences": [
+        "dorośli",
+        "seniorzy",
+        "kobiety",
+        "mężczyźni",
+        "single",
+        "osoby samotne",
+        "małżeństwa"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "q-rom-8-28",
+      "text": "Wiemy zaś, że tym, którzy miłują Boga, wszystko współdziała ku dobremu — tym, którzy według postanowienia są powołani.",
+      "reference": "List do Rzymian 8,28",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "nadzieja",
+        "zaufanie Bogu",
+        "cierpienie",
+        "miłość",
+        "wiara"
+      ],
+      "audiences": [
+        "dorośli",
+        "seniorzy",
+        "młodzi dorośli",
+        "single",
+        "osoby samotne",
+        "rodziny"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "q-psa-23-1",
+      "text": "PAN jest moim Pasterzem — niczego mi nie zabraknie.",
+      "reference": "Psalm 23,1",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "pokój",
+        "zaufanie Bogu",
+        "nadzieja",
+        "samotność"
+      ],
+      "audiences": [
+        "najmłodsze dzieci",
+        "dzieci szkolne",
+        "dorośli",
+        "seniorzy",
+        "osoby samotne",
+        "rodziny"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "q-mat-11-28",
+      "text": "Przyjdźcie do Mnie wszyscy utrudzeni i obciążeni, a Ja dam wam odpoczynek.",
+      "reference": "Ewangelia Mateusza 11,28",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "Jezus Chrystus",
+        "pokój",
+        "cierpienie",
+        "samotność",
+        "nadzieja",
+        "miłość"
+      ],
+      "audiences": [
+        "dorośli",
+        "seniorzy",
+        "kobiety",
+        "mężczyźni",
+        "single",
+        "osoby samotne",
+        "małżeństwa"
+      ],
+      "status": "published"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-heb-10-24-s001-1x1",
+      "quoteId": "q-heb-10-24",
+      "styleId": 1,
+      "styleName": "Fotografia czarno-biała",
+      "categoryId": "fotograficzne",
+      "format": "1:1",
+      "file": "/images/galeria-cytatow/heb-10-24-fotografia-czarno-biala-1x1.jpg",
+      "alt": "Czarno-biała fotografia refleksji z cytatem List do Hebrajczyków 10,24 — Myślmy o sobie nawzajem, jak pobudzać się do miłości i dobrych uczynków. Christian Culture.",
+      "license": "Bezpłatne wykorzystanie osobiste i ewangelizacyjne (Christian Culture | polskieradio.cc/galeria-cytatow)",
+      "resolution": "1:1 (wersja wzorcowa, bez znaków wodnych poza oficjalnym logo CC)",
+      "status": "available",
+      "createdAt": "2027-01-01"
+    }
+  ]
+}
