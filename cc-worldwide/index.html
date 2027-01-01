@@ -206,7 +206,7 @@ footer a{color:var(--orange2);text-decoration:none}
         <h4>Building the Foundation</h4>
         <p style="margin-top:.8rem;color:#e8e0d6">We are founding the Christian Culture Foundation so that free biblical content, radio, education and technology can grow on a solid legal and financial base. Biblical and spiritual content remains free — support funds the infrastructure and the mission.</p>
         <div class="bar"><i id="fundBarFill"></i></div>
-        <p class="nums" id="fundNums">1,080 zł raised of 2,550 zł · 42% · 1,470 zł to go · until 31 December 2026</p>
+        <p class="nums" id="fundNums">1,180 zł raised of 2,550 zł · 46% · 1,370 zł to go · until 31 January 2027 (extended campaign)</p>
       </div>
       <a class="btn primary" href="https://polskieradio.cc/fundacja/">supportTO</a>
     </div>
@@ -264,7 +264,7 @@ footer a{color:var(--orange2);text-decoration:none}
     if(!d||typeof d.raisedPln!=='number'||typeof d.goalPln!=='number') return;
     var remaining=typeof d.remainingPln==='number'?d.remainingPln:Math.max(0,d.goalPln-d.raisedPln);
     var pct=typeof d.percentDisplay==='number'?d.percentDisplay:Math.round(d.raisedPln/d.goalPln*100);
-    nums.textContent=fmt(d.raisedPln)+' zł raised of '+fmt(d.goalPln)+' zł · '+pct+'% · '+fmt(remaining)+' zł to go · until 31 December 2026';
+    nums.textContent=fmt(d.raisedPln)+' zł raised of '+fmt(d.goalPln)+' zł · '+pct+'% · '+fmt(remaining)+' zł to go · until 31 January 2027 (extended campaign)';
     fill.style.width=Math.min(100,Math.max(0,pct))+'%';
   }
   fetch('https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka',{cache:'no-store'})
