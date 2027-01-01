@@ -191,8 +191,14 @@ function select(i, fromUser = false) {
   });
   document.querySelectorAll('.wzn-tile').forEach((b, n) => b.setAttribute('aria-current', String(n === i)));
   $('messagePanel').setAttribute('aria-labelledby', `tab-${day.runDate}`);
-  const isToday = day.runDate === todayWarsaw();
-  $('wznTodayKicker').textContent = isToday ? `Wiadomość na dziś · ${longDate(day.runDate)}` : `Wiadomość z dnia ${longDate(day.runDate)}`;
+  const todayStr = todayWarsaw();
+  const isToday = day.runDate === todayStr;
+  const isFuture = day.runDate > todayStr;
+  $('wznTodayKicker').textContent = isToday
+    ? `Wiadomość na dziś · ${longDate(day.runDate)}`
+    : isFuture
+      ? `Zapowiedź na dzień · ${longDate(day.runDate)}`
+      : `Wiadomość z dnia ${longDate(day.runDate)}`;
   $('msgTheme').textContent = themeShort(day.themeLabel);
   $('msgHook').textContent = stripEmoji(day.sections.hook);
   $('msgVerse').textContent = `„${day.verse.text}”`;

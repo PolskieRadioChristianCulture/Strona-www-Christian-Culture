@@ -109,7 +109,10 @@ export function validateComposedPublication({ composed, verse, config }) {
   });
 
   // 7. Zakaz przypisywania Jezusowi zmyślonych słów poza zweryfikowanym cytatem
-  const quotes = [...text.matchAll(/„([^”]+)”/g)].map(m => m[1]);
+  // Usuń dokładny zweryfikowany werset przed skanem cudzysłowów, aby zagnieżdżone cytaty „…” wewnątrz Pisma nie powodowały fałszywego alarmu.
+  const verseQuoted = verse?.text ? `„${verse.text}”` : '';
+  const textWithoutVerifiedVerse = verseQuoted ? text.replace(verseQuoted, '') : text;
+  const quotes = [...textWithoutVerifiedVerse.matchAll(/„([^”]+)”/g)].map(m => m[1]);
   const allowedQuotes = new Set([verse?.text || '', 'Amen']);
   const unexpectedQuotes = quotes.filter(q => !allowedQuotes.has(q));
   checks.push({

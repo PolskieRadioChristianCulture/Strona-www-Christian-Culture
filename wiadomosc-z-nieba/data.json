@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:23:24.396Z",
+  "generatedAt": "2027-01-01T08:45:05.956Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -976,6 +976,692 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 269 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 11,
+      "runDate": "2027-01-02",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-02",
+      "idempotencyKey": "wzn:2027-01-02:day:2",
+      "verse": {
+        "day": 2,
+        "reference": "Księga Przysłów 3,5–6",
+        "referencePl": "Księga Przysłów 3,5–6",
+        "text": "Ufaj PANU całym swoim sercem, a na swoim rozumie nie polegaj. Na wszystkich swoich drogach poznawaj Go, a On wyrówna twoje ścieżki.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "b1682f957e0245b26fc2824e4ff1ab051f99e1a43bc025a51ee8b4a304a94b8f"
+      },
+      "themeId": "trudne_decyzje",
+      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
+      "sections": {
+        "hook": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.",
+        "verseBlock": "📖 „Ufaj PANU całym swoim sercem, a na swoim rozumie nie polegaj. Na wszystkich swoich drogach poznawaj Go, a On wyrówna twoje ścieżki.”\nKsięga Przysłów 3,5–6 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.\n\n📖 „Ufaj PANU całym swoim sercem, a na swoim rozumie nie polegaj. Na wszystkich swoich drogach poznawaj Go, a On wyrówna twoje ścieżki.”\nKsięga Przysłów 3,5–6 — przekład Biblia Christian Culture (BCC).\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-02.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Przysłów 3,5–6"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 328 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 12,
+      "runDate": "2027-01-03",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-03",
+      "idempotencyKey": "wzn:2027-01-03:day:3",
+      "verse": {
+        "day": 3,
+        "reference": "Księga Izajasza 41,10",
+        "referencePl": "Księga Izajasza 41,10",
+        "text": "nie bój się, bo Ja jestem z tobą; nie lękaj się, bo Ja jestem twoim Bogiem; umocniłem cię i pomogłem ci, i podtrzymałem cię prawicą Mojej sprawiedliwości.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "ad6260565a1e5d976928edeab954016196e2050a3f1a5db9d3fea3e8407f0904"
+      },
+      "themeId": "strach",
+      "themeLabel": "Strach — odwaga i Boża obecność",
+      "sections": {
+        "hook": "💬 Może właśnie tych słów potrzebujesz przed trudną rozmową lub decyzją.",
+        "verseBlock": "📖 „nie bój się, bo Ja jestem z tobą; nie lękaj się, bo Ja jestem twoim Bogiem; umocniłem cię i pomogłem ci, i podtrzymałem cię prawicą Mojej sprawiedliwości.”\nKsięga Izajasza 41,10 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Odwaga w rozumieniu Pisma Świętego nie oznacza braku emocji, ale świadome oparcie się na Bogu pośród niepewności. W Chrystusie mamy pewność, że nawet trudne ścieżki nie są poza zasięgiem Jego opieki. Zrób dzisiejszy krok spokojnie, nie oddając steru swojego serca lękowi.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed trudną rozmową lub decyzją.\n\n📖 „nie bój się, bo Ja jestem z tobą; nie lękaj się, bo Ja jestem twoim Bogiem; umocniłem cię i pomogłem ci, i podtrzymałem cię prawicą Mojej sprawiedliwości.”\nKsięga Izajasza 41,10 — przekład Biblia Christian Culture (BCC).\n\nOdwaga w rozumieniu Pisma Świętego nie oznacza braku emocji, ale świadome oparcie się na Bogu pośród niepewności. W Chrystusie mamy pewność, że nawet trudne ścieżki nie są poza zasięgiem Jego opieki. Zrób dzisiejszy krok spokojnie, nie oddając steru swojego serca lękowi.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-03.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Izajasza 41,10"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 271 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 13,
+      "runDate": "2027-01-04",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-04",
+      "idempotencyKey": "wzn:2027-01-04:day:4",
+      "verse": {
+        "day": 4,
+        "reference": "Ewangelia Mateusza 11,28",
+        "referencePl": "Ewangelia Mateusza 11,28",
+        "text": "Przyjdźcie do Mnie wszyscy utrudzeni i obciążeni, a Ja dam wam odpoczynek.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "abd6c0fa78f7ff5388370cdd6b3c66ff7452722550be3b94d088677ba0aa9494"
+      },
+      "themeId": "zmeczenie",
+      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
+      "sections": {
+        "hook": "☕ Zatrzymaj się na minutę — ten werset jest dla zmęczonego serca.",
+        "verseBlock": "📖 „Przyjdźcie do Mnie wszyscy utrudzeni i obciążeni, a Ja dam wam odpoczynek.”\nEwangelia Mateusza 11,28 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Zmęczenie nie zawsze bierze się tylko z pracy — często wynika z długiego noszenia trosk w ciszy. Przesłanie Ewangelii zaprasza, by nie udawać silniejszego, niż się jest, lecz przyjść z prawdziwym stanem serca do Chrystusa. Zrób dziś krótką przerwę i pozwól Bogu odnowić Twoje siły.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "☕ Zatrzymaj się na minutę — ten werset jest dla zmęczonego serca.\n\n📖 „Przyjdźcie do Mnie wszyscy utrudzeni i obciążeni, a Ja dam wam odpoczynek.”\nEwangelia Mateusza 11,28 — przekład Biblia Christian Culture (BCC).\n\nZmęczenie nie zawsze bierze się tylko z pracy — często wynika z długiego noszenia trosk w ciszy. Przesłanie Ewangelii zaprasza, by nie udawać silniejszego, niż się jest, lecz przyjść z prawdziwym stanem serca do Chrystusa. Zrób dziś krótką przerwę i pozwól Bogu odnowić Twoje siły.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-04.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Ewangelia Mateusza 11,28"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 281 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 14,
+      "runDate": "2027-01-05",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-05",
+      "idempotencyKey": "wzn:2027-01-05:day:5",
+      "verse": {
+        "day": 5,
+        "reference": "Księga Lamentacji 3,22–23",
+        "referencePl": "Księga Lamentacji 3,22–23",
+        "text": "Łaski PANA — zaprawdę nie skończyliśmy się, zaprawdę nie ustały Jego miłosierdzia. Nowe każdego ranka; wielka jest Twoja wierność.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "957b9f45ce7d6607db081af091edc5b9632d280b4e0af10bb51d7581243f3a5a"
+      },
+      "themeId": "poczucie_winy",
+      "themeLabel": "Poczucie winy — przebaczenie i łaska",
+      "sections": {
+        "hook": "❤️ Łaska jest większa niż wczorajszy błąd.",
+        "verseBlock": "📖 „Łaski PANA — zaprawdę nie skończyliśmy się, zaprawdę nie ustały Jego miłosierdzia. Nowe każdego ranka; wielka jest Twoja wierność.”\nKsięga Lamentacji 3,22–23 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Często potrafimy surowo oceniać samych siebie za przeszłość, której nie da się cofnąć. Biblia pokazuje jednak drogę szczerego wyznania i przemiany serca, na końcu której czeka miłosierdzie, a nie odrzucenie. Nie pozwól, by dawne potknięcia zatrzymały Cię przed dzisiejszym dobrem.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "❤️ Łaska jest większa niż wczorajszy błąd.\n\n📖 „Łaski PANA — zaprawdę nie skończyliśmy się, zaprawdę nie ustały Jego miłosierdzia. Nowe każdego ranka; wielka jest Twoja wierność.”\nKsięga Lamentacji 3,22–23 — przekład Biblia Christian Culture (BCC).\n\nCzęsto potrafimy surowo oceniać samych siebie za przeszłość, której nie da się cofnąć. Biblia pokazuje jednak drogę szczerego wyznania i przemiany serca, na końcu której czeka miłosierdzie, a nie odrzucenie. Nie pozwól, by dawne potknięcia zatrzymały Cię przed dzisiejszym dobrem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-05.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Lamentacji 3,22–23"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 280 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 15,
+      "runDate": "2027-01-06",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-06",
+      "idempotencyKey": "wzn:2027-01-06:day:6",
+      "verse": {
+        "day": 6,
+        "reference": "Ewangelia Jana 8,12",
+        "referencePl": "Ewangelia Jana 8,12",
+        "text": "Znowu więc przemówił do nich Jezus, mówiąc: „Ja jestem światłością świata. Kto idzie za Mną, na pewno nie będzie chodził w ciemności, lecz będzie miał światło życia”.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "3003b573c536aae7a46a2df41c59681061853334e7dcabe64f59c76c06fef32d"
+      },
+      "themeId": "zbawienie",
+      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
+      "sections": {
+        "hook": "❤️ Masz dziś ważną wiadomość o miłości Boga.",
+        "verseBlock": "📖 „Znowu więc przemówił do nich Jezus, mówiąc: „Ja jestem światłością świata. Kto idzie za Mną, na pewno nie będzie chodził w ciemności, lecz będzie miał światło życia”.”\nEwangelia Jana 8,12 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "❤️ Masz dziś ważną wiadomość o miłości Boga.\n\n📖 „Znowu więc przemówił do nich Jezus, mówiąc: „Ja jestem światłością świata. Kto idzie za Mną, na pewno nie będzie chodził w ciemności, lecz będzie miał światło życia”.”\nEwangelia Jana 8,12 — przekład Biblia Christian Culture (BCC).\n\nW centrum przesłania Biblii nie stoją ciężkie wymagania, na które człowiek musiałby sam zapracować, lecz dar Bożej łaski objawiony w Jezusie Chrystusie. Zbawienie oznacza pojednanie z Bogiem i nową nadzieję, która wykracza daleko poza doczesne troski. Dzisiaj warto przyjąć to Słowo nie tylko jako dawną historię, ale jako żywe zaproszenie dla własnego serca.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-06.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Ewangelia Jana 8,12"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 359 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 16,
+      "runDate": "2027-01-07",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-07",
+      "idempotencyKey": "wzn:2027-01-07:day:7",
+      "verse": {
+        "day": 7,
+        "reference": "List do Efezjan 2,8–9",
+        "referencePl": "List do Efezjan 2,8–9",
+        "text": "Łaską bowiem jesteście zbawieni przez wiarę; i to nie z was, Boży to dar; nie z uczynków, aby nikt się nie chlubił.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "23e6c52f1d0398703a5009f7777f85d445921b17aeef00a97ab97133e2fdd5b0"
+      },
+      "themeId": "wdziecznosc",
+      "themeLabel": "Wdzięczność — dostrzeganie dobra",
+      "sections": {
+        "hook": "📩 Krótka wiadomość na dziś: wdzięczność zmienia spojrzenie na cały dzień.",
+        "verseBlock": "📖 „Łaską bowiem jesteście zbawieni przez wiarę; i to nie z was, Boży to dar; nie z uczynków, aby nikt się nie chlubił.”\nList do Efezjan 2,8–9 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Wdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Krótka wiadomość na dziś: wdzięczność zmienia spojrzenie na cały dzień.\n\n📖 „Łaską bowiem jesteście zbawieni przez wiarę; i to nie z was, Boży to dar; nie z uczynków, aby nikt się nie chlubił.”\nList do Efezjan 2,8–9 — przekład Biblia Christian Culture (BCC).\n\nWdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-07.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "List do Efezjan 2,8–9"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 269 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 17,
+      "runDate": "2027-01-08",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-08",
+      "idempotencyKey": "wzn:2027-01-08:day:8",
+      "verse": {
+        "day": 8,
+        "reference": "Księga Jozuego 1,9",
+        "referencePl": "Księga Jozuego 1,9",
+        "text": "Czy nie nakazałem ci: Bądź silny i mężny; nie lękaj się i nie trwóż się, gdyż PAN, twój Bóg, jest z tobą wszędzie, dokąd pójdziesz.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "f47d8798350a469316376cf81309773da9d5f10a203337eb7d99436e22249dc8"
+      },
+      "themeId": "strach",
+      "themeLabel": "Strach — odwaga i Boża obecność",
+      "sections": {
+        "hook": "🤍 Odwaga zaczyna się tam, gdzie kończy się samotne zmaganie.",
+        "verseBlock": "📖 „Czy nie nakazałem ci: Bądź silny i mężny; nie lękaj się i nie trwóż się, gdyż PAN, twój Bóg, jest z tobą wszędzie, dokąd pójdziesz.”\nKsięga Jozuego 1,9 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Strach często podpowiada najczarniejsze scenariusze, zanim jeszcze zrobimy pierwszy krok. Ten werset przypomina, że źródłem wewnętrznego spokoju jest zaufanie Bogu, który pozostaje wierny niezależnie od okoliczności. Kiedy dziś pojawi się obawa, wróć do tej obietnicy i przypomnij sobie, komu ufasz.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🤍 Odwaga zaczyna się tam, gdzie kończy się samotne zmaganie.\n\n📖 „Czy nie nakazałem ci: Bądź silny i mężny; nie lękaj się i nie trwóż się, gdyż PAN, twój Bóg, jest z tobą wszędzie, dokąd pójdziesz.”\nKsięga Jozuego 1,9 — przekład Biblia Christian Culture (BCC).\n\nStrach często podpowiada najczarniejsze scenariusze, zanim jeszcze zrobimy pierwszy krok. Ten werset przypomina, że źródłem wewnętrznego spokoju jest zaufanie Bogu, który pozostaje wierny niezależnie od okoliczności. Kiedy dziś pojawi się obawa, wróć do tej obietnicy i przypomnij sobie, komu ufasz.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-08.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Jozuego 1,9"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 299 zn."
           },
           {
             "id": "publisher_disclosed",

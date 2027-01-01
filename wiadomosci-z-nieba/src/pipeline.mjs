@@ -568,6 +568,7 @@ export async function simulateTenDays({
 export function syncPublicSiteData({
   startDate = null,
   days = 10,
+  daysAhead = 7,
   rootDir = DEFAULT_REPO_ROOT,
 } = {}) {
   const cfg = loadWznConfig(rootDir);
@@ -580,10 +581,11 @@ export function syncPublicSiteData({
       windowStart = getWarsawDateParts(addDaysToIsoDate(todayStr, -(days - 1))).dateStr;
     }
   }
+  const totalDays = startDate ? days : days + Math.max(0, daysAhead);
 
   const recentThemes = [];
   const tenDays = [];
-  for (let i = 0; i < days; i++) {
+  for (let i = 0; i < totalDays; i++) {
     const cycleDate = addDaysToIsoDate(windowStart, i);
     const runDate = getWarsawDateParts(cycleDate).dateStr;
     const verseRes = fetchVerifiedDailyVerse({ date: cycleDate, rootDir, config: cfg });

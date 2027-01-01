@@ -175,7 +175,7 @@ async function checkProductionSnapshot(expectedDate) {
   const dataOk =
     dRes.status === 200 &&
     Array.isArray(parsed?.tenDays) &&
-    parsed.tenDays.length === 10 &&
+    parsed.tenDays.length >= 10 &&
     dayEntry?.status === 'PUBLISHED_LIVE';
   const pageOk = pRes.status === 200 && /Wiadomość z Nieba/i.test(pRes.text);
   const info = `data.json HTTP ${dRes.status} (${dayEntry ? dayEntry.status : 'brak wpisu'}), strona HTTP ${pRes.status} (${pageOk ? 'OK' : 'BRAK'})`;

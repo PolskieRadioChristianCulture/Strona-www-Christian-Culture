@@ -87,7 +87,7 @@ test('2. Okrągły awatar Jezusa PNG i WebP ma 512x512, przezroczyste rogi i opt
 test('3. Link główny https://polskieradio.cc/werset-dnia jest poprawny we wszystkich wygenerowanych postach', () => {
   const cfg = loadWznConfig(REPO_ROOT);
   const sim = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'wiadomosc-z-nieba', 'data.json'), 'utf8'));
-  assert.equal(sim.tenDays.length, 10);
+  assert.ok(sim.tenDays.length >= 17, 'zawiera 10 dni przez dziś + zapas 7 dni do przodu');
   for (const day of sim.tenDays) {
     assert.equal(day.actionUrl, 'https://polskieradio.cc/werset-dnia');
     assert.equal(day.bodyText.includes(cfg.profile.mainUrl), true);
@@ -333,7 +333,8 @@ test('12. Analityka i publikacja produkcyjna 10-dniowa działają bez profilowan
   const prodJson = fs.readFileSync(path.join(REPO_ROOT, 'wiadomosc-z-nieba', 'data.json'), 'utf8');
   const data = JSON.parse(prodJson);
   assert.equal(data.environment, 'PRODUCTION');
-  assert.equal(data.tenDays.length, 10);
+  assert.ok(data.tenDays.length >= 17, 'zawiera 10 dni przez dziś + standardowy zapas 7 dni do przodu');
+  assert.equal(data.tenDays.filter(d => d.status === 'SCHEDULED_VERIFIED').length, 7);
   assert.equal(data.zeroCost, true);
 
   const schemaSql = fs.readFileSync(path.join(REPO_ROOT, 'wiadomosci-z-nieba', 'src', 'db.mjs'), 'utf8');
