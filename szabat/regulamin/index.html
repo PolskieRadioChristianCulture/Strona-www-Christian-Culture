@@ -4,10 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Regulamin inicjatywy #nieNUDNYszabat | Christian Culture</title>
+<meta name="theme-color" content="#ffffff">
+<script>try{if(localStorage.getItem("cc-szabat-motyw-v2")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link rel="canonical" href="https://polskieradio.cc/szabat/regulamin/">
-<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:0 auto;padding:32px 20px;line-height:1.65;color:#111}h1{color:#ff7518}a{color:#ff7518;font-weight:700}ul{margin:14px 0 14px 22px}li{margin-bottom:6px}</style>
+<style>:root{color-scheme:light;--tlo:#ffffff;--tekst:#111111}html[data-theme="dark"]{color-scheme:dark;--tlo:#111111;--tekst:#ffffff}body{background:var(--tlo);font-family:system-ui,sans-serif;max-width:820px;margin:0 auto;padding:32px 20px;line-height:1.65;color:var(--tekst)}.theme-btn{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--tekst);background:var(--tlo);color:var(--tekst);font-weight:750;cursor:pointer}h1{color:#ff7518}a{color:#ff7518;font-weight:700}ul{margin:14px 0 14px 22px}li{margin-bottom:6px}</style>
 </head>
 <body>
+<p><button type="button" class="theme-btn" id="themeToggle" aria-label="Przełącz jasny lub ciemny motyw">Motyw</button></p>
 <p><a href="/szabat/dolacz/">← Wróć do formularza</a></p>
 <h1>Regulamin inicjatywy #nieNUDNYszabat (projekt)</h1>
 <p><strong>Uwaga:</strong> niniejszy dokument stanowi projekt regulaminu do ostatecznego zatwierdzenia przez Administratora Christian Culture przed pełnym uruchomieniem publicznym.</p>
@@ -19,5 +22,6 @@
   <li>Każdy uczestnik ma prawo w każdej chwili wycofać zgodę i zażądać usunięcia swojego wpisu.</li>
   <li>Prace organizacyjne nie są wymagane podczas szabatu (od piątkowego do sobotniego zachodu słońca).</li>
 </ul>
+<script>document.getElementById("themeToggle").addEventListener("click",function(){var n=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("cc-szabat-motyw-v2",n)}catch(e){}});</script>
 </body>
 </html>

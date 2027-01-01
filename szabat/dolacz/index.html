@@ -2,6 +2,7 @@
 <html lang="pl" data-theme="light">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>JA SIĘ NIE NUDZĘ! Dołącz do #nieNUDNYszabat | Christian Culture</title>
 <meta name="description" content="Dołącz do ponadwyznaniowej inicjatywy #nieNUDNYszabat Christian Culture. Jeden szabat. Wiele wspólnot. Jeden Zbawiciel. Udział bezpłatny i dobrowolny.">
@@ -9,10 +10,10 @@
 <meta property="og:title" content="JA SIĘ NIE NUDZĘ! Dołącz do #nieNUDNYszabat | Christian Culture">
 <meta property="og:image" content="https://polskieradio.cc/szabat/nienudnyszabat/assets/nienudnyszabat-hero-16x9.webp">
 <link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
-<script>try{if(localStorage.getItem("cc-szabat-motyw")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<script>try{if(localStorage.getItem("cc-szabat-motyw-v2")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
-:root{--czern:#111111;--biel:#ffffff;--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.78);--linia:rgba(17,17,17,.18);--karta:#ffffff;--karta-tlo:rgba(255,117,24,.09);--naglowek:rgba(255,255,255,.95)}
-html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.82);--linia:rgba(255,255,255,.22);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,117,24,.14);--naglowek:rgba(17,17,17,.95)}
+:root{color-scheme:light;--czern:#111111;--biel:#ffffff;--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.78);--linia:rgba(17,17,17,.18);--karta:#ffffff;--karta-tlo:rgba(255,117,24,.09);--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{color-scheme:dark;--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.82);--linia:rgba(255,255,255,.22);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,117,24,.14);--naglowek:rgba(17,17,17,.95)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.62;overflow-x:hidden}
 a{color:inherit}
@@ -165,7 +166,7 @@ footer{max-width:980px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid
   document.getElementById('themeToggle').addEventListener('click', () => {
     const n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', n);
-    try { localStorage.setItem('cc-szabat-motyw', n); } catch(e){}
+    try { localStorage.setItem('cc-szabat-motyw-v2', n); } catch(e){}
   });
 
   const TYPES = {
