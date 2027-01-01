@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0.0",
     "stage": "Etap 1",
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "url": "https://polskieradio.cc/galeria-cytatow",
     "tagline": "Jedno Słowo. Tysiące form. Niezliczone możliwości dotarcia do serca.",
     "licenseDefault": "Bezpłatne wykorzystanie osobiste i ewangelizacyjne z podaniem źródła: Christian Culture (polskieradio.cc/galeria-cytatow).",
@@ -1749,6 +1749,31 @@
         "mężczyźni"
       ],
       "status": "published"
+    },
+    {
+      "id": "q-1jn-3-18",
+      "text": "Dzieci, nie miłujmy słowem ani językiem, lecz czynem i prawdą.",
+      "reference": "Pierwszy List Jana 3,18",
+      "sourceType": "Pismo Święte",
+      "translation": "Biblia Christian Culture (BCC)",
+      "language": "pl",
+      "topics": [
+        "miłość",
+        "przyjaźń",
+        "wiara",
+        "motywacja",
+        "rodzina"
+      ],
+      "audiences": [
+        "wszyscy",
+        "młodzi dorośli",
+        "dorośli",
+        "seniorzy",
+        "rodziny",
+        "kobiety",
+        "mężczyźni"
+      ],
+      "status": "published"
     }
   ],
   "assets": [
@@ -2059,6 +2084,20 @@
       "resolution": "1080×1080 px (1:1)",
       "status": "available",
       "createdAt": "2027-01-01"
+    },
+    {
+      "id": "asset-1jn-3-18-s003-1x1",
+      "quoteId": "q-1jn-3-18",
+      "styleId": 3,
+      "styleName": "Fotografia reportażowa",
+      "categoryId": "fotograficzne",
+      "format": "1:1",
+      "file": "/images/galeria-cytatow/1jn-3-18-fotografia-reportazowa-1x1.jpg",
+      "alt": "Fotografia reportażowa z cytatem Pierwszy List Jana 3,18 (Biblia Christian Culture).",
+      "license": "Bezpłatne wykorzystanie osobiste i ewangelizacyjne (Christian Culture | polskieradio.cc/galeria-cytatow)",
+      "resolution": "1080×1080 px (1:1)",
+      "status": "available",
+      "createdAt": "2027-01-02"
     }
   ]
 }
