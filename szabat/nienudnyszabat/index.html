@@ -62,7 +62,10 @@ main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
 .poster-grid{display:grid;grid-template-columns:minmax(280px,430px) 1fr;gap:24px;align-items:start}
 @media (max-width:860px){.poster-grid{grid-template-columns:1fr}}
 .poster-preview-wrap{background:#0a0a0a;border:2px solid var(--pomarancz);border-radius:22px;padding:12px;display:flex;justify-content:center;align-items:center}
-#posterCanvas{width:100%;max-width:420px;height:auto;aspect-ratio:3/4;display:block;border-radius:12px;background:#ffffff;touch-action:none;cursor:grab}
+.poster-stage{position:relative;width:100%;max-width:420px;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#0a0a0a}
+#posterCanvas{width:100%;height:100%;display:block;border-radius:12px;background:#0a0a0a;touch-action:none;cursor:grab}
+#posterTplFallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;z-index:2;transition:opacity .15s ease}
+#posterTplFallback.hidden{opacity:0}
 #posterCanvas.dragging{cursor:grabbing}
 .poster-panel{background:var(--karta);border:1.5px solid var(--linia);border-radius:22px;padding:22px;display:grid;gap:16px}
 .poster-row{display:grid;gap:6px}
@@ -153,6 +156,10 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     <a href="/szabat/mlodziez/">Dla młodzieży</a>
     <a href="/szabat/rodzina/">Rodzina</a>
     <a href="/szabat/nienudnyszabat/" aria-current="page">#nieNUDNYszabat</a>
+    <a href="/szabat/dolacz/">Dołącz</a>
+    <a href="/szabat/spolecznosc/">Lista Radości</a>
+    <a href="/szabat/mapa/">Mapa Radości</a>
+    <a href="/szabat/wydarzenia/">Wydarzenia</a>
   </nav>
 
   <section class="hero" style="border-top:none">
@@ -262,7 +269,10 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     <p class="sec-lead">Wgraj zdjęcie z&nbsp;telefonu lub komputera — ułoży się pod naszym przezroczystym szablonem <strong>#nieNUDNYszabat</strong>. Przeciągaj je na podglądzie, ustaw powiększenie i&nbsp;zapisz gotowy plik <strong>PDF A4 do druku</strong> albo <strong>PNG</strong>. Zdjęcie nie jest nigdzie wysyłane (wszystko dzieje się lokalnie w&nbsp;Twojej przeglądarce).</p>
     <div class="poster-grid">
       <div class="poster-preview-wrap">
-        <canvas id="posterCanvas" width="1500" height="2000" aria-label="Podgląd plakatu #nieNUDNYszabat"></canvas>
+        <div class="poster-stage">
+          <canvas id="posterCanvas" width="1500" height="2000" aria-label="Podgląd plakatu #nieNUDNYszabat"></canvas>
+          <img id="posterTplFallback" src="/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp" alt="Szablon plakatu #nieNUDNYszabat" width="1500" height="2000">
+        </div>
       </div>
       <div class="poster-panel">
         <div class="poster-row">
@@ -284,9 +294,9 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
         <div class="poster-row">
           <label>5. Kolor tła (widoczny bez zdjęcia lub poza kadrem)</label>
           <div class="swatches" id="posterBgSwatches">
-            <button type="button" class="swatch active" data-bg="#ffffff"><span class="swatch-dot" style="background:#ffffff"></span>Białe</button>
+            <button type="button" class="swatch active" data-bg="#0a0a0a"><span class="swatch-dot" style="background:#0a0a0a"></span>Czarne</button>
+            <button type="button" class="swatch" data-bg="#ffffff"><span class="swatch-dot" style="background:#ffffff"></span>Białe</button>
             <button type="button" class="swatch" data-bg="#fff7ec"><span class="swatch-dot" style="background:#fff7ec"></span>Kremowe</button>
-            <button type="button" class="swatch" data-bg="#0a0a0a"><span class="swatch-dot" style="background:#0a0a0a"></span>Czarne</button>
           </div>
         </div>
         <div class="actions">
@@ -465,10 +475,11 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   const fileEl = document.getElementById('posterFile');
 
   const W = 1500, H = 2000;
+  const tplFallbackEl = document.getElementById('posterTplFallback');
   let tplImg = new Image();
   let tplReady = false;
   let userImg = null;
-  let bgColor = '#ffffff';
+  let bgColor = '#0a0a0a';
   let dragging = false, dragStartX = 0, dragStartY = 0, origX = 0, origY = 0;
 
   function drawPoster() {
@@ -484,13 +495,24 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       const dy = (H - dh) / 2 + Number(yEl.value);
       ctx.drawImage(userImg, dx, dy, dw, dh);
     }
-    if (tplReady) ctx.drawImage(tplImg, 0, 0, W, H);
+    if (tplReady) {
+      ctx.drawImage(tplImg, 0, 0, W, H);
+      if (tplFallbackEl) tplFallbackEl.classList.add('hidden');
+    }
     ctx.restore();
   }
 
   tplImg.onload = () => { tplReady = true; drawPoster(); };
-  tplImg.onerror = () => { statusEl.textContent = 'Nie udało się wczytać szablonu plakatu. Odśwież stronę.'; };
+  tplImg.onerror = () => {
+    if (tplImg.src.endsWith('.webp')) {
+      tplImg.src = '/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.png';
+    } else {
+      statusEl.textContent = 'Nie udało się wczytać szablonu plakatu. Odśwież stronę.';
+    }
+  };
   tplImg.src = '/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp';
+  if (tplImg.complete && tplImg.naturalWidth > 0) { tplReady = true; }
+  drawPoster();
 
   fileEl.addEventListener('change', (e) => {
     const file = e.target.files && e.target.files[0];

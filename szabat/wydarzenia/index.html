@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kalendarz wydarzeń szabatowych — #nieNUDNYszabat | Christian Culture</title>
+<meta name="description" content="Centralny kalendarz zatwierdzonych wydarzeń szabatowych: spotkania młodzieżowe, koncerty, wycieczki, pikniki rodzinne i inicjatywy dobroczynne.">
+<link rel="canonical" href="https://polskieradio.cc/szabat/wydarzenia/">
+<link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
+<script>try{if(localStorage.getItem("cc-szabat-motyw")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<style>
+:root{--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--naglowek:rgba(17,17,17,.95)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom:2px solid var(--tekst)}
+.bar{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.brand img{width:42px;height:42px;border-radius:50%}
+.theme-btn{margin-left:auto;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:750;cursor:pointer}
+main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 0 6px}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);text-decoration:none;font-weight:750;font-size:.88rem}
+.subnav a[aria-current="page"]{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
+h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--pomarancz);text-align:center;margin-top:24px}
+.card{background:var(--karta);border:1.5px solid var(--linia);border-radius:18px;padding:22px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--pomarancz);color:#111;font-weight:800;text-decoration:none}
+footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--slaby);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="/szabat/nienudnyszabat/"><img src="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" alt="#nieNUDNYszabat" width="42" height="42"><span>Kalendarz wydarzeń</span></a>
+    <button type="button" class="theme-btn" id="themeToggle">Motyw</button>
+  </div>
+</header>
+<main>
+  <nav class="subnav" aria-label="Nawigacja społeczności #nieNUDNYszabat">
+    <a href="/szabat">Portal główny</a>
+    <a href="/szabat/nienudnyszabat/">#nieNUDNYszabat</a>
+    <a href="/szabat/dolacz/">Dołącz</a>
+    <a href="/szabat/spolecznosc/">Lista Radości</a>
+    <a href="/szabat/mapa/">Mapa Radości</a>
+    <a href="/szabat/wydarzenia/" aria-current="page">Wydarzenia</a>
+  </nav>
+  <h1>Kalendarz wydarzeń szabatowych</h1>
+  <p style="text-align:center;color:var(--slaby);max-width:740px;margin:8px auto">Wszystkie wydarzenia są publikowane wyłącznie po zatwierdzeniu przez moderatora (spotkania młodzieżowe, koncerty, nabożeństwa, wycieczki, pikniki, dobroczynność).</p>
+  <div id="eventsBox"><div class="card"><p>Nie ma jeszcze zatwierdzonych wydarzeń w kalendarzu. <a class="btn" href="/szabat/dolacz/" style="margin-left:10px">Dołącz jako wspólnota</a></p></div></div>
+</main>
+<footer>Christian Culture · #nieNUDNYszabat © 2026–2027 · <a href="/szabat/regulamin/">Regulamin</a> · <a href="/szabat/prywatnosc/">Prywatność</a></footer>
+<script>
+(function(){
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', n);
+    try { localStorage.setItem('cc-szabat-motyw', n); } catch(e){}
+  });
+  fetch('/api/szabat/events').then(r => r.json()).then(d => {
+    if (!d.items || !d.items.length) return;
+    const box = document.getElementById('eventsBox'); box.replaceChildren();
+    d.items.forEach(ev => {
+      const el = document.createElement('article'); el.className = 'card';
+      const h = document.createElement('h2'); h.textContent = ev.title;
+      const m = document.createElement('p'); m.textContent = `${ev.organizer} · ${ev.starts_at} · ${ev.venue || ev.online_url || ''}`;
+      const p = document.createElement('p'); p.textContent = ev.description || '';
+      el.append(h, m, p);
+      box.append(el);
+    });
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>

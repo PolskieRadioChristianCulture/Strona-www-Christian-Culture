@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Szabatowa Lista Radości — #nieNUDNYszabat | Christian Culture</title>
+<meta name="description" content="Szabatowa Lista Radości: rzeczywiste liczniki zatwierdzonych uczestników #nieNUDNYszabat, katalog wspólnot oraz 10 oficjalnych tytułów.">
+<link rel="canonical" href="https://polskieradio.cc/szabat/spolecznosc/">
+<link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
+<script>try{if(localStorage.getItem("cc-szabat-motyw")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<style>
+:root{--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--naglowek:rgba(17,17,17,.95)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom:2px solid var(--tekst)}
+.bar{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.brand img{width:42px;height:42px;border-radius:50%}
+.theme-btn{margin-left:auto;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:750;cursor:pointer}
+main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 0 6px}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);text-decoration:none;font-weight:750;font-size:.88rem}
+.subnav a[aria-current="page"]{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
+.hero{text-align:center;padding:30px 10px 26px}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);color:var(--pomarancz);line-height:1.05}
+.counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:24px 0}
+.counter{background:#111;color:#fff;border:1.5px solid var(--pomarancz);border-radius:18px;padding:18px;text-align:center}
+.counter strong{display:block;font-size:2.1rem;color:var(--pomarancz)}
+.counter span{font-size:.9rem;color:rgba(255,255,255,.88)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--karta);border:1.5px solid var(--linia);border-radius:18px;padding:18px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--pomarancz);color:#111;font-weight:800;font-size:.78rem;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin-top:14px}
+th,td{padding:12px;border-bottom:1px solid var(--linia);text-align:left}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--pomarancz);color:#111;font-weight:800;text-decoration:none}
+footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--slaby);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="/szabat/nienudnyszabat/"><img src="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" alt="#nieNUDNYszabat" width="42" height="42"><span>Szabatowa Lista Radości</span></a>
+    <button type="button" class="theme-btn" id="themeToggle">Motyw</button>
+  </div>
+</header>
+<main>
+  <nav class="subnav" aria-label="Nawigacja społeczności #nieNUDNYszabat">
+    <a href="/szabat">Portal główny</a>
+    <a href="/szabat/nienudnyszabat/">#nieNUDNYszabat</a>
+    <a href="/szabat/dolacz/">Dołącz</a>
+    <a href="/szabat/spolecznosc/" aria-current="page">Lista Radości</a>
+    <a href="/szabat/mapa/">Mapa Radości</a>
+    <a href="/szabat/wydarzenia/">Wydarzenia</a>
+  </nav>
+  <section class="hero">
+    <h1>MY SIĘ NIE NUDZIMY!</h1>
+    <p>Szabatowa Lista Radości — wyłącznie rzeczywiste, zatwierdzone zgłoszenia. Zero rankingu wyznań, zero fikcyjnych liczników.</p>
+    <p style="margin-top:14px"><a class="btn" href="/szabat/dolacz/">Dołącz jako pierwszy!</a></p>
+  </section>
+
+  <section class="counters" id="counters">
+    <div class="counter"><strong id="cChurches">—</strong><span>Kościoły i zbory</span></div>
+    <div class="counter"><strong id="cCommunities">—</strong><span>Wspólnoty</span></div>
+    <div class="counter"><strong id="cHome">—</strong><span>Grupy domowe</span></div>
+    <div class="counter"><strong id="cFamilies">—</strong><span>Rodziny</span></div>
+    <div class="counter"><strong id="cIndividuals">—</strong><span>Osoby indywidualne</span></div>
+    <div class="counter"><strong id="cOrgs">—</strong><span>Organizacje</span></div>
+    <div class="counter"><strong id="cAmbassadors">—</strong><span>Ambasadorzy</span></div>
+    <div class="counter"><strong id="cCountries">—</strong><span>Kraje</span></div>
+  </section>
+  <p id="statsNote" style="text-align:center;color:var(--slaby);font-size:.9rem">Ładowanie rzeczywistych statystyk…</p>
+
+  <section style="margin-top:34px">
+    <h2>Katalog zatwierdzonych uczestników</h2>
+    <div class="grid" id="profilesGrid"><div class="card"><p>Brak jeszcze zatwierdzonych wizytówek publicznych. <strong>Dołącz jako pierwszy!</strong></p></div></div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2>Oficjalne tytuły uczestników</h2>
+    <table>
+      <thead><tr><th>Tytuł</th><th>Dla kogo?</th></tr></thead>
+      <tbody>
+        <tr><td><strong>JA SIĘ NIE NUDZĘ!</strong></td><td>Osoby indywidualne</td></tr>
+        <tr><td><strong>MY SIĘ NIE NUDZIMY!</strong></td><td>Rodziny</td></tr>
+        <tr><td><strong>SZABATOWI ODKRYWCY</strong></td><td>Dzieci (bez publicznych profili dzieci)</td></tr>
+        <tr><td><strong>SZABATOWA GENERACJA</strong></td><td>Młodzież</td></tr>
+        <tr><td><strong>SZABATOWA GRUPA</strong></td><td>Grupy domowe</td></tr>
+        <tr><td><strong>WSPÓLNOTA BEZ NUDY</strong></td><td>Kościoły i zbory</td></tr>
+        <tr><td><strong>AMBASADOR #nieNUDNYszabat</strong></td><td>Promotorzy inicjatywy (po zatwierdzeniu)</td></tr>
+        <tr><td><strong>PARTNER #nieNUDNYszabat</strong></td><td>Organizacje i media (po zatwierdzeniu)</td></tr>
+        <tr><td><strong>PRZYJACIEL SZABATU</strong></td><td>Osoby zainteresowane szabatem</td></tr>
+        <tr><td><strong>SZABATOWE SERCE</strong></td><td>Inicjatywy dobroczynne</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<footer>
+  <strong>JA SIĘ NIE NUDZĘ! · TY SIĘ NIE NUDZISZ! · MY SIĘ NIE NUDZIMY!</strong><br>
+  Christian Culture © 2026–2027 · <a href="/szabat/regulamin/">Regulamin</a> · <a href="/szabat/prywatnosc/">Prywatność</a>
+</footer>
+<script>
+(function(){
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', n);
+    try { localStorage.setItem('cc-szabat-motyw', n); } catch(e){}
+  });
+  fetch('/api/szabat/stats').then(r => r.json()).then(s => {
+    if (!s) return;
+    document.getElementById('cChurches').textContent = s.churches ?? '—';
+    document.getElementById('cCommunities').textContent = s.communities ?? '—';
+    document.getElementById('cHome').textContent = s.homeGroups ?? '—';
+    document.getElementById('cFamilies').textContent = s.families ?? '—';
+    document.getElementById('cIndividuals').textContent = s.individuals ?? '—';
+    document.getElementById('cOrgs').textContent = s.organizations ?? '—';
+    document.getElementById('cAmbassadors').textContent = s.ambassadors ?? '—';
+    document.getElementById('cCountries').textContent = s.countries ?? '—';
+    document.getElementById('statsNote').textContent = s.note || '';
+  }).catch(() => { document.getElementById('statsNote').textContent = 'Liczniki chwilowo niedostępne.'; });
+
+  fetch('/api/szabat/profiles').then(r => r.json()).then(d => {
+    const grid = document.getElementById('profilesGrid');
+    if (!d.items || !d.items.length) return;
+    grid.replaceChildren();
+    d.items.forEach(p => {
+      const el = document.createElement('article'); el.className = 'card';
+      const b = document.createElement('span'); b.className = 'badge'; b.textContent = p.badge;
+      const h = document.createElement('h3'); h.textContent = p.name;
+      const loc = document.createElement('p'); loc.textContent = `${p.city}, ${p.country}`;
+      const desc = document.createElement('p'); desc.textContent = p.story || 'U NAS SZABAT NIE JEST NUDNY!';
+      el.append(b, h, loc, desc);
+      if (p.meetingHours) { const mh = document.createElement('p'); mh.innerHTML = '<strong></strong>'; mh.firstChild.textContent = p.meetingHours; el.append(mh); }
+      grid.append(el);
+    });
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>

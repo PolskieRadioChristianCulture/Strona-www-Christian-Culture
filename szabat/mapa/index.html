@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Szabatowa Mapa Radości — #nieNUDNYszabat | Christian Culture</title>
+<meta name="description" content="Wyszukiwarka i katalog publicznych miejsc spotkań szabatowych w Polsce i na świecie. Zero prywatnych adresów.">
+<link rel="canonical" href="https://polskieradio.cc/szabat/mapa/">
+<link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
+<script>try{if(localStorage.getItem("cc-szabat-motyw")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<style>
+:root{--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--naglowek:rgba(17,17,17,.95)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom:2px solid var(--tekst)}
+.bar{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.brand img{width:42px;height:42px;border-radius:50%}
+.theme-btn{margin-left:auto;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:750;cursor:pointer}
+main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 0 6px}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);text-decoration:none;font-weight:750;font-size:.88rem}
+.subnav a[aria-current="page"]{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
+h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--pomarancz);text-align:center;margin-top:24px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+.filters input,.filters select{min-height:46px;padding:0 12px;border-radius:10px;border:1.5px solid var(--linia);background:var(--tlo);color:var(--tekst);font:inherit}
+.card{background:var(--karta);border:1.5px solid var(--linia);border-radius:18px;padding:20px;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--pomarancz);color:#111;font-weight:800;text-decoration:none}
+footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--slaby);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="/szabat/nienudnyszabat/"><img src="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" alt="#nieNUDNYszabat" width="42" height="42"><span>Szabatowa Mapa Radości</span></a>
+    <button type="button" class="theme-btn" id="themeToggle">Motyw</button>
+  </div>
+</header>
+<main>
+  <nav class="subnav" aria-label="Nawigacja społeczności #nieNUDNYszabat">
+    <a href="/szabat">Portal główny</a>
+    <a href="/szabat/nienudnyszabat/">#nieNUDNYszabat</a>
+    <a href="/szabat/dolacz/">Dołącz</a>
+    <a href="/szabat/spolecznosc/">Lista Radości</a>
+    <a href="/szabat/mapa/" aria-current="page">Mapa Radości</a>
+    <a href="/szabat/wydarzenia/">Wydarzenia</a>
+  </nav>
+  <h1>Szabatowa Mapa Radości</h1>
+  <p style="text-align:center;color:var(--slaby);max-width:720px;margin:8px auto">Dostępny katalog tekstowy zatwierdzonych, publicznych miejsc spotkań szabatowych w&nbsp;Polsce i&nbsp;na świecie. Prywatne adresy nigdy nie są publikowane.</p>
+  <div class="filters">
+    <input id="qCity" placeholder="Miejscowość (np. Warszawa)">
+    <input id="qCountry" placeholder="Kraj (np. Polska)">
+    <select id="qType">
+      <option value="">Wszystkie wspólnoty</option>
+      <option value="church">Kościół lub zbór</option>
+      <option value="community">Wspólnota chrześcijańska</option>
+      <option value="organization">Fundacja lub stowarzyszenie</option>
+    </select>
+  </div>
+  <div id="mapResults"><div class="card"><p>Nie ma jeszcze zatwierdzonych publicznych miejsc spotkań. <a class="btn" href="/szabat/dolacz/" style="margin-left:10px">Zgłoś wspólnotę</a></p></div></div>
+</main>
+<footer>Christian Culture · #nieNUDNYszabat © 2026–2027 · <a href="/szabat/regulamin/">Regulamin</a> · <a href="/szabat/prywatnosc/">Prywatność</a></footer>
+<script>
+(function(){
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', n);
+    try { localStorage.setItem('cc-szabat-motyw', n); } catch(e){}
+  });
+  let all = [];
+  function render(){
+    const c = document.getElementById('qCity').value.trim().toLowerCase();
+    const k = document.getElementById('qCountry').value.trim().toLowerCase();
+    const t = document.getElementById('qType').value;
+    const list = all.filter(p => p.publicVenue && (!c || p.city.toLowerCase().includes(c)) && (!k || p.country.toLowerCase().includes(k)) && (!t || p.type === t));
+    const box = document.getElementById('mapResults');
+    if (!list.length) {
+      box.innerHTML = '<div class="card"><p>Brak pasujących publicznych miejsc spotkań. <a href="/szabat/dolacz/" style="color:var(--pomarancz);font-weight:800">Dołącz jako pierwszy!</a></p></div>';
+      return;
+    }
+    box.replaceChildren();
+    list.forEach(p => {
+      const el = document.createElement('article'); el.className = 'card';
+      const h = document.createElement('h2'); h.textContent = p.name;
+      const a = document.createElement('p'); a.textContent = `${p.publicVenue} · ${p.city}, ${p.country}`;
+      el.append(h, a);
+      if (p.meetingHours) { const m = document.createElement('p'); m.textContent = p.meetingHours; el.append(m); }
+      box.append(el);
+    });
+  }
+  ['qCity','qCountry','qType'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  fetch('/api/szabat/profiles').then(r => r.json()).then(d => { all = d.items || []; render(); }).catch(() => {});
+})();
+</script>
+</body>
+</html>
