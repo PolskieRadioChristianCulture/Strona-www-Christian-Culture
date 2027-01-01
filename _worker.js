@@ -24,6 +24,7 @@ import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/ide
 import { handleLuminaFeedApi } from './services/lumina-feed/lumina-feed-d1-service.js';
 import { handleOrganizerApi } from './services/organizer/organizer-service.js';
 import { handleEcosystemLiveApi } from './services/cc-ecosystem-db/live-ecosystem-service.js';
+import { handleWikiCultureApi } from './services/wiki-culture/wiki-culture-service.js';
 import {
   handleMilionOgImageRequest,
   resolveMilionOgCount,
@@ -2311,6 +2312,78 @@ export default {
     }
     if (url.pathname === '/api/cc-support/entitlement' || url.pathname === '/api/cc-support/entitlement/start-trial') {
       return handleProEntitlementApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    if (url.pathname.startsWith('/api/wiki/') || url.pathname === '/api/wiki') {
+      return handleWikiCultureApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    if (url.pathname === '/wiki/sitemap.xml') {
+      return handleWikiCultureApi(new Request(`${url.origin}/api/wiki/sitemap`, { method: 'GET' }), env, {});
+    }
+    if (url.pathname === '/wiki') {
+      return Response.redirect(`${url.origin}/wiki/${url.search}`, 301);
+    }
+    if (url.pathname.startsWith('/wiki/') && !/\.(css|js|mjs|json|png|jpg|jpeg|webp|svg|ico|xml|txt|woff2)$/i.test(url.pathname)) {
+      const shellUrl = new URL('/wiki/index.html', url.origin);
+      const shellResp = await env.ASSETS.fetch(new Request(shellUrl.toString(), { method: 'GET', headers: request.headers }));
+      if (!shellResp || !shellResp.ok) return shellResp;
+      const isPrivateRoute = /^\/wiki\/(redakcja|profil|haslo\/[^/]+\/edycja)(\/|$)/i.test(url.pathname);
+      const articleSlugMatch = url.pathname.match(/^\/wiki\/haslo\/([^/]+)\/?$/i);
+      const baseHeaders = new Headers(shellResp.headers);
+      baseHeaders.set('X-Content-Type-Options', 'nosniff');
+      baseHeaders.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+      if (isPrivateRoute) {
+        baseHeaders.set('X-Robots-Tag', 'noindex, nofollow');
+        baseHeaders.set('Cache-Control', 'no-store');
+      }
+      if (articleSlugMatch && typeof HTMLRewriter === 'function' && (env.CC_SUPPORT_DB || env.milion_db)) {
+        try {
+          const apiReq = new Request(`${url.origin}/api/wiki/articles/${encodeURIComponent(articleSlugMatch[1])}`, { method: 'GET' });
+          const apiRes = await handleWikiCultureApi(apiReq, env, {});
+          if (apiRes.ok) {
+            const payload = await apiRes.json();
+            const a = payload?.article;
+            if (a && a.title) {
+              const pageTitle = `${a.title} — Wiki Culture`;
+              const pageDesc = (a.summary || 'Chrześcijańska Encyklopedia Wiedzy Christian Culture').slice(0, 160);
+              const canonical = `https://polskieradio.cc/wiki/haslo/${a.slug}`;
+              const jsonLd = JSON.stringify({
+                '@context': 'https://schema.org',
+                '@graph': [
+                  {
+                    '@type': 'Article',
+                    headline: a.title,
+                    description: pageDesc,
+                    inLanguage: a.locale || 'pl',
+                    dateModified: a.updated_at,
+                    datePublished: a.published_at,
+                    url: canonical,
+                    publisher: { '@type': 'Organization', name: 'Christian Culture', url: 'https://polskieradio.cc', logo: { '@type': 'ImageObject', url: 'https://polskieradio.cc/images/logo-christian-culture-zloty-glob.png' } }
+                  },
+                  {
+                    '@type': 'BreadcrumbList',
+                    itemListElement: [
+                      { '@type': 'ListItem', position: 1, name: 'Christian Culture', item: 'https://polskieradio.cc/' },
+                      { '@type': 'ListItem', position: 2, name: 'Wiki Culture', item: 'https://polskieradio.cc/wiki/' },
+                      { '@type': 'ListItem', position: 3, name: a.title, item: canonical }
+                    ]
+                  }
+                ]
+              });
+              const out = new Response(shellResp.body, { status: 200, headers: baseHeaders });
+              return new HTMLRewriter()
+                .on('title', { element(el) { el.setInnerContent(pageTitle); } })
+                .on('meta[name="description"]', { element(el) { el.setAttribute('content', pageDesc); } })
+                .on('link[rel="canonical"]', { element(el) { el.setAttribute('href', canonical); } })
+                .on('meta[property="og:title"]', { element(el) { el.setAttribute('content', pageTitle); } })
+                .on('meta[property="og:description"]', { element(el) { el.setAttribute('content', pageDesc); } })
+                .on('meta[property="og:url"]', { element(el) { el.setAttribute('content', canonical); } })
+                .on('head', { element(el) { el.append(`<script type="application/ld+json">${jsonLd}</script>`, { html: true }); } })
+                .transform(out);
+            }
+          }
+        } catch {}
+      }
+      return new Response(shellResp.body, { status: 200, headers: baseHeaders });
     }
     if (url.pathname.startsWith('/api/organizer/')) {
       return handleOrganizerApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
