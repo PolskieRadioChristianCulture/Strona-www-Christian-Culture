@@ -690,7 +690,12 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     const dataUrl = canvas.toDataURL('image/jpeg', 0.94);
     const win = window.open('', '_blank');
     if (!win) { statusEl.textContent = 'Zezwól przeglądarce na otwarcie okna drukowania lub pobierz PDF.'; return; }
-    win.document.write(`<!DOCTYPE html><html lang="pl"><head><title>Druk — #nieNUDNYszabat</title><style>@page{size:A4 portrait;margin:0}body{margin:0;display:flex;justify-content:center;align-items:center;min-height:100vh;background:#fff}img{width:100vw;height:auto;max-height:100vh;object-fit:contain;display:block}</style></head><body><img src="${dataUrl}" alt="Plakat #nieNUDNYszabat" onload="window.print()"><script>
+    win.document.write(`<!DOCTYPE html><html lang="pl"><head><title>Druk — #nieNUDNYszabat</title><style>@page{size:A4 portrait;margin:0}body{margin:0;display:flex;justify-content:center;align-items:center;min-height:100vh;background:#fff}img{width:100vw;height:auto;max-height:100vh;object-fit:contain;display:block}</style></head><body><img src="${dataUrl}" alt="Plakat #nieNUDNYszabat" onload="window.print()"></body></html>`);
+    win.document.close();
+  });
+})();
+</script>
+<script>
 // Strażnik stopki: usuwa obce węzły tekstowe dokładane pod stopką przez warstwy zewnętrzne.
 (function(){
   function clean(){
@@ -706,11 +711,6 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   }
   clean();
   if(window.MutationObserver){ new MutationObserver(clean).observe(document.body,{childList:true}); }
-})();
-</script>
-</body></html>`);
-    win.document.close();
-  });
 })();
 </script>
 </body>
