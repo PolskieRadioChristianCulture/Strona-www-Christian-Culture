@@ -47,7 +47,7 @@
 
   // 2. LOGIKA JĘZYKA (PL | EN)
   function getCurrentLang() {
-    var m = location.pathname.match(/^\/(en|de|es|pt|fr|uk|ru|ar)(\/|$)/);
+    var m = location.pathname.match(/^\/(en|de|es|pt|fr|uk|ru|ar|zh|hi|bn|id|ur|sw)(\/|$)/);
     if (m) return m[1];
     if (window.CCHomeLanguage) return window.CCHomeLanguage.get();
     try {
@@ -59,9 +59,9 @@
   }
 
   function setLanguage(lang) {
-    var homes = { pl: '/', en: '/en/', de: '/de/', es: '/es/', pt: '/pt/', fr: '/fr/', uk: '/uk/', ru: '/ru/', ar: '/ar/' };
+    var homes = { pl: '/', en: '/en/', de: '/de/', es: '/es/', pt: '/pt/', fr: '/fr/', uk: '/uk/', ru: '/ru/', ar: '/ar/', zh: '/zh/', hi: '/hi/', bn: '/bn/', id: '/id/', ur: '/ur/', sw: '/sw/' };
     if (!homes[lang]) return;
-    var onHome = /^\/(index\.html)?$/.test(location.pathname) || /^\/(en|de|es|pt|fr|uk|ru|ar)\/?(index\.html)?$/.test(location.pathname);
+    var onHome = /^\/(index\.html)?$/.test(location.pathname) || /^\/(en|de|es|pt|fr|uk|ru|ar|zh|hi|bn|id|ur|sw)\/?(index\.html)?$/.test(location.pathname);
     if ((lang !== 'pl' && lang !== 'en') || onHome) {
       try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
       location.href = homes[lang];
@@ -200,7 +200,7 @@
 
   function updateSwitcherButtons(lang) {
     document.querySelectorAll('.cc-jezyki-label').forEach(function (el) {
-      el.textContent = ({ pl: 'Języki', en: 'Languages', de: 'Sprachen', es: 'Idiomas', pt: 'Idiomas', fr: 'Langues', uk: 'Мови', ru: 'Языки', ar: 'اللغات' })[lang] || 'Języki';
+      el.textContent = ({ pl: 'Języki', en: 'Languages', de: 'Sprachen', es: 'Idiomas', pt: 'Idiomas', fr: 'Langues', uk: 'Мови', ru: 'Языки', ar: 'اللغات', zh: '语言', hi: 'भाषाएँ', bn: 'ভাষা', id: 'Bahasa', ur: 'زبانیں', sw: 'Lugha' })[lang] || 'Języki';
     });
     document.querySelectorAll('button.cc-jezyki-item').forEach(function (item) {
       var active = item.getAttribute('data-lang') === lang;
@@ -234,7 +234,13 @@
     { code: 'fr', name: 'Français', active: true },
     { code: 'uk', name: 'Українська', active: true },
     { code: 'ru', name: 'Русский', active: true },
-    { code: 'ar', name: 'العربية', active: true }
+    { code: 'ar', name: 'العربية', active: true },
+    { code: 'zh', name: '中文', active: true },
+    { code: 'hi', name: 'हिन्दी', active: true },
+    { code: 'bn', name: 'বাংলা', active: true },
+    { code: 'id', name: 'Bahasa Indonesia', active: true },
+    { code: 'ur', name: 'اردو', active: true },
+    { code: 'sw', name: 'Kiswahili', active: true }
   ];
 
   function ccJezykiEnabled() {
@@ -298,7 +304,7 @@
     }
 
     ccJezykiStyles();
-    var LABELS = { pl: 'Języki', en: 'Languages', de: 'Sprachen', es: 'Idiomas', pt: 'Idiomas', fr: 'Langues', uk: 'Мови', ru: 'Языки', ar: 'اللغات' }; var label = LABELS[current] || 'Języki';
+    var LABELS = { pl: 'Języki', en: 'Languages', de: 'Sprachen', es: 'Idiomas', pt: 'Idiomas', fr: 'Langues', uk: 'Мови', ru: 'Языки', ar: 'اللغات', zh: '语言', hi: 'भाषाएँ', bn: 'ভাষা', id: 'Bahasa', ur: 'زبانیں', sw: 'Lugha' }; var label = LABELS[current] || 'Języki';
     var soon = current === 'en' ? 'coming soon' : 'wkrótce';
     var globe = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>';
     var chevron = '<svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px"><path d="m6 9 6 6 6-6"/></svg>';
