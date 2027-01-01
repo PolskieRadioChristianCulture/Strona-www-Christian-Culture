@@ -15,17 +15,17 @@
 <meta property="og:image" content="https://polskieradio.cc/images/logo-christian-culture-czarka.svg">
 <link rel="icon" href="/images/logo-christian-culture-czarka.svg" type="image/svg+xml">
 <script>
-try{if(localStorage.getItem("cc-szabat-motyw")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}
+try{if(localStorage.getItem("cc-szabat-motyw-v2")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Szabat dla Rodzin","url":"https://polskieradio.cc/szabat/rodzina/","inLanguage":"pl","isPartOf":{"@type":"WebPage","name":"Portal szabatowy Christian Culture","url":"https://polskieradio.cc/szabat"}}
 </script>
 <style>
-:root{--czern:#0a0a0a;--biel:#ffffff;--pomarancz:#ff7a00;
+:root{color-scheme:light;--czern:#0a0a0a;--biel:#ffffff;--pomarancz:#ff7a00;
 --tlo:var(--biel);--tekst:var(--czern);--tekst-slaby:rgba(10,10,10,.76);
 --linia:rgba(10,10,10,.16);--karta:var(--biel);--karta-tlo:rgba(255,122,0,.09);
 --naglowek:rgba(255,255,255,.95)}
-html[data-theme="dark"]{--tlo:var(--czern);--tekst:var(--biel);--tekst-slaby:rgba(255,255,255,.8);
+html[data-theme="dark"]{color-scheme:dark;--tlo:var(--czern);--tekst:var(--biel);--tekst-slaby:rgba(255,255,255,.8);
 --linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,122,0,.14);
 --naglowek:rgba(10,10,10,.95)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -160,7 +160,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   document.getElementById('themeToggle').addEventListener('click', () => {
     const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
-    try { localStorage.setItem('cc-szabat-motyw', next); } catch(e){}
+    try { localStorage.setItem('cc-szabat-motyw-v2', next); } catch(e){}
   });
   const KEY = 'cc-szabat-rodzina-v1';
   let saved = {};

@@ -16,17 +16,17 @@
 <link rel="icon" href="/images/logo-christian-culture-czarka.svg" type="image/svg+xml">
 <script>
 /* Motyw: domyślnie jasny niezależnie od systemu; ciemny tylko po wyborze zapisanym w tej przeglądarce. */
-try{if(localStorage.getItem("cc-szabat-motyw")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}
+try{if(localStorage.getItem("cc-szabat-motyw-v2")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Szabat — sześć dni przygotowania i pokoju","url":"https://polskieradio.cc/szabat","inLanguage":"pl","isPartOf":{"@type":"WebSite","name":"Christian Culture","url":"https://polskieradio.cc/"},"about":"Szabat, sześć dni przygotowania, zachód słońca w piątek, modlitwa i błogosławieństwo"}
 </script>
 <style>
-:root{--czern:#0a0a0a;--biel:#ffffff;--pomarancz:#ff7a00;
+:root{color-scheme:light;--czern:#0a0a0a;--biel:#ffffff;--pomarancz:#ff7a00;
 --tlo:var(--biel);--tekst:var(--czern);--tekst-slaby:rgba(10,10,10,.74);
 --linia:rgba(10,10,10,.16);--karta:var(--biel);--karta-tlo:rgba(255,122,0,.08);
 --naglowek:rgba(255,255,255,.94)}
-html[data-theme="dark"]{--tlo:var(--czern);--tekst:var(--biel);--tekst-slaby:rgba(255,255,255,.78);
+html[data-theme="dark"]{color-scheme:dark;--tlo:var(--czern);--tekst:var(--biel);--tekst-slaby:rgba(255,255,255,.78);
 --linia:rgba(255,255,255,.18);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,122,0,.13);
 --naglowek:rgba(10,10,10,.94)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -624,7 +624,7 @@ function pokazMotyw(){
 motywBtn.addEventListener("click",function(){
   var ciemny=document.documentElement.getAttribute("data-theme")==="dark";
   document.documentElement.setAttribute("data-theme",ciemny?"light":"dark");
-  try{localStorage.setItem("cc-szabat-motyw",ciemny?"light":"dark")}catch(e){}
+  try{localStorage.setItem("cc-szabat-motyw-v2",ciemny?"light":"dark")}catch(e){}
   pokazMotyw();
 });
 pokazMotyw();

@@ -2,16 +2,17 @@
 <html lang="pl" data-theme="light">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Szabatowa Mapa Radości — Polska, Europa, Świat i Globus 3D | #nieNUDNYszabat</title>
 <meta name="description" content="Interaktywna mapa Polski, Europy, świata oraz obrotowy Globus 3D z pineskami zatwierdzonych miejsc spotkań #nieNUDNYszabat. Zero prywatnych adresów.">
 <link rel="canonical" href="https://polskieradio.cc/szabat/mapa/">
 <link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-<script>try{if(localStorage.getItem("cc-szabat-motyw")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<script>try{if(localStorage.getItem("cc-szabat-motyw-v2")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
-:root{--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--karta-tlo:rgba(255,117,24,.09);--naglowek:rgba(255,255,255,.95)}
-html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,117,24,.14);--naglowek:rgba(17,17,17,.95)}
+:root{color-scheme:light;--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--karta-tlo:rgba(255,117,24,.09);--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{color-scheme:dark;--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,117,24,.14);--naglowek:rgba(17,17,17,.95)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
 a{color:inherit}
@@ -126,7 +127,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   document.getElementById('themeToggle').addEventListener('click', () => {
     const n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', n);
-    try { localStorage.setItem('cc-szabat-motyw', n); } catch(e){}
+    try { localStorage.setItem('cc-szabat-motyw-v2', n); } catch(e){}
   });
 
   // Bezpłatny słownik współrzędnych (miasta Polski i Polonii — zero prywatnych adresów)
