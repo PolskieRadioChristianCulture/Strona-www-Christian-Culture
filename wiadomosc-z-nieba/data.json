@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:56:17.269Z",
+  "generatedAt": "2027-01-01T08:23:24.396Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-22",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-22",
-      "idempotencyKey": "wzn:2026-12-22:day:356",
-      "verse": {
-        "day": 356,
-        "reference": "Księga Izajasza 9,5",
-        "referencePl": "Księga Izajasza 9,5",
-        "text": "Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.",
-        "translation": "BCC",
-        "license": "Biblia Christian Culture (BCC) © Christian Culture",
-        "canonicalVerified": true,
-        "sha256": "99851ef077c44170b58f6ae9b051cea00f1686d85feffe70c3007470671ad733"
-      },
-      "themeId": "niepokoj",
-      "themeLabel": "Niepokój — zaufanie i Boży pokój",
-      "sections": {
-        "hook": "🕊️ Zanim pobiegniesz dalej, przeczytaj jedno zdanie o pokoju.",
-        "verseBlock": "📖 „Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.”\nKsięga Izajasza 9,5 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "Kiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🕊️ Zanim pobiegniesz dalej, przeczytaj jedno zdanie o pokoju.\n\n📖 „Bo dziecię narodziło się nam, syn został nam dany, i władza spocznie na jego ramieniu; i nazwą imię jego: Cudowny Doradca, Bóg Mocny, Ojciec Wieczności, Książę Pokoju.”\nKsięga Izajasza 9,5 — przekład Biblia Christian Culture (BCC).\n\nKiedy myśli krążą wokół jutra i rzeczy, na które nie mamy wpływu, łatwo stracić wewnętrzną równowagę. To słowo przypomina, że pokój przychodzi wtedy, gdy oddajemy Bogu to, czego sami nie potrafimy poskładać. W dzisiejszych obowiązkach zrób krok z zaufaniem, zamiast z lękiem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-22.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 9,5"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 275 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-23",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-23",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-26",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-27",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-28",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-29",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-30",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-31",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-31",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 268 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2027-01-01",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2027-01-01",
+      "idempotencyKey": "wzn:2027-01-01:day:1",
+      "verse": {
+        "day": 1,
+        "reference": "Psalm 90,17",
+        "referencePl": "Psalm 90,17",
+        "text": "Niech przychylność Pana, naszego Boga, będzie nad nami i utwierdź nad nami dzieło naszych rąk; dzieło naszych rąk utwierdź.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "f3b19e0a6ea9cd551a3e75f6afc53a01d899fee51339a86f9d7a1c7998677cc8"
+      },
+      "themeId": "wdziecznosc",
+      "themeLabel": "Wdzięczność — dostrzeganie dobra",
+      "sections": {
+        "hook": "📩 Krótka wiadomość na dziś: wdzięczność zmienia spojrzenie na cały dzień.",
+        "verseBlock": "📖 „Niech przychylność Pana, naszego Boga, będzie nad nami i utwierdź nad nami dzieło naszych rąk; dzieło naszych rąk utwierdź.”\nPsalm 90,17 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Wdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Krótka wiadomość na dziś: wdzięczność zmienia spojrzenie na cały dzień.\n\n📖 „Niech przychylność Pana, naszego Boga, będzie nad nami i utwierdź nad nami dzieło naszych rąk; dzieło naszych rąk utwierdź.”\nPsalm 90,17 — przekład Biblia Christian Culture (BCC).\n\nWdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-01.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Psalm 90,17"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 269 zn."
           },
           {
             "id": "publisher_disclosed",
