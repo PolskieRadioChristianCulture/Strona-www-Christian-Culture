@@ -16776,6 +16776,30 @@ html body.cc-dolna-belka-widoczna .lumina-bottom-nav{transform:translateY(0)!imp
   setTimeout(update,400);
 })();
 </script>
+<style id="cc-hero-mobile-0104">
+/* LUMINA 01.01.2027 01:04 — zrzut Czarka z telefonu: hero mobilne bylo
+   pusta biala sciana. Przyczyny: (1) sekcja hero miala wymuszone
+   min-height:640px, a tekst z karta Witaj stal na gorze, wiec pod karta
+   zostawala ogromna pusta przestrzen; (2) grafika byla absolutnie
+   doczepiona do dolu tej pustej sekcji i jej widocznosc zalezala od
+   klasy rotacji v6 (opacity:0 bez klasy), wiec przy opoznionym/blednym
+   starcie skryptu zdjecia nie bylo wcale. Naprawa tylko mobilnie:
+   hero w przeplywie dokumentu — tekst i karta Witaj, zaraz pod nimi
+   grafika 16:9 w calosci, potem kafelki. Bez pustej wysokosci.
+   Pierwsze zdjecie widoczne od razu, takze przed startem rotacji;
+   rotacja v6 ping-pong bez zmian (widocznej warstwy nie ruszamy). */
+@media(max-width:700px){
+ html body .hero-section{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;width:100%!important;min-height:0!important;height:auto!important;aspect-ratio:auto!important;padding:24px 20px 18px!important;gap:18px!important}
+ html body .hero-content{order:1!important;width:100%!important;max-width:100%!important;margin:0!important;padding:0!important}
+ html body .hero-overlay{display:none!important}
+ html body .hero-bg{order:2!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important;flex:0 0 auto!important;overflow:hidden!important;border-radius:18px!important;background:#ffffff!important}
+ html[data-lumina-theme="dark"] body .hero-bg{background:#0a0a0a!important}
+ html body .hero-bg img#heroBgImg,
+ html body .hero-bg img#ccHeroTopImg{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:right center!important;-webkit-mask-image:none!important;mask-image:none!important}
+ html body .hero-bg img#heroBgImg:not(.cc-hero-v6-reset){opacity:1!important}
+ html body .cc-hero-tiles{margin:14px auto 24px!important}
+}
+</style>
 </body>
 </html>
 
