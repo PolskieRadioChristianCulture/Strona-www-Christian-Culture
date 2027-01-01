@@ -1403,9 +1403,9 @@ function loadDailyCourseLessons() {
 
   // Wczytaj lekcje z plików HTML w akademia/kurscodzienny (np. Miesiąc 2: Księga Wyjścia)
   try {
-    const nowWarsaw = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Warsaw' }));
-    const wy = nowWarsaw.getFullYear(), wm = nowWarsaw.getMonth() + 1, wd = nowWarsaw.getDate();
-    const todayCycleDay = (wy === 2026 && wm === 10) ? wd : (wy === 2026 && wm === 11) ? 31 + wd : (wy === 2026 && wm === 12) ? 61 + wd : 55;
+    const warsawStr = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Warsaw' });
+    const [wy, wm, wd] = warsawStr.split('-').map(Number);
+    const todayCycleDay = Math.max(1, Math.floor((Date.UTC(wy, wm - 1, wd) - Date.UTC(2026, 9, 1)) / 86400000) + 1);
     const plMonths = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
     const todayDatePl = `${wd} ${plMonths[wm - 1]} ${wy}`;
 
@@ -1427,6 +1427,8 @@ function loadDailyCourseLessons() {
         const description = descMatch ? descMatch[1].trim() : `Kurs Codzienny Pisma Świętego — Dzień ${num}.`;
         const isToday = num === todayCycleDay;
 
+        const bookTag = num <= 31 ? "księga rodzaju" : num <= 61 ? "księga wyjścia" : num <= 96 ? "księga kapłańska" : "kurs codzienny";
+
         lessons.push({
           title,
           category: "Biblia i formacja",
@@ -1438,7 +1440,7 @@ function loadDailyCourseLessons() {
             `dzień ${num}`,
             `dzien ${num}`,
             `lekcja ${num}`,
-            "księga wyjścia",
+            bookTag,
             "lekcja biblijna",
             "rozważanie",
             ...(isToday ? [`lekcja ${num} na dziś`, "lekcja na dziś", "rozważanie na dziś", "słowo na dziś", todayDatePl, "dzisiaj", "dziś"] : [])

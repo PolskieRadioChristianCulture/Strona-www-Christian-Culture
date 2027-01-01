@@ -61,9 +61,9 @@ export async function updateSearchRecommendations() {
   };
 
   // 2. Sprawdź dzisiejszą lekcję Kursu Codziennego
-  let cycleDay = dayOfMonth;
-  if (now.getFullYear() === 2026 && now.getMonth() === 10) cycleDay = 31 + dayOfMonth;
-  else if (now.getFullYear() === 2026 && now.getMonth() === 11) cycleDay = 61 + dayOfMonth;
+  const warsawIso = now.toLocaleDateString('en-CA', { timeZone: 'Europe/Warsaw' });
+  const [wy, wm, wd] = warsawIso.split('-').map(Number);
+  const cycleDay = Math.max(1, Math.floor((Date.UTC(wy, wm - 1, wd) - Date.UTC(2026, 9, 1)) / 86400000) + 1);
   const cycleDayPad = String(cycleDay).padStart(2, "0");
   const latestLesson = {
     title: `Lekcja Dnia: Z Biblią za Pan Brat (Dzień ${cycleDay})`,

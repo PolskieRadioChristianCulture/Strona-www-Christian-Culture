@@ -16,10 +16,10 @@ const kursyKurscodziennyIndex = path.join(ROOT, 'kursy/kurscodzienny/index.html'
 function getCycleDayForDate(d = new Date()) {
   const warsawStr = d.toLocaleDateString('en-CA', { timeZone: 'Europe/Warsaw' });
   const [y, m, day] = warsawStr.split('-').map(Number);
-  if (y === 2026 && m === 10) return day;
-  if (y === 2026 && m === 11) return 31 + day;
-  if (y === 2026 && m === 12) return 61 + day;
-  return 39;
+  const startUtc = Date.UTC(2026, 9, 1); // Dzień 1 = 1 października 2026
+  const currentUtc = Date.UTC(y, m - 1, day);
+  const diffDays = Math.floor((currentUtc - startUtc) / 86400000) + 1;
+  return diffDays >= 1 ? diffDays : 1;
 }
 
 const cliDay = process.argv[2] ? parseInt(process.argv[2], 10) : null;
@@ -29,11 +29,29 @@ const currentDayPad = String(currentDay).padStart(2, '0');
 const prevDayPad = String(prevDay).padStart(2, '0');
 
 const monthNamesCaps = {
+  1: 'STYCZNIA',
+  2: 'LUTEGO',
+  3: 'MARCA',
+  4: 'KWIETNIA',
+  5: 'MAJA',
+  6: 'CZERWCA',
+  7: 'LIPCA',
+  8: 'SIERPNIA',
+  9: 'WRZEŚNIA',
   10: 'PAŹDZIERNIKA',
   11: 'LISTOPADA',
   12: 'GRUDNIA'
 };
 const monthNamesTitle = {
+  1: 'Stycznia',
+  2: 'Lutego',
+  3: 'Marca',
+  4: 'Kwietnia',
+  5: 'Maja',
+  6: 'Czerwca',
+  7: 'Lipca',
+  8: 'Sierpnia',
+  9: 'Września',
   10: 'Października',
   11: 'Listopada',
   12: 'Grudnia'
@@ -44,7 +62,7 @@ const monthNum = cycleDate.getUTCMonth() + 1;
 const dayOfMonth = cycleDate.getUTCDate();
 const monthCaps = monthNamesCaps[monthNum];
 const monthTitle = monthNamesTitle[monthNum];
-const year = '2026';
+const year = String(cycleDate.getUTCFullYear());
 
 console.log(`🔄 Rozpoczynam synchronizację Akademii i Kursu Codziennego (Dzień ${currentDay} • ${dayOfMonth} ${monthTitle} ${year})...`);
 
