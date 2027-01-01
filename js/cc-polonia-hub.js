@@ -47,6 +47,8 @@
 
   // 2. LOGIKA JĘZYKA (PL | EN)
   function getCurrentLang() {
+    var m = location.pathname.match(/^\/(en|de|es|pt|fr|uk|ru|ar)(\/|$)/);
+    if (m) return m[1];
     if (window.CCHomeLanguage) return window.CCHomeLanguage.get();
     try {
       var choice = localStorage.getItem(STORAGE_KEY);
@@ -57,7 +59,14 @@
   }
 
   function setLanguage(lang) {
-    if (lang !== 'pl' && lang !== 'en') return;
+    var homes = { pl: '/', en: '/en/', de: '/de/', es: '/es/', pt: '/pt/', fr: '/fr/', uk: '/uk/', ru: '/ru/', ar: '/ar/' };
+    if (!homes[lang]) return;
+    var onHome = /^\/(index\.html)?$/.test(location.pathname) || /^\/(en|de|es|pt|fr|uk|ru|ar)\/?(index\.html)?$/.test(location.pathname);
+    if ((lang !== 'pl' && lang !== 'en') || onHome) {
+      try { localStorage.setItem(STORAGE_KEY, lang); } catch (_) {}
+      location.href = homes[lang];
+      return;
+    }
     if (window.CCHomeLanguage) {
       window.CCHomeLanguage.choose(lang);
       return;
@@ -191,7 +200,7 @@
 
   function updateSwitcherButtons(lang) {
     document.querySelectorAll('.cc-jezyki-label').forEach(function (el) {
-      el.textContent = lang === 'en' ? 'Languages' : 'Języki';
+      el.textContent = ({ pl: 'Języki', en: 'Languages', de: 'Sprachen', es: 'Idiomas', pt: 'Idiomas', fr: 'Langues', uk: 'Мови', ru: 'Языки', ar: 'اللغات' })[lang] || 'Języki';
     });
     document.querySelectorAll('button.cc-jezyki-item').forEach(function (item) {
       var active = item.getAttribute('data-lang') === lang;
@@ -219,13 +228,13 @@
   var CC_LANGUAGES = [
     { code: 'pl', name: 'Polski', active: true },
     { code: 'en', name: 'English', active: true },
-    { code: 'de', name: 'Deutsch', active: false },
-    { code: 'es', name: 'Español', active: false },
-    { code: 'pt', name: 'Português', active: false },
-    { code: 'fr', name: 'Français', active: false },
-    { code: 'uk', name: 'Українська', active: false },
-    { code: 'ru', name: 'Русский', active: false },
-    { code: 'ar', name: 'العربية', active: false }
+    { code: 'de', name: 'Deutsch', active: true },
+    { code: 'es', name: 'Español', active: true },
+    { code: 'pt', name: 'Português', active: true },
+    { code: 'fr', name: 'Français', active: true },
+    { code: 'uk', name: 'Українська', active: true },
+    { code: 'ru', name: 'Русский', active: true },
+    { code: 'ar', name: 'العربية', active: true }
   ];
 
   function ccJezykiEnabled() {
@@ -289,7 +298,7 @@
     }
 
     ccJezykiStyles();
-    var label = current === 'en' ? 'Languages' : 'Języki';
+    var LABELS = { pl: 'Języki', en: 'Languages', de: 'Sprachen', es: 'Idiomas', pt: 'Idiomas', fr: 'Langues', uk: 'Мови', ru: 'Языки', ar: 'اللغات' }; var label = LABELS[current] || 'Języki';
     var soon = current === 'en' ? 'coming soon' : 'wkrótce';
     var globe = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>';
     var chevron = '<svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px"><path d="m6 9 6 6 6-6"/></svg>';
