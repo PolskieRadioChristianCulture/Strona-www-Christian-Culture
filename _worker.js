@@ -2604,6 +2604,20 @@ export default {
       decodedP = p;
     }
 
+    // Portal szabatowy (#nieNUDNYszabat): obsługa polskich znaków i kanonicznych ścieżek.
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      if (decodedP === '/szabat/młodzież') {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/szabat/mlodziez/';
+        return Response.redirect(redirectUrl.toString(), 301);
+      }
+      if (decodedP === '/szabat/nienudny-szabat' || decodedP === '/szabat/nie-nudny-szabat') {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/szabat/nienudnyszabat/';
+        return Response.redirect(redirectUrl.toString(), 301);
+      }
+    }
+
     // LUMINA — jeden kanoniczny adres /lumina (2026-12-19).
     // Dawne /mess, /randka i aliasy czatu -> 301 /lumina; /Tablica = Tablica Christian Culture (stare ?post= -> /lumina-tablica).
     // Parametry zapytania (np. ?room=tv_bcm24, ?post=...) są zachowywane.
