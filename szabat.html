@@ -48,6 +48,13 @@ header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom
 .portal-nazwa{margin-left:auto;text-align:right;font-weight:850;letter-spacing:.16em;text-transform:uppercase;font-size:.92rem}
 .portal-nazwa span{color:var(--pomarancz)}
 .portal-nazwa small{display:block;letter-spacing:.03em;text-transform:none;font-weight:600;color:var(--tekst-slaby);font-size:.8rem}
+/* Gwiazdka Ulubionych (cc-favorites) siedzi W nagłówku, konturowa
+   pomarańczowa, nigdy jako pływający złoty okrąg nad panelem (Czarek 2027-01-01). */
+.header-actions{display:flex;align-items:center;flex:none}
+.header-actions .cc-topbar-fav-btn{width:44px;height:44px;min-width:44px;min-height:44px;margin:0;border:1.5px solid var(--pomarancz);border-radius:50%;background:transparent;color:var(--pomarancz);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.header-actions .cc-topbar-fav-btn:hover,.header-actions .cc-topbar-fav-btn.is-active{background:transparent!important;border-color:var(--pomarancz)!important;color:var(--pomarancz)!important;box-shadow:none!important;transform:none}
+.header-actions .cc-topbar-fav-btn svg{width:22px;height:22px;fill:none!important;stroke:var(--pomarancz)!important}
+body.panel-otwarty .cc-floating-topbar-wrap{display:none!important}
 main{max-width:1180px;margin:0 auto;padding:0 20px 76px}
 /* Hero z licznikiem */
 .hero{text-align:center;padding:52px 8px 34px;border-bottom:1px solid var(--linia)}
@@ -218,8 +225,9 @@ body{padding-bottom:76px}
 @media(max-width:640px){.dni{grid-template-columns:1fr}.artykul{padding:30px 22px}}
 @media(max-width:430px){
 .brand small,.portal-nazwa small{display:none}
-.portal-nazwa{font-size:.82rem}
-.bar{padding:12px 14px}
+.portal-nazwa{display:none}
+.bar{padding:12px 14px;gap:10px}
+.brand{letter-spacing:.06em}
 main{padding:0 14px 76px}
 .stan{padding:24px 14px 20px}
 .btn{width:100%}
@@ -244,6 +252,7 @@ body,.panel,.zaslona,.btn,.pasek i,summary svg{transition:none}
       <span>CHRISTIAN CULTURE<small>Media bliżej Boga</small></span>
     </a>
     <p class="portal-nazwa">Portal <span>szabatowy</span><small>Sześć dni przygotowania i&nbsp;pokoju</small></p>
+    <div class="header-actions" aria-label="Akcje nagłówka"></div>
   </div>
 </header>
 
@@ -335,11 +344,9 @@ body,.panel,.zaslona,.btn,.pasek i,summary svg{transition:none}
     <p class="lead">Od&nbsp;zachodu słońca w&nbsp;piątek do&nbsp;zachodu słońca w&nbsp;sobotę Bóg daje nam czas pokoju. Zobacz, ile czasu pozostało w&nbsp;Twoim czasie lokalnym, i&nbsp;przygotuj serce oraz dom bez pośpiechu.</p>
     <p class="mysl">Dobre przygotowanie do&nbsp;szabatu zaczyna się już <span>w&nbsp;pierwszy dzień tygodnia.</span></p>
     <nav aria-label="Wersje portalu szabatowego" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px">
-      <a href="/szabat" aria-current="page" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--pomarancz);border:1.5px solid var(--pomarancz);color:var(--czern);text-decoration:none;font-weight:800;font-size:.9rem">Portal główny</a>
-      <a href="/szabat/dzieci/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.9rem">Dla dzieci</a>
-      <a href="/szabat/mlodziez/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.9rem">Dla młodzieży</a>
-      <a href="/szabat/rodzina/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.9rem">Rodzina</a>
-      <a href="/szabat/nienudnyszabat/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--pomarancz);color:var(--pomarancz);text-decoration:none;font-weight:800;font-size:.9rem">#nieNUDNYszabat</a>
+      <a href="/szabat" aria-current="page" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--pomarancz);border:1.5px solid var(--pomarancz);color:var(--czern);text-decoration:none;font-weight:800;font-size:.92rem">Portal główny</a>
+      <a href="/szabat/dzieci/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.92rem">Dla dzieci</a>
+      <a href="/szabat/mlodziez/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.92rem">Dla młodzieży</a>
     </nav>
 
     <div class="stan" aria-live="polite">
