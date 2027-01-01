@@ -76,6 +76,15 @@ h2 span{color:var(--pomarancz)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--tekst-slaby);font-size:.9rem;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Wspólna nawigacja portalu szabatowego — te same pozycje na każdej stronie. */
+.portal-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:1180px;margin:0 auto;padding:18px 12px 6px}
+.portal-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia,rgba(127,127,127,.45));color:inherit;text-decoration:none;font-weight:750;font-size:.9rem;line-height:1.2;text-align:center}
+.portal-nav a:hover{border-color:#ff7a00;color:#ff7a00}
+.portal-nav a:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+.portal-nav a[aria-current="page"]{background:#ff7a00;border-color:#ff7a00;color:#111111}
+.portal-nav a[aria-current="page"]:hover{color:#111111}
+@media(max-width:560px){.portal-nav{gap:6px;padding:14px 8px 4px}.portal-nav a{padding:0 11px;font-size:.85rem}}
 </style>
 </head>
 <body>
@@ -94,13 +103,19 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
 </header>
 
 <main id="tresc">
-  <nav class="subnav" aria-label="Wersje portalu szabatowego">
-    <a href="/szabat">Portal główny</a>
-    <a href="/szabat/dzieci/">Dla dzieci</a>
-    <a href="/szabat/mlodziez/">Dla młodzieży</a>
-    <a href="/szabat/rodzina/" aria-current="page">Rodzina</a>
-    <a href="/szabat/nienudnyszabat/">#nieNUDNYszabat</a>
-  </nav>
+  <nav class="subnav portal-nav" aria-label="Nawigacja portalu szabatowego">
+      <a href="/szabat">Portal główny</a>
+      <a href="/szabat/nienudnyszabat/">#nieNUDNYszabat</a>
+      <a href="/szabat/dzieci/">Dla dzieci</a>
+      <a href="/szabat/mlodziez/">Dla młodzieży</a>
+      <a href="/szabat/rodzina/" aria-current="page">Rodzina</a>
+      <a href="/szabat/dolacz/">Dołącz</a>
+      <a href="/szabat/spolecznosc/">Lista Radości</a>
+      <a href="/szabat/mapa/">Mapa Radości</a>
+      <a href="/szabat/wydarzenia/">Wydarzenia</a>
+      <a href="/szabat/regulamin/">Regulamin</a>
+      <a href="/szabat/prywatnosc/">Prywatność</a>
+    </nav>
 
   <section class="hero" style="border-top:none">
     <p class="eyebrow">Szabat pokoleń · Dom pokoju</p>
