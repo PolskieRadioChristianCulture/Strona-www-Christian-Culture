@@ -1283,5 +1283,13 @@
 /ksiazki/sylwestrowa-samotnosc /sylwestrowa-samotnosc 301
 /ksiazki/sylwestrowa-samotnosc/ /sylwestrowa-samotnosc 301
 
+# === PORTAL SZABATOWY — przyjazne ścieżki z polskimi znakami ===
+/szabat/dzieci /szabat/dzieci/ 301
+/szabat/mlodziez /szabat/mlodziez/ 301
+/szabat/młodzież /szabat/mlodziez/ 301
+/szabat/młodzież/ /szabat/mlodziez/ 301
+/szabat/m%C5%82odzie%C5%BC /szabat/mlodziez/ 301
+/szabat/m%C5%82odzie%C5%BC/ /szabat/mlodziez/ 301
+
 # CCN News React SPA fallback (statyczne strony miast /news/<miasto>/ mają priorytet)
 /news/* /news/index.html 200
