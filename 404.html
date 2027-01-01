@@ -566,6 +566,160 @@
       min-height: 18px;
     }
 
+
+    /* Interactive report modal (works even without desktop mail client!) */
+    .cc-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(3, 4, 7, 0.80);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .cc-modal-backdrop[hidden] { display: none; }
+    .cc-modal {
+      width: 100%;
+      max-width: 520px;
+      background: #0E1015;
+      border: 1px solid rgba(196, 163, 90, 0.48);
+      border-radius: 18px;
+      padding: 24px 22px 22px;
+      color: var(--text);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+      text-align: left;
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+    .cc-modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .cc-modal-head h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .cc-modal-close {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.06);
+      color: #FFFFFF;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cc-modal-close:hover, .cc-modal-close:focus-visible {
+      background: rgba(255, 122, 0, 0.25);
+      border-color: var(--orange);
+      outline: none;
+    }
+    .cc-modal-sub {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .cc-modal-sub strong { color: var(--gold-light); }
+    .cc-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .cc-field label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.04em;
+    }
+    .cc-field input, .cc-field textarea {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #07080B;
+      color: #FFFFFF;
+      padding: 11px 13px;
+      font: 14px/1.45 'Inter', system-ui, sans-serif;
+    }
+    .cc-field input:focus, .cc-field textarea:focus {
+      outline: none;
+      border-color: var(--orange);
+    }
+    .cc-modal-actions {
+      display: grid;
+      gap: 9px;
+      margin-top: 14px;
+    }
+    .cc-modal-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--orange);
+      border: 1px solid var(--orange);
+      color: #FFFFFF;
+      font: 700 14px/1 'Inter', system-ui, sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .cc-modal-btn-primary:hover, .cc-modal-btn-primary:focus-visible {
+      background: var(--orange-hover);
+      outline: none;
+    }
+    .cc-modal-btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+    .cc-modal-btn-sec {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+      font: 600 13px/1 'Inter', system-ui, sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .cc-modal-btn-sec:hover, .cc-modal-btn-sec:focus-visible {
+      background: rgba(255, 255, 255, 0.13);
+      border-color: var(--gold-line);
+      outline: none;
+    }
+    .cc-modal-status {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--gold-light);
+      min-height: 18px;
+      text-align: center;
+    }
+    @media (max-width: 480px) {
+      .cc-modal-btn-row { grid-template-columns: 1fr; }
+    }
+
   </style>
 </head>
 <body>
@@ -639,10 +793,10 @@
           Napisz do&nbsp;nas na&nbsp;<a href="mailto:kontakt@polskieradio.cc" id="requestEmailLink">kontakt@polskieradio.cc</a>&nbsp;— chętnie przygotujemy taką stronę i&nbsp;dodamy ją do&nbsp;Christian Culture.
         </p>
         <div class="request-actions">
-          <a href="mailto:kontakt@polskieradio.cc?subject=Pro%C5%9Bba%20o%20now%C4%85%20stron%C4%99%20w%20Christian%20Culture" class="btn-request" id="requestPageBtn">
+          <button type="button" class="btn-request" id="requestPageBtn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
             <span>Zgłoś pomysł na&nbsp;stronę</span>
-          </a>
+          </button>
           <button type="button" class="btn-copy-mail" id="copyEmailBtn" data-email="kontakt@polskieradio.cc">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
             <span>Kopiuj adres e-mail</span>
@@ -696,6 +850,45 @@
       </footer>
     </section>
   </main>
+
+  
+  <div id="ccRequestModal" class="cc-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ccModalTitle" hidden>
+    <div class="cc-modal">
+      <div class="cc-modal-head">
+        <h3 id="ccModalTitle">Zgłoś pomysł na stronę</h3>
+        <button type="button" class="cc-modal-close" id="ccModalClose" aria-label="Zamknij okno">×</button>
+      </div>
+      <p class="cc-modal-sub">
+        Twoje zgłoszenie wyślemy na adres <strong>kontakt@polskieradio.cc</strong>. Działa nawet bez programu pocztowego na komputerze.
+      </p>
+      <div class="cc-field">
+        <label for="ccReqPath">Szukany adres</label>
+        <input type="text" id="ccReqPath" readonly>
+      </div>
+      <div class="cc-field">
+        <label for="ccReqDesc">Jakiej strony brakuje?</label>
+        <textarea id="ccReqDesc" rows="3" placeholder="Opisz krótko temat lub stronę, którą mamy zbudować..."></textarea>
+      </div>
+      <div class="cc-field">
+        <label for="ccReqFrom">Twój e-mail (opcjonalnie)</label>
+        <input type="email" id="ccReqFrom" placeholder="np. jan@example.com">
+      </div>
+      <div class="cc-modal-actions">
+        <a id="ccSendGmailBtn" class="cc-modal-btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kontakt@polskieradio.cc" target="_blank" rel="noopener noreferrer">
+          Wyślij przez Gmail w przeglądarce
+        </a>
+        <div class="cc-modal-btn-row">
+          <a id="ccSendMailtoBtn" class="cc-modal-btn-sec" href="mailto:kontakt@polskieradio.cc">
+            Program pocztowy
+          </a>
+          <button type="button" id="ccCopyFullMsgBtn" class="cc-modal-btn-sec">
+            Kopiuj wiadomość
+          </button>
+        </div>
+      </div>
+      <div class="cc-modal-status" id="ccModalStatus" aria-live="polite"></div>
+    </div>
+  </div>
 
   <audio id="cc404Audio" preload="none" src="https://stream.zeno.fm/s3j4gvzv93vvv"></audio>
 
@@ -1104,7 +1297,7 @@
         if (q) bodyLines.push('- Czego szukałem: ' + q);
         bodyLines.push('', 'Proszę, zbudujcie taką stronę w ekosystemie Christian Culture.', '', 'Pozdrawiam!');
         var href = 'mailto:kontakt@polskieradio.cc?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyLines.join('\n'));
-        if (reqBtn) reqBtn.setAttribute('href', href);
+        // reqBtn opens interactive modal
         if (reqEmailLink) reqEmailLink.setAttribute('href', href);
         if (footerReport) footerReport.setAttribute('href', href);
       }
@@ -1126,6 +1319,94 @@
             });
           } else {
             if (copyFeedback) copyFeedback.textContent = 'Adres e-mail: ' + email;
+          }
+        });
+      }
+
+
+      // 6. Interactive missing-page request modal (works without desktop mail app!)
+      var modal = document.getElementById('ccRequestModal');
+      var modalClose = document.getElementById('ccModalClose');
+      var reqPathInput = document.getElementById('ccReqPath');
+      var reqDescInput = document.getElementById('ccReqDesc');
+      var reqFromInput = document.getElementById('ccReqFrom');
+      var sendGmailBtn = document.getElementById('ccSendGmailBtn');
+      var sendMailtoBtn = document.getElementById('ccSendMailtoBtn');
+      var copyFullMsgBtn = document.getElementById('ccCopyFullMsgBtn');
+      var modalStatus = document.getElementById('ccModalStatus');
+
+      function buildReportPayload() {
+        var addr = (reqPathInput && reqPathInput.value) || missingPath || '/';
+        var desc = (reqDescInput && reqDescInput.value.trim()) || (searchInput && searchInput.value.trim()) || '';
+        var from = (reqFromInput && reqFromInput.value.trim()) || '';
+        var subject = desc
+          ? 'Prośba o nową stronę w Christian Culture: ' + desc.slice(0, 80)
+          : 'Prośba o nową stronę w Christian Culture (' + addr + ')';
+        var lines = [
+          'Cześć Christian Culture,',
+          '',
+          'Szukałem na polskieradio.cc strony, której jeszcze nie znalazłem:',
+          '- Szukany adres: ' + addr,
+        ];
+        if (desc) lines.push('- Opis / czego szukam: ' + desc);
+        if (from) lines.push('- Mój e-mail kontaktowy: ' + from);
+        lines.push('', 'Proszę, zbudujcie taką stronę w ekosystemie Christian Culture.', '', 'Pozdrawiam!');
+        return { to: 'kontakt@polskieradio.cc', subject: subject, body: lines.join('\n') };
+      }
+
+      function syncModalLinks() {
+        var p = buildReportPayload();
+        if (sendGmailBtn) {
+          sendGmailBtn.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(p.to) +
+            '&su=' + encodeURIComponent(p.subject) + '&body=' + encodeURIComponent(p.body);
+        }
+        if (sendMailtoBtn) {
+          sendMailtoBtn.href = 'mailto:' + p.to + '?subject=' + encodeURIComponent(p.subject) + '&body=' + encodeURIComponent(p.body);
+        }
+      }
+
+      function openReportModal(ev) {
+        if (ev) ev.preventDefault();
+        if (!modal) return;
+        if (reqPathInput) reqPathInput.value = missingPath || '/';
+        if (reqDescInput && !reqDescInput.value && searchInput && searchInput.value.trim()) {
+          reqDescInput.value = searchInput.value.trim();
+        }
+        if (modalStatus) modalStatus.textContent = '';
+        syncModalLinks();
+        modal.hidden = false;
+        if (reqDescInput) reqDescInput.focus();
+      }
+
+      function closeReportModal() {
+        if (modal) modal.hidden = true;
+      }
+
+      if (reqBtn) reqBtn.addEventListener('click', openReportModal);
+      if (footerReport) footerReport.addEventListener('click', openReportModal);
+      if (modalClose) modalClose.addEventListener('click', closeReportModal);
+      if (modal) {
+        modal.addEventListener('click', function (ev) { if (ev.target === modal) closeReportModal(); });
+      }
+      document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && modal && !modal.hidden) closeReportModal();
+      });
+      if (reqDescInput) reqDescInput.addEventListener('input', syncModalLinks);
+      if (reqFromInput) reqFromInput.addEventListener('input', syncModalLinks);
+
+      if (copyFullMsgBtn) {
+        copyFullMsgBtn.addEventListener('click', function () {
+          var p = buildReportPayload();
+          var full = 'Do: ' + p.to + '\nTemat: ' + p.subject + '\n\n' + p.body;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(full).then(function () {
+              if (modalStatus) modalStatus.textContent = 'Skopiowano całą wiadomość! Wklej ją do swojej poczty.';
+              copyFullMsgBtn.textContent = 'Skopiowano!';
+            }).catch(function () {
+              if (modalStatus) modalStatus.textContent = 'Wyślij na: kontakt@polskieradio.cc';
+            });
+          } else {
+            if (modalStatus) modalStatus.textContent = 'Wyślij na: kontakt@polskieradio.cc';
           }
         });
       }
