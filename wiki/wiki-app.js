@@ -596,8 +596,8 @@ function renderRules() {
     <p>Każdy artykuł wyraźnie odróżnia fakty historyczne, sporne hipotezy, stanowiska poszczególnych denominacji oraz zastosowanie duchowe lub komentarz Christian Culture. Zakazane są zmyślone źródła, plagiat i ataki osobiste.</p>
     <h2>3. Udział AI i weryfikacja</h2>
     <p>Wsparcie narzędzi AI jest jawnie oznaczane w metadanych redakcyjnych. Żaden agent AI nie publikuje zmian samodzielnie — publikacja wymaga zatwierdzenia przez uprawnionego redaktora lub recenzenta.</p>
-    <h2>4. Proponowana licencja treści</h2>
-    <p>Proponowana licencja dla własnych artykułów społecznościowych: <strong>CC BY-SA 4.0</strong> (<em>status: projekt do zatwierdzenia przez Prezesa Christian Culture przed otwarciem pełnej edycji publicznej</em>). Zdjęcia, przekłady i nagrania zachowują odrębne prawa autorskie.</p>
+    <h2>4. Licencja treści (zatwierdzona)</h2>
+    <p>Własne artykuły tekstowe Wiki Culture są udostępniane na otwartej licencji <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener noreferrer"><strong>Creative Commons BY-SA 4.0</strong></a> (<em>zatwierdzone przez Prezesa Christian Culture — Cezarego Rogowskiego dnia 1 stycznia 2027 r.</em>). Można je bezpłatnie udostępniać i rozwijać z podaniem źródła oraz linku do Wiki Culture na tych samych zasadach. Logo, nazwa, Biblia Christian Culture, zdjęcia i nagrania audio zachowują odrębne prawa autorskie.</p>
     <h2>5. Prywatność (RODO) i zgłoszenia</h2>
     <p>Minimalizujemy dane: nie publikujemy adresów e-mail współtwórców. Zgłoszenia błędów i naruszeń praw autorskich przyjmujemy poprzez przycisk „Zgłoś błąd” przy każdym haśle lub przez <a href="/biblia-christian-culture/zglos-uwage/">formularz CC</a>.</p>
   </article></div>`;

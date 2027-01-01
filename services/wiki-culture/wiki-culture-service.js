@@ -341,7 +341,9 @@ export async function handleWikiCultureApi(request, env, deps = {}) {
           subtitle: 'Chrześcijańska Encyklopedia Wiedzy',
           motto: 'Poznawaj. Studiuj. Weryfikuj. Wzrastaj.',
           logo: '/images/logo-christian-culture-zloty-glob.png',
-          licenseProposal: 'CC BY-SA 4.0 (projekt do zatwierdzenia przez Prezesa CC)'
+          license: 'CC BY-SA 4.0',
+          licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.pl',
+          licenseApprovedAt: '2027-01-01'
         },
         stats: {
           articles: Number(statsRow?.articles || 0),
