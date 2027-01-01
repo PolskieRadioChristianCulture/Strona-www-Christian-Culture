@@ -76,10 +76,10 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   <p class="lead">Przełączaj między mapą <strong>Polski</strong>, <strong>Europy</strong>, <strong>świata</strong> i&nbsp;obrotowym <strong>Globusem 3D</strong>. Pineski pojawiają się wyłącznie dla zatwierdzonych, publicznych miejsc spotkań (zero prywatnych adresów).</p>
 
   <div class="mode-tabs" role="tablist" aria-label="Widok mapy">
-    <button type="button" class="mtab active" data-mode="pl">Polska</button>
+    <button type="button" class="mtab" data-mode="pl">Polska</button>
     <button type="button" class="mtab" data-mode="eu">Europa</button>
     <button type="button" class="mtab" data-mode="world">Świat</button>
-    <button type="button" class="mtab" data-mode="globe">Globus 3D</button>
+    <button type="button" class="mtab active" data-mode="globe">Globus 3D</button>
   </div>
 
   <div class="map-toolbar">
@@ -94,7 +94,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     <div id="leafletMap" aria-label="Interaktywna mapa miejsc #nieNUDNYszabat"></div>
     <div id="globeWrap" aria-label="Interaktywny Globus 3D #nieNUDNYszabat">
       <canvas id="globeCanvas" role="img" aria-label="Obrotowy Globus 3D. Przeciągnij, aby obrócić; użyj przycisków, aby przybliżyć, oddalić, wstrzymać obrót albo ustawić widok na Polskę."></canvas>
-      <div class="globe-hud" aria-hidden="true"><strong>Globus 3D</strong><span>Przeciągnij, aby obrócić Ziemię</span></div>
+      <div class="globe-hud" aria-hidden="true"><strong>Globus 3D</strong><span>Kręci się sam — przeciągnij, aby obrócić Ziemię</span></div>
       <div class="globe-tip" id="globeTip" role="status"></div>
       <div class="globe-controls" aria-label="Sterowanie globusem">
         <button type="button" class="gbtn" id="globeZoomOutBtn" aria-label="Oddal globus"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6"/></svg></button>
@@ -161,7 +161,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
 
   let realProfiles = [];
   let demoMode = false;
-  let currentMode = 'pl';
+  let currentMode = 'globe'; // domyślnie Globus 3D, kręci się sam od wejścia na stronę
 
   function resolveCoords(p) {
     if (typeof p.lat === 'number' && typeof p.lng === 'number') return [p.lat, p.lng];
@@ -213,8 +213,8 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   let rotLon = -19.3, rotLat = 34;           // start: Polska w centrum
   let velLon = 0, velLat = 0;                // bezwładność po przeciągnięciu
   let zoom = 1, zoomTarget = 1;
-  let autoSpin = !prefersReduced;
-  let gDrag = false, gx0 = 0, gy0 = 0, rl0 = 0, rt0 = 0, lastMoveT = 0, idleSince = 0;
+  let autoSpin = true; // domyślnie włączony obrót, bez klikania (pauza przyciskiem)
+  let gDrag = false, gx0 = 0, gy0 = 0, rl0 = 0, rt0 = 0, lastMoveT = 0, idleSince = -10000; // bez zwłoki: obrót od pierwszej klatki
   let resetAnim = null;
   let projectedPins = [];
   let viewW = 0, viewH = 0, dpr = 1;
@@ -489,7 +489,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     spinBtn.setAttribute('aria-pressed', String(!autoSpin));
     spinLabel.textContent = autoSpin ? 'Pauza' : 'Obrót';
   }
-  spinBtn.addEventListener('click', () => { autoSpin = !autoSpin; idleSince = 0; syncSpinBtn(); });
+  spinBtn.addEventListener('click', () => { autoSpin = !autoSpin; idleSince = -10000; syncSpinBtn(); });
   syncSpinBtn();
   document.getElementById('globeZoomInBtn').addEventListener('click', () => { zoomTarget = Math.min(1.45, zoomTarget * 1.18); });
   document.getElementById('globeZoomOutBtn').addEventListener('click', () => { zoomTarget = Math.max(0.78, zoomTarget / 1.18); });
@@ -516,6 +516,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     if (mode === 'globe') {
       lEl.style.display = 'none';
       gEl.classList.add('active');
+      idleSince = -10000; // wejście na globus: obrót rusza od razu, bez klikania i bez zwłoki
       resizeGlobe(); drawGlobe(performance.now());
     } else {
       gEl.classList.remove('active');
@@ -529,6 +530,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     }
   }
   document.querySelectorAll('.mtab').forEach(b => b.addEventListener('click', () => switchMode(b.dataset.mode)));
+  switchMode('globe'); // start strony: globus widoczny i kręcący się sam
 
   document.getElementById('demoToggle').addEventListener('click', (e) => {
     demoMode = !demoMode;
