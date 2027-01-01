@@ -3,17 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Szabatowa Mapa Radości — #nieNUDNYszabat | Christian Culture</title>
-<meta name="description" content="Wyszukiwarka i katalog publicznych miejsc spotkań szabatowych w Polsce i na świecie. Zero prywatnych adresów.">
+<title>Szabatowa Mapa Radości — Polska, Europa, Świat i Globus 3D | #nieNUDNYszabat</title>
+<meta name="description" content="Interaktywna mapa Polski, Europy, świata oraz obrotowy Globus 3D z pineskami zatwierdzonych miejsc spotkań #nieNUDNYszabat. Zero prywatnych adresów.">
 <link rel="canonical" href="https://polskieradio.cc/szabat/mapa/">
 <link rel="icon" href="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <script>try{if(localStorage.getItem("cc-szabat-motyw")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <style>
-:root{--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--naglowek:rgba(255,255,255,.95)}
-html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--naglowek:rgba(17,17,17,.95)}
+:root{--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--karta-tlo:rgba(255,117,24,.09);--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,117,24,.14);--naglowek:rgba(17,17,17,.95)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
 a{color:inherit}
+:focus-visible{outline:3px solid var(--pomarancz);outline-offset:3px;border-radius:8px}
 header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom:2px solid var(--tekst)}
 .bar{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
@@ -23,12 +25,34 @@ main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
 .subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 0 6px}
 .subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);text-decoration:none;font-weight:750;font-size:.88rem}
 .subnav a[aria-current="page"]{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
-h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--pomarancz);text-align:center;margin-top:24px}
-.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--pomarancz);text-align:center;margin-top:20px;line-height:1.08}
+.lead{text-align:center;color:var(--slaby);max-width:760px;margin:8px auto 20px}
+.mode-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
+.mtab{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:800;font-size:.95rem;cursor:pointer;transition:all .15s ease}
+.mtab:hover{border-color:var(--pomarancz)}
+.mtab.active{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
+.map-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.status-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--karta-tlo);border:1px solid var(--pomarancz);font-size:.88rem;font-weight:750}
+.dot-live{width:9px;height:9px;border-radius:50%;background:var(--pomarancz)}
+.demo-btn{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:750;font-size:.88rem;cursor:pointer}
+.demo-btn.on{background:#111;color:var(--pomarancz);border-color:var(--pomarancz)}
+.stage{position:relative;border:2px solid var(--pomarancz);border-radius:24px;overflow:hidden;background:#0a0a0a;min-height:480px}
+#leafletMap{width:100%;height:520px;z-index:1;background:#0a0a0a}
+#globeWrap{display:none;position:relative;width:100%;height:520px;background:radial-gradient(circle at 50% 42%,#1d1d24 0%,#0b0b0f 65%,#050507 100%);align-items:center;justify-content:center;flex-direction:column}
+#globeWrap.active{display:flex}
+#globeCanvas{width:100%;max-width:520px;height:460px;touch-action:none;cursor:grab;display:block}
+#globeCanvas.dragging{cursor:grabbing}
+.globe-controls{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.gbtn{min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(255,117,24,.6);background:rgba(17,17,17,.85);color:#fff;font-weight:750;font-size:.84rem;cursor:pointer}
+.globe-tip{position:absolute;top:14px;left:14px;right:14px;max-width:340px;background:rgba(17,17,17,.92);border:1.5px solid var(--pomarancz);color:#fff;border-radius:14px;padding:10px 14px;font-size:.88rem;display:none}
+.globe-tip strong{color:var(--pomarancz);display:block}
+.cc-pin{width:20px;height:20px;border-radius:50% 50% 50% 0;background:#ff7518;border:2.5px solid #111;transform:rotate(-45deg);box-shadow:0 0 12px rgba(255,117,24,.85)}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:26px 0 16px}
 .filters input,.filters select{min-height:46px;padding:0 12px;border-radius:10px;border:1.5px solid var(--linia);background:var(--tlo);color:var(--tekst);font:inherit}
 .card{background:var(--karta);border:1.5px solid var(--linia);border-radius:18px;padding:20px;margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--pomarancz);color:#111;font-weight:800;text-decoration:none}
 footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--slaby);font-size:.9rem;text-align:center}
+@media (max-width:640px){#leafletMap,#globeWrap{height:420px}#globeCanvas{height:360px}}
 </style>
 </head>
 <body>
@@ -47,10 +71,39 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     <a href="/szabat/mapa/" aria-current="page">Mapa Radości</a>
     <a href="/szabat/wydarzenia/">Wydarzenia</a>
   </nav>
+
   <h1>Szabatowa Mapa Radości</h1>
-  <p style="text-align:center;color:var(--slaby);max-width:720px;margin:8px auto">Dostępny katalog tekstowy zatwierdzonych, publicznych miejsc spotkań szabatowych w&nbsp;Polsce i&nbsp;na świecie. Prywatne adresy nigdy nie są publikowane.</p>
+  <p class="lead">Przełączaj między mapą <strong>Polski</strong>, <strong>Europy</strong>, <strong>świata</strong> i&nbsp;obrotowym <strong>Globusem 3D</strong>. Pineski pojawiają się wyłącznie dla zatwierdzonych, publicznych miejsc spotkań (zero prywatnych adresów).</p>
+
+  <div class="mode-tabs" role="tablist" aria-label="Widok mapy">
+    <button type="button" class="mtab active" data-mode="pl">Polska</button>
+    <button type="button" class="mtab" data-mode="eu">Europa</button>
+    <button type="button" class="mtab" data-mode="world">Świat</button>
+    <button type="button" class="mtab" data-mode="globe">Globus 3D</button>
+  </div>
+
+  <div class="map-toolbar">
+    <span class="status-pill"><span class="dot-live"></span><span id="pinCountLabel">Pineski na mapie: 0 (zatwierdzone)</span></span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="demo-btn" id="demoToggle" aria-pressed="false">Podgląd działania pinesek (demo)</button>
+      <a class="btn" href="/szabat/dolacz/">Zgłoś swoje miejsce</a>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div id="leafletMap" aria-label="Interaktywna mapa miejsc #nieNUDNYszabat"></div>
+    <div id="globeWrap" aria-label="Interaktywny Globus 3D #nieNUDNYszabat">
+      <canvas id="globeCanvas" width="520" height="460"></canvas>
+      <div class="globe-tip" id="globeTip"></div>
+      <div class="globe-controls">
+        <button type="button" class="gbtn" id="globeSpinBtn">Pauza / Obrót</button>
+        <button type="button" class="gbtn" id="globeResetBtn">Ustaw na Polskę</button>
+      </div>
+    </div>
+  </div>
+
   <div class="filters">
-    <input id="qCity" placeholder="Miejscowość (np. Warszawa)">
+    <input id="qCity" placeholder="Miejscowość (np. Warszawa, Londyn)">
     <input id="qCountry" placeholder="Kraj (np. Polska)">
     <select id="qType">
       <option value="">Wszystkie wspólnoty</option>
@@ -59,9 +112,12 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       <option value="organization">Fundacja lub stowarzyszenie</option>
     </select>
   </div>
-  <div id="mapResults"><div class="card"><p>Nie ma jeszcze zatwierdzonych publicznych miejsc spotkań. <a class="btn" href="/szabat/dolacz/" style="margin-left:10px">Zgłoś wspólnotę</a></p></div></div>
+
+  <div id="mapResults"><div class="card"><p>Nie ma jeszcze zatwierdzonych publicznych miejsc spotkań. <a href="/szabat/dolacz/" style="color:var(--pomarancz);font-weight:800">Dołącz jako pierwszy!</a></p></div></div>
 </main>
-<footer>Christian Culture · #nieNUDNYszabat © 2026–2027 · <a href="/szabat/regulamin/">Regulamin</a> · <a href="/szabat/prywatnosc/">Prywatność</a></footer>
+<footer>Christian Culture · #nieNUDNYszabat © 2026–2027 · Kafelki: © OpenStreetMap contributors · <a href="/szabat/regulamin/">Regulamin</a> · <a href="/szabat/prywatnosc/">Prywatność</a></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 (function(){
   document.getElementById('themeToggle').addEventListener('click', () => {
@@ -69,15 +125,272 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     document.documentElement.setAttribute('data-theme', n);
     try { localStorage.setItem('cc-szabat-motyw', n); } catch(e){}
   });
-  let all = [];
-  function render(){
+
+  // Bezpłatny słownik współrzędnych (miasta Polski i Polonii — zero prywatnych adresów)
+  const CITY_COORDS = {
+    'warszawa':[52.23,21.01],'kraków':[50.06,19.94],'krakow':[50.06,19.94],
+    'łódź':[51.76,19.45],'lodz':[51.76,19.45],'wrocław':[51.11,17.04],'wroclaw':[51.11,17.04],
+    'poznań':[52.41,16.93],'poznan':[52.41,16.93],'gdańsk':[54.35,18.65],'gdansk':[54.35,18.65],
+    'szczecin':[53.43,14.55],'bydgoszcz':[53.12,18.01],'lublin':[51.25,22.57],
+    'białystok':[53.13,23.16],'bialystok':[53.13,23.16],'katowice':[50.26,19.02],
+    'gdynia':[54.52,18.53],'częstochowa':[50.81,19.12],'czestochowa':[50.81,19.12],
+    'radom':[51.40,21.15],'toruń':[53.01,18.60],'torun':[53.01,18.60],
+    'kielce':[50.87,20.63],'rzeszów':[50.04,21.99],'rzeszow':[50.04,21.99],
+    'olsztyn':[53.78,20.49],'opole':[50.67,17.92],'gorzów wielkopolski':[52.73,15.24],
+    'zielona góra':[51.94,15.51],'ostrowiec świętokrzyski':[50.93,21.39],'stalowa wola':[50.58,22.05],
+    'podkowa leśna':[52.12,20.73],'londyn':[51.51,-0.13],'london':[51.51,-0.13],
+    'berlin':[52.52,13.40],'dublin':[53.35,-6.26],'oslo':[59.91,10.75],
+    'amsterdam':[52.37,4.90],'bruksela':[50.85,4.35],'dilbeek':[50.85,4.26],
+    'chicago':[41.88,-87.63],'toronto':[43.65,-79.38],'nowy jork':[40.71,-74.01],'new york':[40.71,-74.01]
+  };
+
+  // Wyraźnie oznaczone dane wyłącznie do podglądu działania pinesek (wyłączone domyślnie!)
+  const DEMO_PINS = [
+    { name:'[DEMO] Podgląd — Warszawa', city:'Warszawa', country:'Polska', lat:52.23, lng:21.01, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Kraków', city:'Kraków', country:'Polska', lat:50.06, lng:19.94, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Gdańsk', city:'Gdańsk', country:'Polska', lat:54.35, lng:18.65, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Wrocław', city:'Wrocław', country:'Polska', lat:51.11, lng:17.04, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Londyn', city:'Londyn', country:'Wielka Brytania', lat:51.51, lng:-0.13, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Berlin', city:'Berlin', country:'Niemcy', lat:52.52, lng:13.40, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Chicago', city:'Chicago', country:'USA', lat:41.88, lng:-87.63, meetingHours:'Podgląd działania pinesek' },
+    { name:'[DEMO] Podgląd — Toronto', city:'Toronto', country:'Kanada', lat:43.65, lng:-79.38, meetingHours:'Podgląd działania pinesek' },
+  ];
+
+  let realProfiles = [];
+  let demoMode = false;
+  let currentMode = 'pl';
+
+  function resolveCoords(p) {
+    if (typeof p.lat === 'number' && typeof p.lng === 'number') return [p.lat, p.lng];
+    const k = String(p.city || '').trim().toLowerCase();
+    return CITY_COORDS[k] || null;
+  }
+
+  function getActivePins() {
+    if (demoMode) return DEMO_PINS;
+    return realProfiles.map(p => {
+      const c = resolveCoords(p);
+      return c ? { ...p, lat: c[0], lng: c[1] } : null;
+    }).filter(Boolean);
+  }
+
+  // ── Leaflet Maps (Polska / Europa / Świat) ──
+  const map = window.L ? L.map('leafletMap', { worldCopyJump: true }).setView([52.05, 19.3], 6) : null;
+  const markersLayer = map ? L.layerGroup().addTo(map) : null;
+  if (map) {
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap contributors',
+    }).addTo(map);
+  }
+  const pinIcon = window.L ? L.divIcon({ className: '', html: '<div class="cc-pin"></div>', iconSize: [20, 20], iconAnchor: [10, 20] }) : null;
+
+  function refreshLeaflet() {
+    if (!map || !markersLayer) return;
+    markersLayer.clearLayers();
+    const pins = getActivePins();
+    pins.forEach(p => {
+      const m = L.marker([p.lat, p.lng], { icon: pinIcon });
+      const popup = document.createElement('div');
+      const title = document.createElement('strong'); title.textContent = p.name;
+      const loc = document.createElement('div'); loc.textContent = `${p.city}, ${p.country}`;
+      popup.append(title, loc);
+      if (p.meetingHours) { const h = document.createElement('div'); h.textContent = p.meetingHours; popup.append(h); }
+      m.bindPopup(popup).addTo(markersLayer);
+    });
+  }
+
+  // ── Interactive 3D Globe (czysty HTML5 Canvas, zero Blendera i WebGL) ──
+  const gCanvas = document.getElementById('globeCanvas');
+  const gCtx = gCanvas.getContext('2d');
+  const gTip = document.getElementById('globeTip');
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let rotLon = -19.3; // centrum na Polskę
+  let rotLat = 36;
+  let autoSpin = !prefersReduced;
+  let gDrag = false, gx0 = 0, gy0 = 0, rl0 = 0, rt0 = 0;
+  let projectedPins = [];
+
+  // Uproszczone obrysy kontynentów [lat, lon] dla szybkiego, lekkiego globusu 3D
+  const LAND = [
+    [[36,-9],[43,-9],[48,-4],[52,2],[55,8],[60,5],[66,14],[70,28],[68,42],[60,58],[52,55],[46,42],[42,29],[38,24],[41,14],[44,9],[42,3],[36,-5]], // Europa
+    [[35,-6],[37,10],[32,32],[12,44],[-2,41],[-15,40],[-26,33],[-34,18],[-22,14],[-5,11],[5,-4],[15,-17],[28,-13]], // Afryka
+    [[70,28],[72,70],[68,120],[60,162],[52,141],[35,129],[22,114],[10,105],[2,103],[8,77],[22,68],[25,56],[36,36],[46,42],[60,58]], // Azja
+    [[70,-160],[70,-110],[60,-65],[45,-66],[30,-81],[25,-97],[18,-90],[9,-79],[19,-104],[32,-117],[49,-125],[60,-145]], // Ameryka Płn.
+    [[11,-75],[5,-52],[-5,-35],[-23,-43],[-35,-58],[-54,-68],[-42,-74],[-18,-71],[-5,-81]], // Ameryka Płd.
+    [[-12,131],[-18,146],[-28,153],[-38,145],[-34,115],[-22,114]], // Australia
+  ];
+
+  function project3D(latDeg, lonDeg, cx, cy, R) {
+    const phi = latDeg * Math.PI / 180;
+    const lam = (lonDeg + rotLon) * Math.PI / 180;
+    const theta = rotLat * Math.PI / 180;
+    const x = R * Math.cos(phi) * Math.sin(lam);
+    const y0 = R * Math.sin(phi);
+    const z0 = R * Math.cos(phi) * Math.cos(lam);
+    const y = y0 * Math.cos(theta) - z0 * Math.sin(theta);
+    const z = y0 * Math.sin(theta) + z0 * Math.cos(theta);
+    return { x: cx + x, y: cy - y, z };
+  }
+
+  function drawGlobe() {
+    const W = gCanvas.width, H = gCanvas.height;
+    const cx = W / 2, cy = H / 2, R = Math.min(W, H) * 0.41;
+    gCtx.clearRect(0, 0, W, H);
+
+    // Poświata atmosfery
+    const glow = gCtx.createRadialGradient(cx, cy, R * 0.85, cx, cy, R * 1.18);
+    glow.addColorStop(0, 'rgba(255,117,24,0.28)');
+    glow.addColorStop(1, 'rgba(255,117,24,0)');
+    gCtx.fillStyle = glow;
+    gCtx.beginPath(); gCtx.arc(cx, cy, R * 1.18, 0, Math.PI * 2); gCtx.fill();
+
+    // Kula oceanu
+    const sphere = gCtx.createRadialGradient(cx - R * 0.3, cy - R * 0.35, R * 0.1, cx, cy, R);
+    sphere.addColorStop(0, '#2a2a36');
+    sphere.addColorStop(0.7, '#121218');
+    sphere.addColorStop(1, '#07070a');
+    gCtx.fillStyle = sphere;
+    gCtx.beginPath(); gCtx.arc(cx, cy, R, 0, Math.PI * 2); gCtx.fill();
+    gCtx.strokeStyle = 'rgba(255,117,24,0.55)'; gCtx.lineWidth = 1.6; gCtx.stroke();
+
+    // Siatka geograficzna (równoleżniki i południki)
+    gCtx.strokeStyle = 'rgba(255,255,255,0.09)'; gCtx.lineWidth = 1;
+    for (let lat = -60; lat <= 60; lat += 30) {
+      gCtx.beginPath(); let open = false;
+      for (let lon = -180; lon <= 180; lon += 6) {
+        const pt = project3D(lat, lon, cx, cy, R);
+        if (pt.z > 0) { if (!open) { gCtx.moveTo(pt.x, pt.y); open = true; } else gCtx.lineTo(pt.x, pt.y); }
+        else open = false;
+      }
+      gCtx.stroke();
+    }
+    for (let lon = -180; lon < 180; lon += 30) {
+      gCtx.beginPath(); let open = false;
+      for (let lat = -84; lat <= 84; lat += 6) {
+        const pt = project3D(lat, lon, cx, cy, R);
+        if (pt.z > 0) { if (!open) { gCtx.moveTo(pt.x, pt.y); open = true; } else gCtx.lineTo(pt.x, pt.y); }
+        else open = false;
+      }
+      gCtx.stroke();
+    }
+
+    // Lądy
+    gCtx.fillStyle = 'rgba(255,255,255,0.16)';
+    gCtx.strokeStyle = 'rgba(255,117,24,0.35)';
+    gCtx.lineWidth = 1;
+    LAND.forEach(poly => {
+      const pts = poly.map(([la, lo]) => project3D(la, lo, cx, cy, R));
+      if (!pts.some(p => p.z > 0)) return;
+      gCtx.beginPath();
+      pts.forEach((p, i) => {
+        const dx = p.x - cx, dy = p.y - cy, dist = Math.hypot(dx, dy);
+        const px = p.z >= 0 ? p.x : cx + (dx / Math.max(1, dist)) * R;
+        const py = p.z >= 0 ? p.y : cy + (dy / Math.max(1, dist)) * R;
+        if (i === 0) gCtx.moveTo(px, py); else gCtx.lineTo(px, py);
+      });
+      gCtx.closePath();
+      gCtx.fill(); gCtx.stroke();
+    });
+
+    // Pineski akcji
+    projectedPins = [];
+    const pins = getActivePins();
+    pins.forEach(p => {
+      const pt = project3D(p.lat, p.lng, cx, cy, R);
+      if (pt.z <= 0) return;
+      projectedPins.push({ p, x: pt.x, y: pt.y });
+      gCtx.beginPath(); gCtx.arc(pt.x, pt.y, 11, 0, Math.PI * 2);
+      gCtx.fillStyle = 'rgba(255,117,24,0.30)'; gCtx.fill();
+      gCtx.beginPath(); gCtx.arc(pt.x, pt.y, 5.5, 0, Math.PI * 2);
+      gCtx.fillStyle = '#ff7518'; gCtx.fill();
+      gCtx.strokeStyle = '#ffffff'; gCtx.lineWidth = 1.6; gCtx.stroke();
+    });
+  }
+
+  function tickGlobe() {
+    if (currentMode === 'globe') {
+      if (autoSpin && !gDrag) rotLon -= 0.18;
+      drawGlobe();
+    }
+    requestAnimationFrame(tickGlobe);
+  }
+  tickGlobe();
+
+  gCanvas.addEventListener('pointerdown', (e) => {
+    gDrag = true; gx0 = e.clientX; gy0 = e.clientY; rl0 = rotLon; rt0 = rotLat;
+    gCanvas.classList.add('dragging'); gCanvas.setPointerCapture(e.pointerId);
+  });
+  gCanvas.addEventListener('pointermove', (e) => {
+    if (gDrag) {
+      rotLon = rl0 + (e.clientX - gx0) * 0.45;
+      rotLat = Math.max(-70, Math.min(70, rt0 + (e.clientY - gy0) * 0.4));
+      return;
+    }
+    const rect = gCanvas.getBoundingClientRect();
+    const mx = (e.clientX - rect.left) * (gCanvas.width / rect.width);
+    const my = (e.clientY - rect.top) * (gCanvas.height / rect.height);
+    const hit = projectedPins.find(item => Math.hypot(item.x - mx, item.y - my) < 16);
+    if (hit) {
+      gTip.style.display = 'block';
+      gTip.innerHTML = '';
+      const s = document.createElement('strong'); s.textContent = hit.p.name;
+      const d = document.createElement('span'); d.textContent = `${hit.p.city}, ${hit.p.country}`;
+      gTip.append(s, d);
+    } else {
+      gTip.style.display = 'none';
+    }
+  });
+  const endGDrag = () => { gDrag = false; gCanvas.classList.remove('dragging'); };
+  gCanvas.addEventListener('pointerup', endGDrag);
+  gCanvas.addEventListener('pointercancel', endGDrag);
+  document.getElementById('globeSpinBtn').addEventListener('click', () => { autoSpin = !autoSpin; });
+  document.getElementById('globeResetBtn').addEventListener('click', () => { rotLon = -19.3; rotLat = 36; drawGlobe(); });
+
+  function updatePinLabel() {
+    const pins = getActivePins();
+    document.getElementById('pinCountLabel').textContent = demoMode
+      ? `Podgląd demo pinesek: ${pins.length} (wyłącz, aby zobaczyć stan rzeczywisty)`
+      : `Pineski na mapie: ${pins.length} (zatwierdzone)`;
+  }
+
+  function switchMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('.mtab').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+    const lEl = document.getElementById('leafletMap');
+    const gEl = document.getElementById('globeWrap');
+    if (mode === 'globe') {
+      lEl.style.display = 'none';
+      gEl.classList.add('active');
+      drawGlobe();
+    } else {
+      gEl.classList.remove('active');
+      lEl.style.display = 'block';
+      if (map) {
+        if (mode === 'pl') map.setView([52.05, 19.3], 6);
+        else if (mode === 'eu') map.setView([51.0, 12.0], 4);
+        else map.setView([24.0, 10.0], 2);
+        setTimeout(() => map.invalidateSize(), 60);
+      }
+    }
+  }
+  document.querySelectorAll('.mtab').forEach(b => b.addEventListener('click', () => switchMode(b.dataset.mode)));
+
+  document.getElementById('demoToggle').addEventListener('click', (e) => {
+    demoMode = !demoMode;
+    e.currentTarget.classList.toggle('on', demoMode);
+    e.currentTarget.setAttribute('aria-pressed', String(demoMode));
+    updatePinLabel(); refreshLeaflet(); drawGlobe();
+  });
+
+  function renderDirectory(){
     const c = document.getElementById('qCity').value.trim().toLowerCase();
     const k = document.getElementById('qCountry').value.trim().toLowerCase();
     const t = document.getElementById('qType').value;
-    const list = all.filter(p => p.publicVenue && (!c || p.city.toLowerCase().includes(c)) && (!k || p.country.toLowerCase().includes(k)) && (!t || p.type === t));
+    const list = realProfiles.filter(p => p.publicVenue && (!c || p.city.toLowerCase().includes(c)) && (!k || p.country.toLowerCase().includes(k)) && (!t || p.type === t));
     const box = document.getElementById('mapResults');
     if (!list.length) {
-      box.innerHTML = '<div class="card"><p>Brak pasujących publicznych miejsc spotkań. <a href="/szabat/dolacz/" style="color:var(--pomarancz);font-weight:800">Dołącz jako pierwszy!</a></p></div>';
+      box.innerHTML = '<div class="card"><p>Brak pasujących zatwierdzonych miejsc spotkań. <a href="/szabat/dolacz/" style="color:var(--pomarancz);font-weight:800">Dołącz jako pierwszy!</a></p></div>';
       return;
     }
     box.replaceChildren();
@@ -90,8 +403,12 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       box.append(el);
     });
   }
-  ['qCity','qCountry','qType'].forEach(id => document.getElementById(id).addEventListener('input', render));
-  fetch('/api/szabat/profiles').then(r => r.json()).then(d => { all = d.items || []; render(); }).catch(() => {});
+  ['qCity','qCountry','qType'].forEach(id => document.getElementById(id).addEventListener('input', renderDirectory));
+
+  fetch('/api/szabat/profiles').then(r => r.json()).then(d => {
+    realProfiles = d.items || [];
+    updatePinLabel(); refreshLeaflet(); drawGlobe(); renderDirectory();
+  }).catch(() => {});
 })();
 </script>
 </body>
