@@ -461,6 +461,111 @@
     @media (max-width: 400px) {
       .tiles-grid { grid-template-columns: 1fr; }
     }
+  
+    .request-box {
+      max-width: 680px;
+      margin: 24px auto 34px;
+      padding: 20px 24px;
+      border-radius: 16px;
+      background: rgba(18, 16, 12, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(196, 163, 90, 0.38);
+      text-align: center;
+    }
+
+    .request-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .request-desc {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .request-desc a {
+      color: var(--gold-light);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .request-desc a:hover, .request-desc a:focus-visible {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    .request-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn-request {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: rgba(255, 122, 0, 0.16);
+      border: 1px solid rgba(255, 122, 0, 0.65);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+    }
+
+    .btn-request:hover, .btn-request:focus-visible {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .btn-request svg { width: 17px; height: 17px; flex-shrink: 0; }
+
+    .btn-copy-mail {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--text);
+      font: 600 13px/1 'Inter', system-ui, sans-serif;
+      cursor: pointer;
+      transition: background 180ms ease, border-color 180ms ease;
+    }
+
+    .btn-copy-mail:hover, .btn-copy-mail:focus-visible {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(226, 204, 154, 0.45);
+      outline: none;
+    }
+
+    .btn-copy-mail svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    .copy-feedback {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--gold-light);
+      min-height: 18px;
+    }
+
   </style>
 </head>
 <body>
@@ -526,6 +631,26 @@
         <a href="/wyszukiwarka" class="btn btn-secondary">Pełna wyszukiwarka</a>
       </div>
 
+      
+      <!-- Zgłoszenie pomysłu na nową stronę -->
+      <section class="request-box" aria-labelledby="requestHeading">
+        <h2 id="requestHeading" class="request-title">Nie znalazłeś strony, której szukasz?</h2>
+        <p class="request-desc">
+          Napisz do&nbsp;nas na&nbsp;<a href="mailto:kontakt@polskieradio.cc" id="requestEmailLink">kontakt@polskieradio.cc</a>&nbsp;— chętnie przygotujemy taką stronę i&nbsp;dodamy ją do&nbsp;Christian Culture.
+        </p>
+        <div class="request-actions">
+          <a href="mailto:kontakt@polskieradio.cc?subject=Pro%C5%9Bba%20o%20now%C4%85%20stron%C4%99%20w%20Christian%20Culture" class="btn-request" id="requestPageBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Zgłoś pomysł na&nbsp;stronę</span>
+          </a>
+          <button type="button" class="btn-copy-mail" id="copyEmailBtn" data-email="kontakt@polskieradio.cc">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Kopiuj adres e-mail</span>
+          </button>
+        </div>
+        <div class="copy-feedback" id="copyEmailFeedback" aria-live="polite"></div>
+      </section>
+
       <div class="section-label">Dokąd pójść dalej?</div>
       <nav class="tiles-grid" aria-label="Popularne działy Christian Culture">
         <a class="tile" href="/vod">
@@ -566,7 +691,7 @@
         <span id="audioStatus" aria-live="polite">Radio Christian Culture 24/7</span>
         <a href="/player">Otwórz Player →</a>
         <a href="/fundacja/">Fundacja</a>
-        <a href="/o-nas">Zgłoś niedziałający link</a>
+        <a href="mailto:kontakt@polskieradio.cc?subject=Zg%C5%82oszenie%20niedzia%C5%82aj%C4%85cego%20linku" id="footerReportLink">Zgłoś brakującą stronę</a>
         <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false">Wstrzymaj ruch 3D</button>
       </footer>
     </section>
@@ -957,6 +1082,54 @@
           renderMatches(searchInput.value, false);
         });
       }
+
+      // 5. Dynamic mailto link pre-filling missing URL / query + copy email helper
+      var reqBtn = document.getElementById('requestPageBtn');
+      var reqEmailLink = document.getElementById('requestEmailLink');
+      var copyEmailBtn = document.getElementById('copyEmailBtn');
+      var copyFeedback = document.getElementById('copyEmailFeedback');
+      var footerReport = document.getElementById('footerReportLink');
+
+      function updateMailtoLinks() {
+        var q = searchInput && searchInput.value ? searchInput.value.trim() : '';
+        var subject = q
+          ? 'Prośba o nową stronę w Christian Culture: ' + q
+          : 'Prośba o nową stronę w Christian Culture';
+        var bodyLines = [
+          'Cześć Christian Culture,',
+          '',
+          'Szukałem na polskieradio.cc strony, której jeszcze nie znalazłem:',
+          '- Szukany adres: ' + missingPath,
+        ];
+        if (q) bodyLines.push('- Czego szukałem: ' + q);
+        bodyLines.push('', 'Proszę, zbudujcie taką stronę w ekosystemie Christian Culture.', '', 'Pozdrawiam!');
+        var href = 'mailto:kontakt@polskieradio.cc?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyLines.join('\n'));
+        if (reqBtn) reqBtn.setAttribute('href', href);
+        if (reqEmailLink) reqEmailLink.setAttribute('href', href);
+        if (footerReport) footerReport.setAttribute('href', href);
+      }
+      updateMailtoLinks();
+      if (searchInput) {
+        searchInput.addEventListener('input', updateMailtoLinks);
+      }
+
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', function () {
+          var email = copyEmailBtn.getAttribute('data-email') || 'kontakt@polskieradio.cc';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Skopiowano: ' + email;
+              var sp = copyEmailBtn.querySelector('span');
+              if (sp) sp.textContent = 'Skopiowano!';
+            }).catch(function () {
+              if (copyFeedback) copyFeedback.textContent = 'Adres e-mail: ' + email;
+            });
+          } else {
+            if (copyFeedback) copyFeedback.textContent = 'Adres e-mail: ' + email;
+          }
+        });
+      }
+
     })();
   </script>
 </body>
