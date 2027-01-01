@@ -706,9 +706,28 @@ function granice(teraz,lat,lon){
 }
 var miastoEl=document.getElementById("miasto");
 var miejsce={lat:52.2297,lon:21.0122,nazwa:"Warszawa"};
+function miastaZListy(){
+  return Array.prototype.map.call(miastoEl.options,function(o){
+    var cz=o.value.split(",");
+    return{lat:parseFloat(cz[0]),lon:parseFloat(cz[1]),nazwa:cz.slice(2).join(","),wartosc:o.value};
+  });
+}
+function najblizszeMiasto(lat,lon){
+  var najlepsze=null,najlepsza=Infinity;
+  miastaZListy().forEach(function(m){
+    var dLat=(m.lat-lat)*111.32,dLon=(m.lon-lon)*111.32*Math.cos(lat*RAD);
+    var d=Math.sqrt(dLat*dLat+dLon*dLon);
+    if(d<najlepsza){najlepsza=d;najlepsze=m}
+  });
+  return{miasto:najlepsze,km:najlepsza};
+}
 try{
   var zapis=JSON.parse(localStorage.getItem("cc-szabat-miejsce")||"null");
-  if(zapis&&isFinite(zapis.lat)&&isFinite(zapis.lon)){miejsce=zapis;miastoEl.value=zapis.lat+","+zapis.lon+","+zapis.nazwa}
+  if(zapis&&isFinite(zapis.lat)&&isFinite(zapis.lon)){
+    miejsce=zapis;
+    var dopasowane=miastaZListy().filter(function(m){return m.nazwa===zapis.nazwa})[0];
+    miastoEl.value=dopasowane?dopasowane.wartosc:najblizszeMiasto(zapis.lat,zapis.lon).miasto.wartosc;
+  }
 }catch(e){}
 miastoEl.addEventListener("change",function(){
   var cz=miastoEl.value.split(",");
@@ -718,17 +737,35 @@ miastoEl.addEventListener("change",function(){
   kalendarz();odswiez();
 });
 function komunikat(t){document.getElementById("komunikat").textContent=t||""}
-document.getElementById("lokalizacja").addEventListener("click",function(){
-  if(!navigator.geolocation){komunikat("Ta przeglądarka nie udostępnia lokalizacji. Wybierz miasto z listy.");return}
-  komunikat("Pytam przeglądarkę o lokalizację…");
+function fallbackMiasta(powod){
+  komunikat(powod+" To w porządku — licznik działa dalej dla miejsca: "+miejsce.nazwa+". Możesz też wybrać najbliższe miasto z listy powyżej.");
+  miastoEl.focus();
+}
+var lokalizacjaBtn=document.getElementById("lokalizacja");
+lokalizacjaBtn.addEventListener("click",function(){
+  if(!window.isSecureContext||!navigator.geolocation){
+    fallbackMiasta("Ta przeglądarka nie udostępnia lokalizacji na tej stronie.");
+    return;
+  }
+  lokalizacjaBtn.disabled=true;
+  lokalizacjaBtn.setAttribute("aria-busy","true");
+  komunikat("Pytam przeglądarkę o lokalizację… Jeśli pojawi się pytanie o zgodę, wybierz „Zezwól”.");
+  function koniec(){lokalizacjaBtn.disabled=false;lokalizacjaBtn.removeAttribute("aria-busy")}
   navigator.geolocation.getCurrentPosition(function(pos){
-    miejsce={lat:pos.coords.latitude,lon:pos.coords.longitude,nazwa:"Twoja lokalizacja"};
+    koniec();
+    var lat=pos.coords.latitude,lon=pos.coords.longitude;
+    var blisko=najblizszeMiasto(lat,lon);
+    miejsce={lat:lat,lon:lon,nazwa:"Twoja lokalizacja"+(blisko.km<=120?" (najbliżej: "+blisko.miasto.nazwa+")":"")};
+    miastoEl.value=blisko.miasto.wartosc;
     try{localStorage.setItem("cc-szabat-miejsce",JSON.stringify(miejsce))}catch(e){}
-    komunikat("Używam Twojej lokalizacji tylko w tej przeglądarce.");
+    komunikat("Gotowe — zachód słońca liczę dla Twojej lokalizacji"+(blisko.km<=120?", najbliżej miasta "+blisko.miasto.nazwa:"")+". Lokalizacja zostaje tylko w tej przeglądarce i nigdzie jej nie wysyłamy.");
     kalendarz();odswiez();
-  },function(){
-    komunikat("Nie udało się pobrać lokalizacji. Wybierz miasto z listy.");
-  },{timeout:8000,maximumAge:600000});
+  },function(err){
+    koniec();
+    if(err&&err.code===1)fallbackMiasta("Przeglądarka nie udostępniła lokalizacji (brak zgody).");
+    else if(err&&err.code===3)fallbackMiasta("Lokalizacja trwała zbyt długo i przeglądarka przerwała próbę.");
+    else fallbackMiasta("Nie udało się ustalić lokalizacji.");
+  },{timeout:12000,maximumAge:300000,enableHighAccuracy:false});
 });
 
 /* Werset tygodnia: wyłącznie odnośnik BCC, bez cytatu innego przekładu. */
