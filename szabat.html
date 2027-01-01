@@ -241,6 +241,15 @@ html{scroll-behavior:auto}
 body,.panel,.zaslona,.btn,.pasek i,summary svg{transition:none}
 .btn:hover{transform:none}
 }
+
+/* Wspólna nawigacja portalu szabatowego — te same pozycje na każdej stronie. */
+.portal-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:1180px;margin:0 auto;padding:18px 12px 6px}
+.portal-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia,rgba(127,127,127,.45));color:inherit;text-decoration:none;font-weight:750;font-size:.9rem;line-height:1.2;text-align:center}
+.portal-nav a:hover{border-color:#ff7a00;color:#ff7a00}
+.portal-nav a:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+.portal-nav a[aria-current="page"]{background:#ff7a00;border-color:#ff7a00;color:#111111}
+.portal-nav a[aria-current="page"]:hover{color:#111111}
+@media(max-width:560px){.portal-nav{gap:6px;padding:14px 8px 4px}.portal-nav a{padding:0 11px;font-size:.85rem}}
 </style>
 </head>
 <body>
@@ -343,10 +352,18 @@ body,.panel,.zaslona,.btn,.pasek i,summary svg{transition:none}
     <h1>Sza<span class="akcent">bat</span></h1>
     <p class="lead">Od&nbsp;zachodu słońca w&nbsp;piątek do&nbsp;zachodu słońca w&nbsp;sobotę Bóg daje nam czas pokoju. Zobacz, ile czasu pozostało w&nbsp;Twoim czasie lokalnym, i&nbsp;przygotuj serce oraz dom bez pośpiechu.</p>
     <p class="mysl">Dobre przygotowanie do&nbsp;szabatu zaczyna się już <span>w&nbsp;pierwszy dzień tygodnia.</span></p>
-    <nav aria-label="Wersje portalu szabatowego" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px">
-      <a href="/szabat" aria-current="page" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--pomarancz);border:1.5px solid var(--pomarancz);color:var(--czern);text-decoration:none;font-weight:800;font-size:.92rem">Portal główny</a>
-      <a href="/szabat/dzieci/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.92rem">Dla dzieci</a>
-      <a href="/szabat/mlodziez/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--linia);color:var(--tekst);text-decoration:none;font-weight:750;font-size:.92rem">Dla młodzieży</a>
+    <nav class="subnav portal-nav" aria-label="Nawigacja portalu szabatowego">
+      <a href="/szabat" aria-current="page">Portal główny</a>
+      <a href="/szabat/nienudnyszabat/">#nieNUDNYszabat</a>
+      <a href="/szabat/dzieci/">Dla dzieci</a>
+      <a href="/szabat/mlodziez/">Dla młodzieży</a>
+      <a href="/szabat/rodzina/">Rodzina</a>
+      <a href="/szabat/dolacz/">Dołącz</a>
+      <a href="/szabat/spolecznosc/">Lista Radości</a>
+      <a href="/szabat/mapa/">Mapa Radości</a>
+      <a href="/szabat/wydarzenia/">Wydarzenia</a>
+      <a href="/szabat/regulamin/">Regulamin</a>
+      <a href="/szabat/prywatnosc/">Prywatność</a>
     </nav>
 
     <div class="stan" aria-live="polite">
