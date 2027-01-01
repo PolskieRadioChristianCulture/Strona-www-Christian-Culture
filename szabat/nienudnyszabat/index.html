@@ -507,7 +507,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     // Podgląd w czasie rzeczywistym: osobna warstwa zdjęcia pod przezroczystym
     // szablonem, synchronizowana z suwakami i przeciąganiem przy każdym rysowaniu.
     if (userPreviewEl) {
-      if (userImg && userPreviewUrl) {
+      if (userPreviewUrl) {
         userPreviewEl.style.display = 'block';
         userPreviewEl.style.transform =
           `translate(${Number(xEl.value) / W * 100}%, ${Number(yEl.value) / H * 100}%) scale(${Number(zoomEl.value) / 100})`;
@@ -535,25 +535,37 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
     const seq = ++posterLoadSeq;
     statusEl.textContent = 'Wczytuję zdjęcie do podglądu…';
     const url = URL.createObjectURL(file);
+    // PODGLĄD NATYCHMIAST: ustawiamy warstwę zdjęcia synchronicznie, zanim
+    // powstanie kopia do eksportu. Dzięki temu wybrane zdjęcie widać od razu
+    // pod szablonem, nawet gdy duże zdjęcie z telefonu długo się dekoduje.
+    const prevUrl = userPreviewUrl;
+    userPreviewUrl = url;
+    zoomEl.value = '100'; zoomValEl.textContent = '100%';
+    xEl.value = '0'; yEl.value = '0';
+    if (userPreviewEl) {
+      userPreviewEl.onerror = () => {
+        if (seq !== posterLoadSeq) return;
+        statusEl.textContent = 'Nie udało się odczytać wybranego pliku obrazu. Wybierz zdjęcie JPG, PNG albo WEBP.';
+      };
+      userPreviewEl.src = url;
+      userPreviewEl.style.display = 'block';
+    }
+    drawPoster();
+    requestAnimationFrame(drawPoster);
+    if (prevUrl) URL.revokeObjectURL(prevUrl);
     try {
-      // Najpierw warstwa podglądu — zdjęcie widać od razu pod szablonem.
-      if (userPreviewEl) {
-        await new Promise((resolve, reject) => {
-          userPreviewEl.onload = resolve;
-          userPreviewEl.onerror = reject;
-          userPreviewEl.src = url;
-        });
-        if (userPreviewEl.decode) { try { await userPreviewEl.decode(); } catch (e) {} }
-      }
-      if (seq !== posterLoadSeq) { URL.revokeObjectURL(url); return; }
-      // Potem kopia do canvasu (eksport), pomniejszona, by duże zdjęcia
-      // z telefonu nie blokowały rysowania podglądu ani eksportu.
+      // Kopia do canvasu (eksport PNG/PDF/druk), pomniejszona, by duże
+      // zdjęcia nie blokowały podglądu. Podgląd działa niezależnie od niej.
       let bmp = null;
       if (window.createImageBitmap) {
-        try { bmp = await createImageBitmap(file, { resizeWidth: 2000, resizeQuality: 'high' }); }
-        catch (e) { try { bmp = await createImageBitmap(file); } catch (e2) {} }
+        try {
+          bmp = await Promise.race([
+            createImageBitmap(file, { resizeWidth: 2000, resizeQuality: 'high' }),
+            new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 8000))
+          ]);
+        } catch (e) { try { bmp = await createImageBitmap(file); } catch (e2) {} }
       }
-      if (seq !== posterLoadSeq) { URL.revokeObjectURL(url); return; }
+      if (seq !== posterLoadSeq) return;
       if (bmp) {
         userImg = bmp;
       } else {
@@ -564,21 +576,17 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
           img.src = url;
         });
       }
-      if (seq !== posterLoadSeq) { URL.revokeObjectURL(url); return; }
-      if (userPreviewUrl) URL.revokeObjectURL(userPreviewUrl);
-      userPreviewUrl = url;
-      zoomEl.value = '100'; zoomValEl.textContent = '100%';
-      xEl.value = '0'; yEl.value = '0';
+      if (seq !== posterLoadSeq) return;
       drawPoster();
       requestAnimationFrame(drawPoster);
       statusEl.textContent = `Dodano zdjęcie (${userImg.width}×${userImg.height} px) — widać je na podglądzie pod szablonem. Przeciągnij na podglądzie lub użyj suwaków, aby idealnie wykadrować.`;
     } catch (err) {
-      URL.revokeObjectURL(url);
-      statusEl.textContent = 'Nie udało się odczytać wybranego pliku obrazu. Wybierz zdjęcie JPG, PNG albo WEBP.';
+      if (seq !== posterLoadSeq) return;
+      // Podgląd zostaje widoczny; tylko eksport czeka na czytelny obraz.
+      statusEl.textContent = 'Zdjęcie jest na podglądzie, ale nie udało się przygotować kopii do eksportu. Wybierz zdjęcie JPG, PNG albo WEBP.';
     }
   }
   fileEl.addEventListener('change', (e) => loadPosterFile(e.target.files && e.target.files[0]));
-  fileEl.addEventListener('input', (e) => loadPosterFile(e.target.files && e.target.files[0]));
 
   zoomEl.addEventListener('input', () => { zoomValEl.textContent = zoomEl.value + '%'; drawPoster(); });
   xEl.addEventListener('input', drawPoster);
