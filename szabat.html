@@ -1,102 +1,238 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Szabat — dzień przygotowania i pokoju | Christian Culture</title>
-<meta name="description" content="Ile czasu pozostało do rozpoczęcia szabatu w Twoim czasie lokalnym? Licznik do zachodu słońca w piątek, krótka modlitwa, błogosławieństwo, werset tematyczny z Biblii Christian Culture i wezwanie do przygotowania serca oraz domu.">
+<title>Szabat — sześć dni przygotowania i&nbsp;pokoju | Christian Culture</title>
+<meta name="description" content="Portal szabatowy Christian Culture: licznik do zachodu słońca w piątek, sześć dni przygotowania od niedzieli do piątku, czytanie tygodnia z Biblii Christian Culture, modlitwa, rodzina i pokój.">
 <link rel="canonical" href="https://polskieradio.cc/szabat">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Christian Culture">
-<meta property="og:title" content="Szabat — dzień przygotowania i pokoju | Christian Culture">
-<meta property="og:description" content="Licznik do zachodu słońca w piątek w czasie lokalnym, modlitwa, błogosławieństwo i werset tematyczny z Biblii Christian Culture.">
+<meta property="og:title" content="Szabat — sześć dni przygotowania i pokoju | Christian Culture">
+<meta property="og:description" content="Dobre przygotowanie do szabatu zaczyna się już w pierwszy dzień tygodnia. Licznik, sześć dni przygotowania, modlitwa i pokój.">
 <meta property="og:url" content="https://polskieradio.cc/szabat">
 <meta property="og:image" content="https://polskieradio.cc/images/logo-christian-culture-czarka.svg">
 <link rel="icon" href="/images/logo-christian-culture-czarka.svg" type="image/svg+xml">
+<script>
+/* Motyw: domyślnie jasny niezależnie od systemu; ciemny tylko po wyborze zapisanym w tej przeglądarce. */
+try{if(localStorage.getItem("cc-szabat-motyw")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}
+</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Szabat — dzień przygotowania i pokoju","url":"https://polskieradio.cc/szabat","inLanguage":"pl","isPartOf":{"@type":"WebSite","name":"Christian Culture","url":"https://polskieradio.cc/"},"about":"Szabat, dzień przygotowania, zachód słońca w piątek, modlitwa i błogosławieństwo"}
+{"@context":"https://schema.org","@type":"WebPage","name":"Szabat — sześć dni przygotowania i pokoju","url":"https://polskieradio.cc/szabat","inLanguage":"pl","isPartOf":{"@type":"WebSite","name":"Christian Culture","url":"https://polskieradio.cc/"},"about":"Szabat, sześć dni przygotowania, zachód słońca w piątek, modlitwa i błogosławieństwo"}
 </script>
 <style>
-:root{--czern:#0a0a0a;--biel:#ffffff;--pomarancz:#ff7a00;--linia:rgba(255,255,255,.16);--panel:rgba(255,255,255,.06);--panel2:rgba(255,122,0,.12)}
+:root{--czern:#0a0a0a;--biel:#ffffff;--pomarancz:#ff7a00;
+--tlo:var(--biel);--tekst:var(--czern);--tekst-slaby:rgba(10,10,10,.74);
+--linia:rgba(10,10,10,.16);--karta:var(--biel);--karta-tlo:rgba(255,122,0,.08);
+--naglowek:rgba(255,255,255,.94)}
+html[data-theme="dark"]{--tlo:var(--czern);--tekst:var(--biel);--tekst-slaby:rgba(255,255,255,.78);
+--linia:rgba(255,255,255,.18);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,122,0,.13);
+--naglowek:rgba(10,10,10,.94)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--czern);color:var(--biel);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.62;overflow-x:hidden;transition:background .25s ease,color .25s ease}
+body.panel-otwarty{overflow:hidden}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--pomarancz);outline-offset:3px;border-radius:6px}
 ::selection{background:var(--pomarancz);color:var(--czern)}
-.skip{position:absolute;left:-9999px;top:0;background:var(--pomarancz);color:var(--czern);padding:10px 16px;z-index:99;font-weight:700}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pomarancz);color:var(--czern);padding:10px 16px;z-index:200;font-weight:700}
 .skip:focus{left:12px;top:12px}
-header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--linia)}
+svg.ik{width:22px;height:22px;flex:none}
+/* Nagłówek redakcyjny jak /news: logo i tytuł portalu, bez funkcji paneli. */
+header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom:2px solid var(--tekst)}
 .bar{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.14em}
-.brand img{width:44px;height:44px;border-radius:50%;display:block}
-.brand small{display:block;letter-spacing:.02em;font-weight:600;color:rgba(255,255,255,.72);font-size:.78rem}
-nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-nav a{text-decoration:none;padding:9px 13px;border-radius:999px;font-weight:650;font-size:.95rem}
-nav a:hover,nav a[aria-current]{background:var(--panel2);color:var(--pomarancz)}
-main{max-width:1180px;margin:0 auto;padding:0 20px 72px}
-.hero{position:relative;text-align:center;padding:64px 12px 40px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-40% -20% auto;height:560px;background:radial-gradient(closest-side,rgba(255,122,0,.34),rgba(255,122,0,0) 72%);pointer-events:none;animation:puls 7s ease-in-out infinite}
-@keyframes puls{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
-.eyebrow{position:relative;display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,122,0,.55);color:var(--pomarancz);border-radius:999px;padding:7px 15px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.13em}
+.brand img{width:44px;height:44px;display:block;background:transparent}
+.brand small{display:block;letter-spacing:.02em;font-weight:600;color:var(--tekst-slaby);font-size:.78rem}
+.portal-nazwa{margin-left:auto;text-align:right;font-weight:850;letter-spacing:.16em;text-transform:uppercase;font-size:.92rem}
+.portal-nazwa span{color:var(--pomarancz)}
+.portal-nazwa small{display:block;letter-spacing:.03em;text-transform:none;font-weight:600;color:var(--tekst-slaby);font-size:.8rem}
+main{max-width:1180px;margin:0 auto;padding:0 20px 76px}
+/* Hero z licznikiem */
+.hero{text-align:center;padding:52px 8px 34px;border-bottom:1px solid var(--linia)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--pomarancz);color:var(--pomarancz);border-radius:999px;padding:7px 15px;font-weight:750;letter-spacing:.11em;text-transform:uppercase;font-size:.79rem}
 .eyebrow svg{width:18px;height:18px}
-h1{position:relative;font-size:clamp(3rem,10vw,6.4rem);line-height:.98;letter-spacing:-.03em;margin:22px 0 10px;text-transform:uppercase}
+h1{font-size:clamp(3rem,10vw,6.2rem);line-height:.98;letter-spacing:-.03em;margin:20px 0 10px;text-transform:uppercase}
 h1 .akcent{color:var(--pomarancz)}
-.lead{position:relative;max-width:760px;margin:0 auto;color:rgba(255,255,255,.84);font-size:clamp(1.05rem,2.4vw,1.3rem)}
-.stan{position:relative;margin:34px auto 0;max-width:920px;background:linear-gradient(180deg,var(--panel),rgba(255,255,255,.03));border:1px solid var(--linia);border-radius:28px;padding:30px 22px 26px}
+.lead{max-width:760px;margin:0 auto;color:var(--tekst-slaby);font-size:clamp(1.04rem,2.4vw,1.28rem)}
+.mysl{max-width:760px;margin:18px auto 0;font-weight:750;font-size:clamp(1.02rem,2.2vw,1.18rem)}
+.mysl span{color:var(--pomarancz)}
+.stan{margin:32px auto 0;max-width:920px;background:var(--czern);color:var(--biel);border:1px solid var(--czern);border-radius:28px;padding:30px 22px 26px}
+html[data-theme="dark"] .stan{border-color:var(--pomarancz)}
 .stan-naglowek{font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--pomarancz);font-size:.9rem}
 .licznik{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px 0 8px}
-.jednostka{min-width:118px;background:rgba(10,10,10,.55);border:1px solid var(--linia);border-radius:20px;padding:16px 10px 12px}
+.jednostka{min-width:118px;border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:16px 10px 12px}
 .jednostka b{display:block;font-size:clamp(2.2rem,7vw,3.6rem);line-height:1;font-variant-numeric:tabular-nums}
-.jednostka span{display:block;margin-top:7px;color:rgba(255,255,255,.7);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
-.zachod{color:rgba(255,255,255,.86)}
+.jednostka span{display:block;margin-top:7px;color:rgba(255,255,255,.72);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.zachod{color:rgba(255,255,255,.88)}
 .zachod strong{color:var(--biel)}
-.pasek{height:12px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin:22px auto 8px;max-width:760px}
+.pasek{height:12px;border-radius:999px;background:rgba(255,255,255,.16);overflow:hidden;margin:22px auto 8px;max-width:760px}
 .pasek i{display:block;height:100%;width:0;background:var(--pomarancz);border-radius:999px;transition:width 1s linear}
-.pasek-opis{color:rgba(255,255,255,.68);font-size:.92rem}
+.pasek-opis{color:rgba(255,255,255,.72);font-size:.92rem}
 .miejsce{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center}
 label{font-weight:700}
-select,button{font:inherit}
-select{background:var(--czern);color:var(--biel);border:1px solid var(--linia);border-radius:999px;padding:11px 16px;min-height:46px}
-.btn{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--pomarancz);border-radius:999px;padding:12px 20px;min-height:48px;font-weight:800;text-decoration:none;cursor:pointer;background:transparent;color:var(--biel);transition:transform .18s ease,background .18s ease,color .18s ease}
+select,button,input{font:inherit}
+select{background:var(--czern);color:var(--biel);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:11px 16px;min-height:46px;max-width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--pomarancz);border-radius:999px;padding:12px 20px;min-height:48px;font-weight:800;text-decoration:none;cursor:pointer;background:transparent;color:var(--tekst);transition:transform .18s ease,background .18s ease,color .18s ease;text-align:center}
 .btn svg{width:20px;height:20px;flex:none}
 .btn:hover{transform:translateY(-2px)}
 .btn-pelny{background:var(--pomarancz);color:var(--czern)}
-.btn-pusty:hover{background:var(--panel2);color:var(--pomarancz)}
-.cta-rzad{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px;position:relative}
-section{padding:44px 0 6px}
+.btn-pusty:hover{background:var(--karta-tlo);color:var(--pomarancz)}
+.stan .btn-pusty{color:var(--biel)}
+.cta-rzad{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.komunikat{min-height:1.6em;text-align:center;color:var(--pomarancz);font-weight:750;margin-top:14px}
+.cisza-info{display:none;max-width:760px;margin:24px auto 0;border:1px solid var(--pomarancz);border-radius:20px;padding:18px 20px;background:var(--karta-tlo);font-weight:650}
+body.tryb-ciszy .cisza-info{display:block}
+body.tryb-ciszy .tylko-przed-szabatem{display:none}
+/* Sekcje */
+section{padding:48px 0 8px;scroll-margin-top:92px}
+.kicker{text-align:center;color:var(--pomarancz);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
 h2{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.12;letter-spacing:-.02em;text-align:center;margin-bottom:12px}
-.podtytul{text-align:center;color:rgba(255,255,255,.76);max-width:720px;margin:0 auto 28px}
+.podtytul{text-align:center;color:var(--tekst-slaby);max-width:740px;margin:0 auto 30px}
 .siatka{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.karta{background:var(--panel);border:1px solid var(--linia);border-radius:24px;padding:26px 22px;text-align:center}
-.karta .ikona{width:58px;height:58px;margin:0 auto 16px;border:1px solid rgba(255,122,0,.6);border-radius:18px;display:grid;place-items:center;color:var(--pomarancz);background:var(--panel2)}
-.karta .ikona svg{width:30px;height:30px}
-.karta h3{font-size:1.22rem;margin-bottom:9px}
-.karta p{color:rgba(255,255,255,.82)}
+.siatka-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.karta{background:var(--karta);border:1px solid var(--linia);border-radius:24px;padding:26px 22px}
+.karta .ikona{width:56px;height:56px;margin-bottom:15px;border:1px solid var(--pomarancz);border-radius:18px;display:grid;place-items:center;color:var(--pomarancz);background:var(--karta-tlo)}
+.karta .ikona svg{width:29px;height:29px}
+.karta h3{font-size:1.2rem;margin-bottom:9px;line-height:1.3}
+.karta p{color:var(--tekst-slaby)}
 .karta .zrodlo{margin-top:14px;color:var(--pomarancz);font-weight:750}
 .karta a{color:var(--pomarancz);font-weight:750}
-.werset{max-width:860px;margin:0 auto;text-align:center;background:linear-gradient(180deg,var(--panel2),rgba(255,255,255,.03));border:1px solid rgba(255,122,0,.5);border-radius:28px;padding:38px 26px}
+/* Sześć dni */
+.dni{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dzien{background:var(--karta);border:1px solid var(--linia);border-radius:24px;padding:24px 22px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:92px}
+.dzien .dzien-naglowek{display:flex;align-items:center;gap:12px}
+.dzien .numer{width:44px;height:44px;flex:none;border:1px solid var(--pomarancz);border-radius:50%;display:grid;place-items:center;color:var(--pomarancz);font-weight:850;background:var(--karta-tlo)}
+.dzien h3{font-size:1.16rem;line-height:1.3}
+.dzien h3 small{display:block;color:var(--pomarancz);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.dzien p{color:var(--tekst-slaby);font-size:.97rem}
+.dzien .odnosnik{border-top:1px solid var(--linia);padding-top:11px;font-weight:800}
+.dzien .odnosnik span{display:block;color:var(--pomarancz);font-weight:750;font-size:.88rem}
+.dzien .modlitwa-dnia{font-style:italic}
+.dzien .zadanie{margin-top:auto;background:var(--karta-tlo);border:1px solid var(--pomarancz);border-radius:16px;padding:13px 15px;font-weight:650;color:var(--tekst)}
+.dzien .zadanie b{color:var(--pomarancz);display:block;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
+.dzien.dzis{border:2px solid var(--pomarancz)}
+.dzien .znacznik-dzis{display:none;align-self:flex-start;background:var(--pomarancz);color:var(--czern);font-weight:850;border-radius:999px;padding:4px 13px;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+.dzien.dzis .znacznik-dzis{display:inline-block}
+.sobota-pasek{margin-top:16px;background:var(--czern);color:var(--biel);border-radius:24px;padding:26px 24px;text-align:center}
+.sobota-pasek h3{font-size:1.35rem;margin-bottom:8px}
+.sobota-pasek h3 span{color:var(--pomarancz)}
+.sobota-pasek p{color:rgba(255,255,255,.82);max-width:720px;margin:0 auto}
+.sobota-pasek .odnosnik{margin-top:12px;font-weight:800;color:var(--biel)}
+.sobota-pasek .odnosnik span{color:var(--pomarancz)}
+/* Artykuł tygodnia */
+.artykul{max-width:840px;margin:0 auto;border:1px solid var(--linia);border-radius:28px;padding:38px 34px;background:var(--karta)}
+.artykul .meta{text-align:center;color:var(--tekst-slaby);font-size:.92rem;margin-bottom:20px}
+.artykul p{margin-bottom:16px;color:var(--tekst);font-size:1.06rem}
+.artykul p:last-of-type{margin-bottom:0}
+.artykul .odnosniki{margin-top:22px;border-top:1px solid var(--linia);padding-top:16px;color:var(--tekst-slaby)}
+.artykul .odnosniki b{color:var(--pomarancz)}
+/* Werset, modlitwa, błogosławieństwo */
+.werset{max-width:860px;margin:0 auto 16px;text-align:center;background:var(--karta-tlo);border:1px solid var(--pomarancz);border-radius:28px;padding:38px 26px}
 .werset .odnosnik{font-size:clamp(1.7rem,5vw,2.7rem);font-weight:850;line-height:1.15}
-.werset p{color:rgba(255,255,255,.84);max-width:640px;margin:16px auto 0}
-.lista{max-width:820px;margin:0 auto;display:grid;gap:12px}
-.punkt{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--linia);border-radius:18px;padding:17px 18px;cursor:pointer;text-align:left;width:100%;color:var(--biel)}
+.werset p{color:var(--tekst-slaby);max-width:640px;margin:16px auto 0}
+.werset .zrodlo{color:var(--pomarancz);font-weight:750;margin-top:16px}
+/* Oś czasu */
+.os{max-width:860px;margin:0 auto;list-style:none}
+.os li{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:0 0 26px;position:relative}
+.os li::before{content:"";position:absolute;left:25px;top:52px;bottom:0;width:2px;background:var(--linia)}
+.os li:last-child::before{display:none}
+.os .kropka{width:52px;height:52px;border:1px solid var(--pomarancz);border-radius:50%;display:grid;place-items:center;color:var(--pomarancz);background:var(--tlo);position:relative;z-index:1}
+.os .kropka svg{width:25px;height:25px}
+.os h3{font-size:1.14rem;margin-bottom:5px}
+.os h3 span{color:var(--pomarancz)}
+.os p{color:var(--tekst-slaby)}
+.os .odnosnik{margin-top:6px;font-weight:750;color:var(--tekst);font-size:.94rem}
+.os .odnosnik span{color:var(--pomarancz)}
+/* Pytania */
+.pytania{max-width:860px;margin:0 auto;display:grid;gap:12px}
+details{border:1px solid var(--linia);border-radius:18px;background:var(--karta);padding:18px 20px}
+summary{cursor:pointer;font-weight:800;font-size:1.04rem;list-style:none;display:flex;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary svg{width:20px;height:20px;color:var(--pomarancz);flex:none;transition:transform .2s ease}
+details[open] summary svg{transform:rotate(45deg)}
+details p{color:var(--tekst-slaby);margin-top:12px}
+details .odnosnik{margin-top:10px;font-weight:750;color:var(--tekst)}
+details .odnosnik span{color:var(--pomarancz)}
+/* Lista przygotowania */
+.lista{max-width:820px;margin:26px auto 0;display:grid;gap:12px}
+.punkt{display:flex;gap:14px;align-items:flex-start;background:var(--karta);border:1px solid var(--linia);border-radius:18px;padding:17px 18px;cursor:pointer;text-align:left;width:100%}
 .punkt input{width:24px;height:24px;accent-color:var(--pomarancz);flex:none;margin-top:2px}
 .punkt b{display:block}
-.punkt span{color:rgba(255,255,255,.76)}
-.punkt.zrobione{border-color:rgba(255,122,0,.65)}
+.punkt span span{color:var(--tekst-slaby)}
+.punkt.zrobione{border-color:var(--pomarancz)}
 .punkt.zrobione b{color:var(--pomarancz)}
-.wezwanie{text-align:center;background:var(--biel);color:var(--czern);border-radius:30px;padding:42px 24px;margin-top:46px}
-.wezwanie h2{color:var(--czern)}
-.wezwanie p{max-width:700px;margin:0 auto;color:rgba(10,10,10,.78)}
-.wezwanie .btn-pusty{color:var(--czern)}
-.wezwanie .btn-pusty:hover{background:rgba(255,122,0,.14);color:var(--czern)}
-footer{border-top:1px solid var(--linia);padding:30px 20px 42px;text-align:center;color:rgba(255,255,255,.7)}
+/* CTA */
+.wezwanie{text-align:center;background:var(--czern);color:var(--biel);border-radius:30px;padding:44px 24px;margin-top:52px}
+.wezwanie h2{color:var(--biel)}
+.wezwanie p{max-width:700px;margin:0 auto;color:rgba(255,255,255,.82)}
+.wezwanie .btn-pusty{color:var(--biel)}
+footer{border-top:1px solid var(--linia);padding:30px 20px 46px;text-align:center;color:var(--tekst-slaby)}
 footer a{color:var(--pomarancz);font-weight:700;text-decoration:none}
-.komunikat{min-height:1.6em;text-align:center;color:var(--pomarancz);font-weight:750;margin-top:14px}
-@media(max-width:820px){.siatka{grid-template-columns:1fr}nav a{padding:8px 10px;font-size:.9rem}.jednostka{min-width:calc(50% - 8px)}.hero{padding-top:42px}}
-@media(max-width:430px){.brand small{display:none}nav{display:none}.jednostka{min-width:calc(50% - 8px);padding:13px 6px 10px}.stan{padding:24px 14px 20px}.btn{width:100%;justify-content:center}.miejsce select{width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero::before{animation:none}.btn{transition:none}.pasek i{transition:none}}
+/* Dwa panele krawędziowe: pomarańczowe języczki bliżej kciuka, symetryczne. */
+.jezyczek{position:fixed;bottom:104px;z-index:90;width:36px;height:88px;border:0;background:var(--pomarancz);color:var(--czern);cursor:pointer;display:grid;place-items:center;padding:0}
+.jezyczek svg{width:21px;height:21px}
+.jezyczek-lewy{left:0;border-radius:0 18px 18px 0}
+.jezyczek-prawy{right:0;border-radius:18px 0 0 18px}
+.zaslona{position:fixed;inset:0;background:rgba(10,10,10,.55);z-index:95;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.zaslona.widoczna{opacity:1;pointer-events:auto}
+.panel{position:fixed;top:0;bottom:0;z-index:100;width:min(360px,88vw);background:var(--czern);color:var(--biel);overflow-y:auto;overscroll-behavior:contain;padding:20px 20px 34px;transition:transform .28s ease;visibility:hidden}
+.panel-lewy{left:0;transform:translateX(-102%);border-right:2px solid var(--pomarancz)}
+.panel-prawy{right:0;transform:translateX(102%);border-left:2px solid var(--pomarancz)}
+.panel.otwarty{transform:translateX(0);visibility:visible}
+.panel-naglowek{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.2);margin-bottom:8px}
+.panel-naglowek img{width:40px;height:40px;background:transparent;display:block}
+.panel-naglowek h2{font-size:1.06rem;text-align:left;margin:0;letter-spacing:.06em;text-transform:uppercase}
+.panel-naglowek h2 small{display:block;color:var(--pomarancz);font-size:.78rem;letter-spacing:.1em}
+.zamknij{margin-left:auto;width:44px;height:44px;flex:none;border:1px solid var(--pomarancz);border-radius:50%;background:transparent;color:var(--pomarancz);cursor:pointer;display:grid;place-items:center}
+.zamknij svg{width:20px;height:20px}
+.panel h3.grupa{color:var(--pomarancz);font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;margin:20px 0 6px}
+.panel a.pozycja,.panel button.pozycja{display:flex;align-items:center;gap:13px;width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.12);color:var(--biel);text-decoration:none;padding:13px 4px;min-height:52px;cursor:pointer;font-weight:650}
+.panel .pozycja svg{color:var(--pomarancz)}
+.panel .pozycja small{display:block;color:rgba(255,255,255,.68);font-weight:550;font-size:.86rem}
+.panel .pozycja:hover{color:var(--pomarancz)}
+.panel .mini-licznik{border:1px solid var(--pomarancz);border-radius:18px;padding:16px;text-align:center;margin-top:10px}
+.panel .mini-licznik b{display:block;font-size:1.7rem;font-variant-numeric:tabular-nums;line-height:1.15}
+.panel .mini-licznik span{color:rgba(255,255,255,.74);font-size:.9rem}
+.panel .kalendarz{list-style:none;margin-top:8px}
+.panel .kalendarz li{display:flex;justify-content:space-between;gap:12px;padding:9px 4px;border-bottom:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.86)}
+.panel .kalendarz b{color:var(--pomarancz);font-variant-numeric:tabular-nums}
+.szukaj{display:flex;gap:8px;margin-top:10px}
+.szukaj input{flex:1;min-width:0;background:transparent;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:var(--biel);padding:11px 16px;min-height:48px}
+.szukaj input::placeholder{color:rgba(255,255,255,.6)}
+.szukaj button{border:1px solid var(--pomarancz);background:var(--pomarancz);color:var(--czern);border-radius:999px;padding:0 18px;font-weight:800;cursor:pointer;min-height:48px}
+/* Dolna nawigacja telefonu */
+.dolna{display:none}
+@media(max-width:980px){.dni{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){
+.siatka,.siatka-2{grid-template-columns:1fr}
+.jednostka{min-width:calc(50% - 8px)}
+.hero{padding-top:40px}
+body{padding-bottom:76px}
+.dolna{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--czern);border-top:2px solid var(--pomarancz);padding-bottom:env(safe-area-inset-bottom)}
+.dolna a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 4px 8px;color:var(--biel);text-decoration:none;font-size:.76rem;font-weight:700;min-height:60px;justify-content:center}
+.dolna a svg{width:22px;height:22px;color:var(--pomarancz)}
+.jezyczek{bottom:150px}
+}
+@media(max-width:640px){.dni{grid-template-columns:1fr}.artykul{padding:30px 22px}}
+@media(max-width:430px){
+.brand small,.portal-nazwa small{display:none}
+.portal-nazwa{font-size:.82rem}
+.bar{padding:12px 14px}
+main{padding:0 14px 76px}
+.stan{padding:24px 14px 20px}
+.btn{width:100%}
+.miejsce select,.miejsce .btn{width:100%}
+.os li{grid-template-columns:44px 1fr;gap:12px}
+.os .kropka{width:44px;height:44px}
+.os li::before{left:21px;top:44px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+body,.panel,.zaslona,.btn,.pasek i,summary svg{transition:none}
+.btn:hover{transform:none}
+}
 </style>
 </head>
 <body>
@@ -107,23 +243,97 @@ footer a{color:var(--pomarancz);font-weight:700;text-decoration:none}
       <img src="/images/logo-christian-culture-czarka.svg" alt="" width="44" height="44">
       <span>CHRISTIAN CULTURE<small>Media bliżej Boga</small></span>
     </a>
-    <nav aria-label="Nawigacja">
-      <a href="https://polskieradio.cc/szabat" aria-current="page">Szabat</a>
-      <a href="https://polskieradio.cc/biblia-christian-culture">Biblia</a>
-      <a href="https://polskieradio.cc/Tablica">Tablica</a>
-      <a href="https://polskieradio.cc/blogoslawienstwo">Błogosławieństwo</a>
-    </nav>
+    <p class="portal-nazwa">Portal <span>szabatowy</span><small>Sześć dni przygotowania i&nbsp;pokoju</small></p>
   </div>
 </header>
+
+<!-- Języczki paneli krawędziowych -->
+<button class="jezyczek jezyczek-lewy" id="otworzLewy" type="button" aria-label="Otwórz panel ekosystemu Christian Culture" aria-controls="panelLewy" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+</button>
+<button class="jezyczek jezyczek-prawy" id="otworzPrawy" type="button" aria-label="Otwórz panel szabatowy" aria-controls="panelPrawy" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="4"/><path d="M12 6V4M5.6 8.6 4.2 7.2M18.4 8.6l1.4-1.4M3 20h18"/></svg>
+</button>
+<div class="zaslona" id="zaslona" aria-hidden="true"></div>
+
+<!-- Panel lewy: standardowy ekosystemu Christian Culture -->
+<aside class="panel panel-lewy" id="panelLewy" aria-label="Panel ekosystemu Christian Culture" aria-hidden="true">
+  <div class="panel-naglowek">
+    <img src="/images/logo-christian-culture-czarka.svg" alt="" width="40" height="40">
+    <h2>Christian Culture<small>Ekosystem</small></h2>
+    <button class="zamknij" type="button" data-zamknij aria-label="Zamknij panel ekosystemu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <form class="szukaj" id="szukajEkosystem" role="search">
+    <input type="search" id="szukajPole" placeholder="Szukaj w ekosystemie" aria-label="Wyszukiwarka ekosystemu Christian Culture">
+    <button type="submit">Szukaj</button>
+  </form>
+  <h3 class="grupa">Społeczność i&nbsp;media</h3>
+  <a class="pozycja" href="https://polskieradio.cc/lumina"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M16 5.4a3.2 3.2 0 0 1 0 5.9M17.8 15.3c1.6.7 2.6 2.3 2.9 4.7"/></svg><span>Portal LUMINA<small>Społeczność, modlitwa i&nbsp;rozmowy</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/Tablica"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg><span>Tablica Społeczności<small>Nowości, reakcje i&nbsp;komentarze</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg><span>Radio i&nbsp;Telewizja<small>Christian Culture na&nbsp;żywo</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/news"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h11v14H7a2 2 0 0 1-2-2Z"/><path d="M16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg><span>Wiadomości<small>Serwis informacyjny /news</small></span></a>
+  <h3 class="grupa">Słowo i&nbsp;modlitwa</h3>
+  <a class="pozycja" href="https://polskieradio.cc/biblia-christian-culture"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17.5H7.5A2.5 2.5 0 0 0 5 22Z"/><path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H20"/></svg><span>Biblia Christian Culture<small>Czytaj nasz przekład</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/werset-dnia"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg><span>Werset Dnia<small>Słowo na&nbsp;każdy dzień</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/wiadomosc-z-nieba"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="m4 8 8 6 8-6"/></svg><span>Wiadomość z&nbsp;Nieba<small>Codzienna grafika z&nbsp;wersetem</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/biblijni-wojownicy-modlitwy"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.2-7 10-4-1.8-7-5.4-7-10V6Z"/><path d="M9 12l2 2 4-4.5"/></svg><span>Biblijni Wojownicy Modlitwy<small>Intencje modlitewne</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/blogoslawienstwo"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 15.6 4 9.9A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.9c0 5.7-8 10.6-8 10.6Z"/></svg><span>Błogosławieństwo z&nbsp;imieniem<small>Wyślij bliskiej osobie</small></span></a>
+  <h3 class="grupa">Misja</h3>
+  <a class="pozycja" href="https://polskieradio.cc/sztafeta-miast"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Sztafeta Miast<small>Miasta, które niosą dobro</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/sklep"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span>Sklep<small>Książki i&nbsp;produkty misji</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/fundacja"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21v-9M10 21v-9M14 21v-9M18 21v-9M3 12l9-7 9 7Z"/></svg><span>Fundacja<small>Wspieraj misję Christian Culture</small></span></a>
+  <h3 class="grupa">Ustawienia</h3>
+  <button class="pozycja" type="button" id="motywPrzelacz" aria-pressed="false"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg><span>Motyw: <b id="motywNazwa">jasny</b><small>Przełącz jasny i&nbsp;ciemny</small></span></button>
+  <a class="pozycja" href="https://polskieradio.cc/en" hreflang="en"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg><span>Język: polski<small>English version in preparation</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/lumina#konto"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5c.8-3.8 3.6-5.7 7-5.7s6.2 1.9 7 5.7"/></svg><span>Konto<small>Logowanie przez LUMINA</small></span></a>
+  <button class="pozycja" type="button" id="doGory"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg><span>Do&nbsp;góry<small>Wróć na&nbsp;początek strony</small></span></button>
+</aside>
+
+<!-- Panel prawy: wyłącznie szabat -->
+<aside class="panel panel-prawy" id="panelPrawy" aria-label="Panel szabatowy" aria-hidden="true">
+  <div class="panel-naglowek">
+    <img src="/images/logo-christian-culture-czarka.svg" alt="" width="40" height="40">
+    <h2>Szabat<small>Panel szabatowy</small></h2>
+    <button class="zamknij" type="button" data-zamknij aria-label="Zamknij panel szabatowy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="mini-licznik" aria-live="polite">
+    <span id="miniNaglowek">Do&nbsp;rozpoczęcia szabatu</span>
+    <b id="miniLicznik">–</b>
+    <span id="miniZachod">Obliczam zachód słońca…</span>
+  </div>
+  <h3 class="grupa">Dziś i&nbsp;zachód słońca</h3>
+  <a class="pozycja" href="#szesc-dni" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2.5"/><path d="M4 10.5h16M8.5 4v4M15.5 4v4"/></svg><span>Dziś w&nbsp;przygotowaniu<small id="dzisOpis">Dzień tygodnia biblijnego i&nbsp;zadanie na&nbsp;dziś</small></span></a>
+  <a class="pozycja" href="#miasto-wybor" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Moje miasto<small id="miastoOpis">Wybierz miejsce zachodu słońca</small></span></a>
+  <h3 class="grupa">Kalendarz zachodów — piątki</h3>
+  <ul class="kalendarz" id="kalendarzZachodow"></ul>
+  <h3 class="grupa">Czytanie i&nbsp;modlitwa</h3>
+  <a class="pozycja" href="#czytanie" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17.5H7.5A2.5 2.5 0 0 0 5 22Z"/><path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H20"/></svg><span>Czytanie i&nbsp;werset tygodnia<small id="wersetPanelOpis">Biblia Christian Culture</small></span></a>
+  <a class="pozycja" href="#modlitwa" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 15.6 4 9.9A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.9c0 5.7-8 10.6-8 10.6Z"/></svg><span>Modlitwa i&nbsp;błogosławieństwo<small>Na&nbsp;dzień przygotowania i&nbsp;szabat</small></span></a>
+  <a class="pozycja" href="#lista-przygotowania" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Lista przygotowania<small>Serce i&nbsp;dom, krok po&nbsp;kroku</small></span></a>
+  <h3 class="grupa">Poznawaj szabat</h3>
+  <a class="pozycja" href="#artykul" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6Z"/><path d="M15 3v4h4M9 12h6M9 16h6"/></svg><span>Artykuły teologiczne<small>Seria „Od&nbsp;Edenu do&nbsp;nowej ziemi”</small></span></a>
+  <a class="pozycja" href="#pytania" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.6 2.6 0 1 1 12 13v1.5M12 17.5h.01"/></svg><span>Pytania i&nbsp;zarzuty<small>Spokojne odpowiedzi z&nbsp;Biblii</small></span></a>
+  <a class="pozycja" href="#rodzina" data-zamknij-link><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg><span>Rodzina i&nbsp;dzieci<small>Stół, rozmowa i&nbsp;odpoczynek</small></span></a>
+  <h3 class="grupa">Społeczność i&nbsp;pokój</h3>
+  <a class="pozycja" href="https://polskieradio.cc/lumina#szabat"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v10H9l-5 4Z"/><path d="M8 10h8M8 13h5"/></svg><span>Pokój szabatowy LUMINA<small>Spotkanie i&nbsp;świadectwa</small></span></a>
+  <a class="pozycja" href="https://polskieradio.cc/kartki"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="m4 8 8 6 8-6"/></svg><span>Kartka „Pokój na&nbsp;weekend”<small>Wyślij bliskiej osobie w&nbsp;piątek</small></span></a>
+  <button class="pozycja" type="button" id="udostepnij"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg><span>udostępniamTO<small>Podziel się portalem szabatowym</small></span></button>
+  <p class="komunikat" id="komunikatPanel" role="status"></p>
+</aside>
 
 <main id="tresc">
   <div class="hero">
     <p class="eyebrow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="4"/><path d="M12 6V4M5.6 8.6 4.2 7.2M18.4 8.6l1.4-1.4M3 20h18M6 17H3M21 17h-3"/></svg>
-      Dzień przygotowania
+      Portal szabatowy
     </p>
     <h1>Sza<span class="akcent">bat</span></h1>
     <p class="lead">Od&nbsp;zachodu słońca w&nbsp;piątek do&nbsp;zachodu słońca w&nbsp;sobotę Bóg daje nam czas pokoju. Zobacz, ile czasu pozostało w&nbsp;Twoim czasie lokalnym, i&nbsp;przygotuj serce oraz dom bez pośpiechu.</p>
+    <p class="mysl">Dobre przygotowanie do&nbsp;szabatu zaczyna się już <span>w&nbsp;pierwszy dzień tygodnia.</span></p>
 
     <div class="stan" aria-live="polite">
       <p class="stan-naglowek" id="stanNaglowek">Do&nbsp;rozpoczęcia szabatu pozostało</p>
@@ -136,8 +346,7 @@ footer a{color:var(--pomarancz);font-weight:700;text-decoration:none}
       <p class="zachod" id="zachodOpis">Obliczam zachód słońca dla Twojej strefy czasowej…</p>
       <div class="pasek" aria-hidden="true"><i id="pasekPostep"></i></div>
       <p class="pasek-opis" id="pasekOpis">Ostatnie dwadzieścia cztery godziny przed szabatem to dzień przygotowania.</p>
-
-      <div class="miejsce">
+      <div class="miejsce" id="miasto-wybor">
         <label for="miasto">Miejsce zachodu słońca</label>
         <select id="miasto" aria-label="Wybierz miejsce zachodu słońca">
           <option value="52.2297,21.0122,Warszawa">Warszawa</option>
@@ -162,19 +371,115 @@ footer a{color:var(--pomarancz);font-weight:700;text-decoration:none}
       <p class="komunikat" id="komunikat" role="status"></p>
     </div>
 
-    <div class="cta-rzad">
-      <a class="btn btn-pelny" href="#przygotowanie">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg>
-        Przygotuj serce i&nbsp;dom
+    <div class="cisza-info" role="status">
+      Szabat trwa. Portal jest w&nbsp;trybie ciszy: treści do&nbsp;czytania, modlitwy i&nbsp;odpoczynku są przygotowane wcześniej, bez roboczych powiadomień. Błogosławionego szabatu.
+    </div>
+
+    <div class="cta-rzad tylko-przed-szabatem">
+      <a class="btn btn-pelny" href="#szesc-dni">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2.5"/><path d="M4 10.5h16M8.5 4v4M15.5 4v4"/></svg>
+        Sześć dni przygotowania
       </a>
-      <button class="btn btn-pusty" id="udostepnij" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg>
-        udostępniamTO
-      </button>
+      <a class="btn btn-pusty" href="#artykul">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6Z"/><path d="M15 3v4h4M9 12h6M9 16h6"/></svg>
+        Artykuł tygodnia
+      </a>
     </div>
   </div>
 
-  <section aria-labelledby="modlitwa-naglowek">
+  <section id="szesc-dni" aria-labelledby="szesc-dni-naglowek">
+    <p class="kicker">Tydzień biblijny</p>
+    <h2 id="szesc-dni-naglowek">Sześć dni przygotowania</h2>
+    <p class="podtytul">Od&nbsp;niedzieli do&nbsp;piątku: krótki artykuł, odnośnik do&nbsp;Biblii Christian Culture, modlitwa i&nbsp;jedno praktyczne zadanie. Dzień bieżący jest wyróżniony, żebyś zawsze wiedział, gdzie jesteś w&nbsp;drodze do&nbsp;szabatu.</p>
+    <div class="dni">
+      <article class="dzien" data-dzien="0" id="dzien-niedziela">
+        <span class="znacznik-dzis">Dziś</span>
+        <div class="dzien-naglowek"><span class="numer">1</span><h3><small>Niedziela — pierwszy dzień</small>Zacząć z&nbsp;Bogiem</h3></div>
+        <p>Tydzień biblijny zaczyna się wdzięcznością. Zanim kalendarz zapełni się obowiązkami, niedziela przypomina, dokąd zmierzamy: ku&nbsp;pokojowi siódmego dnia. Kto w&nbsp;niedzielę decyduje, że&nbsp;ten tydzień prowadzi do&nbsp;szabatu, ten w&nbsp;piątek nie&nbsp;musi niczego ratować w&nbsp;pośpiechu.</p>
+        <p class="odnosnik">Księga Rodzaju 2,2–3<span>Źródło: Biblia Christian Culture</span></p>
+        <p class="modlitwa-dnia">Modlitwa: Ojcze, dziękuję za&nbsp;miniony szabat i&nbsp;za&nbsp;nowy tydzień. Prowadź moje plany tak, bym w&nbsp;piątek mógł przyjąć Twój pokój bez pośpiechu. W&nbsp;imię Jezusa. Amen.</p>
+        <p class="zadanie"><b>Zadanie na&nbsp;dziś</b>Zapisz w&nbsp;kalendarzu godzinę zachodu słońca w&nbsp;piątek i&nbsp;zablokuj wieczór szabatu dla Boga i&nbsp;bliskich.</p>
+      </article>
+      <article class="dzien" data-dzien="1" id="dzien-poniedzialek">
+        <span class="znacznik-dzis">Dziś</span>
+        <div class="dzien-naglowek"><span class="numer">2</span><h3><small>Poniedziałek — drugi dzień</small>Praca i&nbsp;uczciwość</h3></div>
+        <p>Sześć dni pracy to dar, a&nbsp;nie&nbsp;kara. Przykazanie o&nbsp;szabacie zaczyna się od&nbsp;pracy, bo odpoczynek ma sens tylko dla człowieka, który uczciwie pracował. Poniedziałek jest dniem planowania obowiązków tak, by&nbsp;piątek nie&nbsp;stał się wyścigiem z&nbsp;zachodem słońca.</p>
+        <p class="odnosnik">Druga Księga Mojżeszowa 20,8–10<span>Źródło: Biblia Christian Culture</span></p>
+        <p class="modlitwa-dnia">Modlitwa: Panie, błogosław moją pracę i&nbsp;naucz mnie uczciwości w&nbsp;małych sprawach. Daj mi mądrość, bym układał obowiązki z&nbsp;myślą o&nbsp;szabacie. W&nbsp;imię Jezusa. Amen.</p>
+        <p class="zadanie"><b>Zadanie na&nbsp;dziś</b>Wypisz trzy najważniejsze obowiązki tygodnia i&nbsp;zaplanuj je tak, by&nbsp;piątek po&nbsp;południu był wolny.</p>
+      </article>
+      <article class="dzien" data-dzien="2" id="dzien-wtorek">
+        <span class="znacznik-dzis">Dziś</span>
+        <div class="dzien-naglowek"><span class="numer">3</span><h3><small>Wtorek — trzeci dzień</small>Dom i&nbsp;zaopatrzenie</h3></div>
+        <p>W&nbsp;Biblii lud zbierał w&nbsp;piątek podwójną porcję manny, żeby w&nbsp;szabat nie&nbsp;wychodzić po&nbsp;chleb. Wtorek to dzień spokojnego zaopatrzenia: menu, zakupy i&nbsp;budżet zaplanowane wcześniej chronią piątek przed nerwowością, a&nbsp;dom przed chaosem.</p>
+        <p class="odnosnik">Druga Księga Mojżeszowa 16,22–26<span>Źródło: Biblia Christian Culture</span></p>
+        <p class="modlitwa-dnia">Modlitwa: Ojcze, dziękuję za&nbsp;chleb powszedni. Naucz mnie planować dom z&nbsp;wdzięcznością i&nbsp;bez lęku o&nbsp;jutro. W&nbsp;imię Jezusa. Amen.</p>
+        <p class="zadanie"><b>Zadanie na&nbsp;dziś</b>Ułóż proste menu na&nbsp;szabat i&nbsp;listę zakupów, a&nbsp;zakupy zrób najpóźniej w&nbsp;czwartek.</p>
+      </article>
+      <article class="dzien" data-dzien="3" id="dzien-sroda">
+        <span class="znacznik-dzis">Dziś</span>
+        <div class="dzien-naglowek"><span class="numer">4</span><h3><small>Środa — czwarty dzień</small>Serce i&nbsp;pojednanie</h3></div>
+        <p>Nie&nbsp;da się odpoczywać z&nbsp;sercem pełnym sporów. Środa jest dniem pojednania: przebaczyć, przeprosić i&nbsp;zamknąć to, co ciąży, zanim nadejdzie święty czas. Szabat leczy relacje, ale przygotowanie serca zaczyna się wcześniej.</p>
+        <p class="odnosnik">Księga Izajasza 58,13–14<span>Źródło: Biblia Christian Culture</span></p>
+        <p class="modlitwa-dnia">Modlitwa: Panie, pokaż mi, kogo mam przeprosić i&nbsp;komu przebaczyć. Ucisz moje serce i&nbsp;przygotuj je na&nbsp;Twój pokój. W&nbsp;imię Jezusa. Amen.</p>
+        <p class="zadanie"><b>Zadanie na&nbsp;dziś</b>Napisz lub zadzwoń do&nbsp;jednej osoby, z&nbsp;którą jest trudno, i&nbsp;zrób pierwszy krok ku&nbsp;zgodzie.</p>
+      </article>
+      <article class="dzien" data-dzien="4" id="dzien-czwartek">
+        <span class="znacznik-dzis">Dziś</span>
+        <div class="dzien-naglowek"><span class="numer">5</span><h3><small>Czwartek — piąty dzień</small>Rodzina i&nbsp;goście</h3></div>
+        <p>Szabat jest świętem domu: stołu, rozmowy i&nbsp;obecności. Czwartek to czas zaproszeń, rozmowy z&nbsp;dziećmi o&nbsp;nadchodzącym dniu, przygotowania ubrań i&nbsp;miejsca przy stole. Gościnność zaplanowana w&nbsp;czwartek staje się w&nbsp;sobotę radością, a&nbsp;nie&nbsp;stresem.</p>
+        <p class="odnosnik">Piąta Księga Mojżeszowa 5,12–15<span>Źródło: Biblia Christian Culture</span></p>
+        <p class="modlitwa-dnia">Modlitwa: Ojcze, błogosław mój dom i&nbsp;tych, którzy przy nim zasiądą. Naucz nas cieszyć się sobą nawzajem w&nbsp;Twojej obecności. W&nbsp;imię Jezusa. Amen.</p>
+        <p class="zadanie"><b>Zadanie na&nbsp;dziś</b>Zaproś kogoś na&nbsp;szabatowy posiłek albo zaplanuj rodzinny spacer i&nbsp;rozmowę bez ekranów.</p>
+      </article>
+      <article class="dzien" data-dzien="5" id="dzien-piatek">
+        <span class="znacznik-dzis">Dziś</span>
+        <div class="dzien-naglowek"><span class="numer">6</span><h3><small>Piątek — dzień przygotowania</small>Pokój na&nbsp;weekend</h3></div>
+        <p>Ostatnie dwadzieścia cztery godziny przed zachodem słońca to dzień przygotowania: gotowanie, porządek, cisza powiadomień i&nbsp;powitanie szabatu w&nbsp;domu. Publicznie życzymy wtedy pokoju na&nbsp;weekend, a&nbsp;w&nbsp;sercu witamy święty czas, który Bóg pobłogosławił.</p>
+        <p class="odnosnik">Ewangelia według Łukasza 23,54–56<span>Źródło: Biblia Christian Culture</span></p>
+        <p class="modlitwa-dnia">Modlitwa: Panie, kończę ten tydzień w&nbsp;Twoje ręce. Niech zachód słońca zastanie mój dom w&nbsp;pokoju, a&nbsp;moje serce w&nbsp;wdzięczności. W&nbsp;imię Jezusa. Amen.</p>
+        <p class="zadanie"><b>Zadanie na&nbsp;dziś</b>Na&nbsp;godzinę przed zachodem wyłącz zbędne powiadomienia, przygotuj stół i&nbsp;powitaj szabat modlitwą z&nbsp;bliskimi.</p>
+      </article>
+    </div>
+    <div class="sobota-pasek">
+      <h3>Sobota — <span>szabat</span></h3>
+      <p>Siódmy dzień jest czasem odpoczynku, nabożeństwa, rodziny i&nbsp;przyrody. Portal przechodzi wtedy w&nbsp;tryb ciszy: bez roboczych powiadomień, z&nbsp;treściami przygotowanymi wcześniej. Po&nbsp;zachodzie słońca dziękujemy Bogu i&nbsp;zaczynamy nowy tydzień od&nbsp;niedzieli.</p>
+      <p class="odnosnik">Ewangelia według Marka 2,27–28 <span>· Źródło: Biblia Christian Culture</span></p>
+    </div>
+  </section>
+
+  <section id="artykul" aria-labelledby="artykul-naglowek">
+    <p class="kicker">Seria „Od&nbsp;Edenu do&nbsp;nowej ziemi”</p>
+    <h2 id="artykul-naglowek">Artykuł tygodnia: szabat w&nbsp;Edenie</h2>
+    <p class="podtytul">Poważne czytanie teologiczne na&nbsp;ten tydzień, z&nbsp;odnośnikami do&nbsp;Biblii Christian Culture.</p>
+    <article class="artykul">
+      <p class="meta">Redakcja Christian Culture · seria główna portalu szabatowego</p>
+      <p>Szabat nie&nbsp;zaczyna się na&nbsp;Synaju ani w&nbsp;historii jednego narodu. Zaczyna się w&nbsp;Edenie, zanim pojawił się grzech, zanim istniały narody i&nbsp;zanim człowiek potrzebował ratunku. Bóg ukończył dzieło stworzenia, odpoczął siódmego dnia, pobłogosławił ten dzień i&nbsp;uświęcił go. Błogosławieństwo i&nbsp;uświęcenie czasu to pierwszy dar, jaki człowiek otrzymał od&nbsp;Stwórcy: nie&nbsp;miejsce, nie&nbsp;przedmiot, lecz dzień.</p>
+      <p>To rozstrzyga o&nbsp;charakterze szabatu. Skoro siódmy dzień został uświęcony przed upadkiem, nie&nbsp;jest on cieniem obrzędowym, który miał zniknąć wraz z&nbsp;ofiarami, lecz częścią porządku stworzenia, tak jak małżeństwo i&nbsp;praca. Hebrajskie słowo „szabat” znaczy zaprzestanie i&nbsp;odpoczynek, a&nbsp;czasownik „uświęcił” mówi, że&nbsp;Bóg oddzielił ten dzień dla świętego celu. Człowiek nie&nbsp;wymyślił szabatu; człowiek go otrzymał.</p>
+      <p>Dlatego przykazanie na&nbsp;Synaju nie&nbsp;wprowadza nowego dnia, lecz wzywa: pamiętaj. Pamięć sięga Edenu. Jezus, Pan szabatu, przywracał temu dniowi jego pierwotne serce: miłosierdzie, uzdrowienie i&nbsp;wolność człowieka. A&nbsp;ostatnia księga Biblii pokazuje lud Boży oddający cześć od&nbsp;szabatu do&nbsp;szabatu na&nbsp;nowej ziemi. Od&nbsp;Edenu do&nbsp;nowej ziemi siódmy dzień pozostaje znakiem Stwórcy i&nbsp;darem dla zmęczonego świata.</p>
+      <p class="odnosniki"><b>Czytanie do&nbsp;artykułu:</b> Księga Rodzaju 1,31–2,3; Druga Księga Mojżeszowa 20,8–11; Ewangelia według Marka 2,27–28; Księga Izajasza 66,22–23. <b>Źródło:</b> Biblia Christian Culture.</p>
+    </article>
+  </section>
+
+  <section id="czytanie" aria-labelledby="czytanie-naglowek">
+    <p class="kicker">Słowo na&nbsp;ten tydzień</p>
+    <h2 id="czytanie-naglowek">Werset tygodnia</h2>
+    <p class="podtytul">Odnośnik do&nbsp;czytania w&nbsp;Biblii Christian Culture, z&nbsp;pełną nazwą księgi. Temat zmienia się co tydzień.</p>
+    <div class="werset">
+      <p class="odnosnik" id="wersetOdnosnik">Księga Izajasza 58,13–14</p>
+      <p id="wersetTemat">Szabat jako rozkosz, a&nbsp;nie&nbsp;ciężar: dzień, w&nbsp;którym odkładamy własne drogi i&nbsp;szukamy radości w&nbsp;Panu.</p>
+      <div class="cta-rzad">
+        <a class="btn btn-pelny" href="https://polskieradio.cc/biblia-christian-culture">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17.5H7.5A2.5 2.5 0 0 0 5 22Z"/><path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H20"/></svg>
+          Czytaj w&nbsp;Biblii Christian Culture
+        </a>
+      </div>
+      <p class="zrodlo">Źródło: Biblia Christian Culture</p>
+    </div>
+  </section>
+
+  <section id="modlitwa" aria-labelledby="modlitwa-naglowek">
+    <p class="kicker">Serce i&nbsp;dom</p>
     <h2 id="modlitwa-naglowek">Modlitwa, błogosławieństwo i&nbsp;pokój</h2>
     <p class="podtytul">Krótko, spokojnie i&nbsp;z&nbsp;serca — przed zachodem słońca, w&nbsp;dniu przygotowania oraz w&nbsp;sam szabat.</p>
     <div class="siatka">
@@ -195,41 +500,82 @@ footer a{color:var(--pomarancz);font-weight:700;text-decoration:none}
         <p>W&nbsp;piątek przed zachodem słońca życzymy publicznie pokoju na&nbsp;weekend. Tym, którzy święcą szabat, życzymy błogosławionego szabatu w&nbsp;ciszy i&nbsp;radości.</p>
       </article>
     </div>
-  </section>
 
-  <section aria-labelledby="werset-naglowek">
-    <h2 id="werset-naglowek">Werset tematyczny</h2>
-    <p class="podtytul">Odnośnik do&nbsp;czytania w&nbsp;Biblii Christian Culture, z&nbsp;pełną nazwą księgi. Temat zmienia się co&nbsp;tydzień.</p>
-    <div class="werset">
-      <p class="odnosnik" id="wersetOdnosnik">Księga Izajasza 58,13–14</p>
-      <p id="wersetTemat">Szabat jako rozkosz, a&nbsp;nie ciężar: dzień, w&nbsp;którym odkładamy własne drogi i&nbsp;szukamy radości w&nbsp;Panu.</p>
-      <div class="cta-rzad">
-        <a class="btn btn-pelny" href="https://polskieradio.cc/biblia-christian-culture">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17.5H7.5A2.5 2.5 0 0 0 5 22Z"/><path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H20"/></svg>
-          Czytaj w&nbsp;Biblii Christian Culture
-        </a>
+    <div id="lista-przygotowania" style="scroll-margin-top:92px">
+      <h2 style="margin-top:44px">Lista przygotowania</h2>
+      <p class="podtytul">Zaznaczaj spokojnie, krok po&nbsp;kroku. Lista zapisuje się tylko w&nbsp;Twojej przeglądarce.</p>
+      <div class="lista" id="lista">
+        <label class="punkt"><input type="checkbox" data-klucz="serce"><span><b>Serce</b><span>Przebacz, podziękuj i&nbsp;odłóż to, co możesz dokończyć po&nbsp;szabacie.</span></span></label>
+        <label class="punkt"><input type="checkbox" data-klucz="dom"><span><b>Dom</b><span>Przygotuj posiłek, ubranie i&nbsp;miejsce przy stole, żeby wieczór był spokojny.</span></span></label>
+        <label class="punkt"><input type="checkbox" data-klucz="bliscy"><span><b>Bliscy</b><span>Zadzwoń lub napisz do&nbsp;osoby, która potrzebuje pokoju i&nbsp;życzliwego słowa.</span></span></label>
+        <label class="punkt"><input type="checkbox" data-klucz="slowo"><span><b>Słowo</b><span>Przeczytaj werset tygodnia i&nbsp;zapisz jedno zdanie, które chcesz zachować w&nbsp;sercu.</span></span></label>
+        <label class="punkt"><input type="checkbox" data-klucz="cisza"><span><b>Cisza</b><span>Wyłącz powiadomienia, które nie&nbsp;są konieczne, i&nbsp;zostaw miejsce na&nbsp;rozmowę z&nbsp;Bogiem.</span></span></label>
       </div>
-      <p class="zrodlo" style="color:var(--pomarancz);font-weight:750;margin-top:16px">Źródło: Biblia Christian Culture</p>
     </div>
   </section>
 
-  <section id="przygotowanie" aria-labelledby="przygotowanie-naglowek">
-    <h2 id="przygotowanie-naglowek">Przygotowanie w&nbsp;dwudziestu czterech godzinach</h2>
-    <p class="podtytul">Zaznaczaj spokojnie, krok po&nbsp;kroku. Lista zapisuje się tylko w&nbsp;Twojej przeglądarce.</p>
-    <div class="lista" id="lista">
-      <label class="punkt"><input type="checkbox" data-klucz="serce"><span><b>Serce</b><span>Przebacz, podziękuj i&nbsp;odłóż to, co możesz dokończyć po&nbsp;szabacie.</span></span></label>
-      <label class="punkt"><input type="checkbox" data-klucz="dom"><span><b>Dom</b><span>Przygotuj posiłek, ubranie i&nbsp;miejsce przy stole, żeby wieczór był spokojny.</span></span></label>
-      <label class="punkt"><input type="checkbox" data-klucz="bliscy"><span><b>Bliscy</b><span>Zadzwoń lub napisz do&nbsp;osoby, która potrzebuje pokoju i&nbsp;życzliwego słowa.</span></span></label>
-      <label class="punkt"><input type="checkbox" data-klucz="slowo"><span><b>Słowo</b><span>Przeczytaj werset tematyczny i&nbsp;zapisz jedno zdanie, które chcesz zachować w&nbsp;sercu.</span></span></label>
-      <label class="punkt"><input type="checkbox" data-klucz="cisza"><span><b>Cisza</b><span>Wyłącz powiadomienia, które nie są konieczne, i&nbsp;zostaw miejsce na&nbsp;rozmowę z&nbsp;Bogiem.</span></span></label>
+  <section id="os-czasu" aria-labelledby="os-naglowek">
+    <p class="kicker">Historia szabatu</p>
+    <h2 id="os-naglowek">Od&nbsp;Edenu do&nbsp;nowej ziemi</h2>
+    <p class="podtytul">Skrócona oś czasu: siódmy dzień od&nbsp;stworzenia, przez całą historię zbawienia, aż do&nbsp;wieczności.</p>
+    <ol class="os">
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 11c0-3.5-2.5-6-7-6 0 4.5 2.5 7 7 6ZM12 13c0-3.5 2.5-6 7-6 0 4.5-2.5 7-7 6Z"/></svg></span><div><h3><span>Eden</span> — dzień pobłogosławiony</h3><p>Bóg odpoczął siódmego dnia, pobłogosławił go i&nbsp;uświęcił, zanim pojawił się grzech. Szabat jest darem dla całej ludzkości.</p><p class="odnosnik">Księga Rodzaju 2,2–3 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c3-6 6-9 8-9s5 3 8 9M12 11V4M9 6l3-2 3 2"/></svg></span><div><h3><span>Manna</span> — rytm przed Synajem</h3><p>Na&nbsp;pustyni lud zbierał w&nbsp;piątek podwójną porcję, a&nbsp;w&nbsp;szabat nie&nbsp;wychodził po&nbsp;chleb. Tydzień miał swój rytm, zanim spisano przykazania.</p><p class="odnosnik">Druga Księga Mojżeszowa 16,22–30 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21V8a5 5 0 0 1 10 0v13M7 21h10M10 12h4"/></svg></span><div><h3><span>Synaj</span> — czwarte przykazanie</h3><p>„Pamiętaj o&nbsp;dniu szabatu, aby go święcić”: znak między Bogiem a&nbsp;Jego ludem, zakorzeniony w&nbsp;stworzeniu i&nbsp;w&nbsp;wyzwoleniu z&nbsp;Egiptu.</p><p class="odnosnik">Druga Księga Mojżeszowa 20,8–11 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 8c2 1.5 8 1.5 10 0M7 16c2-1.5 8-1.5 10 0"/></svg></span><div><h3><span>Prorocy</span> — rozkosz, nie&nbsp;ciężar</h3><p>Prorocy wzywali, by&nbsp;szabat nazywać rozkoszą, łączyć go ze sprawiedliwością i&nbsp;otwierać na&nbsp;narody szukające Boga.</p><p class="odnosnik">Księga Izajasza 56,6–7; 58,13–14 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 15.6 4 9.9A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.9c0 5.7-8 10.6-8 10.6Z"/></svg></span><div><h3><span>Jezus</span> — Pan szabatu</h3><p>Jezus uzdrawiał w&nbsp;szabat i&nbsp;uczył, że&nbsp;szabat ustanowiono dla człowieka. Miłosierdzie jest sercem tego dnia, a&nbsp;nie&nbsp;jego złamaniem.</p><p class="odnosnik">Ewangelia według Marka 2,27–28; 3,1–5 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M16 5.4a3.2 3.2 0 0 1 0 5.9M17.8 15.3c1.6.7 2.6 2.3 2.9 4.7"/></svg></span><div><h3><span>Apostołowie</span> — szabat po&nbsp;krzyżu</h3><p>Kobiety odpoczęły w&nbsp;szabat według przykazania, a&nbsp;apostołowie nauczali w&nbsp;synagogach w&nbsp;dzień szabatu także wśród narodów.</p><p class="odnosnik">Ewangelia według Łukasza 23,56; Dzieje Apostolskie 13,42–44 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h11v14H7a2 2 0 0 1-2-2Z"/><path d="M16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg></span><div><h3><span>Historia</span> — zmiana bez nakazu</h3><p>Niedziela weszła do&nbsp;Kościoła stopniowo, przez zwyczaj, edykty i&nbsp;sobory, bez nakazu biblijnego. Pełną historię ze źródłami opowiada seria teologiczna portalu.</p><p class="odnosnik">Księga Daniela 7,25 <span>· Biblia Christian Culture</span></p></div></li>
+      <li><span class="kropka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg></span><div><h3><span>Nowa ziemia</span> — od&nbsp;szabatu do&nbsp;szabatu</h3><p>Na&nbsp;odnowionej ziemi lud Boży będzie oddawał cześć od&nbsp;szabatu do&nbsp;szabatu. Raj utracony stanie się rajem odzyskanym.</p><p class="odnosnik">Księga Izajasza 66,22–23 <span>· Biblia Christian Culture</span></p></div></li>
+    </ol>
+  </section>
+
+  <section id="pytania" aria-labelledby="pytania-naglowek">
+    <p class="kicker">Apologetyka spokojna i&nbsp;mocna</p>
+    <h2 id="pytania-naglowek">Pytania i&nbsp;zarzuty</h2>
+    <p class="podtytul">Krótkie odpowiedzi z&nbsp;odnośnikami. Pełne artykuły rozwiną każdy temat w&nbsp;serii teologicznej portalu.</p>
+    <div class="pytania">
+      <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Czy szabat był tylko dla Żydów?</summary><p>Szabat uświęcono w&nbsp;Edenie, zanim istniał naród izraelski, a&nbsp;Jezus powiedział, że&nbsp;ustanowiono go dla człowieka. Prorocy zapowiadali, że&nbsp;także narody będą go święcić z&nbsp;radością.</p><p class="odnosnik">Księga Rodzaju 2,2–3; Ewangelia według Marka 2,27; Księga Izajasza 56,6–7 <span>· Biblia Christian Culture</span></p></details>
+      <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Czy Jezus zniósł szabat?</summary><p>Jezus nazwał siebie Panem szabatu, uzdrawiał w&nbsp;ten dzień i&nbsp;bronił miłosierdzia, ale nigdy nie&nbsp;odwołał przykazania. Uczył nawet modlić się, by&nbsp;ucieczka nie&nbsp;wypadła w&nbsp;szabat.</p><p class="odnosnik">Ewangelia według Mateusza 12,8–13; 24,20 <span>· Biblia Christian Culture</span></p></details>
+      <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Co oznaczają szabaty jako cień rzeczy przyszłych?</summary><p>List do&nbsp;Kolosan mówi o&nbsp;szabatach obrzędowych związanych ze świętami i&nbsp;ofiarami, które wskazywały na&nbsp;Chrystusa. Tygodniowy szabat z&nbsp;czwartego przykazania pochodzi ze stworzenia, a&nbsp;nie&nbsp;z&nbsp;systemu ofiar.</p><p class="odnosnik">List do&nbsp;Kolosan 2,16–17; Trzecia Księga Mojżeszowa 23,37–38 <span>· Biblia Christian Culture</span></p></details>
+      <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Czy apostołowie zbierali się w&nbsp;niedzielę?</summary><p>Nowy Testament pokazuje apostołów nauczających w&nbsp;szabat w&nbsp;synagogach, także wobec narodów. Spotkania pierwszego dnia tygodnia nie&nbsp;zawierają nakazu przeniesienia świętości siódmego dnia.</p><p class="odnosnik">Dzieje Apostolskie 13,42–44; 17,2; 18,4 <span>· Biblia Christian Culture</span></p></details>
+      <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Czy święcenie szabatu to legalizm?</summary><p>Legalizm szuka zbawienia w&nbsp;uczynkach. Szabat święcony z&nbsp;wdzięczności jest odpowiedzią na&nbsp;łaskę: odpoczywamy, bo Bóg już nas przyjął, a&nbsp;nie&nbsp;po&nbsp;to, by&nbsp;na&nbsp;przyjęcie zasłużyć.</p><p class="odnosnik">List do&nbsp;Efezjan 2,8–10; Ewangelia według Jana 14,15 <span>· Biblia Christian Culture</span></p></details>
+      <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Od&nbsp;której godziny zaczyna się szabat?</summary><p>Biblijny dzień zaczyna się wieczorem, dlatego szabat trwa od&nbsp;zachodu słońca w&nbsp;piątek do&nbsp;zachodu słońca w&nbsp;sobotę w&nbsp;czasie lokalnym. Licznik na&nbsp;górze strony oblicza zachód dla Twojego miasta.</p><p class="odnosnik">Księga Rodzaju 1,5; Trzecia Księga Mojżeszowa 23,32 <span>· Biblia Christian Culture</span></p></details>
     </div>
   </section>
 
-  <div class="wezwanie">
-    <h2>Nie czekaj na&nbsp;ostatnią minutę</h2>
-    <p>Udostępnij tę stronę bliskiej osobie, zostaw intencję modlitewną albo napisz na&nbsp;Tablicy, za&nbsp;co dziękujesz Bogu przed szabatem. Jedno dobre słowo może przynieść komuś pokój na&nbsp;cały weekend.</p>
+  <section id="rodzina" aria-labelledby="rodzina-naglowek">
+    <p class="kicker">Dom i&nbsp;bliscy</p>
+    <h2 id="rodzina-naglowek">Rodzina, dzieci i&nbsp;dom</h2>
+    <p class="podtytul">Szabat najpiękniej smakuje przy stole: rozmowa, błogosławieństwo dzieci, czas bez ekranów i&nbsp;gościnność przygotowana wcześniej.</p>
+    <div class="siatka">
+      <article class="karta">
+        <div class="ikona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>Szabatowy stół</h3>
+        <p>Prosty, godny posiłek przygotowany w&nbsp;piątek, świece lub światło, modlitwa dziękczynna i&nbsp;rozmowa, w&nbsp;której każdy ma głos. Telefon zostaje w&nbsp;innym pokoju.</p>
+        <p class="zrodlo">Piąta Księga Mojżeszowa 5,12–15 · Biblia Christian Culture</p>
+      </article>
+      <article class="karta">
+        <div class="ikona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20c.7-3.6 3.3-5.4 6.5-5.4s5.8 1.8 6.5 5.4"/></svg></div>
+        <h3>Dzieci i&nbsp;młodzież</h3>
+        <p>Opowiadanie biblijne, jedno pytanie do&nbsp;rozmowy i&nbsp;aktywność w&nbsp;przyrodzie. Dzieci uczą się szabatu jako święta radości, a&nbsp;nie&nbsp;listy zakazów.</p>
+        <p class="zrodlo">Piąta Księga Mojżeszowa 6,6–7 · Biblia Christian Culture</p>
+      </article>
+      <article class="karta">
+        <div class="ikona"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11M12 11c0-3.5-2.5-6-7-6 0 4.5 2.5 7 7 6ZM12 13c0-3.5 2.5-6 7-6 0 4.5-2.5 7-7 6Z"/></svg></div>
+        <h3>Odpoczynek i&nbsp;przyroda</h3>
+        <p>Spacer, sen, cisza i&nbsp;wdzięczność za&nbsp;stworzenie. Rytm sześciu dni pracy i&nbsp;siódmego dnia odpoczynku chroni rodzinę przed wypaleniem.</p>
+        <p class="zrodlo">Księga Rodzaju 2,2–3 · Biblia Christian Culture</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="wezwanie tylko-przed-szabatem">
+    <h2>Zacznij przygotowanie już w&nbsp;niedzielę</h2>
+    <p>Nie&nbsp;czekaj na&nbsp;ostatnią minutę w&nbsp;piątek. Przejdź sześć dni przygotowania, zostaw intencję modlitewną albo napisz na&nbsp;Tablicy, za&nbsp;co dziękujesz Bogu przed szabatem. Jedno dobre słowo może przynieść komuś pokój na&nbsp;cały weekend.</p>
     <div class="cta-rzad">
-      <a class="btn btn-pelny" href="https://polskieradio.cc/Tablica">Napisz na&nbsp;Tablicy</a>
+      <a class="btn btn-pelny" href="#szesc-dni">Sześć dni przygotowania</a>
+      <a class="btn btn-pusty" href="https://polskieradio.cc/Tablica">Napisz na&nbsp;Tablicy</a>
       <a class="btn btn-pusty" href="https://polskieradio.cc/biblijni-wojownicy-modlitwy">Intencja modlitewna</a>
       <button class="btn btn-pusty" id="kopiuj" type="button">Kopiuj link</button>
     </div>
@@ -239,15 +585,87 @@ footer a{color:var(--pomarancz);font-weight:700;text-decoration:none}
 
 <footer>
   <p><strong>Christian Culture</strong> · Media bliżej Boga · <a href="https://polskieradio.cc/">polskieradio.cc</a></p>
-  <p style="margin-top:8px">Szabat: od&nbsp;zachodu słońca w&nbsp;piątek do&nbsp;zachodu słońca w&nbsp;sobotę, w&nbsp;czasie lokalnym. Godzina zachodu jest obliczana astronomicznie dla wybranego miejsca i&nbsp;może różnić się o&nbsp;kilka minut od&nbsp;lokalnych tabel.</p>
+  <p style="margin-top:8px">Szabat: od&nbsp;zachodu słońca w&nbsp;piątek do&nbsp;zachodu słońca w&nbsp;sobotę, w&nbsp;czasie lokalnym. Godzina zachodu jest obliczana astronomicznie dla wybranego miejsca i&nbsp;może różnić się o&nbsp;kilka minut od&nbsp;lokalnych tabel. Cytaty i&nbsp;odnośniki: Biblia Christian Culture.</p>
 </footer>
+
+<nav class="dolna" aria-label="Nawigacja dolna portalu szabatowego">
+  <a href="#tresc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="4"/><path d="M12 6V4M5.6 8.6 4.2 7.2M18.4 8.6l1.4-1.4M3 20h18"/></svg>Licznik</a>
+  <a href="#szesc-dni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2.5"/><path d="M4 10.5h16M8.5 4v4M15.5 4v4"/></svg>Sześć dni</a>
+  <a href="#czytanie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17.5H7.5A2.5 2.5 0 0 0 5 22Z"/><path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H20"/></svg>Czytanie</a>
+  <a href="#rodzina"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg>Rodzina</a>
+</nav>
 
 <script>
 (function(){
 "use strict";
+/* ---------- Motyw: jasny domyślnie, ciemny tylko po wyborze (panel lewy). ---------- */
+var motywBtn=document.getElementById("motywPrzelacz");
+function pokazMotyw(){
+  var ciemny=document.documentElement.getAttribute("data-theme")==="dark";
+  document.getElementById("motywNazwa").textContent=ciemny?"ciemny":"jasny";
+  motywBtn.setAttribute("aria-pressed",ciemny?"true":"false");
+  var meta=document.querySelector('meta[name="theme-color"]');
+  if(meta)meta.setAttribute("content",ciemny?"#0a0a0a":"#ffffff");
+}
+motywBtn.addEventListener("click",function(){
+  var ciemny=document.documentElement.getAttribute("data-theme")==="dark";
+  document.documentElement.setAttribute("data-theme",ciemny?"light":"dark");
+  try{localStorage.setItem("cc-szabat-motyw",ciemny?"light":"dark")}catch(e){}
+  pokazMotyw();
+});
+pokazMotyw();
+
+/* ---------- Panele krawędziowe: X, Escape, klik poza panelem. ---------- */
+var panelLewy=document.getElementById("panelLewy"),panelPrawy=document.getElementById("panelPrawy");
+var zaslona=document.getElementById("zaslona");
+var btnLewy=document.getElementById("otworzLewy"),btnPrawy=document.getElementById("otworzPrawy");
+var ostatniPrzycisk=null;
+function zamknijPanele(){
+  [panelLewy,panelPrawy].forEach(function(p){p.classList.remove("otwarty");p.setAttribute("aria-hidden","true")});
+  zaslona.classList.remove("widoczna");
+  document.body.classList.remove("panel-otwarty");
+  btnLewy.setAttribute("aria-expanded","false");btnPrawy.setAttribute("aria-expanded","false");
+}
+function otworzPanel(panel,przycisk){
+  var bylOtwarty=panel.classList.contains("otwarty");
+  zamknijPanele();
+  if(bylOtwarty)return;
+  ostatniPrzycisk=przycisk;
+  panel.classList.add("otwarty");panel.setAttribute("aria-hidden","false");
+  zaslona.classList.add("widoczna");
+  document.body.classList.add("panel-otwarty");
+  przycisk.setAttribute("aria-expanded","true");
+  var zamknij=panel.querySelector("[data-zamknij]");
+  if(zamknij)zamknij.focus();
+}
+btnLewy.addEventListener("click",function(){otworzPanel(panelLewy,btnLewy)});
+btnPrawy.addEventListener("click",function(){otworzPanel(panelPrawy,btnPrawy)});
+zaslona.addEventListener("click",zamknijPanele);
+document.querySelectorAll("[data-zamknij]").forEach(function(b){
+  b.addEventListener("click",function(){zamknijPanele();if(ostatniPrzycisk)ostatniPrzycisk.focus()});
+});
+document.querySelectorAll("[data-zamknij-link]").forEach(function(a){
+  a.addEventListener("click",zamknijPanele);
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&document.body.classList.contains("panel-otwarty")){
+    zamknijPanele();if(ostatniPrzycisk)ostatniPrzycisk.focus();
+  }
+});
+document.getElementById("doGory").addEventListener("click",function(){
+  zamknijPanele();
+  var plynnie=!window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({top:0,behavior:plynnie?"smooth":"auto"});
+});
+document.getElementById("szukajEkosystem").addEventListener("submit",function(e){
+  e.preventDefault();
+  var q=document.getElementById("szukajPole").value.trim();
+  window.location.href="https://polskieradio.cc/news"+(q?"?q="+encodeURIComponent(q):"");
+});
+
+/* ---------- Licznik NOAA zachodu słońca (logika zachowana). ---------- */
 var RAD=Math.PI/180;
 function dzienRoku(d){var p=new Date(d.getFullYear(),0,0);return Math.floor((d-p)/864e5)}
-/* Zachód słońca według algorytmu NOAA, wynik w minutach czasu UTC dla danej daty lokalnej. */
 function zachodUTC(data,lat,lon){
   var N=dzienRoku(data),lngHour=lon/15,t=N+((18-lngHour)/24);
   var M=(0.9856*t)-3.289;
@@ -277,7 +695,6 @@ function dodajDni(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
 function granice(teraz,lat,lon){
   var p=piatekTygodnia(teraz);
   var start=zachodDlaDaty(p.getFullYear(),p.getMonth(),p.getDate(),lat,lon);
-  /* Gdy w piątek po zachodzie albo w sobotę przed zachodem, bieżący szabat zaczął się wcześniej. */
   if(teraz>=start){
     var koniecData=dodajDni(p,1);
     var koniec=zachodDlaDaty(koniecData.getFullYear(),koniecData.getMonth(),koniecData.getDate(),lat,lon);
@@ -285,7 +702,6 @@ function granice(teraz,lat,lon){
     var nastepny=dodajDni(p,7);
     return{tryb:"przed",start:zachodDlaDaty(nastepny.getFullYear(),nastepny.getMonth(),nastepny.getDate(),lat,lon),koniec:null};
   }
-  /* Sobota po zachodzie: piatekTygodnia wskazuje przyszły piątek, więc tryb przed jest poprawny. */
   return{tryb:"przed",start:start,koniec:null};
 }
 var miastoEl=document.getElementById("miasto");
@@ -299,7 +715,7 @@ miastoEl.addEventListener("change",function(){
   miejsce={lat:parseFloat(cz[0]),lon:parseFloat(cz[1]),nazwa:cz.slice(2).join(",")};
   try{localStorage.setItem("cc-szabat-miejsce",JSON.stringify(miejsce))}catch(e){}
   komunikat("Miejsce zachodu słońca: "+miejsce.nazwa+".");
-  odswiez();
+  kalendarz();odswiez();
 });
 function komunikat(t){document.getElementById("komunikat").textContent=t||""}
 document.getElementById("lokalizacja").addEventListener("click",function(){
@@ -309,11 +725,13 @@ document.getElementById("lokalizacja").addEventListener("click",function(){
     miejsce={lat:pos.coords.latitude,lon:pos.coords.longitude,nazwa:"Twoja lokalizacja"};
     try{localStorage.setItem("cc-szabat-miejsce",JSON.stringify(miejsce))}catch(e){}
     komunikat("Używam Twojej lokalizacji tylko w tej przeglądarce.");
-    odswiez();
+    kalendarz();odswiez();
   },function(){
     komunikat("Nie udało się pobrać lokalizacji. Wybierz miasto z listy.");
   },{timeout:8000,maximumAge:600000});
 });
+
+/* Werset tygodnia: wyłącznie odnośnik BCC, bez cytatu innego przekładu. */
 var wersety=[
   {o:"Księga Izajasza 58,13–14",t:"Szabat jako rozkosz, a nie ciężar: dzień, w którym odkładamy własne drogi i szukamy radości w Panu."},
   {o:"Druga Księga Mojżeszowa 20,8–10",t:"Pamięć o dniu szabatu i święcenie go: sześć dni pracy i siódmy dzień odpoczynku dla całego domu."},
@@ -329,11 +747,42 @@ function numerTygodnia(d){
 var w=wersety[numerTygodnia(new Date())%wersety.length];
 document.getElementById("wersetOdnosnik").textContent=w.o;
 document.getElementById("wersetTemat").textContent=w.t;
+document.getElementById("wersetPanelOpis").textContent=w.o+" · Biblia Christian Culture";
 
+/* Dzień bieżący sześciu dni + sobota jako tryb ciszy. */
+var nazwyDni=["Niedziela — pierwszy dzień: zacząć z Bogiem","Poniedziałek — drugi dzień: praca i uczciwość","Wtorek — trzeci dzień: dom i zaopatrzenie","Środa — czwarty dzień: serce i pojednanie","Czwartek — piąty dzień: rodzina i goście","Piątek — dzień przygotowania: pokój na weekend","Sobota — szabat: tryb ciszy i odpoczynku"];
+function zaznaczDzis(teraz,trybSzabat){
+  var dzien=teraz.getDay();
+  document.querySelectorAll(".dzien").forEach(function(el){
+    el.classList.toggle("dzis",!trybSzabat&&parseInt(el.getAttribute("data-dzien"),10)===dzien);
+  });
+  document.getElementById("dzisOpis").textContent=trybSzabat?"Szabat trwa — odpoczywaj w pokoju":nazwyDni[dzien];
+  document.body.classList.toggle("tryb-ciszy",trybSzabat);
+}
 function formatData(d){
   return new Intl.DateTimeFormat("pl-PL",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}).format(d);
 }
+function formatKrotka(d){
+  return new Intl.DateTimeFormat("pl-PL",{day:"numeric",month:"long"}).format(d);
+}
+function formatGodzina(d){
+  return new Intl.DateTimeFormat("pl-PL",{hour:"2-digit",minute:"2-digit"}).format(d);
+}
 function dwie(n){return String(n).padStart(2,"0")}
+function kalendarz(){
+  var lista=document.getElementById("kalendarzZachodow");
+  lista.innerHTML="";
+  var p=piatekTygodnia(new Date());
+  for(var i=0;i<5;i++){
+    var d=dodajDni(p,i*7);
+    var z=zachodDlaDaty(d.getFullYear(),d.getMonth(),d.getDate(),miejsce.lat,miejsce.lon);
+    var li=document.createElement("li");
+    var lewa=document.createElement("span");lewa.textContent="Piątek, "+formatKrotka(d);
+    var prawa=document.createElement("b");prawa.textContent=z?formatGodzina(z):"—";
+    li.appendChild(lewa);li.appendChild(prawa);lista.appendChild(li);
+  }
+  document.getElementById("miastoOpis").textContent=miejsce.nazwa+" — wybierz miejsce zachodu słońca";
+}
 function odswiez(){
   var teraz=new Date();
   var g=granice(teraz,miejsce.lat,miejsce.lon);
@@ -347,18 +796,24 @@ function odswiez(){
   document.getElementById("godziny").textContent=dwie(godziny);
   document.getElementById("minuty").textContent=dwie(minuty);
   document.getElementById("sekundy").textContent=dwie(sekundy);
+  document.getElementById("miniLicznik").textContent=dni+" d "+dwie(godziny)+":"+dwie(minuty)+":"+dwie(sekundy);
   var strefa="czas lokalny";
   try{strefa=Intl.DateTimeFormat().resolvedOptions().timeZone||strefa}catch(e){}
+  zaznaczDzis(teraz,g.tryb==="szabat");
   if(g.tryb==="szabat"){
     document.getElementById("stanNaglowek").textContent="Szabat trwa — do zakończenia pozostało";
     document.getElementById("zachodOpis").innerHTML="Szabat rozpoczął się: <strong>"+formatData(g.start)+"</strong>, a zakończy się: <strong>"+formatData(g.koniec)+"</strong> ("+miejsce.nazwa+", "+strefa+").";
     var calosc=g.koniec-g.start;
     document.getElementById("pasekPostep").style.width=Math.min(100,Math.max(0,(teraz-g.start)/calosc*100))+"%";
     document.getElementById("pasekOpis").textContent="Błogosławionego szabatu. Odpoczywaj, dziękuj i bądź z bliskimi.";
+    document.getElementById("miniNaglowek").textContent="Szabat trwa — do zakończenia";
+    document.getElementById("miniZachod").textContent="Koniec: "+formatData(g.koniec)+" ("+miejsce.nazwa+")";
   }else{
     var przygotowanie=roznica<=24*3600*1000;
     document.getElementById("stanNaglowek").textContent=przygotowanie?"Dzień przygotowania — do rozpoczęcia szabatu pozostało":"Do rozpoczęcia szabatu pozostało";
     document.getElementById("zachodOpis").innerHTML="Szabat rozpocznie się: <strong>"+formatData(g.start)+"</strong> ("+miejsce.nazwa+", "+strefa+").";
+    document.getElementById("miniNaglowek").textContent="Do rozpoczęcia szabatu";
+    document.getElementById("miniZachod").textContent="Zachód: "+formatData(g.start)+" ("+miejsce.nazwa+")";
     if(przygotowanie){
       document.getElementById("pasekPostep").style.width=Math.min(100,Math.max(0,(24*3600*1000-roznica)/(24*3600*1000)*100))+"%";
       document.getElementById("pasekOpis").textContent="Jesteś w ostatnich dwudziestu czterech godzinach przed szabatem. Przygotuj serce i dom bez pośpiechu.";
@@ -368,9 +823,11 @@ function odswiez(){
     }
   }
 }
+kalendarz();
 odswiez();
 setInterval(odswiez,1000);
 
+/* Lista przygotowania zapisywana lokalnie, osobno na każdy tydzień. */
 var pola=document.querySelectorAll("#lista input[type=checkbox]");
 function kluczListy(){var d=new Date();return "cc-szabat-lista-"+d.getFullYear()+"-"+numerTygodnia(d)}
 pola.forEach(function(pole){
@@ -389,9 +846,9 @@ function kopiujLink(el){
 }
 document.getElementById("kopiuj").addEventListener("click",function(){kopiujLink(document.getElementById("komunikat2"))});
 document.getElementById("udostepnij").addEventListener("click",function(){
-  var dane={title:"Szabat — dzień przygotowania i pokoju",text:"Ile czasu pozostało do rozpoczęcia szabatu w Twoim czasie lokalnym?",url:"https://polskieradio.cc/szabat"};
+  var dane={title:"Szabat — sześć dni przygotowania i pokoju",text:"Dobre przygotowanie do szabatu zaczyna się już w pierwszy dzień tygodnia.",url:"https://polskieradio.cc/szabat"};
   if(navigator.share){navigator.share(dane).catch(function(){})}
-  else{kopiujLink(document.getElementById("komunikat"))}
+  else{kopiujLink(document.getElementById("komunikatPanel"))}
 });
 })();
 </script>
