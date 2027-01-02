@@ -291,7 +291,9 @@ export function buildV7EpisodesInventory() {
     '19_1-37': 'Świętość w Codzienności, Sprawiedliwość Społeczna i Miłość Bliźniego',
     '20_1-27': 'Świętość Narodu, Sąd nad Bałwochwalstwem i Oddzielenie dla PANA',
     '21_1-24': 'Świętość Kapłanów PANA, Godność Służby i Czystość Świątyni',
-    '22_1-33': 'Świętość Ofiar, Czystość Rzeczy Poświęconych i Chwała Imienia PANA'
+    '22_1-33': 'Świętość Ofiar, Czystość Rzeczy Poświęconych i Chwała Imienia PANA',
+    '23_1-44': 'Uroczyste Święta PANA: Szabat, Pascha, Pięćdziesiątnica, Dzień Przebłagania i Święto Namiotów',
+    '24_1-23': 'Czysta Oliwa Świecznika, Chleby Pokładne, Świętość Imienia PANA i Prawo Sprawiedliwości'
   };
 
   const items = [];
