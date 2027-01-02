@@ -35,6 +35,23 @@
   ! Permissions-Policy
   Permissions-Policy: camera=(), microphone=(), geolocation=(self)
 
+# Sabbath portal EN/ES/PT/SW: location only with user consent, own domain only
+/en/sabbath*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self)
+
+/es/sabado*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self)
+
+/pt/sabado*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self)
+
+/sw/sabato*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self)
+
 /master*
   Cache-Control: no-cache, no-store, must-revalidate
 
