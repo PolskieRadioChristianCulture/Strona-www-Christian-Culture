@@ -165,10 +165,10 @@ test('cc-omni-search.js: VM execution of performSearch with synonyms, typos, and
   const r3 = search('worship');
   assert.ok(r3.items.some(i => i.title.toLowerCase().includes('worship') || i.title.toLowerCase().includes('muzyka')), 'Synonym finds worship items');
 
-  // 4. Missing item with specific number: "Lekcja 99"
-  const r4 = search('Lekcja 99');
+  // 4. Missing item with specific number: "Lekcja 99999"
+  const r4 = search('Lekcja 99999');
   assert.equal(r4.isSuggestion, true, 'isSuggestion must be true for missing number');
-  assert.ok(r4.suggestionNote && r4.suggestionNote.includes('99'), 'suggestionNote mentions missing number 99');
+  assert.ok(r4.suggestionNote && r4.suggestionNote.includes('99999'), 'suggestionNote mentions missing number 99999');
   const todayDay = new FixtureDate().getDate();
   assert.ok(r4.items[0].title.includes(`Dzień ${todayDay}`) || r4.items[0].title.includes(`Lekcja ${todayDay}`) || r4.items[0].title.includes('Dzień 15') || r4.items[0].title.includes('Lekcja 15'), 'Proposes today lesson as top suggestion');
 

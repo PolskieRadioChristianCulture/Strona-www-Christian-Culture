@@ -6,9 +6,13 @@ on:
   push:
     branches: [main]
     paths:
-      - 'wiara-poza-scena/**'
-      - 'news/**'
-      - 'sylwestrowa-samotnosc/**'
+      - '**/*.html'
+      - '!test/**'
+      - '!docs/**'
+      - '!scripts/**'
+      - '!kolejka-publikacji/**'
+      - '!ccMC/**'
+      - '!admin/**'
       - 'szukaj/catalog.json'
 permissions:
   contents: write

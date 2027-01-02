@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { isPublicFile } from './cc-release-files.mjs';
 
 const ROOT = process.cwd();
 const DRY = process.argv.includes('--dry-run');
@@ -20,7 +21,7 @@ const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 if (!Array.isArray(catalog.items)) throw new Error('catalog.items is not an array');
 
 // Strict exclusions: never index private panels, admin, auth, test, staging, queues, or widgets
-const PRIVATE_RE = /(mission-control|ccmc|admin|owner|login|private|kolejka-publikacji|wa-publisher|stream-zrzutka-widget|ccre-preview|topTEN\/panel|wspieramto\/panel|\/panel\/|test\/|staging|backup|draft|scratch|node_modules|_wt|google[0-9a-f]+\.html|yandex_[0-9a-f]+\.html|bing[0-9a-f]+\.html)/i;
+const PRIVATE_RE = /(?:^|\/)(?:mission-control|ccmc|admin|owner|login|private|kolejka-publikacji|wa-publisher|stream-zrzutka-widget|ccre-preview|embed|portals|panel|test|tests|staging|backup|draft|scratch|node_modules|_wt|joma|docs|scripts|functions|migrations|cloudflare|src|lib)(?:\/|$|\.)|topTEN\/panel|wspieramto\/panel|google[0-9a-f]+\.html|yandex_[0-9a-f]+\.html|bing[0-9a-f]+\.html/i;
 
 const SKIP_EXACT = new Set([
   '/',
@@ -255,7 +256,7 @@ for (const [dir, category] of ARTICLE_DIRS) {
   }
 }
 
-// 7. Dynamic discovery: 66-book Biblia Christian Culture hubs (skip individual chapter dumps)
+// 7. Dynamic discovery: 66-book Biblia Christian Culture hubs
 const bccRoot = path.join(ROOT, 'biblia-christian-culture');
 if (fs.existsSync(bccRoot)) {
   for (const ent of fs.readdirSync(bccRoot, { withFileTypes: true })) {
@@ -264,6 +265,135 @@ if (fs.existsSync(bccRoot)) {
     if (!fs.existsSync(path.join(ROOT, rel))) continue;
     pushTarget(rel, `${BASE}/biblia-christian-culture/${ent.name}/`, 'Biblia Christian Culture', 'bible-book', ['biblia christian culture', 'bcc', ent.name.replace(/-/g, ' '), 'księga biblijna']);
   }
+}
+
+// 8. Universal discovery: ALL current & future Git-tracked public HTML pages
+const DIR_CATEGORY_MAP = {
+  'biblia-christian-culture': ['Biblia Christian Culture', 'bible-chapter', 'pl'],
+  'organizer': ['Organizer 2027', 'page', 'pl'],
+  'news': ['CCN News', 'article', 'pl'],
+  'cytaty': ['Słowo Boże & Cytaty', 'quote', 'pl'],
+  'kursy': ['Kursy i formacja', 'course', 'pl'],
+  'akademia': ['Biblia i formacja', 'course', 'pl'],
+  'en': ['Global CC', 'page', 'en'],
+  'de': ['Global CC', 'page', 'de'],
+  'fr': ['Global CC', 'page', 'fr'],
+  'nl': ['Global CC', 'page', 'nl'],
+  'no': ['Global CC', 'page', 'no'],
+  'es': ['Global CC', 'page', 'es'],
+  'pt': ['Global CC', 'page', 'pt'],
+  'ru': ['Global CC', 'page', 'ru'],
+  'uk': ['Global CC', 'page', 'uk'],
+  'ar': ['Global CC', 'page', 'ar'],
+  'hi': ['Global CC', 'page', 'hi'],
+  'id': ['Global CC', 'page', 'id'],
+  'sw': ['Global CC', 'page', 'sw'],
+  'ur': ['Global CC', 'page', 'ur'],
+  'zh': ['Global CC', 'page', 'zh'],
+  'bn': ['Global CC', 'page', 'bn'],
+  'si': ['Global CC', 'page', 'si'],
+  'global': ['Global CC', 'page', 'en'],
+  'słowoposłowie': ['Słowo Boże & Cytaty', 'article', 'pl'],
+  'slowoposlowie': ['Słowo Boże & Cytaty', 'article', 'pl'],
+  'biblioteka': ['Biblioteka CC', 'article', 'pl'],
+  'biblioteka-pionierow': ['Biblioteka Pionierów', 'book', 'pl'],
+  'historia': ['Historia i Biblia', 'article', 'pl'],
+  'wioletta': ['Książki', 'book', 'pl'],
+  'prawo': ['Prawo i etyka', 'article', 'pl'],
+  'finanse': ['Finanse i służba', 'article', 'pl'],
+  'swiadectwa': ['Ludzie & Świadectwa', 'article', 'pl'],
+  'nauka': ['Nauka i wiara', 'article', 'pl'],
+  'aplikacje': ['Aplikacje', 'app', 'pl'],
+  'biblia': ['Biblia i formacja', 'page', 'pl'],
+  'szabat': ['Szabat & Wspólnota', 'page', 'pl'],
+  'music': ['Muzyka & Radio', 'audio', 'pl'],
+  'spiritualsounds': ['Muzyka & Radio', 'audio', 'en'],
+  'badz-blisko': ['Społeczność & Relacje', 'page', 'pl'],
+  'rodzina': ['Dzieci & Rodzina', 'page', 'pl'],
+  'spoleczenstwo': ['Społeczność & Relacje', 'page', 'pl'],
+  'apologetyka': ['Apologetyka', 'article', 'pl'],
+  'pomogebomoge': ['Misja & Wsparcie', 'page', 'pl'],
+  'fundacja': ['Misja & Wsparcie', 'page', 'pl'],
+  'wspieramto': ['Misja & Wsparcie', 'page', 'pl'],
+  '40dm': ['Modlitwa & Wsparcie', 'page', 'pl'],
+  'technologie': ['AI & Narzędzia', 'article', 'pl'],
+  'topten': ['Muzyka & Radio', 'page', 'pl'],
+  'lumi-kids': ['Dzieci & Rodzina', 'app', 'pl'],
+  'ogloszenia': ['Społeczność & Relacje', 'page', 'pl'],
+  'rozrywka': ['Rozrywka & Gry', 'game', 'pl'],
+  'sklep': ['Sklep CC', 'page', 'pl'],
+  'whitenet': ['Sieć & Społeczność', 'page', 'pl'],
+  'wiadomosci': ['CCN News', 'article', 'pl'],
+  'wiara-poza-scena': ['Wiara poza sceną', 'article', 'pl'],
+  'arkoffire': ['Muzyka & Radio', 'page', 'en'],
+  'welch': ['Muzyka & Radio', 'page', 'en'],
+  'sba': ['Biblia i formacja', 'page', 'pl'],
+  'misje': ['Misja & Wydarzenia', 'page', 'pl'],
+  'edukacja': ['Edukacja', 'article', 'pl'],
+  'biologia': ['Biologia i stworzenie', 'article', 'pl'],
+  'em': ['Ekosystem CC', 'page', 'pl'],
+};
+
+function relToPublicUrl(rel) {
+  const clean = rel.replace(/\\/g, '/').replace(/^\/+/, '');
+  if (clean.toLowerCase() === 'index.html') return `${BASE}/`;
+  if (/\/index\.html$/i.test(clean)) {
+    return `${BASE}/${clean.replace(/\/index\.html$/i, '')}/`;
+  }
+  return `${BASE}/${clean.replace(/\.html$/i, '')}`;
+}
+
+function classifyRel(rel) {
+  const parts = rel.split('/');
+  if (parts.length <= 1) return ['Ekosystem CC', 'page', 'pl'];
+  const top = parts[0].toLowerCase();
+  const mapped = DIR_CATEGORY_MAP[top];
+  if (mapped) {
+    if (top === 'biblia-christian-culture' && parts.length === 2) {
+      return ['Biblia Christian Culture', 'bible-book', 'pl'];
+    }
+    return mapped;
+  }
+  return ['Ekosystem CC', 'page', 'pl'];
+}
+
+function buildCompactTags(rel, category) {
+  const parts = rel.replace(/\/index\.html$/i, '').replace(/\.html$/i, '').split('/');
+  const out = [];
+  for (const p of parts) {
+    const t = p.replace(/[-_]+/g, ' ').trim().toLowerCase();
+    if (t && t.length >= 2 && t !== 'tekst' && t !== 'index' && !out.includes(t)) {
+      out.push(t);
+    }
+  }
+  if (out.length === 0 && category) out.push(category.toLowerCase());
+  return out.slice(0, 4);
+}
+
+const trackedHtml = execFileSync('git', ['ls-files', '-z', '*.html'], {
+  cwd: ROOT,
+  encoding: 'utf8',
+  windowsHide: true,
+  maxBuffer: 32 * 1024 * 1024,
+}).split('\0').filter(Boolean);
+
+// Prefer */index.html over flat *.html when both map to the same canonical URL
+trackedHtml.sort((a, b) => {
+  const ai = /\/index\.html$/i.test(a) ? 0 : 1;
+  const bi = /\/index\.html$/i.test(b) ? 0 : 1;
+  if (ai !== bi) return ai - bi;
+  return a.localeCompare(b);
+});
+
+for (const rawRel of trackedHtml) {
+  const rel = rawRel.replace(/\\/g, '/');
+  if (!isPublicFile(rel)) continue;
+  if (PRIVATE_RE.test(rel)) continue;
+  const url = relToPublicUrl(rel);
+  if (PRIVATE_RE.test(url)) continue;
+  if (SKIP_EXACT.has(normUrl(url))) continue;
+  const [category, type, lang] = classifyRel(rel);
+  pushTarget(rel, url, category, type, buildCompactTags(rel, category), lang);
 }
 
 let added = 0;
@@ -285,34 +415,40 @@ for (const t of scanTargets) {
   if (isRefresh) { skippedRefresh++; continue; }
   if (!title) { skippedEmpty++; continue; }
 
-  catalog.items.push({
+  const shortDesc = description && description !== title
+    ? (description.length > 150 ? description.slice(0, 147).trimEnd() + '…' : description)
+    : '';
+  const entry = {
     title,
     category: t.category,
     url: t.url,
-    description: description || title,
     tags: Array.from(new Set(t.tags)),
     type: t.type,
-    access: 'public',
     lang: t.lang
-  });
+  };
+  if (shortDesc) entry.description = shortDesc;
+
+  catalog.items.push(entry);
   existingUrls.add(key);
   added++;
   addedByCat[t.category] = (addedByCat[t.category] || 0) + 1;
   addedList.push(`${t.url} — ${title}`);
 }
 
-console.log(`Scan complete: added=${added}, skippedNoindex=${skippedNoindex}, skippedRefresh=${skippedRefresh}, skippedEmpty=${skippedEmpty}`);
+console.log(`Scan complete: totalItems=${catalog.items.length}, added=${added}, skippedNoindex=${skippedNoindex}, skippedRefresh=${skippedRefresh}, skippedEmpty=${skippedEmpty}`);
 if (added > 0) {
   console.log('By category:');
   for (const [k, v] of Object.entries(addedByCat).sort((a, b) => b[1] - a[1])) {
     console.log(`  ${k}: +${v}`);
   }
-  console.log(`Sample (first 40 of ${addedList.length}):`);
-  for (const line of addedList.slice(0, 40)) console.log('  +', line);
+  console.log(`Sample (first 25 of ${addedList.length}):`);
+  for (const line of addedList.slice(0, 25)) console.log('  +', line);
   catalog.totalItems = catalog.items.length;
   catalog.updatedAt = new Date().toISOString();
+  const payload = JSON.stringify(catalog) + '\n';
+  console.log(`Serialized compact size: ${(Buffer.byteLength(payload, 'utf8') / 1024 / 1024).toFixed(2)} MB`);
   if (!DRY) {
-    fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+    fs.writeFileSync(catalogPath, payload, 'utf8');
     execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'sync-search-index.mjs'), '--sync'], { stdio: 'inherit' });
   }
 } else {

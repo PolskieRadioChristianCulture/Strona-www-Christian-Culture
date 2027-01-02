@@ -53,6 +53,13 @@ const CRITICAL_FILES = [
 // Od teraz te same bramki co build-pages-release: tylko main zawierający origin/main + chronione strony.
 enforceReleaseBranch(ROOT);
 
+// Automatyczna synchronizacja pełnego indeksu Wyszukiwarki CC (@w) i AI dla Jezusa
+console.log('🔎 Synchronizacja pełnego indeksu @w + AI dla Jezusa...');
+execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'auto-index-ecosystem.mjs')], {
+  cwd: ROOT,
+  stdio: 'inherit'
+});
+
 console.log('📦 Budowanie pełnego wydania w .pages-release...');
 fs.rmSync(RELEASE_DIR, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
 fs.mkdirSync(RELEASE_DIR, { recursive: true });
