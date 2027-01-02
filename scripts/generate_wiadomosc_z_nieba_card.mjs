@@ -259,7 +259,9 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
       tplBase64,
       verseTextRaw: String(day.verse.text).trim(),
       referencePl: String(day.verse.referencePl || day.verse.reference).trim(),
-      translationLabel: day.verse.translation === 'BCC' ? 'Biblia Christian Culture (BCC)' : 'Biblia UBG-2025'
+      translationLabel: day.verse.translation === 'BCC'
+        ? 'Biblia Christian Culture (BCC)'
+        : (day.verse.translation ? `Biblia ${day.verse.translation}` : 'Biblia Christian Culture (BCC)')
     });
 
     if (!renderResult || renderResult.changedPixels < 2500 || renderResult.lineCount < 1) {

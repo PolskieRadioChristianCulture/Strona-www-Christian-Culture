@@ -909,7 +909,7 @@
       </div>
       <div>
         <div style="font-size:1.6vh; color:var(--text-muted); margin-bottom:0.5vh;">KOD SZYBKIEGO PAROWANIA:</div>
-        <div class="pair-code-display" id="pairCodeTxt">CC-9583</div>
+        <div class="pair-code-display" id="pairCodeTxt">CC-••••••••</div>
       </div>
       <button class="tv-btn silver focusable" tabindex="0" onclick="closeModalDirect('pairingModal')">
         Zamknij [Powrót]
@@ -1329,12 +1329,24 @@
     updateClock();
 
     // ── SMART PHONE PAIRING ENGINE (Firebase Realtime Database - Cross-Device) ──
+    function _generateTvPairCode() {
+      const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // 32 znaki bez mylących 0/O/1/I (32^8 ≈ 1,09 bln kombinacji)
+      const bytes = new Uint8Array(8);
+      if (window.crypto && window.crypto.getRandomValues) {
+        window.crypto.getRandomValues(bytes);
+      } else {
+        for (let i = 0; i < 8; i++) bytes[i] = Math.floor(Math.random() * 256);
+      }
+      let out = '';
+      for (let i = 0; i < 8; i++) out += alphabet[bytes[i] % alphabet.length];
+      return 'CC-' + out;
+    }
     const _urlParams = new URLSearchParams(window.location.search);
     let _tvSessionId = _urlParams.get('session');
     if (!_tvSessionId) {
       _tvSessionId = localStorage.getItem('cc_smart_tv_session');
-      if (!_tvSessionId || _tvSessionId === 'public') {
-        _tvSessionId = 'CC-' + Math.floor(1000 + Math.random() * 9000);
+      if (!_tvSessionId || _tvSessionId === 'public' || !/^CC-[A-Z0-9]{8}$/.test(_tvSessionId)) {
+        _tvSessionId = _generateTvPairCode();
         localStorage.setItem('cc_smart_tv_session', _tvSessionId);
       }
     }
