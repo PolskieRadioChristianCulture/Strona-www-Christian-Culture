@@ -1,0 +1,59 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "tv_remote": {
+      "$session": {
+        ".read": "auth != null",
+        ".write": "auth != null && newData.exists()",
+        ".validate": "$session.matches(/^[A-Za-z0-9_-]{1,64}$/) && newData.hasChildren(['type', 'ts']) && newData.child('ts').isNumber() && newData.child('ts').val() >= now - 3600000 && newData.child('ts').val() <= now + 3600000 && ((newData.child('type').val() == 'CMD' && newData.hasChildren(['action'])) || (newData.child('type').val() == 'CHANNEL' && newData.hasChildren(['channel'])))",
+        "type": {
+          ".validate": "newData.isString() && (newData.val() == 'CMD' || newData.val() == 'CHANNEL')"
+        },
+        "action": {
+          ".validate": "newData.isString() && newData.val().matches(/^(play_pause|fullscreen|vol_up|vol_down|up|down|left|right|ok)$/)"
+        },
+        "channel": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 999"
+        },
+        "ts": {
+          ".validate": "newData.isNumber()"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "tv_state": {
+      "$session": {
+        ".read": "auth != null",
+        ".write": "auth != null && newData.exists()",
+        ".validate": "$session.matches(/^[A-Za-z0-9_-]{1,64}$/) && newData.hasChildren(['channel', 'channelName', 'channelType', 'isPlaying', 'title', 'volume', 'ts']) && newData.child('ts').isNumber() && newData.child('ts').val() >= now - 3600000 && newData.child('ts').val() <= now + 3600000",
+        "channel": {
+          ".validate": "(newData.isNumber() && newData.val() >= 0 && newData.val() <= 999) || (newData.isString() && newData.val().length <= 16)"
+        },
+        "channelName": {
+          ".validate": "newData.isString() && newData.val().length <= 100"
+        },
+        "channelType": {
+          ".validate": "newData.isString() && newData.val().length <= 32"
+        },
+        "isPlaying": {
+          ".validate": "newData.isBoolean()"
+        },
+        "title": {
+          ".validate": "newData.isString() && newData.val().length <= 300"
+        },
+        "volume": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 100"
+        },
+        "ts": {
+          ".validate": "newData.isNumber()"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}
