@@ -2100,7 +2100,8 @@ export default {
         'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin',
         'bialystok','katowice','gdynia','czestochowa','radom','torun','kielce','rzeszow','olsztyn',
         'opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola',
-        'londyn','chicago','toronto','dilbeek','dublin','berlin','oslo','amsterdam','bruksela','nowy-jork'
+        'londyn','chicago','toronto','dilbeek','dublin','berlin','oslo','amsterdam','bruksela','nowy-jork',
+        'swiat'
       ]);
       const aliasMap = {
         'london': '/news/londyn/',
