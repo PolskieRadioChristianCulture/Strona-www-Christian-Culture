@@ -408,9 +408,10 @@ function writeHub() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
 <title>CCN News Państwa — 210+ krajów świata | Christian Culture</title>
 <meta name="description" content="Uporządkowany katalog krajów świata z działalnością Kościoła Adwentystów Dnia Siódmego (~24,4 mln członków, koniec 2025 r.): strony krajowe, języki i wyszukiwarka na wzór /news/miasto.">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://polskieradio.cc/news/panstwa/">
 <link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/panstwa/">
 <link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/panstwa/">
@@ -568,9 +569,10 @@ function writeFlagship(c) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
 <title>CCN News ${esc(c.name)} — Wiadomości i społeczność | Christian Culture</title>
 <meta name="description" content="${esc(c.name)} (${esc(c.region)}): ${esc(c.members)} członków Kościoła Adwentystów Dnia Siódmego. Języki: ${esc(c.languages)}. Lokalny czas, pogoda i radio 24/7.">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">
 <link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">
 <link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">

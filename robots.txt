@@ -48,6 +48,16 @@ Disallow: /mission-control/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 
+
+User-agent: meta-webindexer
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /config/
+Disallow: /scripts/
+Disallow: /api/mc/
+Disallow: /api/organizer/
+
 User-agent: Perplexity-User
 Allow: /
 Disallow: /admin/
