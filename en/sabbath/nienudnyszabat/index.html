@@ -295,7 +295,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
         <div class="poster-stage">
           <canvas id="posterCanvas" width="1500" height="2000" aria-label="#nieNUDNYszabat poster preview"></canvas>
           <img id="posterUserPreview" alt="" aria-hidden="true">
-          <img id="posterTplFallback" src="/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp" alt="#nieNUDNYszabat poster template" width="1500" height="2000">
+          <img id="posterTplFallback" src="/en/sabbath/nienudnyszabat/assets/notboring-sabbath-plakat-szablon.svg" alt="#notBORINGsabbath poster template" width="1500" height="2000">
         </div>
       </div>
       <div class="poster-panel">
@@ -331,7 +331,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
         </div>
         <p class="poster-note" id="posterStatus" aria-live="polite">The template is ready (1500×2000 px). You can add a photo or download the blank template right away and write on it with a marker.</p>
         <div>
-          <a class="btn btn-out" href="/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.png" download="nieNUDNYszabat-plakat-szablon.png">Download the blank PNG template (transparent background)</a>
+          <a class="btn btn-out" href="/en/sabbath/nienudnyszabat/assets/notboring-sabbath-plakat-szablon.svg" download="notBORINGsabbath-plakat-szablon.svg">Download the blank SVG template (transparent background)</a>
         </div>
       </div>
     </div>
@@ -541,12 +541,12 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   tplImg.onload = () => { tplReady = true; drawPoster(); };
   tplImg.onerror = () => {
     if (tplImg.src.endsWith('.webp')) {
-      tplImg.src = '/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.png';
+      tplImg.src = '/en/sabbath/nienudnyszabat/assets/notboring-sabbath-plakat-szablon.svg';
     } else {
       statusEl.textContent = 'The poster template could not be loaded. Please refresh the page.';
     }
   };
-  tplImg.src = '/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp';
+  tplImg.src = '/en/sabbath/nienudnyszabat/assets/notboring-sabbath-plakat-szablon.svg';
   if (tplImg.complete && tplImg.naturalWidth > 0) { tplReady = true; }
   drawPoster();
 
@@ -665,7 +665,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   document.getElementById('dlPosterPng').addEventListener('click', () => {
     canvas.toBlob((blob) => {
       if (!blob) return;
-      downloadBlob(blob, 'nieNUDNYszabat-plakat.png');
+      downloadBlob(blob, 'notBORINGsabbath-plakat.png');
       statusEl.textContent = 'PNG file saved (1500×2000 px) — ready to print and share!';
     }, 'image/png');
   });
@@ -710,7 +710,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       if (!blob) return;
       const jpegBytes = new Uint8Array(await blob.arrayBuffer());
       const pdfBlob = buildPdfFromJpeg(jpegBytes, W, H);
-      downloadBlob(pdfBlob, 'nieNUDNYszabat-plakat-A4.pdf');
+      downloadBlob(pdfBlob, 'notBORINGsabbath-plakat-A4.pdf');
       statusEl.textContent = 'Printable A4 PDF saved (595×842 pt, full 1500×2000 px quality)!';
     }, 'image/jpeg', 0.94);
   });

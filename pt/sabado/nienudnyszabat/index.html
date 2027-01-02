@@ -295,7 +295,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
         <div class="poster-stage">
           <canvas id="posterCanvas" width="1500" height="2000" aria-label="Prévia do cartaz #nieNUDNYszabat"></canvas>
           <img id="posterUserPreview" alt="" aria-hidden="true">
-          <img id="posterTplFallback" src="/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp" alt="Modelo do cartaz #nieNUDNYszabat" width="1500" height="2000">
+          <img id="posterTplFallback" src="/pt/sabado/nienudnyszabat/assets/naochato-sabado-plakat-szablon.svg" alt="Modelo do cartaz #nãoCHATOsábado" width="1500" height="2000">
         </div>
       </div>
       <div class="poster-panel">
@@ -331,7 +331,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
         </div>
         <p class="poster-note" id="posterStatus" aria-live="polite">O modelo está pronto (1500×2000 px). Você pode adicionar uma foto ou baixar agora mesmo o modelo em branco e escrever nele com um marcador.</p>
         <div>
-          <a class="btn btn-out" href="/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.png" download="nieNUDNYszabat-plakat-szablon.png">Baixar o modelo PNG em branco (fundo transparente)</a>
+          <a class="btn btn-out" href="/pt/sabado/nienudnyszabat/assets/naochato-sabado-plakat-szablon.svg" download="naoCHATO-sabado-plakat-szablon.svg">Baixar o modelo SVG em branco (fundo transparente)</a>
         </div>
       </div>
     </div>
@@ -541,12 +541,12 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   tplImg.onload = () => { tplReady = true; drawPoster(); };
   tplImg.onerror = () => {
     if (tplImg.src.endsWith('.webp')) {
-      tplImg.src = '/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.png';
+      tplImg.src = '/pt/sabado/nienudnyszabat/assets/naochato-sabado-plakat-szablon.svg';
     } else {
       statusEl.textContent = 'Não foi possível carregar o modelo do cartaz. Atualize a página, por favor.';
     }
   };
-  tplImg.src = '/szabat/nienudnyszabat/assets/nienudnyszabat-plakat-szablon.webp';
+  tplImg.src = '/pt/sabado/nienudnyszabat/assets/naochato-sabado-plakat-szablon.svg';
   if (tplImg.complete && tplImg.naturalWidth > 0) { tplReady = true; }
   drawPoster();
 
@@ -665,7 +665,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
   document.getElementById('dlPosterPng').addEventListener('click', () => {
     canvas.toBlob((blob) => {
       if (!blob) return;
-      downloadBlob(blob, 'nieNUDNYszabat-plakat.png');
+      downloadBlob(blob, 'naoCHATO-sabado-plakat.png');
       statusEl.textContent = 'Arquivo PNG salvo (1500×2000 px) — pronto para imprimir e compartilhar!';
     }, 'image/png');
   });
@@ -710,7 +710,7 @@ footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px soli
       if (!blob) return;
       const jpegBytes = new Uint8Array(await blob.arrayBuffer());
       const pdfBlob = buildPdfFromJpeg(jpegBytes, W, H);
-      downloadBlob(pdfBlob, 'nieNUDNYszabat-plakat-A4.pdf');
+      downloadBlob(pdfBlob, 'naoCHATO-sabado-plakat-A4.pdf');
       statusEl.textContent = 'PDF A4 para imprimir salvo (595×842 pt, qualidade completa de 1500×2000 px)!';
     }, 'image/jpeg', 0.94);
   });
