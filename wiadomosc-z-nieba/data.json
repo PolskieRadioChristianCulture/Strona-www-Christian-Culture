@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:53:49.699Z",
+  "generatedAt": "2027-01-02T12:00:21.399Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-23",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-23",
-      "idempotencyKey": "wzn:2026-12-23:day:357",
-      "verse": {
-        "day": 357,
-        "reference": "Psalm 23,1–3",
-        "referencePl": "Psalm 23,1–3",
-        "text": "PAN jest moim Pasterzem — niczego mi nie zabraknie. Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi. Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.",
-        "translation": "BCC",
-        "license": "Biblia Christian Culture (BCC) © Christian Culture",
-        "canonicalVerified": true,
-        "sha256": "70aeb407ec8077913e57ced60b5cdb1d43e496a320f67ad4c8292a237a9b7b7f"
-      },
-      "themeId": "zmeczenie",
-      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
-      "sections": {
-        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
-        "verseBlock": "📖 „PAN jest moim Pasterzem — niczego mi nie zabraknie. Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi. Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.”\nPsalm 23,1–3 — przekład Biblia Christian Culture (BCC).",
-        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „PAN jest moim Pasterzem — niczego mi nie zabraknie. Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi. Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.”\nPsalm 23,1–3 — przekład Biblia Christian Culture (BCC).\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-23.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Psalm 23,1–3"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 284 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-24",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-25",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-26",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-27",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-28",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-29",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-30",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-31",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-31",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2027-01-01",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2027-01-01",
@@ -1023,9 +925,9 @@
       }
     },
     {
-      "dayIndex": 11,
+      "dayIndex": 10,
       "runDate": "2027-01-02",
-      "status": "SCHEDULED_VERIFIED",
+      "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2027-01-02",
       "idempotencyKey": "wzn:2027-01-02:day:2",
       "verse": {
@@ -1121,7 +1023,7 @@
       }
     },
     {
-      "dayIndex": 12,
+      "dayIndex": 11,
       "runDate": "2027-01-03",
       "status": "SCHEDULED_VERIFIED",
       "postId": "wzn_post_2027-01-03",
@@ -1219,7 +1121,7 @@
       }
     },
     {
-      "dayIndex": 13,
+      "dayIndex": 12,
       "runDate": "2027-01-04",
       "status": "SCHEDULED_VERIFIED",
       "postId": "wzn_post_2027-01-04",
@@ -1317,7 +1219,7 @@
       }
     },
     {
-      "dayIndex": 14,
+      "dayIndex": 13,
       "runDate": "2027-01-05",
       "status": "SCHEDULED_VERIFIED",
       "postId": "wzn_post_2027-01-05",
@@ -1415,7 +1317,7 @@
       }
     },
     {
-      "dayIndex": 15,
+      "dayIndex": 14,
       "runDate": "2027-01-06",
       "status": "SCHEDULED_VERIFIED",
       "postId": "wzn_post_2027-01-06",
@@ -1513,7 +1415,7 @@
       }
     },
     {
-      "dayIndex": 16,
+      "dayIndex": 15,
       "runDate": "2027-01-07",
       "status": "SCHEDULED_VERIFIED",
       "postId": "wzn_post_2027-01-07",
@@ -1611,7 +1513,7 @@
       }
     },
     {
-      "dayIndex": 17,
+      "dayIndex": 16,
       "runDate": "2027-01-08",
       "status": "SCHEDULED_VERIFIED",
       "postId": "wzn_post_2027-01-08",
@@ -1662,6 +1564,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 299 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 17,
+      "runDate": "2027-01-09",
+      "status": "SCHEDULED_VERIFIED",
+      "postId": "wzn_post_2027-01-09",
+      "idempotencyKey": "wzn:2027-01-09:day:9",
+      "verse": {
+        "day": 9,
+        "reference": "Psalm 46,2–3",
+        "referencePl": "Psalm 46,2–3",
+        "text": "Dlatego nie będziemy się bać, choćby ziemia się poruszyła i choćby góry zapadły się w głębię morza, choćby huczały i pieniły się jego wody, choćby góry trzęsły się od jego wezbrania. Sela.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "18840a33e9d69cddec2af7e8719a602a5ecaa2ea15655b9a1092f2e1e290822e"
+      },
+      "themeId": "zmeczenie",
+      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
+      "sections": {
+        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
+        "verseBlock": "📖 „Dlatego nie będziemy się bać, choćby ziemia się poruszyła i choćby góry zapadły się w głębię morza, choćby huczały i pieniły się jego wody, choćby góry trzęsły się od jego wezbrania. Sela.”\nPsalm 46,2–3 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „Dlatego nie będziemy się bać, choćby ziemia się poruszyła i choćby góry zapadły się w głębię morza, choćby huczały i pieniły się jego wody, choćby góry trzęsły się od jego wezbrania. Sela.”\nPsalm 46,2–3 — przekład Biblia Christian Culture (BCC).\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2027-01-09.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Psalm 46,2–3"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 284 zn."
           },
           {
             "id": "publisher_disclosed",
