@@ -5,12 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CCN News Tanzania — Wiadomości i społeczność | Christian Culture</title>
 <meta name="description" content="Tanzania (Afryka): ponad 700 tys. członków Kościoła Adwentystów Dnia Siódmego. Języki: suahili, angielski. Lokalny czas, pogoda i radio 24/7.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://polskieradio.cc/news/panstwa/tanzania/">
+<link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/panstwa/tanzania/">
+<link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/panstwa/tanzania/">
+<meta property="og:site_name" content="Christian Culture — polskieradio.cc">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CCN News Tanzania">
+<meta name="twitter:description" content="Dynamiczny wzrost zborów, szkół i inicjatyw w języku suahili.">
+<meta name="twitter:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
 <meta property="og:title" content="CCN News Tanzania">
 <meta property="og:description" content="Dynamiczny wzrost zborów, szkół i inicjatyw w języku suahili.">
 <meta property="og:url" content="https://polskieradio.cc/news/panstwa/tanzania/">
 <meta property="og:type" content="article">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"CCN News Tanzania — Wiadomości i wspólnota","url":"https://polskieradio.cc/news/panstwa/tanzania/","description":"Tanzania: ponad 700 tys. członków ADS, języki: suahili, angielski. Dynamiczny wzrost zborów, szkół i inicjatyw w języku suahili."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"CCN News Tanzania — Wiadomości i wspólnota","url":"https://polskieradio.cc/news/panstwa/tanzania/","inLanguage":"pl","description":"Tanzania: ponad 700 tys. członków ADS, języki: suahili, angielski. Dynamiczny wzrost zborów, szkół i inicjatyw w języku suahili."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc/"},{"@type":"ListItem","position":2,"name":"CCN News","item":"https://polskieradio.cc/news/"},{"@type":"ListItem","position":3,"name":"Państwa","item":"https://polskieradio.cc/news/panstwa/"},{"@type":"ListItem","position":4,"name":"Tanzania","item":"https://polskieradio.cc/news/panstwa/tanzania/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y4EFTVBPE3');</script>
@@ -138,7 +148,7 @@
         <span class="local-pill">👥 ponad 700 tys.</span>
       </div>
       <div class="hero-actions" style="margin-top:16px">
-        <a class="pill-btn pill-btn-orange" href="/sw/">Otwórz portal językowy →</a>
+        <a class="pill-btn pill-btn-orange" data-ga-portal="tanzania" href="/sw/">Otwórz portal językowy →</a>
         <a class="pill-btn" href="/news/panstwa/" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)">← Wszystkie państwa</a>
       </div>
     </section>
@@ -194,15 +204,20 @@
 </div></footer>
 <script>
 (function(){
+  function track(ev,params){if(typeof gtag==='function')gtag('event',ev,params||{});}
   const a=document.getElementById('ccGlobalAudio');
   const b=document.getElementById('ccGlobalPlayBtn');
-  if(!a||!b) return;
-  b.addEventListener('click',function(){
-    if(a.paused){
-      a.play().then(function(){b.textContent='⏸ Zatrzymaj radio';b.setAttribute('aria-pressed','true');}).catch(function(){b.textContent='▶ Spróbuj ponownie';});
-    } else {
-      a.pause();b.textContent='▶ Słuchaj na żywo';b.setAttribute('aria-pressed','false');
-    }
+  if(a&&b){
+    b.addEventListener('click',function(){
+      if(a.paused){
+        a.play().then(function(){b.textContent='⏸ Zatrzymaj radio';b.setAttribute('aria-pressed','true');track('country_radio_play',{page_path:location.pathname});}).catch(function(){b.textContent='▶ Spróbuj ponownie';});
+      } else {
+        a.pause();b.textContent='▶ Słuchaj na żywo';b.setAttribute('aria-pressed','false');
+      }
+    });
+  }
+  document.querySelectorAll('a[data-ga-portal]').forEach(function(el){
+    el.addEventListener('click',function(){track('country_portal_click',{target_url:el.getAttribute('href'),label:el.dataset.gaPortal||''});});
   });
 })();
 </script>

@@ -363,15 +363,20 @@ function radioCard() {
 
 const AUDIO_JS = `<script>
 (function(){
+  function track(ev,params){if(typeof gtag==='function')gtag('event',ev,params||{});}
   const a=document.getElementById('ccGlobalAudio');
   const b=document.getElementById('ccGlobalPlayBtn');
-  if(!a||!b) return;
-  b.addEventListener('click',function(){
-    if(a.paused){
-      a.play().then(function(){b.textContent='⏸ Zatrzymaj radio';b.setAttribute('aria-pressed','true');}).catch(function(){b.textContent='▶ Spróbuj ponownie';});
-    } else {
-      a.pause();b.textContent='▶ Słuchaj na żywo';b.setAttribute('aria-pressed','false');
-    }
+  if(a&&b){
+    b.addEventListener('click',function(){
+      if(a.paused){
+        a.play().then(function(){b.textContent='⏸ Zatrzymaj radio';b.setAttribute('aria-pressed','true');track('country_radio_play',{page_path:location.pathname});}).catch(function(){b.textContent='▶ Spróbuj ponownie';});
+      } else {
+        a.pause();b.textContent='▶ Słuchaj na żywo';b.setAttribute('aria-pressed','false');
+      }
+    });
+  }
+  document.querySelectorAll('a[data-ga-portal]').forEach(function(el){
+    el.addEventListener('click',function(){track('country_portal_click',{target_url:el.getAttribute('href'),label:el.dataset.gaPortal||''});});
   });
 })();
 </script>`;
@@ -380,10 +385,23 @@ function writeHub() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'CCN News Państwa — Wiadomości i społeczności w 210+ krajach',
-    url: 'https://polskieradio.cc/news/panstwa/',
-    description: 'Zestawienie ponad 160 krajów uporządkowanych według populacji Kościoła Adwentystów Dnia Siódmego (raporty GC i Adventist World 2025).'
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: 'CCN News Państwa — Wiadomości i społeczności w 210+ krajach',
+        url: 'https://polskieradio.cc/news/panstwa/',
+        inLanguage: 'pl',
+        description: 'Zestawienie ponad 160 krajów uporządkowanych według populacji Kościoła Adwentystów Dnia Siódmego (raporty GC i Adventist World 2025).'
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Christian Culture', item: 'https://polskieradio.cc/' },
+          { '@type': 'ListItem', position: 2, name: 'CCN News', item: 'https://polskieradio.cc/news/' },
+          { '@type': 'ListItem', position: 3, name: 'Państwa', item: 'https://polskieradio.cc/news/panstwa/' }
+        ]
+      }
+    ]
   };
   const html = `<!doctype html>
 <html lang="pl">
@@ -392,7 +410,17 @@ function writeHub() {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CCN News Państwa — 210+ krajów świata | Christian Culture</title>
 <meta name="description" content="Uporządkowany katalog krajów świata z działalnością Kościoła Adwentystów Dnia Siódmego (~24,4 mln członków, koniec 2025 r.): strony krajowe, języki i wyszukiwarka na wzór /news/miasto.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://polskieradio.cc/news/panstwa/">
+<link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/panstwa/">
+<link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/panstwa/">
+<meta property="og:site_name" content="Christian Culture — polskieradio.cc">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CCN News Państwa — 210+ krajów świata">
+<meta name="twitter:description" content="Największe społeczności chrześcijańskie świata (od Brazylii 1,7 mln+ po Polskę 5,7 tys.), języki i globalne radio Christian Culture.">
+<meta name="twitter:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
 <meta property="og:title" content="CCN News Państwa — 210+ krajów świata">
 <meta property="og:description" content="Największe społeczności chrześcijańskie świata (od Brazylii 1,7 mln+ po Polskę 5,7 tys.), języki i globalne radio Christian Culture.">
 <meta property="og:url" content="https://polskieradio.cc/news/panstwa/">
@@ -494,13 +522,14 @@ function render(){
       +'</a>';
   }).join('');
 }
-searchEl.addEventListener('input', render);
+let st;searchEl.addEventListener('input', function(){render();clearTimeout(st);st=setTimeout(function(){var q=searchEl.value.trim();if(q.length>=2&&typeof gtag==='function')gtag('event','country_search',{search_term:q.slice(0,60)});},600);});
 document.getElementById('tierChips').addEventListener('click', function(e){
   const btn = e.target.closest('button[data-filter]');
   if(!btn) return;
   document.querySelectorAll('#tierChips .chip').forEach(b => b.classList.remove('is-active'));
   btn.classList.add('is-active');
   activeFilter = btn.dataset.filter;
+  if(typeof gtag==='function')gtag('event','country_filter',{filter_value:activeFilter});
   render();
 });
 render();
@@ -515,10 +544,24 @@ function writeFlagship(c) {
   const related = FLAGSHIP_COUNTRIES.filter(x => x.slug !== c.slug).slice(0, 8);
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: `CCN News ${c.name} — Wiadomości i wspólnota`,
-    url: `https://polskieradio.cc/news/panstwa/${c.slug}/`,
-    description: `${c.name}: ${c.members} członków ADS, języki: ${c.languages}. ${c.note}`
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        name: `CCN News ${c.name} — Wiadomości i wspólnota`,
+        url: `https://polskieradio.cc/news/panstwa/${c.slug}/`,
+        inLanguage: 'pl',
+        description: `${c.name}: ${c.members} członków ADS, języki: ${c.languages}. ${c.note}`
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Christian Culture', item: 'https://polskieradio.cc/' },
+          { '@type': 'ListItem', position: 2, name: 'CCN News', item: 'https://polskieradio.cc/news/' },
+          { '@type': 'ListItem', position: 3, name: 'Państwa', item: 'https://polskieradio.cc/news/panstwa/' },
+          { '@type': 'ListItem', position: 4, name: c.name, item: `https://polskieradio.cc/news/panstwa/${c.slug}/` }
+        ]
+      }
+    ]
   };
   const html = `<!doctype html>
 <html lang="pl">
@@ -527,7 +570,17 @@ function writeFlagship(c) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CCN News ${esc(c.name)} — Wiadomości i społeczność | Christian Culture</title>
 <meta name="description" content="${esc(c.name)} (${esc(c.region)}): ${esc(c.members)} członków Kościoła Adwentystów Dnia Siódmego. Języki: ${esc(c.languages)}. Lokalny czas, pogoda i radio 24/7.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">
+<link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">
+<link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">
+<meta property="og:site_name" content="Christian Culture — polskieradio.cc">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CCN News ${esc(c.name)}">
+<meta name="twitter:description" content="${esc(c.note)}">
+<meta name="twitter:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
 <meta property="og:title" content="CCN News ${esc(c.name)}">
 <meta property="og:description" content="${esc(c.note)}">
 <meta property="og:url" content="https://polskieradio.cc/news/panstwa/${esc(c.slug)}/">
@@ -550,7 +603,7 @@ ${shellHeader(`CCN News — ${c.name}`)}
         <span class="local-pill">👥 ${esc(c.members)}</span>
       </div>
       <div class="hero-actions" style="margin-top:16px">
-        <a class="pill-btn pill-btn-orange" href="${esc(c.langRoute)}">Otwórz portal językowy →</a>
+        <a class="pill-btn pill-btn-orange" data-ga-portal="${esc(c.slug)}" href="${esc(c.langRoute)}">Otwórz portal językowy →</a>
         <a class="pill-btn" href="/news/panstwa/" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)">← Wszystkie państwa</a>
       </div>
     </section>

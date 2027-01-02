@@ -5,12 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CCN News Państwa — 210+ krajów świata | Christian Culture</title>
 <meta name="description" content="Uporządkowany katalog krajów świata z działalnością Kościoła Adwentystów Dnia Siódmego (~24,4 mln członków, koniec 2025 r.): strony krajowe, języki i wyszukiwarka na wzór /news/miasto.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://polskieradio.cc/news/panstwa/">
+<link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/panstwa/">
+<link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/panstwa/">
+<meta property="og:site_name" content="Christian Culture — polskieradio.cc">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CCN News Państwa — 210+ krajów świata">
+<meta name="twitter:description" content="Największe społeczności chrześcijańskie świata (od Brazylii 1,7 mln+ po Polskę 5,7 tys.), języki i globalne radio Christian Culture.">
+<meta name="twitter:image" content="https://polskieradio.cc/images/news/zglos-swoje-miasto-ccn.jpg">
 <meta property="og:title" content="CCN News Państwa — 210+ krajów świata">
 <meta property="og:description" content="Największe społeczności chrześcijańskie świata (od Brazylii 1,7 mln+ po Polskę 5,7 tys.), języki i globalne radio Christian Culture.">
 <meta property="og:url" content="https://polskieradio.cc/news/panstwa/">
 <meta property="og:type" content="website">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"CCN News Państwa — Wiadomości i społeczności w 210+ krajach","url":"https://polskieradio.cc/news/panstwa/","description":"Zestawienie ponad 160 krajów uporządkowanych według populacji Kościoła Adwentystów Dnia Siódmego (raporty GC i Adventist World 2025)."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"CCN News Państwa — Wiadomości i społeczności w 210+ krajach","url":"https://polskieradio.cc/news/panstwa/","inLanguage":"pl","description":"Zestawienie ponad 160 krajów uporządkowanych według populacji Kościoła Adwentystów Dnia Siódmego (raporty GC i Adventist World 2025)."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc/"},{"@type":"ListItem","position":2,"name":"CCN News","item":"https://polskieradio.cc/news/"},{"@type":"ListItem","position":3,"name":"Państwa","item":"https://polskieradio.cc/news/panstwa/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y4EFTVBPE3');</script>
@@ -200,15 +210,20 @@
 </div></footer>
 <script>
 (function(){
+  function track(ev,params){if(typeof gtag==='function')gtag('event',ev,params||{});}
   const a=document.getElementById('ccGlobalAudio');
   const b=document.getElementById('ccGlobalPlayBtn');
-  if(!a||!b) return;
-  b.addEventListener('click',function(){
-    if(a.paused){
-      a.play().then(function(){b.textContent='⏸ Zatrzymaj radio';b.setAttribute('aria-pressed','true');}).catch(function(){b.textContent='▶ Spróbuj ponownie';});
-    } else {
-      a.pause();b.textContent='▶ Słuchaj na żywo';b.setAttribute('aria-pressed','false');
-    }
+  if(a&&b){
+    b.addEventListener('click',function(){
+      if(a.paused){
+        a.play().then(function(){b.textContent='⏸ Zatrzymaj radio';b.setAttribute('aria-pressed','true');track('country_radio_play',{page_path:location.pathname});}).catch(function(){b.textContent='▶ Spróbuj ponownie';});
+      } else {
+        a.pause();b.textContent='▶ Słuchaj na żywo';b.setAttribute('aria-pressed','false');
+      }
+    });
+  }
+  document.querySelectorAll('a[data-ga-portal]').forEach(function(el){
+    el.addEventListener('click',function(){track('country_portal_click',{target_url:el.getAttribute('href'),label:el.dataset.gaPortal||''});});
   });
 })();
 </script>
@@ -246,13 +261,14 @@ function render(){
       +'</a>';
   }).join('');
 }
-searchEl.addEventListener('input', render);
+let st;searchEl.addEventListener('input', function(){render();clearTimeout(st);st=setTimeout(function(){var q=searchEl.value.trim();if(q.length>=2&&typeof gtag==='function')gtag('event','country_search',{search_term:q.slice(0,60)});},600);});
 document.getElementById('tierChips').addEventListener('click', function(e){
   const btn = e.target.closest('button[data-filter]');
   if(!btn) return;
   document.querySelectorAll('#tierChips .chip').forEach(b => b.classList.remove('is-active'));
   btn.classList.add('is-active');
   activeFilter = btn.dataset.filter;
+  if(typeof gtag==='function')gtag('event','country_filter',{filter_value:activeFilter});
   render();
 });
 render();
