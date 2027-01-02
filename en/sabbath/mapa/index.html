@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#ffffff">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Sabbath Joy Map — Poland, Europe, the World, and a 3D Globe | #nieNUDNYszabat</title>
+<meta name="description" content="An interactive map of Poland, Europe, and the world, plus a rotating 3D globe with pins for approved #nieNUDNYszabat meeting places. No private addresses.">
+<link rel="canonical" href="https://polskieradio.cc/en/sabbath/mapa/">
+<link rel="icon" href="/en/sabbath/nienudnyszabat/assets/nienudnyszabat-logo.webp" type="image/webp">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<script>try{if(localStorage.getItem("cc-szabat-motyw-v2")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<style>
+:root{color-scheme:light;--pomarancz:#ff7518;--tlo:#ffffff;--tekst:#111111;--slaby:rgba(17,17,17,.76);--linia:rgba(17,17,17,.16);--karta:#ffffff;--karta-tlo:rgba(255,117,24,.09);--naglowek:rgba(255,255,255,.95)}
+html[data-theme="dark"]{color-scheme:dark;--tlo:#111111;--tekst:#ffffff;--slaby:rgba(255,255,255,.8);--linia:rgba(255,255,255,.2);--karta:rgba(255,255,255,.05);--karta-tlo:rgba(255,117,24,.14);--naglowek:rgba(17,17,17,.95)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--tlo);color:var(--tekst);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pomarancz);outline-offset:3px;border-radius:8px}
+header{position:sticky;top:0;z-index:60;background:var(--naglowek);border-bottom:2px solid var(--tekst)}
+.bar{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.brand img{width:42px;height:42px;border-radius:50%}
+.theme-btn{margin-left:auto;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:750;cursor:pointer}
+main{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 0 6px}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia);text-decoration:none;font-weight:750;font-size:.88rem}
+.subnav a[aria-current="page"]{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
+h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--pomarancz);text-align:center;margin-top:20px;line-height:1.08}
+.lead{text-align:center;color:var(--slaby);max-width:760px;margin:8px auto 20px}
+.mode-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
+.mtab{min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:800;font-size:.95rem;cursor:pointer;transition:all .15s ease}
+.mtab:hover{border-color:var(--pomarancz)}
+.mtab.active{background:var(--pomarancz);border-color:var(--pomarancz);color:#111}
+.map-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.status-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--karta-tlo);border:1px solid var(--pomarancz);font-size:.88rem;font-weight:750}
+.dot-live{width:9px;height:9px;border-radius:50%;background:var(--pomarancz)}
+.demo-btn{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--linia);background:var(--karta);color:var(--tekst);font-weight:750;font-size:.88rem;cursor:pointer}
+.demo-btn.on{background:#111;color:var(--pomarancz);border-color:var(--pomarancz)}
+.stage{position:relative;border:2px solid var(--pomarancz);border-radius:24px;overflow:hidden;background:#0a0a0a;min-height:480px}
+#leafletMap{width:100%;height:520px;z-index:1;background:#0a0a0a}
+#globeWrap{display:none;position:relative;width:100%;height:560px;overflow:hidden;background:radial-gradient(circle at 50% 46%,rgba(255,117,24,.20) 0%,rgba(255,117,24,.05) 34%,transparent 62%),radial-gradient(circle at 18% 22%,rgba(255,255,255,.75) 0 1px,transparent 1.6px),radial-gradient(circle at 82% 18%,rgba(255,255,255,.55) 0 1px,transparent 1.6px),radial-gradient(circle at 72% 78%,rgba(255,255,255,.45) 0 1px,transparent 1.6px),radial-gradient(circle at 28% 84%,rgba(255,255,255,.5) 0 1px,transparent 1.6px),linear-gradient(180deg,#15151b 0%,#08080b 58%,#030304 100%);align-items:center;justify-content:center;flex-direction:column}
+#globeWrap.active{display:flex}
+#globeCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block}
+#globeCanvas.dragging{cursor:grabbing}
+.globe-hud{position:absolute;top:16px;left:16px;z-index:3;color:#fff;pointer-events:none}.globe-hud strong{display:block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--pomarancz)}.globe-hud span{display:block;font-size:.86rem;color:rgba(255,255,255,.78);margin-top:2px}.globe-controls{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);z-index:3;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:max-content;max-width:calc(100% - 24px);padding:6px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(10,10,13,.68);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.gbtn{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid transparent;background:transparent;color:#fff;font-weight:750;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:7px;justify-content:center}.gbtn:hover,.gbtn:focus-visible{border-color:rgba(255,117,24,.75);background:rgba(255,117,24,.14)}.gbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.gbtn[aria-pressed="true"]{background:var(--pomarancz);color:#111}
+.globe-tip{position:absolute;top:74px;left:16px;right:16px;z-index:4;max-width:340px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(17,17,17,.92);border:1.5px solid var(--pomarancz);color:#fff;border-radius:14px;padding:10px 14px;font-size:.88rem;display:none}
+.globe-tip strong{color:var(--pomarancz);display:block}
+.cc-pin{width:20px;height:20px;border-radius:50% 50% 50% 0;background:#ff7518;border:2.5px solid #111;transform:rotate(-45deg);box-shadow:0 0 12px rgba(255,117,24,.85)}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:26px 0 16px}
+.filters input,.filters select{min-height:46px;padding:0 12px;border-radius:10px;border:1.5px solid var(--linia);background:var(--tlo);color:var(--tekst);font:inherit}
+.card{background:var(--karta);border:1.5px solid var(--linia);border-radius:18px;padding:20px;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--pomarancz);color:#111;font-weight:800;text-decoration:none}
+footer{max-width:1180px;margin:0 auto;padding:24px 20px 44px;border-top:1px solid var(--linia);color:var(--slaby);font-size:.9rem;text-align:center}
+@media (max-width:640px){#leafletMap{height:420px}#globeWrap{height:500px}.globe-hud{top:12px;left:12px}.globe-controls{bottom:12px}.gbtn{padding:0 11px;font-size:.8rem}}@media (prefers-reduced-motion:reduce){.mtab{transition:none}}
+
+/* Shared Sabbath portal navigation — the same items on every page. */
+.portal-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:1180px;margin:0 auto;padding:18px 12px 6px}
+.portal-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linia,rgba(127,127,127,.45));color:inherit;text-decoration:none;font-weight:750;font-size:.9rem;line-height:1.2;text-align:center}
+.portal-nav a:hover{border-color:#ff7a00;color:#ff7a00}
+.portal-nav a:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+.portal-nav a[aria-current="page"]{background:#ff7a00;border-color:#ff7a00;color:#111111}
+.portal-nav a[aria-current="page"]:hover{color:#111111}
+@media(max-width:560px){.portal-nav{gap:6px;padding:14px 8px 4px}.portal-nav a{padding:0 11px;font-size:.85rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="/en/sabbath/nienudnyszabat/"><img src="/szabat/nienudnyszabat/assets/nienudnyszabat-logo.webp" alt="#nieNUDNYszabat" width="42" height="42"><span>Sabbath Joy Map</span></a>
+    <button type="button" class="theme-btn" id="themeToggle">Theme</button>
+  </div>
+</header>
+<main>
+  <nav class="subnav portal-nav" aria-label="Sabbath portal navigation">
+      <a href="/en/sabbath">Sabbath portal</a>
+      <a href="/en/sabbath/nienudnyszabat/">#nieNUDNYszabat</a>
+      <a href="/en/sabbath/dzieci/">For children</a>
+      <a href="/en/sabbath/mlodziez/">For youth</a>
+      <a href="/en/sabbath/rodzina/">Family</a>
+      <a href="/en/sabbath/dolacz/">Join us</a>
+      <a href="/en/sabbath/spolecznosc/">Joy List</a>
+      <a href="/en/sabbath/mapa/" aria-current="page">Joy Map</a>
+      <a href="/en/sabbath/wydarzenia/">Events</a>
+      <a href="/en/sabbath/regulamin/">Terms</a>
+      <a href="/en/sabbath/prywatnosc/">Privacy</a>
+    </nav>
+
+  <h1>Sabbath Joy Map</h1>
+  <p class="lead">Switch between maps of <strong>Poland</strong>, <strong>Europe</strong>, and the <strong>world</strong>, and&nbsp;a rotating <strong>3D globe</strong>. Pins appear only for approved, public meeting places (no private addresses).</p>
+
+  <div class="mode-tabs" role="tablist" aria-label="Map view">
+    <button type="button" class="mtab" data-mode="pl">Poland</button>
+    <button type="button" class="mtab" data-mode="eu">Europe</button>
+    <button type="button" class="mtab" data-mode="world">World</button>
+    <button type="button" class="mtab active" data-mode="globe">3D Globe</button>
+  </div>
+
+  <div class="map-toolbar">
+    <span class="status-pill"><span class="dot-live"></span><span id="pinCountLabel">Pins on the map: 0 (approved)</span></span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="demo-btn" id="demoToggle" aria-pressed="false">Preview how pins work (demo)</button>
+      <a class="btn" href="/en/sabbath/dolacz/">Submit your place</a>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div id="leafletMap" aria-label="Interactive map of #nieNUDNYszabat places"></div>
+    <div id="globeWrap" aria-label="Interactive #nieNUDNYszabat 3D globe">
+      <canvas id="globeCanvas" role="img" aria-label="Rotating 3D globe. Drag to rotate; use the buttons to zoom in, zoom out, pause the rotation, or center the view on Poland."></canvas>
+      <div class="globe-hud" aria-hidden="true"><strong>3D Globe</strong><span>It spins on its own — drag to rotate the Earth</span></div>
+      <div class="globe-tip" id="globeTip" role="status"></div>
+      <div class="globe-controls" aria-label="Globe controls">
+        <button type="button" class="gbtn" id="globeZoomOutBtn" aria-label="Zoom out the globe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6"/></svg></button>
+        <button type="button" class="gbtn" id="globeZoomInBtn" aria-label="Zoom in the globe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></button>
+        <button type="button" class="gbtn" id="globeSpinBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><span id="globeSpinLabel">Pause</span></button>
+        <button type="button" class="gbtn" id="globeResetBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>Poland</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="filters">
+    <input id="qCity" placeholder="City (e.g., Warszawa, London)">
+    <input id="qCountry" placeholder="Country (e.g., Poland)">
+    <select id="qType">
+      <option value="">All communities</option>
+      <option value="church">Church or congregation</option>
+      <option value="community">Christian community</option>
+      <option value="organization">Foundation or association</option>
+    </select>
+  </div>
+
+  <div id="mapResults"><div class="card"><p>There are no approved public meeting places yet. <a href="/en/sabbath/dolacz/" style="color:var(--pomarancz);font-weight:800">Be the first to join!</a></p></div></div>
+</main>
+<footer>Christian Culture · #nieNUDNYszabat © 2026–2027 · Tiles: © OpenStreetMap contributors · <a href="/en/sabbath/regulamin/">Terms</a> · <a href="/en/sabbath/prywatnosc/">Privacy</a></footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', n);
+    try { localStorage.setItem('cc-szabat-motyw-v2', n); } catch(e){}
+  });
+
+  // Free coordinate dictionary (cities in Poland and the Polish diaspora — no private addresses)
+  const CITY_COORDS = {
+    'warszawa':[52.23,21.01],'kraków':[50.06,19.94],'krakow':[50.06,19.94],
+    'łódź':[51.76,19.45],'lodz':[51.76,19.45],'wrocław':[51.11,17.04],'wroclaw':[51.11,17.04],
+    'poznań':[52.41,16.93],'poznan':[52.41,16.93],'gdańsk':[54.35,18.65],'gdansk':[54.35,18.65],
+    'szczecin':[53.43,14.55],'bydgoszcz':[53.12,18.01],'lublin':[51.25,22.57],
+    'białystok':[53.13,23.16],'bialystok':[53.13,23.16],'katowice':[50.26,19.02],
+    'gdynia':[54.52,18.53],'częstochowa':[50.81,19.12],'czestochowa':[50.81,19.12],
+    'radom':[51.40,21.15],'toruń':[53.01,18.60],'torun':[53.01,18.60],
+    'kielce':[50.87,20.63],'rzeszów':[50.04,21.99],'rzeszow':[50.04,21.99],
+    'olsztyn':[53.78,20.49],'opole':[50.67,17.92],'gorzów wielkopolski':[52.73,15.24],
+    'zielona góra':[51.94,15.51],'ostrowiec świętokrzyski':[50.93,21.39],'stalowa wola':[50.58,22.05],
+    'podkowa leśna':[52.12,20.73],'londyn':[51.51,-0.13],'london':[51.51,-0.13],
+    'berlin':[52.52,13.40],'dublin':[53.35,-6.26],'oslo':[59.91,10.75],
+    'amsterdam':[52.37,4.90],'bruksela':[50.85,4.35],'dilbeek':[50.85,4.26],
+    'chicago':[41.88,-87.63],'toronto':[43.65,-79.38],'nowy jork':[40.71,-74.01],'new york':[40.71,-74.01]
+  };
+
+  // Clearly labeled data only for previewing how pins work (off by default!)
+  const DEMO_PINS = [
+    { name:'[DEMO] Preview — Warszawa', city:'Warszawa', country:'Poland', lat:52.23, lng:21.01, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — Kraków', city:'Kraków', country:'Poland', lat:50.06, lng:19.94, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — Gdańsk', city:'Gdańsk', country:'Poland', lat:54.35, lng:18.65, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — Wrocław', city:'Wrocław', country:'Poland', lat:51.11, lng:17.04, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — London', city:'London', country:'United Kingdom', lat:51.51, lng:-0.13, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — Berlin', city:'Berlin', country:'Germany', lat:52.52, lng:13.40, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — Chicago', city:'Chicago', country:'USA', lat:41.88, lng:-87.63, meetingHours:'Pin preview' },
+    { name:'[DEMO] Preview — Toronto', city:'Toronto', country:'Canada', lat:43.65, lng:-79.38, meetingHours:'Pin preview' },
+  ];
+
+  let realProfiles = [];
+  let demoMode = false;
+  let currentMode = 'globe'; // 3D globe by default; it spins on its own from the moment the page opens
+
+  function resolveCoords(p) {
+    if (typeof p.lat === 'number' && typeof p.lng === 'number') return [p.lat, p.lng];
+    const k = String(p.city || '').trim().toLowerCase();
+    return CITY_COORDS[k] || null;
+  }
+
+  function getActivePins() {
+    if (demoMode) return DEMO_PINS;
+    return realProfiles.map(p => {
+      const c = resolveCoords(p);
+      return c ? { ...p, lat: c[0], lng: c[1] } : null;
+    }).filter(Boolean);
+  }
+
+  // ── Leaflet Maps (Poland / Europe / World) ──
+  const map = window.L ? L.map('leafletMap', { worldCopyJump: true }).setView([52.05, 19.3], 6) : null;
+  const markersLayer = map ? L.layerGroup().addTo(map) : null;
+  if (map) {
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap contributors',
+    }).addTo(map);
+  }
+  const pinIcon = window.L ? L.divIcon({ className: '', html: '<div class="cc-pin"></div>', iconSize: [20, 20], iconAnchor: [10, 20] }) : null;
+
+  function refreshLeaflet() {
+    if (!map || !markersLayer) return;
+    markersLayer.clearLayers();
+    const pins = getActivePins();
+    pins.forEach(p => {
+      const m = L.marker([p.lat, p.lng], { icon: pinIcon });
+      const popup = document.createElement('div');
+      const title = document.createElement('strong'); title.textContent = p.name;
+      const loc = document.createElement('div'); loc.textContent = `${p.city}, ${p.country}`;
+      popup.append(title, loc);
+      if (p.meetingHours) { const h = document.createElement('div'); h.textContent = p.meetingHours; popup.append(h); }
+      m.bindPopup(popup).addTo(markersLayer);
+    });
+  }
+
+  // ── Premium 3D globe: plain Canvas, Retina sharpness, inertia, and zoom ──
+  const gCanvas = document.getElementById('globeCanvas');
+  const gCtx = gCanvas.getContext('2d');
+  const gTip = document.getElementById('globeTip');
+  const spinBtn = document.getElementById('globeSpinBtn');
+  const spinLabel = document.getElementById('globeSpinLabel');
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let rotLon = -19.3, rotLat = 34;           // start: Poland in the center
+  let velLon = 0, velLat = 0;                // inertia after dragging
+  let zoom = 1, zoomTarget = 1;
+  let autoSpin = true; // rotation on by default, no click needed (pause with the button)
+  let gDrag = false, gx0 = 0, gy0 = 0, rl0 = 0, rt0 = 0, lastMoveT = 0, idleSince = -10000; // no delay: rotation from the very first frame
+  let resetAnim = null;
+  let projectedPins = [];
+  let viewW = 0, viewH = 0, dpr = 1;
+
+  function resizeGlobe() {
+    const r = gCanvas.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    dpr = Math.min(2, window.devicePixelRatio || 1);
+    viewW = r.width; viewH = r.height;
+    gCanvas.width = Math.round(r.width * dpr);
+    gCanvas.height = Math.round(r.height * dpr);
+  }
+  if (window.ResizeObserver) new ResizeObserver(resizeGlobe).observe(gCanvas);
+  window.addEventListener('resize', resizeGlobe, { passive: true });
+  resizeGlobe();
+
+  // Land outlines [lat, lon] — accurate enough for a dotted globe
+  const LAND = [
+    [[36,-9],[43,-9],[46,-2],[48,0],[50,2],[53,5],[55,8],[57,10],[59,5],[62,5],[66,12],[69,18],[71,26],[70,32],[67,41],[64,40],[60,30],[56,24],[54,19],[51,18],[48,22],[45,29],[41,29],[38,23],[36,28],[38,15],[40,16],[44,12],[43,8],[42,3],[38,0],[36,-5]], // Europe
+    [[54,-3],[53,-5],[50,-5],[51,-2],[52,1],[54,0],[56,-2],[58,-5],[57,-7],[55,-6]], // British Isles
+    [[35,-6],[37,10],[33,22],[31,32],[22,37],[12,44],[11,51],[0,42],[-11,41],[-20,36],[-27,33],[-34,19],[-33,18],[-27,15],[-18,12],[-6,12],[4,6],[4,-8],[8,-13],[15,-17],[21,-17],[28,-13],[31,-9]], // Africa
+    [[70,28],[69,45],[68,70],[72,100],[70,130],[66,162],[60,170],[56,156],[52,141],[45,142],[38,141],[35,129],[31,122],[25,118],[22,108],[16,108],[9,107],[6,103],[2,104],[6,98],[10,98],[16,94],[22,89],[21,72],[23,68],[25,61],[26,56],[24,52],[29,48],[36,36],[42,41],[46,42],[52,48],[55,38],[60,30],[64,40]], // Asia
+    [[8,77],[10,79],[13,80],[18,84],[22,89],[21,72],[19,73],[15,74],[10,76]], // India
+    [[36,129],[38,128],[40,129],[42,130],[43,132],[41,127],[38,126],[35,129]], // Korea
+    [[31,131],[33,131],[34,134],[35,137],[36,140],[38,141],[40,141],[42,143],[44,142],[43,140],[40,140],[37,137],[35,133],[33,130]], // Japan
+    [[5,95],[2,98],[-2,102],[-5,105],[-6,110],[-7,114],[-8,115],[-7,108],[-4,102],[1,97],[4,95]], // Western Indonesia
+    [[-2,120],[0,124],[-2,130],[-4,136],[-6,142],[-8,147],[-6,150],[-3,142],[-1,132],[1,126]], // New Guinea
+    [[72,-125],[70,-140],[65,-162],[60,-152],[58,-140],[54,-131],[49,-125],[42,-124],[34,-120],[29,-114],[24,-110],[19,-105],[15,-93],[9,-79],[9,-77],[14,-83],[18,-88],[21,-90],[19,-97],[26,-97],[29,-90],[30,-82],[25,-80],[32,-80],[39,-74],[44,-66],[47,-65],[50,-56],[53,-60],[58,-65],[62,-78],[66,-85],[69,-95],[70,-110]], // North America
+    [[76,-42],[72,-22],[76,-18],[80,-22],[83,-35],[82,-55],[78,-68],[74,-58],[72,-50]], // Greenland
+    [[11,-75],[10,-62],[6,-52],[0,-50],[-5,-35],[-13,-39],[-23,-43],[-32,-52],[-39,-62],[-47,-66],[-54,-68],[-50,-74],[-37,-73],[-25,-70],[-18,-70],[-12,-77],[-5,-81],[1,-80],[7,-78]], // South America
+    [[-12,132],[-12,136],[-15,141],[-19,147],[-24,150],[-28,153],[-33,152],[-38,147],[-39,141],[-35,138],[-35,118],[-32,116],[-26,113],[-20,117],[-15,125]], // Australia
+    [[-35,174],[-38,178],[-41,175],[-43,172],[-46,167],[-45,167],[-42,171],[-38,174]], // New Zealand
+  ];
+
+  // Land points computed once (grid), drawn each frame only on the front of the sphere
+  function inPoly(lat, lon, poly) {
+    let inside = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const yi = poly[i][0], xi = poly[i][1], yj = poly[j][0], xj = poly[j][1];
+      if (((yi > lat) !== (yj > lat)) && (lon < (xj - xi) * (lat - yi) / (yj - yi) + xi)) inside = !inside;
+    }
+    return inside;
+  }
+  const LAND_DOTS = [];
+  for (let lat = -56; lat <= 84; lat += 1.7) {
+    const step = 1.7 / Math.max(0.28, Math.cos(lat * Math.PI / 180));
+    for (let lon = -180; lon < 180; lon += step) {
+      if (LAND.some(poly => inPoly(lat, lon, poly))) LAND_DOTS.push([lat, lon]);
+    }
+  }
+  const STARS = Array.from({ length: 130 }, (_, i) => {
+    const a = (i * 137.508) % 360, r = 0.55 + ((i * 53) % 100) / 100 * 0.9;
+    return { a: a * Math.PI / 180, r, s: 0.6 + ((i * 29) % 10) / 9, tw: (i % 7) / 7 };
+  });
+
+  function project3D(latDeg, lonDeg, cx, cy, R) {
+    const phi = latDeg * Math.PI / 180;
+    const lam = (lonDeg + rotLon) * Math.PI / 180;
+    const theta = rotLat * Math.PI / 180;
+    const x = R * Math.cos(phi) * Math.sin(lam);
+    const y0 = R * Math.sin(phi);
+    const z0 = R * Math.cos(phi) * Math.cos(lam);
+    const y = y0 * Math.cos(theta) - z0 * Math.sin(theta);
+    const z = y0 * Math.sin(theta) + z0 * Math.cos(theta);
+    return { x: cx + x, y: cy - y, z: z / R };
+  }
+
+  function drawGlobe(now) {
+    if (!viewW) resizeGlobe();
+    if (!viewW) return;
+    const t = (now || 0) / 1000;
+    gCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    gCtx.clearRect(0, 0, viewW, viewH);
+    const cx = viewW / 2, cy = viewH / 2 - 8;
+    const R = Math.min(viewW, viewH) * 0.40 * zoom;
+
+    // Stars
+    STARS.forEach(st => {
+      const x = cx + Math.cos(st.a) * R * (1.25 + st.r * 0.85);
+      const y = cy + Math.sin(st.a) * R * (1.05 + st.r * 0.7);
+      if (x < 0 || x > viewW || y < 0 || y > viewH) return;
+      const alpha = 0.25 + 0.45 * (0.5 + 0.5 * Math.sin(t * 1.4 + st.tw * 6.28));
+      gCtx.beginPath(); gCtx.arc(x, y, st.s, 0, Math.PI * 2);
+      gCtx.fillStyle = 'rgba(255,255,255,' + alpha.toFixed(3) + ')'; gCtx.fill();
+    });
+
+    // Orbit rings (premium decoration, behind the sphere)
+    gCtx.save(); gCtx.translate(cx, cy); gCtx.rotate(-0.32);
+    [[1.22, 0.30, 'rgba(255,117,24,0.30)'], [1.34, 0.36, 'rgba(255,255,255,0.13)']].forEach(([rr, sq, col]) => {
+      gCtx.beginPath(); gCtx.ellipse(0, 0, R * rr, R * rr * sq, 0, Math.PI * 0.08, Math.PI * 0.92);
+      gCtx.strokeStyle = col; gCtx.lineWidth = 1.1; gCtx.stroke();
+    });
+    gCtx.restore();
+
+    // Atmosphere glow + shadow under the sphere
+    const glow = gCtx.createRadialGradient(cx, cy, R * 0.82, cx, cy, R * 1.22);
+    glow.addColorStop(0, 'rgba(255,117,24,0.30)');
+    glow.addColorStop(0.55, 'rgba(255,117,24,0.10)');
+    glow.addColorStop(1, 'rgba(255,117,24,0)');
+    gCtx.fillStyle = glow;
+    gCtx.beginPath(); gCtx.arc(cx, cy, R * 1.22, 0, Math.PI * 2); gCtx.fill();
+    gCtx.beginPath(); gCtx.ellipse(cx, cy + R * 1.06, R * 0.72, R * 0.10, 0, 0, Math.PI * 2);
+    gCtx.fillStyle = 'rgba(0,0,0,0.55)'; gCtx.fill();
+
+    // Sphere: light from the upper left, terminator on the right
+    const sphere = gCtx.createRadialGradient(cx - R * 0.42, cy - R * 0.48, R * 0.08, cx, cy, R * 1.02);
+    sphere.addColorStop(0, '#3d3d49');
+    sphere.addColorStop(0.45, '#1b1b23');
+    sphere.addColorStop(0.82, '#0c0c11');
+    sphere.addColorStop(1, '#050507');
+    gCtx.fillStyle = sphere;
+    gCtx.beginPath(); gCtx.arc(cx, cy, R, 0, Math.PI * 2); gCtx.fill();
+
+    gCtx.save();
+    gCtx.beginPath(); gCtx.arc(cx, cy, R, 0, Math.PI * 2); gCtx.clip();
+
+    // Geographic grid
+    gCtx.strokeStyle = 'rgba(255,255,255,0.07)'; gCtx.lineWidth = 1;
+    for (let lat = -60; lat <= 60; lat += 20) {
+      gCtx.beginPath(); let open = false;
+      for (let lon = -180; lon <= 180; lon += 4) {
+        const pt = project3D(lat, lon, cx, cy, R);
+        if (pt.z > 0.02) { if (!open) { gCtx.moveTo(pt.x, pt.y); open = true; } else gCtx.lineTo(pt.x, pt.y); } else open = false;
+      }
+      gCtx.stroke();
+    }
+    for (let lon = -180; lon < 180; lon += 20) {
+      gCtx.beginPath(); let open = false;
+      for (let lat = -84; lat <= 84; lat += 4) {
+        const pt = project3D(lat, lon, cx, cy, R);
+        if (pt.z > 0.02) { if (!open) { gCtx.moveTo(pt.x, pt.y); open = true; } else gCtx.lineTo(pt.x, pt.y); } else open = false;
+      }
+      gCtx.stroke();
+    }
+
+    // Land as points of light (depth through brightness and size)
+    const dotBase = Math.max(1.15, R / 210);
+    for (let i = 0; i < LAND_DOTS.length; i++) {
+      const pt = project3D(LAND_DOTS[i][0], LAND_DOTS[i][1], cx, cy, R);
+      if (pt.z <= 0.03) continue;
+      const a = 0.16 + 0.74 * pt.z;
+      gCtx.beginPath();
+      gCtx.arc(pt.x, pt.y, dotBase * (0.65 + 0.55 * pt.z), 0, Math.PI * 2);
+      gCtx.fillStyle = 'rgba(255,255,255,' + a.toFixed(3) + ')';
+      gCtx.fill();
+    }
+
+    // Light reflection (glassy sphere)
+    const spec = gCtx.createRadialGradient(cx - R * 0.45, cy - R * 0.52, 0, cx - R * 0.45, cy - R * 0.52, R * 0.75);
+    spec.addColorStop(0, 'rgba(255,255,255,0.20)');
+    spec.addColorStop(1, 'rgba(255,255,255,0)');
+    gCtx.fillStyle = spec;
+    gCtx.beginPath(); gCtx.arc(cx, cy, R, 0, Math.PI * 2); gCtx.fill();
+    gCtx.restore();
+
+    // Atmosphere rim
+    gCtx.beginPath(); gCtx.arc(cx, cy, R, 0, Math.PI * 2);
+    gCtx.strokeStyle = 'rgba(255,117,24,0.65)'; gCtx.lineWidth = 1.4; gCtx.stroke();
+    gCtx.beginPath(); gCtx.arc(cx, cy, R + 5, Math.PI * 0.75, Math.PI * 1.65);
+    gCtx.strokeStyle = 'rgba(255,255,255,0.35)'; gCtx.lineWidth = 1.1; gCtx.stroke();
+
+    // Pins: pulsing ring + core
+    projectedPins = [];
+    getActivePins().forEach(p => {
+      const pt = project3D(p.lat, p.lng, cx, cy, R);
+      if (pt.z <= 0.06) return;
+      projectedPins.push({ p, x: pt.x, y: pt.y });
+      const pulse = prefersReduced ? 0 : (t % 2) / 2;
+      gCtx.beginPath(); gCtx.arc(pt.x, pt.y, 7 + pulse * 13, 0, Math.PI * 2);
+      gCtx.strokeStyle = 'rgba(255,117,24,' + (0.75 * (1 - pulse)).toFixed(3) + ')';
+      gCtx.lineWidth = 1.6; gCtx.stroke();
+      gCtx.beginPath(); gCtx.arc(pt.x, pt.y, 5.5, 0, Math.PI * 2);
+      gCtx.fillStyle = '#ff7518'; gCtx.fill();
+      gCtx.strokeStyle = '#ffffff'; gCtx.lineWidth = 1.8; gCtx.stroke();
+    });
+  }
+
+  let lastFrame = 0;
+  function tickGlobe(now) {
+    requestAnimationFrame(tickGlobe);
+    if (currentMode !== 'globe' || document.hidden) { lastFrame = now; return; }
+    const dt = Math.min(0.05, lastFrame ? (now - lastFrame) / 1000 : 0.016);
+    lastFrame = now;
+    if (resetAnim) {
+      const k = Math.min(1, (now - resetAnim.t0) / 750);
+      const e = 1 - Math.pow(1 - k, 3);
+      rotLon = resetAnim.lon0 + resetAnim.dLon * e;
+      rotLat = resetAnim.lat0 + (34 - resetAnim.lat0) * e;
+      zoomTarget = 1;
+      if (k >= 1) resetAnim = null;
+    } else if (!gDrag) {
+      rotLon += velLon * dt; rotLat += velLat * dt;
+      rotLat = Math.max(-68, Math.min(68, rotLat));
+      const damp = Math.pow(0.06, dt); // smooth inertia damping
+      velLon *= damp; velLat *= damp;
+      if (autoSpin && Math.abs(velLon) < 2 && now - idleSince > 2500) rotLon -= 4.2 * dt;
+    }
+    zoom += (zoomTarget - zoom) * Math.min(1, dt * 9);
+    drawGlobe(now);
+  }
+  requestAnimationFrame(tickGlobe);
+
+  function showTip(hit) {
+    if (!hit) { gTip.style.display = 'none'; return; }
+    gTip.style.display = 'block';
+    gTip.innerHTML = '';
+    const s = document.createElement('strong'); s.textContent = hit.p.name;
+    const d = document.createElement('span'); d.textContent = hit.p.city + ', ' + hit.p.country;
+    gTip.append(s, d);
+  }
+  function hitPin(e) {
+    const rect = gCanvas.getBoundingClientRect();
+    const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+    return projectedPins.find(item => Math.hypot(item.x - mx, item.y - my) < 22) || null;
+  }
+
+  const pointers = new Map();
+  let pinch0 = 0, zoom0 = 1, moved = 0;
+  gCanvas.addEventListener('pointerdown', (e) => {
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    gCanvas.setPointerCapture(e.pointerId);
+    if (pointers.size === 1) {
+      gDrag = true; moved = 0; resetAnim = null;
+      gx0 = e.clientX; gy0 = e.clientY; rl0 = rotLon; rt0 = rotLat;
+      velLon = 0; velLat = 0; lastMoveT = performance.now();
+      gCanvas.classList.add('dragging');
+    } else if (pointers.size === 2) {
+      const pts = [...pointers.values()];
+      pinch0 = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      zoom0 = zoomTarget;
+    }
+  });
+  gCanvas.addEventListener('pointermove', (e) => {
+    if (pointers.has(e.pointerId)) pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 2 && pinch0 > 0) {
+      const pts = [...pointers.values()];
+      const d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      zoomTarget = Math.max(0.78, Math.min(1.45, zoom0 * d / pinch0));
+      return;
+    }
+    if (gDrag) {
+      const dx = e.clientX - gx0, dy = e.clientY - gy0;
+      moved = Math.max(moved, Math.hypot(dx, dy));
+      const now = performance.now(), dt = Math.max(1, now - lastMoveT) / 1000;
+      const newLon = rl0 + dx * 0.38;
+      const newLat = Math.max(-68, Math.min(68, rt0 + dy * 0.32));
+      velLon = (newLon - rotLon) / dt; velLat = (newLat - rotLat) / dt;
+      rotLon = newLon; rotLat = newLat; lastMoveT = now;
+      return;
+    }
+    if (e.pointerType === 'mouse') showTip(hitPin(e));
+  });
+  const endPointer = (e) => {
+    const wasDrag = gDrag && pointers.size === 1;
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) pinch0 = 0;
+    if (wasDrag) {
+      gDrag = false; gCanvas.classList.remove('dragging');
+      idleSince = performance.now();
+      if (moved < 6) showTip(hitPin(e));       // tap on a pin
+      if (prefersReduced) { velLon = 0; velLat = 0; }
+    }
+  };
+  gCanvas.addEventListener('pointerup', endPointer);
+  gCanvas.addEventListener('pointercancel', endPointer);
+  gCanvas.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    zoomTarget = Math.max(0.78, Math.min(1.45, zoomTarget * (e.deltaY < 0 ? 1.09 : 0.92)));
+  }, { passive: false });
+
+  function syncSpinBtn() {
+    spinBtn.setAttribute('aria-pressed', String(!autoSpin));
+    spinLabel.textContent = autoSpin ? 'Pause' : 'Spin';
+  }
+  spinBtn.addEventListener('click', () => { autoSpin = !autoSpin; idleSince = -10000; syncSpinBtn(); });
+  syncSpinBtn();
+  document.getElementById('globeZoomInBtn').addEventListener('click', () => { zoomTarget = Math.min(1.45, zoomTarget * 1.18); });
+  document.getElementById('globeZoomOutBtn').addEventListener('click', () => { zoomTarget = Math.max(0.78, zoomTarget / 1.18); });
+  document.getElementById('globeResetBtn').addEventListener('click', () => {
+    let dLon = (-19.3 - rotLon) % 360;
+    if (dLon > 180) dLon -= 360; if (dLon < -180) dLon += 360;
+    resetAnim = { t0: performance.now(), lon0: rotLon, dLon, lat0: rotLat };
+    velLon = 0; velLat = 0; idleSince = performance.now();
+  });
+
+
+  function updatePinLabel() {
+    const pins = getActivePins();
+    document.getElementById('pinCountLabel').textContent = demoMode
+      ? `Demo pin preview: ${pins.length} (turn it off to see the real state)`
+      : `Pins on the map: ${pins.length} (approved)`;
+  }
+
+  function switchMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('.mtab').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+    const lEl = document.getElementById('leafletMap');
+    const gEl = document.getElementById('globeWrap');
+    if (mode === 'globe') {
+      lEl.style.display = 'none';
+      gEl.classList.add('active');
+      idleSince = -10000; // entering the globe: rotation starts right away, no click and no delay
+      resizeGlobe(); drawGlobe(performance.now());
+    } else {
+      gEl.classList.remove('active');
+      lEl.style.display = 'block';
+      if (map) {
+        if (mode === 'pl') map.setView([52.05, 19.3], 6);
+        else if (mode === 'eu') map.setView([51.0, 12.0], 4);
+        else map.setView([24.0, 10.0], 2);
+        setTimeout(() => map.invalidateSize(), 60);
+      }
+    }
+  }
+  document.querySelectorAll('.mtab').forEach(b => b.addEventListener('click', () => switchMode(b.dataset.mode)));
+  switchMode('globe'); // page start: globe visible and spinning on its own
+
+  document.getElementById('demoToggle').addEventListener('click', (e) => {
+    demoMode = !demoMode;
+    e.currentTarget.classList.toggle('on', demoMode);
+    e.currentTarget.setAttribute('aria-pressed', String(demoMode));
+    updatePinLabel(); refreshLeaflet(); drawGlobe(performance.now());
+  });
+
+  function renderDirectory(){
+    const c = document.getElementById('qCity').value.trim().toLowerCase();
+    const k = document.getElementById('qCountry').value.trim().toLowerCase();
+    const t = document.getElementById('qType').value;
+    const list = realProfiles.filter(p => p.publicVenue && (!c || p.city.toLowerCase().includes(c)) && (!k || p.country.toLowerCase().includes(k)) && (!t || p.type === t));
+    const box = document.getElementById('mapResults');
+    if (!list.length) {
+      box.innerHTML = '<div class="card"><p>No matching approved meeting places. <a href="/en/sabbath/dolacz/" style="color:var(--pomarancz);font-weight:800">Be the first to join!</a></p></div>';
+      return;
+    }
+    box.replaceChildren();
+    list.forEach(p => {
+      const el = document.createElement('article'); el.className = 'card';
+      const h = document.createElement('h2'); h.textContent = p.name;
+      const a = document.createElement('p'); a.textContent = `${p.publicVenue} · ${p.city}, ${p.country}`;
+      el.append(h, a);
+      if (p.meetingHours) { const m = document.createElement('p'); m.textContent = p.meetingHours; el.append(m); }
+      box.append(el);
+    });
+  }
+  ['qCity','qCountry','qType'].forEach(id => document.getElementById(id).addEventListener('input', renderDirectory));
+
+  fetch('/api/szabat/profiles').then(r => r.json()).then(d => {
+    realProfiles = d.items || [];
+    updatePinLabel(); refreshLeaflet(); drawGlobe(performance.now()); renderDirectory();
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>
