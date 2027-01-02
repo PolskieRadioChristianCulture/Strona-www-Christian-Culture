@@ -5,7 +5,8 @@ const SITE_URL = 'https://polskieradio.cc/wiadomosc-z-nieba/';
 
 const $ = (id) => document.getElementById(id);
 function translationLabel(day) {
-  return day?.verse?.translation === 'BCC' ? 'Biblia Christian Culture (BCC)' : 'Biblia UBG-2025';
+  if (day?.verse?.translation === 'BCC' || !day?.verse?.translation) return 'Biblia Christian Culture (BCC)';
+  return `Biblia ${day.verse.translation}`;
 }
 const MONTHS = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 const WEEKDAYS = ['nd', 'pn', 'wt', 'śr', 'cz', 'pt', 'sb'];
