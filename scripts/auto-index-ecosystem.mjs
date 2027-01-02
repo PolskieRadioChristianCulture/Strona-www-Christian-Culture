@@ -19,7 +19,29 @@ const catalogPath = path.join(ROOT, 'szukaj', 'catalog.json');
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 if (!Array.isArray(catalog.items)) throw new Error('catalog.items is not an array');
 
-const PRIVATE_RE = /(mission-control|ccmc|admin|owner|login|private|test\/|staging|backup)/i;
+// Strict exclusions: never index private panels, admin, auth, test, staging, queues, or widgets
+const PRIVATE_RE = /(mission-control|ccmc|admin|owner|login|private|kolejka-publikacji|wa-publisher|stream-zrzutka-widget|ccre-preview|topTEN\/panel|wspieramto\/panel|\/panel\/|test\/|staging|backup|draft|scratch|node_modules|_wt|google[0-9a-f]+\.html|yandex_[0-9a-f]+\.html|bing[0-9a-f]+\.html)/i;
+
+const SKIP_EXACT = new Set([
+  '/',
+  '/index',
+  '/indeks',
+  '/404',
+  '/500',
+  '/offline',
+  '/sw',
+  '/szukaj',
+  '/go',
+  '/master',
+  '/stream-scene',
+  '/cctv24-worship',
+  '/cctv24-worship-live',
+  '/snadaniowa-live',
+  '/zapolske-live',
+  '/biblia-spiewana-live',
+  '/biblia-spiewana-vertical',
+  '/device_studio',
+]);
 
 function decodeHtml(s) {
   return String(s || '')
@@ -29,6 +51,7 @@ function decodeHtml(s) {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -37,65 +60,219 @@ function extractMeta(html) {
   const titleM = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
   const descM = html.match(/<meta\s+[^>]*name=["']description["'][^>]*content=["']([\s\S]*?)["']/i)
     || html.match(/<meta\s+[^>]*content=["']([\s\S]*?)["'][^>]*name=["']description["']/i);
+  const canonM = html.match(/<link\s+[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)
+    || html.match(/<link\s+[^>]*href=["']([^"']+)["'][^>]*rel=["']canonical["']/i);
   const noindex = /<meta\s+[^>]*name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html);
-  const title = decodeHtml(titleM ? titleM[1] : '').replace(/\s*\|\s*PolskieRadio\.cc\s*$/i, '').replace(/\s*\|\s*Christian Culture\s*$/i, '').trim();
+  const isRefresh = /<meta\s+[^>]*http-equiv=["']refresh["']/i.test(html);
+  const title = decodeHtml(titleM ? titleM[1] : '')
+    .replace(/\s*[\|—–-]\s*(?:PolskieRadio\.cc|Christian Culture(?:\s*Radio)?|CCN News)\s*$/i, '')
+    .trim();
   const description = decodeHtml(descM ? descM[1] : '').slice(0, 260);
-  return { title, description, noindex };
+  const canonical = canonM ? canonM[1].trim() : '';
+  return { title, description, canonical, noindex, isRefresh };
 }
 
 function normUrl(u) {
   const s = String(u || '').trim().toLowerCase();
   return s
     .replace(/^https?:\/\/(www\.)?polskieradio\.cc/, '')
-    .replace(/\/index\.html$/, '/')
+    .replace(/\.html$/, '')
+    .replace(/\/index$/, '/')
     .replace(/\/+$/, '') || '/';
 }
 
 const existingUrls = new Set(catalog.items.map(i => normUrl(i.url)));
 
-const scanTargets = [
-  { rel: 'wiara-poza-scena/index.html', url: `${BASE}/wiara-poza-scena/`, category: 'Wiara poza sceną', type: 'section', tags: ['wiara poza sceną', 'świadectwa', 'wywiady', 'artykuły', 'gwiazdy'] },
-  { rel: 'wiara-poza-scena/agnieszka-chylinska/index.html', url: `${BASE}/wiara-poza-scena/agnieszka-chylinska/`, category: 'Wiara poza sceną', type: 'page', tags: ['wiara poza sceną', 'agnieszka chylińska', 'artykuł', 'ewangelia'] },
-  { rel: 'sylwestrowa-samotnosc/index.html', url: `${BASE}/sylwestrowa-samotnosc/`, category: 'Książki', type: 'book', tags: ['książka', 'sylwestrowa samotność', 'wioletta rogowska', 'ebook'] },
-  { rel: 'news/podkowa-lesna/index.html', url: `${BASE}/news/podkowa-lesna/`, category: 'CCN News', type: 'page', tags: ['ccn news', 'wiadomości lokalne', 'podkowa leśna', 'mazowsze', 'miasto-ogród'] },
-  { rel: 'news/dilbeek/index.html', url: `${BASE}/news/dilbeek/`, category: 'CCN News', type: 'page', tags: ['ccn news', 'wiadomości lokalne', 'dilbeek', 'belgia', 'polonia'] },
-];
+const scanTargets = [];
+const seenRel = new Set();
 
-// Dynamically discover all /wiara-poza-scena/*/index.html and /news/*/index.html city hubs
+function pushTarget(rel, url, category, type, tags, lang = 'pl') {
+  const normRel = rel.replace(/\\/g, '/');
+  if (seenRel.has(normRel)) return;
+  if (PRIVATE_RE.test(normRel) || PRIVATE_RE.test(url)) return;
+  if (SKIP_EXACT.has(normUrl(url))) return;
+  const full = path.join(ROOT, normRel);
+  if (!fs.existsSync(full)) return;
+  seenRel.add(normRel);
+  scanTargets.push({ rel: normRel, url, category, type, tags, lang });
+}
+
+// 1. Flagship hubs & ecosystem modules (top priority)
+const CORE_HUBS = [
+  ['ai/index.html', `${BASE}/ai/`, 'AI & Narzędzia', 'app', ['ai dla jezusa', 'ai', 'asystent biblijny', 'sztuczna inteligencja', 'szukaj', 'pomoc'], 'pl'],
+  ['wiki/index.html', `${BASE}/wiki/`, 'Wiedza i encyklopedia', 'section', ['wiki', 'wiki culture', 'encyklopedia', 'encyklopedia biblijna', 'hasła', 'wiedza'], 'pl'],
+  ['galeria-cytatow/index.html', `${BASE}/galeria-cytatow/`, 'Słowo Boże & Cytaty', 'section', ['galeria cytatów', 'cytaty', 'grafiki', 'cytaty biblijne', 'bcc', 'udostępnij'], 'pl'],
+  ['cytat-dnia/index.html', `${BASE}/cytat-dnia/`, 'Słowo Boże & Cytaty', 'page', ['cytat dnia', 'cytat', 'inspiracja', 'słowo na dziś'], 'pl'],
+  ['wiadomosci/index.html', `${BASE}/wiadomosci/`, 'CCN News', 'section', ['wiadomości', 'wiadomości audio', 'aktualności', 'news', 'ccn news'], 'pl'],
+  ['lumi-kids/index.html', `${BASE}/lumi-kids/`, 'Dzieci & Rodzina', 'app', ['lumi kids', 'dzieci', 'bajki', 'rodzina', 'bezpieczne treści', 'aplikacja'], 'pl'],
+  ['ogloszenia/index.html', `${BASE}/ogloszenia/`, 'Społeczność & Relacje', 'section', ['ogłoszenia', 'kupno', 'sprzedaż', 'oddam za darmo', 'tablica ogłoszeń', 'ogłoś to'], 'pl'],
+  ['ogloszenia/en/index.html', `${BASE}/ogloszenia/en/`, 'Społeczność & Relacje', 'section', ['classifieds', 'announcements', 'community', 'free', 'buy sell'], 'en'],
+  ['whitenet/index.html', `${BASE}/whitenet/`, 'Sieć & Społeczność', 'section', ['whitenet', 'bezpieczna sieć', 'chrześcijański internet', 'wspólnota'], 'pl'],
+  ['whitenet/en/index.html', `${BASE}/whitenet/en/`, 'Sieć & Społeczność', 'section', ['whitenet', 'christian network', 'community'], 'en'],
+  ['biblijni-wojownicy-modlitwy/index.html', `${BASE}/biblijni-wojownicy-modlitwy/`, 'Modlitwa & Wsparcie', 'section', ['biblijni wojownicy modlitwy', 'modlitwa', 'intencje', 'ściana modlitwy', 'wstawiennictwo'], 'pl'],
+  ['biblia-audio-online/index.html', `${BASE}/biblia-audio-online/`, 'Biblia i formacja', 'app', ['biblia audio online', 'biblia audio', 'słuchaj biblii', 'mp3'], 'pl'],
+  ['biblijne-uwielbienie/index.html', `${BASE}/biblijne-uwielbienie/`, 'Muzyka & Radio', 'section', ['biblijne uwielbienie', 'uwielbienie', 'worship', 'pieśni', 'śpiewnik'], 'pl'],
+  ['spiewnik-biblijny/index.html', `${BASE}/spiewnik-biblijny/`, 'Muzyka & Radio', 'section', ['śpiewnik biblijny', 'śpiewnik', 'karaoke', 'pieśni', 'uwielbienie'], 'pl'],
+  ['biblionerzy/index.html', `${BASE}/biblionerzy/`, 'Rozrywka & Gry', 'game', ['biblionerzy', 'quiz biblijny', 'gra biblijna', 'rozrywka'], 'pl'],
+  ['rozrywka/biblionerzy/index.html', `${BASE}/rozrywka/biblionerzy/`, 'Rozrywka & Gry', 'game', ['biblionerzy', 'quiz', 'gra biblijna', 'rozrywka'], 'pl'],
+  ['bozeporanki/index.html', `${BASE}/bozeporanki/`, 'Rozważania & Modlitwa', 'section', ['boże poranki', 'poranki', 'rozważania', 'rano', 'inspiracja'], 'pl'],
+  ['dobrze-ze-jestes/index.html', `${BASE}/dobrze-ze-jestes/`, 'Rozważania & Modlitwa', 'section', ['dobrze że jesteś', 'dzj', 'rozważanie', 'codzienne rozważania'], 'pl'],
+  ['komiksy/index.html', `${BASE}/komiksy/`, 'Rozrywka & Gry', 'section', ['komiksy', 'komiksy biblijne', 'dzieci', 'młodzież', 'czytaj'], 'pl'],
+  ['kluby/index.html', `${BASE}/kluby/`, 'Społeczność & Relacje', 'section', ['kluby', 'kluby christian culture', 'grupy lokalne', 'wspólnota'], 'pl'],
+  ['audioteka/index.html', `${BASE}/audioteka/`, 'Audio & Podcasty', 'section', ['audioteka', 'audiobooki', 'słuchowiska', 'audio', 'mp3'], 'pl'],
+  ['organizer/2027/index.html', `${BASE}/organizer/2027/`, 'Narzędzia i misja', 'book', ['organizer 2027', 'bliżej boga 2027', 'kalendarz', 'planer', 'pdf'], 'pl'],
+  ['wigilia/index.html', `${BASE}/wigilia/`, 'Dzieci & Rodzina', 'section', ['wigilia', 'święta', 'boże narodzenie', 'rodzina', 'tradycja'], 'pl'],
+  ['survival/index.html', `${BASE}/survival/`, 'Poradniki & Życie', 'section', ['survival', 'przetrwanie', 'przygotowanie', 'kryzys', 'nadzieja'], 'pl'],
+  ['motywacja/index.html', `${BASE}/motywacja/`, 'Rozważania & Modlitwa', 'section', ['motywacja', 'inspiracja', 'nadzieja', 'siła'], 'pl'],
+  ['herbatka/index.html', `${BASE}/herbatka/`, 'Społeczność & Relacje', 'section', ['herbatka', 'spotkania', 'rozmowy', 'wspólnota'], 'pl'],
+  ['niose-to/index.html', `${BASE}/niose-to/`, 'Misja & Wsparcie', 'section', ['niosę to', 'pomoc', 'wsparcie', 'dobroczynność'], 'pl'],
+  ['newsletter/index.html', `${BASE}/newsletter/`, 'Narzędzia i misja', 'page', ['newsletter', 'subskrypcja', 'e-mail', 'codzienne inspiracje'], 'pl'],
+  ['rozwiaz-problem/index.html', `${BASE}/rozwiaz-problem/`, 'Modlitwa & Wsparcie', 'section', ['rozwiąż problem', 'pomoc', 'kryzys', 'porada biblijna', 'nadzieja'], 'pl'],
+  ['centrum-pomocy/index.html', `${BASE}/centrum-pomocy/`, 'Modlitwa & Wsparcie', 'section', ['centrum pomocy', 'pomoc', 'wsparcie', 'faq', 'kontakt'], 'pl'],
+  ['help/index.html', `${BASE}/help/`, 'Modlitwa & Wsparcie', 'section', ['pomoc', 'help', 'wsparcie', 'faq'], 'pl'],
+  ['agenda/index.html', `${BASE}/agenda/`, 'Misja & Wydarzenia', 'page', ['agenda', 'kalendarz', 'harmonogram', 'wydarzenia'], 'pl'],
+  ['ankieta/index.html', `${BASE}/ankieta/`, 'Społeczność & Relacje', 'page', ['ankieta', 'opinia', 'głosowanie', 'społeczność'], 'pl'],
+  ['kalendarz-misji/index.html', `${BASE}/kalendarz-misji/`, 'Misja & Wydarzenia', 'section', ['kalendarz misji', 'wydarzenia', 'misja', 'harmonogram'], 'pl'],
+  ['kanaly/index.html', `${BASE}/kanaly/`, 'Muzyka & Radio', 'section', ['kanały', 'stacje', 'telewizja', 'radio', 'youtube'], 'pl'],
+  ['katalog/index.html', `${BASE}/katalog/`, 'Narzędzia i misja', 'section', ['katalog', 'spis', 'wszystkie portale', 'ekosystem'], 'pl'],
+  ['kids/index.html', `${BASE}/kids/`, 'Dzieci & Rodzina', 'section', ['kids', 'dzieci', 'lumi kids', 'bajki', 'biblia dla dzieci'], 'pl'],
+  ['wspieramto/index.html', `${BASE}/wspieramto/`, 'Misja & Wsparcie', 'section', ['wspieram to', 'wsparcie', 'darowizna', 'misja', 'patron'], 'pl'],
+  ['darowizna/index.html', `${BASE}/darowizna/`, 'Misja & Wsparcie', 'page', ['darowizna', 'wsparcie', 'fundacja', 'pomoc'], 'pl'],
+  ['wesprzyj/index.html', `${BASE}/wesprzyj/`, 'Misja & Wsparcie', 'page', ['wesprzyj', 'wsparcie', 'darowizna', 'misja'], 'pl'],
+  ['mecenas/index.html', `${BASE}/mecenas/`, 'Misja & Wsparcie', 'page', ['mecenas', 'mecenat', 'patron', 'wsparcie'], 'pl'],
+  ['mecenat/index.html', `${BASE}/mecenat/`, 'Misja & Wsparcie', 'page', ['mecenat', 'mecenas', 'patron', 'wsparcie'], 'pl'],
+  ['patron/index.html', `${BASE}/patron/`, 'Misja & Wsparcie', 'page', ['patron', 'patronat', 'wsparcie', 'misja'], 'pl'],
+  ['patronat/index.html', `${BASE}/patronat/`, 'Misja & Wsparcie', 'page', ['patronat', 'patron', 'wsparcie', 'misja'], 'pl'],
+  ['fundacja/en/index.html', `${BASE}/fundacja/en/`, 'Misja & Wsparcie', 'page', ['foundation', 'christian culture foundation', 'support', 'mission'], 'en'],
+  ['pardon-tom-2/index.html', `${BASE}/pardon-tom-2/`, 'Książki', 'book', ['pardon tom 2', 'książka', 'powieść', 'ebook'], 'pl'],
+  ['wincenty-sieja/index.html', `${BASE}/wincenty-sieja/`, 'Ludzie & Świadectwa', 'page', ['wincenty sieja', 'świadectwo', 'biografia', 'historia'], 'pl'],
+  ['cc-worldwide/index.html', `${BASE}/cc-worldwide/`, 'Misja & Wydarzenia', 'section', ['cc worldwide', 'global', 'świat', 'misja'], 'en'],
+  ['global-premium/index.html', `${BASE}/global-premium/`, 'Misja & Wydarzenia', 'page', ['global premium', 'christian culture global', 'international'], 'en'],
+  ['wizytowka/index.html', `${BASE}/wizytowka/`, 'Narzędzia i misja', 'page', ['wizytówka', 'profil', 'christian culture'], 'pl'],
+  ['mojeradio/index.html', `${BASE}/mojeradio/`, 'Muzyka & Radio', 'page', ['moje radio', 'radio', 'słuchaj', 'stacje'], 'pl'],
+  ['vibe/index.html', `${BASE}/vibe/`, 'Muzyka & Radio', 'page', ['vibe', 'muzyka', 'stacja', 'christian culture'], 'pl'],
+  ['sylwestrowa-samotnosc/index.html', `${BASE}/sylwestrowa-samotnosc/`, 'Książki', 'book', ['książka', 'sylwestrowa samotność', 'wioletta rogowska', 'ebook'], 'pl'],
+  ['wiara-poza-scena/index.html', `${BASE}/wiara-poza-scena/`, 'Wiara poza sceną', 'section', ['wiara poza sceną', 'świadectwa', 'wywiady', 'artykuły', 'gwiazdy'], 'pl'],
+  ['news/panstwa/index.html', `${BASE}/news/panstwa/`, 'CCN News', 'section', ['państwa', 'kraje', 'ccn news państwa', 'świat', 'brazylia', 'zambia', 'adwentyści', '210 krajów'], 'pl'],
+  ['szabat/dzieci/index.html', `${BASE}/szabat/dzieci/`, 'Szabat & Wspólnota', 'section', ['szabat', 'dzieci', 'nienudnyszabat', 'szabatowi odkrywcy', 'zabawy', 'rodzina'], 'pl'],
+  ['szabat/mlodziez/index.html', `${BASE}/szabat/mlodziez/`, 'Szabat & Wspólnota', 'section', ['szabat', 'młodzież', 'nienudnyszabat', 'szabatowa generacja', 'wyzwania'], 'pl'],
+  ['szabat/rodzina/index.html', `${BASE}/szabat/rodzina/`, 'Szabat & Wspólnota', 'section', ['szabat', 'rodzina', 'nienudnyszabat', 'sobota', 'tradycja'], 'pl'],
+  ['szabat/nienudnyszabat/index.html', `${BASE}/szabat/nienudnyszabat/`, 'Szabat & Wspólnota', 'section', ['nienudnyszabat', '#nienudnyszabat', 'szabat', '52 pomysły', 'plakat', 'generator'], 'pl'],
+  ['szabat/dolacz/index.html', `${BASE}/szabat/dolacz/`, 'Szabat & Wspólnota', 'page', ['nienudnyszabat', 'dołącz', 'szabat', 'formularz', 'wspólnota', 'ja się nie nudzę'], 'pl'],
+  ['szabat/spolecznosc/index.html', `${BASE}/szabat/spolecznosc/`, 'Szabat & Wspólnota', 'section', ['nienudnyszabat', 'społeczność', 'szabatowa lista radości', 'wspólnoty', 'zbory'], 'pl'],
+  ['szabat/mapa/index.html', `${BASE}/szabat/mapa/`, 'Szabat & Wspólnota', 'section', ['nienudnyszabat', 'mapa', 'szabatowa mapa radości', 'polska', 'europa', 'świat', 'globus 3d'], 'pl'],
+  ['szabat/wydarzenia/index.html', `${BASE}/szabat/wydarzenia/`, 'Szabat & Wspólnota', 'section', ['nienudnyszabat', 'wydarzenia', 'kalendarz szabatowy', 'spotkania'], 'pl'],
+  ['szabat/regulamin/index.html', `${BASE}/szabat/regulamin/`, 'Szabat & Wspólnota', 'page', ['nienudnyszabat', 'regulamin', 'zasady', 'szabat'], 'pl'],
+  ['szabat/prywatnosc/index.html', `${BASE}/szabat/prywatnosc/`, 'Szabat & Wspólnota', 'page', ['nienudnyszabat', 'prywatność', 'rodo', 'dane osobowe', 'szabat'], 'pl'],
+];
+for (const [rel, url, category, type, tags, lang] of CORE_HUBS) {
+  pushTarget(rel, url, category, type, tags, lang);
+}
+
+// 2. Biblical Heroes standalone pages
+const HERO_SLUGS = [
+  'abraham','daniel','dawid','eliasz','estera','gedeon','hiob','izaak','jakub',
+  'jezus-chrystus','jozef','jozue','judasz','maria-magdalena','mojzesz','ozeasz',
+  'pawel','piotr','rachab','rut','salomon','samson'
+];
+for (const slug of HERO_SLUGS) {
+  pushTarget(`${slug}/index.html`, `${BASE}/${slug}/`, 'Bohaterowie Wiary', 'page', ['bohaterowie wiary', slug.replace(/-/g, ' '), 'biblia', 'postać biblijna']);
+}
+
+// 3. International language portals & localized city news
+const LANG_HUBS = [
+  ['en/index.html', `${BASE}/en/`, 'Global CC', 'section', ['english', 'christian culture', 'global', 'radio'], 'en'],
+  ['de/index.html', `${BASE}/de/`, 'Global CC', 'section', ['deutsch', 'german', 'christian culture', 'global'], 'de'],
+  ['de/news/berlin/index.html', `${BASE}/de/news/berlin/`, 'CCN News', 'page', ['berlin', 'nachrichten', 'ccn news', 'deutsch'], 'de'],
+  ['fr/index.html', `${BASE}/fr/`, 'Global CC', 'section', ['français', 'french', 'christian culture', 'global'], 'fr'],
+  ['fr/news/bruxelles/index.html', `${BASE}/fr/news/bruxelles/`, 'CCN News', 'page', ['bruxelles', 'actualités', 'ccn news', 'français'], 'fr'],
+  ['nl/news/amsterdam/index.html', `${BASE}/nl/news/amsterdam/`, 'CCN News', 'page', ['amsterdam', 'nieuws', 'ccn news', 'nederlands'], 'nl'],
+  ['nl/news/dilbeek/index.html', `${BASE}/nl/news/dilbeek/`, 'CCN News', 'page', ['dilbeek', 'nieuws', 'ccn news', 'nederlands'], 'nl'],
+  ['no/news/oslo/index.html', `${BASE}/no/news/oslo/`, 'CCN News', 'page', ['oslo', 'nyheter', 'ccn news', 'norsk'], 'no'],
+  ['en/news/chicago/index.html', `${BASE}/en/news/chicago/`, 'CCN News', 'page', ['chicago', 'news', 'ccn news', 'english'], 'en'],
+  ['en/news/dublin/index.html', `${BASE}/en/news/dublin/`, 'CCN News', 'page', ['dublin', 'news', 'ccn news', 'english'], 'en'],
+  ['en/news/london/index.html', `${BASE}/en/news/london/`, 'CCN News', 'page', ['london', 'news', 'ccn news', 'english'], 'en'],
+  ['en/news/new-york/index.html', `${BASE}/en/news/new-york/`, 'CCN News', 'page', ['new york', 'news', 'ccn news', 'english'], 'en'],
+  ['en/news/toronto/index.html', `${BASE}/en/news/toronto/`, 'CCN News', 'page', ['toronto', 'news', 'ccn news', 'english'], 'en'],
+];
+for (const [rel, url, category, type, tags, lang] of LANG_HUBS) {
+  pushTarget(rel, url, category, type, tags, lang);
+}
+for (const code of ['ar','bn','es','hi','id','pt','ru','sw','uk','ur','zh']) {
+  pushTarget(`${code}/index.html`, `${BASE}/${code}/`, 'Global CC', 'section', ['global', 'christian culture', code, 'international'], code);
+}
+
+// 4. Dynamic discovery: /wiara-poza-scena/*/index.html
 const wpsRoot = path.join(ROOT, 'wiara-poza-scena');
 if (fs.existsSync(wpsRoot)) {
   for (const ent of fs.readdirSync(wpsRoot, { withFileTypes: true })) {
     if (!ent.isDirectory() || ent.name === 'grafiki') continue;
-    const rel = `wiara-poza-scena/${ent.name}/index.html`;
-    if (fs.existsSync(path.join(ROOT, rel))) {
-      scanTargets.push({
-        rel,
-        url: `${BASE}/wiara-poza-scena/${ent.name}/`,
-        category: 'Wiara poza sceną',
-        type: 'page',
-        tags: ['wiara poza sceną', ent.name.replace(/-/g, ' '), 'świadectwo', 'artykuł']
-      });
-    }
+    pushTarget(`wiara-poza-scena/${ent.name}/index.html`, `${BASE}/wiara-poza-scena/${ent.name}/`, 'Wiara poza sceną', 'page', ['wiara poza sceną', ent.name.replace(/-/g, ' '), 'świadectwo', 'artykuł']);
   }
 }
 
-const CITY_SLUGS = ['amsterdam','berlin','bruksela','chicago','dilbeek','dublin','londyn','nowy-jork','oslo','podkowa-lesna','toronto','zakopane',
-  'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin','bialystok','katowice','gdynia','czestochowa','radom','torun','kielce','rzeszow','olsztyn','opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola'];
+// 5. Dynamic discovery: city hubs in /news/*/index.html
+const CITY_SLUGS = [
+  'amsterdam','berlin','bruksela','chicago','dilbeek','dublin','londyn','nowy-jork','oslo','podkowa-lesna','toronto','zakopane',
+  'warszawa','krakow','lodz','wroclaw','poznan','gdansk','szczecin','bydgoszcz','lublin','bialystok','katowice','gdynia',
+  'czestochowa','radom','torun','kielce','rzeszow','olsztyn','opole','zielona-gora','gorzow-wielkopolski','ostrowiec-swietokrzyski','stalowa-wola'
+];
 for (const slug of CITY_SLUGS) {
-  const rel = `news/${slug}/index.html`;
-  if (fs.existsSync(path.join(ROOT, rel))) {
-    scanTargets.push({
-      rel,
-      url: `${BASE}/news/${slug}/`,
-      category: 'CCN News',
-      type: 'page',
-      tags: ['ccn news', 'wiadomości lokalne', slug.replace(/-/g, ' '), 'miasto']
-    });
+  pushTarget(`news/${slug}/index.html`, `${BASE}/news/${slug}/`, 'CCN News', 'page', ['ccn news', 'wiadomości lokalne', slug.replace(/-/g, ' '), 'miasto']);
+}
+
+// 5b. Dynamic discovery: country hubs in /news/panstwa/*/index.html
+const panstwaRoot = path.join(ROOT, 'news', 'panstwa');
+if (fs.existsSync(panstwaRoot)) {
+  for (const ent of fs.readdirSync(panstwaRoot, { withFileTypes: true })) {
+    if (!ent.isDirectory()) continue;
+    pushTarget(`news/panstwa/${ent.name}/index.html`, `${BASE}/news/panstwa/${ent.name}/`, 'CCN News', 'page', ['ccn news', 'państwa', ent.name.replace(/-/g, ' '), 'kraj', 'świat']);
+  }
+}
+
+// 6. Dynamic discovery: clean-URL articles in thematic portals (only <slug>/index.html to prevent duplicates!)
+const ARTICLE_DIRS = [
+  ['wiadomosci', 'CCN News'],
+  ['nauka', 'Nauka i wiara'],
+  ['prawo', 'Prawo i etyka'],
+  ['apologetyka', 'Apologetyka'],
+  ['historia', 'Historia i Biblia'],
+  ['biologia', 'Biologia i stworzenie'],
+  ['edukacja', 'Edukacja'],
+  ['misje', 'Misja & Wydarzenia'],
+  ['swiadectwa', 'Ludzie & Świadectwa'],
+  ['biblioteka', 'Biblioteka CC'],
+  ['news', 'CCN News'],
+];
+for (const [dir, category] of ARTICLE_DIRS) {
+  const dirPath = path.join(ROOT, dir);
+  if (!fs.existsSync(dirPath)) continue;
+  for (const ent of fs.readdirSync(dirPath, { withFileTypes: true })) {
+    if (!ent.isDirectory()) continue;
+    const rel = `${dir}/${ent.name}/index.html`;
+    if (!fs.existsSync(path.join(ROOT, rel))) continue;
+    pushTarget(rel, `${BASE}/${dir}/${ent.name}/`, category, 'article', [dir, category.toLowerCase(), ent.name.replace(/-/g, ' ')]);
+  }
+}
+
+// 7. Dynamic discovery: 66-book Biblia Christian Culture hubs (skip individual chapter dumps)
+const bccRoot = path.join(ROOT, 'biblia-christian-culture');
+if (fs.existsSync(bccRoot)) {
+  for (const ent of fs.readdirSync(bccRoot, { withFileTypes: true })) {
+    if (!ent.isDirectory()) continue;
+    const rel = `biblia-christian-culture/${ent.name}/index.html`;
+    if (!fs.existsSync(path.join(ROOT, rel))) continue;
+    pushTarget(rel, `${BASE}/biblia-christian-culture/${ent.name}/`, 'Biblia Christian Culture', 'bible-book', ['biblia christian culture', 'bcc', ent.name.replace(/-/g, ' '), 'księga biblijna']);
   }
 }
 
 let added = 0;
+let skippedNoindex = 0;
+let skippedRefresh = 0;
+let skippedEmpty = 0;
+const addedByCat = {};
 const addedList = [];
+
 for (const t of scanTargets) {
   if (PRIVATE_RE.test(t.rel) || PRIVATE_RE.test(t.url)) continue;
   const key = normUrl(t.url);
@@ -103,8 +280,11 @@ for (const t of scanTargets) {
   const full = path.join(ROOT, t.rel);
   if (!fs.existsSync(full)) continue;
   const html = fs.readFileSync(full, 'utf8');
-  const { title, description, noindex } = extractMeta(html);
-  if (noindex || !title) continue;
+  const { title, description, noindex, isRefresh } = extractMeta(html);
+  if (noindex) { skippedNoindex++; continue; }
+  if (isRefresh) { skippedRefresh++; continue; }
+  if (!title) { skippedEmpty++; continue; }
+
   catalog.items.push({
     title,
     category: t.category,
@@ -113,18 +293,24 @@ for (const t of scanTargets) {
     tags: Array.from(new Set(t.tags)),
     type: t.type,
     access: 'public',
-    lang: 'pl'
+    lang: t.lang
   });
   existingUrls.add(key);
   added++;
+  addedByCat[t.category] = (addedByCat[t.category] || 0) + 1;
   addedList.push(`${t.url} — ${title}`);
 }
 
+console.log(`Scan complete: added=${added}, skippedNoindex=${skippedNoindex}, skippedRefresh=${skippedRefresh}, skippedEmpty=${skippedEmpty}`);
 if (added > 0) {
+  console.log('By category:');
+  for (const [k, v] of Object.entries(addedByCat).sort((a, b) => b[1] - a[1])) {
+    console.log(`  ${k}: +${v}`);
+  }
+  console.log(`Sample (first 40 of ${addedList.length}):`);
+  for (const line of addedList.slice(0, 40)) console.log('  +', line);
   catalog.totalItems = catalog.items.length;
   catalog.updatedAt = new Date().toISOString();
-  console.log(`Added ${added} new entries:`);
-  for (const line of addedList) console.log('  +', line);
   if (!DRY) {
     fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
     execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'sync-search-index.mjs'), '--sync'], { stdio: 'inherit' });
