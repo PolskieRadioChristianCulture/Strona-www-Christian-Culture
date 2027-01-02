@@ -1107,4 +1107,28 @@ test('sync-search-index.mjs --check fails cleanly when totalItems !== items.leng
   }
 });
 
+test('cc-omni-search.js: Tablica Christian Culture and Tablica Społeczności LUMINA are indexed and rank #1', async () => {
+  const vm = await import('node:vm');
+  const context = {
+    window: { __ccSearchCatalog: catalogData, location: { pathname: '/' } },
+    document: { getElementById: () => null, querySelectorAll: () => [], readyState: 'loading', addEventListener() {} },
+    URL,
+    Date
+  };
+  vm.runInNewContext(omniSearchCode, context);
+  const { performSearch } = context.window.CCOmniSearch;
+
+  for (const q of ['tablica', 'Tablica Christian Culture', 'tablica cc', 'polskieradio.cc/tablica', '/tablica']) {
+    const r = performSearch(q);
+    assert.equal(r.isSuggestion, false, `${q} must return real results`);
+    assert.ok(r.items.length > 0, `${q} must return at least one result`);
+    assert.equal(r.items[0].url, 'https://polskieradio.cc/Tablica', `${q} must rank Tablica Christian Culture #1`);
+  }
+
+  const rLumina = performSearch('lumina tablica');
+  assert.equal(rLumina.isSuggestion, false, 'lumina tablica must return real results');
+  assert.equal(rLumina.items[0].url, 'https://polskieradio.cc/lumina-tablica', 'lumina tablica must rank Tablica Społeczności LUMINA #1');
+});
+
+
 
