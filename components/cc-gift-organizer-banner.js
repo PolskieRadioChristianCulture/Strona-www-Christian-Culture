@@ -88,7 +88,7 @@
       'opacity:0;transform:translateY(14px);transition:opacity .3s ease,transform .35s ease}' +
       '#ccGiftOrg.cc-on{opacity:1;transform:none}' +
       '#ccGiftOrg.cc-off{opacity:0;transform:translateY(10px)}' +
-      'body.cc-gift-org-open #ccShopGiftSticker{opacity:0!important;pointer-events:none!important;transition:opacity .25s ease}' +
+      'body.cc-gift-org-open #ccShopGiftSticker,body.cc-gift-org-open #ccSuppiBtn{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .25s ease}' +
       '#ccGiftOrg a.cc-gift-img{display:block;line-height:0}' +
       '#ccGiftOrg img{display:block;width:100%;height:auto;aspect-ratio:1024/438}' +
       '#ccGiftOrg .cc-gift-act{display:flex;gap:10px;align-items:center;padding:10px 12px;background:#fff}' +

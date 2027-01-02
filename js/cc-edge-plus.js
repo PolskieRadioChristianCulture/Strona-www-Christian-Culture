@@ -121,6 +121,18 @@
           --cc-floating-bottom: 24px !important;
         }
       }
+      /* Odtwarzacz radia na dole ekranu: pływające przyciski mają stać nad nim,
+         nie pod nim (kolizja przycisku „+” z odtwarzaczem na stronie głównej). */
+      body:has(#radioPlayerBar),
+      html:has(#radioPlayerBar) {
+        --cc-floating-bottom: calc(114px + env(safe-area-inset-bottom, 0px)) !important;
+      }
+      @media (max-width: 767px) {
+        body:has(#radioPlayerBar),
+        html:has(#radioPlayerBar) {
+          --cc-floating-bottom: calc(132px + env(safe-area-inset-bottom, 0px)) !important;
+        }
+      }
 
       /* Kategoryczny zakaz górnego przycisku „+” w lewym górnym rogu na WSZYSTKICH ekranach (Dyrektywa CC-EDGE-001) */
       .cc-mobile-edge-trigger:not(#ccOmniEdgeBtn),
