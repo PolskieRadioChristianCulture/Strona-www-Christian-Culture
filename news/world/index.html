@@ -74,9 +74,9 @@
   .cc-two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:start}
   .content-col{display:grid;gap:22px;min-width:0}
   .side-col{display:grid;gap:18px;min-width:0;position:sticky;top:82px}
+  .hero-media{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 32px rgba(10,11,14,.12);background:#0a0b0e}
+  .hero-media img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
   .hero-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#111318 0%,#26080d 65%,#0a0b0e 100%);color:#fff;border-radius:16px;padding:28px;border:1px solid #1f2937}
-  .hero-card::before{content:'';position:absolute;inset:0;background:url('/images/news/world/ccn-world-hero.jpg') 82% center/cover no-repeat;opacity:.28;pointer-events:none}
-  .hero-card::after{content:'';position:absolute;inset:0;background:linear-gradient(96deg,rgba(17,19,24,.96) 0%,rgba(38,8,13,.86) 58%,rgba(10,11,14,.55) 100%);pointer-events:none}
   .hero-inner{position:relative;z-index:2}
   .eyebrow{display:inline-flex;align-items:center;gap:6px;background:var(--crimson);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:14px}
   .hero-card h1{margin:0 0 12px;font:700 clamp(28px,3.6vw,42px)/1.14 'Merriweather',Georgia,serif;color:#fff}
@@ -199,6 +199,9 @@
 
     <div class="cc-two-col">
       <div class="content-col">
+        <figure class="hero-media">
+          <img src="/images/news/world/ccn-world-hero.jpg" width="1600" height="900" alt="CCN World — Events, Analysis, Commentary">
+        </figure>
         <section class="hero-card">
           <div class="hero-inner">
             <span class="eyebrow">#(NON)POLITICAL COMMENTARY • DAILY</span>
