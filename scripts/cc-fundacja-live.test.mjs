@@ -24,7 +24,7 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
         percent: 9.4,
         percentDisplay: 9,
         donationsCount: 4,
-        daysLeftText: '28 dni',
+        daysLeftText: '59 dni',
         fetchedAt: '2026-12-03T12:25:00.000Z'
       },
       {
@@ -36,7 +36,7 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
         percent: 13.3,
         percentDisplay: 13,
         donationsCount: 5,
-        daysLeftText: '28 dni',
+        daysLeftText: '59 dni',
         fetchedAt: '2026-12-03T12:25:30.000Z'
       },
       {
@@ -48,7 +48,7 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
         percent: 19.6,
         percentDisplay: 19,
         donationsCount: 7,
-        daysLeftText: '28 dni',
+        daysLeftText: '59 dni',
         fetchedAt: '2026-12-03T12:26:00.000Z'
       }
     ];
@@ -129,7 +129,7 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
     assert.equal(win.document.getElementById('fund-pct').textContent, '9%');
     assert.equal(win.document.getElementById('fund-donations').textContent, '4');
     assert.equal(win.document.getElementById('fund-remaining').textContent, '2\u00a0310 zł');
-    assert.equal(win.document.getElementById('fund-days').textContent, '28 dni');
+    assert.equal(win.document.getElementById('fund-days').textContent, '59 dni');
     assert.equal(win.document.getElementById('fund-bar-fill').style.width, '9.4%');
     assert.match(win.document.getElementById('fund-meta').textContent, /auto-odświeżanie co 60 s/i);
     assert.ok(dispatchedEvents.some((e) => e.type === 'cc-fundacja-live-data'), 'site.js musi rozgłaszać aktualizację LIVE do paska');

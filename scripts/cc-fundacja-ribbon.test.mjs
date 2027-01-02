@@ -8,6 +8,13 @@ import { applyPageStandard, FUNDACJA_RIBBON_SCRIPT } from './cc-page-standard.mj
 const ribbonJs = fs.readFileSync(new URL('../components/cc-fundacja-ribbon.js', import.meta.url), 'utf8');
 const html = '<html><body><main>CC</main></body></html>';
 
+// Stała data dla testów układu, niezależna od terminu uruchomienia CI.
+const fixtureTime = Date.parse('2027-01-15T12:00:00Z');
+class FixtureDate extends Date {
+  constructor(...args) { super(...(args.length ? args : [fixtureTime])); }
+  static now() { return fixtureTime; }
+}
+
 test('applyPageStandard injects FUNDACJA_RIBBON_SCRIPT once on public ecosystem pages', () => {
   for (const file of [
     'index.html',
@@ -41,7 +48,7 @@ test('applyPageStandard never alters frozen broadcast, OBS, embed or admin scree
 });
 
 test('cc-fundacja-ribbon.js meets expiration, orange WspieramTO CTA, 44px touch targets and safety rules', () => {
-  assert.ok(ribbonJs.includes("2026-12-31"), 'automatyczne wygasanie 31.12.2026');
+  assert.ok(ribbonJs.includes("var END_DATE = '2027-01-31';"), 'automatyczne wygasanie 31.01.2027');
   assert.ok(ribbonJs.includes('#FF7A00'), 'pomarańczowy CTA #FF7A00');
   assert.ok(ribbonJs.includes('wspieramTO'), 'etykieta wspieramTO');
   assert.ok(ribbonJs.includes('/fundacja/#prezent'), 'docelowy link /fundacja/#prezent');
@@ -70,6 +77,7 @@ test('cc-fundacja-ribbon.js renders as fixed overlay without spacer or grid hija
         return win.getComputedStyle(el);
       },
       Intl,
+      Date: FixtureDate,
       fetch: async () => ({ ok: false }),
       ResizeObserver: undefined,
       console,
@@ -107,6 +115,7 @@ test('ribbon support button on the foundation page opens its Patronite campaign'
         return win.getComputedStyle(el);
       },
       Intl,
+      Date: FixtureDate,
       fetch: async () => ({ ok: false }),
       ResizeObserver: undefined,
       console,
@@ -138,6 +147,7 @@ test('cc-fundacja-ribbon.js places ribbon directly after sticky .lumina-nav with
         return win.getComputedStyle(el);
       },
       Intl,
+      Date: FixtureDate,
       fetch: async () => ({ ok: false }),
       ResizeObserver: undefined,
       console,
