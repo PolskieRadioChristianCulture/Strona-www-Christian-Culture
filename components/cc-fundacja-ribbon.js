@@ -71,7 +71,7 @@
   }
 
   function findTopBars() {
-    var candidates = document.querySelectorAll('header, #mainHeader, .site-header, .ak-header, .cin-header, .topbar, .navbar, .lumina-nav');
+    var candidates = document.querySelectorAll('header, #mainHeader, .site-header, .ak-header, .cin-header, .topbar, .navbar, .lumina-nav, .cc-omni-top, .cc-omni-topnav');
     var fixedBottom = 0;
     var stickyHeader = null;
     var staticHeader = null;
@@ -177,6 +177,7 @@
       document.body.appendChild(bar);
     }
 
+    var bodyPadApplied = 0;
     function syncPosition() {
       if (!document.body.contains(bar)) return;
       if (bar.classList.contains('is-fixed')) {
@@ -186,11 +187,31 @@
           var b = findTopBars();
           bar.style.top = b.fixedBottom + 'px';
         }
-        if (spacer) spacer.style.height = bar.offsetHeight + 'px';
+        if (spacer) {
+          spacer.style.height = bar.offsetHeight + 'px';
+        } else if (getComputedStyle(document.body).overflowY !== 'hidden') {
+          // Bez miejsca na odstęp (układ flex/grid albo pasek kotwiczony do nagłówka)
+          // treść strony wchodziła pod pasek i zasłaniała przyciski — dokładamy
+          // dokładnie wysokość paska jako padding strony, zdejmowany po zamknięciu.
+          var need = bar.offsetHeight - bodyPadApplied;
+          if (need !== 0) {
+            var cur = parseFloat(getComputedStyle(document.body).paddingTop) || 0;
+            document.body.style.paddingTop = Math.max(0, cur + need) + 'px';
+            bodyPadApplied = bar.offsetHeight;
+          }
+        }
       }
     }
     syncPosition();
     window.addEventListener('resize', syncPosition, { passive: true });
+    // Nagłówek przyklejony zmienia położenie przy przewijaniu — pasek ma za nim podążać,
+    // inaczej po przewinięciu zasłania przyciski nagłówka (np. /news).
+    var scrollTick = false;
+    window.addEventListener('scroll', function () {
+      if (scrollTick) return;
+      scrollTick = true;
+      requestAnimationFrame(function () { scrollTick = false; syncPosition(); });
+    }, { passive: true });
     if (typeof ResizeObserver === 'function') {
       try {
         var ro = new ResizeObserver(syncPosition);
@@ -212,6 +233,11 @@
     if (closeBtn) {
       closeBtn.addEventListener('click', function () {
         try { sessionStorage.setItem(CLOSE_KEY, '1'); } catch (e) {}
+        if (bodyPadApplied) {
+          var curPad = parseFloat(getComputedStyle(document.body).paddingTop) || 0;
+          document.body.style.paddingTop = Math.max(0, curPad - bodyPadApplied) + 'px';
+          bodyPadApplied = 0;
+        }
         bar.remove();
         if (spacer) spacer.remove();
         if (slot) slot.hidden = true;

@@ -58,8 +58,12 @@ function pageProbe(opts) {
     return el.tagName.toLowerCase() + (cls ? '.' + cls : '') + (label ? `[„${label.replace(/\s+/g, ' ')}”]` : '');
   };
   const visible = (el) => {
-    const cs = getComputedStyle(el);
-    if (cs.visibility === 'hidden' || cs.display === 'none' || Number(cs.opacity) < 0.1) return false;
+    // Ukryty przodek (np. zamknięte okno modalne opacity:0, schowana naklejka)
+    // ukrywa też element — inaczej skaner zgłasza fałszywe kolizje niewidocznych przycisków.
+    for (let n = el; n && n !== document.documentElement; n = n.parentElement) {
+      const cs = getComputedStyle(n);
+      if (cs.visibility === 'hidden' || cs.display === 'none' || Number(cs.opacity) < 0.1) return false;
+    }
     const r = el.getBoundingClientRect();
     return r.width >= 8 && r.height >= 8 && r.bottom > 0 && r.right > 0 && r.top < vh && r.left < vw;
   };
@@ -158,7 +162,11 @@ async function settle(page, ms) {
 async function scanPage(browser, vp, p) {
   const url = BASE + p;
   const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, locale: 'pl-PL',
-    userAgent: vp.isMobile ? 'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36 CCSkaner/1.0' : undefined });
+    // Komputer też z prawdziwym UA Chrome: domyślny HeadlessChrome dostawał 403
+    // od ochrony botowej i skaner raportował 19 działających stron jako niedziałające.
+    userAgent: vp.isMobile
+      ? 'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36 CCSkaner/1.0'
+      : 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 CCSkaner/1.0' });
   // Tylko odczyt: blokujemy wysyłki POST/PUT/DELETE do tej samej domeny (formularze, liczniki).
   const origin = new URL(BASE).origin;
   await ctx.route('**/*', (route) => {
