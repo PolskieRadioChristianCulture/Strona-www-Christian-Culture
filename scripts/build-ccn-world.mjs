@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Generator dwóch dedykowanych stron 2027 FULL PREMIUM:
- *   - news/swiat/index.html  (PL, alias /news/świat → 301 w _worker.js)
- *   - news/world/index.html  (EN)
+ * Generator dwóch dedykowanych stron w domyślnym BIAŁYM stylu /news (zgodnych z /news/panstwa/):
+ *   - news/swiat/index.html  (PL, alias /news/świat → 301 w _worker.js; kompatybilna z 25 polskimi miastami)
+ *   - news/world/index.html  (EN; kompatybilna z /news/panstwa/ i 10 miastami poza Polską)
  * Jedno źródło prawdy: data/ccn-world-commentaries.json
  * Zero fikcyjnych danych • Biblia Christian Culture (BCC) • Pomarańcz CTA #FF7A00
  */
@@ -20,6 +20,47 @@ const entries = Array.isArray(data.entries) ? data.entries : [];
 if (!entries.length) throw new Error('data/ccn-world-commentaries.json contains no entries');
 
 const latest = entries[0];
+
+const POLISH_CITIES = [
+  ['Warszawa', '/news/warszawa/'],
+  ['Kraków', '/news/krakow/'],
+  ['Łódź', '/news/lodz/'],
+  ['Wrocław', '/news/wroclaw/'],
+  ['Poznań', '/news/poznan/'],
+  ['Gdańsk', '/news/gdansk/'],
+  ['Szczecin', '/news/szczecin/'],
+  ['Bydgoszcz', '/news/bydgoszcz/'],
+  ['Lublin', '/news/lublin/'],
+  ['Białystok', '/news/bialystok/'],
+  ['Katowice', '/news/katowice/'],
+  ['Gdynia', '/news/gdynia/'],
+  ['Częstochowa', '/news/czestochowa/'],
+  ['Radom', '/news/radom/'],
+  ['Toruń', '/news/torun/'],
+  ['Kielce', '/news/kielce/'],
+  ['Rzeszów', '/news/rzeszow/'],
+  ['Olsztyn', '/news/olsztyn/'],
+  ['Opole', '/news/opole/'],
+  ['Zielona Góra', '/news/zielona-gora/'],
+  ['Gorzów Wlkp.', '/news/gorzow-wielkopolski/'],
+  ['Ostrowiec Świętokrzyski', '/news/ostrowiec-swietokrzyski/'],
+  ['Stalowa Wola', '/news/stalowa-wola/'],
+  ['Podkowa Leśna', '/news/podkowa-lesna/'],
+  ['Zakopane', '/news/zakopane/']
+];
+
+const INTERNATIONAL_CITIES = [
+  ['London', 'UK • EN', '/en/news/london/'],
+  ['New York', 'USA • EN', '/en/news/new-york/'],
+  ['Chicago', 'USA • EN', '/en/news/chicago/'],
+  ['Dublin', 'Ireland • EN', '/en/news/dublin/'],
+  ['Toronto', 'Canada • EN', '/en/news/toronto/'],
+  ['Berlin', 'Germany • DE', '/de/news/berlin/'],
+  ['Brussels', 'Belgium • FR', '/fr/news/bruxelles/'],
+  ['Amsterdam', 'Netherlands • NL', '/nl/news/amsterdam/'],
+  ['Dilbeek', 'Belgium • NL', '/nl/news/dilbeek/'],
+  ['Oslo', 'Norway • NO', '/no/news/oslo/']
+];
 
 const esc = (s) => String(s || '')
   .replace(/&/g, '&amp;')
@@ -50,8 +91,8 @@ function buildPage(lang) {
     ? 'CCN Świat — Chrześcijańskie, biblijne komentarze do wydarzeń na świecie | Christian Culture'
     : 'CCN World — Christ-Centered Biblical Commentary on Global Events | Christian Culture';
   const pageDesc = isPl
-    ? 'Codzienne, chrystocentryczne, biblijne komentarze ponad podziałami politycznymi. Wydarzenia, analizy i nadzieja w Słowie Bożym (Biblia Christian Culture).'
-    : 'Daily Christ-centered, non-partisan biblical commentary on current world events. Verified facts, Gospel wisdom, and peace rooted in Scripture.';
+    ? 'Codzienne, chrystocentryczne, biblijne komentarze ponad podziałami politycznymi. Kompatybilne z CCN News, polskimi miastami i katalogiem państw.'
+    : 'Daily Christ-centered, non-partisan biblical commentary on world events, connected with global countries and international city editions outside Poland.';
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -92,37 +133,37 @@ function buildPage(lang) {
         `#KOMENTARZ (NIE)POLITYCZNY · ${esc(formatDate(latest.date, 'pl'))}`,
         esc(loc.title),
         `Słowo Boże: ${esc(loc.scripture.ref)} (BCC)`,
-        'Radio Christian Culture 24/7 — bez reklam i bez opłat',
-        'Codzienna analiza świata przez pryzmat Ewangelii Jezusa Chrystusa'
+        '25 polskich miast w sieci lokalnej CCN News',
+        'Radio Christian Culture 24/7 — bez reklam i bez opłat'
       ]
     : [
         `#(NON)POLITICAL COMMENTARY · ${esc(formatDate(latest.date, 'en'))}`,
         esc(loc.title),
         `Scripture Anchor: ${esc(loc.scripture.ref)}`,
-        'Christian Culture Radio 24/7 — free and ad-free',
-        'Daily global events examined through the Gospel of Jesus Christ'
+        '210+ countries & 10 international city editions outside Poland',
+        'Christian Culture Radio 24/7 — free and ad-free'
       ];
 
-  const tickerHtml = tickerItems.map((t, idx) =>
+  const tickerHtml = tickerItems.map((t) =>
     `<a href="#komentarz-dzisiaj" class="ticker-item">${t}<span class="ticker-dot" aria-hidden="true">•</span></a>`
   ).join('');
 
   const featuredSlides = isPl
     ? [
-        { k: 'Biblia Christian Culture', t: 'Czytaj Słowo Boże za darmo i bez reklam — 66 ksiąg', u: '/biblia-christian-culture/', cta: 'Otwórz Biblię' },
-        { k: 'Radio CC 24/7', t: 'Słuchaj Polskiego Radia Christian Culture na żywo', u: '/', cta: 'Słuchaj teraz' },
-        { k: 'Wspieram to', t: 'Pomóż nam nieść Ewangelię każdego dnia do całego świata', u: '/wspieraj', cta: 'Wspieraj misję' },
+        { k: 'Biblia Christian Culture', t: 'Czytaj Słowo Boże bezpłatnie — 66 ksiąg i 1 189 rozdziałów', u: '/biblia-christian-culture/', cta: 'Otwórz Biblię' },
+        { k: 'CCN News Państwa', t: 'Katalog 210+ krajów świata w sieci Christian Culture', u: '/news/panstwa/', cta: 'Zobacz państwa' },
+        { k: 'Wspieram to', t: 'Pomóż utrzymać niezależne, bezpłatne radio i komentarze', u: '/wspieraj', cta: 'Wspieram to' },
         { k: 'Akademia Biblijna', t: 'Codzienne bezpłatne lekcje „Z Biblią za Pan Brat”', u: '/akademia/', cta: 'Ucz się codziennie' }
       ]
     : [
         { k: 'Christian Culture Bible', t: 'Read Scripture free and ad-free across 66 books', u: '/biblia-christian-culture/', cta: 'Read Scripture' },
-        { k: 'CC Global Radio', t: 'Listen to Christian Culture Global 24/7 live stream', u: '/en/', cta: 'Listen live' },
-        { k: 'Support Mission', t: 'Help keep daily biblical commentary free for everyone', u: '/fundacja/en/', cta: 'Support mission' },
-        { k: 'Global News', t: 'Explore Christian Culture country & city hubs', u: '/news/panstwa/', cta: 'Explore hubs' }
+        { k: 'Global Countries', t: 'Browse 210+ countries in the CCN News directory', u: '/news/panstwa/', cta: 'Browse countries' },
+        { k: 'Support Mission', t: 'Help keep daily biblical commentary free worldwide', u: '/fundacja/en/', cta: 'Support mission' },
+        { k: 'Global Radio 24/7', t: 'Listen live on Christian Culture Global', u: '/en/', cta: 'Listen live' }
       ];
 
   const sectionsHtml = loc.sections.map((s) => `
-    <div class="article-section reveal">
+    <div class="article-section">
       <h3>${esc(s.heading)}</h3>
       <p>${esc(s.body)}</p>
     </div>
@@ -137,16 +178,52 @@ function buildPage(lang) {
   `).join('');
 
   const sourcesHtml = (latest.sources || []).map((src) =>
-    `<a class="pill-btn source-btn" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.label)} ↗</a>`
+    `<a class="pill-btn" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.label)} ↗</a>`
   ).join('');
+
+  const networkSectionHtml = isPl
+    ? `
+      <section class="card" id="polska-i-miasta">
+        <h2>Polska i miasta w sieci CCN News</h2>
+        <p class="section-sub">Wydania krajowe i lokalne zintegrowane z <strong>CCN Świat</strong>. Wybierz swoje miasto w Polsce lub przejdź do głównego wydania <a class="inline-link" href="/news/">CCN News</a> albo katalogu <a class="inline-link" href="/news/panstwa/">Państwa świata</a>.</p>
+        <div class="city-grid">
+          ${POLISH_CITIES.map(([name, href]) => `<a class="city-pill" href="${href}">${esc(name)}</a>`).join('')}
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+          <a class="pill-btn pill-btn-orange" href="/news/">Główne wydanie CCN News →</a>
+          <a class="pill-btn" href="/news/panstwa/">Katalog 210+ państw →</a>
+          <a class="pill-btn" href="/news/world/">CCN World (EN) →</a>
+        </div>
+      </section>
+    `
+    : `
+      <section class="card" id="countries-and-cities">
+        <h2>Countries &amp; International Cities (Outside Poland)</h2>
+        <p class="section-sub">Connected directly with the global <a class="inline-link" href="/news/panstwa/">Countries Directory (210+ nations)</a> and international city editions outside Poland.</p>
+        <div class="intl-grid">
+          ${INTERNATIONAL_CITIES.map(([city, meta, href]) => `
+            <a class="country-card" href="${href}">
+              <div class="country-top"><span class="badge-live">LIVE</span><span class="rank-pill">${esc(meta)}</span></div>
+              <h3>${esc(city)}</h3>
+              <span class="country-meta">Local international edition →</span>
+            </a>
+          `).join('')}
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+          <a class="pill-btn pill-btn-orange" href="/news/panstwa/">Open 210+ Countries Directory →</a>
+          <a class="pill-btn" href="/en/">Christian Culture Global (EN) →</a>
+          <a class="pill-btn" href="/news/swiat/">CCN Świat (PL) →</a>
+        </div>
+      </section>
+    `;
 
   const archiveCardsHtml = entries.map((item) => {
     const c = item[lang];
     return `
-      <article class="archive-card reveal" data-region="${esc(item.region)}" data-search="${esc((c.title + ' ' + c.summary + ' ' + (c.tags || []).join(' ')).toLowerCase())}">
+      <article class="archive-card" data-region="${esc(item.region)}" data-search="${esc((c.title + ' ' + c.summary + ' ' + (c.tags || []).join(' ')).toLowerCase())}">
         <div class="archive-top">
           <span class="badge-date">${esc(formatDate(item.date, lang))}</span>
-          <span class="badge-edition">${isPl ? 'Wydanie' : 'Edition'} #${item.edition || 1}</span>
+          <span class="rank-pill">${isPl ? 'Wydanie' : 'Edition'} #${item.edition || 1}</span>
         </div>
         <h3>${esc(c.title)}</h3>
         <p>${esc(c.summary)}</p>
@@ -171,7 +248,7 @@ function buildPage(lang) {
 <link rel="alternate" hreflang="pl" href="https://polskieradio.cc/news/swiat/">
 <link rel="alternate" hreflang="en" href="https://polskieradio.cc/news/world/">
 <link rel="alternate" hreflang="x-default" href="https://polskieradio.cc/news/swiat/">
-<link rel="preload" as="image" href="${heroImg}">
+<link rel="preload" as="image" href="${bannerImg}">
 <meta property="og:site_name" content="Christian Culture — polskieradio.cc">
 <meta property="og:locale" content="${isPl ? 'pl_PL' : 'en_US'}">
 <meta property="og:type" content="website">
@@ -183,152 +260,145 @@ function buildPage(lang) {
 <meta name="twitter:title" content="${esc(pageTitle)}">
 <meta name="twitter:description" content="${esc(pageDesc)}">
 <meta name="twitter:image" content="${ogImg}">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#ffffff">
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y4EFTVBPE3');</script>
 <style>
-  :root{--bg:#050505;--surface:#111111;--surface-2:#161616;--line:rgba(255,255,255,.11);--ink:#f5f5f5;--muted:#b7b5ad;--orange:#FF7A00;--orange-hover:#FF8C33;--orange-deep:#E66A00;--gold:#C4A35A;--crimson:#b91c1c;--radius:18px;--ease:cubic-bezier(.2,.7,.2,1)}
+  :root{--bg:#ffffff;--surface:#f8f9fa;--line:#e5e7eb;--ink:#111318;--muted:#525866;--crimson:#b91c1c;--crimson-deep:#1a0508;--orange:#FF7A00;--orange-hover:#FF8C33;--orange-deep:#E66A00;--gold:#C4A35A;--black:#0a0b0e}
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth;background:var(--bg);color:var(--ink)}
-  body{margin:0;padding:0 0 calc(28px + env(safe-area-inset-bottom));max-width:100%;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.65 'Inter',system-ui,-apple-system,Segoe UI,sans-serif}
+  html,body{margin:0;padding:0;max-width:100%;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.65 'Inter',system-ui,-apple-system,sans-serif}
   a{color:inherit;text-decoration:none}
   a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
   .skip-link{position:absolute;left:-9999px;top:0;background:var(--orange);color:#fff;padding:12px 18px;font-weight:800;z-index:99}
   .skip-link:focus{left:12px;top:12px;border-radius:10px}
-  .wrap{width:100%;max-width:1240px;margin:0 auto;padding-inline:16px}
-  .eco-bar{background:#000;border-bottom:1px solid var(--line);font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#cfcdc4}
-  .eco-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:40px;overflow-x:auto;scrollbar-width:none}
+  .wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:16px}
+  .eco-bar{background:var(--black);color:#d1d5db;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.08)}
+  .eco-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:38px;overflow-x:auto;scrollbar-width:none}
   .eco-inner::-webkit-scrollbar{display:none}
   .eco-links{display:flex;align-items:center;gap:16px;white-space:nowrap}
-  .eco-links a{padding:11px 0;min-height:44px;display:inline-flex;align-items:center;color:#cfcdc4;transition:color .2s}
+  .eco-links a{padding:10px 0;min-height:40px;display:inline-flex;align-items:center;color:#d1d5db}
   .eco-links a:hover{color:#fff}
-  .eco-links a.is-active{color:var(--orange);border-bottom:2px solid var(--orange)}
-  header.site-head{position:sticky;top:0;z-index:40;background:rgba(5,5,5,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:68px;padding:8px 0}
-  .brand-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;min-width:0}
-  .brand-logo{width:36px;height:36px;border-radius:10px;flex-shrink:0}
-  .brand-text{display:flex;flex-direction:column;line-height:1.05;min-width:0}
-  .brand-text strong{font-size:15px;font-weight:800;letter-spacing:.04em;color:#fff;white-space:nowrap}
-  .brand-text small{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-top:2px;white-space:nowrap}
-  .header-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
-  .pill-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font-size:14px;font-weight:700;cursor:pointer;transition:transform .24s cubic-bezier(.34,1.56,.64,1),background .2s,border-color .2s;white-space:nowrap}
-  .pill-btn:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.09);transform:translateY(-1px)}
-  .pill-btn-orange{background:var(--orange);border-color:var(--orange);color:#fff}
+  .eco-links a.is-active{color:#ef4444;border-bottom:2px solid #ef4444}
+  header.site-head{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;padding:8px 0;flex-wrap:wrap}
+  .ccn-brand{display:inline-flex;align-items:center;gap:10px;min-height:44px}
+  .ccn-blocks{display:inline-flex;gap:3px}
+  .ccn-blocks span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:#0f1115;color:#fff;font-weight:900;font-size:15px}
+  .ccn-blocks span:last-child{background:var(--crimson)}
+  .ccn-word{display:flex;flex-direction:column;line-height:1}
+  .ccn-word strong{color:var(--crimson);font-size:17px;font-weight:800;letter-spacing:.04em}
+  .ccn-word small{color:var(--muted);font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:2px}
+  .header-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .pill-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:13px;font-weight:700;cursor:pointer;transition:border-color .18s,background .18s,transform .18s;white-space:nowrap}
+  .pill-btn:hover{border-color:#9ca3af;background:#f9fafb}
+  .pill-btn-orange{background:var(--orange);color:#fff;border-color:var(--orange)}
   .pill-btn-orange:hover{background:var(--orange-hover);border-color:var(--orange-hover)}
   .pill-btn-orange:active{background:var(--orange-deep)}
-  .support-btn{padding:0 16px}
-  .support-btn svg{width:17px;height:17px;flex-shrink:0}
+  .support-btn svg{width:16px;height:16px;flex-shrink:0}
   @media(max-width:440px){.support-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.support-btn{padding:0 12px;min-width:44px}}
-  .ticker{background:#0c0c0c;border-bottom:1px solid var(--line);overflow:hidden}
-  .ticker-inner{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 0}
-  .ticker-badge{background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:4px;white-space:nowrap;flex-shrink:0}
-  .ticker-viewport{flex:1 1 auto;min-width:0;overflow:hidden}
-  .ticker-track{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform;animation:ccWorldTicker 64s linear infinite}
+  .ticker{background:#0b0c10;color:#fff;border-bottom:1px solid #1f2937}
+  .ticker-inner{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 0;font-size:13px;overflow:hidden}
+  .ticker-badge{background:var(--crimson);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:3px;white-space:nowrap;flex-shrink:0}
+  .ticker-viewport{position:relative;flex:1 1 auto;min-width:0;overflow:hidden}
+  .ticker-track{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform;animation:ccTickerLoop 46s linear infinite}
   .ticker-viewport:hover .ticker-track{animation-play-state:paused}
-  .ticker-item{font-size:13px;font-weight:600;color:#eceae2;padding-right:8px}
-  .ticker-dot{color:var(--gold);margin:0 16px}
-  @keyframes ccWorldTicker{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
-  .hero{position:relative;min-height:clamp(540px,82vh,820px);display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:76% center;pointer-events:none;transform:scale(1.03);animation:ccKenBurns 26s ease-in-out infinite alternate;opacity:.9}
-  @keyframes ccKenBurns{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.08) translate3d(-1%,-1%,0)}}
-  .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(96deg,rgba(5,5,5,.99) 0%,rgba(5,5,5,.96) 44%,rgba(5,5,5,.52) 66%,rgba(5,5,5,.28) 100%),linear-gradient(0deg,rgba(5,5,5,.96) 0%,transparent 36%);pointer-events:none}
-  .hero-content{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:28px;align-items:center;padding:56px 0}
-  .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,122,0,.16);border:1px solid rgba(255,122,0,.45);color:#ffd2a8;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:18px}
-  .hero h1{margin:0 0 18px;font:800 clamp(44px,7.2vw,96px)/1.02 'Cormorant Garamond',Georgia,serif;letter-spacing:-.02em;color:#fff}
-  .shimmer-word{background:linear-gradient(110deg,#f5f5f5 0%,#C4A35A 35%,#FF8C33 55%,#f5f5f5 80%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:ccShimmer 7s ease-in-out infinite}
-  @keyframes ccShimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-  .hero-lead{max-width:60ch;color:#dedcd3;font-size:clamp(16px,1.5vw,19px);margin:0 0 26px}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
-  .hero-cta{min-height:54px;padding:0 26px;font-size:15px}
-  .hero-live-card{background:rgba(16,16,16,.76);backdrop-filter:blur(16px);border:1px solid rgba(196,163,90,.35);border-radius:20px;padding:24px;display:grid;gap:14px;box-shadow:0 22px 54px rgba(0,0,0,.55)}
-  .live-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
-  .live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-right:6px;animation:ccPulse 2.4s ease-in-out infinite}
-  @keyframes ccPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.85)}}
-  .hero-live-card h2{margin:0;font:700 22px/1.28 'Cormorant Garamond',Georgia,serif;color:#fff}
-  .hero-live-card p{margin:0;color:var(--muted);font-size:14px}
-  .banner-strip{background:#fff;border-bottom:1px solid var(--line);padding:12px 0}
-  .banner-strip img{display:block;width:100%;max-width:1180px;height:auto;margin:0 auto}
-  .section{padding:clamp(56px,7vw,92px) 0}
-  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
-  .section-head h2{margin:0;font:800 clamp(30px,4.2vw,52px)/1.08 'Cormorant Garamond',Georgia,serif;color:#fff}
-  .section-head p{margin:8px 0 0;color:var(--muted);max-width:60ch}
-  .two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,350px);gap:28px;align-items:start}
-  .article-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3.2vw,40px);display:grid;gap:24px}
-  .article-meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-  .badge-date{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(255,122,0,.18);border:1px solid rgba(255,122,0,.45);padding:5px 12px;border-radius:999px}
-  .badge-edition{font-size:12px;font-weight:700;color:var(--gold);background:rgba(196,163,90,.12);border:1px solid rgba(196,163,90,.35);padding:5px 12px;border-radius:999px}
-  .article-card h2{margin:0;font:800 clamp(26px,3.2vw,40px)/1.18 'Cormorant Garamond',Georgia,serif;color:#fff}
-  .article-subtitle{margin:0;color:#dedcd3;font-size:18px}
-  .article-section h3{margin:0 0 8px;font-size:20px;color:#fff}
-  .article-section p{margin:0;color:#d6d4cc;max-width:68ch}
-  .scripture-box{background:linear-gradient(145deg,#18140e 0%,#0f0f0f 100%);border:1px solid rgba(196,163,90,.42);border-left:4px solid var(--orange);border-radius:16px;padding:22px;display:grid;gap:12px}
-  .scripture-box blockquote{margin:0;font:italic clamp(18px,2vw,22px)/1.5 'Cormorant Garamond',Georgia,serif;color:#fff}
-  .scripture-box cite{font-style:normal;font-size:13px;font-weight:700;color:var(--gold)}
-  .refs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-  .ref-card{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
-  .ref-card:hover{border-color:var(--gold);transform:translateY(-2px)}
-  .ref-card strong{color:var(--gold);font-size:14px}
-  .ref-card p{margin:0;color:#dedcd3;font-size:14px;flex:1}
+  .ticker-item{color:#f3f4f6;white-space:nowrap;padding-right:10px}
+  .ticker-dot{color:var(--gold);margin:0 14px}
+  @keyframes ccTickerLoop{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
+  main{padding:18px 0 56px;background:var(--bg)}
+  .banner-strip{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:20px;overflow:hidden}
+  .banner-strip img{display:block;width:100%;height:auto;border-radius:8px}
+  .cc-two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:24px;align-items:start}
+  .content-col{display:grid;gap:22px;min-width:0}
+  .side-col{display:grid;gap:18px;min-width:0;position:sticky;top:82px}
+  .hero-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#111318 0%,#26080d 65%,#0a0b0e 100%);color:#fff;border-radius:16px;padding:28px;border:1px solid #1f2937}
+  .hero-card::before{content:'';position:absolute;inset:0;background:url('${heroImg}') 82% center/cover no-repeat;opacity:.28;pointer-events:none}
+  .hero-card::after{content:'';position:absolute;inset:0;background:linear-gradient(96deg,rgba(17,19,24,.96) 0%,rgba(38,8,13,.86) 58%,rgba(10,11,14,.55) 100%);pointer-events:none}
+  .hero-inner{position:relative;z-index:2}
+  .eyebrow{display:inline-flex;align-items:center;gap:6px;background:var(--crimson);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+  .hero-card h1{margin:0 0 12px;font:700 clamp(28px,3.6vw,42px)/1.14 'Merriweather',Georgia,serif;color:#fff}
+  .hero-card p{margin:0 0 18px;color:#e5e7eb;font-size:16px;max-width:62ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .stat-box{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:14px}
+  .stat-box strong{display:block;font-size:20px;color:var(--ink)}
+  .stat-box span{font-size:12px;color:var(--muted);font-weight:600}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card h2{margin:0 0 12px;font:700 22px/1.25 'Merriweather',Georgia,serif;color:var(--ink)}
+  .section-sub{margin:0 0 14px;color:var(--muted);font-size:15px}
+  .inline-link{color:var(--crimson);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .article-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .badge-date{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--crimson);padding:4px 10px;border-radius:999px}
+  .rank-pill{font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;background:#f1f5f9;color:#334155}
+  .badge-live{font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;background:#fef2f2;color:var(--crimson)}
+  .article-subtitle{margin:0 0 14px;font-size:17px;color:#334155;font-weight:500}
+  .article-section{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+  .article-section h3{margin:0 0 8px;font-size:18px;color:var(--ink)}
+  .article-section p{margin:0;color:#27272a}
+  .scripture-box{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:14px;padding:20px;display:grid;gap:10px}
+  .scripture-box blockquote{margin:0;font:italic 19px/1.55 'Lora',Georgia,serif;color:var(--ink)}
+  .scripture-box cite{font-style:normal;font-size:13px;font-weight:700;color:var(--crimson)}
+  .refs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+  .ref-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:8px;transition:border-color .18s,box-shadow .18s}
+  .ref-card:hover{border-color:var(--gold);box-shadow:0 6px 18px rgba(10,11,14,.07)}
+  .ref-card strong{color:var(--crimson);font-size:13px}
+  .ref-card p{margin:0;color:#334155;font-size:14px;flex:1}
   .ref-link{font-size:13px;font-weight:700;color:var(--orange)}
-  .prayer-box{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:16px;padding:22px}
-  .prayer-box h3{margin:0 0 8px;color:var(--gold);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
-  .prayer-box p{margin:0;font-style:italic;color:#eae8e0}
-  .sources-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-  .source-btn{font-size:13px}
-  .side-col{display:grid;gap:18px;position:sticky;top:86px}
-  .side-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:14px}
-  .side-card h3{margin:0;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+  .prayer-box{margin-top:18px;background:#fffaf5;border:1px solid #fed7aa;border-radius:14px;padding:18px}
+  .prayer-box h3{margin:0 0 6px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep)}
+  .prayer-box p{margin:0;font-style:italic;color:#1f2937}
+  .sources-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .city-grid{display:flex;flex-wrap:wrap;gap:8px}
+  .city-pill{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:13px;font-weight:700;transition:border-color .18s,background .18s}
+  .city-pill:hover{border-color:var(--crimson);background:#fef2f2;color:var(--crimson)}
+  .intl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+  .country-card{display:flex;flex-direction:column;gap:6px;padding:14px;border:1px solid var(--line);border-left:4px solid var(--crimson);border-radius:12px;background:#fff;transition:border-color .18s,box-shadow .18s}
+  .country-card:hover{border-color:var(--gold);box-shadow:0 8px 20px rgba(10,11,14,.08)}
+  .country-top{display:flex;justify-content:space-between;align-items:center;gap:6px}
+  .country-card h3{margin:2px 0;font-size:16px;color:var(--ink)}
+  .country-meta{font-size:12px;color:var(--muted)}
+  .search-input{width:100%;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid #cbd5e1;font-size:16px;font-family:inherit;background:#fff;color:var(--ink)}
+  .search-input:focus{outline:2px solid var(--orange);border-color:var(--orange)}
+  .archive-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:14px}
+  .archive-card{display:flex;flex-direction:column;gap:10px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+  .archive-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .archive-card h3{margin:0;font:700 18px/1.3 'Merriweather',Georgia,serif;color:var(--ink)}
+  .archive-card p{margin:0;color:var(--muted);font-size:14px;flex:1}
+  .archive-tags{display:flex;flex-wrap:wrap;gap:6px}
+  .archive-tags span{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:#e5e7eb;color:#374151}
+  .archive-foot{display:flex;flex-wrap:wrap;gap:8px}
+  .verse-panel{background:linear-gradient(160deg,#3b0a12 0%,var(--crimson-deep) 100%);color:#fff;border-radius:16px;padding:22px;border:1px solid rgba(185,28,28,.45);display:grid;gap:10px}
+  .verse-panel blockquote{margin:0;font:italic 17px/1.55 'Lora',Georgia,serif}
+  .side-card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:16px;padding:20px;display:grid;gap:12px}
+  .side-card h3{margin:0;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--crimson)}
   .promo-slide{display:none;gap:10px}
   .promo-slide.is-active{display:grid}
-  .promo-slide strong{font-size:18px;color:#fff}
+  .promo-slide strong{font-size:16px;color:var(--ink)}
   .promo-slide p{margin:0;color:var(--muted);font-size:14px}
   .promo-dots{display:flex;gap:8px;align-items:center}
   .promo-dot{width:24px;height:24px;padding:0;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
-  .promo-dot::before{content:'';width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.28);transition:background .2s,transform .2s}
+  .promo-dot::before{content:'';width:8px;height:8px;border-radius:50%;background:#cbd5e1}
   .promo-dot.is-active::before{background:var(--orange);transform:scale(1.25)}
-  .stats-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-  .stat-tile{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:16px;padding:18px}
-  .stat-tile strong{display:block;font-size:clamp(26px,3vw,36px);color:#fff;font-weight:800}
-  .stat-tile span{font-size:13px;color:var(--muted)}
-  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
-  .search-input{flex:1 1 260px;min-height:48px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:#fff;font-size:15px}
-  .archive-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-  .archive-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:transform .24s var(--ease),border-color .24s}
-  .archive-card:hover{transform:translateY(-3px);border-color:rgba(196,163,90,.5)}
-  .archive-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-  .archive-card h3{margin:0;font:700 22px/1.24 'Cormorant Garamond',Georgia,serif;color:#fff}
-  .archive-card p{margin:0;color:var(--muted);font-size:14px;flex:1}
-  .archive-tags{display:flex;flex-wrap:wrap;gap:6px}
-  .archive-tags span{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.06);color:#d6d4cc}
-  .archive-foot{display:flex;flex-wrap:wrap;gap:8px}
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-  .reveal.is-ready{opacity:1!important;transform:none!important}
-  footer.site-foot{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px}
-  .foot-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  footer.site-foot{background:var(--black);color:#d1d5db;padding:26px 0;font-size:13px;margin-top:40px}
+  .foot-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
   @media(max-width:960px){
-    .hero-content,.two-col{grid-template-columns:1fr}
+    .cc-two-col{grid-template-columns:1fr}
     .side-col{position:static}
-    .refs-grid,.stats-row{grid-template-columns:1fr}
+    .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .refs-grid{grid-template-columns:1fr}
   }
-  @media(max-width:420px){
-    .hero-actions .pill-btn{width:100%}
-  }
-  @media(prefers-reduced-motion:reduce){
-    .hero-bg{animation-duration:48s}
-    .ticker-track{animation-duration:110s}
-    .shimmer-word{animation-duration:14s}
-  }
+  @media(prefers-reduced-motion:reduce){.ticker-track{animation-duration:96s}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">${isPl ? 'Przejdź do treści' : 'Skip to content'}</a>
 
 <div class="eco-bar"><div class="wrap eco-inner"><div class="eco-links">
-  <a href="/">${isPl ? 'Radio CC' : 'Radio CC'}</a>
+  <a href="/">Radio CC</a>
   <a href="/news/">CCN News</a>
-  <a href="/news/swiat/"${isPl ? ' class="is-active"' : ''}>${isPl ? 'Świat' : 'Świat (PL)'}</a>
-  <a href="/news/world/"${!isPl ? ' class="is-active"' : ''}>World (EN)</a>
+  <a href="/news/swiat/"${isPl ? ' class="is-active"' : ''}>Świat</a>
+  <a href="/news/world/"${!isPl ? ' class="is-active"' : ''}>World</a>
   <a href="/news/panstwa/">${isPl ? 'Państwa' : 'Countries'}</a>
   <a href="/biblia-christian-culture/">${isPl ? 'Biblia CC' : 'Bible CC'}</a>
   <a href="/akademia/">${isPl ? 'Akademia' : 'Academy'}</a>
@@ -336,9 +406,9 @@ function buildPage(lang) {
 </div></div></div>
 
 <header class="site-head"><div class="wrap head-inner">
-  <a class="brand-link" href="${url}">
-    <img class="brand-logo" src="/app-christian-culture.png" width="36" height="36" alt="Christian Culture">
-    <span class="brand-text">
+  <a class="ccn-brand" href="${url}">
+    <span class="ccn-blocks" aria-hidden="true"><span>C</span><span>C</span><span>N</span></span>
+    <span class="ccn-word">
       <strong>${isPl ? 'CCN ŚWIAT' : 'CCN WORLD'}</strong>
       <small>${isPl ? '#Komentarz(Nie)Polityczny' : '#(Non)Political Commentary'}</small>
     </span>
@@ -360,76 +430,79 @@ function buildPage(lang) {
 </div>
 
 <main id="main-content">
-  <section class="hero">
-    <img class="hero-bg" src="${heroImg}" width="1600" height="900" alt="${isPl ? 'CCN Świat — Wydarzenia, Analizy, Komentarze' : 'CCN World — Events, Analysis, Commentary'}">
-    <div class="wrap hero-content">
-      <div>
-        <span class="hero-eyebrow">${isPl ? '#KOMENTARZ (NIE)POLITYCZNY • CODZIENNIE' : '#(NON)POLITICAL COMMENTARY • DAILY'}</span>
-        <h1>${isPl ? 'CCN <span class="shimmer-word">ŚWIAT</span>' : 'CCN <span class="shimmer-word">WORLD</span>'}</h1>
-        <p class="hero-lead">${isPl ? 'Codzienne, chrześcijańskie, chrystocentryczne i biblijne komentarze do najważniejszych wydarzeń na świecie. Oddzielamy fakty od sensacji i pokazujemy świat w świetle Ewangelii.' : 'Daily Christ-centered, biblical commentary on major world events. We separate verified facts from panic and look at the nations through the light of the Gospel.'}</p>
-        <div class="hero-actions">
-          <a class="pill-btn pill-btn-orange hero-cta" href="#komentarz-dzisiaj">${isPl ? 'Czytaj dzisiejszy komentarz' : 'Read today’s commentary'}</a>
-          <a class="pill-btn hero-cta" href="${altUrl}">${isPl ? 'Read in English (CCN World)' : 'Czytaj po polsku (CCN Świat)'}</a>
-          <button class="pill-btn hero-cta" type="button" id="ccShareBtn">${isPl ? 'Udostępnij' : 'Share'}</button>
+  <div class="wrap">
+    <div class="banner-strip">
+      <img src="${bannerImg}" width="1600" height="320" alt="${isPl ? 'CCN Świat — #Komentarz(Nie)Polityczny' : 'CCN World — #(Non)Political Commentary'}">
+    </div>
+
+    <div class="cc-two-col">
+      <div class="content-col">
+        <section class="hero-card">
+          <div class="hero-inner">
+            <span class="eyebrow">${isPl ? '#KOMENTARZ (NIE)POLITYCZNY • CODZIENNIE' : '#(NON)POLITICAL COMMENTARY • DAILY'}</span>
+            <h1>${isPl ? 'CCN Świat: Ewangelia w obliczu wydarzeń globalnych' : 'CCN World: Biblical Clarity on Global Events'}</h1>
+            <p>${isPl ? 'Codzienne, chrześcijańskie, chrystocentryczne komentarze ponad podziałami politycznymi — połączone z głównym wydaniem CCN News, polskimi miastami i katalogiem państw.' : 'Daily Christ-centered, non-partisan biblical commentary on world news — connected with the global countries directory and international city editions outside Poland.'}</p>
+            <div class="hero-actions">
+              <a class="pill-btn pill-btn-orange" href="#komentarz-dzisiaj">${isPl ? 'Czytaj dzisiejszy komentarz' : 'Read today’s commentary'}</a>
+              <a class="pill-btn" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.28)" href="${isPl ? '#polska-i-miasta' : '#countries-and-cities'}">${isPl ? 'Polska i 25 miast' : 'Countries & 10 cities'}</a>
+              <button class="pill-btn" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.28)" type="button" id="ccShareBtn">${isPl ? 'Udostępnij' : 'Share'}</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="stats-grid">
+          <div class="stat-box"><strong>${entries.length}</strong><span>${isPl ? 'wydań komentarza' : 'published editions'}</span></div>
+          <div class="stat-box"><strong>${isPl ? '25' : '210+'}</strong><span>${isPl ? 'miast w Polsce' : 'countries covered'}</span></div>
+          <div class="stat-box"><strong>${isPl ? '66' : '10'}</strong><span>${isPl ? 'ksiąg Biblii CC' : 'global city hubs'}</span></div>
+          <div class="stat-box"><strong>24/7</strong><span>${isPl ? 'radio bez reklam' : 'ad-free radio'}</span></div>
         </div>
+
+        <article class="card" id="komentarz-dzisiaj">
+          <div class="article-meta">
+            <span class="badge-date">${esc(formatDate(latest.date, lang))}</span>
+            <span class="rank-pill">${isPl ? 'Wydanie' : 'Edition'} #${latest.edition || 1}</span>
+            <span class="rank-pill">${isPl ? 'Komentarz biblijny' : 'Biblical Commentary'}</span>
+          </div>
+          <h2>${esc(loc.title)}</h2>
+          <p class="article-subtitle">${esc(loc.subtitle)}</p>
+          <p style="margin:0;color:#27272a">${esc(loc.summary)}</p>
+
+          ${sectionsHtml}
+
+          <div class="scripture-box">
+            <blockquote>„${esc(loc.scripture.quote)}”</blockquote>
+            <cite>${esc(loc.scripture.ref)} — ${esc(loc.scripture.translation)}</cite>
+            <div><a class="pill-btn pill-btn-orange" href="${esc(loc.scripture.url)}">${esc(loc.scripture.ctaLabel)}</a></div>
+          </div>
+
+          <div class="refs-grid">${secondaryRefsHtml}</div>
+
+          <div class="prayer-box">
+            <h3>${isPl ? 'Modlitwa na dziś' : 'Prayer for today'}</h3>
+            <p>${esc(loc.prayer)}</p>
+          </div>
+
+          <div style="margin-top:18px">
+            <h3 style="margin:0 0 8px;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">${isPl ? 'Źródła wydarzeń' : 'Event sources'}</h3>
+            <div class="sources-row">${sourcesHtml}</div>
+          </div>
+        </article>
+
+        ${networkSectionHtml}
+
+        <section class="card" id="archiwum">
+          <h2>${isPl ? 'Archiwum komentarzy' : 'Commentary archive'}</h2>
+          <input class="search-input" type="search" id="ccWorldSearch" placeholder="${isPl ? 'Szukaj po temacie lub regionie…' : 'Search by topic or region…'}" aria-label="${isPl ? 'Szukaj komentarzy' : 'Search commentaries'}">
+          <div class="archive-grid" id="ccWorldArchive">${archiveCardsHtml}</div>
+        </section>
       </div>
-      <aside class="hero-live-card" aria-live="polite">
-        <div class="live-meta">
-          <span><i class="live-dot" aria-hidden="true"></i>${isPl ? 'Najnowsze wydanie' : 'Latest edition'}</span>
-          <span>#${latest.edition || 1}</span>
-        </div>
-        <h2>${esc(loc.title)}</h2>
-        <p>${esc(formatDate(latest.date, lang))} • ${esc(loc.scripture.ref)}</p>
-        <a class="pill-btn pill-btn-orange" href="#komentarz-dzisiaj">${isPl ? 'Otwórz analizę →' : 'Open commentary →'}</a>
-      </aside>
-    </div>
-  </section>
-
-  <div class="banner-strip">
-    <div class="wrap">
-      <img src="${bannerImg}" width="1600" height="320" alt="${isPl ? 'CCN Świat — Komentarz Niepolityczny' : 'CCN World — Nonpolitical Commentary'}" loading="lazy">
-    </div>
-  </div>
-
-  <section class="section" id="komentarz-dzisiaj">
-    <div class="wrap two-col">
-      <article class="article-card reveal is-ready">
-        <div class="article-meta">
-          <span class="badge-date">${esc(formatDate(latest.date, lang))}</span>
-          <span class="badge-edition">${isPl ? 'Wydanie' : 'Edition'} #${latest.edition || 1}</span>
-          <span class="badge-edition">${isPl ? 'Komentarz biblijny' : 'Biblical Commentary'}</span>
-        </div>
-        <h2>${esc(loc.title)}</h2>
-        <p class="article-subtitle">${esc(loc.subtitle)}</p>
-        <p style="margin:0;color:#dedcd3">${esc(loc.summary)}</p>
-
-        ${sectionsHtml}
-
-        <div class="scripture-box">
-          <blockquote>„${esc(loc.scripture.quote)}”</blockquote>
-          <cite>${esc(loc.scripture.ref)} — ${esc(loc.scripture.translation)}</cite>
-          <div><a class="pill-btn pill-btn-orange" href="${esc(loc.scripture.url)}">${esc(loc.scripture.ctaLabel)}</a></div>
-        </div>
-
-        <div class="refs-grid">${secondaryRefsHtml}</div>
-
-        <div class="prayer-box">
-          <h3>${isPl ? 'Modlitwa na dziś' : 'Prayer for today'}</h3>
-          <p>${esc(loc.prayer)}</p>
-        </div>
-
-        <div>
-          <h3 style="margin:0 0 10px;font-size:15px;color:var(--gold)">${isPl ? 'Źródła wydarzeń' : 'Event sources'}</h3>
-          <div class="sources-row">${sourcesHtml}</div>
-        </div>
-      </article>
 
       <aside class="side-col">
         <div class="side-card">
           <h3>★ ${isPl ? 'Polecamy' : 'Featured'}</h3>
           ${featuredSlides.map((s, i) => `
             <div class="promo-slide${i === 0 ? ' is-active' : ''}" data-promo="${i}">
-              <span style="font-size:12px;color:var(--gold);font-weight:700">${esc(s.k)}</span>
+              <span style="font-size:12px;color:var(--muted);font-weight:700">${esc(s.k)}</span>
               <strong>${esc(s.t)}</strong>
               <a class="pill-btn pill-btn-orange" href="${esc(s.u)}">${esc(s.cta)}</a>
             </div>
@@ -439,38 +512,28 @@ function buildPage(lang) {
           </div>
         </div>
 
+        <div class="verse-panel">
+          <span style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)">${isPl ? 'Werset dnia • BCC' : 'Scripture Anchor • BCC'}</span>
+          <blockquote>„${esc(loc.secondaryScriptures?.[1]?.quote || loc.scripture.quote)}”</blockquote>
+          <span style="font-size:13px;color:#e5e7eb;font-weight:700">${esc(loc.secondaryScriptures?.[1]?.ref || loc.scripture.ref)}</span>
+          <a class="pill-btn pill-btn-orange" href="${esc(loc.secondaryScriptures?.[1]?.url || loc.scripture.url)}">${isPl ? 'Czytaj w Biblii CC' : 'Read in Bible CC'}</a>
+        </div>
+
         <div class="side-card">
           <h3>${isPl ? 'Wspieraj niezależny głos Ewangelii' : 'Support independent Gospel voice'}</h3>
-          <p style="margin:0;color:var(--muted);font-size:14px">${isPl ? 'Wszystkie komentarze, Biblia Christian Culture i radio 24/7 pozostają całkowicie bezpłatne i wolne od reklam.' : 'All commentaries, Scripture resources, and 24/7 radio remain completely free and ad-free.'}</p>
+          <p style="margin:0;color:var(--muted);font-size:14px">${isPl ? 'Codzienne komentarze, Biblia Christian Culture i radio 24/7 pozostają całkowicie bezpłatne i bez reklam.' : 'Daily commentaries, Bible resources, and 24/7 radio remain completely free and ad-free.'}</p>
           <a class="pill-btn pill-btn-orange" href="${isPl ? '/wspieraj' : '/fundacja/en/'}">${isPl ? 'Wspieram to' : 'Support mission'}</a>
           <a class="pill-btn" href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener noreferrer">Patronite ↗</a>
         </div>
 
-        <div class="stats-row" style="grid-template-columns:1fr;margin-top:0">
-          <div class="stat-tile"><strong>${entries.length}</strong><span>${isPl ? 'opublikowanych wydań' : 'published editions'}</span></div>
-          <div class="stat-tile"><strong>66</strong><span>${isPl ? 'ksiąg Biblii Christian Culture' : 'books in BCC Scripture'}</span></div>
-          <div class="stat-tile"><strong>24/7</strong><span>${isPl ? 'radio bez reklam' : 'ad-free radio'}</span></div>
+        <div class="card">
+          <h2 style="font-size:18px">${isPl ? 'Wersja międzynarodowa' : 'Polish edition'}</h2>
+          <p class="section-sub" style="margin-bottom:12px">${isPl ? 'Ten sam codzienny komentarz po angielsku wraz z miastami poza Polską.' : 'Read the same daily biblical commentary in Polish alongside 25 Polish cities.'}</p>
+          <a class="pill-btn pill-btn-orange" style="width:100%" href="${altUrl}">${isPl ? 'Open CCN World (EN) →' : 'Otwórz CCN Świat (PL) →'}</a>
         </div>
       </aside>
     </div>
-  </section>
-
-  <section class="section" id="archiwum" style="border-top:1px solid var(--line);background:#090909">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2>${isPl ? 'Archiwum komentarzy' : 'Commentary archive'}</h2>
-          <p>${isPl ? 'Codziennie aktualizowana biblioteka chrystocentrycznych komentarzy do wydarzeń ze świata.' : 'Daily updated library of Christ-centered reflections on global events.'}</p>
-        </div>
-      </div>
-      <div class="filter-bar">
-        <input class="search-input" type="search" id="ccWorldSearch" placeholder="${isPl ? 'Szukaj po temacie lub regionie…' : 'Search by topic or region…'}" aria-label="${isPl ? 'Szukaj komentarzy' : 'Search commentaries'}">
-        <button class="pill-btn pill-btn-orange" type="button" data-region="all">${isPl ? 'Wszystkie' : 'All'}</button>
-        <button class="pill-btn" type="button" data-region="global">${isPl ? 'Świat' : 'Global'}</button>
-      </div>
-      <div class="archive-grid" id="ccWorldArchive">${archiveCardsHtml}</div>
-    </div>
-  </section>
+  </div>
 </main>
 
 <footer class="site-foot">
@@ -478,6 +541,7 @@ function buildPage(lang) {
     <span>© 2027 Christian Culture • ${isPl ? 'CCN Świat (#KomentarzNiepolityczny)' : 'CCN World (#NonPoliticalCommentary)'}</span>
     <div style="display:flex;gap:14px;flex-wrap:wrap">
       <a href="/news/">CCN News</a>
+      <a href="/news/panstwa/">${isPl ? 'Państwa' : 'Countries'}</a>
       <a href="${altUrl}">${isPl ? 'CCN World (EN)' : 'CCN Świat (PL)'}</a>
       <a href="/biblia-christian-culture/">${isPl ? 'Biblia CC' : 'Bible CC'}</a>
       <a href="${isPl ? '/wspieraj' : '/fundacja/en/'}">${isPl ? 'Wspieram to' : 'Support'}</a>
@@ -487,14 +551,6 @@ function buildPage(lang) {
 
 <script>
 (function(){
-  const reveals = document.querySelectorAll('.reveal');
-  const markReady = (el) => el.classList.add('is-ready');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((ents) => ents.forEach(e => { if (e.isIntersecting) { markReady(e.target); io.unobserve(e.target); } }), { threshold: 0.08 });
-    reveals.forEach(el => io.observe(el));
-  }
-  setTimeout(() => reveals.forEach(markReady), 1800);
-
   const shareBtn = document.getElementById('ccShareBtn');
   if (shareBtn) {
     shareBtn.addEventListener('click', async () => {
@@ -505,7 +561,6 @@ function buildPage(lang) {
       } catch (_) {}
     });
   }
-
   const slides = Array.from(document.querySelectorAll('.promo-slide'));
   const dots = Array.from(document.querySelectorAll('.promo-dot'));
   let cur = 0;
@@ -519,22 +574,12 @@ function buildPage(lang) {
 
   const qInput = document.getElementById('ccWorldSearch');
   const cards = Array.from(document.querySelectorAll('.archive-card'));
-  const rBtns = Array.from(document.querySelectorAll('[data-region]'));
-  let activeRegion = 'all';
-  function filter(){
-    const q = (qInput ? qInput.value : '').trim().toLowerCase();
-    cards.forEach(c => {
-      const okR = activeRegion === 'all' || c.dataset.region === activeRegion;
-      const okQ = !q || (c.dataset.search || '').includes(q);
-      c.style.display = (okR && okQ) ? '' : 'none';
+  if (qInput) {
+    qInput.addEventListener('input', () => {
+      const q = qInput.value.trim().toLowerCase();
+      cards.forEach(c => { c.style.display = (!q || (c.dataset.search || '').includes(q)) ? '' : 'none'; });
     });
   }
-  if (qInput) qInput.addEventListener('input', filter);
-  rBtns.forEach(b => b.addEventListener('click', () => {
-    activeRegion = b.dataset.region || 'all';
-    rBtns.forEach(x => x.classList.toggle('pill-btn-orange', x === b));
-    filter();
-  }));
 })();
 </script>
 </body>
