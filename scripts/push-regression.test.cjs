@@ -241,3 +241,9 @@ test('course token works without Firestore and rejects account changes',async()=
     context.getToken=async()=>{context.auth.currentUser={uid:'other',isAnonymous:false};return 'synthetic-device';};
     assert.equal(await vm.runInContext('requestCourseNotificationToken("student")',context),null);
 });
+
+test('worker webpush badge is PNG, not SVG (Android)', () => {
+    const source = fs.readFileSync(path.join(root, 'cloudflare-worker/lumina-push/src/index.js'), 'utf8');
+    assert.ok(!/badge:\s*`[^`]*\.svg`/.test(source), 'SVG badge must not be sent to Android');
+    assert.ok(source.includes('/images/push/lumi-mess-badge-96.png'));
+});
