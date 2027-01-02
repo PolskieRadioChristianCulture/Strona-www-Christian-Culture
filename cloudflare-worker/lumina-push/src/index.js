@@ -260,7 +260,7 @@ async function sendFcm(token, notification, accessToken, env, signal, detailed =
             title: notification.title,
             body: notification.body,
             icon: notification.icon,
-            badge: `${PUBLIC_ORIGIN}/lumina-push-badge-v4.1.5.svg`,
+            badge: `${PUBLIC_ORIGIN}/images/push/lumi-mess-badge-96.png`, // PNG: SVG badge nie działa na Androidzie (jak w firebase-messaging-sw.js)
             tag: notification.tag,
             renotify: true,
             requireInteraction: true,
